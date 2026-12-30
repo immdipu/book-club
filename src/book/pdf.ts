@@ -1,3 +1,4 @@
+import './olderBrowsers.js';
 import type { PDFDocumentProxy, PDFPageProxy } from 'pdfjs-dist';
 import { mostPages } from '../room/messages.ts';
 import { buildPageText, type PageText, type TextPiece } from './pageText.ts';
@@ -60,15 +61,18 @@ export class Pdf {
   readonly pageCount: number;
   readonly fingerprint: string;
   private document: PDFDocumentProxy;
+  private font?: string;
   private texts = new Map<number, Promise<PageText>>();
 
-  private constructor(document: PDFDocumentProxy) {
+  private constructor(document: PDFDocumentProxy, font?: string) {
     this.document = document;
+    this.font = font;
     this.pageCount = document.numPages;
     this.fingerprint = document.fingerprints[0] ?? `pages-${document.numPages}`;
   }
 
-  static async open(url: string, password?: string): Promise<Pdf> {
+  /** `font` is the font of the whole book, when it is known and loaded. It finds the places of words exactly. */
+  static async open(url: string, password?: string, font?: string): Promise<Pdf> {
     const pdfjs = await loadPdfJs();
     const task = pdfjs.getDocument({
       url,
@@ -87,7 +91,7 @@ export class Pdf {
       const document = await task.promise;
       if (document.numPages < 1) throw new PdfError('empty');
       if (document.numPages > mostPages) throw new PdfError('too long');
-      return new Pdf(document);
+      return new Pdf(document, font);
     } catch (error) {
       void task.destroy();
       if (error instanceof PdfError) throw error;
@@ -121,7 +125,7 @@ export class Pdf {
         str: item.str,
         matrix: multiply(viewport.transform, item.transform),
         width: item.width,
-        font: content.styles[item.fontName]?.fontFamily ?? 'sans-serif',
+        font: this.font ?? content.styles[item.fontName]?.fontFamily ?? 'sans-serif',
         endsLine: item.hasEOL,
       });
     }
@@ -140,7 +144,8 @@ export class Pdf {
       canvas.height = Math.floor(viewport.height);
       const task = page.render({ canvas, viewport });
       stop = () => task.cancel();
-      await task.promise;
+      // Without this, pdf.js keeps the large pictures of every scanned page until the book is closed.
+      await task.promise.finally(() => page.cleanup());
     })();
     return {
       finished,
@@ -198,7 +203,7 @@ export class Pdf {
         if (chapters.length >= 400) return;
         const page = await this.pageOf(node.dest).catch(() => -1);
         const title = node.title.replace(/\s+/g, ' ').trim();
-        if (page >= 0 && title) chapters.push({ title, page, depth });
+        if (page >= 0 && page < this.pageCount && title) chapters.push({ title, page, depth });
         if (node.items?.length && depth < 2) await walk(node.items, depth + 1);
       }
     };
