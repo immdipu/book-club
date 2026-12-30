@@ -11,8 +11,6 @@ export function Ribbon({ page }: { page: number }) {
       className={isMarked ? 'ribbon on' : 'ribbon'}
       aria-label={isMarked ? 'Remove the bookmark' : 'Bookmark this page'}
       aria-pressed={isMarked}
-      onPointerDown={(event) => event.stopPropagation()}
-      onPointerUp={(event) => event.stopPropagation()}
       onClick={() => toggleBookmark(page)}
     >
       <svg viewBox="0 0 24 40" width="24" height="40" aria-hidden="true">
