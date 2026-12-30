@@ -16,7 +16,7 @@ import {
 import { Pdf, PdfError } from './book/pdf.ts';
 import { textBetween } from './book/pageText.ts';
 import type { Mark } from './room/messages.ts';
-import { get, noticeTime, readLook, set, showNotice, type OpenBook } from './state.ts';
+import { get, readLook, set, showNotice, undoTime, type OpenBook } from './state.ts';
 
 // ---- The shelf ----
 
@@ -37,13 +37,17 @@ export function readShelf(): Promise<void> {
 
 const booksWithout = (key: string) => get().library.filter((one) => one.key !== key);
 
-/** The app may be open in another tab too, and that one may have saved this book since. */
+/** The app may be open in another tab too. Gives what that one saved of this book since. */
+async function savedElsewhere(key: string, knownSince: number): Promise<SavedBook | null> {
+  const saved = await readBook(key).catch(() => null);
+  return saved && !saved.isRemoved && saved.openedAt > knownSince ? saved : null;
+}
+
 async function refreshFromShelf(key: string) {
   await readShelf();
-  const saved = await readBook(key).catch(() => null);
   const known = get().library.find((one) => one.key === key);
-  if (!saved || saved.isRemoved || saved.openedAt <= (known?.openedAt ?? 0)) return;
-  set({ library: newestFirst([...booksWithout(key), saved]) });
+  const newer = await savedElsewhere(key, known?.openedAt ?? 0);
+  if (newer) set({ library: newestFirst([...booksWithout(key), newer]) });
 }
 
 /** Takes a book off the shelf. It is really deleted a little later, so there is time to undo. */
@@ -54,7 +58,7 @@ export function forgetBook(book: SavedBook) {
   const timer = setTimeout(() => {
     const isBack = get().library.some((one) => one.key === book.key);
     if (!isBack) removeBook(book.key).catch(() => {});
-  }, noticeTime);
+  }, undoTime);
   showNotice(`“${book.title}” was removed.`, undefined, () => {
     clearTimeout(timer);
     set({ library: newestFirst([...booksWithout(book.key), book]) });
@@ -144,8 +148,8 @@ const titleFromFile = (name: string) =>
 
 /** Many PDFs carry a useless title such as "Microsoft Word - draft2.doc". */
 function bestTitle(inside: string, fileName: string): string {
-  const startsWrong = /^(untitled|about:|https?:|file:|microsoft|slide 1|document\d*)/i.test(inside);
-  const isFileName = /\.(docx?|indd|pdf|tex|qxd|dvi)$/i.test(inside);
+  const startsWrong = /^(untitled|about:|https?:|file:|microsoft|slide 1|document\d*|layout \d|blank page)|powerpoint/i.test(inside);
+  const isFileName = /\.(docx?|pptx?|ind[db]|pdf|tex|qx[dp]|dvi)$/i.test(inside);
   return inside.length < 3 || startsWrong || isFileName ? titleFromFile(fileName) : inside;
 }
 
@@ -174,7 +178,10 @@ export async function openFile(file: File, signal: AbortSignal): Promise<OpenBoo
 
 export async function openFree(id: string, signal: AbortSignal): Promise<OpenBook | null> {
   const free = freeBooks.find((one) => one.id === id);
-  if (!free) return null;
+  if (!free) {
+    showNotice('This book is newer than your app. Close Book Club and open it again.');
+    return null;
+  }
   // The free books are printed in this font. Measured with it, every word is found exactly where it stands.
   const font = "'Literata Variable'";
   const open = async () => describe(await Pdf.open(freeBookFile(id), undefined, font), `free:${id}`, free.title, id);
@@ -258,16 +265,31 @@ async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) 
     words: saved?.words ?? [],
   };
   if (state.book?.key === book.key) {
-    record.page = state.isGuest ? Math.max(record.page, state.page) : state.page;
+    record.page = Math.max(state.ownPlace, state.page);
     record.bookmarks = state.bookmarks;
     record.marks = state.marks.map(({ by: _by, ...mark }) => mark);
     record.words = state.words;
   }
   set({ library: [record, ...booksWithout(book.key)] });
+  const newer = await savedElsewhere(book.key, saved?.openedAt ?? 0);
+  if (newer) addFrom(newer, record, book);
   await saveBook(record);
 }
 
-let saveTimer: ReturnType<typeof setTimeout>;
+/** Keeps the highlights, bookmarks and words that were made in another tab. */
+function addFrom(newer: SavedBook, record: SavedBook, book: OpenBook) {
+  const isNew = (mark: { id: string }) => !record.marks.some((one) => one.id === mark.id);
+  const addedMarks = newer.marks.filter(isNew);
+  const addedWords = newer.words.filter((word) => !record.words.some((one) => one.word === word.word));
+  record.marks = [...record.marks, ...addedMarks];
+  record.words = [...record.words, ...addedWords];
+  record.bookmarks = [...new Set([...record.bookmarks, ...newer.bookmarks])].sort((a, b) => a - b);
+  if (get().book !== book) return;
+  const marks = [...get().marks, ...addedMarks.map((mark) => ({ ...mark, by: null }))];
+  set({ marks, bookmarks: record.bookmarks, words: record.words });
+}
+
+let saveTimer: ReturnType<typeof setTimeout> | undefined;
 let savedAt = 0;
 
 /** Saves almost at once, but not again and again while someone flips through the pages. */
@@ -278,7 +300,10 @@ function saveSoon() {
 }
 
 export function saveNow() {
+  // Without a change there is nothing to write, and another tab may have saved more since.
+  if (saveTimer === undefined) return;
   clearTimeout(saveTimer);
+  saveTimer = undefined;
   savedAt = performance.now();
   const { book } = get();
   if (book) rememberBook(book).catch(() => set({ canKeepBooks: false }));
@@ -299,7 +324,7 @@ export function showBook(book: OpenBook, startPage?: number) {
   set({
     book,
     page,
-    isGuest: false,
+    ownPlace: 0,
     bookmarks: saved?.bookmarks ?? [],
     marks: (saved?.marks ?? []).map((mark) => ({ ...mark, by: null })),
     words: saved?.words ?? [],
@@ -327,12 +352,13 @@ export function closePages(book: OpenBook) {
   else book.pages.remote.close();
 }
 
-export function setPage(page: number) {
-  const { book } = get();
+/** The meaning of a word stays open while someone else turns the page. */
+export function setPage(page: number, isLed = false) {
+  const { book, asked } = get();
   if (!book) return;
   const next = Math.max(0, Math.min(page, book.pageCount - 1));
   if (next === get().page) return;
-  set({ page: next, held: null, found: null, asked: null });
+  set({ page: next, held: null, found: null, asked: isLed ? asked : null });
   saveSoon();
 }
 

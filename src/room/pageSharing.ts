@@ -51,13 +51,11 @@ export class PageSender {
   private book: string;
   private pages: PageMaker;
   private send: Send;
-  private isPresent: (id: string) => boolean;
 
-  constructor(book: string, pages: PageMaker, send: Send, isPresent: (id: string) => boolean) {
+  constructor(book: string, pages: PageMaker, send: Send) {
     this.book = book;
     this.pages = pages;
     this.send = send;
-    this.isPresent = isPresent;
   }
 
   asked(from: string, want: Want) {
@@ -88,7 +86,7 @@ export class PageSender {
         const piece = await this.nextPiece(follower);
         // Making a picture takes a moment. They may be on another page by now.
         if (follower.want !== want) continue;
-        if (!piece || this.closed || !this.isPresent(id) || this.followers.get(id) !== follower) break;
+        if (!piece || this.closed || this.followers.get(id) !== follower) break;
         follower.count += 1;
         follower.sent.set(piece.page, (follower.sent.get(piece.page) ?? 0) + 1);
         follower.onTheWay.push({ number: follower.count, sentAt: performance.now() });
@@ -124,7 +122,7 @@ export class PageSender {
       this.pictures.set(page, picture);
       picture.catch(() => this.pictures.delete(page));
       const oldest = this.pictures.keys().next().value;
-      if (this.pictures.size > 10 && oldest !== undefined) this.pictures.delete(oldest);
+      if (this.pictures.size > 20 && oldest !== undefined) this.pictures.delete(oldest);
     }
     return picture;
   }
@@ -138,7 +136,9 @@ export class PageSender {
 
 /** Slowly more at once while pieces arrive quickly, half as many as soon as they queue up on the line. */
 function learnPace(follower: Follower, trip: number) {
-  follower.quickestTrip = Math.min(follower.quickestTrip, trip);
+  // One piece at a time can't queue up. Trips that stay long even then mean that the line has become longer.
+  const growth = follower.atOnce === 1 ? 100 : 0;
+  follower.quickestTrip = Math.min(follower.quickestTrip + growth, trip);
   const isQueueing = trip > follower.quickestTrip + 300;
   if (isQueueing) follower.atOnce = Math.max(1, Math.floor(follower.atOnce / 2));
   else follower.atOnce = Math.min(mostAtOnce, follower.atOnce + 1 / follower.atOnce);
@@ -168,7 +168,7 @@ type RemotePage = { text: Waiting<PageText>; picture: Waiting<string>; parts: st
 const mostKept = 40;
 /** Pictures wait this long after a page turn. Someone who flips through the book is on another page by then. */
 const calmTime = 300;
-const patience = 8000;
+const patience = 20_000;
 
 /** Runs on everyone else's device. Pages live in memory only and disappear with the app. */
 export class RemotePages {
@@ -190,7 +190,7 @@ export class RemotePages {
     this.ask = ask;
     this.timer = setInterval(() => {
       const isMissing = this.watched.some((page) => !this.has(page));
-      if (isMissing && performance.now() - this.lastSign > patience) this.askNow();
+      if (isMissing && performance.now() - this.lastSign > patience) this.report(true);
     }, 2000);
   }
 
@@ -235,7 +235,7 @@ export class RemotePages {
     return 1 + (hole === -1 ? parts.length : hole);
   }
 
-  /** Starts over with whoever has the PDF now: they just came back, or something got lost on the way. */
+  /** Starts over with whoever has the PDF now, because they just came back. */
   askNow() {
     for (const page of this.watched) {
       if (!this.has(page)) this.entry(page).parts = [];

@@ -2,6 +2,7 @@
 <!--
   A pretend Free4Talk room for testing. Every person is one locked frame, with the same sandbox as the real site.
   Messages go through this page the way Free4Talk passes them on: copied as JSON, late, and UDP may get lost.
+  Like the real one, the list of people leaves out the person it goes to.
     /room                 three people (phone, laptop, phone)
     /room?people=ana,minh&size=laptop&delay=400&speed=60   slow line: 400 ms late, 60 KB per second
     /room?app=http://127.0.0.1:4174/book-club              another copy of the app, such as the built one
@@ -51,8 +52,8 @@
       window.log = [];
 
       const post = (person, message) => person.frame.contentWindow?.postMessage(message, appOrigin);
-      const list = () => [...people.values()].filter((one) => one.ready).map(({ id, role }) => ({ id, role }));
-      const tellEveryone = () => people.forEach((one) => one.ready && post(one, { cmd: 'PARTICIPANT_LIST', data: list() }));
+      const listFor = (person) => [...people.values()].filter((one) => one.ready && one !== person).map(({ id, role }) => ({ id, role }));
+      const tellEveryone = () => people.forEach((one) => one.ready && post(one, { cmd: 'PARTICIPANT_LIST', data: listFor(one) }));
 
       function join(id, size) {
         if (people.has(id)) return;
@@ -105,7 +106,7 @@
         if (cmd === 'READY' && !person.ready) {
           person.ready = true;
           post(person, { cmd: 'ME', data: { id: person.id, role: person.role } });
-          post(person, { cmd: 'PARTICIPANT_LIST', data: list() });
+          post(person, { cmd: 'PARTICIPANT_LIST', data: listFor(person) });
           post(person, { cmd: 'DISPLAY_MODE', data: person.mode });
           post(person, { cmd: 'READY' });
           tellEveryone();
