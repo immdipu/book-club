@@ -87,7 +87,7 @@ export const isAboutBody = (meaning: Meaning) => bodyWords.test(meaning.text);
 
 /**
  * Old books use harmless words that are rude today, such as "cock". The rude meanings only stay when they are the
- * usual ones, as for "cripple". The ones about the body come last, so "ride" is not about sex.
+ * usual ones, as for "cripple". The ones about the body come last: a "ride" is a journey first.
  */
 export function harmlessFirst(meanings: Meaning[]): Meaning[] {
   const [first] = meanings;
