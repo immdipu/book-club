@@ -4,6 +4,7 @@ import { textBetween } from '../book/pageText.ts';
 import { pageText } from '../reading.ts';
 import { addMark, showFinger } from '../room/together.ts';
 import { get, set, useApp } from '../state.ts';
+import { guessLanguage } from '../words/languages.ts';
 import { canSpeak, speak } from '../words/speech.ts';
 
 /** What to do with the words I just highlighted. Without a choice the colour fades after a while. */
@@ -18,27 +19,28 @@ export function HeldBar() {
   }, [held, isDone]);
 
   if (!held || !isDone) return null;
-  const words = async () => {
+  const useWords = async (use: (words: string, language: string) => void) => {
     const { book } = get();
-    if (!book) return '';
-    const text = await pageText(book, held.page);
-    return textBetween(text.words, held.from, held.to);
+    if (!book) return;
+    const { words } = await pageText(book, held.page);
+    use(textBetween(words, held.from, held.to), guessLanguage(words.map((one) => one.text)));
   };
   return (
     <div className="held-bar" role="toolbar" aria-label="Highlighted words">
       <button
-        onClick={async () => {
-          const text = await words();
-          addMark(held.page, held.from, held.to, text);
-          set({ held: null });
-          showFinger(null);
-        }}
+        onClick={() =>
+          useWords((words) => {
+            addMark(held.page, held.from, held.to, words);
+            set({ held: null });
+            showFinger(null);
+          })
+        }
       >
         <Highlighter size={18} aria-hidden="true" />
         Keep highlight
       </button>
       {canSpeak() && (
-        <button onClick={async () => speak(await words())}>
+        <button onClick={() => useWords(speak)}>
           <Volume2 size={18} aria-hidden="true" />
           Hear it
         </button>

@@ -25,8 +25,9 @@ export function Pages() {
   const page = useApp((state) => state.page);
   const view = useApp((state) => state.look.view);
   const strip = useRef<HTMLDivElement>(null);
-  /** Where the app itself is scrolling to. While set, scroll events are not the person's own. */
-  const goingTo = useRef<number | null>(null);
+  /** Where the app itself is taking the strip. Until it rests there, scrolling is not the person's own. */
+  const goingTo = useRef<{ page: number; glides: boolean } | null>(null);
+  const restTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const [size, setSize] = useState({ width: 0, height: 0 });
   const lastWidth = useRef(0);
 
@@ -40,21 +41,43 @@ export function Pages() {
     return () => watcher.disconnect();
   }, []);
 
+  const putOn = (wantedPage: number, glides = false) => {
+    const element = strip.current;
+    if (!element) return;
+    const left = wantedPage * element.clientWidth;
+    if (Math.abs(element.scrollLeft - left) < 1) return;
+    element.scrollTo({ left, behavior: glides ? 'smooth' : 'instant' });
+  };
+
+  /** Once the strip has been still for a moment, it is the person's again. */
+  const waitForRest = () => {
+    clearTimeout(restTimer.current);
+    restTimer.current = setTimeout(() => {
+      const going = goingTo.current;
+      goingTo.current = null;
+      if (going) putOn(going.page);
+    }, 150);
+  };
+
   useLayoutEffect(() => {
     const element = strip.current;
     if (!element || size.width === 0) return;
-    const wanted = page * size.width;
     const wasResized = lastWidth.current !== size.width;
     lastWidth.current = size.width;
-    if (Math.abs(element.scrollLeft - wanted) < 1) return;
     const shown = Math.round(element.scrollLeft / size.width);
     if (!wasResized && shown === page && goingTo.current === null) return;
     const isNeighbour = Math.abs(shown - page) === 1;
-    goingTo.current = page;
-    element.scrollTo({ left: wanted, behavior: isNeighbour && !wasResized && !calmMotion() ? 'smooth' : 'instant' });
+    const glides = isNeighbour && !wasResized && !calmMotion();
+    goingTo.current = { page, glides };
+    putOn(page, glides);
+    waitForRest();
   }, [page, size.width]);
+  useEffect(() => () => clearTimeout(restTimer.current), []);
 
-  useWheelTurns(strip);
+  const letGo = () => {
+    goingTo.current = null;
+  };
+  useWheelTurns(strip, letGo);
   usePinch(strip);
 
   if (!book) return null;
@@ -62,16 +85,14 @@ export function Pages() {
   const onScroll = () => {
     const element = strip.current;
     if (!element || size.width === 0) return;
-    const place = element.scrollLeft / size.width;
     if (goingTo.current !== null) {
-      if (Math.abs(place - goingTo.current) < 0.01) goingTo.current = null;
+      // When a jump cuts a glide short, the browser still adds the rest of the glide to it.
+      if (!goingTo.current.glides) putOn(goingTo.current.page);
+      waitForRest();
       return;
     }
-    const nearest = Math.round(place);
+    const nearest = Math.round(element.scrollLeft / size.width);
     if (nearest !== get().page) turnTo(nearest);
-  };
-  const letGo = () => {
-    goingTo.current = null;
   };
 
   const shownPages = [page - 1, page, page + 1].filter((one) => one >= 0 && one < book.pageCount);
@@ -116,7 +137,7 @@ export function Pages() {
 }
 
 /** Rolling the wheel past the end of a page goes to the next one, once per roll. */
-function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>) {
+function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>, letGo: () => void) {
   useEffect(() => {
     const element = strip.current;
     if (!element) return;
@@ -129,7 +150,12 @@ function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>) {
         changeZoom(get().look.zoom * Math.exp(-event.deltaY * 0.01));
         return;
       }
-      if (Math.abs(event.deltaX) > Math.abs(event.deltaY) || !currentPanel) return;
+      if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
+        // Two fingers sideways on a trackpad: the person scrolls the strip themself.
+        letGo();
+        return;
+      }
+      if (!currentPanel) return;
       const { scrollTop, scrollHeight, clientHeight } = currentPanel;
       const isAtEdge = event.deltaY > 0 ? scrollTop + clientHeight >= scrollHeight - 2 : scrollTop <= 1;
       const isNewRoll = event.timeStamp - lastAt > 180;

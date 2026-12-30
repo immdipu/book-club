@@ -43,6 +43,8 @@ export default defineConfig({
     emptyOutDir: true,
     target: ['es2020', 'chrome87', 'safari14.1', 'firefox91'],
     chunkSizeWarningLimit: 700,
+    // The licences of everything inside the built app travel with it.
+    license: { fileName: 'licenses.md' },
   },
   server: { port: 5174, strictPort: true, host: true },
   preview: { port: 4174, strictPort: true, host: true },

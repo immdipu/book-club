@@ -7,7 +7,8 @@ import { after, before, describe, it } from 'node:test';
 import { chromium, type Browser, type BrowserContext, type Frame, type Page } from 'playwright-core';
 import { createServer, type ViteDevServer } from 'vite';
 
-const port = 5197;
+// Two ports, so the source and the built app can be tested at the same time.
+const port = process.env.BUILT ? 5196 : 5197;
 const pdfs = join(import.meta.dirname, '../pdfs');
 // The built app is served as plain files from a folder inside the site, like on GitHub Pages.
 const builtPort = 5198;
@@ -71,13 +72,14 @@ class Room {
     await this.of(id).evaluate(() => window.focus());
     await this.of(id).locator('body').press(key);
   }
-  /** Waits until this person's screen shows the page (counted from 1). */
+  /** Waits until this person's screen shows the page (counted from 1), and nothing of the next one. */
   async isOn(id: string, page: number) {
     await this.of(id).waitForFunction((wanted) => {
       const count = document.querySelector('.rail-count')?.textContent ?? '';
       const strip = document.querySelector('.strip');
-      const shown = strip ? Math.round(strip.scrollLeft / strip.clientWidth) + 1 : 0;
-      return count.startsWith(`${wanted} `) && shown === wanted;
+      if (!strip) return false;
+      const distance = Math.abs(strip.scrollLeft - (wanted - 1) * strip.clientWidth);
+      return count.startsWith(`${wanted} `) && distance < 1;
     }, page);
   }
   async join(id: string) {
@@ -105,7 +107,9 @@ class Room {
         .evaluate(async () => {
           const store = '/src/state.ts';
           const { me, people, table, others, together, following, page, sheet, handUp } = (await import(store)).get();
-          return { me, people, table, others, together, following, page, sheet, handUp };
+          const strip = document.querySelector('.strip');
+          const place = strip ? strip.scrollLeft / strip.clientWidth : null;
+          return { me, people, table, others, together, following, page, place, sheet, handUp };
         })
         .catch(String);
       console.log(`Unfinished room, ${frame.name()}:`, JSON.stringify(state));
@@ -175,6 +179,17 @@ describe('a room', { concurrency: 5 }, () => {
     await room.isOn('minh', 2);
     await room.key('ana', 'ArrowRight');
     await room.isOn('minh', 3);
+    await room.done();
+  });
+
+  it('rests on the right page when the reader turns pages quickly', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    for (let turn = 0; turn < 14; turn += 1) await room.key('ana', 'ArrowRight');
+    await room.page.waitForTimeout(600);
+    await room.isOn('ana', 15);
+    await room.isOn('minh', 15);
     await room.done();
   });
 
