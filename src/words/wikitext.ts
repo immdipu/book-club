@@ -81,17 +81,19 @@ const kindOf = (heading: string) => kinds.find((one) => one.toLowerCase() === he
 
 const rudeLabel =
   /\{\{(?:(?:context|label|lb)\|(?!can be)[^{}]*)?\b(?:vulgar|offensive|derogatory|pejorative|slur|taboo)\b/i;
-const sexualSlang = /\{\{slang\}\}.*\b(?:sex|sexual|penis|vagina|testicles?|prostitute)\b/i;
-const bodyWords = /\b(?:penis|vagina|vulva|anus|semen)\b/i;
+const bodyWords =
+  /\b(?:penis|vagina|vulva|anus|semen|testicles?|prostitute|(?:have|has|for) sex|sexual intercourse)\b/i;
+export const isAboutBody = (meaning: Meaning) => bodyWords.test(meaning.text);
 
 /**
- * Old books use harmless words that are rude today, such as "cock". The rude meanings only stay when the word has
- * no other of that kind, and the ones about the body come last.
+ * Old books use harmless words that are rude today, such as "cock". The rude meanings only stay when they are the
+ * usual ones, as for "cripple". The ones about the body come last, so "ride" is not about sex.
  */
 export function harmlessFirst(meanings: Meaning[]): Meaning[] {
+  const [first] = meanings;
   const hasHarmless = (kind: string) => meanings.some((one) => one.kind === kind && one.isRude === false);
-  const shown = meanings.filter((one) => !one.isRude || !hasHarmless(one.kind));
-  const isAboutBody = (one: Meaning) => bodyWords.test(one.text);
+  const shown = meanings.filter((one) => !one.isRude || (first.isRude !== false && !hasHarmless(one.kind)));
+  if (first.isRude) return shown;
   return [...shown.filter((one) => !isAboutBody(one)), ...shown.filter(isAboutBody)];
 }
 
@@ -113,7 +115,8 @@ export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms:
     }
     if (!kind || !/^#\s*[^:*#\s]/.test(line)) continue;
     const text = plainText(line.slice(1));
-    if (text.length > 2) meanings.push({ kind, text, isRude: rudeLabel.test(line) || sexualSlang.test(line) });
+    const isSexualSlang = line.includes('{{slang}}') && bodyWords.test(text);
+    if (text.length > 2) meanings.push({ kind, text, isRude: rudeLabel.test(line) || isSexualSlang });
   }
   return { meanings, forms };
 }
@@ -121,7 +124,8 @@ export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms:
 /** Later senses are rare ones. In its fifth, "would" is "por favor", and that helps nobody. */
 const mostSenses = 3;
 /** "queer" in an old book is "strange", and a rude translation would be worse than none. */
-const rudeSense = /vulgar|offensive|derogatory|slur|slang.*sex|copulate|penis|semen|ejaculat|buttocks|expression of anger/i;
+const rudeSense =
+  /\b(?:vulgar|offensive|derogatory|slur)\b[^|}]*[:)]|(?:slang|informal)\b.*(?:sex|penis|testicle|buttocks)|\|(?:the )?(?:penis|buttocks)[|}]|eject semen|ejaculat|expression of anger/i;
 
 /**
  * Translations from the English Wiktionary, where they look like "* Spanish: {{t+|es|curioso}}".

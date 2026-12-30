@@ -100,6 +100,8 @@ test('the harmless meaning of an old word stands alone', () => {
   assert.equal(read(gay).length, 2, '"can be offensive" is still the usual word');
   const onlyRude = read("== Noun ==\n# {{countable}} {{offensive}} '''Chink''' is an offensive word for an Asian person.");
   assert.deepEqual(onlyRude.map((one) => one.isRude), [true], 'a word that is only rude keeps its warning');
+  const nut = "== Noun ==\n# A '''nut''' is a kind of [[seed]].\n== Verb ==\n# {{intransitive}} {{vulgar}} {{slang}} If a man '''nuts''', he ejaculates.";
+  assert.deepEqual(textOf(nut), ['A nut is a kind of seed.'], 'also when the rude one is a verb');
   const body = 'If you ejaculate, you eject semen from your penis.';
   const both = harmlessFirst([{ kind: 'Verb', text: body }, { kind: 'Verb', text: 'To say abruptly.' }]);
   assert.deepEqual(both.map((one) => one.text), ['To say abruptly.', body]);
@@ -110,6 +112,8 @@ test('a rude translation is left out, also when there is no other', () => {
   const strange = '{{trans-top|strange}}\n* Spanish: {{t|es|extraño}}';
   assert.deepEqual(readTranslations(`===Adjective===\n${slang}\n${strange}`, 'es', 'Adjective'), ['extraño']);
   assert.deepEqual(readTranslations(`===Adjective===\n${slang}\n${strange}`, 'tr', 'Adjective'), []);
+  const condom = '===Noun===\n{{trans-top|flexible sleeve worn on the penis}}\n* Spanish: {{t+|es|condón}}';
+  assert.deepEqual(readTranslations(condom, 'es', 'Noun'), ['condón'], 'an ordinary word is not rude');
 });
 
 test('"stones" does not show the meaning of "stone" twice', async (context) => {
@@ -123,6 +127,15 @@ test('"stones" does not show the meaning of "stone" twice', async (context) => {
   });
   const entry = await lookUp('stones', 'en');
   assert.deepEqual(entry?.meanings.map((one) => one.from), ['plural of stone', 'plural of stone']);
+});
+
+test('a second meaning about sex is not shown beside "bone"', async (context) => {
+  const bone = "== Noun ==\n# '''Bones''' are the hard, white things inside your body.\n== Verb ==\n# When two man '''bone''', they have [[sex]].";
+  context.mock.method(globalThis, 'fetch', async (address: string) =>
+    address.includes('page=bone&') ? Response.json({ parse: { wikitext: bone } }) : new Response(null, { status: 404 }),
+  );
+  const entry = await lookUp('bone', 'en');
+  assert.deepEqual(entry?.meanings.map((one) => one.text), ['Bones are the hard, white things inside your body.']);
 });
 
 test('the language of a page is guessed from small words', () => {

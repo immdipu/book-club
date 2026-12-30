@@ -3,6 +3,7 @@ import {
   harmlessFirst,
   hasTranslationPage,
   howFormed,
+  isAboutBody,
   readSimpleEntry,
   readTranslations,
   simplerForms,
@@ -139,13 +140,12 @@ async function findEntry(text: string, language: string): Promise<Entry | null> 
   }
   for (const spelling of spellings) {
     const entry = await simpleMeaning(spelling);
-    if (!entry || entry.meanings.length > 1) {
-      if (entry) return entry;
-      continue;
-    }
+    if (!entry) continue;
+    const usable = entry.meanings.filter((one) => !isAboutBody(one));
+    if (entry.meanings.length > 1 && usable.length !== 1) return entry;
     // The simple dictionary often knows one meaning only. The full one adds the others.
     const full = await fullMeaning(entry.base, 'en').catch(() => null);
-    const [first] = entry.meanings;
+    const first = usable[0] ?? entry.meanings[0];
     const more = full?.meanings.filter((one) => one.kind === first.kind).map((one) => ({ ...one, from: first.from })) ?? [];
     // The full one does not say what is rude, so this warning stays among the first two.
     const meanings = first.isRude ? [...more.slice(0, 1), first, ...more.slice(1)] : [first, ...more];
