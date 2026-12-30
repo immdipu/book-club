@@ -20,7 +20,7 @@ export function scrollPage(distance: number): boolean {
 
 /** Going back screen by screen, reading goes on at the end of the page before. */
 export function turnBack() {
-  currentPanel?.previousElementSibling?.scrollTo(0, 1e6);
+  currentPanel?.previousElementSibling?.scrollTo({ top: 1e6 });
   turnTo(get().page - 1);
 }
 

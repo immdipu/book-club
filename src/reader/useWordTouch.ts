@@ -84,7 +84,7 @@ export function useWordTouch(page: number, findWord: (x: number, y: number, isHo
       const { asked, held, barsShown, look } = get();
       // A zoomed page has hardly any empty places, so its top and bottom edge bring the bars back.
       const isAtEdge = event.clientY < 56 || event.clientY > innerHeight - 56;
-      const wantsBars = isAtEdge && !barsShown && look.zoom > 1;
+      const wantsBars = isAtEdge && !barsShown && look.view === 'page' && look.zoom > 1;
       if (word >= 0 && !wantsBars) {
         set({ asked: { page, word }, held: null });
         if (held) showFinger(null);
