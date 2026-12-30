@@ -1,0 +1,139 @@
+<!doctype html>
+<!--
+  A pretend Free4Talk room for testing. Every person is one locked frame, with the same sandbox as the real site.
+  Messages go through this page the way Free4Talk passes them on: copied as JSON, late, and UDP may get lost.
+    /room                 three people (phone, laptop, phone)
+    /room?people=ana,minh&size=laptop&delay=400&speed=60   slow line: 400 ms late, 60 KB per second
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Test room</title>
+    <style>
+      body { margin: 0; min-height: 100vh; background: #20262d; color: #dde5ea; font: 14px system-ui; }
+      nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 14px; }
+      button { font: inherit; padding: 5px 10px; border: 0; border-radius: 7px; background: #3a444e; color: #fff; cursor: pointer; }
+      main { display: flex; flex-wrap: wrap; gap: 14px; padding: 0 14px 14px; align-items: flex-start; }
+      figure { margin: 0; }
+      figcaption { display: flex; gap: 6px; align-items: center; margin-bottom: 6px; }
+      figcaption b { margin-right: auto; }
+      iframe { display: block; border: 0; border-radius: 10px; background: #fff; }
+      .bare nav, .bare figcaption { display: none; }
+      .bare main { padding: 0; gap: 0; }
+      .bare iframe { border-radius: 0; width: 100vw !important; height: 100vh !important; }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <b>Test room</b>
+      <span id="add"></span>
+      <span id="traffic"></span>
+    </nav>
+    <main></main>
+    <script>
+      const query = new URL(location.href).searchParams;
+      const everyone = ['ana', 'minh', 'yusuf', 'priya', 'leo', 'kim'];
+      const sizes = { phone: [375, 680], laptop: [960, 640], small: [260, 180] };
+      const delay = Number(query.get('delay') ?? 40);
+      const speed = Number(query.get('speed') ?? 0) * 1024;
+      const lossOfUdp = 0.2;
+      // The app gets a different site name than the room, as on Free4Talk, so its storage is third-party.
+      const other = location.hostname === 'localhost' ? '127.0.0.1' : 'localhost';
+      const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
+      const appHost = isLocal ? `${location.protocol}//${other}:${location.port}` : location.origin;
+      const people = new Map();
+      let traffic = 0;
+      let freeAt = 0;
+      window.log = [];
+
+      const post = (person, message) => person.frame.contentWindow?.postMessage(message, appHost);
+      const list = () => [...people.values()].filter((one) => one.ready).map(({ id, role }) => ({ id, role }));
+      const tellEveryone = () => people.forEach((one) => one.ready && post(one, { cmd: 'PARTICIPANT_LIST', data: list() }));
+
+      function join(id, size) {
+        if (people.has(id)) return;
+        const role = people.size === 0 && !window.hadOwner ? 'OWNER' : 'GUEST';
+        window.hadOwner = true;
+        const [width, height] = sizes[size] ?? sizes.phone;
+        const figure = document.createElement('figure');
+        figure.innerHTML = `<figcaption><b>${id} (${role})</b><button data-do="mini">Minimize</button><button data-do="size">Phone / laptop</button><button data-do="leave">Leave</button></figcaption>`;
+        const frame = document.createElement('iframe');
+        frame.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+        frame.setAttribute('allow', '');
+        frame.referrerPolicy = 'no-referrer';
+        frame.name = id;
+        frame.style.cssText = `width:${width}px;height:${height}px`;
+        frame.src = `${appHost}/index.html?t=${Date.now()}`;
+        figure.append(frame);
+        document.querySelector('main').append(figure);
+        const person = { id, role, frame, figure, size, ready: false, mode: 'NORMAL' };
+        people.set(id, person);
+        figure.addEventListener('click', (event) => {
+          const action = event.target.dataset?.do;
+          if (action === 'leave') leave(id);
+          if (action === 'mini') minimize(id);
+          if (action === 'size') resize(person, person.size === 'phone' ? 'laptop' : 'phone');
+        });
+      }
+      function resize(person, size) {
+        person.size = size;
+        person.frame.style.width = `${sizes[size][0]}px`;
+        person.frame.style.height = `${sizes[size][1]}px`;
+      }
+      function minimize(id) {
+        const person = people.get(id);
+        person.mode = person.mode === 'NORMAL' ? 'MINIMIZED' : 'NORMAL';
+        const [width, height] = person.mode === 'MINIMIZED' ? sizes.small : sizes[person.size];
+        person.frame.style.width = `${width}px`;
+        person.frame.style.height = `${height}px`;
+        post(person, { cmd: 'DISPLAY_MODE', data: person.mode });
+      }
+      function leave(id) {
+        people.get(id)?.figure.remove();
+        people.delete(id);
+        tellEveryone();
+      }
+
+      window.addEventListener('message', (event) => {
+        const person = [...people.values()].find((one) => one.frame.contentWindow === event.source);
+        if (!person || !event.data) return;
+        const { cmd, to, data, protocol } = event.data;
+        if (cmd === 'READY' && !person.ready) {
+          person.ready = true;
+          post(person, { cmd: 'ME', data: { id: person.id, role: person.role } });
+          post(person, { cmd: 'PARTICIPANT_LIST', data: list() });
+          post(person, { cmd: 'DISPLAY_MODE', data: person.mode });
+          post(person, { cmd: 'READY' });
+          tellEveryone();
+        }
+        if (cmd !== 'MESSAGE') return;
+        const wire = JSON.stringify(data);
+        for (const id of String(to).split('|')) {
+          if (protocol === 'UDP' && Math.random() < lossOfUdp) continue;
+          traffic += wire.length;
+          window.log.push({ from: person.id, to: id, type: data?.type, size: wire.length, protocol });
+          const now = performance.now();
+          freeAt = Math.max(freeAt, now) + (speed ? (wire.length / speed) * 1000 : 0);
+          setTimeout(() => {
+            const receiver = people.get(id);
+            if (receiver?.ready) post(receiver, { cmd: 'MESSAGE', from: person.id, data: JSON.parse(wire) });
+          }, freeAt - now + delay);
+        }
+        document.querySelector('#traffic').textContent = `${Math.round(traffic / 1024)} KB sent`;
+      });
+
+      for (const id of everyone) {
+        const button = document.createElement('button');
+        button.textContent = `+ ${id}`;
+        button.onclick = () => join(id, 'phone');
+        document.querySelector('#add').append(button, ' ');
+      }
+      if (query.has('bare')) document.body.classList.add('bare');
+      window.room = { join, leave, minimize, people };
+      const start = (query.get('people') ?? 'ana,minh,yusuf').split(',').filter(Boolean);
+      const size = query.get('size');
+      start.forEach((id, place) => join(id, size ?? (place === 1 ? 'laptop' : 'phone')));
+    </script>
+  </body>
+</html>

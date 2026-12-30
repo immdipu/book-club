@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- Stands in for Free4Talk's profile page in the test room. Reads the same address parameters. -->
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; background: transparent; }
+  div { box-sizing: border-box; }
+</style>
+<body></body>
+<script>
+  const query = new URL(location.href).searchParams;
+  const people = {
+    ana: ['Ana Souza', 'A', '#7a4bd1'],
+    minh: ['Minh Trần', 'M', '#c2410c'],
+    yusuf: ['Yusuf Demir', 'Y', '#0f766e'],
+    priya: ['Priya', 'P', '#be185d'],
+    leo: ['Leonardo Bianchi-Ferrari', 'L', '#1d4ed8'],
+    kim: ['김서연', '김', '#4d7c0f'],
+  };
+  const [name, letter, color] = people[query.get('id')] ?? ['Guest', 'G', '#555'];
+  const box = document.createElement('div');
+  if (query.get('type') === 'avatar') {
+    box.textContent = letter;
+    box.style.cssText = `background:${color};color:#fff;font:600 13px system-ui;display:grid;place-items:center;border-radius:0`;
+  } else {
+    box.textContent = name;
+  }
+  for (const [key, value] of query) if (value && key in box.style) box.style[key] = value;
+  setTimeout(() => document.body.append(box), 100);
+</script>

@@ -1,0 +1,145 @@
+import { FileUp, X } from 'lucide-react';
+import { useRef, type ReactNode } from 'react';
+import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
+import type { SavedBook } from '../book/library.ts';
+import { forgetBook, openFile, openFree, openSaved } from '../reading.ts';
+import { canJoin, joinTable, startReading } from '../room/together.ts';
+import { useApp } from '../state.ts';
+import { Avatar, inkOf } from '../ui/Profile.tsx';
+
+export function Home() {
+  const library = useApp((state) => state.library);
+  const canKeepBooks = useApp((state) => state.canKeepBooks);
+  const people = useApp((state) => state.people);
+  const ink = useApp((state) => state.ink);
+
+  return (
+    <main className="home">
+      <section className="home-start">
+        <div className="home-top">
+          <span className="wordmark">Same Page</span>
+          <span className="faces">
+            {people.slice(0, 6).map((person) => (
+              <Avatar key={person.id} id={person.id} size={28} />
+            ))}
+          </span>
+        </div>
+        <h1 style={{ ['--stroke' as string]: inkOf(ink) }}>
+          <span>Open a book,</span>
+          <br />
+          <span>read it together</span>
+        </h1>
+        <NowReading />
+        <OpenButton />
+        <p className="home-note">Everyone in the room sees the page you are on. Only share PDFs you’re allowed to share.</p>
+      </section>
+
+      <div className="shelves">
+        {library.length > 0 && (
+          <Shelf title="Your books" note={canKeepBooks ? 'Kept in this browser, on this device.' : undefined}>
+            {library.map((book) => (
+              <SavedCover key={book.key} book={book} />
+            ))}
+          </Shelf>
+        )}
+        <Shelf title="Free books">
+          {freeBooks.map((book) => (
+            <button key={book.id} className="book" onClick={() => void startReading(() => openFree(book.id))}>
+              <Cover src={freeBookCover(book.id)} title={book.title} />
+              <span className="book-title">{book.title}</span>
+              <span className="book-note">{book.level}</span>
+            </button>
+          ))}
+        </Shelf>
+      </div>
+    </main>
+  );
+}
+
+function OpenButton() {
+  const input = useRef<HTMLInputElement>(null);
+  return (
+    <>
+      <button className="primary big" onClick={() => input.current?.click()}>
+        <FileUp size={22} aria-hidden="true" />
+        Open a PDF
+      </button>
+      <input
+        ref={input}
+        type="file"
+        accept="application/pdf,.pdf"
+        hidden
+        onChange={(event) => {
+          const file = event.target.files?.[0];
+          event.target.value = '';
+          if (file) void startReading(() => openFile(file));
+        }}
+      />
+    </>
+  );
+}
+
+/** The room is reading, but I went back to the books. */
+function NowReading() {
+  const table = useApp((state) => state.table);
+  const others = useApp((state) => state.others);
+  const isOpen = useApp(canJoin);
+  const book = table?.book;
+  if (!book || !isOpen) return null;
+  const readers = Object.keys(others).filter((id) => others[id].book === book.id);
+  if (readers.length === 0) return null;
+  return (
+    <button className="now-reading" onClick={() => void joinTable()}>
+      <span className="faces">
+        {readers.slice(0, 4).map((id) => (
+          <Avatar key={id} id={id} size={32} />
+        ))}
+      </span>
+      <span className="now-reading-text">
+        <b>{book.title}</b>
+        <span>Go back to the room’s book</span>
+      </span>
+    </button>
+  );
+}
+
+function Shelf({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
+  return (
+    <section className="shelf">
+      <h2>{title}</h2>
+      {note && <p className="shelf-note">{note}</p>}
+      <div className="shelf-books">{children}</div>
+    </section>
+  );
+}
+
+function Cover({ src, title, progress }: { src: string; title: string; progress?: number }) {
+  return (
+    <span className="cover">
+      {src ? <img src={src} alt="" loading="lazy" draggable={false} /> : <span className="cover-blank">{title}</span>}
+      {progress !== undefined && progress > 0 && (
+        <span className="cover-progress">
+          <span style={{ width: `${Math.max(4, progress * 100)}%` }} />
+        </span>
+      )}
+    </span>
+  );
+}
+
+function SavedCover({ book }: { book: SavedBook }) {
+  const progress = book.pageCount > 1 ? book.page / (book.pageCount - 1) : 1;
+  return (
+    <div className="book-slot">
+      <button className="book" onClick={() => void startReading(() => openSaved(book.key))}>
+        <Cover src={book.cover} title={book.title} progress={progress} />
+        <span className="book-title">{book.title}</span>
+        <span className="book-note">
+          Page {book.page + 1} of {book.pageCount}
+        </span>
+      </button>
+      <button className="book-remove" aria-label={`Remove ${book.title} from this device`} onClick={() => void forgetBook(book.key)}>
+        <X size={16} aria-hidden="true" />
+      </button>
+    </div>
+  );
+}

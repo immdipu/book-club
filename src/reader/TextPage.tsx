@@ -1,0 +1,148 @@
+import { memo, useEffect, useMemo, useRef, useState } from 'react';
+import { isCutByLineEnd, type PageText } from '../book/pageText.ts';
+import { useApp, type OpenBook } from '../state.ts';
+import { Avatar, inkOf } from '../ui/Profile.tsx';
+import { Ribbon } from './Ribbon.tsx';
+import { usePageText } from './usePageText.ts';
+import { useWordTouch } from './useWordTouch.ts';
+
+/** Shows the words of a page as large, flowing text that fits any screen. */
+export function TextPage({ book, page }: { book: OpenBook; page: number }) {
+  const text = usePageText(book, page);
+  const letters = useApp((state) => state.look.letters);
+  const textSize = useApp((state) => state.look.textSize);
+
+  const surface = useWordTouch(page, (clientX, clientY, isHolding) => {
+    const direct = wordUnder(clientX, clientY);
+    if (direct >= 0 || !isHolding) return direct;
+    // Between two lines or past the end of a line, the highlighter keeps the closest word.
+    for (const offset of [-14, 14, -28, 28]) {
+      const near = wordUnder(clientX, clientY + offset);
+      if (near >= 0) return near;
+    }
+    return -1;
+  });
+
+  const hasWords = text !== null && text.paragraphs.some((one) => one.kind !== 'page number');
+  return (
+    <div className="text-page" ref={surface}>
+      <article className={`flow letters-${letters}`} style={{ fontSize: textSize }} dir="auto">
+        <Ribbon page={page} />
+        {hasWords && <Paragraphs text={text} page={page} />}
+        {text !== null && !hasWords && <OnlyPicture book={book} page={page} />}
+      </article>
+    </div>
+  );
+}
+
+function wordUnder(x: number, y: number): number {
+  const element = document.elementFromPoint(x, y);
+  const word = element?.closest<HTMLElement>('[data-word]')?.dataset.word;
+  return word === undefined ? -1 : Number(word);
+}
+
+function Paragraphs({ text, page }: { text: PageText; page: number }) {
+  const marks = useApp((state) => state.marks);
+  const fingers = useApp((state) => state.fingers);
+  const others = useApp((state) => state.others);
+  const held = useApp((state) => state.held);
+  const asked = useApp((state) => state.asked);
+  const myInk = useApp((state) => state.ink);
+
+  const colors = useMemo(() => {
+    const byWord = new Map<number, number>();
+    const paint = (from: number, to: number, ink: number) => {
+      for (let word = from; word <= Math.min(to, text.words.length - 1); word += 1) byWord.set(word, ink);
+    };
+    for (const mark of marks) if (mark.page === page) paint(mark.from, mark.to, mark.ink);
+    for (const [id, finger] of Object.entries(fingers)) {
+      if (finger.page === page) paint(finger.from, finger.to, others[id]?.ink ?? 0);
+    }
+    if (held?.page === page) paint(held.from, held.to, myInk);
+    return byWord;
+  }, [marks, fingers, others, held, myInk, page, text]);
+
+  const faces = useMemo(() => {
+    const byWord = new Map<number, string>();
+    for (const [id, finger] of Object.entries(fingers)) if (finger.page === page) byWord.set(finger.from, id);
+    return byWord;
+  }, [fingers, page]);
+
+  const askedWord = asked?.page === page ? asked.word : -1;
+  return text.paragraphs
+    .filter((one) => one.kind !== 'page number')
+    .map((one) => {
+      const words = [];
+      for (let index = one.from; index <= one.to; index += 1) {
+        const isCut = isCutByLineEnd(text.words, index) && index < one.to;
+        const word = text.words[index];
+        words.push(
+          <FlowWord
+            key={index}
+            index={index}
+            text={isCut ? word.text.slice(0, -1) : word.text}
+            space={!isCut && !word.glued && index < one.to}
+            ink={colors.get(index)}
+            isAsked={index === askedWord}
+            face={faces.get(index)}
+          />,
+        );
+      }
+      return one.kind === 'heading' ? (
+        <h2 key={one.from}>{words}</h2>
+      ) : (
+        <p key={one.from} dir="auto">
+          {words}
+        </p>
+      );
+    });
+}
+
+type FlowWordProps = { index: number; text: string; space: boolean; ink?: number; isAsked: boolean; face?: string };
+
+const FlowWord = memo(function FlowWord({ index, text, space, ink, isAsked, face }: FlowWordProps) {
+  const element = useRef<HTMLSpanElement>(null);
+  // When someone points at a line that is off the screen, bring it into view.
+  useEffect(() => {
+    if (face) element.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, [face]);
+  return (
+    <span
+      ref={element}
+      data-word={index}
+      className={`${ink === undefined ? '' : 'inked'} ${isAsked ? 'asked' : ''}`}
+      style={ink === undefined ? undefined : { ['--stroke' as string]: inkOf(ink) }}
+    >
+      {face && (
+        <span className="flow-face">
+          <Avatar id={face} size={20} />
+        </span>
+      )}
+      {space ? `${text} ` : text}
+    </span>
+  );
+});
+
+function OnlyPicture({ book, page }: { book: OpenBook; page: number }) {
+  const [address, setAddress] = useState('');
+  useEffect(() => {
+    let made = '';
+    let isCurrent = true;
+    const show = async () => {
+      if (book.pages.kind === 'sent') return book.pages.remote.picture(page);
+      made = URL.createObjectURL(await book.pages.pdf.picture(page, 1200, 0.8));
+      return made;
+    };
+    show().then((ready) => isCurrent && setAddress(ready), () => {});
+    return () => {
+      isCurrent = false;
+      if (made) URL.revokeObjectURL(made);
+    };
+  }, [book, page]);
+  return (
+    <figure className="only-picture">
+      <figcaption>This page is a picture, so its words can’t be made larger.</figcaption>
+      {address && <img src={address} alt="" draggable={false} />}
+    </figure>
+  );
+}

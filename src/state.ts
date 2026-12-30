@@ -1,0 +1,141 @@
+import { create } from 'zustand';
+import type { SavedBook, SavedWord } from './book/library.ts';
+import type { Chapter, Pdf } from './book/pdf.ts';
+import type { Person } from './room/free4talk.ts';
+import type { Finger, Here, Mark, Table } from './room/messages.ts';
+import type { RemotePages } from './room/pageSharing.ts';
+
+export type OpenBook = {
+  key: string;
+  title: string;
+  author: string;
+  pageCount: number;
+  /** Size of a usual page, in points. */
+  width: number;
+  height: number;
+  chapters: Chapter[];
+  free: string | null;
+  /** The PDF itself when this device has it, otherwise the pages someone else sends. */
+  pages: { kind: 'here'; pdf: Pdf } | { kind: 'sent'; remote: RemotePages };
+};
+
+export type Theme = 'white' | 'sepia' | 'night';
+
+export type Look = {
+  view: 'page' | 'text';
+  theme: Theme;
+  letters: 'book' | 'clear';
+  textSize: number;
+  zoom: number;
+};
+
+export type Notice = { text: string; person?: string; key: number };
+
+export type PasswordQuestion = { title: string; wrong: boolean; answer: (password: string | null) => void };
+
+export type SwapQuestion = { title: string; current: string; canSwap: boolean; answer: (choice: 'everyone' | 'me' | null) => void };
+
+export type Sheet = 'contents' | 'look' | 'people' | null;
+
+export type State = {
+  // The room
+  me: Person | null;
+  people: Person[];
+  minimized: boolean;
+  roomReady: boolean;
+  others: Record<string, Here>;
+  table: Table | null;
+  /** The book on the table that I chose to walk away from, so I am not pulled back in. */
+  leftBook: string | null;
+
+  // My reading
+  book: OpenBook | null;
+  opening: string | null;
+  together: boolean;
+  page: number;
+  following: boolean;
+  handUp: boolean;
+  ink: number;
+  marks: Mark[];
+  bookmarks: number[];
+  words: SavedWord[];
+  fingers: Record<string, Finger>;
+
+  // The screen
+  look: Look;
+  barsShown: boolean;
+  sheet: Sheet;
+  /** The words I am holding with my highlighter right now. */
+  held: { page: number; from: number; to: number; done: boolean } | null;
+  /** The word whose meaning is open. */
+  asked: { page: number; word: number } | null;
+  notice: Notice | null;
+  passwordQuestion: PasswordQuestion | null;
+  swapQuestion: SwapQuestion | null;
+  library: SavedBook[];
+  canKeepBooks: boolean;
+};
+
+const usualLook: Look = { view: 'page', theme: 'white', letters: 'book', textSize: 21, zoom: 1 };
+
+function readLook(): Look {
+  try {
+    return { ...usualLook, ...JSON.parse(localStorage.getItem('look') ?? '{}'), zoom: 1 };
+  } catch {
+    return usualLook;
+  }
+}
+
+export const useApp = create<State>()(() => ({
+  me: null,
+  people: [],
+  minimized: false,
+  roomReady: false,
+  others: {},
+  table: null,
+  leftBook: null,
+  book: null,
+  opening: null,
+  together: false,
+  page: 0,
+  following: true,
+  handUp: false,
+  ink: 0,
+  marks: [],
+  bookmarks: [],
+  words: [],
+  fingers: {},
+  look: readLook(),
+  barsShown: true,
+  sheet: null,
+  held: null,
+  asked: null,
+  notice: null,
+  passwordQuestion: null,
+  swapQuestion: null,
+  library: [],
+  canKeepBooks: true,
+}));
+
+export const get = useApp.getState;
+export const set = useApp.setState;
+
+export function changeLook(change: Partial<Look>) {
+  const look = { ...get().look, ...change };
+  set({ look });
+  try {
+    localStorage.setItem('look', JSON.stringify(look));
+  } catch {
+    // The look still applies until the app closes.
+  }
+}
+
+let noticeNumber = 0;
+let noticeTimer: ReturnType<typeof setTimeout>;
+
+export function showNotice(text: string, person?: string) {
+  noticeNumber += 1;
+  set({ notice: { text, person, key: noticeNumber } });
+  clearTimeout(noticeTimer);
+  noticeTimer = setTimeout(() => set({ notice: null }), 4500);
+}

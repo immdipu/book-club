@@ -1,0 +1,212 @@
+import { Highlighter, UsersRound, Volume2, X } from 'lucide-react';
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
+import { isCutByLineEnd, textBetween, wholeWord, type PageText } from '../book/pageText.ts';
+import { pageText, rememberWord } from '../reading.ts';
+import { addMark, removeMark, showFinger } from '../room/together.ts';
+import { set, showNotice, useApp } from '../state.ts';
+import { DictionaryOffline, lookUp, translate, type Entry } from '../words/dictionary.ts';
+import { chooseLanguage, guessLanguage, languages, myLanguage } from '../words/languages.ts';
+import { canSpeak, speak } from '../words/speech.ts';
+import { cleanWord } from '../words/wikitext.ts';
+
+/** Finds a place for the card that leaves the word itself visible. */
+function usePlace() {
+  const card = useRef<HTMLElement>(null);
+  const [place, setPlace] = useState<{ className: string; style?: CSSProperties }>({ className: '' });
+  useLayoutEffect(() => {
+    const reader = card.current?.closest('.reader')?.getBoundingClientRect();
+    const word = document.querySelector('.panel:not([inert]) :is(.asked-word, .asked)')?.getBoundingClientRect();
+    if (!reader || !word) return;
+    const paper = document.querySelector('.panel:not([inert]) :is(.paper, .flow)')?.getBoundingClientRect();
+    const roomBeside = paper ? reader.right - paper.right : 0;
+    if (roomBeside >= 300) {
+      const top = Math.min(Math.max(word.top - reader.top - 24, 70), reader.height - 380);
+      setPlace({ className: 'beside', style: { left: paper!.right - reader.left + 14, width: Math.min(roomBeside - 28, 360), top: Math.max(70, top) } });
+      return;
+    }
+    const isLow = word.bottom - reader.top > reader.height * 0.5;
+    setPlace({ className: isLow ? 'at-top' : '' });
+  }, []);
+  return { card, place };
+}
+
+type Answer = Entry | 'none' | 'offline' | null;
+
+export function WordCard() {
+  const asked = useApp((state) => state.asked);
+  const book = useApp((state) => state.book);
+  const [text, setText] = useState<PageText | null>(null);
+
+  useEffect(() => {
+    if (!asked || !book) return setText(null);
+    let isCurrent = true;
+    void pageText(book, asked.page).then((loaded) => isCurrent && setText(loaded));
+    return () => {
+      isCurrent = false;
+    };
+  }, [asked, book]);
+
+  if (!asked || !text || !text.words[asked.word]) return null;
+  const word = cleanWord(wholeWord(text.words, asked.word));
+  if (!word) return null;
+  return <Meaning key={`${asked.page}-${asked.word}`} word={word} page={asked.page} index={asked.word} text={text} />;
+}
+
+function Meaning({ word, page, index, text }: { word: string; page: number; index: number; text: PageText }) {
+  const [answer, setAnswer] = useState<Answer>(null);
+  const [language, setLanguage] = useState(myLanguage);
+  const [translations, setTranslations] = useState<string[] | null>(null);
+  const hasCompany = useApp((state) => state.together && state.people.length > 1);
+  const mark = useApp((state) =>
+    state.marks.find((one) => one.page === page && index >= one.from && index <= one.to && (one.by === null || one.by === state.me?.id)),
+  );
+  const bookLanguage = guessLanguage(text.words.map((one) => one.text));
+
+  useEffect(() => {
+    let isCurrent = true;
+    lookUp(word, bookLanguage).then(
+      (entry) => {
+        if (!isCurrent) return;
+        setAnswer(entry ?? 'none');
+        if (entry) void rememberWord(entry.word, page, index);
+      },
+      (error) => isCurrent && setAnswer(error instanceof DictionaryOffline ? 'offline' : 'none'),
+    );
+    return () => {
+      isCurrent = false;
+    };
+  }, [word, bookLanguage, page, index]);
+
+  const entry = answer && typeof answer === 'object' ? answer : null;
+  useEffect(() => {
+    setTranslations(null);
+    if (!entry || entry.language !== 'en' || !language) return;
+    let isCurrent = true;
+    translate(entry.word, language).then(
+      (found) => isCurrent && setTranslations(found),
+      () => isCurrent && setTranslations([]),
+    );
+    return () => {
+      isCurrent = false;
+    };
+  }, [entry, language]);
+
+  const { card, place } = usePlace();
+  const lastPart = isCutByLineEnd(text.words, index) ? index + 1 : index;
+  const showEveryone = () => {
+    const finger = { page, from: index, to: lastPart, done: true };
+    showFinger(finger);
+    set({ held: finger, asked: null });
+    showNotice('Everyone can see this word now.');
+  };
+
+  return (
+    <section ref={card} className={`word-card ${place.className}`} style={place.style} aria-label={`Meaning of ${word}`}>
+      <header>
+        <h2>{entry?.word ?? word}</h2>
+        {canSpeak() && (
+          <button className="icon" aria-label={`Hear ${word}`} onClick={() => speak(word, bookLanguage)}>
+            <Volume2 size={21} aria-hidden="true" />
+          </button>
+        )}
+        <button className="icon close" aria-label="Close" onClick={() => set({ asked: null })}>
+          <X size={20} aria-hidden="true" />
+        </button>
+      </header>
+
+      <div className="meanings" aria-live="polite">
+        {answer === null && <Waiting />}
+        {answer === 'none' && <p className="no-meaning">No meaning found for this word.{hasCompany ? ' Ask the room about it.' : ''}</p>}
+        {answer === 'offline' && <p className="no-meaning">The dictionary can’t be reached right now.{hasCompany ? ' Ask the room about it.' : ''}</p>}
+        {entry && <Meanings entry={entry} />}
+      </div>
+
+      {entry?.language === 'en' && (
+        <label className="translation">
+          <select
+            value={language}
+            aria-label="My language"
+            onChange={(event) => {
+              chooseLanguage(event.target.value);
+              setLanguage(event.target.value);
+            }}
+          >
+            <option value="">My language</option>
+            {languages.map((one) => (
+              <option key={one.code} value={one.code}>
+                {one.name}
+              </option>
+            ))}
+          </select>
+          {language && (
+            <b dir="auto">
+              {translations === null && '…'}
+              {translations?.length === 0 && 'No translation'}
+              {translations && translations.join(', ')}
+            </b>
+          )}
+        </label>
+      )}
+
+      <footer>
+        {mark ? (
+          <button
+            onClick={() => {
+              removeMark(mark.id);
+              set({ asked: null });
+            }}
+          >
+            <X size={17} aria-hidden="true" />
+            Remove highlight
+          </button>
+        ) : (
+          <button
+            onClick={() => {
+              addMark(page, index, lastPart, textBetween(text.words, index, lastPart));
+              set({ asked: null });
+            }}
+          >
+            <Highlighter size={17} aria-hidden="true" />
+            Highlight
+          </button>
+        )}
+        {hasCompany && (
+          <button onClick={showEveryone}>
+            <UsersRound size={17} aria-hidden="true" />
+            Show everyone
+          </button>
+        )}
+        {entry && <small>From Wiktionary</small>}
+      </footer>
+    </section>
+  );
+}
+
+function Meanings({ entry }: { entry: Entry }) {
+  const [isLong, setLong] = useState(false);
+  const shown = isLong ? entry.meanings.slice(0, 12) : entry.meanings.slice(0, 2);
+  return (
+    <>
+      <ul>
+        {shown.map((meaning, place) => (
+          <li key={place}>
+            {meaning.kind !== shown[place - 1]?.kind && <i>{meaning.kind.toLowerCase()}</i>}
+            {meaning.text}
+          </li>
+        ))}
+      </ul>
+      {!isLong && entry.meanings.length > 2 && (
+        <button className="more" onClick={() => setLong(true)}>
+          More meanings
+        </button>
+      )}
+    </>
+  );
+}
+
+const Waiting = () => (
+  <div className="waiting" aria-label="Looking up the word">
+    <span />
+    <span />
+  </div>
+);

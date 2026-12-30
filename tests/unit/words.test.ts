@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { guessLanguage } from '../../src/words/languages.ts';
+import { baseWord, cleanWord, plainText, readSimpleEntry, readTranslations, simplerForms } from '../../src/words/wikitext.ts';
+
+test('wiki markup becomes plain words', () => {
+  assert.equal(plainText("If '''curious''', it is [[strange]] or [[unusual|odd]].<ref>x</ref> {{sense|a {{b}}}}"), 'If curious, it is strange or odd.');
+});
+
+test('meanings are read from Simple English Wiktionary', () => {
+  const { meanings } = readSimpleEntry(
+    "=== Pronunciation ===\n* {{IPA|x}}\n== Adjective ==\n{{adj}}\n# If someone is '''curious''', they ask a lot.\n#: ''an example''\n# It is [[strange]].\n=== Related words ===\n* [[curio]]",
+  );
+  assert.deepEqual(meanings, [
+    { kind: 'Adjective', text: 'If curious, they ask a lot.' },
+    { kind: 'Adjective', text: 'It is strange.' },
+  ].map((one, index) => (index === 0 ? { ...one, text: 'If someone is curious, they ask a lot.' } : one)));
+});
+
+test('forms lead to their base word', () => {
+  assert.equal(baseWord("# The {{plural of|rabbit}}"), 'rabbit');
+  assert.equal(baseWord("# ''The plural form of '''[[rabbit]]'''''"), 'rabbit');
+  assert.equal(baseWord('# {{past tense of|lang=en|go}}'), 'go');
+  assert.equal(baseWord('# A small animal.'), null);
+  assert.ok(simplerForms('stopped').includes('stop'));
+  assert.ok(simplerForms('carried').includes('carry'));
+  assert.ok(simplerForms('making').includes('make'));
+});
+
+test('translations are found by language code', () => {
+  const page = '* Spanish: {{t+|es|curioso|m}}, {{t|es|raro}}\n* Vietnamese: {{t+|vi|tò mò}}\n*: Mandarin: {{t+|cmn|好奇|tr=hàoqí}}';
+  assert.deepEqual(readTranslations(page, 'es'), ['curioso', 'raro']);
+  assert.deepEqual(readTranslations(page, 'cmn'), ['好奇']);
+  assert.deepEqual(readTranslations(page, 'fr'), []);
+});
+
+test('words lose the quotes and commas around them', () => {
+  assert.equal(cleanWord('“Oh,'), 'Oh');
+  assert.equal(cleanWord('don’t!”'), "don't");
+  assert.equal(cleanWord('—'), '');
+});
+
+test('the language of a page is guessed from small words', () => {
+  assert.equal(guessLanguage('It was the best of the times and he was with the king'.split(' ')), 'en');
+  assert.equal(guessLanguage('El hombre que vive con los perros y las aves del rey'.split(' ')), 'es');
+  assert.equal(guessLanguage(['快乐', '王子', '的', '雕像']), 'zh');
+});

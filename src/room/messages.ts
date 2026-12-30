@@ -1,0 +1,183 @@
+// What people's apps say to each other, and the checks on everything that arrives.
+import { unpackPageText, type PageText } from '../book/pageText.ts';
+import type { Chapter } from '../book/pdf.ts';
+
+export type SharedBook = {
+  /** New for every time a book is put on the table. */
+  id: string;
+  key: string;
+  title: string;
+  author: string;
+  pageCount: number;
+  /** Size of a usual page, in points. */
+  width: number;
+  height: number;
+  /** Which free book this is, or null for somebody's own PDF. */
+  free: string | null;
+  chapters: Chapter[];
+};
+
+/** The one book the room is reading. The highest turn number wins, so everyone ends up with the same table. */
+export type Table = {
+  turn: number;
+  book: SharedBook | null;
+  /** Who opened the book. Their device has the pages. */
+  holder: string;
+  /** Whose turn it is to read aloud. Everyone follows this person. */
+  reader: string;
+};
+
+/** Where one person is. */
+export type Here = {
+  book: string | null;
+  page: number;
+  following: boolean;
+  handUp: boolean;
+  ink: number;
+  /** The turn number of the table they know, so an old one can be corrected. */
+  turn: number;
+};
+
+export type Mark = { id: string; page: number; from: number; to: number; ink: number; by: string | null; text: string };
+
+export type Finger = { page: number; from: number; to: number; done: boolean };
+
+export type Message =
+  | { type: 'hello' }
+  | { type: 'here'; here: Here }
+  | { type: 'table'; table: Table }
+  | { type: 'want'; book: string; page: number; soon: boolean }
+  | { type: 'text'; book: string; page: number; text: PageText }
+  | { type: 'picture'; book: string; page: number; format: 'webp' | 'jpeg'; part: number; parts: number; data: string }
+  | { type: 'finger'; book: string; finger: Finger | null }
+  | { type: 'marks'; book: string; marks: Mark[] }
+  | { type: 'unmark'; book: string; id: string };
+
+export const inkCount = 8;
+export const mostPages = 20_000;
+
+type Loose = Record<string, unknown>;
+
+const isObject = (value: unknown): value is Loose => typeof value === 'object' && value !== null && !Array.isArray(value);
+const isText = (value: unknown, longest: number): value is string => typeof value === 'string' && value.length <= longest;
+const isCount = (value: unknown, most: number): value is number =>
+  typeof value === 'number' && Number.isInteger(value) && value >= 0 && value <= most;
+const isSize = (value: unknown): value is number => typeof value === 'number' && value > 0 && value < 100_000;
+
+function readChapters(value: unknown): Chapter[] {
+  if (!Array.isArray(value)) return [];
+  return value
+    .slice(0, 400)
+    .filter((one) => isObject(one) && isText(one.title, 300) && isCount(one.page, mostPages) && isCount(one.depth, 5))
+    .map((one) => ({ title: one.title, page: one.page, depth: one.depth }));
+}
+
+function readBook(value: unknown): SharedBook | null {
+  if (!isObject(value)) return null;
+  const { id, key, title, author, pageCount, width, height, free } = value;
+  if (!isText(id, 60) || !isText(key, 200) || !isText(title, 400) || !isText(author, 400)) return null;
+  if (!isCount(pageCount, mostPages) || pageCount === 0 || !isSize(width) || !isSize(height)) return null;
+  if (free !== null && !isText(free, 40)) return null;
+  return { id, key, title, author, pageCount, width, height, free, chapters: readChapters(value.chapters) };
+}
+
+function readMark(value: unknown): Mark | null {
+  if (!isObject(value)) return null;
+  const { id, page, from, to, ink, by, text } = value;
+  if (!isText(id, 60) || !isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
+  if (!isCount(ink, inkCount - 1) || (by !== null && !isText(by, 200)) || !isText(text, 2000)) return null;
+  return { id, page, from, to, ink, by, text };
+}
+
+/** Reads a message from someone else's app. Anything unexpected becomes null and is ignored. */
+export function readMessage(data: unknown): Message | null {
+  if (!isObject(data)) return null;
+  switch (data.type) {
+    case 'hello':
+      return { type: 'hello' };
+    case 'here': {
+      if (!isObject(data.here)) return null;
+      const { book, page, following, handUp, ink, turn } = data.here;
+      if (book !== null && !isText(book, 60)) return null;
+      if (!isCount(page, mostPages) || !isCount(ink, inkCount - 1) || !isCount(turn, 1e9)) return null;
+      return { type: 'here', here: { book, page, following: following === true, handUp: handUp === true, ink, turn } };
+    }
+    case 'table': {
+      if (!isObject(data.table)) return null;
+      const { turn, holder, reader } = data.table;
+      const book = data.table.book === null ? null : readBook(data.table.book);
+      if (data.table.book !== null && !book) return null;
+      if (!isCount(turn, 1e9) || !isText(holder, 200) || !isText(reader, 200)) return null;
+      return { type: 'table', table: { turn, book, holder, reader } };
+    }
+    case 'want':
+      if (!isText(data.book, 60) || !isCount(data.page, mostPages)) return null;
+      return { type: 'want', book: data.book, page: data.page, soon: data.soon === true };
+    case 'text': {
+      const text = unpackPageText(data.text);
+      if (!text || !isText(data.book, 60) || !isCount(data.page, mostPages)) return null;
+      return { type: 'text', book: data.book, page: data.page, text };
+    }
+    case 'picture': {
+      const { book, page, format, part, parts, data: bytes } = data;
+      if (!isText(book, 60) || !isCount(page, mostPages) || !isText(bytes, 40_000)) return null;
+      if (!isCount(parts, 400) || !isCount(part, 400) || part >= parts) return null;
+      if (format !== 'webp' && format !== 'jpeg') return null;
+      return { type: 'picture', book, page, format, part, parts, data: bytes };
+    }
+    case 'finger': {
+      if (!isText(data.book, 60)) return null;
+      if (data.finger === null) return { type: 'finger', book: data.book, finger: null };
+      if (!isObject(data.finger)) return null;
+      const { page, from, to, done } = data.finger;
+      if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
+      return { type: 'finger', book: data.book, finger: { page, from, to, done: done === true } };
+    }
+    case 'marks': {
+      if (!isText(data.book, 60) || !Array.isArray(data.marks)) return null;
+      const marks = data.marks.slice(0, 500).map(readMark);
+      return { type: 'marks', book: data.book, marks: marks.filter((mark) => mark !== null) };
+    }
+    case 'unmark':
+      if (!isText(data.book, 60) || !isText(data.id, 60)) return null;
+      return { type: 'unmark', book: data.book, id: data.id };
+    default:
+      return null;
+  }
+}
+
+// ---- Small shared rules ----
+
+/** Decides which of two tables counts. Two people opening a book in the same moment must agree. */
+export function newerTable(current: Table | null, arrived: Table): Table {
+  if (!current || arrived.turn > current.turn) return arrived;
+  if (arrived.turn < current.turn) return current;
+  const currentName = `${current.holder} ${current.reader} ${current.book?.id ?? ''}`;
+  const arrivedName = `${arrived.holder} ${arrived.reader} ${arrived.book?.id ?? ''}`;
+  return arrivedName < currentName ? arrived : current;
+}
+
+/** Who has the turn right now. If the reader left, it goes back to whoever opened the book. */
+export function currentReader(table: Table | null, present: string[]): string | null {
+  if (!table?.book) return null;
+  if (present.includes(table.reader)) return table.reader;
+  if (present.includes(table.holder)) return table.holder;
+  return null;
+}
+
+/** Everyone gets their own highlighter colour. If two people clash, the later name moves to a free one. */
+export function pickInk(myId: string, myInk: number, others: Record<string, { ink: number }>): number {
+  const clash = Object.entries(others).some(([id, other]) => other.ink === myInk && id < myId);
+  if (!clash) return myInk;
+  const taken = new Set(Object.values(others).map((other) => other.ink));
+  for (let ink = 0; ink < inkCount; ink += 1) {
+    if (!taken.has(ink)) return ink;
+  }
+  return myInk;
+}
+
+export function firstInk(id: string): number {
+  let sum = 0;
+  for (const letter of id) sum = (sum * 31 + letter.charCodeAt(0)) % 9973;
+  return sum % inkCount;
+}
