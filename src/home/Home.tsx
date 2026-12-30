@@ -43,7 +43,7 @@ export function Home() {
         </h1>
         {isRoomReading && <NowReading />}
         <OpenButton isFirst={!isRoomReading} />
-        <p className="home-note">Everyone who opens Same Page here can read the whole PDF. Only share PDFs you’re allowed to share.</p>
+        <p className="home-note">Everyone who opens Book Club here can read the whole PDF. Only share PDFs you’re allowed to share.</p>
       </section>
 
       <div className="shelves">
