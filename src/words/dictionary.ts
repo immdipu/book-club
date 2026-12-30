@@ -1,5 +1,15 @@
 // Word meanings from Wiktionary (free and open, no account). Only the single tapped word is sent.
-import { hasTranslationPage, howFormed, readSimpleEntry, readTranslations, simplerForms, type Form, type Meaning } from './wikitext.ts';
+import {
+  harmlessFirst,
+  hasTranslationPage,
+  howFormed,
+  isAboutBody,
+  readSimpleEntry,
+  readTranslations,
+  simplerForms,
+  type Form,
+  type Meaning,
+} from './wikitext.ts';
 
 /** `base` is the word to learn and to translate: "last" when the book says "lasted". */
 export type Entry = { word: string; base: string; meanings: Meaning[]; language: string };
@@ -58,6 +68,8 @@ async function joinMeanings(
       if (base === word || isKnown || groups.length === 3) continue;
       const all = await readBase(base);
       const sameKind = all.filter((one) => one.kind === kind);
+      // "stones" is also a form of the verb "stone", which may have no meaning of its own.
+      if (sameKind.length === 0 && groups.some((group) => group.base === base)) continue;
       const from = how === 'same' ? `same as ${base}` : `${how} of ${base}`;
       const meanings = (sameKind.length > 0 ? sameKind : all).slice(0, 4).map((one) => ({ ...one, from }));
       if (meanings.length > 0) groups.push({ base, meanings });
@@ -109,6 +121,11 @@ async function fullMeaning(word: string, language: string): Promise<Entry | null
 }
 
 export async function lookUp(text: string, language: string): Promise<Entry | null> {
+  const entry = await findEntry(text, language);
+  return entry && { ...entry, meanings: harmlessFirst(entry.meanings) };
+}
+
+async function findEntry(text: string, language: string): Promise<Entry | null> {
   const lower = text.toLowerCase();
   const spellings = lower === text ? [text] : [lower, text];
   if (language !== 'en') {
@@ -123,15 +140,16 @@ export async function lookUp(text: string, language: string): Promise<Entry | nu
   }
   for (const spelling of spellings) {
     const entry = await simpleMeaning(spelling);
-    if (!entry || entry.meanings.length > 1) {
-      if (entry) return entry;
-      continue;
-    }
+    if (!entry) continue;
+    const usable = entry.meanings.filter((one) => !isAboutBody(one));
+    if (entry.meanings.length > 1 && usable.length !== 1) return entry;
     // The simple dictionary often knows one meaning only. The full one adds the others.
     const full = await fullMeaning(entry.base, 'en').catch(() => null);
-    const [first] = entry.meanings;
+    const first = usable[0] ?? entry.meanings[0];
     const more = full?.meanings.filter((one) => one.kind === first.kind).map((one) => ({ ...one, from: first.from })) ?? [];
-    return { ...entry, meanings: [first, ...more] };
+    // The full one does not say what is rude, so this warning stays among the first two.
+    const meanings = first.isRude ? [...more.slice(0, 1), first, ...more.slice(1)] : [first, ...more];
+    return { ...entry, meanings };
   }
   for (const spelling of spellings) {
     const entry = await fullMeaning(spelling, 'en');

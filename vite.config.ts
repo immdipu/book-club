@@ -1,19 +1,32 @@
-import { cpSync, existsSync, readFileSync } from 'node:fs';
+import { cpSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Connect, type Plugin } from 'vite';
 
 // pdf.js loads its workers, fonts and character maps by address, so they are copied next to the app.
 const pdfjs = 'node_modules/pdfjs-dist';
-if (!existsSync('public/pdfjs/pdf.worker.min.mjs')) {
-  for (const file of ['pdf.worker.min.mjs', 'pdf.renderer.min.mjs']) {
-    cpSync(`${pdfjs}/legacy/build/${file}`, `public/pdfjs/${file}`);
-  }
+const copiedWorker = 'public/pdfjs/pdf.worker.min.mjs';
+const forOlderBrowsers = readFileSync('src/book/olderBrowsers.js', 'utf8');
+const readWorker = (file: string) => forOlderBrowsers + readFileSync(`${pdfjs}/legacy/build/${file}`, 'utf8');
+
+// pdf.js turns Arabic round sign by sign. One sign can stand for two letters, so its letters are turned round first.
+const addsLetters = 'u||m.str.push(d);';
+const addsArabicLetters =
+  'u||m.str.push(/[\\u0590-\\u08ff\\ufb1d-\\ufdff\\ufe70-\\ufefc]/.test(d)?[...d.normalize("NFKC")].reverse().join(""):d);';
+const worker = readWorker('pdf.worker.min.mjs').replace(addsLetters, () => addsArabicLetters);
+if (!worker.includes(addsArabicLetters)) {
+  throw new Error('pdf.js has changed, so its Arabic can no longer be repaired. See vite.config.ts.');
+}
+
+if (!existsSync(copiedWorker) || readFileSync(copiedWorker, 'utf8') !== worker) {
   for (const folder of ['cmaps', 'standard_fonts', 'wasm', 'iccs']) {
     cpSync(`${pdfjs}/${folder}`, `public/pdfjs/${folder}`, {
       recursive: true,
       filter: (path) => !path.includes('quickjs'),
     });
   }
+  writeFileSync('public/pdfjs/pdf.renderer.min.mjs', readWorker('pdf.renderer.min.mjs'));
+  // The worker comes last. If something fails before it, the next start copies everything again.
+  writeFileSync(copiedWorker, worker);
 }
 
 /** The pretend Free4Talk room, for testing on this computer. It is never part of the published app. */
@@ -41,7 +54,8 @@ export default defineConfig({
   build: {
     outDir: 'book-club',
     emptyOutDir: true,
-    target: ['es2020', 'chrome87', 'safari14.1', 'firefox91'],
+    // The pdf.js workers are copied as they are, and older browsers than these cannot read them.
+    target: ['chrome94', 'safari16.4', 'ios16.4', 'firefox98'],
     chunkSizeWarningLimit: 700,
     // The licences of everything inside the built app travel with it.
     license: { fileName: 'licenses.md' },

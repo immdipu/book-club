@@ -60,6 +60,50 @@ test('paragraphs, headings and page numbers are told apart', () => {
   assert.equal(findOnPage(text, 0, '17').length, 0);
 });
 
+const wholeLine = 'some words that fill the whole line of this page here';
+/** Prints lines under each other and gives back the paragraphs. Spaces in front move a line in, '' leaves a gap. */
+const paragraphsOf = (lines: string[]) => {
+  const place = (line: string) => 40 + line.search(/\S/) * 5;
+  const text = page(...lines.flatMap((line, row) => (line ? [piece(line.trim(), place(line), 100 + row * 14)] : [])));
+  return text.paragraphs.map((one) => textBetween(text.words, one.from, one.to));
+};
+
+test('every verse begins a new line', () => {
+  const verses = ['How doth the little crocodile', 'Improve his shining tail,', 'And pour the waters of the Nile'];
+  assert.deepEqual(paragraphsOf([wholeLine, `${wholeLine}.`, '', ...verses]).slice(1), verses);
+});
+
+test('every speech is a paragraph of its own, also when it is long', () => {
+  const lines = [`   “${wholeLine}.”`, '   “He might.”', '   “Did he?” she asked him, and she looked at the door', 'and at the window.'];
+  const speeches = [`“${wholeLine}.”`, '“He might.”', '“Did he?” she asked him, and she looked at the door and at the window.'];
+  assert.deepEqual(paragraphsOf(lines), speeches);
+});
+
+test('short paragraphs stay apart in Hindi and Urdu too, where sentences end with other signs', () => {
+  assert.equal(paragraphsOf(['राजा घर गया।', 'उसके सब लोग बहुत देर तक वहाँ चुप खड़े रहे', 'और रोए।']).length, 2);
+  const urdu = ['وہ کہاں گیا؟', 'بادشاہ کچھ نہیں بولا اور وہ بہت دیر تک چپ رہا', 'اور رویا۔'];
+  const text = page(...urdu.map((line, row) => piece(line, 300 - line.length * 5, 100 + row * 14)));
+  assert.equal(text.paragraphs.length, 2);
+});
+
+test('the points of a list stay apart, and a long one stays whole', () => {
+  const lines = [`1. ${wholeLine}`, 'before he stood there?', 'a) in a tree', 'b) under a bridge', '2. What did he give?'];
+  assert.deepEqual(paragraphsOf(lines), [`1. ${wholeLine} before he stood there?`, ...lines.slice(2)]);
+});
+
+test('in two columns a line that ends with a full stop does not end the paragraph', () => {
+  const left = ['The tall column stood in the park.', 'Children followed it to the school', 'and a bird flew over the old city'];
+  const right = ['until the evening came. The people', 'went home then.'];
+  const print = (line: string, x: number, row: number) => piece(line, x, 100 + row * 14);
+  const text = page(...left.map((line, row) => print(line, 30, row)), ...right.map((line, row) => print(line, 210, row)));
+  assert.equal(text.paragraphs.length, 1);
+});
+
+test('a line at the foot of the page that is stored first stays apart', () => {
+  const text = page(piece('12 | The Happy Prince', 40, 570), piece('High above the city,', 40, 100), piece('on a column', 40, 114));
+  assert.equal(textBetween(text.words, text.paragraphs[0].from, text.paragraphs[0].to), '12 | The Happy Prince');
+});
+
 test('right-to-left words are counted from the right', () => {
   const text = page(piece('אחת שתיים', 40, 100));
   assert.equal(text.words[0].text, 'אחת');
@@ -96,6 +140,9 @@ test('a vowel sign stays inside its Arabic word', () => {
   const gap = piece(' ', 45, 100, { ...loose, width: 0 });
   const text = page(piece('ﺎ', 40, 100, loose), sign, gap, piece('ﻲ', 45, 100, loose), piece('عال', 50, 100));
   assert.equal(text.words.map((word) => word.text).join('|'), 'عاليًا');
+  // The same when pdf.js says that the line ends after the sign.
+  const early = page({ ...sign, endsLine: true }, piece('ﺎ', 40, 100, loose), piece('ﻲ', 45, 100, loose), piece('عال', 50, 100));
+  assert.equal(early.words.map((word) => word.text).join('|'), 'عاليًا');
 });
 
 test('an English name inside Arabic stays in order', () => {
@@ -116,6 +163,27 @@ test('a page that hides its letters is not readable as text', () => {
   assert.equal(isReadable(text), false);
 });
 
+test('a word printed twice for a shadow is read once', () => {
+  const twice = [piece('The Broken Mast', 40, 100), piece('The Broken Mast', 41, 101), piece('It fell.', 40, 120)];
+  assert.equal(textBetween(page(...twice).words, 0, 9), 'The Broken Mast It fell.');
+});
+
+test('a Mac space with a strange number is a space', () => {
+  assert.equal(page(piece('모든\u0001인간은', 40, 100)).words.length, 2);
+});
+
+test('Arabic brackets open and close the right way round', () => {
+  const inside = { endsLine: false };
+  const text = page(piece('(', 40, 100, inside), piece('العشاء', 45, 100, inside), piece(')', 75, 100));
+  assert.equal(text.words[0].text, '(العشاء)');
+});
+
+test('Hebrew with vowel points does not fall apart at blanks without width', () => {
+  const inside = { endsLine: false };
+  const text = page(piece('ית', 40, 100, inside), piece(' ', 50, 100, { ...inside, width: 0.2 }), piece('ברא', 50, 100));
+  assert.equal(text.words[0].text, 'בראית');
+});
+
 test('a highlight over two lines has two strokes', () => {
   const text = page(piece('one two', 40, 100), piece('three four', 40, 114));
   assert.equal(boxesFor(text.words, 1, 2).length, 2);
@@ -125,6 +193,19 @@ test('search ignores capitals, accents and curly quotes, and finds phrases', () 
   const text = page(piece('Alice’s CAFÉ was open', 40, 100));
   const [hit] = findOnPage(text, 4, "alice's cafe");
   assert.deepEqual([hit.page, hit.from, hit.to, hit.after], [4, 0, 1, 'was open']);
+});
+
+test('search finds a word that a line end cuts in two', () => {
+  const text = page(piece('a plat-', 40, 100), piece('inum chain', 40, 114));
+  const [hit] = findOnPage(text, 0, 'platinum chain');
+  assert.deepEqual([hit.from, hit.to, hit.match], [1, 3, 'platinum chain']);
+});
+
+test('search keeps the vowel signs of Hindi and Thai, which make another word', () => {
+  assert.equal(findOnPage(page(piece('रोम का राजा', 40, 100)), 0, 'राम').length, 0);
+  assert.equal(findOnPage(page(piece('ไม้', 40, 100)), 0, 'ไม่').length, 0);
+  assert.equal(findOnPage(page(piece('ज़मीन', 40, 100)), 0, 'जमीन').length, 1);
+  assert.equal(findOnPage(page(piece('Việt', 40, 100)), 0, 'viet').length, 1);
 });
 
 test('page text survives the trip, and broken text is refused', () => {

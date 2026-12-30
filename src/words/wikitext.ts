@@ -1,7 +1,10 @@
 // Reads the parts we need out of Wiktionary pages. Pure text in, plain values out.
 
-/** `from` explains a changed word: "lasted" has the meaning of "last", so it says "past of last". */
-export type Meaning = { kind: string; text: string; from?: string };
+/**
+ * `from` explains a changed word: "lasted" has the meaning of "last", so it says "past of last".
+ * `isRude` is missing when the dictionary does not say.
+ */
+export type Meaning = { kind: string; text: string; from?: string; isRude?: boolean };
 /** "lasted" is the past (how) of the verb (kind) "last" (base). */
 export type Form = { kind: string; how: string; base: string };
 
@@ -46,7 +49,9 @@ function keepFromTemplate(inside: string): string {
   const [name, ...rest] = inside.split('|');
   const values = rest.filter((value) => !value.includes('='));
   const form = name.trim().toLowerCase();
-  if (/^(l|link|m|mention|w|term)$/.test(form)) return values.at(-1) ?? '';
+  if (/^(l|lc|link|m|mention|w|term)$/.test(form)) return values.at(-1) ?? '';
+  // A link to the first part of a word: {{r|decompos|ing}}.
+  if (/^(r|root|root word)$/.test(form)) return values.join('');
   return '';
 }
 
@@ -74,6 +79,24 @@ export function howFormed(description: string): string {
 const headingOf = (line: string) => line.match(/^=+\s*([^=]+?)\s*=+\s*$/)?.[1].toLowerCase();
 const kindOf = (heading: string) => kinds.find((one) => one.toLowerCase() === heading);
 
+const rudeLabel =
+  /\{\{(?:(?:context|label|lb)\|(?!can be)[^{}]*)?\b(?:vulgar|offensive|derogatory|pejorative|slur|taboo)\b/i;
+const bodyWords =
+  /\b(?:penis|vagina|vulva|anus|semen|testicles?|prostitute|(?:have|has|for) sex|sexual intercourse)\b/i;
+export const isAboutBody = (meaning: Meaning) => bodyWords.test(meaning.text);
+
+/**
+ * Old books use harmless words that are rude today, such as "cock". The rude meanings only stay when they are the
+ * usual ones, as for "cripple". The ones about the body come last: a "ride" is a journey first.
+ */
+export function harmlessFirst(meanings: Meaning[]): Meaning[] {
+  const [first] = meanings;
+  const hasHarmless = (kind: string) => meanings.some((one) => one.kind === kind && one.isRude === false);
+  const shown = meanings.filter((one) => !one.isRude || (first.isRude !== false && !hasHarmless(one.kind)));
+  if (first.isRude) return shown;
+  return [...shown.filter((one) => !isAboutBody(one)), ...shown.filter(isAboutBody)];
+}
+
 /** Meanings from Simple English Wiktionary, which is written for people learning English. */
 export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms: Form[] } {
   const meanings: Meaning[] = [];
@@ -92,13 +115,17 @@ export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms:
     }
     if (!kind || !/^#\s*[^:*#\s]/.test(line)) continue;
     const text = plainText(line.slice(1));
-    if (text.length > 2) meanings.push({ kind, text });
+    const isSexualSlang = line.includes('{{slang}}') && bodyWords.test(text);
+    if (text.length > 2) meanings.push({ kind, text, isRude: rudeLabel.test(line) || isSexualSlang });
   }
   return { meanings, forms };
 }
 
 /** Later senses are rare ones. In its fifth, "would" is "por favor", and that helps nobody. */
 const mostSenses = 3;
+/** "queer" in an old book is "strange", and a rude translation would be worse than none. */
+const rudeSense =
+  /\b(?:vulgar|offensive|derogatory|slur)\b[^|}]*[:)]|(?:slang|informal)\b.*(?:sex|penis|testicle|buttocks)|\|(?:the )?(?:penis|buttocks)[|}]|have sex|act of sex|eject semen|ejaculat|expression of anger/i;
 
 /**
  * Translations from the English Wiktionary, where they look like "* Spanish: {{t+|es|curioso}}".
@@ -112,10 +139,14 @@ export function readTranslations(wikitext: string, languageCode: string, wantedK
   let kind = '';
   // A word can have two "Verb" parts. The second one goes on counting: "can" as in "put in cans" is rare.
   const senses = new Map<string, number>();
+  let isRude = false;
   for (const line of wikitext.split('\n')) {
     kind = kindOf(headingOf(line) ?? '') ?? kind;
-    if (line.includes('{{trans-top')) senses.set(kind, (senses.get(kind) ?? 0) + 1);
-    if ((senses.get(kind) ?? 0) > mostSenses) continue;
+    if (line.includes('{{trans-top')) {
+      senses.set(kind, (senses.get(kind) ?? 0) + 1);
+      isRude = rudeSense.test(line);
+    }
+    if (isRude || (senses.get(kind) ?? 0) > mostSenses) continue;
     for (const match of line.matchAll(pattern)) found.push({ kind, text: plainText(match[1]) });
   }
   const fitting = found.filter((one) => one.kind === wantedKind);
@@ -166,7 +197,8 @@ export function simplerForms(word: string): string[] {
 export function cleanWord(text: string): string {
   return text
     .normalize('NFC')
-    .replace(/[\u00AD\u200B-\u200F]/g, '')
+    // Dictionaries leave out the vowel signs of Hebrew and Arabic.
+    .replace(/[\u00AD\u200B-\u200F\u0591-\u05BD\u05BF-\u05C7\u064B-\u0652\u0670]/g, '')
     .replace(/[’‘]/g, "'")
-    .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+    .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{M}\p{N}]+$/gu, '');
 }

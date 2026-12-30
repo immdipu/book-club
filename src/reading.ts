@@ -175,7 +175,9 @@ export async function openFile(file: File, signal: AbortSignal): Promise<OpenBoo
 export async function openFree(id: string, signal: AbortSignal): Promise<OpenBook | null> {
   const free = freeBooks.find((one) => one.id === id);
   if (!free) return null;
-  const open = async () => describe(await Pdf.open(freeBookFile(id)), `free:${id}`, free.title, id);
+  // The free books are printed in this font. Measured with it, every word is found exactly where it stands.
+  const font = "'Literata Variable'";
+  const open = async () => describe(await Pdf.open(freeBookFile(id), undefined, font), `free:${id}`, free.title, id);
   return load(free.title, signal, open, () => 'The book couldn’t load. Check your connection and try again.');
 }
 
