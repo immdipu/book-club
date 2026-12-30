@@ -125,7 +125,7 @@ export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms:
 const mostSenses = 3;
 /** "queer" in an old book is "strange", and a rude translation would be worse than none. */
 const rudeSense =
-  /\b(?:vulgar|offensive|derogatory|slur)\b[^|}]*[:)]|(?:slang|informal)\b.*(?:sex|penis|testicle|buttocks)|\|(?:the )?(?:penis|buttocks)[|}]|eject semen|ejaculat|expression of anger/i;
+  /\b(?:vulgar|offensive|derogatory|slur)\b[^|}]*[:)]|(?:slang|informal)\b.*(?:sex|penis|testicle|buttocks)|\|(?:the )?(?:penis|buttocks)[|}]|have sex|act of sex|eject semen|ejaculat|expression of anger/i;
 
 /**
  * Translations from the English Wiktionary, where they look like "* Spanish: {{t+|es|curioso}}".
