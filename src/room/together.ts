@@ -75,6 +75,16 @@ function setTable(change: Partial<Table>) {
   tell({ type: 'table', table: next });
 }
 
+/** Which table each person got from me last, and when. */
+const sentTables = new Map<string, { turn: number; at: number }>();
+
+function sendTable(to: string) {
+  const { table } = get();
+  if (!table) return;
+  sentTables.set(to, { turn: table.turn, at: performance.now() });
+  sendToRoom([to], { type: 'table', table });
+}
+
 // ---- Sending the pages of my PDF ----
 
 /** Which PDF I share now. My id is another one in every room, so this never counts anywhere else. */
@@ -527,7 +537,7 @@ function receiveBook(from: string, arrived: Table) {
   stopSending();
   set({ table: arrived, stopQuestion: null });
   if (arrived.book) {
-    if (together) showNotice('opened another book.', arrived.holder);
+    if (together && arrived.book.key !== table?.book?.key) showNotice('opened another book.', arrived.holder);
     if (together && !choosing) {
       // My old book stays on the screen until the new one is there.
       set({ together: false });
@@ -560,7 +570,12 @@ function receiveHere(from: string, here: Here) {
   if (here.book !== null && here.handUp !== hands.includes(from)) {
     set({ hands: here.handUp ? [...hands, from] : hands.filter((id) => id !== from) });
   }
-  if (table && here.turn < table.turn) sendToRoom([from], { type: 'table', table });
+  if (table && here.turn < table.turn) {
+    // A newcomer says where they are several times in a row. With many chapters a table is heavy, so one has to do.
+    const sent = sentTables.get(from);
+    const hasJustGotIt = sent?.turn === table.turn && performance.now() - sent.at < 1000;
+    if (!hasJustGotIt) sendTable(from);
+  }
   // They know a newer table. When they hear where I am, they send it.
   if (here.turn > (table?.turn ?? 0)) sendToRoom([from], { type: 'here', here: whereIAm() });
 
@@ -584,7 +599,7 @@ function receive(from: string, data: unknown) {
   if (!message) return;
   if (message.type === 'hello') {
     sendToRoom([from], { type: 'here', here: whereIAm() });
-    if (table) sendToRoom([from], { type: 'table', table });
+    sendTable(from);
     if (together && table?.book) giveMarks(from, table.book.id);
     return;
   }
@@ -630,7 +645,7 @@ function receivePeople(list: Person[]) {
   const arrived = [...present].filter((id) => id !== me?.id && !known.has(id));
   if (arrived.length > 0) {
     sendToRoom(arrived, { type: 'here', here: whereIAm() });
-    if (table) sendToRoom(arrived, { type: 'table', table });
+    arrived.forEach(sendTable);
   }
   // The owner of the PDF came back while I was waiting at the shelf.
   if (table && arrived.includes(table.holder)) goAlong();

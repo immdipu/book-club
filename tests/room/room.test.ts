@@ -621,8 +621,13 @@ describe('a room', { concurrency: 5 }, () => {
     for (const id of ['minh', 'priya', 'yusuf']) await room.leave(id);
     await room.key('ana', 'ArrowRight');
     await room.isOn('ana', 2);
+    const before = (await room.sent()).length;
     for (const id of ['minh', 'priya', 'yusuf']) await room.join(id);
     await room.isOn('yusuf', 2);
+    await room.page.waitForTimeout(500);
+    // The table carries all the chapters, so nobody should get it again and again.
+    const tables = (await room.sent()).slice(before).filter((one) => one.from === 'ana' && one.to === 'yusuf' && one.type === 'table');
+    assert.ok(tables.length <= 4, `Ana sent the table ${tables.length} times to Yusuf`);
     await room.of('yusuf').getByRole('button', { name: 'Waiting' }).waitFor();
     await room.of('ana').locator('.turn-bar.mine').getByText('Wants to read next').waitFor();
     for (const id of ['minh', 'priya']) {
