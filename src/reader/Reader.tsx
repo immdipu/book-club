@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { turnTo, watchPages } from '../room/together.ts';
 import { get, set, useApp, type Sheet } from '../state.ts';
 import { ContentsSheet } from './ContentsSheet.tsx';
@@ -34,7 +34,18 @@ export function Reader() {
   );
 }
 
+/** A sheet that was closed stays for a moment, so it can leave as softly as it came. */
+function useSoftEnd(sheet: Sheet): Sheet {
+  const [last, setLast] = useState(sheet);
+  useEffect(() => {
+    const timer = setTimeout(() => setLast(sheet), sheet ? 0 : 180);
+    return () => clearTimeout(timer);
+  }, [sheet]);
+  return sheet ?? last;
+}
+
 function Tools({ sheet }: { sheet: Sheet }) {
+  const shown = useSoftEnd(sheet);
   return (
     <>
       <TopBar />
@@ -45,9 +56,12 @@ function Tools({ sheet }: { sheet: Sheet }) {
       <Hint />
       <HeldBar />
       <WordCard />
-      {sheet === 'contents' && <ContentsSheet />}
-      {sheet === 'look' && <LookSheet />}
-      {sheet === 'people' && <PeopleSheet />}
+      {/* Keys and taps in that moment belong to the page. */}
+      <div className={sheet ? undefined : 'leaving'} inert={!sheet}>
+        {shown === 'contents' && <ContentsSheet />}
+        {shown === 'look' && <LookSheet />}
+        {shown === 'people' && <PeopleSheet />}
+      </div>
     </>
   );
 }

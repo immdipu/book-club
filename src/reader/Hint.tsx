@@ -2,7 +2,7 @@ import { X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { readSetting, saveSetting } from '../book/library.ts';
 import { isReadable, letterSize, type PageText } from '../book/pageText.ts';
-import { isMyTurn } from '../room/who.ts';
+import { companions, isMyTurn } from '../room/who.ts';
 import { changeLook, useApp } from '../state.ts';
 import { usePageText } from './usePageText.ts';
 
@@ -20,8 +20,8 @@ export function Hint() {
   const asked = useApp((state) => state.asked !== null);
   const held = useApp((state) => state.held !== null);
   const isBusy = useApp((state) => state.sheet !== null || state.notice !== null);
-  const together = useApp((state) => state.together && state.people.length > 1);
-  const isLed = useApp((state) => state.together && state.following && !isMyTurn(state));
+  const together = useApp((state) => state.together && companions(state).length > 0);
+  const isLed = useApp((state) => state.following && !isMyTurn(state)) && together;
   const text = usePageText(book, page);
   const isSmall = useSmallLetters(text);
   const [seen, setSeen] = useState(readSeen);
@@ -29,17 +29,18 @@ export function Hint() {
   const [wasOffered, setOffered] = useState(() => readSetting(offeredKey) !== null);
 
   const isTouch = matchMedia('(pointer: coarse)').matches;
-  // With a mouse there are arrows beside the page, so turning it needs no tip.
-  const step = seen === 0 && !isTouch ? 1 : seen;
+  // With a mouse there are arrows beside the page, so turning it needs no tip. People who follow a reader don't need it
+  // either: a swipe would only take them away from the others.
+  const step = seen === 0 && (!isTouch || isLed) ? 1 : seen;
   const finish = (one: number) => {
     setSeen(one + 1);
     saveSetting(seenKey, String(one + 1));
   };
   useEffect(() => {
-    if (step === 0 && page !== firstPage && !isLed) finish(0);
+    if (step === 0 && page !== firstPage) finish(0);
     if (step === 1 && asked) finish(1);
     if (step <= 2 && held) finish(2);
-  }, [page, isLed, asked, held, step]);
+  }, [page, asked, held, step]);
 
   if (asked || held || isBusy) return null;
   if (isSmall && !wasOffered) {
@@ -69,7 +70,7 @@ export function Hint() {
   if (step > 2 || (step > 0 && !hasWords)) return null;
   const tips = [
     'Swipe to turn the page',
-    'Tap any word to see what it means',
+    `${isTouch ? 'Tap' : 'Click'} any word to see what it means`,
     `${isTouch ? 'Hold a word and slide' : 'Drag over words'} to highlight${together ? '. Everyone sees it' : ''}`,
   ];
   return (
@@ -82,12 +83,17 @@ export function Hint() {
 
 function useSmallLetters(text: PageText | null): boolean {
   const view = useApp((state) => state.look.view);
-  const zoom = useApp((state) => state.look.zoom);
   const [isSmall, setSmall] = useState(false);
   useEffect(() => {
     const paper = document.querySelector('.panel:not([inert]) .paper');
-    const canGrow = view === 'page' && paper !== null && text !== null && isReadable(text);
-    setSmall(canGrow && letterSize(text) * paper.clientHeight < smallLetters);
-  }, [text, view, zoom]);
+    if (view !== 'page' || !paper || !text || !isReadable(text)) {
+      setSmall(false);
+      return;
+    }
+    // The page grows with zoom, and also after Free4Talk's small window.
+    const watch = new ResizeObserver(() => setSmall(letterSize(text) * paper.clientHeight < smallLetters));
+    watch.observe(paper);
+    return () => watch.disconnect();
+  }, [text, view]);
   return isSmall;
 }

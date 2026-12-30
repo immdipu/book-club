@@ -1,5 +1,5 @@
 import { Search, X } from 'lucide-react';
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import { findOnPage, type Hit } from '../book/search.ts';
 import { toggleBookmark } from '../reading.ts';
 import { removeMark, turnTo } from '../room/together.ts';
@@ -30,8 +30,8 @@ export function ContentsSheet() {
   const [tab, setTab] = useState<Tab>(book.chapters.length > 0 ? 'chapters' : 'marks');
   const [query, setQuery] = useState('');
   const canSearch = book.pages.kind === 'here';
-  const { hits, isSearching } = useSearch(query);
-  const isAsking = query.trim().length > 1;
+  const { hits, isSearching, isPictures } = useSearch(query);
+  const isAsking = isWord(query.trim());
   const currentChapter = book.chapters.filter((one) => one.page <= page).at(-1);
   const list = useRef<HTMLDivElement>(null);
 
@@ -57,6 +57,11 @@ export function ContentsSheet() {
             autoComplete="off"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
+            onKeyDown={(event) => {
+              // Puts a phone's keyboard away, so the results can be seen. Some keyboards use Enter to finish a word.
+              const isTouch = matchMedia('(pointer: coarse)').matches;
+              if (event.key === 'Enter' && isTouch && !event.nativeEvent.isComposing) event.currentTarget.blur();
+            }}
           />
           {query && (
             <button className="icon" aria-label="Clear" onClick={() => setQuery('')}>
@@ -67,7 +72,10 @@ export function ContentsSheet() {
       )}
 
       {isAsking ? (
-        <div className="list" aria-live="polite">
+        <div className="list">
+          <p className="for-screen-readers" role="status">
+            {isSearching ? 'Searching…' : `${hits.length} found`}
+          </p>
           {hits.map((hit, index) => (
             <button key={index} onClick={() => goToWords(hit)}>
               <span>
@@ -76,7 +84,13 @@ export function ContentsSheet() {
               <small>{hit.page + 1}</small>
             </button>
           ))}
-          {hits.length === 0 && <p className="empty">{isSearching ? 'Searching…' : `“${query.trim()}” is not in this book.`}</p>}
+          {hits.length >= mostHits && <p className="empty">Only the first {hits.length} places are shown.</p>}
+          {hits.length === 0 && isSearching && <p className="empty">Searching…</p>}
+          {hits.length === 0 && !isSearching && (
+            <p className="empty">
+              {isPictures ? 'The pages of this book are pictures, so they can’t be searched.' : `“${query.trim()}” is not in this book.`}
+            </p>
+          )}
         </div>
       ) : (
         <>
@@ -160,7 +174,16 @@ function MarkList() {
 
 function WordList() {
   const words = useApp((state) => state.words);
-  if (words.length === 0) return <p className="empty">Words you look up are listed here, so you can practise them later.</p>;
+  const isKept = useApp((state) => state.book?.pages.kind === 'here');
+  if (words.length === 0) {
+    return (
+      <p className="empty">
+        {isKept
+          ? 'Words you look up are listed here, so you can practise them later.'
+          : 'Words you look up are listed here until you close this book.'}
+      </p>
+    );
+  }
   return words.map((one) => (
     <button key={one.word} onClick={() => goTo(one.page)}>
       <span>
@@ -174,32 +197,42 @@ function WordList() {
 
 const mostHits = 100;
 
-/** Reads the book page by page, starting where the reader is, and shows results as they come. */
+/** One letter is too little to search for, but one Chinese character is a word. */
+const isWord = (text: string) => text.length > 1 || /\p{Script=Han}/u.test(text);
+
+type Result = { hits: Hit[]; isSearching: boolean; isPictures: boolean };
+const nothingYet: Result = { hits: [], isSearching: true, isPictures: false };
+
+/** Reads the book page by page, from the first page on, and shows results as they come. */
 function useSearch(query: string) {
-  const [result, setResult] = useState<{ hits: Hit[]; isSearching: boolean }>({ hits: [], isSearching: false });
-  useEffect(() => {
+  const [result, setResult] = useState(nothingYet);
+  // Before the screen is painted, or it would say for a moment that a word nobody has looked for is not in the book.
+  useLayoutEffect(() => {
     const wanted = query.trim();
     const { book } = get();
-    if (wanted.length < 2 || book?.pages.kind !== 'here') {
-      setResult({ hits: [], isSearching: false });
+    if (!isWord(wanted) || book?.pages.kind !== 'here') {
+      setResult(nothingYet);
       return;
     }
+    setResult((last) => ({ ...last, isSearching: true }));
     const { pdf } = book.pages;
     let isCurrent = true;
     const search = async () => {
       let hits: Hit[] = [];
+      let pictures = 0;
       let shownAt = performance.now();
-      setResult({ hits, isSearching: true });
+      setResult(nothingYet);
       for (let page = 0; page < book.pageCount && hits.length < mostHits; page += 1) {
         const text = await pdf.text(page).catch(() => null);
         if (!isCurrent) return;
         if (text) hits = hits.concat(findOnPage(text, page, wanted));
+        if (text?.words.length === 0) pictures += 1;
         if (performance.now() - shownAt > 120) {
           shownAt = performance.now();
-          setResult({ hits, isSearching: true });
+          setResult({ ...nothingYet, hits });
         }
       }
-      setResult({ hits, isSearching: false });
+      setResult({ hits, isSearching: false, isPictures: pictures > book.pageCount / 2 });
     };
     const timer = setTimeout(search, 250);
     return () => {

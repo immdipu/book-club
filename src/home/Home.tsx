@@ -1,5 +1,5 @@
 import { FileUp, X } from 'lucide-react';
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, type ReactNode } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
 import type { SavedBook } from '../book/library.ts';
@@ -26,7 +26,7 @@ export function Home() {
   }, [isAlone]);
 
   return (
-    <main className="home">
+    <main className="home" style={{ ['--stroke' as string]: inkOf(ink) }}>
       <section className="home-start">
         <div className="home-top">
           <span className="wordmark">Book Club</span>
@@ -36,19 +36,26 @@ export function Home() {
             ))}
           </span>
         </div>
-        <h1 style={{ ['--stroke' as string]: inkOf(ink) }}>
+        <h1>
           <span>Open a book,</span>
           <br />
           <span>read it together</span>
         </h1>
         {isRoomReading && <NowReading />}
         <OpenButton isFirst={!isRoomReading} />
-        <p className="home-note">Everyone in the room sees the page you are on. Only share PDFs you’re allowed to share.</p>
+        <p className="home-note">Everyone who opens Book Club here can read the whole PDF. Only share PDFs you’re allowed to share.</p>
       </section>
 
       <div className="shelves">
         {library.length > 0 && (
-          <Shelf title="Your books" note={canKeepBooks ? 'Kept only in this browser. It may clear them if space runs low.' : undefined}>
+          <Shelf
+            title="Your books"
+            note={
+              canKeepBooks
+                ? 'Kept only in this browser. It may clear them if space runs low.'
+                : 'This browser can’t keep your books, pages and highlights.'
+            }
+          >
             {library.map((book) => (
               <SavedCover key={book.key} book={book} />
             ))}
@@ -68,26 +75,31 @@ export function Home() {
   );
 }
 
+const pickerId = 'pick-pdf';
+
 function OpenButton({ isFirst }: { isFirst: boolean }) {
-  const input = useRef<HTMLInputElement>(null);
   return (
-    <>
-      <button className={isFirst ? 'primary big' : 'quiet big'} onClick={() => input.current?.click()}>
-        <FileUp size={22} aria-hidden="true" />
-        Open a PDF
-      </button>
-      <input
-        ref={input}
-        type="file"
-        accept="application/pdf,.pdf"
-        hidden
-        onChange={(event) => {
-          const file = event.target.files?.[0];
-          event.target.value = '';
-          if (file) void startReading((signal) => openFile(file, signal));
-        }}
-      />
-    </>
+    <button className={isFirst ? 'primary big' : 'quiet big'} onClick={() => document.getElementById(pickerId)?.click()}>
+      <FileUp size={22} aria-hidden="true" />
+      Open a PDF
+    </button>
+  );
+}
+
+/** Stays when the shelf goes away: the room may open a book while this person is still looking for their file. */
+export function PdfPicker() {
+  return (
+    <input
+      id={pickerId}
+      type="file"
+      accept="application/pdf,.pdf"
+      hidden
+      onChange={(event) => {
+        const file = event.target.files?.[0];
+        event.target.value = '';
+        if (file) void startReading((signal) => openFile(file, signal));
+      }}
+    />
   );
 }
 

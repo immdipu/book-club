@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Home } from './home/Home.tsx';
+import { Home, PdfPicker } from './home/Home.tsx';
 import { Notice } from './ui/Notice.tsx';
 import { OpeningCover, PasswordCard, StopCard, SwapCard } from './ui/Questions.tsx';
 import { Reader } from './reader/Reader.tsx';
@@ -20,6 +20,7 @@ export function App() {
   return (
     <div className={minimized ? 'app minimized' : 'app'}>
       {hasBook ? <Reader /> : <Home />}
+      <PdfPicker />
       {isDropping && <div className="drop-here">Drop the PDF to open it</div>}
       <OpeningCover />
       <PasswordCard />

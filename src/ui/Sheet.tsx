@@ -12,7 +12,10 @@ export function Sheet({ title, isTall = false, children }: { title: string; isTa
     const before = document.activeElement as HTMLElement | null;
     // Without this, phones scroll the whole app to show the sheet that is still coming up.
     sheet.current?.focus({ preventScroll: true });
-    return () => before?.focus?.({ preventScroll: true });
+    return () => {
+      // The person may be typing in the room's chat by now.
+      if (document.hasFocus()) before?.focus?.({ preventScroll: true });
+    };
   }, []);
 
   const down = (event: PointerEvent) => {
@@ -35,12 +38,8 @@ export function Sheet({ title, isTall = false, children }: { title: string; isTa
     const speed = moved / Math.max(1, event.timeStamp - at);
     const element = sheet.current!;
     element.style.transition = '';
-    if (moved > element.offsetHeight * 0.35 || (moved > 24 && speed > 0.5)) {
-      element.style.transform = 'translateY(100%)';
-      setTimeout(close, 180);
-      return;
-    }
-    element.style.transform = '';
+    if (moved > element.offsetHeight * 0.35 || (moved > 24 && speed > 0.5)) close();
+    else element.style.transform = '';
   };
 
   return (

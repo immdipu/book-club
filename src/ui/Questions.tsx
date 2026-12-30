@@ -3,7 +3,7 @@ import { stopOpening } from '../room/together.ts';
 import { get, set, useApp } from '../state.ts';
 
 /** A question in front of everything else. The browser keeps the keyboard inside, and Escape closes it. */
-function Card({ onClose, children }: { onClose: () => void; children: ReactNode }) {
+function Card({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
   const dialog = useRef<HTMLDialogElement>(null);
   useLayoutEffect(() => {
     const before = document.activeElement as HTMLElement | null;
@@ -14,12 +14,16 @@ function Card({ onClose, children }: { onClose: () => void; children: ReactNode 
     <dialog
       ref={dialog}
       className="question-back"
+      aria-label={title}
       onClose={onClose}
       onClick={(event) => event.target === event.currentTarget && onClose()}
       // The page behind must not turn while someone answers.
       onKeyDown={(event) => event.stopPropagation()}
     >
-      <div className="question">{children}</div>
+      <div className="question">
+        <h2>{title}</h2>
+        {children}
+      </div>
     </dialog>
   );
 }
@@ -59,8 +63,7 @@ export function PasswordCard() {
     question.answer(null);
   };
   return (
-    <Card onClose={cancel}>
-      <h2>This PDF is locked</h2>
+    <Card title="This PDF is locked" onClose={cancel}>
       <p>
         {question.wrong
           ? 'That password didn’t work. Try again.'
@@ -91,8 +94,7 @@ export function SwapCard() {
   const question = useApp((state) => state.swapQuestion);
   if (!question) return null;
   return (
-    <Card onClose={() => question.answer(null)}>
-      <h2>Open {question.title}?</h2>
+    <Card title={`Open ${question.title}?`} onClose={() => question.answer(null)}>
       <p>
         The room is reading {question.current} now.
         {!question.canReadAlone && ' That PDF is on your device, so the others can’t read on without you.'}
@@ -121,8 +123,7 @@ export function StopCard() {
   if (!stop) return null;
   const close = () => set({ stopQuestion: null });
   return (
-    <Card onClose={close}>
-      <h2>Stop the book for everyone?</h2>
+    <Card title="Stop the book for everyone?" onClose={close}>
       <p>This PDF is on your device, so the others can’t read on without you.</p>
       <div className="question-choices">
         <button className="primary" onClick={close}>
