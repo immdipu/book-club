@@ -24,6 +24,7 @@ const openStore = () => caches.open('same-page');
 const bookAddress = (key: string) => `./kept/books/${encodeURIComponent(key)}`;
 const fileAddress = (key: string) => `./kept/files/${encodeURIComponent(key)}`;
 const settingsAddress = './kept/settings';
+const asResponse = (value: unknown) => new Response(JSON.stringify(value));
 
 export async function listBooks(): Promise<SavedBook[]> {
   const store = await openStore();
@@ -34,7 +35,7 @@ export async function listBooks(): Promise<SavedBook[]> {
 
 export async function saveBook(book: SavedBook): Promise<void> {
   const store = await openStore();
-  await store.put(bookAddress(book.key), Response.json(book));
+  await store.put(bookAddress(book.key), asResponse(book));
 }
 
 export async function saveFile(key: string, file: Blob): Promise<void> {
@@ -88,7 +89,7 @@ export function saveSetting(name: string, value: string) {
   copyTimer = setTimeout(async () => {
     const all = settingNames.map((one) => [one, readSetting(one)]).filter(([, saved]) => saved !== null);
     const store = await openStore();
-    await store.put(settingsAddress, Response.json(Object.fromEntries(all)));
+    await store.put(settingsAddress, asResponse(Object.fromEntries(all)));
   }, 400);
 }
 

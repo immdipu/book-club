@@ -1,6 +1,9 @@
 // Reads the parts we need out of Wiktionary pages. Pure text in, plain values out.
 
-export type Meaning = { kind: string; text: string };
+/** `from` explains a changed word: "lasted" has the meaning of "last", so it says "past of last". */
+export type Meaning = { kind: string; text: string; from?: string };
+/** "lasted" is the past (how) of the verb (kind) "last" (base). */
+export type Form = { kind: string; how: string; base: string };
 
 const kinds = ['Noun', 'Verb', 'Adjective', 'Adverb', 'Pronoun', 'Preposition', 'Conjunction', 'Interjection', 'Determiner', 'Proper noun', 'Phrase', 'Contraction', 'Expression', 'Auxiliary verb', 'Number', 'Article'];
 
@@ -42,35 +45,61 @@ export function baseWord(line: string): string | null {
   return sentence ? sentence[1].trim().toLowerCase() : null;
 }
 
+const otherSpelling = /alternative|obsolete|archaic|dated|spelling|pronunciation|dialect|nonstandard|abbreviation|initialism|short|clipping|synonym|contraction/i;
+
+/** Says in one school word how a form was made. "same" means another spelling, not a changed word. */
+export function howFormed(description: string): string {
+  if (otherSpelling.test(description)) return 'same';
+  const known = ['plural', 'past', 'comparative', 'superlative'];
+  return known.find((one) => description.toLowerCase().includes(one)) ?? 'form';
+}
+
+const headingOf = (line: string) => line.match(/^=+\s*([^=]+?)\s*=+\s*$/)?.[1].toLowerCase();
+const kindOf = (heading: string) => kinds.find((one) => one.toLowerCase() === heading);
+
 /** Meanings from Simple English Wiktionary, which is written for people learning English. */
-export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; base: string | null } {
+export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms: Form[] } {
   const meanings: Meaning[] = [];
-  let base: string | null = null;
+  const forms: Form[] = [];
   let kind = '';
   for (const line of wikitext.split('\n')) {
-    const heading = line.match(/^=+\s*([^=]+?)\s*=+\s*$/);
+    const heading = headingOf(line);
     if (heading) {
-      kind = kinds.find((one) => one.toLowerCase() === heading[1].toLowerCase()) ?? '';
+      kind = kindOf(heading) ?? '';
       continue;
     }
-    base ??= line.startsWith('{{') || line.startsWith('#') ? baseWord(line) : null;
+    const base = line.startsWith('{{') || line.startsWith('#') ? baseWord(line) : null;
+    if (base) {
+      forms.push({ kind, how: howFormed(line), base });
+      continue;
+    }
     if (!kind || !/^#\s*[^:*#\s]/.test(line)) continue;
     const text = plainText(line.slice(1));
     if (text.length > 2) meanings.push({ kind, text });
   }
-  return { meanings, base };
+  return { meanings, forms };
 }
 
-/** Translations from the English Wiktionary, where they look like "* Spanish: {{t+|es|curioso}}". */
-export function readTranslations(wikitext: string, languageCode: string, most = 4): string[] {
-  const found: string[] = [];
+/**
+ * Translations from the English Wiktionary, where they look like "* Spanish: {{t+|es|curioso}}".
+ * They sit under "Verb", "Noun" and so on, and only the ones of the wanted kind fit the meaning on screen.
+ */
+export function readTranslations(wikitext: string, languageCode: string, wantedKind = '', most = 4): string[] {
+  const found: { kind: string; text: string }[] = [];
   const pattern = new RegExp(`\\{\\{t{1,2}\\+?(?:-check)?\\|${languageCode}\\|([^|}]+)`, 'g');
-  for (const match of wikitext.matchAll(pattern)) {
-    const text = plainText(match[1]);
-    if (text && !found.includes(text)) found.push(text);
-    if (found.length >= most) break;
+  let kind = '';
+  for (const line of wikitext.split('\n')) {
+    const heading = headingOf(line);
+    if (heading) kind = kindOf(heading) ?? kind;
+    for (const match of line.matchAll(pattern)) found.push({ kind, text: plainText(match[1]) });
   }
-  return found;
+  const fitting = found.filter((one) => one.kind === wantedKind);
+  // Vietnamese and Korean entries also list old Chinese letters, which few people read today.
+  const readsChineseLetters = ['cmn', 'ja'].includes(languageCode);
+  const words = (fitting.length > 0 ? fitting : found)
+    .map((one) => one.text)
+    .filter((text) => text && (readsChineseLetters || !/\p{Script=Han}/u.test(text)));
+  return [...new Set(words)].slice(0, most);
 }
 
 /** True when the page keeps its translations on a page of their own, as very common words do. */

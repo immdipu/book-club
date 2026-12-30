@@ -36,7 +36,7 @@ export function Home() {
 
       <div className="shelves">
         {library.length > 0 && (
-          <Shelf title="Your books" note={canKeepBooks ? 'Kept in this browser, on this device.' : undefined}>
+          <Shelf title="Your books" note={canKeepBooks ? 'Kept only in this browser. It may clear them if space runs low.' : undefined}>
             {library.map((book) => (
               <SavedCover key={book.key} book={book} />
             ))}

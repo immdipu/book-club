@@ -27,6 +27,23 @@ test('forms lead to their base word', () => {
   assert.ok(simplerForms('making').includes('make'));
 });
 
+test('a changed word knows its base word and its kind', () => {
+  const page = '== Noun ==\n{{noun|leaf|leaves}}\n# {{plural of|leaf}}\n== Verb ==\n# {{third-person singular of|leave}}\n# To [[go]] away.';
+  const { meanings, forms } = readSimpleEntry(page);
+  assert.deepEqual(forms, [
+    { kind: 'Noun', how: 'plural', base: 'leaf' },
+    { kind: 'Verb', how: 'form', base: 'leave' },
+  ]);
+  assert.deepEqual(meanings, [{ kind: 'Verb', text: 'To go away.' }]);
+});
+
+test('translations fit the kind of word on screen', () => {
+  const page = '===Adjective===\n====Translations====\n* Vietnamese: {{t+|vi|cuối cùng}}\n===Verb===\n====Translations====\n* Vietnamese: {{t|vi|kéo dài}}';
+  assert.deepEqual(readTranslations(page, 'vi', 'Verb'), ['kéo dài']);
+  assert.deepEqual(readTranslations(page, 'vi', 'Noun'), ['cuối cùng', 'kéo dài']);
+  assert.deepEqual(readTranslations('* Vietnamese: {{t+|vi|sư tử}}, {{t|vi|獅子}}', 'vi'), ['sư tử']);
+});
+
 test('translations are found by language code', () => {
   const page = '* Spanish: {{t+|es|curioso|m}}, {{t|es|raro}}\n* Vietnamese: {{t+|vi|tò mò}}\n*: Mandarin: {{t+|cmn|好奇|tr=hàoqí}}';
   assert.deepEqual(readTranslations(page, 'es'), ['curioso', 'raro']);

@@ -1,7 +1,8 @@
 // Word meanings from Wiktionary (free and open, no account). Only the single tapped word is sent.
-import { hasTranslationPage, readSimpleEntry, readTranslations, simplerForms, type Meaning } from './wikitext.ts';
+import { hasTranslationPage, howFormed, readSimpleEntry, readTranslations, simplerForms, type Form, type Meaning } from './wikitext.ts';
 
-export type Entry = { word: string; meanings: Meaning[]; language: string };
+/** `base` is the word to learn and to translate: "last" when the book says "lasted". */
+export type Entry = { word: string; base: string; meanings: Meaning[]; language: string };
 
 export class DictionaryOffline extends Error {}
 
@@ -40,43 +41,71 @@ async function wikitext(site: 'simple' | 'en', word: string): Promise<string | n
   return answer?.parse?.wikitext ?? null;
 }
 
+/**
+ * Puts the meanings of the base word first: in a story, "saw" is the past of "see" far more often than a tool.
+ * `readBase` gives the meanings of another word.
+ */
+async function joinMeanings(
+  word: string,
+  language: string,
+  own: { meanings: Meaning[]; forms: Form[] },
+  readBase: (base: string) => Promise<Meaning[]>,
+): Promise<Entry | null> {
+  const groups: { base: string; meanings: Meaning[] }[] = [];
+  const addGroups = async (forms: Form[]) => {
+    for (const { kind, how, base } of forms) {
+      const isKnown = groups.some((group) => group.base === base && group.meanings[0]?.kind === kind);
+      if (base === word || isKnown || groups.length === 3) continue;
+      const all = await readBase(base);
+      const sameKind = all.filter((one) => one.kind === kind);
+      const from = how === 'same' ? `same as ${base}` : `${how} of ${base}`;
+      const meanings = (sameKind.length > 0 ? sameKind : all).slice(0, 4).map((one) => ({ ...one, from }));
+      if (meanings.length > 0) groups.push({ base, meanings });
+    }
+  };
+  await addGroups(own.forms.filter((form) => form.how !== 'same'));
+  if (own.meanings.length > 0) groups.push({ base: word, meanings: own.meanings });
+  // Another spelling only helps when the word has nothing to say itself.
+  if (groups.length === 0) await addGroups(own.forms);
+  if (groups.length === 0) return null;
+  return { word, base: groups[0].base, meanings: groups.flatMap((group) => group.meanings), language };
+}
+
 async function simpleMeaning(word: string): Promise<Entry | null> {
   const page = await wikitext('simple', word);
   if (!page) return null;
-  const { meanings, base } = readSimpleEntry(page);
-  const saysOnlyForm = base && base !== word && meanings.every((one) => / of /.test(one.text));
-  if (saysOnlyForm) {
+  return joinMeanings(word, 'en', readSimpleEntry(page), async (base) => {
     const basePage = await wikitext('simple', base);
-    const found = basePage ? readSimpleEntry(basePage).meanings : [];
-    if (found.length > 0) return { word: base, meanings: found, language: 'en' };
-  }
-  return meanings.length > 0 ? { word, meanings, language: 'en' } : null;
+    return basePage ? readSimpleEntry(basePage).meanings : [];
+  });
 }
 
 type FullEntry = { partOfSpeech: string; language: string; definitions: { definition: string }[] };
 
-async function fullMeaning(word: string, language: string): Promise<Entry | null> {
+async function readFullEntry(word: string, language: string): Promise<{ meanings: Meaning[]; forms: Form[] }> {
+  const meanings: Meaning[] = [];
+  const forms: Form[] = [];
   const answer = await ask<Record<string, FullEntry[]>>(
     `https://en.wiktionary.org/api/rest_v1/page/definition/${encodeURIComponent(word)}`,
   );
   const entries = answer?.[language];
-  if (!Array.isArray(entries)) return null;
-  const meanings: Meaning[] = [];
-  let base: string | null = null;
+  if (!Array.isArray(entries)) return { meanings, forms };
   for (const entry of entries) {
     for (const { definition } of entry.definitions) {
       const html = new DOMParser().parseFromString(definition, 'text/html');
       html.querySelectorAll('style, script, ol, ul').forEach((node) => node.remove());
       const text = (html.body.textContent ?? '').replace(/\s+/g, ' ').trim();
-      base ??= html.querySelector('.form-of-definition-link a')?.textContent ?? null;
-      if (text) meanings.push({ kind: entry.partOfSpeech, text });
+      const base = html.querySelector('.form-of-definition-link a')?.textContent;
+      if (base) forms.push({ kind: entry.partOfSpeech, how: howFormed(text), base });
+      else if (text) meanings.push({ kind: entry.partOfSpeech, text });
     }
   }
-  if (base && base !== word && meanings.length > 0 && / of /.test(meanings[0].text)) {
-    const found = await fullMeaning(base, language);
-    if (found) return found;
-  }
-  return meanings.length > 0 ? { word, meanings, language } : null;
+  return { meanings, forms };
+}
+
+async function fullMeaning(word: string, language: string): Promise<Entry | null> {
+  const own = await readFullEntry(word, language);
+  return joinMeanings(word, language, own, async (base) => (await readFullEntry(base, language)).meanings);
 }
 
 export async function lookUp(text: string, language: string): Promise<Entry | null> {
@@ -87,7 +116,10 @@ export async function lookUp(text: string, language: string): Promise<Entry | nu
       const entry = await fullMeaning(spelling, language);
       if (entry) return entry;
     }
-    return null;
+    if (language !== 'zh') return null;
+    // Simplified Chinese words only point to the traditional spelling, where the meaning is.
+    const traditional = (await wikitext('en', text))?.match(/\{\{zh-see\|([^|}]+)/)?.[1];
+    return traditional ? fullMeaning(traditional, language) : null;
   }
   for (const spelling of spellings) {
     const entry = await simpleMeaning(spelling);
@@ -112,13 +144,13 @@ export async function lookUp(text: string, language: string): Promise<Entry | nu
 }
 
 /** The word in the reader's own language. Wiktionary keeps translations for English words only. */
-export async function translate(word: string, languageCode: string): Promise<string[]> {
+export async function translate(word: string, kind: string, languageCode: string): Promise<string[]> {
   const page = await wikitext('en', word);
   if (!page) return [];
   if (hasTranslationPage(page)) {
     const own = await wikitext('en', `${word}/translations`);
-    const found = own ? readTranslations(own, languageCode) : [];
+    const found = own ? readTranslations(own, languageCode, kind) : [];
     if (found.length > 0) return found;
   }
-  return readTranslations(page, languageCode);
+  return readTranslations(page, languageCode, kind);
 }

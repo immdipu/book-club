@@ -7,7 +7,7 @@ import { set, showNotice, useApp } from '../state.ts';
 import { DictionaryOffline, lookUp, translate, type Entry } from '../words/dictionary.ts';
 import { chooseLanguage, guessLanguage, languages, myLanguage } from '../words/languages.ts';
 import { canSpeak, speak } from '../words/speech.ts';
-import { cleanWord } from '../words/wikitext.ts';
+import { cleanWord, type Meaning } from '../words/wikitext.ts';
 
 /** Finds a place for the card that leaves the word itself visible. */
 function usePlace() {
@@ -68,7 +68,7 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
       (entry) => {
         if (!isCurrent) return;
         setAnswer(entry ?? 'none');
-        if (entry) void rememberWord(entry.word, page, index);
+        if (entry) void rememberWord(entry.base, page, index);
       },
       (error) => isCurrent && setAnswer(error instanceof DictionaryOffline ? 'offline' : 'none'),
     );
@@ -82,7 +82,7 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
     setTranslations(null);
     if (!entry || entry.language !== 'en' || !language) return;
     let isCurrent = true;
-    translate(entry.word, language).then(
+    translate(entry.base, entry.meanings[0].kind, language).then(
       (found) => isCurrent && setTranslations(found),
       () => isCurrent && setTranslations([]),
     );
@@ -182,6 +182,9 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
   );
 }
 
+const labelOf = (meaning?: Meaning) =>
+  meaning && [meaning.kind.toLowerCase(), meaning.from].filter(Boolean).join(', ');
+
 function Meanings({ entry }: { entry: Entry }) {
   const [isLong, setLong] = useState(false);
   const shown = isLong ? entry.meanings.slice(0, 12) : entry.meanings.slice(0, 2);
@@ -190,7 +193,7 @@ function Meanings({ entry }: { entry: Entry }) {
       <ul>
         {shown.map((meaning, place) => (
           <li key={place}>
-            {meaning.kind !== shown[place - 1]?.kind && <i>{meaning.kind.toLowerCase()}</i>}
+            {labelOf(meaning) !== labelOf(shown[place - 1]) && <i>{labelOf(meaning)}</i>}
             {meaning.text}
           </li>
         ))}
