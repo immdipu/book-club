@@ -167,15 +167,6 @@ test('a page is there when all its parts are, and only pages someone asked for c
   pages.close();
 });
 
-test('a book that was opened a moment ago is not asked for twice', () => {
-  let asked = 0;
-  const pages = new RemotePages('b1', () => (asked += 1));
-  pages.watch(0, 1);
-  pages.askNow();
-  assert.equal(asked, 1);
-  pages.close();
-});
-
 test('sending pages', { concurrency: true }, async (sending) => {
   const tests = [
     sending.test('pages that people flip past are not sent', async () => {

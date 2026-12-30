@@ -201,7 +201,8 @@ export async function joinTable(): Promise<void> {
   const signal = newAttempt();
   await readShelf();
   const { table, library, me } = get();
-  if (!table?.book || signal.aborted || !canJoin(get())) return;
+  if (!table?.book || signal.aborted) return;
+  if (!canJoin(get())) return closeEndedBook();
   const shared = table.book;
 
   let book: OpenBook | null = null;
@@ -215,13 +216,10 @@ export async function joinTable(): Promise<void> {
     if (book) closePages(book);
     return joinTable();
   }
-  if (!book && shared.free) {
-    closeEndedBook();
-    return;
-  }
-  if (!book && table.holder === me?.id) {
+  if (!book && (shared.free || table.holder === me?.id)) {
     // The room waits for a PDF that I don't share any more, or that this browser did not keep.
-    setTable({ book: null });
+    if (!shared.free) setTable({ book: null });
+    closeEndedBook();
     return;
   }
   book ??= sentBook(shared);
@@ -519,7 +517,6 @@ function receiveTable(from: string, arrived: Table) {
   // While I read, nobody knows the room's page better than I do.
   if (isMyTurn(state) && isMyTurn(get())) moveRoom(page);
   keepUp(readerBefore);
-  if (arrived.holder !== table?.holder) askForPagesNow();
   tellWhereIAm();
 }
 
@@ -561,6 +558,8 @@ function receiveBook(from: string, arrived: Table) {
   }
 }
 
+const isAheadOfMe = (here: Here) => here.turn > (get().table?.turn ?? 0);
+
 function receiveHere(from: string, here: Here) {
   const { others, table, together, hands } = get();
   const before = others[from];
@@ -576,16 +575,20 @@ function receiveHere(from: string, here: Here) {
     const hasJustGotIt = sent?.turn === table.turn && performance.now() - sent.at < 1000;
     if (!hasJustGotIt) sendTable(from);
   }
-  // They know a newer table. When they hear where I am, they send it.
-  if (here.turn > (table?.turn ?? 0)) sendToRoom([from], { type: 'here', here: whereIAm() });
+  // They know a newer table. Usually it is on its way to me too. If it got lost, they send it when they hear where I am.
+  if (isAheadOfMe(here)) {
+    setTimeout(() => {
+      if (isAheadOfMe(here)) sendToRoom([from], { type: 'here', here: whereIAm() });
+    }, 2000);
+  }
 
   const ink = pickInk(myId(), get().ink, get().others);
   if (ink !== get().ink) set({ ink });
 
   keepUp(readerBefore);
   if (together && here.book === table?.book?.id) {
-    // The owner of the PDF is back with it.
-    if (from === table?.holder && before?.book !== here.book) askForPagesNow();
+    // The owner of the PDF knew this table, but opens the PDF again only now. Until then nobody heard what I asked for.
+    if (from === table?.holder && before?.turn === here.turn && before.book !== here.book) askForPagesNow();
     // Without the bars I would not see the raised hand.
     if (here.handUp && !before?.handUp && isMyTurn(get()) && !get().barsShown) showNotice('wants to read next.', from);
   }
@@ -593,13 +596,14 @@ function receiveHere(from: string, here: Here) {
 }
 
 function receive(from: string, data: unknown) {
-  const { me, table, together, book, marks } = get();
+  const { me, others, table, together, book, marks } = get();
   if (from === me?.id) return;
   const message = readMessage(data);
   if (!message) return;
   if (message.type === 'hello') {
     sendToRoom([from], { type: 'here', here: whereIAm() });
-    sendTable(from);
+    // Whoever has just joined the book says hello again, but knows the table.
+    if (others[from]?.book !== table?.book?.id) sendTable(from);
     if (together && table?.book) giveMarks(from, table.book.id);
     return;
   }
@@ -647,8 +651,11 @@ function receivePeople(list: Person[]) {
     sendToRoom(arrived, { type: 'here', here: whereIAm() });
     arrived.forEach(sendTable);
   }
-  // The owner of the PDF came back while I was waiting at the shelf.
-  if (table && arrived.includes(table.holder)) goAlong();
+  // The owner of the PDF is back, and I was waiting at the shelf or for the rest of a page.
+  if (table && arrived.includes(table.holder)) {
+    goAlong();
+    askForPagesNow();
+  }
   keepUp(readerOf(before));
   tellWhereIAm();
 }

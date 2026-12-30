@@ -537,15 +537,20 @@ describe('a room', { concurrency: 5 }, () => {
 
   it('goes on when the person who opened the PDF leaves and comes back', async () => {
     const context = await browser.newContext();
-    const room = await Room.open('ana,minh,yusuf', '', context);
+    const room = await Room.open('ana,minh,yusuf', '&size=phone', context);
     await room.openFile('ana', 'two-columns.pdf');
     await room.of('minh').locator(picture).waitFor();
     await room.page.waitForTimeout(1200);
     await room.leave('ana');
     await room.of('minh').getByText('left with the book').waitFor();
     assert.equal(await room.of('minh').locator(picture).count(), 1, 'the page stays readable');
+    // Leo comes while she is away, and asks for the pages before her PDF is open again.
+    await room.join('leo');
+    await room.of('leo').getByRole('heading', { level: 1 }).waitFor();
+    await room.page.waitForTimeout(500);
     await room.join('ana');
     await room.of('ana').locator(picture).waitFor();
+    await room.of('leo').locator(picture).waitFor();
     await room.key('ana', 'ArrowRight');
     await room.key('ana', 'ArrowRight');
     await room.isOn('ana', 3);

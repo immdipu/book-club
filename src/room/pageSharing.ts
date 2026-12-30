@@ -237,8 +237,6 @@ export class RemotePages {
 
   /** Starts over with whoever has the PDF now, because they just came back. */
   askNow() {
-    // The book was opened a moment ago, and the first question is still on its way.
-    if (this.arrived === 0 && performance.now() - this.lastSign < 1000) return;
     for (const page of this.watched) {
       if (!this.has(page)) this.entry(page).parts = [];
     }
