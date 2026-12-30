@@ -3,7 +3,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from
 import { isCutByLineEnd, textBetween, wholeWord, type PageText } from '../book/pageText.ts';
 import { rememberWord } from '../reading.ts';
 import { addMark, removeMark, showFinger } from '../room/together.ts';
-import { set, useApp, type OpenBook } from '../state.ts';
+import { get, set, useApp, type OpenBook } from '../state.ts';
 import { DictionaryOffline, lookUp, translate, type Entry } from '../words/dictionary.ts';
 import { chooseLanguage, guessLanguage, languages, myLanguage } from '../words/languages.ts';
 import { canSpeak, speak } from '../words/speech.ts';
@@ -11,31 +11,53 @@ import { cleanWord, type Meaning } from '../words/wikitext.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { usePageText } from './usePageText.ts';
 
-/** Finds a place for the card that leaves the word itself visible. */
-function usePlace() {
+/** Finds a place for the card that leaves the word itself visible, again when the phone is turned. */
+function usePlace(page: number, index: number) {
   const card = useRef<HTMLElement>(null);
   const [place, setPlace] = useState<{ className: string; style?: CSSProperties }>({ className: '' });
   useLayoutEffect(() => {
-    const reader = card.current?.closest('.reader')?.getBoundingClientRect();
-    const word = document.querySelector('.panel:not([inert]) :is(.asked-word, .asked)')?.getBoundingClientRect();
-    if (!reader || !word) return;
-    const paper = document.querySelector('.panel:not([inert]) :is(.paper, .flow)')?.getBoundingClientRect();
-    const roomBeside = paper ? reader.right - paper.right : 0;
-    if (roomBeside >= 300) {
-      const top = Math.min(word.top - reader.top - 24, reader.height - 380);
-      const style = {
-        left: paper!.right - reader.left + 14,
-        width: Math.min(roomBeside - 28, 360),
-        top: Math.max(70, top),
-      };
-      setPlace({ className: 'beside', style });
-      return;
-    }
-    const isLow = word.bottom - reader.top > reader.height * 0.5;
-    // As tall as it can be with the word still in sight.
-    const space = isLow ? word.top - reader.top : reader.bottom - word.bottom;
-    setPlace({ className: isLow ? 'at-top' : '', style: { maxHeight: Math.min(space - 26, reader.height * 0.7) } });
-  }, []);
+    const boxOf = (selector: string) =>
+      document.querySelector(`.panel:not([inert]) :is(${selector})`)?.getBoundingClientRect();
+    const find = () => {
+      // Someone may have turned the page while the card is open. Then it stays where it is.
+      if (get().page !== page) return;
+      const reader = card.current?.closest('.reader')?.getBoundingClientRect();
+      const word = boxOf(`.asked-word, [data-word="${index}"]`);
+      const paper = boxOf('.paper, .flow');
+      if (!reader || !word || !paper) return;
+
+      // A low, wide window has no room above or below the word, so the card takes the side that is further from it.
+      if (reader.height < 480 && reader.width > 560) {
+        const roomLeft = word.left - reader.left;
+        const roomRight = reader.right - word.right;
+        const side = roomRight > roomLeft ? { left: 'auto', right: 10 } : { left: 10 };
+        const width = Math.min(Math.max(roomLeft, roomRight) - 22, 360);
+        setPlace({ className: 'beside', style: { ...side, top: 10, width, maxHeight: reader.height - 20 } });
+        return;
+      }
+      const roomBeside = reader.right - paper.right;
+      if (roomBeside >= 300) {
+        const top = Math.max(70, Math.min(word.top - reader.top - 24, reader.height - 380));
+        const style = {
+          left: paper.right - reader.left + 14,
+          width: Math.min(roomBeside - 28, 360),
+          top,
+          maxHeight: reader.height - top - 12,
+        };
+        setPlace({ className: 'beside', style });
+        return;
+      }
+      const isLow = word.bottom - reader.top > reader.height * 0.5;
+      // As tall as it can be with the word still in sight.
+      const space = isLow ? word.top - reader.top : reader.bottom - word.bottom;
+      setPlace({ className: isLow ? 'at-top' : '', style: { maxHeight: Math.min(space - 26, reader.height * 0.7) } });
+    };
+    find();
+    const watcher = new ResizeObserver(find);
+    // The page gets its new size a moment after the window.
+    for (const one of document.querySelectorAll('.reader, .panel:not([inert]) :is(.paper, .flow)')) watcher.observe(one);
+    return () => watcher.disconnect();
+  }, [page, index]);
   return { card, place };
 }
 
@@ -76,7 +98,7 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
   }, [word, bookLanguage, page, index]);
 
   const entry = answer && typeof answer === 'object' ? answer : null;
-  const { card, place } = usePlace();
+  const { card, place } = usePlace(page, index);
   const canTranslate = entry ? entry.language === 'en' : answer === null && bookLanguage === 'en';
   const askTheRoom = hasCompany ? ' Ask the room about it.' : '';
 
