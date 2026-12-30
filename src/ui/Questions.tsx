@@ -40,7 +40,11 @@ export function PasswordCard() {
   return (
     <Card onClose={cancel}>
       <h2>This PDF is locked</h2>
-      <p>{question.wrong ? 'That password didn’t work. Try again.' : 'Type the password of the PDF to open it. It stays on your device.'}</p>
+      <p>
+        {question.wrong
+          ? 'That password didn’t work. Try again.'
+          : 'Type the password of the PDF to open it. It stays on your device.'}
+      </p>
       <input
         type="password"
         value={password}

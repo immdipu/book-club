@@ -24,7 +24,6 @@ export function TurnBar() {
   const me = useApp((state) => state.me);
   const following = useApp((state) => state.following);
   const page = useApp((state) => state.page);
-  const handUp = useApp((state) => state.handUp);
   const isGone = useApp(isBookGone);
 
   if (!isShown || !me) return null;
@@ -58,21 +57,34 @@ export function TurnBar() {
         <Name id={reader} width={150} />
         <span className="turn-note">{isAway ? `On page ${readerPage + 1}` : 'Reading aloud'}</span>
       </span>
-      {isAway ? (
-        <button className="solid" onClick={followReader}>
-          Go there
-        </button>
-      ) : mayTakeTurn() ? (
-        <button className="soft" onClick={takeTurn}>
-          I’ll read
-        </button>
-      ) : (
-        <button className={handUp ? 'soft on' : 'soft'} aria-pressed={handUp} onClick={toggleHand}>
-          <Hand size={17} aria-hidden="true" />
-          {handUp ? 'Waiting' : 'Ask to read'}
-        </button>
-      )}
+      <ListenerButton isAway={isAway} />
     </div>
+  );
+}
+
+/** What I can do while someone else reads: catch up, take the turn, or ask for it. */
+function ListenerButton({ isAway }: { isAway: boolean }) {
+  const mayTake = useApp(mayTakeTurn);
+  const handUp = useApp((state) => state.handUp);
+  if (isAway) {
+    return (
+      <button className="solid" onClick={followReader}>
+        Go there
+      </button>
+    );
+  }
+  if (mayTake) {
+    return (
+      <button className="soft" onClick={takeTurn}>
+        I’ll read
+      </button>
+    );
+  }
+  return (
+    <button className={handUp ? 'soft on' : 'soft'} aria-pressed={handUp} onClick={toggleHand}>
+      <Hand size={17} aria-hidden="true" />
+      {handUp ? 'Waiting' : 'Ask to read'}
+    </button>
   );
 }
 

@@ -1404,20 +1404,16 @@ iframe {
   color: #14202b;
   background: #fff;
 }
+/* The button stays in sight while a long meaning scrolls. */
 .word-card footer {
+  position: sticky;
+  bottom: 0;
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
   padding: 10px 14px 14px;
-}
-/* The button stays in sight while a long meaning scrolls. */
-@media (min-height: 500px) {
-  .word-card footer {
-    position: sticky;
-    bottom: 0;
-    background: var(--panel);
-  }
+  background: var(--panel);
 }
 .marked-by {
   display: flex;
@@ -1443,9 +1439,9 @@ iframe {
 }
 .word-card small {
   margin-left: auto;
-  padding-right: 6px;
+  padding-right: 3px;
   color: var(--soft);
-  font-size: 12.5px;
+  font-size: 12px;
 }
 
 /* Sheets */
@@ -1610,12 +1606,15 @@ iframe {
   overflow-y: auto;
   overscroll-behavior: contain;
 }
+/* The last column is kept free where nothing can be removed, so the page numbers line up. */
 .list .row {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px;
   align-items: center;
 }
 .list .row .icon {
   display: grid;
+  place-items: center;
   width: 44px;
   min-height: 44px;
   padding: 0;

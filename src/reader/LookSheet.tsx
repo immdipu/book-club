@@ -39,7 +39,12 @@ export function LookSheet() {
 
         <div className="themes" role="group" aria-label="Paper colour">
           {themes.map((theme) => (
-            <button key={theme.id} data-theme={theme.id} aria-pressed={look.theme === theme.id} onClick={() => changeLook({ theme: theme.id })}>
+            <button
+              key={theme.id}
+              data-theme={theme.id}
+              aria-pressed={look.theme === theme.id}
+              onClick={() => changeLook({ theme: theme.id })}
+            >
               <span aria-hidden="true">Aa</span>
               {theme.name}
             </button>

@@ -5,7 +5,24 @@ export type Meaning = { kind: string; text: string; from?: string };
 /** "lasted" is the past (how) of the verb (kind) "last" (base). */
 export type Form = { kind: string; how: string; base: string };
 
-const kinds = ['Noun', 'Verb', 'Adjective', 'Adverb', 'Pronoun', 'Preposition', 'Conjunction', 'Interjection', 'Determiner', 'Proper noun', 'Phrase', 'Contraction', 'Expression', 'Auxiliary verb', 'Number', 'Article'];
+const kinds = [
+  'Noun',
+  'Verb',
+  'Adjective',
+  'Adverb',
+  'Pronoun',
+  'Preposition',
+  'Conjunction',
+  'Interjection',
+  'Determiner',
+  'Proper noun',
+  'Phrase',
+  'Contraction',
+  'Expression',
+  'Auxiliary verb',
+  'Number',
+  'Article',
+];
 
 /** Turns wiki markup into plain words. */
 export function plainText(markup: string): string {

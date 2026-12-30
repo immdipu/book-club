@@ -21,12 +21,19 @@ function usePlace() {
     const paper = document.querySelector('.panel:not([inert]) :is(.paper, .flow)')?.getBoundingClientRect();
     const roomBeside = paper ? reader.right - paper.right : 0;
     if (roomBeside >= 300) {
-      const top = Math.min(Math.max(word.top - reader.top - 24, 70), reader.height - 380);
-      setPlace({ className: 'beside', style: { left: paper!.right - reader.left + 14, width: Math.min(roomBeside - 28, 360), top: Math.max(70, top) } });
+      const top = Math.min(word.top - reader.top - 24, reader.height - 380);
+      const style = {
+        left: paper!.right - reader.left + 14,
+        width: Math.min(roomBeside - 28, 360),
+        top: Math.max(70, top),
+      };
+      setPlace({ className: 'beside', style });
       return;
     }
     const isLow = word.bottom - reader.top > reader.height * 0.5;
-    setPlace({ className: isLow ? 'at-top' : '' });
+    // As tall as it can be with the word still in sight.
+    const space = isLow ? word.top - reader.top : reader.bottom - word.bottom;
+    setPlace({ className: isLow ? 'at-top' : '', style: { maxHeight: Math.min(space - 26, reader.height * 0.7) } });
   }, []);
   return { card, place };
 }
@@ -76,6 +83,7 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
   const entry = answer && typeof answer === 'object' ? answer : null;
   const { card, place } = usePlace();
   const canTranslate = entry ? entry.language === 'en' : answer === null && bookLanguage === 'en';
+  const askTheRoom = hasCompany ? ' Ask the room about it.' : '';
 
   return (
     <section ref={card} className={`word-card ${place.className}`} style={place.style} aria-label={`Meaning of ${word}`}>
@@ -93,8 +101,8 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
       {canTranslate && <Translation entry={entry} />}
       <div className="meanings" aria-live="polite">
         {answer === null && <Waiting />}
-        {answer === 'none' && <p className="no-meaning">No meaning found for this word.{hasCompany ? ' Ask the room about it.' : ''}</p>}
-        {answer === 'offline' && <p className="no-meaning">The dictionary can’t be reached right now.{hasCompany ? ' Ask the room about it.' : ''}</p>}
+        {answer === 'none' && <p className="no-meaning">No meaning found for this word.{askTheRoom}</p>}
+        {answer === 'offline' && <p className="no-meaning">The dictionary can’t be reached right now.{askTheRoom}</p>}
         {entry && <Meanings entry={entry} />}
       </div>
       <footer>

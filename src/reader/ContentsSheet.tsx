@@ -1,6 +1,7 @@
 import { Search, X } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { findOnPage, type Hit } from '../book/search.ts';
+import { toggleBookmark } from '../reading.ts';
 import { removeMark, turnTo } from '../room/together.ts';
 import { get, set, useApp, type Place } from '../state.ts';
 import { inkOf } from '../ui/Profile.tsx';
@@ -32,6 +33,15 @@ export function ContentsSheet() {
   const { hits, isSearching } = useSearch(query);
   const isAsking = query.trim().length > 1;
   const currentChapter = book.chapters.filter((one) => one.page <= page).at(-1);
+  const list = useRef<HTMLDivElement>(null);
+
+  // A long list opens at the chapter being read.
+  useLayoutEffect(() => {
+    const current = list.current?.querySelector('.current');
+    if (!list.current || !current) return;
+    const distance = current.getBoundingClientRect().top - list.current.getBoundingClientRect().top;
+    list.current.scrollTop = distance - list.current.clientHeight / 3;
+  }, [tab, isAsking]);
 
   return (
     <Sheet title="Contents" isTall>
@@ -81,7 +91,7 @@ export function ContentsSheet() {
               Words
             </button>
           </div>
-          <div className="list">
+          <div className="list" ref={list}>
             {tab === 'chapters' &&
               book.chapters.map((chapter, index) => (
                 <button
@@ -115,10 +125,15 @@ function MarkList() {
     ...bookmarks.map((page) => ({
       page,
       row: (
-        <button key={`page ${page}`} onClick={() => goTo(page)}>
-          <span className="row-bookmark">Bookmark</span>
-          <small>{page + 1}</small>
-        </button>
+        <div key={`page ${page}`} className="row">
+          <button onClick={() => goTo(page)}>
+            <span className="row-bookmark">Bookmark</span>
+            <small>{page + 1}</small>
+          </button>
+          <button className="icon" aria-label="Remove this bookmark" onClick={() => toggleBookmark(page)}>
+            <X size={17} aria-hidden="true" />
+          </button>
+        </div>
       ),
     })),
     ...marks.map((mark) => ({
