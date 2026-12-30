@@ -39,7 +39,7 @@ export default defineConfig({
   base: './',
   plugins: [react(), testRoom()],
   build: {
-    outDir: 'same-page',
+    outDir: 'book-club',
     emptyOutDir: true,
     target: ['es2020', 'chrome87', 'safari14.1', 'firefox91'],
     chunkSizeWarningLimit: 700,

@@ -1,9 +1,9 @@
-# Same Page
+# Book Club
 
 Open a PDF inside a Free4Talk room and read it together. Everyone follows the reader, sees whose face is
 on which page, and sees highlights as they are drawn. Tap a word for its meaning.
 
-Try it alone: https://immdipu.github.io/same-page/same-page
+Try it alone: https://immdipu.github.io/book-club/book-club
 
 A static site with no server of its own: Vite, React, TypeScript, Zustand and pdf.js.
 
@@ -55,9 +55,9 @@ Meanings and translations come from Wiktionary. Only the word that was tapped is
 
 ## Publish it
 
-1. `npm run build` writes the finished app to `same-page/`. Commit and push that folder.
-2. GitHub Pages serves the main branch. The app is at https://immdipu.github.io/same-page/same-page, and its App
-   Path is `same-page`.
+1. `npm run build` writes the finished app to `book-club/`. Commit and push that folder.
+2. GitHub Pages serves the main branch. The app is at https://immdipu.github.io/book-club/book-club, and its App
+   Path is `book-club`.
 3. Try it in a real room: add `?app-store-dev=true` to the room's address, open the App Store there, choose **Add New
    App** and give it the address above. Then send Free4Talk the publishing email from their
    [Publish Guide](https://github.com/daoquangphuong/app-store/blob/main/Publish-Guide.md).

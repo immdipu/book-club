@@ -82,7 +82,7 @@ const bookPage = (book, text, fontCss) => {
   .verse{text-indent:0;margin:.9em 0 .9em 1.2em;hyphens:none;break-inside:avoid} .verse+p{text-indent:0}
   .end{break-before:page;padding-top:2in;font-size:9.5pt;color:#556} .end p{text-indent:0;margin-bottom:.8em}
   </style><div class="cover"><svg viewBox="0 0 384 605">${cover.art}</svg><header><b>${book.title}</b><i>${book.author}</i></header></div>${text}
-  <div class="end"><p>${book.title} is in the public domain.</p><p>Typeset for Same Page.</p></div>`;
+  <div class="end"><p>${book.title} is in the public domain.</p><p>Typeset for Book Club.</p></div>`;
 };
 
 // Chrome leaves out the space where a heading wraps, and the PDF's list of contents then says "LongTale".

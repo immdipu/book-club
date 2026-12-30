@@ -21,7 +21,7 @@ export type SavedBook = {
   isRemoved?: boolean;
 };
 
-const openStore = () => caches.open('same-page');
+const openStore = () => caches.open('book-club');
 const bookAddress = (key: string) => `./kept/books/${encodeURIComponent(key)}`;
 const fileAddress = (key: string) => `./kept/files/${encodeURIComponent(key)}`;
 const settingsAddress = './kept/settings';

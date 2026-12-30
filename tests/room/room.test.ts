@@ -13,7 +13,7 @@ const port = Number(process.env.PORT ?? (process.env.BUILT ? 5196 : 5197));
 const pdfs = join(import.meta.dirname, '../pdfs');
 // The built app is served as plain files from a folder inside the site, like on GitHub Pages.
 const builtPort = 5198;
-const builtApp = process.env.BUILT ? `http://127.0.0.1:${builtPort}/same-page` : null;
+const builtApp = process.env.BUILT ? `http://127.0.0.1:${builtPort}/book-club` : null;
 let builtServer: ChildProcess | undefined;
 let server: ViteDevServer;
 let browser: Browser;

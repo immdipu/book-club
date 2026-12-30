@@ -29,7 +29,7 @@ export function Home() {
     <main className="home">
       <section className="home-start">
         <div className="home-top">
-          <span className="wordmark">Same Page</span>
+          <span className="wordmark">Book Club</span>
           <span className="faces">
             {people.slice(0, 6).map((person) => (
               <Avatar key={person.id} id={person.id} size={28} />
