@@ -169,7 +169,8 @@ class Room {
   }
   /** What a person does before the next tap: see what came up, and let it come to rest. */
   async lookAround(id: string) {
-    await this.page.waitForTimeout(400);
+    // Longer than a double tap, or the next tap would count as the second half of one.
+    await this.page.waitForTimeout(550);
     await this.of(id).waitForFunction(() => {
       const isMoving = (one: Animation) => one.playState === 'running' && one.effect?.getTiming().iterations !== Infinity;
       return !document.getAnimations().some(isMoving);
@@ -835,6 +836,17 @@ describe('a room', { concurrency: 5 }, () => {
     await room.lookAround('ana');
     const [over, word] = [(await card.boundingBox())!, (await room.of('ana').locator('.asked-word').boundingBox())!];
     assert.ok(over.x > word.x + word.width || over.x + over.width < word.x, JSON.stringify({ over, word }));
+
+    // A window that only gets wider moves the page, and the card goes along.
+    for (const width of [1180, 1400]) {
+      await room.page.locator('iframe[name="ana"]').evaluate((frame, width) => {
+        frame.style.width = `${width}px`;
+        frame.style.height = '720px';
+      }, width);
+      await room.lookAround('ana');
+      const [beside, paper] = [(await card.boundingBox())!, (await room.of('ana').locator('.panel:not([inert]) .paper').boundingBox())!];
+      assert.ok(beside.x > paper.x + paper.width, JSON.stringify({ width, beside, paper }));
+    }
     await room.done();
   });
 

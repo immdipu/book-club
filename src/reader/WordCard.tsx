@@ -26,18 +26,11 @@ function usePlace(page: number, index: number) {
       const paper = boxOf('.paper, .flow');
       if (!reader || !word || !paper) return;
 
-      // A low, wide window has no room above or below the word, so the card takes the side that is further from it.
-      if (reader.height < 480 && reader.width > 560) {
-        const roomLeft = word.left - reader.left;
-        const roomRight = reader.right - word.right;
-        const side = roomRight > roomLeft ? { left: 'auto', right: 10 } : { left: 10 };
-        const width = Math.min(Math.max(roomLeft, roomRight) - 22, 360);
-        setPlace({ className: 'beside', style: { ...side, top: 10, width, maxHeight: reader.height - 20 } });
-        return;
-      }
+      const isLowWindow = reader.height < 480;
       const roomBeside = reader.right - paper.right;
       if (roomBeside >= 300) {
-        const top = Math.max(70, Math.min(word.top - reader.top - 24, reader.height - 380));
+        const highest = isLowWindow ? 10 : 70;
+        const top = Math.max(highest, Math.min(word.top - reader.top - 24, reader.height - 380));
         const style = {
           left: paper.right - reader.left + 14,
           width: Math.min(roomBeside - 28, 360),
@@ -47,6 +40,15 @@ function usePlace(page: number, index: number) {
         setPlace({ className: 'beside', style });
         return;
       }
+      // A low, wide window has no room above or below the word, so the card takes the side that is further from it.
+      if (isLowWindow && reader.width > 560) {
+        const roomLeft = word.left - reader.left;
+        const roomRight = reader.right - word.right;
+        const side = roomRight > roomLeft ? { left: 'auto', right: 10 } : { left: 10 };
+        const width = Math.min(Math.max(roomLeft, roomRight) - 22, 360);
+        setPlace({ className: 'beside', style: { ...side, top: 10, width, maxHeight: reader.height - 20 } });
+        return;
+      }
       const isLow = word.bottom - reader.top > reader.height * 0.5;
       // As tall as it can be with the word still in sight.
       const space = isLow ? word.top - reader.top : reader.bottom - word.bottom;
@@ -54,8 +56,8 @@ function usePlace(page: number, index: number) {
     };
     find();
     const watcher = new ResizeObserver(find);
-    // The page gets its new size a moment after the window.
-    for (const one of document.querySelectorAll('.reader, .panel:not([inert]) :is(.paper, .flow)')) watcher.observe(one);
+    // The page gets its new place and size a moment after the window.
+    for (const one of document.querySelectorAll('.panel:not([inert]), .panel:not([inert]) :is(.paper, .flow)')) watcher.observe(one);
     return () => watcher.disconnect();
   }, [page, index]);
   return { card, place };
