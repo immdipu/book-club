@@ -1,8 +1,9 @@
 import { FileUp, X } from 'lucide-react';
-import { useRef, type ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
 import type { SavedBook } from '../book/library.ts';
+import { loadPdfJs } from '../book/pdf.ts';
 import { forgetBook, openFile, openFree, openSaved } from '../reading.ts';
 import { joinTable, startReading } from '../room/together.ts';
 import { canJoin, companions } from '../room/who.ts';
@@ -15,6 +16,14 @@ export function Home() {
   const people = useApp((state) => state.people);
   const ink = useApp((state) => state.ink);
   const isRoomReading = useApp((state) => canJoin(state) && companions(state).length > 0);
+
+  // Gets ready to open a book while this person looks at the shelf. When others are here, the pages they read may be
+  // on their way, and those go first.
+  const isAlone = people.length < 2;
+  useEffect(() => {
+    const timer = setTimeout(() => loadPdfJs().catch(() => {}), isAlone ? 500 : 3000);
+    return () => clearTimeout(timer);
+  }, [isAlone]);
 
   return (
     <main className="home">

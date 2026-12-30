@@ -5,10 +5,11 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
 import { covers } from './covers.mjs';
+import { packBook } from './pack.mjs';
 
 const here = import.meta.dirname;
 const output = join(here, '../../public/books');
-const fonts = join(here, '../../node_modules/@fontsource-variable/literata/files');
+const fonts = join(here, '../../node_modules/@fontsource/literata/files');
 
 const books = [
   { id: 'aesop', source: 21, title: 'Aesop’s Fables', author: 'Aesop', skip: ['PREFACE', 'LIFE OF AESOP', 'FOOTNOTES'], keep: 60 },
@@ -56,10 +57,12 @@ function cleanBook({ html, skip, keep }) {
     .join('\n');
 }
 
-const fontFace = async (style) => {
-  const file = await readFile(join(fonts, `literata-latin-wght-${style}.woff2`));
-  return `@font-face{font-family:Literata;font-style:${style};font-weight:200 900;src:url(data:font/woff2;base64,${file.toString('base64')})}`;
+// One file per weight. Chrome cannot put a variable font into a PDF, and draws every letter instead.
+const fontFace = async ([weight, style]) => {
+  const file = await readFile(join(fonts, `literata-latin-${weight}-${style}.woff2`));
+  return `@font-face{font-family:Literata;font-style:${style};font-weight:${weight};src:url(data:font/woff2;base64,${file.toString('base64')})}`;
 };
+const faces = [[400, 'normal'], [400, 'italic'], [500, 'normal'], [600, 'normal'], [700, 'normal']];
 
 const bookPage = (book, text, fontCss) => {
   const cover = covers[book.id];
@@ -92,7 +95,7 @@ const keepSpaces = (text) =>
 
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ channel: 'chrome' });
-const fontCss = (await Promise.all(['normal', 'italic'].map(fontFace))).join('');
+const fontCss = (await Promise.all(faces.map(fontFace))).join('');
 const originals = process.argv[2];
 
 await Promise.all(
@@ -109,7 +112,8 @@ await Promise.all(
     await page.setContent(bookPage(book, keepSpaces(await readFile(textFile, 'utf8')), fontCss));
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: join(output, `${book.id}.jpg`), type: 'jpeg', quality: 86, clip: { x: 0, y: 0, width: 384, height: 604 } });
-    await page.pdf({ path: join(output, `${book.id}.pdf`), preferCSSPageSize: true, printBackground: true, outline: true, tagged: true });
+    const pdf = await page.pdf({ preferCSSPageSize: true, printBackground: true, outline: true, tagged: true });
+    await writeFile(join(output, `${book.id}.pdf`), packBook(pdf));
     await page.close();
   }),
 );

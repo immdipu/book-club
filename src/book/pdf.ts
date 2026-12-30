@@ -16,13 +16,17 @@ export class PdfError extends Error {
 
 const assets = new URL('./pdfjs/', document.baseURI).href;
 
-// pdf.js is large, so it loads only when a book is opened.
+// pdf.js is large, so it does not hold up the first screen. The shelf loads it once it is there.
 let loading: Promise<typeof import('pdfjs-dist')> | null = null;
 
 export function loadPdfJs() {
   loading ??= import('pdfjs-dist/legacy/build/pdf.min.mjs').then((pdfjs) => {
     pdfjs.GlobalWorkerOptions.workerSrc = `${assets}pdf.worker.min.mjs`;
     pdfjs.GlobalWorkerOptions.rendererSrc = `${assets}pdf.renderer.min.mjs`;
+    // pdf.js asks for these two when a book opens. This way the browser already has them.
+    for (const part of [pdfjs.GlobalWorkerOptions.workerSrc, pdfjs.GlobalWorkerOptions.rendererSrc]) {
+      fetch(part).then((answer) => answer.blob()).catch(() => {});
+    }
     return pdfjs;
   });
   loading.catch(() => {
@@ -75,6 +79,8 @@ export class Pdf {
       iccUrl: `${assets}iccs/`,
       // A file picked by a stranger never needs to run scripts or forms here.
       enableXfa: false,
+      // One download instead of many small ones: pdf.js never asks again for a piece that got lost on the way.
+      disableRange: true,
       verbosity: 0,
     });
     try {
