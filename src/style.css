@@ -1262,11 +1262,15 @@ iframe {
 .notice button {
   margin: -12px -17px -12px 0;
   padding: 12px 17px;
+  border-radius: 15px;
   color: inherit;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
   pointer-events: auto;
+}
+.notice button:focus-visible {
+  outline-offset: -8px;
 }
 @keyframes drop {
   from {
