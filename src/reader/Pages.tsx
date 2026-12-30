@@ -19,15 +19,20 @@ export function scrollPage(distance: number): boolean {
 
 export const calmMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/** All pages lie side by side in one wide strip. Swiping is the browser's own scrolling, so it stays smooth. */
+/**
+ * All pages lie side by side in one wide strip. Swiping is the browser's own scrolling, so it follows the finger.
+ * Keys, buttons and the reader I follow put the strip on a page at once, and the papers slide after it.
+ */
 export function Pages() {
   const book = useApp((state) => state.book);
   const page = useApp((state) => state.page);
   const view = useApp((state) => state.look.view);
   const strip = useRef<HTMLDivElement>(null);
-  /** Where the app itself is taking the strip. Until it rests there, scrolling is not the person's own. */
-  const goingTo = useRef<{ page: number; glides: boolean } | null>(null);
+  const papers = useRef<HTMLDivElement>(null);
+  /** The page the app itself put on screen. Until the strip rests there, scrolling is not the person's own. */
+  const goingTo = useRef<number | null>(null);
   const restTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const turnedAt = useRef(0);
   const [size, setSize] = useState({ width: 0, height: 0 });
   const lastWidth = useRef(0);
 
@@ -41,22 +46,27 @@ export function Pages() {
     return () => watcher.disconnect();
   }, []);
 
-  const putOn = (wantedPage: number, glides = false) => {
+  const putOn = (wantedPage: number) => {
     const element = strip.current;
     if (!element) return;
     const left = wantedPage * element.clientWidth;
-    if (Math.abs(element.scrollLeft - left) < 1) return;
-    element.scrollTo({ left, behavior: glides ? 'smooth' : 'instant' });
+    if (Math.abs(element.scrollLeft - left) >= 1) element.scrollTo({ left, behavior: 'instant' });
   };
 
   /** Once the strip has been still for a moment, it is the person's again. */
   const waitForRest = () => {
     clearTimeout(restTimer.current);
     restTimer.current = setTimeout(() => {
-      const going = goingTo.current;
       goingTo.current = null;
-      if (going) putOn(going.page);
     }, 150);
+  };
+
+  /** The strip is already on the new page. The papers start where they were and slide into place. */
+  const slideFrom = (distance: number) => {
+    papers.current?.animate([{ transform: `translateX(${distance}px)` }, { transform: 'none' }], {
+      duration: 280,
+      easing: 'cubic-bezier(0.22, 0.8, 0.2, 1)',
+    });
   };
 
   useLayoutEffect(() => {
@@ -66,11 +76,14 @@ export function Pages() {
     lastWidth.current = size.width;
     const shown = Math.round(element.scrollLeft / size.width);
     if (!wasResized && shown === page && goingTo.current === null) return;
-    const isNeighbour = Math.abs(shown - page) === 1;
-    const glides = isNeighbour && !wasResized && !calmMotion();
-    goingTo.current = { page, glides };
-    putOn(page, glides);
+    goingTo.current = page;
+    putOn(page);
     waitForRest();
+    const isNeighbour = Math.abs(shown - page) === 1;
+    // Someone who flips through quickly wants to see pages, not movement.
+    const isFlipping = performance.now() - turnedAt.current < 150;
+    turnedAt.current = performance.now();
+    if (isNeighbour && !isFlipping && !wasResized && !calmMotion()) slideFrom((page - shown) * size.width);
   }, [page, size.width]);
   useEffect(() => () => clearTimeout(restTimer.current), []);
 
@@ -84,10 +97,11 @@ export function Pages() {
 
   const onScroll = () => {
     const element = strip.current;
-    if (!element || size.width === 0) return;
+    // While the window changes its size, the browser moves the strip before the pages have their new places.
+    if (!element || element.clientWidth !== size.width) return;
     if (goingTo.current !== null) {
-      // When a jump cuts a glide short, the browser still adds the rest of the glide to it.
-      if (!goingTo.current.glides) putOn(goingTo.current.page);
+      // A swipe that was still rolling out can push the strip a little further.
+      putOn(goingTo.current);
       waitForRest();
       return;
     }
@@ -100,25 +114,31 @@ export function Pages() {
     <>
       <div className="strip" ref={strip} onScroll={onScroll} onTouchStart={letGo} onPointerDown={letGo}>
         <div className="strip-inner" style={{ width: book.pageCount * size.width }}>
-          {size.width > 0 &&
-            shownPages.map((one) => (
-              <div
-                key={one}
-                className="panel"
-                style={{ left: one * size.width, width: size.width }}
-                ref={(element) => {
-                  if (element && one === page) currentPanel = element;
-                }}
-                aria-hidden={one !== page}
-                inert={one !== page}
-              >
-                {view === 'text' ? (
-                  <TextPage book={book} page={one} />
-                ) : (
-                  <PicturePage book={book} page={one} space={size} />
-                )}
-              </div>
-            ))}
+          {/* Swipes stop here. These places stay still while the papers slide. */}
+          {shownPages.map((one) => (
+            <div key={one} className="stop" style={{ left: one * size.width, width: size.width }} />
+          ))}
+          <div className="papers" ref={papers}>
+            {size.width > 0 &&
+              shownPages.map((one) => (
+                <div
+                  key={one}
+                  className="panel"
+                  style={{ left: one * size.width, width: size.width }}
+                  ref={(element) => {
+                    if (element && one === page) currentPanel = element;
+                  }}
+                  aria-hidden={one !== page}
+                  inert={one !== page}
+                >
+                  {view === 'text' ? (
+                    <TextPage book={book} page={one} />
+                  ) : (
+                    <PicturePage book={book} page={one} space={size} />
+                  )}
+                </div>
+              ))}
+          </div>
         </div>
       </div>
       <button className="edge edge-left" aria-label="Previous page" disabled={page === 0} onClick={() => turnTo(page - 1)}>

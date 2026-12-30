@@ -182,14 +182,30 @@ describe('a room', { concurrency: 5 }, () => {
     await room.done();
   });
 
-  it('rests on the right page when the reader turns pages quickly', async () => {
+  it('rests exactly on a page when pages turn quickly', async () => {
     const room = await Room.open('ana,minh');
     await room.openFree('ana', 'The Happy Prince');
     await room.isOn('minh', 1);
-    for (let turn = 0; turn < 14; turn += 1) await room.key('ana', 'ArrowRight');
-    await room.page.waitForTimeout(600);
-    await room.isOn('ana', 15);
-    await room.isOn('minh', 15);
+    const places = await room.of('ana').evaluate(async () => {
+      const wait = (milliseconds: number) => new Promise((done) => setTimeout(done, milliseconds));
+      const press = (key: string) => document.body.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true }));
+      const strip = document.querySelector('.strip')!;
+      const found: number[] = [];
+      for (const pause of [60, 70, 80, 90, 100, 110, 120, 130]) {
+        press('Home');
+        await wait(350);
+        press('ArrowRight');
+        await wait(pause + 40);
+        press('ArrowRight');
+        await wait(pause);
+        press('ArrowRight');
+        await wait(400);
+        found.push(strip.scrollLeft / strip.clientWidth);
+      }
+      return found;
+    });
+    assert.deepEqual(places, places.map(() => 3));
+    await room.isOn('minh', 4);
     await room.done();
   });
 

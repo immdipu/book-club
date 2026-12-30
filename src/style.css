@@ -572,14 +572,28 @@ iframe {
   position: relative;
   height: 100%;
 }
+.stop {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  pointer-events: none;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+/* No width of its own: a layer as wide as the whole book would be heavy to move. */
+.papers {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+}
 .panel {
   position: absolute;
   top: 0;
   height: 100%;
   overflow: auto;
   overscroll-behavior-y: contain;
-  scroll-snap-align: start;
-  scroll-snap-stop: always;
   scrollbar-width: none;
 }
 .panel::-webkit-scrollbar {
