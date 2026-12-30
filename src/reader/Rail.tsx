@@ -8,6 +8,8 @@ import { spreadPins } from './railLayout.ts';
 
 const mostFaces = 3;
 const faceStep = 8;
+/** On a shorter rail than this, faces would cover each other. People are dots in their own colour there. */
+const shortRail = 260;
 
 /** The book from the first page to the last. Drag to move, and see who is on another page. */
 export function Rail() {
@@ -48,19 +50,21 @@ export function Rail() {
     const where = pageOf(id);
     if (where !== shown) groups.set(where, [...(groups.get(where) ?? []), id]);
   }
+  const isShort = width < shortRail;
+  const pinSize = isShort ? 14 : 30;
   const largestGroup = Math.min(mostFaces, Math.max(1, ...[...groups.values()].map((ids) => ids.length)));
   // My own handle keeps its true place and the faces make room for it.
   const handle = partOf(shown) * width;
   const places = spreadPins(
     [...groups.keys()].map((where) => ({ id: String(where), at: partOf(where) })),
     width,
-    30 + (largestGroup - 1) * faceStep,
+    pinSize + (largestGroup - 1) * faceStep,
     handle,
   );
   const chapter = dragged === null ? undefined : book.chapters.filter((one) => one.page <= dragged).at(-1);
 
   return (
-    <div className={dragged === null ? 'rail' : 'rail dragging'}>
+    <div className={`rail ${isShort ? 'short' : ''} ${dragged === null ? '' : 'dragging'}`}>
       <div
         className="rail-touch"
         role="slider"
@@ -114,7 +118,7 @@ export function Rail() {
               aria-label={`Go to page ${where + 1}, where this person is`}
               onClick={() => turnTo(where)}
             >
-              <Avatar id={id} size={26} />
+              {isShort ? <span className="rail-dot" style={{ background: inkOf(others[id].ink) }} /> : <Avatar id={id} size={26} />}
             </button>
           );
         })}
