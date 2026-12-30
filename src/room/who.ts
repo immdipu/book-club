@@ -29,14 +29,24 @@ export function readerOf(state: State): string | null {
 
 export const isMyTurn = (state: State) => state.together && state.me !== null && readerOf(state) === state.me.id;
 
+/** I asked to read, and the room is still in the same book. */
+export const isHandUp = ({ together, handUp, table }: State) =>
+  together && handUp !== null && handUp === table?.book?.id;
+
 export function mayTakeTurn(state: State): boolean {
-  const { me, table } = state;
-  return readerOf(state) === null || table?.holder === me?.id || me?.role === 'OWNER';
+  const { me, table, others } = state;
+  const reader = readerOf(state);
+  if (reader === null || others[reader]?.away) return true;
+  return table?.holder === me?.id || me?.role === 'OWNER';
 }
 
 export function mayChangeBook(state: State): boolean {
   return !state.table?.book || !state.me || isMyTurn(state) || mayTakeTurn(state);
 }
+
+/** The owner of the room can end a book that somebody else opened. */
+export const mayCloseForEveryone = ({ me, table }: State) =>
+  me?.role === 'OWNER' && Boolean(table?.book) && table?.holder !== me.id;
 
 /** The pages came from someone who is no longer reading. */
 export function isBookGone(state: State): boolean {
@@ -46,11 +56,10 @@ export function isBookGone(state: State): boolean {
   return !isHere || !isProbablyReading(state, table.holder);
 }
 
-/** A private PDF can only be read while its owner is here, unless this device has the same file. */
-export function canJoin({ table, people, library }: State): boolean {
+/** A private PDF can only be read while its owner is here. */
+export function canJoin({ table, people }: State): boolean {
   if (!table?.book) return false;
-  const holderIsHere = people.some((person) => person.id === table.holder);
-  return holderIsHere || table.book.free !== null || library.some((one) => one.key === table.book?.key);
+  return table.book.free !== null || people.some((person) => person.id === table.holder);
 }
 
 /** The others read pages that come from this device, so without me their book closes too. */

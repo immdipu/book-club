@@ -51,7 +51,7 @@ test('the turn goes back to the holder, then to nobody', () => {
 
 test('only somebody who has the book open can be the reader', () => {
   const now = table(3, 'ana', 'minh');
-  const here = (bookId: string | null, turn = 3): Here => ({ book: bookId, page: 0, following: true, handUp: false, ink: 0, turn });
+  const here = (bookId: string | null, turn = 3): Here => ({ book: bookId, page: 0, following: true, handUp: false, away: false, ink: 0, turn });
   const room = (others: Record<string, Here>) =>
     ({
       me: { id: 'yusuf', role: 'GUEST' },
@@ -74,7 +74,7 @@ test('two people never keep the same colour', () => {
 
 test('a long list of chapters is cut to the main ones', () => {
   const chapters = Array.from({ length: 300 }, (_, page) => ({ title: `Part ${page}`, page, depth: page % 10 === 0 ? 0 : 1 }));
-  assert.equal(mainChapters(chapters.slice(0, 50)).length, 50, 'a usual book keeps all of them');
+  assert.equal(mainChapters(chapters.slice(0, 150)).length, 150, 'a usual book keeps all of them');
   assert.ok(mainChapters(chapters).every((one) => one.depth === 0));
   assert.equal(mainChapters(chapters).length, 30);
 });
@@ -102,6 +102,7 @@ const calm = (milliseconds: number) => new Promise((resolve) => setTimeout(resol
 
 /** One person sends a PDF of 100 pages to others over a line that is as slow and as far as you like. */
 function readTogether(people: string[], { kilobytesPerSecond = 5000, delay = 5 } = {}) {
+  const line = { delay };
   let freeAt = 0;
   const sent: string[] = [];
   const maker = {
@@ -114,19 +115,20 @@ function readTogether(people: string[], { kilobytesPerSecond = 5000, delay = 5 }
     sent.push(`${type} ${page} to ${to}`);
     const now = performance.now();
     freeAt = Math.max(freeAt, now) + wire.length / kilobytesPerSecond;
-    setTimeout(() => followers[to]?.receive(readMessage(JSON.parse(wire)) as Piece), freeAt - now + delay);
+    setTimeout(() => followers[to]?.receive(readMessage(JSON.parse(wire)) as Piece), freeAt - now + line.delay);
   };
-  const newSender = () => new PageSender('b1', maker, send, (id) => id in followers);
+  const newSender = () => new PageSender('b1', maker, send);
   const room = { sent, sender: newSender() };
   const join = (id: string) =>
     new RemotePages('b1', (want) => {
-      setTimeout(() => room.sender.asked(id, readMessage(JSON.parse(JSON.stringify(want))) as Want), delay);
+      setTimeout(() => room.sender.asked(id, readMessage(JSON.parse(JSON.stringify(want))) as Want), line.delay);
     });
   const followers: Record<string, RemotePages> = {};
   for (const id of people) followers[id] = join(id);
   const everyone = Object.values(followers);
   return {
     sent,
+    line,
     followers,
     turnTo: (page: number) => everyone.forEach((one) => one.watch(page, page + 1)),
     comeBack(id: string) {
@@ -165,6 +167,15 @@ test('a page is there when all its parts are, and only pages someone asked for c
   pages.close();
 });
 
+test('a book that was opened a moment ago is not asked for twice', () => {
+  let asked = 0;
+  const pages = new RemotePages('b1', () => (asked += 1));
+  pages.watch(0, 1);
+  pages.askNow();
+  assert.equal(asked, 1);
+  pages.close();
+});
+
 test('sending pages', { concurrency: true }, async (sending) => {
   const tests = [
     sending.test('pages that people flip past are not sent', async () => {
@@ -200,6 +211,19 @@ test('sending pages', { concurrency: true }, async (sending) => {
       room.turnTo(0);
       const first = await room.until((one) => one.picture(0));
       assert.ok(first < 1500, `it took ${Math.round(first)} ms`);
+      room.close();
+    }),
+    sending.test('finds its pace again when the line becomes longer', async () => {
+      const room = readTogether(['minh']);
+      room.turnTo(0);
+      await room.until((one) => one.picture(1));
+      room.line.delay = 250;
+      let last = 0;
+      for (const page of [10, 20, 30]) {
+        room.turnTo(page);
+        last = await room.until((one) => one.picture(page + 1));
+      }
+      assert.ok(last < 5000, `it took ${Math.round(last)} ms`);
       room.close();
     }),
     sending.test('even a big crowd gets the picture', async () => {

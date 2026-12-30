@@ -1,7 +1,7 @@
 import { Hand } from 'lucide-react';
 import { useShallow } from 'zustand/react/shallow';
-import { passTo, readAlone, readTogether, takeTurn, turnTo } from '../room/together.ts';
-import { companions, isMyTurn, mayTakeTurn, readerOf } from '../room/who.ts';
+import { closeForEveryone, passTo, readAlone, readTogether, takeTurn, turnTo } from '../room/together.ts';
+import { canJoin, companions, isMyTurn, mayCloseForEveryone, mayTakeTurn, readerOf } from '../room/who.ts';
 import { set, useApp } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
@@ -10,22 +10,28 @@ export function PeopleSheet() {
   const people = useApp((state) => state.people);
   const me = useApp((state) => state.me);
   const others = useApp((state) => state.others);
+  const hands = useApp((state) => state.hands);
   const together = useApp((state) => state.together);
   const page = useApp((state) => state.page);
   const canShare = useApp((state) => state.book?.pages.kind === 'here');
   const inRoomBook = useApp(useShallow(companions));
+  const isRoomReading = useApp((state) => canJoin(state) && companions(state).length > 0);
   const reader = useApp(readerOf);
   const mayTake = useApp(mayTakeTurn);
   const mayPass = useApp((state) => isMyTurn(state) || (state.together && mayTakeTurn(state)));
+  const mayClose = useApp(mayCloseForEveryone);
   const listed = people.filter((person) => person.id !== me?.id);
   const closing = (action: () => void) => () => {
     action();
     set({ sheet: null });
   };
 
+  let title = 'In the room';
+  if (together && inRoomBook.length > 0) title = mayPass ? 'Who reads next?' : 'Reading together';
+
   return (
     <Sheet title="People reading">
-      <h2 className="sheet-title">{mayPass ? 'Who reads next?' : 'Reading together'}</h2>
+      <h2 className="sheet-title">{title}</h2>
       <ul className="people">
         {listed.map(({ id }) => {
           const here = others[id];
@@ -33,7 +39,7 @@ export function PeopleSheet() {
           const isWaiting = isInBook && here.handUp && id !== reader;
           const isElsewhere = isInBook && together && here.page !== page;
           return (
-            <li key={id} style={{ order: isWaiting ? 0 : 1 }}>
+            <li key={id} style={{ order: isWaiting ? hands.indexOf(id) : hands.length }}>
               <Avatar id={id} size={40} />
               <span className="person">
                 <Name id={id} width={130} />
@@ -75,7 +81,12 @@ export function PeopleSheet() {
         )}
         {!together && canShare && (
           <button className="soft" onClick={closing(readTogether)}>
-            {inRoomBook.length > 0 ? 'Read with the room' : 'Read together'}
+            {isRoomReading ? 'Read with the room' : 'Read together'}
+          </button>
+        )}
+        {mayClose && (
+          <button className="plain" onClick={closing(closeForEveryone)}>
+            Close for everyone
           </button>
         )}
       </div>

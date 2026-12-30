@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { turnTo } from '../room/together.ts';
-import { companions } from '../room/who.ts';
+import { companions, readerOf } from '../room/who.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 import { spreadPins } from './railLayout.ts';
@@ -15,6 +15,7 @@ export function Rail() {
   const page = useApp((state) => state.page);
   const readers = useApp(useShallow((state) => (state.together ? companions(state) : [])));
   const others = useApp((state) => state.others);
+  const hasReader = useApp((state) => readerOf(state) !== null);
   const roomPage = useApp((state) => state.table?.page ?? 0);
   const ink = useApp((state) => state.ink);
   const bookmarks = useApp((state) => state.bookmarks);
@@ -40,7 +41,7 @@ export function Rail() {
   };
   const shown = dragged ?? page;
   // Whoever follows is about to be on the room's page. Their face stays with it, or it would jump up at every turn.
-  const pageOf = (id: string) => (others[id].following ? roomPage : others[id].page);
+  const pageOf = (id: string) => (hasReader && others[id].following ? roomPage : others[id].page);
   // People on the same page stand together. The ones on my page are with me, so they need no face here.
   const groups = new Map<number, string[]>();
   for (const id of readers) {

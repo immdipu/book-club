@@ -48,10 +48,12 @@ export type Sheet = 'contents' | 'look' | 'people' | null;
 export type State = {
   // The room
   me: Person | null;
+  /** Everyone in the room, me too. */
   people: Person[];
   minimized: boolean;
-  roomReady: boolean;
   others: Record<string, Here>;
+  /** Who asked to read, whoever asked first in front. */
+  hands: string[];
   table: Table | null;
   /** The book on the table that I chose to walk away from, so I am not pulled back in. */
   leftBook: string | null;
@@ -60,11 +62,12 @@ export type State = {
   book: OpenBook | null;
   opening: string | null;
   together: boolean;
-  /** I joined a book others were reading. My own saved place stays when it is further on. */
-  isGuest: boolean;
+  /** My saved place when I joined a book others were reading. It stays while they are on an earlier page. */
+  ownPlace: number;
   page: number;
   following: boolean;
-  handUp: boolean;
+  /** The room's book in which I asked to read. */
+  handUp: string | null;
   ink: number;
   marks: Mark[];
   bookmarks: number[];
@@ -104,17 +107,17 @@ export const useApp = create<State>()(() => ({
   me: null,
   people: [],
   minimized: false,
-  roomReady: false,
   others: {},
+  hands: [],
   table: null,
   leftBook: null,
   book: null,
   opening: null,
   together: false,
-  isGuest: false,
+  ownPlace: 0,
   page: 0,
   following: true,
-  handUp: false,
+  handUp: null,
   ink: 0,
   marks: [],
   bookmarks: [],
@@ -146,12 +149,13 @@ export function changeLook(change: Partial<Look>) {
 let noticeNumber = 0;
 let noticeTimer: ReturnType<typeof setTimeout>;
 
-export const noticeTime = 4500;
+const noticeTime = 4500;
+export const undoTime = 10_000;
 
 /** A short message. It can be about a person in the room, and it can offer to undo what just happened. */
 export function showNotice(text: string, person?: string, undo?: () => void) {
   noticeNumber += 1;
   set({ notice: { text, person, undo, key: noticeNumber } });
   clearTimeout(noticeTimer);
-  noticeTimer = setTimeout(() => set({ notice: null }), noticeTime);
+  noticeTimer = setTimeout(() => set({ notice: null }), undo ? undoTime : noticeTime);
 }

@@ -34,6 +34,8 @@ export type Here = {
   page: number;
   following: boolean;
   handUp: boolean;
+  /** Their app is minimized, so they may not notice what happens in the book. */
+  away: boolean;
   ink: number;
   /** The turn number of the table they know, so an old one can be corrected. */
   turn: number;
@@ -69,6 +71,7 @@ export type Message =
 export const inkCount = 8;
 export const mostPages = 20_000;
 export const longestTitle = 300;
+const highestTurn = 1e15;
 
 type Loose = Record<string, unknown>;
 
@@ -111,17 +114,18 @@ export function readMessage(data: unknown): Message | null {
       return { type: 'hello' };
     case 'here': {
       if (!isObject(data.here)) return null;
-      const { book, page, following, handUp, ink, turn } = data.here;
+      const { book, page, following, handUp, away, ink, turn } = data.here;
       if (book !== null && !isText(book, 60)) return null;
-      if (!isCount(page, mostPages) || !isCount(ink, inkCount - 1) || !isCount(turn, 1e9)) return null;
-      return { type: 'here', here: { book, page, following: following === true, handUp: handUp === true, ink, turn } };
+      if (!isCount(page, mostPages) || !isCount(ink, inkCount - 1) || !isCount(turn, highestTurn)) return null;
+      const here = { book, page, following: following === true, handUp: handUp === true, away: away === true, ink, turn };
+      return { type: 'here', here };
     }
     case 'table': {
       if (!isObject(data.table)) return null;
       const { turn, holder, reader, page } = data.table;
       const book = data.table.book === null ? null : readBook(data.table.book);
       if (data.table.book !== null && !book) return null;
-      if (!isCount(turn, 1e9) || !isText(holder, 200) || !isText(reader, 200) || !isCount(page, mostPages)) return null;
+      if (!isCount(turn, highestTurn) || !isText(holder, 200) || !isText(reader, 200) || !isCount(page, mostPages)) return null;
       return { type: 'table', table: { turn, book, holder, reader, page } };
     }
     case 'want': {
@@ -170,7 +174,7 @@ export function readMessage(data: unknown): Message | null {
 // ---- Small shared rules ----
 
 /** The chapters worth sending. A textbook has hundreds, and that would slow the line down for everyone. */
-export function mainChapters(chapters: Chapter[], most = 80): Chapter[] {
+export function mainChapters(chapters: Chapter[], most = 200): Chapter[] {
   for (const depth of [2, 1]) {
     const main = chapters.filter((one) => one.depth <= depth);
     if (main.length <= most) return main;
