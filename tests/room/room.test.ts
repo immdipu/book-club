@@ -1321,8 +1321,8 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('ana').locator('.sheet').waitFor({ state: 'detached' });
     await room.page.waitForTimeout(100);
     assert.equal(await room.of('minh').evaluate(() => document.hasFocus()), true);
-    // Without going anywhere, the button that opened the sheet has it again.
-    await contents.click();
+    // Whoever opens a sheet with the keyboard is back on its button afterwards. After a click the keys belong to the page.
+    await contents.press('Enter');
     await room.lookAround('ana');
     await room.page.keyboard.press('Escape');
     await room.of('ana').waitForFunction(() => document.activeElement?.getAttribute('aria-label') === 'Contents and search');
