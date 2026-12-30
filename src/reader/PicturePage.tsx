@@ -6,6 +6,7 @@ import { get, useApp, type OpenBook } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 import { bringIntoView } from './bringIntoView.ts';
 import { Ribbon } from './Ribbon.tsx';
+import { showsTurns } from './TurnBar.tsx';
 import { usePageText } from './usePageText.ts';
 import { useWordTouch } from './useWordTouch.ts';
 
@@ -17,14 +18,19 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
   const zoom = useApp((state) => state.look.zoom);
   const minimized = useApp((state) => state.minimized);
   const text = usePageText(book, page);
+  const [isDark, setDark] = useState(false);
+  const checkColors = (picture: CanvasImageSource) => setDark(isDarkPicture(picture));
   const width = text?.width ?? book.width;
   const height = text?.height ?? book.height;
 
+  // On a phone the turn bar takes a row of its own, and the last lines of a page must stay above it.
+  // In a low window every page is taller than the screen, so there the letters keep their size.
+  const isTight = useApp(showsTurns) && space.width < 600 && space.height > 500;
   const gutter = space.width < 600 ? 8 : 28;
   const widest = space.width - gutter * 2;
   const fitsHeight = ((space.height - topSpace - bottomSpace) * width) / height;
   // Letters of a usual book must stay readable, so a big page may be taller than the screen.
-  const readable = width * 1.42;
+  const readable = width * (isTight ? 1.1 : 1.42);
   const paperWidth = minimized ? space.width : Math.round(Math.min(widest, Math.max(fitsHeight, readable)) * zoom);
   const paperHeight = Math.round((paperWidth * height) / width);
 
@@ -33,22 +39,25 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
     if (!paper || !text) return -1;
     const box = paper.getBoundingClientRect();
     const reach = isHolding ? 60 : 9;
+    // Beside the words, a highlight stays on the line of the finger.
+    const reachAcross = isHolding ? 2000 : reach;
     return wordAt(
       text.words,
       (clientX - box.left) / box.width,
       (clientY - box.top) / box.height,
-      reach / box.width,
+      reachAcross / box.width,
       reach / box.height,
     );
   });
 
   return (
     <div className="picture-page" ref={surface}>
-      <div className="paper" style={{ width: paperWidth, height: paperHeight }}>
+      {/* Rings and highlights on a dark cover or slide look as they do at night. */}
+      <div className="paper" data-theme={isDark ? 'night' : undefined} style={{ width: paperWidth, height: paperHeight }}>
         {book.pages.kind === 'here' ? (
-          <DrawnPage book={book} page={page} width={paperWidth} />
+          <DrawnPage book={book} page={page} width={paperWidth} onDrawn={checkColors} />
         ) : (
-          <SentPage book={book} page={page} text={text} width={paperWidth} />
+          <SentPage book={book} page={page} text={text} width={paperWidth} onDrawn={checkColors} />
         )}
         {text && <Marks page={page} text={text} />}
         {text && <p className="for-screen-readers">{textBetween(text.words, 0, text.words.length - 1)}</p>}
@@ -58,7 +67,22 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
   );
 }
 
-function DrawnPage({ book, page, width }: { book: OpenBook; page: number; width: number }) {
+/** True for covers, photos and dark slides. White paper with words is far above the limit. */
+export function isDarkPicture(picture: CanvasImageSource): boolean {
+  const small = document.createElement('canvas');
+  small.width = 16;
+  small.height = 16;
+  const pen = small.getContext('2d')!;
+  pen.drawImage(picture, 0, 0, 16, 16);
+  const spots = pen.getImageData(0, 0, 16, 16).data;
+  // The fourth number of each spot says how solid it is, which is always 255 here.
+  const average = spots.reduce((sum, one) => sum + one, 0) / spots.length;
+  return average < 176;
+}
+
+type OnDrawn = (picture: CanvasImageSource) => void;
+
+function DrawnPage({ book, page, width, onDrawn }: { book: OpenBook; page: number; width: number; onDrawn: OnDrawn }) {
   const holder = useRef<HTMLDivElement>(null);
   const [isDamaged, setDamaged] = useState(false);
   useEffect(() => {
@@ -69,7 +93,10 @@ function DrawnPage({ book, page, width }: { book: OpenBook; page: number; width:
     const drawing = book.pages.pdf.draw(page, canvas, width * sharpness);
     drawing.finished.then(
       // The old picture stays until the new one is ready, so zooming never flashes white.
-      () => holder.current?.replaceChildren(canvas),
+      () => {
+        holder.current?.replaceChildren(canvas);
+        if (isCurrent) onDrawn(canvas);
+      },
       () => isCurrent && setDamaged(true),
     );
     return () => {
@@ -85,7 +112,9 @@ function DrawnPage({ book, page, width }: { book: OpenBook; page: number; width:
   );
 }
 
-function SentPage({ book, page, text, width }: { book: OpenBook; page: number; text: PageText | null; width: number }) {
+type SentPageProps = { book: OpenBook; page: number; text: PageText | null; width: number; onDrawn: OnDrawn };
+
+function SentPage({ book, page, text, width, onDrawn }: SentPageProps) {
   const [address, setAddress] = useState('');
   const [isShown, setShown] = useState(false);
   const isGone = useApp(isBookGone);
@@ -100,14 +129,24 @@ function SentPage({ book, page, text, width }: { book: OpenBook; page: number; t
     };
   }, [book, page]);
 
+  // A scan has no words to show while its picture is on the way.
+  const hasWords = text !== null && text.words.length > 0;
   return (
     <>
-      {!isShown && text && <DraftPage text={text} width={width} />}
-      {!isShown && !text && !isGone && <span className="page-waiting" />}
-      {!isShown && !text && isGone && <p className="page-gone">This page did not arrive before the book left.</p>}
+      {!isShown && hasWords && <DraftPage text={text} width={width} />}
+      {!isShown && !hasWords && !isGone && <span className="page-waiting" />}
+      {!isShown && !hasWords && isGone && <p className="page-gone">This page did not arrive before the book left.</p>}
       {address && (
         <div className={isShown ? 'picture' : 'picture hidden'}>
-          <img src={address} alt="" draggable={false} onLoad={() => setShown(true)} />
+          <img
+            src={address}
+            alt=""
+            draggable={false}
+            onLoad={(event) => {
+              setShown(true);
+              onDrawn(event.currentTarget);
+            }}
+          />
         </div>
       )}
     </>
@@ -164,9 +203,11 @@ function Marks({ page, text }: { page: number; text: PageText }) {
   const askedWord = asked ? text.words[asked.word] : undefined;
   return (
     <div className="marks">
-      {marks.map((mark) => strokes(mark.id, mark.from, mark.to, mark.ink, 'kept'))}
-      {pointers.map(([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, others[id]?.ink ?? 0, 'live'))}
-      {held?.page === page && strokes('held', held.from, held.to, myInk, 'live')}
+      <div className="strokes">
+        {marks.map((mark) => strokes(mark.id, mark.from, mark.to, mark.ink, 'kept'))}
+        {pointers.map(([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, others[id]?.ink ?? 0, 'live'))}
+        {held?.page === page && strokes('held', held.from, held.to, myInk, 'live')}
+      </div>
       {askedWord && <span className="asked-word" style={place(askedWord)} />}
       {found && <Rings key={`${found.from}-${found.to}`} places={boxesFor(text.words, found.from, found.to).map(place)} />}
       {pointers.map(([id, finger]) => {

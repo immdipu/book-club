@@ -3,6 +3,7 @@ import { isCutByLineEnd, isReadable, type PageText } from '../book/pageText.ts';
 import { get, useApp, type OpenBook } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 import { bringIntoView } from './bringIntoView.ts';
+import { isDarkPicture } from './PicturePage.tsx';
 import { Ribbon } from './Ribbon.tsx';
 import { usePageText } from './usePageText.ts';
 import { useWordTouch } from './useWordTouch.ts';
@@ -21,26 +22,28 @@ export function TextPage({ book, page }: { book: OpenBook; page: number }) {
     if (!column) return -1;
     const x = Math.min(Math.max(clientX, column.left + 2), column.right - 2);
     for (const offset of [0, -14, 14, -28, 28]) {
-      const near = wordUnder(x, clientY + offset);
-      if (near >= 0) return near;
+      const y = clientY + offset;
+      for (let away = 0; away < column.width; away += 12) {
+        const near = Math.max(wordUnder(x - away, y), wordUnder(x + away, y));
+        if (near >= 0) return near;
+      }
     }
     return -1;
   });
 
   const hasWords = text !== null && text.paragraphs.some((one) => one.kind !== 'page number');
-  const canFlow = hasWords && isReadable(text);
+  // A cover is a picture, even when its title is made of letters.
+  const isCover = hasWords && page === 0 && text.words.length < 12;
+  const canFlow = hasWords && isReadable(text) && !isCover;
+  let whyPicture = '';
+  if (!hasWords) whyPicture = 'This page is a picture, so its words can’t be made larger.';
+  else if (!isCover) whyPicture = 'This PDF hides some of its letters, so its words can’t be made larger.';
   return (
     <div className="text-page" ref={surface}>
       <article className={`flow letters-${letters}`} style={{ fontSize: textSize }} dir="auto">
         <Ribbon page={page} />
         {canFlow && <Paragraphs text={text} page={page} />}
-        {text !== null && !canFlow && (
-          <OnlyPicture book={book} page={page}>
-            {hasWords
-              ? 'This PDF hides some of its letters, so its words can’t be made larger.'
-              : 'This page is a picture, so its words can’t be made larger.'}
-          </OnlyPicture>
-        )}
+        {text !== null && !canFlow && <OnlyPicture book={book} page={page} why={whyPicture} />}
       </article>
     </div>
   );
@@ -61,17 +64,25 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
   const found = useApp((state) => state.found);
   const myInk = useApp((state) => state.ink);
 
-  const colors = useMemo(() => {
-    const byWord = new Map<number, number>();
-    const paint = (from: number, to: number, ink: number) => {
-      for (let word = from; word <= Math.min(to, text.words.length - 1); word += 1) byWord.set(word, ink);
+  const { colors, deep } = useMemo(() => {
+    const colors = new Map<number, number>();
+    // Words that are held right now would not show on a highlight of the same colour, so there it is deeper.
+    const deep = new Set<number>();
+    const paint = (from: number, to: number, ink: number, isHeld: boolean) => {
+      for (let word = from; word <= Math.min(to, text.words.length - 1); word += 1) {
+        if (isHeld && colors.get(word) === ink) deep.add(word);
+        colors.set(word, ink);
+      }
     };
-    for (const mark of marks) if (mark.page === page) paint(mark.from, mark.to, mark.ink);
+    const kept = marks.filter((mark) => mark.page === page);
+    for (const mark of kept) paint(mark.from, mark.to, mark.ink, false);
     for (const [id, finger] of Object.entries(fingers)) {
-      if (finger.page === page) paint(finger.from, finger.to, others[id]?.ink ?? 0);
+      // Words that were just kept already have their colour.
+      const isKept = kept.some((mark) => mark.from === finger.from && mark.to === finger.to);
+      if (finger.page === page && !isKept) paint(finger.from, finger.to, others[id]?.ink ?? 0, true);
     }
-    if (held?.page === page) paint(held.from, held.to, myInk);
-    return byWord;
+    if (held?.page === page) paint(held.from, held.to, myInk, true);
+    return { colors, deep };
   }, [marks, fingers, others, held, myInk, page, text]);
 
   const faces = useMemo(() => {
@@ -96,6 +107,7 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
             text={isCut ? word.text.slice(0, -1) : word.text}
             space={!isCut && !word.glued && index < one.to}
             ink={colors.get(index)}
+            isDeep={deep.has(index)}
             isRinged={index === askedWord || isFound(index)}
             isTarget={isFound(index) && index === found?.from}
             face={faces.get(index)}
@@ -117,6 +129,7 @@ type FlowWordProps = {
   text: string;
   space: boolean;
   ink?: number;
+  isDeep: boolean;
   isRinged: boolean;
   /** The first of the words someone jumped to. */
   isTarget: boolean;
@@ -124,7 +137,7 @@ type FlowWordProps = {
   face?: string;
 };
 
-const FlowWord = memo(function FlowWord({ index, text, space, ink, isRinged, isTarget, face }: FlowWordProps) {
+const FlowWord = memo(function FlowWord({ index, text, space, ink, isDeep, isRinged, isTarget, face }: FlowWordProps) {
   const element = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (element.current && isTarget) bringIntoView(element.current, 'instant');
@@ -136,7 +149,7 @@ const FlowWord = memo(function FlowWord({ index, text, space, ink, isRinged, isT
     <span
       ref={element}
       data-word={index}
-      className={`${ink === undefined ? '' : 'inked'} ${isRinged ? 'asked' : ''}`}
+      className={`${ink === undefined ? '' : 'inked'} ${isDeep ? 'deep' : ''} ${isRinged ? 'asked' : ''}`}
       style={ink === undefined ? undefined : { ['--stroke' as string]: inkOf(ink) }}
     >
       {face && (
@@ -149,8 +162,9 @@ const FlowWord = memo(function FlowWord({ index, text, space, ink, isRinged, isT
   );
 });
 
-function OnlyPicture({ book, page, children }: { book: OpenBook; page: number; children: string }) {
+function OnlyPicture({ book, page, why }: { book: OpenBook; page: number; why: string }) {
   const [address, setAddress] = useState('');
+  const [isDark, setDark] = useState(false);
   useEffect(() => {
     let made = '';
     let isCurrent = true;
@@ -167,8 +181,16 @@ function OnlyPicture({ book, page, children }: { book: OpenBook; page: number; c
   }, [book, page]);
   return (
     <figure className="only-picture">
-      <figcaption>{children}</figcaption>
-      {address && <img src={address} alt="" draggable={false} />}
+      {why && <figcaption>{why}</figcaption>}
+      {address && (
+        <img
+          className={isDark ? 'dark' : undefined}
+          src={address}
+          alt=""
+          draggable={false}
+          onLoad={(event) => setDark(isDarkPicture(event.currentTarget))}
+        />
+      )}
     </figure>
   );
 }

@@ -618,6 +618,8 @@ iframe {
   min-height: 100%;
   place-items: center;
   padding: calc(60px + var(--safe-top)) 8px calc(var(--bottom) + var(--safe-bottom));
+  /* The turn bar comes and goes with the others, and the page makes room for it softly. */
+  transition: padding-bottom 240ms var(--move);
   user-select: none;
   -webkit-user-select: none;
   -webkit-touch-callout: none;
@@ -652,6 +654,12 @@ iframe {
   mix-blend-mode: screen;
   opacity: 0.9;
 }
+/* A cover, a photo or a dark slide keeps its own colours. */
+.paper[data-theme='night'] .picture {
+  filter: none;
+  mix-blend-mode: normal;
+  opacity: 1;
+}
 .draft {
   font-family: var(--book);
   fill: var(--text);
@@ -679,10 +687,12 @@ iframe {
 }
 
 /* Highlights */
-.marks {
+.marks,
+.strokes {
   position: absolute;
   inset: 0;
   pointer-events: none;
+  forced-color-adjust: none;
 }
 .stroke {
   position: absolute;
@@ -690,17 +700,19 @@ iframe {
   margin: -1px -3px;
   padding: 1px 3px;
   box-sizing: content-box;
+}
+/* Kept highlights cover each other, so their colours never pile up on the words. Only words that are held
+   right now mix with the ink below them. That way they stand out on a highlight of the same colour. */
+.strokes,
+.stroke.live {
   mix-blend-mode: multiply;
 }
-.marks {
-  mix-blend-mode: multiply;
-}
-[data-theme='night'] .marks {
-  mix-blend-mode: normal;
+[data-theme='night'] .strokes,
+[data-theme='night'] .stroke.live {
+  mix-blend-mode: screen;
 }
 [data-theme='night'] .stroke {
-  mix-blend-mode: normal;
-  opacity: 0.3;
+  filter: brightness(0.3);
 }
 .stroke.live {
   animation: appear 140ms ease-out;
@@ -731,13 +743,16 @@ iframe {
   top: 0;
   right: 10px;
   width: 44px;
-  height: 48px;
+  /* Shorter than the drawing. Phones give a button the taps just beside it too, and the first words are near. */
+  height: 30px;
   display: grid;
   justify-items: center;
   align-items: start;
-  overflow: hidden;
 }
 .ribbon svg {
+  pointer-events: none;
+}
+.ribbon path {
   fill: transparent;
   stroke: var(--text);
   stroke-width: 1.5;
@@ -745,7 +760,7 @@ iframe {
   transform: translateY(-16px);
   transition: transform 260ms var(--move), opacity 160ms, fill 160ms;
 }
-.ribbon.on svg {
+.ribbon.on path {
   fill: var(--text);
   opacity: 1;
   transform: none;
@@ -754,11 +769,11 @@ iframe {
   visibility: hidden;
 }
 @media (hover: hover) and (pointer: fine) {
-  .ribbon:hover svg {
+  .ribbon:hover path {
     opacity: 1;
     transform: translateY(-8px);
   }
-  .ribbon.on:hover svg {
+  .ribbon.on:hover path {
     opacity: 0.8;
     transform: none;
   }
@@ -767,7 +782,7 @@ iframe {
 /* Large text */
 .text-page {
   min-height: 100%;
-  padding: calc(74px + var(--safe-top)) 22px calc(var(--bottom) + 30px + var(--safe-bottom));
+  padding: calc(100px + var(--safe-top)) 22px calc(var(--bottom) + 30px + var(--safe-bottom));
   background: var(--paper);
   user-select: none;
   -webkit-user-select: none;
@@ -782,7 +797,7 @@ iframe {
   overflow-wrap: break-word;
 }
 .flow .ribbon {
-  top: -74px;
+  top: -40px;
   right: -12px;
 }
 .letters-book {
@@ -803,6 +818,7 @@ iframe {
 }
 .flow .inked {
   color: var(--on-ink);
+  forced-color-adjust: none;
   /* A fixed height keeps the strokes of two lines apart. */
   background: linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em;
 }
@@ -810,6 +826,17 @@ iframe {
   color: var(--text);
   background: linear-gradient(rgba(25, 34, 41, 0.64), rgba(25, 34, 41, 0.64)) no-repeat 0 56% / 100% 1.34em,
     linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em;
+}
+/* Words that are held right now stand out on a highlight of the same colour. */
+.flow .deep {
+  background: linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em,
+    linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em;
+  background-blend-mode: multiply;
+}
+[data-theme='night'] .flow .deep {
+  background: linear-gradient(rgba(25, 34, 41, 0.54), rgba(25, 34, 41, 0.54)) no-repeat 0 56% / 100% 1.34em,
+    linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em;
+  background-blend-mode: normal;
 }
 .flow .asked {
   box-shadow: inset 0 -0.14em 0 var(--text);
@@ -833,7 +860,7 @@ iframe {
   display: block;
   border-radius: 4px;
 }
-[data-theme='night'] .only-picture img {
+[data-theme='night'] .only-picture img:not(.dark) {
   filter: invert(1) hue-rotate(180deg);
 }
 
@@ -1003,6 +1030,7 @@ iframe {
   border-radius: 12px;
 }
 .rail-track {
+  forced-color-adjust: none;
   position: relative;
   flex: 1;
   height: 6px;
@@ -1048,8 +1076,8 @@ iframe {
   background: var(--text);
 }
 .rail-count {
-  width: 74px;
   flex: none;
+  cursor: default;
   text-align: right;
   font-size: 15px;
   font-weight: 700;
@@ -1090,7 +1118,11 @@ iframe {
 .edge {
   display: none;
 }
-@media (hover: hover) and (pointer: fine) and (min-width: 640px) {
+@media (hover: hover) and (pointer: fine) and (min-width: 480px) {
+  /* The arrows stand beside the text, never on it. */
+  .text-page {
+    padding-inline: 60px;
+  }
   .edge {
     position: absolute;
     z-index: 4;
@@ -1121,6 +1153,9 @@ iframe {
     opacity: 0;
   }
   .bars-off .edge:hover {
+    opacity: 1;
+  }
+  .bars-off .edge:focus-visible {
     opacity: 1;
   }
 }
@@ -1202,6 +1237,14 @@ iframe {
 .bars-off .held-bar {
   bottom: calc(26px + var(--safe-bottom));
 }
+.held-bar.at-top {
+  top: calc(10px + var(--safe-top));
+  bottom: auto;
+}
+/* The page number over the slider matters more while someone drags. */
+.bottom:has(.dragging) ~ .hint {
+  visibility: hidden;
+}
 .notice {
   z-index: 20;
   top: calc(62px + var(--safe-top));
@@ -1274,7 +1317,6 @@ iframe {
 .word-card.beside {
   right: auto;
   bottom: auto;
-  max-height: calc(100% - 150px);
   margin: 0;
   animation-name: appear;
 }
@@ -1314,6 +1356,12 @@ iframe {
   padding: 4px 20px 0;
   font-size: 17px;
   line-height: 1.42;
+}
+/* As tall as most answers, so the card does not jump when the meaning comes. A low window has no room for that. */
+@media (min-height: 480px) {
+  .meanings {
+    min-height: 128px;
+  }
 }
 .meanings li + li {
   margin-top: 7px;

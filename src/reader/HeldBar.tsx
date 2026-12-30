@@ -1,22 +1,30 @@
-import { Highlighter, Volume2, X } from 'lucide-react';
-import { useEffect } from 'react';
+import { Highlighter, Square, Volume2, X } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
 import { textBetween } from '../book/pageText.ts';
 import { pageText } from '../reading.ts';
 import { addMark, showFinger } from '../room/together.ts';
 import { get, set, useApp } from '../state.ts';
 import { languageOf } from '../words/languages.ts';
-import { canSpeak, speak } from '../words/speech.ts';
+import { canSpeak, speak, stopSpeaking } from '../words/speech.ts';
 
 /** What to do with the words I just highlighted. Without a choice the colour fades after a while. */
 export function HeldBar() {
   const held = useApp((state) => state.held);
   const isDone = held?.done ?? false;
+  const [isSpeaking, setSpeaking] = useState(false);
+  const isLow = useMemo(() => held !== null && isDone && isLowOnScreen(held.to), [held, isDone]);
 
   useEffect(() => {
-    if (!isDone) return;
+    if (!isDone || isSpeaking) return;
     const timer = setTimeout(() => set({ held: null }), 9000);
     return () => clearTimeout(timer);
-  }, [held, isDone]);
+  }, [held, isDone, isSpeaking]);
+  const stop = () => {
+    stopSpeaking();
+    setSpeaking(false);
+  };
+  // The voice belongs to these words. It stops when they are let go, and when the page turns.
+  useEffect(() => (isDone ? stop : undefined), [held, isDone]);
 
   if (!held || !isDone) return null;
   const useWords = async (use: (words: string, language: string) => void) => {
@@ -26,8 +34,9 @@ export function HeldBar() {
     const heldWords = textBetween(words, held.from, held.to);
     use(heldWords, languageOf(heldWords, words.map((one) => one.text)));
   };
+  const hear = () => useWords((words, language) => speak(words, language, setSpeaking));
   return (
-    <div className="held-bar" role="toolbar" aria-label="Highlighted words">
+    <div className={isLow ? 'held-bar at-top' : 'held-bar'} role="toolbar" aria-label="Highlighted words">
       <button
         onClick={() =>
           useWords((words) => {
@@ -40,9 +49,9 @@ export function HeldBar() {
         Keep highlight
       </button>
       {canSpeak() && (
-        <button onClick={() => useWords(speak)}>
-          <Volume2 size={18} aria-hidden="true" />
-          Hear it
+        <button aria-pressed={isSpeaking} onClick={isSpeaking ? stop : hear}>
+          {isSpeaking ? <Square size={18} aria-hidden="true" /> : <Volume2 size={18} aria-hidden="true" />}
+          {isSpeaking ? 'Stop' : 'Hear it'}
         </button>
       )}
       <button
@@ -56,4 +65,11 @@ export function HeldBar() {
       </button>
     </div>
   );
+}
+
+/** Low on the page, the bar at the bottom would hide the words it is about. */
+function isLowOnScreen(lastWord: number): boolean {
+  const words = document.querySelectorAll(`.panel:not([inert]) :is(.stroke.live, [data-word="${lastWord}"])`);
+  const bottom = words[words.length - 1]?.getBoundingClientRect().bottom ?? 0;
+  return bottom > innerHeight - 180;
 }

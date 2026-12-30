@@ -23,6 +23,8 @@ export function useWordTouch(page: number, findWord: (x: number, y: number, isHo
     let timer: ReturnType<typeof setTimeout>;
 
     const hold = (first: number, last: number, done: boolean) => {
+      // The reader may have turned the page under my finger.
+      if (get().page !== page) return;
       const from = Math.min(first, last);
       const to = Math.max(first, last);
       const { held } = get();
@@ -32,7 +34,8 @@ export function useWordTouch(page: number, findWord: (x: number, y: number, isHo
     };
 
     const down = (event: PointerEvent) => {
-      if (!event.isPrimary || event.button !== 0) {
+      const isOnRibbon = (event.target as Element).closest('button') !== null;
+      if (!event.isPrimary || event.button !== 0 || isOnRibbon) {
         cancel();
         return;
       }
@@ -78,8 +81,11 @@ export function useWordTouch(page: number, findWord: (x: number, y: number, isHo
         return;
       }
       if (hasMoved) return;
-      const { asked, held, barsShown } = get();
-      if (word >= 0) {
+      const { asked, held, barsShown, look } = get();
+      // A zoomed page has hardly any empty places, so its top and bottom edge bring the bars back.
+      const isAtEdge = event.clientY < 56 || event.clientY > innerHeight - 56;
+      const wantsBars = isAtEdge && !barsShown && look.view === 'page' && look.zoom > 1;
+      if (word >= 0 && !wantsBars) {
         set({ asked: { page, word }, held: null });
         if (held) showFinger(null);
         return;

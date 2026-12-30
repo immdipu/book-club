@@ -70,6 +70,9 @@ export function Rail() {
         aria-valuemax={book.pageCount}
         aria-valuenow={shown + 1}
         onPointerDown={(event) => {
+          // The number at the end looks like a part of the slider, but a tap there must not go to the last page.
+          const isOnNumber = event.clientX > track.current!.getBoundingClientRect().right + 12;
+          if (event.button !== 0 || isOnNumber) return;
           event.currentTarget.setPointerCapture(event.pointerId);
           setDragged(pageUnder(event));
         }}
@@ -89,7 +92,7 @@ export function Rail() {
             <span className="rail-knob" style={{ background: inkOf(ink) }} />
           </span>
         </div>
-        <span className="rail-count">
+        <span className="rail-count" style={{ width: 36 + 19 * String(book.pageCount).length }}>
           {shown + 1} <span>of {book.pageCount}</span>
         </span>
       </div>

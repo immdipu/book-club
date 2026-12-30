@@ -5,7 +5,7 @@ import { ContentsSheet } from './ContentsSheet.tsx';
 import { HeldBar } from './HeldBar.tsx';
 import { Hint } from './Hint.tsx';
 import { LookSheet } from './LookSheet.tsx';
-import { Pages, scrollPage } from './Pages.tsx';
+import { Pages, scrollPage, turnBack } from './Pages.tsx';
 import { PeopleSheet } from './PeopleSheet.tsx';
 import { Rail } from './Rail.tsx';
 import { TopBar } from './TopBar.tsx';
@@ -26,6 +26,9 @@ export function Reader() {
   return (
     <div className={`reader ${bars && !minimized ? 'bars-on' : 'bars-off'} view-${view} ${hasTurns ? 'with-turns' : ''}`}>
       <Pages />
+      <p className="for-screen-readers" role="status">
+        Page {page + 1} of {book?.pageCount}
+      </p>
       {minimized ? <SmallTurnBar /> : <Tools sheet={sheet} />}
     </div>
   );
@@ -60,16 +63,22 @@ function useKeys() {
         return;
       }
       // While someone types or chooses from a list, the other keys belong to that.
-      if (target.closest('input, textarea, select')) return;
+      if (sheet || target.closest('input, textarea, select')) return;
       const isButton = target.closest('button') !== null;
+      // Less than what fits between the bars, so no line is skipped in a low window.
+      const step = Math.min(400, innerHeight - 190);
       switch (event.key) {
         case 'ArrowRight':
-        case 'PageDown':
           turnTo(Math.min(page + 1, book.pageCount - 1));
           break;
         case 'ArrowLeft':
-        case 'PageUp':
           turnTo(Math.max(page - 1, 0));
+          break;
+        case 'PageDown':
+          if (!scrollPage(step)) turnTo(Math.min(page + 1, book.pageCount - 1));
+          break;
+        case 'PageUp':
+          if (!scrollPage(-step) && page > 0) turnBack();
           break;
         case 'ArrowDown':
           scrollPage(90);
@@ -79,7 +88,7 @@ function useKeys() {
           break;
         case ' ':
           if (isButton) return;
-          if (!scrollPage(event.shiftKey ? -400 : 400) && !event.shiftKey) turnTo(Math.min(page + 1, book.pageCount - 1));
+          if (!scrollPage(event.shiftKey ? -step : step) && !event.shiftKey) turnTo(Math.min(page + 1, book.pageCount - 1));
           break;
         case 'Home':
           turnTo(0);
