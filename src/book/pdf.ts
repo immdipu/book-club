@@ -43,6 +43,9 @@ function measureText(text: string, font: string): number {
   return ruler.measureText(text).width;
 }
 
+/** Loads the part of a font with the letters of English. Without the "a", it would load every alphabet. */
+const loadFont = (font: string) => document.fonts.load(`50px ${font}`, 'a').catch(() => {});
+
 function multiply(one: number[], two: number[]): number[] {
   return [
     one[0] * two[0] + one[2] * two[1],
@@ -71,8 +74,10 @@ export class Pdf {
     this.fingerprint = document.fingerprints[0] ?? `pages-${document.numPages}`;
   }
 
-  /** `font` is the font of the whole book, when it is known and loaded. It finds the places of words exactly. */
+  /** `font` is the font of the whole book, when it is known. It finds the places of words exactly. */
   static async open(url: string, password?: string, font?: string): Promise<Pdf> {
+    // It loads side by side with the book. Only the words wait for it, not the picture of the page.
+    if (font) void loadFont(font);
     const pdfjs = await loadPdfJs();
     const task = pdfjs.getDocument({
       url,
@@ -115,6 +120,7 @@ export class Pdf {
   }
 
   private async readText(index: number): Promise<PageText> {
+    if (this.font) await loadFont(this.font);
     const page = await this.page(index);
     const viewport = page.getViewport({ scale: 1 });
     const content = await page.getTextContent();
