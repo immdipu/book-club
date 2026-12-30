@@ -64,17 +64,25 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
   const found = useApp((state) => state.found);
   const myInk = useApp((state) => state.ink);
 
-  const colors = useMemo(() => {
-    const byWord = new Map<number, number>();
-    const paint = (from: number, to: number, ink: number) => {
-      for (let word = from; word <= Math.min(to, text.words.length - 1); word += 1) byWord.set(word, ink);
+  const { colors, deep } = useMemo(() => {
+    const colors = new Map<number, number>();
+    // Words that are held right now would not show on a highlight of the same colour, so there it is deeper.
+    const deep = new Set<number>();
+    const paint = (from: number, to: number, ink: number, isHeld: boolean) => {
+      for (let word = from; word <= Math.min(to, text.words.length - 1); word += 1) {
+        if (isHeld && colors.get(word) === ink) deep.add(word);
+        colors.set(word, ink);
+      }
     };
-    for (const mark of marks) if (mark.page === page) paint(mark.from, mark.to, mark.ink);
+    const kept = marks.filter((mark) => mark.page === page);
+    for (const mark of kept) paint(mark.from, mark.to, mark.ink, false);
     for (const [id, finger] of Object.entries(fingers)) {
-      if (finger.page === page) paint(finger.from, finger.to, others[id]?.ink ?? 0);
+      // Words that were just kept already have their colour.
+      const isKept = kept.some((mark) => mark.from === finger.from && mark.to === finger.to);
+      if (finger.page === page && !isKept) paint(finger.from, finger.to, others[id]?.ink ?? 0, true);
     }
-    if (held?.page === page) paint(held.from, held.to, myInk);
-    return byWord;
+    if (held?.page === page) paint(held.from, held.to, myInk, true);
+    return { colors, deep };
   }, [marks, fingers, others, held, myInk, page, text]);
 
   const faces = useMemo(() => {
@@ -85,12 +93,6 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
 
   const askedWord = asked?.page === page ? asked.word : -1;
   const isFound = (index: number) => found?.page === page && index >= found.from && index <= found.to;
-  // My own colour would not show on a highlight of the same colour, so there it is deeper.
-  const isDeep = (index: number) =>
-    held?.page === page &&
-    index >= held.from &&
-    index <= held.to &&
-    marks.some((mark) => mark.page === page && mark.ink === myInk && index >= mark.from && index <= mark.to);
   return text.paragraphs
     .filter((one) => one.kind !== 'page number')
     .map((one) => {
@@ -105,7 +107,7 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
             text={isCut ? word.text.slice(0, -1) : word.text}
             space={!isCut && !word.glued && index < one.to}
             ink={colors.get(index)}
-            isDeep={isDeep(index)}
+            isDeep={deep.has(index)}
             isRinged={index === askedWord || isFound(index)}
             isTarget={isFound(index) && index === found?.from}
             face={faces.get(index)}
