@@ -312,6 +312,10 @@ iframe {
   transform: rotate(0.35deg);
   animation-delay: 420ms;
 }
+/* Dark letters on a dark page can't be read before the marker is there. */
+[data-theme='night'] .home h1 span::before {
+  animation: none;
+}
 @keyframes marker {
   from {
     clip-path: inset(0 100% 0 0);
@@ -404,6 +408,12 @@ iframe {
   width: 124px;
   text-align: left;
 }
+/* On the widest phones three books would fit exactly, and nothing would show that there are more. */
+@media (min-width: 420px) and (max-width: 450px) {
+  .book {
+    width: 138px;
+  }
+}
 .cover {
   display: block;
   position: relative;
@@ -448,7 +458,7 @@ iframe {
 .cover-progress span {
   display: block;
   height: 100%;
-  background: #fff;
+  background: var(--stroke);
 }
 .book-title {
   display: -webkit-box;
@@ -468,8 +478,8 @@ iframe {
 }
 .book-remove {
   position: absolute;
-  top: -10px;
-  right: -10px;
+  top: -20px;
+  right: -20px;
   width: 44px;
   height: 44px;
   display: grid;
@@ -548,6 +558,15 @@ iframe {
     padding: 16px 0 0;
     overflow: visible;
   }
+}
+
+/* No lonely last word. */
+.home-note,
+.shelf-note,
+.question p,
+.notice span,
+.no-meaning {
+  text-wrap: pretty;
 }
 
 /* ---------- Reader ---------- */
