@@ -97,17 +97,28 @@ export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms:
   return { meanings, forms };
 }
 
+/** Later senses are rare ones. In its fifth, "would" is "por favor", and that helps nobody. */
+const mostSenses = 3;
+
 /**
  * Translations from the English Wiktionary, where they look like "* Spanish: {{t+|es|curioso}}".
  * They sit under "Verb", "Noun" and so on, and only the ones of the wanted kind fit the meaning on screen.
  */
 export function readTranslations(wikitext: string, languageCode: string, wantedKind = '', most = 3): string[] {
   const found: { kind: string; text: string }[] = [];
-  const pattern = new RegExp(`\\{\\{t{1,2}\\+?(?:-check)?\\|${languageCode}\\|([^|}]+)`, 'g');
+  // The word may hold links, and links have bars of their own: {{t|ar|[[page|word]]}}.
+  const wordPattern = '((?:\\[\\[[^\\]]*\\]\\]|[^|}])+)';
+  const pattern = new RegExp(`\\{\\{t{1,2}\\+?(?:-check)?\\|${languageCode}\\|${wordPattern}`, 'g');
   let kind = '';
+  let sense = 0;
   for (const line of wikitext.split('\n')) {
-    const heading = headingOf(line);
-    if (heading) kind = kindOf(heading) ?? kind;
+    const newKind = kindOf(headingOf(line) ?? '');
+    if (newKind) {
+      kind = newKind;
+      sense = 0;
+    }
+    if (line.includes('{{trans-top')) sense += 1;
+    if (sense > mostSenses) continue;
     for (const match of line.matchAll(pattern)) found.push({ kind, text: plainText(match[1]) });
   }
   const fitting = found.filter((one) => one.kind === wantedKind);

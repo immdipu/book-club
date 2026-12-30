@@ -151,8 +151,7 @@ export async function lookUp(text: string, language: string): Promise<Entry | nu
   return null;
 }
 
-/** The word in the reader's own language. Wiktionary keeps translations for English words only. */
-export async function translate(word: string, kind: string, languageCode: string): Promise<string[]> {
+async function translationsOf(word: string, kind: string, languageCode: string): Promise<string[]> {
   const page = await wikitext('en', word);
   if (!page) return [];
   if (hasTranslationPage(page)) {
@@ -161,4 +160,14 @@ export async function translate(word: string, kind: string, languageCode: string
     if (found.length > 0) return found;
   }
   return readTranslations(page, languageCode, kind);
+}
+
+/** The word in the reader's own language. Wiktionary keeps translations for English words only. */
+export async function translate(word: string, kind: string, languageCode: string): Promise<string[]> {
+  const own = await translationsOf(word, kind, languageCode);
+  if (own.length > 0) return own;
+  // The simple dictionary explains "was" and "could" themselves, but their translations stand under "be" and "can".
+  const { forms } = await readFullEntry(word, 'en');
+  const form = forms.find((one) => one.kind === kind && one.how !== 'same');
+  return form ? translationsOf(form.base, kind, languageCode) : [];
 }

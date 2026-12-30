@@ -51,6 +51,19 @@ test('translations are found by language code', () => {
   assert.deepEqual(readTranslations(page, 'fr'), []);
 });
 
+test('translations keep only the words of a link', () => {
+  const line = '* Arabic: {{t|ar|[[يَنْبَغِي]] [[أَنْ]]}}, {{t|ar|[[مفروض|اَلْمَفْرُوض]] [[أَنْ]]|tr=x}}';
+  assert.deepEqual(readTranslations(line, 'ar'), ['يَنْبَغِي أَنْ', 'اَلْمَفْرُوض أَنْ']);
+});
+
+test('translations of rare senses are left out', () => {
+  const senses = ['* Spanish: conditional tense', '* Spanish: {{t|es|uno}}', '* French: {{t|fr|un}}', '* Spanish: {{t|es|por favor}}'];
+  const tables = senses.map((line) => `{{trans-top|sense}}\n${line}\n{{trans-bottom}}`).join('\n');
+  assert.deepEqual(readTranslations(`===Verb===\n====Translations====\n${tables}`, 'es', 'Verb'), ['uno']);
+  const second = `===Verb===\n${tables}\n===Noun===\n{{trans-top|x}}\n* Spanish: {{t|es|dos}}`;
+  assert.deepEqual(readTranslations(second, 'es', 'Noun'), ['dos']);
+});
+
 test('words lose the quotes and commas around them', () => {
   assert.equal(cleanWord('“Oh,'), 'Oh');
   assert.equal(cleanWord('don’t!”'), "don't");

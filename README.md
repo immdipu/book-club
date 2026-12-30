@@ -46,6 +46,8 @@ Books, pages and highlights stay in the browser's Cache Storage. Safari empties 
 in frames like Free4Talk's whenever it quits, but keeps Cache Storage. It only exists on https or localhost,
 so a phone that opens the dev server by its network address can read, but not keep books.
 
+Meanings and translations come from Wiktionary. Only the word that was tapped is sent there.
+
 ## Publish it
 
 1. `npm run build` writes the finished app to `same-page/`. Commit that folder.
