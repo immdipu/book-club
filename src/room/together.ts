@@ -380,7 +380,8 @@ function keepUp(readerBefore: string | null) {
 export function watchPages() {
   const { book, page } = get();
   if (book?.pages.kind !== 'sent') return;
-  book.pages.remote.watch(page, page + 1 < book.pageCount ? page + 1 : null);
+  const isLast = page + 1 === book.pageCount;
+  book.pages.remote.watch(...(isLast ? [page] : [page, page + 1]));
 }
 
 function askForPagesNow() {
@@ -533,7 +534,7 @@ function receive(from: string, data: unknown) {
   if (!together || message.book !== table?.book?.id) return;
   switch (message.type) {
     case 'want':
-      sender?.asked(from, message.page, message.soon);
+      sender?.asked(from, message);
       break;
     case 'text':
     case 'picture':

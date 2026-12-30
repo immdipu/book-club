@@ -43,13 +43,25 @@ export type Mark = { id: string; page: number; from: number; to: number; ink: nu
 
 export type Finger = { page: number; from: number; to: number; done: boolean };
 
+/** What someone reading along needs. Their app says it after every page turn and every piece that arrives. */
+export type Want = {
+  book: string;
+  /** The page on their screen, then the one to prepare, each with the number of pieces they have of it. */
+  pages: { page: number; have: number }[];
+  /** The number of the last piece that came. */
+  arrived: number;
+  isFlipping: boolean;
+  /** Start over: what is still on the way does not count. */
+  again: boolean;
+};
+
 export type Message =
   | { type: 'hello' }
   | { type: 'here'; here: Here }
   | { type: 'table'; table: Table }
-  | { type: 'want'; book: string; page: number; soon: boolean }
-  | { type: 'text'; book: string; page: number; text: PageText }
-  | { type: 'picture'; book: string; page: number; format: 'webp' | 'jpeg'; part: number; parts: number; data: string }
+  | ({ type: 'want' } & Want)
+  | { type: 'text'; book: string; number: number; page: number; text: PageText }
+  | { type: 'picture'; book: string; number: number; page: number; format: 'webp' | 'jpeg'; part: number; parts: number; data: string }
   | { type: 'finger'; book: string; finger: Finger | null }
   | { type: 'marks'; book: string; marks: Mark[] }
   | { type: 'unmark'; book: string; id: string };
@@ -112,20 +124,27 @@ export function readMessage(data: unknown): Message | null {
       if (!isCount(turn, 1e9) || !isText(holder, 200) || !isText(reader, 200) || !isCount(page, mostPages)) return null;
       return { type: 'table', table: { turn, book, holder, reader, page } };
     }
-    case 'want':
-      if (!isText(data.book, 60) || !isCount(data.page, mostPages)) return null;
-      return { type: 'want', book: data.book, page: data.page, soon: data.soon === true };
+    case 'want': {
+      const { book, arrived } = data;
+      if (!isText(book, 60) || !isCount(arrived, 1e9) || !Array.isArray(data.pages)) return null;
+      const pages = data.pages
+        .slice(0, 2)
+        .filter((one) => isObject(one) && isCount(one.page, mostPages) && isCount(one.have, 500))
+        .map(({ page, have }) => ({ page, have }));
+      return { type: 'want', book, pages, arrived, isFlipping: data.isFlipping === true, again: data.again === true };
+    }
     case 'text': {
+      const { book, number, page } = data;
       const text = unpackPageText(data.text);
-      if (!text || !isText(data.book, 60) || !isCount(data.page, mostPages)) return null;
-      return { type: 'text', book: data.book, page: data.page, text };
+      if (!text || !isText(book, 60) || !isCount(number, 1e9) || !isCount(page, mostPages)) return null;
+      return { type: 'text', book, number, page, text };
     }
     case 'picture': {
-      const { book, page, format, part, parts, data: bytes } = data;
-      if (!isText(book, 60) || !isCount(page, mostPages) || !isText(bytes, 40_000)) return null;
+      const { book, number, page, format, part, parts, data: bytes } = data;
+      if (!isText(book, 60) || !isCount(number, 1e9) || !isCount(page, mostPages) || !isText(bytes, 40_000)) return null;
       if (!isCount(parts, 400) || !isCount(part, 400) || part >= parts) return null;
       if (format !== 'webp' && format !== 'jpeg') return null;
-      return { type: 'picture', book, page, format, part, parts, data: bytes };
+      return { type: 'picture', book, number, page, format, part, parts, data: bytes };
     }
     case 'finger': {
       if (!isText(data.book, 60)) return null;

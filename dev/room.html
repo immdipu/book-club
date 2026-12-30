@@ -47,7 +47,6 @@
       const appOrigin = new URL(appFolder).origin;
       const people = new Map();
       let traffic = 0;
-      let freeAt = 0;
       window.log = [];
 
       const post = (person, message) => person.frame.contentWindow?.postMessage(message, appOrigin);
@@ -117,11 +116,12 @@
           traffic += wire.length;
           window.log.push({ from: person.id, to: id, type: data?.type, size: wire.length, protocol });
           const now = performance.now();
-          freeAt = Math.max(freeAt, now) + (speed ? (wire.length / speed) * 1000 : 0);
+          // Everyone has their own upload line. What does not fit yet waits its turn.
+          person.freeAt = Math.max(person.freeAt ?? 0, now) + (speed ? (wire.length / speed) * 1000 : 0);
           setTimeout(() => {
             const receiver = people.get(id);
             if (receiver?.ready) post(receiver, { cmd: 'MESSAGE', from: person.id, data: JSON.parse(wire) });
-          }, freeAt - now + delay);
+          }, person.freeAt - now + delay);
         }
         document.querySelector('#traffic').textContent = `${Math.round(traffic / 1024)} KB sent`;
       });
