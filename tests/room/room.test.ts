@@ -185,6 +185,11 @@ class Room {
     await this.page.mouse.move(...at(to), { steps: 8 });
     await this.page.mouse.up();
   }
+  /** A spot of the whole window, counted from the corner of someone's frame. */
+  async inFrame(id: string, x: number, y: number) {
+    const box = (await this.page.locator(`iframe[name="${id}"]`).boundingBox())!;
+    return [x - box.x, y - box.y] as const;
+  }
   async explain() {
     for (const frame of this.page.frames().filter((one) => one.name())) {
       const state = await frame
@@ -722,6 +727,145 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('ana').locator('.choice').getByRole('button', { name: 'Highlights' }).click();
     await room.of('ana').getByRole('button', { name: 'Remove this highlight' }).click();
     await room.of('minh').locator('.stroke.kept').first().waitFor({ state: 'detached' });
+    await room.done();
+  });
+
+  it('makes a bookmark with a finger, and takes it away again', async () => {
+    const context = await browser.newContext({ hasTouch: true });
+    const room = await Room.open('ana', '', context);
+    await room.openFree('ana', 'The Happy Prince');
+    await room.key('ana', 'ArrowRight', 2);
+    await room.isOn('ana', 3);
+    const ribbon = room.of('ana').locator('.panel:not([inert]) .ribbon');
+    await ribbon.tap();
+    await room.of('ana').locator('.panel:not([inert]) .ribbon[aria-pressed="true"]').waitFor();
+    assert.equal(await room.of('ana').locator('.bars-off, .word-card').count(), 0);
+    await room.page.waitForTimeout(600);
+    await ribbon.tap();
+    await room.of('ana').locator('.panel:not([inert]) .ribbon[aria-pressed="false"]').waitFor();
+    await room.done();
+    await context.close();
+  });
+
+  it('lets go of a highlight when the reader turns the page under the finger', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.key('ana', 'ArrowRight', 2);
+    await room.isOn('minh', 3);
+    await room.lookAround('minh');
+    const box = (await room.of('minh').locator('.panel:not([inert]) .paper').boundingBox())!;
+    await room.page.mouse.move(box.x + box.width * 0.3, box.y + box.height * 0.3);
+    await room.page.mouse.down();
+    await room.page.mouse.move(box.x + box.width * 0.6, box.y + box.height * 0.3, { steps: 8 });
+    await room.of('minh').locator('.stroke.live').first().waitFor();
+    await room.key('ana', 'ArrowRight');
+    await room.isOn('minh', 4);
+    await room.page.mouse.move(box.x + box.width * 0.7, box.y + box.height * 0.3, { steps: 4 });
+    await room.page.mouse.up();
+    await room.page.waitForTimeout(300);
+    assert.equal(await room.of('minh').locator('.stroke.live, .held-bar').count(), 0);
+    await room.done();
+  });
+
+  it('stays on the page for keys behind a list and for a click on the page number', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.key('ana', 'ArrowRight', 2);
+    await room.isOn('minh', 3);
+    await room.of('ana').locator('.rail-count').click();
+    await room.of('ana').getByRole('button', { name: 'Contents' }).click();
+    await room.of('ana').locator('.sheet').waitFor();
+    await room.key('ana', 'End');
+    await room.key('ana', 'ArrowRight');
+    await room.page.waitForTimeout(500);
+    await room.isOn('ana', 3);
+    await room.isOn('minh', 3);
+    await room.done();
+  });
+
+  it('asks for the turn once with a double tap', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.of('minh').getByRole('button', { name: 'Ask to read' }).waitFor();
+    await room.lookAround('minh');
+    await room.doubleTap('minh', 'Ask to read');
+    await room.of('minh').getByRole('button', { name: 'Waiting' }).waitFor();
+    await room.done();
+  });
+
+  it('makes the page larger with small steps on a trackpad, around the pointer', async () => {
+    const room = await Room.open('ana');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.of('ana').locator(picture).waitFor();
+    await room.lookAround('ana');
+    const paper = room.of('ana').locator('.panel:not([inert]) .paper');
+    const before = (await paper.boundingBox())!;
+    const [x, y] = [before.x + before.width * 0.6, before.y + before.height * 0.4];
+    await room.page.mouse.move(x, y);
+    await room.of('ana').evaluate(
+      ([clientX, clientY]) => {
+        const target = document.elementFromPoint(clientX, clientY)!;
+        const pinch = { deltaY: -2, ctrlKey: true, clientX, clientY, bubbles: true, cancelable: true };
+        for (let step = 0; step < 30; step += 1) target.dispatchEvent(new WheelEvent('wheel', pinch));
+      },
+      await room.inFrame('ana', x, y),
+    );
+    const after = (await paper.boundingBox())!;
+    assert.ok(after.width > before.width * 1.5, `${before.width} to ${after.width}`);
+    assert.ok(Math.abs((x - after.x) / after.width - 0.6) < 0.02);
+    assert.ok(Math.abs((y - after.y) / after.height - 0.4) < 0.02);
+    await room.done();
+  });
+
+  it('moves the word card out of the way when the phone is turned', async () => {
+    const room = await Room.open('ana');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.key('ana', 'ArrowRight', 2);
+    await room.isOn('ana', 3);
+    await room.lookAround('ana');
+    const box = (await room.of('ana').locator('.panel:not([inert]) .paper').boundingBox())!;
+    await room.page.mouse.click(box.x + box.width * 0.3, box.y + box.height * 0.3);
+    const card = room.of('ana').locator('.word-card');
+    await card.waitFor();
+    await room.page.locator('iframe[name="ana"]').evaluate((frame) => {
+      frame.style.width = '700px';
+      frame.style.height = '390px';
+    });
+    await room.of('ana').locator('.word-card.beside').waitFor();
+    await room.lookAround('ana');
+    const [over, word] = [(await card.boundingBox())!, (await room.of('ana').locator('.asked-word').boundingBox())!];
+    assert.ok(over.x > word.x + word.width || over.x + over.width < word.x, JSON.stringify({ over, word }));
+    await room.done();
+  });
+
+  it('reads highlighted words aloud until they are let go', async () => {
+    const room = await Room.open('ana');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.key('ana', 'ArrowRight', 2);
+    await room.isOn('ana', 3);
+    const ana = room.of('ana');
+    await ana.evaluate(() => {
+      (window as any).isTalking = false;
+      speechSynthesis.speak = (speech) => {
+        (window as any).isTalking = true;
+        speech.onstart?.(new Event('start') as SpeechSynthesisEvent);
+      };
+      speechSynthesis.cancel = () => ((window as any).isTalking = false);
+    });
+    const isTalking = () => ana.evaluate(() => (window as any).isTalking);
+    await room.drag('ana', [0.3, 0.3], [0.6, 0.35]);
+    await ana.getByRole('button', { name: 'Hear it' }).click();
+    // A quicker second click counts as a double tap.
+    await room.page.waitForTimeout(600);
+    await ana.getByRole('button', { name: 'Stop' }).click();
+    assert.equal(await isTalking(), false);
+    await room.page.waitForTimeout(600);
+    await ana.getByRole('button', { name: 'Hear it' }).click();
+    await ana.getByRole('button', { name: 'Stop' }).waitFor();
+    assert.equal(await isTalking(), true);
+    await room.key('ana', 'ArrowRight');
+    await ana.locator('.held-bar').waitFor({ state: 'detached' });
+    assert.equal(await isTalking(), false);
     await room.done();
   });
 
