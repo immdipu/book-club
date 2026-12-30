@@ -102,6 +102,12 @@ class Room {
   hasTitle(id: string, title: string) {
     return this.of(id).locator('.top-bar h1', { hasText: title }).waitFor();
   }
+  slowBooks(time: number) {
+    return this.page.route('**/books/*.pdf', async (route) => {
+      await new Promise((resolve) => setTimeout(resolve, time));
+      await route.continue().catch(() => {});
+    });
+  }
   /** Drops a PDF on the app, the way people drag one from their desktop. */
   async dropFile(id: string, file: string) {
     const content = readFileSync(join(pdfs, file)).toString('base64');
@@ -524,6 +530,24 @@ describe('a room', { concurrency: 5 }, () => {
     await room.done();
   });
 
+  it('goes along to the next book when the one before was closed on the way', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.of('ana').locator('.turn-bar').waitFor();
+    const back = room.of('ana').getByRole('button', { name: 'Back to the books' });
+    await back.click();
+    await room.slowBooks(1000);
+    await room.of('ana').getByRole('button', { name: 'Aesop’s Fables' }).first().click();
+    await room.of('ana').getByRole('button', { name: 'For everyone' }).click();
+    await room.hasTitle('ana', 'Aesop');
+    await room.of('minh').getByText('Opening Aesop').waitFor();
+    await back.click();
+    await room.of('minh').getByText('closed the book').waitFor();
+    await room.openFree('ana', 'The Gift of the Magi');
+    await room.hasTitle('minh', 'The Gift of the Magi');
+    await room.done();
+  });
+
   it('does not offer to read alone while the others need my PDF', async () => {
     const room = await Room.open('ana,minh');
     await room.openFile('ana', 'two-columns.pdf');
@@ -540,10 +564,7 @@ describe('a room', { concurrency: 5 }, () => {
 
   it('stops opening a book when the person cancels', async () => {
     const room = await Room.open('ana,minh');
-    await room.page.route('**/books/*.pdf', async (route) => {
-      await room.page.waitForTimeout(1500);
-      await route.continue().catch(() => {});
-    });
+    await room.slowBooks(1500);
     await room.of('ana').getByRole('button', { name: 'The Happy Prince' }).first().click();
     await room.of('ana').getByText('Opening The Happy Prince').waitFor();
     await room.of('ana').getByRole('button', { name: 'Cancel' }).click();

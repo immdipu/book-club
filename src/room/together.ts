@@ -484,10 +484,11 @@ function receiveBook(from: string, arrived: Table) {
     goAlong();
     return;
   }
-  // I may have been on my way to the book that is closed now.
+  // The book that is closed now may still be opening here, with my old one behind it. Then I go to the shelf too.
+  const wasOnMyWay = !choosing && get().opening !== null;
   if (!choosing) cancelOpening();
-  if (!together) return;
-  if (book?.pages.kind === 'sent') {
+  if (!together && !(wasOnMyWay && book)) return;
+  if (wasOnMyWay || book?.pages.kind === 'sent') {
     closeBook();
     showNotice('closed the book.', from);
   } else {

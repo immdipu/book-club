@@ -204,8 +204,8 @@ export async function openSaved(key: string, signal: AbortSignal): Promise<OpenB
 }
 
 async function describe(pdf: Pdf, key: string, title: string, free: string | null): Promise<OpenBook> {
-  // The second page is more typical than a cover.
-  const { width, height } = await pdf.size(Math.min(1, pdf.pageCount - 1));
+  // The second page is more typical than a cover. Where a damaged PDF has a hole, A4 is a good guess.
+  const { width, height } = await pdf.size(Math.min(1, pdf.pageCount - 1)).catch(() => ({ width: 595, height: 842 }));
   const chapters = await pdf.chapters();
   return { key, title, pageCount: pdf.pageCount, width, height, chapters, free, pages: { kind: 'here', pdf } };
 }
