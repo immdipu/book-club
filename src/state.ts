@@ -35,6 +35,9 @@ export type PasswordQuestion = { title: string; wrong: boolean; answer: (passwor
 
 export type SwapQuestion = { title: string; current: string; canSwap: boolean; answer: (choice: 'everyone' | 'me' | null) => void };
 
+/** Words on one page. */
+export type Place = { page: number; from: number; to: number };
+
 export type Sheet = 'contents' | 'look' | 'people' | null;
 
 export type State = {
@@ -66,12 +69,16 @@ export type State = {
   barsShown: boolean;
   sheet: Sheet;
   /** The words I am holding with my highlighter right now. */
-  held: { page: number; from: number; to: number; done: boolean } | null;
+  held: (Place & { done: boolean }) | null;
+  /** Words I jumped to from a list, ringed for a moment. */
+  found: Place | null;
   /** The word whose meaning is open. */
   asked: { page: number; word: number } | null;
   notice: Notice | null;
   passwordQuestion: PasswordQuestion | null;
   swapQuestion: SwapQuestion | null;
+  /** What to do if the person agrees to close the book for everyone. */
+  stopQuestion: (() => void) | null;
   library: SavedBook[];
   canKeepBooks: boolean;
 };
@@ -109,10 +116,12 @@ export const useApp = create<State>()(() => ({
   barsShown: true,
   sheet: null,
   held: null,
+  found: null,
   asked: null,
   notice: null,
   passwordQuestion: null,
   swapQuestion: null,
+  stopQuestion: null,
   library: [],
   canKeepBooks: true,
 }));

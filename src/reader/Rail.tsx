@@ -1,15 +1,18 @@
 import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
-import { turnTo } from '../room/together.ts';
+import { useShallow } from 'zustand/react/shallow';
+import { companions, turnTo } from '../room/together.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 import { spreadPins } from './railLayout.ts';
 
-/** The book from the first page to the last. Drag to move, and see which page everyone is on. */
+const mostFaces = 3;
+const faceStep = 8;
+
+/** The book from the first page to the last. Drag to move, and see who is on another page. */
 export function Rail() {
   const book = useApp((state) => state.book)!;
   const page = useApp((state) => state.page);
-  const table = useApp((state) => state.table);
-  const together = useApp((state) => state.together);
+  const readers = useApp(useShallow((state) => (state.together ? companions(state) : [])));
   const others = useApp((state) => state.others);
   const ink = useApp((state) => state.ink);
   const bookmarks = useApp((state) => state.bookmarks);
@@ -34,13 +37,20 @@ export function Rail() {
     return Math.round(part * lastPage);
   };
   const shown = dragged ?? page;
-  const companions = together ? Object.keys(others).filter((id) => others[id].book === table?.book?.id) : [];
+  // People on the same page stand together. The ones on my page are with me, so they need no face here.
+  const groups = new Map<number, string[]>();
+  for (const id of readers) {
+    const where = others[id].page;
+    if (where !== shown) groups.set(where, [...(groups.get(where) ?? []), id]);
+  }
+  const largestGroup = Math.min(mostFaces, Math.max(1, ...[...groups.values()].map((ids) => ids.length)));
   // My own handle keeps its true place and the faces make room for it.
+  const handle = partOf(shown) * width;
   const places = spreadPins(
-    companions.map((id) => ({ id, at: partOf(others[id].page) })),
+    [...groups.keys()].map((where) => ({ id: String(where), at: partOf(where) })),
     width,
-    30,
-    partOf(shown) * width,
+    30 + (largestGroup - 1) * faceStep,
+    handle,
   );
   const chapter = dragged === null ? undefined : book.chapters.filter((one) => one.page <= dragged).at(-1);
 
@@ -80,17 +90,26 @@ export function Rail() {
       </div>
       <div className="rail-faces">
         {/* A frame reloads when it moves inside the page, so the order here never changes. */}
-        {[...companions].sort().map((id) => (
-          <button
-            key={id}
-            className="rail-face"
-            style={{ transform: `translateX(${places[id]}px)` }}
-            aria-label={`Go to page ${others[id].page + 1}, where this person is`}
-            onClick={() => turnTo(others[id].page)}
-          >
-            <Avatar id={id} size={26} />
-          </button>
-        ))}
+        {[...readers].sort().map((id) => {
+          const where = others[id].page;
+          const group = groups.get(where) ?? [];
+          const place = group.indexOf(id);
+          const isShown = place >= 0 && place < mostFaces;
+          return (
+            <button
+              key={id}
+              className={isShown ? 'rail-face' : 'rail-face away'}
+              style={{
+                transform: `translateX(${isShown ? places[where] + place * faceStep : handle}px)`,
+                zIndex: mostFaces - place,
+              }}
+              aria-label={`Go to page ${where + 1}, where this person is`}
+              onClick={() => turnTo(where)}
+            >
+              <Avatar id={id} size={26} />
+            </button>
+          );
+        })}
       </div>
       {dragged !== null && (
         <div className="rail-bubble">

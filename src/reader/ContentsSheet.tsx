@@ -1,8 +1,8 @@
 import { Search, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { findOnPage, type Hit } from '../book/search.ts';
-import { turnTo } from '../room/together.ts';
-import { get, set, useApp } from '../state.ts';
+import { removeMark, turnTo } from '../room/together.ts';
+import { get, set, useApp, type Place } from '../state.ts';
 import { inkOf } from '../ui/Profile.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
 
@@ -11,6 +11,16 @@ type Tab = 'chapters' | 'marks' | 'words';
 const goTo = (page: number) => {
   set({ sheet: null });
   turnTo(page);
+};
+
+let foundTimer: ReturnType<typeof setTimeout>;
+
+/** Goes to some words and rings them for a moment. */
+const goToWords = (words: Place) => {
+  goTo(words.page);
+  set({ found: { page: words.page, from: words.from, to: words.to } });
+  clearTimeout(foundTimer);
+  foundTimer = setTimeout(() => set({ found: null }), 3000);
 };
 
 export function ContentsSheet() {
@@ -24,7 +34,7 @@ export function ContentsSheet() {
   const currentChapter = book.chapters.filter((one) => one.page <= page).at(-1);
 
   return (
-    <Sheet title="Contents">
+    <Sheet title="Contents" isTall>
       {canSearch && (
         <div className="search">
           <Search size={18} aria-hidden="true" />
@@ -49,13 +59,7 @@ export function ContentsSheet() {
       {isAsking ? (
         <div className="list" aria-live="polite">
           {hits.map((hit) => (
-            <button
-              key={`${hit.page}-${hit.from}`}
-              onClick={() => {
-                goTo(hit.page);
-                set({ held: { page: hit.page, from: hit.from, to: hit.to, done: true } });
-              }}
-            >
+            <button key={`${hit.page}-${hit.from}`} onClick={() => goToWords(hit)}>
               <span>
                 {hit.before} <mark>{hit.match}</mark> {hit.after}
               </span>
@@ -103,19 +107,40 @@ export function ContentsSheet() {
 function MarkList() {
   const marks = useApp((state) => state.marks);
   const bookmarks = useApp((state) => state.bookmarks);
+  const me = useApp((state) => state.me);
+  if (marks.length + bookmarks.length === 0) {
+    return <p className="empty">Words you highlight and pages you bookmark are listed here.</p>;
+  }
   const rows = [
-    ...bookmarks.map((page) => ({ key: `b${page}`, page, text: 'Bookmark', ink: null as number | null })),
-    ...marks.map((mark) => ({ key: mark.id, page: mark.page, text: mark.text, ink: mark.ink as number | null })),
-  ].sort((one, two) => one.page - two.page);
-  if (rows.length === 0) return <p className="empty">Words you highlight and pages you bookmark are listed here.</p>;
-  return rows.map((row) => (
-    <button key={row.key} onClick={() => goTo(row.page)}>
-      <span className={row.ink === null ? 'row-bookmark' : 'row-mark'} style={row.ink === null ? undefined : { borderColor: inkOf(row.ink) }}>
-        {row.text}
-      </span>
-      <small>{row.page + 1}</small>
-    </button>
-  ));
+    ...bookmarks.map((page) => ({
+      page,
+      row: (
+        <button key={`page ${page}`} onClick={() => goTo(page)}>
+          <span className="row-bookmark">Bookmark</span>
+          <small>{page + 1}</small>
+        </button>
+      ),
+    })),
+    ...marks.map((mark) => ({
+      page: mark.page,
+      row: (
+        <div key={mark.id} className="row">
+          <button onClick={() => goToWords(mark)}>
+            <span className="row-mark" style={{ borderColor: inkOf(mark.ink) }}>
+              {mark.text}
+            </span>
+            <small>{mark.page + 1}</small>
+          </button>
+          {(mark.by === null || mark.by === me?.id) && (
+            <button className="icon" aria-label="Remove this highlight" onClick={() => removeMark(mark.id)}>
+              <X size={17} aria-hidden="true" />
+            </button>
+          )}
+        </div>
+      ),
+    })),
+  ];
+  return rows.sort((one, two) => one.page - two.page).map((one) => one.row);
 }
 
 function WordList() {

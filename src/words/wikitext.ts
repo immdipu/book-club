@@ -84,7 +84,7 @@ export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms:
  * Translations from the English Wiktionary, where they look like "* Spanish: {{t+|es|curioso}}".
  * They sit under "Verb", "Noun" and so on, and only the ones of the wanted kind fit the meaning on screen.
  */
-export function readTranslations(wikitext: string, languageCode: string, wantedKind = '', most = 4): string[] {
+export function readTranslations(wikitext: string, languageCode: string, wantedKind = '', most = 3): string[] {
   const found: { kind: string; text: string }[] = [];
   const pattern = new RegExp(`\\{\\{t{1,2}\\+?(?:-check)?\\|${languageCode}\\|([^|}]+)`, 'g');
   let kind = '';

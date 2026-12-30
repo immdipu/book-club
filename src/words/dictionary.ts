@@ -123,7 +123,15 @@ export async function lookUp(text: string, language: string): Promise<Entry | nu
   }
   for (const spelling of spellings) {
     const entry = await simpleMeaning(spelling);
-    if (entry) return entry;
+    if (!entry || entry.meanings.length > 1) {
+      if (entry) return entry;
+      continue;
+    }
+    // The simple dictionary often knows one meaning only. The full one adds the others.
+    const full = await fullMeaning(entry.base, 'en').catch(() => null);
+    const [first] = entry.meanings;
+    const more = full?.meanings.filter((one) => one.kind === first.kind).map((one) => ({ ...one, from: first.from })) ?? [];
+    return { ...entry, meanings: [first, ...more] };
   }
   for (const spelling of spellings) {
     const entry = await fullMeaning(spelling, 'en');

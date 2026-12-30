@@ -73,7 +73,7 @@ const bookPage = (book, text, fontCss) => {
   .cover b{display:block;font:700 34px/1.08 Literata;letter-spacing:-.015em;text-wrap:balance}
   .cover i{display:block;margin-top:12px;font:500 17px Literata}
   section{break-before:page} section:first-of-type{break-before:auto}
-  h1{white-space:pre-wrap;font:700 17pt/1.2 Literata;margin:.5in 0 .3in;text-wrap:balance;letter-spacing:-.01em}
+  h1{font:700 17pt/1.2 Literata;margin:.5in 0 .3in;text-wrap:balance;letter-spacing:-.01em}
   h2{font:600 12pt/1.3 Literata;margin:1.4em 0 .7em;break-after:avoid}
   p{margin:0;text-indent:1.3em;orphans:2;widows:2;hyphens:auto} h1+p,h2+p{text-indent:0}
   .verse{text-indent:0;margin:.9em 0 .9em 1.2em;hyphens:none;break-inside:avoid} .verse+p{text-indent:0}
@@ -81,6 +81,14 @@ const bookPage = (book, text, fontCss) => {
   </style><div class="cover"><svg viewBox="0 0 384 605">${cover.art}</svg><header><b>${book.title}</b><i>${book.author}</i></header></div>${text}
   <div class="end"><p>${book.title} is in the public domain.</p><p>Typeset for Same Page.</p></div>`;
 };
+
+// Chrome leaves out the space where a heading wraps, and the PDF's list of contents then says "LongTale".
+// A hard space followed by a place to break stays in.
+const keepSpaces = (text) =>
+  text.replace(/<h([12])>(.*?)<\/h\1>/g, (_, level, title) => {
+    const spaced = title.replace(/\s*<br>\s*/g, ' <br>').replaceAll(' ', '&nbsp;<wbr>');
+    return `<h${level}>${spaced}</h${level}>`;
+  });
 
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ channel: 'chrome' });
@@ -98,8 +106,7 @@ await Promise.all(
       await page.goto('about:blank');
       await writeFile(textFile, await page.evaluate(cleanBook, { html: prepared, skip: book.skip ?? [], keep: book.keep ?? 999 }));
     }
-    // The PDF's list of contents drops a space where a heading wraps, unless the space is kept.
-    await page.setContent(bookPage(book, await readFile(textFile, 'utf8'), fontCss));
+    await page.setContent(bookPage(book, keepSpaces(await readFile(textFile, 'utf8')), fontCss));
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: join(output, `${book.id}.jpg`), type: 'jpeg', quality: 86, clip: { x: 0, y: 0, width: 384, height: 604 } });
     await page.pdf({ path: join(output, `${book.id}.pdf`), preferCSSPageSize: true, printBackground: true, outline: true, tagged: true });

@@ -215,6 +215,7 @@ export function showBook(book: OpenBook, startPage?: number) {
     words: saved?.words ?? [],
     fingers: {},
     held: null,
+    found: null,
     asked: null,
     sheet: null,
     barsShown: true,
@@ -254,7 +255,7 @@ export function setPage(page: number) {
   if (!book) return;
   const next = Math.max(0, Math.min(page, book.pageCount - 1));
   if (next === get().page) return;
-  set({ page: next, held: null, asked: null });
+  set({ page: next, held: null, found: null, asked: null });
   saveSoon();
 }
 

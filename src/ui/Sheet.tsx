@@ -4,14 +4,15 @@ import { set } from '../state.ts';
 const close = () => set({ sheet: null });
 
 /** A panel that comes up from the bottom on a phone and hangs from the top bar on a wide screen. */
-export function Sheet({ title, children }: { title: string; children: ReactNode }) {
+export function Sheet({ title, isTall = false, children }: { title: string; isTall?: boolean; children: ReactNode }) {
   const sheet = useRef<HTMLDivElement>(null);
   const drag = useRef<{ y: number; at: number; moved: number } | null>(null);
 
   useEffect(() => {
     const before = document.activeElement as HTMLElement | null;
-    sheet.current?.focus();
-    return () => before?.focus?.();
+    // Without this, phones scroll the whole app to show the sheet that is still coming up.
+    sheet.current?.focus({ preventScroll: true });
+    return () => before?.focus?.({ preventScroll: true });
   }, []);
 
   const down = (event: PointerEvent) => {
@@ -45,7 +46,7 @@ export function Sheet({ title, children }: { title: string; children: ReactNode 
   return (
     <>
       <div className="sheet-back" onClick={close} />
-      <div className="sheet" role="dialog" aria-label={title} tabIndex={-1} ref={sheet}>
+      <div className={isTall ? 'sheet tall' : 'sheet'} role="dialog" aria-label={title} tabIndex={-1} ref={sheet}>
         <div className="sheet-grip" onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} aria-hidden="true">
           <span />
         </div>

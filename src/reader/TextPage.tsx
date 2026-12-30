@@ -1,7 +1,8 @@
 import { memo, useEffect, useMemo, useRef, useState } from 'react';
 import { isCutByLineEnd, isReadable, type PageText } from '../book/pageText.ts';
-import { useApp, type OpenBook } from '../state.ts';
+import { get, useApp, type OpenBook } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
+import { bringIntoView } from './bringIntoView.ts';
 import { Ribbon } from './Ribbon.tsx';
 import { usePageText } from './usePageText.ts';
 import { useWordTouch } from './useWordTouch.ts';
@@ -54,6 +55,7 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
   const others = useApp((state) => state.others);
   const held = useApp((state) => state.held);
   const asked = useApp((state) => state.asked);
+  const found = useApp((state) => state.found);
   const myInk = useApp((state) => state.ink);
 
   const colors = useMemo(() => {
@@ -76,6 +78,7 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
   }, [fingers, page]);
 
   const askedWord = asked?.page === page ? asked.word : -1;
+  const isFound = (index: number) => found?.page === page && index >= found.from && index <= found.to;
   return text.paragraphs
     .filter((one) => one.kind !== 'page number')
     .map((one) => {
@@ -90,7 +93,8 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
             text={isCut ? word.text.slice(0, -1) : word.text}
             space={!isCut && !word.glued && index < one.to}
             ink={colors.get(index)}
-            isAsked={index === askedWord}
+            isRinged={index === askedWord || isFound(index)}
+            isTarget={isFound(index) && index === found?.from}
             face={faces.get(index)}
           />,
         );
@@ -105,19 +109,31 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
     });
 }
 
-type FlowWordProps = { index: number; text: string; space: boolean; ink?: number; isAsked: boolean; face?: string };
+type FlowWordProps = {
+  index: number;
+  text: string;
+  space: boolean;
+  ink?: number;
+  isRinged: boolean;
+  /** The first of the words someone jumped to. */
+  isTarget: boolean;
+  /** Who points at this word. */
+  face?: string;
+};
 
-const FlowWord = memo(function FlowWord({ index, text, space, ink, isAsked, face }: FlowWordProps) {
+const FlowWord = memo(function FlowWord({ index, text, space, ink, isRinged, isTarget, face }: FlowWordProps) {
   const element = useRef<HTMLSpanElement>(null);
-  // When someone points at a line that is off the screen, bring it into view.
   useEffect(() => {
-    if (face) element.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    if (element.current && isTarget) bringIntoView(element.current, 'instant');
+  }, [isTarget]);
+  useEffect(() => {
+    if (element.current && face && get().following) bringIntoView(element.current, 'smooth');
   }, [face]);
   return (
     <span
       ref={element}
       data-word={index}
-      className={`${ink === undefined ? '' : 'inked'} ${isAsked ? 'asked' : ''}`}
+      className={`${ink === undefined ? '' : 'inked'} ${isRinged ? 'asked' : ''}`}
       style={ink === undefined ? undefined : { ['--stroke' as string]: inkOf(ink) }}
     >
       {face && (

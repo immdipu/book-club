@@ -1,8 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { boxesFor, textBetween, wordAt, type PageText } from '../book/pageText.ts';
+import type { Finger } from '../room/messages.ts';
 import { isBookGone } from '../room/together.ts';
-import { useApp, type OpenBook } from '../state.ts';
+import { get, useApp, type OpenBook } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
+import { bringIntoView } from './bringIntoView.ts';
 import { Ribbon } from './Ribbon.tsx';
 import { usePageText } from './usePageText.ts';
 import { useWordTouch } from './useWordTouch.ts';
@@ -128,9 +130,13 @@ function Marks({ page, text }: { page: number; text: PageText }) {
   const fingers = useApp((state) => state.fingers);
   const others = useApp((state) => state.others);
   const held = useApp((state) => state.held);
-  const asked = useApp((state) => state.asked);
+  const asked = useApp((state) => (state.asked?.page === page ? state.asked : null));
+  const found = useApp((state) => (state.found?.page === page ? state.found : null));
   const myInk = useApp((state) => state.ink);
   const marks = useMemo(() => allMarks.filter((mark) => mark.page === page), [allMarks, page]);
+  const pointers = Object.entries(fingers).filter(([, finger]) => finger.page === page && text.words[finger.from]);
+  // Words that were just kept already have their colour.
+  const isKept = (finger: Finger) => marks.some((mark) => mark.from === finger.from && mark.to === finger.to);
 
   const place = (box: { x: number; y: number; w: number; h: number }) => ({
     left: `${box.x * 100}%`,
@@ -145,25 +151,40 @@ function Marks({ page, text }: { page: number; text: PageText }) {
 
   // Faces stand in the margin, so they never cover the words.
   const leftEdge = useMemo(() => Math.min(1, ...text.words.map((word) => word.x)), [text]);
-  const askedWord = asked?.page === page ? text.words[asked.word] : undefined;
+  const askedWord = asked ? text.words[asked.word] : undefined;
   return (
     <div className="marks">
       {marks.map((mark) => strokes(mark.id, mark.from, mark.to, mark.ink, 'kept'))}
-      {Object.entries(fingers)
-        .filter(([, finger]) => finger.page === page)
-        .map(([id, finger]) => strokes(id, finger.from, finger.to, others[id]?.ink ?? 0, 'live'))}
+      {pointers.map(([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, others[id]?.ink ?? 0, 'live'))}
       {held?.page === page && strokes('held', held.from, held.to, myInk, 'live')}
       {askedWord && <span className="asked-word" style={place(askedWord)} />}
-      {Object.entries(fingers)
-        .filter(([, finger]) => finger.page === page && text.words[finger.from])
-        .map(([id, finger]) => {
-          const { y, h } = text.words[finger.from];
-          return (
-            <span key={id} className="finger-face" style={{ left: `${leftEdge * 100}%`, top: `${(y + h / 2) * 100}%` }}>
-              <Avatar id={id} size={26} />
-            </span>
-          );
-        })}
+      {found && <Rings key={`${found.from}-${found.to}`} places={boxesFor(text.words, found.from, found.to).map(place)} />}
+      {pointers.map(([id, finger]) => {
+        const { y, h } = text.words[finger.from];
+        return <PointingFace key={id} id={id} left={leftEdge} top={y + h / 2} />;
+      })}
     </div>
+  );
+}
+
+/** Shows where the words are that someone jumped to. */
+function Rings({ places }: { places: CSSProperties[] }) {
+  const first = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    if (first.current) bringIntoView(first.current, 'instant');
+  }, []);
+  return places.map((place, index) => <span key={index} ref={index === 0 ? first : undefined} className="asked-word" style={place} />);
+}
+
+/** The face of someone who points at a line. Everyone who reads along gets to see that line. */
+function PointingFace({ id, left, top }: { id: string; left: number; top: number }) {
+  const face = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    if (face.current && get().following) bringIntoView(face.current, 'smooth');
+  }, []);
+  return (
+    <span ref={face} className="finger-face" style={{ left: `${left * 100}%`, top: `${top * 100}%` }}>
+      <Avatar id={id} size={26} />
+    </span>
   );
 }

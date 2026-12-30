@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { useApp } from '../state.ts';
+import { set, useApp } from '../state.ts';
 
 function Card({ onClose, children }: { onClose: () => void; children: ReactNode }) {
   const card = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const before = document.activeElement as HTMLElement | null;
-    card.current?.querySelector<HTMLElement>('input, button')?.focus();
-    return () => before?.focus?.();
+    card.current?.querySelector<HTMLElement>('input, button')?.focus({ preventScroll: true });
+    return () => before?.focus?.({ preventScroll: true });
   }, []);
   return (
     <div
@@ -80,6 +80,32 @@ export function SwapCard() {
         )}
         <button className="plain" onClick={() => question.answer(null)}>
           Cancel
+        </button>
+      </div>
+    </Card>
+  );
+}
+
+export function StopCard() {
+  const stop = useApp((state) => state.stopQuestion);
+  if (!stop) return null;
+  const close = () => set({ stopQuestion: null });
+  return (
+    <Card onClose={close}>
+      <h2>Stop the book for everyone?</h2>
+      <p>This PDF is on your device, so the others can’t read on without you.</p>
+      <div className="question-choices">
+        <button className="primary" onClick={close}>
+          Keep reading
+        </button>
+        <button
+          className="quiet"
+          onClick={() => {
+            close();
+            stop();
+          }}
+        >
+          Stop for everyone
         </button>
       </div>
     </Card>

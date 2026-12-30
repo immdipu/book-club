@@ -150,6 +150,9 @@ function inReadingOrder(runs: Run[], pageGoesLeft: boolean): Run[] {
   return flip(fromLeft, (run) => run.direction === 'left');
 }
 
+/** A word's box is a little taller than its letters. */
+const boxPerLetter = 1.08;
+
 export function buildPageText(
   pieces: TextPiece[],
   width: number,
@@ -206,7 +209,7 @@ export function buildPageText(
         x: left / width,
         y: (first.baseline - first.size * 0.82) / height,
         w: (right - left) / width,
-        h: (first.size * 1.08) / height,
+        h: (first.size * boxPerLetter) / height,
         line: lineNumber,
         glued: part.glued,
       });
@@ -253,6 +256,9 @@ function middle(numbers: number[]): number {
   const sorted = [...numbers].sort((one, two) => one - two);
   return sorted[Math.floor(sorted.length / 2)] ?? 0;
 }
+
+/** The usual size of the letters, as a part of the page height. */
+export const letterSize = (text: PageText) => middle(text.words.map((word) => word.h)) / boxPerLetter;
 
 function findLines(words: Word[], width: number, height: number): Line[] {
   const lines: Line[] = [];

@@ -40,6 +40,19 @@ export function readerNow(): string | null {
 
 export const isMyTurn = () => get().together && readerNow() === get().me?.id;
 
+/** Everybody else who has the room's book open. */
+export function companions({ table, people, others, me }: State): string[] {
+  const bookId = table?.book?.id;
+  if (!bookId) return [];
+  return people.map((person) => person.id).filter((id) => id !== me?.id && others[id]?.book === bookId);
+}
+
+/** Whoever is on the reader's page follows the reader, however they got there. */
+function isWithReader(): boolean {
+  const reader = readerNow();
+  return reader === null || reader === get().me?.id || get().others[reader]?.page === get().page;
+}
+
 function mayChangeBook(): boolean {
   const { me, table } = get();
   if (!table?.book || !me) return true;
@@ -175,6 +188,8 @@ function joinWith(book: OpenBook) {
     startSending(table.book, book);
   }
   tellWhereIAm();
+  // The answers bring the room's highlights.
+  tell({ type: 'hello' });
 }
 
 let joining = false;
@@ -228,46 +243,66 @@ export async function joinTable() {
     showBook(book, startPage);
     if (wasTogether) set({ marks });
     joinWith(book);
-    tell({ type: 'hello' });
   } finally {
     joining = false;
   }
 }
 
-/** Back to the books. The room keeps reading. */
-export function leaveBook() {
+/** The others read pages that come from this device, so without me their book closes too. */
+function othersNeedMyPages(): boolean {
   const { table, me, together } = get();
-  const othersAreReading = Object.values(get().others).some((here) => here.book !== null && here.book === table?.book?.id);
-  closeBook();
-  set({ leftBook: table?.book?.id ?? null, handUp: false });
-  if (together && table?.holder === me?.id && !table?.book?.free) {
-    // The pages come from this device, so the book leaves the table with its owner.
+  return together && table?.holder === me?.id && table?.book?.free === null && companions(get()).length > 0;
+}
+
+function askBeforeStopping(stop: () => void) {
+  if (othersNeedMyPages()) set({ stopQuestion: stop, sheet: null });
+  else stop();
+}
+
+/** I get up from the table. The others keep reading if they can. */
+function leaveTable() {
+  const { table, me, others } = get();
+  const readers = companions(get());
+  const isMyPdf = table?.holder === me?.id && table?.book?.free === null;
+  // Someone I have not heard from yet may be reading.
+  const isEmpty = readers.length === 0 && otherIds().every((id) => others[id]);
+  if (isMyPdf || isEmpty) {
     stopSending();
     setTable({ book: null });
-  } else if (together && !othersAreReading) {
-    setTable({ book: null });
-  } else if (together && readerNow() === me?.id) {
-    const next = Object.keys(get().others).find((id) => isPresent(id) && get().others[id].book === table?.book?.id);
-    if (next) setTable({ reader: next });
+  } else if (readerNow() === me?.id) {
+    setTable({ reader: readers[0] });
   }
-  tellWhereIAm();
+}
+
+/** Back to the books. */
+export function leaveBook() {
+  askBeforeStopping(() => {
+    const { table, together } = get();
+    closeBook();
+    set({ leftBook: table?.book?.id ?? null, handUp: false });
+    if (together) leaveTable();
+    tellWhereIAm();
+  });
 }
 
 /** Keep reading this book, but only on my own screen. */
 export function readAlone() {
-  const { table, me } = get();
-  const wasHolder = table?.holder === me?.id;
-  set({ together: false, leftBook: table?.book?.id ?? null, handUp: false, fingers: {} });
-  if (wasHolder) {
-    stopSending();
-    setTable({ book: null });
-  }
-  tellWhereIAm();
+  askBeforeStopping(() => {
+    set({ together: false, leftBook: get().table?.book?.id ?? null, handUp: false, fingers: {} });
+    leaveTable();
+    tellWhereIAm();
+  });
 }
 
+/** Back from reading alone: to the room's book, or with my book when the room has none. */
 export function readTogether() {
   const { book, table, me } = get();
-  if (!book || book.pages.kind !== 'here' || table?.book) return;
+  if (!book || book.pages.kind !== 'here') return;
+  if (table?.book) {
+    if (table.book.key === book.key) joinWith(book);
+    else void joinTable();
+    return;
+  }
   const shared = shareable(book);
   startSending(shared, book);
   set({ together: true, following: true, leftBook: null });
@@ -279,10 +314,9 @@ export function readTogether() {
 
 /** This person moved to a page themselves. */
 export function turnTo(page: number) {
-  const { together } = get();
   if (page === get().page) return;
   setPage(page);
-  if (together && !isMyTurn() && readerNow() !== null) set({ following: false });
+  if (get().together) set({ following: isWithReader() });
   watchPages();
   tellWhereIAm();
 }
@@ -421,12 +455,16 @@ function receiveHere(from: string, here: Here) {
   const ink = pickInk(get().me?.id ?? '', get().ink, get().others);
   if (ink !== get().ink) set({ ink });
 
-  const isReader = readerNow() === from;
-  if (together && isReader && following && here.book === table?.book?.id && here.page !== get().page) {
-    setPage(here.page);
-    watchPages();
+  const isInMyBook = together && here.book === table?.book?.id;
+  if (isInMyBook && readerNow() === from && here.page !== get().page) {
+    if (following) {
+      setPage(here.page);
+      watchPages();
+    }
   }
-  if (together && here.handUp && !before?.handUp && here.book === table?.book?.id && isMyTurn()) {
+  if (isInMyBook && isWithReader()) set({ following: true });
+  // Without the bars I would not see the raised hand.
+  if (isInMyBook && here.handUp && !before?.handUp && isMyTurn() && !get().barsShown) {
     showNotice('wants to read next.', from);
   }
   tellWhereIAm();

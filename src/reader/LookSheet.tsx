@@ -52,7 +52,7 @@ export function LookSheet() {
               Book letters
             </button>
             <button aria-pressed={look.letters === 'clear'} onClick={() => changeLook({ letters: 'clear' })}>
-              Clear letters
+              Simple letters
             </button>
           </div>
         )}

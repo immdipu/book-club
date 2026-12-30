@@ -1,13 +1,14 @@
-import { Highlighter, UsersRound, Volume2, X } from 'lucide-react';
+import { ChevronDown, Highlighter, Volume2, X } from 'lucide-react';
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
 import { isCutByLineEnd, textBetween, wholeWord, type PageText } from '../book/pageText.ts';
 import { pageText, rememberWord } from '../reading.ts';
 import { addMark, removeMark, showFinger } from '../room/together.ts';
-import { set, showNotice, useApp } from '../state.ts';
+import { set, useApp } from '../state.ts';
 import { DictionaryOffline, lookUp, translate, type Entry } from '../words/dictionary.ts';
 import { chooseLanguage, guessLanguage, languages, myLanguage } from '../words/languages.ts';
 import { canSpeak, speak } from '../words/speech.ts';
 import { cleanWord, type Meaning } from '../words/wikitext.ts';
+import { Avatar } from '../ui/Profile.tsx';
 
 /** Finds a place for the card that leaves the word itself visible. */
 function usePlace() {
@@ -54,12 +55,7 @@ export function WordCard() {
 
 function Meaning({ word, page, index, text }: { word: string; page: number; index: number; text: PageText }) {
   const [answer, setAnswer] = useState<Answer>(null);
-  const [language, setLanguage] = useState(myLanguage);
-  const [translations, setTranslations] = useState<string[] | null>(null);
   const hasCompany = useApp((state) => state.together && state.people.length > 1);
-  const mark = useApp((state) =>
-    state.marks.find((one) => one.page === page && index >= one.from && index <= one.to && (one.by === null || one.by === state.me?.id)),
-  );
   const bookLanguage = guessLanguage(text.words.map((one) => one.text));
 
   useEffect(() => {
@@ -78,27 +74,8 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
   }, [word, bookLanguage, page, index]);
 
   const entry = answer && typeof answer === 'object' ? answer : null;
-  useEffect(() => {
-    setTranslations(null);
-    if (!entry || entry.language !== 'en' || !language) return;
-    let isCurrent = true;
-    translate(entry.base, entry.meanings[0].kind, language).then(
-      (found) => isCurrent && setTranslations(found),
-      () => isCurrent && setTranslations([]),
-    );
-    return () => {
-      isCurrent = false;
-    };
-  }, [entry, language]);
-
   const { card, place } = usePlace();
-  const lastPart = isCutByLineEnd(text.words, index) ? index + 1 : index;
-  const showEveryone = () => {
-    const finger = { page, from: index, to: lastPart, done: true };
-    showFinger(finger);
-    set({ held: finger, asked: null });
-    showNotice('Everyone can see this word now.');
-  };
+  const canTranslate = entry ? entry.language === 'en' : answer === null && bookLanguage === 'en';
 
   return (
     <section ref={card} className={`word-card ${place.className}`} style={place.style} aria-label={`Meaning of ${word}`}>
@@ -113,72 +90,111 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
           <X size={20} aria-hidden="true" />
         </button>
       </header>
-
+      {canTranslate && <Translation entry={entry} />}
       <div className="meanings" aria-live="polite">
         {answer === null && <Waiting />}
         {answer === 'none' && <p className="no-meaning">No meaning found for this word.{hasCompany ? ' Ask the room about it.' : ''}</p>}
         {answer === 'offline' && <p className="no-meaning">The dictionary can’t be reached right now.{hasCompany ? ' Ask the room about it.' : ''}</p>}
         {entry && <Meanings entry={entry} />}
       </div>
-
-      {entry?.language === 'en' && (
-        <label className="translation">
-          <select
-            value={language}
-            aria-label="My language"
-            onChange={(event) => {
-              chooseLanguage(event.target.value);
-              setLanguage(event.target.value);
-            }}
-          >
-            <option value="">My language</option>
-            {languages.map((one) => (
-              <option key={one.code} value={one.code}>
-                {one.name}
-              </option>
-            ))}
-          </select>
-          {language && (
-            <b dir="auto">
-              {translations === null && '…'}
-              {translations?.length === 0 && 'No translation'}
-              {translations && translations.join(', ')}
-            </b>
-          )}
-        </label>
-      )}
-
       <footer>
-        {mark ? (
-          <button
-            onClick={() => {
-              removeMark(mark.id);
-              set({ asked: null });
-            }}
-          >
-            <X size={17} aria-hidden="true" />
-            Remove highlight
-          </button>
-        ) : (
-          <button
-            onClick={() => {
-              addMark(page, index, lastPart, textBetween(text.words, index, lastPart));
-              set({ asked: null });
-            }}
-          >
-            <Highlighter size={17} aria-hidden="true" />
-            Highlight
-          </button>
-        )}
-        {hasCompany && (
-          <button onClick={showEveryone}>
-            <UsersRound size={17} aria-hidden="true" />
-            Show everyone
-          </button>
-        )}
-        {entry && <small>From Wiktionary</small>}
+        <HighlightButton page={page} index={index} text={text} />
+        {entry && <small>Wiktionary</small>}
       </footer>
     </section>
+  );
+}
+
+/** The word in the person's own language. For most people this is the quickest answer, so it comes first. */
+function Translation({ entry }: { entry: Entry | null }) {
+  const [language, setLanguage] = useState(myLanguage);
+  const [found, setFound] = useState<string[] | null>(null);
+  useEffect(() => {
+    setFound(null);
+    if (!entry || !language) return;
+    let isCurrent = true;
+    translate(entry.base, entry.meanings[0].kind, language).then(
+      (words) => isCurrent && setFound(words),
+      () => isCurrent && setFound([]),
+    );
+    return () => {
+      isCurrent = false;
+    };
+  }, [entry, language]);
+
+  return (
+    <div className="translation">
+      {language && (
+        <b dir="auto" className={found?.length === 0 ? 'no-meaning' : undefined} aria-live="polite">
+          {found === null && '…'}
+          {found?.length === 0 && 'No translation'}
+          {found?.join(', ')}
+        </b>
+      )}
+      <label className={language ? 'language' : 'language solid'}>
+        <select
+          value={language}
+          aria-label="Translate to"
+          onChange={(event) => {
+            chooseLanguage(event.target.value);
+            setLanguage(event.target.value);
+          }}
+        >
+          <option value="">{language ? 'No translation' : 'Translate to…'}</option>
+          {languages.map((one) => (
+            <option key={one.code} value={one.code}>
+              {one.name}
+            </option>
+          ))}
+        </select>
+        <ChevronDown size={16} aria-hidden="true" />
+      </label>
+    </div>
+  );
+}
+
+function HighlightButton({ page, index, text }: { page: number; index: number; text: PageText }) {
+  const me = useApp((state) => state.me);
+  const people = useApp((state) => state.people);
+  const together = useApp((state) => state.together);
+  const marks = useApp((state) => state.marks);
+  const here = marks.filter((one) => one.page === page && index >= one.from && index <= one.to);
+  const mine = here.find((one) => one.by === null || one.by === me?.id);
+  const theirs = here.find((one) => people.some((person) => person.id === one.by && person.id !== me?.id));
+
+  if (mine) {
+    return (
+      <button
+        onClick={() => {
+          removeMark(mine.id);
+          set({ asked: null });
+        }}
+      >
+        <X size={17} aria-hidden="true" />
+        Remove highlight
+      </button>
+    );
+  }
+  if (theirs?.by) {
+    return (
+      <span className="marked-by">
+        <Avatar id={theirs.by} size={26} />
+        highlighted this
+      </span>
+    );
+  }
+  const highlight = () => {
+    const to = isCutByLineEnd(text.words, index) ? index + 1 : index;
+    addMark(page, index, to, textBetween(text.words, index, to));
+    set({ asked: null });
+    // My face beside the line tells the others who wants them to look at it.
+    showFinger({ page, from: index, to, done: true });
+  };
+  return (
+    <button onClick={highlight}>
+      <Highlighter size={17} aria-hidden="true" />
+      {together && people.length > 1 ? 'Highlight for everyone' : 'Highlight'}
+    </button>
   );
 }
 

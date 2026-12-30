@@ -66,7 +66,7 @@ export async function askToKeepBooks(): Promise<boolean> {
 
 // ---- Small choices: colours, text size, language ----
 
-const settingNames = ['look', 'my-language', 'hints-seen'];
+const settingNames = ['look', 'my-language', 'hints-seen', 'large-text-offered'];
 
 export function readSetting(name: string): string | null {
   try {

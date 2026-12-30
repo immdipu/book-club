@@ -9,7 +9,7 @@ import { Pages, scrollPage } from './Pages.tsx';
 import { PeopleSheet } from './PeopleSheet.tsx';
 import { Rail } from './Rail.tsx';
 import { TopBar } from './TopBar.tsx';
-import { showsTurns, TurnBar } from './TurnBar.tsx';
+import { showsTurns, SmallTurnBar, TurnBar } from './TurnBar.tsx';
 import { WordCard } from './WordCard.tsx';
 
 export function Reader() {
@@ -25,7 +25,7 @@ export function Reader() {
   return (
     <div className={`reader ${bars && !minimized ? 'bars-on' : 'bars-off'} view-${view} ${hasTurns ? 'with-turns' : ''}`}>
       <Pages />
-      {!minimized && <Tools sheet={sheet} />}
+      {minimized ? <SmallTurnBar /> : <Tools sheet={sheet} />}
     </div>
   );
 }

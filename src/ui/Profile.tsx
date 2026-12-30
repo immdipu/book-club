@@ -27,9 +27,9 @@ export const Avatar = memo(function Avatar({ id, size }: { id: string; size: num
 
 const nameColors = { white: '#14202b', sepia: '#3b2f20', night: '#e3eaef' };
 
-/** Someone's name, drawn by Free4Talk. */
-export const Name = memo(function Name({ id, width }: { id: string; width: number }) {
-  const theme = useApp((state) => state.look.theme);
+/** Someone's name, drawn by Free4Talk. `isOnInk` is for a name on a highlighter colour, which is always light. */
+export const Name = memo(function Name({ id, width, isOnInk = false }: { id: string; width: number; isOnInk?: boolean }) {
+  const theme = useApp((state) => (isOnInk ? 'white' : state.look.theme));
   return (
     <iframe
       className="name"

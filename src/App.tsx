@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Home } from './home/Home.tsx';
 import { Notice } from './ui/Notice.tsx';
-import { PasswordCard, SwapCard } from './ui/Questions.tsx';
+import { PasswordCard, StopCard, SwapCard } from './ui/Questions.tsx';
 import { Reader } from './reader/Reader.tsx';
 import { openFile } from './reading.ts';
 import { startReading } from './room/together.ts';
@@ -30,6 +30,7 @@ export function App() {
       {isDropping && <div className="drop-here">Drop the PDF to open it</div>}
       <PasswordCard />
       <SwapCard />
+      <StopCard />
       <Notice />
     </div>
   );

@@ -32,7 +32,6 @@ export function HeldBar() {
           useWords((words) => {
             addMark(held.page, held.from, held.to, words);
             set({ held: null });
-            showFinger(null);
           })
         }
       >

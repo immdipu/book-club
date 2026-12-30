@@ -1,9 +1,10 @@
 import { FileUp, X } from 'lucide-react';
 import { useRef, type ReactNode } from 'react';
+import { useShallow } from 'zustand/react/shallow';
 import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
 import type { SavedBook } from '../book/library.ts';
 import { forgetBook, openFile, openFree, openSaved } from '../reading.ts';
-import { canJoin, joinTable, startReading } from '../room/together.ts';
+import { canJoin, companions, joinTable, startReading } from '../room/together.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 
@@ -12,6 +13,7 @@ export function Home() {
   const canKeepBooks = useApp((state) => state.canKeepBooks);
   const people = useApp((state) => state.people);
   const ink = useApp((state) => state.ink);
+  const isRoomReading = useApp((state) => canJoin(state) && companions(state).length > 0);
 
   return (
     <main className="home">
@@ -29,8 +31,8 @@ export function Home() {
           <br />
           <span>read it together</span>
         </h1>
-        <NowReading />
-        <OpenButton />
+        {isRoomReading && <NowReading />}
+        <OpenButton isFirst={!isRoomReading} />
         <p className="home-note">Everyone in the room sees the page you are on. Only share PDFs you’re allowed to share.</p>
       </section>
 
@@ -56,11 +58,11 @@ export function Home() {
   );
 }
 
-function OpenButton() {
+function OpenButton({ isFirst }: { isFirst: boolean }) {
   const input = useRef<HTMLInputElement>(null);
   return (
     <>
-      <button className="primary big" onClick={() => input.current?.click()}>
+      <button className={isFirst ? 'primary big' : 'quiet big'} onClick={() => input.current?.click()}>
         <FileUp size={22} aria-hidden="true" />
         Open a PDF
       </button>
@@ -81,13 +83,8 @@ function OpenButton() {
 
 /** The room is reading, but I went back to the books. */
 function NowReading() {
-  const table = useApp((state) => state.table);
-  const others = useApp((state) => state.others);
-  const isOpen = useApp(canJoin);
-  const book = table?.book;
-  if (!book || !isOpen) return null;
-  const readers = Object.keys(others).filter((id) => others[id].book === book.id);
-  if (readers.length === 0) return null;
+  const book = useApp((state) => state.table?.book);
+  const readers = useApp(useShallow(companions));
   return (
     <button className="now-reading" onClick={() => void joinTable()}>
       <span className="faces">
@@ -96,8 +93,8 @@ function NowReading() {
         ))}
       </span>
       <span className="now-reading-text">
-        <b>{book.title}</b>
-        <span>Go back to the room’s book</span>
+        <b>Read with the room</b>
+        <span>{book?.title}</span>
       </span>
     </button>
   );
