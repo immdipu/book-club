@@ -4,7 +4,7 @@ import { textBetween } from '../book/pageText.ts';
 import { pageText } from '../reading.ts';
 import { addMark, showFinger } from '../room/together.ts';
 import { get, set, useApp } from '../state.ts';
-import { guessLanguage } from '../words/languages.ts';
+import { languageOf } from '../words/languages.ts';
 import { canSpeak, speak } from '../words/speech.ts';
 
 /** What to do with the words I just highlighted. Without a choice the colour fades after a while. */
@@ -23,7 +23,8 @@ export function HeldBar() {
     const { book } = get();
     if (!book) return;
     const { words } = await pageText(book, held.page);
-    use(textBetween(words, held.from, held.to), guessLanguage(words.map((one) => one.text)));
+    const heldWords = textBetween(words, held.from, held.to);
+    use(heldWords, languageOf(heldWords, words.map((one) => one.text)));
   };
   return (
     <div className="held-bar" role="toolbar" aria-label="Highlighted words">

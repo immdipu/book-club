@@ -96,3 +96,17 @@ export function guessLanguage(words: string[]): string {
   }
   return best;
 }
+
+const latin = /\p{Script=Latin}/u;
+
+/** The language of some words on a page. An English word on an Arabic page is English, and the other way round. */
+export function languageOf(text: string, pageWords: string[]): string {
+  const ofPage = guessLanguage(pageWords);
+  const pageScript = scripts.find(([, language]) => language === ofPage)?.[0] ?? latin;
+  if (pageScript.test(text)) return ofPage;
+  if (latin.test(text)) return guessLanguage(pageWords.filter((word) => latin.test(word)));
+  const ofText = scripts.find(([script]) => script.test(text))?.[1];
+  // Japanese also writes with Chinese letters.
+  if (!ofText || (ofText === 'zh' && ofPage === 'ja')) return ofPage;
+  return ofText;
+}

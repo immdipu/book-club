@@ -5,7 +5,7 @@ import { rememberWord } from '../reading.ts';
 import { addMark, removeMark, showFinger } from '../room/together.ts';
 import { set, useApp, type OpenBook } from '../state.ts';
 import { DictionaryOffline, lookUp, translate, type Entry } from '../words/dictionary.ts';
-import { chooseLanguage, guessLanguage, languages, myLanguage } from '../words/languages.ts';
+import { chooseLanguage, languageOf, languages, myLanguage } from '../words/languages.ts';
 import { canSpeak, speak } from '../words/speech.ts';
 import { cleanWord, type Meaning } from '../words/wikitext.ts';
 import { Avatar } from '../ui/Profile.tsx';
@@ -58,7 +58,7 @@ function AskedWord({ book, page, index }: { book: OpenBook; page: number; index:
 function Meaning({ word, page, index, text }: { word: string; page: number; index: number; text: PageText }) {
   const [answer, setAnswer] = useState<Answer>(null);
   const hasCompany = useApp((state) => state.together && state.people.length > 1);
-  const bookLanguage = guessLanguage(text.words.map((one) => one.text));
+  const bookLanguage = languageOf(word, text.words.map((one) => one.text));
 
   useEffect(() => {
     let isCurrent = true;
@@ -210,7 +210,7 @@ function HighlightButton({ page, index, text }: { page: number; index: number; t
 }
 
 const labelOf = (meaning?: Meaning) =>
-  meaning && [meaning.kind.toLowerCase(), meaning.from].filter(Boolean).join(', ');
+  meaning && [meaning.kind.toLowerCase(), meaning.isRude && 'rude', meaning.from].filter(Boolean).join(', ');
 
 function Meanings({ entry }: { entry: Entry }) {
   const [isLong, setLong] = useState(false);

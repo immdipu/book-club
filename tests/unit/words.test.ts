@@ -1,10 +1,20 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { guessLanguage } from '../../src/words/languages.ts';
-import { baseWord, cleanWord, plainText, readSimpleEntry, readTranslations, simplerForms } from '../../src/words/wikitext.ts';
+import { lookUp } from '../../src/words/dictionary.ts';
+import { guessLanguage, languageOf } from '../../src/words/languages.ts';
+import {
+  baseWord,
+  cleanWord,
+  harmlessFirst,
+  plainText,
+  readSimpleEntry,
+  readTranslations,
+  simplerForms,
+} from '../../src/words/wikitext.ts';
 
 test('wiki markup becomes plain words', () => {
   assert.equal(plainText("If '''curious''', it is [[strange]] or [[unusual|odd]].<ref>x</ref> {{sense|a {{b}}}}"), 'If curious, it is strange or odd.');
+  assert.equal(plainText('This prevents it from {{r|decompos|ing}}.'), 'This prevents it from decomposing.');
 });
 
 test('meanings are read from Simple English Wiktionary', () => {
@@ -12,9 +22,9 @@ test('meanings are read from Simple English Wiktionary', () => {
     "=== Pronunciation ===\n* {{IPA|x}}\n== Adjective ==\n{{adj}}\n# If someone is '''curious''', they ask a lot.\n#: ''an example''\n# It is [[strange]].\n=== Related words ===\n* [[curio]]",
   );
   assert.deepEqual(meanings, [
-    { kind: 'Adjective', text: 'If curious, they ask a lot.' },
-    { kind: 'Adjective', text: 'It is strange.' },
-  ].map((one, index) => (index === 0 ? { ...one, text: 'If someone is curious, they ask a lot.' } : one)));
+    { kind: 'Adjective', text: 'If someone is curious, they ask a lot.', isRude: false },
+    { kind: 'Adjective', text: 'It is strange.', isRude: false },
+  ]);
 });
 
 test('forms lead to their base word', () => {
@@ -34,7 +44,7 @@ test('a changed word knows its base word and its kind', () => {
     { kind: 'Noun', how: 'plural', base: 'leaf' },
     { kind: 'Verb', how: 'form', base: 'leave' },
   ]);
-  assert.deepEqual(meanings, [{ kind: 'Verb', text: 'To go away.' }]);
+  assert.deepEqual(meanings, [{ kind: 'Verb', text: 'To go away.', isRude: false }]);
 });
 
 test('translations fit the kind of word on screen', () => {
@@ -72,8 +82,64 @@ test('words lose the quotes and commas around them', () => {
   assert.equal(cleanWord('—'), '');
 });
 
+test('words keep the vowel signs of Hindi and Thai, and lose those of Arabic, as in dictionaries', () => {
+  assert.equal(cleanWord('के,'), 'के');
+  assert.equal(cleanWord('“นี้”'), 'นี้');
+  assert.equal(cleanWord('أيضاً،'), 'أيضا');
+});
+
+test('the harmless meaning of an old word stands alone', () => {
+  const read = (page: string) => harmlessFirst(readSimpleEntry(page).meanings);
+  const textOf = (page: string) => read(page).map((one) => one.text);
+  // From the real entries for "cock", "faggot", "gay" and "ejaculate".
+  const cock = "== Noun ==\n# {{countable}} A '''cock''' is a [[male]] [[chicken]]. {{syn|rooster}}\n# {{countable}} {{vulgar}} {{slang}} A '''cock''' is another word for a [[penis]].";
+  assert.deepEqual(textOf(cock), ['A cock is a male chicken.']);
+  const faggot = '== Noun ==\n# {{context|UK only}} A group of [[sticks]] tied together.\n# {{countable}} {{offensive}} An offensive word for a gay man.';
+  assert.deepEqual(textOf(faggot), ['A group of sticks tied together.']);
+  const gay = "== Adjective ==\n# {{lc|Happy}} or [[cheerful]].\n# {{context|can be offensive}} A '''gay''' person is usually a man attracted to males.";
+  assert.equal(read(gay).length, 2, '"can be offensive" is still the usual word');
+  const onlyRude = read("== Noun ==\n# {{countable}} {{offensive}} '''Chink''' is an offensive word for an Asian person.");
+  assert.deepEqual(onlyRude.map((one) => one.isRude), [true], 'a word that is only rude keeps its warning');
+  const body = 'If you ejaculate, you eject semen from your penis.';
+  const both = harmlessFirst([{ kind: 'Verb', text: body }, { kind: 'Verb', text: 'To say abruptly.' }]);
+  assert.deepEqual(both.map((one) => one.text), ['To say abruptly.', body]);
+});
+
+test('a rude translation is left out, also when there is no other', () => {
+  const slang = '{{trans-top|slang: of sexual or gender minorities}}\n* Spanish: {{t|es|marica}}\n* Turkish: {{t|tr|kuir}}';
+  const strange = '{{trans-top|strange}}\n* Spanish: {{t|es|extraño}}';
+  assert.deepEqual(readTranslations(`===Adjective===\n${slang}\n${strange}`, 'es', 'Adjective'), ['extraño']);
+  assert.deepEqual(readTranslations(`===Adjective===\n${slang}\n${strange}`, 'tr', 'Adjective'), []);
+});
+
+test('"stones" does not show the meaning of "stone" twice', async (context) => {
+  const pages: Record<string, string> = {
+    stones: '== Noun ==\n# {{plural of|stone}}\n== Verb ==\n# {{third-person singular of|stone}}',
+    stone: "== Noun ==\n# A '''stone''' is a hard, solid piece of earth.\n# A '''stone''' is a weight.",
+  };
+  context.mock.method(globalThis, 'fetch', async (address: string) => {
+    const word = new URL(address).searchParams.get('page') ?? '';
+    return Response.json(pages[word] ? { parse: { wikitext: pages[word] } } : {});
+  });
+  const entry = await lookUp('stones', 'en');
+  assert.deepEqual(entry?.meanings.map((one) => one.from), ['plural of stone', 'plural of stone']);
+});
+
 test('the language of a page is guessed from small words', () => {
   assert.equal(guessLanguage('It was the best of the times and he was with the king'.split(' ')), 'en');
   assert.equal(guessLanguage('El hombre que vive con los perros y las aves del rey'.split(' ')), 'es');
   assert.equal(guessLanguage(['快乐', '王子', '的', '雕像']), 'zh');
+});
+
+test('a word in another script than its page has a language of its own', () => {
+  const arabic = 'كان الأمير السعيد فوق المدينة Oscar Wilde'.split(' ');
+  assert.equal(languageOf('Wilde', arabic), 'en');
+  assert.equal(languageOf('المدينة', arabic), 'ar');
+  const english = 'The word كتاب is one of the first words that he learned'.split(' ');
+  assert.equal(languageOf('كتاب', english), 'ar');
+  assert.equal(languageOf('learned', english), 'en');
+  const french = 'les 猫 et des 犬 dans une 家'.split(' ');
+  assert.equal(languageOf('dans', ['猫', '犬', '家', '山', '川', ...french]), 'fr');
+  assert.equal(languageOf('東京', 'これは です ねこ いぬ 東京 に'.split(' ')), 'ja');
+  assert.equal(languageOf('1990', arabic), 'ar');
 });
