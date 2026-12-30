@@ -62,6 +62,8 @@ test('translations of rare senses are left out', () => {
   assert.deepEqual(readTranslations(`===Verb===\n====Translations====\n${tables}`, 'es', 'Verb'), ['uno']);
   const second = `===Verb===\n${tables}\n===Noun===\n{{trans-top|x}}\n* Spanish: {{t|es|dos}}`;
   assert.deepEqual(readTranslations(second, 'es', 'Noun'), ['dos']);
+  const twoVerbs = `===Verb===\n${tables}\n===Verb===\n{{trans-top|to put in cans}}\n* Spanish: {{t|es|enlatar}}`;
+  assert.deepEqual(readTranslations(twoVerbs, 'es', 'Verb'), ['uno']);
 });
 
 test('words lose the quotes and commas around them', () => {

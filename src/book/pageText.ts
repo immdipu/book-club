@@ -450,7 +450,9 @@ export function unpackPageText(packed: unknown): PageText | null {
   for (const entry of paragraphs) {
     if (!Array.isArray(entry) || !Number.isInteger(entry[0]) || !Number.isInteger(entry[1])) return null;
     const [from, to, kind] = entry;
-    if (from < 0 || to < from || to >= readWords.length) return null;
+    // Paragraphs follow each other. Overlapping ones could blow up one page into thousands of words.
+    const start = (readParagraphs.at(-1)?.to ?? -1) + 1;
+    if (from < start || to < from || to >= readWords.length) return null;
     if (kind !== 'text' && kind !== 'heading' && kind !== 'page number') return null;
     readParagraphs.push({ from, to, kind });
   }

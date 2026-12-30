@@ -110,15 +110,12 @@ export function readTranslations(wikitext: string, languageCode: string, wantedK
   const wordPattern = '((?:\\[\\[[^\\]]*\\]\\]|[^|}])+)';
   const pattern = new RegExp(`\\{\\{t{1,2}\\+?(?:-check)?\\|${languageCode}\\|${wordPattern}`, 'g');
   let kind = '';
-  let sense = 0;
+  // A word can have two "Verb" parts. The second one goes on counting: "can" as in "put in cans" is rare.
+  const senses = new Map<string, number>();
   for (const line of wikitext.split('\n')) {
-    const newKind = kindOf(headingOf(line) ?? '');
-    if (newKind) {
-      kind = newKind;
-      sense = 0;
-    }
-    if (line.includes('{{trans-top')) sense += 1;
-    if (sense > mostSenses) continue;
+    kind = kindOf(headingOf(line) ?? '') ?? kind;
+    if (line.includes('{{trans-top')) senses.set(kind, (senses.get(kind) ?? 0) + 1);
+    if ((senses.get(kind) ?? 0) > mostSenses) continue;
     for (const match of line.matchAll(pattern)) found.push({ kind, text: plainText(match[1]) });
   }
   const fitting = found.filter((one) => one.kind === wantedKind);

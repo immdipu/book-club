@@ -135,4 +135,7 @@ test('page text survives the trip, and broken text is refused', () => {
   const broken = [null, 'x', {}, { size: [0, 0], words: [], paragraphs: [] }, { size: [1, 1], words: [['a']], paragraphs: [] }];
   for (const one of broken) assert.equal(unpackPageText(one), null);
   assert.equal(unpackPageText({ size: [1, 1], words: [], paragraphs: [[0, 3, 'text']] }), null, 'points past the last word');
+  const words = ['a', 'b', 'c'].map((word) => [word, 1, 1, 1, 1, 0, 0]);
+  assert.ok(unpackPageText({ size: [1, 1], words, paragraphs: [[0, 1, 'text'], [2, 2, 'heading']] }));
+  assert.equal(unpackPageText({ size: [1, 1], words, paragraphs: [[0, 1, 'text'], [1, 2, 'text']] }), null, 'overlapping');
 });
