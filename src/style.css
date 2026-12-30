@@ -1581,6 +1581,10 @@ iframe {
   border-radius: 14px;
   background: var(--fill);
 }
+.search:focus-within {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
 .search > svg {
   position: absolute;
   left: 14px;
@@ -1596,6 +1600,7 @@ iframe {
   border-radius: 14px;
   background: none;
   font-size: 16px;
+  outline: none;
 }
 .search input::placeholder {
   color: var(--soft);
