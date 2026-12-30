@@ -1460,6 +1460,7 @@ iframe {
   right: 0;
   bottom: 0;
   max-height: 82%;
+  overflow-y: auto;
   display: flex;
   flex-direction: column;
   padding: 0 16px calc(16px + var(--safe-bottom));
@@ -1475,6 +1476,25 @@ iframe {
 @keyframes sheet-up {
   from {
     transform: translateY(100%);
+  }
+}
+.leaving {
+  pointer-events: none;
+}
+.leaving .sheet-back {
+  animation: fade-out 180ms ease-out forwards;
+}
+.leaving .sheet {
+  animation: sheet-down 180ms var(--move) forwards;
+}
+@keyframes sheet-down {
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes fade-out {
+  to {
+    opacity: 0;
   }
 }
 .sheet-grip {
@@ -1607,7 +1627,6 @@ iframe {
 }
 .list {
   flex: 1;
-  min-height: 190px;
   margin: 8px -6px 0;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -1741,6 +1760,9 @@ iframe {
   .sheet.tall {
     height: 620px;
   }
+  .leaving .sheet {
+    animation: fade-out 120ms ease-out forwards;
+  }
   .sheet-grip {
     display: none;
   }
@@ -1801,6 +1823,16 @@ iframe {
   border-radius: 13px;
   background: none;
   font-size: 16px;
+  outline-offset: -2px;
+}
+/* A phone's keyboard would cover the buttons of a question in the middle, and the space it leaves shows the cover behind. */
+@media (pointer: coarse) {
+  .question-back:has(input) {
+    place-items: start center;
+  }
+  .opening:has(+ .question-back) > * {
+    visibility: hidden;
+  }
 }
 .question-buttons {
   display: flex;
