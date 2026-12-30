@@ -91,12 +91,19 @@ class Room {
     await this.of(id).evaluate(() => window.focus());
     for (let press = 0; press < times; press += 1) await this.of(id).locator('body').press(key);
   }
-  async doubleTap(id: string, name: string) {
+  /** The taps carry their own time. Otherwise a busy computer pulls them apart until they are no double tap. */
+  async doubleTap(id: string, name: string, apart = 180) {
     const box = (await this.of(id).getByRole('button', { name }).first().boundingBox())!;
-    const at = [box.x + box.width / 2, box.y + box.height / 2] as const;
-    await this.page.mouse.click(...at);
-    await this.page.waitForTimeout(180);
-    await this.page.mouse.click(...at);
+    const spot = { x: box.x + box.width / 2, y: box.y + box.height / 2 };
+    const input = await this.page.context().newCDPSession(this.page);
+    const start = Date.now();
+    for (const after of [0, apart]) {
+      await this.page.waitForTimeout(after);
+      for (const type of ['mousePressed', 'mouseReleased'] as const) {
+        const timestamp = (start + after) / 1000;
+        await input.send('Input.dispatchMouseEvent', { type, ...spot, button: 'left', clickCount: 1, timestamp });
+      }
+    }
     await this.page.waitForTimeout(300);
   }
   /** Presses a button in the list of people. */
@@ -366,7 +373,7 @@ describe('a room', { concurrency: 5 }, () => {
     // Ana has a phone: the list of people comes up right where "Pass the turn" was.
     await room.openFree('ana', 'The Happy Prince');
     await room.of('yusuf').locator('.turn-bar').waitFor();
-    await room.doubleTap('ana', 'Pass the turn');
+    await room.doubleTap('ana', 'Pass the turn', 450);
     await room.of('ana').locator('.turn-bar.mine').waitFor();
     assert.equal(await room.of('ana').locator('.sheet').count(), 1);
     // Minh has a laptop: a second click beside the list would close it again.

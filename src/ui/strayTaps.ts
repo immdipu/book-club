@@ -1,5 +1,5 @@
-/** The longest time between the two taps of a double tap, and how far apart they land. */
-const doubleTapTime = 400;
+/** The longest time between the two taps of a double tap, as on most computers, and how far apart they land. */
+const doubleTapTime = 500;
 const sameSpot = 30;
 
 /**
