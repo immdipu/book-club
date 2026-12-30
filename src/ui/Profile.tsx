@@ -42,9 +42,9 @@ export const Name = memo(function Name({ id, width, isOnInk = false }: { id: str
         whiteSpace: 'nowrap',
         overflow: 'hidden',
         textOverflow: 'ellipsis',
-        width: `${width}px`,
+        width: '100vw',
       })}
-      style={{ width, height: 22 }}
+      style={{ width, maxWidth: '100%', height: 22 }}
       sandbox="allow-scripts allow-same-origin"
       title="Name"
       tabIndex={-1}

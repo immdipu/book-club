@@ -122,6 +122,13 @@ iframe {
 .sheet:focus-visible {
   outline: none;
 }
+/* These have the colour of the usual ring. */
+.held-bar :focus-visible,
+.hint :focus-visible,
+.notice :focus-visible {
+  outline-color: var(--on-solid);
+  outline-offset: -5px;
+}
 .for-screen-readers {
   position: absolute;
   width: 1px;
@@ -863,6 +870,8 @@ iframe {
   z-index: 5;
   left: 0;
   right: 0;
+  user-select: none;
+  -webkit-user-select: none;
   transition: transform 260ms var(--move), opacity 180ms, visibility 260ms;
 }
 .top-bar {
@@ -946,6 +955,11 @@ iframe {
 }
 @media (max-width: 350px) {
   .turn-bar button svg {
+    display: none;
+  }
+}
+@media (max-width: 300px) {
+  .turn-bar > .avatar {
     display: none;
   }
 }
@@ -1240,7 +1254,7 @@ iframe {
   pointer-events: none;
 }
 /* Home has free space at the bottom, close to the thumb. */
-.home ~ .notice {
+.home ~ [role='status'] .notice {
   top: auto;
   bottom: calc(18px + var(--safe-bottom));
   animation-name: rise;
@@ -1394,7 +1408,7 @@ iframe {
   background: transparent;
   color: var(--soft);
   font-size: 16px;
-  text-align: right;
+  text-align-last: right;
   text-overflow: ellipsis;
   cursor: pointer;
   field-sizing: content;
@@ -1414,7 +1428,7 @@ iframe {
   padding: 0 38px 0 16px;
   color: var(--on-solid);
   font-weight: 650;
-  text-align: left;
+  text-align-last: left;
 }
 .language.solid svg {
   right: 14px;
@@ -1602,6 +1616,10 @@ iframe {
 }
 .themes button[aria-pressed='true'] {
   box-shadow: inset 0 0 0 3px var(--text);
+}
+/* Inside, because the text colour of one look can't be seen on the panel of another. */
+.themes button:focus-visible {
+  outline-offset: -8px;
 }
 [data-theme='night'] .themes button[aria-pressed='true'][data-theme='white'],
 [data-theme='night'] .themes button[aria-pressed='true'][data-theme='sepia'] {
@@ -1929,7 +1947,7 @@ iframe {
   *::before,
   *::after {
     animation-duration: 1ms !important;
-    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
     transition-duration: 1ms !important;
   }
 }

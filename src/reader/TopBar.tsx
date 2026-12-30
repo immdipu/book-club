@@ -15,7 +15,7 @@ export function TopBar() {
       <button className="icon" aria-label="Back to the books" onClick={leaveBook}>
         <ArrowLeft size={22} aria-hidden="true" />
       </button>
-      <h1>{title}</h1>
+      <h1 dir="auto">{title}</h1>
       <button className="icon" aria-label="Contents and search" onClick={() => toggle('contents')}>
         <List size={23} aria-hidden="true" />
       </button>
@@ -29,7 +29,7 @@ export function TopBar() {
           {others.slice(0, 3).map((person) => (
             <Avatar key={person.id} id={person.id} size={28} />
           ))}
-          {others.length > 3 && <span className="faces-more">{others.length - 3}</span>}
+          {others.length > 3 && <span className="faces-more">+{others.length - 3}</span>}
         </button>
       )}
     </header>

@@ -3,20 +3,24 @@ import { Avatar } from './Profile.tsx';
 
 export function Notice() {
   const notice = useApp((state) => state.notice);
-  if (!notice) return null;
+  // The outer part is always there, because screen readers only say what changes inside it.
   return (
-    <div className="notice" role="status" key={notice.key}>
-      {notice.person && <Avatar id={notice.person} size={24} />}
-      <span>{notice.text}</span>
-      {notice.undo && (
-        <button
-          onClick={() => {
-            notice.undo?.();
-            set({ notice: null });
-          }}
-        >
-          Undo
-        </button>
+    <div role="status">
+      {notice && (
+        <div className="notice" key={notice.key}>
+          {notice.person && <Avatar id={notice.person} size={24} />}
+          <span>{notice.text}</span>
+          {notice.undo && (
+            <button
+              onClick={() => {
+                notice.undo?.();
+                set({ notice: null });
+              }}
+            >
+              Undo
+            </button>
+          )}
+        </div>
       )}
     </div>
   );
