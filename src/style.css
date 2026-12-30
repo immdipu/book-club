@@ -1226,6 +1226,11 @@ iframe {
   bottom: calc(18px + var(--safe-bottom));
   animation-name: rise;
 }
+/* Free4Talk draws names for our normal background. A notice has the opposite one. */
+.notice .name {
+  display: block;
+  filter: invert(1) grayscale(1);
+}
 .notice button {
   margin: -12px -17px -12px 0;
   padding: 12px 17px;

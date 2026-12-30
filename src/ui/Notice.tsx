@@ -1,5 +1,5 @@
 import { set, useApp } from '../state.ts';
-import { Avatar } from './Profile.tsx';
+import { Avatar, Name } from './Profile.tsx';
 
 export function Notice() {
   const notice = useApp((state) => state.notice);
@@ -7,7 +7,10 @@ export function Notice() {
   return (
     <div className="notice" role="status" key={notice.key}>
       {notice.person && <Avatar id={notice.person} size={24} />}
-      <span>{notice.text}</span>
+      <span>
+        {notice.person && <Name id={notice.person} width={130} />}
+        {notice.text}
+      </span>
       {notice.undo && (
         <button
           onClick={() => {
