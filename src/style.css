@@ -1391,6 +1391,7 @@ iframe {
   padding: 0;
 }
 .language.solid select {
+  width: 180px;
   padding: 0 38px 0 16px;
   color: var(--on-solid);
   font-weight: 650;

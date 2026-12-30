@@ -112,6 +112,12 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
 function Translation({ entry }: { entry: Entry | null }) {
   const [language, setLanguage] = useState(myLanguage);
   const [found, setFound] = useState<string[] | null>(null);
+  // Names in twenty alphabets take a phone a moment the first time. The card comes first, and the list after it.
+  const [hasList, setHasList] = useState(false);
+  useEffect(() => {
+    const timer = setTimeout(() => setHasList(true), 400);
+    return () => clearTimeout(timer);
+  }, []);
   useEffect(() => {
     setFound(null);
     if (!entry || !language) return;
@@ -144,11 +150,13 @@ function Translation({ entry }: { entry: Entry | null }) {
           }}
         >
           <option value="">{language ? 'No translation' : 'Translate to…'}</option>
-          {languages.map((one) => (
-            <option key={one.code} value={one.code}>
-              {one.name}
-            </option>
-          ))}
+          {languages
+            .filter((one) => hasList || one.code === language)
+            .map((one) => (
+              <option key={one.code} value={one.code}>
+                {one.name}
+              </option>
+            ))}
         </select>
         <ChevronDown size={16} aria-hidden="true" />
       </label>
