@@ -79,6 +79,13 @@ test('every speech is a paragraph of its own, also when it is long', () => {
   assert.deepEqual(paragraphsOf(lines), speeches);
 });
 
+test('short paragraphs stay apart in Hindi and Urdu too, where sentences end with other signs', () => {
+  assert.equal(paragraphsOf(['राजा घर गया।', 'उसके सब लोग बहुत देर तक वहाँ चुप खड़े रहे', 'और रोए।']).length, 2);
+  const urdu = ['وہ کہاں گیا؟', 'بادشاہ کچھ نہیں بولا اور وہ بہت دیر تک چپ رہا', 'اور رویا۔'];
+  const text = page(...urdu.map((line, row) => piece(line, 300 - line.length * 5, 100 + row * 14)));
+  assert.equal(text.paragraphs.length, 2);
+});
+
 test('the points of a list stay apart, and a long one stays whole', () => {
   const lines = [`1. ${wholeLine}`, 'before he stood there?', 'a) in a tree', 'b) under a bridge', '2. What did he give?'];
   assert.deepEqual(paragraphsOf(lines), [`1. ${wholeLine} before he stood there?`, ...lines.slice(2)]);

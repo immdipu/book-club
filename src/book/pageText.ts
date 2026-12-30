@@ -304,7 +304,7 @@ function findLines(words: Word[], width: number, height: number): Line[] {
   return lines;
 }
 
-const endsSentence = /[.!?:;。！？…]["'”’)\]]*$/u;
+const endsSentence = /[.!?:;。！？…؟۔।]["'”’)\]]*$/u;
 /** A capital letter, a number, a dash, or the letter of an answer, as in "b)". */
 const beginsSomething = /^[^\p{L}]*\p{Lu}|^[\p{N}–—-]|^\(?\p{L}[.)]/u;
 
