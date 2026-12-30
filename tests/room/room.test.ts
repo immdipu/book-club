@@ -8,8 +8,8 @@ import { after, before, describe, it } from 'node:test';
 import { chromium, type Browser, type BrowserContext, type Frame, type Page } from 'playwright-core';
 import { createServer, type ViteDevServer } from 'vite';
 
-// Two ports, so the source and the built app can be tested at the same time.
-const port = process.env.BUILT ? 5196 : 5197;
+// Two ports, so the source and the built app can be tested at the same time. PORT is for another copy of the project.
+const port = Number(process.env.PORT ?? (process.env.BUILT ? 5196 : 5197));
 const pdfs = join(import.meta.dirname, '../pdfs');
 // The built app is served as plain files from a folder inside the site, like on GitHub Pages.
 const builtPort = 5198;
