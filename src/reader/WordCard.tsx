@@ -9,10 +9,12 @@ import { chooseLanguage, languageOf, languages, myLanguage } from '../words/lang
 import { canSpeak, speak } from '../words/speech.ts';
 import { cleanWord, type Meaning } from '../words/wikitext.ts';
 import { Avatar } from '../ui/Profile.tsx';
+import { lowFrame, useMedia } from '../ui/useMedia.ts';
 import { usePageText } from './usePageText.ts';
 
 /** Finds a place for the card that leaves the word itself visible, again when the phone is turned. */
 function usePlace(page: number, index: number) {
+  const isLowFrame = useMedia(lowFrame);
   const card = useRef<HTMLElement>(null);
   const [place, setPlace] = useState<{ className: string; style?: CSSProperties }>({ className: '' });
   useLayoutEffect(() => {
@@ -52,14 +54,16 @@ function usePlace(page: number, index: number) {
       const isLow = word.bottom - reader.top > reader.height * 0.5;
       // As tall as it can be with the word still in sight.
       const space = isLow ? word.top - reader.top : reader.bottom - word.bottom;
-      setPlace({ className: isLow ? 'at-top' : '', style: { maxHeight: Math.min(space - 26, reader.height * 0.7) } });
+      const className = `${isLow ? 'at-top' : ''} ${isLowFrame ? 'compact' : ''}`;
+      const gap = isLowFrame ? 14 : 26;
+      setPlace({ className, style: { maxHeight: Math.min(space - gap, reader.height * 0.7) } });
     };
     find();
     const watcher = new ResizeObserver(find);
     // The page gets its new place and size a moment after the window.
     for (const one of document.querySelectorAll('.panel:not([inert]), .panel:not([inert]) :is(.paper, .flow)')) watcher.observe(one);
     return () => watcher.disconnect();
-  }, [page, index]);
+  }, [page, index, isLowFrame]);
   return { card, place };
 }
 
@@ -102,6 +106,8 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
   const entry = answer && typeof answer === 'object' ? answer : null;
   const { card, place } = usePlace(page, index);
   const canTranslate = entry ? entry.language === 'en' : answer === null && bookLanguage === 'en';
+  // In a low frame every line counts, so there the button is a small one beside the word.
+  const isCompact = place.className.includes('compact');
   const askTheRoom = hasCompany ? ' Ask the room about it.' : '';
 
   return (
@@ -113,6 +119,7 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
             <Volume2 size={21} aria-hidden="true" />
           </button>
         )}
+        {isCompact && <HighlightButton page={page} index={index} text={text} isSmall />}
         <button className="icon close" aria-label="Close" onClick={() => set({ asked: null })}>
           <X size={20} aria-hidden="true" />
         </button>
@@ -125,7 +132,7 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
         {entry && <Meanings entry={entry} />}
       </div>
       <footer>
-        <HighlightButton page={page} index={index} text={text} />
+        {!isCompact && <HighlightButton page={page} index={index} text={text} />}
         {entry && <small>Wiktionary</small>}
       </footer>
     </section>
@@ -188,7 +195,7 @@ function Translation({ entry }: { entry: Entry | null }) {
   );
 }
 
-function HighlightButton({ page, index, text }: { page: number; index: number; text: PageText }) {
+function HighlightButton({ page, index, text, isSmall }: { page: number; index: number; text: PageText; isSmall?: boolean }) {
   const me = useApp((state) => state.me);
   const people = useApp((state) => state.people);
   const together = useApp((state) => state.together);
@@ -198,13 +205,19 @@ function HighlightButton({ page, index, text }: { page: number; index: number; t
   const theirs = here.find((one) => people.some((person) => person.id === one.by && person.id !== me?.id));
 
   if (mine) {
+    const remove = () => {
+      removeMark(mine.id);
+      set({ asked: null });
+    };
+    if (isSmall) {
+      return (
+        <button className="icon is-on" aria-label="Remove highlight" onClick={remove}>
+          <Highlighter size={20} aria-hidden="true" />
+        </button>
+      );
+    }
     return (
-      <button
-        onClick={() => {
-          removeMark(mine.id);
-          set({ asked: null });
-        }}
-      >
+      <button onClick={remove}>
         <X size={17} aria-hidden="true" />
         Remove highlight
       </button>
@@ -214,7 +227,7 @@ function HighlightButton({ page, index, text }: { page: number; index: number; t
     return (
       <span className="marked-by">
         <Avatar id={theirs.by} size={26} />
-        highlighted this
+        {!isSmall && 'highlighted this'}
       </span>
     );
   }
@@ -225,10 +238,18 @@ function HighlightButton({ page, index, text }: { page: number; index: number; t
     // My face beside the line tells the others who wants them to look at it.
     showFinger({ page, from: index, to, done: true });
   };
+  const label = together && people.length > 1 ? 'Highlight for everyone' : 'Highlight';
+  if (isSmall) {
+    return (
+      <button className="icon" aria-label={label} onClick={highlight}>
+        <Highlighter size={20} aria-hidden="true" />
+      </button>
+    );
+  }
   return (
     <button onClick={highlight}>
       <Highlighter size={17} aria-hidden="true" />
-      {together && people.length > 1 ? 'Highlight for everyone' : 'Highlight'}
+      {label}
     </button>
   );
 }

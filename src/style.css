@@ -1546,6 +1546,49 @@ iframe {
   font-size: 12px;
 }
 
+/* In a low frame: first the word, then as many lines of the answer as fit. */
+.word-card.compact {
+  left: 6px;
+  right: 6px;
+  bottom: 6px;
+  border-radius: 18px;
+}
+.word-card.compact.at-top {
+  top: 6px;
+  bottom: auto;
+}
+.compact header {
+  padding: 0 4px 0 16px;
+}
+.compact h2 {
+  margin-right: 4px;
+  font-size: 21px;
+}
+.compact .is-on {
+  background: var(--fill);
+}
+.compact .translation {
+  min-height: 36px;
+  padding: 0 8px 0 16px;
+}
+.compact .language select {
+  min-height: 36px;
+}
+.compact .language.solid {
+  min-height: 36px;
+  margin: 0 0 4px;
+}
+.compact .meanings {
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: 16px;
+  line-height: 1.36;
+}
+.compact footer {
+  position: static;
+  padding: 2px 14px 8px;
+}
+
 /* Sheets */
 .sheet-back {
   position: absolute;
