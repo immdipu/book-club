@@ -169,7 +169,8 @@ class Room {
   }
   /** What a person does before the next tap: see what came up, and let it come to rest. */
   async lookAround(id: string) {
-    await this.page.waitForTimeout(400);
+    // Longer than a double tap, or the next tap would count as the second half of one.
+    await this.page.waitForTimeout(550);
     await this.of(id).waitForFunction(() => {
       const isMoving = (one: Animation) => one.playState === 'running' && one.effect?.getTiming().iterations !== Infinity;
       return !document.getAnimations().some(isMoving);
@@ -829,6 +830,21 @@ describe('a room', { concurrency: 5 }, () => {
     await room.lookAround('ana');
     await room.page.keyboard.press('Escape');
     await room.of('ana').waitForFunction(() => document.activeElement?.getAttribute('aria-label') === 'Contents and search');
+    await room.done();
+  });
+
+  it('gives keys to the page as soon as a sheet closes', async () => {
+    const room = await Room.open('ana');
+    const ana = room.of('ana');
+    await room.openFree('ana', 'The Happy Prince');
+    await ana.getByRole('button', { name: 'Contents and search' }).click();
+    await room.lookAround('ana');
+    await ana.getByLabel('Search this book').click();
+    await room.page.keyboard.press('Escape');
+    // Two frames, as nobody is quicker than that. The sheet is still on its way out.
+    await ana.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+    await room.page.keyboard.press('ArrowRight');
+    await room.isOn('ana', 2);
     await room.done();
   });
 

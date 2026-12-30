@@ -37,10 +37,10 @@ export function Hint() {
     saveSetting(seenKey, String(one + 1));
   };
   useEffect(() => {
-    if (step === 0 && page !== firstPage && !isLed) finish(0);
+    if (step === 0 && page !== firstPage) finish(0);
     if (step === 1 && asked) finish(1);
     if (step <= 2 && held) finish(2);
-  }, [page, isLed, asked, held, step]);
+  }, [page, asked, held, step]);
 
   if (asked || held || isBusy) return null;
   if (isSmall && !wasOffered) {

@@ -53,7 +53,8 @@ function Tools({ sheet }: { sheet: Sheet }) {
       <Hint />
       <HeldBar />
       <WordCard />
-      <div className={sheet ? undefined : 'leaving'}>
+      {/* Keys and taps in that moment belong to the page. */}
+      <div className={sheet ? undefined : 'leaving'} inert={!sheet}>
         {shown === 'contents' && <ContentsSheet />}
         {shown === 'look' && <LookSheet />}
         {shown === 'people' && <PeopleSheet />}

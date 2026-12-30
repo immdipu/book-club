@@ -1511,9 +1511,6 @@ iframe {
     transform: translateY(100%);
   }
 }
-.leaving {
-  pointer-events: none;
-}
 .leaving .sheet-back {
   animation: fade-out 180ms ease-out forwards;
 }
