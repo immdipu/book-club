@@ -3,6 +3,7 @@ import { test } from 'node:test';
 import {
   currentReader,
   firstInk,
+  mainChapters,
   newerTable,
   pickInk,
   readMessage,
@@ -69,6 +70,13 @@ test('two people never keep the same colour', () => {
   assert.equal(pickInk('ana', 3, { minh: { ink: 3 } }), 3, 'the first name keeps it');
   assert.equal(pickInk('minh', 3, { ana: { ink: 3 }, leo: { ink: 0 } }), 1);
   assert.ok(firstInk('any-id') >= 0 && firstInk('any-id') < 8);
+});
+
+test('a long list of chapters is cut to the main ones', () => {
+  const chapters = Array.from({ length: 300 }, (_, page) => ({ title: `Part ${page}`, page, depth: page % 10 === 0 ? 0 : 1 }));
+  assert.equal(mainChapters(chapters.slice(0, 50)).length, 50, 'a usual book keeps all of them');
+  assert.ok(mainChapters(chapters).every((one) => one.depth === 0));
+  assert.equal(mainChapters(chapters).length, 30);
 });
 
 test('strange messages are ignored', () => {

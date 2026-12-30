@@ -169,6 +169,15 @@ export function readMessage(data: unknown): Message | null {
 
 // ---- Small shared rules ----
 
+/** The chapters worth sending. A textbook has hundreds, and that would slow the line down for everyone. */
+export function mainChapters(chapters: Chapter[], most = 80): Chapter[] {
+  for (const depth of [2, 1]) {
+    const main = chapters.filter((one) => one.depth <= depth);
+    if (main.length <= most) return main;
+  }
+  return chapters.filter((one) => one.depth === 0).slice(0, most);
+}
+
 /** Decides which of two tables counts. Two people opening a book in the same moment must agree. */
 export function newerTable(current: Table | null, arrived: Table): Table {
   if (!current || arrived.turn > current.turn) return arrived;

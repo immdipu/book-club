@@ -16,6 +16,7 @@ import { connectToRoom, sendToRoom, type Person } from './free4talk.ts';
 import {
   firstInk,
   longestTitle,
+  mainChapters,
   newerTable,
   pickInk,
   readMessage,
@@ -114,7 +115,7 @@ function shareable(book: OpenBook): SharedBook {
     width: book.width,
     height: book.height,
     free: book.free,
-    chapters: book.free ? [] : book.chapters.slice(0, 400),
+    chapters: book.free ? [] : mainChapters(book.chapters),
   };
 }
 
