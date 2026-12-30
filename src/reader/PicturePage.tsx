@@ -60,19 +60,29 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
 
 function DrawnPage({ book, page, width }: { book: OpenBook; page: number; width: number }) {
   const holder = useRef<HTMLDivElement>(null);
+  const [isDamaged, setDamaged] = useState(false);
   useEffect(() => {
     if (book.pages.kind !== 'here') return;
+    let isCurrent = true;
     const canvas = document.createElement('canvas');
     const sharpness = Math.min(window.devicePixelRatio || 1, 2.5);
     const drawing = book.pages.pdf.draw(page, canvas, width * sharpness);
     drawing.finished.then(
       // The old picture stays until the new one is ready, so zooming never flashes white.
       () => holder.current?.replaceChildren(canvas),
-      () => {},
+      () => isCurrent && setDamaged(true),
     );
-    return drawing.cancel;
+    return () => {
+      isCurrent = false;
+      drawing.cancel();
+    };
   }, [book, page, width]);
-  return <div className="picture" ref={holder} />;
+  return (
+    <>
+      <div className="picture" ref={holder} />
+      {isDamaged && <p className="page-gone">This page of the PDF is damaged.</p>}
+    </>
+  );
 }
 
 function SentPage({ book, page, text, width }: { book: OpenBook; page: number; text: PageText | null; width: number }) {
