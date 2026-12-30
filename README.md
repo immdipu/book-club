@@ -3,6 +3,8 @@
 Open a PDF inside a Free4Talk room and read it together. Everyone follows the reader, sees whose face is
 on which page, and sees highlights as they are drawn. Tap a word for its meaning.
 
+Try it alone: https://immdipu.github.io/same-page/same-page
+
 A static site with no server of its own: Vite, React, TypeScript, Zustand and pdf.js.
 
 ## Run it
