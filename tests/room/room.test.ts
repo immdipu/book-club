@@ -91,9 +91,18 @@ class Room {
     await this.of(id).evaluate(() => window.focus());
     for (let press = 0; press < times; press += 1) await this.of(id).locator('body').press(key);
   }
+  async doubleTap(id: string, name: string) {
+    const box = (await this.of(id).getByRole('button', { name }).first().boundingBox())!;
+    const at = [box.x + box.width / 2, box.y + box.height / 2] as const;
+    await this.page.mouse.click(...at);
+    await this.page.waitForTimeout(180);
+    await this.page.mouse.click(...at);
+    await this.page.waitForTimeout(300);
+  }
   /** Presses a button in the list of people. */
   async inPeople(id: string, button: string) {
     await this.of(id).getByRole('button', { name: 'People reading' }).click();
+    await this.lookAround(id);
     await this.of(id).locator('.sheet').getByRole('button', { name: button }).first().click();
   }
   async title(id: string) {
@@ -151,8 +160,17 @@ class Room {
   sent(): Promise<Sent[]> {
     return this.page.evaluate(() => (window as any).log);
   }
+  /** What a person does before the next tap: see what came up, and let it come to rest. */
+  async lookAround(id: string) {
+    await this.page.waitForTimeout(400);
+    await this.of(id).waitForFunction(() => {
+      const isMoving = (one: Animation) => one.playState === 'running' && one.effect?.getTiming().iterations !== Infinity;
+      return !document.getAnimations().some(isMoving);
+    });
+  }
   /** Drags the mouse from one spot of the page to another, as parts of the page. */
   async drag(id: string, from: [number, number], to: [number, number]) {
+    await this.lookAround(id);
     const box = (await this.of(id).locator('.panel:not([inert]) .paper').boundingBox())!;
     const at = ([x, y]: [number, number]) => [box.x + box.width * x, box.y + box.height * y] as const;
     await this.page.mouse.move(...at(from));
@@ -265,7 +283,8 @@ describe('a room', { concurrency: 5 }, () => {
     await room.isOn('minh', 5);
     await room.key('minh', 'ArrowLeft');
     await room.isOn('minh', 4);
-    await room.drag('ana', [0.2, 0.5], [0.6, 0.54]);
+    // It begins in the margin, a little beside the first word.
+    await room.drag('ana', [0.05, 0.5], [0.6, 0.54]);
     await room.of('minh').locator('.flow-face').waitFor({ state: 'attached' });
     await room.page.waitForTimeout(700);
     await room.isOn('minh', 4);
@@ -310,9 +329,41 @@ describe('a room', { concurrency: 5 }, () => {
     await room.isOn('ana', 2);
     await room.isOn('minh', 2);
     // Nobody is waiting now, so the button lets the reader choose.
+    await room.lookAround('yusuf');
     await room.of('yusuf').getByRole('button', { name: 'Pass the turn' }).click();
+    await room.lookAround('yusuf');
     await room.of('yusuf').locator('.people').getByRole('button', { name: 'Choose' }).last().click();
     await room.of('yusuf').locator('.turn-bar:not(.mine)').waitFor();
+    await room.done();
+  });
+
+  it('counts a double tap once, whatever comes up under the finger', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    // Ana has a phone: the list of people comes up right where "Pass the turn" was.
+    await room.openFree('ana', 'The Happy Prince');
+    await room.of('yusuf').locator('.turn-bar').waitFor();
+    await room.doubleTap('ana', 'Pass the turn');
+    await room.of('ana').locator('.turn-bar.mine').waitFor();
+    assert.equal(await room.of('ana').locator('.sheet').count(), 1);
+    // Minh has a laptop: a second click beside the list would close it again.
+    await room.doubleTap('minh', 'Contents');
+    assert.equal(await room.of('minh').locator('.sheet').count(), 1);
+    await room.done();
+  });
+
+  it('opens a book for people who double tap its cover', async () => {
+    const room = await Room.open('ana');
+    await room.slowBooks(900);
+    const ana = room.of('ana');
+    // The cover stands where "Cancel" comes up while the book opens.
+    await ana.evaluate(() => {
+      const cover = [...document.querySelectorAll<HTMLElement>('.book')].find((one) => one.textContent?.includes('Aesop'))!;
+      const { width, height } = cover.getBoundingClientRect();
+      const [left, top] = [(innerWidth - width) / 2, (innerHeight - height) / 2 + 40];
+      cover.style.cssText = `position: fixed; z-index: 1; width: ${width}px; left: ${left}px; top: ${top}px`;
+    });
+    await room.doubleTap('ana', 'Aesop');
+    await room.hasTitle('ana', 'Aesop');
     await room.done();
   });
 
@@ -324,8 +375,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('ana').getByRole('button', { name: 'Keep reading' }).click();
     await room.isOn('ana', 1);
     await room.isOn('minh', 1);
-    await room.of('ana').getByRole('button', { name: 'People reading' }).click();
-    await room.of('ana').getByRole('button', { name: 'Read alone' }).click();
+    await room.inPeople('ana', 'Read alone');
     await room.of('ana').getByRole('button', { name: 'Stop for everyone' }).click();
     await room.of('minh').getByText('closed the book').waitFor();
     await room.of('minh').getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
@@ -637,6 +687,7 @@ describe('a room', { concurrency: 5 }, () => {
       assert.ok((await room.of('ana').locator('.stroke.kept').count()) > 0);
     }
     await room.of('ana').getByRole('button', { name: 'Contents' }).click();
+    await room.lookAround('ana');
     await room.of('ana').locator('.choice').getByRole('button', { name: 'Highlights' }).click();
     await room.of('ana').getByRole('button', { name: 'Remove this highlight' }).click();
     await room.of('minh').locator('.stroke.kept').first().waitFor({ state: 'detached' });

@@ -56,7 +56,10 @@ export function useWordTouch(page: number, findWord: (x: number, y: number, isHo
         if (distance < (event.pointerType === 'mouse' ? 4 : wobble)) return;
         hasMoved = true;
         clearTimeout(timer);
-        if (event.pointerType !== 'mouse' || start.word < 0) return;
+        if (event.pointerType !== 'mouse') return;
+        // With a mouse, people often begin a little beside the first word.
+        if (start.word < 0) start.word = find.current(start.x, start.y, true);
+        if (start.word < 0) return;
         isHolding = true;
         element.setPointerCapture(event.pointerId);
       }

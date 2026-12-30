@@ -34,9 +34,12 @@ scenes with several people in Google Chrome. `npm run test:built` plays the same
 
 ## How reading together works
 
-- There is one book on the table (`Table` in `src/room/messages.ts`). The newest table wins, so everyone agrees.
+- There is one book on the table (`Table` in `src/room/messages.ts`), with the page the room is on and whose turn
+  it is to read. The newest table wins, so everyone agrees.
 - The PDF file never leaves the device of the person who opened it. Others get the words and a picture of
   the pages being read, keep them in memory only, and lose them when they close the app.
+- Those pages go out in small pieces, and everyone confirms what arrived. Only a few pieces are ever on the way,
+  so a slow line never fills up and voices have room.
 - Free books are not sent at all. Every device loads them from the app.
 - Highlights point at word numbers, so they fit both the page and the large-text view.
 

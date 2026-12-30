@@ -16,9 +16,12 @@ export function TextPage({ book, page }: { book: OpenBook; page: number }) {
   const surface = useWordTouch(page, (clientX, clientY, isHolding) => {
     const direct = wordUnder(clientX, clientY);
     if (direct >= 0 || !isHolding) return direct;
-    // Between two lines or past the end of a line, the highlighter keeps the closest word.
-    for (const offset of [-14, 14, -28, 28]) {
-      const near = wordUnder(clientX, clientY + offset);
+    // Beside the column, between two lines or past the end of a line, the highlighter keeps the closest word.
+    const column = surface.current?.querySelector('.flow > p, .flow > h2')?.getBoundingClientRect();
+    if (!column) return -1;
+    const x = Math.min(Math.max(clientX, column.left + 2), column.right - 2);
+    for (const offset of [0, -14, 14, -28, 28]) {
+      const near = wordUnder(x, clientY + offset);
       if (near >= 0) return near;
     }
     return -1;
