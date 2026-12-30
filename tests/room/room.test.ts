@@ -440,6 +440,8 @@ describe('a room', { concurrency: 5 }, () => {
     await room.openFree('ana', 'The Happy Prince');
     await room.key('ana', 'ArrowRight', 3);
     await room.isOn('minh', 4);
+    // The words of a page are ready a moment after its picture.
+    await room.lookAround('minh');
     const box = (await room.of('minh').locator('.panel:not([inert]) .paper').boundingBox())!;
     await room.page.mouse.click(box.x + box.width * 0.4, box.y + box.height * 0.4);
     const card = room.of('minh').locator('.word-card');
