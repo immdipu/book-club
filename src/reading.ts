@@ -316,7 +316,8 @@ export function closeBook() {
   saveNow();
   const { book } = get();
   if (book) closePages(book);
-  set({ book: null, together: false, held: null, asked: null, sheet: null, fingers: {}, marks: [], bookmarks: [], words: [] });
+  // "It's your turn to read" means nothing at the shelf.
+  set({ book: null, together: false, notice: null, held: null, asked: null, sheet: null, fingers: {}, marks: [], bookmarks: [], words: [] });
 }
 
 export function closePages(book: OpenBook) {

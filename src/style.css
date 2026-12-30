@@ -1838,7 +1838,6 @@ iframe {
   z-index: 40;
   background: var(--solid);
   color: var(--on-solid);
-  opacity: 0.94;
   font-size: 24px;
   font-weight: 700;
   pointer-events: none;
