@@ -1,20 +1,19 @@
 // Several people in one pretend Free4Talk room, each in a frame locked the way the real site does it.
 // Needs Google Chrome. Run with: npm run test:room, or npm run test:built for the files that get published.
 import assert from 'node:assert/strict';
-import { spawn, type ChildProcess } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { after, before, describe, it } from 'node:test';
 import { chromium, type Browser, type BrowserContext, type Frame, type Page } from 'playwright-core';
-import { createServer, type ViteDevServer } from 'vite';
+import { createServer, preview, type PreviewServer, type ViteDevServer } from 'vite';
 
 // Two ports, so the source and the built app can be tested at the same time. PORT is for another copy of the project.
 const port = Number(process.env.PORT ?? (process.env.BUILT ? 5196 : 5197));
 const pdfs = join(import.meta.dirname, '../pdfs');
 // The built app is served as plain files from a folder inside the site, like on GitHub Pages.
 const builtPort = 5198;
-const builtApp = process.env.BUILT ? `http://127.0.0.1:${builtPort}/book-club` : null;
-let builtServer: ChildProcess | undefined;
+const builtApp = process.env.BUILT ? `http://127.0.0.1:${builtPort}` : null;
+let builtServer: PreviewServer | undefined;
 let server: ViteDevServer;
 let browser: Browser;
 
@@ -22,9 +21,7 @@ before(async () => {
   server = await createServer({ server: { port, strictPort: true, host: true }, logLevel: 'error' });
   await server.listen();
   if (builtApp) {
-    const folder = join(import.meta.dirname, '../..');
-    builtServer = spawn('python3', ['-m', 'http.server', String(builtPort), '-d', folder], { stdio: 'ignore' });
-    while (!(await fetch(builtApp).catch(() => null))) await new Promise((resolve) => setTimeout(resolve, 100));
+    builtServer = await preview({ preview: { port: builtPort, strictPort: true, host: true }, logLevel: 'error' });
   }
   browser = await chromium.launch({ channel: 'chrome' });
 });
@@ -32,7 +29,7 @@ after(async () => {
   for (const room of unfinished) await room.explain();
   await browser?.close();
   await server?.close();
-  builtServer?.kill();
+  await builtServer?.close();
 });
 
 /** Rooms whose test stopped halfway. Their state is printed at the end, so a rare failure explains itself. */
