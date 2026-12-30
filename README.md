@@ -1,0 +1,57 @@
+# Same Page
+
+Open a PDF inside a Free4Talk room and read it together. Everyone follows the reader, sees whose face is
+on which page, and sees highlights as they are drawn. Tap a word for its meaning.
+
+A static site with no server of its own: Vite, React, TypeScript, Zustand and pdf.js.
+
+## Run it
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+- http://localhost:5174 is the app alone.
+- http://localhost:5174/room is a pretend Free4Talk room: three people in frames locked exactly like the real
+  site. Add people, let them leave, minimize them, or make the line slow (see the top of `dev/room.html`).
+
+## Test it
+
+```bash
+npm test
+```
+
+```bash
+npm run test:room
+```
+
+`npm test` checks reading PDF text, room messages and the dictionary. `npm run test:room` plays whole
+scenes with several people in Google Chrome. `npm run test:built` plays the same scenes with the built app.
+
+## How reading together works
+
+- There is one book on the table (`Table` in `src/room/messages.ts`). The newest table wins, so everyone agrees.
+- The PDF file never leaves the device of the person who opened it. Others get the words and a picture of
+  the pages being read, keep them in memory only, and lose them when they close the app.
+- Free books are not sent at all. Every device loads them from the app.
+- Highlights point at word numbers, so they fit both the page and the large-text view.
+
+## Where things are kept
+
+Books, pages and highlights stay in the browser's Cache Storage. Safari empties IndexedDB and localStorage
+in frames like Free4Talk's whenever it quits, but keeps Cache Storage. It only exists on https or localhost,
+so a phone that opens the dev server by its network address can read, but not keep books.
+
+## Publish it
+
+1. `npm run build` writes the finished app to `same-page/`. Commit that folder.
+2. Push to a public GitHub repository and turn on GitHub Pages for the main branch.
+3. The app is then at `https://<name>.github.io/<repository>/same-page`. Its App Path is `same-page`.
+4. Try it in a real room with `?app-store-dev=true`, then send Free4Talk the publishing email from their
+   [Publish Guide](https://github.com/daoquangphuong/app-store/blob/main/Publish-Guide.md).
+
+The free books and their sources are listed in `scripts/free-books/SOURCES.md`.

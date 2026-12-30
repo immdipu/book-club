@@ -1,6 +1,7 @@
 // Several people in one pretend Free4Talk room, each in a frame locked the way the real site does it.
-// Needs Google Chrome. Run with: npm run test:room
+// Needs Google Chrome. Run with: npm run test:room, or npm run test:built for the files that get published.
 import assert from 'node:assert/strict';
+import { spawn, type ChildProcess } from 'node:child_process';
 import { join } from 'node:path';
 import { after, before, describe, it } from 'node:test';
 import { chromium, type Browser, type BrowserContext, type Frame, type Page } from 'playwright-core';
@@ -8,18 +9,28 @@ import { createServer, type ViteDevServer } from 'vite';
 
 const port = 5197;
 const pdfs = join(import.meta.dirname, '../pdfs');
+// The built app is served as plain files from a folder inside the site, like on GitHub Pages.
+const builtPort = 5198;
+const builtApp = process.env.BUILT ? `http://127.0.0.1:${builtPort}/same-page` : null;
+let builtServer: ChildProcess | undefined;
 let server: ViteDevServer;
 let browser: Browser;
 
 before(async () => {
   server = await createServer({ server: { port, strictPort: true, host: true }, logLevel: 'error' });
   await server.listen();
+  if (builtApp) {
+    const folder = join(import.meta.dirname, '../..');
+    builtServer = spawn('python3', ['-m', 'http.server', String(builtPort), '-d', folder], { stdio: 'ignore' });
+    while (!(await fetch(builtApp).catch(() => null))) await new Promise((resolve) => setTimeout(resolve, 100));
+  }
   browser = await chromium.launch({ channel: 'chrome' });
 });
 after(async () => {
   for (const room of unfinished) await room.explain();
   await browser?.close();
   await server?.close();
+  builtServer?.kill();
 });
 
 /** Rooms whose test stopped halfway. Their state is printed at the end, so a rare failure explains itself. */
@@ -40,7 +51,7 @@ class Room {
     const room = new Room(page);
     unfinished.add(room);
     page.on('pageerror', (error) => room.problems.push(error.message));
-    await page.goto(`http://localhost:${port}/room?people=${people}${extra}`);
+    await page.goto(`http://localhost:${port}/room?people=${people}${extra}${builtApp ? `&app=${builtApp}` : ''}`);
     for (const id of people.split(',').filter(Boolean)) await room.of(id).getByRole('heading', { level: 1 }).waitFor();
     return room;
   }

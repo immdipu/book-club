@@ -4,6 +4,7 @@
   Messages go through this page the way Free4Talk passes them on: copied as JSON, late, and UDP may get lost.
     /room                 three people (phone, laptop, phone)
     /room?people=ana,minh&size=laptop&delay=400&speed=60   slow line: 400 ms late, 60 KB per second
+    /room?app=http://127.0.0.1:4174/same-page              another copy of the app, such as the built one
 -->
 <html lang="en">
   <head>
@@ -42,12 +43,14 @@
       const other = location.hostname === 'localhost' ? '127.0.0.1' : 'localhost';
       const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
       const appHost = isLocal ? `${location.protocol}//${other}:${location.port}` : location.origin;
+      const appFolder = query.get('app') ?? appHost;
+      const appOrigin = new URL(appFolder).origin;
       const people = new Map();
       let traffic = 0;
       let freeAt = 0;
       window.log = [];
 
-      const post = (person, message) => person.frame.contentWindow?.postMessage(message, appHost);
+      const post = (person, message) => person.frame.contentWindow?.postMessage(message, appOrigin);
       const list = () => [...people.values()].filter((one) => one.ready).map(({ id, role }) => ({ id, role }));
       const tellEveryone = () => people.forEach((one) => one.ready && post(one, { cmd: 'PARTICIPANT_LIST', data: list() }));
 
@@ -64,7 +67,7 @@
         frame.referrerPolicy = 'no-referrer';
         frame.name = id;
         frame.style.cssText = `width:${width}px;height:${height}px`;
-        frame.src = `${appHost}/index.html?t=${Date.now()}`;
+        frame.src = `${appFolder}/index.html?t=${Date.now()}`;
         figure.append(frame);
         document.querySelector('main').append(figure);
         const person = { id, role, frame, figure, size, ready: false, mode: 'NORMAL' };
