@@ -64,7 +64,7 @@ export class PageSender {
     let follower = this.followers.get(from);
     if (!follower || want.again) {
       const count = follower?.count ?? 0;
-      follower = { want, sent: new Map(), count, onTheWay: [], atOnce: 2, quickestTrip: Infinity, isBusy: false };
+      follower = { want, sent: new Map(), count, onTheWay: [], atOnce: 3, quickestTrip: Infinity, isBusy: false };
       this.followers.set(from, follower);
     }
     const confirmed = follower.onTheWay.find((piece) => piece.number === want.arrived);
@@ -106,7 +106,7 @@ export class PageSender {
       const count = sent.get(page) ?? 0;
       if (count === 0) {
         // The words are small, so they may go out behind pictures that fill the line.
-        if (onTheWay.length > atOnce) return null;
+        if (onTheWay.length >= atOnce + 1) return null;
         return { type: 'text', page, text: packPageText(await this.pages.text(page)) };
       }
       if (want.isFlipping || onTheWay.length >= atOnce) return null;
@@ -136,11 +136,12 @@ export class PageSender {
   }
 }
 
-/** More at once while pieces arrive quickly, fewer as soon as they queue up on the line. */
+/** Slowly more at once while pieces arrive quickly, half as many as soon as they queue up on the line. */
 function learnPace(follower: Follower, trip: number) {
   follower.quickestTrip = Math.min(follower.quickestTrip, trip);
   const isQueueing = trip > follower.quickestTrip + 300;
-  follower.atOnce = isQueueing ? Math.max(1, Math.floor(follower.atOnce / 2)) : Math.min(follower.atOnce + 1, mostAtOnce);
+  if (isQueueing) follower.atOnce = Math.max(1, Math.floor(follower.atOnce / 2));
+  else follower.atOnce = Math.min(mostAtOnce, follower.atOnce + 1 / follower.atOnce);
 }
 
 type Waiting<Value> = { promise: Promise<Value>; resolve: (value: Value) => void; settled: boolean };
@@ -166,7 +167,7 @@ type RemotePage = { text: Waiting<PageText>; picture: Waiting<string>; parts: st
 
 const mostKept = 40;
 /** Pictures wait this long after a page turn. Someone who flips through the book is on another page by then. */
-const calmTime = 200;
+const calmTime = 300;
 const patience = 8000;
 
 /** Runs on everyone else's device. Pages live in memory only and disappear with the app. */
