@@ -11,7 +11,7 @@ type PageMaker = {
 };
 
 const pictureWidth = 1200;
-const pictureQuality = 0.6;
+const pictureQuality = 0.3;
 const partLength = 14_000;
 /** Voice comes first: pages never use more upload than this, counted over all receivers. */
 const bytesPerSecond = 300_000;

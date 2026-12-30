@@ -152,11 +152,11 @@ export class Pdf {
     canvas.height = Math.floor(viewport.height);
     // The "print" intent keeps drawing when this tab is in the background.
     await page.render({ canvas, viewport, intent: 'print' }).promise;
-    const encode = (type: string) =>
-      new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, type, quality));
-    let blob = await encode('image/webp');
-    // Safari cannot write WebP and quietly returns PNG instead.
-    if (blob?.type !== 'image/webp') blob = await encode('image/jpeg');
+    const encode = (type: string, strength: number) =>
+      new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, type, strength));
+    let blob = await encode('image/webp', quality);
+    // Safari cannot write WebP and quietly returns PNG instead. JPEG smudges letters when it is squeezed harder.
+    if (blob?.type !== 'image/webp') blob = await encode('image/jpeg', Math.max(quality, 0.6));
     canvas.width = 0;
     if (!blob) throw new Error('Could not make a picture of this page');
     return blob;
