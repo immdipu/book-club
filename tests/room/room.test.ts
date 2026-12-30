@@ -291,6 +291,30 @@ describe('a room', { concurrency: 5 }, () => {
     await room.done();
   });
 
+  it('shows the face of someone on another page, and leaves followers with the reader', async () => {
+    const room = await Room.open('ana,minh,yusuf', '&delay=150');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('yusuf', 1);
+    await room.key('minh', 'ArrowRight', 5);
+    const faces = room.of('ana').locator('.rail-face:not(.away)');
+    await faces.first().waitFor();
+    // Minh looks ahead, so Ana sees one face. Yusuf follows, and his never jumps up while she turns pages.
+    await room.of('ana').evaluate(() => {
+      const watch = () => {
+        const count = document.querySelectorAll('.rail-face:not(.away)').length;
+        (window as any).mostFaces = Math.max((window as any).mostFaces ?? 0, count);
+        requestAnimationFrame(watch);
+      };
+      watch();
+    });
+    await room.key('ana', 'ArrowRight');
+    await room.isOn('yusuf', 2);
+    await room.key('ana', 'ArrowRight');
+    await room.isOn('yusuf', 3);
+    assert.equal(await room.of('ana').evaluate(() => (window as any).mostFaces), 1);
+    await room.done();
+  });
+
   it('rests exactly on a page when pages turn quickly', async () => {
     const room = await Room.open('ana,minh');
     await room.openFree('ana', 'The Happy Prince');

@@ -15,6 +15,7 @@ export function Rail() {
   const page = useApp((state) => state.page);
   const readers = useApp(useShallow((state) => (state.together ? companions(state) : [])));
   const others = useApp((state) => state.others);
+  const roomPage = useApp((state) => state.table?.page ?? 0);
   const ink = useApp((state) => state.ink);
   const bookmarks = useApp((state) => state.bookmarks);
   const track = useRef<HTMLDivElement>(null);
@@ -38,10 +39,12 @@ export function Rail() {
     return Math.round(part * lastPage);
   };
   const shown = dragged ?? page;
+  // Whoever follows is about to be on the room's page. Their face stays with it, or it would jump up at every turn.
+  const pageOf = (id: string) => (others[id].following ? roomPage : others[id].page);
   // People on the same page stand together. The ones on my page are with me, so they need no face here.
   const groups = new Map<number, string[]>();
   for (const id of readers) {
-    const where = others[id].page;
+    const where = pageOf(id);
     if (where !== shown) groups.set(where, [...(groups.get(where) ?? []), id]);
   }
   const largestGroup = Math.min(mostFaces, Math.max(1, ...[...groups.values()].map((ids) => ids.length)));
@@ -92,7 +95,7 @@ export function Rail() {
       <div className="rail-faces">
         {/* A frame reloads when it moves inside the page, so the order here never changes. */}
         {[...readers].sort().map((id) => {
-          const where = others[id].page;
+          const where = pageOf(id);
           const group = groups.get(where) ?? [];
           const place = group.indexOf(id);
           const isShown = place >= 0 && place < mostFaces;
