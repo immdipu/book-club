@@ -1,15 +1,10 @@
 import { useEffect, useState } from 'react';
+import { readSetting, saveSetting } from '../book/library.ts';
 import { useApp } from '../state.ts';
 
 const seenKey = 'hints-seen';
 
-function readSeen(): number {
-  try {
-    return Number(localStorage.getItem(seenKey) ?? 0);
-  } catch {
-    return 0;
-  }
-}
+const readSeen = () => Number(readSetting(seenKey) ?? 0);
 
 /** Two short tips, one after the other, only the first time. */
 export function Hint() {
@@ -21,11 +16,7 @@ export function Hint() {
 
   const done = (next: number) => {
     setStep(next);
-    try {
-      localStorage.setItem(seenKey, String(next));
-    } catch {
-      // The tip simply shows again next time.
-    }
+    saveSetting(seenKey, String(next));
   };
   useEffect(() => {
     if (step === 0 && asked) done(1);

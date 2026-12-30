@@ -1,4 +1,4 @@
-import { useApp } from '../state.ts';
+import { set, useApp } from '../state.ts';
 import { Avatar } from './Profile.tsx';
 
 export function Notice() {
@@ -8,6 +8,16 @@ export function Notice() {
     <div className="notice" role="status" key={notice.key}>
       {notice.person && <Avatar id={notice.person} size={24} />}
       <span>{notice.text}</span>
+      {notice.undo && (
+        <button
+          onClick={() => {
+            notice.undo?.();
+            set({ notice: null });
+          }}
+        >
+          Undo
+        </button>
+      )}
     </div>
   );
 }

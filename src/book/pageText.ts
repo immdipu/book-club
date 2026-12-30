@@ -25,7 +25,6 @@ export type PageText = {
 
 export type TextPiece = {
   str: string;
-  dir: string;
   /** Position on the page: [a, b, c, d, x, baseline], already turned the right way up. */
   matrix: number[];
   width: number;
@@ -68,64 +67,186 @@ export function cutIntoWords(text: string): Part[] {
   return parts;
 }
 
+const rightToLeftLetter = /[\p{Script=Arabic}\p{Script=Hebrew}\p{Script=Syriac}\p{Script=Thaana}\p{Script=Nko}]/u;
+const leftToRightLetter = /[\p{L}\p{N}]/u;
+
+/** True when most letters belong to a script written from right to left. */
+export function isRightToLeft(text: string): boolean {
+  let balance = 0;
+  for (const letter of text) {
+    if (rightToLeftLetter.test(letter)) balance += 1;
+    else if (/\p{L}/u.test(letter)) balance -= 1;
+  }
+  return balance > 0;
+}
+
+// Letters that look right but have the wrong code: Arabic letters saved as shapes, Chinese ones saved as radicals.
+const shapes = /[\uFB50-\uFDFF\uFE70-\uFEFC\u2F00-\u2FDF\u2E9F\u2EF3]/gu;
+const radicals = '⺠民⻅见⻆角⻉贝⻋车⻓长⻔门⻘青⻙韦⻚页⻛风⻜飞⻝食⻢马⻣骨⻤鬼⻥鱼⻦鸟⻧卤⻨麦⻩黄⻬齐⻮齿⻰龙';
+/** Stands for a letter the PDF draws but does not name. */
+export const unknownLetter = '\uFFFD';
+
+function cleanLetters(text: string): string {
+  return text
+    .replace(shapes, (letter) => letter.normalize('NFKC'))
+    .replace(/[\u2E80-\u2EFF]/gu, (letter) => {
+      const place = radicals.indexOf(letter);
+      return place % 2 === 0 ? radicals[place + 1] : letter;
+    })
+    .replaceAll('\u0000', unknownLetter);
+}
+
+type Run = {
+  text: string;
+  /** Where this run begins in the text of its line. */
+  start: number;
+  left: number;
+  width: number;
+  size: number;
+  baseline: number;
+  font: string;
+  /** Null for spaces and signs, which follow their neighbours. */
+  direction: 'left' | 'right' | null;
+};
+
+function readRun(piece: TextPiece): Run {
+  const [, , c, d, left, baseline] = piece.matrix;
+  let direction: Run['direction'] = null;
+  if (rightToLeftLetter.test(piece.str)) direction = 'left';
+  else if (leftToRightLetter.test(piece.str)) direction = 'right';
+  const size = Math.hypot(c, d);
+  return { text: cleanLetters(piece.str), start: 0, left, width: piece.width, size, baseline, font: piece.font, direction };
+}
+
+/** Puts the pieces of one line in the order a person reads them. Some PDFs store Arabic letter by letter, backwards. */
+function inReadingOrder(runs: Run[], pageGoesLeft: boolean): Run[] {
+  if (!runs.some((run) => run.direction === 'left')) return runs;
+  const middleOf = (run: Run) => run.left + run.width / 2;
+  const flip = (list: Run[], isPartOfFlip: (run: Run) => boolean) => {
+    const result: Run[] = [];
+    let group: Run[] = [];
+    const finish = () => {
+      // Spaces at the end of a group belong to the text around it.
+      const tail: Run[] = [];
+      while (group.length > 0 && group[group.length - 1].direction === null) tail.unshift(group.pop()!);
+      result.push(...group.reverse(), ...tail);
+      group = [];
+    };
+    for (const run of list) {
+      if (isPartOfFlip(run) || (group.length > 0 && run.direction === null)) group.push(run);
+      else {
+        finish();
+        result.push(run);
+      }
+    }
+    finish();
+    return result;
+  };
+  // Moving about to place letters makes pdf.js report spaces that are not there.
+  const real = runs.filter((run) => run.width > 0 || run.text.trim() !== '');
+  const fromLeft = real.sort((one, two) => middleOf(one) - middleOf(two));
+  const wholeLine = runs.map((run) => run.text).join('');
+  if (pageGoesLeft || isRightToLeft(wholeLine)) return flip(fromLeft.reverse(), (run) => run.direction === 'right');
+  return flip(fromLeft, (run) => run.direction === 'left');
+}
+
 export function buildPageText(
   pieces: TextPiece[],
   width: number,
   height: number,
   measure: (text: string, font: string) => number,
 ): PageText {
-  const words: Word[] = [];
-  let line = 0;
+  // 1. Which pieces share a line?
+  const lines: Run[][] = [[]];
   let lineBaseline: number | null = null;
-  let previousEnd = 0;
-  let previousEndedWithSpace = true;
-
   for (const piece of pieces) {
-    const [a, b, c, d, x, baseline] = piece.matrix;
+    const [a, b] = piece.matrix;
     const isTilted = Math.abs(b) > Math.abs(a) * 0.1;
-    if (piece.str && !isTilted) {
-      const size = Math.hypot(c, d);
-      const isNewLine = lineBaseline !== null && Math.abs(baseline - lineBaseline) > size * 0.5;
-      if (isNewLine && words.length > 0 && words[words.length - 1].line === line) line += 1;
-      if (lineBaseline === null || isNewLine) previousEndedWithSpace = true;
-      lineBaseline = baseline;
-
-      const isRightToLeft = piece.dir === 'rtl';
-      const fullWidth = measure(piece.str, piece.font) || 1;
-      const partWidth = (text: string) => (measure(text, piece.font) / fullWidth) * piece.width;
-      const touchesPrevious = !isRightToLeft && Math.abs(x - previousEnd) < size * 0.15;
-
-      for (const part of cutIntoWords(piece.str)) {
-        const before = partWidth(piece.str.slice(0, part.start));
-        const own = partWidth(part.text);
-        const left = isRightToLeft ? x + piece.width - before - own : x + before;
-        const last = words[words.length - 1];
-        const continuesWord =
-          part.start === 0 && !previousEndedWithSpace && touchesPrevious && last && !last.glued && last.line === line;
-        if (continuesWord && !scriptsWithoutSpaces.test(part.text)) {
-          last.text += part.text;
-          last.w = (left + own) / width - last.x;
-          continue;
-        }
-        words.push({
-          text: part.text,
-          x: left / width,
-          y: (baseline - size * 0.82) / height,
-          w: own / width,
-          h: (size * 1.08) / height,
-          line,
-          glued: part.glued,
-        });
-      }
-      previousEnd = x + piece.width;
-      previousEndedWithSpace = /\s$/.test(piece.str);
+    const isInvisibleSign = piece.str === '\u0000' && piece.width === 0;
+    if (piece.str && !isTilted && !isInvisibleSign) {
+      const run = readRun(piece);
+      const isNewLine = lineBaseline !== null && Math.abs(run.baseline - lineBaseline) > run.size * 0.5;
+      if (isNewLine) lines.push([]);
+      lineBaseline = run.baseline;
+      lines[lines.length - 1].push(run);
     }
     if (piece.endsLine) {
-      if (words.length > 0 && words[words.length - 1].line === line) line += 1;
+      lines.push([]);
       lineBaseline = null;
     }
   }
+
+  // 2. Join each line in reading order, then cut it into words.
+  const words: Word[] = [];
+  const pageGoesLeft = isRightToLeft(lines.flat().map((run) => run.text).join(''));
+  let lineNumber = 0;
+  for (const line of lines) {
+    const runs = inReadingOrder(line, pageGoesLeft);
+    let text = '';
+    let previous: Run | null = null;
+    for (const run of runs) {
+      // A vowel sign floats above its letter and never starts a new word.
+      const isMark = /^\p{M}+$/u.test(run.text);
+      if (previous && !isMark && !touches(previous, run)) text += ' ';
+      run.start = text.length;
+      text += run.text;
+      if (!isMark) previous = run;
+    }
+    const parts = cutIntoWords(text);
+    for (const part of parts) {
+      const end = part.start + part.text.length;
+      const pieces = runs.filter((run) => run.start < end && run.start + run.text.length > part.start);
+      const [first] = pieces;
+      if (!first) continue;
+      const boxes = pieces.map((run) => spanOf(run, part.start - run.start, end - run.start, measure));
+      const left = Math.min(...boxes.map((box) => box.left));
+      const right = Math.max(...boxes.map((box) => box.right));
+      words.push({
+        text: part.text,
+        x: left / width,
+        y: (first.baseline - first.size * 0.82) / height,
+        w: (right - left) / width,
+        h: (first.size * 1.08) / height,
+        line: lineNumber,
+        glued: part.glued,
+      });
+    }
+    if (parts.length > 0) lineNumber += 1;
+  }
+
+  // Chinese and Thai need no space where a line ends.
+  words.forEach((word, index) => {
+    const next = words[index + 1];
+    if (!next || next.line === word.line) return;
+    if (scriptsWithoutSpaces.test(word.text) && scriptsWithoutSpaces.test(next.text[0])) word.glued = true;
+  });
   return { width, height, words, paragraphs: findParagraphs(words, width, height) };
+}
+
+/** True when no gap is left between two pieces, so they can be parts of one word. */
+function touches(previous: Run, next: Run): boolean {
+  const reach = next.size * 0.15;
+  const gapAfter = next.left - (previous.left + previous.width);
+  if (Math.abs(gapAfter) < reach) return true;
+  const isRightToLeftPair = previous.direction === 'left' || next.direction === 'left';
+  const gapBefore = previous.left - (next.left + next.width);
+  return isRightToLeftPair && gapBefore < reach && gapBefore > -next.size * 0.5;
+}
+
+/** Where some letters of a run are on the page. */
+function spanOf(run: Run, from: number, to: number, measure: (text: string, font: string) => number) {
+  const fullWidth = measure(run.text, run.font) || 1;
+  const place = (end: number) => (measure(run.text.slice(0, Math.max(0, end)), run.font) / fullWidth) * run.width;
+  if (run.direction === 'left') {
+    return { left: run.left + run.width - place(to), right: run.left + run.width - place(from) };
+  }
+  return { left: run.left + place(from), right: run.left + place(to) };
+}
+
+/** False when the PDF hides too many of its letters to show the text on its own. */
+export function isReadable(text: PageText): boolean {
+  const broken = text.words.filter((word) => word.text.includes(unknownLetter)).length;
+  return text.words.length > 0 && broken <= text.words.length * 0.15;
 }
 
 function middle(numbers: number[]): number {
@@ -137,9 +258,11 @@ function findLines(words: Word[], width: number, height: number): Line[] {
   const lines: Line[] = [];
   let current: Line | null = null;
   let currentNumber = -1;
+  // Right-to-left pages are measured from the right, so "left" always means where a line begins.
+  const isMirrored = isRightToLeft(words.map((word) => word.text).join(' '));
   words.forEach((word, index) => {
-    const left = word.x * width;
-    const right = (word.x + word.w) * width;
+    const left = (isMirrored ? 1 - word.x - word.w : word.x) * width;
+    const right = left + word.w * width;
     if (!current || word.line !== currentNumber) {
       current = { from: index, to: index, left, right, top: word.y * height, height: word.h * height };
       currentNumber = word.line;

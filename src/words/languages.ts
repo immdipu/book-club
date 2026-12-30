@@ -1,3 +1,5 @@
+import { readSetting, saveSetting } from '../book/library.ts';
+
 // Languages people on Free4Talk often speak, with their own names and Wiktionary codes.
 export const languages: { code: string; name: string }[] = [
   { code: 'ar', name: 'العربية' },
@@ -39,24 +41,14 @@ const savedKey = 'my-language';
 
 /** The language chosen before, or the one this browser uses. */
 export function myLanguage(): string {
-  try {
-    const saved = localStorage.getItem(savedKey);
-    if (saved !== null) return saved;
-  } catch {
-    // Fall through to the browser's language.
-  }
+  const saved = readSetting(savedKey);
+  if (saved !== null) return saved;
   const own = (navigator.language ?? '').toLowerCase().split('-')[0];
   if (own === 'zh') return 'cmn';
   return languages.some((language) => language.code === own) ? own : '';
 }
 
-export function chooseLanguage(code: string) {
-  try {
-    localStorage.setItem(savedKey, code);
-  } catch {
-    // The choice still applies until the app closes.
-  }
-}
+export const chooseLanguage = (code: string) => saveSetting(savedKey, code);
 
 const commonWords: Record<string, string[]> = {
   en: ['the', 'and', 'of', 'to', 'was', 'that', 'with', 'he', 'it', 'is'],

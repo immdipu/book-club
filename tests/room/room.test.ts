@@ -17,9 +17,13 @@ before(async () => {
   browser = await chromium.launch({ channel: 'chrome' });
 });
 after(async () => {
+  for (const room of unfinished) await room.explain();
   await browser?.close();
   await server?.close();
 });
+
+/** Rooms whose test stopped halfway. Their state is printed at the end, so a rare failure explains itself. */
+const unfinished = new Set<Room>();
 
 type Sent = { from: string; to: string; type: string; size: number };
 
@@ -34,6 +38,7 @@ class Room {
     await page.setViewportSize({ width: 1780, height: 800 });
     page.setDefaultTimeout(8000);
     const room = new Room(page);
+    unfinished.add(room);
     page.on('pageerror', (error) => room.problems.push(error.message));
     await page.goto(`http://localhost:${port}/room?people=${people}${extra}`);
     for (const id of people.split(',').filter(Boolean)) await room.of(id).getByRole('heading', { level: 1 }).waitFor();
@@ -83,8 +88,22 @@ class Room {
     await this.page.mouse.move(...at(to), { steps: 8 });
     await this.page.mouse.up();
   }
+  async explain() {
+    for (const frame of this.page.frames().filter((one) => one.name())) {
+      const state = await frame
+        .evaluate(async () => {
+          const store = '/src/state.ts';
+          const { me, people, table, others, together, following, page, sheet, handUp } = (await import(store)).get();
+          return { me, people, table, others, together, following, page, sheet, handUp };
+        })
+        .catch(String);
+      console.log(`Unfinished room, ${frame.name()}:`, JSON.stringify(state));
+    }
+    console.log('Its page errors:', this.problems);
+  }
   async done() {
     assert.deepEqual(this.problems, []);
+    unfinished.delete(this);
     await this.page.close();
   }
 }

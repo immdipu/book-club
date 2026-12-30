@@ -1,5 +1,5 @@
 import { memo, useEffect, useMemo, useRef, useState } from 'react';
-import { isCutByLineEnd, type PageText } from '../book/pageText.ts';
+import { isCutByLineEnd, isReadable, type PageText } from '../book/pageText.ts';
 import { useApp, type OpenBook } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 import { Ribbon } from './Ribbon.tsx';
@@ -24,12 +24,19 @@ export function TextPage({ book, page }: { book: OpenBook; page: number }) {
   });
 
   const hasWords = text !== null && text.paragraphs.some((one) => one.kind !== 'page number');
+  const canFlow = hasWords && isReadable(text);
   return (
     <div className="text-page" ref={surface}>
       <article className={`flow letters-${letters}`} style={{ fontSize: textSize }} dir="auto">
         <Ribbon page={page} />
-        {hasWords && <Paragraphs text={text} page={page} />}
-        {text !== null && !hasWords && <OnlyPicture book={book} page={page} />}
+        {canFlow && <Paragraphs text={text} page={page} />}
+        {text !== null && !canFlow && (
+          <OnlyPicture book={book} page={page}>
+            {hasWords
+              ? 'This PDF hides some of its letters, so its words can’t be made larger.'
+              : 'This page is a picture, so its words can’t be made larger.'}
+          </OnlyPicture>
+        )}
       </article>
     </div>
   );
@@ -123,7 +130,7 @@ const FlowWord = memo(function FlowWord({ index, text, space, ink, isAsked, face
   );
 });
 
-function OnlyPicture({ book, page }: { book: OpenBook; page: number }) {
+function OnlyPicture({ book, page, children }: { book: OpenBook; page: number; children: string }) {
   const [address, setAddress] = useState('');
   useEffect(() => {
     let made = '';
@@ -141,7 +148,7 @@ function OnlyPicture({ book, page }: { book: OpenBook; page: number }) {
   }, [book, page]);
   return (
     <figure className="only-picture">
-      <figcaption>This page is a picture, so its words can’t be made larger.</figcaption>
+      <figcaption>{children}</figcaption>
       {address && <img src={address} alt="" draggable={false} />}
     </figure>
   );

@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import type { SavedBook, SavedWord } from './book/library.ts';
+import { readSetting, saveSetting, type SavedBook, type SavedWord } from './book/library.ts';
 import type { Chapter, Pdf } from './book/pdf.ts';
 import type { Person } from './room/free4talk.ts';
 import type { Finger, Here, Mark, Table } from './room/messages.ts';
@@ -29,7 +29,7 @@ export type Look = {
   zoom: number;
 };
 
-export type Notice = { text: string; person?: string; key: number };
+export type Notice = { text: string; person?: string; undo?: () => void; key: number };
 
 export type PasswordQuestion = { title: string; wrong: boolean; answer: (password: string | null) => void };
 
@@ -78,9 +78,9 @@ export type State = {
 
 const usualLook: Look = { view: 'page', theme: 'white', letters: 'book', textSize: 21, zoom: 1 };
 
-function readLook(): Look {
+export function readLook(): Look {
   try {
-    return { ...usualLook, ...JSON.parse(localStorage.getItem('look') ?? '{}'), zoom: 1 };
+    return { ...usualLook, ...JSON.parse(readSetting('look') ?? '{}'), zoom: 1 };
   } catch {
     return usualLook;
   }
@@ -123,19 +123,18 @@ export const set = useApp.setState;
 export function changeLook(change: Partial<Look>) {
   const look = { ...get().look, ...change };
   set({ look });
-  try {
-    localStorage.setItem('look', JSON.stringify(look));
-  } catch {
-    // The look still applies until the app closes.
-  }
+  saveSetting('look', JSON.stringify(look));
 }
 
 let noticeNumber = 0;
 let noticeTimer: ReturnType<typeof setTimeout>;
 
-export function showNotice(text: string, person?: string) {
+export const noticeTime = 4500;
+
+/** A short message. It can be about a person in the room, and it can offer to undo what just happened. */
+export function showNotice(text: string, person?: string, undo?: () => void) {
   noticeNumber += 1;
-  set({ notice: { text, person, key: noticeNumber } });
+  set({ notice: { text, person, undo, key: noticeNumber } });
   clearTimeout(noticeTimer);
-  noticeTimer = setTimeout(() => set({ notice: null }), 4500);
+  noticeTimer = setTimeout(() => set({ notice: null }), noticeTime);
 }

@@ -111,7 +111,6 @@ export class Pdf {
       if (!('str' in item)) continue;
       pieces.push({
         str: item.str,
-        dir: item.dir,
         matrix: multiply(viewport.transform, item.transform),
         width: item.width,
         font: content.styles[item.fontName]?.fontFamily ?? 'sans-serif',

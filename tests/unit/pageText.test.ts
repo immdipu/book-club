@@ -4,6 +4,7 @@ import {
   boxesFor,
   buildPageText,
   cutIntoWords,
+  isReadable,
   packPageText,
   textBetween,
   unpackPageText,
@@ -16,7 +17,6 @@ import { findOnPage } from '../../src/book/search.ts';
 const measure = (text: string) => text.length;
 const piece = (str: string, x: number, baseline: number, more: Partial<TextPiece> & { size?: number } = {}): TextPiece => ({
   str,
-  dir: 'ltr',
   matrix: [more.size ?? 10, 0, 0, more.size ?? 10, x, baseline],
   width: str.length * 5,
   font: 'serif',
@@ -61,7 +61,7 @@ test('paragraphs, headings and page numbers are told apart', () => {
 });
 
 test('right-to-left words are counted from the right', () => {
-  const text = page(piece('אחת שתיים', 40, 100, { dir: 'rtl' }));
+  const text = page(piece('אחת שתיים', 40, 100));
   assert.equal(text.words[0].text, 'אחת');
   assert.ok(text.words[0].x > text.words[1].x);
 });
@@ -72,6 +72,48 @@ test('Chinese is cut into words without spaces', () => {
   assert.equal(words.map((word) => word.text).join(''), '快乐王子的雕像。');
   const text = page(piece('快乐王子的雕像。', 40, 100));
   assert.equal(textBetween(text.words, 0, text.words.length - 1), '快乐王子的雕像。');
+});
+
+test('Arabic stored letter by letter, backwards, is read the right way round', () => {
+  const letters = 'كتاب جديد 12';
+  // Drawn from the left: the number, then every letter from last to first.
+  const drawn = ['12', ' ', 'ﺪ', 'ﻳ', 'ﺪ', 'ﺟ', ' ', 'ﺏ', 'ﺎ', 'ﺘ', 'ﻛ'];
+  let x = 40;
+  const pieces = drawn.map((str) => {
+    const one = piece(str, x, 100, { endsLine: false });
+    x += str.length * 5;
+    return one;
+  });
+  const text = page(...pieces);
+  assert.equal(textBetween(text.words, 0, 9), letters);
+  assert.ok(text.words[0].x > text.words[1].x);
+  assert.ok(isReadable(text));
+});
+
+test('a vowel sign stays inside its Arabic word', () => {
+  const loose = { endsLine: false };
+  const sign = piece('ً', 47, 97, { ...loose, width: 0 });
+  const gap = piece(' ', 45, 100, { ...loose, width: 0 });
+  const text = page(piece('ﺎ', 40, 100, loose), sign, gap, piece('ﻲ', 45, 100, loose), piece('عال', 50, 100));
+  assert.equal(text.words.map((word) => word.text).join('|'), 'عاليًا');
+});
+
+test('an English name inside Arabic stays in order', () => {
+  const pieces = [piece('هنا', 40, 100, { endsLine: false }), piece(' ', 55, 100, { endsLine: false })];
+  pieces.push(piece('Oscar ', 60, 100, { endsLine: false }), piece('Wilde', 90, 100, { endsLine: false }));
+  pieces.push(piece(' ', 115, 100, { endsLine: false }), piece('الكاتب', 120, 100));
+  const text = page(piece('كان الأمير السعيد', 40, 80), ...pieces);
+  assert.equal(textBetween(text.words, 3, 9), 'الكاتب Oscar Wilde هنا');
+});
+
+test('Chinese letters saved as radicals are joined to the line', () => {
+  const text = page(piece('快乐王', 40, 100, { endsLine: false }), piece('⼦', 55, 100), piece('的⻩金', 40, 114));
+  assert.equal(textBetween(text.words, 0, text.words.length - 1), '快乐王子的黄金');
+});
+
+test('a page that hides its letters is not readable as text', () => {
+  const text = page(piece('\u0000\u0000a b\u0000 good', 40, 100));
+  assert.equal(isReadable(text), false);
 });
 
 test('a highlight over two lines has two strokes', () => {

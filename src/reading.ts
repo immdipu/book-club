@@ -5,6 +5,7 @@ import {
   listBooks,
   readFile,
   removeBook,
+  restoreSettings,
   saveBook,
   saveFile,
   type SavedBook,
@@ -12,10 +13,11 @@ import {
 import { Pdf, PdfError } from './book/pdf.ts';
 import { textBetween } from './book/pageText.ts';
 import type { Mark } from './room/messages.ts';
-import { get, set, showNotice, type OpenBook } from './state.ts';
+import { get, noticeTime, readLook, set, showNotice, type OpenBook } from './state.ts';
 
 export async function loadLibrary() {
   try {
+    if (await restoreSettings()) set({ look: readLook() });
     set({ library: await listBooks(), canKeepBooks: true });
   } catch {
     set({ canKeepBooks: false });
@@ -60,7 +62,7 @@ const titleFromFile = (name: string) =>
 
 /** Many PDFs carry a useless title such as "Microsoft Word - draft2.doc". */
 function bestTitle(inside: string, fileName: string): string {
-  const looksWrong = inside.length < 3 || /^(untitled|microsoft|slide 1|document\d*)|\.(docx?|indd|pdf|tex|qxd|dvi)$/i.test(inside);
+  const looksWrong = inside.length < 3 || /^(untitled|about:|https?:|file:|microsoft|slide 1|document\d*)|\.(docx?|indd|pdf|tex|qxd|dvi)$/i.test(inside);
   return looksWrong ? titleFromFile(fileName) : inside;
 }
 
@@ -112,7 +114,8 @@ export async function openSaved(key: string): Promise<OpenBook | null> {
     const file = await readFile(key);
     if (!file) {
       showNotice('Your browser has cleared this book. Please open the PDF again.');
-      await forgetBook(key);
+      set({ library: get().library.filter((one) => one.key !== key) });
+      await removeBook(key);
       return null;
     }
     address = URL.createObjectURL(file);
@@ -232,9 +235,18 @@ function closePages(book: OpenBook) {
   else book.pages.remote.close();
 }
 
-export async function forgetBook(key: string) {
-  set({ library: get().library.filter((one) => one.key !== key) });
-  await removeBook(key).catch(() => {});
+/** Takes a book off the shelf. It is really deleted a little later, so there is time to undo. */
+export function forgetBook(book: SavedBook) {
+  const without = () => get().library.filter((one) => one.key !== book.key);
+  set({ library: without() });
+  const timer = setTimeout(() => {
+    const isBack = get().library.some((one) => one.key === book.key);
+    if (!isBack) removeBook(book.key).catch(() => {});
+  }, noticeTime);
+  showNotice(`“${book.title}” was removed.`, undefined, () => {
+    clearTimeout(timer);
+    set({ library: [...without(), book].sort((one, two) => two.openedAt - one.openedAt) });
+  });
 }
 
 export function setPage(page: number) {

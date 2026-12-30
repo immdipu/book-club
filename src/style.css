@@ -1147,6 +1147,15 @@ iframe {
   animation-name: drop;
   pointer-events: none;
 }
+.notice button {
+  margin: -10px -17px -10px 0;
+  padding: 10px 17px;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  pointer-events: auto;
+}
 @keyframes drop {
   from {
     opacity: 0;

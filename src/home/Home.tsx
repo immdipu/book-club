@@ -137,7 +137,7 @@ function SavedCover({ book }: { book: SavedBook }) {
           Page {book.page + 1} of {book.pageCount}
         </span>
       </button>
-      <button className="book-remove" aria-label={`Remove ${book.title} from this device`} onClick={() => void forgetBook(book.key)}>
+      <button className="book-remove" aria-label={`Remove ${book.title} from this device`} onClick={() => forgetBook(book)}>
         <X size={16} aria-hidden="true" />
       </button>
     </div>
