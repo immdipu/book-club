@@ -1,5 +1,6 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type WheelEvent as ReactWheelEvent } from 'react';
+import { flushSync } from 'react-dom';
 import { turnTo } from '../room/together.ts';
 import { changeLook, get, useApp } from '../state.ts';
 import { PicturePage } from './PicturePage.tsx';
@@ -16,6 +17,15 @@ export function scrollPage(distance: number): boolean {
   currentPanel.scrollBy({ top: distance, behavior: calmMotion() ? 'instant' : 'smooth' });
   return true;
 }
+
+/** Going back screen by screen, reading goes on at the end of the page before. */
+export function turnBack() {
+  currentPanel?.previousElementSibling?.scrollTo(0, 1e6);
+  turnTo(get().page - 1);
+}
+
+/** The pointer often rests on the arrow that was just pressed. Rolling there moves the page too. */
+const scrollFromArrow = (event: ReactWheelEvent) => currentPanel?.scrollBy(0, event.deltaY);
 
 export const calmMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -141,7 +151,13 @@ export function Pages() {
           </div>
         </div>
       </div>
-      <button className="edge edge-left" aria-label="Previous page" disabled={page === 0} onClick={() => turnTo(page - 1)}>
+      <button
+        className="edge edge-left"
+        aria-label="Previous page"
+        disabled={page === 0}
+        onClick={() => turnTo(page - 1)}
+        onWheel={scrollFromArrow}
+      >
         <ChevronLeft size={26} aria-hidden="true" />
       </button>
       <button
@@ -149,6 +165,7 @@ export function Pages() {
         aria-label="Next page"
         disabled={page === book.pageCount - 1}
         onClick={() => turnTo(page + 1)}
+        onWheel={scrollFromArrow}
       >
         <ChevronRight size={26} aria-hidden="true" />
       </button>
@@ -164,10 +181,20 @@ function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>, letGo: () 
     let lastAt = 0;
     let canTurn = false;
     let travelled = 0;
+    let pinchedAt = 0;
+    let pinched = 1;
     const roll = (event: WheelEvent) => {
       if (event.ctrlKey) {
         event.preventDefault();
-        changeZoom(get().look.zoom * Math.exp(-event.deltaY * 0.01));
+        const { view, zoom, textSize } = get().look;
+        // A pinch on a trackpad comes in many tiny steps. They have to add up before the size is rounded.
+        if (event.timeStamp - pinchedAt > 180) pinched = view === 'text' ? textSize : zoom;
+        pinchedAt = event.timeStamp;
+        // The wheel of a mouse comes in a few big steps.
+        const step = Math.min(10, Math.max(-10, -event.deltaY));
+        pinched *= Math.exp(step * 0.01);
+        if (view === 'text') changeTextSize(pinched, event.clientY);
+        else changeZoom(pinched, event.clientX, event.clientY);
         return;
       }
       if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
@@ -190,20 +217,34 @@ function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>, letGo: () 
       canTurn = false;
       const { page, book } = get();
       const next = page + Math.sign(travelled);
-      if (book && next >= 0 && next < book.pageCount) turnTo(next);
+      if (!book || next < 0 || next >= book.pageCount) return;
+      if (next < page) turnBack();
+      else turnTo(next);
     };
     element.addEventListener('wheel', roll, { passive: false });
     return () => element.removeEventListener('wheel', roll);
   }, [strip]);
 }
 
-export function changeZoom(zoom: number) {
+/** Changes the size of the page. The spot at x, y stays where it is. */
+export function changeZoom(zoom: number, x = innerWidth / 2, y = innerHeight / 2) {
+  const panel = currentPanel;
+  const paper = panel?.querySelector('.paper');
+  const before = paper?.getBoundingClientRect();
   const rounded = Math.min(4, Math.max(1, zoom));
-  changeLook({ zoom: rounded < 1.04 ? 1 : rounded });
+  flushSync(() => changeLook({ zoom: rounded < 1.04 ? 1 : rounded }));
+  if (!panel || !paper || !before) return;
+  const after = paper.getBoundingClientRect();
+  panel.scrollLeft += after.left + ((x - before.left) / before.width) * after.width - x;
+  panel.scrollTop += after.top + ((y - before.top) / before.height) * after.height - y;
 }
 
-export function changeTextSize(size: number) {
-  changeLook({ textSize: Math.min(40, Math.max(15, Math.round(size))) });
+/** Changes the size of the letters. The words at this height of the screen stay about where they are. */
+export function changeTextSize(size: number, y = 0) {
+  const panel = currentPanel;
+  const place = panel ? (panel.scrollTop + y) / panel.scrollHeight : 0;
+  flushSync(() => changeLook({ textSize: Math.min(40, Math.max(15, Math.round(size))) }));
+  if (panel) panel.scrollTop = place * panel.scrollHeight - y;
 }
 
 /** Two fingers: a bigger page, or bigger letters in the large-text view. */
@@ -250,7 +291,7 @@ function usePinch(strip: React.RefObject<HTMLDivElement | null>) {
       event.preventDefault();
       scale = spread(event.touches) / start.distance;
       if (get().look.view === 'text') {
-        changeTextSize(start.textSize * scale);
+        changeTextSize(start.textSize * scale, start.y);
         return;
       }
       scale = Math.min(4 / start.zoom, Math.max(0.9 / start.zoom, scale));
@@ -260,33 +301,20 @@ function usePinch(strip: React.RefObject<HTMLDivElement | null>) {
       if (!start) return;
       const { panel, paper, x, y, zoom } = start;
       start = null;
-      if (!paper || !panel || get().look.view === 'text') return;
-      const box = paper.getBoundingClientRect();
-      const across = (x - box.left) / box.width;
-      const down = (y - box.top) / box.height;
+      if (!paper || get().look.view === 'text') return;
       paper.style.transform = '';
       // The reader may have turned the page under my fingers.
-      if (panel !== currentPanel) return;
-      changeZoom(zoom * scale);
-      // Keeps the spot between the two fingers in place after the page got its new size.
-      requestAnimationFrame(() => {
-        const after = paper.getBoundingClientRect();
-        panel.scrollLeft += after.left + across * after.width - x;
-        panel.scrollTop += after.top + down * after.height - y;
-      });
+      if (panel === currentPanel) changeZoom(zoom * scale, x, y);
     };
-    const stopBrowserZoom = (event: Event) => event.preventDefault();
     element.addEventListener('touchstart', begin, { passive: false });
     element.addEventListener('touchmove', move, { passive: false });
     element.addEventListener('touchend', end);
     element.addEventListener('touchcancel', end);
-    element.addEventListener('gesturestart', stopBrowserZoom);
     return () => {
       element.removeEventListener('touchstart', begin);
       element.removeEventListener('touchmove', move);
       element.removeEventListener('touchend', end);
       element.removeEventListener('touchcancel', end);
-      element.removeEventListener('gesturestart', stopBrowserZoom);
     };
   }, [strip]);
 }

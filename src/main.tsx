@@ -11,6 +11,8 @@ import { ignoreStrayTaps } from './ui/strayTaps.ts';
 void readShelf();
 startRoom();
 ignoreStrayTaps();
+// Two fingers make the book bigger, never the whole app.
+document.addEventListener('gesturestart', (event) => event.preventDefault());
 window.addEventListener('pagehide', saveNow);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'hidden') saveNow();
