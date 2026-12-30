@@ -1751,6 +1751,7 @@ iframe {
 .drop-here,
 .opening {
   position: absolute;
+  z-index: 30;
   inset: 0;
   display: grid;
   place-items: center;
@@ -1764,9 +1765,8 @@ iframe {
   color: inherit;
   animation: appear 160ms ease-out;
 }
-/* The dialogs bring their own shade. */
-.question-back::backdrop,
-.opening::backdrop {
+/* The dialog brings its own shade. */
+.question-back::backdrop {
   background: none;
 }
 .question {

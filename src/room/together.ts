@@ -269,7 +269,8 @@ function leaveTable() {
     stopSending();
     setTable({ book: null });
   } else if (hadTurn && readers.length > 0) {
-    setTable({ reader: readers.find((id) => others[id].handUp) ?? readers[0] });
+    const opener = readers.includes(table.holder) ? table.holder : readers[0];
+    setTable({ reader: readers.find((id) => others[id].handUp) ?? opener });
   }
 }
 

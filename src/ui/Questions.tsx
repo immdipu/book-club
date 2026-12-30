@@ -1,11 +1,9 @@
-import { useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { stopOpening } from '../room/together.ts';
-import { set, useApp } from '../state.ts';
+import { get, set, useApp } from '../state.ts';
 
-type ModalProps = { className: string; onClose: () => void; onClick?: (event: MouseEvent) => void; children: ReactNode };
-
-/** Stands in front of everything else. The browser keeps the keyboard inside, and Escape closes it. */
-function Modal({ className, onClose, onClick, children }: ModalProps) {
+/** A question in front of everything else. The browser keeps the keyboard inside, and Escape closes it. */
+function Card({ onClose, children }: { onClose: () => void; children: ReactNode }) {
   const dialog = useRef<HTMLDialogElement>(null);
   useLayoutEffect(() => {
     const before = document.activeElement as HTMLElement | null;
@@ -15,36 +13,35 @@ function Modal({ className, onClose, onClick, children }: ModalProps) {
   return (
     <dialog
       ref={dialog}
-      className={className}
+      className="question-back"
       onClose={onClose}
-      onClick={onClick}
+      onClick={(event) => event.target === event.currentTarget && onClose()}
       // The page behind must not turn while someone answers.
       onKeyDown={(event) => event.stopPropagation()}
     >
-      {children}
+      <div className="question">{children}</div>
     </dialog>
   );
 }
 
-function Card({ onClose, children }: { onClose: () => void; children: ReactNode }) {
-  return (
-    <Modal className="question-back" onClose={onClose} onClick={(event) => event.target === event.currentTarget && onClose()}>
-      <div className="question">{children}</div>
-    </Modal>
-  );
-}
-
+/** It can come up by itself when the room opens a book, so it never takes the keyboard from the room's chat. */
 export function OpeningCover() {
   const opening = useApp((state) => state.opening);
+  useEffect(() => {
+    if (!opening) return;
+    const press = (event: KeyboardEvent) => event.key === 'Escape' && !get().passwordQuestion && stopOpening();
+    window.addEventListener('keydown', press);
+    return () => window.removeEventListener('keydown', press);
+  }, [opening]);
   if (!opening) return null;
   return (
-    <Modal className="opening" onClose={stopOpening}>
+    <div className="opening" role="status">
       <span className="opening-line" />
       <p>Opening {opening}</p>
       <button className="quiet" onClick={stopOpening}>
         Cancel
       </button>
-    </Modal>
+    </div>
   );
 }
 
