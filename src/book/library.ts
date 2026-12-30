@@ -7,10 +7,9 @@ export type SavedMark = { id: string; page: number; from: number; to: number; in
 export type SavedWord = { word: string; page: number; sentence: string };
 
 export type SavedBook = {
-  /** The PDF's own fingerprint, or "free:alice" for the free books. */
+  /** The PDF's own fingerprint and size, or "free:alice" for the free books. */
   key: string;
   title: string;
-  author: string;
   pageCount: number;
   page: number;
   openedAt: number;
@@ -18,6 +17,8 @@ export type SavedBook = {
   bookmarks: number[];
   marks: SavedMark[];
   words: SavedWord[];
+  /** Taken off the shelf. The files go a little later, so there is time to undo. */
+  isRemoved?: boolean;
 };
 
 const openStore = () => caches.open('same-page');
@@ -29,8 +30,18 @@ const asResponse = (value: unknown) => new Response(JSON.stringify(value));
 export async function listBooks(): Promise<SavedBook[]> {
   const store = await openStore();
   const requests = (await store.keys()).filter((request) => request.url.includes('/kept/books/'));
-  const books = await Promise.all(requests.map(async (request) => (await store.match(request))?.json()));
-  return books.filter((book): book is SavedBook => Boolean(book)).sort((one, two) => two.openedAt - one.openedAt);
+  const saved = await Promise.all(requests.map(async (request) => (await store.match(request))?.json()));
+  const books = saved.filter((book): book is SavedBook => Boolean(book));
+  // The app was closed before these were really deleted.
+  for (const book of books.filter((one) => one.isRemoved)) void removeBook(book.key);
+  return newestFirst(books.filter((book) => !book.isRemoved));
+}
+
+export const newestFirst = (books: SavedBook[]) => [...books].sort((one, two) => two.openedAt - one.openedAt);
+
+export async function readBook(key: string): Promise<SavedBook | null> {
+  const store = await openStore();
+  return (await store.match(bookAddress(key)))?.json() ?? null;
 }
 
 export async function saveBook(book: SavedBook): Promise<void> {

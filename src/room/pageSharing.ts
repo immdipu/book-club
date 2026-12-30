@@ -1,5 +1,6 @@
 // Carries single pages between people. The person who opened a PDF sends a picture and the text of the
 // pages others are looking at. The file itself never leaves their device, and nobody stores the pages.
+import { toBase64 } from '../book/base64.ts';
 import { packPageText, type PageText } from '../book/pageText.ts';
 import type { Message } from './messages.ts';
 
@@ -15,18 +16,14 @@ const pictureQuality = 0.3;
 const partLength = 14_000;
 /** Voice comes first: pages never use more upload than this, counted over all receivers. */
 const bytesPerSecond = 300_000;
+/** Pictures wait this long. Someone who flips through the book is on another page by then, and the line stays free. */
+const calmTime = 200;
 
-type Job = { page: number; to: Set<string>; soon: boolean };
+type Job = { page: number; to: Set<string>; soon: boolean; askedAt: number };
 type Picture = { format: 'webp' | 'jpeg'; parts: string[] };
 
 async function toParts(blob: Blob): Promise<Picture> {
-  const address = await new Promise<string>((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onload = () => resolve(reader.result as string);
-    reader.onerror = () => reject(reader.error);
-    reader.readAsDataURL(blob);
-  });
-  const text = address.slice(address.indexOf(',') + 1);
+  const text = await toBase64(blob);
   const parts: string[] = [];
   for (let start = 0; start < text.length; start += partLength) parts.push(text.slice(start, start + partLength));
   return { format: blob.type === 'image/webp' ? 'webp' : 'jpeg', parts };
@@ -35,6 +32,8 @@ async function toParts(blob: Blob): Promise<Picture> {
 /** Runs on the device of whoever opened the PDF. */
 export class PageSender {
   private jobs: Job[] = [];
+  /** The page being sent right now. */
+  private current: Job | null = null;
   private pictures = new Map<number, Promise<Picture>>();
   private working = false;
   private closed = false;
@@ -51,15 +50,28 @@ export class PageSender {
   }
 
   asked(from: string, page: number, soon: boolean) {
+    if (!soon) this.forgetOtherPages(from, page);
+    if (this.current?.page === page && this.current.to.has(from)) return;
+    const askedAt = performance.now();
     // A page someone is looking at goes before pages others only prepare.
     const waiting = this.jobs.find((job) => job.page === page);
     if (waiting) {
       waiting.to.add(from);
       waiting.soon &&= soon;
+      waiting.askedAt = askedAt;
     } else {
-      this.jobs.push({ page, to: new Set([from]), soon });
+      this.jobs.push({ page, to: new Set([from]), soon, askedAt });
     }
     if (!this.working) void this.work();
+  }
+
+  /** This person looks at another page now, so the ones they passed on the way are not needed any more. */
+  private forgetOtherPages(from: string, page: number) {
+    for (const job of this.jobs) {
+      if (job.page !== page) job.to.delete(from);
+    }
+    if (this.current && this.current.page !== page) this.current.to.delete(from);
+    this.jobs = this.jobs.filter((job) => job.to.size > 0);
   }
 
   private async work() {
@@ -69,11 +81,13 @@ export class PageSender {
     while (this.jobs.length > 0 && !this.closed) {
       const urgent = this.jobs.findIndex((job) => !job.soon);
       const [job] = this.jobs.splice(Math.max(0, urgent), 1);
+      this.current = job;
       try {
         await this.deliver(job);
       } catch (error) {
         console.warn('Could not share page', job.page + 1, error);
       }
+      this.current = null;
     }
     this.working = false;
   }
@@ -84,13 +98,17 @@ export class PageSender {
     const { page } = job;
     // The text is tiny and arrives at once, so people can start before the picture is there.
     this.send(receivers(), { type: 'text', book, page, text: packPageText(await this.pages.text(page)) });
+    const calmLeft = calmTime - (performance.now() - job.askedAt);
+    if (calmLeft > 0) await wait(calmLeft);
+    if (receivers().length === 0) return;
     const { format, parts } = await this.picture(page);
     let allowance = partLength * 4;
     let before = performance.now();
     for (let part = 0; part < parts.length; part += 1) {
       const to = receivers();
       if (this.closed || to.length === 0) return;
-      const cost = parts[part].length * to.length;
+      // With a big crowd, one part alone is more than a second's share.
+      const cost = Math.min(parts[part].length * to.length, bytesPerSecond);
       while (allowance < cost) {
         await wait(30);
         const now = performance.now();
@@ -154,7 +172,9 @@ const mostKept = 40;
 /** Runs on everyone else's device. Pages live in memory only and disappear with the app. */
 export class RemotePages {
   private pages = new Map<number, RemotePage>();
-  private watched = new Set<number>();
+  /** The page on screen, and the one to prepare after it. */
+  private page = -1;
+  private next: number | null = null;
   private timer: ReturnType<typeof setInterval>;
   private book: string;
   private ask: (message: { type: 'want'; book: string; page: number; soon: boolean }) => void;
@@ -177,36 +197,52 @@ export class RemotePages {
 
   /** Tells the sender which page is on screen, and which one to prepare after it. */
   watch(page: number, next: number | null) {
-    this.watched = new Set(next === null ? [page] : [page, next]);
-    this.request(page, false);
-    if (next !== null) this.request(next, true);
+    const hasTurned = page !== this.page;
+    const before = [this.page, this.next];
+    this.page = page;
+    this.next = next;
+    for (const one of before) {
+      // The sender drops pages nobody looks at any more. Coming back to one means asking again.
+      const left = one !== null && !this.isWatched(one) ? this.pages.get(one) : undefined;
+      if (left) left.askedAt = 0;
+    }
+    this.request(page, false, hasTurned);
+    if (next !== null) this.request(next, true, hasTurned);
   }
 
-  private request(page: number, soon: boolean) {
+  private isWatched(page: number) {
+    return page === this.page || page === this.next;
+  }
+
+  private request(page: number, soon: boolean, hasTurned = false) {
     const entry = this.entry(page);
-    const isWaiting = performance.now() - entry.askedAt < 8000;
-    if (entry.picture.settled || (entry.askedAt > 0 && isWaiting)) return;
+    const isExpected = entry.askedAt > 0 && performance.now() - entry.askedAt < 8000;
+    const isArriving = isExpected && entry.received > 0;
+    // After a page turn the sender must hear about it, unless this very page is already on its way.
+    if (entry.picture.settled || isArriving || (isExpected && !hasTurned)) return;
     entry.askedAt = performance.now();
     this.ask({ type: 'want', book: this.book, page, soon });
   }
 
   private askAgain() {
-    for (const page of this.watched) this.request(page, false);
+    if (this.page >= 0) this.request(this.page, false);
+    if (this.next !== null) this.request(this.next, true);
   }
 
   /** The person with the book is back, so ask at once instead of waiting. */
   askNow() {
-    for (const page of this.watched) {
-      this.entry(page).askedAt = 0;
-      this.request(page, false);
+    for (const page of [this.page, this.next]) {
+      const entry = page === null ? undefined : this.pages.get(page);
+      if (entry) entry.askedAt = 0;
     }
+    this.askAgain();
   }
 
   receive(message: Extract<Message, { type: 'text' | 'picture' }>) {
     const entry = this.pages.get(message.page);
     // Only pages this app asked for are accepted.
     if (!entry || message.book !== this.book) return;
-    entry.askedAt = performance.now();
+    if (this.isWatched(message.page)) entry.askedAt = performance.now();
     if (message.type === 'text') {
       entry.text.resolve(message.text);
       return;
@@ -239,7 +275,7 @@ export class RemotePages {
   private forgetOldPages() {
     for (const [page, entry] of this.pages) {
       if (this.pages.size <= mostKept) return;
-      if (this.watched.has(page)) continue;
+      if (this.isWatched(page)) continue;
       if (entry.address) URL.revokeObjectURL(entry.address);
       this.pages.delete(page);
     }

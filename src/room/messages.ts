@@ -7,7 +7,6 @@ export type SharedBook = {
   id: string;
   key: string;
   title: string;
-  author: string;
   pageCount: number;
   /** Size of a usual page, in points. */
   width: number;
@@ -25,6 +24,8 @@ export type Table = {
   holder: string;
   /** Whose turn it is to read aloud. Everyone follows this person. */
   reader: string;
+  /** The page the room is on. It stays when the turn moves on, so whoever gets the turn continues from here. */
+  page: number;
 };
 
 /** Where one person is. */
@@ -55,6 +56,7 @@ export type Message =
 
 export const inkCount = 8;
 export const mostPages = 20_000;
+export const longestTitle = 300;
 
 type Loose = Record<string, unknown>;
 
@@ -74,11 +76,11 @@ function readChapters(value: unknown): Chapter[] {
 
 function readBook(value: unknown): SharedBook | null {
   if (!isObject(value)) return null;
-  const { id, key, title, author, pageCount, width, height, free } = value;
-  if (!isText(id, 60) || !isText(key, 200) || !isText(title, 400) || !isText(author, 400)) return null;
+  const { id, key, title, pageCount, width, height, free } = value;
+  if (!isText(id, 60) || !isText(key, 200) || !isText(title, longestTitle)) return null;
   if (!isCount(pageCount, mostPages) || pageCount === 0 || !isSize(width) || !isSize(height)) return null;
   if (free !== null && !isText(free, 40)) return null;
-  return { id, key, title, author, pageCount, width, height, free, chapters: readChapters(value.chapters) };
+  return { id, key, title, pageCount, width, height, free, chapters: readChapters(value.chapters) };
 }
 
 function readMark(value: unknown): Mark | null {
@@ -104,11 +106,11 @@ export function readMessage(data: unknown): Message | null {
     }
     case 'table': {
       if (!isObject(data.table)) return null;
-      const { turn, holder, reader } = data.table;
+      const { turn, holder, reader, page } = data.table;
       const book = data.table.book === null ? null : readBook(data.table.book);
       if (data.table.book !== null && !book) return null;
-      if (!isCount(turn, 1e9) || !isText(holder, 200) || !isText(reader, 200)) return null;
-      return { type: 'table', table: { turn, book, holder, reader } };
+      if (!isCount(turn, 1e9) || !isText(holder, 200) || !isText(reader, 200) || !isCount(page, mostPages)) return null;
+      return { type: 'table', table: { turn, book, holder, reader, page } };
     }
     case 'want':
       if (!isText(data.book, 60) || !isCount(data.page, mostPages)) return null;
@@ -157,11 +159,11 @@ export function newerTable(current: Table | null, arrived: Table): Table {
   return arrivedName < currentName ? arrived : current;
 }
 
-/** Who has the turn right now. If the reader left, it goes back to whoever opened the book. */
-export function currentReader(table: Table | null, present: string[]): string | null {
+/** Who has the turn, out of everyone reading the book. If the reader left, it goes to whoever opened the book. */
+export function currentReader(table: Table | null, reading: string[]): string | null {
   if (!table?.book) return null;
-  if (present.includes(table.reader)) return table.reader;
-  if (present.includes(table.holder)) return table.holder;
+  if (reading.includes(table.reader)) return table.reader;
+  if (reading.includes(table.holder)) return table.holder;
   return null;
 }
 

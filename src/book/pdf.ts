@@ -1,9 +1,10 @@
 import type { PDFDocumentProxy, PDFPageProxy } from 'pdfjs-dist';
+import { mostPages } from '../room/messages.ts';
 import { buildPageText, type PageText, type TextPiece } from './pageText.ts';
 
 export type Chapter = { title: string; page: number; depth: number };
 
-export type PdfProblem = 'password' | 'damaged' | 'empty';
+export type PdfProblem = 'password' | 'damaged' | 'empty' | 'too long';
 
 export class PdfError extends Error {
   problem: PdfProblem;
@@ -79,6 +80,7 @@ export class Pdf {
     try {
       const document = await task.promise;
       if (document.numPages < 1) throw new PdfError('empty');
+      if (document.numPages > mostPages) throw new PdfError('too long');
       return new Pdf(document);
     } catch (error) {
       void task.destroy();
@@ -175,13 +177,11 @@ export class Pdf {
     return { width, height };
   }
 
-  async titleAndAuthor(): Promise<{ title: string; author: string }> {
+  /** The title written inside the file, which is often empty or useless. */
+  async title(): Promise<string> {
     const { info } = await this.document.getMetadata().catch(() => ({ info: {} }));
-    const read = (key: string) => {
-      const value = (info as Record<string, unknown>)[key];
-      return typeof value === 'string' ? value.trim() : '';
-    };
-    return { title: read('Title'), author: read('Author') };
+    const title = (info as Record<string, unknown>).Title;
+    return typeof title === 'string' ? title.trim() : '';
   }
 
   async chapters(): Promise<Chapter[]> {

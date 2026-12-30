@@ -1,26 +1,50 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
+import { stopOpening } from '../room/together.ts';
 import { set, useApp } from '../state.ts';
 
-function Card({ onClose, children }: { onClose: () => void; children: ReactNode }) {
-  const card = useRef<HTMLDivElement>(null);
-  useEffect(() => {
+type ModalProps = { className: string; onClose: () => void; onClick?: (event: MouseEvent) => void; children: ReactNode };
+
+/** Stands in front of everything else. The browser keeps the keyboard inside, and Escape closes it. */
+function Modal({ className, onClose, onClick, children }: ModalProps) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  useLayoutEffect(() => {
     const before = document.activeElement as HTMLElement | null;
-    card.current?.querySelector<HTMLElement>('input, button')?.focus({ preventScroll: true });
+    dialog.current?.showModal();
     return () => before?.focus?.({ preventScroll: true });
   }, []);
   return (
-    <div
-      className="question-back"
-      onClick={(event) => event.target === event.currentTarget && onClose()}
-      onKeyDown={(event) => {
-        event.stopPropagation();
-        if (event.key === 'Escape') onClose();
-      }}
+    <dialog
+      ref={dialog}
+      className={className}
+      onClose={onClose}
+      onClick={onClick}
+      // The page behind must not turn while someone answers.
+      onKeyDown={(event) => event.stopPropagation()}
     >
-      <div className="question" role="dialog" aria-modal="true" ref={card}>
-        {children}
-      </div>
-    </div>
+      {children}
+    </dialog>
+  );
+}
+
+function Card({ onClose, children }: { onClose: () => void; children: ReactNode }) {
+  return (
+    <Modal className="question-back" onClose={onClose} onClick={(event) => event.target === event.currentTarget && onClose()}>
+      <div className="question">{children}</div>
+    </Modal>
+  );
+}
+
+export function OpeningCover() {
+  const opening = useApp((state) => state.opening);
+  if (!opening) return null;
+  return (
+    <Modal className="opening" onClose={stopOpening}>
+      <span className="opening-line" />
+      <p>Opening {opening}</p>
+      <button className="quiet" onClick={stopOpening}>
+        Cancel
+      </button>
+    </Modal>
   );
 }
 
@@ -72,13 +96,18 @@ export function SwapCard() {
   return (
     <Card onClose={() => question.answer(null)}>
       <h2>Open {question.title}?</h2>
-      <p>The room is reading {question.current} now.</p>
+      <p>
+        The room is reading {question.current} now.
+        {!question.canReadAlone && ' That PDF is on your device, so the others can’t read on without you.'}
+      </p>
       <div className="question-choices">
-        <button className="primary" onClick={() => question.answer('me')}>
-          Only for me
-        </button>
-        {question.canSwap && (
-          <button className="quiet" onClick={() => question.answer('everyone')}>
+        {question.canReadAlone && (
+          <button className="primary" onClick={() => question.answer('alone')}>
+            Only for me
+          </button>
+        )}
+        {question.canShare && (
+          <button className={question.canReadAlone ? 'quiet' : 'primary'} onClick={() => question.answer('share')}>
             For everyone, instead of {question.current}
           </button>
         )}

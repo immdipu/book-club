@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Home } from './home/Home.tsx';
 import { Notice } from './ui/Notice.tsx';
-import { PasswordCard, StopCard, SwapCard } from './ui/Questions.tsx';
+import { OpeningCover, PasswordCard, StopCard, SwapCard } from './ui/Questions.tsx';
 import { Reader } from './reader/Reader.tsx';
 import { openFile } from './reading.ts';
 import { startReading } from './room/together.ts';
@@ -11,7 +11,6 @@ export function App() {
   const hasBook = useApp((state) => state.book !== null);
   const theme = useApp((state) => state.look.theme);
   const minimized = useApp((state) => state.minimized);
-  const opening = useApp((state) => state.opening);
   const isDropping = useDroppedFiles();
 
   useEffect(() => {
@@ -21,13 +20,8 @@ export function App() {
   return (
     <div className={minimized ? 'app minimized' : 'app'}>
       {hasBook ? <Reader /> : <Home />}
-      {opening && (
-        <div className="opening" role="status">
-          <span className="opening-line" />
-          Opening {opening}
-        </div>
-      )}
       {isDropping && <div className="drop-here">Drop the PDF to open it</div>}
+      <OpeningCover />
       <PasswordCard />
       <SwapCard />
       <StopCard />
@@ -52,7 +46,7 @@ function useDroppedFiles() {
       event.preventDefault();
       setDropping(false);
       const file = event.dataTransfer?.files[0];
-      if (file) void startReading(() => openFile(file));
+      if (file) void startReading((signal) => openFile(file, signal));
     };
     window.addEventListener('dragover', over);
     window.addEventListener('drop', drop);

@@ -17,10 +17,11 @@ export function Reader() {
   const sheet = useApp((state) => state.sheet);
   const minimized = useApp((state) => state.minimized);
   const view = useApp((state) => state.look.view);
+  const book = useApp((state) => state.book);
   const page = useApp((state) => state.page);
   const hasTurns = useApp(showsTurns);
   useKeys();
-  useEffect(watchPages, [page]);
+  useEffect(watchPages, [book, page]);
 
   return (
     <div className={`reader ${bars && !minimized ? 'bars-on' : 'bars-off'} view-${view} ${hasTurns ? 'with-turns' : ''}`}>
@@ -52,9 +53,14 @@ function useKeys() {
   useEffect(() => {
     const press = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement;
-      if (target.closest('input, textarea') || event.metaKey || event.ctrlKey || event.altKey) return;
       const { page, book, sheet, asked, held } = get();
-      if (!book) return;
+      if (!book || event.metaKey || event.ctrlKey || event.altKey) return;
+      if (event.key === 'Escape') {
+        if (sheet || asked || held) set({ sheet: null, asked: null, held: null });
+        return;
+      }
+      // While someone types or chooses from a list, the other keys belong to that.
+      if (target.closest('input, textarea, select')) return;
       const isButton = target.closest('button') !== null;
       switch (event.key) {
         case 'ArrowRight':
@@ -80,9 +86,6 @@ function useKeys() {
           break;
         case 'End':
           turnTo(book.pageCount - 1);
-          break;
-        case 'Escape':
-          if (sheet || asked || held) set({ sheet: null, asked: null, held: null });
           break;
         default:
           return;

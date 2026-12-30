@@ -1,29 +1,23 @@
 import { Hand } from 'lucide-react';
-import { currentReader } from '../room/messages.ts';
-import { companions, followReader, isBookGone, leaveBook, mayTakeTurn, passTo, takeTurn, toggleHand } from '../room/together.ts';
+import { goToRoom, leaveBook, passTo, takeTurn, toggleHand } from '../room/together.ts';
+import { companions, isBookGone, isMyTurn, mayTakeTurn, readerOf } from '../room/who.ts';
 import { set, useApp, type State } from '../state.ts';
 import { Avatar, inkOf, Name } from '../ui/Profile.tsx';
-
-const readerOf = (state: State) =>
-  currentReader(
-    state.table,
-    state.people.map((person) => person.id),
-  );
 
 /** Taking turns only matters once somebody else is in the book. */
 export function showsTurns(state: State): boolean {
   if (!state.together || !state.me) return false;
-  return companions(state).length > 0 || readerOf(state) !== state.me.id;
+  return companions(state).length > 0 || isBookGone(state);
 }
 
 /** Says whose turn it is to read aloud, and offers the one thing you can do about it. */
 export function TurnBar() {
   const isShown = useApp(showsTurns);
   const reader = useApp(readerOf);
-  const others = useApp((state) => state.others);
   const me = useApp((state) => state.me);
   const following = useApp((state) => state.following);
   const page = useApp((state) => state.page);
+  const roomPage = useApp((state) => state.table?.page ?? 0);
   const isGone = useApp(isBookGone);
 
   if (!isShown || !me) return null;
@@ -48,14 +42,13 @@ export function TurnBar() {
       </div>
     );
   }
-  const readerPage = others[reader]?.page;
-  const isAway = !following && readerPage !== undefined && readerPage !== page;
+  const isAway = !following && roomPage !== page;
   return (
     <div className={isAway ? 'turn-bar away' : 'turn-bar'}>
       <Avatar id={reader} size={36} />
       <span className="turn-text">
         <Name id={reader} width={150} />
-        <span className="turn-note">{isAway ? `On page ${readerPage + 1}` : 'Reading aloud'}</span>
+        <span className="turn-note">{isAway ? `On page ${roomPage + 1}` : 'Reading aloud'}</span>
       </span>
       <ListenerButton isAway={isAway} />
     </div>
@@ -68,7 +61,7 @@ function ListenerButton({ isAway }: { isAway: boolean }) {
   const handUp = useApp((state) => state.handUp);
   if (isAway) {
     return (
-      <button className="solid" onClick={followReader}>
+      <button className="solid" onClick={goToRoom}>
         Go there
       </button>
     );
@@ -114,7 +107,7 @@ function MyTurn({ id }: { id: string }) {
 
 /** In Free4Talk's small floating window there is only room for the most important news. */
 export function SmallTurnBar() {
-  const isMine = useApp((state) => showsTurns(state) && readerOf(state) === state.me?.id);
+  const isMine = useApp((state) => showsTurns(state) && isMyTurn(state));
   const ink = useApp((state) => state.ink);
   if (!isMine) return null;
   return (

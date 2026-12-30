@@ -68,8 +68,8 @@ export function ContentsSheet() {
 
       {isAsking ? (
         <div className="list" aria-live="polite">
-          {hits.map((hit) => (
-            <button key={`${hit.page}-${hit.from}`} onClick={() => goToWords(hit)}>
+          {hits.map((hit, index) => (
+            <button key={index} onClick={() => goToWords(hit)}>
               <span>
                 {hit.before} <mark>{hit.match}</mark> {hit.after}
               </span>

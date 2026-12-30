@@ -1,14 +1,15 @@
 import { ChevronDown, Highlighter, Volume2, X } from 'lucide-react';
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
 import { isCutByLineEnd, textBetween, wholeWord, type PageText } from '../book/pageText.ts';
-import { pageText, rememberWord } from '../reading.ts';
+import { rememberWord } from '../reading.ts';
 import { addMark, removeMark, showFinger } from '../room/together.ts';
-import { set, useApp } from '../state.ts';
+import { set, useApp, type OpenBook } from '../state.ts';
 import { DictionaryOffline, lookUp, translate, type Entry } from '../words/dictionary.ts';
 import { chooseLanguage, guessLanguage, languages, myLanguage } from '../words/languages.ts';
 import { canSpeak, speak } from '../words/speech.ts';
 import { cleanWord, type Meaning } from '../words/wikitext.ts';
 import { Avatar } from '../ui/Profile.tsx';
+import { usePageText } from './usePageText.ts';
 
 /** Finds a place for the card that leaves the word itself visible. */
 function usePlace() {
@@ -43,21 +44,15 @@ type Answer = Entry | 'none' | 'offline' | null;
 export function WordCard() {
   const asked = useApp((state) => state.asked);
   const book = useApp((state) => state.book);
-  const [text, setText] = useState<PageText | null>(null);
+  if (!asked || !book) return null;
+  return <AskedWord key={`${asked.page}-${asked.word}`} book={book} page={asked.page} index={asked.word} />;
+}
 
-  useEffect(() => {
-    if (!asked || !book) return setText(null);
-    let isCurrent = true;
-    void pageText(book, asked.page).then((loaded) => isCurrent && setText(loaded));
-    return () => {
-      isCurrent = false;
-    };
-  }, [asked, book]);
-
-  if (!asked || !text || !text.words[asked.word]) return null;
-  const word = cleanWord(wholeWord(text.words, asked.word));
-  if (!word) return null;
-  return <Meaning key={`${asked.page}-${asked.word}`} word={word} page={asked.page} index={asked.word} text={text} />;
+function AskedWord({ book, page, index }: { book: OpenBook; page: number; index: number }) {
+  const text = usePageText(book, page);
+  const word = text?.words[index] ? cleanWord(wholeWord(text.words, index)) : '';
+  if (!text || !word) return null;
+  return <Meaning word={word} page={page} index={index} text={text} />;
 }
 
 function Meaning({ word, page, index, text }: { word: string; page: number; index: number; text: PageText }) {

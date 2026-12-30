@@ -8,7 +8,6 @@ import type { RemotePages } from './room/pageSharing.ts';
 export type OpenBook = {
   key: string;
   title: string;
-  author: string;
   pageCount: number;
   /** Size of a usual page, in points. */
   width: number;
@@ -33,7 +32,13 @@ export type Notice = { text: string; person?: string; undo?: () => void; key: nu
 
 export type PasswordQuestion = { title: string; wrong: boolean; answer: (password: string | null) => void };
 
-export type SwapQuestion = { title: string; current: string; canSwap: boolean; answer: (choice: 'everyone' | 'me' | null) => void };
+export type SwapQuestion = {
+  title: string;
+  current: string;
+  canShare: boolean;
+  canReadAlone: boolean;
+  answer: (choice: 'share' | 'alone' | null) => void;
+};
 
 /** Words on one page. */
 export type Place = { page: number; from: number; to: number };
@@ -55,6 +60,8 @@ export type State = {
   book: OpenBook | null;
   opening: string | null;
   together: boolean;
+  /** I joined a book others were reading. My own saved place stays when it is further on. */
+  isGuest: boolean;
   page: number;
   following: boolean;
   handUp: boolean;
@@ -104,6 +111,7 @@ export const useApp = create<State>()(() => ({
   book: null,
   opening: null,
   together: false,
+  isGuest: false,
   page: 0,
   following: true,
   handUp: false,

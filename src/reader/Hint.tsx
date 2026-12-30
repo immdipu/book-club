@@ -2,7 +2,7 @@ import { X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { readSetting, saveSetting } from '../book/library.ts';
 import { isReadable, letterSize, type PageText } from '../book/pageText.ts';
-import { isMyTurn } from '../room/together.ts';
+import { isMyTurn } from '../room/who.ts';
 import { changeLook, useApp } from '../state.ts';
 import { usePageText } from './usePageText.ts';
 
@@ -21,7 +21,7 @@ export function Hint() {
   const held = useApp((state) => state.held !== null);
   const isBusy = useApp((state) => state.sheet !== null || state.notice !== null);
   const together = useApp((state) => state.together && state.people.length > 1);
-  const isLed = useApp((state) => state.together && state.following && !isMyTurn());
+  const isLed = useApp((state) => state.together && state.following && !isMyTurn(state));
   const text = usePageText(book, page);
   const isSmall = useSmallLetters(text);
   const [seen, setSeen] = useState(readSeen);

@@ -1751,13 +1751,23 @@ iframe {
 .drop-here,
 .opening {
   position: absolute;
-  z-index: 30;
   inset: 0;
   display: grid;
   place-items: center;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
   padding: 18px;
+  border: 0;
   background: rgba(var(--shade), 0.45);
+  color: inherit;
   animation: appear 160ms ease-out;
+}
+/* The dialogs bring their own shade. */
+.question-back::backdrop,
+.opening::backdrop {
+  background: none;
 }
 .question {
   width: 100%;

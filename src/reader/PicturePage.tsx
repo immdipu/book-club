@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { boxesFor, textBetween, wordAt, type PageText } from '../book/pageText.ts';
 import type { Finger } from '../room/messages.ts';
-import { isBookGone } from '../room/together.ts';
+import { isBookGone } from '../room/who.ts';
 import { get, useApp, type OpenBook } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 import { bringIntoView } from './bringIntoView.ts';

@@ -2,6 +2,7 @@
 // Needs Google Chrome. Run with: npm run test:room, or npm run test:built for the files that get published.
 import assert from 'node:assert/strict';
 import { spawn, type ChildProcess } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { after, before, describe, it } from 'node:test';
 import { chromium, type Browser, type BrowserContext, type Frame, type Page } from 'playwright-core';
@@ -39,14 +40,32 @@ const unfinished = new Set<Room>();
 
 type Sent = { from: string; to: string; type: string; size: number };
 
+/** The pretend room puts everyone in one browser. Real people have a shelf each. */
+function giveOwnShelf() {
+  const open = CacheStorage.prototype.open;
+  CacheStorage.prototype.open = function (name) {
+    return open.call(this, `${name}-${window.name}`);
+  };
+}
+
+function slowDownShelf() {
+  const open = CacheStorage.prototype.open;
+  CacheStorage.prototype.open = async function (name) {
+    await new Promise((resolve) => setTimeout(resolve, 700));
+    return open.call(this, name);
+  };
+}
+
 class Room {
   page: Page;
   problems: string[] = [];
   constructor(page: Page) {
     this.page = page;
   }
-  static async open(people: string, extra = '', context?: BrowserContext) {
+  static async open(people: string, extra = '', context?: BrowserContext, prepare?: () => void) {
     const page = await (context ?? browser).newPage();
+    await page.addInitScript(giveOwnShelf);
+    if (prepare) await page.addInitScript(prepare);
     await page.setViewportSize({ width: 1780, height: 800 });
     page.setDefaultTimeout(8000);
     const room = new Room(page);
@@ -68,9 +87,43 @@ class Room {
     await this.of(id).getByRole('button', { name: title }).first().click();
     await this.of(id).locator('.rail').waitFor();
   }
-  async key(id: string, key: string) {
+  async key(id: string, key: string, times = 1) {
     await this.of(id).evaluate(() => window.focus());
-    await this.of(id).locator('body').press(key);
+    for (let press = 0; press < times; press += 1) await this.of(id).locator('body').press(key);
+  }
+  /** Presses a button in the list of people. */
+  async inPeople(id: string, button: string) {
+    await this.of(id).getByRole('button', { name: 'People reading' }).click();
+    await this.of(id).locator('.sheet').getByRole('button', { name: button }).first().click();
+  }
+  async title(id: string) {
+    return (await this.of(id).locator('.top-bar h1').textContent()) ?? '';
+  }
+  hasTitle(id: string, title: string) {
+    return this.of(id).locator('.top-bar h1', { hasText: title }).waitFor();
+  }
+  /** Drops a PDF on the app, the way people drag one from their desktop. */
+  async dropFile(id: string, file: string) {
+    const content = readFileSync(join(pdfs, file)).toString('base64');
+    await this.of(id).evaluate(
+      ({ content, file }) => {
+        const bytes = Uint8Array.from(atob(content), (letter) => letter.charCodeAt(0));
+        const dataTransfer = new DataTransfer();
+        dataTransfer.items.add(new File([bytes], file, { type: 'application/pdf' }));
+        window.dispatchEvent(new DragEvent('drop', { dataTransfer, bubbles: true, cancelable: true }));
+      },
+      { content, file },
+    );
+  }
+  /** Opens a PDF in place of the room's book. The question only comes when others are reading already. */
+  async swapTo(id: string, file: string) {
+    const before = await this.title(id);
+    await this.dropFile(id, file);
+    const question = this.of(id).getByRole('button', { name: 'For everyone' });
+    const newTitle = this.of(id).locator('.top-bar h1', { hasNotText: before });
+    await question.or(newTitle).first().waitFor();
+    if ((await question.count()) > 0) await question.click();
+    await newTitle.waitFor();
   }
   /** Waits until this person's screen shows the page (counted from 1), and nothing of the next one. */
   async isOn(id: string, page: number) {
@@ -278,14 +331,12 @@ describe('a room', { concurrency: 5 }, () => {
     const room = await Room.open('ana,minh');
     await room.openFree('ana', 'The Happy Prince');
     await room.isOn('minh', 1);
-    await room.of('ana').getByRole('button', { name: 'People reading' }).click();
-    await room.of('ana').getByRole('button', { name: 'Read alone' }).click();
-    await room.of('minh').locator('.top-bar').waitFor();
-    for (const _ of [1, 2]) await room.key('minh', 'ArrowRight');
+    await room.inPeople('ana', 'Read alone');
+    await room.of('minh').getByText('It’s your turn to read').waitFor();
+    await room.key('minh', 'ArrowRight', 2);
     await room.isOn('minh', 3);
     await room.isOn('ana', 1);
-    await room.of('ana').getByRole('button', { name: 'People reading' }).click();
-    await room.of('ana').getByRole('button', { name: 'Read with the room' }).click();
+    await room.inPeople('ana', 'Read with the room');
     await room.isOn('ana', 3);
     await room.key('minh', 'ArrowRight');
     await room.isOn('ana', 4);
@@ -364,6 +415,229 @@ describe('a room', { concurrency: 5 }, () => {
     await room.key('minh', 'ArrowRight');
     await room.isOn('minh', 2);
     await room.isOn('ana', 1);
+    await room.done();
+  });
+
+  it('starts a newcomer on the room’s page, and never moves the room to theirs', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.inPeople('ana', 'Choose');
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    await room.key('minh', 'ArrowRight', 11);
+    await room.isOn('yusuf', 12);
+    // Ana opened the book and Minh reads. Both leave, so the turn belongs to nobody.
+    await room.leave('ana');
+    await room.leave('minh');
+    await room.join('leo');
+    await room.of('yusuf').getByText('Nobody is reading aloud').waitFor();
+    await room.isOn('leo', 12);
+    await room.isOn('yusuf', 12);
+    await room.of('leo').getByRole('button', { name: 'I’ll read' }).click();
+    await room.key('leo', 'ArrowRight');
+    await room.isOn('yusuf', 13);
+    await room.done();
+  });
+
+  it('goes on from the same page when the reader drops out and returns', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.key('ana', 'ArrowRight', 6);
+    await room.isOn('yusuf', 7);
+    await room.leave('ana');
+    await room.of('minh').getByText('Nobody is reading aloud').waitFor();
+    await room.join('ana');
+    await room.isOn('ana', 7);
+    await room.of('ana').locator('.turn-bar.mine').waitFor();
+    await room.isOn('minh', 7);
+    await room.key('ana', 'ArrowRight');
+    await room.isOn('minh', 8);
+    await room.done();
+  });
+
+  it('lets the turn go on from the room’s page, wherever the next reader was', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.key('ana', 'ArrowRight', 2);
+    await room.isOn('minh', 3);
+    await room.key('minh', 'ArrowRight', 5);
+    await room.isOn('minh', 8);
+    await room.inPeople('ana', 'Choose');
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    await room.isOn('minh', 3);
+    await room.isOn('yusuf', 3);
+    await room.isOn('ana', 3);
+    // Ana looks ahead. When Minh goes, the turn falls back to Ana, on the room's page.
+    await room.key('ana', 'ArrowRight', 4);
+    await room.isOn('ana', 7);
+    await room.leave('minh');
+    await room.of('ana').getByText('The reader left. It’s your turn to read.').waitFor();
+    await room.isOn('ana', 3);
+    await room.isOn('yusuf', 3);
+    await room.done();
+  });
+
+  it('never waits for a reader who is not in the book', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.isOn('yusuf', 1);
+    // The turn moves on when the reader goes to the shelf.
+    await room.of('ana').getByRole('button', { name: 'Back to the books' }).click();
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    await room.key('minh', 'ArrowRight');
+    await room.isOn('yusuf', 2);
+    // Someone who is left alone needs no turns.
+    await room.leave('minh');
+    await room.of('yusuf').locator('.turn-bar').waitFor({ state: 'detached' });
+    await room.key('yusuf', 'ArrowRight');
+    await room.isOn('yusuf', 3);
+    await room.done();
+  });
+
+  it('shows the new PDF when one takes the place of another on the same page number', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFile('ana', 'two-columns.pdf');
+    await room.of('minh').locator(picture).waitFor();
+    await room.of('ana').getByRole('button', { name: 'Back to the books' }).click();
+    await room.of('ana').getByRole('button', { name: 'Stop for everyone' }).click();
+    await room.openFile('ana', 'languages.pdf');
+    await room.of('minh').locator(picture).waitFor();
+    // And once more, straight from one PDF to the next.
+    await room.swapTo('ana', 'arabic.pdf');
+    await room.hasTitle('minh', await room.title('ana'));
+    await room.of('minh').locator(picture).waitFor();
+    await room.done();
+  });
+
+  it('keeps everyone on the newest book when books change quickly', async () => {
+    const room = await Room.open('ana,minh,yusuf', '&delay=200');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    for (const file of ['two-columns.pdf', 'languages.pdf', 'arabic.pdf']) await room.swapTo('ana', file);
+    for (const id of ['minh', 'yusuf']) {
+      await room.hasTitle(id, await room.title('ana'));
+      await room.of(id).locator(picture).waitFor();
+    }
+    await room.done();
+  });
+
+  it('does not offer to read alone while the others need my PDF', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFile('ana', 'two-columns.pdf');
+    await room.of('minh').locator(picture).waitFor();
+    await room.dropFile('ana', 'languages.pdf');
+    await room.of('ana').getByText('the others can’t read on without you').waitFor();
+    assert.equal(await room.of('ana').getByRole('button', { name: 'Only for me' }).count(), 0);
+    await room.of('ana').getByRole('button', { name: 'Cancel' }).click();
+    await room.key('ana', 'ArrowRight');
+    await room.isOn('minh', 2);
+    await room.of('minh').locator(picture).waitFor();
+    await room.done();
+  });
+
+  it('stops opening a book when the person cancels', async () => {
+    const room = await Room.open('ana,minh');
+    await room.page.route('**/books/*.pdf', async (route) => {
+      await room.page.waitForTimeout(1500);
+      await route.continue().catch(() => {});
+    });
+    await room.of('ana').getByRole('button', { name: 'The Happy Prince' }).first().click();
+    await room.of('ana').getByText('Opening The Happy Prince').waitFor();
+    await room.of('ana').getByRole('button', { name: 'Cancel' }).click();
+    await room.of('ana').getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
+    await room.of('ana').getByRole('button', { name: 'Aesop’s Fables' }).first().click();
+    await room.of('ana').getByText('Opening Aesop').waitFor();
+    await room.key('ana', 'Escape');
+    await room.page.waitForTimeout(2500);
+    assert.equal(await room.of('ana').locator('.rail').count(), 0, 'a book that comes late stays closed');
+    assert.equal(await room.of('minh').locator('.rail').count(), 0);
+    await room.done();
+  });
+
+  it('waits for the shelf before a book opens, so highlights are never lost', async () => {
+    const context = await browser.newContext();
+    const first = await Room.open('ana', '', context);
+    await first.openFree('ana', 'The Happy Prince');
+    await first.key('ana', 'ArrowRight', 3);
+    await first.isOn('ana', 4);
+    await first.drag('ana', [0.15, 0.3], [0.5, 0.34]);
+    await first.of('ana').getByRole('button', { name: 'Keep highlight' }).click();
+    await first.of('ana').locator('.stroke.kept').first().waitFor();
+    await first.page.waitForTimeout(500);
+    await first.done();
+
+    const again = await Room.open('ana', '', context, slowDownShelf);
+    await again.of('ana').getByRole('button', { name: 'The Happy Prince' }).last().click();
+    await again.isOn('ana', 4);
+    await again.of('ana').locator('.stroke.kept').first().waitFor();
+    await again.done();
+    await context.close();
+  });
+
+  it('keeps my own place when I join others on an earlier page', async () => {
+    const context = await browser.newContext();
+    const alone = await Room.open('minh', '', context);
+    await alone.openFree('minh', 'The Happy Prince');
+    await alone.key('minh', 'ArrowRight', 9);
+    await alone.isOn('minh', 10);
+    await alone.page.waitForTimeout(600);
+    await alone.done();
+
+    const room = await Room.open('ana,minh', '', context);
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.key('ana', 'ArrowRight', 2);
+    await room.isOn('minh', 3);
+    await room.of('minh').getByRole('button', { name: 'Back to the books' }).click();
+    await room.of('minh').locator('.book-slot').getByText('Page 10 of').waitFor();
+    await room.done();
+    await context.close();
+  });
+
+  it('lets only the person who made a highlight take it away', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.key('ana', 'ArrowRight', 3);
+    await room.isOn('minh', 4);
+    await room.drag('ana', [0.15, 0.3], [0.5, 0.34]);
+    await room.of('ana').getByRole('button', { name: 'Keep highlight' }).click();
+    await room.of('minh').locator('.stroke.kept').first().waitFor();
+    if (!builtApp) {
+      await room.of('minh').evaluate(async () => {
+        const { table, marks } = (await import('/src/state.ts' as string)).get();
+        const data = { type: 'unmark', book: table.book.id, id: marks[0].id };
+        window.parent.postMessage({ cmd: 'MESSAGE', protocol: 'TCP', to: 'ana', data }, '*');
+      });
+      await room.page.waitForTimeout(300);
+      assert.ok((await room.of('ana').locator('.stroke.kept').count()) > 0);
+    }
+    await room.of('ana').getByRole('button', { name: 'Contents' }).click();
+    await room.of('ana').locator('.choice').getByRole('button', { name: 'Highlights' }).click();
+    await room.of('ana').getByRole('button', { name: 'Remove this highlight' }).click();
+    await room.of('minh').locator('.stroke.kept').first().waitFor({ state: 'detached' });
+    await room.done();
+  });
+
+  it('keeps the keyboard inside a question', async () => {
+    const room = await Room.open('ana');
+    const ana = room.of('ana');
+    await room.openFile('ana', 'locked.pdf');
+    const password = ana.getByLabel('Password of the PDF');
+    for (const key of ['Tab', 'Shift+Tab']) {
+      await password.focus();
+      for (const _ of [1, 2, 3, 4]) {
+        await room.page.keyboard.press(key);
+        const isBehind = await ana.evaluate(() => Boolean(document.activeElement?.closest('main')));
+        assert.equal(isBehind, false, `${key} reached the page behind the question`);
+      }
+    }
+    await password.focus();
+    await room.page.keyboard.press('Escape');
+    await ana.getByText('This PDF is locked').waitFor({ state: 'detached' });
     await room.done();
   });
 

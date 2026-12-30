@@ -4,7 +4,8 @@ import { useShallow } from 'zustand/react/shallow';
 import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
 import type { SavedBook } from '../book/library.ts';
 import { forgetBook, openFile, openFree, openSaved } from '../reading.ts';
-import { canJoin, companions, joinTable, startReading } from '../room/together.ts';
+import { joinTable, startReading } from '../room/together.ts';
+import { canJoin, companions } from '../room/who.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 
@@ -46,7 +47,7 @@ export function Home() {
         )}
         <Shelf title="Free books">
           {freeBooks.map((book) => (
-            <button key={book.id} className="book" onClick={() => void startReading(() => openFree(book.id))}>
+            <button key={book.id} className="book" onClick={() => void startReading((signal) => openFree(book.id, signal))}>
               <Cover src={freeBookCover(book.id)} title={book.title} cloth={book.cloth} />
               <span className="book-title">{book.title}</span>
               <span className="book-note">{book.level}</span>
@@ -74,7 +75,7 @@ function OpenButton({ isFirst }: { isFirst: boolean }) {
         onChange={(event) => {
           const file = event.target.files?.[0];
           event.target.value = '';
-          if (file) void startReading(() => openFile(file));
+          if (file) void startReading((signal) => openFile(file, signal));
         }}
       />
     </>
@@ -127,7 +128,7 @@ function SavedCover({ book }: { book: SavedBook }) {
   const progress = book.pageCount > 1 ? book.page / (book.pageCount - 1) : 1;
   return (
     <div className="book-slot">
-      <button className="book" onClick={() => void startReading(() => openSaved(book.key))}>
+      <button className="book" onClick={() => void startReading((signal) => openSaved(book.key, signal))}>
         <Cover src={book.cover} title={book.title} progress={progress} />
         <span className="book-title">{book.title}</span>
         <span className="book-note">

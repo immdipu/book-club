@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import { useShallow } from 'zustand/react/shallow';
-import { companions, turnTo } from '../room/together.ts';
+import { turnTo } from '../room/together.ts';
+import { companions } from '../room/who.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 import { spreadPins } from './railLayout.ts';

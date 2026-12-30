@@ -211,18 +211,29 @@ function usePinch(strip: React.RefObject<HTMLDivElement | null>) {
   useEffect(() => {
     const element = strip.current;
     if (!element) return;
-    let start: { distance: number; zoom: number; textSize: number; x: number; y: number } | null = null;
+    type Start = {
+      panel: HTMLElement | null;
+      paper: HTMLElement | null;
+      distance: number;
+      zoom: number;
+      textSize: number;
+      x: number;
+      y: number;
+    };
+    let start: Start | null = null;
     let scale = 1;
     const spread = (touches: TouchList) =>
       Math.hypot(touches[0].clientX - touches[1].clientX, touches[0].clientY - touches[1].clientY);
-    const paper = () => currentPanel?.querySelector<HTMLElement>('.paper') ?? null;
 
     const begin = (event: TouchEvent) => {
       if (event.touches.length !== 2) return;
       event.preventDefault();
       const { zoom, textSize } = get().look;
       const [one, two] = [event.touches[0], event.touches[1]];
+      const paper = currentPanel?.querySelector<HTMLElement>('.paper') ?? null;
       start = {
+        panel: currentPanel,
+        paper,
         distance: spread(event.touches),
         zoom,
         textSize,
@@ -230,11 +241,9 @@ function usePinch(strip: React.RefObject<HTMLDivElement | null>) {
         y: (one.clientY + two.clientY) / 2,
       };
       scale = 1;
-      const sheet = paper();
-      if (sheet) {
-        const box = sheet.getBoundingClientRect();
-        sheet.style.transformOrigin = `${start.x - box.left}px ${start.y - box.top}px`;
-      }
+      if (!paper) return;
+      const box = paper.getBoundingClientRect();
+      paper.style.transformOrigin = `${start.x - box.left}px ${start.y - box.top}px`;
     };
     const move = (event: TouchEvent) => {
       if (!start || event.touches.length !== 2) return;
@@ -245,24 +254,23 @@ function usePinch(strip: React.RefObject<HTMLDivElement | null>) {
         return;
       }
       scale = Math.min(4 / start.zoom, Math.max(0.9 / start.zoom, scale));
-      const sheet = paper();
-      if (sheet) sheet.style.transform = `scale(${scale})`;
+      if (start.paper) start.paper.style.transform = `scale(${scale})`;
     };
     const end = () => {
       if (!start) return;
-      const { x, y, zoom } = start;
+      const { panel, paper, x, y, zoom } = start;
       start = null;
-      const sheet = paper();
-      if (!sheet || !currentPanel || get().look.view === 'text') return;
-      const box = sheet.getBoundingClientRect();
+      if (!paper || !panel || get().look.view === 'text') return;
+      const box = paper.getBoundingClientRect();
       const across = (x - box.left) / box.width;
       const down = (y - box.top) / box.height;
-      sheet.style.transform = '';
+      paper.style.transform = '';
+      // The reader may have turned the page under my fingers.
+      if (panel !== currentPanel) return;
       changeZoom(zoom * scale);
-      const panel = currentPanel;
       // Keeps the spot between the two fingers in place after the page got its new size.
       requestAnimationFrame(() => {
-        const after = sheet.getBoundingClientRect();
+        const after = paper.getBoundingClientRect();
         panel.scrollLeft += after.left + across * after.width - x;
         panel.scrollTop += after.top + down * after.height - y;
       });
