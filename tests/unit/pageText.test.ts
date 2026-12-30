@@ -140,6 +140,9 @@ test('a vowel sign stays inside its Arabic word', () => {
   const gap = piece(' ', 45, 100, { ...loose, width: 0 });
   const text = page(piece('ﺎ', 40, 100, loose), sign, gap, piece('ﻲ', 45, 100, loose), piece('عال', 50, 100));
   assert.equal(text.words.map((word) => word.text).join('|'), 'عاليًا');
+  // The same when pdf.js says that the line ends after the sign.
+  const early = page({ ...sign, endsLine: true }, piece('ﺎ', 40, 100, loose), piece('ﻲ', 45, 100, loose), piece('عال', 50, 100));
+  assert.equal(early.words.map((word) => word.text).join('|'), 'عاليًا');
 });
 
 test('an English name inside Arabic stays in order', () => {

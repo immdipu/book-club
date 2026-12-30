@@ -193,7 +193,8 @@ export function buildPageText(
       lineBaseline = run.baseline;
       lines[lines.length - 1].push(run);
     }
-    if (piece.endsLine) {
+    // pdf.js can put a vowel sign at the end of the line before its own.
+    if (piece.endsLine && !/^\p{M}+$/u.test(piece.str)) {
       lines.push([]);
       lineBaseline = null;
     }
