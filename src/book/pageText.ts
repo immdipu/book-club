@@ -93,6 +93,8 @@ function cleanLetters(text: string): string {
       const place = radicals.indexOf(letter);
       return place % 2 === 0 ? radicals[place + 1] : letter;
     })
+    // Some Mac fonts give the space a number of its own.
+    .replace(/[\u0001-\u001F]/g, ' ')
     .replaceAll('\u0000', unknownLetter);
 }
 
@@ -117,6 +119,14 @@ function readRun(piece: TextPiece): Run {
   const size = Math.hypot(c, d);
   return { text: cleanLetters(piece.str), start: 0, left, width: piece.width, size, baseline, font: piece.font, direction };
 }
+
+const brackets = '()[]{}«»';
+/** "(" becomes ")", and the other way round. */
+const turnBrackets = (text: string) =>
+  text.replace(/[()[\]{}«»]/g, (sign) => {
+    const place = brackets.indexOf(sign);
+    return brackets[place % 2 === 0 ? place + 1 : place - 1];
+  });
 
 /** Puts the pieces of one line in the order a person reads them. Some PDFs store Arabic letter by letter, backwards. */
 function inReadingOrder(runs: Run[], pageGoesLeft: boolean): Run[] {
@@ -143,10 +153,16 @@ function inReadingOrder(runs: Run[], pageGoesLeft: boolean): Run[] {
     return result;
   };
   // Moving about to place letters makes pdf.js report spaces that are not there.
-  const real = runs.filter((run) => run.width > 0 || run.text.trim() !== '');
+  const real = runs.filter((run) => run.width > run.size * 0.05 || run.text.trim() !== '');
   const fromLeft = real.sort((one, two) => middleOf(one) - middleOf(two));
   const wholeLine = runs.map((run) => run.text).join('');
-  if (pageGoesLeft || isRightToLeft(wholeLine)) return flip(fromLeft.reverse(), (run) => run.direction === 'right');
+  if (pageGoesLeft || isRightToLeft(wholeLine)) {
+    // PDFs name a bracket by its shape, and in Arabic the shape "(" closes.
+    for (const run of real) {
+      if (run.direction !== 'right') run.text = turnBrackets(run.text);
+    }
+    return flip(fromLeft.reverse(), (run) => run.direction === 'right');
+  }
   return flip(fromLeft, (run) => run.direction === 'left');
 }
 
@@ -168,6 +184,10 @@ export function buildPageText(
     const isInvisibleSign = piece.str === '\u0000' && piece.width === 0;
     if (piece.str && !isTilted && !isInvisibleSign) {
       const run = readRun(piece);
+      // Shadows and thick letters are the same words drawn twice, almost in the same place.
+      const isTwin = (one: Run) =>
+        one.text === run.text && Math.hypot(one.left - run.left, one.baseline - run.baseline) < run.size * 0.15;
+      if (run.text.length > 1 && lines.slice(-2).flat().some(isTwin)) continue;
       const isNewLine = lineBaseline !== null && Math.abs(run.baseline - lineBaseline) > run.size * 0.5;
       if (isNewLine) lines.push([]);
       lineBaseline = run.baseline;
@@ -285,6 +305,8 @@ function findLines(words: Word[], width: number, height: number): Line[] {
 }
 
 const endsSentence = /[.!?:;。！？…]["'”’)\]]*$/u;
+/** A capital letter, a number, a dash, or the letter of an answer, as in "b)". */
+const beginsSomething = /^[^\p{L}]*\p{Lu}|^[\p{N}–—-]|^\(?\p{L}[.)]/u;
 
 export function findParagraphs(words: Word[], width: number, height: number): Paragraph[] {
   const lines = findLines(words, width, height);
@@ -292,7 +314,6 @@ export function findParagraphs(words: Word[], width: number, height: number): Pa
   const bodyHeight = middle(lines.map((line) => line.height));
   const gaps = lines.slice(1).map((line, index) => line.top - lines[index].top);
   const usualGap = middle(gaps.filter((gap) => gap > 0)) || bodyHeight * 1.4;
-  const rightEdge = Math.max(...lines.map((line) => line.right));
 
   const isPageNumber = (line: Line) => {
     const nearEdge = line.top < height * 0.09 || line.top > height * 0.9;
@@ -321,14 +342,27 @@ export function findParagraphs(words: Word[], width: number, height: number): Pa
       const gap = line.top - previous.top;
       const indent = line.left - previous.left;
       const movedToNextColumn = gap < 0;
-      const previousWasShort = previous.right < rightEdge - width * 0.12;
       const previousEnded = endsSentence.test(words[previous.to].text);
+      const firstWord = words[line.from];
+      // The lines around it that begin at the same place show how wide this column is.
+      const column = lines
+        .slice(Math.max(0, index - 8), index + 8)
+        .filter((one) => Math.abs(one.left - previous.left) < width * 0.1);
+      const columnLeft = Math.min(...column.map((one) => one.left));
+      const columnRight = Math.max(...column.map((one) => one.right));
+      // The next word would still have fitted. The writer ended this line, as in verses, lists and conversations.
+      const previousWasShort = columnRight - previous.right > firstWord.w * width + bodyHeight * 0.4;
+      const previousWasIndented = isFirstLineOfParagraph && previous.left - columnLeft > bodyHeight * 0.6;
+      // Some PDFs store the line at the foot of the page first.
+      const previousWasFooter = previous.top > height * 0.9 && line.left < previous.right;
       const allowedGap = isHeading ? line.height * 1.9 : usualGap * 1.35;
-      if (gap > allowedGap) startsNew = true;
-      else if (movedToNextColumn) startsNew = previousEnded && previousWasShort;
+      if (gap > allowedGap || /^[•●▪]/.test(firstWord.text)) startsNew = true;
+      else if (movedToNextColumn) startsNew = previousEnded || previousWasFooter;
       else if (isHeading) startsNew = false;
       else if (indent > bodyHeight * 0.6) startsNew = !isFirstLineOfParagraph || previousEnded;
-      else if (previousWasShort && previousEnded) startsNew = true;
+      else if (previousWasShort) startsNew = previousEnded || beginsSomething.test(firstWord.text);
+      // Two lines that both begin further in are two short paragraphs, as in a quick conversation.
+      else if (previousWasIndented && indent > -1) startsNew = previousEnded;
     }
     if (startsNew) {
       current = { from: line.from, to: line.to, kind };
@@ -412,7 +446,7 @@ export function wordAt(words: Word[], x: number, y: number, reachX: number, reac
 
 // ---- Sending a page's text to other people ----
 
-const mostWords = 6000;
+const mostWords = 10_000;
 
 export function packPageText(text: PageText): unknown {
   const round = (part: number) => Math.round(part * 10000);
