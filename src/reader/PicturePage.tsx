@@ -4,13 +4,12 @@ import type { Finger } from '../room/messages.ts';
 import { isBookGone } from '../room/who.ts';
 import { get, useApp, type OpenBook } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
+import { lowFrame, useMedia } from '../ui/useMedia.ts';
 import { bringIntoView } from './bringIntoView.ts';
 import { Ribbon } from './Ribbon.tsx';
 import { usePageText } from './usePageText.ts';
 import { useWordTouch } from './useWordTouch.ts';
 
-const topSpace = 60;
-const bottomSpace = 84;
 
 /** Shows a page as it looks in the PDF. */
 export function PicturePage({ book, page, space }: { book: OpenBook; page: number; space: { width: number; height: number } }) {
@@ -20,9 +19,12 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
   const width = text?.width ?? book.width;
   const height = text?.height ?? book.height;
 
+  const isLow = useMedia(lowFrame);
+  // What the bars take away, above and below.
+  const barSpace = isLow ? 66 : 144;
   const gutter = space.width < 600 ? 8 : 28;
   const widest = space.width - gutter * 2;
-  const fitsHeight = ((space.height - topSpace - bottomSpace) * width) / height;
+  const fitsHeight = ((space.height - barSpace) * width) / height;
   // Letters of a usual book must stay readable, so a big page may be taller than the screen.
   const readable = width * 1.42;
   const paperWidth = minimized ? space.width : Math.round(Math.min(widest, Math.max(fitsHeight, readable)) * zoom);

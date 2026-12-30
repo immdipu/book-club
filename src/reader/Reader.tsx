@@ -11,6 +11,7 @@ import { Rail } from './Rail.tsx';
 import { TopBar } from './TopBar.tsx';
 import { showsTurns, SmallTurnBar, TurnBar } from './TurnBar.tsx';
 import { WordCard } from './WordCard.tsx';
+import { lowFrame, oneRowFrame, useMedia } from '../ui/useMedia.ts';
 
 export function Reader() {
   const bars = useApp((state) => state.barsShown);
@@ -32,13 +33,20 @@ export function Reader() {
 }
 
 function Tools({ sheet }: { sheet: Sheet }) {
+  const isLow = useMedia(lowFrame);
+  const hasOneRow = useMedia(oneRowFrame);
   return (
     <>
-      <TopBar />
-      <div className="bottom">
-        <TurnBar />
-        <Rail />
-      </div>
+      <TopBar>
+        {hasOneRow && <TurnBar />}
+        {isLow && <Rail />}
+      </TopBar>
+      {!hasOneRow && (
+        <div className="bottom">
+          <TurnBar />
+          {!isLow && <Rail />}
+        </div>
+      )}
       <Hint />
       <HeldBar />
       <WordCard />

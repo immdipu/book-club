@@ -1,11 +1,12 @@
 import { ArrowLeft, List } from 'lucide-react';
+import type { ReactNode } from 'react';
 import { leaveBook } from '../room/together.ts';
 import { set, useApp, type Sheet } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 
 const toggle = (sheet: Sheet) => set((state) => ({ sheet: state.sheet === sheet ? null : sheet, asked: null, held: null }));
 
-export function TopBar() {
+export function TopBar({ children }: { children: ReactNode }) {
   const title = useApp((state) => state.book?.title);
   const people = useApp((state) => state.people);
   const me = useApp((state) => state.me);
@@ -16,6 +17,7 @@ export function TopBar() {
         <ArrowLeft size={22} aria-hidden="true" />
       </button>
       <h1>{title}</h1>
+      {children}
       <button className="icon" aria-label="Contents and search" onClick={() => toggle('contents')}>
         <List size={23} aria-hidden="true" />
       </button>
