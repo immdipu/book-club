@@ -1,13 +1,14 @@
 // Public-domain books that come with the app. Sources: scripts/free-books/SOURCES.md
-export type FreeBook = { id: string; title: string; author: string; level: string };
+/** `cloth` is the cover's colour, shown while its picture loads. */
+export type FreeBook = { id: string; title: string; author: string; level: string; cloth: string };
 
 export const freeBooks: FreeBook[] = [
-  { id: 'aesop', title: 'Aesop’s Fables', author: 'Aesop', level: 'Very short stories' },
-  { id: 'magi', title: 'The Gift of the Magi', author: 'O. Henry', level: 'One short story' },
-  { id: 'prince', title: 'The Happy Prince', author: 'Oscar Wilde', level: 'Five fairy tales' },
-  { id: 'alice', title: 'Alice’s Adventures in Wonderland', author: 'Lewis Carroll', level: 'A short novel' },
-  { id: 'oz', title: 'The Wonderful Wizard of Oz', author: 'L. Frank Baum', level: 'A novel' },
-  { id: 'sherlock', title: 'The Adventures of Sherlock Holmes', author: 'Arthur Conan Doyle', level: 'Twelve mysteries' },
+  { id: 'aesop', title: 'Aesop’s Fables', author: 'Aesop', level: 'Very short stories', cloth: '#5b2a86' },
+  { id: 'magi', title: 'The Gift of the Magi', author: 'O. Henry', level: 'One short story', cloth: '#0e5a54' },
+  { id: 'prince', title: 'The Happy Prince', author: 'Oscar Wilde', level: 'Five fairy tales', cloth: '#1c3f94' },
+  { id: 'alice', title: 'Alice’s Adventures in Wonderland', author: 'Lewis Carroll', level: 'A short novel', cloth: '#e8456b' },
+  { id: 'oz', title: 'The Wonderful Wizard of Oz', author: 'L. Frank Baum', level: 'A novel', cloth: '#13784b' },
+  { id: 'sherlock', title: 'The Adventures of Sherlock Holmes', author: 'Arthur Conan Doyle', level: 'Twelve mysteries', cloth: '#22272e' },
 ];
 
 export const freeBookFile = (id: string) => new URL(`./books/${id}.pdf`, document.baseURI).href;

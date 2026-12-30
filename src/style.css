@@ -1147,9 +1147,15 @@ iframe {
   animation-name: drop;
   pointer-events: none;
 }
+/* Home has free space at the bottom, close to the thumb. */
+.home ~ .notice {
+  top: auto;
+  bottom: calc(18px + var(--safe-bottom));
+  animation-name: rise;
+}
 .notice button {
-  margin: -10px -17px -10px 0;
-  padding: 10px 17px;
+  margin: -12px -17px -12px 0;
+  padding: 12px 17px;
   color: inherit;
   font-weight: 700;
   text-decoration: underline;

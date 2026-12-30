@@ -45,7 +45,7 @@ export function Home() {
         <Shelf title="Free books">
           {freeBooks.map((book) => (
             <button key={book.id} className="book" onClick={() => void startReading(() => openFree(book.id))}>
-              <Cover src={freeBookCover(book.id)} title={book.title} />
+              <Cover src={freeBookCover(book.id)} title={book.title} cloth={book.cloth} />
               <span className="book-title">{book.title}</span>
               <span className="book-note">{book.level}</span>
             </button>
@@ -113,9 +113,9 @@ function Shelf({ title, note, children }: { title: string; note?: string; childr
   );
 }
 
-function Cover({ src, title, progress }: { src: string; title: string; progress?: number }) {
+function Cover({ src, title, progress, cloth }: { src: string; title: string; progress?: number; cloth?: string }) {
   return (
-    <span className="cover">
+    <span className="cover" style={{ background: cloth }}>
       {src ? <img src={src} alt="" loading="lazy" draggable={false} /> : <span className="cover-blank">{title}</span>}
       {progress !== undefined && progress > 0 && (
         <span className="cover-progress">
