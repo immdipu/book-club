@@ -505,6 +505,18 @@ describe('a room', { concurrency: 5 }, () => {
     await room.done();
   });
 
+  it('asks about a PDF that was still being picked when the room opened a book', async () => {
+    const room = await Room.open('ana,minh');
+    const picking = room.page.waitForEvent('filechooser');
+    await room.of('minh').getByRole('button', { name: 'Open a PDF' }).click();
+    const fileWindow = await picking;
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await fileWindow.setFiles(join(pdfs, 'two-columns.pdf'));
+    await room.of('minh').getByText('The room is reading The Happy Prince').waitFor();
+    await room.done();
+  });
+
   it('starts a newcomer on the room’s page, and never moves the room to theirs', async () => {
     const room = await Room.open('ana,minh,yusuf');
     await room.openFree('ana', 'The Happy Prince');
@@ -766,6 +778,86 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('ana').getByRole('button', { name: 'Text size and colours' }).click();
     await room.of('ana').getByRole('button', { name: 'Large text' }).click();
     await room.of('ana').getByText('This page is a picture').first().waitFor();
+    await room.done();
+  });
+
+  it('never says that a word is missing before it has looked', async () => {
+    const room = await Room.open('ana');
+    const ana = room.of('ana');
+    await room.openFree('ana', 'The Happy Prince');
+    await ana.getByRole('button', { name: 'Contents and search' }).click();
+    await ana.evaluate(() => {
+      const watch = () => {
+        if (document.querySelector('.list .empty')?.textContent?.includes('not in this book')) (window as any).saidNo = true;
+        requestAnimationFrame(watch);
+      };
+      watch();
+    });
+    const search = ana.getByLabel('Search this book');
+    await search.pressSequentially('swallow', { delay: 90 });
+    await ana.locator('.list mark').first().waitFor();
+    assert.equal(await ana.evaluate(() => (window as any).saidNo), undefined);
+    await search.fill('xylophone');
+    await ana.getByText('“xylophone” is not in this book.').waitFor();
+    await room.done();
+  });
+
+  it('says why a book of pictures can’t be searched', async () => {
+    const room = await Room.open('ana');
+    await room.openFile('ana', 'scanned.pdf');
+    await room.of('ana').getByRole('button', { name: 'Contents and search' }).click();
+    await room.of('ana').getByLabel('Search this book').fill('river');
+    await room.of('ana').getByText('The pages of this book are pictures').waitFor();
+    await room.done();
+  });
+
+  it('leaves the keyboard where the person went after closing a sheet', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    const contents = room.of('ana').getByRole('button', { name: 'Contents and search' });
+    await contents.click();
+    await room.lookAround('ana');
+    await room.page.keyboard.press('Escape');
+    // Another frame stands in for the room's chat.
+    await room.of('minh').evaluate(() => window.focus());
+    await room.of('ana').locator('.sheet').waitFor({ state: 'detached' });
+    await room.page.waitForTimeout(100);
+    assert.equal(await room.of('minh').evaluate(() => document.hasFocus()), true);
+    // Without going anywhere, the button that opened the sheet has it again.
+    await contents.click();
+    await room.lookAround('ana');
+    await room.page.keyboard.press('Escape');
+    await room.of('ana').waitForFunction(() => document.activeElement?.getAttribute('aria-label') === 'Contents and search');
+    await room.done();
+  });
+
+  it('gives someone who follows a reader no tip that leads away from the page', async () => {
+    const context = await browser.newContext({ hasTouch: true });
+    const room = await Room.open('ana,minh', '', context);
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.key('ana', 'ArrowRight', 8);
+    await room.isOn('minh', 9);
+    await room.of('minh').getByText('Tap any word to see what it means').waitFor();
+    await room.done();
+    await context.close();
+  });
+
+  it('does not find the letters too small after the small window', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    const resize = () => room.page.evaluate(() => (window as any).room.minimize('minh'));
+    await resize();
+    await room.of('minh').locator('.app.minimized').waitFor();
+    await room.key('ana', 'ArrowRight', 8);
+    await room.isOn('ana', 9);
+    await room.page.waitForTimeout(700);
+    await resize();
+    await room.isOn('minh', 9);
+    await room.page.waitForTimeout(500);
+    assert.equal(await room.of('minh').getByText('Too small to read?').count(), 0);
     await room.done();
   });
 
