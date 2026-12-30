@@ -53,10 +53,11 @@ Meanings and translations come from Wiktionary. Only the word that was tapped is
 
 ## Publish it
 
-1. `npm run build` writes the finished app to `same-page/`. Commit that folder.
-2. Push to a public GitHub repository and turn on GitHub Pages for the main branch.
-3. The app is then at `https://<name>.github.io/<repository>/same-page`. Its App Path is `same-page`.
-4. Try it in a real room with `?app-store-dev=true`, then send Free4Talk the publishing email from their
+1. `npm run build` writes the finished app to `same-page/`. Commit and push that folder.
+2. GitHub Pages serves the main branch. The app is at https://immdipu.github.io/same-page/same-page, and its App
+   Path is `same-page`.
+3. Try it in a real room: add `?app-store-dev=true` to the room's address, open the App Store there, choose **Add New
+   App** and give it the address above. Then send Free4Talk the publishing email from their
    [Publish Guide](https://github.com/daoquangphuong/app-store/blob/main/Publish-Guide.md).
 
 The free books and their sources are listed in `scripts/free-books/SOURCES.md`.
