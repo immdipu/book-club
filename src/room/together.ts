@@ -297,9 +297,13 @@ export function leaveBook() {
 /** Keep reading this book, but only on my own screen. */
 export function readAlone() {
   askBeforeStopping(() => {
+    const hadTurn = isMyTurn(get());
     leaveTable();
     tellWhereIAm();
-    showNotice('You read alone now.', undefined, readTogether);
+    showNotice('You read alone now.', undefined, () => {
+      readTogether();
+      if (hadTurn && get().together) takeTurn();
+    });
   });
 }
 

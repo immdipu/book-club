@@ -541,9 +541,10 @@ describe('a room', { concurrency: 5 }, () => {
     await room.key('minh', 'ArrowRight', 2);
     await room.isOn('minh', 3);
     await room.isOn('ana', 1);
-    // By mistake: the notice brings her back.
+    // By mistake: the notice brings her back, and it is her turn again.
     await room.of('ana').locator('.notice', { hasText: 'You read alone now.' }).getByRole('button', { name: 'Undo' }).click();
     await room.isOn('ana', 3);
+    await room.of('ana').getByRole('button', { name: 'Pass the turn' }).waitFor();
     await room.inPeople('ana', 'Read alone');
     await room.key('minh', 'ArrowRight');
     await room.isOn('minh', 4);
@@ -1021,7 +1022,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.openFree('ana', 'The Happy Prince');
     await room.isOn('minh', 1);
     await room.key('ana', 'End');
-    await room.isOn('minh', 98);
+    await room.isOn('minh', 97);
     await room.page.waitForTimeout(600);
     await room.key('ana', 'Home');
     await room.isOn('minh', 1);

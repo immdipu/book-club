@@ -54,11 +54,12 @@ function usePlace(page: number, index: number) {
         setPlace({ className: 'beside', style: { ...side, top: highest, width, maxHeight: reader.height - highest - 10 } });
         return;
       }
-      const isLow = word.bottom - reader.top > reader.height * 0.5;
-      // As tall as it can be with the word still in sight.
-      const space = isLow ? word.top - reader.top : reader.bottom - word.bottom;
-      const className = `${isLow ? 'at-top' : ''} ${isLowFrame ? 'compact' : ''}`;
-      const gap = isLowFrame ? 14 : 26;
+      // The side with more room, and as tall as it can be there with the word still in sight.
+      const roomAbove = word.top - reader.top;
+      const roomBelow = reader.bottom - word.bottom;
+      const space = Math.max(roomAbove, roomBelow);
+      const className = `${roomAbove > roomBelow ? 'at-top' : ''} ${isLowFrame ? 'compact' : ''}`;
+      const gap = isLowFrame ? 10 : 26;
       setPlace({ className, style: { maxHeight: Math.min(space - gap, reader.height * 0.7) } });
     };
     find();

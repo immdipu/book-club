@@ -1005,6 +1005,10 @@ iframe {
   background: var(--panel);
   box-shadow: 0 0 0 1px var(--line);
 }
+/* The words begin right above the bar and take the taps there, so this area grows only downwards. */
+.turn-bar :is(.primary, .quiet)::after {
+  inset: 0 0 -6px;
+}
 /* My turn: the bar is marked with my own highlighter. */
 .turn-bar.mine {
   background: color-mix(in srgb, var(--mine) var(--wash), var(--panel));
@@ -1313,6 +1317,7 @@ iframe {
   line-height: 1.3;
   box-shadow: var(--float);
   pointer-events: none;
+  text-wrap: balance;
 }
 .hint button {
   flex: none;
@@ -1626,6 +1631,9 @@ iframe {
 }
 .compact .language select {
   min-height: 32px;
+}
+.compact .language:only-child {
+  margin: 0 0 4px;
 }
 .compact .meanings {
   min-height: 44px;

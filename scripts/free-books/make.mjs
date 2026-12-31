@@ -45,7 +45,8 @@ function cleanBook({ html, skip, keep }) {
       if (chapter) chapters.push(chapter);
       continue;
     }
-    if (!chapter) continue;
+    // The printer's name is not part of the story.
+    if (!chapter || content.startsWith('Printed by ')) continue;
     if (node.localName === 'h3') chapter.body.push(`<h2>${content}</h2>`);
     else if (content.includes('<br>')) chapter.body.push(`<p class="verse">${content}</p>`);
     else chapter.body.push(`<p>${content}</p>`);
@@ -81,7 +82,7 @@ const bookPage = (book, text, fontCss) => {
   h2{font:500 11pt/1.4 Literata;margin:0 0 .7em;padding-top:1.4em;break-after:avoid} h1+h2{padding-top:0}
   p{margin:0;text-indent:1.3em;orphans:2;widows:2;hyphens:auto} h1+p,h2+p{text-indent:0}
   .verse{text-indent:0;margin:.9em 0 .9em 1.2em;hyphens:none;break-inside:avoid} .verse+p{text-indent:0}
-  .end{break-before:page;padding-top:2in;font-size:9.5pt;color:#556} .end p{text-indent:0;margin-bottom:.8em}
+  .end{break-before:page;padding-top:.5in;font-size:9.5pt;color:#556} .end p{text-indent:0;margin-bottom:.8em}
   </style><div class="cover"><svg viewBox="0 0 384 605">${cover.art}</svg><header><b>${book.title}</b><i>${book.author}</i></header></div>${text}
   <div class="end"><p>${book.title} is in the public domain.</p><p>Typeset for Book Club.</p></div>`;
 };
