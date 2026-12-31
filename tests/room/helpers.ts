@@ -86,8 +86,9 @@ export class Room {
     const page = await (context ?? browser).newPage();
     await page.addInitScript(separateStorage);
     if (script) await page.addInitScript(script);
-    // The fourth person sits in a second row, and Chrome slows down frames that are out of view.
-    await page.setViewportSize({ width: 1780, height: people.split(',').length > 3 ? 1560 : 800 });
+    // Chrome stops frames that are out of view. Three people fit in a row, also beside the scrollbar that Linux shows,
+    // and the fourth one sits in a second row.
+    await page.setViewportSize({ width: 1800, height: people.split(',').length > 3 ? 1560 : 800 });
     // Long, because a busy computer can hold up a click for many seconds.
     page.setDefaultTimeout(20000);
     const room = new Room(page);
