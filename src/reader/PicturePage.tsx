@@ -31,8 +31,10 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
   const gutter = space.width < 600 ? 8 : 28;
   const widest = space.width - gutter * 2;
   const fitsHeight = ((space.height - barSpace) * width) / height;
+  // A slide has large letters and is looked at as a whole. Two book pages side by side are not that wide.
+  const isSlide = width > height * 1.6;
   // Letters of a usual book must stay readable, so a big page may be taller than the screen.
-  const readable = width * (isTight ? 1.1 : 1.42);
+  const readable = isSlide ? 520 : width * (isTight ? 1.1 : 1.42);
   const paperWidth = minimized ? space.width : Math.round(Math.min(widest, Math.max(fitsHeight, readable)) * zoom);
   const paperHeight = Math.round((paperWidth * height) / width);
 
@@ -234,7 +236,7 @@ function PointingFace({ id, left, top }: { id: string; left: number; top: number
   const face = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (face.current && get().following) bringIntoView(face.current, 'smooth');
-  }, []);
+  }, [top]);
   return (
     <span ref={face} className="finger-face" style={{ left: `${left * 100}%`, top: `${top * 100}%` }}>
       <Avatar id={id} size={26} />

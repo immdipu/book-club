@@ -39,12 +39,12 @@ export function loadPdfJs() {
 const ruler = document.createElement('canvas').getContext('2d')!;
 
 function measureText(text: string, font: string): number {
-  ruler.font = `50px ${font || 'sans-serif'}`;
+  ruler.font = font;
   return ruler.measureText(text).width;
 }
 
 /** Loads the part of a font with the letters of English. Without the "a", it would load every alphabet. */
-const loadFont = (font: string) => document.fonts.load(`50px ${font}`, 'a').catch(() => {});
+const loadFont = (font: string) => document.fonts.load(font, 'a').catch(() => {});
 
 function multiply(one: number[], two: number[]): number[] {
   return [
@@ -74,7 +74,7 @@ export class Pdf {
     this.fingerprint = document.fingerprints[0] ?? `pages-${document.numPages}`;
   }
 
-  /** `font` is the font of the whole book, when it is known. It finds the places of words exactly. */
+  /** `font` is the font of the whole book, as in CSS, when it is known. It finds the places of words exactly. */
   static async open(url: string, password?: string, font?: string): Promise<Pdf> {
     // It loads side by side with the book. Only the words wait for it, not the picture of the page.
     if (font) void loadFont(font);
@@ -131,7 +131,7 @@ export class Pdf {
         str: item.str,
         matrix: multiply(viewport.transform, item.transform),
         width: item.width,
-        font: this.font ?? content.styles[item.fontName]?.fontFamily ?? 'sans-serif',
+        font: this.font ?? `50px ${content.styles[item.fontName]?.fontFamily || 'sans-serif'}`,
         endsLine: item.hasEOL,
       });
     }

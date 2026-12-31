@@ -2,7 +2,7 @@ import { Hand } from 'lucide-react';
 import { goToRoom, leaveBook, passTo, takeTurn, toggleHand } from '../room/together.ts';
 import { companions, isBookGone, isHandUp, isMyTurn, mayTakeTurn, readerOf } from '../room/who.ts';
 import { set, useApp, type State } from '../state.ts';
-import { Avatar, inkOf, Name } from '../ui/Profile.tsx';
+import { Avatar, Name } from '../ui/Profile.tsx';
 
 /** Taking turns only matters once somebody else is in the book. */
 export function showsTurns(state: State): boolean {
@@ -24,8 +24,10 @@ export function TurnBar() {
   if (isGone) {
     return (
       <div className="turn-bar">
-        <span className="turn-text">The PDF’s owner left with the book. You can still read the pages you have.</span>
-        <button className="soft" onClick={leaveBook}>
+        <span className="turn-text">
+          The PDF’s owner left with the book. <span className="turn-more">You can still read the pages you have.</span>
+        </span>
+        <button className="quiet" onClick={leaveBook}>
           Other books
         </button>
       </div>
@@ -36,7 +38,7 @@ export function TurnBar() {
     return (
       <div className="turn-bar">
         <span className="turn-text">Nobody is reading aloud</span>
-        <button className="solid" onClick={takeTurn}>
+        <button className="primary" onClick={takeTurn}>
           I’ll read
         </button>
       </div>
@@ -45,7 +47,7 @@ export function TurnBar() {
   const isAway = !following && roomPage !== page;
   return (
     <div className={isAway ? 'turn-bar away' : 'turn-bar'}>
-      <Avatar id={reader} size={36} />
+      <Avatar id={reader} size={26} />
       <span className="turn-text">
         <Name id={reader} width={150} />
         <span className="turn-note">{isAway ? `On page ${roomPage + 1}` : 'Reading aloud'}</span>
@@ -61,21 +63,21 @@ function ListenerButton({ isAway }: { isAway: boolean }) {
   const handUp = useApp(isHandUp);
   if (isAway) {
     return (
-      <button className="solid" onClick={goToRoom}>
+      <button className="primary" onClick={goToRoom}>
         Go there
       </button>
     );
   }
   if (mayTake) {
     return (
-      <button className="soft" onClick={takeTurn}>
+      <button className="quiet" onClick={takeTurn}>
         I’ll read
       </button>
     );
   }
   return (
-    <button className={handUp ? 'soft on' : 'soft'} aria-pressed={handUp} onClick={toggleHand}>
-      <Hand size={17} aria-hidden="true" />
+    <button className={handUp ? 'quiet on' : 'quiet'} aria-pressed={handUp} onClick={toggleHand}>
+      <Hand size={16} aria-hidden="true" />
       {handUp ? 'Waiting' : 'Ask to read'}
     </button>
   );
@@ -83,22 +85,21 @@ function ListenerButton({ isAway }: { isAway: boolean }) {
 
 /** When someone asked to read, the turn goes to them with one tap. */
 function MyTurn({ id }: { id: string }) {
-  const ink = useApp((state) => state.ink);
   const waiting = useApp((state) => state.hands.find((one) => companions(state).includes(one)));
   return (
-    <div className="turn-bar mine" style={{ background: inkOf(ink) }}>
-      <Avatar id={waiting ?? id} size={36} />
+    <div className="turn-bar mine">
+      <Avatar id={waiting ?? id} size={26} />
       <span className="turn-text">
         {waiting === undefined ? (
           'Your turn to read'
         ) : (
           <>
-            <Name id={waiting} width={150} isOnInk />
+            <Name id={waiting} width={150} />
             <span className="turn-note">Wants to read next</span>
           </>
         )}
       </span>
-      <button className="on-color" onClick={() => (waiting === undefined ? set({ sheet: 'people' }) : passTo(waiting))}>
+      <button className={waiting === undefined ? 'quiet' : 'primary'} onClick={() => (waiting === undefined ? set({ sheet: 'people' }) : passTo(waiting))}>
         Pass the turn
       </button>
     </div>
@@ -108,11 +109,8 @@ function MyTurn({ id }: { id: string }) {
 /** In Free4Talk's small floating window there is only room for the most important news. */
 export function SmallTurnBar() {
   const isMine = useApp((state) => showsTurns(state) && isMyTurn(state));
-  const ink = useApp((state) => state.ink);
   if (!isMine) return null;
   return (
-    <div className="small-turn-bar" style={{ background: inkOf(ink) }}>
-      Your turn to read
-    </div>
+    <div className="small-turn-bar">Your turn to read</div>
   );
 }

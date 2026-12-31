@@ -62,22 +62,22 @@ const fontFace = async ([weight, style]) => {
   const file = await readFile(join(fonts, `literata-latin-${weight}-${style}.woff2`));
   return `@font-face{font-family:Literata;font-style:${style};font-weight:${weight};src:url(data:font/woff2;base64,${file.toString('base64')})}`;
 };
-const faces = [[400, 'normal'], [400, 'italic'], [500, 'normal'], [600, 'normal'], [700, 'normal']];
+const faces = [[300, 'normal'], [300, 'italic'], [400, 'normal'], [500, 'normal']];
 
 const bookPage = (book, text, fontCss) => {
   const cover = covers[book.id];
   return `<!doctype html><html lang="en"><title>${book.title}</title><meta name="author" content="${book.author}"><style>${fontCss}
   @page{size:4in 6.3in;margin:.42in .4in .55in;@bottom-center{content:counter(page);font:8pt Literata;color:#667}}
   @page:first{margin:0;@bottom-center{content:none}}
-  html{font:400 11pt/1.5 Literata;color:#14202B} body{margin:0}
+  html{font:300 11pt/1.5 Literata;color:#262b2f} body{margin:0}
   .cover{box-sizing:border-box;width:384px;height:604px;background:${cover.cloth};color:${cover.ink};position:relative;break-after:page;-webkit-print-color-adjust:exact;overflow:hidden}
   .cover svg{position:absolute;inset:0;width:384px;height:605px}
   .cover header{position:absolute;left:34px;right:34px;top:38px}
-  .cover b{display:block;font:700 34px/1.08 Literata;letter-spacing:-.015em;text-wrap:balance}
-  .cover i{display:block;margin-top:12px;font:500 17px Literata}
+  .cover b{display:block;font:500 34px/1.1 Literata;letter-spacing:-.015em;text-wrap:balance}
+  .cover i{display:block;margin-top:12px;font:400 17px Literata}
   section{break-before:page} section:first-of-type{break-before:auto}
-  h1{font:700 17pt/1.2 Literata;margin:.5in 0 .3in;text-wrap:balance;letter-spacing:-.01em}
-  h2{font:600 12pt/1.3 Literata;margin:1.4em 0 .7em;break-after:avoid}
+  h1{font:400 16pt/1.25 Literata;margin:.5in 0 .3in;text-wrap:balance;letter-spacing:-.01em}
+  h2{font:500 11pt/1.4 Literata;margin:1.4em 0 .7em;break-after:avoid}
   p{margin:0;text-indent:1.3em;orphans:2;widows:2;hyphens:auto} h1+p,h2+p{text-indent:0}
   .verse{text-indent:0;margin:.9em 0 .9em 1.2em;hyphens:none;break-inside:avoid} .verse+p{text-indent:0}
   .end{break-before:page;padding-top:2in;font-size:9.5pt;color:#556} .end p{text-indent:0;margin-bottom:.8em}

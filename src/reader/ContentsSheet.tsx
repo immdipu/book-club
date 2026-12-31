@@ -47,7 +47,7 @@ export function ContentsSheet() {
     <Sheet title="Contents" isTall>
       {canSearch && (
         <div className="search">
-          <Search size={18} aria-hidden="true" />
+          <Search size={16} aria-hidden="true" />
           <input
             type="text"
             inputMode="search"

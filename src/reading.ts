@@ -183,7 +183,7 @@ export async function openFree(id: string, signal: AbortSignal): Promise<OpenBoo
     return null;
   }
   // The free books are printed in this font. Measured with it, every word is found exactly where it stands.
-  const font = "'Literata Variable'";
+  const font = "300 50px 'Literata Variable'";
   const open = async () => describe(await Pdf.open(freeBookFile(id), undefined, font), `free:${id}`, free.title, id);
   return load(free.title, signal, open, () => 'The book couldn’t load. Check your connection and try again.');
 }

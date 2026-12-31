@@ -533,6 +533,8 @@ function receiveBook(from: string, arrived: Table) {
   }
   stopSending();
   set({ table: arrived, stopQuestion: null });
+  // That question is about the book that is gone now. What I picked waits on my shelf.
+  get().swapQuestion?.answer(null);
   if (arrived.book) {
     if (together && arrived.book.key !== table?.book?.key) showNotice('opened another book.', arrived.holder);
     if (together && !choosing) {

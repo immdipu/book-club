@@ -60,7 +60,7 @@ export function Hint() {
           Large text
         </button>
         <button className="hint-close" aria-label="Close" onClick={answer}>
-          <X size={18} aria-hidden="true" />
+          <X size={16} aria-hidden="true" />
         </button>
       </div>
     );

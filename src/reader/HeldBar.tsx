@@ -45,12 +45,12 @@ export function HeldBar() {
           })
         }
       >
-        <Highlighter size={18} aria-hidden="true" />
+        <Highlighter size={16} aria-hidden="true" />
         Keep highlight
       </button>
       {canSpeak() && (
         <button aria-pressed={isSpeaking} onClick={isSpeaking ? stop : hear}>
-          {isSpeaking ? <Square size={18} aria-hidden="true" /> : <Volume2 size={18} aria-hidden="true" />}
+          {isSpeaking ? <Square size={16} aria-hidden="true" /> : <Volume2 size={16} aria-hidden="true" />}
           {isSpeaking ? 'Stop' : 'Hear it'}
         </button>
       )}
@@ -61,7 +61,7 @@ export function HeldBar() {
           showFinger(null);
         }}
       >
-        <X size={18} aria-hidden="true" />
+        <X size={16} aria-hidden="true" />
       </button>
     </div>
   );
@@ -70,6 +70,8 @@ export function HeldBar() {
 /** Low on the page, the bar at the bottom would hide the words it is about. */
 function isLowOnScreen(lastWord: number): boolean {
   const words = document.querySelectorAll(`.panel:not([inert]) :is(.stroke.live, [data-word="${lastWord}"])`);
-  const bottom = words[words.length - 1]?.getBoundingClientRect().bottom ?? 0;
-  return bottom > innerHeight - 180;
+  const last = words[words.length - 1];
+  if (!last) return false;
+  const barsBelow = parseFloat(getComputedStyle(last).getPropertyValue('--bottom'));
+  return last.getBoundingClientRect().bottom > innerHeight - barsBelow - 70;
 }

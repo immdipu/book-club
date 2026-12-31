@@ -16,5 +16,5 @@ Only the public-domain text is used. The Project Gutenberg name, header and lice
 books, which their licence asks for when a book is changed and shared under another name. The pages were
 typeset for this app by `make.mjs`, made small by `pack.mjs`, and the covers are drawn by `covers.mjs`. No original illustrations are used.
 
-The fonts, Literata and Atkinson Hyperlegible Next, are under the SIL Open Font License.
+The fonts, Literata and Figtree, are under the SIL Open Font License.
 Word meanings are looked up live on Wiktionary (CC BY-SA) and the card names it as the source.

@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { leaveBook } from '../room/together.ts';
 import { set, useApp, type Sheet } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
+import { phoneFrame, useMedia } from '../ui/useMedia.ts';
 
 const toggle = (sheet: Sheet) => set((state) => ({ sheet: state.sheet === sheet ? null : sheet, asked: null, held: null }));
 
@@ -11,15 +12,16 @@ export function TopBar({ children }: { children: ReactNode }) {
   const people = useApp((state) => state.people);
   const me = useApp((state) => state.me);
   const others = people.filter((person) => person.id !== me?.id);
+  const mostFaces = useMedia(phoneFrame) ? 1 : 3;
   return (
     <header className="top-bar">
       <button className="icon" aria-label="Back to the books" onClick={leaveBook}>
-        <ArrowLeft size={22} aria-hidden="true" />
+        <ArrowLeft size={19} aria-hidden="true" />
       </button>
       <h1 dir="auto">{title}</h1>
       {children}
       <button className="icon" aria-label="Contents and search" onClick={() => toggle('contents')}>
-        <List size={23} aria-hidden="true" />
+        <List size={19} aria-hidden="true" />
       </button>
       <button className="icon" aria-label="Text size and colours" onClick={() => toggle('look')}>
         <span className="aa" aria-hidden="true">
@@ -28,10 +30,10 @@ export function TopBar({ children }: { children: ReactNode }) {
       </button>
       {others.length > 0 && (
         <button className="faces faces-button" aria-label="People reading" onClick={() => toggle('people')}>
-          {others.slice(0, 3).map((person) => (
-            <Avatar key={person.id} id={person.id} size={28} />
+          {others.slice(0, mostFaces).map((person) => (
+            <Avatar key={person.id} id={person.id} size={24} />
           ))}
-          {others.length > 3 && <span className="faces-more">+{others.length - 3}</span>}
+          {others.length > mostFaces && <span className="faces-more">+{others.length - mostFaces}</span>}
         </button>
       )}
     </header>

@@ -11,7 +11,7 @@ import { createServer, preview, type PreviewServer, type ViteDevServer } from 'v
 const port = Number(process.env.PORT ?? (process.env.BUILT ? 5196 : 5197));
 const pdfs = join(import.meta.dirname, '../pdfs');
 // The built app is served as plain files from a folder inside the site, like on GitHub Pages.
-const builtPort = 5198;
+const builtPort = port + 2;
 const builtApp = process.env.BUILT ? `http://127.0.0.1:${builtPort}` : null;
 let builtServer: PreviewServer | undefined;
 let server: ViteDevServer;
@@ -312,6 +312,25 @@ describe('a room', { concurrency: 5 }, () => {
     await room.done();
   });
 
+  it('scrolls to every line the reader highlights, also right after the one before', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.key('ana', 'ArrowRight', 4);
+    await room.isOn('minh', 5);
+    // In a low window the end of the page is out of sight.
+    await room.page.locator('iframe[name="minh"]').evaluate((frame) => (frame.style.height = '330px'));
+    await room.drag('ana', [0.15, 0.2], [0.5, 0.2]);
+    await room.of('minh').locator('.finger-face').waitFor();
+    await room.drag('ana', [0.15, 0.8], [0.5, 0.8]);
+    await room.of('minh').waitForFunction(() => {
+      const face = document.querySelector<HTMLElement>('.finger-face');
+      if (!face || parseFloat(face.style.top) < 60) return false;
+      return face.getBoundingClientRect().bottom < innerHeight - 66;
+    });
+    await room.done();
+  });
+
   it('shows the face of someone on another page, and leaves followers with the reader', async () => {
     const room = await Room.open('ana,minh,yusuf', '&delay=150');
     await room.openFree('ana', 'The Happy Prince');
@@ -434,6 +453,15 @@ describe('a room', { concurrency: 5 }, () => {
         headers: { 'access-control-allow-origin': '*' },
       }),
     );
+    const size = (width: number, height: number) =>
+      room.page.locator('iframe[name="minh"]').evaluate(
+        (frame, [width, height]) => {
+          frame.style.width = `${width}px`;
+          frame.style.height = `${height}px`;
+        },
+        [width, height],
+      );
+    await size(1180, 720);
     await room.openFree('ana', 'The Happy Prince');
     await room.key('ana', 'ArrowRight', 3);
     await room.isOn('minh', 4);
@@ -447,6 +475,11 @@ describe('a room', { concurrency: 5 }, () => {
     await room.key('ana', 'ArrowRight');
     await room.isOn('minh', 5);
     assert.equal(await card.count(), 1);
+    // The word is gone with its page, but the card still finds a place when the window gets smaller.
+    await size(1046, 375);
+    await room.lookAround('minh');
+    const meaning = await card.getByText('A tall stone post.').evaluate((one) => one.getBoundingClientRect().toJSON());
+    assert.ok(meaning.right < 1046 && meaning.bottom < 375, JSON.stringify(meaning));
     await room.key('minh', 'ArrowRight');
     await room.isOn('minh', 6);
     assert.equal(await card.count(), 0);
@@ -494,7 +527,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.inPeople('ana', 'Read alone');
     await room.of('ana').getByRole('button', { name: 'Stop for everyone' }).click();
     await room.of('minh').getByText('closed the book').waitFor();
-    await room.of('minh').getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
+    await room.of('minh').getByRole('heading', { name: 'Read a book together' }).waitFor();
     await room.isOn('ana', 1);
     await room.done();
   });
@@ -658,9 +691,12 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('yusuf').getByRole('button', { name: 'People reading' }).click();
     await room.lookAround('yusuf');
     assert.equal(await room.of('yusuf').getByRole('button', { name: 'Close for everyone' }).count(), 0);
+    await room.openFile('yusuf', 'languages.pdf');
+    await room.of('yusuf').getByText('The room is reading').waitFor();
     await room.inPeople('ana', 'Close for everyone');
     await room.of('yusuf').getByText('closed the book.').waitFor();
-    for (const id of ['ana', 'yusuf']) await room.of(id).getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
+    assert.equal(await room.of('yusuf').getByText('The room is reading').count(), 0, 'nothing is left to ask');
+    for (const id of ['ana', 'yusuf']) await room.of(id).getByRole('heading', { name: 'Read a book together' }).waitFor();
     await room.of('minh').getByText('stopped reading together. You can go on alone.').waitFor();
     await room.page.waitForTimeout(500);
     await room.isOn('minh', 1);
@@ -863,7 +899,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('ana').getByRole('button', { name: 'The Happy Prince' }).first().click();
     await room.of('ana').getByText('Opening The Happy Prince').waitFor();
     await room.of('ana').getByRole('button', { name: 'Cancel' }).click();
-    await room.of('ana').getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
+    await room.of('ana').getByRole('heading', { name: 'Read a book together' }).waitFor();
     await room.of('ana').getByRole('button', { name: 'Aesop’s Fables' }).first().click();
     await room.of('ana').getByText('Opening Aesop').waitFor();
     await room.key('ana', 'Escape');
@@ -981,7 +1017,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.openFree('ana', 'The Happy Prince');
     await room.isOn('minh', 1);
     await room.key('ana', 'End');
-    await room.isOn('minh', 100);
+    await room.isOn('minh', 98);
     await room.page.waitForTimeout(600);
     await room.key('ana', 'Home');
     await room.isOn('minh', 1);
@@ -1369,6 +1405,40 @@ describe('a room', { concurrency: 5 }, () => {
     await room.isOn('minh', 9);
     await room.page.waitForTimeout(500);
     assert.equal(await room.of('minh').getByText('Too small to read?').count(), 0);
+    await room.done();
+  });
+
+  it('keeps the same lines in sight after the small window and after a zoom of the room', async () => {
+    const room = await Room.open('ana');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.key('ana', 'ArrowRight', 8);
+    await room.isOn('ana', 9);
+    const ana = room.of('ana');
+    const frame = await ana.frameElement();
+    const resize = async (width: number, height: number) => {
+      await frame.evaluate((element, size) => Object.assign((element as HTMLElement).style, size), {
+        width: `${width}px`,
+        height: `${height}px`,
+      });
+      await room.page.waitForTimeout(500);
+    };
+    const place = () => ana.locator('.panel:not([inert])').evaluate((panel) => Math.round(panel.scrollTop));
+    const minimize = () => room.page.evaluate(() => (window as any).room.minimize('ana'));
+    await resize(393, 330);
+    // The end of the page is the hardest place: every other window stops before it.
+    await ana.locator('.panel:not([inert])').evaluate((panel) => panel.scrollTo(0, 1e6));
+    await room.page.waitForTimeout(200);
+    const before = await place();
+    assert.ok(before > 200);
+    await resize(390, 700);
+    assert.ok((await place()) < before);
+    await resize(393, 330);
+    assert.equal(await place(), before);
+    await minimize();
+    await room.page.waitForTimeout(500);
+    await minimize();
+    await resize(393, 330);
+    assert.equal(await place(), before);
     await room.done();
   });
 

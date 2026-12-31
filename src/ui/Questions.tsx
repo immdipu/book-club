@@ -90,13 +90,17 @@ export function PasswordCard() {
   );
 }
 
+/** With whole long titles the question would be taller than a low window. */
+const shorten = (title: string) => (title.length > 40 ? `${title.slice(0, 38).trimEnd()}…` : title);
+
 export function SwapCard() {
   const question = useApp((state) => state.swapQuestion);
   if (!question) return null;
+  const current = shorten(question.current);
   return (
-    <Card title={`Open ${question.title}?`} onClose={() => question.answer(null)}>
+    <Card title={`Open ${shorten(question.title)}?`} onClose={() => question.answer(null)}>
       <p>
-        The room is reading {question.current} now.
+        The room is reading {current} now.
         {!question.canReadAlone && ' That PDF is on your device, so the others can’t read on without you.'}
       </p>
       <div className="question-choices">
@@ -107,7 +111,7 @@ export function SwapCard() {
         )}
         {question.canShare && (
           <button className={question.canReadAlone ? 'quiet' : 'primary'} onClick={() => question.answer('share')}>
-            For everyone, instead of {question.current}
+            For everyone, instead of {current}
           </button>
         )}
         <button className="plain" onClick={() => question.answer(null)}>

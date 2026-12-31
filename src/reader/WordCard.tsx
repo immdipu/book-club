@@ -21,17 +21,20 @@ function usePlace(page: number, index: number) {
     const boxOf = (selector: string) =>
       document.querySelector(`.panel:not([inert]) :is(${selector})`)?.getBoundingClientRect();
     const find = () => {
-      // Someone may have turned the page while the card is open. Then it stays where it is.
-      if (get().page !== page) return;
       const reader = card.current?.closest('.reader')?.getBoundingClientRect();
-      const word = boxOf(`.asked-word, [data-word="${index}"]`);
       const paper = boxOf('.paper, .flow');
-      if (!reader || !word || !paper) return;
+      if (!reader || !paper) return;
+      // Someone may have turned the page while the card is open. When the window changes after that, the card
+      // finds a place as if the word stood at the very top.
+      const isOnPage = get().page === page;
+      const word = isOnPage ? boxOf(`.asked-word, [data-word="${index}"]`) : new DOMRect(reader.left, reader.top);
+      if (!word) return;
 
       const isLowWindow = reader.height < 480;
+      // Below the top bar, unless the window is too low for that.
+      const highest = reader.height < 360 ? 10 : 56;
       const roomBeside = reader.right - paper.right;
       if (roomBeside >= 300) {
-        const highest = isLowWindow ? 10 : 70;
         const top = Math.max(highest, Math.min(word.top - reader.top - 24, reader.height - 380));
         const style = {
           left: paper.right - reader.left + 14,
@@ -48,7 +51,7 @@ function usePlace(page: number, index: number) {
         const roomRight = reader.right - word.right;
         const side = roomRight > roomLeft ? { left: 'auto', right: 10 } : { left: 10 };
         const width = Math.min(Math.max(roomLeft, roomRight) - 22, 360);
-        setPlace({ className: 'beside', style: { ...side, top: 10, width, maxHeight: reader.height - 20 } });
+        setPlace({ className: 'beside', style: { ...side, top: highest, width, maxHeight: reader.height - highest - 10 } });
         return;
       }
       const isLow = word.bottom - reader.top > reader.height * 0.5;
@@ -59,9 +62,11 @@ function usePlace(page: number, index: number) {
       setPlace({ className, style: { maxHeight: Math.min(space - gap, reader.height * 0.7) } });
     };
     find();
-    const watcher = new ResizeObserver(find);
+    // The card moves only with the window, not when a page that was turned away disappears.
+    const watcher = new ResizeObserver((entries) => entries.some((one) => one.target.isConnected) && find());
     // The page gets its new place and size a moment after the window.
-    for (const one of document.querySelectorAll('.panel:not([inert]), .panel:not([inert]) :is(.paper, .flow)')) watcher.observe(one);
+    const watched = '.strip-inner, .panel:not([inert]), .panel:not([inert]) :is(.paper, .flow)';
+    for (const one of document.querySelectorAll(watched)) watcher.observe(one);
     return () => watcher.disconnect();
   }, [page, index, isLowFrame]);
   return { card, place };
@@ -116,12 +121,12 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
         <h2>{entry?.word ?? word}</h2>
         {canSpeak() && (
           <button className="icon" aria-label={`Hear ${word}`} onClick={() => speak(word, bookLanguage)}>
-            <Volume2 size={21} aria-hidden="true" />
+            <Volume2 size={18} aria-hidden="true" />
           </button>
         )}
         {isCompact && <HighlightButton page={page} index={index} text={text} isSmall />}
         <button className="icon close" aria-label="Close" onClick={() => set({ asked: null })}>
-          <X size={20} aria-hidden="true" />
+          <X size={18} aria-hidden="true" />
         </button>
       </header>
       {canTranslate && <Translation entry={entry} />}
@@ -171,7 +176,7 @@ function Translation({ entry }: { entry: Entry | null }) {
           {found?.join(', ')}
         </b>
       )}
-      <label className={language ? 'language' : 'language solid'}>
+      <label className="language">
         <select
           value={language}
           aria-label="Translate to"
@@ -212,13 +217,13 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
     if (isSmall) {
       return (
         <button className="icon is-on" aria-label="Remove highlight" onClick={remove}>
-          <Highlighter size={20} aria-hidden="true" />
+          <Highlighter size={18} aria-hidden="true" />
         </button>
       );
     }
     return (
       <button onClick={remove}>
-        <X size={17} aria-hidden="true" />
+        <X size={16} aria-hidden="true" />
         Remove highlight
       </button>
     );
@@ -242,13 +247,13 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
   if (isSmall) {
     return (
       <button className="icon" aria-label={label} onClick={highlight}>
-        <Highlighter size={20} aria-hidden="true" />
+        <Highlighter size={18} aria-hidden="true" />
       </button>
     );
   }
   return (
     <button onClick={highlight}>
-      <Highlighter size={17} aria-hidden="true" />
+      <Highlighter size={16} aria-hidden="true" />
       {label}
     </button>
   );

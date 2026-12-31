@@ -25,26 +25,26 @@ export const Avatar = memo(function Avatar({ id, size }: { id: string; size: num
   );
 });
 
-const nameColors = { white: '#14202b', sepia: '#3b2f20', night: '#e3eaef' };
+const nameColors = { white: '#262b2f', sepia: '#43372a', night: '#dde4e8' };
 
-/** Someone's name, drawn by Free4Talk. `isOnInk` is for a name on a highlighter colour, which is always light. */
-export const Name = memo(function Name({ id, width, isOnInk = false }: { id: string; width: number; isOnInk?: boolean }) {
-  const theme = useApp((state) => (isOnInk ? 'white' : state.look.theme));
+/** Someone's name, drawn by Free4Talk. */
+export const Name = memo(function Name({ id, width }: { id: string; width: number }) {
+  const theme = useApp((state) => state.look.theme);
   return (
     <iframe
       className="name"
       src={profileUrl('name', id, {
         fontFamily: 'system-ui, sans-serif',
-        fontSize: '16px',
-        fontWeight: '600',
-        lineHeight: '22px',
+        fontSize: '14px',
+        fontWeight: '500',
+        lineHeight: '19px',
         color: nameColors[theme],
         whiteSpace: 'nowrap',
         overflow: 'hidden',
         textOverflow: 'ellipsis',
         width: '100vw',
       })}
-      style={{ width, maxWidth: '100%', height: 22 }}
+      style={{ width, maxWidth: '100%', height: 19 }}
       sandbox="allow-scripts allow-same-origin"
       title="Name"
       tabIndex={-1}

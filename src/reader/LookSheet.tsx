@@ -29,11 +29,11 @@ export function LookSheet() {
 
         <div className="size">
           <button aria-label="Smaller" onClick={smaller} disabled={isText ? look.textSize <= 15 : look.zoom <= 1}>
-            <Minus size={20} aria-hidden="true" />
+            <Minus size={17} aria-hidden="true" />
           </button>
           <span>{isText ? 'Text size' : `Page size ${Math.round(look.zoom * 100)}%`}</span>
           <button aria-label="Bigger" onClick={bigger} disabled={isText ? look.textSize >= 40 : look.zoom >= 4}>
-            <Plus size={20} aria-hidden="true" />
+            <Plus size={17} aria-hidden="true" />
           </button>
         </div>
 

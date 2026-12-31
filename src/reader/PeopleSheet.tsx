@@ -40,7 +40,7 @@ export function PeopleSheet() {
           const isElsewhere = isInBook && together && here.page !== page;
           return (
             <li key={id} style={{ order: isWaiting ? hands.indexOf(id) : hands.length }}>
-              <Avatar id={id} size={40} />
+              <Avatar id={id} size={30} />
               <span className="person">
                 <Name id={id} width={130} />
                 <span>
@@ -55,12 +55,12 @@ export function PeopleSheet() {
                 </span>
               </span>
               {isInBook && mayPass && id !== reader && (
-                <button className={isWaiting ? 'solid' : 'soft'} onClick={() => passTo(id)}>
+                <button className={isWaiting ? 'primary' : 'quiet'} onClick={() => passTo(id)}>
                   Choose
                 </button>
               )}
               {isElsewhere && !mayPass && (
-                <button className="soft" onClick={closing(() => turnTo(here.page))}>
+                <button className="quiet" onClick={closing(() => turnTo(here.page))}>
                   Go there
                 </button>
               )}
@@ -80,7 +80,7 @@ export function PeopleSheet() {
           </button>
         )}
         {!together && canShare && (
-          <button className="soft" onClick={closing(readTogether)}>
+          <button className="quiet" onClick={closing(readTogether)}>
             {isRoomReading ? 'Read with the room' : 'Read together'}
           </button>
         )}

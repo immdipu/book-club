@@ -18,6 +18,9 @@ export function scrollPage(distance: number): boolean {
   return true;
 }
 
+/** The height of the page itself, without the space for the bars. */
+const pageHeight = (panel: HTMLElement) => Math.max(1, panel.querySelector('.paper, .flow')?.clientHeight ?? 0);
+
 /** Going back screen by screen, reading goes on at the end of the page before. */
 export function turnBack() {
   currentPanel?.previousElementSibling?.scrollTo({ top: 1e6 });
@@ -37,6 +40,7 @@ export function Pages() {
   const book = useApp((state) => state.book);
   const page = useApp((state) => state.page);
   const view = useApp((state) => state.look.view);
+  const minimized = useApp((state) => state.minimized);
   const strip = useRef<HTMLDivElement>(null);
   const papers = useRef<HTMLDivElement>(null);
   /** The page the app itself put on screen. Until the strip rests there, scrolling is not the person's own. */
@@ -45,6 +49,8 @@ export function Pages() {
   const turnedAt = useRef(0);
   const [size, setSize] = useState({ width: 0, height: 0 });
   const lastWidth = useRef(0);
+  /** The part of the page that is above the screen. It stays the same in every size of the window. */
+  const partAbove = useRef(0);
 
   useLayoutEffect(() => {
     const element = strip.current;
@@ -97,6 +103,26 @@ export function Pages() {
   }, [page, size.width]);
   useEffect(() => () => clearTimeout(restTimer.current), []);
 
+  useLayoutEffect(() => {
+    if (currentPanel) partAbove.current = currentPanel.scrollTop / pageHeight(currentPanel);
+  }, [page]);
+  useLayoutEffect(() => {
+    if (!currentPanel) return;
+    // The free space below the page grows softly after the small window, but the end of the page needs it at once.
+    currentPanel.firstElementChild?.getAnimations()[0]?.finish();
+    currentPanel.scrollTop = partAbove.current * pageHeight(currentPanel);
+  }, [size, minimized]);
+
+  const rememberPlace = () => {
+    // While the window changes its size, the browser moves the page before it has its new place.
+    if (!currentPanel || currentPanel.clientHeight !== size.height) return;
+    const { scrollTop, scrollHeight, clientHeight } = currentPanel;
+    const part = scrollTop / pageHeight(currentPanel);
+    // A window that shows more of the page stops earlier. The person's own place is still further down.
+    const isAtEnd = scrollTop + clientHeight >= scrollHeight - 1;
+    if (!isAtEnd || part > partAbove.current) partAbove.current = part;
+  };
+
   const letGo = () => {
     goingTo.current = null;
   };
@@ -135,6 +161,7 @@ export function Pages() {
                   key={one}
                   className="panel"
                   style={{ left: one * size.width, width: size.width }}
+                  onScroll={one === page ? rememberPlace : undefined}
                   ref={(element) => {
                     if (element && one === page) currentPanel = element;
                   }}
@@ -158,7 +185,7 @@ export function Pages() {
         onClick={() => turnTo(page - 1)}
         onWheel={scrollFromArrow}
       >
-        <ChevronLeft size={26} aria-hidden="true" />
+        <ChevronLeft size={20} aria-hidden="true" />
       </button>
       <button
         className="edge edge-right"
@@ -167,7 +194,7 @@ export function Pages() {
         onClick={() => turnTo(page + 1)}
         onWheel={scrollFromArrow}
       >
-        <ChevronRight size={26} aria-hidden="true" />
+        <ChevronRight size={20} aria-hidden="true" />
       </button>
     </>
   );

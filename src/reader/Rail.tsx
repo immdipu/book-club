@@ -9,7 +9,7 @@ import { spreadPins } from './railLayout.ts';
 const mostFaces = 3;
 const faceStep = 8;
 /** On a shorter rail than this, faces would cover each other. People are dots in their own colour there. */
-const shortRail = 260;
+const shortRail = 225;
 
 /** The book from the first page to the last. Drag to move, and see who is on another page. */
 export function Rail() {
@@ -19,7 +19,6 @@ export function Rail() {
   const others = useApp((state) => state.others);
   const hasReader = useApp((state) => readerOf(state) !== null);
   const roomPage = useApp((state) => state.table?.page ?? 0);
-  const ink = useApp((state) => state.ink);
   const bookmarks = useApp((state) => state.bookmarks);
   const track = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
@@ -51,7 +50,8 @@ export function Rail() {
     if (where !== shown) groups.set(where, [...(groups.get(where) ?? []), id]);
   }
   const isShort = width < shortRail;
-  const pinSize = isShort ? 14 : 30;
+  // More than a dot needs, or dots would lie on my handle and take the finger that wants to pull it.
+  const pinSize = isShort ? 20 : 26;
   const largestGroup = Math.min(mostFaces, Math.max(1, ...[...groups.values()].map((ids) => ids.length)));
   // My own handle keeps its true place and the faces make room for it.
   const handle = partOf(shown) * width;
@@ -88,15 +88,15 @@ export function Rail() {
         onPointerCancel={() => setDragged(null)}
       >
         <div className="rail-track" ref={track}>
-          <span className="rail-done" style={{ transform: `scaleX(${partOf(shown)})`, background: inkOf(ink) }} />
+          <span className="rail-done" style={{ transform: `scaleX(${partOf(shown)})` }} />
           {bookmarks.map((one) => (
             <span key={one} className="rail-bookmark" style={{ left: `${partOf(one) * 100}%` }} />
           ))}
           <span className="rail-handle" style={{ transform: `translateX(${partOf(shown) * width}px)` }}>
-            <span className="rail-knob" style={{ background: inkOf(ink) }} />
+            <span className="rail-knob" />
           </span>
         </div>
-        <span className="rail-count" style={{ width: 36 + 19 * String(book.pageCount).length }}>
+        <span className="rail-count" style={{ ['--digits' as string]: String(book.pageCount).length }}>
           {shown + 1} <span>of {book.pageCount}</span>
         </span>
       </div>
@@ -118,7 +118,7 @@ export function Rail() {
               aria-label={`Go to page ${where + 1}, where this person is`}
               onClick={() => turnTo(where)}
             >
-              {isShort ? <span className="rail-dot" style={{ background: inkOf(others[id].ink) }} /> : <Avatar id={id} size={26} />}
+              {isShort ? <span className="rail-dot" style={{ background: inkOf(others[id].ink) }} /> : <Avatar id={id} size={20} />}
             </button>
           );
         })}

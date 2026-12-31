@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
 import { Home, PdfPicker } from './home/Home.tsx';
 import { Notice } from './ui/Notice.tsx';
+import { inkOf } from './ui/Profile.tsx';
 import { OpeningCover, PasswordCard, StopCard, SwapCard } from './ui/Questions.tsx';
 import { Reader } from './reader/Reader.tsx';
 import { openFile } from './reading.ts';
@@ -11,6 +12,7 @@ export function App() {
   const hasBook = useApp((state) => state.book !== null);
   const theme = useApp((state) => state.look.theme);
   const minimized = useApp((state) => state.minimized);
+  const ink = useApp((state) => state.ink);
   const isDropping = useDroppedFiles();
 
   useEffect(() => {
@@ -18,7 +20,7 @@ export function App() {
   }, [theme]);
 
   return (
-    <div className={minimized ? 'app minimized' : 'app'}>
+    <div className={minimized ? 'app minimized' : 'app'} style={{ '--mine': inkOf(ink) } as CSSProperties}>
       {hasBook ? <Reader /> : <Home />}
       <PdfPicker />
       {isDropping && <div className="drop-here">Drop the PDF to open it</div>}
