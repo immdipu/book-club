@@ -246,3 +246,11 @@ test('faces on the rail do not cover each other or the handle', () => {
     assert.ok(places[0] >= -16 && places.at(-1)! <= 316, `inside the rail: ${places}`);
   }
 });
+
+test('faces stay on the rail when they need more room than it has', () => {
+  const crowd = [8, 20, 30, 42, 55, 70].map((page) => ({ id: String(page), at: page / 97 }));
+  for (const handle of [0, 40, 125]) {
+    const places = Object.values(spreadPins(crowd, 125, 36, handle));
+    assert.ok(Math.min(...places) >= -18 && Math.max(...places) <= 143, `handle at ${handle}: ${places}`);
+  }
+});

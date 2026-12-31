@@ -49,7 +49,7 @@
   --fill: rgba(221, 228, 232, 0.07);
   --line: rgba(221, 228, 232, 0.15);
   --lift: #34414a;
-  --wash: 13%;
+  --wash: 9%;
   --shade: 0, 0, 0;
 }
 
@@ -735,7 +735,7 @@ iframe {
 .page-waiting {
   position: absolute;
   inset: 12% 14%;
-  background: repeating-linear-gradient(var(--fill) 0 10px, transparent 10px 26px);
+  background: repeating-linear-gradient(var(--line) 0 10px, transparent 10px 26px);
   animation: breathe 1.4s ease-in-out infinite alternate;
 }
 .page-gone {
@@ -792,8 +792,8 @@ iframe {
 .asked-word {
   position: absolute;
   border-radius: 4px;
-  margin: -2px -3px;
-  padding: 2px 3px;
+  margin: -2px;
+  padding: 2px;
   box-sizing: content-box;
   box-shadow: inset 0 0 0 1px var(--text);
 }
@@ -823,7 +823,7 @@ iframe {
   fill: transparent;
   stroke: var(--text);
   stroke-width: 1.2;
-  opacity: 0.4;
+  opacity: 0.6;
   transform: translateY(-16px);
   transition: transform 260ms var(--move), opacity 160ms, fill 160ms;
 }
@@ -1492,7 +1492,7 @@ iframe {
 .waiting span {
   height: 9px;
   border-radius: 3px;
-  background: var(--fill);
+  background: var(--line);
   animation: breathe 700ms ease-in-out infinite alternate;
 }
 .waiting span:last-child {
@@ -1851,8 +1851,7 @@ iframe {
   justify-content: space-between;
   gap: 16px;
   width: 100%;
-  min-height: 42px;
-  padding: 9px 10px;
+  padding: 11px 10px;
   border-radius: 9px;
   text-align: left;
   line-height: 1.4;
@@ -1937,6 +1936,10 @@ iframe {
 }
 .people-more .plain {
   padding: 0 10px;
+}
+/* Away from the thumb that wants the button beside it. */
+.people-more .close-for-everyone {
+  margin-left: auto;
 }
 
 @media (min-width: 720px) {
@@ -2099,6 +2102,9 @@ iframe {
 .minimized .notice {
   display: none;
 }
+.minimized .home h1 {
+  font-size: 22px;
+}
 .minimized .shelves,
 .minimized .home-note,
 .minimized .home-top {
@@ -2243,7 +2249,7 @@ iframe {
   }
   .shelf-books {
     gap: 14px;
-    padding-top: 10px;
+    padding-top: 12px;
   }
   .book {
     width: 92px;

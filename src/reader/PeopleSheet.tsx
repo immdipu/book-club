@@ -85,7 +85,7 @@ export function PeopleSheet() {
           </button>
         )}
         {mayClose && (
-          <button className="plain" onClick={closing(closeForEveryone)}>
+          <button className="plain close-for-everyone" onClick={closing(closeForEveryone)}>
             Close for everyone
           </button>
         )}

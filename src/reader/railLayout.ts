@@ -18,7 +18,9 @@ function spread(places: number[], space: number, start: number, end: number): nu
  * Places faces along the rail. People on the same or nearby pages would hide each other or the handle,
  * so they are pushed apart. People behind the handle stay behind it, people ahead stay ahead.
  */
-export function spreadPins(pins: Pin[], width: number, space: number, handle: number): Record<string, number> {
+export function spreadPins(pins: Pin[], width: number, wantedSpace: number, handle: number): Record<string, number> {
+  // On a full rail they stand closer. Otherwise the first ones would lie on the button before the rail.
+  const space = Math.min(wantedSpace, width / pins.length);
   const sorted = [...pins].sort((one, two) => one.at - two.at || (one.id < two.id ? -1 : 1));
   const behind = sorted.filter((pin) => pin.at * width < handle - 0.5);
   const ahead = sorted.filter((pin) => pin.at * width >= handle - 0.5);
