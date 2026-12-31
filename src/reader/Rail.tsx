@@ -68,12 +68,6 @@ export function Rail() {
     <div className={`rail ${isShort ? 'short' : ''} ${dragged === null ? '' : 'dragging'}`}>
       <div
         className="rail-touch"
-        role="slider"
-        tabIndex={0}
-        aria-label="Page"
-        aria-valuemin={1}
-        aria-valuemax={book.pageCount}
-        aria-valuenow={shown + 1}
         onPointerDown={(event) => {
           // The number at the end looks like a part of the slider, but a tap there must not go to the last page.
           const isOnNumber = event.clientX > track.current!.getBoundingClientRect().right + 12;
@@ -88,7 +82,18 @@ export function Rail() {
         }}
         onPointerCancel={() => setDragged(null)}
       >
-        <div className="rail-track" ref={track}>
+        {/* Android gives taps close to whatever takes the focus to that thing. So only the thin line does, or the
+            slider would get the taps on the words next to it. */}
+        <div
+          className="rail-track"
+          ref={track}
+          role="slider"
+          tabIndex={0}
+          aria-label="Page"
+          aria-valuemin={1}
+          aria-valuemax={book.pageCount}
+          aria-valuenow={shown + 1}
+        >
           <span className="rail-done" style={{ transform: `scaleX(${partOf(shown)})` }} />
           {bookmarks.map((one) => (
             <span key={one} className="rail-bookmark" style={{ left: `${partOf(one) * 100}%` }} />

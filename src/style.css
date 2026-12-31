@@ -1115,10 +1115,6 @@ iframe {
   user-select: none;
   -webkit-user-select: none;
 }
-.rail-touch:focus-visible {
-  outline-offset: -4px;
-  border-radius: 10px;
-}
 .rail-track {
   forced-color-adjust: none;
   position: relative;
@@ -1126,6 +1122,9 @@ iframe {
   height: 2px;
   border-radius: 1px;
   background: var(--line);
+}
+.rail-track:focus-visible {
+  outline-offset: 10px;
 }
 .rail-done {
   position: absolute;
@@ -2147,7 +2146,7 @@ iframe {
     flex: 1;
     min-width: 0;
     margin: 0 auto;
-    padding: 0 4px 0 12px;
+    padding: 0 4px 0 14px;
   }
   .bottom {
     padding: 14px 8px 8px;

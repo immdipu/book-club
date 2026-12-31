@@ -1127,6 +1127,21 @@ describe('a room', { concurrency: 5 }, () => {
     await room.done();
   });
 
+  it('gives a tap close under the slider to the page', async () => {
+    const context = await browser.newContext({ hasTouch: true });
+    const room = await Room.open('ana', '', context);
+    await room.page.locator('iframe[name="ana"]').evaluate((frame) => (frame.style.height = '330px'));
+    await room.openFree('ana', 'The Happy Prince');
+    await room.key('ana', 'ArrowRight', 2);
+    await room.isOn('ana', 3);
+    const box = (await room.of('ana').locator('.rail-touch').boundingBox())!;
+    await room.page.touchscreen.tap(box.x + box.width / 2, box.y + box.height + 9);
+    await room.page.waitForTimeout(600);
+    await room.isOn('ana', 3);
+    await room.done();
+    await context.close();
+  });
+
   it('makes a bookmark with a finger, and takes it away again', async () => {
     const context = await browser.newContext({ hasTouch: true });
     const room = await Room.open('ana', '', context);
