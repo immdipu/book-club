@@ -221,6 +221,8 @@ describe('listening on phones', { concurrency: 4 }, () => {
     await button(room, 'ana', 'Listen together').click();
     await button(room, 'ana', 'Get the human voice').click();
     await room.of('ana').getByText('28 of 70 MB').waitFor();
+    // The first part is kept, and the second one is on its way.
+    while (download.parts.length < 2) await room.page.waitForTimeout(50);
     // Free4Talk starts the app again when someone looks at a camera.
     await room.leave('ana');
     await room.join('ana', 'OWNER');
