@@ -2,6 +2,7 @@
   "name": "book-club",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
   "type": "module",
   "description": "Read a PDF together inside a Free4Talk room.",
   "scripts": {

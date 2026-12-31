@@ -1,0 +1,25 @@
+Book Club
+Copyright (c) 2026 Dipu. All rights reserved.
+
+This code is public so that people can read it and use the app. It is not open source.
+
+You may:
+- use the Book Club app for free, where its creator has published it
+- read the code here on GitHub
+
+Free4Talk may list, show and run the app in its App Store.
+
+Without written permission from the creator, you may not:
+- copy, change, publish, share or sell this code, its design, its icon or any part of them
+- publish this app, or a changed version of it, under any name
+- say or suggest that you made this app
+- remove this notice
+
+Rights that the law or GitHub's Terms of Service give you stay as they are.
+
+This licence does not cover the work of others in this repository, such as the free books, the
+fonts and the libraries. They keep their own licences. See book-club/licenses.md,
+book-club/phonon/, book-club/pdfjs/ and scripts/free-books/SOURCES.md.
+
+The app comes as it is, without any warranty. The creator is not liable for any damage that comes
+from using it.

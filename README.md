@@ -126,3 +126,8 @@ Store and choose **Add New App**. The steps for the public store are in Free4Tal
 - The free books are in the public domain. [Where they come from](scripts/free-books/SOURCES.md)
 - Word meanings: [Wiktionary](https://www.wiktionary.org), CC BY-SA
 - Licences of the libraries and fonts in the app: [licenses.md](book-club/licenses.md)
+
+## License
+
+Copyright (c) 2026 Dipu. All rights reserved. You can use the app for free, but you may not copy the
+code or publish it as your own. See [LICENSE](LICENSE).
