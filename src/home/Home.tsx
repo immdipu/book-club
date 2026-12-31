@@ -8,12 +8,13 @@ import { forgetBook, openFile, openFree, openSaved } from '../reading.ts';
 import { joinTable, startReading } from '../room/together.ts';
 import { canJoin, companions } from '../room/who.ts';
 import { useApp } from '../state.ts';
-import { Avatar } from '../ui/Profile.tsx';
+import { Avatar, inkOf } from '../ui/Profile.tsx';
 
 export function Home() {
   const library = useApp((state) => state.library);
   const canKeepBooks = useApp((state) => state.canKeepBooks);
   const people = useApp((state) => state.people);
+  const ink = useApp((state) => state.ink);
   const isRoomReading = useApp((state) => canJoin(state) && companions(state).length > 0);
 
   // Gets ready to open a book while this person looks at the shelf. When others are here, the pages they read may be
@@ -25,7 +26,7 @@ export function Home() {
   }, [isAlone]);
 
   return (
-    <main className="home">
+    <main className="home" style={{ ['--mine' as string]: inkOf(ink) }}>
       <div className="home-top">
         <span className="wordmark">Book Club</span>
         <span className="faces">
@@ -35,7 +36,11 @@ export function Home() {
         </span>
       </div>
       <section className="home-start">
-        <h1>Read a book together</h1>
+        <h1>
+          <span>Open a book,</span>
+          <br />
+          <span>read it together</span>
+        </h1>
         <div className="home-actions">
           {isRoomReading && <NowReading />}
           <OpenButton isFirst={!isRoomReading} />

@@ -258,6 +258,15 @@ iframe {
 /* ---------- Home ---------- */
 
 .home {
+  /* The marker of the headline is stronger than the highlighters on a page. */
+  --ink-0: #ffe04a;
+  --ink-1: #ff9ec6;
+  --ink-2: #86d2ff;
+  --ink-3: #97e680;
+  --ink-4: #ffb861;
+  --ink-5: #cbb0ff;
+  --ink-6: #6fe3cf;
+  --ink-7: #ff998a;
   --side: max(20px, calc(50% - 420px));
   --cover: 104px;
   --cover-height: calc(var(--cover) * 1.53);
@@ -278,9 +287,47 @@ iframe {
 .home-start {
   margin-top: 40px;
 }
+/* The one bold thing here, marked with this person's own highlighter. */
 .home h1 {
-  font: 300 28px/1.2 var(--book);
-  letter-spacing: -0.01em;
+  font: 720 clamp(38px, 11.4vw, 60px) / 1.16 'Atkinson Hyperlegible Next Variable', var(--ui);
+  -webkit-font-smoothing: auto;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+.home h1 span {
+  display: inline-block;
+  padding: 0 0.16em 0.04em;
+  margin-left: -0.16em;
+  position: relative;
+  z-index: 0;
+  color: #14202b;
+}
+.home h1 span::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0.14em 0 0.06em;
+  background: var(--mine);
+  border-radius: 0.09em 0.22em 0.12em 0.2em;
+  transform: rotate(-0.5deg);
+  transform-origin: left;
+  animation: marker 480ms var(--move) both 120ms;
+}
+.home h1 span:last-child::before {
+  transform: rotate(0.35deg);
+  animation-delay: 420ms;
+}
+/* Dark letters on a dark page can't be read before the marker is there. */
+[data-theme='night'] .home h1 span::before {
+  animation: none;
+}
+@keyframes marker {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
 }
 .home-note {
   max-width: 46ch;
@@ -300,6 +347,8 @@ iframe {
   padding: 0 15px 0 12px;
 }
 .now-reading {
+  flex: 0 1 auto;
+  min-width: 0;
   max-width: 100%;
 }
 .now-reading .faces {
@@ -464,18 +513,25 @@ iframe {
   }
   .home-start {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(24ch, 1fr) auto;
     align-items: end;
     gap: 0 32px;
+  }
+  .home h1 {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    font-size: clamp(38px, 4.7vw, 66px);
   }
   .home-actions {
     grid-column: 2;
     grid-row: 1 / 3;
+    flex-wrap: nowrap;
+    min-width: 0;
     margin: 0;
   }
   .home-note {
     max-width: none;
-    margin-top: 6px;
+    margin-top: 14px;
   }
   .shelves {
     container-type: inline-size;
@@ -2014,8 +2070,20 @@ iframe {
   .home {
     padding-top: 14px;
   }
+  /* The faces stand beside the headline. */
+  .wordmark {
+    display: none;
+  }
+  .home-top {
+    position: absolute;
+    top: 14px;
+    right: var(--side);
+  }
   .home-start {
-    margin-top: 10px;
+    margin-top: 0;
+  }
+  .home h1 {
+    font-size: clamp(29px, 12vh, 49px);
   }
   .shelves {
     gap: 26px;
@@ -2082,23 +2150,12 @@ iframe {
   .faces-button {
     padding: 0 4px;
   }
-  .wordmark {
-    display: none;
-  }
-  .home-top {
-    position: absolute;
-    top: 14px;
-    right: 20px;
-  }
   .home {
     --cover: 92px;
     --between: 16px;
   }
-  .home-start {
-    margin-top: 0;
-  }
   .home h1 {
-    font-size: 22px;
+    font-size: 29px;
   }
   .home-actions {
     margin-top: 12px;

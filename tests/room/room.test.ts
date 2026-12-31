@@ -527,7 +527,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.inPeople('ana', 'Read alone');
     await room.of('ana').getByRole('button', { name: 'Stop for everyone' }).click();
     await room.of('minh').getByText('closed the book').waitFor();
-    await room.of('minh').getByRole('heading', { name: 'Read a book together' }).waitFor();
+    await room.of('minh').getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
     await room.isOn('ana', 1);
     await room.done();
   });
@@ -696,7 +696,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.inPeople('ana', 'Close for everyone');
     await room.of('yusuf').getByText('closed the book.').waitFor();
     assert.equal(await room.of('yusuf').getByText('The room is reading').count(), 0, 'nothing is left to ask');
-    for (const id of ['ana', 'yusuf']) await room.of(id).getByRole('heading', { name: 'Read a book together' }).waitFor();
+    for (const id of ['ana', 'yusuf']) await room.of(id).getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
     await room.of('minh').getByText('stopped reading together. You can go on alone.').waitFor();
     await room.page.waitForTimeout(500);
     await room.isOn('minh', 1);
@@ -899,7 +899,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('ana').getByRole('button', { name: 'The Happy Prince' }).first().click();
     await room.of('ana').getByText('Opening The Happy Prince').waitFor();
     await room.of('ana').getByRole('button', { name: 'Cancel' }).click();
-    await room.of('ana').getByRole('heading', { name: 'Read a book together' }).waitFor();
+    await room.of('ana').getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
     await room.of('ana').getByRole('button', { name: 'Aesop’s Fables' }).first().click();
     await room.of('ana').getByText('Opening Aesop').waitFor();
     await room.key('ana', 'Escape');
