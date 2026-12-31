@@ -1509,6 +1509,9 @@ iframe {
   font-size: 14.5px;
   line-height: 1.4;
 }
+.compact .more {
+  min-height: 34px;
+}
 .compact footer {
   position: static;
   padding: 0 6px 6px;
