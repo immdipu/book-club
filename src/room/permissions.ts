@@ -32,6 +32,3 @@ export function askersOf(state: State): string[] {
     (id) => state.others[id].wantsControl && !hasControl(state, id),
   );
 }
-
-/** Free4Talk closes the app when the owner leaves. Until then, the pages that have arrived can still be read. */
-export const isOwnerGone = (state: State) => state.me !== null && ownerOf(state) === undefined;

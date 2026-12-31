@@ -75,15 +75,18 @@ function Waiting() {
   }
   return (
     <>
-      <p className="choosing">
-        {owner && <Avatar id={owner} size={32} />}
-        <span>
-          {owner && <Name id={owner} width={150} />}
-          is choosing a book
-        </span>
-      </p>
+      {owner && (
+        <p className="choosing">
+          <Avatar id={owner} size={32} />
+          <span>
+            <Name id={owner} width={150} />
+            is choosing a book
+          </span>
+        </p>
+      )}
       <p className="home-note">
-        It opens here by itself. To read a PDF of your own, open Book Club yourself.
+        {owner && 'It opens here by itself. '}
+        To read a PDF of your own, open Book Club yourself.
       </p>
     </>
   );

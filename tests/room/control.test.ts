@@ -24,6 +24,22 @@ describe('view and control', () => {
     await room.finish();
   });
 
+  it('closes the book for everyone when the owner leaves, and opens it when they are back', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFreeBook('ana', title);
+    for (const id of ['minh', 'yusuf']) await room.waitForTitle(id, title);
+    await room.giveControl('ana', 0);
+    await room.leave('ana');
+    for (const id of ['minh', 'yusuf']) {
+      await room.of(id).getByText('The person who shared the book has left.').waitFor();
+      assert.equal(await room.of(id).locator('.rail').count(), 0);
+    }
+    await room.join('ana', 'OWNER');
+    await room.openFreeBook('ana', title);
+    for (const id of ['minh', 'yusuf']) await room.waitForTitle(id, title);
+    await room.finish();
+  });
+
   it('keeps what someone does who can only view on their own screen', async () => {
     const room = await Room.open('ana,minh');
     await room.openFreeBook('ana', title);

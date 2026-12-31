@@ -2,7 +2,7 @@ import { type CSSProperties, useEffect, useMemo, useRef, useState } from 'react'
 import { type PageText, textBetween, type Word } from '../../pdf/pageText.ts';
 import { type Box, boxesFor, findWordAt } from '../../pdf/wordBoxes.ts';
 import { type Finger, type Mark, markKey } from '../../room/messages.ts';
-import { hasControl, isOwnerGone } from '../../room/permissions.ts';
+import { hasControl } from '../../room/permissions.ts';
 import { get, type OpenBook, useApp } from '../../state.ts';
 import { Avatar } from '../../ui/Profile.tsx';
 import { lowFrame, useMedia } from '../../ui/useMedia.ts';
@@ -146,7 +146,6 @@ type SentPageProps = DrawnPageProps & { text: PageText | null };
 function SentPage({ book, page, text, width, onDrawn }: SentPageProps) {
   const [url, setUrl] = useState('');
   const [isShown, setIsShown] = useState(false);
-  const isGone = useApp(isOwnerGone);
   useEffect(() => {
     if (book.pages.kind !== 'sent') return;
     let isCurrent = true;
@@ -165,10 +164,7 @@ function SentPage({ book, page, text, width, onDrawn }: SentPageProps) {
   return (
     <>
       {!isShown && hasWords && <DraftPage text={text} width={width} />}
-      {!isShown && !hasWords && !isGone && <span className="page-waiting" />}
-      {!isShown && !hasWords && isGone && (
-        <p className="page-gone">This page did not arrive before the book left.</p>
-      )}
+      {!isShown && !hasWords && <span className="page-waiting" />}
       {url && (
         <div className={isShown ? 'picture' : 'picture hidden'}>
           <img

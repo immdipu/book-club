@@ -261,14 +261,6 @@ export class RemotePages {
     }, flipPause);
   }
 
-  /** Starts over, because the person with the PDF has just come back. */
-  askNow() {
-    for (const page of this.watched) {
-      if (!this.hasPicture(page)) this.entry(page).parts = [];
-    }
-    if (this.watched.length > 0) this.report(true);
-  }
-
   receive(message: Piece) {
     if (message.book !== this.book) return;
     this.arrived = message.number;

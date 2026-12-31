@@ -92,6 +92,15 @@ function receivePresence(from: string, presence: Presence) {
   sendPresence();
 }
 
+/** The owner has left, and the book is theirs. If they come back, they send their table again. */
+export function closeSharedBook() {
+  const hadBook = get().table?.book;
+  set({ table: null, wantsControl: false });
+  cancelOpening();
+  closeBook();
+  if (hadBook) showNotice('The person who shared the book has left.');
+}
+
 /** The owner opened or closed a book, or changed who has control. */
 function receiveTable(from: string, arrived: Table) {
   const { table, book } = get();

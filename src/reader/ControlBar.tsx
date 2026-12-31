@@ -1,20 +1,13 @@
 import { X } from 'lucide-react';
 import { decline, setControl, toggleAsking } from '../room/control.ts';
-import {
-  askersOf,
-  hasControl,
-  isOwner,
-  isOwnerGone,
-  otherReaders,
-  ownerOf,
-} from '../room/permissions.ts';
+import { askersOf, hasControl, isOwner, otherReaders, ownerOf } from '../room/permissions.ts';
 import { goToRoom } from '../room/roomPage.ts';
 import { set, type State, useApp } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 import { useSettled } from '../ui/useSettled.ts';
 
 /** The bar is only needed when somebody else is in the book. */
-export const hasControlBar = (state: State) => otherReaders(state).length > 0 || isOwnerGone(state);
+export const hasControlBar = (state: State) => otherReaders(state).length > 0;
 
 /** Says who has control. The owner gives it here, and the others ask for it here. */
 export function ControlBar() {
@@ -26,12 +19,7 @@ export function ControlBar() {
   if (!isShown) return null;
   if (asker !== undefined) return <Asker key={asker} id={asker} />;
   if (amOwner || isInControl) return <InControl canShare={amOwner} />;
-  if (owner !== undefined) return <Viewer owner={owner} />;
-  return (
-    <div className="control-bar">
-      <span className="bar-text">The person who shared this book has left</span>
-    </div>
-  );
+  return owner === undefined ? null : <Viewer owner={owner} />;
 }
 
 function InControl({ canShare }: { canShare: boolean }) {

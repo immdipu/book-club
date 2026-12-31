@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import type { Presence } from '../../src/room/messages.ts';
-import { askersOf, hasControl, isOwner, isOwnerGone } from '../../src/room/permissions.ts';
+import { askersOf, hasControl, isOwner } from '../../src/room/permissions.ts';
 import type { State } from '../../src/state.ts';
 import { book, table } from './tables.ts';
 
@@ -46,7 +46,6 @@ test('only one person is the owner, and outside a room everyone is', () => {
   );
   const alone = roomOf('nobody', { people: [] });
   assert.equal(isOwner(alone) && hasControl(alone), true);
-  assert.equal(isOwnerGone(alone), false);
 });
 
 test('only the owner has to answer people who ask for control', () => {
@@ -56,6 +55,5 @@ test('only the owner has to answer people who ask for control', () => {
 
 test('nobody gets control because the owner has left', () => {
   const room = roomOf('yusuf', { people: people.slice(1) });
-  assert.equal(isOwnerGone(room), true);
   assert.equal(hasControl(room), false);
 });

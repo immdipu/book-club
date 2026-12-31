@@ -37,8 +37,3 @@ export function watchPages() {
   const hasNext = next !== page && next < book.pageCount;
   book.pages.remote.watch(...(hasNext ? [page, next] : [page]));
 }
-
-export function askForPagesNow() {
-  const { book } = get();
-  if (book?.pages.kind === 'sent') book.pages.remote.askNow();
-}

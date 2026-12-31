@@ -1,8 +1,8 @@
 import { get, set } from '../state.ts';
 import { connectToRoom, type Person, sendToRoom } from './free4talk.ts';
 import { initialInk } from './ink.ts';
-import { receive } from './receive.ts';
-import { askForPagesNow } from './sharedPages.ts';
+import { ownerOf } from './permissions.ts';
+import { closeSharedBook, receive } from './receive.ts';
 import { broadcast, getPresence, newId, sendPresence, sendTable, setTable } from './table.ts';
 
 export function startRoom() {
@@ -51,10 +51,12 @@ function findVisit(me: Person): string {
 function receivePeople(list: Person[]) {
   const { me, people: before, others, fingers } = get();
   const people = withMe(list, me);
+  const hadOwner = ownerOf(get()) !== undefined;
   const present = new Set(people.map((person) => person.id));
   const onlyPresent = <Value>(byId: Record<string, Value>) =>
     Object.fromEntries(Object.entries(byId).filter(([id]) => present.has(id)));
   set({ people, others: onlyPresent(others), fingers: onlyPresent(fingers) });
+  if (hadOwner && ownerOf(get()) === undefined) closeSharedBook();
 
   const known = new Set(before.map((person) => person.id));
   const newcomers = people.filter(({ id }) => id !== me?.id && !known.has(id));
@@ -63,6 +65,4 @@ function receivePeople(list: Person[]) {
     sendToRoom(ids, { type: 'here', here: getPresence() });
     if (me?.role === 'OWNER') ids.forEach(sendTable);
   }
-  // The owner's connection is back. This person may be waiting for a page.
-  if (newcomers.some(({ role }) => role === 'OWNER')) askForPagesNow();
 }

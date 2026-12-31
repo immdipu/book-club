@@ -59,10 +59,6 @@ function readTogether(people: string[], { kilobytesPerSecond = 5000, delay = 5 }
       followers[id] = join(id);
       return followers[id];
     },
-    restartSender: () => {
-      room.sender.close();
-      room.sender = newSender();
-    },
     /** Waits until everybody has something, and says how long it took. */
     async until(isThere: (pages: RemotePages) => Promise<unknown>) {
       const started = performance.now();
@@ -212,14 +208,11 @@ test('sending pages', { concurrency: true }, async (sending) => {
       room.turnTo(0);
       await room.until((pages) => pages.picture(1));
     }),
-    sending.test('goes on after the follower or the sender starts again', async () => {
+    sending.test('goes on after the follower starts again', async () => {
       const room = readTogether(['minh'], { kilobytesPerSecond: 200 });
       room.turnTo(0);
       await room.until((pages) => pages.text(0));
       room.comeBack('minh').watch(0, 1);
-      await room.until((pages) => pages.picture(0));
-      room.restartSender();
-      room.followers.minh.askNow();
       await room.until((pages) => pages.picture(1));
     }),
   ];
