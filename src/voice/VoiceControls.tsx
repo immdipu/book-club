@@ -1,4 +1,5 @@
 import { Headphones, Square, Volume2, VolumeX, X } from 'lucide-react';
+import { useEffect } from 'react';
 import { changeLook, get, set, useApp } from '../state.ts';
 import { Dialog } from '../ui/Dialogs.tsx';
 import { loadHumanVoice, voiceMegabytes } from './humanVoice.ts';
@@ -65,20 +66,27 @@ export function TapToHear() {
   );
 }
 
+const close = () => set({ isAskingForHumanVoice: false });
+
+/** Loads the human voice and starts to read, unless the question was closed in the meantime. */
+async function load() {
+  await loadHumanVoice();
+  if (!get().isAskingForHumanVoice) return;
+  close();
+  if (get().humanVoice === 'ready') void startVoice();
+}
+
 /** Comes up before the first listening. */
 export function VoiceQuestion() {
   const isShown = useApp((state) => state.isAskingForHumanVoice);
   const isLoading = useApp((state) => state.humanVoice === 'loading');
   const progress = useApp((state) => state.humanVoiceProgress);
+  useEffect(() => {
+    // The voice was picked in the settings a moment ago and is still on its way.
+    if (isShown && get().humanVoice === 'loading') void load();
+  }, [isShown]);
   if (!isShown) return null;
 
-  const close = () => set({ isAskingForHumanVoice: false });
-  const load = async () => {
-    await loadHumanVoice();
-    if (!get().isAskingForHumanVoice) return;
-    close();
-    if (get().humanVoice === 'ready') void startVoice();
-  };
   const startSimple = () => {
     close();
     // If the human voice is still loading, it takes over when it is ready.

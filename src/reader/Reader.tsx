@@ -6,6 +6,7 @@ import { turnTo } from '../room/roomPage.ts';
 import { get, set, type Sheet, useApp } from '../state.ts';
 import { lowFrame, oneRowFrame, useMedia } from '../ui/useMedia.ts';
 import { TapToHear, VoiceOffer, VoiceQuestion } from '../voice/VoiceControls.tsx';
+import { VoicesSheet } from '../voice/VoicesSheet.tsx';
 import { WordCard } from '../words/WordCard.tsx';
 import { ContentsSheet } from './ContentsSheet.tsx';
 import { HeldBar } from './HeldBar.tsx';
@@ -79,6 +80,7 @@ function Tools({ sheet }: { sheet: Sheet }) {
       <div className={sheet ? undefined : 'leaving'} inert={!sheet}>
         {shown === 'contents' && <ContentsSheet />}
         {shown === 'look' && <LookSheet />}
+        {shown === 'voices' && <VoicesSheet />}
         {shown === 'people' && <PeopleSheet />}
       </div>
       <QuizCard />

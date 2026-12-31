@@ -53,7 +53,7 @@ export type PasswordQuestion = {
 /** A range of words on one page. */
 export type Place = { page: number; from: number; to: number };
 
-export type Sheet = 'contents' | 'look' | 'people' | null;
+export type Sheet = 'contents' | 'look' | 'voices' | 'people' | null;
 
 export type State = {
   // The room

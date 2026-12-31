@@ -109,6 +109,31 @@ const button = (room: Room, id: string, name: string | RegExp) =>
   room.of(id).getByRole('button', { name });
 
 describe('listening on phones', { concurrency: 4 }, () => {
+  it('plays a sample of a voice, and reads to everyone in the voice from the list', async () => {
+    const { room, waitForVoice } = await openRoom('ana,minh');
+    await room.waitForPage('minh', 2);
+    await room.page.evaluate(() =>
+      addEventListener('message', ({ data }) => {
+        if (data?.data?.voice) (window as any).speaker = data.data.voice.speaker;
+      }),
+    );
+    await button(room, 'ana', 'Text size and colours').click();
+    await button(room, 'ana', 'More voices').click();
+    await button(room, 'ana', 'Hear Brooklyn').click();
+    await button(room, 'ana', 'Stop Brooklyn').click();
+    await button(room, 'ana', 'Hear Brooklyn').waitFor();
+    await button(room, 'ana', /^Brooklyn/).click();
+    await room
+      .of('ana')
+      .locator('.voice-name[aria-pressed=true]', { hasText: 'Brooklyn' })
+      .waitFor();
+    await room.press('ana', 'Escape');
+    await button(room, 'ana', 'Listen together').click();
+    await waitForVoice('ana', 'human');
+    assert.equal(await room.page.evaluate(() => (window as any).speaker), 'brooklyn');
+    await room.finish();
+  });
+
   it('uses the simple voice within seconds on a phone that is too slow, and only there', async () => {
     const { room, heard, waitForVoice } = await openRoom('ana,minh');
     await room.waitForPage('minh', 2);

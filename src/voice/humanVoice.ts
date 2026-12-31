@@ -5,16 +5,12 @@ import type { ModelSpec, PhononTTS } from 'phonon-tts';
 import type { Speaker } from '../room/messages.ts';
 import { readSetting, saveSetting } from '../settings.ts';
 import { changeLook, get, set, showNotice } from '../state.ts';
+import { humanVoices } from './voices.ts';
 
 export const voiceMegabytes = 70;
 
 const voicesUrl =
   'https://huggingface.co/gradium/phonon-voices/resolve/6eb682034a8b7ddf8b0cc14664975b93f1bcb403/voices';
-const voiceFiles: Record<Speaker, string> = {
-  woman: 'vjFyp2BcCyTlUmYb',
-  man: 'JOW0vchyswkQUMDS',
-  story: 'gSgG5Tor0GPEnqzC',
-};
 
 /** With too little memory the browser would close the whole room, not only this app. */
 export const canUseHumanVoice = () =>
@@ -240,7 +236,7 @@ function checkSpeed(samples: number, sampleRate: number) {
 async function makeWav(text: string, speaker: Speaker, signal: AbortSignal): Promise<Blob> {
   const tts = engine!;
   if (!tts.voices.includes(speaker)) {
-    await tts.addVoice(speaker, `${voicesUrl}/${voiceFiles[speaker]}.safetensors`);
+    await tts.addVoice(speaker, `${voicesUrl}/${humanVoices[speaker].file}.safetensors`);
   }
   if (!hasSpoken) saveSetting(testKey, '1');
   const stream = tts.stream(readRomanNumbers(text), { voice: speaker, signal });

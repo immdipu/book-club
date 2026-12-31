@@ -36,6 +36,25 @@ export function speak(
   ownSpeech = speech;
 }
 
+/** Plays the sample of a voice. Only this person hears it. Call this during a tap. */
+export function playSample(speaker: Speaker, onPlayingChange: (isPlaying: boolean) => void) {
+  if (get().minimized) return;
+  stopSound();
+  onPlayingChange(true);
+  const sample = new Promise<void>((finish) => {
+    finishCurrent = finish;
+    player ??= new Audio();
+    player.src = `voices/${speaker}.mp3`;
+    player.playbackRate = 1;
+    player.onended = () => finish();
+    player.play().catch(() => finish());
+  }).then(() => {
+    if (ownSpeech === sample) ownSpeech = null;
+    onPlayingChange(false);
+  });
+  ownSpeech = sample;
+}
+
 export function stopSpeaking() {
   if (ownSpeech) stopSound();
 }

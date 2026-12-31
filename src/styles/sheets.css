@@ -271,6 +271,30 @@
   color: var(--soft);
   font-size: 12px;
 }
+.more-voices {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 40px;
+  margin: -4px 0;
+  padding: 0 4px 0 6px;
+  border-radius: 9px;
+  text-align: left;
+}
+.more-voices span {
+  color: var(--soft);
+}
+.more-voices :first-child {
+  margin-left: auto;
+}
+.more-voices svg {
+  color: var(--soft);
+}
+@media (hover: hover) and (pointer: fine) {
+  .more-voices:hover {
+    background: var(--fill);
+  }
+}
 
 .search {
   position: relative;
@@ -308,7 +332,8 @@
 
 /* Up to the edge of the sheet, so the scroll bar is not on the page numbers. */
 .list,
-.people {
+.people,
+.voices {
   margin-right: calc(-1 * var(--side));
   padding-right: calc(var(--side) - 4px);
   overflow-y: auto;
@@ -441,6 +466,45 @@
   color: var(--soft);
   font-size: 12.5px;
   line-height: 1.4;
+}
+
+.voices li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 52px;
+}
+.voices li .icon {
+  margin-left: -10px;
+  color: var(--soft);
+}
+.voices li .icon:disabled {
+  opacity: 0.35;
+}
+.voices li > svg {
+  flex: none;
+  margin: 0 12px;
+}
+.voice-name {
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 6px;
+  border-radius: 9px;
+  text-align: left;
+  line-height: 1.35;
+}
+.voice-name:active {
+  background: var(--fill);
+}
+.voice-name[aria-pressed='true'] {
+  font-weight: 500;
+}
+.voice-name span {
+  display: block;
+  color: var(--soft);
+  font-size: 12.5px;
+  font-weight: 400;
 }
 
 @media (min-width: 720px) {

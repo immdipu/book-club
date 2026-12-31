@@ -1,7 +1,9 @@
-import { changeLook, type Theme, useApp } from '../state.ts';
+import { ChevronRight } from 'lucide-react';
+import { changeLook, set, type Theme, useApp } from '../state.ts';
 import { Sheet } from '../ui/Sheet.tsx';
 import { canUseHumanVoice, loadHumanVoice, voiceMegabytes } from '../voice/humanVoice.ts';
 import { canReadAloud } from '../voice/speech.ts';
+import { humanVoices } from '../voice/voices.ts';
 import { SizeControl } from './SizeControl.tsx';
 
 const themes: { id: Theme; name: string }[] = [
@@ -31,6 +33,8 @@ export function LookSheet() {
   // Without the human voice on this device, the simple one is used.
   const canLoad = humanVoice === 'no' || humanVoice === 'slow';
   const voiceInUse = canLoad ? 'simple' : look.voice;
+  const isInRow = voiceInUse === 'simple' || voices.some(({ voice }) => voice === voiceInUse);
+  const otherVoice = isInRow ? null : humanVoices[voiceInUse].name;
 
   return (
     <Sheet title="Text size and colours">
@@ -112,9 +116,14 @@ export function LookSheet() {
                 </button>
               ))}
             </div>
+            <button className="more-voices" onClick={() => set({ sheet: 'voices' })}>
+              More voices
+              {otherVoice && <span>{otherVoice}</span>}
+              <ChevronRight size={16} aria-hidden="true" />
+            </button>
             {humanVoice === 'no' && (
               <p className="look-note">
-                The first three sound human. They load once, {voiceMegabytes} MB.
+                All but Simple sound human. They load once, {voiceMegabytes} MB.
               </p>
             )}
             {humanVoice === 'loading' && progress < 100 && (

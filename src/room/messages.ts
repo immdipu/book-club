@@ -66,7 +66,20 @@ export const markKey = ({ by, id }: Pick<Mark, 'by' | 'id'>) => `${by} ${id}`;
 /** The words that someone is holding. */
 export type Finger = { page: number; from: number; to: number; done: boolean };
 
-export const speakers = ['woman', 'man', 'story'] as const;
+export const speakers = [
+  'woman',
+  'brooklyn',
+  'sterling',
+  'miles',
+  'man',
+  'bryony',
+  'hugh',
+  'story',
+  'godmother',
+  'pirate',
+  'queen',
+  'elf',
+] as const;
 
 export type Speaker = (typeof speakers)[number];
 
