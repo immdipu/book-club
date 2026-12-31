@@ -1,12 +1,37 @@
 import assert from 'node:assert/strict';
-import { describe, it } from 'node:test';
+import { createServer } from 'node:http';
+import type { AddressInfo } from 'node:net';
+import { after, before, describe, it } from 'node:test';
 import { Room } from './helpers.ts';
 
 const modelSize = 20_000_000;
-const allowAll = {
-  'access-control-allow-origin': '*',
-  'access-control-expose-headers': '*',
-};
+
+type Download = { parts: number[]; isStuck: boolean };
+const downloads: Download[] = [];
+
+/** Stands in for Hugging Face. Every room has a number, and asks for a model of its own. */
+const modelServer = createServer((request, response) => {
+  const allowAll = {
+    'access-control-allow-origin': '*',
+    'access-control-allow-headers': '*',
+    'access-control-expose-headers': '*',
+  };
+  if (request.method === 'OPTIONS') return response.writeHead(204, allowAll).end();
+  const download = downloads[Number(request.url!.split('/')[1])];
+  const [from, to] = request.headers.range!.match(/\d+/g)!.map(Number);
+  download.parts.push(from / 1_000_000);
+  // A phone that lost its connection gets no answer at all.
+  if (download.isStuck && from > 0) return;
+  const size = Math.min(to + 1, modelSize) - from;
+  const range = `bytes ${from}-${from + size - 1}/${modelSize}`;
+  response.writeHead(206, { ...allowAll, 'content-range': range, 'content-length': size });
+  response.end(Buffer.alloc(size));
+});
+before(() => new Promise<void>((resolve) => modelServer.listen(0, '127.0.0.1', resolve)));
+after(() => {
+  modelServer.closeAllConnections();
+  modelServer.close();
+});
 
 /**
  * Stands in for the human voice. `window.slowness` is how long a second of sound takes to make, in seconds. The sound
@@ -71,29 +96,16 @@ const listenIn = () => {
 
 async function openRoom(people: string, script: () => void = listenIn) {
   const room = await Room.open(people, '', undefined, script);
-  const parts: number[] = [];
-  const state = { parts, isStuck: false };
+  const download: Download = { parts: [], isStuck: false };
+  const { port } = modelServer.address() as AddressInfo;
+  const model = `http://127.0.0.1:${port}/${downloads.push(download) - 1}/model.q8.gguf`;
   const javascript = (body: string) => ({ contentType: 'text/javascript', body });
   await room.page.route('**/phonon/index.js', (route) => route.fulfill(javascript(fakeEngine)));
   await room.page.route('**/phonon/hub.js', (route) =>
     route.fulfill(
-      javascript(
-        `export const resolveHubModel = async () => ({ weights: { q8: 'https://voice.test/model.q8.gguf' } });`,
-      ),
+      javascript(`export const resolveHubModel = async () => ({ weights: { q8: '${model}' } });`),
     ),
   );
-  await room.page.route('https://voice.test/**', (route) => {
-    const [from, to] = route.request().headers().range.match(/\d+/g)!.map(Number);
-    parts.push(from / 1_000_000);
-    // A phone that lost its connection gets no answer at all.
-    if (state.isStuck && from > 0) return;
-    const size = Math.min(to + 1, modelSize) - from;
-    return route.fulfill({
-      status: 206,
-      headers: { ...allowAll, 'content-range': `bytes ${from}-${from + size - 1}/${modelSize}` },
-      body: Buffer.alloc(size),
-    });
-  });
   await room.openFreeBook('ana', 'The Happy Prince');
   await room.press('ana', 'ArrowRight');
   const heard = (id: string) =>
@@ -102,7 +114,7 @@ async function openRoom(people: string, script: () => void = listenIn) {
     room
       .of(id)
       .waitForFunction((voice) => (window as any).heard.some((h: any) => h.voice === voice), voice);
-  return { room, download: state, heard, waitForVoice };
+  return { room, download, heard, waitForVoice };
 }
 
 const button = (room: Room, id: string, name: string | RegExp) =>

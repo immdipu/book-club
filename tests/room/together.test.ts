@@ -163,6 +163,24 @@ describe('reading together', { concurrency: 5 }, () => {
     await room.finish();
   });
 
+  it('turns the page for everyone, also when the news about control comes later', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFreeBook('ana', 'The Happy Prince');
+    await room.waitForPage('minh', 1);
+    const table = await room.watchTable();
+    // Messages from two people can arrive in any order.
+    await room.page.evaluate(() => ((window as any).room.people.get('minh').ready = false));
+    await room.giveControl('ana', 1);
+    await room.of('yusuf').getByText('You have control now').waitFor();
+    await room.page.evaluate(() => ((window as any).room.people.get('minh').ready = true));
+    const news = await table();
+    const place = { page: 1, number: news.place.number + 1 };
+    await room.sendAs('yusuf', 'minh', { type: 'page', book: news.book.id, place });
+    await room.sendAs('ana', 'minh', { type: 'table', table: news });
+    await room.waitForPage('minh', 2);
+    await room.finish();
+  });
+
   it('catches up after a short break of the line', async () => {
     const room = await Room.open('ana,minh,yusuf');
     await room.openFreeBook('ana', 'The Happy Prince');
