@@ -119,6 +119,8 @@
   font-weight: 500;
 }
 .menu-back {
+  /* It works during the slide too. */
+  pointer-events: auto;
   display: flex;
   align-items: center;
   gap: 6px;

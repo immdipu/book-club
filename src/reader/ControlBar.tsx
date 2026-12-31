@@ -2,13 +2,15 @@ import { X } from 'lucide-react';
 import { decline, setControl, toggleAsking } from '../room/control.ts';
 import { askersOf, hasControl, otherReaders, ownerOf } from '../room/permissions.ts';
 import { goToRoom } from '../room/roomPage.ts';
-import { type State, useApp } from '../state.ts';
+import { set, type State, useApp } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 import { useSettled } from '../ui/useSettled.ts';
+import { useSwipeAway } from '../ui/useSwipeAway.ts';
 import { isPaused } from '../voice/listening.ts';
 
-/** Only people who view have the bar all the time, so only for them the page is a little smaller. */
-export const hasControlBar = (state: State) => otherReaders(state).length > 0 && !hasControl(state);
+/** People who view have the bar until they close it. As long as it is there, the page is a little smaller. */
+export const hasControlBar = (state: State) =>
+  otherReaders(state).length > 0 && !hasControl(state) && !state.isControlBarClosed;
 
 export const hasAsker = (state: State) => askersOf(state).length > 0;
 
@@ -21,17 +23,20 @@ export function ControlBar() {
   return isShown && owner !== undefined ? <Viewer owner={owner} /> : null;
 }
 
-/** Someone who can only view follows the room, goes back to it, or asks for control. */
+/**
+ * Someone who can only view follows the room, goes back to it, or asks for control. They swipe the bar away on a phone
+ * and close it with a button on a computer.
+ */
 function Viewer({ owner }: { owner: string }) {
   const roomPage = useApp((state) => state.table?.place.page ?? 0);
   const isAway = useApp((state) => !state.following && state.page !== roomPage);
   const isListening = useApp((state) => state.voice !== null);
-  const isAsking = useApp((state) => state.wantsControl);
   const isInPause = useApp(isPaused);
-  let activity = 'Shares this book with you';
+  const { swipeable, leave } = useSwipeAway(() => set({ isControlBarClosed: true }));
+  let activity = 'Shares this book';
   if (isListening) activity = isInPause ? 'Listening is paused' : 'Listening together';
   return (
-    <div className="control-bar">
+    <div className="control-bar" {...swipeable}>
       <Avatar id={owner} size={26} />
       <span className="bar-text">
         <Name id={owner} width={150} />
@@ -42,15 +47,25 @@ function Viewer({ owner }: { owner: string }) {
           Go there
         </button>
       ) : (
-        <button
-          className={isAsking ? 'quiet on' : 'quiet'}
-          aria-pressed={isAsking}
-          onClick={toggleAsking}
-        >
-          {isAsking ? 'Asked' : 'Ask for control'}
-        </button>
+        <AskButton />
       )}
+      <button className="icon bar-close" aria-label="Close" onClick={() => leave(0)}>
+        <X size={16} aria-hidden="true" />
+      </button>
     </div>
+  );
+}
+
+export function AskButton() {
+  const isAsking = useApp((state) => state.wantsControl);
+  return (
+    <button
+      className={isAsking ? 'quiet on' : 'quiet'}
+      aria-pressed={isAsking}
+      onClick={toggleAsking}
+    >
+      {isAsking ? 'Asked' : 'Ask for control'}
+    </button>
   );
 }
 

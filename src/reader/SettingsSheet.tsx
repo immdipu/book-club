@@ -44,7 +44,12 @@ function usePageChange(menu: RefObject<HTMLDivElement | null>, isShowingVoices: 
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const heights = [lastHeight.current, element.offsetHeight].map((height) => `${height}px`);
     const easing = getComputedStyle(element).getPropertyValue('--move');
-    const animation = element.animate({ height: heights }, { duration: 260, easing });
+    // A second tap on "More voices" would choose the voice that slides under the finger.
+    const pointerEvents = ['none', 'none'];
+    const animation = element.animate(
+      { height: heights, pointerEvents },
+      { duration: 260, easing },
+    );
     return () => animation.cancel();
   }, [isShowingVoices]);
 }

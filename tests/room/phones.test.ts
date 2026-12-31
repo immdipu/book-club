@@ -130,6 +130,7 @@ describe('listening on phones', { concurrency: 4 }, () => {
       }),
     );
     await button(room, 'ana', 'Text size and colours').click();
+    await room.settle('ana');
     await button(room, 'ana', 'More voices').click();
     await button(room, 'ana', 'Hear Brooklyn').click();
     await button(room, 'ana', 'Stop Brooklyn').click();

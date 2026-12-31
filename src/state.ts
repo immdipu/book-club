@@ -121,6 +121,8 @@ export type State = {
   // The screen
   look: Look;
   areBarsShown: boolean;
+  /** This person has closed the bar where they can ask for control. The list of people has the button too. */
+  isControlBarClosed: boolean;
   sheet: Sheet;
   /** The words selected with the highlighter. `done` is false while the finger is still down. */
   held: (Place & { done: boolean }) | null;
@@ -190,6 +192,7 @@ export const useApp = create<State>()(() => ({
   closedQuizId: null,
   look: readLook(),
   areBarsShown: true,
+  isControlBarClosed: false,
   sheet: null,
   held: null,
   found: null,

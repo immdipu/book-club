@@ -98,6 +98,23 @@
   border-radius: 13px;
   background: var(--panel);
   box-shadow: 0 0 0 1px var(--line);
+  /* A swipe to the side moves the bar, see useSwipeAway.ts. */
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  transition:
+    transform 200ms var(--move),
+    opacity 200ms var(--move);
+}
+.bar-close {
+  margin-left: -8px;
+}
+/* Phones have the swipe. There the button is only for screen readers. */
+@media (hover: none), (pointer: coarse) {
+  .bar-close {
+    position: absolute;
+    clip-path: inset(50%);
+  }
 }
 /* The area to tap grows only downwards, because the words begin right above the bar. */
 .control-bar :is(.primary, .quiet)::after {
@@ -120,7 +137,7 @@
   font-size: 12px;
 }
 /* Two buttons need more space. */
-.control-bar:has(.primary + .icon) {
+.control-bar:has(.icon) {
   min-width: min(100%, 334px);
 }
 @media (max-width: 300px) {

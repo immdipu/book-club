@@ -5,6 +5,7 @@ import { set, useApp } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
 import { useSettled } from '../ui/useSettled.ts';
+import { AskButton } from './ControlBar.tsx';
 
 export function PeopleSheet() {
   const people = useApp((state) => state.people);
@@ -65,6 +66,7 @@ function PersonRow({ id, canChoose }: { id: string; canChoose: boolean }) {
           </button>
         </div>
       )}
+      {isMe && !isInControl && <AskButton />}
       {canGoThere && (
         <button
           className="quiet"

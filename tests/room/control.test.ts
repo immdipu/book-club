@@ -97,6 +97,37 @@ describe('view and control', () => {
     await room.finish();
   });
 
+  it('closes the bar with a swipe or the cross, and asks for control in the list of people', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFreeBook('ana', title);
+    const bar = room.of('minh').locator('.control-bar');
+    const swipe = async (distance: number) => {
+      const box = (await bar.boundingBox())!;
+      const [x, y] = [box.x + box.width * 0.8, box.y + box.height / 2];
+      await room.page.mouse.move(x, y);
+      await room.page.mouse.down();
+      await room.page.mouse.move(x + box.width * distance, y, { steps: 5 });
+      // Slow enough not to count as a flick.
+      await room.page.waitForTimeout(400);
+      await room.page.mouse.up();
+      await room.settle('minh');
+    };
+    await bar.waitFor();
+    await swipe(-0.2);
+    // It came back, and the button under the finger was not pressed.
+    await bar.getByRole('button', { name: 'Ask for control' }).waitFor();
+    await swipe(-0.6);
+    await bar.waitFor({ state: 'detached' });
+    await room.of('yusuf').locator('.control-bar').getByRole('button', { name: 'Close' }).click();
+    await room.of('yusuf').locator('.control-bar').waitFor({ state: 'detached' });
+
+    await room.openPeople('minh');
+    await room.of('minh').getByRole('button', { name: 'Ask for control' }).click();
+    await room.of('ana').getByRole('button', { name: 'Give control' }).click();
+    await room.of('minh').getByText('You have control', { exact: true }).waitFor();
+    await room.finish();
+  });
+
   it('says “not now” to someone who asks', async () => {
     const room = await Room.open('ana,minh');
     await room.openFreeBook('ana', title);

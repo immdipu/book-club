@@ -61,7 +61,8 @@ Free4Talk passes messages between the people in a room, and each device does its
 ### Who can do what
 
 Free4Talk rooms are open to strangers, so only the owner has control at first. The owner is the
-person who opened Book Club in the room. They can give control to others, and others can ask for it.
+person who opened Book Club in the room. They can give control to others, and others can ask for it
+in the bar below the page or in the list of people.
 
 |                                            | View     | Control      | Owner        |
 | ------------------------------------------ | -------- | ------------ | ------------ |
