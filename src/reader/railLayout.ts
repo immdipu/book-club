@@ -23,7 +23,7 @@ function spread(places: number[], space: number, start: number, end: number): nu
 export function spreadPins(pins: Pin[], width: number, size: number, reach: number, handle: number): Record<string, number> {
   // On a full rail they stand closer. Otherwise the first ones would lie on the button before the rail.
   const space = Math.min(size + reach, (width - reach) / pins.length);
-  const firstAhead = handle + size - 4;
+  const firstAhead = handle + size;
   const lastAhead = width + 4 - reach;
   const sorted = [...pins].sort((one, two) => one.at - two.at || (one.id < two.id ? -1 : 1));
   const behind = sorted.filter((pin) => pin.at * width < handle - 0.5);
@@ -33,7 +33,7 @@ export function spreadPins(pins: Pin[], width: number, size: number, reach: numb
   while (ahead.length > 0 && firstAhead + (ahead.length - 1) * space > lastAhead) behind.push(ahead.shift()!);
 
   const inPixels = (group: Pin[]) => group.map((pin) => pin.at * width);
-  const behindPlaces = spread(inPixels(behind), space, -space / 2, handle - space + 4);
+  const behindPlaces = spread(inPixels(behind), space, -space / 2, handle - space);
   const aheadPlaces = spread(inPixels(ahead), space, firstAhead, lastAhead);
   return Object.fromEntries([
     ...behind.map((pin, index) => [pin.id, behindPlaces[index]]),

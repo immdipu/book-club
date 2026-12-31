@@ -241,7 +241,7 @@ test('faces on the rail do not cover each other or the handle', () => {
   for (const handle of [0, 3, 150, 297, 300]) {
     const places = Object.values(spreadPins(crowd, 300, 30, 0, handle)).concat(handle).sort((one, two) => one - two);
     for (let index = 1; index < places.length; index += 1) {
-      assert.ok(places[index] - places[index - 1] >= 25.9, `handle at ${handle}: ${places}`);
+      assert.ok(places[index] - places[index - 1] >= 29.9, `handle at ${handle}: ${places}`);
     }
     assert.ok(places[0] >= -16 && places.at(-1)! <= 304, `inside the rail: ${places}`);
   }
