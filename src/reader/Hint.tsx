@@ -72,7 +72,7 @@ export function Hint() {
   const tips = [
     'Swipe to turn the page',
     `${isTouch ? 'Tap' : 'Click'} any word to see what it means`,
-    `${isTouch ? 'Hold a word and slide' : 'Drag over words'} to highlight${together ? '. Everyone sees it' : ''}`,
+    `${isTouch ? 'Hold a word and slide' : 'Drag over words'} to highlight or react${together ? '. Everyone sees it' : ''}`,
   ];
   return (
     <div className="hint" key={step}>

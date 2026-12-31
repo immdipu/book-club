@@ -43,7 +43,26 @@ scenes with several people in Google Chrome. `npm run test:built` plays the same
 - Those pages go out in small pieces, and everyone confirms what arrived. Only a few pieces are ever on the way,
   so a slow line never fills up and voices have room.
 - Free books are not sent at all. Every device loads them from the app.
-- Highlights point at word numbers, so they fit both the page and the large-text view.
+- Highlights point at word numbers, so they fit both the page and the large-text view. A reaction (❤️ 😂 ❓) is a
+  highlight with a mood.
+
+## Who may do what
+
+Free4Talk rooms are open to strangers, so friendly people can join in, but nobody can take the book away from them.
+The rules are in `src/room/who.ts`.
+
+| | The host | Whoever has the turn | Everyone else |
+|---|---|---|---|
+| Follow, look around on their own screen, highlight, react | yes | yes | yes |
+| Turn the page for the room | after taking the turn, at any time | yes | asks to read |
+| Open another book for the room, or close this one | yes | asks | asks |
+| Block someone, or take away anybody's highlight | yes | no | no |
+
+- The host is whoever opened Book Club in the room (Free4Talk's `OWNER`). When they are gone, it is whoever opened the
+  book. That person may also take the turn and change the book while the owner is there.
+- When both are gone, the others can go on by themselves, so nobody gets stuck.
+- Anyone can change the app on their own device. So every device checks who sent a new book, and whatever a blocked
+  person sends is ignored. Free4Talk writes the sender's name on each message, so that name can be trusted.
 
 ## Where things are kept
 

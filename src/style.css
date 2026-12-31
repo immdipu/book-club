@@ -813,6 +813,10 @@ iframe {
   white-space: nowrap;
   animation: pop 260ms var(--move);
 }
+/* The red ones would sink into dark paper. */
+[data-theme='night'] :is(.mood, .face-mood, .held-mood) {
+  filter: brightness(1.4);
+}
 .marks > .mood {
   transform: translate(-100%, -50%);
 }
