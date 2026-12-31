@@ -1,7 +1,7 @@
 import { memo, useEffect, useMemo, useRef, useState } from 'react';
 import { isCutByLineEnd, isReadable, type PageText } from '../book/pageText.ts';
 import { get, useApp, type OpenBook } from '../state.ts';
-import { Avatar, inkOf } from '../ui/Profile.tsx';
+import { Avatar } from '../ui/Profile.tsx';
 import { bringIntoView } from './bringIntoView.ts';
 import { isDarkPicture } from './PicturePage.tsx';
 import { Ribbon } from './Ribbon.tsx';
@@ -58,32 +58,30 @@ function wordUnder(x: number, y: number): number {
 function Paragraphs({ text, page }: { text: PageText; page: number }) {
   const marks = useApp((state) => state.marks);
   const fingers = useApp((state) => state.fingers);
-  const others = useApp((state) => state.others);
   const held = useApp((state) => state.held);
   const asked = useApp((state) => state.asked);
   const found = useApp((state) => state.found);
-  const myInk = useApp((state) => state.ink);
 
-  const { colors, deep } = useMemo(() => {
-    const colors = new Map<number, number>();
-    // Words that are held right now would not show on a highlight of the same colour, so there it is deeper.
+  const { inked, deep } = useMemo(() => {
+    const inked = new Set<number>();
+    // Words that are held right now would not show on a highlight, so there it is deeper.
     const deep = new Set<number>();
-    const paint = (from: number, to: number, ink: number, isHeld: boolean) => {
+    const paint = (from: number, to: number, isHeld: boolean) => {
       for (let word = from; word <= Math.min(to, text.words.length - 1); word += 1) {
-        if (isHeld && colors.get(word) === ink) deep.add(word);
-        colors.set(word, ink);
+        if (isHeld && inked.has(word)) deep.add(word);
+        inked.add(word);
       }
     };
     const kept = marks.filter((mark) => mark.page === page);
-    for (const mark of kept) paint(mark.from, mark.to, mark.ink, false);
-    for (const [id, finger] of Object.entries(fingers)) {
+    for (const mark of kept) paint(mark.from, mark.to, false);
+    for (const finger of Object.values(fingers)) {
       // Words that were just kept already have their colour.
       const isKept = kept.some((mark) => mark.from === finger.from && mark.to === finger.to);
-      if (finger.page === page && !isKept) paint(finger.from, finger.to, others[id]?.ink ?? 0, true);
+      if (finger.page === page && !isKept) paint(finger.from, finger.to, true);
     }
-    if (held?.page === page) paint(held.from, held.to, myInk, true);
-    return { colors, deep };
-  }, [marks, fingers, others, held, myInk, page, text]);
+    if (held?.page === page) paint(held.from, held.to, true);
+    return { inked, deep };
+  }, [marks, fingers, held, page, text]);
 
   const faces = useMemo(() => {
     const byWord = new Map<number, string>();
@@ -106,7 +104,7 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
             index={index}
             text={isCut ? word.text.slice(0, -1) : word.text}
             space={!isCut && !word.glued && index < one.to}
-            ink={colors.get(index)}
+            isInked={inked.has(index)}
             isDeep={deep.has(index)}
             isRinged={index === askedWord || isFound(index)}
             isTarget={isFound(index) && index === found?.from}
@@ -128,7 +126,7 @@ type FlowWordProps = {
   index: number;
   text: string;
   space: boolean;
-  ink?: number;
+  isInked: boolean;
   isDeep: boolean;
   isRinged: boolean;
   /** The first of the words someone jumped to. */
@@ -137,7 +135,7 @@ type FlowWordProps = {
   face?: string;
 };
 
-const FlowWord = memo(function FlowWord({ index, text, space, ink, isDeep, isRinged, isTarget, face }: FlowWordProps) {
+const FlowWord = memo(function FlowWord({ index, text, space, isInked, isDeep, isRinged, isTarget, face }: FlowWordProps) {
   const element = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (element.current && isTarget) bringIntoView(element.current, 'instant');
@@ -149,8 +147,7 @@ const FlowWord = memo(function FlowWord({ index, text, space, ink, isDeep, isRin
     <span
       ref={element}
       data-word={index}
-      className={`${ink === undefined ? '' : 'inked'} ${isDeep ? 'deep' : ''} ${isRinged ? 'asked' : ''}`}
-      style={ink === undefined ? undefined : { ['--stroke' as string]: inkOf(ink) }}
+      className={`${isInked ? 'inked' : ''} ${isDeep ? 'deep' : ''} ${isRinged ? 'asked' : ''}`}
     >
       {face && (
         <span className="flow-face">

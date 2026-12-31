@@ -1,4 +1,4 @@
-/* Book Club: a page, and thin tools around it. The only colours are the people's highlighters. */
+/* Book Club: a page, and thin tools around it. The only colours are the people's own, and the yellow of a highlight. */
 
 :root {
   --ink-0: #ffe17d;
@@ -10,6 +10,7 @@
   --ink-6: #97e6d6;
   --ink-7: #ffb0a3;
   --on-ink: #262b2f;
+  --marker: #ffe562;
 
   --ui: 'Figtree Variable', system-ui, sans-serif;
   --book: 'Literata Variable', Georgia, serif;
@@ -41,6 +42,8 @@
   --shade: 67, 55, 42;
 }
 [data-theme='night'] {
+  /* On dark paper the light yellow turns green. */
+  --marker: #ffc42e;
   --desk: #10181c;
   --paper: #182126;
   --panel: #1e282e;
@@ -763,13 +766,14 @@ iframe {
 }
 .stroke {
   position: absolute;
+  background: var(--marker);
   border-radius: 3px;
   margin: -1px -3px;
   padding: 1px 3px;
   box-sizing: content-box;
 }
-/* Kept highlights cover each other, so their colours never pile up on the words. Only words that are held
-   right now mix with the ink below them. That way they stand out on a highlight of the same colour. */
+/* Kept highlights cover each other, so the yellow never piles up on the words. Only words that are held
+   right now mix with the yellow below them. That way they stand out on a highlight. */
 .strokes,
 .stroke.live {
   mix-blend-mode: multiply;
@@ -889,22 +893,22 @@ iframe {
   color: var(--on-ink);
   forced-color-adjust: none;
   /* A fixed height keeps the strokes of two lines apart. */
-  background: linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em;
+  background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
 }
 [data-theme='night'] .flow .inked {
   color: var(--text);
   background: linear-gradient(rgba(25, 34, 41, 0.64), rgba(25, 34, 41, 0.64)) no-repeat 0 56% / 100% 1.34em,
-    linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em;
+    linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
 }
-/* Words that are held right now stand out on a highlight of the same colour. */
+/* Words that are held right now stand out on a highlight. */
 .flow .deep {
-  background: linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em,
-    linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em;
+  background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em,
+    linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
   background-blend-mode: multiply;
 }
 [data-theme='night'] .flow .deep {
   background: linear-gradient(rgba(25, 34, 41, 0.54), rgba(25, 34, 41, 0.54)) no-repeat 0 56% / 100% 1.34em,
-    linear-gradient(var(--stroke), var(--stroke)) no-repeat 0 56% / 100% 1.34em;
+    linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
   background-blend-mode: normal;
 }
 .flow .asked {
@@ -1882,12 +1886,19 @@ iframe {
   text-underline-offset: 3px;
 }
 .row-mark {
-  border-left: 3px solid;
+  border-left: 3px solid var(--marker);
   padding-left: 10px;
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
   overflow: hidden;
+}
+/* As wide as the button to remove one's own. */
+.row-face {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
 }
 .row-bookmark {
   font-weight: 500;

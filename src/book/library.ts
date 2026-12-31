@@ -3,7 +3,7 @@
 // They live in the browser's Cache Storage. Inside another site's page, as on Free4Talk, Safari empties
 // IndexedDB and localStorage every time it quits, but it keeps this one (checked on iOS 18.2 and 26.0).
 
-export type SavedMark = { id: string; page: number; from: number; to: number; ink: number; text: string };
+export type SavedMark = { id: string; page: number; from: number; to: number; text: string };
 export type SavedWord = { word: string; page: number; sentence: string };
 
 export type SavedBook = {

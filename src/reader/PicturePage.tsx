@@ -3,7 +3,7 @@ import { boxesFor, textBetween, wordAt, type PageText } from '../book/pageText.t
 import type { Finger } from '../room/messages.ts';
 import { isBookGone } from '../room/who.ts';
 import { get, useApp, type OpenBook } from '../state.ts';
-import { Avatar, inkOf } from '../ui/Profile.tsx';
+import { Avatar } from '../ui/Profile.tsx';
 import { lowFrame, useMedia } from '../ui/useMedia.ts';
 import { bringIntoView } from './bringIntoView.ts';
 import { Ribbon } from './Ribbon.tsx';
@@ -181,11 +181,9 @@ function DraftPage({ text, width }: { text: PageText; width: number }) {
 function Marks({ page, text }: { page: number; text: PageText }) {
   const allMarks = useApp((state) => state.marks);
   const fingers = useApp((state) => state.fingers);
-  const others = useApp((state) => state.others);
   const held = useApp((state) => state.held);
   const asked = useApp((state) => (state.asked?.page === page ? state.asked : null));
   const found = useApp((state) => (state.found?.page === page ? state.found : null));
-  const myInk = useApp((state) => state.ink);
   const marks = useMemo(() => allMarks.filter((mark) => mark.page === page), [allMarks, page]);
   const pointers = Object.entries(fingers).filter(([, finger]) => finger.page === page && text.words[finger.from]);
   // Words that were just kept already have their colour.
@@ -197,9 +195,9 @@ function Marks({ page, text }: { page: number; text: PageText }) {
     width: `${box.w * 100}%`,
     height: `${box.h * 100}%`,
   });
-  const strokes = (key: string, from: number, to: number, ink: number, kind: string) =>
+  const strokes = (key: string, from: number, to: number, kind: string) =>
     boxesFor(text.words, from, to).map((box, index) => (
-      <span key={`${key}-${index}`} className={`stroke ${kind}`} style={{ ...place(box), background: inkOf(ink) }} />
+      <span key={`${key}-${index}`} className={`stroke ${kind}`} style={place(box)} />
     ));
 
   // Faces stand in the margin, so they never cover the words.
@@ -208,9 +206,9 @@ function Marks({ page, text }: { page: number; text: PageText }) {
   return (
     <div className="marks">
       <div className="strokes">
-        {marks.map((mark) => strokes(mark.id, mark.from, mark.to, mark.ink, 'kept'))}
-        {pointers.map(([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, others[id]?.ink ?? 0, 'live'))}
-        {held?.page === page && strokes('held', held.from, held.to, myInk, 'live')}
+        {marks.map((mark) => strokes(mark.id, mark.from, mark.to, 'kept'))}
+        {pointers.map(([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, 'live'))}
+        {held?.page === page && strokes('held', held.from, held.to, 'live')}
       </div>
       {askedWord && <span className="asked-word" style={place(askedWord)} />}
       {found && <Rings key={`${found.from}-${found.to}`} places={boxesFor(text.words, found.from, found.to).map(place)} />}

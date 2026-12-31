@@ -4,7 +4,7 @@ import { findOnPage, type Hit } from '../book/search.ts';
 import { toggleBookmark } from '../reading.ts';
 import { removeMark, turnTo } from '../room/together.ts';
 import { get, set, useApp, type Place } from '../state.ts';
-import { inkOf } from '../ui/Profile.tsx';
+import { Avatar } from '../ui/Profile.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
 
 type Tab = 'chapters' | 'marks' | 'words';
@@ -155,15 +155,17 @@ function MarkList() {
       row: (
         <div key={mark.id} className="row">
           <button onClick={() => goToWords(mark)}>
-            <span className="row-mark" style={{ borderColor: inkOf(mark.ink) }}>
-              {mark.text}
-            </span>
+            <span className="row-mark">{mark.text}</span>
             <small>{mark.page + 1}</small>
           </button>
-          {(mark.by === null || mark.by === me?.id) && (
+          {mark.by === null || mark.by === me?.id ? (
             <button className="icon" aria-label="Remove this highlight" onClick={() => removeMark(mark.id)}>
               <X size={17} aria-hidden="true" />
             </button>
+          ) : (
+            <span className="row-face">
+              <Avatar id={mark.by} size={20} />
+            </span>
           )}
         </div>
       ),

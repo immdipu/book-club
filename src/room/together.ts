@@ -432,10 +432,10 @@ export function showFinger(finger: Finger | null) {
 }
 
 export function addMark(page: number, from: number, to: number, text: string) {
-  const { me, ink, marks, together, table } = get();
+  const { me, marks, together, table } = get();
   // What I mark while I read alone gets no name, so it stays with me.
   const by = together ? (me?.id ?? null) : null;
-  const mark: Mark = { id: newId(), page, from, to, ink, by, text: text.slice(0, 1900) };
+  const mark: Mark = { id: newId(), page, from, to, by, text: text.slice(0, 1900) };
   setMarks([...marks, mark]);
   if (together && table?.book) tell({ type: 'marks', book: table.book.id, marks: [mark] });
 }

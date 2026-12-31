@@ -8,7 +8,7 @@ export function useInk(id: string): number {
   return useApp((state) => (state.me?.id === id ? state.ink : (state.others[id]?.ink ?? 0)));
 }
 
-/** Someone's picture, drawn by Free4Talk, with a ring in that person's highlighter colour. */
+/** Someone's picture, drawn by Free4Talk, with a ring in that person's own colour. */
 export const Avatar = memo(function Avatar({ id, size }: { id: string; size: number }) {
   const ink = useInk(id);
   return (

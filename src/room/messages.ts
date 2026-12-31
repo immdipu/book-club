@@ -41,7 +41,7 @@ export type Here = {
   turn: number;
 };
 
-export type Mark = { id: string; page: number; from: number; to: number; ink: number; by: string | null; text: string };
+export type Mark = { id: string; page: number; from: number; to: number; by: string | null; text: string };
 
 export type Finger = { page: number; from: number; to: number; done: boolean };
 
@@ -100,10 +100,10 @@ function readBook(value: unknown): SharedBook | null {
 
 function readMark(value: unknown): Mark | null {
   if (!isObject(value)) return null;
-  const { id, page, from, to, ink, by, text } = value;
+  const { id, page, from, to, by, text } = value;
   if (!isText(id, 60) || !isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
-  if (!isCount(ink, inkCount - 1) || (by !== null && !isText(by, 200)) || !isText(text, 2000)) return null;
-  return { id, page, from, to, ink, by, text };
+  if ((by !== null && !isText(by, 200)) || !isText(text, 2000)) return null;
+  return { id, page, from, to, by, text };
 }
 
 /** Reads a message from someone else's app. Anything unexpected becomes null and is ignored. */
@@ -199,7 +199,7 @@ export function currentReader(table: Table | null, reading: string[]): string | 
   return null;
 }
 
-/** Everyone gets their own highlighter colour. If two people clash, the later name moves to a free one. */
+/** Everyone gets their own colour. If two people clash, the later name moves to a free one. */
 export function pickInk(myId: string, myInk: number, others: Record<string, { ink: number }>): number {
   const clash = Object.entries(others).some(([id, other]) => other.ink === myInk && id < myId);
   if (!clash) return myInk;

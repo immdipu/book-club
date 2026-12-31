@@ -1054,7 +1054,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.key('ana', 'ArrowRight', 3);
     await room.isOn('minh', 4);
     const { book } = await table();
-    const mark = { page: 3, from: 0, to: 1, ink: 1, text: 'x' };
+    const mark = { page: 3, from: 0, to: 1, text: 'x' };
     await room.says('yusuf', 'minh', { type: 'marks', book: book.id, marks: [{ ...mark, id: 'false', by: 'ana' }] });
     await room.says('yusuf', 'minh', { type: 'marks', book: book.id, marks: [{ ...mark, id: 'true', from: 5, to: 6, by: 'yusuf' }] });
     await room.of('minh').locator('.stroke.kept').first().waitFor();
