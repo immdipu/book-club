@@ -92,6 +92,8 @@ function Waiting() {
 function Shelves() {
   const library = useApp((state) => state.library);
   const canKeepBooks = useApp((state) => state.canKeepBooks);
+  // The free books would jump down under the finger when "Your books" appears above them.
+  if (canKeepBooks === null) return null;
   return (
     <div className="shelves">
       {library.length > 0 && (

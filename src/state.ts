@@ -122,7 +122,8 @@ export type State = {
   notice: Notice | null;
   passwordQuestion: PasswordQuestion | null;
   library: SavedBook[];
-  canKeepBooks: boolean;
+  /** Null until the shelf has been read. */
+  canKeepBooks: boolean | null;
 };
 
 const defaultLook: Look = {
@@ -184,7 +185,7 @@ export const useApp = create<State>()(() => ({
   notice: null,
   passwordQuestion: null,
   library: [],
-  canKeepBooks: true,
+  canKeepBooks: null,
 }));
 
 export const get = useApp.getState;
