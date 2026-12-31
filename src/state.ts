@@ -197,7 +197,9 @@ export function changeLook(change: Partial<Look>) {
   saveSetting('look', JSON.stringify(look));
 }
 
-const noticeTime = 4500;
+/** Most notices are gone after 3 seconds. Long ones stay longer, and so do names, which load in their own frame. */
+const noticeTime = (text: string, person?: string) =>
+  Math.max(person ? 4500 : 3000, text.length * 65);
 export const undoTime = 10_000;
 
 let noticeKey = 0;
@@ -207,5 +209,5 @@ export function showNotice(text: string, person?: string, undo?: () => void) {
   noticeKey += 1;
   set({ notice: { text, person, undo, key: noticeKey } });
   clearTimeout(noticeTimer);
-  noticeTimer = setTimeout(() => set({ notice: null }), undo ? undoTime : noticeTime);
+  noticeTimer = setTimeout(() => set({ notice: null }), undo ? undoTime : noticeTime(text, person));
 }

@@ -66,6 +66,7 @@ person who opened Book Club in the room. They can give control to others, and ot
 | ------------------------------------------ | -------- | ------------ | ------------ |
 | Look around, tap a word, answer the quiz   | yes      | yes          | yes          |
 | Highlight                                  | only you | for everyone | for everyone |
+| Remove a shared highlight                  | no       | for everyone | for everyone |
 | Turn the page, start listening or the quiz | no       | for everyone | for everyone |
 | Open or close the book, give control       | no       | no           | yes          |
 

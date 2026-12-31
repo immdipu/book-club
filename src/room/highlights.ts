@@ -45,12 +45,8 @@ export function removeMark({ id, by }: Mark) {
   if (by !== null && table?.book) broadcast({ type: 'unmark', book: table.book.id, id });
 }
 
-/** Everyone can take away their own highlights, and the owner can take away all of them. */
-export function receiveUnmark(from: string, id: string) {
-  const isFromOwner = from === ownerOf(get());
-  const isRemoved = (mark: Mark) =>
-    mark.id === id && mark.by !== null && (mark.by === from || isFromOwner);
-  setMarks(get().marks.filter((mark) => !isRemoved(mark)));
+export function receiveUnmark(id: string) {
+  setMarks(get().marks.filter((mark) => mark.id !== id || mark.by === null));
 }
 
 /** The owner gives a newcomer the highlights that were made for everyone. */

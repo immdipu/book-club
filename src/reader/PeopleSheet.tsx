@@ -8,22 +8,26 @@ import { useSettled } from '../ui/useSettled.ts';
 
 export function PeopleSheet() {
   const people = useApp((state) => state.people);
-  const me = useApp((state) => state.me);
   const amOwner = useApp(isOwner);
-  const others = people.filter((person) => person.id !== me?.id);
+  const controlCount = useApp(
+    (state) => state.people.filter(({ id }) => hasControl(state, id)).length,
+  );
   // On a phone the list grows upwards, so every row moves when someone joins. Taps are off until it rests.
-  const isMoving = useSettled(others.length, others.length) !== others.length;
+  const isMoving = useSettled(people.length, people.length) !== people.length;
 
   return (
     <Sheet title="People reading">
-      <h2 className="sheet-title">{amOwner ? 'Who has control?' : 'Reading together'}</h2>
+      <h2 className="sheet-title">
+        {people.length === 1 ? '1 person' : `${people.length} people`} here, {controlCount} with
+        control
+      </h2>
       {amOwner && (
         <p className="people-note">
           People with control turn the pages, highlight and play the voice for everyone.
         </p>
       )}
       <ul className={isMoving ? 'people moving' : 'people'}>
-        {others.map(({ id }) => (
+        {people.map(({ id }) => (
           <PersonRow key={id} id={id} canChoose={amOwner} />
         ))}
       </ul>
@@ -32,6 +36,7 @@ export function PeopleSheet() {
 }
 
 function PersonRow({ id, canChoose }: { id: string; canChoose: boolean }) {
+  const isMe = useApp((state) => state.me?.id === id);
   const theirPage = useApp((state) => state.others[id]?.page);
   const isInBook = useApp((state) => otherReaders(state).includes(id));
   const isInControl = useApp((state) => hasControl(state, id));
@@ -41,6 +46,7 @@ function PersonRow({ id, canChoose }: { id: string; canChoose: boolean }) {
 
   let status = isInBook ? `On page ${theirPage + 1}` : 'Not in the book yet';
   if (isInControl && !canChoose) status = isTheOwner ? 'Shares this book' : 'Has control';
+  if (isMe) status = isInControl ? 'You have control' : 'You can view';
 
   return (
     <li>
@@ -49,7 +55,7 @@ function PersonRow({ id, canChoose }: { id: string; canChoose: boolean }) {
         <Name id={id} width={130} />
         <span>{status}</span>
       </span>
-      {canChoose && (
+      {canChoose && !isMe && (
         <div className="choice" role="group" aria-label="What this person can do">
           <button aria-pressed={!isInControl} onClick={() => setControl(id, false)}>
             View

@@ -107,8 +107,15 @@
     position: fixed;
     top: 48px;
   }
+  /* The slider needs every pixel here. */
+  .top-bar .icon {
+    width: 40px;
+  }
   .faces-button {
     padding: 0 4px;
+  }
+  .faces-button .avatar + .avatar {
+    margin-left: -11px;
   }
   .home {
     padding-top: 14px;

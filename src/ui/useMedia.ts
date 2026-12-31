@@ -6,8 +6,8 @@ export const lowFrame = '(max-height: 559px)';
 /** Low, but wide enough for all tools in one row. */
 export const oneRowFrame = `${lowFrame} and (min-width: 760px)`;
 
-/** Low and narrow, as on a phone. */
-export const phoneFrame = `${lowFrame} and (max-width: 639px)`;
+/** As wide as a phone. */
+export const narrowFrame = '(max-width: 639px)';
 
 export function useMedia(query: string): boolean {
   return useSyncExternalStore(

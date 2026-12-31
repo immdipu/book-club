@@ -84,9 +84,6 @@
 .control-bar :is(.primary, .quiet)::after {
   inset: 0 0 -6px;
 }
-.control-bar.mine {
-  background: color-mix(in srgb, var(--mine) var(--wash), var(--panel));
-}
 .bar-text {
   flex: 1;
   min-width: 0;
@@ -105,7 +102,7 @@
 }
 /* Two buttons need more space. */
 .control-bar:has(.primary + .icon) {
-  min-width: min(100%, 370px);
+  min-width: min(100%, 334px);
 }
 @media (max-width: 300px) {
   .control-bar > .avatar {

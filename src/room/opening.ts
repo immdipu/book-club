@@ -1,9 +1,9 @@
 import { closeBook, setPage, showBook } from '../book/currentBook.ts';
 import { closePages, newAttempt, openFree, openSaved } from '../book/openBook.ts';
 import { readShelf } from '../book/shelf.ts';
-import { get, type OpenBook, set } from '../state.ts';
+import { get, type OpenBook, set, showNotice } from '../state.ts';
 import { mainChapters, maxTitleLength, type SharedBook } from './messages.ts';
-import { isOwner } from './permissions.ts';
+import { hasControl, isOwner } from './permissions.ts';
 import { createSentBook, startSending, stopSending } from './sharedPages.ts';
 import { broadcast, newId, sendPresence, setTable } from './table.ts';
 
@@ -72,6 +72,7 @@ export async function joinTable(): Promise<void> {
   set({ following: true, ownPlace: savedPage ?? 0 });
   setPage(page);
   sendPresence();
+  if (hasControl(get())) showNotice('You have control. Everyone sees what you do.');
   // The others answer with the highlights and the quiz.
   broadcast({ type: 'hello' });
 }

@@ -5,7 +5,7 @@ import { findOnPage, type Hit } from '../pdf/search.ts';
 import { QuizButton } from '../quiz/QuizCard.tsx';
 import { removeMark } from '../room/highlights.ts';
 import { type Mark, markKey } from '../room/messages.ts';
-import { isOwner } from '../room/permissions.ts';
+import { canRemove } from '../room/permissions.ts';
 import { turnTo } from '../room/roomPage.ts';
 import { get, type Place, set, useApp } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
@@ -160,7 +160,6 @@ function MarkList() {
   const marks = useApp((state) => state.marks);
   const bookmarks = useApp((state) => state.bookmarks);
   const me = useApp((state) => state.me);
-  const amOwner = useApp(isOwner);
   // New highlights go to the end while the list is open, so no row moves away under a finger.
   const [knownMarks] = useState(() => new Set(marks.map(markKey)));
 
@@ -178,12 +177,7 @@ function MarkList() {
       page: mark.page,
       isNew: !knownMarks.has(markKey(mark)),
       row: (
-        <MarkRow
-          key={markKey(mark)}
-          mark={mark}
-          isMine={mark.by === null || mark.by === me?.id}
-          amOwner={amOwner}
-        />
+        <MarkRow key={markKey(mark)} mark={mark} isMine={mark.by === null || mark.by === me?.id} />
       ),
     })),
   ];
@@ -210,7 +204,8 @@ function BookmarkRow({ page }: { page: number }) {
   );
 }
 
-function MarkRow({ mark, isMine, amOwner }: { mark: Mark; isMine: boolean; amOwner: boolean }) {
+function MarkRow({ mark, isMine }: { mark: Mark; isMine: boolean }) {
+  const isRemovable = useApp((state) => canRemove(state, mark));
   const avatar = !isMine && (
     <span className="row-face">
       <Avatar id={mark.by!} size={20} />
@@ -223,10 +218,10 @@ function MarkRow({ mark, isMine, amOwner }: { mark: Mark; isMine: boolean; amOwn
           {mark.mood && `${emojiOf(mark.mood)} `}
           {mark.text}
         </span>
-        {amOwner && avatar}
+        {isRemovable && avatar}
         <small>{mark.page + 1}</small>
       </button>
-      {isMine || amOwner ? (
+      {isRemovable ? (
         <button
           className="icon"
           aria-label={mark.mood ? 'Remove this reaction' : 'Remove this highlight'}

@@ -5,6 +5,7 @@ import { isCutByLineEnd, type PageText, textBetween, wholeWord } from '../pdf/pa
 import { emojiOf } from '../reader/moods.ts';
 import { usePageText } from '../reader/page/usePageText.ts';
 import { addMark, removeMark, showFinger } from '../room/highlights.ts';
+import type { Mark } from '../room/messages.ts';
 import { hasControl } from '../room/permissions.ts';
 import { get, type OpenBook, set, useApp } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
@@ -274,26 +275,29 @@ function HighlightButton({
   const me = useApp((state) => state.me);
   const people = useApp((state) => state.people);
   const marks = useApp((state) => state.marks);
-  const isForEveryone = useApp((state) => state.people.length > 1 && hasControl(state));
+  const isInControl = useApp(hasControl);
+  const isForEveryone = people.length > 1 && isInControl;
   const marksHere = marks.filter(
     (mark) => mark.page === page && index >= mark.from && index <= mark.to,
   );
-  const ownMark = marksHere.find((mark) => mark.by === null || mark.by === me?.id);
-  const otherMark = marksHere.find(
-    (mark) => !mark.mood && people.some((person) => person.id === mark.by && person.id !== me?.id),
-  );
+  const isMine = (mark: Mark) => mark.by === null || mark.by === me?.id;
+  const removable = marksHere.filter((mark) => mark.by === null || isInControl);
+  // The reactions of others are removed in the list, so here the word can still be highlighted.
+  const markToRemove = removable.find(isMine) ?? removable.find((mark) => !mark.mood);
 
-  if (ownMark) {
+  if (markToRemove) {
+    const { by, mood } = markToRemove;
     const remove = () => {
-      removeMark(ownMark);
+      removeMark(markToRemove);
       set({ openWord: null });
     };
-    const label = ownMark.mood ? `Remove ${emojiOf(ownMark.mood)}` : 'Remove highlight';
+    const label = mood ? `Remove ${emojiOf(mood)}` : 'Remove highlight';
+    const avatar = by !== null && !isMine(markToRemove) && <Avatar id={by} size={20} />;
     if (isSmall) {
       return (
         <button className="icon is-on" aria-label={label} onClick={remove}>
           <X size={14} aria-hidden="true" />
-          {ownMark.mood ? emojiOf(ownMark.mood) : <Highlighter size={18} aria-hidden="true" />}
+          {avatar || (mood ? emojiOf(mood) : <Highlighter size={18} aria-hidden="true" />)}
         </button>
       );
     }
@@ -301,14 +305,18 @@ function HighlightButton({
       <button onClick={remove}>
         <X size={16} aria-hidden="true" />
         {label}
+        {avatar}
       </button>
     );
   }
 
-  if (otherMark?.by) {
+  const sharedMark = marksHere.find(
+    (mark) => !mark.mood && people.some((person) => person.id === mark.by),
+  );
+  if (sharedMark?.by) {
     return (
       <span className="marked-by">
-        <Avatar id={otherMark.by} size={26} />
+        <Avatar id={sharedMark.by} size={26} />
         {!isSmall && 'highlighted this'}
       </span>
     );

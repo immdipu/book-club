@@ -2,6 +2,7 @@
 // What someone with control does is for everyone. The others can view: what they do stays on their own screen.
 // The same rules decide which messages are accepted.
 import type { State } from '../state.ts';
+import type { Mark } from './messages.ts';
 
 export const ownerOf = ({ people }: State) => people.find((person) => person.role === 'OWNER')?.id;
 
@@ -12,6 +13,9 @@ export function hasControl(state: State, id = state.me?.id): boolean {
   if (id === undefined || id === ownerOf(state)) return true;
   return state.table?.control.includes(id) ?? false;
 }
+
+/** A shared highlight belongs to the room, so it takes control to remove it. A private one is only here. */
+export const canRemove = (state: State, mark: Mark) => mark.by === null || hasControl(state);
 
 export const isInRoom = ({ people }: State, id: string) =>
   people.some((person) => person.id === id);

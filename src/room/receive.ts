@@ -7,7 +7,7 @@ import { giveMarks, receiveFinger, receiveMarks, receiveUnmark } from './highlig
 import { pickInk } from './ink.ts';
 import { newerPage, type Presence, type QuizNews, type Table } from './messages.ts';
 import { joinTable } from './opening.ts';
-import { hasControl, isOwner, ownerOf } from './permissions.ts';
+import { hasControl, isOwner, otherReaders, ownerOf } from './permissions.ts';
 import { readMessage } from './readMessage.ts';
 import { followRoom, receivePage } from './roomPage.ts';
 import { receiveWant } from './sharedPages.ts';
@@ -48,8 +48,6 @@ export function receive(from: string, data: unknown) {
     case 'choice':
     case 'lookedUp':
       return receiveQuizNews(from, message);
-    case 'unmark':
-      return receiveUnmark(from, message.id);
   }
 
   // The rest changes what everyone sees or hears.
@@ -59,6 +57,8 @@ export function receive(from: string, data: unknown) {
       return receiveFinger(from, message.finger);
     case 'marks':
       return receiveMarks(from, message.marks);
+    case 'unmark':
+      return receiveUnmark(message.id);
     case 'voice':
       // If this device leads the voice, listening.ts sees the new name and stops.
       set({ voice: message.voice, voiceBy: from });
@@ -74,6 +74,8 @@ function receiveHello(from: string) {
   welcomeToQuiz(from);
 }
 
+let isOwnerTold = false;
+
 function receivePresence(from: string, presence: Presence) {
   const { others, table, areBarsShown } = get();
   const before = others[from];
@@ -83,6 +85,10 @@ function receivePresence(from: string, presence: Presence) {
     // The bar shows it too, but not while the bars are hidden.
     const hasJustAsked = presence.wantsControl && !before?.wantsControl;
     if (hasJustAsked && !areBarsShown) showNotice('asks for control.', from);
+    if (!isOwnerTold && otherReaders(get()).length > 0) {
+      isOwnerTold = true;
+      showNotice('You have control. Tap the faces to share it.');
+    }
   } else if (from === ownerOf(get()) && presence.version > (table?.version ?? 0)) {
     // The newest table got lost. The owner sends it again to anyone with an old one.
     sendToRoom([from], { type: 'here', here: getPresence() });

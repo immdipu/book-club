@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
-import { isBuilt, newContext, Room } from './helpers.ts';
+import { newContext, Room } from './helpers.ts';
 
 describe('highlights and bookmarks', { concurrency: 5 }, () => {
   it('scrolls to every line the reader highlights, also right after the one before', async () => {
@@ -105,28 +105,36 @@ describe('highlights and bookmarks', { concurrency: 5 }, () => {
     await room.finish();
   });
 
-  it('lets only the person who made a highlight take it away', async () => {
-    const room = await Room.open('ana,minh');
+  it('lets everyone with control take a shared highlight away, and nobody else', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.page.evaluate(() =>
+      addEventListener('message', ({ data }) => {
+        if (data?.data?.type === 'marks') (window as any).marks = data.data;
+      }),
+    );
     await room.openFreeBook('ana', 'The Happy Prince');
-    await room.waitForPage('minh', 1);
+    for (const id of ['minh', 'yusuf']) await room.waitForPage(id, 1);
     await room.press('ana', 'ArrowRight', 3);
-    await room.waitForPage('minh', 4);
+    for (const id of ['minh', 'yusuf']) await room.waitForPage(id, 4);
+    await room.giveControl('ana', 0);
     await room.drag('ana', [0.15, 0.3], [0.5, 0.34]);
     await room.of('ana').getByRole('button', { name: 'Keep highlight' }).click();
-    await room.of('minh').locator('.stroke.kept').first().waitFor();
-    // The built app has no state.ts to import.
-    if (!isBuilt) {
-      await room.of('minh').evaluate(async () => {
-        const { table, marks } = (await import('/src/state.ts' as string)).get();
-        const data = { type: 'unmark', book: table.book.id, id: marks[0].id };
-        window.parent.postMessage({ cmd: 'MESSAGE', protocol: 'TCP', to: 'ana', data }, '*');
-      });
-      await room.page.waitForTimeout(300);
-      assert.ok((await room.of('ana').locator('.stroke.kept').count()) > 0);
-    }
-    await room.openHighlights('ana');
-    await room.of('ana').getByRole('button', { name: 'Remove this highlight' }).click();
-    await room.of('minh').locator('.stroke.kept').first().waitFor({ state: 'detached' });
+    const strokes = (id: string) => room.of(id).locator('.stroke.kept');
+    for (const id of ['minh', 'yusuf']) await strokes(id).first().waitFor();
+
+    // Yusuf can only view. He has no button for it, and a message from him changes nothing.
+    await room.openHighlights('yusuf');
+    await room.of('yusuf').locator('.row .row-mark').waitFor();
+    const remove = { name: 'Remove this highlight' };
+    assert.equal(await room.of('yusuf').getByRole('button', remove).count(), 0);
+    const { book, marks } = await room.page.evaluate(() => (window as any).marks);
+    await room.sendAs('yusuf', 'ana|minh', { type: 'unmark', book, id: marks[0].id });
+    await room.page.waitForTimeout(300);
+    assert.ok((await strokes('ana').count()) > 0);
+
+    await room.openHighlights('minh');
+    await room.of('minh').getByRole('button', remove).click();
+    for (const id of ['ana', 'yusuf']) await strokes(id).first().waitFor({ state: 'detached' });
     await room.finish();
   });
 

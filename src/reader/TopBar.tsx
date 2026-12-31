@@ -4,7 +4,7 @@ import { leaveBook } from '../room/opening.ts';
 import { isOwner } from '../room/permissions.ts';
 import { set, type Sheet, useApp } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
-import { phoneFrame, useMedia } from '../ui/useMedia.ts';
+import { narrowFrame, useMedia } from '../ui/useMedia.ts';
 import { VoiceButton } from '../voice/VoiceControls.tsx';
 
 const toggleSheet = (sheet: Sheet) =>
@@ -13,10 +13,10 @@ const toggleSheet = (sheet: Sheet) =>
 export function TopBar({ children }: { children: ReactNode }) {
   const title = useApp((state) => state.book?.title);
   const people = useApp((state) => state.people);
-  const me = useApp((state) => state.me);
   const canClose = useApp(isOwner);
-  const others = people.filter((person) => person.id !== me?.id);
-  const maxFaces = useMedia(phoneFrame) ? 1 : 3;
+  const maxFaces = useMedia(narrowFrame) ? 5 : 7;
+  // The number of the others takes the place of the last face.
+  const faces = people.length > maxFaces ? people.slice(0, maxFaces - 1) : people;
 
   return (
     <header className="top-bar">
@@ -44,17 +44,17 @@ export function TopBar({ children }: { children: ReactNode }) {
           Aa
         </span>
       </button>
-      {others.length > 0 && (
+      {people.length > 1 && (
         <button
           className="faces faces-button"
           aria-label="People reading"
           onClick={() => toggleSheet('people')}
         >
-          {others.slice(0, maxFaces).map((person) => (
+          {faces.map((person) => (
             <Avatar key={person.id} id={person.id} size={24} />
           ))}
-          {others.length > maxFaces && (
-            <span className="faces-more">+{others.length - maxFaces}</span>
+          {people.length > faces.length && (
+            <span className="faces-more">+{people.length - faces.length}</span>
           )}
         </button>
       )}

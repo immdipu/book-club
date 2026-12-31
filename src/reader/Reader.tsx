@@ -16,7 +16,7 @@ import { PeopleSheet } from './PeopleSheet.tsx';
 import { Rail } from './Rail.tsx';
 import { SizeControl } from './SizeControl.tsx';
 import { TopBar } from './TopBar.tsx';
-import { ControlBar, hasControlBar, SmallControlBar } from './ControlBar.tsx';
+import { ControlBar, hasAsker, hasControlBar, SmallControlBar } from './ControlBar.tsx';
 
 export function Reader() {
   const areBarsShown = useApp((state) => state.areBarsShown);
@@ -26,7 +26,7 @@ export function Reader() {
   const book = useApp((state) => state.book);
   const page = useApp((state) => state.page);
   const quizPage = useApp((state) => state.quiz?.question.page);
-  const hasBar = useApp(hasControlBar);
+  const hasBar = useApp((state) => hasControlBar(state) || hasAsker(state));
   useKeys();
   useEffect(watchPages, [book, page, quizPage]);
 
