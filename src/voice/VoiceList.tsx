@@ -1,8 +1,7 @@
-import { Check, Play, Square } from 'lucide-react';
+import { Check, ChevronLeft, Play, Square } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { type Speaker, speakers } from '../room/messages.ts';
-import { changeLook, useApp } from '../state.ts';
-import { Sheet } from '../ui/Sheet.tsx';
+import { changeLook, set, useApp } from '../state.ts';
 import { chatterboxMegabytes, loadChatterbox } from './chatterbox.ts';
 import { loadHumanVoice, voiceMegabytes } from './humanVoice.ts';
 import { isPaused, isVoiceOn } from './listening.ts';
@@ -19,7 +18,7 @@ function useChatterboxNews(): string | null {
   return progress < 100 ? `Getting it: ${progress}% of ${chatterboxMegabytes} MB` : 'Starting';
 }
 
-export function VoicesSheet() {
+export function VoiceList() {
   const [playing, setPlaying] = useState<Speaker | null>(null);
   const canLoad = useApp(({ humanVoice }) => humanVoice === 'no' || humanVoice === 'slow');
   const voiceInUse = useApp(({ look }) => (canLoad ? 'simple' : look.voice));
@@ -29,7 +28,8 @@ export function VoicesSheet() {
   // A sample would cut off the sentence that everyone hears.
   const isReading = useApp((state) => isVoiceOn(state) && !isPaused(state));
 
-  useEffect(() => stopSpeaking, []);
+  const isShown = useApp((state) => state.sheet === 'voices');
+  useEffect(() => (isShown ? stopSpeaking : undefined), [isShown]);
 
   const play = (speaker: Speaker) => {
     if (playing === speaker) {
@@ -52,8 +52,17 @@ export function VoicesSheet() {
   };
 
   return (
-    <Sheet title="Voices" isTall>
-      <h2 className="sheet-title">Voices</h2>
+    <>
+      <h2>
+        <button
+          className="menu-back"
+          aria-label="Voices, back to the settings"
+          onClick={() => set({ sheet: 'look' })}
+        >
+          <ChevronLeft size={17} aria-hidden="true" />
+          Voices
+        </button>
+      </h2>
       {canLoad && (
         <p className="people-note">
           Tap a name to use that voice. One download of {voiceMegabytes} MB brings{' '}
@@ -92,6 +101,6 @@ export function VoicesSheet() {
           );
         })}
       </ul>
-    </Sheet>
+    </>
   );
 }

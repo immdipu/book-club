@@ -133,6 +133,7 @@ iframe {
   outline: none;
 }
 /* There is no room for a ring outside these. */
+.menu :focus-visible,
 .held-bar :focus-visible,
 .hint :focus-visible,
 .notice :focus-visible {

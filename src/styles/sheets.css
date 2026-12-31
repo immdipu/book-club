@@ -64,6 +64,71 @@
   background: var(--line);
 }
 
+/* Two pages of one sheet. The one that is not shown waits beside it, the first on the left and the second on the right. */
+.menu {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  margin: 0 calc(-1 * var(--side));
+  overflow: clip;
+}
+.menu-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 0 var(--side);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  /* As long as the change of the height in SettingsSheet.tsx. */
+  transition:
+    transform 260ms var(--move),
+    opacity 260ms var(--move);
+}
+.menu-page[inert] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  max-height: 100%;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    transform 260ms var(--move),
+    opacity 260ms var(--move),
+    visibility 260ms;
+}
+.menu-page:first-child[inert] {
+  transform: translateX(-100%);
+}
+.menu-page:last-child[inert] {
+  transform: translateX(100%);
+}
+/* The pages scroll down to the edge of the sheet. */
+.sheet:has(.menu) {
+  padding-bottom: 0;
+}
+.menu-page:first-child {
+  padding-bottom: 14px;
+}
+.menu h2 {
+  flex: none;
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.menu-back {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 40px;
+  border-radius: 9px;
+  font-weight: inherit;
+  text-align: left;
+}
+
 .sheet-title {
   margin: 2px 4px 4px;
   font-size: 14px;
@@ -291,6 +356,7 @@
   color: var(--soft);
 }
 @media (hover: hover) and (pointer: fine) {
+  .menu-back:hover,
   .more-voices:hover {
     background: var(--fill);
   }
@@ -471,6 +537,7 @@
 /* The signs line up with the title, and there is still room for the background of their buttons. */
 .voices {
   margin-left: -10px;
+  padding-bottom: 8px;
 }
 .voices li {
   display: flex;
@@ -530,6 +597,9 @@
   }
   .sheet.tall {
     height: 560px;
+  }
+  .sheet:has(.menu) {
+    max-height: min(560px, calc(100% - 58px));
   }
   .leaving .sheet {
     animation: fade-out 120ms ease-out forwards;

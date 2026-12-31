@@ -133,6 +133,11 @@ describe('listening on phones', { concurrency: 4 }, () => {
     await button(room, 'ana', 'More voices').click();
     await button(room, 'ana', 'Hear Brooklyn').click();
     await button(room, 'ana', 'Stop Brooklyn').click();
+    await button(room, 'ana', 'Hear Brooklyn').click();
+    // The arrow leads back to the settings in the same sheet, and the sample ends.
+    await button(room, 'ana', 'Voices, back to the settings').click();
+    await button(room, 'ana', 'Hear Brooklyn').waitFor({ state: 'hidden' });
+    await button(room, 'ana', 'More voices').click();
     await button(room, 'ana', 'Hear Brooklyn').waitFor();
     await button(room, 'ana', /^Brooklyn/).click();
     await room
