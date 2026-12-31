@@ -1,0 +1,37 @@
+# main is what people use in Free4Talk. Nothing gets in before all of this has passed.
+name: Check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - run: npx prettier --check .
+      - run: npm test
+      - run: npm run build
+      - name: book-club/ is the build of this code
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short
+            echo "::error::Run 'npm run build' and commit book-club/."
+            exit 1
+          fi
+      - run: npm run test:room
+      - run: npm run test:built

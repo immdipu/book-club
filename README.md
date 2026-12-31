@@ -112,11 +112,17 @@ book-club/  the built app that GitHub Pages serves
 
 ## Publish it
 
+GitHub Pages serves `main`, so whatever is merged there is live a minute later. Nobody can push to it
+directly. Every change goes through a branch and a pull request:
+
 ```bash
+git switch -c my-change
 npm run build
 ```
 
-This writes the app to `book-club/`. Commit and push that folder, and GitHub Pages updates the site.
+`npm run build` writes the app to `book-club/`. Commit that folder together with the code. The pull
+request can be merged when the check is green: it runs all tests and makes sure that `book-club/` is
+the build of this code.
 
 To try a new version in a real room, add `?app-store-dev=true` to the room's address, open the App
 Store and choose **Add New App**. The steps for the public store are in Free4Talk's
