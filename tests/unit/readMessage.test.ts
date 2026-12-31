@@ -81,3 +81,11 @@ test('only known speakers are accepted from the room', () => {
     voice: { ...voice, speaker: undefined },
   });
 });
+
+test('a pause is only accepted as yes or no', () => {
+  const voice = { page: 1, from: 0, to: 5, speed: 1, speaker: undefined };
+  const read = (isPaused: unknown) =>
+    readMessage({ type: 'voice', book: 'a', voice: { ...voice, isPaused } });
+  assert.deepEqual(read(true), { type: 'voice', book: 'a', voice: { ...voice, isPaused: true } });
+  assert.deepEqual(read('yes'), { type: 'voice', book: 'a', voice });
+});

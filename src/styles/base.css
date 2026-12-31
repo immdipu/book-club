@@ -258,6 +258,7 @@ iframe {
 .faces-button {
   height: 44px;
   padding: 0 6px 0 8px;
+  border-radius: 10px;
 }
 /* Everyone in the room, partly on top of each other. The outer ring keeps them apart. */
 .faces-button .avatar {

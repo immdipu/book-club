@@ -225,7 +225,8 @@ function readVoice(value: unknown): Voice | null {
   const { page, from, to, speed } = value;
   if (typeof speed !== 'number' || !(speed >= 0.5 && speed <= 1.5)) return null;
   const speaker = speakers.find((name) => name === value.speaker);
-  return { page, from, to, speed, speaker };
+  const voice = { page, from, to, speed, speaker };
+  return value.isPaused === true ? { ...voice, isPaused: true } : voice;
 }
 
 function readMark(value: unknown): Mark | null {

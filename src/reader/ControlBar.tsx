@@ -5,6 +5,7 @@ import { goToRoom } from '../room/roomPage.ts';
 import { type State, useApp } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 import { useSettled } from '../ui/useSettled.ts';
+import { isPaused } from '../voice/listening.ts';
 
 /** Only people who view have the bar all the time, so only for them the page is a little smaller. */
 export const hasControlBar = (state: State) => otherReaders(state).length > 0 && !hasControl(state);
@@ -26,7 +27,9 @@ function Viewer({ owner }: { owner: string }) {
   const isAway = useApp((state) => !state.following && state.page !== roomPage);
   const isListening = useApp((state) => state.voice !== null);
   const isAsking = useApp((state) => state.wantsControl);
-  const activity = isListening ? 'Listening together' : 'Shares this book with you';
+  const isInPause = useApp(isPaused);
+  let activity = 'Shares this book with you';
+  if (isListening) activity = isInPause ? 'Listening is paused' : 'Listening together';
   return (
     <div className="control-bar">
       <Avatar id={owner} size={26} />

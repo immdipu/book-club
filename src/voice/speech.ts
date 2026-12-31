@@ -10,6 +10,7 @@ export const isAppleTouch = () => /iP|Mac/.test(navigator.platform) && navigator
 
 /** Set while speak() is talking, so stopSpeaking() leaves the voice that reads the page alone. */
 let ownSpeech: Promise<void> | null = null;
+let lastSample: Promise<void> | null = null;
 
 /** Says words that this person picked. Only they hear it. */
 export function speak(
@@ -53,6 +54,7 @@ export function playSample(speaker: Speaker, onPlayingChange: (isPlaying: boolea
     onPlayingChange(false);
   });
   ownSpeech = sample;
+  lastSample = sample;
 }
 
 export function stopSpeaking() {
@@ -68,6 +70,8 @@ export function say(
   speed: number,
   speaker: Speaker | null,
 ): Promise<void> {
+  // The room starts to read, or goes on after a pause.
+  if (ownSpeech && ownSpeech === lastSample) stopSound();
   return new Promise((resolve) => {
     let timer: ReturnType<typeof setTimeout>;
     let isOver = false;

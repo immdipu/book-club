@@ -33,7 +33,26 @@
 .top-bar h1:first-child {
   padding-left: 10px;
 }
-.voice-stop {
+@media (max-width: 374px) {
+  .top-bar .icon {
+    width: 40px;
+  }
+}
+/* Next to pause and stop, only half a letter of the title would be left. */
+@media (max-width: 340px) {
+  .top-bar:has(.voice-main) h1 {
+    visibility: hidden;
+  }
+}
+/* The button of the open sheet looks like a selected choice inside it. */
+.top-bar [aria-expanded='true'] {
+  --ground: var(--lift);
+  background: var(--lift);
+  box-shadow:
+    0 0 0 1px rgba(var(--shade), 0.06),
+    0 1px 3px rgba(var(--shade), 0.12);
+}
+.voice-main {
   display: grid;
   place-items: center;
   width: 30px;

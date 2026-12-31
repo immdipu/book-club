@@ -14,7 +14,8 @@ everyone sees the same page, on a phone or a laptop.
 - **Share control.** Give control to anyone in the room, and take it back at any time.
 - **Highlight.** With control, everyone sees your highlights. Without it, only you do.
 - **Tap a word** to see what it means, hear it, or translate it.
-- **Listen together.** The app reads the book aloud and marks the sentence it is on.
+- **Listen together.** The app reads the book aloud and marks the sentence it is on. Pause it to talk,
+  and go on with the same sentence.
 - **Word quiz.** A sentence from the book with a missing word. Everyone picks from four answers.
 - **A good reader when you are alone.** Large text, dark mode, search, bookmarks, and it remembers
   your page.

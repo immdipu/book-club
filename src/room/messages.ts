@@ -84,8 +84,15 @@ export const speakers = [
 
 export type Speaker = (typeof speakers)[number];
 
-/** The sentence that is read aloud on every device. */
-export type Voice = { page: number; from: number; to: number; speed: number; speaker?: Speaker };
+/** The sentence that is read aloud on every device. After a pause it is read again from its start. */
+export type Voice = {
+  page: number;
+  from: number;
+  to: number;
+  speed: number;
+  speaker?: Speaker;
+  isPaused?: boolean;
+};
 
 export type Spot = { page: number; word: number };
 

@@ -468,6 +468,10 @@
   line-height: 1.4;
 }
 
+/* The signs line up with the title, and there is still room for the background of their buttons. */
+.voices {
+  margin-left: -10px;
+}
 .voices li {
   display: flex;
   align-items: center;
@@ -475,7 +479,6 @@
   min-height: 52px;
 }
 .voices li .icon {
-  margin-left: -10px;
   color: var(--soft);
 }
 .voices li .icon:disabled {

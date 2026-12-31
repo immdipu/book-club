@@ -5,6 +5,7 @@ import { changeLook, useApp } from '../state.ts';
 import { Sheet } from '../ui/Sheet.tsx';
 import { chatterboxMegabytes, loadChatterbox } from './chatterbox.ts';
 import { loadHumanVoice, voiceMegabytes } from './humanVoice.ts';
+import { isPaused, isVoiceOn } from './listening.ts';
 import { playSample, stopSpeaking } from './speech.ts';
 import { humanVoices } from './voices.ts';
 
@@ -26,7 +27,7 @@ export function VoicesSheet() {
   const chatterboxNews = useChatterboxNews();
   const list = speakers.filter((speaker) => speaker !== 'chatterbox' || canUseChatterbox);
   // A sample would cut off the sentence that everyone hears.
-  const isVoiceOn = useApp((state) => state.voice !== null || state.isLeadingVoice);
+  const isReading = useApp((state) => isVoiceOn(state) && !isPaused(state));
 
   useEffect(() => stopSpeaking, []);
 
@@ -69,7 +70,7 @@ export function VoicesSheet() {
               <button
                 className="icon"
                 aria-label={isPlaying ? `Stop ${name}` : `Hear ${name}`}
-                disabled={isVoiceOn}
+                disabled={isReading}
                 onClick={() => play(speaker)}
               >
                 {isPlaying ? (
