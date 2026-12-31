@@ -833,6 +833,7 @@ iframe {
 }
 /* The margin beside large text has the width of one letter, so more of them stand below each other. */
 .flow .mood {
+  line-height: 1.25;
   font-size: min(12px, 0.8em);
   left: -20px;
   width: 17px;
@@ -1110,6 +1111,9 @@ iframe {
 .turn-bar:has(.primary + .quiet) {
   min-width: min(100%, 370px);
 }
+.turn-bar:has(.turn-more) {
+  padding-block: 5px;
+}
 /* The host is asked at the shelf too. */
 .app > .turn-bar {
   position: absolute;
@@ -1126,7 +1130,7 @@ iframe {
   padding-bottom: 76px;
 }
 @media (max-width: 350px) {
-  .turn-bar button svg {
+  .turn-bar button:not(.icon) svg {
     display: none;
   }
 }
@@ -1325,7 +1329,8 @@ iframe {
   .edge {
     position: absolute;
     z-index: 4;
-    top: 50%;
+    /* In a low window they stand above the size control. */
+    top: min(50%, calc(100% - var(--bottom) - 130px));
     display: grid;
     place-items: center;
     width: 48px;
