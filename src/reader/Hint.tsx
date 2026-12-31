@@ -1,9 +1,11 @@
-import { X } from 'lucide-react';
+import { Headphones, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { readSetting, saveSetting } from '../book/library.ts';
 import { isReadable, letterSize, type PageText } from '../book/pageText.ts';
 import { companions, isMyTurn } from '../room/who.ts';
 import { changeLook, useApp } from '../state.ts';
+import { canSpeak } from '../words/speech.ts';
+import { mayStartVoice } from './listening.ts';
 import { usePageText } from './usePageText.ts';
 
 const seenKey = 'hints-seen';
@@ -19,9 +21,11 @@ export function Hint() {
   const page = useApp((state) => state.page);
   const asked = useApp((state) => state.asked !== null);
   const held = useApp((state) => state.held !== null);
-  const isBusy = useApp((state) => state.sheet !== null || state.notice !== null);
+  const isBusy = useApp((state) => state.sheet !== null || state.notice !== null || state.voice !== null);
   const together = useApp((state) => state.together && companions(state).length > 0);
   const isLed = useApp((state) => state.following && !isMyTurn(state)) && together;
+  const mayListen = useApp(mayStartVoice) && canSpeak();
+  const isListening = useApp((state) => state.leadsVoice);
   const text = usePageText(book, page);
   const isSmall = useSmallLetters(text);
   const madeSmaller = useApp((state) => state.look.zoom < 1);
@@ -41,7 +45,8 @@ export function Hint() {
     if (step === 0 && page !== firstPage) finish(0);
     if (step === 1 && asked) finish(1);
     if (step <= 2 && held) finish(2);
-  }, [page, asked, held, step]);
+    if (step === 3 && isListening) finish(3);
+  }, [page, asked, held, isListening, step]);
 
   if (asked || held || isBusy) return null;
   if (isSmall && !madeSmaller && !wasOffered) {
@@ -68,11 +73,14 @@ export function Hint() {
   }
 
   const hasWords = text !== null && text.words.length > 20;
-  if (step > 2 || (step > 0 && !hasWords)) return null;
+  if (step > 3 || (step === 3 && !mayListen) || (step > 0 && !hasWords)) return null;
   const tips = [
     'Swipe to turn the page',
     `${isTouch ? 'Tap' : 'Click'} any word to see what it means`,
     `${isTouch ? 'Hold a word and slide' : 'Drag over words'} to highlight or react${together ? '. Everyone sees it' : ''}`,
+    <span key="listen">
+      {isTouch ? 'Tap' : 'Click'} <Headphones size={16} aria-label="Listen together" /> and the app reads aloud{together && ' to everyone'}
+    </span>,
   ];
   return (
     <div className="hint" key={step}>

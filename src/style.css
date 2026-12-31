@@ -11,6 +11,7 @@
   --ink-7: #ffb0a3;
   --on-ink: #262b2f;
   --marker: #ffe562;
+  --spoken: #d6ecfa;
 
   --ui: 'Figtree Variable', system-ui, sans-serif;
   --book: 'Literata Variable', Georgia, serif;
@@ -44,6 +45,7 @@
 [data-theme='night'] {
   /* On dark paper the light yellow turns green. */
   --marker: #ffc42e;
+  --spoken: #24485c;
   --desk: #10181c;
   --paper: #182126;
   --panel: #1e282e;
@@ -786,8 +788,12 @@ iframe {
 [data-theme='night'] .stroke.live {
   mix-blend-mode: screen;
 }
-[data-theme='night'] .stroke {
+[data-theme='night'] .stroke:not(.spoken) {
   filter: brightness(0.3);
+}
+.stroke.spoken {
+  background: var(--spoken);
+  animation: appear 200ms ease-out;
 }
 .stroke.live {
   animation: appear 140ms ease-out;
@@ -957,6 +963,10 @@ iframe {
   font-size: 1.25em;
   font-weight: 500;
   line-height: 1.25;
+}
+/* The sentence that is read aloud. A highlight on top of it stays yellow. */
+.flow .spoken {
+  background: linear-gradient(var(--spoken), var(--spoken)) no-repeat 0 56% / 100% 1.34em;
 }
 .flow .inked {
   color: var(--on-ink);
@@ -1389,6 +1399,16 @@ iframe {
   color: var(--text);
   box-shadow: var(--float);
 }
+/* The stop button has my colour, so it is easy to find while the voice speaks. */
+.voice-stop {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--mine);
+  color: var(--on-ink);
+}
 .held-bar button {
   display: flex;
   align-items: center;
@@ -1430,6 +1450,9 @@ iframe {
   box-shadow: var(--float);
   pointer-events: none;
   text-wrap: balance;
+}
+.hint span svg {
+  vertical-align: -3px;
 }
 .hint button {
   flex: none;

@@ -11,6 +11,7 @@ import { Rail } from './Rail.tsx';
 import { SizeControl } from './SizeControl.tsx';
 import { TopBar } from './TopBar.tsx';
 import { showsTurns, SmallTurnBar, TurnBar } from './TurnBar.tsx';
+import { TapToHear } from './VoiceButton.tsx';
 import { WordCard } from './WordCard.tsx';
 import { lowFrame, oneRowFrame, useMedia } from '../ui/useMedia.ts';
 
@@ -65,6 +66,7 @@ function Tools({ sheet }: { sheet: Sheet }) {
       <SizeControl className="size size-corner" />
       <Hint />
       <HeldBar />
+      <TapToHear />
       <WordCard />
       {/* Keys and taps in that moment belong to the page. */}
       <div className={sheet ? undefined : 'leaving'} inert={!sheet}>

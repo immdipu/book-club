@@ -45,6 +45,8 @@ scenes with several people in Google Chrome. `npm run test:built` plays the same
 - Free books are not sent at all. Every device loads them from the app.
 - Highlights point at word numbers, so they fit both the page and the large-text view. A reaction (❤️ 😂 ❓) is a
   highlight with a mood.
+- Listening together: the device of whoever has the turn sends the place of each sentence, and every device says it with
+  its own voice (`src/reader/listening.ts`). No sound and no words are sent, so nobody can play anything else to the room.
 - Two people can act in the same moment. A new book counts more than passing the turn, and between two books the host's
   comes first. Everyone works this out by themselves and gets the same answer.
 
@@ -56,6 +58,7 @@ The rules are in `src/room/who.ts`.
 | | The host | Whoever has the turn | Everyone else |
 |---|---|---|---|
 | Follow, look around on their own screen, highlight, react | yes | yes | yes |
+| Let the app read aloud to everyone | after taking the turn | yes | no, but can turn it off for themselves |
 | Turn the page for the room | after taking the turn, at any time | yes | asks to read |
 | Open another book for the room, or close this one | yes | asks | asks |
 | Block someone, or take away anybody's highlight | yes | no | no |

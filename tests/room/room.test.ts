@@ -2422,6 +2422,57 @@ describe('a room', { concurrency: 5 }, () => {
     await room.done();
   });
 
+  it('reads aloud to everyone, sentence by sentence', async () => {
+    // A voice that only writes down what it says.
+    const quietVoice = () => {
+      const told: string[] = ((window as any).told = []);
+      let current: SpeechSynthesisUtterance | null = null;
+      speechSynthesis.speak = (speech) => {
+        current = speech;
+        if (speech.text.trim()) told.push(speech.text);
+        speech.onstart?.({} as SpeechSynthesisEvent);
+        setTimeout(() => speech.onend?.({} as SpeechSynthesisEvent), 700);
+      };
+      speechSynthesis.cancel = () => current?.onerror?.({} as SpeechSynthesisErrorEvent);
+    };
+    const room = await Room.open('ana,minh,yusuf', '', undefined, quietVoice);
+    await room.openFree('ana', 'The Happy Prince');
+    await room.key('ana', 'ArrowRight');
+    await room.isOn('minh', 2);
+    await room.isOn('yusuf', 2);
+    const told = (id: string) => room.of(id).evaluate(() => (window as any).told as string[]);
+    const hears = (id: string, words: string) =>
+      room.of(id).waitForFunction((words) => (window as any).told.some((one: string) => one.includes(words)), words);
+
+    // Without the turn nobody can start the voice, not even with a changed app.
+    assert.equal(await room.of('minh').getByRole('button', { name: 'Listen together' }).count(), 0);
+    const table = await room.watchTable();
+    await room.key('ana', 'ArrowLeft');
+    await room.key('ana', 'ArrowRight');
+    await room.join('leo');
+    await room.page.waitForFunction(() => (window as any).table);
+    const voice = { page: 1, from: 0, to: 2, speed: 1 };
+    await room.says('minh', 'ana', { type: 'voice', book: (await table()).book.id, voice });
+    await room.page.waitForTimeout(400);
+    assert.equal(await room.of('ana').locator('.spoken').count(), 0);
+
+    await room.of('ana').getByRole('button', { name: 'Listen together' }).click();
+    await room.of('minh').getByRole('button', { name: 'Tap to hear the book' }).click();
+    await hears('ana', 'High above the city');
+    await hears('minh', 'gilded all over');
+    await room.of('minh').locator('.panel:not([inert]) .spoken').first().waitFor();
+    // Nobody hears anything before they tapped, or after they turned the voice off.
+    assert.deepEqual(await told('yusuf'), []);
+    await room.of('minh').getByRole('button', { name: 'Turn the voice off' }).click();
+    const before = (await told('minh')).length;
+    await room.page.waitForTimeout(1600);
+    assert.equal((await told('minh')).length, before);
+
+    await room.of('ana').getByRole('button', { name: 'Stop listening' }).click();
+    await room.of('minh').locator('.spoken').first().waitFor({ state: 'detached' });
+    await room.done();
+  });
+
   it('is silent while minimized', async () => {
     const room = await Room.open('ana');
     await room.openFree('ana', 'The Happy Prince');

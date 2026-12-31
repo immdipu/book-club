@@ -60,6 +60,9 @@ export const nameOfMark = ({ by, id }: Pick<Mark, 'by' | 'id'>) => `${by} ${id}`
 
 export type Finger = { page: number; from: number; to: number; done: boolean };
 
+/** The sentence that the app reads aloud on every device, and how fast. */
+export type Voice = { page: number; from: number; to: number; speed: number };
+
 /** What someone reading along needs. Their app says it after every page turn and every piece that arrives. */
 export type Want = {
   book: string;
@@ -80,6 +83,7 @@ export type Message =
   | { type: 'text'; book: string; number: number; page: number; text: PageText }
   | { type: 'picture'; book: string; number: number; page: number; format: 'webp' | 'jpeg'; part: number; parts: number; data: string }
   | { type: 'finger'; book: string; finger: Finger | null }
+  | { type: 'voice'; book: string; voice: Voice | null }
   | { type: 'marks'; book: string; marks: Mark[] }
   | { type: 'unmark'; book: string; id: string }
   /** What the person in charge says to somebody's offer. */
@@ -186,6 +190,15 @@ export function readMessage(data: unknown): Message | null {
       const { page, from, to, done } = data.finger;
       if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
       return { type: 'finger', book: data.book, finger: { page, from, to, done: done === true } };
+    }
+    case 'voice': {
+      if (!isText(data.book, 60)) return null;
+      if (data.voice === null) return { type: 'voice', book: data.book, voice: null };
+      if (!isObject(data.voice)) return null;
+      const { page, from, to, speed } = data.voice;
+      if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
+      if (typeof speed !== 'number' || !(speed >= 0.5 && speed <= 1.5)) return null;
+      return { type: 'voice', book: data.book, voice: { page, from, to, speed } };
     }
     case 'marks': {
       if (!isText(data.book, 60) || !Array.isArray(data.marks)) return null;

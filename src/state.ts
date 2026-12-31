@@ -2,7 +2,7 @@ import { create } from 'zustand';
 import { readSetting, saveSetting, type SavedBook, type SavedWord } from './book/library.ts';
 import type { Chapter, Pdf } from './book/pdf.ts';
 import type { Person } from './room/free4talk.ts';
-import type { Finger, Here, Mark, Table } from './room/messages.ts';
+import type { Finger, Here, Mark, Table, Voice } from './room/messages.ts';
 import type { RemotePages } from './room/pageSharing.ts';
 
 export type OpenBook = {
@@ -26,6 +26,8 @@ export type Look = {
   letters: 'book' | 'clear';
   textSize: number;
   zoom: number;
+  /** Of the voice that reads aloud. 1 is the usual one. */
+  speed: number;
 };
 
 export type Notice = { text: string; person?: string; undo?: () => void; key: number };
@@ -79,6 +81,15 @@ export type State = {
   words: SavedWord[];
   fingers: Record<string, Finger>;
 
+  // Listening together
+  /** The sentence that is read aloud right now. */
+  voice: Voice | null;
+  /** This device sets the pace. */
+  leadsVoice: boolean;
+  isMuted: boolean;
+  /** Before the first tap the browser lets no app make a sound. */
+  hasTapped: boolean;
+
   // The screen
   look: Look;
   barsShown: boolean;
@@ -98,7 +109,7 @@ export type State = {
   canKeepBooks: boolean;
 };
 
-const usualLook: Look = { view: 'page', theme: 'white', letters: 'book', textSize: 21, zoom: 1 };
+const usualLook: Look = { view: 'page', theme: 'white', letters: 'book', textSize: 21, zoom: 1, speed: 1 };
 
 export function readLook(): Look {
   try {
@@ -130,6 +141,10 @@ export const useApp = create<State>()(() => ({
   bookmarks: [],
   words: [],
   fingers: {},
+  voice: null,
+  leadsVoice: false,
+  isMuted: false,
+  hasTapped: false,
   look: readLook(),
   barsShown: true,
   sheet: null,

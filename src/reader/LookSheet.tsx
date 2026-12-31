@@ -1,4 +1,5 @@
 import { changeLook, useApp, type Theme } from '../state.ts';
+import { canSpeak } from '../words/speech.ts';
 import { Sheet } from '../ui/Sheet.tsx';
 import { SizeControl } from './SizeControl.tsx';
 
@@ -6,6 +7,12 @@ const themes: { id: Theme; name: string }[] = [
   { id: 'white', name: 'White' },
   { id: 'sepia', name: 'Sepia' },
   { id: 'night', name: 'Night' },
+];
+
+const speeds = [
+  { speed: 0.6, name: 'Slow voice' },
+  { speed: 1, name: 'Usual' },
+  { speed: 1.3, name: 'Fast' },
 ];
 
 export function LookSheet() {
@@ -48,6 +55,16 @@ export function LookSheet() {
             <button aria-pressed={look.letters === 'clear'} onClick={() => changeLook({ letters: 'clear' })}>
               Simple letters
             </button>
+          </div>
+        )}
+
+        {canSpeak() && (
+          <div className="choice" role="group" aria-label="Speed of the voice">
+            {speeds.map(({ speed, name }) => (
+              <button key={speed} aria-pressed={look.speed === speed} onClick={() => changeLook({ speed })}>
+                {name}
+              </button>
+            ))}
           </div>
         )}
       </div>

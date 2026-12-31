@@ -1,7 +1,7 @@
-import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import { isCutByLineEnd, isReadable, type PageText } from '../book/pageText.ts';
 import type { Mark } from '../room/messages.ts';
-import { useApp, type OpenBook } from '../state.ts';
+import { get, useApp, type OpenBook } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { bringIntoView } from './bringIntoView.ts';
 import { moodLabel, moodOf } from './moods.ts';
@@ -44,7 +44,7 @@ export function TextPage({ book, page }: { book: OpenBook; page: number }) {
     <div className="text-page" ref={surface}>
       <article className={`flow letters-${letters}`} style={{ fontSize: textSize }} dir="auto">
         <Ribbon page={page} />
-        {canFlow && <Paragraphs text={text} page={page} />}
+        {canFlow && <Paragraphs text={text} page={page} spoken={surface} />}
         {canFlow && <Reactions text={text} page={page} />}
         {text !== null && !canFlow && <OnlyPicture book={book} page={page} why={whyPicture} />}
       </article>
@@ -58,12 +58,18 @@ function wordUnder(x: number, y: number): number {
   return word === undefined ? -1 : Number(word);
 }
 
-function Paragraphs({ text, page }: { text: PageText; page: number }) {
+function Paragraphs({ text, page, spoken }: { text: PageText; page: number; spoken: RefObject<HTMLElement | null> }) {
   const marks = useApp((state) => state.marks);
   const fingers = useApp((state) => state.fingers);
   const held = useApp((state) => state.held);
   const asked = useApp((state) => state.asked);
   const found = useApp((state) => state.found);
+  const voice = useApp((state) => (state.voice?.page === page ? state.voice : null));
+  useEffect(() => {
+    const first = voice && get().following && spoken.current?.querySelector<HTMLElement>(`[data-word="${voice.from}"]`);
+    const last = voice && spoken.current?.querySelector<HTMLElement>(`[data-word="${voice.to}"]`);
+    if (first) bringIntoView(first, 'smooth', last ?? undefined);
+  }, [voice]);
 
   const { inked, deep, moody } = useMemo(() => {
     const inked = new Set<number>();
@@ -120,6 +126,7 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
             isDeep={deep.has(index)}
             isMoody={moody.has(index)}
             mood={face === undefined ? '' : moodOf(marks.filter((mark) => mark.page === page), face, fingers[face])}
+            isSpoken={voice !== null && index >= voice.from && index <= voice.to}
             isRinged={index === askedWord || isFound(index)}
             isTarget={isFound(index) && index === found?.from}
             face={face}
@@ -189,6 +196,8 @@ type FlowWordProps = {
   isMoody: boolean;
   /** What the person who points at this word feels about it. */
   mood: string;
+  /** The app reads this word aloud right now. */
+  isSpoken: boolean;
   isRinged: boolean;
   /** The first of the words someone jumped to. */
   isTarget: boolean;
@@ -197,7 +206,7 @@ type FlowWordProps = {
 };
 
 const FlowWord = memo(function FlowWord(props: FlowWordProps) {
-  const { index, text, space, isInked, isDeep, isMoody, mood, isRinged, isTarget, face } = props;
+  const { index, text, space, isInked, isDeep, isMoody, mood, isSpoken, isRinged, isTarget, face } = props;
   const element = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (element.current && isTarget) bringIntoView(element.current, 'instant');
@@ -209,7 +218,7 @@ const FlowWord = memo(function FlowWord(props: FlowWordProps) {
     <span
       ref={element}
       data-word={index}
-      className={`${isInked ? 'inked' : ''} ${isDeep ? 'deep' : ''} ${isMoody ? 'moody' : ''} ${isRinged ? 'asked' : ''}`}
+      className={`${isInked ? 'inked' : ''} ${isDeep ? 'deep' : ''} ${isMoody ? 'moody' : ''} ${isSpoken ? 'spoken' : ''} ${isRinged ? 'asked' : ''}`}
     >
       {face && (
         <span className="flow-face">

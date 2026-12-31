@@ -30,6 +30,7 @@ import {
   type Mood,
   type SharedBook,
   type Table,
+  type Voice,
 } from './messages.ts';
 import { PageSender, RemotePages } from './pageSharing.ts';
 import {
@@ -626,6 +627,12 @@ export function showFinger(finger: Finger | null) {
   tell({ type: 'finger', book: table.book.id, finger }, protocol);
 }
 
+/** Everyone hears the same sentence. It counts only from whoever has the turn. */
+export function tellVoice(voice: Voice | null) {
+  const { together, table } = get();
+  if (together && table?.book) tell({ type: 'voice', book: table.book.id, voice });
+}
+
 /** Keeps a highlight, or with a mood what I feel about these words. */
 export function addMark(page: number, from: number, to: number, text: string, mood?: Mood) {
   const { me, marks, together, table } = get();
@@ -962,6 +969,9 @@ function receive(from: string, data: unknown) {
       break;
     case 'finger':
       receiveFinger(from, message.finger);
+      break;
+    case 'voice':
+      if (from === readerOf(get())) set({ voice: message.voice });
       break;
     case 'marks':
       receiveMarks(from, message.marks);

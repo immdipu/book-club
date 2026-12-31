@@ -43,6 +43,7 @@ export function TurnBar() {
   const page = useApp((state) => state.page);
   const roomPage = useApp((state) => state.table?.page ?? 0);
   const isGone = useApp(isBookGone);
+  const isListening = useApp((state) => state.voice !== null);
   const isAsking = useApp(isOffering);
   const offer = useApp((state) => offersToMe(state)[0]);
 
@@ -73,12 +74,13 @@ export function TurnBar() {
     );
   }
   const isAway = !following && roomPage !== page;
+  const news = isListening ? 'Listening together' : 'Reading aloud';
   return (
     <div className={isAway ? 'turn-bar away' : 'turn-bar'}>
       <Avatar id={reader} size={26} />
       <span className="turn-text">
         <Name id={reader} width={150} />
-        <span className="turn-note">{isAway ? `On page ${roomPage + 1}` : 'Reading aloud'}</span>
+        <span className="turn-note">{isAway ? `On page ${roomPage + 1}` : news}</span>
       </span>
       <ListenerButton isAway={isAway} />
     </div>
@@ -162,6 +164,7 @@ function MyOffer() {
 
 /** When someone asked to read, the turn goes to them with one tap. */
 function MyTurn({ id }: { id: string }) {
+  const isListening = useApp((state) => state.leadsVoice);
   const waiting = useApp((state) => state.hands.find((one) => companions(state).includes(one)));
   // Somebody who asks at the last moment does not get the turn that was meant for another person.
   const isReady = useSettled(waiting) === waiting && waiting !== undefined;
@@ -170,7 +173,7 @@ function MyTurn({ id }: { id: string }) {
       <Avatar id={waiting ?? id} size={26} />
       <span className="turn-text">
         {waiting === undefined ? (
-          'Your turn to read'
+          isListening ? 'Listening together' : 'Your turn to read'
         ) : (
           <>
             <Name id={waiting} width={150} />

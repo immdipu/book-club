@@ -185,6 +185,7 @@ function Marks({ page, text, height }: { page: number; text: PageText; height: n
   const held = useApp((state) => state.held);
   const asked = useApp((state) => (state.asked?.page === page ? state.asked : null));
   const found = useApp((state) => (state.found?.page === page ? state.found : null));
+  const voice = useApp((state) => (state.voice?.page === page ? state.voice : null));
   const marks = useMemo(() => allMarks.filter((mark) => mark.page === page), [allMarks, page]);
   const reactions = useMemo(() => {
     const byLine = new Map<number, Mark[]>();
@@ -222,6 +223,7 @@ function Marks({ page, text, height }: { page: number; text: PageText; height: n
   return (
     <div className="marks">
       <div className="strokes">
+        {voice && <Spoken key={voice.from} places={boxesFor(text.words, voice.from, voice.to).map(place)} />}
         {marks.map((mark) => strokes(nameOfMark(mark), mark.from, mark.to, mark.mood ? 'moody' : 'kept'))}
         {pointers.map(([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, 'live'))}
         {held?.page === page && strokes('held', held.from, held.to, 'live')}
@@ -273,6 +275,18 @@ function Rings({ places }: { places: CSSProperties[] }) {
     if (first.current) bringIntoView(first.current, 'instant');
   }, []);
   return places.map((place, index) => <span key={index} ref={index === 0 ? first : undefined} className="asked-word" style={place} />);
+}
+
+/** The sentence that is read aloud. It stays in sight. */
+function Spoken({ places }: { places: CSSProperties[] }) {
+  const first = useRef<HTMLSpanElement>(null);
+  const last = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    if (first.current && get().following) bringIntoView(first.current, 'smooth', last.current ?? undefined);
+  }, []);
+  return places.map((place, index) => (
+    <span key={index} className="stroke spoken" style={place} ref={index === 0 ? first : index === places.length - 1 ? last : undefined} />
+  ));
 }
 
 /** Everyone who reads along gets to see the line that someone points at. The page of whoever reads aloud stays where it is. */

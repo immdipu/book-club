@@ -13,6 +13,7 @@ import {
   type TextPiece,
 } from '../../src/book/pageText.ts';
 import { findOnPage } from '../../src/book/search.ts';
+import { sentencesOf } from '../../src/book/sentences.ts';
 
 const measure = (text: string) => text.length;
 const piece = (str: string, x: number, baseline: number, more: Partial<TextPiece> & { size?: number } = {}): TextPiece => ({
@@ -219,4 +220,15 @@ test('page text survives the trip, and broken text is refused', () => {
   const words = ['a', 'b', 'c'].map((word) => [word, 1, 1, 1, 1, 0, 0]);
   assert.ok(unpackPageText({ size: [1, 1], words, paragraphs: [[0, 1, 'text'], [2, 2, 'heading']] }));
   assert.equal(unpackPageText({ size: [1, 1], words, paragraphs: [[0, 1, 'text'], [1, 2, 'text']] }), null, 'overlapping');
+});
+
+test('a page is cut into sentences for the voice', () => {
+  const read = (text: ReturnType<typeof page>) => sentencesOf(text).map(({ from, to }) => textBetween(text.words, from, to));
+  assert.deepEqual(read(page(piece('Dear Mr. Rat, come in! “Why?” asked he.', 40, 100), piece('* * *', 40, 160), piece('17', 200, 585))), [
+    'Dear Mr. Rat, come in!',
+    '“Why?” asked he.',
+  ]);
+  const long = page(...Array.from({ length: 12 }, (_, line) => piece('and on, and on it goes without an end', 40, 100 + line * 14)));
+  assert.ok(read(long).length > 1 && read(long).every((one) => one.length < 260));
+  assert.equal(read(long).join(' '), textBetween(long.words, 0, long.words.length - 1));
 });

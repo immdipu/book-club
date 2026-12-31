@@ -4,6 +4,7 @@ import { leaveBook } from '../room/together.ts';
 import { set, useApp, type Sheet } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { phoneFrame, useMedia } from '../ui/useMedia.ts';
+import { VoiceButton } from './VoiceButton.tsx';
 
 const toggle = (sheet: Sheet) => set((state) => ({ sheet: state.sheet === sheet ? null : sheet, asked: null, held: null }));
 
@@ -20,6 +21,7 @@ export function TopBar({ children }: { children: ReactNode }) {
       </button>
       <h1 dir="auto">{title}</h1>
       {children}
+      <VoiceButton />
       <button className="icon" aria-label="Contents and search" onClick={() => toggle('contents')}>
         <List size={19} aria-hidden="true" />
       </button>
