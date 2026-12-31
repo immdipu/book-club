@@ -2280,6 +2280,252 @@ iframe {
   }
 }
 
+/* The word quiz */
+.quiz-button {
+  margin-top: 10px;
+}
+.quiz-back {
+  position: absolute;
+  z-index: 11;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  background: rgba(var(--shade), 0.18);
+  animation: appear 200ms ease-out;
+}
+.quiz {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: min(100%, 420px);
+  max-height: 100%;
+  padding: 16px 18px 14px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  border-radius: 16px;
+  background: var(--panel);
+  box-shadow: var(--float);
+  outline: none;
+  animation: card-up 240ms var(--move);
+}
+.quiz h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding-right: 34px;
+  font-size: 14px;
+  line-height: 20px;
+}
+.quiz h2 small {
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 400;
+}
+.quiz-close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  color: var(--soft);
+}
+/* The time that is left. */
+.quiz-time {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--soft);
+  opacity: 0.5;
+  transform-origin: 0 0;
+  animation: run-out linear forwards;
+}
+@keyframes run-out {
+  to {
+    transform: scaleX(0);
+  }
+}
+/* Three lines, so most sentences leave the words below where they are. */
+.quiz-sentence {
+  min-height: 4.5em;
+  font: 300 19px/1.5 var(--book);
+}
+.quiz-gap {
+  display: inline-block;
+  min-width: 4.2em;
+  height: 1.15em;
+  border-bottom: 1.5px solid var(--text);
+  vertical-align: baseline;
+}
+/* As wide as the gap was, so the lines stay where they are. */
+.quiz-gap.filled {
+  min-width: 4.2em;
+  height: auto;
+  padding: 0 3px;
+  border: 0;
+  text-align: center;
+  border-radius: 3px;
+  background: var(--marker);
+  color: var(--on-ink);
+}
+.quiz-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.quiz-choices button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 12px;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px var(--line);
+  font: 400 16px/1.2 var(--book);
+  text-align: left;
+  opacity: 1;
+  transition: background-color 120ms;
+}
+.quiz-choices button > span:first-of-type {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+/* Half outside the button, so the word keeps its place. */
+.quiz-choices .faces {
+  position: absolute;
+  top: -8px;
+  right: 6px;
+}
+.quiz-choices button:active:enabled {
+  background: var(--fill);
+}
+@media (hover: hover) and (pointer: fine) {
+  .quiz-choices button:hover:enabled {
+    background: var(--fill);
+  }
+}
+.quiz-choices button[aria-pressed='true'] {
+  background: var(--mine);
+  color: var(--on-ink);
+}
+.quiz-choices .right {
+  box-shadow: inset 0 0 0 1.5px var(--text);
+}
+/* The faces of those who chose it stay clear. */
+.quiz-choices .wrong > span:first-of-type {
+  opacity: 0.45;
+}
+.quiz-choices .wrong[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--mine) 35%, transparent);
+  color: var(--text);
+}
+.quiz footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 34px;
+}
+.quiz-players {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.quiz-players > span {
+  opacity: 0.3;
+  transition: opacity 200ms;
+}
+.quiz-players > .has-answered {
+  opacity: 1;
+}
+.quiz-players > span:last-of-type {
+  margin-right: 4px;
+}
+.quiz-result {
+  display: grid;
+  gap: 6px;
+  /* Room for the rings around the faces. */
+  margin: -2px -3px;
+  padding: 2px 3px;
+  overflow-y: auto;
+}
+.quiz-result li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 34px;
+}
+.quiz-score {
+  position: absolute;
+  inset: 0 0 0 36px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--fill);
+}
+.quiz-score span {
+  display: block;
+  height: 100%;
+  border-radius: 8px;
+  opacity: 0.45;
+  animation: grow 500ms var(--move);
+  transform-origin: 0 0;
+}
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+.quiz-result :is(.name, small) {
+  position: relative;
+}
+.quiz-result small {
+  padding-right: 12px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.quiz-missed {
+  color: var(--soft);
+  line-height: 1.5;
+}
+.quiz-missed b {
+  color: var(--text);
+  font: 400 15px/1.5 var(--book);
+}
+/* In a low window everything has to fit without scrolling. */
+@media (max-height: 420px) {
+  .quiz {
+    gap: 8px;
+    width: min(100%, 520px);
+    padding: 9px 12px 8px;
+  }
+  .quiz-back {
+    padding: 6px;
+  }
+  .quiz-close {
+    top: -3px;
+    right: 0;
+  }
+  .quiz-sentence {
+    min-height: 2.9em;
+    font-size: 16.5px;
+    line-height: 1.45;
+  }
+  .quiz-choices {
+    gap: 6px;
+  }
+  .quiz-choices button {
+    min-height: 38px;
+    font-size: 15px;
+  }
+}
+
 /* Questions, opening, dropping a file */
 .question-back,
 .drop-here,

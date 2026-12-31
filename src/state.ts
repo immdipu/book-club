@@ -2,7 +2,7 @@ import { create } from 'zustand';
 import { readSetting, saveSetting, type SavedBook, type SavedWord } from './book/library.ts';
 import type { Chapter, Pdf } from './book/pdf.ts';
 import type { Person } from './room/free4talk.ts';
-import type { Finger, Here, Mark, Table, Voice } from './room/messages.ts';
+import type { Finger, Here, Mark, Question, Quiz, Table, Voice } from './room/messages.ts';
 import type { RemotePages } from './room/pageSharing.ts';
 
 export type OpenBook = {
@@ -90,6 +90,17 @@ export type State = {
   /** Before the first tap the browser lets no app make a sound. */
   hasTapped: boolean;
 
+  // The word quiz
+  quiz: Quiz | null;
+  /** This device asks the questions and counts. */
+  leadsQuiz: boolean;
+  /** What people chose in the question on the screen. Null means that they don't play. */
+  answered: Record<string, number | null>;
+  /** The questions of this quiz that I did not get right. */
+  missed: Question[];
+  /** The quiz I have put away. */
+  closedQuiz: string | null;
+
   // The screen
   look: Look;
   barsShown: boolean;
@@ -145,6 +156,11 @@ export const useApp = create<State>()(() => ({
   leadsVoice: false,
   isMuted: false,
   hasTapped: false,
+  quiz: null,
+  leadsQuiz: false,
+  answered: {},
+  missed: [],
+  closedQuiz: null,
   look: readLook(),
   barsShown: true,
   sheet: null,

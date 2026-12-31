@@ -279,6 +279,11 @@ export class RemotePages {
     return this.entry(page).picture.promise;
   }
 
+  /** The words of this page are here. */
+  knows(page: number): boolean {
+    return this.pages.get(page)?.text.settled ?? false;
+  }
+
   has(page: number): boolean {
     return this.pages.get(page)?.picture.settled ?? false;
   }

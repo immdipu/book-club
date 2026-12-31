@@ -28,6 +28,7 @@ import {
   type Mark,
   type Message,
   type Mood,
+  type QuizNews,
   type SharedBook,
   type Table,
   type Voice,
@@ -596,12 +597,12 @@ function keepUp(readerBefore: string | null) {
   else set({ following: isWithRoom() });
 }
 
-/** For a book sent by someone else: ask for the page on screen, then prepare the next one. */
+/** For a book sent by someone else: ask for the page on screen, then prepare the next one, or the one a quiz is about. */
 export function watchPages() {
-  const { book, page } = get();
+  const { book, page, quiz } = get();
   if (book?.pages.kind !== 'sent') return;
-  const isLast = page + 1 === book.pageCount;
-  book.pages.remote.watch(...(isLast ? [page] : [page, page + 1]));
+  const next = quiz ? quiz.question.page : page + 1;
+  book.pages.remote.watch(...(next === page || next >= book.pageCount ? [page] : [page, next]));
 }
 
 function askForPagesNow() {
@@ -631,6 +632,21 @@ export function showFinger(finger: Finger | null) {
 export function tellVoice(voice: Voice | null) {
   const { together, table } = get();
   if (together && table?.book) tell({ type: 'voice', book: table.book.id, voice });
+}
+
+// ---- The word quiz. How it goes is in src/reader/quizzing.ts. ----
+
+let receiveQuizNews: (from: string, news: QuizNews) => void = () => {};
+let welcomeToQuiz: (id: string) => void = () => {};
+
+export function setQuizReceiver(receiver: typeof receiveQuizNews, welcome: typeof welcomeToQuiz) {
+  receiveQuizNews = receiver;
+  welcomeToQuiz = welcome;
+}
+
+export function tellQuiz(news: QuizNews, to = otherIds()) {
+  const { together, table } = get();
+  if (together && table?.book && !amBlocked(get())) sendToRoom(to, { ...news, book: table.book.id });
 }
 
 /** Keeps a highlight, or with a mood what I feel about these words. */
@@ -946,7 +962,10 @@ function receive(from: string, data: unknown) {
     sendToRoom([from], { type: 'here', here: whereIAm() });
     // Whoever has just joined the book says hello again, but knows the table.
     if (others[from]?.book !== table?.book?.id) sendTable(from);
-    if (together && table?.book) giveMarks(from, table.book.id);
+    if (together && table?.book) {
+      giveMarks(from, table.book.id);
+      welcomeToQuiz(from);
+    }
     return;
   }
   if (message.type === 'here') return receiveHere(from, message.here);
@@ -972,6 +991,11 @@ function receive(from: string, data: unknown) {
       break;
     case 'voice':
       if (from === readerOf(get())) set({ voice: message.voice });
+      break;
+    case 'quiz':
+    case 'choice':
+    case 'lookedUp':
+      receiveQuizNews(from, message);
       break;
     case 'marks':
       receiveMarks(from, message.marks);

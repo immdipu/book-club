@@ -9,6 +9,7 @@ import { get, set, useApp, type Place } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
 import { emojiOf } from './moods.ts';
+import { QuizButton } from './QuizCard.tsx';
 
 type Tab = 'chapters' | 'marks' | 'words';
 
@@ -108,6 +109,7 @@ export function ContentsSheet() {
               Words
             </button>
           </div>
+          {tab === 'words' && <QuizButton />}
           <div className="list" ref={list}>
             {tab === 'chapters' &&
               book.chapters.map((chapter, index) => (

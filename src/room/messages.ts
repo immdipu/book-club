@@ -63,6 +63,34 @@ export type Finger = { page: number; from: number; to: number; done: boolean };
 /** The sentence that the app reads aloud on every device, and how fast. */
 export type Voice = { page: number; from: number; to: number; speed: number };
 
+/** One word of the book. */
+export type Spot = { page: number; word: number };
+
+/** A sentence with a gap, and four words of the same page to choose from. All of them are word numbers. */
+export type Question = { page: number; from: number; to: number; gap: number; choices: number[] };
+
+/** The quiz as whoever asks the questions sees it. Everybody shows the same. */
+export type Quiz = {
+  id: string;
+  number: number;
+  count: number;
+  question: Question;
+  /** The right word is on the screen. */
+  isShown: boolean;
+  /** Who chose what in this question. It comes with the right word. */
+  answers: Record<string, number>;
+  /** How many each person had right so far. */
+  right: Record<string, number>;
+  isOver: boolean;
+};
+
+export type QuizNews =
+  | { type: 'quiz'; quiz: Quiz | null }
+  /** Null means that they have put this quiz away. */
+  | { type: 'choice'; quiz: string; number: number; choice: number | null }
+  /** Null asks for the words that the others have looked up. */
+  | { type: 'lookedUp'; words: Spot[] | null };
+
 /** What someone reading along needs. Their app says it after every page turn and every piece that arrives. */
 export type Want = {
   book: string;
@@ -84,6 +112,7 @@ export type Message =
   | { type: 'picture'; book: string; number: number; page: number; format: 'webp' | 'jpeg'; part: number; parts: number; data: string }
   | { type: 'finger'; book: string; finger: Finger | null }
   | { type: 'voice'; book: string; voice: Voice | null }
+  | (QuizNews & { book: string })
   | { type: 'marks'; book: string; marks: Mark[] }
   | { type: 'unmark'; book: string; id: string }
   /** What the person in charge says to somebody's offer. */
@@ -135,6 +164,32 @@ function readBlocked(value: unknown): Blocked {
   );
   // The newest stand at the end.
   return Object.fromEntries(names.slice(-200));
+}
+
+function readSpot(value: unknown): Spot | null {
+  if (!isObject(value) || !isCount(value.page, mostPages) || !isCount(value.word, 9999)) return null;
+  return { page: value.page, word: value.word };
+}
+
+function readNumbers(value: unknown, most: number): Record<string, number> {
+  if (!isObject(value)) return {};
+  const numbers = Object.entries(value).filter((one): one is [string, number] => isText(one[0], 200) && isCount(one[1], most));
+  return Object.fromEntries(numbers.slice(0, 200));
+}
+
+const mostQuestions = 20;
+
+function readQuiz(value: unknown): Quiz | null {
+  if (!isObject(value) || !isObject(value.question)) return null;
+  const { id, number, count, isShown, isOver } = value;
+  const { page, from, to, gap, choices } = value.question;
+  if (!isText(id, 60) || !isCount(count, mostQuestions) || !isCount(number, count - 1)) return null;
+  if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, from + 40) || !isCount(gap, to) || gap < from) return null;
+  if (!Array.isArray(choices) || choices.length !== 4 || !choices.every((one) => isCount(one, 9999))) return null;
+  if (!choices.includes(gap) || new Set(choices).size !== 4) return null;
+  const question = { page, from, to, gap, choices };
+  const counts = { answers: readNumbers(value.answers, 3), right: readNumbers(value.right, count) };
+  return { id, number, count, question, isShown: isShown === true, isOver: isOver === true, ...counts };
 }
 
 /** Reads a message from someone else's app. Anything unexpected becomes null and is ignored. */
@@ -199,6 +254,24 @@ export function readMessage(data: unknown): Message | null {
       if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
       if (typeof speed !== 'number' || !(speed >= 0.5 && speed <= 1.5)) return null;
       return { type: 'voice', book: data.book, voice: { page, from, to, speed } };
+    }
+    case 'quiz': {
+      const quiz = data.quiz === null ? null : readQuiz(data.quiz);
+      if (!isText(data.book, 60) || (data.quiz !== null && !quiz)) return null;
+      return { type: 'quiz', book: data.book, quiz };
+    }
+    case 'choice': {
+      const { book, quiz, number, choice } = data;
+      if (!isText(book, 60) || !isText(quiz, 60) || !isCount(number, mostQuestions)) return null;
+      if (choice !== null && !isCount(choice, 3)) return null;
+      return { type: 'choice', book, quiz, number, choice };
+    }
+    case 'lookedUp': {
+      if (!isText(data.book, 60)) return null;
+      if (data.words === null) return { type: 'lookedUp', book: data.book, words: null };
+      if (!Array.isArray(data.words)) return null;
+      const words = data.words.slice(0, 10).map(readSpot);
+      return { type: 'lookedUp', book: data.book, words: words.filter((spot) => spot !== null) };
     }
     case 'marks': {
       if (!isText(data.book, 60) || !Array.isArray(data.marks)) return null;

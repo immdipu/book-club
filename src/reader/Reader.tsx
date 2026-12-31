@@ -7,6 +7,8 @@ import { Hint } from './Hint.tsx';
 import { LookSheet } from './LookSheet.tsx';
 import { Pages, scrollPage, turnBack } from './Pages.tsx';
 import { PeopleSheet } from './PeopleSheet.tsx';
+import { QuizCard } from './QuizCard.tsx';
+import { closeQuiz, showsQuiz } from './quizzing.ts';
 import { Rail } from './Rail.tsx';
 import { SizeControl } from './SizeControl.tsx';
 import { TopBar } from './TopBar.tsx';
@@ -22,9 +24,10 @@ export function Reader() {
   const view = useApp((state) => state.look.view);
   const book = useApp((state) => state.book);
   const page = useApp((state) => state.page);
+  const quizPage = useApp((state) => state.quiz?.question.page);
   const hasTurns = useApp(showsTurns);
   useKeys();
-  useEffect(watchPages, [book, page]);
+  useEffect(watchPages, [book, page, quizPage]);
 
   return (
     <div className={`reader ${bars && !minimized ? 'bars-on' : 'bars-off'} view-${view} ${hasTurns ? 'with-turns' : ''}`}>
@@ -74,6 +77,7 @@ function Tools({ sheet }: { sheet: Sheet }) {
         {shown === 'look' && <LookSheet />}
         {shown === 'people' && <PeopleSheet />}
       </div>
+      <QuizCard />
     </>
   );
 }
@@ -84,6 +88,11 @@ function useKeys() {
       const target = event.target as HTMLElement;
       const { page, book, sheet, asked, held } = get();
       if (!book || event.metaKey || event.ctrlKey || event.altKey) return;
+      // The page behind a quiz stays where it is.
+      if (showsQuiz(get())) {
+        if (event.key === 'Escape') closeQuiz();
+        return;
+      }
       if (event.key === 'Escape') {
         if (sheet || asked || held) set({ sheet: null, asked: null, held: null });
         return;

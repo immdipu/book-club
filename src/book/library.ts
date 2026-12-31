@@ -6,7 +6,8 @@
 import type { Mark } from '../room/messages.ts';
 
 export type SavedMark = Omit<Mark, 'by'> & { by?: string | null };
-export type SavedWord = { word: string; page: number; sentence: string };
+/** `at` is the number of the word on its page. Words from before the quiz don't have it. */
+export type SavedWord = { word: string; page: number; sentence: string; at?: number };
 
 export type SavedBook = {
   /** The PDF's own fingerprint and size, or "free:alice" for the free books. */

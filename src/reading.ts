@@ -393,7 +393,7 @@ export async function rememberWord(word: string, page: number, index: number) {
   const paragraph = text.paragraphs.find((one) => index >= one.from && index <= one.to);
   const from = Math.max(paragraph?.from ?? 0, index - 8);
   const to = Math.min(paragraph?.to ?? index, index + 8);
-  set({ words: [{ word, page, sentence: textBetween(text.words, from, to) }, ...get().words].slice(0, 500) });
+  set({ words: [{ word, page, sentence: textBetween(text.words, from, to), at: index }, ...get().words].slice(0, 500) });
   saveSoon();
 }
 

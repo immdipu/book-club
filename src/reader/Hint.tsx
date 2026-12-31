@@ -6,6 +6,8 @@ import { companions, isMyTurn } from '../room/who.ts';
 import { changeLook, useApp } from '../state.ts';
 import { canSpeak } from '../words/speech.ts';
 import { mayStartVoice } from './listening.ts';
+import { QuizTip } from './QuizCard.tsx';
+import { mayStartQuiz } from './quizzing.ts';
 import { usePageText } from './usePageText.ts';
 
 const seenKey = 'hints-seen';
@@ -21,7 +23,7 @@ export function Hint() {
   const page = useApp((state) => state.page);
   const asked = useApp((state) => state.asked !== null);
   const held = useApp((state) => state.held !== null);
-  const isBusy = useApp((state) => state.sheet !== null || state.notice !== null || state.voice !== null);
+  const isBusy = useApp((state) => state.sheet !== null || state.notice !== null || state.voice !== null || state.quiz !== null);
   const together = useApp((state) => state.together && companions(state).length > 0);
   const isLed = useApp((state) => state.following && !isMyTurn(state)) && together;
   const mayListen = useApp(mayStartVoice) && canSpeak();
@@ -32,6 +34,10 @@ export function Hint() {
   const [seen, setSeen] = useState(readSeen);
   const [firstPage] = useState(page);
   const [wasOffered, setOffered] = useState(() => readSetting(offeredKey) !== null);
+
+  const wordCount = useApp((state) => state.words.length);
+  const [oldWords, setOldWords] = useState(wordCount);
+  const mayPlay = useApp((state) => mayStartQuiz(state) && state.quiz === null);
 
   const isTouch = matchMedia('(pointer: coarse)').matches;
   // With a mouse there are arrows beside the page, so turning it needs no tip. People who follow a reader don't need it
@@ -71,6 +77,9 @@ export function Hint() {
       </div>
     );
   }
+
+  const newWords = wordCount - oldWords;
+  if (newWords >= 5 && mayPlay) return <QuizTip count={newWords} onClose={() => setOldWords(wordCount)} />;
 
   const hasWords = text !== null && text.words.length > 20;
   if (step > 3 || (step === 3 && !mayListen) || (step > 0 && !hasWords)) return null;
