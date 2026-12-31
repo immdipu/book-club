@@ -867,13 +867,17 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('ana').locator('.turn-bar').waitFor();
     const back = room.of('ana').getByRole('button', { name: 'Back to the books' });
     await back.click();
-    await room.slowBooks(1000);
     await room.of('ana').getByRole('button', { name: 'Aesop’s Fables' }).first().click();
-    await room.of('ana').getByRole('button', { name: 'For everyone' }).click();
+    const share = room.of('ana').getByRole('button', { name: 'For everyone' });
+    await share.waitFor();
+    // Ana has the book now. It takes long to come to Minh, so she closes it in time, on a busy computer too.
+    await room.slowBooks(8000);
+    await share.click();
     await room.hasTitle('ana', 'Aesop');
     await room.of('minh').getByText('Opening Aesop').waitFor();
     await back.click();
     await room.of('minh').getByText('closed the book').waitFor();
+    await room.page.unroute('**/books/*.pdf');
     await room.openFree('ana', 'The Gift of the Magi');
     await room.hasTitle('minh', 'The Gift of the Magi');
     await room.done();
@@ -895,7 +899,7 @@ describe('a room', { concurrency: 5 }, () => {
 
   it('stops opening a book when the person cancels', async () => {
     const room = await Room.open('ana,minh');
-    await room.slowBooks(1500);
+    await room.slowBooks(4000);
     await room.of('ana').getByRole('button', { name: 'The Happy Prince' }).first().click();
     await room.of('ana').getByText('Opening The Happy Prince').waitFor();
     await room.of('ana').getByRole('button', { name: 'Cancel' }).click();
@@ -903,7 +907,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('ana').getByRole('button', { name: 'Aesop’s Fables' }).first().click();
     await room.of('ana').getByText('Opening Aesop').waitFor();
     await room.key('ana', 'Escape');
-    await room.page.waitForTimeout(2500);
+    await room.page.waitForTimeout(4500);
     assert.equal(await room.of('ana').locator('.rail').count(), 0, 'a book that comes late stays closed');
     assert.equal(await room.of('minh').locator('.rail').count(), 0);
     await room.done();
