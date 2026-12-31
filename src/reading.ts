@@ -16,7 +16,7 @@ import {
 import { Pdf, PdfError } from './book/pdf.ts';
 import { textBetween } from './book/pageText.ts';
 import type { Mark } from './room/messages.ts';
-import { get, readLook, set, showNotice, undoTime, type OpenBook } from './state.ts';
+import { changeLook, get, readLook, set, showNotice, undoTime, type OpenBook } from './state.ts';
 
 // ---- The shelf ----
 
@@ -263,12 +263,14 @@ async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) 
     bookmarks: saved?.bookmarks ?? [],
     marks: saved?.marks ?? [],
     words: saved?.words ?? [],
+    zoom: saved?.zoom,
   };
   if (state.book?.key === book.key) {
     record.page = Math.max(state.ownPlace, state.page);
     record.bookmarks = state.bookmarks;
     record.marks = state.marks.map(({ by: _by, ...mark }) => mark);
     record.words = state.words;
+    record.zoom = state.look.zoom;
   }
   set({ library: [record, ...booksWithout(book.key)] });
   const newer = await savedElsewhere(book.key, saved?.openedAt ?? 0);
@@ -334,7 +336,7 @@ export function showBook(book: OpenBook, startPage?: number) {
     asked: null,
     sheet: null,
     barsShown: true,
-    look: { ...look, zoom: 1 },
+    look: { ...look, zoom: saved?.zoom ?? 1 },
   });
   saveSoon();
 }
@@ -359,6 +361,11 @@ export function setPage(page: number, isLed = false) {
   const next = Math.max(0, Math.min(page, book.pageCount - 1));
   if (next === get().page) return;
   set({ page: next, held: null, found: null, asked: isLed ? asked : null });
+  saveSoon();
+}
+
+export function setZoom(zoom: number) {
+  changeLook({ zoom });
   saveSoon();
 }
 

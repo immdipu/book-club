@@ -1327,6 +1327,35 @@ describe('a room', { concurrency: 5 }, () => {
     await room.done();
   });
 
+  it('takes any size that someone types, and keeps it for this book', async () => {
+    const room = await Room.open('ana');
+    const ana = room.of('ana');
+    await room.openFree('ana', 'The Happy Prince');
+    const size = ana.getByLabel('Page size in percent');
+    const width = () => ana.locator('.panel:not([inert]) .paper').evaluate((paper) => paper.clientWidth);
+    const usualWidth = await width();
+    await size.fill('137');
+    await size.press('Enter');
+    assert.ok(Math.abs((await width()) - usualWidth * 1.37) <= 2);
+    await ana.getByRole('button', { name: 'Bigger' }).click();
+    assert.equal(await size.inputValue(), '150');
+    await size.fill('900');
+    await size.press('Enter');
+    assert.equal(await size.inputValue(), '400');
+    await size.fill('80');
+    await size.press('Enter');
+    await room.key('ana', 'ArrowRight');
+    await room.isOn('ana', 2);
+
+    await ana.getByRole('button', { name: 'Back to the books' }).click();
+    await room.openFree('ana', 'Alice');
+    assert.equal(await size.inputValue(), '100');
+    await ana.getByRole('button', { name: 'Back to the books' }).click();
+    await room.openFree('ana', 'The Happy Prince');
+    assert.equal(await size.inputValue(), '80');
+    await room.done();
+  });
+
   it('says so when a page is only a picture', async () => {
     const room = await Room.open('ana');
     await room.openFile('ana', 'scanned.pdf');

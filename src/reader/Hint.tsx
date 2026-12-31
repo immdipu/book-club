@@ -24,6 +24,7 @@ export function Hint() {
   const isLed = useApp((state) => state.following && !isMyTurn(state)) && together;
   const text = usePageText(book, page);
   const isSmall = useSmallLetters(text);
+  const madeSmaller = useApp((state) => state.look.zoom < 1);
   const [seen, setSeen] = useState(readSeen);
   const [firstPage] = useState(page);
   const [wasOffered, setOffered] = useState(() => readSetting(offeredKey) !== null);
@@ -43,7 +44,7 @@ export function Hint() {
   }, [page, asked, held, step]);
 
   if (asked || held || isBusy) return null;
-  if (isSmall && !wasOffered) {
+  if (isSmall && !madeSmaller && !wasOffered) {
     const answer = () => {
       setOffered(true);
       saveSetting(offeredKey, '1');

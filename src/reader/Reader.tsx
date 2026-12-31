@@ -8,6 +8,7 @@ import { LookSheet } from './LookSheet.tsx';
 import { Pages, scrollPage, turnBack } from './Pages.tsx';
 import { PeopleSheet } from './PeopleSheet.tsx';
 import { Rail } from './Rail.tsx';
+import { SizeControl } from './SizeControl.tsx';
 import { TopBar } from './TopBar.tsx';
 import { showsTurns, SmallTurnBar, TurnBar } from './TurnBar.tsx';
 import { WordCard } from './WordCard.tsx';
@@ -61,6 +62,7 @@ function Tools({ sheet }: { sheet: Sheet }) {
           {!isLow && <Rail />}
         </div>
       )}
+      <SizeControl className="size size-corner" />
       <Hint />
       <HeldBar />
       <WordCard />

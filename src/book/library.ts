@@ -17,6 +17,7 @@ export type SavedBook = {
   bookmarks: number[];
   marks: SavedMark[];
   words: SavedWord[];
+  zoom?: number;
   /** Taken off the shelf. The files go a little later, so there is time to undo. */
   isRemoved?: boolean;
 };

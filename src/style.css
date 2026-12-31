@@ -1657,6 +1657,7 @@ iframe {
   animation: appear 200ms ease-out;
 }
 .sheet {
+  --side: 14px;
   position: absolute;
   z-index: 10;
   left: 0;
@@ -1666,7 +1667,7 @@ iframe {
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  padding: 0 14px 14px;
+  padding: 0 var(--side) 14px;
   border-radius: 18px 18px 0 0;
   background: var(--panel);
   transition: transform 260ms var(--move);
@@ -1702,7 +1703,7 @@ iframe {
   display: grid;
   place-items: center;
   height: 22px;
-  margin: 0 -14px;
+  margin: 0 calc(-1 * var(--side));
   flex: none;
   touch-action: none;
   cursor: grab;
@@ -1768,6 +1769,112 @@ iframe {
 }
 .size button:active {
   background: var(--fill);
+}
+.size label {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+  min-height: 34px;
+  cursor: text;
+}
+.size input {
+  box-sizing: content-box;
+  margin: 0;
+  padding: 3px 5px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--fill);
+  text-align: center;
+  outline: none;
+}
+.size input:focus {
+  box-shadow: 0 0 0 1.5px var(--text);
+}
+/* Always at hand, in the free space beside the page. On a phone that is the margin of the paper. */
+.size-corner {
+  position: absolute;
+  z-index: 5;
+  right: 14px;
+  bottom: calc(var(--bottom) + 8px);
+  flex-direction: column-reverse;
+  width: 40px;
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--soft);
+  font-size: 12px;
+  box-shadow: 0 0 0 1px var(--line);
+  transition: opacity 180ms, visibility 260ms;
+}
+.size-corner button {
+  width: 40px;
+  height: 36px;
+}
+.size-corner label {
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+  min-height: 24px;
+}
+.size-corner input {
+  padding: 3px 0;
+  background: none;
+}
+.size-corner input:focus {
+  box-shadow: none;
+}
+.size-corner label:focus-within {
+  border-radius: 7px;
+  box-shadow: inset 0 0 0 1.5px var(--text);
+  color: var(--text);
+}
+.bars-off .size-corner {
+  opacity: 0;
+  visibility: hidden;
+}
+/* iPhones zoom into the whole app when letters under 16 px are typed. In the corner they only look smaller. */
+@media (pointer: coarse) {
+  .size input {
+    font-size: 16px;
+  }
+  .size-corner input {
+    margin: -3px -4px;
+    transform: scale(0.75);
+  }
+}
+/* On a phone it stands in the margin of the paper. */
+@media (max-width: 639px) {
+  .size-corner {
+    right: 4px;
+    bottom: calc(var(--bottom) + 6px);
+    width: 32px;
+    border-radius: 10px;
+  }
+  .size-corner button {
+    position: relative;
+    width: 32px;
+    height: 28px;
+  }
+  .size-corner button::after {
+    content: '';
+    position: absolute;
+    inset: 0 -4px -6px 0;
+  }
+  .size-corner button:last-child::after {
+    inset: -6px -4px 0 0;
+  }
+  .size-corner label {
+    min-height: 20px;
+  }
+  .size-corner label span {
+    display: none;
+  }
+  /* Short tips need the whole width. */
+  .size-corner:has(~ .hint) {
+    visibility: hidden;
+  }
+  .text-page {
+    padding-right: 42px;
+  }
 }
 .themes {
   display: flex;
@@ -1837,11 +1944,19 @@ iframe {
 .search input::placeholder {
   color: var(--soft);
 }
-.list {
-  flex: 1;
-  margin: 6px -4px 0;
+/* Lists reach to the edge of the sheet, so the scroll bar stands there and not on the page numbers. */
+.list,
+.people {
+  margin-right: calc(-1 * var(--side));
+  padding-right: calc(var(--side) - 4px);
   overflow-y: auto;
   overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.list {
+  flex: 1;
+  margin-top: 6px;
+  margin-left: -4px;
 }
 /* The last column is kept free where nothing can be removed, so the page numbers line up. */
 .list .row {
@@ -1851,7 +1966,7 @@ iframe {
 }
 .list .row .icon {
   display: grid;
-  place-items: center;
+  place-content: center;
   width: 44px;
   min-height: 44px;
   padding: 0;
@@ -1926,7 +2041,6 @@ iframe {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 0;
-  overflow-y: auto;
 }
 .people li {
   display: flex;
@@ -1973,6 +2087,7 @@ iframe {
     bottom: auto;
     width: 330px;
     max-height: calc(100% - 58px);
+    --side: 12px;
     padding: 12px;
     border-radius: 16px;
     transform-origin: 80% 0;

@@ -1,7 +1,6 @@
-import { Minus, Plus } from 'lucide-react';
 import { changeLook, useApp, type Theme } from '../state.ts';
 import { Sheet } from '../ui/Sheet.tsx';
-import { changeTextSize, changeZoom } from './Pages.tsx';
+import { SizeControl } from './SizeControl.tsx';
 
 const themes: { id: Theme; name: string }[] = [
   { id: 'white', name: 'White' },
@@ -12,8 +11,6 @@ const themes: { id: Theme; name: string }[] = [
 export function LookSheet() {
   const look = useApp((state) => state.look);
   const isText = look.view === 'text';
-  const bigger = () => (isText ? changeTextSize(look.textSize + 2) : changeZoom(look.zoom + 0.25));
-  const smaller = () => (isText ? changeTextSize(look.textSize - 2) : changeZoom(look.zoom - 0.25));
 
   return (
     <Sheet title="Text size and colours">
@@ -27,15 +24,7 @@ export function LookSheet() {
           </button>
         </div>
 
-        <div className="size">
-          <button aria-label="Smaller" onClick={smaller} disabled={isText ? look.textSize <= 15 : look.zoom <= 1}>
-            <Minus size={17} aria-hidden="true" />
-          </button>
-          <span>{isText ? 'Text size' : `Page size ${Math.round(look.zoom * 100)}%`}</span>
-          <button aria-label="Bigger" onClick={bigger} disabled={isText ? look.textSize >= 40 : look.zoom >= 4}>
-            <Plus size={17} aria-hidden="true" />
-          </button>
-        </div>
+        <SizeControl className="size" name={isText ? 'Text size' : 'Page size'} />
 
         <div className="themes" role="group" aria-label="Paper colour">
           {themes.map((theme) => (

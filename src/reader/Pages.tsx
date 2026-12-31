@@ -1,10 +1,14 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useEffect, useLayoutEffect, useRef, useState, type WheelEvent as ReactWheelEvent } from 'react';
 import { flushSync } from 'react-dom';
+import { setZoom } from '../reading.ts';
 import { turnTo } from '../room/together.ts';
 import { changeLook, get, useApp } from '../state.ts';
 import { PicturePage } from './PicturePage.tsx';
 import { TextPage } from './TextPage.tsx';
+
+export const zooms = { least: 0.25, most: 4 };
+export const letterSizes = { least: 8, most: 80, step: 2 };
 
 let currentPanel: HTMLElement | null = null;
 
@@ -210,18 +214,22 @@ function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>, letGo: () 
     let travelled = 0;
     let pinchedAt = 0;
     let pinched = 1;
+    let pinchedFrom = 1;
     const roll = (event: WheelEvent) => {
       if (event.ctrlKey) {
         event.preventDefault();
         const { view, zoom, textSize } = get().look;
         // A pinch on a trackpad comes in many tiny steps. They have to add up before the size is rounded.
-        if (event.timeStamp - pinchedAt > 180) pinched = view === 'text' ? textSize : zoom;
+        if (event.timeStamp - pinchedAt > 180) {
+          pinched = view === 'text' ? textSize : zoom;
+          pinchedFrom = zoom;
+        }
         pinchedAt = event.timeStamp;
         // The wheel of a mouse comes in a few big steps.
         const step = Math.min(10, Math.max(-10, -event.deltaY));
         pinched *= Math.exp(step * 0.01);
         if (view === 'text') changeTextSize(pinched, event.clientY);
-        else changeZoom(pinched, event.clientX, event.clientY);
+        else changeZoom(afterPinch(pinched, pinchedFrom), event.clientX, event.clientY);
         return;
       }
       if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
@@ -253,13 +261,18 @@ function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>, letGo: () 
   }, [strip]);
 }
 
+/** Fingers are not exact, so a pinch rests at the usual size, and never makes the page smaller than that. */
+function afterPinch(zoom: number, before: number): number {
+  const wanted = Math.max(zoom, Math.min(1, before));
+  return Math.abs(wanted - 1) < 0.04 ? 1 : wanted;
+}
+
 /** Changes the size of the page. The spot at x, y stays where it is. */
 export function changeZoom(zoom: number, x = innerWidth / 2, y = innerHeight / 2) {
   const panel = currentPanel;
   const paper = panel?.querySelector('.paper');
   const before = paper?.getBoundingClientRect();
-  const rounded = Math.min(4, Math.max(1, zoom));
-  flushSync(() => changeLook({ zoom: rounded < 1.04 ? 1 : rounded }));
+  flushSync(() => setZoom(Math.min(zooms.most, Math.max(zooms.least, zoom))));
   if (!panel || !paper || !before) return;
   const after = paper.getBoundingClientRect();
   panel.scrollLeft += after.left + ((x - before.left) / before.width) * after.width - x;
@@ -270,7 +283,7 @@ export function changeZoom(zoom: number, x = innerWidth / 2, y = innerHeight / 2
 export function changeTextSize(size: number, y = 0) {
   const panel = currentPanel;
   const place = panel ? (panel.scrollTop + y) / panel.scrollHeight : 0;
-  flushSync(() => changeLook({ textSize: Math.min(40, Math.max(15, Math.round(size))) }));
+  flushSync(() => changeLook({ textSize: Math.min(letterSizes.most, Math.max(letterSizes.least, Math.round(size))) }));
   if (panel) panel.scrollTop = place * panel.scrollHeight - y;
 }
 
@@ -321,7 +334,7 @@ function usePinch(strip: React.RefObject<HTMLDivElement | null>) {
         changeTextSize(start.textSize * scale, start.y);
         return;
       }
-      scale = Math.min(4 / start.zoom, Math.max(0.9 / start.zoom, scale));
+      scale = Math.min(zooms.most / start.zoom, Math.max(0.9 / Math.max(1, start.zoom), scale));
       if (start.paper) start.paper.style.transform = `scale(${scale})`;
     };
     const end = () => {
@@ -331,7 +344,7 @@ function usePinch(strip: React.RefObject<HTMLDivElement | null>) {
       if (!paper || get().look.view === 'text') return;
       paper.style.transform = '';
       // The reader may have turned the page under my fingers.
-      if (panel === currentPanel) changeZoom(zoom * scale, x, y);
+      if (panel === currentPanel) changeZoom(afterPinch(zoom * scale, zoom), x, y);
     };
     element.addEventListener('touchstart', begin, { passive: false });
     element.addEventListener('touchmove', move, { passive: false });
