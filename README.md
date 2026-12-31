@@ -82,6 +82,9 @@ model that runs in the browser. It is a 70 MB download, so the app asks first. T
 where it stopped when it is interrupted. Other languages, and devices that are too slow or have too
 little memory, use the voice that comes with the device.
 
+The list under **Aa → More voices** has twelve voices of the same model, so one more voice is only a file of
+256 KB. They are not recordings of real people. The samples are in `public/voices`.
+
 ### What is stored, and where
 
 Books, highlights and settings stay in the browser, in Cache Storage. In an iframe, Safari deletes
