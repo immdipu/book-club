@@ -6,9 +6,13 @@ import { changeTextSize, changeZoom, letterSizes, scrollFromArrow, zooms } from 
 /** Smaller, bigger, or any number: the page in percent, or the letters of the large text. */
 export function SizeControl({ className, name }: { className: string; name?: string }) {
   const isText = useApp((state) => state.look.view === 'text');
-  const size = useApp(({ look }) => (look.view === 'text' ? look.textSize : Math.round(look.zoom * 100)));
+  const size = useApp(({ look }) =>
+    look.view === 'text' ? look.textSize : Math.round(look.zoom * 100),
+  );
   const [typed, setTyped] = useState<string | null>(null);
-  const { least, most, step } = isText ? letterSizes : { least: zooms.least * 100, most: zooms.most * 100, step: 25 };
+  const { least, most, step } = isText
+    ? letterSizes
+    : { least: zooms.least * 100, most: zooms.most * 100, step: 25 };
   const change = (wanted: number) => {
     if (isText) changeTextSize(wanted);
     else changeZoom(wanted / 100);
@@ -16,8 +20,17 @@ export function SizeControl({ className, name }: { className: string; name?: str
   const shown = typed ?? String(size);
 
   return (
-    <div className={className} role="group" aria-label="Size" onWheel={name ? undefined : scrollFromArrow}>
-      <button aria-label="Smaller" disabled={size <= least} onClick={() => change((Math.ceil(size / step) - 1) * step)}>
+    <div
+      className={className}
+      role="group"
+      aria-label="Size"
+      onWheel={name ? undefined : scrollFromArrow}
+    >
+      <button
+        aria-label="Smaller"
+        disabled={size <= least}
+        onClick={() => change((Math.ceil(size / step) - 1) * step)}
+      >
         <Minus size={16} aria-hidden="true" />
       </button>
       <label>
@@ -51,7 +64,11 @@ export function SizeControl({ className, name }: { className: string; name?: str
         />
         {!isText && <span>%</span>}
       </label>
-      <button aria-label="Bigger" disabled={size >= most} onClick={() => change((Math.floor(size / step) + 1) * step)}>
+      <button
+        aria-label="Bigger"
+        disabled={size >= most}
+        onClick={() => change((Math.floor(size / step) + 1) * step)}
+      >
         <Plus size={16} aria-hidden="true" />
       </button>
     </div>

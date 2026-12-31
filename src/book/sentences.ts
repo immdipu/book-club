@@ -24,11 +24,13 @@ export function sentencesOf({ words, paragraphs }: PageText): Sentence[] {
       const { text, glued } = words[index];
       // One letter of Chinese or Japanese takes about as long to say as three of ours.
       length += glued ? text.length * 3 : text.length + 1;
-      const isEnd = lastMark.test(text) && !shortName.test(text) && !goesOn.test(words[index + 1]?.text ?? '');
+      const isEnd =
+        lastMark.test(text) && !shortName.test(text) && !goesOn.test(words[index + 1]?.text ?? '');
       const isBreath = length > longest || (length > longEnough && pause.test(text));
       if (!isEnd && !isBreath && index < last) continue;
       // Stars and lines between two chapters have no sound.
-      if (/[\p{L}\p{N}]/u.test(textBetween(words, from, index))) sentences.push({ from, to: index });
+      if (/[\p{L}\p{N}]/u.test(textBetween(words, from, index)))
+        sentences.push({ from, to: index });
       from = index + 1;
       length = 0;
     }

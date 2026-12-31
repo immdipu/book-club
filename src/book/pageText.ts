@@ -38,7 +38,9 @@ const scriptsWithoutSpaces =
   /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u;
 
 const wordCutter =
-  typeof Intl !== 'undefined' && 'Segmenter' in Intl ? new Intl.Segmenter(undefined, { granularity: 'word' }) : null;
+  typeof Intl !== 'undefined' && 'Segmenter' in Intl
+    ? new Intl.Segmenter(undefined, { granularity: 'word' })
+    : null;
 
 type Part = { text: string; start: number; glued: boolean };
 
@@ -67,7 +69,8 @@ export function cutIntoWords(text: string): Part[] {
   return parts;
 }
 
-const rightToLeftLetter = /[\p{Script=Arabic}\p{Script=Hebrew}\p{Script=Syriac}\p{Script=Thaana}\p{Script=Nko}]/u;
+const rightToLeftLetter =
+  /[\p{Script=Arabic}\p{Script=Hebrew}\p{Script=Syriac}\p{Script=Thaana}\p{Script=Nko}]/u;
 const leftToRightLetter = /[\p{L}\p{N}]/u;
 
 /** True when most letters belong to a script written from right to left. */
@@ -82,20 +85,23 @@ export function isRightToLeft(text: string): boolean {
 
 // Letters that look right but have the wrong code: Arabic letters saved as shapes, Chinese ones saved as radicals.
 const shapes = /[\uFB50-\uFDFF\uFE70-\uFEFC\u2F00-\u2FDF\u2E9F\u2EF3]/gu;
-const radicals = '⺠民⻅见⻆角⻉贝⻋车⻓长⻔门⻘青⻙韦⻚页⻛风⻜飞⻝食⻢马⻣骨⻤鬼⻥鱼⻦鸟⻧卤⻨麦⻩黄⻬齐⻮齿⻰龙';
+const radicals =
+  '⺠民⻅见⻆角⻉贝⻋车⻓长⻔门⻘青⻙韦⻚页⻛风⻜飞⻝食⻢马⻣骨⻤鬼⻥鱼⻦鸟⻧卤⻨麦⻩黄⻬齐⻮齿⻰龙';
 /** Stands for a letter the PDF draws but does not name. */
 export const unknownLetter = '\uFFFD';
 
 function cleanLetters(text: string): string {
-  return text
-    .replace(shapes, (letter) => letter.normalize('NFKC'))
-    .replace(/[\u2E80-\u2EFF]/gu, (letter) => {
-      const place = radicals.indexOf(letter);
-      return place % 2 === 0 ? radicals[place + 1] : letter;
-    })
-    // Some Mac fonts give the space a number of its own.
-    .replace(/[\u0001-\u001F]/g, ' ')
-    .replaceAll('\u0000', unknownLetter);
+  return (
+    text
+      .replace(shapes, (letter) => letter.normalize('NFKC'))
+      .replace(/[\u2E80-\u2EFF]/gu, (letter) => {
+        const place = radicals.indexOf(letter);
+        return place % 2 === 0 ? radicals[place + 1] : letter;
+      })
+      // Some Mac fonts give the space a number of its own.
+      .replace(/[\u0001-\u001F]/g, ' ')
+      .replaceAll('\u0000', unknownLetter)
+  );
 }
 
 type Run = {
@@ -117,7 +123,16 @@ function readRun(piece: TextPiece): Run {
   if (rightToLeftLetter.test(piece.str)) direction = 'left';
   else if (leftToRightLetter.test(piece.str)) direction = 'right';
   const size = Math.hypot(c, d);
-  return { text: cleanLetters(piece.str), start: 0, left, width: piece.width, size, baseline, font: piece.font, direction };
+  return {
+    text: cleanLetters(piece.str),
+    start: 0,
+    left,
+    width: piece.width,
+    size,
+    baseline,
+    font: piece.font,
+    direction,
+  };
 }
 
 const brackets = '()[]{}«»';
@@ -138,7 +153,8 @@ function inReadingOrder(runs: Run[], pageGoesLeft: boolean): Run[] {
     const finish = () => {
       // Spaces at the end of a group belong to the text around it.
       const tail: Run[] = [];
-      while (group.length > 0 && group[group.length - 1].direction === null) tail.unshift(group.pop()!);
+      while (group.length > 0 && group[group.length - 1].direction === null)
+        tail.unshift(group.pop()!);
       result.push(...group.reverse(), ...tail);
       group = [];
     };
@@ -186,9 +202,11 @@ export function buildPageText(
       const run = readRun(piece);
       // Shadows and thick letters are the same words drawn twice, almost in the same place.
       const isTwin = (one: Run) =>
-        one.text === run.text && Math.hypot(one.left - run.left, one.baseline - run.baseline) < run.size * 0.15;
+        one.text === run.text &&
+        Math.hypot(one.left - run.left, one.baseline - run.baseline) < run.size * 0.15;
       if (run.text.length > 1 && lines.slice(-2).flat().some(isTwin)) continue;
-      const isNewLine = lineBaseline !== null && Math.abs(run.baseline - lineBaseline) > run.size * 0.5;
+      const isNewLine =
+        lineBaseline !== null && Math.abs(run.baseline - lineBaseline) > run.size * 0.5;
       if (isNewLine) lines.push([]);
       lineBaseline = run.baseline;
       lines[lines.length - 1].push(run);
@@ -202,7 +220,12 @@ export function buildPageText(
 
   // 2. Join each line in reading order, then cut it into words.
   const words: Word[] = [];
-  const pageGoesLeft = isRightToLeft(lines.flat().map((run) => run.text).join(''));
+  const pageGoesLeft = isRightToLeft(
+    lines
+      .flat()
+      .map((run) => run.text)
+      .join(''),
+  );
   let lineNumber = 0;
   for (const line of lines) {
     const runs = inReadingOrder(line, pageGoesLeft);
@@ -219,10 +242,14 @@ export function buildPageText(
     const parts = cutIntoWords(text);
     for (const part of parts) {
       const end = part.start + part.text.length;
-      const pieces = runs.filter((run) => run.start < end && run.start + run.text.length > part.start);
+      const pieces = runs.filter(
+        (run) => run.start < end && run.start + run.text.length > part.start,
+      );
       const [first] = pieces;
       if (!first) continue;
-      const boxes = pieces.map((run) => spanOf(run, part.start - run.start, end - run.start, measure));
+      const boxes = pieces.map((run) =>
+        spanOf(run, part.start - run.start, end - run.start, measure),
+      );
       const left = Math.min(...boxes.map((box) => box.left));
       const right = Math.max(...boxes.map((box) => box.right));
       words.push({
@@ -242,7 +269,8 @@ export function buildPageText(
   words.forEach((word, index) => {
     const next = words[index + 1];
     if (!next || next.line === word.line) return;
-    if (scriptsWithoutSpaces.test(word.text) && scriptsWithoutSpaces.test(next.text[0])) word.glued = true;
+    if (scriptsWithoutSpaces.test(word.text) && scriptsWithoutSpaces.test(next.text[0]))
+      word.glued = true;
   });
   return { width, height, words, paragraphs: findParagraphs(words, width, height) };
 }
@@ -258,9 +286,15 @@ function touches(previous: Run, next: Run): boolean {
 }
 
 /** Where some letters of a run are on the page. */
-function spanOf(run: Run, from: number, to: number, measure: (text: string, font: string) => number) {
+function spanOf(
+  run: Run,
+  from: number,
+  to: number,
+  measure: (text: string, font: string) => number,
+) {
   const fullWidth = measure(run.text, run.font) || 1;
-  const place = (end: number) => (measure(run.text.slice(0, Math.max(0, end)), run.font) / fullWidth) * run.width;
+  const place = (end: number) =>
+    (measure(run.text.slice(0, Math.max(0, end)), run.font) / fullWidth) * run.width;
   if (run.direction === 'left') {
     return { left: run.left + run.width - place(to), right: run.left + run.width - place(from) };
   }
@@ -279,7 +313,8 @@ function middle(numbers: number[]): number {
 }
 
 /** The usual size of the letters, as a part of the page height. */
-export const letterSize = (text: PageText) => middle(text.words.map((word) => word.h)) / boxPerLetter;
+export const letterSize = (text: PageText) =>
+  middle(text.words.map((word) => word.h)) / boxPerLetter;
 
 function findLines(words: Word[], width: number, height: number): Line[] {
   const lines: Line[] = [];
@@ -291,7 +326,14 @@ function findLines(words: Word[], width: number, height: number): Line[] {
     const left = (isMirrored ? 1 - word.x - word.w : word.x) * width;
     const right = left + word.w * width;
     if (!current || word.line !== currentNumber) {
-      current = { from: index, to: index, left, right, top: word.y * height, height: word.h * height };
+      current = {
+        from: index,
+        to: index,
+        left,
+        right,
+        top: word.y * height,
+        height: word.h * height,
+      };
       currentNumber = word.line;
       lines.push(current);
       return;
@@ -352,8 +394,10 @@ export function findParagraphs(words: Word[], width: number, height: number): Pa
       const columnLeft = Math.min(...column.map((one) => one.left));
       const columnRight = Math.max(...column.map((one) => one.right));
       // The next word would still have fitted. The writer ended this line, as in verses, lists and conversations.
-      const previousWasShort = columnRight - previous.right > firstWord.w * width + bodyHeight * 0.4;
-      const previousWasIndented = isFirstLineOfParagraph && previous.left - columnLeft > bodyHeight * 0.6;
+      const previousWasShort =
+        columnRight - previous.right > firstWord.w * width + bodyHeight * 0.4;
+      const previousWasIndented =
+        isFirstLineOfParagraph && previous.left - columnLeft > bodyHeight * 0.6;
       // Some PDFs store the line at the foot of the page first.
       const previousWasFooter = previous.top > height * 0.9 && line.left < previous.right;
       const allowedGap = isHeading ? line.height * 1.9 : usualGap * 1.35;
@@ -389,7 +433,8 @@ export function isCutByLineEnd(words: Word[], index: number): boolean {
 export function wholeWord(words: Word[], index: number): string {
   const text = words[index]?.text ?? '';
   if (isCutByLineEnd(words, index)) return text.slice(0, -1) + words[index + 1].text;
-  if (index > 0 && isCutByLineEnd(words, index - 1)) return words[index - 1].text.slice(0, -1) + text;
+  if (index > 0 && isCutByLineEnd(words, index - 1))
+    return words[index - 1].text.slice(0, -1) + text;
   return text;
 }
 
@@ -430,7 +475,13 @@ export function boxesFor(words: Word[], from: number, to: number): Box[] {
 }
 
 /** The word under a point (0 to 1), or the nearest one within reach. Returns -1 when there is none. */
-export function wordAt(words: Word[], x: number, y: number, reachX: number, reachY: number): number {
+export function wordAt(
+  words: Word[],
+  x: number,
+  y: number,
+  reachX: number,
+  reachY: number,
+): number {
   let best = -1;
   let bestDistance = Infinity;
   words.forEach((word, index) => {
@@ -466,24 +517,41 @@ export function packPageText(text: PageText): unknown {
   };
 }
 
-const isNumber = (value: unknown): value is number => typeof value === 'number' && Number.isFinite(value);
+const isNumber = (value: unknown): value is number =>
+  typeof value === 'number' && Number.isFinite(value);
 
 /** Reads a page's text sent by someone else. Returns null for anything that does not look right. */
 export function unpackPageText(packed: unknown): PageText | null {
   if (!packed || typeof packed !== 'object') return null;
   const { size, words, paragraphs } = packed as Record<string, unknown>;
-  if (!Array.isArray(size) || !isNumber(size[0]) || !isNumber(size[1]) || size[0] <= 0 || size[1] <= 0) return null;
+  if (
+    !Array.isArray(size) ||
+    !isNumber(size[0]) ||
+    !isNumber(size[1]) ||
+    size[0] <= 0 ||
+    size[1] <= 0
+  )
+    return null;
   if (!Array.isArray(words) || words.length > mostWords || !Array.isArray(paragraphs)) return null;
   const readWords: Word[] = [];
   for (const entry of words) {
     if (!Array.isArray(entry) || typeof entry[0] !== 'string' || entry[0].length > 400) return null;
     if (!entry.slice(1, 7).every(isNumber) || entry.length < 7) return null;
     const [text, x, y, w, h, line, glued] = entry;
-    readWords.push({ text, x: x / 10000, y: y / 10000, w: w / 10000, h: h / 10000, line, glued: glued === 1 });
+    readWords.push({
+      text,
+      x: x / 10000,
+      y: y / 10000,
+      w: w / 10000,
+      h: h / 10000,
+      line,
+      glued: glued === 1,
+    });
   }
   const readParagraphs: Paragraph[] = [];
   for (const entry of paragraphs) {
-    if (!Array.isArray(entry) || !Number.isInteger(entry[0]) || !Number.isInteger(entry[1])) return null;
+    if (!Array.isArray(entry) || !Number.isInteger(entry[0]) || !Number.isInteger(entry[1]))
+      return null;
     const [from, to, kind] = entry;
     // Paragraphs follow each other. Overlapping ones could blow up one page into thousands of words.
     const start = (readParagraphs.at(-1)?.to ?? -1) + 1;

@@ -63,7 +63,11 @@ export function sendToRoom(to: string[], data: unknown, protocol: 'TCP' | 'UDP' 
 }
 
 /** Free4Talk shows names and pictures itself, inside its own small frame. We never see them. */
-export function profileUrl(type: 'name' | 'avatar', id: string, style: Record<string, string>): string {
+export function profileUrl(
+  type: 'name' | 'avatar',
+  id: string,
+  style: Record<string, string>,
+): string {
   const origin = parentOrigin === '*' ? free4Talk : parentOrigin;
   const query = new URLSearchParams({ type, id, ...style });
   return `${origin}/external-app-client.html?${query}`;

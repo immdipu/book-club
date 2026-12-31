@@ -14,17 +14,67 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Test room</title>
     <style>
-      body { margin: 0; min-height: 100vh; background: #20262d; color: #dde5ea; font: 14px system-ui; }
-      nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 14px; }
-      button { font: inherit; padding: 5px 10px; border: 0; border-radius: 7px; background: #3a444e; color: #fff; cursor: pointer; }
-      main { display: flex; flex-wrap: wrap; gap: 14px; padding: 0 14px 14px; align-items: flex-start; }
-      figure { margin: 0; }
-      figcaption { display: flex; gap: 6px; align-items: center; margin-bottom: 6px; }
-      figcaption b { margin-right: auto; }
-      iframe { display: block; border: 0; border-radius: 10px; background: #fff; }
-      .bare nav, .bare figcaption { display: none; }
-      .bare main { padding: 0; gap: 0; }
-      .bare iframe { border-radius: 0; width: 100vw !important; height: 100vh !important; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: #20262d;
+        color: #dde5ea;
+        font: 14px system-ui;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        padding: 10px 14px;
+      }
+      button {
+        font: inherit;
+        padding: 5px 10px;
+        border: 0;
+        border-radius: 7px;
+        background: #3a444e;
+        color: #fff;
+        cursor: pointer;
+      }
+      main {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 0 14px 14px;
+        align-items: flex-start;
+      }
+      figure {
+        margin: 0;
+      }
+      figcaption {
+        display: flex;
+        gap: 6px;
+        align-items: center;
+        margin-bottom: 6px;
+      }
+      figcaption b {
+        margin-right: auto;
+      }
+      iframe {
+        display: block;
+        border: 0;
+        border-radius: 10px;
+        background: #fff;
+      }
+      .bare nav,
+      .bare figcaption {
+        display: none;
+      }
+      .bare main {
+        padding: 0;
+        gap: 0;
+      }
+      .bare iframe {
+        border-radius: 0;
+        width: 100vw !important;
+        height: 100vh !important;
+      }
     </style>
   </head>
   <body>
@@ -52,8 +102,14 @@
       window.log = [];
 
       const post = (person, message) => person.frame.contentWindow?.postMessage(message, appOrigin);
-      const listFor = (person) => [...people.values()].filter((one) => one.ready && one !== person).map(({ id, role }) => ({ id, role }));
-      const tellEveryone = () => people.forEach((one) => one.ready && post(one, { cmd: 'PARTICIPANT_LIST', data: listFor(one) }));
+      const listFor = (person) =>
+        [...people.values()]
+          .filter((one) => one.ready && one !== person)
+          .map(({ id, role }) => ({ id, role }));
+      const tellEveryone = () =>
+        people.forEach(
+          (one) => one.ready && post(one, { cmd: 'PARTICIPANT_LIST', data: listFor(one) }),
+        );
 
       function join(id, size, role = people.size === 0 && !window.hadOwner ? 'OWNER' : 'GUEST') {
         if (people.has(id)) return;
@@ -115,14 +171,25 @@
         for (const id of String(to).split('|')) {
           if (protocol === 'UDP' && Math.random() < lossOfUdp) continue;
           traffic += wire.length;
-          window.log.push({ from: person.id, to: id, type: data?.type, size: wire.length, protocol });
+          window.log.push({
+            from: person.id,
+            to: id,
+            type: data?.type,
+            size: wire.length,
+            protocol,
+          });
           const now = performance.now();
           // Everyone has their own upload line. What does not fit yet waits its turn.
-          person.freeAt = Math.max(person.freeAt ?? 0, now) + (speed ? (wire.length / speed) * 1000 : 0);
-          setTimeout(() => {
-            const receiver = people.get(id);
-            if (receiver?.ready) post(receiver, { cmd: 'MESSAGE', from: person.id, data: JSON.parse(wire) });
-          }, person.freeAt - now + delay);
+          person.freeAt =
+            Math.max(person.freeAt ?? 0, now) + (speed ? (wire.length / speed) * 1000 : 0);
+          setTimeout(
+            () => {
+              const receiver = people.get(id);
+              if (receiver?.ready)
+                post(receiver, { cmd: 'MESSAGE', from: person.id, data: JSON.parse(wire) });
+            },
+            person.freeAt - now + delay,
+          );
         }
         document.querySelector('#traffic').textContent = `${Math.round(traffic / 1024)} KB sent`;
       });

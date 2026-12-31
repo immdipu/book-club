@@ -10,7 +10,8 @@ export function usePageText(book: OpenBook, page: number): PageText | null {
     setText(null);
     pageText(book, page).then(
       (loaded) => isCurrent && setText(loaded),
-      () => isCurrent && setText({ width: book.width, height: book.height, words: [], paragraphs: [] }),
+      () =>
+        isCurrent && setText({ width: book.width, height: book.height, words: [], paragraphs: [] }),
     );
     return () => {
       isCurrent = false;

@@ -1,7 +1,16 @@
 import { Hand } from 'lucide-react';
 import { useState } from 'react';
 import { useShallow } from 'zustand/react/shallow';
-import { block, closeForEveryone, passTo, readAlone, readTogether, takeTurn, turnTo, unblock } from '../room/together.ts';
+import {
+  block,
+  closeForEveryone,
+  passTo,
+  readAlone,
+  readTogether,
+  takeTurn,
+  turnTo,
+  unblock,
+} from '../room/together.ts';
 import {
   amBlocked,
   canJoin,
@@ -35,7 +44,9 @@ export function PeopleSheet() {
   const mayClose = useApp(mayCloseForEveryone);
   const mayBlock = useApp(isHost);
   const isStopped = useApp(amBlocked);
-  const blocked = useApp(useShallow((state) => state.people.map(({ id }) => id).filter((id) => isBlocked(state, id))));
+  const blocked = useApp(
+    useShallow((state) => state.people.map(({ id }) => id).filter((id) => isBlocked(state, id))),
+  );
   const opener = useApp((state) => (state.table?.book ? state.table.holder : null));
   // Someone can scribble or open a book, and leave. The host can still block them, before they come back.
   const gone = useApp(
@@ -43,13 +54,16 @@ export function PeopleSheet() {
       if (!isHost(state)) return [];
       const makers = new Set(state.marks.map((mark) => mark.by));
       if (state.table?.book && state.me?.role === 'OWNER') makers.add(state.table.holder);
-      return [...makers].filter((id) => id !== null && !state.people.some((person) => person.id === id)) as string[];
+      return [...makers].filter(
+        (id) => id !== null && !state.people.some((person) => person.id === id),
+      ) as string[];
     }),
   );
   const listed = [...people.map((person) => person.id).filter((id) => id !== me?.id), ...gone];
   // The list grows upwards on a phone, so for a moment after someone came every row is in another place.
   const isMoving = useSettled(listed.length, listed.length) !== listed.length;
-  const whyGone = (id: string) => (id === opener ? 'Left, but opened this book' : 'Left, but highlights are still here');
+  const whyGone = (id: string) =>
+    id === opener ? 'Left, but opened this book' : 'Left, but highlights are still here';
   const closing = (action: () => void) => () => {
     action();
     set({ sheet: null });
@@ -97,7 +111,11 @@ export function PeopleSheet() {
               )}
               {mayBlock && (
                 // Two buttons, so the second tap of a double tap does not take the first one back.
-                <button key={isOut ? 'unblock' : 'block'} className="plain block" onClick={() => (isOut ? unblock(id) : block(id))}>
+                <button
+                  key={isOut ? 'unblock' : 'block'}
+                  className="plain block"
+                  onClick={() => (isOut ? unblock(id) : block(id))}
+                >
                   {isOut ? 'Unblock' : 'Block'}
                 </button>
               )}

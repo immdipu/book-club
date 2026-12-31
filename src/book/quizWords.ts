@@ -6,7 +6,8 @@ import { sentencesOf } from './sentences.ts';
 /** Words on each side of the gap. More would not fit beside the answers in a low window. */
 const wordsAround = 8;
 
-const noSpaces = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u;
+const noSpaces =
+  /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u;
 const onlyLetters = /^[\p{L}\p{M}][\p{L}\p{M}'’-]*$/u;
 /** Nobody learns anything from these. */
 const tooCommon = new Set(
@@ -32,7 +33,8 @@ export const isSameWord = (one: string, two: string) => one.toLowerCase() === tw
 const startsLarge = (word: string) => /^\p{Lu}/u.test(word);
 
 /** Half a word at the end of a line cannot stand alone. */
-const isWhole = (words: Word[], index: number) => !isCutByLineEnd(words, index) && !isCutByLineEnd(words, index - 1);
+const isWhole = (words: Word[], index: number) =>
+  !isCutByLineEnd(words, index) && !isCutByLineEnd(words, index - 1);
 
 function isWorthLearning(word: string, shortest: number): boolean {
   const length = noSpaces.test(word) ? word.length + 3 : word.length;
@@ -61,7 +63,13 @@ export function makeQuestion(text: PageText, page: number, gap: number): Questio
   const { words } = text;
   const answer = coreOf(words, gap);
   const sentence = sentencesOf(text).find(({ from, to }) => gap >= from && gap <= to);
-  if (!sentence || !onlyLetters.test(answer) || !isWhole(words, gap) || sentence.to - sentence.from < 3) return null;
+  if (
+    !sentence ||
+    !onlyLetters.test(answer) ||
+    !isWhole(words, gap) ||
+    sentence.to - sentence.from < 3
+  )
+    return null;
   const from = Math.max(sentence.from, gap - wordsAround);
   const to = Math.min(sentence.to, gap + wordsAround);
 
@@ -76,7 +84,9 @@ export function makeQuestion(text: PageText, page: number, gap: number): Questio
   const chosen = [gap];
   let sameEnds = 0;
   // Words about as long as the answer come first.
-  const byLength = shuffled(others).sort((one, two) => awayFrom(answer, coreOf(words, one)) - awayFrom(answer, coreOf(words, two)));
+  const byLength = shuffled(others).sort(
+    (one, two) => awayFrom(answer, coreOf(words, one)) - awayFrom(answer, coreOf(words, two)),
+  );
   for (const index of byLength) {
     const word = coreOf(words, index);
     if (chosen.some((one) => isAlike(coreOf(words, one), word))) continue;
@@ -89,17 +99,24 @@ export function makeQuestion(text: PageText, page: number, gap: number): Questio
 }
 
 /** Up to two letters more or less make no difference. */
-const awayFrom = (answer: string, word: string) => Math.max(2, Math.abs(answer.length - word.length));
+const awayFrom = (answer: string, word: string) =>
+  Math.max(2, Math.abs(answer.length - word.length));
 
 /** Questions about good words of a page, each from another sentence, in any order. */
 export function questionsOn(text: PageText, page: number): Question[] {
   if (!isReadable(text)) return [];
   const { words, paragraphs } = text;
-  const isInText = (index: number) => paragraphs.some((one) => one.kind === 'text' && index >= one.from && index <= one.to);
+  const isInText = (index: number) =>
+    paragraphs.some((one) => one.kind === 'text' && index >= one.from && index <= one.to);
   const good = words
     .map((_, index) => index)
     // A large letter is a name or the first word of a sentence, and neither is worth much.
-    .filter((index) => isWorthLearning(coreOf(words, index), 5) && !startsLarge(coreOf(words, index)) && isInText(index));
+    .filter(
+      (index) =>
+        isWorthLearning(coreOf(words, index), 5) &&
+        !startsLarge(coreOf(words, index)) &&
+        isInText(index),
+    );
   const questions: Question[] = [];
   for (const index of shuffled(good)) {
     if (questions.some(({ from, to }) => index >= from && index <= to)) continue;
@@ -114,5 +131,7 @@ export function questionsOn(text: PageText, page: number): Question[] {
 export function findWord({ words }: PageText, word: string): number {
   const exact = words.findIndex((_, index) => isSameWord(coreOf(words, index), word));
   if (exact >= 0 || word.length < 4) return exact;
-  return words.findIndex((_, index) => coreOf(words, index).toLowerCase().startsWith(word.toLowerCase()));
+  return words.findIndex((_, index) =>
+    coreOf(words, index).toLowerCase().startsWith(word.toLowerCase()),
+  );
 }

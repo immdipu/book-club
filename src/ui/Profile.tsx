@@ -12,7 +12,10 @@ export function useInk(id: string): number {
 export const Avatar = memo(function Avatar({ id, size }: { id: string; size: number }) {
   const ink = useInk(id);
   return (
-    <span className="avatar" style={{ width: size, height: size, background: inkOf(ink), color: inkOf(ink) }}>
+    <span
+      className="avatar"
+      style={{ width: size, height: size, background: inkOf(ink), color: inkOf(ink) }}
+    >
       <iframe
         src={profileUrl('avatar', id, { width: `${size}px`, height: `${size}px` })}
         sandbox="allow-scripts allow-same-origin"

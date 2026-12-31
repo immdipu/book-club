@@ -6,7 +6,17 @@ import { coreOf, isSameWord, partsOf } from '../book/quizWords.ts';
 import type { Question, Quiz } from '../room/messages.ts';
 import { set, useApp } from '../state.ts';
 import { Avatar, inkOf, Name, useInk } from '../ui/Profile.tsx';
-import { answer, closeQuiz, goOn, mayStartQuiz, myName, playersOf, questionTime, showsQuiz, startQuiz } from './quizzing.ts';
+import {
+  answer,
+  closeQuiz,
+  goOn,
+  mayStartQuiz,
+  myName,
+  playersOf,
+  questionTime,
+  showsQuiz,
+  startQuiz,
+} from './quizzing.ts';
 import { usePageText } from './usePageText.ts';
 
 /** A word is missing in a sentence of the book, and everyone chooses at the same time. */
@@ -23,11 +33,17 @@ export function QuizCard() {
 
 function Card({ children }: { children: ReactNode }) {
   const card = useRef<HTMLElement>(null);
-  const isForAll = useApp((state) => state.leadsQuiz && playersOf(state).length > 1 && !state.quiz?.isOver);
+  const isForAll = useApp(
+    (state) => state.leadsQuiz && playersOf(state).length > 1 && !state.quiz?.isOver,
+  );
   useEffect(() => card.current?.focus({ preventScroll: true }), []);
   return (
     <section className="quiz" role="dialog" aria-label="Word quiz" tabIndex={-1} ref={card}>
-      <button className="icon quiz-close" aria-label={isForAll ? 'End the quiz' : 'Close the quiz'} onClick={closeQuiz}>
+      <button
+        className="icon quiz-close"
+        aria-label={isForAll ? 'End the quiz' : 'Close the quiz'}
+        onClick={closeQuiz}
+      >
         <X size={18} aria-hidden="true" />
       </button>
       {children}
@@ -60,14 +76,21 @@ function Asking({ quiz }: { quiz: Quiz }) {
           {quiz.number + 1} of {quiz.count}
         </small>
       </h2>
-      {hasCompany && !isShown && <span className="quiz-time" key={quiz.number} style={{ animationDuration: `${questionTime}ms` }} />}
+      {hasCompany && !isShown && (
+        <span
+          className="quiz-time"
+          key={quiz.number}
+          style={{ animationDuration: `${questionTime}ms` }}
+        />
+      )}
       <p className="quiz-sentence" dir="auto">
         {text && <Sentence text={text} question={question} isShown={isShown} />}
       </p>
       <div className="quiz-choices" role="group" aria-label="Words">
         {question.choices.map((word, choice) => {
           const isAnswer = isShown && word === question.gap;
-          const choosers = isShown && hasCompany ? players.filter((id) => answers[id] === choice) : [];
+          const choosers =
+            isShown && hasCompany ? players.filter((id) => answers[id] === choice) : [];
           return (
             <button
               key={`${quiz.number} ${choice}`}
@@ -120,7 +143,15 @@ function Faces({ ids, size, most }: { ids: string[]; size: number; most: number 
 }
 
 /** The words around the gap, as they stand in the book. */
-function Sentence({ text, question, isShown }: { text: PageText; question: Question; isShown: boolean }) {
+function Sentence({
+  text,
+  question,
+  isShown,
+}: {
+  text: PageText;
+  question: Question;
+  isShown: boolean;
+}) {
   const { words, paragraphs } = text;
   const { from, to, gap } = question;
   const missing = coreOf(words, gap);
@@ -137,10 +168,14 @@ function Sentence({ text, question, isShown }: { text: PageText; question: Quest
         </span>,
         after,
       );
-    } else pieces.push(isCutByLineEnd(words, index) ? words[index].text.slice(0, -1) : words[index].text);
+    } else
+      pieces.push(
+        isCutByLineEnd(words, index) ? words[index].text.slice(0, -1) : words[index].text,
+      );
     if (!words[index].glued && !isCutByLineEnd(words, index)) pieces.push(' ');
   }
-  const isCutBefore = from > (paragraph?.from ?? from) && !/[.!?…。！？”"]$/u.test(words[from - 1]?.text ?? '');
+  const isCutBefore =
+    from > (paragraph?.from ?? from) && !/[.!?…。！？”"]$/u.test(words[from - 1]?.text ?? '');
   const isCutAfter = to < (paragraph?.to ?? to) && !/[.!?…。！？”"]$/u.test(words[to]?.text ?? '');
   return (
     <>
@@ -175,7 +210,11 @@ function Result({ quiz }: { quiz: Quiz }) {
       <p className="quiz-missed">
         {missed.length > 0 && 'Look at these again: '}
         {missed.map((question, place) => (
-          <MissedWord key={`${question.page} ${question.gap}`} question={question} isLast={place === missed.length - 1} />
+          <MissedWord
+            key={`${question.page} ${question.gap}`}
+            question={question}
+            isLast={place === missed.length - 1}
+          />
         ))}
         {missed.length === 0 && 'You know all of these words.'}
       </p>

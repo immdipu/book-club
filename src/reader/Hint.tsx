@@ -23,7 +23,10 @@ export function Hint() {
   const page = useApp((state) => state.page);
   const asked = useApp((state) => state.asked !== null);
   const held = useApp((state) => state.held !== null);
-  const isBusy = useApp((state) => state.sheet !== null || state.notice !== null || state.voice !== null || state.quiz !== null);
+  const isBusy = useApp(
+    (state) =>
+      state.sheet !== null || state.notice !== null || state.voice !== null || state.quiz !== null,
+  );
   const together = useApp((state) => state.together && companions(state).length > 0);
   const isLed = useApp((state) => state.following && !isMyTurn(state)) && together;
   const mayListen = useApp(mayStartVoice) && canSpeak();
@@ -79,7 +82,8 @@ export function Hint() {
   }
 
   const newWords = wordCount - oldWords;
-  if (newWords >= 5 && mayPlay) return <QuizTip count={newWords} onClose={() => setOldWords(wordCount)} />;
+  if (newWords >= 5 && mayPlay)
+    return <QuizTip count={newWords} onClose={() => setOldWords(wordCount)} />;
 
   const hasWords = text !== null && text.words.length > 20;
   if (step > 3 || (step === 3 && !mayListen) || (step > 0 && !hasWords)) return null;
@@ -88,7 +92,8 @@ export function Hint() {
     `${isTouch ? 'Tap' : 'Click'} any word to see what it means`,
     `${isTouch ? 'Hold a word and slide' : 'Drag over words'} to highlight or react${together ? '. Everyone sees it' : ''}`,
     <span key="listen">
-      {isTouch ? 'Tap' : 'Click'} <Headphones size={16} aria-label="Listen together" /> and the app reads aloud{together && ' to everyone'}
+      {isTouch ? 'Tap' : 'Click'} <Headphones size={16} aria-label="Listen together" /> and the app
+      reads aloud{together && ' to everyone'}
     </span>,
   ];
   return (
@@ -109,7 +114,9 @@ function useSmallLetters(text: PageText | null): boolean {
       return;
     }
     // The page grows with zoom, and also after Free4Talk's small window.
-    const watch = new ResizeObserver(() => setSmall(letterSize(text) * paper.clientHeight < smallLetters));
+    const watch = new ResizeObserver(() =>
+      setSmall(letterSize(text) * paper.clientHeight < smallLetters),
+    );
     watch.observe(paper);
     return () => watch.disconnect();
   }, [text, view]);

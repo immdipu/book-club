@@ -23,7 +23,8 @@ type Picture = { format: 'webp' | 'jpeg'; parts: string[] };
 async function toParts(blob: Blob): Promise<Picture> {
   const text = await toBase64(blob);
   const parts: string[] = [];
-  for (let start = 0; start < text.length; start += partLength) parts.push(text.slice(start, start + partLength));
+  for (let start = 0; start < text.length; start += partLength)
+    parts.push(text.slice(start, start + partLength));
   return { format: blob.type === 'image/webp' ? 'webp' : 'jpeg', parts };
 }
 
@@ -85,7 +86,8 @@ export class PageSender {
     const before = follower.sent;
     follower.want = want;
     follower.sent = new Map();
-    for (const { page, have } of want.pages) follower.sent.set(page, Math.max(have, before.get(page) ?? 0));
+    for (const { page, have } of want.pages)
+      follower.sent.set(page, Math.max(have, before.get(page) ?? 0));
     void this.serve(from, follower);
   }
 
@@ -128,7 +130,8 @@ export class PageSender {
       if (want.isFlipping || onTheWay.length >= atOnce) return null;
       const { format, parts } = await this.picture(page);
       const part = count - 1;
-      if (part < parts.length) return { type: 'picture', page, format, part, parts: parts.length, data: parts[part] };
+      if (part < parts.length)
+        return { type: 'picture', page, format, part, parts: parts.length, data: parts[part] };
     }
     return null;
   }
@@ -162,7 +165,11 @@ function learnPace(follower: Follower, trip: number) {
   else follower.atOnce = Math.min(mostAtOnce, follower.atOnce + 1 / follower.atOnce);
 }
 
-type Waiting<Value> = { promise: Promise<Value>; resolve: (value: Value) => void; settled: boolean };
+type Waiting<Value> = {
+  promise: Promise<Value>;
+  resolve: (value: Value) => void;
+  settled: boolean;
+};
 
 function waiting<Value>(): Waiting<Value> {
   let resolve!: (value: Value) => void;
@@ -181,7 +188,12 @@ function waiting<Value>(): Waiting<Value> {
 }
 
 type Piece = Extract<Message, { type: 'text' | 'picture' }>;
-type RemotePage = { text: Waiting<PageText>; picture: Waiting<string>; parts: string[]; address: string };
+type RemotePage = {
+  text: Waiting<PageText>;
+  picture: Waiting<string>;
+  parts: string[];
+  address: string;
+};
 
 const mostKept = 40;
 /** Pictures wait this long after a page turn. Someone who flips through the book is on another page by then. */
@@ -242,7 +254,14 @@ export class RemotePages {
   private report(again = false) {
     const pages = this.watched.map((page) => ({ page, have: this.countPieces(page) }));
     this.lastSign = performance.now();
-    this.ask({ type: 'want', book: this.book, pages, arrived: this.arrived, isFlipping: this.isFlipping, again });
+    this.ask({
+      type: 'want',
+      book: this.book,
+      pages,
+      arrived: this.arrived,
+      isFlipping: this.isFlipping,
+      again,
+    });
   }
 
   /** Counts from the start: the words are the first piece, then come the parts of the picture. */
@@ -307,7 +326,10 @@ export class RemotePages {
   }
 }
 
-function addPart(entry: RemotePage, { part, parts, data, format }: Extract<Piece, { type: 'picture' }>) {
+function addPart(
+  entry: RemotePage,
+  { part, parts, data, format }: Extract<Piece, { type: 'picture' }>,
+) {
   if (entry.parts.length !== parts) entry.parts = Array.from({ length: parts }, () => '');
   entry.parts[part] = data;
   if (entry.parts.includes('')) return;

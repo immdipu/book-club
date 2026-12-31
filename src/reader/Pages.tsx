@@ -1,5 +1,11 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { useEffect, useLayoutEffect, useRef, useState, type WheelEvent as ReactWheelEvent } from 'react';
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type WheelEvent as ReactWheelEvent,
+} from 'react';
 import { flushSync } from 'react-dom';
 import { setZoom } from '../reading.ts';
 import { turnTo } from '../room/together.ts';
@@ -23,7 +29,8 @@ export function scrollPage(distance: number): boolean {
 }
 
 /** The height of the page itself, without the space for the bars. */
-const pageHeight = (panel: HTMLElement) => Math.max(1, panel.querySelector('.paper, .flow')?.clientHeight ?? 0);
+const pageHeight = (panel: HTMLElement) =>
+  Math.max(1, panel.querySelector('.paper, .flow')?.clientHeight ?? 0);
 
 /** Going back screen by screen, reading goes on at the end of the page before. */
 export function turnBack() {
@@ -103,7 +110,8 @@ export function Pages() {
     // Someone who flips through quickly wants to see pages, not movement.
     const isFlipping = performance.now() - turnedAt.current < 150;
     turnedAt.current = performance.now();
-    if (isNeighbour && !isFlipping && !wasResized && !calmMotion()) slideFrom((page - shown) * size.width);
+    if (isNeighbour && !isFlipping && !wasResized && !calmMotion())
+      slideFrom((page - shown) * size.width);
   }, [page, size.width]);
   useEffect(() => () => clearTimeout(restTimer.current), []);
 
@@ -152,7 +160,13 @@ export function Pages() {
   const shownPages = [page - 1, page, page + 1].filter((one) => one >= 0 && one < book.pageCount);
   return (
     <>
-      <div className="strip" ref={strip} onScroll={onScroll} onTouchStart={letGo} onPointerDown={letGo}>
+      <div
+        className="strip"
+        ref={strip}
+        onScroll={onScroll}
+        onTouchStart={letGo}
+        onPointerDown={letGo}
+      >
         <div className="strip-inner" style={{ width: book.pageCount * size.width }}>
           {/* Swipes stop here. These places stay still while the papers slide. */}
           {shownPages.map((one) => (
@@ -239,7 +253,8 @@ function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>, letGo: () 
       }
       if (!currentPanel) return;
       const { scrollTop, scrollHeight, clientHeight } = currentPanel;
-      const isAtEdge = event.deltaY > 0 ? scrollTop + clientHeight >= scrollHeight - 2 : scrollTop <= 1;
+      const isAtEdge =
+        event.deltaY > 0 ? scrollTop + clientHeight >= scrollHeight - 2 : scrollTop <= 1;
       const isNewRoll = event.timeStamp - lastAt > 180;
       lastAt = event.timeStamp;
       if (isNewRoll) {
@@ -283,7 +298,11 @@ export function changeZoom(zoom: number, x = innerWidth / 2, y = innerHeight / 2
 export function changeTextSize(size: number, y = 0) {
   const panel = currentPanel;
   const place = panel ? (panel.scrollTop + y) / panel.scrollHeight : 0;
-  flushSync(() => changeLook({ textSize: Math.min(letterSizes.most, Math.max(letterSizes.least, Math.round(size))) }));
+  flushSync(() =>
+    changeLook({
+      textSize: Math.min(letterSizes.most, Math.max(letterSizes.least, Math.round(size))),
+    }),
+  );
   if (panel) panel.scrollTop = place * panel.scrollHeight - y;
 }
 

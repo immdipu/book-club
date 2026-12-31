@@ -1,6 +1,13 @@
 import { isCutByLineEnd, textBetween, type PageText } from './pageText.ts';
 
-export type Hit = { page: number; from: number; to: number; before: string; match: string; after: string };
+export type Hit = {
+  page: number;
+  from: number;
+  to: number;
+  before: string;
+  match: string;
+  after: string;
+};
 
 // The accents of European letters, the signs of Hebrew and Arabic, and the Hindi dot below.
 // In Hindi or Thai the other signs are vowels, and without them it is another word.
@@ -21,7 +28,8 @@ export function findOnPage(text: PageText, page: number, query: string): Hit[] {
   let whole = '';
   const starts: number[] = [];
   const pageNumbers = text.paragraphs.filter((one) => one.kind === 'page number');
-  const isPageNumber = (index: number) => pageNumbers.some((one) => index >= one.from && index <= one.to);
+  const isPageNumber = (index: number) =>
+    pageNumbers.some((one) => index >= one.from && index <= one.to);
   text.words.forEach((word, index) => {
     starts.push(whole.length);
     if (isPageNumber(index)) return;
@@ -44,7 +52,8 @@ export function findOnPage(text: PageText, page: number, query: string): Hit[] {
       page,
       from,
       to,
-      before: from > firstWord ? textBetween(text.words, Math.max(firstWord, from - 5), from - 1) : '',
+      before:
+        from > firstWord ? textBetween(text.words, Math.max(firstWord, from - 5), from - 1) : '',
       match: textBetween(text.words, from, to),
       after: textBetween(text.words, to + 1, to + 7),
     });

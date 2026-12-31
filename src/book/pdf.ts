@@ -25,8 +25,13 @@ export function loadPdfJs() {
     pdfjs.GlobalWorkerOptions.workerSrc = `${assets}pdf.worker.min.mjs`;
     pdfjs.GlobalWorkerOptions.rendererSrc = `${assets}pdf.renderer.min.mjs`;
     // pdf.js asks for these two when a book opens. This way the browser already has them.
-    for (const part of [pdfjs.GlobalWorkerOptions.workerSrc, pdfjs.GlobalWorkerOptions.rendererSrc]) {
-      fetch(part).then((answer) => answer.blob()).catch(() => {});
+    for (const part of [
+      pdfjs.GlobalWorkerOptions.workerSrc,
+      pdfjs.GlobalWorkerOptions.rendererSrc,
+    ]) {
+      fetch(part)
+        .then((answer) => answer.blob())
+        .catch(() => {});
     }
     return pdfjs;
   });
@@ -219,7 +224,10 @@ export class Pdf {
   }
 
   private async pageOf(destination: string | unknown[] | null): Promise<number> {
-    const target = typeof destination === 'string' ? await this.document.getDestination(destination) : destination;
+    const target =
+      typeof destination === 'string'
+        ? await this.document.getDestination(destination)
+        : destination;
     if (!Array.isArray(target) || target.length === 0) return -1;
     if (typeof target[0] === 'number') return target[0];
     return this.document.getPageIndex(target[0] as { num: number; gen: number });

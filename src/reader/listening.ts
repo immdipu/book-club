@@ -9,7 +9,14 @@ import { tellVoice, turnTo } from '../room/together.ts';
 import { companions, isMyTurn, readerOf } from '../room/who.ts';
 import { get, set, showNotice, useApp, type OpenBook, type State } from '../state.ts';
 import { isEnglish, languageOf } from '../words/languages.ts';
-import { canBeNatural, letNaturalGo, loadNatural, lookForNatural, prepareSound, soundOf } from '../words/natural.ts';
+import {
+  canBeNatural,
+  letNaturalGo,
+  loadNatural,
+  lookForNatural,
+  prepareSound,
+  soundOf,
+} from '../words/natural.ts';
 import { hush, say, wakeVoice } from '../words/speech.ts';
 
 /** Whoever turns the pages for the room starts the voice for everyone. Someone who reads alone has it for themselves. */
@@ -42,7 +49,10 @@ function speakerOf(text: PageText, sentence: Sentence, speaker?: Speaker): Speak
 
 function sayPart(text: PageText, voice: Voice) {
   const words = wordsOf(text, voice);
-  const language = languageOf(words, text.words.map((word) => word.text));
+  const language = languageOf(
+    words,
+    text.words.map((word) => word.text),
+  );
   return say(words, language, voice.speed, speakerOf(text, voice, voice.speaker));
 }
 
@@ -138,7 +148,12 @@ export async function startVoice(hasAnswered = false) {
     set({ held: null });
     for (const sentence of sentences) {
       const { speed, voice: chosen } = get().look;
-      const voice: Voice = { page, ...sentence, speed, speaker: chosen === 'simple' ? undefined : chosen };
+      const voice: Voice = {
+        page,
+        ...sentence,
+        speed,
+        speaker: chosen === 'simple' ? undefined : chosen,
+      };
       await soundIsReady(text!, voice);
       if (isOver()) return;
       if (hasTurned()) break;
@@ -183,7 +198,8 @@ const isWithVoice = ({ voice, together, following, minimized }: State) =>
   voice !== null && together && following && !minimized;
 
 /** The browser keeps an app silent until the person has tapped in it. */
-export const needsTap = (state: State) => isWithVoice(state) && !state.leadsVoice && !state.isMuted && !state.hasTapped;
+export const needsTap = (state: State) =>
+  isWithVoice(state) && !state.leadsVoice && !state.isMuted && !state.hasTapped;
 
 export const hears = (state: State) =>
   state.leadsVoice ? !state.minimized : isWithVoice(state) && !state.isMuted && state.hasTapped;
@@ -199,7 +215,8 @@ async function sayWaiting() {
     const { voice, since } = waiting;
     waiting = null;
     const { book } = get();
-    const text = book && (await Promise.race([loadText(book, voice.page), wait(5000).then(() => null)]));
+    const text =
+      book && (await Promise.race([loadText(book, voice.page), wait(5000).then(() => null)]));
     if (hears(get())) await wakeNatural();
     if (text) await soundIsReady(text, voice);
     // Meanwhile the others went on.
@@ -240,7 +257,11 @@ export function startListening() {
       return;
     }
     // The voice belongs to whoever has the turn.
-    if (state.voice && !before.leadsVoice && (!state.together || readerOf(state) !== readerOf(before))) {
+    if (
+      state.voice &&
+      !before.leadsVoice &&
+      (!state.together || readerOf(state) !== readerOf(before))
+    ) {
       set({ voice: null });
       return;
     }
@@ -253,6 +274,7 @@ export function startListening() {
       // Their app may be gone without a word.
       if (state.voice) silence = setTimeout(() => get().leadsVoice || set({ voice: null }), 60_000);
     }
-    if (state.voice && hears(state) && (state.voice !== before.voice || !hears(before))) sayAlong(state.voice);
+    if (state.voice && hears(state) && (state.voice !== before.voice || !hears(before)))
+      sayAlong(state.voice);
   });
 }

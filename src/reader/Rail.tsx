@@ -52,7 +52,10 @@ export function Rail() {
   const isShort = width < shortRail;
   // More than a dot needs, or dots would lie on my handle and take the finger that wants to pull it.
   const pinSize = isShort ? 20 : 26;
-  const largestGroup = Math.min(mostFaces, Math.max(1, ...[...groups.values()].map((ids) => ids.length)));
+  const largestGroup = Math.min(
+    mostFaces,
+    Math.max(1, ...[...groups.values()].map((ids) => ids.length)),
+  );
   // My own handle keeps its true place and the faces make room for it.
   const handle = partOf(shown) * width;
   const places = spreadPins(
@@ -62,7 +65,8 @@ export function Rail() {
     (largestGroup - 1) * faceStep,
     handle,
   );
-  const chapter = dragged === null ? undefined : book.chapters.filter((one) => one.page <= dragged).at(-1);
+  const chapter =
+    dragged === null ? undefined : book.chapters.filter((one) => one.page <= dragged).at(-1);
 
   return (
     <div className={`rail ${isShort ? 'short' : ''} ${dragged === null ? '' : 'dragging'}`}>
@@ -98,11 +102,17 @@ export function Rail() {
           {bookmarks.map((one) => (
             <span key={one} className="rail-bookmark" style={{ left: `${partOf(one) * 100}%` }} />
           ))}
-          <span className="rail-handle" style={{ transform: `translateX(${partOf(shown) * width}px)` }}>
+          <span
+            className="rail-handle"
+            style={{ transform: `translateX(${partOf(shown) * width}px)` }}
+          >
             <span className="rail-knob" />
           </span>
         </div>
-        <span className="rail-count" style={{ ['--digits' as string]: String(book.pageCount).length }}>
+        <span
+          className="rail-count"
+          style={{ ['--digits' as string]: String(book.pageCount).length }}
+        >
           {shown + 1} <span>of {book.pageCount}</span>
         </span>
       </div>
@@ -124,7 +134,11 @@ export function Rail() {
               aria-label={`Go to page ${where + 1}, where this person is`}
               onClick={() => turnTo(where)}
             >
-              {isShort ? <span className="rail-dot" style={{ background: inkOf(others[id].ink) }} /> : <Avatar id={id} size={20} />}
+              {isShort ? (
+                <span className="rail-dot" style={{ background: inkOf(others[id].ink) }} />
+              ) : (
+                <Avatar id={id} size={20} />
+              )}
             </button>
           );
         })}

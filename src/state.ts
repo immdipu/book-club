@@ -34,7 +34,11 @@ export type Look = {
 
 export type Notice = { text: string; person?: string; undo?: () => void; key: number };
 
-export type PasswordQuestion = { title: string; wrong: boolean; answer: (password: string | null) => void };
+export type PasswordQuestion = {
+  title: string;
+  wrong: boolean;
+  answer: (password: string | null) => void;
+};
 
 export type SwapQuestion = {
   title: string;
@@ -128,7 +132,15 @@ export type State = {
   canKeepBooks: boolean;
 };
 
-const usualLook: Look = { view: 'page', theme: 'white', letters: 'book', textSize: 21, zoom: 1, speed: 1, voice: 'woman' };
+const usualLook: Look = {
+  view: 'page',
+  theme: 'white',
+  letters: 'book',
+  textSize: 21,
+  zoom: 1,
+  speed: 1,
+  voice: 'woman',
+};
 
 export function readLook(): Look {
   try {

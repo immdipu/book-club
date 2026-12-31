@@ -13,12 +13,15 @@ export function speak(text: string, language = 'en', tellSpeaking?: (isSpeaking:
   if (!canSpeak() || minimized || !text) return;
   hush();
   // The human voice is good at sentences. One word alone is clearer in the simple voice.
-  const isNatural = natural === 'ready' && look.voice !== 'simple' && language === 'en' && text.includes(' ');
+  const isNatural =
+    natural === 'ready' && look.voice !== 'simple' && language === 'en' && text.includes(' ');
   tellSpeaking?.(true);
-  const words = say(text, language, look.speed, isNatural ? (look.voice as Speaker) : null).then(() => {
-    if (ownWords === words) ownWords = null;
-    tellSpeaking?.(false);
-  });
+  const words = say(text, language, look.speed, isNatural ? (look.voice as Speaker) : null).then(
+    () => {
+      if (ownWords === words) ownWords = null;
+      tellSpeaking?.(false);
+    },
+  );
   ownWords = words;
 }
 
@@ -30,7 +33,12 @@ export function stopSpeaking() {
 let endSentence: (() => void) | null = null;
 
 /** Says one sentence and waits until it is over. Without a speaker it uses the voice of the device. */
-export function say(text: string, language: string, speed: number, speaker: Speaker | null): Promise<void> {
+export function say(
+  text: string,
+  language: string,
+  speed: number,
+  speaker: Speaker | null,
+): Promise<void> {
   return new Promise((resolve) => {
     let timer: ReturnType<typeof setTimeout>;
     let isOver = false;
@@ -92,7 +100,8 @@ export function hush() {
   endSentence?.();
 }
 
-const shortSilence = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==';
+const shortSilence =
+  'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==';
 
 /** Phones let an app speak by itself only after it has spoken once during a tap. */
 export function wakeVoice() {

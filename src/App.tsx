@@ -21,7 +21,10 @@ export function App() {
   }, [theme]);
 
   return (
-    <div className={minimized ? 'app minimized' : 'app'} style={{ '--mine': inkOf(ink) } as CSSProperties}>
+    <div
+      className={minimized ? 'app minimized' : 'app'}
+      style={{ '--mine': inkOf(ink) } as CSSProperties}
+    >
       {hasBook ? <Reader /> : <Home />}
       {/* Somebody may ask the host about another book while the host looks at the shelf. */}
       {!hasBook && <TurnBar />}

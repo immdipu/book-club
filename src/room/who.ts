@@ -6,7 +6,9 @@ import { currentReader } from './messages.ts';
 export function companions({ table, people, others, me }: State): string[] {
   const bookId = table?.book?.id;
   if (!bookId) return [];
-  return people.map((person) => person.id).filter((id) => id !== me?.id && others[id]?.book === bookId);
+  return people
+    .map((person) => person.id)
+    .filter((id) => id !== me?.id && others[id]?.book === bookId);
 }
 
 /** Is this person in the room's book? Until they have answered the newest table, the best guess is yes. */
@@ -27,7 +29,8 @@ export function readerOf(state: State): string | null {
   );
 }
 
-export const isMyTurn = (state: State) => state.together && state.me !== null && readerOf(state) === state.me.id;
+export const isMyTurn = (state: State) =>
+  state.together && state.me !== null && readerOf(state) === state.me.id;
 
 // ---- Who may do what. Rooms are open to strangers, so nobody can take the book from those who opened it. ----
 
@@ -38,7 +41,8 @@ export function hostOf(state: State): string | null {
   const { people, table } = state;
   const owner = ownerOf(state);
   if (owner !== undefined) return owner;
-  const isHolderHere = table !== null && table.book !== null && people.some((person) => person.id === table.holder);
+  const isHolderHere =
+    table !== null && table.book !== null && people.some((person) => person.id === table.holder);
   return isHolderHere ? table.holder : readerOf(state);
 }
 
@@ -56,7 +60,8 @@ export function isBlocked(state: State, id: string): boolean {
 export const amBlocked = (state: State) => state.me !== null && isBlocked(state, state.me.id);
 
 /** The host or whoever opened the book. */
-export const isInCharge = (state: State, id: string) => id === ownerOf(state) || id === state.table?.holder;
+export const isInCharge = (state: State, id: string) =>
+  id === ownerOf(state) || id === state.table?.holder;
 
 /** Everybody who has the room's book open, me too. */
 function readersOf(state: State): string[] {
@@ -67,21 +72,29 @@ function readersOf(state: State): string[] {
 /** Out of those who are in the book: someone in charge, or else the reader. */
 function leaderOf(state: State): string | null {
   const reading = readersOf(state);
-  return [ownerOf(state), state.table?.holder, readerOf(state)].find((id) => id != null && reading.includes(id)) ?? null;
+  return (
+    [ownerOf(state), state.table?.holder, readerOf(state)].find(
+      (id) => id != null && reading.includes(id),
+    ) ?? null
+  );
 }
 
 /** Whom to ask for another book. The owner of the room can also answer from the shelf, unless they have put the app away. */
 export function deciderOf(state: State): string | null {
   const { me, others, minimized } = state;
   const owner = ownerOf(state);
-  const isAway = owner !== undefined && (owner === me?.id ? minimized : others[owner]?.away === true);
+  const isAway =
+    owner !== undefined && (owner === me?.id ? minimized : others[owner]?.away === true);
   if (owner !== undefined && !isAway && readersOf(state).length > 0) return owner;
   return leaderOf(state);
 }
 
 /** I asked to read, and the room is still in the same book. */
 export const isHandUp = (state: State) =>
-  state.together && state.handUp !== null && state.handUp === state.table?.book?.id && !amBlocked(state);
+  state.together &&
+  state.handUp !== null &&
+  state.handUp === state.table?.book?.id &&
+  !amBlocked(state);
 
 export function mayTakeTurn(state: State, id = state.me?.id): boolean {
   const { me, others, minimized } = state;
@@ -108,12 +121,15 @@ export function mayChangeBook(state: State, id = state.me?.id): boolean {
 }
 
 /** I asked to open the book on my screen for everyone, and still read it alone. */
-export const isOffering = ({ offer, book, together }: State) => offer !== null && offer === book?.key && !together;
+export const isOffering = ({ offer, book, together }: State) =>
+  offer !== null && offer === book?.key && !together;
 
 /** People who would like to open another book, when it is up to me. */
 export function offersToMe(state: State): string[] {
   if (!state.me || deciderOf(state) !== state.me.id) return [];
-  return state.people.map((person) => person.id).filter((id) => state.others[id]?.offer && !isBlocked(state, id));
+  return state.people
+    .map((person) => person.id)
+    .filter((id) => state.others[id]?.offer && !isBlocked(state, id));
 }
 
 /** The owner of the room can end a book that somebody else opened. */
@@ -137,5 +153,10 @@ export function canJoin({ table, people }: State): boolean {
 /** The others read pages that come from this device, so without me their book closes too. */
 export function othersNeedMyPages(state: State): boolean {
   const { table, me, together } = state;
-  return together && table?.holder === me?.id && table?.book?.free === null && companions(state).length > 0;
+  return (
+    together &&
+    table?.holder === me?.id &&
+    table?.book?.free === null &&
+    companions(state).length > 0
+  );
 }

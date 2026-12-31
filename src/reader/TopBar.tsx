@@ -6,7 +6,8 @@ import { Avatar } from '../ui/Profile.tsx';
 import { phoneFrame, useMedia } from '../ui/useMedia.ts';
 import { VoiceButton } from './VoiceButton.tsx';
 
-const toggle = (sheet: Sheet) => set((state) => ({ sheet: state.sheet === sheet ? null : sheet, asked: null, held: null }));
+const toggle = (sheet: Sheet) =>
+  set((state) => ({ sheet: state.sheet === sheet ? null : sheet, asked: null, held: null }));
 
 export function TopBar({ children }: { children: ReactNode }) {
   const title = useApp((state) => state.book?.title);
@@ -31,11 +32,17 @@ export function TopBar({ children }: { children: ReactNode }) {
         </span>
       </button>
       {others.length > 0 && (
-        <button className="faces faces-button" aria-label="People reading" onClick={() => toggle('people')}>
+        <button
+          className="faces faces-button"
+          aria-label="People reading"
+          onClick={() => toggle('people')}
+        >
           {others.slice(0, mostFaces).map((person) => (
             <Avatar key={person.id} id={person.id} size={24} />
           ))}
-          {others.length > mostFaces && <span className="faces-more">+{others.length - mostFaces}</span>}
+          {others.length > mostFaces && (
+            <span className="faces-more">+{others.length - mostFaces}</span>
+          )}
         </button>
       )}
     </header>

@@ -39,7 +39,8 @@ export function TextPage({ book, page }: { book: OpenBook; page: number }) {
   const canFlow = hasWords && isReadable(text) && !isCover;
   let whyPicture = '';
   if (!hasWords) whyPicture = 'This page is a picture, so its words can’t be made larger.';
-  else if (!isCover) whyPicture = 'This PDF hides some of its letters, so its words can’t be made larger.';
+  else if (!isCover)
+    whyPicture = 'This PDF hides some of its letters, so its words can’t be made larger.';
   return (
     <div className="text-page" ref={surface}>
       <article className={`flow letters-${letters}`} style={{ fontSize: textSize }} dir="auto">
@@ -58,7 +59,15 @@ function wordUnder(x: number, y: number): number {
   return word === undefined ? -1 : Number(word);
 }
 
-function Paragraphs({ text, page, spoken }: { text: PageText; page: number; spoken: RefObject<HTMLElement | null> }) {
+function Paragraphs({
+  text,
+  page,
+  spoken,
+}: {
+  text: PageText;
+  page: number;
+  spoken: RefObject<HTMLElement | null>;
+}) {
   const marks = useApp((state) => state.marks);
   const fingers = useApp((state) => state.fingers);
   const held = useApp((state) => state.held);
@@ -66,7 +75,10 @@ function Paragraphs({ text, page, spoken }: { text: PageText; page: number; spok
   const found = useApp((state) => state.found);
   const voice = useApp((state) => (state.voice?.page === page ? state.voice : null));
   useEffect(() => {
-    const first = voice && get().following && spoken.current?.querySelector<HTMLElement>(`[data-word="${voice.from}"]`);
+    const first =
+      voice &&
+      get().following &&
+      spoken.current?.querySelector<HTMLElement>(`[data-word="${voice.from}"]`);
     const last = voice && spoken.current?.querySelector<HTMLElement>(`[data-word="${voice.to}"]`);
     if (first) bringIntoView(first, 'smooth', last ?? undefined);
   }, [voice]);
@@ -93,7 +105,9 @@ function Paragraphs({ text, page, spoken }: { text: PageText; page: number; spok
     }
     for (const finger of Object.values(fingers)) {
       // Words that were just kept already have their colour.
-      const isKept = kept.some((mark) => !mark.mood && mark.from === finger.from && mark.to === finger.to);
+      const isKept = kept.some(
+        (mark) => !mark.mood && mark.from === finger.from && mark.to === finger.to,
+      );
       if (finger.page === page && !isKept) paint(finger.from, finger.to, true);
     }
     if (held?.page === page) paint(held.from, held.to, true);
@@ -102,12 +116,14 @@ function Paragraphs({ text, page, spoken }: { text: PageText; page: number; spok
 
   const faces = useMemo(() => {
     const byWord = new Map<number, string>();
-    for (const [id, finger] of Object.entries(fingers)) if (finger.page === page) byWord.set(finger.from, id);
+    for (const [id, finger] of Object.entries(fingers))
+      if (finger.page === page) byWord.set(finger.from, id);
     return byWord;
   }, [fingers, page]);
 
   const askedWord = asked?.page === page ? asked.word : -1;
-  const isFound = (index: number) => found?.page === page && index >= found.from && index <= found.to;
+  const isFound = (index: number) =>
+    found?.page === page && index >= found.from && index <= found.to;
   return text.paragraphs
     .filter((one) => one.kind !== 'page number')
     .map((one) => {
@@ -125,7 +141,15 @@ function Paragraphs({ text, page, spoken }: { text: PageText; page: number; spok
             isInked={inked.has(index)}
             isDeep={deep.has(index)}
             isMoody={moody.has(index)}
-            mood={face === undefined ? '' : moodOf(marks.filter((mark) => mark.page === page), face, fingers[face])}
+            mood={
+              face === undefined
+                ? ''
+                : moodOf(
+                    marks.filter((mark) => mark.page === page),
+                    face,
+                    fingers[face],
+                  )
+            }
             isSpoken={voice !== null && index >= voice.from && index <= voice.to}
             isRinged={index === askedWord || isFound(index)}
             isTarget={isFound(index) && index === found?.from}
@@ -167,7 +191,8 @@ function Reactions({ text, page }: { text: PageText; page: number }) {
         byLine.set(top, [...(byLine.get(top) ?? []), mark]);
       }
       // A face takes the place for a moment, and shows its own reaction.
-      for (const finger of Object.values(fingers)) if (finger.page === page) byLine.delete(middleOf(finger.from));
+      for (const finger of Object.values(fingers))
+        if (finger.page === page) byLine.delete(middleOf(finger.from));
       byLine.delete(-1);
       setLabels([...byLine].map(([top, group]) => ({ top, label: moodLabel(group) })));
     };
@@ -206,7 +231,8 @@ type FlowWordProps = {
 };
 
 const FlowWord = memo(function FlowWord(props: FlowWordProps) {
-  const { index, text, space, isInked, isDeep, isMoody, mood, isSpoken, isRinged, isTarget, face } = props;
+  const { index, text, space, isInked, isDeep, isMoody, mood, isSpoken, isRinged, isTarget, face } =
+    props;
   const element = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (element.current && isTarget) bringIntoView(element.current, 'instant');
@@ -242,7 +268,10 @@ function OnlyPicture({ book, page, why }: { book: OpenBook; page: number; why: s
       made = URL.createObjectURL(await book.pages.pdf.picture(page, 1200, 0.8));
       return made;
     };
-    show().then((ready) => isCurrent && setAddress(ready), () => {});
+    show().then(
+      (ready) => isCurrent && setAddress(ready),
+      () => {},
+    );
     return () => {
       isCurrent = false;
       if (made) URL.revokeObjectURL(made);

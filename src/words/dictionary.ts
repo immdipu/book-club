@@ -22,7 +22,11 @@ const answers = new Map<string, Promise<unknown>>();
 function ask<Answer>(address: string): Promise<Answer | null> {
   let answer = answers.get(address);
   if (!answer) {
-    answer = fetch(address, { signal: AbortSignal.timeout?.(9000), credentials: 'omit', referrerPolicy: 'no-referrer' })
+    answer = fetch(address, {
+      signal: AbortSignal.timeout?.(9000),
+      credentials: 'omit',
+      referrerPolicy: 'no-referrer',
+    })
       .catch(() => {
         throw new DictionaryOffline();
       })
@@ -47,7 +51,9 @@ async function wikitext(site: 'simple' | 'en', word: string): Promise<string | n
     formatversion: '2',
     origin: '*',
   });
-  const answer = await ask<{ parse?: { wikitext: string } }>(`https://${site}.wiktionary.org/w/api.php?${query}`);
+  const answer = await ask<{ parse?: { wikitext: string } }>(
+    `https://${site}.wiktionary.org/w/api.php?${query}`,
+  );
   return answer?.parse?.wikitext ?? null;
 }
 
@@ -64,14 +70,18 @@ async function joinMeanings(
   const groups: { base: string; meanings: Meaning[] }[] = [];
   const addGroups = async (forms: Form[]) => {
     for (const { kind, how, base } of forms) {
-      const isKnown = groups.some((group) => group.base === base && group.meanings[0]?.kind === kind);
+      const isKnown = groups.some(
+        (group) => group.base === base && group.meanings[0]?.kind === kind,
+      );
       if (base === word || isKnown || groups.length === 3) continue;
       const all = await readBase(base);
       const sameKind = all.filter((one) => one.kind === kind);
       // "stones" is also a form of the verb "stone", which may have no meaning of its own.
       if (sameKind.length === 0 && groups.some((group) => group.base === base)) continue;
       const from = how === 'same' ? `same as ${base}` : `${how} of ${base}`;
-      const meanings = (sameKind.length > 0 ? sameKind : all).slice(0, 4).map((one) => ({ ...one, from }));
+      const meanings = (sameKind.length > 0 ? sameKind : all)
+        .slice(0, 4)
+        .map((one) => ({ ...one, from }));
       if (meanings.length > 0) groups.push({ base, meanings });
     }
   };
@@ -80,7 +90,12 @@ async function joinMeanings(
   // Another spelling only helps when the word has nothing to say itself.
   if (groups.length === 0) await addGroups(own.forms);
   if (groups.length === 0) return null;
-  return { word, base: groups[0].base, meanings: groups.flatMap((group) => group.meanings), language };
+  return {
+    word,
+    base: groups[0].base,
+    meanings: groups.flatMap((group) => group.meanings),
+    language,
+  };
 }
 
 async function simpleMeaning(word: string): Promise<Entry | null> {
@@ -94,7 +109,10 @@ async function simpleMeaning(word: string): Promise<Entry | null> {
 
 type FullEntry = { partOfSpeech: string; language: string; definitions: { definition: string }[] };
 
-async function readFullEntry(word: string, language: string): Promise<{ meanings: Meaning[]; forms: Form[] }> {
+async function readFullEntry(
+  word: string,
+  language: string,
+): Promise<{ meanings: Meaning[]; forms: Form[] }> {
   const meanings: Meaning[] = [];
   const forms: Form[] = [];
   const answer = await ask<Record<string, FullEntry[]>>(
@@ -117,7 +135,12 @@ async function readFullEntry(word: string, language: string): Promise<{ meanings
 
 async function fullMeaning(word: string, language: string): Promise<Entry | null> {
   const own = await readFullEntry(word, language);
-  return joinMeanings(word, language, own, async (base) => (await readFullEntry(base, language)).meanings);
+  return joinMeanings(
+    word,
+    language,
+    own,
+    async (base) => (await readFullEntry(base, language)).meanings,
+  );
 }
 
 export async function lookUp(text: string, language: string): Promise<Entry | null> {
@@ -146,9 +169,14 @@ async function findEntry(text: string, language: string): Promise<Entry | null> 
     // The simple dictionary often knows one meaning only. The full one adds the others.
     const full = await fullMeaning(entry.base, 'en').catch(() => null);
     const first = usable[0] ?? entry.meanings[0];
-    const more = full?.meanings.filter((one) => one.kind === first.kind).map((one) => ({ ...one, from: first.from })) ?? [];
+    const more =
+      full?.meanings
+        .filter((one) => one.kind === first.kind)
+        .map((one) => ({ ...one, from: first.from })) ?? [];
     // The full one does not say what is rude, so this warning stays among the first two.
-    const meanings = first.isRude ? [...more.slice(0, 1), first, ...more.slice(1)] : [first, ...more];
+    const meanings = first.isRude
+      ? [...more.slice(0, 1), first, ...more.slice(1)]
+      : [first, ...more];
     return { ...entry, meanings };
   }
   for (const spelling of spellings) {
@@ -181,7 +209,11 @@ async function translationsOf(word: string, kind: string, languageCode: string):
 }
 
 /** The word in the reader's own language. Wiktionary keeps translations for English words only. */
-export async function translate(word: string, kind: string, languageCode: string): Promise<string[]> {
+export async function translate(
+  word: string,
+  kind: string,
+  languageCode: string,
+): Promise<string[]> {
   const own = await translationsOf(word, kind, languageCode);
   if (own.length > 0) return own;
   // The simple dictionary explains "was" and "could" themselves, but their translations stand under "be" and "can".

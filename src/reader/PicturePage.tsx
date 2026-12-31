@@ -12,9 +12,16 @@ import { showsTurns } from './TurnBar.tsx';
 import { usePageText } from './usePageText.ts';
 import { useWordTouch } from './useWordTouch.ts';
 
-
 /** Shows a page as it looks in the PDF. */
-export function PicturePage({ book, page, space }: { book: OpenBook; page: number; space: { width: number; height: number } }) {
+export function PicturePage({
+  book,
+  page,
+  space,
+}: {
+  book: OpenBook;
+  page: number;
+  space: { width: number; height: number };
+}) {
   const zoom = useApp((state) => state.look.zoom);
   const minimized = useApp((state) => state.minimized);
   const text = usePageText(book, page);
@@ -36,7 +43,9 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
   const isSlide = width > height * 1.6;
   // Letters of a usual book must stay readable, so a big page may be taller than the screen.
   const readable = isSlide ? 520 : width * (isTight ? 1.1 : 1.42);
-  const paperWidth = minimized ? space.width : Math.round(Math.min(widest, Math.max(fitsHeight, readable)) * zoom);
+  const paperWidth = minimized
+    ? space.width
+    : Math.round(Math.min(widest, Math.max(fitsHeight, readable)) * zoom);
   const paperHeight = Math.round((paperWidth * height) / width);
 
   const surface = useWordTouch(page, (clientX, clientY, isHolding) => {
@@ -58,14 +67,20 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
   return (
     <div className="picture-page" ref={surface}>
       {/* Rings and highlights on a dark cover or slide look as they do at night. */}
-      <div className="paper" data-theme={isDark ? 'night' : undefined} style={{ width: paperWidth, height: paperHeight }}>
+      <div
+        className="paper"
+        data-theme={isDark ? 'night' : undefined}
+        style={{ width: paperWidth, height: paperHeight }}
+      >
         {book.pages.kind === 'here' ? (
           <DrawnPage book={book} page={page} width={paperWidth} onDrawn={checkColors} />
         ) : (
           <SentPage book={book} page={page} text={text} width={paperWidth} onDrawn={checkColors} />
         )}
         {text && <Marks page={page} text={text} height={paperHeight} />}
-        {text && <p className="for-screen-readers">{textBetween(text.words, 0, text.words.length - 1)}</p>}
+        {text && (
+          <p className="for-screen-readers">{textBetween(text.words, 0, text.words.length - 1)}</p>
+        )}
         <Ribbon page={page} />
       </div>
     </div>
@@ -87,7 +102,17 @@ export function isDarkPicture(picture: CanvasImageSource): boolean {
 
 type OnDrawn = (picture: CanvasImageSource) => void;
 
-function DrawnPage({ book, page, width, onDrawn }: { book: OpenBook; page: number; width: number; onDrawn: OnDrawn }) {
+function DrawnPage({
+  book,
+  page,
+  width,
+  onDrawn,
+}: {
+  book: OpenBook;
+  page: number;
+  width: number;
+  onDrawn: OnDrawn;
+}) {
   const holder = useRef<HTMLDivElement>(null);
   const [isDamaged, setDamaged] = useState(false);
   useEffect(() => {
@@ -117,7 +142,13 @@ function DrawnPage({ book, page, width, onDrawn }: { book: OpenBook; page: numbe
   );
 }
 
-type SentPageProps = { book: OpenBook; page: number; text: PageText | null; width: number; onDrawn: OnDrawn };
+type SentPageProps = {
+  book: OpenBook;
+  page: number;
+  text: PageText | null;
+  width: number;
+  onDrawn: OnDrawn;
+};
 
 function SentPage({ book, page, text, width, onDrawn }: SentPageProps) {
   const [address, setAddress] = useState('');
@@ -140,7 +171,9 @@ function SentPage({ book, page, text, width, onDrawn }: SentPageProps) {
     <>
       {!isShown && hasWords && <DraftPage text={text} width={width} />}
       {!isShown && !hasWords && !isGone && <span className="page-waiting" />}
-      {!isShown && !hasWords && isGone && <p className="page-gone">This page did not arrive before the book left.</p>}
+      {!isShown && !hasWords && isGone && (
+        <p className="page-gone">This page did not arrive before the book left.</p>
+      )}
       {address && (
         <div className={isShown ? 'picture' : 'picture hidden'}>
           <img
@@ -195,7 +228,9 @@ function Marks({ page, text, height }: { page: number; text: PageText; height: n
     }
     return [...byLine];
   }, [marks, text]);
-  const pointers = Object.entries(fingers).filter(([, finger]) => finger.page === page && text.words[finger.from]);
+  const pointers = Object.entries(fingers).filter(
+    ([, finger]) => finger.page === page && text.words[finger.from],
+  );
   // Words that were just kept already have their colour.
   const isKept = (finger: Finger) =>
     marks.some((mark) => !mark.mood && mark.from === finger.from && mark.to === finger.to);
@@ -214,22 +249,38 @@ function Marks({ page, text, height }: { page: number; text: PageText; height: n
   // Faces and reactions stand in the margins, so they never cover the words. On a page with two columns each has its own.
   const margins = useMemo(() => {
     const lineStarts = new Map<number, number>();
-    for (const { line, x } of text.words) lineStarts.set(line, Math.min(x, lineStarts.get(line) ?? 1));
+    for (const { line, x } of text.words)
+      lineStarts.set(line, Math.min(x, lineStarts.get(line) ?? 1));
     const left = `${Math.min(1, ...lineStarts.values()) * 100}%`;
     const right = `${Math.max(0, ...text.words.map((word) => word.x + word.w)) * 100}%`;
-    return { left, right, isRight: (word: number) => lineStarts.get(text.words[word].line)! > 0.45 };
+    return {
+      left,
+      right,
+      isRight: (word: number) => lineStarts.get(text.words[word].line)! > 0.45,
+    };
   }, [text]);
   const askedWord = asked ? text.words[asked.word] : undefined;
   return (
     <div className="marks">
       <div className="strokes">
-        {voice && <Spoken key={voice.from} places={boxesFor(text.words, voice.from, voice.to).map(place)} />}
-        {marks.map((mark) => strokes(nameOfMark(mark), mark.from, mark.to, mark.mood ? 'moody' : 'kept'))}
-        {pointers.map(([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, 'live'))}
+        {voice && (
+          <Spoken key={voice.from} places={boxesFor(text.words, voice.from, voice.to).map(place)} />
+        )}
+        {marks.map((mark) =>
+          strokes(nameOfMark(mark), mark.from, mark.to, mark.mood ? 'moody' : 'kept'),
+        )}
+        {pointers.map(
+          ([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, 'live'),
+        )}
         {held?.page === page && strokes('held', held.from, held.to, 'live')}
       </div>
       {askedWord && <span className="asked-word" style={place(askedWord)} />}
-      {found && <Rings key={`${found.from}-${found.to}`} places={boxesFor(text.words, found.from, found.to).map(place)} />}
+      {found && (
+        <Rings
+          key={`${found.from}-${found.to}`}
+          places={boxesFor(text.words, found.from, found.to).map(place)}
+        />
+      )}
       {reactions.map(([line, group]) => {
         // A face takes the place in the margin for a moment, and shows its own reaction.
         if (pointers.some(([, finger]) => text.words[finger.from].line === line)) return null;
@@ -245,7 +296,11 @@ function Marks({ page, text, height }: { page: number; text: PageText; height: n
             key={`${line} ${label}`}
             className={isRight ? 'mood right' : 'mood'}
             // In small print the lines are closer together than two of these.
-            style={{ left, top: `${(y + h / 2) * 100}%`, fontSize: Math.min(12, h * height * 1.25) }}
+            style={{
+              left,
+              top: `${(y + h / 2) * 100}%`,
+              fontSize: Math.min(12, h * height * 1.25),
+            }}
           >
             <Signs label={label} />
           </span>
@@ -254,7 +309,16 @@ function Marks({ page, text, height }: { page: number; text: PageText; height: n
       {pointers.map(([id, finger]) => {
         const { y, h } = text.words[finger.from];
         const side = margins.isRight(finger.from) ? 'right' : 'left';
-        return <PointingFace key={id} id={id} mood={moodOf(marks, id, finger)} side={side} edge={margins[side]} top={y + h / 2} />;
+        return (
+          <PointingFace
+            key={id}
+            id={id}
+            mood={moodOf(marks, id, finger)}
+            side={side}
+            edge={margins[side]}
+            top={y + h / 2}
+          />
+        );
       })}
     </div>
   );
@@ -274,7 +338,9 @@ function Rings({ places }: { places: CSSProperties[] }) {
   useEffect(() => {
     if (first.current) bringIntoView(first.current, 'instant');
   }, []);
-  return places.map((place, index) => <span key={index} ref={index === 0 ? first : undefined} className="asked-word" style={place} />);
+  return places.map((place, index) => (
+    <span key={index} ref={index === 0 ? first : undefined} className="asked-word" style={place} />
+  ));
 }
 
 /** The sentence that is read aloud. It stays in sight. */
@@ -282,10 +348,16 @@ function Spoken({ places }: { places: CSSProperties[] }) {
   const first = useRef<HTMLSpanElement>(null);
   const last = useRef<HTMLSpanElement>(null);
   useEffect(() => {
-    if (first.current && get().following) bringIntoView(first.current, 'smooth', last.current ?? undefined);
+    if (first.current && get().following)
+      bringIntoView(first.current, 'smooth', last.current ?? undefined);
   }, []);
   return places.map((place, index) => (
-    <span key={index} className="stroke spoken" style={place} ref={index === 0 ? first : index === places.length - 1 ? last : undefined} />
+    <span
+      key={index}
+      className="stroke spoken"
+      style={place}
+      ref={index === 0 ? first : index === places.length - 1 ? last : undefined}
+    />
   ));
 }
 
@@ -293,7 +365,13 @@ function Spoken({ places }: { places: CSSProperties[] }) {
 export const isTakenAlong = () => get().following && !isMyTurn(get());
 
 /** The face of someone who points at a line. */
-function PointingFace(props: { id: string; mood: string; side: 'left' | 'right'; edge: string; top: number }) {
+function PointingFace(props: {
+  id: string;
+  mood: string;
+  side: 'left' | 'right';
+  edge: string;
+  top: number;
+}) {
   const { id, mood, side, edge, top } = props;
   const face = useRef<HTMLSpanElement>(null);
   useEffect(() => {

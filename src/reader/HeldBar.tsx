@@ -34,7 +34,13 @@ export function HeldBar() {
     if (!book) return;
     const { words } = await pageText(book, held.page);
     const heldWords = textBetween(words, held.from, held.to);
-    use(heldWords, languageOf(heldWords, words.map((one) => one.text)));
+    use(
+      heldWords,
+      languageOf(
+        heldWords,
+        words.map((one) => one.text),
+      ),
+    );
   };
   const keep = (mood?: Mood) =>
     useWords((words) => {
@@ -43,7 +49,11 @@ export function HeldBar() {
     });
   const hear = () => useWords((words, language) => speak(words, language, setSpeaking));
   return (
-    <div className={isLow ? 'held-bar at-top' : 'held-bar'} role="toolbar" aria-label="Highlighted words">
+    <div
+      className={isLow ? 'held-bar at-top' : 'held-bar'}
+      role="toolbar"
+      aria-label="Highlighted words"
+    >
       <button aria-label="Keep highlight" onClick={() => keep()}>
         <Highlighter size={16} aria-hidden="true" />
         <span>
@@ -51,13 +61,27 @@ export function HeldBar() {
         </span>
       </button>
       {canSpeak() && (
-        <button aria-label={isSpeaking ? 'Stop' : 'Hear it'} aria-pressed={isSpeaking} onClick={isSpeaking ? stop : hear}>
-          {isSpeaking ? <Square size={16} aria-hidden="true" /> : <Volume2 size={16} aria-hidden="true" />}
+        <button
+          aria-label={isSpeaking ? 'Stop' : 'Hear it'}
+          aria-pressed={isSpeaking}
+          onClick={isSpeaking ? stop : hear}
+        >
+          {isSpeaking ? (
+            <Square size={16} aria-hidden="true" />
+          ) : (
+            <Volume2 size={16} aria-hidden="true" />
+          )}
           <span className="held-more">{isSpeaking ? 'Stop' : 'Hear it'}</span>
         </button>
       )}
       {moods.map(({ mood, emoji, name }) => (
-        <button key={mood} className="held-mood" aria-label={name} title={name} onClick={() => keep(mood)}>
+        <button
+          key={mood}
+          className="held-mood"
+          aria-label={name}
+          title={name}
+          onClick={() => keep(mood)}
+        >
           {emoji}
         </button>
       ))}
@@ -76,7 +100,9 @@ export function HeldBar() {
 
 /** Low on the page, the bar at the bottom would hide the words it is about. */
 function isLowOnScreen(lastWord: number): boolean {
-  const words = document.querySelectorAll(`.panel:not([inert]) :is(.stroke.live, [data-word="${lastWord}"])`);
+  const words = document.querySelectorAll(
+    `.panel:not([inert]) :is(.stroke.live, [data-word="${lastWord}"])`,
+  );
   const last = words[words.length - 1];
   if (!last) return false;
   const barsBelow = parseFloat(getComputedStyle(last).getPropertyValue('--bottom'));

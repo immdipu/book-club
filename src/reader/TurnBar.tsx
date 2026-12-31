@@ -54,7 +54,8 @@ export function TurnBar() {
     return (
       <div className="turn-bar">
         <span className="turn-text">
-          The PDF’s owner left with the book. <span className="turn-more">You can still read the pages you have.</span>
+          The PDF’s owner left with the book.{' '}
+          <span className="turn-more">You can still read the pages you have.</span>
         </span>
         <button className="quiet" onClick={leaveBook}>
           Other books
@@ -173,7 +174,11 @@ function MyTurn({ id }: { id: string }) {
       <Avatar id={waiting ?? id} size={26} />
       <span className="turn-text">
         {waiting === undefined ? (
-          isListening ? 'Listening together' : 'Your turn to read'
+          isListening ? (
+            'Listening together'
+          ) : (
+            'Your turn to read'
+          )
         ) : (
           <>
             <Name id={waiting} width={150} />
@@ -181,7 +186,10 @@ function MyTurn({ id }: { id: string }) {
           </>
         )}
       </span>
-      <button className={waiting === undefined ? 'quiet' : 'primary'} onClick={() => (isReady ? passTo(waiting) : set({ sheet: 'people' }))}>
+      <button
+        className={waiting === undefined ? 'quiet' : 'primary'}
+        onClick={() => (isReady ? passTo(waiting) : set({ sheet: 'people' }))}
+      >
         Pass the turn
       </button>
     </div>

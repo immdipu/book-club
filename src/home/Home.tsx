@@ -43,7 +43,10 @@ export function Home() {
         </h1>
         {isRoomReading && <NowReading />}
         <OpenButton isFirst={!isRoomReading} />
-        <p className="home-note">Everyone who opens Book Club here can read the whole PDF. Only share PDFs you’re allowed to share.</p>
+        <p className="home-note">
+          Everyone who opens Book Club here can read the whole PDF. Only share PDFs you’re allowed
+          to share.
+        </p>
       </section>
 
       <div className="shelves">
@@ -63,7 +66,11 @@ export function Home() {
         )}
         <Shelf title="Free books">
           {freeBooks.map((book) => (
-            <button key={book.id} className="book" onClick={() => void startReading((signal) => openFree(book.id, signal))}>
+            <button
+              key={book.id}
+              className="book"
+              onClick={() => void startReading((signal) => openFree(book.id, signal))}
+            >
               <Cover src={freeBookCover(book.id)} title={book.title} cloth={book.cloth} />
               <span className="book-title">{book.title}</span>
               <span className="book-note">{book.level}</span>
@@ -79,7 +86,10 @@ const pickerId = 'pick-pdf';
 
 function OpenButton({ isFirst }: { isFirst: boolean }) {
   return (
-    <button className={isFirst ? 'primary big' : 'quiet big'} onClick={() => document.getElementById(pickerId)?.click()}>
+    <button
+      className={isFirst ? 'primary big' : 'quiet big'}
+      onClick={() => document.getElementById(pickerId)?.click()}
+    >
       <FileUp size={22} aria-hidden="true" />
       Open a PDF
     </button>
@@ -132,10 +142,24 @@ function Shelf({ title, note, children }: { title: string; note?: string; childr
   );
 }
 
-function Cover({ src, title, progress, cloth }: { src: string; title: string; progress?: number; cloth?: string }) {
+function Cover({
+  src,
+  title,
+  progress,
+  cloth,
+}: {
+  src: string;
+  title: string;
+  progress?: number;
+  cloth?: string;
+}) {
   return (
     <span className="cover" style={{ background: cloth }}>
-      {src ? <img src={src} alt="" loading="lazy" draggable={false} /> : <span className="cover-blank">{title}</span>}
+      {src ? (
+        <img src={src} alt="" loading="lazy" draggable={false} />
+      ) : (
+        <span className="cover-blank">{title}</span>
+      )}
       {progress !== undefined && progress > 0 && (
         <span className="cover-progress">
           <span style={{ width: `${Math.max(4, progress * 100)}%` }} />
@@ -149,14 +173,21 @@ function SavedCover({ book }: { book: SavedBook }) {
   const progress = book.pageCount > 1 ? book.page / (book.pageCount - 1) : 1;
   return (
     <div className="book-slot">
-      <button className="book" onClick={() => void startReading((signal) => openSaved(book.key, signal))}>
+      <button
+        className="book"
+        onClick={() => void startReading((signal) => openSaved(book.key, signal))}
+      >
         <Cover src={book.cover} title={book.title} progress={progress} />
         <span className="book-title">{book.title}</span>
         <span className="book-note">
           Page {book.page + 1} of {book.pageCount}
         </span>
       </button>
-      <button className="book-remove" aria-label={`Remove ${book.title} from this device`} onClick={() => forgetBook(book)}>
+      <button
+        className="book-remove"
+        aria-label={`Remove ${book.title} from this device`}
+        onClick={() => forgetBook(book)}
+      >
         <X size={16} aria-hidden="true" />
       </button>
     </div>

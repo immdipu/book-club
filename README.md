@@ -61,14 +61,14 @@ scenes with several people in Google Chrome. `npm run test:built` plays the same
 Free4Talk rooms are open to strangers, so friendly people can join in, but nobody can take the book away from them.
 The rules are in `src/room/who.ts`.
 
-| | The host | Whoever has the turn | Everyone else |
-|---|---|---|---|
-| Follow, look around on their own screen, highlight, react | yes | yes | yes |
-| Let the app read aloud to everyone | after taking the turn | yes | no, but can turn it off for themselves |
-| Start or end a word quiz for everyone | yes, takes the turn with it | yes | no, but can play or close it for themselves |
-| Turn the page for the room | after taking the turn, at any time | yes | asks to read |
-| Open another book for the room, or close this one | yes | asks | asks |
-| Block someone, or take away anybody's highlight | yes | no | no |
+|                                                           | The host                           | Whoever has the turn | Everyone else                               |
+| --------------------------------------------------------- | ---------------------------------- | -------------------- | ------------------------------------------- |
+| Follow, look around on their own screen, highlight, react | yes                                | yes                  | yes                                         |
+| Let the app read aloud to everyone                        | after taking the turn              | yes                  | no, but can turn it off for themselves      |
+| Start or end a word quiz for everyone                     | yes, takes the turn with it        | yes                  | no, but can play or close it for themselves |
+| Turn the page for the room                                | after taking the turn, at any time | yes                  | asks to read                                |
+| Open another book for the room, or close this one         | yes                                | asks                 | asks                                        |
+| Block someone, or take away anybody's highlight           | yes                                | no                   | no                                          |
 
 - The host is whoever opened Book Club in the room (Free4Talk's `OWNER`). When they are gone, it is whoever opened the
   book. That person may also take the turn and change the book while the owner is there.

@@ -30,7 +30,9 @@ export function Reader() {
   useEffect(watchPages, [book, page, quizPage]);
 
   return (
-    <div className={`reader ${bars && !minimized ? 'bars-on' : 'bars-off'} view-${view} ${hasTurns ? 'with-turns' : ''}`}>
+    <div
+      className={`reader ${bars && !minimized ? 'bars-on' : 'bars-off'} view-${view} ${hasTurns ? 'with-turns' : ''}`}
+    >
       <Pages />
       <p className="for-screen-readers" role="status">
         Page {page + 1} of {book?.pageCount}
@@ -125,7 +127,8 @@ function useKeys() {
           break;
         case ' ':
           if (isButton) return;
-          if (!scrollPage(event.shiftKey ? -step : step) && !event.shiftKey) turnTo(Math.min(page + 1, book.pageCount - 1));
+          if (!scrollPage(event.shiftKey ? -step : step) && !event.shiftKey)
+            turnTo(Math.min(page + 1, book.pageCount - 1));
           break;
         case 'Home':
           turnTo(0);

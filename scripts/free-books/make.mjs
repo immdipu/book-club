@@ -12,18 +12,38 @@ const output = join(here, '../../public/books');
 const fonts = join(here, '../../node_modules/@fontsource/literata/files');
 
 const books = [
-  { id: 'aesop', source: 21, title: 'Aesop’s Fables', author: 'Aesop', skip: ['PREFACE', 'LIFE OF AESOP', 'FOOTNOTES'], keep: 60 },
+  {
+    id: 'aesop',
+    source: 21,
+    title: 'Aesop’s Fables',
+    author: 'Aesop',
+    skip: ['PREFACE', 'LIFE OF AESOP', 'FOOTNOTES'],
+    keep: 60,
+  },
   { id: 'magi', source: 7256, title: 'The Gift of the Magi', author: 'O. Henry' },
   { id: 'prince', source: 902, title: 'The Happy Prince', author: 'Oscar Wilde' },
   { id: 'alice', source: 11, title: 'Alice’s Adventures in Wonderland', author: 'Lewis Carroll' },
-  { id: 'oz', source: 55, title: 'The Wonderful Wizard of Oz', author: 'L. Frank Baum', skip: ['Introduction'] },
-  { id: 'sherlock', source: 1661, title: 'The Adventures of Sherlock Holmes', author: 'Arthur Conan Doyle' },
+  {
+    id: 'oz',
+    source: 55,
+    title: 'The Wonderful Wizard of Oz',
+    author: 'L. Frank Baum',
+    skip: ['Introduction'],
+  },
+  {
+    id: 'sherlock',
+    source: 1661,
+    title: 'The Adventures of Sherlock Holmes',
+    author: 'Arthur Conan Doyle',
+  },
 ];
 
 // Runs in the browser: keeps only headings, paragraphs and verse, with no attributes.
 function cleanBook({ html, skip, keep }) {
   const parsed = new DOMParser().parseFromString(html, 'text/html');
-  parsed.querySelectorAll('.pg-boilerplate, #pg-header, #pg-footer, img, table, script, style, hr').forEach((node) => node.remove());
+  parsed
+    .querySelectorAll('.pg-boilerplate, #pg-header, #pg-footer, img, table, script, style, hr')
+    .forEach((node) => node.remove());
   const escape = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const inline = (node) => {
     if (node.nodeType === Node.TEXT_NODE) return escape(node.textContent.replace(/\s+/g, ' '));
@@ -36,11 +56,15 @@ function cleanBook({ html, skip, keep }) {
   const chapters = [];
   let chapter = null;
   for (const node of parsed.body.querySelectorAll('h2, h3, p, pre')) {
-    const content = inline(node).trim().replace(/^(<br>\s*)+|(<br>\s*)+$/g, '');
+    const content = inline(node)
+      .trim()
+      .replace(/^(<br>\s*)+|(<br>\s*)+$/g, '');
     if (!content) continue;
     if (node.localName === 'h2') {
       const isFrontMatter = /^(by\b|contents)/i.test(node.textContent.trim());
-      const isSkipped = skip.some((name) => node.textContent.trim().toLowerCase().startsWith(name.toLowerCase()));
+      const isSkipped = skip.some((name) =>
+        node.textContent.trim().toLowerCase().startsWith(name.toLowerCase()),
+      );
       chapter = isFrontMatter || isSkipped ? null : { heading: content, body: [] };
       if (chapter) chapters.push(chapter);
       continue;
@@ -54,7 +78,10 @@ function cleanBook({ html, skip, keep }) {
   return chapters
     .filter((one) => one.body.length > 0)
     .slice(0, keep)
-    .map((one) => `<section>\n<h1>${one.heading.replaceAll('<br>', ' <br>')}</h1>\n${one.body.join('\n')}\n</section>`)
+    .map(
+      (one) =>
+        `<section>\n<h1>${one.heading.replaceAll('<br>', ' <br>')}</h1>\n${one.body.join('\n')}\n</section>`,
+    )
     .join('\n');
 }
 
@@ -63,7 +90,12 @@ const fontFace = async ([weight, style]) => {
   const file = await readFile(join(fonts, `literata-latin-${weight}-${style}.woff2`));
   return `@font-face{font-family:Literata;font-style:${style};font-weight:${weight};src:url(data:font/woff2;base64,${file.toString('base64')})}`;
 };
-const faces = [[300, 'normal'], [300, 'italic'], [400, 'normal'], [500, 'normal']];
+const faces = [
+  [300, 'normal'],
+  [300, 'italic'],
+  [400, 'normal'],
+  [500, 'normal'],
+];
 
 // The space above an h2 is padding. With a margin, Chrome writes a heading at the top of a page twice into the contents.
 const bookPage = (book, text, fontCss) => {
@@ -107,14 +139,37 @@ await Promise.all(
     if (originals) {
       const html = await readFile(join(originals, `pg${book.source}.html`), 'utf8');
       // The Gift of the Magi is a single story with no chapter heading of its own.
-      const prepared = book.id === 'magi' ? html.replace('<div class="chapter">', '<h2>The Gift of the Magi</h2><div class="chapter">') : html;
+      const prepared =
+        book.id === 'magi'
+          ? html.replace(
+              '<div class="chapter">',
+              '<h2>The Gift of the Magi</h2><div class="chapter">',
+            )
+          : html;
       await page.goto('about:blank');
-      await writeFile(textFile, await page.evaluate(cleanBook, { html: prepared, skip: book.skip ?? [], keep: book.keep ?? 999 }));
+      await writeFile(
+        textFile,
+        await page.evaluate(cleanBook, {
+          html: prepared,
+          skip: book.skip ?? [],
+          keep: book.keep ?? 999,
+        }),
+      );
     }
     await page.setContent(bookPage(book, keepSpaces(await readFile(textFile, 'utf8')), fontCss));
     await page.evaluate(() => document.fonts.ready);
-    await page.screenshot({ path: join(output, `${book.id}.jpg`), type: 'jpeg', quality: 86, clip: { x: 0, y: 0, width: 384, height: 604 } });
-    const pdf = await page.pdf({ preferCSSPageSize: true, printBackground: true, outline: true, tagged: true });
+    await page.screenshot({
+      path: join(output, `${book.id}.jpg`),
+      type: 'jpeg',
+      quality: 86,
+      clip: { x: 0, y: 0, width: 384, height: 604 },
+    });
+    const pdf = await page.pdf({
+      preferCSSPageSize: true,
+      printBackground: true,
+      outline: true,
+      tagged: true,
+    });
     await writeFile(join(output, `${book.id}.pdf`), packBook(pdf));
     await page.close();
   }),

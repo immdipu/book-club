@@ -6,7 +6,8 @@ import { defineConfig, type Connect, type Plugin } from 'vite';
 const pdfjs = 'node_modules/pdfjs-dist';
 const copiedWorker = 'public/pdfjs/pdf.worker.min.mjs';
 const forOlderBrowsers = readFileSync('src/book/olderBrowsers.js', 'utf8');
-const readWorker = (file: string) => forOlderBrowsers + readFileSync(`${pdfjs}/legacy/build/${file}`, 'utf8');
+const readWorker = (file: string) =>
+  forOlderBrowsers + readFileSync(`${pdfjs}/legacy/build/${file}`, 'utf8');
 
 // pdf.js turns Arabic round sign by sign. One sign can stand for two letters, so its letters are turned round first.
 const addsLetters = 'u||m.str.push(d);';
@@ -14,7 +15,9 @@ const addsArabicLetters =
   'u||m.str.push(/[\\u0590-\\u08ff\\ufb1d-\\ufdff\\ufe70-\\ufefc]/.test(d)?[...d.normalize("NFKC")].reverse().join(""):d);';
 const worker = readWorker('pdf.worker.min.mjs').replace(addsLetters, () => addsArabicLetters);
 if (!worker.includes(addsArabicLetters)) {
-  throw new Error('pdf.js has changed, so its Arabic can no longer be repaired. See vite.config.ts.');
+  throw new Error(
+    'pdf.js has changed, so its Arabic can no longer be repaired. See vite.config.ts.',
+  );
 }
 
 if (!existsSync(copiedWorker) || readFileSync(copiedWorker, 'utf8') !== worker) {

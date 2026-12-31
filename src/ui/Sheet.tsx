@@ -4,7 +4,15 @@ import { set } from '../state.ts';
 const close = () => set({ sheet: null });
 
 /** A panel that comes up from the bottom on a phone and hangs from the top bar on a wide screen. */
-export function Sheet({ title, isTall = false, children }: { title: string; isTall?: boolean; children: ReactNode }) {
+export function Sheet({
+  title,
+  isTall = false,
+  children,
+}: {
+  title: string;
+  isTall?: boolean;
+  children: ReactNode;
+}) {
   const sheet = useRef<HTMLDivElement>(null);
   const drag = useRef<{ y: number; at: number; moved: number } | null>(null);
 
@@ -45,8 +53,21 @@ export function Sheet({ title, isTall = false, children }: { title: string; isTa
   return (
     <>
       <div className="sheet-back" onClick={close} />
-      <div className={isTall ? 'sheet tall' : 'sheet'} role="dialog" aria-label={title} tabIndex={-1} ref={sheet}>
-        <div className="sheet-grip" onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} aria-hidden="true">
+      <div
+        className={isTall ? 'sheet tall' : 'sheet'}
+        role="dialog"
+        aria-label={title}
+        tabIndex={-1}
+        ref={sheet}
+      >
+        <div
+          className="sheet-grip"
+          onPointerDown={down}
+          onPointerMove={move}
+          onPointerUp={up}
+          onPointerCancel={up}
+          aria-hidden="true"
+        >
           <span />
         </div>
         {children}

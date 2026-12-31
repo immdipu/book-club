@@ -4,7 +4,14 @@ import { Card } from '../ui/Questions.tsx';
 import { isEnglish } from '../words/languages.ts';
 import { downloadSize, loadNatural } from '../words/natural.ts';
 import { canSpeak } from '../words/speech.ts';
-import { hears, isMissingNatural, mayStartVoice, needsTap, startVoice, stopVoice } from './listening.ts';
+import {
+  hears,
+  isMissingNatural,
+  mayStartVoice,
+  needsTap,
+  startVoice,
+  stopVoice,
+} from './listening.ts';
 import { usePageText } from './usePageText.ts';
 
 /** Starts the voice for everyone, or turns it off for me while someone else has started it. */
@@ -26,7 +33,12 @@ export function VoiceButton() {
   }
   if (mayStart) {
     return (
-      <button className="icon" aria-label="Listen together" title="Listen together" onClick={() => void startVoice()}>
+      <button
+        className="icon"
+        aria-label="Listen together"
+        title="Listen together"
+        onClick={() => void startVoice()}
+      >
         <Headphones size={19} aria-hidden="true" />
       </button>
     );
@@ -35,8 +47,17 @@ export function VoiceButton() {
   const isSilent = isMuted || isWaiting;
   const name = isSilent ? 'Turn the voice on' : 'Turn the voice off';
   return (
-    <button className="icon" aria-label={name} title={name} onClick={() => set({ isMuted: !isSilent })}>
-      {isSilent ? <VolumeX size={19} aria-hidden="true" /> : <Volume2 size={19} aria-hidden="true" />}
+    <button
+      className="icon"
+      aria-label={name}
+      title={name}
+      onClick={() => set({ isMuted: !isSilent })}
+    >
+      {isSilent ? (
+        <VolumeX size={19} aria-hidden="true" />
+      ) : (
+        <Volume2 size={19} aria-hidden="true" />
+      )}
     </button>
   );
 }
@@ -75,12 +96,16 @@ export function VoiceQuestion() {
     void startVoice(true);
   };
   return (
-    <Card title={isLoading ? 'Getting the voice' : 'Hear a voice that sounds human'} onClose={close}>
+    <Card
+      title={isLoading ? 'Getting the voice' : 'Hear a voice that sounds human'}
+      onClose={close}
+    >
       {isLoading ? (
         <>
           <progress className="load-line" value={share} max={100} aria-label="Getting the voice" />
           <p>
-            {Math.round((share * downloadSize) / 100)} of {downloadSize} MB. Next time it starts right away.
+            {Math.round((share * downloadSize) / 100)} of {downloadSize} MB. Next time it starts
+            right away.
           </p>
         </>
       ) : (
@@ -105,17 +130,28 @@ export function VoiceOffer() {
   const book = useApp((state) => state.book)!;
   const page = useApp((state) => state.page);
   const isMissing = useApp((state) => isMissingNatural(state) && hears(state));
-  const isBusy = useApp((state) => state.sheet !== null || state.notice !== null || state.asked !== null || state.held !== null);
+  const isBusy = useApp(
+    (state) =>
+      state.sheet !== null || state.notice !== null || state.asked !== null || state.held !== null,
+  );
   const isLoading = useApp((state) => state.natural === 'loading');
   const share = useApp((state) => state.naturalShare);
   const text = usePageText(book, page);
   if (!isMissing || isBusy || !text || !isEnglish(text.words.map((word) => word.text))) return null;
-  if (isLoading) return share > 0 && share < 100 && <div className="hint voice-loading">Getting the human voice: {share}%</div>;
+  if (isLoading)
+    return (
+      share > 0 &&
+      share < 100 && <div className="hint voice-loading">Getting the human voice: {share}%</div>
+    );
   return (
     <div className="hint">
       Want a voice that sounds human?
       <button onClick={() => void loadNatural()}>Get it, {downloadSize} MB</button>
-      <button className="hint-close" aria-label="No, keep the simple voice" onClick={() => changeLook({ voice: 'simple' })}>
+      <button
+        className="hint-close"
+        aria-label="No, keep the simple voice"
+        onClick={() => changeLook({ voice: 'simple' })}
+      >
         <X size={16} aria-hidden="true" />
       </button>
     </div>

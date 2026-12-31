@@ -16,7 +16,8 @@ export const questionTime = 30_000;
 
 const isAlone = (state: State) => !state.together || companions(state).length === 0;
 /** Whoever has the turn. The host may take the turn at any time, and so also start a quiz. */
-export const mayStartQuiz = (state: State) => state.book !== null && (isAlone(state) || isMyTurn(state) || isHost(state));
+export const mayStartQuiz = (state: State) =>
+  state.book !== null && (isAlone(state) || isMyTurn(state) || isHost(state));
 
 /** Without a room nobody has told me my name. */
 export const myName = ({ me }: Pick<State, 'me'>) => me?.id ?? 'me';
@@ -27,7 +28,8 @@ export function playersOf(state: State): string[] {
   return [myName(state), ...(state.together ? others : [])];
 }
 
-export const showsQuiz = (state: State) => state.quiz !== null && state.quiz.id !== state.closedQuiz && !amBlocked(state);
+export const showsQuiz = (state: State) =>
+  state.quiz !== null && state.quiz.id !== state.closedQuiz && !amBlocked(state);
 
 const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time));
 
@@ -70,7 +72,9 @@ async function findQuestions(book: OpenBook): Promise<Question[]> {
   const add = (question: Question | null, text: PageText) => {
     if (!question || found.length === questionCount) return;
     const answer = coreOf(text.words, question.gap).toLowerCase();
-    const isKnown = found.some((one) => one.page === question.page && question.gap >= one.from && question.gap <= one.to);
+    const isKnown = found.some(
+      (one) => one.page === question.page && question.gap >= one.from && question.gap <= one.to,
+    );
     if (isKnown || answers.has(answer)) return;
     answers.add(answer);
     found.push(question);
@@ -112,7 +116,16 @@ export async function startQuiz() {
   questions = found;
   set({ leadsQuiz: true });
   const id = Math.random().toString(36).slice(2, 12);
-  ask({ id, count: found.length, right: {}, isOver: false, number: 0, question: found[0], isShown: false, answers: {} });
+  ask({
+    id,
+    count: found.length,
+    right: {},
+    isOver: false,
+    number: 0,
+    question: found[0],
+    isShown: false,
+    answers: {},
+  });
 }
 
 function lead(quiz: Quiz) {
@@ -133,11 +146,13 @@ function startClock() {
   if (clock === undefined && playersOf(get()).length > 1) clock = setTimeout(reveal, questionTime);
 }
 
-const isAsking = ({ leadsQuiz, quiz }: State) => leadsQuiz && quiz !== null && !quiz.isShown && !quiz.isOver;
+const isAsking = ({ leadsQuiz, quiz }: State) =>
+  leadsQuiz && quiz !== null && !quiz.isShown && !quiz.isOver;
 
 function revealWhenAllAnswered() {
   const state = get();
-  if (!isAsking(state) || isRevealing || !playersOf(state).every((id) => id in state.answered)) return;
+  if (!isAsking(state) || isRevealing || !playersOf(state).every((id) => id in state.answered))
+    return;
   isRevealing = true;
   clearTimeout(clock);
   // Long enough to see one's own choice first.
@@ -191,9 +206,17 @@ function takeQuiz(quiz: Quiz | null) {
   const { quiz: before, answered, missed, me, closedQuiz } = get();
   const isNewQuiz = quiz?.id !== before?.id;
   const isNewQuestion = isNewQuiz || quiz?.number !== before?.number;
-  const change: Partial<State> = { quiz, answered: isNewQuestion ? {} : answered, missed: isNewQuiz ? [] : missed };
+  const change: Partial<State> = {
+    quiz,
+    answered: isNewQuestion ? {} : answered,
+    missed: isNewQuiz ? [] : missed,
+  };
   const isRevealed = quiz?.isShown && !quiz.isOver && !(before?.isShown && !isNewQuestion);
-  if (quiz && isRevealed && quiz.question.choices[quiz.answers[myName({ me })]] !== quiz.question.gap) {
+  if (
+    quiz &&
+    isRevealed &&
+    quiz.question.choices[quiz.answers[myName({ me })]] !== quiz.question.gap
+  ) {
     change.missed = [...change.missed!, quiz.question];
   }
   set(change);
@@ -202,7 +225,8 @@ function takeQuiz(quiz: Quiz | null) {
   // Their app may have started again in the middle of a question.
   if (!quiz.isShown) forget = setTimeout(() => takeQuiz(null), questionTime + 15_000);
   // Nobody waits for the answer of someone who has put the quiz away.
-  if (isNewQuestion && quiz.id === closedQuiz) tellQuiz({ type: 'choice', quiz: quiz.id, number: quiz.number, choice: null });
+  if (isNewQuestion && quiz.id === closedQuiz)
+    tellQuiz({ type: 'choice', quiz: quiz.id, number: quiz.number, choice: null });
 }
 
 export function answer(choice: number) {
@@ -256,10 +280,12 @@ export function startQuizzing() {
     if (state.leadsQuiz) {
       if (hasChangedBook || !(isAlone(state) || isMyTurn(state))) closeQuiz();
       // The last one we waited for may have left.
-      else if (state.others !== before.others || state.people !== before.people) revealWhenAllAnswered();
+      else if (state.others !== before.others || state.people !== before.people)
+        revealWhenAllAnswered();
       return;
     }
-    const hasLostReader = !state.together || (readerOf(state) !== readerOf(before) && !state.quiz.isOver);
+    const hasLostReader =
+      !state.together || (readerOf(state) !== readerOf(before) && !state.quiz.isOver);
     // The one who asks the questions has just put their own away.
     if (!before.leadsQuiz && (hasChangedBook || hasLostReader)) takeQuiz(null);
   });

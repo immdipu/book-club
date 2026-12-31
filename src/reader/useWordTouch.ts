@@ -9,7 +9,10 @@ const wobble = 10;
  * Touching words. A tap asks for the meaning. Holding (or dragging with a mouse) is the highlighter,
  * and everyone sees it move. A tap beside the words shows or hides the bars.
  */
-export function useWordTouch(page: number, findWord: (x: number, y: number, isHolding: boolean) => number) {
+export function useWordTouch(
+  page: number,
+  findWord: (x: number, y: number, isHolding: boolean) => number,
+) {
   const surface = useRef<HTMLDivElement>(null);
   const find = useRef(findWord);
   find.current = findWord;
@@ -28,7 +31,8 @@ export function useWordTouch(page: number, findWord: (x: number, y: number, isHo
       const from = Math.min(first, last);
       const to = Math.max(first, last);
       const { held } = get();
-      if (held && held.page === page && held.from === from && held.to === to && held.done === done) return;
+      if (held && held.page === page && held.from === from && held.to === to && held.done === done)
+        return;
       set({ held: { page, from, to, done }, asked: null });
       showFinger({ page, from, to, done });
     };

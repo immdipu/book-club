@@ -55,7 +55,8 @@ function keepFromTemplate(inside: string): string {
   return '';
 }
 
-const formOf = /\{\{\s*(?:[a-z -]*\b(?:of|form|past|plural|participle|tense)[a-z -]*)\|(?:lang=\w+\||en\|)?([^|}=]+)/i;
+const formOf =
+  /\{\{\s*(?:[a-z -]*\b(?:of|form|past|plural|participle|tense)[a-z -]*)\|(?:lang=\w+\||en\|)?([^|}=]+)/i;
 
 /** When an entry only says "plural of rabbit", gives back "rabbit". */
 export function baseWord(line: string): string | null {
@@ -67,7 +68,8 @@ export function baseWord(line: string): string | null {
   return sentence ? sentence[1].trim().toLowerCase() : null;
 }
 
-const otherSpelling = /alternative|obsolete|archaic|dated|spelling|pronunciation|dialect|nonstandard|abbreviation|initialism|short|clipping|synonym|contraction/i;
+const otherSpelling =
+  /alternative|obsolete|archaic|dated|spelling|pronunciation|dialect|nonstandard|abbreviation|initialism|short|clipping|synonym|contraction/i;
 
 /** Says in one school word how a form was made. "same" means another spelling, not a changed word. */
 export function howFormed(description: string): string {
@@ -91,8 +93,11 @@ export const isAboutBody = (meaning: Meaning) => bodyWords.test(meaning.text);
  */
 export function harmlessFirst(meanings: Meaning[]): Meaning[] {
   const [first] = meanings;
-  const hasHarmless = (kind: string) => meanings.some((one) => one.kind === kind && one.isRude === false);
-  const shown = meanings.filter((one) => !one.isRude || (first.isRude !== false && !hasHarmless(one.kind)));
+  const hasHarmless = (kind: string) =>
+    meanings.some((one) => one.kind === kind && one.isRude === false);
+  const shown = meanings.filter(
+    (one) => !one.isRude || (first.isRude !== false && !hasHarmless(one.kind)),
+  );
   if (first.isRude) return shown;
   return [...shown.filter((one) => !isAboutBody(one)), ...shown.filter(isAboutBody)];
 }
@@ -116,7 +121,8 @@ export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms:
     if (!kind || !/^#\s*[^:*#\s]/.test(line)) continue;
     const text = plainText(line.slice(1));
     const isSexualSlang = line.includes('{{slang}}') && bodyWords.test(text);
-    if (text.length > 2) meanings.push({ kind, text, isRude: rudeLabel.test(line) || isSexualSlang });
+    if (text.length > 2)
+      meanings.push({ kind, text, isRude: rudeLabel.test(line) || isSexualSlang });
   }
   return { meanings, forms };
 }
@@ -131,7 +137,12 @@ const rudeSense =
  * Translations from the English Wiktionary, where they look like "* Spanish: {{t+|es|curioso}}".
  * They sit under "Verb", "Noun" and so on, and only the ones of the wanted kind fit the meaning on screen.
  */
-export function readTranslations(wikitext: string, languageCode: string, wantedKind = '', most = 3): string[] {
+export function readTranslations(
+  wikitext: string,
+  languageCode: string,
+  wantedKind = '',
+  most = 3,
+): string[] {
   const found: { kind: string; text: string }[] = [];
   // The word may hold links, and links have bars of their own: {{t|ar|[[page|word]]}}.
   const wordPattern = '((?:\\[\\[[^\\]]*\\]\\]|[^|}])+)';
@@ -159,7 +170,8 @@ export function readTranslations(wikitext: string, languageCode: string, wantedK
 }
 
 /** True when the page keeps its translations on a page of their own, as very common words do. */
-export const hasTranslationPage = (wikitext: string) => /\{\{see translation subpage/i.test(wikitext);
+export const hasTranslationPage = (wikitext: string) =>
+  /\{\{see translation subpage/i.test(wikitext);
 
 /** Other spellings to try when a word has no entry: "carefully" → "careful". */
 export function simplerForms(word: string): string[] {
@@ -167,7 +179,8 @@ export function simplerForms(word: string): string[] {
   const add = (form: string) => {
     if (form.length > 1 && form !== word && !forms.includes(form)) forms.push(form);
   };
-  const undouble = (stem: string) => (/([b-df-hj-np-tv-z])\1$/.test(stem) ? stem.slice(0, -1) : stem);
+  const undouble = (stem: string) =>
+    /([b-df-hj-np-tv-z])\1$/.test(stem) ? stem.slice(0, -1) : stem;
   if (/['’]s$/.test(word)) add(word.slice(0, -2));
   if (word.endsWith('ies')) add(`${word.slice(0, -3)}y`);
   if (word.endsWith('es')) add(word.slice(0, -2));
@@ -195,10 +208,12 @@ export function simplerForms(word: string): string[] {
 
 /** The word without quotes, commas or brackets around it. */
 export function cleanWord(text: string): string {
-  return text
-    .normalize('NFC')
-    // Dictionaries leave out the vowel signs of Hebrew and Arabic.
-    .replace(/[\u00AD\u200B-\u200F\u0591-\u05BD\u05BF-\u05C7\u064B-\u0652\u0670]/g, '')
-    .replace(/[’‘]/g, "'")
-    .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{M}\p{N}]+$/gu, '');
+  return (
+    text
+      .normalize('NFC')
+      // Dictionaries leave out the vowel signs of Hebrew and Arabic.
+      .replace(/[\u00AD\u200B-\u200F\u0591-\u05BD\u05BF-\u05C7\u064B-\u0652\u0670]/g, '')
+      .replace(/[’‘]/g, "'")
+      .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{M}\p{N}]+$/gu, '')
+  );
 }

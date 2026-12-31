@@ -11,7 +11,10 @@ describe('free books', () => {
       const file = await readFile(new URL(`../../public/books/${id}.pdf`, import.meta.url));
       const task = getDocument({ data: new Uint8Array(file), verbosity: 0 });
       const book = await task.promise;
-      assert.ok(file.length / book.numPages < 3000, `${Math.round(file.length / book.numPages)} bytes per page`);
+      assert.ok(
+        file.length / book.numPages < 3000,
+        `${Math.round(file.length / book.numPages)} bytes per page`,
+      );
       assert.ok((await book.getOutline()).length > 0, 'has chapters');
       const { items } = await (await book.getPage(4)).getTextContent();
       const text = items.map((item) => ('str' in item ? item.str : '')).join(' ');

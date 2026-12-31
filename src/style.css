@@ -173,7 +173,10 @@ iframe {
   border-radius: 9px;
   font-weight: 500;
   white-space: nowrap;
-  transition: transform 120ms ease-out, background-color 120ms, box-shadow 120ms;
+  transition:
+    transform 120ms ease-out,
+    background-color 120ms,
+    box-shadow 120ms;
 }
 /* Slim to look at, but as easy to hit with a thumb as a big one. */
 .primary::after,
@@ -210,7 +213,9 @@ iframe {
   width: 44px;
   height: 44px;
   border-radius: 10px;
-  transition: transform 120ms ease-out, background-color 120ms;
+  transition:
+    transform 120ms ease-out,
+    background-color 120ms;
 }
 @media (hover: hover) and (pointer: fine) {
   .icon:hover,
@@ -278,7 +283,9 @@ iframe {
   padding: 18px 20px 32px;
   background: var(--desk);
   color: var(--text);
-  font: 400 16px/1.45 'Atkinson Hyperlegible Next Variable', var(--ui);
+  font:
+    400 16px/1.45 'Atkinson Hyperlegible Next Variable',
+    var(--ui);
   -webkit-font-smoothing: auto;
 }
 [data-theme='white'] .home {
@@ -455,7 +462,9 @@ iframe {
   overflow: hidden;
   border-radius: 3px 7px 7px 3px;
   background: var(--paper);
-  box-shadow: 0 1px 2px rgba(var(--shade), 0.2), 0 8px 18px -6px rgba(var(--shade), 0.34);
+  box-shadow:
+    0 1px 2px rgba(var(--shade), 0.2),
+    0 8px 18px -6px rgba(var(--shade), 0.34);
   transition: transform 220ms var(--move);
 }
 /* The fold of a real cover, next to the spine. */
@@ -463,7 +472,12 @@ iframe {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(255, 255, 255, 0.22) 0 2px, rgba(0, 0, 0, 0.14) 5px, transparent 9px);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.22) 0 2px,
+    rgba(0, 0, 0, 0.14) 5px,
+    transparent 9px
+  );
 }
 .book:active .cover {
   transform: scale(0.97);
@@ -705,7 +719,9 @@ iframe {
   isolation: isolate;
   background: var(--paper);
   border-radius: 1px;
-  box-shadow: 0 0 0 1px rgba(var(--shade), 0.06), 0 12px 28px -18px rgba(var(--shade), 0.35);
+  box-shadow:
+    0 0 0 1px rgba(var(--shade), 0.06),
+    0 12px 28px -18px rgba(var(--shade), 0.35);
 }
 .picture,
 .picture canvas,
@@ -904,7 +920,10 @@ iframe {
   stroke-width: 1.2;
   opacity: 0.6;
   transform: translateY(-16px);
-  transition: transform 260ms var(--move), opacity 160ms, fill 160ms;
+  transition:
+    transform 260ms var(--move),
+    opacity 160ms,
+    fill 160ms;
 }
 .ribbon.on path {
   fill: var(--mine);
@@ -976,17 +995,20 @@ iframe {
 }
 [data-theme='night'] .flow .inked {
   color: var(--text);
-  background: linear-gradient(rgba(25, 34, 41, 0.64), rgba(25, 34, 41, 0.64)) no-repeat 0 56% / 100% 1.34em,
+  background:
+    linear-gradient(rgba(25, 34, 41, 0.64), rgba(25, 34, 41, 0.64)) no-repeat 0 56% / 100% 1.34em,
     linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
 }
 /* Words that are held right now stand out on a highlight. */
 .flow .deep {
-  background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em,
+  background:
+    linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em,
     linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
   background-blend-mode: multiply;
 }
 [data-theme='night'] .flow .deep {
-  background: linear-gradient(rgba(25, 34, 41, 0.54), rgba(25, 34, 41, 0.54)) no-repeat 0 56% / 100% 1.34em,
+  background:
+    linear-gradient(rgba(25, 34, 41, 0.54), rgba(25, 34, 41, 0.54)) no-repeat 0 56% / 100% 1.34em,
     linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
   background-blend-mode: normal;
 }
@@ -1025,7 +1047,10 @@ iframe {
   right: 0;
   user-select: none;
   -webkit-user-select: none;
-  transition: transform 260ms var(--move), opacity 180ms, visibility 260ms;
+  transition:
+    transform 260ms var(--move),
+    opacity 180ms,
+    visibility 260ms;
 }
 .top-bar {
   top: 0;
@@ -1202,7 +1227,10 @@ iframe {
   height: 44px;
   display: grid;
   place-items: center;
-  transition: transform 420ms var(--move), opacity 200ms, visibility 420ms;
+  transition:
+    transform 420ms var(--move),
+    opacity 200ms,
+    visibility 420ms;
 }
 .short .rail-face {
   left: -8px;
@@ -1348,7 +1376,10 @@ iframe {
     margin-top: -46px;
     border-radius: 14px;
     color: var(--soft);
-    transition: background-color 120ms, color 120ms, opacity 160ms;
+    transition:
+      background-color 120ms,
+      color 120ms,
+      opacity 160ms;
   }
   .edge-left {
     left: 8px;
@@ -1886,7 +1917,9 @@ iframe {
 .choice button[aria-pressed='true'] {
   background: var(--lift);
   color: var(--text);
-  box-shadow: 0 0 0 1px rgba(var(--shade), 0.06), 0 1px 3px rgba(var(--shade), 0.12);
+  box-shadow:
+    0 0 0 1px rgba(var(--shade), 0.06),
+    0 1px 3px rgba(var(--shade), 0.12);
 }
 .choice button::after {
   content: '';
@@ -1950,7 +1983,9 @@ iframe {
   color: var(--soft);
   font-size: 12px;
   box-shadow: 0 0 0 1px var(--line);
-  transition: opacity 180ms, visibility 260ms;
+  transition:
+    opacity 180ms,
+    visibility 260ms;
 }
 .size-corner button {
   width: 40px;
@@ -2664,12 +2699,16 @@ iframe {
   width: 96px;
   height: 2px;
   border-radius: 1px;
-  background: linear-gradient(var(--text), var(--text)) no-repeat 0 / 40% 100%, var(--fill);
+  background:
+    linear-gradient(var(--text), var(--text)) no-repeat 0 / 40% 100%,
+    var(--fill);
   animation: sweep 1s ease-in-out infinite alternate;
 }
 @keyframes sweep {
   to {
-    background-position: 100% 0, 0 0;
+    background-position:
+      100% 0,
+      0 0;
   }
 }
 .drop-here {

@@ -53,7 +53,15 @@ export type Here = {
 export type Mood = 'love' | 'funny' | 'lost';
 
 /** Words that someone highlighted, or that they reacted to when there is a mood. */
-export type Mark = { id: string; page: number; from: number; to: number; by: string | null; text: string; mood?: Mood };
+export type Mark = {
+  id: string;
+  page: number;
+  from: number;
+  to: number;
+  by: string | null;
+  text: string;
+  mood?: Mood;
+};
 
 /** Anyone can copy the number of a mark, but not the name of the person who sends it. */
 export const nameOfMark = ({ by, id }: Pick<Mark, 'by' | 'id'>) => `${by} ${id}`;
@@ -113,7 +121,16 @@ export type Message =
   | { type: 'table'; table: Table }
   | ({ type: 'want' } & Want)
   | { type: 'text'; book: string; number: number; page: number; text: PageText }
-  | { type: 'picture'; book: string; number: number; page: number; format: 'webp' | 'jpeg'; part: number; parts: number; data: string }
+  | {
+      type: 'picture';
+      book: string;
+      number: number;
+      page: number;
+      format: 'webp' | 'jpeg';
+      part: number;
+      parts: number;
+      data: string;
+    }
   | { type: 'finger'; book: string; finger: Finger | null }
   | { type: 'voice'; book: string; voice: Voice | null }
   | (QuizNews & { book: string })
@@ -129,17 +146,26 @@ const highestTurn = 1e15;
 
 type Loose = Record<string, unknown>;
 
-const isObject = (value: unknown): value is Loose => typeof value === 'object' && value !== null && !Array.isArray(value);
-const isText = (value: unknown, longest: number): value is string => typeof value === 'string' && value.length <= longest;
+const isObject = (value: unknown): value is Loose =>
+  typeof value === 'object' && value !== null && !Array.isArray(value);
+const isText = (value: unknown, longest: number): value is string =>
+  typeof value === 'string' && value.length <= longest;
 const isCount = (value: unknown, most: number): value is number =>
   typeof value === 'number' && Number.isInteger(value) && value >= 0 && value <= most;
-const isSize = (value: unknown): value is number => typeof value === 'number' && value > 0 && value < 100_000;
+const isSize = (value: unknown): value is number =>
+  typeof value === 'number' && value > 0 && value < 100_000;
 
 function readChapters(value: unknown): Chapter[] {
   if (!Array.isArray(value)) return [];
   return value
     .slice(0, 400)
-    .filter((one) => isObject(one) && isText(one.title, 300) && isCount(one.page, mostPages) && isCount(one.depth, 5))
+    .filter(
+      (one) =>
+        isObject(one) &&
+        isText(one.title, 300) &&
+        isCount(one.page, mostPages) &&
+        isCount(one.depth, 5),
+    )
     .map((one) => ({ title: one.title, page: one.page, depth: one.depth }));
 }
 
@@ -147,7 +173,8 @@ function readBook(value: unknown): SharedBook | null {
   if (!isObject(value)) return null;
   const { id, key, title, pageCount, width, height, free } = value;
   if (!isText(id, 60) || !isText(key, 200) || !isText(title, longestTitle)) return null;
-  if (!isCount(pageCount, mostPages) || pageCount === 0 || !isSize(width) || !isSize(height)) return null;
+  if (!isCount(pageCount, mostPages) || pageCount === 0 || !isSize(width) || !isSize(height))
+    return null;
   if (free !== null && !isText(free, 40)) return null;
   return { id, key, title, pageCount, width, height, free, chapters: readChapters(value.chapters) };
 }
@@ -155,7 +182,14 @@ function readBook(value: unknown): SharedBook | null {
 function readMark(value: unknown): Mark | null {
   if (!isObject(value)) return null;
   const { id, page, from, to, by, text, mood } = value;
-  if (!isText(id, 60) || !isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
+  if (
+    !isText(id, 60) ||
+    !isCount(page, mostPages) ||
+    !isCount(from, 9999) ||
+    !isCount(to, 9999) ||
+    to < from
+  )
+    return null;
   if ((by !== null && !isText(by, 200)) || !isText(text, 2000)) return null;
   const mark = { id, page, from, to, by, text };
   return mood === 'love' || mood === 'funny' || mood === 'lost' ? { ...mark, mood } : mark;
@@ -164,20 +198,24 @@ function readMark(value: unknown): Mark | null {
 function readBlocked(value: unknown): Blocked {
   if (!isObject(value)) return {};
   const names = Object.entries(value).filter(
-    (one): one is [string, string | null] => isText(one[0], 200) && (one[1] === null || isText(one[1], 200)),
+    (one): one is [string, string | null] =>
+      isText(one[0], 200) && (one[1] === null || isText(one[1], 200)),
   );
   // The newest stand at the end.
   return Object.fromEntries(names.slice(-200));
 }
 
 function readSpot(value: unknown): Spot | null {
-  if (!isObject(value) || !isCount(value.page, mostPages) || !isCount(value.word, 9999)) return null;
+  if (!isObject(value) || !isCount(value.page, mostPages) || !isCount(value.word, 9999))
+    return null;
   return { page: value.page, word: value.word };
 }
 
 function readNumbers(value: unknown, most: number): Record<string, number> {
   if (!isObject(value)) return {};
-  const numbers = Object.entries(value).filter((one): one is [string, number] => isText(one[0], 200) && isCount(one[1], most));
+  const numbers = Object.entries(value).filter(
+    (one): one is [string, number] => isText(one[0], 200) && isCount(one[1], most),
+  );
   return Object.fromEntries(numbers.slice(0, 200));
 }
 
@@ -188,12 +226,32 @@ function readQuiz(value: unknown): Quiz | null {
   const { id, number, count, isShown, isOver } = value;
   const { page, from, to, gap, choices } = value.question;
   if (!isText(id, 60) || !isCount(count, mostQuestions) || !isCount(number, count - 1)) return null;
-  if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, from + 40) || !isCount(gap, to) || gap < from) return null;
-  if (!Array.isArray(choices) || choices.length !== 4 || !choices.every((one) => isCount(one, 9999))) return null;
+  if (
+    !isCount(page, mostPages) ||
+    !isCount(from, 9999) ||
+    !isCount(to, from + 40) ||
+    !isCount(gap, to) ||
+    gap < from
+  )
+    return null;
+  if (
+    !Array.isArray(choices) ||
+    choices.length !== 4 ||
+    !choices.every((one) => isCount(one, 9999))
+  )
+    return null;
   if (!choices.includes(gap) || new Set(choices).size !== 4) return null;
   const question = { page, from, to, gap, choices };
   const counts = { answers: readNumbers(value.answers, 3), right: readNumbers(value.right, count) };
-  return { id, number, count, question, isShown: isShown === true, isOver: isOver === true, ...counts };
+  return {
+    id,
+    number,
+    count,
+    question,
+    isShown: isShown === true,
+    isOver: isOver === true,
+    ...counts,
+  };
 }
 
 /** Reads a message from someone else's app. Anything unexpected becomes null and is ignored. */
@@ -208,7 +266,8 @@ export function readMessage(data: unknown): Message | null {
       const offer = isText(data.here.offer, longestTitle) ? data.here.offer : null;
       const reader = isText(data.here.reader, 200) ? data.here.reader : null;
       if (book !== null && !isText(book, 60)) return null;
-      if (!isCount(page, mostPages) || !isCount(ink, inkCount - 1) || !isCount(turn, highestTurn)) return null;
+      if (!isCount(page, mostPages) || !isCount(ink, inkCount - 1) || !isCount(turn, highestTurn))
+        return null;
       const signs = { following: following === true, handUp: handUp === true, away: away === true };
       return { type: 'here', here: { book, page, ...signs, offer, ink, turn, reader } };
     }
@@ -217,8 +276,17 @@ export function readMessage(data: unknown): Message | null {
       const { turn, holder, reader, page } = data.table;
       const book = data.table.book === null ? null : readBook(data.table.book);
       if (data.table.book !== null && !book) return null;
-      if (!isCount(turn, highestTurn) || !isText(holder, 200) || !isText(reader, 200) || !isCount(page, mostPages)) return null;
-      return { type: 'table', table: { turn, book, holder, reader, page, blocked: readBlocked(data.table.blocked) } };
+      if (
+        !isCount(turn, highestTurn) ||
+        !isText(holder, 200) ||
+        !isText(reader, 200) ||
+        !isCount(page, mostPages)
+      )
+        return null;
+      return {
+        type: 'table',
+        table: { turn, book, holder, reader, page, blocked: readBlocked(data.table.blocked) },
+      };
     }
     case 'want': {
       const { book, arrived } = data;
@@ -227,17 +295,31 @@ export function readMessage(data: unknown): Message | null {
         .slice(0, 2)
         .filter((one) => isObject(one) && isCount(one.page, mostPages) && isCount(one.have, 500))
         .map(({ page, have }) => ({ page, have }));
-      return { type: 'want', book, pages, arrived, isFlipping: data.isFlipping === true, again: data.again === true };
+      return {
+        type: 'want',
+        book,
+        pages,
+        arrived,
+        isFlipping: data.isFlipping === true,
+        again: data.again === true,
+      };
     }
     case 'text': {
       const { book, number, page } = data;
       const text = unpackPageText(data.text);
-      if (!text || !isText(book, 60) || !isCount(number, 1e9) || !isCount(page, mostPages)) return null;
+      if (!text || !isText(book, 60) || !isCount(number, 1e9) || !isCount(page, mostPages))
+        return null;
       return { type: 'text', book, number, page, text };
     }
     case 'picture': {
       const { book, number, page, format, part, parts, data: bytes } = data;
-      if (!isText(book, 60) || !isCount(number, 1e9) || !isCount(page, mostPages) || !isText(bytes, 40_000)) return null;
+      if (
+        !isText(book, 60) ||
+        !isCount(number, 1e9) ||
+        !isCount(page, mostPages) ||
+        !isText(bytes, 40_000)
+      )
+        return null;
       if (!isCount(parts, 400) || !isCount(part, 400) || part >= parts) return null;
       if (format !== 'webp' && format !== 'jpeg') return null;
       return { type: 'picture', book, number, page, format, part, parts, data: bytes };
@@ -247,7 +329,8 @@ export function readMessage(data: unknown): Message | null {
       if (data.finger === null) return { type: 'finger', book: data.book, finger: null };
       if (!isObject(data.finger)) return null;
       const { page, from, to, done } = data.finger;
-      if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
+      if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from)
+        return null;
       return { type: 'finger', book: data.book, finger: { page, from, to, done: done === true } };
     }
     case 'voice': {
@@ -255,7 +338,8 @@ export function readMessage(data: unknown): Message | null {
       if (data.voice === null) return { type: 'voice', book: data.book, voice: null };
       if (!isObject(data.voice)) return null;
       const { page, from, to, speed } = data.voice;
-      if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
+      if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from)
+        return null;
       if (typeof speed !== 'number' || !(speed >= 0.5 && speed <= 1.5)) return null;
       const speaker = speakers.find((one) => one === (data.voice as { speaker?: unknown }).speaker);
       return { type: 'voice', book: data.book, voice: { page, from, to, speed, speaker } };
@@ -309,8 +393,10 @@ export function newerTable(current: Table | null, arrived: Table, owner?: string
   if (!current || arrived.turn > current.turn) return arrived;
   if (arrived.turn < current.turn) return current;
   const isCurrentTheOwners = current.holder === owner;
-  if (isCurrentTheOwners !== (arrived.holder === owner)) return isCurrentTheOwners ? current : arrived;
-  const nameOf = ({ holder, reader, book, blocked }: Table) => `${holder} ${reader} ${book?.id ?? ''} ${JSON.stringify(blocked)}`;
+  if (isCurrentTheOwners !== (arrived.holder === owner))
+    return isCurrentTheOwners ? current : arrived;
+  const nameOf = ({ holder, reader, book, blocked }: Table) =>
+    `${holder} ${reader} ${book?.id ?? ''} ${JSON.stringify(blocked)}`;
   const currentName = nameOf(current);
   const arrivedName = nameOf(arrived);
   return arrivedName < currentName ? arrived : current;
@@ -325,7 +411,11 @@ export function currentReader(table: Table | null, reading: string[]): string | 
 }
 
 /** Everyone gets their own colour. If two people clash, the later name moves to a free one. */
-export function pickInk(myId: string, myInk: number, others: Record<string, { ink: number }>): number {
+export function pickInk(
+  myId: string,
+  myInk: number,
+  others: Record<string, { ink: number }>,
+): number {
   const clash = Object.entries(others).some(([id, other]) => other.ink === myInk && id < myId);
   if (!clash) return myInk;
   const taken = new Set(Object.values(others).map((other) => other.ink));

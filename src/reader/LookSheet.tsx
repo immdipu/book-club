@@ -59,10 +59,17 @@ export function LookSheet() {
 
         {isText && (
           <div className="choice" role="group" aria-label="Letters">
-            <button className="letters-book" aria-pressed={look.letters === 'book'} onClick={() => changeLook({ letters: 'book' })}>
+            <button
+              className="letters-book"
+              aria-pressed={look.letters === 'book'}
+              onClick={() => changeLook({ letters: 'book' })}
+            >
               Book letters
             </button>
-            <button aria-pressed={look.letters === 'clear'} onClick={() => changeLook({ letters: 'clear' })}>
+            <button
+              aria-pressed={look.letters === 'clear'}
+              onClick={() => changeLook({ letters: 'clear' })}
+            >
               Simple letters
             </button>
           </div>
@@ -71,7 +78,11 @@ export function LookSheet() {
         {canSpeak() && (
           <div className="choice" role="group" aria-label="Speed of the voice">
             {speeds.map(({ speed, name }) => (
-              <button key={speed} aria-pressed={look.speed === speed} onClick={() => changeLook({ speed })}>
+              <button
+                key={speed}
+                aria-pressed={look.speed === speed}
+                onClick={() => changeLook({ speed })}
+              >
                 {name}
               </button>
             ))}
@@ -93,8 +104,14 @@ export function LookSheet() {
                 </button>
               ))}
             </div>
-            {natural === 'no' && <p className="look-note">The first three sound human. They load once, {downloadSize} MB.</p>}
-            {natural === 'loading' && share < 100 && <p className="look-note">Getting the voice: {share}%</p>}
+            {natural === 'no' && (
+              <p className="look-note">
+                The first three sound human. They load once, {downloadSize} MB.
+              </p>
+            )}
+            {natural === 'loading' && share < 100 && (
+              <p className="look-note">Getting the voice: {share}%</p>
+            )}
           </>
         )}
       </div>

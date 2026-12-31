@@ -18,7 +18,9 @@ import { emojiOf } from './moods.ts';
 function usePlace(page: number, index: number) {
   const isLowFrame = useMedia(lowFrame);
   const card = useRef<HTMLElement>(null);
-  const [place, setPlace] = useState<{ className: string; style?: CSSProperties }>({ className: '' });
+  const [place, setPlace] = useState<{ className: string; style?: CSSProperties }>({
+    className: '',
+  });
   useLayoutEffect(() => {
     const boxOf = (selector: string) =>
       document.querySelector(`.panel:not([inert]) :is(${selector})`)?.getBoundingClientRect();
@@ -29,7 +31,9 @@ function usePlace(page: number, index: number) {
       // Someone may have turned the page while the card is open. When the window changes after that, the card
       // finds a place as if the word stood at the very top.
       const isOnPage = get().page === page;
-      const word = isOnPage ? boxOf(`.asked-word, [data-word="${index}"]`) : new DOMRect(reader.left, reader.top);
+      const word = isOnPage
+        ? boxOf(`.asked-word, [data-word="${index}"]`)
+        : new DOMRect(reader.left, reader.top);
       if (!word) return;
 
       const isLowWindow = reader.height < 480;
@@ -53,7 +57,10 @@ function usePlace(page: number, index: number) {
         const roomRight = reader.right - word.right;
         const side = roomRight > roomLeft ? { left: 'auto', right: 10 } : { left: 10 };
         const width = Math.min(Math.max(roomLeft, roomRight) - 22, 360);
-        setPlace({ className: 'beside', style: { ...side, top: highest, width, maxHeight: reader.height - highest - 10 } });
+        setPlace({
+          className: 'beside',
+          style: { ...side, top: highest, width, maxHeight: reader.height - highest - 10 },
+        });
         return;
       }
       // The side with more room, and as tall as it can be there with the word still in sight.
@@ -66,7 +73,9 @@ function usePlace(page: number, index: number) {
     };
     find();
     // The card moves only with the window, not when a page that was turned away disappears.
-    const watcher = new ResizeObserver((entries) => entries.some((one) => one.target.isConnected) && find());
+    const watcher = new ResizeObserver(
+      (entries) => entries.some((one) => one.target.isConnected) && find(),
+    );
     // The page gets its new place and size a moment after the window.
     const watched = '.strip-inner, .panel:not([inert]), .panel:not([inert]) :is(.paper, .flow)';
     for (const one of document.querySelectorAll(watched)) watcher.observe(one);
@@ -81,7 +90,14 @@ export function WordCard() {
   const asked = useApp((state) => state.asked);
   const book = useApp((state) => state.book);
   if (!asked || !book) return null;
-  return <AskedWord key={`${asked.page}-${asked.word}`} book={book} page={asked.page} index={asked.word} />;
+  return (
+    <AskedWord
+      key={`${asked.page}-${asked.word}`}
+      book={book}
+      page={asked.page}
+      index={asked.word}
+    />
+  );
 }
 
 function AskedWord({ book, page, index }: { book: OpenBook; page: number; index: number }) {
@@ -91,10 +107,23 @@ function AskedWord({ book, page, index }: { book: OpenBook; page: number; index:
   return <Meaning word={word} page={page} index={index} text={text} />;
 }
 
-function Meaning({ word, page, index, text }: { word: string; page: number; index: number; text: PageText }) {
+function Meaning({
+  word,
+  page,
+  index,
+  text,
+}: {
+  word: string;
+  page: number;
+  index: number;
+  text: PageText;
+}) {
   const [answer, setAnswer] = useState<Answer>(null);
   const hasCompany = useApp((state) => state.together && state.people.length > 1);
-  const bookLanguage = languageOf(word, text.words.map((one) => one.text));
+  const bookLanguage = languageOf(
+    word,
+    text.words.map((one) => one.text),
+  );
 
   useEffect(() => {
     let isCurrent = true;
@@ -119,11 +148,20 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
   const askTheRoom = hasCompany ? ' Ask the room about it.' : '';
 
   return (
-    <section ref={card} className={`word-card ${place.className}`} style={place.style} aria-label={`Meaning of ${word}`}>
+    <section
+      ref={card}
+      className={`word-card ${place.className}`}
+      style={place.style}
+      aria-label={`Meaning of ${word}`}
+    >
       <header>
         <h2>{entry?.word ?? word}</h2>
         {canSpeak() && (
-          <button className="icon" aria-label={`Hear ${word}`} onClick={() => speak(word, bookLanguage)}>
+          <button
+            className="icon"
+            aria-label={`Hear ${word}`}
+            onClick={() => speak(word, bookLanguage)}
+          >
             <Volume2 size={18} aria-hidden="true" />
           </button>
         )}
@@ -135,13 +173,21 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
       {canTranslate && <Translation entry={entry} />}
       <div className="meanings" aria-live="polite">
         {answer === null && <Waiting />}
-        {answer === 'none' && <p className="no-meaning">No meaning found for this word.{askTheRoom}</p>}
-        {answer === 'offline' && <p className="no-meaning">The dictionary can’t be reached right now.{askTheRoom}</p>}
+        {answer === 'none' && (
+          <p className="no-meaning">No meaning found for this word.{askTheRoom}</p>
+        )}
+        {answer === 'offline' && (
+          <p className="no-meaning">The dictionary can’t be reached right now.{askTheRoom}</p>
+        )}
         {entry && <Meanings entry={entry} />}
       </div>
       <footer>
         {!isCompact && <HighlightButton page={page} index={index} text={text} />}
-        {entry && <small>Wiktionary, <span>CC BY-SA</span></small>}
+        {entry && (
+          <small>
+            Wiktionary, <span>CC BY-SA</span>
+          </small>
+        )}
       </footer>
     </section>
   );
@@ -203,7 +249,17 @@ function Translation({ entry }: { entry: Entry | null }) {
   );
 }
 
-function HighlightButton({ page, index, text, isSmall }: { page: number; index: number; text: PageText; isSmall?: boolean }) {
+function HighlightButton({
+  page,
+  index,
+  text,
+  isSmall,
+}: {
+  page: number;
+  index: number;
+  text: PageText;
+  isSmall?: boolean;
+}) {
   const me = useApp((state) => state.me);
   const people = useApp((state) => state.people);
   const together = useApp((state) => state.together);
@@ -211,7 +267,9 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
   const isStopped = useApp(amBlocked);
   const here = marks.filter((one) => one.page === page && index >= one.from && index <= one.to);
   const mine = here.find((one) => one.by === null || one.by === me?.id);
-  const theirs = here.find((one) => !one.mood && people.some((person) => person.id === one.by && person.id !== me?.id));
+  const theirs = here.find(
+    (one) => !one.mood && people.some((person) => person.id === one.by && person.id !== me?.id),
+  );
 
   if (mine) {
     const remove = () => {
@@ -249,7 +307,8 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
     // My face beside the line tells the others who wants them to look at it.
     showFinger({ page, from: index, to, done: true });
   };
-  const label = together && people.length > 1 && !isStopped ? 'Highlight for everyone' : 'Highlight';
+  const label =
+    together && people.length > 1 && !isStopped ? 'Highlight for everyone' : 'Highlight';
   if (isSmall) {
     return (
       <button className="icon" aria-label={label} onClick={highlight}>
@@ -266,7 +325,8 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
 }
 
 const labelOf = (meaning?: Meaning) =>
-  meaning && [meaning.kind.toLowerCase(), meaning.isRude && 'rude', meaning.from].filter(Boolean).join(', ');
+  meaning &&
+  [meaning.kind.toLowerCase(), meaning.isRude && 'rude', meaning.from].filter(Boolean).join(', ');
 
 function Meanings({ entry }: { entry: Entry }) {
   const [isLong, setLong] = useState(false);

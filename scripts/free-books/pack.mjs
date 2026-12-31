@@ -7,14 +7,15 @@ function readWidths(font) {
   const list = inside.get('W');
   const usual = inside.get('DW');
   const widths = new Map();
-  for (let i = 0; i < list.length; ) {
+  for (let i = 0; i < list.length;) {
     const first = list.get(i).asNumber();
     const next = list.get(i + 1);
     if (next.isArray()) {
       next.forEach((width, index) => widths.set(first + index, width.asNumber()));
       i += 2;
     } else {
-      for (let glyph = first; glyph <= next.asNumber(); glyph += 1) widths.set(glyph, list.get(i + 2).asNumber());
+      for (let glyph = first; glyph <= next.asNumber(); glyph += 1)
+        widths.set(glyph, list.get(i + 2).asNumber());
       i += 3;
     }
   }
@@ -38,7 +39,9 @@ function joinLetters(content, widthsOf) {
       if (run) out += `[<${run}>]TJ\n`;
       run = '';
     };
-    for (const part of block.matchAll(/(\/Span<<.*>> BDC|EMC)|\/(\w+) ([\d.]+) Tf|(.+) Tm|(-?[\d.]+) (-?[\d.]+) Td|<([0-9A-F]+)> Tj|(\S+)/g)) {
+    for (const part of block.matchAll(
+      /(\/Span<<.*>> BDC|EMC)|\/(\w+) ([\d.]+) Tf|(.+) Tm|(-?[\d.]+) (-?[\d.]+) Td|<([0-9A-F]+)> Tj|(\S+)/g,
+    )) {
       const [whole, note, fontName, fontSize, matrix, right, up, letters, unknown] = part;
       if (unknown) throw new Error(`Did not expect "${unknown}" in a page's text`);
       if (note) {
@@ -92,5 +95,7 @@ export function packBook(bytes) {
   const root = book.getTrailer().get('Root');
   root.delete('StructTreeRoot');
   root.delete('MarkInfo');
-  return book.saveToBuffer('garbage=compact,compress,objstms,compression-effort=100').asUint8Array();
+  return book
+    .saveToBuffer('garbage=compact,compress,objstms,compression-effort=100')
+    .asUint8Array();
 }

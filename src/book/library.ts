@@ -36,14 +36,17 @@ const asResponse = (value: unknown) => new Response(JSON.stringify(value));
 export async function listBooks(): Promise<SavedBook[]> {
   const store = await openStore();
   const requests = (await store.keys()).filter((request) => request.url.includes('/kept/books/'));
-  const saved = await Promise.all(requests.map(async (request) => (await store.match(request))?.json()));
+  const saved = await Promise.all(
+    requests.map(async (request) => (await store.match(request))?.json()),
+  );
   const books = saved.filter((book): book is SavedBook => Boolean(book));
   // The app was closed before these were really deleted.
   for (const book of books.filter((one) => one.isRemoved)) void removeBook(book.key);
   return newestFirst(books.filter((book) => !book.isRemoved));
 }
 
-export const newestFirst = (books: SavedBook[]) => [...books].sort((one, two) => two.openedAt - one.openedAt);
+export const newestFirst = (books: SavedBook[]) =>
+  [...books].sort((one, two) => two.openedAt - one.openedAt);
 
 export async function readBook(key: string): Promise<SavedBook | null> {
   const store = await openStore();
@@ -104,7 +107,9 @@ export function saveSetting(name: string, value: string) {
   }
   clearTimeout(copyTimer);
   copyTimer = setTimeout(async () => {
-    const all = settingNames.map((one) => [one, readSetting(one)]).filter(([, saved]) => saved !== null);
+    const all = settingNames
+      .map((one) => [one, readSetting(one)])
+      .filter(([, saved]) => saved !== null);
     const store = await openStore();
     await store.put(settingsAddress, asResponse(Object.fromEntries(all)));
   }, 400);
@@ -116,6 +121,7 @@ export async function restoreSettings(): Promise<boolean> {
   const store = await openStore();
   const saved = await (await store.match(settingsAddress))?.json();
   if (!saved) return false;
-  for (const name of settingNames) if (typeof saved[name] === 'string') saveSetting(name, saved[name]);
+  for (const name of settingNames)
+    if (typeof saved[name] === 'string') saveSetting(name, saved[name]);
   return true;
 }

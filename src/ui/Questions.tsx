@@ -3,7 +3,15 @@ import { stopOpening } from '../room/together.ts';
 import { get, set, useApp } from '../state.ts';
 
 /** A question in front of everything else. The browser keeps the keyboard inside, and Escape closes it. */
-export function Card({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
+export function Card({
+  title,
+  onClose,
+  children,
+}: {
+  title: string;
+  onClose: () => void;
+  children: ReactNode;
+}) {
   const dialog = useRef<HTMLDialogElement>(null);
   useLayoutEffect(() => {
     const before = document.activeElement as HTMLElement | null;
@@ -33,7 +41,8 @@ export function OpeningCover() {
   const opening = useApp((state) => state.opening);
   useEffect(() => {
     if (!opening) return;
-    const press = (event: KeyboardEvent) => event.key === 'Escape' && !get().passwordQuestion && stopOpening();
+    const press = (event: KeyboardEvent) =>
+      event.key === 'Escape' && !get().passwordQuestion && stopOpening();
     window.addEventListener('keydown', press);
     return () => window.removeEventListener('keydown', press);
   }, [opening]);
@@ -101,7 +110,8 @@ export function SwapCard() {
     <Card title={`Open ${shorten(question.title)}?`} onClose={() => question.answer(null)}>
       <p>
         The room is reading {current} now.
-        {!question.canReadAlone && ' That PDF is on your device, so the others can’t read on without you.'}
+        {!question.canReadAlone &&
+          ' That PDF is on your device, so the others can’t read on without you.'}
       </p>
       <div className="question-choices">
         {question.canReadAlone && (
@@ -110,12 +120,18 @@ export function SwapCard() {
           </button>
         )}
         {question.canShare && (
-          <button className={question.canReadAlone ? 'quiet' : 'primary'} onClick={() => question.answer('share')}>
+          <button
+            className={question.canReadAlone ? 'quiet' : 'primary'}
+            onClick={() => question.answer('share')}
+          >
             For everyone, instead of {current}
           </button>
         )}
         {question.canAsk && (
-          <button className={question.canReadAlone ? 'quiet' : 'primary'} onClick={() => question.answer('ask')}>
+          <button
+            className={question.canReadAlone ? 'quiet' : 'primary'}
+            onClick={() => question.answer('ask')}
+          >
             Ask to read it together
           </button>
         )}

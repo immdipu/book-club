@@ -64,7 +64,8 @@ export function ContentsSheet() {
             onKeyDown={(event) => {
               // Puts a phone's keyboard away, so the results can be seen. Some keyboards use Enter to finish a word.
               const isTouch = matchMedia('(pointer: coarse)').matches;
-              if (event.key === 'Enter' && isTouch && !event.nativeEvent.isComposing) event.currentTarget.blur();
+              if (event.key === 'Enter' && isTouch && !event.nativeEvent.isComposing)
+                event.currentTarget.blur();
             }}
           />
           {query && (
@@ -88,11 +89,15 @@ export function ContentsSheet() {
               <small>{hit.page + 1}</small>
             </button>
           ))}
-          {hits.length >= mostHits && <p className="empty">Only the first {hits.length} places are shown.</p>}
+          {hits.length >= mostHits && (
+            <p className="empty">Only the first {hits.length} places are shown.</p>
+          )}
           {hits.length === 0 && isSearching && <p className="empty">Searching…</p>}
           {hits.length === 0 && !isSearching && (
             <p className="empty">
-              {isPictures ? 'The pages of this book are pictures, so they can’t be searched.' : `“${query.trim()}” is not in this book.`}
+              {isPictures
+                ? 'The pages of this book are pictures, so they can’t be searched.'
+                : `“${query.trim()}” is not in this book.`}
             </p>
           )}
         </div>
@@ -123,7 +128,9 @@ export function ContentsSheet() {
                   <small>{chapter.page + 1}</small>
                 </button>
               ))}
-            {tab === 'chapters' && book.chapters.length === 0 && <p className="empty">This PDF has no list of contents.</p>}
+            {tab === 'chapters' && book.chapters.length === 0 && (
+              <p className="empty">This PDF has no list of contents.</p>
+            )}
             {tab === 'marks' && <MarkList />}
             {tab === 'words' && <WordList />}
           </div>
@@ -153,7 +160,11 @@ function MarkList() {
             <span className="row-bookmark">Bookmark</span>
             <small>{page + 1}</small>
           </button>
-          <button className="icon" aria-label="Remove this bookmark" onClick={() => toggleBookmark(page)}>
+          <button
+            className="icon"
+            aria-label="Remove this bookmark"
+            onClick={() => toggleBookmark(page)}
+          >
             <X size={17} aria-hidden="true" />
           </button>
         </div>
@@ -180,7 +191,11 @@ function MarkList() {
               <small>{mark.page + 1}</small>
             </button>
             {isMine || amHost ? (
-              <button className="icon" aria-label={mark.mood ? 'Remove this reaction' : 'Remove this highlight'} onClick={() => removeMark(mark.id)}>
+              <button
+                className="icon"
+                aria-label={mark.mood ? 'Remove this reaction' : 'Remove this highlight'}
+                onClick={() => removeMark(mark.id)}
+              >
                 <X size={17} aria-hidden="true" />
               </button>
             ) : (
@@ -191,7 +206,9 @@ function MarkList() {
       };
     }),
   ];
-  return rows.sort((one, two) => Number(one.isNew) - Number(two.isNew) || one.page - two.page).map((one) => one.row);
+  return rows
+    .sort((one, two) => Number(one.isNew) - Number(two.isNew) || one.page - two.page)
+    .map((one) => one.row);
 }
 
 function WordList() {

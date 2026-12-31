@@ -95,7 +95,9 @@ async function load(
   if (signal.aborted) return null;
   set({ opening: title });
   const opened = open();
-  const dropped = new Promise<null>((resolve) => signal.addEventListener('abort', () => resolve(null)));
+  const dropped = new Promise<null>((resolve) =>
+    signal.addEventListener('abort', () => resolve(null)),
+  );
   try {
     const book = await Promise.race([opened, dropped]);
     if (book) await refreshFromShelf(book.key);
@@ -148,7 +150,10 @@ const titleFromFile = (name: string) =>
 
 /** Many PDFs carry a useless title such as "Microsoft Word - draft2.doc". */
 function bestTitle(inside: string, fileName: string): string {
-  const startsWrong = /^(untitled|about:|https?:|file:|microsoft|slide 1|document\d*|layout \d|blank page)|powerpoint/i.test(inside);
+  const startsWrong =
+    /^(untitled|about:|https?:|file:|microsoft|slide 1|document\d*|layout \d|blank page)|powerpoint/i.test(
+      inside,
+    );
   const isFileName = /\.(docx?|pptx?|ind[db]|pdf|tex|qx[dp]|dvi)$/i.test(inside);
   return inside.length < 3 || startsWrong || isFileName ? titleFromFile(fileName) : inside;
 }
@@ -184,8 +189,14 @@ export async function openFree(id: string, signal: AbortSignal): Promise<OpenBoo
   }
   // The free books are printed in this font. Measured with it, every word is found exactly where it stands.
   const font = "300 50px 'Literata Variable'";
-  const open = async () => describe(await Pdf.open(freeBookFile(id), undefined, font), `free:${id}`, free.title, id);
-  return load(free.title, signal, open, () => 'The book couldn’t load. Check your connection and try again.');
+  const open = async () =>
+    describe(await Pdf.open(freeBookFile(id), undefined, font), `free:${id}`, free.title, id);
+  return load(
+    free.title,
+    signal,
+    open,
+    () => 'The book couldn’t load. Check your connection and try again.',
+  );
 }
 
 /** Opens a book from this device again. Free books load from the app itself. */
@@ -206,17 +217,38 @@ export async function openSaved(key: string, signal: AbortSignal): Promise<OpenB
     const pdf = await openPdf(address, title, signal);
     return pdf && describe(pdf, key, title, null);
   };
-  const book = await load(title, signal, open, () => 'This book couldn’t be opened. Please open the PDF again.');
+  const book = await load(
+    title,
+    signal,
+    open,
+    () => 'This book couldn’t be opened. Please open the PDF again.',
+  );
   if (address) setTimeout(() => URL.revokeObjectURL(address), 60_000);
   if (book && !saved?.cover) void addCover(book);
   return book;
 }
 
-async function describe(pdf: Pdf, key: string, title: string, free: string | null): Promise<OpenBook> {
+async function describe(
+  pdf: Pdf,
+  key: string,
+  title: string,
+  free: string | null,
+): Promise<OpenBook> {
   // The second page is more typical than a cover. Where a damaged PDF has a hole, A4 is a good guess.
-  const { width, height } = await pdf.size(Math.min(1, pdf.pageCount - 1)).catch(() => ({ width: 595, height: 842 }));
+  const { width, height } = await pdf
+    .size(Math.min(1, pdf.pageCount - 1))
+    .catch(() => ({ width: 595, height: 842 }));
   const chapters = await pdf.chapters();
-  return { key, title, pageCount: pdf.pageCount, width, height, chapters, free, pages: { kind: 'here', pdf } };
+  return {
+    key,
+    title,
+    pageCount: pdf.pageCount,
+    width,
+    height,
+    chapters,
+    free,
+    pages: { kind: 'here', pdf },
+  };
 }
 
 // ---- Keeping ----
@@ -284,7 +316,9 @@ async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) 
 function addFrom(newer: SavedBook, record: SavedBook, book: OpenBook) {
   const isNew = (mark: { id: string }) => !record.marks.some((one) => one.id === mark.id);
   const addedMarks = newer.marks.filter(isNew);
-  const addedWords = newer.words.filter((word) => !record.words.some((one) => one.word === word.word));
+  const addedWords = newer.words.filter(
+    (word) => !record.words.some((one) => one.word === word.word),
+  );
   record.marks = [...record.marks, ...addedMarks];
   record.words = [...record.words, ...addedWords];
   record.bookmarks = [...new Set([...record.bookmarks, ...newer.bookmarks])].sort((a, b) => a - b);
@@ -332,7 +366,10 @@ export function showBook(book: OpenBook, startPage?: number) {
     page,
     ownPlace: 0,
     bookmarks: saved?.bookmarks ?? [],
-    marks: (saved?.marks ?? []).map((mark) => ({ ...mark, by: isSameVisit ? (mark.by ?? null) : null })),
+    marks: (saved?.marks ?? []).map((mark) => ({
+      ...mark,
+      by: isSameVisit ? (mark.by ?? null) : null,
+    })),
     words: saved?.words ?? [],
     fingers: {},
     held: null,
@@ -350,7 +387,18 @@ export function closeBook() {
   const { book } = get();
   if (book) closePages(book);
   // "It's your turn to read" means nothing at the shelf.
-  set({ book: null, together: false, notice: null, held: null, asked: null, sheet: null, fingers: {}, marks: [], bookmarks: [], words: [] });
+  set({
+    book: null,
+    together: false,
+    notice: null,
+    held: null,
+    asked: null,
+    sheet: null,
+    fingers: {},
+    marks: [],
+    bookmarks: [],
+    words: [],
+  });
 }
 
 export function closePages(book: OpenBook) {
@@ -375,7 +423,9 @@ export function setZoom(zoom: number) {
 
 export function toggleBookmark(page: number) {
   const { bookmarks } = get();
-  const next = bookmarks.includes(page) ? bookmarks.filter((one) => one !== page) : [...bookmarks, page].sort((a, b) => a - b);
+  const next = bookmarks.includes(page)
+    ? bookmarks.filter((one) => one !== page)
+    : [...bookmarks, page].sort((a, b) => a - b);
   set({ bookmarks: next });
   saveSoon();
 }
@@ -393,7 +443,12 @@ export async function rememberWord(word: string, page: number, index: number) {
   const paragraph = text.paragraphs.find((one) => index >= one.from && index <= one.to);
   const from = Math.max(paragraph?.from ?? 0, index - 8);
   const to = Math.min(paragraph?.to ?? index, index + 8);
-  set({ words: [{ word, page, sentence: textBetween(text.words, from, to), at: index }, ...get().words].slice(0, 500) });
+  set({
+    words: [
+      { word, page, sentence: textBetween(text.words, from, to), at: index },
+      ...get().words,
+    ].slice(0, 500),
+  });
   saveSoon();
 }
 

@@ -8,7 +8,8 @@ import { changeLook, get, set, showNotice } from '../state.ts';
 
 export const downloadSize = 70;
 
-const voices = 'https://huggingface.co/gradium/phonon-voices/resolve/6eb682034a8b7ddf8b0cc14664975b93f1bcb403/voices';
+const voices =
+  'https://huggingface.co/gradium/phonon-voices/resolve/6eb682034a8b7ddf8b0cc14664975b93f1bcb403/voices';
 const files: Record<Speaker, string> = {
   woman: 'vjFyp2BcCyTlUmYb',
   man: 'JOW0vchyswkQUMDS',
@@ -17,7 +18,9 @@ const files: Record<Speaker, string> = {
 
 /** Phones with little memory would close the whole room. */
 export const canBeNatural = () =>
-  'WebAssembly' in window && 'caches' in window && ((navigator as { deviceMemory?: number }).deviceMemory ?? 4) >= 4;
+  'WebAssembly' in window &&
+  'caches' in window &&
+  ((navigator as { deviceMemory?: number }).deviceMemory ?? 4) >= 4;
 
 type Kit = typeof import('phonon-tts');
 let kit: Kit | null = null;
@@ -36,7 +39,8 @@ export async function lookForNatural() {
   }
   const store = await caches.open('phonon-tts-v1').catch(() => null);
   const kept = (await store?.keys()) ?? [];
-  if (kept.some(({ url }) => url.endsWith('model.q8.gguf')) && get().natural === 'no') set({ natural: 'kept' });
+  if (kept.some(({ url }) => url.endsWith('model.q8.gguf')) && get().natural === 'no')
+    set({ natural: 'kept' });
 }
 
 export function loadNatural(): Promise<void> {
@@ -48,7 +52,9 @@ export function loadNatural(): Promise<void> {
 async function load() {
   set({ natural: 'loading', naturalShare: 0 });
   try {
-    kit ??= (await import(/* @vite-ignore */ new URL('phonon/index.js', document.baseURI).href)) as Kit;
+    kit ??= (await import(
+      /* @vite-ignore */ new URL('phonon/index.js', document.baseURI).href
+    )) as Kit;
     engine = await kit.PhononTTS.load({
       lang: 'en',
       voices: [],
@@ -79,7 +85,13 @@ export function letNaturalGo() {
 
 // ---- Making the sound of a sentence ----
 
-type Sound = { text: string; speaker: Speaker; stop: AbortController; isMade: boolean; wav: Promise<Blob> };
+type Sound = {
+  text: string;
+  speaker: Speaker;
+  stop: AbortController;
+  isMade: boolean;
+  wav: Promise<Blob>;
+};
 let sounds: Sound[] = [];
 let hasSpoken = false;
 /** How many sentences in a row took longer to make than to say. */
@@ -88,7 +100,8 @@ let slowCount = 0;
 async function make(text: string, speaker: Speaker, signal: AbortSignal): Promise<Blob> {
   const tts = engine!;
   if (!hasSpoken) saveSetting(testKey, '1');
-  if (!tts.voices.includes(speaker)) await tts.addVoice(speaker, `${voices}/${files[speaker]}.safetensors`);
+  if (!tts.voices.includes(speaker))
+    await tts.addVoice(speaker, `${voices}/${files[speaker]}.safetensors`);
   const stream = tts.stream(toSpoken(text), { voice: speaker, signal });
   const pieces: Float32Array[] = [];
   for await (const piece of stream) pieces.push(piece);
@@ -106,7 +119,13 @@ async function make(text: string, speaker: Speaker, signal: AbortSignal): Promis
 
 function start(text: string, speaker: Speaker): Sound {
   const stop = new AbortController();
-  const sound: Sound = { text, speaker, stop, isMade: false, wav: make(text, speaker, stop.signal) };
+  const sound: Sound = {
+    text,
+    speaker,
+    stop,
+    isMade: false,
+    wav: make(text, speaker, stop.signal),
+  };
   sound.wav.then(
     () => (sound.isMade = true),
     () => (sounds = sounds.filter((one) => one !== sound)),
@@ -114,7 +133,8 @@ function start(text: string, speaker: Speaker): Sound {
   return sound;
 }
 
-const find = (text: string, speaker: Speaker) => sounds.find((one) => one.text === text && one.speaker === speaker);
+const find = (text: string, speaker: Speaker) =>
+  sounds.find((one) => one.text === text && one.speaker === speaker);
 
 /** The sound of what is said now. Everything else that is still being made can wait. */
 export function soundOf(text: string, speaker: Speaker): Promise<Blob> {
@@ -135,13 +155,22 @@ const isRoman = /^(?=[IVXLC])(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/;
 
 function readRoman(letters: string): string {
   const values = [...letters].map((letter) => digits[letter]);
-  return String(values.reduce((sum, value, at) => (value < (values[at + 1] ?? 0) ? sum - value : sum + value), 0));
+  return String(
+    values.reduce(
+      (sum, value, at) => (value < (values[at + 1] ?? 0) ? sum - value : sum + value),
+      0,
+    ),
+  );
 }
 
 /** "CHAPTER II." and "II. THE RED-HEADED LEAGUE" have numbers in them, and no letters to spell. */
 export function toSpoken(text: string): string {
-  const read = (all: string, before: string, letters: string) => (isRoman.test(letters) ? before + readRoman(letters) : all);
+  const read = (all: string, before: string, letters: string) =>
+    isRoman.test(letters) ? before + readRoman(letters) : all;
   return text
-    .replace(/\b((?:CHAPTER|Chapter|PART|Part|BOOK|Book|VOLUME|Volume|ACT|Act|SCENE|Scene)\s+)([IVXLC]+)(?=[.,:;—)]|\s*$|\s+\p{Lu})/gu, read)
+    .replace(
+      /\b((?:CHAPTER|Chapter|PART|Part|BOOK|Book|VOLUME|Volume|ACT|Act|SCENE|Scene)\s+)([IVXLC]+)(?=[.,:;—)]|\s*$|\s+\p{Lu})/gu,
+      read,
+    )
     .replace(/^()([IVXLC]+)(?=\.\s+\p{Lu}{2})/u, read);
 }
