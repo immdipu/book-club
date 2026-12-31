@@ -1,13 +1,13 @@
 import { FileUp, X } from 'lucide-react';
-import { useEffect, type ReactNode } from 'react';
+import { type ReactNode, useEffect } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
 import { openFile, openFree, openSaved } from '../book/openBook.ts';
-import { forgetBook } from '../book/shelf.ts';
+import { removeFromShelf } from '../book/shelf.ts';
 import type { SavedBook } from '../book/storage.ts';
 import { loadPdfJs } from '../pdf/pdf.ts';
 import { joinTable, startReading } from '../room/opening.ts';
-import { canJoin, companions } from '../room/permissions.ts';
+import { canJoin, otherReaders } from '../room/permissions.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 
@@ -16,7 +16,7 @@ export function Home() {
   const canKeepBooks = useApp((state) => state.canKeepBooks);
   const people = useApp((state) => state.people);
   const ink = useApp((state) => state.ink);
-  const isRoomReading = useApp((state) => canJoin(state) && companions(state).length > 0);
+  const isRoomReading = useApp((state) => canJoin(state) && otherReaders(state).length > 0);
 
   // Load pdf.js early, so a book opens fast. With others in the room it waits, because the pages they are reading
   // may still be loading.
@@ -72,7 +72,7 @@ export function Home() {
               className="book"
               onClick={() => void startReading((signal) => openFree(book.id, signal))}
             >
-              <Cover src={freeBookCover(book.id)} title={book.title} cloth={book.cloth} />
+              <Cover src={freeBookCover(book.id)} title={book.title} coverColor={book.coverColor} />
               <span className="book-title">{book.title}</span>
               <span className="book-note">{book.level}</span>
             </button>
@@ -116,7 +116,7 @@ export function PdfPicker() {
 
 function NowReading() {
   const book = useApp((state) => state.table?.book);
-  const readers = useApp(useShallow(companions));
+  const readers = useApp(useShallow(otherReaders));
   return (
     <button className="now-reading" onClick={() => void joinTable()}>
       <span className="faces">
@@ -146,15 +146,15 @@ function Cover({
   src,
   title,
   progress,
-  cloth,
+  coverColor,
 }: {
   src: string;
   title: string;
   progress?: number;
-  cloth?: string;
+  coverColor?: string;
 }) {
   return (
-    <span className="cover" style={{ background: cloth }}>
+    <span className="cover" style={{ background: coverColor }}>
       {src ? (
         <img src={src} alt="" loading="lazy" draggable={false} />
       ) : (
@@ -186,7 +186,7 @@ function SavedCover({ book }: { book: SavedBook }) {
       <button
         className="book-remove"
         aria-label={`Remove ${book.title} from this device`}
-        onClick={() => forgetBook(book)}
+        onClick={() => removeFromShelf(book)}
       >
         <X size={16} aria-hidden="true" />
       </button>

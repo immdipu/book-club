@@ -4,10 +4,10 @@ import { leaveBook } from '../room/leaving.ts';
 import { set, type Sheet, useApp } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { phoneFrame, useMedia } from '../ui/useMedia.ts';
-import { VoiceButton } from '../voice/VoiceButton.tsx';
+import { VoiceButton } from '../voice/VoiceControls.tsx';
 
 const toggleSheet = (sheet: Sheet) =>
-  set((state) => ({ sheet: state.sheet === sheet ? null : sheet, asked: null, held: null }));
+  set((state) => ({ sheet: state.sheet === sheet ? null : sheet, openWord: null, held: null }));
 
 export function TopBar({ children }: { children: ReactNode }) {
   const title = useApp((state) => state.book?.title);

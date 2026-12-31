@@ -1,5 +1,5 @@
 import { ChevronDown, Highlighter, Volume2, X } from 'lucide-react';
-import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
+import { type CSSProperties, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { rememberWord } from '../book/currentBook.ts';
 import { isCutByLineEnd, type PageText, textBetween, wholeWord } from '../pdf/pageText.ts';
 import { emojiOf } from '../reader/moods.ts';
@@ -94,15 +94,15 @@ function usePlace(page: number, index: number) {
 type Answer = Entry | 'none' | 'offline' | null;
 
 export function WordCard() {
-  const asked = useApp((state) => state.asked);
+  const openWord = useApp((state) => state.openWord);
   const book = useApp((state) => state.book);
-  if (!asked || !book) return null;
+  if (!openWord || !book) return null;
   return (
     <AskedWord
-      key={`${asked.page}-${asked.word}`}
+      key={`${openWord.page}-${openWord.word}`}
       book={book}
-      page={asked.page}
-      index={asked.word}
+      page={openWord.page}
+      index={openWord.word}
     />
   );
 }
@@ -173,7 +173,7 @@ function WordMeaning({
           </button>
         )}
         {isCompact && <HighlightButton page={page} index={index} text={text} isSmall />}
-        <button className="icon close" aria-label="Close" onClick={() => set({ asked: null })}>
+        <button className="icon close" aria-label="Close" onClick={() => set({ openWord: null })}>
           <X size={18} aria-hidden="true" />
         </button>
       </header>
@@ -287,7 +287,7 @@ function HighlightButton({
   if (ownMark) {
     const remove = () => {
       removeMark(ownMark.id);
-      set({ asked: null });
+      set({ openWord: null });
     };
     const label = ownMark.mood ? `Remove ${emojiOf(ownMark.mood)}` : 'Remove highlight';
     if (isSmall) {
@@ -318,7 +318,7 @@ function HighlightButton({
   const highlight = () => {
     const to = isCutByLineEnd(text.words, index) ? index + 1 : index;
     addMark(page, index, to, textBetween(text.words, index, to));
-    set({ asked: null });
+    set({ openWord: null });
     // This puts the person's face beside the words, so the others see who highlighted them.
     showFinger({ page, from: index, to, done: true });
   };

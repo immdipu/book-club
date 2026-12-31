@@ -6,8 +6,7 @@ import type { Speaker } from '../room/messages.ts';
 import { readSetting, saveSetting } from '../settings.ts';
 import { changeLook, get, set, showNotice } from '../state.ts';
 
-/** In MB. */
-export const downloadSize = 70;
+export const voiceMegabytes = 70;
 
 const voicesUrl =
   'https://huggingface.co/gradium/phonon-voices/resolve/6eb682034a8b7ddf8b0cc14664975b93f1bcb403/voices';
@@ -100,11 +99,11 @@ let slowCount = 0;
 
 async function makeWav(text: string, speaker: Speaker, signal: AbortSignal): Promise<Blob> {
   const tts = engine!;
-  if (!hasSpoken) saveSetting(testKey, '1');
   if (!tts.voices.includes(speaker)) {
     await tts.addVoice(speaker, `${voicesUrl}/${voiceFiles[speaker]}.safetensors`);
   }
-  const stream = tts.stream(toSpoken(text), { voice: speaker, signal });
+  if (!hasSpoken) saveSetting(testKey, '1');
+  const stream = tts.stream(readRomanNumbers(text), { voice: speaker, signal });
   const chunks: Float32Array[] = [];
   for await (const chunk of stream) chunks.push(chunk);
   const { totalMs = 0, samples = 0 } = await stream.done;
@@ -174,7 +173,7 @@ function readRoman(letters: string): number {
 }
 
 /** Turns the Roman numbers of headings, like "CHAPTER II." and "II. THE RED-HEADED LEAGUE", into digits. */
-export function toSpoken(text: string): string {
+export function readRomanNumbers(text: string): string {
   const toDigits = (match: string, before: string, letters: string) =>
     romanNumber.test(letters) ? `${before}${readRoman(letters)}` : match;
   return text

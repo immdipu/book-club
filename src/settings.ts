@@ -22,13 +22,15 @@ export function saveSetting(name: string, value: string) {
   }
   // Safari clears localStorage in iframes, so keep a copy in Cache Storage.
   clearTimeout(copyTimer);
-  copyTimer = setTimeout(async () => {
-    const entries = settingNames
-      .map((name) => [name, readSetting(name)])
-      .filter(([, value]) => value !== null);
-    const store = await openStore();
-    await store.put(settingsAddress, asResponse(Object.fromEntries(entries)));
-  }, 400);
+  copyTimer = setTimeout(() => copySettings().catch(() => {}), 400);
+}
+
+async function copySettings() {
+  const entries = settingNames
+    .map((name) => [name, readSetting(name)])
+    .filter(([, value]) => value !== null);
+  const store = await openStore();
+  await store.put(settingsAddress, asResponse(Object.fromEntries(entries)));
 }
 
 /** Restores the settings from the copy if localStorage was cleared. Returns true if there was a copy. */

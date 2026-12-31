@@ -63,7 +63,7 @@ export class PageSender {
     this.send = send;
   }
 
-  asked(from: string, want: Want) {
+  receiveWant(from: string, want: Want) {
     const now = performance.now();
     let follower = this.followers.get(from);
     const starts = (follower?.starts ?? []).filter((at) => now - at < 20_000);
@@ -241,7 +241,7 @@ export class RemotePages {
     this.book = book;
     this.ask = ask;
     this.retryTimer = setInterval(() => {
-      const isMissing = this.watched.some((page) => !this.has(page));
+      const isMissing = this.watched.some((page) => !this.hasPicture(page));
       if (isMissing && performance.now() - this.lastReportAt > answerTimeout) this.report(true);
     }, 2000);
   }
@@ -264,7 +264,7 @@ export class RemotePages {
   /** Starts over, because the person with the PDF has just come back. */
   askNow() {
     for (const page of this.watched) {
-      if (!this.has(page)) this.entry(page).parts = [];
+      if (!this.hasPicture(page)) this.entry(page).parts = [];
     }
     if (this.watched.length > 0) this.report(true);
   }
@@ -287,13 +287,11 @@ export class RemotePages {
     return this.entry(page).picture.promise;
   }
 
-  /** The words of this page have arrived. */
-  knows(page: number): boolean {
+  hasText(page: number): boolean {
     return this.pages.get(page)?.text.isSettled ?? false;
   }
 
-  /** The picture of this page has arrived. */
-  has(page: number): boolean {
+  hasPicture(page: number): boolean {
     return this.pages.get(page)?.picture.isSettled ?? false;
   }
 

@@ -4,8 +4,8 @@ import type { Chapter, Pdf } from './pdf/pdf.ts';
 import type { Person } from './room/free4talk.ts';
 import type {
   Finger,
-  Presence,
   Mark,
+  Presence,
   Question,
   Quiz,
   Speaker,
@@ -101,7 +101,7 @@ export type State = {
   /** The sentence being read aloud. */
   voice: Voice | null;
   /** True on the device that moves everyone to the next sentence. */
-  leadsVoice: boolean;
+  isLeadingVoice: boolean;
   isMuted: boolean;
   /** Browsers block sound until the first tap. */
   hasTapped: boolean;
@@ -110,29 +110,29 @@ export type State = {
   /** Download progress, 0 to 100. */
   humanVoiceProgress: number;
   /** True while the question about downloading the voice is open. */
-  asksForHumanVoice: boolean;
+  isAskingForHumanVoice: boolean;
 
   // The word quiz
   quiz: Quiz | null;
   /** True on the device that asks the questions and keeps the score. */
-  leadsQuiz: boolean;
+  isLeadingQuiz: boolean;
   /** Each person's choice in the current question. Null means they are not playing. */
   answered: Record<string, number | null>;
   /** Questions of this quiz that this person did not get right. */
   missed: Question[];
   /** Id of the quiz this person closed. */
-  closedQuiz: string | null;
+  closedQuizId: string | null;
 
   // The screen
   look: Look;
-  barsShown: boolean;
+  areBarsShown: boolean;
   sheet: Sheet;
   /** The words selected with the highlighter. `done` is false while the finger is still down. */
   held: (Place & { done: boolean }) | null;
   /** Words opened from a list, outlined for a moment. */
   found: Place | null;
   /** The word whose meaning is open. */
-  asked: { page: number; word: number } | null;
+  openWord: { page: number; word: number } | null;
   notice: Notice | null;
   passwordQuestion: PasswordQuestion | null;
   swapQuestion: SwapQuestion | null;
@@ -184,23 +184,23 @@ export const useApp = create<State>()(() => ({
   words: [],
   fingers: {},
   voice: null,
-  leadsVoice: false,
+  isLeadingVoice: false,
   isMuted: false,
   hasTapped: false,
   humanVoice: 'no',
   humanVoiceProgress: 0,
-  asksForHumanVoice: false,
+  isAskingForHumanVoice: false,
   quiz: null,
-  leadsQuiz: false,
+  isLeadingQuiz: false,
   answered: {},
   missed: [],
-  closedQuiz: null,
+  closedQuizId: null,
   look: readLook(),
-  barsShown: true,
+  areBarsShown: true,
   sheet: null,
   held: null,
   found: null,
-  asked: null,
+  openWord: null,
   notice: null,
   passwordQuestion: null,
   swapQuestion: null,

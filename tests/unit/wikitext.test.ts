@@ -3,11 +3,11 @@ import { test } from 'node:test';
 import {
   baseWord,
   cleanWord,
-  harmlessFirst,
   plainText,
   readSimpleEntry,
   readTranslations,
   simplerForms,
+  sortOutRudeMeanings,
 } from '../../src/words/wikitext.ts';
 
 test('wiki markup becomes plain words', () => {
@@ -107,7 +107,7 @@ test('words keep the vowel signs of Hindi and Thai, and lose those of Arabic, as
 });
 
 test('the harmless meaning of an old word stands alone', () => {
-  const read = (page: string) => harmlessFirst(readSimpleEntry(page).meanings);
+  const read = (page: string) => sortOutRudeMeanings(readSimpleEntry(page).meanings);
   const textOf = (page: string) => read(page).map((meaning) => meaning.text);
   // From the real entries for "cock", "faggot", "gay" and "ejaculate".
   const cock =
@@ -131,7 +131,7 @@ test('the harmless meaning of an old word stands alone', () => {
     "== Noun ==\n# A '''nut''' is a kind of [[seed]].\n== Verb ==\n# {{intransitive}} {{vulgar}} {{slang}} If a man '''nuts''', he ejaculates.";
   assert.deepEqual(textOf(nut), ['A nut is a kind of seed.'], 'also when the rude one is a verb');
   const body = 'If you ejaculate, you eject semen from your penis.';
-  const both = harmlessFirst([
+  const both = sortOutRudeMeanings([
     { kind: 'Verb', text: body },
     { kind: 'Verb', text: 'To say abruptly.' },
   ]);

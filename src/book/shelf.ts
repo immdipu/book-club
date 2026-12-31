@@ -1,17 +1,17 @@
+import { restoreSettings } from '../settings.ts';
+import { get, type OpenBook, readLook, set, showNotice, undoTime } from '../state.ts';
 import { toBase64 } from './base64.ts';
 import { freeBookCover } from './freeBooks.ts';
 import {
-  requestPersistentStorage,
   listBooks,
   newestFirst,
   readBook,
   removeBook,
+  requestPersistentStorage,
   saveBook,
   type SavedBook,
   saveFile,
 } from './storage.ts';
-import { restoreSettings } from '../settings.ts';
-import { get, type OpenBook, readLook, set, showNotice, undoTime } from '../state.ts';
 
 let shelf: Promise<void> | null = null;
 
@@ -28,7 +28,7 @@ export function readShelf(): Promise<void> {
   return shelf;
 }
 
-export const booksWithout = (key: string) => get().library.filter((book) => book.key !== key);
+export const libraryWithout = (key: string) => get().library.filter((book) => book.key !== key);
 
 /** The app may also be open in another tab. Returns the book if that tab saved it after `knownSince`. */
 async function savedElsewhere(key: string, knownSince: number): Promise<SavedBook | null> {
@@ -40,12 +40,12 @@ export async function refreshFromShelf(key: string) {
   await readShelf();
   const known = get().library.find((book) => book.key === key);
   const newer = await savedElsewhere(key, known?.openedAt ?? 0);
-  if (newer) set({ library: newestFirst([...booksWithout(key), newer]) });
+  if (newer) set({ library: newestFirst([...libraryWithout(key), newer]) });
 }
 
 /** Takes a book off the shelf and deletes it once the time to undo is over. */
-export function forgetBook(book: SavedBook) {
-  set({ library: booksWithout(book.key) });
+export function removeFromShelf(book: SavedBook) {
+  set({ library: libraryWithout(book.key) });
   // Saved at once, so the book stays away even if the app closes before it is deleted.
   saveBook({ ...book, isRemoved: true }).catch(() => {});
   const timer = setTimeout(() => {
@@ -55,12 +55,12 @@ export function forgetBook(book: SavedBook) {
   }, undoTime);
   showNotice(`“${book.title}” was removed.`, undefined, () => {
     clearTimeout(timer);
-    set({ library: newestFirst([...booksWithout(book.key), book]) });
+    set({ library: newestFirst([...libraryWithout(book.key), book]) });
     saveBook(book).catch(() => {});
   });
 }
 
-export async function keep(book: OpenBook, file: Blob) {
+export async function keepBook(book: OpenBook, file: Blob) {
   try {
     await saveFile(book.key, file);
     await rememberBook(book, { isNew: true });
@@ -84,7 +84,6 @@ export async function addCover(book: OpenBook) {
   }
 }
 
-/** Saves the current page, highlights and words of a book. */
 async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) {
   const state = get();
   if (book.pages.kind !== 'here') return;
@@ -112,7 +111,7 @@ async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) 
     record.words = state.words;
     record.zoom = state.look.zoom;
   }
-  set({ library: [record, ...booksWithout(book.key)] });
+  set({ library: [record, ...libraryWithout(book.key)] });
   const newer = await savedElsewhere(book.key, saved?.openedAt ?? 0);
   if (newer) mergeInto(record, newer, book);
   await saveBook(record);

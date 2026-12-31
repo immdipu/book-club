@@ -14,8 +14,9 @@ export function usePageText(book: OpenBook, page: number): PageText | null {
         if (isCurrent) setText(loaded);
       },
       () => {
-        if (isCurrent)
+        if (isCurrent) {
           setText({ width: book.width, height: book.height, words: [], paragraphs: [] });
+        }
       },
     );
     return () => {

@@ -14,9 +14,9 @@ import { isHandUp, isOffering, isSelfBlocked } from './permissions.ts';
 export const newId = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
 
 /** Used until Free4Talk has sent the real id. */
-export const noName = 'me';
+export const temporaryId = 'me';
 
-export const myId = () => get().me?.id ?? noName;
+export const myId = () => get().me?.id ?? temporaryId;
 
 export const otherIds = () => {
   const { me, people } = get();
@@ -78,7 +78,7 @@ export function startTurn(by: string) {
 }
 
 /** No real room gets this far. A higher number comes from someone who wants to block all further turns. */
-export const spoiledTurn = 1e14;
+export const maxRealTurn = 1e14;
 
 export function setTable(change: Partial<Table>) {
   if (isSelfBlocked(get())) return;
@@ -96,7 +96,7 @@ export function setTable(change: Partial<Table>) {
   const step = change.book === undefined ? 1 : 2;
   let turn = current.turn + step;
   // Continue far away from a spoiled number. The others see the big jump and take the host's table.
-  if (turn > spoiledTurn) turn = Math.floor(Math.random() * 1e13);
+  if (turn > maxRealTurn) turn = Math.floor(Math.random() * 1e13);
   const next: Table = { ...current, ...change, turn };
   set({ table: next });
   broadcast({ type: 'table', table: next });

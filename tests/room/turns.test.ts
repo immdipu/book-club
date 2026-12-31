@@ -41,7 +41,8 @@ describe('taking turns', { concurrency: 5 }, () => {
     await room.leave('priya');
     await room.join('priya');
     await room.of('priya').getByRole('button', { name: 'Waiting' }).waitFor();
-    await room.page.waitForTimeout(300);
+    // The button waits 0.7 seconds after the queue has changed (useSettled).
+    await room.page.waitForTimeout(1000);
     await room.of('ana').getByRole('button', { name: 'Pass the turn' }).click();
     await room.of('priya').locator('.turn-bar.mine').waitFor();
     // The turn moves on in the same order when the reader goes to the shelf.

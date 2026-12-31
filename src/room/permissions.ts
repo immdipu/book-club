@@ -6,7 +6,7 @@ import type { Table } from './messages.ts';
 const isInRoom = ({ people }: State, id: string) => people.some((person) => person.id === id);
 
 /** Everybody else who has the room's book open. */
-export function companions({ table, people, others, me }: State): string[] {
+export function otherReaders({ table, people, others, me }: State): string[] {
   const bookId = table?.book?.id;
   if (!bookId) return [];
   return people
@@ -17,7 +17,7 @@ export function companions({ table, people, others, me }: State): string[] {
 /** Everybody who has the room's book open, this person included. */
 function readersOf(state: State): string[] {
   const { table, me, together } = state;
-  return table?.book && together && me ? [...companions(state), me.id] : companions(state);
+  return table?.book && together && me ? [...otherReaders(state), me.id] : otherReaders(state);
 }
 
 /** Counts people as reading until they have answered the newest table. */
@@ -115,8 +115,9 @@ export function canChangeBook(state: State, id = state.me?.id): boolean {
   if (id === undefined) return true;
   if (isBlocked(state, id)) return false;
   if (isInCharge(state, id)) return true;
-  const isOnlyReader = readersOf(state).every((reader) => reader === id);
-  if (isOnlyReader) return true;
+  // Nobody else loses anything.
+  const othersRead = readersOf(state).some((reader) => reader !== id);
+  if (!othersRead) return true;
   const decider = deciderOf(state);
   if (decider === null || decider === id) return true;
   // The owner of the PDF has left, so nobody can go on with it. Only someone in charge has to be asked.
@@ -160,6 +161,6 @@ export function othersNeedMyPages(state: State): boolean {
     together &&
     table?.holder === me?.id &&
     table?.book?.free === null &&
-    companions(state).length > 0
+    otherReaders(state).length > 0
   );
 }

@@ -1,4 +1,4 @@
-import { isRightToLeft, middle, type Paragraph, type Word } from './pageText.ts';
+import { isRightToLeft, median, type Paragraph, type Word } from './pageText.ts';
 
 type Line = { from: number; to: number; left: number; right: number; top: number; height: number };
 
@@ -10,9 +10,9 @@ const looksLikeStart = /^[^\p{L}]*\p{Lu}|^[\p{N}–—-]|^\(?\p{L}[.)]/u;
 export function findParagraphs(words: Word[], width: number, height: number): Paragraph[] {
   const lines = findLines(words, width, height);
   if (lines.length === 0) return [];
-  const bodyHeight = middle(lines.map((line) => line.height));
+  const bodyHeight = median(lines.map((line) => line.height));
   const gaps = lines.slice(1).map((line, index) => line.top - lines[index].top);
-  const usualGap = middle(gaps.filter((gap) => gap > 0)) || bodyHeight * 1.4;
+  const usualGap = median(gaps.filter((gap) => gap > 0)) || bodyHeight * 1.4;
 
   const paragraphs: Paragraph[] = [];
   let current: Paragraph | null = null;

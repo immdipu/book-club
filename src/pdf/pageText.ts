@@ -82,14 +82,14 @@ export function isReadable(text: PageText): boolean {
   return text.words.length > 0 && brokenCount <= text.words.length * 0.15;
 }
 
-export function middle(numbers: number[]): number {
+export function median(numbers: number[]): number {
   const sorted = [...numbers].sort((a, b) => a - b);
   return sorted[Math.floor(sorted.length / 2)] ?? 0;
 }
 
 /** The usual size of the letters, as a fraction of the page height. */
 export const letterSize = (text: PageText) =>
-  middle(text.words.map((word) => word.h)) / boxPerLetter;
+  median(text.words.map((word) => word.h)) / boxPerLetter;
 
 /** True when a word was cut in two at the end of a line, like "won-" + "derful". */
 export function isCutByLineEnd(words: Word[], index: number): boolean {
@@ -103,8 +103,9 @@ export function isCutByLineEnd(words: Word[], index: number): boolean {
 export function wholeWord(words: Word[], index: number): string {
   const text = words[index]?.text ?? '';
   if (isCutByLineEnd(words, index)) return text.slice(0, -1) + words[index + 1].text;
-  if (index > 0 && isCutByLineEnd(words, index - 1))
+  if (index > 0 && isCutByLineEnd(words, index - 1)) {
     return words[index - 1].text.slice(0, -1) + text;
+  }
   return text;
 }
 

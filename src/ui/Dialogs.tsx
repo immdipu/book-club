@@ -1,8 +1,8 @@
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
+import { type ReactNode, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { stopOpening } from '../room/opening.ts';
 import { get, set, useApp } from '../state.ts';
 
-export function Card({
+export function Dialog({
   title,
   onClose,
   children,
@@ -78,7 +78,7 @@ export function PasswordCard() {
   };
 
   return (
-    <Card title="This PDF is locked" onClose={cancel}>
+    <Dialog title="This PDF is locked" onClose={cancel}>
       <p>
         {question.wrong
           ? 'That password didn’t work. Try again.'
@@ -103,7 +103,7 @@ export function PasswordCard() {
           Open
         </button>
       </div>
-    </Card>
+    </Dialog>
   );
 }
 
@@ -115,7 +115,7 @@ export function SwapCard() {
   if (!question) return null;
   const current = shorten(question.current);
   return (
-    <Card title={`Open ${shorten(question.title)}?`} onClose={() => question.answer(null)}>
+    <Dialog title={`Open ${shorten(question.title)}?`} onClose={() => question.answer(null)}>
       <p>
         The room is reading {current} now.
         {!question.canReadAlone &&
@@ -147,7 +147,7 @@ export function SwapCard() {
           Cancel
         </button>
       </div>
-    </Card>
+    </Dialog>
   );
 }
 
@@ -156,7 +156,7 @@ export function StopCard() {
   if (!stop) return null;
   const close = () => set({ stopQuestion: null });
   return (
-    <Card title="Stop the book for everyone?" onClose={close}>
+    <Dialog title="Stop the book for everyone?" onClose={close}>
       <p>This PDF is on your device, so the others can’t read on without you.</p>
       <div className="question-choices">
         <button className="primary" onClick={close}>
@@ -172,6 +172,6 @@ export function StopCard() {
           Stop for everyone
         </button>
       </div>
-    </Card>
+    </Dialog>
   );
 }

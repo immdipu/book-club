@@ -5,7 +5,7 @@ import { watchPages } from '../room/sharedPages.ts';
 import { turnTo } from '../room/turns.ts';
 import { get, set, type Sheet, useApp } from '../state.ts';
 import { lowFrame, oneRowFrame, useMedia } from '../ui/useMedia.ts';
-import { TapToHear, VoiceOffer, VoiceQuestion } from '../voice/VoiceButton.tsx';
+import { TapToHear, VoiceOffer, VoiceQuestion } from '../voice/VoiceControls.tsx';
 import { WordCard } from '../words/WordCard.tsx';
 import { ContentsSheet } from './ContentsSheet.tsx';
 import { HeldBar } from './HeldBar.tsx';
@@ -19,7 +19,7 @@ import { TopBar } from './TopBar.tsx';
 import { hasTurnBar, SmallTurnBar, TurnBar } from './TurnBar.tsx';
 
 export function Reader() {
-  const barsShown = useApp((state) => state.barsShown);
+  const areBarsShown = useApp((state) => state.areBarsShown);
   const sheet = useApp((state) => state.sheet);
   const minimized = useApp((state) => state.minimized);
   const view = useApp((state) => state.look.view);
@@ -32,7 +32,7 @@ export function Reader() {
 
   return (
     <div
-      className={`reader ${barsShown && !minimized ? 'bars-on' : 'bars-off'} view-${view} ${hasTurns ? 'with-turns' : ''}`}
+      className={`reader ${areBarsShown && !minimized ? '' : 'bars-off'} view-${view} ${hasTurns ? 'with-turns' : ''}`}
     >
       <Pages />
       <p className="for-screen-readers" role="status">
@@ -90,7 +90,7 @@ function Tools({ sheet }: { sheet: Sheet }) {
 function useKeys() {
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
-      const { page, book, sheet, asked, held } = get();
+      const { page, book, sheet, openWord, held } = get();
       if (!book || event.metaKey || event.ctrlKey || event.altKey) return;
       // The page behind the quiz must not move.
       if (isQuizOpen(get())) {
@@ -98,7 +98,7 @@ function useKeys() {
         return;
       }
       if (event.key === 'Escape') {
-        if (sheet || asked || held) set({ sheet: null, asked: null, held: null });
+        if (sheet || openWord || held) set({ sheet: null, openWord: null, held: null });
         return;
       }
       const target = event.target as HTMLElement;

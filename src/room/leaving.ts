@@ -4,9 +4,9 @@ import { joinTable, joinWith, leaveTable, putOnTable } from './opening.ts';
 import {
   canChangeBook,
   canJoin,
-  companions,
   isMyTurn,
   isSelfBlocked,
+  otherReaders,
   othersNeedMyPages,
 } from './permissions.ts';
 import { sendPresence, setTable } from './table.ts';
@@ -17,7 +17,6 @@ function askBeforeStopping(stop: () => void) {
   else stop();
 }
 
-/** Goes back to the start screen. */
 export function leaveBook() {
   askBeforeStopping(() => {
     leaveTable();
@@ -56,7 +55,7 @@ export function readTogether() {
   const { book, table } = state;
   if (book?.pages.kind !== 'here') return;
   set({ notice: null });
-  if (companions(state).length === 0 || !canJoin(state)) {
+  if (otherReaders(state).length === 0 || !canJoin(state)) {
     if (canChangeBook(state)) putOnTable(book);
     else if (!isSelfBlocked(state)) set({ offer: book.key });
   } else if (table?.book?.key === book.key) {

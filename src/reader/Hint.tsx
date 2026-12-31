@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { isReadable, letterSize, type PageText } from '../pdf/pageText.ts';
 import { QuizTip } from '../quiz/QuizCard.tsx';
 import { canStartQuiz } from '../quiz/quiz.ts';
-import { companions, isMyTurn } from '../room/permissions.ts';
+import { isMyTurn, otherReaders } from '../room/permissions.ts';
 import { readSetting, saveSetting } from '../settings.ts';
 import { changeLook, useApp } from '../state.ts';
 import { canStartVoice } from '../voice/listening.ts';
@@ -21,16 +21,16 @@ const smallLetterSize = 10;
 export function Hint() {
   const book = useApp((state) => state.book)!;
   const page = useApp((state) => state.page);
-  const isWordOpen = useApp((state) => state.asked !== null);
+  const isWordOpen = useApp((state) => state.openWord !== null);
   const hasHeldWords = useApp((state) => state.held !== null);
   const isBusy = useApp(
     (state) =>
       state.sheet !== null || state.notice !== null || state.voice !== null || state.quiz !== null,
   );
-  const isTogether = useApp((state) => state.together && companions(state).length > 0);
+  const isTogether = useApp((state) => state.together && otherReaders(state).length > 0);
   const isLed = useApp((state) => state.following && !isMyTurn(state)) && isTogether;
   const canListen = useApp(canStartVoice) && canSpeak();
-  const isListening = useApp((state) => state.leadsVoice);
+  const isListening = useApp((state) => state.isLeadingVoice);
   const text = usePageText(book, page);
   const hasSmallLetters = useSmallLetters(text);
   const isZoomedOut = useApp((state) => state.look.zoom < 1);

@@ -28,11 +28,11 @@ export function stopSending() {
 }
 
 export function receiveWant(from: string, want: Want) {
-  sender?.asked(from, want);
+  sender?.receiveWant(from, want);
 }
 
 /** Makes a book out of the pages that the holder sends. */
-export function sentBook(shared: SharedBook): OpenBook {
+export function createSentBook(shared: SharedBook): OpenBook {
   const remote = new RemotePages(shared.id, (message) => {
     const holder = get().table?.holder;
     if (holder) sendToRoom([holder], message);

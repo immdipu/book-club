@@ -170,7 +170,7 @@ function readBook(value: unknown): SharedBook | null {
   if (!isObject(value)) return null;
   const { id, key, title, pageCount, width, height, free, chapters } = value;
   if (!isId(id) || !isText(key, 200) || !isText(title, maxTitleLength)) return null;
-  if (!isPage(pageCount) || pageCount === 0) return null;
+  if (!isCount(pageCount, maxPages) || pageCount === 0) return null;
   if (!isSize(width) || !isSize(height)) return null;
   if (free !== null && !isText(free, 40)) return null;
   return { id, key, title, pageCount, width, height, free, chapters: readChapters(chapters) };

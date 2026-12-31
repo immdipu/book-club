@@ -1,10 +1,9 @@
 import { Hand, X } from 'lucide-react';
 import { leaveBook } from '../room/leaving.ts';
-import { answerOffer, openMyOffer, takeBackOffer } from '../room/offers.ts';
+import { answerOffer, cancelOffer, openOfferedBook } from '../room/offers.ts';
 import {
   canChangeBook,
   canTakeTurn,
-  companions,
   deciderOf,
   isBookGone,
   isHandUp,
@@ -12,6 +11,7 @@ import {
   isOffering,
   isSelfBlocked,
   offersToMe,
+  otherReaders,
   readerOf,
 } from '../room/permissions.ts';
 import { goToRoom, passTo, takeTurn, toggleHand } from '../room/turns.ts';
@@ -24,7 +24,7 @@ export function hasTurnBar(state: State): boolean {
   if (!state.me) return false;
   if (offersToMe(state).length > 0) return true;
   if (!state.together) return isOffering(state);
-  return companions(state).length > 0 || isBookGone(state);
+  return otherReaders(state).length > 0 || isBookGone(state);
 }
 
 export function TurnBar() {
@@ -70,7 +70,7 @@ export function TurnBar() {
   const isAway = !following && roomPage !== page;
   const activity = isListening ? 'Listening together' : 'Reading aloud';
   return (
-    <div className={isAway ? 'turn-bar away' : 'turn-bar'}>
+    <div className="turn-bar">
       <Avatar id={reader} size={26} />
       <span className="turn-text">
         <Name id={reader} width={150} />
@@ -147,11 +147,11 @@ function MyOffer() {
         {isWaiting && <span className="turn-note">Waiting for an answer</span>}
       </span>
       {canOpen && (
-        <button className="primary" onClick={openMyOffer}>
+        <button className="primary" onClick={openOfferedBook}>
           For everyone
         </button>
       )}
-      <button className="quiet" onClick={takeBackOffer}>
+      <button className="quiet" onClick={cancelOffer}>
         Cancel
       </button>
     </div>
@@ -160,8 +160,8 @@ function MyOffer() {
 
 /** When someone has asked to read, one tap passes the turn to them. Otherwise it opens the list of people. */
 function MyTurn({ id }: { id: string }) {
-  const isListening = useApp((state) => state.leadsVoice);
-  const waiting = useApp((state) => state.hands.find((hand) => companions(state).includes(hand)));
+  const isListening = useApp((state) => state.isLeadingVoice);
+  const waiting = useApp((state) => state.hands.find((hand) => otherReaders(state).includes(hand)));
   const activity = isListening ? 'Listening together' : 'Your turn to read';
   // Someone who asks at the last moment must not get a turn that was meant for another person.
   const isReady = useSettled(waiting) === waiting && waiting !== undefined;
@@ -194,7 +194,7 @@ export function SmallTurnBar() {
     if (!hasTurnBar(state)) return null;
     if (offersToMe(state).length > 0) return 'Someone wants to open a book';
     if (!isMyTurn(state)) return null;
-    const isAsked = state.hands.some((id) => companions(state).includes(id));
+    const isAsked = state.hands.some((id) => otherReaders(state).includes(id));
     return isAsked ? 'Someone wants to read' : 'Your turn to read';
   });
   if (!message) return null;

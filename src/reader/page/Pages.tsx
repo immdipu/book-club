@@ -1,10 +1,10 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import {
+  type RefObject,
   useEffect,
   useLayoutEffect,
   useRef,
   useState,
-  type RefObject,
   type WheelEvent as ReactWheelEvent,
 } from 'react';
 import { flushSync } from 'react-dom';
@@ -16,8 +16,8 @@ import { TextPage } from './TextPage.tsx';
 
 type Size = { width: number; height: number };
 
-export const zoomLimits = { least: 0.25, most: 4 };
-export const textSizeLimits = { least: 8, most: 80, step: 2 };
+export const zoomLimits = { min: 0.25, max: 4 };
+export const textSizeLimits = { min: 8, max: 80, step: 2 };
 
 /** The scrolling element around the page on screen. */
 let currentPanel: HTMLElement | null = null;
@@ -48,7 +48,7 @@ export function changeZoom(zoom: number, x = innerWidth / 2, y = innerHeight / 2
   const panel = currentPanel;
   const paper = panel?.querySelector('.paper');
   const before = paper?.getBoundingClientRect();
-  flushSync(() => setZoom(Math.min(zoomLimits.most, Math.max(zoomLimits.least, zoom))));
+  flushSync(() => setZoom(Math.min(zoomLimits.max, Math.max(zoomLimits.min, zoom))));
   if (!panel || !paper || !before) return;
   const after = paper.getBoundingClientRect();
   panel.scrollLeft += after.left + ((x - before.left) / before.width) * after.width - x;
@@ -61,7 +61,7 @@ export function changeTextSize(size: number, y = 0) {
   const place = panel ? (panel.scrollTop + y) / panel.scrollHeight : 0;
   flushSync(() =>
     changeLook({
-      textSize: Math.min(textSizeLimits.most, Math.max(textSizeLimits.least, Math.round(size))),
+      textSize: Math.min(textSizeLimits.max, Math.max(textSizeLimits.min, Math.round(size))),
     }),
   );
   if (panel) panel.scrollTop = place * panel.scrollHeight - y;
@@ -218,8 +218,9 @@ function useStripScroll(
     // No animation for someone who flips through quickly.
     const isFlipping = performance.now() - lastTurnAt.current < 150;
     lastTurnAt.current = performance.now();
-    if (isNeighbour && !isFlipping && !wasResized && !prefersReducedMotion())
+    if (isNeighbour && !isFlipping && !wasResized && !prefersReducedMotion()) {
       slidePapers((page - shownPage) * width);
+    }
   }, [page, width]);
   useEffect(() => () => clearTimeout(restTimer.current), []);
 
@@ -404,7 +405,7 @@ function usePinch(strip: RefObject<HTMLDivElement | null>) {
       }
       // Only stretch the paper for now. It is drawn in the new size when the fingers let go.
       const smallest = 0.9 / Math.max(1, start.zoom);
-      scale = Math.min(zoomLimits.most / start.zoom, Math.max(smallest, scale));
+      scale = Math.min(zoomLimits.max / start.zoom, Math.max(smallest, scale));
       if (start.paper) start.paper.style.transform = `scale(${scale})`;
     };
 

@@ -227,6 +227,8 @@ describe('what the host decides', { concurrency: 5 }, () => {
     await blockAll();
     await room.join('ana', 'OWNER');
     await waitUntilFree();
+    // Her table needs a moment to reach everyone.
+    await room.page.waitForTimeout(1500);
     await room.leave('ana');
     // Leo's blocks ended when Ana came back, and they stay gone after she leaves.
     await room.of('minh').getByRole('button', { name: 'Ask to read' }).waitFor();

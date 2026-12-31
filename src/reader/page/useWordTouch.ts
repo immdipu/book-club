@@ -35,7 +35,7 @@ export function useWordTouch(
       const { held } = get();
       if (held && held.page === page && held.from === from && held.to === to && held.done === done)
         return;
-      set({ held: { page, from, to, done }, asked: null });
+      set({ held: { page, from, to, done }, openWord: null });
       showFinger({ page, from, to, done });
     };
 
@@ -106,21 +106,21 @@ export function useWordTouch(
         return;
       }
       if (hasMoved) return;
-      const { asked, held, barsShown, look } = get();
+      const { openWord, held, areBarsShown, look } = get();
       // A zoomed page has hardly any empty space, so taps near the top and bottom show the bars.
       const isAtEdge = event.clientY < 56 || event.clientY > innerHeight - 56;
-      const wantsBars = isAtEdge && !barsShown && look.view === 'page' && look.zoom > 1;
+      const wantsBars = isAtEdge && !areBarsShown && look.view === 'page' && look.zoom > 1;
       if (word >= 0 && !wantsBars) {
-        set({ asked: { page, word }, held: null });
+        set({ openWord: { page, word }, held: null });
         if (held) showFinger(null);
         return;
       }
-      if (asked || held) {
-        set({ asked: null, held: null });
+      if (openWord || held) {
+        set({ openWord: null, held: null });
         if (held) showFinger(null);
         return;
       }
-      set({ barsShown: !barsShown });
+      set({ areBarsShown: !areBarsShown });
     };
 
     // While highlighting, a moving finger must not scroll the page.

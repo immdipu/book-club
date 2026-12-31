@@ -1,9 +1,9 @@
 import { Headphones, Square, Volume2, VolumeX, X } from 'lucide-react';
 import { usePageText } from '../reader/page/usePageText.ts';
 import { changeLook, get, set, useApp } from '../state.ts';
-import { Card } from '../ui/Questions.tsx';
+import { Dialog } from '../ui/Dialogs.tsx';
 import { isEnglish } from '../words/languages.ts';
-import { downloadSize, loadHumanVoice } from './humanVoice.ts';
+import { loadHumanVoice, voiceMegabytes } from './humanVoice.ts';
 import {
   canHear,
   canStartVoice,
@@ -16,7 +16,7 @@ import { canSpeak } from './speech.ts';
 
 /** Starts and stops the voice for everyone. People who only listen can turn it off for themselves. */
 export function VoiceButton() {
-  const isLeading = useApp((state) => state.leadsVoice);
+  const isLeading = useApp((state) => state.isLeadingVoice);
   const canStart = useApp(canStartVoice);
   const isOn = useApp((state) => state.voice !== null);
   const isMuted = useApp((state) => state.isMuted);
@@ -80,15 +80,15 @@ export function TapToHear() {
 
 /** Comes up before the first listening. */
 export function VoiceQuestion() {
-  const isShown = useApp((state) => state.asksForHumanVoice);
+  const isShown = useApp((state) => state.isAskingForHumanVoice);
   const isLoading = useApp((state) => state.humanVoice === 'loading');
   const progress = useApp((state) => state.humanVoiceProgress);
   if (!isShown) return null;
 
-  const close = () => set({ asksForHumanVoice: false });
+  const close = () => set({ isAskingForHumanVoice: false });
   const load = async () => {
     await loadHumanVoice();
-    if (!get().asksForHumanVoice) return;
+    if (!get().isAskingForHumanVoice) return;
     close();
     if (get().humanVoice === 'ready') void startVoice();
   };
@@ -100,7 +100,7 @@ export function VoiceQuestion() {
   };
 
   return (
-    <Card
+    <Dialog
       title={isLoading ? 'Getting the voice' : 'Hear a voice that sounds human'}
       onClose={close}
     >
@@ -113,12 +113,12 @@ export function VoiceQuestion() {
             aria-label="Getting the voice"
           />
           <p>
-            {Math.round((progress * downloadSize) / 100)} of {downloadSize} MB. Next time it starts
-            right away.
+            {Math.round((progress * voiceMegabytes) / 100)} of {voiceMegabytes} MB. Next time it
+            starts right away.
           </p>
         </>
       ) : (
-        <p>It loads once, {downloadSize} MB. The book stays on your device.</p>
+        <p>It loads once, {voiceMegabytes} MB. The book stays on your device.</p>
       )}
       <div className="question-choices">
         {!isLoading && (
@@ -130,7 +130,7 @@ export function VoiceQuestion() {
           {isLoading ? 'Start with the simple voice' : 'Use the simple voice'}
         </button>
       </div>
-    </Card>
+    </Dialog>
   );
 }
 
@@ -141,7 +141,10 @@ export function VoiceOffer() {
   const isMissing = useApp((state) => needsHumanVoice(state) && canHear(state));
   const isBusy = useApp(
     (state) =>
-      state.sheet !== null || state.notice !== null || state.asked !== null || state.held !== null,
+      state.sheet !== null ||
+      state.notice !== null ||
+      state.openWord !== null ||
+      state.held !== null,
   );
   const isLoading = useApp((state) => state.humanVoice === 'loading');
   const progress = useApp((state) => state.humanVoiceProgress);
@@ -155,7 +158,7 @@ export function VoiceOffer() {
   return (
     <div className="hint">
       Want a voice that sounds human?
-      <button onClick={() => void loadHumanVoice()}>Get it, {downloadSize} MB</button>
+      <button onClick={() => void loadHumanVoice()}>Get it, {voiceMegabytes} MB</button>
       <button
         className="hint-close"
         aria-label="No, keep the simple voice"

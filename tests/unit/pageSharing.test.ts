@@ -38,7 +38,7 @@ function readTogether(people: string[], { kilobytesPerSecond = 5000, delay = 5 }
   const join = (id: string) =>
     new RemotePages('b1', (want) => {
       setTimeout(
-        () => room.sender.asked(id, readMessage(JSON.parse(JSON.stringify(want))) as Want),
+        () => room.sender.receiveWant(id, readMessage(JSON.parse(JSON.stringify(want))) as Want),
         line.delay,
       );
     });
@@ -53,7 +53,7 @@ function readTogether(people: string[], { kilobytesPerSecond = 5000, delay = 5 }
     line,
     followers,
     turnTo: (page: number) => everyone.forEach((pages) => pages.watch(page, page + 1)),
-    ask: (id: string, want: Want) => room.sender.asked(id, want),
+    ask: (id: string, want: Want) => room.sender.receiveWant(id, want),
     comeBack(id: string) {
       followers[id].close();
       followers[id] = join(id);
@@ -87,13 +87,13 @@ test('a page is there when all its parts are, and only pages someone asked for c
     });
   part(7, 0);
   part(7, 1);
-  assert.equal(pages.has(7), false, 'nobody asked for page 7');
+  assert.equal(pages.hasPicture(7), false, 'nobody asked for page 7');
   pages.watch(3, 4);
   part(3, 1);
   part(3, 1);
-  assert.equal(pages.has(3), false, 'the same part twice is not the whole page');
+  assert.equal(pages.hasPicture(3), false, 'the same part twice is not the whole page');
   part(3, 0);
-  assert.equal(pages.has(3), true);
+  assert.equal(pages.hasPicture(3), true);
   assert.match(await pages.picture(3), /^blob:/);
   pages.close();
 });

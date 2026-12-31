@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { type CSSProperties, useEffect, useMemo, useRef, useState } from 'react';
 import { type PageText, textBetween, type Word } from '../../pdf/pageText.ts';
 import { type Box, boxesFor, findWordAt } from '../../pdf/wordBoxes.ts';
 import { type Finger, type Mark, markKey } from '../../room/messages.ts';
@@ -17,7 +17,6 @@ type Size = { width: number; height: number };
 
 type OnDrawn = (picture: CanvasImageSource) => void;
 
-/** Shows a page as it looks in the PDF. */
 export function PicturePage({ book, page, space }: { book: OpenBook; page: number; space: Size }) {
   const zoom = useApp((state) => state.look.zoom);
   const minimized = useApp((state) => state.minimized);
@@ -86,8 +85,8 @@ function usualPaperWidth(page: Size, space: Size, isLow: boolean, isTurnBarShown
   // On a phone the turn bar has its own row, and the page should end above it.
   // In a low window every page is taller than the screen anyway.
   if (isTurnBarShown && isNarrow && !isLow) readableWidth = page.width * 1.1;
-  // A slide has large letters and should be seen as a whole. (Two book pages side by side are
-  // less wide than this.)
+  // Wider than two book pages side by side, so it is a slide. Slides have large letters and should
+  // be seen as a whole.
   if (page.width > page.height * 1.6) readableWidth = 520;
 
   return Math.min(maxWidth, Math.max(widthToFitHeight, readableWidth));
@@ -221,7 +220,7 @@ function Marks({ page, text, height }: { page: number; text: PageText; height: n
   const allMarks = useApp((state) => state.marks);
   const fingers = useApp((state) => state.fingers);
   const held = useApp((state) => state.held);
-  const asked = useApp((state) => (state.asked?.page === page ? state.asked : null));
+  const openWord = useApp((state) => (state.openWord?.page === page ? state.openWord : null));
   const found = useApp((state) => (state.found?.page === page ? state.found : null));
   const voice = useApp((state) => (state.voice?.page === page ? state.voice : null));
   const marks = useMemo(() => allMarks.filter((mark) => mark.page === page), [allMarks, page]);
@@ -230,7 +229,7 @@ function Marks({ page, text, height }: { page: number; text: PageText; height: n
   const pointers = Object.entries(fingers).filter(
     ([, finger]) => finger.page === page && words[finger.from],
   );
-  // Words that were just kept already have their color.
+  // Words that were just kept already have their colour.
   const isKept = (finger: Finger) =>
     marks.some((mark) => !mark.mood && mark.from === finger.from && mark.to === finger.to);
 
@@ -239,7 +238,7 @@ function Marks({ page, text, height }: { page: number; text: PageText; height: n
       <span key={`${key}-${index}`} className={`stroke ${kind}`} style={placeOf(box)} />
     ));
 
-  const askedWord = asked ? words[asked.word] : undefined;
+  const askedWord = openWord ? words[openWord.word] : undefined;
   return (
     <div className="marks">
       <div className="strokes">
@@ -321,9 +320,9 @@ function findMargins(words: Word[]): Margins {
   };
 }
 
-/** What people feel about a line, beside that line. */
-function Reaction(props: { label: string; word: Word; margins: Margins; pageHeight: number }) {
-  const { label, word, margins, pageHeight } = props;
+type ReactionProps = { label: string; word: Word; margins: Margins; pageHeight: number };
+
+function Reaction({ label, word, margins, pageHeight }: ReactionProps) {
   const isRight = margins.sideOf(word.line) === 'right';
   // A label with two signs is 26 pixels wide. It moves closer to the words to stay on the paper,
   // but never covers them.
@@ -369,8 +368,9 @@ function Spoken({ places }: { places: CSSProperties[] }) {
   const first = useRef<HTMLSpanElement>(null);
   const last = useRef<HTMLSpanElement>(null);
   useEffect(() => {
-    if (first.current && get().following)
+    if (first.current && get().following) {
       bringIntoView(first.current, 'smooth', last.current ?? undefined);
+    }
   }, []);
   const refFor = (index: number) => {
     if (index === 0) return first;
@@ -384,9 +384,9 @@ function Spoken({ places }: { places: CSSProperties[] }) {
 /** Pointing at a line scrolls the page for everyone who follows, except whoever reads aloud. */
 export const isFollowingReader = () => get().following && !isMyTurn(get());
 
-/** The face of someone who points at a line. */
-function PointingFace(props: { id: string; mood: string; side: Side; edge: string; top: number }) {
-  const { id, mood, side, edge, top } = props;
+type PointingFaceProps = { id: string; mood: string; side: Side; edge: string; top: number };
+
+function PointingFace({ id, mood, side, edge, top }: PointingFaceProps) {
   const face = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (face.current && isFollowingReader()) bringIntoView(face.current, 'smooth');

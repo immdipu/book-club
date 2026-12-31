@@ -2,7 +2,6 @@
 import {
   describeForm,
   type Form,
-  harmlessFirst,
   hasTranslationPage,
   isAboutBody,
   type Meaning,
@@ -10,6 +9,7 @@ import {
   readSimpleEntry,
   readTranslations,
   simplerForms,
+  sortOutRudeMeanings,
 } from './wikitext.ts';
 
 /** `base` is the word to learn and to translate: "last" when the book says "lasted". */
@@ -144,7 +144,7 @@ async function fullMeaning(word: string, language: string): Promise<Entry | null
 export async function lookUp(text: string, language: string): Promise<Entry | null> {
   const entry =
     language === 'en' ? await findEnglishEntry(text) : await findForeignEntry(text, language);
-  return entry && { ...entry, meanings: harmlessFirst(entry.meanings) };
+  return entry && { ...entry, meanings: sortOutRudeMeanings(entry.meanings) };
 }
 
 /** Lower case first, because the word may only be capitalized as the first of a sentence. */

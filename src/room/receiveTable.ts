@@ -3,9 +3,9 @@ import { cancelOpening } from '../book/openBook.ts';
 import { get, set, showNotice, type State, undoTime } from '../state.ts';
 import { newerTable, type SharedBook, type Table } from './messages.ts';
 import {
+  acceptedOffers,
   followRoomBook,
   hasJustOpenedBook,
-  invited,
   isChoosingBook,
   joinTable,
   joinWith,
@@ -13,7 +13,6 @@ import {
 import {
   canChangeBook,
   canTakeTurn,
-  companions,
   deciderOf,
   hostOf,
   isBlocked,
@@ -21,6 +20,7 @@ import {
   isMyTurn,
   isOffering,
   isSelfBlocked,
+  otherReaders,
   ownerOf,
   readerOf,
 } from './permissions.ts';
@@ -29,11 +29,11 @@ import {
   broadcast,
   getBlocked,
   getLastTurn,
+  maxRealTurn,
   myId,
   sendPresence,
   sendTableOnce,
   setTable,
-  spoiledTurn,
   startTurn,
 } from './table.ts';
 import { keepUp, moveRoom } from './turns.ts';
@@ -69,7 +69,7 @@ export function receiveTable(from: string, arrived: Table) {
 
   // The host corrects a wrong list of blocked people or a spoiled turn for everyone.
   const isCorrect =
-    JSON.stringify(blocked) === JSON.stringify(arrived.blocked) && arrived.turn < spoiledTurn;
+    JSON.stringify(blocked) === JSON.stringify(arrived.blocked) && arrived.turn < maxRealTurn;
   if (!isUserHost || isCorrect) return;
   setTable({});
   sendPresence();
@@ -110,10 +110,10 @@ function isTurnAllowed(from: string, arrived: Table): boolean {
 function isBookAllowed(from: string, arrived: Table, table: Table): boolean {
   // Nobody can open a book in somebody else's name.
   const isTheirOwn = arrived.holder === from;
-  const isInvited = isTheirOwn && performance.now() < (invited.get(from) ?? -Infinity);
+  const isInvited = isTheirOwn && performance.now() < (acceptedOffers.get(from) ?? -Infinity);
   // This person has just opened a book and nobody came along, so the room must be reading something else.
   const isLeftAlone =
-    get().me?.role !== 'OWNER' && companions(get()).length === 0 && hasJustOpenedBook();
+    get().me?.role !== 'OWNER' && otherReaders(get()).length === 0 && hasJustOpenedBook();
   const state = isTheirOwn && isSameMoment(arrived, 2) ? getLastTurn().stateBefore : get();
   if (!isInvited && !isLeftAlone && !canChangeBook(state, from)) {
     if (isTheirOwn) overrule(from, arrived.turn, false);
@@ -122,7 +122,7 @@ function isBookAllowed(from: string, arrived: Table, table: Table): boolean {
   // The others accept this book only from the person who agreed to it.
   if (isInvited) broadcast({ type: 'table', table: { ...arrived, blocked: table.blocked } });
   // The room goes on to another book, so a yes to anybody else no longer counts.
-  if (!invited.delete(from)) invited.clear();
+  if (!acceptedOffers.delete(from)) acceptedOffers.clear();
   return true;
 }
 

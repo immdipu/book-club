@@ -16,9 +16,9 @@ export function SizeControl({ className, name }: { className: string; name?: str
     look.view === 'text' ? look.textSize : Math.round(look.zoom * 100),
   );
   const [typed, setTyped] = useState<string | null>(null);
-  const { least, most, step } = isText
+  const { min, max, step } = isText
     ? textSizeLimits
-    : { least: zoomLimits.least * 100, most: zoomLimits.most * 100, step: 25 };
+    : { min: zoomLimits.min * 100, max: zoomLimits.max * 100, step: 25 };
   const change = (newSize: number) => {
     if (isText) changeTextSize(newSize);
     else changeZoom(newSize / 100);
@@ -35,7 +35,7 @@ export function SizeControl({ className, name }: { className: string; name?: str
     >
       <button
         aria-label="Smaller"
-        disabled={size <= least}
+        disabled={size <= min}
         onClick={() => change((Math.ceil(size / step) - 1) * step)}
       >
         <Minus size={16} aria-hidden="true" />
@@ -55,7 +55,7 @@ export function SizeControl({ className, name }: { className: string; name?: str
             const digits = event.target.value.replace(/\D/g, '').slice(0, 3);
             setTyped(digits);
             // While someone types 150, the 1 alone is not a size yet.
-            if (Number(digits) >= least) change(Number(digits));
+            if (Number(digits) >= min) change(Number(digits));
           }}
           onBlur={() => {
             if (typed) change(Number(typed));
@@ -73,7 +73,7 @@ export function SizeControl({ className, name }: { className: string; name?: str
       </label>
       <button
         aria-label="Bigger"
-        disabled={size >= most}
+        disabled={size >= max}
         onClick={() => change((Math.floor(size / step) + 1) * step)}
       >
         <Plus size={16} aria-hidden="true" />

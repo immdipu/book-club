@@ -1,8 +1,8 @@
-import { freeBookFile, freeBooks } from './freeBooks.ts';
-import { addCover, booksWithout, keep, refreshFromShelf } from './shelf.ts';
-import { readFile, removeBook } from './storage.ts';
 import { Pdf, PdfError } from '../pdf/pdf.ts';
 import { get, type OpenBook, set, showNotice } from '../state.ts';
+import { freeBookFile, freeBooks } from './freeBooks.ts';
+import { addCover, keepBook, libraryWithout, refreshFromShelf } from './shelf.ts';
+import { readFile, removeBook } from './storage.ts';
 
 let attempt = new AbortController();
 
@@ -103,17 +103,17 @@ function fileErrorMessage(error: unknown): string {
 /** Opens a PDF that the person picked, and keeps a copy on this device. */
 export async function openFile(file: File, signal: AbortSignal): Promise<OpenBook | null> {
   const name = titleFromFile(file.name);
-  const address = URL.createObjectURL(file);
+  const url = URL.createObjectURL(file);
   const open = async () => {
-    const pdf = await openPdf(address, name, signal);
+    const pdf = await openPdf(url, name, signal);
     if (!pdf) return null;
     // An edited copy of a PDF can have the same fingerprint, but hardly ever the same size.
     const key = `${pdf.fingerprint.slice(0, 64)}-${file.size}`;
     return toOpenBook(pdf, key, bestTitle(await pdf.title(), file.name), null);
   };
   const book = await load(name, signal, open, fileErrorMessage);
-  setTimeout(() => URL.revokeObjectURL(address), 60_000);
-  if (book) void keep(book, file);
+  setTimeout(() => URL.revokeObjectURL(url), 60_000);
+  if (book) void keepBook(book, file);
   return book;
 }
 
@@ -136,22 +136,21 @@ export async function openFree(id: string, signal: AbortSignal): Promise<OpenBoo
   );
 }
 
-/** Opens a book from the shelf. */
 export async function openSaved(key: string, signal: AbortSignal): Promise<OpenBook | null> {
   if (key.startsWith('free:')) return openFree(key.slice(5), signal);
   const saved = get().library.find((book) => book.key === key);
   const title = saved?.title ?? 'Your book';
-  let address = '';
+  let url = '';
   const open = async () => {
     const file = await readFile(key);
     if (!file) {
       showNotice('Your browser has cleared this book. Please open the PDF again.');
-      set({ library: booksWithout(key) });
+      set({ library: libraryWithout(key) });
       await removeBook(key);
       return null;
     }
-    address = URL.createObjectURL(file);
-    const pdf = await openPdf(address, title, signal);
+    url = URL.createObjectURL(file);
+    const pdf = await openPdf(url, title, signal);
     return pdf && toOpenBook(pdf, key, title, null);
   };
   const book = await load(
@@ -160,7 +159,7 @@ export async function openSaved(key: string, signal: AbortSignal): Promise<OpenB
     open,
     () => 'This book couldn’t be opened. Please open the PDF again.',
   );
-  if (address) setTimeout(() => URL.revokeObjectURL(address), 60_000);
+  if (url) setTimeout(() => URL.revokeObjectURL(url), 60_000);
   if (book && !saved?.cover) void addCover(book);
   return book;
 }

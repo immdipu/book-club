@@ -14,7 +14,7 @@ export function block(id: string) {
   } else {
     setTable({
       blocked,
-      // With a book the change counts as much as one they may be opening right now.
+      // Including the book adds 2 to the turn, so this also beats a book they are opening right now.
       book: table?.book ?? null,
       holder: !table || table.holder === id ? myId() : table.holder,
       reader: !table || table.reader === id ? myId() : table.reader,
@@ -39,7 +39,7 @@ export function unblock(id: string) {
 }
 
 /** Runs on every state change: someone was blocked or unblocked, or a blocked person's highlight came in. */
-export function noticeBlocks(state: State, before: State) {
+export function handleBlockChanges(state: State, before: State) {
   if (
     state.table === before.table &&
     state.people === before.people &&
@@ -62,7 +62,6 @@ export function noticeBlocks(state: State, before: State) {
   }
 }
 
-/** Removes the highlights, fingers and raised hands of blocked people from this screen. */
 function clearBlocked(state: State) {
   const { table, me, marks, fingers, hands } = state;
   if (Object.keys(table?.blocked ?? {}).length === 0) return;

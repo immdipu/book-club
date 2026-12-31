@@ -1,4 +1,4 @@
-import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState, type RefObject } from 'react';
+import { memo, type RefObject, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { isCutByLineEnd, isReadable, type PageText } from '../../pdf/pageText.ts';
 import type { Finger, Mark } from '../../room/messages.ts';
 import { get, type OpenBook, type Place, useApp } from '../../state.ts';
@@ -66,7 +66,7 @@ function Paragraphs({ text, page, surface }: ParagraphsProps) {
   const marks = useApp((state) => state.marks);
   const fingers = useApp((state) => state.fingers);
   const held = useApp((state) => state.held);
-  const asked = useApp((state) => state.asked);
+  const openWord = useApp((state) => state.openWord);
   const found = useApp((state) => state.found);
   const voice = useApp((state) => (state.voice?.page === page ? state.voice : null));
   useEffect(() => {
@@ -82,15 +82,15 @@ function Paragraphs({ text, page, surface }: ParagraphsProps) {
     () => findHighlights(page, text.words.length, pageMarks, fingers, held),
     [pageMarks, fingers, held, page, text],
   );
-  /** Who points at which word. */
   const faces = useMemo(() => {
     const byWord = new Map<number, string>();
-    for (const [id, finger] of Object.entries(fingers))
+    for (const [id, finger] of Object.entries(fingers)) {
       if (finger.page === page) byWord.set(finger.from, id);
+    }
     return byWord;
   }, [fingers, page]);
 
-  const askedWord = asked?.page === page ? asked.word : -1;
+  const askedWord = openWord?.page === page ? openWord.word : -1;
   const isFound = (index: number) =>
     found?.page === page && index >= found.from && index <= found.to;
   return text.paragraphs
@@ -127,7 +127,7 @@ function Paragraphs({ text, page, surface }: ParagraphsProps) {
     });
 }
 
-/** The words that are highlighted, those that need a deeper color, and those with a reaction. */
+/** The words that are highlighted, those that need a deeper colour, and those with a reaction. */
 function findHighlights(
   page: number,
   wordCount: number,
@@ -153,7 +153,7 @@ function findHighlights(
     for (let word = mark.from; word <= mark.to; word += 1) moody.add(word);
   }
   for (const finger of Object.values(fingers)) {
-    // Words that were just kept already have their color.
+    // Words that were just kept already have their colour.
     const isKept = pageMarks.some(
       (mark) => !mark.mood && mark.from === finger.from && mark.to === finger.to,
     );
@@ -188,8 +188,9 @@ function Reactions({ text, page }: { text: PageText; page: number }) {
         byLine.set(top, [...(byLine.get(top) ?? []), mark]);
       }
       // A face at this line takes the place of the reactions, and shows its own.
-      for (const finger of Object.values(fingers))
+      for (const finger of Object.values(fingers)) {
         if (finger.page === page) byLine.delete(middleOf(finger.from));
+      }
       byLine.delete(-1);
       setLabels([...byLine].map(([top, group]) => ({ top, label: moodLabel(group) })));
     };
@@ -225,9 +226,19 @@ type FlowWordProps = {
   faceMood: string;
 };
 
-const FlowWord = memo(function FlowWord(props: FlowWordProps) {
-  const { index, text, hasSpace, isInked, isDeep, isMoody, isSpoken, isRinged } = props;
-  const { isTarget, face, faceMood } = props;
+const FlowWord = memo(function FlowWord({
+  index,
+  text,
+  hasSpace,
+  isInked,
+  isDeep,
+  isMoody,
+  isSpoken,
+  isRinged,
+  isTarget,
+  face,
+  faceMood,
+}: FlowWordProps) {
   const element = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (element.current && isTarget) bringIntoView(element.current, 'instant');

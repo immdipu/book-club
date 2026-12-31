@@ -1,5 +1,5 @@
 import { Check, X } from 'lucide-react';
-import { useEffect, useRef, type ReactNode } from 'react';
+import { type ReactNode, useEffect, useRef } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { isCutByLineEnd, type PageText } from '../pdf/pageText.ts';
 import { usePageText } from '../reader/page/usePageText.ts';
@@ -12,8 +12,8 @@ import {
   canStartQuiz,
   closeQuiz,
   isQuizOpen,
-  myName,
   nextQuestion,
+  playerId,
   playersOf,
   questionTime,
   startQuiz,
@@ -35,7 +35,7 @@ export function QuizCard() {
 function QuizFrame({ children }: { children: ReactNode }) {
   const frame = useRef<HTMLElement>(null);
   const endsForAll = useApp(
-    (state) => state.leadsQuiz && playersOf(state).length > 1 && !state.quiz?.isOver,
+    (state) => state.isLeadingQuiz && playersOf(state).length > 1 && !state.quiz?.isOver,
   );
   useEffect(() => frame.current?.focus({ preventScroll: true }), []);
   return (
@@ -60,9 +60,9 @@ function verdictOf({ question, isShown, answers }: Quiz, player: string): string
 
 function QuizQuestion({ quiz }: { quiz: Quiz }) {
   const book = useApp((state) => state.book)!;
-  const isLeading = useApp((state) => state.leadsQuiz);
-  const me = useApp(myName);
-  const ownChoice = useApp((state) => state.answered[myName(state)]);
+  const isLeading = useApp((state) => state.isLeadingQuiz);
+  const me = useApp(playerId);
+  const ownChoice = useApp((state) => state.answered[playerId(state)]);
   const players = useApp(useShallow(playersOf));
   const { question, isShown, answers } = quiz;
   const text = usePageText(book, question.page);
@@ -107,9 +107,7 @@ function QuizQuestion({ quiz }: { quiz: Quiz }) {
         })}
       </div>
       <footer>
-        <span className="quiz-news" role="status">
-          {verdictOf(quiz, me)}
-        </span>
+        <span role="status">{verdictOf(quiz, me)}</span>
         {!isShown && hasCompany && <AnswerCount players={players} />}
         {isShown && isLeading && (
           <button className="primary" onClick={nextQuestion}>
@@ -199,8 +197,8 @@ function Sentence({
 }
 
 function QuizResult({ quiz }: { quiz: Quiz }) {
-  const me = useApp(myName);
-  const isLeading = useApp((state) => state.leadsQuiz);
+  const me = useApp(playerId);
+  const isLeading = useApp((state) => state.isLeadingQuiz);
   const missed = useApp((state) => state.missed);
   const people = useApp((state) => state.people);
   const isHere = (id: string) => id === me || people.some((person) => person.id === id);
@@ -283,7 +281,7 @@ export function QuizTip({ count, onClose }: { count: number; onClose: () => void
       <button
         onClick={() => {
           onClose();
-          set({ asked: null });
+          set({ openWord: null });
           void startQuiz();
         }}
       >

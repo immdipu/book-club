@@ -5,11 +5,11 @@ import type { SavedWord } from '../book/storage.ts';
 import type { PageText } from '../pdf/pageText.ts';
 import type { Question, Quiz, QuizNews, Spot } from '../room/messages.ts';
 import {
-  companions,
   isBlocked,
   isHost,
   isMyTurn,
   isSelfBlocked,
+  otherReaders,
   readerOf,
 } from '../room/permissions.ts';
 import { setQuizReceiver } from '../room/receive.ts';
@@ -23,30 +23,32 @@ const questionCount = 5;
 /** Enough to read the sentence twice in a language that one is still learning. */
 export const questionTime = 30_000;
 
-const isAlone = (state: State) => !state.together || companions(state).length === 0;
+const isAlone = (state: State) => !state.together || otherReaders(state).length === 0;
 
 /** The host can take the turn at any time, so they can also start a quiz at any time. */
 export const canStartQuiz = (state: State) =>
   state.book !== null && (isAlone(state) || isMyTurn(state) || isHost(state));
 
 /** Outside a room there is no id, so any fixed name will do. */
-export const myName = ({ me }: Pick<State, 'me'>) => me?.id ?? 'me';
+export const playerId = ({ me }: Pick<State, 'me'>) => me?.id ?? 'me';
 
 /** Everyone who can answer right now. */
 export function playersOf(state: State): string[] {
-  const others = companions(state).filter((id) => !isBlocked(state, id) && !state.others[id].away);
-  return [myName(state), ...(state.together ? others : [])];
+  const others = otherReaders(state).filter(
+    (id) => !isBlocked(state, id) && !state.others[id].away,
+  );
+  return [playerId(state), ...(state.together ? others : [])];
 }
 
 export const isQuizOpen = (state: State) =>
-  state.quiz !== null && state.quiz.id !== state.closedQuiz && !isSelfBlocked(state);
+  state.quiz !== null && state.quiz.id !== state.closedQuizId && !isSelfBlocked(state);
 
 const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time));
 
 /** The text of a page, or null when this device would have to wait for it. */
 async function textAt(book: OpenBook, page: number): Promise<PageText | null> {
   if (page < 0 || page >= book.pageCount) return null;
-  if (book.pages.kind === 'sent' && !book.pages.remote.knows(page)) return null;
+  if (book.pages.kind === 'sent' && !book.pages.remote.hasText(page)) return null;
   return pageText(book, page).catch(() => null);
 }
 
@@ -113,7 +115,7 @@ export async function startQuiz() {
   if (!book || !canStartQuiz(get()) || isPreparing) return;
   if (!isAlone(get()) && !isMyTurn(get())) takeTurn();
   stopVoice();
-  set({ sheet: null, held: null, asked: null });
+  set({ sheet: null, held: null, openWord: null });
   isPreparing = true;
   const found = await findQuestions(book).finally(() => (isPreparing = false));
   if (get().book !== book || !canStartQuiz(get())) return;
@@ -122,7 +124,7 @@ export async function startQuiz() {
     return;
   }
   questions = found;
-  set({ leadsQuiz: true });
+  set({ isLeadingQuiz: true });
   ask({
     id: Math.random().toString(36).slice(2, 12),
     count: found.length,
@@ -156,8 +158,8 @@ function startRevealTimer() {
   }
 }
 
-const isAsking = ({ leadsQuiz, quiz }: State) =>
-  leadsQuiz && quiz !== null && !quiz.isShown && !quiz.isOver;
+const isAsking = ({ isLeadingQuiz, quiz }: State) =>
+  isLeadingQuiz && quiz !== null && !quiz.isShown && !quiz.isOver;
 
 function revealWhenAllAnswered() {
   const state = get();
@@ -184,8 +186,8 @@ function reveal() {
 }
 
 export function nextQuestion() {
-  const { quiz, leadsQuiz } = get();
-  if (!quiz?.isShown || !leadsQuiz) return;
+  const { quiz, isLeadingQuiz } = get();
+  if (!quiz?.isShown || !isLeadingQuiz) return;
   const number = quiz.number + 1;
   if (number === quiz.count) publish({ ...quiz, isOver: true });
   else ask({ ...quiz, number, question: questions[number], isShown: false, answers: {} });
@@ -193,11 +195,11 @@ export function nextQuestion() {
 
 /** Whoever asks the questions ends the quiz for everyone, but the others can still look at a result. */
 export function closeQuiz() {
-  const { quiz, leadsQuiz } = get();
+  const { quiz, isLeadingQuiz } = get();
   if (!quiz) return;
-  if (leadsQuiz) {
+  if (isLeadingQuiz) {
     clearTimeout(revealTimer);
-    set({ leadsQuiz: false });
+    set({ isLeadingQuiz: false });
     takeQuiz(null);
     if (!quiz.isOver) sendQuiz({ type: 'quiz', quiz: null });
     return;
@@ -206,14 +208,14 @@ export function closeQuiz() {
     takeQuiz(null);
     return;
   }
-  set({ closedQuiz: quiz.id });
+  set({ closedQuizId: quiz.id });
   sendQuiz({ type: 'choice', quiz: quiz.id, number: quiz.number, choice: null });
 }
 
 let forgetTimer: ReturnType<typeof setTimeout>;
 
 function takeQuiz(quiz: Quiz | null) {
-  const { quiz: before, answered, missed, me, closedQuiz } = get();
+  const { quiz: before, answered, missed, me, closedQuizId } = get();
   const isNewQuiz = quiz?.id !== before?.id;
   const isNewQuestion = isNewQuiz || quiz?.number !== before?.number;
   const wasShown = !isNewQuestion && before?.isShown;
@@ -222,18 +224,18 @@ function takeQuiz(quiz: Quiz | null) {
     quiz?.isShown &&
     !quiz.isOver &&
     !wasShown &&
-    quiz.question.choices[quiz.answers[myName({ me })]] !== quiz.question.gap;
+    quiz.question.choices[quiz.answers[playerId({ me })]] !== quiz.question.gap;
   set({
     quiz,
     answered: isNewQuestion ? {} : answered,
     missed: hasJustMissed ? [...missedBefore, quiz.question] : missedBefore,
   });
   clearTimeout(forgetTimer);
-  if (!quiz || get().leadsQuiz) return;
+  if (!quiz || get().isLeadingQuiz) return;
   // The app of whoever asks may have restarted in the middle of a question.
   if (!quiz.isShown) forgetTimer = setTimeout(() => takeQuiz(null), questionTime + 15_000);
   // Say again that this person closed the quiz, so nobody waits for their answer.
-  if (isNewQuestion && quiz.id === closedQuiz) {
+  if (isNewQuestion && quiz.id === closedQuizId) {
     sendQuiz({ type: 'choice', quiz: quiz.id, number: quiz.number, choice: null });
   }
 }
@@ -241,9 +243,9 @@ function takeQuiz(quiz: Quiz | null) {
 export function answer(choice: number) {
   const state = get();
   const { quiz, answered } = state;
-  const name = myName(state);
-  if (!quiz || quiz.isShown || name in answered) return;
-  set({ answered: { ...answered, [name]: choice } });
+  const ownId = playerId(state);
+  if (!quiz || quiz.isShown || ownId in answered) return;
+  set({ answered: { ...answered, [ownId]: choice } });
   sendQuiz({ type: 'choice', quiz: quiz.id, number: quiz.number, choice });
   revealWhenAllAnswered();
 }
@@ -260,14 +262,14 @@ async function receive(from: string, news: QuizNews) {
       return;
     }
     case 'choice':
-      if (!companions(state).includes(from) || from in answered) return;
+      if (!otherReaders(state).includes(from) || from in answered) return;
       if (news.quiz !== quiz?.id || news.number !== quiz.number || quiz.isShown) return;
       set({ answered: { ...answered, [from]: news.choice } });
       revealWhenAllAnswered();
       return;
     case 'lookedUp':
       if (news.words !== null) {
-        if (companions(state).includes(from)) receivedSpots?.push(...news.words);
+        if (otherReaders(state).includes(from)) receivedSpots?.push(...news.words);
         return;
       }
       if (!isReader || !book || performance.now() - spotsSentAt < 3000) return;
@@ -278,8 +280,8 @@ async function receive(from: string, news: QuizNews) {
 
 /** Sends the quiz to someone who has just joined, or whose app has restarted. */
 function welcome(id: string) {
-  const { quiz, leadsQuiz } = get();
-  if (!leadsQuiz) return;
+  const { quiz, isLeadingQuiz } = get();
+  if (!isLeadingQuiz) return;
   sendQuiz({ type: 'quiz', quiz }, [id]);
   if (isAsking(get())) startRevealTimer();
 }
@@ -289,7 +291,7 @@ export function startQuizzing() {
   useApp.subscribe((state, before) => {
     if (!state.quiz) return;
     const hasChangedBook = state.book !== before.book;
-    if (state.leadsQuiz) {
+    if (state.isLeadingQuiz) {
       if (hasChangedBook || !(isAlone(state) || isMyTurn(state))) {
         closeQuiz();
       } else if (state.others !== before.others || state.people !== before.people) {
@@ -300,7 +302,7 @@ export function startQuizzing() {
     }
     const hasLostReader =
       !state.together || (readerOf(state) !== readerOf(before) && !state.quiz.isOver);
-    // If before.leadsQuiz is set, closeQuiz() is running and removes the quiz itself.
-    if (!before.leadsQuiz && (hasChangedBook || hasLostReader)) takeQuiz(null);
+    // If before.isLeadingQuiz is set, closeQuiz() is running and removes the quiz itself.
+    if (!before.isLeadingQuiz && (hasChangedBook || hasLostReader)) takeQuiz(null);
   });
 }

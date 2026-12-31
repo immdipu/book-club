@@ -1,9 +1,9 @@
 import { setMarks } from '../book/currentBook.ts';
 import { get, set } from '../state.ts';
 import { sendToRoom } from './free4talk.ts';
-import { type Finger, type Mark, type Mood, markKey } from './messages.ts';
+import { type Finger, type Mark, markKey, type Mood } from './messages.ts';
 import { notifyReader } from './notifyReader.ts';
-import { companions, hostOf, isBlocked, isMyTurn, isSelfBlocked } from './permissions.ts';
+import { hostOf, isBlocked, isMyTurn, isSelfBlocked, otherReaders } from './permissions.ts';
 import { broadcast, myId, newId } from './table.ts';
 
 const maxMarks = 1000;
@@ -62,7 +62,7 @@ export function receiveUnmark(from: string, id: string) {
 /** One person sends the marks of those who left: whoever opened the book, or else the first name. */
 function speakerFor(newcomer: string): string | undefined {
   const state = get();
-  const readers = [myId(), ...companions(state)]
+  const readers = [myId(), ...otherReaders(state)]
     .filter((id) => id !== newcomer && !isBlocked(state, id))
     .sort();
   const holder = state.table?.holder ?? '';
@@ -71,7 +71,7 @@ function speakerFor(newcomer: string): string | undefined {
 
 /** People who are reading send their own marks, so nobody can add one under their name. */
 const canSendMark = (sender: string, { by }: Mark) =>
-  by === sender || !companions(get()).includes(by ?? '');
+  by === sender || !otherReaders(get()).includes(by ?? '');
 
 /** Gives a newcomer the highlights that were made while reading together. */
 export function giveMarks(to: string, book: string) {
@@ -124,7 +124,6 @@ export function receiveMarks(from: string, received: Mark[]) {
 
 let lastFingerAt = 0;
 
-/** Shows the others which words this person is holding. */
 export function showFinger(finger: Finger | null) {
   const { together, table } = get();
   if (!together || !table?.book || isSelfBlocked(get())) return;

@@ -1,6 +1,6 @@
 import { changeLook, type Theme, useApp } from '../state.ts';
 import { Sheet } from '../ui/Sheet.tsx';
-import { canUseHumanVoice, downloadSize, loadHumanVoice } from '../voice/humanVoice.ts';
+import { canUseHumanVoice, loadHumanVoice, voiceMegabytes } from '../voice/humanVoice.ts';
 import { canSpeak } from '../voice/speech.ts';
 import { SizeControl } from './SizeControl.tsx';
 
@@ -108,7 +108,7 @@ export function LookSheet() {
             </div>
             {humanVoice === 'no' && (
               <p className="look-note">
-                The first three sound human. They load once, {downloadSize} MB.
+                The first three sound human. They load once, {voiceMegabytes} MB.
               </p>
             )}
             {humanVoice === 'loading' && progress < 100 && (

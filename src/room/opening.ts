@@ -7,13 +7,13 @@ import { mainChapters, maxTitleLength, type SharedBook } from './messages.ts';
 import {
   canChangeBook,
   canJoin,
-  companions,
   isBlocked,
   isMyTurn,
   isSelfBlocked,
+  otherReaders,
   othersNeedMyPages,
 } from './permissions.ts';
-import { isMyShare, isSending, sentBook, startSending, stopSending } from './sharedPages.ts';
+import { createSentBook, isMyShare, isSending, startSending, stopSending } from './sharedPages.ts';
 import { myId, newId, otherIds, sendPresence, setTable } from './table.ts';
 
 /** Set while this person opens a book of their own. The room's book waits until that is done. */
@@ -68,7 +68,7 @@ async function waitForTable(title: string, signal: AbortSignal) {
 async function planFor(book: OpenBook): Promise<'join' | 'share' | 'ask' | 'alone' | null> {
   const state = get();
   const { table } = state;
-  if (!table?.book || companions(state).length === 0) {
+  if (!table?.book || otherReaders(state).length === 0) {
     return isSelfBlocked(state) ? 'alone' : 'share';
   }
   if (table.book.key === book.key) {
@@ -94,7 +94,7 @@ async function planFor(book: OpenBook): Promise<'join' | 'share' | 'ask' | 'alon
 }
 
 /** People who got a yes to their offer, and until when they may open their book. */
-export const invited = new Map<string, number>();
+export const acceptedOffers = new Map<string, number>();
 
 let openedAt = -Infinity;
 
@@ -105,7 +105,7 @@ export function putOnTable(book: OpenBook) {
   const shared = toSharedBook(book);
   startSending(shared, book);
   set({ together: true, following: true, leftBook: null, offer: null });
-  invited.clear();
+  acceptedOffers.clear();
   openedAt = performance.now();
   setTable({ book: shared, holder: myId(), reader: myId(), page: get().page });
 }
@@ -163,7 +163,7 @@ export async function joinTable(): Promise<void> {
     closeEndedBook();
     return;
   }
-  book ??= sentBook(shared);
+  book ??= createSentBook(shared);
   showBook(book, get().table?.page);
   joinWith(book);
 }
@@ -198,7 +198,7 @@ export function leaveTable() {
   set({ together: false, handUp: null, fingers: {}, leftBook: table?.book?.id ?? null });
   if (!state.together || !table?.book) return;
 
-  const readers = companions(state);
+  const readers = otherReaders(state);
   const isOwnPdf = table.holder === me?.id && table.book.free === null;
   // Someone who has not sent anything yet may be reading.
   const isEmpty = readers.length === 0 && otherIds().every((id) => others[id]);

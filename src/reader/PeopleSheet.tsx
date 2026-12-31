@@ -7,11 +7,11 @@ import {
   canCloseForEveryone,
   canJoin,
   canTakeTurn,
-  companions,
   isBlocked,
   isHost,
   isMyTurn,
   isSelfBlocked,
+  otherReaders,
   readerOf,
 } from '../room/permissions.ts';
 import { passTo, takeTurn, turnTo } from '../room/turns.ts';
@@ -32,14 +32,14 @@ export function PeopleSheet() {
   const [hands] = useState(() => get().hands);
   const together = useApp((state) => state.together);
   const canShare = useApp((state) => state.book?.pages.kind === 'here');
-  const hasCompanions = useApp((state) => companions(state).length > 0);
-  const isRoomReading = useApp((state) => canJoin(state) && companions(state).length > 0);
+  const hasCompanions = useApp((state) => otherReaders(state).length > 0);
+  const isRoomReading = useApp((state) => canJoin(state) && otherReaders(state).length > 0);
   const reader = useApp(readerOf);
   const canTake = useApp(canTakeTurn);
   const canPass = useApp((state) => isMyTurn(state) || (state.together && canTakeTurn(state)));
   const canClose = useApp(canCloseForEveryone);
   const isStopped = useApp(isSelfBlocked);
-  // People can scribble or open a book and leave. The host can still block them before they come back.
+  // Someone can highlight things or open a book and then leave. The host can still block them before they come back.
   const gone = useApp(
     useShallow((state) => {
       if (!isHost(state)) return [];
@@ -103,7 +103,7 @@ function PersonRow({ id, order, hasLeft, canPass }: PersonRowProps) {
   const presence = useApp((state) => state.others[id]);
   const page = useApp((state) => state.page);
   const together = useApp((state) => state.together);
-  const isInBook = useApp((state) => companions(state).includes(id));
+  const isInBook = useApp((state) => otherReaders(state).includes(id));
   const isReader = useApp((state) => readerOf(state) === id);
   const isOut = useApp((state) => !hasLeft && isBlocked(state, id));
   const hasOpenedBook = useApp((state) => Boolean(state.table?.book) && state.table?.holder === id);

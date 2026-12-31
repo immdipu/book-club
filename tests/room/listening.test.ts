@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
-import { Room } from './helpers.ts';
+import { isBuilt, Room } from './helpers.ts';
 
 describe('the voice and the word quiz', { concurrency: 5 }, () => {
   it('reads highlighted words aloud until they are let go', async () => {
@@ -108,104 +108,109 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
     await room.finish();
   });
 
-  it('plays a word quiz with everyone, also with someone who joins in the middle', async () => {
-    const room = await Room.open('ana,minh,yusuf');
-    // A private PDF, so the others only have the pages that were sent to them.
-    await room.openFile('ana', '../../public/books/magi.pdf');
-    for (const id of ['minh', 'yusuf']) await room.of(id).locator('.rail').waitFor();
-    await room.press('ana', 'ArrowRight', 3);
-    for (const id of ['minh', 'yusuf']) await room.waitForPage(id, 4);
-    const kind = await room.of('minh').evaluate(async () => {
-      const store = '/src/state.ts';
-      return (await import(store)).get().book.pages.kind;
-    });
-    assert.equal(kind, 'sent');
-    const quiz = (id: string) => room.of(id).getByRole('dialog', { name: 'Word quiz' });
-    const choice = (id: string, place: number) =>
-      quiz(id).locator('.quiz-choices button').nth(place);
-    const words = (id: string) =>
-      quiz(id).locator('.quiz-choices button > span:first-of-type').allTextContents();
-    const state = (id: string) =>
-      room.of(id).evaluate(async () => {
+  // It reads the state from the source files, which the built app does not have.
+  it(
+    'plays a word quiz with everyone, also with someone who joins in the middle',
+    { skip: isBuilt },
+    async () => {
+      const room = await Room.open('ana,minh,yusuf');
+      // A private PDF, so the others only have the pages that were sent to them.
+      await room.openFile('ana', '../../public/books/magi.pdf');
+      for (const id of ['minh', 'yusuf']) await room.of(id).locator('.rail').waitFor();
+      await room.press('ana', 'ArrowRight', 3);
+      for (const id of ['minh', 'yusuf']) await room.waitForPage(id, 4);
+      const kind = await room.of('minh').evaluate(async () => {
         const store = '/src/state.ts';
-        const { quiz, table } = (await import(store)).get();
-        return { quiz, book: table?.book?.id };
+        return (await import(store)).get().book.pages.kind;
       });
+      assert.equal(kind, 'sent');
+      const quiz = (id: string) => room.of(id).getByRole('dialog', { name: 'Word quiz' });
+      const choice = (id: string, place: number) =>
+        quiz(id).locator('.quiz-choices button').nth(place);
+      const words = (id: string) =>
+        quiz(id).locator('.quiz-choices button > span:first-of-type').allTextContents();
+      const state = (id: string) =>
+        room.of(id).evaluate(async () => {
+          const store = '/src/state.ts';
+          const { quiz, table } = (await import(store)).get();
+          return { quiz, book: table?.book?.id };
+        });
 
-    // Without the turn nobody can start a quiz, not even with a forged message.
-    await room.of('minh').getByRole('button', { name: 'Contents' }).click();
-    await room.settle('minh');
-    await room.of('minh').getByRole('button', { name: 'Words' }).click();
-    assert.equal(
-      await room
-        .of('minh')
-        .getByRole('button', { name: /word quiz/ })
-        .count(),
-      0,
-    );
-    await room.press('minh', 'Escape');
-    const question = { page: 3, from: 0, to: 9, gap: 4, choices: [4, 20, 30, 40] };
-    const forged = {
-      id: 'x',
-      number: 0,
-      count: 5,
-      question,
-      isShown: false,
-      isOver: false,
-      answers: {},
-      right: {},
-    };
-    await room.sendAs('minh', 'ana|yusuf', {
-      type: 'quiz',
-      book: (await state('ana')).book,
-      quiz: forged,
-    });
-    await room.page.waitForTimeout(400);
-    assert.equal((await quiz('ana').count()) + (await quiz('yusuf').count()), 0);
+      // Without the turn nobody can start a quiz, not even with a forged message.
+      await room.of('minh').getByRole('button', { name: 'Contents' }).click();
+      await room.settle('minh');
+      await room.of('minh').getByRole('button', { name: 'Words' }).click();
+      assert.equal(
+        await room
+          .of('minh')
+          .getByRole('button', { name: /word quiz/ })
+          .count(),
+        0,
+      );
+      await room.press('minh', 'Escape');
+      const question = { page: 3, from: 0, to: 9, gap: 4, choices: [4, 20, 30, 40] };
+      const forged = {
+        id: 'x',
+        number: 0,
+        count: 5,
+        question,
+        isShown: false,
+        isOver: false,
+        answers: {},
+        right: {},
+      };
+      await room.sendAs('minh', 'ana|yusuf', {
+        type: 'quiz',
+        book: (await state('ana')).book,
+        quiz: forged,
+      });
+      await room.page.waitForTimeout(400);
+      assert.equal((await quiz('ana').count()) + (await quiz('yusuf').count()), 0);
 
-    await room.of('ana').getByRole('button', { name: 'Contents' }).click();
-    await room.settle('ana');
-    await room.of('ana').getByRole('button', { name: 'Words' }).click();
-    await room.settle('ana');
-    await room.of('ana').getByRole('button', { name: 'Play a word quiz together' }).click();
-    for (const id of ['ana', 'minh', 'yusuf'])
-      await choice(id, 0)
-        .filter({ hasText: /\p{L}{4}/u })
-        .waitFor();
-    assert.deepEqual(await words('minh'), await words('ana'));
-    assert.deepEqual(await words('yusuf'), await words('ana'));
+      await room.of('ana').getByRole('button', { name: 'Contents' }).click();
+      await room.settle('ana');
+      await room.of('ana').getByRole('button', { name: 'Words' }).click();
+      await room.settle('ana');
+      await room.of('ana').getByRole('button', { name: 'Play a word quiz together' }).click();
+      for (const id of ['ana', 'minh', 'yusuf'])
+        await choice(id, 0)
+          .filter({ hasText: /\p{L}{4}/u })
+          .waitFor();
+      assert.deepEqual(await words('minh'), await words('ana'));
+      assert.deepEqual(await words('yusuf'), await words('ana'));
 
-    const first = (await state('ana')).quiz.question;
-    const right = first.choices.indexOf(first.gap);
-    await choice('ana', right).click();
-    await choice('minh', (right + 1) % 4).click();
-    await quiz('ana').getByText('2 of 3 answered').waitFor();
-    assert.equal(await quiz('minh').locator('.right').count(), 0);
-    await choice('yusuf', right).click();
-    await quiz('ana').getByText('Right!').waitFor();
-    await quiz('minh').getByText('Not this time').waitFor();
-    assert.equal(await choice('minh', right).locator('.avatar').count(), 2);
+      const first = (await state('ana')).quiz.question;
+      const right = first.choices.indexOf(first.gap);
+      await choice('ana', right).click();
+      await choice('minh', (right + 1) % 4).click();
+      await quiz('ana').getByText('2 of 3 answered').waitFor();
+      assert.equal(await quiz('minh').locator('.right').count(), 0);
+      await choice('yusuf', right).click();
+      await quiz('ana').getByText('Right!').waitFor();
+      await quiz('minh').getByText('Not this time').waitFor();
+      assert.equal(await choice('minh', right).locator('.avatar').count(), 2);
 
-    // Leo's frame is in a second row, and Chrome slows down frames that are out of view.
-    await room.page.setViewportSize({ width: 1780, height: 1560 });
-    await room.join('leo');
-    await room.settle('ana');
-    await quiz('ana').getByRole('button', { name: 'Next word' }).click();
-    // Yusuf closes the quiz, so nobody waits for him. Leo has just joined and plays along.
-    await quiz('yusuf').getByRole('button', { name: 'Close the quiz' }).click();
-    await quiz('leo').getByText('2 of').waitFor();
-    const second = (await state('leo')).quiz.question;
-    const next = second.choices.indexOf(second.gap);
-    for (const id of ['ana', 'minh', 'leo']) await choice(id, next).click();
-    await quiz('leo').getByText('Right!').waitFor();
-    assert.equal(await quiz('yusuf').count(), 0);
-    assert.deepEqual((await state('minh')).quiz.right, { ana: 2, minh: 1, yusuf: 1, leo: 1 });
+      // Leo's frame is in a second row, and Chrome slows down frames that are out of view.
+      await room.page.setViewportSize({ width: 1780, height: 1560 });
+      await room.join('leo');
+      await room.settle('ana');
+      await quiz('ana').getByRole('button', { name: 'Next word' }).click();
+      // Yusuf closes the quiz, so nobody waits for him. Leo has just joined and plays along.
+      await quiz('yusuf').getByRole('button', { name: 'Close the quiz' }).click();
+      await quiz('leo').getByText('2 of').waitFor();
+      const second = (await state('leo')).quiz.question;
+      const next = second.choices.indexOf(second.gap);
+      for (const id of ['ana', 'minh', 'leo']) await choice(id, next).click();
+      await quiz('leo').getByText('Right!').waitFor();
+      assert.equal(await quiz('yusuf').count(), 0);
+      assert.deepEqual((await state('minh')).quiz.right, { ana: 2, minh: 1, yusuf: 1, leo: 1 });
 
-    // The quiz ends for everyone when the person with the turn ends it.
-    await quiz('ana').getByRole('button', { name: 'End the quiz' }).click();
-    for (const id of ['ana', 'minh', 'leo']) await quiz(id).waitFor({ state: 'detached' });
-    await room.finish();
-  });
+      // The quiz ends for everyone when the person with the turn ends it.
+      await quiz('ana').getByRole('button', { name: 'End the quiz' }).click();
+      for (const id of ['ana', 'minh', 'leo']) await quiz(id).waitFor({ state: 'detached' });
+      await room.finish();
+    },
+  );
 
   it('plays a word quiz alone, to the result', async () => {
     const room = await Room.open('ana');

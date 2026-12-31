@@ -1,5 +1,5 @@
 import { get, set, type State, useApp } from '../state.ts';
-import { noticeBlocks } from './blocking.ts';
+import { handleBlockChanges } from './blocking.ts';
 import { connectToRoom, type Person, sendToRoom } from './free4talk.ts';
 import { initialInk } from './ink.ts';
 import type { Blocked } from './messages.ts';
@@ -12,17 +12,17 @@ import {
   getBlocked,
   getPresence,
   newId,
-  noName,
   restoreBlocked,
   sendPresence,
   sendTable,
   setTable,
+  temporaryId,
 } from './table.ts';
 import { keepUp } from './turns.ts';
 
 export function startRoom() {
   useApp.subscribe(rememberSeat);
-  useApp.subscribe(noticeBlocks);
+  useApp.subscribe(handleBlockChanges);
   connectToRoom({
     onMe: receiveMe,
     onPeople: receivePeople,
@@ -55,7 +55,7 @@ function receiveMe(me: Person) {
   set({ me, people: withMe(others, me), visit, ...seat });
   set({ ink: initialInk(me.id) });
   // A book opened before this moment does not have the real id yet.
-  if (get().table?.holder === noName) setTable({ holder: me.id, reader: me.id });
+  if (get().table?.holder === temporaryId) setTable({ holder: me.id, reader: me.id });
 }
 
 function receivePeople(list: Person[]) {

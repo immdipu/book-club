@@ -1,6 +1,6 @@
-import { useLayoutEffect, useRef, useState, type PointerEvent, type RefObject } from 'react';
+import { type PointerEvent, type RefObject, useLayoutEffect, useRef, useState } from 'react';
 import { useShallow } from 'zustand/react/shallow';
-import { companions, readerOf } from '../room/permissions.ts';
+import { otherReaders, readerOf } from '../room/permissions.ts';
 import { turnTo } from '../room/turns.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
@@ -94,7 +94,7 @@ export function Rail() {
 type RailFacesProps = { shownPage: number; lastPage: number; width: number; isShort: boolean };
 
 function RailFaces({ shownPage, lastPage, width, isShort }: RailFacesProps) {
-  const readers = useApp(useShallow((state) => (state.together ? companions(state) : [])));
+  const readers = useApp(useShallow((state) => (state.together ? otherReaders(state) : [])));
   const others = useApp((state) => state.others);
   const hasReader = useApp((state) => readerOf(state) !== null);
   const roomPage = useApp((state) => state.table?.page ?? 0);

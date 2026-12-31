@@ -118,7 +118,7 @@ function receivePresence(from: string, received: Presence) {
   if (ink !== get().ink) set({ ink });
 
   keepUp(readerBefore);
-  const isBarHidden = !get().barsShown;
+  const isBarHidden = !get().areBarsShown;
   if (together && presence.book === table?.book?.id) {
     // The owner of the PDF has opened it again. Requests sent before that were lost.
     if (from === table?.holder && before?.turn === presence.turn && before.book !== presence.book) {

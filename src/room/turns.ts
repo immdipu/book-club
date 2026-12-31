@@ -1,7 +1,7 @@
 import { setPage } from '../book/currentBook.ts';
 import { get, set, showNotice } from '../state.ts';
 import type { Table } from './messages.ts';
-import { companions, isBlocked, isHandUp, isMyTurn, readerOf } from './permissions.ts';
+import { isBlocked, isHandUp, isMyTurn, otherReaders, readerOf } from './permissions.ts';
 import { myId, sendPresence, setTable } from './table.ts';
 
 /** Being on the room's page counts as following, however this person got there. */
@@ -20,7 +20,7 @@ export function turnTo(page: number) {
   if (page === get().page) return;
   setPage(page);
   // Someone alone in the book moves the room too, so a newcomer starts on their page.
-  const isAlone = get().together && companions(get()).length === 0;
+  const isAlone = get().together && otherReaders(get()).length === 0;
   if (isMyTurn(get()) || isAlone) moveRoom(get().page);
   if (get().together) set({ following: isWithRoom() });
   sendPresence();
@@ -59,7 +59,7 @@ export function keepUp(readerBefore: string | null) {
   if (!table?.book) return;
   if (reader === null) {
     // Nobody has the turn. If only one person is left in the book, the room is where they are.
-    const readers = companions(get());
+    const readers = otherReaders(get());
     if (!together && readers.length === 1 && !isBlocked(get(), readers[0])) {
       moveRoom(others[readers[0]].page);
     }
@@ -81,7 +81,7 @@ export function keepUp(readerBefore: string | null) {
 /** The new reader continues from the page the room is on. */
 function startMyTurn(table: Table) {
   const hasReaderLeft = table.reader !== myId();
-  set({ handUp: null, following: true, barsShown: true });
+  set({ handUp: null, following: true, areBarsShown: true });
   setPage(table.page);
   // The turn fell back to the holder. Tell the others.
   if (hasReaderLeft) setTable({ reader: myId() });

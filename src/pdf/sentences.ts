@@ -13,7 +13,6 @@ const pauseMark = /[,;:—、，；]["'”’»)\]]*$/u;
 const pauseLength = 150;
 const maxLength = 240;
 
-/** Cuts a page into sentences for reading aloud. */
 export function sentencesOf({ words, paragraphs }: PageText): Sentence[] {
   const sentences: Sentence[] = [];
   for (const paragraph of paragraphs) {

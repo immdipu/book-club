@@ -1,8 +1,8 @@
 import './olderBrowsers.js';
 import type { PDFDocumentProxy, PDFPageProxy } from 'pdfjs-dist';
+import { maxPages } from '../room/messages.ts';
 import { buildPageText, type TextPiece } from './buildPageText.ts';
 import type { PageText } from './pageText.ts';
-import { maxPages } from '../room/messages.ts';
 
 export type Chapter = { title: string; page: number; depth: number };
 
@@ -147,7 +147,6 @@ export class Pdf {
     return buildPageText(pieces, viewport.width, viewport.height, measureText);
   }
 
-  /** Draws a page into a canvas on the screen. */
   draw(index: number, canvas: HTMLCanvasElement, pixelWidth: number): Drawing {
     let isCancelled = false;
     let stopRender = () => {};

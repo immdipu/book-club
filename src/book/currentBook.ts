@@ -1,8 +1,8 @@
-import { closePages } from './openBook.ts';
-import { saveNow, saveSoon } from './shelf.ts';
 import { textBetween } from '../pdf/pageText.ts';
 import type { Mark } from '../room/messages.ts';
 import { changeLook, get, type OpenBook, set } from '../state.ts';
+import { closePages } from './openBook.ts';
+import { saveNow, saveSoon } from './shelf.ts';
 
 /** Shows a book at `startPage`, or else at the page where this person stopped last time. */
 export function showBook(book: OpenBook, startPage?: number) {
@@ -29,9 +29,9 @@ export function showBook(book: OpenBook, startPage?: number) {
     fingers: {},
     held: null,
     found: null,
-    asked: null,
+    openWord: null,
     sheet: null,
-    barsShown: true,
+    areBarsShown: true,
     look: { ...look, zoom: saved?.zoom ?? 1 },
   });
   saveSoon();
@@ -47,7 +47,7 @@ export function closeBook() {
     together: false,
     notice: null,
     held: null,
-    asked: null,
+    openWord: null,
     sheet: null,
     fingers: {},
     marks: [],
@@ -58,11 +58,11 @@ export function closeBook() {
 
 /** `isLed` is true when someone else turns the page. An open word card then stays open. */
 export function setPage(page: number, isLed = false) {
-  const { book, asked } = get();
+  const { book, openWord } = get();
   if (!book) return;
   const next = Math.max(0, Math.min(page, book.pageCount - 1));
   if (next === get().page) return;
-  set({ page: next, held: null, found: null, asked: isLed ? asked : null });
+  set({ page: next, held: null, found: null, openWord: isLed ? openWord : null });
   saveSoon();
 }
 
