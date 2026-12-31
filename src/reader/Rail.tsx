@@ -58,7 +58,8 @@ export function Rail() {
   const places = spreadPins(
     [...groups.keys()].map((where) => ({ id: String(where), at: partOf(where) })),
     width,
-    pinSize + (largestGroup - 1) * faceStep,
+    pinSize,
+    (largestGroup - 1) * faceStep,
     handle,
   );
   const chapter = dragged === null ? undefined : book.chapters.filter((one) => one.page <= dragged).at(-1);

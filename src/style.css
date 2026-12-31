@@ -501,6 +501,7 @@ iframe {
   font-size: 15px;
   font-weight: 650;
   line-height: 1.25;
+  overflow-wrap: anywhere;
 }
 .book-note {
   display: block;
@@ -1171,7 +1172,7 @@ iframe {
   font-weight: 400;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
-  width: calc(24px + 16px * var(--digits));
+  width: calc(38px + 16px * var(--digits));
 }
 .rail-count span {
   font-weight: 400;
@@ -2188,14 +2189,14 @@ iframe {
   }
   /* Long enough for faces. A long title gives way. */
   .top-bar .rail {
-    min-width: 320px;
+    min-width: 334px;
   }
 }
 
 /* Low and narrow: the slider gets the room, and the first books of the shelf are in sight. */
 @media (max-height: 559px) and (max-width: 639px) {
   .rail-count {
-    width: calc(8px + 8px * var(--digits));
+    width: calc(16px + 8px * var(--digits));
   }
   .rail-count span {
     display: none;
