@@ -602,6 +602,27 @@ describe('a room', { concurrency: 5 }, () => {
     await context.close();
   });
 
+  it('says in a low window that a page never came, when the owner of the PDF has left', async () => {
+    const room = await Room.open('ana,minh');
+    await room.page.locator('iframe[name="minh"]').evaluate((frame) => (frame.style.height = '330px'));
+    await room.openFile('ana', 'two-columns.pdf');
+    const minh = room.of('minh');
+    await minh.locator(picture).waitFor();
+    await room.leave('ana');
+    await minh.getByText('owner left with the book').waitFor();
+    await room.key('minh', 'ArrowRight', 4);
+    const words = minh.locator('.panel:not([inert]) .page-gone');
+    await words.waitFor();
+    await room.page.waitForTimeout(500);
+    const bottom = await words.evaluate((one) => {
+      const range = document.createRange();
+      range.selectNodeContents(one);
+      return range.getBoundingClientRect().bottom;
+    });
+    assert.ok(bottom < 260, `the words end at ${bottom}`);
+    await room.done();
+  });
+
   it('goes on from the page of whoever read on alone', async () => {
     const room = await Room.open('ana,minh,yusuf');
     await room.openFree('ana', 'The Happy Prince');
@@ -1362,6 +1383,12 @@ describe('a room', { concurrency: 5 }, () => {
     assert.ok(Math.abs((await width()) - usualWidth * 1.37) <= 2);
     await ana.getByRole('button', { name: 'Bigger' }).click();
     assert.equal(await size.inputValue(), '150');
+    // The mouse is still on the button, and the wheel moves the page all the same.
+    const place = () => ana.locator('.panel:not([inert])').evaluate((panel) => panel.scrollTop);
+    const before = await place();
+    await room.page.mouse.wheel(0, 120);
+    await room.page.waitForTimeout(300);
+    assert.ok((await place()) > before);
     await size.fill('900');
     await size.press('Enter');
     assert.equal(await size.inputValue(), '400');

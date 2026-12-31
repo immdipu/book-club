@@ -1,7 +1,7 @@
 import { Minus, Plus } from 'lucide-react';
 import { useState } from 'react';
 import { useApp } from '../state.ts';
-import { changeTextSize, changeZoom, letterSizes, zooms } from './Pages.tsx';
+import { changeTextSize, changeZoom, letterSizes, scrollFromArrow, zooms } from './Pages.tsx';
 
 /** Smaller, bigger, or any number: the page in percent, or the letters of the large text. */
 export function SizeControl({ className, name }: { className: string; name?: string }) {
@@ -16,7 +16,7 @@ export function SizeControl({ className, name }: { className: string; name?: str
   const shown = typed ?? String(size);
 
   return (
-    <div className={className} role="group" aria-label="Size">
+    <div className={className} role="group" aria-label="Size" onWheel={name ? undefined : scrollFromArrow}>
       <button aria-label="Smaller" disabled={size <= least} onClick={() => change((Math.ceil(size / step) - 1) * step)}>
         <Minus size={16} aria-hidden="true" />
       </button>

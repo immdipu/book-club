@@ -8,7 +8,7 @@
     <link rel="icon" href="./icon.png" />
     <!-- GitHub Pages also shows this file at the top folder, where only the built app in book-club/ can run. -->
     <script>
-      if (location.host.endsWith('.github.io') && location.pathname === '/book-club/') location.replace('book-club/');
+      if (location.host.endsWith('.github.io') && location.pathname.replace('index.html', '') === '/book-club/') location.replace('book-club/');
     </script>
   </head>
   <body>

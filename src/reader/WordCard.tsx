@@ -139,7 +139,7 @@ function Meaning({ word, page, index, text }: { word: string; page: number; inde
       </div>
       <footer>
         {!isCompact && <HighlightButton page={page} index={index} text={text} />}
-        {entry && <small>Wiktionary</small>}
+        {entry && <small>Wiktionary, <span>CC BY-SA</span></small>}
       </footer>
     </section>
   );

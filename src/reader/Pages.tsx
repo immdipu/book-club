@@ -32,7 +32,7 @@ export function turnBack() {
 }
 
 /** The pointer often rests on the arrow that was just pressed. Rolling there moves the page too. */
-const scrollFromArrow = (event: ReactWheelEvent) => currentPanel?.scrollBy(0, event.deltaY);
+export const scrollFromArrow = (event: ReactWheelEvent) => currentPanel?.scrollBy(0, event.deltaY);
 
 export const calmMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
