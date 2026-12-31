@@ -35,3 +35,5 @@ jobs:
           fi
       - run: npm run test:room
       - run: npm run test:built
+        # Also after a failed scene, so one run shows everything that is wrong.
+        if: ${{ !cancelled() }}
