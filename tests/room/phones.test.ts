@@ -77,12 +77,15 @@ const fakeEngine = `
   }
 `;
 
-/** Writes down which voice speaks, and when. */
+/** Writes down which voice speaks, and when. With `window.isSlowSoon` the device gets slow after its first sentence. */
 const listenIn = () => {
   const heard: { voice: string; at: number }[] = ((window as any).heard = []);
   const play = HTMLMediaElement.prototype.play;
   HTMLMediaElement.prototype.play = function () {
-    if (this.src.startsWith('blob:')) heard.push({ voice: 'human', at: performance.now() });
+    if (this.src.startsWith('blob:')) {
+      heard.push({ voice: 'human', at: performance.now() });
+      if ((window as any).isSlowSoon) (window as any).slowness = 2.5;
+    }
     return play.call(this);
   };
   if (!('speechSynthesis' in window)) return;
@@ -204,20 +207,18 @@ describe('listening on phones', { concurrency: 4 }, () => {
     await button(room, 'ana', 'Listen together').click();
     await button(room, 'ana', 'Get the human voice').click();
     await room.of('ana').getByText('This device is too slow').waitFor();
+    // Not from here once the voice speaks: until that arrives, the next sentences could be finished already.
+    await room.of('minh').evaluate(() => ((window as any).isSlowSoon = true));
     await button(room, 'minh', /Get the voice/).click();
     await waitForVoice('ana', 'simple');
-    await waitForVoice('minh', 'human');
     assert.equal((await heard('ana')).at(-1)!.voice, 'simple');
-    assert.ok((await heard('minh')).every(({ voice }) => voice === 'human'));
 
-    // The next listener is slow too, and hears something soon.
-    const start = await room.of('minh').evaluate(() => {
-      (window as any).slowness = 2.5;
-      return performance.now();
-    });
+    // The other one starts with the human voice, gets slow too, and hears the simple one soon.
     await waitForVoice('minh', 'simple');
-    const first = (await heard('minh')).find(({ voice }) => voice === 'simple')!;
-    assert.ok(first.at - start < 15_000, `It took ${Math.round(first.at - start)} ms.`);
+    const [first, ...next] = await heard('minh');
+    assert.equal(first.voice, 'human');
+    const time = next.find(({ voice }) => voice === 'simple')!.at - first.at;
+    assert.ok(time < 15_000, `It took ${Math.round(time)} ms.`);
     await room.finish();
   });
 
