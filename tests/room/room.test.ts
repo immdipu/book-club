@@ -1142,6 +1142,29 @@ describe('a room', { concurrency: 5 }, () => {
     await context.close();
   });
 
+  it('puts the keyboard away with the first tap, and looks up a word with the next', async () => {
+    const context = await browser.newContext({ hasTouch: true });
+    const room = await Room.open('ana', '', context);
+    const ana = room.of('ana');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.key('ana', 'ArrowRight', 2);
+    await room.isOn('ana', 3);
+    const size = ana.getByLabel('Page size in percent');
+    await size.tap();
+    await size.pressSequentially('90');
+    const paper = (await ana.locator('.panel:not([inert]) .paper').boundingBox())!;
+    const tapWords = () => room.page.touchscreen.tap(paper.x + paper.width * 0.4, paper.y + paper.height * 0.4);
+    await tapWords();
+    await room.page.waitForTimeout(400);
+    assert.equal(await size.evaluate((field) => field === document.activeElement), false);
+    assert.equal(await size.inputValue(), '90');
+    assert.equal(await ana.locator('.word-card, .bars-off').count(), 0);
+    await tapWords();
+    await ana.locator('.word-card').waitFor();
+    await room.done();
+    await context.close();
+  });
+
   it('makes a bookmark with a finger, and takes it away again', async () => {
     const context = await browser.newContext({ hasTouch: true });
     const room = await Room.open('ana', '', context);

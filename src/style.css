@@ -1868,12 +1868,17 @@ iframe {
   .size-corner label span {
     display: none;
   }
-  /* Short tips need the whole width. */
+  /* A tip needs the whole width, so the control stands above it. */
   .size-corner:has(~ .hint) {
-    visibility: hidden;
+    bottom: calc(var(--bottom) + 74px);
   }
   .text-page {
     padding-right: 42px;
+  }
+}
+@media (max-width: 639px) and (max-height: 279px) {
+  .size-corner:has(~ .hint) {
+    visibility: hidden;
   }
 }
 .themes {

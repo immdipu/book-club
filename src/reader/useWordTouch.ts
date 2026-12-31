@@ -39,6 +39,12 @@ export function useWordTouch(page: number, findWord: (x: number, y: number, isHo
         cancel();
         return;
       }
+      // Someone has just typed a size: this tap only puts the keyboard away.
+      if (event.pointerType !== 'mouse' && document.activeElement instanceof HTMLInputElement) {
+        document.activeElement.blur();
+        cancel();
+        return;
+      }
       const word = find.current(event.clientX, event.clientY, false);
       start = { x: event.clientX, y: event.clientY, word };
       isHolding = false;
