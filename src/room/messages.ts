@@ -16,6 +16,9 @@ export type SharedBook = {
   chapters: Chapter[];
 };
 
+/** Whom the host has stopped. The value is null when the owner of the room did it, or else the name of who stood in. */
+export type Blocked = Record<string, string | null>;
+
 /** The one book the room is reading. The highest turn number wins, so everyone ends up with the same table. */
 export type Table = {
   turn: number;
@@ -26,8 +29,8 @@ export type Table = {
   reader: string;
   /** The page the room is on. It stays when the turn moves on, so whoever gets the turn continues from here. */
   page: number;
-  /** People the host has stopped. They can read along, but nothing they do reaches the others. */
-  blocked: string[];
+  /** They can read along, but nothing they do reaches the others. */
+  blocked: Blocked;
 };
 
 /** Where one person is. */
@@ -117,6 +120,14 @@ function readMark(value: unknown): Mark | null {
   return mood === 'love' || mood === 'funny' || mood === 'lost' ? { ...mark, mood } : mark;
 }
 
+function readBlocked(value: unknown): Blocked {
+  if (!isObject(value)) return {};
+  const names = Object.entries(value).filter(
+    (one): one is [string, string | null] => isText(one[0], 200) && (one[1] === null || isText(one[1], 200)),
+  );
+  return Object.fromEntries(names.slice(0, 200));
+}
+
 /** Reads a message from someone else's app. Anything unexpected becomes null and is ignored. */
 export function readMessage(data: unknown): Message | null {
   if (!isObject(data)) return null;
@@ -138,9 +149,7 @@ export function readMessage(data: unknown): Message | null {
       const book = data.table.book === null ? null : readBook(data.table.book);
       if (data.table.book !== null && !book) return null;
       if (!isCount(turn, highestTurn) || !isText(holder, 200) || !isText(reader, 200) || !isCount(page, mostPages)) return null;
-      const names = Array.isArray(data.table.blocked) ? data.table.blocked : [];
-      const blocked = names.filter((one) => isText(one, 200)).slice(0, 200);
-      return { type: 'table', table: { turn, book, holder, reader, page, blocked } };
+      return { type: 'table', table: { turn, book, holder, reader, page, blocked: readBlocked(data.table.blocked) } };
     }
     case 'want': {
       const { book, arrived } = data;
@@ -199,11 +208,14 @@ export function mainChapters(chapters: Chapter[], most = 200): Chapter[] {
 }
 
 /** Decides which of two tables counts. Two people opening a book in the same moment must agree. */
-export function newerTable(current: Table | null, arrived: Table): Table {
+export function newerTable(current: Table | null, arrived: Table, owner?: string): Table {
   if (!current || arrived.turn > current.turn) return arrived;
   if (arrived.turn < current.turn) return current;
-  const currentName = `${current.holder} ${current.reader} ${current.book?.id ?? ''} ${current.blocked}`;
-  const arrivedName = `${arrived.holder} ${arrived.reader} ${arrived.book?.id ?? ''} ${arrived.blocked}`;
+  const isCurrentTheOwners = current.holder === owner;
+  if (isCurrentTheOwners !== (arrived.holder === owner)) return isCurrentTheOwners ? current : arrived;
+  const nameOf = ({ holder, reader, book, blocked }: Table) => `${holder} ${reader} ${book?.id ?? ''} ${JSON.stringify(blocked)}`;
+  const currentName = nameOf(current);
+  const arrivedName = nameOf(arrived);
   return arrivedName < currentName ? arrived : current;
 }
 

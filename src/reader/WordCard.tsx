@@ -216,17 +216,18 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
       removeMark(mine.id);
       set({ asked: null });
     };
+    const label = mine.mood ? `Remove ${emojiOf(mine.mood)}` : 'Remove highlight';
     if (isSmall) {
       return (
-        <button className="icon is-on" aria-label="Remove highlight" onClick={remove}>
-          <Highlighter size={18} aria-hidden="true" />
+        <button className="icon is-on" aria-label={label} onClick={remove}>
+          {mine.mood ? emojiOf(mine.mood) : <Highlighter size={18} aria-hidden="true" />}
         </button>
       );
     }
     return (
       <button onClick={remove}>
         <X size={16} aria-hidden="true" />
-        {mine.mood ? `Remove ${emojiOf(mine.mood)}` : 'Remove highlight'}
+        {label}
       </button>
     );
   }

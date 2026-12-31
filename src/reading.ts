@@ -262,13 +262,15 @@ async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) 
     cover: cover || saved?.cover || (book.free ? freeBookCover(book.free) : ''),
     bookmarks: saved?.bookmarks ?? [],
     marks: saved?.marks ?? [],
+    visit: saved?.visit,
     words: saved?.words ?? [],
     zoom: saved?.zoom,
   };
   if (state.book?.key === book.key) {
     record.page = Math.max(state.ownPlace, state.page);
     record.bookmarks = state.bookmarks;
-    record.marks = state.marks.map(({ by: _by, ...mark }) => mark);
+    record.marks = state.marks;
+    record.visit = state.visit;
     record.words = state.words;
     record.zoom = state.look.zoom;
   }
@@ -320,15 +322,17 @@ export function showBook(book: OpenBook, startPage?: number) {
     saveNow();
     closePages(before);
   }
-  const { library, look } = get();
+  const { library, look, visit } = get();
   const saved = library.find((one) => one.key === book.key);
+  // From another room or another day, all of them are simply mine, and private.
+  const isSameVisit = saved?.visit === visit;
   const page = Math.min(startPage ?? saved?.page ?? 0, book.pageCount - 1);
   set({
     book,
     page,
     ownPlace: 0,
     bookmarks: saved?.bookmarks ?? [],
-    marks: (saved?.marks ?? []).map((mark) => ({ ...mark, by: null })),
+    marks: (saved?.marks ?? []).map((mark) => ({ ...mark, by: isSameVisit ? (mark.by ?? null) : null })),
     words: saved?.words ?? [],
     fingers: {},
     held: null,

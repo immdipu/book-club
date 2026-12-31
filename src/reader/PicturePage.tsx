@@ -210,8 +210,14 @@ function Marks({ page, text }: { page: number; text: PageText }) {
       <span key={`${key}-${index}`} className={`stroke ${kind}`} style={place(box)} />
     ));
 
-  // Faces and reactions stand in the margins, so they never cover the words.
-  const leftEdge = useMemo(() => Math.min(1, ...text.words.map((word) => word.x)), [text]);
+  // Faces and reactions stand in the margins, so they never cover the words. On a page with two columns each has its own.
+  const margins = useMemo(() => {
+    const lineStarts = new Map<number, number>();
+    for (const { line, x } of text.words) lineStarts.set(line, Math.min(x, lineStarts.get(line) ?? 1));
+    const left = `${Math.min(1, ...lineStarts.values()) * 100}%`;
+    const right = `${Math.max(0, ...text.words.map((word) => word.x + word.w)) * 100}%`;
+    return { left, right, isRight: (word: number) => lineStarts.get(text.words[word].line)! > 0.45 };
+  }, [text]);
   const askedWord = asked ? text.words[asked.word] : undefined;
   return (
     <div className="marks">
@@ -227,16 +233,25 @@ function Marks({ page, text }: { page: number; text: PageText }) {
         if (pointers.some(([, finger]) => text.words[finger.from].line === line)) return null;
         const { y, h } = text.words[group[0].from];
         const label = moodLabel(group);
-        const left = `max(${leftEdge * 100}% - 5px, 26px)`;
+        const isRight = margins.isRight(group[0].from);
+        // A label with two signs is 26 pixels wide. It ends at the edge of the screen or at the words, whichever comes first.
+        const left = isRight
+          ? `max(${margins.right}, min(${margins.right} + 5px, 100% - 26px))`
+          : `min(${margins.left}, max(${margins.left} - 5px, 26px))`;
         return (
-          <span key={`${line} ${label}`} className="mood" style={{ left, top: `${(y + h / 2) * 100}%` }}>
+          <span
+            key={`${line} ${label}`}
+            className={isRight ? 'mood right' : 'mood'}
+            style={{ left, top: `${(y + h / 2) * 100}%` }}
+          >
             {label}
           </span>
         );
       })}
       {pointers.map(([id, finger]) => {
         const { y, h } = text.words[finger.from];
-        return <PointingFace key={id} id={id} mood={moodOf(marks, id, finger)} left={leftEdge} top={y + h / 2} />;
+        const side = margins.isRight(finger.from) ? 'right' : 'left';
+        return <PointingFace key={id} id={id} mood={moodOf(marks, id, finger)} side={side} edge={margins[side]} top={y + h / 2} />;
       })}
     </div>
   );
@@ -252,13 +267,14 @@ function Rings({ places }: { places: CSSProperties[] }) {
 }
 
 /** The face of someone who points at a line. Everyone who reads along gets to see that line. */
-function PointingFace({ id, mood, left, top }: { id: string; mood: string; left: number; top: number }) {
+function PointingFace(props: { id: string; mood: string; side: 'left' | 'right'; edge: string; top: number }) {
+  const { id, mood, side, edge, top } = props;
   const face = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (face.current && get().following) bringIntoView(face.current, 'smooth');
   }, [top]);
   return (
-    <span ref={face} className="finger-face" style={{ left: `${left * 100}%`, top: `${top * 100}%` }}>
+    <span ref={face} className={`finger-face ${side}`} style={{ left: edge, top: `${top * 100}%` }}>
       <Avatar id={id} size={26} />
       {mood && <span className="face-mood">{mood}</span>}
     </span>

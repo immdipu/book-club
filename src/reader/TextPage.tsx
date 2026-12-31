@@ -1,4 +1,4 @@
-import { memo, useEffect, useMemo, useRef, useState } from 'react';
+import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { isCutByLineEnd, isReadable, type PageText } from '../book/pageText.ts';
 import type { Mark } from '../room/messages.ts';
 import { get, useApp, type OpenBook } from '../state.ts';
@@ -45,6 +45,7 @@ export function TextPage({ book, page }: { book: OpenBook; page: number }) {
       <article className={`flow letters-${letters}`} style={{ fontSize: textSize }} dir="auto">
         <Ribbon page={page} />
         {canFlow && <Paragraphs text={text} page={page} />}
+        {canFlow && <Reactions text={text} page={page} />}
         {text !== null && !canFlow && <OnlyPicture book={book} page={page} why={whyPicture} />}
       </article>
     </div>
@@ -64,11 +65,10 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
   const asked = useApp((state) => state.asked);
   const found = useApp((state) => state.found);
 
-  const { inked, deep, moody, moods } = useMemo(() => {
+  const { inked, deep, moody } = useMemo(() => {
     const inked = new Set<number>();
-    /** Words with a reaction, and what stands beside the first of them. */
+    /** Words with a reaction. */
     const moody = new Set<number>();
-    const moods = new Map<number, Mark[]>();
     // Words that are held right now would not show on a highlight, so there it is deeper.
     const deep = new Set<number>();
     const paint = (from: number, to: number, isHeld: boolean) => {
@@ -84,7 +84,6 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
         continue;
       }
       for (let word = mark.from; word <= mark.to; word += 1) moody.add(word);
-      moods.set(mark.from, [...(moods.get(mark.from) ?? []), mark]);
     }
     for (const finger of Object.values(fingers)) {
       // Words that were just kept already have their colour.
@@ -92,7 +91,7 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
       if (finger.page === page && !isKept) paint(finger.from, finger.to, true);
     }
     if (held?.page === page) paint(held.from, held.to, true);
-    return { inked, deep, moody, moods };
+    return { inked, deep, moody };
   }, [marks, fingers, held, page, text]);
 
   const faces = useMemo(() => {
@@ -101,11 +100,6 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
     return byWord;
   }, [fingers, page]);
 
-  const moodBeside = (index: number) => {
-    const face = faces.get(index);
-    if (face !== undefined) return moodOf(moods.get(index) ?? [], face, fingers[face]);
-    return moodLabel(moods.get(index) ?? []);
-  };
   const askedWord = asked?.page === page ? asked.word : -1;
   const isFound = (index: number) => found?.page === page && index >= found.from && index <= found.to;
   return text.paragraphs
@@ -115,6 +109,7 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
       for (let index = one.from; index <= one.to; index += 1) {
         const isCut = isCutByLineEnd(text.words, index) && index < one.to;
         const word = text.words[index];
+        const face = faces.get(index);
         words.push(
           <FlowWord
             key={index}
@@ -124,10 +119,10 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
             isInked={inked.has(index)}
             isDeep={deep.has(index)}
             isMoody={moody.has(index)}
-            mood={moodBeside(index)}
+            mood={face === undefined ? '' : moodOf(marks.filter((mark) => mark.page === page), face, fingers[face])}
             isRinged={index === askedWord || isFound(index)}
             isTarget={isFound(index) && index === found?.from}
-            face={faces.get(index)}
+            face={face}
           />,
         );
       }
@@ -141,6 +136,48 @@ function Paragraphs({ text, page }: { text: PageText; page: number }) {
     });
 }
 
+/** What stands in the margin beside each line. Which words share a line depends on the screen, so this measures it. */
+function Reactions({ text, page }: { text: PageText; page: number }) {
+  const marks = useApp((state) => state.marks);
+  const fingers = useApp((state) => state.fingers);
+  const holder = useRef<HTMLDivElement>(null);
+  const [labels, setLabels] = useState<{ top: number; label: string }[]>([]);
+  useLayoutEffect(() => {
+    const flow = holder.current!.parentElement!;
+    /** How far down the middle of the word's line is. */
+    const middleOf = (word: number) => {
+      const element = flow.querySelector<HTMLElement>(`[data-word="${word}"]`);
+      const lineHeight = element?.getClientRects()[0]?.height ?? 0;
+      return element ? element.offsetTop + lineHeight / 2 : -1;
+    };
+    const place = () => {
+      const byLine = new Map<number, Mark[]>();
+      for (const mark of marks) {
+        if (!mark.mood || mark.page !== page) continue;
+        const top = middleOf(mark.from);
+        byLine.set(top, [...(byLine.get(top) ?? []), mark]);
+      }
+      // A face takes the place for a moment, and shows its own reaction.
+      for (const finger of Object.values(fingers)) if (finger.page === page) byLine.delete(middleOf(finger.from));
+      byLine.delete(-1);
+      setLabels([...byLine].map(([top, group]) => ({ top, label: moodLabel(group) })));
+    };
+    place();
+    const watcher = new ResizeObserver(place);
+    watcher.observe(flow);
+    return () => watcher.disconnect();
+  }, [marks, fingers, text, page]);
+  return (
+    <div ref={holder}>
+      {labels.map(({ top, label }) => (
+        <span key={`${top} ${label}`} className="mood" style={{ top }}>
+          {label}
+        </span>
+      ))}
+    </div>
+  );
+}
+
 type FlowWordProps = {
   index: number;
   text: string;
@@ -148,6 +185,7 @@ type FlowWordProps = {
   isInked: boolean;
   isDeep: boolean;
   isMoody: boolean;
+  /** What the person who points at this word feels about it. */
   mood: string;
   isRinged: boolean;
   /** The first of the words someone jumped to. */
@@ -175,11 +213,6 @@ const FlowWord = memo(function FlowWord(props: FlowWordProps) {
         <span className="flow-face">
           <Avatar id={face} size={20} />
           {mood && <span className="face-mood">{mood}</span>}
-        </span>
-      )}
-      {mood && !face && (
-        <span key={mood} className="mood">
-          {mood}
         </span>
       )}
       {space ? `${text} ` : text}

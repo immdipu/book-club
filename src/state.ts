@@ -49,6 +49,8 @@ export type Sheet = 'contents' | 'look' | 'people' | null;
 export type State = {
   // The room
   me: Person | null;
+  /** This visit to this room. It stays when Free4Talk starts the app again. */
+  visit: string;
   /** Everyone in the room, me too. */
   people: Person[];
   minimized: boolean;
@@ -108,6 +110,7 @@ export function readLook(): Look {
 
 export const useApp = create<State>()(() => ({
   me: null,
+  visit: '',
   people: [],
   minimized: false,
   others: {},

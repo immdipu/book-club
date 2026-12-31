@@ -815,16 +815,19 @@ iframe {
 }
 /* The red ones would sink into dark paper. */
 [data-theme='night'] :is(.mood, .face-mood, .held-mood) {
-  filter: brightness(1.4);
+  filter: drop-shadow(0 0 0.7px #fff) drop-shadow(0 0 0.7px #fff);
 }
 .marks > .mood {
   transform: translate(-100%, -50%);
+}
+.marks > .mood.right {
+  transform: translate(0, -50%);
 }
 /* The margin beside large text has the width of one letter, so more of them stand below each other. */
 .flow .mood {
   left: -20px;
   width: 17px;
-  margin-top: 0.6em;
+  transform: translateY(-50%);
   text-align: center;
   white-space: normal;
   overflow-wrap: anywhere;
@@ -858,6 +861,9 @@ iframe {
   position: absolute;
   margin: -13px 0 0 -33px;
   animation: appear 200ms ease-out;
+}
+.finger-face.right {
+  margin-left: 7px;
 }
 
 /* Bookmark ribbon */

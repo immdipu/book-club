@@ -37,6 +37,8 @@ type Follower = {
   /** How many pieces may be on the way at once. */
   atOnce: number;
   quickestTrip: number;
+  /** When they started over lately. */
+  starts: number[];
   isBusy: boolean;
 };
 
@@ -60,14 +62,20 @@ export class PageSender {
 
   asked(from: string, want: Want) {
     let follower = this.followers.get(from);
-    if (!follower || want.again) {
+    const now = performance.now();
+    const starts = (follower?.starts ?? []).filter((at) => now - at < 20_000);
+    // Coming back a few times is normal. Someone who starts over all the time would fill the line for everybody.
+    if (!follower || (want.again && starts.length < 4)) {
       const count = follower?.count ?? 0;
-      follower = { want, sent: new Map(), count, onTheWay: [], atOnce: 3, quickestTrip: Infinity, isBusy: false };
+      starts.push(now);
+      follower = { want, sent: new Map(), count, onTheWay: [], atOnce: 3, quickestTrip: Infinity, starts, isBusy: false };
       this.followers.set(from, follower);
     }
-    const confirmed = follower.onTheWay.find((piece) => piece.number === want.arrived);
-    if (confirmed) learnPace(follower, performance.now() - confirmed.sentAt);
-    follower.onTheWay = follower.onTheWay.filter((piece) => piece.number > want.arrived);
+    // Nobody can have a piece that never went out.
+    const arrived = want.arrived > follower.count ? 0 : want.arrived;
+    const confirmed = follower.onTheWay.find((piece) => piece.number === arrived);
+    if (confirmed) learnPace(follower, now - confirmed.sentAt);
+    follower.onTheWay = follower.onTheWay.filter((piece) => piece.number > arrived);
 
     const before = follower.sent;
     follower.want = want;

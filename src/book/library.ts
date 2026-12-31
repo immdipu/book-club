@@ -5,7 +5,7 @@
 
 import type { Mark } from '../room/messages.ts';
 
-export type SavedMark = Omit<Mark, 'by'>;
+export type SavedMark = Omit<Mark, 'by'> & { by?: string | null };
 export type SavedWord = { word: string; page: number; sentence: string };
 
 export type SavedBook = {
@@ -18,6 +18,8 @@ export type SavedBook = {
   cover: string;
   bookmarks: number[];
   marks: SavedMark[];
+  /** In which visit to which room I kept them. After that the names beside them mean nothing any more. */
+  visit?: string;
   words: SavedWord[];
   zoom?: number;
   /** Taken off the shelf. The files go a little later, so there is time to undo. */

@@ -33,7 +33,15 @@ export function PeopleSheet() {
   const mayBlock = useApp(isHost);
   const isStopped = useApp(amBlocked);
   const blocked = useApp(useShallow((state) => state.people.map(({ id }) => id).filter((id) => isBlocked(state, id))));
-  const listed = people.filter((person) => person.id !== me?.id);
+  // Someone can scribble and leave. As long as their highlights are here, the host can still block them.
+  const gone = useApp(
+    useShallow((state) => {
+      if (!isHost(state)) return [];
+      const makers = new Set(state.marks.map((mark) => mark.by).filter((id) => id !== null));
+      return [...makers].filter((id) => !state.people.some((person) => person.id === id));
+    }),
+  );
+  const listed = [...people.map((person) => person.id).filter((id) => id !== me?.id), ...gone];
   const closing = (action: () => void) => () => {
     action();
     set({ sheet: null });
@@ -46,7 +54,7 @@ export function PeopleSheet() {
     <Sheet title="People reading">
       <h2 className="sheet-title">{title}</h2>
       <ul className="people">
-        {listed.map(({ id }) => {
+        {listed.map((id) => {
           const here = others[id];
           const isInBook = inRoomBook.includes(id);
           const isOut = blocked.includes(id);
@@ -59,7 +67,7 @@ export function PeopleSheet() {
                 <Name id={id} width={130} />
                 <span>
                   {isOut && 'Blocked, can only read along'}
-                  {!isInBook && !isOut && 'Not in this book'}
+                  {!isInBook && !isOut && (gone.includes(id) ? 'Left, but highlights are still here' : 'Not in this book')}
                   {isInBook && id === reader && `Reading aloud, page ${here.page + 1}`}
                   {isWaiting && (
                     <b>

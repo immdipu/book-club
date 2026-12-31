@@ -7,6 +7,7 @@ import {
   newerTable,
   pickInk,
   readMessage,
+  type Blocked,
   type Here,
   type Message,
   type SharedBook,
@@ -28,7 +29,7 @@ const table = (turn: number, holder: string, reader = holder): Table => ({
   reader,
   page: 4,
   book: { ...book, id: `by-${holder}` },
-  blocked: [],
+  blocked: {},
 });
 
 test('everyone ends up with the same table, whatever order it arrives in', () => {
@@ -41,6 +42,9 @@ test('everyone ends up with the same table, whatever order it arrives in', () =>
     }
   }
   assert.equal(results.size, 1);
+  const [zoe, ana] = [table(6, 'zoe'), table(6, 'ana')];
+  assert.equal(newerTable(zoe, ana, 'zoe'), zoe, 'at the same moment the owner of the room comes first');
+  assert.equal(newerTable(ana, zoe, 'zoe'), zoe);
 });
 
 test('the turn goes back to the holder, then to nobody', () => {
@@ -71,7 +75,7 @@ test('only somebody who has the book open can be the reader', () => {
 test('strangers cannot take the turn or the book, and nobody is stuck without a host', () => {
   // Ana opened the app, Minh opened the book, Yusuf reads aloud, Leo just came in.
   const names = ['ana', 'minh', 'yusuf', 'leo'];
-  const room = (me: string, { gone = [] as string[], away = false, blocked = [] as string[], free = 'alice' as string | null } = {}) => {
+  const room = (me: string, { gone = [] as string[], away = false, blocked = {} as Blocked, free = 'alice' as string | null } = {}) => {
     const present = names.filter((id) => !gone.includes(id));
     const here = (id: string): Here =>
       ({ book: 'by-minh', page: 0, following: true, handUp: false, offer: null, away: away && id === 'yusuf', ink: 0, turn: 3 });
@@ -92,22 +96,31 @@ test('strangers cannot take the turn or the book, and nobody is stuck without a 
   assert.deepEqual(who(mayTakeTurn, { away: true }), ['ana', 'minh'], 'they can still be asked');
   assert.deepEqual(who(mayTakeTurn, { away: true, gone: ['ana', 'minh'] }), ['leo'], 'nobody is left to ask');
   assert.deepEqual(who(mayTakeTurn, { gone: ['ana', 'minh', 'yusuf'] }), ['leo']);
-  assert.equal(mayChangeBook(room('leo', { gone: ['minh'], free: null })), true, 'the PDF is gone');
+  assert.deepEqual(who(mayChangeBook, { gone: ['minh'], free: null }), ['ana'], 'the PDF is gone, but Ana can be asked');
+  assert.deepEqual(who(mayChangeBook, { gone: ['ana', 'minh'], free: null }), ['yusuf', 'leo'], 'the PDF is gone');
+  assert.deepEqual(who(mayChangeBook, { gone: ['ana', 'minh'] }), ['yusuf']);
   assert.equal(mayChangeBook(room('ana'), 'leo'), false, 'the same rule for what arrives');
-  assert.equal(mayTakeTurn(room('leo', { gone: ['yusuf', 'ana', 'minh'], blocked: ['leo'] })), false);
+  assert.equal(mayTakeTurn(room('leo', { gone: ['yusuf', 'ana', 'minh'], blocked: { leo: null } })), false);
   assert.equal(hostOf(room('leo')), 'ana');
   assert.equal(hostOf(room('leo', { gone: ['ana'] })), 'minh');
-  assert.equal(hostOf(room('leo', { gone: ['ana', 'minh'] })), null);
+  assert.equal(hostOf(room('leo', { gone: ['ana', 'minh'] })), 'yusuf');
+  assert.equal(hostOf(room('leo', { gone: ['ana', 'minh', 'yusuf'] })), null);
   assert.equal(deciderOf(room('leo', { gone: ['ana', 'minh'] })), 'yusuf');
-  assert.equal(isBlocked(room('leo', { blocked: ['ana'] }), 'ana'), false, 'nobody blocks the host');
+  assert.equal(isBlocked(room('leo', { blocked: { ana: 'minh' } }), 'ana'), false, 'nobody blocks the host');
+  // Minh stands in for Ana. What he decides ends when she is back, and when he leaves.
+  assert.equal(isBlocked(room('leo', { blocked: { leo: 'minh' }, gone: ['ana'] }), 'leo'), true);
+  assert.equal(isBlocked(room('leo', { blocked: { leo: 'minh' } }), 'leo'), false);
+  assert.equal(isBlocked(room('leo', { blocked: { leo: 'minh' }, gone: ['ana', 'minh'] }), 'leo'), false);
+  assert.equal(isBlocked(room('leo', { blocked: { leo: null }, gone: ['ana'] }), 'leo'), true, 'Ana decided it');
 });
 
 test('the margin has room for two feelings, or one and a number', () => {
-  const mark = (mood?: 'love' | 'funny' | 'lost') => ({ id: '', page: 0, from: 0, to: 0, by: null, text: '', mood });
+  const mark = (by: string, mood: 'love' | 'funny' | 'lost') => ({ id: '', page: 0, from: 0, to: 0, by, text: '', mood });
   assert.equal(moodLabel([]), '');
-  assert.equal(moodLabel([mark('love')]), '❤️');
-  assert.equal(moodLabel([mark('love'), mark('love')]), '❤️2');
-  assert.equal(moodLabel([mark('love'), mark('lost'), mark('funny'), mark('lost')]), '❓❤️');
+  assert.equal(moodLabel([mark('ana', 'love')]), '❤️');
+  assert.equal(moodLabel([mark('ana', 'love'), mark('minh', 'love')]), '❤️2');
+  assert.equal(moodLabel([mark('ana', 'love'), mark('ana', 'love')]), '❤️', 'it counts people');
+  assert.equal(moodLabel([mark('ana', 'love'), mark('ana', 'lost'), mark('ana', 'funny'), mark('minh', 'funny')]), '😂❓');
 });
 
 test('two people never keep the same colour', () => {
@@ -180,6 +193,7 @@ function readTogether(people: string[], { kilobytesPerSecond = 5000, delay = 5 }
     line,
     followers,
     turnTo: (page: number) => everyone.forEach((one) => one.watch(page, page + 1)),
+    ask: (id: string, want: Want) => room.sender.asked(id, want),
     comeBack(id: string) {
       followers[id].close();
       followers[id] = join(id);
@@ -242,6 +256,23 @@ test('sending pages', { concurrency: true }, async (sending) => {
       const picture = words + (await room.until((one) => one.picture(10)));
       assert.ok(words < 1500, `the words took ${Math.round(words)} ms`);
       assert.ok(picture < 5000, `the picture took ${Math.round(picture)} ms`);
+    }),
+    sending.test('nobody can fill the line by starting over all the time', async () => {
+      const room = readTogether(['minh', 'leo'], { kilobytesPerSecond: 250 });
+      room.turnTo(0);
+      await room.until((one) => one.picture(1));
+      const { minh, leo } = room.followers;
+      const flood = setInterval(() => {
+        room.ask('leo', { type: 'want', book: 'b1', pages: [{ page: 1, have: 0 }], arrived: 0, isFlipping: false, again: true });
+        room.ask('leo', { type: 'want', book: 'b1', pages: [{ page: 2, have: 0 }], arrived: 1e9, isFlipping: false, again: false });
+      }, 50);
+      await calm(1500);
+      minh.watch(40, 41);
+      const started = performance.now();
+      await Promise.race([minh.picture(40), calm(4000)]);
+      clearInterval(flood);
+      leo.close();
+      assert.ok(performance.now() - started < 3000, 'the page did not come');
     }),
     sending.test('on a fast line to the other side of the world a page takes a moment, not seconds', async () => {
       const room = readTogether(['minh'], { delay: 150 });

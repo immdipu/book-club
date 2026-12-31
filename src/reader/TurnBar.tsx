@@ -1,4 +1,5 @@
 import { Hand, X } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import {
   answerOffer,
   goToRoom,
@@ -25,11 +26,11 @@ import {
 import { set, useApp, type State } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 
-/** Taking turns only matters once somebody else is in the book. */
+/** Taking turns only matters once somebody else is in the book, or would like to open another one. */
 export function showsTurns(state: State): boolean {
   if (!state.me) return false;
   if (!state.together) return isOffering(state);
-  return companions(state).length > 0 || isBookGone(state);
+  return companions(state).length > 0 || offersToMe(state).length > 0 || isBookGone(state);
 }
 
 /** Says whose turn it is to read aloud, and offers the one thing you can do about it. */
@@ -46,7 +47,7 @@ export function TurnBar() {
 
   if (!isShown || !me) return null;
   if (isAsking) return <MyOffer />;
-  if (offer !== undefined) return <Offer id={offer} />;
+  if (offer !== undefined) return <Offer key={offer} id={offer} />;
   if (isGone) {
     return (
       <div className="turn-bar">
@@ -114,6 +115,12 @@ function ListenerButton({ isAway }: { isAway: boolean }) {
 /** Someone would like to open another book, and it is up to me. */
 function Offer({ id }: { id: string }) {
   const title = useApp((state) => state.others[id]?.offer);
+  // It comes up where "Pass the turn" was. A finger that was already on its way there must not open a stranger's book.
+  const [isReady, setReady] = useState(false);
+  useEffect(() => {
+    const timer = setTimeout(() => setReady(true), 700);
+    return () => clearTimeout(timer);
+  }, []);
   return (
     <div className="turn-bar">
       <Avatar id={id} size={26} />
@@ -123,7 +130,7 @@ function Offer({ id }: { id: string }) {
           Wants to open {title}
         </span>
       </span>
-      <button className="quiet" onClick={() => answerOffer(id, true)}>
+      <button className="quiet" disabled={!isReady} onClick={() => answerOffer(id, true)}>
         Open it
       </button>
       <button className="icon" aria-label="Not now" onClick={() => answerOffer(id, false)}>

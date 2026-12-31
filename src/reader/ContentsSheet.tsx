@@ -173,7 +173,7 @@ function MarkList() {
               <small>{mark.page + 1}</small>
             </button>
             {isMine || amHost ? (
-              <button className="icon" aria-label="Remove this highlight" onClick={() => removeMark(mark.id)}>
+              <button className="icon" aria-label={mark.mood ? 'Remove this reaction' : 'Remove this highlight'} onClick={() => removeMark(mark.id)}>
                 <X size={17} aria-hidden="true" />
               </button>
             ) : (

@@ -31,22 +31,27 @@ export const isMyTurn = (state: State) => state.together && state.me !== null &&
 
 // ---- Who may do what. Rooms are open to strangers, so nobody can take the book from those who opened it. ----
 
-const ownerOf = ({ people }: State) => people.find((person) => person.role === 'OWNER')?.id;
+export const ownerOf = ({ people }: State) => people.find((person) => person.role === 'OWNER')?.id;
 
-/** The host looks after the room: whoever opened Book Club here. Without them it is whoever opened the book. */
+/** The host looks after the room: whoever opened Book Club here, or else whoever opened the book, or else the reader. */
 export function hostOf(state: State): string | null {
   const { people, table } = state;
   const owner = ownerOf(state);
   if (owner !== undefined) return owner;
   const isHolderHere = table !== null && table.book !== null && people.some((person) => person.id === table.holder);
-  return isHolderHere ? table.holder : null;
+  return isHolderHere ? table.holder : readerOf(state);
 }
 
 export const isHost = (state: State) => state.me !== null && hostOf(state) === state.me.id;
 
 /** The host stopped this person. They read along, and that is all. */
-export const isBlocked = (state: State, id: string) =>
-  (state.table?.blocked.includes(id) ?? false) && id !== ownerOf(state);
+export function isBlocked(state: State, id: string): boolean {
+  const by = state.table?.blocked[id];
+  const owner = ownerOf(state);
+  if (by === undefined || id === owner) return false;
+  // Whoever stands in for the owner can stop people only while they are here themselves.
+  return by === null || (owner === undefined && state.people.some((person) => person.id === by));
+}
 
 export const amBlocked = (state: State) => state.me !== null && isBlocked(state, state.me.id);
 
@@ -80,10 +85,11 @@ export function mayTakeTurn(state: State): boolean {
 export function mayChangeBook(state: State, id = state.me?.id): boolean {
   if (id === undefined) return true;
   if (isBlocked(state, id)) return false;
-  // Nobody can go on with a PDF whose owner has left.
-  if (!canJoin(state) || isInCharge(state, id)) return true;
+  if (isInCharge(state, id)) return true;
   const decider = deciderOf(state);
-  return decider === null || decider === id;
+  if (decider === null || decider === id) return true;
+  // Nobody can go on with a PDF whose owner has left. Then only someone in charge has to be asked.
+  return !canJoin(state) && !isInCharge(state, decider);
 }
 
 /** I asked to open the book on my screen for everyone, and still read it alone. */

@@ -55,9 +55,8 @@
       const listFor = (person) => [...people.values()].filter((one) => one.ready && one !== person).map(({ id, role }) => ({ id, role }));
       const tellEveryone = () => people.forEach((one) => one.ready && post(one, { cmd: 'PARTICIPANT_LIST', data: listFor(one) }));
 
-      function join(id, size) {
+      function join(id, size, role = people.size === 0 && !window.hadOwner ? 'OWNER' : 'GUEST') {
         if (people.has(id)) return;
-        const role = people.size === 0 && !window.hadOwner ? 'OWNER' : 'GUEST';
         window.hadOwner = true;
         const [width, height] = sizes[size] ?? sizes.phone;
         const figure = document.createElement('figure');
