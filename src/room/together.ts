@@ -25,11 +25,27 @@ import {
   type Here,
   type Mark,
   type Message,
+  type Mood,
   type SharedBook,
   type Table,
 } from './messages.ts';
 import { PageSender, RemotePages } from './pageSharing.ts';
-import { canJoin, companions, isHandUp, isMyTurn, mayChangeBook, othersNeedMyPages, readerOf } from './who.ts';
+import {
+  amBlocked,
+  canJoin,
+  companions,
+  deciderOf,
+  hostOf,
+  isBlocked,
+  isHandUp,
+  isHost,
+  isInCharge,
+  isMyTurn,
+  isOffering,
+  mayChangeBook,
+  othersNeedMyPages,
+  readerOf,
+} from './who.ts';
 
 let sender: PageSender | null = null;
 
@@ -55,7 +71,8 @@ function whereIAm(): Here {
   const state = get();
   const { together, table, page, following, minimized, ink } = state;
   const book = together ? (table?.book?.id ?? null) : null;
-  return { book, page, following, handUp: isHandUp(state), away: minimized, ink, turn: table?.turn ?? 0 };
+  const offer = isOffering(state) ? state.book!.title.slice(0, longestTitle) : null;
+  return { book, page, following, handUp: isHandUp(state), offer, away: minimized, ink, turn: table?.turn ?? 0 };
 }
 
 let lastTold = '';
@@ -69,8 +86,10 @@ function tellWhereIAm() {
 }
 
 function setTable(change: Partial<Table>) {
+  if (amBlocked(get())) return;
   const { table, page } = get();
-  const next: Table = { book: null, holder: myId(), reader: myId(), page, ...table, ...change, turn: (table?.turn ?? 0) + 1 };
+  const start = { book: null, holder: myId(), reader: myId(), page, blocked: [] };
+  const next: Table = { ...start, ...table, ...change, turn: (table?.turn ?? 0) + 1 };
   set({ table: next });
   tell({ type: 'table', table: next });
 }
@@ -139,19 +158,21 @@ export async function startReading(open: (signal: AbortSignal) => Promise<OpenBo
     goAlong();
     return;
   }
-  if (plan === 'alone') leaveTable();
+  if (plan === 'alone' || plan === 'ask') leaveTable();
   stopSending();
   showBook(book);
+  // They can read it by themselves until someone answers.
+  set({ offer: plan === 'ask' ? book.key : null });
   if (plan === 'join') joinWith(book);
   if (plan === 'share') putOnTable(book);
   tellWhereIAm();
 }
 
 /** What opening this book does to the room. Null means that it should not open after all. */
-async function planFor(book: OpenBook): Promise<'join' | 'share' | 'alone' | null> {
+async function planFor(book: OpenBook): Promise<'join' | 'share' | 'ask' | 'alone' | null> {
   const state = get();
   const current = state.table?.book;
-  if (!current || companions(state).length === 0) return 'share';
+  if (!current || companions(state).length === 0) return amBlocked(state) ? 'alone' : 'share';
   if (current.key === book.key) {
     const someoneElseSharesIt = state.table!.holder !== myId() && canJoin(state);
     return book.free || someoneElseSharesIt ? 'join' : 'share';
@@ -162,6 +183,7 @@ async function planFor(book: OpenBook): Promise<'join' | 'share' | 'alone' | nul
         title: book.title,
         current: current.title,
         canShare: mayChangeBook(state),
+        canAsk: !mayChangeBook(state) && !amBlocked(state),
         canReadAlone: !othersNeedMyPages(state),
         answer: (choice) => {
           set({ swapQuestion: null });
@@ -176,8 +198,43 @@ async function planFor(book: OpenBook): Promise<'join' | 'share' | 'alone' | nul
 function putOnTable(book: OpenBook) {
   const shared = shareable(book);
   startSending(shared, book);
-  set({ together: true, following: true, leftBook: null });
+  set({ together: true, following: true, leftBook: null, offer: null });
   setTable({ book: shared, holder: myId(), reader: myId(), page: get().page });
+}
+
+/** The room is free, or someone in charge said yes: my book goes on the table. */
+export function openMyOffer() {
+  const { book } = get();
+  if (!book || !isOffering(get())) return;
+  putOnTable(book);
+  tellWhereIAm();
+}
+
+export function takeBackOffer() {
+  set({ offer: null });
+  tellWhereIAm();
+}
+
+/** Whom I told to open their book for everyone. */
+let invited: string | null = null;
+
+/** Somebody asked to open another book for everyone. */
+export function answerOffer(id: string, yes: boolean) {
+  const { others } = get();
+  if (yes) invited = id;
+  set({ others: { ...others, [id]: { ...others[id], offer: null } } });
+  sendToRoom([id], { type: 'answer', yes });
+}
+
+function receiveAnswer(from: string, yes: boolean) {
+  const state = get();
+  if (!isOffering(state) || (!isInCharge(state, from) && readerOf(state) !== from)) return;
+  if (yes) {
+    openMyOffer();
+    return;
+  }
+  takeBackOffer();
+  showNotice('wants to keep the book the room is reading.', from);
 }
 
 // ---- Joining the room's book ----
@@ -187,7 +244,7 @@ function joinWith(book: OpenBook) {
   const { table, me, library } = get();
   if (!table?.book) return;
   const saved = table.holder === me?.id ? undefined : library.find((one) => one.key === book.key);
-  set({ together: true, following: true, leftBook: null, ownPlace: saved?.page ?? 0 });
+  set({ together: true, following: true, leftBook: null, offer: null, ownPlace: saved?.page ?? 0 });
   setPage(table.page);
   // I closed the app and came back to the PDF that I share. No message can make my app send any other.
   if (!sender && isMyShare(table.book)) startSending(table.book, book);
@@ -280,8 +337,9 @@ function leaveTable() {
     stopSending();
     setTable({ book: null, holder: myId() });
   } else if (hadTurn && readers.length > 0) {
-    const opener = readers.includes(table.holder) ? table.holder : readers[0];
-    setTable({ reader: hands.find((id) => readers.includes(id)) ?? opener });
+    const opener = readers.includes(table.holder) ? table.holder : readers.find((id) => !isBlocked(state, id));
+    const next = hands.find((id) => readers.includes(id)) ?? opener;
+    if (next) setTable({ reader: next });
   }
 }
 
@@ -314,6 +372,57 @@ export function closeForEveryone() {
   setTable({ book: null });
   if (together) closeBook();
   tellWhereIAm();
+}
+
+/** The host stops someone who disturbs. What they drew goes from every screen, and so does a book of theirs. */
+export function block(id: string) {
+  const { table, together } = get();
+  const blocked = [...(table?.blocked ?? []), id];
+  if (table?.book && table.holder === id && table.book.free === null) {
+    // The table keeps the holder's name. From this their app knows that it means their book.
+    setTable({ blocked, book: null });
+    if (together) closeBook();
+  } else {
+    const holder = table?.holder === id ? myId() : table?.holder;
+    const reader = table?.reader === id ? myId() : table?.reader;
+    setTable({ blocked, holder: holder ?? myId(), reader: reader ?? myId() });
+  }
+  tellWhereIAm();
+  showNotice('can only read along now.', id, () => unblock(id));
+}
+
+export function unblock(id: string) {
+  setTable({ blocked: (get().table?.blocked ?? []).filter((one) => one !== id) });
+  tellWhereIAm();
+}
+
+/** Nothing from people who are blocked stays on my screen. */
+function clearBlocked(state: State) {
+  const { table, me, marks, fingers, hands } = state;
+  const isGone = (id: string | null) => id !== null && id !== me?.id && isBlocked(state, id);
+  if (!table?.blocked.some(isGone)) return;
+  if (marks.some((mark) => isGone(mark.by))) setMarks(marks.filter((mark) => !isGone(mark.by)));
+  if (Object.keys(fingers).some(isGone)) {
+    set({ fingers: Object.fromEntries(Object.entries(fingers).filter(([id]) => !isGone(id))) });
+  }
+  if (hands.some(isGone)) set({ hands: hands.filter((id) => !isGone(id)) });
+}
+
+/** The table changed, and with it perhaps who is blocked. */
+function noticeBlocks(state: State, before: State) {
+  if (state.table === before.table) return;
+  clearBlocked(state);
+  if (amBlocked(state) === amBlocked(before)) return;
+  if (amBlocked(state)) {
+    set({ handUp: null, offer: null });
+    showNotice('You can only read along now.');
+    return;
+  }
+  showNotice('You can take part again.');
+  const mine = state.marks.filter((mark) => mark.by !== null && mark.by === state.me?.id);
+  if (state.together && state.table?.book && mine.length > 0) {
+    tell({ type: 'marks', book: state.table.book.id, marks: mine });
+  }
 }
 
 /** Back from reading alone: to the room's book, or with my book when nobody else is reading. */
@@ -427,7 +536,7 @@ let lastFingerAt = 0;
 /** Shows everyone the words under my finger while I hold them. */
 export function showFinger(finger: Finger | null) {
   const { together, table } = get();
-  if (!together || !table?.book) return;
+  if (!together || !table?.book || amBlocked(get())) return;
   const now = performance.now();
   if (finger && !finger.done && now - lastFingerAt < 70) return;
   lastFingerAt = now;
@@ -435,12 +544,16 @@ export function showFinger(finger: Finger | null) {
   tell({ type: 'finger', book: table.book.id, finger }, protocol);
 }
 
-export function addMark(page: number, from: number, to: number, text: string) {
+/** Keeps a highlight, or with a mood what I feel about these words. */
+export function addMark(page: number, from: number, to: number, text: string, mood?: Mood) {
   const { me, marks, together, table } = get();
-  // What I mark while I read alone gets no name, so it stays with me.
-  const by = together ? (me?.id ?? null) : null;
-  const mark: Mark = { id: newId(), page, from, to, by, text: text.slice(0, 1900) };
+  // What I mark while I read alone or am blocked gets no name. It stays with me.
+  const by = together && !amBlocked(get()) ? (me?.id ?? null) : null;
+  const isSame = (one: Mark) => one.page === page && one.from === from && one.to === to && one.by === by && one.mood === mood;
+  if (marks.some(isSame)) return;
+  const mark: Mark = { id: newId(), page, from, to, by, text: text.slice(0, 1900), ...(mood && { mood }) };
   setMarks([...marks, mark]);
+  if (by === null) return;
   if (together && table?.book) tell({ type: 'marks', book: table.book.id, marks: [mark] });
 }
 
@@ -454,7 +567,7 @@ export function removeMark(id: string) {
 /** One person speaks for those who left: whoever opened the book, or else the first name. */
 function answersFor(asker: string): boolean {
   const state = get();
-  const readers = [myId(), ...companions(state)].filter((id) => id !== asker).sort();
+  const readers = [myId(), ...companions(state)].filter((id) => id !== asker && !isBlocked(state, id)).sort();
   const holder = state.table?.holder ?? '';
   return state.together && (readers.includes(holder) ? holder : readers[0]) === myId();
 }
@@ -486,6 +599,9 @@ function receiveMarks(from: string, arrived: Mark[]) {
     // The ones I have already stay, however many arrive.
     ...fresh.slice(0, Math.max(0, mostMarks - marks.length)),
   ]);
+  // The reader looks at the words and not at the margin. Someone who is lost should not have to interrupt.
+  const lost = fresh.length === 1 && fresh[0].mood === 'lost' && isMyTurn(get()) ? fresh[0] : null;
+  if (lost) showNotice(`doesn’t understand a line${lost.page === get().page ? '' : ` on page ${lost.page + 1}`}.`, from);
 }
 
 // ---- Hearing from others ----
@@ -506,11 +622,29 @@ function receiveFinger(from: string, finger: Finger | null) {
 }
 
 function receiveTable(from: string, arrived: Table) {
-  const state = get();
-  const { table, page } = state;
+  const { table } = get();
   if (table && newerTable(table, arrived) === table) return;
   // No real room is ever a million turns ahead of mine. Such a number would leave no room for the next ones.
   if (table && arrived.turn > table.turn + 1e6) return;
+  if (table && (arrived.book?.id !== table.book?.id || arrived.holder !== table.holder)) {
+    // Anyone can change the app on their own device, so the rules count here too. When this was only news from somebody
+    // else, it comes again from the person who made the change, as soon as they hear that I don't know it.
+    if (from !== invited && !mayChangeBook(get(), from)) return;
+    // The others trust my word, not theirs.
+    if (from === invited) tell({ type: 'table', table: arrived });
+    invited = null;
+  }
+  // Only the host decides who is blocked. A change by somebody else at the same moment must not undo that.
+  const { blocked } = table && isHost(get()) ? table : arrived;
+  takeTable(from, { ...arrived, blocked });
+  if (String(blocked) === String(arrived.blocked)) return;
+  setTable({});
+  tellWhereIAm();
+}
+
+function takeTable(from: string, arrived: Table) {
+  const state = get();
+  const { table, page } = state;
   if (arrived.book?.id !== table?.book?.id) {
     receiveBook(from, arrived);
     tellWhereIAm();
@@ -560,14 +694,16 @@ function receiveBook(from: string, arrived: Table) {
     showNotice('closed the book.', from);
   } else {
     set({ together: false, fingers: {} });
-    showNotice('stopped reading together. You can go on alone.', from);
+    // Whoever is blocked has just been told so.
+    if (!amBlocked(get())) showNotice('stopped reading together. You can go on alone.', from);
   }
 }
 
 const isAheadOfMe = (here: Here) => here.turn > (get().table?.turn ?? 0);
 
-function receiveHere(from: string, here: Here) {
-  const { others, table, together, hands } = get();
+function receiveHere(from: string, told: Here) {
+  const { others, table, together, hands, me } = get();
+  const here = isBlocked(get(), from) ? { ...told, handUp: false, offer: null } : told;
   const before = others[from];
   const readerBefore = readerOf(get());
   set({ others: { ...others, [from]: here } });
@@ -598,6 +734,8 @@ function receiveHere(from: string, here: Here) {
     // Without the bars I would not see the raised hand.
     if (here.handUp && !before?.handUp && isMyTurn(get()) && !get().barsShown) showNotice('wants to read next.', from);
   }
+  const isNewOffer = here.offer !== null && here.offer !== before?.offer;
+  if (isNewOffer && deciderOf(get()) === me?.id && !get().barsShown) showNotice('wants to open another book.', from);
   tellWhereIAm();
 }
 
@@ -614,7 +752,10 @@ function receive(from: string, data: unknown) {
     return;
   }
   if (message.type === 'here') return receiveHere(from, message.here);
+  // Someone who is blocked still gets the pages. Whatever else their app says, however it says it, changes nothing.
+  if (isBlocked(get(), from) && message.type !== 'want') return;
   if (message.type === 'table') return receiveTable(from, message.table);
+  if (message.type === 'answer') return receiveAnswer(from, message.yes);
 
   // Everything else is about the book on the table.
   if (!together || message.book !== table?.book?.id) return;
@@ -632,10 +773,12 @@ function receive(from: string, data: unknown) {
     case 'marks':
       receiveMarks(from, message.marks);
       break;
-    case 'unmark':
-      // Only whoever made a highlight can take it from my screen.
-      setMarks(marks.filter((mark) => mark.id !== message.id || mark.by !== from));
+    case 'unmark': {
+      // Only the host and whoever made a highlight can take it from my screen. My own notes from before stay.
+      const isHostsWish = from === hostOf(get());
+      setMarks(marks.filter(({ id, by }) => id !== message.id || by === null || (by !== from && !isHostsWish)));
       break;
+    }
   }
 }
 
@@ -696,6 +839,7 @@ function findSeat(me: Person): Partial<Seat> {
 
 export function startRoom() {
   useApp.subscribe(rememberSeat);
+  useApp.subscribe(noticeBlocks);
   connectToRoom({
     onMe: (me) => {
       const { me: before, people } = get();

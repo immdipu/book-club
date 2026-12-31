@@ -4,8 +4,10 @@ import { textBetween } from '../book/pageText.ts';
 import { pageText } from '../reading.ts';
 import { addMark, showFinger } from '../room/together.ts';
 import { get, set, useApp } from '../state.ts';
+import type { Mood } from '../room/messages.ts';
 import { languageOf } from '../words/languages.ts';
 import { canSpeak, speak, stopSpeaking } from '../words/speech.ts';
+import { moods } from './moods.ts';
 
 /** What to do with the words I just highlighted. Without a choice the colour fades after a while. */
 export function HeldBar() {
@@ -34,26 +36,31 @@ export function HeldBar() {
     const heldWords = textBetween(words, held.from, held.to);
     use(heldWords, languageOf(heldWords, words.map((one) => one.text)));
   };
+  const keep = (mood?: Mood) =>
+    useWords((words) => {
+      addMark(held.page, held.from, held.to, words, mood);
+      set({ held: null });
+    });
   const hear = () => useWords((words, language) => speak(words, language, setSpeaking));
   return (
     <div className={isLow ? 'held-bar at-top' : 'held-bar'} role="toolbar" aria-label="Highlighted words">
-      <button
-        onClick={() =>
-          useWords((words) => {
-            addMark(held.page, held.from, held.to, words);
-            set({ held: null });
-          })
-        }
-      >
+      <button aria-label="Keep highlight" onClick={() => keep()}>
         <Highlighter size={16} aria-hidden="true" />
-        Keep highlight
+        <span>
+          Keep<span className="held-more"> highlight</span>
+        </span>
       </button>
       {canSpeak() && (
-        <button aria-pressed={isSpeaking} onClick={isSpeaking ? stop : hear}>
+        <button aria-label={isSpeaking ? 'Stop' : 'Hear it'} aria-pressed={isSpeaking} onClick={isSpeaking ? stop : hear}>
           {isSpeaking ? <Square size={16} aria-hidden="true" /> : <Volume2 size={16} aria-hidden="true" />}
-          {isSpeaking ? 'Stop' : 'Hear it'}
+          <span className="held-more">{isSpeaking ? 'Stop' : 'Hear it'}</span>
         </button>
       )}
+      {moods.map(({ mood, emoji, name }) => (
+        <button key={mood} className="held-mood" aria-label={name} title={name} onClick={() => keep(mood)}>
+          {emoji}
+        </button>
+      ))}
       <button
         aria-label="Remove"
         onClick={() => {

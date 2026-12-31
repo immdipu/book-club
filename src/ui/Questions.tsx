@@ -114,6 +114,11 @@ export function SwapCard() {
             For everyone, instead of {current}
           </button>
         )}
+        {question.canAsk && (
+          <button className={question.canReadAlone ? 'quiet' : 'primary'} onClick={() => question.answer('ask')}>
+            Ask to read it together
+          </button>
+        )}
         <button className="plain" onClick={() => question.answer(null)}>
           Cancel
         </button>

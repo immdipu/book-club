@@ -425,24 +425,208 @@ describe('a room', { concurrency: 5 }, () => {
     await room.done();
   });
 
-  it('lets others go on when the reader puts the app away', async () => {
+  it('keeps the turn for a host who puts the app away, and lets the host take it back', async () => {
     const room = await Room.open('ana,minh,yusuf');
     await room.openFree('ana', 'The Happy Prince');
+    const minimize = (id: string) => room.page.evaluate((who) => (window as any).room.minimize(who), id);
     const ask = room.of('minh').getByRole('button', { name: 'Ask to read' });
-    const read = room.of('minh').getByRole('button', { name: 'I’ll read' });
-    const minimize = () => room.page.evaluate(() => (window as any).room.minimize('ana'));
     await ask.waitFor();
-    await minimize();
-    await read.waitFor();
-    await minimize();
-    await ask.waitFor();
-    await minimize();
-    await read.click();
+    await minimize('ana');
+    await room.of('ana').getByText('Your turn to read').waitFor();
+    await room.page.waitForTimeout(300);
+    assert.equal(await room.of('minh').getByRole('button', { name: 'I’ll read' }).count(), 0);
+    await ask.click();
+    await room.of('ana').getByText('Someone wants to read').waitFor();
+    await minimize('ana');
+    await room.of('ana').getByRole('button', { name: 'Pass the turn' }).click();
     await room.of('minh').locator('.turn-bar.mine').waitFor();
-    await minimize();
-    // Ana opened the book, so she may take the turn back, and Minh hears of it.
+    // Ana opened the book, so she may take the turn back at any time, and Minh hears of it.
+    await room.lookAround('ana');
     await room.of('ana').getByRole('button', { name: 'I’ll read' }).click();
     await room.of('minh').locator('.notice').getByText('reads now.').waitFor();
+    assert.equal(await room.of('yusuf').getByRole('button', { name: 'I’ll read' }).count(), 0);
+    await room.done();
+  });
+
+  it('lets others go on when a reader puts the app away and the host is gone', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.isOn('yusuf', 1);
+    await room.leave('ana');
+    await room.of('minh').getByRole('button', { name: 'I’ll read' }).click();
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    await room.of('yusuf').getByRole('button', { name: 'Ask to read' }).waitFor();
+    await room.page.evaluate(() => (window as any).room.minimize('minh'));
+    await room.of('yusuf').getByRole('button', { name: 'I’ll read' }).click();
+    await room.of('yusuf').locator('.turn-bar.mine').waitFor();
+    await room.done();
+  });
+
+  it('lets a reader turn the pages, but not change the book', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.of('minh').getByRole('button', { name: 'Ask to read' }).click();
+    await room.of('ana').locator('.turn-bar.mine').getByText('Wants to read').waitFor();
+    await room.of('ana').getByRole('button', { name: 'Pass the turn' }).click();
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    await room.key('minh', 'ArrowRight', 2);
+    await room.isOn('yusuf', 3);
+    await room.dropFile('minh', 'two-columns.pdf');
+    await room.of('minh').getByRole('button', { name: 'Ask to read it together' }).waitFor();
+    assert.equal(await room.of('minh').getByRole('button', { name: 'For everyone' }).count(), 0);
+    await room.done();
+  });
+
+  it('opens a guest’s book for everyone only when the host says yes', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.isOn('yusuf', 1);
+    const offer = async () => {
+      await room.dropFile('minh', 'two-columns.pdf');
+      await room.of('minh').getByRole('button', { name: 'Ask to read it together' }).click();
+      await room.of('minh').getByText('Waiting for an answer').waitFor();
+      await room.of('ana').getByText('Wants to open').waitFor();
+    };
+    await offer();
+    assert.equal(await room.of('yusuf').getByText('Wants to open').count(), 0, 'it is not up to him');
+    await room.of('ana').getByRole('button', { name: 'Not now' }).click();
+    await room.of('minh').getByText('wants to keep the book').waitFor();
+    await room.of('ana').getByText('Your turn to read').waitFor();
+    assert.equal(await room.title('ana'), 'The Happy Prince');
+    await room.lookAround('minh');
+    await offer();
+    await room.of('ana').getByRole('button', { name: 'Open it' }).click();
+    const start = Date.now();
+    for (const id of ['ana', 'yusuf']) await room.hasTitle(id, await room.title('minh'));
+    assert.ok(Date.now() - start < 8000);
+    await room.of('yusuf').locator(picture).waitFor();
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    // Ana opened the app here, so she still looks after the room.
+    await room.of('ana').getByRole('button', { name: 'I’ll read' }).waitFor();
+    await room.done();
+  });
+
+  it('does not believe a book, a holder or an answer from someone who may not decide', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    const table = await room.watchTable();
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.isOn('yusuf', 1);
+    const now = await table();
+    const later = (change: object) => ({ type: 'table', table: { ...now, turn: now.turn + 5, ...change } });
+    await room.says('yusuf', 'ana|minh', later({ book: null }));
+    await room.says('yusuf', 'ana|minh', later({ holder: 'yusuf', reader: 'yusuf' }));
+    await room.says('yusuf', 'ana|minh', later({ book: { ...now.book, id: 'other', free: 'aesop', key: 'free:aesop', title: 'Other' } }));
+    // Minh’s own wish is still open, and only Ana can answer it.
+    await room.dropFile('minh', 'two-columns.pdf');
+    await room.of('minh').getByRole('button', { name: 'Ask to read it together' }).click();
+    await room.of('minh').getByText('Waiting for an answer').waitFor();
+    await room.says('yusuf', 'minh', { type: 'answer', yes: true });
+    await room.page.waitForTimeout(2500);
+    assert.equal(await room.title('ana'), 'The Happy Prince');
+    assert.equal(await room.of('ana').locator('.turn-bar').getByText('Wants to open').count(), 1);
+    await room.of('minh').getByText('Waiting for an answer').waitFor();
+    await room.of('ana').getByRole('button', { name: 'Not now' }).click();
+    await room.key('ana', 'ArrowRight');
+    await room.isOn('yusuf', 2);
+    await room.done();
+  });
+
+  it('blocks someone who disturbs, and takes away what they did', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    const table = await room.watchTable();
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('yusuf', 1);
+    await room.isOn('minh', 1);
+    await room.key('ana', 'ArrowRight', 3);
+    await room.isOn('minh', 4);
+    await room.isOn('yusuf', 4);
+    await room.drag('minh', [0.15, 0.3], [0.5, 0.34]);
+    await room.of('minh').getByRole('button', { name: 'Keep highlight' }).click();
+    await room.of('minh').getByRole('button', { name: 'Ask to read' }).click();
+    for (const id of ['ana', 'yusuf']) await room.of(id).locator('.stroke.kept').first().waitFor();
+    await room.of('yusuf').getByRole('button', { name: 'People reading' }).click();
+    await room.lookAround('yusuf');
+    assert.equal(await room.of('yusuf').getByRole('button', { name: 'Block' }).count(), 0, 'only the host can');
+
+    await room.of('ana').getByRole('button', { name: 'People reading' }).click();
+    await room.lookAround('ana');
+    await room.of('ana').locator('.people li', { hasText: 'Wants to read' }).getByRole('button', { name: 'Block' }).click();
+    await room.of('minh').getByText('You can only read along now').waitFor();
+    for (const id of ['ana', 'yusuf']) await room.of(id).locator('.stroke.kept').first().waitFor({ state: 'detached' });
+    assert.equal(await room.of('ana').getByText('Wants to read').count(), 0);
+    assert.equal(await room.of('minh').getByRole('button', { name: 'Ask to read' }).count(), 0);
+
+    // Whatever their app says now, nobody listens. They still follow.
+    const { book, turn, ...rest } = await table();
+    await room.says('minh', 'ana|yusuf', { type: 'marks', book: book.id, marks: [{ id: 'm', page: 3, from: 0, to: 4, by: 'minh', text: 'x' }] });
+    await room.says('minh', 'ana|yusuf', { type: 'finger', book: book.id, finger: { page: 3, from: 0, to: 4, done: true } });
+    await room.says('minh', 'ana|yusuf', { type: 'table', table: { ...rest, book, turn: turn + 3, reader: 'minh', blocked: [] } });
+    await room.page.waitForTimeout(400);
+    assert.equal(await room.of('yusuf').locator('.stroke').count(), 0);
+    await room.of('ana').locator('.turn-bar.mine').waitFor();
+    await room.key('ana', 'Escape');
+    await room.of('ana').locator('.sheet').waitFor({ state: 'detached' });
+    await room.key('ana', 'ArrowRight');
+    await room.isOn('minh', 5);
+    await room.key('ana', 'ArrowLeft');
+
+    // Starting the app again does not help. Being forgiven does.
+    await room.leave('minh');
+    await room.join('minh');
+    await room.isOn('minh', 4);
+    assert.equal(await room.of('minh').getByRole('button', { name: 'Ask to read' }).count(), 0);
+    await room.inPeople('ana', 'Unblock');
+    await room.of('minh').getByRole('button', { name: 'Ask to read' }).waitFor();
+    await room.done();
+  });
+
+  it('closes the book of someone who gets blocked', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFile('minh', 'two-columns.pdf');
+    await room.of('ana').locator(picture).waitFor();
+    await room.of('yusuf').locator(picture).waitFor();
+    await room.of('ana').getByRole('button', { name: 'People reading' }).click();
+    await room.lookAround('ana');
+    await room.of('ana').locator('.people li', { hasText: 'Reading aloud' }).getByRole('button', { name: 'Block' }).click();
+    for (const id of ['ana', 'yusuf']) await room.of(id).getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
+    await room.of('minh').getByText('You can only read along now').waitFor();
+    // They cannot bring it back either.
+    await room.of('minh').getByRole('button', { name: 'Back to the books' }).click();
+    await room.openFile('minh', 'languages.pdf');
+    await room.of('minh').locator('.rail').waitFor();
+    await room.page.waitForTimeout(500);
+    assert.equal(await room.of('ana').locator('.rail').count(), 0);
+    await room.openFree('yusuf', 'The Happy Prince');
+    await room.of('ana').locator('.rail').waitFor();
+    await room.done();
+  });
+
+  it('shows a reaction beside the line, and tells the reader who is lost', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('yusuf', 1);
+    await room.isOn('minh', 1);
+    await room.key('ana', 'ArrowRight', 3);
+    await room.isOn('minh', 4);
+    await room.isOn('yusuf', 4);
+    await room.drag('minh', [0.15, 0.3], [0.5, 0.34]);
+    await room.of('minh').getByRole('button', { name: 'I don’t understand' }).click();
+    await room.of('minh').locator('.marks .mood', { hasText: '❓' }).waitFor();
+    // The others see it on the face of whoever reacted, and later alone.
+    await room.of('yusuf').locator('.finger-face .face-mood', { hasText: '❓' }).waitFor();
+    await room.of('ana').getByText('doesn’t understand a line').waitFor();
+    assert.equal(await room.of('yusuf').getByText('doesn’t understand').count(), 0);
+    assert.equal(await room.of('yusuf').locator('.stroke.kept').count(), 0, 'a reaction is no highlight');
+    await room.of('yusuf').locator('.marks .mood', { hasText: '❓' }).waitFor();
+    // The host may take anything away for everyone.
+    await room.of('ana').getByRole('button', { name: 'Contents' }).click();
+    await room.lookAround('ana');
+    await room.of('ana').locator('.choice').getByRole('button', { name: 'Highlights' }).click();
+    await room.of('ana').getByRole('button', { name: 'Remove this highlight' }).click();
+    for (const id of ['minh', 'yusuf']) await room.of(id).locator('.stroke.moody').first().waitFor({ state: 'detached' });
     await room.done();
   });
 

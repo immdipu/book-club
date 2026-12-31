@@ -36,8 +36,9 @@ export type SwapQuestion = {
   title: string;
   current: string;
   canShare: boolean;
+  canAsk: boolean;
   canReadAlone: boolean;
-  answer: (choice: 'share' | 'alone' | null) => void;
+  answer: (choice: 'share' | 'ask' | 'alone' | null) => void;
 };
 
 /** Words on one page. */
@@ -68,6 +69,8 @@ export type State = {
   following: boolean;
   /** The room's book in which I asked to read. */
   handUp: string | null;
+  /** The key of my book that I asked to open for everyone. */
+  offer: string | null;
   ink: number;
   marks: Mark[];
   bookmarks: number[];
@@ -118,6 +121,7 @@ export const useApp = create<State>()(() => ({
   page: 0,
   following: true,
   handUp: null,
+  offer: null,
   ink: 0,
   marks: [],
   bookmarks: [],

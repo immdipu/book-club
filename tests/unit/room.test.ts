@@ -13,7 +13,8 @@ import {
   type Table,
 } from '../../src/room/messages.ts';
 import { PageSender, RemotePages } from '../../src/room/pageSharing.ts';
-import { readerOf } from '../../src/room/who.ts';
+import { deciderOf, hostOf, isBlocked, mayChangeBook, mayTakeTurn, readerOf } from '../../src/room/who.ts';
+import { moodLabel } from '../../src/reader/moods.ts';
 import { spreadPins } from '../../src/reader/railLayout.ts';
 import type { State } from '../../src/state.ts';
 
@@ -27,6 +28,7 @@ const table = (turn: number, holder: string, reader = holder): Table => ({
   reader,
   page: 4,
   book: { ...book, id: `by-${holder}` },
+  blocked: [],
 });
 
 test('everyone ends up with the same table, whatever order it arrives in', () => {
@@ -51,7 +53,7 @@ test('the turn goes back to the holder, then to nobody', () => {
 
 test('only somebody who has the book open can be the reader', () => {
   const now = table(3, 'ana', 'minh');
-  const here = (bookId: string | null, turn = 3): Here => ({ book: bookId, page: 0, following: true, handUp: false, away: false, ink: 0, turn });
+  const here = (bookId: string | null, turn = 3): Here => ({ book: bookId, page: 0, following: true, handUp: false, offer: null, away: false, ink: 0, turn });
   const room = (others: Record<string, Here>) =>
     ({
       me: { id: 'yusuf', role: 'GUEST' },
@@ -64,6 +66,48 @@ test('only somebody who has the book open can be the reader', () => {
   assert.equal(readerOf(room({ ana: here('by-ana'), minh: here(null) })), 'ana', 'the reader closed the book');
   assert.equal(readerOf(room({ ana: here(null), minh: here(null) })), null, 'nobody is reading');
   assert.equal(readerOf(room({ ana: here('by-ana'), minh: here(null, 2) })), 'minh', 'has not answered the new table yet');
+});
+
+test('strangers cannot take the turn or the book, and nobody is stuck without a host', () => {
+  // Ana opened the app, Minh opened the book, Yusuf reads aloud, Leo just came in.
+  const names = ['ana', 'minh', 'yusuf', 'leo'];
+  const room = (me: string, { gone = [] as string[], away = false, blocked = [] as string[], free = 'alice' as string | null } = {}) => {
+    const present = names.filter((id) => !gone.includes(id));
+    const here = (id: string): Here =>
+      ({ book: 'by-minh', page: 0, following: true, handUp: false, offer: null, away: away && id === 'yusuf', ink: 0, turn: 3 });
+    const role = (id: string) => (id === 'ana' ? 'OWNER' : 'GUEST');
+    const now = { ...table(3, 'minh', 'yusuf'), blocked };
+    return {
+      me: { id: me, role: role(me) },
+      people: present.map((id) => ({ id, role: role(id) })),
+      table: { ...now, book: { ...now.book!, free } },
+      together: true,
+      others: Object.fromEntries(present.filter((id) => id !== me).map((id) => [id, here(id)])),
+    } as unknown as State;
+  };
+  const who = (rule: (state: State) => boolean, options: Parameters<typeof room>[1] = {}) =>
+    names.filter((id) => !options.gone?.includes(id) && rule(room(id, options)));
+  assert.deepEqual(who(mayTakeTurn), ['ana', 'minh']);
+  assert.deepEqual(who(mayChangeBook), ['ana', 'minh'], 'whoever reads turns the pages and nothing more');
+  assert.deepEqual(who(mayTakeTurn, { away: true }), ['ana', 'minh'], 'they can still be asked');
+  assert.deepEqual(who(mayTakeTurn, { away: true, gone: ['ana', 'minh'] }), ['leo'], 'nobody is left to ask');
+  assert.deepEqual(who(mayTakeTurn, { gone: ['ana', 'minh', 'yusuf'] }), ['leo']);
+  assert.equal(mayChangeBook(room('leo', { gone: ['minh'], free: null })), true, 'the PDF is gone');
+  assert.equal(mayChangeBook(room('ana'), 'leo'), false, 'the same rule for what arrives');
+  assert.equal(mayTakeTurn(room('leo', { gone: ['yusuf', 'ana', 'minh'], blocked: ['leo'] })), false);
+  assert.equal(hostOf(room('leo')), 'ana');
+  assert.equal(hostOf(room('leo', { gone: ['ana'] })), 'minh');
+  assert.equal(hostOf(room('leo', { gone: ['ana', 'minh'] })), null);
+  assert.equal(deciderOf(room('leo', { gone: ['ana', 'minh'] })), 'yusuf');
+  assert.equal(isBlocked(room('leo', { blocked: ['ana'] }), 'ana'), false, 'nobody blocks the host');
+});
+
+test('the margin has room for two feelings, or one and a number', () => {
+  const mark = (mood?: 'love' | 'funny' | 'lost') => ({ id: '', page: 0, from: 0, to: 0, by: null, text: '', mood });
+  assert.equal(moodLabel([]), '');
+  assert.equal(moodLabel([mark('love')]), '❤️');
+  assert.equal(moodLabel([mark('love'), mark('love')]), '❤️2');
+  assert.equal(moodLabel([mark('love'), mark('lost'), mark('funny'), mark('lost')]), '❓❤️');
 });
 
 test('two people never keep the same colour', () => {

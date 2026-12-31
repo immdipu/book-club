@@ -26,6 +26,8 @@ export type Table = {
   reader: string;
   /** The page the room is on. It stays when the turn moves on, so whoever gets the turn continues from here. */
   page: number;
+  /** People the host has stopped. They can read along, but nothing they do reaches the others. */
+  blocked: string[];
 };
 
 /** Where one person is. */
@@ -34,6 +36,8 @@ export type Here = {
   page: number;
   following: boolean;
   handUp: boolean;
+  /** The title of a book they would like to open for everyone. */
+  offer: string | null;
   /** Their app is minimized, so they may not notice what happens in the book. */
   away: boolean;
   ink: number;
@@ -41,7 +45,11 @@ export type Here = {
   turn: number;
 };
 
-export type Mark = { id: string; page: number; from: number; to: number; by: string | null; text: string };
+/** What someone feels about a line. */
+export type Mood = 'love' | 'funny' | 'lost';
+
+/** Words that someone highlighted, or that they reacted to when there is a mood. */
+export type Mark = { id: string; page: number; from: number; to: number; by: string | null; text: string; mood?: Mood };
 
 export type Finger = { page: number; from: number; to: number; done: boolean };
 
@@ -66,7 +74,9 @@ export type Message =
   | { type: 'picture'; book: string; number: number; page: number; format: 'webp' | 'jpeg'; part: number; parts: number; data: string }
   | { type: 'finger'; book: string; finger: Finger | null }
   | { type: 'marks'; book: string; marks: Mark[] }
-  | { type: 'unmark'; book: string; id: string };
+  | { type: 'unmark'; book: string; id: string }
+  /** What the person in charge says to somebody's offer. */
+  | { type: 'answer'; yes: boolean };
 
 export const inkCount = 8;
 export const mostPages = 20_000;
@@ -100,10 +110,11 @@ function readBook(value: unknown): SharedBook | null {
 
 function readMark(value: unknown): Mark | null {
   if (!isObject(value)) return null;
-  const { id, page, from, to, by, text } = value;
+  const { id, page, from, to, by, text, mood } = value;
   if (!isText(id, 60) || !isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
   if ((by !== null && !isText(by, 200)) || !isText(text, 2000)) return null;
-  return { id, page, from, to, by, text };
+  const mark = { id, page, from, to, by, text };
+  return mood === 'love' || mood === 'funny' || mood === 'lost' ? { ...mark, mood } : mark;
 }
 
 /** Reads a message from someone else's app. Anything unexpected becomes null and is ignored. */
@@ -115,9 +126,10 @@ export function readMessage(data: unknown): Message | null {
     case 'here': {
       if (!isObject(data.here)) return null;
       const { book, page, following, handUp, away, ink, turn } = data.here;
+      const offer = isText(data.here.offer, longestTitle) ? data.here.offer : null;
       if (book !== null && !isText(book, 60)) return null;
       if (!isCount(page, mostPages) || !isCount(ink, inkCount - 1) || !isCount(turn, highestTurn)) return null;
-      const here = { book, page, following: following === true, handUp: handUp === true, away: away === true, ink, turn };
+      const here = { book, page, following: following === true, handUp: handUp === true, offer, away: away === true, ink, turn };
       return { type: 'here', here };
     }
     case 'table': {
@@ -126,7 +138,9 @@ export function readMessage(data: unknown): Message | null {
       const book = data.table.book === null ? null : readBook(data.table.book);
       if (data.table.book !== null && !book) return null;
       if (!isCount(turn, highestTurn) || !isText(holder, 200) || !isText(reader, 200) || !isCount(page, mostPages)) return null;
-      return { type: 'table', table: { turn, book, holder, reader, page } };
+      const names = Array.isArray(data.table.blocked) ? data.table.blocked : [];
+      const blocked = names.filter((one) => isText(one, 200)).slice(0, 200);
+      return { type: 'table', table: { turn, book, holder, reader, page, blocked } };
     }
     case 'want': {
       const { book, arrived } = data;
@@ -166,6 +180,8 @@ export function readMessage(data: unknown): Message | null {
     case 'unmark':
       if (!isText(data.book, 60) || !isText(data.id, 60)) return null;
       return { type: 'unmark', book: data.book, id: data.id };
+    case 'answer':
+      return { type: 'answer', yes: data.yes === true };
     default:
       return null;
   }
@@ -186,8 +202,8 @@ export function mainChapters(chapters: Chapter[], most = 200): Chapter[] {
 export function newerTable(current: Table | null, arrived: Table): Table {
   if (!current || arrived.turn > current.turn) return arrived;
   if (arrived.turn < current.turn) return current;
-  const currentName = `${current.holder} ${current.reader} ${current.book?.id ?? ''}`;
-  const arrivedName = `${arrived.holder} ${arrived.reader} ${arrived.book?.id ?? ''}`;
+  const currentName = `${current.holder} ${current.reader} ${current.book?.id ?? ''} ${current.blocked}`;
+  const arrivedName = `${arrived.holder} ${arrived.reader} ${arrived.book?.id ?? ''} ${arrived.blocked}`;
   return arrivedName < currentName ? arrived : current;
 }
 

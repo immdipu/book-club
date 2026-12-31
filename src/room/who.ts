@@ -29,19 +29,70 @@ export function readerOf(state: State): string | null {
 
 export const isMyTurn = (state: State) => state.together && state.me !== null && readerOf(state) === state.me.id;
 
-/** I asked to read, and the room is still in the same book. */
-export const isHandUp = ({ together, handUp, table }: State) =>
-  together && handUp !== null && handUp === table?.book?.id;
+// ---- Who may do what. Rooms are open to strangers, so nobody can take the book from those who opened it. ----
 
-export function mayTakeTurn(state: State): boolean {
-  const { me, table, others } = state;
-  const reader = readerOf(state);
-  if (reader === null || others[reader]?.away) return true;
-  return table?.holder === me?.id || me?.role === 'OWNER';
+const ownerOf = ({ people }: State) => people.find((person) => person.role === 'OWNER')?.id;
+
+/** The host looks after the room: whoever opened Book Club here. Without them it is whoever opened the book. */
+export function hostOf(state: State): string | null {
+  const { people, table } = state;
+  const owner = ownerOf(state);
+  if (owner !== undefined) return owner;
+  const isHolderHere = table !== null && table.book !== null && people.some((person) => person.id === table.holder);
+  return isHolderHere ? table.holder : null;
 }
 
-export function mayChangeBook(state: State): boolean {
-  return !state.table?.book || !state.me || isMyTurn(state) || mayTakeTurn(state);
+export const isHost = (state: State) => state.me !== null && hostOf(state) === state.me.id;
+
+/** The host stopped this person. They read along, and that is all. */
+export const isBlocked = (state: State, id: string) =>
+  (state.table?.blocked.includes(id) ?? false) && id !== ownerOf(state);
+
+export const amBlocked = (state: State) => state.me !== null && isBlocked(state, state.me.id);
+
+/** The host or whoever opened the book. */
+export const isInCharge = (state: State, id: string) => id === ownerOf(state) || id === state.table?.holder;
+
+/** Whom to ask for another book, out of those who are in the book: someone in charge, or else the reader. */
+export function deciderOf(state: State): string | null {
+  const { table, me, together } = state;
+  if (!table?.book) return null;
+  const reading = companions(state);
+  if (together && me) reading.push(me.id);
+  return [ownerOf(state), table.holder, readerOf(state)].find((id) => id != null && reading.includes(id)) ?? null;
+}
+
+/** I asked to read, and the room is still in the same book. */
+export const isHandUp = (state: State) =>
+  state.together && state.handUp !== null && state.handUp === state.table?.book?.id && !amBlocked(state);
+
+export function mayTakeTurn(state: State): boolean {
+  const { me, others } = state;
+  if (amBlocked(state)) return false;
+  const reader = readerOf(state);
+  if (reader === null || (me && isInCharge(state, me.id))) return true;
+  // The reader has put the app away. Others go on by themselves only when nobody is there to ask.
+  const decider = deciderOf(state);
+  return others[reader]?.away === true && (decider === null || !isInCharge(state, decider));
+}
+
+/** Whoever has the turn turns the pages, but does not choose the book. */
+export function mayChangeBook(state: State, id = state.me?.id): boolean {
+  if (id === undefined) return true;
+  if (isBlocked(state, id)) return false;
+  // Nobody can go on with a PDF whose owner has left.
+  if (!canJoin(state) || isInCharge(state, id)) return true;
+  const decider = deciderOf(state);
+  return decider === null || decider === id;
+}
+
+/** I asked to open the book on my screen for everyone, and still read it alone. */
+export const isOffering = ({ offer, book, together }: State) => offer !== null && offer === book?.key && !together;
+
+/** People who would like to open another book, when it is up to me. */
+export function offersToMe(state: State): string[] {
+  if (!state.me || deciderOf(state) !== state.me.id) return [];
+  return state.people.map((person) => person.id).filter((id) => state.others[id]?.offer && !isBlocked(state, id));
 }
 
 /** The owner of the room can end a book that somebody else opened. */

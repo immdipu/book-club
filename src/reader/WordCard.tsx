@@ -11,6 +11,7 @@ import { cleanWord, type Meaning } from '../words/wikitext.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { lowFrame, useMedia } from '../ui/useMedia.ts';
 import { usePageText } from './usePageText.ts';
+import { emojiOf } from './moods.ts';
 
 /** Finds a place for the card that leaves the word itself visible, again when the phone is turned. */
 function usePlace(page: number, index: number) {
@@ -208,7 +209,7 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
   const marks = useApp((state) => state.marks);
   const here = marks.filter((one) => one.page === page && index >= one.from && index <= one.to);
   const mine = here.find((one) => one.by === null || one.by === me?.id);
-  const theirs = here.find((one) => people.some((person) => person.id === one.by && person.id !== me?.id));
+  const theirs = here.find((one) => !one.mood && people.some((person) => person.id === one.by && person.id !== me?.id));
 
   if (mine) {
     const remove = () => {
@@ -225,7 +226,7 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
     return (
       <button onClick={remove}>
         <X size={16} aria-hidden="true" />
-        Remove highlight
+        {mine.mood ? `Remove ${emojiOf(mine.mood)}` : 'Remove highlight'}
       </button>
     );
   }

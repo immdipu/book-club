@@ -1,12 +1,34 @@
-import { Hand } from 'lucide-react';
-import { goToRoom, leaveBook, passTo, takeTurn, toggleHand } from '../room/together.ts';
-import { companions, isBookGone, isHandUp, isMyTurn, mayTakeTurn, readerOf } from '../room/who.ts';
+import { Hand, X } from 'lucide-react';
+import {
+  answerOffer,
+  goToRoom,
+  leaveBook,
+  openMyOffer,
+  passTo,
+  takeBackOffer,
+  takeTurn,
+  toggleHand,
+} from '../room/together.ts';
+import {
+  amBlocked,
+  companions,
+  deciderOf,
+  isBookGone,
+  isHandUp,
+  isMyTurn,
+  isOffering,
+  mayChangeBook,
+  mayTakeTurn,
+  offersToMe,
+  readerOf,
+} from '../room/who.ts';
 import { set, useApp, type State } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 
 /** Taking turns only matters once somebody else is in the book. */
 export function showsTurns(state: State): boolean {
-  if (!state.together || !state.me) return false;
+  if (!state.me) return false;
+  if (!state.together) return isOffering(state);
   return companions(state).length > 0 || isBookGone(state);
 }
 
@@ -19,8 +41,12 @@ export function TurnBar() {
   const page = useApp((state) => state.page);
   const roomPage = useApp((state) => state.table?.page ?? 0);
   const isGone = useApp(isBookGone);
+  const isAsking = useApp(isOffering);
+  const offer = useApp((state) => offersToMe(state)[0]);
 
   if (!isShown || !me) return null;
+  if (isAsking) return <MyOffer />;
+  if (offer !== undefined) return <Offer id={offer} />;
   if (isGone) {
     return (
       <div className="turn-bar">
@@ -61,6 +87,7 @@ export function TurnBar() {
 function ListenerButton({ isAway }: { isAway: boolean }) {
   const mayTake = useApp(mayTakeTurn);
   const handUp = useApp(isHandUp);
+  const isStopped = useApp(amBlocked);
   if (isAway) {
     return (
       <button className="primary" onClick={goToRoom}>
@@ -75,11 +102,57 @@ function ListenerButton({ isAway }: { isAway: boolean }) {
       </button>
     );
   }
+  if (isStopped) return null;
   return (
     <button className={handUp ? 'quiet on' : 'quiet'} aria-pressed={handUp} onClick={toggleHand}>
       <Hand size={16} aria-hidden="true" />
       {handUp ? 'Waiting' : 'Ask to read'}
     </button>
+  );
+}
+
+/** Someone would like to open another book, and it is up to me. */
+function Offer({ id }: { id: string }) {
+  const title = useApp((state) => state.others[id]?.offer);
+  return (
+    <div className="turn-bar">
+      <Avatar id={id} size={26} />
+      <span className="turn-text">
+        <Name id={id} width={150} />
+        <span className="turn-note offer" dir="auto">
+          Wants to open {title}
+        </span>
+      </span>
+      <button className="quiet" onClick={() => answerOffer(id, true)}>
+        Open it
+      </button>
+      <button className="icon" aria-label="Not now" onClick={() => answerOffer(id, false)}>
+        <X size={16} aria-hidden="true" />
+      </button>
+    </div>
+  );
+}
+
+/** I asked to open my book for everyone. Until someone answers, I read it alone. */
+function MyOffer() {
+  const decider = useApp(deciderOf);
+  const isFree = useApp(mayChangeBook);
+  return (
+    <div className="turn-bar">
+      {decider !== null && !isFree && <Avatar id={decider} size={26} />}
+      <span className="turn-text">
+        {isFree ? 'You can open this book now' : 'Asked to read together'}
+        {decider !== null && !isFree && <span className="turn-note">Waiting for an answer</span>}
+      </span>
+      {isFree && (
+        <button className="primary" onClick={openMyOffer}>
+          For everyone
+        </button>
+      )}
+      <button className="quiet" onClick={takeBackOffer}>
+        Cancel
+      </button>
+    </div>
   );
 }
 
@@ -108,9 +181,13 @@ function MyTurn({ id }: { id: string }) {
 
 /** In Free4Talk's small floating window there is only room for the most important news. */
 export function SmallTurnBar() {
-  const isMine = useApp((state) => showsTurns(state) && isMyTurn(state));
-  if (!isMine) return null;
-  return (
-    <div className="small-turn-bar">Your turn to read</div>
-  );
+  const news = useApp((state) => {
+    if (!showsTurns(state)) return null;
+    if (offersToMe(state).length > 0) return 'Someone wants to open a book';
+    if (!isMyTurn(state)) return null;
+    const isAsked = state.hands.some((id) => companions(state).includes(id));
+    return isAsked ? 'Someone wants to read' : 'Your turn to read';
+  });
+  if (!news) return null;
+  return <div className="small-turn-bar">{news}</div>;
 }

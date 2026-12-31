@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { boxesFor, textBetween, wordAt, type PageText } from '../book/pageText.ts';
-import type { Finger } from '../room/messages.ts';
+import type { Finger, Mark } from '../room/messages.ts';
 import { isBookGone } from '../room/who.ts';
 import { get, useApp, type OpenBook } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { lowFrame, useMedia } from '../ui/useMedia.ts';
 import { bringIntoView } from './bringIntoView.ts';
+import { moodLabel, moodOf } from './moods.ts';
 import { Ribbon } from './Ribbon.tsx';
 import { showsTurns } from './TurnBar.tsx';
 import { usePageText } from './usePageText.ts';
@@ -185,9 +186,18 @@ function Marks({ page, text }: { page: number; text: PageText }) {
   const asked = useApp((state) => (state.asked?.page === page ? state.asked : null));
   const found = useApp((state) => (state.found?.page === page ? state.found : null));
   const marks = useMemo(() => allMarks.filter((mark) => mark.page === page), [allMarks, page]);
+  const reactions = useMemo(() => {
+    const byLine = new Map<number, Mark[]>();
+    for (const mark of marks) {
+      const line = mark.mood && text.words[mark.from]?.line;
+      if (line !== undefined) byLine.set(line, [...(byLine.get(line) ?? []), mark]);
+    }
+    return [...byLine];
+  }, [marks, text]);
   const pointers = Object.entries(fingers).filter(([, finger]) => finger.page === page && text.words[finger.from]);
   // Words that were just kept already have their colour.
-  const isKept = (finger: Finger) => marks.some((mark) => mark.from === finger.from && mark.to === finger.to);
+  const isKept = (finger: Finger) =>
+    marks.some((mark) => !mark.mood && mark.from === finger.from && mark.to === finger.to);
 
   const place = (box: { x: number; y: number; w: number; h: number }) => ({
     left: `${box.x * 100}%`,
@@ -200,21 +210,33 @@ function Marks({ page, text }: { page: number; text: PageText }) {
       <span key={`${key}-${index}`} className={`stroke ${kind}`} style={place(box)} />
     ));
 
-  // Faces stand in the margin, so they never cover the words.
+  // Faces and reactions stand in the margins, so they never cover the words.
   const leftEdge = useMemo(() => Math.min(1, ...text.words.map((word) => word.x)), [text]);
   const askedWord = asked ? text.words[asked.word] : undefined;
   return (
     <div className="marks">
       <div className="strokes">
-        {marks.map((mark) => strokes(mark.id, mark.from, mark.to, 'kept'))}
+        {marks.map((mark) => strokes(mark.id, mark.from, mark.to, mark.mood ? 'moody' : 'kept'))}
         {pointers.map(([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, 'live'))}
         {held?.page === page && strokes('held', held.from, held.to, 'live')}
       </div>
       {askedWord && <span className="asked-word" style={place(askedWord)} />}
       {found && <Rings key={`${found.from}-${found.to}`} places={boxesFor(text.words, found.from, found.to).map(place)} />}
+      {reactions.map(([line, group]) => {
+        // A face takes the place in the margin for a moment, and shows its own reaction.
+        if (pointers.some(([, finger]) => text.words[finger.from].line === line)) return null;
+        const { y, h } = text.words[group[0].from];
+        const label = moodLabel(group);
+        const left = `max(${leftEdge * 100}% - 5px, 26px)`;
+        return (
+          <span key={`${line} ${label}`} className="mood" style={{ left, top: `${(y + h / 2) * 100}%` }}>
+            {label}
+          </span>
+        );
+      })}
       {pointers.map(([id, finger]) => {
         const { y, h } = text.words[finger.from];
-        return <PointingFace key={id} id={id} left={leftEdge} top={y + h / 2} />;
+        return <PointingFace key={id} id={id} mood={moodOf(marks, id, finger)} left={leftEdge} top={y + h / 2} />;
       })}
     </div>
   );
@@ -230,7 +252,7 @@ function Rings({ places }: { places: CSSProperties[] }) {
 }
 
 /** The face of someone who points at a line. Everyone who reads along gets to see that line. */
-function PointingFace({ id, left, top }: { id: string; left: number; top: number }) {
+function PointingFace({ id, mood, left, top }: { id: string; mood: string; left: number; top: number }) {
   const face = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (face.current && get().following) bringIntoView(face.current, 'smooth');
@@ -238,6 +260,7 @@ function PointingFace({ id, left, top }: { id: string; left: number; top: number
   return (
     <span ref={face} className="finger-face" style={{ left: `${left * 100}%`, top: `${top * 100}%` }}>
       <Avatar id={id} size={26} />
+      {mood && <span className="face-mood">{mood}</span>}
     </span>
   );
 }

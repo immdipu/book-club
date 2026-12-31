@@ -3,9 +3,11 @@ import { useLayoutEffect, useRef, useState } from 'react';
 import { findOnPage, type Hit } from '../book/search.ts';
 import { toggleBookmark } from '../reading.ts';
 import { removeMark, turnTo } from '../room/together.ts';
+import { isHost } from '../room/who.ts';
 import { get, set, useApp, type Place } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
+import { emojiOf } from './moods.ts';
 
 type Tab = 'chapters' | 'marks' | 'words';
 
@@ -132,6 +134,7 @@ function MarkList() {
   const marks = useApp((state) => state.marks);
   const bookmarks = useApp((state) => state.bookmarks);
   const me = useApp((state) => state.me);
+  const amHost = useApp(isHost);
   if (marks.length + bookmarks.length === 0) {
     return <p className="empty">Words you highlight and pages you bookmark are listed here.</p>;
   }
@@ -150,26 +153,36 @@ function MarkList() {
         </div>
       ),
     })),
-    ...marks.map((mark) => ({
-      page: mark.page,
-      row: (
-        <div key={mark.id} className="row">
-          <button onClick={() => goToWords(mark)}>
-            <span className="row-mark">{mark.text}</span>
-            <small>{mark.page + 1}</small>
-          </button>
-          {mark.by === null || mark.by === me?.id ? (
-            <button className="icon" aria-label="Remove this highlight" onClick={() => removeMark(mark.id)}>
-              <X size={17} aria-hidden="true" />
+    ...marks.map((mark) => {
+      const isMine = mark.by === null || mark.by === me?.id;
+      const face = !isMine && (
+        <span className="row-face">
+          <Avatar id={mark.by!} size={20} />
+        </span>
+      );
+      return {
+        page: mark.page,
+        row: (
+          <div key={mark.id} className="row">
+            <button onClick={() => goToWords(mark)}>
+              <span className={mark.mood ? 'row-mark reaction' : 'row-mark'}>
+                {mark.mood && `${emojiOf(mark.mood)} `}
+                {mark.text}
+              </span>
+              {amHost && face}
+              <small>{mark.page + 1}</small>
             </button>
-          ) : (
-            <span className="row-face">
-              <Avatar id={mark.by} size={20} />
-            </span>
-          )}
-        </div>
-      ),
-    })),
+            {isMine || amHost ? (
+              <button className="icon" aria-label="Remove this highlight" onClick={() => removeMark(mark.id)}>
+                <X size={17} aria-hidden="true" />
+              </button>
+            ) : (
+              face
+            )}
+          </div>
+        ),
+      };
+    }),
   ];
   return rows.sort((one, two) => one.page - two.page).map((one) => one.row);
 }

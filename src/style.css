@@ -795,6 +795,53 @@ iframe {
     opacity: 0;
   }
 }
+/* Words that someone reacted to. The reaction itself stands in the margin. */
+.stroke.moody {
+  background: none;
+  filter: none;
+  border-bottom: 1.5px dotted var(--text);
+  border-radius: 0;
+}
+.flow .moody {
+  text-decoration: underline dotted 1.5px;
+  text-underline-offset: 0.22em;
+}
+.mood {
+  position: absolute;
+  font: 400 12px/1 var(--ui);
+  color: var(--soft);
+  white-space: nowrap;
+  animation: pop 260ms var(--move);
+}
+.marks > .mood {
+  transform: translate(-100%, -50%);
+}
+/* The margin beside large text has the width of one letter, so more of them stand below each other. */
+.flow .mood {
+  left: -20px;
+  width: 17px;
+  margin-top: 0.6em;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+/* Whoever reacts is there with their face first. */
+.face-mood {
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  padding: 1px;
+  border-radius: 9px;
+  background: var(--paper);
+  font: 400 12px/1.1 var(--ui);
+  animation: pop 260ms var(--move);
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+}
 .asked-word {
   position: absolute;
   border-radius: 4px;
@@ -1024,8 +1071,20 @@ iframe {
 }
 .turn-note {
   display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   color: var(--soft);
   font-size: 12px;
+}
+/* Which book they mean matters, so the title may take a second line. */
+.turn-note.offer {
+  line-height: 1.1;
+  text-wrap: balance;
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 @media (max-width: 350px) {
   .turn-bar button svg {
@@ -1299,6 +1358,15 @@ iframe {
 }
 .held-bar button:active {
   background: var(--fill);
+}
+.held-bar .held-mood {
+  padding: 0 9px;
+  font-size: 17px;
+}
+@media (max-width: 460px) {
+  .held-more {
+    display: none;
+  }
 }
 .hint {
   bottom: calc(var(--bottom) + 10px);
@@ -2027,12 +2095,21 @@ iframe {
   -webkit-line-clamp: 3;
   overflow: hidden;
 }
+.row-mark.reaction {
+  border: 0;
+  padding: 0;
+}
 /* As wide as the button to remove one's own. */
 .row-face {
   display: grid;
   place-items: center;
   flex: none;
   width: 44px;
+}
+.list button .row-face {
+  align-self: center;
+  width: auto;
+  margin-left: auto;
 }
 .row-bookmark {
   font-weight: 500;
@@ -2080,6 +2157,11 @@ iframe {
 }
 .people-more .plain {
   padding: 0 10px;
+}
+.people .block {
+  padding: 0 6px;
+  font-size: 12.5px;
+  font-weight: 400;
 }
 /* Away from the thumb that wants the button beside it. */
 .people-more .close-for-everyone {
