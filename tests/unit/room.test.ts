@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { test } from 'node:test';
+import { after, test } from 'node:test';
 import {
   currentReader,
   firstInk,
@@ -100,6 +100,10 @@ test('strange messages are ignored', () => {
 
 const calm = (milliseconds: number) => new Promise((resolve) => setTimeout(resolve, milliseconds));
 
+// A room that stays open after a failed test asks for its pages forever, and the tests would never end.
+const rooms: { close(): unknown }[] = [];
+after(() => rooms.forEach((room) => room.close()));
+
 /** One person sends a PDF of 100 pages to others over a line that is as slow and as far as you like. */
 function readTogether(people: string[], { kilobytesPerSecond = 5000, delay = 5 } = {}) {
   const line = { delay };
@@ -126,6 +130,7 @@ function readTogether(people: string[], { kilobytesPerSecond = 5000, delay = 5 }
   const followers: Record<string, RemotePages> = {};
   for (const id of people) followers[id] = join(id);
   const everyone = Object.values(followers);
+  rooms.push({ close: () => [room.sender, ...Object.values(followers)].forEach((one) => one.close()) });
   return {
     sent,
     line,
@@ -146,7 +151,6 @@ function readTogether(people: string[], { kilobytesPerSecond = 5000, delay = 5 }
       await Promise.all(Object.values(followers).map(isThere));
       return performance.now() - started;
     },
-    close: () => [room.sender, ...Object.values(followers)].forEach((one) => one.close()),
   };
 }
 
@@ -181,7 +185,6 @@ test('sending pages', { concurrency: true }, async (sending) => {
       await room.until((one) => one.picture(21));
       const pictures = new Set(room.sent.filter((one) => one.startsWith('picture')));
       assert.deepEqual([...pictures], ['picture 20 to minh', 'picture 21 to minh'], 'only the last page and the one after it');
-      room.close();
     }),
     sending.test('on a slow line the words come soon, even after many page turns', async () => {
       const room = readTogether(['minh', 'yusuf', 'priya'], { kilobytesPerSecond: 125, delay: 150 });
@@ -195,14 +198,12 @@ test('sending pages', { concurrency: true }, async (sending) => {
       const picture = words + (await room.until((one) => one.picture(10)));
       assert.ok(words < 1500, `the words took ${Math.round(words)} ms`);
       assert.ok(picture < 5000, `the picture took ${Math.round(picture)} ms`);
-      room.close();
     }),
     sending.test('on a fast line to the other side of the world a page takes a moment, not seconds', async () => {
       const room = readTogether(['minh'], { delay: 150 });
       room.turnTo(0);
       const first = await room.until((one) => one.picture(0));
       assert.ok(first < 1500, `it took ${Math.round(first)} ms`);
-      room.close();
     }),
     sending.test('finds its pace again when the line becomes longer', async () => {
       const room = readTogether(['minh']);
@@ -215,13 +216,11 @@ test('sending pages', { concurrency: true }, async (sending) => {
         last = await room.until((one) => one.picture(page + 1));
       }
       assert.ok(last < 5000, `it took ${Math.round(last)} ms`);
-      room.close();
     }),
     sending.test('even a big crowd gets the picture', async () => {
       const room = readTogether(Array.from({ length: 40 }, (_, index) => `p${index}`));
       room.turnTo(0);
       await room.until((one) => one.picture(1));
-      room.close();
     }),
     sending.test('goes on after the follower or the sender starts again', async () => {
       const room = readTogether(['minh'], { kilobytesPerSecond: 200 });
@@ -232,7 +231,6 @@ test('sending pages', { concurrency: true }, async (sending) => {
       room.restartSender();
       room.followers.minh.askNow();
       await room.until((one) => one.picture(1));
-      room.close();
     }),
   ];
   await Promise.all(tests);

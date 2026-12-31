@@ -27,24 +27,22 @@ export function Home() {
 
   return (
     <main className="home" style={{ ['--mine' as string]: inkOf(ink) }}>
-      <div className="home-top">
-        <span className="wordmark">Book Club</span>
-        <span className="faces">
-          {people.slice(0, 6).map((person) => (
-            <Avatar key={person.id} id={person.id} size={24} />
-          ))}
-        </span>
-      </div>
       <section className="home-start">
+        <div className="home-top">
+          <span className="wordmark">Book Club</span>
+          <span className="faces">
+            {people.slice(0, 6).map((person) => (
+              <Avatar key={person.id} id={person.id} size={28} />
+            ))}
+          </span>
+        </div>
         <h1>
           <span>Open a book,</span>
           <br />
           <span>read it together</span>
         </h1>
-        <div className="home-actions">
-          {isRoomReading && <NowReading />}
-          <OpenButton isFirst={!isRoomReading} />
-        </div>
+        {isRoomReading && <NowReading />}
+        <OpenButton isFirst={!isRoomReading} />
         <p className="home-note">Everyone who opens Book Club here can read the whole PDF. Only share PDFs you’re allowed to share.</p>
       </section>
 
@@ -81,8 +79,8 @@ const pickerId = 'pick-pdf';
 
 function OpenButton({ isFirst }: { isFirst: boolean }) {
   return (
-    <button className={isFirst ? 'primary' : 'quiet'} onClick={() => document.getElementById(pickerId)?.click()}>
-      <FileUp size={18} aria-hidden="true" />
+    <button className={isFirst ? 'primary big' : 'quiet big'} onClick={() => document.getElementById(pickerId)?.click()}>
+      <FileUp size={22} aria-hidden="true" />
       Open a PDF
     </button>
   );
@@ -110,14 +108,16 @@ function NowReading() {
   const book = useApp((state) => state.table?.book);
   const readers = useApp(useShallow(companions));
   return (
-    <button className="primary now-reading" onClick={() => void joinTable()}>
+    <button className="now-reading" onClick={() => void joinTable()}>
       <span className="faces">
         {readers.slice(0, 4).map((id) => (
-          <Avatar key={id} id={id} size={20} />
+          <Avatar key={id} id={id} size={32} />
         ))}
       </span>
-      Read with the room
-      <span className="now-reading-title">{book?.title}</span>
+      <span className="now-reading-text">
+        <b>Read with the room</b>
+        <span>{book?.title}</span>
+      </span>
     </button>
   );
 }
