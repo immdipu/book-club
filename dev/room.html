@@ -50,6 +50,9 @@
       }
       figcaption {
         display: flex;
+        flex-wrap: wrap;
+        /* The app decides how wide a person is, not the letters of the caption, which differ on every computer. */
+        contain: inline-size;
         gap: 6px;
         align-items: center;
         margin-bottom: 6px;
