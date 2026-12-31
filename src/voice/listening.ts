@@ -18,15 +18,24 @@ import {
   prepareSound,
   unloadHumanVoice,
 } from './humanVoice.ts';
-import { say, stopSound, unlockSound } from './speech.ts';
+import {
+  canSpeak,
+  isAppleTouch,
+  say,
+  stopSound,
+  unlockDeviceVoice,
+  unlockPlayer,
+} from './speech.ts';
 
 export const canStartVoice = (state: State) => state.book !== null && hasControl(state);
 
+/** The person picked the simple voice, or the human one cannot run on this device. */
+const isSimple = ({ look, humanVoice }: State) =>
+  look.voice === 'simple' || humanVoice === 'slow' || !canUseHumanVoice();
+
 /** The human voice would work on this device, but it is not downloaded yet. */
-export const needsHumanVoice = ({ look, humanVoice }: State) =>
-  look.voice !== 'simple' &&
-  (humanVoice === 'no' || humanVoice === 'loading') &&
-  canUseHumanVoice();
+export const needsHumanVoice = (state: State) =>
+  !isSimple(state) && (state.humanVoice === 'no' || state.humanVoice === 'loading');
 
 /** From the cache this takes about a second. */
 async function loadCachedVoice() {
@@ -39,13 +48,24 @@ const loadText = (book: OpenBook, page: number) => pageText(book, page).catch(()
 
 const wordsOf = (text: PageText, { from, to }: Sentence) => textBetween(text.words, from, to);
 
+function isEnglishSentence(text: PageText, sentence: Sentence): boolean {
+  const pageWords = text.words.map((word) => word.text);
+  return isEnglish(pageWords) && languageOf(wordsOf(text, sentence), pageWords) === 'en';
+}
+
 /** The human speaker for a sentence, or null for the simple voice. `speaker` is the choice of whoever started the voice. */
 function speakerOf(text: PageText, sentence: Sentence, speaker?: Speaker): Speaker | null {
   const { humanVoice, look } = get();
   if (humanVoice !== 'ready' || look.voice === 'simple') return null;
-  const pageWords = text.words.map((word) => word.text);
-  if (!isEnglish(pageWords) || languageOf(wordsOf(text, sentence), pageWords) !== 'en') return null;
-  return speaker ?? look.voice;
+  return isEnglishSentence(text, sentence) ? (speaker ?? look.voice) : null;
+}
+
+/** The speaker for the room. When only this device cannot use the human voice, the others still hear it. */
+function speakerForAll(text: PageText, sentence: Sentence): Speaker | undefined {
+  const { humanVoice, look } = get();
+  const canOthersUseIt = humanVoice === 'ready' || humanVoice === 'slow' || !canUseHumanVoice();
+  if (look.voice === 'simple' || !canOthersUseIt) return undefined;
+  return isEnglishSentence(text, sentence) ? look.voice : undefined;
 }
 
 function saySentence(text: PageText, voice: Voice) {
@@ -68,20 +88,24 @@ async function waitForSound(text: PageText, voice: Voice) {
   if (speaker) await getSound(wordsOf(text, voice), speaker).catch(() => null);
 }
 
-/** Makes the next sentence while this one is playing, so there is no gap between them. */
+/** With only one, a phone is late for every long sentence that follows a short one. */
+const sentencesAhead = 3;
+
+/** Makes the next sentences while this one is playing, so there is no gap between them. */
 async function prepareNext(book: OpenBook, text: PageText, voice: Voice) {
   if (!speakerOf(text, voice)) return;
-  let nextText = text;
-  let next = sentencesOf(text).find(({ from }) => from > voice.to);
-  if (!next && voice.page + 1 < book.pageCount) {
-    const loaded = await loadText(book, voice.page + 1);
-    if (!loaded) return;
-    nextText = loaded;
-    next = sentencesOf(loaded)[0];
-  }
-  if (!next) return;
-  const speaker = speakerOf(nextText, next, voice.speaker);
-  if (speaker) prepareSound(wordsOf(nextText, next), speaker);
+  const prepare = (pageWords: PageText, sentences: Sentence[]) => {
+    for (const sentence of sentences) {
+      const speaker = speakerOf(pageWords, sentence, voice.speaker);
+      if (speaker) prepareSound(wordsOf(pageWords, sentence), speaker);
+    }
+  };
+  const onThisPage = sentencesOf(text).filter(({ from }) => from > voice.to);
+  prepare(text, onThisPage.slice(0, sentencesAhead));
+  const missing = sentencesAhead - onThisPage.length;
+  if (missing <= 0 || voice.page + 1 >= book.pageCount) return;
+  const nextText = await loadText(book, voice.page + 1);
+  if (nextText) prepare(nextText, sentencesOf(nextText).slice(0, missing));
 }
 
 /** Goes up when the voice starts or stops, so a reading that is still running knows that it is over. */
@@ -130,6 +154,7 @@ async function isEnglishBook(book: OpenBook, firstPage: number): Promise<boolean
 export async function startVoice(hasAnswered = false) {
   const { book, page } = get();
   if (!book || !canStartVoice(get())) return;
+  if (hasAnswered || isSimple(get())) unlockDeviceVoice();
   if (!hasAnswered && needsHumanVoice(get()) && (await isEnglishBook(book, page))) {
     set({ isAskingForHumanVoice: true });
     return;
@@ -162,9 +187,8 @@ async function readAloud(book: OpenBook, firstPage: number) {
     isFirst = false;
     set({ held: null });
     for (const sentence of sentences) {
-      const { speed, voice: chosen } = get().look;
-      const choice = chosen === 'simple' ? undefined : chosen;
-      const speaker = speakerOf(text!, sentence, choice) ?? undefined;
+      const { speed } = get().look;
+      const speaker = speakerForAll(text!, sentence);
       const voice: Voice = { page, ...sentence, speed, speaker };
       await waitForSound(text!, voice);
       if (isOver()) return;
@@ -213,13 +237,21 @@ const wantsToHear = ({ voice, isLeadingVoice, following, minimized, isMuted }: S
 export const isMissingVoice = (state: State) =>
   wantsToHear(state) && state.voice?.speaker !== undefined && needsHumanVoice(state);
 
+const needsDeviceVoice = (state: State) =>
+  state.voice !== null && (isSimple(state) || state.voice.speaker === undefined);
+
+const isLocked = (state: State) =>
+  !state.hasTapped || (state.isDeviceVoiceLocked && needsDeviceVoice(state));
+
 /** The browser keeps an app silent until the person has tapped in it. */
-export const needsTap = (state: State) =>
-  wantsToHear(state) && !state.hasTapped && !isMissingVoice(state);
+export const needsTap = (state: State) => {
+  const isReading = state.isLeadingVoice && state.voice !== null;
+  return (isReading || wantsToHear(state)) && isLocked(state) && !isMissingVoice(state);
+};
 
 export const canHear = (state: State) => {
   if (state.isLeadingVoice) return !state.minimized;
-  return wantsToHear(state) && state.hasTapped && !isMissingVoice(state);
+  return wantsToHear(state) && !isLocked(state) && !isMissingVoice(state);
 };
 
 /** The newest sentence from the room that this device has not said yet. */
@@ -257,14 +289,18 @@ let silenceTimer: ReturnType<typeof setTimeout>;
 
 export function startListening() {
   void findHumanVoice();
-  const handleFirstTap = () => {
+  set({ isDeviceVoiceLocked: canSpeak() && isAppleTouch() });
+  const handleTap = () => {
+    // Free4Talk asks apps to stay silent while minimized.
+    if (get().minimized) return;
+    if (needsDeviceVoice(get())) unlockDeviceVoice();
     if (get().hasTapped) return;
-    unlockSound();
+    unlockPlayer();
     // Not before the click is handled, or a tap on the speaker button would turn the voice off again.
     setTimeout(() => set({ hasTapped: true }));
   };
   for (const type of ['click', 'keydown']) {
-    window.addEventListener(type, handleFirstTap, { capture: true });
+    window.addEventListener(type, handleTap, { capture: true });
   }
 
   useApp.subscribe((state, before) => {

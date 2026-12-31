@@ -3,13 +3,13 @@ import { changeLook, get, set, useApp } from '../state.ts';
 import { Dialog } from '../ui/Dialogs.tsx';
 import { loadHumanVoice, voiceMegabytes } from './humanVoice.ts';
 import { canStartVoice, isMissingVoice, needsTap, startVoice, stopVoice } from './listening.ts';
-import { canSpeak } from './speech.ts';
+import { canReadAloud, canSpeak } from './speech.ts';
 
 /** Starts and stops the voice for everyone. People without control only see it while the voice is on, to mute it. */
 export function VoiceButton() {
   const canStart = useApp(canStartVoice);
   const isOn = useApp((state) => state.voice !== null || state.isLeadingVoice);
-  if (!canSpeak()) return null;
+  if (!canReadAloud()) return null;
   if (!canStart) return isOn ? <MuteButton /> : null;
   if (isOn) {
     return (
@@ -33,15 +33,15 @@ export function VoiceButton() {
 }
 
 function MuteButton() {
-  const isSilent = useApp((state) => state.isMuted || needsTap(state) || isMissingVoice(state));
+  const isMissing = useApp(isMissingVoice);
+  const isSilent = useApp((state) => state.isMuted || needsTap(state)) || isMissing;
   const label = isSilent ? 'Turn the voice on' : 'Turn the voice off';
+  const change = () => {
+    if (isMissing) void loadHumanVoice();
+    else set({ isMuted: !isSilent });
+  };
   return (
-    <button
-      className="icon"
-      aria-label={label}
-      title={label}
-      onClick={() => set({ isMuted: !isSilent })}
-    >
+    <button className="icon" aria-label={label} title={label} onClick={change}>
       {isSilent ? (
         <VolumeX size={19} aria-hidden="true" />
       ) : (
@@ -54,7 +54,7 @@ function MuteButton() {
 /** The button has no handler, because any tap in the app turns the sound on. */
 export function TapToHear() {
   const isShown = useApp(needsTap);
-  if (!isShown || !canSpeak()) return null;
+  if (!isShown) return null;
   return (
     <div className="held-bar">
       <button>
@@ -113,9 +113,11 @@ export function VoiceQuestion() {
             Get the human voice
           </button>
         )}
-        <button className="quiet" onClick={startSimple}>
-          {isLoading ? 'Start with the simple voice' : 'Use the simple voice'}
-        </button>
+        {canSpeak() && (
+          <button className="quiet" onClick={startSimple}>
+            {isLoading ? 'Start with the simple voice' : 'Use the simple voice'}
+          </button>
+        )}
       </div>
     </Dialog>
   );

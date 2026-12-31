@@ -78,8 +78,9 @@ ignores what the sender is not allowed to do. The rules are in `src/room/permiss
 ### The voice
 
 English books are read by [Phonon](https://huggingface.co/gradium/phonon-31m-en), a small speech
-model that runs in the browser. It is a 70 MB download, so the app asks first. Other languages and
-older phones use the voice that comes with the device.
+model that runs in the browser. It is a 70 MB download, so the app asks first. The download goes on
+where it stopped when it is interrupted. Other languages, and devices that are too slow or have too
+little memory, use the voice that comes with the device.
 
 ### What is stored, and where
 

@@ -1,7 +1,7 @@
 import { changeLook, type Theme, useApp } from '../state.ts';
 import { Sheet } from '../ui/Sheet.tsx';
 import { canUseHumanVoice, loadHumanVoice, voiceMegabytes } from '../voice/humanVoice.ts';
-import { canSpeak } from '../voice/speech.ts';
+import { canReadAloud } from '../voice/speech.ts';
 import { SizeControl } from './SizeControl.tsx';
 
 const themes: { id: Theme; name: string }[] = [
@@ -29,7 +29,8 @@ export function LookSheet() {
   const progress = useApp((state) => state.humanVoiceProgress);
   const isText = look.view === 'text';
   // Without the human voice on this device, the simple one is used.
-  const voiceInUse = humanVoice === 'no' ? 'simple' : look.voice;
+  const canLoad = humanVoice === 'no' || humanVoice === 'slow';
+  const voiceInUse = canLoad ? 'simple' : look.voice;
 
   return (
     <Sheet title="Text size and colours">
@@ -77,7 +78,7 @@ export function LookSheet() {
           </div>
         )}
 
-        {canSpeak() && (
+        {canReadAloud() && (
           <div className="choice" role="group" aria-label="Speed of the voice">
             {speeds.map(({ speed, name }) => (
               <button
@@ -90,7 +91,12 @@ export function LookSheet() {
             ))}
           </div>
         )}
-        {canSpeak() && canUseHumanVoice() && (
+        {!canUseHumanVoice() && (
+          <p className="look-note">
+            This device cannot run the human voice, so its own voice reads.
+          </p>
+        )}
+        {canUseHumanVoice() && (
           <>
             <div className="choice" role="group" aria-label="Voice">
               {voices.map(({ voice, name }) => (
@@ -99,7 +105,7 @@ export function LookSheet() {
                   aria-pressed={voiceInUse === voice}
                   onClick={() => {
                     changeLook({ voice });
-                    if (voice !== 'simple' && humanVoice === 'no') void loadHumanVoice();
+                    if (voice !== 'simple' && canLoad) void loadHumanVoice();
                   }}
                 >
                   {name}

@@ -7,7 +7,7 @@ import { hasControl, otherReaders } from '../room/permissions.ts';
 import { readSetting, saveSetting } from '../settings.ts';
 import { changeLook, useApp } from '../state.ts';
 import { canStartVoice } from '../voice/listening.ts';
-import { canSpeak } from '../voice/speech.ts';
+import { canReadAloud } from '../voice/speech.ts';
 import { usePageText } from './page/usePageText.ts';
 
 /** How many of the tips are done. */
@@ -30,7 +30,7 @@ export function Hint() {
   const isTogether = useApp((state) => otherReaders(state).length > 0);
   const isInControl = useApp(hasControl);
   const isLed = useApp((state) => state.following) && !isInControl;
-  const canListen = useApp(canStartVoice) && canSpeak();
+  const canListen = useApp(canStartVoice) && canReadAloud();
   const isListening = useApp((state) => state.isLeadingVoice);
   const text = usePageText(book, page);
   const hasSmallLetters = useSmallLetters(text);

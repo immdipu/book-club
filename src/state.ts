@@ -91,8 +91,10 @@ export type State = {
   isMuted: boolean;
   /** Browsers block sound until the first tap. */
   hasTapped: boolean;
-  /** The human-sounding voice is downloaded once and then kept on this device. */
-  humanVoice: 'no' | 'kept' | 'loading' | 'ready';
+  /** iPhones and iPads let the voice of the device speak only after it has spoken in a tap. */
+  isDeviceVoiceLocked: boolean;
+  /** The human-sounding voice is downloaded once and then kept. 'slow' means this device cannot make it in time. */
+  humanVoice: 'no' | 'kept' | 'loading' | 'ready' | 'slow';
   /** Download progress, 0 to 100. */
   humanVoiceProgress: number;
   /** True while the question about downloading the voice is open. */
@@ -168,6 +170,7 @@ export const useApp = create<State>()(() => ({
   isLeadingVoice: false,
   isMuted: false,
   hasTapped: false,
+  isDeviceVoiceLocked: false,
   humanVoice: 'no',
   humanVoiceProgress: 0,
   isAskingForHumanVoice: false,

@@ -48,8 +48,10 @@ export async function findHumanVoice() {
     saveSetting(testKey, '');
     changeLook({ voice: 'simple' });
   }
-  // Closing the app during the first sentence is not a crash. After a crash this event never comes.
-  window.addEventListener('pagehide', () => saveSetting(testKey, ''));
+  // Closing or leaving the app during the first sentence is not a crash. After a crash these events never come.
+  for (const type of ['pagehide', 'visibilitychange']) {
+    window.addEventListener(type, () => saveSetting(testKey, ''));
+  }
   if ((await isModelKept()) && get().humanVoice === 'no') set({ humanVoice: 'kept' });
 }
 
@@ -61,60 +63,135 @@ export function loadHumanVoice(): Promise<void> {
 
 function showProgress(loaded: number, total: number | null) {
   // Only the model counts. The other files are small.
-  if (!total || total < 10_000_000) return;
+  if (!total || total < 10_000_000 || total === Infinity) return;
   const humanVoiceProgress = Math.floor((loaded / total) * 100);
   if (humanVoiceProgress !== get().humanVoiceProgress) set({ humanVoiceProgress });
 }
 
+const partSize = 8_000_000;
+/** A download that brings nothing for this long is stuck. */
+const stuckTime = 15_000;
+
+const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time));
+
+async function downloadPart(url: string, from: number, onBytes: (loaded: number) => void) {
+  const controller = new AbortController();
+  let timer: ReturnType<typeof setTimeout>;
+  const waitForMore = () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => controller.abort(), stuckTime);
+  };
+  waitForMore();
+  try {
+    const range = `bytes=${from}-${from + partSize - 1}`;
+    const response = await fetch(url, { headers: { range }, signal: controller.signal });
+    if (!response.ok || !response.body) throw new Error('The model could not be downloaded.');
+    const reader = response.body.getReader();
+    const chunks: Uint8Array<ArrayBuffer>[] = [];
+    let loaded = 0;
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      waitForMore();
+      chunks.push(value);
+      loaded += value.length;
+      onBytes(loaded);
+    }
+    // A server that does not know parts sends the whole file.
+    const isPart = response.status === 206;
+    const total = isPart ? Number(response.headers.get('content-range')?.split('/')[1]) : loaded;
+    if (!total || loaded === 0) throw new Error('The size of the model is unknown.');
+    return { part: new Blob(chunks), total };
+  } finally {
+    clearTimeout(timer!);
+  }
+}
+
+/** Phones lose the connection for a moment all the time. */
+async function downloadPartPatiently(url: string, from: number, onBytes: (loaded: number) => void) {
+  for (const pause of [1000, 3000]) {
+    try {
+      return await downloadPart(url, from, onBytes);
+    } catch {
+      await wait(pause);
+    }
+  }
+  return downloadPart(url, from, onBytes);
+}
+
 /**
- * Downloads the model straight into the cache. phonon-tts would keep it only after a good start, so an app that is
- * closed too early, or a start that fails, would mean downloading all of it again.
+ * Downloads the model part by part and keeps every part, so a download that was interrupted goes on where it stopped.
+ * Free4Talk starts the app again whenever someone looks at a camera, and that would lose all of it on a phone.
  */
 async function keepModel(url: string) {
-  const cache = await openCache();
-  if (await cache.match(url)) return;
-  const response = await fetch(url);
-  if (!response.ok || !response.body) throw new Error('The model could not be downloaded.');
-  const total = Number(response.headers.get('content-length'));
+  const cache = await openCache().catch(() => null);
+  if (!cache || (await cache.match(url))) return;
+  const partCache = await caches.open('voice-parts');
+  const parts: Blob[] = [];
   let loaded = 0;
-  const countBytes = new TransformStream<Uint8Array<ArrayBuffer>, Uint8Array<ArrayBuffer>>({
-    transform(chunk, controller) {
-      loaded += chunk.length;
-      showProgress(loaded, total);
-      controller.enqueue(chunk);
-    },
-  });
-  await cache.put(url, new Response(response.body.pipeThrough(countBytes)));
+  let total = Infinity;
+  while (loaded < total) {
+    const key = `${url}?from=${loaded}`;
+    const kept = await partCache.match(key);
+    let part: Blob;
+    if (kept) {
+      part = await kept.blob();
+      total = Number(kept.headers.get('x-total'));
+    } else {
+      const start = loaded;
+      const showPart = (bytes: number) => showProgress(start + bytes, total);
+      ({ part, total } = await downloadPartPatiently(url, start, showPart));
+      const headers = { 'x-total': String(total) };
+      await partCache.put(key, new Response(part, { headers })).catch(() => {});
+    }
+    parts.push(part);
+    loaded += part.size;
+    showProgress(loaded, total);
+  }
+  // A browser that keeps nothing can still use the voice until the app closes.
+  await cache.put(url, new Response(new Blob(parts))).catch(() => {});
+  await caches.delete('voice-parts');
 }
 
 const loadModule = (file: string) =>
   import(/* @vite-ignore */ new URL(`phonon/${file}`, document.baseURI).href);
 
+async function downloadModel(): Promise<ModelSpec> {
+  phonon ??= (await loadModule('index.js')) as Phonon;
+  const { resolveHubModel } = (await loadModule('hub.js')) as Hub;
+  const model = await Promise.race([
+    resolveHubModel(phonon.DEFAULT_MODEL),
+    wait(stuckTime).then(() => Promise.reject(new Error('There is no answer.'))),
+  ]);
+  await keepModel(String(model.weights.q8));
+  return model;
+}
+
 async function load() {
   set({ humanVoice: 'loading', humanVoiceProgress: 0 });
+  let model: ModelSpec;
   try {
-    phonon ??= (await loadModule('index.js')) as Phonon;
-    const { resolveHubModel } = (await loadModule('hub.js')) as Hub;
-    const model = await resolveHubModel(phonon.DEFAULT_MODEL);
-    // A browser that keeps nothing can still use the voice until the app closes.
-    await keepModel(String(model.weights.q8)).catch(() => {});
-    saveSetting(testKey, '1');
-    engine = await phonon.PhononTTS.load({
+    model = await downloadModel();
+  } catch {
+    set({ humanVoice: (await isModelKept()) ? 'kept' : 'no' });
+    showNotice('The human voice could not be loaded. Check your internet and try again.');
+    return;
+  }
+
+  saveSetting(testKey, '1');
+  try {
+    engine = await phonon!.PhononTTS.load({
       model,
       lang: 'en',
       voices: [],
       onProgress: ({ loaded, total }) => showProgress(loaded, total),
     });
+    behind = 0;
     set({ humanVoice: 'ready' });
   } catch {
-    if (await isModelKept()) {
-      set({ humanVoice: 'kept' });
-      changeLook({ voice: 'simple' });
-      showNotice('The human voice could not start, so the simple voice reads.');
-    } else {
-      set({ humanVoice: 'no' });
-      showNotice('The human voice could not be loaded. Check your internet and try again.');
-    }
+    set({ humanVoice: (await isModelKept()) ? 'kept' : 'no' });
+    changeLook({ voice: 'simple' });
+    showNotice('The human voice could not start, so the simple voice reads.');
   }
   saveSetting(testKey, '');
 }
@@ -138,8 +215,27 @@ type Sound = {
 
 let sounds: Sound[] = [];
 let hasSpoken = false;
-/** Sentences in a row that took longer to make than to play. */
-let slowCount = 0;
+
+/** By how many milliseconds this device makes the voice too late. */
+let behind = 0;
+let lastChunkAt = 0;
+let soundsInWork = 0;
+
+/** Phones that are too slow would be silent most of the time, so after a few seconds the simple voice takes over. */
+function checkSpeed(samples: number, sampleRate: number) {
+  const now = performance.now();
+  const { voice, look } = get();
+  const playTime = ((samples / sampleRate) * 1000) / Math.max(0.75, voice?.speed ?? look.speed);
+  // A longer pause than this is a device that was asleep.
+  const makeTime = Math.min(1000, now - lastChunkAt);
+  lastChunkAt = now;
+  behind = Math.max(0, behind + makeTime - playTime * 0.9);
+  if (behind < 3000 || !('speechSynthesis' in window) || get().humanVoice !== 'ready') return;
+  for (const { controller } of sounds) controller.abort();
+  unloadHumanVoice();
+  set({ humanVoice: 'slow' });
+  showNotice('This device is too slow for the human voice.');
+}
 
 async function makeWav(text: string, speaker: Speaker, signal: AbortSignal): Promise<Blob> {
   const tts = engine!;
@@ -149,18 +245,20 @@ async function makeWav(text: string, speaker: Speaker, signal: AbortSignal): Pro
   if (!hasSpoken) saveSetting(testKey, '1');
   const stream = tts.stream(readRomanNumbers(text), { voice: speaker, signal });
   const chunks: Float32Array[] = [];
-  for await (const chunk of stream) chunks.push(chunk);
-  const { totalMs = 0, samples = 0 } = await stream.done;
+  // Sentences are made one after the other, so the clock only starts when there was nothing to do.
+  if (soundsInWork === 0) lastChunkAt = performance.now();
+  soundsInWork += 1;
+  try {
+    for await (const chunk of stream) {
+      chunks.push(chunk);
+      checkSpeed(chunk.length, tts.sampleRate);
+    }
+  } finally {
+    soundsInWork -= 1;
+  }
   if (!hasSpoken) saveSetting(testKey, '');
   hasSpoken = true;
-  if (signal.aborted || samples === 0) throw new Error('There is no sound.');
-
-  const playTime = (samples / tts.sampleRate) * 1000;
-  slowCount = totalMs > playTime ? slowCount + 1 : 0;
-  if (slowCount === 2) {
-    changeLook({ voice: 'simple' });
-    showNotice('This device is too slow for the human voice.');
-  }
+  if (signal.aborted || chunks.length === 0) throw new Error('There is no sound.');
   return phonon!.encodeWav(phonon!.concatPcm(chunks), tts.sampleRate);
 }
 
@@ -187,18 +285,19 @@ function makeSound(text: string, speaker: Speaker): Sound {
 const findSound = (text: string, speaker: Speaker) =>
   sounds.find((sound) => sound.text === text && sound.speaker === speaker);
 
-/** The sound to play now. Cancels all others that are still being made. */
+/** The sound to play now. Sounds are made in reading order, so the ones before it are not needed any more. */
 export function getSound(text: string, speaker: Speaker): Promise<Blob> {
   const existing = findSound(text, speaker);
-  for (const sound of sounds) {
-    if (sound !== existing && !sound.isDone) sound.controller.abort();
+  const position = existing ? sounds.indexOf(existing) : sounds.length;
+  for (const sound of sounds.slice(0, position)) {
+    if (!sound.isDone) sound.controller.abort();
   }
   const sound = existing ?? makeSound(text, speaker);
-  sounds = [sound];
+  sounds = [sound, ...sounds.slice(position + 1)];
   return sound.wav;
 }
 
-/** Makes the sound that is probably needed next. */
+/** Makes a sound that is probably needed soon. */
 export function prepareSound(text: string, speaker: Speaker) {
   if (!findSound(text, speaker)) sounds.push(makeSound(text, speaker));
 }
