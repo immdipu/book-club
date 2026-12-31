@@ -2,26 +2,76 @@
 // sets the pace, one sentence at a time. Only the place of the sentence is sent, so nobody can make the others hear
 // anything that is not in the book.
 import { isReadable, textBetween, type PageText } from '../book/pageText.ts';
-import { sentencesOf } from '../book/sentences.ts';
+import { sentencesOf, type Sentence } from '../book/sentences.ts';
 import { pageText } from '../reading.ts';
-import type { Voice } from '../room/messages.ts';
+import type { Speaker, Voice } from '../room/messages.ts';
 import { tellVoice, turnTo } from '../room/together.ts';
 import { companions, isMyTurn, readerOf } from '../room/who.ts';
 import { get, set, showNotice, useApp, type OpenBook, type State } from '../state.ts';
-import { languageOf } from '../words/languages.ts';
+import { isEnglish, languageOf } from '../words/languages.ts';
+import { canBeNatural, letNaturalGo, loadNatural, lookForNatural, prepareSound, soundOf } from '../words/natural.ts';
 import { hush, say, wakeVoice } from '../words/speech.ts';
 
 /** Whoever turns the pages for the room starts the voice for everyone. Someone who reads alone has it for themselves. */
 export const mayStartVoice = (state: State) =>
   state.book !== null && (!state.together || isMyTurn(state) || companions(state).length === 0);
 
+/** There is a better voice for this device, but it is not here yet. */
+export const isMissingNatural = ({ look, natural }: State) =>
+  look.voice !== 'simple' && (natural === 'no' || natural === 'loading') && canBeNatural();
+
+/** Loaded on an earlier visit, it is ready within a second. */
+async function wakeNatural() {
+  if (get().natural === 'kept' && get().look.voice !== 'simple') await loadNatural();
+}
+
 const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time));
 
 const loadText = (book: OpenBook, page: number) => pageText(book, page).catch(() => null);
 
-function sayPart(text: PageText, { from, to, speed }: Voice) {
-  const words = textBetween(text.words, from, to);
-  return say(words, languageOf(words, text.words.map((word) => word.text)), speed);
+const wordsOf = (text: PageText, { from, to }: Sentence) => textBetween(text.words, from, to);
+
+/** Who says this on my device, or null for the simple voice. Everybody hears the speaker of whoever has the turn. */
+function speakerOf(text: PageText, sentence: Sentence, speaker?: Speaker): Speaker | null {
+  const { natural, look } = get();
+  if (natural !== 'ready' || look.voice === 'simple') return null;
+  const all = text.words.map((word) => word.text);
+  if (!isEnglish(all) || languageOf(wordsOf(text, sentence), all) !== 'en') return null;
+  return speaker ?? look.voice;
+}
+
+function sayPart(text: PageText, voice: Voice) {
+  const words = wordsOf(text, voice);
+  const language = languageOf(words, text.words.map((word) => word.text));
+  return say(words, language, voice.speed, speakerOf(text, voice, voice.speaker));
+}
+
+function sayAndPrepare(book: OpenBook, text: PageText, voice: Voice) {
+  // In this order, because what is said now stops everything else that is still being made.
+  const said = sayPart(text, voice);
+  void prepareNext(book, text, voice);
+  return said;
+}
+
+/** The human voice needs a moment to make a sentence. */
+async function soundIsReady(text: PageText, voice: Voice) {
+  const speaker = speakerOf(text, voice, voice.speaker);
+  if (speaker) await soundOf(wordsOf(text, voice), speaker).catch(() => null);
+}
+
+/** Makes the next sentence while this one is said, so there is no gap between them. */
+async function prepareNext(book: OpenBook, text: PageText, voice: Voice) {
+  if (!speakerOf(text, voice)) return;
+  let page = text;
+  let next = sentencesOf(text).find(({ from }) => from > voice.to);
+  if (!next && voice.page + 1 < book.pageCount) {
+    const nextPage = await loadText(book, voice.page + 1);
+    if (!nextPage) return;
+    page = nextPage;
+    next = sentencesOf(nextPage)[0];
+  }
+  const speaker = next && speakerOf(page, next, voice.speaker);
+  if (next && speaker) prepareSound(wordsOf(page, next), speaker);
 }
 
 // ---- Setting the pace ----
@@ -49,9 +99,23 @@ function firstWord(book: OpenBook, page: number, text: PageText): number {
   return firstInSight(text);
 }
 
-export async function startVoice() {
+/** The human voice speaks only English. A cover says little, so the next pages count too. */
+async function isEnglishBook(book: OpenBook, page: number): Promise<boolean> {
+  for (const near of [page, page + 1, page + 2]) {
+    const text = near < book.pageCount ? await loadText(book, near) : null;
+    if (text && isReadable(text)) return isEnglish(text.words.map((word) => word.text));
+  }
+  return false;
+}
+
+/** Asks first whether to load the human voice, unless this person has just answered. */
+export async function startVoice(hasAnswered = false) {
   const { book, page: firstPage } = get();
   if (!book || !mayStartVoice(get())) return;
+  if (!hasAnswered && isMissingNatural(get()) && (await isEnglishBook(book, firstPage))) {
+    set({ asksForNatural: true });
+    return;
+  }
   round += 1;
   const mine = round;
   const isOver = () => round !== mine;
@@ -59,6 +123,7 @@ export async function startVoice() {
   // Covers and pictures between two chapters are shown for a moment. A scanned book has nothing to read.
   let picturesLeft = firstPage === 0 ? 2 : 0;
   set({ leadsVoice: true });
+  await wakeNatural();
   while (!isOver()) {
     const { page } = get();
     const hasTurned = () => get().page !== page;
@@ -72,10 +137,14 @@ export async function startVoice() {
     isFirst = false;
     set({ held: null });
     for (const sentence of sentences) {
-      const voice = { page, ...sentence, speed: get().look.speed };
+      const { speed, voice: chosen } = get().look;
+      const voice: Voice = { page, ...sentence, speed, speaker: chosen === 'simple' ? undefined : chosen };
+      await soundIsReady(text!, voice);
+      if (isOver()) return;
+      if (hasTurned()) break;
       set({ voice });
       tellVoice(voice);
-      await sayPart(text!, voice);
+      await sayAndPrepare(book, text!, voice);
       if (isOver()) return;
       if (hasTurned()) break;
     }
@@ -116,7 +185,7 @@ const isWithVoice = ({ voice, together, following, minimized }: State) =>
 /** The browser keeps an app silent until the person has tapped in it. */
 export const needsTap = (state: State) => isWithVoice(state) && !state.leadsVoice && !state.isMuted && !state.hasTapped;
 
-const hears = (state: State) =>
+export const hears = (state: State) =>
   state.leadsVoice ? !state.minimized : isWithVoice(state) && !state.isMuted && state.hasTapped;
 
 let waiting: { voice: Voice; since: number } | null = null;
@@ -131,8 +200,13 @@ async function sayWaiting() {
     waiting = null;
     const { book } = get();
     const text = book && (await Promise.race([loadText(book, voice.page), wait(5000).then(() => null)]));
+    if (hears(get())) await wakeNatural();
+    if (text) await soundIsReady(text, voice);
+    // Meanwhile the others went on.
+    if (waiting) continue;
     isLate = performance.now() - since > 1500;
-    if (text && hears(get())) await sayPart(text, voice);
+    if (!text || !hears(get())) continue;
+    await sayAndPrepare(book, text, voice);
   }
   isSaying = false;
 }
@@ -146,6 +220,7 @@ function sayAlong(voice: Voice) {
 }
 
 export function startListening() {
+  void lookForNatural();
   const tap = () => {
     if (get().hasTapped) return;
     wakeVoice();
@@ -155,6 +230,10 @@ export function startListening() {
   for (const kind of ['click', 'keydown']) window.addEventListener(kind, tap, { capture: true });
 
   useApp.subscribe((state, before) => {
+    if (!state.book && before.book) {
+      letNaturalGo();
+      set({ asksForNatural: false });
+    }
     if (state.leadsVoice) {
       if (state.minimized || state.book !== before.book || !mayStartVoice(state)) stopVoice();
       else if (state.page !== before.page) hush();

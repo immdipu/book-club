@@ -2,7 +2,7 @@ import { create } from 'zustand';
 import { readSetting, saveSetting, type SavedBook, type SavedWord } from './book/library.ts';
 import type { Chapter, Pdf } from './book/pdf.ts';
 import type { Person } from './room/free4talk.ts';
-import type { Finger, Here, Mark, Question, Quiz, Table, Voice } from './room/messages.ts';
+import type { Finger, Here, Mark, Question, Quiz, Speaker, Table, Voice } from './room/messages.ts';
 import type { RemotePages } from './room/pageSharing.ts';
 
 export type OpenBook = {
@@ -28,6 +28,8 @@ export type Look = {
   zoom: number;
   /** Of the voice that reads aloud. 1 is the usual one. */
   speed: number;
+  /** Simple is the voice that every device has. */
+  voice: Speaker | 'simple';
 };
 
 export type Notice = { text: string; person?: string; undo?: () => void; key: number };
@@ -89,6 +91,12 @@ export type State = {
   isMuted: boolean;
   /** Before the first tap the browser lets no app make a sound. */
   hasTapped: boolean;
+  /** The voice that sounds human has to be loaded once. Afterwards it is kept on this device. */
+  natural: 'no' | 'kept' | 'loading' | 'ready';
+  /** How much of it has arrived, from 0 to 100. */
+  naturalShare: number;
+  /** Whoever wants to listen is asked first whether to load it. */
+  asksForNatural: boolean;
 
   // The word quiz
   quiz: Quiz | null;
@@ -120,7 +128,7 @@ export type State = {
   canKeepBooks: boolean;
 };
 
-const usualLook: Look = { view: 'page', theme: 'white', letters: 'book', textSize: 21, zoom: 1, speed: 1 };
+const usualLook: Look = { view: 'page', theme: 'white', letters: 'book', textSize: 21, zoom: 1, speed: 1, voice: 'woman' };
 
 export function readLook(): Look {
   try {
@@ -156,6 +164,9 @@ export const useApp = create<State>()(() => ({
   leadsVoice: false,
   isMuted: false,
   hasTapped: false,
+  natural: 'no',
+  naturalShare: 0,
+  asksForNatural: false,
   quiz: null,
   leadsQuiz: false,
   answered: {},

@@ -60,8 +60,12 @@ export const nameOfMark = ({ by, id }: Pick<Mark, 'by' | 'id'>) => `${by} ${id}`
 
 export type Finger = { page: number; from: number; to: number; done: boolean };
 
-/** The sentence that the app reads aloud on every device, and how fast. */
-export type Voice = { page: number; from: number; to: number; speed: number };
+/** The voices that sound human. */
+export const speakers = ['woman', 'man', 'story'] as const;
+export type Speaker = (typeof speakers)[number];
+
+/** The sentence that the app reads aloud on every device, how fast and in whose voice. */
+export type Voice = { page: number; from: number; to: number; speed: number; speaker?: Speaker };
 
 /** One word of the book. */
 export type Spot = { page: number; word: number };
@@ -253,7 +257,8 @@ export function readMessage(data: unknown): Message | null {
       const { page, from, to, speed } = data.voice;
       if (!isCount(page, mostPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from) return null;
       if (typeof speed !== 'number' || !(speed >= 0.5 && speed <= 1.5)) return null;
-      return { type: 'voice', book: data.book, voice: { page, from, to, speed } };
+      const speaker = speakers.find((one) => one === (data.voice as { speaker?: unknown }).speaker);
+      return { type: 'voice', book: data.book, voice: { page, from, to, speed, speaker } };
     }
     case 'quiz': {
       const quiz = data.quiz === null ? null : readQuiz(data.quiz);

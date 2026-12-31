@@ -1,4 +1,4 @@
-import { cpSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Connect, type Plugin } from 'vite';
 
@@ -27,6 +27,19 @@ if (!existsSync(copiedWorker) || readFileSync(copiedWorker, 'utf8') !== worker) 
   writeFileSync('public/pdfjs/pdf.renderer.min.mjs', readWorker('pdf.renderer.min.mjs'));
   // The worker comes last. If something fails before it, the next start copies everything again.
   writeFileSync(copiedWorker, worker);
+}
+
+// The voice that sounds human also loads its parts by address. The build for several threads never runs in Free4Talk's frame.
+const phonon = 'node_modules/phonon-tts';
+const phononVersion = JSON.parse(readFileSync(`${phonon}/package.json`, 'utf8')).version;
+const copiedPhonon = 'public/phonon/version.txt';
+if (!existsSync(copiedPhonon) || readFileSync(copiedPhonon, 'utf8') !== phononVersion) {
+  rmSync('public/phonon', { recursive: true, force: true });
+  cpSync(phonon, 'public/phonon', {
+    recursive: true,
+    filter: (path) => !/wasm-threads|\.d\.ts$|README|package\.json/.test(path),
+  });
+  writeFileSync(copiedPhonon, phononVersion);
 }
 
 /** The pretend Free4Talk room, for testing on this computer. It is never part of the published app. */

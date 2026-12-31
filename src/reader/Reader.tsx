@@ -13,7 +13,7 @@ import { Rail } from './Rail.tsx';
 import { SizeControl } from './SizeControl.tsx';
 import { TopBar } from './TopBar.tsx';
 import { showsTurns, SmallTurnBar, TurnBar } from './TurnBar.tsx';
-import { TapToHear } from './VoiceButton.tsx';
+import { TapToHear, VoiceOffer, VoiceQuestion } from './VoiceButton.tsx';
 import { WordCard } from './WordCard.tsx';
 import { lowFrame, oneRowFrame, useMedia } from '../ui/useMedia.ts';
 
@@ -70,6 +70,7 @@ function Tools({ sheet }: { sheet: Sheet }) {
       <Hint />
       <HeldBar />
       <TapToHear />
+      <VoiceOffer />
       <WordCard />
       {/* Keys and taps in that moment belong to the page. */}
       <div className={sheet ? undefined : 'leaving'} inert={!sheet}>
@@ -78,6 +79,7 @@ function Tools({ sheet }: { sheet: Sheet }) {
         {shown === 'people' && <PeopleSheet />}
       </div>
       <QuizCard />
+      <VoiceQuestion />
     </>
   );
 }

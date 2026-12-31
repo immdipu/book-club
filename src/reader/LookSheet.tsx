@@ -1,4 +1,5 @@
 import { changeLook, useApp, type Theme } from '../state.ts';
+import { canBeNatural, downloadSize, loadNatural } from '../words/natural.ts';
 import { canSpeak } from '../words/speech.ts';
 import { Sheet } from '../ui/Sheet.tsx';
 import { SizeControl } from './SizeControl.tsx';
@@ -15,8 +16,17 @@ const speeds = [
   { speed: 1.3, name: 'Fast' },
 ];
 
+const voices = [
+  { voice: 'woman', name: 'Woman' },
+  { voice: 'man', name: 'Man' },
+  { voice: 'story', name: 'Storyteller' },
+  { voice: 'simple', name: 'Simple' },
+] as const;
+
 export function LookSheet() {
   const look = useApp((state) => state.look);
+  const natural = useApp((state) => state.natural);
+  const share = useApp((state) => state.naturalShare);
   const isText = look.view === 'text';
 
   return (
@@ -66,6 +76,26 @@ export function LookSheet() {
               </button>
             ))}
           </div>
+        )}
+        {canSpeak() && canBeNatural() && (
+          <>
+            <div className="choice" role="group" aria-label="Voice">
+              {voices.map(({ voice, name }) => (
+                <button
+                  key={voice}
+                  aria-pressed={(natural === 'no' ? 'simple' : look.voice) === voice}
+                  onClick={() => {
+                    changeLook({ voice });
+                    if (voice !== 'simple' && natural === 'no') void loadNatural();
+                  }}
+                >
+                  {name}
+                </button>
+              ))}
+            </div>
+            {natural === 'no' && <p className="look-note">The first three sound human. They load once, {downloadSize} MB.</p>}
+            {natural === 'loading' && share < 100 && <p className="look-note">Getting the voice: {share}%</p>}
+          </>
         )}
       </div>
     </Sheet>

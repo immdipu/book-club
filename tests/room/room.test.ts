@@ -2457,7 +2457,10 @@ describe('a room', { concurrency: 5 }, () => {
     assert.equal(await room.of('ana').locator('.spoken').count(), 0);
 
     await room.of('ana').getByRole('button', { name: 'Listen together' }).click();
+    // The human voice is large, so nobody gets it without being asked.
+    await room.of('ana').getByRole('button', { name: 'Use the simple voice' }).click();
     await room.of('minh').getByRole('button', { name: 'Tap to hear the book' }).click();
+    await room.of('minh').getByRole('button', { name: 'No, keep the simple voice' }).click();
     await hears('ana', 'High above the city');
     await hears('minh', 'gilded all over');
     await room.of('minh').locator('.panel:not([inert]) .spoken').first().waitFor();

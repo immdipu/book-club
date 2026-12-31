@@ -97,6 +97,14 @@ export function guessLanguage(words: string[]): string {
   return best;
 }
 
+/** Polish or Swedish also counts as English above, because nothing fits better. A voice that speaks only English is more careful. */
+export function isEnglish(words: string[]): boolean {
+  if (guessLanguage(words) !== 'en') return false;
+  const sample = words.slice(0, 400);
+  const known = sample.filter((word) => commonWords.en.includes(word.toLowerCase())).length;
+  return sample.length < 40 || known > sample.length * 0.05;
+}
+
 const latin = /\p{Script=Latin}/u;
 
 /** The language of some words on a page. An English word on an Arabic page is English, and the other way round. */

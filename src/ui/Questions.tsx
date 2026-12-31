@@ -3,7 +3,7 @@ import { stopOpening } from '../room/together.ts';
 import { get, set, useApp } from '../state.ts';
 
 /** A question in front of everything else. The browser keeps the keyboard inside, and Escape closes it. */
-function Card({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
+export function Card({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
   const dialog = useRef<HTMLDialogElement>(null);
   useLayoutEffect(() => {
     const before = document.activeElement as HTMLElement | null;

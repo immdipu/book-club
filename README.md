@@ -47,6 +47,9 @@ scenes with several people in Google Chrome. `npm run test:built` plays the same
   highlight with a mood.
 - Listening together: the device of whoever has the turn sends the place of each sentence, and every device says it with
   its own voice (`src/reader/listening.ts`). No sound and no words are sent, so nobody can play anything else to the room.
+- The voice that sounds human is made on the device too (`src/words/natural.ts`): a small model, [Phonon 31M](https://huggingface.co/gradium/phonon-31m-en)
+  (Apache 2.0), speaks English in the browser without a server. It is about 70 MB, so people are asked first. It comes from
+  Hugging Face once and stays in the browser. Other languages, weak devices and people who say no use the voice of the device.
 - Word quiz: a sentence of the book with a gap, and four words of the same page to choose from. The device of whoever has
   the turn picks the questions (looked-up words first, then good words of the pages just read) and counts. Only page and
   word numbers are sent (`src/reader/quizzing.ts`), so nobody can put words of their own on the others' screens.
