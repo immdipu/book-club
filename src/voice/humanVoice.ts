@@ -3,8 +3,10 @@
 // from Hugging Face once and stays in the browser cache.
 import type { ModelSpec, PhononTTS } from 'phonon-tts';
 import type { Speaker } from '../room/messages.ts';
-import { readSetting, saveSetting } from '../settings.ts';
+import { hasCrashedOn, saveSetting } from '../settings.ts';
 import { changeLook, get, set, showNotice } from '../state.ts';
+import { chatterboxRate, makeChatterboxSound } from './chatterbox.ts';
+import { keepFile, stuckTime, wait } from './keepFile.ts';
 import { humanVoices } from './voices.ts';
 
 export const voiceMegabytes = 70;
@@ -24,8 +26,7 @@ let phonon: Phonon | null = null;
 let engine: PhononTTS | null = null;
 let loading: Promise<void> | null = null;
 
-// Set to '1' while the model starts and makes its first sentence. If it is still set on the next visit, the browser
-// crashed on it.
+// See hasCrashedOn().
 const testKey = 'natural-voice-test';
 
 // phonon-tts looks for its files here.
@@ -40,14 +41,7 @@ async function isModelKept(): Promise<boolean> {
 /** Checks whether the model is still in the cache from an earlier visit. */
 export async function findHumanVoice() {
   if (!canUseHumanVoice()) return;
-  if (readSetting(testKey) === '1') {
-    saveSetting(testKey, '');
-    changeLook({ voice: 'simple' });
-  }
-  // Closing or leaving the app during the first sentence is not a crash. After a crash these events never come.
-  for (const type of ['pagehide', 'visibilitychange']) {
-    window.addEventListener(type, () => saveSetting(testKey, ''));
-  }
+  if (hasCrashedOn(testKey)) changeLook({ voice: 'simple' });
   if ((await isModelKept()) && get().humanVoice === 'no') set({ humanVoice: 'kept' });
 }
 
@@ -64,91 +58,6 @@ function showProgress(loaded: number, total: number | null) {
   if (humanVoiceProgress !== get().humanVoiceProgress) set({ humanVoiceProgress });
 }
 
-const partSize = 8_000_000;
-/** A download that brings nothing for this long is stuck. */
-const stuckTime = 15_000;
-
-const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time));
-
-async function downloadPart(url: string, from: number, onBytes: (loaded: number) => void) {
-  const controller = new AbortController();
-  let timer: ReturnType<typeof setTimeout>;
-  const waitForMore = () => {
-    clearTimeout(timer);
-    timer = setTimeout(() => controller.abort(), stuckTime);
-  };
-  waitForMore();
-  try {
-    const range = `bytes=${from}-${from + partSize - 1}`;
-    const response = await fetch(url, { headers: { range }, signal: controller.signal });
-    if (!response.ok || !response.body) throw new Error('The model could not be downloaded.');
-    const reader = response.body.getReader();
-    const chunks: Uint8Array<ArrayBuffer>[] = [];
-    let loaded = 0;
-    for (;;) {
-      const { done, value } = await reader.read();
-      if (done) break;
-      waitForMore();
-      chunks.push(value);
-      loaded += value.length;
-      onBytes(loaded);
-    }
-    // A server that does not know parts sends the whole file.
-    const isPart = response.status === 206;
-    const total = isPart ? Number(response.headers.get('content-range')?.split('/')[1]) : loaded;
-    if (!total || loaded === 0) throw new Error('The size of the model is unknown.');
-    return { part: new Blob(chunks), total };
-  } finally {
-    clearTimeout(timer!);
-  }
-}
-
-/** Phones lose the connection for a moment all the time. */
-async function downloadPartPatiently(url: string, from: number, onBytes: (loaded: number) => void) {
-  for (const pause of [1000, 3000]) {
-    try {
-      return await downloadPart(url, from, onBytes);
-    } catch {
-      await wait(pause);
-    }
-  }
-  return downloadPart(url, from, onBytes);
-}
-
-/**
- * Downloads the model part by part and keeps every part, so a download that was interrupted goes on where it stopped.
- * Free4Talk starts the app again whenever someone looks at a camera, and that would lose all of it on a phone.
- */
-async function keepModel(url: string) {
-  const cache = await openCache().catch(() => null);
-  if (!cache || (await cache.match(url))) return;
-  const partCache = await caches.open('voice-parts');
-  const parts: Blob[] = [];
-  let loaded = 0;
-  let total = Infinity;
-  while (loaded < total) {
-    const key = `${url}?from=${loaded}`;
-    const kept = await partCache.match(key);
-    let part: Blob;
-    if (kept) {
-      part = await kept.blob();
-      total = Number(kept.headers.get('x-total'));
-    } else {
-      const start = loaded;
-      const showPart = (bytes: number) => showProgress(start + bytes, total);
-      ({ part, total } = await downloadPartPatiently(url, start, showPart));
-      const headers = { 'x-total': String(total) };
-      await partCache.put(key, new Response(part, { headers })).catch(() => {});
-    }
-    parts.push(part);
-    loaded += part.size;
-    showProgress(loaded, total);
-  }
-  // A browser that keeps nothing can still use the voice until the app closes.
-  await cache.put(url, new Response(new Blob(parts))).catch(() => {});
-  await caches.delete('voice-parts');
-}
-
 const loadModule = (file: string) =>
   import(/* @vite-ignore */ new URL(`phonon/${file}`, document.baseURI).href);
 
@@ -159,7 +68,11 @@ async function downloadModel(): Promise<ModelSpec> {
     resolveHubModel(phonon.DEFAULT_MODEL),
     wait(stuckTime).then(() => Promise.reject(new Error('There is no answer.'))),
   ]);
-  await keepModel(String(model.weights.q8));
+  const cache = await openCache().catch(() => null);
+  if (cache) {
+    const url = String(model.weights.q8);
+    await keepFile(url, cache, { partsName: 'voice-parts', atOnce: 1, onProgress: showProgress });
+  }
   return model;
 }
 
@@ -235,11 +148,16 @@ function checkSpeed(samples: number, sampleRate: number) {
 
 async function makeWav(text: string, speaker: Speaker, signal: AbortSignal): Promise<Blob> {
   const tts = engine!;
+  const words = readRomanNumbers(text);
+  if (speaker === 'chatterbox' && get().chatterbox === 'ready') {
+    const pcm = await makeChatterboxSound(words, signal).catch(() => null);
+    if (pcm) return phonon!.encodeWav(pcm, chatterboxRate);
+  }
   if (!tts.voices.includes(speaker)) {
     await tts.addVoice(speaker, `${voicesUrl}/${humanVoices[speaker].file}.safetensors`);
   }
   if (!hasSpoken) saveSetting(testKey, '1');
-  const stream = tts.stream(readRomanNumbers(text), { voice: speaker, signal });
+  const stream = tts.stream(words, { voice: speaker, signal });
   const chunks: Float32Array[] = [];
   // Sentences are made one after the other, so the clock only starts when there was nothing to do.
   if (soundsInWork === 0) lastChunkAt = performance.now();

@@ -85,6 +85,12 @@ little memory, use the voice that comes with the device.
 The list under **Aa → More voices** has twelve voices of the same model, so one more voice is only a file of
 256 KB. They are not recordings of real people. The samples are in `public/voices`.
 
+The first one in the list, [Chatterbox Turbo](https://huggingface.co/ResembleAI/chatterbox-turbo),
+is a bigger model that can laugh. It is a 470 MB download and runs on the graphics card, so only
+computers that can run it show it: Chrome or Edge, 8 GB of memory, and WebGPU with `shader-f16`.
+Everyone else in the room hears the same sentences in Sterling's voice. The code is in
+`src/voice/chatterbox.ts`, its worker and `chatterboxText.ts`.
+
 ### What is stored, and where
 
 Books, highlights and settings stay in the browser, in Cache Storage. In an iframe, Safari deletes
@@ -136,6 +142,7 @@ Store and choose **Add New App**. The steps for the public store are in Free4Tal
 - The free books are in the public domain. [Where they come from](scripts/free-books/SOURCES.md)
 - Word meanings: [Wiktionary](https://www.wiktionary.org), CC BY-SA
 - Licences of the libraries and fonts in the app: [licenses.md](book-club/licenses.md)
+- Licences of the voice Chatterbox: [chatterbox-licenses.md](public/voices/chatterbox-licenses.md)
 
 ## License
 

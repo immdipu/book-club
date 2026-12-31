@@ -82,6 +82,9 @@ export default defineConfig({
     // Ships the licences of all packages with the app.
     license: { fileName: 'licenses.md' },
   },
+  worker: { format: 'es' },
+  // It looks for its .wasm file next to itself, so it has to stay where it is.
+  optimizeDeps: { exclude: ['onnxruntime-web'] },
   server: { port: 5174, strictPort: true, host: true },
   preview: { port: 4174, strictPort: true, host: true },
 });

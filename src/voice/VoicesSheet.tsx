@@ -3,14 +3,28 @@ import { useEffect, useState } from 'react';
 import { type Speaker, speakers } from '../room/messages.ts';
 import { changeLook, useApp } from '../state.ts';
 import { Sheet } from '../ui/Sheet.tsx';
+import { chatterboxMegabytes, loadChatterbox } from './chatterbox.ts';
 import { loadHumanVoice, voiceMegabytes } from './humanVoice.ts';
 import { playSample, stopSpeaking } from './speech.ts';
 import { humanVoices } from './voices.ts';
+
+/** Shows what Chatterbox needs, or how far it is. */
+function useChatterboxNews(): string | null {
+  const chatterbox = useApp((state) => state.chatterbox);
+  const progress = useApp((state) => state.chatterboxProgress);
+  if (chatterbox === 'no') return `Can laugh. For strong computers, ${chatterboxMegabytes} MB`;
+  if (chatterbox === 'stopped') return 'Did not work well here. Tap to try again';
+  if (chatterbox !== 'loading') return null;
+  return progress < 100 ? `Getting it: ${progress}% of ${chatterboxMegabytes} MB` : 'Starting';
+}
 
 export function VoicesSheet() {
   const [playing, setPlaying] = useState<Speaker | null>(null);
   const canLoad = useApp(({ humanVoice }) => humanVoice === 'no' || humanVoice === 'slow');
   const voiceInUse = useApp(({ look }) => (canLoad ? 'simple' : look.voice));
+  const canUseChatterbox = useApp((state) => state.chatterbox !== 'unfit');
+  const chatterboxNews = useChatterboxNews();
+  const list = speakers.filter((speaker) => speaker !== 'chatterbox' || canUseChatterbox);
   // A sample would cut off the sentence that everyone hears.
   const isVoiceOn = useApp((state) => state.voice !== null || state.isLeadingVoice);
 
@@ -29,9 +43,11 @@ export function VoicesSheet() {
     );
   };
 
-  const choose = (voice: Speaker) => {
+  const choose = async (voice: Speaker) => {
     changeLook({ voice });
-    if (canLoad) void loadHumanVoice();
+    // Chatterbox needs this one too, because it reads until Chatterbox is ready.
+    if (canLoad) await loadHumanVoice();
+    if (voice === 'chatterbox') await loadChatterbox();
   };
 
   return (
@@ -39,13 +55,15 @@ export function VoicesSheet() {
       <h2 className="sheet-title">Voices</h2>
       {canLoad && (
         <p className="people-note">
-          Tap a name to use that voice. One download of {voiceMegabytes} MB brings all of them.
+          Tap a name to use that voice. One download of {voiceMegabytes} MB brings{' '}
+          {canUseChatterbox ? 'all but Chatterbox' : 'all of them'}.
         </p>
       )}
       <ul className="voices">
-        {speakers.map((speaker) => {
+        {list.map((speaker) => {
           const { name, about } = humanVoices[speaker];
           const isPlaying = playing === speaker;
+          const news = speaker === 'chatterbox' ? chatterboxNews : null;
           return (
             <li key={speaker}>
               <button
@@ -63,10 +81,10 @@ export function VoicesSheet() {
               <button
                 className="voice-name"
                 aria-pressed={voiceInUse === speaker}
-                onClick={() => choose(speaker)}
+                onClick={() => void choose(speaker)}
               >
                 {name}
-                <span>{about}</span>
+                <span>{news ?? about}</span>
               </button>
               {voiceInUse === speaker && <Check size={17} aria-hidden="true" />}
             </li>

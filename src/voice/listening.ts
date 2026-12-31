@@ -10,6 +10,7 @@ import { turnTo } from '../room/roomPage.ts';
 import { sendVoice } from '../room/table.ts';
 import { get, type OpenBook, set, showNotice, type State, useApp } from '../state.ts';
 import { isEnglish, languageOf } from '../words/languages.ts';
+import { findChatterbox, loadChatterbox, unloadChatterbox } from './chatterbox.ts';
 import {
   canUseHumanVoice,
   findHumanVoice,
@@ -37,9 +38,11 @@ const isSimple = ({ look, humanVoice }: State) =>
 export const needsHumanVoice = (state: State) =>
   !isSimple(state) && (state.humanVoice === 'no' || state.humanVoice === 'loading');
 
-/** From the cache this takes about a second. */
-async function loadCachedVoice() {
-  if (get().humanVoice === 'kept' && get().look.voice !== 'simple') await loadHumanVoice();
+/** From the cache this takes about a second, and a few more for Chatterbox. */
+async function loadCachedVoice(speaker: Speaker | 'simple') {
+  if (get().look.voice === 'simple') return;
+  if (get().humanVoice === 'kept') await loadHumanVoice();
+  if (speaker === 'chatterbox' && get().chatterbox === 'kept') await loadChatterbox();
 }
 
 const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time));
@@ -171,7 +174,9 @@ async function readAloud(book: OpenBook, firstPage: number) {
   // After a cover or between chapters, up to two pages without words are skipped. More than that is a scanned book.
   let emptyPagesLeft = firstPage === 0 ? 2 : 0;
   set({ isLeadingVoice: true, voiceBy: null });
-  await loadCachedVoice();
+  await loadCachedVoice(get().look.voice);
+  // The download was interrupted. Another voice reads until it is done.
+  if (get().look.voice === 'chatterbox' && get().chatterbox === 'no') void loadChatterbox();
 
   while (!isOver()) {
     const { page } = get();
@@ -268,7 +273,7 @@ async function sayPending() {
     const { book } = get();
     const text =
       book && (await Promise.race([loadText(book, voice.page), wait(5000).then(() => null)]));
-    if (canHear(get())) await loadCachedVoice();
+    if (canHear(get())) await loadCachedVoice(voice.speaker ?? 'simple');
     if (text) await waitForSound(text, voice);
     // A newer sentence came in the meantime.
     if (pending) continue;
@@ -289,6 +294,7 @@ let silenceTimer: ReturnType<typeof setTimeout>;
 
 export function startListening() {
   void findHumanVoice();
+  void findChatterbox();
   set({ isDeviceVoiceLocked: canSpeak() && isAppleTouch() });
   const handleTap = () => {
     // Free4Talk asks apps to stay silent while minimized.
@@ -306,6 +312,7 @@ export function startListening() {
   useApp.subscribe((state, before) => {
     if (!state.book && before.book) {
       unloadHumanVoice();
+      unloadChatterbox();
       set({ isAskingForHumanVoice: false });
     }
     if (state.isLeadingVoice && state.voiceBy !== null) {

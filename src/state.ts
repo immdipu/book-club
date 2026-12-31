@@ -97,6 +97,13 @@ export type State = {
   humanVoice: 'no' | 'kept' | 'loading' | 'ready' | 'slow';
   /** Download progress, 0 to 100. */
   humanVoiceProgress: number;
+  /**
+   * The big voice, for strong computers only. 'unfit' means this device cannot run it, and 'stopped' means it was too
+   * slow or failed.
+   */
+  chatterbox: 'unfit' | 'no' | 'kept' | 'loading' | 'ready' | 'stopped';
+  /** Download progress, 0 to 100. */
+  chatterboxProgress: number;
   /** True while the question about downloading the voice is open. */
   isAskingForHumanVoice: boolean;
 
@@ -173,6 +180,8 @@ export const useApp = create<State>()(() => ({
   isDeviceVoiceLocked: false,
   humanVoice: 'no',
   humanVoiceProgress: 0,
+  chatterbox: 'unfit',
+  chatterboxProgress: 0,
   isAskingForHumanVoice: false,
   quiz: null,
   isLeadingQuiz: false,

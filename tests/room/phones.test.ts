@@ -146,6 +146,51 @@ describe('listening on phones', { concurrency: 4 }, () => {
     await room.finish();
   });
 
+  it('gets Chatterbox on a strong computer, and reads with another voice where it cannot run', async () => {
+    const { room, waitForVoice } = await openRoom('ana,minh', () => {
+      const features = new Set(window.name === 'ana' ? ['shader-f16'] : []);
+      const gpu = { requestAdapter: async () => ({ features }) };
+      Object.defineProperty(Navigator.prototype, 'gpu', { get: () => gpu });
+      const heard: { voice: string }[] = ((window as any).heard = []);
+      const play = HTMLMediaElement.prototype.play;
+      HTMLMediaElement.prototype.play = function () {
+        const isSentence = this.src.startsWith('blob:');
+        // The sentences of the fake Chatterbox last exactly half a second.
+        this.onloadedmetadata = () => {
+          if (isSentence) heard.push({ voice: this.duration === 0.5 ? 'Chatterbox' : 'human' });
+        };
+        return play.call(this);
+      };
+    });
+    await room.page.route('https://huggingface.co/ResembleAI/**', (route) =>
+      route.fulfill({ headers: { 'access-control-allow-origin': '*' }, body: 'x' }),
+    );
+    const fakeWorker = `onmessage = ({ data: { type, id } }) => {
+      if (type === 'start') postMessage({ type: 'ready' });
+      if (type === 'say') postMessage({ type: 'sound', id, pcm: new Float32Array(4000), time: 1 });
+    };`;
+    await room.page.route(/chatterbox\.worker/, (route) =>
+      route.fulfill({ contentType: 'text/javascript', body: fakeWorker }),
+    );
+    await room.waitForPage('minh', 2);
+    for (const id of ['minh', 'ana']) {
+      await button(room, id, 'Text size and colours').click();
+      await button(room, id, 'More voices').click();
+      await button(room, id, /^Everly/).waitFor();
+    }
+    assert.equal(await button(room, 'minh', /^Chatterbox/).count(), 0);
+    await room.press('minh', 'Escape');
+    await room.settle('ana');
+    await button(room, 'ana', /^Chatterbox/).click();
+    await room.of('ana').getByText('Chatterbox is ready').waitFor();
+    await room.press('ana', 'Escape');
+    await button(room, 'ana', 'Listen together').click();
+    await waitForVoice('ana', 'Chatterbox');
+    await button(room, 'minh', /Get the voice/).click();
+    await waitForVoice('minh', 'human');
+    await room.finish();
+  });
+
   it('uses the simple voice within seconds on a phone that is too slow, and only there', async () => {
     const { room, heard, waitForVoice } = await openRoom('ana,minh');
     await room.waitForPage('minh', 2);

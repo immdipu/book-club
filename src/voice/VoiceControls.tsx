@@ -137,6 +137,10 @@ export function VoiceOffer() {
   const isLoading = useApp((state) => state.humanVoice === 'loading');
   const isLeading = useApp((state) => state.isLeadingVoice);
   const progress = useApp((state) => state.humanVoiceProgress);
+  const isStarting = useApp(
+    (state) =>
+      state.chatterbox === 'loading' && state.chatterboxProgress === 100 && state.voice === null,
+  );
   const isBusy = useApp(
     (state) =>
       state.sheet !== null ||
@@ -144,7 +148,9 @@ export function VoiceOffer() {
       state.openWord !== null ||
       state.held !== null,
   );
-  if (isBusy || !(isMissing || (isLeading && isLoading))) return null;
+  if (isBusy) return null;
+  if (isLeading && isStarting) return <div className="hint voice-loading">Starting Chatterbox</div>;
+  if (!isMissing && !(isLeading && isLoading)) return null;
 
   if (isLoading) return <div className="hint voice-loading">Getting the voice: {progress}%</div>;
   return (

@@ -7,6 +7,12 @@ type HumanVoice = { name: string; about: string; file: string };
  * real people. `file` is the name in huggingface.co/gradium/phonon-voices, and public/voices has a sample of each.
  */
 export const humanVoices: Record<Speaker, HumanVoice> = {
+  // A model of its own, see chatterbox.ts. Where it cannot run, Sterling reads.
+  chatterbox: {
+    name: 'Chatterbox',
+    about: 'Man who can laugh',
+    file: '6MFfc37kq0sBjBjy',
+  },
   woman: {
     name: 'Everly',
     about: 'American woman, calm',

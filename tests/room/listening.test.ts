@@ -78,11 +78,15 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
     await room.of('ana').getByRole('button', { name: 'Use the simple voice' }).click();
     await room.of('minh').getByRole('button', { name: 'Tap to hear the book' }).click();
     await waitForWords('ana', 'High above the city');
-    await waitForWords('minh', 'gilded all over');
+    // On a busy computer, the first sentences are over before minh taps.
+    await room.of('minh').waitForFunction(() => (window as any).spoken.length > 0);
+    const [heardByMinh] = await spoken('minh');
+    assert.ok((await spoken('ana')).includes(heardByMinh));
     await room.of('minh').locator('.panel:not([inert]) .spoken').first().waitFor();
     // The voice is silent before a person taps, and after they turn it off.
     assert.deepEqual(await spoken('yusuf'), []);
     await room.of('minh').getByRole('button', { name: 'Turn the voice off' }).click();
+    await room.of('minh').getByRole('button', { name: 'Turn the voice on' }).waitFor();
     const before = (await spoken('minh')).length;
     await room.page.waitForTimeout(1600);
     assert.equal((await spoken('minh')).length, before);

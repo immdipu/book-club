@@ -67,6 +67,7 @@ export const markKey = ({ by, id }: Pick<Mark, 'by' | 'id'>) => `${by} ${id}`;
 export type Finger = { page: number; from: number; to: number; done: boolean };
 
 export const speakers = [
+  'chatterbox',
   'woman',
   'brooklyn',
   'sterling',
