@@ -3,13 +3,13 @@ import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
 import '@fontsource-variable/figtree/wght.css';
 import '@fontsource-variable/literata/wght.css';
 import '@fontsource-variable/literata/wght-italic.css';
-import './style.css';
+import './styles/index.css';
 import { App } from './App.tsx';
-import { startListening } from './reader/listening.ts';
-import { startQuizzing } from './reader/quizzing.ts';
-import { readShelf, saveNow } from './reading.ts';
-import { startRoom } from './room/together.ts';
+import { readShelf, saveNow } from './book/shelf.ts';
+import { startQuizzing } from './quiz/quiz.ts';
+import { startRoom } from './room/startRoom.ts';
 import { ignoreStrayTaps } from './ui/strayTaps.ts';
+import { startListening } from './voice/listening.ts';
 
 void readShelf();
 startRoom();

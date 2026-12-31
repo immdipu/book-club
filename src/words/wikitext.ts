@@ -72,7 +72,7 @@ const otherSpelling =
   /alternative|obsolete|archaic|dated|spelling|pronunciation|dialect|nonstandard|abbreviation|initialism|short|clipping|synonym|contraction/i;
 
 /** Says in one school word how a form was made. "same" means another spelling, not a changed word. */
-export function howFormed(description: string): string {
+export function describeForm(description: string): string {
   if (otherSpelling.test(description)) return 'same';
   const known = ['plural', 'past', 'comparative', 'superlative'];
   return known.find((one) => description.toLowerCase().includes(one)) ?? 'form';
@@ -115,7 +115,7 @@ export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms:
     }
     const base = line.startsWith('{{') || line.startsWith('#') ? baseWord(line) : null;
     if (base) {
-      forms.push({ kind, how: howFormed(line), base });
+      forms.push({ kind, how: describeForm(line), base });
       continue;
     }
     if (!kind || !/^#\s*[^:*#\s]/.test(line)) continue;

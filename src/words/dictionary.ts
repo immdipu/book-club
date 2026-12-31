@@ -1,14 +1,14 @@
 // Word meanings from Wiktionary (free and open, no account). Only the single tapped word is sent.
 import {
+  type Form,
   harmlessFirst,
   hasTranslationPage,
-  howFormed,
+  describeForm,
   isAboutBody,
+  type Meaning,
   readSimpleEntry,
   readTranslations,
   simplerForms,
-  type Form,
-  type Meaning,
 } from './wikitext.ts';
 
 /** `base` is the word to learn and to translate: "last" when the book says "lasted". */
@@ -126,7 +126,7 @@ async function readFullEntry(
       html.querySelectorAll('style, script, ol, ul').forEach((node) => node.remove());
       const text = (html.body.textContent ?? '').replace(/\s+/g, ' ').trim();
       const base = html.querySelector('.form-of-definition-link a')?.textContent;
-      if (base) forms.push({ kind: entry.partOfSpeech, how: howFormed(text), base });
+      if (base) forms.push({ kind: entry.partOfSpeech, how: describeForm(text), base });
       else if (text) meanings.push({ kind: entry.partOfSpeech, text });
     }
   }

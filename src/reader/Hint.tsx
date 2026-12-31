@@ -1,14 +1,14 @@
 import { Headphones, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { readSetting, saveSetting } from '../book/library.ts';
-import { isReadable, letterSize, type PageText } from '../book/pageText.ts';
-import { companions, isMyTurn } from '../room/who.ts';
+import { isReadable, letterSize, type PageText } from '../pdf/pageText.ts';
+import { QuizTip } from '../quiz/QuizCard.tsx';
+import { canStartQuiz } from '../quiz/quiz.ts';
+import { usePageText } from './page/usePageText.ts';
+import { companions, isMyTurn } from '../room/permissions.ts';
+import { readSetting, saveSetting } from '../settings.ts';
 import { changeLook, useApp } from '../state.ts';
-import { canSpeak } from '../words/speech.ts';
-import { mayStartVoice } from './listening.ts';
-import { QuizTip } from './QuizCard.tsx';
-import { mayStartQuiz } from './quizzing.ts';
-import { usePageText } from './usePageText.ts';
+import { canStartVoice } from '../voice/listening.ts';
+import { canSpeak } from '../voice/speech.ts';
 
 const seenKey = 'hints-seen';
 const offeredKey = 'large-text-offered';
@@ -29,7 +29,7 @@ export function Hint() {
   );
   const together = useApp((state) => state.together && companions(state).length > 0);
   const isLed = useApp((state) => state.following && !isMyTurn(state)) && together;
-  const mayListen = useApp(mayStartVoice) && canSpeak();
+  const mayListen = useApp(canStartVoice) && canSpeak();
   const isListening = useApp((state) => state.leadsVoice);
   const text = usePageText(book, page);
   const isSmall = useSmallLetters(text);
@@ -40,7 +40,7 @@ export function Hint() {
 
   const wordCount = useApp((state) => state.words.length);
   const [oldWords, setOldWords] = useState(wordCount);
-  const mayPlay = useApp((state) => mayStartQuiz(state) && state.quiz === null);
+  const mayPlay = useApp((state) => canStartQuiz(state) && state.quiz === null);
 
   const isTouch = matchMedia('(pointer: coarse)').matches;
   // With a mouse there are arrows beside the page, so turning it needs no tip. People who follow a reader don't need it

@@ -1,13 +1,13 @@
 import { Highlighter, Square, Volume2, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import { textBetween } from '../book/pageText.ts';
-import { pageText } from '../reading.ts';
-import { addMark, showFinger } from '../room/together.ts';
-import { get, set, useApp } from '../state.ts';
-import type { Mood } from '../room/messages.ts';
-import { languageOf } from '../words/languages.ts';
-import { canSpeak, speak, stopSpeaking } from '../words/speech.ts';
+import { pageText } from '../book/currentBook.ts';
+import { textBetween } from '../pdf/pageText.ts';
 import { moods } from './moods.ts';
+import { addMark, showFinger } from '../room/highlights.ts';
+import type { Mood } from '../room/messages.ts';
+import { get, set, useApp } from '../state.ts';
+import { canSpeak, speak, stopSpeaking } from '../voice/speech.ts';
+import { languageOf } from '../words/languages.ts';
 
 /** What to do with the words I just highlighted. Without a choice the colour fades after a while. */
 export function HeldBar() {

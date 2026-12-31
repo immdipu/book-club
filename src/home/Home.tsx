@@ -2,11 +2,12 @@ import { FileUp, X } from 'lucide-react';
 import { useEffect, type ReactNode } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
-import type { SavedBook } from '../book/library.ts';
-import { loadPdfJs } from '../book/pdf.ts';
-import { forgetBook, openFile, openFree, openSaved } from '../reading.ts';
-import { joinTable, startReading } from '../room/together.ts';
-import { canJoin, companions } from '../room/who.ts';
+import { openFile, openFree, openSaved } from '../book/openBook.ts';
+import { forgetBook } from '../book/shelf.ts';
+import type { SavedBook } from '../book/storage.ts';
+import { loadPdfJs } from '../pdf/pdf.ts';
+import { joinTable, startReading } from '../room/opening.ts';
+import { canJoin, companions } from '../room/permissions.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 

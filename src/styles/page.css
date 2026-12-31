@@ -1,0 +1,399 @@
+/* ---------- Reader ---------- */
+
+.reader {
+  position: absolute;
+  inset: 0;
+  --ground: var(--desk);
+  /* Room the bars take. */
+  --top: 50px;
+  --bottom: 46px;
+}
+.reader.with-turns {
+  --bottom: 96px;
+}
+.reader.view-text {
+  --ground: var(--paper);
+  background: var(--paper);
+}
+.strip {
+  position: absolute;
+  inset: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior: none;
+  scrollbar-width: none;
+  touch-action: pan-x pan-y;
+}
+.strip::-webkit-scrollbar {
+  display: none;
+}
+.strip-inner {
+  position: relative;
+  height: 100%;
+}
+.stop {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  pointer-events: none;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+/* No width of its own: a layer as wide as the whole book would be heavy to move. */
+.papers {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+}
+.panel {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  overflow: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+}
+.panel::-webkit-scrollbar {
+  display: none;
+}
+
+.picture-page {
+  display: grid;
+  min-width: 100%;
+  width: max-content;
+  min-height: 100%;
+  place-items: center;
+  padding: var(--top) 8px var(--bottom);
+  /* The turn bar comes and goes with the others, and the page makes room for it softly. */
+  transition: padding-bottom 240ms var(--move);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  cursor: text;
+}
+.paper {
+  position: relative;
+  isolation: isolate;
+  background: var(--paper);
+  border-radius: 1px;
+  box-shadow:
+    0 0 0 1px rgba(var(--shade), 0.06),
+    0 12px 28px -18px rgba(var(--shade), 0.35);
+}
+.picture,
+.picture canvas,
+.picture img,
+.draft {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 2px;
+}
+.picture.hidden {
+  visibility: hidden;
+}
+[data-theme='sepia'] .picture {
+  mix-blend-mode: multiply;
+}
+[data-theme='night'] .picture {
+  filter: invert(1) hue-rotate(180deg);
+  mix-blend-mode: screen;
+  opacity: 0.9;
+}
+/* A cover, a photo or a dark slide keeps its own colours. */
+.paper[data-theme='night'] .picture {
+  filter: none;
+  mix-blend-mode: normal;
+  opacity: 1;
+}
+.draft {
+  font-family: var(--book);
+  fill: var(--text);
+  opacity: 0.55;
+}
+.page-waiting {
+  position: absolute;
+  inset: 12% 14%;
+  background: repeating-linear-gradient(var(--line) 0 10px, transparent 10px 26px);
+  animation: breathe 1.4s ease-in-out infinite alternate;
+}
+.page-gone {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  /* A low window shows only the top of the page. */
+  place-items: start center;
+  padding: 12%;
+  color: var(--soft);
+  text-align: center;
+}
+@keyframes breathe {
+  to {
+    opacity: 0.35;
+  }
+}
+
+/* Highlights */
+.marks,
+.strokes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  forced-color-adjust: none;
+}
+.stroke {
+  position: absolute;
+  background: var(--marker);
+  border-radius: 3px;
+  margin: -1px -3px;
+  padding: 1px 3px;
+  box-sizing: content-box;
+}
+/* Kept highlights cover each other, so the yellow never piles up on the words. Only words that are held
+   right now mix with the yellow below them. That way they stand out on a highlight. */
+.strokes,
+.stroke.live {
+  mix-blend-mode: multiply;
+}
+[data-theme='night'] .strokes,
+[data-theme='night'] .stroke.live {
+  mix-blend-mode: screen;
+}
+[data-theme='night'] .stroke:not(.spoken) {
+  filter: brightness(0.3);
+}
+.stroke.spoken {
+  background: var(--spoken);
+  animation: appear 200ms ease-out;
+}
+.stroke.live {
+  animation: appear 140ms ease-out;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+/* Words that someone reacted to. The reaction itself stands in the margin. */
+.stroke.moody {
+  background: none;
+  filter: none;
+  /* Between this line and the next one, also in small print. */
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 1.5px dotted var(--text);
+  border-radius: 0;
+}
+.flow .moody {
+  text-decoration: underline dotted 1.5px;
+  text-underline-offset: 0.22em;
+}
+.mood {
+  position: absolute;
+  font: 400 12px/1 var(--ui);
+  color: var(--soft);
+  white-space: nowrap;
+  animation: pop 260ms var(--move);
+}
+/* The red ones would sink into dark paper. */
+[data-theme='night'] :is(.signs, .face-mood, .held-mood) {
+  filter: drop-shadow(0 0 0.7px #fff) drop-shadow(0 0 0.7px #fff);
+}
+.signs {
+  display: inline-block;
+}
+.marks > .mood {
+  transform: translate(-100%, -50%);
+}
+.marks > .mood.right {
+  transform: translate(0, -50%);
+}
+/* The margin beside large text has the width of one letter, so more of them stand below each other. */
+.flow .mood {
+  line-height: 1.25;
+  font-size: min(12px, 0.8em);
+  left: -20px;
+  width: 17px;
+  transform: translateY(-50%);
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+/* Whoever reacts is there with their face first. */
+.face-mood {
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  padding: 1px;
+  border-radius: 9px;
+  background: var(--paper);
+  font: 400 12px/1.1 var(--ui);
+  animation: pop 260ms var(--move);
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+}
+.asked-word {
+  position: absolute;
+  border-radius: 4px;
+  margin: -2px;
+  padding: 2px;
+  box-sizing: content-box;
+  box-shadow: inset 0 0 0 1px var(--text);
+}
+.finger-face {
+  position: absolute;
+  margin: -13px 0 0 -33px;
+  animation: appear 200ms ease-out;
+}
+.finger-face.right {
+  margin-left: 7px;
+}
+
+/* Bookmark ribbon */
+.ribbon {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  right: 10px;
+  width: 44px;
+  /* Shorter than the drawing. Phones give a button the taps just beside it too, and the first words are near. */
+  height: 30px;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+}
+.ribbon svg {
+  pointer-events: none;
+}
+.ribbon path {
+  fill: transparent;
+  stroke: var(--text);
+  stroke-width: 1.2;
+  opacity: 0.6;
+  transform: translateY(-16px);
+  transition:
+    transform 260ms var(--move),
+    opacity 160ms,
+    fill 160ms;
+}
+.ribbon.on path {
+  fill: var(--mine);
+  opacity: 1;
+  transform: none;
+  stroke: var(--text);
+}
+.bars-off .ribbon:not(.on) {
+  visibility: hidden;
+}
+@media (hover: hover) and (pointer: fine) {
+  .ribbon:hover path {
+    opacity: 1;
+    transform: translateY(-8px);
+  }
+  .ribbon.on:hover path {
+    opacity: 0.8;
+    transform: none;
+  }
+}
+
+/* Large text */
+.text-page {
+  min-height: 100%;
+  padding: calc(var(--top) + 40px) 22px calc(var(--bottom) + 30px);
+  background: var(--paper);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  cursor: text;
+}
+.flow {
+  position: relative;
+  max-width: 31em;
+  margin: 0 auto;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+.flow .ribbon {
+  top: -40px;
+  right: -12px;
+}
+.letters-book {
+  font-family: var(--book);
+  font-weight: 350;
+}
+.letters-clear {
+  font-family: var(--ui);
+  letter-spacing: 0.01em;
+}
+.flow p {
+  margin: 0 0 0.85em;
+}
+.flow h2 {
+  margin: 0.4em 0 0.8em;
+  font-size: 1.25em;
+  font-weight: 500;
+  line-height: 1.25;
+}
+/* The sentence that is read aloud. A highlight on top of it stays yellow. */
+.flow .spoken {
+  background: linear-gradient(var(--spoken), var(--spoken)) no-repeat 0 56% / 100% 1.34em;
+}
+.flow .inked {
+  color: var(--on-ink);
+  forced-color-adjust: none;
+  /* A fixed height keeps the strokes of two lines apart. */
+  background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
+}
+[data-theme='night'] .flow .inked {
+  color: var(--text);
+  background:
+    linear-gradient(rgba(25, 34, 41, 0.64), rgba(25, 34, 41, 0.64)) no-repeat 0 56% / 100% 1.34em,
+    linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
+}
+/* Words that are held right now stand out on a highlight. */
+.flow .deep {
+  background:
+    linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em,
+    linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
+  background-blend-mode: multiply;
+}
+[data-theme='night'] .flow .deep {
+  background:
+    linear-gradient(rgba(25, 34, 41, 0.54), rgba(25, 34, 41, 0.54)) no-repeat 0 56% / 100% 1.34em,
+    linear-gradient(var(--marker), var(--marker)) no-repeat 0 56% / 100% 1.34em;
+  background-blend-mode: normal;
+}
+.flow .asked {
+  box-shadow: inset 0 -1px 0 var(--text);
+}
+/* No top value: the face stays level with its word, but stands in the margin. */
+.flow-face {
+  position: absolute;
+  left: -21px;
+  margin-top: 0.35em;
+}
+.only-picture {
+  margin: 0;
+}
+.only-picture figcaption {
+  margin-bottom: 16px;
+  color: var(--soft);
+  font: 400 14px/1.45 var(--ui);
+}
+.only-picture img {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+}
+[data-theme='night'] .only-picture img:not(.dark) {
+  filter: invert(1) hue-rotate(180deg);
+}

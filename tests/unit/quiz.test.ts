@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { buildPageText, type TextPiece } from '../../src/book/pageText.ts';
-import { coreOf, findWord, makeQuestion, partsOf, questionsOn } from '../../src/book/quizWords.ts';
-import { readMessage } from '../../src/room/messages.ts';
+import { buildPageText, type TextPiece } from '../../src/pdf/buildPageText.ts';
+import { coreOf, findWord, makeQuestion, partsOf, questionsOn } from '../../src/quiz/questions.ts';
+import { readMessage } from '../../src/room/readMessage.ts';
 
 const line = (str: string, row: number): TextPiece => ({
   str,

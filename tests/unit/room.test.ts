@@ -1,29 +1,28 @@
 import assert from 'node:assert/strict';
 import { after, test } from 'node:test';
+import { moodLabel } from '../../src/reader/moods.ts';
+import { spreadPins } from '../../src/reader/railLayout.ts';
+import { initialInk, pickInk } from '../../src/room/ink.ts';
 import {
-  currentReader,
-  firstInk,
-  mainChapters,
-  newerTable,
-  pickInk,
-  readMessage,
   type Blocked,
-  type Here,
+  type Presence,
+  mainChapters,
   type Message,
+  newerTable,
   type SharedBook,
   type Table,
 } from '../../src/room/messages.ts';
 import { PageSender, RemotePages } from '../../src/room/pageSharing.ts';
 import {
+  currentReader,
   deciderOf,
   hostOf,
   isBlocked,
-  mayChangeBook,
-  mayTakeTurn,
+  canChangeBook,
+  canTakeTurn,
   readerOf,
-} from '../../src/room/who.ts';
-import { moodLabel } from '../../src/reader/moods.ts';
-import { spreadPins } from '../../src/reader/railLayout.ts';
+} from '../../src/room/permissions.ts';
+import { readMessage } from '../../src/room/readMessage.ts';
 import type { State } from '../../src/state.ts';
 
 type Piece = Extract<Message, { type: 'text' | 'picture' }>;
@@ -86,7 +85,7 @@ test('the turn goes back to the holder, then to nobody', () => {
 
 test('only somebody who has the book open can be the reader', () => {
   const now = table(3, 'ana', 'minh');
-  const here = (bookId: string | null, turn = 3): Here => ({
+  const here = (bookId: string | null, turn = 3): Presence => ({
     book: bookId,
     page: 0,
     following: true,
@@ -97,7 +96,7 @@ test('only somebody who has the book open can be the reader', () => {
     turn,
     reader: 'minh',
   });
-  const room = (others: Record<string, Here>) =>
+  const room = (others: Record<string, Presence>) =>
     ({
       me: { id: 'yusuf', role: 'GUEST' },
       people: [{ id: 'yusuf' }, { id: 'ana' }, { id: 'minh' }],
@@ -132,7 +131,7 @@ test('strangers cannot take the turn or the book, and nobody is stuck without a 
   const room = (me: string, options: Partial<typeof usual> = {}) => {
     const { gone, shelf, away, blocked, free } = { ...usual, ...options };
     const present = names.filter((id) => !gone.includes(id));
-    const here = (id: string): Here => {
+    const here = (id: string): Presence => {
       const book = shelf.includes(id) ? null : 'by-minh';
       return {
         book,
@@ -159,40 +158,40 @@ test('strangers cannot take the turn or the book, and nobody is stuck without a 
   };
   const who = (rule: (state: State) => boolean, options: Parameters<typeof room>[1] = {}) =>
     names.filter((id) => !options.gone?.includes(id) && rule(room(id, options)));
-  assert.deepEqual(who(mayTakeTurn), ['ana', 'minh']);
+  assert.deepEqual(who(canTakeTurn), ['ana', 'minh']);
   assert.deepEqual(
-    who(mayChangeBook),
+    who(canChangeBook),
     ['ana', 'minh'],
     'whoever reads turns the pages and nothing more',
   );
   assert.deepEqual(
-    who(mayTakeTurn, { away: ['yusuf'] }),
+    who(canTakeTurn, { away: ['yusuf'] }),
     ['ana', 'minh'],
     'they can still be asked',
   );
   assert.deepEqual(
-    who(mayTakeTurn, { away: ['yusuf'], gone: ['ana', 'minh'] }),
+    who(canTakeTurn, { away: ['yusuf'], gone: ['ana', 'minh'] }),
     ['yusuf', 'leo'],
     'nobody is left to ask',
   );
-  assert.deepEqual(who(mayTakeTurn, { gone: ['ana', 'minh', 'yusuf'] }), ['leo']);
+  assert.deepEqual(who(canTakeTurn, { gone: ['ana', 'minh', 'yusuf'] }), ['leo']);
   assert.deepEqual(
-    who(mayChangeBook, { gone: ['minh'], free: null }),
+    who(canChangeBook, { gone: ['minh'], free: null }),
     ['ana'],
     'the PDF is gone, but Ana can be asked',
   );
   assert.deepEqual(
-    who(mayChangeBook, { gone: ['ana', 'minh'], free: null }),
+    who(canChangeBook, { gone: ['ana', 'minh'], free: null }),
     ['yusuf', 'leo'],
     'the PDF is gone',
   );
-  assert.deepEqual(who(mayChangeBook, { gone: ['ana', 'minh'] }), ['yusuf']);
-  assert.equal(mayChangeBook(room('ana'), 'leo'), false, 'the same rule for what arrives');
-  assert.equal(mayTakeTurn(room('ana'), 'leo'), false);
-  assert.equal(mayTakeTurn(room('ana'), 'minh'), true);
+  assert.deepEqual(who(canChangeBook, { gone: ['ana', 'minh'] }), ['yusuf']);
+  assert.equal(canChangeBook(room('ana'), 'leo'), false, 'the same rule for what arrives');
+  assert.equal(canTakeTurn(room('ana'), 'leo'), false);
+  assert.equal(canTakeTurn(room('ana'), 'minh'), true);
   // Ana looks for a book on the shelf, and Minh, who opened this one, has left.
   assert.deepEqual(
-    who(mayChangeBook, { gone: ['minh'], shelf: ['ana'] }),
+    who(canChangeBook, { gone: ['minh'], shelf: ['ana'] }),
     ['ana'],
     'Ana can still be asked',
   );
@@ -205,13 +204,13 @@ test('strangers cannot take the turn or the book, and nobody is stuck without a 
   );
   assert.equal(deciderOf(room('ana', { gone: ['minh'], shelf: ['ana'], away: ['ana'] })), 'yusuf');
   assert.deepEqual(
-    who(mayChangeBook, { shelf: ['ana', 'minh', 'yusuf'] }),
+    who(canChangeBook, { shelf: ['ana', 'minh', 'yusuf'] }),
     ['ana', 'minh', 'leo'],
     'only Leo is in the book',
   );
-  assert.equal(mayChangeBook(room('ana', { shelf: ['ana', 'minh', 'yusuf'] }), 'leo'), true);
+  assert.equal(canChangeBook(room('ana', { shelf: ['ana', 'minh', 'yusuf'] }), 'leo'), true);
   assert.equal(
-    mayTakeTurn(room('leo', { gone: ['yusuf', 'ana', 'minh'], blocked: { leo: null } })),
+    canTakeTurn(room('leo', { gone: ['yusuf', 'ana', 'minh'], blocked: { leo: null } })),
     false,
   );
   assert.equal(hostOf(room('leo')), 'ana');
@@ -266,7 +265,7 @@ test('the margin has room for two feelings, or one and a number', () => {
 test('two people never keep the same colour', () => {
   assert.equal(pickInk('ana', 3, { minh: { ink: 3 } }), 3, 'the first name keeps it');
   assert.equal(pickInk('minh', 3, { ana: { ink: 3 }, leo: { ink: 0 } }), 1);
-  assert.ok(firstInk('any-id') >= 0 && firstInk('any-id') < 8);
+  assert.ok(initialInk('any-id') >= 0 && initialInk('any-id') < 8);
 });
 
 test('a long list of chapters is cut to the main ones', () => {

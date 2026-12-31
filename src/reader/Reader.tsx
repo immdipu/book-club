@@ -1,21 +1,22 @@
 import { useEffect, useState } from 'react';
-import { turnTo, watchPages } from '../room/together.ts';
-import { get, set, useApp, type Sheet } from '../state.ts';
+import { QuizCard } from '../quiz/QuizCard.tsx';
+import { closeQuiz, isQuizOpen } from '../quiz/quiz.ts';
 import { ContentsSheet } from './ContentsSheet.tsx';
 import { HeldBar } from './HeldBar.tsx';
 import { Hint } from './Hint.tsx';
 import { LookSheet } from './LookSheet.tsx';
-import { Pages, scrollPage, turnBack } from './Pages.tsx';
 import { PeopleSheet } from './PeopleSheet.tsx';
-import { QuizCard } from './QuizCard.tsx';
-import { closeQuiz, showsQuiz } from './quizzing.ts';
 import { Rail } from './Rail.tsx';
 import { SizeControl } from './SizeControl.tsx';
 import { TopBar } from './TopBar.tsx';
-import { showsTurns, SmallTurnBar, TurnBar } from './TurnBar.tsx';
-import { TapToHear, VoiceOffer, VoiceQuestion } from './VoiceButton.tsx';
-import { WordCard } from './WordCard.tsx';
+import { hasTurnBar, SmallTurnBar, TurnBar } from './TurnBar.tsx';
+import { Pages, scrollPage, turnBack } from './page/Pages.tsx';
+import { watchPages } from '../room/sharedPages.ts';
+import { turnTo } from '../room/turns.ts';
+import { get, set, type Sheet, useApp } from '../state.ts';
 import { lowFrame, oneRowFrame, useMedia } from '../ui/useMedia.ts';
+import { TapToHear, VoiceOffer, VoiceQuestion } from '../voice/VoiceButton.tsx';
+import { WordCard } from '../words/WordCard.tsx';
 
 export function Reader() {
   const bars = useApp((state) => state.barsShown);
@@ -25,7 +26,7 @@ export function Reader() {
   const book = useApp((state) => state.book);
   const page = useApp((state) => state.page);
   const quizPage = useApp((state) => state.quiz?.question.page);
-  const hasTurns = useApp(showsTurns);
+  const hasTurns = useApp(hasTurnBar);
   useKeys();
   useEffect(watchPages, [book, page, quizPage]);
 
@@ -93,7 +94,7 @@ function useKeys() {
       const { page, book, sheet, asked, held } = get();
       if (!book || event.metaKey || event.ctrlKey || event.altKey) return;
       // The page behind a quiz stays where it is.
-      if (showsQuiz(get())) {
+      if (isQuizOpen(get())) {
         if (event.key === 'Escape') closeQuiz();
         return;
       }

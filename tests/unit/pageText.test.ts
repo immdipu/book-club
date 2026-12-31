@@ -1,19 +1,11 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import {
-  boxesFor,
-  buildPageText,
-  cutIntoWords,
-  isReadable,
-  packPageText,
-  textBetween,
-  unpackPageText,
-  wholeWord,
-  wordAt,
-  type TextPiece,
-} from '../../src/book/pageText.ts';
-import { findOnPage } from '../../src/book/search.ts';
-import { sentencesOf } from '../../src/book/sentences.ts';
+import { buildPageText, type TextPiece } from '../../src/pdf/buildPageText.ts';
+import { packPageText, unpackPageText } from '../../src/pdf/packPageText.ts';
+import { cutIntoWords, isReadable, textBetween, wholeWord } from '../../src/pdf/pageText.ts';
+import { findOnPage } from '../../src/pdf/search.ts';
+import { sentencesOf } from '../../src/pdf/sentences.ts';
+import { boxesFor, findWordAt } from '../../src/pdf/wordBoxes.ts';
 
 const measure = (text: string) => text.length;
 const piece = (
@@ -38,8 +30,8 @@ test('words get their own place on the page', () => {
     ['The', 'river', 'town'],
   );
   assert.equal(text.words[1].x * 400, 40 + 4 * 5);
-  assert.equal(wordAt(text.words, 65 / 400, 97 / 600, 0.02, 0.02), 1);
-  assert.equal(wordAt(text.words, 0.9, 0.9, 0.02, 0.02), -1);
+  assert.equal(findWordAt(text.words, 65 / 400, 97 / 600, 0.02, 0.02), 1);
+  assert.equal(findWordAt(text.words, 0.9, 0.9, 0.02, 0.02), -1);
 });
 
 test('a word drawn in two pieces is one word', () => {

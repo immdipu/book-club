@@ -1,27 +1,20 @@
 import { Hand } from 'lucide-react';
 import { useState } from 'react';
 import { useShallow } from 'zustand/react/shallow';
+import { block, unblock } from '../room/blocking.ts';
+import { closeForEveryone, readAlone, readTogether } from '../room/leaving.ts';
 import {
-  block,
-  closeForEveryone,
-  passTo,
-  readAlone,
-  readTogether,
-  takeTurn,
-  turnTo,
-  unblock,
-} from '../room/together.ts';
-import {
-  amBlocked,
+  isSelfBlocked,
   canJoin,
   companions,
   isBlocked,
   isHost,
   isMyTurn,
-  mayCloseForEveryone,
-  mayTakeTurn,
+  canCloseForEveryone,
+  canTakeTurn,
   readerOf,
-} from '../room/who.ts';
+} from '../room/permissions.ts';
+import { passTo, takeTurn, turnTo } from '../room/turns.ts';
 import { get, set, useApp } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
@@ -39,11 +32,11 @@ export function PeopleSheet() {
   const inRoomBook = useApp(useShallow(companions));
   const isRoomReading = useApp((state) => canJoin(state) && companions(state).length > 0);
   const reader = useApp(readerOf);
-  const mayTake = useApp(mayTakeTurn);
-  const mayPass = useApp((state) => isMyTurn(state) || (state.together && mayTakeTurn(state)));
-  const mayClose = useApp(mayCloseForEveryone);
+  const mayTake = useApp(canTakeTurn);
+  const mayPass = useApp((state) => isMyTurn(state) || (state.together && canTakeTurn(state)));
+  const mayClose = useApp(canCloseForEveryone);
   const mayBlock = useApp(isHost);
-  const isStopped = useApp(amBlocked);
+  const isStopped = useApp(isSelfBlocked);
   const blocked = useApp(
     useShallow((state) => state.people.map(({ id }) => id).filter((id) => isBlocked(state, id))),
   );

@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
-import { stopOpening } from '../room/together.ts';
+import { stopOpening } from '../room/opening.ts';
 import { get, set, useApp } from '../state.ts';
 
 /** A question in front of everything else. The browser keeps the keyboard inside, and Escape closes it. */

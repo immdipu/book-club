@@ -1,10 +1,10 @@
 import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import { useShallow } from 'zustand/react/shallow';
-import { turnTo } from '../room/together.ts';
-import { companions, readerOf } from '../room/who.ts';
+import { spreadPins } from './railLayout.ts';
+import { companions, readerOf } from '../room/permissions.ts';
+import { turnTo } from '../room/turns.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
-import { spreadPins } from './railLayout.ts';
 
 const mostFaces = 3;
 const faceStep = 8;

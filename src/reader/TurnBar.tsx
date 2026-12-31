@@ -1,33 +1,26 @@
 import { Hand, X } from 'lucide-react';
+import { leaveBook } from '../room/leaving.ts';
+import { answerOffer, openMyOffer, takeBackOffer } from '../room/offers.ts';
 import {
-  answerOffer,
-  goToRoom,
-  leaveBook,
-  openMyOffer,
-  passTo,
-  takeBackOffer,
-  takeTurn,
-  toggleHand,
-} from '../room/together.ts';
-import {
-  amBlocked,
+  isSelfBlocked,
   companions,
   deciderOf,
   isBookGone,
   isHandUp,
   isMyTurn,
   isOffering,
-  mayChangeBook,
-  mayTakeTurn,
+  canChangeBook,
+  canTakeTurn,
   offersToMe,
   readerOf,
-} from '../room/who.ts';
-import { set, useApp, type State } from '../state.ts';
+} from '../room/permissions.ts';
+import { goToRoom, passTo, takeTurn, toggleHand } from '../room/turns.ts';
+import { set, type State, useApp } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 import { useSettled } from '../ui/useSettled.ts';
 
 /** Taking turns only matters once somebody else is in the book, or would like to open another one. */
-export function showsTurns(state: State): boolean {
+export function hasTurnBar(state: State): boolean {
   if (!state.me) return false;
   if (offersToMe(state).length > 0) return true;
   if (!state.together) return isOffering(state);
@@ -36,7 +29,7 @@ export function showsTurns(state: State): boolean {
 
 /** Says whose turn it is to read aloud, and offers the one thing you can do about it. */
 export function TurnBar() {
-  const isShown = useApp(showsTurns);
+  const isShown = useApp(hasTurnBar);
   const reader = useApp(readerOf);
   const me = useApp((state) => state.me);
   const following = useApp((state) => state.following);
@@ -90,9 +83,9 @@ export function TurnBar() {
 
 /** What I can do while someone else reads: catch up, take the turn, or ask for it. */
 function ListenerButton({ isAway }: { isAway: boolean }) {
-  const mayTake = useApp(mayTakeTurn);
+  const mayTake = useApp(canTakeTurn);
   const handUp = useApp(isHandUp);
-  const isStopped = useApp(amBlocked);
+  const isStopped = useApp(isSelfBlocked);
   if (isAway) {
     return (
       <button className="primary" onClick={goToRoom}>
@@ -143,7 +136,7 @@ function Offer({ id }: { id: string }) {
 /** I asked to open my book for everyone. Until someone answers, I read it alone. */
 function MyOffer() {
   const decider = useApp(deciderOf);
-  const isFree = useApp(mayChangeBook);
+  const isFree = useApp(canChangeBook);
   return (
     <div className="turn-bar">
       {decider !== null && !isFree && <Avatar id={decider} size={26} />}
@@ -199,7 +192,7 @@ function MyTurn({ id }: { id: string }) {
 /** In Free4Talk's small floating window there is only room for the most important news. */
 export function SmallTurnBar() {
   const news = useApp((state) => {
-    if (!showsTurns(state)) return null;
+    if (!hasTurnBar(state)) return null;
     if (offersToMe(state).length > 0) return 'Someone wants to open a book';
     if (!isMyTurn(state)) return null;
     const isAsked = state.hands.some((id) => companions(state).includes(id));

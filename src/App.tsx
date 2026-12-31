@@ -1,13 +1,13 @@
 import { useEffect, useState, type CSSProperties } from 'react';
+import { openFile } from './book/openBook.ts';
 import { Home, PdfPicker } from './home/Home.tsx';
+import { Reader } from './reader/Reader.tsx';
+import { TurnBar } from './reader/TurnBar.tsx';
+import { startReading } from './room/opening.ts';
+import { useApp } from './state.ts';
 import { Notice } from './ui/Notice.tsx';
 import { inkOf } from './ui/Profile.tsx';
 import { OpeningCover, PasswordCard, StopCard, SwapCard } from './ui/Questions.tsx';
-import { Reader } from './reader/Reader.tsx';
-import { TurnBar } from './reader/TurnBar.tsx';
-import { openFile } from './reading.ts';
-import { startReading } from './room/together.ts';
-import { useApp } from './state.ts';
 
 export function App() {
   const hasBook = useApp((state) => state.book !== null);

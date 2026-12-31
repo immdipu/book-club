@@ -1,15 +1,16 @@
 import { Search, X } from 'lucide-react';
 import { useLayoutEffect, useRef, useState } from 'react';
-import { findOnPage, type Hit } from '../book/search.ts';
-import { toggleBookmark } from '../reading.ts';
-import { removeMark, turnTo } from '../room/together.ts';
-import { nameOfMark } from '../room/messages.ts';
-import { isHost } from '../room/who.ts';
-import { get, set, useApp, type Place } from '../state.ts';
+import { toggleBookmark } from '../book/currentBook.ts';
+import { findOnPage, type Hit } from '../pdf/search.ts';
+import { QuizButton } from '../quiz/QuizCard.tsx';
+import { emojiOf } from './moods.ts';
+import { removeMark } from '../room/highlights.ts';
+import { markKey } from '../room/messages.ts';
+import { isHost } from '../room/permissions.ts';
+import { turnTo } from '../room/turns.ts';
+import { get, type Place, set, useApp } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
-import { emojiOf } from './moods.ts';
-import { QuizButton } from './QuizCard.tsx';
 
 type Tab = 'chapters' | 'marks' | 'words';
 
@@ -146,7 +147,7 @@ function MarkList() {
   const me = useApp((state) => state.me);
   const amHost = useApp(isHost);
   // One that arrives while the list is open goes to the end, so no row moves away from a finger.
-  const [known] = useState(() => new Set(marks.map(nameOfMark)));
+  const [known] = useState(() => new Set(marks.map(markKey)));
   if (marks.length + bookmarks.length === 0) {
     return <p className="empty">Words you highlight and pages you bookmark are listed here.</p>;
   }
@@ -179,9 +180,9 @@ function MarkList() {
       );
       return {
         page: mark.page,
-        isNew: !known.has(nameOfMark(mark)),
+        isNew: !known.has(markKey(mark)),
         row: (
-          <div key={nameOfMark(mark)} className="row">
+          <div key={markKey(mark)} className="row">
             <button onClick={() => goToWords(mark)}>
               <span className={mark.mood ? 'row-mark reaction' : 'row-mark'}>
                 {mark.mood && `${emojiOf(mark.mood)} `}

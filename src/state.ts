@@ -1,9 +1,19 @@
 import { create } from 'zustand';
-import { readSetting, saveSetting, type SavedBook, type SavedWord } from './book/library.ts';
-import type { Chapter, Pdf } from './book/pdf.ts';
+import type { SavedBook, SavedWord } from './book/storage.ts';
+import type { Chapter, Pdf } from './pdf/pdf.ts';
 import type { Person } from './room/free4talk.ts';
-import type { Finger, Here, Mark, Question, Quiz, Speaker, Table, Voice } from './room/messages.ts';
+import type {
+  Finger,
+  Presence,
+  Mark,
+  Question,
+  Quiz,
+  Speaker,
+  Table,
+  Voice,
+} from './room/messages.ts';
 import type { RemotePages } from './room/pageSharing.ts';
+import { readSetting, saveSetting } from './settings.ts';
 
 export type OpenBook = {
   key: string;
@@ -62,7 +72,7 @@ export type State = {
   /** Everyone in the room, me too. */
   people: Person[];
   minimized: boolean;
-  others: Record<string, Here>;
+  others: Record<string, Presence>;
   /** Who asked to read, whoever asked first in front. */
   hands: string[];
   table: Table | null;
@@ -96,11 +106,11 @@ export type State = {
   /** Before the first tap the browser lets no app make a sound. */
   hasTapped: boolean;
   /** The voice that sounds human has to be loaded once. Afterwards it is kept on this device. */
-  natural: 'no' | 'kept' | 'loading' | 'ready';
+  humanVoice: 'no' | 'kept' | 'loading' | 'ready';
   /** How much of it has arrived, from 0 to 100. */
-  naturalShare: number;
+  humanVoiceProgress: number;
   /** Whoever wants to listen is asked first whether to load it. */
-  asksForNatural: boolean;
+  asksForHumanVoice: boolean;
 
   // The word quiz
   quiz: Quiz | null;
@@ -176,9 +186,9 @@ export const useApp = create<State>()(() => ({
   leadsVoice: false,
   isMuted: false,
   hasTapped: false,
-  natural: 'no',
-  naturalShare: 0,
-  asksForNatural: false,
+  humanVoice: 'no',
+  humanVoiceProgress: 0,
+  asksForHumanVoice: false,
   quiz: null,
   leadsQuiz: false,
   answered: {},

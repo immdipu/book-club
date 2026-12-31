@@ -1,10 +1,10 @@
 import { ArrowLeft, List } from 'lucide-react';
 import type { ReactNode } from 'react';
-import { leaveBook } from '../room/together.ts';
-import { set, useApp, type Sheet } from '../state.ts';
+import { leaveBook } from '../room/leaving.ts';
+import { set, type Sheet, useApp } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { phoneFrame, useMedia } from '../ui/useMedia.ts';
-import { VoiceButton } from './VoiceButton.tsx';
+import { VoiceButton } from '../voice/VoiceButton.tsx';
 
 const toggle = (sheet: Sheet) =>
   set((state) => ({ sheet: state.sheet === sheet ? null : sheet, asked: null, held: null }));

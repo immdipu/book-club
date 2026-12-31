@@ -1760,18 +1760,18 @@ describe('a room', { concurrency: 5 }, () => {
     const room = await Room.open('ana,minh,yusuf');
     await room.openFree('ana', 'The Happy Prince');
     await room.isOn('minh', 1);
-    const hears = (isThere: boolean) =>
+    const canHear = (isThere: boolean) =>
       room.page.evaluate(
         (ready) => ((window as any).room.people.get('minh').ready = ready),
         isThere,
       );
     await room.of('yusuf').getByRole('button', { name: 'Ask to read' }).click();
     await room.of('ana').locator('.turn-bar.mine').getByText('Wants to read next').waitFor();
-    await hears(false);
+    await canHear(false);
     await room.passTurn('ana');
     await room.of('yusuf').locator('.turn-bar.mine').waitFor();
     await room.page.waitForTimeout(300);
-    await hears(true);
+    await canHear(true);
     await room.key('yusuf', 'ArrowRight');
     await room.isOn('minh', 2);
     await room.done();
@@ -2799,7 +2799,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.isOn('minh', 2);
     await room.isOn('yusuf', 2);
     const told = (id: string) => room.of(id).evaluate(() => (window as any).told as string[]);
-    const hears = (id: string, words: string) =>
+    const canHear = (id: string, words: string) =>
       room
         .of(id)
         .waitForFunction(
@@ -2824,8 +2824,8 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('ana').getByRole('button', { name: 'Use the simple voice' }).click();
     await room.of('minh').getByRole('button', { name: 'Tap to hear the book' }).click();
     await room.of('minh').getByRole('button', { name: 'No, keep the simple voice' }).click();
-    await hears('ana', 'High above the city');
-    await hears('minh', 'gilded all over');
+    await canHear('ana', 'High above the city');
+    await canHear('minh', 'gilded all over');
     await room.of('minh').locator('.panel:not([inert]) .spoken').first().waitFor();
     // Nobody hears anything before they tapped, or after they turned the voice off.
     assert.deepEqual(await told('yusuf'), []);

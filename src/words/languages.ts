@@ -1,4 +1,4 @@
-import { readSetting, saveSetting } from '../book/library.ts';
+import { readSetting, saveSetting } from '../settings.ts';
 
 // Languages people on Free4Talk often speak, with their own names and Wiktionary codes.
 export const languages: { code: string; name: string }[] = [

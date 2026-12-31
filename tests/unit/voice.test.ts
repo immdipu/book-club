@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { readMessage } from '../../src/room/messages.ts';
+import { readMessage } from '../../src/room/readMessage.ts';
+import { toSpoken } from '../../src/voice/humanVoice.ts';
 import { isEnglish } from '../../src/words/languages.ts';
-import { toSpoken } from '../../src/words/natural.ts';
 
 test('Roman numbers are read as numbers, and other capital letters stay', () => {
   assert.equal(toSpoken('CHAPTER II.'), 'CHAPTER 2.');

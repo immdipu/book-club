@@ -1,7 +1,13 @@
 import { Minus, Plus } from 'lucide-react';
 import { useState } from 'react';
+import {
+  changeTextSize,
+  changeZoom,
+  textSizeLimits,
+  scrollFromArrow,
+  zoomLimits,
+} from './page/Pages.tsx';
 import { useApp } from '../state.ts';
-import { changeTextSize, changeZoom, letterSizes, scrollFromArrow, zooms } from './Pages.tsx';
 
 /** Smaller, bigger, or any number: the page in percent, or the letters of the large text. */
 export function SizeControl({ className, name }: { className: string; name?: string }) {
@@ -11,8 +17,8 @@ export function SizeControl({ className, name }: { className: string; name?: str
   );
   const [typed, setTyped] = useState<string | null>(null);
   const { least, most, step } = isText
-    ? letterSizes
-    : { least: zooms.least * 100, most: zooms.most * 100, step: 25 };
+    ? textSizeLimits
+    : { least: zoomLimits.least * 100, most: zoomLimits.most * 100, step: 25 };
   const change = (wanted: number) => {
     if (isText) changeTextSize(wanted);
     else changeZoom(wanted / 100);

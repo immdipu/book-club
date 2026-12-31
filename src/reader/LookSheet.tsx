@@ -1,8 +1,8 @@
-import { changeLook, useApp, type Theme } from '../state.ts';
-import { canBeNatural, downloadSize, loadNatural } from '../words/natural.ts';
-import { canSpeak } from '../words/speech.ts';
-import { Sheet } from '../ui/Sheet.tsx';
 import { SizeControl } from './SizeControl.tsx';
+import { changeLook, type Theme, useApp } from '../state.ts';
+import { Sheet } from '../ui/Sheet.tsx';
+import { canUseHumanVoice, downloadSize, loadHumanVoice } from '../voice/humanVoice.ts';
+import { canSpeak } from '../voice/speech.ts';
 
 const themes: { id: Theme; name: string }[] = [
   { id: 'white', name: 'White' },
@@ -25,8 +25,8 @@ const voices = [
 
 export function LookSheet() {
   const look = useApp((state) => state.look);
-  const natural = useApp((state) => state.natural);
-  const share = useApp((state) => state.naturalShare);
+  const humanVoice = useApp((state) => state.humanVoice);
+  const share = useApp((state) => state.humanVoiceProgress);
   const isText = look.view === 'text';
 
   return (
@@ -88,28 +88,28 @@ export function LookSheet() {
             ))}
           </div>
         )}
-        {canSpeak() && canBeNatural() && (
+        {canSpeak() && canUseHumanVoice() && (
           <>
             <div className="choice" role="group" aria-label="Voice">
               {voices.map(({ voice, name }) => (
                 <button
                   key={voice}
-                  aria-pressed={(natural === 'no' ? 'simple' : look.voice) === voice}
+                  aria-pressed={(humanVoice === 'no' ? 'simple' : look.voice) === voice}
                   onClick={() => {
                     changeLook({ voice });
-                    if (voice !== 'simple' && natural === 'no') void loadNatural();
+                    if (voice !== 'simple' && humanVoice === 'no') void loadHumanVoice();
                   }}
                 >
                   {name}
                 </button>
               ))}
             </div>
-            {natural === 'no' && (
+            {humanVoice === 'no' && (
               <p className="look-note">
                 The first three sound human. They load once, {downloadSize} MB.
               </p>
             )}
-            {natural === 'loading' && share < 100 && (
+            {humanVoice === 'loading' && share < 100 && (
               <p className="look-note">Getting the voice: {share}%</p>
             )}
           </>

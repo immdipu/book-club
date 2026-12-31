@@ -5,7 +5,7 @@ import { defineConfig, type Connect, type Plugin } from 'vite';
 // pdf.js loads its workers, fonts and character maps by address, so they are copied next to the app.
 const pdfjs = 'node_modules/pdfjs-dist';
 const copiedWorker = 'public/pdfjs/pdf.worker.min.mjs';
-const forOlderBrowsers = readFileSync('src/book/olderBrowsers.js', 'utf8');
+const forOlderBrowsers = readFileSync('src/pdf/olderBrowsers.js', 'utf8');
 const readWorker = (file: string) =>
   forOlderBrowsers + readFileSync(`${pdfjs}/legacy/build/${file}`, 'utf8');
 

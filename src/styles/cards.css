@@ -1,0 +1,420 @@
+/* What floats above the page */
+.held-bar,
+.hint,
+.notice {
+  position: absolute;
+  z-index: 7;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: rise 220ms var(--move);
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+}
+.held-bar {
+  bottom: calc(var(--bottom) + 10px);
+  display: flex;
+  padding: 3px;
+  border-radius: 13px;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: var(--float);
+}
+/* The stop button has my colour, so it is easy to find while the voice speaks. */
+.voice-stop {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--mine);
+  color: var(--on-ink);
+}
+.held-bar button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.held-bar button:active {
+  background: var(--fill);
+}
+.held-bar .held-mood {
+  padding: 0 9px;
+  font-size: 17px;
+}
+@media (max-width: 460px) {
+  .held-more {
+    display: none;
+  }
+}
+.hint {
+  bottom: calc(var(--bottom) + 10px);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: max-content;
+  max-width: calc(100% - 28px);
+  min-height: 44px;
+  padding: 6px 5px 6px 15px;
+  border-radius: 13px;
+  background: var(--panel);
+  color: var(--text);
+  text-align: left;
+  font-weight: 400;
+  line-height: 1.3;
+  box-shadow: var(--float);
+  pointer-events: none;
+  text-wrap: balance;
+}
+.hint span svg {
+  vertical-align: -3px;
+}
+.hint button {
+  flex: none;
+  min-height: 34px;
+  margin: 0;
+  padding: 0 12px;
+  border-radius: 9px;
+  background: none;
+  font-weight: 500;
+  box-shadow: inset 0 0 0 1px var(--line);
+  pointer-events: auto;
+}
+.hint .hint-close {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  margin-left: -6px;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+.voice-loading {
+  padding-right: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.bars-off .hint,
+.bars-off .held-bar {
+  bottom: 26px;
+}
+.held-bar.at-top {
+  top: 10px;
+  bottom: auto;
+}
+/* The page number over the slider matters more while someone drags. */
+:is(.top-bar, .bottom):has(.dragging) ~ .hint,
+.reader:has(.dragging) ~ [role='status'] .notice {
+  visibility: hidden;
+}
+.notice {
+  z-index: 20;
+  top: 54px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: max-content;
+  max-width: calc(100% - 28px);
+  padding: 9px 15px 9px 12px;
+  border-radius: 13px;
+  background: var(--panel);
+  color: var(--text);
+  font-weight: 400;
+  line-height: 1.3;
+  box-shadow: var(--float);
+  animation-name: drop;
+  pointer-events: none;
+}
+/* Home has free space at the bottom, close to the thumb. In a book the meaning of a word may need the top. */
+.home ~ [role='status'] .notice,
+.reader:has(.at-top) ~ [role='status'] .notice {
+  top: auto;
+  bottom: 18px;
+  animation-name: rise;
+}
+.notice button {
+  margin: -9px -15px -9px 0;
+  padding: 9px 15px;
+  border-radius: 13px;
+  color: inherit;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  pointer-events: auto;
+}
+.notice button:focus-visible {
+  outline-offset: -8px;
+}
+/* A card at the side lies above the message. */
+.reader:has(.beside) ~ [role='status'] .notice {
+  z-index: 7;
+}
+@keyframes drop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+  }
+}
+
+/* A word and its meaning */
+.word-card {
+  position: absolute;
+  z-index: 8;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  max-width: 420px;
+  margin: 0 auto;
+  /* Less than half, so the word itself is never covered. */
+  max-height: 46%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  border-radius: 16px;
+  background: var(--panel);
+  box-shadow: var(--float);
+  animation: card-up 240ms var(--move);
+}
+.word-card.at-top {
+  bottom: auto;
+  top: 10px;
+  animation-name: card-down;
+}
+.word-card.beside {
+  right: auto;
+  bottom: auto;
+  margin: 0;
+  animation-name: appear;
+}
+@keyframes card-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+@keyframes card-down {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+}
+.word-card header {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  display: flex;
+  align-items: center;
+  padding: 5px 5px 0 17px;
+  background: var(--panel);
+}
+.word-card h2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font: 400 21px/1.25 var(--book);
+}
+.word-card .close {
+  margin-left: auto;
+  color: var(--soft);
+}
+.meanings {
+  min-height: 52px;
+  padding: 2px 17px 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+/* As tall as most answers, so the card does not jump when the meaning comes. A low window has no room for that. */
+@media (min-height: 480px) {
+  .meanings {
+    min-height: 128px;
+  }
+}
+.meanings li + li {
+  margin-top: 7px;
+}
+.meanings i {
+  margin-right: 6px;
+  color: var(--soft);
+  font-style: normal;
+  font-size: 13px;
+}
+.no-meaning {
+  color: var(--soft);
+}
+.more {
+  min-height: 44px;
+  color: var(--soft);
+  font-size: 13px;
+  font-weight: 400;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.waiting {
+  display: grid;
+  gap: 10px;
+  padding: 8px 0;
+}
+.waiting span {
+  height: 9px;
+  border-radius: 3px;
+  background: var(--line);
+  animation: breathe 700ms ease-in-out infinite alternate;
+}
+.waiting span:last-child {
+  width: 62%;
+}
+.translation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 38px;
+  padding: 0 9px 0 17px;
+}
+.translation b {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 16px;
+  line-height: 1.3;
+}
+.language {
+  position: relative;
+  flex: none;
+  display: flex;
+  align-items: center;
+}
+.language select {
+  appearance: none;
+  -webkit-appearance: none;
+  max-width: 190px;
+  min-height: 36px;
+  padding: 0 24px 0 10px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--soft);
+  font-size: 14px;
+  text-align-last: right;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  field-sizing: content;
+}
+.language svg {
+  position: absolute;
+  right: 6px;
+  color: var(--soft);
+  pointer-events: none;
+}
+.language:only-child {
+  margin: 2px 0 6px;
+  border-radius: 9px;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.language:only-child select {
+  color: var(--text);
+  text-align-last: left;
+}
+.language option {
+  color: #262b2f;
+  background: #fff;
+}
+/* The button stays in sight while a long meaning scrolls. */
+.word-card footer {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px 8px 8px 7px;
+  background: var(--panel);
+}
+.marked-by {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 38px;
+  padding-left: 12px;
+  font-size: 14px;
+}
+.word-card footer button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 10px;
+  border-radius: 10px;
+  background: none;
+  font-size: 14px;
+  font-weight: 400;
+}
+.word-card footer button:active {
+  background: var(--fill);
+}
+.word-card small {
+  flex: 1 0 66px;
+  padding-right: 9px;
+  text-align: right;
+  color: var(--soft);
+  font-size: 11px;
+}
+.word-card small span {
+  white-space: nowrap;
+}
+
+/* In a low frame: first the word, then as many lines of the answer as fit. */
+.word-card.compact {
+  left: 6px;
+  right: 6px;
+  bottom: 6px;
+  border-radius: 14px;
+}
+.word-card.compact.at-top {
+  top: 6px;
+  bottom: auto;
+}
+.compact header {
+  padding: 0 2px 0 14px;
+}
+.compact h2 {
+  margin-right: 2px;
+  font-size: 19px;
+}
+.compact .is-on {
+  grid-auto-flow: column;
+  justify-content: center;
+  gap: 2px;
+  background: none;
+  color: var(--text);
+}
+.compact .translation {
+  min-height: 32px;
+  padding: 0 6px 0 14px;
+}
+.compact .language select {
+  min-height: 32px;
+}
+.compact .language:only-child {
+  margin: 0 0 4px;
+}
+.compact .meanings {
+  min-height: 44px;
+  padding: 0 14px;
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+.compact .more {
+  min-height: 34px;
+}
+.compact footer {
+  position: static;
+  padding: 0 6px 6px;
+}

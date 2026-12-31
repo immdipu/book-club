@@ -1,7 +1,8 @@
 // Carries single pages between people. The person who opened a PDF sends a picture and the text of the
 // pages others are looking at. The file itself never leaves their device, and nobody stores the pages.
 import { toBase64 } from '../book/base64.ts';
-import { packPageText, type PageText } from '../book/pageText.ts';
+import { packPageText } from '../pdf/packPageText.ts';
+import type { PageText } from '../pdf/pageText.ts';
 import type { Message, Want } from './messages.ts';
 
 type Send = (to: string[], message: unknown) => void;
