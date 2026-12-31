@@ -1,24 +1,17 @@
-import { get, set } from '../state.ts';
+import { closeBook } from '../book/currentBook.ts';
+import { cancelOpening } from '../book/openBook.ts';
+import { get, set, showNotice } from '../state.ts';
+import { receiveDeclined } from './control.ts';
 import { sendToRoom } from './free4talk.ts';
 import { giveMarks, receiveFinger, receiveMarks, receiveUnmark } from './highlights.ts';
 import { pickInk } from './ink.ts';
-import type { Presence, QuizNews } from './messages.ts';
-import { notifyReader } from './notifyReader.ts';
-import { receiveAnswer } from './offers.ts';
-import { deciderOf, hostOf, isBlocked, isMyTurn, readerOf } from './permissions.ts';
+import { newerPage, type Presence, type QuizNews, type Table } from './messages.ts';
+import { joinTable } from './opening.ts';
+import { hasControl, isOwner, ownerOf } from './permissions.ts';
 import { readMessage } from './readMessage.ts';
-import { receiveTable } from './receiveTable.ts';
-import { askForPagesNow, receiveWant } from './sharedPages.ts';
-import {
-  getBlocked,
-  getPresence,
-  myId,
-  otherIds,
-  sendPresence,
-  sendTable,
-  sendTableOnce,
-} from './table.ts';
-import { keepUp } from './turns.ts';
+import { followRoom, receivePage } from './roomPage.ts';
+import { receiveWant } from './sharedPages.ts';
+import { getPresence, sendPresence, sendTable } from './table.ts';
 
 // Both are set by src/quiz/quiz.ts.
 let receiveQuizNews: (from: string, news: QuizNews) => void = () => {};
@@ -30,121 +23,98 @@ export function setQuizReceiver(receiver: typeof receiveQuizNews, welcome: typeo
 }
 
 export function receive(from: string, data: unknown) {
-  const { me, table, together, book } = get();
+  const { me, table, book } = get();
   if (from === me?.id) return;
   const message = readMessage(data);
   if (!message) return;
   if (message.type === 'hello') return receiveHello(from);
   if (message.type === 'here') return receivePresence(from, message.here);
-  // Someone who is blocked still gets the pages, but nothing else they send counts.
-  if (isBlocked(get(), from) && message.type !== 'want') return;
-  // After a restart, don't take the table from someone who was blocked before, unless everyone here was.
-  const blocked = getBlocked(table);
-  if (!table && from in blocked && otherIds().some((id) => !(id in blocked))) return;
   if (message.type === 'table') return receiveTable(from, message.table);
-  if (message.type === 'answer') return receiveAnswer(from, message.yes);
+  if (message.type === 'declined') return receiveDeclined(from);
 
   // All other messages are about the book on the table.
-  if (!together || message.book !== table?.book?.id) return;
+  if (message.book !== table?.book?.id) return;
+  // The room can turn the page while the book is still opening here.
+  if (message.type === 'page' && hasControl(get(), from)) return receivePage(message.place);
+  if (!book) return;
   switch (message.type) {
     case 'want':
-      receiveWant(from, message);
-      break;
+      return receiveWant(from, message);
     case 'text':
     case 'picture':
-      if (from === table.holder && book?.pages.kind === 'sent') book.pages.remote.receive(message);
-      break;
-    case 'finger':
-      receiveFinger(from, message.finger);
-      break;
-    case 'voice':
-      if (from === readerOf(get())) set({ voice: message.voice });
-      break;
+      if (from === ownerOf(get()) && book.pages.kind === 'sent') book.pages.remote.receive(message);
+      return;
     case 'quiz':
     case 'choice':
     case 'lookedUp':
-      receiveQuizNews(from, message);
-      break;
-    case 'marks':
-      receiveMarks(from, message.marks);
-      break;
+      return receiveQuizNews(from, message);
     case 'unmark':
-      receiveUnmark(from, message.id);
-      break;
+      return receiveUnmark(from, message.id);
+  }
+
+  // The rest changes what everyone sees or hears.
+  if (!hasControl(get(), from)) return;
+  switch (message.type) {
+    case 'finger':
+      return receiveFinger(from, message.finger);
+    case 'marks':
+      return receiveMarks(from, message.marks);
+    case 'voice':
+      // If this device leads the voice, listening.ts sees the new name and stops.
+      set({ voice: message.voice, voiceBy: from });
   }
 }
 
-/** An app says hello when it starts and when it joins a book. */
+/** An app says hello when it starts and when it has opened the book. */
 function receiveHello(from: string) {
-  if (hasTooManyHellos(from)) return;
-  const { others, table, together } = get();
   sendToRoom([from], { type: 'here', here: getPresence() });
-  // Someone who has just joined the book already knows the table.
-  if (others[from]?.book !== table?.book?.id) sendTable(from);
-  if (together && table?.book) {
-    giveMarks(from, table.book.id);
-    welcomeToQuiz(from);
-  }
+  const { book, table } = get();
+  if (!book || !table?.book) return;
+  if (isOwner(get())) giveMarks(from, table.book.id);
+  welcomeToQuiz(from);
 }
 
-const helloTimes = new Map<string, number[]>();
-
-/** The answers are long, so the number of hellos is limited. */
-function hasTooManyHellos(from: string): boolean {
-  const now = performance.now();
-  const recent = (helloTimes.get(from) ?? []).filter((at) => now - at < 20_000);
-  if (recent.length >= 6) return true;
-  helloTimes.set(from, [...recent, now]);
-  return false;
-}
-
-function receivePresence(from: string, received: Presence) {
-  const { others, table, together, hands, me } = get();
-  const presence = isBlocked(get(), from) ? { ...received, handUp: false, offer: null } : received;
+function receivePresence(from: string, presence: Presence) {
+  const { others, table, areBarsShown } = get();
   const before = others[from];
-  const readerBefore = readerOf(get());
   set({ others: { ...others, [from]: presence } });
-  // Someone without the book open may only be gone for a moment, so they keep their place in the queue.
-  if (presence.book !== null && presence.handUp !== hands.includes(from)) {
-    set({ hands: presence.handUp ? [...hands, from] : hands.filter((id) => id !== from) });
+  if (isOwner(get())) {
+    if (presence.version !== table?.version) sendTable(from);
+    // The bar shows it too, but not while the bars are hidden.
+    const hasJustAsked = presence.wantsControl && !before?.wantsControl;
+    if (hasJustAsked && !areBarsShown) showNotice('asks for control.', from);
+  } else if (from === ownerOf(get()) && presence.version > (table?.version ?? 0)) {
+    // The newest table got lost. The owner sends it again to anyone with an old one.
+    sendToRoom([from], { type: 'here', here: getPresence() });
   }
-
-  const hasOtherReader =
-    presence.turn === table?.turn && presence.reader !== null && presence.reader !== table.reader;
-  if (table && (presence.turn < table.turn || hasOtherReader)) sendTableOnce(from);
-  if (knowsNewerTable(presence)) askForTableLater(from, presence);
-
-  const ink = pickInk(myId(), get().ink, get().others);
-  if (ink !== get().ink) set({ ink });
-
-  keepUp(readerBefore);
-  const isBarHidden = !get().areBarsShown;
-  if (together && presence.book === table?.book?.id) {
-    // The owner of the PDF has opened it again. Requests sent before that were lost.
-    if (from === table?.holder && before?.turn === presence.turn && before.book !== presence.book) {
-      askForPagesNow();
-    }
-    // The bars show raised hands and offers. Without them a notice is needed.
-    if (presence.handUp && !before?.handUp && isMyTurn(get()) && isBarHidden) {
-      notifyReader('hand', from, 'wants to read next.');
-    }
-  }
-  const isNewOffer = presence.offer !== null && presence.offer !== before?.offer;
-  if (isNewOffer && deciderOf(get()) === me?.id && get().book !== null && isBarHidden) {
-    notifyReader('offer', from, 'wants to open another book.');
-  }
+  const { me, ink } = get();
+  if (me) set({ ink: pickInk(me.id, ink, get().others) });
   sendPresence();
 }
 
-const knowsNewerTable = (presence: Presence) => presence.turn > (get().table?.turn ?? 0);
-
-/** The newer table is usually on its way. If it got lost, they send it again when they see this presence. */
-function askForTableLater(from: string, presence: Presence) {
-  setTimeout(() => {
-    if (!knowsNewerTable(presence)) return;
-    // Their table may be refused here. The host's never is.
-    const host = hostOf(get());
-    const receivers = host === null || host === myId() ? [from] : [...new Set([from, host])];
-    sendToRoom(receivers, { type: 'here', here: getPresence() });
-  }, 2000);
+/** The owner opened or closed a book, or changed who has control. */
+function receiveTable(from: string, arrived: Table) {
+  const { table, book } = get();
+  if (from !== ownerOf(get())) return;
+  if (table && arrived.version <= table.version) return;
+  if (arrived.book?.id !== table?.book?.id) {
+    set({ table: arrived, wantsControl: false });
+    cancelOpening();
+    closeBook();
+    if (arrived.book) void joinTable();
+    sendPresence();
+    return;
+  }
+  const hadControl = hasControl(get());
+  // A page turn can be faster than the table.
+  const place = table ? newerPage(table.place, arrived.place) : arrived.place;
+  set({ table: { ...arrived, place } });
+  if (book && hasControl(get()) !== hadControl) {
+    set({ wantsControl: false });
+    showNotice(
+      hadControl ? 'You can only view now.' : 'You have control now. Everyone sees what you do.',
+    );
+  }
+  followRoom();
+  sendPresence();
 }

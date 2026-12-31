@@ -5,7 +5,7 @@ import { get, type OpenBook, type Place, useApp } from '../../state.ts';
 import { Avatar } from '../../ui/Profile.tsx';
 import { moodLabel, moodOf } from '../moods.ts';
 import { bringIntoView } from './bringIntoView.ts';
-import { isDarkPicture, isFollowingReader, Signs } from './PicturePage.tsx';
+import { isDarkPicture, isLed, Signs } from './PicturePage.tsx';
 import { Ribbon } from './Ribbon.tsx';
 import { usePageText } from './usePageText.ts';
 import { useWordTouch } from './useWordTouch.ts';
@@ -244,7 +244,7 @@ const FlowWord = memo(function FlowWord({
     if (element.current && isTarget) bringIntoView(element.current, 'instant');
   }, [isTarget]);
   useEffect(() => {
-    if (element.current && face && isFollowingReader()) bringIntoView(element.current, 'smooth');
+    if (element.current && face && isLed()) bringIntoView(element.current, 'smooth');
   }, [face]);
   return (
     <span

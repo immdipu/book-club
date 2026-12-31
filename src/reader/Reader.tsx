@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { QuizCard } from '../quiz/QuizCard.tsx';
 import { closeQuiz, isQuizOpen } from '../quiz/quiz.ts';
 import { watchPages } from '../room/sharedPages.ts';
-import { turnTo } from '../room/turns.ts';
+import { turnTo } from '../room/roomPage.ts';
 import { get, set, type Sheet, useApp } from '../state.ts';
 import { lowFrame, oneRowFrame, useMedia } from '../ui/useMedia.ts';
 import { TapToHear, VoiceOffer, VoiceQuestion } from '../voice/VoiceControls.tsx';
@@ -16,7 +16,7 @@ import { PeopleSheet } from './PeopleSheet.tsx';
 import { Rail } from './Rail.tsx';
 import { SizeControl } from './SizeControl.tsx';
 import { TopBar } from './TopBar.tsx';
-import { hasTurnBar, SmallTurnBar, TurnBar } from './TurnBar.tsx';
+import { ControlBar, hasControlBar, SmallControlBar } from './ControlBar.tsx';
 
 export function Reader() {
   const areBarsShown = useApp((state) => state.areBarsShown);
@@ -26,19 +26,19 @@ export function Reader() {
   const book = useApp((state) => state.book);
   const page = useApp((state) => state.page);
   const quizPage = useApp((state) => state.quiz?.question.page);
-  const hasTurns = useApp(hasTurnBar);
+  const hasBar = useApp(hasControlBar);
   useKeys();
   useEffect(watchPages, [book, page, quizPage]);
 
   return (
     <div
-      className={`reader ${areBarsShown && !minimized ? '' : 'bars-off'} view-${view} ${hasTurns ? 'with-turns' : ''}`}
+      className={`reader ${areBarsShown && !minimized ? '' : 'bars-off'} view-${view} ${hasBar ? 'with-control-bar' : ''}`}
     >
       <Pages />
       <p className="for-screen-readers" role="status">
         Page {page + 1} of {book?.pageCount}
       </p>
-      {minimized ? <SmallTurnBar /> : <Tools sheet={sheet} />}
+      {minimized ? <SmallControlBar /> : <Tools sheet={sheet} />}
     </div>
   );
 }
@@ -60,12 +60,12 @@ function Tools({ sheet }: { sheet: Sheet }) {
   return (
     <>
       <TopBar>
-        {hasOneRow && <TurnBar />}
+        {hasOneRow && <ControlBar />}
         {isLow && <Rail />}
       </TopBar>
       {!hasOneRow && (
         <div className="bottom">
-          <TurnBar />
+          <ControlBar />
           {!isLow && <Rail />}
         </div>
       )}

@@ -1,29 +1,17 @@
 import { Headphones, Square, Volume2, VolumeX, X } from 'lucide-react';
-import { usePageText } from '../reader/page/usePageText.ts';
 import { changeLook, get, set, useApp } from '../state.ts';
 import { Dialog } from '../ui/Dialogs.tsx';
-import { isEnglish } from '../words/languages.ts';
 import { loadHumanVoice, voiceMegabytes } from './humanVoice.ts';
-import {
-  canHear,
-  canStartVoice,
-  needsHumanVoice,
-  needsTap,
-  startVoice,
-  stopVoice,
-} from './listening.ts';
+import { canStartVoice, isMissingVoice, needsTap, startVoice, stopVoice } from './listening.ts';
 import { canSpeak } from './speech.ts';
 
-/** Starts and stops the voice for everyone. People who only listen can turn it off for themselves. */
+/** Starts and stops the voice for everyone. People without control only see it while the voice is on, to mute it. */
 export function VoiceButton() {
-  const isLeading = useApp((state) => state.isLeadingVoice);
   const canStart = useApp(canStartVoice);
-  const isOn = useApp((state) => state.voice !== null);
-  const isMuted = useApp((state) => state.isMuted);
-  const isWaiting = useApp(needsTap);
+  const isOn = useApp((state) => state.voice !== null || state.isLeadingVoice);
   if (!canSpeak()) return null;
-
-  if (isLeading) {
+  if (!canStart) return isOn ? <MuteButton /> : null;
+  if (isOn) {
     return (
       <button className="icon" aria-label="Stop listening" title="Stop" onClick={stopVoice}>
         <span className="voice-stop">
@@ -32,21 +20,20 @@ export function VoiceButton() {
       </button>
     );
   }
-  if (canStart) {
-    return (
-      <button
-        className="icon"
-        aria-label="Listen together"
-        title="Listen together"
-        onClick={() => void startVoice()}
-      >
-        <Headphones size={19} aria-hidden="true" />
-      </button>
-    );
-  }
-  if (!isOn) return null;
+  return (
+    <button
+      className="icon"
+      aria-label="Listen together"
+      title="Listen together"
+      onClick={() => void startVoice()}
+    >
+      <Headphones size={19} aria-hidden="true" />
+    </button>
+  );
+}
 
-  const isSilent = isMuted || isWaiting;
+function MuteButton() {
+  const isSilent = useApp((state) => state.isMuted || needsTap(state) || isMissingVoice(state));
   const label = isSilent ? 'Turn the voice on' : 'Turn the voice off';
   return (
     <button
@@ -134,11 +121,12 @@ export function VoiceQuestion() {
   );
 }
 
-/** Offers the human voice to people who hear the simple one, and shows how much of it is loaded. */
+/** The room hears the human voice, but this device does not have it yet. */
 export function VoiceOffer() {
-  const book = useApp((state) => state.book)!;
-  const page = useApp((state) => state.page);
-  const isMissing = useApp((state) => needsHumanVoice(state) && canHear(state));
+  const isMissing = useApp(isMissingVoice);
+  const isLoading = useApp((state) => state.humanVoice === 'loading');
+  const isLeading = useApp((state) => state.isLeadingVoice);
+  const progress = useApp((state) => state.humanVoiceProgress);
   const isBusy = useApp(
     (state) =>
       state.sheet !== null ||
@@ -146,24 +134,14 @@ export function VoiceOffer() {
       state.openWord !== null ||
       state.held !== null,
   );
-  const isLoading = useApp((state) => state.humanVoice === 'loading');
-  const progress = useApp((state) => state.humanVoiceProgress);
-  const text = usePageText(book, page);
-  if (!isMissing || isBusy || !text || !isEnglish(text.words.map((word) => word.text))) return null;
+  if (isBusy || !(isMissing || (isLeading && isLoading))) return null;
 
-  if (isLoading) {
-    if (progress <= 0 || progress >= 100) return null;
-    return <div className="hint voice-loading">Getting the human voice: {progress}%</div>;
-  }
+  if (isLoading) return <div className="hint voice-loading">Getting the voice: {progress}%</div>;
   return (
     <div className="hint">
-      Want a voice that sounds human?
-      <button onClick={() => void loadHumanVoice()}>Get it, {voiceMegabytes} MB</button>
-      <button
-        className="hint-close"
-        aria-label="No, keep the simple voice"
-        onClick={() => changeLook({ voice: 'simple' })}
-      >
+      The room is listening to the book
+      <button onClick={() => void loadHumanVoice()}>Get the voice, {voiceMegabytes} MB</button>
+      <button className="hint-close" aria-label="Not now" onClick={() => set({ isMuted: true })}>
         <X size={16} aria-hidden="true" />
       </button>
     </div>

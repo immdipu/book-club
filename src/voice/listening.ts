@@ -1,13 +1,13 @@
-// Listening together: every device reads the page aloud with its own voice, and whoever has the turn sets the pace, one
+// Listening together: every device reads the page aloud with its own voice, and whoever started it sets the pace, one
 // sentence at a time. Only the position of the sentence is sent, so nobody can make the others hear anything that is
 // not in the book.
 import { pageText } from '../book/currentBook.ts';
 import { isReadable, type PageText, textBetween } from '../pdf/pageText.ts';
 import { type Sentence, sentencesOf } from '../pdf/sentences.ts';
 import type { Speaker, Voice } from '../room/messages.ts';
-import { isMyTurn, otherReaders, readerOf } from '../room/permissions.ts';
+import { hasControl, isInRoom } from '../room/permissions.ts';
+import { turnTo } from '../room/roomPage.ts';
 import { sendVoice } from '../room/table.ts';
-import { turnTo } from '../room/turns.ts';
 import { get, type OpenBook, set, showNotice, type State, useApp } from '../state.ts';
 import { isEnglish, languageOf } from '../words/languages.ts';
 import {
@@ -20,9 +20,7 @@ import {
 } from './humanVoice.ts';
 import { say, stopSound, unlockSound } from './speech.ts';
 
-/** Whoever has the turn starts the voice for the room. Someone who reads alone starts it for themselves. */
-export const canStartVoice = (state: State) =>
-  state.book !== null && (!state.together || isMyTurn(state) || otherReaders(state).length === 0);
+export const canStartVoice = (state: State) => state.book !== null && hasControl(state);
 
 /** The human voice would work on this device, but it is not downloaded yet. */
 export const needsHumanVoice = ({ look, humanVoice }: State) =>
@@ -41,7 +39,7 @@ const loadText = (book: OpenBook, page: number) => pageText(book, page).catch(()
 
 const wordsOf = (text: PageText, { from, to }: Sentence) => textBetween(text.words, from, to);
 
-/** The human speaker for a sentence, or null for the simple voice. `speaker` is the choice of whoever has the turn. */
+/** The human speaker for a sentence, or null for the simple voice. `speaker` is the choice of whoever started the voice. */
 function speakerOf(text: PageText, sentence: Sentence, speaker?: Speaker): Speaker | null {
   const { humanVoice, look } = get();
   if (humanVoice !== 'ready' || look.voice === 'simple') return null;
@@ -147,7 +145,7 @@ async function readAloud(book: OpenBook, firstPage: number) {
   let isFirst = true;
   // After a cover or between chapters, up to two pages without words are skipped. More than that is a scanned book.
   let emptyPagesLeft = firstPage === 0 ? 2 : 0;
-  set({ isLeadingVoice: true });
+  set({ isLeadingVoice: true, voiceBy: null });
   await loadCachedVoice();
 
   while (!isOver()) {
@@ -165,7 +163,8 @@ async function readAloud(book: OpenBook, firstPage: number) {
     set({ held: null });
     for (const sentence of sentences) {
       const { speed, voice: chosen } = get().look;
-      const speaker = chosen === 'simple' ? undefined : chosen;
+      const choice = chosen === 'simple' ? undefined : chosen;
+      const speaker = speakerOf(text!, sentence, choice) ?? undefined;
       const voice: Voice = { page, ...sentence, speed, speaker };
       await waitForSound(text!, voice);
       if (isOver()) return;
@@ -200,23 +199,27 @@ async function readAloud(book: OpenBook, firstPage: number) {
 
 export function stopVoice() {
   const { book, voice, isLeadingVoice } = get();
-  if (!isLeadingVoice) return;
+  if (!voice && !isLeadingVoice) return;
   round += 1;
   stoppedAt = book && voice ? { book, voice } : null;
-  set({ isLeadingVoice: false, voice: null });
+  set({ isLeadingVoice: false, voice: null, voiceBy: null });
   sendVoice(null);
 }
 
-const isFollowingVoice = ({ voice, together, following, minimized }: State) =>
-  voice !== null && together && following && !minimized;
+const wantsToHear = ({ voice, isLeadingVoice, following, minimized, isMuted }: State) =>
+  voice !== null && !isLeadingVoice && following && !minimized && !isMuted;
+
+/** The room hears the human voice, and this device has to download it first. Until then it is silent. */
+export const isMissingVoice = (state: State) =>
+  wantsToHear(state) && state.voice?.speaker !== undefined && needsHumanVoice(state);
 
 /** The browser keeps an app silent until the person has tapped in it. */
 export const needsTap = (state: State) =>
-  isFollowingVoice(state) && !state.isLeadingVoice && !state.isMuted && !state.hasTapped;
+  wantsToHear(state) && !state.hasTapped && !isMissingVoice(state);
 
 export const canHear = (state: State) => {
   if (state.isLeadingVoice) return !state.minimized;
-  return isFollowingVoice(state) && !state.isMuted && state.hasTapped;
+  return wantsToHear(state) && state.hasTapped && !isMissingVoice(state);
 };
 
 /** The newest sentence from the room that this device has not said yet. */
@@ -269,16 +272,23 @@ export function startListening() {
       unloadHumanVoice();
       set({ isAskingForHumanVoice: false });
     }
+    if (state.isLeadingVoice && state.voiceBy !== null) {
+      // Someone else with control stopped the voice or started their own.
+      round += 1;
+      stopSound();
+      set({ isLeadingVoice: false });
+      return;
+    }
     if (state.isLeadingVoice) {
       if (state.minimized || state.book !== before.book || !canStartVoice(state)) stopVoice();
       else if (state.page !== before.page) stopSound();
       return;
     }
-    // When the turn moves on, the voice of the last reader ends.
-    if (state.voice && !before.isLeadingVoice) {
-      const hasLostReader = !state.together || readerOf(state) !== readerOf(before);
-      if (hasLostReader) {
-        set({ voice: null });
+    const { voice, voiceBy } = state;
+    if (voice && voiceBy !== null) {
+      const isOver = !state.book || !isInRoom(state, voiceBy) || !hasControl(state, voiceBy);
+      if (isOver) {
+        set({ voice: null, voiceBy: null });
         return;
       }
     }
@@ -290,9 +300,9 @@ export function startListening() {
     if (isNewVoice) {
       clearTimeout(silenceTimer);
       if (state.voice) {
-        // The reader's app can disappear without sending a stop.
+        // The app that leads can disappear without sending a stop.
         silenceTimer = setTimeout(() => {
-          if (!get().isLeadingVoice) set({ voice: null });
+          if (!get().isLeadingVoice) set({ voice: null, voiceBy: null });
         }, 60_000);
       }
     }

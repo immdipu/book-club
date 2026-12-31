@@ -168,15 +168,11 @@ export class Room {
     );
   }
 
-  /** Opens a PDF in place of the room's book. The app only asks when others are reading already. */
+  /** Opens a PDF in place of the one that is open. */
   async replaceBook(id: string, file: string) {
     const oldTitle = await this.title(id);
     await this.dropFile(id, file);
-    const forEveryone = this.of(id).getByRole('button', { name: 'For everyone' });
-    const newTitle = this.of(id).locator('.top-bar h1', { hasNotText: oldTitle });
-    await forEveryone.or(newTitle).first().waitFor();
-    if ((await forEveryone.count()) > 0) await forEveryone.click();
-    await newTitle.waitFor();
+    await this.of(id).locator('.top-bar h1', { hasNotText: oldTitle }).waitFor();
   }
 
   slowDownBooks(time: number) {
@@ -205,32 +201,6 @@ export class Room {
     }, page);
   }
 
-  /** Waits until everybody has been in the same book, reading together, for a while. */
-  async waitForSameBook() {
-    const readScreens = () =>
-      Promise.all(
-        this.page
-          .frames()
-          .filter((frame) => frame.name())
-          .map((frame) =>
-            frame.evaluate(() => {
-              const title = document.querySelector('.top-bar h1')?.textContent;
-              const isTogether = document.querySelector('.turn-bar') !== null;
-              return `${title} ${isTogether}`;
-            }),
-          ),
-      );
-    const end = Date.now() + 8000;
-    let screens: string[] = [];
-    let since = Date.now();
-    while (Date.now() < end && Date.now() - since < 1500) {
-      screens = await readScreens();
-      if (new Set(screens).size > 1 || !screens[0].endsWith('true')) since = Date.now();
-      await this.page.waitForTimeout(100);
-    }
-    assert.ok(Date.now() - since >= 1500, screens.join(' | '));
-  }
-
   /** Waits until nothing moves on the screen, as a person does before the next tap. */
   async settle(id: string) {
     // Longer than a double tap, or the next tap would count as the second half of one.
@@ -245,18 +215,6 @@ export class Room {
   async press(id: string, key: string, times = 1) {
     await this.of(id).evaluate(() => window.focus());
     for (let count = 0; count < times; count += 1) await this.of(id).locator('body').press(key);
-  }
-
-  /** Clicks without the checks and the waiting of Playwright, for scenes in which every moment counts. */
-  clickNow(id: string, selector: string, text: string) {
-    return this.of(id).evaluate(
-      ([selector, text]) => {
-        [...document.querySelectorAll<HTMLElement>(selector)]
-          .find((element) => element.textContent?.includes(text))!
-          .click();
-      },
-      [selector, text],
-    );
   }
 
   /** Sends the time with each tap. A busy computer would pull them too far apart for a double tap. */
@@ -293,29 +251,17 @@ export class Room {
     await this.page.mouse.up();
   }
 
-  /** Gives the turn to the person who asked for it. */
-  async passTurn(id: string) {
-    await this.of(id).getByText('Wants to read next').waitFor();
-    // In the first moment after the request, the button still opens the list of people.
-    await this.page.waitForTimeout(800);
-    await this.of(id).getByRole('button', { name: 'Pass the turn' }).click();
-  }
-
   async openPeople(id: string) {
     await this.of(id).getByRole('button', { name: 'People reading' }).click();
     await this.settle(id);
   }
 
-  async clickInPeople(id: string, button: string) {
-    await this.openPeople(id);
-    await this.of(id).locator('.sheet').getByRole('button', { name: button }).first().click();
-  }
-
-  /** Opens the list of people and blocks the person whose row has this text. */
-  async block(id: string, text: string) {
-    await this.openPeople(id);
-    const row = this.of(id).locator('.people li', { hasText: text });
-    await row.getByRole('button', { name: 'Block' }).click();
+  /** The owner gives control to the person in this row of the list, counted from 0. */
+  async giveControl(owner: string, row: number) {
+    await this.openPeople(owner);
+    await this.of(owner).getByRole('button', { name: 'Control', exact: true }).nth(row).click();
+    await this.press(owner, 'Escape');
+    await this.of(owner).locator('.sheet').waitFor({ state: 'detached' });
   }
 
   async openHighlights(id: string) {
@@ -352,12 +298,12 @@ export class Room {
       const state = await frame
         .evaluate(async () => {
           const store = '/src/state.ts';
-          const { me, people, table, others, together, following, page, sheet, handUp } = (
+          const { me, people, table, others, following, page, sheet, wantsControl } = (
             await import(store)
           ).get();
           const strip = document.querySelector('.strip');
           const place = strip ? strip.scrollLeft / strip.clientWidth : null;
-          return { me, people, table, others, together, following, page, place, sheet, handUp };
+          return { me, people, table, others, following, page, place, sheet, wantsControl };
         })
         .catch(String);
       console.log(`Unfinished room, ${frame.name()}:`, JSON.stringify(state));

@@ -22,7 +22,7 @@ describe('highlights and bookmarks', { concurrency: 5 }, () => {
     await room.finish();
   });
 
-  it('leaves the page of whoever reads aloud where it is when somebody points at a line', async () => {
+  it('leaves the page of people with control where it is when somebody points at a line', async () => {
     const room = await Room.open('ana,minh,leo');
     await room.openFreeBook('ana', 'The Happy Prince');
     await room.waitForPage('leo', 1);
@@ -41,6 +41,7 @@ describe('highlights and bookmarks', { concurrency: 5 }, () => {
     }
     const isAtTop = (id: string) =>
       room.paper(id).evaluate((paper) => paper.getBoundingClientRect().top > -60);
+    await room.giveControl('ana', 1);
     assert.deepEqual([await isAtTop('ana'), await isAtTop('minh')], [false, false]);
     await room.drag('leo', [0.15, 0.2], [0.5, 0.2]);
     for (const id of ['ana', 'minh']) await room.of(id).locator('.finger-face').waitFor();
@@ -48,7 +49,7 @@ describe('highlights and bookmarks', { concurrency: 5 }, () => {
     assert.deepEqual(
       [await isAtTop('ana'), await isAtTop('minh')],
       [false, true],
-      'only the listener is moved to the line',
+      'only the person who views is moved to the line',
     );
     await room.finish();
   });
@@ -59,6 +60,7 @@ describe('highlights and bookmarks', { concurrency: 5 }, () => {
     await room.openFreeBook('ana', 'The Happy Prince');
     await room.waitForPage('minh', 1);
     const { book } = await table();
+    await room.giveControl('ana', 0);
     const send = (id: string, page: number) =>
       room.sendAs('minh', 'ana', {
         type: 'marks',
@@ -76,7 +78,7 @@ describe('highlights and bookmarks', { concurrency: 5 }, () => {
     await room.finish();
   });
 
-  it('shows a reaction beside the line, and tells the reader who is lost', async () => {
+  it('shows a reaction beside the line, and lets the owner take it away', async () => {
     const room = await Room.open('ana,minh,yusuf');
     await room.openFreeBook('ana', 'The Happy Prince');
     await room.waitForPage('yusuf', 1);
@@ -84,20 +86,18 @@ describe('highlights and bookmarks', { concurrency: 5 }, () => {
     await room.press('ana', 'ArrowRight', 3);
     await room.waitForPage('minh', 4);
     await room.waitForPage('yusuf', 4);
+    await room.giveControl('ana', 0);
     await room.drag('minh', [0.15, 0.3], [0.5, 0.34]);
     await room.of('minh').getByRole('button', { name: 'I don’t understand' }).click();
     await room.of('minh').locator('.marks .mood', { hasText: '❓' }).waitFor();
     // The others see it on Minh's face first, and later beside the line.
     await room.of('yusuf').locator('.finger-face .face-mood', { hasText: '❓' }).waitFor();
-    await room.of('ana').getByText('doesn’t understand a line').waitFor();
-    assert.equal(await room.of('yusuf').getByText('doesn’t understand').count(), 0);
     assert.equal(
       await room.of('yusuf').locator('.stroke.kept').count(),
       0,
       'a reaction is no highlight',
     );
     await room.of('yusuf').locator('.marks .mood', { hasText: '❓' }).waitFor();
-    // The host may remove anybody's reaction.
     await room.openHighlights('ana');
     await room.of('ana').getByRole('button', { name: 'Remove this reaction' }).click();
     for (const id of ['minh', 'yusuf'])

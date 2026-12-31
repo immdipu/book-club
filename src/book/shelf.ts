@@ -150,5 +150,34 @@ export function saveNow() {
   saveTimer = undefined;
   savedAt = performance.now();
   const { book } = get();
-  if (book) rememberBook(book).catch(() => set({ canKeepBooks: false }));
+  if (book?.pages.kind === 'sent') saveNotes(book);
+  else if (book) rememberBook(book).catch(() => set({ canKeepBooks: false }));
+}
+
+type Notes = Pick<SavedBook, 'marks' | 'bookmarks' | 'words'> &
+  Partial<Pick<SavedBook, 'page' | 'visit' | 'zoom'>>;
+
+const notesName = (book: OpenBook) => `notes ${book.key}`;
+
+/**
+ * Somebody else's PDF is never on the shelf. What this person marked in it stays until they close the tab, because
+ * Free4Talk restarts the app of a guest now and then.
+ */
+function saveNotes(book: OpenBook) {
+  const { marks, bookmarks, words } = get();
+  // The owner sends the shared highlights again.
+  const notes: Notes = { marks: marks.filter((mark) => mark.by === null), bookmarks, words };
+  try {
+    sessionStorage.setItem(notesName(book), JSON.stringify(notes));
+  } catch {
+    // The notes last until the app closes.
+  }
+}
+
+export function readNotes(book: OpenBook): Notes | undefined {
+  try {
+    return JSON.parse(sessionStorage.getItem(notesName(book)) ?? 'null') ?? undefined;
+  } catch {
+    return undefined;
+  }
 }

@@ -9,7 +9,7 @@ import {
 } from 'react';
 import { flushSync } from 'react-dom';
 import { setZoom } from '../../book/currentBook.ts';
-import { turnTo } from '../../room/turns.ts';
+import { turnTo } from '../../room/roomPage.ts';
 import { changeLook, get, useApp } from '../../state.ts';
 import { PicturePage } from './PicturePage.tsx';
 import { TextPage } from './TextPage.tsx';
@@ -415,7 +415,7 @@ function usePinch(strip: RefObject<HTMLDivElement | null>) {
       start = null;
       if (!paper || get().look.view === 'text') return;
       paper.style.transform = '';
-      // The page can turn during a pinch, because it follows whoever reads aloud.
+      // The page can turn during a pinch, because it follows the room.
       if (panel === currentPanel) changeZoom(settleZoom(zoom * scale, zoom), x, y);
     };
 

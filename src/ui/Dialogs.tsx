@@ -1,6 +1,6 @@
 import { type ReactNode, useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { stopOpening } from '../room/opening.ts';
-import { get, set, useApp } from '../state.ts';
+import { cancelOpening } from '../book/openBook.ts';
+import { get, useApp } from '../state.ts';
 
 export function Dialog({
   title,
@@ -44,7 +44,7 @@ export function OpeningCover() {
   useEffect(() => {
     if (!opening) return;
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape' && !get().passwordQuestion) stopOpening();
+      if (event.key === 'Escape' && !get().passwordQuestion) cancelOpening();
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
@@ -55,7 +55,7 @@ export function OpeningCover() {
     <div className="opening" role="status">
       <span className="opening-line" />
       <p>Opening {opening}</p>
-      <button className="quiet" onClick={stopOpening}>
+      <button className="quiet" onClick={cancelOpening}>
         Cancel
       </button>
     </div>
@@ -101,75 +101,6 @@ export function PasswordCard() {
         </button>
         <button className="primary" onClick={submit} disabled={!password}>
           Open
-        </button>
-      </div>
-    </Dialog>
-  );
-}
-
-/** With a long title the card would not fit into a low window. */
-const shorten = (title: string) => (title.length > 40 ? `${title.slice(0, 38).trimEnd()}…` : title);
-
-export function SwapCard() {
-  const question = useApp((state) => state.swapQuestion);
-  if (!question) return null;
-  const current = shorten(question.current);
-  return (
-    <Dialog title={`Open ${shorten(question.title)}?`} onClose={() => question.answer(null)}>
-      <p>
-        The room is reading {current} now.
-        {!question.canReadAlone &&
-          ' That PDF is on your device, so the others can’t read on without you.'}
-      </p>
-      <div className="question-choices">
-        {question.canReadAlone && (
-          <button className="primary" onClick={() => question.answer('alone')}>
-            Only for me
-          </button>
-        )}
-        {question.canShare && (
-          <button
-            className={question.canReadAlone ? 'quiet' : 'primary'}
-            onClick={() => question.answer('share')}
-          >
-            For everyone, instead of {current}
-          </button>
-        )}
-        {question.canAsk && (
-          <button
-            className={question.canReadAlone ? 'quiet' : 'primary'}
-            onClick={() => question.answer('ask')}
-          >
-            Ask to read it together
-          </button>
-        )}
-        <button className="plain" onClick={() => question.answer(null)}>
-          Cancel
-        </button>
-      </div>
-    </Dialog>
-  );
-}
-
-export function StopCard() {
-  const stop = useApp((state) => state.stopQuestion);
-  if (!stop) return null;
-  const close = () => set({ stopQuestion: null });
-  return (
-    <Dialog title="Stop the book for everyone?" onClose={close}>
-      <p>This PDF is on your device, so the others can’t read on without you.</p>
-      <div className="question-choices">
-        <button className="primary" onClick={close}>
-          Keep reading
-        </button>
-        <button
-          className="quiet"
-          onClick={() => {
-            close();
-            stop();
-          }}
-        >
-          Stop for everyone
         </button>
       </div>
     </Dialog>

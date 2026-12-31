@@ -31,7 +31,7 @@
   .reader {
     --bottom: 10px;
   }
-  .reader.with-turns {
+  .reader.with-control-bar {
     --bottom: 60px;
   }
   .top-bar h1 {
@@ -62,22 +62,19 @@
   }
 }
 
-/* Wide enough for the turn bar in the top bar. */
+/* Wide enough for the control bar in the top bar. */
 @media (max-height: 559px) and (min-width: 760px) {
-  .reader.with-turns {
+  .reader.with-control-bar {
     --bottom: 10px;
   }
   .top-bar {
     gap: 4px;
   }
-  .top-bar .turn-bar {
+  .top-bar .control-bar {
     width: 290px;
     min-height: 40px;
     padding: 0 3px 0 10px;
     border-radius: 11px;
-  }
-  .turn-more {
-    display: none;
   }
   .held-bar.at-top {
     top: 50px;
@@ -151,6 +148,9 @@
     margin: 0;
     font-size: 13px;
     line-height: 1.3;
+  }
+  .guest .home-note {
+    grid-column: 1 / -1;
   }
   .now-reading {
     margin: 0;

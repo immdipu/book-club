@@ -1,22 +1,22 @@
 import { FileUp, X } from 'lucide-react';
 import { type ReactNode, useEffect } from 'react';
-import { useShallow } from 'zustand/react/shallow';
 import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
 import { openFile, openFree, openSaved } from '../book/openBook.ts';
 import { removeFromShelf } from '../book/shelf.ts';
 import type { SavedBook } from '../book/storage.ts';
 import { loadPdfJs } from '../pdf/pdf.ts';
+import { isInsideRoom } from '../room/free4talk.ts';
 import { joinTable, startReading } from '../room/opening.ts';
-import { canJoin, otherReaders } from '../room/permissions.ts';
+import { isOwner, ownerOf } from '../room/permissions.ts';
 import { useApp } from '../state.ts';
-import { Avatar, inkOf } from '../ui/Profile.tsx';
+import { Avatar, inkOf, Name } from '../ui/Profile.tsx';
 
 export function Home() {
-  const library = useApp((state) => state.library);
-  const canKeepBooks = useApp((state) => state.canKeepBooks);
   const people = useApp((state) => state.people);
   const ink = useApp((state) => state.ink);
-  const isRoomReading = useApp((state) => canJoin(state) && otherReaders(state).length > 0);
+  const canOpen = useApp(isOwner);
+  // Free4Talk says who this is a moment after the app has started.
+  const isKnown = useApp((state) => state.me !== null) || !isInsideRoom;
 
   // Load pdf.js early, so a book opens fast. With others in the room it waits, because the pages they are reading
   // may still be loading.
@@ -27,7 +27,7 @@ export function Home() {
   }, [isAlone]);
 
   return (
-    <main className="home" style={{ ['--mine' as string]: inkOf(ink) }}>
+    <main className={canOpen ? 'home' : 'home guest'} style={{ ['--mine' as string]: inkOf(ink) }}>
       <section className="home-start">
         <div className="home-top">
           <span className="wordmark">Book Club</span>
@@ -38,66 +38,105 @@ export function Home() {
           </span>
         </div>
         <h1>
-          <span>Open a book,</span>
+          <span>{canOpen ? 'Open a book,' : 'Read a book'}</span>
           <br />
-          <span>read it together</span>
+          <span>{canOpen ? 'read it together' : 'together'}</span>
         </h1>
-        {isRoomReading && <NowReading />}
-        <OpenButton isFirst={!isRoomReading} />
-        <p className="home-note">
-          Everyone who opens Book Club here can read the whole PDF. Only share PDFs you’re allowed
-          to share.
-        </p>
-      </section>
-
-      <div className="shelves">
-        {library.length > 0 && (
-          <Shelf
-            title="Your books"
-            note={
-              canKeepBooks
-                ? 'Kept only in this browser. It may clear them if space runs low.'
-                : 'This browser can’t keep your books, pages and highlights.'
-            }
-          >
-            {library.map((book) => (
-              <SavedCover key={book.key} book={book} />
-            ))}
-          </Shelf>
+        {isKnown && canOpen && (
+          <>
+            <OpenButton />
+            <p className="home-note">
+              Everyone who opens Book Club here can read the whole PDF. Only share PDFs you’re
+              allowed to share.
+            </p>
+          </>
         )}
-        <Shelf title="Free books">
-          {freeBooks.map((book) => (
-            <button
-              key={book.id}
-              className="book"
-              onClick={() => void startReading((signal) => openFree(book.id, signal))}
-            >
-              <Cover src={freeBookCover(book.id)} title={book.title} coverColor={book.coverColor} />
-              <span className="book-title">{book.title}</span>
-              <span className="book-note">{book.level}</span>
-            </button>
+        {isKnown && !canOpen && <Waiting />}
+      </section>
+      {isKnown && canOpen && <Shelves />}
+    </main>
+  );
+}
+
+/** Only the owner opens books. For everyone else the book opens by itself. */
+function Waiting() {
+  const owner = useApp(ownerOf);
+  const book = useApp((state) => state.table?.book);
+  const isOpening = useApp((state) => state.opening !== null);
+  if (book && !isOpening) {
+    return (
+      <button className="now-reading" onClick={() => void joinTable()}>
+        <span className="now-reading-text">
+          <b>Read with the room</b>
+          <span>{book.title}</span>
+        </span>
+      </button>
+    );
+  }
+  return (
+    <>
+      <p className="choosing">
+        {owner && <Avatar id={owner} size={32} />}
+        <span>
+          {owner && <Name id={owner} width={150} />}
+          is choosing a book
+        </span>
+      </p>
+      <p className="home-note">
+        It opens here by itself. To read a PDF of your own, open Book Club yourself.
+      </p>
+    </>
+  );
+}
+
+function Shelves() {
+  const library = useApp((state) => state.library);
+  const canKeepBooks = useApp((state) => state.canKeepBooks);
+  return (
+    <div className="shelves">
+      {library.length > 0 && (
+        <Shelf
+          title="Your books"
+          note={
+            canKeepBooks
+              ? 'Kept only in this browser. It may clear them if space runs low.'
+              : 'This browser can’t keep your books, pages and highlights.'
+          }
+        >
+          {library.map((book) => (
+            <SavedCover key={book.key} book={book} />
           ))}
         </Shelf>
-      </div>
-    </main>
+      )}
+      <Shelf title="Free books">
+        {freeBooks.map((book) => (
+          <button
+            key={book.id}
+            className="book"
+            onClick={() => void startReading((signal) => openFree(book.id, signal))}
+          >
+            <Cover src={freeBookCover(book.id)} title={book.title} coverColor={book.coverColor} />
+            <span className="book-title">{book.title}</span>
+            <span className="book-note">{book.level}</span>
+          </button>
+        ))}
+      </Shelf>
+    </div>
   );
 }
 
 const pickerId = 'pick-pdf';
 
-function OpenButton({ isFirst }: { isFirst: boolean }) {
+function OpenButton() {
   return (
-    <button
-      className={isFirst ? 'primary big' : 'quiet big'}
-      onClick={() => document.getElementById(pickerId)?.click()}
-    >
+    <button className="primary big" onClick={() => document.getElementById(pickerId)?.click()}>
       <FileUp size={22} aria-hidden="true" />
       Open a PDF
     </button>
   );
 }
 
-/** Not part of Home, because the room may open a book while the file dialog is still open. */
+/** Not part of Home, because a dropped PDF can open while the file dialog is still open. */
 export function PdfPicker() {
   return (
     <input
@@ -111,24 +150,6 @@ export function PdfPicker() {
         if (file) void startReading((signal) => openFile(file, signal));
       }}
     />
-  );
-}
-
-function NowReading() {
-  const book = useApp((state) => state.table?.book);
-  const readers = useApp(useShallow(otherReaders));
-  return (
-    <button className="now-reading" onClick={() => void joinTable()}>
-      <span className="faces">
-        {readers.slice(0, 4).map((id) => (
-          <Avatar key={id} id={id} size={32} />
-        ))}
-      </span>
-      <span className="now-reading-text">
-        <b>Read with the room</b>
-        <span>{book?.title}</span>
-      </span>
-    </button>
   );
 }
 

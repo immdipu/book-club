@@ -6,7 +6,7 @@
   --top: 50px;
   --bottom: 46px;
 }
-.reader.with-turns {
+.reader.with-control-bar {
   --bottom: 96px;
 }
 .reader.view-text {
@@ -66,7 +66,7 @@
   min-height: 100%;
   place-items: center;
   padding: var(--top) 8px var(--bottom);
-  /* The page makes room when the turn bar appears. */
+  /* The page makes room when the control bar appears. */
   transition: padding-bottom 240ms var(--move);
   user-select: none;
   -webkit-user-select: none;

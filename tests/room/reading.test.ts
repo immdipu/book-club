@@ -3,27 +3,7 @@ import { describe, it } from 'node:test';
 import { newContext, picture, Room } from './helpers.ts';
 
 describe('reading a page', { concurrency: 5 }, () => {
-  it('keeps my own place when I join others on an earlier page', async () => {
-    const context = await newContext();
-    const alone = await Room.open('minh', '', context);
-    await alone.openFreeBook('minh', 'The Happy Prince');
-    await alone.press('minh', 'ArrowRight', 9);
-    await alone.waitForPage('minh', 10);
-    await alone.page.waitForTimeout(600);
-    await alone.finish();
-
-    const room = await Room.open('ana,minh', '', context);
-    await room.openFreeBook('ana', 'The Happy Prince');
-    await room.waitForPage('minh', 1);
-    await room.press('ana', 'ArrowRight', 2);
-    await room.waitForPage('minh', 3);
-    await room.of('minh').getByRole('button', { name: 'Back to the books' }).click();
-    await room.of('minh').locator('.book-slot').getByText('Page 10 of').waitFor();
-    await room.finish();
-    await context.close();
-  });
-
-  it('keeps my own place when the reader looks at the end for a moment', async () => {
+  it('keeps my own place in a book that I also read with others', async () => {
     const context = await newContext();
     const alone = await Room.open('minh', '', context);
     await alone.openFreeBook('minh', 'The Happy Prince');
@@ -41,9 +21,10 @@ describe('reading a page', { concurrency: 5 }, () => {
     await room.press('ana', 'Home');
     await room.waitForPage('minh', 1);
     await room.page.waitForTimeout(600);
-    await room.of('minh').getByRole('button', { name: 'Back to the books' }).click();
-    await room.of('minh').locator('.book-slot').getByText('Page 10 of').waitFor();
     await room.finish();
+    const later = await Room.open('minh', '', context);
+    await later.of('minh').locator('.book-slot').getByText('Page 10 of').waitFor();
+    await later.finish();
     await context.close();
   });
 
@@ -141,7 +122,7 @@ describe('reading a page', { concurrency: 5 }, () => {
     await room.page.mouse.click(box.x + box.width * 0.4, box.y + box.height * 0.4);
     const card = room.of('minh').locator('.word-card');
     await card.getByText('A tall stone post.').waitFor();
-    assert.equal(await card.getByRole('button', { name: 'Highlight for everyone' }).count(), 1);
+    assert.equal(await card.getByRole('button', { name: 'Highlight for everyone' }).count(), 0);
     await room.press('ana', 'ArrowRight');
     await room.waitForPage('minh', 5);
     assert.equal(await card.count(), 1);

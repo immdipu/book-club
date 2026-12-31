@@ -2,12 +2,12 @@ import { type CSSProperties, useEffect, useState } from 'react';
 import { openFile } from './book/openBook.ts';
 import { Home, PdfPicker } from './home/Home.tsx';
 import { Reader } from './reader/Reader.tsx';
-import { TurnBar } from './reader/TurnBar.tsx';
 import { startReading } from './room/opening.ts';
-import { useApp } from './state.ts';
+import { isOwner } from './room/permissions.ts';
+import { get, useApp } from './state.ts';
 import { Notice } from './ui/Notice.tsx';
 import { inkOf } from './ui/Profile.tsx';
-import { OpeningCover, PasswordCard, StopCard, SwapCard } from './ui/Dialogs.tsx';
+import { OpeningCover, PasswordCard } from './ui/Dialogs.tsx';
 
 export function App() {
   const hasBook = useApp((state) => state.book !== null);
@@ -26,14 +26,10 @@ export function App() {
       style={{ '--mine': inkOf(ink) } as CSSProperties}
     >
       {hasBook ? <Reader /> : <Home />}
-      {/* The host can be asked about another book while on the home screen. */}
-      {!hasBook && <TurnBar />}
       <PdfPicker />
       {isDropping && <div className="drop-here">Drop the PDF to open it</div>}
       <OpeningCover />
       <PasswordCard />
-      <SwapCard />
-      <StopCard />
       <Notice />
     </div>
   );
@@ -47,7 +43,7 @@ function useDroppedFiles() {
       if (!event.dataTransfer?.types.includes('Files')) return;
       event.preventDefault();
       clearTimeout(hideTimer);
-      setIsDropping(true);
+      setIsDropping(isOwner(get()));
       // "dragover" repeats while the file is over the app, and stops when it leaves.
       hideTimer = setTimeout(() => setIsDropping(false), 200);
     };

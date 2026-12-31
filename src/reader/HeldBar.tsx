@@ -4,6 +4,7 @@ import { pageText } from '../book/currentBook.ts';
 import { textBetween } from '../pdf/pageText.ts';
 import { addMark, showFinger } from '../room/highlights.ts';
 import type { Mood } from '../room/messages.ts';
+import { hasControl } from '../room/permissions.ts';
 import { get, set, useApp } from '../state.ts';
 import { canSpeak, speak, stopSpeaking } from '../voice/speech.ts';
 import { languageOf } from '../words/languages.ts';
@@ -13,6 +14,8 @@ import { moods } from './moods.ts';
 export function HeldBar() {
   const held = useApp((state) => state.held);
   const isDone = held?.done ?? false;
+  // Reactions are for the others to see, and a second voice would talk over the one of the room.
+  const isForEveryone = useApp(hasControl);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const isLow = useMemo(() => held !== null && isDone && isLowOnScreen(held.to), [held, isDone]);
 
@@ -61,7 +64,7 @@ export function HeldBar() {
           Keep<span className="held-more"> highlight</span>
         </span>
       </button>
-      {canSpeak() && (
+      {isForEveryone && canSpeak() && (
         <button
           aria-label={isSpeaking ? 'Stop' : 'Hear it'}
           aria-pressed={isSpeaking}
@@ -75,17 +78,18 @@ export function HeldBar() {
           <span className="held-more">{isSpeaking ? 'Stop' : 'Hear it'}</span>
         </button>
       )}
-      {moods.map(({ mood, emoji, name }) => (
-        <button
-          key={mood}
-          className="held-mood"
-          aria-label={name}
-          title={name}
-          onClick={() => keep(mood)}
-        >
-          {emoji}
-        </button>
-      ))}
+      {isForEveryone &&
+        moods.map(({ mood, emoji, name }) => (
+          <button
+            key={mood}
+            className="held-mood"
+            aria-label={name}
+            title={name}
+            onClick={() => keep(mood)}
+          >
+            {emoji}
+          </button>
+        ))}
       <button
         aria-label="Remove"
         onClick={() => {

@@ -9,9 +9,10 @@ everyone sees the same page, on a phone or a laptop.
 
 ## Features
 
-- **Follow the reader.** One person has the turn and turns the pages. The others follow, or look
-  around on their own and jump back.
-- **Highlight and react.** Point at a line and everyone sees it.
+- **Read along.** The person who opened the app turns the pages. The others follow, or look around on
+  their own and jump back.
+- **Share control.** Give control to anyone in the room, and take it back at any time.
+- **Highlight.** With control, everyone sees your highlights. Without it, only you do.
 - **Tap a word** to see what it means, hear it, or translate it.
 - **Listen together.** The app reads the book aloud and marks the sentence it is on.
 - **Word quiz.** A sentence from the book with a missing word. Everyone picks from four answers.
@@ -53,23 +54,22 @@ Free4Talk passes messages between the people in a room, and each device does its
 - **Free books are not sent at all.** Every device loads them from the app.
 - **Reading aloud and the quiz send positions, not sound or text.** A message says "page 3, words 40
   to 52", and each device finds those words in its own copy.
-- **When two people do something at the same time,** every device picks the same winner by the same
-  rules.
+- **When two people turn the page at the same time,** every device picks the same page by the same
+  rule.
 
 ### Who can do what
 
-Free4Talk rooms are open to strangers. Anyone can join in, but nobody can take over.
+Free4Talk rooms are open to strangers, so only the owner has control at first. The owner is the
+person who opened Book Club in the room. They can give control to others, and others can ask for it.
 
-|                                          | Host           | Reader  | Others  |
-| ---------------------------------------- | -------------- | ------- | ------- |
-| Follow, look around, highlight, react    | yes            | yes     | yes     |
-| Turn the page for everyone               | takes the turn | yes     | can ask |
-| Start listening or a quiz for everyone   | takes the turn | yes     | no      |
-| Open another book or close this one      | yes            | can ask | can ask |
-| Block someone, remove others' highlights | yes            | no      | no      |
+|                                            | View     | Control      | Owner        |
+| ------------------------------------------ | -------- | ------------ | ------------ |
+| Look around, tap a word, answer the quiz   | yes      | yes          | yes          |
+| Highlight                                  | only you | for everyone | for everyone |
+| Turn the page, start listening or the quiz | no       | for everyone | for everyone |
+| Open or close the book, give control       | no       | no           | yes          |
 
-The host is the person who opened Book Club in the room. If they leave, it is the person who opened
-the book, and after that the reader.
+The room reads one book at a time, and it closes when the owner leaves.
 
 People can change the code on their own device, so every device checks each message it gets and
 ignores what the sender is not allowed to do. The rules are in `src/room/permissions.ts`.
@@ -94,7 +94,7 @@ is sent) and the voice from Hugging Face.
 src/
   book/     opening, saving and closing books
   pdf/      reading text, lines and words from a PDF
-  room/     messages between people, turns and permissions
+  room/     messages between people, and who has control
   reader/   the reading screen
   voice/    reading aloud
   quiz/     the word quiz

@@ -1,6 +1,7 @@
 import { ArrowLeft, List } from 'lucide-react';
 import type { ReactNode } from 'react';
-import { leaveBook } from '../room/leaving.ts';
+import { leaveBook } from '../room/opening.ts';
+import { isOwner } from '../room/permissions.ts';
 import { set, type Sheet, useApp } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { phoneFrame, useMedia } from '../ui/useMedia.ts';
@@ -13,14 +14,17 @@ export function TopBar({ children }: { children: ReactNode }) {
   const title = useApp((state) => state.book?.title);
   const people = useApp((state) => state.people);
   const me = useApp((state) => state.me);
+  const canClose = useApp(isOwner);
   const others = people.filter((person) => person.id !== me?.id);
   const maxFaces = useMedia(phoneFrame) ? 1 : 3;
 
   return (
     <header className="top-bar">
-      <button className="icon" aria-label="Back to the books" onClick={leaveBook}>
-        <ArrowLeft size={19} aria-hidden="true" />
-      </button>
+      {canClose && (
+        <button className="icon" aria-label="Back to the books" onClick={leaveBook}>
+          <ArrowLeft size={19} aria-hidden="true" />
+        </button>
+      )}
       <h1 dir="auto">{title}</h1>
       {children}
       <VoiceButton />

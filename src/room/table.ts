@@ -1,22 +1,8 @@
-import { get, set, type State } from '../state.ts';
+import { get, set } from '../state.ts';
 import { sendToRoom } from './free4talk.ts';
-import {
-  type Blocked,
-  maxTitleLength,
-  type Message,
-  type Presence,
-  type QuizNews,
-  type Table,
-  type Voice,
-} from './messages.ts';
-import { isHandUp, isOffering, isSelfBlocked } from './permissions.ts';
+import type { Message, Presence, QuizNews, Table, Voice } from './messages.ts';
 
 export const newId = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
-
-/** Used until Free4Talk has sent the real id. */
-export const temporaryId = 'me';
-
-export const myId = () => get().me?.id ?? temporaryId;
 
 export const otherIds = () => {
   const { me, people } = get();
@@ -27,18 +13,15 @@ export const broadcast = (message: Message, protocol: 'TCP' | 'UDP' = 'TCP') =>
   sendToRoom(otherIds(), message, protocol);
 
 export function getPresence(): Presence {
-  const state = get();
-  const { together, table, page, following, minimized, ink } = state;
+  const { book, table, page, following, wantsControl, minimized, ink } = get();
   return {
-    book: together ? (table?.book?.id ?? null) : null,
+    book: book ? (table?.book?.id ?? null) : null,
     page,
     following,
-    handUp: isHandUp(state),
-    offer: isOffering(state) ? state.book!.title.slice(0, maxTitleLength) : null,
+    wantsControl,
     away: minimized,
     ink,
-    turn: table?.turn ?? 0,
-    reader: table?.reader ?? null,
+    version: table?.version ?? 0,
   };
 }
 
@@ -53,80 +36,40 @@ export function sendPresence() {
   broadcast({ type: 'here', here });
 }
 
-/** Who was blocked before Free4Talk restarted the app. Used until a table arrives. */
-let restoredBlocked: Blocked = {};
-
-export function restoreBlocked(blocked: Blocked) {
-  restoredBlocked = blocked;
-}
-
-export const getBlocked = (table: Table | null): Blocked => table?.blocked ?? restoredBlocked;
-
-type LastTurn = {
-  /** Two people can make a change at the same moment, so some rules need the state before the turn. */
-  stateBefore: State;
-  startedAt: number;
-  by: string | null;
-};
-
-let lastTurn: LastTurn = { stateBefore: get(), startedAt: 0, by: null };
-
-export const getLastTurn = () => lastTurn;
-
-export function startTurn(by: string) {
-  lastTurn = { stateBefore: get(), startedAt: performance.now(), by };
-}
-
-/** No real room gets this far. A higher number comes from someone who wants to block all further turns. */
-export const maxRealTurn = 1e14;
-
+/** Changes the table for everyone. Only the owner's app does this. */
 export function setTable(change: Partial<Table>) {
-  if (isSelfBlocked(get())) return;
-  startTurn(myId());
-  const { table, page } = get();
-  const current: Table = table ?? {
-    turn: 0,
+  const { table } = get();
+  const next: Table = {
     book: null,
-    holder: myId(),
-    reader: myId(),
-    page,
-    blocked: getBlocked(null),
+    control: [],
+    place: { page: 0, number: 0 },
+    ...table,
+    ...change,
+    // With the time in it, the number also goes up when the owner's app has started again.
+    version: Math.max(Date.now(), (table?.version ?? 0) + 1),
   };
-  // Opening or closing a book beats passing the turn at the same moment.
-  const step = change.book === undefined ? 1 : 2;
-  let turn = current.turn + step;
-  // Continue far away from a spoiled number. The others see the big jump and take the host's table.
-  if (turn > maxRealTurn) turn = Math.floor(Math.random() * 1e13);
-  const next: Table = { ...current, ...change, turn };
   set({ table: next });
   broadcast({ type: 'table', table: next });
 }
 
-const sentTables = new Map<string, { turn: number; at: number }>();
+const sentTables = new Map<string, { version: number; at: number }>();
 
+/** A newcomer sends several messages in a row, and a table with many chapters is big, so it goes out once. */
 export function sendTable(to: string) {
   const { table } = get();
   if (!table) return;
-  sentTables.set(to, { turn: table.turn, at: performance.now() });
+  const sent = sentTables.get(to);
+  if (sent?.version === table.version && performance.now() - sent.at < 1000) return;
+  sentTables.set(to, { version: table.version, at: performance.now() });
   sendToRoom([to], { type: 'table', table });
 }
 
-/** A newcomer sends several messages in a row, and a table with many chapters is big. */
-export function sendTableOnce(to: string) {
-  const sent = sentTables.get(to);
-  const wasJustSent =
-    sent !== undefined && sent.turn === get().table?.turn && performance.now() - sent.at < 1000;
-  if (!wasJustSent) sendTable(to);
-}
-
-/** The others accept this only from the person who has the turn. */
 export function sendVoice(voice: Voice | null) {
-  const { together, table } = get();
-  if (together && table?.book) broadcast({ type: 'voice', book: table.book.id, voice });
+  const { table } = get();
+  if (table?.book) broadcast({ type: 'voice', book: table.book.id, voice });
 }
 
 export function sendQuiz(news: QuizNews, to = otherIds()) {
-  const { together, table } = get();
-  if (!together || !table?.book || isSelfBlocked(get())) return;
-  sendToRoom(to, { ...news, book: table.book.id });
+  const { table } = get();
+  if (table?.book) sendToRoom(to, { ...news, book: table.book.id });
 }

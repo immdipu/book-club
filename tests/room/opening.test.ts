@@ -1,7 +1,6 @@
 import assert from 'node:assert/strict';
-import { join } from 'node:path';
 import { describe, it } from 'node:test';
-import { newContext, pdfs, picture, Room } from './helpers.ts';
+import { newContext, picture, Room } from './helpers.ts';
 
 describe('opening books', { concurrency: 5 }, () => {
   it('keeps a PDF on the device and comes back to the same page', async () => {
@@ -41,7 +40,7 @@ describe('opening books', { concurrency: 5 }, () => {
       Math.max(...sent.map((message) => message.size)) < 64_000,
       'every message stays small',
     );
-    const allowed = ['hello', 'here', 'table', 'want', 'text', 'picture'];
+    const allowed = ['hello', 'here', 'table', 'page', 'want', 'text', 'picture'];
     assert.deepEqual(
       [...kinds].filter((kind) => !allowed.includes(kind)),
       [],
@@ -112,107 +111,15 @@ describe('opening books', { concurrency: 5 }, () => {
     await room.finish();
   });
 
-  it('asks before a private PDF closes for everyone', async () => {
-    const room = await Room.open('ana,minh');
-    await room.openFile('ana', 'two-columns.pdf');
-    await room.of('minh').locator(picture).waitFor();
-    await room.of('ana').getByRole('button', { name: 'Back to the books' }).click();
-    await room.of('ana').getByRole('button', { name: 'Keep reading' }).click();
-    await room.waitForPage('ana', 1);
-    await room.waitForPage('minh', 1);
-    await room.clickInPeople('ana', 'Read alone');
-    await room.of('ana').getByRole('button', { name: 'Stop for everyone' }).click();
-    await room.of('minh').getByText('closed the book').waitFor();
-    await room.of('minh').getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
-    await room.waitForPage('ana', 1);
-    await room.finish();
-  });
-
-  it('lets the owner of the room close a book that a guest opened', async () => {
-    const room = await Room.open('ana,minh,yusuf');
-    await room.openFile('minh', 'two-columns.pdf');
-    await room.of('ana').locator(picture).waitFor();
-    await room.of('yusuf').locator(picture).waitFor();
-    await room.openPeople('yusuf');
-    assert.equal(
-      await room.of('yusuf').getByRole('button', { name: 'Close for everyone' }).count(),
-      0,
-    );
-    await room.openFile('yusuf', 'languages.pdf');
-    await room.of('yusuf').getByText('The room is reading').waitFor();
-    await room.clickInPeople('ana', 'Close for everyone');
-    await room.of('yusuf').getByText('closed the book.').waitFor();
-    assert.equal(
-      await room.of('yusuf').getByText('The room is reading').count(),
-      0,
-      'nothing is left to ask',
-    );
-    for (const id of ['ana', 'yusuf'])
-      await room.of(id).getByRole('heading', { name: 'Open a book, read it together' }).waitFor();
-    await room.of('minh').getByText('stopped reading together. You can go on alone.').waitFor();
-    await room.page.waitForTimeout(500);
-    await room.waitForPage('minh', 1);
-    assert.equal(await room.of('ana').locator('.rail').count(), 0, 'it stays closed');
-    await room.finish();
-  });
-
-  it('asks before a second book replaces the first', async () => {
-    const room = await Room.open('ana,minh');
-    await room.openFreeBook('ana', 'The Happy Prince');
-    await room.waitForPage('minh', 1);
-    await room.of('minh').getByRole('button', { name: 'Back to the books' }).click();
-    await room.of('minh').getByRole('button', { name: 'Aesop’s Fables' }).click();
-    await room.of('minh').getByText('The room is reading The Happy Prince').waitFor();
-    assert.equal(
-      await room.of('minh').getByText('For everyone').count(),
-      0,
-      'a listener cannot take the book away',
-    );
-    await room.of('minh').getByRole('button', { name: 'Only for me' }).click();
-    await room.waitForPage('minh', 1);
-    await room.press('minh', 'ArrowRight');
-    await room.waitForPage('minh', 2);
-    await room.waitForPage('ana', 1);
-    await room.finish();
-  });
-
-  it('asks about a PDF that was still being picked when the room opened a book', async () => {
-    const room = await Room.open('ana,minh');
-    const picking = room.page.waitForEvent('filechooser');
-    await room.of('minh').getByRole('button', { name: 'Open a PDF' }).click();
-    const fileWindow = await picking;
-    await room.openFreeBook('ana', 'The Happy Prince');
-    await room.waitForPage('minh', 1);
-    await fileWindow.setFiles(join(pdfs, 'two-columns.pdf'));
-    await room.of('minh').getByText('The room is reading The Happy Prince').waitFor();
-    await room.finish();
-  });
-
-  it('does not offer to read alone while the others need my PDF', async () => {
-    const room = await Room.open('ana,minh');
-    await room.openFile('ana', 'two-columns.pdf');
-    await room.of('minh').locator(picture).waitFor();
-    await room.dropFile('ana', 'languages.pdf');
-    await room.of('ana').getByText('the others can’t read on without you').waitFor();
-    assert.equal(await room.of('ana').getByRole('button', { name: 'Only for me' }).count(), 0);
-    await room.of('ana').getByRole('button', { name: 'Cancel' }).click();
-    await room.press('ana', 'ArrowRight');
-    await room.waitForPage('minh', 2);
-    await room.of('minh').locator(picture).waitFor();
-    await room.finish();
-  });
-
   it('shows the new PDF when one takes the place of another on the same page number', async () => {
     const room = await Room.open('ana,minh');
     await room.openFile('ana', 'two-columns.pdf');
     await room.of('minh').locator(picture).waitFor();
     await room.of('ana').getByRole('button', { name: 'Back to the books' }).click();
-    await room.of('ana').getByRole('button', { name: 'Stop for everyone' }).click();
     await room.openFile('ana', 'languages.pdf');
     await room.of('minh').locator(picture).waitFor();
     // Once more, straight from one PDF to the next.
     await room.replaceBook('ana', 'arabic.pdf');
-    await room.of('minh').getByText('opened another book.').waitFor();
     await room.waitForTitle('minh', await room.title('ana'));
     await room.of('minh').locator(picture).waitFor();
     await room.finish();
@@ -228,75 +135,6 @@ describe('opening books', { concurrency: 5 }, () => {
       await room.waitForTitle(id, await room.title('ana'));
       await room.of(id).locator(picture).waitFor();
     }
-    await room.finish();
-  });
-
-  it('goes along to the next book when the one before was closed on the way', async () => {
-    const room = await Room.open('ana,minh');
-    await room.openFreeBook('ana', 'The Happy Prince');
-    await room.of('ana').locator('.turn-bar').waitFor();
-    const back = room.of('ana').getByRole('button', { name: 'Back to the books' });
-    await back.click();
-    await room.of('ana').getByRole('button', { name: 'Aesop’s Fables' }).first().click();
-    const share = room.of('ana').getByRole('button', { name: 'For everyone' });
-    await share.waitFor();
-    // Ana has the book already. It takes long to load for Minh, so she can close it before he has it.
-    await room.slowDownBooks(8000);
-    await share.click();
-    await room.waitForTitle('ana', 'Aesop');
-    await room.of('minh').getByText('Opening Aesop').waitFor();
-    await back.click();
-    await room.of('minh').getByText('closed the book').waitFor();
-    await room.page.unroute('**/books/*.pdf');
-    await room.openFreeBook('ana', 'The Gift of the Magi');
-    await room.waitForTitle('minh', 'The Gift of the Magi');
-    await room.finish();
-  });
-
-  it('never sends a private PDF again once its owner has stopped it', async () => {
-    const room = await Room.open('ana,minh,yusuf');
-    const table = await room.watchTable();
-    await room.openFile('ana', 'two-columns.pdf');
-    await room.of('minh').locator(picture).waitFor();
-    const shared = await table();
-    await room.of('ana').getByRole('button', { name: 'Back to the books' }).click();
-    await room.of('ana').getByRole('button', { name: 'Stop for everyone' }).click();
-    await room.of('minh').getByText('closed the book').waitFor();
-    const before = (await room.sentMessages()).length;
-    const again = {
-      ...shared,
-      turn: 50,
-      holder: 'nobody',
-      reader: 'nobody',
-      book: { ...shared.book, id: 'again' },
-    };
-    await room.sendAs('yusuf', 'ana|minh', { type: 'table', table: again });
-    await room.page.waitForTimeout(2000);
-    const pieces = (await room.sentMessages())
-      .slice(before)
-      .filter(({ from, type }) => from === 'ana' && /text|picture/.test(type));
-    assert.equal(pieces.length, 0);
-    await room.finish();
-  });
-
-  it('says in a low window that a page never came, when the owner of the PDF has left', async () => {
-    const room = await Room.open('ana,minh');
-    await room.resizeFrame('minh', { height: 330 });
-    await room.openFile('ana', 'two-columns.pdf');
-    const minh = room.of('minh');
-    await minh.locator(picture).waitFor();
-    await room.leave('ana');
-    await minh.getByText('owner left with the book').waitFor();
-    await room.press('minh', 'ArrowRight', 4);
-    const words = minh.locator('.panel:not([inert]) .page-gone');
-    await words.waitFor();
-    await room.page.waitForTimeout(500);
-    const bottom = await words.evaluate((element) => {
-      const range = document.createRange();
-      range.selectNodeContents(element);
-      return range.getBoundingClientRect().bottom;
-    });
-    assert.ok(bottom < 260, `the words end at ${bottom}`);
     await room.finish();
   });
 });

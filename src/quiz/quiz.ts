@@ -1,20 +1,12 @@
-// The word quiz: everyone gets the same sentence with a gap at the same moment. Whoever has the turn asks the questions
+// The word quiz: everyone gets the same sentence with a gap at the same moment. Whoever started it asks the questions
 // and counts. Only positions in the book are sent, so nobody can put other text on the screens of the others.
 import { pageText } from '../book/currentBook.ts';
 import type { SavedWord } from '../book/storage.ts';
 import type { PageText } from '../pdf/pageText.ts';
 import type { Question, Quiz, QuizNews, Spot } from '../room/messages.ts';
-import {
-  isBlocked,
-  isHost,
-  isMyTurn,
-  isSelfBlocked,
-  otherReaders,
-  readerOf,
-} from '../room/permissions.ts';
+import { hasControl, isInRoom, otherReaders } from '../room/permissions.ts';
 import { setQuizReceiver } from '../room/receive.ts';
 import { sendQuiz } from '../room/table.ts';
-import { takeTurn } from '../room/turns.ts';
 import { get, type OpenBook, set, showNotice, type State, useApp } from '../state.ts';
 import { stopVoice } from '../voice/listening.ts';
 import { coreOf, findWord, makeQuestion, questionsOn, shuffled } from './questions.ts';
@@ -23,25 +15,22 @@ const questionCount = 5;
 /** Enough to read the sentence twice in a language that one is still learning. */
 export const questionTime = 30_000;
 
-const isAlone = (state: State) => !state.together || otherReaders(state).length === 0;
-
-/** The host can take the turn at any time, so they can also start a quiz at any time. */
-export const canStartQuiz = (state: State) =>
-  state.book !== null && (isAlone(state) || isMyTurn(state) || isHost(state));
+/** Everyone can answer, but only someone with control starts a quiz, and only one at a time. */
+export function canStartQuiz(state: State): boolean {
+  const { book, quiz, isLeadingQuiz } = state;
+  return book !== null && hasControl(state) && (!quiz || quiz.isOver || isLeadingQuiz);
+}
 
 /** Outside a room there is no id, so any fixed name will do. */
 export const playerId = ({ me }: Pick<State, 'me'>) => me?.id ?? 'me';
 
 /** Everyone who can answer right now. */
 export function playersOf(state: State): string[] {
-  const others = otherReaders(state).filter(
-    (id) => !isBlocked(state, id) && !state.others[id].away,
-  );
-  return [playerId(state), ...(state.together ? others : [])];
+  return [playerId(state), ...otherReaders(state).filter((id) => !state.others[id].away)];
 }
 
 export const isQuizOpen = (state: State) =>
-  state.quiz !== null && state.quiz.id !== state.closedQuizId && !isSelfBlocked(state);
+  state.quiz !== null && state.quiz.id !== state.closedQuizId;
 
 const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time));
 
@@ -70,7 +59,7 @@ async function findQuestions(book: OpenBook): Promise<Question[]> {
   const { page, words } = get();
   const ownSpots = await lookedUpSpots(book, words);
   receivedSpots = [];
-  if (!isAlone(get())) {
+  if (otherReaders(get()).length > 0) {
     sendQuiz({ type: 'lookedUp', words: null });
     await wait(700);
   }
@@ -105,6 +94,8 @@ async function findQuestions(book: OpenBook): Promise<Question[]> {
 }
 
 let questions: Question[] = [];
+/** Who asks the questions, when it is somebody else. */
+let leader = '';
 let revealTimer: ReturnType<typeof setTimeout> | undefined;
 /** Everyone has answered, and the right word is about to be shown. */
 let isRevealing = false;
@@ -113,7 +104,6 @@ let isPreparing = false;
 export async function startQuiz() {
   const { book } = get();
   if (!book || !canStartQuiz(get()) || isPreparing) return;
-  if (!isAlone(get()) && !isMyTurn(get())) takeTurn();
   stopVoice();
   set({ sheet: null, held: null, openWord: null });
   isPreparing = true;
@@ -253,12 +243,15 @@ export function answer(choice: number) {
 async function receive(from: string, news: QuizNews) {
   const state = get();
   const { quiz, answered, book, words } = state;
-  const isReader = from === readerOf(state);
   switch (news.type) {
     case 'quiz': {
       // The result stays on the screen after the quiz has ended.
       const isEndAfterResult = news.quiz === null && quiz?.isOver;
-      if (isReader && !isEndAfterResult) takeQuiz(news.quiz);
+      const isBusy = quiz && !quiz.isOver && (state.isLeadingQuiz || leader !== from);
+      if (!hasControl(state, from) || isEndAfterResult || isBusy) return;
+      leader = from;
+      set({ isLeadingQuiz: false });
+      takeQuiz(news.quiz);
       return;
     }
     case 'choice':
@@ -272,7 +265,7 @@ async function receive(from: string, news: QuizNews) {
         if (otherReaders(state).includes(from)) receivedSpots?.push(...news.words);
         return;
       }
-      if (!isReader || !book || performance.now() - spotsSentAt < 3000) return;
+      if (!hasControl(state, from) || !book || performance.now() - spotsSentAt < 3000) return;
       spotsSentAt = performance.now();
       sendQuiz({ type: 'lookedUp', words: await lookedUpSpots(book, words) }, [from]);
   }
@@ -292,7 +285,7 @@ export function startQuizzing() {
     if (!state.quiz) return;
     const hasChangedBook = state.book !== before.book;
     if (state.isLeadingQuiz) {
-      if (hasChangedBook || !(isAlone(state) || isMyTurn(state))) {
+      if (hasChangedBook || !hasControl(state)) {
         closeQuiz();
       } else if (state.others !== before.others || state.people !== before.people) {
         // The last person without an answer may have left.
@@ -300,9 +293,9 @@ export function startQuizzing() {
       }
       return;
     }
-    const hasLostReader =
-      !state.together || (readerOf(state) !== readerOf(before) && !state.quiz.isOver);
+    const isLeaderGone = !isInRoom(state, leader) || !hasControl(state, leader);
     // If before.isLeadingQuiz is set, closeQuiz() is running and removes the quiz itself.
-    if (!before.isLeadingQuiz && (hasChangedBook || hasLostReader)) takeQuiz(null);
+    if (before.isLeadingQuiz) return;
+    if (hasChangedBook || (isLeaderGone && !state.quiz.isOver)) takeQuiz(null);
   });
 }

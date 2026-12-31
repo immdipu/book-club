@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { isReadable, letterSize, type PageText } from '../pdf/pageText.ts';
 import { QuizTip } from '../quiz/QuizCard.tsx';
 import { canStartQuiz } from '../quiz/quiz.ts';
-import { isMyTurn, otherReaders } from '../room/permissions.ts';
+import { hasControl, otherReaders } from '../room/permissions.ts';
 import { readSetting, saveSetting } from '../settings.ts';
 import { changeLook, useApp } from '../state.ts';
 import { canStartVoice } from '../voice/listening.ts';
@@ -27,8 +27,9 @@ export function Hint() {
     (state) =>
       state.sheet !== null || state.notice !== null || state.voice !== null || state.quiz !== null,
   );
-  const isTogether = useApp((state) => state.together && otherReaders(state).length > 0);
-  const isLed = useApp((state) => state.following && !isMyTurn(state)) && isTogether;
+  const isTogether = useApp((state) => otherReaders(state).length > 0);
+  const isInControl = useApp(hasControl);
+  const isLed = useApp((state) => state.following) && !isInControl;
   const canListen = useApp(canStartVoice) && canSpeak();
   const isListening = useApp((state) => state.isLeadingVoice);
   const text = usePageText(book, page);
@@ -43,7 +44,7 @@ export function Hint() {
   const canPlay = useApp((state) => canStartQuiz(state) && state.quiz === null);
 
   const isTouch = matchMedia('(pointer: coarse)').matches;
-  // The first tip is about swiping. With a mouse there are arrows beside the page, and people who follow a reader
+  // The first tip is about swiping. With a mouse there are arrows beside the page, and people who follow
   // would only swipe away from the others.
   const step = seen === 0 && (!isTouch || isLed) ? 1 : seen;
   const finish = (tip: number) => {
@@ -74,10 +75,12 @@ export function Hint() {
 
   const hasWords = text !== null && text.words.length > 20;
   if (step > 3 || (step === 3 && !canListen) || (step > 0 && !hasWords)) return null;
+  let whoSeesIt = '';
+  if (isTogether) whoSeesIt = isInControl ? 'Everyone sees it' : 'Only you see it';
   const tips = [
     'Swipe to turn the page',
     `${isTouch ? 'Tap' : 'Click'} any word to see what it means`,
-    `${isTouch ? 'Hold a word and slide' : 'Drag over words'} to highlight or react${isTogether ? '. Everyone sees it' : ''}`,
+    `${isTouch ? 'Hold a word and slide' : 'Drag over words'} to highlight. ${whoSeesIt}`,
     <span key="listen">
       {isTouch ? 'Tap' : 'Click'} <Headphones size={16} aria-label="Listen together" /> and the app
       reads aloud{isTogether && ' to everyone'}

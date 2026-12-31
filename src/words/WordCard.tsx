@@ -5,7 +5,7 @@ import { isCutByLineEnd, type PageText, textBetween, wholeWord } from '../pdf/pa
 import { emojiOf } from '../reader/moods.ts';
 import { usePageText } from '../reader/page/usePageText.ts';
 import { addMark, removeMark, showFinger } from '../room/highlights.ts';
-import { isSelfBlocked } from '../room/permissions.ts';
+import { hasControl } from '../room/permissions.ts';
 import { get, type OpenBook, set, useApp } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { lowFrame, useMedia } from '../ui/useMedia.ts';
@@ -126,7 +126,7 @@ function WordMeaning({
   text: PageText;
 }) {
   const [answer, setAnswer] = useState<Answer>(null);
-  const hasCompany = useApp((state) => state.together && state.people.length > 1);
+  const hasCompany = useApp((state) => state.people.length > 1);
   const bookLanguage = languageOf(
     word,
     text.words.map((other) => other.text),
@@ -273,9 +273,8 @@ function HighlightButton({
 }) {
   const me = useApp((state) => state.me);
   const people = useApp((state) => state.people);
-  const together = useApp((state) => state.together);
   const marks = useApp((state) => state.marks);
-  const isStopped = useApp(isSelfBlocked);
+  const isForEveryone = useApp((state) => state.people.length > 1 && hasControl(state));
   const marksHere = marks.filter(
     (mark) => mark.page === page && index >= mark.from && index <= mark.to,
   );
@@ -286,7 +285,7 @@ function HighlightButton({
 
   if (ownMark) {
     const remove = () => {
-      removeMark(ownMark.id);
+      removeMark(ownMark);
       set({ openWord: null });
     };
     const label = ownMark.mood ? `Remove ${emojiOf(ownMark.mood)}` : 'Remove highlight';
@@ -322,8 +321,7 @@ function HighlightButton({
     // This puts the person's face beside the words, so the others see who highlighted them.
     showFinger({ page, from: index, to, done: true });
   };
-  const label =
-    together && people.length > 1 && !isStopped ? 'Highlight for everyone' : 'Highlight';
+  const label = isForEveryone ? 'Highlight for everyone' : 'Highlight';
   if (isSmall) {
     return (
       <button className="icon" aria-label={label} onClick={highlight}>

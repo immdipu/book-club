@@ -1,31 +1,17 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { mainChapters, newerTable, type Table } from '../../src/room/messages.ts';
-import { table } from './tables.ts';
+import { mainChapters, newerPage } from '../../src/room/messages.ts';
 
-test('everyone ends up with the same table, whatever order it arrives in', () => {
-  const tables = [
-    table(1, 'ana'),
-    table(1, 'minh'),
-    table(2, 'minh', 'ana'),
-    table(2, 'ana', 'minh'),
+test('everyone ends up on the same page, whatever order the page turns arrive in', () => {
+  const places = [
+    { page: 7, number: 1 },
+    { page: 3, number: 2 },
+    { page: 5, number: 2 },
   ];
-  const results = new Set<string>();
-  for (let first = 0; first < tables.length; first += 1) {
-    const order = [...tables.slice(first), ...tables.slice(0, first)];
-    for (const list of [order, [...order].reverse()]) {
-      const result = list.reduce<Table | null>((table, next) => newerTable(table, next), null);
-      results.add(JSON.stringify(result));
-    }
+  const [first, second, third] = places;
+  for (const order of [places, [third, second, first], [second, third, first]]) {
+    assert.deepEqual(order.reduce(newerPage), third);
   }
-  assert.equal(results.size, 1);
-  const [zoe, ana] = [table(6, 'zoe'), table(6, 'ana')];
-  assert.equal(
-    newerTable(zoe, ana, 'zoe'),
-    zoe,
-    'with the same turn the owner of the room comes first',
-  );
-  assert.equal(newerTable(ana, zoe, 'zoe'), zoe);
 });
 
 test('a long list of chapters is cut to the main ones', () => {

@@ -61,7 +61,7 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
           words,
         );
 
-    // Without the turn nobody can start the voice, not even with a forged message.
+    // Without control nobody can start the voice, not even with a forged message.
     assert.equal(await room.of('minh').getByRole('button', { name: 'Listen together' }).count(), 0);
     const table = await room.watchTable();
     await room.press('ana', 'ArrowLeft');
@@ -77,7 +77,6 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
     // The human voice is a large download, so the app asks first.
     await room.of('ana').getByRole('button', { name: 'Use the simple voice' }).click();
     await room.of('minh').getByRole('button', { name: 'Tap to hear the book' }).click();
-    await room.of('minh').getByRole('button', { name: 'No, keep the simple voice' }).click();
     await waitForWords('ana', 'High above the city');
     await waitForWords('minh', 'gilded all over');
     await room.of('minh').locator('.panel:not([inert]) .spoken').first().waitFor();
@@ -90,6 +89,24 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
 
     await room.of('ana').getByRole('button', { name: 'Stop listening' }).click();
     await room.of('minh').locator('.spoken').first().waitFor({ state: 'detached' });
+    await room.finish();
+  });
+
+  it('tells people who join that the room is listening, and offers them the voice', async () => {
+    const room = await Room.open('ana,minh');
+    const table = await room.watchTable();
+    await room.openFreeBook('ana', 'The Happy Prince');
+    await room.waitForPage('minh', 1);
+    const voice = { page: 0, from: 0, to: 2, speed: 1, speaker: 'woman' };
+    await room.sendAs('ana', 'minh', { type: 'voice', book: (await table()).book.id, voice });
+    const minh = room.of('minh');
+    await minh.getByText('The room is listening to the book').waitFor();
+    assert.equal(await minh.getByRole('button', { name: 'Tap to hear the book' }).count(), 0);
+    await minh.getByRole('button', { name: 'Not now' }).click();
+    await minh.getByText('The room is listening').waitFor({ state: 'detached' });
+    // The speaker button brings it back.
+    await minh.getByRole('button', { name: 'Turn the voice on' }).click();
+    await minh.getByRole('button', { name: 'Get the voice, 70 MB' }).waitFor();
     await room.finish();
   });
 
@@ -136,7 +153,7 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
           return { quiz, book: table?.book?.id };
         });
 
-      // Without the turn nobody can start a quiz, not even with a forged message.
+      // Without control nobody can start a quiz, not even with a forged message.
       await room.of('minh').getByRole('button', { name: 'Contents' }).click();
       await room.settle('minh');
       await room.of('minh').getByRole('button', { name: 'Words' }).click();
@@ -205,7 +222,7 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
       assert.equal(await quiz('yusuf').count(), 0);
       assert.deepEqual((await state('minh')).quiz.right, { ana: 2, minh: 1, yusuf: 1, leo: 1 });
 
-      // The quiz ends for everyone when the person with the turn ends it.
+      // The quiz ends for everyone when the person who started it ends it.
       await quiz('ana').getByRole('button', { name: 'End the quiz' }).click();
       for (const id of ['ana', 'minh', 'leo']) await quiz(id).waitFor({ state: 'detached' });
       await room.finish();

@@ -10,11 +10,5 @@ export const book: SharedBook = {
   free: null,
   chapters: [],
 };
-export const table = (turn: number, holder: string, reader = holder): Table => ({
-  turn,
-  holder,
-  reader,
-  page: 4,
-  book: { ...book, id: `by-${holder}` },
-  blocked: {},
-});
+
+export const table: Table = { version: 1, book, control: ['minh'], place: { page: 4, number: 2 } };

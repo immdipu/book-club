@@ -20,20 +20,17 @@ export type SharedBook = {
   chapters: Chapter[];
 };
 
-/** Who is blocked, and by whom. Null means the owner of the room, an id means a stand-in host. */
-export type Blocked = Record<string, string | null>;
+/** The page the room is on. Every page turn raises the number. */
+export type RoomPage = { page: number; number: number };
 
-/** What the room is reading. Every change raises the turn number, and the highest number wins. */
+/** What the room is reading and who has control. Only the owner sends it. */
 export type Table = {
-  turn: number;
+  /** Every change raises it, so an old table never replaces a newer one. */
+  version: number;
   book: SharedBook | null;
-  /** Who opened the book. Their device has the pages. */
-  holder: string;
-  /** Whose turn it is to read aloud. Everyone follows this person. */
-  reader: string;
-  /** The page the room is on. It stays when the turn moves on, so the next reader continues here. */
-  page: number;
-  blocked: Blocked;
+  /** The people who got control from the owner. */
+  control: string[];
+  place: RoomPage;
 };
 
 /** Where one person is. */
@@ -41,15 +38,12 @@ export type Presence = {
   book: string | null;
   page: number;
   following: boolean;
-  handUp: boolean;
-  /** The title of a book they would like to open for everyone. */
-  offer: string | null;
-  /** Their app is minimized, so they may not notice what happens in the book. */
+  wantsControl: boolean;
+  /** Their app is minimized, so nobody waits for their answer in a quiz. */
   away: boolean;
   ink: number;
-  /** The turn and the reader of the table they know, so that an old or wrong table can be corrected. */
-  turn: number;
-  reader: string | null;
+  /** The version of the table they know. The owner sends the newest one to people who don't have it. */
+  version: number;
 };
 
 export type Mood = 'love' | 'funny' | 'lost';
@@ -134,13 +128,14 @@ export type Message =
       parts: number;
       data: string;
     }
+  | { type: 'page'; book: string; place: RoomPage }
   | { type: 'finger'; book: string; finger: Finger | null }
   | { type: 'voice'; book: string; voice: Voice | null }
   | (QuizNews & { book: string })
   | { type: 'marks'; book: string; marks: Mark[] }
   | { type: 'unmark'; book: string; id: string }
-  /** The reply to an offer. */
-  | { type: 'answer'; yes: boolean };
+  /** The owner does not give control to someone who asked. */
+  | { type: 'declined' };
 
 const maxChapters = 200;
 
@@ -153,16 +148,8 @@ export function mainChapters(chapters: Chapter[]): Chapter[] {
   return chapters.filter((chapter) => chapter.depth === 0).slice(0, maxChapters);
 }
 
-/** Every device must pick the same table, also when two people made a change at the same moment. */
-export function newerTable(current: Table | null, arrived: Table, owner?: string): Table {
-  if (!current || arrived.turn > current.turn) return arrived;
-  if (arrived.turn < current.turn) return current;
-  const isCurrentByOwner = current.holder === owner;
-  const isArrivedByOwner = arrived.holder === owner;
-  if (isCurrentByOwner !== isArrivedByOwner) return isCurrentByOwner ? current : arrived;
-  // Any order will do, as long as it is the same everywhere.
-  return sortKey(arrived) < sortKey(current) ? arrived : current;
+/** Two people can turn the page at the same moment. Every device must then pick the same page. */
+export function newerPage(current: RoomPage, arrived: RoomPage): RoomPage {
+  if (arrived.number !== current.number) return arrived.number > current.number ? arrived : current;
+  return arrived.page > current.page ? arrived : current;
 }
-
-const sortKey = ({ holder, reader, book, blocked }: Table) =>
-  `${holder} ${reader} ${book?.id ?? ''} ${JSON.stringify(blocked)}`;

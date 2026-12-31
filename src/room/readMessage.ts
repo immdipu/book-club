@@ -3,7 +3,6 @@ import { unpackPageText } from '../pdf/packPageText.ts';
 import type { Chapter } from '../pdf/pdf.ts';
 import { inkCount } from './ink.ts';
 import {
-  type Blocked,
   type Finger,
   type Mark,
   maxPages,
@@ -12,6 +11,7 @@ import {
   type Presence,
   type Question,
   type Quiz,
+  type RoomPage,
   type SharedBook,
   speakers,
   type Spot,
@@ -24,8 +24,9 @@ type Data = Record<string, unknown>;
 
 type WordRange = { page: number; from: number; to: number };
 
-const maxTurn = 1e15;
+const maxVersion = 1e15;
 const maxPieceNumber = 1e9;
+const maxPageTurns = 1e9;
 const maxWord = 9999;
 const maxQuestions = 20;
 
@@ -85,6 +86,11 @@ export function readMessage(data: unknown): Message | null {
       if (!isText(bytes, 40_000)) return null;
       return { type: 'picture', book, number, page, format, part, parts, data: bytes };
     }
+    case 'page': {
+      const { book } = data;
+      const place = readRoomPage(data.place);
+      return isId(book) && place ? { type: 'page', book, place } : null;
+    }
     case 'finger': {
       const { book } = data;
       if (!isId(book)) return null;
@@ -131,8 +137,8 @@ export function readMessage(data: unknown): Message | null {
       if (!isId(book) || !isId(id)) return null;
       return { type: 'unmark', book, id };
     }
-    case 'answer':
-      return { type: 'answer', yes: data.yes === true };
+    case 'declined':
+      return { type: 'declined' };
     default:
       return null;
   }
@@ -140,30 +146,33 @@ export function readMessage(data: unknown): Message | null {
 
 function readPresence(value: unknown): Presence | null {
   if (!isObject(value)) return null;
-  const { book, page, following, handUp, offer, away, ink, turn, reader } = value;
+  const { book, page, following, wantsControl, away, ink, version } = value;
   if (book !== null && !isId(book)) return null;
-  if (!isPage(page) || !isCount(ink, inkCount - 1) || !isCount(turn, maxTurn)) return null;
+  if (!isPage(page) || !isCount(ink, inkCount - 1) || !isCount(version, maxVersion)) return null;
   return {
     book,
     page,
     following: following === true,
-    handUp: handUp === true,
-    offer: isText(offer, maxTitleLength) ? offer : null,
+    wantsControl: wantsControl === true,
     away: away === true,
     ink,
-    turn,
-    reader: isPersonId(reader) ? reader : null,
+    version,
   };
 }
 
 function readTable(value: unknown): Table | null {
   if (!isObject(value)) return null;
-  const { turn, holder, reader, page, blocked } = value;
-  if (!isCount(turn, maxTurn) || !isPersonId(holder) || !isPersonId(reader)) return null;
-  if (!isPage(page)) return null;
+  const { version, control } = value;
+  const place = readRoomPage(value.place);
+  if (!isCount(version, maxVersion) || !Array.isArray(control) || !place) return null;
   const book = value.book === null ? null : readBook(value.book);
   if (value.book !== null && !book) return null;
-  return { turn, book, holder, reader, page, blocked: readBlocked(blocked) };
+  return { version, book, control: control.filter(isPersonId).slice(0, 200), place };
+}
+
+function readRoomPage(value: unknown): RoomPage | null {
+  if (!isObject(value) || !isPage(value.page) || !isCount(value.number, maxPageTurns)) return null;
+  return { page: value.page, number: value.number };
 }
 
 function readBook(value: unknown): SharedBook | null {
@@ -188,16 +197,6 @@ function readChapters(value: unknown): Chapter[] {
         isCount(chapter.depth, 5),
     )
     .map(({ title, page, depth }) => ({ title, page, depth }));
-}
-
-function readBlocked(value: unknown): Blocked {
-  if (!isObject(value)) return {};
-  const entries = Object.entries(value).filter(
-    (entry): entry is [string, string | null] =>
-      isPersonId(entry[0]) && (entry[1] === null || isPersonId(entry[1])),
-  );
-  // The newest are at the end.
-  return Object.fromEntries(entries.slice(-200));
 }
 
 function readWant(value: Data): Want | null {

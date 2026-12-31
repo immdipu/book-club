@@ -2,7 +2,7 @@ import { textBetween } from '../pdf/pageText.ts';
 import type { Mark } from '../room/messages.ts';
 import { changeLook, get, type OpenBook, set } from '../state.ts';
 import { closePages } from './openBook.ts';
-import { saveNow, saveSoon } from './shelf.ts';
+import { readNotes, saveNow, saveSoon } from './shelf.ts';
 
 /** Shows a book at `startPage`, or else at the page where this person stopped last time. */
 export function showBook(book: OpenBook, startPage?: number) {
@@ -12,7 +12,7 @@ export function showBook(book: OpenBook, startPage?: number) {
     closePages(before);
   }
   const { library, look, visit } = get();
-  const saved = library.find((savedBook) => savedBook.key === book.key);
+  const saved = library.find((savedBook) => savedBook.key === book.key) ?? readNotes(book);
   // Marks from an earlier visit lose their author. `by: null` means private to this person.
   const isSameVisit = saved?.visit === visit;
   const page = Math.min(startPage ?? saved?.page ?? 0, book.pageCount - 1);
@@ -41,10 +41,9 @@ export function closeBook() {
   saveNow();
   const { book } = get();
   if (book) closePages(book);
-  // The notice goes too: "It's your turn to read" makes no sense without a book.
+  // The notice goes too: "You have control now" makes no sense without a book.
   set({
     book: null,
-    together: false,
     notice: null,
     held: null,
     openWord: null,

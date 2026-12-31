@@ -50,15 +50,6 @@ export type PasswordQuestion = {
   answer: (password: string | null) => void;
 };
 
-export type SwapQuestion = {
-  title: string;
-  current: string;
-  canShare: boolean;
-  canAsk: boolean;
-  canReadAlone: boolean;
-  answer: (choice: 'share' | 'ask' | 'alone' | null) => void;
-};
-
 /** A range of words on one page. */
 export type Place = { page: number; from: number; to: number };
 
@@ -73,24 +64,17 @@ export type State = {
   people: Person[];
   minimized: boolean;
   others: Record<string, Presence>;
-  /** People who asked to read, in the order they asked. */
-  hands: string[];
   table: Table | null;
-  /** The room's book that this person left, so the app does not open it again by itself. */
-  leftBook: string | null;
+  /** This person has asked the owner for control. */
+  wantsControl: boolean;
 
   // The open book
   book: OpenBook | null;
   opening: string | null;
-  together: boolean;
   /** The page saved before joining the others. Kept while they read an earlier page. */
   ownPlace: number;
   page: number;
   following: boolean;
-  /** Id of the room's book in which this person asked to read. */
-  handUp: string | null;
-  /** Key of the book this person asked to open for everyone. */
-  offer: string | null;
   ink: number;
   marks: Mark[];
   bookmarks: number[];
@@ -100,6 +84,8 @@ export type State = {
   // Listening together
   /** The sentence being read aloud. */
   voice: Voice | null;
+  /** Who started the voice, or null if it was this person. */
+  voiceBy: string | null;
   /** True on the device that moves everyone to the next sentence. */
   isLeadingVoice: boolean;
   isMuted: boolean;
@@ -135,9 +121,6 @@ export type State = {
   openWord: { page: number; word: number } | null;
   notice: Notice | null;
   passwordQuestion: PasswordQuestion | null;
-  swapQuestion: SwapQuestion | null;
-  /** Runs if the person agrees to close the book for everyone. */
-  stopQuestion: (() => void) | null;
   library: SavedBook[];
   canKeepBooks: boolean;
 };
@@ -167,23 +150,20 @@ export const useApp = create<State>()(() => ({
   people: [],
   minimized: false,
   others: {},
-  hands: [],
   table: null,
-  leftBook: null,
+  wantsControl: false,
   book: null,
   opening: null,
-  together: false,
   ownPlace: 0,
   page: 0,
   following: true,
-  handUp: null,
-  offer: null,
   ink: 0,
   marks: [],
   bookmarks: [],
   words: [],
   fingers: {},
   voice: null,
+  voiceBy: null,
   isLeadingVoice: false,
   isMuted: false,
   hasTapped: false,
@@ -203,8 +183,6 @@ export const useApp = create<State>()(() => ({
   openWord: null,
   notice: null,
   passwordQuestion: null,
-  swapQuestion: null,
-  stopQuestion: null,
   library: [],
   canKeepBooks: true,
 }));

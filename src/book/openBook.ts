@@ -15,9 +15,7 @@ export function newAttempt(): AbortSignal {
 
 export function cancelOpening() {
   attempt.abort();
-  const { passwordQuestion, swapQuestion } = get();
-  passwordQuestion?.answer(null);
-  swapQuestion?.answer(null);
+  get().passwordQuestion?.answer(null);
   set({ opening: null });
 }
 

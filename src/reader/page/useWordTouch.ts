@@ -28,7 +28,7 @@ export function useWordTouch(
     let holdTimer: ReturnType<typeof setTimeout>;
 
     const hold = (first: number, last: number, done: boolean) => {
-      // The page can turn during a touch, because it follows whoever reads aloud.
+      // The page can turn during a touch, because it follows the room.
       if (get().page !== page) return;
       const from = Math.min(first, last);
       const to = Math.max(first, last);

@@ -1,7 +1,7 @@
 import { type PointerEvent, type RefObject, useLayoutEffect, useRef, useState } from 'react';
 import { useShallow } from 'zustand/react/shallow';
-import { otherReaders, readerOf } from '../room/permissions.ts';
-import { turnTo } from '../room/turns.ts';
+import { otherReaders } from '../room/permissions.ts';
+import { turnTo } from '../room/roomPage.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf } from '../ui/Profile.tsx';
 import { spreadPins } from './railLayout.ts';
@@ -94,13 +94,12 @@ export function Rail() {
 type RailFacesProps = { shownPage: number; lastPage: number; width: number; isShort: boolean };
 
 function RailFaces({ shownPage, lastPage, width, isShort }: RailFacesProps) {
-  const readers = useApp(useShallow((state) => (state.together ? otherReaders(state) : [])));
+  const readers = useApp(useShallow(otherReaders));
   const others = useApp((state) => state.others);
-  const hasReader = useApp((state) => readerOf(state) !== null);
-  const roomPage = useApp((state) => state.table?.page ?? 0);
+  const roomPage = useApp((state) => state.table?.place.page ?? 0);
 
   // Followers are about to be on the room's page. Their faces stay with it, or they would jump at every turn.
-  const pageOf = (id: string) => (hasReader && others[id].following ? roomPage : others[id].page);
+  const pageOf = (id: string) => (others[id].following ? roomPage : others[id].page);
 
   // People on the same page stand together. Those on the page shown here need no face.
   const groups = new Map<number, string[]>();

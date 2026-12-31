@@ -2,12 +2,12 @@ import { type CSSProperties, useEffect, useMemo, useRef, useState } from 'react'
 import { type PageText, textBetween, type Word } from '../../pdf/pageText.ts';
 import { type Box, boxesFor, findWordAt } from '../../pdf/wordBoxes.ts';
 import { type Finger, type Mark, markKey } from '../../room/messages.ts';
-import { isBookGone, isMyTurn } from '../../room/permissions.ts';
+import { hasControl, isOwnerGone } from '../../room/permissions.ts';
 import { get, type OpenBook, useApp } from '../../state.ts';
 import { Avatar } from '../../ui/Profile.tsx';
 import { lowFrame, useMedia } from '../../ui/useMedia.ts';
 import { moodLabel, moodOf } from '../moods.ts';
-import { hasTurnBar } from '../TurnBar.tsx';
+import { hasControlBar } from '../ControlBar.tsx';
 import { bringIntoView } from './bringIntoView.ts';
 import { Ribbon } from './Ribbon.tsx';
 import { usePageText } from './usePageText.ts';
@@ -27,10 +27,10 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
   const height = text?.height ?? book.height;
 
   const isLow = useMedia(lowFrame);
-  const isTurnBarShown = useApp(hasTurnBar);
+  const hasBar = useApp(hasControlBar);
   const paperWidth = minimized
     ? space.width
-    : Math.round(usualPaperWidth({ width, height }, space, isLow, isTurnBarShown) * zoom);
+    : Math.round(usualPaperWidth({ width, height }, space, isLow, hasBar) * zoom);
   const paperHeight = Math.round((paperWidth * height) / width);
 
   const surface = useWordTouch(page, (clientX, clientY, isHolding) => {
@@ -73,7 +73,7 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
 }
 
 /** The width of the paper on screen at a zoom of 100%. */
-function usualPaperWidth(page: Size, space: Size, isLow: boolean, isTurnBarShown: boolean): number {
+function usualPaperWidth(page: Size, space: Size, isLow: boolean, hasBar: boolean): number {
   const isNarrow = space.width < 600;
   const gutter = isNarrow ? 8 : 28;
   const barSpace = isLow ? 66 : 144;
@@ -82,9 +82,9 @@ function usualPaperWidth(page: Size, space: Size, isLow: boolean, isTurnBarShown
 
   // A page may be taller than the screen, so that its letters stay readable.
   let readableWidth = page.width * 1.42;
-  // On a phone the turn bar has its own row, and the page should end above it.
+  // On a phone the control bar has its own row, and the page should end above it.
   // In a low window every page is taller than the screen anyway.
-  if (isTurnBarShown && isNarrow && !isLow) readableWidth = page.width * 1.1;
+  if (hasBar && isNarrow && !isLow) readableWidth = page.width * 1.1;
   // Wider than two book pages side by side, so it is a slide. Slides have large letters and should
   // be seen as a whole.
   if (page.width > page.height * 1.6) readableWidth = 520;
@@ -146,7 +146,7 @@ type SentPageProps = DrawnPageProps & { text: PageText | null };
 function SentPage({ book, page, text, width, onDrawn }: SentPageProps) {
   const [url, setUrl] = useState('');
   const [isShown, setIsShown] = useState(false);
-  const isGone = useApp(isBookGone);
+  const isGone = useApp(isOwnerGone);
   useEffect(() => {
     if (book.pages.kind !== 'sent') return;
     let isCurrent = true;
@@ -381,15 +381,15 @@ function Spoken({ places }: { places: CSSProperties[] }) {
   ));
 }
 
-/** Pointing at a line scrolls the page for everyone who follows, except whoever reads aloud. */
-export const isFollowingReader = () => get().following && !isMyTurn(get());
+/** Pointing at a line scrolls the page for everyone who follows, but not for people with control. */
+export const isLed = () => get().following && !hasControl(get());
 
 type PointingFaceProps = { id: string; mood: string; side: Side; edge: string; top: number };
 
 function PointingFace({ id, mood, side, edge, top }: PointingFaceProps) {
   const face = useRef<HTMLSpanElement>(null);
   useEffect(() => {
-    if (face.current && isFollowingReader()) bringIntoView(face.current, 'smooth');
+    if (face.current && isLed()) bringIntoView(face.current, 'smooth');
   }, [top]);
   return (
     <span ref={face} className={`finger-face ${side}`} style={{ left: edge, top: `${top * 100}%` }}>

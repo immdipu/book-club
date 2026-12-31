@@ -9,12 +9,11 @@ test('strange messages are ignored', () => {
     7,
     [],
     { type: 'nope' },
-    { type: 'here', here: { book: null, page: -1, ink: 0, turn: 0 } },
-    { type: 'here', here: { book: null, page: 1, ink: 99, turn: 0 } },
-    {
-      type: 'table',
-      table: { turn: 1, holder: 'a', reader: 'a', book: { ...book, pageCount: 0 } },
-    },
+    { type: 'here', here: { book: null, page: -1, ink: 0, version: 0 } },
+    { type: 'here', here: { book: null, page: 1, ink: 99, version: 0 } },
+    { type: 'table', table: { ...table, book: { ...book, pageCount: 0 } } },
+    { type: 'table', table: { ...table, control: 'everyone' } },
+    { type: 'page', book: 'b', place: { page: 1, number: -1 } },
     { type: 'picture', book: 'b', number: 1, page: 1, format: 'svg', part: 0, parts: 1, data: '' },
     { type: 'picture', book: 'b', number: 1, page: 1, format: 'webp', part: 5, parts: 2, data: '' },
     { type: 'want', book: 'b', pages: 7, arrived: 0 },
@@ -24,7 +23,7 @@ test('strange messages are ignored', () => {
   for (const message of strange) {
     assert.equal(readMessage(message), null, JSON.stringify(message));
   }
-  assert.equal(readMessage({ type: 'table', table: table(1, 'ana') })?.type, 'table');
+  assert.deepEqual(readMessage({ type: 'table', table }), { type: 'table', table });
 });
 
 test('quiz messages can only point at places in the book', () => {

@@ -18,7 +18,7 @@ const isPublished = location.protocol === 'https:';
 
 let parentOrigin = isPublished ? free4TalkOrigin : '*';
 
-const isInsideRoom = window.parent !== window;
+export const isInsideRoom = window.parent !== window;
 
 export function connectToRoom(events: RoomEvents) {
   if (!isInsideRoom) return;
