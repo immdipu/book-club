@@ -1,7 +1,5 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { lookUp } from '../../src/words/dictionary.ts';
-import { guessLanguage, languageOf } from '../../src/words/languages.ts';
 import {
   baseWord,
   cleanWord,
@@ -110,7 +108,7 @@ test('words keep the vowel signs of Hindi and Thai, and lose those of Arabic, as
 
 test('the harmless meaning of an old word stands alone', () => {
   const read = (page: string) => harmlessFirst(readSimpleEntry(page).meanings);
-  const textOf = (page: string) => read(page).map((one) => one.text);
+  const textOf = (page: string) => read(page).map((meaning) => meaning.text);
   // From the real entries for "cock", "faggot", "gay" and "ejaculate".
   const cock =
     "== Noun ==\n# {{countable}} A '''cock''' is a [[male]] [[chicken]]. {{syn|rooster}}\n# {{countable}} {{vulgar}} {{slang}} A '''cock''' is another word for a [[penis]].";
@@ -125,7 +123,7 @@ test('the harmless meaning of an old word stands alone', () => {
     "== Noun ==\n# {{countable}} {{offensive}} '''Chink''' is an offensive word for an Asian person.",
   );
   assert.deepEqual(
-    onlyRude.map((one) => one.isRude),
+    onlyRude.map((meaning) => meaning.isRude),
     [true],
     'a word that is only rude keeps its warning',
   );
@@ -138,7 +136,7 @@ test('the harmless meaning of an old word stands alone', () => {
     { kind: 'Verb', text: 'To say abruptly.' },
   ]);
   assert.deepEqual(
-    both.map((one) => one.text),
+    both.map((meaning) => meaning.text),
     ['To say abruptly.', body],
   );
 });
@@ -161,61 +159,4 @@ test('a rude translation is left out, also when there is no other', () => {
     ['condón'],
     'an ordinary word is not rude',
   );
-});
-
-test('"stones" does not show the meaning of "stone" twice', async (context) => {
-  const pages: Record<string, string> = {
-    stones: '== Noun ==\n# {{plural of|stone}}\n== Verb ==\n# {{third-person singular of|stone}}',
-    stone:
-      "== Noun ==\n# A '''stone''' is a hard, solid piece of earth.\n# A '''stone''' is a weight.",
-  };
-  context.mock.method(globalThis, 'fetch', async (address: string) => {
-    const word = new URL(address).searchParams.get('page') ?? '';
-    return Response.json(pages[word] ? { parse: { wikitext: pages[word] } } : {});
-  });
-  const entry = await lookUp('stones', 'en');
-  assert.deepEqual(
-    entry?.meanings.map((one) => one.from),
-    ['plural of stone', 'plural of stone'],
-  );
-});
-
-test('a second meaning about sex is not shown beside "bone"', async (context) => {
-  const bone =
-    "== Noun ==\n# '''Bones''' are the hard, white things inside your body.\n== Verb ==\n# When two man '''bone''', they have [[sex]].";
-  context.mock.method(globalThis, 'fetch', async (address: string) =>
-    address.includes('page=bone&')
-      ? Response.json({ parse: { wikitext: bone } })
-      : new Response(null, { status: 404 }),
-  );
-  const entry = await lookUp('bone', 'en');
-  assert.deepEqual(
-    entry?.meanings.map((one) => one.text),
-    ['Bones are the hard, white things inside your body.'],
-  );
-});
-
-test('the language of a page is guessed from small words', () => {
-  assert.equal(
-    guessLanguage('It was the best of the times and he was with the king'.split(' ')),
-    'en',
-  );
-  assert.equal(
-    guessLanguage('El hombre que vive con los perros y las aves del rey'.split(' ')),
-    'es',
-  );
-  assert.equal(guessLanguage(['快乐', '王子', '的', '雕像']), 'zh');
-});
-
-test('a word in another script than its page has a language of its own', () => {
-  const arabic = 'كان الأمير السعيد فوق المدينة Oscar Wilde'.split(' ');
-  assert.equal(languageOf('Wilde', arabic), 'en');
-  assert.equal(languageOf('المدينة', arabic), 'ar');
-  const english = 'The word كتاب is one of the first words that he learned'.split(' ');
-  assert.equal(languageOf('كتاب', english), 'ar');
-  assert.equal(languageOf('learned', english), 'en');
-  const french = 'les 猫 et des 犬 dans une 家'.split(' ');
-  assert.equal(languageOf('dans', ['猫', '犬', '家', '山', '川', ...french]), 'fr');
-  assert.equal(languageOf('東京', 'これは です ねこ いぬ 東京 に'.split(' ')), 'ja');
-  assert.equal(languageOf('1990', arabic), 'ar');
 });

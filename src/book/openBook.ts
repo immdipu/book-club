@@ -4,11 +4,9 @@ import { readFile, removeBook } from './storage.ts';
 import { Pdf, PdfError } from '../pdf/pdf.ts';
 import { get, type OpenBook, set, showNotice } from '../state.ts';
 
-// ---- Opening ----
-
 let attempt = new AbortController();
 
-/** Only one book opens at a time. Picking another one drops the one before. */
+/** Only one book opens at a time, so this cancels the one before. */
 export function newAttempt(): AbortSignal {
   cancelOpening();
   attempt = new AbortController();
@@ -23,29 +21,29 @@ export function cancelOpening() {
   set({ opening: null });
 }
 
-/** Says "Opening…" while a book loads. Gives null when it fails, or when the person did not want to wait. */
+/** Shows "Opening…" while a book loads. Returns null when it fails or is cancelled. */
 async function load(
   title: string,
   signal: AbortSignal,
   open: () => Promise<OpenBook | null>,
-  problemWith: (error: unknown) => string,
+  errorMessage: (error: unknown) => string,
 ): Promise<OpenBook | null> {
   if (signal.aborted) return null;
   set({ opening: title });
   const opened = open();
-  const dropped = new Promise<null>((resolve) =>
+  const cancelled = new Promise<null>((resolve) =>
     signal.addEventListener('abort', () => resolve(null)),
   );
   try {
-    const book = await Promise.race([opened, dropped]);
+    const book = await Promise.race([opened, cancelled]);
     if (book) await refreshFromShelf(book.key);
     if (!signal.aborted) return book;
   } catch (error) {
-    if (!signal.aborted) showNotice(problemWith(error));
+    if (!signal.aborted) showNotice(errorMessage(error));
   } finally {
     if (!signal.aborted) set({ opening: null });
   }
-  // A book that comes too late is not needed any more.
+  // It was cancelled, but the book may still finish loading. Close it then.
   if (signal.aborted) opened.then((late) => late && closePages(late)).catch(() => {});
   return null;
 }
@@ -67,7 +65,7 @@ function askPassword(title: string, wrong: boolean): Promise<string | null> {
 
 async function openPdf(url: string, title: string, signal: AbortSignal): Promise<Pdf | null> {
   let password: string | undefined;
-  for (;;) {
+  while (true) {
     try {
       return await Pdf.open(url, password);
     } catch (error) {
@@ -82,65 +80,66 @@ async function openPdf(url: string, title: string, signal: AbortSignal): Promise
 const titleFromFile = (name: string) =>
   name
     .replace(/\.pdf$/i, '')
-    .replace(/[_]+/g, ' ')
-    .replace(/\s+/g, ' ')
+    .replace(/[\s_]+/g, ' ')
     .trim() || 'Untitled';
 
 /** Many PDFs carry a useless title such as "Microsoft Word - draft2.doc". */
-function bestTitle(inside: string, fileName: string): string {
-  const startsWrong =
+function bestTitle(pdfTitle: string, fileName: string): string {
+  const isPlaceholder =
     /^(untitled|about:|https?:|file:|microsoft|slide 1|document\d*|layout \d|blank page)|powerpoint/i.test(
-      inside,
+      pdfTitle,
     );
-  const isFileName = /\.(docx?|pptx?|ind[db]|pdf|tex|qx[dp]|dvi)$/i.test(inside);
-  return inside.length < 3 || startsWrong || isFileName ? titleFromFile(fileName) : inside;
+  const isFileName = /\.(docx?|pptx?|ind[db]|pdf|tex|qx[dp]|dvi)$/i.test(pdfTitle);
+  if (pdfTitle.length < 3 || isPlaceholder || isFileName) return titleFromFile(fileName);
+  return pdfTitle;
 }
 
-function problemWithFile(error: unknown): string {
+function fileErrorMessage(error: unknown): string {
   if (!(error instanceof PdfError)) return 'This PDF couldn’t be opened. Try again.';
   if (error.problem === 'too long') return 'This PDF has too many pages for this app.';
   return 'This file can’t be opened. It may be damaged or not a PDF.';
 }
 
-/** Opens a PDF the person picked, and keeps a copy on this device. */
+/** Opens a PDF that the person picked, and keeps a copy on this device. */
 export async function openFile(file: File, signal: AbortSignal): Promise<OpenBook | null> {
   const name = titleFromFile(file.name);
   const address = URL.createObjectURL(file);
   const open = async () => {
     const pdf = await openPdf(address, name, signal);
     if (!pdf) return null;
-    // A corrected copy of a PDF can carry the same fingerprint, but hardly ever the same size.
+    // An edited copy of a PDF can have the same fingerprint, but hardly ever the same size.
     const key = `${pdf.fingerprint.slice(0, 64)}-${file.size}`;
-    return describe(pdf, key, bestTitle(await pdf.title(), file.name), null);
+    return toOpenBook(pdf, key, bestTitle(await pdf.title(), file.name), null);
   };
-  const book = await load(name, signal, open, problemWithFile);
+  const book = await load(name, signal, open, fileErrorMessage);
   setTimeout(() => URL.revokeObjectURL(address), 60_000);
   if (book) void keep(book, file);
   return book;
 }
 
 export async function openFree(id: string, signal: AbortSignal): Promise<OpenBook | null> {
-  const free = freeBooks.find((one) => one.id === id);
-  if (!free) {
+  const freeBook = freeBooks.find((book) => book.id === id);
+  if (!freeBook) {
+    // Someone in the room has a newer version of the app.
     showNotice('This book is newer than your app. Close Book Club and open it again.');
     return null;
   }
-  // The free books are printed in this font. Measured with it, every word is found exactly where it stands.
+  // The free books are set in this font. Measuring with it gives the exact position of every word.
   const font = "300 50px 'Literata Variable'";
   const open = async () =>
-    describe(await Pdf.open(freeBookFile(id), undefined, font), `free:${id}`, free.title, id);
+    toOpenBook(await Pdf.open(freeBookFile(id), undefined, font), `free:${id}`, freeBook.title, id);
   return load(
-    free.title,
+    freeBook.title,
     signal,
     open,
     () => 'The book couldn’t load. Check your connection and try again.',
   );
 }
 
-/** Opens a book from this device again. Free books load from the app itself. */
+/** Opens a book from the shelf. */
 export async function openSaved(key: string, signal: AbortSignal): Promise<OpenBook | null> {
   if (key.startsWith('free:')) return openFree(key.slice(5), signal);
-  const saved = get().library.find((one) => one.key === key);
+  const saved = get().library.find((book) => book.key === key);
   const title = saved?.title ?? 'Your book';
   let address = '';
   const open = async () => {
@@ -153,7 +152,7 @@ export async function openSaved(key: string, signal: AbortSignal): Promise<OpenB
     }
     address = URL.createObjectURL(file);
     const pdf = await openPdf(address, title, signal);
-    return pdf && describe(pdf, key, title, null);
+    return pdf && toOpenBook(pdf, key, title, null);
   };
   const book = await load(
     title,
@@ -166,13 +165,13 @@ export async function openSaved(key: string, signal: AbortSignal): Promise<OpenB
   return book;
 }
 
-async function describe(
+async function toOpenBook(
   pdf: Pdf,
   key: string,
   title: string,
   free: string | null,
 ): Promise<OpenBook> {
-  // The second page is more typical than a cover. Where a damaged PDF has a hole, A4 is a good guess.
+  // The second page is more typical than the cover. If it is damaged, assume A4.
   const { width, height } = await pdf
     .size(Math.min(1, pdf.pageCount - 1))
     .catch(() => ({ width: 595, height: 842 }));

@@ -3,7 +3,7 @@ import { Avatar, Name } from './Profile.tsx';
 
 export function Notice() {
   const notice = useApp((state) => state.notice);
-  // The outer part is always there, because screen readers only say what changes inside it.
+  // The outer div is always rendered, because screen readers only announce changes inside an existing element.
   return (
     <div role="status">
       {notice && (

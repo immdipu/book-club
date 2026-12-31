@@ -1,6 +1,6 @@
 import { readSetting, saveSetting } from '../settings.ts';
 
-// Languages people on Free4Talk often speak, with their own names and Wiktionary codes.
+/** Languages that many people on Free4Talk speak. The codes are those of Wiktionary, so Mandarin is "cmn". */
 export const languages: { code: string; name: string }[] = [
   { code: 'ar', name: 'العربية' },
   { code: 'bn', name: 'বাংলা' },
@@ -39,13 +39,13 @@ export const languages: { code: string; name: string }[] = [
 
 const savedKey = 'my-language';
 
-/** The language chosen before, or the one this browser uses. */
+/** The language chosen before, or the one of the browser. Empty when that is not in the list. */
 export function myLanguage(): string {
   const saved = readSetting(savedKey);
   if (saved !== null) return saved;
-  const own = (navigator.language ?? '').toLowerCase().split('-')[0];
-  if (own === 'zh') return 'cmn';
-  return languages.some((language) => language.code === own) ? own : '';
+  const code = (navigator.language ?? '').toLowerCase().split('-')[0];
+  if (code === 'zh') return 'cmn';
+  return languages.some((language) => language.code === code) ? code : '';
 }
 
 export const chooseLanguage = (code: string) => saveSetting(savedKey, code);
@@ -76,7 +76,7 @@ const scripts: [RegExp, string][] = [
   [/\p{Script=Bengali}/u, 'bn'],
 ];
 
-/** Guesses the language of a page from its letters and most common small words. */
+/** Guesses the language of a page from its script and its most common words. English when nothing fits better. */
 export function guessLanguage(words: string[]): string {
   const sample = words.slice(0, 400).map((word) => word.toLowerCase().replace(/[^\p{L}]/gu, ''));
   const text = sample.join(' ');
@@ -85,6 +85,7 @@ export function guessLanguage(words: string[]): string {
     if (hits > sample.length * 0.3) return language;
   }
   if (!text) return 'en';
+
   let best = 'en';
   let bestCount = 0;
   for (const [language, common] of Object.entries(commonWords)) {
@@ -97,7 +98,7 @@ export function guessLanguage(words: string[]): string {
   return best;
 }
 
-/** Polish or Swedish also counts as English above, because nothing fits better. A voice that speaks only English is more careful. */
+/** Stricter than guessLanguage(), which also takes Polish or Swedish for English because nothing fits better. */
 export function isEnglish(words: string[]): boolean {
   if (guessLanguage(words) !== 'en') return false;
   const sample = words.slice(0, 400);
@@ -109,12 +110,12 @@ const latin = /\p{Script=Latin}/u;
 
 /** The language of some words on a page. An English word on an Arabic page is English, and the other way round. */
 export function languageOf(text: string, pageWords: string[]): string {
-  const ofPage = guessLanguage(pageWords);
-  const pageScript = scripts.find(([, language]) => language === ofPage)?.[0] ?? latin;
-  if (pageScript.test(text)) return ofPage;
+  const pageLanguage = guessLanguage(pageWords);
+  const pageScript = scripts.find(([, language]) => language === pageLanguage)?.[0] ?? latin;
+  if (pageScript.test(text)) return pageLanguage;
   if (latin.test(text)) return guessLanguage(pageWords.filter((word) => latin.test(word)));
-  const ofText = scripts.find(([script]) => script.test(text))?.[1];
-  // Japanese also writes with Chinese letters.
-  if (!ofText || (ofText === 'zh' && ofPage === 'ja')) return ofPage;
-  return ofText;
+  const textLanguage = scripts.find(([script]) => script.test(text))?.[1];
+  // Japanese also uses Chinese characters.
+  if (!textLanguage || (textLanguage === 'zh' && pageLanguage === 'ja')) return pageLanguage;
+  return textLanguage;
 }

@@ -1,4 +1,4 @@
-/* Free4Talk's small floating window: only the page. */
+/* Free4Talk's small floating window shows only the page. */
 .minimized .panel {
   overflow: hidden;
 }
@@ -25,7 +25,8 @@
   display: none;
 }
 
-/* Free4Talk usually gives an app a low frame. The rail moves up into the top bar there, in place of the title. */
+/* Free4Talk usually gives an app a low frame. The rail takes the place of the title there.
+   559px, 639px and 760px are also in useMedia.ts. */
 @media (max-height: 559px) {
   .reader {
     --bottom: 10px;
@@ -50,7 +51,7 @@
     top: calc(100% + 4px);
     bottom: auto;
   }
-  /* Wider sheets hang from the top bar and have less room. */
+  /* Wider sheets hang from the top bar and have less space. */
   @media (max-width: 719px) {
     .sheet {
       max-height: calc(100% - 6px);
@@ -60,7 +61,8 @@
     }
   }
 }
-/* Wide enough to put whose turn it is into the top bar too. */
+
+/* Wide enough for the turn bar in the top bar. */
 @media (max-height: 559px) and (min-width: 760px) {
   .reader.with-turns {
     --bottom: 10px;
@@ -89,13 +91,13 @@
     max-width: 28ch;
     margin-right: 10px;
   }
-  /* Long enough for faces. A long title gives way. */
+  /* Enough for the faces. A long title gets shorter instead. */
   .top-bar .rail {
     min-width: 334px;
   }
 }
 
-/* Low and narrow: the slider gets the room, and the first books of the shelf are in sight. */
+/* Low and narrow: more space for the slider, and the first books are in sight. */
 @media (max-height: 559px) and (max-width: 639px) {
   .rail-count {
     width: calc(16px + 8px * var(--digits));
@@ -103,7 +105,7 @@
   .rail-count span {
     display: none;
   }
-  /* In the middle of the window, because the slider stands at its side. */
+  /* In the middle of the window, because the slider is at its side. */
   .rail-bubble {
     position: fixed;
     top: 48px;

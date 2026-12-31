@@ -1,9 +1,9 @@
-// The connection to Free4Talk. It follows their Integration Guide: we send READY once, then they send
-// ME, PARTICIPANT_LIST, DISPLAY_MODE and READY.
+// The connection to Free4Talk, as described in their Integration Guide: the app sends READY once, then
+// Free4Talk sends ME, PARTICIPANT_LIST, DISPLAY_MODE and READY.
 
 export type Person = { id: string; role: 'OWNER' | 'GUEST' };
 
-export type RoomEvents = {
+type RoomEvents = {
   onMe: (me: Person) => void;
   onPeople: (people: Person[]) => void;
   onMinimized: (minimized: boolean) => void;
@@ -11,27 +11,20 @@ export type RoomEvents = {
   onMessage: (from: string, data: unknown) => void;
 };
 
-const free4Talk = 'https://www.free4talk.com';
+const free4TalkOrigin = 'https://www.free4talk.com';
 
-// The published app only ever talks to Free4Talk. A copy on this computer (plain http) also accepts
-// the local test room.
+// The published app only talks to Free4Talk. A local copy (plain http) also accepts the test room.
 const isPublished = location.protocol === 'https:';
 
-let parentOrigin = isPublished ? free4Talk : '*';
+let parentOrigin = isPublished ? free4TalkOrigin : '*';
 
-export const isInsideRoom = window.parent !== window;
-
-function isPerson(value: unknown): value is Person {
-  if (!value || typeof value !== 'object') return false;
-  const { id, role } = value as Record<string, unknown>;
-  return typeof id === 'string' && id.length > 0 && (role === 'OWNER' || role === 'GUEST');
-}
+const isInsideRoom = window.parent !== window;
 
 export function connectToRoom(events: RoomEvents) {
   if (!isInsideRoom) return;
   window.addEventListener('message', (event) => {
     if (event.source !== window.parent) return;
-    if (isPublished && event.origin !== free4Talk) return;
+    if (isPublished && event.origin !== free4TalkOrigin) return;
     const message = event.data;
     if (!message || typeof message !== 'object') return;
     if (!isPublished) parentOrigin = event.origin;
@@ -57,18 +50,24 @@ export function connectToRoom(events: RoomEvents) {
   window.parent.postMessage({ cmd: 'READY' }, parentOrigin);
 }
 
+function isPerson(value: unknown): value is Person {
+  if (!value || typeof value !== 'object') return false;
+  const { id, role } = value as Record<string, unknown>;
+  return typeof id === 'string' && id.length > 0 && (role === 'OWNER' || role === 'GUEST');
+}
+
 export function sendToRoom(to: string[], data: unknown, protocol: 'TCP' | 'UDP' = 'TCP') {
   if (to.length === 0 || !isInsideRoom) return;
   window.parent.postMessage({ cmd: 'MESSAGE', protocol, to: to.join('|'), data }, parentOrigin);
 }
 
-/** Free4Talk shows names and pictures itself, inside its own small frame. We never see them. */
+/** Free4Talk shows names and pictures in a small frame of its own. The app never gets to see them. */
 export function profileUrl(
   type: 'name' | 'avatar',
   id: string,
   style: Record<string, string>,
 ): string {
-  const origin = parentOrigin === '*' ? free4Talk : parentOrigin;
+  const origin = parentOrigin === '*' ? free4TalkOrigin : parentOrigin;
   const query = new URLSearchParams({ type, id, ...style });
   return `${origin}/external-app-client.html?${query}`;
 }

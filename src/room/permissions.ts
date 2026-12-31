@@ -1,6 +1,9 @@
-// Who is reading, whose turn it is, and who may do what. All of it follows from what this device knows.
+// Who is reading, whose turn it is, and who may do what. Rooms are open to strangers, so nobody can take
+// the book away from the people who opened it. The same rules decide which messages are accepted.
 import type { State } from '../state.ts';
 import type { Table } from './messages.ts';
+
+const isInRoom = ({ people }: State, id: string) => people.some((person) => person.id === id);
 
 /** Everybody else who has the room's book open. */
 export function companions({ table, people, others, me }: State): string[] {
@@ -11,12 +14,18 @@ export function companions({ table, people, others, me }: State): string[] {
     .filter((id) => id !== me?.id && others[id]?.book === bookId);
 }
 
-/** Is this person in the room's book? Until they have answered the newest table, the best guess is yes. */
+/** Everybody who has the room's book open, this person included. */
+function readersOf(state: State): string[] {
+  const { table, me, together } = state;
+  return table?.book && together && me ? [...companions(state), me.id] : companions(state);
+}
+
+/** Counts people as reading until they have answered the newest table. */
 function isProbablyReading({ table, others, me, together }: State, id: string): boolean {
   if (id === me?.id) return together;
-  const here = others[id];
-  if (!here || here.turn < (table?.turn ?? 0)) return true;
-  return here.book === table?.book?.id;
+  const presence = others[id];
+  if (!presence || presence.turn < (table?.turn ?? 0)) return true;
+  return presence.book === table?.book?.id;
 }
 
 /** Whose turn it is to read aloud, or null when nobody has it. */
@@ -29,67 +38,63 @@ export function readerOf(state: State): string | null {
   );
 }
 
+/** If the reader has left, the turn goes to whoever opened the book. */
+export function currentReader(table: Table | null, reading: string[]): string | null {
+  if (!table?.book) return null;
+  if (reading.includes(table.reader)) return table.reader;
+  if (reading.includes(table.holder)) return table.holder;
+  return null;
+}
+
 export const isMyTurn = (state: State) =>
   state.together && state.me !== null && readerOf(state) === state.me.id;
 
-// ---- Who may do what. Rooms are open to strangers, so nobody can take the book from those who opened it. ----
-
 export const ownerOf = ({ people }: State) => people.find((person) => person.role === 'OWNER')?.id;
 
-/** The host looks after the room: whoever opened Book Club here, or else whoever opened the book, or else the reader. */
+/** The host is the owner of the room, or else whoever opened the book, or else the reader. */
 export function hostOf(state: State): string | null {
-  const { people, table } = state;
+  const { table } = state;
   const owner = ownerOf(state);
   if (owner !== undefined) return owner;
-  const isHolderHere =
-    table !== null && table.book !== null && people.some((person) => person.id === table.holder);
-  return isHolderHere ? table.holder : readerOf(state);
+  if (table?.book && isInRoom(state, table.holder)) return table.holder;
+  return readerOf(state);
 }
 
 export const isHost = (state: State) => state.me !== null && hostOf(state) === state.me.id;
 
-/** The host stopped this person. They read along, and that is all. */
+/** People who are blocked can read along, but nothing they do reaches the others. */
 export function isBlocked(state: State, id: string): boolean {
   const by = state.table?.blocked[id];
   const owner = ownerOf(state);
   if (by === undefined || id === owner) return false;
-  // Whoever stands in for the owner can stop people only while they are here themselves.
-  return by === null || (owner === undefined && state.people.some((person) => person.id === by));
+  // A block by a stand-in host ends when they leave or the owner comes back.
+  return by === null || (owner === undefined && isInRoom(state, by));
 }
 
 export const isSelfBlocked = (state: State) => state.me !== null && isBlocked(state, state.me.id);
 
-/** The host or whoever opened the book. */
+/** The owner of the room and whoever opened the book. */
 export const isInCharge = (state: State, id: string) =>
   id === ownerOf(state) || id === state.table?.holder;
 
-/** Everybody who has the room's book open, me too. */
-function readersOf(state: State): string[] {
-  const { table, me, together } = state;
-  return table?.book && together && me ? [...companions(state), me.id] : companions(state);
-}
+const isAway = ({ me, others, minimized }: State, id: string) =>
+  id === me?.id ? minimized : others[id]?.away === true;
 
-/** Out of those who are in the book: someone in charge, or else the reader. */
+/** Someone in charge who has the book open, or else the reader. */
 function leaderOf(state: State): string | null {
-  const reading = readersOf(state);
-  return (
-    [ownerOf(state), state.table?.holder, readerOf(state)].find(
-      (id) => id != null && reading.includes(id),
-    ) ?? null
-  );
+  const readers = readersOf(state);
+  const candidates = [ownerOf(state), state.table?.holder, readerOf(state)];
+  return candidates.find((id) => id != null && readers.includes(id)) ?? null;
 }
 
-/** Whom to ask for another book. The owner of the room can also answer from the shelf, unless they have put the app away. */
+/** Whom to ask for another book. The owner can also answer from the start screen. */
 export function deciderOf(state: State): string | null {
-  const { me, others, minimized } = state;
   const owner = ownerOf(state);
-  const isAway =
-    owner !== undefined && (owner === me?.id ? minimized : others[owner]?.away === true);
-  if (owner !== undefined && !isAway && readersOf(state).length > 0) return owner;
+  if (owner !== undefined && !isAway(state, owner) && readersOf(state).length > 0) return owner;
   return leaderOf(state);
 }
 
-/** I asked to read, and the room is still in the same book. */
+/** The raised hand counts only for the book in which it was raised. */
 export const isHandUp = (state: State) =>
   state.together &&
   state.handUp !== null &&
@@ -97,34 +102,32 @@ export const isHandUp = (state: State) =>
   !isSelfBlocked(state);
 
 export function canTakeTurn(state: State, id = state.me?.id): boolean {
-  const { me, others, minimized } = state;
   if (id !== undefined && isBlocked(state, id)) return false;
   const reader = readerOf(state);
   if (reader === null || (id !== undefined && isInCharge(state, id))) return true;
-  // The reader has put the app away. Others go on by themselves only when nobody in the book is there to ask.
-  const isAway = reader === me?.id ? minimized : others[reader]?.away === true;
+  // When the reader is away, others may go on only if nobody in charge has the book open.
   const leader = leaderOf(state);
-  return isAway && (leader === null || !isInCharge(state, leader));
+  return isAway(state, reader) && (leader === null || !isInCharge(state, leader));
 }
 
-/** Whoever has the turn turns the pages, but does not choose the book. */
+/** The reader turns the pages, but does not choose the book. */
 export function canChangeBook(state: State, id = state.me?.id): boolean {
   if (id === undefined) return true;
   if (isBlocked(state, id)) return false;
   if (isInCharge(state, id)) return true;
-  // Nobody loses a book that only this person reads.
-  if (readersOf(state).every((reader) => reader === id)) return true;
+  const isOnlyReader = readersOf(state).every((reader) => reader === id);
+  if (isOnlyReader) return true;
   const decider = deciderOf(state);
   if (decider === null || decider === id) return true;
-  // Nobody can go on with a PDF whose owner has left. Then only someone in charge has to be asked.
+  // The owner of the PDF has left, so nobody can go on with it. Only someone in charge has to be asked.
   return !canJoin(state) && !isInCharge(state, decider);
 }
 
-/** I asked to open the book on my screen for everyone, and still read it alone. */
+/** This person asked to open their book for everyone, and reads it alone until someone answers. */
 export const isOffering = ({ offer, book, together }: State) =>
   offer !== null && offer === book?.key && !together;
 
-/** People who would like to open another book, when it is up to me. */
+/** The people whose offers this person has to answer. */
 export function offersToMe(state: State): string[] {
   if (!state.me || deciderOf(state) !== state.me.id) return [];
   return state.people
@@ -136,21 +139,21 @@ export function offersToMe(state: State): string[] {
 export const canCloseForEveryone = ({ me, table }: State) =>
   me?.role === 'OWNER' && Boolean(table?.book) && table?.holder !== me.id;
 
-/** The pages came from someone who is no longer reading. */
+/** The person who sent the pages is no longer reading. */
 export function isBookGone(state: State): boolean {
-  const { table, people, book, together } = state;
+  const { table, book, together } = state;
   if (!together || book?.pages.kind !== 'sent' || !table) return false;
-  const isHere = people.some((person) => person.id === table.holder);
-  return !isHere || !isProbablyReading(state, table.holder);
+  return !isInRoom(state, table.holder) || !isProbablyReading(state, table.holder);
 }
 
-/** A private PDF can only be read while its owner is here. */
-export function canJoin({ table, people }: State): boolean {
+/** A private PDF can only be read while its owner is in the room. */
+export function canJoin(state: State): boolean {
+  const { table } = state;
   if (!table?.book) return false;
-  return table.book.free !== null || people.some((person) => person.id === table.holder);
+  return table.book.free !== null || isInRoom(state, table.holder);
 }
 
-/** The others read pages that come from this device, so without me their book closes too. */
+/** The others read pages from this device, so their book closes when this person leaves. */
 export function othersNeedMyPages(state: State): boolean {
   const { table, me, together } = state;
   return (
@@ -159,12 +162,4 @@ export function othersNeedMyPages(state: State): boolean {
     table?.book?.free === null &&
     companions(state).length > 0
   );
-}
-
-/** Who has the turn, out of everyone reading the book. If the reader left, it goes to whoever opened the book. */
-export function currentReader(table: Table | null, reading: string[]): string | null {
-  if (!table?.book) return null;
-  if (reading.includes(table.reader)) return table.reader;
-  if (reading.includes(table.holder)) return table.holder;
-  return null;
 }

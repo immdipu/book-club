@@ -1,3 +1,4 @@
+import { get, set, type State, useApp } from '../state.ts';
 import { noticeBlocks } from './blocking.ts';
 import { connectToRoom, type Person, sendToRoom } from './free4talk.ts';
 import { initialInk } from './ink.ts';
@@ -7,40 +8,73 @@ import { readerOf } from './permissions.ts';
 import { receive } from './receive.ts';
 import { askForPagesNow } from './sharedPages.ts';
 import {
+  broadcast,
+  getBlocked,
+  getPresence,
   newId,
   noName,
+  restoreBlocked,
+  sendPresence,
   sendTable,
   setTable,
-  stopped,
-  restoreBlocked,
-  broadcast,
-  sendPresence,
-  getPresence,
 } from './table.ts';
 import { keepUp } from './turns.ts';
-import { get, set, type State, useApp } from '../state.ts';
 
-/** Free4Talk's list leaves out the person it goes to. In here I am always one of the people. */
+export function startRoom() {
+  useApp.subscribe(rememberSeat);
+  useApp.subscribe(noticeBlocks);
+  connectToRoom({
+    onMe: receiveMe,
+    onPeople: receivePeople,
+    onMinimized: (minimized) => {
+      set({ minimized });
+      sendPresence();
+    },
+    onReady: () => {
+      // Messages sent before this may not have reached anyone.
+      broadcast({ type: 'here', here: getPresence() });
+      broadcast({ type: 'hello' });
+    },
+    onMessage: receive,
+  });
+}
+
+/** Free4Talk's list leaves out the person who receives it. */
 const withMe = (people: Person[], me: Person | null) =>
   me ? [...people.filter(({ id }) => id !== me.id), me] : people;
+
+function receiveMe(me: Person) {
+  const { me: before, people } = get();
+  const others = people.filter((person) => person.id !== before?.id);
+  if (before) {
+    set({ me, people: withMe(others, me) });
+    return;
+  }
+  const { blocked = {}, visit = newId(), ...seat } = findSeat(me);
+  restoreBlocked(blocked);
+  set({ me, people: withMe(others, me), visit, ...seat });
+  set({ ink: initialInk(me.id) });
+  // A book opened before this moment does not have the real id yet.
+  if (get().table?.holder === noName) setTable({ holder: me.id, reader: me.id });
+}
 
 function receivePeople(list: Person[]) {
   const before = get();
   const people = withMe(list, before.me);
   const known = new Set(before.people.map((person) => person.id));
   const present = new Set(people.map((person) => person.id));
-  const stillHere = <Value>(all: Record<string, Value>) =>
-    Object.fromEntries(Object.entries(all).filter(([id]) => present.has(id)));
-  set({ people, others: stillHere(before.others), fingers: stillHere(before.fingers) });
+  const onlyPresent = <Value>(byId: Record<string, Value>) =>
+    Object.fromEntries(Object.entries(byId).filter(([id]) => present.has(id)));
+  set({ people, others: onlyPresent(before.others), fingers: onlyPresent(before.fingers) });
 
   const { me, table } = get();
-  const arrived = [...present].filter((id) => id !== me?.id && !known.has(id));
-  if (arrived.length > 0) {
-    sendToRoom(arrived, { type: 'here', here: getPresence() });
-    arrived.forEach(sendTable);
+  const newcomers = [...present].filter((id) => id !== me?.id && !known.has(id));
+  if (newcomers.length > 0) {
+    sendToRoom(newcomers, { type: 'here', here: getPresence() });
+    for (const id of newcomers) sendTable(id);
   }
-  // The owner of the PDF is back, and I was waiting at the shelf or for the rest of a page.
-  if (table && arrived.includes(table.holder)) {
+  // The owner of the PDF is back. This person may be waiting for the book or for a page of it.
+  if (table && newcomers.includes(table.holder)) {
     followRoomBook();
     askForPagesNow();
   }
@@ -48,25 +82,19 @@ function receivePeople(list: Person[]) {
   sendPresence();
 }
 
-// ---- Coming back ----
-
 type Seat = Pick<State, 'leftBook' | 'handUp' | 'visit'> & { blocked: Blocked };
 
 const seatName = (me: Person) => `seat ${me.id}`;
 
-/**
- * Free4Talk closes a guest's app and starts it again whenever they look at someone's camera. So this tab remembers
- * whether they had walked away from the room's book, whether their hand was up, and who was blocked.
- */
+/** Free4Talk restarts a guest's app whenever they look at someone's camera, so the tab keeps what is needed. */
 function rememberSeat({ me, book, opening, together, table, leftBook, handUp, visit }: State) {
   if (!me) return;
   const isReadingAlone = book !== null && opening === null && !together;
-  const blocked = table?.blocked ?? stopped;
   const seat: Seat = {
     leftBook: isReadingAlone ? (table?.book?.id ?? null) : leftBook,
     handUp,
     visit,
-    blocked,
+    blocked: getBlocked(table),
   };
   try {
     sessionStorage.setItem(seatName(me), JSON.stringify(seat));
@@ -81,36 +109,4 @@ function findSeat(me: Person): Partial<Seat> {
   } catch {
     return {};
   }
-}
-
-export function startRoom() {
-  useApp.subscribe(rememberSeat);
-  useApp.subscribe(noticeBlocks);
-  connectToRoom({
-    onMe: (me) => {
-      const { me: before, people } = get();
-      const others = people.filter((person) => person.id !== before?.id);
-      if (before) {
-        set({ me, people: withMe(others, me) });
-        return;
-      }
-      const { blocked = {}, visit = newId(), ...seat } = findSeat(me);
-      restoreBlocked(blocked);
-      set({ me, people: withMe(others, me), visit, ...seat });
-      set({ ink: initialInk(me.id) });
-      // A book opened before now still carries the stand-in name.
-      if (get().table?.holder === noName) setTable({ holder: me.id, reader: me.id });
-    },
-    onPeople: receivePeople,
-    onMinimized: (minimized) => {
-      set({ minimized });
-      sendPresence();
-    },
-    onReady: () => {
-      // Whatever I said before now may not have reached anyone.
-      broadcast({ type: 'here', here: getPresence() });
-      broadcast({ type: 'hello' });
-    },
-    onMessage: receive,
-  });
 }

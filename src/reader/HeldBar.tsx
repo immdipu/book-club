@@ -2,18 +2,18 @@ import { Highlighter, Square, Volume2, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { pageText } from '../book/currentBook.ts';
 import { textBetween } from '../pdf/pageText.ts';
-import { moods } from './moods.ts';
 import { addMark, showFinger } from '../room/highlights.ts';
 import type { Mood } from '../room/messages.ts';
 import { get, set, useApp } from '../state.ts';
 import { canSpeak, speak, stopSpeaking } from '../voice/speech.ts';
 import { languageOf } from '../words/languages.ts';
+import { moods } from './moods.ts';
 
-/** What to do with the words I just highlighted. Without a choice the colour fades after a while. */
+/** The buttons for the words that were just highlighted. Without a choice the highlight goes away. */
 export function HeldBar() {
   const held = useApp((state) => state.held);
   const isDone = held?.done ?? false;
-  const [isSpeaking, setSpeaking] = useState(false);
+  const [isSpeaking, setIsSpeaking] = useState(false);
   const isLow = useMemo(() => held !== null && isDone && isLowOnScreen(held.to), [held, isDone]);
 
   useEffect(() => {
@@ -21,33 +21,34 @@ export function HeldBar() {
     const timer = setTimeout(() => set({ held: null }), 9000);
     return () => clearTimeout(timer);
   }, [held, isDone, isSpeaking]);
+
   const stop = () => {
     stopSpeaking();
-    setSpeaking(false);
+    setIsSpeaking(false);
   };
-  // The voice belongs to these words. It stops when they are let go, and when the page turns.
-  useEffect(() => (isDone ? stop : undefined), [held, isDone]);
+  // Stop the voice when the words are let go or the page turns.
+  useEffect(() => {
+    if (!isDone) return;
+    return stop;
+  }, [held, isDone]);
 
   if (!held || !isDone) return null;
-  const useWords = async (use: (words: string, language: string) => void) => {
+
+  const withHeldWords = async (action: (text: string, language: string) => void) => {
     const { book } = get();
     if (!book) return;
     const { words } = await pageText(book, held.page);
-    const heldWords = textBetween(words, held.from, held.to);
-    use(
-      heldWords,
-      languageOf(
-        heldWords,
-        words.map((one) => one.text),
-      ),
-    );
+    const text = textBetween(words, held.from, held.to);
+    const pageWords = words.map((word) => word.text);
+    action(text, languageOf(text, pageWords));
   };
   const keep = (mood?: Mood) =>
-    useWords((words) => {
-      addMark(held.page, held.from, held.to, words, mood);
+    withHeldWords((text) => {
+      addMark(held.page, held.from, held.to, text, mood);
       set({ held: null });
     });
-  const hear = () => useWords((words, language) => speak(words, language, setSpeaking));
+  const hear = () => withHeldWords((text, language) => speak(text, language, setIsSpeaking));
+
   return (
     <div
       className={isLow ? 'held-bar at-top' : 'held-bar'}
@@ -98,7 +99,7 @@ export function HeldBar() {
   );
 }
 
-/** Low on the page, the bar at the bottom would hide the words it is about. */
+/** True when the bar at the bottom would cover the highlighted words. */
 function isLowOnScreen(lastWord: number): boolean {
   const words = document.querySelectorAll(
     `.panel:not([inert]) :is(.stroke.live, [data-word="${lastWord}"])`,

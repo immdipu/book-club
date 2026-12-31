@@ -1,12 +1,10 @@
 import { setPage } from '../book/currentBook.ts';
+import { get, set, showNotice } from '../state.ts';
 import type { Table } from './messages.ts';
 import { companions, isBlocked, isHandUp, isMyTurn, readerOf } from './permissions.ts';
-import { myId, setTable, sendPresence } from './table.ts';
-import { get, set, showNotice } from '../state.ts';
+import { myId, sendPresence, setTable } from './table.ts';
 
-// ---- Turning pages and taking turns ----
-
-/** On the room's page means with the room, however this person got there. */
+/** Being on the room's page counts as following, however this person got there. */
 function isWithRoom(): boolean {
   const state = get();
   return readerOf(state) === null || isMyTurn(state) || state.table?.page === state.page;
@@ -17,11 +15,11 @@ export function moveRoom(page: number) {
   if (table && table.page !== page) set({ table: { ...table, page } });
 }
 
-/** This person moved to a page themselves. */
+/** Goes to a page that this person chose. */
 export function turnTo(page: number) {
   if (page === get().page) return;
   setPage(page);
-  // Whoever is alone in the book takes the room along, so anyone who comes finds them there.
+  // Someone alone in the book moves the room too, so a newcomer starts on their page.
   const isAlone = get().together && companions(get()).length === 0;
   if (isMyTurn(get()) || isAlone) moveRoom(get().page);
   if (get().together) set({ following: isWithRoom() });
@@ -54,28 +52,17 @@ export function toggleHand() {
   sendPresence();
 }
 
-/** The turn has come to me. I go on from the page the room is on. */
-function startMyTurn(table: Table) {
-  const hasReaderLeft = table.reader !== myId();
-  set({ handUp: null, following: true, barsShown: true });
-  setPage(table.page);
-  // The turn falls to me because I opened the book. Telling the others makes that official.
-  if (hasReaderLeft) setTable({ reader: myId() });
-  showNotice(
-    hasReaderLeft ? 'The reader left. It’s your turn to read.' : 'It’s your turn to read.',
-  );
-}
-
-/** After any news: the room is where its reader is, and I am there too when I follow. */
+/** Runs after any news from the room: updates the room's page, and this screen if it follows. */
 export function keepUp(readerBefore: string | null) {
   const { table, others, me, together } = get();
   const reader = readerOf(get());
   if (!table?.book) return;
   if (reader === null) {
-    // Whoever reads on alone, without anybody's turn, is where the room is. I start from there when I come in.
-    const [first, ...more] = companions(get());
-    if (!together && first !== undefined && more.length === 0 && !isBlocked(get(), first))
-      moveRoom(others[first].page);
+    // Nobody has the turn. If only one person is left in the book, the room is where they are.
+    const readers = companions(get());
+    if (!together && readers.length === 1 && !isBlocked(get(), readers[0])) {
+      moveRoom(others[readers[0]].page);
+    }
     return;
   }
   if (reader === me?.id) {
@@ -83,10 +70,22 @@ export function keepUp(readerBefore: string | null) {
     return;
   }
   if (readerBefore === me?.id) showNotice('reads now.', reader);
-  const here = others[reader];
-  // Whoever just got the turn may have been on another page. That page counts only once they know about it.
-  if (here?.book === table.book.id && here.turn === table.turn) moveRoom(here.page);
+  const presence = others[reader];
+  // A new reader may still be on another page. Their page counts once they know they have the turn.
+  if (presence?.book === table.book.id && presence.turn === table.turn) moveRoom(presence.page);
   if (!together) return;
   if (get().following) setPage(get().table!.page, true);
   else set({ following: isWithRoom() });
+}
+
+/** The new reader continues from the page the room is on. */
+function startMyTurn(table: Table) {
+  const hasReaderLeft = table.reader !== myId();
+  set({ handUp: null, following: true, barsShown: true });
+  setPage(table.page);
+  // The turn fell back to the holder. Tell the others.
+  if (hasReaderLeft) setTable({ reader: myId() });
+  showNotice(
+    hasReaderLeft ? 'The reader left. It’s your turn to read.' : 'It’s your turn to read.',
+  );
 }

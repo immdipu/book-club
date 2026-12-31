@@ -1,6 +1,5 @@
-/* Book Club: a page, and thin tools around it. The only colours are the people's own, and the yellow of a highlight. */
-
 :root {
+  /* The colours of the people. inkOf() picks one, and --mine is this person's own. */
   --ink-0: #ffe17d;
   --ink-1: #ffb3d0;
   --ink-2: #a3d9fb;
@@ -43,7 +42,7 @@
   --shade: 67, 55, 42;
 }
 [data-theme='night'] {
-  /* On dark paper the light yellow turns green. */
+  /* The light yellow would turn green on dark paper. */
   --marker: #ffc42e;
   --spoken: #24485c;
   --desk: #10181c;
@@ -60,9 +59,6 @@
 
 * {
   box-sizing: border-box;
-}
-.app {
-  --float: 0 0 0 1px var(--line), 0 14px 34px -16px rgba(var(--shade), 0.4);
 }
 html,
 body,
@@ -122,13 +118,15 @@ button:disabled {
 .lucide {
   stroke-width: 1.5;
 }
+
 iframe {
   border: 0;
   display: block;
   pointer-events: none;
-  /* Without this, browsers paint a white box behind Free4Talk's see-through frames. */
+  /* Without this, browsers paint a white box behind Free4Talk's transparent frames. */
   color-scheme: light;
 }
+
 :focus-visible {
   outline: 2px solid var(--text);
   outline-offset: 2px;
@@ -136,12 +134,13 @@ iframe {
 .sheet:focus-visible {
   outline: none;
 }
-/* There is no room for a ring around these. */
+/* There is no room for a ring outside these. */
 .held-bar :focus-visible,
 .hint :focus-visible,
 .notice :focus-visible {
   outline-offset: -4px;
 }
+
 .for-screen-readers {
   position: absolute;
   width: 1px;
@@ -152,12 +151,11 @@ iframe {
 }
 
 .app {
+  --float: 0 0 0 1px var(--line), 0 14px 34px -16px rgba(var(--shade), 0.4);
   position: relative;
   height: 100%;
   overflow: hidden;
 }
-
-/* ---------- Buttons ---------- */
 
 .primary,
 .quiet,
@@ -178,7 +176,7 @@ iframe {
     background-color 120ms,
     box-shadow 120ms;
 }
-/* Slim to look at, but as easy to hit with a thumb as a big one. */
+/* The area to tap is larger than the button looks. */
 .primary::after,
 .quiet::after,
 .plain::after {
@@ -192,7 +190,6 @@ iframe {
 .icon:active {
   transform: scale(0.97);
 }
-/* The main thing to do has my own colour. */
 .primary {
   background: var(--mine);
   color: var(--on-ink);
@@ -206,6 +203,7 @@ iframe {
 .plain {
   color: var(--soft);
 }
+
 .icon {
   display: grid;
   place-items: center;
@@ -228,8 +226,6 @@ iframe {
   }
 }
 
-/* ---------- People ---------- */
-
 .avatar {
   display: block;
   flex: none;
@@ -245,6 +241,7 @@ iframe {
   border-radius: 50%;
   overflow: hidden;
 }
+
 .faces {
   display: flex;
   align-items: center;
@@ -263,4 +260,13 @@ iframe {
 .faces-button {
   height: 44px;
   padding: 0 6px 0 8px;
+}
+
+/* Avoids a single word on the last line. */
+.home-note,
+.shelf-note,
+.question p,
+.notice span,
+.no-meaning {
+  text-wrap: pretty;
 }

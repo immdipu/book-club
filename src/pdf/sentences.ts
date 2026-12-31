@@ -1,36 +1,39 @@
-// Cuts a page into pieces that a voice can read aloud one after another.
 import { type PageText, textBetween } from './pageText.ts';
 
 export type Sentence = { from: number; to: number };
 
-const lastMark = /[.!?…。！？؟।]["'”’»)\]]*$/u;
+const endMark = /[.!?…。！？؟।]["'”’»)\]]*$/u;
 /** "Mr." and the first letter of a name do not end a sentence. */
-const shortName = /^["'“‘(]*(Mr|Mrs|Ms|Dr|St|Prof|Sr|Jr|\p{Lu})\.$/u;
+const abbreviation = /^["'“‘(]*(Mr|Mrs|Ms|Dr|St|Prof|Sr|Jr|\p{Lu})\.$/u;
 /** “Why?” asked the boy. That is one sentence. */
-const goesOn = /^\p{Ll}/u;
-const pause = /[,;:—、，；]["'”’»)\]]*$/u;
+const lowercaseStart = /^\p{Ll}/u;
+const pauseMark = /[,;:—、，；]["'”’»)\]]*$/u;
 
-// Some voices give up after 15 seconds, so nothing longer is ever said in one go.
-const longEnough = 150;
-const longest = 240;
+// Some voices stop after 15 seconds, so long sentences are cut, at a pause if there is one.
+const pauseLength = 150;
+const maxLength = 240;
 
+/** Cuts a page into sentences for reading aloud. */
 export function sentencesOf({ words, paragraphs }: PageText): Sentence[] {
   const sentences: Sentence[] = [];
-  for (const { from: first, to: last, kind } of paragraphs) {
-    if (kind === 'page number') continue;
-    let from = first;
+  for (const paragraph of paragraphs) {
+    if (paragraph.kind === 'page number') continue;
+    let from = paragraph.from;
     let length = 0;
-    for (let index = first; index <= last; index += 1) {
+    for (let index = paragraph.from; index <= paragraph.to; index += 1) {
       const { text, glued } = words[index];
-      // One letter of Chinese or Japanese takes about as long to say as three of ours.
+      // One Chinese or Japanese letter takes about as long to say as three Latin ones.
       length += glued ? text.length * 3 : text.length + 1;
       const isEnd =
-        lastMark.test(text) && !shortName.test(text) && !goesOn.test(words[index + 1]?.text ?? '');
-      const isBreath = length > longest || (length > longEnough && pause.test(text));
-      if (!isEnd && !isBreath && index < last) continue;
+        endMark.test(text) &&
+        !abbreviation.test(text) &&
+        !lowercaseStart.test(words[index + 1]?.text ?? '');
+      const isTooLong = length > maxLength || (length > pauseLength && pauseMark.test(text));
+      if (!isEnd && !isTooLong && index < paragraph.to) continue;
       // Stars and lines between two chapters have no sound.
-      if (/[\p{L}\p{N}]/u.test(textBetween(words, from, index)))
+      if (/[\p{L}\p{N}]/u.test(textBetween(words, from, index))) {
         sentences.push({ from, to: index });
+      }
       from = index + 1;
       length = 0;
     }

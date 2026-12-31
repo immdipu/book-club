@@ -2,7 +2,6 @@ import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 're
 import { stopOpening } from '../room/opening.ts';
 import { get, set, useApp } from '../state.ts';
 
-/** A question in front of everything else. The browser keeps the keyboard inside, and Escape closes it. */
 export function Card({
   title,
   onClose,
@@ -14,9 +13,9 @@ export function Card({
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   useLayoutEffect(() => {
-    const before = document.activeElement as HTMLElement | null;
+    const previousFocus = document.activeElement as HTMLElement | null;
     dialog.current?.showModal();
-    return () => before?.focus?.({ preventScroll: true });
+    return () => previousFocus?.focus?.({ preventScroll: true });
   }, []);
   return (
     <dialog
@@ -24,8 +23,11 @@ export function Card({
       className="question-back"
       aria-label={title}
       onClose={onClose}
-      onClick={(event) => event.target === event.currentTarget && onClose()}
-      // The page behind must not turn while someone answers.
+      onClick={(event) => {
+        // The dialog itself is only hit outside the card.
+        if (event.target === event.currentTarget) onClose();
+      }}
+      // The arrow keys must not turn the page behind the dialog.
       onKeyDown={(event) => event.stopPropagation()}
     >
       <div className="question">
@@ -36,16 +38,18 @@ export function Card({
   );
 }
 
-/** It can come up by itself when the room opens a book, so it never takes the keyboard from the room's chat. */
+/** The room can open a book at any time, so this never takes the focus away from the chat. */
 export function OpeningCover() {
   const opening = useApp((state) => state.opening);
   useEffect(() => {
     if (!opening) return;
-    const press = (event: KeyboardEvent) =>
-      event.key === 'Escape' && !get().passwordQuestion && stopOpening();
-    window.addEventListener('keydown', press);
-    return () => window.removeEventListener('keydown', press);
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape' && !get().passwordQuestion) stopOpening();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, [opening]);
+
   if (!opening) return null;
   return (
     <div className="opening" role="status">
@@ -62,7 +66,8 @@ export function PasswordCard() {
   const question = useApp((state) => state.passwordQuestion);
   const [password, setPassword] = useState('');
   if (!question) return null;
-  const answer = () => {
+
+  const submit = () => {
     if (!password) return;
     setPassword('');
     question.answer(password);
@@ -71,6 +76,7 @@ export function PasswordCard() {
     setPassword('');
     question.answer(null);
   };
+
   return (
     <Card title="This PDF is locked" onClose={cancel}>
       <p>
@@ -85,13 +91,15 @@ export function PasswordCard() {
         autoComplete="off"
         enterKeyHint="go"
         onChange={(event) => setPassword(event.target.value)}
-        onKeyDown={(event) => event.key === 'Enter' && answer()}
+        onKeyDown={(event) => {
+          if (event.key === 'Enter') submit();
+        }}
       />
       <div className="question-buttons">
         <button className="quiet" onClick={cancel}>
           Cancel
         </button>
-        <button className="primary" onClick={answer} disabled={!password}>
+        <button className="primary" onClick={submit} disabled={!password}>
           Open
         </button>
       </div>
@@ -99,7 +107,7 @@ export function PasswordCard() {
   );
 }
 
-/** With whole long titles the question would be taller than a low window. */
+/** With a long title the card would not fit into a low window. */
 const shorten = (title: string) => (title.length > 40 ? `${title.slice(0, 38).trimEnd()}…` : title);
 
 export function SwapCard() {

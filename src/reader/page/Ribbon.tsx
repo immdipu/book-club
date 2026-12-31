@@ -1,11 +1,11 @@
 import { toggleBookmark } from '../../book/currentBook.ts';
 import { useApp } from '../../state.ts';
 
-/** The bookmark: a ribbon that hangs from the top corner of the page. */
+/** The bookmark button in the corner of a page. */
 export function Ribbon({ page }: { page: number }) {
   const isMarked = useApp((state) => state.bookmarks.includes(page));
-  const canKeep = useApp((state) => state.book?.pages.kind === 'here');
-  if (!canKeep) return null;
+  const hasPdf = useApp((state) => state.book?.pages.kind === 'here');
+  if (!hasPdf) return null;
   return (
     <button
       className={isMarked ? 'ribbon on' : 'ribbon'}

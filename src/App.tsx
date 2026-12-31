@@ -26,7 +26,7 @@ export function App() {
       style={{ '--mine': inkOf(ink) } as CSSProperties}
     >
       {hasBook ? <Reader /> : <Home />}
-      {/* Somebody may ask the host about another book while the host looks at the shelf. */}
+      {/* The host can be asked about another book while on the home screen. */}
       {!hasBook && <TurnBar />}
       <PdfPicker />
       {isDropping && <div className="drop-here">Drop the PDF to open it</div>}
@@ -40,28 +40,28 @@ export function App() {
 }
 
 function useDroppedFiles() {
-  const [isDropping, setDropping] = useState(false);
+  const [isDropping, setIsDropping] = useState(false);
   useEffect(() => {
-    let leaving: ReturnType<typeof setTimeout>;
-    const over = (event: DragEvent) => {
+    let hideTimer: ReturnType<typeof setTimeout>;
+    const onDragOver = (event: DragEvent) => {
       if (!event.dataTransfer?.types.includes('Files')) return;
       event.preventDefault();
-      clearTimeout(leaving);
-      setDropping(true);
-      // The browser repeats "dragover" while the file is above the app, and stops when it leaves.
-      leaving = setTimeout(() => setDropping(false), 200);
+      clearTimeout(hideTimer);
+      setIsDropping(true);
+      // "dragover" repeats while the file is over the app, and stops when it leaves.
+      hideTimer = setTimeout(() => setIsDropping(false), 200);
     };
-    const drop = (event: DragEvent) => {
+    const onDrop = (event: DragEvent) => {
       event.preventDefault();
-      setDropping(false);
+      setIsDropping(false);
       const file = event.dataTransfer?.files[0];
       if (file) void startReading((signal) => openFile(file, signal));
     };
-    window.addEventListener('dragover', over);
-    window.addEventListener('drop', drop);
+    window.addEventListener('dragover', onDragOver);
+    window.addEventListener('drop', onDrop);
     return () => {
-      window.removeEventListener('dragover', over);
-      window.removeEventListener('drop', drop);
+      window.removeEventListener('dragover', onDragOver);
+      window.removeEventListener('drop', onDrop);
     };
   }, []);
   return isDropping;

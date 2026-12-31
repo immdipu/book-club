@@ -8,7 +8,7 @@ export function useInk(id: string): number {
   return useApp((state) => (state.me?.id === id ? state.ink : (state.others[id]?.ink ?? 0)));
 }
 
-/** Someone's picture, drawn by Free4Talk, with a ring in that person's own colour. */
+/** Apps don't get names or pictures from Free4Talk. It shows them in its own frames. */
 export const Avatar = memo(function Avatar({ id, size }: { id: string; size: number }) {
   const ink = useInk(id);
   return (
@@ -28,9 +28,9 @@ export const Avatar = memo(function Avatar({ id, size }: { id: string; size: num
   );
 });
 
+// The --text colours from base.css. The frame cannot read the CSS variables of the app.
 const nameColors = { white: '#262b2f', sepia: '#43372a', night: '#dde4e8' };
 
-/** Someone's name, drawn by Free4Talk. */
 export const Name = memo(function Name({ id, width }: { id: string; width: number }) {
   const theme = useApp((state) => state.look.theme);
   return (

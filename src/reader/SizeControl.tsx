@@ -1,15 +1,15 @@
 import { Minus, Plus } from 'lucide-react';
 import { useState } from 'react';
+import { useApp } from '../state.ts';
 import {
   changeTextSize,
   changeZoom,
-  textSizeLimits,
   scrollFromArrow,
+  textSizeLimits,
   zoomLimits,
 } from './page/Pages.tsx';
-import { useApp } from '../state.ts';
 
-/** Smaller, bigger, or any number: the page in percent, or the letters of the large text. */
+/** Changes the zoom of the page in percent, or the letter size of the large text. */
 export function SizeControl({ className, name }: { className: string; name?: string }) {
   const isText = useApp((state) => state.look.view === 'text');
   const size = useApp(({ look }) =>
@@ -19,9 +19,9 @@ export function SizeControl({ className, name }: { className: string; name?: str
   const { least, most, step } = isText
     ? textSizeLimits
     : { least: zoomLimits.least * 100, most: zoomLimits.most * 100, step: 25 };
-  const change = (wanted: number) => {
-    if (isText) changeTextSize(wanted);
-    else changeZoom(wanted / 100);
+  const change = (newSize: number) => {
+    if (isText) changeTextSize(newSize);
+    else changeZoom(newSize / 100);
   };
   const shown = typed ?? String(size);
 
@@ -30,6 +30,7 @@ export function SizeControl({ className, name }: { className: string; name?: str
       className={className}
       role="group"
       aria-label="Size"
+      // Without a name it lies on top of the page, and the wheel should still scroll the page.
       onWheel={name ? undefined : scrollFromArrow}
     >
       <button
@@ -53,7 +54,7 @@ export function SizeControl({ className, name }: { className: string; name?: str
           onChange={(event) => {
             const digits = event.target.value.replace(/\D/g, '').slice(0, 3);
             setTyped(digits);
-            // The first digit of a longer number is no size yet.
+            // While someone types 150, the 1 alone is not a size yet.
             if (Number(digits) >= least) change(Number(digits));
           }}
           onBlur={() => {

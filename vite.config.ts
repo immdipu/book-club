@@ -2,60 +2,66 @@ import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Connect, type Plugin } from 'vite';
 
-// pdf.js loads its workers, fonts and character maps by address, so they are copied next to the app.
-const pdfjs = 'node_modules/pdfjs-dist';
-const copiedWorker = 'public/pdfjs/pdf.worker.min.mjs';
-const forOlderBrowsers = readFileSync('src/pdf/olderBrowsers.js', 'utf8');
-const readWorker = (file: string) =>
-  forOlderBrowsers + readFileSync(`${pdfjs}/legacy/build/${file}`, 'utf8');
+// pdf.js and the reading voice load parts of themselves by URL, so those files are copied into public/.
+copyPdfJs();
+copyPhonon();
 
-// pdf.js turns Arabic round sign by sign. One sign can stand for two letters, so its letters are turned round first.
-const addsLetters = 'u||m.str.push(d);';
-const addsArabicLetters =
-  'u||m.str.push(/[\\u0590-\\u08ff\\ufb1d-\\ufdff\\ufe70-\\ufefc]/.test(d)?[...d.normalize("NFKC")].reverse().join(""):d);';
-const worker = readWorker('pdf.worker.min.mjs').replace(addsLetters, () => addsArabicLetters);
-if (!worker.includes(addsArabicLetters)) {
-  throw new Error(
-    'pdf.js has changed, so its Arabic can no longer be repaired. See vite.config.ts.',
-  );
-}
+function copyPdfJs() {
+  const source = 'node_modules/pdfjs-dist';
+  const workerCopy = 'public/pdfjs/pdf.worker.min.mjs';
+  const polyfills = readFileSync('src/pdf/olderBrowsers.js', 'utf8');
+  const readWorker = (file: string) =>
+    polyfills + readFileSync(`${source}/legacy/build/${file}`, 'utf8');
 
-if (!existsSync(copiedWorker) || readFileSync(copiedWorker, 'utf8') !== worker) {
+  // pdf.js reverses Arabic text sign by sign, but one sign can stand for two letters.
+  // Reversing the letters inside each sign first gives the right order in the end.
+  const original = 'u||m.str.push(d);';
+  const patched =
+    'u||m.str.push(/[\\u0590-\\u08ff\\ufb1d-\\ufdff\\ufe70-\\ufefc]/.test(d)?[...d.normalize("NFKC")].reverse().join(""):d);';
+  const worker = readWorker('pdf.worker.min.mjs').replace(original, () => patched);
+  if (!worker.includes(patched)) {
+    throw new Error(
+      'pdf.js has changed, so its Arabic can no longer be repaired. See vite.config.ts.',
+    );
+  }
+
+  if (existsSync(workerCopy) && readFileSync(workerCopy, 'utf8') === worker) return;
   for (const folder of ['cmaps', 'standard_fonts', 'wasm', 'iccs']) {
-    cpSync(`${pdfjs}/${folder}`, `public/pdfjs/${folder}`, {
+    cpSync(`${source}/${folder}`, `public/pdfjs/${folder}`, {
       recursive: true,
       filter: (path) => !path.includes('quickjs'),
     });
   }
   writeFileSync('public/pdfjs/pdf.renderer.min.mjs', readWorker('pdf.renderer.min.mjs'));
-  // The worker comes last. If something fails before it, the next start copies everything again.
-  writeFileSync(copiedWorker, worker);
+  // Written last. If something fails before this, the next start copies everything again.
+  writeFileSync(workerCopy, worker);
 }
 
-// The voice that sounds human also loads its parts by address. The build for several threads never runs in Free4Talk's frame.
-const phonon = 'node_modules/phonon-tts';
-const phononVersion = JSON.parse(readFileSync(`${phonon}/package.json`, 'utf8')).version;
-const copiedPhonon = 'public/phonon/version.txt';
-if (!existsSync(copiedPhonon) || readFileSync(copiedPhonon, 'utf8') !== phononVersion) {
+function copyPhonon() {
+  const source = 'node_modules/phonon-tts';
+  const versionFile = 'public/phonon/version.txt';
+  const { version } = JSON.parse(readFileSync(`${source}/package.json`, 'utf8'));
+  if (existsSync(versionFile) && readFileSync(versionFile, 'utf8') === version) return;
   rmSync('public/phonon', { recursive: true, force: true });
-  cpSync(phonon, 'public/phonon', {
+  cpSync(source, 'public/phonon', {
     recursive: true,
+    // The build with threads cannot run inside Free4Talk's iframe.
     filter: (path) => !/wasm-threads|\.d\.ts$|README|package\.json/.test(path),
   });
-  writeFileSync(copiedPhonon, phononVersion);
+  writeFileSync(versionFile, version);
 }
 
-/** The pretend Free4Talk room, for testing on this computer. It is never part of the published app. */
+/** Serves a fake Free4Talk room for testing on this computer. It is not part of the built app. */
 function testRoom(): Plugin {
+  const files: Record<string, string> = {
+    '/room': 'dev/room.html',
+    '/external-app-client.html': 'dev/external-app-client.html',
+  };
   const serve: Connect.NextHandleFunction = (request, response, next) => {
-    const path = (request.url ?? '').split('?')[0];
-    const files: Record<string, string> = {
-      '/room': 'dev/room.html',
-      '/external-app-client.html': 'dev/external-app-client.html',
-    };
-    if (!files[path]) return next();
+    const file = files[(request.url ?? '').split('?')[0]];
+    if (!file) return next();
     response.setHeader('content-type', 'text/html; charset=utf-8');
-    response.end(readFileSync(files[path]));
+    response.end(readFileSync(file));
   };
   return {
     name: 'test-room',
@@ -70,10 +76,10 @@ export default defineConfig({
   build: {
     outDir: 'book-club',
     emptyOutDir: true,
-    // The pdf.js workers are copied as they are, and older browsers than these cannot read them.
+    // The pdf.js workers are copied as they are and do not run in browsers older than these.
     target: ['chrome94', 'safari16.4', 'ios16.4', 'firefox98'],
     chunkSizeWarningLimit: 700,
-    // The licences of everything inside the built app travel with it.
+    // Ships the licences of all packages with the app.
     license: { fileName: 'licenses.md' },
   },
   server: { port: 5174, strictPort: true, host: true },

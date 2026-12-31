@@ -1,27 +1,9 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { buildPageText, type TextPiece } from '../../src/pdf/buildPageText.ts';
-import { packPageText, unpackPageText } from '../../src/pdf/packPageText.ts';
 import { cutIntoWords, isReadable, textBetween, wholeWord } from '../../src/pdf/pageText.ts';
 import { findOnPage } from '../../src/pdf/search.ts';
-import { sentencesOf } from '../../src/pdf/sentences.ts';
-import { boxesFor, findWordAt } from '../../src/pdf/wordBoxes.ts';
-
-const measure = (text: string) => text.length;
-const piece = (
-  str: string,
-  x: number,
-  baseline: number,
-  more: Partial<TextPiece> & { size?: number } = {},
-): TextPiece => ({
-  str,
-  matrix: [more.size ?? 10, 0, 0, more.size ?? 10, x, baseline],
-  width: str.length * 5,
-  font: 'serif',
-  endsLine: true,
-  ...more,
-});
-const page = (...pieces: TextPiece[]) => buildPageText(pieces, 400, 600, measure);
+import { findWordAt } from '../../src/pdf/wordBoxes.ts';
+import { page, piece } from './printPage.ts';
 
 test('words get their own place on the page', () => {
   const text = page(piece('The river town', 40, 100));
@@ -60,7 +42,7 @@ test('paragraphs, headings and page numbers are told apart', () => {
     piece('17', 200, 585),
   );
   assert.deepEqual(
-    text.paragraphs.map((one) => one.kind),
+    text.paragraphs.map((paragraph) => paragraph.kind),
     ['heading', 'text', 'text', 'page number'],
   );
   assert.match(
@@ -71,15 +53,14 @@ test('paragraphs, headings and page numbers are told apart', () => {
 });
 
 const wholeLine = 'some words that fill the whole line of this page here';
-/** Prints lines under each other and gives back the paragraphs. Spaces in front move a line in, '' leaves a gap. */
+
+/** Prints the lines below each other. Spaces in front indent a line, and '' leaves a gap. */
 const paragraphsOf = (lines: string[]) => {
-  const place = (line: string) => 40 + line.search(/\S/) * 5;
+  const left = (line: string) => 40 + line.search(/\S/) * 5;
   const text = page(
-    ...lines.flatMap((line, row) =>
-      line ? [piece(line.trim(), place(line), 100 + row * 14)] : [],
-    ),
+    ...lines.flatMap((line, row) => (line ? [piece(line.trim(), left(line), 100 + row * 14)] : [])),
   );
-  return text.paragraphs.map((one) => textBetween(text.words, one.from, one.to));
+  return text.paragraphs.map(({ from, to }) => textBetween(text.words, from, to));
 };
 
 test('every verse begins a new line', () => {
@@ -177,9 +158,9 @@ test('Arabic stored letter by letter, backwards, is read the right way round', (
   const drawn = ['12', ' ', 'ﺪ', 'ﻳ', 'ﺪ', 'ﺟ', ' ', 'ﺏ', 'ﺎ', 'ﺘ', 'ﻛ'];
   let x = 40;
   const pieces = drawn.map((str) => {
-    const one = piece(str, x, 100, { endsLine: false });
+    const left = x;
     x += str.length * 5;
-    return one;
+    return piece(str, left, 100, { endsLine: false });
   });
   const text = page(...pieces);
   assert.equal(textBetween(text.words, 0, 9), letters);
@@ -199,7 +180,7 @@ test('a vowel sign stays inside its Arabic word', () => {
     piece('عال', 50, 100),
   );
   assert.equal(text.words.map((word) => word.text).join('|'), 'عاليًا');
-  // The same when pdf.js says that the line ends after the sign.
+  // Sometimes pdf.js says that the line ends after the sign.
   const early = page(
     { ...sign, endsLine: true },
     piece('ﺎ', 40, 100, loose),
@@ -210,16 +191,16 @@ test('a vowel sign stays inside its Arabic word', () => {
 });
 
 test('an English name inside Arabic stays in order', () => {
-  const pieces = [
-    piece('هنا', 40, 100, { endsLine: false }),
-    piece(' ', 55, 100, { endsLine: false }),
-  ];
-  pieces.push(
-    piece('Oscar ', 60, 100, { endsLine: false }),
-    piece('Wilde', 90, 100, { endsLine: false }),
+  const inside = { endsLine: false };
+  const text = page(
+    piece('كان الأمير السعيد', 40, 80),
+    piece('هنا', 40, 100, inside),
+    piece(' ', 55, 100, inside),
+    piece('Oscar ', 60, 100, inside),
+    piece('Wilde', 90, 100, inside),
+    piece(' ', 115, 100, inside),
+    piece('الكاتب', 120, 100),
   );
-  pieces.push(piece(' ', 115, 100, { endsLine: false }), piece('الكاتب', 120, 100));
-  const text = page(piece('كان الأمير السعيد', 40, 80), ...pieces);
   assert.equal(textBetween(text.words, 3, 9), 'الكاتب Oscar Wilde هنا');
 });
 
@@ -268,96 +249,4 @@ test('Hebrew with vowel points does not fall apart at blanks without width', () 
     piece('ברא', 50, 100),
   );
   assert.equal(text.words[0].text, 'בראית');
-});
-
-test('a highlight over two lines has two strokes', () => {
-  const text = page(piece('one two', 40, 100), piece('three four', 40, 114));
-  assert.equal(boxesFor(text.words, 1, 2).length, 2);
-});
-
-test('search ignores capitals, accents and curly quotes, and finds phrases', () => {
-  const text = page(piece('Alice’s CAFÉ was open', 40, 100));
-  const [hit] = findOnPage(text, 4, "alice's cafe");
-  assert.deepEqual([hit.page, hit.from, hit.to, hit.after], [4, 0, 1, 'was open']);
-});
-
-test('search finds a word that a line end cuts in two', () => {
-  const text = page(piece('a plat-', 40, 100), piece('inum chain', 40, 114));
-  const [hit] = findOnPage(text, 0, 'platinum chain');
-  assert.deepEqual([hit.from, hit.to, hit.match], [1, 3, 'platinum chain']);
-});
-
-test('search keeps the vowel signs of Hindi and Thai, which make another word', () => {
-  assert.equal(findOnPage(page(piece('रोम का राजा', 40, 100)), 0, 'राम').length, 0);
-  assert.equal(findOnPage(page(piece('ไม้', 40, 100)), 0, 'ไม่').length, 0);
-  assert.equal(findOnPage(page(piece('ज़मीन', 40, 100)), 0, 'जमीन').length, 1);
-  assert.equal(findOnPage(page(piece('Việt', 40, 100)), 0, 'viet').length, 1);
-});
-
-test('page text survives the trip, and broken text is refused', () => {
-  const text = page(piece('The river town', 40, 100));
-  const copy = unpackPageText(JSON.parse(JSON.stringify(packPageText(text))))!;
-  assert.deepEqual(
-    copy.words.map((word) => word.text),
-    ['The', 'river', 'town'],
-  );
-  assert.deepEqual(copy.paragraphs, text.paragraphs);
-  const broken = [
-    null,
-    'x',
-    {},
-    { size: [0, 0], words: [], paragraphs: [] },
-    { size: [1, 1], words: [['a']], paragraphs: [] },
-  ];
-  for (const one of broken) assert.equal(unpackPageText(one), null);
-  assert.equal(
-    unpackPageText({ size: [1, 1], words: [], paragraphs: [[0, 3, 'text']] }),
-    null,
-    'points past the last word',
-  );
-  const words = ['a', 'b', 'c'].map((word) => [word, 1, 1, 1, 1, 0, 0]);
-  assert.ok(
-    unpackPageText({
-      size: [1, 1],
-      words,
-      paragraphs: [
-        [0, 1, 'text'],
-        [2, 2, 'heading'],
-      ],
-    }),
-  );
-  assert.equal(
-    unpackPageText({
-      size: [1, 1],
-      words,
-      paragraphs: [
-        [0, 1, 'text'],
-        [1, 2, 'text'],
-      ],
-    }),
-    null,
-    'overlapping',
-  );
-});
-
-test('a page is cut into sentences for the voice', () => {
-  const read = (text: ReturnType<typeof page>) =>
-    sentencesOf(text).map(({ from, to }) => textBetween(text.words, from, to));
-  assert.deepEqual(
-    read(
-      page(
-        piece('Dear Mr. Rat, come in! “Why?” asked he.', 40, 100),
-        piece('* * *', 40, 160),
-        piece('17', 200, 585),
-      ),
-    ),
-    ['Dear Mr. Rat, come in!', '“Why?” asked he.'],
-  );
-  const long = page(
-    ...Array.from({ length: 12 }, (_, line) =>
-      piece('and on, and on it goes without an end', 40, 100 + line * 14),
-    ),
-  );
-  assert.ok(read(long).length > 1 && read(long).every((one) => one.length < 260));
-  assert.equal(read(long).join(' '), textBetween(long.words, 0, long.words.length - 1));
 });

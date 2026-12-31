@@ -1,25 +1,23 @@
 import { closeBook } from '../book/currentBook.ts';
+import { get, set, showNotice } from '../state.ts';
 import { joinTable, joinWith, leaveTable, putOnTable } from './opening.ts';
 import {
-  isSelfBlocked,
+  canChangeBook,
   canJoin,
   companions,
   isMyTurn,
-  canChangeBook,
+  isSelfBlocked,
   othersNeedMyPages,
 } from './permissions.ts';
-import { setTable, sendPresence } from './table.ts';
+import { sendPresence, setTable } from './table.ts';
 import { takeTurn } from './turns.ts';
-import { get, set, showNotice } from '../state.ts';
-
-// ---- Leaving ----
 
 function askBeforeStopping(stop: () => void) {
   if (othersNeedMyPages(get())) set({ stopQuestion: stop, sheet: null });
   else stop();
 }
 
-/** Back to the books. */
+/** Goes back to the start screen. */
 export function leaveBook() {
   askBeforeStopping(() => {
     leaveTable();
@@ -28,7 +26,7 @@ export function leaveBook() {
   });
 }
 
-/** Keep reading this book, but only on my own screen. */
+/** Keeps the book open, but only on this device. */
 export function readAlone() {
   askBeforeStopping(() => {
     const hadTurn = isMyTurn(get());
@@ -37,7 +35,7 @@ export function readAlone() {
     const turn = get().table?.turn;
     showNotice('You read alone now.', undefined, () => {
       readTogether();
-      // Unless somebody has given the turn to another person since.
+      // Take the turn back, unless the table has changed since.
       if (hadTurn && get().together && get().table?.turn === turn) takeTurn();
     });
   });
@@ -46,13 +44,13 @@ export function readAlone() {
 /** The owner of the room ends a book that somebody else opened. */
 export function closeForEveryone() {
   const { together } = get();
-  // The table keeps the holder's name. From this their app knows that it means their book.
+  // The holder stays the same, so their app knows that its own book was closed.
   setTable({ book: null });
   if (together) closeBook();
   sendPresence();
 }
 
-/** Back from reading alone: to the room's book, or with my book when nobody else is reading. */
+/** Ends reading alone: joins the room's book, or shares this one when nobody else is reading. */
 export function readTogether() {
   const state = get();
   const { book, table } = state;
@@ -61,7 +59,10 @@ export function readTogether() {
   if (companions(state).length === 0 || !canJoin(state)) {
     if (canChangeBook(state)) putOnTable(book);
     else if (!isSelfBlocked(state)) set({ offer: book.key });
-  } else if (table?.book?.key === book.key) joinWith(book);
-  else void joinTable();
+  } else if (table?.book?.key === book.key) {
+    joinWith(book);
+  } else {
+    void joinTable();
+  }
   sendPresence();
 }

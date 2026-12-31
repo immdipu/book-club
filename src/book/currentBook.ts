@@ -4,9 +4,7 @@ import { textBetween } from '../pdf/pageText.ts';
 import type { Mark } from '../room/messages.ts';
 import { changeLook, get, type OpenBook, set } from '../state.ts';
 
-// ---- Reading ----
-
-/** Puts a book on the screen, at the page where this person stopped last time unless told otherwise. */
+/** Shows a book at `startPage`, or else at the page where this person stopped last time. */
 export function showBook(book: OpenBook, startPage?: number) {
   const before = get().book;
   if (before) {
@@ -14,8 +12,8 @@ export function showBook(book: OpenBook, startPage?: number) {
     closePages(before);
   }
   const { library, look, visit } = get();
-  const saved = library.find((one) => one.key === book.key);
-  // From another room or another day, all of them are simply mine, and private.
+  const saved = library.find((savedBook) => savedBook.key === book.key);
+  // Marks from an earlier visit lose their author. `by: null` means private to this person.
   const isSameVisit = saved?.visit === visit;
   const page = Math.min(startPage ?? saved?.page ?? 0, book.pageCount - 1);
   set({
@@ -43,7 +41,7 @@ export function closeBook() {
   saveNow();
   const { book } = get();
   if (book) closePages(book);
-  // "It's your turn to read" means nothing at the shelf.
+  // The notice goes too: "It's your turn to read" makes no sense without a book.
   set({
     book: null,
     together: false,
@@ -58,7 +56,7 @@ export function closeBook() {
   });
 }
 
-/** The meaning of a word stays open while someone else turns the page. */
+/** `isLed` is true when someone else turns the page. An open word card then stays open. */
 export function setPage(page: number, isLed = false) {
   const { book, asked } = get();
   if (!book) return;
@@ -76,7 +74,7 @@ export function setZoom(zoom: number) {
 export function toggleBookmark(page: number) {
   const { bookmarks } = get();
   const next = bookmarks.includes(page)
-    ? bookmarks.filter((one) => one !== page)
+    ? bookmarks.filter((bookmark) => bookmark !== page)
     : [...bookmarks, page].sort((a, b) => a - b);
   set({ bookmarks: next });
   saveSoon();
@@ -89,10 +87,10 @@ export function setMarks(marks: Mark[]) {
 
 export async function rememberWord(word: string, page: number, index: number) {
   const { book, words } = get();
-  if (!book || words.some((one) => one.word === word)) return;
+  if (!book || words.some((saved) => saved.word === word)) return;
   const text = await pageText(book, page).catch(() => null);
   if (!text || get().book !== book) return;
-  const paragraph = text.paragraphs.find((one) => index >= one.from && index <= one.to);
+  const paragraph = text.paragraphs.find(({ from, to }) => index >= from && index <= to);
   const from = Math.max(paragraph?.from ?? 0, index - 8);
   const to = Math.min(paragraph?.to ?? index, index + 8);
   set({

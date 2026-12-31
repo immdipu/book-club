@@ -1,12 +1,13 @@
 // Makes the PDFs that Chrome prints several times smaller, so a book opens quickly on a slow line.
 import * as mupdf from 'mupdf';
 
-/** How far each glyph moves the pen, in thousandths of the letter size. */
+/** The width of every glyph, in thousandths of the letter size. */
 function readWidths(font) {
-  const inside = font.get('DescendantFonts').get(0);
-  const list = inside.get('W');
-  const usual = inside.get('DW');
+  const descendant = font.get('DescendantFonts').get(0);
+  const list = descendant.get('W');
+  const defaultWidth = descendant.get('DW');
   const widths = new Map();
+  // The list has two forms: "first [width width ...]" and "first last width".
   for (let i = 0; i < list.length;) {
     const first = list.get(i).asNumber();
     const next = list.get(i + 1);
@@ -14,17 +15,18 @@ function readWidths(font) {
       next.forEach((width, index) => widths.set(first + index, width.asNumber()));
       i += 2;
     } else {
-      for (let glyph = first; glyph <= next.asNumber(); glyph += 1)
+      for (let glyph = first; glyph <= next.asNumber(); glyph += 1) {
         widths.set(glyph, list.get(i + 2).asNumber());
+      }
       i += 3;
     }
   }
-  return (glyph) => widths.get(glyph) ?? (usual.isNull() ? 1000 : usual.asNumber());
+  return (glyph) => widths.get(glyph) ?? (defaultWidth.isNull() ? 1000 : defaultWidth.asNumber());
 }
 
 /**
- * Chrome writes "<0088> Tj 4.91 0 Td <0059> Tj 7.75 0 Td …": every letter has its own position. This writes a run of
- * letters as one string, with a small number wherever two letters stand closer or wider than the font says.
+ * Chrome gives every letter its own position: "<0088> Tj 4.91 0 Td <0059> Tj 7.75 0 Td …". This joins them into one
+ * string, with a number wherever two letters are closer or further apart than the font says.
  */
 function joinLetters(content, widthsOf) {
   return content.replace(/BT\n([\s\S]*?)ET\n/g, (_, block) => {
@@ -91,7 +93,7 @@ export function packBook(bytes) {
     const contents = page.get('Contents');
     contents.writeStream(joinLetters(contents.readStream().asString(), widthsOf));
   }
-  // The tags for screen readers of other PDF apps. This app reads the words themselves.
+  // The tags are for screen readers in other PDF apps. Book Club reads the words themselves.
   const root = book.getTrailer().get('Root');
   root.delete('StructTreeRoot');
   root.delete('MarkInfo');

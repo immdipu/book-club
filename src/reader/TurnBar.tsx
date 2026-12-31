@@ -2,15 +2,15 @@ import { Hand, X } from 'lucide-react';
 import { leaveBook } from '../room/leaving.ts';
 import { answerOffer, openMyOffer, takeBackOffer } from '../room/offers.ts';
 import {
-  isSelfBlocked,
+  canChangeBook,
+  canTakeTurn,
   companions,
   deciderOf,
   isBookGone,
   isHandUp,
   isMyTurn,
   isOffering,
-  canChangeBook,
-  canTakeTurn,
+  isSelfBlocked,
   offersToMe,
   readerOf,
 } from '../room/permissions.ts';
@@ -19,7 +19,7 @@ import { set, type State, useApp } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 import { useSettled } from '../ui/useSettled.ts';
 
-/** Taking turns only matters once somebody else is in the book, or would like to open another one. */
+/** The bar is only needed when somebody else is in the book, or when there is an offer to open another one. */
 export function hasTurnBar(state: State): boolean {
   if (!state.me) return false;
   if (offersToMe(state).length > 0) return true;
@@ -27,7 +27,6 @@ export function hasTurnBar(state: State): boolean {
   return companions(state).length > 0 || isBookGone(state);
 }
 
-/** Says whose turn it is to read aloud, and offers the one thing you can do about it. */
 export function TurnBar() {
   const isShown = useApp(hasTurnBar);
   const reader = useApp(readerOf);
@@ -37,11 +36,11 @@ export function TurnBar() {
   const roomPage = useApp((state) => state.table?.page ?? 0);
   const isGone = useApp(isBookGone);
   const isListening = useApp((state) => state.voice !== null);
-  const isAsking = useApp(isOffering);
+  const hasOffered = useApp(isOffering);
   const offer = useApp((state) => offersToMe(state)[0]);
 
   if (!isShown || !me) return null;
-  if (isAsking) return <MyOffer />;
+  if (hasOffered) return <MyOffer />;
   if (offer !== undefined) return <Offer key={offer} id={offer} />;
   if (isGone) {
     return (
@@ -67,25 +66,27 @@ export function TurnBar() {
       </div>
     );
   }
+
   const isAway = !following && roomPage !== page;
-  const news = isListening ? 'Listening together' : 'Reading aloud';
+  const activity = isListening ? 'Listening together' : 'Reading aloud';
   return (
     <div className={isAway ? 'turn-bar away' : 'turn-bar'}>
       <Avatar id={reader} size={26} />
       <span className="turn-text">
         <Name id={reader} width={150} />
-        <span className="turn-note">{isAway ? `On page ${roomPage + 1}` : news}</span>
+        <span className="turn-note">{isAway ? `On page ${roomPage + 1}` : activity}</span>
       </span>
       <ListenerButton isAway={isAway} />
     </div>
   );
 }
 
-/** What I can do while someone else reads: catch up, take the turn, or ask for it. */
+/** What a listener can do: catch up, take the turn, or ask for it. */
 function ListenerButton({ isAway }: { isAway: boolean }) {
-  const mayTake = useApp(canTakeTurn);
+  const canTake = useApp(canTakeTurn);
   const handUp = useApp(isHandUp);
   const isStopped = useApp(isSelfBlocked);
+
   if (isAway) {
     return (
       <button className="primary" onClick={goToRoom}>
@@ -93,7 +94,7 @@ function ListenerButton({ isAway }: { isAway: boolean }) {
       </button>
     );
   }
-  if (mayTake) {
+  if (canTake) {
     return (
       <button className="quiet" onClick={takeTurn}>
         I’ll read
@@ -109,10 +110,10 @@ function ListenerButton({ isAway }: { isAway: boolean }) {
   );
 }
 
-/** Someone would like to open another book, and it is up to me. */
+/** Someone else would like to open another book, and this person decides. */
 function Offer({ id }: { id: string }) {
   const title = useApp((state) => state.others[id]?.offer);
-  // It comes up where "Pass the turn" was, and they can change their mind about the book.
+  // "Open it" appears where "Pass the turn" was, and the other person can switch to another book. So it waits a moment.
   const isReady = useSettled(title) === title;
   return (
     <div className="turn-bar">
@@ -133,18 +134,19 @@ function Offer({ id }: { id: string }) {
   );
 }
 
-/** I asked to open my book for everyone. Until someone answers, I read it alone. */
+/** This person asked to open their book for everyone, and reads it alone until someone answers. */
 function MyOffer() {
   const decider = useApp(deciderOf);
-  const isFree = useApp(canChangeBook);
+  const canOpen = useApp(canChangeBook);
+  const isWaiting = decider !== null && !canOpen;
   return (
     <div className="turn-bar">
-      {decider !== null && !isFree && <Avatar id={decider} size={26} />}
+      {isWaiting && <Avatar id={decider} size={26} />}
       <span className="turn-text">
-        {isFree ? 'You can open this book now' : 'Asked to read together'}
-        {decider !== null && !isFree && <span className="turn-note">Waiting for an answer</span>}
+        {canOpen ? 'You can open this book now' : 'Asked to read together'}
+        {isWaiting && <span className="turn-note">Waiting for an answer</span>}
       </span>
-      {isFree && (
+      {canOpen && (
         <button className="primary" onClick={openMyOffer}>
           For everyone
         </button>
@@ -156,22 +158,19 @@ function MyOffer() {
   );
 }
 
-/** When someone asked to read, the turn goes to them with one tap. */
+/** When someone has asked to read, one tap passes the turn to them. Otherwise it opens the list of people. */
 function MyTurn({ id }: { id: string }) {
   const isListening = useApp((state) => state.leadsVoice);
-  const waiting = useApp((state) => state.hands.find((one) => companions(state).includes(one)));
-  // Somebody who asks at the last moment does not get the turn that was meant for another person.
+  const waiting = useApp((state) => state.hands.find((hand) => companions(state).includes(hand)));
+  const activity = isListening ? 'Listening together' : 'Your turn to read';
+  // Someone who asks at the last moment must not get a turn that was meant for another person.
   const isReady = useSettled(waiting) === waiting && waiting !== undefined;
   return (
     <div className="turn-bar mine">
       <Avatar id={waiting ?? id} size={26} />
       <span className="turn-text">
         {waiting === undefined ? (
-          isListening ? (
-            'Listening together'
-          ) : (
-            'Your turn to read'
-          )
+          activity
         ) : (
           <>
             <Name id={waiting} width={150} />
@@ -189,15 +188,15 @@ function MyTurn({ id }: { id: string }) {
   );
 }
 
-/** In Free4Talk's small floating window there is only room for the most important news. */
+/** For Free4Talk's small floating window, which only has room for one line. */
 export function SmallTurnBar() {
-  const news = useApp((state) => {
+  const message = useApp((state) => {
     if (!hasTurnBar(state)) return null;
     if (offersToMe(state).length > 0) return 'Someone wants to open a book';
     if (!isMyTurn(state)) return null;
     const isAsked = state.hands.some((id) => companions(state).includes(id));
     return isAsked ? 'Someone wants to read' : 'Your turn to read';
   });
-  if (!news) return null;
-  return <div className="small-turn-bar">{news}</div>;
+  if (!message) return null;
+  return <div className="small-turn-bar">{message}</div>;
 }

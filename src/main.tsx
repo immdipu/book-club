@@ -16,7 +16,7 @@ startRoom();
 startListening();
 startQuizzing();
 ignoreStrayTaps();
-// Two fingers make the book bigger, never the whole app.
+// In Safari a pinch would zoom the whole app instead of the page.
 document.addEventListener('gesturestart', (event) => event.preventDefault());
 window.addEventListener('pagehide', saveNow);
 document.addEventListener('visibilitychange', () => {

@@ -3,7 +3,7 @@ import { set } from '../state.ts';
 
 const close = () => set({ sheet: null });
 
-/** A panel that comes up from the bottom on a phone and hangs from the top bar on a wide screen. */
+/** Slides up from the bottom on a phone, and opens below the top bar on a wide screen. */
 export function Sheet({
   title,
   isTall = false,
@@ -14,39 +14,43 @@ export function Sheet({
   children: ReactNode;
 }) {
   const sheet = useRef<HTMLDivElement>(null);
-  const drag = useRef<{ y: number; at: number; moved: number } | null>(null);
+  const drag = useRef<{ startY: number; startTime: number; offset: number } | null>(null);
 
   useEffect(() => {
-    const before = document.activeElement as HTMLElement | null;
-    // Without this, phones scroll the whole app to show the sheet that is still coming up.
+    const previousFocus = document.activeElement as HTMLElement | null;
+    // Without preventScroll, phones scroll the whole app while the sheet slides up.
     sheet.current?.focus({ preventScroll: true });
     return () => {
-      // The person may be typing in the room's chat by now.
-      if (document.hasFocus()) before?.focus?.({ preventScroll: true });
+      // The focus may be in the room's chat by now.
+      if (document.hasFocus()) previousFocus?.focus?.({ preventScroll: true });
     };
   }, []);
 
-  const down = (event: PointerEvent) => {
+  const startDrag = (event: PointerEvent) => {
     if (matchMedia('(min-width: 720px)').matches) return;
     event.currentTarget.setPointerCapture(event.pointerId);
-    drag.current = { y: event.clientY, at: event.timeStamp, moved: 0 };
+    drag.current = { startY: event.clientY, startTime: event.timeStamp, offset: 0 };
     sheet.current!.style.transition = 'none';
   };
-  const move = (event: PointerEvent) => {
+
+  const moveDrag = (event: PointerEvent) => {
     if (!drag.current) return;
-    const distance = event.clientY - drag.current.y;
-    // Pulling up meets resistance, pulling down follows the finger.
-    drag.current.moved = distance < 0 ? distance / 6 : distance;
-    sheet.current!.style.transform = `translateY(${drag.current.moved}px)`;
+    const distance = event.clientY - drag.current.startY;
+    // Down it follows the finger, up it only gives a little.
+    drag.current.offset = distance < 0 ? distance / 6 : distance;
+    sheet.current!.style.transform = `translateY(${drag.current.offset}px)`;
   };
-  const up = (event: PointerEvent) => {
+
+  const endDrag = (event: PointerEvent) => {
     if (!drag.current) return;
-    const { moved, at } = drag.current;
+    const { offset, startTime } = drag.current;
     drag.current = null;
-    const speed = moved / Math.max(1, event.timeStamp - at);
+    const speed = offset / Math.max(1, event.timeStamp - startTime);
     const element = sheet.current!;
     element.style.transition = '';
-    if (moved > element.offsetHeight * 0.35 || (moved > 24 && speed > 0.5)) close();
+    const isFarEnough = offset > element.offsetHeight * 0.35;
+    const isFlick = offset > 24 && speed > 0.5;
+    if (isFarEnough || isFlick) close();
     else element.style.transform = '';
   };
 
@@ -62,10 +66,10 @@ export function Sheet({
       >
         <div
           className="sheet-grip"
-          onPointerDown={down}
-          onPointerMove={move}
-          onPointerUp={up}
-          onPointerCancel={up}
+          onPointerDown={startDrag}
+          onPointerMove={moveDrag}
+          onPointerUp={endDrag}
+          onPointerCancel={endDrag}
           aria-hidden="true"
         >
           <span />

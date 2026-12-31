@@ -1,11 +1,12 @@
-// Word meanings from Wiktionary (free and open, no account). Only the single tapped word is sent.
+// Looks up words in Wiktionary, which is free and needs no account. Only the tapped word is sent.
 import {
+  describeForm,
   type Form,
   harmlessFirst,
   hasTranslationPage,
-  describeForm,
   isAboutBody,
   type Meaning,
+  type ParsedEntry,
   readSimpleEntry,
   readTranslations,
   simplerForms,
@@ -16,13 +17,13 @@ export type Entry = { word: string; base: string; meanings: Meaning[]; language:
 
 export class DictionaryOffline extends Error {}
 
-const answers = new Map<string, Promise<unknown>>();
+/** Answers are kept while the app is open, so nothing is asked twice. Failed requests are not kept. */
+const requests = new Map<string, Promise<unknown>>();
 
-/** Asks once for each address and remembers the answer while the app is open. */
-function ask<Answer>(address: string): Promise<Answer | null> {
-  let answer = answers.get(address);
-  if (!answer) {
-    answer = fetch(address, {
+function fetchJson<Result>(url: string): Promise<Result | null> {
+  let request = requests.get(url);
+  if (!request) {
+    request = fetch(url, {
       signal: AbortSignal.timeout?.(9000),
       credentials: 'omit',
       referrerPolicy: 'no-referrer',
@@ -35,13 +36,13 @@ function ask<Answer>(address: string): Promise<Answer | null> {
         if (!response.ok) throw new DictionaryOffline();
         return response.json();
       });
-    answers.set(address, answer);
-    answer.catch(() => answers.delete(address));
+    requests.set(url, request);
+    request.catch(() => requests.delete(url));
   }
-  return answer as Promise<Answer | null>;
+  return request as Promise<Result | null>;
 }
 
-async function wikitext(site: 'simple' | 'en', word: string): Promise<string | null> {
+async function fetchWikitext(site: 'simple' | 'en', word: string): Promise<string | null> {
   const query = new URLSearchParams({
     action: 'parse',
     page: word,
@@ -51,20 +52,20 @@ async function wikitext(site: 'simple' | 'en', word: string): Promise<string | n
     formatversion: '2',
     origin: '*',
   });
-  const answer = await ask<{ parse?: { wikitext: string } }>(
+  const answer = await fetchJson<{ parse?: { wikitext: string } }>(
     `https://${site}.wiktionary.org/w/api.php?${query}`,
   );
   return answer?.parse?.wikitext ?? null;
 }
 
 /**
- * Puts the meanings of the base word first: in a story, "saw" is the past of "see" far more often than a tool.
- * `readBase` gives the meanings of another word.
+ * Adds the meanings of the base words and puts them first: in a story, "saw" is the past of "see" far more often than
+ * a tool. `readBase` gives the meanings of another word.
  */
 async function joinMeanings(
   word: string,
   language: string,
-  own: { meanings: Meaning[]; forms: Form[] },
+  own: ParsedEntry,
   readBase: (base: string) => Promise<Meaning[]>,
 ): Promise<Entry | null> {
   const groups: { base: string; meanings: Meaning[] }[] = [];
@@ -75,19 +76,19 @@ async function joinMeanings(
       );
       if (base === word || isKnown || groups.length === 3) continue;
       const all = await readBase(base);
-      const sameKind = all.filter((one) => one.kind === kind);
+      const sameKind = all.filter((meaning) => meaning.kind === kind);
       // "stones" is also a form of the verb "stone", which may have no meaning of its own.
       if (sameKind.length === 0 && groups.some((group) => group.base === base)) continue;
       const from = how === 'same' ? `same as ${base}` : `${how} of ${base}`;
       const meanings = (sameKind.length > 0 ? sameKind : all)
         .slice(0, 4)
-        .map((one) => ({ ...one, from }));
+        .map((meaning) => ({ ...meaning, from }));
       if (meanings.length > 0) groups.push({ base, meanings });
     }
   };
   await addGroups(own.forms.filter((form) => form.how !== 'same'));
   if (own.meanings.length > 0) groups.push({ base: word, meanings: own.meanings });
-  // Another spelling only helps when the word has nothing to say itself.
+  // Another spelling only helps when the word has no meaning of its own.
   if (groups.length === 0) await addGroups(own.forms);
   if (groups.length === 0) return null;
   return {
@@ -98,98 +99,87 @@ async function joinMeanings(
   };
 }
 
+/** From Simple English Wiktionary. */
 async function simpleMeaning(word: string): Promise<Entry | null> {
-  const page = await wikitext('simple', word);
+  const page = await fetchWikitext('simple', word);
   if (!page) return null;
   return joinMeanings(word, 'en', readSimpleEntry(page), async (base) => {
-    const basePage = await wikitext('simple', base);
+    const basePage = await fetchWikitext('simple', base);
     return basePage ? readSimpleEntry(basePage).meanings : [];
   });
 }
 
 type FullEntry = { partOfSpeech: string; language: string; definitions: { definition: string }[] };
 
-async function readFullEntry(
-  word: string,
-  language: string,
-): Promise<{ meanings: Meaning[]; forms: Form[] }> {
+async function readFullEntry(word: string, language: string): Promise<ParsedEntry> {
   const meanings: Meaning[] = [];
   const forms: Form[] = [];
-  const answer = await ask<Record<string, FullEntry[]>>(
+  const answer = await fetchJson<Record<string, FullEntry[]>>(
     `https://en.wiktionary.org/api/rest_v1/page/definition/${encodeURIComponent(word)}`,
   );
   const entries = answer?.[language];
   if (!Array.isArray(entries)) return { meanings, forms };
-  for (const entry of entries) {
-    for (const { definition } of entry.definitions) {
+  for (const { partOfSpeech, definitions } of entries) {
+    for (const { definition } of definitions) {
       const html = new DOMParser().parseFromString(definition, 'text/html');
       html.querySelectorAll('style, script, ol, ul').forEach((node) => node.remove());
       const text = (html.body.textContent ?? '').replace(/\s+/g, ' ').trim();
       const base = html.querySelector('.form-of-definition-link a')?.textContent;
-      if (base) forms.push({ kind: entry.partOfSpeech, how: describeForm(text), base });
-      else if (text) meanings.push({ kind: entry.partOfSpeech, text });
+      if (base) forms.push({ kind: partOfSpeech, how: describeForm(text), base });
+      else if (text) meanings.push({ kind: partOfSpeech, text });
     }
   }
   return { meanings, forms };
 }
 
+/** From the English Wiktionary, which explains words of all languages in English. */
 async function fullMeaning(word: string, language: string): Promise<Entry | null> {
   const own = await readFullEntry(word, language);
-  return joinMeanings(
-    word,
-    language,
-    own,
-    async (base) => (await readFullEntry(base, language)).meanings,
-  );
+  return joinMeanings(word, language, own, async (base) => {
+    const baseEntry = await readFullEntry(base, language);
+    return baseEntry.meanings;
+  });
 }
 
 export async function lookUp(text: string, language: string): Promise<Entry | null> {
-  const entry = await findEntry(text, language);
+  const entry =
+    language === 'en' ? await findEnglishEntry(text) : await findForeignEntry(text, language);
   return entry && { ...entry, meanings: harmlessFirst(entry.meanings) };
 }
 
-async function findEntry(text: string, language: string): Promise<Entry | null> {
-  const lower = text.toLowerCase();
-  const spellings = lower === text ? [text] : [lower, text];
-  if (language !== 'en') {
-    for (const spelling of spellings) {
-      const entry = await fullMeaning(spelling, language);
-      if (entry) return entry;
-    }
-    if (language !== 'zh') return null;
-    // Simplified Chinese words only point to the traditional spelling, where the meaning is.
-    const traditional = (await wikitext('en', text))?.match(/\{\{zh-see\|([^|}]+)/)?.[1];
-    return traditional ? fullMeaning(traditional, language) : null;
+/** Lower case first, because the word may only be capitalized as the first of a sentence. */
+const spellingsOf = (text: string) => [...new Set([text.toLowerCase(), text])];
+
+async function findForeignEntry(text: string, language: string): Promise<Entry | null> {
+  for (const spelling of spellingsOf(text)) {
+    const entry = await fullMeaning(spelling, language);
+    if (entry) return entry;
   }
+  if (language !== 'zh') return null;
+  // Simplified Chinese words only point to the traditional spelling, where the meaning is.
+  const page = await fetchWikitext('en', text);
+  const traditional = page?.match(/\{\{zh-see\|([^|}]+)/)?.[1];
+  return traditional ? fullMeaning(traditional, language) : null;
+}
+
+async function findEnglishEntry(text: string): Promise<Entry | null> {
+  const spellings = spellingsOf(text);
   for (const spelling of spellings) {
     const entry = await simpleMeaning(spelling);
-    if (!entry) continue;
-    const usable = entry.meanings.filter((one) => !isAboutBody(one));
-    if (entry.meanings.length > 1 && usable.length !== 1) return entry;
-    // The simple dictionary often knows one meaning only. The full one adds the others.
-    const full = await fullMeaning(entry.base, 'en').catch(() => null);
-    const first = usable[0] ?? entry.meanings[0];
-    const more =
-      full?.meanings
-        .filter((one) => one.kind === first.kind)
-        .map((one) => ({ ...one, from: first.from })) ?? [];
-    // The full one does not say what is rude, so this warning stays among the first two.
-    const meanings = first.isRude
-      ? [...more.slice(0, 1), first, ...more.slice(1)]
-      : [first, ...more];
-    return { ...entry, meanings };
+    if (entry) return addFullMeanings(entry);
   }
   for (const spelling of spellings) {
     const entry = await fullMeaning(spelling, 'en');
     if (entry) return entry;
   }
+  const lower = text.toLowerCase();
   for (const form of simplerForms(lower)) {
     const entry = (await simpleMeaning(form)) ?? (await fullMeaning(form, 'en'));
     if (entry) return entry;
   }
   // "waistcoat-pocket" has no entry of its own, but "waistcoat" does.
   if (lower.includes('-')) {
-    for (const part of lower.split('-').filter((one) => one.length > 2)) {
+    for (const part of lower.split('-').filter((item) => item.length > 2)) {
       const entry = await simpleMeaning(part);
       if (entry) return entry;
     }
@@ -197,18 +187,32 @@ async function findEntry(text: string, language: string): Promise<Entry | null> 
   return null;
 }
 
+/** The simple dictionary often knows only one meaning of a word. The full one adds the others. */
+async function addFullMeanings(entry: Entry): Promise<Entry> {
+  const usable = entry.meanings.filter((meaning) => !isAboutBody(meaning));
+  if (entry.meanings.length > 1 && usable.length !== 1) return entry;
+  const full = await fullMeaning(entry.base, 'en').catch(() => null);
+  const first = usable[0] ?? entry.meanings[0];
+  const more = (full?.meanings ?? [])
+    .filter((meaning) => meaning.kind === first.kind)
+    .map((meaning) => ({ ...meaning, from: first.from }));
+  // The full dictionary does not say what is rude, so a rude first meaning stays among the two that are shown.
+  const meanings = first.isRude ? [...more.slice(0, 1), first, ...more.slice(1)] : [first, ...more];
+  return { ...entry, meanings };
+}
+
 async function translationsOf(word: string, kind: string, languageCode: string): Promise<string[]> {
-  const page = await wikitext('en', word);
+  const page = await fetchWikitext('en', word);
   if (!page) return [];
   if (hasTranslationPage(page)) {
-    const own = await wikitext('en', `${word}/translations`);
-    const found = own ? readTranslations(own, languageCode, kind) : [];
+    const subpage = await fetchWikitext('en', `${word}/translations`);
+    const found = subpage ? readTranslations(subpage, languageCode, kind) : [];
     if (found.length > 0) return found;
   }
   return readTranslations(page, languageCode, kind);
 }
 
-/** The word in the reader's own language. Wiktionary keeps translations for English words only. */
+/** Works for English words only, because Wiktionary has no translations for others. */
 export async function translate(
   word: string,
   kind: string,
@@ -218,6 +222,6 @@ export async function translate(
   if (own.length > 0) return own;
   // The simple dictionary explains "was" and "could" themselves, but their translations stand under "be" and "can".
   const { forms } = await readFullEntry(word, 'en');
-  const form = forms.find((one) => one.kind === kind && one.how !== 'same');
+  const form = forms.find((item) => item.kind === kind && item.how !== 'same');
   return form ? translationsOf(form.base, kind, languageCode) : [];
 }

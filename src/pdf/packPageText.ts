@@ -1,9 +1,8 @@
 import type { PageText, Paragraph, Word } from './pageText.ts';
 
-// ---- Sending a page's text to other people ----
-
 const maxWords = 10_000;
 
+/** Makes the text of a page small enough to send to other people. */
 export function packPageText(text: PageText): unknown {
   const round = (part: number) => Math.round(part * 10000);
   return {
@@ -17,26 +16,21 @@ export function packPageText(text: PageText): unknown {
       word.line,
       word.glued ? 1 : 0,
     ]),
-    paragraphs: text.paragraphs.map((one) => [one.from, one.to, one.kind]),
+    paragraphs: text.paragraphs.map(({ from, to, kind }) => [from, to, kind]),
   };
 }
 
 const isNumber = (value: unknown): value is number =>
   typeof value === 'number' && Number.isFinite(value);
 
-/** Reads a page's text sent by someone else. Returns null for anything that does not look right. */
+/** Reads the text of a page that someone else sent. Returns null if anything in it is not valid. */
 export function unpackPageText(packed: unknown): PageText | null {
   if (!packed || typeof packed !== 'object') return null;
   const { size, words, paragraphs } = packed as Record<string, unknown>;
-  if (
-    !Array.isArray(size) ||
-    !isNumber(size[0]) ||
-    !isNumber(size[1]) ||
-    size[0] <= 0 ||
-    size[1] <= 0
-  )
-    return null;
+  if (!Array.isArray(size) || !isNumber(size[0]) || !isNumber(size[1])) return null;
+  if (size[0] <= 0 || size[1] <= 0) return null;
   if (!Array.isArray(words) || words.length > maxWords || !Array.isArray(paragraphs)) return null;
+
   const readWords: Word[] = [];
   for (const entry of words) {
     if (!Array.isArray(entry) || typeof entry[0] !== 'string' || entry[0].length > 400) return null;
@@ -52,14 +46,15 @@ export function unpackPageText(packed: unknown): PageText | null {
       glued: glued === 1,
     });
   }
+
   const readParagraphs: Paragraph[] = [];
   for (const entry of paragraphs) {
-    if (!Array.isArray(entry) || !Number.isInteger(entry[0]) || !Number.isInteger(entry[1]))
-      return null;
+    if (!Array.isArray(entry)) return null;
     const [from, to, kind] = entry;
-    // Paragraphs follow each other. Overlapping ones could blow up one page into thousands of words.
-    const start = (readParagraphs.at(-1)?.to ?? -1) + 1;
-    if (from < start || to < from || to >= readWords.length) return null;
+    if (!Number.isInteger(from) || !Number.isInteger(to)) return null;
+    // Paragraphs must not overlap, or a small message could make a page of many thousands of words.
+    const minFrom = (readParagraphs.at(-1)?.to ?? -1) + 1;
+    if (from < minFrom || to < from || to >= readWords.length) return null;
     if (kind !== 'text' && kind !== 'heading' && kind !== 'page number') return null;
     readParagraphs.push({ from, to, kind });
   }

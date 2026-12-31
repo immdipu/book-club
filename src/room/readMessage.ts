@@ -1,131 +1,57 @@
+// Checks every message, because anyone in the room can run a changed app.
 import { unpackPageText } from '../pdf/packPageText.ts';
 import type { Chapter } from '../pdf/pdf.ts';
 import { inkCount } from './ink.ts';
 import {
   type Blocked,
-  maxTitleLength,
+  type Finger,
   type Mark,
-  type Message,
   maxPages,
+  maxTitleLength,
+  type Message,
+  type Presence,
+  type Question,
   type Quiz,
   type SharedBook,
   speakers,
   type Spot,
+  type Table,
+  type Voice,
+  type Want,
 } from './messages.ts';
 
-const highestTurn = 1e15;
+type Data = Record<string, unknown>;
 
-type Loose = Record<string, unknown>;
+type WordRange = { page: number; from: number; to: number };
 
-const isObject = (value: unknown): value is Loose =>
+const maxTurn = 1e15;
+const maxPieceNumber = 1e9;
+const maxWord = 9999;
+const maxQuestions = 20;
+
+const isObject = (value: unknown): value is Data =>
   typeof value === 'object' && value !== null && !Array.isArray(value);
 
-const isText = (value: unknown, longest: number): value is string =>
-  typeof value === 'string' && value.length <= longest;
+const isText = (value: unknown, maxLength: number): value is string =>
+  typeof value === 'string' && value.length <= maxLength;
 
-const isCount = (value: unknown, most: number): value is number =>
-  typeof value === 'number' && Number.isInteger(value) && value >= 0 && value <= most;
+const isId = (value: unknown): value is string => isText(value, 60);
+
+const isPersonId = (value: unknown): value is string => isText(value, 200);
+
+const isCount = (value: unknown, max: number): value is number =>
+  typeof value === 'number' && Number.isInteger(value) && value >= 0 && value <= max;
+
+const isPage = (value: unknown): value is number => isCount(value, maxPages);
 
 const isSize = (value: unknown): value is number =>
   typeof value === 'number' && value > 0 && value < 100_000;
 
-function readChapters(value: unknown): Chapter[] {
-  if (!Array.isArray(value)) return [];
-  return value
-    .slice(0, 400)
-    .filter(
-      (one) =>
-        isObject(one) &&
-        isText(one.title, 300) &&
-        isCount(one.page, maxPages) &&
-        isCount(one.depth, 5),
-    )
-    .map((one) => ({ title: one.title, page: one.page, depth: one.depth }));
-}
-
-function readBook(value: unknown): SharedBook | null {
-  if (!isObject(value)) return null;
-  const { id, key, title, pageCount, width, height, free } = value;
-  if (!isText(id, 60) || !isText(key, 200) || !isText(title, maxTitleLength)) return null;
-  if (!isCount(pageCount, maxPages) || pageCount === 0 || !isSize(width) || !isSize(height))
-    return null;
-  if (free !== null && !isText(free, 40)) return null;
-  return { id, key, title, pageCount, width, height, free, chapters: readChapters(value.chapters) };
-}
-
-function readMark(value: unknown): Mark | null {
-  if (!isObject(value)) return null;
-  const { id, page, from, to, by, text, mood } = value;
-  if (
-    !isText(id, 60) ||
-    !isCount(page, maxPages) ||
-    !isCount(from, 9999) ||
-    !isCount(to, 9999) ||
-    to < from
-  )
-    return null;
-  if ((by !== null && !isText(by, 200)) || !isText(text, 2000)) return null;
-  const mark = { id, page, from, to, by, text };
-  return mood === 'love' || mood === 'funny' || mood === 'lost' ? { ...mark, mood } : mark;
-}
-
-function readBlocked(value: unknown): Blocked {
-  if (!isObject(value)) return {};
-  const names = Object.entries(value).filter(
-    (one): one is [string, string | null] =>
-      isText(one[0], 200) && (one[1] === null || isText(one[1], 200)),
-  );
-  // The newest stand at the end.
-  return Object.fromEntries(names.slice(-200));
-}
-
-function readSpot(value: unknown): Spot | null {
-  if (!isObject(value) || !isCount(value.page, maxPages) || !isCount(value.word, 9999)) return null;
-  return { page: value.page, word: value.word };
-}
-
-function readNumbers(value: unknown, most: number): Record<string, number> {
-  if (!isObject(value)) return {};
-  const numbers = Object.entries(value).filter(
-    (one): one is [string, number] => isText(one[0], 200) && isCount(one[1], most),
-  );
-  return Object.fromEntries(numbers.slice(0, 200));
-}
-
-const maxQuestions = 20;
-
-function readQuiz(value: unknown): Quiz | null {
-  if (!isObject(value) || !isObject(value.question)) return null;
-  const { id, number, count, isShown, isOver } = value;
-  const { page, from, to, gap, choices } = value.question;
-  if (!isText(id, 60) || !isCount(count, maxQuestions) || !isCount(number, count - 1)) return null;
-  if (
-    !isCount(page, maxPages) ||
-    !isCount(from, 9999) ||
-    !isCount(to, from + 40) ||
-    !isCount(gap, to) ||
-    gap < from
-  )
-    return null;
-  if (
-    !Array.isArray(choices) ||
-    choices.length !== 4 ||
-    !choices.every((one) => isCount(one, 9999))
-  )
-    return null;
-  if (!choices.includes(gap) || new Set(choices).size !== 4) return null;
-  const question = { page, from, to, gap, choices };
-  const counts = { answers: readNumbers(value.answers, 3), right: readNumbers(value.right, count) };
-  return {
-    id,
-    number,
-    count,
-    question,
-    isShown: isShown === true,
-    isOver: isOver === true,
-    ...counts,
-  };
-}
+const isWordRange = (value: Data): value is Data & WordRange =>
+  isPage(value.page) &&
+  isCount(value.from, maxWord) &&
+  isCount(value.to, maxWord) &&
+  value.from <= value.to;
 
 /** Reads a message from someone else's app. Anything unexpected becomes null and is ignored. */
 export function readMessage(data: unknown): Message | null {
@@ -134,118 +60,221 @@ export function readMessage(data: unknown): Message | null {
     case 'hello':
       return { type: 'hello' };
     case 'here': {
-      if (!isObject(data.here)) return null;
-      const { book, page, following, handUp, away, ink, turn } = data.here;
-      const offer = isText(data.here.offer, maxTitleLength) ? data.here.offer : null;
-      const reader = isText(data.here.reader, 200) ? data.here.reader : null;
-      if (book !== null && !isText(book, 60)) return null;
-      if (!isCount(page, maxPages) || !isCount(ink, inkCount - 1) || !isCount(turn, highestTurn))
-        return null;
-      const signs = { following: following === true, handUp: handUp === true, away: away === true };
-      return { type: 'here', here: { book, page, ...signs, offer, ink, turn, reader } };
+      const here = readPresence(data.here);
+      return here && { type: 'here', here };
     }
     case 'table': {
-      if (!isObject(data.table)) return null;
-      const { turn, holder, reader, page } = data.table;
-      const book = data.table.book === null ? null : readBook(data.table.book);
-      if (data.table.book !== null && !book) return null;
-      if (
-        !isCount(turn, highestTurn) ||
-        !isText(holder, 200) ||
-        !isText(reader, 200) ||
-        !isCount(page, maxPages)
-      )
-        return null;
-      return {
-        type: 'table',
-        table: { turn, book, holder, reader, page, blocked: readBlocked(data.table.blocked) },
-      };
+      const table = readTable(data.table);
+      return table && { type: 'table', table };
     }
     case 'want': {
-      const { book, arrived } = data;
-      if (!isText(book, 60) || !isCount(arrived, 1e9) || !Array.isArray(data.pages)) return null;
-      const pages = data.pages
-        .slice(0, 2)
-        .filter((one) => isObject(one) && isCount(one.page, maxPages) && isCount(one.have, 500))
-        .map(({ page, have }) => ({ page, have }));
-      return {
-        type: 'want',
-        book,
-        pages,
-        arrived,
-        isFlipping: data.isFlipping === true,
-        again: data.again === true,
-      };
+      const want = readWant(data);
+      return want && { type: 'want', ...want };
     }
     case 'text': {
       const { book, number, page } = data;
       const text = unpackPageText(data.text);
-      if (!text || !isText(book, 60) || !isCount(number, 1e9) || !isCount(page, maxPages))
-        return null;
+      if (!text || !isId(book) || !isCount(number, maxPieceNumber) || !isPage(page)) return null;
       return { type: 'text', book, number, page, text };
     }
     case 'picture': {
       const { book, number, page, format, part, parts, data: bytes } = data;
-      if (
-        !isText(book, 60) ||
-        !isCount(number, 1e9) ||
-        !isCount(page, maxPages) ||
-        !isText(bytes, 40_000)
-      )
-        return null;
+      if (!isId(book) || !isCount(number, maxPieceNumber) || !isPage(page)) return null;
       if (!isCount(parts, 400) || !isCount(part, 400) || part >= parts) return null;
       if (format !== 'webp' && format !== 'jpeg') return null;
+      if (!isText(bytes, 40_000)) return null;
       return { type: 'picture', book, number, page, format, part, parts, data: bytes };
     }
     case 'finger': {
-      if (!isText(data.book, 60)) return null;
-      if (data.finger === null) return { type: 'finger', book: data.book, finger: null };
-      if (!isObject(data.finger)) return null;
-      const { page, from, to, done } = data.finger;
-      if (!isCount(page, maxPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from)
-        return null;
-      return { type: 'finger', book: data.book, finger: { page, from, to, done: done === true } };
+      const { book } = data;
+      if (!isId(book)) return null;
+      if (data.finger === null) return { type: 'finger', book, finger: null };
+      const finger = readFinger(data.finger);
+      return finger && { type: 'finger', book, finger };
     }
     case 'voice': {
-      if (!isText(data.book, 60)) return null;
-      if (data.voice === null) return { type: 'voice', book: data.book, voice: null };
-      if (!isObject(data.voice)) return null;
-      const { page, from, to, speed } = data.voice;
-      if (!isCount(page, maxPages) || !isCount(from, 9999) || !isCount(to, 9999) || to < from)
-        return null;
-      if (typeof speed !== 'number' || !(speed >= 0.5 && speed <= 1.5)) return null;
-      const speaker = speakers.find((one) => one === (data.voice as { speaker?: unknown }).speaker);
-      return { type: 'voice', book: data.book, voice: { page, from, to, speed, speaker } };
+      const { book } = data;
+      if (!isId(book)) return null;
+      if (data.voice === null) return { type: 'voice', book, voice: null };
+      const voice = readVoice(data.voice);
+      return voice && { type: 'voice', book, voice };
     }
     case 'quiz': {
-      const quiz = data.quiz === null ? null : readQuiz(data.quiz);
-      if (!isText(data.book, 60) || (data.quiz !== null && !quiz)) return null;
-      return { type: 'quiz', book: data.book, quiz };
+      const { book } = data;
+      if (!isId(book)) return null;
+      if (data.quiz === null) return { type: 'quiz', book, quiz: null };
+      const quiz = readQuiz(data.quiz);
+      return quiz && { type: 'quiz', book, quiz };
     }
     case 'choice': {
       const { book, quiz, number, choice } = data;
-      if (!isText(book, 60) || !isText(quiz, 60) || !isCount(number, maxQuestions)) return null;
+      if (!isId(book) || !isId(quiz) || !isCount(number, maxQuestions)) return null;
       if (choice !== null && !isCount(choice, 3)) return null;
       return { type: 'choice', book, quiz, number, choice };
     }
     case 'lookedUp': {
-      if (!isText(data.book, 60)) return null;
-      if (data.words === null) return { type: 'lookedUp', book: data.book, words: null };
-      if (!Array.isArray(data.words)) return null;
-      const words = data.words.slice(0, 10).map(readSpot);
-      return { type: 'lookedUp', book: data.book, words: words.filter((spot) => spot !== null) };
+      const { book, words } = data;
+      if (!isId(book)) return null;
+      if (words === null) return { type: 'lookedUp', book, words: null };
+      if (!Array.isArray(words)) return null;
+      const spots = words.slice(0, 10).map(readSpot);
+      return { type: 'lookedUp', book, words: spots.filter((spot) => spot !== null) };
     }
     case 'marks': {
-      if (!isText(data.book, 60) || !Array.isArray(data.marks)) return null;
-      const marks = data.marks.slice(0, 500).map(readMark);
-      return { type: 'marks', book: data.book, marks: marks.filter((mark) => mark !== null) };
+      const { book, marks } = data;
+      if (!isId(book) || !Array.isArray(marks)) return null;
+      const read = marks.slice(0, 500).map(readMark);
+      return { type: 'marks', book, marks: read.filter((mark) => mark !== null) };
     }
-    case 'unmark':
-      if (!isText(data.book, 60) || !isText(data.id, 60)) return null;
-      return { type: 'unmark', book: data.book, id: data.id };
+    case 'unmark': {
+      const { book, id } = data;
+      if (!isId(book) || !isId(id)) return null;
+      return { type: 'unmark', book, id };
+    }
     case 'answer':
       return { type: 'answer', yes: data.yes === true };
     default:
       return null;
   }
+}
+
+function readPresence(value: unknown): Presence | null {
+  if (!isObject(value)) return null;
+  const { book, page, following, handUp, offer, away, ink, turn, reader } = value;
+  if (book !== null && !isId(book)) return null;
+  if (!isPage(page) || !isCount(ink, inkCount - 1) || !isCount(turn, maxTurn)) return null;
+  return {
+    book,
+    page,
+    following: following === true,
+    handUp: handUp === true,
+    offer: isText(offer, maxTitleLength) ? offer : null,
+    away: away === true,
+    ink,
+    turn,
+    reader: isPersonId(reader) ? reader : null,
+  };
+}
+
+function readTable(value: unknown): Table | null {
+  if (!isObject(value)) return null;
+  const { turn, holder, reader, page, blocked } = value;
+  if (!isCount(turn, maxTurn) || !isPersonId(holder) || !isPersonId(reader)) return null;
+  if (!isPage(page)) return null;
+  const book = value.book === null ? null : readBook(value.book);
+  if (value.book !== null && !book) return null;
+  return { turn, book, holder, reader, page, blocked: readBlocked(blocked) };
+}
+
+function readBook(value: unknown): SharedBook | null {
+  if (!isObject(value)) return null;
+  const { id, key, title, pageCount, width, height, free, chapters } = value;
+  if (!isId(id) || !isText(key, 200) || !isText(title, maxTitleLength)) return null;
+  if (!isPage(pageCount) || pageCount === 0) return null;
+  if (!isSize(width) || !isSize(height)) return null;
+  if (free !== null && !isText(free, 40)) return null;
+  return { id, key, title, pageCount, width, height, free, chapters: readChapters(chapters) };
+}
+
+function readChapters(value: unknown): Chapter[] {
+  if (!Array.isArray(value)) return [];
+  return value
+    .slice(0, 400)
+    .filter(
+      (chapter) =>
+        isObject(chapter) &&
+        isText(chapter.title, 300) &&
+        isPage(chapter.page) &&
+        isCount(chapter.depth, 5),
+    )
+    .map(({ title, page, depth }) => ({ title, page, depth }));
+}
+
+function readBlocked(value: unknown): Blocked {
+  if (!isObject(value)) return {};
+  const entries = Object.entries(value).filter(
+    (entry): entry is [string, string | null] =>
+      isPersonId(entry[0]) && (entry[1] === null || isPersonId(entry[1])),
+  );
+  // The newest are at the end.
+  return Object.fromEntries(entries.slice(-200));
+}
+
+function readWant(value: Data): Want | null {
+  const { book, pages, arrived, isFlipping, again } = value;
+  if (!isId(book) || !isCount(arrived, maxPieceNumber) || !Array.isArray(pages)) return null;
+  return {
+    book,
+    pages: pages
+      .slice(0, 2)
+      .filter((wanted) => isObject(wanted) && isPage(wanted.page) && isCount(wanted.have, 500))
+      .map(({ page, have }) => ({ page, have })),
+    arrived,
+    isFlipping: isFlipping === true,
+    again: again === true,
+  };
+}
+
+function readFinger(value: unknown): Finger | null {
+  if (!isObject(value) || !isWordRange(value)) return null;
+  const { page, from, to, done } = value;
+  return { page, from, to, done: done === true };
+}
+
+function readVoice(value: unknown): Voice | null {
+  if (!isObject(value) || !isWordRange(value)) return null;
+  const { page, from, to, speed } = value;
+  if (typeof speed !== 'number' || !(speed >= 0.5 && speed <= 1.5)) return null;
+  const speaker = speakers.find((name) => name === value.speaker);
+  return { page, from, to, speed, speaker };
+}
+
+function readMark(value: unknown): Mark | null {
+  if (!isObject(value) || !isWordRange(value)) return null;
+  const { id, page, from, to, by, text, mood } = value;
+  if (!isId(id) || (by !== null && !isPersonId(by)) || !isText(text, 2000)) return null;
+  const mark = { id, page, from, to, by, text };
+  return mood === 'love' || mood === 'funny' || mood === 'lost' ? { ...mark, mood } : mark;
+}
+
+function readSpot(value: unknown): Spot | null {
+  if (!isObject(value) || !isPage(value.page) || !isCount(value.word, maxWord)) return null;
+  return { page: value.page, word: value.word };
+}
+
+function readQuiz(value: unknown): Quiz | null {
+  if (!isObject(value)) return null;
+  const { id, number, count, isShown, answers, right, isOver } = value;
+  if (!isId(id) || !isCount(count, maxQuestions) || !isCount(number, count - 1)) return null;
+  const question = readQuestion(value.question);
+  if (!question) return null;
+  return {
+    id,
+    number,
+    count,
+    question,
+    isShown: isShown === true,
+    answers: readNumbers(answers, 3),
+    right: readNumbers(right, count),
+    isOver: isOver === true,
+  };
+}
+
+function readQuestion(value: unknown): Question | null {
+  if (!isObject(value)) return null;
+  const { page, from, to, gap, choices } = value;
+  if (!isPage(page) || !isCount(from, maxWord) || !isCount(to, from + 40)) return null;
+  if (!isCount(gap, to) || gap < from) return null;
+  if (!Array.isArray(choices) || choices.length !== 4) return null;
+  if (!choices.every((word) => isCount(word, maxWord))) return null;
+  if (!choices.includes(gap) || new Set(choices).size !== 4) return null;
+  return { page, from, to, gap, choices };
+}
+
+function readNumbers(value: unknown, max: number): Record<string, number> {
+  if (!isObject(value)) return {};
+  const entries = Object.entries(value).filter(
+    (entry): entry is [string, number] => isPersonId(entry[0]) && isCount(entry[1], max),
+  );
+  return Object.fromEntries(entries.slice(0, 200));
 }

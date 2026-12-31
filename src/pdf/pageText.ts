@@ -1,6 +1,6 @@
 export type Word = {
   text: string;
-  /** Position and size as a part of the page, 0 to 1. */
+  /** Position and size as a fraction of the page, 0 to 1. */
   x: number;
   y: number;
   w: number;
@@ -20,28 +20,34 @@ export type PageText = {
   paragraphs: Paragraph[];
 };
 
+/** Used for letters that the PDF draws without saying which letter they are. */
+export const unknownLetter = '\uFFFD';
+
+/** The box of a word is a little taller than its letters. */
+export const boxPerLetter = 1.08;
+
 export const scriptsWithoutSpaces =
   /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u;
 
-const wordCutter =
+const wordSegmenter =
   typeof Intl !== 'undefined' && 'Segmenter' in Intl
     ? new Intl.Segmenter(undefined, { granularity: 'word' })
     : null;
 
 type Part = { text: string; start: number; glued: boolean };
 
-/** Cuts a run of text into words, also for scripts that write no spaces. */
+/** Cuts text into words, also in scripts that are written without spaces. */
 export function cutIntoWords(text: string): Part[] {
   const parts: Part[] = [];
   for (const match of text.matchAll(/\S+/gu)) {
-    const run = match[0];
+    const chunk = match[0];
     const start = match.index;
-    if (!scriptsWithoutSpaces.test(run) || !wordCutter) {
-      parts.push({ text: run, start, glued: false });
+    if (!scriptsWithoutSpaces.test(chunk) || !wordSegmenter) {
+      parts.push({ text: chunk, start, glued: false });
       continue;
     }
     let last: Part | null = null;
-    for (const piece of wordCutter.segment(run)) {
+    for (const piece of wordSegmenter.segment(chunk)) {
       // Punctuation stays with the word before it.
       if (!piece.isWordLike && last) {
         last.text += piece.segment;
@@ -70,24 +76,18 @@ export function isRightToLeft(text: string): boolean {
   return balance > 0;
 }
 
-/** Stands for a letter the PDF draws but does not name. */
-export const unknownLetter = '\uFFFD';
-
-/** A word's box is a little taller than its letters. */
-export const boxPerLetter = 1.08;
-
-/** False when the PDF hides too many of its letters to show the text on its own. */
+/** False when too many letters are unknown to show the text without the picture of the page. */
 export function isReadable(text: PageText): boolean {
-  const broken = text.words.filter((word) => word.text.includes(unknownLetter)).length;
-  return text.words.length > 0 && broken <= text.words.length * 0.15;
+  const brokenCount = text.words.filter((word) => word.text.includes(unknownLetter)).length;
+  return text.words.length > 0 && brokenCount <= text.words.length * 0.15;
 }
 
 export function middle(numbers: number[]): number {
-  const sorted = [...numbers].sort((one, two) => one - two);
+  const sorted = [...numbers].sort((a, b) => a - b);
   return sorted[Math.floor(sorted.length / 2)] ?? 0;
 }
 
-/** The usual size of the letters, as a part of the page height. */
+/** The usual size of the letters, as a fraction of the page height. */
 export const letterSize = (text: PageText) =>
   middle(text.words.map((word) => word.h)) / boxPerLetter;
 
@@ -99,7 +99,7 @@ export function isCutByLineEnd(words: Word[], index: number): boolean {
   return /\p{L}[-\u00AD\u2010]$/u.test(word.text) && /^\p{Ll}/u.test(next.text);
 }
 
-/** The full word at this place, joined again if a line end cut it in two. */
+/** The word at this index, joined again if a line end cut it in two. */
 export function wholeWord(words: Word[], index: number): string {
   const text = words[index]?.text ?? '';
   if (isCutByLineEnd(words, index)) return text.slice(0, -1) + words[index + 1].text;

@@ -1,6 +1,6 @@
-// Typesets the free books: public-domain text in, small phone-friendly PDFs and cover pictures out.
-//   node scripts/free-books/make.mjs                 typeset from scripts/free-books/text
-//   node scripts/free-books/make.mjs <folder>        first re-read the original pages (pg11.html, ...)
+// Makes the PDF and the cover picture of every free book, with pages the size of a phone. Needs Google Chrome.
+//   node scripts/free-books/make.mjs             from the texts in scripts/free-books/text
+//   node scripts/free-books/make.mjs <folder>    renews the texts first, from Project Gutenberg pages (pg11.html, ...)
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
@@ -38,7 +38,7 @@ const books = [
   },
 ];
 
-// Runs in the browser: keeps only headings, paragraphs and verse, with no attributes.
+// Runs in the browser. Keeps only headings, paragraphs and verse, without attributes.
 function cleanBook({ html, skip, keep }) {
   const parsed = new DOMParser().parseFromString(html, 'text/html');
   parsed
@@ -76,16 +76,16 @@ function cleanBook({ html, skip, keep }) {
     else chapter.body.push(`<p>${content}</p>`);
   }
   return chapters
-    .filter((one) => one.body.length > 0)
+    .filter((chapter) => chapter.body.length > 0)
     .slice(0, keep)
     .map(
-      (one) =>
-        `<section>\n<h1>${one.heading.replaceAll('<br>', ' <br>')}</h1>\n${one.body.join('\n')}\n</section>`,
+      ({ heading, body }) =>
+        `<section>\n<h1>${heading.replaceAll('<br>', ' <br>')}</h1>\n${body.join('\n')}\n</section>`,
     )
     .join('\n');
 }
 
-// One file per weight. Chrome cannot put a variable font into a PDF, and draws every letter instead.
+// One file per weight, because Chrome cannot put a variable font into a PDF. It would draw every letter instead.
 const fontFace = async ([weight, style]) => {
   const file = await readFile(join(fonts, `literata-latin-${weight}-${style}.woff2`));
   return `@font-face{font-family:Literata;font-style:${style};font-weight:${weight};src:url(data:font/woff2;base64,${file.toString('base64')})}`;
@@ -97,7 +97,7 @@ const faces = [
   [500, 'normal'],
 ];
 
-// The space above an h2 is padding. With a margin, Chrome writes a heading at the top of a page twice into the contents.
+// The space above an h2 is padding: with a margin, Chrome lists a heading at the top of a page twice in the contents.
 const bookPage = (book, text, fontCss) => {
   const cover = covers[book.id];
   return `<!doctype html><html lang="en"><title>${book.title}</title><meta name="author" content="${book.author}"><style>${fontCss}
@@ -119,59 +119,52 @@ const bookPage = (book, text, fontCss) => {
   <div class="end"><p>${book.title} is in the public domain.</p><p>Typeset for Book Club.</p></div>`;
 };
 
-// Chrome leaves out the space where a heading wraps, and the PDF's list of contents then says "LongTale".
-// A hard space followed by a place to break stays in.
+// Chrome drops the space where a heading wraps, and the PDF's list of contents then says "LongTale".
+// A non-breaking space followed by <wbr> stays.
 const keepSpaces = (text) =>
   text.replace(/<h([12])>(.*?)<\/h\1>/g, (_, level, title) => {
     const spaced = title.replace(/\s*<br>\s*/g, ' <br>').replaceAll(' ', '&nbsp;<wbr>');
     return `<h${level}>${spaced}</h${level}>`;
   });
 
+async function readOriginal(page, book, folder) {
+  let html = await readFile(join(folder, `pg${book.source}.html`), 'utf8');
+  if (book.id === 'magi') {
+    // A single story, with no chapter heading of its own.
+    html = html.replace(
+      '<div class="chapter">',
+      '<h2>The Gift of the Magi</h2><div class="chapter">',
+    );
+  }
+  await page.goto('about:blank');
+  return page.evaluate(cleanBook, { html, skip: book.skip ?? [], keep: book.keep ?? 999 });
+}
+
+async function makeBook(browser, book, fontCss, originals) {
+  const page = await browser.newPage({ viewport: { width: 384, height: 604 } });
+  const textFile = join(here, 'text', `${book.id}.html`);
+  if (originals) await writeFile(textFile, await readOriginal(page, book, originals));
+  const text = keepSpaces(await readFile(textFile, 'utf8'));
+  await page.setContent(bookPage(book, text, fontCss));
+  await page.evaluate(() => document.fonts.ready);
+  await page.screenshot({
+    path: join(output, `${book.id}.jpg`),
+    type: 'jpeg',
+    quality: 86,
+    clip: { x: 0, y: 0, width: 384, height: 604 },
+  });
+  const pdf = await page.pdf({
+    preferCSSPageSize: true,
+    printBackground: true,
+    outline: true,
+    tagged: true,
+  });
+  await writeFile(join(output, `${book.id}.pdf`), packBook(pdf));
+  await page.close();
+}
+
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ channel: 'chrome' });
 const fontCss = (await Promise.all(faces.map(fontFace))).join('');
-const originals = process.argv[2];
-
-await Promise.all(
-  books.map(async (book) => {
-    const page = await browser.newPage({ viewport: { width: 384, height: 604 } });
-    const textFile = join(here, 'text', `${book.id}.html`);
-    if (originals) {
-      const html = await readFile(join(originals, `pg${book.source}.html`), 'utf8');
-      // The Gift of the Magi is a single story with no chapter heading of its own.
-      const prepared =
-        book.id === 'magi'
-          ? html.replace(
-              '<div class="chapter">',
-              '<h2>The Gift of the Magi</h2><div class="chapter">',
-            )
-          : html;
-      await page.goto('about:blank');
-      await writeFile(
-        textFile,
-        await page.evaluate(cleanBook, {
-          html: prepared,
-          skip: book.skip ?? [],
-          keep: book.keep ?? 999,
-        }),
-      );
-    }
-    await page.setContent(bookPage(book, keepSpaces(await readFile(textFile, 'utf8')), fontCss));
-    await page.evaluate(() => document.fonts.ready);
-    await page.screenshot({
-      path: join(output, `${book.id}.jpg`),
-      type: 'jpeg',
-      quality: 86,
-      clip: { x: 0, y: 0, width: 384, height: 604 },
-    });
-    const pdf = await page.pdf({
-      preferCSSPageSize: true,
-      printBackground: true,
-      outline: true,
-      tagged: true,
-    });
-    await writeFile(join(output, `${book.id}.pdf`), packBook(pdf));
-    await page.close();
-  }),
-);
+await Promise.all(books.map((book) => makeBook(browser, book, fontCss, process.argv[2])));
 await browser.close();

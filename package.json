@@ -8,8 +8,8 @@
     "dev": "vite",
     "typecheck": "tsc --noEmit",
     "test": "node --test 'tests/unit/*.test.ts'",
-    "test:room": "node --test 'tests/room/*.test.ts'",
-    "test:built": "npm run build && BUILT=1 node --test 'tests/room/*.test.ts'",
+    "test:room": "node --test --test-concurrency=3 --test-global-setup=tests/room/setup.ts 'tests/room/*.test.ts'",
+    "test:built": "npm run build && BUILT=1 node --test --test-concurrency=3 'tests/room/*.test.ts'",
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {

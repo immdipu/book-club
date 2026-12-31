@@ -6,7 +6,7 @@ import { Avatar } from '../ui/Profile.tsx';
 import { phoneFrame, useMedia } from '../ui/useMedia.ts';
 import { VoiceButton } from '../voice/VoiceButton.tsx';
 
-const toggle = (sheet: Sheet) =>
+const toggleSheet = (sheet: Sheet) =>
   set((state) => ({ sheet: state.sheet === sheet ? null : sheet, asked: null, held: null }));
 
 export function TopBar({ children }: { children: ReactNode }) {
@@ -14,7 +14,8 @@ export function TopBar({ children }: { children: ReactNode }) {
   const people = useApp((state) => state.people);
   const me = useApp((state) => state.me);
   const others = people.filter((person) => person.id !== me?.id);
-  const mostFaces = useMedia(phoneFrame) ? 1 : 3;
+  const maxFaces = useMedia(phoneFrame) ? 1 : 3;
+
   return (
     <header className="top-bar">
       <button className="icon" aria-label="Back to the books" onClick={leaveBook}>
@@ -23,10 +24,18 @@ export function TopBar({ children }: { children: ReactNode }) {
       <h1 dir="auto">{title}</h1>
       {children}
       <VoiceButton />
-      <button className="icon" aria-label="Contents and search" onClick={() => toggle('contents')}>
+      <button
+        className="icon"
+        aria-label="Contents and search"
+        onClick={() => toggleSheet('contents')}
+      >
         <List size={19} aria-hidden="true" />
       </button>
-      <button className="icon" aria-label="Text size and colours" onClick={() => toggle('look')}>
+      <button
+        className="icon"
+        aria-label="Text size and colours"
+        onClick={() => toggleSheet('look')}
+      >
         <span className="aa" aria-hidden="true">
           Aa
         </span>
@@ -35,13 +44,13 @@ export function TopBar({ children }: { children: ReactNode }) {
         <button
           className="faces faces-button"
           aria-label="People reading"
-          onClick={() => toggle('people')}
+          onClick={() => toggleSheet('people')}
         >
-          {others.slice(0, mostFaces).map((person) => (
+          {others.slice(0, maxFaces).map((person) => (
             <Avatar key={person.id} id={person.id} size={24} />
           ))}
-          {others.length > mostFaces && (
-            <span className="faces-more">+{others.length - mostFaces}</span>
+          {others.length > maxFaces && (
+            <span className="faces-more">+{others.length - maxFaces}</span>
           )}
         </button>
       )}

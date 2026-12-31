@@ -18,8 +18,8 @@ export function Home() {
   const ink = useApp((state) => state.ink);
   const isRoomReading = useApp((state) => canJoin(state) && companions(state).length > 0);
 
-  // Gets ready to open a book while this person looks at the shelf. When others are here, the pages they read may be
-  // on their way, and those go first.
+  // Load pdf.js early, so a book opens fast. With others in the room it waits, because the pages they are reading
+  // may still be loading.
   const isAlone = people.length < 2;
   useEffect(() => {
     const timer = setTimeout(() => loadPdfJs().catch(() => {}), isAlone ? 500 : 3000);
@@ -97,7 +97,7 @@ function OpenButton({ isFirst }: { isFirst: boolean }) {
   );
 }
 
-/** Stays when the shelf goes away: the room may open a book while this person is still looking for their file. */
+/** Not part of Home, because the room may open a book while the file dialog is still open. */
 export function PdfPicker() {
   return (
     <input
@@ -114,7 +114,6 @@ export function PdfPicker() {
   );
 }
 
-/** The room is reading, but I went back to the books. */
 function NowReading() {
   const book = useApp((state) => state.table?.book);
   const readers = useApp(useShallow(companions));

@@ -1,13 +1,11 @@
 import { showNotice } from '../state.ts';
 
-// ---- Hearing from others ----
+const lastNotices = new Map<string, number>();
 
-const toldReader = new Map<string, number>();
-
-/** Nobody can fill the screen of whoever is reading. Each kind of news from one person comes up at most twice a minute. */
-export function notifyReader(kind: 'lost' | 'hand' | 'offer', from: string, news: string) {
-  const name = `${kind} ${from}`;
-  if (performance.now() - (toldReader.get(name) ?? -Infinity) < 30_000) return;
-  toldReader.set(name, performance.now());
-  showNotice(news, from);
+/** At most one notice of each kind per person in 30 seconds, so nobody can fill the reader's screen. */
+export function notifyReader(kind: 'lost' | 'hand' | 'offer', from: string, text: string) {
+  const key = `${kind} ${from}`;
+  if (performance.now() - (lastNotices.get(key) ?? -Infinity) < 30_000) return;
+  lastNotices.set(key, performance.now());
+  showNotice(text, from);
 }

@@ -1,8 +1,8 @@
-// Hand-drawn covers, one simple shape per book. Drawn on a 384 x 605 page.
-const pips = (points, radius, fill) =>
+// The covers as SVG, on a page of 384 x 605.
+const dots = (points, radius, fill) =>
   points.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${radius}" fill="${fill}"/>`).join('');
 
-const grapes = pips(
+const grapes = dots(
   [
     [132, 300],
     [184, 300],
@@ -19,6 +19,7 @@ const grapes = pips(
   '#F3D9FF',
 );
 
+// The rows get higher and wider towards the bottom, and every other row is shifted by half a brick.
 const brickRoad = Array.from({ length: 11 }, (_, row) => {
   const top = 330 + row * row * 2.55;
   const bottom = 330 + (row + 1) * (row + 1) * 2.55 - 3;
@@ -47,7 +48,7 @@ export const covers = {
     ink: '#FFFFFF',
     art: `<path d="M72 330C110 262 274 262 312 330L312 352L72 352Z" fill="#FFB86B"/>
       ${Array.from({ length: 13 }, (_, tooth) => `<rect x="${74 + tooth * 18.9}" y="346" width="9" height="${118 - Math.abs(tooth - 6) * 5}" rx="4.5" fill="#FFB86B"/>`).join('')}
-      ${pips(
+      ${dots(
         [
           [132, 316],
           [172, 303],

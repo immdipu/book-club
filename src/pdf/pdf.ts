@@ -16,50 +16,53 @@ export class PdfError extends Error {
   }
 }
 
+const maxPixels = 12_000_000;
+const maxChapters = 400;
+
 const assets = new URL('./pdfjs/', document.baseURI).href;
 
-// pdf.js is large, so it does not hold up the first screen. The shelf loads it once it is there.
 let loading: Promise<typeof import('pdfjs-dist')> | null = null;
 
+/** pdf.js is large, so it loads only after the first screen is shown. */
 export function loadPdfJs() {
   loading ??= import('pdfjs-dist/legacy/build/pdf.min.mjs').then((pdfjs) => {
     pdfjs.GlobalWorkerOptions.workerSrc = `${assets}pdf.worker.min.mjs`;
     pdfjs.GlobalWorkerOptions.rendererSrc = `${assets}pdf.renderer.min.mjs`;
-    // pdf.js asks for these two when a book opens. This way the browser already has them.
-    for (const part of [
-      pdfjs.GlobalWorkerOptions.workerSrc,
-      pdfjs.GlobalWorkerOptions.rendererSrc,
-    ]) {
-      fetch(part)
-        .then((answer) => answer.blob())
+    // pdf.js needs these two when a book opens. Fetching them now puts them in the browser's cache.
+    const { workerSrc, rendererSrc } = pdfjs.GlobalWorkerOptions;
+    for (const url of [workerSrc, rendererSrc]) {
+      fetch(url)
+        .then((response) => response.blob())
         .catch(() => {});
     }
     return pdfjs;
   });
+  // After a failure the next call tries again.
   loading.catch(() => {
     loading = null;
   });
   return loading;
 }
 
-const ruler = document.createElement('canvas').getContext('2d')!;
+const measureContext = document.createElement('canvas').getContext('2d')!;
 
 function measureText(text: string, font: string): number {
-  ruler.font = font;
-  return ruler.measureText(text).width;
+  measureContext.font = font;
+  return measureContext.measureText(text).width;
 }
 
-/** Loads the part of a font with the letters of English. Without the "a", it would load every alphabet. */
+/** Loads only the part of a font with the Latin letters. Without the "a", other alphabets load too. */
 const loadFont = (font: string) => document.fonts.load(font, 'a').catch(() => {});
 
-function multiply(one: number[], two: number[]): number[] {
+/** Multiplies two transforms, both as [a, b, c, d, e, f]. */
+function multiply(m: number[], n: number[]): number[] {
   return [
-    one[0] * two[0] + one[2] * two[1],
-    one[1] * two[0] + one[3] * two[1],
-    one[0] * two[2] + one[2] * two[3],
-    one[1] * two[2] + one[3] * two[3],
-    one[0] * two[4] + one[2] * two[5] + one[4],
-    one[1] * two[4] + one[3] * two[5] + one[5],
+    m[0] * n[0] + m[2] * n[1],
+    m[1] * n[0] + m[3] * n[1],
+    m[0] * n[2] + m[2] * n[3],
+    m[1] * n[2] + m[3] * n[3],
+    m[0] * n[4] + m[2] * n[5] + m[4],
+    m[1] * n[4] + m[3] * n[5] + m[5],
   ];
 }
 
@@ -80,9 +83,9 @@ export class Pdf {
     this.fingerprint = document.fingerprints[0] ?? `pages-${document.numPages}`;
   }
 
-  /** `font` is the font of the whole book, as in CSS, when it is known. It finds the places of words exactly. */
+  /** `font` is the CSS font of the whole book, if known. It gives the exact positions of words. */
   static async open(url: string, password?: string, font?: string): Promise<Pdf> {
-    // It loads side by side with the book. Only the words wait for it, not the picture of the page.
+    // Loads at the same time as the book. Only the text waits for it, not the picture of the page.
     if (font) void loadFont(font);
     const pdfjs = await loadPdfJs();
     const task = pdfjs.getDocument({
@@ -92,9 +95,9 @@ export class Pdf {
       standardFontDataUrl: `${assets}standard_fonts/`,
       wasmUrl: `${assets}wasm/`,
       iccUrl: `${assets}iccs/`,
-      // A file picked by a stranger never needs to run scripts or forms here.
+      // Forms and their scripts are not needed here, and the file can come from anyone.
       enableXfa: false,
-      // One download instead of many small ones: pdf.js never asks again for a piece that got lost on the way.
+      // One download instead of many small ones, because pdf.js does not retry a part that failed.
       disableRange: true,
       verbosity: 0,
     });
@@ -144,55 +147,55 @@ export class Pdf {
     return buildPageText(pieces, viewport.width, viewport.height, measureText);
   }
 
-  /** Draws a page into a canvas for reading on this screen. */
+  /** Draws a page into a canvas on the screen. */
   draw(index: number, canvas: HTMLCanvasElement, pixelWidth: number): Drawing {
-    let cancelled = false;
-    let stop = () => {};
+    let isCancelled = false;
+    let stopRender = () => {};
     const finished = (async () => {
       const page = await this.page(index);
-      if (cancelled) return;
+      if (isCancelled) return;
       const viewport = this.viewportFor(page, pixelWidth);
       canvas.width = Math.floor(viewport.width);
       canvas.height = Math.floor(viewport.height);
       const task = page.render({ canvas, viewport });
-      stop = () => task.cancel();
-      // Without this, pdf.js keeps the large pictures of every scanned page until the book is closed.
+      stopRender = () => task.cancel();
+      // Otherwise pdf.js keeps the large images of every scanned page until the book is closed.
       await task.promise.finally(() => page.cleanup());
     })();
     return {
       finished,
       cancel: () => {
-        cancelled = true;
-        stop();
+        isCancelled = true;
+        stopRender();
       },
     };
   }
 
-  /** Makes a small picture of a page, for other people in the room or for a cover. */
+  /** Makes a picture of a page, for other people in the room or for a cover. */
   async picture(index: number, pixelWidth: number, quality: number): Promise<Blob> {
     const page = await this.page(index);
     const viewport = this.viewportFor(page, pixelWidth);
     const canvas = document.createElement('canvas');
     canvas.width = Math.floor(viewport.width);
     canvas.height = Math.floor(viewport.height);
-    // The "print" intent keeps drawing when this tab is in the background.
+    // With the "print" intent, pdf.js keeps drawing while this tab is in the background.
     await page.render({ canvas, viewport, intent: 'print' }).promise;
-    const encode = (type: string, strength: number) =>
-      new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, type, strength));
+    const encode = (type: string, encoderQuality: number) =>
+      new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, type, encoderQuality));
     let blob = await encode('image/webp', quality);
-    // Safari cannot write WebP and quietly returns PNG instead. JPEG smudges letters when it is squeezed harder.
+    // Safari cannot write WebP and returns PNG instead. Below 0.6, JPEG blurs the letters.
     if (blob?.type !== 'image/webp') blob = await encode('image/jpeg', Math.max(quality, 0.6));
+    // Frees the memory of the canvas.
     canvas.width = 0;
     if (!blob) throw new Error('Could not make a picture of this page');
     return blob;
   }
 
   private viewportFor(page: PDFPageProxy, pixelWidth: number) {
-    const humanVoice = page.getViewport({ scale: 1 });
-    const mostPixels = 12_000_000;
-    const wanted = pixelWidth / humanVoice.width;
-    const largest = Math.sqrt(mostPixels / (humanVoice.width * humanVoice.height));
-    return page.getViewport({ scale: Math.min(wanted, largest) });
+    const { width, height } = page.getViewport({ scale: 1 });
+    const wantedScale = pixelWidth / width;
+    const maxScale = Math.sqrt(maxPixels / (width * height));
+    return page.getViewport({ scale: Math.min(wantedScale, maxScale) });
   }
 
   async size(index: number): Promise<{ width: number; height: number }> {
@@ -200,7 +203,7 @@ export class Pdf {
     return { width, height };
   }
 
-  /** The title written inside the file, which is often empty or useless. */
+  /** The title stored in the file. It is often empty or useless. */
   async title(): Promise<string> {
     const { info } = await this.document.getMetadata().catch(() => ({ info: {} }));
     const title = (info as Record<string, unknown>).Title;
@@ -212,7 +215,7 @@ export class Pdf {
     type Node = { title: string; dest: string | unknown[] | null; items: Node[] };
     const walk = async (nodes: Node[], depth: number) => {
       for (const node of nodes) {
-        if (chapters.length >= 400) return;
+        if (chapters.length >= maxChapters) return;
         const page = await this.pageOf(node.dest).catch(() => -1);
         const title = node.title.replace(/\s+/g, ' ').trim();
         if (page >= 0 && page < this.pageCount && title) chapters.push({ title, page, depth });

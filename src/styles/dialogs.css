@@ -1,4 +1,3 @@
-/* Questions, opening, dropping a file */
 .question-back,
 .drop-here,
 .opening {
@@ -17,10 +16,11 @@
   color: inherit;
   animation: appear 160ms ease-out;
 }
-/* The dialog brings its own shade. */
+/* .question-back has its own shade. */
 .question-back::backdrop {
   background: none;
 }
+
 .question {
   width: 100%;
   max-width: 340px;
@@ -30,9 +30,8 @@
   box-shadow: var(--float);
 }
 .question h2 {
-  font-size: 21px;
-  text-wrap: balance;
   font: 400 19px/1.3 var(--book);
+  text-wrap: balance;
 }
 .question p {
   margin-top: 6px;
@@ -49,7 +48,8 @@
   font-size: 16px;
   outline-offset: -1px;
 }
-/* A phone's keyboard would cover the buttons of a question in the middle, and the space it leaves shows the cover behind. */
+/* A phone's keyboard would cover the buttons of a question in the middle.
+   At the top, the opening screen would show below it. */
 @media (pointer: coarse) {
   .question-back:has(input) {
     place-items: start center;
@@ -61,6 +61,7 @@
 .question input:focus-visible {
   outline-width: 1.5px;
 }
+
 .question-buttons {
   display: flex;
   justify-content: flex-end;
@@ -79,7 +80,30 @@
   padding-top: 8px;
   padding-bottom: 8px;
 }
-/* The lowest frame there is, on a small phone. All answers stay in sight. */
+
+.load-line {
+  display: block;
+  width: 100%;
+  height: 3px;
+  margin: 16px 0 10px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--fill);
+  appearance: none;
+  overflow: hidden;
+}
+.load-line::-webkit-progress-bar {
+  background: var(--fill);
+}
+.load-line::-webkit-progress-value {
+  background: var(--mine);
+  transition: width 200ms linear;
+}
+.load-line::-moz-progress-bar {
+  background: var(--mine);
+}
+
+/* The lowest frame, on a small phone. All answers have to be in sight. */
 @media (max-height: 279px) {
   .question-back {
     padding: 8px;
@@ -95,6 +119,7 @@
     grid-column: 1 / -1;
   }
 }
+
 .opening {
   align-content: center;
   gap: 14px;
@@ -118,6 +143,7 @@
       0 0;
   }
 }
+
 .drop-here {
   z-index: 40;
   background: var(--desk);

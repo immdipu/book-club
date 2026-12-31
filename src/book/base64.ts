@@ -1,10 +1,10 @@
-/** A picture as plain text, for a message or for the shelf. */
 export async function toBase64(blob: Blob): Promise<string> {
   const bytes = new Uint8Array(await blob.arrayBuffer());
-  const pieceLength = 8192;
-  let letters = '';
-  for (let start = 0; start < bytes.length; start += pieceLength) {
-    letters += String.fromCharCode(...bytes.subarray(start, start + pieceLength));
+  // Spreading all bytes into one call would overflow the stack.
+  const chunkSize = 8192;
+  let binary = '';
+  for (let start = 0; start < bytes.length; start += chunkSize) {
+    binary += String.fromCharCode(...bytes.subarray(start, start + chunkSize));
   }
-  return btoa(letters);
+  return btoa(binary);
 }

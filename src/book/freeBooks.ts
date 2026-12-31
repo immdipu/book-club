@@ -1,7 +1,7 @@
-// Public-domain books that come with the app. Sources: scripts/free-books/SOURCES.md
-/** `cloth` is the cover's colour, shown while its picture loads. */
+/** `cloth` is the colour of the cover, shown while its picture loads. */
 export type FreeBook = { id: string; title: string; author: string; level: string; cloth: string };
 
+// Public-domain books that come with the app. Sources: scripts/free-books/SOURCES.md
 export const freeBooks: FreeBook[] = [
   {
     id: 'aesop',

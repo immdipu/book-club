@@ -1,46 +1,53 @@
-/** The longest time between the two taps of a double tap, as on most computers, and how far apart they land. */
+/** The usual time for a double click, in milliseconds. */
 const doubleTapTime = 500;
-const sameSpot = 30;
+/** How far apart the two taps may be, in pixels. */
+const doubleTapDistance = 30;
 
 /**
- * Some people double tap everything. The second tap belongs to the thing they tapped first. It must not press
- * what that brought up under the finger, like a name in the list that slides in, or the shade that closes it.
- * It must not switch the same thing off again either.
+ * Some people double tap everything. Ignores the second tap when the first one brought something else under the
+ * finger, like a row of a list that just opened, and when it would switch a toggle button straight back.
  */
 export function ignoreStrayTaps() {
-  let last: { time: number; x: number; y: number; thing: Element } | null = null;
+  let lastTap: { time: number; x: number; y: number; element: Element } | null = null;
   let isStray = false;
 
-  const thingUnder = (event: MouseEvent) => {
+  const tappedElement = (event: MouseEvent) => {
     const target = event.target as Element;
-    // Pages change under the finger while someone turns them, and the strip stays the same thing.
+    // Turning a page changes what is under the finger, so the whole strip of pages counts as one element.
     return target.closest('button, .strip, .rail') ?? target;
   };
 
-  const press = (event: PointerEvent) => {
+  const onPointerDown = (event: PointerEvent) => {
     isStray =
-      last !== null &&
-      event.timeStamp - last.time < doubleTapTime &&
-      Math.hypot(event.clientX - last.x, event.clientY - last.y) < sameSpot &&
-      (thingUnder(event) !== last.thing || last.thing.hasAttribute('aria-pressed'));
+      lastTap !== null &&
+      event.timeStamp - lastTap.time < doubleTapTime &&
+      Math.hypot(event.clientX - lastTap.x, event.clientY - lastTap.y) < doubleTapDistance &&
+      (tappedElement(event) !== lastTap.element || lastTap.element.hasAttribute('aria-pressed'));
     if (isStray) event.stopPropagation();
   };
-  const release = (event: PointerEvent) => {
+
+  const onPointerUp = (event: PointerEvent) => {
     if (isStray) event.stopPropagation();
   };
-  const click = (event: MouseEvent) => {
-    // The keyboard presses buttons too, and that has nothing to do with taps.
+
+  const onClick = (event: MouseEvent) => {
+    // A click from the keyboard has detail 0.
     if (event.detail === 0) return;
     if (isStray) {
       event.stopPropagation();
       return;
     }
-    last = { time: event.timeStamp, x: event.clientX, y: event.clientY, thing: thingUnder(event) };
-    // Space scrolls the book again. It would press this button once more while the button has the focus.
+    lastTap = {
+      time: event.timeStamp,
+      x: event.clientX,
+      y: event.clientY,
+      element: tappedElement(event),
+    };
+    // With the focus still on the button, the space bar would press it again instead of scrolling the book.
     (event.target as Element).closest('button')?.blur();
   };
 
-  window.addEventListener('pointerdown', press, true);
-  window.addEventListener('pointerup', release, true);
-  window.addEventListener('click', click, true);
+  window.addEventListener('pointerdown', onPointerDown, true);
+  window.addEventListener('pointerup', onPointerUp, true);
+  window.addEventListener('click', onClick, true);
 }

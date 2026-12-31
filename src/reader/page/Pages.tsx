@@ -4,48 +4,72 @@ import {
   useLayoutEffect,
   useRef,
   useState,
+  type RefObject,
   type WheelEvent as ReactWheelEvent,
 } from 'react';
 import { flushSync } from 'react-dom';
 import { setZoom } from '../../book/currentBook.ts';
-import { PicturePage } from './PicturePage.tsx';
-import { TextPage } from './TextPage.tsx';
 import { turnTo } from '../../room/turns.ts';
 import { changeLook, get, useApp } from '../../state.ts';
+import { PicturePage } from './PicturePage.tsx';
+import { TextPage } from './TextPage.tsx';
+
+type Size = { width: number; height: number };
 
 export const zoomLimits = { least: 0.25, most: 4 };
 export const textSizeLimits = { least: 8, most: 80, step: 2 };
 
+/** The scrolling element around the page on screen. */
 let currentPanel: HTMLElement | null = null;
+
+const prefersReducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /** Scrolls inside the page on screen. Returns false when it is already at the end. */
 export function scrollPage(distance: number): boolean {
   if (!currentPanel) return false;
   const { scrollTop, scrollHeight, clientHeight } = currentPanel;
-  const room = distance > 0 ? scrollHeight - clientHeight - scrollTop : scrollTop;
-  if (room < 4) return false;
+  const remaining = distance > 0 ? scrollHeight - clientHeight - scrollTop : scrollTop;
+  if (remaining < 4) return false;
   currentPanel.scrollBy({ top: distance, behavior: prefersReducedMotion() ? 'instant' : 'smooth' });
   return true;
 }
 
-/** The height of the page itself, without the space for the bars. */
-const pageHeight = (panel: HTMLElement) =>
-  Math.max(1, panel.querySelector('.paper, .flow')?.clientHeight ?? 0);
-
-/** Going back screen by screen, reading goes on at the end of the page before. */
+/** Opens the previous page at its end, for people who scroll backwards. */
 export function turnBack() {
   currentPanel?.previousElementSibling?.scrollTo({ top: 1e6 });
   turnTo(get().page - 1);
 }
 
-/** The pointer often rests on the arrow that was just pressed. Rolling there moves the page too. */
+/** The pointer often rests on the arrow that was just pressed, so the wheel must work there too. */
 export const scrollFromArrow = (event: ReactWheelEvent) => currentPanel?.scrollBy(0, event.deltaY);
 
-export const prefersReducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+/** Changes the size of the page. The spot at x, y stays where it is. */
+export function changeZoom(zoom: number, x = innerWidth / 2, y = innerHeight / 2) {
+  const panel = currentPanel;
+  const paper = panel?.querySelector('.paper');
+  const before = paper?.getBoundingClientRect();
+  flushSync(() => setZoom(Math.min(zoomLimits.most, Math.max(zoomLimits.least, zoom))));
+  if (!panel || !paper || !before) return;
+  const after = paper.getBoundingClientRect();
+  panel.scrollLeft += after.left + ((x - before.left) / before.width) * after.width - x;
+  panel.scrollTop += after.top + ((y - before.top) / before.height) * after.height - y;
+}
+
+/** Changes the size of the letters. The words at height y stay about where they are. */
+export function changeTextSize(size: number, y = 0) {
+  const panel = currentPanel;
+  const place = panel ? (panel.scrollTop + y) / panel.scrollHeight : 0;
+  flushSync(() =>
+    changeLook({
+      textSize: Math.min(textSizeLimits.most, Math.max(textSizeLimits.least, Math.round(size))),
+    }),
+  );
+  if (panel) panel.scrollTop = place * panel.scrollHeight - y;
+}
 
 /**
- * All pages lie side by side in one wide strip. Swiping is the browser's own scrolling, so it follows the finger.
- * Keys, buttons and the reader I follow put the strip on a page at once, and the papers slide after it.
+ * The pages lie side by side in a wide strip, and swiping is the browser's own scrolling.
+ * Only the current page and its neighbours are rendered.
  */
 export function Pages() {
   const book = useApp((state) => state.book);
@@ -54,142 +78,53 @@ export function Pages() {
   const minimized = useApp((state) => state.minimized);
   const strip = useRef<HTMLDivElement>(null);
   const papers = useRef<HTMLDivElement>(null);
-  /** The page the app itself put on screen. Until the strip rests there, scrolling is not the person's own. */
-  const goingTo = useRef<number | null>(null);
-  const restTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
-  const turnedAt = useRef(0);
-  const [size, setSize] = useState({ width: 0, height: 0 });
-  const lastWidth = useRef(0);
-  /** The part of the page that is above the screen. It stays the same in every size of the window. */
-  const partAbove = useRef(0);
-
-  useLayoutEffect(() => {
-    const element = strip.current;
-    if (!element) return;
-    const measure = () => setSize({ width: element.clientWidth, height: element.clientHeight });
-    measure();
-    const watcher = new ResizeObserver(measure);
-    watcher.observe(element);
-    return () => watcher.disconnect();
-  }, []);
-
-  const putOn = (wantedPage: number) => {
-    const element = strip.current;
-    if (!element) return;
-    const left = wantedPage * element.clientWidth;
-    if (Math.abs(element.scrollLeft - left) >= 1) element.scrollTo({ left, behavior: 'instant' });
-  };
-
-  /** Once the strip has been still for a moment, it is the person's again. */
-  const waitForRest = () => {
-    clearTimeout(restTimer.current);
-    restTimer.current = setTimeout(() => {
-      goingTo.current = null;
-    }, 150);
-  };
-
-  /** The strip is already on the new page. The papers start where they were and slide into place. */
-  const slideFrom = (distance: number) => {
-    papers.current?.animate([{ transform: `translateX(${distance}px)` }, { transform: 'none' }], {
-      duration: 280,
-      easing: 'cubic-bezier(0.22, 0.8, 0.2, 1)',
-    });
-  };
-
-  useLayoutEffect(() => {
-    const element = strip.current;
-    if (!element || size.width === 0) return;
-    const wasResized = lastWidth.current !== size.width;
-    lastWidth.current = size.width;
-    const shown = Math.round(element.scrollLeft / size.width);
-    if (!wasResized && shown === page && goingTo.current === null) return;
-    goingTo.current = page;
-    putOn(page);
-    waitForRest();
-    const isNeighbour = Math.abs(shown - page) === 1;
-    // Someone who flips through quickly wants to see pages, not movement.
-    const isFlipping = performance.now() - turnedAt.current < 150;
-    turnedAt.current = performance.now();
-    if (isNeighbour && !isFlipping && !wasResized && !prefersReducedMotion())
-      slideFrom((page - shown) * size.width);
-  }, [page, size.width]);
-  useEffect(() => () => clearTimeout(restTimer.current), []);
-
-  useLayoutEffect(() => {
-    if (currentPanel) partAbove.current = currentPanel.scrollTop / pageHeight(currentPanel);
-  }, [page]);
-  useLayoutEffect(() => {
-    if (!currentPanel) return;
-    // The free space below the page grows softly after the small window, but the end of the page needs it at once.
-    currentPanel.firstElementChild?.getAnimations()[0]?.finish();
-    currentPanel.scrollTop = partAbove.current * pageHeight(currentPanel);
-  }, [size, minimized]);
-
-  const rememberPlace = () => {
-    // While the window changes its size, the browser moves the page before it has its new place.
-    if (!currentPanel || currentPanel.clientHeight !== size.height) return;
-    const { scrollTop, scrollHeight, clientHeight } = currentPanel;
-    const part = scrollTop / pageHeight(currentPanel);
-    // A window that shows more of the page stops earlier. The person's own place is still further down.
-    const isAtEnd = scrollTop + clientHeight >= scrollHeight - 1;
-    if (!isAtEnd || part > partAbove.current) partAbove.current = part;
-  };
-
-  const letGo = () => {
-    goingTo.current = null;
-  };
-  useWheelTurns(strip, letGo);
+  const size = useSize(strip);
+  const { onScroll, releaseStrip } = useStripScroll(strip, papers, page, size.width);
+  const rememberPlace = useReadingPlace(page, size, minimized);
+  useWheel(strip, releaseStrip);
   usePinch(strip);
 
   if (!book) return null;
 
-  const onScroll = () => {
-    const element = strip.current;
-    // While the window changes its size, the browser moves the strip before the pages have their new places.
-    if (!element || element.clientWidth !== size.width) return;
-    if (goingTo.current !== null) {
-      // A swipe that was still rolling out can push the strip a little further.
-      putOn(goingTo.current);
-      waitForRest();
-      return;
-    }
-    const nearest = Math.round(element.scrollLeft / size.width);
-    if (nearest !== get().page) turnTo(nearest);
-  };
-
-  const shownPages = [page - 1, page, page + 1].filter((one) => one >= 0 && one < book.pageCount);
+  const shownPages = [page - 1, page, page + 1].filter(
+    (shown) => shown >= 0 && shown < book.pageCount,
+  );
   return (
     <>
       <div
         className="strip"
         ref={strip}
         onScroll={onScroll}
-        onTouchStart={letGo}
-        onPointerDown={letGo}
+        onTouchStart={releaseStrip}
+        onPointerDown={releaseStrip}
       >
         <div className="strip-inner" style={{ width: book.pageCount * size.width }}>
-          {/* Swipes stop here. These places stay still while the papers slide. */}
-          {shownPages.map((one) => (
-            <div key={one} className="stop" style={{ left: one * size.width, width: size.width }} />
+          {/* The snap points are separate elements, so they stay still while the papers slide. */}
+          {shownPages.map((shown) => (
+            <div
+              key={shown}
+              className="stop"
+              style={{ left: shown * size.width, width: size.width }}
+            />
           ))}
           <div className="papers" ref={papers}>
             {size.width > 0 &&
-              shownPages.map((one) => (
+              shownPages.map((shown) => (
                 <div
-                  key={one}
+                  key={shown}
                   className="panel"
-                  style={{ left: one * size.width, width: size.width }}
-                  onScroll={one === page ? rememberPlace : undefined}
+                  style={{ left: shown * size.width, width: size.width }}
+                  onScroll={shown === page ? rememberPlace : undefined}
                   ref={(element) => {
-                    if (element && one === page) currentPanel = element;
+                    if (element && shown === page) currentPanel = element;
                   }}
-                  aria-hidden={one !== page}
-                  inert={one !== page}
+                  aria-hidden={shown !== page}
+                  inert={shown !== page}
                 >
                   {view === 'text' ? (
-                    <TextPage book={book} page={one} />
+                    <TextPage book={book} page={shown} />
                   ) : (
-                    <PicturePage book={book} page={one} space={size} />
+                    <PicturePage book={book} page={shown} space={size} />
                   )}
                 </div>
               ))}
@@ -218,50 +153,167 @@ export function Pages() {
   );
 }
 
-/** Rolling the wheel past the end of a page goes to the next one, once per roll. */
-function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>, letGo: () => void) {
+function useSize(strip: RefObject<HTMLDivElement | null>): Size {
+  const [size, setSize] = useState<Size>({ width: 0, height: 0 });
+  useLayoutEffect(() => {
+    const element = strip.current;
+    if (!element) return;
+    const measure = () => setSize({ width: element.clientWidth, height: element.clientHeight });
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+  return size;
+}
+
+/** Keeps the strip on the current page, and turns the page when someone swipes the strip. */
+function useStripScroll(
+  strip: RefObject<HTMLDivElement | null>,
+  papers: RefObject<HTMLDivElement | null>,
+  page: number,
+  width: number,
+) {
+  /** The page the app itself scrolls to. Until the strip rests there, scrolling is not a swipe. */
+  const targetPage = useRef<number | null>(null);
+  const restTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const lastTurnAt = useRef(0);
+  const lastWidth = useRef(0);
+
+  const jumpTo = (wantedPage: number) => {
+    const element = strip.current;
+    if (!element) return;
+    const left = wantedPage * element.clientWidth;
+    if (Math.abs(element.scrollLeft - left) >= 1) element.scrollTo({ left, behavior: 'instant' });
+  };
+
+  const releaseStrip = () => {
+    targetPage.current = null;
+  };
+
+  const releaseAtRest = () => {
+    clearTimeout(restTimer.current);
+    restTimer.current = setTimeout(releaseStrip, 150);
+  };
+
+  /** The strip is already on the new page. The papers slide after it from their old place. */
+  const slidePapers = (distance: number) => {
+    papers.current?.animate([{ transform: `translateX(${distance}px)` }, { transform: 'none' }], {
+      duration: 280,
+      easing: 'cubic-bezier(0.22, 0.8, 0.2, 1)',
+    });
+  };
+
+  useLayoutEffect(() => {
+    const element = strip.current;
+    if (!element || width === 0) return;
+    const wasResized = lastWidth.current !== width;
+    lastWidth.current = width;
+    const shownPage = Math.round(element.scrollLeft / width);
+    if (!wasResized && shownPage === page && targetPage.current === null) return;
+    targetPage.current = page;
+    jumpTo(page);
+    releaseAtRest();
+    const isNeighbour = Math.abs(shownPage - page) === 1;
+    // No animation for someone who flips through quickly.
+    const isFlipping = performance.now() - lastTurnAt.current < 150;
+    lastTurnAt.current = performance.now();
+    if (isNeighbour && !isFlipping && !wasResized && !prefersReducedMotion())
+      slidePapers((page - shownPage) * width);
+  }, [page, width]);
+  useEffect(() => () => clearTimeout(restTimer.current), []);
+
+  const onScroll = () => {
+    const element = strip.current;
+    // During a resize, the browser scrolls the strip before the pages have their new places.
+    if (!element || element.clientWidth !== width) return;
+    if (targetPage.current !== null) {
+      // The momentum of an earlier swipe can still push the strip away.
+      jumpTo(targetPage.current);
+      releaseAtRest();
+      return;
+    }
+    const nearest = Math.round(element.scrollLeft / width);
+    if (nearest !== get().page) turnTo(nearest);
+  };
+
+  return { onScroll, releaseStrip };
+}
+
+/** The height of the page itself, without the space for the bars. */
+const pageHeight = (panel: HTMLElement) =>
+  Math.max(1, panel.querySelector('.paper, .flow')?.clientHeight ?? 0);
+
+/** Keeps the same part of the page on screen when the window changes its size. */
+function useReadingPlace(page: number, size: Size, minimized: boolean) {
+  /** How much of the page is above the screen, as a part of its height. */
+  const partAbove = useRef(0);
+
+  useLayoutEffect(() => {
+    if (currentPanel) partAbove.current = currentPanel.scrollTop / pageHeight(currentPanel);
+  }, [page]);
+  useLayoutEffect(() => {
+    if (!currentPanel) return;
+    // The space below the page grows with a transition. Skip it to reach the end of the page.
+    currentPanel.firstElementChild?.getAnimations()[0]?.finish();
+    currentPanel.scrollTop = partAbove.current * pageHeight(currentPanel);
+  }, [size, minimized]);
+
+  return () => {
+    // During a resize, the browser scrolls the page before it has its new place.
+    if (!currentPanel || currentPanel.clientHeight !== size.height) return;
+    const { scrollTop, scrollHeight, clientHeight } = currentPanel;
+    const part = scrollTop / pageHeight(currentPanel);
+    // A taller window can't scroll as far down, so keep the lower place for when it shrinks again.
+    const isAtEnd = scrollTop + clientHeight >= scrollHeight - 1;
+    if (!isAtEnd || part > partAbove.current) partAbove.current = part;
+  };
+}
+
+/**
+ * Rolling the wheel past the end of a page turns it. With Ctrl it changes the size. Browsers report
+ * a trackpad pinch as a wheel with Ctrl too.
+ */
+function useWheel(strip: RefObject<HTMLDivElement | null>, releaseStrip: () => void) {
   useEffect(() => {
     const element = strip.current;
     if (!element) return;
-    let lastAt = 0;
+    let lastPinchAt = 0;
+    let pinchedSize = 1;
+    let zoomBefore = 1;
+    let lastRollAt = 0;
     let canTurn = false;
     let travelled = 0;
-    let pinchedAt = 0;
-    let pinched = 1;
-    let pinchedFrom = 1;
-    const roll = (event: WheelEvent) => {
-      if (event.ctrlKey) {
-        event.preventDefault();
-        const { view, zoom, textSize } = get().look;
-        // A pinch on a trackpad comes in many tiny steps. They have to add up before the size is rounded.
-        if (event.timeStamp - pinchedAt > 180) {
-          pinched = view === 'text' ? textSize : zoom;
-          pinchedFrom = zoom;
-        }
-        pinchedAt = event.timeStamp;
-        // The wheel of a mouse comes in a few big steps.
-        const step = Math.min(10, Math.max(-10, -event.deltaY));
-        pinched *= Math.exp(step * 0.01);
-        if (view === 'text') changeTextSize(pinched, event.clientY);
-        else changeZoom(afterPinch(pinched, pinchedFrom), event.clientX, event.clientY);
-        return;
+
+    const changeSize = (event: WheelEvent) => {
+      const { view, zoom, textSize } = get().look;
+      // A pinch comes in many tiny steps. Add them up, or rounding the text size would lose them.
+      if (event.timeStamp - lastPinchAt > 180) {
+        pinchedSize = view === 'text' ? textSize : zoom;
+        zoomBefore = zoom;
       }
-      if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
-        // Two fingers sideways on a trackpad: the person scrolls the strip themself.
-        letGo();
-        return;
-      }
+      lastPinchAt = event.timeStamp;
+      // The wheel of a mouse comes in a few big steps, so limit each one.
+      const step = Math.min(10, Math.max(-10, -event.deltaY));
+      pinchedSize *= Math.exp(step * 0.01);
+      if (view === 'text') changeTextSize(pinchedSize, event.clientY);
+      else changeZoom(settleZoom(pinchedSize, zoomBefore), event.clientX, event.clientY);
+    };
+
+    const turnAtEdge = (event: WheelEvent) => {
       if (!currentPanel) return;
       const { scrollTop, scrollHeight, clientHeight } = currentPanel;
       const isAtEdge =
         event.deltaY > 0 ? scrollTop + clientHeight >= scrollHeight - 2 : scrollTop <= 1;
-      const isNewRoll = event.timeStamp - lastAt > 180;
-      lastAt = event.timeStamp;
+      // Only a roll that starts at the edge turns the page, and only once.
+      const isNewRoll = event.timeStamp - lastRollAt > 180;
+      lastRollAt = event.timeStamp;
       if (isNewRoll) {
         canTurn = isAtEdge;
         travelled = 0;
       }
       if (!canTurn || !isAtEdge) return;
+      // In mode 1, deltaY counts lines and not pixels.
       travelled += event.deltaMode === 1 ? event.deltaY * 30 : event.deltaY;
       if (Math.abs(travelled) < 50) return;
       canTurn = false;
@@ -271,112 +323,110 @@ function useWheelTurns(strip: React.RefObject<HTMLDivElement | null>, letGo: () 
       if (next < page) turnBack();
       else turnTo(next);
     };
-    element.addEventListener('wheel', roll, { passive: false });
-    return () => element.removeEventListener('wheel', roll);
+
+    const onWheel = (event: WheelEvent) => {
+      if (event.ctrlKey) {
+        event.preventDefault();
+        changeSize(event);
+        return;
+      }
+      // Two fingers sideways on a trackpad scroll the strip.
+      if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
+        releaseStrip();
+        return;
+      }
+      turnAtEdge(event);
+    };
+    element.addEventListener('wheel', onWheel, { passive: false });
+    return () => element.removeEventListener('wheel', onWheel);
   }, [strip]);
 }
 
-/** Fingers are not exact, so a pinch rests at the usual size, and never makes the page smaller than that. */
-function afterPinch(zoom: number, before: number): number {
-  const wanted = Math.max(zoom, Math.min(1, before));
+/**
+ * Pinches are not exact, so one that ends near 100% snaps to it. A pinch doesn't go below 100%,
+ * or below the size the page already had.
+ */
+function settleZoom(zoom: number, zoomBefore: number): number {
+  const wanted = Math.max(zoom, Math.min(1, zoomBefore));
   return Math.abs(wanted - 1) < 0.04 ? 1 : wanted;
 }
 
-/** Changes the size of the page. The spot at x, y stays where it is. */
-export function changeZoom(zoom: number, x = innerWidth / 2, y = innerHeight / 2) {
-  const panel = currentPanel;
-  const paper = panel?.querySelector('.paper');
-  const before = paper?.getBoundingClientRect();
-  flushSync(() => setZoom(Math.min(zoomLimits.most, Math.max(zoomLimits.least, zoom))));
-  if (!panel || !paper || !before) return;
-  const after = paper.getBoundingClientRect();
-  panel.scrollLeft += after.left + ((x - before.left) / before.width) * after.width - x;
-  panel.scrollTop += after.top + ((y - before.top) / before.height) * after.height - y;
-}
+type Pinch = {
+  panel: HTMLElement | null;
+  paper: HTMLElement | null;
+  distance: number;
+  zoom: number;
+  textSize: number;
+  x: number;
+  y: number;
+};
 
-/** Changes the size of the letters. The words at this height of the screen stay about where they are. */
-export function changeTextSize(size: number, y = 0) {
-  const panel = currentPanel;
-  const place = panel ? (panel.scrollTop + y) / panel.scrollHeight : 0;
-  flushSync(() =>
-    changeLook({
-      textSize: Math.min(textSizeLimits.most, Math.max(textSizeLimits.least, Math.round(size))),
-    }),
-  );
-  if (panel) panel.scrollTop = place * panel.scrollHeight - y;
-}
+const fingerDistance = (touches: TouchList) =>
+  Math.hypot(touches[0].clientX - touches[1].clientX, touches[0].clientY - touches[1].clientY);
 
-/** Two fingers: a bigger page, or bigger letters in the large-text view. */
-function usePinch(strip: React.RefObject<HTMLDivElement | null>) {
+/** Two fingers change the size of the page, or of the letters in the large-text view. */
+function usePinch(strip: RefObject<HTMLDivElement | null>) {
   useEffect(() => {
     const element = strip.current;
     if (!element) return;
-    type Start = {
-      panel: HTMLElement | null;
-      paper: HTMLElement | null;
-      distance: number;
-      zoom: number;
-      textSize: number;
-      x: number;
-      y: number;
-    };
-    let start: Start | null = null;
+    let start: Pinch | null = null;
     let scale = 1;
-    const spread = (touches: TouchList) =>
-      Math.hypot(touches[0].clientX - touches[1].clientX, touches[0].clientY - touches[1].clientY);
 
-    const begin = (event: TouchEvent) => {
+    const onTouchStart = (event: TouchEvent) => {
       if (event.touches.length !== 2) return;
       event.preventDefault();
       const { zoom, textSize } = get().look;
-      const [one, two] = [event.touches[0], event.touches[1]];
+      const first = event.touches[0];
+      const second = event.touches[1];
       const paper = currentPanel?.querySelector<HTMLElement>('.paper') ?? null;
       start = {
         panel: currentPanel,
         paper,
-        distance: spread(event.touches),
+        distance: fingerDistance(event.touches),
         zoom,
         textSize,
-        x: (one.clientX + two.clientX) / 2,
-        y: (one.clientY + two.clientY) / 2,
+        x: (first.clientX + second.clientX) / 2,
+        y: (first.clientY + second.clientY) / 2,
       };
       scale = 1;
       if (!paper) return;
       const box = paper.getBoundingClientRect();
       paper.style.transformOrigin = `${start.x - box.left}px ${start.y - box.top}px`;
     };
-    const move = (event: TouchEvent) => {
+
+    const onTouchMove = (event: TouchEvent) => {
       if (!start || event.touches.length !== 2) return;
       event.preventDefault();
-      scale = spread(event.touches) / start.distance;
+      scale = fingerDistance(event.touches) / start.distance;
       if (get().look.view === 'text') {
         changeTextSize(start.textSize * scale, start.y);
         return;
       }
-      scale = Math.min(
-        zoomLimits.most / start.zoom,
-        Math.max(0.9 / Math.max(1, start.zoom), scale),
-      );
+      // Only stretch the paper for now. It is drawn in the new size when the fingers let go.
+      const smallest = 0.9 / Math.max(1, start.zoom);
+      scale = Math.min(zoomLimits.most / start.zoom, Math.max(smallest, scale));
       if (start.paper) start.paper.style.transform = `scale(${scale})`;
     };
-    const end = () => {
+
+    const onTouchEnd = () => {
       if (!start) return;
       const { panel, paper, x, y, zoom } = start;
       start = null;
       if (!paper || get().look.view === 'text') return;
       paper.style.transform = '';
-      // The reader may have turned the page under my fingers.
-      if (panel === currentPanel) changeZoom(afterPinch(zoom * scale, zoom), x, y);
+      // The page can turn during a pinch, because it follows whoever reads aloud.
+      if (panel === currentPanel) changeZoom(settleZoom(zoom * scale, zoom), x, y);
     };
-    element.addEventListener('touchstart', begin, { passive: false });
-    element.addEventListener('touchmove', move, { passive: false });
-    element.addEventListener('touchend', end);
-    element.addEventListener('touchcancel', end);
+
+    element.addEventListener('touchstart', onTouchStart, { passive: false });
+    element.addEventListener('touchmove', onTouchMove, { passive: false });
+    element.addEventListener('touchend', onTouchEnd);
+    element.addEventListener('touchcancel', onTouchEnd);
     return () => {
-      element.removeEventListener('touchstart', begin);
-      element.removeEventListener('touchmove', move);
-      element.removeEventListener('touchend', end);
-      element.removeEventListener('touchcancel', end);
+      element.removeEventListener('touchstart', onTouchStart);
+      element.removeEventListener('touchmove', onTouchMove);
+      element.removeEventListener('touchend', onTouchEnd);
+      element.removeEventListener('touchcancel', onTouchEnd);
     };
   }, [strip]);
 }

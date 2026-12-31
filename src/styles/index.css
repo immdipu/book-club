@@ -1,4 +1,4 @@
-/* The order matters: later files win over earlier ones. */
+/* The order matters: later files override earlier ones. */
 @import './base.css';
 @import './home.css';
 @import './page.css';

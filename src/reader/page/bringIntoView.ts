@@ -1,24 +1,24 @@
 /**
- * Scrolls one page until these words can be seen. The strip of pages itself never moves.
- * With the end of a sentence, all of it comes into sight, and as much as possible of what follows.
+ * Scrolls a page until the words can be seen. scrollIntoView() would move the strip of pages too.
+ * Pass the last word as `end` to show a whole sentence, with as much as possible of what follows.
  */
 export function bringIntoView(words: HTMLElement, behavior: ScrollBehavior, end?: HTMLElement) {
   const panel = words.closest('.panel');
   if (!panel) return;
   const box = words.getBoundingClientRect();
   const frame = panel.getBoundingClientRect();
-  // What the bars cover, above and below.
-  const style = getComputedStyle(panel);
-  const top = parseFloat(style.getPropertyValue('--top'));
-  const bottom = parseFloat(style.getPropertyValue('--bottom'));
   const lowest = (end ?? words).getBoundingClientRect().bottom;
-  const isInHeight = box.top > frame.top + top + 4 && lowest < frame.bottom - bottom - 8;
-  const space = end ? top + 16 : frame.height * 0.35;
-  const isInWidth = box.left > frame.left && box.right < frame.right;
-  if (isInHeight && isInWidth) return;
+  // The bars cover this much of the panel.
+  const style = getComputedStyle(panel);
+  const topBar = parseFloat(style.getPropertyValue('--top'));
+  const bottomBar = parseFloat(style.getPropertyValue('--bottom'));
+  const fitsHeight = box.top > frame.top + topBar + 4 && lowest < frame.bottom - bottomBar - 8;
+  const fitsWidth = box.left > frame.left && box.right < frame.right;
+  if (fitsHeight && fitsWidth) return;
+  const spaceAbove = end ? topBar + 16 : frame.height * 0.35;
   panel.scrollBy({
-    top: isInHeight ? 0 : box.top - frame.top - space,
-    left: isInWidth ? 0 : box.left - frame.left - frame.width * 0.3,
+    top: fitsHeight ? 0 : box.top - frame.top - spaceAbove,
+    left: fitsWidth ? 0 : box.left - frame.left - frame.width * 0.3,
     behavior,
   });
 }

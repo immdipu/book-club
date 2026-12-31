@@ -1,6 +1,4 @@
-/* ---------- Home ---------- */
-
-/* The first screen is louder than the rest: bold letters, strong markers and one dark button. */
+/* The first screen has bolder letters and stronger colours than the reader. */
 .home {
   --ink-0: #ffe04a;
   --ink-1: #ff9ec6;
@@ -41,6 +39,7 @@
   font-size: 17px;
   letter-spacing: -0.01em;
 }
+
 .home h1 {
   margin: 34px 0 26px;
   font-size: clamp(38px, 11.4vw, 60px);
@@ -48,7 +47,6 @@
   line-height: 1.16;
   letter-spacing: -0.03em;
 }
-/* The headline is marked with this person's own highlighter. */
 .home h1 span {
   display: inline-block;
   padding: 0 0.16em 0.04em;
@@ -72,7 +70,7 @@
   transform: rotate(0.35deg);
   animation-delay: 420ms;
 }
-/* Dark letters on a dark page can't be read before the marker is there. */
+/* The dark letters can't be read on a dark page until the marker is there. */
 [data-theme='night'] .home h1 span::before {
   animation: none;
 }
@@ -84,6 +82,7 @@
     clip-path: inset(0);
   }
 }
+
 .home .big {
   gap: 11px;
   width: 100%;
@@ -107,6 +106,7 @@
   color: var(--soft);
   font-size: 15px;
 }
+
 .now-reading {
   display: flex;
   align-items: center;
@@ -140,6 +140,7 @@
   opacity: 0.8;
   font-size: 15px;
 }
+
 .shelves {
   margin-top: 40px;
   display: grid;
@@ -169,6 +170,7 @@
 .shelf-books::-webkit-scrollbar {
   display: none;
 }
+
 .book-slot {
   position: relative;
   flex: none;
@@ -188,6 +190,7 @@
     width: 138px;
   }
 }
+
 .cover {
   display: block;
   position: relative;
@@ -200,7 +203,7 @@
     0 8px 18px -6px rgba(var(--shade), 0.34);
   transition: transform 220ms var(--move);
 }
-/* The fold of a real cover, next to the spine. */
+/* The fold beside the spine. */
 .cover::after {
   content: '';
   position: absolute;
@@ -241,6 +244,7 @@
   height: 100%;
   background: var(--mine);
 }
+
 .book-title {
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -258,6 +262,7 @@
   color: var(--soft);
   font-size: 14px;
 }
+
 .book-remove {
   position: absolute;
   top: -20px;
@@ -274,6 +279,7 @@
   background: var(--text);
   color: var(--panel);
 }
+
 @media (hover: hover) and (pointer: fine) {
   .home .primary:hover {
     opacity: 0.88;
@@ -294,7 +300,7 @@
   }
 }
 
-/* Two columns on a wide screen, also on a phone held sideways. */
+/* Two columns, also on a phone held sideways. */
 @media (min-width: 820px), (min-width: 640px) and (max-height: 500px) {
   .home {
     display: grid;
@@ -332,7 +338,7 @@
   .home .primary.big {
     width: auto;
   }
-  /* On a phone held sideways, smaller words keep all of this column in sight. */
+  /* Smaller text, so the whole column fits on a phone held sideways. */
   @media (max-height: 340px) {
     .home h1 {
       margin-bottom: 10px;
@@ -347,9 +353,9 @@
   .shelves {
     margin: 0;
     padding: 30px 0 40px;
-    /* "safe": a long shelf starts at the top instead of growing out of the screen. */
+    /* "safe", so a long shelf starts at the top and is not cut off. */
     align-content: safe center;
-    /* As high as its books, or the space below them would be lost. */
+    /* As high as the books, or the space below them would be lost. */
     align-self: start;
     min-height: 100%;
   }
@@ -360,13 +366,4 @@
     padding: 16px 0 0;
     overflow: visible;
   }
-}
-
-/* No lonely last word. */
-.home-note,
-.shelf-note,
-.question p,
-.notice span,
-.no-meaning {
-  text-wrap: pretty;
 }

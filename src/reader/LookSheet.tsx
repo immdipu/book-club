@@ -1,8 +1,8 @@
-import { SizeControl } from './SizeControl.tsx';
 import { changeLook, type Theme, useApp } from '../state.ts';
 import { Sheet } from '../ui/Sheet.tsx';
 import { canUseHumanVoice, downloadSize, loadHumanVoice } from '../voice/humanVoice.ts';
 import { canSpeak } from '../voice/speech.ts';
+import { SizeControl } from './SizeControl.tsx';
 
 const themes: { id: Theme; name: string }[] = [
   { id: 'white', name: 'White' },
@@ -26,8 +26,10 @@ const voices = [
 export function LookSheet() {
   const look = useApp((state) => state.look);
   const humanVoice = useApp((state) => state.humanVoice);
-  const share = useApp((state) => state.humanVoiceProgress);
+  const progress = useApp((state) => state.humanVoiceProgress);
   const isText = look.view === 'text';
+  // Without the human voice on this device, the simple one is used.
+  const voiceInUse = humanVoice === 'no' ? 'simple' : look.voice;
 
   return (
     <Sheet title="Text size and colours">
@@ -94,7 +96,7 @@ export function LookSheet() {
               {voices.map(({ voice, name }) => (
                 <button
                   key={voice}
-                  aria-pressed={(humanVoice === 'no' ? 'simple' : look.voice) === voice}
+                  aria-pressed={voiceInUse === voice}
                   onClick={() => {
                     changeLook({ voice });
                     if (voice !== 'simple' && humanVoice === 'no') void loadHumanVoice();
@@ -109,8 +111,8 @@ export function LookSheet() {
                 The first three sound human. They load once, {downloadSize} MB.
               </p>
             )}
-            {humanVoice === 'loading' && share < 100 && (
-              <p className="look-note">Getting the voice: {share}%</p>
+            {humanVoice === 'loading' && progress < 100 && (
+              <p className="look-note">Getting the voice: {progress}%</p>
             )}
           </>
         )}

@@ -6,6 +6,7 @@
     /room                 three people (phone, laptop, phone)
     /room?people=ana,minh&size=laptop&delay=400&speed=60   slow line: 400 ms late, 60 KB per second
     /room?app=http://127.0.0.1:4174/book-club              another copy of the app, such as the built one
+    /room?people=ana&bare                                  only the app, as large as the window
 -->
 <html lang="en">
   <head>
@@ -90,30 +91,34 @@
       const sizes = { phone: [375, 680], laptop: [960, 640], small: [260, 180] };
       const delay = Number(query.get('delay') ?? 40);
       const speed = Number(query.get('speed') ?? 0) * 1024;
-      const lossOfUdp = 0.2;
-      // The app gets a different site name than the room, as on Free4Talk, so its storage is third-party.
-      const other = location.hostname === 'localhost' ? '127.0.0.1' : 'localhost';
+      const udpLoss = 0.2;
+      // The app is on another site than the room, as on Free4Talk, so its storage is third-party.
+      const otherHost = location.hostname === 'localhost' ? '127.0.0.1' : 'localhost';
       const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
-      const appHost = isLocal ? `${location.protocol}//${other}:${location.port}` : location.origin;
+      const appHost = isLocal
+        ? `${location.protocol}//${otherHost}:${location.port}`
+        : location.origin;
       const appFolder = query.get('app') ?? appHost;
       const appOrigin = new URL(appFolder).origin;
       const people = new Map();
+      let hadOwner = false;
       let traffic = 0;
       window.log = [];
 
       const post = (person, message) => person.frame.contentWindow?.postMessage(message, appOrigin);
       const listFor = (person) =>
         [...people.values()]
-          .filter((one) => one.ready && one !== person)
+          .filter((other) => other.ready && other !== person)
           .map(({ id, role }) => ({ id, role }));
-      const tellEveryone = () =>
-        people.forEach(
-          (one) => one.ready && post(one, { cmd: 'PARTICIPANT_LIST', data: listFor(one) }),
-        );
+      function sendLists() {
+        for (const person of people.values()) {
+          if (person.ready) post(person, { cmd: 'PARTICIPANT_LIST', data: listFor(person) });
+        }
+      }
 
-      function join(id, size, role = people.size === 0 && !window.hadOwner ? 'OWNER' : 'GUEST') {
+      function join(id, size, role = people.size === 0 && !hadOwner ? 'OWNER' : 'GUEST') {
         if (people.has(id)) return;
-        window.hadOwner = true;
+        hadOwner = true;
         const [width, height] = sizes[size] ?? sizes.phone;
         const figure = document.createElement('figure');
         figure.innerHTML = `<figcaption><b>${id} (${role})</b><button data-do="mini">Minimize</button><button data-do="size">Phone / laptop</button><button data-do="leave">Leave</button></figcaption>`;
@@ -135,11 +140,13 @@
           if (action === 'size') resize(person, person.size === 'phone' ? 'laptop' : 'phone');
         });
       }
+
       function resize(person, size) {
         person.size = size;
         person.frame.style.width = `${sizes[size][0]}px`;
         person.frame.style.height = `${sizes[size][1]}px`;
       }
+
       function minimize(id) {
         const person = people.get(id);
         person.mode = person.mode === 'NORMAL' ? 'MINIMIZED' : 'NORMAL';
@@ -148,14 +155,17 @@
         person.frame.style.height = `${height}px`;
         post(person, { cmd: 'DISPLAY_MODE', data: person.mode });
       }
+
       function leave(id) {
         people.get(id)?.figure.remove();
         people.delete(id);
-        tellEveryone();
+        sendLists();
       }
 
       window.addEventListener('message', (event) => {
-        const person = [...people.values()].find((one) => one.frame.contentWindow === event.source);
+        const person = [...people.values()].find(
+          ({ frame }) => frame.contentWindow === event.source,
+        );
         if (!person || !event.data) return;
         const { cmd, to, data, protocol } = event.data;
         if (cmd === 'READY' && !person.ready) {
@@ -164,12 +174,12 @@
           post(person, { cmd: 'PARTICIPANT_LIST', data: listFor(person) });
           post(person, { cmd: 'DISPLAY_MODE', data: person.mode });
           post(person, { cmd: 'READY' });
-          tellEveryone();
+          sendLists();
         }
         if (cmd !== 'MESSAGE') return;
         const wire = JSON.stringify(data);
         for (const id of String(to).split('|')) {
-          if (protocol === 'UDP' && Math.random() < lossOfUdp) continue;
+          if (protocol === 'UDP' && Math.random() < udpLoss) continue;
           traffic += wire.length;
           window.log.push({
             from: person.id,
@@ -179,9 +189,9 @@
             protocol,
           });
           const now = performance.now();
-          // Everyone has their own upload line. What does not fit yet waits its turn.
-          person.freeAt =
-            Math.max(person.freeAt ?? 0, now) + (speed ? (wire.length / speed) * 1000 : 0);
+          // Everyone has an upload line of their own, and a message waits until the one before is out.
+          const sendTime = speed ? (wire.length / speed) * 1000 : 0;
+          person.freeAt = Math.max(person.freeAt ?? 0, now) + sendTime;
           setTimeout(
             () => {
               const receiver = people.get(id);
@@ -204,7 +214,7 @@
       window.room = { join, leave, minimize, people };
       const start = (query.get('people') ?? 'ana,minh,yusuf').split(',').filter(Boolean);
       const size = query.get('size');
-      start.forEach((id, place) => join(id, size ?? (place === 1 ? 'laptop' : 'phone')));
+      start.forEach((id, index) => join(id, size ?? (index === 1 ? 'laptop' : 'phone')));
     </script>
   </body>
 </html>

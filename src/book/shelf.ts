@@ -13,11 +13,9 @@ import {
 import { restoreSettings } from '../settings.ts';
 import { get, type OpenBook, readLook, set, showNotice, undoTime } from '../state.ts';
 
-// ---- The shelf ----
-
 let shelf: Promise<void> | null = null;
 
-/** Reads the shelf once. Whatever opens a book waits for this, or it would write over saved highlights. */
+/** Reads the shelf once. Wait for this before opening a book, or saved highlights would be overwritten. */
 export function readShelf(): Promise<void> {
   shelf ??= (async () => {
     try {
@@ -30,9 +28,9 @@ export function readShelf(): Promise<void> {
   return shelf;
 }
 
-export const booksWithout = (key: string) => get().library.filter((one) => one.key !== key);
+export const booksWithout = (key: string) => get().library.filter((book) => book.key !== key);
 
-/** The app may be open in another tab too. Gives what that one saved of this book since. */
+/** The app may also be open in another tab. Returns the book if that tab saved it after `knownSince`. */
 async function savedElsewhere(key: string, knownSince: number): Promise<SavedBook | null> {
   const saved = await readBook(key).catch(() => null);
   return saved && !saved.isRemoved && saved.openedAt > knownSince ? saved : null;
@@ -40,18 +38,19 @@ async function savedElsewhere(key: string, knownSince: number): Promise<SavedBoo
 
 export async function refreshFromShelf(key: string) {
   await readShelf();
-  const known = get().library.find((one) => one.key === key);
+  const known = get().library.find((book) => book.key === key);
   const newer = await savedElsewhere(key, known?.openedAt ?? 0);
   if (newer) set({ library: newestFirst([...booksWithout(key), newer]) });
 }
 
-/** Takes a book off the shelf. It is really deleted a little later, so there is time to undo. */
+/** Takes a book off the shelf and deletes it once the time to undo is over. */
 export function forgetBook(book: SavedBook) {
   set({ library: booksWithout(book.key) });
-  // Written down at once, so it stays away even if the app closes before then.
+  // Saved at once, so the book stays away even if the app closes before it is deleted.
   saveBook({ ...book, isRemoved: true }).catch(() => {});
   const timer = setTimeout(() => {
-    const isBack = get().library.some((one) => one.key === book.key);
+    // The same PDF may have been picked again in the meantime.
+    const isBack = get().library.some((saved) => saved.key === book.key);
     if (!isBack) removeBook(book.key).catch(() => {});
   }, undoTime);
   showNotice(`“${book.title}” was removed.`, undefined, () => {
@@ -60,8 +59,6 @@ export function forgetBook(book: SavedBook) {
     saveBook(book).catch(() => {});
   });
 }
-
-// ---- Keeping ----
 
 export async function keep(book: OpenBook, file: Blob) {
   try {
@@ -77,22 +74,21 @@ export async function keep(book: OpenBook, file: Blob) {
   await addCover(book);
 }
 
-/** The first page as a small picture. The shelf shows the title until it is there. */
 export async function addCover(book: OpenBook) {
   if (book.pages.kind !== 'here') return;
   try {
     const picture = await book.pages.pdf.picture(0, 360, 0.75);
     await rememberBook(book, { cover: `data:${picture.type};base64,${await toBase64(picture)}` });
   } catch {
-    // The book was closed first. The cover is made the next time it opens.
+    // The book was closed too early. The cover is made the next time it opens.
   }
 }
 
-/** Writes down the current place, highlights and words of a book. */
+/** Saves the current page, highlights and words of a book. */
 async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) {
   const state = get();
   if (book.pages.kind !== 'here') return;
-  const saved = state.library.find((one) => one.key === book.key);
+  const saved = state.library.find((savedBook) => savedBook.key === book.key);
   // A picked PDF is listed only once its file is stored.
   if (!saved && !book.free && !isNew) return;
   const record: SavedBook = {
@@ -118,16 +114,17 @@ async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) 
   }
   set({ library: [record, ...booksWithout(book.key)] });
   const newer = await savedElsewhere(book.key, saved?.openedAt ?? 0);
-  if (newer) addFrom(newer, record, book);
+  if (newer) mergeInto(record, newer, book);
   await saveBook(record);
 }
 
-/** Keeps the highlights, bookmarks and words that were made in another tab. */
-function addFrom(newer: SavedBook, record: SavedBook, book: OpenBook) {
-  const isNew = (mark: { id: string }) => !record.marks.some((one) => one.id === mark.id);
-  const addedMarks = newer.marks.filter(isNew);
+/** Adds the highlights, bookmarks and words that were made in another tab. */
+function mergeInto(record: SavedBook, newer: SavedBook, book: OpenBook) {
+  const addedMarks = newer.marks.filter(
+    (newMark) => !record.marks.some((mark) => mark.id === newMark.id),
+  );
   const addedWords = newer.words.filter(
-    (word) => !record.words.some((one) => one.word === word.word),
+    (newWord) => !record.words.some((saved) => saved.word === newWord.word),
   );
   record.marks = [...record.marks, ...addedMarks];
   record.words = [...record.words, ...addedWords];
@@ -138,10 +135,9 @@ function addFrom(newer: SavedBook, record: SavedBook, book: OpenBook) {
 }
 
 let saveTimer: ReturnType<typeof setTimeout> | undefined;
-
 let savedAt = 0;
 
-/** Saves almost at once, but not again and again while someone flips through the pages. */
+/** Saves after 50 ms, but at most once every 400 ms while someone flips through the pages. */
 export function saveSoon() {
   clearTimeout(saveTimer);
   const sinceLast = performance.now() - savedAt;
@@ -149,7 +145,7 @@ export function saveSoon() {
 }
 
 export function saveNow() {
-  // Without a change there is nothing to write, and another tab may have saved more since.
+  // Without a change there is nothing to save, and another tab may have saved something newer.
   if (saveTimer === undefined) return;
   clearTimeout(saveTimer);
   saveTimer = undefined;

@@ -1,12 +1,15 @@
-// Reads the parts we need out of Wiktionary pages. Pure text in, plain values out.
+// Reads meanings, word forms and translations out of the source text of Wiktionary pages.
 
 /**
- * `from` explains a changed word: "lasted" has the meaning of "last", so it says "past of last".
+ * `from` is set when the meaning belongs to a base word. For "lasted" it is "past of last".
  * `isRude` is missing when the dictionary does not say.
  */
 export type Meaning = { kind: string; text: string; from?: string; isRude?: boolean };
+
 /** "lasted" is the past (how) of the verb (kind) "last" (base). */
 export type Form = { kind: string; how: string; base: string };
+
+export type ParsedEntry = { meanings: Meaning[]; forms: Form[] };
 
 const kinds = [
   'Noun',
@@ -27,12 +30,11 @@ const kinds = [
   'Article',
 ];
 
-/** Turns wiki markup into plain words. */
 export function plainText(markup: string): string {
   let text = markup.replace(/<ref[^>]*>[\s\S]*?<\/ref>|<ref[^>]*\/>|<!--[\s\S]*?-->/g, '');
-  // Templates can sit inside each other, so the innermost ones go first.
+  // Templates can be nested, so the innermost ones are replaced first.
   for (let depth = 0; depth < 4 && text.includes('{{'); depth += 1) {
-    text = text.replace(/\{\{([^{}]*)\}\}/g, (_, inside: string) => keepFromTemplate(inside));
+    text = text.replace(/\{\{([^{}]*)\}\}/g, (_, inside: string) => textOfTemplate(inside));
   }
   return text
     .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1')
@@ -45,20 +47,20 @@ export function plainText(markup: string): string {
     .trim();
 }
 
-function keepFromTemplate(inside: string): string {
+function textOfTemplate(inside: string): string {
   const [name, ...rest] = inside.split('|');
   const values = rest.filter((value) => !value.includes('='));
-  const form = name.trim().toLowerCase();
-  if (/^(l|lc|link|m|mention|w|term)$/.test(form)) return values.at(-1) ?? '';
+  const template = name.trim().toLowerCase();
+  if (/^(l|lc|link|m|mention|w|term)$/.test(template)) return values.at(-1) ?? '';
   // A link to the first part of a word: {{r|decompos|ing}}.
-  if (/^(r|root|root word)$/.test(form)) return values.join('');
+  if (/^(r|root|root word)$/.test(template)) return values.join('');
   return '';
 }
 
 const formOf =
   /\{\{\s*(?:[a-z -]*\b(?:of|form|past|plural|participle|tense)[a-z -]*)\|(?:lang=\w+\||en\|)?([^|}=]+)/i;
 
-/** When an entry only says "plural of rabbit", gives back "rabbit". */
+/** Gives "rabbit" for a line that only says "plural of rabbit". */
 export function baseWord(line: string): string | null {
   const template = line.match(formOf);
   if (template) return plainText(template[1]).toLowerCase() || null;
@@ -71,39 +73,40 @@ export function baseWord(line: string): string | null {
 const otherSpelling =
   /alternative|obsolete|archaic|dated|spelling|pronunciation|dialect|nonstandard|abbreviation|initialism|short|clipping|synonym|contraction/i;
 
-/** Says in one school word how a form was made. "same" means another spelling, not a changed word. */
+/** Says in one word how a form was made. "same" means another spelling of the same word. */
 export function describeForm(description: string): string {
   if (otherSpelling.test(description)) return 'same';
-  const known = ['plural', 'past', 'comparative', 'superlative'];
-  return known.find((one) => description.toLowerCase().includes(one)) ?? 'form';
+  const names = ['plural', 'past', 'comparative', 'superlative'];
+  return names.find((name) => description.toLowerCase().includes(name)) ?? 'form';
 }
 
 const headingOf = (line: string) => line.match(/^=+\s*([^=]+?)\s*=+\s*$/)?.[1].toLowerCase();
-const kindOf = (heading: string) => kinds.find((one) => one.toLowerCase() === heading);
+const kindOf = (heading: string) => kinds.find((kind) => kind.toLowerCase() === heading);
 
 const rudeLabel =
   /\{\{(?:(?:context|label|lb)\|(?!can be)[^{}]*)?\b(?:vulgar|offensive|derogatory|pejorative|slur|taboo)\b/i;
 const bodyWords =
   /\b(?:penis|vagina|vulva|anus|semen|testicles?|prostitute|(?:have|has|for) sex|sexual intercourse)\b/i;
+
 export const isAboutBody = (meaning: Meaning) => bodyWords.test(meaning.text);
 
 /**
- * Old books use harmless words that are rude today, such as "cock". The rude meanings only stay when they are the
- * usual ones, as for "cripple". The ones about the body come last: a "ride" is a journey first.
+ * Old books use harmless words that are rude today, such as "cock". Rude meanings only stay when they are the usual
+ * ones, as for "cripple". Meanings about the body come last: a "ride" is a journey first.
  */
 export function harmlessFirst(meanings: Meaning[]): Meaning[] {
   const [first] = meanings;
   const hasHarmless = (kind: string) =>
-    meanings.some((one) => one.kind === kind && one.isRude === false);
+    meanings.some((meaning) => meaning.kind === kind && meaning.isRude === false);
   const shown = meanings.filter(
-    (one) => !one.isRude || (first.isRude !== false && !hasHarmless(one.kind)),
+    ({ kind, isRude }) => !isRude || (first.isRude !== false && !hasHarmless(kind)),
   );
   if (first.isRude) return shown;
-  return [...shown.filter((one) => !isAboutBody(one)), ...shown.filter(isAboutBody)];
+  return [...shown.filter((meaning) => !isAboutBody(meaning)), ...shown.filter(isAboutBody)];
 }
 
-/** Meanings from Simple English Wiktionary, which is written for people learning English. */
-export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms: Form[] } {
+/** Reads a page of Simple English Wiktionary, which is written for people learning English. */
+export function readSimpleEntry(wikitext: string): ParsedEntry {
   const meanings: Meaning[] = [];
   const forms: Form[] = [];
   let kind = '';
@@ -120,35 +123,36 @@ export function readSimpleEntry(wikitext: string): { meanings: Meaning[]; forms:
     }
     if (!kind || !/^#\s*[^:*#\s]/.test(line)) continue;
     const text = plainText(line.slice(1));
+    if (text.length <= 2) continue;
     const isSexualSlang = line.includes('{{slang}}') && bodyWords.test(text);
-    if (text.length > 2)
-      meanings.push({ kind, text, isRude: rudeLabel.test(line) || isSexualSlang });
+    meanings.push({ kind, text, isRude: rudeLabel.test(line) || isSexualSlang });
   }
   return { meanings, forms };
 }
 
-/** Later senses are rare ones. In its fifth, "would" is "por favor", and that helps nobody. */
-const mostSenses = 3;
-/** "queer" in an old book is "strange", and a rude translation would be worse than none. */
+/** Later senses are rare and misleading: in its fifth sense, "would" is translated as "por favor". */
+const maxSenses = 3;
+
+/** In an old book "queer" means "strange". A rude translation would be worse than none. */
 const rudeSense =
   /\b(?:vulgar|offensive|derogatory|slur)\b[^|}]*[:)]|(?:slang|informal)\b.*(?:sex|penis|testicle|buttocks)|\|(?:the )?(?:penis|buttocks)[|}]|have sex|act of sex|eject semen|ejaculat|expression of anger/i;
 
 /**
  * Translations from the English Wiktionary, where they look like "* Spanish: {{t+|es|curioso}}".
- * They sit under "Verb", "Noun" and so on, and only the ones of the wanted kind fit the meaning on screen.
+ * The ones under the wanted kind ("Verb", "Noun") are used, or all of them if there are none.
  */
 export function readTranslations(
   wikitext: string,
   languageCode: string,
   wantedKind = '',
-  most = 3,
+  limit = 3,
 ): string[] {
   const found: { kind: string; text: string }[] = [];
-  // The word may hold links, and links have bars of their own: {{t|ar|[[page|word]]}}.
+  // The word can contain links, which have a "|" of their own: {{t|ar|[[page|word]]}}.
   const wordPattern = '((?:\\[\\[[^\\]]*\\]\\]|[^|}])+)';
   const pattern = new RegExp(`\\{\\{t{1,2}\\+?(?:-check)?\\|${languageCode}\\|${wordPattern}`, 'g');
   let kind = '';
-  // A word can have two "Verb" parts. The second one goes on counting: "can" as in "put in cans" is rare.
+  // Counted per kind, because a second "Verb" part of a page is also rare: "can" as in "put in cans".
   const senses = new Map<string, number>();
   let isRude = false;
   for (const line of wikitext.split('\n')) {
@@ -157,19 +161,19 @@ export function readTranslations(
       senses.set(kind, (senses.get(kind) ?? 0) + 1);
       isRude = rudeSense.test(line);
     }
-    if (isRude || (senses.get(kind) ?? 0) > mostSenses) continue;
+    if (isRude || (senses.get(kind) ?? 0) > maxSenses) continue;
     for (const match of line.matchAll(pattern)) found.push({ kind, text: plainText(match[1]) });
   }
-  const fitting = found.filter((one) => one.kind === wantedKind);
+  const sameKind = found.filter((translation) => translation.kind === wantedKind);
   // Vietnamese and Korean entries also list old Chinese letters, which few people read today.
   const readsChineseLetters = ['cmn', 'ja'].includes(languageCode);
-  const words = (fitting.length > 0 ? fitting : found)
-    .map((one) => one.text)
+  const words = (sameKind.length > 0 ? sameKind : found)
+    .map((translation) => translation.text)
     .filter((text) => text && (readsChineseLetters || !/\p{Script=Han}/u.test(text)));
-  return [...new Set(words)].slice(0, most);
+  return [...new Set(words)].slice(0, limit);
 }
 
-/** True when the page keeps its translations on a page of their own, as very common words do. */
+/** Very common words have their translations on a separate page. */
 export const hasTranslationPage = (wikitext: string) =>
   /\{\{see translation subpage/i.test(wikitext);
 
@@ -179,6 +183,7 @@ export function simplerForms(word: string): string[] {
   const add = (form: string) => {
     if (form.length > 1 && form !== word && !forms.includes(form)) forms.push(form);
   };
+  // "stopp" from "stopped" becomes "stop".
   const undouble = (stem: string) =>
     /([b-df-hj-np-tv-z])\1$/.test(stem) ? stem.slice(0, -1) : stem;
   if (/['’]s$/.test(word)) add(word.slice(0, -2));

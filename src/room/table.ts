@@ -1,26 +1,19 @@
+import { get, set, type State } from '../state.ts';
 import { sendToRoom } from './free4talk.ts';
 import {
   type Blocked,
-  type Presence,
   maxTitleLength,
   type Message,
+  type Presence,
   type QuizNews,
   type Table,
   type Voice,
 } from './messages.ts';
-import { isSelfBlocked, isHandUp, isOffering } from './permissions.ts';
-import { get, set, type State } from '../state.ts';
-
-/** Whom I had stopped before my app started again. */
-export let stopped: Blocked = {};
-
-export function restoreBlocked(blocked: Blocked) {
-  stopped = blocked;
-}
+import { isHandUp, isOffering, isSelfBlocked } from './permissions.ts';
 
 export const newId = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
 
-/** Stands for me until Free4Talk has said who I am. */
+/** Used until Free4Talk has sent the real id. */
 export const noName = 'me';
 
 export const myId = () => get().me?.id ?? noName;
@@ -30,69 +23,85 @@ export const otherIds = () => {
   return people.map((person) => person.id).filter((id) => id !== me?.id);
 };
 
-// ---- Telling others ----
-
 export const broadcast = (message: Message, protocol: 'TCP' | 'UDP' = 'TCP') =>
   sendToRoom(otherIds(), message, protocol);
 
 export function getPresence(): Presence {
   const state = get();
   const { together, table, page, following, minimized, ink } = state;
-  const book = together ? (table?.book?.id ?? null) : null;
-  const offer = isOffering(state) ? state.book!.title.slice(0, maxTitleLength) : null;
-  const known = { turn: table?.turn ?? 0, reader: table?.reader ?? null };
-  return { book, page, following, handUp: isHandUp(state), offer, away: minimized, ink, ...known };
+  return {
+    book: together ? (table?.book?.id ?? null) : null,
+    page,
+    following,
+    handUp: isHandUp(state),
+    offer: isOffering(state) ? state.book!.title.slice(0, maxTitleLength) : null,
+    away: minimized,
+    ink,
+    turn: table?.turn ?? 0,
+    reader: table?.reader ?? null,
+  };
 }
 
-let lastTold = '';
+let lastSentPresence = '';
 
+/** Tells everyone where this person is, if anything has changed. */
 export function sendPresence() {
   const here = getPresence();
-  const words = JSON.stringify(here);
-  if (words === lastTold) return;
-  lastTold = words;
+  const text = JSON.stringify(here);
+  if (text === lastSentPresence) return;
+  lastSentPresence = text;
   broadcast({ type: 'here', here });
 }
 
-export const spoiledTurn = 1e14;
+/** Who was blocked before Free4Talk restarted the app. Used until a table arrives. */
+let restoredBlocked: Blocked = {};
 
-/**
- * What I knew before the newest turn, when that turn began, and who told me of it. Somebody else may be making a change
- * at the same moment.
- */
-export let stateBefore: State | null = null;
+export function restoreBlocked(blocked: Blocked) {
+  restoredBlocked = blocked;
+}
 
-export let turnedAt = 0;
+export const getBlocked = (table: Table | null): Blocked => table?.blocked ?? restoredBlocked;
 
-export let turnedBy: string | null = null;
+type LastTurn = {
+  /** Two people can make a change at the same moment, so some rules need the state before the turn. */
+  stateBefore: State;
+  startedAt: number;
+  by: string | null;
+};
+
+let lastTurn: LastTurn = { stateBefore: get(), startedAt: 0, by: null };
+
+export const getLastTurn = () => lastTurn;
 
 export function startTurn(by: string) {
-  stateBefore = get();
-  turnedAt = performance.now();
-  turnedBy = by;
+  lastTurn = { stateBefore: get(), startedAt: performance.now(), by };
 }
+
+/** No real room gets this far. A higher number comes from someone who wants to block all further turns. */
+export const spoiledTurn = 1e14;
 
 export function setTable(change: Partial<Table>) {
   if (isSelfBlocked(get())) return;
   startTurn(myId());
   const { table, page } = get();
-  const start = { book: null, holder: myId(), reader: myId(), page, blocked: stopped };
-  // Opening or closing a book counts more than passing the turn in the same moment.
-  const step = change.book === undefined ? 1 : 2;
-  const turn = (table?.turn ?? 0) + step;
-  // Somebody has sent a number close to the highest there is. The count goes on far away from it, so the others notice.
-  const isSpoiled = turn > spoiledTurn;
-  const next: Table = {
-    ...start,
-    ...table,
-    ...change,
-    turn: isSpoiled ? Math.floor(Math.random() * 1e13) : turn,
+  const current: Table = table ?? {
+    turn: 0,
+    book: null,
+    holder: myId(),
+    reader: myId(),
+    page,
+    blocked: getBlocked(null),
   };
+  // Opening or closing a book beats passing the turn at the same moment.
+  const step = change.book === undefined ? 1 : 2;
+  let turn = current.turn + step;
+  // Continue far away from a spoiled number. The others see the big jump and take the host's table.
+  if (turn > spoiledTurn) turn = Math.floor(Math.random() * 1e13);
+  const next: Table = { ...current, ...change, turn };
   set({ table: next });
   broadcast({ type: 'table', table: next });
 }
 
-/** Which table each person got from me last, and when. */
 const sentTables = new Map<string, { turn: number; at: number }>();
 
 export function sendTable(to: string) {
@@ -102,15 +111,15 @@ export function sendTable(to: string) {
   sendToRoom([to], { type: 'table', table });
 }
 
-/** A newcomer says where they are several times in a row. With many chapters a table is heavy, so one has to do. */
+/** A newcomer sends several messages in a row, and a table with many chapters is big. */
 export function sendTableOnce(to: string) {
   const sent = sentTables.get(to);
-  const hasJustGotIt =
+  const wasJustSent =
     sent !== undefined && sent.turn === get().table?.turn && performance.now() - sent.at < 1000;
-  if (!hasJustGotIt) sendTable(to);
+  if (!wasJustSent) sendTable(to);
 }
 
-/** Everyone hears the same sentence. It counts only from whoever has the turn. */
+/** The others accept this only from the person who has the turn. */
 export function sendVoice(voice: Voice | null) {
   const { together, table } = get();
   if (together && table?.book) broadcast({ type: 'voice', book: table.book.id, voice });
@@ -118,6 +127,6 @@ export function sendVoice(voice: Voice | null) {
 
 export function sendQuiz(news: QuizNews, to = otherIds()) {
   const { together, table } = get();
-  if (together && table?.book && !isSelfBlocked(get()))
-    sendToRoom(to, { ...news, book: table.book.id });
+  if (!together || !table?.book || isSelfBlocked(get())) return;
+  sendToRoom(to, { ...news, book: table.book.id });
 }

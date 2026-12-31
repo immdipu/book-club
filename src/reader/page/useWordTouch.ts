@@ -2,20 +2,22 @@ import { useEffect, useRef } from 'react';
 import { showFinger } from '../../room/highlights.ts';
 import { get, set } from '../../state.ts';
 
+/** Milliseconds until a still finger starts to highlight. */
 const holdTime = 320;
-const wobble = 10;
+/** Pixels a finger may move and still count as a tap. */
+const tapTolerance = 10;
 
 /**
- * Touching words. A tap asks for the meaning. Holding (or dragging with a mouse) is the highlighter,
- * and everyone sees it move. A tap beside the words shows or hides the bars.
+ * A tap on a word asks for its meaning, and a tap beside the words shows or hides the bars.
+ * Holding a finger down, or dragging with a mouse, highlights words. Others see that live.
  */
 export function useWordTouch(
   page: number,
   findWord: (x: number, y: number, isHolding: boolean) => number,
 ) {
   const surface = useRef<HTMLDivElement>(null);
-  const find = useRef(findWord);
-  find.current = findWord;
+  const findWordRef = useRef(findWord);
+  findWordRef.current = findWord;
 
   useEffect(() => {
     const element = surface.current;
@@ -23,10 +25,10 @@ export function useWordTouch(
     let start: { x: number; y: number; word: number } | null = null;
     let isHolding = false;
     let hasMoved = false;
-    let timer: ReturnType<typeof setTimeout>;
+    let holdTimer: ReturnType<typeof setTimeout>;
 
     const hold = (first: number, last: number, done: boolean) => {
-      // The reader may have turned the page under my finger.
+      // The page can turn during a touch, because it follows whoever reads aloud.
       if (get().page !== page) return;
       const from = Math.min(first, last);
       const to = Math.max(first, last);
@@ -37,62 +39,75 @@ export function useWordTouch(
       showFinger({ page, from, to, done });
     };
 
-    const down = (event: PointerEvent) => {
-      const isOnRibbon = (event.target as Element).closest('button') !== null;
-      if (!event.isPrimary || event.button !== 0 || isOnRibbon) {
+    const finishHold = () => {
+      isHolding = false;
+      const { held } = get();
+      if (held) hold(held.from, held.to, true);
+    };
+
+    const cancel = () => {
+      clearTimeout(holdTimer);
+      start = null;
+      if (isHolding) finishHold();
+    };
+
+    const onPointerDown = (event: PointerEvent) => {
+      const isOnButton = (event.target as Element).closest('button') !== null;
+      if (!event.isPrimary || event.button !== 0 || isOnButton) {
         cancel();
         return;
       }
-      // Someone has just typed a size: this tap only puts the keyboard away.
+      // After typing in the size field, the first tap only closes the keyboard.
       if (event.pointerType !== 'mouse' && document.activeElement instanceof HTMLInputElement) {
         document.activeElement.blur();
         cancel();
         return;
       }
-      const word = find.current(event.clientX, event.clientY, false);
+      const word = findWordRef.current(event.clientX, event.clientY, false);
       start = { x: event.clientX, y: event.clientY, word };
       isHolding = false;
       hasMoved = false;
-      clearTimeout(timer);
+      clearTimeout(holdTimer);
       if (event.pointerType === 'mouse' || word < 0) return;
-      timer = setTimeout(() => {
+      holdTimer = setTimeout(() => {
         if (!start || hasMoved) return;
         isHolding = true;
         navigator.vibrate?.(8);
         hold(word, word, false);
       }, holdTime);
     };
-    const move = (event: PointerEvent) => {
+
+    const onPointerMove = (event: PointerEvent) => {
       if (!start || !event.isPrimary) return;
-      const distance = Math.hypot(event.clientX - start.x, event.clientY - start.y);
       if (!isHolding) {
-        if (distance < (event.pointerType === 'mouse' ? 4 : wobble)) return;
+        const isMouse = event.pointerType === 'mouse';
+        const distance = Math.hypot(event.clientX - start.x, event.clientY - start.y);
+        if (distance < (isMouse ? 4 : tapTolerance)) return;
         hasMoved = true;
-        clearTimeout(timer);
-        if (event.pointerType !== 'mouse') return;
-        // With a mouse, people often begin a little beside the first word.
-        if (start.word < 0) start.word = find.current(start.x, start.y, true);
+        clearTimeout(holdTimer);
+        if (!isMouse) return;
+        // With a mouse, people often start a little beside the first word.
+        if (start.word < 0) start.word = findWordRef.current(start.x, start.y, true);
         if (start.word < 0) return;
         isHolding = true;
         element.setPointerCapture(event.pointerId);
       }
-      const word = find.current(event.clientX, event.clientY, true);
+      const word = findWordRef.current(event.clientX, event.clientY, true);
       if (word >= 0) hold(start.word, word, false);
     };
-    const up = (event: PointerEvent) => {
+
+    const onPointerUp = (event: PointerEvent) => {
       if (!start || !event.isPrimary) return;
-      clearTimeout(timer);
+      clearTimeout(holdTimer);
       const { word } = start;
       start = null;
       if (isHolding) {
-        isHolding = false;
-        const { held } = get();
-        if (held) hold(held.from, held.to, true);
+        finishHold();
         return;
       }
       if (hasMoved) return;
       const { asked, held, barsShown, look } = get();
-      // A zoomed page has hardly any empty places, so its top and bottom edge bring the bars back.
+      // A zoomed page has hardly any empty space, so taps near the top and bottom show the bars.
       const isAtEdge = event.clientY < 56 || event.clientY > innerHeight - 56;
       const wantsBars = isAtEdge && !barsShown && look.view === 'page' && look.zoom > 1;
       if (word >= 0 && !wantsBars) {
@@ -107,35 +122,31 @@ export function useWordTouch(
       }
       set({ barsShown: !barsShown });
     };
-    const cancel = () => {
-      clearTimeout(timer);
-      start = null;
-      if (!isHolding) return;
-      isHolding = false;
-      const { held } = get();
-      if (held) hold(held.from, held.to, true);
-    };
-    // Once the highlighter is down, the finger draws and must not scroll the page.
-    const keepStill = (event: TouchEvent) => {
+
+    // While highlighting, a moving finger must not scroll the page.
+    const onTouchMove = (event: TouchEvent) => {
       if (isHolding && event.cancelable) event.preventDefault();
     };
-    const noMenu = (event: Event) => {
+
+    // Holding a finger down would open the browser's own menu.
+    const onContextMenu = (event: Event) => {
       if (isHolding || start) event.preventDefault();
     };
-    element.addEventListener('pointerdown', down);
-    element.addEventListener('pointermove', move);
-    element.addEventListener('pointerup', up);
+
+    element.addEventListener('pointerdown', onPointerDown);
+    element.addEventListener('pointermove', onPointerMove);
+    element.addEventListener('pointerup', onPointerUp);
     element.addEventListener('pointercancel', cancel);
-    element.addEventListener('touchmove', keepStill, { passive: false });
-    element.addEventListener('contextmenu', noMenu);
+    element.addEventListener('touchmove', onTouchMove, { passive: false });
+    element.addEventListener('contextmenu', onContextMenu);
     return () => {
-      clearTimeout(timer);
-      element.removeEventListener('pointerdown', down);
-      element.removeEventListener('pointermove', move);
-      element.removeEventListener('pointerup', up);
+      clearTimeout(holdTimer);
+      element.removeEventListener('pointerdown', onPointerDown);
+      element.removeEventListener('pointermove', onPointerMove);
+      element.removeEventListener('pointerup', onPointerUp);
       element.removeEventListener('pointercancel', cancel);
-      element.removeEventListener('touchmove', keepStill);
-      element.removeEventListener('contextmenu', noMenu);
+      element.removeEventListener('touchmove', onTouchMove);
+      element.removeEventListener('contextmenu', onContextMenu);
     };
   }, [page]);
 

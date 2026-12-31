@@ -19,12 +19,12 @@ export type OpenBook = {
   key: string;
   title: string;
   pageCount: number;
-  /** Size of a usual page, in points. */
+  /** Size of a typical page, in points. */
   width: number;
   height: number;
   chapters: Chapter[];
   free: string | null;
-  /** The PDF itself when this device has it, otherwise the pages someone else sends. */
+  /** The PDF if it is on this device, otherwise the pages another person sends. */
   pages: { kind: 'here'; pdf: Pdf } | { kind: 'sent'; remote: RemotePages };
 };
 
@@ -36,9 +36,9 @@ export type Look = {
   letters: 'book' | 'clear';
   textSize: number;
   zoom: number;
-  /** Of the voice that reads aloud. 1 is the usual one. */
+  /** Speed of the reading voice. 1 is normal. */
   speed: number;
-  /** Simple is the voice that every device has. */
+  /** 'simple' is the voice built into the browser. */
   voice: Speaker | 'simple';
 };
 
@@ -59,7 +59,7 @@ export type SwapQuestion = {
   answer: (choice: 'share' | 'ask' | 'alone' | null) => void;
 };
 
-/** Words on one page. */
+/** A range of words on one page. */
 export type Place = { page: number; from: number; to: number };
 
 export type Sheet = 'contents' | 'look' | 'people' | null;
@@ -67,29 +67,29 @@ export type Sheet = 'contents' | 'look' | 'people' | null;
 export type State = {
   // The room
   me: Person | null;
-  /** This visit to this room. It stays when Free4Talk starts the app again. */
+  /** Id of this visit to the room. It stays the same when Free4Talk reloads the app. */
   visit: string;
-  /** Everyone in the room, me too. */
+  /** Everyone in the room, including `me`. */
   people: Person[];
   minimized: boolean;
   others: Record<string, Presence>;
-  /** Who asked to read, whoever asked first in front. */
+  /** People who asked to read, in the order they asked. */
   hands: string[];
   table: Table | null;
-  /** The book on the table that I chose to walk away from, so I am not pulled back in. */
+  /** The room's book that this person left, so the app does not open it again by itself. */
   leftBook: string | null;
 
-  // My reading
+  // The open book
   book: OpenBook | null;
   opening: string | null;
   together: boolean;
-  /** My saved place when I joined a book others were reading. It stays while they are on an earlier page. */
+  /** The page saved before joining the others. Kept while they read an earlier page. */
   ownPlace: number;
   page: number;
   following: boolean;
-  /** The room's book in which I asked to read. */
+  /** Id of the room's book in which this person asked to read. */
   handUp: string | null;
-  /** The key of my book that I asked to open for everyone. */
+  /** Key of the book this person asked to open for everyone. */
   offer: string | null;
   ink: number;
   marks: Mark[];
@@ -98,51 +98,51 @@ export type State = {
   fingers: Record<string, Finger>;
 
   // Listening together
-  /** The sentence that is read aloud right now. */
+  /** The sentence being read aloud. */
   voice: Voice | null;
-  /** This device sets the pace. */
+  /** True on the device that moves everyone to the next sentence. */
   leadsVoice: boolean;
   isMuted: boolean;
-  /** Before the first tap the browser lets no app make a sound. */
+  /** Browsers block sound until the first tap. */
   hasTapped: boolean;
-  /** The voice that sounds human has to be loaded once. Afterwards it is kept on this device. */
+  /** The human-sounding voice is downloaded once and then kept on this device. */
   humanVoice: 'no' | 'kept' | 'loading' | 'ready';
-  /** How much of it has arrived, from 0 to 100. */
+  /** Download progress, 0 to 100. */
   humanVoiceProgress: number;
-  /** Whoever wants to listen is asked first whether to load it. */
+  /** True while the question about downloading the voice is open. */
   asksForHumanVoice: boolean;
 
   // The word quiz
   quiz: Quiz | null;
-  /** This device asks the questions and counts. */
+  /** True on the device that asks the questions and keeps the score. */
   leadsQuiz: boolean;
-  /** What people chose in the question on the screen. Null means that they don't play. */
+  /** Each person's choice in the current question. Null means they are not playing. */
   answered: Record<string, number | null>;
-  /** The questions of this quiz that I did not get right. */
+  /** Questions of this quiz that this person did not get right. */
   missed: Question[];
-  /** The quiz I have put away. */
+  /** Id of the quiz this person closed. */
   closedQuiz: string | null;
 
   // The screen
   look: Look;
   barsShown: boolean;
   sheet: Sheet;
-  /** The words I am holding with my highlighter right now. */
+  /** The words selected with the highlighter. `done` is false while the finger is still down. */
   held: (Place & { done: boolean }) | null;
-  /** Words I jumped to from a list, ringed for a moment. */
+  /** Words opened from a list, outlined for a moment. */
   found: Place | null;
   /** The word whose meaning is open. */
   asked: { page: number; word: number } | null;
   notice: Notice | null;
   passwordQuestion: PasswordQuestion | null;
   swapQuestion: SwapQuestion | null;
-  /** What to do if the person agrees to close the book for everyone. */
+  /** Runs if the person agrees to close the book for everyone. */
   stopQuestion: (() => void) | null;
   library: SavedBook[];
   canKeepBooks: boolean;
 };
 
-const usualLook: Look = {
+const defaultLook: Look = {
   view: 'page',
   theme: 'white',
   letters: 'book',
@@ -154,9 +154,10 @@ const usualLook: Look = {
 
 export function readLook(): Look {
   try {
-    return { ...usualLook, ...JSON.parse(readSetting('look') ?? '{}'), zoom: 1 };
+    // The zoom is saved with each book.
+    return { ...defaultLook, ...JSON.parse(readSetting('look') ?? '{}'), zoom: 1 };
   } catch {
-    return usualLook;
+    return defaultLook;
   }
 }
 
@@ -217,16 +218,15 @@ export function changeLook(change: Partial<Look>) {
   saveSetting('look', JSON.stringify(look));
 }
 
-let noticeNumber = 0;
-let noticeTimer: ReturnType<typeof setTimeout>;
-
 const noticeTime = 4500;
 export const undoTime = 10_000;
 
-/** A short message. It can be about a person in the room, and it can offer to undo what just happened. */
+let noticeKey = 0;
+let noticeTimer: ReturnType<typeof setTimeout>;
+
 export function showNotice(text: string, person?: string, undo?: () => void) {
-  noticeNumber += 1;
-  set({ notice: { text, person, undo, key: noticeNumber } });
+  noticeKey += 1;
+  set({ notice: { text, person, undo, key: noticeKey } });
   clearTimeout(noticeTimer);
   noticeTimer = setTimeout(() => set({ notice: null }), undo ? undoTime : noticeTime);
 }
