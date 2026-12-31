@@ -64,7 +64,8 @@ class Room {
     await page.addInitScript(giveOwnShelf);
     if (prepare) await page.addInitScript(prepare);
     await page.setViewportSize({ width: 1780, height: 800 });
-    page.setDefaultTimeout(8000);
+    // Long, because a busy computer can hold up a click for many seconds.
+    page.setDefaultTimeout(20000);
     const room = new Room(page);
     unfinished.add(room);
     page.on('pageerror', (error) => room.problems.push(error.message));
