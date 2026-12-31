@@ -1,5 +1,4 @@
 import { Hand, X } from 'lucide-react';
-import { useEffect, useState } from 'react';
 import {
   answerOffer,
   goToRoom,
@@ -25,12 +24,14 @@ import {
 } from '../room/who.ts';
 import { set, useApp, type State } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
+import { useSettled } from '../ui/useSettled.ts';
 
 /** Taking turns only matters once somebody else is in the book, or would like to open another one. */
 export function showsTurns(state: State): boolean {
   if (!state.me) return false;
+  if (offersToMe(state).length > 0) return true;
   if (!state.together) return isOffering(state);
-  return companions(state).length > 0 || offersToMe(state).length > 0 || isBookGone(state);
+  return companions(state).length > 0 || isBookGone(state);
 }
 
 /** Says whose turn it is to read aloud, and offers the one thing you can do about it. */
@@ -115,12 +116,8 @@ function ListenerButton({ isAway }: { isAway: boolean }) {
 /** Someone would like to open another book, and it is up to me. */
 function Offer({ id }: { id: string }) {
   const title = useApp((state) => state.others[id]?.offer);
-  // It comes up where "Pass the turn" was. A finger that was already on its way there must not open a stranger's book.
-  const [isReady, setReady] = useState(false);
-  useEffect(() => {
-    const timer = setTimeout(() => setReady(true), 700);
-    return () => clearTimeout(timer);
-  }, []);
+  // It comes up where "Pass the turn" was, and they can change their mind about the book.
+  const isReady = useSettled(title) === title;
   return (
     <div className="turn-bar">
       <Avatar id={id} size={26} />
@@ -166,6 +163,8 @@ function MyOffer() {
 /** When someone asked to read, the turn goes to them with one tap. */
 function MyTurn({ id }: { id: string }) {
   const waiting = useApp((state) => state.hands.find((one) => companions(state).includes(one)));
+  // Somebody who asks at the last moment does not get the turn that was meant for another person.
+  const isReady = useSettled(waiting) === waiting && waiting !== undefined;
   return (
     <div className="turn-bar mine">
       <Avatar id={waiting ?? id} size={26} />
@@ -179,7 +178,7 @@ function MyTurn({ id }: { id: string }) {
           </>
         )}
       </span>
-      <button className={waiting === undefined ? 'quiet' : 'primary'} onClick={() => (waiting === undefined ? set({ sheet: 'people' }) : passTo(waiting))}>
+      <button className={waiting === undefined ? 'quiet' : 'primary'} onClick={() => (isReady ? passTo(waiting) : set({ sheet: 'people' }))}>
         Pass the turn
       </button>
     </div>

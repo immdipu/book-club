@@ -3,6 +3,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from
 import { isCutByLineEnd, textBetween, wholeWord, type PageText } from '../book/pageText.ts';
 import { rememberWord } from '../reading.ts';
 import { addMark, removeMark, showFinger } from '../room/together.ts';
+import { amBlocked } from '../room/who.ts';
 import { get, set, useApp, type OpenBook } from '../state.ts';
 import { DictionaryOffline, lookUp, translate, type Entry } from '../words/dictionary.ts';
 import { chooseLanguage, languageOf, languages, myLanguage } from '../words/languages.ts';
@@ -207,6 +208,7 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
   const people = useApp((state) => state.people);
   const together = useApp((state) => state.together);
   const marks = useApp((state) => state.marks);
+  const isStopped = useApp(amBlocked);
   const here = marks.filter((one) => one.page === page && index >= one.from && index <= one.to);
   const mine = here.find((one) => one.by === null || one.by === me?.id);
   const theirs = here.find((one) => !one.mood && people.some((person) => person.id === one.by && person.id !== me?.id));
@@ -220,6 +222,7 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
     if (isSmall) {
       return (
         <button className="icon is-on" aria-label={label} onClick={remove}>
+          <X size={14} aria-hidden="true" />
           {mine.mood ? emojiOf(mine.mood) : <Highlighter size={18} aria-hidden="true" />}
         </button>
       );
@@ -246,7 +249,7 @@ function HighlightButton({ page, index, text, isSmall }: { page: number; index: 
     // My face beside the line tells the others who wants them to look at it.
     showFinger({ page, from: index, to, done: true });
   };
-  const label = together && people.length > 1 ? 'Highlight for everyone' : 'Highlight';
+  const label = together && people.length > 1 && !isStopped ? 'Highlight for everyone' : 'Highlight';
   if (isSmall) {
     return (
       <button className="icon" aria-label={label} onClick={highlight}>

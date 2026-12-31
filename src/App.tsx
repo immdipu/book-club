@@ -4,6 +4,7 @@ import { Notice } from './ui/Notice.tsx';
 import { inkOf } from './ui/Profile.tsx';
 import { OpeningCover, PasswordCard, StopCard, SwapCard } from './ui/Questions.tsx';
 import { Reader } from './reader/Reader.tsx';
+import { TurnBar } from './reader/TurnBar.tsx';
 import { openFile } from './reading.ts';
 import { startReading } from './room/together.ts';
 import { useApp } from './state.ts';
@@ -22,6 +23,8 @@ export function App() {
   return (
     <div className={minimized ? 'app minimized' : 'app'} style={{ '--mine': inkOf(ink) } as CSSProperties}>
       {hasBook ? <Reader /> : <Home />}
+      {/* Somebody may ask the host about another book while the host looks at the shelf. */}
+      {!hasBook && <TurnBar />}
       <PdfPicker />
       {isDropping && <div className="drop-here">Drop the PDF to open it</div>}
       <OpeningCover />

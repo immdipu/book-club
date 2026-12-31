@@ -1,11 +1,11 @@
 import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { isCutByLineEnd, isReadable, type PageText } from '../book/pageText.ts';
 import type { Mark } from '../room/messages.ts';
-import { get, useApp, type OpenBook } from '../state.ts';
+import { useApp, type OpenBook } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { bringIntoView } from './bringIntoView.ts';
 import { moodLabel, moodOf } from './moods.ts';
-import { isDarkPicture } from './PicturePage.tsx';
+import { isDarkPicture, isTakenAlong, Signs } from './PicturePage.tsx';
 import { Ribbon } from './Ribbon.tsx';
 import { usePageText } from './usePageText.ts';
 import { useWordTouch } from './useWordTouch.ts';
@@ -141,6 +141,8 @@ function Reactions({ text, page }: { text: PageText; page: number }) {
   const marks = useApp((state) => state.marks);
   const fingers = useApp((state) => state.fingers);
   const holder = useRef<HTMLDivElement>(null);
+  // The letters of the book stand a little lower in their line.
+  const middle = useApp((state) => (state.look.letters === 'book' ? 0.55 : 0.5));
   const [labels, setLabels] = useState<{ top: number; label: string }[]>([]);
   useLayoutEffect(() => {
     const flow = holder.current!.parentElement!;
@@ -148,7 +150,7 @@ function Reactions({ text, page }: { text: PageText; page: number }) {
     const middleOf = (word: number) => {
       const element = flow.querySelector<HTMLElement>(`[data-word="${word}"]`);
       const lineHeight = element?.getClientRects()[0]?.height ?? 0;
-      return element ? element.offsetTop + lineHeight / 2 : -1;
+      return element ? element.offsetTop + lineHeight * middle : -1;
     };
     const place = () => {
       const byLine = new Map<number, Mark[]>();
@@ -166,12 +168,12 @@ function Reactions({ text, page }: { text: PageText; page: number }) {
     const watcher = new ResizeObserver(place);
     watcher.observe(flow);
     return () => watcher.disconnect();
-  }, [marks, fingers, text, page]);
+  }, [marks, fingers, text, page, middle]);
   return (
     <div ref={holder}>
       {labels.map(({ top, label }) => (
         <span key={`${top} ${label}`} className="mood" style={{ top }}>
-          {label}
+          <Signs label={label} />
         </span>
       ))}
     </div>
@@ -201,7 +203,7 @@ const FlowWord = memo(function FlowWord(props: FlowWordProps) {
     if (element.current && isTarget) bringIntoView(element.current, 'instant');
   }, [isTarget]);
   useEffect(() => {
-    if (element.current && face && get().following) bringIntoView(element.current, 'smooth');
+    if (element.current && face && isTakenAlong()) bringIntoView(element.current, 'smooth');
   }, [face]);
   return (
     <span

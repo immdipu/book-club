@@ -58,27 +58,40 @@ export const amBlocked = (state: State) => state.me !== null && isBlocked(state,
 /** The host or whoever opened the book. */
 export const isInCharge = (state: State, id: string) => id === ownerOf(state) || id === state.table?.holder;
 
-/** Whom to ask for another book, out of those who are in the book: someone in charge, or else the reader. */
-export function deciderOf(state: State): string | null {
+/** Everybody who has the room's book open, me too. */
+function readersOf(state: State): string[] {
   const { table, me, together } = state;
-  if (!table?.book) return null;
-  const reading = companions(state);
-  if (together && me) reading.push(me.id);
-  return [ownerOf(state), table.holder, readerOf(state)].find((id) => id != null && reading.includes(id)) ?? null;
+  return table?.book && together && me ? [...companions(state), me.id] : companions(state);
+}
+
+/** Out of those who are in the book: someone in charge, or else the reader. */
+function leaderOf(state: State): string | null {
+  const reading = readersOf(state);
+  return [ownerOf(state), state.table?.holder, readerOf(state)].find((id) => id != null && reading.includes(id)) ?? null;
+}
+
+/** Whom to ask for another book. The owner of the room can also answer from the shelf, unless they have put the app away. */
+export function deciderOf(state: State): string | null {
+  const { me, others, minimized } = state;
+  const owner = ownerOf(state);
+  const isAway = owner !== undefined && (owner === me?.id ? minimized : others[owner]?.away === true);
+  if (owner !== undefined && !isAway && readersOf(state).length > 0) return owner;
+  return leaderOf(state);
 }
 
 /** I asked to read, and the room is still in the same book. */
 export const isHandUp = (state: State) =>
   state.together && state.handUp !== null && state.handUp === state.table?.book?.id && !amBlocked(state);
 
-export function mayTakeTurn(state: State): boolean {
-  const { me, others } = state;
-  if (amBlocked(state)) return false;
+export function mayTakeTurn(state: State, id = state.me?.id): boolean {
+  const { me, others, minimized } = state;
+  if (id !== undefined && isBlocked(state, id)) return false;
   const reader = readerOf(state);
-  if (reader === null || (me && isInCharge(state, me.id))) return true;
-  // The reader has put the app away. Others go on by themselves only when nobody is there to ask.
-  const decider = deciderOf(state);
-  return others[reader]?.away === true && (decider === null || !isInCharge(state, decider));
+  if (reader === null || (id !== undefined && isInCharge(state, id))) return true;
+  // The reader has put the app away. Others go on by themselves only when nobody in the book is there to ask.
+  const isAway = reader === me?.id ? minimized : others[reader]?.away === true;
+  const leader = leaderOf(state);
+  return isAway && (leader === null || !isInCharge(state, leader));
 }
 
 /** Whoever has the turn turns the pages, but does not choose the book. */
@@ -86,6 +99,8 @@ export function mayChangeBook(state: State, id = state.me?.id): boolean {
   if (id === undefined) return true;
   if (isBlocked(state, id)) return false;
   if (isInCharge(state, id)) return true;
+  // Nobody loses a book that only this person reads.
+  if (readersOf(state).every((reader) => reader === id)) return true;
   const decider = deciderOf(state);
   if (decider === null || decider === id) return true;
   // Nobody can go on with a PDF whose owner has left. Then only someone in charge has to be asked.

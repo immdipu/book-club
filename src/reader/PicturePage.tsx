@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { boxesFor, textBetween, wordAt, type PageText } from '../book/pageText.ts';
-import type { Finger, Mark } from '../room/messages.ts';
-import { isBookGone } from '../room/who.ts';
+import { nameOfMark, type Finger, type Mark } from '../room/messages.ts';
+import { isBookGone, isMyTurn } from '../room/who.ts';
 import { get, useApp, type OpenBook } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
 import { lowFrame, useMedia } from '../ui/useMedia.ts';
@@ -64,7 +64,7 @@ export function PicturePage({ book, page, space }: { book: OpenBook; page: numbe
         ) : (
           <SentPage book={book} page={page} text={text} width={paperWidth} onDrawn={checkColors} />
         )}
-        {text && <Marks page={page} text={text} />}
+        {text && <Marks page={page} text={text} height={paperHeight} />}
         {text && <p className="for-screen-readers">{textBetween(text.words, 0, text.words.length - 1)}</p>}
         <Ribbon page={page} />
       </div>
@@ -179,7 +179,7 @@ function DraftPage({ text, width }: { text: PageText; width: number }) {
   );
 }
 
-function Marks({ page, text }: { page: number; text: PageText }) {
+function Marks({ page, text, height }: { page: number; text: PageText; height: number }) {
   const allMarks = useApp((state) => state.marks);
   const fingers = useApp((state) => state.fingers);
   const held = useApp((state) => state.held);
@@ -222,7 +222,7 @@ function Marks({ page, text }: { page: number; text: PageText }) {
   return (
     <div className="marks">
       <div className="strokes">
-        {marks.map((mark) => strokes(mark.id, mark.from, mark.to, mark.mood ? 'moody' : 'kept'))}
+        {marks.map((mark) => strokes(nameOfMark(mark), mark.from, mark.to, mark.mood ? 'moody' : 'kept'))}
         {pointers.map(([id, finger]) => !isKept(finger) && strokes(id, finger.from, finger.to, 'live'))}
         {held?.page === page && strokes('held', held.from, held.to, 'live')}
       </div>
@@ -242,9 +242,10 @@ function Marks({ page, text }: { page: number; text: PageText }) {
           <span
             key={`${line} ${label}`}
             className={isRight ? 'mood right' : 'mood'}
-            style={{ left, top: `${(y + h / 2) * 100}%` }}
+            // In small print the lines are closer together than two of these.
+            style={{ left, top: `${(y + h / 2) * 100}%`, fontSize: Math.min(12, h * height * 1.25) }}
           >
-            {label}
+            <Signs label={label} />
           </span>
         );
       })}
@@ -257,6 +258,14 @@ function Marks({ page, text }: { page: number; text: PageText }) {
   );
 }
 
+/** The number beside a sign is a part of the text, and does not shine at night. */
+export const Signs = ({ label }: { label: string }) => (
+  <>
+    <span className="signs">{label.replace(/\d+$/, '')}</span>
+    {label.match(/\d+$/)?.[0]}
+  </>
+);
+
 /** Shows where the words are that someone jumped to. */
 function Rings({ places }: { places: CSSProperties[] }) {
   const first = useRef<HTMLSpanElement>(null);
@@ -266,12 +275,15 @@ function Rings({ places }: { places: CSSProperties[] }) {
   return places.map((place, index) => <span key={index} ref={index === 0 ? first : undefined} className="asked-word" style={place} />);
 }
 
-/** The face of someone who points at a line. Everyone who reads along gets to see that line. */
+/** Everyone who reads along gets to see the line that someone points at. The page of whoever reads aloud stays where it is. */
+export const isTakenAlong = () => get().following && !isMyTurn(get());
+
+/** The face of someone who points at a line. */
 function PointingFace(props: { id: string; mood: string; side: 'left' | 'right'; edge: string; top: number }) {
   const { id, mood, side, edge, top } = props;
   const face = useRef<HTMLSpanElement>(null);
   useEffect(() => {
-    if (face.current && get().following) bringIntoView(face.current, 'smooth');
+    if (face.current && isTakenAlong()) bringIntoView(face.current, 'smooth');
   }, [top]);
   return (
     <span ref={face} className={`finger-face ${side}`} style={{ left: edge, top: `${top * 100}%` }}>

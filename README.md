@@ -62,10 +62,16 @@ The rules are in `src/room/who.ts`.
 
 - The host is whoever opened Book Club in the room (Free4Talk's `OWNER`). When they are gone, it is whoever opened the
   book. That person may also take the turn and change the book while the owner is there.
+- While somebody reads the room's book, the host is the one who is asked about another book, also when they are looking
+  at the shelf themselves. Only when they have put the app away does the question go to the others in charge.
+- Nobody has to ask about a book that only they are reading.
 - When both are gone, the others can go on by themselves, so nobody gets stuck. Then the reader stands in for the host.
   Whoever a stand-in blocks is free again when the stand-in leaves or the host is back.
-- Anyone can change the app on their own device. So every device checks who sent a new book, and whatever a blocked
-  person sends is ignored. Free4Talk writes the sender's name on each message, so that name can be trusted.
+- Anyone can change the app on their own device. So every device checks who sent a change: a new turn counts from the
+  reader or somebody who may take the turn, a new book only in the sender's own name, and a block only from the host.
+  Whatever a blocked person sends is ignored. Free4Talk writes the sender's name on each message, so that name can be
+  trusted.
+- One person cannot fill the room either: pages, answers and highlights have a limit per person.
 
 ## Where things are kept
 

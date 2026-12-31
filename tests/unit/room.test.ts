@@ -57,7 +57,7 @@ test('the turn goes back to the holder, then to nobody', () => {
 
 test('only somebody who has the book open can be the reader', () => {
   const now = table(3, 'ana', 'minh');
-  const here = (bookId: string | null, turn = 3): Here => ({ book: bookId, page: 0, following: true, handUp: false, offer: null, away: false, ink: 0, turn });
+  const here = (bookId: string | null, turn = 3): Here => ({ book: bookId, page: 0, following: true, handUp: false, offer: null, away: false, ink: 0, turn, reader: 'minh' });
   const room = (others: Record<string, Here>) =>
     ({
       me: { id: 'yusuf', role: 'GUEST' },
@@ -75,17 +75,22 @@ test('only somebody who has the book open can be the reader', () => {
 test('strangers cannot take the turn or the book, and nobody is stuck without a host', () => {
   // Ana opened the app, Minh opened the book, Yusuf reads aloud, Leo just came in.
   const names = ['ana', 'minh', 'yusuf', 'leo'];
-  const room = (me: string, { gone = [] as string[], away = false, blocked = {} as Blocked, free = 'alice' as string | null } = {}) => {
+  const usual = { gone: [] as string[], shelf: [] as string[], away: [] as string[], blocked: {} as Blocked, free: 'alice' as string | null };
+  const room = (me: string, options: Partial<typeof usual> = {}) => {
+    const { gone, shelf, away, blocked, free } = { ...usual, ...options };
     const present = names.filter((id) => !gone.includes(id));
-    const here = (id: string): Here =>
-      ({ book: 'by-minh', page: 0, following: true, handUp: false, offer: null, away: away && id === 'yusuf', ink: 0, turn: 3 });
+    const here = (id: string): Here => {
+      const book = shelf.includes(id) ? null : 'by-minh';
+      return { book, page: 0, following: true, handUp: false, offer: null, away: away.includes(id), ink: 0, turn: 3, reader: 'yusuf' };
+    };
     const role = (id: string) => (id === 'ana' ? 'OWNER' : 'GUEST');
     const now = { ...table(3, 'minh', 'yusuf'), blocked };
     return {
       me: { id: me, role: role(me) },
       people: present.map((id) => ({ id, role: role(id) })),
       table: { ...now, book: { ...now.book!, free } },
-      together: true,
+      together: !shelf.includes(me),
+      minimized: away.includes(me),
       others: Object.fromEntries(present.filter((id) => id !== me).map((id) => [id, here(id)])),
     } as unknown as State;
   };
@@ -93,13 +98,23 @@ test('strangers cannot take the turn or the book, and nobody is stuck without a 
     names.filter((id) => !options.gone?.includes(id) && rule(room(id, options)));
   assert.deepEqual(who(mayTakeTurn), ['ana', 'minh']);
   assert.deepEqual(who(mayChangeBook), ['ana', 'minh'], 'whoever reads turns the pages and nothing more');
-  assert.deepEqual(who(mayTakeTurn, { away: true }), ['ana', 'minh'], 'they can still be asked');
-  assert.deepEqual(who(mayTakeTurn, { away: true, gone: ['ana', 'minh'] }), ['leo'], 'nobody is left to ask');
+  assert.deepEqual(who(mayTakeTurn, { away: ['yusuf'] }), ['ana', 'minh'], 'they can still be asked');
+  assert.deepEqual(who(mayTakeTurn, { away: ['yusuf'], gone: ['ana', 'minh'] }), ['yusuf', 'leo'], 'nobody is left to ask');
   assert.deepEqual(who(mayTakeTurn, { gone: ['ana', 'minh', 'yusuf'] }), ['leo']);
   assert.deepEqual(who(mayChangeBook, { gone: ['minh'], free: null }), ['ana'], 'the PDF is gone, but Ana can be asked');
   assert.deepEqual(who(mayChangeBook, { gone: ['ana', 'minh'], free: null }), ['yusuf', 'leo'], 'the PDF is gone');
   assert.deepEqual(who(mayChangeBook, { gone: ['ana', 'minh'] }), ['yusuf']);
   assert.equal(mayChangeBook(room('ana'), 'leo'), false, 'the same rule for what arrives');
+  assert.equal(mayTakeTurn(room('ana'), 'leo'), false);
+  assert.equal(mayTakeTurn(room('ana'), 'minh'), true);
+  // Ana looks for a book on the shelf, and Minh, who opened this one, has left.
+  assert.deepEqual(who(mayChangeBook, { gone: ['minh'], shelf: ['ana'] }), ['ana'], 'Ana can still be asked');
+  assert.equal(deciderOf(room('leo', { gone: ['minh'], shelf: ['ana'] })), 'ana');
+  assert.equal(deciderOf(room('ana', { gone: ['minh'], shelf: ['ana'] })), 'ana');
+  assert.equal(deciderOf(room('leo', { gone: ['minh'], shelf: ['ana'], away: ['ana'] })), 'yusuf', 'Ana has put the app away');
+  assert.equal(deciderOf(room('ana', { gone: ['minh'], shelf: ['ana'], away: ['ana'] })), 'yusuf');
+  assert.deepEqual(who(mayChangeBook, { shelf: ['ana', 'minh', 'yusuf'] }), ['ana', 'minh', 'leo'], 'only Leo is in the book');
+  assert.equal(mayChangeBook(room('ana', { shelf: ['ana', 'minh', 'yusuf'] }), 'leo'), true);
   assert.equal(mayTakeTurn(room('leo', { gone: ['yusuf', 'ana', 'minh'], blocked: { leo: null } })), false);
   assert.equal(hostOf(room('leo')), 'ana');
   assert.equal(hostOf(room('leo', { gone: ['ana'] })), 'minh');
@@ -273,6 +288,21 @@ test('sending pages', { concurrency: true }, async (sending) => {
       clearInterval(flood);
       leo.close();
       assert.ok(performance.now() - started < 3000, 'the page did not come');
+    }),
+    sending.test('nobody gets pages without end', async () => {
+      const room = readTogether(['minh', 'leo']);
+      room.turnTo(0);
+      await room.until((one) => one.picture(1));
+      room.followers.leo.close();
+      const count = () => room.sent.filter((one) => one.endsWith('to leo')).length;
+      const before = count();
+      // Always another page, and a guess that it has arrived.
+      for (let time = 0; time < 1500; time += 1) {
+        const arrived = before + time;
+        room.ask('leo', { type: 'want', book: 'b1', pages: [{ page: time % 2, have: 0 }], arrived, isFlipping: false, again: false });
+        if (time % 5 === 0) await calm(1);
+      }
+      assert.ok(count() - before <= 400, `${count() - before} pieces`);
     }),
     sending.test('on a fast line to the other side of the world a page takes a moment, not seconds', async () => {
       const room = readTogether(['minh'], { delay: 150 });

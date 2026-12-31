@@ -44,8 +44,9 @@ export type Here = {
   /** Their app is minimized, so they may not notice what happens in the book. */
   away: boolean;
   ink: number;
-  /** The turn number of the table they know, so an old one can be corrected. */
+  /** The turn number and the reader of the table they know, so an old or a wrong one can be corrected. */
   turn: number;
+  reader: string | null;
 };
 
 /** What someone feels about a line. */
@@ -53,6 +54,9 @@ export type Mood = 'love' | 'funny' | 'lost';
 
 /** Words that someone highlighted, or that they reacted to when there is a mood. */
 export type Mark = { id: string; page: number; from: number; to: number; by: string | null; text: string; mood?: Mood };
+
+/** Anyone can copy the number of a mark, but not the name of the person who sends it. */
+export const nameOfMark = ({ by, id }: Pick<Mark, 'by' | 'id'>) => `${by} ${id}`;
 
 export type Finger = { page: number; from: number; to: number; done: boolean };
 
@@ -125,7 +129,8 @@ function readBlocked(value: unknown): Blocked {
   const names = Object.entries(value).filter(
     (one): one is [string, string | null] => isText(one[0], 200) && (one[1] === null || isText(one[1], 200)),
   );
-  return Object.fromEntries(names.slice(0, 200));
+  // The newest stand at the end.
+  return Object.fromEntries(names.slice(-200));
 }
 
 /** Reads a message from someone else's app. Anything unexpected becomes null and is ignored. */
@@ -138,10 +143,11 @@ export function readMessage(data: unknown): Message | null {
       if (!isObject(data.here)) return null;
       const { book, page, following, handUp, away, ink, turn } = data.here;
       const offer = isText(data.here.offer, longestTitle) ? data.here.offer : null;
+      const reader = isText(data.here.reader, 200) ? data.here.reader : null;
       if (book !== null && !isText(book, 60)) return null;
       if (!isCount(page, mostPages) || !isCount(ink, inkCount - 1) || !isCount(turn, highestTurn)) return null;
-      const here = { book, page, following: following === true, handUp: handUp === true, offer, away: away === true, ink, turn };
-      return { type: 'here', here };
+      const signs = { following: following === true, handUp: handUp === true, away: away === true };
+      return { type: 'here', here: { book, page, ...signs, offer, ink, turn, reader } };
     }
     case 'table': {
       if (!isObject(data.table)) return null;

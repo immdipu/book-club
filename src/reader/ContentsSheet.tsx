@@ -3,6 +3,7 @@ import { useLayoutEffect, useRef, useState } from 'react';
 import { findOnPage, type Hit } from '../book/search.ts';
 import { toggleBookmark } from '../reading.ts';
 import { removeMark, turnTo } from '../room/together.ts';
+import { nameOfMark } from '../room/messages.ts';
 import { isHost } from '../room/who.ts';
 import { get, set, useApp, type Place } from '../state.ts';
 import { Avatar } from '../ui/Profile.tsx';
@@ -135,12 +136,15 @@ function MarkList() {
   const bookmarks = useApp((state) => state.bookmarks);
   const me = useApp((state) => state.me);
   const amHost = useApp(isHost);
+  // One that arrives while the list is open goes to the end, so no row moves away from a finger.
+  const [known] = useState(() => new Set(marks.map(nameOfMark)));
   if (marks.length + bookmarks.length === 0) {
     return <p className="empty">Words you highlight and pages you bookmark are listed here.</p>;
   }
   const rows = [
     ...bookmarks.map((page) => ({
       page,
+      isNew: false,
       row: (
         <div key={`page ${page}`} className="row">
           <button onClick={() => goTo(page)}>
@@ -162,8 +166,9 @@ function MarkList() {
       );
       return {
         page: mark.page,
+        isNew: !known.has(nameOfMark(mark)),
         row: (
-          <div key={mark.id} className="row">
+          <div key={nameOfMark(mark)} className="row">
             <button onClick={() => goToWords(mark)}>
               <span className={mark.mood ? 'row-mark reaction' : 'row-mark'}>
                 {mark.mood && `${emojiOf(mark.mood)} `}
@@ -184,7 +189,7 @@ function MarkList() {
       };
     }),
   ];
-  return rows.sort((one, two) => one.page - two.page).map((one) => one.row);
+  return rows.sort((one, two) => Number(one.isNew) - Number(two.isNew) || one.page - two.page).map((one) => one.row);
 }
 
 function WordList() {

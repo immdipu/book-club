@@ -15,6 +15,8 @@ const pictureWidth = 1200;
 const pictureQuality = 0.3;
 const partLength = 14_000;
 const mostAtOnce = 8;
+/** Pieces for one person in 20 seconds, about 25 full pages. Someone who asks without end would fill the line for everybody. */
+const mostPieces = 400;
 
 type Picture = { format: 'webp' | 'jpeg'; parts: string[] };
 
@@ -39,6 +41,8 @@ type Follower = {
   quickestTrip: number;
   /** When they started over lately. */
   starts: number[];
+  /** When the pieces of the last 20 seconds went out. */
+  pieces: number[];
   isBusy: boolean;
 };
 
@@ -66,9 +70,10 @@ export class PageSender {
     const starts = (follower?.starts ?? []).filter((at) => now - at < 20_000);
     // Coming back a few times is normal. Someone who starts over all the time would fill the line for everybody.
     if (!follower || (want.again && starts.length < 4)) {
-      const count = follower?.count ?? 0;
+      const { count = 0, pieces = [] } = follower ?? {};
       starts.push(now);
-      follower = { want, sent: new Map(), count, onTheWay: [], atOnce: 3, quickestTrip: Infinity, starts, isBusy: false };
+      const pace = { onTheWay: [], atOnce: 3, quickestTrip: Infinity };
+      follower = { want, sent: new Map(), count, pieces, starts, ...pace, isBusy: false };
       this.followers.set(from, follower);
     }
     // Nobody can have a piece that never went out.
@@ -95,9 +100,14 @@ export class PageSender {
         // Making a picture takes a moment. They may be on another page by now.
         if (follower.want !== want) continue;
         if (!piece || this.closed || this.followers.get(id) !== follower) break;
+        const now = performance.now();
+        follower.pieces = follower.pieces.filter((at) => now - at < 20_000);
+        // Someone who really reads this fast asks again a moment later.
+        if (follower.pieces.length >= mostPieces) break;
+        follower.pieces.push(now);
         follower.count += 1;
         follower.sent.set(piece.page, (follower.sent.get(piece.page) ?? 0) + 1);
-        follower.onTheWay.push({ number: follower.count, sentAt: performance.now() });
+        follower.onTheWay.push({ number: follower.count, sentAt: now });
         this.send([id], { ...piece, book: this.book, number: follower.count });
       }
     } catch (error) {

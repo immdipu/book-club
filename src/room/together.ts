@@ -12,12 +12,13 @@ import {
   showBook,
 } from '../reading.ts';
 import { readSetting, saveSetting } from '../book/library.ts';
-import { get, set, showNotice, useApp, type OpenBook, type State } from '../state.ts';
+import { get, set, showNotice, undoTime, useApp, type OpenBook, type State } from '../state.ts';
 import { connectToRoom, sendToRoom, type Person } from './free4talk.ts';
 import {
   firstInk,
   longestTitle,
   mainChapters,
+  nameOfMark,
   newerTable,
   pickInk,
   readMessage,
@@ -44,6 +45,7 @@ import {
   isMyTurn,
   isOffering,
   mayChangeBook,
+  mayTakeTurn,
   othersNeedMyPages,
   ownerOf,
   readerOf,
@@ -77,7 +79,8 @@ function whereIAm(): Here {
   const { together, table, page, following, minimized, ink } = state;
   const book = together ? (table?.book?.id ?? null) : null;
   const offer = isOffering(state) ? state.book!.title.slice(0, longestTitle) : null;
-  return { book, page, following, handUp: isHandUp(state), offer, away: minimized, ink, turn: table?.turn ?? 0 };
+  const known = { turn: table?.turn ?? 0, reader: table?.reader ?? null };
+  return { book, page, following, handUp: isHandUp(state), offer, away: minimized, ink, ...known };
 }
 
 let lastTold = '';
@@ -90,23 +93,33 @@ function tellWhereIAm() {
   tell({ type: 'here', here });
 }
 
-/** What I knew before the newest turn, and when that turn began. Somebody else may be making a change at the same moment. */
+const spoiledTurn = 1e14;
+
+/**
+ * What I knew before the newest turn, when that turn began, and who told me of it. Somebody else may be making a change
+ * at the same moment.
+ */
 let stateBefore: State | null = null;
 let turnedAt = 0;
+let turnedBy: string | null = null;
 
-function startTurn() {
+function startTurn(by: string) {
   stateBefore = get();
   turnedAt = performance.now();
+  turnedBy = by;
 }
 
 function setTable(change: Partial<Table>) {
   if (amBlocked(get())) return;
-  startTurn();
+  startTurn(myId());
   const { table, page } = get();
   const start = { book: null, holder: myId(), reader: myId(), page, blocked: stopped };
   // Opening or closing a book counts more than passing the turn in the same moment.
   const step = change.book === undefined ? 1 : 2;
-  const next: Table = { ...start, ...table, ...change, turn: (table?.turn ?? 0) + step };
+  const turn = (table?.turn ?? 0) + step;
+  // Somebody has sent a number close to the highest there is. The count goes on far away from it, so the others notice.
+  const isSpoiled = turn > spoiledTurn;
+  const next: Table = { ...start, ...table, ...change, turn: isSpoiled ? Math.floor(Math.random() * 1e13) : turn };
   set({ table: next });
   tell({ type: 'table', table: next });
 }
@@ -234,11 +247,16 @@ async function planFor(book: OpenBook): Promise<'join' | 'share' | 'ask' | 'alon
   });
 }
 
+/** When I put my last book on the table. */
+let openedAt = -Infinity;
+
 /** Puts the book on my screen on the table, so the room reads it from the page I am on. */
 function putOnTable(book: OpenBook) {
   const shared = shareable(book);
   startSending(shared, book);
   set({ together: true, following: true, leftBook: null, offer: null });
+  invited.clear();
+  openedAt = performance.now();
   setTable({ book: shared, holder: myId(), reader: myId(), page: get().page });
 }
 
@@ -255,13 +273,18 @@ export function takeBackOffer() {
   tellWhereIAm();
 }
 
-/** Whom I told to open their book for everyone. */
-let invited: string | null = null;
+/** Whom I told to open their book for everyone, and until when that counts. */
+const invited = new Map<string, number>();
 
 /** Somebody asked to open another book for everyone. */
 export function answerOffer(id: string, yes: boolean) {
   const { others } = get();
-  if (yes) invited = id;
+  invited.delete(id);
+  if (yes) {
+    invited.set(id, performance.now() + 30_000);
+    // From the shelf I go along to the book that I said yes to.
+    set({ leftBook: null });
+  }
   set({ others: { ...others, [id]: { ...others[id], offer: null } } });
   sendToRoom([id], { type: 'answer', yes });
 }
@@ -428,15 +451,18 @@ export function block(id: string) {
   } else {
     const holder = table?.holder === id ? myId() : table?.holder;
     const reader = table?.reader === id ? myId() : table?.reader;
-    setTable({ blocked, holder: holder ?? myId(), reader: reader ?? myId() });
+    // They may be opening a book at this very moment. With the book in it, this counts as much as that.
+    setTable({ blocked, book: table?.book ?? null, holder: holder ?? myId(), reader: reader ?? myId() });
   }
   tellWhereIAm();
   // The highlights of someone who has left cannot come back.
-  if (people.some((person) => person.id === id)) showNotice('can only read along now.', id, () => unblock(id));
-  else showNotice('is blocked, and their highlights are gone.', id);
+  if (!people.some((person) => person.id === id)) showNotice('is blocked.', id);
+  // In the open list their row says it, and has the button that takes it back. A message would only cover other rows.
+  else if (get().sheet !== 'people') showNotice('can only read along now.', id, () => unblock(id));
 }
 
 export function unblock(id: string) {
+  set({ notice: null });
   const { [id]: _by, ...blocked } = get().table?.blocked ?? {};
   setTable({ blocked });
   tellWhereIAm();
@@ -549,7 +575,13 @@ function startMyTurn(table: Table) {
 function keepUp(readerBefore: string | null) {
   const { table, others, me, together } = get();
   const reader = readerOf(get());
-  if (!table?.book || reader === null) return;
+  if (!table?.book) return;
+  if (reader === null) {
+    // Whoever reads on alone, without anybody's turn, is where the room is. I start from there when I come in.
+    const [first, ...more] = companions(get());
+    if (!together && first !== undefined && more.length === 0 && !isBlocked(get(), first)) moveRoom(others[first].page);
+    return;
+  }
   if (reader === me?.id) {
     if (readerBefore !== me.id) startMyTurn(table);
     return;
@@ -579,6 +611,8 @@ function askForPagesNow() {
 // ---- Highlighting ----
 
 const mostMarks = 1000;
+/** From one person, so nobody can fill the list and keep everybody else's highlights out. */
+const mostMarksEach = 150;
 let lastFingerAt = 0;
 
 /** Shows everyone the words under my finger while I hold them. */
@@ -641,12 +675,24 @@ function giveMarks(to: string, book: string) {
 let askedAt = -Infinity;
 
 function receiveMarks(from: string, arrived: Mark[]) {
-  const { marks } = get();
+  const { marks, book } = get();
   // What other people marked before I came is only the answer to my question, and only from the one who speaks for them.
   const isAnswer = performance.now() - askedAt < 20_000 && from === speakerFor(myId());
-  const told = arrived.filter((mark) => mark.by === null || mark.by === from || (isAnswer && mayTell(from, mark)));
-  const known = new Set(marks.map((mark) => mark.id));
-  const fresh = told.filter((mark) => !known.has(mark.id)).map((mark) => ({ ...mark, by: mark.by ?? from }));
+  const known = new Set(marks.map(nameOfMark));
+  const counts = new Map<string | null, number>();
+  for (const { by } of marks) counts.set(by, (counts.get(by) ?? 0) + 1);
+  const fresh: Mark[] = [];
+  for (const told of arrived) {
+    if (told.by !== null && told.by !== from && !(isAnswer && mayTell(from, told))) continue;
+    const mark = { ...told, by: told.by ?? from };
+    // My own from an earlier visit have no name here any more, but the others still know them by my name.
+    const isKnown = known.has(nameOfMark(mark)) || known.has(nameOfMark({ ...mark, by: null }));
+    const count = counts.get(mark.by) ?? 0;
+    if (isKnown || count >= mostMarksEach || mark.page >= (book?.pageCount ?? 0)) continue;
+    known.add(nameOfMark(mark));
+    counts.set(mark.by, count + 1);
+    fresh.push(mark);
+  }
   // The ones I have already stay, however many arrive.
   setMarks([...marks, ...fresh.slice(0, Math.max(0, mostMarks - marks.length))]);
   // The reader looks at the words and not at the margin. Someone who is lost should not have to interrupt.
@@ -681,52 +727,93 @@ function receiveFinger(from: string, finger: Finger | null) {
   );
 }
 
-let overruledAt = -Infinity;
+/** Whom I brought back to the room's book, and when. */
+const overruled = new Map<string, number>();
 
-/** They went on to a book that nobody else accepts, and would stay there alone. The owner's next turn brings them back. */
-function overrule(turn: number) {
-  const { table, me } = get();
-  if (!table || me?.role !== 'OWNER' || performance.now() - overruledAt < 1000) return;
-  overruledAt = performance.now();
-  set({ table: { ...table, turn } });
-  setTable({});
+/** They have a book or the turn, but nobody else accepts it. The host's next turn brings them back to the others. */
+function overrule(from: string, turn: number, mayBeOnItsWay: boolean) {
+  const { table } = get();
+  if (!table || (ownerOf(get()) ?? deciderOf(get())) !== myId()) return;
+  // Once is enough for an app that nobody has changed. Every time means a new turn, and turns that others make are lost.
+  const isTooSoon = () => performance.now() - (overruled.get(from) ?? -Infinity) < 30_000;
+  const speak = () => {
+    const now = get().table;
+    if (now?.turn !== table.turn || isTooSoon()) return;
+    overruled.set(from, performance.now());
+    set({ table: { ...now, turn } });
+    setTable({});
+  };
+  // Perhaps somebody else has said yes, and I will hear of it in a moment.
+  if (!mayBeOnItsWay && deciderOf(get()) === myId()) speak();
+  else if (!isTooSoon()) setTimeout(speak, 2000);
 }
 
 function receiveTable(from: string, arrived: Table) {
   const { table } = get();
   // No real room is ever a million turns ahead of mine or behind. Someone has played with the numbers, so the host's counts.
   const isAbsurd = table !== null && Math.abs(arrived.turn - table.turn) > 1e6;
-  if (isAbsurd && from !== hostOf(get())) {
-    if (isHost(get())) sendTableOnce(from);
+  const host = hostOf(get());
+  const iAmHost = isHost(get());
+  if (isAbsurd && host !== null && from !== host) {
+    if (iAmHost) sendTableOnce(from);
     return;
   }
-  if (table && !isAbsurd && newerTable(table, arrived, ownerOf(get())) === table) return;
-  if (table && (arrived.book?.id !== table.book?.id || arrived.holder !== table.holder)) {
-    // Anyone can change the app on their own device, so the rules count here too. When this was only news from somebody
-    // else, it comes again from the person who made the change, as soon as they hear that I don't know it.
-    // A turn number goes up by two at most, so this one was made without knowing of my newest turn.
-    const isSameMoment = performance.now() - turnedAt < 5000 && arrived.turn <= (stateBefore?.table?.turn ?? 0) + 2;
-    if (from !== invited && !mayChangeBook(isSameMoment ? stateBefore! : get(), from)) {
-      if (arrived.holder === from) overrule(arrived.turn);
-      return;
-    }
-    // The others trust my word, not theirs.
-    if (from === invited) tell({ type: 'table', table: arrived });
-    invited = null;
-  }
-  // Only the host decides who is blocked. A change by somebody else at the same moment must not undo that.
-  const blocked = isHost(get()) ? (table?.blocked ?? { ...arrived.blocked, ...stopped }) : arrived.blocked;
-  // A book never changes while it is on the table.
-  const book = table?.book && table.book.id === arrived.book?.id ? table.book : arrived.book;
+  // Somebody can tell each of us something else under one number. About the same book, the host's word counts then.
+  const isHostsWord = from === host && arrived.turn === table?.turn && arrived.book?.id === table.book?.id;
+  if (table && !isAbsurd && !isHostsWord && newerTable(table, arrived, ownerOf(get())) === table) return;
+  if (table && !isAllowed(from, arrived, table)) return;
+  // Only the host decides who is blocked. Others can neither add someone nor bring news of it.
+  let { blocked } = arrived;
+  if (iAmHost) blocked = table?.blocked ?? stopped;
+  else if (table && from !== host) blocked = table.blocked;
+  // A book never changes while it is on the table. Someone blocked cannot bring one to a person who has just come back.
+  const isTheirs = isBlocked({ ...get(), table: { ...arrived, blocked } }, arrived.holder);
+  const isSameBook = table !== null && table.book !== null && table.book.id === arrived.book?.id;
+  let book = isSameBook ? table.book : arrived.book;
+  if (isTheirs) book = null;
   takeTable(from, { ...arrived, book, blocked });
-  if (JSON.stringify(blocked) === JSON.stringify(arrived.blocked)) return;
+  const isRight = JSON.stringify(blocked) === JSON.stringify(arrived.blocked) && arrived.turn < spoiledTurn;
+  if (!iAmHost || isRight) return;
   setTable({});
   tellWhereIAm();
 }
 
+/**
+ * Anyone can change the app on their own device, so the rules count here too. When this was only news from somebody
+ * else, it comes again from the person who made the change, as soon as they hear that I don't know it.
+ */
+function isAllowed(from: string, arrived: Table, table: Table): boolean {
+  // Passing the turn adds one to the number, and a book adds two. With a higher one they knew of my newest turn.
+  const age = performance.now() - turnedAt;
+  const isSameMoment = (step: number) => age < 5000 && arrived.turn <= (stateBefore?.table?.turn ?? 0) + step;
+  if (arrived.book?.id === table.book?.id && arrived.holder === table.holder) {
+    const mayPass = (state: State) => from === readerOf(state) || mayTakeTurn(state, from);
+    if (mayPass(get()) || (isSameMoment(1) && mayPass(stateBefore!))) return true;
+    if (arrived.reader !== from) return false;
+    // They have just given the turn away themselves, and pressed "Undo".
+    if (turnedBy === from && age < undoTime + 5000 && readerOf(stateBefore!) === from) return true;
+    overrule(from, arrived.turn, true);
+    return false;
+  }
+  // Nobody opens a book in somebody else's name.
+  const isTheirOwn = arrived.holder === from;
+  const isInvited = isTheirOwn && performance.now() < (invited.get(from) ?? -Infinity);
+  // I have just opened a book, and nobody came along. Then the room is somewhere else.
+  const iAmLost = get().me?.role !== 'OWNER' && companions(get()).length === 0 && performance.now() - openedAt < 10_000;
+  if (!isInvited && !iAmLost && !mayChangeBook(isTheirOwn && isSameMoment(2) ? stateBefore! : get(), from)) {
+    if (isTheirOwn) overrule(from, arrived.turn, false);
+    return false;
+  }
+  // The others trust my word, not theirs.
+  if (isInvited) tell({ type: 'table', table: { ...arrived, blocked: table.blocked } });
+  // The room goes on, so a yes that somebody else has not used does not count any more.
+  if (!invited.delete(from)) invited.clear();
+  return true;
+}
+
 function takeTable(from: string, arrived: Table) {
   const state = get();
-  if (arrived.turn !== state.table?.turn) startTurn();
+  if (arrived.turn !== state.table?.turn) startTurn(from);
   const { table, page } = state;
   if (arrived.book?.id !== table?.book?.id) {
     receiveBook(from, arrived);
@@ -743,7 +830,7 @@ function takeTable(from: string, arrived: Table) {
 
 /** Someone closed the room's book or put another one on the table. */
 function receiveBook(from: string, arrived: Table) {
-  const { table, together, book, people } = get();
+  const { me, table, together, book, people, leftBook } = get();
   const isFromOwner = people.some((person) => person.id === from && person.role === 'OWNER');
   const meansMyBook = isFromOwner && arrived.holder === myId();
   if (!arrived.book && together && table && table.holder === myId() && !meansMyBook) {
@@ -762,14 +849,19 @@ function receiveBook(from: string, arrived: Table) {
     return;
   }
   if (arrived.book) {
-    if (together && arrived.book.key !== table?.book?.key) showNotice('opened another book.', arrived.holder);
+    const isAnother = arrived.book.key !== table?.book?.key;
+    if (together && choosing) closeBook();
+    // Whoever has just been blocked is told that, and sees the book.
+    if (together && isAnother && !amBlocked(get())) showNotice('opened another book.', arrived.holder);
     if (together && !choosing) {
       // My old book stays on the screen until the new one is there.
       set({ together: false });
       void joinTable();
       return;
     }
-    if (together) closeBook();
+    // The host is looking for a book on the shelf. Nobody pulls them away from there.
+    const isLooking = me?.role === 'OWNER' && !together && table?.book && leftBook === table.book.id;
+    if (isLooking) set({ leftBook: arrived.book.id });
     goAlong();
     return;
   }
@@ -782,7 +874,6 @@ function receiveBook(from: string, arrived: Table) {
     showNotice('closed the book.', from);
   } else {
     set({ together: false, fingers: {} });
-    // Whoever is blocked has just been told so.
     if (!amBlocked(get())) showNotice('stopped reading together. You can go on alone.', from);
   }
 }
@@ -799,11 +890,16 @@ function receiveHere(from: string, told: Here) {
   if (here.book !== null && here.handUp !== hands.includes(from)) {
     set({ hands: here.handUp ? [...hands, from] : hands.filter((id) => id !== from) });
   }
-  if (table && here.turn < table.turn) sendTableOnce(from);
+  const hasOtherReader = here.turn === table?.turn && here.reader !== null && here.reader !== table.reader;
+  if (table && (here.turn < table.turn || hasOtherReader)) sendTableOnce(from);
   // They know a newer table. Usually it is on its way to me too. If it got lost, they send it when they hear where I am.
   if (isAheadOfMe(here)) {
     setTimeout(() => {
-      if (isAheadOfMe(here)) sendToRoom([from], { type: 'here', here: whereIAm() });
+      if (!isAheadOfMe(here)) return;
+      // I may not be able to take their word for it, but I can always take the host's.
+      const host = hostOf(get());
+      const asked = host === null || host === myId() ? [from] : [...new Set([from, host])];
+      sendToRoom(asked, { type: 'here', here: whereIAm() });
     }, 2000);
   }
 
@@ -818,8 +914,19 @@ function receiveHere(from: string, told: Here) {
     if (here.handUp && !before?.handUp && isMyTurn(get()) && !get().barsShown) tellReader('hand', from, 'wants to read next.');
   }
   const isNewOffer = here.offer !== null && here.offer !== before?.offer;
-  if (isNewOffer && deciderOf(get()) === me?.id && !get().barsShown) tellReader('offer', from, 'wants to open another book.');
+  const isBarHidden = get().book !== null && !get().barsShown;
+  if (isNewOffer && deciderOf(get()) === me?.id && isBarHidden) tellReader('offer', from, 'wants to open another book.');
   tellWhereIAm();
+}
+
+const hellos = new Map<string, number[]>();
+
+/** An app says hello when it starts and when it joins a book. The answers are long, so nobody gets them without end. */
+function isTooManyHellos(from: string): boolean {
+  const lately = (hellos.get(from) ?? []).filter((at) => performance.now() - at < 20_000);
+  if (lately.length >= 6) return true;
+  hellos.set(from, [...lately, performance.now()]);
+  return false;
 }
 
 function receive(from: string, data: unknown) {
@@ -828,6 +935,7 @@ function receive(from: string, data: unknown) {
   const message = readMessage(data);
   if (!message) return;
   if (message.type === 'hello') {
+    if (isTooManyHellos(from)) return;
     sendToRoom([from], { type: 'here', here: whereIAm() });
     // Whoever has just joined the book says hello again, but knows the table.
     if (others[from]?.book !== table?.book?.id) sendTable(from);

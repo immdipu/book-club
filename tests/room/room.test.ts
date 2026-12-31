@@ -63,7 +63,8 @@ class Room {
     const page = await (context ?? browser).newPage();
     await page.addInitScript(giveOwnShelf);
     if (prepare) await page.addInitScript(prepare);
-    await page.setViewportSize({ width: 1780, height: 800 });
+    // The fourth person sits in a second row. Chrome slows down frames that are out of sight.
+    await page.setViewportSize({ width: 1780, height: people.split(',').length > 3 ? 1560 : 800 });
     // Long, because a busy computer can hold up a click for many seconds.
     page.setDefaultTimeout(20000);
     const room = new Room(page);
@@ -103,6 +104,12 @@ class Room {
       }
     }
     await this.page.waitForTimeout(300);
+  }
+  /** Gives the turn to whoever asked. Right after they asked, the same button still opens the list. */
+  async passTurn(id: string) {
+    await this.of(id).getByText('Wants to read next').waitFor();
+    await this.page.waitForTimeout(800);
+    await this.of(id).getByRole('button', { name: 'Pass the turn' }).click();
   }
   /** Presses a button in the list of people. */
   async inPeople(id: string, button: string) {
@@ -406,7 +413,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.openFree('ana', 'The Happy Prince');
     await room.of('yusuf').getByRole('button', { name: 'Ask to read' }).click();
     await room.of('ana').locator('.turn-bar.mine').getByText('Wants to read').waitFor();
-    await room.of('ana').getByRole('button', { name: 'Pass the turn' }).click();
+    await room.passTurn('ana');
     await room.of('yusuf').locator('.turn-bar.mine').waitFor();
     await room.key('yusuf', 'ArrowRight');
     await room.isOn('ana', 2);
@@ -456,7 +463,7 @@ describe('a room', { concurrency: 5 }, () => {
     await ask.click();
     await room.of('ana').getByText('Someone wants to read').waitFor();
     await minimize('ana');
-    await room.of('ana').getByRole('button', { name: 'Pass the turn' }).click();
+    await room.passTurn('ana');
     await room.of('minh').locator('.turn-bar.mine').waitFor();
     // Ana opened the book, so she may take the turn back at any time, and Minh hears of it.
     await room.lookAround('ana');
@@ -486,7 +493,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.openFree('ana', 'The Happy Prince');
     await room.of('minh').getByRole('button', { name: 'Ask to read' }).click();
     await room.of('ana').locator('.turn-bar.mine').getByText('Wants to read').waitFor();
-    await room.of('ana').getByRole('button', { name: 'Pass the turn' }).click();
+    await room.passTurn('ana');
     await room.of('minh').locator('.turn-bar.mine').waitFor();
     await room.key('minh', 'ArrowRight', 2);
     await room.isOn('yusuf', 3);
@@ -612,13 +619,14 @@ describe('a room', { concurrency: 5 }, () => {
     await room.openFree('ana', 'The Happy Prince');
     await room.isOn('minh', 1);
     await room.dropFile('minh', 'two-columns.pdf');
-    await room.of('minh').getByRole('button', { name: 'Ask to read it together' }).click();
-    // With only two people, Ana is alone in the book now. She still has to hear of it.
-    const isReady = await room.of('ana').waitForFunction(() => {
+    // Ana's window looks for the button before Minh asks, so it sees the very first moment.
+    const isReady = room.of('ana').waitForFunction(() => {
       const button = [...document.querySelectorAll('button')].find((one) => one.textContent === 'Open it');
       return button && { wasDisabled: button.disabled };
     });
-    assert.deepEqual(await isReady.jsonValue(), { wasDisabled: true });
+    // With only two people, Ana is alone in the book now. She still has to hear of it.
+    await room.of('minh').getByRole('button', { name: 'Ask to read it together' }).click();
+    assert.deepEqual(await (await isReady).jsonValue(), { wasDisabled: true });
     await room.of('ana').getByRole('button', { name: 'Open it', disabled: false }).waitFor();
     await room.done();
   });
@@ -651,6 +659,7 @@ describe('a room', { concurrency: 5 }, () => {
     const press = (id: string, name: string) => room.of(id).evaluate((name) => {
       [...document.querySelectorAll('button')].find((one) => one.textContent?.startsWith(name))!.click();
     }, name);
+    await room.page.waitForTimeout(800);
     await Promise.all([press('yusuf', 'For everyone'), press('minh', 'Pass the turn')]);
     await room.agree();
     assert.notEqual(await room.title('minh'), 'The Happy Prince');
@@ -698,7 +707,9 @@ describe('a room', { concurrency: 5 }, () => {
     await room.join('ana', 'OWNER');
     await areFree();
     await room.leave('ana');
-    for (const id of ['minh', 'yusuf']) await room.of(id).getByText('You can only read along now').waitFor();
+    // Ana’s own list counted while she was here, and Leo’s ended with that.
+    await room.of('minh').getByRole('button', { name: 'Ask to read' }).waitFor();
+    await blockAll();
     await room.leave('leo');
     await areFree();
     await room.of('minh').getByRole('button', { name: 'I’ll read' }).click();
@@ -718,12 +729,15 @@ describe('a room', { concurrency: 5 }, () => {
     const askAndGet = async (id: string) => {
       await room.of(id).getByRole('button', { name: 'Ask to read' }).click();
       await room.of('ana').getByText('Wants to read next').waitFor();
-      await room.of('ana').getByRole('button', { name: 'Pass the turn' }).click();
+      await room.passTurn('ana');
       await room.of(id).locator('.turn-bar.mine').waitFor();
     };
     await askAndGet('minh');
     await readAlone();
+    // Not at once: the button stays for ten seconds.
+    await room.page.waitForTimeout(6000);
     await room.of('minh').getByRole('button', { name: 'Undo' }).click();
+    await room.of('ana').getByRole('button', { name: 'I’ll read' }).waitFor();
     await room.of('minh').locator('.turn-bar.mine').waitFor();
     await readAlone();
     await askAndGet('yusuf');
@@ -835,6 +849,409 @@ describe('a room', { concurrency: 5 }, () => {
     assert.equal(await room.of('ana').locator('.rail').count(), 0);
     await room.openFree('yusuf', 'The Happy Prince');
     await room.of('ana').locator('.rail').waitFor();
+    await room.done();
+  });
+
+  it('believes news about a turn, a book or a block only from those who may decide it', async () => {
+    const room = await Room.open('ana,minh,yusuf,priya');
+    const table = await room.watchTable();
+    // Nobody has opened a book yet. What Yusuf says about blocks must not become Ana’s own list.
+    const empty = { turn: 1, book: null, holder: 'yusuf', reader: 'yusuf', page: 0, blocked: { minh: null } };
+    await room.says('yusuf', 'ana', { type: 'table', table: empty });
+    await room.openFree('ana', 'The Happy Prince');
+    for (const id of ['minh', 'yusuf', 'priya']) await room.isOn(id, 1);
+    let now = await table();
+    const says = (to: string, change: object) => room.says('yusuf', to, { type: 'table', table: { ...now, ...change } });
+    const other = { ...now.book, id: 'other', free: 'aesop', key: 'free:aesop', title: 'Other' };
+    // Another book in Ana’s name, only a moment after hers.
+    await says('ana|minh|priya', { turn: now.turn, book: other });
+    // Turns that are not his to give, to everybody and to one person alone, and blocks.
+    await says('minh|priya', { turn: now.turn + 1, reader: 'minh' });
+    await says('ana', { turn: now.turn + 2, reader: 'yusuf' });
+    await says('minh', { blocked: { minh: null, priya: null } });
+    await says('minh', { turn: now.turn + 3, blocked: { minh: null } });
+    await room.page.waitForTimeout(1500);
+    await room.key('ana', 'ArrowRight');
+    for (const id of ['minh', 'priya']) await room.isOn(id, 2);
+    await room.of('ana').locator('.turn-bar.mine').waitFor();
+    for (const id of ['minh', 'priya']) await room.of(id).getByRole('button', { name: 'Ask to read' }).waitFor();
+    // The same turn number with an earlier name, and the newest table with a higher number again and again.
+    await room.inPeople('ana', 'Choose');
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    now = await table();
+    await says('ana|priya', { reader: 'ana' });
+    const flood = setInterval(() => void says('ana|minh|priya', { turn: now.turn + 1 }).catch(() => clearInterval(flood)), 60);
+    await room.key('ana', 'Escape');
+    await room.of('ana').locator('.turn-bar').getByRole('button', { name: 'I’ll read' }).click();
+    await room.page.waitForTimeout(700);
+    clearInterval(flood);
+    await room.key('ana', 'ArrowRight');
+    for (const id of ['minh', 'priya']) await room.isOn(id, 3);
+    await room.of('ana').locator('.turn-bar.mine').waitFor();
+    assert.equal(await room.of('minh').locator('.turn-bar.mine').count(), 0);
+    await room.done();
+  });
+
+  it('keeps the turn with whoever reads when the host is gone', async () => {
+    const room = await Room.open('ana,minh,yusuf,priya');
+    const table = await room.watchTable();
+    await room.openFree('ana', 'The Happy Prince');
+    for (const id of ['minh', 'yusuf', 'priya']) await room.isOn(id, 1);
+    await room.leave('ana');
+    await room.of('minh').getByRole('button', { name: 'I’ll read' }).click();
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    const now = await table();
+    const mine = { ...now, reader: 'yusuf', turn: now.turn + 1 };
+    await room.says('yusuf', 'minh|priya', { type: 'table', table: mine });
+    await room.says('yusuf', 'minh|priya', { type: 'table', table: { ...mine, turn: now.turn + 2, blocked: { minh: 'yusuf', priya: 'yusuf' } } });
+    await room.page.waitForTimeout(600);
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    await room.of('priya').getByRole('button', { name: 'Ask to read' }).waitFor();
+    await room.done();
+  });
+
+  it('brings back someone who thinks that they have the turn', async () => {
+    const room = await Room.open('ana,minh');
+    const table = await room.watchTable();
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    const now = await table();
+    await room.says('minh', 'ana', { type: 'table', table: { ...now, turn: now.turn + 3, reader: 'minh' } });
+    await room.page.waitForTimeout(3000);
+    const later = await table();
+    assert.deepEqual([later.turn, later.reader], [now.turn + 4, 'ana']);
+    await room.done();
+  });
+
+  it('counts a yes only for a book of whoever asked, and only until the next book', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    const table = await room.watchTable();
+    await room.openFree('ana', 'The Happy Prince');
+    for (const id of ['minh', 'yusuf']) await room.isOn(id, 1);
+    const now = await table();
+    const book = { ...now.book, id: 'story', free: 'wizard', key: 'free:wizard', title: 'A nice story' };
+    const here = { book: now.book.id, page: 0, following: true, handUp: false, offer: 'A nice story', away: false, ink: 3, turn: now.turn, reader: 'ana' };
+    await room.says('yusuf', 'ana', { type: 'here', here });
+    const open = room.of('ana').getByRole('button', { name: 'Open it' });
+    await room.of('ana').getByText('Wants to open A nice story').waitFor();
+    await room.of('ana').locator('.turn-bar button.quiet:enabled').waitFor();
+    // Another title in the same place: the finger was on its way to the first one.
+    await room.says('yusuf', 'ana', { type: 'here', here: { ...here, offer: 'Something rude' } });
+    const wasOpen = await room.of('ana').waitForFunction(() => {
+      if (!document.querySelector('.turn-bar')?.textContent?.includes('Something rude')) return null;
+      return { enabled: !document.querySelector<HTMLButtonElement>('.turn-bar button.quiet')!.disabled };
+    });
+    assert.deepEqual(await wasOpen.jsonValue(), { enabled: false });
+    await open.click();
+    // Not in Minh’s name.
+    await room.says('yusuf', 'ana|minh', { type: 'table', table: { ...now, book, holder: 'minh', reader: 'minh', turn: now.turn + 2 } });
+    await room.page.waitForTimeout(400);
+    assert.equal(await room.title('ana'), 'The Happy Prince');
+    await room.of('ana').getByRole('button', { name: 'Back to the books' }).click();
+    await room.of('ana').getByRole('button', { name: 'Aesop’s Fables' }).click();
+    await room.of('ana').getByRole('button', { name: 'For everyone' }).click();
+    await room.hasTitle('minh', 'Aesop');
+    const later = await table();
+    await room.says('yusuf', 'ana|minh', { type: 'table', table: { ...later, book, holder: 'yusuf', reader: 'yusuf', turn: later.turn + 2 } });
+    await room.page.waitForTimeout(600);
+    for (const id of ['ana', 'minh']) await room.hasTitle(id, 'Aesop');
+    await room.done();
+  });
+
+  it('opens a book after the host said yes to two people on a slow line', async () => {
+    const room = await Room.open('ana,minh,yusuf', '&delay=700');
+    await room.openFree('ana', 'The Happy Prince');
+    for (const id of ['minh', 'yusuf']) await room.isOn(id, 1);
+    for (const [id, file] of [['minh', 'two-columns.pdf'], ['yusuf', 'languages.pdf']]) {
+      await room.dropFile(id, file);
+      await room.of(id).getByRole('button', { name: 'Ask to read it together' }).click();
+      await room.of(id).getByText('Waiting for an answer').waitFor();
+    }
+    const offers = room.of('ana').locator('.turn-note.offer');
+    await offers.waitFor();
+    await room.page.waitForTimeout(1500);
+    const first = await offers.textContent();
+    await room.of('ana').getByRole('button', { name: 'Open it' }).click();
+    await room.of('ana').waitForFunction((first) => document.querySelector('.turn-note.offer')?.textContent !== first, first);
+    await room.of('ana').getByRole('button', { name: 'Open it' }).click();
+    await room.page.waitForTimeout(3000);
+    await room.agree();
+    assert.notEqual(await room.title('ana'), 'The Happy Prince');
+    await room.done();
+  });
+
+  it('has room for everybody’s highlights, whatever one person sends', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    const table = await room.watchTable();
+    await room.openFree('ana', 'The Happy Prince');
+    for (const id of ['minh', 'yusuf']) await room.isOn(id, 1);
+    await room.key('ana', 'ArrowRight', 3);
+    await room.isOn('minh', 4);
+    const { book } = await table();
+    const send = (from: string, marks: object[]) => room.says(from, 'ana', { type: 'marks', book: book.id, marks });
+    const junk = (name: string, page: number) =>
+      Array.from({ length: 500 }, (_, id) => ({ id: `${name}${id}`, page, from: 0, to: 0, by: null, text: '' }));
+    await send('yusuf', junk('nowhere', 19_000));
+    await send('yusuf', junk('here', 3));
+    // Yusuf knows the number of Minh’s highlight, and sends it first.
+    await send('yusuf', [{ id: 'same', page: 0, from: 0, to: 0, by: null, text: '' }]);
+    await send('minh', [{ id: 'same', page: 3, from: 20, to: 21, by: 'minh', text: 'words' }]);
+    await room.page.waitForTimeout(500);
+    const kept = await room.of('ana').locator('.stroke.kept').count();
+    assert.ok(kept > 150 && kept <= 152, `${kept} on the page`);
+    await room.done();
+  });
+
+  it('gives long answers only a few times to someone who says hello all the time', async () => {
+    const room = await Room.open('ana,yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('yusuf', 1);
+    const answers = async () => (await room.sent()).filter((one) => one.from === 'ana' && one.to === 'yusuf').length;
+    const before = await answers();
+    for (let time = 0; time < 40; time += 1) await room.says('yusuf', 'ana', { type: 'hello' });
+    await room.page.waitForTimeout(400);
+    assert.ok((await answers()) - before < 20);
+    await room.done();
+  });
+
+  it('goes on after someone sent the highest number before there was a book', async () => {
+    const room = await Room.open('ana,minh,yusuf');
+    const table = { turn: 1e15, book: null, holder: 'yusuf', reader: 'yusuf', page: 0, blocked: {} };
+    await room.says('yusuf', 'ana|minh', { type: 'table', table });
+    await room.page.waitForTimeout(300);
+    await room.leave('yusuf');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.of('minh').getByRole('button', { name: 'Ask to read' }).click();
+    await room.passTurn('ana');
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    await room.key('minh', 'ArrowRight');
+    await room.isOn('ana', 2);
+    await room.done();
+  });
+
+  it('asks the host at the shelf about the next book, and pulls them away only after a yes', async () => {
+    const room = await Room.open('ana,minh,leo');
+    await room.openFree('ana', 'The Happy Prince');
+    for (const id of ['minh', 'leo']) await room.isOn(id, 1);
+    await room.of('leo').getByRole('button', { name: 'Ask to read' }).click();
+    await room.of('ana').getByText('Wants to read next').waitFor();
+    await room.of('ana').getByRole('button', { name: 'Back to the books' }).click();
+    // Leo asked, so he reads on. That does not give him the book.
+    await room.of('leo').locator('.turn-bar.mine').waitFor();
+    await room.dropFile('leo', 'two-columns.pdf');
+    await room.of('leo').getByRole('button', { name: 'Ask to read it together' }).waitFor();
+    assert.equal(await room.of('leo').getByRole('button', { name: 'For everyone' }).count(), 0);
+    await room.of('leo').getByRole('button', { name: 'Ask to read it together' }).click();
+    await room.of('ana').getByText('Wants to open').waitFor();
+    assert.equal(await room.of('minh').getByText('Wants to open').count(), 0);
+    await room.of('ana').getByRole('button', { name: 'Open it' }).click();
+    for (const id of ['ana', 'minh']) await room.hasTitle(id, await room.title('leo'));
+    // Leo opened this one, so the next one is up to him too. Ana is at the shelf again, and stays there.
+    await room.of('ana').getByRole('button', { name: 'Back to the books' }).click();
+    await room.swapTo('leo', 'languages.pdf');
+    await room.hasTitle('minh', await room.title('leo'));
+    await room.page.waitForTimeout(500);
+    await room.of('ana').getByRole('button', { name: 'Read with the room' }).click();
+    await room.hasTitle('ana', await room.title('leo'));
+    await room.done();
+  });
+
+  it('keeps the book that a friend agreed to while the host has put the app away', async () => {
+    const room = await Room.open('ana,minh,yusuf', '&delay=300');
+    await room.openFree('ana', 'The Happy Prince');
+    for (const id of ['minh', 'yusuf']) await room.isOn(id, 1);
+    await room.of('ana').getByRole('button', { name: 'Back to the books' }).click();
+    await room.page.evaluate(() => (window as any).room.minimize('ana'));
+    await room.of('minh').locator('.turn-bar.mine').waitFor();
+    await room.page.waitForTimeout(700);
+    await room.dropFile('yusuf', 'two-columns.pdf');
+    await room.of('yusuf').getByRole('button', { name: 'Ask to read it together' }).click();
+    await room.of('minh').getByRole('button', { name: 'Open it' }).click();
+    const title = await room.title('yusuf');
+    await room.hasTitle('minh', title);
+    await room.page.waitForTimeout(3000);
+    for (const id of ['minh', 'yusuf']) await room.hasTitle(id, title);
+    await room.done();
+  });
+
+  it('brings two friends together who opened books at the same moment without a host', async () => {
+    const room = await Room.open('ana,minh,yusuf', '&delay=300');
+    await room.openFree('ana', 'The Happy Prince');
+    for (const id of ['minh', 'yusuf']) await room.isOn(id, 1);
+    await room.leave('ana');
+    // Yusuf reads alone for a moment. When Minh is back, Yusuf has not heard yet that Minh is in the old book again.
+    await room.of('yusuf').getByRole('button', { name: 'Back to the books' }).click();
+    await room.leave('minh');
+    await room.join('minh');
+    await room.of('yusuf').evaluate(() => {
+      [...document.querySelectorAll<HTMLElement>('.shelf button')].find((one) => one.textContent?.includes('Aesop'))!.click();
+    });
+    await room.agree();
+    await room.done();
+  });
+
+  it('starts from the page of whoever reads on alone, also when somebody else is at the shelf', async () => {
+    const room = await Room.open('ana,yusuf,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    for (const id of ['minh', 'yusuf']) await room.isOn(id, 1);
+    await room.of('yusuf').getByRole('button', { name: 'Back to the books' }).click();
+    await room.leave('ana');
+    await room.key('minh', 'ArrowRight', 5);
+    await room.isOn('minh', 6);
+    await room.of('yusuf').getByRole('button', { name: 'Read with the room' }).click();
+    await room.isOn('yusuf', 6);
+    await room.of('yusuf').getByRole('button', { name: 'I’ll read' }).click();
+    await room.of('yusuf').locator('.turn-bar.mine').waitFor();
+    await room.isOn('minh', 6);
+    await room.done();
+  });
+
+  it('leaves the page of whoever reads aloud where it is when somebody points at a line', async () => {
+    const room = await Room.open('ana,minh,leo');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('leo', 1);
+    await room.key('ana', 'ArrowRight', 4);
+    for (const id of ['minh', 'leo']) await room.isOn(id, 5);
+    for (const id of ['ana', 'minh']) {
+      await room.page.locator(`iframe[name="${id}"]`).evaluate((frame) => (frame.style.height = '330px'));
+      await room.lookAround(id);
+      await room.of(id).evaluate(() => {
+        for (let one = document.querySelector('.panel:not([inert]) .paper'); one; one = one.parentElement) one.scrollTop = 9999;
+      });
+    }
+    const isHigh = (id: string) => room.of(id).evaluate(() => document.querySelector('.panel:not([inert]) .paper')!.getBoundingClientRect().top > -60);
+    assert.deepEqual([await isHigh('ana'), await isHigh('minh')], [false, false]);
+    await room.drag('leo', [0.15, 0.2], [0.5, 0.2]);
+    for (const id of ['ana', 'minh']) await room.of(id).locator('.finger-face').waitFor();
+    await room.page.waitForTimeout(700);
+    assert.deepEqual([await isHigh('ana'), await isHigh('minh')], [false, true], 'whoever listens is taken along');
+    await room.done();
+  });
+
+  it('gives the turn to nobody who asks at the last moment', async () => {
+    const room = await Room.open('ana,minh');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    await room.of('minh').getByRole('button', { name: 'Ask to read' }).click();
+    // Ana’s finger was on its way to the list.
+    await room.of('ana').waitForFunction(() => {
+      if (!document.querySelector('.turn-bar')?.textContent?.includes('Wants to read next')) return false;
+      document.querySelector<HTMLElement>('.turn-bar .primary')!.click();
+      return true;
+    });
+    await room.of('ana').locator('.people').waitFor();
+    await room.of('ana').locator('.turn-bar.mine').waitFor();
+    await room.done();
+  });
+
+  it('keeps the rows of the list of people in their place, and blocks once with a double tap', async () => {
+    const room = await Room.open('ana,minh,yusuf,leo');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('leo', 1);
+    await room.of('ana').getByRole('button', { name: 'People reading' }).click();
+    await room.lookAround('ana');
+    const rowOfLeo = room.of('ana').locator('.people li').nth(2);
+    // In his own frame, because the window with all the frames may scroll.
+    const height = () => rowOfLeo.evaluate((row) => row.getBoundingClientRect().top);
+    const before = await height();
+    await room.of('leo').getByRole('button', { name: 'Ask to read' }).click();
+    await rowOfLeo.getByText('Wants to read').waitFor();
+    assert.equal(await height(), before);
+    await room.doubleTap('ana', 'Block');
+    await room.of('minh').getByText('You can only read along now').waitFor();
+    assert.equal(await room.of('ana').getByRole('button', { name: 'Unblock' }).count(), 1);
+    assert.equal(await room.of('ana').locator('.notice').count(), 0, 'the row says it, and a message would cover others');
+    await room.done();
+  });
+
+  it('lets the host block someone who opened a book and left', async () => {
+    const room = await Room.open('ana,minh,leo');
+    await room.openFree('leo', 'The Happy Prince');
+    for (const id of ['ana', 'minh']) await room.isOn(id, 1);
+    await room.leave('leo');
+    await room.inPeople('ana', 'I’ll read');
+    await room.of('ana').getByRole('button', { name: 'People reading' }).click();
+    await room.lookAround('ana');
+    await room.of('ana').locator('.people li', { hasText: 'Left, but opened this book' }).getByRole('button', { name: 'Block' }).click();
+    await room.join('leo');
+    await room.isOn('leo', 1);
+    await room.of('leo').getByText('Reading aloud').waitFor();
+    for (const name of ['I’ll read', 'Ask to read']) assert.equal(await room.of('leo').getByRole('button', { name }).count(), 0);
+    await room.done();
+  });
+
+  it('gives the room to nobody who was blocked and waits there alone', async () => {
+    const room = await Room.open('ana,leo');
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('leo', 1);
+    await room.inPeople('ana', 'Block');
+    await room.of('leo').getByText('You can only read along now').waitFor();
+    await room.leave('ana');
+    await room.leave('leo');
+    await room.join('leo');
+    await room.openFree('leo', 'Aesop’s Fables');
+    await room.join('ana', 'OWNER');
+    await room.page.waitForTimeout(1500);
+    assert.equal(await room.of('ana').locator('.rail').count(), 0);
+    await room.openFree('ana', 'The Happy Prince');
+    await room.hasTitle('leo', 'The Happy Prince');
+    await room.done();
+  });
+
+  it('blocks someone in the very moment in which they open a book', async () => {
+    const room = await Room.open('ana,leo,minh', '&delay=500');
+    await room.openFree('leo', 'The Happy Prince');
+    for (const id of ['ana', 'minh']) await room.isOn(id, 1);
+    // Until Leo has heard that they came along.
+    await room.page.waitForTimeout(1500);
+    await room.of('ana').getByRole('button', { name: 'People reading' }).click();
+    await room.of('leo').getByRole('button', { name: 'Back to the books' }).click();
+    await room.of('leo').getByRole('button', { name: 'Aesop’s Fables' }).click();
+    await room.of('leo').getByRole('button', { name: 'For everyone' }).waitFor();
+    await room.lookAround('ana');
+    const press = (id: string, name: string, row = '') => room.of(id).evaluate(([name, row]) => {
+      const buttons = [...document.querySelectorAll('button')];
+      buttons.find((one) => one.textContent?.startsWith(name) && (row === '' || one.closest('li')?.matches(row)))!.click();
+    }, [name, row]);
+    await Promise.all([press('leo', 'For everyone'), press('ana', 'Block', ':first-child')]);
+    await room.of('leo').getByText('You can only read along now').waitFor();
+    await room.page.waitForTimeout(2500);
+    const titles = [await room.title('ana'), await room.title('minh')];
+    assert.deepEqual(titles, ['The Happy Prince', 'The Happy Prince']);
+    await room.done();
+  });
+
+  it('puts a new highlight at the end of the open list, so the ✕ takes away the right one', async () => {
+    const room = await Room.open('ana,minh');
+    const table = await room.watchTable();
+    await room.openFree('ana', 'The Happy Prince');
+    await room.isOn('minh', 1);
+    const { book } = await table();
+    const send = (id: string, page: number) =>
+      room.says('minh', 'ana', { type: 'marks', book: book.id, marks: [{ id, page, from: 0, to: 1, by: 'minh', text: id }] });
+    await send('second', 5);
+    await send('first', 4);
+    await room.of('ana').getByRole('button', { name: 'Contents' }).click();
+    await room.lookAround('ana');
+    await room.of('ana').locator('.choice').getByRole('button', { name: 'Highlights' }).click();
+    const rows = room.of('ana').locator('.row .row-mark');
+    await rows.nth(1).waitFor();
+    await send('new', 0);
+    await rows.nth(2).waitFor();
+    assert.deepEqual(await rows.allTextContents(), ['first', 'second', 'new']);
+    await room.done();
+  });
+
+  it('says who opened another book while my own question was open', async () => {
+    const room = await Room.open('ana,leo,minh');
+    await room.openFree('leo', 'The Happy Prince');
+    await room.isOn('ana', 1);
+    await room.dropFile('ana', 'two-columns.pdf');
+    await room.of('ana').getByRole('button', { name: 'For everyone' }).waitFor();
+    await room.swapTo('leo', 'languages.pdf');
+    await room.of('ana').locator('.notice').getByText('opened another book').waitFor();
+    await room.hasTitle('ana', await room.title('leo'));
     await room.done();
   });
 
@@ -1086,7 +1503,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.of('yusuf').getByRole('button', { name: 'Ask to read' }).click();
     await room.of('ana').locator('.turn-bar.mine').getByText('Wants to read next').waitFor();
     await hears(false);
-    await room.of('ana').getByRole('button', { name: 'Pass the turn' }).click();
+    await room.passTurn('ana');
     await room.of('yusuf').locator('.turn-bar.mine').waitFor();
     await room.page.waitForTimeout(300);
     await hears(true);
@@ -1562,7 +1979,7 @@ describe('a room', { concurrency: 5 }, () => {
     await room.openFree('ana', 'The Happy Prince');
     await room.of('minh').getByRole('button', { name: 'Ask to read' }).click();
     await room.of('ana').locator('.turn-bar.mine').getByText('Wants to read').waitFor();
-    await room.of('ana').getByRole('button', { name: 'Pass the turn' }).click();
+    await room.passTurn('ana');
     await room.of('minh').getByText('It’s your turn to read').waitFor();
     await room.lookAround('minh');
     await room.of('minh').getByRole('button', { name: 'Pass the turn' }).click();

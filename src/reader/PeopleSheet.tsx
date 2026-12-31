@@ -1,4 +1,5 @@
 import { Hand } from 'lucide-react';
+import { useState } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { block, closeForEveryone, passTo, readAlone, readTogether, takeTurn, turnTo, unblock } from '../room/together.ts';
 import {
@@ -12,15 +13,17 @@ import {
   mayTakeTurn,
   readerOf,
 } from '../room/who.ts';
-import { set, useApp } from '../state.ts';
+import { get, set, useApp } from '../state.ts';
 import { Avatar, Name } from '../ui/Profile.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
+import { useSettled } from '../ui/useSettled.ts';
 
 export function PeopleSheet() {
   const people = useApp((state) => state.people);
   const me = useApp((state) => state.me);
   const others = useApp((state) => state.others);
-  const hands = useApp((state) => state.hands);
+  // Whoever asked to read stands first. That order stays while the list is open, so no row moves away from a finger.
+  const [hands] = useState(() => get().hands);
   const together = useApp((state) => state.together);
   const page = useApp((state) => state.page);
   const canShare = useApp((state) => state.book?.pages.kind === 'here');
@@ -33,15 +36,20 @@ export function PeopleSheet() {
   const mayBlock = useApp(isHost);
   const isStopped = useApp(amBlocked);
   const blocked = useApp(useShallow((state) => state.people.map(({ id }) => id).filter((id) => isBlocked(state, id))));
-  // Someone can scribble and leave. As long as their highlights are here, the host can still block them.
+  const opener = useApp((state) => (state.table?.book ? state.table.holder : null));
+  // Someone can scribble or open a book, and leave. The host can still block them, before they come back.
   const gone = useApp(
     useShallow((state) => {
       if (!isHost(state)) return [];
-      const makers = new Set(state.marks.map((mark) => mark.by).filter((id) => id !== null));
-      return [...makers].filter((id) => !state.people.some((person) => person.id === id));
+      const makers = new Set(state.marks.map((mark) => mark.by));
+      if (state.table?.book && state.me?.role === 'OWNER') makers.add(state.table.holder);
+      return [...makers].filter((id) => id !== null && !state.people.some((person) => person.id === id)) as string[];
     }),
   );
   const listed = [...people.map((person) => person.id).filter((id) => id !== me?.id), ...gone];
+  // The list grows upwards on a phone, so for a moment after someone came every row is in another place.
+  const isMoving = useSettled(listed.length, listed.length) !== listed.length;
+  const whyGone = (id: string) => (id === opener ? 'Left, but opened this book' : 'Left, but highlights are still here');
   const closing = (action: () => void) => () => {
     action();
     set({ sheet: null });
@@ -53,7 +61,7 @@ export function PeopleSheet() {
   return (
     <Sheet title="People reading">
       <h2 className="sheet-title">{title}</h2>
-      <ul className="people">
+      <ul className={isMoving ? 'people moving' : 'people'}>
         {listed.map((id) => {
           const here = others[id];
           const isInBook = inRoomBook.includes(id);
@@ -61,13 +69,13 @@ export function PeopleSheet() {
           const isWaiting = isInBook && here.handUp && id !== reader && !isOut;
           const isElsewhere = isInBook && together && here.page !== page;
           return (
-            <li key={id} style={{ order: isWaiting ? hands.indexOf(id) : hands.length }}>
+            <li key={id} style={{ order: hands.includes(id) ? hands.indexOf(id) : hands.length }}>
               <Avatar id={id} size={30} />
               <span className="person">
                 <Name id={id} width={130} />
                 <span>
                   {isOut && 'Blocked, can only read along'}
-                  {!isInBook && !isOut && (gone.includes(id) ? 'Left, but highlights are still here' : 'Not in this book')}
+                  {!isInBook && !isOut && (gone.includes(id) ? whyGone(id) : 'Not in this book')}
                   {isInBook && id === reader && `Reading aloud, page ${here.page + 1}`}
                   {isWaiting && (
                     <b>
@@ -88,7 +96,8 @@ export function PeopleSheet() {
                 </button>
               )}
               {mayBlock && (
-                <button className="plain block" onClick={() => (isOut ? unblock(id) : block(id))}>
+                // Two buttons, so the second tap of a double tap does not take the first one back.
+                <button key={isOut ? 'unblock' : 'block'} className="plain block" onClick={() => (isOut ? unblock(id) : block(id))}>
                   {isOut ? 'Unblock' : 'Block'}
                 </button>
               )}
