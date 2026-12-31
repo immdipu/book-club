@@ -3,6 +3,7 @@ import type { PDFDocumentProxy, PDFPageProxy } from 'pdfjs-dist';
 import { maxPages } from '../room/messages.ts';
 import { buildPageText, type TextPiece } from './buildPageText.ts';
 import type { PageText } from './pageText.ts';
+import { isEmptyPicture } from './pictureColors.ts';
 
 export type Chapter = { title: string; page: number; depth: number };
 
@@ -179,6 +180,9 @@ export class Pdf {
     canvas.height = Math.floor(viewport.height);
     // With the "print" intent, pdf.js keeps drawing while this tab is in the background.
     await page.render({ canvas, viewport, intent: 'print' }).promise;
+    if (isEmptyPicture(canvas) && (await this.text(index)).words.length > 0) {
+      throw new Error('This page has words, but its picture is empty');
+    }
     const encode = (type: string, encoderQuality: number) =>
       new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, type, encoderQuality));
     let blob = await encode('image/webp', quality);

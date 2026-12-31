@@ -279,6 +279,16 @@ export class RemotePages {
     return this.entry(page).picture.promise;
   }
 
+  /** Forgets the picture of a page and asks for it once more. */
+  askAgain(page: number) {
+    const entry = this.entry(page);
+    if (entry.url) URL.revokeObjectURL(entry.url);
+    entry.picture = defer();
+    entry.parts = [];
+    entry.url = '';
+    this.report(true);
+  }
+
   hasText(page: number): boolean {
     return this.pages.get(page)?.text.isSettled ?? false;
   }

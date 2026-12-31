@@ -254,4 +254,36 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
     await room.waitForPage('ana', 1);
     await room.finish();
   });
+
+  it('downloads the human voice only once, even when it cannot start', async () => {
+    const room = await Room.open('ana');
+    let downloads = 0;
+    await room.page.route('https://huggingface.co/**', (route) => {
+      const url = route.request().url();
+      if (url.endsWith('.gguf')) downloads += 1;
+      const siblings = ['config.json', 'tokenizer.json', 'model.q8.gguf'];
+      const answer = { sha: 'test', siblings: siblings.map((rfilename) => ({ rfilename })) };
+      return route.fulfill({
+        headers: { 'access-control-allow-origin': '*' },
+        contentType: 'application/json',
+        body: JSON.stringify(url.includes('/api/') ? answer : 'This is not a voice.'),
+      });
+    });
+    const listen = async () => {
+      await room.openFreeBook('ana', 'The Happy Prince');
+      await room.of('ana').getByRole('button', { name: 'Listen together' }).click();
+    };
+    await listen();
+    await room.of('ana').getByRole('button', { name: 'Get the human voice' }).click();
+    await room.of('ana').getByText('The human voice could not start').waitFor();
+    await room.leave('ana');
+    await room.join('ana', 'OWNER');
+
+    // Someone who picks the human voice again gets it from this device.
+    await listen();
+    await room.of('ana').getByRole('button', { name: 'Stop listening' }).waitFor();
+    assert.equal(await room.of('ana').getByText('Get the human voice').count(), 0);
+    assert.equal(downloads, 1);
+    await room.finish();
+  });
 });

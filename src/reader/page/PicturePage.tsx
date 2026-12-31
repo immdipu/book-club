@@ -1,5 +1,6 @@
 import { type CSSProperties, useEffect, useMemo, useRef, useState } from 'react';
 import { type PageText, textBetween, type Word } from '../../pdf/pageText.ts';
+import { isDarkPicture, isEmptyPicture } from '../../pdf/pictureColors.ts';
 import { type Box, boxesFor, findWordAt } from '../../pdf/wordBoxes.ts';
 import { type Finger, type Mark, markKey } from '../../room/messages.ts';
 import { hasControl } from '../../room/permissions.ts';
@@ -92,19 +93,6 @@ function usualPaperWidth(page: Size, space: Size, isLow: boolean, hasBar: boolea
   return Math.min(maxWidth, Math.max(widthToFitHeight, readableWidth));
 }
 
-/** True for covers, photos and dark slides. White paper with words is far above the limit. */
-export function isDarkPicture(picture: CanvasImageSource): boolean {
-  const canvas = document.createElement('canvas');
-  canvas.width = 16;
-  canvas.height = 16;
-  const context = canvas.getContext('2d')!;
-  context.drawImage(picture, 0, 0, 16, 16);
-  const { data } = context.getImageData(0, 0, 16, 16);
-  // This includes the alpha values, which are always 255 here. The limit takes that into account.
-  const average = data.reduce((sum, value) => sum + value, 0) / data.length;
-  return average < 176;
-}
-
 type DrawnPageProps = { book: OpenBook; page: number; width: number; onDrawn: OnDrawn };
 
 /** A page of a PDF on this device. */
@@ -146,6 +134,7 @@ type SentPageProps = DrawnPageProps & { text: PageText | null };
 function SentPage({ book, page, text, width, onDrawn }: SentPageProps) {
   const [url, setUrl] = useState('');
   const [isShown, setIsShown] = useState(false);
+  const [hasAskedAgain, setHasAskedAgain] = useState(false);
   useEffect(() => {
     if (book.pages.kind !== 'sent') return;
     let isCurrent = true;
@@ -157,25 +146,31 @@ function SentPage({ book, page, text, width, onDrawn }: SentPageProps) {
     return () => {
       isCurrent = false;
     };
-  }, [book, page]);
+  }, [book, page, hasAskedAgain]);
 
   // A scanned page has no words.
   const hasWords = text !== null && text.words.length > 0;
+
+  const show = (picture: HTMLImageElement) => {
+    // An empty picture must not cover the words.
+    if (hasWords && isEmptyPicture(picture)) {
+      if (book.pages.kind === 'sent' && !hasAskedAgain) {
+        book.pages.remote.askAgain(page);
+        setHasAskedAgain(true);
+      }
+      return;
+    }
+    setIsShown(true);
+    onDrawn(picture);
+  };
+
   return (
     <>
       {!isShown && hasWords && <DraftPage text={text} width={width} />}
       {!isShown && !hasWords && <span className="page-waiting" />}
       {url && (
         <div className={isShown ? 'picture' : 'picture hidden'}>
-          <img
-            src={url}
-            alt=""
-            draggable={false}
-            onLoad={(event) => {
-              setIsShown(true);
-              onDrawn(event.currentTarget);
-            }}
-          />
+          <img src={url} alt="" draggable={false} onLoad={(event) => show(event.currentTarget)} />
         </div>
       )}
     </>

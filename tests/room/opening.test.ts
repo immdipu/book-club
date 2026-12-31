@@ -137,4 +137,31 @@ describe('opening books', { concurrency: 5 }, () => {
     }
     await room.finish();
   });
+
+  it('never covers the words with an empty picture, and asks for a better one', async () => {
+    const room = await Room.open('ana,minh');
+    const minh = room.of('minh');
+    // The first picture that arrives turns out to be white.
+    await minh.evaluate(async () => {
+      const paper = document.createElement('canvas');
+      paper.getContext('2d')!.fillStyle = 'white';
+      paper.getContext('2d')!.fillRect(0, 0, 300, 150);
+      const white = await new Promise<Blob>((resolve) => paper.toBlob((blob) => resolve(blob!)));
+      const createUrl = URL.createObjectURL;
+      URL.createObjectURL = (blob) => {
+        URL.createObjectURL = createUrl;
+        (window as any).whiteUrl = createUrl(white);
+        return blob && (window as any).whiteUrl;
+      };
+    });
+    await room.openFile('ana', 'two-columns.pdf');
+    await minh.locator(picture).first().waitFor();
+    const { whiteUrl, shownUrl } = await minh.evaluate((picture) => {
+      const { src } = document.querySelector<HTMLImageElement>(picture)!;
+      return { whiteUrl: (window as any).whiteUrl, shownUrl: src };
+    }, picture);
+    assert.ok(whiteUrl);
+    assert.notEqual(shownUrl, whiteUrl);
+    await room.finish();
+  });
 });

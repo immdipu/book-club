@@ -1,7 +1,7 @@
 // The voice that sounds human: Phonon 31M (Apache 2.0), a small model for English only. It runs on this device, so no
 // text of the book is sent anywhere. vite.config.ts copies its code to public/phonon. The model itself is downloaded
 // from Hugging Face once and stays in the browser cache.
-import type { PhononTTS } from 'phonon-tts';
+import type { ModelSpec, PhononTTS } from 'phonon-tts';
 import type { Speaker } from '../room/messages.ts';
 import { readSetting, saveSetting } from '../settings.ts';
 import { changeLook, get, set, showNotice } from '../state.ts';
@@ -23,6 +23,7 @@ export const canUseHumanVoice = () =>
   ((navigator as { deviceMemory?: number }).deviceMemory ?? 4) >= 4;
 
 type Phonon = typeof import('phonon-tts');
+type Hub = { resolveHubModel: (model: string) => Promise<ModelSpec> };
 let phonon: Phonon | null = null;
 let engine: PhononTTS | null = null;
 let loading: Promise<void> | null = null;
@@ -31,6 +32,15 @@ let loading: Promise<void> | null = null;
 // crashed on it.
 const testKey = 'natural-voice-test';
 
+// phonon-tts looks for its files here.
+const openCache = () => caches.open('phonon-tts-v1');
+
+async function isModelKept(): Promise<boolean> {
+  const cache = await openCache().catch(() => null);
+  const requests = (await cache?.keys()) ?? [];
+  return requests.some(({ url }) => url.endsWith('model.q8.gguf'));
+}
+
 /** Checks whether the model is still in the cache from an earlier visit. */
 export async function findHumanVoice() {
   if (!canUseHumanVoice()) return;
@@ -38,10 +48,9 @@ export async function findHumanVoice() {
     saveSetting(testKey, '');
     changeLook({ voice: 'simple' });
   }
-  const cache = await caches.open('phonon-tts-v1').catch(() => null);
-  const requests = (await cache?.keys()) ?? [];
-  const isCached = requests.some(({ url }) => url.endsWith('model.q8.gguf'));
-  if (isCached && get().humanVoice === 'no') set({ humanVoice: 'kept' });
+  // Closing the app during the first sentence is not a crash. After a crash this event never comes.
+  window.addEventListener('pagehide', () => saveSetting(testKey, ''));
+  if ((await isModelKept()) && get().humanVoice === 'no') set({ humanVoice: 'kept' });
 }
 
 export function loadHumanVoice(): Promise<void> {
@@ -50,27 +59,62 @@ export function loadHumanVoice(): Promise<void> {
   return loading;
 }
 
+function showProgress(loaded: number, total: number | null) {
+  // Only the model counts. The other files are small.
+  if (!total || total < 10_000_000) return;
+  const humanVoiceProgress = Math.floor((loaded / total) * 100);
+  if (humanVoiceProgress !== get().humanVoiceProgress) set({ humanVoiceProgress });
+}
+
+/**
+ * Downloads the model straight into the cache. phonon-tts would keep it only after a good start, so an app that is
+ * closed too early, or a start that fails, would mean downloading all of it again.
+ */
+async function keepModel(url: string) {
+  const cache = await openCache();
+  if (await cache.match(url)) return;
+  const response = await fetch(url);
+  if (!response.ok || !response.body) throw new Error('The model could not be downloaded.');
+  const total = Number(response.headers.get('content-length'));
+  let loaded = 0;
+  const countBytes = new TransformStream<Uint8Array<ArrayBuffer>, Uint8Array<ArrayBuffer>>({
+    transform(chunk, controller) {
+      loaded += chunk.length;
+      showProgress(loaded, total);
+      controller.enqueue(chunk);
+    },
+  });
+  await cache.put(url, new Response(response.body.pipeThrough(countBytes)));
+}
+
+const loadModule = (file: string) =>
+  import(/* @vite-ignore */ new URL(`phonon/${file}`, document.baseURI).href);
+
 async function load() {
   set({ humanVoice: 'loading', humanVoiceProgress: 0 });
   try {
-    phonon ??= (await import(
-      /* @vite-ignore */ new URL('phonon/index.js', document.baseURI).href
-    )) as Phonon;
+    phonon ??= (await loadModule('index.js')) as Phonon;
+    const { resolveHubModel } = (await loadModule('hub.js')) as Hub;
+    const model = await resolveHubModel(phonon.DEFAULT_MODEL);
+    // A browser that keeps nothing can still use the voice until the app closes.
+    await keepModel(String(model.weights.q8)).catch(() => {});
+    saveSetting(testKey, '1');
     engine = await phonon.PhononTTS.load({
+      model,
       lang: 'en',
       voices: [],
-      onProgress: ({ loaded, total }) => {
-        // Only the model counts. The other files are small.
-        if (!total || total < 10_000_000) return;
-        const humanVoiceProgress = Math.floor((loaded / total) * 100);
-        if (humanVoiceProgress !== get().humanVoiceProgress) set({ humanVoiceProgress });
-        if (loaded === total) saveSetting(testKey, '1');
-      },
+      onProgress: ({ loaded, total }) => showProgress(loaded, total),
     });
     set({ humanVoice: 'ready' });
   } catch {
-    set({ humanVoice: 'no' });
-    showNotice('The human voice could not be loaded. Check your internet and try again.');
+    if (await isModelKept()) {
+      set({ humanVoice: 'kept' });
+      changeLook({ voice: 'simple' });
+      showNotice('The human voice could not start, so the simple voice reads.');
+    } else {
+      set({ humanVoice: 'no' });
+      showNotice('The human voice could not be loaded. Check your internet and try again.');
+    }
   }
   saveSetting(testKey, '');
 }

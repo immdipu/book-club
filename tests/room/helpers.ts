@@ -66,7 +66,8 @@ export function newContext(options?: BrowserContextOptions) {
 function separateStorage() {
   const open = CacheStorage.prototype.open;
   CacheStorage.prototype.open = function (name) {
-    return open.call(this, `${name}-${window.name}`);
+    // The worker of the voice does not see this change, so the voice keeps its real name.
+    return open.call(this, name.startsWith('phonon') ? name : `${name}-${window.name}`);
   };
 }
 
