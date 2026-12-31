@@ -2,6 +2,19 @@ import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import { isBuilt, Room } from './helpers.ts';
 
+/** Replaces the voice of the browser, and only writes down what it should say. */
+const fakeVoice = () => {
+  const spoken: string[] = ((window as any).spoken = []);
+  let current: SpeechSynthesisUtterance | null = null;
+  speechSynthesis.speak = (speech) => {
+    current = speech;
+    if (speech.text.trim()) spoken.push(speech.text);
+    speech.onstart?.({} as SpeechSynthesisEvent);
+    setTimeout(() => speech.onend?.({} as SpeechSynthesisEvent), 700);
+  };
+  speechSynthesis.cancel = () => current?.onerror?.({} as SpeechSynthesisErrorEvent);
+};
+
 describe('the voice and the word quiz', { concurrency: 5 }, () => {
   it('reads highlighted words aloud until they are let go', async () => {
     const room = await Room.open('ana');
@@ -35,18 +48,6 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
   });
 
   it('reads aloud to everyone, sentence by sentence', async () => {
-    // Replaces the voice of the browser, and only writes down what it should say.
-    const fakeVoice = () => {
-      const spoken: string[] = ((window as any).spoken = []);
-      let current: SpeechSynthesisUtterance | null = null;
-      speechSynthesis.speak = (speech) => {
-        current = speech;
-        if (speech.text.trim()) spoken.push(speech.text);
-        speech.onstart?.({} as SpeechSynthesisEvent);
-        setTimeout(() => speech.onend?.({} as SpeechSynthesisEvent), 700);
-      };
-      speechSynthesis.cancel = () => current?.onerror?.({} as SpeechSynthesisErrorEvent);
-    };
     const room = await Room.open('ana,minh,yusuf', '', undefined, fakeVoice);
     await room.openFreeBook('ana', 'The Happy Prince');
     await room.press('ana', 'ArrowRight');
@@ -78,17 +79,74 @@ describe('the voice and the word quiz', { concurrency: 5 }, () => {
     await room.of('ana').getByRole('button', { name: 'Use the simple voice' }).click();
     await room.of('minh').getByRole('button', { name: 'Tap to hear the book' }).click();
     await waitForWords('ana', 'High above the city');
-    await waitForWords('minh', 'gilded all over');
+    // On a busy computer, the first sentences are over before minh taps.
+    await room.of('minh').waitForFunction(() => (window as any).spoken.length > 0);
+    const [heardByMinh] = await spoken('minh');
+    assert.ok((await spoken('ana')).includes(heardByMinh));
     await room.of('minh').locator('.panel:not([inert]) .spoken').first().waitFor();
     // The voice is silent before a person taps, and after they turn it off.
     assert.deepEqual(await spoken('yusuf'), []);
     await room.of('minh').getByRole('button', { name: 'Turn the voice off' }).click();
+    await room.of('minh').getByRole('button', { name: 'Turn the voice on' }).waitFor();
     const before = (await spoken('minh')).length;
     await room.page.waitForTimeout(1600);
     assert.equal((await spoken('minh')).length, before);
 
     await room.of('ana').getByRole('button', { name: 'Stop listening' }).click();
     await room.of('minh').locator('.spoken').first().waitFor({ state: 'detached' });
+    await room.finish();
+  });
+
+  it('pauses for everyone, and goes on with the same sentence', async () => {
+    const room = await Room.open('ana,minh', '', undefined, fakeVoice);
+    const [ana, minh] = [room.of('ana'), room.of('minh')];
+    const spoken = (frame: typeof ana) => frame.evaluate(() => (window as any).spoken as string[]);
+    const marked = '.panel:not([inert]) .spoken';
+    const pause = async (frame: typeof ana) => {
+      await frame.getByRole('button', { name: 'Pause listening' }).click();
+      for (const other of [ana, minh]) {
+        await other.getByRole('button', { name: 'Continue listening' }).waitFor();
+      }
+    };
+    await room.openFreeBook('ana', 'The Happy Prince');
+    await room.press('ana', 'ArrowRight');
+    await room.waitForPage('minh', 2);
+    await room.giveControl('ana', 0);
+    await ana.getByRole('button', { name: 'Listen together' }).click();
+    await ana.getByRole('button', { name: 'Use the simple voice' }).click();
+    await minh.getByRole('button', { name: 'Tap to hear the book' }).click();
+    await minh.waitForFunction(() => (window as any).spoken.length > 0);
+
+    await pause(ana);
+    const before = { ana: await spoken(ana), minh: await spoken(minh) };
+    await room.page.waitForTimeout(1600);
+    assert.deepEqual({ ana: await spoken(ana), minh: await spoken(minh) }, before);
+    await minh.locator(marked).first().waitFor();
+    await ana.getByRole('button', { name: 'Continue listening' }).click();
+    await ana.waitForFunction((count) => (window as any).spoken.length > count, before.ana.length);
+    assert.equal((await spoken(ana))[before.ana.length], before.ana.at(-1));
+    await minh.waitForFunction(
+      (count) => (window as any).spoken.length > count,
+      before.minh.length,
+    );
+
+    // Someone else with control can pause it too, and then a page turn does not start it again.
+    await pause(minh);
+    const count = (await spoken(ana)).length;
+    const minhCount = (await spoken(minh)).length;
+    await room.press('ana', 'ArrowRight');
+    await room.waitForPage('minh', 3);
+    await room.page.waitForTimeout(1200);
+    assert.equal((await spoken(ana)).length, count);
+    await ana.getByRole('button', { name: 'Continue listening' }).click();
+    await ana.locator(marked).first().waitFor();
+    // Minh paused it, and still hears the first sentence when someone else goes on.
+    await minh.waitForFunction((count) => (window as any).spoken.length > count, minhCount);
+    assert.equal((await spoken(minh))[minhCount], (await spoken(ana))[count]);
+    await minh.getByRole('button', { name: 'Stop listening' }).click();
+    for (const frame of [ana, minh]) {
+      await frame.getByRole('button', { name: 'Listen together' }).waitFor();
+    }
     await room.finish();
   });
 

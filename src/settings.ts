@@ -44,3 +44,17 @@ export async function restoreSettings(): Promise<boolean> {
   }
   return true;
 }
+
+/**
+ * A setting that is '1' while a voice starts and makes its first sentence. If it is still there on the next visit, the
+ * browser crashed on that voice. Call this once, when the app starts.
+ */
+export function hasCrashedOn(testName: string): boolean {
+  const hasCrashed = readSetting(testName) === '1';
+  if (hasCrashed) saveSetting(testName, '');
+  // Closing or leaving the app during the first sentence is not a crash. After a crash these events never come.
+  for (const type of ['pagehide', 'visibilitychange']) {
+    window.addEventListener(type, () => saveSetting(testName, ''));
+  }
+  return hasCrashed;
+}

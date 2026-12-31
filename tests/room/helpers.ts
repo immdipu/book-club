@@ -66,9 +66,22 @@ export function newContext(options?: BrowserContextOptions) {
 function separateStorage() {
   const open = CacheStorage.prototype.open;
   CacheStorage.prototype.open = function (name) {
-    // The worker of the voice does not see this change, so the voice keeps its real name.
-    return open.call(this, name.startsWith('phonon') ? name : `${name}-${window.name}`);
+    // The workers of the voices do not see this change, so the voices keep their real names.
+    const isForWorker = name.startsWith('phonon') || name.startsWith('chatterbox');
+    return open.call(this, isForWorker ? name : `${name}-${window.name}`);
   };
+}
+
+/** Remembers the last taps, for printState(). */
+function rememberTaps() {
+  const taps: string[] = ((window as any).taps = []);
+  const remember = ({ type, target }: Event) => {
+    const element = target as Element;
+    const name = element.closest('button')?.ariaLabel ?? element.className;
+    taps.push(`${Math.round(performance.now())} ${type} ${name}`);
+    taps.splice(0, taps.length - 12);
+  };
+  for (const type of ['pointerdown', 'pointerup', 'click']) addEventListener(type, remember, true);
 }
 
 type SentMessage = { from: string; to: string; type: string; size: number };
@@ -85,6 +98,7 @@ export class Room {
   static async open(people: string, options = '', context?: BrowserContext, script?: () => void) {
     const page = await (context ?? browser).newPage();
     await page.addInitScript(separateStorage);
+    await page.addInitScript(rememberTaps);
     if (script) await page.addInitScript(script);
     // Chrome stops frames that are out of view. Three people fit in a row, also beside the scrollbar that Linux shows,
     // and the fourth one sits in a second row.
@@ -300,12 +314,15 @@ export class Room {
       const state = await frame
         .evaluate(async () => {
           const store = '/src/state.ts';
-          const { me, people, table, others, following, page, sheet, wantsControl } = (
+          const { me, people, table, others, following, page, sheet, wantsControl, ...rest } = (
             await import(store)
           ).get();
+          const { marks, held, fingers, notice, voice, humanVoice } = rest;
           const strip = document.querySelector('.strip');
           const place = strip ? strip.scrollLeft / strip.clientWidth : null;
-          return { me, people, table, others, following, page, place, sheet, wantsControl };
+          const room = { me, people, table, others, following, page, place, sheet, wantsControl };
+          const { taps } = window as any;
+          return { ...room, marks, held, fingers, notice, voice, humanVoice, taps };
         })
         .catch(String);
       console.log(`Unfinished room, ${frame.name()}:`, JSON.stringify(state));

@@ -10,6 +10,7 @@ import { turnTo } from '../room/roomPage.ts';
 import { sendVoice } from '../room/table.ts';
 import { get, type OpenBook, set, showNotice, type State, useApp } from '../state.ts';
 import { isEnglish, languageOf } from '../words/languages.ts';
+import { findChatterbox, loadChatterbox, unloadChatterbox } from './chatterbox.ts';
 import {
   canUseHumanVoice,
   findHumanVoice,
@@ -29,6 +30,11 @@ import {
 
 export const canStartVoice = (state: State) => state.book !== null && hasControl(state);
 
+export const isPaused = ({ voice }: State) => voice?.isPaused === true;
+
+/** Also while the first sentence is on its way, and in a pause. */
+export const isVoiceOn = (state: State) => state.voice !== null || state.isLeadingVoice;
+
 /** The person picked the simple voice, or the human one cannot run on this device. */
 const isSimple = ({ look, humanVoice }: State) =>
   look.voice === 'simple' || humanVoice === 'slow' || !canUseHumanVoice();
@@ -37,9 +43,11 @@ const isSimple = ({ look, humanVoice }: State) =>
 export const needsHumanVoice = (state: State) =>
   !isSimple(state) && (state.humanVoice === 'no' || state.humanVoice === 'loading');
 
-/** From the cache this takes about a second. */
-async function loadCachedVoice() {
-  if (get().humanVoice === 'kept' && get().look.voice !== 'simple') await loadHumanVoice();
+/** From the cache this takes about a second, and a few more for Chatterbox. */
+async function loadCachedVoice(speaker: Speaker | 'simple') {
+  if (get().look.voice === 'simple') return;
+  if (get().humanVoice === 'kept') await loadHumanVoice();
+  if (speaker === 'chatterbox' && get().chatterbox === 'kept') await loadChatterbox();
 }
 
 const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time));
@@ -111,6 +119,7 @@ async function prepareNext(book: OpenBook, text: PageText, voice: Voice) {
 /** Goes up when the voice starts or stops, so a reading that is still running knows that it is over. */
 let round = 0;
 let stoppedAt: { book: OpenBook; voice: Voice } | null = null;
+let pausedAt = 0;
 
 function firstVisibleWord({ words }: PageText): number {
   const panel = document.querySelector('.panel:not([inert])');
@@ -168,10 +177,18 @@ async function readAloud(book: OpenBook, firstPage: number) {
   const thisRound = round;
   const isOver = () => round !== thisRound;
   let isFirst = true;
+  const { voice: lastVoice } = get();
   // After a cover or between chapters, up to two pages without words are skipped. More than that is a scanned book.
-  let emptyPagesLeft = firstPage === 0 ? 2 : 0;
-  set({ isLeadingVoice: true, voiceBy: null });
-  await loadCachedVoice();
+  let emptyPagesLeft = firstPage === 0 || lastVoice ? 2 : 0;
+  // After a pause the button changes at once, although the sentence can need a moment.
+  set({
+    isLeadingVoice: true,
+    voiceBy: null,
+    voice: lastVoice && { ...lastVoice, isPaused: false },
+  });
+  await loadCachedVoice(get().look.voice);
+  // The download was interrupted. Another voice reads until it is done.
+  if (get().look.voice === 'chatterbox' && get().chatterbox === 'no') void loadChatterbox();
 
   while (!isOver()) {
     const { page } = get();
@@ -230,8 +247,35 @@ export function stopVoice() {
   sendVoice(null);
 }
 
-const wantsToHear = ({ voice, isLeadingVoice, following, minimized, isMuted }: State) =>
-  voice !== null && !isLeadingVoice && following && !minimized && !isMuted;
+/** Silent for everyone, and the sentence stays marked. Whoever pauses the voice of another person leads it from then on. */
+export function pauseVoice() {
+  const { voice } = get();
+  if (!voice) return;
+  round += 1;
+  pending = null;
+  pausedAt = performance.now();
+  const pausedVoice = { ...voice, isPaused: true };
+  set({ isLeadingVoice: true, voice: pausedVoice, voiceBy: null });
+  sendVoice(pausedVoice);
+  stopSound();
+}
+
+/** Goes on with the sentence of the pause, or at the top of the screen when the page was turned in the meantime. */
+export function continueVoice() {
+  const { book, voice } = get();
+  if (book && voice) stoppedAt = { book, voice };
+  // The voice would start at the held words instead.
+  set({ held: null });
+  void startVoice();
+}
+
+const wantsToHear = (state: State) =>
+  state.voice !== null &&
+  !isPaused(state) &&
+  !state.isLeadingVoice &&
+  state.following &&
+  !state.minimized &&
+  !state.isMuted;
 
 /** The room hears the human voice, and this device has to download it first. Until then it is silent. */
 export const isMissingVoice = (state: State) =>
@@ -268,10 +312,10 @@ async function sayPending() {
     const { book } = get();
     const text =
       book && (await Promise.race([loadText(book, voice.page), wait(5000).then(() => null)]));
-    if (canHear(get())) await loadCachedVoice();
+    if (canHear(get())) await loadCachedVoice(voice.speaker ?? 'simple');
     if (text) await waitForSound(text, voice);
-    // A newer sentence came in the meantime.
-    if (pending) continue;
+    // A newer sentence or a pause came in the meantime.
+    if (pending || get().voice !== voice) continue;
     isLate = performance.now() - receivedAt > 1500;
     if (!text || !canHear(get())) continue;
     await sayAndPrepareNext(book, text, voice);
@@ -289,6 +333,7 @@ let silenceTimer: ReturnType<typeof setTimeout>;
 
 export function startListening() {
   void findHumanVoice();
+  void findChatterbox();
   set({ isDeviceVoiceLocked: canSpeak() && isAppleTouch() });
   const handleTap = () => {
     // Free4Talk asks apps to stay silent while minimized.
@@ -306,9 +351,16 @@ export function startListening() {
   useApp.subscribe((state, before) => {
     if (!state.book && before.book) {
       unloadHumanVoice();
+      unloadChatterbox();
       set({ isAskingForHumanVoice: false });
     }
     if (state.isLeadingVoice && state.voiceBy !== null) {
+      // The next sentence was already on its way when this person paused the voice.
+      const isTooFast = isPaused(before) && performance.now() - pausedAt < 1000;
+      if (isTooFast && state.voice && !isPaused(state)) {
+        pauseVoice();
+        return;
+      }
       // Someone else with control stopped the voice or started their own.
       round += 1;
       stopSound();
@@ -316,7 +368,8 @@ export function startListening() {
       return;
     }
     if (state.isLeadingVoice) {
-      if (state.minimized || state.book !== before.book || !canStartVoice(state)) stopVoice();
+      const mustBeSilent = state.minimized && !isPaused(state);
+      if (mustBeSilent || state.book !== before.book || !canStartVoice(state)) stopVoice();
       else if (state.page !== before.page) stopSound();
       return;
     }
@@ -324,6 +377,8 @@ export function startListening() {
     if (voice && voiceBy !== null) {
       const isOver = !state.book || !isInRoom(state, voiceBy) || !hasControl(state, voiceBy);
       if (isOver) {
+        // Someone else with control can go on from here.
+        if (state.book) stoppedAt = { book: state.book, voice };
         set({ voice: null, voiceBy: null });
         return;
       }
@@ -332,10 +387,13 @@ export function startListening() {
       pending = null;
       stopSound();
     }
-    const isNewVoice = state.voice !== before.voice;
+    // Whoever has just given up the lead has not heard the sentence of the new leader yet.
+    const isNewVoice = state.voice !== before.voice || before.isLeadingVoice;
     if (isNewVoice) {
       clearTimeout(silenceTimer);
-      if (state.voice) {
+      if (state.voice && !isPaused(state)) {
+        // The room goes on without waiting for this person's download.
+        if (state.isAskingForHumanVoice) set({ isAskingForHumanVoice: false });
         // The app that leads can disappear without sending a stop.
         silenceTimer = setTimeout(() => {
           if (!get().isLeadingVoice) set({ voice: null, voiceBy: null });

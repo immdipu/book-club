@@ -10,10 +10,10 @@ import { WordCard } from '../words/WordCard.tsx';
 import { ContentsSheet } from './ContentsSheet.tsx';
 import { HeldBar } from './HeldBar.tsx';
 import { Hint } from './Hint.tsx';
-import { LookSheet } from './LookSheet.tsx';
 import { Pages, scrollPage, turnBack } from './page/Pages.tsx';
 import { PeopleSheet } from './PeopleSheet.tsx';
 import { Rail } from './Rail.tsx';
+import { SettingsSheet } from './SettingsSheet.tsx';
 import { SizeControl } from './SizeControl.tsx';
 import { TopBar } from './TopBar.tsx';
 import { ControlBar, hasAsker, hasControlBar, SmallControlBar } from './ControlBar.tsx';
@@ -78,7 +78,9 @@ function Tools({ sheet }: { sheet: Sheet }) {
       {/* A sheet that is closing takes no more keys and taps. */}
       <div className={sheet ? undefined : 'leaving'} inert={!sheet}>
         {shown === 'contents' && <ContentsSheet />}
-        {shown === 'look' && <LookSheet />}
+        {(shown === 'look' || shown === 'voices') && (
+          <SettingsSheet isShowingVoices={shown === 'voices'} />
+        )}
         {shown === 'people' && <PeopleSheet />}
       </div>
       <QuizCard />

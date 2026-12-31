@@ -1,12 +1,37 @@
 import assert from 'node:assert/strict';
-import { describe, it } from 'node:test';
+import { createServer } from 'node:http';
+import type { AddressInfo } from 'node:net';
+import { after, before, describe, it } from 'node:test';
 import { Room } from './helpers.ts';
 
 const modelSize = 20_000_000;
-const allowAll = {
-  'access-control-allow-origin': '*',
-  'access-control-expose-headers': '*',
-};
+
+type Download = { parts: number[]; isStuck: boolean };
+const downloads: Download[] = [];
+
+/** Stands in for Hugging Face. Every room has a number, and asks for a model of its own. */
+const modelServer = createServer((request, response) => {
+  const allowAll = {
+    'access-control-allow-origin': '*',
+    'access-control-allow-headers': '*',
+    'access-control-expose-headers': '*',
+  };
+  if (request.method === 'OPTIONS') return response.writeHead(204, allowAll).end();
+  const download = downloads[Number(request.url!.split('/')[1])];
+  const [from, to] = request.headers.range!.match(/\d+/g)!.map(Number);
+  download.parts.push(from / 1_000_000);
+  // A phone that lost its connection gets no answer at all.
+  if (download.isStuck && from > 0) return;
+  const size = Math.min(to + 1, modelSize) - from;
+  const range = `bytes ${from}-${from + size - 1}/${modelSize}`;
+  response.writeHead(206, { ...allowAll, 'content-range': range, 'content-length': size });
+  response.end(Buffer.alloc(size));
+});
+before(() => new Promise<void>((resolve) => modelServer.listen(0, '127.0.0.1', resolve)));
+after(() => {
+  modelServer.closeAllConnections();
+  modelServer.close();
+});
 
 /**
  * Stands in for the human voice. `window.slowness` is how long a second of sound takes to make, in seconds. The sound
@@ -52,12 +77,15 @@ const fakeEngine = `
   }
 `;
 
-/** Writes down which voice speaks, and when. */
+/** Writes down which voice speaks, and when. With `window.isSlowSoon` the device gets slow after its first sentence. */
 const listenIn = () => {
   const heard: { voice: string; at: number }[] = ((window as any).heard = []);
   const play = HTMLMediaElement.prototype.play;
   HTMLMediaElement.prototype.play = function () {
-    if (this.src.startsWith('blob:')) heard.push({ voice: 'human', at: performance.now() });
+    if (this.src.startsWith('blob:')) {
+      heard.push({ voice: 'human', at: performance.now() });
+      if ((window as any).isSlowSoon) (window as any).slowness = 2.5;
+    }
     return play.call(this);
   };
   if (!('speechSynthesis' in window)) return;
@@ -71,29 +99,16 @@ const listenIn = () => {
 
 async function openRoom(people: string, script: () => void = listenIn) {
   const room = await Room.open(people, '', undefined, script);
-  const parts: number[] = [];
-  const state = { parts, isStuck: false };
+  const download: Download = { parts: [], isStuck: false };
+  const { port } = modelServer.address() as AddressInfo;
+  const model = `http://127.0.0.1:${port}/${downloads.push(download) - 1}/model.q8.gguf`;
   const javascript = (body: string) => ({ contentType: 'text/javascript', body });
   await room.page.route('**/phonon/index.js', (route) => route.fulfill(javascript(fakeEngine)));
   await room.page.route('**/phonon/hub.js', (route) =>
     route.fulfill(
-      javascript(
-        `export const resolveHubModel = async () => ({ weights: { q8: 'https://voice.test/model.q8.gguf' } });`,
-      ),
+      javascript(`export const resolveHubModel = async () => ({ weights: { q8: '${model}' } });`),
     ),
   );
-  await room.page.route('https://voice.test/**', (route) => {
-    const [from, to] = route.request().headers().range.match(/\d+/g)!.map(Number);
-    parts.push(from / 1_000_000);
-    // A phone that lost its connection gets no answer at all.
-    if (state.isStuck && from > 0) return;
-    const size = Math.min(to + 1, modelSize) - from;
-    return route.fulfill({
-      status: 206,
-      headers: { ...allowAll, 'content-range': `bytes ${from}-${from + size - 1}/${modelSize}` },
-      body: Buffer.alloc(size),
-    });
-  });
   await room.openFreeBook('ana', 'The Happy Prince');
   await room.press('ana', 'ArrowRight');
   const heard = (id: string) =>
@@ -102,13 +117,89 @@ async function openRoom(people: string, script: () => void = listenIn) {
     room
       .of(id)
       .waitForFunction((voice) => (window as any).heard.some((h: any) => h.voice === voice), voice);
-  return { room, download: state, heard, waitForVoice };
+  return { room, download, heard, waitForVoice };
 }
 
 const button = (room: Room, id: string, name: string | RegExp) =>
   room.of(id).getByRole('button', { name });
 
 describe('listening on phones', { concurrency: 4 }, () => {
+  it('plays a sample of a voice, and reads to everyone in the voice from the list', async () => {
+    const { room, waitForVoice } = await openRoom('ana,minh');
+    await room.waitForPage('minh', 2);
+    await room.page.evaluate(() =>
+      addEventListener('message', ({ data }) => {
+        if (data?.data?.voice) (window as any).speaker = data.data.voice.speaker;
+      }),
+    );
+    await button(room, 'ana', 'Text size and colours').click();
+    await room.settle('ana');
+    await button(room, 'ana', 'More voices').click();
+    await button(room, 'ana', 'Hear Brooklyn').click();
+    await button(room, 'ana', 'Stop Brooklyn').click();
+    await button(room, 'ana', 'Hear Brooklyn').click();
+    // The arrow leads back to the settings in the same sheet, and the sample ends.
+    await button(room, 'ana', 'Voices, back to the settings').click();
+    await button(room, 'ana', 'Hear Brooklyn').waitFor({ state: 'hidden' });
+    await button(room, 'ana', 'More voices').click();
+    await button(room, 'ana', 'Hear Brooklyn').waitFor();
+    await button(room, 'ana', /^Brooklyn/).click();
+    await room
+      .of('ana')
+      .locator('.voice-name[aria-pressed=true]', { hasText: 'Brooklyn' })
+      .waitFor();
+    await room.press('ana', 'Escape');
+    await button(room, 'ana', 'Listen together').click();
+    await waitForVoice('ana', 'human');
+    assert.equal(await room.page.evaluate(() => (window as any).speaker), 'brooklyn');
+    await room.finish();
+  });
+
+  it('gets Chatterbox on a strong computer, and reads with another voice where it cannot run', async () => {
+    const { room, waitForVoice } = await openRoom('ana,minh', () => {
+      const features = new Set(window.name === 'ana' ? ['shader-f16'] : []);
+      const gpu = { requestAdapter: async () => ({ features }) };
+      Object.defineProperty(Navigator.prototype, 'gpu', { get: () => gpu });
+      const heard: { voice: string }[] = ((window as any).heard = []);
+      const play = HTMLMediaElement.prototype.play;
+      HTMLMediaElement.prototype.play = function () {
+        const isSentence = this.src.startsWith('blob:');
+        // The sentences of the fake Chatterbox last exactly half a second.
+        this.onloadedmetadata = () => {
+          if (isSentence) heard.push({ voice: this.duration === 0.5 ? 'Chatterbox' : 'human' });
+        };
+        return play.call(this);
+      };
+    });
+    await room.page.route('https://huggingface.co/ResembleAI/**', (route) =>
+      route.fulfill({ headers: { 'access-control-allow-origin': '*' }, body: 'x' }),
+    );
+    const fakeWorker = `onmessage = ({ data: { type, id } }) => {
+      if (type === 'start') postMessage({ type: 'ready' });
+      if (type === 'say') postMessage({ type: 'sound', id, pcm: new Float32Array(4000), time: 1 });
+    };`;
+    await room.page.route(/chatterbox\.worker/, (route) =>
+      route.fulfill({ contentType: 'text/javascript', body: fakeWorker }),
+    );
+    await room.waitForPage('minh', 2);
+    for (const id of ['minh', 'ana']) {
+      await button(room, id, 'Text size and colours').click();
+      await button(room, id, 'More voices').click();
+      await button(room, id, /^Everly/).waitFor();
+    }
+    assert.equal(await button(room, 'minh', /^Chatterbox/).count(), 0);
+    await room.press('minh', 'Escape');
+    await room.settle('ana');
+    await button(room, 'ana', /^Chatterbox/).click();
+    await room.of('ana').getByText('Chatterbox is ready').waitFor();
+    await room.press('ana', 'Escape');
+    await button(room, 'ana', 'Listen together').click();
+    await waitForVoice('ana', 'Chatterbox');
+    await button(room, 'minh', /Get the voice/).click();
+    await waitForVoice('minh', 'human');
+    await room.finish();
+  });
+
   it('uses the simple voice within seconds on a phone that is too slow, and only there', async () => {
     const { room, heard, waitForVoice } = await openRoom('ana,minh');
     await room.waitForPage('minh', 2);
@@ -116,20 +207,18 @@ describe('listening on phones', { concurrency: 4 }, () => {
     await button(room, 'ana', 'Listen together').click();
     await button(room, 'ana', 'Get the human voice').click();
     await room.of('ana').getByText('This device is too slow').waitFor();
+    // Not from here once the voice speaks: until that arrives, the next sentences could be finished already.
+    await room.of('minh').evaluate(() => ((window as any).isSlowSoon = true));
     await button(room, 'minh', /Get the voice/).click();
     await waitForVoice('ana', 'simple');
-    await waitForVoice('minh', 'human');
     assert.equal((await heard('ana')).at(-1)!.voice, 'simple');
-    assert.ok((await heard('minh')).every(({ voice }) => voice === 'human'));
 
-    // The next listener is slow too, and hears something soon.
-    const start = await room.of('minh').evaluate(() => {
-      (window as any).slowness = 2.5;
-      return performance.now();
-    });
+    // The other one starts with the human voice, gets slow too, and hears the simple one soon.
     await waitForVoice('minh', 'simple');
-    const first = (await heard('minh')).find(({ voice }) => voice === 'simple')!;
-    assert.ok(first.at - start < 15_000, `It took ${Math.round(first.at - start)} ms.`);
+    const [first, ...next] = await heard('minh');
+    assert.equal(first.voice, 'human');
+    const time = next.find(({ voice }) => voice === 'simple')!.at - first.at;
+    assert.ok(time < 15_000, `It took ${Math.round(time)} ms.`);
     await room.finish();
   });
 
@@ -139,6 +228,8 @@ describe('listening on phones', { concurrency: 4 }, () => {
     await button(room, 'ana', 'Listen together').click();
     await button(room, 'ana', 'Get the human voice').click();
     await room.of('ana').getByText('28 of 70 MB').waitFor();
+    // The first part is kept, and the second one is on its way.
+    while (download.parts.length < 2) await room.page.waitForTimeout(50);
     // Free4Talk starts the app again when someone looks at a camera.
     await room.leave('ana');
     await room.join('ana', 'OWNER');

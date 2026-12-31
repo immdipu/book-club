@@ -14,6 +14,7 @@ export function TopBar({ children }: { children: ReactNode }) {
   const title = useApp((state) => state.book?.title);
   const people = useApp((state) => state.people);
   const canClose = useApp(isOwner);
+  const openSheet = useApp((state) => state.sheet);
   const maxFaces = useMedia(narrowFrame) ? 5 : 7;
   // The number of the others takes the place of the last face.
   const faces = people.length > maxFaces ? people.slice(0, maxFaces - 1) : people;
@@ -31,6 +32,7 @@ export function TopBar({ children }: { children: ReactNode }) {
       <button
         className="icon"
         aria-label="Contents and search"
+        aria-expanded={openSheet === 'contents'}
         onClick={() => toggleSheet('contents')}
       >
         <List size={19} aria-hidden="true" />
@@ -38,6 +40,7 @@ export function TopBar({ children }: { children: ReactNode }) {
       <button
         className="icon"
         aria-label="Text size and colours"
+        aria-expanded={openSheet === 'look' || openSheet === 'voices'}
         onClick={() => toggleSheet('look')}
       >
         <span className="aa" aria-hidden="true">
@@ -48,6 +51,7 @@ export function TopBar({ children }: { children: ReactNode }) {
         <button
           className="faces faces-button"
           aria-label="People reading"
+          aria-expanded={openSheet === 'people'}
           onClick={() => toggleSheet('people')}
         >
           {faces.map((person) => (

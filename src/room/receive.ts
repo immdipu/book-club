@@ -5,7 +5,7 @@ import { receiveDeclined } from './control.ts';
 import { sendToRoom } from './free4talk.ts';
 import { giveMarks, receiveFinger, receiveMarks, receiveUnmark } from './highlights.ts';
 import { pickInk } from './ink.ts';
-import { newerPage, type Presence, type QuizNews, type Table } from './messages.ts';
+import { newerPage, type Presence, type QuizNews, type RoomPage, type Table } from './messages.ts';
 import { joinTable } from './opening.ts';
 import { hasControl, isOwner, otherReaders, ownerOf } from './permissions.ts';
 import { readMessage } from './readMessage.ts';
@@ -35,7 +35,11 @@ export function receive(from: string, data: unknown) {
   // All other messages are about the book on the table.
   if (message.book !== table?.book?.id) return;
   // The room can turn the page while the book is still opening here.
-  if (message.type === 'page' && hasControl(get(), from)) return receivePage(message.place);
+  if (message.type === 'page') {
+    if (hasControl(get(), from)) receivePage(message.place);
+    else earlyTurn = { from, place: message.place, at: performance.now() };
+    return;
+  }
   if (!book) return;
   switch (message.type) {
     case 'want':
@@ -63,6 +67,18 @@ export function receive(from: string, data: unknown) {
       // If this device leads the voice, listening.ts sees the new name and stops.
       set({ voice: message.voice, voiceBy: from });
   }
+}
+
+/**
+ * A page turn by someone without control. They may have just got it: the owner's news about that can take longer than
+ * their first page turn.
+ */
+let earlyTurn: { from: string; place: RoomPage; at: number } | null = null;
+
+function useEarlyTurn() {
+  if (!earlyTurn || !hasControl(get(), earlyTurn.from)) return;
+  if (performance.now() - earlyTurn.at < 5000) receivePage(earlyTurn.place);
+  earlyTurn = null;
 }
 
 /** An app says hello when it starts and when it has opened the book. */
@@ -113,6 +129,7 @@ function receiveTable(from: string, arrived: Table) {
   if (from !== ownerOf(get())) return;
   if (table && arrived.version <= table.version) return;
   if (arrived.book?.id !== table?.book?.id) {
+    earlyTurn = null;
     set({ table: arrived, wantsControl: false });
     cancelOpening();
     closeBook();
@@ -131,5 +148,6 @@ function receiveTable(from: string, arrived: Table) {
     );
   }
   followRoom();
+  useEarlyTurn();
   sendPresence();
 }

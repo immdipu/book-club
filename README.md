@@ -14,7 +14,8 @@ everyone sees the same page, on a phone or a laptop.
 - **Share control.** Give control to anyone in the room, and take it back at any time.
 - **Highlight.** With control, everyone sees your highlights. Without it, only you do.
 - **Tap a word** to see what it means, hear it, or translate it.
-- **Listen together.** The app reads the book aloud and marks the sentence it is on.
+- **Listen together.** The app reads the book aloud and marks the sentence it is on. Pause it to talk,
+  and go on with the same sentence.
 - **Word quiz.** A sentence from the book with a missing word. Everyone picks from four answers.
 - **A good reader when you are alone.** Large text, dark mode, search, bookmarks, and it remembers
   your page.
@@ -60,7 +61,8 @@ Free4Talk passes messages between the people in a room, and each device does its
 ### Who can do what
 
 Free4Talk rooms are open to strangers, so only the owner has control at first. The owner is the
-person who opened Book Club in the room. They can give control to others, and others can ask for it.
+person who opened Book Club in the room. They can give control to others, and others can ask for it
+in the bar below the page or in the list of people.
 
 |                                            | View     | Control      | Owner        |
 | ------------------------------------------ | -------- | ------------ | ------------ |
@@ -81,6 +83,15 @@ English books are read by [Phonon](https://huggingface.co/gradium/phonon-31m-en)
 model that runs in the browser. It is a 70 MB download, so the app asks first. The download goes on
 where it stopped when it is interrupted. Other languages, and devices that are too slow or have too
 little memory, use the voice that comes with the device.
+
+The list under **Aa → More voices** has twelve voices of the same model, so one more voice is only a file of
+256 KB. They are not recordings of real people. The samples are in `public/voices`.
+
+The first one in the list, [Chatterbox Turbo](https://huggingface.co/ResembleAI/chatterbox-turbo),
+is a bigger model that can laugh. It is a 470 MB download and runs on the graphics card, so only
+computers that can run it show it: Chrome or Edge, 8 GB of memory, and WebGPU with `shader-f16`.
+Everyone else in the room hears the same sentences in Sterling's voice. The code is in
+`src/voice/chatterbox.ts`, its worker and `chatterboxText.ts`.
 
 ### What is stored, and where
 
@@ -133,6 +144,7 @@ Store and choose **Add New App**. The steps for the public store are in Free4Tal
 - The free books are in the public domain. [Where they come from](scripts/free-books/SOURCES.md)
 - Word meanings: [Wiktionary](https://www.wiktionary.org), CC BY-SA
 - Licences of the libraries and fonts in the app: [licenses.md](book-club/licenses.md)
+- Licences of the voice Chatterbox: [chatterbox-licenses.md](public/voices/chatterbox-licenses.md)
 
 ## License
 

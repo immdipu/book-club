@@ -133,6 +133,7 @@ iframe {
   outline: none;
 }
 /* There is no room for a ring outside these. */
+.menu :focus-visible,
 .held-bar :focus-visible,
 .hint :focus-visible,
 .notice :focus-visible {
@@ -258,6 +259,7 @@ iframe {
 .faces-button {
   height: 44px;
   padding: 0 6px 0 8px;
+  border-radius: 10px;
 }
 /* Everyone in the room, partly on top of each other. The outer ring keeps them apart. */
 .faces-button .avatar {

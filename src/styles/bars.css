@@ -33,7 +33,26 @@
 .top-bar h1:first-child {
   padding-left: 10px;
 }
-.voice-stop {
+@media (max-width: 374px) {
+  .top-bar .icon {
+    width: 40px;
+  }
+}
+/* Next to pause and stop, only half a letter of the title would be left. */
+@media (max-width: 340px) {
+  .top-bar:has(.voice-main) h1 {
+    visibility: hidden;
+  }
+}
+/* The button of the open sheet looks like a selected choice inside it. */
+.top-bar [aria-expanded='true'] {
+  --ground: var(--lift);
+  background: var(--lift);
+  box-shadow:
+    0 0 0 1px rgba(var(--shade), 0.06),
+    0 1px 3px rgba(var(--shade), 0.12);
+}
+.voice-main {
   display: grid;
   place-items: center;
   width: 30px;
@@ -79,6 +98,23 @@
   border-radius: 13px;
   background: var(--panel);
   box-shadow: 0 0 0 1px var(--line);
+  /* A swipe to the side moves the bar, see useSwipeAway.ts. */
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  transition:
+    transform 200ms var(--move),
+    opacity 200ms var(--move);
+}
+.bar-close {
+  margin-left: -8px;
+}
+/* Phones have the swipe. There the button is only for screen readers. */
+@media (hover: none), (pointer: coarse) {
+  .bar-close {
+    position: absolute;
+    clip-path: inset(50%);
+  }
 }
 /* The area to tap grows only downwards, because the words begin right above the bar. */
 .control-bar :is(.primary, .quiet)::after {
@@ -101,7 +137,7 @@
   font-size: 12px;
 }
 /* Two buttons need more space. */
-.control-bar:has(.primary + .icon) {
+.control-bar:has(.icon) {
   min-width: min(100%, 334px);
 }
 @media (max-width: 300px) {

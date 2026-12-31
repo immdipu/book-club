@@ -1,23 +1,35 @@
-import { Headphones, Square, Volume2, VolumeX, X } from 'lucide-react';
+import { Headphones, Pause, Play, Square, Volume2, VolumeX, X } from 'lucide-react';
+import { useEffect } from 'react';
 import { changeLook, get, set, useApp } from '../state.ts';
 import { Dialog } from '../ui/Dialogs.tsx';
 import { loadHumanVoice, voiceMegabytes } from './humanVoice.ts';
-import { canStartVoice, isMissingVoice, needsTap, startVoice, stopVoice } from './listening.ts';
+import {
+  canStartVoice,
+  continueVoice,
+  isMissingVoice,
+  isPaused,
+  isVoiceOn,
+  needsTap,
+  pauseVoice,
+  startVoice,
+  stopVoice,
+} from './listening.ts';
 import { canReadAloud, canSpeak } from './speech.ts';
 
-/** Starts and stops the voice for everyone. People without control only see it while the voice is on, to mute it. */
+/** Starts, pauses and stops the voice for everyone. People without control only see it while the voice is on, to mute it. */
 export function VoiceButton() {
   const canStart = useApp(canStartVoice);
-  const isOn = useApp((state) => state.voice !== null || state.isLeadingVoice);
+  const isOn = useApp(isVoiceOn);
   if (!canReadAloud()) return null;
   if (!canStart) return isOn ? <MuteButton /> : null;
   if (isOn) {
     return (
-      <button className="icon" aria-label="Stop listening" title="Stop" onClick={stopVoice}>
-        <span className="voice-stop">
-          <Square size={12} fill="currentColor" aria-hidden="true" />
-        </span>
-      </button>
+      <>
+        <PauseButton />
+        <button className="icon" aria-label="Stop listening" title="Stop" onClick={stopVoice}>
+          <Square size={16} aria-hidden="true" />
+        </button>
+      </>
     );
   }
   return (
@@ -28,6 +40,26 @@ export function VoiceButton() {
       onClick={() => void startVoice()}
     >
       <Headphones size={19} aria-hidden="true" />
+    </button>
+  );
+}
+
+function PauseButton() {
+  const isInPause = useApp(isPaused);
+  const hasStarted = useApp((state) => state.voice !== null);
+  const label = isInPause ? 'Continue listening' : 'Pause listening';
+  const Sign = isInPause ? Play : Pause;
+  return (
+    <button
+      className="icon"
+      aria-label={label}
+      title={isInPause ? 'Continue' : 'Pause'}
+      disabled={!hasStarted}
+      onClick={isInPause ? continueVoice : pauseVoice}
+    >
+      <span className="voice-main">
+        <Sign size={14} fill="currentColor" aria-hidden="true" />
+      </span>
     </button>
   );
 }
@@ -65,20 +97,27 @@ export function TapToHear() {
   );
 }
 
+const close = () => set({ isAskingForHumanVoice: false });
+
+/** Loads the human voice and starts to read, unless the question was closed in the meantime. */
+async function load() {
+  await loadHumanVoice();
+  if (!get().isAskingForHumanVoice) return;
+  close();
+  if (get().humanVoice === 'ready') void startVoice();
+}
+
 /** Comes up before the first listening. */
 export function VoiceQuestion() {
   const isShown = useApp((state) => state.isAskingForHumanVoice);
   const isLoading = useApp((state) => state.humanVoice === 'loading');
   const progress = useApp((state) => state.humanVoiceProgress);
+  useEffect(() => {
+    // The voice was picked in the settings a moment ago and is still on its way.
+    if (isShown && get().humanVoice === 'loading') void load();
+  }, [isShown]);
   if (!isShown) return null;
 
-  const close = () => set({ isAskingForHumanVoice: false });
-  const load = async () => {
-    await loadHumanVoice();
-    if (!get().isAskingForHumanVoice) return;
-    close();
-    if (get().humanVoice === 'ready') void startVoice();
-  };
   const startSimple = () => {
     close();
     // If the human voice is still loading, it takes over when it is ready.
@@ -129,6 +168,10 @@ export function VoiceOffer() {
   const isLoading = useApp((state) => state.humanVoice === 'loading');
   const isLeading = useApp((state) => state.isLeadingVoice);
   const progress = useApp((state) => state.humanVoiceProgress);
+  const isStarting = useApp(
+    (state) =>
+      state.chatterbox === 'loading' && state.chatterboxProgress === 100 && state.voice === null,
+  );
   const isBusy = useApp(
     (state) =>
       state.sheet !== null ||
@@ -136,7 +179,9 @@ export function VoiceOffer() {
       state.openWord !== null ||
       state.held !== null,
   );
-  if (isBusy || !(isMissing || (isLeading && isLoading))) return null;
+  if (isBusy) return null;
+  if (isLeading && isStarting) return <div className="hint voice-loading">Starting Chatterbox</div>;
+  if (!isMissing && !(isLeading && isLoading)) return null;
 
   if (isLoading) return <div className="hint voice-loading">Getting the voice: {progress}%</div>;
   return (

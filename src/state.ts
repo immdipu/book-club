@@ -53,7 +53,7 @@ export type PasswordQuestion = {
 /** A range of words on one page. */
 export type Place = { page: number; from: number; to: number };
 
-export type Sheet = 'contents' | 'look' | 'people' | null;
+export type Sheet = 'contents' | 'look' | 'voices' | 'people' | null;
 
 export type State = {
   // The room
@@ -97,6 +97,13 @@ export type State = {
   humanVoice: 'no' | 'kept' | 'loading' | 'ready' | 'slow';
   /** Download progress, 0 to 100. */
   humanVoiceProgress: number;
+  /**
+   * The big voice, for strong computers only. 'unfit' means this device cannot run it, and 'stopped' means it was too
+   * slow or failed.
+   */
+  chatterbox: 'unfit' | 'no' | 'kept' | 'loading' | 'ready' | 'stopped';
+  /** Download progress, 0 to 100. */
+  chatterboxProgress: number;
   /** True while the question about downloading the voice is open. */
   isAskingForHumanVoice: boolean;
 
@@ -114,6 +121,8 @@ export type State = {
   // The screen
   look: Look;
   areBarsShown: boolean;
+  /** This person has closed the bar where they can ask for control. The list of people has the button too. */
+  isControlBarClosed: boolean;
   sheet: Sheet;
   /** The words selected with the highlighter. `done` is false while the finger is still down. */
   held: (Place & { done: boolean }) | null;
@@ -173,6 +182,8 @@ export const useApp = create<State>()(() => ({
   isDeviceVoiceLocked: false,
   humanVoice: 'no',
   humanVoiceProgress: 0,
+  chatterbox: 'unfit',
+  chatterboxProgress: 0,
   isAskingForHumanVoice: false,
   quiz: null,
   isLeadingQuiz: false,
@@ -181,6 +192,7 @@ export const useApp = create<State>()(() => ({
   closedQuizId: null,
   look: readLook(),
   areBarsShown: true,
+  isControlBarClosed: false,
   sheet: null,
   held: null,
   found: null,
