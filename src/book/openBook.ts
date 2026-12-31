@@ -1,4 +1,6 @@
-import { Pdf, PdfError } from '../pdf/pdf.ts';
+import type { FoundBook } from '../find/bookList.ts';
+import { getBook } from '../find/getBook.ts';
+import { bookFont, Pdf, PdfError } from '../pdf/pdf.ts';
 import { get, type OpenBook, set, showNotice } from '../state.ts';
 import { freeBookFile, freeBooks } from './freeBooks.ts';
 import { addCover, keepBook, libraryWithout, refreshFromShelf } from './shelf.ts';
@@ -27,7 +29,7 @@ async function load(
   errorMessage: (error: unknown) => string,
 ): Promise<OpenBook | null> {
   if (signal.aborted) return null;
-  set({ opening: title });
+  set({ opening: title, openingNote: '' });
   const opened = open();
   const cancelled = new Promise<null>((resolve) =>
     signal.addEventListener('abort', () => resolve(null)),
@@ -122,16 +124,45 @@ export async function openFree(id: string, signal: AbortSignal): Promise<OpenBoo
     showNotice('This book is newer than your app. Close Book Club and open it again.');
     return null;
   }
-  // The free books are set in this font. Measuring with it gives the exact position of every word.
-  const font = "300 50px 'Literata Variable'";
-  const open = async () =>
-    toOpenBook(await Pdf.open(freeBookFile(id), undefined, font), `free:${id}`, freeBook.title, id);
+  const open = async () => {
+    const pdf = await Pdf.open(freeBookFile(id), undefined, bookFont);
+    return toOpenBook(pdf, `free:${id}`, freeBook.title, id);
+  };
   return load(
     freeBook.title,
     signal,
     open,
     () => 'The book couldn’t load. Check your connection and try again.',
   );
+}
+
+/** Downloads a book that was found with the search, or opens the copy from the last time. */
+export async function openFound(found: FoundBook, signal: AbortSignal): Promise<OpenBook | null> {
+  const key = `found:${found.id}`;
+  const isSaved = get().library.some((book) => book.key === key);
+  if (isSaved && (await readFile(key).catch(() => null))) return openSaved(key, signal);
+
+  let file: Blob | null = null;
+  let url = '';
+  const showProgress = (done: number, total: number) => {
+    const toMegabytes = (bytes: number) => Math.round(bytes / 1e6);
+    if (signal.aborted || total < 2e6) return;
+    set({ openingNote: `${toMegabytes(done)} of ${toMegabytes(total)} MB` });
+  };
+  const open = async () => {
+    file = await getBook(found, signal, showProgress);
+    url = URL.createObjectURL(file);
+    return toOpenBook(await Pdf.open(url), key, found.title, null);
+  };
+  const book = await load(
+    found.title,
+    signal,
+    open,
+    () => 'This book couldn’t be downloaded. Check your connection, or try another one.',
+  );
+  if (url) setTimeout(() => URL.revokeObjectURL(url), 60_000);
+  if (book && file) void keepBook(book, file);
+  return book;
 }
 
 export async function openSaved(key: string, signal: AbortSignal): Promise<OpenBook | null> {
@@ -142,7 +173,8 @@ export async function openSaved(key: string, signal: AbortSignal): Promise<OpenB
   const open = async () => {
     const file = await readFile(key);
     if (!file) {
-      showNotice('Your browser has cleared this book. Please open the PDF again.');
+      const nextStep = key.startsWith('found:') ? 'search for it' : 'open the PDF';
+      showNotice(`Your browser has cleared this book. Please ${nextStep} again.`);
       set({ library: libraryWithout(key) });
       await removeBook(key);
       return null;

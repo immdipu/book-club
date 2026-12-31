@@ -41,6 +41,7 @@ export function Dialog({
 /** The room can open a book at any time, so this never takes the focus away from the chat. */
 export function OpeningCover() {
   const opening = useApp((state) => state.opening);
+  const note = useApp((state) => state.openingNote);
   useEffect(() => {
     if (!opening) return;
     const onKeyDown = (event: KeyboardEvent) => {
@@ -54,7 +55,10 @@ export function OpeningCover() {
   return (
     <div className="opening" role="status">
       <span className="opening-line" />
-      <p>Opening {opening}</p>
+      <p>
+        Opening {opening}
+        {note && <span className="opening-note">{note}</span>}
+      </p>
       <button className="quiet" onClick={cancelOpening}>
         Cancel
       </button>

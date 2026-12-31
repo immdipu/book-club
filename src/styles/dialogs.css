@@ -127,6 +127,16 @@
   text-align: center;
   animation: appear 200ms ease-out 180ms both;
 }
+.opening p {
+  max-width: 40ch;
+  text-wrap: balance;
+}
+.opening-note {
+  display: block;
+  margin-top: 4px;
+  color: var(--soft);
+  font-variant-numeric: tabular-nums;
+}
 .opening-line {
   width: 96px;
   height: 2px;

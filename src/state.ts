@@ -71,6 +71,8 @@ export type State = {
   // The open book
   book: OpenBook | null;
   opening: string | null;
+  /** How much of a large book has been downloaded. */
+  openingNote: string;
   /** The page saved before joining the others. Kept while they read an earlier page. */
   ownPlace: number;
   page: number;
@@ -120,6 +122,8 @@ export type State = {
 
   // The screen
   look: Look;
+  /** What this person has typed to find a book. It is still there when they come back from one. */
+  bookQuery: string;
   areBarsShown: boolean;
   /** This person has closed the bar where they can ask for control. The list of people has the button too. */
   isControlBarClosed: boolean;
@@ -166,6 +170,7 @@ export const useApp = create<State>()(() => ({
   wantsControl: false,
   book: null,
   opening: null,
+  openingNote: '',
   ownPlace: 0,
   page: 0,
   following: true,
@@ -191,6 +196,7 @@ export const useApp = create<State>()(() => ({
   missed: [],
   closedQuizId: null,
   look: readLook(),
+  bookQuery: '',
   areBarsShown: true,
   isControlBarClosed: false,
   sheet: null,

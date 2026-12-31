@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict';
+import { it } from 'node:test';
+import { BookList, distance, fold } from '../../src/find/bookList.ts';
+
+const rows = [
+  '1342\tPride and Prejudice\tJane Austen\t\tl',
+  '84\tFrankenstein; or, The modern Prometheus\tMary Wollstonecraft Shelley\t\twx',
+  '1661\tThe Adventures of Sherlock Holmes\tArthur Conan Doyle\t\t+ey',
+  '158\tEmma\tJane Austen\t\tl',
+  '135\tLes Misérables\tVictor Hugo\t\t!',
+  '17489\tLes misérables Tome I: Fantine\tVictor Hugo\tfr\t+',
+  '27\tLife of Jane Austen\tGoldwin Smith\t\tb',
+  'openstax/psychology\tPsychology\tOpenStax\t\tB\t48\thttps://example.com/psychology.pdf\t',
+];
+const list = new BookList();
+list.add(rows.join('\n'), 0);
+const titles = (query: string) => list.search(query).map((book) => book.title);
+
+it('finds books by title, writer and kind', () => {
+  assert.deepEqual(titles('jane austen'), ['Pride and Prejudice', 'Emma', 'Life of Jane Austen']);
+  assert.equal(titles('the adventures of sher')[0], 'The Adventures of Sherlock Holmes');
+  assert.equal(titles('austen emma')[0], 'Emma');
+  assert.deepEqual(titles('horror'), ['Frankenstein; or, The modern Prometheus']);
+  assert.deepEqual(titles('harry potter'), []);
+  assert.deepEqual(titles('  '), []);
+});
+
+it('does not mind accents, capitals and typos', () => {
+  assert.equal(titles('LES MISERABLES')[0], 'Les Misérables');
+  assert.equal(titles('sherlok holms')[0], 'The Adventures of Sherlock Holmes');
+  assert.equal(titles('frankenstien')[0], 'Frankenstein; or, The modern Prometheus');
+  assert.equal(fold('L’Été\tŒuvres & Straße'), 'lete\toeuvres strasse');
+  assert.equal(distance('holms', 'holmes', 2), 1);
+  assert.equal(distance('cat', 'elephant', 2), 3);
+});
+
+it('reads what is known about a book', () => {
+  const [french] = list.search('fantine');
+  assert.deepEqual(
+    [french.id, french.language, french.isEasy, french.isFreeInUsaOnly, french.pdf],
+    ['gutenberg/17489', 'fr', true, false, undefined],
+  );
+  assert.equal(list.search('les miserables')[0].isFreeInUsaOnly, true);
+  const [textbook] = list.search('psychology');
+  assert.equal(textbook.id, 'openstax/psychology');
+  assert.equal(textbook.pdf?.megabytes, 48);
+});

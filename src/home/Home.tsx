@@ -10,11 +10,13 @@ import { joinTable, startReading } from '../room/opening.ts';
 import { isOwner, ownerOf } from '../room/permissions.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf, Name } from '../ui/Profile.tsx';
+import { FoundBooks, SearchField } from './FindBooks.tsx';
 
 export function Home() {
   const people = useApp((state) => state.people);
   const ink = useApp((state) => state.ink);
   const canOpen = useApp(isOwner);
+  const isSearching = useApp((state) => state.bookQuery.trim() !== '') && canOpen;
   // Free4Talk says who this is a moment after the app has started.
   const isKnown = useApp((state) => state.me !== null) || !isInsideRoom;
 
@@ -26,8 +28,11 @@ export function Home() {
     return () => clearTimeout(timer);
   }, [isAlone]);
 
+  let className = 'home';
+  if (!canOpen) className += ' guest';
+  if (isSearching) className += ' searching';
   return (
-    <main className={canOpen ? 'home' : 'home guest'} style={{ ['--mine' as string]: inkOf(ink) }}>
+    <main className={className} style={{ ['--mine' as string]: inkOf(ink) }}>
       <section className="home-start">
         <div className="home-top">
           <span className="wordmark">Book Club</span>
@@ -93,12 +98,23 @@ function Waiting() {
 }
 
 function Shelves() {
-  const library = useApp((state) => state.library);
+  const isSearching = useApp((state) => state.bookQuery.trim() !== '');
   const canKeepBooks = useApp((state) => state.canKeepBooks);
   // The free books would jump down under the finger when "Your books" appears above them.
   if (canKeepBooks === null) return null;
   return (
     <div className="shelves">
+      <SearchField />
+      {isSearching ? <FoundBooks /> : <OwnAndFreeBooks />}
+    </div>
+  );
+}
+
+function OwnAndFreeBooks() {
+  const library = useApp((state) => state.library);
+  const canKeepBooks = useApp((state) => state.canKeepBooks);
+  return (
+    <>
       {library.length > 0 && (
         <Shelf
           title="Your books"
@@ -126,7 +142,7 @@ function Shelves() {
           </button>
         ))}
       </Shelf>
-    </div>
+    </>
   );
 }
 

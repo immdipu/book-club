@@ -55,7 +55,10 @@ export async function joinTable(): Promise<void> {
   if (!shared || signal.aborted) return;
 
   let book: OpenBook | null = null;
-  const isSaved = library.some(({ key }) => key === shared.key);
+  // The same downloaded book may have been set on other pages by another version of the app.
+  const isSaved = library.some(
+    ({ key, pageCount }) => key === shared.key && pageCount === shared.pageCount,
+  );
   if (shared.free) book = await openFree(shared.free, signal);
   else if (isSaved) book = await openSaved(shared.key, signal);
   if (signal.aborted) {
