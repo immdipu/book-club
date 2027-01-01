@@ -181,8 +181,8 @@
   .book {
     width: 92px;
   }
-  .cover {
-    height: 141px;
+  .shelves {
+    --cover: 141px;
   }
 }
 

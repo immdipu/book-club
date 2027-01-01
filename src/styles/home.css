@@ -374,6 +374,10 @@
   padding: 14px 20px 6px;
 }
 
+/* The height of a cover on a shelf. */
+.shelves {
+  --cover: 190px;
+}
 .book-slot {
   position: relative;
   flex: none;
@@ -397,7 +401,7 @@
 .cover {
   display: block;
   position: relative;
-  height: 190px;
+  height: var(--cover);
   overflow: hidden;
   border-radius: 3px 7px 7px 3px;
   background: var(--paper);
@@ -495,21 +499,42 @@
   font-size: 14px;
 }
 
+.book-star,
 .book-remove {
   position: absolute;
-  top: -20px;
-  right: -20px;
   width: 44px;
   height: 44px;
   display: grid;
   place-items: center;
 }
+/* In the lower corner of the cover. */
+.book-star {
+  top: calc(var(--cover) - 44px);
+  right: 0;
+}
+.book-remove {
+  top: -20px;
+  right: -20px;
+}
+.book-star svg,
 .book-remove svg {
   box-sizing: content-box;
   padding: 5px;
   border-radius: 50%;
   background: var(--text);
   color: var(--panel);
+}
+/* It lies on a cover, so it looks the same on light and dark paper. */
+.book-star svg {
+  background: #14202b;
+  color: #fff;
+}
+.book-star[aria-pressed='false'] svg {
+  background: rgba(20, 32, 43, 0.5);
+}
+.book-star[aria-pressed='true'] svg {
+  color: var(--ink-0);
+  fill: var(--ink-0);
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -525,12 +550,14 @@
   .found-book:hover {
     background: var(--fill);
   }
+  .book-star,
   .book-remove {
     opacity: 0;
     transition: opacity 120ms;
   }
-  .book-slot:hover .book-remove,
-  .book-remove:focus-visible {
+  .book-slot:hover button,
+  .book-slot button:focus-visible,
+  .book-star[aria-pressed='true'] {
     opacity: 1;
   }
 }
@@ -592,6 +619,45 @@
   animation: none;
   /* Without the shadow that hides the books above it. */
   clip-path: inset(-2px round 16px);
+}
+/* A book gets a star, or loses it: it glides to its new shelf, and the other shelves make place. */
+.home:has(.moving) .shelves {
+  view-transition-name: none;
+}
+.home:has(.moving) .shelf.favorites {
+  view-transition-name: favorites;
+}
+.home:has(.moving) .shelf.own {
+  view-transition-name: own-books;
+}
+.home:has(.moving) .shelf.free {
+  view-transition-name: free-books;
+}
+.book-slot.moving {
+  view-transition-name: moving-book;
+}
+::view-transition-group(moving-book) {
+  z-index: 1;
+}
+:root:has(.moving)::view-transition-image-pair(*) {
+  isolation: isolate;
+}
+/* Added up, the old and the new picture are never pale. */
+:root:has(.moving)::view-transition-old(*) {
+  animation: 200ms linear both fade-out;
+  mix-blend-mode: plus-lighter;
+}
+:root:has(.moving)::view-transition-new(*) {
+  animation: 200ms linear both appear;
+  mix-blend-mode: plus-lighter;
+}
+:root:has(.moving)::view-transition-group(find) {
+  z-index: 2;
+}
+/* With its shadow, because books may be above it. */
+:root:has(.moving)::view-transition-new(find) {
+  animation: none;
+  clip-path: none;
 }
 /* The books of another kind. */
 .browse > .book-grid,

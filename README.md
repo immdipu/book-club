@@ -19,6 +19,7 @@ everyone sees the same page, on a phone or a laptop.
 - **Listen together.** The app reads the book aloud and marks the sentence it is on. Pause it to talk,
   and go on with the same sentence.
 - **Word quiz.** A sentence from the book with a missing word. Everyone picks from four answers.
+- **Keep your favorites.** A book with a star stays on your shelf. Of the others, the last 20 stay.
 - **A good reader when you are alone.** Large text, dark mode, search, bookmarks, and it remembers
   your page.
 

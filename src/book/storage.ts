@@ -21,6 +21,10 @@ export type SavedBook = {
   visit?: string;
   words: SavedWord[];
   zoom?: number;
+  /** Has a star. It stays on the shelf until the person removes it. */
+  isFavorite?: boolean;
+  /** No longer on the shelf, and without its file. The page and the highlights are still known. */
+  isAway?: boolean;
   /** Removed from the shelf. The files are deleted a little later, so there is time to undo. */
   isRemoved?: boolean;
 };
@@ -46,7 +50,7 @@ export async function listBooks(): Promise<SavedBook[]> {
   for (const book of books) {
     if (book.isRemoved) void removeBook(book.key);
   }
-  return newestFirst(books.filter((book) => !book.isRemoved));
+  return newestFirst(books.filter((book) => !book.isRemoved && !book.isAway));
 }
 
 export async function readBook(key: string): Promise<SavedBook | null> {
@@ -73,6 +77,14 @@ export async function readFile(key: string): Promise<Blob | null> {
 export async function removeBook(key: string): Promise<void> {
   const store = await openStore();
   await store.delete(bookAddress(key));
+  await store.delete(fileAddress(key));
+}
+
+/** Deletes the large part of a book. When it is opened again, it goes on at the same page, with its highlights. */
+export async function putAway(key: string): Promise<void> {
+  const book = await readBook(key);
+  if (book) await saveBook({ ...book, isAway: true, cover: '' });
+  const store = await openStore();
   await store.delete(fileAddress(key));
 }
 

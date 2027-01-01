@@ -4,7 +4,7 @@ import { bookFont, Pdf, PdfError } from '../pdf/pdf.ts';
 import { get, type OpenBook, set, showNotice } from '../state.ts';
 import { freeBookFile, freeBooks } from './freeBooks.ts';
 import { addCover, keepBook, libraryWithout, refreshFromShelf } from './shelf.ts';
-import { readFile, removeBook } from './storage.ts';
+import { putAway, readFile } from './storage.ts';
 
 let attempt = new AbortController();
 
@@ -177,7 +177,7 @@ export async function openSaved(key: string, signal: AbortSignal): Promise<OpenB
       const nextStep = key.startsWith('found:') ? 'search for it' : 'open the PDF';
       showNotice(`Your browser has cleared this book. Please ${nextStep} again.`);
       set({ library: libraryWithout(key) });
-      await removeBook(key);
+      await putAway(key);
       return null;
     }
     url = URL.createObjectURL(file);

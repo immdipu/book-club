@@ -1,6 +1,5 @@
 import { ArrowLeft, Search, X } from 'lucide-react';
 import { useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { flushSync } from 'react-dom';
 import { openFound } from '../book/openBook.ts';
 import {
   browseBooks,
@@ -12,42 +11,21 @@ import {
 import { coverOf, openBookDrawing } from '../find/covers.ts';
 import { startReading } from '../room/opening.ts';
 import { set, useApp } from '../state.ts';
-
-/** The browser draws the way from the old screen to the new one, as home.css says. An old browser just shows the new one. */
-function smoothly(change: () => void) {
-  if (!document.startViewTransition) {
-    change();
-    return;
-  }
-  const transition = document.startViewTransition(() => flushSync(change));
-  // It fails when something interrupts the movement. The new screen is there anyway.
-  transition.ready.catch(() => {});
-
-  // While it moves, the browser gives every tap to the whole page. So a tap ends the movement.
-  const end = () => transition.skipTransition();
-  // And the second click of a double click does not take the cursor out of the field.
-  const keepCursor = (event: Event) => event.preventDefault();
-  window.addEventListener('pointerdown', end);
-  window.addEventListener('mousedown', keepCursor);
-  void transition.finished.finally(() => {
-    window.removeEventListener('pointerdown', end);
-    window.removeEventListener('mousedown', keepCursor);
-  });
-}
+import { smoothly } from '../ui/smoothly.ts';
 
 export function SearchField() {
   const query = useApp((state) => state.bookQuery);
   const topic = useApp((state) => state.topic);
   const input = useRef<HTMLInputElement>(null);
   const open = () => {
-    if (topic === null) smoothly(() => set({ topic: '' }));
+    if (topic === null) void smoothly(() => set({ topic: '' }));
   };
   const close = () => {
     input.current?.blur();
     if (topic === null) return;
     // Or the books that were above the field would move through it.
     input.current?.closest('.home')?.scrollTo(0, 0);
-    smoothly(() => set({ bookQuery: '', topic: null }));
+    void smoothly(() => set({ bookQuery: '', topic: null }));
   };
   const clear = () => {
     set({ bookQuery: '' });
