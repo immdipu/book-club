@@ -298,6 +298,7 @@ lets-read/84398177-4f07-46a3-8ee7-411bd9f4c8d1	Where Is Bonta?	Let’s Read		+A	
 47099	Chambers's Journal of Popular Literature, Science, and Art, No. 696				
 40568	Ruhtinas Serebrjani: Kertomus Iivana Julman ajoilta	Aleksey Konstantinovich Tolstoy	fi	h	
 14435	Iivana eli suomalainen venäläisen puhemiehenä	Maiju Lassila	fi	u	
+5282	The Tales and Novels, v9: Belphegor and Others	Jean de La Fontaine		uy	
 50447	Un tel de l'armée française	Gabriel Tristan Franconi	fr	h	
 60924	Paris tel qu'il est	Jules Noriac	fr	u	
 60891	Le monde tel qu'il sera	Émile Souvestre	fr	x	

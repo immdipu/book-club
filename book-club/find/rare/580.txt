@@ -493,6 +493,7 @@ lets-read/31f7ec5a-9def-4a3f-b3df-e48b96395507	Chicken and Millipede	Let’s Rea
 23153	The Big Bounce	Walter S. Tevis		+!x	
 35001	Friction, Lubrication and the Lubricants in Horology	W. T. Lewis		s	
 67859	American Horological Journal, Vol. I, No. 1, July 1869: Devoted to Pratical Horology			s	
+63825	The National Geographic Magazine, Vol. III., PP. 205-261, I-XXXV, PL. 21, February 19, 1892			ht	
 17817	Scientific American Supplement, No. 312, December 24, 1881				4
 62043	Zurk	Richard O. Lewis		+x	
 48090	Begegnisse eines jungen Thierquälers oder »Der Gerechte erbarmt sich auch seines Thieres.«	J. Alois Meier	de	c	

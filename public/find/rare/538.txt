@@ -309,19 +309,14 @@ lets-read/bbfd86fb-5290-476b-b4c0-81ea18d27080	Sniffles the Crocodile and Punch 
 9962	Punchinello, Volume 1, No. 08, May 21, 1870			u	
 10091	Punchinello, Volume 2, No. 31, October 29, 1870			u	
 10092	Punchinello, Volume 2, No. 30, October 22, 1870			u	
-10106	Punchinello, Volume 2, No. 34, November 19, 1870			u	
 9953	Punchinello, Volume 1, No. 20, August 13, 1870			u	3
 10035	Punchinello, Volume 2, No. 27, October 1, 1870			u	
 9877	Punchinello, Volume 1, No. 16, July 16, 1870			deu	3
 9885	Punchinello, Volume 1, No. 17, July 23, 1870			eu	3
 9549	Punchinello, Volume 1, No. 03, April 16, 1870			u	
-10934	Punchinello, Volume 2, No. 39, December 24, 1870.			u	
-10144	Punchinello, Volume 2, No. 35, November 26, 1870			du	
 10104	Punchinello, Volume 2, No. 32, November 5, 1870			du	
 9545	Punchinello, Volume 1, No. 11, June 11, 1870			u	3
 9898	Punchinello, Volume 1, No. 04, April 23, 1870			u	
-10292	Punchinello, Volume 2, No. 36, December 3, 1870			du	
-10933	Punchinello, Volume 2, No. 38, December 17, 1870.			du	
 9797	Punchinello, Volume 1, No. 15, July 9, 1870			du	2
 9658	Punchinello, Volume 1, No. 13, June 25, 1870			eu	3
 78651	The hen-punchers of Piperock	W. C. Tuttle		!	
@@ -632,12 +627,204 @@ lets-read/e7915484-9823-44f1-b5be-83ec4453fc13	Didi and the Colorful Treasure	Le
 64695	Moon of Treason	Robert Emmett McDowell		+!x	
 36785	Treading the narrow way	Robert Emmett Barrett		br	
 78625	The history & traditions of the Moorfields Eye Hospital: One hundred years of ophthalmic discovery &…	E. Treacher Collins			4
+25759	Lives of the Most Eminent Painters Sculptors and Architects, Vol. 02 (of 10)	Giorgio Vasari		bhj	7
+65865	The art of music, Vol. 02 (of 14): Classicism and Romanticism			!hj	3
+57143	History of Greece, Volume 02 (of 12)	George Grote		fhv	
+25103	Historic Tales: The Romance of Reality. Vol. 02 (of 15), American (2)	Charles Morris		hz	
+5219	The Satyricon — Volume 02: Dinner of Trimalchio	Petronius Arbiter			
+71891	The Cambridge natural history, Vol. 02 (of 10)	Frank E. Beddard and others		ns	46
+6585	The Works of Lucian of Samosata — Volume 02	Lucian		fqv	
+30527	The Works of Robert Louis Stevenson - Swanston Edition, Vol. 02	Robert Louis Stevenson		t	
+10643	The World's Greatest Books — Volume 02 — Fiction				
+56213	Nazi conspiracy and aggression, Volume 02 (of 11)	United States. Office of Chief of Counsel for the Prosecution of Axis Criminality		hz	
+34445	Œuvres de P. Corneille, Tome 02	Pierre Corneille	fr	+d	
+12788	Library of the World's Best Literature, Ancient and Modern — Volume 02				
+13280	The Philippine Islands, 1493-1803 — Volume 02 of 55			h	
+7466	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 02	Richard Hakluyt		ht	
+10803	A General History and Collection of Voyages and Travels — Volume 02	Robert Kerr		ht	
+44002	Warren Commission (02 of 26): Hearings Vol. II (of 15)	United States. Warren Commission		+h	
+35622	A Philosophical Dictionary, Volume 02	Voltaire		q	
+3582	Essays of Michel de Montaigne — Volume 02	Michel de Montaigne		q	
+43851	La Comédie humaine - Volume 02	Honoré de Balzac	fr		2
+11366	The German Classics of the Nineteenth and Twentieth Centuries, Volume 02				
+46140	Myths of the Iroquois. (1883 N 02 / 1880-1881 (pages 47-116))	Erminnie A. Smith		fv	
+5305	Travels in the Interior of Africa — Volume 02	Mungo Park		aht	
+11708	Abraham Lincoln, a History — Volume 02	John G. Nicolay and John Hay		hz	
+3078	Original Short Stories — Volume 02	Guy de Maupassant		y	
+59837	The book review digest, volume 02, 1906				
+52177	The historians' history of the world in twenty-five volumes, volume 02: Israel, India, Persia, Phoenicia…			h	6
+6387	The Lives of the Twelve Caesars, Volume 02: Augustus	Suetonius		bh	
+6749	Voyages of Samuel De Champlain — Volume 02	Samuel de Champlain		ht	
+10114	The Great Events by Famous Historians, Volume 02			h	
+46448	Cyclopedia of Commerce, Accountancy, Business Administration, v. 02 (of 10)	American School of Correspondence		i	5
+50356	Chroniques de J. Froissart, tome 02/13: 1340-1342 (Depuis les préliminaires du siége de Tournay jusqu'au…	Jean Froissart	fr	hz	
+40068	The Catholic World, Vol. 02, October, 1865 to March, 1866			hr	
+13778	Little Journeys to the Homes of the Great - Volume 02	Elbert Hubbard		b	
+42633	The Strand Magazine, Vol. 01, Issue 02, February 1891			y	25
+45473	Charles Sumner: his complete works, volume 02 (of 20)	Charles Sumner		h	
+3902	The Confessions of Jean Jacques Rousseau — Volume 02	Jean-Jacques Rousseau		bq	
+47208	Publications of the Mississippi Historical Society, Volume 02 (of 14), 1899	Mississippi Historical Society		h	
+61301	The Works of Thomas Hood; Vol. 02 (of 11)	Thomas Hood		ou	22
+11763	The American Missionary — Volume 42, No. 02, February, 1888			hr	
+45602	Buffon's Natural History, Volume 02 (of 10)	Georges Louis Leclerc Buffon		ns	
+6919	Darwiniana : Essays — Volume 02	Thomas Henry Huxley		s	
+73906	The English works of Thomas Hobbes of Malmesbury, Volume 02 (of 11)	Thomas Hobbes		q	
+10478	Beacon Lights of History, Volume 02: Jewish Heroes and Prophets	John Lord		bh	
+5783	A Tramp Abroad — Volume 02	Mark Twain		tu	
+45312	Œuvres complètes de Guy de Maupassant - volume 02	Guy de Maupassant	fr	o	
+8780	The Divine Comedy by Dante, Illustrated, Hell, Volume 02	Dante Alighieri		+o	
+8720	Tales and Novels — Volume 02	Maria Edgeworth			
+7902	American Historical and Literary Curiosities, Part 02	J. Jay Smith and John F. Watson		h	2
+5185	Kalevala : the Epic Poem of Finland — Volume 02			fov	
+6047	Works of John Bunyan — Volume 02	John Bunyan		r	
+2102	History of Friedrich II of Prussia — Volume 02	Thomas Carlyle		h	
+6849	The Prince of India; Or, Why Constantinople Fell — Volume 02	Lew Wallace		hz	
+52566	The Diplomatic Correspondence of the American Revolution, Vol. 02			h	
+28080	Œuvres complètes de lord Byron, Tome 02	George Gordon Byron Byron	fr	o	
+38802	The Works of Robert G. Ingersoll, Vol. 02 (of 12)	Robert Green Ingersoll		qr	
+51381	La Comédie humaine - Volume 06. Scènes de la vie de Province - Tome 02	Honoré de Balzac	fr		3
+45604	The Lives of the Saints, Volume 02 (of 16): February	S. Baring-Gould		bfhrv	2
+5904	The History of Don Quixote, Volume 1, Part 02	Miguel de Cervantes Saavedra			
+25958	The American Missionary — Volume 52, No. 02, June, 1898			hr	
+53065	The American Missionary — Volume 32, No. 02, February, 1878			hr	
+48846	Hawkins Electrical Guide v. 02 (of 10)	N. Hawkins			5
+66186	The collected works of Henrik Ibsen, Vol. 02 (of 11)	Henrik Ibsen		+dfv	
+10626	The Atlantic Monthly, Volume 02, No. 10, August, 1858			ho	
+27945	Het Leven der Dieren: Deel 2, Hoofdstuk 02: De Papegaaien; Hoofdstuk 03: De Duifvogels	Alfred Edmund Brehm	nl	ns	3
+47829	The American Missionary — Volume 33, No. 02, February, 1879			hr	
+16060	The American Missionary — Volume 45, No. 02, February, 1891			hr	
+45216	Storia della decadenza e rovina dell'impero romano, volume 02	Edward Gibbon	it	h	
+16748	Holinshed's Chronicles, vol. 2 of 6, slice 02 of 12: England, 1087-1100, William II	Raphael Holinshed		h	
+17531	The Botanical Magazine, Vol. 02	William Curtis		ns	3
+26794	The American Missionary — Volume 49, No. 02, February, 1895			hr	
+6760	The Adventures of Ferdinand Count Fathom — Volume 02	T. Smollett		w	
+7775	Memoirs of the Life of the Rt. Hon. Richard Brinsley Sheridan — Volume 02	Thomas Moore		bh	
+2952	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 02: a Cleric in Naples	Giacomo Casanova		bh	
+3552	Memoirs of Napoleon Bonaparte — Volume 02	Louis Antoine Fauvelet de Bourrienne		bh	
+10138	The Atlantic Monthly, Volume 01, No. 02, December, 1857			hj	
+4118	Diary of Samuel Pepys — Volume 02: January 1659-1660	Samuel Pepys		bh	
+15231	The American Missionary — Volume 44, No. 02, February, 1890			hr	
+12166	The works of John Dryden, now first collected in eighteen volumes. Volume 02	John Dryden		d	
+54636	The American Missionary — Volume 34, No. 02, February, 1880			hr	
+7024	Rob Roy — Volume 02	Walter Scott		h	
+63452	The works of the Rev. John Wesley, Vol. 02 (of 32)	John Wesley		r	
+59256	The collected works of William Hazlitt, Vol. 02 (of 12)	William Hazlitt		b	
+48741	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 02 (1820)			n	
+7822	The Attaché; or, Sam Slick in England — Volume 02	Thomas Chandler Haliburton		+u	
+3569	Recollections of the Private Life of Napoleon — Volume 02	Louis Constant Wairy		bh	
+47468	Variétés Historiques et Littéraires (02/10)		fr	h	
+69992	The botanist's repository for new and rare plants; vol. 01 & 02 [of 10]	Henry Cranke Andrews		ns	37
+63363	Storia degli Italiani, vol. 02 (di 15)	Cesare Cantù	it	hz	
+3340	The Wandering Jew — Volume 02	Eugène Sue		fhv	
+27381	Histoire du Consulat et de l'Empire, (Vol. 02 / 20)	Adolphe Thiers	fr	hz	
+52607	The chronicles of Enguerrand de Monstrelet, Vol. 02 [of 13]: containing an account of the cruel civil wars…	Enguerrand de Monstrelet		h	
+10079	The Atlantic Monthly, Volume 02, No. 09, July, 1858			h	
+43690	Storia delle repubbliche italiane dei secoli di mezzo, v. 02 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+3861	Memoirs of Louis XIV and His Court and of the Regency — Volume 02	Louis de Rouvroy Saint-Simon		bh	
+5689	The Innocents Abroad — Volume 02	Mark Twain		tu	2
+58244	La Comédie humaine - Volume 10. Scènes de la vie parisienne - Tome 02	Honoré de Balzac	fr		3
+6671	Life of Edward Earl of Clarendon — Volume 02	Henry Craik		bhz	
+9400	A Select Collection of Old English Plays, Volume 02			+d	
+3763	Coniston — Volume 02	Winston Churchill		+	
+5366	Richard Carvel — Volume 02	Winston Churchill		+h	
+14620	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-01/02)		pt	u	
+7792	Pelle the Conqueror — Volume 02	Martin Andersen Nexø		+	
+42201	The Irish Penny Journal, Vol. 1 No. 02, July 11, 1840			fhov	
+5276	Tales and Novels of J. de La Fontaine — Volume 02	Jean de La Fontaine		y	
+5354	Guy Mannering, Or, the Astrologer — Volume 02	Walter Scott		h	
+16084	The American Missionary — Volume 43, No. 02, February, 1889			hr	
+6771	The Thirty Years War — Volume 02	Friedrich Schiller		hz	
+10867	The Atlantic Monthly, Volume 02, No. 13, November, 1858			h	
+3856	Memoirs of the Court of Louis XIV. and of the Regency — Volume 02	Charlotte-Elisabeth Orléans		bh	
+45012	Cours familier de Littérature - Volume 02	Alphonse de Lamartine	fr		
+7004	The Antiquary — Volume 02	Walter Scott		hl	
+66040	English Poems, Volume 02 (of 2)	Fernando Pessoa		+o	
+10456	The Atlantic Monthly, Volume 02, No. 11, September, 1858			j	
+10435	The Atlantic Monthly, Volume 02, No. 12, October, 1858			o	
+21595	The American Missionary — Volume 50, No. 02, February, 1896			+hr	
+48930	Stephen H. Branch's Alligator, Vol. 1 no. 02, May 1, 1858			hu	
+12040	Beaumont and Fletcher's Works, Vol. 02 of 10: the Humourous Lieutenant	John Fletcher and Francis Beaumont		+du	
+47688	The Brochure Series of Architectural Illustration, vol. 06, No. 02, February 1900			jn	3
+29074	The American Missionary — Volume 39, No. 02, February, 1885			hr	
+5410	The Memoirs of Count Grammont — Volume 02	Anthony Hamilton		bhu	
+5594	The Story of My Life — Volume 02	Georg Ebers		b	
+13093	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1878-02/05)		pt		
+8903	The Atlantic Monthly, Volume 02, No. 08, June 1858			t	
+11265	Notes and Queries, Number 02, November 10, 1849			h	
+5474	Cleopatra — Volume 02	Georg Ebers		h	
+5509	Arachne — Volume 02	Georg Ebers		h	
+11627	The World's Great Sermons, Volume 02: Hooker to South			r	
+6607	Myths and Legends of Our Own Land — Volume 02 : the Isle of Manhattoes and nearby	Charles M. Skinner		afvy	
+5440	Uarda : a Romance of Ancient Egypt — Volume 02	Georg Ebers		h	
+16922	Opúsculos por Alexandre Herculano - Tomo 02	Alexandre Herculano	pt	hj	
+5502	Serapis — Volume 02	Georg Ebers		h	
+7686	Lucretia — Volume 02	Edward Bulwer Lytton Lytton			
+16218	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1877-01/02)		pt	u	
+15091	The Brochure Series of Architectural Illustration, Vol. 01, No. 02, February 1895.			hj	
+7389	The Poetical Works of Oliver Wendell Holmes — Volume 02	Oliver Wendell Holmes		o	
+30711	Wilson's Tales of the Borders and of Scotland, Volume 02			fhvy	
+5243	Tales from the Arabic — Volume 02			fvy	
+13339	Les Pardaillan — Tome 02 : L'épopée d'amour	Michel Zévaco	fr	+h	
+5484	The Emperor — Volume 02	Georg Ebers		h	
+28468	The American Missionary — Volume 54, No. 02, April, 1900			+hr	
+5665	The Arabian Nights Entertainments — Volume 02			fvy	
+3920	The Red Lily — Volume 02	Anatole France		+	
+5389	The Crisis — Volume 02	Winston Churchill		+h	
+5375	A Modern Chronicle — Volume 02	Winston Churchill		+	
+4802	The Rise of the Dutch Republic — Volume 02: Introduction II	John Lothrop Motley		h	
+5518	The Bride of the Nile — Volume 02	Georg Ebers		h	
+5384	The Celebrity, Volume 02	Winston Churchill		+l	
+73018	Histoire du Bas-Empire. Tome 02	Charles Le Beau	fr	h	
+7673	Harold : the Last of the Saxon Kings — Volume 02	Edward Bulwer Lytton Lytton		h	
+24464	Noites de insomnia, offerecidas a quem não póde dormir. Nº 02 (de 12)	Camilo Castelo Branco	pt		
+5579	The Burgomaster's Wife — Volume 02	Georg Ebers		h	
+4874	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1600-02	John Lothrop Motley		hz	
+5646	Sketches by Seymour — Volume 02	Robert Seymour		ou	
+6244	The Right of Way — Volume 02	Gilbert Parker		+	
+5585	In the Blue Pike — Volume 02	Georg Ebers		h	
+5451	An Egyptian Princess — Volume 02	Georg Ebers		h	
+14736	Elämän hawainnoita 02: Waimoni; Puutteen Matti	Pietari Päivärinta	fi		
+3924	Monsieur, Madame, and Bébé — Volume 02	Gustave Droz		+lu	
+7625	Devereux — Volume 02	Edward Bulwer Lytton Lytton		l	
+3915	Serge Panine — Volume 02	Georges Ohnet		+l	
+16509	Punch, or the London Charivari, Vol. 158, 1920-02-25			u	
+18401	La San-Felice, Tome 02	Alexandre Dumas	fr	h	
+5573	A Word, Only a Word — Volume 02	Georg Ebers		h	
+6777	History of the Revolt of the Netherlands — Volume 02	Friedrich Schiller		h	
+5357	The Inside of the Cup — Volume 02	Winston Churchill		r	
+16401	Punch, or the London Charivari, Vol. 158, 1920-02-18			u	2
+5495	Homo Sum — Volume 02	Georg Ebers		h	
+5544	In the Fire of the Forge: A Romance of Old Nuremberg — Volume 02	Georg Ebers		hl	
+7607	Zicci: A Tale — Volume 02	Edward Bulwer Lytton Lytton		x	
+7616	Pelham — Volume 02	Edward Bulwer Lytton Lytton			
+5553	Margery (Gred): A Tale Of Old Nuremberg — Volume 02	Georg Ebers		h	
+6196	Cumner's Son and Other South Sea Folk — Volume 02	Gilbert Parker		+y	
+7660	What Will He Do with It? — Volume 02	Edward Bulwer Lytton Lytton			
+5562	Barbara Blomberg — Volume 02	Georg Ebers		h	
+16394	Punch, or the London Charivari, Vol. 158, 1920-02-11			u	2
+5531	A Thorny Path — Volume 02	Georg Ebers		h	
+7729	Paul Clifford — Volume 02	Edward Bulwer Lytton Lytton		e	
+16152	Punch, or the London Charivari, Vol. 158, 1920-02-04			u	2
+6602	Mysteries of Paris — Volume 02	Eugène Sue		+	
+9764	Alice, or the Mysteries — Book 02	Edward Bulwer Lytton Lytton		l	
+9894	Histoire de la Révolution française, Tome 02	Adolphe Thiers	fr	hz	
+8302	The Bible, Douay-Rheims, Book 02: Exodus			+hr	
+7632	The Disowned — Volume 02	Edward Bulwer Lytton Lytton			
+7716	The Last of the Barons — Volume 02	Edward Bulwer Lytton Lytton		h	
+7738	The Parisians — Volume 02	Edward Bulwer Lytton Lytton			
+7703	"My Novel" — Volume 02	Edward Bulwer Lytton Lytton			
+7693	A Strange Story — Volume 02	Edward Bulwer Lytton Lytton			
+7587	The Caxtons: A Family Picture — Volume 02	Edward Bulwer Lytton Lytton			
+17304	Het Leven der Dieren: Deel 1, Hoofdstuk 02: De Halfapen; Hoofdstuk 03: De Vleermuizen	Alfred Edmund Brehm	nl	ns	
+7641	Ernest Maltravers — Volume 02	Edward Bulwer Lytton Lytton		l	
+7610	Eugene Aram — Volume 02	Edward Bulwer Lytton Lytton			
+7651	Kenelm Chillingly — Volume 02	Edward Bulwer Lytton Lytton		a	
+27417	Barnavännen, 1905-02		sv	cr	
 28071	The Red Triangle: Being Some Further Chronicles of Martin Hewitt, Investigator	Arthur Morrison		ey	
 25625	Historic Tales: The Romance of Reality. Vol. 08 (of 15), Russian	Charles Morris		h	
 21616	The Ape, the Idiot & Other People	W. C. Morrow		y	
 22650	The Defence of Guenevere and Other Poems	William Morris		+fov	
 25673	Historic Tales: The Romance of Reality. Vol. 11 (of 15), Roman	Charles Morris		fhv	
-25103	Historic Tales: The Romance of Reality. Vol. 02 (of 15), American (2)	Charles Morris		hz	
 20758	The Religion of Babylonia and Assyria	Morris Jastrow		hr	
 39725	William Morris: Poet, Craftsman, Socialist	Elisabeth Luther Cary		bhjo	4
 20956	In The Yule-Log Glow, Book IV	Harrison S. Morris		+o	

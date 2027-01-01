@@ -137,6 +137,15 @@
 16854	Mäkelän Liisu	Theodolinda Hahnsson	fi		
 61042	Die Kinder auf dem Abendberg: Eine Weihnachtsgabe	Ida Hahn-Hahn	de		
 54204	Pikku kertoelmia	Theodolinda Hahnsson	fi	fvy	
+48790	The Catholic World, Vol. 15, Nos. 85-90, April 1872-September 1872			jqr	
+68059	The man among the monkeys; or, Ninety days in apeland	Léon Gozlan		a	3
+12960	Lippincott's Magazine of Popular Literature and Science, Volume 15, No. 90, June, 1875			t	
+44823	Narrative of a Journey Down the Ohio and Mississippi in 1789-90	Samuel S. Forman		aht	
+74891	Historical record of the Ninety-second Regiment, originally termed "The Gordon Highlanders" and numbered the…	Richard Cannon		hz	
+62332	The Last Ninety Days of the War in North-Carolina	Cornelia Phillips Spencer		h	
+67145	Old Ninety-Nine's Cave	Elizabeth H. Gray		fhv	3
+30611	The Atlantic Monthly, Volume 15, No. 90, April, 1865			o	
+37593	Notes and Queries, Vol. IV, Number 90, July 19, 1851			h	
 4383	Maria Chapdelaine: A Tale of the Lake St. John Country	Louis Hémon		l	
 13525	Maria Chapdelaine	Louis Hémon	fr	l	
 69288	Treatment of hemorrhoids, and other non-malignant rectal diseases	W. P. Agnew			

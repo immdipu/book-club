@@ -340,6 +340,14 @@ lets-read/b6b7fb53-a097-404e-aa0d-98a64cfc76f1	Uncle Carl and His Antique Car	Le
 78775	La campaña del Maestrazgo	Benito Pérez Galdós	es		
 63145	Electra: Drama em cinco actos	Benito Pérez Galdós	pt	d	
 78963	La estafeta romántica	Benito Pérez Galdós	es		
+19460	Handbuch der deutschen Kunstdenkmäler, Bd.1, Mitteldeutschland, 1914	Georg Dehio	de	hj	
+52330	Soll und Haben, Bd. 1 (2)	Gustav Freytag	de		
+61957	Wilhelm Hauffs sämtliche Werke in sechs Bänden. Bd. 6	Wilhelm Hauff	de	fv	
+60873	Wilhelm Hauffs sämtliche Werke in sechs Bänden. Bd. 3	Wilhelm Hauff	de	hl	
+60647	Wilhelm Hauffs sämtliche Werke in sechs Bänden. Bd. 1	Wilhelm Hauff	de	oy	
+61098	Wilhelm Hauffs sämtliche Werke in sechs Bänden. Bd. 4	Wilhelm Hauff	de		
+61539	Wilhelm Hauffs sämtliche Werke in sechs Bänden. Bd. 5	Wilhelm Hauff	de		
+60699	Wilhelm Hauffs sämtliche Werke in sechs Bänden. Bd. 2	Wilhelm Hauff	de		
 270	Dream Days	Kenneth Grahame		cy	
 18603	What Social Classes Owe to Each Other	William Graham Sumner		i	
 69225	365 bedtime stories	Mary Graham Bonner		+!cy	2

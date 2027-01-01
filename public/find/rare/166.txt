@@ -138,6 +138,7 @@ lets-read/82c4ca88-e606-46f9-84ff-c2ae4afc8b9e	Pishi Caught in a Storm	Let’s R
 40959	Le Cocu (Novels of Paul de Kock Volume XVIII)	Paul de Kock		+lu	
 5644	Sganarelle, ou le Cocu imaginaire	Molière	fr	+du	
 70119	Concerning the bi-literal cypher of Francis Bacon discovered in his works	Elizabeth Wells Gallup		h	
+38659	The Harlot's Progress (1733), The Rake's Progress (Ms., ca. 1778-1780)	Theophilus Cibber		d	
 15258	Cecilia de Noël	Lanoe Falconer		e	
 45444	Letters from an Old Railway Official. Second Series: [To] His Son, a General Manager	Charles De Lano Hine		i	
 44853	Letters from an Old Railway Official to His Son, a Division Superintendent	Charles De Lano Hine		i	

@@ -121,6 +121,8 @@ lets-read/283d7cd3-4cd7-48c3-ae56-def7fc046e3b	Who Bit the Guava?	Let’s Read		
 60724	... und hätte der Liebe nicht: Weihnächtliche Geschichten	Anna Schieber	de	+y	
 61042	Die Kinder auf dem Abendberg: Eine Weihnachtsgabe	Ida Hahn-Hahn	de		
 60672	Ein kleines Kind: Weihnachts-Novelle	Karl Wartenburg	de	h	
+21850	A Little Norsk; Or, Ol' Pap's Flaxen	Hamlin Garland		+	
+56275	I'r Aifft Ac Yn Ol	D. Rhagfyr Jones	cy	t	3
 13007	The Edda, Volume 1	Lucy Winifred Faraday		fv	
 13008	The Edda, Volume 2	Lucy Winifred Faraday		fv	
 42691	The Joys of Being a Woman, and Other Papers	Winifred Margaretta Kirkland		u	

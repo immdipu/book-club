@@ -337,9 +337,14 @@ lets-read/6a297bbc-c87e-4643-84ee-494948787fcb	The Animals Meeting	Let’s Read	
 77719	Yes and no, Volume 1 (of 2): A tale of the day	Constantine Henry Phipps Normanby			
 77720	Yes and no, Volume 2 (of 2): A tale of the day	Constantine Henry Phipps Normanby			
 50463	Kulissien takana	Kristofer Janson	fi		
+18015	Jean-nu-pieds, Vol. 1	Albert Delpit	fr	+h	
+18108	Jean-nu-pieds, Vol. 2	Albert Delpit	fr	+h	
+31533	Sockerpullor och Pepparkorn: Små bilder ur skånska folklifvet förr och nu	Henrik Wranér	sv	+y	
 52224	Amerikasta palatessa: Pilanäytelmä 1:ssä näytöksessä	Aapo Selja	fi	du	
 76431	Omalla konnulla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi	du	
 60785	Ollin-Mikko, Aapon-Ulla ja Ullan-Eino: Kertomus kylän takalistolta	Väinö Kataja	fi		
 34054	Sipolan Aapon kosioretki	Jussi	fi	u	
 78691	Oikealla uralla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi		
 59082	The Sense of Taste	Harry L. Hollingworth and Albert T. Poffenberger		!ps	
+32386	Το συναξάρι του Παπά-Παρθένη κι' άλλες νησιώτικες ιστορίες	Paulos Nirvanas	el	y	
+33577	Η μαζώχτρα κι άλλες ιστορίες	Argyris Eftaliotis	el	y	

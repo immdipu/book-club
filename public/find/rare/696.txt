@@ -71,6 +71,51 @@ lets-read/3160d134-c501-4612-9906-fa5abc8c8db8	Tra's Red Bean Plant	Let’s Read
 63722	Flyvefisken »Prometheus« (En Fremtidsfantasi)	Vilhelm Bergsøe	da	x	
 36434	Publications of the Society for Promoting Christian Knowledge [1902 Catalog]	Society for Promoting Christian Knowledge		+r	
 78236	Le Prométhée mal enchaîné	André Gide	fr		
+13616	The Philippine Islands, 1493-1803 — Volume 03 of 55			h	
+47927	The Philippine Islands, 1493-1898—Volume 34 of 55, 1519-1522; 1280-1605	Antonio Pigafetta		h	
+30253	The Philippine Islands, 1493-1898 - Volume 40 of 55, 1690-1691			h	
+25930	The Philippine Islands, 1493-1898 — Volume 28 of 55			hz	
+15022	The Philippine Islands, 1493-1898 — Volume 12 of 55			h	
+23529	Blackwood's Edinburgh Magazine - Volume 55, No. 344, June, 1844			fv	
+13255	The Philippine Islands, 1493-1803 — Volume 01 of 55			h	
+13280	The Philippine Islands, 1493-1803 — Volume 02 of 55			h	
+13742	The Philippine Islands, 1493-1898 — Volume 08 of 55			h	
+15157	The Philippine Islands, 1493-1898 — Volume 16 of 55			h	
+14265	The Philippine Islands, 1493-1898 — Volume 09 of 55			h	
+30397	The Philippine Islands, 1493-1898 - Volume 41 of 55, 1691-1700			h	
+15530	The Philippine Islands, 1493-1898 — Volume 17 of 55			h	
+12635	The Philippine Islands, 1493-1803 — Volume 04 of 55			hz	
+18102	The Philippine Islands, 1493-1898 — Volume 24 of 55			h	
+26004	The Philippine Islands, 1493-1898 — Volume 27 of 55			hz	
+39054	The Philippine Islands, 1493-1898, Volume 30 of 55, 1640	Diego Aduarte and Antonio Alvarez de Abreu		h	
+38748	The Philippine Islands, 1493-1898, Volume 29 of 55, 1638–40			h	
+15445	The Philippine Islands, 1493-1898 — Volume 14 of 55			hz	
+14266	The Philippine Islands, 1493-1898 — Volume 10 of 55			h	
+15564	The Philippine Islands, 1493-1898 — Volume 18 of 55			hz	
+16297	The Philippine Islands, 1493-1898 — Volume 22 of 55			h	
+19118	The Philippine Islands, 1493-1898 — Volume 25 of 55			h	
+28157	A Student's History of England, v. 1: B.C. 55-A.D. 1509	Samuel Rawson Gardiner		h	9
+16133	The Philippine Islands, 1493-1898 — Volume 20 of 55			hz	
+16203	The Philippine Islands, 1493-1898 — Volume 21 of 55			h	
+25047	Blackwood's Edinburgh Magazine - Volume 55, No. 343, May 1844			eh	
+16086	The Philippine Islands, 1493-1898 — Volume 19 of 55			hz	
+15184	The Philippine Islands, 1493-1898 — Volume 13 of 55			h	
+13120	The Philippine Islands, 1493-1898 — Volume 06 of 55			h	
+16451	The Philippine Islands, 1493-1898 — Volume 23 of 55			h	
+13306	Blackwood's Edinburgh Magazine — Volume 55, No. 339, January, 1844			h	
+13633	Blackwood's Edinburgh Magazine — Volume 55, No. 342, April, 1844			ah	
+43091	Outlines of English history from B.C. 55 to A.D. 1895: Arranged in chronological order	John Charles Curtis		h	
+28899	The Philippine Islands, 1493-1898—Volume 39 of 55, 1683-1690			h	
+14778	Blackwood's Edinburgh Magazine — Volume 55, No. 341, March, 1844			hot	
+14685	The Philippine Islands, 1493-1898 — Volume 11 of 55			h	
+39699	Magyar népballadák (Magyar remekirók 55. kötet)	Sándor Endrődi	hu	fov	
+4178	Diary of Samuel Pepys — Volume 55: July 1667	Samuel Pepys		bh	
+15216	Notes and Queries, Number 55, November 16, 1850			fhv	
+16293	Blackwood's Edinburgh Magazine — Volume 55, No. 340, February, 1844			h	
+8055	The Bible, King James version, Book 55: 2 Timothy			r	
+12107	The Atlantic Monthly, Volume 09, No. 55, May, 1862			jq	
+16179	The Great Round World and What Is Going On In It, Vol. 1, No. 55, November 25, 1897			hz	
+8355	The Bible, Douay-Rheims, Book 55: Galatians			r	
 21623	Usury: a scriptural, ethical and economic view	Calvin Elliott		hiqr	
 41633	A Christian Directory, Part 1: Christian Ethics	Richard Baxter		qr	
 2940	Evolution and Ethics, and Other Essays	Thomas Henry Huxley		q	

@@ -394,7 +394,6 @@ lets-read/656a4238-847a-4070-be03-69ea1e9a1c90	Christmas in PNG	Let’s Read		+A
 60710	The Geology of Groton State Forest	Robert A. Christman		!ns	
 58541	Pioneer Colored Christians	Harriet Parks Miller		bh	
 59173	Jean-Christophe X	Romain Rolland	fi		
-59137	Jean-Christophe IX	Romain Rolland	fi		
 58847	Jean-Christophe IV	Romain Rolland	fi		
 58788	Jean-Christophe III	Romain Rolland	fi		
 32304	Η αγάπη (Τριλογία)	Christos Christovasilis	el	+l	

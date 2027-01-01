@@ -305,11 +305,9 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 33325	The Spoils of Poynton	Henry James			
 2861	The Sleuth of St. James's Square	Melville Davisson Post		+e	
 21771	Georgina's Reasons	Henry James		l	
-49468	Arabella Stuart: A Romance from English History	G. P. R. James		hl	
 21772	The Path Of Duty	Henry James			
 30059	The Wings of the Dove, Volume II	Henry James		l	
 21770	The Author of Beltraffio	Henry James			
-39376	The Gipsy: A Tale (Vols I & II)	G. P. R. James		h	
 37627	Lady Barbarina, The Siege of London, An International Episode, and Other Tales	Henry James		y	
 37424	Views and Reviews	Henry James			
 17008	A Counter-Blaste to Tobacco	James I		h	
@@ -319,113 +317,193 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 39680	A Commonplace Book of Thoughts, Memories, and Fancies.	Mrs. Jameson			
 2426	The Diary of a Man of Fifty	Henry James		+	
 7529	The Reverberator	Henry James		+	
-39520	The Huguenot: A Tale of the French Protestants. Volumes I-III	G. P. R. James		h	
 12047	Legends of the Madonna as Represented in the Fine Arts	Mrs. Jameson		hjr	
 44229	The Birth of the Nation, Jamestown, 1607	Sara Agnes Rice Pryor		h	2
 21773	Four Meetings	Henry James		+	
-49718	The Desultory Man	G. P. R. James			
-40295	Lord Montagu's Page: An Historical Romance	G. P. R. James		ahl	
-50853	Ticonderoga: A Story of Early Frontier Life in the Mohawk Valley	G. P. R. James		h	
 1195	Glasses	Henry James			
-15874	Old Testament legends: being stories out of some of the less-known apocryphal books of the Old Testament	M. R. James		frv	
-51715	A Whim, and Its Consequences	G. P. R. James			
 2460	The Madonna of the Future	Henry James			
 32939	The Sacred Fount	Henry James			
-44254	Richelieu: A Tale of France, v. 3/3	G. P. R. James		h	
 2427	The Patagonia	Henry James		+	
-39519	Agincourt: A Romance	G. P. R. James		h	
-39412	Henry of Guise; or, The States of Blois (Vol. 2 of 3)	G. P. R. James		h	
-49473	The Little Ball O' Fire; or, the Life and Adventures of John Marston Hall	G. P. R. James		ah	
-50943	Rose D'Albret; or, Troublous Times.	G. P. R. James		h	
 7813	Madame De Mauves	Henry James			
-50493	The Black Eagle; or, Ticonderoga	G. P. R. James		h	
-50329	The Woodman: A Romance of the Times of Richard III	G. P. R. James		hl	
-50518	Gowrie; or, the King's Plot.	G. P. R. James		h	
 1193	The Coxon Fund	Henry James			
 2436	The Marriages	Henry James		+	
-28187	The Wanderings and Homes of Manuscripts	M. R. James		h	3
-50688	De L'Orme.	G. P. R. James		ahl	
-51455	The Fate: A Tale of Stirring Times	G. P. R. James		h	
-50042	The Forgery; or, Best Intentions.	G. P. R. James			
 35224	Sketches in Canada, and rambles among the red men	Mrs. Jameson		ht	
-723	Henry James, Jr.	William Dean Howells		b	
 4262	The Golden Bowl — Volume 1	Henry James			
-24089	The Five Jars	M. R. James		+x	
-44252	Richelieu: A Tale of France, v. 1/3	G. P. R. James		h	
-49650	Arrah Neil; or, Times of Old	G. P. R. James		ahl	
-39531	The Smuggler: A Tale. Volumes I-III	G. P. R. James		ah	
 2425	A Bundle of Letters	Henry James			
-49859	The Robber, A Tale.	G. P. R. James			
 64599	The Princess Casamassima: A Novel	Henry James			
 69628	The Princess Casamassima (Volume 1 of 2)	Henry James			
 2717	Nona Vincent	Henry James			
 60040	Notes on Novelists, with Some Other Notes	Henry James			
-44253	Richelieu: A Tale of France, v. 2/3	G. P. R. James		h	
-51352	Agnes Sorel: A Novel	G. P. R. James		h	
 37300	Henry James	Rebecca West		!b	
-50491	Darnley; or, The Field of the Cloth of Gold	G. P. R. James		ahl	
-50964	Leonora D'Orco: A Historical Romance	G. P. R. James		hl	
 18049	The Diary of an Ennuyée	Mrs. Jameson		t	
 2719	Greville Fane	Henry James			
 47413	His Maiesties Declaration, touching his Proceedings in the late Assemblie and Conuention of Parliament	James I		h	
 55078	The Birthplace	Henry James			
-51174	The Man in Black: An Historical Novel of the Days of Queen Anne	G. P. R. James		h	
 62979	The Ivory Tower	Henry James		!	
 45773	A Proclamation Declaring His Maiesties Pleasure Concerning the Dissoluing of the Present Conuention of…	James I		h	
 2299	Pandora	Henry James			
-51251	Morley Ernstein; or, the Tenants of the Heart	G. P. R. James		l	
-50856	Charles Tyrrell; or, The Bitter Blood. Volumes I and II	G. P. R. James			
 2718	The Chaperon	Henry James			
-39411	Henry of Guise; or, The States of Blois (Vol. 1 of 3)	G. P. R. James		h	
-50325	The Castle of Ehrenstein	G. P. R. James		hlwx	
 4263	The Golden Bowl — Volume 2	Henry James			
-50854	Mary of Burgundy; or, The Revolt of Ghent	G. P. R. James		h	
 2716	Sir Dominick Ferrand	Henry James			
 35416	The Romance of Biography (Vol 2 of 2)	Mrs. Jameson		b	
-50462	Philip Augustus; or, The Brothers in Arms	G. P. R. James		h	
-51898	Beauchamp; or, The Error.	G. P. R. James		ah	
 63369	The Sense of the Past	Henry James		!l	
 68961	Portraits of places	Henry James		t	
 2534	Eugene Pickering	Henry James			
-49635	Attila: A Romance. Vol. II.	G. P. R. James		h	
-51629	Delaware; or, The Ruined Family. Vol. 2	G. P. R. James			
 8080	A Passionate Pilgrim	Henry James		+	
-50855	The Man-at-Arms; or, Henry De Cerons. Volumes I and II	G. P. R. James		hl	
 7465	Richard of Jamestown : a Story of the Virginia Colony	James Otis		ach	
-50689	One in a Thousand; or, The Days of Henri Quatre	G. P. R. James		h	
-50858	Heidelberg: A Romance. Volumes I, II & III	G. P. R. James		h	
-3780	The King's Highway	G. P. R. James		h	
-51164	The Convict: A Tale	G. P. R. James			
 64396	The private life, The wheel of time, Lord Beaupré, The visits, Collaboration, Owen Wingrave.	Henry James			
-51815	Henry Smeaton: A Jacobite Story of the Reign of George the First.	G. P. R. James		h	
 36818	Visits and Sketches at Home and Abroad, Vol. 1 (of 3)	Mrs. Jameson		t	
 61863	4-1/2B, Eros	Malcolm Jameson		+x	
 36286	Natural History of the Prairie Vole (Mammalian Genus Microtus)	E. W. Jameson		!ns	
-49472	The Old Dominion	G. P. R. James		h	
 2366	The Beldonald Holbein	Henry James			
-39413	Henry of Guise; or, The States of Blois (Vol. 3 of 3)	G. P. R. James		h	
 72355	Watch and ward	Henry James		+l	
 36820	Visits and Sketches at Home and Abroad, Vol. 3 (of 3)	Mrs. Jameson		dj	
-49634	Attila: A Romance. Vol. I.	G. P. R. James		h	
-51628	Delaware; or, The Ruined Family. Vol. 1	G. P. R. James			
 17792	The Jamesons	Mary Eleanor Wilkins Freeman			
-51630	Delaware; or, The Ruined Family. Vol. 3	G. P. R. James			
 69629	The Princess Casamassima (Volume 2 of 2)	Henry James			
 8081	Louisa Pallant	Henry James			
 65683	"A Most Unholy Trade," Being Letters on the Drama by Henry James	Henry James		d	
-30808	History of Farming in Ontario	C. C. James		hs	
 36819	Visits and Sketches at Home and Abroad, Vol. 2 (of 3)	Mrs. Jameson		hjt	
 37425	Within the Rim, and Other Essays, 1914-15	Henry James		h	
 61498	If You're Smart—	Malcolm Jameson		x	
 65481	Gabrielle de Bergerac	Henry James		+h	
 68340	A landscape painter	Henry James		+!y	
 62255	Stellar Showboat	Malcolm Jameson		+ex	
-64791	Tickets to Paradise	D. L. James		+!ax	
 59936	Peter Jameson: A Modern Romance	Gilbert Frankau		l	
-68723	Memories of the Civil War	Henry B. James		bhz	
 69667	The giftie gien	Malcolm Jameson		+xy	
-61843	Exit From Asteroid 60	D. L. James		!ax	
-36041	Corse de Leon; or, The Brigand: A Romance. Volume 1 (of 2)	G. P. R. James		ahl	
+59134	The historians' history of the world in twenty-five volumes, volume 07: the history of the later Roman Empire			h	6
+3083	Original Short Stories — Volume 07	Guy de Maupassant		y	
+58408	The collected works of William Hazlitt, Vol. 07 (of 12)	William Hazlitt			
+54778	The Book of the Thousand Nights and a Night — Volume 07 (of 10)			afv	
+73702	The Cambridge natural history, Vol. 07 (of 10)	George Albert Boulenger and others		ns	
+72303	The art of music, Vol. 07 (of 14): Pianoforte and chamber music			!j	11
+16292	The Works of the Right Honourable Edmund Burke, Vol. 07 (of 12)	Edmund Burke		r	
+44007	Warren Commission (07 of 26): Hearings Vol. VII (of 15)	United States. Warren Commission		+h	
+31845	Lives of the most Eminent Painters Sculptors and Architects, Vol. 07 (of 10)	Giorgio Vasari		bhj	19
+35627	A Philosophical Dictionary, Volume 07	Voltaire		q	
+11527	The World's Greatest Books — Volume 07 — Fiction				
+3587	Essays of Michel de Montaigne — Volume 07	Michel de Montaigne		q	
+27562	The Great Events by Famous Historians, Volume 07			h	
+70566	The collected works of Henrik Ibsen, Vol. 07 (of 11)	Henrik Ibsen		+d	
+10020	The Strand Magazine: Vol. 07, Issue 37, January, 1894.			y	14
+12351	The German Classics of the Nineteenth and Twentieth Centuries, Volume 07			bdoq	
+38807	The Works of Robert G. Ingersoll, Vol. 07 (of 12)	Robert Green Ingersoll		qr	
+55736	The Catholic World, Vol. 07, April 1868 to September, 1868			hor	
+3907	The Confessions of Jean Jacques Rousseau — Volume 07	Jean-Jacques Rousseau		bq	
+18250	The Prose Works of Jonathan Swift, D.D. - Volume 07	Jonathan Swift			
+48077	Charles Sumner: his complete works, volume 07 (of 20)	Charles Sumner		h	
+47156	Beaumont and Fletcher's Works, Vol. 07 of 10	Francis Beaumont and John Fletcher		+d	
+10533	Beacon Lights of History, Volume 07: Great Women	John Lord		bh	
+44675	Histoire du Consulat et de l'Empire, (Vol. 07 / 20)	Adolphe Thiers	fr	hz	
+13287	A General History and Collection of Voyages and Travels — Volume 07	Robert Kerr		ht	
+19457	Historic Tales: The Romance of Reality. Vol. 07 (of 15), Spanish	Charles Morris		fhv	
+8937	Tales and Novels — Volume 07	Maria Edgeworth			
+23579	The Botanical Magazine, Vol. 07	William Curtis		ns	2
+44441	The World's Great Sermons, Volume 07: Hale to Farrar			r	
+45820	Buffon's Natural History. Volume 07 (of 10)	Georges Louis Leclerc Buffon		ns	2
+47376	The Strand Magazine, Vol. 07, Issue 41, May, 1894			y	7
+5909	The History of Don Quixote, Volume 1, Part 07	Miguel de Cervantes Saavedra		u	
+52831	La Comédie humaine - Volume 07. Scènes de la vie de Province - Tome 03	Honoré de Balzac	fr		2
+7907	American Historical and Literary Curiosities, Part 07	J. Jay Smith and John F. Watson		h	3
+37898	The Diplomatic Correspondence of the American Revolution, Vol. 07			h	
+16402	The works of John Dryden, now first collected in eighteen volumes. Volume 07	John Dryden		d	
+20865	Bulletin de Lille, 1916.07		fr	hz	
+47373	The Strand Magazine, Vol. 07, Issue 38, February, 1894			aey	7
+47374	The Strand Magazine, Vol. 07, Issue 39, March 1894			+jy	9
+16173	St. Nicholas Magazine for Boys and Girls, Vol. 5, No. 07, May 1878			acoy	
+48766	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 07 (1820)				
+2957	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 07: Venice	Giacomo Casanova		bh	
+51423	Œuvres complètes de Guy de Maupassant - volume 07	Guy de Maupassant	fr	+y	
+26195	The American Missionary — Volume 48, No. 07, July, 1894			hr	
+69247	Storia degli Italiani, vol. 07 (di 15)	Cesare Cantù	it	h	
+47375	The Strand Magazine, Vol. 07, Issue 40, April, 1894				7
+49253	Hawkins Electrical Guide v. 07 (of 10)	N. Hawkins			16
+13907	The American Missionary — Volume 42, No. 07, July, 1888			hr	
+51612	Œuvres de P. Corneille, Tome 07	Pierre Corneille	fr	d	
+8785	The Divine Comedy by Dante, Illustrated, Hell, Volume 07	Dante Alighieri		+o	3
+3574	Recollections of the Private Life of Napoleon — Volume 07	Louis Constant Wairy		bhz	
+51181	History of Greece, Volume 07 (of 12)	George Grote		h	
+47377	The Strand Magazine, Vol. 07, Issue 42, June, 1894			ey	7
+2107	History of Friedrich II of Prussia — Volume 07	Thomas Carlyle		h	
+3557	Memoirs of Napoleon Bonaparte — Volume 07	Louis Antoine Fauvelet de Bourrienne		bhz	
+73967	Chroniques de J. Froissart, tome 07/13: 1367-1370 (Depuis l'expédition du Prince de Galles en Espagne jusqu'à…	Jean Froissart	fr	hz	
+9148	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 07	Richard Hakluyt		ahtz	
+10336	A Select Collection of Old English Plays, Volume 07			+d	
+22905	Punch, or the London Charivari, Vol. 158, 1920-04-07			u	6
+41054	Cours familier de Littérature - Volume 07	Alphonse de Lamartine	fr	j	
+73261	The works of the Rev. John Wesley, Vol. 07 (of 32)	John Wesley		r	
+47904	The Brochure Series of Architectural Illustration, vol. 06, No. 07, July 1900			bhj	3
+30807	The Works of Robert Louis Stevenson - Swanston Edition, Vol. 07	Robert Louis Stevenson		+a	
+53242	The American Missionary — Volume 32, No. 07, July 1878			hr	
+4123	Diary of Samuel Pepys — Volume 07: August/September 1660	Samuel Pepys		+bh	
+45526	Holinshed's Chronicles, vol. 2 of 6, slice 07 of 12: England, 1199-1217, John	Raphael Holinshed		h	
+58083	The chronicles of Enguerrand de Monstrelet, Vol. 07 [of 13]: containing an account of the cruel civil wars…	Enguerrand de Monstrelet		hz	
+54234	The American Missionary — Volume 33, No. 07, July, 1879			h	
+3345	The Wandering Jew — Volume 07	Eugène Sue			
+45221	Storia della decadenza e rovina dell'impero romano, volume 07	Edward Gibbon	it	h	
+11134	The Atlantic Monthly, Volume 07, No. 41, March, 1861			h	
+3866	Memoirs of Louis XIV and His Court and of the Regency — Volume 07	Louis de Rouvroy Saint-Simon		bh	
+5445	Uarda : a Romance of Ancient Egypt — Volume 07	Georg Ebers		h	
+49051	Stephen H. Branch's Alligator, Vol. 1 no. 07, June 5, 1858			u	
+6392	The Lives of the Twelve Caesars, Volume 07: Galba	Suetonius		bh	
+11651	Notes and Queries, Number 07, December 15, 1849			h	
+12374	The Atlantic Monthly, Volume 01, No. 07, May, 1858			h	
+48519	Variétés Historiques et Littéraires (07/10)		fr	ouy	
+15270	The Brochure Series of Architectural Illustration, Vol. 01, No. 07, July, 1895			j	5
+13630	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1882-06/07)		pt		
+9961	Punchinello, Volume 1, No. 07, May 14, 1870			du	
+14116	Dew Drops, Vol. 37, No. 07, February 15, 1914			+coy	
+5362	The Inside of the Cup — Volume 07	Winston Churchill		r	
+16147	The American Missionary — Volume 43, No. 07, July, 1889			hr	
+11964	Histoire de la Révolution française, Tome 07	Adolphe Thiers	fr	hz	
+30158	The American Missionary — Volume 39, No. 07, July, 1885			h	
+5479	Cleopatra — Volume 07	Georg Ebers		h	
+43860	Storia delle repubbliche italiane dei secoli di mezzo, v. 07 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+73371	The botanist's repository for new and rare plants; vol. 07 [of 10]	Henry Cranke Andrews		ns	29
+28622	Œuvres complètes de lord Byron, Tome 07	George Gordon Byron Byron	fr	+dh	
+6612	Myths and Legends of Our Own Land — Volume 07 : Along the Rocky Range	Charles M. Skinner		fv	
+5415	The Memoirs of Count Grammont — Volume 07	Anthony Hamilton		hlu	
+53982	The Irish Penny Journal, Vol. 1 No. 07, August 15, 1840			fhv	
+5281	Tales and Novels of J. de La Fontaine — Volume 07	Jean de La Fontaine		y	
+5380	A Modern Chronicle — Volume 07	Winston Churchill		+l	
+11118	The Atlantic Monthly, Volume 07, No. 39, January, 1861			hu	
+5371	Richard Carvel — Volume 07	Winston Churchill		+h	
+11155	The Atlantic Monthly, Volume 07, No. 42, April, 1861				
+17036	Opúsculos por Alexandre Herculano - Tomo 07	Alexandre Herculano	pt	hs	
+5523	The Bride of the Nile — Volume 07	Georg Ebers		h	
+12285	The Atlantic Monthly, Volume 07, No. 44, June, 1861				
+7743	The Parisians — Volume 07	Edward Bulwer Lytton Lytton		h	
+16619	Punch, or the London Charivari, Vol. 159, 1920-07-28			u	2
+5536	A Thorny Path — Volume 07	Georg Ebers		h	
+7394	The Poetical Works of Oliver Wendell Holmes — Volume 07: Songs of Many Seasons	Oliver Wendell Holmes		+o	
+7708	"My Novel" — Volume 07	Edward Bulwer Lytton Lytton			
+11117	The Atlantic Monthly, Volume 07, No. 40, February, 1861			j	
+11170	The Atlantic Monthly, Volume 07, No. 43, May, 1861				
+5514	Arachne — Volume 07	Georg Ebers		h	
+20530	Het Leven der Dieren: Deel 1, Hoofdstuk 07: De Knaagdieren	Alfred Edmund Brehm	nl	ns	5
+27820	Noites de insomnia, offerecidas a quem não póde dormir. Nº 07 (de 12)	Camilo Castelo Branco	pt	h	
+7678	Harold : the Last of the Saxon Kings — Volume 07	Edward Bulwer Lytton Lytton		h	
+7734	Paul Clifford — Volume 07	Edward Bulwer Lytton Lytton		e	
+9769	Alice, or the Mysteries — Book 07	Edward Bulwer Lytton Lytton			
+4807	The Rise of the Dutch Republic — Volume 07: 1561-62	John Lothrop Motley		h	
+5456	An Egyptian Princess — Volume 07	Georg Ebers		h	
+5394	The Crisis — Volume 07	Winston Churchill		+h	
+4878	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1605-07	John Lothrop Motley		hz	
+5567	Barbara Blomberg — Volume 07	Georg Ebers		h	
+5558	Margery (Gred): A Tale Of Old Nuremberg — Volume 07	Georg Ebers		ah	
+5489	The Emperor — Volume 07	Georg Ebers		h	
+78674	The English works of Thomas Hobbes of Malmesbury, Volume 07 (of 11)	Thomas Hobbes			
+7621	Pelham — Volume 07	Edward Bulwer Lytton Lytton			
+7721	The Last of the Barons — Volume 07	Edward Bulwer Lytton Lytton		h	
+7665	What Will He Do with It? — Volume 07	Edward Bulwer Lytton Lytton		l	
+7592	The Caxtons: A Family Picture — Volume 07	Edward Bulwer Lytton Lytton			
+7637	The Disowned — Volume 07	Edward Bulwer Lytton Lytton			
+7698	A Strange Story — Volume 07	Edward Bulwer Lytton Lytton			
+5549	In the Fire of the Forge: A Romance of Old Nuremberg — Volume 07	Georg Ebers		hl	
+7656	Kenelm Chillingly — Volume 07	Edward Bulwer Lytton Lytton			
+8307	The Bible, Douay-Rheims, Book 07: Judges			+hr	
+58427	La San-Felice, Tome 07, Emma Lyonna, tome 3	Alexandre Dumas	fr	h	
+7646	Ernest Maltravers — Volume 07	Edward Bulwer Lytton Lytton			
+14983	Elämän hawainnoita 07: Rauta=mies; Hairahdus; Pentti ja Inka	Pietari Päivärinta	fi		
 27866	Great Britain at War	Jeffery Farnol		hz	
 24922	The Honourable Mr. Tawnish	Jeffery Farnol		lu	
 50582	The Story of the Submarine	Farnham Bishop		hz	4

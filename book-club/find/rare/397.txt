@@ -362,6 +362,13 @@ lets-read/627b6768-a4bf-4753-b70e-fef0fb4e568c	The Engineers: Khaleda Shahriar K
 60373	The History of Patient Grisel, 1619			fhv	
 77986	The tarpon	F. Gray Griswold			
 36690	Anarchism	Paul Eltzbacher		!hq	42
+49361	Mam'selle Jo	Harriet T. Comstock		+	
+52549	Bloemensprookjes van Tante Jo	Louisa May Alcott	nl	cfv	
+65487	Lightning Jo, the Terror of the Santa Fe Trail: A Tale of the Present Day	Edward Sylvester Ellis		ah	
+67140	Légy jó mindhalálig	Zsigmond Móricz	hu	c	
+62788	A tót atyafiak; A jó palóczok	Kálmán Mikszáth	hu		
+77758	A jó tündér: Vígjáték három felvonásban, utójátékkal	Ferenc Molnár	hu		
+61824	A régi jó táblabirák: Regény	Mór Jókai	hu	h	
 48834	The great diamond hoax: and other stirring incidents in the life of Asbury Harpending	Asbury Harpending		abh	
 26173	The Stephens family: a genealogy of the descendants of Joshua Stevens	Bascom Asbury Cecil Stephens		+h	
 27485	The Critics Versus Shakspere	Francis Asbury Smith			

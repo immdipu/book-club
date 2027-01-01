@@ -78,6 +78,7 @@ lets-read/d99fa760-2764-42c1-9041-2ed44f035e6e	Nita’s Beautiful Bag	Let’s Re
 76832	Sämtliche Werke 21: Der Spieler. Der ewige Gatte : Zwei Romane	Fyodor Dostoyevsky	de	!	
 46831	Empörung + Andacht, Ewigkeit	Max Herrmann-Neisse	de	o	
 52334	Der ewige Mensch: Drama in Christo	Alfred Brust	de	+d	
+44024	The Book of War: The Military Classic of the Far East	Sunzi and Qi Wu		hqz	
 26181	Stories of Siegfried, Told to the Children	Mary Macgregor		+acfv	
 20587	Integration of the Armed Forces, 1940-1965	Morris J. MacGregor		hz	6
 22175	Stories from the Ballads, Told to the Children	Mary Macgregor		+cfv	

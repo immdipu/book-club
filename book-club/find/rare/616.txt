@@ -627,15 +627,16 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 10981	Child's New Story Book;			+cy	
 36182	The Whale House of the Chilkat	George Thornton Emmons		fhjv	
 59040	A Child's Guide to Pictures	Charles H. Caffin		cj	3
-33918	Mr. Punch with the Children			u	6
 65722	Rhymes of a child's world: a book of verse for children	Miriam Clark Potter		!co	8
 23554	A Chilhowee Lily	Charles Egbert Craddock			
 66655	A New Story Book for Children	Fanny Fern		cy	
 70563	The romance of my childhood and youth	Juliette Adam		b	
+24849	A Little Present for a Good Child			co	
 37081	In Strange Company: A Story of Chili and the Southern Seas	Guy Boothby		a	
 70702	The children's book of Christmas			cfv	4
 64704	The story of my childhood	Clara Barton		b	
 10464	A Child's Anti-Slavery Book			ch	
+69251	Stories for children: A book for all little girls and boys			+cy	
 56924	German Influence on British Cavalry	Erskine Childers		hz	
 17365	Child's Book of Water Birds			cn	
 69164	Cuentos chilenos de nunca acabar	Ramón A. Laval	es	cfuvy	

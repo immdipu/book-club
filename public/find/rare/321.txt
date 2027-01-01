@@ -1,4 +1,8 @@
 lets-read/222fab11-87b7-4128-b9e4-4fafac21f9ea	Hatchu! Ha-aaa-tchu!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/222fab11-87b7-4128-b9e4-4fafac21f9ea/Hatchu!-Ha-aaa-tchu!_eng_PORTRAIT_V12024.04.03T094943+0000.pdf	https://letsread-images.hamropatro.com/Lj4ysNlmoujfEY0v48XTBETe9QU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/e30cae01-7336-4461-9ff5-d7a606c19965.jpg
+70997	Amore ha cent'occhi	Salvatore Farina	it		
+7339	An Account of Sa-Go-Ye-Wat-Ha, or Red Jacket, and His People, 1750-1830	John Niles Hubbard		bh	
+24289	Ley, porque V. Magestade ha por bem restituir aos indios do Grão Pará, e Maranhão a liberdade das suas…		pt	h	
+61327	Ein Diwan	ha-Levi Judah	de	+o	
 65865	The art of music, Vol. 02 (of 14): Classicism and Romanticism			!hj	3
 25132	The Candidate: A Political Romance	Joseph A. Altsheler		l	
 21848	Noli me tangere: Filippijnsche roman	José Rizal	nl	+h	
@@ -301,7 +305,6 @@ lets-read/222fab11-87b7-4128-b9e4-4fafac21f9ea	Hatchu! Ha-aaa-tchu!	Let’s Read
 48487	Young Earnest: The Romance of a Bad Start in Life	Gilbert Cannan		+l	
 49289	Scientific Romances (First Series)	Charles Howard Hinton		qx	
 48531	The Romaunce of the Sowdone of Babylone and of Ferumbras His Sone Who Conquerede Rome			+afhov	
-8045	The Bible, King James version, Book 45: Romans			r	
 6185	A Romany of the Snows, Complete	Gilbert Parker		+a	
 46429	Romantic Ireland; volume 1/2	M. F. Mansfield and Blanche McManus		t	11
 7525	The History of Roman Literature	Charles Thomas Cruttwell		h	
@@ -347,7 +350,6 @@ lets-read/222fab11-87b7-4128-b9e4-4fafac21f9ea	Hatchu! Ha-aaa-tchu!	Let’s Read
 10069	Account of the Romansh Language	Joseph Planta		h	
 46704	No: Romanzo	Alfredo Oriani	it		
 60594	Paris romantique: Voyage en France de Mrs. Trollope (Avril-Juin 1835)	Frances Milton Trollope	fr	t	4
-8352	The Bible, Douay-Rheims, Book 52: Romans			r	
 60005	Gambling; or, Fortuna, her temple and shrine.	James Harold Romain		q	
 6180	A Romany of the Snows, vol. 1	Gilbert Parker		+a	
 64453	L'Architecture romane	Édouard Corroyer	fr	hj	25

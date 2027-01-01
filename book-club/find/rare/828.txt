@@ -206,6 +206,12 @@
 24172	Einführung in die moderne Logik. Erster Teil.	Goswin Uphues	de	q	
 11121	The bracelets: or, Amiability and industry rewarded	Maria Edgeworth		c	
 9664	An Amiable Charlatan	E. Phillips Oppenheim		+e	
+60139	Graham's Magazine, Vol. XL, No. 2, February 1852			o	3
+60148	Graham's Magazine, Vol. XL, No. 4, April 1852			o	3
+60141	Graham's Magazine, Vol. XL, No. 3, March 1852			oxy	4
+60181	Graham's Magazine, Vol. XL, No. 5, May 1852				3
+60202	Graham's Magazine, Vol. XL, No. 6, June 1852			oy	3
+60128	Graham's Magazine, Vol. XL, No. 1, January 1852			o	
 21378	Yussuf the Guide; Or, the Mountain Bandits	George Manville Fenn		a	
 67885	Yussuf Khans Heirat	Frank Heller	de	a	
 18514	The Black-Sealed Letter	Andrew Learmont Spedon		h	

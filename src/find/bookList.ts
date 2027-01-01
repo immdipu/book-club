@@ -1,6 +1,7 @@
 // The list of free books, and the search in it. The list comes with the app, so the search needs no other site. It is
 // in many small files, so nobody downloads all of it. scripts/find/make-list.mjs makes the files.
-import { topics } from './topics.ts';
+import { fitsWish, type Wish, wishOf } from './topics.ts';
+import { distance, isClearSound, isSmallWord, keyWords, soundOf, wordsOf } from './words.ts';
 
 export type FoundBook = {
   /** "gutenberg/84" for a text, and a longer name for a book that is ready as a PDF. */
@@ -25,24 +26,16 @@ export type FoundBook = {
 
 type Row = {
   text: string;
-  /** For searching: small letters without accents, and a space at both ends. */
-  title: string;
-  author: string;
+  title: string[];
+  /** The writer, and the other names of the book. */
+  author: string[];
+  /** The title and the writer without spaces, for people who type "mobydick". */
+  joined: string;
+  language: string;
   marks: string;
   /** Goes from 0 for the most popular book to about 16. */
   rareness: number;
 };
-
-const otherLetters: Record<string, string> = { ß: 'ss', æ: 'ae', œ: 'oe', ø: 'o', ł: 'l', đ: 'd' };
-
-/** "L’Été, 1" becomes "lete 1". Keeps tabs and line breaks. */
-export const fold = (text: string) =>
-  text
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\p{M}'’]/gu, '')
-    .replace(/[ßæœøłđ]/g, (letter) => otherLetters[letter])
-    .replace(/[^\p{L}\p{N}\n\t]+/gu, ' ');
 
 /** The columns are described in make-list.mjs. */
 function readRow(text: string): FoundBook {
@@ -62,168 +55,240 @@ function readRow(text: string): FoundBook {
   };
 }
 
-/** People type these, but they say nothing about the book. */
-const smallWords = new Set(
-  'a an and the of in on to by or book books novel novels pdf free read download'.split(' '),
-);
+// ---- Searching
 
 const maxResults = 40;
-const penalties = { title: 0, author: 1, titleStart: 2, titlePart: 4, both: 5, words: 6, topic: 8 };
-const penaltyForHalfWord = 8;
-const penaltyForTypo = 3;
-/** The app is for people who practise English, but the others can still be found. */
-const penaltyForOtherLanguage = 3;
-/** A word that so many books have is not a typo. */
-const commonWord = 20;
-/** With fewer results than this, similar words are tried too. */
-const fewResults = 5;
+const maxBrowsed = 60;
+/** A book gets these points when it does not fit well. The one with the fewest points comes first. */
+const penalties = {
+  halfWord: 2,
+  typo: 3,
+  /** Only the sound is the same. */
+  sound: 5,
+  /** The word is right, but another book has a similar one. */
+  otherWord: 4,
+  missingWord: 12,
+  /** For a title with many more words than somebody has typed. */
+  longTitle: 6,
+  topic: 7,
+  /** The app is for people who practise English, but the others can still be found. */
+  otherLanguage: 3,
+};
+/** A book with so many more points than the best one is not shown. */
+const maxDifference = 8;
+/** A word that costs more than this is another word: nobody types "potter" and means "mother". */
+const maxPenalty = 9;
+/** Old books have misspelled words too, such as "Guliver". So a word in only a few books may be a typing error. */
+const maxMisspelled = 3;
 
-/** How many letters must change to turn one word into the other. Gives up above `max`. */
-export function distance(a: string, b: string, max: number): number {
-  if (Math.abs(a.length - b.length) > max) return max + 1;
-  let previous = Array.from({ length: b.length + 1 }, (_, index) => index);
-  for (let i = 1; i <= a.length; i += 1) {
-    const row = [i];
-    for (let j = 1; j <= b.length; j += 1) {
-      const change = a[i - 1] === b[j - 1] ? 0 : 1;
-      row.push(Math.min(previous[j] + 1, row[j - 1] + 1, previous[j - 1] + change));
-    }
-    if (Math.min(...row) > max) return max + 1;
-    previous = row;
-  }
-  return previous[b.length];
+/** How many typing errors a word may have. */
+function maxTypos(word: string): number {
+  if (word.length < 4 || /^\d/.test(word)) return 0;
+  if (word.length < 6) return 1;
+  return word.length < 10 ? 2 : 3;
 }
 
-type Penalty = (row: Row) => number | null;
+/** What a typed word can stand for: words of the list, with the points that each of them costs. */
+type Meanings = Map<string, number>;
+
+type Query = {
+  /** `weight` is higher for a rare word, because it says more about the book. */
+  words: { text: string; meanings: Meanings; weight: number }[];
+  /** All words without spaces, if there are more than one. */
+  phrase: string | null;
+  /** The kind of books, if that is what the words are about. */
+  wish: Wish | null;
+};
+
+/** A book that could be the right one. `score` is the penalty and how rare the book is. The lowest one comes first. */
+type Candidate = { row: Row; penalty: number; score: number; hasAll: boolean };
+
+export type Found = {
+  books: FoundBook[];
+  /** No book has all the words, so these are only close to them. */
+  isOnlyClose: boolean;
+};
 
 export class BookList {
   private rows: Row[] = [];
   /** A rare book is in the files of several words. */
   private known = new Set<string>();
-  /** Every word of the list, and how often it is there. Made when somebody makes a typo. */
-  private vocabulary: Map<string, number> | null = null;
+  /** Every word of the list: its sound, and how many books have it. */
+  private vocabulary = new Map<string, { sound: string; count: number }>();
+  private meanings = new Map<string, Meanings>();
 
   /** `rank` is the place of the first book among all books, when the most popular one is 0. */
   add(text: string, rank: number) {
-    const folded = fold(text).split('\n');
     text.split('\n').forEach((row, index) => {
-      if (this.known.has(row)) return;
+      if (!row || this.known.has(row)) return;
       this.known.add(row);
-      const [, title, author] = folded[index].split('\t');
-      const [, , , language, marks] = row.split('\t', 5);
-      const rareness = Math.log2(rank + index + 1);
+      const [, title, author, language, marks, , , , otherNames = ''] = row.split('\t');
+      const titleWords = wordsOf(title);
+      const authorWords = wordsOf(`${author} ${otherNames}`);
       this.rows.push({
         text: row,
-        title: ` ${title.trim()} `,
-        author: ` ${author.trim()} `,
+        title: titleWords,
+        author: authorWords,
+        joined: `${titleWords.join('')} ${authorWords.join('')}`,
+        language,
         marks,
-        rareness: rareness + (language ? penaltyForOtherLanguage : 0),
+        rareness: Math.log2(rank + index + 1),
       });
-    });
-    this.vocabulary = null;
-  }
-
-  search(query: string): FoundBook[] {
-    const phrase = fold(query).trim();
-    if (!phrase) return [];
-    const allWords = phrase.split(' ');
-    const mainWords = allWords.filter((word) => !smallWords.has(word));
-    const words = mainWords.length > 0 ? mainWords : allWords;
-    const rows = this.best(penaltyFor(phrase, words));
-    if (rows.length < fewResults) {
-      for (const row of this.best(this.penaltyWithTypos(words))) {
-        if (!rows.includes(row)) rows.push(row);
+      for (const word of new Set([...titleWords, ...authorWords])) {
+        const entry = this.vocabulary.get(word);
+        if (entry) entry.count += 1;
+        else this.vocabulary.set(word, { sound: soundOf(word), count: 1 });
       }
-    }
-    return rows.map(({ text }) => readRow(text));
+    });
+    this.meanings.clear();
   }
 
-  private best(penalty: Penalty): Row[] {
-    const found: { row: Row; score: number }[] = [];
+  search(text: string): Found {
+    const query = this.understand(text);
+    const candidates: Candidate[] = [];
     for (const row of this.rows) {
-      const value = penalty(row);
-      if (value !== null) found.push({ row, score: value + row.rareness });
+      const candidate = compare(row, query);
+      if (candidate) candidates.push(candidate);
     }
-    return found
+    const isOnlyClose = !candidates.some(({ hasAll }) => hasAll);
+    const lowest = candidates.reduce((low, { penalty }) => Math.min(low, penalty), Infinity);
+    const books = candidates
+      .filter(({ penalty }) => penalty <= lowest + maxDifference)
       .sort((a, b) => a.score - b.score)
       .slice(0, maxResults)
-      .map(({ row }) => row);
+      .map(({ row }) => readRow(row.text));
+    return { books, isOnlyClose };
   }
 
-  private countWords(): Map<string, number> {
-    const counts = new Map<string, number>();
-    for (const { title, author } of this.rows) {
-      for (const word of `${title}${author}`.split(' ')) {
-        counts.set(word, (counts.get(word) ?? 0) + 1);
-      }
-    }
-    return counts;
-  }
-
-  private penaltyWithTypos(words: string[]): Penalty {
-    this.vocabulary ??= this.countWords();
-    const similarWords = words.map((word) => {
-      const similar = new Map([[word, 0]]);
-      if (word.length < 4 || this.vocabulary!.get(word)! >= commonWord) return similar;
-      const max = word.length > 7 ? 2 : 1;
-      for (const known of this.vocabulary!.keys()) {
-        const typos = distance(word, known, max);
-        if (typos <= max) similar.set(known, typos);
-      }
-      return similar;
+  private understand(text: string): Query {
+    const words = [...new Set(keyWords(text))];
+    const meanings = words.map((word) => this.meaningsOf(word));
+    words.forEach((word, index) => {
+      // "wonder land" is one word in the title.
+      const next = words[index + 1];
+      if (!next || !this.vocabulary.has(word + next)) return;
+      meanings[index] = new Map(meanings[index]).set(word + next, 1);
+      meanings[index + 1] = new Map(meanings[index + 1]).set(word + next, 0);
     });
-    return ({ title, author }) => {
-      const rowWords = `${title}${author}`.split(' ');
-      let penalty = 0;
-      for (const similar of similarWords) {
-        const typos = Math.min(...rowWords.map((word) => similar.get(word) ?? Infinity));
-        if (typos === Infinity) return null;
-        penalty += typos * penaltyForTypo;
-      }
-      return penalty;
+    const allWords = wordsOf(text);
+    return {
+      words: words.map((word, index) => ({
+        text: word,
+        meanings: meanings[index],
+        weight: this.weightOf(word, meanings[index]),
+      })),
+      phrase: allWords.length > 1 ? allWords.join('') : null,
+      wish: words.length > 0 ? wishOf(text) : null,
     };
   }
-}
 
-/** The kinds of books that all of these words can stand for, as the letters in the list. */
-function topicsFor(words: string[]): string[] {
-  const isHalfOf = (half: string, word: string) => half.length > 3 && word.startsWith(half);
-  return topics
-    .filter((topic) => {
-      const names = topic.words.split(' ');
-      return words.every((word) => names.some((name) => name === word || isHalfOf(word, name)));
-    })
-    .map(({ letter }) => letter);
-}
+  /** The most popular books of a kind, for people who just look around. */
+  browse(topic: string): FoundBook[] {
+    // '#' means that the cover is in the app. Picture books (A) have theirs at another address, and textbooks (B) none.
+    const isReadyAsPdf = topic === 'A' || topic === 'B';
+    return this.rows
+      .filter(({ language, marks }) => language === '' && !marks.includes('!'))
+      .filter(({ marks }) => marks.includes(topic) && (isReadyAsPdf || marks.includes('#')))
+      .slice(0, maxBrowsed)
+      .map((row) => readRow(row.text));
+  }
 
-/** Tells how badly a book fits, or null if it does not fit at all. */
-function penaltyFor(phrase: string, words: string[]): Penalty {
-  const topicLetters = topicsFor(words);
-  const starts = words.map((word) => ` ${word}`);
-  const wholeWords = words.map((word) => ` ${word} `);
-  const has = (text: string, parts: string[]) => {
-    for (const part of parts) if (!text.includes(part)) return false;
-    return true;
-  };
-  const withHalfWords = (penalty: number, text: string) =>
-    has(text, wholeWords) ? penalty : penalty + penaltyForHalfWord;
-
-  return ({ title, author, marks }) => {
-    let best = Infinity;
-    if (topicLetters.some((letter) => marks.includes(letter))) best = penalties.topic;
-    if (has(title, starts)) {
-      let penalty = penalties.words;
-      if (title.includes(` ${phrase}`)) penalty = penalties.titlePart;
-      if (title.startsWith(` ${phrase}`)) penalty = penalties.titleStart;
-      if (title === ` ${phrase} `) penalty = penalties.title;
-      best = Math.min(best, withHalfWords(penalty, title));
+  private weightOf(word: string, meanings: Meanings): number {
+    let count = this.vocabulary.get(word)?.count ?? 0;
+    if (count === 0) {
+      for (const meaning of meanings.keys()) count += this.vocabulary.get(meaning)?.count ?? 0;
     }
-    if (has(author, starts)) best = Math.min(best, withHalfWords(penalties.author, author));
-    if (best < Infinity) return best;
-    // A word of the title and a name.
-    const isInBoth = starts.every((start) => title.includes(start) || author.includes(start));
-    return isInBoth ? withHalfWords(penalties.both, title + author) : null;
-  };
+    return Math.log2(2 + this.rows.length / (1 + count));
+  }
+
+  private meaningsOf(word: string): Meanings {
+    const ready = this.meanings.get(word);
+    if (ready) return ready;
+    const meanings: Meanings = new Map();
+    const bookCount = this.vocabulary.get(word)?.count ?? 0;
+    const extra = bookCount > maxMisspelled ? penalties.otherWord : 0;
+    const max = maxTypos(word);
+    const sound = soundOf(word);
+    for (const [known, { sound: knownSound }] of this.vocabulary) {
+      if (known === word) meanings.set(known, 0);
+      else if (known.startsWith(word) && word.length > 1) {
+        meanings.set(known, penalties.halfWord);
+      } else if (word.length > 2 && !isSmallWord(known)) {
+        const typos = distance(word, known, max);
+        const isSameSound = sound === knownSound;
+        let penalty = Infinity;
+        if (typos <= max) penalty = (typos * penalties.typo) / (isSameSound ? 2 : 1);
+        else if (isSameSound && isClearSound(sound)) penalty = penalties.sound;
+        if (penalty + extra <= maxPenalty) meanings.set(known, penalty + extra);
+      }
+    }
+    this.meanings.set(word, meanings);
+    return meanings;
+  }
+
+  /** The files with the rare books for these words, also when a word has a typing error. */
+  filesFor(query: string): string[] {
+    const files = new Set<string>();
+    for (const word of keyWords(query)) {
+      files.add(rareFile(startOf(word)));
+      const meanings = [...this.meaningsOf(word)].sort((a, b) => a[1] - b[1]);
+      const isKnown = meanings.length > 0 && meanings[0][1] <= penalties.halfWord;
+      if (!isKnown)
+        for (const [meaning] of meanings.slice(0, 2)) files.add(rareFile(startOf(meaning)));
+    }
+    return [...files].slice(0, 10);
+  }
+}
+
+/** Returns null for a book that has too few of the words. */
+function compare(row: Row, { words, phrase, wish }: Query): Candidate | null {
+  let penalty = 0;
+  let count = 0;
+  let countInTitle = 0;
+  let weight = 0;
+  let allWeight = 0;
+  for (const word of words) {
+    allWeight += word.weight;
+    const inTitle = bestOf(word.meanings, row.title);
+    let best = Math.min(inTitle, bestOf(word.meanings, row.author));
+    const isJoined = best > 1 && word.text.length > 5 && row.joined.includes(word.text);
+    if (isJoined) best = 1;
+    if (best === Infinity) {
+      penalty += penalties.missingWord;
+      continue;
+    }
+    penalty += best;
+    count += 1;
+    weight += word.weight;
+    if (isJoined || inTitle === best) countInTitle += 1;
+  }
+  let hasAll = count === words.length;
+  // Two wrong words that fit the same book are no accident. For a single one, few letters may be wrong.
+  const isUnsure = words.length === 1 && penalty > words[0].text.length * 0.65;
+  if (isUnsure) hasAll = false;
+
+  // So "The Jungle Book" comes before "The Jungle".
+  if (phrase && row.joined.includes(phrase)) penalty -= 3;
+  // Somebody who types a name wants the books of this writer, and not those with long titles about them.
+  const titleShare = Math.min(1, countInTitle / row.title.length);
+  penalty += countInTitle > 0 ? penalties.longTitle * (1 - titleShare) : 1;
+
+  const isWished = wish !== null && fitsWish(row, wish);
+  if (isWished) {
+    // Somebody who types "french books" wants to read French, and not about France.
+    penalty = Math.min(penalty, wish.language ? 0 : penalties.topic);
+    hasAll = true;
+  }
+  if (!isWished && !(weight > allWeight / 2)) return null;
+  const isForeign = row.language !== '' && wish?.language !== row.language;
+  const score = penalty + row.rareness + (isForeign ? penalties.otherLanguage : 0);
+  return { row, penalty, score, hasAll };
+}
+
+function bestOf(meanings: Meanings, words: string[]): number {
+  let best = Infinity;
+  for (const word of words) best = Math.min(best, meanings.get(word) ?? Infinity);
+  return best;
 }
 
 // ---- Loading
@@ -231,13 +296,6 @@ function penaltyFor(phrase: string, words: string[]): Penalty {
 /** So many books are in popular.txt. The others are in the files of the words in their title and name. */
 export const popularCount = 3300;
 const rareFileCount = 1000;
-
-/** The words that say something about the book. "He" is a small word, but also a whole title. */
-export function keyWords(text: string): string[] {
-  const words = fold(text).split(' ').filter(Boolean);
-  const main = words.filter((word) => word.length > 2 && !smallWords.has(word));
-  return main.length > 0 ? main : words;
-}
 
 /** The first letters of a word decide in which file its books are. So half a word is enough to find them. */
 export const startOf = (word: string) => word.slice(0, 4);
@@ -275,11 +333,9 @@ function loadOnce(name: string, rank: number): Promise<void> {
 
 /** Loads the popular books, and the rare ones that have these words. */
 export async function loadBooksFor(query: string): Promise<void> {
-  const rareFiles = keyWords(query).map((word) => rareFile(startOf(word)));
-  await Promise.all([
-    loadOnce('popular.txt', 0),
-    ...rareFiles.map((name) => loadOnce(name, popularCount)),
-  ]);
+  await loadOnce('popular.txt', 0);
+  await Promise.all(list.filesFor(query).map((name) => loadOnce(name, popularCount)));
 }
 
 export const searchBooks = (query: string) => list.search(query);
+export const browseBooks = (topic: string) => list.browse(topic);

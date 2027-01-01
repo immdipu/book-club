@@ -36,6 +36,31 @@ lets-read/81ebcc3b-eb6b-488c-84b3-521b7cfa8c3f	Hippo's Muddy Mud	Let’s Read		+
 35134	L'Amérique sous le nom de pays de Fou-Sang	Charles Hippolyte Paravey	fr	h	
 60828	Du suffrage universel et de la manière de voter	Hippolyte Taine	fr	h	
 36469	Voyage d'un jeune grec à Paris (Vol. 2 of 2)	Hippolyte Mazier du Heaume	fr		
+42290	A Hundred and Seventy Chinese Poems			+!o	
+4194	Diary of Samuel Pepys — Volume 70: December 1668	Samuel Pepys		bh	
+74466	First through the Grand Canyon: Being the record of the pioneer exploration of the Colorado River in 1869-70	John Wesley Powell			
+45426	English Illustration 'The Sixties': 1855-70	Gleeson White		hj	14
+42195	Seventy years on the frontier	Alexander Majors		abh	
+8991	The fur country: or, Seventy degrees north latitude	Jules Verne		ax	
+38265	My Life in Many States and in Foreign Lands, Dictated in My Seventy-Fourth Year	George Francis Train		abht	
+19548	Autobiography of Seventy Years, Vol. 1-2	George Frisbie Hoar		bh	
+49336	Seventy Years Among Savages	Henry S. Salt		bq	
+44491	Blackwood's Edinburgh Magazine, Vol. 70, No. 434, December, 1851			eh	
+44361	Blackwood's Edinburgh Magazine, Vol. 70, No. 431, September 1851			aht	
+49163	Journal of a Soldier of the Seventy-First, or Glasgow Regiment, Highland Light Infantry, from 1806-1815			bhz	
+23204	Notes and Queries, Number 70, March 1, 1851			h	
+41131	Number 70, Berlin: A Story of Britain's Peril	William Le Queux		ehz	
+16033	The Atlantic Monthly, Volume 12, No. 70, August, 1863			hot	
+64332	From Seven to Seventy: Memories of a Painter and a Yankee	Edward Simmons		bj	3
+60449	Historical Record of the Seventy-first Regiment, Highland Light Infantry	Richard Cannon		hz	
+46629	Blackwood's Edinburgh Magazine, Volume 70, No. 433, November 1851			d	
+66993	Historical Record of the Seventy-Second Regiment, or the Duke of Albany's Own Highlanders	Richard Cannon		hz	
+67001	Historical Record of the Seventy-Third Regiment	Richard Cannon		hz	
+58707	Kirsteen: The Story of a Scotch Family Seventy Years Ago	Mrs. Oliphant		h	
+4817	The Rise of the Dutch Republic — Volume 16: 1569-70	John Lothrop Motley		h	
+76964	Blackwood's Edinburgh Magazine, Vol. 70, No. 432, October, 1851				
+8370	The Bible, Douay-Rheims, Book 70: 2 John			r	
+62649	History of the Seventy-Second Regiment of the North Carolina Troops in the War Between the States, 1861-'65	John Wetmore Hinsdale		hz	
 42525	Anciennes loix des François, conservées dans les coutumes angloises, recueillies par Littleton, Vol. I	Thomas Littleton and David Hoüard	fr	h	
 29887	Discours par Maximilien Robespierre — 17 Avril 1792-27 Juillet 1794	Maximilien Robespierre	fr	h	
 12356	Bref récit et succincte narration de la navigation faite en MDXXXV et MDXXXVI par le capitaine Jacques Cartier…	Jacques Cartier	fr	ht	

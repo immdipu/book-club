@@ -106,6 +106,53 @@ lets-read/02089fe6-1658-43df-a251-8033f923daaa	Polo from Planet Patchy	Let’s R
 60108	The legend of the blemished king, and other poems	James Henry Cousins		fov	
 76994	Neesby Court: or, Our pretty cousin	Ethel S. Cann		c	
 70697	Mousey: or, Cousin Robert's treasure	Eleanora H. Stooke		+c	
+71091	Father Duffy's story: a tale of humor and heroism, of life and death with the Fighting Sixty-ninth	Francis Patrick Duffy		bhz	3
+4183	Diary of Samuel Pepys — Volume 60: December 1667	Samuel Pepys		bh	
+42386	Sixty Years a Queen: The Story of Her Majesty's Reign	Herbert Maxwell		h	12
+48761	Sixty Folk-Tales from Exclusively Slavonic Sources			+fvy	
+19528	Sixty Years of California Song	Margaret Blake Alverson		bhj	4
+42680	Sixty Years in Southern California, 1853-1913	Harris Newmark		!bh	6
+47026	Fletcherism: What It Is; Or, How I Became Young at Sixty	Horace Fletcher			
+10075	A Narrative of the Life and Adventures of Venture, a Native of Africa, but Resident above Sixty Years in the…	Venture Smith		bh	
+20290	Perley's reminiscences of sixty years in the national metropolis, v. 1-2	Benjamin Perley Poore		bh	
+42961	The House With Sixty Closets: A Christmas Story for Young Folks and Old Children	Frank Samuel Child		+c	3
+24586	"The story of my life": (being reminiscences of sixty years' public service in Canada.)	Egerton Ryerson		bhr	4
+39851	Victorian Literature: Sixty Years of Books and Bookmen	Clement King Shorter		h	
+12694	History of the American Clock Business for the Past Sixty Years, and Life of Chauncey Jerome	Chauncey Jerome		bh	
+4966	Waverley; or, 'Tis sixty years since — Complete	Walter Scott		ah	
+44378	Blackwood's Edinburgh Magazine, Vol. 60, No. 374, December, 1846			ht	
+37113	The Sixty-First Second	Owen Johnson		e	
+47416	Sixty Squadron R.A.F.: A History of the Squadron from its Formation	A. J. L. Scott		hz	
+4964	Waverley; or, 'Tis sixty years since — Volume 1	Walter Scott		h	
+24803	Notes and Queries, Number 60, December 21, 1850				
+4965	Waverley; or, 'Tis sixty years since — Volume 2	Walter Scott		h	
+9996	"'Tis Sixty Years Since"	Charles Francis Adams		h	
+48536	The Motor Boys on the Border; Or, Sixty Nuggets of Gold	Clarence Young		+ac	
+37797	Blackwood's Edinburgh Magazine, Vol. 60, No. 373, November 1846			hz	
+36530	Blackwood's Edinburgh Magazine, Volume 60, No. 372, October 1846			no	
+19828	Reminiscences of Sixty Years in Public Affairs, Vol. 1	George S. Boutwell		bh	
+32255	Cathedral Cities of Spain: 60 Reproductions from Original Water Colours	W. W. Collins		j	19
+10077	The Atlantic Monthly, Volume 10, No. 60, October, 1862			h	
+70142	The story of Santa Klaus: Told for children of all ages from six to sixty	William S. Walsh		cfhv	4
+65503	60 New Trimmed Gift Ideas	Wm. E. Wright & Sons Co.		+	2
+35731	Blackwood's Edinburgh Magazine, Volume 60, No. 370, August 1846			hz	
+38231	Arguments before the Committee on Patents of the House of Representatives, on H. R. 11943, to Amend Title 60…	United States. Congress. House. Committee on Patents		hj	
+20109	Reminiscences of Sixty Years in Public Affairs, Vol. 2	George S. Boutwell		bh	
+38132	A Hundred and Sixty Books by Washington Authors				
+31353	Personal recollections of the war of 1861: as private, sergeant and lieutenant in the Sixty-first Regiment…	Charles A. Fuller		bhz	
+57663	Historical record of the Sixty-Seventh, or the South Hampshire Regiment	Richard Cannon		hz	
+61453	Sixty Years a Bookman, With Other Recollections and Reflections	Joseph Shaylor		b	
+35984	Blackwood's Edinburgh Magazine, Volume 60, No. 369, July 1846			t	
+8060	The Bible, King James version, Book 60: 1 Peter			r	
+24356	Sixty years with Plymouth Church	Stephen Morrell Griswold		bh	
+4805	The Rise of the Dutch Republic — Volume 05: 1559-60	John Lothrop Motley		h	
+66629	Historical Record of the Sixty-first, or the South Gloucestershire Regiment of Foot	Richard Cannon		hz	
+8360	The Bible, Douay-Rheims, Book 60: 2 Thessalonians			r	
+59017	Blackwood's Edinburgh Magazine, Volume 60, Number 371, September 1846				
+76544	Jérôme 60° latitude nord	Maurice Bedel	fr	+lu	
+61843	Exit From Asteroid 60	D. L. James		!ax	
+63742	Sixty-Year Extension	Alan Edward Nourse		+!x	
+16580	The Great Round World and What Is Going On In It, Vol. 1, No. 60, December 30, 1897			hs	
 27664	Zoölogische Philosophie	Jean Baptiste Pierre Antoine de Monet de Lamarck	nl	qs	
 38687	Zoological Mythology; or, The Legends of Animals, Volume 1 (of 2)	Angelo De Gubernatis		fv	
 53141	Popular Official Guide to the New York Zoological Park (September 1915)	William T. Hornaday		hn	10

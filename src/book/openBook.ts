@@ -29,7 +29,7 @@ async function load(
   errorMessage: (error: unknown) => string,
 ): Promise<OpenBook | null> {
   if (signal.aborted) return null;
-  set({ opening: title, openingNote: '' });
+  set({ opening: title, download: null });
   const opened = open();
   const cancelled = new Promise<null>((resolve) =>
     signal.addEventListener('abort', () => resolve(null)),
@@ -145,9 +145,10 @@ export async function openFound(found: FoundBook, signal: AbortSignal): Promise<
   let file: Blob | null = null;
   let url = '';
   const showProgress = (done: number, total: number) => {
-    const toMegabytes = (bytes: number) => Math.round(bytes / 1e6);
-    if (signal.aborted || total < 2e6) return;
-    set({ openingNote: `${toMegabytes(done)} of ${toMegabytes(total)} MB` });
+    if (signal.aborted) return;
+    // A very small book is there before anyone could read the numbers.
+    const isShown = total > 200_000 && done < total;
+    set({ download: isShown ? { done, total } : null });
   };
   const open = async () => {
     file = await getBook(found, signal, showProgress);

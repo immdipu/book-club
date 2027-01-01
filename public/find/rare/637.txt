@@ -290,6 +290,23 @@ lets-read/468895fd-2b76-4823-a414-e16bb4ac89e0	Welcome to the Forest	Let’s Rea
 11162	The Story of Little Black Mingo	Helen Bannerman		+ac	
 19648	Mingo, and Other Sketches in Black and White	Joel Chandler Harris		y	
 70097	A new note in the Christmas Carol	Clara Wood Mingins			
+50111	The Philippine Islands, 1493-1898, Volume 38, 1674-1683			h	
+5694	The Harvard Classics Volume 38			h	
+47373	The Strand Magazine, Vol. 07, Issue 38, February, 1894			aey	7
+49810	The Mentor: Napoleon Bonaparte, Serial No. 38	Ida M. Tarbell		bhz	
+5941	The History of Don Quixote, Volume 2, Part 38	Miguel de Cervantes Saavedra			
+4159	Diary of Samuel Pepys — Volume 38: September 1665	Samuel Pepys		bh	
+11465	The Atlantic Monthly, Volume 06, No. 38, December, 1860			hz	
+13362	Notes and Queries, Number 38, July 20, 1850			fhv	
+43203	Kensington, Notting Hill, and Paddington: with remembrances of the locality 38 years ago	An Old Inhabitant		h	
+29556	The American Missionary — Volume 38, No. 06, June, 1884			hr	
+29165	The American Missionary — Volume 38, No. 01, January, 1884			hr	
+55066	The Irish Penny Journal, Vol. 1 No. 38, March 20, 1841			hj	
+16139	The Great Round World and What Is Going On In It, Vol. 1, No. 38, July 29, 1897			chz	
+8038	The Bible, King James version, Book 38: Zechariah			r	
+10933	Punchinello, Volume 2, No. 38, December 17, 1870.			du	
+66232	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 38, Vol. I, September 20, 1884			h	
+8338	The Bible, Douay-Rheims, Book 38: Micheas			+hr	
 25494	The Young Alaskans	Emerson Hough		+ac	
 22409	A Woman who went to Alaska	May Kellogg Sullivan		abht	3
 20922	The Young Treasure Hunter; Or, Fred Stanley's Trip to Alaska	Frank V. Webster		+ac	

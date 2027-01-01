@@ -168,6 +168,298 @@
 77904	Théâtre	Honoré de Balzac	fr		
 57874	Verikosto	Honoré de Balzac	fi		
 75902	Naamioitua rakkautta	Honoré de Balzac	fi	l	
+57565	Le tragedie, gl'inni sacri e le odi di Alessandro Manzoni	Alessandro Manzoni	it	o	
+997	Divina Commedia di Dante: Inferno	Dante Alighieri	it	o	
+65391	Il Conte di Monte-Cristo	Alexandre Dumas and Auguste Maquet	it	h	
+60789	Storia dei musulmani di Sicilia, vol. III, parte II	Michele Amari	it	h	
+27919	Abissinia: Giornale di un viaggio	Giuseppe Vigoni	it	t	2
+49337	Storia degli Italiani, vol. 01 (di 15)	Cesare Cantù	it	h	
+33954	Il libro della cucina del sec. XIV, testo di lingua non mai fin qui stampato		it	hk	
+1009	La Divina Commedia di Dante: Inferno	Dante Alighieri	it	o	
+71115	Storia degli Italiani, vol. 11 (di 15)	Cesare Cantù	it	h	
+60788	Storia dei musulmani di Sicilia, vol. III, parte I	Michele Amari	it	h	
+59047	La scienza in cucina e l'arte di mangiar bene	Pellegrino Artusi	it	k	
+46599	Le lettere di Michelangelo Buonarroti	Michelangelo Buonarroti	it	bj	
+69981	Storia degli Italiani, vol. 08 (di 15)	Cesare Cantù	it	h	
+998	Divina Commedia di Dante: Purgatorio	Dante Alighieri	it	o	
+40299	Memorie di un vecchio carbonaro ravegnano	Primo Uccellini	it	bh	
+44069	Storia delle repubbliche italiane dei secoli di mezzo, v. 10 (of 16)	J.-C.-L. Simonde de Sismondi	it	hz	
+46887	Storia dei musulmani di Sicilia, vol. I	Michele Amari	it	h	
+53110	Trattato generale di Archeologia e Storia dell'Arte: Italica, Etrusca e Romana	Iginio Gentile and Serafino Ricci	it	hj	6
+71290	Storia degli Italiani, vol. 12 (di 15)	Cesare Cantù	it	h	
+999	Divina Commedia di Dante: Paradiso	Dante Alighieri	it	o	
+48769	Compendio di psicologia	Wilhelm Max Wundt	it	p	
+1011	La Divina Commedia di Dante: Paradiso	Dante Alighieri	it	o	
+47461	Dalle Novelle di Canterbury	Geoffrey Chaucer	it	y	
+61305	Cronaca di Fra Salimbene parmigiano vol. II	da Parma Salimbene	it	h	
+26171	La volpe di Sparta	Luciano Zùccoli	it		
+73485	Storia degli Italiani, vol. 15 (di 15)	Cesare Cantù	it	h	
+77906	Pagine di storia letteraria	Giosuè Carducci	it		
+48445	L'assedio di Firenze	Francesco Domenico Guerrazzi	it	h	4
+67296	Storia della Repubblica di Firenze v. 2/3	Gino Capponi	it	h	
+63560	Storia degli Italiani, vol. 03 (di 15)	Cesare Cantù	it	h	
+37931	Un'avventura di viaggio	Roberto Bracco	it	dlu	
+48934	I primi due secoli della storia di Firenze, v. 2	Pasquale Villari	it	h	
+38698	Dal mio verziere : saggi di polemica e di critica	Jolanda	it		
+48114	Apologia della vita politica di F.-D. Guerrazzi	Francesco Domenico Guerrazzi	it	bh	
+62400	La Carrozza di tutti	Edmondo De Amicis	it		
+1010	La Divina Commedia di Dante: Purgatorio	Dante Alighieri	it	o	
+44714	I Viaggi di Marco Polo	Marco Polo and Jules Verne	it	ah	
+76598	Ricordi di gioventù: Cose vedute o sapute - 1847-1860	Giovanni Visconti Venosta	it	bh	
+70898	Storia degli Italiani, vol. 10 (di 15)	Cesare Cantù	it	hj	
+44797	Ettore Fieramosca: ossia, La disfida di Barletta	Massimo d' Azeglio	it	h	
+46914	Il libro di Don Chisciotte	Edoardo Scarfoglio	it		
+27640	Ricordi di Londra	Edmondo De Amicis and Louis Simonin	it	t	
+71554	Storia degli Italiani, vol. 13 (di 15)	Cesare Cantù	it	h	
+69247	Storia degli Italiani, vol. 07 (di 15)	Cesare Cantù	it	h	
+50649	Istoria civile del Regno di Napoli, v. 9	Pietro Giannone	it	h	
+43459	I Puritani di Scozia, vol. 2	Walter Scott	it	hz	
+76349	Marcantonio Colonna alla battaglia di Lepanto	Alberto P. Guglielmotti	it	hz	
+47665	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 2	Ali Bey	it	ht	
+50648	Istoria civile del Regno di Napoli, v. 8	Pietro Giannone	it	h	
+46663	L'Antologia di Gian Pietro Vieusseux	Paolo Prunas	it	bh	
+46888	Storia dei musulmani di Sicilia, vol. II	Michele Amari	it	h	
+47328	Cronaca della rivoluzione di Milano	Leone Tettoni	it	h	
+50646	Istoria civile del Regno di Napoli, v. 6	Pietro Giannone	it	h	
+48850	Il codice di Perelà	Aldo Palazzeschi	it	!	
+21420	La trovatella di Milano	Carolina Invernizio	it	h	
+25265	Il cristianesimo e la religione di domani	Romolo Murri	it	qr	
+48490	Pasquale Paoli; ossia, la rotta di Ponte Nuovo	Francesco Domenico Guerrazzi	it	h	3
+58479	Ben Hur: Una storia di Cristo	Lew Wallace	it	h	
+45594	Sotto il velame: Saggio di un'interpretazione generale del poema sacro	Giovanni Pascoli	it	q	
+52281	La casa e la famiglia di Masaniello	Bartolommeo Capasso	it	bh	
+40326	Traduzione di Elia Morpurgo de' Discorsi Ebraici di Tolleranza e Felicità	Naphtali Herz Wessely and Elia Morpurgo	it	hqr	
+72566	Il processo di Verre: Un capitolo di storia romana	Ettore Ciccotti	it	h	
+42881	La promessa sposa di Lammermoor, Tomo 1 (of 3)	Walter Scott	it	hl	
+43360	Fotografia senza.... - Notte di neve - La chiacchierina	Roberto Bracco	it	d	
+67297	Storia della Repubblica di Firenze v. 3/3	Gino Capponi	it	h	
+47102	L'arte di far debiti	Antonio Ghislanzoni	it	u	
+25211	Il processo e l'assoluzione di "Mafarka il Futurista"	F. T. Marinetti and others	it	hj	
+43803	Storia delle repubbliche italiane dei secoli di mezzo, v. 04 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+50643	Istoria civile del Regno di Napoli, v. 3	Pietro Giannone	it	h	
+54001	Il nipotismo di Roma, or, The History of the Popes Nephews	Gregorio Leti		h	
+43802	Storia delle repubbliche italiane dei secoli di mezzo, v. 03 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+46100	Vita di Andrea Doria, Volume I	Francesco Domenico Guerrazzi	it	bhz	
+50645	Istoria civile del Regno di Napoli, v. 5	Pietro Giannone	it	h	
+46352	Gli ultimi giorni di Goldoni	Valentino Carrera	it	d	
+42316	La conquista di Roma	Matilde Serao	it	h	
+41600	I Bagni di Lucca, Coreglia e Barga	Arnaldo Bonaventura	it	ht	4
+61179	Viaggi di Gulliver nelle lontane regioni	Jonathan Swift	it	au	9
+42882	La promessa sposa di Lammermoor, Tomo 2 (of 3)	Walter Scott	it	hl	
+66347	Storia degli Italiani, vol. 06 (di 15)	Cesare Cantù	it	h	
+38298	Isabella Orsini, duchessa di Bracciano	Francesco Domenico Guerrazzi	it	h	
+44168	Storia delle repubbliche italiane dei secoli di mezzo, v. 11 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+76141	Note di un viaggio in Persia nel 1862	Filippo De Filippi	it	t	
+50647	Istoria civile del Regno di Napoli, v. 7	Pietro Giannone	it	hz	
+29082	Scritti di Giuseppe Mazzini, Politica ed Economia, Vol. I	Giuseppe Mazzini	it	bh	
+43458	I Puritani di Scozia, vol. 1	Walter Scott	it	hz	
+30771	L'ignoto: Novelle	Salvatore Di Giacomo	it	y	
+63363	Storia degli Italiani, vol. 02 (di 15)	Cesare Cantù	it	hz	
+47051	Descrittione del regno di Scotia	Petruccio Ubaldini		h	
+70722	Storia degli Italiani, vol. 09 (di 15)	Cesare Cantù	it	h	
+46297	La quaderna di Nanni	Valentino Carrera	it	d	
+47664	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 1	Ali Bey	it	ht	
+47667	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 4	Ali Bey	it	ht	
+34346	L'amore di Loredana	Luciano Zùccoli	it		
+61304	Cronaca di Fra Salimbene parmigiano vol. I	da Parma Salimbene	it	bh	
+43689	Storia delle repubbliche italiane dei secoli di mezzo, v. 01 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+50644	Istoria civile del Regno di Napoli, v. 4	Pietro Giannone	it	h	
+40819	Dizionario storico-critico degli scrittori di musica e de' più celebri artisti, vol. 3	Giuseppe Bertini	it	bhj	
+57780	Lettere di Lodovico Ariosto	Lodovico Ariosto	it	bh	
+43690	Storia delle repubbliche italiane dei secoli di mezzo, v. 02 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+45698	Al di là: romanzo	Alfredo Oriani	it		
+54167	Commentario de le piu notabili, & mostruose cose d'Italia, & di altri luoghi di lingua aramea in Italiana…	Ortensio Landi	it	ht	
+49223	Fuochi di bivacco	Alfredo Oriani	it		
+73535	Il tramonto di una civiltà, vol. 2 (di 2): O la fine della Grecia antica	Corrado Barbagallo	it	hz	
+19048	Storia di un'anima	Ambrogio Bazzero	it		
+48530	Giardino di Ricreatione	John Florio	it	f	
+46211	Ombre di occaso	Alfredo Oriani	it		
+68663	L'anfiteatro Flavio nei suoi venti secoli di storia	Mariano Colagrossi	it	hj	8
+53287	L'Incendiario; col rapporto sulla vittoria futurista di Trieste	Aldo Palazzeschi	it	!	
+60586	Il fantasma di Canterville e il delitto di Lord Savile	Oscar Wilde	it	ux	
+76678	Storia della città di Roma nel medio evo, vol. 2/8: dal secolo V al XVI	Ferdinand Gregorovius	it	h	
+43948	Storia delle repubbliche italiane dei secoli di mezzo, v. 08 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+47666	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 3	Ali Bey	it	ht	
+48267	Vita di Francesco Burlamacchi	Francesco Domenico Guerrazzi	it	bh	
+77283	Storia della città di Roma nel medio evo, vol. 3/8: dal secolo V al XVI	Ferdinand Gregorovius	it		
+43859	Storia delle repubbliche italiane dei secoli di mezzo, v. 06 (of 16)	J.-C.-L. Simonde de Sismondi	it	hz	
+42271	La Madonna di Mamà: Romanzo del tempo della guerra	Alfredo Panzini	it		
+60092	La donna nella vita e nelle opere di Giacomo Leopardi	Emma Boghen Conigliani	it	bo	
+42347	Viaggio di un povero letterato	Alfredo Panzini	it		
+42847	Storia della Guerra della Independenza degli Stati Uniti di America, vol. 2	Carlo Botta	it	hz	
+42883	La promessa sposa di Lammermoor, Tomo 3 (of 3)	Walter Scott	it	hl	
+44170	Storia delle repubbliche italiane dei secoli di mezzo, v. 13 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+70993	L'Uomo di Fuoco	Emilio Salgari	it	a	3
+28403	Racconti umoristici: In cerca di morte; Re per ventiquattrore	Iginio Ugo Tarchetti	it	uy	
+40818	Dizionario storico-critico degli scrittori di musica e de' più celebri artisti, vol. 2	Giuseppe Bertini	it	hj	
+30766	Chiose alla cantica dell'Inferno di Dante Alighieri	Jacopo Alighieri	it		
+25197	Mentana e il dito di Dio	Ernesto Pozzi	it	bh	
+48820	La trilogia di Dorina: Commedia in 3 atti	Gerolamo Rovetta	it	d	
+43460	I Puritani di Scozia, vol. 3	Walter Scott	it	hz	
+43115	...Sorella di Messalina: Romanzo	Annie Vivanti	it		
+50641	Istoria civile del Regno di Napoli, v. 1	Pietro Giannone	it	h	
+42846	Storia della Guerra della Independenza degli Stati Uniti di America, vol. 1	Carlo Botta	it	h	
+43804	Storia delle repubbliche italiane dei secoli di mezzo, v. 05 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+72139	Il tallone di ferro	Jack London	it	x	
+40817	Dizionario storico-critico degli scrittori di musica e de' più celebri artisti, vol. 1	Giuseppe Bertini	it	bj	
+46101	Vita di Andrea Doria, Volume II	Francesco Domenico Guerrazzi	it	bhz	
+53801	La moglie di Sua Eccellenza	Gerolamo Rovetta	it		
+48600	Vita di Guarino Veronese	Remigio Sabbadini	it	bh	
+50642	Istoria civile del Regno di Napoli, v. 2	Pietro Giannone	it	h	
+41473	Vita e avventure di Riccardo Joanna: romanzo	Matilde Serao	it		
+47041	Trionfi di donna (novelle)	Alfredo Panzini	it	y	
+44364	Storia delle repubbliche italiane dei secoli di mezzo, v. 15 (of 16)	J.-C.-L. Simonde de Sismondi	it	hz	
+41257	L'evoluzione di Giosuè Carducci	Alfredo Panzini	it	b	
+11684	Il sogno di Scipione	Pietro Metastasio	it	dfhv	
+19024	La battaglia di Benevento: Storia del secolo XIII	Francesco Domenico Guerrazzi	it	h	
+72866	Storia degli Italiani, vol. 14 (di 15)	Cesare Cantù	it	h	
+49310	La lanterna di Diogene	Alfredo Panzini	it		
+67295	Storia della Repubblica di Firenze v. 1/3	Gino Capponi	it	h	
+34735	Il tamburo di fuoco: Dramma africano di calore, colore, rumori, odori	F. T. Marinetti	it	d	
+6938	Rime di Tullia d'Aragona, cortigiana del secolo XVI	Tullia d' Aragona	it	o	
+49963	I Paralipomeni del Lucifero di Mario Rapisardi	Luigi Capuana	it	o	
+34352	La Repubblica di Venezia e la Persia	Guglielmo Berchet	it	h	
+69176	Cenno storico sull'antichissima città di Ruvo nella Peucezia	Giovanni Jatta	it	h	
+49394	Ricordi intorno alle Cinque Giornate di Milano (18-22 marzo 1848)	Luigi Torelli	it	hz	
+29325	Scritti di Giuseppe Mazzini, Politica ed Economia, Vol. II	Giuseppe Mazzini	it	h	
+43860	Storia delle repubbliche italiane dei secoli di mezzo, v. 07 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+44365	Storia delle repubbliche italiane dei secoli di mezzo, v. 16 (of 16)	J.-C.-L. Simonde de Sismondi	it	hz	
+65006	Storia degli Italiani, vol. 05 (di 15)	Cesare Cantù	it	h	
+78619	Storia della città di Roma nel medio evo, vol. 5/8: dal secolo V al XVI	Ferdinand Gregorovius	it		
+30984	Gli avvenimenti di Sicilia e le loro cause	Napoleone Colajanni	it	h	
+42848	Storia della Guerra della Independenza degli Stati Uniti di America, vol. 3	Carlo Botta	it	hz	
+48672	L'ora topica di Carlo Dossi	Gian Pietro Lucini	it	b	
+69901	Cronica di Matteo Villani, vol. 4	Matteo Villani	it	h	
+30164	Le monete di Venezia descritte ed illustrate da Nicolò Papadopoli Aldobrandini, v. 1	Nicolò Papadopoli Aldobrandini	it	h	
+60498	Storia di Milano, vol. 2	Pietro Verri	it	h	
+75829	Degli ultimi casi di Romagna	Massimo d' Azeglio	it	h	
+11206	Compendio di Chimica Fisiologica	A. Cominelli	it	s	
+46495	Memorie di Giuda, vol. II	Ferdinando Petruccelli della Gattina	it	h	
+31077	Raggio di Dio: Romanzo	Anton Giulio Barrili	it	h	
+58579	Miei Pensieri di varia Umanità	Giovanni Pascoli	it	q	
+40820	Dizionario storico-critico degli scrittori di musica e de' più celebri artisti, vol. 4	Giuseppe Bertini	it	bj	
+48926	I primi due secoli della storia di Firenze, v. 1	Pasquale Villari	it	h	
+49429	Mezzo secolo di patriotismo: Saggi storici	Romualdo Bonfadini	it	h	
+46494	Memorie di Giuda, vol. I	Ferdinando Petruccelli della Gattina	it	h	
+66925	Lady Rum-Di-Doodle-Dum's Children	Samuel Benjamin Dickson		+!acf	
+69900	Cronica di Matteo Villani, vol. 3	Matteo Villani	it	h	
+73640	Il diario di un viandante: (Dal deserto al Mar Glaciale)	Antonio Beltramelli	it	t	8
+53768	Progetto filosofico di una completa riforma del culto e dell'educazione politico-morale del popolo ebreo, Tomo…	Aron Fernando	it	hqr	
+42927	Il diritto di vivere: Dramma in tre atti	Roberto Bracco	it	d	
+42849	Storia della Guerra della Independenza degli Stati Uniti di America, vol. 4	Carlo Botta	it	hz	
+56655	Guida per la costituzione e per l'impianto di latterie sociali cooperative	Carlo Besana	it	i	
+73796	I pescatori di trepang	Emilio Salgari	it	a	5
+64291	Come prima meglio di prima: Commedia in tre atti	Luigi Pirandello	it	d	
+20062	Lo assedio di Roma	Francesco Domenico Guerrazzi	it	h	
+43949	Storia delle repubbliche italiane dei secoli di mezzo, v. 09 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+15891	Französisch-slavische Kämpfe in der Bocca di Cattaro 1806-1814.	Nikolaj Velimirović	de	hz	
+70335	La peste di Milano del 1630	Giuseppe Ripamonti	it	hz	
+35800	A «San Francisco» : Un atto	Salvatore Di Giacomo	it	d	
+69898	Cronica di Matteo Villani, vol. 1	Matteo Villani	it	h	
+44169	Storia delle repubbliche italiane dei secoli di mezzo, v. 12 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
+76090	Memorie di Emma Lyonna, vol. 2/8	Alexandre Dumas	it	hl	
+65610	Il Lago di Como e il Pian d'Erba: Escursioni autunnali	Pier Ambrogio Curti	it	t	3
+27657	Het bergland van den Roewenzori	Luigi Amedeo di Savoia	nl	ht	2
+75269	La Palingenesi di Roma: (da Livio a Machiavelli)	Guglielmo Ferrero and Leo Ferrero	it	hq	
+26866	Le monete dei possedimenti veneziani di oltremare e di terraferma descritte ed illustrate da Vincenzo Lazari	Vincenzo Lazari	it	h	
+48335	Viaggio pel lago di Como	Giambatista Giovio	it	ht	
+54301	Biografia di Giuseppe Garibaldi	Gian Battista Cuneo	it	bh	
+26701	Illustrazione delle medaglie dei dogi di Venezia denominate Oselle	Leonardo Manin	it	h	
+60864	I viaggi di Gio. da Mandavilla, vol. 1	John Mandeville	it	t	
+46941	Storia delle cinque gloriose giornate di Milano nel 1848	Antonio Vismara	it	hz	
+7121	Da Firenze a Digione: Impressioni di un reduce Garibaldino	Ettore Socci	it	bhz	
+64551	Storia di Carlomagno vol. 1/2	M. Capefigue	it	h	
+58248	Il Conte di Virtù vol. 2/2	Carlo Belgiojoso	it	h	
+6887	Il Sacro Macello Di Valtellina	Cesare Cantù	it	h	
+76695	Racconti di guerra: (Maggio 1915 - Novembre 1916)	Luigi Ambrosini	it	hz	
+27156	Fior di passione	Matilde Serao	it		
+27091	Falco della rupe; O, La guerra di Musso	Giambattista Bazzoni	it	ah	
+60499	Storia di Milano, vol. 3	Pietro Verri	it	hz	
+65179	Il piccolo focolare: Ricette di cucina per la massaia economa	Giulia Lazzari-Turco	it	k	
+76096	Memorie di Emma Lyonna, vol. 8/8	Alexandre Dumas	it	h	
+57040	Novelle Napolitane	Salvatore Di Giacomo	it	y	
+59919	Il roccolo di Sant'Alipio	Antonio Caccianiga	it	h	
+35405	Ricordi di un garibaldino dal 1847-48 al 1900. vol. I	Augusto Elia	it	bh	
+64845	Lumìe di Sicilia: Commedia in un atto	Luigi Pirandello	it	d	
+75645	Con Garibaldi alle porte di Roma: (1867) Ricordi e note	Anton Giulio Barrili	it	hz	
+66537	Del governo della peste e della maniera di guardarsene	Lodovico Antonio Muratori	it	h	
+76094	Memorie di Emma Lyonna, vol. 6/8	Alexandre Dumas	it	h	
+64393	Lettere di molte valorose donne	Ortensio Landi	it	h	
+69899	Cronica di Matteo Villani, vol. 2	Matteo Villani	it	h	
+58247	Il Conte di Virtù vol. 1/2	Carlo Belgiojoso	it	h	
+76095	Memorie di Emma Lyonna, vol. 7/8	Alexandre Dumas	it	h	
+60865	I viaggi di Gio. da Mandavilla, vol. 2	John Mandeville	it	fhtv	
+64605	Storia degli Italiani, vol. 04 (di 15)	Cesare Cantù	it	h	
+76091	Memorie di Emma Lyonna, vol. 3/8	Alexandre Dumas	it	h	
+13627	Memorie del Presbiterio: Scene di Provincia	Emilio Praga	it		
+19885	L'arte di prender marito	Paolo Mantegazza	it		
+60497	Storia di Milano, vol. 1	Pietro Verri	it	h	
+17847	Rime di Argia Sbolenfi	Olindo Guerrini	it	ou	
+62384	Alcibiade, la critica e il secolo di Pericle	Felice Cavallotti	it	h	
+76715	La signora Inger di Östrot	Henrik Ibsen	it	d	
+17853	Ricordi di Parigi	Edmondo De Amicis	it	t	
+71041	Sorrisi di gioventù: Ricordi e note	Anton Giulio Barrili	it	b	
+71678	Prima di partire: nuovi racconti	Enrico Castelnuovo	it	y	
+35716	Ricordi di un garibaldino dal 1847-48 al 1900. vol. II	Augusto Elia	it		
+16952	In chiave di baritono	Antonio Ghislanzoni	it	h	
+35947	Assunta Spina: In due atti	Salvatore Di Giacomo	it	d	
+76473	Storia della città di Roma nel medio evo, vol. 1/8: dal secolo V al XVI	Ferdinand Gregorovius	it	h	
+76089	Memorie di Emma Lyonna, vol. 1/8	Alexandre Dumas	it	h	
+60183	Nella vita: novelle	Salvatore Di Giacomo	it	y	
+73587	La prima donna	Ferdinando Di Giorgi	it		
+65073	La vita di Cola di Rienzo	Gabriele D'Annunzio	it	bh	
+17849	La contessa di Karolystria: Storia tragicomica	Antonio Ghislanzoni	it		
+76093	Memorie di Emma Lyonna, vol. 5/8	Alexandre Dumas	it	h	
+15139	Notizie del pubblico giardino de' semplici di Padova compilate intorno l'anno 1771	Giovanni Marsili	it	hns	
+63058	Saggio di ricerche sulla satira contro il villano	Domenico Merlini	it	h	
+76516	Memorie d'un disertore, vol. 1/3: storia d'una famiglia di patriotti	Giuseppe Guerzoni	it	ah	
+17834	La Zaffetta: Raccolta di rarissimi opuscoli italiani degli XV e XVI secoli II	Lorenzo Venier	fr	ou	
+31000	Dal molino di Cerbaia a Cala Martina	Guelfo Guelfi	it	bhz	
+73534	Il tramonto di una civiltà, vol. 1 (di 2): O la fine della Grecia antica	Corrado Barbagallo	it	h	
+64004	La spedizione di Carlo VIII in Italia	Marino Sanudo	it	hz	
+73895	Memorie della vita di Giosue Carducci (1835-1907)	Giuseppe Chiarini	it	b	
+62538	La leggenda di Saladino	Gaston Bruno Paulin Paris	it	fhv	
+60543	La sposa di Mènecle: Comedia in un prologo e tre atti, con note	Felice Cavallotti	it	du	
+35801	'O voto: Scene popolari napoletane in tre atti	Salvatore Di Giacomo	it	d	
+70020	La spada di fuoco: racconto	Anton Giulio Barrili	it		
+28325	Gli 'ismi' contemporanei: (Verismo, Simbolismo, Idealismo, Cosmopolitanismo) ed altri saggi di critica…	Luigi Capuana	it		
+29873	Mattinate napoletane	Salvatore Di Giacomo	it	y	
+34641	Gl'ingannati degli accademici intronati di Siena		it	!du	
+70663	Le idee di una donna	Neera	it	q	
+64106	Il tesoro di Donnina	Salvatore Farina	it		
+76635	Le relazioni politiche di Roma con l'Egitto dalle origini al 50 a. C.	Corrado Barbagallo	it	h	
+70208	La vendetta di Zoe: Aristocrazia I	Vittorio Bersezio	it	h	
+64736	Saper vivere: Norme di buona creanza	Matilde Serao	it		
+71295	Le lotte di classe in Francia dal 1848 al 1850	Karl Marx	it	h	
+64552	Storia di Carlomagno vol. 2/2	M. Capefigue	it	h	
+76092	Memorie di Emma Lyonna, vol. 4/8	Alexandre Dumas	it	h	
+34055	Charles Di Tocca: A Tragedy	Cale Young Rice		+dh	
+71403	Lodovico il Moro: o Condizioni, usi, costumi, singolarità e memorabili avvenimenti di Milano sulla fine del…	Giovanni Campiglio	it	h	
+74218	Il muto di Gallura: Racconto storico sardo	Enrico Costa	it	h	
+78881	La storia di Girolamo Savonarola e de' suoi tempi, volume 2 (of 2)	Pasquale Villari	it		
+65680	Il castello di Trezzo: Novella storica	Giambattista Bazzoni	it	h	
+34517	Messere Arlotto Mainardi, Pievano di S. Cresci a Maciuoli	Francesco Domenico Guerrazzi	it	u	
+69902	Cronica di Matteo Villani, vol. 5	Matteo Villani	it	h	
+76517	Memorie d'un disertore, vol. 2/3: storia d'una famiglia di patriotti	Giuseppe Guerzoni	it	h	
+70905	Le confessioni di fra Gualberto: storia del secolo XIV	Anton Giulio Barrili	it	h	
+75197	La giovinezza di Giulio Cesare, Volume 2 (of 2)	Giuseppe Rovani	it	h	
+32193	La messa di nozze; Un sogno; La bella morte	Federico De Roberto	it		
+75196	La giovinezza di Giulio Cesare, Volume 1 (of 2)	Giuseppe Rovani	it	h	
+36212	La rivoluzione di Milano dell'Aprile 1814	Leopoldo Armaroli and Carlo Verri	it	h	
+19886	Fiore di leggende		it	afv	
+78880	La storia di Girolamo Savonarola e de' suoi tempi, volume 1 (of 2)	Pasquale Villari	it		
+19884	Fante di picche	Salvatore Farina	it		
+76518	Memorie d'un disertore, vol. 3/3: storia d'una famiglia di patriotti	Giuseppe Guerzoni	it	h	
+70376	Il segreto di Matteo Arpione: Aristocrazia II	Vittorio Bersezio	it		
+77118	La figlia di Jefte: commedia in un atto	Felice Cavallotti	it		
+26717	I suicidi di Parigi	Ferdinando Petruccelli della Gattina	it	l	
+78188	Storia della città di Roma nel medio evo, vol. 4/8: dal secolo V al XVI	Ferdinand Gregorovius	it		
+27158	Il peccato di Loreta	Alberto Boccardi	it		
+78242	Le donne di Nerone: romanzo	Luigi Capranica	it		
+57160	Dell'antico stato del lago di Pusiano nell'alto Milanese	Carlo Redaelli	it	hs	
+57977	Voli di guerra: Impressioni di un giornalista pilota	Otello Cavara	it	bhz	
+77044	Una misura eccezionale dei Romani, Il senatus-consultum ultimum: (studio di storia e di diritto pubblico…	Corrado Barbagallo	it	h	
+76908	Sul libro degli ultimi casi di Romagna e sulle speranze d'Italia fondate su Carlo Alberto: Parole a Massimo…		it	h	
 21975	The Barbadoes Girl: A Tale for Young People	Mrs. Hofland		c	
 46453	Die Regeln des Anstands, der Höflichkeit und der guten Sitte.	Ignaz Lehmann	de		
 35193	A Season at Harrogate	Mrs. Hofland		ou	

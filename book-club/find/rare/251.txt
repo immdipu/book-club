@@ -261,6 +261,15 @@ lets-read/993dc336-27d2-49e2-9441-48eb006e2138	The Beard of Young Goad	Let’s R
 4105	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 5	Azel Ames		h	
 4103	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 3	Azel Ames		h	
 4102	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 2	Azel Ames		h	
+21261	The Attempted Assassination of ex-President Theodore Roosevelt	Oliver E. Remey and others		hz	2
+4073	Ex Voto: An Account of the Sacro Monte or New Jerusalem at Varallo-Sesia	Samuel Butler		hjrt	6
+77174	The life of Abdel Kader, ex-sultan of the Arabs of Algeria	Charles Henry Churchill			
+38906	Ex-President John Quincy Adams in Pittsburgh in 1843	Wilson McCandless and John Quincy Adams		bh	
+62127	On the Processes for the Production of Ex Libris (Book-Plates)	John Vinycomb		j	6
+28502	The Busted Ex-Texan, and Other Stories	W. H. H. Murray		auy	
+58176	The Life and Experiences of an Ex-Convict in Port Macquarie	Woomera		bh	
+77558	Black America: A study of the ex-slave and his late master	W. Laird Clowes			
+28543	Rex Ex Machina	Frederic Max		xy	
 28473	Boken om lille-bror: Ett äktenskaps roman	Gustaf af Geijerstam	sv		
 38281	Der König Candaules: Drama in drei Akten	André Gide	de	+d	
 46912	Der Schwierige: Lustspiel in drei Akten	Hugo von Hofmannsthal	de	+d	

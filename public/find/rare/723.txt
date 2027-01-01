@@ -40,6 +40,24 @@
 77614	La arlesiana: Drama en tres actos y cinco cuadros	Alphonse Daudet	es		
 63145	Electra: Drama em cinco actos	Benito Pérez Galdós	pt	d	
 27154	Fibble, D.D.	Irvin S. Cobb		u	
+23690	Blackwood's Edinburgh Magazine, Volume 61, No. 378, April, 1847			h	
+21566	The Good Old Songs We Used to Sing, '61 to '65	Osborn H. Oldroyd		+hjz	
+24972	Reminiscences of Forts Sumter and Moultrie in 1860-'61	Abner Doubleday		hz	
+23572	Blackwood's Edinburgh Magazine, Volume 61, No. 379, May, 1847			h	
+26484	Blackwood's Edinburgh Magazine, Volume 61, No. 380, June, 1847			ht	
+18278	Blackwood's Edinburgh Magazine - Volume 61, No. 376, February, 1847			b	
+34843	The Boys of '61	Charles Carleton Coffin		bhz	8
+4126	Diary of Samuel Pepys — Volume 09: January/February/March 1660-61	Samuel Pepys		+bh	
+38554	The Crisis of Eighteen Hundred and Sixty-One in the Government of the United States.	Abel D. Streight		h	
+4185	Diary of Samuel Pepys — Volume 61: January 1667-68	Samuel Pepys		bh	
+16404	Notes and Queries, Number 61, December 28, 1850			fhv	
+11158	The Atlantic Monthly, Volume 10, No. 61, November, 1862				
+8061	The Bible, King James version, Book 61: 2 Peter			r	
+31859	Blackwood's Edinburgh Magazine, Volume 61, No. 377, March 1847				
+58129	Blackwood's Edinburgh Magazine, Volume 61, No. 375, January-June, 1847				
+4806	The Rise of the Dutch Republic — Volume 06: 1560-61	John Lothrop Motley		h	
+78462	History of the recent discoveries at Cyrene: made during an expedition to the Cyrenaica in 1860-61, under the…	R. Murdoch Smith and Edwin A. Porcher			21
+8361	The Bible, Douay-Rheims, Book 61: 1 Timothy			r	
 39523	The Life of Mohammad, the Prophet of Allah	Etienne Dinet and Sliman Ben Ibrahim		bhr	9
 2563	Memoirs of the Comtesse Du Barry	Etienne-Léon Lamothe-Langon		bh	
 23596	Dictionnaire grammatical du mauvais langage	Étienne Molard	fr	+	

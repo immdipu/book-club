@@ -492,6 +492,12 @@ lets-read/c0249c32-4334-4462-b2c5-9022b2291564	Tractor Gets Help	Let’s Read		+
 53643	Two Voyages to New South Wales and Van Diemen's Land	Thomas Reid		h	
 45948	Egitto	Manfredo Cagni	it	h	
 49066	In Egitto: La caccia della jena	Michele Lessona	it	t	
+75267	Wald: Der deutsche Wald und was er raunt und singt		de	no	3
+21954	Het moderne Egypte: Wat er te zien en te hooren valt tusschen Kaïro en Faschoda	A. B. de Guerville	nl	ht	3
+76766	Frühling: Der deutsche Lenz und was er blühn und werden läßt		de	coy	5
+19306	Wat er te zien valt in Armenië	Noël Dolens	nl	h	3
+77553	Bach und Strom: Der deutsche Strom, wie er wird und was er uns bedeutet		de		5
+27831	Les deux paradis d'Abd-Er-Rhaman	Jules Tellier	fr	qr	
 28110	Jimsy: The Christmas Kid	Leona Dalrymple		!c	
 68072	Masks, with Jim's beast, Tides, Among the lions, The reason, The house	George Middleton		+!d	
 16608	Bruvver Jim's Baby	Philip Verrill Mighels		+	

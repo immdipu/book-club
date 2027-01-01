@@ -255,6 +255,15 @@
 37983	W. & R. Chambers's Books, Suitable for Prizes and Presentation [1892]	W. & R. Chambers Ltd.		ac	
 59969	A Selection of Books Published by Methuen and Co. Ltd. London, June 1919.	Methuen & Co.			
 58286	A Short List of the Publications of E. & F. N. Spon, Ltd. June 1901	E. & F. N. Spon			
+58331	Recuerdos de mi vida (tomo 1 de 2)	Santiago Ramón y Cajal	es	b	
+27121	Mi tio y mi cura	Jean de La Brète	es		
+60675	Recuerdos de mi vida (tomo 2 de 2)	Santiago Ramón y Cajal	es	bs	6
+29706	Cartas de mi molino	Alphonse Daudet	es		
+26929	Cuentos de mi tiempo	Jacinto Octavio Picón	es	y	
+29301	El Manuscrito de mi madre	Alix de Lamartine	es	b	
+67895	Es mi hombre: Tragedia grotesca en tres actos	Carlos Arniches y Barrera	es	d	
+64839	Mi erősebb a halálnál?	Géza Gárdonyi	hu		
+66556	A mi édes magyar nyelvünk	Á. Berczik	hu		
 45460	Die Entstehung der Kontinente und Ozeane	Alfred Wegener	de	s	
 39828	Early American Plays, 1714-1830	Oscar Wegelin		!dh	
 67700	Auf verbotenen Wegen: Reisen und Abenteuer in Tibet	Arnold Henry Savage Landor	de	aht	9

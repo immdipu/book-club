@@ -506,6 +506,7 @@ lets-read/77a15d9f-edeb-45e4-ae25-36f4d57f18b2	Tall and Short	Let’s Read		+A		
 29627	Vóór vier Eeuwen: Een Volksboek over de Ontdekking van Amerika	Pieter Louwerse	nl	h	3
 63008	Unelmia takkavalkean ääressä	Richard von Volkmann	fi	fvy	
 36716	Een verheugd volk en een jubelende stad	Johanna Maria Sielof	nl	h	
+24862	Letters of Lt.-Col. George Brenton Laurie	G. B. Laurie		bhz	
 78557	Believe it or not! [1929]: a modern book of wonders, miracles, freaks, monstrosities and…	Robert L. Ripley			15
 43601	Freaks of Fanaticism, and Other Strange Events	S. Baring-Gould		hpr	
 9298	Life and Death of Harriett Frean	May Sinclair		+	

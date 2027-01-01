@@ -583,6 +583,7 @@ lets-read/ff2a5ce4-dbe7-43f1-878c-d5de579f3f3c	The Dry Season Concert	Let’s Re
 57473	The Yellow Pearl: A Story of the East and the West	Adeline M. Teskey			
 22299	Cantos Sagrados	Manuel de Arriaga	pt	o	
 41612	A középkor főbb krónikásai a magyarok honfoglalása koráig	Sándor Márki	hu	h	
+41240	Kinderen uit m'n klas	P. J. Cohen de Vries	nl	c	
 65816	The Girl's Own Paper, Vol. XX, No. 1024, August 12, 1899			c	
 57647	Chambers's Journal of Popular Literature, Science, and Art, No. 735, January 26, 1878			ht	
 36129	Μελέται: 10 άρθρα του στον «Νουμά»	Ion Dragoumes	el	h	

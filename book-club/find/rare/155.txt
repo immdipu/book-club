@@ -375,7 +375,6 @@ lets-read/a2b37f96-c61c-463c-9f2b-e7418dc3568b	Mr. Spout	Let’s Read		+A		https
 24033	Dave Porter in the Gold Fields; Or, The Search for the Landslide Mine	Edward Stratemeyer		+ac	
 73153	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XIV, Heft 1-2: Monatsschrift für Heimatschutz…		de	hjn	11
 65962	Treatise on landscape painting in water-colours by David Cox	David Cox		j	12
-69359	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XI, Heft 10-12: Monatsschrift für Heimatschutz und…		de	h	6
 48496	Te Lande	Cyriel Buysse	nl		
 61367	Another Earth	David Evans and Al Landau		+x	
 57574	Sir Edwin Landseer	Frederic George Stephens		bj	5
@@ -385,7 +384,6 @@ lets-read/a2b37f96-c61c-463c-9f2b-e7418dc3568b	Mr. Spout	Let’s Read		+A		https
 76751	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XV, Heft 7–10: Monatsschrift für Heimatschutz…		de	hns	19
 67677	Rainbow Landing: An Adventure Story	Frank Lillie Pollock		+!a	
 68340	A landscape painter	Henry James		+!y	
-69001	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XI, Heft 4-6: Monatsschrift für Heimatschutz und…		de	h	3
 74644	A land-girl's love story	Berta Ruck		+!lz	
 34041	Relatorio de uma viagem ás terras dos Landins	Joaquim Carlos Paiva de Andrada	pt	ht	
 9193	The Angel of Lonesome Hill; A Story of a President	Frederick Landis		+h	
@@ -399,7 +397,6 @@ lets-read/a2b37f96-c61c-463c-9f2b-e7418dc3568b	Mr. Spout	Let’s Read		+A		https
 7482	Stories of the Prophets (Before the Exile)	Isaac Landman		frv	
 74855	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XV, Heft 3-4: Monatsschrift für Heimatschutz…		de	fhv	9
 78277	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVI, Heft 7–8: Monatsschrift für Heimatschutz…		de		9
-67949	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XI, Heft 1-3: Monatsschrift für Heimatschutz und…		de	h	7
 70974	Luvattomilla teillä: Matkustukset ja seikkailut Tiibetissä	Arnold Henry Savage Landor	fi	at	
 71976	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XIII, Heft 5-6: Monatsschrift für Heimatschutz…		de	hj	15
 77607	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVI, Heft 1–2: Monatsschrift für Heimatschutz…		de		9
@@ -425,7 +422,6 @@ lets-read/a2b37f96-c61c-463c-9f2b-e7418dc3568b	Mr. Spout	Let’s Read		+A		https
 66504	Landesverein Sächsischer Heimatschutz — Mitteilungen Band X, Heft 1-3: Monatsschrift für Heimatschutz und…		de	hn	7
 78792	Journal of an expedition to explore the course and termination of the Niger, Vol. 2 (of 3)	Richard Lander and John Lander			
 78791	Journal of an expedition to explore the course and termination of the Niger, Vol. 1 (of 3)	Richard Lander and John Lander			2
-69101	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XI, Heft 7-9: Monatsschrift für Heimatschutz und…		de	h	4
 78793	Journal of an expedition to explore the course and termination of the Niger, Vol. 3 (of 3)	Richard Lander and John Lander			
 78267	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVI, Heft 3–6: Monatsschrift für Heimatschutz…		de		22
 78390	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XVI, Heft 9–12: Monatsschrift für Heimatschutz…		de		19

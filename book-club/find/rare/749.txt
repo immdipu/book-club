@@ -70,6 +70,7 @@ lets-read/a41fe35c-48e3-4edb-a024-b3724ee61e7d	The Story Scroll	Let’s Read		+A
 72380	Radio mates	Benjamin Witwer		x	
 9086	Die Witwe von Pisa	Paul Heyse	de	lu	
 29149	Cogito, Ergo Sum	John Foster West		!x	
+20504	The Man of Uz, and Other Poems	L. H. Sigourney		or	
 45056	Suotorpan tyttö: Kansannäytelmä neljässä näytöksessä	Selma Lagerlöf and Bernt Fredgren	fi	d	
 45364	Alaskan tyttö	Jack London	fi		
 71016	Hollywoodin tyttö	Edgar Rice Burroughs	fi		

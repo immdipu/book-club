@@ -298,4 +298,5 @@
 39043	Die Kakomonade	Simon Nicolas Henri Linguet	de	qu	
 67275	Le Baiser en Grèce	Raoul Vèze	fr	h	
 62473	Vezető elmék: Irodalmi karcolatok	Zoltán Ambrus	hu		
+29309	The Death-Traps of FX-31	Sewell Peaslee Wright		!ax	
 75932	Télutó: Elbeszélések	Mária Berde	hu	y	

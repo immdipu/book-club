@@ -1,3 +1,4 @@
+lets-read/fa8fb762-2336-4ea7-804e-f0bdd6b83231	Uh Oh, Pang Pang Is Up to Something	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/fa8fb762-2336-4ea7-804e-f0bdd6b83231/यो-पाँडेले-फेरि-के-गरेछ_eng_PORTRAIT_V12024.04.03T171129+0000.pdf	https://letsread-images.hamropatro.com/KNmylj3RiPa4PMkdnQxbrAl8a38=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/325bda35-261f-44c1-a20d-a0c8e5569f1c.jpg
 21687	The Youngest Girl in the Fifth: A School Story	Angela Brazil		+c	
 21561	Fra Angelico	I. B. Supino		bhjr	9
 68346	England under the Angevin Kings, Volume I	Kate Norgate		h	
@@ -345,6 +346,17 @@
 12567	The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 476, February 12, 1831			jo	
 32222	Felicitas: A Tale of the German Migrations: A.D. 476	Felix Dahn		+h	
 58116	Felicitas: Historiallinen romaani kansainvaelluksen ajoilta (v. 476 j.Kr.)	Felix Dahn	fi	hl	
+41234	Scrambles Amongst the Alps in the Years 1860-69	Edward Whymper		aht	14
+15016	The Atlantic Monthly, Volume 12, No. 69, July, 1863				
+23027	Notes and Queries, Number 69, February 22, 1851			fhv	
+45694	Blackwood's Edinburgh Magazine, Volume 69, No. 423, January 1851			hi	
+4197	Diary of Samuel Pepys — Volume 72: February/March 1668-69	Samuel Pepys		bh	
+4196	Diary of Samuel Pepys — Volume 71: January 1668-69	Samuel Pepys		bh	
+4193	Diary of Samuel Pepys — Volume 69: November 1668	Samuel Pepys		bh	
+46776	Blackwood's Edinburgh Magazine, Volume 69, No. 425, March, 1851			h	
+46666	Blackwood's Edinburgh Magazine, Volume 69, No. 424, February 1851			ho	
+46943	Blackwood's Edinburgh Magazine, Volume 69, No. 427, May, 1851				
+8369	The Bible, Douay-Rheims, Book 69: 1 John			r	
 45442	A Camera Actress in the Wilds of Togoland	Meg Gehrts		!bt	2
 69316	Letters of a Japanese schoolboy ("Hashimura Togo")	Wallace Irwin		!u	2
 65189	Hashimura Togo, Domestic Scientist	Wallace Irvin		!u	

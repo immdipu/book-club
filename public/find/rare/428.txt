@@ -520,6 +520,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 35672	'Gloria Victis!' A Romance	Ossip Schubin		l	
 75691	The beating heart	Victoria Cross			
 66921	The Boy Scouts' Victory	George Durston		+ac	
+60355	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 7/8)	J. B. de Saint-Victor	fr	h	
 58001	Spiritual Victories Through the Light of Salvation	J. Church		r	
 28099	Wigwam Evenings: Sioux Folk Tales Retold	Charles A. Eastman and Elaine Goodale Eastman		cfv	
 341	Myths and Legends of the Sioux	Marie L. McLaughlin		+fv	
@@ -773,6 +774,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 18073	Marchand de Poison: Les Batailles de la Vie	Georges Ohnet	fr	+	
 52101	Much Ado About Something	C. E. Lawrence		x	
 42768	Much Ado About Peter	Jean Webster		+lu	
+54958	Among the An-ko-me-nums, or Flathead Tribes of Indians of the Pacific Coast	Thomas Crosby		h	
 56500	Memorie: Edizione diplomatica dall'autografo definitivo	Giuseppe Garibaldi	it	bh	
 16074	The Definite Object: A Romance of New York	Jeffery Farnol		+l	
 52826	Deficiency and Delinquency: An Interpretation of Mental Testing	James Burt Miner		p	

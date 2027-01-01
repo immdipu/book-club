@@ -43,6 +43,19 @@ lets-read/7ae63ed0-2888-494e-8464-409a391d80e9	My Dudhu	Let’s Read		+A		https:
 9641	Ugo: Scene del secolo X	Ambrogio Bazzero	it	h	
 77121	Amore nell'arte	Iginio Ugo Tarchetti	it		
 57717	Jacopo Ortisin Viimeiset Kirjeet	Ugo Foscolo	fi		
+15724	Vi Bookar, Krokar och Rothar: Ur en stadskrönika	Hjalmar Bergman	sv		
+57052	Röda rummet: Skildringar ur artist- och författarlivet	August Strindberg	sv	!	
+53146	Jorden och solsystemet: Några blad ur historien om vetenskapens strider	Karl Bohlin	sv	hs	
+74117	Az alispán úr: Regény	György Szemere	hu		8
+56532	Tanár úr kérem: Képek a középiskolából	Frigyes Karinthy	hu	u	
+73764	A szerelem és Lewisham úr	H. G. Wells	hu	l	
+53253	Leonna: En skildring ur lifvet	Charlotta Falkman	sv		
+31533	Sockerpullor och Pepparkorn: Små bilder ur skånska folklifvet förr och nu	Henrik Wranér	sv	+y	
+72685	Parent úr	Guy de Maupassant	hu		
+56413	Träldomen i Norden: Ett blad ur den Svenska artbetsklassens älsta historia	Emil Sommarin	sv	h	
+46962	Så slutades min lek: En tafla ur lifvet	Maria Kraftman	sv		
+60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
+72687	Ronda tanár ur (regény)	Heinrich Mann	hu		
 25055	The Odes of Casimire, Translated by G. Hils	Maciej Kazimierz Sarbiewski		o	
 33598	Język Polski, 1920, nr 3 (maj/czerwiec)	Kazimierz Nitsch and others	pl	!o	
 27835	Wiesław	Kazimierz Brodziński	pl	o	

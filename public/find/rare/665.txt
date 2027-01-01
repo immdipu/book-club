@@ -393,6 +393,26 @@
 36054	The Last of the Vikings	John Bowling		h	
 60414	The Viking's Skull	John R. Carling		h	
 32191	The Sentimental Vikings	R. V. Risley		h	
+71772	Origins of the 'Forty-five: and other papers relating to that rising			h	
+50245	The Philippine Islands, 1493-1898, Volume 45, 1736			hi	
+4167	Diary of Samuel Pepys — Volume 45: August/September 1666	Samuel Pepys		+bh	
+46398	The Manchester Rebels of the Fatal '45	William Harrison Ainsworth		h	
+71695	Calvin Wilson Mateer, forty-five years a missionary in Shantung, China: a biography	D. W. Fisher		bhr	
+13626	The forty-five guardsmen	Alexandre Dumas and Auguste Maquet		+h	2
+26692	A Daughter of Raasay: A Tale of the '45	William MacLeod Raine		+ahl	
+8045	The Bible, King James version, Book 45: Romans			r	
+16060	The American Missionary — Volume 45, No. 02, February, 1891			hr	
+36071	Hesperus; or, Forty-Five Dog-Post-Days: A Biography. Vol. I.	Jean Paul		u	
+52578	Harry Harding—Messenger "45"	Alfred Raymond		+c	
+23766	Out in the Forty-Five	Emily Sarah Holt		+h	
+36087	Hesperus; or, Forty-Five Dog-Post-Days: A Biography. Vol. II.	Jean Paul		l	
+13427	Notes and Queries, Number 45, September 7, 1850			fhv	
+11154	The Atlantic Monthly, Volume 08, No. 45, July, 1861			o	
+55306	The Irish Penny Journal, Vol. 1 No. 45, May 8, 1841			hn	
+67658	White Cockades: An Incident of the "Forty-Five"	Edward Prime-Stevenson		+ah	
+8345	The Bible, Douay-Rheims, Book 45: 1 Machabees			+h	
+63072	Smoke of the .45	Harry Sinclair Drago		+!a	
+66575	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 45, Vol. I, November 8, 1884			hs	
 22187	Chambers's Edinburgh Journal, No. 452			l	
 39273	History of European Morals From Augustus to Charlemagne (Vol. 1 of 2)	William Edward Hartpole Lecky		hq	
 39535	History of European Morals From Augustus to Charlemagne (Vol. 2 of 2)	William Edward Hartpole Lecky		hq	

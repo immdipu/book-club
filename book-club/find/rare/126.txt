@@ -615,6 +615,7 @@ lets-read/5007b1b8-dbcb-4c4f-afc8-6915a14d9e65	The Diary of a Martian Kid	Let’
 45474	Uncle Sam, Detective	William Atherton DuPuy		ae	
 38074	Victor Hugo, son oeuvre poétique	Ernest Dupuy	fr	bo	
 13122	Trois Héros de la colonie de Montréal	Paul Dupuy	fr	bhz	
+38064	Aw-Aw-Tam Indian Nights: Being the Myths and Legends of the Pimas of Arizona	J. Wm. Lloyd and Comalk-Hawk-Kih		fv	
 34816	Notice of Runic Inscriptions Discovered during Recent Excavations in the Orkneys	James Farrer		fhv	4
 34974	The Simple Cobler of Aggawam in America	Nathaniel Ward			
 66815	In Caverns Below	Stanton A. Coblentz		!ax	

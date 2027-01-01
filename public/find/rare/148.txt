@@ -524,6 +524,7 @@ lets-read/6095e2b3-a52b-4a34-abae-530667e13bfc	Two Little Ants	Let’s Read		+A	
 26795	Get out of our skies!	Henry Slesar		+!x	
 77859	The starry skies: or, First lessons on the sun, moon and stars	Agnes Giberne			3
 78892	The flying buccaneer: A novel of adventure in the skies	Jack Binns		!	
+26713	Norman Ten Hundred: A Record of the 1st (Service) Bn. Royal Guernsey Light Infantry	A. Stanley Blicq		!hz	
 67430	Cricket	Elizabeth Weston Timlow		+c	2
 66091	Eunice and Cricket	Elizabeth Weston Timlow		c	2
 41893	Expositor's Bible: The Book of Jeremiah, Chapters XXI.-LII.	W. H. Bennett		hr	

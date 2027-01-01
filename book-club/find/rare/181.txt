@@ -874,6 +874,7 @@ lets-read/a1cbd3ae-128b-4e6d-bf44-65dd6df9a279	The Mysterious Toy	Let’s Read		
 59531	Norway	Sigvart Sörensen		h	
 51137	Cause of Death	Max Tadlock		+x	
 51377	Gampe's Erzgebirge mit Einschluss der böhmischen Bäder Teplitz, Karlsbad, Franzensbad und Marienbad, des…	Theodor Gampe	de	ht	
+28166	Installation and Operation Instructions For Custom Mark III CP Series Oil Fired Unit				
 63562	Harry Joscelyn; vol. 3 of 3	Mrs. Oliphant			
 63158	Harry Joscelyn; vol. 2 of 3	Mrs. Oliphant			
 35519	Joscelyn Cheshire: A Story of Revolutionary Days in the Carolinas	Sara Beaumont Kennedy		h	

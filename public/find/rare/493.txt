@@ -406,7 +406,6 @@ lets-read/95164d4a-51da-45b0-ab95-646b038301ea	A New View	Let’s Read		+A		http
 78862	Kariviittoja	Aatto Suppanen	fi		
 57572	Maanalaiset: Seikkailuromaani kapinahankkeiden vakoilusta	Olli Karila	fi	a	
 17269	Weather and Folk Lore of Peterborough and District	Charles Dack		fv	
-66877	Mr. Wu	Louise Jordan Miln and others		+	
 40329	Ο Γερμανικός Φιλελληνισμός	Paulos Karolides	el	+h	
 55371	Der Weg ohne Heimkehr: Ein Martyrium in Briefen	Armin T. Wegner	de	!h	
 74823	Aux pays du Soudan: Bogos, Mensah, Souakim	Denis de Rivoyre	fr	h	

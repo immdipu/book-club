@@ -307,6 +307,21 @@ lets-read/2233b7e5-e799-4528-9a60-52c941bc8471	Ledile's Red Balloon	Let’s Read
 11734	Scientific American Supplement, No. 460, October 25, 1884			s	10
 24158	Chambers's Edinburgh Journal, No. 460			hs	
 73438	Blackwood's Edinburgh Magazine, Vol. 75, No. 460, February, 1854			t	
+12511	Blackwood's Edinburgh Magazine — Volume 53, No. 332, June, 1843			o	
+12263	Blackwood's Edinburgh Magazine — Volume 53, No. 331, May, 1843			ot	
+44317	The Bungalow Boys North of Fifty-Three	John Henry Goldfrap		+ac	
+12761	Blackwood's Edinburgh Magazine — Volume 53, No. 329, March, 1843			oy	
+4054	A Lady's Visit to the Gold Diggings of Australia in 1852-53	Charles Clacy		bht	
+9992	Blackwood's Edinburgh Magazine — Volume 53, No. 327, January, 1843			h	
+13062	Blackwood's Edinburgh Magazine — Volume 53, No. 328, February, 1843			h	
+13540	Notes and Queries, Number 53, November 2, 1850			h	
+19510	North of Fifty-Three	Bertrand W. Sinclair		+!	
+12760	The Atlantic Monthly, Volume 09, No. 53, March, 1862			h	
+11745	Blackwood's Edinburgh Magazine — Volume 53, No. 330, April 1843			s	
+4176	Diary of Samuel Pepys — Volume 53: May 1667	Samuel Pepys		bh	
+8353	The Bible, Douay-Rheims, Book 53: 1 Corinthians			r	
+16176	The Great Round World and What Is Going On In It, Vol. 1, No. 53, November 11, 1897			hz	
+8053	The Bible, King James version, Book 53: 2 Thessalonians			r	
 49425	The Wide World Magazine, Vol. 22, No. 127, October to March, 1909			at	8
 41138	Notes and Queries, Vol. V, Number 127, April 3, 1852			h	
 71444	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 127, vol. III, June 5, 1886				

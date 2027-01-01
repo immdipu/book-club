@@ -43,6 +43,11 @@
 42388	The Solomon Islands and Their Natives	H. B. Guppy		nt	2
 54889	Observations of a Naturalist in the Pacific Between 1896 and 1899, Volume 2	H. B. Guppy		ns	2
 49572	Observations of a Naturalist in the Pacific Between 1896 and 1899, Volume 1	H. B. Guppy		nst	2
+1892	Extracts from Adam's Diary, translated from the original ms.	Mark Twain		u	
+64454	Illuminated illustrations of Froissart; Selected from the ms. in the Bibliothèque royale, Paris, and from…	Jean Froissart		hjz	7
+38659	The Harlot's Progress (1733), The Rake's Progress (Ms., ca. 1778-1780)	Theophilus Cibber		d	
+65908	Illuminated illustrations of Froissart; Selected from the ms. in the British museum.	Jean Froissart		hj	6
+35778	The MS. in a Red Box	John A. Hamilton		hl	
 52814	The Philosophy of Giambattista Vico	Benedetto Croce		q	
 57030	The Pocket Lavater; or, The Science of Physiognomy	Johann Caspar Lavater and Giambattista della Porta		pq	6
 22498	Le commedie - lo astrologo	Giambattista della Porta	it	du	

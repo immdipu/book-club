@@ -1,16 +1,23 @@
 lets-read/1c9c6352-cdd1-494c-ad5d-4d18b5a376d4	The Doctor	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/1c9c6352-cdd1-494c-ad5d-4d18b5a376d4/The-Doctor_eng_PORTRAIT_V12024.04.03T155937+0000.pdf	https://letsread-images.hamropatro.com/b4_9-m44HksZgnbmJQcVH3PlYFs=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/dda30768-fb49-43d4-8cd4-49370239ee72.jpg
+lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/de700c6b-516f-4c95-a6b1-674bd8389c87/ការវះកាត់លើកដំបូងរបស់វេជ្ជបណ្ឌិតសុខា_eng_PORTRAIT_V12024.04.03T124237+0000.pdf	https://letsread-images.hamropatro.com/FU88DBiPJBX-sGiKbodWqdxBBUA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/84a4bd46-4009-4ae8-ab3b-6782a7d82389.jpg
 lets-read/4cdd5ad6-5fb0-4035-8a78-1d1cc978dbfd	Doctor Nina	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4cdd5ad6-5fb0-4035-8a78-1d1cc978dbfd/Doutora-Nina_eng_PORTRAIT_V12024.04.03T113328+0000.pdf	https://letsread-images.hamropatro.com/0kMpUg4pYSEOgrvJOOuK4W1rCmM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/dcdb164b-55bf-425a-b29d-2e88ab952fe7.png
+lets-read/902e3f0a-6c5c-4554-907b-3e9f6d86cf72	The Scientist: Dr. Firdausi Qadri	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/902e3f0a-6c5c-4554-907b-3e9f6d86cf72/বিজ্ঞানী---ড.-ফিরদৌসী-কাদরী_eng_PORTRAIT_V12024.04.03T124939+0000.pdf	https://letsread-images.hamropatro.com/RtRsQ2J1UX2P7wsE28mfR5B5ZZE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a16430c1-5364-4008-9ba8-f7277c278e04.jpg
 lets-read/da66110e-f359-46d8-998b-f4c50eee55ba	Little Doctor	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/da66110e-f359-46d8-998b-f4c50eee55ba/រឿង-អ្នកគ្រូពេទ្យតូច_eng_PORTRAIT_V12024.04.03T192034+0000.pdf	https://letsread-images.hamropatro.com/JnT4aS0eyPWIipKYEXULALAi91g=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b0a4f4ed-1007-4e54-af30-1f611e258c2d.jpg
 lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4d895137-8f20-4d5a-bbd8-b30986c4904a/គ្រូពេទ្យ-វិន_eng_PORTRAIT_V12024.04.03T192050+0000.pdf	https://letsread-images.hamropatro.com/-Dwbn1935KkpwWweCGnJDJ7pA_M=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fb13464a-9628-4869-9491-df51a9645968.jpg
 274	Disputation of Doctor Martin Luther on the Power and Efficacy of Indulgences	Martin Luther		hqr	
 22372	A Labrador Doctor	Wilfred Thomason Grenfell		b	4
+19553	The Private Diary of Dr. John Dee, and the Catalog of His Library of Manuscripts	John Dee		bh	
 3166	Doctor Thorne	Anthony Trollope		l	
 1154	The Voyages of Doctor Dolittle	Hugh Lofting		+ac	2
+48138	The Complete Works in Philosophy, Politics and Morals of the late Dr. Benjamin Franklin, Vol. 3 [of 3]	Benjamin Franklin		hq	
+48137	The Complete Works in Philosophy, Politics and Morals of the late Dr. Benjamin Franklin, Vol. 2 [of 3]	Benjamin Franklin		hqs	4
 22099	Witch-Doctors	Charles Beadle		a	
 14551	A catechism of Christian doctrine, no. 1: for first communion classes	J. De Concilio and others		+r	
+55017	The Diary of Dr. John William Polidori, 1816, Relating to Byron, Shelley, etc.	John William Polidori		bht	
 69243	The Kabbalah: its doctrines, development, and literature	Christian D. Ginsburg		hqr	
 14552	A catechism of Christian doctrine, no. 2 : for confirmation classes	J. De Concilio and others		+r	
 39356	The Political Doctrines of Sun Yat-sen: An Exposition of the San Min Chu I	Paul Myron Anthony Linebarger		!h	
+48136	The Complete Works in Philosophy, Politics and Morals of the late Dr. Benjamin Franklin, Vol. 1 [of 3]	Benjamin Franklin		bq	
 14554	An explanation of the Baltimore catechism of Christian doctrine: for the use of Sunday-school teachers and…	Thomas L. Kinkead and others		r	
 70359	The history of the damnable life and deserved death of Doctor John Faustus, 1592, together with The second…			!fhv	2
 5070	The Doctor's Dilemma	Bernard Shaw		+d	
@@ -20,13 +27,24 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 27434	Doctor Jones' Picnic	S. E. Chapman		ax	
 61626	The Secret Doctrine, Vol. 4 of 4	H. P. Blavatsky		qr	2
 44905	Outlines of Educational Doctrine	Johann Friedrich Herbart		pq	
+57715	Footsteps of Dr. Johnson (Scotland)	George Birkbeck Norman Hill		ht	9
+13887	Dr. Allinson's cookery book, comprising many valuable vegetarian recipes	T. R. Allinson		k	
+31537	Dr A. Oetkers Grundlehren der Kochkunst	August Oetker	de	k	3
+281	Father Damien: An Open Letter to the Reverend Dr. Hyde of Honolulu	Robert Louis Stevenson			
+47117	"Their Majesties' Servants." Annals of the English Stage (Volume 2 of 3)	Dr. Doran		bdh	2
 40161	A Book About Doctors	John Cordy Jeaffreson		h	
 4343	How and When to Be Your Own Doctor	Isabel A. Moser and Steve Solomon			
 74693	A Yankee doctor in paradise	S. M. Lambert		ab	
 50015	On the edge of the primeval forest: Experiences and observations of a doctor in Equatorial Africa	Albert Schweitzer		!bh	
+59618	The History of Court Fools	Dr. Doran		h	
 15294	A Country Doctor and Selected Stories and Sketches	Sarah Orne Jewett		y	
+40261	Zwei offene Briefe an Dr. J. Spaeth, Professor der Geburtshilfe an der k. k. Josefs-Akademie in Wien, und an…	Ignác Fülöp Semmelweis	de		
+42065	Proceso del Dr. José Rizal Mercado y Alonso		es	h	
+2519	A Popular Account of Dr. Livingstone's Expedition to the Zambesi and Its Tributaries	David Livingstone		ht	
+10835	Dr. Johnson's Works: Life, Poems, and Tales, Volume 1	Samuel Johnson		bo	
 46329	The Swamp Doctor's Adventures in The South-West	John S. Robb		au	19
 47109	Gospel Doctrine: Selections from the Sermons and Writings of Joseph F. Smith	Joseph F. Smith		r	
+13669	The New Dr. Price Cookbook	Royal Baking Powder Company		k	
 10720	Doctor Pascal	Émile Zola			
 41073	Insula Sanctorum et Doctorum; Or, Ireland's Ancient Schools and Scholars	John Healy		h	
 3242	The Doctor : A Tale of the Rockies	Ralph Connor		+	
@@ -34,108 +52,167 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 52648	The Fundamental Doctrines of the Christian faith	R. A. Torrey		r	
 27168	The Faith Doctor: A Story of New York	Edward Eggleston			
 75869	A doctor enjoys Sherlock Holmes	Edward J. Van Liere		!	
+16387	Pinnock's improved edition of Dr. Goldsmith's History of Rome	Oliver Goldsmith		h	3
 1350	The Country Doctor	Honoré de Balzac			
 47789	The Doctor's Red Lamp			y	
+47116	"Their Majesties' Servants." Annals of the English Stage (Volume 1 of 3)	Dr. Doran		dhj	
 42923	The Doctor's Christmas Eve	James Lane Allen			
 35485	The Doctor's Wife: A Novel	M. E. Braddon			
+18282	Buhay at Mga Ginawâ ni Dr. José Rizal	Pascual Hicaro Poblete	tl	bh	
 17771	Winds Of Doctrine: Studies in Contemporary Opinion	George Santayana		q	
 1415	Doctor Marigold	Charles Dickens		+	
 48875	The ancient Egyptian doctrine of the immortality of the soul	Alfred Wiedemann		hr	2
+47118	"Their Majesties' Servants." Annals of the English Stage (Volume 3 of 3)	Dr. Doran		dh	2
 5069	The Doctor's Dilemma: Preface on Doctors	Bernard Shaw		q	
+1183	The Return of Dr. Fu-Manchu	Sax Rohmer		!e	
 62046	Memoirs of Doctor Burney (Vol. 3 of 3)	Fanny Burney		b	
 7183	Doctor Grimshawe's Secret — a Romance	Nathaniel Hawthorne		x	
+21847	Dr. Wortle's School	Anthony Trollope		+h	
+70943	Bismarck: some secret pages of his history (Vol. 2 of 3). Being a diary kept by Dr. Moritz Busch during…	Moritz Busch		bh	
 41292	Every Man His Own Doctor	R. T. Claridge			
 52093	Las Ilusiones del Doctor Faustino, v.1	Juan Valera	es		
 45554	Doctor Birch and His Young Friends	William Makepeace Thackeray		du	8
+70336	Herinneringen van Dr. Aletta H. Jacobs	Aletta H. Jacobs	nl	b	6
 48648	Doctor Papa	Sophie May		+cu	
 49434	A Compendium of the Doctrines of the Gospel			r	
 37997	The American Reformed Cattle Doctor	George H. Dadd		n	
 59723	History of the Jesuits: Their origin, progress, doctrines, and designs	G. B. Nicolini		h	
 69392	Eminent doctors: Their lives and their work; Vol. 2 of 2	G. T. Bettany		bh	
+13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cr	
 48278	Rites and Ritual: A Plea for Apostolic Doctrine and Worship	Philip Freeman		hr	
+76193	Mr. Ray's travels, Vol. 2: A collection of curious travels and voyages. Containing Dr Leonhart Rauwolf's…	John Ray and Leonhard Rauwolf		hst	
 47182	The Vitality of Mormonism: Brief Essays on Distinctive Doctrines of the Church of Jesus Christ of Latter-day…	James E. Talmage		r	
 45846	Letters Exhibiting the Most Prominent Doctrines of the Church of Jesus Christ of Latter-Day Saints	Orson Spencer		r	
+59478	The adventures of Dr. Thorndyke (The singing bone)	R. Austin Freeman		ey	
+417	Dr. Martin Luther's Deutsche Geistliche Lieder	Martin Luther	de	hjor	
 19142	The Devil Doctor	Sax Rohmer		!e	
 64352	The illustrated horse doctor: being an accurate and detailed account of the various diseases to which the…	Edward Mayhew		n	15
 69467	A laugh a day keeps the doctor away	Irvin S. Cobb		+uy	
 42979	Pomo Bear Doctors	S. A. Barrett		!fv	
 73470	The doctor, &c., vol. 7 (of 7)	Robert Southey		qru	
 45464	The Mormon Doctrine of Deity: The Roberts-Van Der Donckt Discussion	B. H. Roberts		r	
+43214	Dr. Arne and Rule, Britannia	William Hayman Cummings		bhj	2
 42299	The History of Johnny Quæ Genus, the Little Foundling of the Late Doctor Syntax.	William Combe		o	3
 58947	Doctor Dolittle's Post Office	Hugh Lofting		+ac	12
 39514	The Doctor in History, Literature, Folk-Lore, Etc.			fhv	
+69859	Table traits, with something on them	Dr. Doran		fkuv	
 37699	Hell: Warm Words on the Cheerful and Comforting Doctrine of Eternal Damnation	Robert Green Ingersoll		qr	
+51410	Dr. Elsie Inglis	Frances Balfour		b	
+25091	Reflections on Dr. Swift's Letter to Harley (1712) and The British Academy (1712)	Mr. Oldmixon and Arthur Maynwaring			
 22654	The Doctor of Pimlico: Being the Disclosure of a Great Crime	William Le Queux		e	12
 39613	Papeles del doctor Angélico	Armando Palacio Valdés	es		
 51782	Doctor	Murray Leinster		!x	
+3364	Dr. Breen's Practice	William Dean Howells		+	
 47128	Billy Topsail, M.D.: A Tale of Adventure With Doctor Luke of the Labrador	Norman Duncan		+a	
 32439	The Doctor, his Wife, and the Clock	Anna Katharine Green		e	
+68651	Bismarck: some secret pages of his history (Vol. 1 of 3). Being a diary kept by Dr. Moritz Busch during…	Moritz Busch		bh	
 77541	Mysteria: History of the secret doctrines and mystic rites of ancient religions and medieval and modern secret…	Otto Henne am Rhyn			
+68823	Habits and men, with remnants of record touching the makers of both	Dr. Doran		q	
 48343	Clergymen and Doctors: Curious Facts and Characteristic Sketches.			hu	
 64589	Doctor Sutilis (Cuentos)	Leopoldo Alas	es	y	
 5054	The Dream Doctor	Arthur B. Reeve		e	
 15004	Doctor and Patient	S. Weir Mitchell			
 11589	Le Docteur Ox	Jules Verne	fr	ux	
+31023	The First Airplane Diesel Engine: Packard Model DR-980 of 1928	Robert B. Meyer		hs	
+53465	Lessons in the Small Catechism of Dr. Martin Luther	George Mezger and Martin Luther		+r	
 13300	The Doctrine and Practice of Yoga	A. P. Mukerji		qr	
 14454	The Doctor's Dilemma	Hesba Stretton		+	
 19082	The Destiny of the Soul: A Critical History of the Doctrine of a Future Life	William Rounseville Alger		hqr	
+73111	Lives of the Queens of England of the House of Hanover, volume 1 (of 2)	Dr. Doran		h	
+73568	Bismarck: some secret pages of his history (Vol. 3 of 3). Being a diary kept by Dr. Moritz Busch during…	Moritz Busch		bh	
 40439	Plato's Doctrine Respecting the Rotation of the Earth and Aristotle's Comment Upon That Doctrine	George Grote		hqs	
 53436	Las Ilusiones del Doctor Faustino, v.2	Juan Valera	es		
 19981	Doctor Luke of the Labrador	Norman Duncan		+	
+51986	Two Women or One? From the Mss. of Dr. Leonard Benary	Henry Harland		+	
+41515	Wheat and Huckleberries; Or, Dr. Northmore's Daughters	Charlotte M. Vaile			
 16700	The Ancient Church: Its History, Doctrine, Worship, and Constitution	W. D. Killen		h	
+29122	Mammals Obtained by Dr. Curt von Wedel from the Barrier Beach of Tamaulipas, Mexico	E. Raymond Hall		!ns	
+47233	Dr. Stearns's Tour from London to Paris	Samuel Stearns		hqt	
+8908	The Ignatian Epistles Entirely Spurious: A Reply to the Right Rev. Dr. Lightfoot	W. D. Killen		hqr	
+66891	In and About Drury Lane, and Other Papers, Vol. 2 (of 2)	Dr. Doran		dh	
 5764	Doctor Therne	H. Rider Haggard			
 6038	The Great Doctrines of the Bible	William Evans		qr	
 69170	The Essenes: Their history and doctrines	Christian D. Ginsburg		h	
+32533	The Crime of the Century; Or, The Assassination of Dr. Patrick Henry Cronin	Henry M. Hunt		eh	4
+74300	A lady of the last century	Dr. Doran		b	
 45869	The Story of Doctor Johnson; Being an Introduction to Boswell's Life	S. C. Roberts		!bh	
+18708	Dr. Dumany's Wife	Mór Jókai			
+5397	Dr. Jonathan	Winston Churchill		+d	
 39990	Años de juventud del doctor Angélico	Armando Palacio Valdés	es		
 15223	Doctor Claudius, A True Story	F. Marion Crawford		l	
 72217	Moxon's mechanick exercises, volume 1 (of 2): The doctrine of handy-works applied to the art of printing	Joseph Moxon		h	
+21187	Dr. Jolliffe's Boys	Lewis Hough		h	
+72142	Knights and their days	Dr. Doran		h	
+24066	Dr. Johnson and His Circle	John Cann Bailey		bh	
 13915	Novena sa Maloualhating Ama,t, Doctor at Ilao nang Santa Iglesia na si San Agustin	Juan Serrano	tl	r	
 47963	La doctrine de l'Islam	Bernard Carra de Vaux	fr	r	
+75111	Memoirs of Dr. Joseph Priestley: To the year 1795, written by himself: with a continuation, to the time of his…	Joseph Priestley		brs	
 13370	Q. E. D., or New Light on the Doctrine of Creation	George McCready Price		!rs	
 69406	Eminent doctors: Their lives and their work; Vol. 1 of 2	G. T. Bettany		bh	
 73411	Doctor Dolittle in the Moon	Hugh Lofting		+acx	7
 37422	The Life and Death of Doctor Faustus Made into a Farce	William Mountfort and Christopher Marlowe		+du	
 47336	Cowley's Talks on Doctrine	Matthias F. Cowley		r	
 72540	The doctor, &c., vol. 6 (of 7)	Robert Southey		q	
+70350	Dr. B. Mure's materia medica: or, provings of the principal animal and vegetable poisons of the Brazilian…	Benoît Mure		s	
+36146	Dr. John McLoughlin, the Father of Oregon	Frederick V. Holman		bh	
+7052	Dr. Heidenhoff's Process	Edward Bellamy			
 49545	Social Work; Essays on the Meeting Ground of Doctor and Social Worker	Richard C. Cabot			
 9317	A Doctor of the Old School — Volume 3	Ian Maclaren		+	
+51353	Dr. Kometevsky's Day	Fritz Leiber		!x	
 27072	The Flying Doctor	Molière		+du	
+72049	London in the Jacobite times, Volume I	Dr. Doran		h	4
 63109	Doctor Universe	Carl Jacobi		+!aux	
 28103	The Doctrines of Predestination, Reprobation, and Election	Robert Wallace		r	
+73112	Lives of the Queens of England of the House of Hanover, volume 2 (of 2)	Dr. Doran		h	
 9319	A Doctor of the Old School — Volume 5	Ian Maclaren			2
 43630	Pagan Origin of Partialist Doctrines	John Claudius Pitrat		hr	
+39130	Dr. Grenfell's Parish: The Deep Sea Fisherman	Norman Duncan		bh	
 37748	How to Collect a Doctor Bill	Franklyn Pierre Davis		i	
 33448	Saint Bonaventure: The Seraphic Doctor Minister-General of the Franciscan Order	Laurence Costelloe		bhr	
+31202	The Strange Cases of Dr. Stanchon	Josephine Daskam Bacon		+!	
+49549	Portraits of Dr. William Harvey	Royal Society of Medicine		bj	4
 35951	Jacques Ortis; Les fous du docteur Miraglia	Ugo Foscolo	fr		
 67077	Barbara Hale: A Doctor's Daughter	Lilian Garis		+c	
 38621	Doctrine of the Will	Asa Mahan		pqr	
 71193	The doctor looks at biography: Psychological studies of life and letters	Joseph Collins		bp	3
+41290	Arbuthnotiana: The Story of the St. Alb-ns Ghost (1712) A Catalogue of Dr. Arbuthnot's Library (1779)			du	
 61468	Memoirs of Doctor Burney (Vol. 1 of 3)	Fanny Burney		bj	
 35526	Cora and The Doctor; or, Revelations of A Physician's Wife	Madeline Leslie			
 72645	An analyticall exposition of both the Epistles of the Apostle Peter: Illustrated by doctrines out of every…	William Ames		r	
+29439	Dr. Sevier	George Washington Cable		+	
 40207	The Christian Doctrine of Hell	J. M. Wheeler		hpqr	
 52440	The Doctrine of the Lord's Supper. As Taught by the Church of England	Edward Hoare		r	
 57261	El Doctor Centeno (novela completa)	Benito Pérez Galdós	es		
+24699	Some Personal Recollections of Dr. Janeway	James Bayard Clark		b	
+66788	In and About Drury Lane, and Other Papers Vol. 1 (of 2)	Dr. Doran		d	
 56700	"Mormon" Doctrine Plain and Simple; Or, Leaves from the Tree of Life	Charles W. Penrose		r	
 72121	The doctor, &c., vol. 5 (of 7)	Robert Southey		u	
 9315	A Doctor of the Old School — Volume 1	Ian Maclaren			2
 7977	Purgatory: Doctrinal, Historical, and Poetical	J. Sadlier		fhorv	
 9318	A Doctor of the Old School — Volume 4	Ian Maclaren		+h	
+14120	Answer to Dr. Priestley's Letters to a Philosophical Unbeliever	William Hammon and Matthew Turner		qr	
 22883	Doctor Luttrell's First Patient	Rosa Nouchette Carey		+l	
 39446	El derecho internacional americano; estudio doctrinal y crítico	Felix Stoerk	es	h	
+36727	Dr. Teodoro Herzl	Dante A. Lattes	it	!bh	
 16442	The Doctrine of Evolution: Its Basis and Its Scope	Henry Edward Crampton		s	
 18667	Doctor Rabbit and Brushtail the Fox	Thomas C. Hinkle		+cu	
+34427	Dr. Lavendar's People	Margaret Wade Campbell Deland		+	
+72050	London in the Jacobite times, Volume II	Dr. Doran		h	3
+34761	Dr. Adriaan	Louis Couperus		+	
 69534	The doctor, &c., vol. 2 (of 7)	Robert Southey		h	
 36812	Création et rédemption, première partie: Le docteur mystérieux	Alexandre Dumas	fr	h	
 60343	A Doctor in France, 1917-1919: The Diary of Harold Barclay	Harold Barclay		+bhz	
+13433	A Reply to Dr. Lightfoot's Essays, by the Author of "Supernatural religion"	Walter Richard Cassels		hqr	
 71981	The doctor, &c., vol. 4 (of 7)	Robert Southey			
 38752	The story of a doctor's telephone: told by his wife	Ellen M. Firebaugh		+u	
 69282	The doctor, &c., vol. 1 (of 7)	Robert Southey		u	
 8560	Le Docteur Pascal	Émile Zola	fr		
+68396	Dr. Courtney's guide to happy marriage	A. B. Courtney			
+63985	Katharine von Bora: Dr. Martin Luther's Wife	Armin Stein		bh	
 74156	Immortality proved by the testimony of sense: In which is contemplated the doctrine of spectres and the…	Abraham Cummings		qr	
 57556	Doctor Rabbit and Ki-Yi Coyote	Thomas C. Hinkle		+ac	
 37338	The Crime Doctor	E. W. Hornung		+e	
+76355	The story of Dr. Duff	A. L. O. E.		br	
 34946	The Witch Doctor and other Rhodesian Studies	Frank Worthington		+!y	
 6809	The Doctor's Daughter	Vera			
 23413	The Princess And The Jewel Doctor	Robert Hichens		+	
@@ -143,40 +220,63 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 29890	The Doctor's Family	Mrs. Oliphant			
 67336	A Parody on "Mary's Ghost;" or, The Doctors and Body-snatchers.	Thomas Hood		+ou	
 56380	Doctor Mead's Short discourse explain'd: Being a clearer account of pestilential contagion, and preventing.			h	
+69361	Dr. Vermont's fantasy, and other stories	Hannah Lynch		y	
+44705	Mammals Collected by Dr. W. L. Abbott on the Natuna Islands	Gerrit S. Miller		ns	
 8773	Birth Control: A Statement of Christian Doctrine against the Neo-Malthusians	Halliday Sutherland		!qr	
 57263	El Doctor Centeno (Tomo I)	Benito Pérez Galdós	es		
 61926	Memoirs of Doctor Burney (Vol. 2 of 3)	Fanny Burney		bj	
 65719	La familia de Doctor Pedraza	Vicente Blasco Ibáñez	es		3
+69536	La Terre de Feu d'après le Dr Otto Nordenskjöld	Charles Rabot	fr	t	
+13233	Ang Tunay na Búhay ni P. Dr. José Burgos at Nang Manga Nacasama Niya na Sina P. Jacinto Zamora, P. Mariano…	Honorio López	tl	!bh	
 17448	The Auld Doctor and other Poems and Songs in Scots	David Rorie		+o	
+35182	Memoir of Queen Adelaide, Consort of King William IV.	Dr. Doran		bh	
+60651	Dr. Wainwright's Patient: A Novel	Edmund Yates			
 53596	Historie van Doctor Jan Faustus, grooten tooveraer en zwarten konstenaer		nl	fv	
 36234	The Stolen Heiress; or, The Salamanca Doctor Outplotted. A Comedy	Susanna Centlivre		+du	
 57212	Doctor Quintard, Chaplain C.S.A. and second Bishop of Tennessee: being his story of the War (1861-1865)	C. T. Quintard		bhz	
 9316	A Doctor of the Old School — Volume 2	Ian Maclaren		+	2
+74780	The illustrious Dr. Mathéus	Erckmann-Chatrian			
 30119	The Calvinistic Doctrine of Predestination Examined and Refuted	F. Hodgson		r	
 66484	The Doctrines and Discipline of the Colored Methodist Episcopal Church	Colored Methodist Episcopal Church		hr	
 11077	Ebooks: Neither E, Nor Books	Cory Doctorow			
+43213	Anno 2070: Een blik in de toekomst	Dr. Dioscorides	nl	x	
 61231	George Washington Carver National Monument Junior Ranger Activity Book: The Plant Doctor	United States. National Park Service		bcn	
 67704	Doctors	Rudyard Kipling			
+72209	A biographical memoir of the late Dr. Walter Oudney, Captain Hugh Clapperton, both of the Royal Navy, and…	Thomas Nelson		abh	
 27237	An Essay on the Scriptural Doctrine of Immortality	James Challis		qr	
 57469	Doctor Rabbit and Tom Wildcat	Thomas C. Hinkle		+acu	
 70883	Doctor Hathern's daughters: A story of Virginia, in four parts	Mary Jane Holmes		h	
 57292	Echoes From The Orient: A Broad Outline of Theosophical Doctrines	William Quan Judge		qr	
+67437	Dr. Paull's Theory: A Romance	Alice M. Diehl		+l	
 78887	The doctor's daughter	Catharine Shaw		l	
 57643	Doctor Izard	Anna Katharine Green		e	
+36195	Dr. Hardhack's Prescription: A Play for Children in Four Acts	K. McDowell Rice and Harriet Beecher Stowe		cdu	
 70104	The doctor, &c., vol. 3 (of 7)	Robert Southey			
+34545	Dr. Rumsey's patient: a very strange story	L. T. Meade and Clifford Halifax		+l	
 31909	Doctor Bolus and His Patients			c	3
 69621	Les causeries du docteur	Désiré Joseph Joulin	fr	u	
+9249	Dr. Bullivant	Nathaniel Hawthorne		y	
+9588	My Summer with Dr. Singletary	John Greenleaf Whittier			
 58108	Facts and Assertions: or a Brief and Plain Exhibition of the Incongruity of the Peculiar Doctrines of the…	George Stanley Faber		hr	
+75845	The genuine tryal of Dr. Nosmoth, a physician in Pekin: For the murder of the Mandarin Tonwin, treasurer to…			deu	
 17122	Twenty-Four Short Sermons On The Doctrine Of Universal Salvation	John Bovee Dods		qr	
+59510	Dr. Southwood Smith: A Retrospect	Gertrude Hill Lewes		bh	3
 57264	El Doctor Centeno (Tomo II)	Benito Pérez Galdós	es		
+78413	Report of Dr. Benjamin Franklin, and other commissioners, charged by the King of France, with the examination…	France. Commissaires chargés par le roi de l'examen du magnétisme animal			
+67002	Dr. Moreau szigete: Regény	H. G. Wells	hu	x	
+37035	Journal of Dr. Elias Cornelius, a Revolutionary Surgeon	Elias Cornelius		bhz	
 68622	Isabelle Eberhardt, ou, la Bonne nomade: d'après des documents inédits	Paul Vigné d'Octon and Isabelle Eberhardt	fr	bh	
+68698	Dick and Dr. Dan; Or, the boy monster hunters of the Bad Lands	C. Little		+ac	
 28401	Free and Impartial Thoughts, on the Sovereignty of God, The Doctrines of Election, Reprobation, and Original…	Richard Finch		hqr	
 78991	Moxon's Mechanick exercises, volume 2 (of 2): The doctrine of handy-works applied to the art of printing	Joseph Moxon			3
 57817	The Doctor's Secret Journal	Daniel Morison		bhz	
 78813	Doctor and patient: Papers on the relationship of the physician to men and institutions	Francis Weld Peabody			
 62002	A Plain Statement of the Doctrines Objected to in the Church of Rome	Joseph Reilly		hqr	
+63746	A Reply to Dr. Vaughan's "Letter on the Late Post-Office Agitation"	James Roberts Pears		hqr	
+62032	The Hypnotic Experiment of Dr. Reeves, and Other Stories	Charlotte Rosalys Jones		y	
 78539	Helped by a horse doctor	W. C. Tuttle		!	
 63589	Fräulein Doctor im Irrenhause: Eine Begebenheit aus unserer Zeit	Julie Thenen	de		
+77062	La vérité sur le prétendu Silphion de la Cyrénaïque: ("Silphium cyrenaicum", du Dr Laval): ce qu'il est, ce…	F. Hérincq	fr	s	
 25701	Royal Edinburgh: Her Saints, Kings, Prophets and Poets	Mrs. Oliphant		bh	4
 10052	The Open Door, and the Portrait.	Mrs. Oliphant		x	
 36641	Women Novelists of Queen Victoria's Reign: A Book of Appreciations	Mrs. Oliphant and others			
@@ -988,4 +1088,3 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 78783	Punainen mylly	Joel Lehtonen	fi		
 67793	A csehek Magyarországban (1. kötet): Korrajz első Mátyás király idejéből	Miklós Jósika	hu	h	4
 67794	A csehek Magyarországban (2. kötet): Korrajz első Mátyás király idejéből	Miklós Jósika	hu	hz	
-75845	The genuine tryal of Dr. Nosmoth, a physician in Pekin: For the murder of the Mandarin Tonwin, treasurer to…			deu	

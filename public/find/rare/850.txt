@@ -334,7 +334,6 @@ lets-read/bd7eaa98-4138-464e-a930-cc06f35215f6	Hey Makaw!	Let’s Read		+A		http
 42722	Historic Paris	Jetta S. Wolff		hj	11
 30186	The Great Events by Famous Historians, Volume 13			h	
 58124	The historians' history of the world in twenty-five volumes, volume 06: the early Roman Empire			h	6
-67214	The Book of History (Vol. 1 of 18)			h	
 10151	The Great Events by Famous Historians, Volume 05			h	
 16352	The Great Events by Famous Historians, Volume 01			h	
 40604	Art in America: A Critical and Historial Sketch	S. G. W. Benjamin		hj	42
@@ -351,7 +350,6 @@ lets-read/bd7eaa98-4138-464e-a930-cc06f35215f6	Hey Makaw!	Let’s Read		+A		http
 33033	Les historiettes de Tallemant des Réaux, tome premier	Tallemant des Réaux	fr	bh	
 48216	1812: Historische roman	Ludwig Rellstab	nl	ahl	5
 10128	The Great Events by Famous Historians, Volume 17			h	
-47969	Histoire de France (Volume 1/19)	Jules Michelet	fr	h	
 42398	Historic Adventures: Tales from American History	Rupert Sargent Holland		h	
 31294	Ein Kampf um Rom: Historischer Roman. Erster Band	Felix Dahn	de	+h	
 10341	The Great Events by Famous Historians, Volume 21			h	

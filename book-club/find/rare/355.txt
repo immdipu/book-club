@@ -256,6 +256,8 @@ lets-read/40976079-a32d-490e-b2bf-1079a8907301	Sister, Sister, Why Don't Things 
 73305	Voyages of the Dutch brig of war Dourga: through the southern and little-known parts of the Moluccan…	D. H. Kolff		ht	
 75639	Meine zweite Weltreise: Zweiter Theil : Sumatra. Java. Celebes. Die Molukken.	Ida Pfeiffer	de	at	
 24468	Een jaar in de Molukken	H. R. Roelfsema	nl	abht	4
+73140	Some religious and moral teachings of Al-Ghazzali: Being brief extracts from his Ihya-u-Ulum-id-din	Ghazzali		!qr	
+63287	I'd Like to Do It Again	Owen Davis		bd	7
 50416	The English Rogue: Described in the Life of Meriton Latroon, a Witty Extravagant	Richard Head and Francis Kirkman		u	
 52822	The English Rogue: Continued in the Life of Meriton Latroon, and Other Extravagants: The Fourth Part	Richard Head and Francis Kirkman		au	
 50949	The English Rogue: Continued in the Life of Meriton Latroon, and Other Extravagants: The Second Part	Richard Head and Francis Kirkman		au	

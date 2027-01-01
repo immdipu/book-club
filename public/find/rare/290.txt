@@ -231,4 +231,5 @@ lets-read/be115a44-d8d9-4836-b8c5-545dda208c5c	Squirrel Goes to School	Let’s R
 33932	Company B, 307th Infantry	Julius Klausner		hz	3
 62056	General Brock	Matilda Ridout Edgar		bhz	
 66925	Lady Rum-Di-Doodle-Dum's Children	Samuel Benjamin Dickson		+!acf	
+65480	A Sketch of Charles T. Walker, D.D., Pastor of Tabernacle Baptist Church, Augusta, Ga.	Silas Xavier Floyd		bhr	
 67424	Nedw	E. Tegla Davies	cy	+!cu	2

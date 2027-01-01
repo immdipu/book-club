@@ -177,118 +177,6 @@
 71606	Kaksitoista kuukautta	Ellen Wester	fi		
 57993	Kolarflickan eller En Wandring i Norrland: Novell	G. H. Mellin	sv		
 78868	Pikku Suometar: Joulukuvaelma yhdessä näytöksessä	Ellen Nervander	fi		
-39816	Macchiavellis Buch vom Fürsten	Niccolò Machiavelli	de	hq	
-24288	Das Stunden-Buch	Rainer Maria Rilke	de	+oqr	
-43759	Geflügelte Worte: Der Citatenschatz des deutschen Volkes	Georg Büchmann and Walter Robert-tornow	de		
-3782	Huntingtower	John Buchan		+a	
-49540	Days to Remember: The British Empire in the Great War	John Buchan and Henry John Newbolt		hz	
-3498	Buch der Lieder	Heinrich Heine	de	+o	
-74359	Domestic medicine: or, a treatise on the prevention and cure of diseases by regimen and simple medicines. With…	William Buchan			
-4013	Das Buch Henoch		de	hr	
-40014	John Burnet of Barns: A Romance	John Buchan		+ahl	
-27796	Buchanan's Journal of Man, December 1887			hps	
-57872	Die Siedler von Hohenmoor: Ein Buch des Zornes und der Zuversicht	Max Dreyer	de	+	
-44276	The Toilet of Flora	Pierre-Joseph Buc'hoz			
-74804	Text-book of forensic medicine and toxicology	R. J. M. Buchanan			4
-34521	Das Buch der Bilder	Rainer Maria Rilke	de	+o	
-611	Prester John	John Buchan		+a	
-26317	Buchanan's Journal of Man, May 1887			pqr	
-53856	Die dreizehn Bücher der deutschen Seele	Wilhelm Schäfer	de	fq	
-34548	The African Colony: Studies in the Reconstruction	John Buchan		h	
-76673	The history of the South African forces in France	John Buchan		hz	3
-34806	Buch von der Deutschen Poeterey	Martin Opitz	de	o	
-68395	Handbuch der Geschichte der Buchdruckerkunst. Erster Teil	Carl Berendt Lorck	de	h	
-11021	A Compilation of the Messages and Papers of the Presidents. Volume 5, part 4: James Buchanan			h	
-75668	The strange career of the Chevalier d'Eon de Beaumont: Minister plenipotentiary from France to Great Britain…	J. Buchan Telfer		bh	
-27648	Buchanan's Journal of Man, August 1887			qrs	
-25819	Buchanan's Journal of Man, March 1887			pq	
-22336	Buchanan's Journal of Man, February 1887			pq	
-27717	Buchanan's Journal of Man, October 1887			pq	
-26401	Buchanan's Journal of Man, June 1887			q	
-20233	Modern Atheism under its forms of Pantheism, Materialism, Secularism, Development, and Natural Laws	James Buchanan		qr	
-715	The Moon Endureth: Tales and Fancies	John Buchan		+ay	
-1966	The Path of the King	John Buchan		+ahz	
-3060	Römische Geschichte — Buch 1	Theodor Mommsen	de	h	
-53186	Life of James Buchanan, Fifteenth President of the United States. v. 1 (of 2)	George Ticknor Curtis		bh	
-5072	Dantons Tod	Georg Büchner	de	+dh	
-70525	Sahara	Angus Buchanan		nt	14
-45427	George Buchanan	Robert Wallace and John Campbell Smith		bhqr	
-27570	Buchanan's Journal of Man, July 1887			pq	
-46345	Sir Quixote of the Moors	John Buchan		+a	
-27812	Buchanan's Journal of Man, January 1888			qr	
-49618	Faith and Duty: Sermons on Free Texts, with Reference to the Church-Year	L. B. Buchheimer		r	
-27703	Buchanan's Journal of Man, September 1887			q	
-57065	Der Bucheinband: Seine Technik und seine Geschichte	Paul Adam	de	hj	20
-25890	Buchanan's Journal of Man, April 1887			pqr	3
-54856	The New Abelard: A Romance, Volume 2 (of 3)	Robert Williams Buchanan		+l	
-3065	Römische Geschichte — Buch 8	Theodor Mommsen	de	hz	
-10046	Salute to Adventurers	John Buchan		+ah	
-55338	The Martyrdom of Madeline	Robert Williams Buchanan			
-48473	Foxglove Manor: A Novel, Volume 3 (of 3)	Robert Williams Buchanan		+	
-54855	The New Abelard: A Romance, Volume 1 (of 3)	Robert Williams Buchanan		l	
-27758	Buchanan's Journal of Man, November 1887				
-47268	Alte Nester: Zwei Bücher Lebensgeschichten	Wilhelm Raabe	de		
-52459	Saint Abe and His Seven Wives	Robert Williams Buchanan			
-54503	Life of James Buchanan, Fifteenth President of the United States. v. 2 (of 2)	George Ticknor Curtis		bh	
-46913	Egholm and his God	Johannes Buchholtz		+	
-44575	Das Büchlein vom Leben nach dem Tode	Gustav Theodor Fechner	de	qr	
-54857	The New Abelard: A Romance, Volume 3 (of 3)	Robert Williams Buchanan		l	
-57402	The Watcher by the Threshold	John Buchan		afv	
-17047	The Half-Hearted	John Buchan		+	
-48488	Reise durch den Stillen Ozean	Max Buchner	de	at	
-27220	Himmelsvolk: Ein Buch von Blumen, Tieren und Gott	Waldemar Bonsels	de	x	
-23956	Anti-Slavery Opinions before the Year 1800	William Frederick Poole and George Buchanan		h	
-40012	Ein Buch, das gern ein Volksbuch werden möchte	Marie von Ebner-Eschenbach	de	+	
-3064	Römische Geschichte — Buch 5	Theodor Mommsen	de	h	
-8392	Hin und Her: Ein Buch für die Kinder	Henry H. Fick	de	+c	
-3061	Römische Geschichte — Buch 2	Theodor Mommsen	de	h	
-48472	Foxglove Manor: A Novel, Volume 2 (of 3)	Robert Williams Buchanan		+	
-48471	Foxglove Manor: A Novel, Volume 1 (of 3)	Robert Williams Buchanan		lr	
-45534	Unter Palmen und Buchen. Zweiter Band.	Friedrich Gerstäcker	de	ay	
-55325	Matt: A Story of A Caravan	Robert Williams Buchanan		+a	
-57631	The Power-House	John Buchan		+ae	
-3062	Römische Geschichte — Buch 3	Theodor Mommsen	de	h	
-48798	Mein buntes Buch: Naturschilderungen	Hermann Löns	de	n	
-60948	The Last Secrets: The Final Mysteries of Exploration	John Buchan		ht	4
-3063	Römische Geschichte — Buch 4	Theodor Mommsen	de	h	
-53973	Max Butziwackel der Ameisenkaiser: Ein Buch für Kinder und große Leute	Vamba	de	+c	
-61354	Die fünf Waldstädte: Ein Buch für Menschen, die jung sind	Paul Keller	de	+c	3
-60888	Handbuch der Geschichte der Buchdruckerkunst. Zweiter Teil	Carl Berendt Lorck	de	h	3
-5023	State of the Union Addresses	James Buchanan		h	
-45383	Drifting	Thomas Buchanan Read		o	17
-53359	Hôtel Buchholz. Ausstellungs-Erlebnisse der Frau Wilhelmine Buchholz	Julius Stinde	de	+u	6
-44239	Unter Palmen und Buchen. Erster Band.	Friedrich Gerstäcker	de	y	
-20757	Darwinismus und Sozialismus: Der Kampf um das Dasein und die Moderne Gesellschaft	Ludwig Büchner	de	hiq	
-38395	Erstes Kapitel des Buches "Richard und Samuel"	Max Brod and Franz Kafka	de	!t	
-68854	Three years of war in East Africa	Angus Buchanan		!hz	
-55337	Lady Kilpatrick	Robert Williams Buchanan		+	
-64355	Von den Gärten der Erde: Ein Buch der tiefen Stille	Elisabeth Dauthendey	de		
-70323	Exploration of Aïr: Out of the world north of Nigeria	Angus Buchanan		at	3
-20497	Bucholz and the Detectives	Allan Pinkerton		e	3
-59178	Midwinter: Certain Travellers in Old England	John Buchan		+h	
-74258	The real Australia	Alfred Buchanan		t	
-73284	Buchstabenmystik	Franz Dornseiff	de	!fhrv	
-63498	Das Buch der Novellen. Erster Band	Peter Rosegger	de	+y	
-48036	Unter Palmen und Buchen. Dritter Band.	Friedrich Gerstäcker	de	y	
-51705	Die Komposition des Buches Jes. c. 28-33.	Martin Brückner	de	hr	
-71561	An examination of some methods employed in determining the atomic weight of Cadmium	John Emery Bucher		hs	
-60062	Die Frauenfrage im Mittelalter	Karl Bücher	de	h	
-69160	Das Buch vom eisernen Kanzler: Eine Erzählung für Deutschlands Jugend	Anton Ohorn	de	ch	
-68375	Ludwig Richter-Büchlein: Mit vielen schönen Holzschnitten des Meisters: von Haus und Hof Weib Kind und Kegel		de	!j	10
-64698	Buch und Bildung: Eine Aufsatzfolge	Friedrich Oldenbourg	de		
-32481	Rostem und Suhrab: Eine Heldengeschichte in zwölf Büchern	Friedrich Rückert	de	+fov	
-75592	Auf alten Wegen: Novellen	Otto Buchmann	de	+	
-77309	Francis and Riversdale Grenfell: A memoir	John Buchan			
-60622	Das Buch vom Brüderchen: Roman einer Ehe	Gustaf af Geijerstam	de		
-37375	Legends of the North: The Guidman O' Inglismill and The Fairy Bride	Patrick Buchan		fv	
-70585	Afrikan viimeinen kuningas	John Buchan	fi	a	
-77335	Poems, Scots and English	John Buchan			
-77435	Die evangelische Kirche im Jahrhundert der Reformation	Georg Buchwald	de		9
-70692	Naturstudien im Hause: Plaudereien in der Dämmerstunde; ein Buch für die Jugend	Karl Kraepelin	de	+cs	6
-57501	Index for Works of Robert W. Buchanan	Robert Williams Buchanan		!	
-35547	Das Buch von Monelle	Marcel Schwob	de	+o	
-61036	Buchholzin perhe: Kuvailuja Berliinin elämästä	Julius Stinde	fi		
-63186	Porvari-väkeä matkoilla: eli Buchholz-herrasväen matka-kertomukset	Julius Stinde	fi	tu	
 26862	Howard Pyle's Book of pirates : fiction, fact & fancy concerning the buccaneers & marooners of the Spanish…	Howard Pyle		ay	4
 42148	Three Plays	Luigi Pirandello		+d	
 22752	The Pirate of Panama: A Tale of the Fight for Buried Treasure	William MacLeod Raine		+a	
@@ -418,6 +306,88 @@
 78318	The demon ship, or The pirate of the Mediterranean				
 58090	Les trois pirates (2/2)	Edouard Corbière	fr	a	
 58088	Les trois pirates (1/2)	Edouard Corbière	fr	ae	
+43759	Geflügelte Worte: Der Citatenschatz des deutschen Volkes	Georg Büchmann and Walter Robert-tornow	de		
+3782	Huntingtower	John Buchan		+a	
+49540	Days to Remember: The British Empire in the Great War	John Buchan and Henry John Newbolt		hz	
+74359	Domestic medicine: or, a treatise on the prevention and cure of diseases by regimen and simple medicines. With…	William Buchan			
+40014	John Burnet of Barns: A Romance	John Buchan		+ahl	
+27796	Buchanan's Journal of Man, December 1887			hps	
+44276	The Toilet of Flora	Pierre-Joseph Buc'hoz			
+74804	Text-book of forensic medicine and toxicology	R. J. M. Buchanan			4
+611	Prester John	John Buchan		+a	
+26317	Buchanan's Journal of Man, May 1887			pqr	
+34548	The African Colony: Studies in the Reconstruction	John Buchan		h	
+76673	The history of the South African forces in France	John Buchan		hz	3
+68395	Handbuch der Geschichte der Buchdruckerkunst. Erster Teil	Carl Berendt Lorck	de	h	
+11021	A Compilation of the Messages and Papers of the Presidents. Volume 5, part 4: James Buchanan			h	
+75668	The strange career of the Chevalier d'Eon de Beaumont: Minister plenipotentiary from France to Great Britain…	J. Buchan Telfer		bh	
+27648	Buchanan's Journal of Man, August 1887			qrs	
+25819	Buchanan's Journal of Man, March 1887			pq	
+22336	Buchanan's Journal of Man, February 1887			pq	
+27717	Buchanan's Journal of Man, October 1887			pq	
+26401	Buchanan's Journal of Man, June 1887			q	
+20233	Modern Atheism under its forms of Pantheism, Materialism, Secularism, Development, and Natural Laws	James Buchanan		qr	
+715	The Moon Endureth: Tales and Fancies	John Buchan		+ay	
+1966	The Path of the King	John Buchan		+ahz	
+53186	Life of James Buchanan, Fifteenth President of the United States. v. 1 (of 2)	George Ticknor Curtis		bh	
+5072	Dantons Tod	Georg Büchner	de	+dh	
+70525	Sahara	Angus Buchanan		nt	14
+45427	George Buchanan	Robert Wallace and John Campbell Smith		bhqr	
+27570	Buchanan's Journal of Man, July 1887			pq	
+46345	Sir Quixote of the Moors	John Buchan		+a	
+27812	Buchanan's Journal of Man, January 1888			qr	
+49618	Faith and Duty: Sermons on Free Texts, with Reference to the Church-Year	L. B. Buchheimer		r	
+27703	Buchanan's Journal of Man, September 1887			q	
+57065	Der Bucheinband: Seine Technik und seine Geschichte	Paul Adam	de	hj	20
+25890	Buchanan's Journal of Man, April 1887			pqr	3
+54856	The New Abelard: A Romance, Volume 2 (of 3)	Robert Williams Buchanan		+l	
+10046	Salute to Adventurers	John Buchan		+ah	
+55338	The Martyrdom of Madeline	Robert Williams Buchanan			
+48473	Foxglove Manor: A Novel, Volume 3 (of 3)	Robert Williams Buchanan		+	
+54855	The New Abelard: A Romance, Volume 1 (of 3)	Robert Williams Buchanan		l	
+27758	Buchanan's Journal of Man, November 1887				
+52459	Saint Abe and His Seven Wives	Robert Williams Buchanan			
+54503	Life of James Buchanan, Fifteenth President of the United States. v. 2 (of 2)	George Ticknor Curtis		bh	
+46913	Egholm and his God	Johannes Buchholtz		+	
+44575	Das Büchlein vom Leben nach dem Tode	Gustav Theodor Fechner	de	qr	
+54857	The New Abelard: A Romance, Volume 3 (of 3)	Robert Williams Buchanan		l	
+57402	The Watcher by the Threshold	John Buchan		afv	
+17047	The Half-Hearted	John Buchan		+	
+48488	Reise durch den Stillen Ozean	Max Buchner	de	at	
+23956	Anti-Slavery Opinions before the Year 1800	William Frederick Poole and George Buchanan		h	
+48472	Foxglove Manor: A Novel, Volume 2 (of 3)	Robert Williams Buchanan		+	
+48471	Foxglove Manor: A Novel, Volume 1 (of 3)	Robert Williams Buchanan		lr	
+45534	Unter Palmen und Buchen. Zweiter Band.	Friedrich Gerstäcker	de	ay	
+55325	Matt: A Story of A Caravan	Robert Williams Buchanan		+a	
+57631	The Power-House	John Buchan		+ae	
+60948	The Last Secrets: The Final Mysteries of Exploration	John Buchan		ht	4
+60888	Handbuch der Geschichte der Buchdruckerkunst. Zweiter Teil	Carl Berendt Lorck	de	h	3
+5023	State of the Union Addresses	James Buchanan		h	
+45383	Drifting	Thomas Buchanan Read		o	17
+53359	Hôtel Buchholz. Ausstellungs-Erlebnisse der Frau Wilhelmine Buchholz	Julius Stinde	de	+u	6
+44239	Unter Palmen und Buchen. Erster Band.	Friedrich Gerstäcker	de	y	
+20757	Darwinismus und Sozialismus: Der Kampf um das Dasein und die Moderne Gesellschaft	Ludwig Büchner	de	hiq	
+38395	Erstes Kapitel des Buches "Richard und Samuel"	Max Brod and Franz Kafka	de	!t	
+68854	Three years of war in East Africa	Angus Buchanan		!hz	
+55337	Lady Kilpatrick	Robert Williams Buchanan		+	
+70323	Exploration of Aïr: Out of the world north of Nigeria	Angus Buchanan		at	3
+20497	Bucholz and the Detectives	Allan Pinkerton		e	3
+59178	Midwinter: Certain Travellers in Old England	John Buchan		+h	
+74258	The real Australia	Alfred Buchanan		t	
+73284	Buchstabenmystik	Franz Dornseiff	de	!fhrv	
+48036	Unter Palmen und Buchen. Dritter Band.	Friedrich Gerstäcker	de	y	
+51705	Die Komposition des Buches Jes. c. 28-33.	Martin Brückner	de	hr	
+68375	Ludwig Richter-Büchlein: Mit vielen schönen Holzschnitten des Meisters: von Haus und Hof Weib Kind und Kegel		de	!j	10
+32481	Rostem und Suhrab: Eine Heldengeschichte in zwölf Büchern	Friedrich Rückert	de	+fov	
+75592	Auf alten Wegen: Novellen	Otto Buchmann	de	+	
+77309	Francis and Riversdale Grenfell: A memoir	John Buchan			
+37375	Legends of the North: The Guidman O' Inglismill and The Fairy Bride	Patrick Buchan		fv	
+70585	Afrikan viimeinen kuningas	John Buchan	fi	a	
+77335	Poems, Scots and English	John Buchan			
+77435	Die evangelische Kirche im Jahrhundert der Reformation	Georg Buchwald	de		9
+57501	Index for Works of Robert W. Buchanan	Robert Williams Buchanan		!	
+61036	Buchholzin perhe: Kuvailuja Berliinin elämästä	Julius Stinde	fi		
+63186	Porvari-väkeä matkoilla: eli Buchholz-herrasväen matka-kertomukset	Julius Stinde	fi	tu	
 37065	Totem und Tabu	Sigmund Freud	de	p	
 37069	Das Tabu und die Ambivalenz der Gefühlsregungen	Sigmund Freud	de	pq	
 16543	Trekkerswee	Totius	af	+ho	
@@ -442,3 +412,4 @@
 76992	Ennustus: Yksinäytöksinen huvinäytelmä	Kaarle Halme	fi	dlu	
 27729	Bajki	Adam Mickiewicz	pl	fov	
 75267	Wald: Der deutsche Wald und was er raunt und singt		de	no	3
+68201	Indian Legends from the land of Al-ay-ek-sa	Harriet Rossiter		+fv	3

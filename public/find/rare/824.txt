@@ -538,6 +538,38 @@
 65531	Het Jongetje	Henri Borel	nl	+	
 51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh	
 27625	Mithridate	Jean Racine	fr	+d	
+51866	D-99: a science-fiction novel	H. B. Fyfe		+!aux	
+4872	History of the United Netherlands, 1590-99 — Complete	John Lothrop Motley		hz	
+11919	Punch, or the London Charivari, Volume 99, July 19, 1890			u	
+11726	Punch, or the London Charivari, Volume 99, July 5, 1890			u	
+12468	Punch, or the London Charivari, Volume 99, October 25, 1890			u	
+12737	Punch, or the London Charivari, Volume 99, November 22, 1890			u	
+12517	Punch, or the London Charivari, Volume 99, November 15, 1890			+u	
+12292	Punch, or the London Charivari, Volume 99, July 26, 1890			u	
+33262	The Atlantic Monthly, Volume 17, No. 99, January, 1866			o	
+12305	Punch, or the London Charivari, Volume 99, August 16, 1890			u	
+12306	Punch, or the London Charivari, Volume 99, October 4, 1890			u	
+4871	History of the United Netherlands, 1598-99	John Lothrop Motley		hz	
+12392	Punch, or the London Charivari, Volume 99, August 23, 1890			u	
+12393	Punch, or the London Charivari, Volume 99, September 6, 1890			u	
+12469	Punch, or the London Charivari, Volume 99, November 8, 1890			u	
+12825	Punch, or the London Charivari, Volume 99, August 9, 1890			u	
+12394	Punch, or the London Charivari, Volume 99, September 13, 1890			u	
+12738	Punch, or the London Charivari, Volume 99, November 29, 1890			u	
+12934	Punch, or the London Charivari, Volume 99, November 1, 1890			u	
+12917	Punch, or the London Charivari, Volume 99, December 20, 1890			u	
+56971	Patroon van Volkenberg: A tale of old Manhattan in the year sixteen hundred & ninety-nine	Henry Thew Stephenson		+!ah	
+12467	Punch, or the London Charivari, Volume 99, October 11, 1890			u	
+12378	Punch, or the London Charivari, Volume 99, August 30, 1890			+u	
+38574	Notes and Queries, Vol. IV, Number 99, September 20, 1851				
+11907	Punch, or the London Charivari, Volume 99, July 12, 1890			du	
+12323	Punch, or the London Charivari, Volume 99, August 2, 1890			dou	
+12262	Punch, or the London Charivari, Volume 99, September 27, 1890			u	
+12739	Punch, or the London Charivari, Volume 99, December 6, 1890			du	
+12905	Punch, or the London Charivari, Volume 99, December 13, 1890			u	
+12944	Punch, or the London Charivari, Volume 99, December 27, 1890			u	
+12466	Punch, or the London Charivari, Volume 99, September 20, 1890			u	
+12395	Punch, or the London Charivari, Volume 99, October 18, 1890			u	
 53638	The Gentle Art of Faking	Riccardo Nobili		hj	2
 10904	Frank Merriwell's Nobility; Or, The Tragedy of the Ocean Tramp	Burt L. Standish		+a	
 27939	Laurus Nobilis: Chapters on Art and Life	Vernon Lee		jq	

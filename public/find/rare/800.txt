@@ -157,6 +157,7 @@
 58891	Islannin kalastajat	Pierre Loti	fi		
 61713	Veljeni	Pierre Loti	fi		
 41042	Solomon Maimon: An Autobiography.	Solomon Maimon		bhq	
+22570	Wo Gritlis Kinder hingekommen sind	Johanna Spyri	de	c	2
 8074	La Cité Antique	Fustel de Coulanges	fr	h	
 67558	The Origin of Property in Land	Fustel de Coulanges		h	
 40689	Off to Sea: The Adventures of Jovial Jack Junker on his Road to Fame	William Henry Giles Kingston		a	

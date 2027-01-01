@@ -108,6 +108,7 @@
 63262	The Hoofs of Pegasus	Letitia Stockett		+o	
 32834	Het Leven der Dieren: Hoofdstuk 7: De Pluviervogels	Alfred Edmund Brehm	nl	ns	3
 32824	Het Leven der Dieren: Hoofdstuk 8: De Vinduikers; Hoofdstuk 9: de Stormvogels	Alfred Edmund Brehm	nl	ns	
+16463	In the Shadow of Death	P. H. Kritzinger and R. D. Mc Donald		bhz	
 69878	Mappa de Portugal antigo, e moderno, tomo 1 (of 3): Parte I, II	João Bautista de Castro	pt	h	
 53855	Iberia Won; A poem descriptive of the Peninsular War	T. M. Hughes		hoz	
 70886	Introdução á archeologia da peninsula Iberica	Augusto Filipe Simões	pt	h	5

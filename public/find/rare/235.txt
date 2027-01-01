@@ -253,6 +253,8 @@ lets-read/4781c81b-2140-435c-a4dc-59e893a2be23	Luisa the Fantastic	Let’s Read	
 10054	Nova analysis aquarum Medeviensium	Jöns Jakob Berzelius	la	s	
 40577	A Berzsenyi-leányok tizenkét vőlegénye: Tollrajzok a mai Budapestről	Zoltán Ambrus	hu		
 65607	Berzsenyi báró és családja: Tollrajzok a mai Budapestről	Zoltán Ambrus	hu		
+42698	Eh! la vita....: Novelle	Luigi Capuana	it	y	
+15758	"Same old Bill, eh Mable!"	Edward Streeter		+!huz	
 6201	Cumner's Son and Other South Sea Folk — Complete	Gilbert Parker		+ay	
 6198	Cumner's Son and Other South Sea Folk — Volume 04	Gilbert Parker		+y	
 6197	Cumner's Son and Other South Sea Folk — Volume 03	Gilbert Parker		+y	

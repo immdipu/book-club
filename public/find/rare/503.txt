@@ -352,7 +352,6 @@
 37087	Poems	Muriel Stuart		+!o	
 37999	Poems	Arthur Macy		+o	
 26848	Newton: Poema	José Agostinho de Macedo	pt	o	
-19109	Poems, Vol. IV	Hattie Howard		o	
 57990	Poems	George Crabbe		o	
 60237	Poems	Clive Bell		!o	
 17936	Poems	Sophia Margaretta Hensley		+o	

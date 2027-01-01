@@ -14,6 +14,34 @@ lets-read/a501558d-e131-40e8-b422-41a3689dd138	The Fascinating Fibonaccis	Let’
 77090	The pedigree of fascism: A popular essay on the Western philosophy of politics	Aline Lion		hq	
 37443	The fascinating Boston: how to dance and how to teach the popular new social favorite	Alfonso Josephs Sheafe			
 31224	Geographic Distribution of the Pocket Mouse, Perognathus fasciatus	J. Knox Jones		!ns	
+41667	The Emerald City of Oz	L. Frank Baum		+cx	15
+25519	Little Wizard Stories of Oz	L. Frank Baum		cxy	2
+32094	The Patchwork Girl of Oz	L. Frank Baum		+cx	11
+50194	The Magic of Oz	L. Frank Baum		cx	7
+959	The Lost Princess of Oz	L. Frank Baum		acx	
+30852	The Tin Woodman of Oz	L. Frank Baum		cx	4
+51263	The Scarecrow of Oz	L. Frank Baum		cx	6
+39868	Glinda of Oz	L. Frank Baum		acxz	4
+55806	Ozoplaning with the Wizard of Oz	Ruth Plumly Thompson		+!acx	6
+52176	Tik-Tok of Oz	L. Frank Baum		acx	3
+53844	The Land of Oz	L. Frank Baum		acx	7
+30537	The Royal Book of Oz: In which the Scarecrow goes to search for his family tree and discovers that he is the…	Ruth Plumly Thompson		+!acx	5
+53765	Kabumpo in Oz	Ruth Plumly Thompson		+!acx	8
+56555	The Magical Mimics in Oz	Jack Snow		cx	7
+55851	The Wishing Horse of Oz	Ruth Plumly Thompson		!acx	6
+56073	Captain Salt in Oz	Ruth Plumly Thompson		+!acx	6
+75720	Jack Pumpkinhead of Oz	Ruth Plumly Thompson		+!acx	5
+56085	The Silver Princess in Oz	Ruth Plumly Thompson		+!cx	5
+65849	The Lost King of Oz	Ruth Plumly Thompson		+!acx	14
+56079	Handy Mandy in Oz	Ruth Plumly Thompson		+!acx	6
+31348	La Mirinda Sorĉisto de Oz	L. Frank Baum	eo	!ac	
+56683	The Shaggy Man of Oz	Jack Snow		+acx	6
+61681	Grampa in Oz	Ruth Plumly Thompson		+!acux	5
+73170	The giant horse of Oz	Ruth Plumly Thompson		!acx	7
+71273	The Gnome King of Oz	Ruth Plumly Thompson		+!cx	28
+58765	The Cowardly Lion of Oz	Ruth Plumly Thompson		+!cux	14
+70152	The Hungry Tiger of Oz	Ruth Plumly Thompson		+!cux	5
+78637	The Yellow Knight of Oz	Ruth Plumly Thompson		!	6
 77375	Mission from Cape Coast Castle to Ashantee: with a statistical account of that kingdom, and geographical…	T. Edward Bowdich			9
 8576	By Sheer Pluck: A Tale of the Ashanti War	G. A. Henty		ah	
 20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ah	

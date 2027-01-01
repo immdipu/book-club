@@ -184,134 +184,74 @@ lets-read/485fa27b-712a-4488-9ed2-4de2daacef2c	Lory Dory	Let’s Read		+A		https
 25584	The Purcell Papers: Index and Contents of the Three Volumes	Joseph Sheridan Le Fanu		fvy	
 35468	The Tenants of Malory, Volume 2	Joseph Sheridan Le Fanu		e	
 35469	The Tenants of Malory, Volume 3	Joseph Sheridan Le Fanu		el	
-52105	Shell-shock and other neuropsychiatric problems: Presented in five hundred and eighty-nine case histories from…	Elmer Ernest Southard		hpz	2
 26901	A History of the Nineteenth Century, Year by Year. Volume 2 (of 3)	Edwin Emerson		!h	
-49372	Ninety-Three	Victor Hugo		h	12
-44278	From the Earth to the Moon, Direct in Ninety-Seven Hours and Twenty Minutes: and a Trip Round It	Jules Verne		x	6
-49913	Nine Unlikely Tales	E. Nesbit		+cfuxy	2
 20204	The Storm-Cloud of the Nineteenth Century	John Ruskin			
 39897	Discoveries Among the Ruins of Nineveh and Babylon	Austen Henry Layard		ht	2
-21984	Kemps Nine Daies Wonder: Performed in a Daunce from London to Norwich	William Kemp		btu	
 42968	The Riddle of the Universe at the close of the nineteenth century	Ernst Haeckel		qs	
 51389	The German Classics from the Fourth to the Nineteenth Century, Vol. 1 (of 2)	F. Max Müller	de	o	
-27678	Nine Little Goslings	Susan Coolidge		+c	
-12050	The Works of Samuel Johnson, LL.D. in Nine Volumes, Volume 04	Samuel Johnson			
 12060	The German Classics of the Nineteenth and Twentieth Centuries, Volume 04				
 37603	The History of the Nineteenth Century in Caricature	Arthur Bartlett Maurice and Frederic Taber Cooper		hj	42
 45733	Famous Men and Great Events of the Nineteenth Century	Charles Morris		h	7
 11123	The German Classics of the Nineteenth and Twentieth Centuries, Volume 01			do	
-27164	Seven and nine years among the Camanches and Apaches: an autobiography	Edwin Eastman		bh	
-11397	The Works of Samuel Johnson, LL.D. in Nine Volumes, Volume 03	Samuel Johnson			
 7096	The Babylonian Story of the Deluge as Told by Assyrian Tablets from Nineveh	E. A. Wallis Budge		fhrv	
 11366	The German Classics of the Nineteenth and Twentieth Centuries, Volume 02				
 47950	Main Currents in Nineteenth Century Literature - 5. The Romantic School in France	Georg Brandes		h	
 48042	Main Currents in Nineteenth Century Literature - 6. Young Germany	Georg Brandes		h	
 12888	The German Classics of the Nineteenth and Twentieth Centuries, Volume 05			q	
 47781	Main Currents in Nineteenth Century Literature - 2. The Romantic School in Germany	Georg Brandes			
-24218	The Works of Samuel Johnson, LL.D. in Nine Volumes, Volume 08	Samuel Johnson		b	
-47206	Nineteen Centuries of Drink in England: A History	Richard Valpy French		h	
 44349	Hours with the Ghosts or, Nineteenth Century Witchcraft	Henry Ridgely Evans		hpqr	3
 12473	The German Classics of the Nineteenth and Twentieth Centuries, Volume 06			bo	
 61545	The Totall Discourse of the Rare Adventures & Painefull Peregrinations of Long Nineteene Yeares Travayles	William Lithgow		aht	
-42963	The Weird Orient: Nine Mystic Tales	Henry Iliowizi		fvy	
 760	Enoch Soames: A Memory of the Eighteen-Nineties	Max Beerbohm		+u	
 49999	Eminent Authors of the Nineteenth Century: Literary Portraits	Georg Brandes		b	
-38065	Eight or Nine Wise Words about Letter-Writing	Lewis Carroll			
 12351	The German Classics of the Nineteenth and Twentieth Centuries, Volume 07			bdoq	
 14194	France in the Nineteenth Century	Elizabeth Wormeley Latimer		h	
 30941	The German Classics of the Nineteenth and Twentieth Centuries			!	3
-23318	The Nine Lives of A Cat: A Tale of Wonder	Charles H. Bennett		+acou	
 47892	Main Currents in Nineteenth Century Literature - 4. Naturalism in England	Georg Brandes			
 46128	Perseverance Island; Or, The Robinson Crusoe of the Nineteenth Century	Douglas Frazar		a	
-11768	The Works of Samuel Johnson, LL.D. in Nine Volumes, Volume 05	Samuel Johnson			
 31698	A History of Nineteenth Century Literature (1780-1895)	George Saintsbury		h	
 31479	Celebrated Women Travellers of the Nineteenth Century	W. H. Davenport Adams		bht	2
 31283	English Critical Essays: Nineteenth Century				
 47794	Main Currents in Nineteenth Century Literature - 3. The Reaction in France	Georg Brandes		h	
 44040	Worcestershire in the Nineteenth Century	T. C. Turberville		h	
-50427	The Nine Days' Queen, Lady Jane Grey, and Her Times	Richard Davey		bh	
 45788	The German Classics of the Nineteenth and Twentieth Centuries, Volume 11				3
-47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhz	
 13030	The German Classics of the Nineteenth and Twentieth Centuries, Volume 09			+d	
 11692	The German Classics of the Nineteenth and Twentieth Centuries, Volume 03			do	
-38897	Baseball Joe on the School Nine; or, Pitching for the Blue Banner	Lester Chadwick		+!c	
 31195	English Caricaturists and Graphic Humourists of the Nineteenth Century.	Graham Everitt		hju	5
 38486	Rule of the Monk; Or, Rome in the Nineteenth Century	Giuseppe Garibaldi		h	
 13056	The German Classics of the Nineteenth and Twentieth Centuries, Volume 10			h	
 15931	A History of English Romanticism in the Nineteenth Century	Henry A. Beers		h	
-11933	A Narrative of a Nine Months' Residence in New Zealand in 1827	Augustus Earle		ht	
 44628	Nineteenth Century Questions	James Freeman Clarke		hqr	
-68059	The man among the monkeys; or, Ninety days in apeland	Léon Gozlan		a	3
 12573	The German Classics of the Nineteenth and Twentieth Centuries, Volume 08				
 47675	Main Currents in Nineteenth Century Literature - 1. The Emigrant Literature	Georg Brandes		h	
-29562	The clock that had no hands, and nineteen other essays about advertising	Herbert Kaufman		i	
 14470	The German Classics of the Nineteenth and Twentieth Centuries, Volume 12			+!	
 12518	The Adventures of a Forty-niner	Daniel Knower		abh	
 24452	Nights: Rome, Venice, in the Aesthetic Eighties; London, Paris, in the Fighting Nineties	Elizabeth Robins Pennell		bhjt	
-49708	The Garden of Eden: Stories from the first nine books of the Old Testament	George Hodges		+cfrv	4
 77688	Battles of the nineteenth century, vol. 1 of 7	Archibald Forbes and others			21
 38373	Liberty in the Nineteenth Century	Frederic May Holland		hq	
 71884	The great masters of Russian literature in the nineteenth century	Ernest Dupuy			
-19824	Horses nine: stories of harness and saddle	Sewell Ford		+ay	
 14294	New Ideas in India During the Nineteenth Century	John Morrison		h	
-51341	Nine Thousand Miles on a Pullman Train	Milton M. Shaw		at	16
-41189	A Book o' Nine Tales.	Arlo Bates		y	
-53085	The Nine of Hearts: A Novel	B. L. Farjeon		e	
 46013	Famous American Belles of the Nineteenth Century	Virginia Tatnall Peacock		bh	
 6756	Little Memoirs of the Nineteenth Century	George Paston		bhj	
 60290	The Nineteenth and Their Times	J. Biddulph		hz	
 15824	Notable Events of the Nineteenth Century			h	
-49290	The Year Nine: A Tale of the Tyrol	Anne Manning		+h	
 53142	The Men of the Nineties	Bernard Muddiman		hj	
-45990	Bobby Blake on the School Nine; Or, The Champions of the Monatook Lake League	Frank A. Warner		+c	
 31871	The Voice of Science in Nineteenth-Century Literature			o	
-67720	Women of 'Ninety-Eight	Thomas Concannon		h	
 24606	History of the Nineteenth Army Corps	Richard B. Irwin		hz	
 15165	Welsh Lyrics of the Nineteenth Century			+o	
-27921	The Love of Frank Nineteen	David C. Knight		+!lx	
-56415	Making the Nine	Albertus T. Dudley		+c	
 59538	Portraits of the Nineties	E. T. Raymond		bh	
-3108	Nine Short Essays	Charles Dudley Warner			
-74891	Historical record of the Ninety-second Regiment, originally termed "The Gordon Highlanders" and numbered the…	Richard Cannon		hz	
-44786	Agent Nine and the Jewel Mystery: A Story of Thrilling Exploits of the "G" Men	Graham M. Dean		+!ae	
 49014	Reminiscences of the Nineteenth Massachusetts Regiment	John G. B. Adams		bhz	
 39346	Baltimore and the Nineteenth of April, 1861: A Study of the War	George William Brown		hz	
-74101	The Street of the Eye: and nine other tales	Gerald Bullett		!y	
-67322	In a Canadian Canoe; The Nine Muses Minus One, and Other Stories	Barry Pain		+uy	
-37493	Fast Nine; or, A Challenge from Fairfield	Alan Douglas		ac	
 75531	Ladies' dress shoes of the nineteenth century	T. Watson Greig		hj	5
-68803	Nick Carter Stories No. 123, January 16, 1915: Half a million ransom; or, Nick Carter and the needy nine.	Nicholas Carter and others		+e	
-57625	The New Man: Twenty-nine years a slave, twenty-nine years a free man	Henry Clay Bruce		bh	
 78936	The eighteen nineties: a review of art and ideas at the close of the nineteenth century	Holbrook Jackson			2
 12764	The Forty-Niners: A Chronicle of the California Trail and El Dorado	Stewart Edward White		h	
 6311	A Knight of the Nineteenth Century	Edward Payson Roe			
-44351	Agent Nine Solves His First Case: A Story of the Daring Exploits of the "G" Men	Graham M. Dean		+!ae	
-11372	The Nine-Tenths	James Oppenheim		+	
-57339	The Fox That Wanted Nine Golden Tails	Kathleen Gray Nelson		+cfvx	
-63608	Dick Merriwell's Heroic Players; Or, How the Yale Nine Won the Championship	Burt L. Standish		c	
-56971	Patroon van Volkenberg: A tale of old Manhattan in the year sixteen hundred & ninety-nine	Henry Thew Stephenson		+!ah	
-62332	The Last Ninety Days of the War in North-Carolina	Cornelia Phillips Spencer		h	
-70614	Tommy Tiptop and his baseball nine: or, The boys of Riverdale and their good times	Raymond Stone		+c	
-77103	The works of the Rev. Isaac Watts, D. D. in nine volumes (volume 1 of 9)	Isaac Watts		r	
 5876	Ten Englishmen of the Nineteenth Century	James Richard Joy		!bhz	
 67145	Old Ninety-Nine's Cave	Elizabeth H. Gray		fhv	3
 36113	Christian Sects in the Nineteenth Century	Caroline Frances Cornwallis		hr	
-4496	The Gentleman of Fifty and The Damsel of Nineteen (An early uncompleted fragment)	George Meredith		+lu	
-45272	Nine O'Clock Talks	Frederic B. Kellogg		!r	
-8917	Von Kindern und Katzen, und wie sie die Nine begruben	Theodor Storm	de	c	
-72816	The case with nine solutions	J. J. Connington		+e	
-69654	The Rambler Club's ball nine	W. Crispin Sheppard		+c	
-7519	The Nomad of the Nine Lives	A. Frances Friebe		+a	
 61125	Historical Record of the Nineteenth, or the First Yorkshire North Riding Regiment of Foot	Richard Cannon		hz	
-65634	A Nine Days' Wonder	B. M. Croker		+	
-66202	A Queen of Nine Days			h	
-69638	Nineteen hundred? A forecast and a story	Marianne Farningham			
 63983	A Few Remarks Concerning Makers of Singing Bird Boxes of the Eighteenth and Nineteenth Centuries	Georges Pélissier		hj	
-78533	Love's crucifix: nine sonnets and a canzone	Francesco Petrarca			3
 36449	The Nineteenth Century Apostle of the Little Ones	E. Uhlrich		br	
-58600	The Sacrifice of Life Slain by the Twenty-nine Instruments of Death	J. Church		r	
-78764	Nine points in the law	W. C. Tuttle		!	
-33872	Nine Men in Time	Noel M. Loomis		+!ux	
 1377	The Talisman	Walter Scott		ah	6
 78789	The book of talismans, amulets, and zodiacal gems	William Thomas Pavitt and Kate Pavitt			3
 47842	Queen Moo's Talisman: The Fall of the Maya Empire	Alice D. Le Plongeon		fhov	

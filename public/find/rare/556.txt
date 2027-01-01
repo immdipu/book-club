@@ -291,6 +291,41 @@ lets-read/3f0602c2-4046-4f71-a21c-208d084ac940	Three Dessert Orders	Let’s Read
 29478	A Letter to Dion	Bernard Mandeville		!hq	
 52446	Dionysos: Valikoima runoja	Friedrich Wilhelm Nietzsche	fi	oq	
 67746	Dionyzos	Louis Couperus	nl	+fv	
+22658	Visitas ao Santissimo Sacramento e a Maria Santissima para todos os dias do mez		pt	r	
+21290	Os Bravos do Mindello	Faustino da Fonseca	pt	h	
+20841	Os Pobres	Raul Brandão	pt		
+20142	Os sonetos completos de Anthero de Quental	Antero de Quental	pt	o	
+24824	Os deputados brasileiros nas Côrtes Geraes de 1821	Manuel Emílio Gomes de Carvalho	pt	h	
+17503	Os meus amores: contos e balladas	Trindade Coelho	pt	y	
+57895	Os Trabalhadores do Mar	Victor Hugo	pt		
+36163	Memoria dos feitos macaenses contra os piratas da China	José Ignacio de Andrade	pt	hz	
+24625	Os Filhos do Padre Anselmo	António José da Costa Couto Sá de Albergaria	pt		
+16428	Os fidalgos da Casa Mourisca	Júlio Dinis	pt	l	
+77660	Os Lusiadas (The Lusiads), vol. 1 of 2	Luís de Camões			
+49367	Os Cataventos	Rocha Peixoto	pt	fhjv	
+53183	La maniere d'amolir les os, et de faire cuire toutes sortes de viandes en fort peu de temps, & à peu de frais.	Denis Papin	fr	ks	
+18982	Manuel da Maya e os engenheiros militares portugueses no Terramoto de 1755	Christóvam Ayres de Magalhães Sepúlveda	pt	hj	
+17534	Os Simples	Abílio Manuel Guerra Junqueiro	pt	o	
+63317	Os contos do tio Joaquim	Rodrigo Paganino	pt	y	
+69209	Os jardins ou a arte de aformosear as paisagens: Poema	Jacques Delille	pt	jno	
+20725	Os Primeiros Amores de Bocage	José da Silva Mendes Leal	pt	dl	
+33752	Os netos de Camillo	Alberto Pimentel	pt	b	
+30858	Os Litteratos em Lisboa: Poemeto	A. Ferreira de Freitas	pt	o	
+63534	Os descobrimentos portuguezes e os de Colombo: Tentativa de coordenação historica	Manuel Pinheiro Chagas	pt	h	
+77661	Os Lusiadas (The Lusiads), vol. 2 of 2	Luís de Camões			
+30805	Espada da Justiça Sobre os Reos do Horroroso Delicto Praticado no Navio Pelos que Morreraõ Enforcados aos 14…	José Daniel Rodrigues da Costa	pt	dfov	
+33159	Os dialectos romanicos ou neo-latinos na África, Ásia e América	Adolfo Coelho	pt		
+34625	Juizo Verdadeiro sobre a carta contra os Medicos, Cirurgioens e Boticarios	Bento Morganti	pt	u	
+25697	Lord Palmerston: a opinião e os factos	Carlos Testa	pt	h	
+30919	A mulher; Os Portuguezes em Tanger	J. J. Rodrigues de Matos	pt	h	
+31656	Os factos	J. G. de Barros e Cunha	pt	hi	
+22723	Os Sinos	Raul Sangreman Proença	pt	o	
+31744	Continuação do Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt	ou	
+59620	Quéda que as Mulheres Têm para os Tolos	Victor Hénaux	pt	q	
+31743	Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt		
+31197	Os jesuitas e o ensino	João Pandiá Calógeras	pt	h	
+35325	Memorandum ácerca das expedições realizadas na Zambesia septentrional durante os annos de 1885 a 1891	Carl Wiese	pt	h	
+29979	Os tripeiros	Antonio José Coelho Louzada	pt	hl	
 52466	The Subterranean World	G. Hartwig		s	9
 50243	The Subtropical Garden; or, beauty of form in the flower garden.	W. Robinson		n	18
 8406	The Subterranean Brotherhood	Julian Hawthorne		bh	

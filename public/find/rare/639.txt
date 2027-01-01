@@ -158,6 +158,7 @@ lets-read/02d49f2d-cdeb-4be4-b092-9e283e6e96ca	Mini Num, the Tardigrade	Let’s 
 72470	Racconti storici - Nuovo volume	Giambattista Bazzoni	it	hy	
 9641	Ugo: Scene del secolo X	Ambrogio Bazzero	it	h	
 65680	Il castello di Trezzo: Novella storica	Giambattista Bazzoni	it	h	
+70178	Ri-Ra-Rutsch: Alte und neue Kinderreime		de	+co	
 15991	Japhet, in Search of a Father	Frederick Marryat		au	
 15459	Cham et Japhet, ou De l'émigration des nègres chez les blancs considérée comme moyen providentiel de régénérer…	A. de Chancel	fr	hqr	
 68305	The Sons of Japheth	Richard Wilson		+!x	

@@ -519,6 +519,8 @@ lets-read/2e8e8c2b-8176-4d72-9129-854f483fa180	Green Star	Let’s Read		+A		http
 33898	The Haunted Sentry Box of Porto Rico	Lewis Miller		aey	
 11823	U.S. Copyright Renewals, 1961 January - June	Library of Congress. Copyright Office		+	
 11824	U.S. Copyright Renewals, 1961 July - December	Library of Congress. Copyright Office		+	
+37719	La vita in Palermo cento e più anni fa, Volume 1	Giuseppe Pitrè	it	h	
+37720	La vita in Palermo cento e più anni fa, Volume 2	Giuseppe Pitrè	it	h	
 42550	Magic and Witchcraft	George Moir		h	
 53075	Songs of the Glens of Antrim	Moira O'Neill		+o	
 20767	The Life of Mansie Wauch	D. M. Moir		u	

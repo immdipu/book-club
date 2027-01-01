@@ -172,6 +172,10 @@ lets-read/49285339-e454-4f58-a257-c15eabeb15f5	Thu Ta Stays Home	Let’s Read		+
 34939	The Secret of Sarek	Maurice Leblanc		+e	
 42781	Notes and Queries, Number 166, January 1, 1853			fhv	
 49455	The Mentor: Guynemer, The Wingèd Sword of France, Vol. 6, Num. 18, Serial No. 166, November 1, 1918	Howard W. Cook		!bhz	
+30081	The Arena, Volume 18, No. 92, July, 1897			hi	
+38324	Notes and Queries, Vol. IV, Number 92, August 2, 1851			fhv	
+31051	The Atlantic Monthly, Volume 15, No. 92, June, 1865			hot	
+4863	History of the United Netherlands, 1590-92	John Lothrop Motley		hz	
 38426	De afsluiting en droogmaking der Zuiderzee. Weerlegging van bezwaren.	A. A. Beekman	nl	h	
 35275	30,000 locked out: the great strike of the building trades in Chicago	James C. Beeks		h	
 65536	Hilda van Suylenburg	C. Goekoop-de Jong van Beek en Donk	nl		

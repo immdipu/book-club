@@ -207,6 +207,29 @@
 67802	Little Dog Ready: How He Lost Himself in the Big World	Mabel F. Stryker		+ac	8
 34711	The Life of Roger Langdon, Told by himself. With additions by his daughter Ellen.	Roger Langdon and Ellen Langdon		b	
 70332	The declaration and confession of Robert Watt: Written, subscribed, & delivered by himself, the evening before…	Robert Watt		bhr	
+35391	The Philippine Islands, 1493-1898, Volume 43, 1670-1700			h	
+8043	The Bible, King James version, Book 43: John			+r	
+16083	The American Missionary — Volume 43, No. 01, January, 1889			hr	
+4165	Diary of Samuel Pepys — Volume 43: May/June 1666	Samuel Pepys		bh	
+49877	The Mentor: The Revolution, Vol. 1, Num. 43, Serial No. 43	Albert Bushnell Hart		hz	
+16159	The American Missionary — Volume 43, No. 10, October, 1889			hr	
+13406	Notes and Queries, Number 43, August 24, 1850			fv	
+16103	The American Missionary — Volume 43, No. 03, March, 1889			hr	
+16172	The American Missionary — Volume 43, No. 12, December, 1889			hr	
+16084	The American Missionary — Volume 43, No. 02, February, 1889			hr	
+16141	The American Missionary — Volume 43, No. 06, June, 1889			hr	
+16154	The American Missionary — Volume 43, No. 09, September, 1889			hr	
+16153	The American Missionary — Volume 43, No. 08, August, 1889			hr	
+15914	The American Missionary — Volume 43, No. 11, November, 1889			hr	
+16147	The American Missionary — Volume 43, No. 07, July, 1889			hr	
+16104	The American Missionary — Volume 43, No. 04, April, 1889			hr	
+16118	The American Missionary — Volume 43, No. 05, May, 1889			hr	
+11170	The Atlantic Monthly, Volume 07, No. 43, May, 1861				
+20920	Morale: A Story of the War of 1941-43	Murray Leinster		+!xz	
+55202	The Irish Penny Journal, Vol. 1 No. 43, April 24, 1841			fhvy	
+62016	Acts of 30° & 43° Geo. III. relating to a district in the Parish of Saint Luke, Chelsea, called Hans Town	Great Britain		h	
+66462	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 43, Vol. I, October 25, 1884			y	
+8343	The Bible, Douay-Rheims, Book 43: Zacharias			+r	
 22197	The Goody-Naughty Book	Sarah Cory Rippey		+cy	3
 71757	Waves and ripples in water, air, and æther: Being a course of Christmas lectures delivered at the Royal…	J. A. Fleming		s	18
 22692	Rippling Rhymes	Walt Mason		+ou	

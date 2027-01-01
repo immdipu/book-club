@@ -1,6 +1,19 @@
 64257	The Three Voyages of William Barents to the Arctic Regions (1594, 1595, and 1596)	Gerrit de Veer		aht	3
 29574	Seven Minor Epics of the English Renaissance (1596-1624)	William Barksted and others		o	
 47395	L'Illustration, No. 1596, 27 Septembre 1873		fr	h	2
+17786	Mga Dakilang Pilipino; o ang kaibigan ng mga nagaaral	Jose N. Sevilla	tl	bh	3
+46639	Ang Pag-ibig ng Layas	Jose N. Sevilla	tl		
+42851	Agawan ng Dangal	Fausta Cortes	tl		
+13156	Alamat ng Ilang-Ilang	Jose N. Sevilla	tl	fv	
+18955	Hiwaga ng Pagibig	Balbino B. Nanong	tl	l	
+14270	Panayam ng Tatlong Binata — Unang Hati	Cleto R. Ignacio	tl		
+14271	Panayam ng Tatlong Binata — Ikalawang Hati	Cleto R. Ignacio	tl	fov	
+18306	Rizal sa Harap ng Bayan	Pilar J. Lazaro Hipolito	tl	h	
+13320	Juan Masili o Ang pinuno ng tulisan	Patricio Mariano	tl	hl	
+17441	Casaysayan ng Catotohanang Buhay ng Haring Clodeveo at Reyna Clotilde sa Reyno nang Francia	Cleto R. Ignacio	tl	fhv	
+35868	Bulalakaw ng Pag-asa	Ismael A. Amado	tl	h	
+16899	Sa Tabi ng Bangin	Jose Maria Rivera	tl	dh	
+78628	According to Ng Loy	W. C. Tuttle		!	
 26692	A Daughter of Raasay: A Tale of the '45	William MacLeod Raine		+ahl	
 43721	Blackwood's Edinburgh Magazine, Vol. 66, No 405, July 1849				
 11442	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 405, December 19, 1829				

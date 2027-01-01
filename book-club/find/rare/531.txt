@@ -94,3 +94,4 @@
 65102	Kainuun mailta: Kansantietoutta Kajaanin kulmilta	Samuli Paulaharju	fi	ftv	
 57930	Poliisikoira: Kertomus Bellan suorittamasta urotyöstä Kytölän kulmakunnalla	Tiitus	fi	u	
 32143	The Romantic Analogue	W. W. Skupeldyckle		+lx	
+78505	Ny Samling Folksagor		sv	f	7

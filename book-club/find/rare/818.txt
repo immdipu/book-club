@@ -310,6 +310,40 @@
 57386	Kahden reportterin seikkailut: Seikkailuromaani	Olli Karila	fi	a	
 58112	Report of the Cromer Ladies' Bible Association, 1838	Cromer Ladies' Bible Association		h	
 78446	The Irish cause and "the Irish Convention": Authorized report of speech delivered on May 21, 1917, in the…	William O'Brien			
+49372	Ninety-Three	Victor Hugo		h	12
+32804	Punch, or the London Charivari, Volume 93, July 23, 1887.			u	
+45087	Punch, or the London Charavari, Volume 93, October 8, 1887			du	3
+40599	Punch, or the London Charivari, Volume 93, December 31, 1887			u	2
+38936	Punch, or the London Charivari, Vol. 93, November 19, 1887			u	
+75048	Blackwood's Edinburgh Magazine, Vol. 93, No. 568, February, 1863			h	
+40626	Punch, or the London Charivari, Volume 93, December 24, 1887			u	
+33646	The Arena, Volume 18, No. 93, August, 1897			qs	
+39437	Punch or the London Charivari, Vol. 93, December 10, 1887			u	3
+40645	Punch, or the London Charivari, Vol. 93, November 26, 1887			u	
+40629	Punch, or the London Charivari, Volume 93, December 17, 1887			u	
+72838	Blackwood's Edinburgh magazine, Vol. 93, No. 571, May, 1863			hj	
+39315	Punch, or the London Charivari, Vol. 93, Nov. 12, 1887			ou	4
+31454	The Atlantic Monthly, Volume 16, No. 93, July, 1865			o	
+38337	Notes and Queries, Vol. IV, Number 93, August 9, 1851			fhv	
+39077	Punch, or the London Charivari, Volume 93, December 3, 1887			u	
+73347	Blackwood's Edinburgh Magazine, Vol. 93, No. 570, April, 1863			h	
+33717	Punch, or the London Charivari, Vol. 93. September 17, 1887			u	
+25361	Punch, or the London Charivari, Volume 93, August 13, 1887			u	
+75167	Blackwood's Edinburgh Magazine, Vol. 93, No. 569, March, 1863				
+32629	Punch, or the London Charivari, Volume 93, July 9, 1887.			u	
+37125	Punch, or the London Charivari, Vol. 93, October 29, 1887			u	
+32682	Punch, or the London Charivari, Volume 93, July 16, 1887			u	
+36537	Punch, or the London Charivari, Vol. 93., October 1, 1887			u	3
+32839	Punch, or the London Charivari, Volume 93. July 30, 1887			dou	
+33669	Punch, or the London Charivari, Volume 93. August 6, 1887.			u	
+33459	Punch, or the London Charivari. Volume 93. August 27, 1887			u	
+26089	Punch, or the London Charivari, Vol. 93, September 24, 1887			u	3
+37078	Punch, or the London Charivari, Vol. 93., October 22, 1887			u	
+29679	Punch or the London Charivari, Vol. 93, September 3, 1887			u	
+33036	Punch, or the London Charivari, Volume 93, August 20, 1887.			u	
+33600	Punch, or the London Charivari. Volume 93, September 10, 1887			u	
+37465	Punch, or the London Charivari, Vol. 93, November 5, 1887			u	
+36187	Punch, or the London Charivari, Volume 93, October 15th 1887			u	4
 57308	The Mute Stones Speak: The Story of Archaeology in Italy	Paul Lachlan MacKendrick		!h	20
 1584	Laches	Plato		q	
 42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	

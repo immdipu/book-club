@@ -152,6 +152,8 @@ lets-read/8b51ab02-505d-4632-9b05-761d5dbdd7af	Tools for Rice Farming	Let’s Re
 59399	The Ayenbite of Inwyt (Remorse of Conscience)	Dan Michel and d'Orléans Laurent		+hqr	
 40139	Σύντομος αφήγησις του βίου του Ιωάννου Καποδιστρίου	Laurentios S. Vrokines	el	+bh	
 74907	Fryslân: in stik yn njuggen tafrielen yn proaze	Douwe Kalma	fy	+d	
+65694	Egy év történelem: Jegyzetek 1914 tavaszától 1915 nyaráig	Ignotus	hu	hz	
+64401	A nagy év	Károly Eötvös	hu	h	
 29251	Livre d'amours, auquel est relatee la grant amour et façon par laquelle Pamphille peut jouir de Galathee et le…		fr	hl	
 62520	Nivernain kaunotar: Kertomus eräästä vanhasta aluksesta ja sen väestöstä	Alphonse Daudet	fi		
 77440	Encovragements, for such as shall have intention to bee vnder-takers in the new plantation of Cape Briton, now…	Robert Gordon			

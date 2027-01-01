@@ -184,6 +184,15 @@
 33598	Język Polski, 1920, nr 3 (maj/czerwiec)	Kazimierz Nitsch and others	pl	!o	
 4959	The Life and Adventures of Maj. Roger Sherman Potter	F. Colburn Adams		u	
 67631	Guerras civiles de Granada: Tomo I	Ginés Pérez de Hita	es	h	
+51394	Yö ja aamu: Novelleja	Alexander Balázs	fi	y	
+52233	The Legend of Dah-nol-yo, Squaw Rock	Helen McCowen Carpenter		fhv	
+14724	Kangastuksia; Talvi-yö; Halla; Tähtitarha	Eino Leino	fi	o	
+71421	Yö valaskalan selässä ja muita meriseikkailuja	Friedrich Gerstäcker and others	fi	ay	
+50288	Rauhaton yö: Huvinäytelmä yhdessä näytöksessä	Isidor Lundström	fi	dlu	
+12795	Kihlaus; Yö ja päivä	Aleksis Kivi	fi	d	
+59244	Si yo fuera rico! Novela original	Luis Mariano de Larra	es		
+37830	Venetsian yö	Holger Drachmann	fi		
+63527	Cosmic Yo-Yo	Ross Rocklynne		!alx	
 52875	Red Paint at Oxford: Sketches	Pish and Tush		du	
 65275	Le second enfer d'Etienne Dolet	Etienne Dolet	fr	bhq	
 53825	Leivän haussa	Henryk Sienkiewicz	fi		

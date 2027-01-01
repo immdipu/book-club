@@ -1,3 +1,36 @@
+lets-read/4515fa66-6616-4d36-b717-949bda550a74	Sister! Sister! Why is the Sky So Blue?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4515fa66-6616-4d36-b717-949bda550a74/Sister!-Sister!-Why-is-the-Sky-So-Blue_eng_PORTRAIT_V12024.04.03T180137+0000.pdf	https://letsread-images.hamropatro.com/hirdeN7P4iCoF36xpGjWrWsS_04=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/d9a6eb4e-34a2-4776-b88e-e53866aa7d2d.jpg
+21635	Prudence Says So	Ethel Hueston		+!u	
+36557	How to Get Strong and How to Stay So	William Blaikie			
+61686	So Big	Edna Ferber		+!	
+10546	So Runs the World	Henryk Sienkiewicz			
+51944	A Gray Eye or So. In Three Volumes—Volume I	Frank Frankfort Moore			
+51945	A Gray Eye or So. In Three Volumes—Volume II	Frank Frankfort Moore		lu	
+74880	The story of Aaron (so named) the son of Ben Ali: Told by his friends and acquaintances	Joel Chandler Harris		+cfv	2
+51414	...So They Baked a Cake	Winston K. Marks		!xy	
+51947	A Gray Eye or So. In Three Volumes—Volume I, II and III: Complete	Frank Frankfort Moore		u	
+68902	Really so stories	Elizabeth Gordon		cy	8
+17193	Só	António Pereira Nobre	pt	o	
+10618	"Jesus Says So"			bcr	
+51946	A Gray Eye or So. In Three Volumes—Volume III	Frank Frankfort Moore		+l	
+61025	On the track of Ulysses; Together with an excursion in quest of the so-called Venus of Melos	William James Stillman		ftv	5
+31138	The So-called Human Race	Bert Leston Taylor		u	
+38490	And So They Were Married	Florence Morse Kingsley		l	
+61420	'And So Ad Infinitum' (The Life of the Insects)	Karel Čapek and Josef Čapek		+!d	
+52725	Harck Olufs aus der Insul Amron im Stifte Ripen in Jütland, gebürtig, sonderbare Avanturen, so sich mit ihm…	Otto Riese and Hark Oluf	de	abh	
+38275	Are these Things So? (1740) The Great Man's Answer to Are These things So: (1740)	James Miller		dh	
+75420	Behind the prison bars: A reminder of our duties toward those who have been so unfortunate as to be cast into…	E. E. Byrum		q	2
+37267	So sollt ihr leben! Winke und Rathschläge für Gesunde und Kranke...	Sebastian Kneipp	de		
+43536	None so deaf as those who won't hear: A comedietta in one act	Herbert Pelham Curtis		+du	
+23359	Quite So	Thomas Bailey Aldrich		y	
+36009	A Book Written by the Spirits of the So-Called Dead			r	
+69256	Considerations on the Negroe cause commonly so called	Samuel Estwick		hq	
+65896	So Many Worlds Away...	Dwight V. Swain		+!x	
+34586	A treatise on grain stacking: Instructions how to properly stack all kinds of grain, so as to preserve in the…	John N. De Lamater		s	
+44516	Report on the Plans of the Various Railways before the Examiners of the House of Commons, 1864, so far as…	James Broadbridge		h	
+65070	"What So Proudly We Hail..."	Day Keene		+!x	
+78908	Forever is so long	John Jakes		!	
+61504	Forever is Not So Long	F. Anton Reeds		!x	
+59186	Wie wir einst so glücklich waren!	Wilhelm Speyer	de	+	
 27153	Spare Hours	John Brown		fu	
 11592	Children's Hour with Red Riding Hood and Other Stories			+cfvy	4
 44278	From the Earth to the Moon, Direct in Ninety-Seven Hours and Twenty Minutes: and a Trip Round It	Jules Verne		x	6
@@ -265,7 +298,6 @@
 38568	Sajóvölgyi eredeti népmesék (2. kötet)	László Merényi	hu	afv	
 38744	Dunamelléki eredeti népmesék (2. kötet)	László Merényi	hu	fv	
 39386	Eredeti népmesék (2. rész)	László Merényi	hu	afv	
-17193	Só	António Pereira Nobre	pt	o	
 71257	The Alo Man: Stories from the Congo	Mara L. Pratt-Chadwick and Louise Lamprey		+cy	5
 48104	De Biezenstekker	Cyriel Buysse	nl		
 73239	Hurmioituneet kasvot: Runoja	Elina Vaara and others	fi	!o	

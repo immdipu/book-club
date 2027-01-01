@@ -374,6 +374,8 @@
 33326	Die Amazone	Kasimir Edschmid	de	+!h	
 32358	Timur: Novellen	Kasimir Edschmid	de	+!	
 32385	Die Fürstin	Kasimir Edschmid	de	+!l	
+52220	Gedichte der Gefangenen: Ein Sonettenkreis (Nr. 44)	Ernst Toller	de	o	
+33598	Język Polski, 1920, nr 3 (maj/czerwiec)	Kazimierz Nitsch and others	pl	!o	
 75328	Els vells: Drama en tres actes	Ignasi Iglesias	ca	+d	
 19664	Els Deu Mil	Xenophon and Plutarch	ca	!hz	
 74729	La colla d'en Pep Mata; o, "Els martirs de l'Inquisició": Sainet	Ignasi Iglesias	ca	du	

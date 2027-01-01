@@ -345,6 +345,7 @@ lets-read/379080f6-65f7-4a20-ace2-6fb5c497f2fa	Khyaa: The Forest Spirit with the
 3293	Chronicle of the Conquest of Granada, from the mss. of Fray Antonio Agapida	Washington Irving		hz	
 51986	Two Women or One? From the Mss. of Dr. Leonard Benary	Henry Harland		+	
 68323	Celtic MSS. in relation to the Macpherson fraud	James Cruikshank Roger		h	
+53669	Portable Flame Thrower M2-2	United States. War Department		hz	5
 17093	Camp Life in the Woods and the Tricks of Trapping and Trap Making	W. Hamilton Gibson		cn	7
 7882	The Life of Kit Carson: Hunter, Trapper, Guide, Indian Agent and Colonel U.S.A.	Edward Sylvester Ellis		abh	
 34063	Fifty Years a Hunter and Trapper	E. N. Woodcock		+abn	

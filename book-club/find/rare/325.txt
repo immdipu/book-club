@@ -285,6 +285,82 @@ lets-read/ec5b8934-fd9e-424e-abc0-8aecdf674c81	I Can See Clearly	Let’s Read		+
 65052	Conseils à un Jeune Homme pauvre qui vient faire de la littérature à Paris	Maurice Magre	fr		
 63543	Les femmes qui font des scènes	Charles Monselet	fr	+lu	
 31154	Le Blé qui lève	René Bazin	fr	+	
+5140	He Knew He Was Right	Anthony Trollope		+	14
+42059	Christopher Columbus and How He Received and Imparted the Spirit of Discovery	Justin Winsor		bh	17
+27012	The Farmer Boy, and How He Became Commander-In-Chief	Morrison Heady		bch	
+30537	The Royal Book of Oz: In which the Scarecrow goes to search for his family tree and discovers that he is the…	Ruth Plumly Thompson		+!acx	5
+51912	The Boss, and How He Came to Rule New York	Alfred Henry Lewis		h	
+37961	He Who Gets Slapped: A Play in Four Acts	Leonid Andreyev		+!d	
+25589	He	Andrew Lang and Walter Herries Pollock		ax	
+7671	What Will He Do with It? — Complete	Edward Bulwer Lytton Lytton			
+14077	A Frog He Would A-Wooing Go	Randolph Caldecott		clu	
+4516	Peter: A Novel of Which He is Not the Hero	Francis Hopkinson Smith			
+41925	The Pioneer Woodsman as He Is Related to Lumbering in the Northwest	George Henry Warren		hn	
+45136	He Comes Up Smiling	Charles Sherman		+u	
+68547	He	H. P. Lovecraft		wxy	
+45068	The Truth About Jesus : Is He a Myth?	M. M. Mangasarian		fhqrv	9
+44165	Soldier Rigdale: How He Sailed in the Mayflower and How He Served Miles Standish	Beulah Marie Dix		!ach	
+3544	How He Lied to Her Husband	Bernard Shaw		+du	
+2271	He Fell in Love with His Wife	Edward Payson Roe		+l	
+38374	Abraham Lincoln: Was He a Christian?	John E. Remsburg		bhr	
+51757	Samuel Pepys and the World He Lived In	Henry B. Wheatley		bh	
+18807	He Walked Around the Horses	H. Beam Piper		!ehx	
+49822	He Knew Lincoln, and Other Billy Brown Stories	Ida M. Tarbell		+hy	
+20743	The Marx He Knew	John Spargo		!bh	
+6132	A Man of Samples. Something about the men he met "On the Road"	William H. Maher		+u	
+39114	Doesticks: What He Says	Q. K. Philander Doesticks		u	
+68045	She and he; Lavinia; Memoir	George Sand		b	2
+3834	Hassan : the story of Hassan of Bagdad, and how he came to make the golden journey to Samarkand : a play in…	James Elroy Flecker		+d	
+72612	Uncle Wiggily's fishing trip: or, The good luck he had with the clothes hook; and How the Pip and Skee were…	Howard Roger Garis		+!acu	7
+46956	Ned, the son of Webb: What he did.	William O. Stoddard		+ach	
+26043	Sam's Chance, and How He Improved It	Horatio Alger		+c	
+17214	The Quilt that Jack Built; How He Won the Bicycle	Annie F. Johnston		c	
+34796	William Shakespeare as He Lived: An Historical Tale	Henry Curling		h	
+29828	Is He Popenjoy?	Anthony Trollope		+l	
+10878	The Mule: A Treatise on the Breeding, Training, and Uses to Which He May Be Put	Harvey Riley		hnsz	
+26313	The Young Farmer: Some Things He Should Know	Thomas Forsyth Hunt		s	
+33934	She Knew He Was Coming	Kris Neville		+!xy	
+71594	Uncle Wiggily on the farm: Or, How he hunted for eggs and was cause for alarm; and Bully and Bawly, the…	Howard Roger Garis		+!cu	3
+29504	What's He Doing in There?	Fritz Leiber		!uxy	
+65789	Sweaters He and She	American Thread Company		+	
+25643	'He Giveth His Beloved Sleep'	Elizabeth Barrett Browning		+or	3
+14606	And Thus He Came: A Christmas Fantasy	Cyrus Townsend Brady		+r	
+35553	The Anglican Friar, and the Fish which he Took by Hook and by Crook	Novice		+fuv	
+69108	New Nick Carter weekly; No. 28. July 10, 1897; Nick Carter at the track; or, How he became a dead game sport.	Nicholas Carter		+e	
+74276	Arthur's inheritance: or, How he conquered	Emma Leslie		+	
+70131	How he won her	Emma Dorothy Eliza Nevitte Southworth		+h	
+74165	He who served	Ray Cummings		+!x	
+75475	The girl he left behind	Helen Beecher Long		+hl	
+50281	Diego Pinzon and the Fearful Voyage He Took Into the Unknown Ocean A.D. 1492	John Russell Coryell		ah	
+74257	Kanamori's life-story: Told by himself; how the Higher Criticism wrecked a Japanese Christian—and how he came…	Paul M. Kanamori		bhr	
+64778	He that will not when he may; vol. II	Mrs. Oliphant			
+7666	What Will He Do with It? — Volume 08	Edward Bulwer Lytton Lytton			
+71732	Norman Prince: A volunteer who died for the cause he loved	George Franklin Babbitt		bhz	
+14895	All He Knew: A Story	John Habberton			
+77154	The girl he loved: or, Where love abides	Adelaide Stirling			
+7662	What Will He Do with It? — Volume 04	Edward Bulwer Lytton Lytton			
+75234	"Who he?"	Alfred Bester		+!	
+77961	The true story of Humpty Dumpty: how he was rescued by three mortal children in Make Believe Land	Anna Alice Chapin		f	3
+67802	Little Dog Ready: How He Lost Himself in the Big World	Mabel F. Stryker		+ac	8
+7659	What Will He Do with It? — Volume 01	Edward Bulwer Lytton Lytton			
+7660	What Will He Do with It? — Volume 02	Edward Bulwer Lytton Lytton			
+72871	He swallows gold	H. Bedford-Jones		a	
+33988	To Win the Love He Sought	E. Phillips Oppenheim		+l	
+7663	What Will He Do with It? — Volume 05	Edward Bulwer Lytton Lytton			
+64779	He that will not when he may; vol. III	Mrs. Oliphant			
+57536	He Knew Lincoln	Ida M. Tarbell		+bh	
+64777	He that will not when he may; vol. I	Mrs. Oliphant			
+7665	What Will He Do with It? — Volume 07	Edward Bulwer Lytton Lytton		l	
+35032	Success and How He Won It	E. Werner			
+7668	What Will He Do with It? — Volume 10	Edward Bulwer Lytton Lytton			
+7661	What Will He Do with It? — Volume 03	Edward Bulwer Lytton Lytton			
+78771	Because he listened in	W. C. Tuttle		!	
+7670	What Will He Do with It? — Volume 12	Edward Bulwer Lytton Lytton			
+7664	What Will He Do with It? — Volume 06	Edward Bulwer Lytton Lytton			
+77762	Tom Gillies: the knots he tied and untied	George Gladstone			
+7667	What Will He Do with It? — Volume 09	Edward Bulwer Lytton Lytton			
+7669	What Will He Do with It? — Volume 11	Edward Bulwer Lytton Lytton			
+63688	"He was buried." A Sermon for Easter Even	Thomas Macgill		r	
 19368	The Mide'wiwin or "Grand Medicine Society" of the Ojibwa	Walter James Hoffman		hr	2
 26485	The Making of Bobby Burnit	George Randolph Chester		l	
 2693	Greyfriars Bobby	Eleanor Atkinson		ch	
@@ -377,8 +453,6 @@ lets-read/ec5b8934-fd9e-424e-abc0-8aecdf674c81	I Can See Clearly	Let’s Read		+
 42825	The American Flower Garden Directory	Robert Buist		n	
 41766	The Jesuits, 1534-1921	Thomas J. Campbell		bh	
 23801	Relation originale du voyage de Jacques Cartier au Canada en 1534	Jacques Cartier	fr	ht	
-25589	He	Andrew Lang and Walter Herries Pollock		ax	
-68547	He	H. P. Lovecraft		wxy	
 19552	The Plattsburg Manual: A Handbook for Military Training	O. O. Ellis and E. B. Garey		!hz	18
 75418	Ouroboros; or, the mechanical extension of mankind	Garet Garrett		iq	
 65853	The Driver	Garet Garrett		h	

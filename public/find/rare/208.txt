@@ -181,16 +181,7 @@
 63571	Exploits and adventures of a soldier ashore and afloat	William Llewellyn Adams		abhz	
 60984	The Sportsman's Club Afloat	Harry Castlemon		ac	
 67989	The Rambler Club Afloat	W. Crispin Sheppard		+ac	
-64264	Zero Hour	Ray Bradbury		+!xy	
-50585	A Thousand Degrees Below Zero	Murray Leinster		!x	
-30476	Zero Hour	Alexander Blade		+xy	
-39259	Was the Beginning Day of the Maya Month Numbered Zero (or Twenty) or One?	Charles P. Bowditch		h	
-75342	Tour of the Zero Club: or, Adventures amid ice and snow	Edward Stratemeyer		+ac	
-75566	Visibility—Zero	Myron M. Stearns		+!d	
-29727	Zero Data	Charles Saphro		ex	
-32564	Twelve Times Zero	Howard Browne		+!ex	
-37041	Preservation of Bull Semen at Sub-Zero Temperatures	N. L. VanDemark and others		s	
-79033	Elämän hurma	Stefan Żeromski	fi		
+40169	De Drie Musketiers dl. I en II	Alexandre Dumas	nl	ah	
 58294	Trees You Want to Know	Donald Culross Peattie		!n	7
 73088	Isä Brownin yksinkertaisuus: Salapoliisikertomuksia	G. K. Chesterton	fi	ey	
 13593	Yksin	Juhani Aho	fi		
@@ -278,3 +269,4 @@
 26833	Niels Ebbesen, and Germand Gladenswayne: Two Ballads			+fov	
 50413	Kalliit hunajan pisarat Kalliosta Kristuksesta	T. W.	fi	r	
 77380	Granada in Flammen: Roman	Ludwig Huna	de		
+79033	Elämän hurma	Stefan Żeromski	fi		

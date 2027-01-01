@@ -298,6 +298,7 @@ lets-read/b2b6edcc-df44-4d22-9b9e-0e8d89d964d0	Help Each Other	Let’s Read		+A	
 11716	The Balkans: A History of Bulgaria—Serbia—Greece—Rumania—Turkey	Nevill Forbes and others		!h	
 28191	Opening Ceremonies of the New York and Brooklyn Bridge, May 24, 1883	William C. Kingsley and others		h	
 24388	Squirrels and Other Fur-Bearers	John Burroughs		n	2
+49288	The Dinosaur Quarry. Dinosaur National Monument, Colorado-Utah	John M. Good and others		!hs	4
 18179	Othello	William Shakespeare	fr	d	
 28526	Othello	Gustave Dubarry and William Shakespeare	pt	d	
 7185	Othello	William Shakespeare	de	+d	
@@ -442,6 +443,109 @@ lets-read/b2b6edcc-df44-4d22-9b9e-0e8d89d964d0	Help Each Other	Let’s Read		+A	
 77740	Halveksittu mies	Lauri Haarla	fi		
 77945	Juudas: Nelinäytöksinen draama	Lauri Haarla	fi		
 78466	Janne Kärki: Yksinäytöksinen huvinytelmä	Lauri Haarla	fi		
+25909	The Arena, Volume 4, No. 24, November, 1891			i	
+817	The Jargon File, Version 4.0.0, 24 Jul 1996				
+18102	The Philippine Islands, 1493-1898 — Volume 24 of 55			h	
+14421	Wilson's Tales of the Borders and of Scotland, Volume 24			+ly	
+54914	His Glorious Appearing: An Exposition of Matthew Twenty-Four	James White		r	
+49398	Cours familier de Littérature - Volume 24	Alphonse de Lamartine	fr		
+51502	The Mentor: The Ring of the Nibelung, Vol. 3, Num. 24, Serial No. 100, February 1, 1916	Henry T. Finck			
+22402	Lippincott's Magazine of Popular Literature and Science, Volume 11, No. 24, March, 1873			h	
+19406	Scientific American, Volume XXXVI., No. 8, February 24, 1877			js	3
+56955	Catholic World, Vol. 24, October, 1876, to March, 1877			hqr	
+8408	Scientific American Supplement, No. 299, September 24, 1881			js	6
+27004	Notes and Queries, Number 204, September 24, 1853				
+38480	Scientific American, Vol. XXXIX.—No. 24. [New Series.], December 14, 1878			s	
+17682	The Healthy Life, Vol. V, Nos. 24-28				
+42821	Notes and Queries, Number 243, June 24, 1854				
+63357	Motion pictures and filmstrips, 1970: Catalog of copyright entries, third series, volume 24, parts 12-13	Library of Congress. Copyright Office			
+25815	A New Voyage Round the World, in the years 1823, 24, 25, and 26, Vol. 2	Otto von Kotzebue		ht	
+31809	The Works of Robert Louis Stevenson - Swanston Edition, Vol. 24	Robert Louis Stevenson		b	
+48310	Stephen H. Branch's Alligator, Vol. 1 no. 01, April 24, 1858			atu	
+2974	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 24: London to Berlin	Giacomo Casanova		abh	
+13513	Notes and Queries, Number 04, November 24, 1849			h	
+14920	Punch, or the London Charivari, Volume 1, July 24, 1841			u	
+25693	A New Voyage Round the World in the Years 1823, 24, 25, and 26. Vol. 1	Otto von Kotzebue		aht	
+11390	The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 353, January 24, 1829			hjou	
+29970	Twenty-four Little French Dinners and How to Cook and Serve Them	Cora Moore		k	
+50798	The Girl's Own Paper, Vol. XX, No. 991, December 24, 1898			cu	
+5927	The History of Don Quixote, Volume 2, Part 24	Miguel de Cervantes Saavedra		a	
+34618	Twenty-Four Unusual Stories for Boys and Girls	Anna Cogswell Tyler		+cy	
+11222	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 395, October 24, 1829			o	
+13406	Notes and Queries, Number 43, August 24, 1850			fv	
+20338	Punch, or the London Charivari, Volume 103, December 24, 1892			u	
+14093	Punch, or the London Charivari, Volume 152, January 24, 1917			u	5
+41254	Notes and Queries, Vol. V, Number 130, April 24, 1852			h	
+56103	Lloyd's Treatise on Hats, with Twenty-Four Engravings	Robert Lloyd		j	
+11407	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 284, November 24, 1827			bfhv	
+4143	Diary of Samuel Pepys — Volume 24: September/October 1663	Samuel Pepys		bh	
+11258	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 407, December 24, 1829			bo	
+17817	Scientific American Supplement, No. 312, December 24, 1881				4
+30133	Notes and Queries, Number 217, December 24, 1853			fhv	
+14057	Punch, or the London Charivari, Volume 101, October 24, 1891			u	
+52421	A Sermon Preached in York Minister, on St. Bartholomew's Day, Friday, August 24, 1877	Edward Hoare		r	
+40678	Notes and Queries, Vol. V, Number 117, January 24, 1852			fhv	
+50679	Harper's Round Table, December 24, 1895			acy	
+52630	Harper's Young People, January 24, 1882			couy	
+40626	Punch, or the London Charivari, Volume 93, December 24, 1887			u	
+47672	Harper's Young People, May 24, 1881			chy	
+11076	Punch, or the London Charivari, Volume 153, October 24, 1917			u	3
+9381	The Atlantic Monthly, Volume 04, No. 24, October, 1859			o	
+54509	The Irish Penny Journal, Vol. 1 No. 24, December 12, 1840			fhov	
+25560	Punch, or the London Charivari, Vol. 146, June 24, 1914			u	4
+10032	Punchinello, Volume 1, No. 24, September 10, 1870			u	
+28311	Notes and Queries, Number 82, May 24, 1851			fhv	
+5298	Tales and Novels of J. de La Fontaine — Volume 24	Jean de La Fontaine		y	
+15471	The Great Round World And What Is Going On In It, Vol. 1, No. 24, April 22, 1897			chz	2
+18746	The Great Round World and What Is Going On In It, Vol. 2, No. 24, June 16, 1898			ch	
+68116	Nick Carter Stories No. 150, July 24, 1915: The House of Fear; or, Nick Carter's Counterstroke.	Nicholas Carter and Ralph Boston		+e	
+56589	Harper's Round Table, March 24, 1896			acy	
+8024	The Bible, King James version, Book 24: Jeremiah			r	
+45561	Punch, or the London Charivari, Volume 150, May 24, 1916			hu	
+46810	Punch, Or the London Charivari Volume 107, November 24, 1894			u	
+10034	Punchinello, Volume 1, No. 26, September 24, 1870			deu	
+12872	Punch, or the London Charivari, Volume 100, January 24, 1891			dou	
+54267	The Irish Penny Journal, Vol. 1 No. 17, October 24, 1840			fhv	
+43436	L'Illustration, No. 0052, 24 Février 1844		fr	h	
+11741	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 539, March 24, 1832			hjor	
+46895	Punch, or the London Charivari, Vol. 109, August 24, 1895			u	3
+38778	L'Illustration, No. 3665, 24 Mai 1913		fr	ahj	6
+57823	Twenty-four Discourses	Nathan Perkins		hr	
+8324	The Bible, Douay-Rheims, Book 24: Canticle of Canticles			+or	
+55202	The Irish Penny Journal, Vol. 1 No. 43, April 24, 1841			fhvy	
+13925	Notes and Queries, Number 24, April 13, 1850			h	
+29108	Harper's Young People, August 24, 1880			acy	2
+71331	Œuvres complètes de Guy de Maupassant - volume 24	Guy de Maupassant	fr	t	
+10934	Punchinello, Volume 2, No. 39, December 24, 1870.			u	
+31039	Punch, or the London Charivari, Volume 98, May 24, 1890			u	
+4826	The Rise of the Dutch Republic — Volume 24: 1576-77	John Lothrop Motley		h	
+52745	Harper's Round Table, January 24, 1882			coy	
+44861	L'Illustration, No. 2500, 24 Janvier 1891		fr	h	2
+17122	Twenty-Four Short Sermons On The Doctrine Of Universal Salvation	John Bovee Dods		qr	
+72425	The Survey, Volume 30, Number 24, Sep 13, 1913			!h	
+28362	Harper's Young People, February 24, 1880			acy	
+15740	The Great Round World and What Is Going On In It, Vol. 1, No. 33, June 24, 1897			ch	5
+15912	Punch or the London Charivari, Volume 158, March 24, 1920.			u	3
+33140	Harper's Round Table, September 24, 1895			acy	
+66986	Nick Carter Stories No. 137, April 24, 1915: The Seal of Gijon; Or, Nick Carter's Ice-House Fight	Nicholas Carter and Roland Ashford Phillips		+e	
+20392	Punch, or the London Charivari, Volume 159, November 24, 1920			u	3
+61307	Captain Billy's Whiz Bang, Vol. 2, No. 24, September, 1921			u	
+15366	Punch, or the London Charivari, Volume 103, September 24, 1892			u	
+72564	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 134, vol. III, July 24, 1886			h	
+65679	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 21, Vol. I, May 24, 1884			t	
+59660	Harper's Young People, October 24, 1882			coy	
+59976	Harper's Round Table, November 24, 1896			h	
+61306	The Girl's Own Paper, Vol. XX, No. 1017, June 24, 1899			n	
+70365	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 121, vol. III, April 24, 1886			i	
+78194	Household words, No. 24, September 7, 1850: A weekly journal				
+35376	L'Illustration, No. 3252, 24 Juin 1905		fr	h	4
+26089	Punch, or the London Charivari, Vol. 93, September 24, 1887			u	3
+65795	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 24, Vol. I, June 14, 1884			t	
+58170	L'Illustration, No. 3738, 24 Octobre 1914		fr	hz	2
+77008	The penny magazine of the Society for the Diffusion of Useful Knowledge, issue 24, August 18, 1832				5
+78192	Household words, No. 22, August 24, 1850: A weekly journal				
+37319	L'Illustration, No. 0017, 24 Juin 1843		fr	h	
+56992	Stephen H. Branch's Alligator, Vol. 1 no. 14, July 24, 1858	Stephen H. Branch		eu	
 60956	The life of Pasteur	René Vallery-Radot		bs	
 47505	Louis Pasteur: His Life and Labours	René Vallery-Radot		bs	
 51646	The War Book of the German General Staff	Prussia. Armee. Grosser Generalstab. Kriegsgeschichtliche Abteilung II		hz	

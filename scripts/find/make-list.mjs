@@ -6,9 +6,10 @@ import { createWriteStream, existsSync } from 'node:fs';
 import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pipeline } from 'node:stream/promises';
-import { fold, popularCount, rareFile, startOf, keyWords } from '../../src/find/bookList.ts';
+import { popularCount, rareFile, startOf } from '../../src/find/bookList.ts';
 import { maxWholeSize, zipAddress } from '../../src/find/getBook.ts';
 import { topics } from '../../src/find/topics.ts';
+import { fold, keyWords, wordsOf } from '../../src/find/words.ts';
 import { downloadCovers, makeSmallCovers, namedCovers } from './covers.mjs';
 
 const folder = process.argv[2];
@@ -59,6 +60,7 @@ function readRecord(xml) {
   return {
     id: Number(first(/<pgterms:ebook rdf:about="ebooks\/(\d+)"/)),
     title: first(/<dcterms:title>([^<]*)/),
+    otherNames: all(/<dcterms:alternative>([^<]*)/g),
     rights: first(/<dcterms:rights>([^<]*)/),
     type: first(/<dcterms:type>[\s\S]*?<rdf:value>([^<]*)/),
     language: first(/<dcterms:language>[\s\S]*?<rdf:value[^>]*>([^<]*)/),
@@ -271,6 +273,7 @@ async function readTextbooks() {
 //   number or name, title, writer or library, language if not English, marks, size in megabytes if it is large
 // and for a book that is ready as a PDF also:
 //   address of the PDF, address of the cover
+// and a popular book can have other names in the last column, which the search also finds.
 
 const places = await findPlaces();
 const copies = await findCopies();
@@ -282,7 +285,37 @@ function megabytesOf(id) {
   return size >= 2e6 && size <= maxWholeSize ? Math.round(size / 1e6) : '';
 }
 
-const books = (await readCatalogue())
+const otherNames = new Map();
+/** Names that people use, and the catalogue does not know. */
+const moreNames = {
+  10: 'Holy Bible',
+  31: 'Oedipus Rex',
+  128: '1001 Nights',
+  174: 'The Portrait of Dorian Gray',
+  996: 'Don Quijote',
+  1524: 'Hamlet, Prince of Denmark',
+  2388: 'Bhagavad Gita',
+  2800: 'Quran',
+  4507: 'As a Man Thinks',
+  7178: 'In Search of Lost Time / Remembrance of Things Past',
+  27673: 'Oedipus Rex',
+  34206: '1001 Nights / Arabian Nights',
+  51252: '1001 Nights / Arabian Nights',
+};
+
+/** Such as "The Hunchback of Notre Dame" for "Notre-Dame de Paris". Only those that help the search. */
+function otherNamesOf(id, title) {
+  const known = new Set(wordsOf(title));
+  return [...otherNames.get(id), moreNames[id] ?? '']
+    .filter((name) => name !== '')
+    .map((name) => name.replace(/ \(Novel\)|\. English$/g, '').replace(/\s+/g, ' '))
+    .filter((name) => keyWords(name).some((word) => !known.has(word)))
+    .join(' / ');
+}
+
+const catalogue = await readCatalogue();
+for (const record of catalogue) otherNames.set(record.id, record.otherNames);
+const books = catalogue
   .filter((record) => isWanted(record) && places.has(record.id))
   .sort((a, b) => b.downloads - a.downloads || a.id - b.id)
   .map((record) => [
@@ -318,6 +351,8 @@ const withCover = await makeSmallCovers(
   join(output, 'covers'),
 );
 for (const book of popularTexts) {
+  const names = otherNamesOf(book[0], book[1]);
+  if (names) book.push('', '', names);
   if (withCover.has(book[0])) book[4] += '#';
   if (namedCovers.has(book[0])) book[4] += '-';
 }

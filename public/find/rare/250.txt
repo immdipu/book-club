@@ -509,7 +509,6 @@ lets-read/22db4968-cd44-4f97-9407-7fb25be549b8	The Wolf's Sound	Let’s Read		+A
 49832	English Monasteries	A. Hamilton Thompson		hj	
 47090	A Treatise on Hat-Making and Felting	John Thomson		hs	
 57097	The Icknield Way	Edward Thomas		ht	13
-48041	The Study of Elementary Electricity and Magnetism by Experiment	Thomas M. St. John		s	2
 22732	Last Poems	Edward Thomas		+o	
 43573	Savage Island: An Account of a Sojourn in Niué and Tonga	Basil Thomson		ht	
 65780	Memoirs of Sarah, Duchess of Marlborough, and of the Court of Queen Anne Vol. 1 (of 2)	A. T. Thomson		bh	
@@ -575,7 +574,6 @@ lets-read/22db4968-cd44-4f97-9407-7fb25be549b8	The Wolf's Sound	Let’s Read		+A
 60702	Krawall: Lustige Geschichten	Ludwig Thoma	de	+uy	3
 63268	The Happy-go-lucky Morgans	Edward Thomas			
 75092	Fix bayonets!	John W. Thomason		+bhz	13
-76936	A practical guide for making post-mortem examinations: and for the study of morbid anatomy, with directions…	A. R. Thomas			
 35922	Victorian Ode for Jubilee Day, 1897	Francis Thompson		o	
 63876	Milly: At Love's Extremes; A Romance of the Southland	Maurice Thompson		l	
 61731	The Footprints of the Jesuits	Richard W. Thompson		h	

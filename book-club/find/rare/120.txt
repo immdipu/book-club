@@ -130,6 +130,87 @@ lets-read/f1dd2565-0ef4-4b25-874a-95848662ef4d	You Won't Bite My Fin	Let’s Rea
 77667	Der Teufelsschlosser: Dramatisches Gedicht in 3 Aufzügen mit Anlehnung an die Wiener Stock-im-Eisen-Sage	Adele Gaus-Bachmann	de		
 79025	Das Proletariat und die Waldungen, mit besonderer Berücksichtigung der bayerischen Rhein-Pfalz.		de		
 78190	Die Geschichte der Diphtherie: mit besonderer Berücksichtigung der Immunitätslehre	Emil von Behring	de		
+1911	Concerning Christian Liberty; with Letter of Martin Luther to Pope Leo X.	Martin Luther		hqr	
+21775	The Best of the World's Classics, Restricted to Prose, Vol. IV (of X)—Great Britain and Ireland II				
+25751	The Best of the World's Classics, Restricted to Prose, Vol. VIII (of X) - Continental Europe II.				
+16439	Apicii librorum X qui dicuntur De re coquinaria quae extant	Apicius	la	hk	
+21629	The Best of the World's Classics, Restricted to prose. Volume II (of X) - Rome			h	
+22182	The Best of the World's Classics, Vol. V (of X) - Great Britain and Ireland III				
+35379	Slave Narratives: A Folk History of Slavery in the United States from Interviews with Former Slaves, Volume X…	United States. Work Projects Administration		+bh	
+44430	Myths of the Rhine	X.-B. Saintine		fhv	
+18464	The Wit and Humor of America, Volume I. (of X.)			ouy	
+39989	The Churches of Paris, from Clovis to Charles X	Sophia Beale		hj	32
+44010	Warren Commission (10 of 26): Hearings Vol. X (of 15)	United States. Warren Commission		+h	
+24434	The Wit and Humor of America, Volume X (of X)			uy	
+17985	Tom Swift and the visitor from Planet X	Victor Appleton		acx	
+19324	The Wit and Humor of America, Volume VI. (of X.)			uy	
+18734	The Wit and Humor of America, Volume III. (of X.)			uy	
+18465	The Wit and Humor of America, Volume II. (of X.)			ouy	
+18776	The Wit and Humor of America, Volume IV. (of X.)			ouy	
+4289	The Duchess of Berry and the Court of Charles X	Imbert de Saint-Amand		h	
+19323	The Wit and Humor of America, Volume V. (of X.)			ou	
+56265	La mythologie du Rhin	X.-B. Saintine	fr	fhv	28
+41401	Harper's New Monthly Magazine, Vol. II, No. X., March 1851			o	
+42562	Mason of Bar X Ranch	Henry Holcomb Bennett		+al	
+24563	The Best of the World's Classics, Restricted to Prose, Vol. VII (of X)—Continental Europe I			h	
+23971	The Best of the World's Classics, Restricted to Prose, Vol. VI (of X)—Great Britain and Ireland IV				
+50063	People Minus X	Raymond Z. Gallun		+!x	
+65264	Discipline in School and Cloister	Jacobus X		hp	
+29145	The Best of the World's Classics, Restricted to Prose, Vol. X (of X) - America - II, Index				
+19325	The Wit and Humor of America, Volume VII. (of X.)			u	
+11441	The Solitary of Juan Fernandez, or the Real Robinson Crusoe	X.-B. Saintine		ah	
+38745	The Little Gleaner, Vol. X.			cor	
+28653	The Best of the World's Classics, Restricted to Prose, Vol. IX (of X) - America - I				
+40133	Sister Anne (Novels of Paul de Kock, Volume X)	Paul de Kock		u	
+30104	Species Plantarum, Sections VI-X	Carl von Linné	la	s	
+21679	The Best of the World's Classics, Restricted to prose. Volume III (of X) - Great Britain and Ireland I			t	
+52776	X Marks the Pedwalk	Fritz Leiber		!x	
+41529	Tales from the X-bar Horse Camp: The Blue-Roan "Outlaw" and Other Stories	Will C. Barnes		ay	9
+66716	The supernatural in early Spanish literature, studied in the works of the court of Alfonso X, el Sabio	Frank Callcott		!fhrv	
+27096	The Boy Ranchers on Roaring River; Or, Diamond X and the Chinese Smugglers	Willard F. Baker		+ac	
+69352	The X Bar X boys on Whirlpool River	James Cody Ferris		+ac	
+24432	The Wit and Humor of America, Volume VIII (of X)			u	
+39071	Picciola	X.-B. Saintine	fr		
+72099	Citizen or subject?	Francis X. Hennessy		hq	
+70871	Picciola: The prisoner of Fenestrella or, captivity captive	X.-B. Saintine			3
+33695	X Y Z: A Detective Story	Anna Katharine Green		e	
+27094	The Boy Ranchers in Camp; Or, The Water Fight at Diamond X	Willard F. Baker		+ac	
+61152	Four Minute Essays, Volume X	Frank Crane			
+75150	X-ray, violet ray, and other rays: With their use in modern medicine	Maynard Shipley		hs	
+24433	The Wit and Humor of America, Volume IX (of X)			+ouy	
+12162	The Communes of Lombardy from the VI. to the X. Century	William Klapp Williams		h	
+60780	Silas X. Floyd's Short Stories for Colored People Both Old and Young	Silas Xavier Floyd		cy	6
+27097	The Boy Ranchers in Death Valley; Or, Diamond X and the Poison Mystery	Willard F. Baker		+ac	
+75972	X... Roman impromptu	George Auriol and others	fr	+u	
+61845	Space-Liner X-87	Ray Cummings		+!alx	
+27134	Histoire du Canada depuis sa découverte jusqu'à nos jours. Tome IV	F.-X. Garneau	fr	h	
+70291	X-mas sketches from the Dartmouth Literary Monthly			!y	3
+6573	The Boy Ranchers on the Trail; Or, The Diamond X After Cattle Rustlers	Willard F. Baker		+ac	
+73456	The X Bar X boys at Nugget Camp	James Cody Ferris		+ac	
+76660	The X Bar X boys at the round-up	James Cody Ferris		+ac	
+71964	The X Bar X boys in Thunder Canyon	James Cody Ferris		+ac	
+69356	The X Bar X boys on the ranch	James Cody Ferris		+ac	
+27093	The Boy Ranchers; Or, Solving the Mystery at Diamond X	Willard F. Baker		+ac	
+27132	Histoire du Canada depuis sa découverte jusqu'à nos jours. Tome II	F.-X. Garneau	fr	h	
+63694	Passage to Planet X	Henry Hasse		+!ax	
+66211	X Marks the Asteroid	Ross Rocklynne		!ax	
+27133	Histoire du Canada depuis sa découverte jusqu'à nos jours. Tome III	F.-X. Garneau	fr	h	
+63721	Mirage for Planet X	Stanley Mullen		+!x	
+69942	Tarua ja totta elämästäni 2: Kirjat VI-X	Johann Wolfgang von Goethe	fi	!	
+27131	Histoire du Canada depuis sa découverte jusqu'à nos jours. Tome I	F.-X. Garneau	fr	h	
+58502	Madame X: a story of mother-love	J. W. McConaughy and Alexandre Bisson		+	
+61666	Le chemin des écoliers	X.-B. Saintine	fr		
+66769	Landesverein Sächsischer Heimatschutz — Mitteilungen Band X, Heft 4-6: Monatsschrift für Heimatschutz und…		de	h	6
+64937	Landesverein Sächsischer Heimatschutz — Mitteilungen Band X, Heft 10-12: Monatsschrift für Heimatschutz und…		de	hjn	5
+32591	Henry Horn's X-Ray Eye Glasses	Dwight V. Swain		+!uxy	
+64314	Beyond the X Ecliptic	Fox B. Holden		+!x	
+67178	Landesverein Sächsischer Heimatschutz — Mitteilungen Band X, Heft 7-9: Monatsschrift für Heimatschutz und…		de	ht	6
+9641	Ugo: Scene del secolo X	Ambrogio Bazzero	it	h	
+66504	Landesverein Sächsischer Heimatschutz — Mitteilungen Band X, Heft 1-3: Monatsschrift für Heimatschutz und…		de	hn	7
+59173	Jean-Christophe X	Romain Rolland	fi		
+34712	Élet. X. évfolyam 19. sz. 1918. május 12		hu	h	4
+77266	L'esclave du pacha, suivi de Histoire de ma grand'tante	X.-B. Saintine	fr		
+78861	Konungen av X-land: Komedi i tre akter	Ture Janson	sv		
 11024	Max Havelaar	Multatuli	nl	h	
 22640	Multatuli	Jeanette van den Bergh van Eysinga-Elias	nl	!bh	
 70128	Max Havelaar;: or, the coffee auctions of the Dutch trading company	Multatuli			

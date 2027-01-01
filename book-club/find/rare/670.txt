@@ -57,6 +57,24 @@ lets-read/8ddb7ba9-f421-4973-a95f-380ebfc38b6f	Jobs	Let’s Read		+A		https://st
 68825	The Curlytops touring around; or, The missing photograph albums	Howard Roger Garis		+!ac	
 16639	"The Fotygraft Album"	Francis Marion Wing		+cu	2
 65745	Tulenkantajat: Nuoren Voiman Liiton kirjallisen piirin albumi. 1924		fi	o	
+50027	El sí de las niñas	Leandro Fernández de Moratín	es	d	
+31771	Si Klegg, Book 1	John McElroy		hu	5
+31772	Si Klegg, Book 2	John McElroy		+h	5
+57334	Si Klegg, Complete, Books 1-6	John McElroy		+hz	20
+31773	Si Klegg, Book 3	John McElroy		+ahu	3
+42673	Forse che sì forse che no	Gabriele D'Annunzio	it		
+31775	Si Klegg, Book 5	John McElroy		+hu	2
+69294	Colei che non si deve amare: romanzo	Guido da Verona	it		
+31776	Si Klegg, Book 6	John McElroy		+huz	2
+15981	Si Tandang Basio Macunat	M. Lucio y Bustamante	tl		
+13915	Novena sa Maloualhating Ama,t, Doctor at Ilao nang Santa Iglesia na si San Agustin	Juan Serrano	tl	r	
+47784	Sí sé por qué: Novela	Felipe Trigo	es		
+31774	Si Klegg, Book 4	John McElroy		+h	2
+18887	Si Rizal at ang mga Diwata: Zarzuelang Tagalog na may Dalawang Yugto	Jose N. Sevilla	tl	bd	
+19059	Col fuoco non si scherza	Emilio De Marchi	it		
+59244	Si yo fuera rico! Novela original	Luis Mariano de Larra	es		
+56723	Eppur si muove – És mégis mozog a föld (1. rész)	Mór Jókai	hu	h	
+56724	Eppur si muove – És mégis mozog a föld (2. rész)	Mór Jókai	hu		
 64786	The Kashf al-mahjúb: The oldest Persian treatise on Súfiism	‘Ali ibn ‘Usman Hujviri		r	
 2753	Ali Pacha	Alexandre Dumas		h	
 37679	Ali Baba, or the Forty Thieves			afv	

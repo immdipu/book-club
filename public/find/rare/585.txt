@@ -215,4 +215,5 @@
 70423	L'Ile d'Enfer	Louis-Frédéric Rouquette	fr	+a	
 28310	Scenas da Foz	Camilo Castelo Branco	pt		
 76188	Lord Lister No. 0328: Het raadsel van Niassa	Kurt Matull and others	nl	!a	
+32179	Η βοσκοπούλα με τα μαργαριτάρια και άλλες μικρές ιστορίες	Paulos Nirvanas	el	ly	
 68588	Hiên le Maboul	Emile Nolly	fr		

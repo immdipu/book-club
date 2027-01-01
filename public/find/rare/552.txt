@@ -324,4 +324,5 @@
 49085	Erziehung zur Mannhaftigkeit	Ludwig Gurlitt	de		
 28018	Λουκιανός - Άπαντα, Τόμος Τρίτος	Lucian	el	+fuvx	
 29835	Πελοποννησιακός Πόλεμος, Τόμος τρίτος	Thucydides	el	+hz	
+77902	"Moo-oo-oo-oo!"	Laurence Donovan			
 76578	Voittamaton: Kertomus suomalaisesta sisusta olympialaisissa kisoissa	Viljo Kojo	fi	!	

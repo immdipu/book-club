@@ -47,6 +47,25 @@ lets-read/6d53dcca-3d64-43ba-b446-329b08127021	The Missing Piece	Let’s Read		+
 19519	Le divorce du tailleur: Pièce archi-comique en un acte	Ernest Doin	fr	+du	
 23618	Gutenberg, pièce historique en 5 actes, 8 tableaux	Louis Figuier	fr	+dh	
 77503	L'Arlésienne: Pièce en trois actes et cinq tableaux	Alphonse Daudet	fr		
+21566	The Good Old Songs We Used to Sing, '61 to '65	Osborn H. Oldroyd		+hjz	
+44344	Blackwood's Edinburgh Magazine, Vol. 65, No. 400, February, 1849			hz	
+44183	Blackwood's Edinburgh Magazine, Volume 65, No. 399, January 1849			h	
+40397	Blackwood's Edinburgh Magazine, Volume 65, No. 403, May, 1849			h	
+25573	The Drama Of Three Hundred & Sixty-Five Days: Scenes In The Great War	Hall Caine		hz	
+4155	Diary of Samuel Pepys — Volume 34: March/April 1664-65	Samuel Pepys		+bh	
+45626	History of Company K of the 140th Regiment Pennsylvania Volunteers (1862-'65)	Benjamin F. Powelson and Alexander Sweeney		hz	
+46665	Blackwood's Edinburgh Magazine, Volume 65, No. 402, April, 1849				
+47770	The Saturday Magazine, No. 65, July 6th, 1833			ahn	
+8065	The Bible, King James version, Book 65: Jude			r	
+4154	Diary of Samuel Pepys — Volume 33: January/February 1664-65	Samuel Pepys		bh	
+15641	Notes and Queries, Number 65, January 25, 1851			fhv	
+3359	Letters to His Son, 1759-65	Philip Dormer Stanhope Chesterfield		h	
+32015	A Historic Sketch, Lest We Forget Company "E," 26th Ohio Infantry in the War for the Union, 1861-65	Walden Kelly		bhz	
+4189	Diary of Samuel Pepys — Volume 65: May 1668	Samuel Pepys		bh	
+12593	The Atlantic Monthly, Volume 11, No. 65, March, 1863			b	
+8365	The Bible, Douay-Rheims, Book 65: Hebrews			r	
+4809	The Rise of the Dutch Republic — Volume 09: 1564-65	John Lothrop Motley		h	
+62649	History of the Seventy-Second Regiment of the North Carolina Troops in the War Between the States, 1861-'65	John Wetmore Hinsdale		hz	
 30613	Ομήρου Οδύσσεια Τόμος Α	Homer	el	+afov	
 30615	Ομήρου Οδύσσεια Τόμος Γ	Homer	el	+fov	
 30614	Ομήρου Οδύσσεια Τόμος Β	Homer	el	+fov	

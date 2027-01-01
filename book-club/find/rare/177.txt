@@ -838,3 +838,4 @@ lets-read/8b632cfb-5ab7-4aec-b9b3-9259002475ee	The Humanitarian	Let’s Read		+A
 74829	Suvun kunnia: ja muita kertomuksia Hawaii-saarilta	Jack London	fi	y	
 69598	Buddenbrookit 2: Erään suvun rappeutumistarina	Thomas Mann	fi		
 61491	Suomen suvun pakanallinen jumalanpalvelus	Julius Krohn	fi	fhv	
+30575	Punch, or the London Charivari, Vol. CL, April 26, 1916			u	2

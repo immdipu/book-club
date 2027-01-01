@@ -224,6 +224,9 @@ lets-read/4a356260-976d-4b5c-a454-5d18c5874d83	Smart Sona Helps Her Mother	Let�
 13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hr	
 70135	The lost oases	Ahmad Muhammad Hasanayn		at	12
 66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66693	Bi-sexual love; the homosexual neurosis	Wilhelm Stekel		p	
+70119	Concerning the bi-literal cypher of Francis Bacon discovered in his works	Elizabeth Wells Gallup		h	
+63077	How To Build A 20-Foot Bi-Plane Glider	Alfred Powell Morgan		!	7
 55187	Körperpflege durch Gymnastik, Licht und Luft	Paul Jaerschky	de		3
 42489	Die Luftschiffahrt der Gegenwart	Hermann Hoernes	de	s	8
 66058	Med Luftskib til Mars: Fantastisk Fremtidsfortælling	Niels Meyn and August Klingsey	da	+!ax	5

@@ -308,3 +308,5 @@
 63227	Flytraps and Their Operation [1930]	F. C. Bishopp		!s	
 63226	Flytraps and Their Operation [1921]	F. C. Bishopp		!s	
 53660	Riita: Kertomus siitä, kuinka Ivan Ivanovitsh ja Ivan Nikiforovitsh riitaantuivat	Nikolai Vasilevich Gogol	fi	u	
+37131	Συρανό δε Μπερζεράκ	Edmond Rostand	el	d	
+31854	Λόγοι Φιλιππικοί Θεοδώρου : Δεληγιάννη Απαγγελθέντες εντός και εκτός του Συνδερίου Εμμέτρως δε Διασκευασθέντες	Georgios Souris	el	hu	

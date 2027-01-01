@@ -252,6 +252,9 @@ lets-read/08fe27e4-08a3-4e48-b357-20ea6b547463	The Bedtime Riddles	Let’s Read	
 77676	The big town: How I and the Mrs. go to New York to see life and get Katie a husband	Ring Lardner			
 78483	The young immigrunts	Ring Lardner			
 78606	Say it with bricks/Say it with oil: A few remarks about husbands/A few remarks about wives	Nina Wilcox Putnam and Ring Lardner		!	
+1183	The Return of Dr. Fu-Manchu	Sax Rohmer		!e	
+17959	The Hand of Fu-Manchu	Sax Rohmer		!ae	
+39803	An Explanatory Discourse by Tan Chet-qua of Quang-chew-fu, Gent.	William Chambers		jnq	
 52629	La guirlande de Julie: augmentée de documents nouveaux		fr	ho	
 8182	The Ghost of Guir House	Charles Willing Beale		elw	
 74817	L'Inquisition médiévale	Jean Guiraud	fr	h	

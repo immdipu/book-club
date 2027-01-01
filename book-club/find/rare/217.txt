@@ -48,6 +48,306 @@ lets-read/ee35f96f-8ff0-4542-bb9c-eefa3c75f776	Cricket at the Zoo	Let’s Read		
 30346	Vasárnapi Könyv. 1914. Első félév 12. füzet		hu		
 30163	Vasárnapi Könyv. 1916. Első félév 20. füzet		hu	hir	
 34726	Vasárnapi Könyv. 1914. Első félév 17. füzet		hu	bis	2
+45864	La vie en France au moyen âge d'après quelques moralistes du temps	Charles Victor Langlois	fr	+h	
+800	Le tour du monde en quatre-vingts jours	Jules Verne	fr	a	
+28788	Jeux et exercices des jeunes filles	Marguerite Du Parquet	fr	c	3
+39858	Trilby	George Du Maurier		l	33
+15359	The Negro	W. E. B. Du Bois		!h	
+17700	The Suppression of the African Slave Trade to the United States of America	W. E. B. Du Bois		!h	
+22741	Physiologie du goût	Brillat-Savarin	fr	kq	4
+46497	The Legend of Sir Lancelot du Lac	Jessie L. Weston		fv	
+15265	The Quest of the Silver Fleece: A Novel	W. E. B. Du Bois		+!l	
+3883	Memoirs of the Courts of Louis XV and XVI. — Complete	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	2
+56168	The Viking Age. Volume 2 (of 2)	Paul B. Du Chaillu		h	22
+7294	Battle Studies; Ancient and Modern Battle	Charles Jean Jacques Joseph Ardant du Picq		!hz	
+62799	John Brown	W. E. B. Du Bois		!bh	
+61565	L'Oeuvre Poètique de Charles Baudelaire: Les Fleurs du Mal	Charles Baudelaire	fr	o	
+26476	Création et rédemption, deuxième partie: La fille du marquis	Alexandre Dumas	fr	h	
+26845	Incertidumbre	Hermine Oudinot Lecomte du Noüy	es		
+39429	Histoire du moyen âge 395-1270	Charles Victor Langlois	fr	h	23
+22727	The Land of the Long Night	Paul B. Du Chaillu		at	
+27400	The Martian: A Novel	George Du Maurier			9
+30781	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 1 - (A)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	10
+53439	Les voyageurs du XIXe siècle	Jules Verne	fr	ht	28
+25756	Mémoires du prince de Talleyrand, Volume 1	Charles Maurice de Talleyrand-Périgord	fr	bh	
+14163	Les enfants du capitaine Grant	Jules Verne	fr	a	
+3309	Manners and Monuments of Prehistoric Peoples	Jean-François-Albert du Pouget Nadaillac		h	3
+66398	The Gift of Black Folk: The Negroes in the Making of America	W. E. B. Du Bois		!h	
+50356	Chroniques de J. Froissart, tome 02/13: 1340-1342 (Depuis les préliminaires du siége de Tournay jusqu'au…	Jean Froissart	fr	hz	
+2563	Memoirs of the Comtesse Du Barry	Etienne-Léon Lamothe-Langon		bh	
+8376	Memoirs, Correspondence and Manuscripts of General Lafayette	Marie Joseph Paul Yves Roch Gilbert Du Motier Lafayette		bh	
+19263	Diary of the Besieged Resident in Paris	Henry Du Pré Labouchere		bhz	
+49977	La Tétralogie de l'Anneau du Nibelung	Richard Wagner	fr	djq	
+52444	Stories of the Gorilla Country, Narrated for Young People	Paul B. Du Chaillu		act	3
+26759	La vie et la mort du roi Richard III	William Shakespeare	fr	+dh	
+31254	The Conservation of Races	W. E. B. Du Bois		!q	
+29049	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome I	Roger de Rabutin Bussy	fr	hlu	
+36635	Amitié amoureuse	Hermine Oudinot Lecomte du Noüy	fr	+l	
+55554	Le rêve et la vie - Les filles du feu - La bohème galante	Gérard de Nerval	fr		
+40492	Sylvie: souvenirs du Valois	Gérard de Nerval		l	
+43926	Dictionnaire du bon langage	N.-J. Carpentier	fr		
+65434	Les Rêveries du Promeneur Solitaire	Jean-Jacques Rousseau	fr	bq	
+30785	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 5 - (D - E- F)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	11
+54835	Le musée du Louvre, tome 2 (of 2)	Armand Dayot	fr	hj	11
+30783	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 3 - (C suite)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	11
+44675	Histoire du Consulat et de l'Empire, (Vol. 07 / 20)	Adolphe Thiers	fr	hz	
+28427	Mémoires du prince de Talleyrand, Volume 2	Charles Maurice de Talleyrand-Périgord	fr	bh	
+50708	Lettres du prince de Metternich à la comtesse de Lieven, 1818-1819	Clemens Wenzel Lothar Metternich	fr	h	
+14392	George Du Maurier, the Satirist of the Victorians	T. Martin Wood		bhj	5
+48643	The Country of the Dwarfs	Paul B. Du Chaillu		at	2
+23954	Fables et légendes du Japon	Claudius Ferrand	fr	+fv	
+44285	Histoire de la prostitution chez tous les peuples du monde depuis l'antiquité la plus reculée jusqu'à nos…	P. L. Jacob	fr	h	
+46870	Tableau du climat et du sol des États-Unis d'Amérique	C.-F. Volney	fr	hst	
+55869	Les grands navigateurs du XVIIIe siècle	Jules Verne	fr	ht	25
+46683	Chronique du crime et de l'innocence, tome 1/8	J.-B.-J. Champagnac	fr	hz	
+30789	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 9 - (T - U - V - Y - Z)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	10
+40496	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome III	Roger de Rabutin Bussy	fr	hl	
+30787	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 7 - (P)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	10
+56254	The flowers and gardens of Japan	Florence Du Cane		fjnt	9
+17044	Mémoires du duc de Saint-Simon	Louis de Rouvroy Saint-Simon	fr	bh	
+30782	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 2 - (A suite - C)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	15
+30786	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 6 - (G - H - I - J - K - L - M…	Eugène-Emmanuel Viollet-le-Duc	fr	hj	9
+9153	The History of Louisiana, Or of the Western Parts of Virginia and Carolina	Le Page du Pratz		h	4
+56265	La mythologie du Rhin	X.-B. Saintine	fr	fhv	28
+78226	La région du Tchad et du Ouadaï; études ethnographiques, dialecte Toubou, Tome 1 (de 2)	Henri Carbou	fr	!	
+46932	Voyage en Orient, Volume 2: Les nuits du Ramazan; De Paris à Cythère; Lorely	Gérard de Nerval	fr	t	
+53331	Lexique comparé de la langue de Molière et des écrivains du XVIIe siècle	F. Génin	fr		
+57992	Des variations du langage français depuis le XIIe siècle	F. Génin	fr		
+56810	Ivar the Viking	Paul B. Du Chaillu		afhv	
+31952	Mémoires du prince de Talleyrand, Volume 4	Charles Maurice de Talleyrand-Périgord	fr	bhz	
+19588	La poste par pigeons voyageurs: Souvenir du siége de Paris	Prudent René-Patrice Dagron	fr	hz	
+30904	Glossaire du patois normand	Louis Du Bois	fr		
+42292	Mémoires du prince de Talleyrand, Volume 5	Charles Maurice de Talleyrand-Périgord	fr	bh	
+75237	There was once a slave ...: The heroic story of Frederick Douglass	Shirley Graham Du Bois		+!bh	
+51023	Le musée du Louvre, tome 1 (of 2)	Armand Dayot	fr	j	11
+23596	Dictionnaire grammatical du mauvais langage	Étienne Molard	fr	+	
+45787	Zofloya, ou le Maure, Histoire du XVe siècle	Charlotte Dacre	fr	hw	
+49725	Jean Barois	Roger Martin du Gard	fr	!	
+75327	The world of the great forest: how animals, birds, reptiles, insects talk, think, work, and live	Paul B. Du Chaillu		n	9
+73838	The Vatican swindle: (Les caves du Vatican)	André Gide		!	
+40399	Les Usages du Siècle : lettres, conseils pratiques, le Savoir-vivre		fr		
+74720	Du Niger au golfe de Guinée par le pays de Kong et le Mossi, tome 1 (de 2)	Louis Gustave Binger	fr	ht	17
+74721	Du Niger au golfe de Guinée par le pays de Kong et le Mossi, tome 2 (de 2)	Louis Gustave Binger	fr	ht	23
+76587	Les Touâreg du nord	Henri Duveyrier	fr	st	13
+39884	L'Instruction Théorique du Soldat par lui-même (1914)	Félix Chapuis	fr	hz	3
+41614	Nouveau Code du Duel: Histoire, Législation, Droit Contemporain	Charles Du Verger de Saint-Thomas	fr	hq	
+46855	Under the Flag of France: A Tale of Bertrand du Guesclin	David Ker		ah	
+30913	Mémoires du prince de Talleyrand, Volume 3	Charles Maurice de Talleyrand-Périgord	fr	bh	
+27644	Au bord du lac	Émile Souvestre	fr	h	
+73768	Chroniques de J. Froissart, tome 06/13: 1360-1366 (Depuis les préliminaires du traité de Brétigny jusqu'aux…	Jean Froissart	fr	hz	
+76736	L'Afrique centrale française: Récit du voyage de la mission	Auguste Chevalier and Mission Chari-Lac Tchad	fr	hst	23
+40902	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome IV	Roger de Rabutin Bussy	fr	hl	
+35919	Les cahiers du Capitaine Coignet (1799-1815)	Jean-Roch Coignet	fr	+bhz	
+10289	Le Chat du Neptune	Ernest d' Hervilly	fr	u	
+45468	Les Heures du Soir - Précédées de les Heures claires, Les Heures d'après-midi	Emile Verhaeren	fr	o	
+53805	Voyage des souverains: Inauguration du Canal de Suez	Gustave Nicole	fr	h	2
+48684	Analectabiblion, Tome 2 (of 2)	Auguste François Louis Scipion de Grimoard Beauvoir Du Roure	fr		
+48683	Analectabiblion, Tome 1 (of 2)	Auguste François Louis Scipion de Grimoard Beauvoir Du Roure	fr		
+68885	Le livre du chevalier de La Tour Landry pour l'enseignement de ses filles	Geoffroy de La Tour Landry	fr	h	
+39171	Manuel de la politesse des usages du monde et du savoir-vivre	Jules Rostaing	fr	h	
+30788	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 8 - (Q suite - R - S)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	7
+30784	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 4 - (C suite)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	10
+26444	Schläfst du Mutter?; Ruth. Novellen	Jakob Wassermann	de	+y	
+73967	Chroniques de J. Froissart, tome 07/13: 1367-1370 (Depuis l'expédition du Prince de Galles en Espagne jusqu'à…	Jean Froissart	fr	hz	
+38996	Dix contes modernes des meilleurs auteurs du jour	Paul Arène and others	fr	y	
+43891	Du deutsches Kind! Eine Gabe für unsere Jugend		de	cy	2
+31918	Quelques aspects du vertige mondial	Pierre Loti	fr	q	
+25370	Le Tour du Monde; Ava		fr	ht	6
+39449	Les Mystères du Louvre	Octave Féré	fr	h	3
+7561	Quotes and Images From Memoirs of Louis XV. and XVI.	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		!h	
+13517	In Bohemia with Du Maurier: The First of a Series of Reminiscences	Felix Moscheles		bj	2
+74090	Le temps retrouvé Tome 1 (de 2): À la recherche du temps perdu vol.VII	Marcel Proust	fr		
+11176	Mémoires du sergent Bourgogne	Adrien-Jean-Baptiste-François Bourgogne	fr	bhz	
+39325	Mémoires du comte Reynier ... Campagne d'Égypte, deuxième partie	Jean-Louis-Ebenézer Reynier and Louis-Alexandre Berthier	fr	bhz	
+56072	La vie privée d'autrefois; Arts et métiers, modes, moeurs, usages des parisiens du XIIe au XVIIIe siècle. Les…	Alfred Franklin	fr	+h	
+3876	Memoirs of the Courts of Louis XV and XVI. — Volume 1	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+38734	Mémoires du Baron de Bonnefoux, Capitaine de vaisseau, 1782-1855	Pierre-Marie-Joseph Bonnefoux	fr	bhz	
+23801	Relation originale du voyage de Jacques Cartier au Canada en 1534	Jacques Cartier	fr	ht	
+49591	In African Forest and Jungle	Paul B. Du Chaillu		ant	3
+35399	The Negro in the South	W. E. B. Du Bois and Booker T. Washington		!h	
+36910	Mémoires du général baron de Marbot (2/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bhz	
+27574	Le Téléphone, le Microphone et le Phonographe	Th. Du Moncel	fr	hs	
+72252	Jeunesse, suivi du Cœur des ténèbres	Joseph Conrad	fr	ay	
+3878	Memoirs of the Courts of Louis XV and XVI. — Volume 3	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+26394	Le chevalier des dames du dolent fortuné	Dolent Fortuné	fr	fhov	
+60450	Les naufragés du Jonathan	Jules Verne	fr	a	16
+29068	An Introductorie for to Lerne to Read, To Pronounce, and to Speke French Trewly	Giles Du Wés		+	
+45211	Histoire du Consulat et de l'Empire, (Vol. 14 / 20)	Adolphe Thiers	fr	hz	
+52829	Noémie Hollemechette: Journal d'une petite réfugiée belge	Magdeleine Du Genestoux	fr	bh	12
+54551	Chronique du crime et de l'innocence, tome 5/8	J.-B.-J. Champagnac	fr	eh	
+75683	The telephone, the microphone & the phonograph	Th. Du Moncel		hs	14
+43389	Une Maladie Morale: Le mal du siècle	Paul Charpentier	fr	hq	
+45014	Histoire du Consulat et de l'Empire, (Vol. 10 / 20)	Adolphe Thiers	fr	hz	
+3882	Memoirs of the Courts of Louis XV and XVI. — Volume 7	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+47352	Chronique du crime et de l'innocence, tome 3/8	J.-B.-J. Champagnac	fr	h	
+6739	Les Caves du Vatican	André Gide	fr		
+47164	Chronique du crime et de l'innocence, tome 2/8	J.-B.-J. Champagnac	fr	eh	
+47696	Barry Blake of the Flying Fortress	Gaylord Du Bois		+!ahz	
+38111	English Society	George Du Maurier		ju	12
+3881	Memoirs of the Courts of Louis XV and XVI. — Volume 6	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+51005	Dictionnaire du patois du pays de Bray	J.-E. Decorde	fr		
+47360	Le collier des jours: Le second rang du collier	Judith Gautier	fr		
+41965	Histoire du Consulat et de l'Empire, (Vol. 05 / 20)	Adolphe Thiers	fr	hz	
+53636	The Martyrdom of Belgium	des lois et des coutumes de la guerre Belgium. Commission d'enquête sur la violation des règles du droit des gens and Gerard Cooreman		hz	
+9053	Poésies du troubadour Peire Raimon de Toulouse: Texte et traduction	Peire Raimon	fr	o	
+20490	L'A. B. C. du libertaire	Jules Lermina	fr	q	
+40049	Histoire Anecdotique de l'Ancien Théâtre en France, Tome Second	Albert Du Casse	fr	dh	
+26511	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 2	Ernest Michel	fr	t	5
+36909	Mémoires du général baron de Marbot (1/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bh	
+45015	Histoire du Consulat et de l'Empire, (Vol. 11 / 20)	Adolphe Thiers	fr	hz	
+11927	Aventures du Capitaine Hatteras	Jules Verne	fr	a	
+27381	Histoire du Consulat et de l'Empire, (Vol. 02 / 20)	Adolphe Thiers	fr	hz	
+40422	Voyages loin de ma chambre t.2	Noémie Dondel Du Faouëdic	fr	t	
+23578	L'escapade du Miquette	Camo	fr	c	
+36371	L'art du taupier; ou, méthode amusante et infaillible de prendre les taupes	M. Dralet	fr	n	
+30013	Mémoires du maréchal Marmont, duc de Raguse (3/9)	Auguste Frédéric Louis Viesse de Marmont	fr	bhz	
+40085	Le Bilan du Divorce	Hugues Le Roux	fr		
+42298	Histoire du Consulat et de l'Empire, (Vol. 06 / 20)	Adolphe Thiers	fr	hz	
+71972	The Percheron horse	Charles Du Hays		hns	
+52443	Chronique du crime et de l'innocence, tome 4/8	J.-B.-J. Champagnac	fr	hz	
+74984	Wild life under the equator: narrated for young people	Paul B. Du Chaillu		act	14
+13981	Histoire du Chevalier d'Iberville (1663-1706)	Adam Charles Gustave Desmazures	fr	bhz	3
+23211	Curiosités judiciaires et historiques du moyen âge. Procès contre les animaux	Émile Agnel	fr	h	
+19984	Du service des postes et de la taxation des lettres au moyen d'un timbre	A. Piron	fr	h	
+43312	Histoire du Consulat et de l'Empire, (Vol. 08 / 20)	Adolphe Thiers	fr	hz	
+28789	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome II	Roger de Rabutin Bussy	fr	h	
+3877	Memoirs of the Courts of Louis XV and XVI. — Volume 2	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+45625	The Story of the Munsters at Etreux, Festubert, Rue du Bois and Hulloch	Jessie Louisa Moore Rickard		!hz	
+44017	Le Cathécumène, traduit du chinois		fr	qr	
+35061	Two Years on Trek: Being Some Account of the Royal Sussex Regiment in South Africa	Louis Eugène Du Moulin		!hz	
+40413	Voyages loin de ma chambre t.1	Noémie Dondel Du Faouëdic	fr	bt	
+43849	Journal du corsaire Jean Doublet de Honfleur, lieutenant de frégate sous Louis XIV	Jean Doublet	fr	abh	
+12834	Social Pictorial Satire	George Du Maurier		ju	
+18403	La fille du pirate	H. Emile Chevalier	fr	a	
+47062	La fille du ciel: Drame Chinois	Judith Gautier and Pierre Loti	fr	+dh	
+64976	L'Art du Cuisinier, Volume 1	A. B. Beauvilliers	fr	jk	
+43734	Relation d'un voyage du Pole Arctique au Pole Antarctique par le centre du monde		fr	at	
+75555	Aphorismes du temps présent	Gustave Le Bon	fr	pq	
+27427	Mémoires du maréchal Marmont, duc de Raguse (1/9)	Auguste Frédéric Louis Viesse de Marmont	fr	bhz	
+9817	Peter Ibbetson	George Du Maurier			
+74091	Le temps retrouvé Tome 2 (de 2): À la recherche du temps perdu vol.VII	Marcel Proust	fr		
+3880	Memoirs of the Courts of Louis XV and XVI. — Volume 5	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+30068	Descripçaõ sobre a cultura do Canamo ou Canave	M. Duhamel du Monceau	pt	s	
+35951	Jacques Ortis; Les fous du docteur Miraglia	Ugo Foscolo	fr		
+39869	Farming with Dynamite: A Few Hints to Farmers	E.I. du Pont de Nemours & Company		s	
+21277	La vie et la mort du roi Richard II	William Shakespeare	fr	dh	
+36324	Lost in the Jungle; Narrated for Young People	Paul B. Du Chaillu		act	6
+20895	Mémoires du duc de Rovigo, pour servir à l'histoire de l'empereur Napoléon, Tome 2	Anne-Jean-Marie-René Savary	fr	bhz	
+47522	Légendes démocratiques du Nord	Jules Michelet	fr	h	
+55265	Chronique du crime et de l'innocence, tome 7/8	J.-B.-J. Champagnac	fr	h	
+26749	La rêverie esthétique; essai sur la psychologie du poète	Paul Souriau	fr	pq	
+43923	Le lion du désert: Scènes de la vie indienne dans les prairies	Gustave Aimard	fr	ah	
+31846	Histoire du Consulat et de l'Empire, (Vol. 04 / 20)	Adolphe Thiers	fr	hz	
+38737	Mémoires du maréchal Berthier ... Campagne d'Égypte, première partie	Louis-Alexandre Berthier and Jean-Louis-Ebenézer Reynier	fr	bhz	
+45374	Choix de contes et nouvelles traduits du chinois		fr	fvy	
+35089	Curiosités historiques sur Louis XIII, Louis XIV, Louis XV, Mme de Maintenon, Mme de Pompadour, Mme du Barry…	J.-A. Le Roi	fr	h	
+53950	La Panhypocrisiade, ou le spectacle infernal du seizième siècle	Népomucène-Louis Lemercier	fr	dqu	
+11494	Les joies du pardon		fr	cry	
+28485	Voyage autour du monde par la frégate du roi La Boudeuse et la flûte L'Étoile, en 1766, 1767, 1768 & 1769.	Louis-Antoine de Bougainville	fr	ht	
+47404	Le collier des jours: Le troisième rang du collier	Judith Gautier	fr	j	
+29922	Le Tour du Monde; La Russie, race colonisatrice		fr	t	4
+33832	Mémoires du maréchal Marmont, duc de Raguse (5/9)	Auguste Frédéric Louis Viesse de Marmont	fr	bhz	
+3879	Memoirs of the Courts of Louis XV and XVI. — Volume 4	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+28332	Journal d'une femme de cinquante ans (1/2)	Henriette Lucie Dillon La Tour du Pin Gouvernet	fr	bh	
+25434	Le Tour du Monde; Cuba		fr	t	
+13798	La fille du capitaine	Aleksandr Sergeevich Pushkin	fr	+h	
+16812	Le culte du moi 1: Sous l'oeil des barbares	Maurice Barrès	fr	q	
+45036	Les Dernières Années du Marquis et de la Marquise de Bombelles	Maurice Fleury	fr	h	
+22007	Catalogue d'ouvrages sur l'histoire de l'Amérique et en particulier sur celle du Canada	G.-B. Faribault	fr	h	
+25394	Le Tour du Monde; Perse		fr	t	2
+13808	L'assassinat du pont-rouge	Charles Barbara	fr		
+26415	Le Tour du Monde; Voyage d'un naturaliste.		fr	nst	
+29114	La cour et la ville de Madrid vers la fin du XVIIe siècle	Madame d' Aulnoy	fr	t	
+48282	Les cavaliers de la nuit, deuxième partie (t. 4/4)	Ponson du Terrail	fr	h	
+12271	Contes littéraires du bibliophile Jacob à ses petits-enfants	P. L. Jacob	fr	cy	
+16743	Aventures merveilleuses mais authentiques du capitaine Corcoran, Première Partie	Alfred Assollant	fr	au	2
+25576	Le Tour du Monde; Indes Occidentales		fr	ht	
+26510	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 1	Ernest Michel	fr	t	3
+17335	Aventures merveilleuses mais authentiques du capitaine Corcoran, Deuxième partie	Alfred Assollant	fr	au	
+25036	Histoire du Canada	Gabriel Sagard	fr	h	
+21124	Le fils du Soleil (1879)	Gustave Aimard	fr	+ah	
+32640	Histoire du véritable Gribouille	George Sand	fr	cfx	11
+38660	Observations grammaticales sur quelques articles du Dictionnaire du mauvais langage	Guy-Marie Deplace	fr		
+57655	L'amiral Du Casse, Chevalier de la Toison d'Or (1646-1715)	Robert Emmanuel Léon Du Casse	fr	bhz	
+25435	Le Tour du Monde; Dauphiné		fr	at	4
+75820	Le déséquilibre du monde	Gustave Le Bon	fr	hpq	
+14541	Séance De L'académie Française Du 2 Mai 1901	M. Berthelot and Jules Lemaître	fr	bh	
+23047	Le Tour du Monde; Les Yakoutes		fr	t	
+43313	Histoire du Consulat et de l'Empire, (Vol. 09 / 20)	Adolphe Thiers	fr	hz	
+58818	Quelques dames du XVIe siècle et leurs peintres	Henri Bouchot	fr	hj	
+62272	Vieilles Histoires du Pays Breton	Anatole Le Braz	fr	+fvy	
+68476	Histoire du Consulat et de l'Empire, (Vol. 20/20)	Adolphe Thiers	fr	hz	
+76269	L'évolution actuelle du monde: illusions et réalités	Gustave Le Bon	fr	pq	
+67644	Weißt Du wieviel Sternlein stehen?	Gertrud Ingeborg Klett	de	+co	
+40374	De l'origine et de l'institution du notariat	Euryale Fabre	fr	h	
+61274	La Guerre du Feu: Roman des âges farouches	J.-H. Rosny	fr	ahx	
+43960	Les Forestiers du Michigan	Gustave Aimard and J. Berlioz d' Auriac	fr	a	
+44068	Le Roman Comique du Chat Noir	Gabriel Montoya	fr	du	
+23285	Le Tour du Monde; Californie		fr	aht	
+39311	Les mystères du peuple, Tome V	Eugène Sue	fr	h	
+71429	Histoire du XIXe siècle (volume 1/3): I. Directoire. Origine des Bonaparte	Jules Michelet	fr	h	
+76624	Le grand-ouest des États-Unis: Les pionniers et les peaux-rouges : les colons du Pacifique.	Louis Simonin	fr	ht	
+23110	A Morte de D. Ignez de Castro	Manuel Maria Barbosa du Bocage and Luís de Camões	pt	fov	
+27380	Histoire du Consulat et de l'Empire, (Vol. 01 / 20)	Adolphe Thiers	fr	hz	
+67080	Voyage dans le nord du Brésil fait durant les années 1613 et 1614	d'Evreux Yves	fr	ht	
+16813	Le culte du moi 2: Un homme libre	Maurice Barrès	fr	q	
+24515	Le Tour du Monde; Athos		fr	hrt	3
+29094	Les mystères du peuple, Tome III	Eugène Sue	fr	h	
+30512	Le Tour du Monde; De Tolède à Grenade		fr	ht	2
+61639	L'Art du brodeur	Charles Germain de Saint-Aubin	fr	hj	3
+29950	Le Tour du Monde; À travers la Perse Orientale		fr	ht	4
+54308	Les poilus canadiens: Le roman du vingt-deuxième bataillon canadien-français	J. A. Holland	fr	hz	2
+9225	Monsieur du Miroir (From "Mosses from an Old Manse")	Nathaniel Hawthorne		y	
+19189	A virtude laureada	Manuel Maria Barbosa du Bocage	pt	d	
+24217	La Maison du Chat-qui-pelote	Honoré de Balzac	fr	l	
+30521	Le Tour du Monde; Bou Hedma		fr	t	
+47321	Les cavaliers de la nuit, 1er partie (t. 1/4)	Ponson du Terrail	fr	h	
+12602	Contes, anecdotes et récits Canadiens dans le langage du terroir	Aristide Filiatreault	fr	fuvy	
+18919	Du style gothique au dix-neuvième siècle	Eugène-Emmanuel Viollet-le-Duc	fr	hjw	
+38493	Jess: Épisode de la guerre du Transvaal	H. Rider Haggard	fr	ah	
+67233	Au cœur du Harem	Jehan d' Ivray	fr		
+61218	Capitaines Courageux: Une histoire du banc de Terre-Neuve	Rudyard Kipling	fr	+a	
+61789	L'affaire du bonnet et les Mémoires de Saint-Simon	André Grellet-Dumazeau	fr	h	
+68632	Le Voyage du Centurion	Ernest Psichari	fr	a	
+74946	En Asie centrale: du Kohistan à la Caspienne	Gabriel Bonvalot	fr	at	4
+30603	Histoire du Consulat et de l'Empire, (Vol. 03 / 20)	Adolphe Thiers	fr	hz	
+67136	Histoire du Consulat et de l'Empire, (Vol. 19/20)	Adolphe Thiers	fr	h	
+69007	Les aventures du capitaine Magon	David-Léon Cahun	fr	ah	5
+11484	Le pilote du Danube	Jules Verne	fr	a	
+45411	Trois mois sous la neige: Journal d'un jeune habitant du Jura	J. Jacques Porchat	fr		
+17106	Histoire fantastique du célèbre Pierrot	Alfred Assollant	fr	aux	
+74823	Aux pays du Soudan: Bogos, Mensah, Souakim	Denis de Rivoyre	fr	h	
+14905	Traité du Pouvoir du Magistrat Politique sur les choses sacrées	Hugo Grotius	fr	hqr	
+30517	Le Tour du Monde; L'Archipel des Feroé		fr	t	
+39173	La Guerre du Paraguay	Elisée Reclus	fr	hz	
+29925	Le Tour du Monde; d'Alexandrette au coude de l'Euphrate		fr	t	2
+51237	Au delà du présent...	Léonia Sienicka	fr	+	
+61920	Les amours du chevalier de Faublas, tome 1/5	Jean-Baptiste Louvet de Couvray	fr	+l	
+13727	Les Pardaillan — Tome 06 : Les amours du Chico	Michel Zévaco	fr	ahl	
+61980	Les amours du chevalier de Faublas, tome 2/5	Jean-Baptiste Louvet de Couvray	fr	+ahl	
+22614	A Pavorosa Illusão	Manuel Maria Barbosa du Bocage	pt	oq	
+30553	Les aventures du roi Pausole	Pierre Louÿs	fr	+u	
+33861	Mémoires du maréchal Marmont, duc de Raguse (6/9)	Auguste Frédéric Louis Viesse de Marmont	fr	bhz	
+40279	Les Explorateurs du Centre de l'Afrique	l'Abbé Durand	fr	ht	
+63575	Histoire du Consulat et de l'Empire, (Vol. 15 / 20)	Adolphe Thiers	fr	hz	
+22575	Le Tour du Monde; Afrique Orientale		fr	aht	5
+22970	Queixumes do Pastor Elmano Contra a Falsidade da Pastora Urselina	Manuel Maria Barbosa du Bocage	pt	o	
+37805	Les Nuits chaudes du Cap français	Hugues Rebell	fr	+h	
+40491	The Red Lottery Ticket	Fortuné Du Boisgobey		+	
+27134	Histoire du Canada depuis sa découverte jusqu'à nos jours. Tome IV	F.-X. Garneau	fr	h	
+56461	La première canadienne du Nord-ouest	Georges Dugas	fr	bh	
+75794	Voyage musical au pays du passé	Romain Rolland	fr	hj	
+15823	Voyages abracadabrants du gros Philéas	Olga de Pitray	fr	u	3
+28559	Aux mines d'or du Klondike	Léon Boillot	fr	h	32
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+20894	Evangeline: Traduction du poème Acadien de Longfellow	Henry Wadsworth Longfellow	fr	ho	
+23610	Voyages du capitaine Robert Lade en differentes parties de l'Afrique, de l'Asie et de l'Amérique	abbé Prévost	fr	ht	
+30046	Le Tour du Monde; Abydos		fr	fhtv	
+36911	Mémoires du général baron de Marbot (3/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bhz	
+37854	Le Poème du Rhône, en XII chants. Texte Provençal et Traduction Française	Frédéric Mistral	fr	o	
+25839	Apologues modernes, à l'usage du Dauphin	Sylvain Maréchal	fr	+fv	
+61248	La terre du passé	Anatole Le Braz	fr	fhv	
+19152	Le journal d'une pensionnaire en vacances	Noémie Dondel Du Faouëdic	fr	c	
 22431	Dave Darrin on Mediterranean Service; or, With Dan Dalzell on European Duty	H. Irving Hancock		+a	
 55824	From Dan to Beersheba	John Philip Newman		hrt	13
 53345	Dan, the Newsboy	Horatio Alger		+a	

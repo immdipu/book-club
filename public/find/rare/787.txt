@@ -307,6 +307,10 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 70472	Randvar the songsmith: A romance of Norumbega	Ottilie A. Liljencrantz		ahl	
 52266	Sigrid Liljeholm: Roman	Fredrika Charlotta Tengström Runeberg	sv	h	
 56446	Liljecronan koti	Selma Lagerlöf	fi	!l	
+21788	Held Fast For England: A Tale of the Siege of Gibraltar (1779-83)	G. A. Henty		+ach	
+20350	The Atlantic Monthly, Volume 14, No. 83, September, 1864			j	
+36835	Notes and Queries, Vol. III, Number 83, May 31, 1851			h	
+68298	Le kilomètre 83	Henry Daguerches	fr		
 39382	Οιδίπους επί Κολωνώ	Sophocles	el	dfv	
 39773	Juvenile Styles: Original Designs for Infants and Juveniles, Volume 4	Mary Hoyer		+c	4
 12676	The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 490, May 21, 1831			h	

@@ -151,6 +151,7 @@
 24707	By Proxy	Randall Garrett		+!x	
 68669	Proxy Planeteers	Edmond Hamilton		!xy	
 19523	A Husband by Proxy	Jack Steele		+e	
+2890	Епопея на забравените	Ivan Minchov Vazov	bg	o	
 10950	The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 355, February 7, 1829			fhjv	
 18414	The Girl's Own Paper, Vol. VIII, No. 355, October 16, 1886			!c	
 33141	Blackwood's Edinburgh Magazine, Volume 57, No. 355, May 1845			hq	
@@ -187,6 +188,7 @@
 37318	Helena: Romaani	Arvid Järnefelt	fi		
 78825	Greeta ja hänen Herransa: Kertomus	Arvid Järnefelt	fi		
 78782	Minun Marttani: Kertomus	Arvid Järnefelt	fi		
+5973	Thomas Wingfold, Curate V1	George MacDonald			
 29925	Le Tour du Monde; d'Alexandrette au coude de l'Euphrate		fr	t	2
 44407	Mémoire sur les avantages qu'il y auroit à changer absolument la nourriture des gens de mer	Antoine Poissonnier-Desperrières and chevalier de La Coudraye	fr	h	
 15434	En Kabylie: Voyage d'une Parisienne au Djurjura	J. Vilbort	fr	at	

@@ -95,6 +95,8 @@ lets-read/fabc324d-b3a8-4682-ad57-9718f70796bc	The Auto That Flew	Let’s Read		
 74905	Pauvre et douce Corée	Georges Ducrocq	fr	t	2
 50865	The German pirate: his methods and record	Ajax		hz	
 68820	Ajax, for example	W. C. Tuttle		+!u	
+58059	La madre naturaleza (2ª parte de Los pazos de Ulloa)	Emilia Pardo Bazán	es	l	
+24657	Noticia de livreiros e impressores de Lisbôa na 2ª metade do seculo XVI	Gomes de Brito	pt	h	
 71961	Journal of a second expedition into the interior of Africa, from the Bight of Benin to Soccatoo: To which is…	Hugh Clapperton		ht	2
 58381	Battling the Bighorn; or, The Aeroplane in the Rockies	H. L. Sayler		+a	
 50733	Wij en ons ezeltje	Amy Le Feuvre	nl	+c	7

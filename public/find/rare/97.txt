@@ -180,58 +180,6 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 54378	Through the Telescope	James Baikie		s	21
 75684	A century of excavation in the land of the Pharaohs	James Baikie		h	7
 19328	The Sea-Kings of Crete	James Baikie		fhv	4
-53581	Flora	A. L. O. E.			
-21285	The Story of a Dark Plot; Or, Tyranny on the Frontier	A.L.O.C.		h	
-12424	The Trail of the Tramp	A-No. 1		b	2
-49643	The Children's Tabernacle; Or, Hand-Work and Heart-Work	A. L. O. E.		cr	
-29863	The Rambles of a Rat	A. L. O. E.		ac	
-74370	House beautiful: or, The Bible museum	A. L. O. E.		r	3
-73511	The Hartley brothers: or, The Knights of Saint John	A. L. O. E.		a	
-25516	The Crown of Success	A. L. O. E.		c	
-60149	Pride and His Prisoners	A. L. O. E.			
-61804	Sheer Off: A Tale	A. L. O. E.			
-35705	The Spanish Cavalier: A Story of Seville	A. L. O. E.		h	
-64490	Stories of the Wars of the Jews	A. L. O. E.		h	4
-60904	A Book	Djuna Barnes		+!y	
-60486	Idols in the Heart: A Tale	A. L. O. E.			
-73027	Percival's picture gallery	A. L. O. E.		jr	2
-71906	The adopted son: or, illustrations of the Lord's prayer	A. L. O. E.		cr	
-35533	The Haunted Room: A Tale	A. L. O. E.			
-61280	The Young Pilgrim: A Tale Illustrative of "The Pilgrim's Progress"	A. L. O. E.		cr	
-57225	A.M.D.G.	Ramón Pérez de Ayala	es	!	
-73660	The robbers' cave: A tale of Italy	A. L. O. E.		a	
-74306	Life in the Eagle's Nest: A tale of Afghanistan	A. L. O. E.		ah	
-76281	The wanderer in Africa: A tale illustrative of the thirty-second Psalm	A. L. O. E.		acr	
-68179	The triumph over Midian	A. L. O. E.		hr	3
-72109	A. L. O. E.'s picture story book.	A. L. O. E.		+cy	
-71382	Hold fast	A. L. O. E.		+r	
-76355	The story of Dr. Duff	A. L. O. E.		br	
-73275	The battle of life: or, What is a Christian	A. L. O. E.		r	
-59333	Harold's Bride: A Tale	A. L. O. E.			
-60065	Wings and Stings: A Tale for the Young	A. L. O. E.		c	
-71600	True heroism	A. L. O. E.		acy	
-74662	The mirror and the bracelet: or, Little bullets from Batala	A. L. O. E.			
-59619	Beyond the Black Waters	A. L. O. E.		+	
-72110	The brother's return, and other stories	A. L. O. E.		+y	
-60142	Hymns and Poems	A. L. O. E.		or	4
-60138	Edith and Her Ayah, and Other Stories	A. L. O. E.		cry	
-72968	Friend and foe: Or, the breastplate of righteousness	A. L. O. E.		c	
-65365	The Story of a Needle	A. L. O. E.		c	2
-26094	Hebrew Heroes: A Tale Founded on Jewish History	A. L. O. E.		h	
-58693	A Wreath of Indian Stories	A. L. O. E.		ry	
-58791	Precepts in Practice; or, Stories Illustrating the Proverbs	A. L. O. E.		c	3
-77151	The olive branch, and other stories	A. L. O. E.			3
-71383	The look of the thing and other stories	A. L. O. E.		+ry	
-73200	The sailor's home: Or, the girdle of truth	A. L. O. E.		+	
-77088	Paul Harley's dream	A. L. O. E.		cry	
-71492	The beautiful garment, and other stories	A. L. O. E.		cry	
-77569	The wondrous sickle, and other stories	A. L. O. E.			
-71321	The convict's child: or, the helmet of hope.	A. L. O. E.		+	
-78512	The golden fleece: or, Who wins the prize?	A. L. O. E.			
-77916	Dora's mistake: A story	A. L. O. E.			4
-75536	Vanhankansan tapoja ja taikoja: y.m. sivistyshistoriallisia pikkutietoja Keski-Hämeestä 1800-luvulta	A. Th. Böök	fi	bfhv	
-72012	Mailta ja vesiltä	A. Th. Böök	fi	ay	
-77568	The straight road is shortest and surest	A. L. O. E.			
 26477	Observations on the Florid Song; Or, Sentiments on the Ancient and Modern Singers	Pier Francesco Tosi		j	
 15023	Tunnustus: Tosikuvaus elämästä	Alli Nissinen	fi		
 28035	Elävänä haudattu: Tosi kertomus vuodelta 1857 (Ps. 85, 10)	Oskar Höcker	fi	h	
@@ -249,6 +197,7 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 32060	Confessions Of Con Cregan, the Irish Gil Blas	Charles Lever		au	7
 8119	Sklepy cynamonowe	Bruno Schulz	pl	y	
 30260	A New Doglike Carnivore, Genus Cynarctus, From the Clarendonian, Pliocene, of Texas	E. Raymond Hall and Walter Woelber Dalquest		!ns	
+60904	A Book	Djuna Barnes		+!y	
 11291	Камено доба	Jovan Zujovic	sr	hs	
 43899	Et Ægteskabs Historie: En Virkelighedsskildring	Vilhelm Østergaard	da	+	
 78582	Adventures in Patagonia: a missionary's exploring trip	Titus Coan			

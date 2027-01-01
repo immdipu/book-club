@@ -324,6 +324,13 @@ lets-read/ac2bb174-d934-4220-9856-e4a818c4efa5	The Hare & the Tortoise (Again!)	
 73818	Lord Lister No. 0028: De koning van de club	Kurt Matull and Theo von Blankensee	nl	e	
 56868	The Boy Traders; Or, The Sportsman's Club Among the Boers	Harry Castlemon		ac	
 78754	The Adventure Club with the fleet	Ralph Henry Barbour			
+44278	From the Earth to the Moon, Direct in Ninety-Seven Hours and Twenty Minutes: and a Trip Round It	Jules Verne		x	6
+28341	Da terra à lua, viagem directa em 97 horas e 20 minutos	Jules Verne	pt	x	5
+48729	The Strand Magazine, Vol. 17, No. 97, January to June 1899			ey	11
+17379	Quer Durch Borneo; Erster Teil: Ergebnisse seiner Reisen in den Jahren 1894, 1896-97 und 1898-1900	Anton W. Nieuwenhuis	de	t	9
+20088	The Atlantic Monthly, Volume 16, No. 97, November, 1865				
+17383	Quer Durch Borneo; Zweiter Teil: Ergebnisse seiner Reisen in den Jahren 1894, 1896-97 und 1898-1900	Anton W. Nieuwenhuis	de	at	9
+38433	Notes and Queries, Vol. IV, Number 97, September 6, 1851			h	
 45512	Dangerous Connections, v. 1, 2, 3, 4	Choderlos de Laclos			
 69891	Les liaisons dangereuses, volume 1 (of 2)	Choderlos de Laclos			2
 69913	Les liaisons dangereuses, volume 2 (of 2)	Choderlos de Laclos			

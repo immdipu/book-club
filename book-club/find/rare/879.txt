@@ -505,4 +505,5 @@ lets-read/6aeef461-b023-414f-83eb-758891a2e610	The Three Billy Goats Gruff	Let�
 64575	Sir Henry Irving—A Record of Over Twenty Years at the Lyceum	Percy Fitzgerald		bd	
 24844	O Ensino da Historia da Arte nos Lyceus e as excursões escolares	Joaquim de Vasconcellos	pt	hj	
 68591	En Pénitence chez les Jésuites: Correspondance d'un lycéen	Pierre-Paul Brucker	fr		
+34126	Za narodov blagor: Komedija v štirih dejanjih	Ivan Cankar	sl	d	
 77037	Pelle Erobreren 4: Gryet	Martin Andersen Nexø	da		

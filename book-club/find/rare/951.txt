@@ -219,6 +219,30 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 66284	Condiments, Spices and Flavors	Mary Elizabeth Green		hk	
 43365	The Buke of the Order of Knyghthood	Ramon Llull		hq	2
 60704	The Book of the Lover and the Beloved	Ramon Llull		oqr	
+36205	Η Φόνισσα	Alexandros Papadiamantes	el		
+27760	Η Πάπισσα Ιωάννα	Emmanouel D. Rhoides	el	+h	
+37791	Η νεράιδα του Πάγου	H. C. Andersen	el	+cfv	
+35789	Συμπόσιον : ή περί έρωτος	Plato	el	+q	
+40150	Η Ευρώπη κατά τον 19ον αιώνα	Paulos Karolides	el	+h	
+38851	Η Μάγισσα	Marcel Prévost	el		
+39365	Η φιλοσοφία του Σωκράτους κατά A. Fouillée	Petros Vrailas-Armenes	el	+hq	
+27073	Η Κερένια κούκλα: Αθηναϊκό μυθιστόρημα	Konstantinos Chrestomanos	el		
+38285	Η Λυγερή	Andreas Karkavitsas	el		
+37162	Η Βιογραφία του στρατηγού Γεωργίου Καραϊσκάκη	Demetrios Ainian	el	+bhz	
+31405	Η τρικυμία	William Shakespeare	el	d	
+33395	Η νοσταλγός	Alexandros Papadiamantes	el		
+34182	Η Λύρα Ανδρέου Κάλβου και Ανέκδοτος Ύμνος Αντωνίου Μαρτελάου	Andreas Kalvos and Antonios Martelaos	el	o	
+31802	Η Νέα Διαθήκη : κατά το Βατικανό Χειρόγραφο		el	+r	
+34723	Η Γυφτοπούλα	Alexandros Papadiamantes	el		
+32179	Η βοσκοπούλα με τα μαργαριτάρια και άλλες μικρές ιστορίες	Paulos Nirvanas	el	ly	
+33354	Η χολεριασμένη: Τα μετά θάνατον	Alexandros Papadiamantes	el	y	
+33577	Η μαζώχτρα κι άλλες ιστορίες	Argyris Eftaliotis	el	y	
+32304	Η αγάπη (Τριλογία)	Christos Christovasilis	el	+l	
+31434	Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης	D. K. Vyzantios	el	du	
+29015	Η νέα γυναίκα: Δράμα εις πράξεις τέσσαρας	Kalliroe Parren	el	d	
+32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c	
+33351	Ο Γεροστάθης; ή Αναμνήσεις της παιδικής μου ηλικίας	Leon Melas	el	+	
+35655	Η ολοκαύτωσις του Αρκαδίου	Ioannes Kondylakes	el	hz	
 13154	Lippincott's Magazine of Popular Literature and Science, Volume 17, No. 098, February, 1876			h	2
 59190	The Auk: A Quarterly Journal of Ornithology, Vol. XXXVI APRIL, 1919 No. 2			n	
 74056	Life and works of Alexander Csoma de Körös: A biography compiled chiefly from hitherto unpublished data	Tivadar Duka		bh	
@@ -235,4 +259,3 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 53090	Henrik Gabriel Porthan historiantutkijana	Gunnar Suolahti	fi	bh	
 78476	Pilan pippuria ja ivan suolaa: Kokoelma kompia	Larin-Kyösti	fi		
 77996	Heittääpi suolavettä - ynnä muutakin	Sulo-Weikko Pekkola	fi		
-32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c	

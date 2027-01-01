@@ -112,6 +112,24 @@ lets-read/bded6b10-70cb-4602-afbd-514c9018bee0	Foxy Joxy Plays a Trick	Let’s R
 22663	A Ghetto Violet	Leopold Kompert		+	
 65535	Ghetto: Burgerlijk Treurspel in 3 Bedrijven	Herman Heijermans	nl	+d	
 77482	Les enfants du Ghetto	Israel Zangwill	fr		
+50151	The Philippine Islands, 1493-1898, Volume 44, 1700-1736			h	
+49805	The Mentor: Famous English Poets, Vol. 1, Num. 44, Serial No. 44	Hamilton Wright Mabie		o	
+8044	The Bible, King James version, Book 44: Acts			hr	
+15231	The American Missionary — Volume 44, No. 02, February, 1890			hr	
+52220	Gedichte der Gefangenen: Ein Sonettenkreis (Nr. 44)	Ernst Toller	de	o	
+4166	Diary of Samuel Pepys — Volume 44: July 1666	Samuel Pepys		bhz	
+14631	The American Missionary — Volume 44, No. 10, October, 1890			hr	
+15362	The American Missionary — Volume 44, No. 03, March, 1890			hr	
+13426	Notes and Queries, Number 44, August 31, 1850			h	
+16036	The American Missionary — Volume 44, No. 06, June, 1890			hr	
+15647	The American Missionary — Volume 44, No. 05, May, 1890			hr	
+15609	The American Missionary — Volume 44, No. 04, April, 1890			hr	
+15909	The American Missionary — Volume 44, No. 01, January, 1890			hr	
+12285	The Atlantic Monthly, Volume 07, No. 44, June, 1861				
+15970	The Great Round World and What Is Going On In It, Vol. 1, No. 44, September 9, 1897			ch	
+55232	The Irish Penny Journal, Vol. 1 No. 44, May 1, 1841			fhv	
+66531	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 44, Vol. I, November 1, 1884			js	
+8344	The Bible, Douay-Rheims, Book 44: Malachias			+r	
 45638	Gli albori della vita Italiana		it	h	
 51993	The Mentor: Russian Music, Vol. 4, Num. 18, Serial No. 118, November 1, 1916	Henry T. Finck		hj	
 16361	Lippincott's Magazine of Popular Literature and Science, October, 1877. Vol XX - No. 118			ht	5

@@ -584,73 +584,24 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 44257	Cape Breton Tales	Harry James Smith		y	
 12772	Cowper	Goldwin Smith		bo	
 56774	Baconian Essays	E. W. Smithson			
-68161	Trouble Times Two	George O. Smith		!x	
 66670	Trees, Shown to the Children	C. E. Smith		+cn	
-68272	Trouble	George O. Smith		!ux	
-51681	Amateur in Chancery	George O. Smith		!xy	
-69124	The hellflower	George O. Smith		+!ex	
-69190	Troubled star	George O. Smith		+!x	
-68208	Circle of Confusion	George O. Smith		+!x	
 27438	'Me--Smith'	Caroline Lockhart		+!	
 27926	In Eastern Seas	J. J. Smith		abhz	
-67998	Beam Pirate	George O. Smith		!x	
 13330	The Last Reformation	F. G. Smith		hr	
-68733	The kingdom of the blind	George O. Smith		!x	
-68007	Special Delivery	George O. Smith		!ux	
-70402	Dynasty of the lost	George O. Smith		!x	
-68001	The Firing Line	George O. Smith		!x	
-68002	Identity	George O. Smith		+!x	
-68256	Rat Race	George O. Smith		+!uxy	
 68707	Storm Cloud on Deka	E. E. Smith		!x	
-23931	Instinct	George O. Smith		!x	
-23884	History Repeats	George O. Smith		+!ax	
-68003	The Long Way	George O. Smith		!x	
-68215	The answer	George O. Smith		!x	
-68000	Calling the Empress	George O. Smith		+!x	
-68004	Pandora's Millions	George O. Smith		+!x	
 73706	Mysteries of the missing	Edward H. Smith		eh	4
-70590	Dark recess	George O. Smith		!x	
 48037	Yougo-Slavia	G. Smits	nl	h	
-68223	The fixer	George O. Smith		!x	
-68233	The incredible invasion	George O. Smith		!x	
 69254	The vortex blaster makes war	E. E. Smith		!ax	
-69393	Spacemen lost	George O. Smith		!x	
-68354	The Undamned	George O. Smith		+!xz	
-12696	John Smith, U.S.A.	Eugene Field		+ou	
-68329	Redevelopment	George O. Smith		+!ax	
-68304	The Catspaw	George O. Smith		!x	
 58769	The Life of a Fox, Written by Himself	Thomas Smith		au	
-68197	Blind Time	George O. Smith		!x	
-68533	Home is the Spaceman	George O. Smith		!x	
 9587	Margaret Smith's Journal	John Greenleaf Whittier		h	
-68006	Recoil	George O. Smith		+!x	
-68196	Alien	George O. Smith		!ux	
-68313	Meddler's Moon	George O. Smith		!ux	
-69762	Hellflower	George O. Smith		+!ex	
-68230	The Impossible Pirate	George O. Smith		!ex	
-68047	Off the Beam	George O. Smith		+!x	
-70824	The world-mover	George O. Smith		!x	
-68218	Fine Feathers	George O. Smith		!x	
-68418	Problem in solid	George O. Smith		!ex	
 73394	The virtues of common water: or, The advantages thereof, in preventing and curing many distempers : gathered…	John Smith			
-67923	Lost Art	George O. Smith		+!x	
-69314	The death crystal	George O. Smith		+!x	
 33450	Journal of a trip to California: across the continent from Weston, Mo., to Weber Creek, Cal., in the summer of…	Charles W. Smith		!bht	
-68005	QRM-Interplanetary	George O. Smith		!x	
 52647	Incidents in a Gipsy's Life	George Smith		bh	
 65573	The Smithport Landing Site: An Alto Focus Component in De Soto Parish, Louisiana	Clarence H. Webb		!h	
 60671	The Last Days of L.A.	George H. Smith		+!xy	
 28892	Benefactor	George H. Smith		+!x	
-68743	Spaceman's luck	George O. Smith		+!x	
-70389	Two worlds for one	George O. Smith		!x	
-68247	Vocation	George O. Smith		!x	
-70148	Time for survival	George O. Smith		!x	
-68280	Latent Image	George O. Smith		+!x	
-70605	The black alarm	George O. Smith		+!x	
 32688	The Ordeal of Colonel Johns	George H. Smith		!x	
 31519	Narakan Rifles, About Face!	George H. Smith		+!x	
-70475	Atomic bonanza	George O. Smith		!x	
-68904	One of three	George O. Smith		!x	
 30746	The Last Straw	William J. Smith		+e	
 59011	The Last Crusade	George H. Smith		+!xz	
 59242	Witness	George H. Smith		+!exy	

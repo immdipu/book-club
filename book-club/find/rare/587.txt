@@ -349,6 +349,8 @@ lets-read/551ceed4-2c3b-4e59-bb68-3f7742427d6e	Aunt Jessie’s Dream Dust	Let’
 75246	It pays to advertise: A farcical fact in three acts	Roi Cooper Megrue and Walter Hackett		+du	
 41336	De la cruauté religieuse	Paul Henri Thiry Holbach	fr	qr	
 52837	Libro intitulado El cortesano. Libro de motes de damas y caballeros	Luis Milán	es	h	
+53663	Sweet P's	Julie M. Lippmann		c	
+28035	Elävänä haudattu: Tosi kertomus vuodelta 1857 (Ps. 85, 10)	Oskar Höcker	fi	h	
 17023	Apô-Apô (Zarzuela) at Kung Sinong Apô-Apô (Kasaysayan)	Pantaleón S. Lopez	tl	d	
 49996	Stjärnornas kungabarn 1: Nattens barn	Zacharias Topelius	sv	h	
 44446	Kungahällan kuningattaria ynnä muita kertomuksia	Selma Lagerlöf	fi	fvy	

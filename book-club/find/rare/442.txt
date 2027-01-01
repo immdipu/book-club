@@ -300,12 +300,12 @@ lets-read/76b26d18-3a56-4354-af75-1ac7dbff49c6	I Will Change the World	Let’s R
 25962	World's War Events, Vol. I			hz	
 51963	The Other World	Frank Frankfort Moore		l	
 17973	The World of Romance	William Morris		hlx	
-22890	The Worlds of If	Stanley G. Weinbaum		xy	
 64241	Other Worlds	Lena Jane Fry			4
 27731	The New World	Witter Bynner		!o	
 30816	A World by the Tale	Randall Garrett		!x	
 34143	A Little World	George Manville Fenn			
 70389	Two worlds for one	George O. Smith		!x	
+73354	A world to die for	Sam Carson		+x	
 1595	Whirligigs	O. Henry		+y	
 3321	Children of the Whirlwind	Leroy Scott		+el	
 45100	The Whirl: A Romance of Washington Society	Foxcroft Davis		l	

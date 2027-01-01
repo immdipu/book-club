@@ -402,6 +402,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 71583	Korven kulkuri: Lukuja luonnon kirjasta	Charles G. D. Roberts	fi	!n	
 66281	Eläinvaltiaita	Charles G. D. Roberts	fi	a	
 67660	Ihmiselon aamuna: Romaani maailman aamuhämärästä	Charles G. D. Roberts	fi	x	
+74700	My toughest trip	Robert William Reading		a	
 59897	New Poems	Charles G. D. Roberts		+o	
 66104	Punakettu: Kertomus sen seikkailurikkaasta elämästä	Charles G. D. Roberts	fi	!n	
 34714	Nuoren Robertin matka Grönlantiin isäänsä hakemaan	Franz Hoffmann	fi	a	

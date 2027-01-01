@@ -341,6 +341,14 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 33177	Narrative of the March of Co. A, Engineers from Fort Leavenworth, Kansas, to Fort Bridger, Utah, and Return…	William P. Seville		ahz	
 18354	Sevillan parturi eli Turha varovaisuus: Komedia neljässä näytöksessä	Pierre Augustin Caron de Beaumarchais	fi	du	
 36455	Petit Glossaire des lettres de Madame de Sévigné	Édouard Pilastre	fr		
+57055	Baily's Magazine of Sports and Pastimes, Volume 85				5
+52652	The Busy Life of Eighty-Five Years of Ezra Meeker	Ezra Meeker		abh	4
+24885	The Atlantic Monthly, Volume 14, No. 85, November, 1864			hz	
+48790	The Catholic World, Vol. 15, Nos. 85-90, April 1872-September 1872			jqr	
+13440	Lippincott's Magazine of Popular Literature and Science, Volume 15, No. 85, January, 1875			t	
+50803	The Mentor: Painters of Western Life, Vol 3, Num. 9, Serial No. 85, June 15, 1915	Arthur Hoeber		hj	
+37403	Notes and Queries, Number 85, June 14, 1851			fhv	
+28035	Elävänä haudattu: Tosi kertomus vuodelta 1857 (Ps. 85, 10)	Oskar Höcker	fi	h	
 23858	The American Credo	George Jean Nathan and H. L. Mencken		!	
 53467	Prejudices, second series	H. L. Mencken			
 49316	The Philosophy of Friedrich Nietzsche	H. L. Mencken		bq	

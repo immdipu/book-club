@@ -461,6 +461,39 @@ lets-read/ffd1e501-9b5a-4654-bf68-02f0fffd0497	How Hen Got Her Cluck	Let’s Rea
 68414	The tryal of Mr. Daniel Sutton, for the high crime of preserving the lives of His Majesty's liege subjects, by…	Daniel Sutton		h	
 57112	The Loss of His Majesty's Frigate Anson			hz	
 77171	A diary of the wreck of His Majesty's ship Challenger, on the western coast of South America, in May, 1835…				
+30684	The Boys of '98	James Otis		hz	6
+41793	The Strand Magazine, Vol. 17, February 1899, No. 98.			ey	20
+50859	The Mentor: Joan of Arc, v. 3, Num. 22, Serial No. 98, January 1, 1916	Ida M. Tarbell		bhz	3
+67720	Women of 'Ninety-Eight	Thomas Concannon		h	
+38491	Notes and Queries, Vol. IV, Number 98, September 13, 1851				
+25685	Punch, or the London Charivari Volume 98, January 4, 1890			u	2
+25832	Punch, or the London Charivari, Vol. 98 January 11, 1890			u	3
+4869	History of the United Netherlands, 1597-98	John Lothrop Motley		hz	
+30182	Punch, or the London Charivari, Vol. 98, March 15, 1890			dou	
+21590	Punch, or the London Charivari, Volume 98, January 18, 1890			u	3
+30492	Punch, or the London Charivari, Vol. 98, April 5, 1890			u	
+30694	Punch, or the London Charivari, Vol. 98, 1890.05.10			u	
+30937	Punch, or the London Charivari, Volume 98, May 17, 1890.			u	
+22051	Punch, or the London Charivari, Vol. 98, February 1, 1890			u	3
+30818	Punch, or the London Charivari, Vol. 98, January 25th, 1890			u	
+30056	Punch, or, the London Charivari, Volume 98, March 8, 1890.			u	
+30739	Punch, or the London Charivari, Vol. 98, March 29, 1890			dou	
+33009	The Atlantic Monthly, Volume 16, No. 98, December, 1865			o	
+33292	Punch or the London Charivari, Vol. 98 June 7, 1890			du	2
+30018	Punch, or the London Charivari, Vol. 98, February 22nd, 1890			u	3
+31039	Punch, or the London Charivari, Volume 98, May 24, 1890			u	
+30033	Punch, or the London Charivari, Vol. 98, February 8, 1890			u	
+30625	Punch, or the London Charivari, Vol. 98, May 3, 1890.			du	
+33685	Punch, or the London Charivari, Vol. 98, April 26 1890			dou	
+29930	Punch, or the London Charivari, Vol. 98 February 15, 1890			dou	
+30414	Punch, or the London Charivari, Volume 98, March 22, 1890			du	
+33281	Punch, or the London Charivari, Vol. 98, May 31, 1890			u	2
+30534	Punch, or the London Charivari, Vol. 98, April 12, 1890			u	
+33488	Punch, or the London Charivari, Vol. 98, June 21 1890			ou	
+33526	Punch, or the London Charivari, Vol. 98, June 28 1890			u	
+33366	Punch, or the London Charivari, Vol. 98, June 14 1890			ou	
+30569	Punch, or the London Charivari, Vol. 98, 19 April 1890			u	
+29992	Punch, or the London Charivari, Volume 98, March 1, 1890			u	
 28658	Καλαμιές στον άνεμο	Grazia Deledda	el		
 36129	Μελέται: 10 άρθρα του στον «Νουμά»	Ion Dragoumes	el	h	
 60117	Los Desastres de la guerra:	Francisco Goya	es	hjz	

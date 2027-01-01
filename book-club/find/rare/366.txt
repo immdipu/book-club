@@ -208,6 +208,11 @@
 52432	Samuel Titmarsh: Tarina isosta Hoggartyn timantista	William Makepeace Thackeray	fi	!u	
 45075	Life and adventures of "Billy" Dixon of Adobe Walls, Texas panhandle: A narrative in which is described many…	Billy Dixon		abh	
 74799	Adobe days: being the truthful narrative of the events in the life of a California girl on a sheep ranch and…	Sarah Bixby Smith		bh	
+39506	Io cerco moglie! Romanzo	Alfredo Panzini	it	u	
+62249	Outpost on Io	Leigh Brackett		+!xz	
+61811	Quest on Io	Robert Moore Williams		+!x	
+74389	Il signor Io	Salvatore Farina	it		3
+61858	Revolt on Io	Nelson S. Bond		!x	
 60313	Agriculture of the Hidatsa Indians: An Indian Interpretation	Waheenee and Gilbert Livingstone Wilson		hs	
 71706	Violin tone and violin makers	Hidalgo Moya and Towry Piper		j	
 16066	L'ingénieux hidalgo Don Quichotte de la Manche - Tome I	Miguel de Cervantes Saavedra	fr		

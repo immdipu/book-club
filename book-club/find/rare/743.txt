@@ -461,5 +461,7 @@ lets-read/6b7de37e-3f89-44f5-906c-139c50cb4170	Lorna the Soccer Star	Let’s Rea
 36526	Legendy i pieśni ludu polskiego nowo odkryte	Wacław Aleksander Maciejowski	pl	fv	
 77561	A los pies de Venus (los Borgia): novela	Vicente Blasco Ibáñez	es		
 11278	Folk-Tales of Napoleon	Aleksandr Amfiteatrov and Honoré de Balzac		fhvy	
+73963	Ut stiltme en stoarm: LXXV Sonetten	Douwe Kalma	fy	o	
+68339	Az út a révpart felé: Klinikai képek	István Apáthy	hu		
 30916	A New Long-eared Myotis (Myotis evotis) From Northeastern Mexico	Rollin H. Baker and Howard J. Stains		!ns	
 58641	Wenn Landsleute sich begegnen, und andere Novellen	Jassy Torrund	de	+y	

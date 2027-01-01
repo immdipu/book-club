@@ -513,4 +513,5 @@ lets-read/c514f9ae-12f7-4504-9f6f-8dc34a6e7d86	The Torch of Mango	Let’s Read		
 72458	Emberek útja: Egy csavargó jegyzeteiből	Waldemar Bonsels	hu		
 74096	Korkea oikeus istuu: Yksinäytöksinen ilveily	Martti Wuori	fi	du	
 78590	Korkokeinottelua	Matilde Serao	fi		
+36262	Νόμοι και Επινομίς, Τόμος Ε	Plato	el	+q	
 59479	Enkelten suojatit: Lastuja lapsista ja heidän kohtaloistaan	Frans Eemil Sillanpää	fi	!y	

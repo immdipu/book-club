@@ -307,7 +307,6 @@ lets-read/300a341f-b5d5-4f6a-ad8b-044ac0c87910	The Girl Who Could Not Stop Laugh
 72346	Social life in old New Orleans: Being recollections of my girlhood	Eliza Ripley		bh	2
 63514	Boys and Girls	James W. Foley		co	3
 75334	The girls	Edna Ferber		+!	
-58285	Girls of '64	Emilie Benson Knipe and Alden Arthur Knipe		+!h	
 lets-read/999faea7-d5a8-4324-bf18-06d978de306b	Our Values	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/999faea7-d5a8-4324-bf18-06d978de306b/Our-Values_eng_PORTRAIT_V12024.04.03T135927+0000.pdf	https://letsread-images.hamropatro.com/05zoL494hiRghhf696thb4Cm7aI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b95eb36c-9554-4c76-bd55-713434782b13.png
 13887	Dr. Allinson's cookery book, comprising many valuable vegetarian recipes	T. R. Allinson		k	
 34823	The Value of Money	Benjamin M. Anderson		i	

@@ -202,6 +202,12 @@ lets-read/87a47a9f-d7b0-40b0-81e5-2a1b62921fe5	Rudi the Horse	Let’s Read		+A		
 33251	Hempfield: A Novel	David Grayson			
 59625	Hemp	Brittain B. Robinson		s	
 77619	Cordage and cordage hemp and fibres	Thomas Woodhouse and Peter Kilgour			4
+22834	Voyage of H.M.S. 'Pandora': despatched to arrest the mutineers of the 'Bounty' in the South Seas, 1790-91	Edward Edwards and George Hamilton		ahz	10
+52616	Adventures of a Telegraph Boy; or, "Number 91"	Horatio Alger		+ac	
+30862	The Atlantic Monthly, Volume 15, No. 91, May, 1865			o	
+37778	Notes and Queries, Vol. IV, Number 91, July 26, 1851			fhv	
+24442	Report on the Department of Ports and Harbours for the Year 1890-91	Australia. Queensland. Department of Ports and Harbours		h	
+60633	Wolf Ear the Indian: A story of the great uprising of 1890-91	Edward Sylvester Ellis		ah	
 37206	Sea and Sardinia	D. H. Lawrence		+t	2
 28510	Rambles in the islands of Corsica and Sardinia: with notices of their history, antiquities, and present…	Thomas Forester		t	2
 19540	La Tosca: Drame en cinq actes	Victorien Sardou	fr	d	

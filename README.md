@@ -9,8 +9,8 @@ everyone sees the same page, on a phone or a laptop.
 
 ## Features
 
-- **Find a book.** Search about 75,000 free books, tap one, and it opens. There are classics in many
-  languages, easy picture books and textbooks.
+- **Find a book.** Search about 75,000 free books or look around by kind: love, detective, easy to
+  read. Tap one, and it opens. There are classics in many languages, picture books and textbooks.
 - **Read along.** The person who opened the app turns the pages. The others follow, or look around on
   their own and jump back.
 - **Share control.** Give control to anyone in the room, and take it back at any time.
@@ -82,10 +82,12 @@ ignores what the sender is not allowed to do. The rules are in `src/room/permiss
 
 ### Finding books
 
-The list of books is part of the app, in `public/find`. So the search is fast, it forgives typos, and
-what people type is not sent to another site. Searching needs little data: the popular books are one
-file of 0.1 MB, and each word that someone types adds a small file with rarer books. A book itself is
-downloaded when someone taps it.
+The list of books is part of the app, in `public/find`. So the search is fast, and what people type is
+not sent to another site. It also finds a book when the words are not right: "sherlok homs", "mobydick",
+"39 steps", or "hunchback of notre dame" for "Notre-Dame de Paris".
+
+Searching needs little data: the popular books are one file of 0.1 MB, and each word that someone types
+adds a small file with rarer books. A book itself is downloaded when someone taps it.
 
 - **Classics** come from Project Gutenberg as EPUB files. The app reads the text and sets it on
   pages of its own, so it works like any other PDF.

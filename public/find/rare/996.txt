@@ -332,7 +332,6 @@ lets-read/f15d6c7b-06ef-4991-80fa-5b13f0e07e76	City of Stories	Let’s Read		+A	
 52768	Memorials of Francis Storr: Sermons	Edward Hoare and W. May		br	
 24214	Im Brauerhause: Novelle	Theodor Storm	de		
 30023	The Daughter of the Storage	William Dean Howells			
-27934	It, and Other Stories	Gouverneur Morris		+ay	
 76177	Storm	Leland Jamieson		+ay	
 8919	Pole Poppenspäler: Novelle	Theodor Storm	de		
 8889	Aquis Submersus	Theodor Storm	de		
@@ -341,6 +340,7 @@ lets-read/f15d6c7b-06ef-4991-80fa-5b13f0e07e76	City of Stories	Let’s Read		+A	
 20548	The Secret of the Storm Country	Grace Miller White		+!	
 74560	Christmas in Storyland			+!	
 13982	Cap'n Abe, Storekeeper: A Story of Cape Cod	James A. Cooper		+al	
+76033	Stories about —	Barker		acy	
 49346	Nerone: commedia in cinque atti ed in versi, con prologo e note storiche	Pietro Cossa	it	dfv	
 24212	Im Saal: Novelle	Theodor Storm	de		
 26968	Summer Snow Storm	Stephen Marlowe		!alux	

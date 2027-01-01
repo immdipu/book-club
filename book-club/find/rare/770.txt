@@ -695,6 +695,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 18278	Blackwood's Edinburgh Magazine - Volume 61, No. 376, February, 1847			b	
 11350	The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 376, June 20, 1829			o	
 67056	The Japanese New Year's Festival, Games and Pastimes	Helen Cowen Gunsaulus		h	
+66573	3½ Monate Fabrik-Arbeiterin	Minna Wettstein-Adelt	de	bh	
 75127	Suomalaiset Viron vapaussodassa	Vilho Helanen	fi	hz	
 73795	Sarastus: Koulupoikaromaani	Vilho Helanen	fi		
 75090	Heräävä heimo	Vilho Helanen	fi	dh	

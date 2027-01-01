@@ -358,6 +358,11 @@ lets-read/6aeef461-b023-414f-83eb-758891a2e610	The Three Billy Goats Gruff	Let�
 14027	Abydos	E. Amélineau	nl	fhv	
 30046	Le Tour du Monde; Abydos		fr	fhtv	
 11657	La Niña de Luzmela	Concha Espina	es		
+4198	Diary of Samuel Pepys — Volume 73: April/May 1669	Samuel Pepys		bh	
+23225	Notes and Queries, Number 73, March 22, 1851			fhov	
+16028	The Atlantic Monthly, Volume 12, No. 73, November, 1863			hz	
+8373	The Bible, Douay-Rheims, Book 73: Apocalypse			+r	
+4820	The Rise of the Dutch Republic — Volume 19: 1572-73	John Lothrop Motley		hz	
 55615	Murtoviivoja: Novelleja	L. Onerva	fi	!y	
 54876	Vangittuja sieluja: Novelleja	L. Onerva	fi	!y	
 55890	Mies ja nainen: Novelleja	L. Onerva	fi	!y	

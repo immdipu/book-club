@@ -208,6 +208,7 @@ lets-read/d80f6fa5-2144-4689-ab15-2776d1f199e3	Inside the World Wide Web	Let’s
 70290	The adventures of Hatim Taï, a romance			aflv	
 52198	Toinen tai toinen naimaan: Ilveily yhdessä näytöksessä	A. Wilhelmi	fi	du	
 78833	"Giovannino tai kuolema!"	Matilde Serao	fi		
+45785	New York Times Current History: The European War, Vol. 8, Pt. 2, No. 1, July 1918			hz	6
 75272	Willem Janszoon Blaeu, 1571-1638: a sketch of his life and work, with an especial reference to his large world…	Edward Luther Stevenson		bh	2
 65926	Madeleine: One of Love's Jansenists	Hope Mirrlees		!h	
 50463	Kulissien takana	Kristofer Janson	fi		

@@ -144,6 +144,10 @@ lets-read/2c5e78bd-a954-41b2-b128-5c915e69d35f	This...These	Let’s Read		+A		ht
 4676	Outpost	Jane G. Austin			
 40200	Exultations	Ezra Pound		+!o	
 76403	Provença: Poems selected from Personae, Exultations, and Canzoniere of Ezra Pound	Ezra Pound		+!o	
+30614	Ομήρου Οδύσσεια Τόμος Β	Homer	el	+fov	
+38524	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Β	Spyridon Trikoupes	el	+hz	
+36049	Τίμαιος, Τόμος Β	Plato	el	+hq	
+37395	Διηγήματα, Τόμος Β	Alexandros Moraitides	el	y	
 40088	Grimm testvérek összegyüjtött meséi	Jacob Grimm and Wilhelm Grimm	hu	fvy	4
 46089	Mesék és regék	Mór Jókai	hu	fv	
 74063	Az egyszeri királyfi: Mese 9 képben, 3 felvonásban	Ernő Szép	hu	dfvx	

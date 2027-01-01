@@ -174,6 +174,17 @@ lets-read/abec7452-b721-45e3-9555-db00a819a431	The Teacher: Rokeya Sakhawat Hoss
 15757	Consideraciones Sobre el Origen del Nombre de los Números en Tagalog	T. H. Pardo de Tavera	es		
 16641	Dimasalang Kalendariong Tagalog (1920)	Honorio López	tl	!fnv	
 18887	Si Rizal at ang mga Diwata: Zarzuelang Tagalog na may Dalawang Yugto	Jose N. Sevilla	tl	bd	
+7984	The Old Santa Fe Trail: The Story of a Great Highway	Henry Inman		ah	
+13345	Vanguards of the Plains: A Romance of the Old Santa Fé Trail	Margaret Hill McCarter		ah	
+40546	A Fortune Hunter; Or, The Old Stone Corral: A Tale of the Santa Fe Trail	John Dunloe Carteret		ah	
+42439	"The Santa Fe Trail," and Other Poems	Joseph Robert Wilson		+o	
+31637	La Fe	Armando Palacio Valdés	es		
+65487	Lightning Jo, the Terror of the Santa Fe Trail: A Tale of the Present Day	Edward Sylvester Ellis		ah	
+59397	Santa Fe sketch book: history and sketches of the City Different	Lewis Edward Ewen		hj	6
+72186	Westy Martin on the Santa Fe Trail	Percy Keese Fitzhugh		+ac	
+9805	The second William Penn: a true account of incidents that happened along the old Sante Fe trail in the sixties	W. H. Ryus		h	
+72461	Over the Santa Fé Trail, 1857	William Barclay Napton		aht	3
+76701	Caravans to Santa Fe	Alida Malkus		!ah	
 54043	The Life of Cardinal Wolsey	George Cavendish		bh	
 39655	History of England from the Fall of Wolsey to the Death of Elizabeth. Vol. III	James Anthony Froude		h	
 53526	Cardinal Wolsey	M. Creighton		bh	

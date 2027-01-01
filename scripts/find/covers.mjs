@@ -84,8 +84,8 @@ export async function makeSmallCovers(ids, folder, output) {
       // Some are only an empty dot, or a wide picture.
       if (width < 100 || height < width) return '';
       const canvas = document.createElement('canvas');
-      canvas.width = 100;
-      canvas.height = Math.min(200, Math.round((100 * height) / width));
+      canvas.width = 160;
+      canvas.height = Math.min(320, Math.round((160 * height) / width));
       const context = canvas.getContext('2d');
       context.imageSmoothingQuality = 'high';
       context.drawImage(picture, 0, 0, canvas.width, canvas.height);

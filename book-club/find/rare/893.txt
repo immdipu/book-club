@@ -299,6 +299,7 @@ lets-read/fcd396ca-f330-49c0-88ce-97c222b5ae9a	New Pants for the New Year	Let’
 48691	Forty Years at El Paso, 1858-1898	W. W. Mills		bh	
 24423	Fifty years with the Revere Copper Co.	S. T. Snow		bhi	
 18497	My Second Year of the War	Frederick Palmer		!hz	
+6865	Four Years	W. B. Yeats		b	
 12013	My Year of the War	Frederick Palmer		!hz	
 9404	The Story of the Malakand Field Force: An Episode of Frontier War	Winston Churchill		!hz	
 42942	O Primo Bazilio: Episodio Domestico	Eça de Queirós	pt		

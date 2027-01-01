@@ -837,6 +837,10 @@ lets-read/a55bf1e5-62ad-4286-b2c8-121733daae95	Exploring Kathmandu	Let’s Read	
 50127	Die Schwägerinnen. Erster Theil.	Henriette Wilhelmine Arndt Hanke	de		
 6724	Kater Martinchen	Ernst Moritz Arndt	de	fv	
 50128	Die Schwägerinnen. Zweiter Theil.	Henriette Wilhelmine Arndt Hanke	de		
+26047	The Atlantic Monthly, Volume 15, No. 87, January, 1865			o	
+13061	Lippincott's Magazine of Popular Literature and Science, Volume 15, No. 87, March, 1875			ah	
+61845	Space-Liner X-87	Ray Cummings		+!alx	
+37516	Notes and Queries, Vol. III, Number 87, June 28, 1851				
 39265	English Painters, with a Chapter on American Painters	H. J. Wilmot-Buxton and S. R. Koehler		hj	21
 47780	The Story of the Crusades	E. M. Wilmot-Buxton		h	2
 29551	Told by the Northmen: Stories from the Eddas and Sagas	E. M. Wilmot-Buxton		fv	

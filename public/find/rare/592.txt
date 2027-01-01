@@ -650,6 +650,8 @@ lets-read/f92606e6-5792-4e42-8895-e064b4f839b0	My Tree Friend	Let’s Read		+A		
 52410	Peace in Friendship Village	Zona Gale		+	
 74573	Friesland	Jac. P. Thijsse	nl		25
 75263	From the heart of a friend				
+24697	Seven Little People and their Friends	Horace Elisha Scudder		+cx	
+10562	Friends in Need	W. W. Jacobs		+uy	
 35401	Friend Island	Francis Stevens		+ax	
 66477	Stern	Bruce Jay Friedman		!	
 60769	Vierzig Jahre aus dem Leben eines Toten. Band 3	Johann Konrad Friederich	de	h	

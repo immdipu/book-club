@@ -269,5 +269,6 @@
 42819	Notes and Queries, Number 241, June 10, 1854			fv	
 64449	Kurgast: Aufzeichnungen von einer Badener Kur	Hermann Hesse	de	!b	
 36679	An American	Belle Willey Gue		h	
+19641	Relaçam dedicada A Serenissima Senhora Rainha da Gram Bretanha da Jornada que fes de Lixboa the Por-ts Mouth	Sebastião da Fonseca	pt	ht	
 61544	De avonturen van Jan Kodde	D. A. Poldermans	nl	+ac	
 63316	Mordvalaisten, tsheremissien ja votjakkien kosinta- ja häätavoista	Albert Hämäläinen	fi	fh	

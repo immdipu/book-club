@@ -604,5 +604,7 @@
 71573	Papurikko-valakka. Ukkovaari: Kaksi novellia	Sándor Petőfi	fi	y	
 71986	Iloisten ukkojen kylä: Kuvaus Kannaksen elämästä	Unto Seppänen	fi	h	
 61912	Az elátkozott család: Regény	Mór Jókai	hu	h	
+31435	Ιφιγένεια εν Ταύροις: Δράμα σε πράξεις πέντε	Johann Wolfgang von Goethe	el	dfv	
+34132	Όταν σπάση τα δεσμά του: Δράμα σε μέρη τρία	Paulos Nirvanas	el	d	
 31531	O Sprawie Glodowej W Galicyi 1866	Karol Langie	pl	h	
 60648	Unohtumattomia sanoja	Paul Heyse	fi		

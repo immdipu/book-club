@@ -32,12 +32,8 @@ lets-read/a2ae8dad-0790-4d49-82fb-9120757fc261	Knock, Knock Surprise	Let’s Rea
 71783	Sunshine and shadow, or, Paul Burton's surprise: A romance of the American Revolution	Julia A. Moore		+hl	
 78409	The surprise party	Erle Stanley Gardner		!	
 lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/34fe6181-a69c-4ce0-b3ff-197e2223e65e/Dogs-versus-Cats_eng_PORTRAIT_V12024.04.03T150019+0000.pdf	https://letsread-images.hamropatro.com/LSBlvqSNiYQPWqH3JM7sM-naqq0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ad6bf505-1d46-4e5b-a2cf-6569e9a1a4da.jpg
-49010	Æsop's Fables: A Version for Young Readers	J. H. Stickney and Aesop		+cfv	
-18732	Aesop's Fables: A New Revised Version From Original Sources	Aesop		cfv	7
-12996	True Version of the Philippine Revolution	Emilio Aguinaldo		!bh	
 26134	The Last Twelve Verses of the Gospel According to S. Mark	John William Burgon		hr	
 21342	The Principles of English Versification	Paull F. Baum		!o	
-38	The Jargon File, Version 2.9.10, 01 Jul 1992			u	
 35260	Rubáiyát of Omar Khayyam, Rendered into English Verse	Omar Khayyam		o	
 207	The Spell of the Yukon and Other Verses	Robert W. Service		!ao	
 7206	Die Geburt der Tragödie: Versuch einer Selbstkritik	Friedrich Wilhelm Nietzsche	de	q	
@@ -67,12 +63,10 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 56708	Oeuvres de Arthur Rimbaud: Vers et proses	Arthur Rimbaud	fr	+o	
 32262	English Verse: Specimens Illustrating its Principles and History	Raymond MacDonald Alden		o	
 49609	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 2 (of 8)	W. B. Yeats		+do	
-817	The Jargon File, Version 4.0.0, 24 Jul 1996				
 43736	Fourteenth Century Verse & Prose			o	
 4758	Late Lyrics and Earlier, With Many Other Verses	Thomas Hardy		+o	
 49884	The Æneid of Virgil Translated Into Scottish Verse. Volumes 1 & 2	Virgil	sco	fv	
 49612	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 5 (of 8)	W. B. Yeats		fov	
-8019	The Bible, King James version, Book 19: Psalms			+or	
 38503	The Oxford Book of Latin Verse			!o	
 70802	The story of Eros & Psyche (retold from Apuleius): together with some early verses	Edward Carpenter		fv	
 53333	Ebony and Crystal: Poems in Verse and Prose	Clark Ashton Smith		!o	
@@ -81,10 +75,8 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 49615	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 8 (of 8)	W. B. Yeats		o	
 43224	Poetry: A Magazine of Verse, Volume 01			o	
 5625	Flint and Feather: Collected Verse	E. Pauline Johnson		o	
-8066	The Bible, King James version, Book 66: Revelation			frv	
 23972	The Book of Humorous Verse			+ou	
 304	Rio Grande's Last Race, and Other Verses	A. B. Paterson		o	
-8020	The Bible, King James version, Book 20: Proverbs			+qr	
 64170	Gay gods and merry mortals: some excursions in verse	Robert J. Shores		+fouv	
 36153	Memorial Day, and Other Verse (Original and Translated)	Helen Leah Reed		o	
 23433	The Kitten's Garden of Verses	Oliver Herford		+co	
@@ -92,20 +84,14 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 49613	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 6 (of 8)	W. B. Yeats		o	
 18908	Christmas: its origin, celebration and significance as related in prose and verse			!hory	
 23404	A Little Girl to her Flowers in Verse			co	
-8018	The Bible, King James version, Book 18: Job			+r	
 44447	Fairy Realm: A Collection of the Favourite Old Tales Told in Verse	Tom Hood		+fov	36
 51873	Practical Guide to English Versification	Tom Hood			
-8021	The Bible, King James version, Book 21: Ecclesiastes			hqr	
 49326	The Osage tribe, two versions of the child-naming rite	Francis La Flesche		+r	
 46427	The Great War in Verse and Prose			hoz	
 14857	The Story of Versailles	Francis Loring Payne		hj	
 34237	Golden Numbers: A Book of Verse for Youth			+co	
-40341	King Alfred's Old English Version of St. Augustine's Soliloquies	Augustine		+qr	
 50060	Under the Hill, and Other Essays in Prose and Verse	Aubrey Beardsley		o	3
 29358	The Æneids of Virgil, Done into English Verse	Virgil		fov	
-8043	The Bible, King James version, Book 43: John			+r	
-26060	Complete Version of ye Three Blind Mice	John W. Ivimey		+c	
-8040	The Bible, King James version, Book 40: Matthew			+hr	
 76889	Caroling dusk: an anthology of verse by Negro poets			o	
 5680	Heroic Romances of Ireland, Translated into English Prose and Verse — Complete	Arthur Herbert Leahy		+fv	
 45275	The Cowslip; Or, More Cautionary Stories, in Verse	Mrs. Turner		+co	24
@@ -120,26 +106,21 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 64058	Fábulas y cuentos en verso		es	cfv	2
 32167	The Ballad of St. Barbara, and Other Verses	G. K. Chesterton		o	
 75000	Folk tales from Tibet: With illustrations by a Tibetan artist and some verses from Tibetan love-songs			fv	4
-46760	Hints to servants: being a poetical and modernised version of Dean Swift's celebrated "Directions to…	John Jones and Jonathan Swift		ou	
 60164	Fancies Versus Fads	G. K. Chesterton			
 16686	Verses for Children, and Songs for Music	Juliana Horatia Ewing		+co	
 42052	The Golden Helm, and Other Verse	Wilfrid Wilson Gibson		!fov	
 49614	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 7 (of 8)	W. B. Yeats		fov	
-8042	The Bible, King James version, Book 42: Luke			+r	
 49410	The Works of Garcilasso de la Vega, Surnamed the Prince of Castilian Poets, Translated into English Verse	Garcilaso de la Vega		o	
 48059	A Vers de Société Anthology			+o	
 27297	Path Flower, and Other Verses	Olive Tilford Dargan		!o	
 45300	Once Upon a Time, and Other Child-Verses	Mary Eleanor Wilkins Freeman		+co	20
 52387	Gabriele Rossetti: A Versified Autobiography	Gabriele Rossetti		bo	
 51907	Verses of a V.A.D.	Vera Brittain		!o	
-8045	The Bible, King James version, Book 45: Romans			r	
 47126	Why We Punctuate; or, Reason Versus Rule in the Use of Marks	William Livingston Klein			
 19316	Lyra Heroica: A Book of Verse for Boys			co	
 17189	Autumn Leaves: Original Pieces in Prose and Verse			o	
-15915	New version of Les contes d'Hoffmann (The tales of Hoffman)	Jacques Offenbach		+d	
 23037	Stories in Verse	Henry Abbey		+o	
 40328	Ahasvero nell'Isola del Diavolo: versi	David Levi	it	hoqr	
-45067	New House That Jack Built. An Original American Version	L. Whitehead		o	11
 20353	The Best Nonsense Verses			!ou	
 4096	Verses and Translations	Charles Stuart Calverley		o	
 5678	Heroic Romances of Ireland, Translated into English Prose and Verse — Volume 1	Arthur Herbert Leahy		fvx	
@@ -162,7 +143,6 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 52066	Verses popular and humorous	Henry Lawson		+o	
 27485	The Critics Versus Shakspere	Francis Asbury Smith			
 36775	Humorous Readings and Recitations, in Prose and Verse			ouy	
-8041	The Bible, King James version, Book 41: Mark			+r	
 21662	Hawthorn and Lavender, with Other Verses	William Ernest Henley		o	
 64642	Frontier Humor in Verse, Prose and Picture	Palmer Cox		ouy	24
 17630	Christmas Tales and Christmas Verse	Eugene Field		cfovy	
@@ -185,28 +165,22 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 9979	De Libris: Prose and Verse	Austin Dobson		o	
 17838	L'aeroplano del papa: Romanzo profetico in versi liberi	F. T. Marinetti	it	o	
 74168	Independence Day: its celebration, spirit and significance as related in prose and verse			!ho	
-78618	The works of Plato (Vol. 1 of 6): A new and literal version chiefly from the text of Stallbaum	Plato			
 52904	Ventures Into Verse	H. L. Mencken		+o	
 42265	The Comet, and Other Verses	Irving Sidney Dix		o	
-8002	The Bible, King James version, Book 2: Exodus			fhrv	
-8022	The Bible, King James version, Book 22: Song of Solomon			+lor	
 38839	A Little Book of Old Time Verse: Old Fashioned Flowers			+o	
 20123	Golden Stars, and Other Verses Following "The Red Flower"	Henry Van Dyke		hoz	
-8044	The Bible, King James version, Book 44: Acts			hr	
 69126	The works of Mr. Thomas Brown, serious and comical : in prose and verse, with his remains in four volumes…	Thomas Brown		u	3
 49000	Last Verses	Susan Coolidge		bo	
 8171	Modern Italian Poets; Essays and Versions	William Dean Howells			
 37810	Child Verse: Poems Grave & Gay	John B. Tabb		co	
 43066	Griselda: a society novel in rhymed verse	Wilfrid Scawen Blunt		+o	
 40237	By the Sea, and Other Verses	H. Lavinia, Baily		+o	
-25412	Addresses on the Revised Version of Holy Scripture	C. J. Ellicott		hr	
 10294	Verse and Prose for Beginners in Reading			+co	
 76071	Bed-time stories: A collection in verse and in prose			+coy	2
 1166	The Second Book of Modern Verse			o	
 54037	The Seaside Sibyl; Or Leaves of Destiny: A Fortune Teller in Verse			ou	
 38494	A magunk szerelme: Versek	Endre Ady	hu	o	
 43013	Animal Analogues: Verses and Illustrations	Robert Williams Wood		cou	
-8046	The Bible, King James version, Book 46: 1 Corinthians			+r	
 43029	Új versek	Endre Ady	hu	o	
 51190	The Hymns of Ann Griffiths, of Dolwar Fechan, Translated into English Verse	Ann Griffiths		or	
 45346	Sea Spray: Verses and Translations	T. W. Rolleston		+o	
@@ -221,17 +195,14 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 49716	Sonnets from Hafez & Other Verses	Elizabeth Bridges Daryush and Ḥāfiẓ		!o	
 69295	The land of gold; reality versus fiction	Hinton Rowan Helper		ht	
 50911	Der versiegelte Engel, und andere Geschichten	N. S. Leskov	de	y	
-8008	The Bible, King James version, Book 8: Ruth			hr	
 32553	A Little Freckled Person: A Book of Child Verse	Mary Carolyn Davies		+!co	
 42306	The Calendar, and Other Verses	Irving Sidney Dix		o	
 4560	Verses	Susan Coolidge		+o	
-8023	The Bible, King James version, Book 23: Isaiah			r	
 11857	The Lay of Marie and Vignettes in Verse	Matilda Betham		ho	
 16535	Myth and Romance: Being a Book of Verses	Madison Julius Cawein		+fov	
 881	Lemorne Versus Huell	Elizabeth Stoddard		+l	
 60663	Sonnets and Verse	Hilaire Belloc		+o	
 77627	Further nonsense verse and prose	Lewis Carroll			3
-8049	The Bible, King James version, Book 49: Ephesians			r	
 42171	Gypsy Verses	Helen Hay Whitney		+o	
 56765	The Bashful Earthquake, & Other Fables and Verses	Oliver Herford		ouy	3
 4369	The Verse of Alfred Lichtenstein	Alfred Lichtenstein		+o	
@@ -249,7 +220,6 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 47803	Coal and Candlelight, and Other Verses	Helen Parry Eden		!o	
 60263	Verses and Sonnets	Hilaire Belloc		+o	
 9989	Bees in Amber: A Little Book of Thoughtful Verse	John Oxenham		+or	
-62711	Naturaleza de las cosas: Versión en prosa del poema «De rerum natura»		es	q	
 66385	"Horse Sense" in Verses Tense	Walt Mason		+ou	
 52329	Under Blue Skies: Verses & Pictures	Sarah Jeannette Lathbury Brigham		+co	4
 65212	Reisebilder und verschiedene Skizzen	Mark Twain	de	tu	4
@@ -260,52 +230,36 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 62467	Divorce versus Democracy	G. K. Chesterton		q	
 31486	The Monkey's Frolic: A Humorous Tale, in Verse			cou	4
 53149	The Dyak chief, and other verses	Erwin Clarkson Garrett		ao	
-8027	The Bible, King James version, Book 27: Daniel			fhrv	
 22836	Town Versus Country	Mary Russell Mitford			
 32277	Characters from Life; Or, Moral Hints. In Verse	James Parkerson		o	
-8032	The Bible, King James version, Book 32: Jonah			+frv	
 20370	Rhymes of the East and Re-collected Verses	Dum-Dum		ou	
 3675	Die Versuchung des Pescara	Conrad Ferdinand Meyer	de	h	
 16898	Green Bays. Verses and Parodies	Arthur Quiller-Couch		ou	
 47835	Gróf Kaczaifalvi László avagy a természetes ember	Ferenc Verseghy	hu		3
 32118	Child Versus Parent: Some Chapters on the Irrepressible Conflict in the Home	Stephen S. Wise			
 65703	Follas Novas: Versos en Gallego	Rosalía de Castro	gl	o	
-8047	The Bible, King James version, Book 47: 2 Corinthians			r	
-8057	The Bible, King James version, Book 57: Philemon			r	
 30038	A line-o'-verse or two	Bert Leston Taylor		+ou	
 69980	Yanks: A.E.F. verse			+!ho	
 70928	A book of Christmas verse			+or	
-8065	The Bible, King James version, Book 65: Jude			r	
 11194	Vignettes in Verse	Matilda Betham		o	
-8005	The Bible, King James version, Book 5: Deuteronomy			hr	
 65722	Rhymes of a child's world: a book of verse for children	Miriam Clark Potter		!co	8
 70061	En avion vers le pôle nord	Roald Amundsen	fr	!aht	3
 69302	Land of play: Verses, rhymes, stories			+coy	4
 49346	Nerone: commedia in cinque atti ed in versi, con prologo e note storiche	Pietro Cossa	it	dfv	
-8033	The Bible, King James version, Book 33: Micah			hr	
 53483	Versuch über die physische Erziehung der Kinder	Ferdinand Wurzer	de		
 13274	A Little Catechism; With Little Verses and Little Sayings for Little Children	John Mason		+cr	
-8026	The Bible, King James version, Book 26: Ezekiel			r	
-8017	The Bible, King James version, Book 17: Esther			fhrv	
 55042	Tar-Heel Tales in Vernacular Verse	J. E. P. Doyle		+ou	
 18255	Versuch einer Kritik aller Offenbarung	Johann Gottlieb Fichte	de	qr	
-8058	The Bible, King James version, Book 58: Hebrews			r	
-8052	The Bible, King James version, Book 52: 1 Thessalonians			r	
-8050	The Bible, King James version, Book 50: Philippians			r	
 63010	Verse	Adelaide Crapsey		o	
 74762	Vers la lumière... impressions vécues: affaire Dreyfus	Séverine	fr	h	
 70415	The boy's book of battle-lyrics: a collection of verses illustrating some notable events in the history of the…	Thomas Dunn English		ho	10
 6601	Verses and Rhymes By the Way	Norah		o	
 76341	Colombine: a fantasy : and other verses	Reginald Arkell		+!do	3
 51360	Französische Lyrik alter und neuer Zeit in deutschen Versen		de	o	
-8003	The Bible, King James version, Book 3: Leviticus			r	
 38465	Vadvizek zúgása: Versek, Rodnaborberek, 1921 június-július	Sándor Reményik	hu	o	
-8028	The Bible, King James version, Book 28: Hosea			r	
 76296	Ralph Waldo Emerson, philosopher and seer: an estimate of his character and genius in prose and verse	Amos Bronson Alcott		b	
 31896	Idyllic Monologues: Old and New World Verses	Madison Julius Cawein		+o	
-8051	The Bible, King James version, Book 51: Colossians			r	
 77746	The Oxford book of Portuguese verse: XIIth century-XXth century	Aubrey F. G. Bell			
-8024	The Bible, King James version, Book 24: Jeremiah			r	
 14561	Reis naar de Fidsji-eilanden	Gerrit Verschuur	nl	ht	
 25840	Versos de Bulhão Pato	Raimundo António de Bulhão Pato	pt	o	
 40490	The White Canoe, and Other Verse	Alan Sullivan		o	
@@ -314,38 +268,69 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 6654	Der Verschwender	Ferdinand Raimund	de	+d	
 37365	Sonnets and Other Verse	William M. MacKeracher		o	
 76526	La tragedia della pace: Da Versailles alla Ruhr	Guglielmo Ferrero	it	h	
-8048	The Bible, King James version, Book 48: Galatians			r	
 65204	Around the Boree Log, and Other Verses	John O'Brien		o	
 7122	The Emigrant Mechanic and Other Tales in Verse	Thomas Cowherd		+o	
 57022	A Minor Poet, and Other Verse	Amy Levy		+o	
 75459	Le Père Lebonnard: Comédie en 4 actes, en vers, reprise à la Comédie Française le 4 août 1904	Jean Aicard	fr	+du	4
 63265	Anthology of Magazine Verse for 1913			+!o	
 64939	Divertissements: poèmes en vers	Remy de Gourmont	fr	o	
-8060	The Bible, King James version, Book 60: 1 Peter			r	
 52221	Versöhnung, Gesänge und Psalmen	Oskar Schürer	de	+o	
 62875	The Queen Versus Billy, and Other Stories	Lloyd Osbourne		hy	
-8059	The Bible, King James version, Book 59: James			+r	
 37155	Canada, My Land; and Other Compositions in Verse	William M. MacKeracher		o	
 71665	Brown leaves and other verses	Ella Stevens Harris		+o	
 64500	Biology versus Theology. The Bible: irreconcilable with Science, Experience, and even its own statements	Julian		qrs	
 65564	Spider-webs in Verse: A Collection of Lyrics for Leisure Moments, Spun at Idle Hours	Charles William Wallace		o	
-8010	The Bible, King James version, Book 10: 2 Samuel			hr	
 38461	Csak így... : Versek, 1918-20.	Sándor Reményik	hu	o	
-8062	The Bible, King James version, Book 62: 1 John			+r	
-8014	The Bible, King James version, Book 14: 2 Chronicles			hr	
-8009	The Bible, King James version, Book 9: 1 Samuel			hr	
-8012	The Bible, King James version, Book 12: 2 Kings			hr	
+22634	Versos em honra do grande poeta Manoel Maria Barbosa du Bocage	Elisino Sadão	pt	o	
+26566	La géométrie en vers techniques	Lyon Des Roys	fr	mo	
+58803	The Witch-Maid, & Other Verses	Dorothea Mackellar		!o	
+68204	Ballads from the Danish and Original Verses	E. M. Smith-Dampier		+fov	
+18009	Sagittulae, Random Verses	Edward Woodley Bowling		ou	
+70030	Off the Bluebush: Verses for Australians West and East	J. P. Bourke		+o	3
+33732	Sketches in Verse: respectfully addressed to the Norfolk Yeomenry	James Parkerson		o	
 38396	Verspreide Opstellen, I	Jan Ligthart	nl		
+60716	A Song of the Open Road, and Other Verses	Louis J. McQuilland		o	
+25336	A Traviata: Operetta buffa em 1 acto em verso	Nicolau T. Leroy	pt	djlu	
 61181	Vers le pôle	Fridtjof Nansen	fr	aht	8
-8064	The Bible, King James version, Book 64: 3 John			+r	
-8061	The Bible, King James version, Book 61: 2 Peter			r	
+66793	L'Aiglon: Drame en six actes, en vers	Edmond Rostand	fr	+d	
+36803	Rebel Verses	Bernard Gilbert		+o	
+20764	The Death of Saul and other Eisteddfod Prize Poems and Miscellaneous Verses	J. C. Manning		o	
+33592	O Cerco de Corintho, poema de Lord Byron, traduzido em verso portuguez	George Gordon Byron Byron	pt	o	
+65571	Near Nature's Heart; A Volume of Verse	Crawford Jackson		o	5
+61762	The Bush Fire, and Other Verses	Ida Lee		+o	
+34964	A Nuvem: Peça dramatica, em verso, com prologo, dois actos e epilogo	Luís Couceiro	pt	d	
+73649	Ye butcher, ye baker, ye candlestick-maker: Being sundry amusing and instructive verses for both old and…	Robert Seaver		cou	
+16904	'Hello, soldier!': Khaki verse	Edward Dyson		+hoz	
+60330	A King's Daughter: A Tragedy in Verse	John Masefield		+!d	
+32138	Vers Ispahan	Pierre Loti	fr	t	
 13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	h	
 27961	Op Martinique en Sint-Vincent, de veelgeteisterde eilanden	Gerrit Verschuur	nl	hst	
-8011	The Bible, King James version, Book 11: 1 Kings			hr	
 77767	The Christmas child: and other verse for children	Nora Archibald Smith			
+71866	War: A poem in blank verse	John Spateman		o	
+37366	Vacation Verse	William M. MacKeracher		o	
 38397	Verspreide Opstellen, II	Jan Ligthart	nl		
-8013	The Bible, King James version, Book 13: 1 Chronicles			hr	
-8063	The Bible, King James version, Book 63: 2 John			+r	
+56974	A London Plane-Tree, and Other Verse	Amy Levy		+o	
+48896	"Verdaj fajreroj": Kolekto da versaĵoj	Roman Frenkel	eo	o	
+63882	War's Embers, and Other Verses	Ivor Gurney		ho	
+64862	La Princesse lointaine: Pièce en quatre actes, en vers	Edmond Rostand	fr	+d	
+65796	Verso il mistero: Novelle	Virginia Treves	it	y	
+16821	The Scarlet Gown: Being Verses by a St. Andrews Man	R. F. Murray		o	
+64565	A happy New Year, and other verses	Charles Edward de la Poer Beresford		+o	
+38565	Cornish Catches, and Other Verses	Bernard Moore		o	
+64689	The True Grecian Bend: A Story in Verse	Larry Leigh		ou	
+60207	Pretty Verses for All Good Children: In Words of One, Two, and Three Syllables	Lyman Cobb		co	
+66426	Ki látott engem? Versek	Endre Ady	hu	o	
+35603	Meister Autor; oder, die Geschichten vom versunkenen Garten	Wilhelm Raabe	de		
+37367	Verses of Feeling and Fancy	William M. MacKeracher		o	
+62770	A "booklet of verse"	Rozelle V. Myers-Funnell		o	
+75938	A new selection of miscellaneous pieces, in verse	Christian Gray		o	
+66179	Kenyér és bor: új versek	Dezső Kosztolányi	hu	o	
+60160	Lea: dramma in tre atti in prosa con un prologo in versi	Felice Cavallotti	it	d	
+60870	Underneath the Bough: A Book of Verses	George Allan England		+o	
+57356	"Stella Australis": Poems, verses and prose fragments	E.‏ Coungeau		o	
+59641	Figures in Verse and Simple Rhymes, for Little Learners (Second Series; No. 2)			+co	
+34982	In the Land of Dakota: A Little Book of North Dakota Verse	Huldah Lucile Winsted		o	
+77690	A bold bad butterfly: & other fables and verses	Oliver Herford			14
 77809	Verses	Christina Georgina Rossetti			
 9642	Poesie e novelle in versi	Ferdinando Fontana	it	o	
 64390	Ignotus verseiből	Ignotus	hu	o	
@@ -623,6 +608,17 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 65187	Les Confidences d'une Biche, 1859-1871	Abel Hermant	fr		
 78438	A la recherche d'une perle	Henriette Bezançon	fr		
 77184	Voyage d'une femme au Spitzberg	Léonie d' Aunet	fr		
+817	The Jargon File, Version 4.0.0, 24 Jul 1996				
+64264	Zero Hour	Ray Bradbury		+!xy	
+50585	A Thousand Degrees Below Zero	Murray Leinster		!x	
+30476	Zero Hour	Alexander Blade		+xy	
+39259	Was the Beginning Day of the Maya Month Numbered Zero (or Twenty) or One?	Charles P. Bowditch		h	
+75342	Tour of the Zero Club: or, Adventures amid ice and snow	Edward Stratemeyer		+ac	
+32909	Zero the Slaver: A Romance of Equatorial Africa	Lawrence Fletcher		ae	
+75566	Visibility—Zero	Myron M. Stearns		+!d	
+29727	Zero Data	Charles Saphro		ex	
+32564	Twelve Times Zero	Howard Browne		+!ex	
+37041	Preservation of Bull Semen at Sub-Zero Temperatures	N. L. VanDemark and others		s	
 38266	The Memoirs of Count Carlo Gozzi; Volume the First	Carlo Gozzi		b	3
 33225	The Memoirs of Count Carlo Gozzi; Volume the Second	Carlo Gozzi		bd	3
 26730	Turandot, Princess of China: A Chinoiserie in Three Acts	Carlo Gozzi and Karl Vollmöller		+!d	

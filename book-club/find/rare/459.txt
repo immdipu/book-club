@@ -310,8 +310,6 @@ lets-read/fddde1e5-61ec-410b-b80f-d2e869b52c2e	Puppy's Birthday Party	Let’s Re
 43630	Pagan Origin of Partialist Doctrines	John Claudius Pitrat		hr	
 22710	The Old Folks' Party	Edward Bellamy		u	
 34029	Parturition without pain or loss of consciousness	James Townley			
-18077	We and the World: A Book for Boys. Part I	Juliana Horatia Ewing		c	
-25715	Henri IV (2e partie)	William Shakespeare	fr	+dh	
 17594	Lectures on Language, as Particularly Connected with English Grammar.	William Stevens Balch		g	
 29183	Partners of the Out-Trail	Harold Bindloss		+a	
 68855	The Chattanooga Campaign: With especial reference to Wisconsin's participation therein	Michael Hendrick Fitch		hz	
@@ -326,7 +324,6 @@ lets-read/fddde1e5-61ec-410b-b80f-d2e869b52c2e	Puppy's Birthday Party	Let’s Re
 67503	Parts of Speech: Essays on English	Brander Matthews			
 65742	Let's Have a Party!			k	
 72621	Our Christmas party	Edwin Hodder		cu	
-18156	We and the World: A Book for Boys. Part II	Juliana Horatia Ewing		ac	
 70780	Big lake: A tragedy in two parts	Lynn Riggs		+d	
 61673	Partners Three	Ralph Henry Barbour		+ac	
 75801	Des postes en général, et particulièrement en France	Charles Bernède	fr	h	
@@ -349,6 +346,27 @@ lets-read/fddde1e5-61ec-410b-b80f-d2e869b52c2e	Puppy's Birthday Party	Let’s Re
 78384	A geographical and commercial view of northern Central Africa: containing a particular account of the course…	James MacQueen			2
 62510	Vanhan partiomiehen unelma	Santeri Ivalo	fi		
 26499	The Jucklins: A Novel	Opie Percival Read		+	
+72900	Lo Stato e l'istruzione pubblica nell'Impero Romano	Corrado Barbagallo	it	h	
+63412	Lo prohibido (novela completa)	Benito Pérez Galdós	es		
+22498	Le commedie - lo astrologo	Giambattista della Porta	it	du	
+9816	Lo, Michael!	Grace Livingston Hill			
+65913	Tirant lo Blanch; a study of its authorship, principal sources and historical setting	Joseph Anthony Vaeth		h	
+23451	Little Yellow Wang-lo	M. C. Bell		c	
+63413	Lo prohibido (tomo 1 de 2)	Benito Pérez Galdós	es		
+73278	Lo catalanisme: Motius que'l llegitiman. Fonaments cientifichs y solucions practicas	Valentí Almirall	ca	h	
+63414	Lo prohibido (tomo 2 de 2)	Benito Pérez Galdós	es		
+42321	Lo que dice la historia	Salvador Brau	es	h	
+20062	Lo assedio di Roma	Francesco Domenico Guerrazzi	it	h	
+76026	Lo rondallayre, Tercera série: Quentos populars catalans	Francesc Maspons i Labrós	ca	fvy	
+63871	El "Tirant lo Blanch" i "D. Quijote de La Mancha"	J. Givanel Mas	ca		
+72068	Kapinallinen Lo Ta: Koomillinen kiinalainen seikkailuromaani	Nai'an Shi	fi	au	
+77385	Il Pentamerone del cavalier Giovan Battista Basile overo, Lo cunto de li cunte v. 1/2: Trattenemiento de li…	Giambattista Basile	it	f	
+75409	Lo rondallayre: Quentos populars catalans	Francesc Maspons i Labrós	ca	fvy	
+32585	Minerva e lo scimmione	Ettore Romagnoli	it	q	
+77386	Il Pentamerone del cavalier Giovan Battista Basile overo, Lo cunto de li cunte v. 2/2: Trattenemiento de li…	Giambattista Basile	it	f	
+78837	Lo ferrer de tall: Drama en tres actes i en vers	Frederic Soler i Hubert	ca		
+77624	Mariners catalans célebres: Discurs llegit en l'Associació Catalanista d'Excursions Científicas lo día 28…	Lluís Maria Soler y Puig	ca		
+77898	Lo Rector de Vallfogona: Drama en tres actes y en vers	Frederic Soler i Hubert	ca		
 52777	Alaska, Its Southern Coast and the Sitkan Archipelago	Eliza Ruhamah Scidmore		t	3
 72699	Java: The garden of the East	Eliza Ruhamah Scidmore		t	4
 72989	Jinrikisha days in Japan	Eliza Ruhamah Scidmore		t	3

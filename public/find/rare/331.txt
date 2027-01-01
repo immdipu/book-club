@@ -322,7 +322,6 @@ lets-read/fe14642c-d4d4-4f99-a392-409a6d91efde	Polaris The North Star	Let’s Re
 28691	Contos do Norte	João Marques de Carvalho	pt	y	
 76722	North	James B. Hendryx		!ah	
 75815	Lord Northcliffe	Andrée Viollis	fr	bh	
-59201	North of 36	Emerson Hough		+ah	
 70360	"A Cathcart or a Riggs?"	Roy Norton		y	
 73110	Henry Northcote	J. C. Snaith			
 54472	"Rojohoppe" viimene reis: Uussi raumlaissi jaarituksi	Hjalmar Nortamo	fi	a	

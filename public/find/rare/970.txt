@@ -544,6 +544,7 @@ lets-read/932c2c37-2856-4f9d-91ae-eb346e836055	My First Book of Indian Dinosaurs
 23570	Stories About Indians			hy	
 15458	Essai sur la littérature merveilleuse des noirs, suivi de Contes indigènes de l'Ouest africain français - Tome…	François-Victor Equilbecq	fr	fv	
 13906	Conception Control and Its Effects on the Individual and the Nation	Florence Elizabeth Barrett		q	
+938	Good Indian	B. M. Bower		+	
 69706	Proceedings [of the] fourth National Conservation Congress [at] Indianapolis, October 1-4, 1912	United States. National Conservation Congress		h	
 67084	To the American Indian	Lucy Thompson		bh	3
 30008	Le féminisme français I: L'émancipation individuelle et sociale de la femme	Charles Marie Joseph Turgeon	fr		

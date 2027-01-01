@@ -814,5 +814,10 @@ lets-read/c0b62972-1b6d-45ab-91cf-6903b97a48db	Rose Village	Let’s Read		+A		ht
 73820	Batiks, and how to make them	Pieter Mijer		!j	4
 77336	Hecuba and other plays	Euripides			
 57073	De complete werken van Joost van Vondel. De Amsteldamsche Hecuba	Joost van den Vondel	nl	+d	
+33023	An Address, Delivered Before the Was-ah Ho-de-no-son-ne or New Confederacy of the Iroquois	Henry Rowe Schoolcraft and William H. C. Hosmer		h	
+74429	L'homme né de la guerre: témoignage d'un converti (Yser-Artois, 1915)	Henri Ghéon	fr	+bhr	
+62872	Ne bántsuk egymást: Ujabb tréfák	Frigyes Karinthy	hu	uy	
+65888	Ne engedjük a madarat... s más holmik	István Tömörkény	hu	y	
+76527	Kun Kyöpelinkellot ne soivat: Yksinäytöksinen huvinäytelmä	Aadolf Luomanen	fi	dlu	
 37721	Ο Γάμος του Κρεντσίνσκη, Κωμωδία εις τρεις πράξεις - Πανδρολογήματα, Κωμωδία εις δύο πράξεις	A. Sukhovo-Kobylin and Nikolai Vasilevich Gogol	el	du	
 76067	Sirkan kosijat	Eva Hirn	fi	du	

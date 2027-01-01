@@ -316,6 +316,8 @@
 38884	Shoshone-Bannock Subsistence and Society	Robert F. Murphy and Yolanda Murphy		!h	
 72101	The white Indian boy: The story of Uncle Nick among the Shoshones	Elijah Nicholas Wilson		+!abh	43
 59736	Shoshone National Forest, Wyoming	United States. Forest Service		hnt	2
+45553	The Lu Lu Alphabet	Miss Colman		c	12
+63477	Image of Splendor	Lu Kella		ux	
 38072	Wind and Weather	Alexander McAdie		s	
 65022	Remarks on the Present System of Road Making	John Loudon McAdam		h	
 51623	Always a Qurono	Jim Harmon		!x	

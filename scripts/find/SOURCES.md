@@ -5,7 +5,7 @@ The app downloads a book from the places below when somebody opens it. It never 
 
 The list itself is small for the people who search. They download `popular.txt` with 3,300 books (0.1 MB) when they tap
 the search field, and for every word they type a file from `rare/` (about 10 KB) with the other books that have
-that word. The small pictures of the covers have about 4 KB each, and only those on the screen are downloaded.
+that word. The small pictures of the covers have about 5 KB each, and only those on or near the screen are downloaded.
 
 | Library                                                 | Books  | Kept only if                                      | The file comes from                      |
 | ------------------------------------------------------- | ------ | ------------------------------------------------- | ---------------------------------------- |

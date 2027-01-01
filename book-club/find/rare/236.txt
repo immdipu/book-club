@@ -298,6 +298,7 @@ lets-read/78af6455-c264-4fdd-af80-e6c6f607eae8	The First Well	Let’s Read		+A		
 49145	Remarks upon the First Report of the Royal Commission on Ritual in connection with the integrity of the Book…	Mayow Wynell Mayow		hr	
 51815	Henry Smeaton: A Jacobite Story of the Reign of George the First.	G. P. R. James		h	
 53776	The First Report of the Horncastle Teetotal Society, 1843			h	
+24192	The First One	Herbert D. Kastle		+!x	
 36726	America First	Frances Nimmo Greene		+ch	
 32281	First Man	Clyde Brown		+ux	
 67316	The First	Edward W. Ludwig		+!x	
@@ -553,6 +554,13 @@ lets-read/155cb0c3-c13c-4ec7-88b9-e36adade7c26	What Spring Forgot	Let’s Read		
 73467	Das goldene Tor	Diedrich Speckmann	de	+	
 43560	Een Delftshavensche Kwajongen of Het Leven van Luitenant-Admiraal Piet Heyn	Pieter Louwerse	nl	+ach	
 72283	Memoirs of the life of David Rittenhouse, LLD. F.R.S., late president of the American Philosophical Society…	William Barton		bhs	
+49730	Ei ole aikaa: Komedia kolmessa näytöksessä	Ludvig Holberg	fi	du	
+55267	Ei sitä voi koskaan tietää	Bernard Shaw	fi	!du	
+74868	Apina, joka ei ottanut kuollakseen: kertomuksia	Henry Drummond	fi	uy	
+73321	Ei-jumalainen komedia	Zygmunt Krasiński	fi	d	
+76345	»Ei» on parempi kuin »kyllä»: 1-näytöksinen laulunäytelmä	J. L. Heiberg	fi	du	
+62470	Ei savua ilman tulta	Jean-François-Alfred Bayard	fi	du	
+62699	Ei rahallakaan: Kertomus	P. Polevoi	fi		
 68005	QRM-Interplanetary	George O. Smith		!x	
 68537	Egy régi udvarház utolsó gazdája; Nők a tükör előtt; A vén szinész	Pál Gyulai	hu		2
 65802	Sonen af söder och nord. Sednare delen	August Blanche	sv	h	

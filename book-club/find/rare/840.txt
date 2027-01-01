@@ -168,6 +168,70 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 30859	Questão do Palheiro: Coimbrões e Lisboetas	Urbano Loureiro	pt	ou	
 56760	De drie steden: Lourdes	Émile Zola	nl		
 69881	Preservation of forests as a measure of public safety	Lourenço Baeta Neves			
+38952	Harper's New Monthly Magazine, Vol IV. No. XX. January, 1852.			bh	4
+53427	The Girl's Own Paper, Vol. XX, No. 994, January 14, 1899			oy	
+69631	Œuvres de Voltaire Tome XX: Siècle de Louis XIV.—Tome II	Voltaire	fr	h	
+54735	The Girl's Own Paper, Vol. XX, No. 995, January 21, 1899			!c	
+49642	The Girl's Own Paper, Vol. XX, No. 983, October 29, 1898			cy	
+41645	The Milkmaid of Montfermeil (Novels of Paul de Kock Volume XX)	Paul de Kock		+lu	
+50745	The Girl's Own Paper, Vol. XX, No. 986, November 19, 1898			c	
+16361	Lippincott's Magazine of Popular Literature and Science, October, 1877. Vol XX - No. 118			ht	5
+52104	The Girl's Own Paper, Vol. XX, No. 992, December 31, 1898			j	
+49179	The Girl's Own Paper, Vol. XX, No. 979, October 1, 1898			h	
+49571	The Girl's Own Paper, Vol. XX, No. 982, October 22, 1898			+h	
+50798	The Girl's Own Paper, Vol. XX, No. 991, December 24, 1898			cu	
+50795	The Girl's Own Paper, Vol. XX, No. 990, December 17, 1898			+c	
+56111	The Girl's Own Paper, Vol. XX, No. 989, December 10, 1898			+h	6
+49241	The Girl's Own Paper, Vol. XX, No. 981, October 15, 1898				
+50746	The Girl's Own Paper, Vol. XX, No. 987, November 26, 1898			tu	
+56635	The Girl's Own Paper, Vol. XX, No. 998, February 11, 1899			c	
+67470	Graham's Magazine, Vol. XX, No. 5, May 1842			oy	
+50773	The Girl's Own Paper, Vol. XX, No. 988, December 3, 1898			c	
+50478	The Girl's Own Paper, Vol. XX, No. 984, November 5, 1898			choy	
+67480	Graham's Magazine, Vol. XX, No. 6, June 1842			os	
+49185	The Girl's Own Paper, Vol. XX, No. 980, October 8, 1898			c	
+67456	Graham's Magazine, Vol. XX, No. 4, April 1842			o	
+50615	The Girl's Own Paper, Vol. XX, No. 985, November 12, 1898			ch	
+66099	The Girl's Own Paper, Vol. XX, No. 993, January 7, 1899				
+65289	Munchausen XX	W. G. Worfel		aux	4
+60565	The Girl's Own Paper, Vol. XX, No. 1000, February 25, 1899			cu	3
+67450	Graham's Magazine, Vol. XX, No. 3, March 1842			o	
+67443	Graham's Magazine, Vol. XX, No. 2, February 1842			oy	
+56071	The Girl's Own Paper, Vol. XX. No. 997, February 4, 1899			coy	
+67434	Graham's Magazine, Vol. XX, No. 1, January 1842			oy	2
+63772	The Girl's Own Paper, Vol. XX, No. 1029, September 16, 1899			bc	
+60023	The Girl's Own Paper, Vol. XX. No. 1012, May 20, 1899			oy	
+61350	The Girl's Own Paper, Vol. XX. No. 1009, April 29, 1899			+c	
+63684	The Girl's Own Paper, Vol. XX. No. 1028, September 9, 1899			j	
+65816	The Girl's Own Paper, Vol. XX, No. 1024, August 12, 1899			c	
+62547	The Girl's Own Paper, Vol. XX. No. 1023, August 5, 1899			o	
+64040	The Girl's Own Paper, Vol. XX, No. 1030, September 23, 1899			coy	
+58966	The Girl's Own Paper. Vol. XX. No. 1007. April 15, 1899			+ach	
+66128	The Girl's Own Paper, Vol. XX, No. 1027, September 2, 1899			c	
+66235	The Girl's Own Paper, Vol. XX, No. 1026, August 26, 1899			y	
+57652	The Girl's Own Paper, Vol. XX. No. 1003, March 18, 1899			ac	
+61306	The Girl's Own Paper, Vol. XX, No. 1017, June 24, 1899			n	
+62826	The Girl's Own Paper, Vol. XX, No. 1025, August 19, 1899			k	
+62089	The Girl's Own Paper, Vol. XX, No. 1022, July 29, 1899			oy	
+58196	The Journal of Electricity, Power and Gas, Volume XX, No. 18, May 2, 1908				
+60536	The Girl's Own Paper, Vol. XX, No. 1014, June 3, 1899			co	
+57015	The Girl's Own Paper, Vol. XX. No. 1001, March 4, 1899			ch	
+57653	The Girl's Own Paper, Vol. XX. No. 1004, March 25, 1899			+	
+60053	The Girl's Own Paper, Vol. XX. No. 1013, May 27, 1899			+c	
+58946	The Girl's Own Paper, Vol. XX. No. 1008, April 22, 1899			ah	
+57649	The Girl's Own Paper, Vol. XX. No. 1005, April 1, 1899			y	
+58955	The Girl's Own Paper, Vol. XX. No. 999, February 18, 1899			c	
+66102	The Girl's Own Paper, Vol. XX, No. 1018, July 1, 1899			coy	
+57027	The Girl's Own Paper, Vol. XX. No. 1002, March 11, 1899			a	
+62082	The Girl's Own Paper, Vol. XX. No. 1021, July 22, 1899			oy	
+60566	The Girl's Own Paper, Vol. XX, No. 1016, June 17, 1899			c	
+59003	The Girl's Own Paper, Vol. XX. No. 1010, May 6, 1899				
+62074	The Girl's Own Paper, Vol. XX, No. 1020, July 15, 1899			coy	
+61821	The Girl's Own Paper, Vol. XX: No. 1019, July 8, 1899			c	
+59371	The Girl's Own Paper, Vol. XX. No. 1011, May 13, 1899			coy	
+60519	The Girl's Own Paper, Vol. XX, No. 1015, June 10, 1899			cy	
+57728	The Girl's Own Paper, Vol. XX. No. 1006, April 8, 1899				
+57682	The Girl's Own Paper, Vol. XX. No. 996, January 28, 1899			+hy	
 48268	The Unpopular Review Vol. I				
 51679	The Unpopular Review, Vol. 2, No. 4, October-December 1914, including Vol. 2 Index				
 68928	Unpopular government in the United States	Albert Martin Kales		h	

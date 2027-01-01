@@ -71,6 +71,26 @@ lets-read/19cb6275-38f4-429f-b7e4-f5433fd5c766	Mulmul and the Butterfly	Let’s 
 31988	Journal de marche du sergent Fricasse de la 127e demi-brigade : 1792-1802	Jacques Fricasse	fr	bhz	
 18133	La cathédrale de Strasbourg pendant la Révolution. (1789-1802)	Rodolphe Reuss	fr	h	
 64154	Ten Days' Tour through the Isle of Anglesea, December, 1802	John Skinner		ht	25
+54338	Q-Ships and Their Story	E. Keble Chatterton		hz	6
+43644	G. H. Q. (Montreuil-Sur-Mer) by "G.S.O."	Frank Fox		!hz	
+50781	The Mystery Ship: A Story of the 'Q' Ships During the Great War	Percy F. Westerman		!ah	
+30788	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 8 - (Q suite - R - S)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	7
+49382	The Life of Nephi, the Son of Lehi	George Q. Cannon		ch	
+51095	Book of Mormon Stories. No. 1.	George Q. Cannon		+cr	
+45049	My First Mission	George Q. Cannon		bhrt	
+41181	The Great Strike on the "Q"	John A. Hall		h	
+10133	The Vigil of Venus and Other Poems by "Q"	Arthur Quiller-Couch		+o	
+39114	Doesticks: What He Says	Q. K. Philander Doesticks		u	
+25528	Q.6.a and Other places: Recollections of 1916, 1917 and 1918	Francis Buckley		bhz	
+31717	The Witches of New York	Q. K. Philander Doesticks		u	
+13370	Q. E. D., or New Light on the Doctrine of Creation	George McCready Price		!rs	
+32274	The History and Records of the Elephant Club	Edward F. Underhill and Q. K. Philander Doesticks		u	
+56698	The Latter-Day Prophet: History of Joseph Smith Written for Young People	George Q. Cannon		bch	
+59970	The Life of Joseph Smith, the Prophet	George Q. Cannon		bh	
+74098	War No. 81-Q	Paul Myron Anthony Linebarger		!xyz	
+64804	What Became of the Slaves on a Georgia Plantation?	Q. K. Philander Doesticks		h	
+27299	Nothing to Say	Q. K. Philander Doesticks		ou	
+62273	Devonshire Witches	Paul Q. Karkeek		h	
 11635	Green Tea; Mr. Justice Harbottle	Joseph Sheridan Le Fanu		ewx	
 73727	Metropolis	Thea von Harbou		+x	
 22745	Fair Harbor	Joseph Crosby Lincoln		+	

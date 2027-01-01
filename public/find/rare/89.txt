@@ -316,7 +316,6 @@
 16303	Guy Rivers: A Tale of Georgia	William Gilmore Simms		ah	
 39641	Georgina's Service Stars	Annie F. Johnston		chz	
 24728	Stories Of Georgia	Joel Chandler Harris		ch	3
-23455	Plain Jane	G. M. George		+c	
 40151	Constance Sherwood: An Autobiography of the Sixteenth Century	Georgiana Fullerton		h	
 69434	Herder's conception of "das Volk"	Georgiana Rose Simpson		q	
 70735	The dead towns of Georgia	Charles C. Jones		h	2
@@ -347,7 +346,6 @@
 14425	Mona; Or, The Secret of a Royal Mirror	Georgie Sheldon		hl	
 8179	An Historical Account of the Rise and Progress of the Colonies of South Carolina and Georgia, Volume 1	Alexander Hewatt		h	
 19259	His Heart's Queen	Georgie Sheldon		l	
-32170	The Last Cruise of the Saginaw	George H. Read		hz	2
 14427	True Love's Reward	Georgie Sheldon		l	
 70862	Earle Wayne's nobility	Georgie Sheldon		l	
 29524	The Masked Bridal	Georgie Sheldon		l	

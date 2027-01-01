@@ -322,6 +322,7 @@ lets-read/37c55935-55cc-4a1e-9c6e-b51437416b9b	A Day at the Workshop	Let’s Rea
 37181	The War-Workers	E. M. Delafield		+	
 64400	The Workers: An Experiment in Reality. The East	Walter A. Wyckoff		bh	
 58454	Joseph Rogers, M.D.: Reminiscences of a Workhouse Medical Officer	Joseph Rogers		bh	
+60682	The Good Work	Theodore L. Thomas		+!xy	
 63377	Henry James at Work	Theodora Bosanquet		!b	
 32725	Work for Women	George J. Manson			
 67500	A Copper Harvest; or, The Boys who Worked a Deserted Mine	Self-made man		+a	

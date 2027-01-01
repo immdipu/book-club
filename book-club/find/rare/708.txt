@@ -259,6 +259,7 @@ lets-read/1afe889c-1b97-4094-8c3b-f357ff495ae8	What's Ameena Up To?	Let’s Read
 78568	Piilopirtissä: Kertomus Ison-vihan jälkeiseltä ajalta	John Bergh	fi		
 44681	Notes of a Journey on the Upper Mekong, Siam	H. Warington Smyth		ht	
 74987	Waikna: or, Adventures on the Mosquito Shore	E. G. Squier		at	3
+5974	Thomas Wingfold, Curate V2	George MacDonald		r	
 76879	De erfenis eener moeder	P. J. Andriessen	nl	c	
 69726	Lord Lister No. 0019: De erfenis van Eaglestone	Kurt Matull and Theo von Blankensee	nl	+e	
 53293	Pidot (Symposion)	Plato	fi	q	

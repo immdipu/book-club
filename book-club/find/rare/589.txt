@@ -234,6 +234,9 @@
 78391	Maininki ja vaahtopää: Runoja	Aaro Hellaakoski	fi		
 63471	Kahvikulta: 1-näytöksinen savolaispila	Aaro A. Nuutinen	fi	du	
 78465	Jääpeili: runoja	Aaro Hellaakoski	fi		
+43628	Strange Stories from a Chinese Studio, Vol. 2 (of 2)	Songling Pu		fvy	
+37766	Strange Stories from the Lodge of Leisures	Songling Pu		fvwy	
+33740	Ti-Ti-Pu: A Boy of Red River	J. Macdonald Oxley		ah	
 18757	Prince Henry the Navigator, the Hero of Portugal and of Modern Discovery, 1394-1460 A.D.	C. Raymond Beazley		bh	7
 46863	Old-World Japan: Legends of the Land of the Gods	Frank Rinder		fv	2
 16372	Fortuna	Enrique Pérez Escrich	es	a	

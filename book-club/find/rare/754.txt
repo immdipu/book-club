@@ -273,6 +273,17 @@ lets-read/485fa27b-712a-4488-9ed2-4de2daacef2c	Lory Dory	Let’s Read		+A		https
 20700	Études sur la Littérature française au XIXe siècle - Tome 1	Alexandre Rodolphe Vinet	fr		
 35007	Vineta, the Phantom City	E. Werner			
 57914	The Romance of Wills and Testaments	Edgar Vine Hall		h	
+36209	The Franco-German War of 1870-71	Helmuth Moltke		hz	
+23205	Notes and Queries, Number 71, March 8, 1851				
+47389	Blackwood's Edinburgh Magazine, Volume 71, No. 437, March 1852				
+48102	Blackwood's Edinburgh Magazine, Vol. 71, No. 438, April 1852			h	
+47369	Blackwood's Edinburgh Magazine, Volume 71, No. 436, February 1852			bhz	
+13631	The Atlantic Monthly, Volume 12, No. 71, September, 1863			hor	
+4196	Diary of Samuel Pepys — Volume 71: January 1668-69	Samuel Pepys		bh	
+42541	Ricordi del 1870-71	Edmondo De Amicis	it	h	
+3360	Letters to His Son, 1766-71	Philip Dormer Stanhope Chesterfield			
+72837	Blackwood's Edinburgh magazine, Vol. 71, No. 439, May, 1852			h	
+8371	The Bible, Douay-Rheims, Book 71: 3 John			+r	
 13150	Through the Grand Canyon from Wyoming to Mexico	E. L. Kolb		at	26
 46204	Wege und Umwege	Annette Kolb	de	!	
 45661	L'Âme aux deux patries: Sieben Studien	Annette Kolb	de	!	

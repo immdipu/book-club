@@ -182,6 +182,7 @@
 61098	Wilhelm Hauffs sämtliche Werke in sechs Bänden. Bd. 4	Wilhelm Hauff	de		
 61539	Wilhelm Hauffs sämtliche Werke in sechs Bänden. Bd. 5	Wilhelm Hauff	de		
 60699	Wilhelm Hauffs sämtliche Werke in sechs Bänden. Bd. 2	Wilhelm Hauff	de		
+51045	Ephemerides Barometricae Mutinenses (anni M.DC.XCIV)	Bernardino Ramazzini and others	la	hs	
 19933	Cluthe's Advice to the Ruptured	Cluthe Rupture Institute			
 49662	The Cure of Rupture by Paraffin Injections	Charles Conrad Miller			
 32996	The Ten-foot Chain; or, Can Love Survive the Shackles? A Unique Symposium	Achmed Abdullah and others		+!y	

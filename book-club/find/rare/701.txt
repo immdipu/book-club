@@ -174,6 +174,12 @@
 34620	Mémoires du maréchal Marmont, duc de Raguse (9/9)	Auguste Frédéric Louis Viesse de Marmont	fr	bh	
 15623	Jukes-Edwards: A Study in Education and Heredity	Albert E. Winship		h	
 71904	Alcuin of York: Lectures delivered in the cathedral church of Bristol in 1907 and 1908	G. F. Browne		bhr	
+39180	Ti-Ping Tien-Kwoh: The History of the Ti-Ping Revolution (Volume I)	Augustus F. Lindley		h	3
+39735	Ti-Ping Tien-Kwoh: The History of the Ti-Ping Revolution (Volume II)	Augustus F. Lindley		ah	
+53390	Motor Matt's Mandarin; or, Turning a Trick for Tsan Ti	Stanley R. Matthews		+a	
+39475	Night Fall in the Ti-Tree	Violet Teague and Geraldine Rede		cno	
+33740	Ti-Ti-Pu: A Boy of Red River	J. Macdonald Oxley		ah	
+69997	La vita che ti diedi: Tragedia in tre atti	Luigi Pirandello	it	d	
 17929	The Life of Admiral Viscount Exmouth	Edward Osler		bhz	
 40883	Katerfelto: A Story of Exmoor	G. J. Whyte-Melville		ahl	
 35181	Geschichte des Zigeunermädchens: Eine Novelle	Miguel de Cervantes Saavedra	de		

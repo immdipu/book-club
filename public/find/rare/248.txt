@@ -276,6 +276,8 @@
 62769	The Radio Boys with the Forest Rangers; Or, The great fire on Spruce Mountain	Allen Chapman		+!ac	
 69671	Greener than spruce	Herbert Farris		+a	
 34785	Der Sprung aus dem Fenster	Karl Otten	de	!q	
+20783	Como eu atravessei Àfrica do Atlantico ao mar Indico, volume segundo	Alexandre Alberto da Rocha de Serpa Pinto	pt	ht	6
+20508	Como eu atravessei Àfrica do Atlantico ao mar Indico, volume primeiro	Alexandre Alberto da Rocha de Serpa Pinto	pt	ht	11
 570	The Moravians in Georgia, 1735-1740	Adelaide L. Fries		h	
 36491	The Toy Shop (1735) The King and the Miller of Mansfield (1737)	Robert Dodsley		+d	
 23171	The Tipster	Edwin Lefevre		+	
@@ -291,6 +293,7 @@
 62800	Noa Noa	Paul Gauguin	de	bjt	
 53237	Luja kuin kuolema	Guy de Maupassant	fi	l	
 63975	Tydore's Gift	Alfred Coppel		+!xy	
+32796	Αι δύο διαθήκαι	Polyvios Demetrakopoulos	el	q	
 32386	Το συναξάρι του Παπά-Παρθένη κι' άλλες νησιώτικες ιστορίες	Paulos Nirvanas	el	y	
 59115	"Tee työ ja opi pelaamaan!"	Tiitus	fi		
 77382	Ikionnelliset: Romaani	Ida Boy-Ed	fi		

@@ -308,6 +308,29 @@ lets-read/5b07b88f-5740-444e-a801-675ac70523a7	Ann's Extraordinary Experiment	Le
 lets-read/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5	Komang and the Seeds of Hope	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5/Komang-dan-Benih-Harapan-_eng_PORTRAIT_V12026.10.02T152242+0000.pdf	https://letsread-images.hamropatro.com/_N7A3o6Cyu9BQkXjFYgHlbPfcfU=/300x400/smart/https://storage.googleapis.com/lets-read-asia/assets/images/1b198d7c-345b-4e4c-895b-7452b017a20b.png
 74639	Fröken Liwin	Marika Stiernstedt	sv		
 16157	Ibong Adarna		tl	afov	
+55519	The Afghan War of 1879-80	Howard Hensman		hz	7
+32495	Notes and Queries, Number 80, May 10, 1851			fhv	
+8428	The Afghan Wars 1839-42 and 1878-80	Archibald Forbes		hz	
+2154	Around the World in Eighty Days. Junior Deluxe Edition	Jules Verne		a	
+32972	Round the World in Eighty Days	Jules Verne		a	
+2045	My Memories of Eighty Years	Chauncey M. Depew		bh	
+12911	A Backward Glance at Eighty: Recollections & Comment	Charles A. Murdock		bh	
+40699	A Childhood in Brittany Eighty Years Ago	Anne Douglas Sedgwick		bh	3
+19827	The Atlantic Monthly, Volume 13, No. 80, June, 1864			t	
+73415	Historical record of the Eighty-seventh Regiment, or the Royal Irish Fusiliers: Containing an account of the…	Richard Cannon		hz	
+27469	Radio Shack TRS-80 Expansion Interface: Operator's Manual				
+73517	Historical record of the Eighty-eighth Regiment of Foot, or Connaught Rangers: containing an account of the…	Richard Cannon		hz	
+24906	History of the Eighty-sixth Regiment, Illinois Volunteer Infantry, during its term of service	J. R. Kinnear		hz	
+46344	Eighty-fourth Regiment, Pennsylvania Volunteers (Infantry.)	Thomas Edward Merchant		hz	
+46393	Maan ympäri 80 päivässä	Jules Verne	fi	a	
+69543	Around the world in eighty minutes	William S. Walsh		t	27
+68212	Historical record of the Eighty-Sixth, or the Royal County Down Regiment of Foot	Richard Cannon		hz	
+76799	A girl's life eighty years ago: Selections from the letters of Eliza Southgate Bowne	Eliza Southgate Bowne		bh	3
+66945	Memoirs and Services of the Eighty-third Regiment, County of Dublin, from 1793 to 1907	Edward William Bray		hz	
+57738	Memoirs of Eighty Years	Thomas Gordon Hake		b	
+78826	The dynasty of Theodosius, or, eighty years' struggle with the barbarians: A series of lectures delivered to…	Thomas Hodgkin			
+10113	De mannen van '80 aan het woord	E. D'Oliveira	nl	h	
+4832	The Rise of the Dutch Republic — Volume 30: 1579-80	John Lothrop Motley		hz	
 22311	Followers of the Trail	Zoe Meyer		cn	
 70471	Kabuki: The popular stage of Japan	Zoë Kincaid		dhj	13
 36364	Zoe; Or, Some Day: A Novel	May Leonard			

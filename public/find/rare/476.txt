@@ -147,6 +147,37 @@ lets-read/81ebcc3b-eb6b-488c-84b3-521b7cfa8c3f	Hippo's Muddy Mud	Let’s Read		+
 397	L'Allegro, Il Penseroso, Comus, and Lycidas	John Milton		o	
 34027	The Cup of Comus: Fact and Fancy	Madison Julius Cawein		+o	
 61917	Educación común en el Estado de Buenos-Aires	Domingo Faustino Sarmiento	es	h	
+32601	Legends of Ma-ui—a demi god of Polynesia, and of his mother Hina	W. D. Westervelt		fv	
+46447	Ma confession	Leo Tolstoy	fr	bqr	
+2293	A New England Girlhood, Outlined from Memory (Beverly, MA)	Lucy Larcom		b	
+39101	Histoire de ma Vie, Livre 1 (Vol. 1 - 4)	George Sand	fr	b	
+13863	Regrets sur ma vieille robe de chambre	Denis Diderot	fr	q	
+42765	Histoire de ma Vie, Livre 3 (Vol. 10 - 13)	George Sand	fr	b	
+41322	Histoire de ma Vie, Livre 2 (Vol. 5 - 9)	George Sand	fr	b	
+56646	La Guerre des Boutons: Roman de ma douzième année	Louis Pergaud	fr	cz	
+40248	Voyage autour de ma chambre	Xavier de Maistre	fr	t	
+31657	Um club da Má-Lingua	Fyodor Dostoyevsky	pt		
+47188	Le collier des jours: Souvenirs de ma vie	Judith Gautier	fr	b	
+40422	Voyages loin de ma chambre t.2	Noémie Dondel Du Faouëdic	fr	t	
+42586	Thémidore; ou, mon histoire et celle de ma maîtresse	Claude Godard d'Aucour	fr	l	
+40413	Voyages loin de ma chambre t.1	Noémie Dondel Du Faouëdic	fr	bt	
+70312	Histoire de ma jeunesse	F. Arago	fr	b	
+8876	Ma captivité en Abyssinie ...sous l'empereur Théodoros	Henry Blanc	fr	bh	
+38031	Cinq années de ma vie, 1894-1899	Alfred Dreyfus	fr	bh	
+37384	Ma vie musicale	Nikolay Rimsky-Korsakov	fr	bj	
+14348	Ma Pettengill	Harry Leon Wilson		u	
+40247	Expédition nocturne autour de ma chambre	Xavier de Maistre	fr	q	
+63768	Post-scriptum de ma vie	Victor Hugo	fr	+q	
+61010	Ma: Ein Porträt	Lou Andreas-Salomé	de	+	
+65924	"Hey Ma, Where's Willie?"	I. M. Bukstein		+uxy	
+19854	Expéditions autour de ma tente: Boutades militaires	Joseph Damase Chartrand	fr	u	
+75379	Les pirates chinois: Ma captivité dans les mers de la Chine	Fanny Loviot	fr	abht	
+68303	Ma conscience en robe rose	G. Chantepleure	fr	+	
+70422	Ma Fille Bernadette	Francis Jammes	fr	+r	
+6309	Ma Cousine Pot-Au-Feu	Léon de Tinseau	fr		
+74131	Voyages hors de ma chambre	Victor Fournel	fr	t	
+34432	L'enfant de ma femme	Paul de Kock	fr	lu	
+77266	L'esclave du pacha, suivi de Histoire de ma grand'tante	X.-B. Saintine	fr		
 45514	Sir Gawain and the Lady of Lys			afhv	
 14410	Gawayne and the Green Knight: A Fairy Tale	Charlton M. Lewis		fvx	
 27483	Die Abenteuer Gawains Ywains und Le Morholts mit den drei Jungfrauen		de	+fhv	

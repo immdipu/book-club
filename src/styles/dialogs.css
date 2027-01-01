@@ -133,6 +133,7 @@
 }
 .opening-note {
   display: block;
+  min-height: 1.5em;
   margin-top: 4px;
   color: var(--soft);
   font-variant-numeric: tabular-nums;
@@ -145,6 +146,26 @@
     linear-gradient(var(--text), var(--text)) no-repeat 0 / 40% 100%,
     var(--fill);
   animation: sweep 1s ease-in-out infinite alternate;
+}
+/* Wider than the line, because it shows how much is there. */
+.opening-progress {
+  appearance: none;
+  display: block;
+  width: 180px;
+  height: 4px;
+  border: 0;
+  border-radius: 2px;
+  overflow: hidden;
+  background: var(--fill);
+}
+.opening-progress::-webkit-progress-bar {
+  background: var(--fill);
+}
+.opening-progress::-webkit-progress-value {
+  background: var(--text);
+}
+.opening-progress::-moz-progress-bar {
+  background: var(--text);
 }
 @keyframes sweep {
   to {

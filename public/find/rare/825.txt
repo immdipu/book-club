@@ -392,6 +392,23 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 57100	The Clue of the Gold Coin	Helen Wells		+!ae	
 77423	The twenty-six clues	Isabel Ostrander			
 77643	The clue of the silver key	Edgar Wallace			
+72386	Annals of the early Caliphate from the death of Mahomet to the Omeyyad and Abbaside dynasties A.H. XI-LXI…	William Muir		hz	
+44011	Warren Commission (11 of 26): Hearings Vol. XI (of 15)	United States. Warren Commission		+h	
+15884	Young Folks' Library, Volume XI (of 20)			cns	5
+26727	The Political History of England - Vol XI	George C. Brodrick and John Knight Fotheringham		h	
+41576	Harper's New Monthly Magazine, No. XI.—April, 1851—Vol. II.				
+31010	Species Plantarum, Sections XI-XIII	Carl von Linné	la	s	
+77950	The memoirs of Philip de Commines, Lord of Argenton, Volume 1 (of 2): Containing the histories of Louis XI…	Philippe de Commynes			
+41083	My Neighbor Raymond (Novels of Paul de Kock Volume XI)	Paul de Kock		lu	
+37678	Louis XI et Les États Pontificaux de France au XVe siècle	R. Rey	fr	h	
+69359	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XI, Heft 10-12: Monatsschrift für Heimatschutz und…		de	h	6
+59193	The American Journal of Photography, Vol. XI, No. 7, July 1890			j	
+69001	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XI, Heft 4-6: Monatsschrift für Heimatschutz und…		de	h	3
+59579	The American Agriculturist. Vol. II. No. XI, December 1843			ns	
+67949	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XI, Heft 1-3: Monatsschrift für Heimatschutz und…		de	h	7
+77951	The memoirs of Philip de Commines, Lord of Argenton, Volume 2 (of 2): Containing the histories of Louis XI…	Philippe de Commynes			
+69101	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XI, Heft 7-9: Monatsschrift für Heimatschutz und…		de	h	4
+59355	The Journal of the Maine Ornithological Society, Vol. XI. No. 2			n	
 60032	Miti, leggende e superstizioni del Medio Evo, vol. II	Arturo Graf	it	fhv	
 60031	Miti, leggende e superstizioni del Medio Evo, vol. I	Arturo Graf	it	fhv	
 69241	Anti-Slavery Monthly Reporter, March 1829	Society for the Mitigation and Gradual Abolition of Slavery Throughout the British Dominions		h	

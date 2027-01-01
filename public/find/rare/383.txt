@@ -967,6 +967,306 @@ lets-read/ee3789c5-a78a-40af-8325-2bcaa5932d57	Grandma's Glasses	Let’s Read		+
 68853	Pastiche and prejudice	Arthur Bingham Walkley			
 70393	Prejudices	Charles Macomb Flandrau		u	
 77112	Les préjugés nécessaires	Émile Faguet	fr	q	
+66322	Keskikoulun Yleinen Historia. 1. Vanha ja Keskiaika	Oskari Mantere and Gunnar Sarva	fi	h	47
+7078	Kanteletar: Suomen kansan wanhoja lauluja ja wirsiä		fi	fov	
+45453	Rolf salolla: Erään partiopojan, Kuonab intiaanin ja Skookum koiran seikkailut	Ernest Thompson Seton	fi	ac	
+52005	Sorrettuja ja solvaistuja: Romaani	Fyodor Dostoyevsky	fi		
+45297	Sota ja rauha III	Leo Tolstoy	fi	hz	
+47797	Nein und Ja: Roman	Otto Flake	de	!	
+45046	Koti-satuja Lapsille ja Nuorisolle	Jacob Grimm and Wilhelm Grimm	fi	cfv	
+45271	Sota ja rauha I	Leo Tolstoy	fi	hz	
+45284	Sota ja rauha II	Leo Tolstoy	fi	hz	
+44042	Runous ja runouden muodot: Kirjoitelmia. Runoja.	B. F. Godenhjelm	fi	o	
+50684	Matkamuistelmia Persiasta, Mesopotamiasta ja Kaukaasiasta	Sven Anders Hedin	fi	t	
+45298	Sota ja rauha IV	Leo Tolstoy	fi	hz	
+38272	Suomen kansan satuja ja tarinoita		fi	fv	
+45263	Rikos ja rangaistus	Fyodor Dostoyevsky	fi		
+39261	Putkinotko: Kuvaus laiskasta viinarokarista ja tuhmasta herrasta	Joel Lehtonen	fi		
+47267	C. M. Bellmanin Lauluja ja Loiluja	Carl Michael Bellman	fi	ou	
+46910	"Nuori Kotka" ja vanha metsästäjä	James Fenimore Cooper	fi	ah	
+47257	Prinssi ja kerjäläispoika	Mark Twain	fi	h	
+69230	Maantiede ja löytöretket 2: Suurien löytöretkien aikakausi	Into Konrad Inha	fi	ht	
+47495	Jaakko Ilkka ja Klaus Fleming	Kasimir Leino	fi	dh	
+37822	Amerika, sen löytö, valloitus ja kehitys	Tyko Hagman	fi	h	
+51846	Kansa ja sen kuninkaat: Kertomuksia nuorten ja vanhain luettavaksi	Verner von Heidenstam	fi	fhv	
+44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y	
+45186	Ylpeys ja ennakkoluulo	Jane Austen	fi	l	
+50709	Fromont nuorempi ja Risler vanhempi: Parisin tapoja	Alphonse Daudet	fi		
+53438	Kreikkalaisten ja Roomalaisten Mytologiia, eli Jumalaistarut ja Sankarisadut	Kaarlo Koskimies	fi	fv	
+49729	Don Ranudo de Colibrados eli Köyhyys ja Ylpeys: Komedia viidessä näytöksessä	Ludvig Holberg	fi	d	
+55029	Kuvaelmia ja kertomuksia	Alphonse Daudet	fi	hyz	
+51111	Isät ja lapset: Romaani	Ivan Sergeevich Turgenev	fi		
+52536	Väriä ja viivoja: Werner von Heidenstamin, Oscar Levertinin y.m. novelleja	Verner von Heidenstam and others	fi	y	
+53201	Jumalallista ja inhimillistä eli vielä kolme kuolemaa	Leo Tolstoy	fi		
+50517	Kalulu: prinssi, kuningas ja orja. Kertomus Keski-Afrikasta	Henry M. Stanley	fi	!ah	
+55755	Eerik XIV ja Juhana III: II. Pimeys	Louise Stjernström	fi	hl	
+51394	Yö ja aamu: Novelleja	Alexander Balázs	fi	y	
+49552	Kavaluus ja rakkaus: Murhenäytelmä viidessä näytöksessä	Friedrich Schiller	fi	d	
+52530	1868 ja 1968: Leikkikuvailus lauluilla kahdessa näytöksessä	August Blanche	fi	d	
+52960	Jean Jacques Rousseau ja hänen filosofiansa	Harald Høffding	fi	bhq	
+70428	Maantiede ja löytöretket 4: Uusin aika 17.-vuosisadan alusta nykyaikaan (loppupuoli)	Into Konrad Inha	fi	aht	
+53511	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 1	Henryk Sienkiewicz	fi	h	
+47286	Kevättä ja kesää: Valikoima kirjailijan suorasanaisesta tuotannosta	Joel Lehtonen	fi	!	
+55293	Svante Niilonpoika Sture ja hänen aikalaisensa I: Kuolon enkeli	Louise Stjernström	fi	h	
+48623	Paroni von Münchhausenin retket ja seikkailut	Rudolf Erich Raspe	fi	au	
+54786	Ihminen ja yli-ihminen: Komedia ja filosofia	Bernard Shaw	fi	dq	
+55747	Eerik XIV ja Juhana III: I. Veljesviha	Louise Stjernström	fi	hl	
+53760	Orlowit: mies ja vaimo	Maksim Gorky	fi		
+52336	Candide; Eli, Avosydämisen ja vilpittömän nuoren miehen ihmeelliset seikkailut	Voltaire	fi	!	
+50599	Luotsi ja hänen vaimonsa	Jonas Lie	fi	!	
+43258	Jerin veli: Erään koiran elämä ja seikkailut	Jack London	fi	a	
+48412	Johanna d'Arc: Kertomus hänen elämästään ja marttyrikuolemastaan	Mark Twain	fi	bhz	
+50729	Transhimalaja: Löytöjä ja seikkailuja Tibetissä. 2 (of 2)	Sven Anders Hedin	fi	rt	
+50756	Hatanpään Heikki ja hänen morsiamensa: Kertomus Tuomas piispan ajoilta	Evald Ferdinand Jahnsson	fi	h	
+55197	Tähtien turvatit 2: Aika- ja luonnekuvaus kuningatar Kristiinan ajoilta	Zacharias Topelius	fi	h	
+74483	Katupeilin kuvia: Kertomuksia ja kuvauksia	Larin-Kyösti	fi		
+27653	Historiallinen lukukirja: Vanha ja Keski-aika	Otto Sjögren	fi	h	4
+52735	Kuolema ja kuolematon	Arthur Schopenhauer	fi	!q	
+55641	Kustaa Vaasa ja hänen aikalaisensa II: Aurinko laskee	Louise Stjernström	fi	hl	
+55835	Kaarle ja Sigismund II: Lehti kääntyy	Louise Stjernström	fi	hl	
+55788	Kaarlo Bergbomin kirjoitukset 1. Näytelmät ja kertomukset	Kaarlo Johan Bergbom	fi	d	
+52975	Elämän tarkoitus ja arvo	Rudolf Eucken	fi	q	
+55890	Mies ja nainen: Novelleja	L. Onerva	fi	!y	
+55853	Kaarlo Bergbomin kirjoitukset 2. Tutkimukset ja arvostelut	Kaarlo Johan Bergbom	fi	d	
+50168	Vekkulit ja kekkulit: Leikki-näytelmä kahdessa näytöksessä	Antero Warelius	fi	du	
+53546	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 2	Henryk Sienkiewicz	fi	h	
+50362	Matkustus Brasiliassa: Kuvaus luonnosta ja kansoista Brasiliasta	Edv. A. Vainio	fi	nt	
+55848	Satuja ja tarinoita IV	H. C. Andersen	fi	fvy	
+55552	Sten Sture nuorempi ja Kristiina Gyllenstjerna I: Ruotsin Valkyria	Louise Stjernström	fi	hl	
+53657	Mnää ja Tasala Vilkk ja Hakkri Iiro: Raumlaissi jaarituksi	Hjalmar Nortamo	fi	u	
+55050	Kotiinpaluu ja muita novelleja	Runar Schildt	fi	y	
+53660	Riita: Kertomus siitä, kuinka Ivan Ivanovitsh ja Ivan Nikiforovitsh riitaantuivat	Nikolai Vasilevich Gogol	fi	u	
+55823	Satuja ja tarinoita III	H. C. Andersen	fi	cfvy	
+53291	"Huone" ja "Timon"	Lucian	fi		
+51348	Oodit, Karmen-Seekulaare ja Epoodit	Horace	fi	o	
+55600	Kustaa Vaasa ja hänen aikalaisensa I: Ruotsin vapauttaja	Louise Stjernström	fi	hl	
+74512	Kenttä ja kasarmi: Kertomuksia tasavallan armeijasta	Pentti Haanpää	fi		
+54655	Arthur kuningas ja hänen jalot ritarinsa	Thomas Malory	fi	fhv	
+51270	Novelleja ja Kertomuksia II	Bjørnstjerne Bjørnson and others	fi	y	
+74248	Dombey ja Poika 1	Charles Dickens	fi	!	
+47545	Kun kansa nousee: Muistelmia ja kokemuksia Suomen vapaussodasta	Kyösti Wilkuna	fi	h	
+48629	Herraskartano ja legendoja	Selma Lagerlöf	fi		
+43744	Pikku Mari ja muita kertomuksia	Pietari Päivärinta	fi	y	
+73836	Vaiherikkailta vuosilta 1: Toiminta yliopistossa ja senaatissa routavuosina	Edv. Hjelt	fi	bh	
+50728	Transhimalaja: Löytöjä ja seikkailuja Tibetissä. 1 (of 2)	Sven Anders Hedin	fi	t	
+71440	Aarniometsän tytär: Seikkailukertomus intiaaneista ja uudisasukkaista Pohjois-Amerikan vapaussodan ajoilta	Charles R. Kenyon	fi	ahl	
+50610	Muoto- ja muistikuvia III	Eliel Aspelin-Haapkylä	fi	bh	
+56125	Kuvia ja kuvitelmia Suomen historiasta III		fi	hz	
+18870	Soitannollisia satuja ja jutelmia	Elise Polko	fi	y	
+14649	Sata ja yksi laulua; Hiihtäjän virsiä; Pyhä kevät	Eino Leino	fi	o	
+55198	Tähtien turvatit 3: Aika- ja luonnekuvaus kuningatar Kristiinan ajoilta	Zacharias Topelius	fi	hz	
+27989	Taavetti Livingstone, hänen elämänsä ja toimensa	F. H. B. Lagus	fi	bh	
+49534	Pähkinänrusentaja ja hiirikuningas	E. T. A. Hoffmann	fi	!acfx	
+55349	Satuja ja tarinoita II	H. C. Andersen	fi	fvy	
+50541	Muoto- ja muistikuvia I	Eliel Aspelin-Haapkylä	fi		
+68977	Maantiede ja löytöretket 1: Vanha aika ja keski aika	Into Konrad Inha	fi	ht	
+53484	Satuja ja tarinoita I	H. C. Andersen	fi	fvxy	
+55937	Satuja ja tarinoita V	H. C. Andersen	fi	fvy	
+43783	Kaffe ja Tupakki	Gustaf Erik Eurén	fi	h	
+48176	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, I	Elias Lönnrot	fi	fov	
+43072	Simson ja Delila: Kolminäytöksinen näytelmä	Johannes Linnankoski	fi	dfrv	
+44871	Kuvia ja säveliä	Valter Juva	fi	o	
+50918	Miekka ja sana II: Historiallisia kertomuksia	Kyösti Wilkuna	fi	h	
+55177	Tähtien turvatit 1: Aika- ja luonnekuvaus kuningatar Kristiinan ajoilta	Zacharias Topelius	fi	h	
+55495	Seikkailuja saloilla ja vesillä	A. E. Ingman	fi	ac	
+71421	Yö valaskalan selässä ja muita meriseikkailuja	Friedrich Gerstäcker and others	fi	ay	
+17686	Troilus ja Cressida	William Shakespeare	fi	d	
+55579	Sten Sture nuorempi ja Kristiina Gyllenstjerna II: Tuomio	Louise Stjernström	fi	hl	
+75346	Muistelmia ja kuvauksia kielitaistelun ajoilta	F. H. B. Lagus	fi	bh	
+46177	Punainen huone: Kuvituksia taiteilija- ja kirjailijaelämästä	August Strindberg	fi		
+50579	Muoto- ja muistikuvia II	Eliel Aspelin-Haapkylä	fi	b	
+55909	Kustaa II Aadolf ja hänen aikalaisensa II: Jumalan valittu sankari	Louise Stjernström	fi	hlz	
+50233	Tuppelan Kalle ja Koturi-Heikki: Kuvaus "Tukkipoikain" Elämästä	Niilo Kivinen	fi		
+55884	Kustaa II Aadolf ja hänen aikalaisensa I: Kuningas Jumalan armosta	Louise Stjernström	fi	hl	
+52035	Karhu-Antin Anni ja Spof'in pistooli: Kertomus Suomen sodan ajoilta 1808-09	J. O. Åberg	fi	h	
+74960	Maan-Miehen Huone- ja Koti-Aptheeki	Christfrid Ganander	fi		
+69942	Tarua ja totta elämästäni 2: Kirjat VI-X	Johann Wolfgang von Goethe	fi	!	
+50333	Nordenskiöldin matkat ja retket napamerillä	Rafaël Hertzberg	fi	ah	
+50686	Köyhiä ja rikkaita	Emil Lassinen	fi		
+50722	Aasian erämaissa: Kuvauksia matkoilta Keski-Aasiassa ja Kiinassa	Sven Anders Hedin	fi	at	
+75843	Herrana ja heittiönä: Pommarin ja värvärin muistelmia sotavuosilta	Sulo-Weikko Pekkola	fi	bhz	
+50851	Evankeliumin alku eli Jeesuksen syntyminen ihmisestä ja jumalasta	Arvid Järnefelt	fi	qr	
+69850	Maantiede ja löytöretket 3: Uusin aika 17.-vuosisadan alusta nykyaikaan (alkupuoli)	Into Konrad Inha	fi	ht	
+47093	Jussi ja Lassi	Maria Jotuni	fi	c	
+48935	Kruunu ja okaita: Romantillinen kertomus suomalais-venäläisestä sodasta 1808-1809	Henrik af Trolle	fi	h	
+50754	Tuhat ja yksi yötä		fi	fv	
+74352	Oli kerran: Satuja nuorille ja aikuisille	Larin-Kyösti	fi	fvy	
+53150	Amor ja Psyke	Apuleius	fi	fv	
+13919	Muistelmia ja matkakuvia	Juhani Aho	fi	t	
+44265	Siipirikko: Ernst Ahlgren kirjailijana ja ihmisenä	Helmi Krohn	fi	!b	
+51375	Ihmisestä ja elämästä: Kirjoitelmia	Volter Kilpi	fi	q	
+55943	Satuja ja tarinoita VI	H. C. Andersen	fi	fvy	
+70057	Koti ja maailma	Rabindranath Tagore	fi	!	
+70043	Pimeän kammion kuningas ja muita draamoja	Rabindranath Tagore	fi	!d	
+72048	Kertomuksia elävistä ja kuolleista	Jonatan Reuter	fi	y	
+26559	Novelleja ja kertomuksia I	Minna Canth and others	fi	y	
+19439	Vaimoni ja minä eli Harry Hendersonin elämäkerta	Harriet Beecher Stowe	fi	b	
+41469	Suonion kootut runoelmat ja kertoelmat	Julius Krohn	fi	o	
+76098	Kleopatra: Kleopatran, Egyptin kuningattaren elämä ja aika	Arthur E. P. Brome Weigall	fi	bh	
+16482	Muistoja lapsen ja hopeahapsen 2	Anders Ramsay	fi	h	
+53586	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 4	Henryk Sienkiewicz	fi	ah	
+75929	Abraham Lincoln raittiusmiehenä ja lyhyitä piirteitä hänen elämänkerrastaan	S. Ilmonen	fi	bh	
+51431	Väsynyt ja muita kertomuksia	Erkki Kivijärvi	fi	y	
+56124	Kuvia ja kuvitelmia Suomen historiasta II		fi	hz	
+49142	Siperian samojedien keskuudessa vuosina 1911-13 ja 1914	Kai Donner	fi	ht	
+55344	Svante Niilonpoika Sture ja hänen aikalaisensa II: Lapsiuhri	Louise Stjernström	fi	hl	
+74267	Dombey ja Poika 2	Charles Dickens	fi	!	
+55356	Bolshevismi ja olot Venäjällä	K. N. Rauhala	fi	h	
+70974	Luvattomilla teillä: Matkustukset ja seikkailut Tiibetissä	Arnold Henry Savage Landor	fi	at	
+48177	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, II	Elias Lönnrot	fi	fov	
+48671	Risti ja noitarumpu: Olaus Sirman tarina	Arvi Järventaus	fi	h	
+26096	Tuhannen ja yhden yön tarinoita III		fi	!afv	2
+16618	Antonius ja Cleopatra	William Shakespeare	fi	dh	
+41686	Kylistä, kodeista ja vainioilta: Kertomuksia ja kuvaelmia	Santeri Alkio	fi	y	
+71458	Kiinan pyhä helmi: Erik Holmin, professori Almkvistin ja Wen Siang'in ihmeelliset seikkailut	Erik Hansen	fi	a	
+74923	Runoja lapsille 3: Luettaviksi kotona ja koulussa		fi	co	
+19674	Tristan ja Isolde	Joseph Bédier	fi	!fhlv	
+54927	Kiannan rannoilta Kaspian poikki: Päiväkirjani kotimaassa ja Venäjällä v. 1902	Ilmari Kianto	fi	!bht	
+56123	Kuvia ja kuvitelmia Suomen historiasta I		fi	fhv	
+74829	Suvun kunnia: ja muita kertomuksia Hawaii-saarilta	Jack London	fi	y	
+72218	Abraham Poppius: elämäkerta ja runot	Abraham Poppius and A. H. Bergholm	fi	bo	
+16333	Koti: eli perhesuruja ja -iloja	Fredrika Bremer	fi		
+18474	Piru: Historiallinen katsaus pirun alkuperään, elämään ja toimintaan	Juho Kujala	fi	hpq	
+53050	Tietoja maailman kansoista, heidän tavoista, uskonnoista ja vaiheista	Jaakko Forsman	fi	hr	
+15764	Kullankaivajat ja indiaanit: Kertomus Pohjois-Meksikosta	Mayne Reid	fi	ah	
+18322	Daniel Hjort: Murhenäytelmä viidessä näytöksessä ja neljässä kuvaelmassa	J. J. Wecksell	fi	dh	
+38121	Erkki ja Aino	Kristofer Janson	fi		
+12824	Olviretki Schleusingenissä; Leo ja Liina; Alma	Aleksis Kivi	fi	du	
+45257	Minä ja muut: Sakeus Pyöriän kokemuksia	Pietari Päivärinta	fi		
+53575	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 3	Henryk Sienkiewicz	fi	h	
+74241	Ruumiin elimistä ja niiden toimista	J. A. Palmén	fi	s	
+25996	Tuhannen ja yhden yön tarinoita Suomen lapsille II		fi	!acfv	4
+51485	Päiväkirja matkaltani Venäjällä, ja käynti Leo Tolstoin luona keväällä 1899	Arvid Järnefelt	fi	bt	
+54750	Selvään veteen: Runoja ja tunnuslauseita	Juhani Siljo	fi	o	
+76217	Eläinten olympialaiset ja muita satuja	Kaarlo Hänninen	fi	cfuvy	
+73437	Matkakuvaelmia ja muistoja Lapin rajoilta	Emil Fredrik Nervander	fi	t	
+73995	Hölmöläiset: Suomen kansan tarinoita Hölmölän väen elämästä ja seikkailuista	Väinö Albert Nuorteva	fi	!fuv	
+74016	Samoan ihmesaarilta: Kertomuksia ja kuvauksia		fi	ftvy	
+74915	Runoja lapsille 2: Luettaviksi kotona ja koulussa		fi	co	
+12795	Kihlaus; Yö ja päivä	Aleksis Kivi	fi	d	
+50900	Miekka ja sana I: Historiallisia kertomuksia	Kyösti Wilkuna	fi	h	
+55810	Kaarle ja Sigismund I: Protestanttiko vai katolinen?	Louise Stjernström	fi	hl	
+74811	Matkamuistelmia Egyptistä, Siinailta ja Palestiinasta 1859-1860	G. E. Beskow	fi	t	
+76119	Hiljentykäämme: Puheita ja kertoelmia	Maila Talvio	fi	ry	
+72915	Suomalaisia näyttelijöitä: Lapsuuden ja nuoruuden muistoja	Aarni Kouta	fi	bd	
+48825	Punaiset ja valkoiset: Kuvaus Suomen luokkasodasta	Kössi Kaatra	fi	hz	
+52350	Isäntä ja renki	Leo Tolstoy	fi	y	
+15643	Romeo ja Julia	William Shakespeare	fi	d	
+53246	Wanhain Suomalaisten Tawaliset ja Suloiset Sananlascut		fi		
+62761	Tuhkimo ja kuninkaantytär: Nelinäytöksinen satuseikkailu	Larin-Kyösti	fi	dfv	
+12178	Tuuli ja tähkä ynnä muita runoja	Uuno Kailas	fi	o	
+61302	Elämäni ja työni	Henry Ford and Samuel Crowther	fi	bi	
+11294	Juhana Herttuan ja Catharina Jagellonican lauluja	Eino Leino	fi	o	
+13769	Lohilastuja ja kalakaskuja	Juhani Aho	fi	n	
+26927	Opiksi ja huviksi: Lukemisia Suomen perheille	Yrjö Sakari Yrjö-Koskinen	fi	aht	
+69069	Babbitt: Tarina amerikkalaisesta miehestä, hänen perheestään ja ainoasta ystävyydestään	Sinclair Lewis	fi		
+69941	Tarua ja totta elämästäni 1: Kirjat I-V	Johann Wolfgang von Goethe	fi	!b	
+67948	Puukkoo, puntari ja pannunjalaka: Lisää prätinöötä Pohjanmaalta	Jaakko Ikola	fi	uy	
+71479	Sotamiehet ja talonpojat: Romantillinen kertomus Nuijasodan ajoilta	Rafaël Hertzberg	fi	h	
+73225	Tienhaarassa: Kokoelma havaintoja ja kuvauksia	Santeri Alkio	fi		
+56405	Hämähäkkilaakso ja muita kertomuksia	H. G. Wells	fi	axy	
+71189	Satuja ja tarinoita VIII	H. C. Andersen	fi	fvy	
+73471	Ihminen uusimpien tieteellisten ja salatieteellisten tutkimusten valossa: Viisi esitelmää	Willie Angervo	fi	qr	
+74965	Päivä Veronassa ja viikko Venetsiassa	Hilda Maria Käkikoski	fi	t	
+56333	Helleenit ja barbaarit: Romaani persialaissotien ajoilta	Sophus Michaëlis	fi	h	
+61011	Satuja ja runoja lapsille	Tyko Hagman	fi	acoy	
+74542	Ali Baba ja neljäkymmentä rosvoa		fi	f	
+48202	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, IV	Elias Lönnrot	fi	fov	
+74944	Runoja lapsille 4: Luettaviksi kotona ja koulussa		fi	cor	
+75941	Sydän ja kuolema: Elegioja, lauluja ja epitaafeja	Veikko Antero Koskenniemi	fi	!o	
+55655	Lapsikuningas ja hänen soturinsa: Historiallinen seikkailuromaani	Jalmari Finne	fi	ah	
+46532	Ihmislapsia elämän saatossa: Kertomuksia ja kuvauksia	Frans Eemil Sillanpää	fi	!	
+73969	Kertomus Wilhelmi Tellistä ja Sveitsinmaan vapauttamisesta	Alexandre Dumas	fi	h	
+20316	Kootut teokset 4: Kertomuksia ja kirjoitelmia	J. H. Erkko	fi	y	
+55438	Olavi Maununpoika Pariisissa ja Suomalaisten opinkäynti ulkomailla keski-aialla	Yrjö Sakari Yrjö-Koskinen	fi	h	
+56272	Patty ja Priscilla	Jean Webster	fi	u	
+56366	Varastettu basilli ja muita kertomuksia	H. G. Wells	fi	xy	
+74862	Suuri lähetystö: Muistoja ja tuokiokuvia	John William Nylander	fi	h	
+76414	Lempeä ja lemmen leikkiä: Yksinäytöksinen kuvaus	J. Maanpää	fi	dlu	
+19650	Aksel ja Valpuri: Murhenäytelmä viidessä näytöksessä	Adam Oehlenschläger	fi	dh	
+48047	Kultaa ja kuntoa: Romaani Klondykesta	Jack London	fi	ah	
+51044	Haoma ja Anahita: Kertomus	Jalmari Hahl	fi	fv	
+72937	Suomen kansan eläinkirja: Kertomus Metsolan ja Ilmolan väestä ja elämästä	Eino Railo	fi	cfv	
+73853	Vaiherikkailta vuosilta 2: Sotavuodet ja oleskelu Saksassa	Edv. Hjelt	fi	bh	
+29585	Martti mestari ja hänen kisällinsä	E. T. A. Hoffmann	fi		
+73992	Joululeikkejä ja vuorokeskusteluja		fi	cd	
+51806	Tykkien virsi: Kenttäpapin kokemuksia ja mielialoja vapaussodan päiviltä	Arvi Järventaus	fi	bhz	
+65054	Muistelmia hyönteismaailmasta: Kuvauksia hyönteisten tavoista ja vaistosta	Jean-Henri Fabre	fi	ns	
+69829	Kuningatar Dragan rakkausseikkailut ja Kuningas Aleksanterin onneton kohtalo	Victor von Falk	fi	h	
+68012	Magdalena Rudenschöld: Historiallinen kertomus Kustaa III:n ja herttua-hallitsijan ajoilta	Sara Pfeiffer	fi	h	
+74931	Runoja lapsille 5: Luettaviksi kotona ja koulussa		fi	cfov	
+15806	Hiljaisuudessa: Kokoelma kertomuksia ja näytelmiä	Arvid Järnefelt	fi	dy	
+16483	Muistoja lapsen ja hopeahapsen 3	Anders Ramsay	fi	bh	
+53068	Rakkautta ja politiikkaa: Huvinäytelmä 1:ssä näytöksessä	Armas E. Turunen	fi	d	
+50190	Vankien ystävä: Piirteitä Mathilda Wreden elämästä ja toiminnasta	Evy Fogelberg	fi	bh	
+74396	Lauluja ja runoelmia	Ilmari Kianto	fi	!o	
+16652	Yrjänä Kailanen ja hänen poikansa	Gustaf Schröder	fi	ah	
+54447	Vankilasta ja Siperiasta	O. Relander	fi	bh	
+76181	Teatterikirja: Kirjoitelmia ja näyttelijäkuvia	Lauri Haarla	fi	bj	
+72664	Islanti: tarun ja runon maa	Into Konrad Inha	fi	fhv	
+76010	Kultahuntu: Satuja prinsessoista ja muista olennoista	Hanna Cederholm	fi	cfv	
+59481	Kertomuksia ja kuvauksia	Karl August Tavaststjerna	fi	y	
+74451	Siperiaan karkoitettuna: Muistelmia ja vaikutelmia	Heikki Välisalmi	fi	bh	
+76957	Ja hi van al África: Pessa patriótica en un acte	J. A. Ferrer Fernández	ca	d	
+73935	Piimälasku ja kokkelpiimee	Kaarlo Hemmo	fi	fuvy	
+75716	Tiuri ja Pajari: Romaani vuodelta 1314	Simo Eronen	fi	h	
+48201	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, III	Elias Lönnrot	fi	fov	
+13920	Kevät ja takatalvi	Juhani Aho	fi		
+16481	Muistoja lapsen ja hopeahapsen 1	Anders Ramsay	fi	b	
+73880	Punasta ja vihreää: Mieterunoja	Lauri Soini	fi	o	
+75354	Suuret haaveilijat: Heidän oppinsa ja kokeilunsa	Kaapo Murros	fi	hq	
+49702	Uusi katakombi ja muita kertoelmia	Arthur Conan Doyle	fi	aeyz	
+70975	Parturi ja prinssi	Booth Tarkington	fi	h	
+73183	Ukko Striid ja hänen koiransa	Pehr Thomasson	fi		
+76107	Roistoväkeä eli Ylemmistä ja alemmisto: Huvinäytelmä viidessä näytöksessä	Thomas Overskou	fi	du	
+73501	Naisten kasvatuksesta: Havaintoja ja mietteitä	Lucina Hagman	fi		
+74017	Svante Horn ja Lindbom: Kertomus	C. Georg Starbäck	fi	h	
+47573	Sosialismi ja individualismi	Oscar Wilde	fi	q	
+74439	Siskosarjalle: Satuja ja kertoelmia	Vera Hjelt	fi	cfy	
+74574	Hämähäkki ja muita kertomuksia	Maila Talvio	fi		
+15988	Ennen ja nykyään 1	Hanna Ongelin	fi	fhv	
+18624	Rouva Katariina Boije ja hänen tyttärensä: Kertomus ison vihan ajoilta	Fredrika Charlotta Tengström Runeberg	fi	h	
+51583	Palvelijat ja isäntäväki: Yksinäytöksinen ilveily		fi	du	
+52901	Metsät ja yhtiöt	Kalle Kajander	fi	hi	
+72135	Nuorta ja vanhaa väkeä: Kokoelma kertoelmia	Fredrik Nycander	fi	y	
+38260	Zacharias Topelius: Elämä ja toiminta	A. J. Sarlin	fi	b	
+69967	Kylä ja kaupunki: Laatukuvia	Viljo Kojo	fi	!	
+50375	Kurimus y.m. kertomuksia ja kuvauksia	Martti Wuori	fi	y	
+76347	Hellas ja helleenit: Piirteitä nykyisestä Kreikasta ja sen muinaismuistoista	Into Konrad Inha	fi	ht	
+68901	Professoreita ja ylioppilaita: Kertomus Turusta 1660 vaiheilta	Rafaël Hertzberg	fi	h	
+73067	Näyttämöltä ja katsomosta	Erkki Kivijärvi	fi	dhj	
+20166	Lyyra ja paimenhuilu: Runosuomennoksia		fi	!o	
+14438	Mesikämmen; Musti; Ahven ja kultakalat	Eino Leino	fi	u	
+74911	Runoja lapsille 1: Luettaviksi kotona ja koulussa		fi	co	
+28661	Paul ja Virginia	Bernardin de Saint-Pierre	fi	l	
+65986	Musta villakoira, ja muita jutelmia	F. Anstey	fi	lu	
+73299	Tarinoita ja tapahtumia	Kauppis-Heikki	fi	y	
+27140	Kreivi ja karhuntanssittaja	Franz Hoffmann	fi		
+14214	Ylhäiset ja alhaiset	K. J. Gummerus	fi		
+17447	Pikakuvia 1867 katovuodesta ja sen seurauksista	Pietari Päivärinta	fi	h	
+57257	Taistelu ja voitto: Kuvaelmia Rooman keisariajalta	Viktor Schultze	fi	h	
+71281	Satuja ja tarinoita IX	H. C. Andersen	fi	fvy	
+73446	Maailma pienoiskoossa: Hupaisia ja opettavaisia kuvauksia maista ja kansoista	Friedrich Gerstäcker	fi	c	
+75661	Meren ja lemmen aallot	Franz Grillparzer	fi	!dfv	
+76271	Pyhä Yrjänä, eli Runous, rakkaus ja raha: kolminäytöksinen huvinäytelmä	Lauri Haarla	fi	du	
+55656	Unikko ja ohdake	Jalmari Kara	fi		
+71967	Satu sydämestä ja auringosta	Elina Vaara	fi	!o	
+75386	Kertomuksia ja kuvauksia elämästä	Liina Kataja	fi		
+16120	Kertoelmia ja kuvauksia	Juho Heikki Reijonen	fi	y	
+74388	Juutalaiset ja me	Knut Leonard Tallqvist	fi	hr	
+65529	Susi-veikot: Umslopogaasin ja Galazin seikkailuja	H. Rider Haggard	fi	a	
+73108	Runouden kuvastimessa: Kirjoja ja kirjailijoita neljäs sarja	Veikko Antero Koskenniemi	fi	!	
+68244	Laakerinlehtiä ja lipstikkuja: Eteläpohjalaisia murrejuttuja	Jaakko Ikola	fi	uy	
+73046	Sattuma ja rakkaus	G. Chantepleure	fi	l	
+15264	Totta ja leikkiä	Aino Malmberg	fi		
+57053	Kuloa ja kevättä: Novelleja	Aino Kallas	fi	y	
+46518	Elämä ja aurinko	Frans Eemil Sillanpää	fi	!	
+64409	Pyhän Halvardin elämä ja ihmetyöt; Viga-Ljot ja Vigdis	Sigrid Undset	fi	h	
+72405	Elämä ja minä: Suorasanaisia runoja	M. Pajari	fi	!o	
+76424	Ihinen ja peto	Samuel Scoville	fi	ay	
+15105	Jutelmia läheltä ja kaukaa I: Etelän ja Pohjoisen Tytär; Punainen Lähde	Pietari Hannikainen	fi		
+16723	Mooses ja hänen hevosensa: Romaani	Heikki Meriläinen	fi		
+16838	Valkoinen kameeli ja muita kertomuksia itämailta	Valter Juva	fi	ay	
 46754	A Short History of the Royal Navy, 1217 to 1688	David Hannay		hz	
 58814	A Short History of the Royal Navy, 1217-1815. Volume II, 1689-1815	David Hannay		hz	
 45526	Holinshed's Chronicles, vol. 2 of 6, slice 07 of 12: England, 1199-1217, John	Raphael Holinshed		h	

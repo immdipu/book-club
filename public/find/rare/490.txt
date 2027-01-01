@@ -321,7 +321,6 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 19441	My Friend the Chauffeur	C. N. Williamson and A. M. Williamson		alu	
 45277	Studies in Folk-Song and Popular Poetry	Alfred M. Williams		fov	
 48124	Bob Dexter and the Storm Mountain Mystery; or, The Secret of the Log Cabin	Willard F. Baker		+ae	
-7671	What Will He Do with It? — Complete	Edward Bulwer Lytton Lytton			
 44535	The Secret of the Earth	Charles Willing Beale		ax	
 52449	Buell Hampton	Willis George Emerson			
 38178	An Account of the Campaign in the West Indies, in the Year 1794	Cooper Willyams		hz	
@@ -385,6 +384,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 71255	The green girl	Jack Williamson		+!ax	
 62068	The Face of the Earth as Seen from the Air	Willis T. Lee		s	16
 31675	The Annals of Willenhall	Frederick William Hackwood		h	3
+75780	William—the good	Richmal Crompton		+!cuy	3
 33845	The Lightning Conductor: The Strange Adventures of a Motor-Car	C. N. Williamson and A. M. Williamson		at	
 48283	Forest, Rock, and Stream	Nathaniel Parker Willis		hjot	
 53045	The Masked World	Jack Williamson		+!x	
@@ -477,12 +477,10 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard			
 73075	Willow the king: The story of a cricket match	J. C. Snaith		+u	
 30907	Rosemary in Search of a Father	C. N. Williamson and A. M. Williamson		+	
-7666	What Will He Do with It? — Volume 08	Edward Bulwer Lytton Lytton			
 66180	Sketches	Nathaniel Parker Willis		+	
 27093	The Boy Ranchers; Or, Solving the Mystery at Diamond X	Willard F. Baker		+ac	
 20465	Reize door Frankrijk	Adriaan van der Willigen	nl	ht	2
 60409	The Life of Gen. Thos. J. Jackson, "Stonewall"	Mary L. Williamson		bchz	4
-7662	What Will He Do with It? — Volume 04	Edward Bulwer Lytton Lytton			
 61410	An Attempt to Analyse the Automaton Chess Player of Mr. De Kempelen	Robert Willis			
 14738	Kellarikerroksessa: Viisinäytöksinen näytelmä	Elvira Willman	fi	d	
 65093	Die Umsegelung Afrikas durch phönizische Schiffer ums Jahr 600 v. Chr. Geb.	Willi Müller	de	!h	
@@ -490,31 +488,21 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 19930	The Boy Ranchers Among the Indians; Or, Trailing the Yaquis	Willard F. Baker		+ac	
 64372	The Boy's Book of Indians and the Wild West	George Alfred Williams		acfhv	
 77801	Willie and Lucy at the sea-side: For very little children	Agnes Giberne			
-7659	What Will He Do with It? — Volume 01	Edward Bulwer Lytton Lytton			
 31568	Walladmor, Vol. 2 (of 2)	Willibald Alexis			
 36282	Donald McElroy, Scotch Irishman	Willie Walker Caldwell		h	
-7660	What Will He Do with It? — Volume 02	Edward Bulwer Lytton Lytton			
 58893	Race Riot	Ralph Williams		+!xy	
 64835	Tigre and Isola	Will H. Thompson		ah	
 75479	Willow's forge, and other poems	Sheila Kaye-Smith		+o	
 57589	Silverspur; or, The Mountain Heroine: A Tale of the Arapaho Country	Edward Willett		+a	
-7663	What Will He Do with It? — Volume 05	Edward Bulwer Lytton Lytton			
 59802	Census Statistics of the Negro: A Paper	Walter F. Willcox		!h	
 60410	The Life of Gen. Robert E. Lee, for Children, in Easy Words	Mary L. Williamson		+bch	3
 19747	Where the Sun Swings North	Barrett Willoughby		!	
 61788	Swiss Heroes: An Historical Romance of the Time of Charles the Bold	A. A. Willys		ah	
-7665	What Will He Do with It? — Volume 07	Edward Bulwer Lytton Lytton		l	
 60513	Rabbits Have Long Ears	Lawrence F. Willard		uxy	
-7668	What Will He Do with It? — Volume 10	Edward Bulwer Lytton Lytton			
-7661	What Will He Do with It? — Volume 03	Edward Bulwer Lytton Lytton			
 72241	The willow weaver, and seven other tales	Michael Wood		y	
-7670	What Will He Do with It? — Volume 12	Edward Bulwer Lytton Lytton			
-7664	What Will He Do with It? — Volume 06	Edward Bulwer Lytton Lytton			
 68515	A concise account of the principal works in stained glass that have been executed by Thomas Willement of…	Thomas Willement		hj	
 59172	Willie's Planet	Mike Ellis		+x	
-7667	What Will He Do with It? — Volume 09	Edward Bulwer Lytton Lytton			
 14737	Lyyli: Viisinäytöksinen näytelmä	Elvira Willman	fi	d	
-7669	What Will He Do with It? — Volume 11	Edward Bulwer Lytton Lytton			
 60999	The Seeder	Max Williams		+xy	
 78806	A plan for improving female education	Emma Willard			
 78805	Willie and Lucy abroad	Agnes Giberne			
@@ -860,6 +848,9 @@ lets-read/37541f24-dbf5-4d7e-92a4-781c94ac723d	The Legend of Vietnam’s Heroes 
 61537	The Charitable Pestmaster; Or, The Cure of the Plague	Thomas Sherwood		h	
 64734	The Cause and Cure of the Cattle Plague: A Plain Sermon	James Galloway Cowan		r	
 39782	Brownies and Bogles	Louise Imogen Guiney		fv	
+16259	The Surprising Adventures of the Magical Monarch of Mo and His People	L. Frank Baum		cux	3
+64302	Mo-Sanshon!	Bryce Walton		!x	
+33450	Journal of a trip to California: across the continent from Weston, Mo., to Weber Creek, Cal., in the summer of…	Charles W. Smith		!bht	
 1055	'Twixt Land & Sea: Tales	Joseph Conrad		+y	
 49277	'Twixt Earth and Stars: Poems	Radclyffe Hall		+o	
 10403	'Twixt France and Spain; Or, A Spring in the Pyrenees	E. Ernest Bilbrough		t	

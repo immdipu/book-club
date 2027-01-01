@@ -208,6 +208,30 @@ lets-read/05b3ad59-591d-437a-b09e-63e28b1c6619	Spot and Spike	Let’s Read		+A		
 61403	Spiro Mounds: Prehistoric Gateway ... Present-Day Enigma	Don G. Wyckoff and D. E. Peterson		h	
 44911	Cruelle Énigme	Paul Bourget	fr		
 48515	Psycho Vox; or, The Emerson System of Voice Culture	Charles Wesley Emerson			3
+39460	Ο δεκαπενταετής πλοίαρχος	Jules Verne	el	a	
+40296	Ο Σάνσελλορ	Jules Verne	el	a	4
+42509	Ο Βελισάριος	Jean-François Marmontel	el	h	
+40329	Ο Γερμανικός Φιλελληνισμός	Paulos Karolides	el	+h	
+39600	Ελληνική Εποποιία, Ο Εωσφόρος: [Ιωάννης Τσιμισκής]	Ch. Papantoniou	el	+h	
+37721	Ο Γάμος του Κρεντσίνσκη, Κωμωδία εις τρεις πράξεις - Πανδρολογήματα, Κωμωδία εις δύο πράξεις	A. Sukhovo-Kobylin and Nikolai Vasilevich Gogol	el	du	
+35280	Ο Αγαθούλης	Voltaire	el	u	
+31631	Ο αρχαιολόγος	Andreas Karkavitsas	el		
+39085	Ο Ψυχάρης και το έργο του	Kostas Phlores	el	+bh	
+32305	Σαικσπήρου Δράματα, Ο Βασιλιάς Ληρ	William Shakespeare	el	d	
+35978	Ο Πεντάρφανος	Alexandros Papadiamantes	el	+	
+33442	Ο Αρχοντοχωριάτης	Molière	el	d	
+34133	Ποίος ήτον ο φονεύς του αδελφού μου	G. M. Vizyenos	el		
+33396	Ο Βίος του Χριστού	F. W. Farrar	el	+hr	
+36095	Ο Αυτοκράτωρ Ηράκλειος	Paulos Karolides	el	hz	
+31438	Ο Βασιλιάς Ανήλιαγος	Ioannes Polemes	el	d	
+31401	Ο Άγιος Δημήτριος: Μυστήριον εις πράξεις 3	Platon Rodokanakes	el	dfhrv	
+36944	Ο κατά φαντασίαν ασθενής	Molière	el	du	
+36096	Ο Αυτοκράτωρ Ιουστινιανός	Paulos Karolides	el	+h	
+28779	Ο Γήταυρος	Rigas Golfis	el	!d	
+34336	Ο Πατούχας	Ioannes Kondylakes	el		
+32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c	
+33351	Ο Γεροστάθης; ή Αναμνήσεις της παιδικής μου ηλικίας	Leon Melas	el	+	
+31443	Ο Σινάνης: Κωμωδία εις πέντε πράξεις	D. K. Vyzantios	el	du	
 41616	Reminiscences of a Private	Frank M. Mixson		bhz	
 19261	Bronchoscopy and Esophagoscopy	Chevalier Jackson		!	
 67820	Arthur Machen: Weaver of Fantasy	William F. Gekle		bfv	

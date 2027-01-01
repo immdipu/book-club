@@ -157,8 +157,16 @@
 45799	The Golden Book of the Dutch Navigators	Hendrik Willem Van Loon		ah	5
 74798	Tolerance	Hendrik Willem Van Loon		hq	
 9991	Ancient Man: The Beginning of Civilizations	Hendrik Willem Van Loon		h	
+13748	Have faith in Massachusetts; 2d ed.	Calvin Coolidge		h	
+10632	The Healthy Life Cook Book, 2d ed.	Florence Daniel		+k	
 44396	Child Labor in City Streets	Edward Nicholas Clopper		h	
 60934	A Belle of the Fifties	Virginia Clay-Clopton		bh	2
+41194	The Speeches (In Full) of the Rt. Hon. W. E. Gladstone, M.P., and William O'Brien, M.P., on Home Rule…	W. E. Gladstone and William O'Brien		h	
+7775	Memoirs of the Life of the Rt. Hon. Richard Brinsley Sheridan — Volume 02	Thomas Moore		bh	
+6741	Memoirs of the Life of the Rt. Hon. Richard Brinsley Sheridan — Volume 01	Thomas Moore		bh	
+44539	The Rt. Hon. John Bright M.P.			hju	12
+7382	The Life of the Rt. Hon. Sir Charles W. Dilke, Volume 1	Stephen Lucius Gwynn		bh	
+8540	The Life of the Rt. Hon. Sir Charles W. Dilke, Volume 2	Stephen Lucius Gwynn		bh	
 46103	Germany's Vanishing Colonies	Gordon Le Sueur		h	
 72843	Carrying out the city plan: The practical application of American law in the execution of city plans	Flavel Shurtleff		!j	
 61481	Silence is—Deadly	Bertrand Shurtleff		!ax	

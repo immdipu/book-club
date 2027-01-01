@@ -90,6 +90,48 @@
 18712	Levels of Living	Henry Frederick Cope		qr	
 74835	The last buccaneer: or, The trustees of Mrs A.	L. Cope Cornford		ah	
 35255	The Systematic Status of Eumeces pluvialis Cope	Hobart M. Smith		!ns	
+34048	Op den Uitkijk, Jaargang 1909		nl	ht	13
+27397	De wonderstraal; gevolgd door Tien uren op jacht	Jules Verne	nl	al	6
+38946	Bib-li-op-e-gis-tic (Pertaining to the art of binding books.—Dibdin)	Trow's Printing and Bookbinding Company		hj	
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+21946	Op Eigen Wieken	Louisa May Alcott	nl		
+52542	De complete werken van Joost van Vondel. Op de Aankomste van de Koninginne van 't Zuiden te Hierusalem, [etc.]	Joost van den Vondel	nl	o	
+14666	Op Samoa	E. von Barfus	nl	h	
+17421	Emperor Quartet op.76 no.3., 2nd movement	Joseph Haydn		j	
+50363	Vijftien dagen te Londen, op het einde van 1815.	A.-J.-B. Defauconpret	nl	tu	
+24649	In het Oerwoud en bij de Kannibalen op de Nieuwe Hebriden (deel 1 van 2)	Felix Speiser	nl	t	3
+27659	Op het Balkan-schiereiland	Percy E. Henderson	nl	t	3
+33993	Onder de koppensnellers op Borneo	Jan Oost	nl	ah	
+18023	In het Oerwoud en bij de Kannibalen op de Nieuwe Hebriden	Felix Speiser	nl	t	3
+41503	De Slavernij: Vervolg en Sleutel op De Negerhut	Harriet Beecher Stowe	nl	h	
+16832	Ben-Hur: Een verhaal van den tijd van Jezus' omwandeling op aarde	Lew Wallace	nl	+h	
+41238	Op het onheilspad	James Oliver Curwood	nl	a	
+47064	Bekentenissen van een strandvonder: Het leven op mijn tropisch eiland	E. J. Banfield	nl	bnt	
+76819	Zonder geweer op jacht	William J. Long	nl	!n	4
+13705	Op reis en thuis: Novellen en schetsen	Justus van Maurik	nl	y	
+43704	Janmaat in de Oost; of, Vestiging van het Nederlandsch gezag op Celebes	Pieter Louwerse	nl	+ah	
+69748	Lord Lister No. 0461: De moord op John Cormick	Kurt Matull and others	nl	!e	
+11884	Aenmerkinge op de Missive van Parnas		nl	hq	
+69455	Lord Lister No. 0378: De Aanslag op de Londensche Beurs	Kurt Matull and others	nl	!e	
+20875	Een goudzoeker op Madagascar	S. Lagrange	nl	ah	
+19054	Alleen op de Wereld	Hector Malot	nl	c	
+12637	Joris Komijn op de Tentoonstelling	Justus van Maurik	nl	tu	4
+75574	Van het toovervischje: Een oud sprookje op nieuw verteld en berijmd	Lambertus Cornelis Steenhuizen	nl	+cfv	4
+25257	Op den Tarn	M. Mendell	nl	t	
+27961	Op Martinique en Sint-Vincent, de veelgeteisterde eilanden	Gerrit Verschuur	nl	hst	
+75752	Hoe Piggelmee groot werd: Oorspronkelijk sprookje vervolg op het toovervischje	Lambertus Cornelis Steenhuizen	nl	+cfov	6
+31606	Twelve Preludes for the Pianoforte Op. 25: I. Prelude in F Major	N. Louise Wright		j	
+36381	Op de Levensreis	J. A. Cramer and others	nl	+r	
+70395	De zwervers op de grenzen: Naar de achtste Fransche uitgave	Gustave Aimard	nl	ah	
+16045	Op de jacht in Mozambique	Guillaume Vasse	nl	ant	
+43388	Een Vluchtige Blik op het oude en hedendaagsche Vianen	W. J. Van Harn	nl	h	
+16061	Op de olifantenjacht in Oeganda	Langsdorff	nl	aht	
+72114	Op die delwerye: Vyf sketse uit die lewe	P. I. Hoogenhout	af	+!	
+14043	Een kijkje op de Tentoonstelling te Milaan	Ph. J. Ketner	nl	hjt	
+65164	Op Hoop van Zegen: Spel van de Zee in 4 Bedrijven	Herman Heijermans	nl	+d	
+36982	Het voedsel der Goden en hoe het op Aarde kwam	H. G. Wells	nl	x	
+19545	Op de Faröer	Anna Seé	nl	t	
+77495	Fryslân en de wrâld: Rede, sa likernôch hâlden op 'e Mienskipsgearkomste fen 29 Jan. 1916	Douwe Kalma	fy		
 33743	The History and Antiquities of the Doric Race, Vol. 1 of 2	Karl Otfried Müller		fhv	2
 34010	The History and Antiquities of the Doric Race, Vol. 2 of 2	Karl Otfried Müller		h	2
 52183	Unser täglich Gift: Gedichte	Otfried Krzyzanowski	de	+o	

@@ -162,6 +162,55 @@
 77357	Testing	Sam Merwin		!	
 77191	The movie boys under Uncle Sam: or, Taking pictures for the army	Victor Appleton			
 78138	Pink grass planet	Sam Merwin		!	
+4152	Diary of Samuel Pepys — Volume 32: December 1664	Samuel Pepys		bh	
+58767	The Preacher's Complete Homiletic Commentary on the Books of the Bible, Volume 13 (of 32)	W. Harris		r	
+42458	The Philippine Islands, 1493-1898: Volume 32, 1640	Diego Aduarte		h	
+53227	The American Missionary — Volume 32, No. 06, June, 1878			hr	
+58062	The Preacher's Complete Homiletic Commentary on the Books of the Bible, Volume 15 (of 32)	Robert Aitkin Bertram and Alfred Tucker		r	
+53188	The American Missionary — Volume 32, No. 05, May, 1878			hr	
+53376	The American Missionary — Volume 32, No. 09, September, 1878			hr	
+53340	The American Missionary — Volume 32, No. 08, August, 1878			h	
+59743	The works of the Rev. John Wesley, Vol. 01 (of 32)	John Wesley		r	
+53058	The American Missionary — Volume 32, No. 01, January, 1878			hr	
+73617	The works of the Rev. John Wesley, Vol. 11 (of 32)	John Wesley		br	
+53065	The American Missionary — Volume 32, No. 02, February, 1878			hr	
+42952	Masters in Art, Part 32, v. 3, August, 1902: Giotto			j	5
+68320	The works of the Rev. John Wesley, Vol. 04 (of 32)	John Wesley		r	
+73419	The works of the Rev. John Wesley, Vol. 09 (of 32)	John Wesley		r	
+5935	The History of Don Quixote, Volume 2, Part 32	Miguel de Cervantes Saavedra			
+73261	The works of the Rev. John Wesley, Vol. 07 (of 32)	John Wesley		r	
+53709	The American Missionary — Volume 32, No. 03, March, 1878			hr	
+54792	The American Missionary — Volume 32, No. 12, December, 1878			hr	
+63452	The works of the Rev. John Wesley, Vol. 02 (of 32)	John Wesley		r	
+53078	The American Missionary — Volume 32, No. 04, April 1878			hr	
+73353	The works of the Rev. John Wesley, Vol. 08 (of 32)	John Wesley		r	
+71946	The works of the Rev. John Wesley, Vol. 06 (of 32)	John Wesley		r	
+53242	The American Missionary — Volume 32, No. 07, July 1878			hr	
+62148	The Preacher's Complete Homiletic Commentary of the Books of the Bible: Volume 29 (of 32)	George Barlow		r	
+53377	The American Missionary — Volume 32, No. 10, October, 1878			hr	
+53547	The American Missionary — Volume 32, No. 11, November, 1878			hr	
+73797	The works of the Rev. John Wesley, Vol. 13 (of 32)	John Wesley		br	
+49905	The Mentor: Historic Spots of America, Vol. 1, Num. 32, Serial No. 32	Robert McNutt McElroy		!h	
+63909	The works of the Rev. John Wesley, Vol. 03 (of 32)	John Wesley		r	
+73519	The works of the Rev. John Wesley, Vol. 10 (of 32)	John Wesley		r	
+73833	The works of the Rev. John Wesley, Vol. 14 (of 32)	John Wesley		r	
+73657	The works of the Rev. John Wesley, Vol. 12 (of 32)	John Wesley		br	
+22781	32 Caliber	Donald McGibeny		+e	
+9486	The Atlantic Monthly, Volume 05, No. 32, June, 1860			hi	
+68742	The works of the Rev. John Wesley, Vol. 05 (of 32)	John Wesley		r	
+24203	Lippincott's Magazine of Popular Literature and Science, Vol. 12, No. 32, November, 1873				
+8032	The Bible, King James version, Book 32: Jonah			+frv	
+77550	The works of the Rev. John Wesley, Vol. 15 (of 32)	John Wesley			
+15650	The Great Round World and What Is Going On In It, Vol. 1, No. 32, June 17, 1897			ch	
+4834	The Rise of the Dutch Republic — Volume 32: 1582-84	John Lothrop Motley		hz	
+54748	The Irish Penny Journal, Vol. 1 No. 32, February 6, 1841				
+15996	Notes and Queries, Number 32, June 8, 1850			fhv	
+10104	Punchinello, Volume 2, No. 32, November 5, 1870			du	
+8332	The Bible, Douay-Rheims, Book 32: Daniel			+frv	
+73747	Mustapartainen mies herättää pahennusta: 32 juttua	Väinö Albert Nuorteva	fi	!uy	
+66007	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 32, Vol. I, August 9, 1884				
+78827	Captain Billy's Whiz Bang, Vol. 3, No. 32, April, 1922: America's Magazine of Wit, Humor and Filosophy				
+77142	Monthly supplement of the penny magazine of the Society for the Diffusion of Useful Knowledge, issue 32…				5
 287	Remember the Alamo	Amelia E. Barr		+hz	
 15767	The Texan Scouts: A Story of the Alamo and Goliad	Joseph A. Altsheler		+ahz	
 40471	Alamo Ranch: A Story of New Mexico	Sarah Warner Brooks			
@@ -199,6 +248,7 @@
 17218	The Black Cat: A Play in Three Acts	John Todhunter		+d	
 34085	Shelley and the Marriage Question	John Todhunter		q	
 67329	Charles Robert Maturin: His Life and Works	Niilo Idman		!b	
+70178	Ri-Ra-Rutsch: Alte und neue Kinderreime		de	+co	
 68140	Nick Carter Stories No. 154, August 21, 1915: The mask of death; or, Nick Carter's curious case.	Nicholas Carter and Bertram Lebhar		+e	
 68474	Nick Carter Stories No. 157, September 11, 1915: A human counterfeit; or, Nick Carter and the crook's double.	Nicholas Carter and Bertram Lebhar		+e	
 68108	Nick Carter Stories No. 155, August 28, 1915: The Gordon Elopement; or, Nick Carter's Three of a Kind.	Nicholas Carter and Bertram Lebhar		+e	

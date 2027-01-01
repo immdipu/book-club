@@ -705,6 +705,7 @@ lets-read/f5bfc9a7-53a4-4b15-b749-50049fea95ca	Iagia Takes the Lead	Let’s Read
 78837	Lo ferrer de tall: Drama en tres actes i en vers	Frederic Soler i Hubert	ca		
 78636	Roma nella cultura moderna: Discorso tenuto in Campidoglio ... il 21 aprile 1910, commemorando il municipio…	Guglielmo Ferrero	it		
 78279	¡Africa!: Comedia en tres actes y en prosa	A. Ferrer i Codina	ca		
+2090	Peach Blossom Shangri-la: Tao Hua Yuan Ji	Qian Tao		fv	
 16775	Biographies of distinguished scientific men. First series	F. Arago		bhs	
 33113	The Divorce of Catherine of Aragon	James Anthony Froude		h	
 55637	Les aventures de Télémaque	Aragon	fr	+!fv	

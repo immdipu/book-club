@@ -40,6 +40,7 @@
 67794	A csehek Magyarországban (2. kötet): Korrajz első Mátyás király idejéből	Miklós Jósika	hu	hz	
 59159	Josiah's Secret: A Play	Marietta Holley		du	
 59100	Josiah's Alarm, and Abel Perry's Funeral	Marietta Holley		+u	
+54528	La 628-E8	Octave Mirbeau	fr	+t	
 18567	Tintinnalogia: or, The art of ringing : Wherein is laid down plain and easie rules for ringing all sorts of…	Richard Duckworth and Fabian Stedman		j	
 42528	Tintoretto	S. L. Bensusan		!bj	
 24197	The Tinted Venus: A Farcical Romance	F. Anstey		+lu	

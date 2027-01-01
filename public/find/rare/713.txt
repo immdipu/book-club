@@ -348,6 +348,8 @@ lets-read/29ca7ce9-3180-4547-acd4-29425e201a3d	Little Chick and Little Duck	Let�
 59673	The Life or Legend of Gaudama, the Buddha of the Burmese (Volume II)	Paul Ambroise Bigandet		hr	
 37261	The Bigamist	F. E. Mills Young		+	
 47083	Chambers's Journal of Popular Literature, Science, and Art, No. 694			h	
+34800	Sais-tu? Oui.--Retiens. Non.--Apprends.	Victor Juhlin	fr	co	
+68557	You no longer count (Tu n'es plus rien!)	René Boylesve		h	
 67490	The old frontier: Te Awamutu, the story of the Waipa Valley	James Cowan		h	5
 45161	Aavoilla ulapoilla	Jack London	fi	ac	
 42510	Ιστορία της Αλώσεως του Βυζαντίου υπό των Φράγκων και της αυτόθι εξουσίας αυτών	Epameinondas I. Stamatiades	el	+hz	

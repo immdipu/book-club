@@ -120,6 +120,26 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 44453	Chroniques de J. Froissart, tome 01/13, 1re partie: 1307-1340 (Depuis l'avénement d'Édouard II jusqu'au siége…	Jean Froissart	fr	h	
 18873	Contes et légendes. 1re Partie	H. A. Guerber		+cfv	
 22760	Henri IV (1re partie)	William Shakespeare	fr	+dh	
+25633	Blackwood's Edinburgh Magazine - Volume 62, No. 384, October 1847				
+27611	Blackwood's Edinburgh Magazine, Volume 62, Number 361, November, 1845.			a	
+40062	Blackwood's Edinburgh Magazine—Volume 62, No. 386, December, 1847				
+27020	Blackwood's Edinburgh Magazine, Volume 62, No. 382, August 1847			h	
+48147	Bennie Ben Cree: Being the Story of His Adventure to Southward in the Year '62			+ah	
+4186	Diary of Samuel Pepys — Volume 62: February 1667-68	Samuel Pepys		bh	
+26433	Blackwood's Edinburgh Magazine, Volume 62, Number 385. November, 1847.			ht	
+11159	The Atlantic Monthly, Volume 10, No. 62, December, 1862				
+4133	Diary of Samuel Pepys — Volume 15: March/April 1661-62	Samuel Pepys		+bh	
+4132	Diary of Samuel Pepys — Volume 14: January/February 1661-62	Samuel Pepys		bh	
+37779	Punch, or the London Charivari, Volume 62, January 6, 1872			u	4
+38786	Punch, or the London Charivari, Vol. 62, Feb 3, 1872			u	5
+38040	Punch, or the London Charivari, Vol. 62, Jan 27, 1872			hu	3
+38261	Punch, or the London Charivari, Vol. 62, Jan 13, 1872			u	2
+8062	The Bible, King James version, Book 62: 1 John			+r	
+33199	Blackwood's Edinburgh Magazine, Volume 62, No. 383, September 1847			u	
+4807	The Rise of the Dutch Republic — Volume 07: 1561-62	John Lothrop Motley		h	
+15638	Notes and Queries, Number 62, January 4, 1851			h	
+37639	Punch, or The London Charivari, Vol. 62, January 20, 1872			u	
+8362	The Bible, Douay-Rheims, Book 62: 2 Timothy			r	
 15707	Zoonomia; Or, the Laws of Organic Life, Vol. I	Erasmus Darwin		s	
 48554	De zoon van Kazan	James Oliver Curwood	nl	+a	
 10971	De Zoon van Dik Trom	Cornelis Johannes Kieviet	nl	+cu	

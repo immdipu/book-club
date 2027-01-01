@@ -257,6 +257,12 @@ lets-read/e211c8bf-9d9e-4170-b376-a59e81a1eef0	Snail Speeds Up!	Let’s Read		+A
 14896	The Diamond Master	Jacques Futrelle		e	
 37146	The Leak	Jacques Futrelle		e	
 23302	A flower book	Eden Coybee		+cx	
+42031	Διονυσίου Σολωμού - Άπαντα τα Ευρισκόμενα	Dionysios Solomos	el	+bo	
+40098	Τα ανέκδοτα του Βασιλέως Γεωργίου Α		el	bh	
+32179	Η βοσκοπούλα με τα μαργαριτάρια και άλλες μικρές ιστορίες	Paulos Nirvanas	el	ly	
+33354	Η χολεριασμένη: Τα μετά θάνατον	Alexandros Papadiamantes	el	y	
+32660	Τα Γεωργικά	Virgil	el	+o	
+34132	Όταν σπάση τα δεσμά του: Δράμα σε μέρη τρία	Paulos Nirvanas	el	d	
 39140	A Racial Study of the Fijians	Norman E. Gabel		!	
 43891	Du deutsches Kind! Eine Gabe für unsere Jugend		de	cy	2
 44533	Blackwood's Edinburgh Magazine, Volume 64, No. 393, July 1848			h	

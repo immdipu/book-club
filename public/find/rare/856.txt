@@ -322,6 +322,8 @@ lets-read/81ebcc3b-eb6b-488c-84b3-521b7cfa8c3f	Hippo's Muddy Mud	Let’s Read		+
 11293	Jan van Huysums Blomsterstykke: En Buket	Henrik Arnold Wergeland	no	jo	
 5565	Barbara Blomberg — Volume 05	Georg Ebers		h	
 61922	On the Lady Chapel in Chester Cathedral	George Becher Blomfield		hjr	
+74303	The Baz-nama-yi Nasiri: A Persian treatise on falconry	Prince Taymur Mirza			6
+57556	Doctor Rabbit and Ki-Yi Coyote	Thomas C. Hinkle		+ac	
 55123	Perkins, the Fakeer: A Travesty on Reincarnation	Edward S. Van Zile		u	
 66368	That Marvel—The Movie	Edward S. Van Zile		dh	
 66503	With Sword and Crucifix	Edward S. Van Zile		ah	

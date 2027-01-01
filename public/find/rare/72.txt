@@ -408,13 +408,11 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 59895	The Four Stragglers	Frank L. Packard		+a	
 30746	The Last Straw	William J. Smith		+e	
 7693	A Strange Story — Volume 02	Edward Bulwer Lytton Lytton			
-7699	A Strange Story — Volume 08	Edward Bulwer Lytton Lytton		qx	
 7696	A Strange Story — Volume 05	Edward Bulwer Lytton Lytton		ex	
 36094	Our Boys, and Other Poems	Alan L. Strang		+o	
 7697	A Strange Story — Volume 06	Edward Bulwer Lytton Lytton		lx	
 66311	Lord Lister No. 0002: De straf van den juweelenvervalscher	Kurt Matull and Theo von Blankensee	nl	e	
 31297	Van strak gespannen snaren	R. J. W. Rudolph	nl	br	
-7698	A Strange Story — Volume 07	Edward Bulwer Lytton Lytton			
 57809	Das deutsche Wunder: Roman	Rudolph Stratz	de	h	
 77848	Defending his flag: or, A boy in blue and a boy in grey	Edward Stratemeyer		z	2
 70355	Rupertsweiler Leut	Harriet Straub	de	+	

@@ -571,6 +571,17 @@
 22570	Wo Gritlis Kinder hingekommen sind	Johanna Spyri	de	c	2
 72158	History of anthropology	Alfred C. Haddon and A. Hingston Quiggin		!h	3
 18664	The Hills of Hingham	Dallas Lore Sharp		n	
+49333	Coplas por la muerte de su padre	Jorge Manrique	es	o	
+45250	Los Indios, su Historia y su Civilización	Antonio Batres Jáuregui	es	h	
+41842	El aceite de olivas: su extracción, clarificación, depuración, conservación y envases para su exportación…	Alessandro Bizzarri	es	is	
+74087	Obras selectas de la celebre monja de Mejico, sor Juana Ines de la Cruz: precedidas de su biografia y juicio…	Sister Juana Inés de la Cruz	es	bo	
+17341	Su único hijo	Leopoldo Alas	es		
+49847	The Pilgrim of Castile; or, El Pelegrino in Su Patria	Lope de Vega		ahl	
+33275	El cocinero de su majestad: Memorias del tiempo de Felipe III	Manuel Fernández y González	es	h	2
+15334	Mindanao: Su Historia y Geografía	José Nieto Aguilar	es	h	
+52808	Vida de Don Duarte de Meneses, tercero Conde de Viana, y sucessos notables de Portugal en su tiempo	Agostinho Manuel de Vasconcelos	pt	bhz	
+65988	Ausías March y su época	Joaquín Rubió y Ors	es	bh	
+76908	Sul libro degli ultimi casi di Romagna e sulle speranze d'Italia fondate su Carlo Alberto: Parole a Massimo…		it	h	
 6824	Mary Anerley: A Yorkshire Tale	R. D. Blackmore		h	
 69513	The aneroid barometer: its construction and use	George W. Plympton			
 53834	James Oliver Curwood, Disciple of the Wilds	Hobart Donald Swiggett		b	3
@@ -586,6 +597,8 @@
 78775	La campaña del Maestrazgo	Benito Pérez Galdós	es		
 46885	Chambers's Journal of Popular Literature, Science, and Art, No. 684			h	
 30644	Notes and Queries, Number 233, April 15, 1854			fhv	
+42511	Οι χαιρετισμοί της Ηλιογέννητης	Kostes Palamas	el	+fov	
+40123	Οι ευτράπελες ιστορίες του, Νασρ-εν-ντιν Χότζα		el	fuvy	
 58602	A Treatise on Fractures, Luxations, and Other Affections of the Bones	P.-J. Desault			
 44869	Kovina aikoina: Kertomus Suomen viimeisten nälkävuosien ajoilta	Karl August Tavaststjerna	fi	h	
 53365	Nälkä	Knut Hamsun	fi		

@@ -5,19 +5,15 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 69262	History for ready reference, Volume 4, Nicæa to Tunis	J. N. Larned		h	6
 16751	McGuffey's Sixth Eclectic Reader	William Holmes McGuffey			
 22627	German Science Reader	Charles Frederick Kroeh	de	ms	
-301	The Ballad of Reading Gaol	Oscar Wilde		+o	
 16578	The Kipling Reader	Rudyard Kipling		+aoy	
 19721	The Literary World Seventh Reader			!cfov	
 26935	Conservation Reader	Harold W. Fairbanks		cn	5
 53456	Young Readers Science Fiction Stories	Richard M. Elam		+!cxy	
 15040	McGuffey's Fifth Eclectic Reader	William Holmes McGuffey		c	
-47013	The Book-lover: A Guide to the Best Reading	James Baldwin			
 7841	A primary reader: old-time stories, fairy tales and myths retold by children	E. Louise Smythe		+cfv	3
 15170	The Child's World: Third Reader	Hetty Sibyl Browne and others		+!cfov	23
 1490	The New McGuffey Fourth Reader			c	
 73639	History for ready reference, Volume 7: Recent history (1901 to 1910)	J. N. Larned		h	2
-19342	Complete Hypnotism, Mesmerism, Mind-Reading and Spiritualism	A. Alpheus		hp	
-41358	Practical Mind-Reading	William Walker Atkinson		p	
 15659	The Beacon Second Reader	James H. Fassett		+cfv	3
 7425	The Louisa Alcott Reader: a Supplementary Reader for the Fourth Year of School	Louisa May Alcott		+cy	
 34520	Bible Readings for the Home Circle			r	25
@@ -29,9 +25,7 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 1366	The Cloister and the Hearth	Charles Reade		+hl	
 46400	Revolutionary Reader: Reminiscences and Indian Legends	Sophie Lee Foster		fhv	2
 3067	Hard Cash	Charles Reade			
-22256	Sparkling Gems of Race Knowledge Worth Reading			h	4
 22608	A Book for All Readers	Ainsworth Rand Spofford			25
-50336	A Gothic Grammar, with selections for reading and a glossary	Wilhelm Braune		+w	
 15577	A History of the McGuffey Readers	Henry Hobart Vail		h	
 7895	A Terrible Temptation: A Story of To-Day	Charles Reade		+l	
 24072	First Italian Readings		it		
@@ -40,10 +34,8 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 10811	De La Salle Fifth Reader	Christian Brothers		co	3
 21332	Charles Dickens as a Reader	Charles Kent		b	
 40369	The Silent Readers: Sixth Reader	William Dodge Lewis and others		!c	
-14403	1001 Questions and Answers on Orthography and Reading	B. A. Hathaway			
 25967	Rufus and Rose; Or, The Fortunes of Rough and Ready	Horatio Alger		+c	
 54216	The Mary Frances first aid book: with ready reference list of ordinary accidents and illnesses, and approved…	Jane Eayre Fryer		c	5
-71774	Children's books and reading	Montrose Jonas Moses		ch	
 68302	History for ready reference, Volume 3, Greece to Nibelungen	J. N. Larned		h	4
 6685	Story Hour Readers — Book Three	Ida Coe and Alice Christie Dillon		+cfvy	
 9106	The Elson Readers, Book 5	William H. Elson and Christine M. Keck		c	
@@ -52,31 +44,23 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 31045	Frondes Agrestes: Readings in 'Modern Painters'	John Ruskin		jq	
 66861	History for ready reference, Volume 2, El Dorado to Greaves	J. N. Larned		h	6
 61852	Kittens and Cats: A First Reader	Eulalie Osgood Grover		+!c	3
-51000	School Reading By Grades: Fifth Year	James Baldwin		c	9
 65323	A First Reader	Frank E. Spaulding and Catherine T. Bryce		+!c	11
 4607	Love Me Little, Love Me Long	Charles Reade		+l	
 55562	Frank Reade, Jr.'s Search for the Silver Whale	Luis Senarens		+ax	
-16579	On The Art of Reading	Arthur Quiller-Couch			
 9078	Sanders' Union Fourth Reader	Charles W. Sanders		+	
-75935	Golden treasury of famous books: A guide to good reading for boys and girls, and for the enjoyment of those…	Marjory MacMurchy Willison		c	
 13853	New National First Reader	Charles J. Barnes and others		c	3
 3671	Christie Johnstone: A Novel	Charles Reade			
 4606	It Is Never Too Late to Mend	Charles Reade		+	
-11921	The Illustrated London Reading Book			c	6
 31456	The Upward Path: A Reader For Colored Children			coy	
 55142	Rough and Ready; Or, Life Among the New York Newsboys	Horatio Alger		+c	
-56914	The Book of Elves and Fairies for Story-Telling and Reading Aloud and for the Children's Own Reading	Frances Jenkins Olcott		+!cfvy	
-76079	A child's guide to reading	John Albert Macy			3
 19923	The Ontario Readers: The High School Reader, 1886	Ontario. Department of Education			
 46158	Tea and Tea Drinking	Arthur Reade		hk	
 76756	The Orkney book: Readings for young Orcadians			cfhv	8
 38873	The Gentle Reader	Samuel McChord Crothers			
 49638	Frank Reade and His Steam Horse	Luis Senarens		ax	
-55585	Manual of Style Governing Composition and Proof Reading in the Government Printing Office	United States. Government Printing Office			
 71897	History for ready reference, Volume 6: Recent history - 1894-5 to 1901 A-Z	J. N. Larned		h	8
 8997	Ritchie's Fabulae Faciles: A First Latin Reader	Francis Ritchie		cfv	
 2497	Put Yourself in His Place	Charles Reade		+	
-1042	A Reading of Life, with Other Poems	George Meredith		o	
 3702	Foul Play	Charles Reade and Dion Boucicault		+l	
 51975	Fourth Reader: The Alexandra Readers	W. A. McIntyre and others		co	11
 16936	Parker's Second Reader	Richard Green Parker		c	2
@@ -84,21 +68,16 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 49283	Edgar the Ready: A Tale of the Third Edward's Reign	W. P. Shervill		ah	
 1489	The New McGuffey First Reader	William Holmes McGuffey		c	
 15005	Readings in the History of Education: Mediaeval Universities	Arthur O. Norton		!h	
-39431	Young Folks' Bible in Words of Easy Reading	Josephine Pollard		+cr	11
 41243	Brooks's Readers: First Year	Stratton D. Brooks		+cy	
-75865	Mind reading: How to read people's thoughts	W. E. Skinner		+u	
 15369	Old Scores and New Readings: Discussions on Music & Certain Musicians	John F. Runciman		j	
 52493	Susan Gets Ready for Church: A Monologue	Edna I. MacKenzie		du	
 71188	Rules for compositors and readers at the University Press, Oxford	Oxford University Press			
-39154	Special Method in the Reading of Complete English Classics	Charles A. McMurry			
 2301	A Simpleton	Charles Reade		+l	
 18561	The Ontario Readers: Third Book	Ontario. Department of Education		coy	3
-39466	Reading the Weather	T. Morris Longstreth		!s	
 55557	Ready About; or, Sailing the Boat	Oliver Optic		ac	
 3669	A Woman-Hater	Charles Reade		+	
 73524	The butterfly guide: A pocket manual for the ready identification of the commoner species found in the United…	W. J. Holland		n	24
 24798	America First: Patriotic Readings			h	
-72479	Hand-book of punctuation: with instructions for capitalization, letter-writing, and proof-reading	William Johnson Cocker			
 36775	Humorous Readings and Recitations, in Prose and Verse			ouy	
 56198	The Abandoned Country; or, Frank Reade, Jr., Exploring a New Continent.	Luis Senarens		+ax	
 1412	Masterman Ready	Frederick Marryat		+a	
@@ -110,7 +89,6 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 49339	Graded Literature Readers: Fourth Book			bcoy	6
 52968	Readings from Modern Mexican Authors				6
 54648	Frank Reade Jr. and His Engine of the Clouds	Luis Senarens		+ax	
-8896	Outlines of Universal History, Designed as a Text-book and for Private Reading	George Park Fisher		h	
 53732	Standard Catholic Readers by Grades: Fifth Year			cor	
 27733	Through Siberia and Manchuria By Rail	Oliver George Ready		t	
 52044	The Wide Awake Third Reader			+!c	4
@@ -133,40 +111,29 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 34666	Original Penny Readings: A Series of Short Sketches	George Manville Fenn		y	
 71462	Nature readers: Sea-side and way-side. No. 1	Julia McNair Wright		cn	7
 68545	A second reader	Frank E. Spaulding and Catherine T. Bryce		+!c	5
-54005	Books Worth Reading	Greening & Co. Ltd.			
 3670	Peg Woffington	Charles Reade		+d	
 54654	The Sunken Isthmus; or, Frank Reade, Jr., in the Yucatan Channel.	Luis Senarens		+ax	
 18701	Choice Readings for the Home Circle			cr	4
 2472	White Lies	Charles Reade		+hl	
 43826	The Story of the Hills: A Book About Mountains for General Readers.	H. N. Hutchinson		s	
-61726	Through Afro-America: An English Reading of the Race Problem	William Archer		h	
 67302	The Summers readers: first reader	Maud Summers		+co	7
-10131	Required Poems for Reading and Memorizing			+co	
-10294	Verse and Prose for Beginners in Reading			+co	
 28765	Rafael in Italy: A geographical reader	Etta Blaisdell McDonald and Julia Dalrymple		!ct	
-26312	The Lost Art of Reading	Gerald Stanley Lee			
 40774	Brooks's Readers, Third Year	Stratton D. Brooks		+co	4
 43201	Multiplied Blessings: Eighteen Short Readings	Edward Hoare		r	
 53932	Frank Reade, Jr., and his new steam man; or, the young inventor's trip to the far west	Luis Senarens		+ax	
 70343	History for ready reference, Volume 5, Tunnage to Zyp and Supplement	J. N. Larned		h	10
 70598	A Pet Reader	Edith Wilhelmina Lawson		+cy	5
-11230	Macmillan's Reading Books. Book V			co	
 72044	Nature readers: Sea-side and way-side. No. 3	Julia McNair Wright		+cn	7
 56058	Lost in the Atlantic Valley; Or, Frank Reade, Jr., and His Wonder, the "Dart"	Luis Senarens		+ax	
 71466	Queer questions and ready replies: A collection of four hundred questions in history, geography, biography…	Samuel Grant Oliphant			
-41804	A Legend of Reading Abbey	Charles MacFarlane		h	
-74444	The philosophy of Jake Haiden (late Jacob K. Huff): selected from the columns of the Reading Times, Reading…	Jacob K. Huff		!bq	
 51707	The Ontario Readers: Third Reader	Ontario. Department of Education		co	
 55374	Frank Reade, Jr., Fighting the Terror of the Coast	Luis Senarens		+ax	
 72508	Nature readers: Sea-side and way-side. No. 4	Julia McNair Wright		cs	8
 68453	The Summers readers: primer	Maud Summers		+c	3
 71843	Nature readers: Seaside and wayside No. 2	Julia McNair Wright		+cn	11
 50366	Proof-reading: A series of essays for readers and their employers, and for authors and editors	F. Horace Teall			
-36864	School Reading by Grades: Sixth Year	James Baldwin		c	
-23577	Taking Tales: Instructive and Entertaining Reading	William Henry Giles Kingston		+acy	
 55556	The Transient Lake; or, Frank Reade, Jr.'s Adventures in a Mysterious Country	Luis Senarens		+ax	
 76814	Ghosts in the Great War, and true tales of haunted houses: Thrilling experience of "Daily News" readers			frvw	
-7167	The Guide to Reading — the Pocket University Volume XXIII			+!	
 74195	The fourth progressive reader: Carefully arranged for the use of schools			c	
 54629	Frank Reade, Jr., and His Electric Ice Ship; or, Driven Adrift in the Frozen Sky.	Luis Senarens		+ax	
 21118	Etheldreda the Ready: A School Story	George de Horne Vaizey		ch	
@@ -175,25 +142,17 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 34665	Christmas Penny Readings: Original Sketches for the Season	George Manville Fenn		y	
 29398	French Reader on the Cumulative Method	Adolphe Dreyspring	fr	+c	
 33786	Readings from Latin Verse; With Notes	Curtis C. Bushnell		o	
-33439	A Reading Book in Irish History	P. W. Joyce		cfhv	
 45302	My Pretty Scrap-Book: Picture Pages and Pleasant Stories for Little Readers	George Cupples		+c	
 38053	The Coo-ee Reciter: Humorous, Pathetic, Dramatic, Dialect, Recitations & Readings			+ou	
 12470	A Perilous Secret	Charles Reade		+e	
 54256	Frank Reade Jr.'s Air Wonder, The "Kite"; Or, A Six Weeks' Flight Over the Andes	Luis Senarens		+ax	
 51385	Masks and Faces; or, Before and Behind the Curtain: A Comedy in Two Acts	Tom Taylor and Charles Reade		+du	
-24704	On the Vice of Novel Reading.	Young Ewing Allison			
 57685	Griffith Gaunt; or, Jealousy	Charles Reade		+l	
-33923	Special Method in Primary Reading and Oral Work with Stories	Charles A. McMurry		c	
 71019	The Summers readers: second reader	Maud Summers		+cfovy	6
-68988	On reading in relation to literature	Lafcadio Hearn			
-39087	On the supply of printed books from the library to the reading room of the British Museum	Anthony Panizzi		h	
-35539	Is The Bible Worth Reading, and Other Essays	L. K. Washburn		qr	
 34044	Bee Hunting: A Book of Valuable Information for Bee Hunters	John Ready Lockard		n	
-58461	Reading: How to Teach It	Sarah Louise Arnold			
 73728	American ideas for English readers	James Russell Lowell			
 67870	Readers and Writers (1917-1921)	A. R. Orage			
 29080	Plain Words for Christ, Being a Series of Readings for Working Men	Reginald G. Dutton		+r	
-36184	Great Englishwomen: An Historical Reading Book for Schools	M. B. Synge		bch	
 79021	Mexico and Central America: a geographical reader	Harry Alverson Franck		!	24
 15747	Reading Made Easy for Foreigners - Third Reader	John Ludwig Hülshof		g	
 78966	A short history of medicine: introducing medical principles to students and non-medical readers	Charles Singer		!	24
@@ -201,7 +160,6 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 77537	Heart to heart: or, A race for love	Ida Reade Allen			
 78953	China: a geographical reader	Harry Alverson Franck		!	19
 76289	The breath of slander: or, Virtue triumphs	Ida Reade Allen		+l	
-61727	How to Teach Reading in the Public Schools	S. H. Clark			
 68067	Frank Reade, Jr., with his new steam horse in the great American desert	Luis Senarens		+aex	
 68349	Frank Reade, Jr., with his new steam man in Mexico	Luis Senarens		+ax	
 53888	The Marylebone Penny Readings and Their Critics	Henry Taylor		h	
@@ -209,7 +167,6 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 67802	Little Dog Ready: How He Lost Himself in the Big World	Mabel F. Stryker		+ac	8
 28443	The Readjustment	Will Irwin		+	
 66206	Frank Reade, Jr., With His New Steam Man in Central America	Luis Senarens		+ax	
-74700	My toughest trip	Robert William Reading		a	
 59134	The historians' history of the world in twenty-five volumes, volume 07: the history of the later Roman Empire			h	6
 2681	Ten Years Later	Alexandre Dumas		ah	
 48138	The Complete Works in Philosophy, Politics and Morals of the late Dr. Benjamin Franklin, Vol. 3 [of 3]	Benjamin Franklin		hq	
@@ -267,6 +224,7 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 18618	Stories of Later American History	Wilbur F. Gordy		bh	7
 33417	Later Poems	Bliss Carman		o	
 9781	A History of Rome During the Later Republic and Early Principate	A. H. J. Greenidge		h	
+74444	The philosophy of Jake Haiden (late Jacob K. Huff): selected from the columns of the Reading Times, Reading…	Jacob K. Huff		!bq	
 74418	Their island home: The later adventures of the Swiss family Robinson	Jules Verne		a	
 50753	Later Than You Think	Fritz Leiber		!xy	
 59783	Tutankhamen and the Discovery of His Tomb by the Late Earl of Carnarvon and Mr. Howard Carter	Grafton Elliot Smith		ac	3

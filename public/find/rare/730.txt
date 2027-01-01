@@ -279,6 +279,8 @@ lets-read/9f793272-35c5-4804-80aa-52e6e0d40433	The Wit of Brown Rabbit	Let’s R
 18805	Hindi Biro!... ó Ang Anting-Anting	José R. Francia	tl	fuv	
 18887	Si Rizal at ang mga Diwata: Zarzuelang Tagalog na may Dalawang Yugto	Jose N. Sevilla	tl	bd	
 25605	I misteri del processo Monti e Tognetti	Gaetano Sanvittore	it	h	
+41540	Mga Paquigpulong sa Iningles ug Binisaya	Gregorio de Santiago Vela			
+20820	Larawan: Mga Sugilanon ug Dinalídalí	Vincente Rama	ceb	y	
 71936	Pen and pencil sketches of Faröe and Iceland: With an appendix containing translations from the Icelandic and…	Andrew James Symington		ft	9
 2823	The Fitz-Boodle Papers	William Makepeace Thackeray		u	
 73599	Kurzgefaßte Symbolik der Freimaurerei.	Otto Henne am Rhyn	de	qr	
@@ -286,6 +288,18 @@ lets-read/9f793272-35c5-4804-80aa-52e6e0d40433	The Wit of Brown Rabbit	Let’s R
 44251	Kurze Aufsätze	Annette Kolb	de	!	
 60306	Kurzgefaßte Deutsche Stilistik	Otto Lyon	de		
 76937	Kurze Geschichte und Beschreibung der k.k. Pfarrkirche zum heiligen Carl Borromäus in Wien in der Vorstadt…		de	hjr	
+4192	Diary of Samuel Pepys — Volume 68: September/October 1668	Samuel Pepys		bh	
+4187	Diary of Samuel Pepys — Volume 63: March 1667-68	Samuel Pepys		bh	
+45686	Blackwood's Edinburgh Magazine, Vol. 68, No 422, December 1850				
+4186	Diary of Samuel Pepys — Volume 62: February 1667-68	Samuel Pepys		bh	
+44338	Blackwood's Edinburgh Magazine, Volume 68, No. 417, July, 1850			h	
+44618	Blackwood's Edinburgh Magazine, Vol. 68, No 420, October 1850			h	
+20082	Warrior Gap: A Story of the Sioux Outbreak of '68.	Charles King		ah	
+4185	Diary of Samuel Pepys — Volume 61: January 1667-68	Samuel Pepys		bh	
+22639	Notes and Queries, Number 68, February 15, 1851			h	
+35226	The Atlantic Monthly, Volume 11, No. 68, June, 1863				
+46659	Blackwood's Edinburgh Magazine, Volume 68, No. 421, November 1850				
+8368	The Bible, Douay-Rheims, Book 68: 2 Peter			r	
 40375	The London Venture	Michael Arlen		l	
 46217	The Romantic Lady	Michael Arlen		l	
 71913	The green hat	Michael Arlen		+l	

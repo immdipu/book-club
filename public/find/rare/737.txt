@@ -171,6 +171,168 @@
 58343	Hatsu: a story of Egypt	Laura Dayton Fessenden		h	
 77407	En Égypte: notes de voyage	Maurice Maeterlinck	fr		
 77578	Kansojen historia 1: Kansojen elämä ja sivistys : Vanha aika 1 : Egyptiläiset, assyrialaiset, babylonialaiset…	Carl Gustaf Grimberg	fi		
+22909	La Novela de un Joven Pobre	Octave Feuillet	es		
+64440	Dat Nie Testament vun unsen Herrn un Heiland Jesus Christus		de	+r	
+73486	Corazón: (diario de un niño)	Edmondo De Amicis	es	c	4
+25777	El idilio de un enfermo	Armando Palacio Valdés	es		
+27919	Abissinia: Giornale di un viaggio	Giuseppe Vigoni	it	t	2
+40299	Memorie di un vecchio carbonaro ravegnano	Primo Uccellini	it	bh	
+67939	El capital: Resumido y acompañado de un estudio sobre el Socialismo científico	Karl Marx and Gabriel Pierre Deville	es	i	
+17406	Un viaje de novios	Emilia Pardo Bazán	es		
+54231	La casserole: drame en un acte, en prose	Oscar Méténier	fr	+d	
+26812	Un coeur simple	Gustave Flaubert	fr	y	
+14329	Viajes de un Colombiano en Europa, primera serie	José María Samper	es	t	
+26404	La nariz de un notario	Edmond About	es	u	
+14688	Un hiver à Majorque	George Sand	fr	t	
+15208	Les mille et un fantômes	Alexandre Dumas	fr	fvwy	4
+38814	La novela de un novelista	Armando Palacio Valdés	es		
+53743	El misterio de un hombre pequeñito: novela	Eduardo Zamacois	es	!	
+55916	Tres novelas ejemplares y un prólogo	Miguel de Unamuno	es		
+42323	La guerra injusta; cartas de un español	Armando Palacio Valdés	es	h	
+17443	Un faccioso más y algunos frailes menos	Benito Pérez Galdós	es	h	3
+55448	La media noche: visión estelar de un momento de guerra	Ramón del Valle-Inclán	es	hz	
+62100	Un amour de Swann	Marcel Proust	fr	l	
+54228	El buey suelto... Cuadros edificantes de la vida de un solterón	José María de Pereda	es		
+77703	Recuerdos de un anciano	Antonio Alcalá Galiano	es		
+37914	Un été dans le Sahara	Eugène Fromentin	fr	t	
+72566	Il processo di Verre: Un capitolo di storia romana	Ettore Ciccotti	it	h	
+12993	Un bon petit diable	Sophie Ségur	fr	+c	
+19543	Memorias de un vigilante	José S. Alvarez	es	b	
+19496	Diario de un reconocimiento de la guardia y fortines	Félix de Azara	es	hz	
+47052	Un libro para las damas: Estudios acerca de la educación de la mujer	María del Pilar Sinués de Marco	es		
+63816	La vuelta al mundo de un novelista; vol. 2/3	Vicente Blasco Ibáñez	es	t	
+42649	Avvenimenti faceti: Raccolti da un Anonimo Siciliano del secolo XVIII	Giuseppe Pitrè	it	fuv	
+38867	Un Cadet de Famille, v. 2/3	Edward John Trelawny	fr	h	
+15046	Un paseo por Paris, retratos al natural	Roque Barcia	es	t	
+50968	The Origin of the Red Cross: "Un souvenir de Solferino"	Henry Dunant		bhz	
+76141	Note di un viaggio in Persia nel 1862	Filippo De Filippi	it	t	
+38400	Un Cadet de Famille, v. 1/3	Edward John Trelawny	fr		
+62840	Memorias de un vagón de ferrocarril	Eduardo Zamacois	es	!	
+44161	Un Coeur de femme	Paul Bourget	fr		
+56384	Investigation of Communist activities in Seattle, Wash., Area, Hearings, Part 2	United States. Congress. House. Committee on Un-American Activities		h	
+63193	Un amant	Emily Brontë	fr	l	
+13247	Mille et un jours en prison à Berlin	Henri Béland	fr	bhz	
+14030	Un drame au Labrador	Vinceslas-Eugène Dick	fr	+a	
+45183	Diario de un viage a Salinas Grandes, en los campos del sud de Buenos Aires	Pedro Andrés García	es	ht	
+53761	Mademoiselle de Scudéry, sa vie et sa correspondance, avec un choix de ses poésies	Madeleine de Scudéry	fr	bo	
+11769	Un mois en Afrique	Pierre Napoléon Bonaparte	fr	hz	
+22918	Lettres à un ami, 1865-1872	Georges Bizet	fr	+bj	
+39895	The Church of St. Bunco: A drastic treatment of a copyrighted religion-- Un-Christian Non-Science	Gordon Clark		hru	
+49574	Un enfant, t. 2/3	Ernest Desprez	fr	+	
+42347	Viaggio di un povero letterato	Alfredo Panzini	it		
+52036	Un año en quince minutos: pieza en un acto	Manuel García González	es	dl	
+55855	Un hollandais à Paris en 1891: Sensations de littérature et d'art	W. G. C. Byvanck	fr	hjt	
+49573	Un enfant, t. 1/3	Ernest Desprez	fr		
+46351	Un avvocato dell'avvenire	Valentino Carrera	it	du	
+63810	La vuelta al mundo de un novelista; vol. 1/3	Vicente Blasco Ibáñez	es	t	
+46213	Nemmeno un bacio: Dramma in tre atti e un epilogo	Roberto Bracco	it	d	
+56383	Investigation of Communist Activities in Seattle, Wash., Area, Hearings, Part 1	United States. Congress. House. Committee on Un-American Activities		h	
+46842	Un jardin sur l'Oronte	Maurice Barrès	fr	hl	
+48333	Un viaggio elettorale	Francesco De Sanctis	it	b	
+70778	Un pari de milliardaires et autres nouvelles	Mark Twain	fr	uy	
+18289	Diario de un viage a la costa de la mar Magallanica	Pedro Lozano	es	ht	
+73526	Rapport sur un voyage botanique en Algérie, de Philippeville à Biskra et dans les Monts Aurès, entrepris en…	E. Cosson	fr	st	
+42928	Uno degli onesti: Commedia in un atto	Roberto Bracco	it	d	
+67917	La vuelta al mundo de un novelista; vol. 3/3	Vicente Blasco Ibáñez	es	t	
+13904	Un antiguo rencor	Georges Ohnet	es		
+27295	Amparo (Memorias de un loco)	Manuel Fernández y González	es		
+43486	Napoli a occhio nudo: Lettere ad un amico	Renato Fucini	it	t	
+44467	Un cœur virginal	Remy de Gourmont	fr	+	
+39363	Observations d'un sourd et muèt sur un cours élémentaire d'éducation des sourds et muèts publié en 1779 par M…	Pierre Desloges	fr		
+47069	Un bel sogno	Achille Giovanni Cagna	it		
+46162	Ad armi corte: Commedia in un atto	Roberto Bracco	it	du	
+49670	Tre racconti: Il cane del cieco - Un genio sconosciuto - Galatea	Vittorio Bersezio	it	y	
+14151	Le vieux muet, ou, Un héros de Châteauguay	J. B. Caouette	fr	hz	
+56388	Investigation of Communist activities in Seattle, Wash., area. Hearings, Part 3	United States. Congress. House. Committee on Un-American Activities		h	
+30582	Atar-Gull, Un Corsaire, Le Parisien en Mer, Voyages et Aventures sur Mer de Narcisse Gelin.	Eugène Sue	fr	ah	
+16813	Le culte du moi 2: Un homme libre	Maurice Barrès	fr	q	
+46163	Maschere: Dramma in un atto	Roberto Bracco	it	d	
+66483	Un aventurier au XVIII siècle: Le chevalier d'Éon (1728-1810)	Octave Homberg and Fernand Jousselin	fr	bh	
+76253	Trois hommes dans un bateau	Jerome K. Jerome	fr	u	
+49575	Un enfant, t. 3/3	Ernest Desprez	fr	+	
+35854	Un Pélerin d'Angkor	Pierre Loti	fr	t	
+15054	Viajes de un Colombiano en Europa, segunda serie	José María Samper	es	t	
+74790	De l'assassinat considéré comme un des Beaux-Arts	Thomas De Quincey	fr	q	
+63496	L'art d'aimer les livres et de les connaître: lettres à un jeune bibliophile	Jules Le Petit	fr		2
+73640	Il diario di un viandante: (Dal deserto al Mar Glaciale)	Antonio Beltramelli	it	t	8
+72804	Lettres à un indifférent	Adolphe Retté	fr	qr	
+29663	Tres mujeres: La recompensa, Prueba de un alma, Amores románticos	Jacinto Octavio Picón	es	y	
+75712	Un dramma nell'Oceano Pacifico	Emilio Salgari	it	a	3
+61747	Un Jeune Officier Pauvre	Pierre Loti	fr	ab	
+74265	La guerra e la pace nel mondo antico: un saggio	Ettore Ciccotti	it	h	
+76248	La reina del cor: Comedia lírica en un acte	Ignasi Iglesias	ca	+dl	
+50447	Un tel de l'armée française	Gabriel Tristan Franconi	fr	h	
+35800	A «San Francisco» : Un atto	Salvatore Di Giacomo	it	d	
+73210	Les Parisiens peints par un Chinois	Ki-tong Tcheng	fr	t	
+73904	Voyage à travers les Cévennes avec un âne	Robert Louis Stevenson	fr	at	
+12603	La tête de Martin: Comédie en un acte	Eugène Grangé and others	fr	du	
+73206	L'essayeuse: pièce en un acte	Pierre Veber	fr	+du	
+10824	Un tournoi à Romans en 1484	Ulysse Chevalier	fr	+h	
+76860	Vidas cruzadas: Cinedrama en dos partes, dividida la primera en diez cuadros y la segunda en tres y un…	Jacinto Benavente	es	dl	
+23199	Un frère de Nicolas Foucquet: François, Archevêque de Narbonne; Exilé à Alençon	Louis François Marin Duval	fr	bh	
+72090	Un voluntario realista	Benito Pérez Galdós	es	h	
+7121	Da Firenze a Digione: Impressioni di un reduce Garibaldino	Ettore Socci	it	bhz	
+15203	Un billet de loterie	Jules Verne	fr	+	
+75743	Un grand missionnaire: le cardinal Lavigerie	Georges Goyau	fr	bhr	
+39555	Un Cadet de Famille, v. 3/3	Edward John Trelawny	fr	a	
+64239	The Un-Reconstructed Woman	Hayden Howard		+!x	
+23940	Un dilemme	J.-K. Huysmans	fr		
+73799	Fernando IV de Castilla, o, Dos muertes a un tiempo: Novela histórica del siglo XIV	Víctor África Bolangero	es	h	4
+73650	Un viaggio in Lapponia coll'amico Stephen Sommier	Paolo Mantegazza and Stephen Sommier	it	t	
+32244	Un p'tit homme	P. L. Jacob	fr	ac	
+73481	Un nid dans les ruines	Léon de Tinseau	fr	+l	
+35405	Ricordi di un garibaldino dal 1847-48 al 1900. vol. I	Augusto Elia	it	bh	
+64845	Lumìe di Sicilia: Commedia in un atto	Luigi Pirandello	it	d	
+62339	Da un carteggio inedito	Giosuè Carducci	it	b	
+59189	Descripcion Geografica De Un Nuevo Camino De La Gran Cordillera,	José Sourryère de Souillac	es	ht	
+73457	L'apotecari de Malgrat: Comedia en un acte y en prosa	Teodoro Baró	ca	+du	
+70868	Memorias de un cortesano de 1815	Benito Pérez Galdós	es	h	
+26488	L'art de payer ses dettes et de satisfaire ses créanciers sans débourser un sou	Emile Marco de Saint-Hilaire	fr	qu	
+28602	Ceci n'est pas un conte	Denis Diderot	fr	+y	
+72366	Un mousse de Surcouf	Pierre Maël	fr	ah	
+73168	La maison en ordre: comment un révolutionnaire devint royaliste	Adolphe Retté	fr	bh	
+75916	Un matrimonio eccentrico: romanzo	Luigi Gualdo	it		
+35716	Ricordi di un garibaldino dal 1847-48 al 1900. vol. II	Augusto Elia	it		
+72977	La barca dels afligits: Marina en un acte	Apeles Mestres	ca	+d	
+61351	La leçon d'amour dans un parc	René Boylesve	fr	l	
+43848	Un Misanthrope à la Cour de Louis XIV: Montausier, sa vie et son temps	Amédée Roux	fr	bhz	
+67889	Un vaincu	Jean de La Brète	fr		
+65349	La conquête des femmes: Conseils à un jeune homme	Maurice Magre	fr	q	
+15397	Francia; Un bienfait n'est jamais perdu	George Sand	fr	+h	
+24555	Cri des colons contre un ouvrage de M. l'évêque et sénateur Grégoire, ayant pour titre 'De la Littérature des…	F.-R. de Tussac	fr	h	
+56775	Un cavallo nella luna: Novelle	Luigi Pirandello	it	y	
+60160	Lea: dramma in tre atti in prosa con un prologo in versi	Felice Cavallotti	it	d	
+14537	Un amour vrai	Laure Conan	fr	l	
+67932	Revue de l'histoire de la Licorne, par un naturaliste de Montpellier	Pierre Joseph Amoreux	fr	fhv	
+60543	La sposa di Mènecle: Comedia in un prologo e tre atti, con note	Felice Cavallotti	it	du	
+60738	Un mystérieux amour	Daniel Lesueur	fr	l	
+62248	Des bonnes moeurs et honnestes contenances que doit garder un jeune homme, tant à table qu'ailleurs, avec…	Joannes Sulpitius Verulanus	fr		
+19536	Le pacha trompé ou Les deux ours: Pièce comique en un acte	Ernest Doin	fr	du	
+76957	Ja hi van al África: Pessa patriótica en un acte	J. A. Ferrer Fernández	ca	d	
+68485	Un explorateur brésilien	Antônio Luiz von Hoonholtz Teffé	fr	aht	
+58265	La dernière nuit de Don Juan: poème dramatique en deux parties et un prologue	Edmond Rostand	fr	+dfov	
+56990	Un grand français du XVIIme siècle : Pierre Paul Riquet et le canal du Midi	Jacques Fernay	fr	bh	4
+61323	Un segreto, vol. 2	Salvatore Farina	it		
+29282	Un philosophe sous les toits	Émile Souvestre	fr		
+19519	Le divorce du tailleur: Pièce archi-comique en un acte	Ernest Doin	fr	+du	
+32265	Non dir quattro se non l'hai nel sacco: Commedia in un atto	Giuseppe Giacosa	it	du	
+58476	Un soir à Hernani, 26 février 1902	Edmond Rostand	fr	o	
+73097	Un printemps en Bosnie	Frédéric Kohn-Abrest	fr	ht	
+32193	La messa di nozze; Un sogno; La bella morte	Federico De Roberto	it		
+61322	Un segreto, vol. 1	Salvatore Farina	it		
+27840	Un tuteur embarrassé	Roger Dombre	fr	+u	
+65052	Conseils à un Jeune Homme pauvre qui vient faire de la littérature à Paris	Maurice Magre	fr		
+63151	Un Turc à Paris, 1806-1811	Bertrand Bareilles	fr	h	
+77118	La figlia di Jefte: commedia in un atto	Felice Cavallotti	it		
+59294	Sünndagsklocken: Stadt- un Dörp-Predigten	Friedrich Köhn	de	+hr	
+22296	Un tros de paper		ca	!hu	
+64913	Les nouvelles leçons d'amour dans un parc	René Boylesve	fr	l	
+78671	Un bagne russe: l'île de Sakhaline	Paul Labbé	fr		
+57977	Voli di guerra: Impressioni di un giornalista pilota	Otello Cavara	it	bhz	
+78321	Un voyage botanique au Sahara	Jean Massart	fr		3
+78597	La Sirena: Drama en quatre actes y un cuadro	Josep Pin i Soler	ca		
+78712	Una nit de carnaval: Pessa en un acte y en vers	Joaquín Dimas	ca		
+78453	Els idols: Quadre en un acte y en prosa	Carme Karr	ca		
 18190	Raggedy Ann stories	Johnny Gruelle		+cy	7
 7371	A Sicilian Romance	Ann Ward Radcliffe		hw	
 17371	Raggedy Andy stories: introducing the little rag brother of Raggedy Ann	Johnny Gruelle		+cy	8

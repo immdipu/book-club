@@ -147,5 +147,6 @@
 61860	Marta	Eliza Orzeszkowa	eo		
 28400	An Obscure Apostle: A Dramatic Story	Eliza Orzeszkowa			
 71903	Kuin unikuva	Eliza Orzeszkowa	fi		
+68201	Indian Legends from the land of Al-ay-ek-sa	Harriet Rossiter		+fv	3
 73961	Costums típicas de la ciutat de Valls	Josep Aladern	ca	fhv	
 57499	Femtio fabler för barn	Wilhelm Hey	sv	+cfv	4

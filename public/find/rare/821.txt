@@ -163,6 +163,12 @@ lets-read/5d1d57a1-fb2c-42a8-bad4-23dbb1eee925	Why Can't We Glow Like Fireflies?
 72159	The further adventures of Zorro	Johnston McCulley		+!a	
 76073	Traidor, inconfeso y martir: Drama histórico en tres actos y en verso	José Zorrilla	es	dh	
 58275	Granada, Poema Oriental, precedido de la Leyenda de al-Hamar, Tomo 2	José Zorrilla	es	ho	
+27608	Bollettino del Club Alpino Italiano 1895-96		it	bht	3
+76162	André Michaux's Travels into Kentucky, 1793-96; François André Michaux's Travels West of Alleghany Mountains…	André Michaux and others		bhst	4
+19996	The Atlantic Monthly, Volume 16, No. 96, October 1865			o	
+38405	Notes and Queries, Vol. IV, Number 96, August 30, 1851			h	
+4868	History of the United Netherlands, 1595-96	John Lothrop Motley		h	
+17039	The Salmon Fishery of Penobscot Bay and River in 1895-96	Hugh M. Smith		s	
 71254	Ukraine, the land and its people: an introduction to its geography	Stepan Rudnytskyi		s	
 53551	Sarita, the Carlist	Arthur W. Marchmont		hl	
 62674	Sári biró: Vigjáték	Zsigmond Móricz	hu	+du	

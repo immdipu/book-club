@@ -208,6 +208,7 @@ lets-read/7a5a454b-1010-485d-ae84-035051caa8e7	The Summiteer: Nishat Mazumder	Le
 9212	Snow Flakes (From "Twice Told Tales")	Nathaniel Hawthorne		y	
 46255	Yvonne Müller	Otto Flake	de	!	
 77946	Snow-flakes: A chapter from the book of nature	Israel P. Warren			3
+63825	The National Geographic Magazine, Vol. III., PP. 205-261, I-XXXV, PL. 21, February 19, 1892			ht	
 7361	A Brief History of Panics and Their Periodical Occurrence in the United States	Clément Juglar		hi	
 63378	El corazón juglar	Luis G. Urbina	es	o	
 46504	Der Erbe: Roman. Zweiter Band.	Friedrich Gerstäcker	de		

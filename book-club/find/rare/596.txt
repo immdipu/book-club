@@ -311,14 +311,8 @@ lets-read/338e38b0-b8ce-495c-81f8-1a6af0345506	Saving a Life	Let’s Read		+A		h
 4312	A Life's Morning	George Gissing		+	
 50767	Life's Dawn on Earth	John William Dawson		hs	3
 37677	The Story of a Life	J. Breckenridge Ellis		bh	
-5594	The Story of My Life — Volume 02	Georg Ebers		b	
-5596	The Story of My Life — Volume 04	Georg Ebers		b	
 15853	One of Life's Slaves	Jonas Lie			
-5598	The Story of My Life — Volume 06	Georg Ebers		b	
-5597	The Story of My Life — Volume 05	Georg Ebers		bh	
 72559	Life's little stage	Agnes Giberne		+	
-5595	The Story of My Life — Volume 03	Georg Ebers		bh	
-5593	The Story of My Life — Volume 01	Georg Ebers		b	
 66080	A Life's Story, In Poetry. Other Poems	Dennison Woodcock		+bo	
 78034	In a lifeboat	Jeffery Farnol			
 lets-read/ab814435-0828-48f8-b331-4f6f88e4eab4	The Village Leader	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/ab814435-0828-48f8-b331-4f6f88e4eab4/The-Village-Leader_eng_PORTRAIT_V12024.04.02T193232+0000.pdf	https://letsread-images.hamropatro.com/u8nLP6i3LKjHQFI3bX3XHwF-Vng=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ec36b33b-f5fe-4ac8-9ce1-f3f1a2689bc4.jpg
@@ -607,6 +601,23 @@ lets-read/b2b102ff-0998-4dd2-ac3d-1154dc1c63bd	Kaushik, the Kind Detective	Let�
 78144	Hallatar ja paimentyttö: ja muita satuja	Sakari Salovaara	fi	f	
 28577	The Negrito and Allied Types in the Philippines and The Ilongot or Ibilao of Luzon	David P. Barrows			
 11116	The Wonderful Bed	Gertrude Knevels		!acx	
+53718	Revista de Filosofía, Año V - Nº 3 - May/1919		es	q	
+24463	Noites de insomnia, offerecidas a quem não póde dormir. Nº 01 (de 12)	Camilo Castelo Branco	pt		
+27350	Noites de insomnia, offerecidas a quem não póde dormir. Nº 06 (de 12)	Camilo Castelo Branco	pt	h	
+28207	Noites de insomnia, offerecidas a quem não póde dormir. Nº 12 (de 12)	Camilo Castelo Branco	pt	hq	
+28155	Noites de insomnia, offerecidas a quem não póde dormir. Nº 09 (de 12)	Camilo Castelo Branco	pt		
+24957	Noites de insomnia, offerecidas a quem não póde dormir. Nº 03 (de 12)	Camilo Castelo Branco	pt		
+24464	Noites de insomnia, offerecidas a quem não póde dormir. Nº 02 (de 12)	Camilo Castelo Branco	pt		
+27820	Noites de insomnia, offerecidas a quem não póde dormir. Nº 07 (de 12)	Camilo Castelo Branco	pt	h	
+25114	Noites de insomnia, offerecidas a quem não póde dormir. Nº 04 (de 12)	Camilo Castelo Branco	pt		
+28206	Noites de insomnia, offerecidas a quem não póde dormir. Nº 11 (de 12)	Camilo Castelo Branco	pt		
+28128	Noites de insomnia, offerecidas a quem não póde dormir. Nº 08 (de 12)	Camilo Castelo Branco	pt		
+28201	Noites de insomnia, offerecidas a quem não póde dormir. Nº 10 (de 12)	Camilo Castelo Branco	pt		
+27084	Noites de insomnia, offerecidas a quem não póde dormir. Nº 05 (de 12)	Camilo Castelo Branco	pt	bh	
+79017	Journal de la société de 1789 Nº V	Jean-Antoine-Nicolas de Caritat Condorcet	fr		
+78981	Journal de la société de 1789 - Nº IV	Jean-Antoine-Nicolas de Caritat Condorcet and others	fr		
+78607	Journal de la société de 1789 - Nº III	François de Pange and others	fr		
+77952	Journal de la société de 1789 - Nº I	Jean-Antoine-Nicolas de Caritat Condorcet and Philippe-Antoine Grouvelle	fr		
 11567	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 543, Saturday, April 21, 1832.			o	
 47668	De Vliegende Kogel	Jan Rinke	nl	+cou	
 23752	The Flaw in the Sapphire	Charles M. Snyder			

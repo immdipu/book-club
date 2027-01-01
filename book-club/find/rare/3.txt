@@ -381,7 +381,6 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 63294	Thoughts of Saint Thérèse of the Child Jesus	de Lisieux Thérèse		qr	5
 22719	Old Fort Snelling, 1819-1858	Marcus Lee Hansen		hz	
 22550	Old Mackinaw; Or, The Fortress of the Lakes and its Surroundings	W. P. Strickland		fhv	
-50115	Struggles and Triumphs: or, Forty Years' Recollections of P. T. Barnum	P. T. Barnum		b	9
 21632	Fame and Fortune; or, The Progress of Richard Hunter	Horatio Alger		+c	
 30344	The Fortunate Mistress (Parts 1 and 2)	Daniel Defoe		h	
 38404	A Journey from Prince of Wales's Fort in Hudson's Bay to the Northern Ocean in the Years 1769, 1770, 1771…	Samuel Hearne		!ht	6
@@ -391,29 +390,20 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 62488	Castles of Ireland: Some Fortress Histories and Legends	Constance Louisa Adams		!fhv	3
 20513	How to Succeed; Or, Stepping-Stones to Fame and Fortune	Orison Swett Marden			
 21664	George at the Fort; Or, Life Among the Soldiers	Harry Castlemon		a	
-71772	Origins of the 'Forty-five: and other papers relating to that rising			h	
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
 55968	A History of the British Army, Vol. 1	J. W. Fortescue		hz	4
-48013	Forty Thousand Miles Over Land and Water	Ethel Gwendoline Vincent		t	3
 25496	New Treasure Seekers; Or, The Bastable Children in Search of a Fortune	E. Nesbit		+acu	
 54720	Three Years' Wanderings in the Northern Provinces of China	Robert Fortune		nt	
 54774	Fortunes and dreams: A practical manual of fortune telling, divination and the interpretation of dreams, signs…	Astra Cielo		!r	
 39049	Old-Time Gardens, Newly Set Forth	Alice Morse Earle		hn	26
 4600	A Hazard of New Fortunes — Complete	William Dean Howells			
 15161	Great Fortunes, and How They Were Made	James Dabney McCabe		bhi	2
-5350	Farmers of Forty Centuries; Or, Permanent Agriculture in China, Korea, and Japan	F. H. King		st	
-35466	Forty years of 'Spy'	Leslie Ward		bj	11
 6964	Telling Fortunes By Tea Leaves: How to Read Your Fate in a Teacup	Cicely Kent		r	
 5950	The Fortunes of Nigel	Walter Scott		h	3
-37679	Ali Baba, or the Forty Thieves			afv	
 46864	The Fortunes of Hector O'Halloran, and His Man, Mark Antony O'Toole	W. H. Maxwell		ah	18
-21516	Northern Nut Growers Association Report of the Proceedings at the Forty-Second Annual Meeting			n	
 52741	How to tell fortunes: containing Napoleon's Oraculum and the key to work it; also tells fortunes by cards…	Aaron A. Warford		r	
 45201	Fallen Fortunes	Evelyn Everett-Green		h	
-50503	Forty-Eighth Annual Report of the Bureau of American Ethnology to the Secretary of the Smithsonian…			+!h	
 22678	13 Sonetos	Arnaldo Forte	pt	o	
 659	Paul the Peddler; Or, The Fortunes of a Young Street Merchant	Horatio Alger		+c	
-38038	Fetichism in West Africa: forty years' observation of native customs and superstitions	Robert Hamill Nassau		r	
 19049	The Builders: A Story and Study of Masonry	Joseph Fort Newton		hr	
 41426	Annals of a Fortress	Eugène-Emmanuel Viollet-le-Duc		hz	6
 55254	Fort Sumter: Anvil of War	United States. National Park Service		hz	6
@@ -423,18 +413,14 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 25967	Rufus and Rose; Or, The Fortunes of Rough and Ready	Horatio Alger		+c	
 11303	Vain Fortune: A Novel	George Moore		+	
 4532	Tom Swift and His Photo Telephone or the Picture That Saved a Fortune	Victor Appleton		+ax	
-16342	A Treatise on Simple Counterpoint in Forty Lessons	Friedrich J. Lehmann		j	
 24972	Reminiscences of Forts Sumter and Moultrie in 1860-'61	Abner Doubleday		hz	
 30956	History of the Great American Fortunes, Vol. I	Gustavus Myers		h	
 41582	John Brown, Soldier of Fortune: A Critique	Hill Peebles Wilson		bh	
 56609	A History of the British Army, Vol. 2	J. W. Fortescue		hz	8
 46256	In the Ypres Salient: the story of a fortnight's Canadian fighting, June 2-16, 1916	Beckles Willson		hz	
 48532	The Last Days of Fort Vaux, March 9-June 7, 1916	Henry Bordeaux		!hz	
-11137	Twenty-Two Years a Slave, and Forty Years a Freeman	Austin Steward		bh	
 43732	The Shoes of Fortune	Neil Munro		ah	
 3029	Real Soldiers of Fortune	Richard Harding Davis		abhz	
-71695	Calvin Wilson Mateer, forty-five years a missionary in Shantung, China: a biography	D. W. Fisher		bhr	
-13626	The forty-five guardsmen	Alexandre Dumas and Auguste Maquet		+h	2
 403	Soldiers of Fortune	Richard Harding Davis		l	
 13141	The Princess Priscilla's Fortnight	Elizabeth Von Arnim		u	
 16372	Fortuna	Enrique Pérez Escrich	es	a	
@@ -442,7 +428,6 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 5747	Do and Dare — a Brave Boy's Fight for Fortune	Horatio Alger		+ach	
 38147	St. Peter, His Name and His Office, as Set Forth in Holy Scripture	T. W. Allies		r	
 42748	The Motor Boys Overland; Or, A Long Trip for Fun and Fortune	Clarence Young		+ac	
-46521	Forty Years Among the Indians	Daniel W. Jones		bh	
 52097	Andy Gordon; Or, The Fortunes of A Young Janitor	Horatio Alger		+c	
 41954	The Wheel of Fortune	Mahatma Gandhi		hqr	
 9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+c	
@@ -452,10 +437,7 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 4379	The Fortunate Youth	William John Locke		+	
 16810	Black and White: Land, Labor, and Politics in the South	Timothy Thomas Fortune		h	
 55762	Outpost in the Wilderness: Fort Wayne, 1706-1828	Charles R. Poinsatte		h	
-55087	Historical Record of the Forty-sixth or South Devonshire Regiment of Foot	Richard Cannon		hz	
 59253	Attack of Fortified Places. Including Siege-works, Mining, and Demolitions.	James Mercur		hz	2
-12518	The Adventures of a Forty-niner	Daniel Knower		abh	
-21417	Forty-Six Years in the Army	John McAllister Schofield		bhz	
 49985	The Story of Jack Ballister's Fortunes	Howard Pyle		+ah	
 30367	Old Quebec: The Fortress of New France	Gilbert Parker and Claude Glennon Bryan		hz	8
 27775	Des Feldpredigers Schmelzle Reise nach Flätz mit fortgehenden Noten	Jean Paul	de	au	
@@ -464,8 +446,6 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 49968	Fort Jefferson National Monument, Florida	United States. National Park Service		hnz	
 484	Poor and Proud; Or, The Fortunes of Katy Redburn: A Story for Young Folks	Oliver Optic		+c	
 45281	Harum Scarum's Fortune	Esmè Stuart		+l	
-22036	Recollections of Forty Years in the House, Senate and Cabinet	John Sherman		bh	
-42806	Mary and I: Forty Years with the Sioux	Stephen Return Riggs		bh	
 7887	Fortitude	Hugh Walpole			
 5623	The Young Explorer; Or, Claiming His Fortune	Horatio Alger		+ac	
 55646	The Family at Gilje: A Domestic Story of the Forties	Jonas Lie			
@@ -479,12 +459,10 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 42672	The wanderings and fortunes of some German emigrants	Friedrich Gerstäcker		ah	
 4957	The Heart's Secret; Or, the Fortunes of a Soldier: a Story of Love and the Low Latitudes.	Maturin M. Ballou		hl	
 26518	Journal of an American Prisoner at Fort Malden and Quebec in the War of 1812	James Reynolds		bhz	
-25766	The Immortal; Or, One of the "Forty."	Alphonse Daudet			2
 53744	Sir Robert's Fortune: A Novel	Mrs. Oliphant		l	
 10905	Phantom Fortune, a Novel	M. E. Braddon			
 40037	Fort Duquesne and Fort Pitt; Early Names of Pittsburgh Streets	Daughters of the American Revolution. Pittsburgh Chapter		hz	
 63508	The Boy Fortune Hunters in Yucatan	L. Frank Baum		ac	
-65765	A Traveler at Forty	Theodore Dreiser		t	4
 11450	Fort comme la mort	Guy de Maupassant	fr		
 74792	Cuming's tour to the western country (1807-1809)	Fortescue Cuming		ht	
 65367	Guide to Fortune-Telling by Dreams			r	
@@ -494,11 +472,9 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 51354	Patty's Fortune	Carolyn Wells		+l	
 41660	A Fortnight of Folly	Maurice Thompson and Hugh Conway		u	
 53394	The Fortunes of Garin	Mary Johnston		+h	
-1483	Forty Centuries of Ink	David Nunes Carvalho		hs	
 15275	Bessie's Fortune: A Novel	Mary Jane Holmes		h	
 29150	Holbein	Beatrice Fortescue		bhj	13
 28589	Frances Kane's Fortune	L. T. Meade		+l	
-52079	History of the Forty-second regiment infantry, Massachusetts volunteers, 1862, 1863, 1864	Charles P. Bosson		hz	
 52346	The Story of Old Fort Dearborn	J. Seymour Currey		hz	2
 49190	Dave Dashaway the Young Aviator; Or, In the Clouds for Fame and Fortune	Roy Rockwood		+ac	
 52287	A Struggle for a Fortune	Harry Castlemon		+	
@@ -506,7 +482,6 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 52017	A Boy's Fortune; Or, The Strange Adventures of Ben Baker	Horatio Alger		+ac	
 18022	Betty at Fort Blizzard	Molly Elliot Seawell			
 33556	The Fortunes of Glencore	Charles Lever			
-48691	Forty Years at El Paso, 1858-1898	W. W. Mills		bh	
 47417	The Motor Boys After a Fortune; or, The Hut on Snake Island	Clarence Young		+ac	
 51127	Motor Matt on the Wing; or, Flying for Fame and Fortune	Stanley R. Matthews		+a	
 42894	The Shadow of Victory: A Romance of Fort Dearborn	Myrtle Reed		+hl	
@@ -516,7 +491,6 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 27325	My Sword's My Fortune: A Story of Old France	Herbert Hayens		+ah	
 43210	The War-Trail Fort: Further Adventures of Thomas Fox and Pitamakan	James Willard Schultz		+ach	
 41490	The decadent: being the gospel of inaction : wherein are set forth in romance form certain reflections…	Ralph Adams Cram		q	
-36071	Hesperus; or, Forty-Five Dog-Post-Days: A Biography. Vol. I.	Jean Paul		u	
 13455	The Rover Boys In The Mountains; Or, A Hunt for Fun and Fortune	Edward Stratemeyer		+ac	
 33384	The Story of a Red Deer	J. W. Fortescue		cn	
 50050	The Sea-girt Fortress: A Story of Heligoland	Percy F. Westerman		!az	
@@ -543,17 +517,13 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 40546	A Fortune Hunter; Or, The Old Stone Corral: A Tale of the Santa Fe Trail	John Dunloe Carteret		ah	
 3367	A Hazard of New Fortunes — Volume 2	William Dean Howells		+	
 48703	John Porter Fort: A Memorial, and Personal Reminiscences	John Porter Fort		!bh	
-11754	Forty Years in South China: The Life of Rev. John Van Nest Talmage, D.D.	John Gerardus Fagg		bhr	
 12697	The Splendid Idle Forties: Stories of Old California	Gertrude Franklin Horn Atherton		+hy	
 32425	Maurice Tiernay, Soldier of Fortune	Charles Lever		ah	2
-42360	The Hart and the Water-Brooks: a practical exposition of the forty-second Psalm.	John R. Macduff		r	
 5696	A Yankee Girl at Fort Sumter	Alice Turner Curtis		+!ch	
 19592	Frank and Fearless; or, The Fortunes of Jasper Kent	Horatio Alger		+c	
 60245	Fort Robinson: Outpost on the Plains	Roger T. Grange		hz	5
-73301	Four girls of forty years ago	Nina Rhoades		+c	
 59754	The Cavaliers of Fortune; Or, British Heroes in Foreign Wars	James Grant		bhz	
 68411	Bellarion the Fortunate: a romance	Rafael Sabatini		ah	
-19695	Forty-one Thieves: A Tale of California	Angelo Hall		+eh	
 59934	Looking Back	Seymour John Fortescue		bhz	2
 78289	New lands	Charles Fort			
 17228	"Swingin round the cirkle": His ideas of men, politics, and things, as set forth in his letters to the public…	David Ross Locke		u	3
@@ -575,13 +545,9 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 18981	Dick the Bank Boy; Or, A Missing Fortune	Frank V. Webster		ac	
 43137	The Girl and Her Fortune	L. T. Meade		+	
 14779	Mr. Fortescue: An Andean Romance	William Westall		al	
-23697	Forty Minutes Late	Francis Hopkinson Smith		uy	
 55845	The Boy Fortune Hunters in Egypt	L. Frank Baum		ac	
-23587	Forty Years a Gambler on the Mississippi	George H. Devol		+abh	
 75826	Gifts of fortune, and hints for those about to travel	H. M. Tomlinson		!t	3
 21612	A Child of the Glens; or, Elsie's Fortunes	Edward N. Hoare			
-36087	Hesperus; or, Forty-Five Dog-Post-Days: A Biography. Vol. II.	Jean Paul		l	
-48303	The Campaign of the Forty-fifth Regiment, Massachusetts Volunteer Militia	Charles Eustis Hubbard		hz	
 12452	Fort Lafayette or, Love and Secession: A Novel	Benjamin Wood		hl	
 56599	The Fortunes of the Colville Family; or, A Cloud with its Silver Lining	Frank E. Smedley			
 8596	The Wheel O' Fortune	Louis Tracy		+a	
@@ -589,10 +555,6 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 33387	The Fortunes of Philippa: A School Story	Angela Brazil		ch	
 18683	Ralph Granger's Fortunes	William Perry Brown		+a	
 73402	Fortune	J. C. Snaith		a	
-34038	Forty Years in the Wilderness of Pills and Powders	William A. Alcott		b	
-46181	The Forty-third regiment United States Colored Troops	Jeremiah Marion Mickley		bhz	
-65294	Legends of the Black Watch; or, Forty-second Highlanders	James Grant		afhv	
-67648	Forty Years of It	Brand Whitlock		bh	
 3369	A Hazard of New Fortunes — Volume 4	William Dean Howells			
 48240	Fort Gibson: A Brief History	Grant Foreman and Carolyn Thomas Foreman		!hz	
 63430	Lazarus Come Forth	Ray Bradbury		+!xyz	
@@ -609,24 +571,19 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 36080	A Fortunate Term	Angela Brazil		+ch	
 61767	Winged Arrow's Medicine; Or, The Massacre at Fort Phil Kearney	Harry Castlemon		+ah	
 38006	The Heatherford Fortune	Georgie Sheldon			
-14332	Cleek: the Man of the Forty Faces	Thomas W. Hanshew		e	
 21120	The Fortunes of the Farrells	George de Horne Vaizey		l	
-74890	Forty-two years amongst the Indians and Eskimo: pictures from the life of the Right Reverend John Horden…	Beatrice Batty		bhr	
 3370	A Hazard of New Fortunes — Volume 5	William Dean Howells			
 72477	These charming people: being a tapestry of the fortunes, follies, adventures, gallantries and general…	Michael Arlen		+l	
 52781	Fortune's My Foe: A Romance	John Bloundelle-Burton		ahl	
 61297	False Dawn (The 'Forties)	Edith Wharton		h	
-24163	The Shepherd of Banbury's Rules to Judge of the Changes of the Weather, Grounded on Forty Years' Experience	John Claridge		fns	
 21462	The Frontier Fort	William Henry Giles Kingston		ah	
 32843	The Sun Maid: A Story of Fort Dearborn	Evelyn Raymond		+ch	
-12764	The Forty-Niners: A Chronicle of the California Trail and El Dorado	Stewart Edward White		h	
 12777	The Young Engineers in Nevada; Or, Seeking Fortune on the Turn of a Pick	H. Irving Hancock		+a	
 30471	Betty Gordon in the Land of Oil; Or, The Farm That Was Worth a Fortune	Alice B. Emerson		+ac	
 69463	The Rover Boys winning a fortune; or, Strenuous days ashore and afloat	Edward Stratemeyer		+ac	
 53183	La maniere d'amolir les os, et de faire cuire toutes sortes de viandes en fort peu de temps, & à peu de frais.	Denis Papin	fr	ks	
 57924	Fort Laramie National Monument, Wyoming	David L. Hieb		h	4
 64598	Comment placer sa fortune	Jacques Bainville	fr	i	
-3039	Forty-Two Poems	James Elroy Flecker		+o	
 15961	Turns of Fortune, and Other Tales	S. C. Hall		y	
 4997	Two Boys and a Fortune; Or, The Tyler Will	Matthew White		+c	
 41198	Skovstrup-Folk: To Fortællinger	Ingvor Bondesen	da	+y	
@@ -636,13 +593,10 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 30394	Dave Porter and His Double; Or, The Disapperarance of the Basswood Fortune	Edward Stratemeyer		+ae	
 60191	The Boy Fortune Hunters in Panama	L. Frank Baum		ac	
 43290	Hyld og Humle: Fortællinger	Sophie Breum	da	+y	
-60326	Maradick at Forty: A Transition	Hugh Walpole		+	
 7235	The Bride of Fort Edward: Founded on an Incident of the Revolution	Delia Salter Bacon		+h	
 40491	The Red Lottery Ticket	Fortuné Du Boisgobey		+	
 67731	A Courier of Fortune	Arthur W. Marchmont		+h	
-17187	Three plays: Lawing and jawing; Forty yards; Woofing	Zora Neale Hurston		+!d	
 21464	The Gilpins and their Fortunes: A Story of Early Days in Australia	William Henry Giles Kingston		ah	
-67658	White Cockades: An Incident of the "Forty-Five"	Edward Prime-Stevenson		+ah	
 65890	The Death of Captain Wells	Allan H. Dougall and Public Library of Fort Wayne and Allen County		hz	
 60096	Mr. Fortune's Practice	H. C. Bailey		+!e	
 36646	The Philosophic Grammar of American Languages, as Set Forth by Wilhelm von Humboldt	Daniel G. Brinton		q	
@@ -662,7 +616,6 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 60632	The Fortunate Island, and Other Stories	Charles Heber Clark		auy	
 64871	Gene Stratton Porter, Best-Seller	Public Library of Fort Wayne and Allen County		b	
 64730	Crawford's Defeat: A Tale of the Frontier in 1812	Public Library of Fort Wayne and Allen County		hu	
-66015	History of the Forty-Eighth Regiment M. V. M. During the Civil War	Albert Plummer		bhz	5
 39510	Judith Fürste: En Fortælling	Adda Ravnkilde	da	+	
 60005	Gambling; or, Fortuna, her temple and shrine.	James Harold Romain		q	
 64762	Some Historic Trees	Public Library of Fort Wayne and Allen County		fhn	
@@ -674,11 +627,44 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 58610	Fort Raleigh National Historic Site, North Carolina	Charles W. Porter		!h	5
 71728	Under the Mikado's flag: or, Young soldiers of fortune	Edward Stratemeyer		+ahz	
 70827	The Tallants of Barton, vol. 3 (of 3): A tale of fortune and finance	Joseph Hatton		l	
+34537	Cursed by a Fortune	George Manville Fenn		+l	
+69803	Australia—Fortune land	Roderick O'Hargan		hz	
+65372	The Allen County War Memorial Coliseum	Otto H. Adams and Public Library of Fort Wayne and Allen County		!hj	
+64829	Scott's Wabash Expedition, 1791	Public Library of Fort Wayne and Allen County		hz	
+74789	La fortune de Fortuné: roman gai	Pierre Billotey	fr	u	
+58304	Falling in with Fortune; Or, The Experiences of a Young Secretary	Horatio Alger and Edward Stratemeyer		+ac	
 61370	A Fortnight at the Front	Henry Russell Wakefield		hz	
+64828	The French and British at Three Rivers	Public Library of Fort Wayne and Allen County		h	
+71411	The fort in the wilderness: or, The soldier boys of the Indian trails	Edward Stratemeyer		+ah	
+65371	Old Fort Chartres on the Mississippi River	John T. Faris and Public Library of Fort Wayne and Allen County		hz	
+75795	Die Baumwollpflücker: Als Fortsetzungsroman im »Vorwärts« (1925)	B. Traven	de	+!	
 59569	Il Ricciardetto, vol. II	Niccolò Forteguerri	it	afov	
+65646	General Anthony Wayne's Expedition into the Indian Country	Public Library of Fort Wayne and Allen County		hz	
+36493	Owen's Fortune; Or, "Durable Riches"	Frederic West		+	
+65940	Colonel Sion S. Bass, 1827-1862	Public Library of Fort Wayne and Allen County		bhz	
 17555	Lettre de m. l'abbé Fortis à mylord comte de Bute, sur les moeurs et usages des Morlaques, appellés…	Alberto Fortis	fr	h	
+17747	La main froide	Fortuné Du Boisgobey	fr	+l	
+57801	Early Days in Fort Worth, Much of Which I saw and Part of Which I Was	B. B. Paddock		h	
+65941	George Croghan	Public Library of Fort Wayne and Allen County		bhz	
 76661	Zu stark für dies Leben: Als Fortsetzungsroman im »Vorwärts« (1927)	Iwan Heilbut	de	+!	
+70686	The Tallants of Barton, vol. 1 (of 3): A tale of fortune and finance	Joseph Hatton			
+64607	Seeking his fortune, and other dialogues	Horatio Alger and O. Augusta Cheney		+cd	
+65943	A Soldier's Life on the Western Frontier in 1813	Public Library of Fort Wayne and Allen County		hz	
+17668	Plus fort que la haine	Léon de Tinseau	fr		
 68222	His fortunate Grace	Gertrude Franklin Horn Atherton		+	
+65397	Anthony Wayne, 1745-1796	Randolph C. Downes and Public Library of Fort Wayne and Allen County		!bhz	
+64763	The Irish War	David Burr and Public Library of Fort Wayne and Allen County		h	
+65499	Diary of Captain John Cooke, 1794	John Cooke and Public Library of Fort Wayne and Allen County		bhz	
+33308	Fortuna: Een Roman uit het Noorsch (Voortzetting van "Vergif")	Alexander Lange Kielland	nl		
+59429	Fighting Joe; Or, The Fortunes of a Staff Officer. A Story of the Great Rebellion	Oliver Optic		ahz	
+33177	Narrative of the March of Co. A, Engineers from Fort Leavenworth, Kansas, to Fort Bridger, Utah, and Return…	William P. Seville		ahz	
+34786	Fra Færø: Fire Fortællinger	Carl Sørensen	da	+y	
+57963	Seeking Fortune in America	F. W. Grey		bht	
+70822	The Tallants of Barton, vol. 2 (of 3) : A tale of fortune and finance	Joseph Hatton			
+78536	The adventures of Andolocia, with the purse and cap of his father Fortunatus: a tale for the nursery			f	
+78934	Under Dewey at Manila: or, The war fortunes of a castaway	Edward Stratemeyer		z	
+35886	Det stille Vand: En Fortælling om Ungdom	Albert Theodor Gnudtzmann	da	+	
+77414	Le debat de Cuidier et de Fortune	Olivier de La Marche	fr		
 25538	Four American Indians: King Philip, Pontiac, Tecumseh, Osceola	Edson Leone Whitney and F. M. Perry		bh	
 44686	Life of Wm. Tecumseh Sherman.	Willis Fletcher Johnson		bhz	3
 15581	Life of Tecumseh, and of His Brother the Prophet	Benjamin Drake		bh	

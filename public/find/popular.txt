@@ -1,9 +1,9 @@
 1342	Pride and Prejudice	Jane Austen		l#	25
 84	Frankenstein; or, The modern Prometheus	Mary Wollstonecraft Shelley		wx#	
 2701	Moby Dick; Or, The Whale	Herman Melville		a#	
-11	Alice's Adventures in Wonderland	Lewis Carroll		+c#	
+11	Alice's Adventures in Wonderland	Lewis Carroll		+c#				Alice in Wonderland
 1661	The Adventures of Sherlock Holmes	Arthur Conan Doyle		+ey#	
-37683	Chambers's Twentieth Century Dictionary (part 1 of 4: A-D)			#	5
+37683	Chambers's Twentieth Century Dictionary (part 1 of 4: A-D)			#	5			Chambers's 20th Century Dictionary (part 1 of 4: A-D)
 1513	Romeo and Juliet	William Shakespeare		+dl-	
 345	Dracula	Bram Stoker		+ewx#	
 100	The Complete Works of William Shakespeare	William Shakespeare		+do#	3
@@ -11,12 +11,12 @@
 145	Middlemarch	George Eliot		l#	
 49297	The Works of William Shakespeare [Cambridge Edition] [Vol. 5 of 9]	William Shakespeare		+dh#	
 67979	The Blue Castle: a novel	L. M. Montgomery		+l#	
-2554	Crime and Punishment	Fyodor Dostoyevsky		+e#	
+2554	Crime and Punishment	Fyodor Dostoyevsky		+e#				Prestuplenie i nakazanie
 1260	Jane Eyre: An Autobiography	Charlotte Brontë		l#	3
 2680	Meditations	Emperor of Rome Marcus Aurelius		bq	
-1184	The Count of Monte Cristo	Alexandre Dumas and Auguste Maquet		a#	
+1184	The Count of Monte Cristo	Alexandre Dumas and Auguste Maquet		a#				Le comte de Monte-Cristo
 2641	A Room with a View	E. M. Forster		+!l#	
-174	The Picture of Dorian Gray	Oscar Wilde		+w#	
+174	The Picture of Dorian Gray	Oscar Wilde		+w#				The Portrait of Dorian Gray
 37106	Little Women; Or, Meg, Jo, Beth, and Amy	Louisa May Alcott		c	17
 98	A Tale of Two Cities	Charles Dickens		hz#	8
 64317	The Great Gatsby	F. Scott Fitzgerald		+#	
@@ -25,9 +25,9 @@
 62383	A Biblia Sagrada, Contendo o Velho e o Novo Testamento		pt	r	5
 78027	Les enchantements de la forêt	André Theuriet	fr	#	5
 1952	The Yellow Wallpaper	Charlotte Perkins Gilman		+wy#	
-1259	Twenty years after	Alexandre Dumas and Auguste Maquet		+ah#	
+1259	Twenty years after	Alexandre Dumas and Auguste Maquet		+ah#				Vingt ans après
 1727	The Odyssey	Homer		fov#	
-1232	The Prince	Niccolò Machiavelli		hq	
+1232	The Prince	Niccolò Machiavelli		hq				Il Principe
 394	Cranford	Elizabeth Cleghorn Gaskell		#	9
 2160	The Expedition of Humphry Clinker	T. Smollett		tu#	
 16389	The Enchanted April	Elizabeth Von Arnim		+l#	
@@ -58,7 +58,7 @@
 28054	The Brothers Karamazov	Fyodor Dostoyevsky		+	
 205	Walden, and On The Duty Of Civil Disobedience	Henry David Thoreau		q#	
 8492	The King in Yellow	Robert W. Chambers		+ewxy#	
-2542	A Doll's House : a play	Henrik Ibsen		+d#	
+2542	A Doll's House : a play	Henrik Ibsen		+d#				Et dukkehjem
 7370	Second Treatise of Government	John Locke		hq	
 41	The Legend of Sleepy Hollow	Washington Irving		fvy#	
 844	The Importance of Being Earnest: A Trivial Comedy for Serious People	Oscar Wilde		d#	
@@ -70,13 +70,13 @@
 4363	Beyond Good and Evil	Friedrich Wilhelm Nietzsche		q	
 68283	The call of Cthulhu	H. P. Lovecraft		ewxy#	
 408	The Souls of Black Folk	W. E. B. Du Bois		!h	2
-61851	El crimen y el castigo	Fyodor Dostoyevsky	es	e#	
+61851	El crimen y el castigo	Fyodor Dostoyevsky	es	e#				Prestuplenie i nakazanie. Spanish
 61262	Poirot Investigates	Agatha Christie		+!ey#	
 58866	The Murder on the Links	Agatha Christie		+!e#	
 209	The Turn of the Screw	Henry James		ew	
 61168	The Man in the Brown Suit	Agatha Christie		+!ae#	
 46	A Christmas Carol in Prose; Being a Ghost Story of Christmas	Charles Dickens		+w#	
-1998	Thus Spake Zarathustra: A Book for All and None	Friedrich Wilhelm Nietzsche		+q#	
+1998	Thus Spake Zarathustra: A Book for All and None	Friedrich Wilhelm Nietzsche		+q#				Also sprach Zarathustra
 57669	The problem of Cell 13	Jacques Futrelle		+e	
 35	The Time Machine	H. G. Wells		x#	
 2465	Carmen	Prosper Mérimée		+el	
@@ -111,19 +111,19 @@
 78047	The dogaressas of Venice (the wives of the doges)	Edgcumbe Staley		#	3
 78079	Allgemeine Physiologie	Max Verworn	de	#	41
 78029	The dangerous game	William Le Queux		#	
-78026	Skizzen einer Fußreise durch Oesterreich, Steiermark, Kärnthen, Salzburg, Berchtesgaden, Tirol und Baiern nach…	Josef Kyselak	de	#	
+78026	Skizzen einer Fußreise durch Oesterreich, Steiermark, Kärnthen, Salzburg, Berchtesgaden, Tirol und Baiern nach…	Josef Kyselak	de	#				Skizzen einer Fussreise durch Oesterreich, Steiermark, Kärnthen, Salzburg, Berchtesgaden, Tirol und Baiern nach Wien, : nebst einer romantisch pittoresken Darstellung mehrerer Ritterburgen und ihrer Volkssagen, Gebirgsgegenden und Eisglätscher auf dieser Wanderung, unternommen im Jahre 1825 von Joseph Kyselak. (2/2)
 78041	En pays lointain	Jack London	fr	#	
 78011	Three sevens: A detective story	Perley Poore Sheehan		#	
 78039	Boston: a novel	Upton Sinclair		!#	
 78053	Field Artillery Training. 1914	Great Britain. War Office		#	3
-10	The King James Version of the Bible			r#	
+10	The King James Version of the Bible			r#				Holy Bible
 78020	The cruise of the Nona: The story of a cruise from Holyhead to the Wash, with reflections and judgments on…	Hilaire Belloc		#	
 78077	Cartels: challenge to a free world	Wendell Berge		#	
 78044	Claribel: or, Rest at last	Lucy Ellen Guernsey			
 78090	Blackwood's Edinburgh magazine, volume 456, no. 10, October 1853			#	
 78092	Records of Captain Clapperton's last expedition to Africa, Vol. 2 (of 2)	Richard Lander		#	
 78064	Lucifer: roman moderne	Maurice Magre	fr	#	
-78087	The black pearl	Marie Lion		#	
+78087	The black pearl	Marie Lion		#				Vers la lumière
 78078	The adventures of an ensign	Valentine Williams		#	
 78046	Joan and Co.	Frederick Orin Bartlett		#	
 78107	Body-build and its inheritance	Charles Benedict Davenport		#	3
@@ -146,7 +146,7 @@
 78106	Things near & far	Arthur Machen		w#	
 78032	Twelve years in the army: or, The incidents of a soldier's life	John G. Gollan		#	
 78012	Success	Una L. Silberrad		#	
-78069	Deux générations	Leo Tolstoy	fr	#	
+78069	Deux générations	Leo Tolstoy	fr	#				Dva gusara. French
 78112	Astronomy for beginners	Hereward Carrington		!#	
 78015	Khartoum, and the Blue and White Niles, Vol. 2 (of 2)	George Melly		#	
 78094	The haunting hand	Walter Adolphe Roberts		!#	
@@ -177,7 +177,7 @@
 78101	L'homme à l'Hispano: roman	Pierre Frondaie	fr	#	
 78018	Karavaani ja muita juttuja	Pentti Haanpää	fi		
 78097	Kevättuulahduksia: Runokokoelma	Niilo Mantere	fi		
-78042	Ihmisvihaaja: Viisinäytöksinen huvinäytelmä	Molière	fi		
+78042	Ihmisvihaaja: Viisinäytöksinen huvinäytelmä	Molière	fi					Le misanthrope. Finnish
 78051	Borrowed feathers	Ruth Lamb		l	
 78073	The winner and new...	Ib Melchior		!#	
 78023	Ash-Wednesday	T. S. Eliot		!#	
@@ -208,7 +208,7 @@
 78100	Läpi harmaan kiven: Kaksinäytöksinen näytelmä	J. A. Lehtinen	fi	!	
 78086	A municipal feud	Ernest Haycox		#	
 78054	Mallonga biografio de Henry Fawcett la blinda ĉefpoŝtestro de Anglujo: Por ĉiuj infanoj, ĉie	Winifred Holt	eo	#	
-175	The Phantom of the Opera	Gaston Leroux		+ew	
+175	The Phantom of the Opera	Gaston Leroux		+ew				Fantôme de l'Opéra
 78123	Un pis al ensanche: Comedia en un acte y en prosa	José Feliú y Codina	ca	#	
 78228	Two happy years in Ceylon	C. F. Gordon Cumming		#	9
 78113	Elämän urpuja	Viljami Vuokoski	fi		
@@ -252,19 +252,19 @@
 245	Life on the Mississippi	Mark Twain		bht#	26
 70008	Unnatural death	Dorothy L. Sayers		+!e#	
 1155	The Secret Adversary	Agatha Christie		+!ae#	
-132	The Art of War	Sunzi		!hz	
+132	The Art of War	Sunzi		!hz				Sunzi bing fa
 47715	The Works of William Shakespeare [Cambridge Edition] [Vol. 7 of 9]	William Shakespeare		+d#	
-996	Don Quixote	Miguel de Cervantes Saavedra			46
-103	Around the World in Eighty Days	Jules Verne		a#	
+996	Don Quixote	Miguel de Cervantes Saavedra			46			Don Quijote
+103	Around the World in Eighty Days	Jules Verne		a#				Le tour du monde en quatre-vingts jours
 113	The Secret Garden	Frances Hodgson Burnett		+c	
 26184	Simple Sabotage Field Manual	United States. Office of Strategic Services		hz#	
 72824	The mystery of the Blue Train	Agatha Christie		+!e#	
-589	Catriona	Robert Louis Stevenson		+ahl	
+589	Catriona	Robert Louis Stevenson		+ahl				David Balfour
 215	The call of the wild	Jack London		a#	
 468	Manon Lescaut	abbé Prévost		l	
 558	The Thirty-Nine Steps	John Buchan		+ae#	
 60316	The Bakhtyār Nāma: A Persian Romance			fhlv#	
-76639	Eloisa: or, A series of original letters	Jean-Jacques Rousseau		l#	
+76639	Eloisa: or, A series of original letters	Jean-Jacques Rousseau		l#				La nouvelle Héloïse
 72679	The lesser Key of Solomon, Goetia, the book of evil spirits: contains two hundred diagrams and seals for…			r#	9
 60979	Reminiscences of a Stock Operator	Edwin Lefevre		+bi#	
 135	Les Misérables	Victor Hugo		h#	10
@@ -282,7 +282,7 @@
 4280	The Critique of Pure Reason	Immanuel Kant		q#	
 236	The Jungle Book	Rudyard Kipling		+acy#	11
 48155	History of Ancient Pottery: Greek, Etruscan, and Roman. Volume 2 (of 2)	H. B. Walters and Samuel Birch		hj#	8
-2527	The Sorrows of Young Werther	Johann Wolfgang von Goethe		l	
+2527	The Sorrows of Young Werther	Johann Wolfgang von Goethe		l				Die Leiden des jungen Werther
 69566	The Egyptian Book of the dead			+fhrv	11
 27509	The 2006 CIA World Factbook	United States. Central Intelligence Agency		#	3
 76178	I am a woman	Ann Bannon		+l#	
@@ -312,14 +312,14 @@
 2002	Sonnets from the Portuguese	Elizabeth Barrett Browning		+lo#	
 2350	His last bow: Some later reminiscences of Sherlock Holmes	Arthur Conan Doyle		+ey#	
 19942	Candide	Voltaire			
-164	Twenty Thousand Leagues under the Sea	Jules Verne		ax	3
+164	Twenty Thousand Leagues under the Sea	Jules Verne		ax	3			Vingt mille lieues sous les mers / 20,000 Leagues Under the Sea
 22367	Die Verwandlung	Franz Kafka	de		
 2638	The Idiot	Fyodor Dostoyevsky		+	
 600	Notes from the Underground	Fyodor Dostoyevsky			
-4507	As a man thinketh	James Allen		q	
+4507	As a man thinketh	James Allen		q				As a Man Thinks
 1934	Songs of Innocence and of Experience	William Blake		+o#	37
-1212	Love and Freindship [sic]	Jane Austen		lu#	
-1685	The Mystery of the Yellow Room	Gaston Leroux		e#	
+1212	Love and Freindship [sic]	Jane Austen		lu#				Love and Friendship
+1685	The Mystery of the Yellow Room	Gaston Leroux		e#				Le mystère de la chambre jaune
 7256	The Gift of the Magi	O. Henry		+y	
 1600	Symposium	Plato		q	
 44526	Report on the Radiolaria Collected by H.M.S. Challenger During the Years 1873-1876, Second Part: Subclass…	Ernst Haeckel		s#	
@@ -329,16 +329,16 @@
 66452	Die Liebe: Novelle	Hans Kaltneker	de	+l#	
 76668	Trial by water	Sewell Peaslee Wright		!aly#	
 7142	The History of the Peloponnesian War	Thucydides		hz	
-3800	Ethics	Benedictus de Spinoza		q	
+3800	Ethics	Benedictus de Spinoza		q				Ethica / Ethica Ordine Geometrico Demonstrata
 1510	Love's Labour's Lost	William Shakespeare		+dlu-	
 16643	Essays by Ralph Waldo Emerson	Ralph Waldo Emerson		q	
-52319	The Genealogy of Morals	Friedrich Wilhelm Nietzsche		q#	
+52319	The Genealogy of Morals	Friedrich Wilhelm Nietzsche		q#				Zur Genealogie der Moral
 203	Uncle Tom's Cabin	Harriet Beecher Stowe		#	
-1608	Camille (La Dame aux Camilias)	Alexandre Dumas		l	
-1257	The three musketeers	Alexandre Dumas and Auguste Maquet		+a	
+1608	Camille (La Dame aux Camilias)	Alexandre Dumas		l				La dame aux camélias
+1257	The three musketeers	Alexandre Dumas and Auguste Maquet		+a				Les trois mousquetaires
 20228	Noli Me Tangere	José Rizal	tl	#	3
 15877	Thoughts of Marcus Aurelius Antoninus	Emperor of Rome Marcus Aurelius		bhq	
-61	The Communist Manifesto	Karl Marx and Friedrich Engels		hiq	
+61	The Communist Manifesto	Karl Marx and Friedrich Engels		hiq				Manifest der Kommunistischen Partei
 10615	An Essay Concerning Humane Understanding, Volume 1	John Locke		q#	
 12122	The Monkey's Paw	W. W. Jacobs		+wy#	
 271	Black Beauty: The autobiography of a horse	Anna Sewell		+c#	
@@ -358,7 +358,7 @@
 14591	Faust [part 1]. Translated Into English in the Original Metres	Johann Wolfgang von Goethe		+d#	4
 1322	Leaves of Grass	Walt Whitman		o#	
 26	Paradise Lost	John Milton		or	
-24869	The Rámáyan of Válmíki, translated into English verse	Valmiki		+fov	
+24869	The Rámáyan of Válmíki, translated into English verse	Valmiki		+fov				Ramayana
 57628	The Principles of Psychology, Volume 1 (of 2)	William James		pq#	
 29433	Nature	Ralph Waldo Emerson		qr	
 5000	The Notebooks of Leonardo Da Vinci — Complete	da Vinci Leonardo		bjs	
@@ -368,7 +368,7 @@
 21	Three hundred Aesop’s fables	Aesop		fv#	
 4217	A Portrait of the Artist as a Young Man	James Joyce		#	
 86	A Connecticut Yankee in King Arthur's Court	Mark Twain		ux#	26
-27673	Oedipus King of Thebes	Sophocles		+!dfv	
+27673	Oedipus King of Thebes	Sophocles		+!dfv				Oedipus Rex
 71865	Mrs. Dalloway	Virginia Woolf		#	
 11339	Aesop's Fables; a new translation	Aesop		cfv	5
 9662	An Enquiry Concerning Human Understanding	David Hume		hq	
@@ -389,7 +389,7 @@
 2162	Anarchism and Other Essays	Emma Goldman		b	
 70200	Pen-portraits of literary women: by themselves and others, Volume 2 (of 2)			b#	
 52263	The Twilight of the Idols; or, How to Philosophize with the Hammer. The Antichrist	Friedrich Wilhelm Nietzsche		!q	
-228	The Aeneid	Virgil		+fov	
+228	The Aeneid	Virgil		+fov				Aeneis
 5682	Fundamental Principles of the Metaphysic of Morals	Immanuel Kant		q	
 58031	Report of the President's Commission on the Assassination of President John F. Kennedy	United States. Warren Commission		h#	18
 815	Democracy in America — Volume 1	Alexis de Tocqueville		h#	
@@ -403,7 +403,7 @@
 5230	The Invisible Man: A Grotesque Romance	H. G. Wells		+x#	
 10661	A Selection from the Discourses of Epictetus with the Encheiridion	Epictetus		bhq	
 500	The Adventures of Pinocchio	Carlo Collodi		+!cf	
-6133	The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar	Maurice Leblanc		ae	
+6133	The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar	Maurice Leblanc		ae				Arsène Lupin, gentleman-cambrioleur
 1874	The Railway Children	E. Nesbit		+ac	
 58984	Audubon the Naturalist: A History of His Life and Time. Vol. 2 (of 2)	Francis Hobart Herrick		bhn#	3
 43453	A Pickle for the Knowing Ones	Timothy Dexter		bqu#	
@@ -414,17 +414,17 @@
 63754	All in the Day's Work: An Autobiography	Ida M. Tarbell		bh#	3
 289	The Wind in the Willows	Kenneth Grahame		c#	
 37423	How We Think	John Dewey		q	
-1524	Hamlet	William Shakespeare		+d-	
+1524	Hamlet	William Shakespeare		+d-				Hamlet, Prince of Denmark
 70377	Fifty years in Wall Street	Henry Clews		bhi#	19
 3330	The Analects of Confucius (from the Chinese Classics)	Confucius		qr	
 17489	Les misérables Tome I: Fantine	Victor Hugo	fr	+	
 11030	Incidents in the Life of a Slave Girl, Written by Herself	Harriet A. Jacobs		+b#	
 35899	The Philippines a Century Hence	José Rizal		h#	
-10676	The Reign of Greed	José Rizal		h#	
+10676	The Reign of Greed	José Rizal		h#				El Filibusterismo
 14328	The Consolation of Philosophy	Boethius		q	
 140	The Jungle	Upton Sinclair		!#	
 202	My Bondage and My Freedom	Frederick Douglass		bh	
-18857	A Journey to the Centre of the Earth	Jules Verne		ax	
+18857	A Journey to the Centre of the Earth	Jules Verne		ax				Voyage au centre de la terre
 17450	The Part Borne by the Dutch in the Discovery of Australia 1606-1765	J. E. Heeres		h#	
 2500	Siddhartha	Hermann Hesse		!q#	
 29765	Webster's Unabridged Dictionary				13
@@ -441,12 +441,12 @@
 348	Hesiod, the Homeric Hymns, and Homerica	Hesiod		fov#	
 46333	The social contract & discourses	Jean-Jacques Rousseau		!q	
 27558	The 2003 CIA World Factbook	United States. Central Intelligence Agency		#	3
-77935	The book of Enoch			#	
+77935	The book of Enoch			#				Ethiopic book of Enoch. English.
 73	The Red Badge of Courage: An Episode of the American Civil War	Stephen Crane		+hz#	
 3177	Roughing It	Mark Twain		tu#	22
 15272	Spenser's The Faerie Queene, Book I	Edmund Spenser		fov	
 64836	Jane Seton; or, The King's Advocate: A Scottish Historical Romance	James Grant		hl#	
-785	On the Nature of Things	Titus Lucretius Carus		q	
+785	On the Nature of Things	Titus Lucretius Carus		q				De rerum natura
 45502	How the Other Half Lives: Studies Among the Tenements of New York	Jacob A. Riis		h#	3
 902	The Happy Prince, and Other Tales	Oscar Wilde		+cfy#	4
 940	The Last of the Mohicans; A narrative of 1757	James Fenimore Cooper		ahz#	4
@@ -454,30 +454,30 @@
 6087	The Vampyre; a Tale	John William Polidori		wx	
 11231	Bartleby, the Scrivener: A Story of Wall-Street	Herman Melville		y	
 50954	The Complete Poetic and Dramatic Works of Robert Browning	Robert Browning		do#	3
-59	Discourse on the Method of Rightly Conducting One's Reason and of Seeking Truth in the Sciences	René Descartes		hq	
+59	Discourse on the Method of Rightly Conducting One's Reason and of Seeking Truth in the Sciences	René Descartes		hq				Discours de la méthode
 1533	Macbeth	William Shakespeare		+d-	
 48320	Adventures of Sherlock Holmes	Arthur Conan Doyle		+ey#	2
 421	Kidnapped	Robert Louis Stevenson		+ah#	20
 1041	Shakespeare's Sonnets	William Shakespeare		o#	
 580	The Pickwick Papers	Charles Dickens		u#	37
-8710	The Doré Bible Gallery, Complete			+jr#	18
+8710	The Doré Bible Gallery, Complete			+jr#	18			The Doré Gallery of Bible Illustrations, Complete
 852	Democracy and Education: An Introduction to the Philosophy of Education	John Dewey		q	
 110	Tess of the d'Urbervilles: A Pure Woman	Thomas Hardy			
 1012	La Divina Commedia di Dante	Dante Alighieri	it	o	
 76412	Le cas étrange du docteur Jekyll; Un logement pour la nuit	Robert Louis Stevenson	fr	ewxy#	
 4705	A Treatise of Human Nature	David Hume		q	
 599	Vanity Fair	William Makepeace Thackeray		#	
-1268	The Mysterious Island	Jules Verne		ax	
+1268	The Mysterious Island	Jules Verne		ax				L'île mystérieuse
 139	The Lost World	Arthur Conan Doyle		ax	
 67804	The First of the English: A Novel	Archibald Clavering Gunter		ahl#	
 1079	The life and opinions of Tristram Shandy, gentleman	Laurence Sterne		u	
 2650	Du côté de chez Swann	Marcel Proust	fr		
 24571	Der Struwwelpeter	Heinrich Hoffmann	de	+cu#	4
-51356	The Birth of Tragedy; or, Hellenism and Pessimism	Friedrich Wilhelm Nietzsche		q#	
+51356	The Birth of Tragedy; or, Hellenism and Pessimism	Friedrich Wilhelm Nietzsche		q#				Die Geburt der Tragödie
 44525	Report on the Radiolaria Collected by H.M.S. Challenger During the Years 1873-1876, First Part: Porulosa…	Ernst Haeckel		s#	
 2040	Confessions of an English Opium-Eater	Thomas De Quincey		bw	
 47476	Poems of American History			!ho#	
-51252	The Book of the Thousand Nights and a Night — Volume 01 (of 10)			aflv	
+51252	The Book of the Thousand Nights and a Night — Volume 01 (of 10)			aflv				1001 Nights / Arabian Nights
 22381	Myths and Legends of Ancient Greece and Rome	E. M. Berens		fv	
 13415	The Lady with the Dog and Other Stories	Anton Pavlovich Chekhov		y	
 1747	The Red Seal	Natalie Sumner Lincoln		e	
@@ -492,10 +492,10 @@
 1	The Declaration of Independence of the United States of America	Thomas Jefferson		hq#	2
 22298	Practical Mechanics for Boys	James Slough Zerbe		c#	
 7700	Lysistrata	Aristophanes		+!dhu	
-216	The Tao Teh King, or the Tao and its Characteristics	Laozi		oqr	
+216	The Tao Teh King, or the Tao and its Characteristics	Laozi		oqr				Tao Te Ching
 5921	The History of Don Quixote, Volume 1, Complete	Miguel de Cervantes Saavedra		#	21
 2850	The Wars of the Jews; Or, The History of the Destruction of Jerusalem	Flavius Josephus		hz	
-227	Aeneidos	Virgil	la	fov	
+227	Aeneidos	Virgil	la	fov				Aeneis
 10681	Roget's Thesaurus of English Words and Phrases	Peter Mark Roget			2
 16317	The Art of Public Speaking	J. Berg Esenwein and Dale Carnegie			
 1672	Gorgias	Plato		q	
@@ -525,12 +525,12 @@
 6435	The Principles of Scientific Management	Frederick Winslow Taylor		i	
 7205	Also sprach Zarathustra: Ein Buch für Alle und Keinen	Friedrich Wilhelm Nietzsche	de	+q#	
 3268	The Mysteries of Udolpho	Ann Ward Radcliffe		elw#	
-45631	Twelve Years a Slave	Solomon Northup		bh#	
+45631	Twelve Years a Slave	Solomon Northup		bh#				12 Years a Slave Narrative of Solomon Northup, a Citizen of New-York, Kidnapped in Washington City in 1841, and Rescued in 1853, from a Cotton Plantation near the Red River in Louisiana
 53419	Twenty-Five Ghost Stories			ewy#	
 33870	Chess Fundamentals	José Raúl Capablanca		+	15
 19322	The Antichrist	Friedrich Wilhelm Nietzsche		qr	
 42389	The Pirate	Walter Scott		ahl	
-66048	The Interpretation of Dreams	Sigmund Freud		p#	
+66048	The Interpretation of Dreams	Sigmund Freud		p#				Die Traumdeutung
 14209	The Kybalion	Three Initiates		qr	
 7213	My Life and Work	Henry Ford and Samuel Crowther		bi	
 5116	Pragmatism: A New Name for Some Old Ways of Thinking	William James		q	
@@ -540,13 +540,13 @@
 43671	A History of Epidemics in Britain, Volume 2 (of 2)	Charles Creighton		h#	
 18947	The Younger Edda; Also called Snorre's Edda, or The Prose Edda	Snorri Sturluson		fv	
 57336	Ancient Britain and the Invasions of Julius Caesar	T. Rice Holmes		h#	3
-41360	The Elementary Forms of the Religious Life	Émile Durkheim		r	
+41360	The Elementary Forms of the Religious Life	Émile Durkheim		r				Les formes élémentaires de la vie religieuse
 40533	The Life of John Marshall, Volume 4: The building of the nation, 1815-1835	Albert J. Beveridge		bh	3
 4276	North and South	Elizabeth Cleghorn Gaskell		#	
 932	The Fall of the House of Usher	Edgar Allan Poe		wxy	
 146	A Little Princess	Frances Hodgson Burnett		+c	
 45304	The City of God, Volume I	Augustine		hqr#	
-2610	Notre-Dame de Paris	Victor Hugo		h#	
+2610	Notre-Dame de Paris	Victor Hugo		h#				The Hunchback of Notre Dame
 1200	Gargantua and Pantagruel	François Rabelais		u#	8
 60976	Rip Van Winkle	Washington Irving		fvxy#	8
 3176	The Innocents Abroad	Mark Twain		tu#	9
@@ -557,7 +557,7 @@
 45634	Myths of the Cherokee	James Mooney		fhv#	5
 75643	The Black Abbot	Edgar Wallace		+e#	
 27200	Fairy Tales of Hans Christian Andersen	H. C. Andersen		+cfv	
-50922	Perpetual Peace: A Philosophical Essay	Immanuel Kant		hq#	
+50922	Perpetual Peace: A Philosophical Essay	Immanuel Kant		hq#				Zum ewigen Frieden
 27279	Southern Literature From 1579-1895	Louise Manly		h	4
 159	The island of Doctor Moreau	H. G. Wells		+x#	
 5314	Household Tales by Brothers Grimm	Jacob Grimm and Wilhelm Grimm		+fvy	
@@ -580,7 +580,7 @@
 3011	The Lady of the Lake	Walter Scott		ahlo	
 21300	Cowboy songs, and other frontier ballads			+fov	
 2009	The Origin of Species by Means of Natural Selection	Charles Darwin		hs	
-6400	The Lives of the Twelve Caesars, Complete	Suetonius		bh	
+6400	The Lives of the Twelve Caesars, Complete	Suetonius		bh				De vita Caesarum
 76728	Helen Vardon's confession	R. Austin Freeman		e#	
 2853	Quo Vadis: A Narrative of the Time of Nero	Henryk Sienkiewicz		h	
 15474	The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 1			fv	
@@ -592,7 +592,7 @@
 17989	Le comte de Monte-Cristo, Tome I	Alexandre Dumas and Auguste Maquet	fr	ah	
 55059	Modern English biography, volume 1 (of 6), A-H	Frederic Boase		b#	2
 51143	The Waterloo Roll Call	Charles Dalton		+bhz#	
-25282	The Jewish State	Theodor Herzl		!hr	
+25282	The Jewish State	Theodor Herzl		!hr				Der Judenstaat
 23042	The Tempest	William Shakespeare		+d#	
 42681	The Hero of the People: A Historical Romance of Love, Liberty and Loyalty	Alexandre Dumas		hl#	
 19725	The History of Rome, Books 01 to 08	Livy		h	
@@ -602,7 +602,7 @@
 1642	Euthyphro	Plato		q	
 20738	Diccionario Ingles-Español-Tagalog	Sofronio G. Calderón			
 57426	Baron Trump's Marvellous Underground Journey	Ingersoll Lockwood		acx#	2
-7178	Swann's Way	Marcel Proust			
+7178	Swann's Way	Marcel Proust						Du côté de chez Swann / In Search of Lost Time / Remembrance of Things Past
 2419	La dame aux camélias	Alexandre Dumas	fr	l	
 131	The Pilgrim's Progress from this world to that which is to come	John Bunyan		r	
 551	The Land That Time Forgot	Edgar Rice Burroughs		ax#	
@@ -611,7 +611,7 @@
 1153	The Chessmen of Mars	Edgar Rice Burroughs		ax	
 541	The Age of Innocence	Edith Wharton		l	
 5946	The History of Don Quixote, Volume 2, Complete	Miguel de Cervantes Saavedra		#	26
-1653	The Imitation of Christ	à Kempis Thomas		qr	
+1653	The Imitation of Christ	à Kempis Thomas		qr				Imitatio Christi
 43945	A Treatise Upon the Law of Copyright in the United Kingdom and the Dominions of the Crown,	Evan James MacGillivray		#	
 1564	Boswell's Life of Johnson	James Boswell		!b	
 3189	Sketches New and Old	Mark Twain		uy#	9
@@ -632,7 +632,7 @@
 38427	The World as Will and Idea (Vol. 1 of 3)	Arthur Schopenhauer		q	
 59386	The history of human marriage	Edward Westermarck		#	
 8578	The Grand Inquisitor	Fyodor Dostoyevsky		dqr	
-55179	One of the Six Hundred: A Novel	James Grant		ahl#	
+55179	One of the Six Hundred: A Novel	James Grant		ahl#				1 of the 600: A Novel
 76411	The last dragon	Dan Totheroh		+!acx#	
 1680	At the Sign of the Cat and Racket	Honoré de Balzac		l	
 149	The Lost Continent	Edgar Rice Burroughs		ax	
@@ -641,7 +641,7 @@
 12238	Science in the Kitchen	E. E. Kellogg		k#	3
 7439	English Fairy Tales			+cfv	
 9105	Reflections; or Sentences and Moral Maxims	François duc de La Rochefoucauld		q	
-65903	Psychology of the Unconscious	C. G. Jung		!fpqv#	2
+65903	Psychology of the Unconscious	C. G. Jung		!fpqv#	2			Wandlungen und Symbole der Libido
 6081	Biographia Literaria	Samuel Taylor Coleridge		b#	
 53874	Under the Red Dragon: A Novel	James Grant		hl	
 33504	Opticks: or, A treatise of the reflections, refractions, inflections and colours of light	Isaac Newton		s	
@@ -652,7 +652,7 @@
 53154	Cameron of Lochiel	Philippe Aubert de Gaspé		hl#	
 47530	Oliver Twist, Vol. 2 (of 3)	Charles Dickens		e#	
 12030	The Spectator, Volumes 1, 2 and 3	Joseph Addison and Richard Steele			3
-48433	Kant's Critique of Judgement	Immanuel Kant		q#	
+48433	Kant's Critique of Judgement	Immanuel Kant		q#				Kritik der Urteilskraft
 49987	Forest Days: A Romance of Old Times	G. P. R. James		hl	
 37499	Napoleon's Letters to Josephine, 1796-1812	Emperor of the French Napoleon I		bh	
 13529	The Influence of Sea Power Upon History, 1660-1783	A. T. Mahan		hz	4
@@ -667,8 +667,8 @@
 512	Mosses from an old manse	Nathaniel Hawthorne		w#	
 64488	Roman Stoicism	Edward Vernon Arnold		hqr#	
 4093	Hedda Gabler	Henrik Ibsen		+d	
-52881	The Joyful Wisdom ("La Gaya Scienza")	Friedrich Wilhelm Nietzsche		q#	
-1754	The sea-gull	Anton Pavlovich Chekhov		+d	
+52881	The Joyful Wisdom ("La Gaya Scienza")	Friedrich Wilhelm Nietzsche		q#				Fröhliche Wissenschaft
+1754	The sea-gull	Anton Pavlovich Chekhov		+d				The seagull
 49322	The Skirts of the Great City	N. D'Anvers		h#	11
 30	The Bible, King James Version, Complete			fhrv#	
 60	The Scarlet Pimpernel	Emmuska Orczy Orczy		ah	
@@ -680,13 +680,13 @@
 1353	Off on a Comet! a Journey through Planetary Space	Jules Verne		ax	
 57009	History of Lace	Bury Palliser		hj#	50
 42486	The Two Magics: The Turn of the Screw, Covering End	Henry James		+e	
-44608	The Bābur-nāma in English (Memoirs of Bābur)	Emperor of Hindustan Babur		bh#	2
+44608	The Bābur-nāma in English (Memoirs of Bābur)	Emperor of Hindustan Babur		bh#	2			Bāburnāmah
 44833	Chaucer's Works, Volume 2 — Boethius and Troilus	Geoffrey Chaucer		+loq#	
 7164	Gitanjali	Rabindranath Tagore		+or#	
-31	Plays of Sophocles: Oedipus the King; Oedipus at Colonus; Antigone	Sophocles		+d	
+31	Plays of Sophocles: Oedipus the King; Oedipus at Colonus; Antigone	Sophocles		+d				Oedipus Trilogy / Oedipus Rex
 20476	Hymns for Christian Devotion	John G. Adams and E. H. Chapin		+or	
 967	Nicholas Nickleby	Charles Dickens		#	24
-34206	The Thousand and One Nights, Vol. I.			fv	15
+34206	The Thousand and One Nights, Vol. I.			fv	15			1001 Nights / Arabian Nights
 1064	The Masque of the Red Death	Edgar Allan Poe		wy	
 40361	The Air Pirate	Guy Thorne		+ae	
 38145	Human, All Too Human: A Book for Free Spirits	Friedrich Wilhelm Nietzsche		q	
@@ -694,7 +694,7 @@
 4650	Candide, ou l'optimisme	Voltaire	fr	q	
 11757	The Velveteen Rabbit	Margery Williams Bianco		+c	
 33310	On The Principles of Political Economy, and Taxation	David Ricardo		i	
-14568	Sir Gawayne and the Green Knight			+fov	
+14568	Sir Gawayne and the Green Knight			+fov				Gawain and the Grene Knight
 50290	Space Station 1	Frank Belknap Long		!elx#	
 3623	The Golden Bough: A Study of Magic and Religion	James George Frazer		frv	
 10732	The Essays of Arthur Schopenhauer; Studies in Pessimism	Arthur Schopenhauer		q	
@@ -706,7 +706,7 @@
 14155	Madame Bovary	Gustave Flaubert	fr		
 2981	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Complete	Giacomo Casanova		#	9
 23634	Italian Popular Tales	Thomas Frederick Crane		+fv	
-75011	All quiet on the Western Front	Erich Maria Remarque		+!hz#	
+75011	All quiet on the Western Front	Erich Maria Remarque		+!hz#				Im Westen nichts Neues
 398	The First Book of Adam and Eve	Rutherford Hayes Platt		+!fv	
 30155	Relativity: The Special and General Theory	Albert Einstein		s#	
 76049	Dancing Devil range	W. C. Tuttle		+!ae#	
@@ -730,12 +730,12 @@
 68470	Fossil plants, Vol. 2: A text-book for students of botany and geology	A. C. Seward		s#	38
 10897	The Wendigo	Algernon Blackwood		fvw	
 28046	Critical and Historical Essays, Volume III (of 3)	Thomas Babington Macaulay Macaulay		h	
-29728	Cookery and Dining in Imperial Rome	Apicius		hk	2
+29728	Cookery and Dining in Imperial Rome	Apicius		hk	2			De re coquinaria
 34811	Buddenbrooks: Verfall einer Familie	Thomas Mann	de	#	
 22373	Russian Fairy Tales: A Choice Collection of Muscovite Folk-lore			+fv	
 54219	A Little English Gallery	Louise Imogen Guiney		bh#	
 17393	Men and Women	Robert Browning		o	
-36098	The Flowers of Evil	Charles Baudelaire		!o	
+36098	The Flowers of Evil	Charles Baudelaire		!o				Les Fleurs du Mal
 76261	Tales of terror	Dick Donovan		ewxy#	
 20848	An Elementary Study of Chemistry	William McPherson and William Edwards Henderson		s	3
 76084	The Nowadays Girls in the Adirondacks: or, The deserted bungalow on Saranac Lake	Gertrude Hall Brownell		+!ace#	
@@ -779,10 +779,10 @@
 42243	The Hour of the Dragon	Robert E. Howard		+ax#	
 201	Flatland: A Romance of Many Dimensions	Edwin Abbott Abbott		x	
 59112	R.U.R. (Rossum's Universal Robots)	Karel Čapek		+!dx#	
-75967	Dr. Mabuse, master of mystery: a novel	Norbert Jacques		+e#	
+75967	Dr. Mabuse, master of mystery: a novel	Norbert Jacques		+e#				Dr. Mabuse, der Spieler
 76540	Les Mémoires d'un Parapluie	Elisabeth Galos Houdetot	fr	cx#	5
 76857	I, Mars	Ray Bradbury		!xy#	
-5683	The Critique of Practical Reason	Immanuel Kant		q	
+5683	The Critique of Practical Reason	Immanuel Kant		q				Kritik der praktischen Vernunft
 76812	Fighting for fortune: or, Making a place for himself	Roy Franklin		ace#	
 75998	Daredevil	Leslie Charteris		+!ae#	
 14988	Cicero's Tusculan Disputations	Marcus Tullius Cicero		q	
@@ -791,7 +791,7 @@
 20158	The Works of Lord Byron. Vol. 4	George Gordon Byron Byron		o	
 48991	Leyte: The Return to the Philippines	M. Hamlin Cannon		!hz#	12
 74335	The Ghost-dance religion and the Sioux outbreak of 1890: Fourteenth annual report of the Bureau of Ethnology…	James Mooney		hr#	23
-33900	Principles of Orchestration, with Musical Examples Drawn from His Own Works	Nikolay Rimsky-Korsakov		j	12
+33900	Principles of Orchestration, with Musical Examples Drawn from His Own Works	Nikolay Rimsky-Korsakov		j	12			Osnovy orkestrovki / Основы оркестровки
 66583	The magic of jewels and charms	George Frederick Kunz		fhv#	12
 76072	The mystery of Angelina Frood	R. Austin Freeman		+e#	
 75896	Arsène Lupin intervenes	Maurice Leblanc		e#	
@@ -828,9 +828,9 @@
 75949	Terror keep	Edgar Wallace		+el#	
 76603	Karl Grier: The strange story of a man with a sixth sense	Louis Tracy		aex#	
 75858	The strange countess	Edgar Wallace		+e#	
-42474	1000 Mythological Characters Briefly Described	Edward Sylvester Ellis		fv#	
+42474	1000 Mythological Characters Briefly Described	Edward Sylvester Ellis		fv#				One Thousand Mythological Characters Briefly Described Adapted to Private Schools, High Schools and Academies
 75937	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 153, vol. III, December 4, 1886			eloy#	
-76433	La marque des quatre	Arthur Conan Doyle	fr	e#	
+76433	La marque des quatre	Arthur Conan Doyle	fr	e#				The sign of the four. French
 76541	Red aces: Being three cases of Mr. Reeder	Edgar Wallace		+ey#	
 76493	The new terror	Gaston Leroux		e#	
 21190	Expositions of Holy Scripture	Alexander Maclaren		r	
@@ -839,7 +839,7 @@
 76413	Slighted love: or, At her heart's expense	Alex. McVeigh Miller		+el#	
 8419	The Journals of Lewis and Clark, 1804-1806	Meriwether Lewis and William Clark		abht	
 76476	Missing men	Vincent Starrett		+!ey#	
-67799	The Book of the Courtier	Baldassarre Castiglione		dh#	8
+67799	The Book of the Courtier	Baldassarre Castiglione		dh#	8			Il libro del cortegiano
 76442	The dryad: a novel	Justin H. McCarthy		lx#	
 76689	Snow-blind	Albert M. Treynor		ae#	
 76212	Kate plus 10	Edgar Wallace		+e#	
@@ -860,13 +860,13 @@
 1872	The Red House Mystery	A. A. Milne		+e#	
 75808	Four square Jane	Edgar Wallace		+e#	
 5225	The Satyricon — Complete	Petronius Arbiter		#	4
-76186	Lord Lister No. 0032: De blauwe dood	Kurt Matull and Theo von Blankensee	nl	e	
+76186	Lord Lister No. 0032: De blauwe dood	Kurt Matull and Theo von Blankensee	nl	e				Der blaue Tod. German
 76849	This star shall be free	Murray Leinster		!xy#	
-76520	Hänen viimeinen tervehdyksensä: Muutamia muistelmia Sherlock Holmesista	Arthur Conan Doyle	fi	ey	
+76520	Hänen viimeinen tervehdyksensä: Muutamia muistelmia Sherlock Holmesista	Arthur Conan Doyle	fi	ey				His last bow. Finnish
 76759	The strange house: or, A moment's mistake	Catharine Shaw		e	3
 74723	The first voyage round the world, by Magellan: translated from the accounts of Pigafetta, and other…	Antonio Pigafetta		ht#	4
 76208	His brother's keeper	W. C. Tuttle		+!ey#	
-38219	A General Introduction to Psychoanalysis	Sigmund Freud		p#	
+38219	A General Introduction to Psychoanalysis	Sigmund Freud		p#				Vorlesungen zur Einführung in die Psychoanalyse
 41006	The Fairy Mythology	Thomas Keightley		fv	
 269	Beasts and Super-Beasts	Saki		uy	
 2620	The Home Book of Verse — Volume 2	Burton Egbert Stevenson		+!lo	
@@ -889,12 +889,12 @@
 62704	The Natural History of Pliny, Volume 6 (of 6)	the Elder Pliny		hn#	
 76187	Lord Lister No. 0126: Het politieraadsel	Kurt Matull and Theo von Blankensee	nl	ae	
 76730	Terveeks' — Buddha!	Sulo-Weikko Pekkola	fi	t	
-76334	Ikuinen rakastaja	Edgar Rice Burroughs	fi	!alx	
+76334	Ikuinen rakastaja	Edgar Rice Burroughs	fi	!alx				The eternal lover. Finnish
 35451	Medea of Euripides	Euripides		+!dfv	
 76983	Skeeter Bill comes to town	W. C. Tuttle		!aey#	
 76496	Morgue kadun kauhu	Edgar Allan Poe	fi	ey	
 21092	On the Trail of the Space Pirates	Carey Rockwell		+!ax#	
-76381	Ei niin salattua, ettei ilmi tulisi: Tositapahtumiin perustuva kertomus		fi	e	
+76381	Ei niin salattua, ettei ilmi tulisi: Tositapahtumiin perustuva kertomus		fi	e				En lærerig fortælling. Finnish
 32854	Arsène Lupin, gentleman-cambrioleur	Maurice Leblanc	fr	e	
 76724	La chasse au météore	Jules Verne	fr	x#	8
 14977	The Red Record	Ida B. Wells-Barnett		h	
@@ -909,13 +909,13 @@
 38674	De la terre à la lune, trajet direct en 97 heures 20 minutes	Jules Verne	fr	ax	9
 7524	The Germany and the Agricola of Tacitus	Cornelius Tacitus		bh	
 26095	The Athenian Constitution	Aristotle		h	
-75789	Markiisittaren rikos	E. T. A. Hoffmann	fi	e	
+75789	Markiisittaren rikos	E. T. A. Hoffmann	fi	e				Die Marquise de la Pivardiere. Finnish
 48893	Mademoiselle de Maupin, Volume 1 (of 2)	Théophile Gautier		l#	2
 1643	Meno	Plato		q	
-77109	A journey to the world under-ground	Ludvig Holberg		ux#	
+77109	A journey to the world under-ground	Ludvig Holberg		ux#				Nicolai Klimii iter subterraneum
 284	The House of Mirth	Edith Wharton		#	
 53277	The Every-day Book and Table Book. v. 3 (of 3)	William Hone		h#	11
-76501	Ruhtinatar Aurore: (»Königsmark»)	Pierre Benoît	fi	!ehl	
+76501	Ruhtinatar Aurore: (»Königsmark»)	Pierre Benoît	fi	!ehl				Kœnigsmark. Finnish
 11438	The Willows	Algernon Blackwood		wx	
 76140	L'esca del pecat	M. Figuerola Aldroféu	ca	e#	
 1726	Theaetetus	Plato		q	
@@ -923,7 +923,7 @@
 22091	The best short stories of 1920, and the yearbook of the American short story			+y	
 40580	A general history of the pyrates: from their first rise and settlement in the island of Providence, to the…	Charles Johnson		hz	
 77056	The dream detective	Sax Rohmer		!ey#	
-445	The crowd: A study of the popular mind	Gustave Le Bon		p	
+445	The crowd: A study of the popular mind	Gustave Le Bon		p				Psychologie des foules
 22120	Chaucer's Works, Volume 4 — The Canterbury Tales	Geoffrey Chaucer	enm	+o#	
 26416	The Naval History of the United States. Volume 2	Willis J. Abbot		hz	8
 76659	The seventh shot: A detective story	Herman Landon		+!e#	
@@ -932,7 +932,7 @@
 550	Silas Marner	George Eliot		#	
 55300	Society as I Have Found It	Ward McAllister		bh#	4
 17161	Max und Moritz: Eine Bubengeschichte in sieben Streichen	Wilhelm Busch	de	+cou	12
-46440	A Journal of the First Voyage of Vasco da Gama 1497-1499			ht#	3
+46440	A Journal of the First Voyage of Vasco da Gama 1497-1499			ht#	3			Roteiro da viagem de Vasco da Gama
 76543	Tuhatvuotinen valtakunta: Nelinäytöksinen näytelmä Upton Sinclairin romaanin mukaan	Heikki Välisalmi and Upton Sinclair	fi	!dx	
 22722	Woordenlijst voor de spelling der Nederlandsche Taal	M. de Vries and L. A. te Winkel	nl		
 1057	Poems, with The Ballad of Reading Gaol	Oscar Wilde		o	
@@ -968,7 +968,7 @@
 2885	The House of the Wolfings	William Morris		fhvx	
 10657	"De Bello Gallico" and Other Commentaries	Julius Caesar		hz	
 41232	Hungry Hearts	Anzia Yezierska		+!	
-26009	Adventures of a Young Naturalist	Lucien Biart		acn	8
+26009	Adventures of a Young Naturalist	Lucien Biart		acn	8			Aventures d'un jeune naturaliste
 77001	Moon of madness	Sax Rohmer		!ael#	
 16119	Doctrina Christiana			!hr	3
 66785	The Poems of Felicia Hemans	Mrs. Hemans		o#	
@@ -978,7 +978,7 @@
 21583	Children of the Tenements	Jacob A. Riis		y	
 45917	Origin of Cultivated Plants	Alphonse de Candolle		hs#	
 2825	Undine	Friedrich Heinrich Karl La Motte-Fouqué		flvx	
-76903	The Copper House: A detective story	Julius Regis		eh#	
+76903	The Copper House: A detective story	Julius Regis		eh#				Kopparhuset
 21615	Curiosities of Literature, Vol. 1	Isaac Disraeli		#	
 41617	A Complete Guide to Heraldry	Arthur Charles Fox-Davies		h	17
 77069	Murder in the Gilded Cage	Samuel Spewack		!e#	
@@ -988,7 +988,7 @@
 7999	The Bible, King James Version, Complete Contents			r	
 77022	The porcelain mask: A detective story	John Jay Chichester		e#	
 11945	Essays of Schopenhauer	Arthur Schopenhauer		q	
-5097	Vingt mille Lieues Sous Les Mers — Complete	Jules Verne	fr	ax	
+5097	Vingt mille Lieues Sous Les Mers — Complete	Jules Verne	fr	ax				20000 Lieues Sous Les Mers — Complete
 36238	The Mantle, and Other Stories	Nikolai Vasilevich Gogol		y	
 28	The Fables of Aesop	Aesop		+cfvy#	
 4583	Dialogues Concerning Natural Religion	David Hume		qr	
@@ -1304,7 +1304,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 17366	Notes on Nursing: What It Is, and What It Is Not	Florence Nightingale			
 944	The Voyage of the Beagle	Charles Darwin		st	3
 76981	Saved from herself: or, On the edge of doom	Adelaide Stirling		el#	
-1081	Dead Souls	Nikolai Vasilevich Gogol		#	
+1081	Dead Souls	Nikolai Vasilevich Gogol		#				Mertvye dushi
 1254	Cyrano de Bergerac	Edmond Rostand		+d	
 1450	Pollyanna	Eleanor H. Porter		+c	
 23772	Devotions Upon Emergent Occasions; Together with Death's Duel	John Donne		qr	
@@ -1312,7 +1312,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 57821	Scenes in the Life of Harriet Tubman	Sarah H. Bradford		bh#	
 31543	A Concise Anglo-Saxon Dictionary	J. R. Clark Hall			
 21006	The Governments of Europe	Frederic Austin Ogg		h	
-4352	Laughter: An Essay on the Meaning of the Comic	Henri Bergson		q	
+4352	Laughter: An Essay on the Meaning of the Comic	Henri Bergson		q				Le rire
 790	Lady Windermere's Fan	Oscar Wilde		+d	
 76713	Blue eyes and diamonds	Lemuel De Bra		ey#	
 22542	Jesus the Christ	James E. Talmage		r	
@@ -1322,8 +1322,8 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 54138	Camp Cookery. How to Live in Camp	Maria Parloa		+k#	
 77031	Just a bit too fast	Hal Moore		ey#	
 76765	Lord Lister No. 0333: De liefde van een bokser	Kurt Matull and others	nl	!ae	
-11136	A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind	Jean-Jacques Rousseau		hq	
-26163	Creative Evolution	Henri Bergson		q	
+11136	A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind	Jean-Jacques Rousseau		hq				Discours sur l'origine et les fondements de l'inégalité parmi les hommes
+26163	Creative Evolution	Henri Bergson		q				Evolution créatrice
 52821	Kant's Prolegomena to Any Future Metaphysics	Immanuel Kant		q	
 1522	Julius Caesar	William Shakespeare		+d-	
 61751	The Book of the Sword	Richard Francis Burton		fhvz#	7
@@ -1348,7 +1348,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 208	Daisy Miller: A Study	Henry James			
 1280	Spoon River Anthology	Edgar Lee Masters		o#	
 56463	Bacon's Essays, and Wisdom of the Ancients	Francis Bacon		q#	
-77086	Les cœurs les plus farouches	James Oliver Curwood	fr	ae#	
+77086	Les cœurs les plus farouches	James Oliver Curwood	fr	ae#				Isobel. French
 22456	The Aeneid of Virgil	Virgil		fov	
 23403	Special Report on Diseases of the Horse	United States. Bureau of Animal Industry and others		n	15
 4320	An Enquiry Concerning the Principles of Morals	David Hume		q	
@@ -1356,18 +1356,18 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 830	The Argonautica	Rhodius Apollonius		fov#	
 17090	Random Reminiscences of Men and Events	John D. Rockefeller		bi	
 21990	The Campaign of 1776 around New York and Brooklyn	Henry Phelps Johnston		hz	3
-3350	The Wandering Jew — Complete	Eugène Sue		afv	
+3350	The Wandering Jew — Complete	Eugène Sue		afv				Le Juif errant
 77009	Ihmisten kapina: Kolminäytöksinen draama	Lauri Haarla	fi	dx	
 700	The Old Curiosity Shop	Charles Dickens			
 107	Far from the Madding Crowd	Thomas Hardy		l#	
 3794	L. Annaeus Seneca on Benefits	Lucius Annaeus Seneca		q	
-18575	One Hundred Merrie And Delightsome Stories			uy#	24
-50572	Goethe's Theory of Colours	Johann Wolfgang von Goethe		jqs#	
+18575	One Hundred Merrie And Delightsome Stories			uy#	24			Cent nouvelles nouvelles
+50572	Goethe's Theory of Colours	Johann Wolfgang von Goethe		jqs#				Zur Farbenlehre
 45524	The Open Boat and Other Stories	Stephen Crane		+y#	
 10900	The King James Bible			r	
 21353	Civics and Health	William H. Allen		!	13
 38049	Louisa May Alcott : Her Life, Letters, and Journals	Louisa May Alcott		b#	
-30201	In Praise of Folly	Desiderius Erasmus			11
+30201	In Praise of Folly	Desiderius Erasmus			11			Moriae encomium
 9294	The Exploring Expedition to the Rocky Mountains, Oregon and California	John Charles Frémont		aht	
 8954	Lady Audley's Secret	M. E. Braddon		e	
 1750	Laws	Plato		q	
@@ -1385,7 +1385,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 1883	The Wife, and Other Stories	Anton Pavlovich Chekhov		y	
 41785	Archaic England: an essay in deciphering prehistory from megalithic monuments, earthworks, customs, coins…	Harold Bayley		fhv#	16
 1572	Timaeus	Plato		q	
-76923	Musta helmi	Victorien Sardou	fi	!el	
+76923	Musta helmi	Victorien Sardou	fi	!el				La perle noir. Finnish
 77	The House of the Seven Gables	Nathaniel Hawthorne			
 68693	History of the inductive sciences, from the earliest to the present time	William Whewell		hs#	
 1906	Erewhon; Or, Over the Range	Samuel Butler		#	
@@ -1393,7 +1393,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 52915	The Will to Power: An Attempted Transvaluation of All Values. Book III and IV	Friedrich Wilhelm Nietzsche		!q#	
 17976	Autobiography of Andrew Carnegie	Andrew Carnegie		bh	
 14640	McGuffey's First Eclectic Reader, Revised Edition	William Holmes McGuffey		+c	
-2446	An Enemy of the People	Henrik Ibsen		+d	
+2446	An Enemy of the People	Henrik Ibsen		+d				En folkefiende
 73533	The poetic Edda: Translated from the Icelandic with an introduction and notes			fov#	
 3707	The Trimmed Lamp, and Other Stories of the Four Million	O. Henry		+y	
 18897	The Epic of Gilgamish	Stephen Langdon		fv	
@@ -1411,7 +1411,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 130	Orthodoxy	G. K. Chesterton		qr	
 172	The Haunted Bookshop	Christopher Morley		+!	
 10607	The Real Mother Goose			+co	16
-34580	The Ego and His Own	Max Stirner		!q	
+34580	The Ego and His Own	Max Stirner		!q				Der Einzige und sein Eigentum
 10378	Autobiography	John Stuart Mill		bq	
 119	A Tramp Abroad	Mark Twain		tu#	14
 5720	A Shropshire Lad	A. E. Housman		o	
@@ -1419,7 +1419,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 55514	Cuentos de amor	Emilia Pardo Bazán	es	ly#	
 5983	The Institutes of Justinian			h	
 708	The Princess and the Goblin	George MacDonald		+acfx	
-128	The Arabian Nights Entertainments	Andrew Lang		afv	
+128	The Arabian Nights Entertainments	Andrew Lang		afv				1001 Nights
 42704	Salomé: A Tragedy in One Act	Oscar Wilde		+d	3
 19	The Song of Hiawatha	Henry Wadsworth Longfellow		fov#	
 27577	The Works of Lord Byron, Vol. 7. Poetry	George Gordon Byron Byron		+o	
@@ -1431,7 +1431,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 13437	Best Russian Short Stories			+y	
 16376	Browning's Shorter Poems	Robert Browning		o	
 49710	Representative English Comedies, v. 1. From the beginnings to Shakespeare			+d	
-46729	The History of Yiddish Literature in the Nineteenth Century	Leo Wiener		h#	
+46729	The History of Yiddish Literature in the Nineteenth Century	Leo Wiener		h#				The History of Yiddish Literature in the 19th Century
 26073	The Metamorphoses of Ovid, Books VIII-XV	Ovid		fv	
 70567	Grundzüge der Paläontologie (Paläozoologie). 1. Abteilung: Invertebrata.	Karl Alfred von Zittel	de	s	36
 21829	A Treatise on Domestic Economy; For the Use of Young Ladies at Home and at School	Catharine Esther Beecher			3
@@ -1450,9 +1450,9 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 3333	Os Lusíadas	Luís de Camões	pt	o	
 70492	Aspects of the novel	E. M. Forster		!#	
 1581	The Bible, Douay-Rheims, Complete			+r	3
-3361	Letters to His Son, Complete	Philip Dormer Stanhope Chesterfield		t	
+3361	Letters to His Son, Complete	Philip Dormer Stanhope Chesterfield		t				Letters to His Son on the Fine Art of Becoming a Man of the World and a Gentleman
 102	The Tragedy of Pudd'nhead Wilson	Mark Twain		-	
-39955	The Dawn of Day	Friedrich Wilhelm Nietzsche		q	
+39955	The Dawn of Day	Friedrich Wilhelm Nietzsche		q				Morgenröthe
 2788	Little Men: Life at Plumfield With Jo's Boys	Louisa May Alcott		+c#	
 22160	Studien und Plaudereien. First Series	Sigmon M. Stern	de	+c	
 26774	Alcohol: A Dangerous and Unnecessary Medicine, How and Why	Martha Meir Allen			
@@ -1508,7 +1508,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 4791	Voyage au Centre de la Terre	Jules Verne	fr	ax	
 22566	Dorothy and the Wizard in Oz	L. Frank Baum		cx#	3
 23639	Plutarch's Morals	Plutarch		q	
-56006	One thousand ways to make money	Page Fox		i#	
+56006	One thousand ways to make money	Page Fox		i#				1,000 ways to make money / 1000 ways to make money
 64176	Seneca Fiction, Legends, and Myths			fv#	
 6885	The Indolence of the Filipino	José Rizal		h	
 8775	Poems	Victor Hugo		o	
@@ -1523,9 +1523,9 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 1717	What's Wrong with the World	G. K. Chesterton		q	
 20001	The English spy: an original work characteristic, satirical, and humorous. Comprising scenes and sketches in…	C. M. Westmacott		u	36
 54	The Marvelous Land of Oz	L. Frank Baum		cx#	27
-44747	The Red and the Black: A Chronicle of 1830	Stendhal		#	
+44747	The Red and the Black: A Chronicle of 1830	Stendhal		#				Le rouge et le noir
 40745	Short Stories	Fyodor Dostoyevsky		+y	
-41910	The Rise of the Mediaeval Church	Alexander Clarence Flick		h#	
+41910	The Rise of the Mediaeval Church	Alexander Clarence Flick		h#				The Rise of the Mediaeval Church And Its Influence on the Civilization of Western Europe from the 1st to the 13th Century
 23319	Mechanical Drawing Self-Taught	Joshua Rose			4
 52484	Le avventure di Pinocchio: Storia di un burattino	Carlo Collodi	it	cf#	3
 26000	The Sailor's Word-Book	W. H. Smyth			
@@ -1540,9 +1540,9 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 25097	Cités et ruines américaines: Mitla, Palenqué, Izamal, Chichen-Itza, Uxmal	Eugène-Emmanuel Viollet-le-Duc	fr	hj	4
 1301	The French Revolution: A History	Thomas Carlyle		h#	
 18594	The Life of George Washington, Vol. 4	John Marshall		bhz	
-1320	Criminal Psychology: A Manual for Judges, Practitioners, and Students	Hans Gross		!p#	
+1320	Criminal Psychology: A Manual for Judges, Practitioners, and Students	Hans Gross		!p#				Kriminal-Psychologie
 25695	The Diamond Coterie	Lawrence L. Lynch		e#	2
-8789	The vision of hell.	Dante Alighieri		+o#	19
+8789	The vision of hell.	Dante Alighieri		+o#	19			The Divine Comedy by Dante, Illustrated, Hell, Complete
 5428	A Defence of Poetry and Other Essays	Percy Bysshe Shelley		q	
 66116	Modern Greek Folklore and Ancient Greek Religion: A Study in Survivals	J. C. Lawson		fhrv#	
 10150	Dracula's Guest	Bram Stoker		wxy	
@@ -1551,7 +1551,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 21000	Faust: Eine Tragödie [erster Teil]	Johann Wolfgang von Goethe	de	+d	
 52914	The Will to Power: An Attempted Transvaluation of All Values. Book I and II	Friedrich Wilhelm Nietzsche		!q#	
 1056	Martin Eden	Jack London		+#	
-3748	A Journey into the Interior of the Earth	Jules Verne		ax	
+3748	A Journey into the Interior of the Earth	Jules Verne		ax				Voyage au centre de la terre
 3328	Man and Superman: A Comedy and a Philosophy	Bernard Shaw		dqu	
 17	The Book of Mormon: an account written by the hand of Mormon, upon plates taken from the plates of Nephi	Joseph Smith and Church of Jesus Christ of Latter-day Saints		frv#	
 5	The United States Constitution	United States		h#	
@@ -1587,7 +1587,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 38269	A History of the Philippines	David P. Barrows		h#	10
 44798	The Book of Ballads	Theodore Martin and William Edmondstoune Aytoun		+ou#	25
 24878	Lucy Maud Montgomery Short Stories, 1909 to 1922	L. M. Montgomery		+y	
-38703	The Black Moth: A Romance of the XVIIIth Century	Georgette Heyer		+!ahl	
+38703	The Black Moth: A Romance of the XVIIIth Century	Georgette Heyer		+!ahl				The Black Moth: A Romance of the 18th Century / The Black Moth: A Romance of the Eighteenth Century
 71395	A guide to modern cookery	A. Escoffier		k#	
 42959	The Survey of London	John Stow		h	
 376	A Journal of the Plague Year	Daniel Defoe		h#	
@@ -1612,7 +1612,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 1227	The Expression of the Emotions in Man and Animals	Charles Darwin		ps	4
 10731	The Essays of Arthur Schopenhauer; the Art of Controversy	Arthur Schopenhauer		q	
 22090	The Task of Social Hygiene	Havelock Ellis			
-35877	Group Psychology and The Analysis of The Ego	Sigmund Freud		!p	
+35877	Group Psychology and The Analysis of The Ego	Sigmund Freud		!p				Massenpsychologie und Ich-Analyse
 55264	On Growth and Form	D'Arcy Wentworth Thompson		ms#	9
 18155	The Story of the Three Little Pigs	L. Leslie Brooke		+cfv#	
 53489	The Life of Lazarillo de Tormes			#	3
@@ -1633,7 +1633,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 41775	Cornish Characters and Strange Events	S. Baring-Gould		bh#	12
 6920	Thoughts of Marcus Aurelius	Emperor of Rome Marcus Aurelius		q#	
 45612	Sub la Meznokta Suno: Nordlandaj Rakontoj		eo	!afv#	
-22790	The accomplisht cook	Robert May		k	
+22790	The accomplisht cook	Robert May		k				The accomplisht cook or, The art and mystery of cookery
 21012	The loyalists of America and their times: from 1620 to 1816, Vol. 1 of 2	Egerton Ryerson		h	
 1591	Protagoras	Plato		q	
 13397	History of the Comstock Patent Medicine Business and Dr. Morse's Indian Root Pills	Robert B. Shaw		!hi	9
@@ -1660,8 +1660,8 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 5614	Chess Strategy	Edward Lasker		+!#	40
 7001	History of the Philippine Islands	Antonio de Morga		h	
 25015	Library of the World's Best Literature, Ancient and Modern — Volume 11				
-70033	The history of magic: including a clear and precise exposition of its procedure, its rites and its mysteries	Éliphas Lévi		hqr#	6
-13549	The Art of War	Antoine Henri Jomini		hz	
+70033	The history of magic: including a clear and precise exposition of its procedure, its rites and its mysteries	Éliphas Lévi		hqr#	6			Histoire de la magie
+13549	The Art of War	Antoine Henri Jomini		hz				Précis de l'art de la guerre
 51935	Human, All-Too-Human: A Book for Free Spirits, Part 1	Friedrich Wilhelm Nietzsche		q	
 217	Sons and Lovers	D. H. Lawrence		+#	
 7409	An Essay on Criticism	Alexander Pope		o	
@@ -1685,7 +1685,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 28488	Tartuffe; Or, The Hypocrite	Molière		+d	
 28513	The Wonders of the Invisible World	Cotton Mather and Increase Mather		hz	
 32540	My First Summer in the Sierra	John Muir		bnt#	3
-76031	Beyond the pleasure principle	Sigmund Freud		!pq#	
+76031	Beyond the pleasure principle	Sigmund Freud		!pq#				Jenseits des Lustprinzips
 4928	Bulfinch's Mythology	Thomas Bulfinch		fv	
 3773	Hopes and Fears for Art	William Morris		j	
 13726	Apology, Crito, and Phaedo of Socrates	Plato		q	
@@ -1701,9 +1701,9 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 66706	Sun Tzŭ on the Art of War: The Oldest Military Treatise in the World	Sunzi		!hqz	
 73011	The house at Pooh Corner	A. A. Milne		+c#	7
 507	Adam Bede	George Eliot		l	
-2197	The Gambler	Fyodor Dostoyevsky		+	
+2197	The Gambler	Fyodor Dostoyevsky		+				Igrok
 3080	Original Short Stories — Volume 04	Guy de Maupassant		y	
-25946	Gevoel en verstand	Jane Austen	nl	l	
+25946	Gevoel en verstand	Jane Austen	nl	l				Sense and sensibility. Dutch
 23218	The Red Room	H. G. Wells		y	
 22224	At Aboukir and Acre: A Story of Napoleon's Invasion of Egypt	G. A. Henty		ah#	
 27424	Cautionary Tales for Children	Hilaire Belloc		cou#	
@@ -1711,7 +1711,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 540	The Red Fairy Book			+cfvy#	
 24526	The Idea of a University Defined and Illustrated	John Henry Newman		qr	
 8102	The Forme of Cury: A Roll of Ancient English Cookery Compiled, about A.D. 1390	Samuel Pegge		+hk	
-53143	Henley's Twentieth Century Formulas, Recipes and Processes			#	4
+53143	Henley's Twentieth Century Formulas, Recipes and Processes			#	4			Henley's 20th Century Formulas, Recipes and Processes
 21964	The Short-story			y	
 40957	Leibniz's New Essays Concerning the Human Understanding: A Critical Exposition	John Dewey		bq	
 26716	The Crown of Wild Olive	John Ruskin		q#	5
@@ -1739,14 +1739,14 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 233	Sister Carrie: A Novel	Theodore Dreiser		+#	
 43629	Strange Stories from a Chinese Studio (Volumes 1 and 2)	Songling Pu		fvy#	
 1657	Crito	Plato		q	
-14725	Treatise on light: In which are explained the causes of that which occurs in reflexion, & in refraction and…	Christiaan Huygens		s	
+14725	Treatise on light: In which are explained the causes of that which occurs in reflexion, & in refraction and…	Christiaan Huygens		s				Traité de la lumière
 25012	The Case of Wagner, Nietzsche Contra Wagner, and Selected Aphorisms.	Friedrich Wilhelm Nietzsche		q	
 67330	A History of Magic and Experimental Science, Volume 2 (of 2)	Lynn Thorndike		!h#	
 1430	Beautiful Stories from Shakespeare	E. Nesbit and William Shakespeare		cd	4
 22238	Charles Carleton Coffin: War Correspondent, Traveller, Author, and Statesman	William Elliot Griffis		bh	
 16950	Goblin Market, The Prince's Progress, and Other Poems	Christina Georgina Rossetti		o	
 8525	Eve's Diary, Complete	Mark Twain		+u#	5
-9603	Hung Lou Meng, or, the Dream of the Red Chamber, a Chinese Novel, Book I	Xueqin Cao			
+9603	Hung Lou Meng, or, the Dream of the Red Chamber, a Chinese Novel, Book I	Xueqin Cao						Hong lou meng
 45305	The City of God, Volume II	Augustine		qr	
 46808	Lyman's History of old Walla Walla County, Vol. 2	William Denison Lyman		bh#	7
 901	The Jew of Malta	Christopher Marlowe		+d	
@@ -1773,12 +1773,12 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 143	The Mayor of Casterbridge	Thomas Hardy		#	
 42283	The San Rosario Ranch	Maud Howe Elliott		l#	
 26409	The Children of Wilton Chase	L. T. Meade		+c#	
-64037	The Life of Jesus Critically Examined	David Friedrich Strauss		hqr#	
+64037	The Life of Jesus Critically Examined	David Friedrich Strauss		hqr#				Das Leben Jesu
 47434	Infatuation	Lloyd Osbourne		l#	
 61614	The Apostolic Tradition of Hippolytus	Antipope Hippolytus		hr#	
 22541	The Misplaced Battleship	Harry Harrison		+!aex	
 57846	Byways in British Archaeology	Walter Johnson		fh#	16
-67684	Views of nature: or Contemplations on the sublime phenomena of creation	Alexander von Humboldt		ns#	
+67684	Views of nature: or Contemplations on the sublime phenomena of creation	Alexander von Humboldt		ns#				Ansichten der Natur
 18442	Fifty Famous Stories Retold	James Baldwin		+cfv	
 51155	A Complete Dictionary of Synonyms and Antonyms	Samuel Fallows		#	
 14471	The Empty House and Other Ghost Stories	Algernon Blackwood		ewy	
@@ -1789,10 +1789,10 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 6798	Aesthetical Essays of Friedrich Schiller	Friedrich Schiller		q	
 7145	The Book of the Dead	E. A. Wallis Budge		fhrv	
 1289	Three Ghost Stories	Charles Dickens		uwy	
-8642	Woman in the Nineteenth Century	Margaret Fuller			
+8642	Woman in the Nineteenth Century	Margaret Fuller						Woman in the 19th Century
 19657	Notre-Dame de Paris	Victor Hugo	fr	+h	
 5402	1811 Dictionary of the Vulgar Tongue	Francis Grose		h	
-18459	Hypnerotomachia: The Strife of Loue in a Dreame	Francesco Colonna		fhlv	
+18459	Hypnerotomachia: The Strife of Loue in a Dreame	Francesco Colonna		fhlv				Hypnerotomachia: The Strife of Love in a Dreame
 17150	The Oldest Code of Laws in the World	Hammurabi		+h	
 4362	Personal Memoirs of P. H. Sheridan, General, United States Army — Complete	Philip Henry Sheridan		bhz#	5
 3072	Andersonville: A Story of Rebel Military Prisons	John McElroy		bhz#	6
@@ -1810,7 +1810,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 20946	Memoirs of the Jacobites of 1715 and 1745. Volume I.	A. T. Thomson		bh	
 7923	American Historical and Literary Curiosities, Series One	J. Jay Smith and John F. Watson		h	21
 29635	Dr. Montessori's Own Handbook	Maria Montessori			2
-5321	Concerning the Spiritual in Art	Wassily Kandinsky		!jqr	
+5321	Concerning the Spiritual in Art	Wassily Kandinsky		!jqr				Über das Geistige in der Kunst
 29090	The Complete Poetical Works of Samuel Taylor Coleridge. Vol 1 and 2	Samuel Taylor Coleridge		+o	
 2849	Against Apion	Flavius Josephus		hr	
 36462	King Arthur and the Knights of the Round Table	Thomas Malory		aflv#	
@@ -1824,7 +1824,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 8106	Captain Cook's Journal During His First Voyage Round the World	James Cook		bht	2
 28107	The Complete Golfer	Harry Vardon		b	4
 220	The Secret Sharer	Joseph Conrad		+	
-46915	A Treatise on Painting	da Vinci Leonardo		j#	2
+46915	A Treatise on Painting	da Vinci Leonardo		j#	2			Trattato della pittura
 16705	A Wanderer in Venice	E. V. Lucas		ht#	3
 5300	Tales and Novels of J. de La Fontaine — Complete	Jean de La Fontaine		y#	
 32571	Hans Andersen's Fairy Tales. First Series	H. C. Andersen		+cfv#	
@@ -1842,7 +1842,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 22795	The Ontario High School Reader	Aletta E. Marty			
 12233	Stonewall Jackson and the American Civil War	G. F. R. Henderson		bhz#	8
 47677	Ars Amatoria; or, The Art Of Love	Ovid		o	
-1150	The Danish History, Books I-IX	Grammaticus Saxo		fhv	
+1150	The Danish History, Books I-IX	Grammaticus Saxo		fhv				The Nine Books of the Danish History of Saxo Grammaticus
 52597	Insolación y Morriña (Dos historias amorosas)	Emilia Pardo Bazán	es	l#	
 45027	Chaucer's Works, Volume 3 — The House of Fame; The Legend of Good Women; The Treatise on the Astrolabe; The…	Geoffrey Chaucer		+o#	3
 23678	Tales of Fantasy and Fact	Brander Matthews		xy	
@@ -1855,8 +1855,8 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 70	What Is Man? and Other Essays	Mark Twain		q	
 23546	Wealth of the World's Waste Places and Oceania	Jewett C. Gilson		st	18
 48895	The Odysseys of Homer, together with the shorter poems	Homer		fv	
-41214	Totem and taboo: Resemblances between the psychic lives of savages and neurotics	Sigmund Freud		p#	
-57500	A history of economic doctrines: from the time of the physiocrats to the present day	Charles Gide and Charles Rist		hi#	
+41214	Totem and taboo: Resemblances between the psychic lives of savages and neurotics	Sigmund Freud		p#				Totem und tabu
+57500	A history of economic doctrines: from the time of the physiocrats to the present day	Charles Gide and Charles Rist		hi#				Histoire des doctrines économiques
 44646	Memoirs of the Duchesse de Dino (Afterwards Duchesse de Talleyrand et de Sagan), 1836-1840	Dorothée Dino		bh#	
 27683	The World I Live In	Helen Keller		!b	
 7326	The Yeoman Adventurer	George W. Gough		ahl	
@@ -1915,8 +1915,8 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 23661	The Book of Dragons	E. Nesbit		+cxy	
 45410	Composition	Arthur W. Dow		j	14
 8795	The Divine Comedy by Dante, Illustrated, Purgatory, Complete	Dante Alighieri		+o#	9
-21020	The Little Clay Cart [Mṛcchakaṭika]	Sūdraka		+d	
-8121	Ghosts	Henrik Ibsen		+d	
+21020	The Little Clay Cart [Mṛcchakaṭika]	Sūdraka		+d				मृच्छकटिका
+8121	Ghosts	Henrik Ibsen		+d				Gengangere
 20583	The Tribes and Castes of the Central Provinces of India, Volume 1	R. V. Russell		hr	6
 67092	El paraíso perdido	John Milton	es	or#	9
 122	The Return of the Native	Thomas Hardy		+l#	
@@ -1930,14 +1930,14 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 49402	The Black Hawk War Including a Review of Black Hawk's Life	Frank Everett Stevens		bh#	8
 60692	The History of the Standard Oil Company	Ida M. Tarbell		hi#	8
 26368	The Ladies Book of Useful Information				
-59709	Chuang Tzu: Mystic, Moralist, and Social Reformer	Zhuangzi		qr#	
+59709	Chuang Tzu: Mystic, Moralist, and Social Reformer	Zhuangzi		qr#				Nanhua jing
 70458	Primitive culture, vol. 1 (of 2): Researches into the development of mythology, philosophy, religion…	Edward B. Tylor		qr#	
 22421	The Hesperides & Noble Numbers: Vol. 1 and 2	Robert Herrick		+o	
 54488	The Secret Doctrine, Vol. 2 of 4	H. P. Blavatsky		fqrv#	
 2	The United States Bill of Rights	United States		h#	
 7203	Götzen-Dämmerung	Friedrich Wilhelm Nietzsche	de	q	
 50966	On the Fourfold Root of the Principle of Sufficient Reason, and On the Will in Nature: Two Essays (revised…	Arthur Schopenhauer		q#	
-50750	The Officer's Manual: Napoleon's Maxims of War	Emperor of the French Napoleon I		hz#	
+50750	The Officer's Manual: Napoleon's Maxims of War	Emperor of the French Napoleon I		hz#				Maximes de guerre
 47584	Noli me tángere	José Rizal	es	#	
 34853	The Fairy-Faith in Celtic Countries	W. Y. Evans-Wentz		!fprv	
 15475	The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 2			fv	
@@ -1972,7 +1972,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 56880	The Secret Doctrine, Vol. 3 of 4	H. P. Blavatsky		qr#	
 47018	A Dictionary of Slang, Cant, and Vulgar Words	John Camden Hotten		#	
 50624	Lorenzo de' Medici, the Magnificent (vol. 1 of 2)	Alfred von Reumont		bh#	
-16527	1001 задача для умственного счета	Sergei Aleksandrovich Rachinskii	ru	m	
+16527	1001 задача для умственного счета	Sergei Aleksandrovich Rachinskii	ru	m				1001 tasks for mental calculation
 4397	The Forsyte saga - Complete	John Galsworthy		+	
 41907	Demian: Die Geschichte von Emil Sinclairs Jugend	Hermann Hesse	de	+!	
 28648	A Little Girl in Old Philadelphia	Amanda M. Douglas		+ch#	
@@ -1999,13 +1999,13 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 1017	The Soul of Man under Socialism	Oscar Wilde		q#	
 7924	American Historical and Literary Curiosities: Second Series, Complete	J. Jay Smith		h	19
 30017	My Father's Dragon	Ruth Stiles Gannett		+ac#	2
-3922	The Red Lily — Complete	Anatole France		+l	
+3922	The Red Lily — Complete	Anatole France		+l				Le lys rouge
 49555	The Hermit Doctor of Gaya: A Love Story of Modern India	I. A. R. Wylie		+!l#	
 23784	The History of Sir Richard Calmady: A Romance	Lucas Malet		l	
 946	Lady Susan	Jane Austen			
 4010	Marmion: A Tale Of Flodden Field	Walter Scott		ho#	
 17860	Stories from Hans Andersen	H. C. Andersen		+cfvy#	4
-21210	Thomas Davis, selections from his prose and poetry	Thomas Davis		ho#	
+21210	Thomas Davis, selections from his prose and poetry	Thomas Davis		ho#				Essays and poems
 20880	The Story of Russia	R. Van Bergen		h	2
 23183	Edmond Dantès	Edmund Flagg		ah	
 17845	Salem Witchcraft, Volumes I and II	Charles Wentworth Upham		h	3
@@ -2032,12 +2032,12 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 8164	My man Jeeves	P. G. Wodehouse		+!uy#	
 754	The Story of Mankind	Hendrik Willem Van Loon		h	
 30802	Commentaries on the Laws of England, Book the First	William Blackstone		h	
-31193	Manifesto of the Communist Party	Karl Marx and Friedrich Engels		hq	
+31193	Manifesto of the Communist Party	Karl Marx and Friedrich Engels		hq				Manifest der Kommunistischen Partei
 16981	Old Peter's Russian Tales	Arthur Ransome		+!cfv#	
 51060	The Narrative of Arthur Gordon Pym of Nantucket	Edgar Allan Poe		a	
-53720	On Love	Stendhal		!q#	
+53720	On Love	Stendhal		!q#				De l'amour
 44425	River Legends; Or, Father Thames and Father Rhine	Edward Hugessen Knatchbull-Hugessen Brabourne		fvy#	
-55108	The Logic of Hegel	Georg Wilhelm Friedrich Hegel		q#	
+55108	The Logic of Hegel	Georg Wilhelm Friedrich Hegel		q#				Wissenschaft der Logik
 15263	The Underground Railroad	William Still		bh	
 59469	The Scottish Highlands, Highland Clans and Highland Regiments, Volume 2 (of 2)			hz#	15
 44520	Pamphlets and Parodies on Political Subjects	William Hone		dou	
@@ -2075,11 +2075,11 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 3691	Little Wars; a game for boys from twelve years of age to one hundred and fifty and for that more intelligent…	H. G. Wells			
 22457	The Verbalist	Alfred Ayres			
 2490	Lamia	John Keats		fov	
-37536	The house of the dead: or, Prison life in Siberia	Fyodor Dostoyevsky			
+37536	The house of the dead: or, Prison life in Siberia	Fyodor Dostoyevsky						Zapiski iz mertvogo doma
 18755	Summa Theologica, Part II-II (Secunda Secundae)	Aquinas Thomas		qr	
 64457	The Common Reader	Virginia Woolf		#	
 95	The prisoner of Zenda	Anthony Hope		+al#	
-70079	Architecture: nineteenth and twentieth centuries	Henry-Russell Hitchcock		!hj#	
+70079	Architecture: nineteenth and twentieth centuries	Henry-Russell Hitchcock		!hj#				Architecture : 19th and 20th centuries
 225	At the Back of the North Wind	George MacDonald		+cfx	
 65363	Magna Carta: A Commentary on the Great Charter of King John	William Sharp McKechnie		h#	
 1051	Sartor Resartus: The Life and Opinions of Herr Teufelsdröckh	Thomas Carlyle		qu	
@@ -2113,7 +2113,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 17493	Les misérables Tome II: Cosette	Victor Hugo	fr	+h	
 6043	The Spanish Tragedie	Thomas Kyd		+d	
 2739	More Letters of Charles Darwin — Volume 1	Charles Darwin		bhs	
-54618	Æsthetic as science of expression and general linguistic	Benedetto Croce		q#	
+54618	Æsthetic as science of expression and general linguistic	Benedetto Croce		q#				Estetica come scienza dell'espressione e linguistica generale
 33447	The Pencil of Nature	William Henry Fox Talbot		j	3
 44315	Plutarch's Lives, Volume 4 (of 4)	Plutarch		bh#	
 25340	The Works of Lord Byron. Vol. 2	George Gordon Byron Byron		o	
@@ -2124,7 +2124,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 28428	Manual of Surgery Volume Second: Extremities—Head—Neck. Sixth Edition.	Alexis Thomson and Alexander Miles			8
 17321	History of Egypt, Chaldea, Syria, Babylonia, and Assyria in the Light of Recent Discovery	L. W. King and H. R. Hall		h#	11
 23819	La Chanson de Roland : Translated from the Seventh Edition of Léon Gautier			+fov	
-61729	Sex & Character	Otto Weininger		q#	
+61729	Sex & Character	Otto Weininger		q#				Geschlecht und Charakter
 2149	The Works of Edgar Allan Poe — Volume 3	Edgar Allan Poe		aw	
 23500	The Car of Destiny	C. N. Williamson and A. M. Williamson		al	
 25842	Royal Palaces and Parks of France	M. F. Mansfield		hj#	7
@@ -2135,7 +2135,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 20023	The letters of Queen Victoria, vol. 1, 1837-1843: A selection from Her Majesty's correspondence between the…	Queen of Great Britain Victoria		bh	
 22403	Poems of Gerard Manley Hopkins	Gerard Manley Hopkins		o	
 25632	A History of Art for Beginners and Students: Painting, Sculpture, Architecture	Clara Erskine Clement Waters		hj	5
-3735	The Inspector-General	Nikolai Vasilevich Gogol		+du	
+3735	The Inspector-General	Nikolai Vasilevich Gogol		+du				Revizor
 26189	A Spoil of Office: A Story of the Modern West	Hamlin Garland		+-	
 38226	Thoughts Out of Season, Part II	Friedrich Wilhelm Nietzsche		q	
 23031	Wonderful Adventures of Mrs. Seacole in Many Lands	Mary Seacole		bht	
@@ -2151,7 +2151,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 22052	Standish of Standish: A Story of the Pilgrims	Jane G. Austin		hl	
 257	Troilus and Criseyde	Geoffrey Chaucer		+o	
 4240	Women in Love	D. H. Lawrence		+l	
-76729	Palvelusväkeä: Yksinäytöksinen huvinäytelmä	Roderich Benedix	fi	du	
+76729	Palvelusväkeä: Yksinäytöksinen huvinäytelmä	Roderich Benedix	fi	du				Die Dienstboten. Finnish
 4366	Can Such Things Be?	Ambrose Bierce		xy#	
 14363	The Worst Journey in the World: Antarctic, 1910-1913	Apsley Cherry-Garrard		!aht	21
 27520	A Sailor of King George	Frederick Hoffman		bhz	
@@ -2171,7 +2171,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 6686	The gardener	Rabindranath Tagore		+o	
 41111	The Wonder Book of Knowledge			#	44
 20484	Real Life In London, Volumes I. and II.	John Badcock and Pierce Egan		u#	5
-782	The Travels of Sir John Mandeville	John Mandeville		ht	
+782	The Travels of Sir John Mandeville	John Mandeville		ht				Itinerarium
 39441	Leibnitz' Monadologie	Gottfried Wilhelm Leibniz	de	q	
 44	The Song of the Lark	Willa Cather		+#	
 13507	Cuentos de Amor de Locura y de Muerte	Horacio Quiroga	es	y	
@@ -2205,7 +2205,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 44886	The Geography of Strabo, Volume 3 (of 3)	Strabo		ht#	
 38194	An Inquiry Into the Nature and Causes of the Wealth of Nations	Adam Smith and M. Garnier		i	
 1962	A Defence of Poesie and Poems	Philip Sidney			
-38699	Chambers's Twentieth Century Dictionary (part 3 of 4: N-R)			#	
+38699	Chambers's Twentieth Century Dictionary (part 3 of 4: N-R)			#				Chambers's 20th Century Dictionary (part 3 of 4: N-R)
 19116	How to sing [Meine Gesangskunst]	Lilli Lehmann		j	11
 26275	Homer's Odyssey	Denton Jaques Snider		q	
 18590	The Letters of Cassiodorus	Senator Cassiodorus		h	
@@ -2227,8 +2227,8 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 14465	Gods and Fighting Men	Gregory		fv	
 70717	Spenser's Faerie Queene, Vol. 1 (of 2): Books I-III	Edmund Spenser		o#	9
 21046	Story Hour Readings: Seventh Year	E. C. Hartwell		!cy	
-70091	Six metaphysical meditations	René Descartes		q#	
-13871	The Practice of the Presence of God the Best Rule of a Holy Life	Lawrence		hqr	
+70091	Six metaphysical meditations	René Descartes		q#				Meditationes de prima philosophia / 6 metaphysical meditations Wherein it is proved that there is a God and that mans mind is really distinct from his body
+13871	The Practice of the Presence of God the Best Rule of a Holy Life	Lawrence		hqr				Pratique de la présence de Dieu
 70516	Now we are six	A. A. Milne		+co#	8
 15980	Pag Susulatan nang Dalauang Binibini na si Urbana at ni Feliza	Modesto de Castro	tl		
 31469	The Shunned House	H. P. Lovecraft		ewy#	
@@ -2238,7 +2238,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 7000	Kalevala		fi	fov	
 34856	My own story	Emmeline Pankhurst		bh	
 42166	The Poems of Sappho: An Interpretative Rendition into English	Sappho		o	
-14636	Tragic Sense Of Life	Miguel de Unamuno		q	
+14636	Tragic Sense Of Life	Miguel de Unamuno		q				Del sentimiento trágico de la vida
 26393	The Medicinal Plants of the Philippines	T. H. Pardo de Tavera		ns	
 25833	The Great Controversy Between Christ and Satan	Ellen G. White		hr	
 2153	Mary Barton	Elizabeth Cleghorn Gaskell		l	
@@ -2270,8 +2270,8 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 16865	Pinocchio: The Tale of a Puppet	Carlo Collodi		+cf#	7
 22244	Miss Pat at Artemis Lodge	Pemberton Ginther		!j	
 26610	The Trail of the Hawk: A Comedy of the Seriousness of Life	Sinclair Lewis			
-926	Ten Thousand Dreams Interpreted; Or, What's in a Dream	Gustavus Hindman Miller		pqr	
-1938	Resurrection	Leo Tolstoy			
+926	Ten Thousand Dreams Interpreted; Or, What's in a Dream	Gustavus Hindman Miller		pqr				10,000 Dreams Interpreted
+1938	Resurrection	Leo Tolstoy						Voskresenie
 64931	Psychopathia sexualis: With especial reference to contrary sexual instinct	R. von Krafft-Ebing		p#	
 8933	Popular Tales from the Norse			fv	
 22433	Breaking Away; or, The Fortunes of a Student	Oliver Optic		+c#	
@@ -2285,7 +2285,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 798	Le rouge et le noir: chronique du XIXe siècle	Stendhal	fr		
 27479	Encyclopaedia Britannica, 11th Edition, "Baconthorpe" to "Bankruptcy"				
 45814	An Advanced English Grammar with Exercises	George Lyman Kittredge and Frank Edgar Farley		g#	
-22074	The Doings of the Fifteenth Infantry Brigade: August 1914 to March 1915	Edward Gleichen		hz	
+22074	The Doings of the Fifteenth Infantry Brigade: August 1914 to March 1915	Edward Gleichen		hz				Doings of the 15th Infantry Brigade August 1914 to March 1915
 39064	Hegel's Philosophy of Mind	Georg Wilhelm Friedrich Hegel		q	
 36805	Spanish Tales for Beginners		es	y#	
 28158	History of the War in South Africa 1899-1902 v. 1 (of 4)	Great Britain. War Office		hz	11
@@ -2323,13 +2323,13 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 368	Acres of Diamonds: Our Every-day Opportunities	Russell H. Conwell			
 5711	Germinal	Émile Zola	fr		
 32242	A Wonder Book for Girls & Boys	Nathaniel Hawthorne		cfv#	5
-73584	The guide for the perplexed	Moses Maimonides		qr#	
+73584	The guide for the perplexed	Moses Maimonides		qr#				Dalālat al-ḥāʾirīn
 22037	The Life, Public Services and Select Speeches of Rutherford B. Hayes	J. Q. Howard		bh	
-9070	The Imaginary Invalid	Molière		+du#	
+9070	The Imaginary Invalid	Molière		+du#				Le Malade Imaginaire
 6698	Phänomenologie des Geistes	Georg Wilhelm Friedrich Hegel	de	q	
 23489	Godfrey Morgan: A Californian Mystery	Jules Verne		a	
 6053	Evelina, Or, the History of a Young Lady's Entrance into the World	Fanny Burney		l	
-72411	The glories of Mary	Alfonso Maria de' Liguori		r#	
+72411	The glories of Mary	Alfonso Maria de' Liguori		r#				Le glorie di Maria
 72735	Jamaica Anansi stories	Martha Warren Beckwith		+!fv#	3
 26152	Characteristics of Women: Moral, Poetical, and Historical	Mrs. Jameson			
 26422	Great Men and Famous Women. Vol. 2			bhz	3
@@ -2353,7 +2353,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 17701	The Tales of the Heptameron, Vol. 1 (of 5)	Queen Marguerite		hly#	3
 21348	Benjamin Franklin	John T. Morse		bh	
 26704	A Woman at Bay; Or, A Fiend in Skirts	Nicholas Carter		e#	
-64207	Of Medicine, in Eight Books	Aulus Cornelius Celsus		h#	
+64207	Of Medicine, in Eight Books	Aulus Cornelius Celsus		h#				De medicina
 58068	Wagner as Man & Artist	Ernest Newman		!bj#	2
 27374	A Young Man in a Hurry, and Other Short Stories	Robert W. Chambers		+luy#	
 18569	Voltaire's Philosophical Dictionary	Voltaire		q	
@@ -2361,7 +2361,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 14	The 1990 CIA World Factbook	United States. Central Intelligence Agency		i#	
 46063	The Classic Myths in English Literature and in Art (2nd ed.) (1911)	Charles Mills Gayley and Thomas Bulfinch		fjv#	17
 370	The Fortunes and Misfortunes of the Famous Moll Flanders	Daniel Defoe		#	
-30723	Fathers and Children	Ivan Sergeevich Turgenev		+	
+30723	Fathers and Children	Ivan Sergeevich Turgenev		+				Fathers and Sons
 22093	The sagas of Olaf Tryggvason and of Harald the Tyrant (Harald Haardraade)	Snorri Sturluson		fhv	
 31516	The Eyes Have It	Philip K. Dick		!uxy	
 5684	The Metaphysical Elements of Ethics	Immanuel Kant		q	
@@ -2372,10 +2372,10 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 34704	British Goblins: Welsh Folk-lore, Fairy Mythology, Legends and Traditions	Wirt Sikes		fhv	
 62291	A history of the Peninsular War, Vol. 5, Oct. 1811-Aug. 31, 1812: Valencia, Ciudad Rodrigo, Badajoz…	Charles Oman		hz#	5
 23860	The Young Man's Guide	William A. Alcott			
-27203	Self Mastery Through Conscious Autosuggestion	Emile Coué		p	
+27203	Self Mastery Through Conscious Autosuggestion	Emile Coué		p				Maîtrise de soi-même par l'autosuggestion consciente
 21430	Mexico and Its Religion	Robert Anderson Wilson		hrt	
 25261	History of the English People, Volume VII	John Richard Green		h	16
-46423	A Contribution to the Critique of Political Economy	Karl Marx		!iq#	
+46423	A Contribution to the Critique of Political Economy	Karl Marx		!iq#				Zur Kritik der politischen Ökonomie
 15859	The Piazza Tales	Herman Melville		y	
 36541	Unto This Last, and Other Essays on Political Economy	John Ruskin		ij	
 17340	Marianela	Benito Pérez Galdós	es	#	
@@ -2412,7 +2412,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 1735	Sophist	Plato		q	
 61477	Seneca myths and folk tales	Arthur C. Parker		+fv#	3
 1534	Antony and Cleopatra	William Shakespeare		+dh-	
-9371	The Praise of Folly	Desiderius Erasmus		q	
+9371	The Praise of Folly	Desiderius Erasmus		q				Moriae encomium
 24979	A Source Book for Ancient Church History	Joseph Cullen Ayer		h	
 35792	Renaissance in Italy, Volume 4 (of 7)	John Addington Symonds		h	
 18591	The Life of George Washington, Vol. 1	John Marshall		bh	
@@ -2420,7 +2420,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 28255	Shelters, Shacks and Shanties	Daniel Carter Beard			15
 28329	The Land of Thor	J. Ross Browne		t	7
 54257	The Book of the Thousand Nights and a Night — Volume 05 (of 10)			afv	
-40825	Fictitious & Symbolic Creatures in Art	John Vinycomb		fjv#	5
+40825	Fictitious & Symbolic Creatures in Art	John Vinycomb		fjv#	5			Fictitious and Symbolic Creatures in Art With Special Reference to Their Use in British Heraldry
 2398	The Renaissance: Studies in Art and Poetry	Walter Pater		j	
 2679	Poems by Emily Dickinson, Series Two	Emily Dickinson		o	
 21759	Kate Coventry: An Autobiography	G. J. Whyte-Melville		u	
@@ -2455,12 +2455,12 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 50801	Narrative and Critical History of America, Vol. 1 (of 8)			h#	10
 22085	Sir Jagadis Chunder Bose, His Life and Speeches	Jagadis Chandra Bose		bs	
 50280	Latin Phrase-Book	Carl Meissner	la		
-62231	One Thousand Ways to Make a Living; or, An Encyclopædia of Plans to Make Money	Harold Morse Dunphy		i#	12
+62231	One Thousand Ways to Make a Living; or, An Encyclopædia of Plans to Make Money	Harold Morse Dunphy		i#	12			1,000 Ways to Make a Living; or, An Encyclopædia of Plans to Make Money / 1000 Ways to Make a Living; or, An Encyclopædia of Plans to Make Money
 13476	Experiments with Alternate Currents of High Potential and High Frequency	Nikola Tesla		bs	
 26928	Ladies-In-Waiting	Kate Douglas Smith Wiggin			
-42715	Pompeii, Its Life and Art	August Mau		hj#	36
+42715	Pompeii, Its Life and Art	August Mau		hj#	36			Pompeji in Leben und Kunst
 72007	History of the United States of America, Volume 4 (of 9): During the second administration of Thomas Jefferson	Henry Adams		hz#	
-27755	Hidden Symbolism of Alchemy and the Occult Arts	Herbert Silberer		fpqrv	
+27755	Hidden Symbolism of Alchemy and the Occult Arts	Herbert Silberer		fpqrv				Probleme der Mystik und ihrer Symbolik
 23400	A Lenda da Meia-Noite	Manuel Pinheiro Chagas	pt	flv	
 19218	The History of England in Three Volumes, Vol.III.	Edward Farr and E. H. Nolan		hz	17
 57260	The Fable of the Bees; Or, Private Vices, Public Benefits	Bernard Mandeville		q#	
@@ -2480,7 +2480,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 26481	The Romance of Mathematics	P. H. Ditchfield		m	
 28299	The Orbis Pictus	Johann Amos Comenius		c	5
 60479	1900; or, The last President	Ingersoll Lockwood		#	
-19778	Alice's Abenteuer im Wunderland	Lewis Carroll	de	+c	4
+19778	Alice's Abenteuer im Wunderland	Lewis Carroll	de	+c	4			Alice's adventures in Wonderland. German
 25085	The Stars and Stripes, Vol. 1, No. 1, February 8, 1918	United States. Army. American Expeditionary Forces		hz	6
 26752	The Way To Geometry	Petrus Ramus		m	4
 15137	The Tale of Mrs. Tiggy-Winkle	Beatrix Potter		c#	4
@@ -2504,7 +2504,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 2184	Unbeaten Tracks in Japan	Isabella L. Bird		t#	12
 22775	Psychotherapy	Hugo Münsterberg		p#	
 75282	The pirates of the New England coast, 1630-1730	George Francis Dow and John Henry Edmonds		h#	12
-63884	Twentieth Century Standard Puzzle Book			#	15
+63884	Twentieth Century Standard Puzzle Book			#	15			20th Century Standard Puzzle Book 3 Parts in 1 Volume
 2021	Nostromo: A Tale of the Seaboard	Joseph Conrad			
 26207	In Our Town	William Allen White		#	
 22142	The Modern Scottish Minstrel, Volume 5.			o	
@@ -2514,18 +2514,18 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 3044	Desperate Remedies	Thomas Hardy		l	
 2441	The Burgess Animal Book for Children	Thornton W. Burgess		+!cn	
 2834	The Portrait of a Lady — Volume 2	Henry James		+l	
-12587	The Man Who Laughs: A Romance of English History	Victor Hugo		+h#	
+12587	The Man Who Laughs: A Romance of English History	Victor Hugo		+h#				L'homme qui rit
 53264	A history of the Peninsular War, Vol. 1, 1807-1809: From the treaty of Fontainbleau to the battle of Corunna	Charles Oman		hz#	5
-2412	The Categories	Aristotle		!hq	
+2412	The Categories	Aristotle		!hq				Categoriae
 57845	Fishing from the Earliest Times	William Radcliffe		h#	5
 456	The Door in the Wall, and Other Stories	H. G. Wells		xy	
 20944	Nach Amerika! Ein Volksbuch. Zweiter Band.	Friedrich Gerstäcker	de	h	
 51233	The Marching Morons	C. M. Kornbluth		!x#	
 2813	The Grand Babylon Hôtel	Arnold Bennett		+e	
 50528	Pitt und Fox, die Liebeswege der Brüder Sintrup: Roman	Friedrich Huch	de	#	
-51764	Fiue hundred pointes of good husbandrie	Thomas Tusser		+s#	
+51764	Fiue hundred pointes of good husbandrie	Thomas Tusser		+s#				Five hundred points of good husbandry / 500 points of good husbandry
 81	The Return of Tarzan	Edgar Rice Burroughs		a#	
-77400	The pneumatics of Hero of Alexandria	Hero		#	9
+77400	The pneumatics of Hero of Alexandria	Hero		#	9			Pneumatica / Inventions of the ancients : Hero of Alexandria
 917	Barnaby Rudge: A Tale of the Riots of 'Eighty	Charles Dickens		h	
 21344	The Young Bridge-Tender; or, Ralph Nelson's Upward Struggle	Edward Stratemeyer		+c	
 71324	A dictionary of American authors	Oscar Fay Adams		#	
@@ -2539,7 +2539,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 2559	The Forsyte saga, Volume 1: The man of property	John Galsworthy			
 25079	Queensland Cousins	Eleanor Luisa Haverfield		+ac#	
 2870	Washington Square	Henry James		+l#	
-15492	A Doll's House	Henrik Ibsen		+d	
+15492	A Doll's House	Henrik Ibsen		+d				Et dukkehjem
 19172	An Australian in China: Being the narrative of a quiet journey across China to Burma	George Ernest Morrison		t	5
 41082	The Golden Bough: A Study in Comparative Religion (Vol. 1 of 2)	James George Frazer		frv#	
 21837	Monopolies and the People	Charles Whiting Baker		hi	
@@ -2551,7 +2551,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 19898	La Edad de Oro: publicación mensual de recreo e instrucción dedicada a los niños de América.	José Martí	es	c	
 21785	Poems of Rural Life in the Dorset Dialect	William Barnes		+o	
 13493	The American Frugal Housewife	Lydia Maria Child		k	
-41538	The Progress of Invention in the Nineteenth Century.	Edward W. Byrn		h#	19
+41538	The Progress of Invention in the Nineteenth Century.	Edward W. Byrn		h#	19			The Progress of Invention in the 19th Century
 3310	A Forgotten Empire (Vijayanagar): A Contribution to the History of India	Robert Sewell and others		h	
 20411	The Witch-cult in Western Europe: A Study in Anthropology	Margaret Alice Murray		!hr	
 21262	The Works of Christopher Marlowe, Vol. 3 (of 3)	Christopher Marlowe		do	
@@ -2563,7 +2563,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 71779	The language of flowers: The floral offering ; a token of affection and esteem ; comprising the language and…	Henrietta Dumont		no#	2
 23317	History of the English People, Volume IV	John Richard Green		h	17
 6520	The Crescent Moon			+o	
-54161	The republic of Cicero	Marcus Tullius Cicero		q#	
+54161	The republic of Cicero	Marcus Tullius Cicero		q#				De republica
 4238	On the Economy of Machinery and Manufactures	Charles Babbage		hi	
 22762	History of the Rise of the Huguenots, Vol. 1	Henry Martyn Baird		h	
 38485	Ancient Pagan and Modern Christian Symbolism	Thomas Inman and John Newton		hr	6
@@ -2571,7 +2571,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 18466	The Æneid of Virgil, Translated into English Verse	Virgil		+fv	
 75570	Psychology of the stock market	G. C. Selden		ip#	
 767	Agnes Grey	Anne Brontë			
-26754	One thousand secrets of wise and rich men revealed	C. A. Bogardus			
+26754	One thousand secrets of wise and rich men revealed	C. A. Bogardus						1000 secrets of wise and rich men revealed / 1,000 secrets of wise and rich men revealed
 21630	Bibliomania in the Middle Ages	F. Somner Merryweather		h	17
 26841	Successful Stock Speculation	John James Butler		i	
 1666	The Golden Asse	Apuleius		fv	
@@ -2579,11 +2579,11 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 24832	Labrador Days	Wilfred Thomason Grenfell		ay	
 2562	The Clouds	Aristophanes		+dh	
 27738	José	Armando Palacio Valdés	es		
-6763	Aristotle on the art of poetry	Aristotle		!q	
+6763	Aristotle on the art of poetry	Aristotle		!q				Poetics
 72222	Jefferson and Hamilton: The struggle for democracy in America	Claude G. Bowers		!h#	3
 18253	Discovery of Witches	Thomas Potts		hz	
 25016	The House of Souls	Arthur Machen		wxy	
-47025	The Essence of Christianity	Ludwig Feuerbach		qr#	
+47025	The Essence of Christianity	Ludwig Feuerbach		qr#				Das Wesen des Christenthums
 17731	The nigger of the "Narcissus": A tale of the forecastle	Joseph Conrad		+	
 13065	Beethoven's Letters 1790-1826, Volume 1	Ludwig van Beethoven		bj	
 14241	More English Fairy Tales			+fvy	4
@@ -2602,7 +2602,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 34909	Ancient Chinese account of the Grand Canyon, or course of the Colorado	Alexander McAllan		fhv	
 11579	Scott's Last Expedition, Volume I	Robert Falcon Scott		aht	
 26992	The Wind Before the Dawn	Dell H. Munger			
-56852	Time and Free Will: An Essay on the Immediate Data of Consciousness	Henri Bergson		q#	
+56852	Time and Free Will: An Essay on the Immediate Data of Consciousness	Henri Bergson		q#				Essai sur les données immédiates de la conscience
 5322	Woyzeck	Georg Büchner	de	+d	
 27567	Aunt Jo's scrap-bag, Volume 6: An old-fashioned Thanksgiving, etc.	Louisa May Alcott		+cy	
 57247	China Revolutionized	John Stuart Thomson		h#	6
@@ -2611,14 +2611,14 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 58465	Gypsy Sorcery and Fortune Telling	Charles Godfrey Leland		fhv#	
 27825	Isaotta Guttadàuro ed altre poesie	Gabriele D'Annunzio	it	o	5
 30973	East of the Sun and West of the Moon: Old Tales from the North	Peter Christen Asbjørnsen and Jørgen Engebretsen Moe		+fvy#	7
-50573	Correspondence and Report from His Majesty's Consul at Boma Respecting the Administration of the Independent…	Roger Casement		h#	
+50573	Correspondence and Report from His Majesty's Consul at Boma Respecting the Administration of the Independent…	Roger Casement		h#				The Casement Report
 21080	The Astral Plane	C. W. Leadbeater		r	
 69258	Society and solitude: Twelve chapters	Ralph Waldo Emerson		q#	
 1298	The Virginian: A Horseman of the Plains	Owen Wister		+a#	
 26294	The Apologia and Florida of Apuleius of Madaura	Apuleius		q	
 535	Travels with a donkey in the Cevennes	Robert Louis Stevenson		t	
 46901	Giordano Bruno	J. Lewis McIntyre		bhq#	
-8606	The Blue Bird: A Fairy Play in Six Acts	Maurice Maeterlinck		+dfv	
+8606	The Blue Bird: A Fairy Play in Six Acts	Maurice Maeterlinck		+dfv				L'oiseau bleu
 56926	Robin Hood			fv#	9
 60184	The Story of King Arthur and his Knights	Howard Pyle		afhv#	4
 7241	Fables of La Fontaine — a New Edition, with Notes	Jean de La Fontaine		fv	
@@ -2648,7 +2648,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 22222	How to Write Letters (Formerly The Book of Letters)	Mary Owens Crowther		!	
 6312	Representative Men: Seven Lectures	Ralph Waldo Emerson		q	
 14668	McGuffey's Second Eclectic Reader	William Holmes McGuffey		+c#	9
-58530	English Wayfaring Life in the Middle Ages (XIVth Century)	J. J. Jusserand		h#	7
+58530	English Wayfaring Life in the Middle Ages (XIVth Century)	J. J. Jusserand		h#	7			Les Anglais au Moyen Âge
 1929	The School for Scandal	Richard Brinsley Sheridan		d	
 43660	The Vision and Creed of Piers Ploughman, Volume 1	William Langland		o	4
 45950	Ancient society: or, Researches in the lines of human progress from savagery, through barbarism to…	Lewis Henry Morgan		h#	
@@ -2657,17 +2657,17 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 23186	The Handbook to English Heraldry	Charles Boutell		hj	3
 67344	Myths of China and Japan	Donald A. Mackenzie		fv#	9
 21999	The Wind Bloweth	Donn Byrne		+fv	
-22354	The Adventures of Maya the Bee	Waldemar Bonsels		+ac#	
+22354	The Adventures of Maya the Bee	Waldemar Bonsels		+ac#				Die Biene Maja und ihre Abenteuer
 25789	Emily Brontë	A. Mary F. Robinson		b	
 25848	William the Conqueror	Jacob Abbott		bh	
-46921	The Thoughts of Blaise Pascal	Blaise Pascal		qr#	
+46921	The Thoughts of Blaise Pascal	Blaise Pascal		qr#				Pensées
 5343	Rainbow Valley	L. M. Montgomery		+c#	
 22420	The Book of Nature Myths	Florence Holbrook		+cfv	2
 57	Aladdin and the Magic Lamp			+afhv	
 18600	Mi Ultimo Adiós	José Rizal	es	o	
 25630	Dorothy's Travels	Evelyn Raymond		+ac#	
 60045	The golden wheel dream-book and fortune-teller: being the most complete work on fortune-telling and…	Felix Fontaine		r#	
-71398	The excavations at Babylon	Robert Koldewey		h#	38
+71398	The excavations at Babylon	Robert Koldewey		h#	38			Das wieder erstehende Babylon
 13015	Tales of Old Japan	Algernon Bertram Freeman-Mitford Redesdale		fhv	3
 48040	Das Bücher-Dekameron	Kasimir Edschmid	de	!#	
 20298	History of the Wars, Books V and VI: The Gothic War	Procopius		hz	
@@ -2684,7 +2684,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 13468	The New Jerusalem	G. K. Chesterton		qrt	
 26561	The Story of a Common Soldier of Army Life in the Civil War, 1861-1865	Leander Stillwell		bhz	
 1016	On the Improvement of the Understanding	Benedictus de Spinoza		hq	
-65236	Roster of the Rainbow division (Forty-Second) Major General Wm. A. Mann commanding	Harold Stanley Johnson		+hz#	5
+65236	Roster of the Rainbow division (Forty-Second) Major General Wm. A. Mann commanding	Harold Stanley Johnson		+hz#	5			Roster of the Rainbow division (42nd) Major General Wm. A. Mann commanding
 27516	The Toilers of the Field	Richard Jefferies		hs	
 1097	Mrs. Warren's Profession	Bernard Shaw		+d	
 28269	Art in Needlework: A Book about Embroidery	Lewis F. Day and Mary Buckle		j#	19
@@ -2708,13 +2708,13 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 38686	Die Liebe der Erika Ewald: Novellen	Stefan Zweig	de		
 43847	The Expositor's Bible: The Book of the Twelve Prophets, Vol. 1	George Adam Smith		hr	
 21832	The Wonder Island Boys: Conquest of the Savages	Roger T. Finlay		+ac#	
-69552	El libro de las tierras vírgenes	Rudyard Kipling	es	acy#	6
+69552	El libro de las tierras vírgenes	Rudyard Kipling	es	acy#	6			The jungle book. Spanish
 166	Summer	Edith Wharton		l	
 18571	The Northmen, Columbus and Cabot, 985-1503			ht	
 28948	The Rainbow	D. H. Lawrence		+#	
 59997	The Poetical Works of John Skelton, Volume 1 (of 2)	John Skelton		o#	
 22502	Economisti del cinque e seicento	Geminiano Montanari and others	it	hi	
-25341	The 28th: A Record of War Service in the Australian Imperial Force, 1915-19, Vol. I	Herbert Brayley Collett		hz	9
+25341	The 28th: A Record of War Service in the Australian Imperial Force, 1915-19, Vol. I	Herbert Brayley Collett		hz	9			Twenty-eighth: A Record of War Service in the Australian Imperial Force, 1915-19, Vol. I Egypt, Gallipoli, Lemnos Island, Sinai Peninsula
 17314	Five Children and It	E. Nesbit		+cx	
 17195	A Message to Garcia	Elbert Hubbard		#	
 27476	The Sign of the Spider	Bertram Mitford		a	
@@ -2727,7 +2727,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 50559	The Works of William Shakespeare [Cambridge Edition] [Vol. 3 of 9]	William Shakespeare		+d#	
 14766	McGuffey's Third Eclectic Reader	William Holmes McGuffey		+c	
 59231	Robert Curthose, Duke of Normandy	Charles W. David		!bh#	
-75810	Introductory lectures on psycho-analysis: a course of twenty-eight lectures delivered at the University of…	Sigmund Freud		!p#	
+75810	Introductory lectures on psycho-analysis: a course of twenty-eight lectures delivered at the University of…	Sigmund Freud		!p#				Vorlesungen zur Einführung in die Psychoanalyse
 165	McTeague: A Story of San Francisco	Frank Norris		+	
 21640	A Bid for Fortune; Or, Dr. Nikola's Vendetta	Guy Boothby		+ae	
 22472	The Book of the Damned	Charles Fort		qs	
@@ -2771,7 +2771,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 27195	Negro Folk Rhymes	Thomas Washington Talley		+fov	
 57376	Annals and Antiquities of Rajasthan, v. 3 of 3	James Tod		h#	5
 18592	The Life of George Washington, Vol. 2	John Marshall		bh	
-23745	Aladdin & Co.: A Romance of Yankee Magic	Herbert Quick		l	
+23745	Aladdin & Co.: A Romance of Yankee Magic	Herbert Quick		l				Aladdin and Company
 19926	Standard selections: a collection and adaptation of superior productions from best authors for use in class…				
 22352	American Boy's Life of Theodore Roosevelt	Edward Stratemeyer		bch	
 54657	Phrases and Names, Their Origins and Meanings	Trench H. Johnson		#	
@@ -2781,7 +2781,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 12629	Language: An Introduction to the Study of Speech	Edward Sapir			
 14020	The Works of Horace	Horace		o	
 16917	Art	Clive Bell		!jq	
-9911	The Torrents of Spring	Ivan Sergeevich Turgenev		l	
+9911	The Torrents of Spring	Ivan Sergeevich Turgenev		l				Veshnie vody
 26061	The Gold Girl	James B. Hendryx		+!a	
 27600	Zoonomia; Or, the Laws of Organic Life, Vol. II	Erasmus Darwin			
 41046	International Law. A Treatise. Volume 1 (of 2)	L. Oppenheim		#	
@@ -2807,15 +2807,15 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 22038	The Evolution of the Dragon	Grafton Elliot Smith		fv	
 22191	Half a Hero: A Novel	Anthony Hope		+	
 56208	Philip Hale's Boston Symphony Programme Notes	Philip Hale		!j#	
-18143	Roméo et Juliette	William Shakespeare	fr	+dl	
+18143	Roméo et Juliette	William Shakespeare	fr	+dl				Romeo and Juliet. French
 21321	Before the Dawn: A Story of the Fall of Richmond	Joseph A. Altsheler		h#	
 1002	Divine Comedy, Longfellow's Translation, Purgatory	Dante Alighieri		o	
 14880	McGuffey's Fourth Eclectic Reader	William Holmes McGuffey		+c	
 8294	The World English Bible (WEB), Complete			+hr	
 654	Grace Abounding to the Chief of Sinners	John Bunyan		br#	4
 58030	Warren Commission (15 of 26): Hearings Vol. XV (of 15)	United States. Warren Commission		+h#	
-66073	Death in Venice	Thomas Mann		!	
-3704	Journal of Researches into the Natural History and Geology of the Countries Visited During the Voyage Round…	Charles Darwin		st#	4
+66073	Death in Venice	Thomas Mann		!				Der Tod in Venedig
+3704	Journal of Researches into the Natural History and Geology of the Countries Visited During the Voyage Round…	Charles Darwin		st#	4			A Naturalist's Voyage Round the World
 26961	Libro della divina dottrina: Dialogo della divina provvidenza	Catherine	it	qr	
 37925	A Narrative of the Life of David Crockett, of the State of Tennessee.	Davy Crockett		bh	
 40812	The Swastika, the Earliest Known Symbol, and Its Migration	Thomas Wilson		hr	17
@@ -2849,7 +2849,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 2373	The Path of the Law	Oliver Wendell Holmes			
 18241	Tea-Cup Reading and Fortune-Telling by Tea Leaves, by a Highland Seer			frv	
 60464	El árbol de la ciencia: novela	Pío Baroja	es	#	
-3526	Five Weeks in a Balloon	Jules Verne		ax#	
+3526	Five Weeks in a Balloon	Jules Verne		ax#				Cinq semaines en ballon
 7202	Ecce homo, Wie man wird, was man ist	Friedrich Wilhelm Nietzsche	de	bq	
 9411	Legends of the Gods	E. A. Wallis Budge		fv	
 26390	The Two Great Retreats of History	George Grote and Philippe-Paul Ségur		hz#	
@@ -2883,12 +2883,12 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 22246	The Upper Berth; By the Waters of Paradise	F. Marion Crawford		ewy	
 25159	Two on the Trail: A Story of the Far Northwest	Hulbert Footner		+a	
 25642	Historic Tales: The Romance of Reality. Vol. 10 (of 15), Greek	Charles Morris		fhv	
-48967	Mythology among the Hebrews and Its Historical Development	Ignác Goldziher		fhrv#	
+48967	Mythology among the Hebrews and Its Historical Development	Ignác Goldziher		fhrv#				Mythos bei den Hebräern und seine geschichtliche Entwickelung
 56327	Fables de La Fontaine	Jean de La Fontaine	fr	fovy	
 60093	Cane	Jean Toomer		+!oy#	
 27430	The Critical Period of American History	John Fiske		h	
 28684	Library of the World's Best Literature, Ancient and Modern — Volume 07			o	
-78221	Civilization and its discontents	Sigmund Freud		!#	
+78221	Civilization and its discontents	Sigmund Freud		!#				Das unbehagen in der Kultur
 4028	The Autobiography of Benvenuto Cellini	Benvenuto Cellini		bhj	
 17346	The Report on Unidentified Flying Objects	Edward J. Ruppelt		!h	
 23606	The Man Next Door	Emerson Hough		+	
@@ -2921,10 +2921,10 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 26550	Children of the desert	Louis Dodge		+	
 39733	Cooley's Cyclopædia of Practical Receipts and Collateral Information in the Arts, Manufactures, Professions…	Arnold James Cooley and Richard Vine Tuson		#	5
 49908	Unterm Rad	Hermann Hesse	de	!#	
-2992	The Middle-Class Gentleman	Molière		+du	
+2992	The Middle-Class Gentleman	Molière		+du				Le Bourgeois Gentilhomme
 20958	Life in the Medieval University	Robert S. Rait		h	
 41510	The Psychology of Salesmanship	William Walker Atkinson		ip	
-232	The Georgics	Virgil		o	
+232	The Georgics	Virgil		o				Georgica
 2145	Ben-Hur: A tale of the Christ	Lew Wallace		h#	
 27578	Two Years with the Natives in the Western Pacific	Felix Speiser		ht	4
 6137	The Home of the Blizzard	Douglas Mawson		!hst	
@@ -2934,7 +2934,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 2400	Vikram and the Vampire: Classic Hindu Tales of Adventure, Magic, and Romance	Richard Francis Burton		afvw	
 4943	The River War: An Account of the Reconquest of the Sudan	Winston Churchill		!hz	
 43089	Chaucer's Works, Volume 1 — Romaunt of the Rose; Minor Poems	Geoffrey Chaucer		+o	
-69300	Korea and her neighbors: A narrative of travel, with an account of the recent vicissitudes and present…	Isabella L. Bird		ht#	7
+69300	Korea and her neighbors: A narrative of travel, with an account of the recent vicissitudes and present…	Isabella L. Bird		ht#	7			Korea and her neighbours
 1346	The Eighteenth Brumaire of Louis Bonaparte	Karl Marx		h	
 3023	Faust — Part 1	Johann Wolfgang von Goethe		+d	
 22067	The Story of a Cannoneer Under Stonewall Jackson	Edward Alexander Moore		bhz	
@@ -2980,26 +2980,26 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 65337	The Age of Justinian and Theodora: A History of the Sixth Century A.D., Volume 1 (of 2)	William Gordon Holmes		h#	
 3174	A Dog's Tale	Mark Twain		y#	
 19967	Beauty and the Beast			cfv	
-27537	Sentimental Education; Or, The History of a Young Man. Volume 2	Gustave Flaubert			
+27537	Sentimental Education; Or, The History of a Young Man. Volume 2	Gustave Flaubert						Education sentimentale
 6675	The Loss of the S. S. Titanic: Its Story and Its Lessons	Lawrence Beesley		!bh	
 27704	Memoirs of the Court and Cabinets of George the Third	Richard Plantagenet Temple Nugent Brydges Chandos Grenville Buckingham and Chandos		h	
-45438	La isla del tesoro	Robert Louis Stevenson	es	a#	3
+45438	La isla del tesoro	Robert Louis Stevenson	es	a#	3			Treasure Island. Spanish
 42602	The Steam Engine Explained and Illustrated (Seventh Edition)	Dionysius Lardner		bhs#	4
 2230	Faust: Der Tragödie zweiter Teil	Johann Wolfgang von Goethe	de	+d	
-22044	Indice chronologico dos factos mais notaveis da Historia do Brasil	Agostinho Marques Perdigão Malheiro	pt	h	
+22044	Indice chronologico dos factos mais notaveis da Historia do Brasil	Agostinho Marques Perdigão Malheiro	pt	h				Índice cronológico dos factos mais notáveis da História do Brasil desde seu descobrimento em 1500 até 1849
 3499	Jo's Boys	Louisa May Alcott		c	
 29414	An Inquiry into the Causes and Effects of the Variolae Vaccinae	Edward Jenner		s	2
 65987	Strength and How to Obtain It	Eugen Sandow		#	6
 666	The Gutenberg Webster's Unabridged Dictionary: Section P and Q	Project Gutenberg and Noah Webster			
 23593	Lectures on Architecture and Painting, Delivered at Edinburgh in November 1853	John Ruskin		j	
-391	The Song of Roland			+fov	
+391	The Song of Roland			+fov				Chanson de Roland
 7097	Autobiography of Ma-ka-tai-me-she-kia-kiak, or Black Hawk	Sauk chief Black Hawk		bhz	
 12228	Home Geography for Primary Grades	C. C. Long		+c	9
 25754	The Range Boss	Charles Alden Seltzer		+al	
 26358	Eastern Tales by Many Story Tellers			cfvy	2
-53799	A General View of Positivism	Auguste Comte		q#	
+53799	A General View of Positivism	Auguste Comte		q#				Discours sur l'ensemble du positivisme
 67552	The History of the Manners and Customs of Ancient Greece, Volume 1 (of 3)	James Augustus St. John		h#	
-70730	A history of England principally in the seventeenth century, Volume 2 (of 6)	Leopold von Ranke		h#	
+70730	A history of England principally in the seventeenth century, Volume 2 (of 6)	Leopold von Ranke		h#				A history of England principally in the 17th century, Volume 2 (of 6)
 13042	Knickerbocker's History of New York, Complete	Washington Irving		u	
 20927	A Critical Exposition of the Popular 'Jihád'	Cherágh Ali		hr	
 33056	Historias Sem Data	Machado de Assis	pt	y	
@@ -3020,7 +3020,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 2407	Die Leiden des jungen Werther — Band 1	Johann Wolfgang von Goethe	de		
 55040	The Nursery "Alice"	Lewis Carroll		+c#	4
 61085	In our time	Ernest Hemingway		+!y#	
-67332	Psychopathology of Everyday Life	Sigmund Freud		p#	
+67332	Psychopathology of Everyday Life	Sigmund Freud		p#				Zur Psychopathologie des Alltagslebens
 63207	The Boy Electrician	Alfred Powell Morgan		!cs#	
 1951	The Coming Race	Edward Bulwer Lytton Lytton		ax	
 3530	Love-at-arms: being a narrative excerpted from the chronicles of Urbino, during the dominion of the high and…	Rafael Sabatini		ahl	
@@ -3040,7 +3040,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 8197	India's Love Lyrics	Laurence Hope		+lo	
 22221	Oswald Langdon	Levi Jackson Hamilton		el	
 63730	Books and Printing; a Treasury for Typophiles			!j#	10
-73849	The Mediterranean: Seaports and sea routes including Madeira, the Canary Islands, the coast of Morocco…	Karl Baedeker		t#	
+73849	The Mediterranean: Seaports and sea routes including Madeira, the Canary Islands, the coast of Morocco…	Karl Baedeker		t#				Baedeker's Mediterranean
 12582	The History of Rome, Books 27 to 36	Livy		hz	
 28020	History of Woman Suffrage, Volume I			h	
 29006	Die Dichtungen von Georg Trakl	Georg Trakl	de	+o	
@@ -3053,7 +3053,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 22205	In Direst Peril	David Christie Murray		al	
 27764	Dramatic Reader for Lower Grades	Florence Holbrook		+cd	
 32037	Eureka: A Prose Poem	Edgar Allan Poe		q	
-54475	Discoveries and Inventions of the Nineteenth Century	Robert Routledge		s#	26
+54475	Discoveries and Inventions of the Nineteenth Century	Robert Routledge		s#	26			Discoveries and Inventions of the 19th Century
 770	The Story of the Treasure Seekers	E. Nesbit		+ac	
 23790	The Ultimate Weapon	John W. Campbell		!ax	
 3580	Recollections of the Private Life of Napoleon — Complete	Louis Constant Wairy		bh#	3
@@ -3071,7 +3071,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 25700	The Greville Memoirs, Part 1 (of 3), Volume 1 (of 3)	Charles Greville		bh	
 66476	The Palmer Method of Business Writing	A. N. Palmer			13
 50779	Die jenische Sprache	Engelbert Wittich	de	+#	
-58782	Neues Spanisch-Deutsches Wörterbuch	Theodor Stromer	de	#	
+58782	Neues Spanisch-Deutsches Wörterbuch	Theodor Stromer	de	#				Nuevo diccionario español-alemán
 5117	The Meaning of Truth	William James		q	
 3100	The Chinese Classics: with a translation, critical and exegetical notes, prolegomena and copious indexes	James Legge		qr	
 58	Paradise Regained	John Milton		or	
@@ -3107,13 +3107,13 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 44363	Storia delle repubbliche italiane dei secoli di mezzo, v. 14 (of 16)	J.-C.-L. Simonde de Sismondi	it	hz#	
 57723	The Orkneyinga Saga			fhv#	3
 18707	Gilbert Keith Chesterton	Maisie Ward		!b	
-25977	My Recollections of Lord Byron	Teresa Guiccioli		b	
+25977	My Recollections of Lord Byron	Teresa Guiccioli		b				Lord Byron jugé par les témoins de sa vie
 51355	The Iliads of Homer	Homer		fov#	
 2715	The Real Thing and Other Tales	Henry James		y	
 9097	Robert's Rules of Order	Henry M. Robert			
 22065	An Elementary Spanish Reader	Earl Stanley Harrison	es	c	
 28587	The Roman History of Ammianus Marcellinus	Ammianus Marcellinus		h	
-38538	Chambers's Twentieth Century Dictionary (part 2 of 4: E-M)			#	3
+38538	Chambers's Twentieth Century Dictionary (part 2 of 4: E-M)			#	3			Chambers's 20th Century Dictionary (part 2 of 4: E-M)
 64327	Der Briefwechsel zwischen Friedrich Engels und Karl Marx 1844 bis 1883, Erster Band	Friedrich Engels and Karl Marx	de	bh#	
 70271	When we were very young	A. A. Milne		co#	4
 1720	The Man Who Knew Too Much	G. K. Chesterton		e	
@@ -3121,7 +3121,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 27551	Hannibal	Jacob Abbott		bhz	
 58237	Motion pictures, 1940-1949: Catalog of copyright entries	Library of Congress. Copyright Office		dh#	
 1616	Cratylus	Plato		q	
-4229	The South Pole; an account of the Norwegian Antarctic expedition in the "Fram," 1910-12 — Volume 1 and Volume…	Roald Amundsen		aht	
+4229	The South Pole; an account of the Norwegian Antarctic expedition in the "Fram," 1910-12 — Volume 1 and Volume…	Roald Amundsen		aht				Sydpolen
 27106	Kinematics of Mechanisms from the Time of Watt	Eugene S. Ferguson		!h#	
 27902	A Bird-Lover in the West	Olive Thorne Miller		nt	
 29907	Modern Painters, Volume 1 (of 5)	John Ruskin		j	
@@ -3129,9 +3129,9 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 47287	El libro de las mil noches y una noche; t. 1		es	fv#	
 56257	Geschiedenis van Suriname	J. Wolbers	nl	h#	
 63577	Love Potions Through the Ages: A Study of Amatory Devices and Mores	Harry E. Wedeck		!h#	2
-35041	Johann Sebastian Bach: His Life, Art, and Work	Johann Nikolaus Forkel		bhj	3
+35041	Johann Sebastian Bach: His Life, Art, and Work	Johann Nikolaus Forkel		bhj	3			Ueber Johann Sebastian Bachs Leben, Kunst und Kunstwerke
 30726	Cole's Funny Picture Book No. 1	E. W. Cole		cu	21
-1173	The Economist	Xenophon		q	
+1173	The Economist	Xenophon		q				Oeconomicus
 7207	Menschliches, Allzumenschliches: Ein Buch Fuer Freie Geister	Friedrich Wilhelm Nietzsche	de	q	
 25721	Caspar Hauser; oder, Die Trägheit des Herzens, Roman	Jakob Wassermann	de		
 27575	Madame Bovary: A Tale of Provincial Life, Vol. 1 (of 2)	Gustave Flaubert			
@@ -3144,7 +3144,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 25081	The Cricket	Marjorie Benton Cooke		+c	
 41218	The Diary of John Evelyn (Volume 1 of 2)	John Evelyn		bh#	
 4232	A Week on the Concord and Merrimack Rivers	Henry David Thoreau		qt#	
-10935	The Wonderful Adventures of Nils	Selma Lagerlöf		+ac	
+10935	The Wonderful Adventures of Nils	Selma Lagerlöf		+ac				Nils Holgerssons underbara resa
 21041	Seen and Unseen	E. Katherine Bates		br	
 21652	Klondike Nuggets, and How Two Boys Secured Them	Edward Sylvester Ellis		ah	
 25876	The House with the Green Shutters	George Douglas Brown		+	
@@ -3153,7 +3153,7 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 21406	Novelas do Minho	Camilo Castelo Branco	pt		
 27264	William Shakespeare	John Masefield		!b	
 57359	The Logic of Chance, 3rd edition	John Venn		mq	
-74039	The reader's guide to the Encyclopaedia Britannica: A handbook containing sixty-six courses of systematic…	Inc. Encyclopaedia Britannica		#	
+74039	The reader's guide to the Encyclopaedia Britannica: A handbook containing sixty-six courses of systematic…	Inc. Encyclopaedia Britannica		#				A guide to readings and studies in the Britannica, 1913
 22066	The Long Roll	Mary Johnston		+hz#	
 8861	The Works of Lord Byron, Vol. 1. Poetry	George Gordon Byron Byron		o	
 29092	The Complete Poetical Works of Samuel Taylor Coleridge. Vol 2 (of 2)	Samuel Taylor Coleridge		+do	34
@@ -3220,19 +3220,19 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 24253	Folkways	William Graham Sumner			
 36120	Essays	David Hume		q	
 40089	Reconstruction in Philosophy	John Dewey		q	
-33810	On the magnet, magnetick bodies also, and on the great magnet the earth			hs	10
+33810	On the magnet, magnetick bodies also, and on the great magnet the earth			hs	10			De magnete
 38091	The Letters of William James, Vol. 2	William James		bpq#	
 51548	Early Greek Philosophy & Other Essays	Friedrich Wilhelm Nietzsche		q#	
 14550	Two Hundred Sketches Humorous and Grotesque	Gustave Doré		#	19
 25477	The Curlytops on Star Island; Or, Camping out with Grandpa	Howard Roger Garis		+!ac#	
 26027	Puck of Pook's Hill	Rudyard Kipling		+cfvx#	
 27288	The Life of Trust: Being a Narrative of the Lord's Dealings With George Müller	George Müller		br	
-1977	Phaedra	Jean Racine		+d	
+1977	Phaedra	Jean Racine		+d				Phèdre
 3021	A Boy's Will	Robert Frost		!o	
 19221	The Golden Treasury			o	
 24534	The Autobiography of St. Ignatius	Ignatius		bhr	
 30903	El Filibusterismo (Continuación del Noli me tángere)	José Rizal	es		
-32338	Toilers of the sea	Victor Hugo			
+32338	Toilers of the sea	Victor Hugo						Les travailleurs de la mer
 43376	The American Language	H. L. Mencken		#	
 11012	The Autobiography of an Ex-Colored Man	James Weldon Johnson			
 21004	The Singing Mouse Stories	Emerson Hough		+xy#	
@@ -3251,10 +3251,10 @@ lets-read/1615ef07-bb37-4de3-af0c-afda3e2112f7	Prince Dhola’s Journey	Let’s 
 76266	Pistis Sophia			hr#	
 16625	Clásicos Castellanos: Libro de Buen Amor	Juan Ruiz	es	o	
 25791	In der Strafkolonie	Franz Kafka	de	y	
-45580	Woman, Church & State	Matilda Joslyn Gage		h#	
+45580	Woman, Church & State	Matilda Joslyn Gage		h#				Women, church, and state
 52868	Japanese Homes and Their Surroundings	Edward Sylvester Morse		j	8
 54899	Trials of war criminals before the Nuernberg military tribunals under control council law no. 10, volume I			hqz#	2
-142	The $30,000 Bequest, and Other Stories	Mark Twain		uy#	3
+142	The $30,000 Bequest, and Other Stories	Mark Twain		uy#	3			The 30,000 Dollar Bequest, and Other Stories
 1039	Missionary Travels and Researches in South Africa	David Livingstone		bhrt	
 1059	The World Set Free	H. G. Wells		xz#	
 1676	Alcibiades I			q	

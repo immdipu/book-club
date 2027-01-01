@@ -59,6 +59,11 @@
 37018	Raittiutta runoissa I-II: Raittiuskokouksissa lausuttavaksi ja kotona luettavaksi	Em. Tamminen and Juho Hellman	fi	o	
 39015	Ophiolatreia	Edward Sellon		fhv	
 77959	The gold of Ophir	D. Howard Gwinn			
+47704	Masters in Art, Part 79, Volume 7, July, 1906: Ingres			bj	5
+73265	Blackwood's Edinburgh Magazine, Vol. 79, No. 484, February, 1856				
+15860	The Atlantic Monthly, Volume 13, No. 79, May, 1864			rt	
+26899	Notes and Queries, Number 79, May 3, 1851			h	
+76980	Blackwood's Edinburgh Magazine, Vol. 79, No. 485, March, 1856				
 39751	Being Well-Born: An Introduction to Eugenics	Michael F. Guyer		!qs	3
 8546	Two Summers in Guyenne: A Chronicle of the Wayside and Waterside	Edward Harrison Barker		t	
 52502	La Igualdad Social y Política y sus Relaciones con la Libertad	Concepción Arenal de García Carrasco	es	q	

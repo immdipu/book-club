@@ -432,3 +432,4 @@ lets-read/f1dd2565-0ef4-4b25-874a-95848662ef4d	You Won't Bite My Fin	Let’s Rea
 61503	Majurin holhokit	Vasilii Ivanovich Nemirovich-Danchenko	fi		
 75861	Korpien povessa: Kertomuksia itäisestä Karjalasta	Juhani Sjöström	fi	fvy	
 32799	Διηγήματα της ξενιτειάς	Christos Christovasilis	el	y	
+75581	Comment je suis arrivé à croire: confession d'un incroyant	Albin Mazon	fr		

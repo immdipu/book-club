@@ -39,6 +39,7 @@ lets-read/122d6035-0d32-4899-8203-5866f29ed348	ABCD - A Nature Alphabet Book	Let
 54861	Torquemada en la cruz	Benito Pérez Galdós	es		
 55915	Torquemada y San Pedro	Benito Pérez Galdós	es		
 13328	Torquato Tasso	Johann Wolfgang von Goethe	fi	d	
+30774	Московия в представлении иностранцев XVI-XVII в.	P. N. Apostol	ru	h	2
 17113	Indian Ghost Stories	S. Mukerji		fvwy	
 22848	Sandhya: Songs of twilight	Dhan Gopal Mukerji		o	
 13300	The Doctrine and Practice of Yoga	A. P. Mukerji		qr	

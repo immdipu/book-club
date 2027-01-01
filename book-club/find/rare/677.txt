@@ -595,6 +595,7 @@ lets-read/70ff7d31-fc41-4dc4-8f28-652b40865aba	Tumi Goes to the Park	Let’s Rea
 43161	Jeri: Erään koiran seikkailuja Etelämerellä	Jack London	fi	a	
 32536	Baskervillen koira	Arthur Conan Doyle	fi	e	
 73183	Ukko Striid ja hänen koiransa	Pehr Thomasson	fi		
+51370	Life of Father Ignatius of St. Paul, Passionist (The Hon. & Rev. George Spencer).	Pius a Sp. Sancto		bhr	
 20056	De Gouden Vaas	E. T. A. Hoffmann	nl	!flx	
 55641	Kustaa Vaasa ja hänen aikalaisensa II: Aurinko laskee	Louise Stjernström	fi	hl	
 55600	Kustaa Vaasa ja hänen aikalaisensa I: Ruotsin vapauttaja	Louise Stjernström	fi	hl	

@@ -135,6 +135,9 @@ lets-read/bb21b919-de51-4fe8-81e1-ffea1e10b7af	The Fly Over the Pond	Let’s Rea
 11233	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 379, July 4, 1829			jot	
 25148	Memoria sobre a cultura, e productos da cana de assucar	José Caetano Gomes	pt	s	
 29243	Descobrimento das Filippinas pelo navegador portuguez Fernão de Magalhães	Caetano Alberto da Silva	pt	bh	
+38982	Dictatorship vs. Democracy (Terrorism and Communism): a reply to Karl Kantsky	Leon Trotsky		hq	
+10666	The Public vs. M. Gustave Flaubert				
+65455	Chinese vs. Negroes as American Citizens	Samuel Raymond Scottron		h	
 63825	The National Geographic Magazine, Vol. III., PP. 205-261, I-XXXV, PL. 21, February 19, 1892			ht	
 56735	Sewage Disposal Works: Their Design and Construction	William Charles Easdale			14
 74529	Thirty-one brothers and sisters	Reba Paeff Mirsky		+!	12

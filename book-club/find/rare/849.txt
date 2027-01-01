@@ -299,7 +299,6 @@ lets-read/dc5f960d-3f80-4dfc-bfd3-6b3c5b5af97c	Papa's Jawada Cake	Let’s Read		
 42904	China	Henry Arthur Blake		h	3
 73328	The outermost house: A year of life on the great beach of Cape Cod	Henry Beston		!nt	3
 1707	A History of Science — Volume 3	Henry Smith Williams and Edward Huntington Williams		hs	
-2295	Waifs and strays [part 1]	O. Henry		+uy	
 37198	The Deluge: An Historical Novel of Poland, Sweden, and Russia. Vol. 1	Henryk Sienkiewicz		h	
 47527	Lillian Morris, and Other Stories	Henryk Sienkiewicz		ay	
 30365	In Desert and Wilderness	Henryk Sienkiewicz		ach	
@@ -307,7 +306,6 @@ lets-read/dc5f960d-3f80-4dfc-bfd3-6b3c5b5af97c	Papa's Jawada Cake	Let’s Read		
 36583	Hania	Henryk Sienkiewicz		h	
 43387	Little Foxes: Stories for Boys and Girls	E. A. Henry		+cy	
 44939	Children of the Soil	Henryk Sienkiewicz			
-26765	Henri VI (3/3)	William Shakespeare	fr	+dh	
 41988	Let us follow Him	Henryk Sienkiewicz		h	
 10042	The child under eight	E. R. Murray and Henrietta Brown Smith			
 40671	Synopsis of Jewish History	H. A. Henry		h	
@@ -317,12 +315,10 @@ lets-read/dc5f960d-3f80-4dfc-bfd3-6b3c5b5af97c	Papa's Jawada Cake	Let’s Read		
 32172	Children's Stories in American Literature, 1660-1860	Henrietta Christian Wright		ch	
 38294	Henrietta Maria	Henrietta Haynes		bh	
 11686	Without Dogma: A Novel of Modern Poland	Henryk Sienkiewicz			
-61701	O. Henry Encore	O. Henry		y	
 37361	Pan Michael: An Historical Novel of Poland, the Ukraine, and Turkey	Henryk Sienkiewicz		ah	
 46454	In Vain	Henryk Sienkiewicz		+	
 60177	Through the Desert	Henryk Sienkiewicz		ach	
 18026	Chronica de el-rei D. Affonso Henriques	Duarte Galvão	pt	h	
-61734	Postscripts	O. Henry		uy	
 49928	Der kleine Ritter (Herr Wolodyjowski): Historischer Roman	Henryk Sienkiewicz	de	ah	
 51416	De Hazen en de Kabouters	Henr. de Holl	nl	+co	5
 42345	Children's Stories in American History	Henrietta Christian Wright		ch	
@@ -333,7 +329,6 @@ lets-read/dc5f960d-3f80-4dfc-bfd3-6b3c5b5af97c	Papa's Jawada Cake	Let’s Read		
 53511	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 1	Henryk Sienkiewicz	fi	h	
 61755	O. Henryana: Seven Odds and Ends, Poetry and Short Stories	O. Henry		ouy	
 29305	Sielanka: An Idyll	Henryk Sienkiewicz			
-77429	Henry II	L. F. Salzman		!	6
 53594	Hiilipiirroksia	Henryk Sienkiewicz	fi	y	
 15010	Qvo vadis: Kertomus Neron ajoilta	Henryk Sienkiewicz	fi	h	
 53546	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 2	Henryk Sienkiewicz	fi	h	
@@ -346,13 +341,10 @@ lets-read/dc5f960d-3f80-4dfc-bfd3-6b3c5b5af97c	Papa's Jawada Cake	Let’s Read		
 53575	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 3	Henryk Sienkiewicz	fi	h	
 53615	Se kolmas: Humoristinen kertomus taiteilijaelämästä	Henryk Sienkiewicz	fi	u	
 72842	Vedenpaisumus III: Historiallinen romaani	Henryk Sienkiewicz	fi	h	
-71298	Edict du Roy, & Declaration sur les precedents Edicts de Pacification	Henry IV	fr	h	
-77686	My tussle with the devil, and other stories	O. Henry			
 53752	Sissipäällikkö: Kohtauksia ranskalais-saksalaisesta sodasta	Henryk Sienkiewicz	fi	!ah	
 72788	Vedenpaisumus I: Historiallinen romaani	Henryk Sienkiewicz	fi	h	
 53442	Anielka II	Henryk Sienkiewicz	fi		
 35560	Quo Vadis (Πού πηγαίνεις): Μυθιστόρημα της Νερωνικής Εποχής	Henryk Sienkiewicz	el	h	
-61151	Good Form and Christian Etiquette	S. M. I. Henry		r	
 71443	Kunniansa vankina: Romaani ylioppilaselämästä	Henryk Sienkiewicz	fi	!	
 72858	Seuratkaamme häntä!	Henryk Sienkiewicz	fi	h	
 72821	Vedenpaisumus II: Historiallinen romaani	Henryk Sienkiewicz	fi	ah	

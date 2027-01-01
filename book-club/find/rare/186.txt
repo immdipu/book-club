@@ -143,3 +143,4 @@
 60666	L'âme enchantée II: L'été	Romain Rolland	fr	+	
 72975	L'été de Guillemette	Henri Ardel	fr	+	
 59527	Children of the Arctic	Josephine Diebitsch Peary and Marie Ahnighito Peary		+!abc	6
+27941	Supplemento ao n.º 7 das Insomnias de Camillo Castello Branco	Anselmo de Moraes	pt	b	

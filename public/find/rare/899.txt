@@ -476,7 +476,6 @@ lets-read/a540fc50-d0bf-4446-9c1e-893bb3ddbbfd	The Writer and Philanthropist: Na
 63141	La mort de Philæ	Pierre Loti	fr		
 66016	Observation on the Use and Abuse of Mercury, and on the Precautions Necessary in Its Employment	Alexander Philip Wilson Philip		h	
 8277	The World English Bible (WEB): Philippians			r	
-60989	The Geology of D.A.R. State Park, Mt. Philo State Forest Park, Sand Bar State Park	Harry W. Dodge		ns	3
 70706	The Philistine: a periodical of protest (Vol. II, No. 3, February 1896)			ou	
 71563	The journal of prison discipline and philanthropy (New series, No. 57), March, 1918	Pennsylvania Prison Society		h	
 71846	The Philistine: a periodical of protest (Vol. III, No. 6, November 1896)			+ou	
@@ -498,7 +497,6 @@ lets-read/a540fc50-d0bf-4446-9c1e-893bb3ddbbfd	The Writer and Philanthropist: Na
 61493	Philoktetes	Sophocles	hu	dfv	
 58963	The Journal of Prison Discipline and Philanthropy (New Series, No. 50) November 1911	Pennsylvania Prison Society		h	
 62017	A Religious Tract, Recommending a Christian's Duty, Most Respectfully, to the Parishioners of Orton on the…	Joseph Phillimore		r	
-57090	The Journal of Prison Discipline and Philanthropy (New Series, No. 46, January 1907)	Pennsylvania Prison Society		hr	
 77979	The secret woman: A play in five acts	Eden Phillpotts		!	
 78234	As the wind blows	Eden Phillpotts		!	
 61940	A Sermon: Thou shalt not commit Adultery	Joseph Phillimore		qr	
@@ -727,6 +725,32 @@ lets-read/1de64e60-1553-44a0-b460-2389ac4eb3c1	Satya, Watch Out!	Let’s Read		+
 59912	The Rock Ahead: A Novel. (Vol. 2)	Edmund Yates			
 35483	The Go Ahead Boys on Smugglers' Island	Ross Kay		+ace	
 56972	Light Ahead for the Negro	Edward A. Johnson		x	
+22355	Schelmuffskys wahrhaftige, kuriöse und sehr gefährliche Reisebeschreibung zu Wasser und zu Lande	Christian Reuter	de	au	
+18160	In the World War	Ottokar Theobald Otto Maria Czernin von und zu Chudenitz		bhz	
+22761	Ideen zu einer Physiognomik der Gewächse	Alexander von Humboldt	de	qst	
+49024	Goethes Briefe an Auguste zu Stolberg	Johann Wolfgang von Goethe and Augusta Louise Stolberg-Stolberg	de	+	
+74299	Die älteste Kunst, insbesondere die Baukunst der Germanen von der Völkerwanderung bis zu Karl dem Grossen	Albrecht Haupt	de	hj	41
+38295	Von der Macht des Gemüts, durch den bloßen Vorsatz seiner krankhaften Gefühle Meister zu sein	Immanuel Kant	de	q	
+50691	Ameisenbüchlein; oder, Anweisung zu einer vernünftigen Erziehung der Erzieher	Christian Gotthilf Salzmann	de		
+6499	Die Verschwörung des Fiesco zu Genua: Ein republikanisches Trauerspiel	Friedrich Schiller	de	d	
+18101	[Einleitung zu:] Thomas Carlyle, Leben Schillers	Thomas Carlyle and Johann Wolfgang von Goethe	de	b	
+31461	Das Grabmal des Theoderich zu Ravenna und seine Stellung in der	Bruno Schulz	de	hj	3
+50522	Der Alptraum in seiner Beziehung zu gewissen Formen des mittelalterlichen Aberglaubens	Ernest Jones	de	!hp	
+50979	Heinrich von Kleist's politische Schriften und andere Nachträge zu seinen Werken	Heinrich von Kleist	de	q	
+32989	Zu Guter Letzt	Wilhelm Busch	de	+o	
+38707	Wackenroders "Herzensergießungen eines kunstliebenden Klosterbruders" in ihrem Verhältnis zu Vasari	Ernst Dessauer	de	jq	
+65277	Die Pest zu London	Daniel Defoe	de	h	
+6504	Der Parasit, oder, die Kunst sein Glück zu machen	Friedrich Schiller and L.-B. Picard	de	+du	
+56214	Im schwarzen Walfisch zu Askalon: Rastlieder	Joseph Victor von Scheffel	de	+ou	
+35318	Das Wirken der Seele: Ideen zu einer organischen Psychologie	Rudolf Eisler	de	pq	
+6833	Der Waldbruder, ein Pendant zu Werthers Leiden	Jakob Michael Reinhold Lenz	de		
+51349	Sicherer Wegweiser zu einer guten und gesunden Wohnung	Theodor Meyer-Merian and Johann Jakob Balmer	de	hj	
+60879	Leibniz: Zu seinem zweihunderjährigen Todestag 14. November 1916	Wilhelm Max Wundt	de	bhmqs	
+69205	Die Ausgrabungen der Universität von Pennsylvania im Bêl-Tempel zu Nippur	H. V. Hilprecht	de	h	10
+76661	Zu stark für dies Leben: Als Fortsetzungsroman im »Vorwärts« (1927)	Iwan Heilbut	de	+!	
+64523	Mein Weg zu Martin Luther	Anton Ohorn	de	br	
+78493	Kolmas: Romaani	Adeline zu Rantzau	fi		
+77971	Gesänge zu der Oper Der Bergsturz bey Goldau: in drey Aufzüge		de		
 67296	Storia della Repubblica di Firenze v. 2/3	Gino Capponi	it	h	
 67297	Storia della Repubblica di Firenze v. 3/3	Gino Capponi	it	h	
 67295	Storia della Repubblica di Firenze v. 1/3	Gino Capponi	it	h	

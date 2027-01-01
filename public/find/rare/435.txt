@@ -370,6 +370,7 @@ lets-read/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493	A Bath for Plush Camel	Let’s Re
 70726	The traveller's oracle; or, maxims for locomotion, part 2 (of 2): Containing precepts for promoting the…	John Jervis		t	
 70394	Travels in the Upper Egyptian deserts	Arthur E. P. Brome Weigall		t	6
 75907	Das Totenschiff: Die Geschichte eine amerikanischen Seemanns	B. Traven	de	+!	
+60278	The Thirteen Travellers	Hugh Walpole		+h	
 58175	The Boy Travellers in the Far East, Part Second	Thomas Wallace Knox		act	16
 31042	A travers Paris	Crafty	fr	u	10
 58608	The Boy Travellers in the Far East, Part Third	Thomas Wallace Knox		act	15

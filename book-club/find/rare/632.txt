@@ -753,6 +753,35 @@ lets-read/b9442a5c-bef2-42b0-86b8-3c7167d639ab	Little Brown Squirrel	Let’s Rea
 2565	The Story of the Glittering Plain	William Morris		ax	
 67206	"All's not Gold that Glitters;" or, The Young Californian	Alice B. Haven		h	
 21234	The Gold that Glitters	Emily Sarah Holt		+h	
+54131	The American Missionary — Volume 33, No. 12, December 1879			hr	
+51001	The Mentor: Beautiful Buildings of the World, Serial no. 33	Clarence Ward		!hj	5
+54589	The American Missionary — Volume 33, No. 10, October, 1879			hr	
+47829	The American Missionary — Volume 33, No. 02, February, 1879			hr	
+54885	The American Missionary — Vol. 33, No. 3, March, 1879			hr	
+41387	Lippincott's Magazine of Popular Literature and Science, Vol. 20, No. 33, November 1877				
+5936	The History of Don Quixote, Volume 2, Part 33	Miguel de Cervantes Saavedra			
+54429	The American Missionary — Volume 33, No. 09, September, 1879			hr	
+13770	Lippincott's Magazine of Popular Literature and Science, Volume 12, No. 33, December, 1873				
+53966	The American Missionary — Volume 33, No. 05, May, 1879			hr	
+54119	The American Missionary — Volume 33, No. 06, June, 1879			hr	
+11604	The Atlantic Monthly, Volume 06, No. 33, July, 1860			js	
+54293	The American Missionary — Volume 33, No. 08, August, 1879			hr	
+54234	The American Missionary — Volume 33, No. 07, July, 1879			h	
+53618	The American Missionary — Volume 33, No. 01, January 1879			hr	
+32483	Sketches of Church History, from A.D. 33 to the Reformation	James Craigie Robertson		h	
+55156	The American Missionary — Volume 33, No. 11, November, 1879			hr	
+53572	The American Missionary — Volume 33, No. 04, April 1879			h	
+10105	Punchinello, Volume 2, No. 33, November 12, 1870			u	
+4154	Diary of Samuel Pepys — Volume 33: January/February 1664-65	Samuel Pepys		bh	
+54781	The Irish Penny Journal, Vol. 1 No. 33, February 13, 1841			hju	
+8033	The Bible, King James version, Book 33: Micah			hr	
+26121	Notes and Queries, Number 33, June 15, 1850				
+51705	Die Komposition des Buches Jes. c. 28-33.	Martin Brückner	de	hr	
+15740	The Great Round World and What Is Going On In It, Vol. 1, No. 33, June 24, 1897			ch	5
+8333	The Bible, Douay-Rheims, Book 33: Osee			+hr	
+69461	Rondah; or, thirty-three years in a star	Florence Carpenter Dieudonné		+x	
+67005	An Index to the First Thirty-Three Volumes of the Yale Literary Magazine			+	
+66097	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 33, Vol. I, August 16, 1884			hj	
 25055	The Odes of Casimire, Translated by G. Hils	Maciej Kazimierz Sarbiewski		o	
 3717	The Parson's Daughter of Oxney Colne	Anthony Trollope			
 18999	Chambers's Edinburgh Journal, No. 440			h	

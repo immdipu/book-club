@@ -38,10 +38,13 @@ export function Dialog({
   );
 }
 
+/** The digit after the point shows that something is happening, also on a slow line. */
+const megabytes = (bytes: number) => (bytes / 1e6).toFixed(bytes < 1e7 ? 1 : 0);
+
 /** The room can open a book at any time, so this never takes the focus away from the chat. */
 export function OpeningCover() {
   const opening = useApp((state) => state.opening);
-  const note = useApp((state) => state.openingNote);
+  const download = useApp((state) => state.download);
   useEffect(() => {
     if (!opening) return;
     const onKeyDown = (event: KeyboardEvent) => {
@@ -54,10 +57,17 @@ export function OpeningCover() {
   if (!opening) return null;
   return (
     <div className="opening" role="status">
-      <span className="opening-line" />
+      {download ? (
+        <progress className="opening-progress" value={download.done} max={download.total} />
+      ) : (
+        <span className="opening-line" />
+      )}
       <p>
-        Opening {opening}
-        {note && <span className="opening-note">{note}</span>}
+        {download ? 'Downloading' : 'Opening'} {opening}
+        {/* Always there, so the button below stays in its place. */}
+        <span className="opening-note">
+          {download && `${megabytes(download.done)} of ${megabytes(download.total)} MB`}
+        </span>
       </p>
       <button className="quiet" onClick={cancelOpening}>
         Cancel

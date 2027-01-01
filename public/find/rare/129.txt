@@ -411,6 +411,65 @@
 15713	What Philately Teaches	John N. Luff		hj	7
 54782	Sketches from Eastern History	Theodor Nöldeke		h	
 45177	Americana Ebrietatis	Hewson L. Peeke		h	
+56591	Az arany ember (1. rész)	Mór Jókai	hu	ah	
+56592	Az arany ember (2. rész)	Mór Jókai	hu		
+76235	Az egri csillagok (I. kötet): Bornemissza Gergely élete	Géza Gárdonyi	hu	ah	4
+76236	Az egri csillagok (II. kötet): Bornemissza Gergely élete	Géza Gárdonyi	hu	ah	
+43777	Az uj földesur (1. kötet)	Mór Jókai	hu	h	
+42372	Az igazi humoristák: Cikkek a magyar nép humoráról	Kálmán Mikszáth	hu	u	
+42242	Az akarat szabadságáról	Arthur Schopenhauer	hu	q	
+74117	Az alispán úr: Regény	György Szemere	hu		8
+68321	Az emberiség képviselői	Ralph Waldo Emerson	hu	q	
+67849	Népek az ország használatában	István Tömörkény	hu		
+55453	A vénülés elhárítása és az élet meghosszabbítása	Arnold Lorand	hu		
+43778	Az uj földesur (2. kötet)	Mór Jókai	hu	h	
+73726	A püspök lelke: Regény nagyon kevés szerelemmel, a lelkiismeretről és vallásról és az életnek igazi…	H. G. Wells	hu	r	
+74063	Az egyszeri királyfi: Mese 9 képben, 3 felvonásban	Ernő Szép	hu	dfvx	
+75135	Az aruvimi erdő titka és egyéb szatirák	Ferenc Molnár	hu	uy	
+55711	Egy az Isten (1. rész)	Mór Jókai	hu	h	
+75866	Találkozásaim az antiszemitizmussal	Lajos Nagy	hu	b	
+76315	Az örök film: Müncheni regény	Mária Berde	hu		
+55712	Egy az Isten (2. rész)	Mór Jókai	hu		
+77642	Az ördög: Vígjáték három felvonásban	Ferenc Molnár	hu		
+66999	Az időgép	H. G. Wells	hu	x	
+43779	Az uj földesur (3. kötet)	Mór Jókai	hu		
+75819	Az arany hegedű: regény	Ferenc Herczeg	hu		
+72623	A négy György: Kor-rajzi képek az angol udvari és városi életből	William Makepeace Thackeray	hu	h	
+18365	Az arany szalamandra	Ferenc Donászy	hu		
+75035	Az élet kapuja: Elbeszélés	Ferenc Herczeg	hu		
+67818	Az alföldi vadászok tanyája: Regény	Frigyes Podmaniczky	hu		4
+75966	Az én életem regénye	Mór Jókai	hu	bh	
+75088	Eros és az evangéliumok: Egy csavargó följegyzéseiből	Waldemar Bonsels	hu		
+44216	Téli zöld: Válogatott elbeszélések az ifjuság számára	Mór Jókai	hu	chy	
+66589	Az élet értelme és értéke	Rudolf Eucken	hu	q	
+72570	Az angol irodalom története	Géza Voinovich	hu	h	
+70799	Az éhes város	Ferenc Molnár	hu		
+67754	Az urak: Regény	Lajos Tolnai	hu		4
+45615	Magyarország története. Az ifjuság használatára	Elek Peregriny	hu	ch	
+67525	Az élet: Történetek, képek	István Petelei	hu	y	
+72650	Az arany polgár: regény	Károly Lovik	hu		
+27685	Az Atlasz-család	Gergely Csiky	hu		3
+66624	Tükör darabok az önismeret és emberismeret világából	Ede Tassy	hu	q	
+61912	Az elátkozott család: Regény	Mór Jókai	hu	h	
+72853	Az ember helye a természetben	Mihály Lenhossék	hu	qs	
+70027	Az óriás és egyéb elbeszélések	Ferenc Molnár	hu	y	
+75124	Az első fecske, és egyéb elbeszélések	Ferenc Herczeg	hu	y	
+67290	Harcz az alkotmányért	Károly Eötvös	hu	h	
+67981	Az emberiség jövője	Heinrich Lhotzky	hu	q	
+64611	Az oszlopbáró: Regény	Lajos Tolnai	hu		
+56627	Szélcsend alatt; Az életből ellesve	Mór Jókai	hu	h	
+77751	Megállt az óra: Novellák	Cécile Tormay	hu		
+75087	Az uj nemzedék	Knut Hamsun	hu		
+61780	Az öreg tekintetes: Regény	Géza Gárdonyi	hu		
+64619	Az élet diadala: Novellák	Dezső Szomory	hu	y	
+62107	Egész az északi polusig!; A ki a szivét a homlokán hordja	Mór Jókai	hu	a	
+68339	Az út a révpart felé: Klinikai képek	István Apáthy	hu		
+56788	Az élet komédiásai (1. rész)	Mór Jókai	hu		
+63215	Az erkölcsi világ	Zsigmond Bodnár	hu	q	
+77462	Az üvegcipő: Vígjáték három felvonásban	Ferenc Molnár	hu		
+56789	Az élet komédiásai (2. rész)	Mór Jókai	hu	h	
+66315	Az élet könyve	Géza Kenedi	hu	q	
+63291	Az erkölcsi törvény alkalmazása	Zsigmond Bodnár	hu	q	
 42070	Πρωτοχρονιάτικα διηγήματα	Alexandros Papadiamantes	el	y	
 37585	Διηγήματα, Τόμος Γ	Alexandros Moraitides	el	y	
 37629	Διηγήματα, Τόμος Δ	Alexandros Moraitides	el	y	

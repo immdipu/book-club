@@ -120,6 +120,10 @@ lets-read/76613a83-dea8-47b7-9928-4f3b251b54b6	Armenians of Dhaka	Let’s Read		
 38344	Räisäspoika	Juhana Kokko	fi		
 77128	Ten years' experience in raising carrots and cabbage	H. A. Cook			
 41098	The Vinland Champions	Ottilie A. Liljencrantz		ah	
+13471	Letters of Ulysses S. Grant to his father and his youngest sister, 1857-78	Ulysses S. Grant		bh	
+26898	Notes and Queries, Number 78, April 26, 1851			h	
+15880	The Atlantic Monthly, Volume 13, No. 78, April, 1864			hz	
+4829	The Rise of the Dutch Republic — Volume 27: 1577-78	John Lothrop Motley		h	
 4336	An Inquiry into the Nature and Progress of Rent, and the Principles by Which It is Regulated	T. R. Malthus		i	
 32082	A Rent In A Cloud	Charles Lever			
 25106	"The Gallant, Good Riou", and Jack Renton	Louis Becke		ahz	

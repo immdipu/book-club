@@ -348,6 +348,7 @@
 35522	Perhe Giljellä: Kuvaus neljänneltä vuosikymmeneltä	Jonas Lie	fi		
 37061	Kyttyrä-selkäinen tahi Työn voima: Porvarillinen näytelmä neljässä näytöksessä		fi	d	
 78760	Nuori nainen: Neljä kertomusta	Eino Leino	fi		
+41290	Arbuthnotiana: The Story of the St. Alb-ns Ghost (1712) A Catalogue of Dr. Arbuthnot's Library (1779)			du	
 53170	Betrayed Armenia	Diana Agabeg Apcar		h	
 75304	The house without windows & Eepersip's life there	Barbara Newhall Follett		!ac	
 6658	Owindia : a true tale of the MacKenzie River Indians, North-West America	Charlotte Selina Bompas		h	

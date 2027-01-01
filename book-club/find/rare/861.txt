@@ -120,6 +120,11 @@ lets-read/db2ed7af-7b24-426b-aa81-baadb352f0ef	Tin Trong, the Little Bus	Let’s
 73270	The waning of a world	W. Elwyn Backus		!x	
 37594	Slægten	Gustav Wied	da	+	
 11139	Haabløse Slægter	Herman Bang	da	+	
+56275	I'r Aifft Ac Yn Ol	D. Rhagfyr Jones	cy	t	3
+74430	Kening Aldgillis: epyske forbylding for great toaniel yn fiif útkomsten	Douwe Kalma	fy	+dh	
+74794	Noarderljocht: histoaryske forbylding yn twa útkomsten, yn fersen	Douwe Kalma	fy	+ho	
+21802	Yntemoca yntlacamecayo, yn tlahtoque yn teteuhctin yn ompa tlaca ypan altepetl culhuacan yhuan nican tlahtoque…	Domingo Francisco de San Antón Muñón Chimalpahin Cuauhtlehuanitzin	nah	fhv	
+74907	Fryslân: in stik yn njuggen tafrielen yn proaze	Douwe Kalma	fy	+d	
 44242	Note sur l'invasion des Sarrasins dans le Lyonnais	Aimé Vingtrinier	fr	h	
 60336	L'invasore: dramma in tre atti	Annie Vivanti	it	d	
 73800	Beschryvinge van de volk-plantinge Zuriname: vertonende de opkomst dier zelver colonie, de aanbouw en…	J. D. Herlein	nl	h	3

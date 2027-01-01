@@ -492,6 +492,10 @@
 35324	Isabel d'Aragão a Rainha Santa		pt	bh	
 66624	Tükör darabok az önismeret és emberismeret világából	Ede Tassy	hu	q	
 77439	Gent d'ara: Comedia en dos actes	Eduard Coca i Vallmajor	ca		
+30616	Ομήρου Οδύσσεια Τόμος Δ	Homer	el	+fov	
+39069	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Δ	Spyridon Trikoupes	el	+hz	
+37629	Διηγήματα, Τόμος Δ	Alexandros Moraitides	el	y	
+36284	Νόμοι και Επινομίς, Τόμος Δ	Plato	el	+q	
 17122	Twenty-Four Short Sermons On The Doctrine Of Universal Salvation	John Bovee Dods		qr	
 75259	Lankeemus	Emmanuel Bove	fi		
 75008	Aus Mitleid: die gekaufte Stimme, des Kaisers Fünf usw. Neue Novellen und Skizzen	Alexander Roberts	de	+	

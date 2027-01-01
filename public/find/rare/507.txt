@@ -84,6 +84,43 @@
 62601	Pipin: Ein Sommererlebnis	Rosa Mayreder	de		
 23342	Sisar Rosa	Wilkie Collins	fi		
 62032	The Hypnotic Experiment of Dr. Reeves, and Other Stories	Charlotte Rosalys Jones		y	
+24401	Viagens na Minha Terra (Completo)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	t	
+13915	Novena sa Maloualhating Ama,t, Doctor at Ilao nang Santa Iglesia na si San Agustin	Juan Serrano	tl	r	
+17479	Ang Mahusay na Paraan nang Pag-Gamot sa manga Maysaquit	S. A. D. Tissot	tl		
+27178	Na śmierć, 1863	Jan Gnatowski	pl		
+16386	Búhay na Pinagdaanan ni Juan Tamad na Anac ni Fabio at ni Sofia		tl	fv	
+61665	A mudança que é possivel na vida	Henry Drummond	pt	r	
+56212	Comme quoi Napoléon n'a jamais existé	J.-B. Pérès	fr	fhv	
+25635	A Influencia Europea na Africa perante a Civilisação e as Relações Internacionaes	Carlos Testa	pt	h	
+37757	Côrte na aldeia e noites de inverno (Volume I)	Francisco Rodrigues Lobo	pt		
+24164	Viagens na Minha Terra (Volume I)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	t	
+18830	Mahal na Ejercicio ó Devocion nang Pitong Arao na Domingo		tl	r	
+23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	pt	o	
+73440	Canto heróico sobre as façanh. dos portugueses na expedição de Tripoli	José Francisco Cardoso	la	ho	
+13233	Ang Tunay na Búhay ni P. Dr. José Burgos at Nang Manga Nacasama Niya na Sina P. Jacinto Zamora, P. Mariano…	Honorio López	tl	!bh	
+47320	Perjantaina 13 p:nä: Romaani	Thomas William Lawson	fi		
+24319	Viagens na Minha Terra (Volume II)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt		
+20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hr	
+33377	A architectura religiosa na Edade Média	Augusto Fuschini	pt	hj	2
+14215	Landas na Tuntunin	José Morante	tl	o	
+28707	Na Guella do Leão	António Maria José de Melo César e Meneses Sabugosa	pt		
+15990	Akten voor en na de Heilige Communie	Emmanuel de Gibergues	nl	+cr	
+18887	Si Rizal at ang mga Diwata: Zarzuelang Tagalog na may Dalawang Yugto	Jose N. Sevilla	tl	bd	
+33068	Da importancia da Historia Universal Philosophica na esphera dos conhecimentos humanos	Alberto Pimentel	pt	hq	
+76953	Dawid se reis na Groenland	David Binney Putnam	af	!act	4
+20495	Um meeting na parvonia: poemeto escripto num canto		pt	o	
+33159	Os dialectos romanicos ou neo-latinos na África, Ásia e América	Adolfo Coelho	pt		
+20103	A princeza na berlinda	Urbano de Castro	pt	u	
+24657	Noticia de livreiros e impressores de Lisbôa na 2ª metade do seculo XVI	Gomes de Brito	pt	h	
+31693	O Padroado Portuguez na China	Alberto Feliciano Marques Pereira	pt	h	
+72793	Côrte na aldeia e noites de inverno (Volume II)	Francisco Rodrigues Lobo	pt		
+74761	Kun piiat ovat lakossa: Ivallinen ilveily 3:na näytöksenä	Martti Wuori	fi	du	
+35325	Memorandum ácerca das expedições realizadas na Zambesia septentrional durante os annos de 1885 a 1891	Carl Wiese	pt	h	
+30945	Memoria ácerca dos Portuguezes na Abyssinia	Luiz Augusto Pinto Soveral Soveral	pt	h	
+74066	Lapveden meteli: Historiallinen näytelmä 5:nä näytöksenä (6 kuvaelmaa)	Martti Wuori	fi	dh	
+29039	Um brado contra as monterias de cerco aos Lobos na Provincia do Alemtejo	José Paulo de Mira	pt	hn	
+77566	Caoidh airson cor na Gaidhealtachd agus fogradh nan Gaidheal	Duncan Stewart			
+78186	The Princess' welcome to the Highlands =: Failte na Ban-phrionnsa do'n Ghaidhealtachd	Archibald Farquharson			
 138	George Sand: Some Aspects of Her Life and Writings	René Doumic		b	
 74810	Rapport sur une mission botanique exécutée en 1884 dans la région saharienne, au nord des grands chotts et…	Napoléon Doumet-Adanson	fr	st	
 52598	Conundrums, Riddles and Puzzles	Dean Rivers		+u	

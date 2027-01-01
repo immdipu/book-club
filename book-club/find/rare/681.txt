@@ -207,6 +207,7 @@ lets-read/6955dfb9-6bff-4653-94a1-bdc8f9615dd3	The Adventures of a Frog that was
 57751	Queer Luck: Poker Stories from the New York Sun	David A. Curtis		y	
 17105	Les cotillons célèbres	Emile Gaboriau	fr	h	
 18027	Les cotillons célèbres. Deuxième Série	Emile Gaboriau	fr	h	
+10949	The Romance of Zion Chapel [3d ed.]	Richard Le Gallienne		l	
 33388	Raison et sensibilité, ou les deux manières d'aimer (Tome 1)	Jane Austen	fr	l	
 62179	Le Petit Art d'Aimer	Armand Silvestre	fr	q	5
 37634	Raison et sensibilité, ou les deux manières d'aimer (Tome 4)	Jane Austen	fr	l	

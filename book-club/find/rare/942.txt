@@ -313,7 +313,6 @@
 69935	The Safety First Club	William Theophilus Nichols		+c	
 22551	Ménagerie intime	Théophile Gautier	fr		
 21135	Nearly Lost but Dearly Won	Theodore P. Wilson			
-5772	AE in the Irish Theosophist	George William Russell		oqr	
 21131	Amos Huntingdon	Theodore P. Wilson			
 63244	Les Jeunes-France: romans goguenards; suivis de Contes humoristiques	Théophile Gautier	fr	uy	
 43687	Theophano: Oper in drei Aufzügen	Paul Graener and Otto Anthes	de	+dh	

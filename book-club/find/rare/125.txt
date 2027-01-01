@@ -148,6 +148,10 @@ lets-read/3a74f370-21ad-4d8e-9d9c-bc034b482f26	The Shuttle of Everlasting Youth	
 64298	The Wavy Tailed Warrior	John Breck		+cu	2
 52384	Tuskaa: Kuvaus raukoilta rajoilta	Väinö Kataja	fi		
 56160	Sigrid Persdotter Bjurcrona: En släktroman	Ernst Didring	sv	+	
+53853	Språket en spegel av kulturen	Einar Odhner	sv	!	
+54443	Hans excellens av Madagaskar	Anders Eje	sv		
+57621	Zeniths Kokbok: En samling recept för användning av Zeniths margarin	Anna Borgh	sv	k	
+78861	Konungen av X-land: Komedi i tre akter	Ture Janson	sv		
 21802	Yntemoca yntlacamecayo, yn tlahtoque yn teteuhctin yn ompa tlaca ypan altepetl culhuacan yhuan nican tlahtoque…	Domingo Francisco de San Antón Muñón Chimalpahin Cuauhtlehuanitzin	nah	fhv	
 24555	Cri des colons contre un ouvrage de M. l'évêque et sénateur Grégoire, ayant pour titre 'De la Littérature des…	F.-R. de Tussac	fr	h	
 69189	Opinion de Defrance, sur les postes et messageries: Séance du 16 Pluviôse, an V	Jean Claude Defrance	fr	h	

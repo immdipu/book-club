@@ -313,6 +313,15 @@ lets-read/4b86764f-c487-4b40-a9cc-559787c64774	Is There Anyone Like Me?	Let’s 
 74204	Mielevä hidalgo Don Quijote Manchalainen II:2	Miguel de Cervantes Saavedra	fi	!	
 63871	El "Tirant lo Blanch" i "D. Quijote de La Mancha"	J. Givanel Mas	ca		
 36073	The Poll for an Assistant Minister for the Parish of St. Peter Mancroft, Norwich			h	
+30613	Ομήρου Οδύσσεια Τόμος Α	Homer	el	+afov	
+38414	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Α	Spyridon Trikoupes	el	+h	
+35453	Τίμαιος, Τόμος Α	Plato	el	+q	
+40098	Τα ανέκδοτα του Βασιλέως Γεωργίου Α		el	bh	
+31808	Σαικσπείρου Τραγωδίαι : Μέρος Α'. Ρωμαίος και Ιουλιέτα	William Shakespeare	el	d	
+31669	Ιλιάδος Ραψωδία Α: Μεταφρασθείσα εις δημοτικούς στίχους	Homer	el	fv	
+37200	Διηγήματα, Τόμος Α	Alexandros Moraitides	el	y	
+31433	Ρόδα και Μήλα, Τόμος Α'	Ioannis Psicharis	fr		
+36088	Νόμοι και Επινομίς, Τόμος Α	Plato	el	+q	
 20052	We ten: or, The story of the Roses	Barbara Yechton		+c	3
 21830	The little mixer	Lillian Nicholson Shearon		+!c	
 72746	Uncle Wiggily's rolling hoop: or, How the bunny gentleman gets mixed up, and Uncle Wiggily and the Snappy…	Howard Roger Garis		+!acu	8

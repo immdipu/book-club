@@ -382,6 +382,7 @@ lets-read/eb90325c-af4c-4d01-9d4e-7603ad22f4d3	Pohela Boishakh	Let’s Read		+A	
 72300	Mr. Jervis, Vol. 1 (of 3)	B. M. Croker		+	
 72313	Mr. Jervis, Vol. 2 (of 3)	B. M. Croker		+	
 72342	Mr. Jervis, Vol. 3 (of 3)	B. M. Croker		+l	
+15901	A Minniature ov Inglish Orthoggraphy	James Elphinston			
 43718	Les Divins Oracles de Zoroastre, ancien Philosophe Grec, Interpretez en Rime Françoise, par François Habert de…	François Habert	fr	oqr	
 12862	Aldo le rimeur	George Sand	fr	+do	
 60480	Rimen en Teltsjes	Justus Hiddes Halbertsma and others	fy	+oy	16

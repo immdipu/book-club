@@ -290,5 +290,12 @@ lets-read/cca9db74-1d0b-44b9-9094-1506e7d848b3	Tip ran away from home	Let’s Re
 78565	A mirror of Shalott: Being a collection of tales told at an unprofessional symposium	Robert Hugh Benson			
 44983	The Mentor: Italy Under War Conditions, Vol. 6, Num. 23, Ser. No. 171, January 15, 1919	E. M. Newman		hjz	
 42786	Notes and Queries, Number 171, February 5, 1853			fhv	
+37098	Το κεφάλαιον	Karl Marx	el	iq	
+35320	Το μυθιστόρημα του Τριστάνου και της Ιζόλδης	Joseph Bédier	el	fhlv	
+39085	Ο Ψυχάρης και το έργο του	Kostas Phlores	el	+bh	
+31802	Η Νέα Διαθήκη : κατά το Βατικανό Χειρόγραφο		el	+r	
+31442	Γραφτή και Δημοτική και το Γλωσσικό Ζήτημα στην Ελλάδα	Karl Brugman	el	+h	
+33561	Το βιβλίο του μικρού αδερφού	Gustaf af Geijerstam	el		
+32386	Το συναξάρι του Παπά-Παρθένη κι' άλλες νησιώτικες ιστορίες	Paulos Nirvanas	el	y	
 64146	Mons Spes, et novellæ aliæ	E. Parmalee Prentice and others	la	y	
 11378	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 289, December 22, 1827			oy	

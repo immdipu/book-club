@@ -167,6 +167,10 @@
     margin-top: 18px;
     gap: 22px;
   }
+  .browse {
+    margin-top: -8px;
+    gap: 14px;
+  }
   .shelf h2 {
     font-size: 17px;
   }

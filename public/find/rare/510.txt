@@ -566,6 +566,7 @@ lets-read/e852cc92-b2d9-44d0-9ff9-36d315011628	The Poet: Sufia Kamal	Let’s Rea
 69062	A bacteriological study of ham souring	Charles Neil McBryde		s	2
 31075	In The Ranks: From the Wilderness to Appomattox Court House	R. E. McBride		+bhz	
 23152	The McBrides	John Sillars		l	
+38430	The philosophy of Mr. B*rtr*nd R*ss*ll			q	
 69872	Le monde de la mer	Alfred Moquin-Tandon	fr	s	30
 11457	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 402, Supplementary Number (1829)			jot	
 46665	Blackwood's Edinburgh Magazine, Volume 65, No. 402, April, 1849				

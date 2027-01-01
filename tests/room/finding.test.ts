@@ -55,6 +55,18 @@ describe('finding free books', { concurrency: 4 }, () => {
     await context.close();
   });
 
+  it('shows popular books before anything is typed', async () => {
+    const room = await Room.open('ana');
+    await fakeSource(room);
+    const ana = room.of('ana');
+    await ana.getByLabel('Search free books').click();
+    await ana.locator('.book-grid .book', { hasText: 'Pride and Prejudice' }).waitFor();
+    await ana.getByRole('button', { name: 'Scary' }).click();
+    await ana.locator('.book-grid .book', { hasText: 'Frankenstein' }).click();
+    await room.waitForTitle('ana', 'Frankenstein');
+    await room.finish();
+  });
+
   it('takes a copy from another place when the first one is gone', async () => {
     const room = await Room.open('ana');
     await fakeSource(room);
@@ -79,8 +91,9 @@ describe('finding free books', { concurrency: 4 }, () => {
     const room = await Room.open('ana');
     const ana = room.of('ana');
     await ana.getByLabel('Search free books').fill('harry potter');
-    await ana.getByText('No free book found for “harry potter”.').waitFor();
-    await ana.getByRole('button', { name: 'Clear the search' }).click();
+    await ana.getByText('No exact match for “harry potter”.').waitFor();
+    await ana.getByRole('heading', { name: 'Popular books' }).waitFor();
+    await ana.getByRole('button', { name: 'Close the search' }).click();
     await ana.getByRole('heading', { name: 'Free books' }).waitFor();
     // No other site can be reached from here.
     await search(room, 'frankenstein', 'Frankenstein; or, The modern Prometheus');

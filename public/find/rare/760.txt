@@ -46,6 +46,10 @@
 51587	Trasfigurazione: Novella	Sibilla Aleramo	it	!	
 38891	The Cruise of the 'Alerte'	E. F. Knight		at	
 11040	Le passage, suivi de Transfiguration (Nouvelle)	Sibilla Aleramo	fr	!	
+24741	The Campaign of Trenton 1776-77	Samuel Adams Drake		hz	
+19492	The Atlantic Monthly, Volume 13, No. 77, March, 1864				
+26897	Notes and Queries, Number 77, April 19, 1851			h	
+4826	The Rise of the Dutch Republic — Volume 24: 1576-77	John Lothrop Motley		h	
 48340	Reden an die deutsche Nation	Johann Gottlieb Fichte	de	q	
 51359	Sämmtliche Werke 8: Vermischte Schriften und Aufsätze	Johann Gottlieb Fichte	de	q	
 18255	Versuch einer Kritik aller Offenbarung	Johann Gottlieb Fichte	de	qr	

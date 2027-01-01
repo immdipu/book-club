@@ -354,9 +354,11 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 37029	Americanisms and Briticisms; with other essays on other isms	Brander Matthews			
 11192	The Americanism of Washington	Henry Van Dyke		bhq	
 15463	Marie; ou, l'Esclavage aux Etats-Unis: Tableau de moeurs américaines	Gustave de Beaumont	fr	h	
+63888	The Great American Novel	William Carlos Williams		+!	
 24995	The Americans in the South Seas	Louis Becke		h	
 51507	Amerikassa: Pila yhdessä näytöksessä	Aira	fi	du	
 41585	Amerikanische Wald- und Strombilder. Zweiter Band.	Friedrich Gerstäcker	de	a	
+75416	Some great American books	Dallas Lore Sharp			
 36679	An American	Belle Willey Gue		h	
 62019	Política americana	Alejandro Calvo	es	h	
 65056	Amerikanskt: Som emigrant till Amerika	Ester Blenda Nordström	sv	bht	

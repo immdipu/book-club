@@ -151,6 +151,7 @@
 20765	Diary of Anna Green Winslow, a Boston School Girl of 1771	Anna Green Winslow		bh	
 49567	An account of the plague which raged at Moscow, in 1771	Charles de Mertens		h	
 15139	Notizie del pubblico giardino de' semplici di Padova compilate intorno l'anno 1771	Giovanni Marsili	it	hns	
+47403	Children Above 180 IQ Stanford-Binet: Origin and Development	Leta Stetter Hollingworth		p	
 63593	Outing; Vol. XIII.; October, 1888 to March, 1889				
 323	Verses 1889-1896	Rudyard Kipling		+o	
 14558	Darwinism (1889)	Alfred Russel Wallace		s	

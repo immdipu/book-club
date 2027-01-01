@@ -688,6 +688,7 @@ lets-read/5e6a7662-73ee-43d8-a5f1-bbbb6073554a	Aristotle the Water Bottle	Let’
 22078	Aventures extraordinaires d'un savant russe; III. Les planètes géantes et les comètes	Georges Le Faure and H. de Graffigny	fr	ax	5
 69239	Era uma vez...	Júlia Lopes de Almeida	pt	cfv	
 28405	Notes and Queries, Number 223, February 4, 1854			h	
+25715	Henri IV (2e partie)	William Shakespeare	fr	+dh	
 56284	The Legend of Kupirri, or, The Red Kangaroo	W. A. Cawthorne		fv	
 38851	Η Μάγισσα	Marcel Prévost	el		
 68911	Szent Péter esernyője	Kálmán Mikszáth	hu		

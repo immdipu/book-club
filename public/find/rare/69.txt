@@ -406,81 +406,50 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 41832	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 03 of 12)	James George Frazer		r	
 12241	Poems by Emily Dickinson, Third Series	Emily Dickinson		o	
 44772	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 12 of 12)	James George Frazer		frv	
-24968	Behind the Scenes; or, Thirty years a slave, and Four Years in the White House	Elizabeth Keckley		+bh	
 42336	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 08 of 12)	James George Frazer		frv	
 42661	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 09 of 12)	James George Frazer		qr	
 41687	How France Built Her Cathedrals: A Study in the Twelfth and Thirteenth Centuries	Elizabeth Boyle O'Reilly		hjw	8
 43049	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 10 of 12)	James George Frazer		frv	
-60546	Thirteen years at the Russian court	Pierre Gilliard		!bh	10
 42067	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 07 of 12)	James George Frazer		frv	
 41923	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 06 of 12)	James George Frazer		frv	
-6775	The Thirty Years War — Complete	Friedrich Schiller		hz	
 17607	Superstition in all ages	Paul Henri Thiry Holbach		hqr	
-46372	Ocean's Story; or, Triumphs of Thirty Centuries	Frank B. Goodrich		ahz	9
-40244	The History of the Thirteen Colonies of North America 1497-1763	Reginald W. Jeffery		h	3
 27071	The Third Miss Symons	F. M. Mayor			
 41572	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 04 of 12)	James George Frazer		frv	
 15170	The Child's World: Third Reader	Hetty Sibyl Browne and others		+!cfov	23
 38680	The Thirteenth, Greatest of Centuries	James J. Walsh		h	6
 53474	Prejudices, third series	H. L. Mencken			
-40082	The Thirty Years' War, 1618-1648	Samuel Rawson Gardiner		hz	
-22721	Northern Nut Growers Association Report of the Proceedings at the Thirty-Eighth Annual Meeting			s	
 20982	Memoirs of the Courts and Cabinets of George the Third	Richard Plantagenet Temple Nugent Brydges Chandos Grenville Buckingham and Chandos		h	
-48051	The Story of the Thirteen Colonies	H. A. Guerber		ch	5
 61769	The Thirteenth Hussars in the Great War	H. Mortimer Durand		hz	19
-22587	Northern Nut Growers Association Thirty-Fourth Annual Report 1943			s	
-44851	Thirty Years' View (Vol. 1 of 2)	Thomas Hart Benton		bh	
 30664	Callista : a Tale of the Third Century	John Henry Newman		h	
-11119	Personal Memoirs of a Residence of Thirty Years with the Indian Tribes on the American Frontiers	Henry Rowe Schoolcraft		bh	
 65705	Forest Trees of Illinois (Third Edition)	Robert H. Mohlenbrock		n	11
-30092	Lords of the Housetops: Thirteen Cat Tales			!y	
 6796	The Poems of Schiller — Third period	Friedrich Schiller		o	
-68385	Civilization in the United States: An inquiry by thirty Americans				
-59774	Thirty Strange Stories	H. G. Wells		+xy	
 44682	Speeches of Benjamin Harrison, Twenty-third President of the United States	Benjamin Harrison		bh	
 57043	Memoirs of the Reign of King George the Third, Volume 1 (of 4)	Horace Walpole		h	
-44837	Thirty Years' View (Vol. 2 of 2)	Thomas Hart Benton		h	
-25831	Northern Nut Growers Association Report of the Proceedings at the Thirty-Seventh Annual Report			s	
 8910	The System of Nature, or, the Laws of the Moral and Physical World. Volume 2	Paul Henri Thiry Holbach		qr	
-47134	Papers and Proceedings of the Thirty-Fifth General Meeting of the American Library Association			h	
 65190	Motion pictures and filmstrips, 1972: Catalog of copyright entries, third series, volume 26, parts 12-13	Library of Congress. Copyright Office			
-7416	The Thirteen	Honoré de Balzac			
-51250	The Thirty-Ninth Regiment Massachusetts Volunteers, 1862-1865	Alfred S. Roe		hz	
 7319	Good Sense	Paul Henri Thiry Holbach		qr	
 62095	The Three Voyages of Captain Cook Round the World. Vol. V. Being the First of the Third Voyage	James Cook		ht	
 37570	Secret History of the Court of England, from the Accession of George the Third to the Death of George the…	Anne Hamilton		h	20
-55263	Thirteen Years of a Busy Woman's Life	Mrs. Alec-Tweedie		b	3
-43379	Hands Up; or, Thirty-Five Years of Detective Life in the Mountains and on the Plains	D. J.‏ ‎ Cook		beh	16
 51441	Third Reader: The Alexandra Readers	W. A. McIntyre and others		+co	2
-28025	The Story of John G. Paton; Or, Thirty Years Among South Sea Cannibals	John Gibson Paton		bhr	
 44233	Plays by August Strindberg, Third Series	August Strindberg		+d	
 58499	Memoirs of the Reign of King George the Third, Volume 4 (of 4)	Horace Walpole		hz	
 52632	The Third Officer: A Present-day Pirate Story	Percy F. Westerman		!a	
 40770	Christianity Unveiled	Paul Henri Thiry Holbach		hqr	
-47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhz	
 18176	Yorkshire Tales. Third Series	John Hartley		+uy	
-50422	History of the Thirty-sixth Regiment Massachusetts Volunteers. 1862-1865	Henry S. Burrage and others		hz	
 44406	Papers and Proceedings of the Twenty-Third General Meeting of the American Library Association				
 43075	A Civil Servant in Burma	Herbert Thirkell White		bh	
-45756	Papers and Proceedings of the Thirty-Fourth Annual Meeting of the American Library Association				
 32715	A History of the Third French Republic	C. H. C. Wright		!h	
-1950	A Woman of Thirty	Honoré de Balzac			
 14095	The Thirteenth Chair: A Play in Three Acts	Bayard Veiller		+de	
 24461	Third class in Indian railways	Mahatma Gandhi			
-10431	Thirty Years a Slave	Louis Hughes		bh	
 43288	The Third Volume	Fergus Hume		+e	
 75473	Brazil, the land of rubber: At the third international rubber and allied trades exhibition, New York, 1912	Exposição internacioncal de borracha de New York Brazil. Commissão and Associação Comercial do Amazonas		hij	4
 77697	Motion pictures, 1977: Catalog of copyright entries, third series, volume 31, parts 12-13	Library of Congress. Copyright Office			
-47334	Then and Now; or, Thirty-Six Years in the Rockies	Robert Vaughn		bht	3
 18726	Poems and Ballads (Third Series)	Algernon Charles Swinburne		o	
 62659	The Three Voyages of Captain Cook Round the World. Vol. VII. Being the Third of the Third Voyage	James King		ht	
 41288	Beginners' Book in Language. A Book for the Third Grade	Harry Jewett Jeschke		+c	4
 50472	The Lone Star Defenders: a chronicle of the Third Texas Cavalry, Ross' Brigade	S. B. Barron		bhz	
 9981	The Spenders: A Tale of the Third Generation	Harry Leon Wilson		+	
-70113	Thirty years in Madagascar	Thomas T. Matthews		ht	3
-4931	Won By the Sword : a tale of the Thirty Years' War	G. A. Henty		ah	
 16155	Gilbertus Anglicus: Medicine of the Thirteenth Century	Henry E. Handerson		bh	
-566	The History of the Thirty Years' War	Friedrich Schiller		hz	
 54908	Historical Record of the Thirteenth Regiment of Light Dragoons	Richard Cannon		hz	
 35884	John Patrick, Third Marquess of Bute, K.T. (1847-1900), a Memoir	David Oswald Hunter Blair		bhr	
 48620	The Third Circle	Frank Norris		e	
@@ -488,38 +457,26 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 49283	Edgar the Ready: A Tale of the Third Edward's Reign	W. P. Shervill		ah	
 75852	A wreath of cloud: Being the third part of 'The tale of Genji'	Murasaki Shikibu		!	
 54953	The Minority of Henry the Third	Kate Norgate		h	
-58404	Grounds of Natural Philosophy: Divided into Thirteen Parts	Margaret Cavendish Newcastle		hq	
 68792	The cross word puzzle book: Third series			!	
 23656	Northern Nut Growers Association, Report of the Proceedings at the Third Annual Meeting			s	
 48328	Coca and its Therapeutic Application, Third Edition	Angelo Mariani		h	
-54135	Whist; or, Bumblepuppy? Thirteen Lectures Addressed to Children	John Petch Hewby		c	
-37687	The Cruise of the Land-Yacht "Wanderer"; or, Thirteen Hundred Miles in my Caravan	Gordon Stables		t	4
 40936	Johnny Ludlow, Third Series	Henry Wood		+y	
 44770	Daisy's Work: The Third Commandment	Joanna H. Mathews		+cr	
-40567	The Mercenary: A Tale of The Thirty Years' War	W. J. Eccott		+h	
 46028	Leaves from My Journal: Third Book of the Faith-Promoting Series	Wilford Woodruff		bhr	
 18561	The Ontario Readers: Third Book	Ontario. Department of Education		coy	3
 74885	Motion pictures, 1975 : Catalog of copyright entries, third series, volume 29, parts 12-13	Library of Congress. Copyright Office			
-37825	Thirty Years in Australia	Ada Cambridge		bt	
 58140	Memoirs of the Reign of King George the Third, Volume 3 (of 4)	Horace Walpole		bh	
-18040	"Thirty Years In Hell" Or, "From Darkness to Light"	Bernard Fresenborg		br	6
 52044	The Wide Awake Third Reader			+!c	4
 50421	Historical Record of the Third, Or the King's Own Regiment of Light Dragoons	Richard Cannon		hz	
 19593	The Third Violet	Stephen Crane		+l	
 75799	Stories and folk-lore of West Cornwall. Third Series	William Bottrell		fv	
 4697	Peter Bell the Third	Percy Bysshe Shelley		ou	
-43989	The Trail of The Badger: A Story of the Colorado Border Thirty Years Ago	Sidford F. Hamp		ah	
 63357	Motion pictures and filmstrips, 1970: Catalog of copyright entries, third series, volume 24, parts 12-13	Library of Congress. Copyright Office			
-66796	Historical Record of the Thirty-first, or, the Huntingdonshire Regiment of Foot;	Richard Cannon		hz	
-71219	The manufacture of earth colours: With thirty-one illustrations	Josef Bersch		js	7
-44032	Thirty Years on the Frontier	Robert McReynolds		abh	
 76915	Motion pictures, 1976: Catalog of copyright entries, third series, volume 30, parts 12-13	Library of Congress. Copyright Office			
 57140	Memoirs of the Reign of King George the Third, Volume 2 (of 4)	Horace Walpole		h	
-17291	The Luck of Thirteen: Wanderings and Flight through Montenegro and Serbia	Jan Gordon and Cora Gordon		t	
 52249	Historical Record of the Third, or Prince of Wales' Regiment of Dragoon Guards	Richard Cannon		hz	
 12903	Symphonies and Their Meaning; Third Series, Modern Symphonies	Philip H. Goepp		j	8
 63066	Motion pictures and filmstrips, 1971: Catalog of copyright entries, third series, volume 25, parts 12-13	Library of Congress. Copyright Office			
-24990	Thirteen Chapters of American History	Theodore Sutro		hj	
 32513	The Third Little Pet Book, with the Tale of Mop and Frisk	Aunt Fanny		c	
 62507	The Three Voyages of Captain Cook Round the World. Vol. VI. Being the Second of the Third Voyage	James Cook		ht	2
 72054	Motion pictures, 1974 : Catalog of copyright entries, third series, volume 28, parts 12-13	Library of Congress. Copyright Office			
@@ -527,118 +484,73 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 865	Passing of the Third Floor Back	Jerome K. Jerome			
 66625	Motion pictures, 1973: Catalog of copyright entries, third series, volume 27, parts 12-13	Library of Congress. Copyright Office			
 36895	William the Third	H. D. Traill		bh	
-63313	Neurosyphilis: Modern systematic diagnosis and treatment presented in one hundred and thirty-seven case…	Elmer Ernest Southard and Harry C. Solomon		!p	6
 47030	Kophetua the Thirteenth	Julian Stafford Corbett		hl	
 41336	De la cruauté religieuse	Paul Henri Thiry Holbach	fr	qr	
 40774	Brooks's Readers, Third Year	Stratton D. Brooks		+co	4
 20473	Grace Harlowe's Third Year at Overton College	Josephine Chase		+c	
 12981	The Thirsty Sword: A Story of the Norse Invasion of Scotland (1262-1263)	Robert Leighton		+ah	
 47795	Recollections with the Third Iowa Regiment	Seymour D. Thompson		bhz	
-12376	Thirty Years in the Itinerancy	W. G. Miller		bhr	
 37754	A Narrative of Service with the Third Wisconsin Infantry	Julian Wisner Hinkley		bhz	
 49898	Personal record of the Thirteenth Regiment, Tennessee Infantry	Alfred J. Vaughan		bhz	
 17411	Historic Doubts on the Life and Reign of King Richard the Third	Horace Walpole		h	
-66614	Historical Record of the Thirty-ninth, or the Dorsetshire Regiment of Foot: containing an account of the…	Richard Cannon		hz	
 31967	Graded Poetry: Third Year			+co	
 10319	Dave Darrin's Third Year at Annapolis; Or, Leaders of the Second Class Midshipmen	H. Irving Hancock		+a	
 51707	The Ontario Readers: Third Reader	Ontario. Department of Education		co	
 31275	Letters to Eugenia; Or, A Preservative Against Religious Prejudices	Paul Henri Thiry Holbach		qr	
-15644	Thirteen months in the Rebel Army: being a narrative of personal adventures in the infantry, ordnance…	William G. Stevenson		bhz	
 16197	One Third Off	Irvin S. Cobb		u	
 35344	Third biennial report of the Oregon State Highway Commission: covering the period December 1st, 1916 to…	Simon Benson and others			5
-30924	Thirty-Seven Days of Peril	Truman Everts		abht	
 39052	Ecce Homo! Or, A Critical Inquiry into the History of Jesus of Nazareth	Paul Henri Thiry Holbach		hqr	
 74317	Scotland under her early kings, Volume 1 (of 2): a history of the kingdom to the close of the thirteenth…	Eben William Robertson		h	
 44873	Third Warning	Roy J. Snell		+!ae	
-50140	The Story of the Thirty-second Regiment, Massachusetts Infantry	Francis J. Parker		hz	
 44470	Trooper 3809: A Private Soldier of the Third Republic	Lionel Decle		bh	
-6771	The Thirty Years War — Volume 02	Friedrich Schiller		hz	
 26509	Journal of the Third Voyage for the Discovery of a North-West Passage	William Edward Parry		ht	
-33117	Thirty	Howard Vincent O'Brien		+	
 75417	The story of Flamenca: The first modern novel, arranged from the Provençal original of the Thirteenth Century…			hl	
 44214	Proceedings, Third National Conference Workmen's Compensation for Industrial Accidents	National Conference on Workmen's Compensation for Industrial Accidents		h	
 50391	The Travelling Thirds	Gertrude Franklin Horn Atherton		a	
 39447	Shelburne Essays, Third Series	Paul Elmer More			
 13375	The Rival Heirs; being the Third and Last Chronicle of Aescendune	A. D. Crake		h	
-24596	History of the Thirty-Ninth Congress of the United States	William Horatio Barnes		h	
-66459	Historical Record of the Thirty-fourth, or the Cumberland Regiment of Foot	Richard Cannon		hz	
 59015	The Shadowy Third, and Other Stories	Ellen Anderson Gholson Glasgow		wy	
 46181	The Forty-third regiment United States Colored Troops	Jeremiah Marion Mickley		bhz	
 42233	The Third Window	Anne Douglas Sedgwick		+	
-63273	Thirty Years From Home; or, a Voice From the Main Deck	Samuel Leech		bhz	
-74529	Thirty-one brothers and sisters	Reba Paeff Mirsky		+!	12
 66429	Historical record of the Thirteenth, First Somerset, or the Prince Albert's Regiment of Light Infantry	Richard Cannon		hz	
-6772	The Thirty Years War — Volume 03	Friedrich Schiller		hz	
-51661	Thirty Years Since; or, The Ruined Family. A Tale				
-43506	Narrative of the Life and Adventures of Paul Cuffe, a Pequot Indian, During Thirty Years Spent at Sea, and in…	Paul Cuffe		abht	
 67890	The Thirteenth Letter	Natalie Sumner Lincoln		+e	
 73791	Thirsty blades	Otis Adelbert Kline and E. Hoffmann Price		+!afvx	
 59319	Adventures of Martin Hewitt, Third Series	Arthur Morrison		+ey	4
-6773	The Thirty Years War — Volume 04	Friedrich Schiller		hz	
 5057	Plays : Third Series	John Galsworthy		+d	
 29486	A Forest Hearth: A Romance of Indiana in the Thirties	Charles Major		+hl	
 43109	The Third Miss St Quentin	Mrs. Molesworth		+	
 67439	The Bee Keeper's Guide, Third Edition	J. H. Payne		n	
 12212	The Third String	W. W. Jacobs		+u	
-60278	The Thirteen Travellers	Hugh Walpole		+h	
-58838	The king's ring: being a romance of the days of Gustavus Adolphus and the Thirty Years' War	Zacharias Topelius		ahl	
 78622	Proceedings of the third National Conservation Congress at Kansas City, Missouri, September 25, 26 and 27…	United States. National Conservation Congress			
-6770	The Thirty Years War — Volume 01	Friedrich Schiller		hz	
-76281	The wanderer in Africa: A tale illustrative of the thirty-second Psalm	A. L. O. E.		acr	
-48510	Thirteen Stories	R. B. Cunninghame Graham		y	
 68232	The story of the Thirty-third N. Y. S. Vols: or Two years campaigning in Virginia and Maryland	David Wright Judd		hz	4
 63115	The Third Massachusetts Regiment Volunteer Militia in the War of the Rebellion, 1861-1863			hz	5
 16588	Over the Top With the Third Australian Division	G. P. Cuttriss		!hz	3
-76991	Episodes before thirty	Algernon Blackwood		br	
-66598	Historical Record of the Thirty-sixth, or the Herefordshire Regiment of Foot: containing an account of the…	Richard Cannon		hz	
-62962	Autographs for Freedom, by Mrs. Harriet Beecher Stowe, and Thirty-five Other Eminent Writers			h	
-68845	The story of the Thirty Eighth regiment of Massachusetts volunteers	George Whitefield Powers		hz	
 60575	The Seventy's Course in Theology, Third Year	B. H. Roberts		r	
-24978	Thirty Indian legends	Margaret Bemister		+!fvy	
 69024	The Thirteenth Man	Coulson Kernahan		+e	
 14462	The Third and Last Part of Conny-Catching. (1592)	Robert Greene		e	
 58608	The Boy Travellers in the Far East, Part Third	Thomas Wallace Knox		act	15
 66945	Memoirs and Services of the Eighty-third Regiment, County of Dublin, from 1793 to 1907	Edward William Bray		hz	
 30797	The Thirst Quenchers	Rick Raphael		+!x	
-5337	Thirty-One Years on the Plains and in the Mountains, Or, the Last Voice from the Plains	William F. Drannan		+abh	
 18324	The Third Great Plague	John H. Stokes		!h	
 15747	Reading Made Easy for Foreigners - Third Reader	John Ludwig Hülshof		g	
-34403	The Clock Strikes Thirteen	Mildred A. Wirt		+!ce	
-59987	Luck on the Wing: Thirteen Stories of a Sky Spy	Elmer Haslett		bhyz	
-6774	The Thirty Years War — Volume 05	Friedrich Schiller		hz	
 70947	A walk in the Grisons: Being a third month in Switzerland	F. Barham Zincke		t	
 28505	The Third Degree: A Narrative of Metropolitan Life	Charles Klein and Arthur Hornblow			
 67001	Historical Record of the Seventy-Third Regiment	Richard Cannon		hz	
 33263	The Third Class at Miss Kaye's: A School Story	Angela Brazil		c	
 70640	Third Base Thatcher	Everett Scott		!c	
-39888	Thirty Days in Lithuania in 1919	Peter Saurusaitis		ht	
 64173	The Fatal Third	Theodore L. Thomas		+!ax	
 42815	Begijnhof-sproken	Felix Timmermans and Antoon Frans Thiry	nl	+hy	
 42087	Third Annual Report of the Kensington Parochial Institute			h	
 70197	Captain Kodak: A camera story (third edition)	Alexander Black		+a	22
-4556	A Woman of Thirty	Marjorie Allen Seiffert		!o	
 32039	The Third Day at Stone's River	G. C. Kniffin		hz	
 64512	The Third Little Green Man	Damon Knight		+!exy	
 12806	Dick Prescott's Third Year at West Point; Or, Standing Firm for Flag and Honor	H. Irving Hancock		+	
-33357	Reminiscences of the Thirty-Fourth Regiment, Mass. Vol. Infantry	William H. Clark		bhz	
 65471	Report on the Migration of Birds in the Spring and Autumn of 1881. Third Report	J. A. Harvie-Brown and others		+ns	
-60531	The Downhill Side of Thirty	Virgil F. Shockley		+x	
-30547	The Thirteen Little Black Pigs, and Other Stories	Mrs. Molesworth		cy	
-78314	Two hundred recipes for making salads, with thirty recipes for dressings and sauces	Olive M. Hulse			
 78623	Craft-guilds of the thirteenth century in Paris	Fred B. Millett		!	
-63315	Thirty years' history of the church and congregation in Prince's Street Chapel, Norwich	John Alexander		h	
 56837	Historical Record of the Fifty-Third, or the Shropshire Regiment of Foot	Richard Cannon		hz	
-60862	Thirty Degrees Cattywonkus	James Bell		+xy	
-69461	Rondah; or, thirty-three years in a star	Florence Carpenter Dieudonné		+x	
-72724	Die Erfolgreichen: (Thirty great lives)	Herbert Newton Casson	de	b	
 58728	Small Talk at Wreyland. Third Series	Cecil Torr		h	
-58554	The Thirteen Names of the First Patriarchs, Considered as Figurative of the Progressive Influence of the…	J. Church		bqr	
-78153	Thirteen days	Jeannette Augustus Marks		!	
-67005	An Index to the First Thirty-Three Volumes of the Yale Literary Magazine			+	
-59710	Thirty Letters on Various Subjects, Vol. 1 (of 2)	William Jackson		q	
 57934	The Third Alarm: A Story of the New York Fire Department	James L. Ford			2
 78324	A third day in Mary Carrow's school				
-59711	Thirty Letters on Various Subjects, Vol. 2 (of 2)	William Jackson		jq	
 34717	Die Verwirrungen des Zöglings Törleß	Robert Musil	de	+	
 66322	Keskikoulun Yleinen Historia. 1. Vanha ja Keskiaika	Oskari Mantere and Gunnar Sarva	fi	h	47
 46910	"Nuori Kotka" ja vanha metsästäjä	James Fenimore Cooper	fi	ah	

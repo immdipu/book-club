@@ -13,6 +13,8 @@ lets-read/e5631651-8e88-460f-9e56-5e2e333ae1d9	Losing Mr. Shrimp	Let’s Read		+
 60005	Gambling; or, Fortuna, her temple and shrine.	James Harold Romain		q	
 77735	Crab, shrimp, and lobster lore: Gathered amongst the rocks at the sea-shore, by the riverside, and in the…	William Barry Lord			3
 36763	Stevenson's shrine: the record of a pilgrimage	Laura Stubbs		bt	
+lets-read/c16c0d76-7c03-4f06-a31c-1b82904869fb	The Ok Om Bok Festival	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/c16c0d76-7c03-4f06-a31c-1b82904869fb/The-Ok-Om-Bok-Festival_eng_PORTRAIT_V12024.04.03T145512+0000.pdf	https://letsread-images.hamropatro.com/zDa0C6iUktssCCkKpGF8EdBG9yw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9c6fd704-085e-4fa6-8af3-ff56ef576026.jpg
+51092	Rattle OK	Harry Warner		+!ux	
 40641	Encyclopaedia Britannica, 11th Edition, "Kite-Flying" to "Kyshtym"				2
 13600	Encyclopaedia Britannica, 11th Edition, "Andros, Sir Edmund" to "Anise"				
 42342	Encyclopaedia Britannica, 11th Edition, "Logarithm" to "Lord Advocate"			m	

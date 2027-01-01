@@ -324,6 +324,7 @@ lets-read/bded6b10-70cb-4602-afbd-514c9018bee0	Foxy Joxy Plays a Trick	Let’s R
 68598	The band played on	C. Shook		+x	
 34473	Robert E. Lee: A Story and a Play	Ruth Hill		+bdhz	
 78748	Four plays	A. A. Milne			
+77979	The secret woman: A play in five acts	Eden Phillpotts		!	
 78768	The terrible meek: A one-act stage play for three voices : to be played in darkness	Charles Rann Kennedy			
 lets-read/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5	Komang and the Seeds of Hope	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5/Komang-dan-Benih-Harapan-_eng_PORTRAIT_V12026.10.02T152242+0000.pdf	https://letsread-images.hamropatro.com/_N7A3o6Cyu9BQkXjFYgHlbPfcfU=/300x400/smart/https://storage.googleapis.com/lets-read-asia/assets/images/1b198d7c-345b-4e4c-895b-7452b017a20b.png
 10832	Carnacki, the Ghost Finder	William Hope Hodgson		ewxy	

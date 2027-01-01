@@ -638,6 +638,7 @@ lets-read/cf552701-55ef-49b7-a9ca-dddc7bf1a9ef	The Day the Vegetables Came to Sc
 41242	The Americans	Edwin Davies Schoonmaker		+d	
 39357	Texas Honey Plants	Charles Emerson Sanborn and Ernest E. Scholl		ns	
 24266	Das Schönste von Max Dauthendey	Max Dauthendey	de	!lo	
+56215	The School Four	Albertus T. Dudley		+c	
 42351	The Cruise of a Schooner	Albert W. Harris		+!abt	
 10823	Reise durch England und Schottland	Johanna Schopenhauer	de	t	
 30837	A City Schoolgirl and Her Friends	May Baldwin		cl	

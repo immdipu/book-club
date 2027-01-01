@@ -436,6 +436,9 @@ lets-read/3a7a9b1c-6fa4-4d39-8472-34c381eafe8e	Mr. Spooky	Let’s Read		+A		http
 60809	Gravy Train	Daniel F. Galouye		!ux	
 27283	Mémoires d'un cambrioleur retiré des affaires	Arnould Galopin	fr	+e	
 71764	La ténébreuse affaire de Green-Park	Arnould Galopin	fr	e	
+14391	The Cattle-Raid of Cualnge (Tain Bo Cualnge) : An Old Irish Prose-Epic			+fv	
+23598	Little Bo-Peep: A Nursery Rhyme Picture Book	L. Leslie Brooke		co	
+25461	Bo-Peep Story Books			cfv	4
 18931	Archeological Investigations	Gerard Fowke			13
 50769	Stone Art	Gerard Fowke			7
 43606	Sport in Abyssinia; Or, The Mareb and Tackazzee	Dermot Robert Wyndham Bourke Mayo		at	

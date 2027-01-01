@@ -625,7 +625,7 @@ lets-read/14745090-7f45-4c7b-bf27-56d495b3388b	Blowing Up Balloons	Let’s Read	
 71370	Tarzan and the Lion Man	Edgar Rice Burroughs		+a	
 20512	Man and Maid	Elinor Glyn		l	
 49757	The Man Who Lived in a Shoe	Henry James Forman		+!	
-20504	The Man of Uz, and Other Poems	L. H. Sigourney		or	
+69514	The best man	Grace Livingston Hill		el	
 64907	The Other Man	Edgar Wallace		+e	
 18933	Man to Man	Jackson Gregory		+	
 32421	A Man of the World	Annie Payson Call		q	

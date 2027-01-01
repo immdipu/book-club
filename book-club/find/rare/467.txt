@@ -346,6 +346,7 @@ lets-read/66283277-fd6c-48f6-a33f-a54bd8862527	How Should I Style My Hair Today?
 21552	Masterman Ready; Or, The Wreck of the "Pacific"	Frederick Marryat		+ac	
 57314	The Yellow Face	Fred M. White		+e	
 38332	Frédérique, vol. 2	Paul de Kock		+l	
+65827	Frederick the Great and the Seven Years' War	Ferdinand Schrader		hz	
 29720	Hall of Mirrors	Fredric Brown		+!x	
 62109	The Star Mouse	Fredric Brown		!xy	
 20326	Six little Bunkers at Uncle Fred's	Laura Lee Hope		+ac	

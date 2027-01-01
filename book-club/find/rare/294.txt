@@ -269,3 +269,4 @@
 72487	Syvyydestä: Sanoja murheellisille	Charles Kingsley	fi	r	
 23309	Klokje Bim-Bam	Alfred Listal	nl	co	11
 33233	Tahara Among African Tribes	Harold M. Sherman		+!a	
+67013	Ge-eft Acht! Schetsen uit het Indische soldatenleven	August Prell	nl	a	

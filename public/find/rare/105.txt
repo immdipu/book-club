@@ -399,49 +399,6 @@ lets-read/adce4d0a-b6d4-43bb-89e2-adb63999f0c2	The Baisabi Festival	Let’s Read
 75933	Waverley: Of zestig jaar geleden	Walter Scott	nl	h	
 69238	The rogue waveform	R. W. Stockheker		+!ux	
 73137	Lord Lister No. 0308: Het geheim van Waverghem	Theo von Blankensee and others	nl	!e	
-44958	Les quatre livres de philosophie morale et politique de la Chine	Confucius and Mencius	fr	hq	
-75205	Le livre commode des adresses de Paris pour 1692, tome 1/2	Monsieur de Blégny	fr	+ht	
-54183	Le livre de la Jungle	Rudyard Kipling	fr	ac	
-48011	Le Premier Livre	Albert A. Méras and B. Méras	fr		
-39101	Histoire de ma Vie, Livre 1 (Vol. 1 - 4)	George Sand	fr	b	
-46022	Le livre de tous les ménages	Nicolas Appert	fr	k	
-42765	Histoire de ma Vie, Livre 3 (Vol. 10 - 13)	George Sand	fr	b	
-8698	O Livro de Cesario Verde	Cesário Verde	pt	o	
-57584	The Book of the Homeless (Le livre des sans-foyer)			!hoz	6
-41322	Histoire de ma Vie, Livre 2 (Vol. 5 - 9)	George Sand	fr	b	
-16825	Souvenirs entomologiques - Livre I	Jean-Henri Fabre	fr	ns	
-46828	Le livre de Jade		fr	o	
-68885	Le livre du chevalier de La Tour Landry pour l'enseignement de ses filles	Geoffroy de La Tour Landry	fr	h	
-17610	Livro de Máguas	Florbela Espanca	pt	o	
-46640	Les femmes et les livres	Albert Cim	fr	+	
-18081	Nouveaux souvenirs entomologiques - Livre II	Jean-Henri Fabre	fr	ns	
-13190	De l'importance des livres de raison au point de vue archéologique	Louis Guibert	fr	h	
-14258	Le Livre des Mères et des Enfants, Tome I	Marceline Desbordes-Valmore	fr	+co	
-66894	Le livre des visions et instructions de la bienheureuse Angèle de Foligno	Angela	fr	bqr	
-75206	Le livre commode des adresses de Paris pour 1692, tome 2/2	Monsieur de Blégny	fr	+h	
-53374	Le livre de Monelle	Marcel Schwob	fr	+	
-16886	Le livre des masques: Portraits symbolistes	Remy de Gourmont	fr		
-68691	Livro de "Soror Saudade"	Florbela Espanca	pt	o	
-14310	Le Livre des Mères et des Enfants, Tome II	Marceline Desbordes-Valmore	fr	c	
-34756	Livro de Consolação: Romance	Camilo Castelo Branco	pt		
-78369	Le livre des singularités	Gabriel Peignot	fr		
-68327	Le livre des enfants	Marceline Desbordes-Valmore	fr	+co	5
-63496	L'art d'aimer les livres et de les connaître: lettres à un jeune bibliophile	Jules Le Petit	fr		2
-68265	Le livre de l'émeraude: en Bretagne	André Suarès	fr	+	
-15305	L'influence d'un livre: Roman historique	Philippe Aubert de Gaspé	fr	h	
-74003	Le livre des lotus entr'ouverts	Maurice Magre	fr	oqr	
-71455	Le livre de Girart de Nevers et de la belle Euriant s'amye	de Montreuil Gerbert	fr	hlo	14
-36814	Le livre de la pitié et de la mort	Pierre Loti	fr		
-16988	Le IIme livre des masques	Remy de Gourmont	fr		
-24646	O Livro de Elysa	João de Lemos	pt	lo	
-72605	Le livre des heures héroïques et douloureuses des années 1914-1915-1916-1917-1918	André Hellé	fr	hz	25
-62290	Le livre du faulcon		fr	l	
-20371	Le catalogue des livres censurez par la faculté de theologie de Paris	Université de Paris. Faculté de théologie	la	h	
-24657	Noticia de livreiros e impressores de Lisbôa na 2ª metade do seculo XVI	Gomes de Brito	pt	h	
-64066	Le Livre des Légendes	Selma Lagerlöf	fr	fv	
-29251	Livre d'amours, auquel est relatee la grant amour et façon par laquelle Pamphille peut jouir de Galathee et le…		fr	hl	
-59488	Le livree dei nostri volatili domestici	Teodoro Pascal	it	ns	
-77593	Le livre de Olivier de Castille et de Artus d'Algarbe	Filipe Camuz	fr		
 43951	The Cynic's Word Book	Ambrose Bierce		u	
 44989	The Complete Cynic	Oliver Herford and others		+u	
 16340	A Cynic Looks at Life	Ambrose Bierce		q	
@@ -472,6 +429,8 @@ lets-read/adce4d0a-b6d4-43bb-89e2-adb63999f0c2	The Baisabi Festival	Let’s Read
 75027	La cuisine creole: a collection of culinary recipes from leading chefs and noted Creole housewives, who have…	Lafcadio Hearn		+k	
 77323	Notes on the West Indies, vol. 2 of 2: including observations relative to the Creoles and slaves of the…	George Pinckard			
 77322	Notes on the West Indies, vol. 1 of 2: including observations relative to the Creoles and slaves of the…	George Pinckard			
+8644	The Story of Ab: A Tale of the Time of the Cave Man	Stanley Waterloo		ah	
+14032	An Enquiry into the Truth of the Tradition, Concerning the Discovery of America, by Prince Madog ab Owen…	John Williams		h	
 38954	Eye Spy: Afield with Nature Among Flowers and Animate Things	W. Hamilton Gibson		n	3
 39167	Fairies Afield	Mrs. Molesworth		cfx	
 40152	Phil-o-rum's Canoe, and Madeleine Vercheres: Two Poems	William Henry Drummond		o	
@@ -488,10 +447,11 @@ lets-read/adce4d0a-b6d4-43bb-89e2-adb63999f0c2	The Baisabi Festival	Let’s Read
 77677	Dentologia: A poem on the diseases of the teeth, and their proper remedies	Solyman Brown			
 58308	A Description of Greenland	Hans Egede		hrt	3
 70343	History for ready reference, Volume 5, Tunnage to Zyp and Supplement	J. N. Larned		h	10
-19405	Confessions of an Etonian	I. E. M.		h	
 46495	Memorie di Giuda, vol. II	Ferdinando Petruccelli della Gattina	it	h	
 46494	Memorie di Giuda, vol. I	Ferdinando Petruccelli della Gattina	it	h	
 48073	Ansgario		fi	bh	
+24657	Noticia de livreiros e impressores de Lisbôa na 2ª metade do seculo XVI	Gomes de Brito	pt	h	
+59488	Le livree dei nostri volatili domestici	Teodoro Pascal	it	ns	
 72549	A szociológia módszere	Émile Durkheim	hu		
 76369	Le mie cinque giornate: Messina 28 dicembre 1908 - 1° gennaio 1909	Espero	it	bh	
 77306	Savolaisia sutkauksia ja letkauksia	Juudas Puustinen and Ernst Lampén	fi		

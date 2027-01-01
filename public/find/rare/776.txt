@@ -115,3 +115,5 @@
 30245	Phemie Frost's Experiences	Ann S. Stephens		u	
 68740	Görbe tükör	Frigyes Karinthy	hu	u	
 26976	Ahab Israelin kuningas: Viisinäytöksinen murhenäytelmä	Alpo Noponen	fi	dfrv	
+59796	Sandelsin urhea joukko: Kertomus Suomen sodasta vv. 1808-1809	J. O. Åberg	fi	ah	
+72758	Puolan kapinat vv. 1831 ja 1863	Yrjö Sakari Yrjö-Koskinen	fi	hz	

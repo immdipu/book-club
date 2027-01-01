@@ -306,3 +306,4 @@ lets-read/4781c81b-2140-435c-a4dc-59e893a2be23	Luisa the Fantastic	Let’s Read	
 63251	Kynäelmiä I: Runosommitelmia	Kaarlo Hemmo	fi	o	
 56413	Träldomen i Norden: Ett blad ur den Svenska artbetsklassens älsta historia	Emil Sommarin	sv	h	
 57027	The Girl's Own Paper, Vol. XX. No. 1002, March 11, 1899			a	
+77057	Hirviherrat: Kolminäytöksinen huvinäytelmä	Kl. U. Suomela	fi	!du	

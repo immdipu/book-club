@@ -18,6 +18,12 @@ lets-read/3002cadd-afde-4346-8ef4-a3f4b095a75e	The Birthday Chocolate	Let’s Re
 50734	Report of Mr. Wood's Visit to the Choctaw and Cherokee Missions. 1855	George W. Wood		h	
 31575	A Pata no Choco		pt	uy	
 78613	Cacaos and chocolates in the United States of America	Professor Nemo			
+52105	Shell-shock and other neuropsychiatric problems: Presented in five hundred and eighty-nine case histories from…	Elmer Ernest Southard		hpz	2
+4860	History of the United Netherlands, 1586-89 — Complete	John Lothrop Motley		hz	
+30265	The Atlantic Monthly, Volume 15, No. 89, March, 1865			o	
+37568	Notes and Queries, Vol. IV, Number 89, July 12, 1851			h	
+29184	Lippincott's Magazine of Popular Literature and Science, Volume 15, No. 89, May, 1875			t	
+4859	History of the United Netherlands, 1588-89	John Lothrop Motley		hz	
 49917	St John Damascene on Holy Images (πρὸς τοὺς διαβάλλοντας τᾶς ἁγίας εἰκόνας). Followed by Three Sermons on the…	John of Damascus		hqr	
 13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
 55882	La dama joven	Emilia Pardo Bazán	es		13

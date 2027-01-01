@@ -76,7 +76,80 @@ lets-read/e62b0358-87bb-42d7-8d8b-484047330f92	Bora Helps His Dolphin Friends	Le
 77184	Voyage d'une femme au Spitzberg	Léonie d' Aunet	fr		
 77395	Virginie de Leyva: ou intérieur d'un couvent de femmes en Italie au commencement du dix-septième siècle	Philarète Chasles	fr		
 77876	Petit manuel de la femme supérieure: secrets intimes	Gerard de Beauregard	fr		
+40438	Plato and the Other Companions of Sokrates, 3rd ed. Volume 4	George Grote		q	
+40435	Plato and the Other Companions of Sokrates, 3rd ed. Volume 1	George Grote		hq	
+14412	The History of the Great Irish Famine of 1847 (3rd ed.) (1902)	John O'Rourke		h	
+40437	Plato and the Other Companions of Sokrates, 3rd ed. Volume 3	George Grote		hq	
 61233	The Microscope. Its History, Construction, and Application 15th ed.	Jabez Hogg		hs	20
+63336	The History of the Popes: From the Foundation of the See of Rome, to the Present Time, 3rd Ed. Vol. 1	Archibald Bower		h	
+55870	A History of Architecture in all Countries, Volumes 1 and 2, 3rd ed.	James Fergusson		hj	44
+14444	The Complete English Tradesman (1839 ed.)	Daniel Defoe		i	
+14644	The Development of the European Nations, 1870-1914 (5th ed.)	J. Holland Rose		hz	
+22832	The Cathedral Church of Canterbury [2nd ed.]	Hartley Withers		hj	15
+52551	The Art of Preserving All Kinds of Animal and Vegetable Substances for Several Years, 2nd ed.	Nicolas Appert		ks	
+46998	Elements of the Theory and Practice of Chymistry, 5th ed.	Pierre Joseph Macquer		hs	
+55872	A History of Architecture in All Countries, Volume 2, 3rd ed.	James Fergusson		hj	27
+17474	How to Listen to Music, 7th ed.	Henry Edward Krehbiel		j	
+19737	The Principles of Gothic Ecclesiastical Architecture, Elucidated by Question and Answer, 4th ed.	Matthew Holbeche Bloxam		hjw	9
+62493	The Close of the Middle Ages, 1272-1494, 3rd Ed.	Richard Lodge		h	6
+23958	The Romance of Words (4th ed.)	Ernest Weekley			
+55871	A History of Architecture in all Countries, Volume 1, 3rd ed.	James Fergusson		hj	17
+15127	Pitman's Commercial Spanish Grammar (2nd ed.)	C. A. Toledano			
+56398	Practical Training for Running, Walking, Rowing, Wrestling, Boxing, Jumping, and All Kinds of Athletic Feats	Ed. James			3
+12300	The True George Washington [10th Ed.]	Paul Leicester Ford		bh	6
+42154	Miss Leslie's Lady's New Receipt-Book, 3rd ed.	Eliza Leslie		+k	
+36547	The Seven Follies of Science [2nd ed.]	John Phin		hms	
+60369	Illustrated History of Furniture, fifth ed.	Frederick Litchfield		hj	14
+22425	Stanford Achievement Test, Ed. 1922: Advanced Examination, Form A, for Grades 4-8	Truman Lee Kelley and others		!	2
+13748	Have faith in Massachusetts; 2d ed.	Calvin Coolidge		h	
+50330	The Substance of Faith Allied with Science (6th Ed.)	Oliver Lodge		qrs	
+14498	A Handbook to the Works of Browning (6th ed.)	Sutherland Orr			
+47665	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 2	Ali Bey	it	ht	
+31714	The Art of Needle-work, from the Earliest Ages, 3rd ed.	Sutherland Menzies		hj	
+45572	The National Cook Book, 9th ed.	Hannah Mary Peterson		+k	
+37996	Beethoven: A Memoir (2nd Ed.)	Elliott Graeme		bhj	
+15045	Autobiography, Letters and Literary Remains of Mrs. Piozzi (Thrale) (2nd ed.) (2 vols.)	Hester Lynch Piozzi		b	
+12779	Helen with the High Hand (2nd ed.)	Arnold Bennett		+	
+30419	How to Form a Library, 2nd ed	Henry B. Wheatley			
+10632	The Healthy Life Cook Book, 2d ed.	Florence Daniel		+k	
+29082	Scritti di Giuseppe Mazzini, Politica ed Economia, Vol. I	Giuseppe Mazzini	it	bh	
+67356	The United Empire Loyalists: A Chronicle of the Great Migration [1920 ed.]	W. Stewart Wallace		!h	
+10949	The Romance of Zion Chapel [3d ed.]	Richard Le Gallienne		l	
+49485	Natalìa ed altri racconti	Enrico Castelnuovo	it	y	
+47664	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 1	Ali Bey	it	ht	
+47667	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 4	Ali Bey	it	ht	
+34837	Domestic French Cookery, 4th ed.	Sulpice Barué		+k	
+42436	Amelia Calani ed altri scritti	Francesco Domenico Guerrazzi	it	q	
+39497	A Breeze from the Woods, 2nd Ed.	W. C. Bartlett		n	
+50986	Glaciers of the Rockies and Selkirks, 2nd. ed.	A. P. Coleman		ns	
+47666	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 3	Ali Bey	it	ht	
+11977	The United Empire Loyalists: A Chronicle of the Great Migration [1914 ed.]	W. Stewart Wallace		!h	
+31302	The Negro: What is His Ethnological Status? 2nd Ed.	Ariel		hr	
+27053	The Day Time Stopped Moving	Ed Earl Repp		+!x	
+29350	The Ancient Monuments of North and South America, 2nd ed.	C. S. Rafinesque		h	
+43292	Wanderings of French Ed	J. Adelard René			
+71124	The radium pool	Ed Earl Repp		!ax	
+35521	Riding Recollections, 5th ed.	G. J. Whyte-Melville			4
+22490	An Heroic Epistle to the Right Honourable the Lord Craven (3rd Ed.)	William Combe		o	
+29325	Scritti di Giuseppe Mazzini, Politica ed Economia, Vol. II	Giuseppe Mazzini	it	h	
+49346	Nerone: commedia in cinque atti ed in versi, con prologo e note storiche	Pietro Cossa	it	dfv	
+30164	Le monete di Venezia descritte ed illustrate da Nicolò Papadopoli Aldobrandini, v. 1	Nicolò Papadopoli Aldobrandini	it	h	
+40885	Villa Glori - Ricordi ed aneddoti dell'autunno 1867	Pio Vittorio Ferrari and Giovanni Cairoli	it	h	
+57461	Ed. Manet: étude biographique et critique	Émile Zola	fr	bj	
+26866	Le monete dei possedimenti veneziani di oltremare e di terraferma descritte ed illustrate da Vincenzo Lazari	Vincenzo Lazari	it	h	
+64881	When Time Rolled Back	Ed Earl Repp		+!x	
+61794	Buccaneer of the Star Seas	Ed Earl Repp		+!x	
+62648	The Experiences of Uncle Jack: Being a Biography of Rev. Andrew Jackson Newgent	W. Ed. Snyder		br	
+62789	Peregrinazioni d'uno zingaro per laghi ed Alpi	Valentino Carrera	it	t	
+23147	Untechnological Employment	Ed M. Clinton		!xy	
+35759	Security Risk	Ed M. Clinton		!x	
+32079	The Small World of M-75	Ed M. Clinton		!x	
+28325	Gli 'ismi' contemporanei: (Verismo, Simbolismo, Idealismo, Cosmopolitanismo) ed altri saggi di critica…	Luigi Capuana	it		
+61696	Martian Terror	Ed Earl Repp		+!x	
+29738	Stille Helden: Roman	Ida Boy-Ed	de	+	
+57082	Fedele ed altri racconti	Antonio Fogazzaro	it	y	
+70248	Nur wer die Sehnsucht kennt ...: Roman	Ida Boy-Ed	de	+	
+77382	Ikionnelliset: Romaani	Ida Boy-Ed	fi		
 2276	The Private Memoirs and Confessions of a Justified Sinner	James Hogg		w	
 40955	The Brownie of Bodsbeck, and Other Tales (Vol. 1 of 2)	James Hogg		fhv	
 47367	British Pomology	Robert Hogg		hns	

@@ -398,6 +398,7 @@ lets-read/7a687d29-3b96-46d5-863c-3870cda44219	Dry Quickly, Frangipani Flowers!	
 72019	Frankie's dog Tony	Madeline Leslie		+c	
 65076	Pastorals of Dorset	M. E. Francis		y	
 13607	Histoire de la Révolution française, Tome 10	Adolphe Thiers	fr	hz	
+37344	Four Years in France	Henry Digby Beste		bhrt	
 46550	Briefe einer Deutsch-Französin	Annette Kolb	de	!h	
 50870	Briefe aus Frankfurt und Paris 1848-1849 (1/2)	Friedrich von Raumer	de	bh	
 15891	Französisch-slavische Kämpfe in der Bocca di Cattaro 1806-1814.	Nikolaj Velimirović	de	hz	
@@ -416,7 +417,6 @@ lets-read/7a687d29-3b96-46d5-863c-3870cda44219	Dry Quickly, Frangipani Flowers!	
 11423	Histoire de la Révolution française, Tome 06	Adolphe Thiers	fr	h	
 18805	Hindi Biro!... ó Ang Anting-Anting	José R. Francia	tl	fuv	
 10678	Histoire de la Révolution française, Tome 04	Adolphe Thiers	fr	h	
-29749	The Flying Cuspidors	V. R. Francis		+lux	
 66491	Die Hochzeit der Esther Franzenius: Roman	Toni Schwabe	de	+	
 66622	Fiander's Widow: A Novel	M. E. Francis			
 13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	h	

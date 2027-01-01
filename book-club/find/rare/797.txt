@@ -135,6 +135,7 @@ lets-read/3137f9b1-a8b4-4b5c-8f7b-a7ee03ea9505	Let's Count Legs	Let’s Read		+A
 65928	Toisten ihmisten lapset	John Habberton	fi	u	
 60478	Toisen oma: Kevät-unelma	Väinö Kataja	fi		
 19370	Ullr Uprising	H. Beam Piper		!x	
+27937	Wiersz do Króla Pruskiego	Wł. L. Anczyc	pl	o	
 69307	Tibby: A novel dealing with psychic forces and telepathy	Rosetta Luce Gilchrist		+x	
 35334	Folk-Lore and Legends: Oriental	Charles John Tibbitts		fv	
 59543	How to Use a Galvanic Battery in Medicine and Surgery	Herbert Tibbits			

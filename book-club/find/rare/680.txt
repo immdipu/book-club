@@ -443,6 +443,7 @@ lets-read/b7bb9578-0113-46fa-bddc-4c8523b9e19b	My Relatives	Let’s Read		+A		ht
 60146	The Secret Way	Zona Gale		+o	
 77922	Miss Lulu Bett: an American comedy of manners	Zona Gale			
 78523	Yellow gentians and blue	Zona Gale			
+38430	The philosophy of Mr. B*rtr*nd R*ss*ll			q	
 51430	Wahn und Ueberzeugung	F. Höhne	de	bt	3
 35549	Der Wahn und die Träume in W. Jensens »Gradiva«	Sigmund Freud	de	pq	
 33003	Der Wahnsinnige: Eine Erzählung aus Südamerika	Friedrich Gerstäcker	de	h	

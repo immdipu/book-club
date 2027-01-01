@@ -291,6 +291,145 @@ lets-read/44bef662-0c43-4cef-a0bf-22b3ac1ca2e3	Whose Voice is This?	Let’s Read
 66635	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 49, Vol. I, December 6, 1884				
 65883	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 29, Vol. I, July 19, 1884				
 65785	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 23, Vol. I, June 7, 1884				
+27433	Il Quadriregio	Federico Frezzi	it	fov	
+65391	Il Conte di Monte-Cristo	Alexandre Dumas and Auguste Maquet	it	h	
+33954	Il libro della cucina del sec. XIV, testo di lingua non mai fin qui stampato		it	hk	
+21424	Il Comento alla Divina Commedia, e gli altri scritti intorno a Dante, vol. 1	Giovanni Boccaccio	it	bhq	
+22504	Il mistero del poeta	Antonio Fogazzaro	it		
+397	L'Allegro, Il Penseroso, Comus, and Lycidas	John Milton		o	
+40378	Il trionfo: Dramma in quattro atti	Roberto Bracco	it	d	
+63194	Ivanhoe; ossia, Il ritorno del Crociato	Walter Scott	it	ahl	4
+68831	Il Novellino: The hundred old tales			hy	
+12867	The Banquet (Il Convito)	Dante Alighieri		q	
+43226	Dopo il divorzio	Grazia Deledda	it		
+38360	Il ponte del paradiso: racconto	Anton Giulio Barrili	it		
+38082	Il Libro Nero	Anton Giulio Barrili	it	h	
+25199	Cantoni il volontario	Giuseppe Garibaldi	it	ah	
+48913	Il Vino: Undici conferenze fatte nell'inverno dell'anno 1880		it	fhsv	
+67595	Attraverso il Cinquecento	Arturo Graf	it	h	
+46914	Il libro di Don Chisciotte	Edoardo Scarfoglio	it		
+47566	Il Comento alla Divina Commedia, e gli altri scritti intorno a Dante, vol. 3	Giovanni Boccaccio	it		
+38637	Il diavolo nell'ampolla	Adolfo Albertazzi	it	y	
+49626	Il passaggio: Romanzo	Sibilla Aleramo	it	!	
+48850	Il codice di Perelà	Aldo Palazzeschi	it	!	
+48801	Il Re bello	Aldo Palazzeschi	it	!h	
+25265	Il cristianesimo e la religione di domani	Romolo Murri	it	qr	
+42777	Il secolo che muore, vol. III	Francesco Domenico Guerrazzi	it	h	
+37936	Dopo il veglione o viceversa	Roberto Bracco	it	du	
+37849	Il ferro	Gabriele D'Annunzio	it	d	
+45594	Sotto il velame: Saggio di un'interpretazione generale del poema sacro	Giovanni Pascoli	it	q	
+71198	Il tramonto della schiavitù nel mondo antico	Ettore Ciccotti	it	h	
+72566	Il processo di Verre: Un capitolo di storia romana	Ettore Ciccotti	it	h	
+25211	Il processo e l'assoluzione di "Mafarka il Futurista"	F. T. Marinetti and others	it	hj	
+54001	Il nipotismo di Roma, or, The History of the Popes Nephews	Gregorio Leti		h	
+53303	Il Miraggio: Romanzo	Lucio D'Ambra	it		
+42776	Il secolo che muore, vol. II	Francesco Domenico Guerrazzi	it	hz	
+39389	Il mondo è rotondo: romanzo	Alfredo Panzini	it		
+42411	Il destino: romanzo	Francesco Domenico Guerrazzi	it	hl	
+47565	Il Comento alla Divina Commedia, e gli altri scritti intorno a Dante, vol. 2	Giovanni Boccaccio	it		
+18162	Comme il vous plaira	William Shakespeare	fr	+d	
+54787	Il lampionaio	Maria S. Cummins	it		
+52744	Il trampolino per le stelle: Tre dialoghi e due racconti	Lucio D'Ambra	it		
+26166	Il partito radicale e il radicalismo italiano	Romolo Murri	it	h	
+73535	Il tramonto di una civiltà, vol. 2 (di 2): O la fine della Grecia antica	Corrado Barbagallo	it	hz	
+41555	Il Valdarno da Firenze al mare	Guido Carocci	it	hjt	6
+42294	Il 1859 da Plombières a Villafranca	Alfredo Panzini	it	hz	
+60586	Il fantasma di Canterville e il delitto di Lord Savile	Oscar Wilde	it	ux	
+42643	Il nemico è in noi	Luigi Capuana	it		
+46466	Arrigo il savio	Anton Giulio Barrili	it		
+25197	Mentana e il dito di Dio	Ernesto Pozzi	it	bh	
+46847	Il duca d'Atene	Niccolò Tommaseo	it	h	
+47295	Il Nemico, vol. II	Alfredo Oriani	it		
+46164	Il piccolo santo: Dramma in cinque atti	Roberto Bracco	it	d	
+54070	Il nuovo lume delle gioie	Pietro Caliari	it		
+43285	Il frutto acerbo: Commedia in tre atti	Roberto Bracco	it	d	
+43179	Mesmer e il magnetismo	A. Mosso	it	bhp	
+72139	Il tallone di ferro	Jack London	it	x	
+47294	Il Nemico, vol. I	Alfredo Oriani	it	h	
+42778	Il secolo che muore, vol. IV	Francesco Domenico Guerrazzi	it	h	
+71490	Il richiamo della foresta: romanzo	Jack London	it	a	
+65736	Il giro del mondo in ottanta giorni	Jules Verne	it	a	
+11684	Il sogno di Scipione	Pietro Metastasio	it	dfhv	
+49231	Il romanzo della guerra nell'anno 1914	Alfredo Panzini	it	hz	
+48625	Il Professore Romualdo	Enrico Castelnuovo	it		
+46214	Il perfetto amore: Dialogo in tre atti	Roberto Bracco	it	dl	
+34735	Il tamburo di fuoco: Dramma africano di calore, colore, rumori, odori	F. T. Marinetti	it	d	
+49670	Tre racconti: Il cane del cieco - Un genio sconosciuto - Galatea	Vittorio Bersezio	it	y	
+49885	Il Cavaliere dello Spirito Santo: Storia d'una giornata	Guido da Verona	it		
+53471	Il "Damo viennese": Romanzo	Lucio D'Ambra	it		
+41281	Il perduto amore	Umberto Fracchia	it		
+73640	Il diario di un viandante: (Dal deserto al Mar Glaciale)	Antonio Beltramelli	it	t	8
+42927	Il diritto di vivere: Dramma in tre atti	Roberto Bracco	it	d	
+43174	Il Regno d'Etruria	Eugène-Melchior Vogüé	it	h	
+62579	Il Diavolo	Arturo Graf	it	fhqrv	
+7459	Il Benefattore	Luigi Capuana	it		
+42775	Il secolo che muore, vol. I	Francesco Domenico Guerrazzi	it	h	
+7151	Clelia: Il governo dei preti - Romanzo storico politico	Giuseppe Garibaldi	it	hl	
+73195	Il palazzo del diavolo, vol. 2/2: Leggenda mantovana	Ulisse Barbieri	it	h	
+65610	Il Lago di Como e il Pian d'Erba: Escursioni autunnali	Pier Ambrogio Curti	it	t	3
+53350	Il Falco (Cronaca del 1796)	Alessandro Varaldo	it	h	
+63106	Una partita a scacchi; Il Trionfo d'amore; Intermezzi e scene	Giuseppe Giacosa	it	dfv	
+58248	Il Conte di Virtù vol. 2/2	Carlo Belgiojoso	it	h	
+6887	Il Sacro Macello Di Valtellina	Cesare Cantù	it	h	
+74389	Il signor Io	Salvatore Farina	it		3
+67941	Il Numero 13: Racconto	Salvatore Farina	it	u	
+65179	Il piccolo focolare: Ricette di cucina per la massaia economa	Giulia Lazzari-Turco	it	k	
+73061	Roma antica, Vol. 1/3: La preparazione e il trionfo	Guglielmo Ferrero and Corrado Barbagallo	it	h	
+62690	La città italiana nell'alto Medio Evo: Il periodo langobardo-franco	Guido Mengozzi	it	h	
+65586	Santippe: Piccolo romanzo fra l'antico e il moderno	Alfredo Panzini	it		
+59919	Il roccolo di Sant'Alipio	Antonio Caccianiga	it	h	
+59568	Il Ricciardetto, vol. I	Niccolò Forteguerri	it	o	
+58247	Il Conte di Virtù vol. 1/2	Carlo Belgiojoso	it	h	
+58316	Il fiume Bianco e i Dénka: Memorie	G. Beltrame	it	ahrt	
+61929	Il dolce far niente: Scene della vita veneziana del secolo passato	Antonio Caccianiga	it	h	
+73194	Il palazzo del diavolo, vol. 1/2: Leggenda mantovana	Ulisse Barbieri	it	h	
+12446	Il Designato: Romanzo	Luciano Zùccoli	it		
+71027	Il costruttore Solness	Henrik Ibsen	it	d	
+62384	Alcibiade, la critica e il secolo di Pericle	Felice Cavallotti	it	h	
+77385	Il Pentamerone del cavalier Giovan Battista Basile overo, Lo cunto de li cunte v. 1/2: Trattenemiento de li…	Giambattista Basile	it	f	
+19442	Il fallo d'una donna onesta	Enrico Castelnuovo	it		
+74853	Il faut marier Jean!	Henri Ardel	fr	+u	
+64051	La fiaccola sotto il moggio	Gabriele D'Annunzio	it	d	
+5138	Le Monde comme il va, vision de Babouc	Voltaire	fr	q	
+64421	Il mio cadavere	Francesco Mastriani	it		
+65796	Verso il mistero: Novelle	Virginia Treves	it	y	
+62367	Il Cavalier Mostardo	Antonio Beltramelli	it		
+17858	Il ritratto del diavolo	Anton Giulio Barrili	it	h	
+59569	Il Ricciardetto, vol. II	Niccolò Forteguerri	it	afov	
+17835	Il pastor fido in lingua napolitana	Battista Guarini	nap	dflv	
+11492	Il Tenente dei Lancieri: Romanzo	Gerolamo Rovetta	it		
+63058	Saggio di ricerche sulla satira contro il villano	Domenico Merlini	it	h	
+73534	Il tramonto di una civiltà, vol. 1 (di 2): O la fine della Grecia antica	Corrado Barbagallo	it	h	
+64089	Il buco nel muro	Francesco Domenico Guerrazzi	it	h	
+32599	Il dolore nell'arte: discorso	Antonio Fogazzaro	it	jq	
+75881	Il quaderno della zia: novella	Enrico Castelnuovo	it		
+68090	Il tulipano nero	Alexandre Dumas and Auguste Maquet	it	h	
+17687	Il libro delle figurazioni ideali	Gian Pietro Lucini	it	oq	
+62256	Il Re burlone: Dramma in 4 atti	Gerolamo Rovetta	it	dh	
+76147	Il tesoro del Presidente del Paraguay	Emilio Salgari	it	ah	
+64106	Il tesoro di Donnina	Salvatore Farina	it		
+35065	Il bacio della contessa Savina	Antonio Caccianiga	it		
+76704	Il Cantico: romanzo	Antonio Beltramelli	it		
+17035	Il Principe della Marsiliana	Emma Perodi	it		
+71403	Lodovico il Moro: o Condizioni, usi, costumi, singolarità e memorabili avvenimenti di Milano sulla fine del…	Giovanni Campiglio	it	h	
+74218	Il muto di Gallura: Racconto storico sardo	Enrico Costa	it	h	
+65680	Il castello di Trezzo: Novella storica	Giambattista Bazzoni	it	h	
+32441	Il colore del tempo	Federico De Roberto	it	q	
+67559	Il libro dei miraggi	Jolanda	it		
+60085	Il Parlamento Nazionale Napoletano per gli anni 1820 e 1821: memorie e documenti		it	h	
+63296	Oeuvres de Marcel Schwob. Volume 2 of 2, La lampe de Psyché; Il libro della mia memoria	Marcel Schwob	fr	+fov	
+77386	Il Pentamerone del cavalier Giovan Battista Basile overo, Lo cunto de li cunte v. 2/2: Trattenemiento de li…	Giambattista Basile	it	f	
+63272	Il romanzo della morte	Bruno Sperani	it		
+75787	Il busto d'oro : romanzo	Girolamo Clemente Tomei	it		
+76951	Il piccolo Eyolf: dramma in tre atti	Henrik Ibsen	it	d	
+34969	Il segreto dei fatti palesi seguiti nel 1859	Niccolò Tommaseo	it	h	
+70376	Il segreto di Matteo Arpione: Aristocrazia II	Vittorio Bersezio	it		
+77574	Il curato d'Orobio: racconto	Giovanni Visconti Venosta	it		
+34640	Il pedante	Francesco Belo	it	!du	
+27158	Il peccato di Loreta	Alberto Boccardi	it		
+28786	Il processo Bartelloni	Jarro	it	e	
+77044	Una misura eccezionale dei Romani, Il senatus-consultum ultimum: (studio di storia e di diritto pubblico…	Corrado Barbagallo	it	h	
+78636	Roma nella cultura moderna: Discorso tenuto in Campidoglio ... il 21 aprile 1910, commemorando il municipio…	Guglielmo Ferrero	it		
 9939	Woman's Institute Library of Cookery. Volume 5: Fruit and Fruit Desserts; Canning and Drying; Jelly Making…	Woman's Institute of Domestic Arts and Sciences		k	3
 75323	The Grand Fleet, 1914-1916: its creation, development and work	John Rushworth Jellicoe		hz	16
 46607	Jelly-Fish, Star-Fish, and Sea-Urchins: Being a Research on Primitive Nervous Systems	George John Romanes		ns	3
@@ -367,6 +506,5 @@ lets-read/44bef662-0c43-4cef-a0bf-22b3ac1ca2e3	Whose Voice is This?	Let’s Read
 54242	Väinämöiset: Yksi kokous meijän nykyisten runojain virren-teoista	C. A. Gottlund	fi	fov	
 73916	Umpisolmu: eli Asarias Pölläsen avioliitto	Martti Wuori	fi	d	
 76686	Hirttonuora eli Asarias Pöllänen leskimiehenä: Kolmenäytöksinen huvinäytelmä	Martti Wuori	fi	du	
-74218	Il muto di Gallura: Racconto storico sardo	Enrico Costa	it	h	
 8331	The Bible, Douay-Rheims, Book 31: Ezechiel			hr	
 77907	Les voyageurs français dans l'Orient européen: conférences faites en Sorbonne : extraites de la Revue des…	Nicolae Iorga	fr		

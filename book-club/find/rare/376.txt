@@ -576,6 +576,9 @@ lets-read/cca1b6e4-b186-41da-bb59-5d38785080bc	When Choppy Lost His Bark	Let’s
 17805	Lezioni e Racconti per i bambini	Ida Baccini	it	c	2
 49079	Storia degli Esseni: Lezioni	Elia Benamozegh	it	h	
 39460	Ο δεκαπενταετής πλοίαρχος	Jules Verne	el	a	
+40123	Οι ευτράπελες ιστορίες του, Νασρ-εν-ντιν Χότζα		el	fuvy	
+26784	Ιφιγένεια εν Αυλίδι	Euripides	el	dfv	
+31435	Ιφιγένεια εν Ταύροις: Δράμα σε πράξεις πέντε	Johann Wolfgang von Goethe	el	dfv	
 74023	A notched gun	Walt Coburn		+!y	
 58424	The Islam of Mohamed	S. Khuda Bukhsh		hr	
 25296	Dominica	H. van Kol	nl	ht	

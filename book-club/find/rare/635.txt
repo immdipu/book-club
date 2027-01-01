@@ -34,6 +34,25 @@
 31197	Os jesuitas e o ensino	João Pandiá Calógeras	pt	h	
 30355	O senhor Dom Miguel I, e a senhora Dona Maria II	João Augusto Novaes Vieira	pt	h	
 34623	O Claro Riso Medieval	João de Lebre e Lima	pt	!hu	
+25504	Khartoum Campaign, 1898; or the Re-Conquest of the Soudan	Bennet Burleigh		hz	3
+16439	Apicii librorum X qui dicuntur De re coquinaria quae extant	Apicius	la	hk	
+3265	The Re-Creation of Brian Kent	Harold Bell Wright			
+48801	Il Re bello	Aldo Palazzeschi	it	!h	
+55611	Karma: A Re-incarnation Play	Algernon Blackwood and V. A. Pearn		+dr	
+20283	Women's Wild Oats: Essays on the Re-fixing of Moral Standards	C. Gasquoine Hartley		h	
+44355	Il re dei re, vol. 3	Ferdinando Petruccelli della Gattina	it	h	
+28403	Racconti umoristici: In cerca di morte; Re per ventiquattrore	Iginio Ugo Tarchetti	it	uy	
+20370	Rhymes of the East and Re-collected Verses	Dum-Dum		ou	
+71094	Re-creations	Grace Livingston Hill			
+24840	The Re-echo Club	Carolyn Wells		ou	
+74590	Hearings of the International Joint Commission in re remedies for the pollution of boundary waters between the…	International Joint Commission			
+30878	Il re dei re, vol. 1	Ferdinando Petruccelli della Gattina	it	h	
+62256	Il Re burlone: Dramma in 4 atti	Gerolamo Rovetta	it	dh	
+44383	Il re dei re, vol. 4	Ferdinando Petruccelli della Gattina	it	h	
+28888	Il Re prega: Romanzo	Ferdinando Petruccelli della Gattina	it		
+62090	Favole per i Re d'oggi	Ercole Luigi Morselli	it	fv	
+30996	Il re dei re, vol. 2	Ferdinando Petruccelli della Gattina	it	h	
+70099	Petition and memorial of David Quinn, asking for the re-establishment of Negro slavery in the United States	David Quinn		h	
 21654	In and Around Berlin	Minerva Brace Norton		t	
 22669	The Young Miner; Or, Tom Nelson in California	Horatio Alger		+ac	
 21340	The Little Gold Miners of the Sierras and Other Stories	Joaquin Miller		acy	
@@ -294,6 +313,42 @@
 61670	Unschuld: Ein modernes Mädchenbuch	Elsa Asenijeff	de	+	
 9085	Das Mädchen von Treppi	Paul Heyse	de	+	
 69525	Das Weihnachtslied: Eine Erzählung für junge Mädchen	Lina Walther	de	c	
+39517	The Contemporary Review, Volume 36, November 1879			hq	
+7107	Adventures of Huckleberry Finn, Chapters 36 to the Last	Mark Twain		+a	3
+39459	The Contemporary Review, Volume 36, October 1879			hz	
+30350	The Philippine Islands, 1493-1898, Volume 36, 1649-1666			h	
+47334	Then and Now; or, Thirty-Six Years in the Rockies	Robert Vaughn		bht	3
+49804	The Mentor: Famous American Sculptors, Vol. 1, Num. 36, Serial No. 36	Lorado Taft		bj	
+40315	The Contemporary Review, Volume 36, December 1879			jr	
+30048	The Contemporary Review, Volume 36, September 1879			h	
+4157	Diary of Samuel Pepys — Volume 36: July 1665	Samuel Pepys		bh	
+5939	The History of Don Quixote, Volume 2, Part 36	Miguel de Cervantes Saavedra			
+12930	Publications of the Scottish History Society, Volume 36	John Lauder Fountainhall		bht	
+17247	A Selection of Books published by Methuen and Co. Ltd., London, 36, Essex Street, W.C, September, 1911	Methuen & Co.			
+13361	Notes and Queries, Number 36, July 6, 1850			fhv	
+10854	The Atlantic Monthly, Volume 06, No. 36, October, 1860			t	
+54924	The Irish Penny Journal, Vol. 1 No. 36, March 6, 1841			h	
+15789	The Great Round World and What Is Going On In It, Vol. 1, No. 36, July 15, 1897			ch	
+64343	Scouting Magazine, December, 1948, Vol. 36, No. 10				7
+14524	Lippincott's Magazine Of Popular Literature And Science, Old Series, Vol. 36—New Series, Vol. 10, July 1885			u	
+57446	The American Missionary — Volume 36, No. 2, February, 1882			hr	
+58128	The American Missionary — Volume 36, No. 12, December, 1882			hr	
+59201	North of 36	Emerson Hough		+ah	
+8036	The Bible, King James version, Book 36: Zephaniah			hr	
+57591	The American Missionary — Volume 36, No. 4, April, 1882			hr	
+10292	Punchinello, Volume 2, No. 36, December 3, 1870			du	
+58038	The American Missionary — Volume 36, No. 7, July, 1882			hr	
+58050	The American Missionary — Volume 36, No. 8, August 1882			h	
+57974	The American Missionary — Volume 36, No. 6, June, 1882			h	
+57510	The American Missionary — Volume 36, No. 3, March, 1882			hr	
+58051	The American Missionary — Volume 36, No. 9, September, 1882			hr	
+57859	The American Missionary — Volume 36, No. 5, May, 1882			hr	
+58126	The American Missionary — Volume 36, No. 10, October, 1882			hr	
+58127	The American Missionary — Volume 36, No. 11, November, 1882			hr	
+57445	The American Missionary — Volume 36, No. 1, January, 1882			hr	
+66175	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 36, Vol. I, September 6, 1884				
+8336	The Bible, Douay-Rheims, Book 36: Abdias			+hr	
+77269	The penny magazine of the Society for the Diffusion of Useful Knowledge, issue 36, October 27, 1832				4
 2723	A First Family of Tasajara	Bret Harte			
 40632	Keltaruusu: Kertomus Unkarin tasangolta	Mór Jókai	fi		
 53657	Mnää ja Tasala Vilkk ja Hakkri Iiro: Raumlaissi jaarituksi	Hjalmar Nortamo	fi	u	

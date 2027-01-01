@@ -278,6 +278,7 @@ lets-read/5b20f060-d055-4f69-ac05-7481db0c886f	McGaiver the Galactic Taxi Driver
 62437	Kohtaus kuntakokouksessa	Vihtori Lähde	fi	d	
 26710	Les épaves de Charles Baudelaire	Charles Baudelaire	fr	o	
 37066	Die Inzestscheu	Sigmund Freud	de	p	
+61863	4-1/2B, Eros	Malcolm Jameson		+x	
 46003	L'Illustration, No. 2521, 20 Juin 1891		fr		2
 38912	L'Illustration, No. 3669, 21 Juin 1913		fr		4
 47918	L'Illustration, No. 0070, 29 Juin 1844		fr	h	

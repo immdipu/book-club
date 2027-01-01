@@ -322,17 +322,9 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 11656	The Great Shadow and Other Napoleonic Tales	Arthur Conan Doyle		+ah	
 52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfv	8
 42822	Semiramis: A Tale of Battle and of Love	Edward Peple		ah	
-9107	Tales and Novels — Volume 09	Maria Edgeworth			
-8826	Tales and Novels — Volume 01	Maria Edgeworth		cy	
-8937	Tales and Novels — Volume 07	Maria Edgeworth			
-9321	Tales and Novels — Volume 08	Maria Edgeworth			
-8531	Tales and Novels — Volume 10	Maria Edgeworth			
 53755	The Taleef Shereef; Or, Indian Materia Medica			s	
-8720	Tales and Novels — Volume 02	Maria Edgeworth			
 5713	Tales of War	Lord Dunsany		+!hyz	
-9620	Tales and Novels — Volume 06	Maria Edgeworth			
 74232	Special talents and defects: Their significance for education	Leta Stetter Hollingworth		p	4
-9414	Tales and Novels — Volume 05	Maria Edgeworth			
 44996	Rank and Talent; A Novel, Vol. 2 (of 3)	William Pitt Scargill			
 53324	Tales of the R.I.C.			h	
 5217	Tales	George Crabbe		o	
@@ -950,6 +942,15 @@ lets-read/4667843e-60d1-40ae-a1c2-11a80a3da8a7	The Timid Train	Let’s Read		+A	
 76231	Ikuiset uhritulet	Lauri Luoto	fi	h	
 76746	Torpan tyttö: Kaksinäytöksinen näytelmä	Kaarlo Luoto	fi	d	
 34985	Six Women and the Invasion	Marguerite-Yerta Méléra and Gabrielle Yerta		+!h	
+19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a	
+58371	Chin-Chin; Or, The Chinaman at Home	Ki-tong Tcheng			
+57556	Doctor Rabbit and Ki-Yi Coyote	Thomas C. Hinkle		+ac	
+73210	Les Parisiens peints par un Chinois	Ki-tong Tcheng	fr	t	
+62938	A ki örökké bujdosott és egyéb elbeszélések	Károly Eötvös	hu	y	
+66426	Ki látott engem? Versek	Endre Ady	hu	o	
+56969	Nincsen ördög; A Magláy család; A ki holta után áll boszut	Mór Jókai	hu		
+62107	Egész az északi polusig!; A ki a szivét a homlokán hordja	Mór Jókai	hu	a	
+56649	Egy játékos, a ki nyer: Regény	Mór Jókai	hu	h	
 76549	Jubelklangen: Andliga sånger		sv	+jor	
 73762	It Jubeljier: (1793-1813)	Simke Kloosterman	fy	+h	
 30525	Det Nya Riket: Skildringar från attentatens och jubelfesternas tidevarv	August Strindberg	sv	h	
@@ -961,4 +962,3 @@ lets-read/4667843e-60d1-40ae-a1c2-11a80a3da8a7	The Timid Train	Let’s Read		+A	
 37004	Three Accounts of Peterloo by Eyewitnesses	William George Hylton Jolliffe Hylton and others		hz	
 41191	Jenifer's Prayer	Oliver Crane			
 78870	Blame it on Brother Bill	W. C. Tuttle		!	
-62107	Egész az északi polusig!; A ki a szivét a homlokán hordja	Mór Jókai	hu	a	

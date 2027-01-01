@@ -227,6 +227,16 @@ lets-read/e91ffa8d-cd1a-4d78-b00d-c640561af9f3	What Could I Become?	Let’s Read
 73002	Mireille des Trois Raisins	Pierre La Mazière	fr		
 9373	Pax Vobiscum	Henry Drummond		r	
 67910	Journal d'une Comédienne Française sous la Terreur Bolchevik, 1917-1918	Paulette Pax	fr	bh	
+69235	Children's book of patriotic stories: The spirit of '76			!chy	
+17421	Emperor Quartet op.76 no.3., 2nd movement	Joseph Haydn		j	
+69415	"The spirit of '76": Some recollections of the artist and the painting	Henry Kelsey Devereux		bhj	
+15819	The Atlantic Monthly, Volume 13, No. 76, February, 1864			o	
+75032	Blackwood's Edinburgh Magazine, Vol. 76, No. 468, October, 1854			qrs	
+75016	Blackwood's Edinburgh Magazine, Vol. 76, No. 466, August, 1854			h	
+72369	Blackwood's Edinburgh magazine, Vol. 76, No. 467, September 1854			ho	
+26896	Notes and Queries, Number 76, April 12, 1851			h	
+4824	The Rise of the Dutch Republic — Volume 22: 1574-76	John Lothrop Motley		hz	
+15519	Representative Plays by American Dramatists: 1856-1911: Love in '76	Oliver Bell Bunce		dh	
 38224	Suomalaisen talonpojan koti-lääkäri	Elias Lönnrot	fi		
 41543	Lääkärin kohtalo: eli Sairaalan n:o 6	Anton Pavlovich Chekhov	fi		
 54052	Lääkärin muistelmia: Historiallinen romaani Ludvig XV:n hovista	Alexandre Dumas	fi	h	
@@ -273,6 +283,7 @@ lets-read/e91ffa8d-cd1a-4d78-b00d-c640561af9f3	What Could I Become?	Let’s Read
 58339	Upplevelser under krigsåren 1914-1918	Wilhelm Thesleff	sv	bhz	
 15791	Први Српски Буквар	Vuk Stefanović Karadžić	sr		
 61028	The Perfect World: A romance of strange people and strange places	Ella M. Scrymsour		+ex	
+16843	Cvičení maličkých ve svatém náboženství křesťansko-katolickém	Peregrin Obdržálek	cs	+cr	
 39901	L'Illustration, No. 0043, 23 Décembre 1843		fr	b	
 53246	Wanhain Suomalaisten Tawaliset ja Suloiset Sananlascut		fi		
 57557	Hekuban tyttäret: Romaani	Clara Viebig	fi		

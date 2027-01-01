@@ -330,19 +330,14 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 13220	Library of the World's Best Literature, Ancient and Modern — Volume 04				
 32308	Library of the World's Best Literature, Ancient and Modern — Volume 12				3
 44732	The Library of Work and Play: Housekeeping	Elizabeth Hale Gilman			
-33954	Il libro della cucina del sec. XIV, testo di lingua non mai fin qui stampato		it	hk	
 2043	The Lock and Key Library: The most interesting stories of all nations: American			ey	
 11829	U.S. Copyright Renewals, 1964 January - June	Library of Congress. Copyright Office		+	
 48794	Pioneer Imprints from Fifty States	Roger J. Trienens and Library of Congress		h	4
-11047	Libro segundo de lectura	Ellen M. Cyr		+c	7
 11839	U.S. Copyright Renewals, 1969 January - June	Library of Congress. Copyright Office			
-72753	Los nueve libros de la Historia (1 de 2)	Herodotus	es	h	
-72754	Los nueve libros de la Historia (2 de 2)	Herodotus	es	h	
 11820	U.S. Copyright Renewals, 1959 July - December	Library of Congress. Copyright Office		+	
 51812	Vitruvii De architectura libri decem	Vitruvius Pollio	la	j	
 13520	Library of the World's Best Literature, Ancient and Modern — Volume 05			bh	
 11833	U.S. Copyright Renewals, 1966 January - June	Library of Congress. Copyright Office		+	
-22503	Piccoli eroi: Libro per i ragazzi	Virginia Treves	it	c	
 49895	Manual of Library Economy	James Duff Brown and W. C. Berwick Sayers		!	9
 35149	The Boys' And Girls' Library			co	17
 9938	Woman's Institute Library of Cookery. Volume 4: Salads and Sandwiches; Cold and Frozen Desserts; Cakes…	Woman's Institute of Domestic Arts and Sciences		k	4
@@ -357,7 +352,6 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 43519	Commentary on the Maya Manuscript in the Royal Public Library of Dresden	Ernst Wilhelm Förstemann		h	
 13028	Library of the World's Best Literature, Ancient and Modern — Volume 03				
 33027	Library of the World's Best Literature, Ancient and Modern — Volume 15			do	3
-47631	El libro de las mil noches y una noche; t. 2		es	fv	
 11828	U.S. Copyright Renewals, 1963 July - December	Library of Congress. Copyright Office		+	
 11826	U.S. Copyright Renewals, 1962 July - December	Library of Congress. Copyright Office		+	
 11835	U.S. Copyright Renewals, 1967 January - June	Library of Congress. Copyright Office		+	
@@ -366,22 +360,18 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 11824	U.S. Copyright Renewals, 1961 July - December	Library of Congress. Copyright Office		+	
 11840	U.S. Copyright Renewals, 1969 July - December	Library of Congress. Copyright Office		+	
 11852	U.S. Copyright Renewals, 1975 July - December	Library of Congress. Copyright Office		+h	
-78437	El libro de las mil noches y una noche; t. 8		es	f	
 47134	Papers and Proceedings of the Thirty-Fifth General Meeting of the American Library Association			h	
 44750	The Library of Work and Play: Home Decoration	Charles Franklin Warner		cj	2
 11817	U.S. Copyright Renewals, 1958 January - June	Library of Congress. Copyright Office		+	
 11830	U.S. Copyright Renewals, 1964 July - December	Library of Congress. Copyright Office		+	
 11827	U.S. Copyright Renewals, 1963 January - June	Library of Congress. Copyright Office		+	
 11849	U.S. Copyright Renewals, 1974 January - June	Library of Congress. Copyright Office		+	
-17906	Libro proibito	Antonio Ghislanzoni	it	ou	
 65190	Motion pictures and filmstrips, 1972: Catalog of copyright entries, third series, volume 26, parts 12-13	Library of Congress. Copyright Office			
 15884	Young Folks' Library, Volume XI (of 20)			cns	5
 11838	U.S. Copyright Renewals, 1968 July - December	Library of Congress. Copyright Office		+	
 11841	U.S. Copyright Renewals, 1970 January - June	Library of Congress. Copyright Office			
 11851	U.S. Copyright Renewals, 1975 January - June	Library of Congress. Copyright Office		+	
-75703	Libro de poemas	Federico García Lorca	es	o	
 11854	U.S. Copyright Renewals, 1976 July - December	Library of Congress. Copyright Office		+	
-48903	El libro de las mil noches y una noche; t. 3		es	afv	
 38387	Library Bookbinding	Arthur Low Bailey			
 45083	The Library of Work and Play: Mechanics, Indoors and Out	Fred T. Hodgson		c	3
 34224	Library of the World's Best Literature, Ancient and Modern — Volume 09			bo	3
@@ -422,7 +412,6 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 59821	Handbook of the new Library of Congress			hj	6
 15327	A Library Primer	John Cotton Dana			
 44962	Early American poetry, 1610-1820: a list of works in the New York Public Library			o	
-53405	El libro rojo, 1520-1867, Tomo II	Vicente Riva Palacio and others	es	h	
 11847	U.S. Copyright Renewals, 1973 January - June	Library of Congress. Copyright Office		+	
 47456	Notes on Bookbinding for Libraries	John Cotton Dana			
 77697	Motion pictures, 1977: Catalog of copyright entries, third series, volume 31, parts 12-13	Library of Congress. Copyright Office			
@@ -430,15 +419,11 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 11843	U.S. Copyright Renewals, 1971 January - June	Library of Congress. Copyright Office		+	
 53163	Essays in Librarianship and Bibliography	Richard Garnett			
 51522	Leather for Libraries	E. Wyndham Hulme and others		h	
-38082	Il Libro Nero	Anton Giulio Barrili	it	h	
 52371	Armenia and the Armenians: A List of References in the New York Public Library				
 48645	Library Cataloguing	John Henry Quinn			
 11811	U.S. Copyright Renewals, 1955 January - June	Library of Congress. Copyright Office		+	
-54471	El Viaje a Nicaragua é Historia de mis libros	Rubén Darío	es	bt	
 47865	On the Construction of Catalogues of Libraries and Their Publication by Means of Separate, Stereotyped Titles	Charles C. Jewett			
 11815	U.S. Copyright Renewals, 1957 January - June	Library of Congress. Copyright Office		+h	
-40724	Descripción colonial, libro segundo (2/2)	Reginaldo de Lizárraga	es	!bh	
-52795	El libro rojo, 1520-1867, Tomo I	Vicente Riva Palacio and others	es	h	
 70956	Clerambault: Histoire d'une conscience libre pendant la guerre	Romain Rolland	fr		
 4365	Supplementary Copyright Statutes, US Copy. Office	Library of Congress. Copyright Office			
 22539	Rock A Bye Library: A Book of Fables			+cfv	
@@ -447,7 +432,6 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 41813	How to Catalogue a Library	Henry B. Wheatley			
 52841	Index to Library Reports	Katharine Twining Moody			
 54993	The Beadle Collection of Dime Novels	New York Public Library		+ah	
-46914	Il libro di Don Chisciotte	Edoardo Scarfoglio	it		
 4291	Copyright Law of the United States of America and Related Laws Contained in Title 17 of the United States…	United States and Library of Congress. Copyright Office			
 54152	U.S. Copyright Renewals: Artwork 1951-1959	Library of Congress. Copyright Office		+j	
 13537	The Library of Work and Play: Gardening and Farming.	Ellen Eddy Shaw		+!cn	
@@ -461,27 +445,22 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 11813	U.S. Copyright Renewals, 1956 January - June	Library of Congress. Copyright Office		+h	
 51248	The Library of Entertainment: Handbook	John Chilton Scammell			
 56842	Herodoti Historiarum Libri IX	Herodotus	la	h	
-39579	Descripción colonial, libro primero (1/2)	Reginaldo de Lizárraga	es	!ht	
 9979	De Libris: Prose and Verse	Austin Dobson		o	
 50825	Newark's Last Fifteen Years, 1904-1919. The Story in Outline	Newark Public Library		h	
 52627	Library Ideals	Henry Eduard Legler			
 11805	U.S. Copyright Renewals, 1952 January - June	Library of Congress. Copyright Office		+	
 63357	Motion pictures and filmstrips, 1970: Catalog of copyright entries, third series, volume 24, parts 12-13	Library of Congress. Copyright Office			
-74041	El libro de las mil noches y una noche; t. 6		es	fv	
 11808	U.S. Copyright Renewals, 1953 July - December	Library of Congress. Copyright Office		+	
 16844	Catalogue of the William Loring Andrews Collection of Early Books in the Library of Yale University	Addison Van Name		hj	
 76915	Motion pictures, 1976: Catalog of copyright entries, third series, volume 30, parts 12-13	Library of Congress. Copyright Office			
-20006	Dua Libro de l' Lingvo Internacia	L. L. Zamenhof	eo		
 70611	U.S. copyright renewals: artwork 1965-1977	Library of Congress. Copyright Office		+j	
 63066	Motion pictures and filmstrips, 1971: Catalog of copyright entries, third series, volume 25, parts 12-13	Library of Congress. Copyright Office			
 20459	Hours in a Library, Volume 1	Leslie Stephen			
-63464	Nuestra Pampa; libro de lectura	W. Jaime Molins	es	!chs	
 4292	Copyright Basics	Library of Congress. Copyright Office			
 30419	How to Form a Library, 2nd ed	Henry B. Wheatley			
 45331	The Library of Work and Play: Electricity and Its Everyday Uses	John F. Woodhull		s	3
 72054	Motion pictures, 1974 : Catalog of copyright entries, third series, volume 28, parts 12-13	Library of Congress. Copyright Office			
 11628	Gossip in a Library	Edmund Gosse			
-47052	Un libro para las damas: Estudios acerca de la educación de la mujer	María del Pilar Sinués de Marco	es		
 66625	Motion pictures, 1973: Catalog of copyright entries, third series, volume 27, parts 12-13	Library of Congress. Copyright Office			
 11807	U.S. Copyright Renewals, 1953 January - June	Library of Congress. Copyright Office		+	
 11812	U.S. Copyright Renewals, 1955 July - December	Library of Congress. Copyright Office		+	
@@ -489,20 +468,17 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 915	Library Work with Children	Alice Isabel Hazeltine		!ch	
 11802	U.S. Copyright Renewals, 1950 July - December	Library of Congress. Copyright Office		+	
 4318	Reproduction of Copyrighted Works by Educators and Librarians	Library of Congress. Copyright Office			
-47138	Libro segreto	Antonio Ghislanzoni	it	d	
 37893	Oxford and Her Colleges: A View from the Radcliffe Library	Goldwin Smith		hj	3
 50875	The Business Library: What it is and what it does	Louise B. Krause		i	
 17262	Catalogue Of Linguistic Manuscripts In The Library Of The Bureau Of Ethnology. (1881 N 01 / 1879-1880 (Pages…	James Constantine Pilling			
 20138	True Words for Brave Men: A Book for Soldiers' and Sailors' Libraries	Charles Kingsley		+hrz	
 31016	Catalogue of the Books Presented by Edward Capell to the Library of Trinity College in Cambridge			!	
 11804	U.S. Copyright Renewals, 1951 July - December	Library of Congress. Copyright Office		+	
-52837	Libro intitulado El cortesano. Libro de motes de damas y caballeros	Luis Milán	es	h	
 16400	De M. Terenti Varronis Libris Grammaticis	Marcus Terentius Varro	la	h	
 6420	Copyright Renewals 1960	Library of Congress. Copyright Office			
 6419	Copyright Renewals 1959	Library of Congress. Copyright Office			
 11803	U.S. Copyright Renewals, 1951 January - June	Library of Congress. Copyright Office		+h	
 11810	U.S. Copyright Renewals, 1954 July - December	Library of Congress. Copyright Office		+	
-74065	El libro de las mil noches y una noche; t. 7		es	afv	
 19804	Three Centuries of a City Library	Geo. A. Stephen		h	
 54299	U.S. Copyright Renewals: Artwork 1960-1964	Library of Congress. Copyright Office		+hj	
 64050	John Cheap, the Chapman's Library. Vol. 2: Religious and Scriptural	Dougal Graham		bhr	9
@@ -520,7 +496,6 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 30336	Hours in a Library, Volume 2	Leslie Stephen			
 41290	Arbuthnotiana: The Story of the St. Alb-ns Ghost (1712) A Catalogue of Dr. Arbuthnot's Library (1779)			du	
 11806	U.S. Copyright Renewals, 1952 July - December	Library of Congress. Copyright Office		+h	
-65685	Libros de caballerías		es	afv	3
 49849	The Beginnings of Libraries	Ernest Cushing Richardson		h	
 62127	On the Processes for the Production of Ex Libris (Book-Plates)	John Vinycomb		j	6
 6161	Copyright Renewals 1957	Library of Congress. Copyright Office			
@@ -533,7 +508,6 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 37055	An Alphabetical List of Books Contained in Bohn's Libraries (1892)	George Bell & Sons			
 18347	Carnegie Library of Pittsburgh Debate Index	Carnegie Library of Pittsburgh			
 39087	On the supply of printed books from the library to the reading room of the British Museum	Anthony Panizzi		h	
-52577	Verkaro de V. N. Devjatnin, Libro Unua	V. N. Devjatnin	eo	b	
 26551	Government Documents in Small Libraries	Charles Wells Reeder			
 25033	Report of the Chief Librarian for the Year 1924-25	New Zealand. General Assembly Library			
 19780	Report of the National Library Service for the Year Ended 31 March 1958	New Zealand. National Library Service			
@@ -564,24 +538,16 @@ lets-read/0376400b-ab4c-4605-89f3-ea586de6d2bb	Luh Ayu Manik Mas, Making a Mobil
 51671	Copyright Renewals: Periodicals: 1951	Library of Congress. Copyright Office		+	
 65371	Old Fort Chartres on the Mississippi River	John T. Faris and Public Library of Fort Wayne and Allen County		hz	
 65646	General Anthony Wayne's Expedition into the Indian Country	Public Library of Fort Wayne and Allen County		hz	
-17889	Libro allegro	Antonio Ghislanzoni	it	u	
-17883	Libro serio	Antonio Ghislanzoni	it	u	
 65940	Colonel Sion S. Bass, 1827-1862	Public Library of Fort Wayne and Allen County		bhz	
 65941	George Croghan	Public Library of Fort Wayne and Allen County		bhz	
 78788	Notes on the cathedral libraries of England	Beriah Botfield			
 65943	A Soldier's Life on the Western Frontier in 1813	Public Library of Fort Wayne and Allen County		hz	
-17687	Il libro delle figurazioni ideali	Gian Pietro Lucini	it	oq	
 65397	Anthony Wayne, 1745-1796	Randolph C. Downes and Public Library of Fort Wayne and Allen County		!bhz	
 64763	The Irish War	David Burr and Public Library of Fort Wayne and Allen County		h	
 65499	Diary of Captain John Cooke, 1794	John Cooke and Public Library of Fort Wayne and Allen County		bhz	
 57436	Hurst & Blackett's Standard Library (1895)	Hurst & Blackett			
-24057	La Libro Ruth		eo	frv	
-67559	Il libro dei miraggi	Jolanda	it		
-18088	Libro bizzarro	Antonio Ghislanzoni	it		
-63296	Oeuvres de Marcel Schwob. Volume 2 of 2, La lampe de Psyché; Il libro della mia memoria	Marcel Schwob	fr	+fov	
 58388	Colored Branches of the Louisville Free Public Library	Louisville Free Public Library		h	
 78256	A brief outline of the history of libraries	Justus Lipsius			
-76908	Sul libro degli ultimi casi di Romagna e sulle speranze d'Italia fondate su Carlo Alberto: Parole a Massimo…		it	h	
 lets-read/90d98cd0-9925-4dbc-8f0b-371b1b3e7665	Mum Said	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/90d98cd0-9925-4dbc-8f0b-371b1b3e7665/ម៉ែថា_eng_PORTRAIT_V12024.04.03T125801+0000.pdf	https://letsread-images.hamropatro.com/660D_UkTewps7qG8yXRPXAKPSjg=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/25b57f4c-5618-445b-9df8-22f828087393.png
 lets-read/9bdf9589-e1ae-45d5-b10b-eac5d79ea44c	Cheep Cheep Drip Drip	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9bdf9589-e1ae-45d5-b10b-eac5d79ea44c/Cheep-Cheep-Drip-Drip_eng_PORTRAIT_V12024.04.03T173347+0000.pdf	https://letsread-images.hamropatro.com/HEwdhpwPtiQHiakGQVcZ72d5OYs=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/e8f0e824-6ac6-4c18-b465-489e9fd0a37f.jpg
 14293	The Complete Book of Cheese	Bob Brown		!k	

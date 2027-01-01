@@ -106,6 +106,13 @@ lets-read/cc8a1547-6eb6-4e3f-8b4d-7f328decc6fc	The Race	Let’s Read		+A		https:
 64894	A Mississippi View of Race Relations in the South	Dunbar Rowland		h	
 62741	The Jim Crow Car; Or, Denouncement of injustice meted out to the black race	J. C. Coleman		h	
 31475	Observations critiques sur l'archélogie dite préhistorique, spécialement en ce qui concerne la race celtique…	Félix Marie Louis Jean Robiou de La Tréhonnais	fr	h	
+lets-read/58ea7b56-c21d-4424-b588-8515a8d9154b	Donkey And Ox	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/58ea7b56-c21d-4424-b588-8515a8d9154b/Donkey-And-Ox_eng_PORTRAIT_V12024.04.03T095010+0000.pdf	https://letsread-images.hamropatro.com/uQZuiMZrQgwCx_hCZNRHg5byPhw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/cb52f5ad-d5a1-465a-9c5c-68044a3c6e90.png
+27975	Delineations of the Ox Tribe: The Natural History of Bulls, Bisons, and Buffaloes.	George Vasey		ns	5
+29543	Ox-Team Days on the Oregon Trail	Ezra Meeker and Howard R. Driggs		!bht	6
+11589	Le Docteur Ox	Jules Verne	fr	ux	
+48694	Musk-Ox, Bison, Sheep and Goat	Caspar Whitney and others		ant	
+38351	A trip to California in 1853: Recollections of a gold seeking trip by ox train across the plains and mountains…	Washington Bailey		+abht	
+55976	The Trial of an Ox, for Killing a Man;			ox	
 10890	Dio's Rome, Volume 5	Cassius Dio Cocceianus		h	
 18047	Dio's Rome, Volume 1	Cassius Dio Cocceianus		h	
 10883	Dio's Rome, Volume 4	Cassius Dio Cocceianus		h	

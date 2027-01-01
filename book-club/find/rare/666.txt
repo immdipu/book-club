@@ -77,6 +77,18 @@ lets-read/73d2eb6d-4169-4b1e-ae46-43e5a7905f48	Tata and Titi	Let’s Read		+A		h
 55602	The Curiosities of Ale & Beer: An Entertaining History	John Bickerdyke		hk	3
 43278	Cakes & Ale	Edward Spencer		ku	
 78723	Cakes and ale	W. Somerset Maugham		!	
+52681	The Philippine Islands, 1493-1898; Volume 46, 1721-1739			h	
+21417	Forty-Six Years in the Army	John McAllister Schofield		bhz	
+4168	Diary of Samuel Pepys — Volume 46: October 1666	Samuel Pepys		bh	
+8046	The Bible, King James version, Book 46: 1 Corinthians			+r	
+11157	The Atlantic Monthly, Volume 08, No. 46, August, 1861				
+55357	The Irish Penny Journal, Vol. 1 No. 46, May 15, 1841			fhv	
+49923	The Mentor: Among the Ruins of Rome, Vol. 1, Num. 46, Serial No. 46	George Willis Botsford		hjt	
+13462	Notes and Queries, Number 46, September 14, 1850			h	
+16024	The Great Round World and What Is Going On In It, Vol. 1, No. 46, September 23, 1897			h	
+8346	The Bible, Douay-Rheims, Book 46: 2 Machabees			hr	
+66579	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 46, Vol. I, November 15, 1884			hjn	
+57090	The Journal of Prison Discipline and Philanthropy (New Series, No. 46, January 1907)	Pennsylvania Prison Society		hr	
 25997	Air Service Boys Flying for Victory; Or, Bombing the Last German Stronghold	Charles Amory Beach		ahz	
 685	The Atomic Bombings of Hiroshima and Nagasaki	United States. Army. Corps of Engineers. Manhattan District		hz	
 62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h	
@@ -141,6 +153,16 @@ lets-read/73d2eb6d-4169-4b1e-ae46-43e5a7905f48	Tata and Titi	Let’s Read		+A		h
 47903	L'éclaireur	Gustave Aimard	fr	a	
 39251	Προμηθεύς Δεσμώτης	Aeschylus	el	dfv	
 34132	Όταν σπάση τα δεσμά του: Δράμα σε μέρη τρία	Paulos Nirvanas	el	d	
+13834	À se tordre: Histoires chatnoiresques	Alphonse Allais	fr	uy	
+47784	Sí sé por qué: Novela	Felipe Trigo	es		
+65486	Dramas (1 de 2): Hernani; El Rey se divierte; Los Burgraves	Victor Hugo	es	d	7
+65937	Que nada se sabe	Francisco Sánchez	es	q	
+4241	Se-quo-yah; from Harper's New Monthly, V.41			bh	
+34435	Le Système Solaire se mouvant	August Tischner	fr	s	
+76953	Dawid se reis na Groenland	David Binney Putnam	af	!act	4
+53615	Se kolmas: Humoristinen kertomus taiteilijaelämästä	Henryk Sienkiewicz	fi	u	
+32265	Non dir quattro se non l'hai nel sacco: Commedia in un atto	Giuseppe Giacosa	it	du	
+57279	Se oli sallittu	Edvin Calamnius	fi		
 41951	A Tale of Red Pekin	Constancia Serjeant		h	
 45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhz	
 38455	ASCE 1193: The Water-Works and Sewerage of Monterrey, N. L., Mexico	G. R. G. Conway		s	7

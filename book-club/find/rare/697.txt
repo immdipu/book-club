@@ -120,7 +120,42 @@ lets-read/463c112e-582c-40c1-a5bd-d2b0c88f7559	Sani and Suri	Let’s Read		+A		h
 26685	Aphrodite: Moeurs antiques	Pierre Louÿs	fr	+	
 63856	S.O.S. Aphrodite!	Stanley Mullen		+!x	
 77249	Aphrodisiaque externe, ou Traité du fouet et de ses effets sur le physique de l'amour: Ouvrage…	Amédée Doppet	fr		
+27335	De grondbeginselen der Nederlandsche spelling	L. A. te Winkel	nl		
+54610	Te Tohunga: The ancient legends and traditions of the Maoris	W. Dittmer		fv	4
+44726	An Old New Zealander; or, Te Rauparaha, the Napoleon of the South.	Thomas Lindsay Buick		bh	
+52542	De complete werken van Joost van Vondel. Op de Aankomste van de Koninginne van 't Zuiden te Hierusalem, [etc.]	Joost van den Vondel	nl	o	
+50363	Vijftien dagen te Londen, op het einde van 1815.	A.-J.-B. Defauconpret	nl	tu	
+22491	Hoe ik een week te Fez doorbracht	Jean Marlys	nl	t	
+67490	The old frontier: Te Awamutu, the story of the Waipa Valley	James Cowan		h	5
+21954	Het moderne Egypte: Wat er te zien en te hooren valt tusschen Kaïro en Faschoda	A. B. de Guerville	nl	ht	3
+48496	Te Lande	Cyriel Buysse	nl		
+19306	Wat er te zien valt in Armenië	Noël Dolens	nl	h	3
+62755	Beschrijving van het Rijks-Planetarium te Franeker	Jan Hendrik van Swinden and W. Eekhoff	nl	bhs	
+62067	Genealogie der familie Franssen te Tegelen, van 1651 tot heden	Matthias Hubertus Henricus Michels	nl	h	
+35741	Kunstenaarsleven te Parijs: Roman uit het Bohème-leven	Henri Murger	nl	l	
+14043	Een kijkje op de Tentoonstelling te Milaan	Ph. J. Ketner	nl	hjt	
 549	The Underdogs: A Novel of the Mexican Revolution	Mariano Azuela		+h	
+25066	Blackwood's Edinburgh Magazine, Volume 56, Number 348			bho	
+13719	Blackwood's Edinburgh Magazine — Volume 56, No. 345, July, 1844			hot	
+25208	Blackwood's Edinburgh Magazine, Volume 56, Number 347, September, 1844			ho	
+17512	Prairie Farmer, Vol. 56: No. 1, January 5, 1884.			hns	
+22040	Prairie Farmer, Vol. 56: No. 3, January 19, 1884.			ns	
+48300	Scientific American, Volume 56, No. 9, February 26, 1887			s	5
+38955	Prairie Farmer, Vol. 56: No. 12, March 22, 1884			ns	
+29665	Prairie Farmer, Vol. 56: No. 4, January 26, 1884			ns	
+28342	Blackwood's Edinburgh Magazine, Volume 56, Number 349, November, 1844			h	
+17683	The Prairie Farmer, Vol. 56, No. 2, January 12, 1884			ns	
+16191	The Great Round World and What Is Going On In It, Vol. 1, No. 56, December 2, 1897			h	
+74326	Aisopoksen satuja: 56 eläintarinaa	Aesop	fi	fvy	
+4179	Diary of Samuel Pepys — Volume 56: August 1667	Samuel Pepys		bh	
+12310	The Atlantic Monthly, Volume 09, No. 56, June, 1862				
+29423	Blackwood's Edinburgh Magazine, Volume 56, Number 350, December 1844			h	
+8356	The Bible, Douay-Rheims, Book 56: Ephesians			r	
+15354	Notes and Queries, Number 56, November 23, 1850			h	
+65286	Prairie Farmer, Vol. 56: No. 5, February 2, 1884.			ns	
+8056	The Bible, King James version, Book 56: Titus			r	
+15634	Blackwood's Edinburgh Magazine — Volume 56, No. 346, August, 1844			hz	
+56067	Der Luftpirat und sein lenkbares Luftschiff 56: Die Weltenfahrer auf dem Riesen-Planeten		de	ax	
 36664	Goops and How to Be Them	Gelett Burgess		co	
 13004	More Goops and How Not to Be Them: A Manual of Manners for Impolite Infants	Gelett Burgess		+cou	2
 13035	The Goop Directory of Juvenile Offenders Famous for their Misdeeds and Serving as a Salutary Example for all…	Gelett Burgess		+cou	

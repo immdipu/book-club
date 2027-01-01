@@ -201,6 +201,93 @@
 69152	A journal containing an accurate and interesting account of the hardships, sufferings, battles, defeat, and…	Elias Darnell		bhz	
 67682	Stories for Boys	Richard Harding Davis		acuy	
 32457	Pioneer	William Hardy		xy	
+45159	The Persian Mystics: Jalálu'd-dín Rúmí	Maulana Jalal al-Din Rumi		br	
+16831	The Improvement of Human Reason	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv	
+61724	The Mesnevi	Maulana Jalal al-Din Rumi		+oqr	
+50437	Colección de Documentos Inéditos Relativos al Descubrimiento, Conquista y Organización de las Antiguas…		es	h	
+64786	The Kashf al-mahjúb: The oldest Persian treatise on Súfiism	‘Ali ibn ‘Usman Hujviri		r	
+26038	Drawings and Pharmacy in Al-Zahrawi's 10th-Century Surgical Treatise	Sami Khalaf Hamarneh		hs	
+74584	The Anglo-Egyptian Sudan: a compendium prepared by officers of the Sudan government, Vol. 1 (of 2)	Sudan. Wizarat al-Naql wa-al-Muwasalat			15
+4657	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 1	Richard Francis Burton		ht	
+28317	La Francia dal primo impero al 1871. Volume 2	Heinrich von Treitschke	it	h	
+4658	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 2	Richard Francis Burton		ht	
+58977	The Confessions of Al Ghazzali	Ghazzali		bqr	
+50457	The Luzumiyat of Abu'l-Ala	Abu al-Ala al-Maarri		oq	
+20375	Watch yourself go by	Al. G. Field		+bu	8
+45565	La guerra dei pirati e la marina pontificia dal 1500 al 1560, vol. 1	Alberto P. Guglielmotti	it	hz	
+14795	Junto Al Pasig	José Rizal	es	dor	
+74585	The Anglo-Egyptian Sudan: a compendium prepared by officers of the Sudan government, Vol. 2 (of 2)	Sudan. Wizarat al-Naql wa-al-Muwasalat		+	
+47749	Letters from a Sûfî Teacher	Sharaf al-Din Ahmad ibn Yahya Maniri		r	
+49376	Del Plata al Niagara	Paul Groussac	es	t	
+51997	A Book of Poems, Al Que Quiere!	William Carlos Williams		!o	
+57068	The Festival of Spring, from the Díván of Jeláleddín	Maulana Jalal al-Din Rumi		o	
+73140	Some religious and moral teachings of Al-Ghazzali: Being brief extracts from his Ihya-u-Ulum-id-din	Ghazzali		!qr	
+16110	Viage al Parnaso	Miguel de Cervantes Saavedra	es	o	
+48361	In faccia al destino	Adolfo Albertazzi	it		
+20401	Viage al Rio de La Plata y Paraguay	Ulrich Schmidel	es	ht	
+54112	Todo al Vuelo	Rubén Darío	es		
+34572	The Awakening of the Soul	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv	
+52670	You Know Me Al: A Busher's Letters			+u	
+45566	La guerra dei pirati e la marina pontificia dal 1500 al 1560, vol. 2	Alberto P. Guglielmotti	it	hz	
+45905	Storia d'Italia dal 1789 al 1814, tomo V	Carlo Botta	it	hz	
+55480	Granada, Poema Oriental, precedido de la Leyenda de al-Hamar, Tomo 1	José Zorrilla	es	fov	
+45903	Storia d'Italia dal 1789 al 1814, tomo III	Carlo Botta	it	hz	
+26956	Alien Offer	Al Sevcik		x	
+13086	The Diwan of Abu'l-Ala	Abu al-Ala al-Maarri		!oq	
+63816	La vuelta al mundo de un novelista; vol. 2/3	Vicente Blasco Ibáñez	es	t	
+45904	Storia d'Italia dal 1789 al 1814, tomo IV	Carlo Botta	it	hz	
+15046	Un paseo por Paris, retratos al natural	Roque Barcia	es	t	
+45901	Storia d'Italia dal 1789 al 1814, tomo I	Carlo Botta	it	h	
+51624	Dallo Stelvio al mare	Massimo Bontempelli	it	!hz	
+48206	Al rombo del cannone	Federico De Roberto	it	hz	
+13516	Expedición de Catalanes y Aragoneses al Oriente	Francisco de Moncada	es	hz	
+45698	Al di là: romanzo	Alfredo Oriani	it		
+74846	A Moslem seeker after God: showing Islam at its best in the life and teaching of al-Ghazali, mystic and…	Samuel Marinus Zwemer		bhr	
+18798	Memoria dirigida al Sr. Marquez de Loreto, Virey y Capitan General de las Provincias del Rio de La Plata	Francisco de Viedma	es	h	
+41555	Il Valdarno da Firenze al mare	Guido Carocci	it	hjt	6
+23957	Al primer vuelo	José María de Pereda	es		
+76678	Storia della città di Roma nel medio evo, vol. 2/8: dal secolo V al XVI	Ferdinand Gregorovius	it	h	
+47572	La vieja verde: Estudios al natural	Manuel Fernández y González	es		
+77283	Storia della città di Roma nel medio evo, vol. 3/8: dal secolo V al XVI	Ferdinand Gregorovius	it		
+63810	La vuelta al mundo de un novelista; vol. 1/3	Vicente Blasco Ibáñez	es	t	
+72768	Bocetos al temple. Tipos trashumantes: Obras completas - Vol. VIII	José María de Pereda	es		4
+18723	Proyecto de traslacion de las fronteras de Buenos Aires al Rio Negro y Colorado	Sebastian Undiano y Gastelu	es	hz	
+18783	Diario del viaje al rio Bermejo	Francisco Morillo	es	ht	
+67917	La vuelta al mundo de un novelista; vol. 3/3	Vicente Blasco Ibáñez	es	t	
+39454	Ahead of the Show; Or, The Adventures of Al Allston, Advance Agent	Fred Thorpe		+a	
+78619	Storia della città di Roma nel medio evo, vol. 5/8: dal secolo V al XVI	Ferdinand Gregorovius	it		
+45906	Storia d'Italia dal 1789 al 1814, tomo VI	Carlo Botta	it	h	
+45902	Storia d'Italia dal 1789 al 1814, tomo II	Carlo Botta	it	hz	
+24966	Survival Tactics	Al Sevcik		+x	
+48682	I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele	Carlo Dossi	it	ju	
+73640	Il diario di un viandante: (Dal deserto al Mar Glaciale)	Antonio Beltramelli	it	t	8
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+61367	Another Earth	David Evans and Al Landau		+x	
+44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es		
+68201	Indian Legends from the land of Al-ay-ek-sa	Harriet Rossiter		+fv	3
+74341	Al polo australe in velocipede	Emilio Salgari	it	au	3
+35405	Ricordi di un garibaldino dal 1847-48 al 1900. vol. I	Augusto Elia	it	bh	
+73356	Too close to the forest	Bryce Walton and Al Reynolds		!x	
+29856	Al de Kinderliederen	J. P. Heije	nl	+co	
+61103	Kiel plaĉas al vi: komedio en kvin aktoj	William Shakespeare	eo	!d	
+58275	Granada, Poema Oriental, precedido de la Leyenda de al-Hamar, Tomo 2	José Zorrilla	es	ho	
+35716	Ricordi di un garibaldino dal 1847-48 al 1900. vol. II	Augusto Elia	it		
+76473	Storia della città di Roma nel medio evo, vol. 1/8: dal secolo V al XVI	Ferdinand Gregorovius	it	h	
+58415	Una sfida al Polo	Emilio Salgari	it	a	
+76831	Cap al tard: Poesies	Joan Alcover	ca	o	
+59687	Mar sanguigno (Offerta al nostro buon vecchio Dio)	Guido Milanesi	it		
+66378	Viaggio al Capo Nord	Giuseppe Acerbi	it	aht	
+24927	A Matter of Magnitude	Al Sevcik		xy	
+27428	La Francia dal primo impero al 1871. Volume 1	Heinrich von Treitschke	it	h	
+76635	Le relazioni politiche di Roma con l'Egitto dalle origini al 50 a. C.	Corrado Barbagallo	it	h	
+76957	Ja hi van al África: Pessa patriótica en un acte	J. A. Ferrer Fernández	ca	d	
+62394	Ascendo al Monto-Blanka en 1787	Horace Bénédict  de Saussure	eo	st	
+60657	Al fronte (maggio-ottobre 1915)	Luigi Barzini	it	hz	
+71295	Le lotte di classe in Francia dal 1848 al 1850	Karl Marx	it	h	
+58063	Voyage en Espagne d'un Ambassadeur Marocain (1690-1691)	Muhammad ibn Abd al-Wahhab Wazir al-Ghassani	fr	ht	
+78188	Storia della città di Roma nel medio evo, vol. 4/8: dal secolo V al XVI	Ferdinand Gregorovius	it		
+78397	La figlia d'un ghibellino, vol. 2/2: Romanzo storico risguardante Milano al cominciare del secolo XV	Giovanni Campiglio	it		
+78396	La figlia d'un ghibellino, vol. 1/2: Romanzo storico risguardante Milano al cominciare del secolo XV	Giovanni Campiglio	it		
 6322	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 1	Alexander von Humboldt and Aimé Bonpland		st	
 7014	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 2	Alexander von Humboldt and Aimé Bonpland		nst	
 7254	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 3	Alexander von Humboldt and Aimé Bonpland		nt	
@@ -269,8 +356,6 @@
 67681	Arthur Blane; or, The Hundred Cuirassiers	James Grant		ahl	
 53183	La maniere d'amolir les os, et de faire cuire toutes sortes de viandes en fort peu de temps, & à peu de frais.	Denis Papin	fr	ks	
 74861	Messieurs les ronds-de-cuir	Georges Courteline	fr	u	3
-68171	A visit to a farm house; or, An introduction to various subjects connected with rural economy.	S. W.		cs	
-34805	Betty's Battles: An Everyday Story	S. L. M.		+!	
 34101	A Bilateral Division of the Parietal Bone in a Chimpanzee; with a Special Reference to the Oblique Sutures in…	Aleš Hrdlička		s	
 31865	Λόγια της Πλώρης: Θαλασσινά Διηγήματα	Andreas Karkavitsas	el	ay	
 60024	Jingle in the Jungle	Aldo Giunta		+x	

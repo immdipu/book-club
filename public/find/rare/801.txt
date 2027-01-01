@@ -299,6 +299,8 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 77165	Walks and talks of an American farmer in England (Part 2 of 2): In the years 1850-51.	Frederick Law Olmsted			
 65480	A Sketch of Charles T. Walker, D.D., Pastor of Tabernacle Baptist Church, Augusta, Ga.	Silas Xavier Floyd		bhr	
 78678	Outline of a natural system of medical science: Forming the preliminary lectures to two courses: one on…	Alexander Walker			
+lets-read/9bd7d7dd-a5ac-4d2a-8e6e-bc764e566bbe	The Best Book	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9bd7d7dd-a5ac-4d2a-8e6e-bc764e566bbe/សៀវភៅដ៏ល្អបំផុត_eng_PORTRAIT_V12024.04.03T142034+0000.pdf	https://letsread-images.hamropatro.com/UD7T8HHF_ku89nZ8IaZcDIQj6_o=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/c56f4469-798a-4d19-a1cc-bc7a88980f59.jpg
+32321	The Book	Michael Shaara		+!x	
 42500	The Maine Woods	Henry David Thoreau		nt	
 26994	When Life Was Young: At the Old Farm in Maine	C. A. Stephens		b	
 43283	The Correspondence of Madame, Princess Palatine, Mother of the Regent; of Marie-Adélaïde de Savoie, Duchesse…	Madame de Maintenon and others		h	
@@ -459,8 +461,6 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 52938	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 2/3	Mateo Alemán			
 993	Malbone: An Oldport Romance	Thomas Wentworth Higginson		l	
 2418	Oldport Days	Thomas Wentworth Higginson			
-55461	The Book of the V.C.	A. L. Haydon		!hz	
-32321	The Book	Michael Shaara		+!x	
 42598	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 2	Plutarch	el	+bh	
 42454	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 1	Plutarch	el	+bh	
 42700	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 3	Plutarch	el	+bh	

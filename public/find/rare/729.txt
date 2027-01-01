@@ -226,6 +226,19 @@ lets-read/c395627a-97d8-4fc2-b9cb-c9945ca3b260	The Witch Who Coughed	Let’s Rea
 60424	A treatise on the art of making good wholesome bread of wheat, oats, rye, barley and other farinaceous grains	Friedrich Christian Accum		hks	
 75552	Wild oats	James Oppenheim		+	
 25686	The Iraq Study Group Report	Iraq Study Group		h	
+50673	The Mentor: American Mural Painters, vol. 2, Num 15, Serial No. 67, September 15, 1914	Arthur Hoeber		bj	
+43354	Blackwood's Edinburgh Magazine, Vol. 67, No. 416, June 1850				
+44332	Blackwood's Edinburgh Magazine, Volume 67, No. 411, January 1850			h	
+4191	Diary of Samuel Pepys — Volume 67: August 1668	Samuel Pepys		bh	
+4172	Diary of Samuel Pepys — Volume 49: January 1666-67	Samuel Pepys		bh	
+22625	Notes and Queries, Number 67, February 8, 1851			h	
+4174	Diary of Samuel Pepys — Volume 51: March 1666-67	Samuel Pepys		bh	
+48317	Blackwood's Edinburgh Magazine, Volume 67, Number 414, April, 1850			h	
+4173	Diary of Samuel Pepys — Volume 50: February 1666-67	Samuel Pepys		bh	
+13026	The Atlantic Monthly, Volume 11, No. 67, May, 1863				
+75498	Blackwood's Edinburgh Magazine, Vol. 67, No. 413, March, 1850			h	
+75515	Blackwood's Edinburgh Magazine, Vol. 67, No. 415, May, 1850			hi	
+8367	The Bible, Douay-Rheims, Book 67: 1 Peter			r	
 52379	Ames dormantes	Dora Melegari	fr	qr	
 9644	Littérature et Philosophie mêlées	Victor Hugo	fr	q	
 74331	The remains of the late Mrs. Richard Trench: being selections from her journals, letters, & other papers	Melesina Chenevix St. George Trench		b	

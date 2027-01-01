@@ -487,6 +487,24 @@ lets-read/e52e9b64-75fe-4415-9a0f-bf60e104212c	What Are You Waiting For?	Let’s
 27425	Major Frank	A. L. G. Bosboom-Toussaint			
 24425	Frits Millioen en zijne vrienden	A. L. G. Bosboom-Toussaint	nl		
 20794	Majoor Frans	A. L. G. Bosboom-Toussaint	nl		
+33636	Stand Up, Ye Dead	Norman Maclean		hr	
+26060	Complete Version of ye Three Blind Mice	John W. Ivimey		+c	
+45274	Ye book of Copperheads	Charles Godfrey Leland and H. P. Leland		hou	13
+46317	Ella Clinton; or, By Their Fruits Ye Shall Know Them	Martha Finley		+c	
+37745	Manners & Cvstoms of ye Englyshe	Richard Doyle		u	12
+70991	The book of The Cheese: Being traits and stories of "Ye Olde Cheshire Cheese"			h	2
+59230	Ye Magick Mirrour of Old Japan	Silvanus P. Thompson		fhv	
+69418	Impressions of Ukiyo-ye, the school of the Japanese colour-print artists	Dora Amsden		hj	3
+66212	List, Ye Landsmen! A Romance of Incident	William Clark Russell		a	
+7339	An Account of Sa-Go-Ye-Wat-Ha, or Red Jacket, and His People, 1750-1830	John Niles Hubbard		bh	
+70759	Ye antient wrecke—1626: Loss of the Sparrow-Hawk in 1626. Remarkable preservation and recent discovery of the…	Charles W. Livermore and Leander Crosby		h	
+62815	Ye Lyttle Salem Maide: A Story of Witchcraft	Pauline Bradford Mackie		h	
+59118	Ye Sundial Booke	T. Geoffrey W. Henslow		hjno	29
+32663	Ye of Little Faith	Rog Phillips		+!x	
+73649	Ye butcher, ye baker, ye candlestick-maker: Being sundry amusing and instructive verses for both old and…	Robert Seaver		cou	
+65613	Ye Olde Mint	Frank H. Stewart		h	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64735	"Bear ye one another's burdens." A Plain Sermon on the Lancashire Distress	James Galloway Cowan		hr	
 28077	Friends in Feathers and Fur, and Other Neighbors: For Young Folks	James Johonnot		+cn	3
 47764	Stories of Heroic Deeds for Boys and Girls	James Johonnot		cfhvy	2
 69242	Book of cats and dogs, and other friends, for little folks	James Johonnot		+cn	4

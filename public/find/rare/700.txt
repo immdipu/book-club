@@ -200,6 +200,21 @@ lets-read/46b7c908-e475-46a8-9206-8aaff7384d4f	Tuna and the Red Algae	Let’s Re
 58141	Fabiola eli katakombien kirkko	Nicholas Patrick Wiseman	fi	h	
 78541	The three wise men	Ernest Haycox			
 57318	The Scriptures able to make us wise unto salvation: or the Bible a sufficient creed	F. H. Berrick		r	
+27920	Ben Comee: A tale of Rogers's Rangers, 1758-59	M. J. Canavan		+ah	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+9946	The Atlantic Monthly, Volume 10, No. 59, September, 1862			hy	
+28532	Blackwood's Edinburgh Magazine, Volume 59, No. 363, January, 1846			ho	
+4804	The Rise of the Dutch Republic — Volume 04: 1555-59	John Lothrop Motley		hz	
+29858	Blackwoods Edinburgh Magazine, Volume 59, No. 365, March, 1846				
+4182	Diary of Samuel Pepys — Volume 59: November 1667	Samuel Pepys		bh	
+34026	Blackwood's Edinburgh Magazine, Volume 59, No. 368, June 1846			bh	
+29883	Blackwoods Edinburgh Magazine, Volume 59, No. 366, April, 1846			bh	
+29938	Blackwood's Edinburgh Magazine, Volume 59, No. 364, February 1846			ht	
+15427	Notes and Queries, Number 59, December 14, 1850			fhv	
+8359	The Bible, Douay-Rheims, Book 59: 1 Thessalonians			r	
+8059	The Bible, King James version, Book 59: James			+r	
+30388	Blackwood's Edinburgh Magazine, Volume 59, No. 367, May 1846			hy	
+16498	The Great Round World and What Is Going On In It, Vol. 1, No. 59, December 23, 1897			h	
 38	The Jargon File, Version 2.9.10, 01 Jul 1992			u	
 817	The Jargon File, Version 4.0.0, 24 Jul 1996				
 35492	Dictionary of the Chinook Jargon, or Indian Trade Language, of the North Pacific Coast			+	
@@ -249,6 +264,27 @@ lets-read/46b7c908-e475-46a8-9206-8aaff7384d4f	Tuna and the Red Algae	Let’s Re
 4727	John Lothrop Motley. a memoir — Volume 3	Oliver Wendell Holmes		bh	
 53591	Den Fallna: Berättelse	Wendela Randelin	sv		
 7399	The Poetical Works of Oliver Wendell Holmes — Volume 12	Oliver Wendell Holmes		o	
+26430	Essay on the Creative Imagination	Th. Ribot		p	
+67585	The Psychology of the Emotions	Th. Ribot		p	
+52283	Th. M. Dostojewsky: Eine biographische Studie	Nina Hoffmann	de	b	
+3971	Jacqueline — Complete	Th. Bentzon			
+7568	Widger's Quotes and Images from Jacqueline by Therese Bentzon	Th. Bentzon		!	
+27574	Le Téléphone, le Microphone et le Phonographe	Th. Du Moncel	fr	hs	
+75683	The telephone, the microphone & the phonograph	Th. Du Moncel		hs	14
+56317	Unsere Haustiere vom Standpunkte ihrer wilden Verwandten	Th. Zell	de	ns	10
+71033	La bibliothèque nationale: Son origine et ses accroissements jusqu'à nos jours	Th. Mortreuil	fr	h	
+70911	The evolution of general ideas	Th. Ribot		p	
+22481	Een Reis naar het Land van de Cacao en de Suiker	Th. Dufau	nl	hst	
+27849	Th' History o' Haworth Railway	Bill o'th' Hoylus End		hu	
+15986	Th' Barrel Organ	Edwin Waugh		+u	
+3969	Jacqueline — Volume 2	Th. Bentzon			
+3968	Jacqueline — Volume 1	Th. Bentzon			
+13869	In Roemenië	Th. Hebbelynck	nl	t	
+3970	Jacqueline — Volume 3	Th. Bentzon			
+55355	Leo Mechelinin elämä	Th. Rein	fi	b	
+75536	Vanhankansan tapoja ja taikoja: y.m. sivistyshistoriallisia pikkutietoja Keski-Hämeestä 1800-luvulta	A. Th. Böök	fi	bfhv	
+76968	Straußenpolitik: Neue Tierfabeln	Th. Zell	de	ns	
+72012	Mailta ja vesiltä	A. Th. Böök	fi	ay	
 39913	Expositor's Bible: The Book of Ecclesiastes	Samuel Cox		hqr	
 42523	Box and Cox: A Romance of Real Life in One Act.	John Maddison Morton		+du	
 6962	Military Reminiscences of the Civil War, Volume 2: November 1863-June 1865	Jacob D. Cox		bhz	

@@ -1,5 +1,5 @@
 import { FileUp, X } from 'lucide-react';
-import { type ReactNode, useEffect } from 'react';
+import { type ReactNode, useEffect, useLayoutEffect, useRef } from 'react';
 import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
 import { openFile, openFree, openSaved } from '../book/openBook.ts';
 import { removeFromShelf } from '../book/shelf.ts';
@@ -10,13 +10,12 @@ import { joinTable, startReading } from '../room/opening.ts';
 import { isOwner, ownerOf } from '../room/permissions.ts';
 import { useApp } from '../state.ts';
 import { Avatar, inkOf, Name } from '../ui/Profile.tsx';
-import { FoundBooks, SearchField } from './FindBooks.tsx';
+import { BrowseBooks, FoundBooks, SearchField } from './FindBooks.tsx';
 
 export function Home() {
   const people = useApp((state) => state.people);
   const ink = useApp((state) => state.ink);
   const canOpen = useApp(isOwner);
-  const isSearching = useApp((state) => state.bookQuery.trim() !== '') && canOpen;
   // Free4Talk says who this is a moment after the app has started.
   const isKnown = useApp((state) => state.me !== null) || !isInsideRoom;
 
@@ -28,11 +27,19 @@ export function Home() {
     return () => clearTimeout(timer);
   }, [isAlone]);
 
+  // The best results are at the top.
+  const page = useRef<HTMLElement>(null);
+  const query = useApp((state) => state.bookQuery);
+  const topic = useApp((state) => state.topic);
+  useLayoutEffect(() => {
+    if (page.current) page.current.scrollTop = 0;
+  }, [query, topic]);
+
   let className = 'home';
   if (!canOpen) className += ' guest';
-  if (isSearching) className += ' searching';
+  if (canOpen && topic !== null) className += ' searching';
   return (
-    <main className={className} style={{ ['--mine' as string]: inkOf(ink) }}>
+    <main ref={page} className={className} style={{ ['--mine' as string]: inkOf(ink) }}>
       <section className="home-start">
         <div className="home-top">
           <span className="wordmark">Book Club</span>
@@ -98,14 +105,17 @@ function Waiting() {
 }
 
 function Shelves() {
-  const isSearching = useApp((state) => state.bookQuery.trim() !== '');
+  const isSearching = useApp((state) => state.topic !== null);
+  const hasWords = useApp((state) => state.bookQuery.trim() !== '');
   const canKeepBooks = useApp((state) => state.canKeepBooks);
   // The free books would jump down under the finger when "Your books" appears above them.
   if (canKeepBooks === null) return null;
   return (
     <div className="shelves">
       <SearchField />
-      {isSearching ? <FoundBooks /> : <OwnAndFreeBooks />}
+      {isSearching && hasWords && <FoundBooks />}
+      {isSearching && !hasWords && <BrowseBooks />}
+      {!isSearching && <OwnAndFreeBooks />}
     </div>
   );
 }

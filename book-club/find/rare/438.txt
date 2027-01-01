@@ -105,6 +105,7 @@ lets-read/affad3dd-8661-4163-b8e0-90a5bd8d21e1	Iko's First Friend	Let’s Read		
 28322	Pioneer Surgery in Kentucky: A Sketch	David Wendel Yandell		bh	
 61861	Old London Street Cries and the Cries of To-day	Andrew White Tuer		h	2
 62531	Luxurious Bathing	Andrew White Tuer			
+35921	Louisville, Ky. after the Cyclone, March 27, 1890	E. Klauber		h	6
 23862	Merauke, en wat daaraan voorafging	Johannes François Snelleman	nl	h	
 72161	Aatetoverit: Sosiaalinen romaani	Max Kretzer	fi		
 74153	Familiensklaven: Roman	Max Kretzer	de	+	

@@ -379,6 +379,35 @@ lets-read/a501558d-e131-40e8-b422-41a3689dd138	The Fascinating Fibonaccis	Let’
 62889	Urpuja: Kokoelma runoja	Alpo Noponen	fi	o	
 78476	Pilan pippuria ja ivan suolaa: Kokoelma kompia	Larin-Kyösti	fi		
 58238	Sämtliche Werke 1-2: Rodion Raskolnikoff (Schuld und Sühne)	Fyodor Dostoyevsky	de	+!	
+52353	Um die Erde: Eine Reisebeschreibung	J. Hirschberg	de	t	
+31294	Ein Kampf um Rom: Historischer Roman. Erster Band	Felix Dahn	de	+h	
+47700	Schattenspiel um Goethe	Ludwig Sternaux	de	b	2
+31657	Um club da Má-Lingua	Fyodor Dostoyevsky	pt		
+70764	Parnaso portuguez moderno: precedido de um estudo da poesia moderna portugueza		pt	o	
+20757	Darwinismus und Sozialismus: Der Kampf um das Dasein und die Moderne Gesellschaft	Ludwig Büchner	de	hiq	
+32793	Historia de um beijo	Enrique Pérez Escrich	pt	l	
+23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	pt	o	
+27545	Maldita felicidade: comédia original em um acto	Alexandre da Costa	pt	du	
+17025	Sæfarinn (Ferðin kring um hnöttin neðansjávar)	Jules Verne	is	+ax	
+33090	Ein Kampf um Rom: Historischer Roman. Zweiter Band	Felix Dahn	de	+h	
+55419	Rund um Süd-Amerika: Reisebriefe	Oskar von Riesemann	de	t	
+66673	Meine Reise um die Welt. Zweite Abteilung	Mark Twain	de	tu	
+52478	Die Novellen um Claudia	Arnold Zweig	de	!	
+31906	Memorias de um pobre diabo	Bruno Seabra	pt	u	
+45644	Guirlanden um Die Urnen der Zukunft	A. K. Ruh	de	+x	
+63461	O Romance de um Homem Rico	Camilo Castelo Branco	pt		
+66437	Meine Reise um die Welt. Erste Abteilung	Mark Twain	de	tu	
+56367	Rund um den Kreuzturm: Roman aus den Dresdner Maitagen von 1849	Gustav Hildebrand	de	h	
+20495	Um meeting na parvonia: poemeto escripto num canto		pt	o	
+29342	Astucias de Namorada, e Um melodrama em Santo Thyrso	Manuel Pinheiro Chagas	pt	l	
+70121	A capital federal (impressões de um sertanejo)	Henrique Coelho Netto	pt		
+25313	Um conto portuguez: episodio da guerra civil: a Maria da Fonte	Miguel J. T. Mascarenhas	pt	h	
+31573	Um novo mundo	Guilherme Read Cabral	pt	ax	
+32792	Um contemporaneo do Infante D. Henrique	Alberto Pimentel	pt	bhz	
+32794	Necessidade de um Ministerio de Instrucção Publica	Antonio da Costa de Souza de Macedo	pt	h	
+29898	O Máo Rei e o Bom Subdito: Um Trecho da Historia Portugueza		pt	h	
+29039	Um brado contra as monterias de cerco aos Lobos na Provincia do Alemtejo	José Paulo de Mira	pt	hn	
+77887	Im Kampf um die Ideale, die Geschichte eines Suchenden: ein Gegenwartsroman	Georg Heinrich Bonne	de		
 47307	Nancy Dale, Army Nurse	Ruby Lorraine Radford		+!hz	
 38992	Black Tales for White Children	C. H. Stigand and Nancy Yulee Stigand		+fvy	3
 56894	Nancy Brandon's Mystery	Lilian Garis		+c	

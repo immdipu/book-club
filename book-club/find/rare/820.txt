@@ -108,6 +108,10 @@ lets-read/e62b0358-87bb-42d7-8d8b-484047330f92	Bora Helps His Dolphin Friends	Le
 17536	The Nursery, No. 169, January, 1881, Vol. XXIX			+coy	
 51319	Woodcraft Boys at Sunset Island	Lillian Elizabeth Roy and May Folwell Hoisington		+ac	
 47725	Minnesota, the North Star State	William Watts Folwell		h	
+25674	USAF Fact Sheet 95-03	United States. Air Force		hz	
+74940	"95% perfect": The older residences at Nantucket	Everett Uberto Crosby		!hj	20
+32546	The Atlantic Monthly, Volume 16, No. 95, September 1865				
+38386	Notes and Queries, Vol. IV, Number 95, August 23, 1851				
 47251	Schöpfungen der Ingenieurtechnik der Neuzeit	Max Geitel	de		3
 39694	Bijou	Gyp	fr	+l	
 36199	Bijou	Gyp		+l	

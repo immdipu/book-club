@@ -52,6 +52,7 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 67205	Mahatma Gandhi	Romain Rolland	fr	b	
 60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
 73215	Mahatma Gandhi	Romain Rolland	fi	bh	
+22275	VC — A Chronicle of Castle Barfield and of the Crimea	David Christie Murray		h	
 1895	Armadale	Wilkie Collins		e	
 56777	The Evolution of Naval Armament	Frederick Leslie Robertson		hz	2
 26655	Tristán o el pesimismo	Armando Palacio Valdés	es		
@@ -212,6 +213,12 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 35056	Olli Oivallinen eli "Hyvä kaikkiin kelpaa"	Emanuel Törmälä	fi	a	
 53726	Cædwalla; or, The Saxons in the Isle of Wight: A Tale	Frank Cowper		ah	
 42302	Digters uit Suid-Afrika	Jan F. E. Celliers and others	af	+!o	
+4823	The Rise of the Dutch Republic — Complete (1566-74)	John Lothrop Motley		hz	
+15913	The Atlantic Monthly, Volume 12, No. 74, December, 1863				
+23282	Notes and Queries, Number 74, March 29, 1851				
+76973	Blackwood's Edinburgh Magazine, Vol. 74, No. 454, August, 1853				
+76979	Blackwood's Edinburgh Magazine, Vol. 74, No. 455, September, 1853				
+4822	The Rise of the Dutch Republic — Volume 21: 1573-74	John Lothrop Motley		hz	
 73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
 43726	The Days of Auld Lang Syne	Ian Maclaren		+u	
 7019	For Auld Lang Syne: A Book of Friendship				

@@ -573,6 +573,7 @@ lets-read/e8086c85-633d-4371-bb25-16c4988e916e	The Healer	Let’s Read		+A		http
 17945	Mark Twain: Tri Noveloj	Mark Twain	eo	!uy	
 51270	Novelleja ja Kertomuksia II	Bjørnstjerne Bjørnson and others	fi	y	
 13564	Ensimmäiset novellit	Juhani Aho	fi	y	
+63498	Das Buch der Novellen. Erster Band	Peter Rosegger	de	+y	
 65463	The End: How the Great War Was Stopped. A Novelistic Vagary	L. P. Gratacap		h	
 38792	For the Major: A Novelette	Constance Fenimore Woolson			
 74597	Novelle	Giovanni Visconti Venosta	it		

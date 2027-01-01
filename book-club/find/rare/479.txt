@@ -88,3 +88,4 @@
 48500	Sir Wilfrid Laurier	Peter McArthur		bh	
 7261	The Siksha-Patri of the Svami-Narayana Sect			r	
 38135	Etain the Beloved, and Other Poems	James Henry Cousins		fov	
+60670	Work of the Colored Law and Order League, Baltimore, Md.	James H. N. Waring		h	

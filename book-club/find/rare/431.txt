@@ -223,3 +223,6 @@ lets-read/ba0d61b9-6674-4f59-8321-01292b970da6	Insects in My Village	Let’s Rea
 58946	The Girl's Own Paper, Vol. XX. No. 1008, April 22, 1899			ah	
 32899	The Cosmic Deflector	Stanton A. Coblentz		!x	
 29590	Uit Sowjet-Rusland: Beelden en beschouwingen	Henriette Roland Holst-Van der Schalk	nl	ht	
+77713	Kansojen historia 3: Kansojen elämä ja sivistys : Vanha aika 3 : Kreikkalaiset vuodesta 404 e.Kr.; Roomalaiset…	Carl Gustaf Grimberg	fi		
+58116	Felicitas: Historiallinen romaani kansainvaelluksen ajoilta (v. 476 j.Kr.)	Felix Dahn	fi	hl	
+77778	Kansojen historia 4: Kansojen elämä ja sivistys : Vanha aika 4 : Roomalaiset vuodesta 133 e.Kr. vuoteen 180…	Carl Gustaf Grimberg	fi		

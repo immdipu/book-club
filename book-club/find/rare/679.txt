@@ -63,6 +63,10 @@
 55012	Dred: A Tale of the Great Dismal Swamp	Harriet Beecher Stowe		h	
 20186	The Dismal Swamp and Lake Drummond, Early recollections	Robert Arnold		bht	
 57059	A Dominie Dismissed	Alexander Sutherland Neill		+!	
+7545	Quotes and Images From the Works of Oliver Wendell Holmes, Sr.	Oliver Wendell Holmes		!o	
+18798	Memoria dirigida al Sr. Marquez de Loreto, Virey y Capitan General de las Provincias del Rio de La Plata	Francisco de Viedma	es	h	
+18628	Oração funebre recitada nas exequias do Illm.^o e Exm.^o Sr. Pedro Alexandrino da Cunha	António Augusto Teixeira de Vasconcelos	pt	bh	
+30856	Bom senso e bom gosto : resposta à carta que o sr. Antero de Quental dirigiu ao sr. Antonio Feliciano de…	Manuel Rousaddo	pt		
 52473	Recollections of a Military Life	John Adye		bhz	
 73283	The bombardier, and pocket gunner	Ralph Willett Adye		hz	
 7021	Indian Frontier Policy; an historical sketch	John Adye		hz	

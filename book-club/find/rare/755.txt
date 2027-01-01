@@ -212,6 +212,13 @@ lets-read/ff2a5ce4-dbe7-43f1-878c-d5de579f3f3c	The Dry Season Concert	Let’s Re
 23032	Punch, or the London Charivari, Vol. 146, April 8, 1914			u	4
 24453	Punch, or the London Charivari, Vol. 146, June 17, 1914			u	
 25676	Punch, or the London Charivari, Vol. 146, June 3, 1914			u	4
+50970	An Account of the Escape of Six Federal Soldiers from Prison at Danville, Va.	W. H. Newlin		abhz	
+36902	A History of the Boundaries of Arlington County, Virginia	Va. County Manager Arlington Co.		h	
+49881	Reminiscencies of a Confederate soldier of Co. C, 2nd Va. Cavalry	Rufus H. Peck		+bhz	
+21413	Où va le monde?: Considérations philosophiques sur l'organisation sociale de demain	Walther Rathenau	fr	hq	
+73562	Comme va le ruisseau	Camille Lemonnier	fr		10
+69814	Campaign and battle of Lynchburg, Va.	Charles Minor Blackford		hz	
+5138	Le Monde comme il va, vision de Babouc	Voltaire	fr	q	
 51323	La vita Italiana nel Risorgimento (1815-1831), parte 1		it	h	
 51528	La vita Italiana nel Risorgimento (1849-1861), parte 3		it	h	
 51462	La vita Italiana nel Risorgimento (1846-1849), parte 1		it	h	
@@ -257,6 +264,12 @@ lets-read/ff2a5ce4-dbe7-43f1-878c-d5de579f3f3c	The Dry Season Concert	Let’s Re
 64259	Pekka Sallinen: Kertomus 1808-9 v. sodasta	Kustavi Nordlund	fi	ah	
 61748	Karjalan kankahilta I	Kustaa Juuti	fi		
 60714	Pappiparka	Kustaa Juuti	fi		
+4197	Diary of Samuel Pepys — Volume 72: February/March 1668-69	Samuel Pepys		bh	
+15838	The Atlantic Monthly, Volume 12, No. 72, October, 1863				
+23212	Notes and Queries, Number 72, March 15, 1851			fhv	
+72949	Blackwood's Edinburgh magazine, Vol. 72, No. 442, August, 1852				
+4818	The Rise of the Dutch Republic — Volume 17: 1570-72	John Lothrop Motley		hz	
+8372	The Bible, Douay-Rheims, Book 72: Jude			r	
 73435	The Fighting Scrub	Ralph Henry Barbour		+ch	
 33844	The Cocoanut: With reference to its products and cultivation in the Philippines	William Scrugham Lyon		s	
 33921	Cacao Culture in the Philippines	William Scrugham Lyon		s	

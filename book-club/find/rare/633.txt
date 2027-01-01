@@ -135,6 +135,33 @@ lets-read/fece58a4-77f6-464b-b5b6-22f96605d899	I Have No Mouth Today	Let’s Rea
 26821	La petite comtesse	Octave Feuillet	fr	l	
 63691	Sibylla	Octave Feuillet	fi		
 78398	Sébastien Roch: roman de mœurs	Octave Mirbeau	fr		25
+47927	The Philippine Islands, 1493-1898—Volume 34 of 55, 1519-1522; 1280-1605	Antonio Pigafetta		h	
+55008	The American Missionary, Volume 34, No. 11, November 1880			hr	
+55384	The American Missionary — Volume 34, No. 3, March, 1880			hr	
+54689	The American Missionary — Volume 34, No. 06, June, 1880			hr	
+55433	The American Missionary — Volume 34, No. 8, August, 1880			hr	
+5937	The History of Don Quixote, Volume 2, Part 34	Miguel de Cervantes Saavedra			
+54636	The American Missionary — Volume 34, No. 02, February, 1880			hr	
+55016	The American Missionary, Volume 34, No. 12, December 1880			hr	
+55094	The American Missionary — Volume 34, No. 1, January, 1880			hr	
+55069	The American Missionary — Volume 34, No. 10, October, 1880			hr	
+55224	The American Missionary — Volume 34, No. 7, July, 1880			hr	
+54850	The American Missionary — Volume 34, No. 09, September, 1880			hr	
+4155	Diary of Samuel Pepys — Volume 34: March/April 1664-65	Samuel Pepys		+bh	
+11061	The Atlantic Monthly, Volume 06, No. 34, August, 1860				
+54688	The American Missionary — Volume 34, No. 04, April, 1880			hr	
+49876	The Mentor: Game Birds of America, Vol. 1, Num. 34, Serial No. 34	Edward Howe Forbush		hn	
+14147	Dew Drops, Vol. 37, No. 34, August 23, 1914			+coy	
+22127	Notes and Queries, Number 34, June 22, 1850			fhv	
+63219	The Missouri Archaeologist, Volume 34, No. 1 and 2, December 1972			!	4
+15827	The Great Round World and What Is Going On In It, Vol. 1, No. 34, July 1, 1897			ch	
+10106	Punchinello, Volume 2, No. 34, November 19, 1870			u	
+54839	The Irish Penny Journal, Vol. 1 No. 34, February 20, 1841			fhjnv	
+8034	The Bible, King James version, Book 34: Nahum			+hr	
+66127	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 34, Vol. I, August 23, 1884				
+60781	Catalogue of Standard Recitations, Numbers 19-34	M.J. Ivers & Co.		+do	
+8334	The Bible, Douay-Rheims, Book 34: Joel			+r	
+77196	The penny magazine of the Society for the Diffusion of Useful Knowledge, issue 34, October 13, 1832				5
 137	Sara Crewe; Or, What Happened at Miss Minchin's Boarding School	Frances Hodgson Burnett		+c	
 24772	Sara Crewe; Or, What Happened at Miss Minchin's	Frances Hodgson Burnett		+c	3
 13694	Mince Pie	Christopher Morley		!u	

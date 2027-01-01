@@ -78,6 +78,14 @@
 26013	Northern Nut Growers Association Report of the Proceedings at the 41st Annual Meeting			n	
 74533	The triumph of the nut, and other parodies	Christopher Ward		+	
 23588	A Filbert Is a Nut	Rick Raphael		!uxy	
+50155	Cathay	Ezra Pound and Bai Li		!o	
+55564	Lustra of Ezra Pound	Ezra Pound and Bai Li		!o	
+65880	Las cien mejores poesías (lí­ricas) de la lengua castellana		es	o	
+43274	The Poet Li Po, A.D. 701-762	Arthur Waley and Bai Li		!bo	
+38946	Bib-li-op-e-gis-tic (Pertaining to the art of binding books.—Dibdin)	Trow's Printing and Bookbinding Company		hj	
+40314	Yester und Li: Die Geschichte einer Sehnsucht	Bernhard Kellermann	de	+	
+77385	Il Pentamerone del cavalier Giovan Battista Basile overo, Lo cunto de li cunte v. 1/2: Trattenemiento de li…	Giambattista Basile	it	f	
+77386	Il Pentamerone del cavalier Giovan Battista Basile overo, Lo cunto de li cunte v. 2/2: Trattenemiento de li…	Giambattista Basile	it	f	
 54774	Fortunes and dreams: A practical manual of fortune telling, divination and the interpretation of dreams, signs…	Astra Cielo		!r	
 77597	Signs, omens and superstitions	Astra Cielo		!	
 47062	La fille du ciel: Drame Chinois	Judith Gautier and Pierre Loti	fr	+dh	
@@ -117,7 +125,6 @@
 4006	Yesterdays	Ella Wheeler Wilcox		+o	
 55239	Italian Yesterdays, vol. 2	Hugh Fraser		hr	
 50905	Yesterday House	Fritz Leiber		+!x	
-40314	Yester und Li: Die Geschichte einer Sehnsucht	Bernhard Kellermann	de	+	
 6105	Their Yesterdays	Harold Bell Wright		lq	
 55240	More Italian Yesterdays	Hugh Fraser		h	
 53357	The Day Before Yesterday	Richard Middleton		coy	

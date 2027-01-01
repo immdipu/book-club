@@ -109,6 +109,92 @@
 29591	Getting to know Spain	Dee Day		ch	
 22902	The Liberty Boys Running the Blockade; or, Getting Out of New York	Harry Moore		+ah	
 77799	The mission-box: or, Doing good and getting good	Lucy Ellen Guernsey			
+24925	Amar es vencer	Pauline Caro	es		
+7512	Heidi kann brauchen, was es gelernt hat	Johanna Spyri	de	c	
+43603	Népmesék Heves- és Jász-Nagykun-Szolnok-megyéből; Magyar népköltési gyüjtemény 9. kötet	János Berze Nagy	hu	fv	
+47073	Elegyes gyüjtések Magyarország és Erdély különböző részeiből;		hu	fov	
+39649	Népdalok és mondák (3. kötet); Magyar népköltési gyüjtemény	János Erdélyi	hu	fov	
+39931	Népdalok és mondák (1. kötet); Magyar népköltési gyüjtemény	János Erdélyi	hu	fov	
+45246	Gróf Gvadányi József és Fazekas Mihály (Magyar remekirók 6. kötet)	József Gvadányi and Mihály Fazekas	hu	bho	
+42325	Régi magyar vitézi énekek és elegyes dalok (1. kötet)	Kálmán Thaly	hu	ho	
+42465	Vidéki hirek, és más elbeszélések	Zsigmond Móricz	hu	y	
+46089	Mesék és regék	Mór Jókai	hu	fv	
+7041	Wie es Euch gefällt	William Shakespeare	de	+d	
+69391	Utazás a Holdba kilenczvenhét óra és husz percz alatt	Jules Verne	hu	ax	12
+40801	Giroflé és Girofla: Regény (2. kötet)	Zoltán Ambrus	hu		
+72478	Múlt és jövő: (Gondolatok a világháborúról, békéről s a népek és a kultura sorsáról)	Gustave Le Bon	hu	hpz	
+42326	Régi magyar vitézi énekek és elegyes dalok (2. kötet)	Kálmán Thaly	hu	ho	
+67895	Es mi hombre: Tragedia grotesca en tres actos	Carlos Arniches y Barrera	es	d	
+34207	The Joy of Living (Es lebe das Leben): A Play in Five Acts	Hermann Sudermann		+d	
+55453	A vénülés elhárítása és az élet meghosszabbítása	Arnold Lorand	hu		
+58713	México tal cual es	Carlo de Fornaro	es	h	
+75960	Állatok, emberek és istenek =: Beasts, men and gods	Ferdynand Antoni Ossendowski	hu	aht	
+73726	A püspök lelke: Regény nagyon kevés szerelemmel, a lelkiismeretről és vallásról és az életnek igazi…	H. G. Wells	hu	r	
+75135	Az aruvimi erdő titka és egyéb szatirák	Ferenc Molnár	hu	uy	
+41587	Testamentum és Hat levél	Elek Benedek	hu		
+40627	Apró regények és esetek	György Szemere	hu		
+75236	Magdolna és egyéb elbeszélések	Ferenc Molnár	hu	y	
+67952	Kant-breviarium: Kant világnézete és életfelfogása	Immanuel Kant	hu	q	
+68945	Pesti album: Krúdy Gyula feljegyzései és elbeszélései	Gyula Krúdy	hu	y	
+76175	"... és a felelősségtől való rettegés": "A kontárság kultuszának" folytatása	Émile Faguet	hu		
+75311	Petúr meg a dinnye és más 30 humor	Andor Gábor	hu	uy	
+68227	A szultána árnyéka és egyéb elbeszélések	Gyula Pekár	hu	y	
+76283	A marxizmus társadalomelmélete: Elméleti kritika és történelmi tanulságok	László Ottlik	hu	iq	
+73764	A szerelem és Lewisham úr	H. G. Wells	hu	l	
+72649	A gondolkodók és egyéb elbeszélések	Margit Kaffka	hu	y	
+66578	Vándorlásaim és élményeim Persiában	Ármin Vámbéry	hu	t	3
+72623	A négy György: Kor-rajzi képek az angol udvari és városi életből	William Makepeace Thackeray	hu	h	
+68183	A világegyetem élete és megismerésének története a legrégibb időtől napjainkig	Svante Arrhenius	hu	hs	
+78932	Meer: Die weite See, das Ziel deutscher Sehnsucht, wie es lockt und schreckt		de		4
+66646	Es Percipi	Stephen Marlowe		+!x	
+30232	Giroflé és Girofla: Regény (1. kötet)	Zoltán Ambrus	hu		
+66561	Megtörténtek és megtörténhetők (2. kötet)	Gusztáv Lauka	hu	y	
+62945	A két ördög vára és egyéb elbeszélések	Károly Eötvös	hu	h	
+73823	Liliom: Egy csirkefogó élete és halála	Ferenc Molnár	hu	+d	
+64328	Glória és más novellák	Lajos Biró	hu	y	
+34788	Jocus és Momus	Mór Jókai	hu	u	
+62862	Törpék és óriások	Zoltán Ambrus	hu		
+70560	Wie es Licht geworden!: Roman	Marie Louise von Suttner	de	+	
+64872	Magyar írók: Irodalmi arcképek és tollrajzok	Aladár Schöpflin	hu		
+62938	A ki örökké bujdosott és egyéb elbeszélések	Károly Eötvös	hu	y	
+75088	Eros és az evangéliumok: Egy csavargó följegyzéseiből	Waldemar Bonsels	hu		
+62099	A bűvös erszény és egyéb elbeszélések	Gyula Krúdy	hu	y	
+66757	Beszélgetés a házasságról és egyéb elbeszélések	Géza Lampérth	hu	y	
+77577	Andor és András: Budapesti történet	Ferenc Herczeg	hu		3
+66179	Kenyér és bor: új versek	Dezső Kosztolányi	hu	o	
+66589	Az élet értelme és értéke	Rudolf Eucken	hu	q	
+66789	Magyar regék, mondák és népmesék	János Nepomuk Jozsef Mailáth	hu	fov	
+65672	Förgeteg János mint közerő és más elbeszélések	István Tömörkény	hu	uy	
+66560	Megtörténtek és megtörténhetők (1. kötet)	Gusztáv Lauka	hu	a	
+62851	Elbeszélések és tárcák	Viktor Rákosi	hu	y	
+67272	Bernát Gáspár adomái, élczei, apró freskóképei és gazsiádái	Gáspár Bernát	hu	u	
+20169	A bihari remete, és egyéb történetek	Aurél Kárpáti	hu	!y	
+56874	Föld felett és viz alatt; A véres kenyér; A szegénység utja	Mór Jókai	hu	ah	
+66624	Tükör darabok az önismeret és emberismeret világából	Ede Tassy	hu	q	
+64639	Régi és uj világ: Elbeszélések	Zoltán Ambrus	hu	hy	
+56723	Eppur si muove – És mégis mozog a föld (1. rész)	Mór Jókai	hu	h	
+65905	Olvasás közben (Uj folyam): Ujságcikkek 1913 és 1921 közzül	Ignotus	hu	h	
+64356	Deák Ferencz és családja (1. kötet)	Károly Eötvös	hu	bh	
+68877	A tóparti gyilkosság és egyéb elbeszélések	Zoltán Ambrus	hu	cy	
+64357	Deák Ferencz és családja (2. kötet)	Károly Eötvös	hu	bh	
+70027	Az óriás és egyéb elbeszélések	Ferenc Molnár	hu	y	
+56724	Eppur si muove – És mégis mozog a föld (2. rész)	Mór Jókai	hu		
+63611	Olvasás közben: Jegyzetek és megjegyzések	Ignotus	hu	q	
+75124	Az első fecske, és egyéb elbeszélések	Ferenc Herczeg	hu	y	
+65607	Berzsenyi báró és családja: Tollrajzok a mai Budapestről	Zoltán Ambrus	hu		
+77654	Szegedi parasztok és egyéb urak	István Tömörkény	hu		
+64932	Nagy Balogh János élete és művészete (1874-1919)	Artúr Elek	hu	bj	7
+64431	Vizenjárók és kétkézi munkások	István Tömörkény	hu		
+62262	Marie és más asszonyok	Lajos Biró	hu		
+65470	A vizözön és egyéb elbeszélések	Lajos Biró	hu	y	
+70519	A csókok éjszakája és egyéb elbeszélések	Ferenc Molnár	hu	y	
+64980	Nagyokról és kicsinyekről	Károly Eötvös	hu	bh	
+77615	Fenn és lenn: regény	Ferenc Herczeg	hu		5
+64479	Szilágyi és Káldy	Károly Eötvös	hu	bh	
+62427	A ciklámen és más novellák	Lajos Biró	hu	y	
+62596	Román népdalok és balladák	Gergely Moldován	hu	fov	
+78387	Mimózák és krizántémok: Nipponföldi mesevilág	Ignácz Kúnos	hu	f	4
+66826	A szellemi erők gyüjtése és pazarlása	Elek Szitnyai	hu	p	
 26133	Trial of Duncan Terig, alias Clerk, and Alexander Bane Macdonald	Walter Scott		h	
 10999	Tales of Bengal	S. B. Banerjea		y	
 78542	Precious bane	Mary Webb			

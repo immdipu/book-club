@@ -393,6 +393,7 @@ lets-read/02203861-c94d-4079-96a6-62bf46463800	Dancing to the Beat	Let’s Read	
 64579	Idoj de Orfeo	H. J. Bulthuis	eo		
 38499	L'Illustration, No. 0028, 9 Septembre 1843		fr	h	
 73818	Lord Lister No. 0028: De koning van de club	Kurt Matull and Theo von Blankensee	nl	e	
+14042	Een vliegreisje in het Land der Rijzende Zon	T. Tj. de Boer	nl	t	
 33822	Geschiedenis van het tijdperk van 25-jarigen vrede: 1849-1874	P. J. Andriessen	nl	h	2
 61585	Gli Uomini Rossi: Romanzo	Antonio Beltramelli	it		
 61192	A janicsárok végnapjai; A fehér rózsa	Mór Jókai	hu	h	

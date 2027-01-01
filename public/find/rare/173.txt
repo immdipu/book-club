@@ -83,6 +83,16 @@ lets-read/3801fa35-aa3f-483e-8929-8c1837b31e36	Night on Signal Hill	Let’s Read
 77348	The sign of the cross: or, Edah Champlin	Lucy Ellen Guernsey			
 76763	Lasiseinä: Romaani	Signe Stenbäck-Lönnberg	fi	!	
 77339	Rajan lapset: Kertomus	Signe Stenbäck-Lönnberg	fi	!	
+67739	The Evolution of Marriage and of the Family	Ch. Letourneau		s	
+8443	The Mysteries of Montreal: Being Recollections of a Female Physician	Ch. Führer		b	
+39600	Ελληνική Εποποιία, Ο Εωσφόρος: [Ιωάννης Τσιμισκής]	Ch. Papantoniou	el	+h	
+18491	Lettre relative à l'organisation des postes et relais	Ch. Dugas	fr	h	
+14113	Les fantômes, étude cruelle	Ch. Flor O'Squarr	fr		
+69384	Omwandelingen door een gedeelte van Spanje	Ch. Davillier	nl	ht	2
+59753	Moralens utveckling	Ellen Key and Ch. Letourneau	sv	hq	
+78251	(CHCl=CH)3As (Levisite); oder, Der einzig gerechte Krieg: Roman	Johannes Robert Becher	de	!	
+35476	La Nation canadienne	Ch. Gailly de Taurines	fr	h	
+23830	Le duel au balai	Ch. Wilhelm	fr	uy	
 69948	Diccionario Español-Bisaya: Segunda edición	Juan Félix de la Encarnación	es		
 27326	Diccionario Bagobo-Español	Mateo Gisbert	es		
 34718	Diccionario de João Fernandes	Francisco Gomes de Amorim	pt	u	

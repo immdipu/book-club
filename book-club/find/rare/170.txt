@@ -311,6 +311,12 @@ lets-read/6a87ea07-765f-4afd-a8ca-e7a060404c48	Muna and Milan's Game	Let’s Rea
 67695	Buds and Blossoms; or, Stories for Real Children	Lady		cy	
 49896	Die Sandwich-Inseln, oder das Inselreich von Hawaii.	Reinhold Anrep-Elmpt	de	ht	
 15280	Lulu, Alice and Jimmie Wibblewobble	Howard Roger Garis		+!acu	3
+69626	Ce qu'il faut lire dans sa vie	Henri Mazel	fr		
+22192	Ce que vaut une femme: Traité d'éducation morale et pratique des jeunes filles	Éline Roch	fr		
+35223	Quelques créatures de ce temps	Edmond de Goncourt and Jules de Goncourt	fr	+y	
+14399	Ce que disait la flamme	Hector Bernier	fr	+	
+31475	Observations critiques sur l'archélogie dite préhistorique, spécialement en ce qui concerne la race celtique…	Félix Marie Louis Jean Robiou de La Tréhonnais	fr	h	
+77062	La vérité sur le prétendu Silphion de la Cyrénaïque: ("Silphium cyrenaicum", du Dr Laval): ce qu'il est, ce…	F. Hérincq	fr	s	
 7569	Widger's Quotes and Images from Gerfaut by Charles de Bernard	Charles de Bernard		!	
 3985	Gerfaut — Complete	Charles de Bernard		l	
 59151	Gerfaut	Charles de Bernard	fr		5

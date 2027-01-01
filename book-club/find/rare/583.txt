@@ -282,6 +282,8 @@ lets-read/8e0aac1c-46b6-4b99-8b41-805df447b42a	Rubel the Sand Fox	Let’s Read		
 29474	Lebensbeschreibung des k. k. Kapellmeisters Wolfgang Amadeus Mozart	Franz Xaver Niemetschek	de	bhj	
 35868	Bulalakaw ng Pag-asa	Ismael A. Amado	tl	h	
 22969	Exposição Amadeo de Souza Cardoso - Liga Naval de Lisboa	José de Almada Negreiros	pt	!j	
+43274	The Poet Li Po, A.D. 701-762	Arthur Waley and Bai Li		!bo	
+11991	Po-No-Kah: An Indian Tale of Long Ago	Mary Mapes Dodge		ach	
 13254	The Dollar Hen	Milo Hastings		!s	
 56934	The Venus of Milo: an archeological study of the goddess of womanhood	Paul Carus		hj	12
 9862	City of Endless Night	Milo Hastings		!x	

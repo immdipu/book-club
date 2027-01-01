@@ -1,3 +1,32 @@
+lets-read/c16c0d76-7c03-4f06-a31c-1b82904869fb	The Ok Om Bok Festival	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/c16c0d76-7c03-4f06-a31c-1b82904869fb/The-Ok-Om-Bok-Festival_eng_PORTRAIT_V12024.04.03T145512+0000.pdf	https://letsread-images.hamropatro.com/zDa0C6iUktssCCkKpGF8EdBG9yw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9c6fd704-085e-4fa6-8af3-ff56ef576026.jpg
+26479	I Utvecklingstid: En berättelse om flickor	Toini Topelius	sv	c	
+22686	Een strijd om de schatten van Alva: of De watergeuzen in 1572	H. Bertrand and Archibald Clavering Gunter	nl	ah	
+28473	Boken om lille-bror: Ett äktenskaps roman	Gustaf af Geijerstam	sv		
+33764	De Reis om de Wereld	Charles Darwin	nl	bst	
+11318	De reis om de wereld in tachtig dagen	Jules Verne	nl	a	4
+53146	Jorden och solsystemet: Några blad ur historien om vetenskapens strider	Karl Bohlin	sv	hs	
+52291	Om medeltidens skådespel	Gustaf Edvard Ingelius	sv	dh	
+19832	In en om Java's Paradijs	A. Koorevaar	nl	t	
+69586	Om: The secret of Ahbor Valley	Talbot Mundy		+a	
+52758	Om Tanke- och Yttrandefrihet	John Stuart Mill	sv	q	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+51825	Folksångerna om Robin Hood: Akademisk afhandling	Carl Gustaf Estlander	sv	fhv	
+53114	Om mordet på Karl XII: Historisk och juridisk undersökning	Olaf Johan Hultgren	sv	hz	
+41786	Maria: En Bog om Kærlighed	Peter Nansen	da	+l	
+34213	Kort og sandfærdig Beretning om den vidtudraabte Besættelse udi Thisted	Árni Magnússon	da	h	
+73656	Muntra minnen från mellersta Tavastland: Små berättelser om ångbåtar, jakt och fiske	Hermann Kauffmann	sv	hy	
+24448	Om en door den Peloponnesus	B. de Jandin	nl	t	3
+15731	Allvarsord om allting och ingenting	Waldemar Bülow	sv	u	
+65575	Söder om landsvägen: I prästkaret genom Vemmenhögs härad	Emma Bendz	sv	b	
+67653	Om het recht der liefde	Abraham Anthony Fokker	nl	+	
+18017	Om viljans frihet: Ett föredrag	Frans von Schéele	sv	pq	
+23891	En roman om förste konsuln	Mathilda Malling	sv	h	
+34272	Beretning om Folke-Høiskolen i Rødding	Christian Flor	da	h	
+28539	Om Lars Johansson (Lucidor den olycklige)	Josef Linck	sv	bh	
+67244	Lord Lister No. 0009: Om goud en liefde	Kurt Matull and Theo von Blankensee	nl	el	
+15761	Om utvandringen, dess betydelse och orsaker	Knut Wicksell	sv	hi	
+35886	Det stille Vand: En Fortælling om Ungdom	Albert Theodor Gnudtzmann	da	+	
+60352	Om det nord-tschudiska språket	Elias Lönnrot	sv		
 55620	Histories of two hundred and fifty-one divisions of the German army which participated in the war (1914-1918)	United States. War Department. General Staff		hz	
 73403	The dissolution of the monasteries: As illustrated by the suppression of the religious houses of Staffordshire	Francis Aidan Hibbert		h	
 11535	Views A-foot; Or, Europe Seen with Knapsack and Staff	Bayard Taylor		t	
@@ -134,7 +163,6 @@
 24417	The Forest King	Hervey Keyes		ahl	
 9748	The Old Gray Homestead	Frances Parkinson Keyes		!l	
 27249	Ungdomsdrömmar: historisk berättelse	Zacharias Topelius	sv	h	
-35886	Det stille Vand: En Fortælling om Ungdom	Albert Theodor Gnudtzmann	da	+	
 53752	Sissipäällikkö: Kohtauksia ranskalais-saksalaisesta sodasta	Henryk Sienkiewicz	fi	!ah	
 70460	Docas: The Indian boy of Santa Clara	Genevra Sisson Snedden		+c	3
 57727	Arkansasin sissit: Seikkailuromaani suurilta ruoholakeuksilta	Gustave Aimard	fi	a	

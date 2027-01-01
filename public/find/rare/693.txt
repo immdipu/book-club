@@ -195,6 +195,8 @@ lets-read/f4b6016d-74fb-4a2a-be8d-9d40d4c6dc43	The Royal Toothache	Let’s Read	
 77327	The work of the War Refugees Committee: An address given by Lady Lugard to the Royal Society of Arts, March…	Flora L. Shaw			
 57226	The Organisation of the Royal Naval Artillery Volunteers Explained	Thomas Brassey Brassey		hz	
 78797	The North Atlantic telegraph via the Færöe Isles, Iceland, and Greenland: Proceedings of the Royal…	Royal Geographical Society			
+lets-read/49285339-e454-4f58-a257-c15eabeb15f5	Thu Ta Stays Home	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/49285339-e454-4f58-a257-c15eabeb15f5/သုတလေးအိမ်မှာနေမယ်_eng_PORTRAIT_V12024.04.03T122343+0000.pdf	https://letsread-images.hamropatro.com/1mEqqPImrl1LqXIz92hY5R8r_1E=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9ee01435-4fe2-4f74-b760-8447f2d2e56b.jpg
+72068	Kapinallinen Lo Ta: Koomillinen kiinalainen seikkailuromaani	Nai'an Shi	fi	au	
 663	The Gutenberg Webster's Unabridged Dictionary: Section F, G and H	Project Gutenberg and Noah Webster			
 46661	North Dakota: A Guide to the Northern Prairie State	Federal Writers' Project of the Works Progress Administration for the State of North Dakota		ht	5
 665	The Gutenberg Webster's Unabridged Dictionary: Section M, N, and O	Project Gutenberg and Noah Webster			
@@ -325,6 +327,22 @@ lets-read/f4b6016d-74fb-4a2a-be8d-9d40d4c6dc43	The Royal Toothache	Let’s Read	
 76969	Jock's inheritance	Amy Le Feuvre		l	
 54677	Jockele und seine Frau	Max Geissler	de	+	
 32583	Tape Jockey	Tom Leahy		xy	
+40871	Fifty-two Stories of the British Navy, from Damme to Trafalgar.	Alfred H. Miles		hz	
+25782	The American Missionary — Volume 52, No. 01, March, 1898			+hr	
+26079	The American Missionary — Volume 52, No. 03, September, 1898			h	
+25958	The American Missionary — Volume 52, No. 02, June, 1898			hr	
+31534	Fifty-two Sunday dinners: A book of recipes	Elizabeth O. Hiller		k	
+14188	Fifty-Two Story Talks to Boys and Girls	Howard J. Chidley		+!cr	
+22624	Notes and Queries, Number 52, October 26, 1850			fhv	
+4175	Diary of Samuel Pepys — Volume 52: April 1667	Samuel Pepys		bh	
+48550	Campaigning in Kaffirland; Or, Scenes and Adventures in the Kaffir War of 1851-52	William Ross King		ahz	
+16175	The Great Round World And What Is Going On In It, Vol. 1, November 4, 1897, No. 52			h	
+55604	The Irish Penny Journal, Vol. 1 No. 52, June 26, 1841			hu	
+67566	War, 52 Carey Cartoons			hjuz	14
+8052	The Bible, King James version, Book 52: 1 Thessalonians			r	
+8352	The Bible, Douay-Rheims, Book 52: Romans			r	
+12066	The Atlantic Monthly, Volume 09, No. 52, February, 1862			ho	
+66748	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 52, Vol. I, December 27, 1884			h	
 39597	British Quarterly Review, American Edition, Vol. LIII			h	
 47258	American Inventions and Inventors	William A. Mowry and Arthur May Mowry		h	7
 2382	Memoir of the Proposed Territory of Arizona	Sylvester Mowry		h	

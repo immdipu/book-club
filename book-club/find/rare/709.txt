@@ -218,5 +218,6 @@
 61423	Cesare Lombroso, a modern man of science	Hans Kurella		bhp	
 47045	Chambers's Journal of Popular Literature, Science, and Art, No.690			hj	
 48958	Mestari Nyke: Romaani, merkkiteos	Maiju Lassila	fi		
+5975	Thomas Wingfold, Curate V3	George MacDonald		r	
 64004	La spedizione di Carlo VIII in Italia	Marino Sanudo	it	hz	
 72456	Childhood's happy home, and other verses	Lemuel Kayhart		o	

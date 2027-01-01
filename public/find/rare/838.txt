@@ -771,6 +771,43 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 67826	Contraband: A Tale of Modern Smugglers	Erle Spencer		+a	
 8604	The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies	Aeschylus		+dfv	
 34075	The New Gresham Encyclopedia. Atrebates to Bedlis				12
+3883	Memoirs of the Courts of Louis XV and XVI. — Complete	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	2
+41940	The Boston Cooking-School Magazine (Vol. XV, No. 2, Aug.-Sept., 1910)			k	3
+25181	Castel Gavone: Storia del secolo XV	Anton Giulio Barrili	it	h	
+73192	The court of Louis XV	Imbert de Saint-Amand		h	
+67010	Une grande dame de la cour de Louis XV: La duchesse d'Aiguillon (1726-1796)	Paul d' Estrée and Albert Callet	fr	bh	2
+12515	Selected English Letters (XV-XIX Centuries)			!h	
+49914	Cancionero de Lope de Stúñiga: Códice del siglo XV.		es	ho	
+7561	Quotes and Images From Memoirs of Louis XV. and XVI.	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		!h	
+3876	Memoirs of the Courts of Louis XV and XVI. — Volume 1	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+41299	The Flower Girl of The Château d'Eau, v.1 (Novels of Paul de Kock Volume XV)	Paul de Kock			
+3878	Memoirs of the Courts of Louis XV and XVI. — Volume 3	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+3882	Memoirs of the Courts of Louis XV and XVI. — Volume 7	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+54095	Josef Balsamo: Historiallinen romaani Ludvig XV:n hovista	Alexandre Dumas and Auguste Maquet	fi	h	
+3881	Memoirs of the Courts of Louis XV and XVI. — Volume 6	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+54110	Neiti de Taverney: Historiallinen romaani Ludvig XV:n hovista	Alexandre Dumas	fi	h	
+63349	La société bordelaise sous Louis XV et le salon de Mme Duplessy	André Grellet-Dumazeau	fr	h	
+3877	Memoirs of the Courts of Louis XV and XVI. — Volume 2	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+3880	Memoirs of the Courts of Louis XV and XVI. — Volume 5	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+35089	Curiosités historiques sur Louis XIII, Louis XIV, Louis XV, Mme de Maintenon, Mme de Pompadour, Mme du Barry…	J.-A. Le Roi	fr	h	
+3879	Memoirs of the Courts of Louis XV and XVI. — Volume 4	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+8381	Expositions of Holy Scripture: St. John Chaps. XV to XXI	Alexander Maclaren		r	
+54052	Lääkärin muistelmia: Historiallinen romaani Ludvig XV:n hovista	Alexandre Dumas	fi	h	
+74684	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XV, Heft 1-2: Monatsschrift für Heimatschutz…		de	fhjv	6
+73503	The National Magazine, Vol. XV, No. 1, November 1891			h	
+63434	Rainha sem reino (Estudo historico do seculo XV)	Alberto Pimentel	pt	h	
+76751	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XV, Heft 7–10: Monatsschrift für Heimatschutz…		de	hns	19
+74777	Markiisitar de Pompadour: Kuvaus Ludvig XV:n rakastajattaresta	Dora Duncker	fi	bh	
+75906	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XV, Heft 5-6: Monatsschrift für Heimatschutz…		de	fhnv	11
+74855	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XV, Heft 3-4: Monatsschrift für Heimatschutz…		de	fhv	9
+72469	The journal of prison discipline and philanthropy (Vol. XV, No. I, January 1860)	Philadelphia Society for Alleviating the Miseries of Public Prisons			
+27992	Descobrimentos dos Portuguezes nos Seculos XV e XVI	A. F. Marx de Sori	pt	h	
+17834	La Zaffetta: Raccolta di rarissimi opuscoli italiani degli XV e XVI secoli II	Lorenzo Venier	fr	ou	
+77158	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XV, Heft 11–12: Monatsschrift für Heimatschutz…		de		9
+63212	The Living Museum, Vol. XV No. 6, October 1953			!hn	
+32296	Pero da Covilhan: Episodio Romantico do Seculo XV	Zephyrino Brandão	pt	ahl	
+78397	La figlia d'un ghibellino, vol. 2/2: Romanzo storico risguardante Milano al cominciare del secolo XV	Giovanni Campiglio	it		
+78396	La figlia d'un ghibellino, vol. 1/2: Romanzo storico risguardante Milano al cominciare del secolo XV	Giovanni Campiglio	it		
 61249	Dæmonologia Sacra; or, A Treatise of Satan's Temptations	Richard Gilpin		hqr	
 37562	Wrestling and Wrestlers	Jacob Robinson and Sidney Gilpin		bh	
 11979	The Diverting History of John Gilpin	William Cowper		ou	

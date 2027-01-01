@@ -237,3 +237,4 @@ lets-read/de0bf701-982a-4b60-971d-30fe6ad82fd0	Amazing Daisy	Let’s Read		+A		h
 57552	Dyre Rein: Kertomus isoisän isän talosta	Jonas Lie	fi		
 63845	Isännät ja emännät: Kolminäytöksinen kansannäytelmä	Hanna Hämeenniemi	fi	du	
 78447	Isän toivo eli Rikkaus ja rakkaus	Juho Leppä	fi		
+34712	Élet. X. évfolyam 19. sz. 1918. május 12		hu	h	4

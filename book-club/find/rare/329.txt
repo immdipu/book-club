@@ -157,6 +157,11 @@
 3063	Römische Geschichte — Buch 4	Theodor Mommsen	de	h	
 61988	Erzählungen aus der Römischen Geschichte in biographischer Form	L. Stacke	de	bfhv	
 58539	The Elder Son Explained, and the Romish Church Exposed	J. Church		r	
+41700	Hi Jolly!	Jim Kjelgaard		!a	
+59535	Project Hi-Psi	Frank Riley		!x	
+29944	Tres Homes Dins D'una Barca (Sense comptar-hi el gos)	Jerome K. Jerome	ca	u	
+14143	Een abel spel ende een edel dinc van den Hertoghe van Bruyswijc, hoe hi wert minnende des Roedelioens dochter…	R. J. Spitz	nl	dh	
+76957	Ja hi van al África: Pessa patriótica en un acte	J. A. Ferrer Fernández	ca	d	
 28317	La Francia dal primo impero al 1871. Volume 2	Heinrich von Treitschke	it	h	
 48448	The Catholic World, Vol. 13, April to September, 1871			hr	
 36043	History of the Commune of 1871	Lissagaray		h	

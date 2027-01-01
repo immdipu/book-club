@@ -191,6 +191,10 @@ lets-read/399c1fab-482b-478a-85a2-d86467db80f8	I Like to Eat	Let’s Read		+A		h
 66674	La vivante paix	Paule Régnier	fr		
 6765	Mogens, and Other Stories	J. P. Jacobsen		y	
 76149	Mogens: Rakkauskertomus	J. P. Jacobsen	fi	l	
+22179	Old Rail Fence Corners: The A. B. C's. of Minnesota History			+h	
+52907	The Wonderful Garden; or, The Three Cs	E. Nesbit		+c	5
+40649	Thirty Canadian V.Cs., 23d April 1915 to 30th March 1918	Canadian War Records Office and others		hz	
+69161	Akli Miklós cs. k. mulattató története	Kálmán Mikszáth	hu		
 34048	Op den Uitkijk, Jaargang 1909		nl	ht	13
 11317	De Aarde en haar Volken, Jaargang 1877		nl	aht	15
 17121	De Aarde en haar Volken, Jaargang 1906		nl	t	16

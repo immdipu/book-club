@@ -1,51 +1,3 @@
-lets-read/2a2c3e0e-72d3-4892-b7c6-afa39228fb7c	What Do You Need?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/2a2c3e0e-72d3-4892-b7c6-afa39228fb7c/តើឯងត្រូវការអី្វ_eng_PORTRAIT_V12024.04.03T112628+0000.pdf	https://letsread-images.hamropatro.com/dK486_rjT9xmhr67iG_TzEmxa5Q=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/427ba690-69e4-4b93-8ac8-fa2e191c7914.png
-15147	Beeton's Book of Needlework	Mrs. Beeton		+	21
-4017	The Hollow Needle; Further adventures of Arsène Lupin	Maurice Leblanc		+e	
-1485	The Use and Need of the Life of Carry A. Nation	Carry Amelia Nation		bh	
-48050	Needlework Economies: A Book of Mending and Making with Oddments and Scraps			!	7
-30472	Needlework As Art	Marianne Margaret Compton Cust Alford		j	15
-51204	Corticelli Home Needlework, 1898: A Manual of Art, Embroidery and Knitting			j	8
-44766	Needlecraft	Effie Archer Archer		c	4
-8534	Daily Strength for Daily Needs	Mary Wilder Tileston		or	
-71513	Book of Needs of the Holy Orthodox Church: with an appendix containing offices for the laying on of hands	Russkaia pravoslavnaia tserkov		r	
-37785	Cleopatra's Needle	James King		h	
-47273	The New York Obelisk: Cleopatra's Needle	Charles E. Moldenke		+h	30
-26120	Chats on Old Lace and Needlework	Emily Leigh Lowes		hj	11
-37503	Gammer Gurton's Needle			+du	
-38922	Pine Needles	Susan Warner and Louis Harms			
-57608	Church Needlework: A manual of practical instruction	Hinda M. Hands		j	4
-31268	Civilization the Primal Need of the Race, and The Attitude of the American Mind Toward the Negro Intellect	Alexander Crummell		h	
-31714	The Art of Needle-work, from the Earliest Ages, 3rd ed.	Sutherland Menzies		hj	
-59004	Burgess Unabridged: A new dictionary of words you have always needed	Gelett Burgess		u	2
-8295	Through the Eye of the Needle: A Romance	William Dean Howells		l	
-76893	Artistic embroidery: containing practical instructions in the ornamental branches of needlework	Ella Rodman Church		j	10
-33618	The Branding Needle; or, The Monastery of Charolles	Eugène Sue		h	
-50533	Motor Matt's Launch; or, A Friend in Need	Stanley R. Matthews		+a	
-75378	Needwood Forest	Francis Noel Clarke Mundy		o	
-10562	Friends in Need	W. W. Jacobs		+uy	
-23894	Billie Bradley at Three Towers Hall; Or, Leading a Needed Rebellion	Janet D. Wheeler		+ac	
-71253	Cleopatra's needle: with brief notes on Egypt and Egyptian obelisks	Erasmus Wilson		h	2
-73303	The ladies' complete guide to crochet, fancy knitting, and needlework	Ann S. Stephens		+	3
-65873	Art and Pleasure: "Painting with Needles"	Virginia Snow Studios		+j	
-27259	A Soldier in the Philippines	Needom N. Freeman		bhz	
-68803	Nick Carter Stories No. 123, January 16, 1915: Half a million ransom; or, Nick Carter and the needy nine.	Nicholas Carter and others		+e	
-68089	Nick Carter Stories No. 151, July 31, 1915: The Mystery of the Crossed Needles; or Nick Carter and the Yellow…	Nicholas Carter and Ralph Boston		+e	
-70571	Earth needs a killer	Bryce Walton		+!x	
-47536	The Country's Need of Greater Railway Facilities and Terminals	James J. Hill		hi	
-67403	The Stuff of Manhood: Some Needed Notes in American Character	Robert E. Speer		q	
-29789	Poppa Needs Shorts	Walt Richmond and Leigh Richmond		!uy	
-60379	The Camel and the Needle's Eye	Arthur Ponsonby Ponsonby		q	
-70668	Needler	Randall Garrett		!xz	
-31760	Why do we need a public library? Material for a library campaign			!	
-77050	Does civilization need religion?: A study in the social resources and limitations of religion in modern life	Reinhold Niebuhr		!qr	
-65365	The Story of a Needle	A. L. O. E.		c	2
-28575	A terminal market system, New York's most urgent need: some observations, comments, and comparisons of…	Madeleine Black		hi	
-19038	English walnuts: What you need to know about planting, cultivating and harvesting this most delicious of nuts			!ns	
-43464	Lay Help the Church's Present Need	William Baird		hr	
-36870	Cotton, Its Progress from the Field to the Needle			his	
-30867	What Need of Man?	Harold Calin		x	
-69337	Music as a human need: A plea for free national instruction in music	Alma Webster Hall Powell		j	
-66377	The Needed Change in the Age of Consent	Richard Arthur			
 lets-read/ba264092-8368-41b2-a94b-39a138e91501	Kaldi and the Dancing Goats	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/ba264092-8368-41b2-a94b-39a138e91501/ខាល់ឌី-និងពពែរាំរែក_eng_PORTRAIT_V12024.04.03T160146+0000.pdf	https://letsread-images.hamropatro.com/X2KaG-7LNUz1ccqPqrDsC-1lEmc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/db77f7d5-69b9-408c-96bf-baa8fd5fafc5.jpg
 64479	Szilágyi és Káldy	Károly Eötvös	hu	bh	
 30241	The Person and Work of The Holy Spirit	R. A. Torrey		r	
@@ -342,6 +294,41 @@ lets-read/ba264092-8368-41b2-a94b-39a138e91501	Kaldi and the Dancing Goats	Let�
 78588	Personal reminiscences of a great crusade	Josephine Elizabeth Grey Butler			
 29235	Hendrik Conscience, zijn persoon en zijn werk	Eugène de Bock	nl	!b	
 57328	Way-Marks; or, Directions to Persons Commencing a Religious Life			r	
+15147	Beeton's Book of Needlework	Mrs. Beeton		+	21
+4017	The Hollow Needle; Further adventures of Arsène Lupin	Maurice Leblanc		+e	
+48050	Needlework Economies: A Book of Mending and Making with Oddments and Scraps			!	7
+30472	Needlework As Art	Marianne Margaret Compton Cust Alford		j	15
+51204	Corticelli Home Needlework, 1898: A Manual of Art, Embroidery and Knitting			j	8
+44766	Needlecraft	Effie Archer Archer		c	4
+8534	Daily Strength for Daily Needs	Mary Wilder Tileston		or	
+71513	Book of Needs of the Holy Orthodox Church: with an appendix containing offices for the laying on of hands	Russkaia pravoslavnaia tserkov		r	
+37785	Cleopatra's Needle	James King		h	
+47273	The New York Obelisk: Cleopatra's Needle	Charles E. Moldenke		+h	30
+26120	Chats on Old Lace and Needlework	Emily Leigh Lowes		hj	11
+37503	Gammer Gurton's Needle			+du	
+38922	Pine Needles	Susan Warner and Louis Harms			
+57608	Church Needlework: A manual of practical instruction	Hinda M. Hands		j	4
+31714	The Art of Needle-work, from the Earliest Ages, 3rd ed.	Sutherland Menzies		hj	
+59004	Burgess Unabridged: A new dictionary of words you have always needed	Gelett Burgess		u	2
+8295	Through the Eye of the Needle: A Romance	William Dean Howells		l	
+76893	Artistic embroidery: containing practical instructions in the ornamental branches of needlework	Ella Rodman Church		j	10
+33618	The Branding Needle; or, The Monastery of Charolles	Eugène Sue		h	
+75378	Needwood Forest	Francis Noel Clarke Mundy		o	
+23894	Billie Bradley at Three Towers Hall; Or, Leading a Needed Rebellion	Janet D. Wheeler		+ac	
+71253	Cleopatra's needle: with brief notes on Egypt and Egyptian obelisks	Erasmus Wilson		h	2
+73303	The ladies' complete guide to crochet, fancy knitting, and needlework	Ann S. Stephens		+	3
+65873	Art and Pleasure: "Painting with Needles"	Virginia Snow Studios		+j	
+27259	A Soldier in the Philippines	Needom N. Freeman		bhz	
+68803	Nick Carter Stories No. 123, January 16, 1915: Half a million ransom; or, Nick Carter and the needy nine.	Nicholas Carter and others		+e	
+68089	Nick Carter Stories No. 151, July 31, 1915: The Mystery of the Crossed Needles; or Nick Carter and the Yellow…	Nicholas Carter and Ralph Boston		+e	
+70571	Earth needs a killer	Bryce Walton		+!x	
+67403	The Stuff of Manhood: Some Needed Notes in American Character	Robert E. Speer		q	
+29789	Poppa Needs Shorts	Walt Richmond and Leigh Richmond		!uy	
+60379	The Camel and the Needle's Eye	Arthur Ponsonby Ponsonby		q	
+70668	Needler	Randall Garrett		!xz	
+65365	The Story of a Needle	A. L. O. E.		c	2
+36870	Cotton, Its Progress from the Field to the Needle			his	
+66377	The Needed Change in the Age of Consent	Richard Arthur			
 2659	The Papers and Writings of Abraham Lincoln — Volume 7: 1863-1865	Abraham Lincoln		bh	
 16672	The Last Journals of David Livingstone, in Central Africa, from 1865 to His Death, Volume I (of 2), 1866-1868	David Livingstone		bht	
 39367	The Catholic World, Vol. 01, April to September, 1865			hr	

@@ -80,6 +80,60 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 58392	The Babees' Book: Medieval Manners for the Young	Frederick James Furnivall		h	
 68689	Forge and furnace: A novel	Florence Warden		+	
 70339	Furniture upholstery for schools	Emil Aldren Johnson			9
+30051	The History of Woman Suffrage, Volume VI			h	
+14517	France and England in North America, Part VI : Montcalm and Wolfe	Francis Parkman		hz	
+39302	The Memoirs of Jacques Casanova de Seingalt, Vol. II (of VI), "To Paris and Prison"	Giacomo Casanova		abl	
+26764	Henri VI (2/3)	William Shakespeare	fr	+dh	
+70548	Parodies of the works of English & American authors, vol. VI			+u	
+51105	My Memoirs, Vol. VI, 1832 to 1833	Alexandre Dumas		b	
+45777	The Works of Aphra Behn, Volume VI	Aphra Behn		o	
+39303	The Memoirs of Jacques Casanova de Seingalt, Vol. III (of VI), "The Eternal Quest"	Giacomo Casanova		bh	
+39306	The Memoirs of Jacques Casanova de Seingalt, Vol. VI (of VI), "Spanish Passions"	Giacomo Casanova		abh	
+39301	The Memoirs of Jacques Casanova de Seingalt, Vol. I (of VI), "Venetian Years"	Giacomo Casanova		bh	2
+1502	King Henry VI, Part 3	William Shakespeare		+dh	
+26763	Henri VI (1/3)	William Shakespeare	fr	dh	
+44006	Warren Commission (06 of 26): Hearings Vol. VI (of 15)	United States. Warren Commission		+h	
+1500	King Henry VI, Part 1	William Shakespeare		+dh	
+39304	The Memoirs of Jacques Casanova de Seingalt, Vol. IV (of VI), "Adventures In The South"	Giacomo Casanova		ab	
+40147	Harper's New Monthly Magazine, No. VI, November 1850, Vol. I			h	2
+19324	The Wit and Humor of America, Volume VI. (of X.)			uy	
+26384	Separation and Service; or, Thoughts on Numbers VI, VII.	James Hudson Taylor		r	
+15724	Vi Bookar, Krokar och Rothar: Ur en stadskrönika	Hjalmar Bergman	sv		
+1501	King Henry VI, Part 2	William Shakespeare		+dh	
+24254	History of the English People, Volume VI	John Richard Green		h	16
+26765	Henri VI (3/3)	William Shakespeare	fr	+dh	
+36145	No Treason, Vol. VI.: The Constitution of No Authority	Lysander Spooner		q	
+39766	English and Scottish Ballads, Volume VI			+fov	
+63039	The journal of the American-Irish Historical Society, Vol. VI, 1906			h	
+31033	James VI and the Gowrie Mystery	Andrew Lang		h	4
+46672	Holinshed's Chronicles, vol. 3 of 6, slice 3 of 9: England, 1423-1461, Henry VI	Raphael Holinshed		hz	
+70396	Chroniques de J. Froissart, tome 10/13: 1380-1382 (Depuis l'avènement de Charles VI jusqu'au commencement de…	Jean Froissart	fr	hz	
+23971	The Best of the World's Classics, Restricted to Prose, Vol. VI (of X)—Great Britain and Ireland IV				
+42343	Life and Times of David. Miscellaneous Writings of C. H. Mackintosh, vol. VI	Charles Henry Mackintosh		r	
+9594	The Works of John Greenleaf Whittier, Volume VI. (Of VII)	John Greenleaf Whittier		bh	
+73736	Robert Merry's Museum, Volumes V-VI (1843)			c	26
+30104	Species Plantarum, Sections VI-X	Carl von Linné	la	s	
+62507	The Three Voyages of Captain Cook Round the World. Vol. VI. Being the Second of the Third Voyage	James Cook		ht	2
+50576	Herodotoksen historia-teos III-VI	Herodotus	fi	h	
+26128	The Writer, Volume VI, April 1892.				
+40323	The Celtic Magazine, Vol. I, No. VI, April 1876			fhv	
+19156	The Continental Monthly, Vol III, Issue VI, June, 1863			h	
+12162	The Communes of Lombardy from the VI. to the X. Century	William Klapp Williams		h	
+45906	Storia d'Italia dal 1789 al 1814, tomo VI	Carlo Botta	it	h	
+60848	The Journal of American Folk-lore. Vol. VI.—July-September, 1893.—No. XXII.			fv	
+17236	Antiquités d'Herculanum, Tome VI. Lampes et candélabres	Tommaso Piroli	fr	hj	2
+75751	Vi stackars kvinnor ...	Elsa Gille	sv	+	
+44859	Kertomuksia Suomen historiasta VI	Julius Krohn	fi	hz	
+58187	The American Bee Journal, Vol. VI, No. 4, October 1870			n	
+59991	Sermons by the Fathers of the Congregation of St. Paul the Apostle, Volume VI.	Paulist Fathers and Church of St. Paul the Apostle		r	
+72571	Munsey's Magazine, Vol. VI, No. 1, October 1891			h	2
+69942	Tarua ja totta elämästäni 2: Kirjat VI-X	Johann Wolfgang von Goethe	fi	!	
+55943	Satuja ja tarinoita VI	H. C. Andersen	fi	fvy	
+29369	Merkwaardige Kasteelen in Nederland, Deel II (van VI)	J. van Lennep and W. J. Hofdijk	nl	hjz	
+58189	The American Bee Journal, Vol. VI., Number 5, November 1870			ns	
+61103	Kiel plaĉas al vi: komedio en kvin aktoj	William Shakespeare	eo	!d	
+58178	The American Bee Journal, Volume VI, Number 3, September 1870			ns	
+78517	Naamioita VI: Kirkon vihollinen; Maan parhaat; Ilotulitus	Eino Leino	fi		
 63371	Lehrbuch der Botanik für Hochschulen	Eduard Strasburger and others	de	s	
 19163	Märchen für Kinder	H. C. Andersen	de	+cfv	4
 48064	Backfischchen's Leiden und Freuden: Eine Erzählung für junge Mädchen	Clementine Helm	de	c	

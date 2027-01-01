@@ -44,6 +44,46 @@ lets-read/8ea24f89-25b2-4093-bfa6-5590f26f67a8	Chunu & Munu: The Corn Is Yummy!	
 72205	La faune des plateaux	Tristan Bernard	fr	+du	
 46479	Calendar history of the Kiowa Indians. (1898 N 17 / 1895-1896 (pages 129-444))	James Mooney		h	6
 21010	Chambers's Edinburgh Journal, No. 444			j	
+44318	The History of Rome, Books 37 to the End	Livy		h	
+47953	The Philippine Islands, 1493-1898, Volume 37, 1669-1676			h	
+10020	The Strand Magazine: Vol. 07, Issue 37, January, 1894.			y	14
+55260	Humours of '37, Grave, Gay and Grim: Rebellion Times in the Canadas	Robina Lizars and Kathleen Macfarlane Lizars		h	
+29973	The 'Patriotes' of '37: A Chronicle of the Lower Canada Rebellion	Alfred D. DeCelles		!h	
+63313	Neurosyphilis: Modern systematic diagnosis and treatment presented in one hundred and thirty-seven case…	Elmer Ernest Southard and Harry C. Solomon		!p	6
+14101	Dew Drops, Vol. 37, No. 10, March 8, 1914			+coy	
+14138	Dew Drops, Vol. 37, No. 18, May 3, 1914			+coy	
+49811	The Mentor: The Conquest of the Poles, Serial No. 37	Robert E. Peary		aht	
+30924	Thirty-Seven Days of Peril	Truman Everts		abht	
+5940	The History of Don Quixote, Volume 2, Part 37	Miguel de Cervantes Saavedra		a	
+4158	Diary of Samuel Pepys — Volume 37: August 1665	Samuel Pepys		bh	
+14180	Dew Drops, Vol. 37, No. 17, April 26, 1914			+coy	
+14116	Dew Drops, Vol. 37, No. 07, February 15, 1914			+coy	
+11103	The Atlantic Monthly, Volume 06, No. 37, November, 1860				
+15828	The Great Round World and What Is Going On In It, Vol. 1, No. 37, July 22, 1897			ch	
+10544	Punchinello, Volume 2, No. 37, December 10, 1870			u	
+14147	Dew Drops, Vol. 37, No. 34, August 23, 1914			+coy	
+14111	Dew Drops, Vol. 37, No. 15, April 12, 1914			+cy	
+14148	Dew Drops, Vol. 37, No. 08, February 22, 1914			+cy	
+14283	Dew Drops, Vol. 37, No. 16, April 19, 1914			+coy	
+55003	The Irish Penny Journal, Vol. 1 No. 37, March 13, 1841			h	
+63146	The American Missionary — Volume 37, No. 12, December, 1883			hr	
+15494	Dew Drops, Vol. 37, No. 09, March 1, 1914			+cy	
+13729	Notes and Queries, Number 37, July 13, 1850			fhv	
+60314	The American Missionary — Volume 37, No. 2, February, 1883			hr	
+60775	The American Missionary — Volume 37, No. 5, May, 1883			hr	
+8037	The Bible, King James version, Book 37: Haggai			hr	
+60476	The American Missionary — Volume 37, No. 3, March, 1883			hr	
+61019	The American Missionary — Volume 37, No. 8, August, 1883			hr	
+60697	The American Missionary — Volume 37, No. 4, April, 1883			hr	
+66236	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 37, Vol. I, September 13, 1884				
+61012	The American Missionary — Volume 37, No. 6, June 1883			hr	
+61866	The American Missionary — Volume 37, No. 11, November, 1883			hr	
+60298	The American Missionary — Volume 37, No. 1, January, 1883			hr	
+61846	The American Missionary — Volume 37, No. 10, October, 1883			hr	
+77270	Monthly supplement of the penny magazine of the Society for the Diffusion of Useful Knowledge, issue 37…				2
+8337	The Bible, Douay-Rheims, Book 37: Jonas			+fhrv	
+61820	The American Missionary — Volume 37, No. 9, September, 1883			hr	
+61015	The American Missionary — Volume 37, No. 7, July, 1883			hr	
 57343	The Negro in Chicago: A Study of Race Relations and a Race Riot	Chicago Commission on Race Relations		h	18
 42766	Report of the Committee Appointed to Investigate the Railroad Riots in July, 1877	Pennsylvania. General Assembly. Committee Appointed to Investigate the Railroad Riots in July		+h	
 8142	The Riot Act	Great Britain. Parliament		h	

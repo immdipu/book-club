@@ -282,6 +282,9 @@ lets-read/316a8d7c-c485-4391-879a-47f168bff0eb	Everyone Eats	Let’s Read		+A		h
 54828	Hemsöläiset: Kertomus saaristosta	August Strindberg	fi		
 47368	Some Adventures of Mr. Surelock Keys	Herbert Beeman		euy	
 42783	Notes and Queries, Number 168, January 15, 1853			h	
+38350	Notes and Queries, Vol. IV, Number 94, August 16, 1851			h	
+32232	The Atlantic Monthly, Volume 16, No. 94, August, 1865				
+4865	History of the United Netherlands, 1592-94	John Lothrop Motley		h	
 75423	My life and balloon experiences: With a supplementary chapter on military ballooning	Henry Tracey Coxwell		ab	
 74709	A knight of the air: or, The aerial rivals	Henry Tracey Coxwell		a	
 67773	Elnémult harangok: Regény	Viktor Rákosi	hu		4

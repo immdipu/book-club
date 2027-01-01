@@ -522,6 +522,16 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 2505	The Heir of Redclyffe	Charlotte M. Yonge			
 54575	Redcoat Captain: A Story of That Country	Alfred Ollivant		+alx	3
 19223	At War with Pontiac; Or, The Totem of the Bear: A Tale of Redcoat and Redskin	Kirk Munroe		ah	
+31819	Ku Klux Klan: Its Origin, Growth and Disbandment	John C. Lester and D. L. Wilson		hz	5
+34478	The Modern Ku Klux Klan	Henry P. Fry		h	
+26105	The Oaths, Signs, Ceremonies and Objects of the Ku-Klux-Klan.			h	
+41007	The Ku Klux Klan	Annie Cooper Burton		h	
+30303	The Passing of Ku Sui	Anthony Gilmore		+ax	
+35976	Ku Klux Klan Secrets Exposed	Ezra A. Cook		hz	
+35771	When the Ku Klux Rode	Eyre Damer		hz	
+36653	Subspeciation in Pocket Gophers of Kansas, [KU. Vol. 1 No. 11]	Bernardo Villa Ramírez and E. Raymond Hall		!s	
+33324	K. K. K. sketches, humorous and didactic: treating the more important events of the Ku-Klux-Klan movement in…	James Melville Beard		h	
+73731	Tar and feathers: An entrancing post-war romance in which the Ku Klux Klan, its principles and activities…	Victor Rubin		hl	
 71688	The French Revolution 1789-1795	Bertha Meriton Gardiner		h	4
 11996	A Residence in France During the Years 1792, 1793, 1794 and 1795, Complete	Charlotte Biggs		ht	
 38595	The Rise of the Dutch Kingdom, 1795-1813	Hendrik Willem Van Loon		h	7

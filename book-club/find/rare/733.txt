@@ -388,6 +388,17 @@
 71273	The Gnome King of Oz	Ruth Plumly Thompson		+!cx	28
 43762	The Gnomes of the Saline Mountains: A Fantastic Narrative	Anna Goldmark Gross			
 68892	The gnome's gneiss	Kendell Foster Crossen		+!fuvx	
+43029	Új versek	Endre Ady	hu	o	
+43777	Az uj földesur (1. kötet)	Mór Jókai	hu	h	
+43778	Az uj földesur (2. kötet)	Mór Jókai	hu	h	
+68952	Uj Zrinyiász	Kálmán Mikszáth	hu	hu	
+43779	Az uj földesur (3. kötet)	Mór Jókai	hu		
+75686	Van még új a nap alatt: Elbeszélések	Mór Jókai	hu	y	
+66179	Kenyér és bor: új versek	Dezső Kosztolányi	hu	o	
+75798	Kétfelől angyal: Uj novellák	Ernő Szép	hu	y	
+64639	Régi és uj világ: Elbeszélések	Zoltán Ambrus	hu	hy	
+65905	Olvasás közben (Uj folyam): Ujságcikkek 1913 és 1921 közzül	Ignotus	hu	h	
+75087	Az uj nemzedék	Knut Hamsun	hu		
 52261	A record of St. Cybi's Church, Holyhead: and the sermon preached after its restoration, 1879	Arthur Penrhyn Stanley		hjr	
 39038	One dialogue, or Colloquye of Erasmus (entituled Diuersoria)	Desiderius Erasmus		+dhtu	
 53715	Sydän unhotettu: Komedia yhdessä näytöksessä	Gustav Heinrich Gans Putlitz	fi	du	
@@ -404,5 +415,4 @@
 52305	Ihmiskunnan edustaja	Ralph Waldo Emerson	fi	q	
 72348	Kommunistien kokous Pöllölässä: Selostus Pöllölän kommuunin yleispöllöläisen internaalin edustajiston…	Tiitus	fi	h	
 62210	Eduskuntalaisten koulu: 1-näytöksinen pila	Jalmari Finne	fi	du	
-66179	Kenyér és bor: új versek	Dezső Kosztolányi	hu	o	
 56246	Vehnäprinsessa	Jean Webster	fi	l	
