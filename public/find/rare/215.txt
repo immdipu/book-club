@@ -1,0 +1,94 @@
+21350	Roister Doister	Nicholas Udall		+du
+53634	Les Bourbons bibliophiles, Rois & Princes, Reines & Princesses	Eugène Asse	fr	h
+16128	Le Jour des Rois	William Shakespeare	fr	+du
+64213	Sésame et les lys: des trésors des rois, des jardins des reines	John Ruskin	fr	q
+14404	Les Rois	Jules Lemaître	fr	+h
+26124	Le jugement dernier des rois	Sylvain Maréchal	fr	+d
+30604	Les Rois Frères de Napoléon Ier	Albert Du Casse	fr	bh
+11132	Robert Ier et Raoul de Bourgogne, rois de France (923-936)	Philippe Lauer	fr	h
+50485	Petit histoire des grandes rois de Angleterre	Ephrem Chouinard	fr	hu
+76107	Roistoväkeä eli Ylemmistä ja alemmisto: Huvinäytelmä viidessä näytöksessä	Thomas Overskou	fi	du
+27638	The 2001 CIA World Factbook	United States. Central Intelligence Agency		
+29211	Prevalence of Imprisonment in the U.S. Population, 1974-2001	Thomas P. Bonczar		
+28317	La Francia dal primo impero al 1871. Volume 2	Heinrich von Treitschke	it	h
+45565	La guerra dei pirati e la marina pontificia dal 1500 al 1560, vol. 1	Alberto P. Guglielmotti	it	hz
+38698	Dal mio verziere : saggi di polemica e di critica	Jolanda	it	
+45566	La guerra dei pirati e la marina pontificia dal 1500 al 1560, vol. 2	Alberto P. Guglielmotti	it	hz
+45905	Storia d'Italia dal 1789 al 1814, tomo V	Carlo Botta	it	hz
+45903	Storia d'Italia dal 1789 al 1814, tomo III	Carlo Botta	it	hz
+45904	Storia d'Italia dal 1789 al 1814, tomo IV	Carlo Botta	it	hz
+45901	Storia d'Italia dal 1789 al 1814, tomo I	Carlo Botta	it	h
+76678	Storia della città di Roma nel medio evo, vol. 2/8: dal secolo V al XVI	Ferdinand Gregorovius	it	h
+77283	Storia della città di Roma nel medio evo, vol. 3/8: dal secolo V al XVI	Ferdinand Gregorovius	it	
+36060	Dal profondo	Ada Negri	it	o
+78619	Storia della città di Roma nel medio evo, vol. 5/8: dal secolo V al XVI	Ferdinand Gregorovius	it	
+45906	Storia d'Italia dal 1789 al 1814, tomo VI	Carlo Botta	it	h
+45902	Storia d'Italia dal 1789 al 1814, tomo II	Carlo Botta	it	hz
+30663	Dal primo piano alla soffitta	Enrico Castelnuovo	it	h
+73640	Il diario di un viandante: (Dal deserto al Mar Glaciale)	Antonio Beltramelli	it	t
+19887	Dal vero	Matilde Serao	it	
+35405	Ricordi di un garibaldino dal 1847-48 al 1900. vol. I	Augusto Elia	it	bh
+35716	Ricordi di un garibaldino dal 1847-48 al 1900. vol. II	Augusto Elia	it	
+76473	Storia della città di Roma nel medio evo, vol. 1/8: dal secolo V al XVI	Ferdinand Gregorovius	it	h
+31000	Dal molino di Cerbaia a Cala Martina	Guelfo Guelfi	it	bhz
+25285	Dal cellulare a Finalborgo	Paolo Valera	it	
+27428	La Francia dal primo impero al 1871. Volume 1	Heinrich von Treitschke	it	h
+71295	Le lotte di classe in Francia dal 1848 al 1850	Karl Marx	it	h
+78188	Storia della città di Roma nel medio evo, vol. 4/8: dal secolo V al XVI	Ferdinand Gregorovius	it	
+47816	The Silversmith's Handbook	George E. Gee		
+41361	The King of Gee-Whiz	Emerson Hough		+cx
+46920	The Pony Rider Boys on the Blue Ridge; or, A Lucky Find in the Carolina Mountains	Frank Gee Patchin		+ac
+42940	The Battleship Boys in Foreign Service; or, Earning New Ratings in European Seas	Frank Gee Patchin		+a
+45117	The Pony Rider Boys in New England; or, An Exciting Quest in the Maine Wilderness	Frank Gee Patchin		+ac
+4991	The Pony Rider Boys in New Mexico; Or, The End of the Silver Trail	Frank Gee Patchin		+ac
+45507	The Pony Rider Boys in Louisiana; or, Following the Game Trails in the Canebrake	Frank Gee Patchin		+ac
+12980	The Pony Rider Boys with the Texas Rangers; Or, On the Trail of the Border Bandits	Frank Gee Patchin		+acu
+30588	The Pony Rider Boys in Alaska; Or, The Gold Diggers of Taku Pass	Frank Gee Patchin		+ac
+6067	The Pony Rider Boys in the Rockies; Or, The Secret of the Lost Claim	Frank Gee Patchin		+ac
+36322	The Battleship Boys at Sea; Or, Two Apprentices in Uncle Sam's Navy	Frank Gee Patchin		+ac
+20087	The Pony Rider Boys in Texas; Or, The Veiled Riddle of the Plains	Frank Gee Patchin		+ac
+6069	The Pony Rider Boys in the Ozarks; Or, The Secret of Ruby Mountain	Frank Gee Patchin		+ac
+6068	The Pony Rider Boys in Montana; Or, The Mystery of the Old Custer Trail	Frank Gee Patchin		+ac
+12997	The Pony Rider Boys in the Grand Canyon; Or, The Mystery of Bright Angel Gulch	Frank Gee Patchin		+ac
+36423	The Pony Rider Boys in the Alkali; Or, Finding a Key to the Desert Maze	Frank Gee Patchin		+ac
+31745	Wau-nan-gee; Or, the Massacre at Chicago: A Romance of the American Revolution	Major Richardson		ahl
+32886	The Battleship Boys' First Step Upward; Or, Winning Their Grades as Petty Officers	Frank Gee Patchin		+ac
+42900	Gänsemütterchens Märchen	Charles Perrault	de	cfv
+53715	Sydän unhotettu: Komedia yhdessä näytöksessä	Gustav Heinrich Gans Putlitz	fi	du
+44019	A Course of Mechanical, Magnetical, Optical, Hydrostatical and Pneumatical Experiments	William Whiston and Francis Hauksbee		s
+47516	Haukansilmä	James Fenimore Cooper	fi	alz
+67572	Haukkavuoren aarre: Kertomus	Eino Into Parmanen	fi	afv
+8165	The Geste of Duke Jocelyn	Jeffery Farnol		+ahl
+14223	Untersuchungen über Goethes Faust in seiner ältesten Gestalt	J. Collin	de	
+36318	Curiosidades antiguas sevillanas	José Gestoso y Pérez	es	h
+58655	Tales from the Gesta Romanorum			hy
+48639	Gestalten der Wildnis	Charles G. D. Roberts	de	ny
+63744	Hier Zensur - wer dort? Antworten von gestern auf Fragen von heute	H. H. Houben	de	h
+79014	Gestalt psychology	Wolfgang Köhler		!
+40805	Stehe von Lichtern gestreichelt: Gedichte	Kasimir Edschmid	de	+!o
+17637	De muis, of De gestoorde nachtrust	[pseud.] Braga Jr. and Wilhelm Busch	nl	+ou
+69661	Lord Lister No. 0017: De gestrafte Don Juan	Kurt Matull and Theo von Blankensee	nl	e
+71148	Lord Lister No. 0111: De gestolen familiejuweelen	Kurt Matull and Theo von Blankensee	nl	aeu
+78378	Lord Lister No. 0045: Het gestolen dienstmeisje	Kurt Matull and Theo von Blankensee	nl	
+70638	Ribbon in the sky	Murray Leinster		!x
+17173	The Bow of Orange Ribbon: A Romance of New York	Amelia E. Barr		+hl
+23438	A Ribband of Blue, and Other Bible Studies	James Hudson Taylor		r
+65305	Christmas Magic for All Your Gifts, Using "Scotch" Brand Tapes and "Sasheen" Brand Ribbon	Minnesota Mining and Manufacturing Company		
+32180	Een acht en twintigtal voorwerpen uit de natuurlijke geschiedenis, geschikt voor rederijkers- &…	Gerlacus Ribbius	nl	nou
+52624	Hephaestus, Persephone at Enna, and Sappho in Leucadia	Arthur Stringer		fov
+67250	Das Licht leuchtet in der Finsternis: Drama in vier Aufzügen	Leo Tolstoy	de	+d
+58299	Evenor et Leucippe: Les amours de l'Âge d'Or; Légende antidéluvienne	George Sand	fr	fv
+66135	Three Visitors to Early Plymouth	Emmanuel Altham and others		!h
+66270	How to Get Married, Although a Woman; or, The Art of Pleasing Men	Irene W. Hartt		+
+29332	Histoire de France 1715-1723 (Volume 17/19)	Jules Michelet	fr	+h
+40093	Memoria sobre a cultura da Urumbeba e sobre criação da Cochonilha	Nicolas-Joseph Thiéry de Menonville and others	pt	hist
+69596	Instrvcçam sobre a cvltvra das amoreiras, & criaçaõ dos bichos da seda	Rafael Bluteau	pt	is
+24118	We Didn't Do Anything Wrong, Hardly	Roger Kuykendall		+uxy
+62586	Jilted! Or, My Uncle's Scheme, Volume 3	William Clark Russell		l
+62584	Jilted! Or, My Uncle's Scheme, Volume 1	William Clark Russell		
+62585	Jilted! Or, My Uncle's Scheme, Volume 2	William Clark Russell		lu
+67754	Az urak: Regény	Lajos Tolnai	hu	
+77654	Szegedi parasztok és egyéb urak	István Tömörkény	hu	
+56723	Eppur si muove – És mégis mozog a föld (1. rész)	Mór Jókai	hu	h
+56724	Eppur si muove – És mégis mozog a föld (2. rész)	Mór Jókai	hu	
+78422	Legszebb orosz mesék kisfiuknak, kislányoknak	Leo Tolstoy	hu	f

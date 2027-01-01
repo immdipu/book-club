@@ -82,8 +82,10 @@ ignores what the sender is not allowed to do. The rules are in `src/room/permiss
 
 ### Finding books
 
-The list of books is part of the app, in `public/find`. So the search is instant, it forgives typos,
-and what people type never leaves their device. Nothing is downloaded until someone taps a book.
+The list of books is part of the app, in `public/find`. So the search is fast, it forgives typos, and
+what people type is not sent to another site. Searching needs little data: the popular books are one
+file of 0.1 MB, and each word that someone types adds a small file with rarer books. A book itself is
+downloaded when someone taps it.
 
 - **Classics** come from Project Gutenberg as EPUB files. The app reads the text and sets it on
   pages of its own, so it works like any other PDF.

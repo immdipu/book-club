@@ -1,0 +1,104 @@
+28073	A Yacht Voyage to Norway, Denmark, and Sweden	William A. Ross		t
+22547	The Rover Boys on Treasure Isle; or, The Strange Cruise of the Steam Yacht	Edward Stratemeyer		+ac
+41973	Yachting, Vol. 2	R. T. Pritchett and others		h
+41971	Yachting, Vol. 1	Edward Sullivan and others		t
+56678	Turgenev in English: a checklist of works by and about him	Rissa Yachnin and David H. Stam		!
+42548	The Camp Fire Girls on a Yacht	Margaret Love Sanderson		ac
+52324	Hints to Young Yacht Skippers	Thomas Fleming Day		
+45493	On Yacht Sailing	Thomas Fleming Day		+
+45944	Elsie Yachting with the Raymonds	Martha Finley		c
+43828	White Wings: A Yachting Romance, Volume I	William Black		l
+43830	White Wings: A Yachting Romance, Volume III	William Black		alu
+20242	Left on Labrador; or, The cruise of the Schooner-yacht "Curlew"	C. A. Stephens		+at
+43829	White Wings: A Yachting Romance, Volume II	William Black		al
+37687	The Cruise of the Land-Yacht "Wanderer"; or, Thirteen Hundred Miles in my Caravan	Gordon Stables		t
+44230	On Yachts and Yacht Handling	Thomas Fleming Day		
+44401	The Phantom Yacht	Carol Norton		+ace
+23351	The Yacht Club; or, The Young Boat-Builder	Oliver Optic		+ac
+74535	All in the same boat: An American family's adventures on a voyage around the world in the yacht Phoenix	Earle L. Reynolds and Barbara Reynolds		!
+24554	Down South; or, Yacht Adventure in Florida	Oliver Optic		ac
+53460	Dick Hamilton's Steam Yacht; Or, A Young Millionaire and the Kidnappers	Howard Roger Garis		+!ac
+40547	The Rival Campers Afloat; or, The Prize Yacht Viking	Ruel Perley Smith		+ac
+30848	Mrs. Cliff's Yacht	Frank R. Stockton		
+69317	The Radio Girls on Station Island: The wireless from the steam yacht	Margaret Penrose		+ac
+25032	A Yacht Voyage Round England	William Henry Giles Kingston		act
+40042	The Deserted Yacht	Mildred A. Wirt		+!ce
+36130	The Campfire Girls on Station Island; Or, The Wireless from the Steam Yacht	Margaret Penrose		+ac
+78830	On yacht etiquette: What to do, and how to do it; courtesies, discipline, ceremonies and routine for any and…	Howard Patterson		
+32858	The Cruise of the Elena; Or, Yachting in the Hebrides	J. Ewing Ritchie		t
+26193	The Rover Boys in Southern Waters; or, The Deserted Steam Yacht	Edward Stratemeyer		+ac
+24775	Up the River; or, Yachting on the Mississippi	Oliver Optic		a
+65771	Yachting Party	Fox B. Holden		+!x
+56834	The Polly Page Yacht Club	Izola L. Forrester		+ac
+78905	Model yachts and model yacht sailing: How to build, rig, and sail a self-acting model yacht.	James E. Walton		
+76942	Yachting wrinkles: A practical and historical handbook of valuable information for the racing and cruising…	A. J. Kenealy		
+14741	Духовные оды	Gavriil Romanovich Derzhavin	ru	or
+63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hi
+48871	Manual for the Solution of Military Ciphers	Parker Hitt		hz
+73755	The new state: Group organization the solution of popular government	Mary Parker Follett		
+40091	The Solution of the Pyramid Problem; or, Pyramid Discoveries	Robert Ballard		hjs
+42346	A Possible Solution of the Number Series on Pages 51 to 58 of the Dresden Codex	Carl E. Guthe		!ms
+19149	Locus Solus	Raymond Roussel	fr	afvx
+73278	Lo catalanisme: Motius que'l llegitiman. Fonaments cientifichs y solucions practicas	Valentí Almirall	ca	h
+61353	Saline Solution	Keith Laumer		!x
+51610	Solid Solution	James Stamers		+ax
+17543	Une Confédération Orientale comme solution de la Question d'Orient (1905)		fr	h
+72816	The case with nine solutions	J. J. Connington		+e
+57526	Sarah Winnemucca's Practical Solution of the Indian Problem	Elizabeth Palmer Peabody		h
+63586	Solus eris	Zoltán Ambrus	hu	
+78317	The soil solution: The nutrient medium for plant growth	Frank K. Cameron		!
+62841	Betty Crocker's Bisquick Cook Book: 157 Recipes and Ideas	Betty Crocker		+k
+61487	133 Quicker Ways to Homemade, with Bisquick	Betty Crocker		+k
+14529	The Old English Physiologus	Cynewulf		fov
+1180	The Sportsman: On Hunting, a Sportsman's Manual, Commonly Called Cynegeticus	Xenophon		hq
+14781	The Elene of Cynewulf translated into English prose	Cynewulf		fhorv
+63928	Arabia: The Cradle of Islam	Samuel Marinus Zwemer		hr
+56314	Zigzag Journeys in the Camel Country: Arabia in Picture and Story	Samuel Marinus Zwemer and Amy E. Zwemer		ht
+15658	Topsy-Turvy Land: Arabia Pictured for Children	Samuel Marinus Zwemer and Amy E. Zwemer		c
+74846	A Moslem seeker after God: showing Islam at its best in the life and teaching of al-Ghazali, mystic and…	Samuel Marinus Zwemer		bhr
+53857	Journael ofte gedenckwaerdige beschrijvinghe van de Oost-Indische Reyse van Willem Ysbrantsz. Bontekoe	Willem Ysbrantsz. Bontekoe	nl	aht
+57872	Die Siedler von Hohenmoor: Ein Buch des Zornes und der Zuversicht	Max Dreyer	de	+
+46248	Belgium	George W. T. Omond		h
+42658	Fletcher of Saltoun	George W. T. Omond		bh
+18670	Bruges and West Flanders	George W. T. Omond		ht
+40931	The Early History of the Scottish Union Question	George W. T. Omond		h
+19692	Peeps at Many Lands: Belgium	George W. T. Omond		t
+41334	My Experiences in a Lunatic Asylum	Herman Charles Merivale		bp
+18398	Diary Written in the Provincial Lunatic Asylum	Mary Huestis Pengilly		+bp
+46179	Two years and four months in a lunatic asylum: from August 20th, 1863 to December 20th, 1865	Hiram Chase		bp
+48455	Ten Years and Ten Months in Lunatic Asylums in Different States	Moses Swan		bhp
+27527	Rules and Regulations of the Insane Asylum of California	Stockton State Hospital		hp
+24404	A Sermon Preached on the Anniversary of the Boston Female Asylum for Destitute Orphans, September 25, 1835	Jonathan Mayhew Wainwright		hr
+42717	Regulations for the establishment and government of the Royal Military Asylum	Duke of York's Royal Military School		h
+397	L'Allegro, Il Penseroso, Comus, and Lycidas	John Milton		o
+76794	Lalla Rookh: An Oriental romance	Thomas Moore		lo
+66924	De l'Allemagne; t.1	Madame de Staël	fr	hq
+52259	L'allegoria dell'autunno: Omaggio offerto a Venezia da Gabriele D'Annunzio	Gabriele D'Annunzio	it	o
+73282	Jeanne d'Arc et l'Allemagne	Léon Bloy	fr	h
+13855	Une politique européenne : la France, la Russie, l'Allemagne et la guerre au Transvaal	Etienne Grosclaude	fr	hz
+67933	De l'Allemagne; t. 2	Madame de Staël	fr	dh
+14439	Lalli; Tuomas piispa; Maunu Tavast	Eino Leino	fi	dfhv
+74819	M. Renan, l'Allemagne et l'athéisme au XIXe siècle	Ernest Hello	fr	qr
+73985	L'Allemand: souvenirs et réflexions d'un prisonnier de guerre	Jacques Rivière	fr	bh
+20573	Lalli: Murhenäytelmä viidessä näytöksessä	Evald Ferdinand Jahnsson	fi	dfv
+57104	Pikku Lallin tähtimaailma	John Bergh	fi	cx
+56944	Pikku Lallin maapallo	John Bergh	fi	ac
+38290	Speciation and Evolution of the Pygmy Mice, Genus Baiomys	Robert L. Packard		s
+41327	New Subspecies of the Rodent Baiomys from Central America	Robert L. Packard		s
+57695	The Savage South Seas	E. Way Elkington		ht
+73418	Myths of the Modocs	Jeremiah Curtin		+fv
+70662	Cultura e opulencia do Brasil por suas drogas e minas: com varias noticias curiosas do modo de fazer o…	André João Antonil	pt	his
+62115	Arte de louceiro: Tratado sobre o modo de fazer as louças de barro mais grossas	Nicolas-Christiern de Thy Milly	pt	j
+69862	Days and hours in a garden	E. V. B.		n
+75773	Two years' captivity in German East Africa: being the personal experiences of Surgeon E. C. H., Royal Navy	E. C. H.		!bhz
+63113	The Lathe of Morpheus; or, The dream song.	E. M.		o
+34735	Il tamburo di fuoco: Dramma africano di calore, colore, rumori, odori	F. T. Marinetti	it	d
+16980	Mia: Romanzo	Memini	it	
+25539	Vojaĝo interne de mia ĉambro	Xavier de Maistre	eo	q
+17665	Mia kontrabandulo	Louisa May Alcott	eo	!h
+63296	Oeuvres de Marcel Schwob. Volume 2 of 2, La lampe de Psyché; Il libro della mia memoria	Marcel Schwob	fr	+fov
+44305	El Mulato Plácido o El Poeta Mártir	Joaquín Lemoine	es	h
+69161	Akli Miklós cs. k. mulattató története	Kálmán Mikszáth	hu	
+17850	La pergamena distrutta	Virginia Mulazzi	it	h
+62178	Fuxloh; oder, Die Taten und Anschläge des Kasper Dullhäubel: Ein Schelmenroman	Hans Watzlik	de	+fuv
+77414	Le debat de Cuidier et de Fortune	Olivier de La Marche	fr	

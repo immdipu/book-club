@@ -1,0 +1,778 @@
+lets-read/7ba4b886-eea0-41b8-80a2-35851ad7c99f	My Red Ball	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/7ba4b886-eea0-41b8-80a2-35851ad7c99f/My-Red-Ball_eng_PORTRAIT_V12024.04.03T092827+0000.pdf	https://letsread-images.hamropatro.com/eASERtKH_VOjIdMgw3AybHMQ3is=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/af65207c-217f-42f6-9fb4-f022a8681b6a.PNG
+lets-read/2233b7e5-e799-4528-9a60-52c941bc8471	Ledile's Red Balloon	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/2233b7e5-e799-4528-9a60-52c941bc8471/Lediles-Red-Balloon_eng_PORTRAIT_V12024.04.03T145419+0000.pdf	https://letsread-images.hamropatro.com/q8xoBdpRKSmA_YrwSDj4KcUv0NE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f3f1595c-1ef0-46ac-8929-d39a83a6c292.jpg
+lets-read/674e742b-7ca8-4e1b-9b81-9542f47dcda0	The Lost Ball	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/674e742b-7ca8-4e1b-9b81-9542f47dcda0/The-Lost-Ball_eng_PORTRAIT_V12024.04.04T040038+0000.pdf	https://letsread-images.hamropatro.com/KekzXUvR23xaSwM8XMUiAX2QPEI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/45d5609f-76cd-4439-b909-c6377ea223fb.jpg
+lets-read/f038c107-6835-414a-9804-ac0a029fc8f8	Bittu’s Colorful Ball	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f038c107-6835-414a-9804-ac0a029fc8f8/बिट्टुको-बुट्टे-बल__PORTRAIT_V12024.04.03T180258+0000.pdf	https://letsread-images.hamropatro.com/AQWJmFAtJZHqbrLuIvuR_SCqgYo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b7f1ac75-4fe9-428d-a98d-ab4121a010a1.jpg
+lets-read/14745090-7f45-4c7b-bf27-56d495b3388b	Blowing Up Balloons	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/14745090-7f45-4c7b-bf27-56d495b3388b/फुक्दा-फुक्दै-बेलुन__PORTRAIT_V12024.04.03T180559+0000.pdf	https://letsread-images.hamropatro.com/roeCoBgvUjDiyC7tsjVZTBqarcU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/cb65c7b1-d8f9-4bba-982d-f6dfa3b83078.jpg
+25480	The Book of Brave Old Ballads			+fov
+23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fov
+1030	The Cavalier Songs and Ballads of England from 1642 to 1684			ho
+28222	Due West; Or, Round the World in Ten Months	Maturin M. Ballou		t
+5265	The Ball and the Cross	G. K. Chesterton		qx
+2819	Barrack-room ballads	Rudyard Kipling		+o
+26604	Pearls of Thought	Maturin M. Ballou		
+28744	Ballads of Robin Hood and other Outlaws	Frank Sidgwick		+fov
+39627	English and Scottish Ballads, Volume V			+fov
+26438	Are the Effects of Use and Disuse Inherited?	W. P. Ball		qs
+301	The Ballad of Reading Gaol	Oscar Wilde		+o
+2298	Great Astronomers	Robert S. Ball		bh
+63116	The English and Scottish popular ballads, volume 4 (of 5)			+fv
+33471	Stories and Ballads of the Far Past	Nora K. Chadwick		!fv
+35402	Poems & Ballads (First Series)	Algernon Charles Swinburne		o
+22175	Stories from the Ballads, Told to the Children	Mary Macgregor		+cfv
+45652	Jack Ballington, Forester	John Trotwood Moore		+
+649	Ancient Poems, Ballads, and Songs of the Peasantry of England			fov
+4548	Cinq Semaines En Ballon	Jules Verne	fr	a
+864	The Master of Ballantrae: A Winter's Tale	Robert Louis Stevenson		ah
+21721	The Coral Island	R. M. Ballantyne		a
+259	Ballads of a Cheechako	Robert W. Service		!ao
+52761	Salt-Water Ballads	John Masefield		!o
+54023	Cambridge Papers	W. W. Rouse Ball		h
+7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou
+31726	Poems and Ballads of Heinrich Heine	Heinrich Heine		o
+18048	Football days: memories of the game and of the men behind the ball	William H. Edwards		b
+23493	Under the Waves: Diving in Deep Waters	R. M. Ballantyne		a
+899	Wonderful Balloon Ascents; Or, The Conquest of the Skies	Fulgence Marion		hs
+63550	The Art of Ballet	Mark Edward Perugini		hj
+45242	Popular British Ballads, Ancient and Modern, Vol. 2 (of 4)			+fov
+357	A Dream of John Ball; and, A King's Lesson	William Morris		h
+413	Ballads	Robert Louis Stevenson		fov
+8912	Lyrical Ballads with Other Poems, 1800, Volume 2	William Wordsworth		o
+40760	Fifty Years in Chains; or, the Life of an American Slave	Charles Ball		bh
+61732	Experimental Mechanics	Robert S. Ball		
+42585	The Ballads & Songs of Derbyshire			fjov
+65524	Modern Street Ballads			+o
+22081	Parodies of Ballad Criticism (1711-1787)	William Wagstaffe and George Canning		!u
+62474	The English and Scottish popular ballads, volume 3 (of 5)			+fv
+45241	Popular British Ballads, Ancient and Modern, Vol. 1 (of 4)			+fov
+1054	A Collection of Ballads	Andrew Lang		+fov
+27401	Poems & Ballads (Second Series)	Algernon Charles Swinburne		o
+20860	The Butterfly's Ball and the Grasshopper's Feast	William Roscoe		co
+40758	Genius in Sunshine and Shadow	Maturin M. Ballou		
+40559	The Güegüence; A Comedy Ballet in the Nahuatl-Spanish Dialect of Nicaragua			dfuv
+11602	The World of Ice	R. M. Ballantyne		a
+15348	Blown to Bits; or, The Lonely Man of Rakata	R. M. Ballantyne		ah
+45736	Ballades and Rondeaus, Chants Royal, Sestinas, Villanelles, etc.			o
+21744	The Lifeboat	R. M. Ballantyne		a
+45299	The Russian Ballet	Ellen Terry		j
+2732	Ballads	William Makepeace Thackeray		+ho
+45244	Popular British Ballads, Ancient and Modern, Vol. 4 (of 4)			+fov
+995	Ballads of a Bohemian	Robert W. Service		+!o
+44135	Albert Ballin	Bernhard Huldermann		bh
+73879	The geography and geology of south-eastern Egypt	John Ball		s
+757	Fifty "Bab" Ballads: Much Sound and Little Sense	W. S. Gilbert		ou
+6357	Snowflakes and Sunbeams; Or, The Young Fur-traders: A Tale of the Far North	R. M. Ballantyne		ac
+21726	Deep Down, a Tale of the Cornish Mines	R. M. Ballantyne		a
+45243	Popular British Ballads, Ancient and Modern, Vol. 3 (of 4)			+o
+63456	Andreas Vesalius, the Reformer of Anatomy	James Moores Ball		bh
+70700	Journal of a tour in Marocco and the Great Atlas	Joseph Dalton Hooker and John Ball		anst
+24236	Time and Tide: A Romance of the Moon	Robert S. Ball		hs
+47607	The Ballads and Songs of Yorkshire			+fov
+41044	English and Scottish Ballads, Volume VII			o
+71104	The English and Scottish popular ballads, volume 5 (of 5)			+o
+21728	The Dog Crusoe and his Master	R. M. Ballantyne		ac
+795	Ballads and Lyrics of Old France, with Other Poems			o
+931	The Bab Ballads	W. S. Gilbert		ou
+21699	The Rover of the Andes: A Tale of Adventure on South America	R. M. Ballantyne		a
+47430	Fanny Campbell, The Female Pirate Captain: A Tale of The Revolution	Maturin M. Ballou		ahlz
+2831	A Bundle of Ballads			+fov
+32167	The Ballad of St. Barbara, and Other Verses	G. K. Chesterton		o
+23665	The Peacock 'At Home' AND The Butterfly's Ball AND The Fancy Fair	Catherine Ann Turner Dorset and William Roscoe		cfov
+18726	Poems and Ballads (Third Series)	Algernon Charles Swinburne		o
+21720	Charlie to the Rescue	R. M. Ballantyne		a
+21707	Ungava	R. M. Ballantyne		ah
+42566	The Spook Ballads	William Theodore Parkes		fouv
+19975	Base-ball: How to become a player, with the origin, history and explanation of the game	John Montgomery Ward		h
+16003	The Black Baronet; or, The Chronicles Of Ballytrain	William Carleton		
+49985	The Story of Jack Ballister's Fortunes	Howard Pyle		+ah
+21702	Shifting Winds: A Tough Yarn	R. M. Ballantyne		a
+43825	English and Scottish Ballads, Volume VIII			+fv
+3138	Ballades & Rhymes from Ballades in Blue China and Rhymes a la Mode	Andrew Lang		o
+29747	Aztec Land	Maturin M. Ballou		ht
+54452	The Bab Ballads, with Which Are Included Songs of a Savoyard	W. S. Gilbert		ou
+53148	Ballads of Bravery			+o
+7535	A Book of Old Ballads — Complete			+!fov
+21749	Man on the Ocean: A Book about Boats and Ships	R. M. Ballantyne		ach
+43809	Benjamin Franklin and the First Balloons	Benjamin Franklin		hs
+21714	The Red Eric	R. M. Ballantyne		a
+54211	American War Ballads and Lyrics, Volume 2 (of 2)			ho
+40091	The Solution of the Pyramid Problem; or, Pyramid Discoveries	Robert Ballard		hjs
+37738	English and Scottish Ballads, Volume II			+fov
+15370	Bab Ballads and Savoy Songs	W. S. Gilbert		ou
+21746	The Lighthouse	R. M. Ballantyne		a
+6062	Pike County Ballads and Other Poems	John Hay		+o
+43021	Baseball Joe on the Giants; or, Making Good as a Ball Twirler in the Metropolis	Lester Chadwick		+!ac
+45240	Frontier Ballads	Joseph Mills Hanson		o
+54851	Welsh Poems and Ballads			fov
+21734	The Golden Dream: Adventures in the Far West	R. M. Ballantyne		a
+39766	English and Scottish Ballads, Volume VI			+fov
+23492	Fast in the Ice: Adventures in the Polar Regions	R. M. Ballantyne		+a
+29000	The Macdermots of Ballycloran	Anthony Trollope		
+17503	Os meus amores: contos e balladas	Trindade Coelho	pt	y
+454	The Breitmann Ballads	Charles Godfrey Leland		ou
+15689	Gascoyne, The Sandal-Wood Trader: A Tale of the Pacific	R. M. Ballantyne		a
+21754	The Ocean and Its Wonders	R. M. Ballantyne		ns
+9405	The Book of Old English Ballads	George Wharton Edwards		o
+49624	Ballad of the Lost Hare	Margaret Sidney		+co
+42601	The Expositor's Bible: The Prophecies of Jeremiah	C. J. Ball		bhr
+43715	Meteoric astronomy: A treatise on shooting-stars, fire-balls, and aerolites	Daniel Kirkwood		s
+38037	English and Scottish Ballads, Volume III			+fov
+21709	The Walrus Hunters: A Romance of the Realms of Ice	R. M. Ballantyne		ah
+4957	The Heart's Secret; Or, the Fortunes of a Soldier: a Story of Love and the Low Latitudes.	Maturin M. Ballou		hl
+45234	After Prison--What?	Maud Ballington Booth		b
+24617	The Wild Man of the West: A Tale of the Rocky Mountains	R. M. Ballantyne		a
+45173	Ballades and Verses Vain	Andrew Lang		o
+67784	Sussex, Painted by Wilfrid Ball	Hilaire Belloc		ht
+41298	English Songs and Ballads			+o
+60318	Star-land: Being Talks With Young People About the Wonders of the Heavens	Robert S. Ball		cs
+21727	Digging for Gold: Adventures in California	R. M. Ballantyne		ah
+9500	Farm Ballads	Will Carleton		o
+52513	Notes of a naturalist in South America	John Ball		nt
+41230	Ballads of Books			o
+4675	The Sea-Witch; Or, The African Quadroon: A Story of the Slave Coast	Maturin M. Ballou		ah
+70869	The Ballantyne Press and its founders, 1796-1908			h
+37518	The Butterflys' Ball			co
+23385	Saved by the Lifeboat	R. M. Ballantyne		a
+21692	The Pirate City: An Algerine Tale	R. M. Ballantyne		ah
+40379	Trench Ballads, and Other Verses	Erwin Clarkson Garrett		hoz
+21735	The Floating Light of the Goodwin Sands	R. M. Ballantyne		a
+16715	Sir Walter Scott as a Critic of Literature	Margaret Ball		
+3305	Ballads of Peace in War	Michael Earls		o
+21730	Erling the Bold	R. M. Ballantyne		ahl
+23888	The Elephant's Ball, and Grand Fete Champetre	W. B.		co
+11351	Cape Cod Ballads, and Other Verse	Joseph Crosby Lincoln		o
+21696	Red Rooney: The Last of the Crew	R. M. Ballantyne		a
+21703	Silver Lake	R. M. Ballantyne		a
+23505	Freaks on the Fells: Three Months' Rustication	R. M. Ballantyne		u
+48797	Ballads of Beauty			+o
+21733	The Giant of the North: Pokings Round the Pole	R. M. Ballantyne		a
+23267	The Cannibal Islands: Captain Cook's Adventure in the South Seas	R. M. Ballantyne		abh
+5672	The Voice on the Wire	Eustace Hale Ball		e
+20477	The Book of Ballads, edited by Bon Gaultier [pseud.]	Theodore Martin and William Edmondstoune Aytoun		ou
+63858	Story-Telling Ballads			+!cfov
+9048	Ballads, Founded on Anecdotes Relating to Animals	William Hayley		+co
+25511	Ballads of Mystery and Miracle and Fyttes of Mirth	Frank Sidgwick		+fov
+11038	En ballon! Pendant le siege de Paris	Gaston Tissandier	fr	hz
+933	More Bab Ballads	W. S. Gilbert		ou
+21704	Six Months at the Cape	R. M. Ballantyne		at
+54799	Balloons, Airships, and Flying Machines	Gertrude Bacon		h
+21758	Hudson Bay	R. M. Ballantyne		ah
+34036	The Story of Malta	Maturin M. Ballou		h
+1305	The Ball at Sceaux	Honoré de Balzac		
+50335	American War Ballads and Lyrics, Volume 1 (of 2)			hoz
+53158	The New Eldorado: A Summer Journey to Alaska	Maturin M. Ballou		hnt
+16085	A Voyage in a Balloon (1852)	Jules Verne		ax
+49473	The Little Ball O' Fire; or, the Life and Adventures of John Marston Hall	G. P. R. James		ah
+21716	The Battery and the Boiler: Adventures in Laying of Submarine Electric Cables	R. M. Ballantyne		a
+21745	The Life of a Ship	R. M. Ballantyne		+ac
+59880	Bird Biographies	Alice Eliza Ball		n
+21752	My Doggie and I	R. M. Ballantyne		a
+38416	English and Scottish Ballads, Volume IV			+fv
+21750	Martin Rattler	R. M. Ballantyne		ac
+21725	The Coxswain's Bride; also, Jack Frost and Sons; and, A Double Rescue	R. M. Ballantyne		al
+23373	The Eagle Cliff	R. M. Ballantyne		al
+21694	The Prairie Chief	R. M. Ballantyne		a
+21736	The Gorilla Hunters	R. M. Ballantyne		a
+21755	Personal Reminiscences in Book Making, and Some Short Stories	R. M. Ballantyne		by
+20469	Ballads of Romance and Chivalry	Frank Sidgwick		o
+21740	The Iron Horse	R. M. Ballantyne		
+76941	Naval songs and ballads			hoz
+36946	Biography of Rev. Hosea Ballou	Maturin M. Ballou		bhr
+21739	Hunting the Lions	R. M. Ballantyne		a
+23371	Blown to Bits: The Lonely Man of Rakata, the Malay Archipelago	R. M. Ballantyne		ah
+4795	The Circassian Slave, or, the Sultan's favorite : a story of Constantinople and the Caucasus	Maturin M. Ballou		ahl
+21753	The Norsemen in the West	R. M. Ballantyne		ah
+36963	Equatorial America	Maturin M. Ballou		t
+21202	Fighting the Whales	R. M. Ballantyne		+a
+23380	Fighting the Flames	R. M. Ballantyne		ah
+21748	Black Ivory	R. M. Ballantyne		ah
+27874	Foot-prints of Travel; Or, Journeyings in Many Lands	Maturin M. Ballou		t
+2430	Romantic Ballads, Translated from the Danish; and Miscellaneous Pieces			+fov
+10929	The Dog Crusoe and His Master: A Story of Adventure in the Western Prairies	R. M. Ballantyne		a
+76664	Ballads of American bravery			o
+48281	The China Painter Instruction Book	George Erhart Balluff		j
+44062	The Crystal Ball	Roy J. Snell		+!ace
+28424	Tales From Scottish Ballads	Elizabeth W. Grierson		afv
+12681	Us and the Bottle Man	Edith Ballinger Price		+!ac
+21706	Twice Bought	R. M. Ballantyne		a
+55342	Pine Tree Ballads: Rhymed Stories of Unplaned Human Natur' up in Maine	Holman Day		+ou
+47225	Ballads and Poems of Tragic Life	George Meredith		+o
+2371	The Filigree Ball	Anna Katharine Green		e
+21697	The Red Man's Revenge: A Tale of The Red River Flood	R. M. Ballantyne		ah
+21732	Fort Desolation: Red Indians and Fur Traders of Rupert's Land	R. M. Ballantyne		a
+21747	The Lonely Island: The Refuge of the Mutineers	R. M. Ballantyne		ah
+37031	English and Scottish Ballads, Volume I			+fov
+74910	Airopaidia: Containing the narrative of a balloon excursion from Chester, the eighth of September, 1785, taken…	Thomas Baldwin		hst
+21738	Hunted and Harried	R. M. Ballantyne		h
+25281	Briefless Ballads and Legal Lyrics	James Williams		ou
+67152	Ballads and Other Poems	George Lansing Raymond		+ho
+63234	Dirigible Balloons	Charles B. Hayward		h
+21751	The Middy and the Moors: An Algerine Story	R. M. Ballantyne		a
+21756	Philosopher Jack	R. M. Ballantyne		a
+7935	Ballad Book			+fov
+21823	The Butterfly's Ball and the Grasshopper's Feast	R. M. Ballantyne and William Roscoe		cu
+19652	A Ball Player's Career	Adrian C. Anson		bh
+21708	Up in the Clouds: Balloon Voyages	R. M. Ballantyne		h
+12631	The Seven Little Sisters Who Live on the Round Ball That Floats in the Air	Jane Andrews		c
+21737	The Garret and the Garden; Or, Low Life High Up	R. M. Ballantyne		
+52619	The Medici Balls: Seven little journeys in Tuscany	Anna R. Sheldon and Marjorie Moyca Newell		ht
+15618	The Loving Ballad of Lord Bateman	Charles Dickens and William Makepeace Thackeray		fouv
+21729	Dusty Diamonds Cut and Polished: A Tale of City Arab Life and Adventure	R. M. Ballantyne		ac
+23372	The Buffalo Runners: A Tale of the Red River Plains	R. M. Ballantyne		a
+21715	Away in the Wilderness	R. M. Ballantyne		a
+33038	Due North; or, Glimpses of Scandinavia and Russia	Maturin M. Ballou		t
+76127	Duar the accursed	Clifford Ball		+axy
+11236	Old Ballads			+fov
+18268	Ballads of Lost Haven: A Book of the Sea	Bliss Carman		+o
+7533	A Book of Old Ballads — Volume 3			+!fov
+23263	The Fugitives: The Tyrant Queen of Madagascar	R. M. Ballantyne		ah
+20624	Ballads of Scottish Tradition and Romance			+fov
+21698	Rivers of Ice	R. M. Ballantyne		
+25961	Bib Ballads	Ring Lardner		ou
+47975	Motor Matt's Hard Luck; or, The Balloon-House Plot	Stanley R. Matthews		+a
+21741	The Island Queen	R. M. Ballantyne		a
+1919	Grand'ther Baldwin's Thanksgiving, with Other Ballads and Poems	Horatio Alger		+o
+74284	Danish ballads			+fov
+7534	A Book of Old Ballads — Volume 4			+!fov
+47820	Die Falkner vom Falkenhof. Zweiter Band.	Eufemia von Adlersfeld-Ballestrem	de	l
+34037	Under the Southern Cross	Maturin M. Ballou		t
+48851	A Balloon Ascension at Midnight	George Eli Hall		a
+28774	Finnish Arts; Or, Sir Thor and Damsel Thure, a Ballad			+fov
+21718	The Big Otter	R. M. Ballantyne		a
+29713	The Balladists	John Geddie		o
+21712	The Young Fur Traders	R. M. Ballantyne		ah
+26787	Alf the Freebooter, Little Danneved and Swayne Trost, and Other Ballads			+afov
+23262	Chasing the Sun	R. M. Ballantyne		a
+21813	The Madman and the Pirate	R. M. Ballantyne		a
+67736	The Chemical Constituents of Piper Methysticum	Alice A. Ball		s
+67808	Winchester, Painted by Wilfrid Ball	Telford Varley		hjt
+47827	Die Falkner vom Falkenhof. Erster Band.	Eufemia von Adlersfeld-Ballestrem	de	
+32812	History of Cuba; or, Notes of a Traveller in the Tropics	Maturin M. Ballou		ht
+21695	Life in the Red Brigade: London Fire Brigade	R. M. Ballantyne		a
+21742	Jarwin and Cuffy	R. M. Ballantyne		a
+40218	Die letzte Freude	Emmy Ball-Hennings	de	+o
+23274	Lost in the Forest: Wandering Will's Adventures in South America	R. M. Ballantyne		a
+21693	Post Haste	R. M. Ballantyne		a
+51160	XXXII Ballades in Blue China [1885]	Andrew Lang		o
+29103	Grimhild's Vengeance: Three Ballads	George Borrow		fov
+56352	Mastro da Ballo	Ercole Santucci Perugino	it	
+63603	Andrée and His Balloon	Henri Lachambre and Alexis Machuron		aht
+11564	An Essay on War, in Blank Verse; Honington Green, a Ballad; the Culprit, an Elegy; and Other Poems, on Various…	Nathaniel Bloomfield		o
+62653	The Ball of Fire	George Randolph Chester and Lillian Chester		!l
+28986	Young Swaigder; or, The Force of Runes, and Other Ballads	George Borrow		+fov
+4956	The Duke's Prize; a Story of Art and Heart in Florence	Maturin M. Ballou		hl
+73366	Baharia Oasis: Its topography and geology	John Ball and H. J. L. Beadnell		s
+2889	Flametti: oder vom Dandysmus der Armen	Hugo Ball	de	
+27409	The King's Wake, and Other Ballads	George Borrow		+fov
+68120	Army Pulse Radiation Facility	U.S. Army Ballistic Research Laboratory		s
+8225	A Series of Letters, in Defence of Divine Revelation	Hosea Ballou		qr
+59080	The Earth's Beginning	Robert S. Ball		s
+39020	Bert Wilson's Fadeaway Ball	J. W. Duffield		c
+65065	Base-ball Ballads	Grantland Rice		+o
+23388	Wrecked but not Ruined	R. M. Ballantyne		a
+31923	The Pearl of India	Maturin M. Ballou		t
+26793	The Expedition to Birting's Land, and Other Ballads			+fov
+18759	From the ball-room to hell	Thomas A. Faulkner		qr
+21691	The Pioneers	R. M. Ballantyne		ah
+26792	Grimmer and Kamper, The End of Sivard Snarenswayne, and Other Ballads			+fov
+7532	A Book of Old Ballads — Volume 2			!fov
+14130	The Outdoor Chums on the Gulf; Or, Rescuing the Lost Balloonists	Quincy Allen		+ac
+21705	In the Track of the Troops	R. M. Ballantyne		az
+23389	Handbook to the new Gold-fields	R. M. Ballantyne		ht
+74421	Foot-ball: its history for five centuries	Montague Shearman and James Edmund Vincent		h
+23370	The Battle and the Breeze	R. M. Ballantyne		ah
+31092	Hero Stories from American History	Albert F. Blaisdell and Francis Kingsley Ball		ch
+35602	The Romantic Scottish Ballads: Their Epoch and Authorship	Robert Chambers		
+35479	Songs and Ballads of the Southern People: 1861-1865			+ho
+23271	Sunk at Sea	R. M. Ballantyne		a
+62600	The Russian Ballet	A. E. Johnson		hj
+27473	Hafbur and Signe: a ballad			+flov
+21757	The Hot Swamp	R. M. Ballantyne		ah
+23384	Gascoyne, the Sandal-Wood Trader	R. M. Ballantyne		ah
+21713	The Young Trawler	R. M. Ballantyne		ac
+27502	Sketch of Handel and Beethoven	Thomas Hanly Ball		bj
+21710	The Crew of the Water Wagtail	R. M. Ballantyne		ah
+68926	Stories and ballads for young folks	Ellen Tracy Alden		+coy
+7531	A Book of Old Ballads — Volume 1			+!fov
+21719	Blue Lights: Hot Work in the Soudan	R. M. Ballantyne		a
+64039	The Blue Balloon: A Tale of the Shenandoah Valley	Reginald Horsley		+ah
+21743	Jeff Benson, or the Young Coastguardsman	R. M. Ballantyne		a
+23381	The Thorogood Family	R. M. Ballantyne		
+27408	Mollie Charane, and Other Ballads			+fov
+68531	Elfin land: and other poems	Benjamin West Ball		fov
+23272	The Story of the Rock	R. M. Ballantyne		ah
+21701	The Settler and the Savage	R. M. Ballantyne		ah
+75423	My life and balloon experiences: With a supplementary chapter on military ballooning	Henry Tracey Coxwell		ab
+24086	Over the Rocky Mountains: Wandering Will in the Land of the Redskin	R. M. Ballantyne		ah
+21717	Battles with the Sea	R. M. Ballantyne		h
+30130	Due South; or, Cuba Past and Present	Maturin M. Ballou		ht
+11216	The Happy Venture	Edith Ballinger Price		+!c
+36954	City Ballads	Will Carleton		+o
+10029	The Hunt Ball Mystery	William Magnay		e
+15156	Balloons	Elizabeth Bibesco		y
+62096	The Ballad of Venus Nell	Nelson S. Bond		+!x
+77091	Problems of the Libyan Desert	John Ball		s
+23377	The Lively Poll: A Tale of the North Sea	R. M. Ballantyne		a
+76443	Tennis for girls	Florence A. Ballin		!
+31331	The Ballotless Victim of One-Party Governments	Archibald Henry Grimké		h
+36617	The Ballad of the Quest	Virna Sheard		+o
+31319	Ball's Bluff: An Episode and Its Consequences to Some of Us	Charles Lawrence Peirson		bhz
+68884	Ballada a néma férfiakról: Novellák	Frigyes Karinthy	hu	y
+65625	The first of May: a new version of a celebrated modern ballad	Anna H. Drury		ou
+15814	Lauluja ja ballaadeja	Robert Burns	fi	o
+72691	Lauluja ja ballaadeja	Aino Kallas	fi	fov
+62596	Román népdalok és balladák	Gergely Moldován	hu	fov
+lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous Play for Children	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/757f3d60-3eab-489d-80cb-a28cd8d6c016/Long-Live-Friendship!-A-Humorous-Play-for-Children__PORTRAIT_V12024.04.03T181359+0000.pdf	https://letsread-images.hamropatro.com/FLvImW1-wuBxDGigIXrfHrRs7oI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ef2b7af6-4e6b-4712-b7a4-d9b023b7f0c4.jpg
+23243	Mister Galgenstrick: und andere Humoresken	Karl Ettlinger	de	+uy
+23432	Masterpieces of Mystery in Four Volumes: Mystic-Humorous Stories			ewy
+71091	Father Duffy's story: a tale of humor and heroism, of life and death with the Fighting Sixty-ninth	Francis Patrick Duffy		bhz
+21196	Little Masterpieces of American Wit and Humor, Volume I			uy
+50874	Humour, Wit, & Satire of the Seventeenth Century			u
+29363	Henry Esmond; The English Humourists; The Four Georges	William Makepeace Thackeray		h
+18464	The Wit and Humor of America, Volume I. (of X.)			ouy
+3695	Every Man out of His Humour	Ben Jonson		du
+44801	Four Hundred Humorous Illustrations			ju
+13515	Bracebridge Hall, or The Humorists	Washington Irving		u
+15585	Humorous Masterpieces from American Literature			uy
+43223	The World's Best Poetry, Volume 09: Of Tragedy: of Humour			+o
+3694	Every Man in His Humour	Ben Jonson		+d
+23972	The Book of Humorous Verse			+ou
+26388	A Humorous History of England	Charles Harrison		hu
+56949	The Humour of America			u
+45784	Gallery of Comicalities; Embracing Humorous Sketches	Robert Cruikshank and others		+u
+50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy
+43996	The American Joe Miller: A Collection of Yankee Wit and Humor			u
+40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hu
+24434	The Wit and Humor of America, Volume X (of X)			uy
+19324	The Wit and Humor of America, Volume VI. (of X.)			uy
+44432	Four Hundred Humorous Illustrations, Vol. 2 (of 2)			ju
+41249	Among the Humorists and After Dinner Speakers, Vol. 1			+uy
+12651	The Humour of Homer and Other Essays	Samuel Butler		
+40320	Mr. Punch Afloat: The Humours of Boating and Sailing			+u
+44561	Tales of Humour, Gallantry & Romance, Selected and Translated from the Italian			luy
+67576	Thistledown: A Book of Scotch Humour, Character, Folk-lore, Story & Anecdote	Robert Ford		fuv
+44431	Four Hundred Humorous Illustrations, Vol. 1 (of 2)			ju
+47929	Little Masterpieces of American Wit and Humor, Volume II			uy
+18734	The Wit and Humor of America, Volume III. (of X.)			uy
+25489	Peck's bad boy abroad: Being a humorous description of the bad boy and his dad in their journeys through…	George W. Peck		tu
+49309	Mr. Punch's Scottish Humour			+u
+45386	Lincolniana; Or, The Humors of Uncle Abe	Andrew Adderup		u
+31195	English Caricaturists and Graphic Humourists of the Nineteenth Century.	Graham Everitt		hju
+18465	The Wit and Humor of America, Volume II. (of X.)			ouy
+74088	Famous funny fellows: Brief biographical sketches of American humorists	William Montgomery Clemens		bu
+18776	The Wit and Humor of America, Volume IV. (of X.)			ouy
+47194	Humorous Hits and How to Hold an Audience			u
+18906	History of English Humour, Vol. 2	A. G. K. L'Estrange		u
+48245	Mr. Punch's Irish Humour in Picture and Story			u
+50681	Deutsche Humoristen, 6. Band (von 8)	E. T. A. Hoffmann and others	de	uy
+19323	The Wit and Humor of America, Volume V. (of X.)			ou
+40872	The History of the Hen Fever. A Humorous Record	Geo. P. Burnham		u
+18300	History of English Humour, Vol. 1	A. G. K. L'Estrange		hpqu
+68835	The humour of Ireland			fuv
+68163	An outline of humor			hu
+44517	Points of Humour, Part 1 (of 2)			u
+30131	Nye and Riley's Wit and Humor (Poems and Yarns)	Bill Nye and James Whitcomb Riley		ou
+30480	The Humors of Falconbridge	Falconbridge		uy
+38146	Mr. Punch on the Warpath: Humours of the Army, the Navy and the Reserve Forces			u
+45748	Mr. Punch with Rod and Gun: The Humours of Fishing and Shooting			+u
+42400	Mr. Punch's Book of Love: Being the Humours of Courtship and Matrimony			u
+41732	Scotch Wit and Humor	W. H. Howe		u
+55914	Deutsche Humoristen, 8. Band (von 8)	Otto Julius Bierbaum and others	de	+uy
+48096	Mr. Punch in Society: Being the Humours of Social Life			u
+6652	The Humorous Poetry of the English Language; from Chaucer to Saxe			ou
+52066	Verses popular and humorous	Henry Lawson		+o
+36775	Humorous Readings and Recitations, in Prose and Verse			ouy
+38586	Mr. Punch's Cockney Humour			+u
+52986	Deutsche Humoristen, 4. und 5. Band (von 8)		de	+ou
+52985	Deutsche Humoristen, 1. Band (von 8)	Peter Rosegger and others	de	uy
+64642	Frontier Humor in Verse, Prose and Picture	Palmer Cox		ouy
+54367	A Blundering Boy: A Humorous Story	Bruce Weston Munro		cu
+50045	The Art of Kissing: Curiously, Historically, Humorously, Poetically Considered	Will Rossiter		hou
+69530	The humour of Spain.			uy
+16233	An Essay towards Fixing the True Standards of Wit, Humour, Railery, Satire, and Ridicule (1744)	Corbyn Morris		!q
+19325	The Wit and Humor of America, Volume VII. (of X.)			u
+16858	Wit, humor, reason, rhetoric, prose, poetry and story woven into eight popular lectures	George W. Bain		u
+71712	The humour of Italy			uy
+44518	Points of Humour, Part 2 (of 2)			uy
+55260	Humours of '37, Grave, Gay and Grim: Rebellion Times in the Canadas	Robina Lizars and Kathleen Macfarlane Lizars		h
+37430	The Sin of Monsieur Pettipon, and other humorous tales	Richard Edward Connell		+uy
+71756	The humour of Russia			+!uy
+49653	Stories from the trenches: humorous and lively doings of our boys "over there"	Carleton B. Case		huyz
+40593	School-Room Humour	T. J. Macnamara		+u
+53459	Deutsche Humoristen, 7. Band (von 8)	Ottomar Enking and others	de	uy
+18430	Our Elizabeth: A Humour Novel	Florence A. Kilpatrick		u
+48425	Deutsche Humoristen, 3. Band (von 8)	Hans Hoffmann and others	de	+uy
+69580	Colonial facts and fictions: Humorous sketches	John Milne		uy
+9864	Humoresque: A Laugh on Life with a Tear Behind It	Fannie Hurst		+!u
+35848	Gaudeamus! Humorous Poems	Joseph Victor von Scheffel		ou
+49636	Satiro-Mastix; or, the Vntrussing of the Humorous Poet	Thomas Dekker		+du
+62969	Humorists of the Pencil: Phil May	Phil May		+ju
+72064	The book of Scottish story: historical, humorous, legendary, and imaginative, selected from the works of…			fuvy
+69421	The humour of Germany			u
+8141	Mr. Hawkins' Humorous Adventures	Edgar Franklin		+!u
+18262	Contes humoristiques - Tome I	Alphonse Allais	fr	uy
+44309	Escuela de Humorismo: Novelas.—Cuentos.	Guillermo Díaz-Caneja	es	uy
+39777	Cowboy life on the sidetrack: being an extremely humorous and sarcastic story of the trials and tribulations…	Frank Benton		u
+39968	Lancashire Humour	Thomas Newbigging		u
+49863	Traits of American Humour, Vol. 1 of 3			uy
+49865	Traits of American Humour, Vol. 3 of 3			u
+45037	Hebrew Humor and Other Essays	J. Chotzner		u
+35891	Humours of Irish Life			fuv
+39546	Wit and Humor of the Bible: A Literary Study	Marion D. Shutter		ru
+74708	German wit and humor: A collection from various sources classified under appropriate subject headings	Minna Sophie Marie Baumann Downes		+fuv
+29022	Mr. Punch Awheel: The Humours of Motoring and Cycling			u
+19220	Irish Wit and Humor			bu
+47318	Deutsche Humoristen, 2. Band (von 8)	Clemens Brentano and others	de	uy
+64761	The humour of Holland			+u
+24432	The Wit and Humor of America, Volume VIII (of X)			u
+30551	The Humourous Story of Farmer Bumpkin's Lawsuit	Richard Harris		u
+25041	Humour of the North	Lawrence J. Burpee		uy
+34952	Nas trevas: Sonetos sentimentaes e humoristicos	Camilo Castelo Branco	pt	o
+15247	John Henry Smith: A humorous romance of outdoor life	Frederick Upham Adams		+lu
+49699	The Merry Andrew; or, The Humours of a Fair.			+cu
+34676	Mr. Punch's Country Life: Humours of Our Rustics			u
+48397	Luotsina Mississippi-joella: Humoristinen kertomus	Mark Twain	fi	u
+51795	Taivasko vai helvetti y.m. humoreskeja	Mark Twain	fi	uy
+38053	The Coo-ee Reciter: Humorous, Pathetic, Dramatic, Dialect, Recitations & Readings			+ou
+42372	Az igazi humoristák: Cikkek a magyar nép humoráról	Kálmán Mikszáth	hu	u
+73479	Erinnerungen eines alten Leipzigers: Humoristische Chronika aus Leipzigs jüngerer Vergangenheit	Adolf Lippold	de	hu
+12040	Beaumont and Fletcher's Works, Vol. 02 of 10: the Humourous Lieutenant	John Fletcher and Francis Beaumont		+du
+31486	The Monkey's Frolic: A Humorous Tale, in Verse			cou
+54409	New England Joke Lore: The Tonic of Yankee Humor	Arthur G. Crandall		uy
+36177	Mr. Punch on Tour: The Humour of Travel at Home and Abroad			tu
+49268	Die Mädchen des Pensionats: Humoreske	Ernst Eckstein	de	u
+55621	Humors Looking Glasse	Samuel Rowlands		ou
+24433	The Wit and Humor of America, Volume IX (of X)			+ouy
+36678	The Puddleford Papers; Or, Humors of the West	Henry Hiram Riley		u
+49381	Humoresken (Zweites Bändchen)	Ernst Eckstein	de	uy
+63244	Les Jeunes-France: romans goguenards; suivis de Contes humoristiques	Théophile Gautier	fr	uy
+49864	Traits of American Humour, Vol. 2 of 3			u
+65060	Wit, Humor, and Shakspeare: Twelve Essays	John Weiss		
+39115	Geoffery Gambado: or, A simple remedy for hypochondriacism and melancholy splenetic humours	Richard Cobbold		u
+8298	Komik und Humor: Eine Psychologische-Ästhetische Untersuchung	Theodor Lipps	de	pqu
+71010	The British soldier: his courage and humour	E. J. Hardy		hz
+69216	Sheared cream o' wit: A classified compilation of the best wit and humor	Carl J. Mittler		+u
+4624	Off-Hand Sketches, a Little Dashed with Humor	T. S. Arthur		+uy
+75693	Vom köstlichen Humor: Eine Auslese aus der humoristischen Literatur alter und neuer Zeit		de	+uy
+6662	Little Citizens: The Humours of School Life	Myra Kelly		+cuy
+36529	Mr. Punch at the Play: Humours of Music and the Drama			du
+6313	Masterpieces of American Wit and Humor			uy
+70202	Le parfum de la Dame Noire: Physiologie humoristique de l'amour Africain	Louis Sonolet and Paul Bourgette	fr	u
+33324	K. K. K. sketches, humorous and didactic: treating the more important events of the Ku-Klux-Klan movement in…	James Melville Beard		h
+62080	John Cheap, the Chapman's Library. Vol. 1: Comic and Humorous	Dougal Graham		uy
+20705	Humoresques	Tristan Klingsor	fr	+!o
+75311	Petúr meg a dinnye és más 30 humor	Andor Gábor	hu	uy
+76110	Sämtliche Werke 17: Onkelchens Traum und andere Humoresken	Fyodor Dostoyevsky	de	+!uy
+37530	The Story of an Ostrich: An Allegory and Humorous Satire in Rhyme.	I. J. Potter		ou
+76637	Wee Johnnie Paterson, & other humorous sketches	W. Grant Stevenson		uy
+64463	Pákh Albert humoros életképei	Albert Pákh	hu	u
+60216	Wehman Bros.' Irish Yarns Wit and Humor, No. 2			+fuv
+53060	Humoristische Erinnerungen aus meinem academischen Leben, Erstes Bändchen	Theodor von Kobbe	de	bhu
+53061	Humoristische Erinnerungen aus meinem academischen Leben, Zweites Bändchen	Theodor von Kobbe	de	bu
+53615	Se kolmas: Humoristinen kertomus taiteilijaelämästä	Henryk Sienkiewicz	fi	u
+78305	Cream of the jug: An anthology of humorous stories			
+78694	The humor of "Bill" Nye	Bill Nye		!
+56807	Sysmäläinen: Humoristinen historiallinen romaani	Jalmari Finne	fi	hu
+78827	Captain Billy's Whiz Bang, Vol. 3, No. 32, April, 1922: America's Magazine of Wit, Humor and Filosophy			
+lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9c587447-b5ac-4dc0-9302-3c54af9d48dc/Kim-Looks-for-K-and-G-Words_eng_PORTRAIT_V12024.04.03T192518+0000.pdf	https://letsread-images.hamropatro.com/kjYsbO904_RcC-Bm7nIa-dvalw0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2699dbe2-1180-4caa-b6fa-8582c1086863.jpg
+51597	Gourmet	Allen Kim Lang		xy
+24567	Blind Man's Lantern	Allen Kim Lang		+x
+51824	World in a Bottle	Allen Kim Lang		x
+47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a
+65126	An Eel by the Tail	Allen Kim Lang		xy
+61081	Cinderella Story	Allen Kim Lang		ux
+24864	The Great Potlatch Riots	Allen Kim Lang		ux
+61316	The Chemically Pure Warriors	Allen Kim Lang		xz
+73937	I, gardener	Allen Kim Lang		+exy
+71814	The railhead at Kysyl Khoto	Allen Kim Lang		x
+64640	Machine of Klamugra	Allen Kim Lang		x
+73868	Box-garden	Allen Kim Lang		+xy
+63931	Guest Expert	Allen Kim Lang		xy
+68358	Underground Movement	Allen Kim Lang		+x
+16439	Apicii librorum X qui dicuntur De re coquinaria quae extant	Apicius	la	hk
+22580	Het Geheimzinnige Eiland	Jules Verne	nl	a
+16117	Het land der Bagas en de Rio-Nuñez	Grégoire-Gaspard-Félix Coffinières de Nordeck	nl	ht
+27658	Het Verloren Tooverland	J. Blicher-Clausen	nl	+
+30658	Kamerplanten: Handboek tot het kweeken van planten in de kamer	Max Hesdörffer	nl	n
+28068	Het ivoren aapje: Een roman van Brusselsch leven	Herman Teirlinck	nl	!
+11467	Verhaal van het vergaan van het jacht de Sperwer	Hendrik Hamel	nl	ht
+28029	Het Nieuwe Leven (La Vita Nuova)	Dante Alighieri	nl	o
+69040	"Ups" en "downs" in het Indische leven	P. A. Daum	nl	h
+10349	Naar het middelpunt der Aarde	Jules Verne	nl	ax
+39146	Reize van Maarten Gerritsz. Vries in 1643 naar het Noorden en Oosten van Japan	Maarten Gerritszoon Vries and others	nl	+ht
+25841	Het Esperanto in Twintig Lessen	A. Blok	nl	
+62553	Het eiland Seran en zijne bewoners	F. J. P. Sachse	nl	h
+47933	Het leven en de lotgevallen van David Copperfield	Charles Dickens	nl	
+70511	De republiek van Plato: In het Nederduitsch overgebragt	Plato	nl	q
+27945	Het Leven der Dieren: Deel 2, Hoofdstuk 02: De Papegaaien; Hoofdstuk 03: De Duifvogels	Alfred Edmund Brehm	nl	ns
+41429	Het leven en de lotgevallen van Robinson Crusoe, t. 2	Daniel Defoe	nl	a
+44811	Het Leven der Dieren. Derde Deel, Hoofdstuk 1 tot 4, De Kruipende Dieren	Alfred Edmund Brehm	nl	ns
+52341	Het Leven der Dieren. Deel 3. Afdeling 2. De Visschen	Alfred Edmund Brehm	nl	ns
+41427	Het leven en de lotgevallen van Robinson Crusoe, t. 1	Daniel Defoe	nl	a
+50300	Het paddenstoelenboekje	Cath. Cool and H. A. A. van der Lek	nl	ns
+42433	Warda: Roman uit het oude Egypte	Georg Ebers	nl	h
+39177	De wijzen van het Oosten	Cornelis Hille Ris Lambers	nl	qr
+48384	Jan, Jannetje en hun jongste kind—Het Rijksmuseum	E. J. Potgieter	nl	u
+67023	Van de Noordpool naar den Aequator: Blikken in het groote rijk der schepping	Alfred Edmund Brehm	nl	nt
+44863	Galerij van Beroemde Nederlanders uit het tijdvak van Frederik Hendrik	J. van Lennep	nl	bh
+10512	Het portret van Dorian Gray	Oscar Wilde	nl	+!
+48239	Het tweevoudig verbond contra de drievoudige Entente	James M. Beck	nl	hqz
+35220	Door duisternis tot licht: Gedachten over en voor het Javaansche volk	Raden Adjeng Kartini	nl	bh
+29967	Het Haarlemmer-Meer-Boek	Jan Adriaansz Leeghwater and Willem Jan Cornelis van Hasselt	nl	hs
+27671	Het dichtste bij de Zuidpool	Ernest Henry Shackleton	nl	abht
+21875	De schat in het Zilvermeer	Karl May	nl	+a
+50363	Vijftien dagen te Londen, op het einde van 1815.	A.-J.-B. Defauconpret	nl	tu
+55485	Het Granaatappelhuis	Oscar Wilde	nl	f
+24649	In het Oerwoud en bij de Kannibalen op de Nieuwe Hebriden (deel 1 van 2)	Felix Speiser	nl	t
+46719	Het beleg en de verdediging van Haarlem, in 1572-1573 (deel 3 van 3)	J. van de Capelle	nl	hz
+44203	Het Eiland Vlieland en Zijne Bewoners	Francis Allan	nl	h
+27659	Op het Balkan-schiereiland	Percy E. Henderson	nl	t
+29712	Uit het leven van Dik Trom	Cornelis Johannes Kieviet	nl	+cu
+45017	Het boek van Siman den Javaan	E. F. E. Douwes Dekker	nl	
+41312	Het beleg en de verdediging van Haarlem, in 1572-1573 (deel 1 van 3)	J. van de Capelle	nl	hz
+27836	Het Geldersch Byenboek	Petrus Hendrix	nl	hn
+28525	Het Geld van Robinson Crusoe	David Ames Wells	nl	i
+43560	Een Delftshavensche Kwajongen of Het Leven van Luitenant-Admiraal Piet Heyn	Pieter Louwerse	nl	+ach
+20129	Het Leven der Dieren: Deel 1, Hoofdstuk 04: De Roofdieren	Alfred Edmund Brehm	nl	ns
+18023	In het Oerwoud en bij de Kannibalen op de Nieuwe Hebriden	Felix Speiser	nl	t
+71767	Menschenwee: Roman van het land	Is. Querido	nl	+
+22481	Een Reis naar het Land van de Cacao en de Suiker	Th. Dufau	nl	hst
+68311	Uit de dierenwereld van het water	A. J. C. Snijders	nl	ns
+52075	Historie van het huis van Adriaan: Eene grappige vertelling		nl	cu
+14178	Omhoog in het luchtruim! Praatje over het luchtvaartvraagstuk	Frederike van Uildriks	nl	h
+44087	Het Eiland Texel en Zijne Bewoners	Francis Allan	nl	h
+47497	Het "John Grier Home"	Jean Webster	nl	
+74781	De drie vrouwen in het Heilige Woud	Augusta de Wit	nl	
+45486	Het Uilennest	W. Schippers	nl	
+18016	In Het Rijk van Vulcaan	R. A. van Sandick	nl	s
+21954	Het moderne Egypte: Wat er te zien en te hooren valt tusschen Kaïro en Faschoda	A. B. de Guerville	nl	ht
+41238	Op het onheilspad	James Oliver Curwood	nl	a
+16701	Het Leven der Dieren: Deel 1, Hoofdstuk 01: De Apen	Alfred Edmund Brehm	nl	ns
+18072	Dierenleven in de wildernis: Schetsen uit het leven der dieren hun natuurlijke aanleg en wat zij leeren moeten	William J. Long	nl	!n
+48238	Het geval België	James M. Beck	nl	hz
+27927	Het Leven der Dieren: Deel 2, Hoofdstuk 04: De Hoendervogels	Alfred Edmund Brehm	nl	ns
+47064	Bekentenissen van een strandvonder: Het leven op mijn tropisch eiland	E. J. Banfield	nl	bnt
+14210	In het bergland van Tripolis	A. de Mathuisieulx	nl	ht
+18339	Het Vrije Rusland	William Hepworth Dixon	nl	h
+38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	a
+18877	In het Schemeruur	Pieter Louwerse	nl	+cy
+46263	Kabouters in het Bosch	Kees Valkenstein	nl	+cfv
+21269	Het leven van Hugo de Groot	Jacob Klinkhamer	nl	bhq
+46715	Het beleg en de verdediging van Haarlem, in 1572-1573 (deel 2 van 3)	J. van de Capelle	nl	h
+56561	In het Hol van den Leeuw: Reisschetsen uit Sovjet-Rusland	J. Fabius	nl	!ht
+43704	Janmaat in de Oost; of, Vestiging van het Nederlandsch gezag op Celebes	Pieter Louwerse	nl	+ah
+44086	Het Eiland Wieringen en Zijne Bewoners	Francis Allan	nl	hn
+55875	Uit de ontwikkelingsgeschiedenis van het Menschelijk Denken, Deel 1 van 2	R. Casimir	nl	!hq
+38980	Reisindrukken in het Oosten	Louis Heldring	nl	hrt
+42885	In het rijk van Siameezen en Maleiers	Hans Morgenthaler	nl	t
+44088	Het Eiland Urk: Zijn Bodem, voortbrengselen en bewoners	Pieter Harting	nl	hns
+70439	In het land der zon: Een kwart eeuw tusschen de keerkringen	M. T. H. Perelaer	nl	h
+48231	Het Duitsche Witboek: Documenten aangaande het uitbreken van den oorlog	Germany. Auswärtiges Amt	nl	hz
+27652	Door het land der Skipetaren	Karl May	nl	+ah
+44204	Het Eiland Schiermonnikoog en Zijne Bewoners	Francis Allan	nl	h
+65904	Zoo mooi als zonneschijn. Het Kaarsemannetje	Ida Heijermans	nl	+cx
+27657	Het bergland van den Roewenzori	Luigi Amedeo di Savoia	nl	ht
+61129	Het Boschvolkje	William J. Long	nl	!n
+14160	In het Balkanbergland van Bulgarije	L. de Launay	nl	t
+76735	Winnetou: Het opperhoofd der Apachen	Karl May	nl	a
+38211	De H. Nikolaas in het folklore	Jos. Schrijnen	nl	frv
+17580	De Zuidster, het land der diamanten	Jules Verne	nl	a
+38522	Het leven der bijen	Maurice Maeterlinck	nl	nq
+21926	Het settlement Malakka en het sultanaat Perak	F. J. Agassis	nl	h
+30473	De complete werken van Joost van Vondel. Het Pascha	Joost van den Vondel	nl	dfv
+20530	Het Leven der Dieren: Deel 1, Hoofdstuk 07: De Knaagdieren	Alfred Edmund Brehm	nl	ns
+27914	Het Leven der Dieren: Deel 2, Hoofdstuk 05: De Ralvogels; Hoofdstuk 06: De Kraanvogels	Alfred Edmund Brehm	nl	ns
+42903	Het eerste ontwerp voor de bedijking der Zuiderzee, 1848	Jakob Kloppenburg and Pieter Faddegon	nl	hs
+73669	Kijkjes in het dierenleven: Schetsen uit het leven der dieren in de wildernis, hun natuurlijke aanleg en wat…	William J. Long	nl	!nt
+44834	Het Leven der Dieren. Deel 3, Hoofdstuk 5: De Amphibiën	Alfred Edmund Brehm	nl	ns
+44507	Het Eiland Marken en Zijne Bewoners	Francis Allan	nl	h
+39039	Wat is het dat eene zondaar zaligmaakt?	J. C. Philpot	nl	r
+76188	Lord Lister No. 0328: Het raadsel van Niassa	Kurt Matull and others	nl	!a
+47812	Guustje en Zieneken: Schetsen uit het boerenleven	Cyriel Buysse	nl	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv
+16881	Het leven van Rozeke van Dalen, deel 1	Cyriel Buysse	nl	
+28581	De Geschiedenis van het Grieksche Volk	Eva March Tappan	nl	h
+33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ah
+15690	Het Nut der Mechanistische Methode in de Geneeskunde	Herman Boerhaave	nl	s
+75574	Van het toovervischje: Een oud sprookje op nieuw verteld en berijmd	Lambertus Cornelis Steenhuizen	nl	+cfv
+48109	De koraal-eilanden: fragment uit het dagboek van een natuuronderzoeker	Charles Darwin	nl	st
+76754	Het paard: in zijne natuurlijke ontwikkeling	Wilhelm Bölsche	nl	ns
+16882	Het leven van Rozeke van Dalen, deel 2	Cyriel Buysse	nl	
+53476	Het Yellowstone-Park	Hugo de Vries	nl	nst
+17729	Dagboek van mijne reis door het binnenland van Honduras naar Guatemala	J. van Drielst	nl	t
+67537	Lord Lister No. 0392: Het Eiland der Menscheneters	Felix Hageman and others	nl	!a
+75752	Hoe Piggelmee groot werd: Oorspronkelijk sprookje vervolg op het toovervischje	Lambertus Cornelis Steenhuizen	nl	+cfov
+67955	Lord Lister No. 0384: Het Diamanten Halssnoer	Kurt Matull and others	nl	!e
+62626	Het Leven der Dieren: Deel 3.7, De Weekdieren	Alfred Edmund Brehm	nl	s
+16642	Reizen en vechten in het Zuiden van de Philippijnen	Réginald Kann	nl	hz
+39404	Het Leven der Dieren: Deel 2, Hoofdstuk 10: De Stootvogels	Alfred Edmund Brehm	nl	ns
+61566	Het Leven der Dieren, Deel 3, Hoofdstuk 6: De Wormen	Alfred Edmund Brehm	nl	ns
+62755	Beschrijving van het Rijks-Planetarium te Franeker	Jan Hendrik van Swinden and W. Eekhoff	nl	bhs
+23925	Het Leven der Dieren: Deel 1, Hoofdstuk 11: De Evenvingerigen	Alfred Edmund Brehm	nl	ns
+74679	In het groothertogdom Luxemburg: De aarde en haar volken, 1916	Pierre Sixemonts	nl	fhv
+63362	Het Anarchisme in de Arbeidersbeweging	Jos. Loopuit	nl	hq
+24008	Het Leven der Dieren: Deel 1, Hoofdstuk 12: Sirenen; Hoofdstuk 13: Walvischachtigen	Alfred Edmund Brehm	nl	ns
+68534	Het wonderjaar: Eene gekkenwereld	Hendrik Conscience	nl	h
+14850	Het zwevende schaakbord	Louis Couperus	nl	fv
+38546	Het kaatsspel	Willem Westra	nl	h
+71489	Platoons Phaidoon: Uit het Grieksch overgebracht	Plato	nl	q
+20542	Het Leven der Dieren: Deel 1, Hoofdstuk 08: De Tandeloozen; Hoofdstuk 09: De Slurfdieren; Hoofdstuk 10: De…	Alfred Edmund Brehm	nl	ns
+17079	De Harmonie van het Dierlijke Leven: De Openbaring van Wetten	F. C. Donders	nl	hqs
+40808	Het Leven der Dieren: Deel 2, Hoofdstuk 11 tot 14: Hoenderkoeten; Nandoes; Kasuarisvogels; Struisen…	Alfred Edmund Brehm	nl	ns
+70807	Lord Lister No. 0301: Het einde van een schrikbewind	Kurt Matull and others	nl	!ae
+78853	Het communistisch manifest	Karl Marx and Friedrich Engels	nl	
+61275	Het Leven der Dieren, Deel 3, Hoofdstuk 04: De Insecten	Alfred Edmund Brehm	nl	ns
+25871	Tijdtafel der geschiedenis van het vaderland	Pieter Best	nl	h
+73290	Lord Lister No. 0119: Het Genootschap der Droomers	Theo von Blankensee and Kurt Matull	nl	e
+75649	Lord Lister No. 0319: Het komplot tegen Judenitsch	Kurt Matull and others	nl	!ah
+14507	Het Vatikaan		nl	hj
+67444	Lord Lister No. 0394: Het einde van Irwin Stanley	Felix Hageman and others	nl	!ae
+72117	Het hol van Kaan	Emmy J. Belinfante	nl	+a
+18308	Het hedendaagsche Londen	George R. Sims	nl	ht
+28963	Het verhaal van de honingbij	Tickner Edwardes	nl	n
+10113	De mannen van '80 aan het woord	E. D'Oliveira	nl	h
+66352	Lord Lister No. 0003: De Ridderordendiefstal in het Koninklijk Paleis	Kurt Matull and Theo von Blankensee	nl	+e
+28746	Het Leven der Dieren: Deel 2, Hoofdstuk 01: De Boomvogels.	Alfred Edmund Brehm	nl	ns
+66611	Lord Lister No. 0005: De zwarte man in het slaapvertrek	Kurt Matull and Theo von Blankensee	nl	e
+74456	Lord Lister No. 0029: Het Indische raadsel	Kurt Matull and Theo von Blankensee	nl	a
+21947	Kijkjes in het land van keizer Frans Jozef	Frederike van Uildriks	nl	ht
+35741	Kunstenaarsleven te Parijs: Roman uit het Bohème-leven	Henri Murger	nl	l
+37500	Het Auteursrecht in het Nederlandsche en internationale recht	H. L. de Beaufort	nl	!h
+69680	Lord Lister No. 0018: Het geheim van de verminkte kinderen	Kurt Matull and Theo von Blankensee	nl	+ae
+62662	Het Leven der Dieren: Deel 3.8, De Stekelhuidigen, Plantdieren en Sponsen	Alfred Edmund Brehm	nl	ns
+24009	Het Leven der Dieren: Deel 1, Hoofdstuk 14: Buideldieren; Hoofdstuk 15: Kloakdieren	Alfred Edmund Brehm	nl	ns
+28182	Een en ander over het dorpsleven in Transvaal	Uitlander	nl	h
+14042	Een vliegreisje in het Land der Rijzende Zon	T. Tj. de Boer	nl	t
+26148	De vrouw en de vredesbeweging in verband met het vrouwenkiesrecht	Aletta H. Jacobs	nl	h
+75753	A hét sváb: regény	Ferenc Herczeg	hu	h
+37023	Het boek der Etiquette	Yvonne	nl	
+33822	Geschiedenis van het tijdperk van 25-jarigen vrede: 1849-1874	P. J. Andriessen	nl	h
+67653	Om het recht der liefde	Abraham Anthony Fokker	nl	+
+70337	Lord Lister No. 0356: Het verdrag met de Oekraïne	Theo von Blankensee and others	nl	!e
+18235	Het Geuldal	L. H. J. Lamberts Hurrelbrinck	nl	hnt
+36319	De drooglegging der Zuiderzee. Het plan J. Ulehake contra het plan C. Lely	J. Ulehake	nl	i
+17304	Het Leven der Dieren: Deel 1, Hoofdstuk 02: De Halfapen; Hoofdstuk 03: De Vleermuizen	Alfred Edmund Brehm	nl	ns
+33308	Fortuna: Een Roman uit het Noorsch (Voortzetting van "Vergif")	Alexander Lange Kielland	nl	
+61292	Het Leven der Dieren, Deel 3, Hoofdstuk 5: De Spinachtigen	Alfred Edmund Brehm	nl	ns
+43388	Een Vluchtige Blik op het oude en hedendaagsche Vianen	W. J. Van Harn	nl	h
+30049	Het huiselik en maatschappelik leven van de Zuid-Afrikaner	F. C. Dominicus	nl	!h
+18516	Het Leven der Dieren: Deel 1, Hoofdstuk 05: Robben; Hoofdstuk 06: Insecteneters	Alfred Edmund Brehm	nl	ns
+73634	Lord Lister No. 0310: Het geheim der steppen	Kurt Matull and others	nl	!a
+65664	Het Leven der Dieren: Deel 3.9, De Oerdieren	Alfred Edmund Brehm	nl	s
+65531	Het Jongetje	Henri Borel	nl	+
+73137	Lord Lister No. 0308: Het geheim van Waverghem	Theo von Blankensee and others	nl	!e
+33284	De Zwervers van het Groote Leger: Historisch verhaal uit het tijdperk 1810-1813	Piet Visser	nl	h
+36982	Het voedsel der Goden en hoe het op Aarde kwam	H. G. Wells	nl	x
+16062	In het gebied van het Tsadmeer met de expeditie Tilho	L. Roserot de Melin	nl	ht
+36117	Konstantinopel en het Serail		nl	ht
+72493	Lord Lister No. 0026: Inspecteur Baxter in het krankzinnigengesticht	Theo von Blankensee and Kurt Matull	nl	e
+37117	Het toekomend jaar drie duizend: Eene mijmering	Arend Fokke Simonsz	nl	x
+32306	Vergif: Een Roman uit het Noorsch	Alexander Lange Kielland	nl	
+70786	Hét krajczár: Elbeszélések	Zsigmond Móricz	hu	y
+34555	Sint-Nikolaas en het Sint-Nikolaas-feest	Wessel Albertus van Hengel	nl	fhv
+78835	Het onderwijzeresje	Felicie Jehu	nl	
+30929	Het loterijbriefje	Jules Verne	nl	a
+58311	Het Kindeken Jezus in Vlaanderen	Felix Timmermans	nl	fv
+57730	Uit de ontwikkelingsgeschiedenis van het Menschelijk Denken, Deel 2 van 2	R. Casimir	nl	!bhq
+24386	Het vroolijke leven	Jeanne Kloos-Reyneke van Stuwe	nl	+
+70806	Lord Lister No. 0023: Het geheim van den ring	Kurt Matull and Theo von Blankensee	nl	+e
+78580	Het intieme leven der vogels	Jac. P. Thijsse	nl	
+31059	Verklaring van het stoomwerktuig		nl	hs
+29144	Dubbele Twee: Leesboek voor het vierde leerjaar	Jacob van der Klei	nl	+c
+37297	Beknopte geschiedenis van het vaderland	J. A. Wijnne	nl	h
+28195	De Ziel van het Noorden	Gino Bertolini	nl	pt
+78532	Lord Lister No. 0344: Het raadsel van Harrow Road	Kurt Matull and others	nl	!
+32834	Het Leven der Dieren: Hoofdstuk 7: De Pluviervogels	Alfred Edmund Brehm	nl	ns
+67013	Ge-eft Acht! Schetsen uit het Indische soldatenleven	August Prell	nl	a
+77885	Het beloofde land	Ina Boudier-Bakker	nl	!
+78357	Lord Lister No. 0044: Het briljanten halssnoer van Flora Palmerston	Kurt Matull and Theo von Blankensee	nl	
+78378	Lord Lister No. 0045: Het gestolen dienstmeisje	Kurt Matull and Theo von Blankensee	nl	
+32824	Het Leven der Dieren: Hoofdstuk 8: De Vinduikers; Hoofdstuk 9: de Stormvogels	Alfred Edmund Brehm	nl	ns
+9776	Cicero's Brutus or History of Famous Orators; also His Orator, or Accomplished Speaker.	Marcus Tullius Cicero		hq
+38616	Where Love is There God is Also	Leo Tolstoy		+r
+26365	Intestinal ills: Chronic constipation, indigestion, autogenetic poisons, diarrhea, piles, etc. Also…	Alcinous B. Jamison		
+52741	How to tell fortunes: containing Napoleon's Oraculum and the key to work it; also tells fortunes by cards…	Aaron A. Warford		r
+15019	A queens delight: or, The art of preserving, conserving and candying. As also, a right knowledge of making…			hk
+39614	Ardours and Endurances; Also, A Faun's Holiday & Poems and Phantasies	Robert Nichols		+o
+42106	How to fence: Containing full instruction for fencing and the use of the broadsword; also instruction in…	Aaron A. Warford		
+37705	Popery! As It Was and as It Is. Also, Auricular Confession; And Popish Nunneries	William Hogan		h
+23826	A sketch of the life of the late Henry Cooper, barrister-at-Law, of the Norfolk circuit; as also, of his…	William Cooper		b
+2285	Ridgway of Montana: A story of to-day, in which the hero is also the villain	William MacLeod Raine		+
+48704	Autobiography of Matthew Scott, Jumbo's Keeper; Also Jumbo's Biography, by the same Author	Matthew Scott		bn
+74333	Hunting a home in Brazil: The agricultural resources and other characteristics of the country. Also, the…	James McFadden Gaston		t
+71687	The art and mystery of curing, preserving, and potting all kinds of meats, game, and fish; also, the art of…			k
+72607	Uncle Wiggily's silk hat: or, A tall silk hat may be stylish and also useful; and How Uncle Wiggily brought…	Howard Roger Garis		+!ac
+72202	The life, trial and conversations of Robert Emmet, Esq., leader of the Irish insurrection of 1803: also, the…			bh
+30474	They Also Serve	Donald E. Westlake		+!xy
+76785	Cro-knitting: The new art of worsted work : also crocheted lattice work	Bernhard Ulmann Company		
+75284	An inquiry into the propagation of contagious poisons, by the atmosphere: as also into the nature and effects…	Somerville Scott Alison		
+73613	How much Bolshevism is there in America?: Also a series of articles entitled "Russia from the inside"	Arno Dosch-Fleurot and Hector J. Boon		h
+57811	A Character of the Province of Maryland	George Alsop		h
+78711	Where the young child was: and also The spirit of the house, The youngest officer, Linden goes home, The…	Marie Conway Oemler		
+15835	William Lilly's History of His Life and Times, from the Year 1602 to 1681	William Lilly		bhr
+5877	Reina Valera New Testament of the Bible 1602, Book of Matthew		es	hr
+47680	L'Illustration, No. 1602, 8 novembre 1873		fr	h
+36242	Narrative of a Voyage to the West Indies and Mexico in the Years 1599-1602	Samuel de Champlain		ht
+4875	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1602-03	John Lothrop Motley		hz
+63380	Proverbes sur les femmes, l'amitié, l'amour et le mariage	P.-M. Quitard	fr	u
+12813	Quit Your Worrying!	George Wharton James		qr
+51631	Dictionnaire étymologique, historique et anecdotique des proverbes et des locutions proverbiales de la Langue…	P.-M. Quitard	fr	
+49095	The War of Quito	Pedro de Cieza de León		h
+50484	The First Days of Man, as Narrated Quite Simply for Young Readers	Frederic Arnold Kummer		c
+33927	Not Quite Eighteen	Susan Coolidge		c
+51698	The Little Man Who Wasn't Quite	William W. Stuart		+xy
+23359	Quite So	Thomas Bailey Aldrich		y
+77207	"Quite wild animals"	Beatrice Curtis Brown		!
+39506	Io cerco moglie! Romanzo	Alfredo Panzini	it	u
+39902	La moglie ideale: commedia in tre atti	Marco Praga	it	d
+53801	La moglie di Sua Eccellenza	Gerolamo Rovetta	it	
+56302	The Source and Mode of Solar Energy Throughout the Universe	Isaac W. Heysinger		s
+50861	Der Jungbrunnen: Neue Märchen von einem fahrenden Schüler	Paul Heyse	de	cfv
+33789	Barbarossa, and Other Tales	Paul Heyse		y
+33583	L'Arrabiata and Other Tales	Paul Heyse		y
+9059	Andrea Delfin: Eine venezianische Novelle	Paul Heyse	de	h
+33697	The Children of the World	Paul Heyse		
+34102	A divided heart, and other stories	Paul Heyse		y
+9064	Gedichte	Paul Heyse	de	+o
+33916	The Dead Lake, and Other Tales	Paul Heyse		y
+7858	L'Arrabbiata	Paul Heyse	de	+
+33704	In Paradise: A Novel. Vol. I.	Paul Heyse		
+9085	Das Mädchen von Treppi	Paul Heyse	de	+
+33878	At the Ghost Hour. The House of the Unbelieving Thomas	Paul Heyse		w
+9065	Beatrice	Paul Heyse	de	
+68702	Veljesten kesken: Yksinäytöksinen huvinäytelmä	Paul Heyse	fi	du
+9099	Der Weinhüter	Paul Heyse	de	
+34104	Four Phases of Love	Paul Heyse		y
+33879	The Romance of the Canoness: A Life-History	Paul Heyse		
+33705	In Paradise: A Novel. Vol. II	Paul Heyse		
+9086	Die Witwe von Pisa	Paul Heyse	de	lu
+9083	Die Einsamen	Paul Heyse	de	
+9084	Ein Ring	Paul Heyse	de	
+9066	Der letzte Zentaur	Paul Heyse	de	fvx
+59989	Hans Lange: Näytelmä viidessä näytöksessä	Paul Heyse	fi	dh
+64855	Trevison koru-ompelijatar	Paul Heyse	fi	!h
+60673	Kaksi vankia: Novelli	Paul Heyse	fi	
+60679	Tuhlaajapoika	Paul Heyse	fi	h
+62857	Naiskohtaloita	Paul Heyse	fi	!
+61060	Kleopatra: Novelli	Paul Heyse	fi	
+60648	Unohtumattomia sanoja	Paul Heyse	fi	
+24500	Shakespeare's Lost Years in London, 1586-1592	Arthur Acheson		bh
+24752	Achenwall's Observations on North America	Gottfried Achenwall		h
+32458	After Two Nights of the Ear-ache	Farnsworth Wright		y
+27775	Des Feldpredigers Schmelzle Reise nach Flätz mit fortgehenden Noten	Jean Paul	de	au
+51851	Modernste Kriegswaffen - alte Erfindungen	Franz M. Feldhaus	de	!fhvz
+69524	Pflanzenleben in Feld und Garten	Arabella B. Buckley	de	+cns
+59659	Die Säge: Ein Rückblick auf vier Jahrtausende	Franz M. Feldhaus	de	!h
+58989	Tiere und Pflanzen in Wald und Feld	Arabella B. Buckley	de	+cn
+53706	Peter Moors Fahrt nach Südwest: Ein Feldzugsbericht	Gustav Frenssen	de	hz
+29140	The mathematicians	Arthur Feldman		x
+30194	Landmarks in the History of Early Christianity	Kirsopp Lake		h
+58707	Kirsteen: The Story of a Scotch Family Seventy Years Ago	Mrs. Oliphant		h
+62733	Kirsti y.m. kertomuksia	Per Hallström	fi	!y
+57064	Kirsti: Sielunkuvaus	Aino Kallas	fi	
+19960	Húsabætur á sveitabæjum: Uppdrættir og áætlanir	Jón Sveinsson	is	+j
+56532	Tanár úr kérem: Képek a középiskolából	Frigyes Karinthy	hu	u
+41612	A középkor főbb krónikásai a magyarok honfoglalása koráig	Sándor Márki	hu	h
+69015	Közép-ázsiai utazás	Ármin Vámbéry	hu	t
+66741	Vámbéry Ármin vázlatai Közép-Ázsiából	Ármin Vámbéry	hu	t
+65672	Förgeteg János mint közerő és más elbeszélések	István Tömörkény	hu	uy
+36079	Love and hatred	Marie Belloc Lowndes		

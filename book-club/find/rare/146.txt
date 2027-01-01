@@ -1,0 +1,374 @@
+21021	Die Biene Maja und ihre Abenteuer	Waldemar Bonsels	de	+ac
+55171	Der abenteuerliche Simplicissimus	Hans Jakob Christoph von Grimmelshausen	de	!ah
+30165	Die Abenteuer Tom Sawyers	Mark Twain	de	+ac
+76308	Fetzen: Aus der abenteuerlichen Chronika eines Überflüssigen	Alexander Weicker	de	!u
+64482	Abenteuer und Fahrten des Huckleberry Finn	Mark Twain	de	+a
+77043	Der Untergang des Abendlandes, Zweiter Band	Oswald Spengler	de	hq
+77042	Der Untergang des Abendlandes, Erster Band	Oswald Spengler	de	hq
+60344	Robinson Crusoe's Reisen, wunderbare Abenteuer und Erlebnisse	Daniel Defoe	de	a
+45670	Seeteufel: Abenteuer aus meinem Leben	Felix Luckner	de	!abh
+54262	Sämmtliche Werke 1: Die Abenteuer Tschitschikows oder Die toten Seelen I	Nikolai Vasilevich Gogol	de	!
+54263	Sämmtliche Werke 2: Die Abenteuer Tschitschikows oder Die toten Seelen II	Nikolai Vasilevich Gogol	de	!
+43165	Die schwarzen Brüder: Eine abentheuerliche Geschichte. 3/3	Heinrich Zschokke	de	ax
+50901	Das Abendmahl im Zusammenhang mit dem Leben Jesu und der Geschichte des Urchristentums	Albert Schweitzer	de	!hqr
+25416	The Abenaki Indians	Frederic Kidder		h
+55026	Sämmtliche Werke 3: Abende auf dem Gutshof bei Dikanka; Phantastische Novellen	Nikolai Vasilevich Gogol	de	+!fuvy
+48322	Carl Scharnhorst. Abenteuer eines deutschen Knaben in Amerika.	Armand	de	ah
+40217	Der Abend: Ein kleines Gespräch	Ferdinand Hardekopf	de	+d
+43163	Die schwarzen Brüder: Eine abentheuerliche Geschichte. 1/3	Heinrich Zschokke	de	+a
+22977	Lagrimas Abençoadas	Camilo Castelo Branco	pt	
+67700	Auf verbotenen Wegen: Reisen und Abenteuer in Tibet	Arnold Henry Savage Landor	de	aht
+74678	Unter Wilden am Amazonas: Forschungen und Abenteuer bei Kopfjägern und Menschenfressern	Charles W. Domville-Fife	de	!aht
+63037	Die Abenteuer des Fliegers von Tsingtau: Meine Erlebnisse in drei Erdteilen	Gunther Plüschow	de	abh
+64417	Tom Sawyers Abenteuer und Streiche	Mark Twain	de	+ac
+75721	Kongoerinnerungen: Zwölf Jahre Arbeit und Abenteuer im Innern Afrikas	Paul Landbeck	de	aht
+75825	Das Leben und die Abentheuer des Armen Mannes im Tockenburg: Von ihm selbst erzählt	Ulrich Bräker	de	b
+47070	Unter den Wilden: Entdeckungen und Abenteuer	Adolf Heilborn	de	at
+74515	Der Abenteurer : $ Roman	Rudolf Herzog	de	+
+43164	Die schwarzen Brüder: Eine abentheuerliche Geschichte. 2/3	Heinrich Zschokke	de	h
+48917	Florens Abentheuer in Afrika, und ihre Heimkehr nach Paris. Erster Band.	Julius von Voss	de	a
+68862	Tyll Ulenspiegel und Lamm Goedzak: Legende von ihren heroischen, lustigen und ruhmreichen Abenteuern im Lande…	Charles de Coster	de	+fhv
+65346	Tom Sawyers Neue Abenteuer	Mark Twain	de	a
+53780	Der Weihnacht-Abend	Gustav Schilling	de	l
+48918	Florens Abentheuer in Afrika, und ihre Heimkehr nach Paris. Zweiter Band.	Julius von Voss	de	+h
+75362	Die drei Ostindienfahrer: abentheuerliche Reisegeschichten		de	+at
+27483	Die Abenteuer Gawains Ywains und Le Morholts mit den drei Jungfrauen		de	+fhv
+69960	Abendfalter: Geschichten der Sehnsucht	Georg Busse-Palma	de	+y
+61955	U-Boot-Abenteuer im Sperrgebiet	K. E. Selow-Serman	de	ahz
+77772	Münchhausen unter den Ziegen: Merkwürdige und boshafte Abenteuer Münchhausen des Kindes auf dem Helikon und in…	Karl Leberecht Immermann	de	
+78841	Fünfundzwanzig Jahre Ceylon: Erlebnisse und Abenteuer im Tropenparadies	John Hagenbeck	de	
+61042	Die Kinder auf dem Abendberg: Eine Weihnachtsgabe	Ida Hahn-Hahn	de	
+78349	Abenteurer: Ausgewählte erzählungen	Knut Hamsun	de	
+218	C. Iuli Caesaris De Bello Gallico, I-IV	Julius Caesar	la	hz
+48870	Early Lives of Charlemagne by Eginhard and the Monk of St Gall edited by Prof. A. J. Grant	Einhard and Balbulus Notker		bh
+12186	The Principles of Masonic Law	Albert Gallatin Mackey		r
+43938	The Sorceress of Rome	Nathan Gallizier		h
+27790	A Practical Enquiry into the Philosophy of Education	James Gall		q
+76717	The history of fashion in France: or, the dress of women from the Gallo-Roman period to the present time	Augustin Challamel		h
+45737	A Popular Handbook to the National Gallery, Volume I, Foreign Schools			hj
+74719	A summary of the history, construction and effects in warfare of the projectile-throwing engines of the…	Ralph Payne-Gallwey		hz
+38009	The Story of Seville	Walter M. Gallichan		h
+18837	Commentarii de Bello Gallico, Libri V-VIII	Julius Caesar	la	hz
+27642	Lectures in Navigation	Ernest Gallaudet Draper		+
+25067	The Planet Strappers	Raymond Z. Gallun		+!x
+59037	Cantares gallegos	Rosalía de Castro	gl	o
+45354	New Zealanders at Gallipoli	Fred Waite		hz
+20873	Albert Gallatin	John Austin Stevens		bh
+19317	Gallipoli Diary, Volume 1	Ian Hamilton		bhz
+43416	Rambles in Rome: an archæological and historical guide to the museums, galleries, villas, churches, and…	S. Russell Forbes		ht
+45654	The Life of Albert Gallatin	Henry Adams		bh
+49342	The Stickit Minister's Wooing, and Other Galloway Stories	S. R. Crockett		y
+45744	Catalogue of the Gallery of Art of The New York Historical Society	New-York Historical Society		j
+45784	Gallery of Comicalities; Embracing Humorous Sketches	Robert Cruikshank and others		+u
+44561	Tales of Humour, Gallantry & Romance, Selected and Translated from the Italian			luy
+8727	The Last Galley; Impressions and Tales	Arthur Conan Doyle		hy
+53682	Gallipoli	John Masefield		!hz
+35647	The Canadian Portrait Gallery - Volume 3 (of 4)	John Charles Dent		bh
+461	The Quest of the Golden Girl: A Romance	Richard Le Gallienne		l
+9412	A Woman Tenderfoot	Grace Gallatin Seton-Thompson		!abt
+11675	Vanishing Roads and Other Essays	Richard Le Gallienne		
+66746	Brief guide: National Gallery of Art	National Gallery of Art		jt
+21402	Our Sailors: Gallant Deeds of the British Navy during Victoria's Reign	William Henry Giles Kingston		hz
+46251	Old Continental Towns	Walter M. Gallichan		ht
+41248	With the Zionists in Gallipoli	J. H. Patterson		hz
+53248	Gallant Little Wales: Sketches of its people, places and customs			!t
+41921	The Maker of Rainbows, and Other Fairy-tales and Fables	Richard Le Gallienne		fvy
+46403	The Cruise of the Make-Believes	Tom Gallon		l
+5956	Gallegher and Other Stories	Richard Harding Davis		euy
+17894	Franco-Gallia: or, an account of the ancient free state of France, and most other parts of Europe, before the…	François Hotman		h
+55358	The Gallery of Portraits: with Memoirs. Volume 5 (of 7)	Arthur Thomas Malkin		bhr
+14103	Prose Fancies (Second Series)	Richard Le Gallienne		
+29560	M. P.'s in Session: From Mr. Punch's Parliamentary Portrait Gallery	Harry Furniss		+dhju
+55277	The Gallery of Portraits: with Memoirs. Volume 3 (of 7)	Arthur Thomas Malkin		b
+74163	The Tenth (Irish) Division in Gallipoli	Bryan Cooper		hz
+55047	The Gallery of Portraits: with Memoirs. Volume 1 (of 7)	Arthur Thomas Malkin		bhj
+55092	The Gallery of Portraits: with Memoirs. Volume 2 (of 7)	Arthur Thomas Malkin		bh
+70119	Concerning the bi-literal cypher of Francis Bacon discovered in his works	Elizabeth Wells Gallup		h
+50063	People Minus X	Raymond Z. Gallun		+!x
+23052	Our Soldiers: Gallant Deeds of the British Army during Victoria's Reign	William Henry Giles Kingston		hz
+49421	The Big Fight (Gallipoli to the Somme)	David Fallon		hz
+56096	The Gallery of Portraits: with Memoirs. Volume 7 (of 7)	Arthur Thomas Malkin		bh
+55379	The Gallery of Portraits: with Memoirs. Volume 6 (of 7)	Arthur Thomas Malkin		bh
+43081	On the Road to Bagdad: A Story of Townshend's Gallant Advance on the Tigris	F. S. Brereton		!ah
+46305	Yellowstone via Gallatin Gateway Montana	Milwaukee Chicago		t
+67026	Lives of Fair and Gallant Ladies. Vol 2.	Pierre de Bourdeille Brantôme		h
+55688	The Gallery of Portraits: with Memoirs. Volume 4 (of 7)	Arthur Thomas Malkin		bh
+43853	The Galloping Ghost	Roy J. Snell		+!ace
+66092	A Gallery of Children	A. A. Milne		+cy
+73967	Chroniques de J. Froissart, tome 07/13: 1367-1370 (Depuis l'expédition du Prince de Galles en Espagne jusqu'à…	Jean Froissart	fr	hz
+41137	Dead Man's Love	Tom Gallon		+el
+52128	A Gallant of Lorraine; vol. 1 of 2	H. Noel Williams		h
+17741	Pieces of Eight	Richard Le Gallienne		a
+53024	A Gallant of Lorraine; vol. 2 of 2	H. Noel Williams		h
+27324	Where Deep Seas Moan	E. Gallienne Robin		+fv
+8701	The Doré Bible Gallery, Volume 1			jr
+37313	The Standard Galleries - Holland	Esther Singleton		jt
+73609	A guide to the shell and starfish galleries: (Mollusca, Polyzoa, Brachiopoda, Tunicata, Echinoderma, and…	British Museum. Department of Zoology and others		ns
+71971	An ivory trader in North Kenia: the record of an expedition through Kikuyu to Galla-land in east equatorial…	A. Arkell-Hardwick		ht
+48754	The Dardanelles: Colour Sketches From Gallipoli	Norman Wilkinson		hjz
+8706	The Doré Bible Gallery, Volume 6			+jr
+41027	The Revolt of the Star Men	Raymond Z. Gallun		!x
+24565	Two Gallant Sons of Devon: A Tale of the Days of Queen Bess	Harry Collingwood		ah
+22613	La Vie de M. de Molière	Jean-Léonor Le Gallois de Grimarest	fr	b
+35119	Trenching at Gallipoli	John Gallishaw		+bhz
+19872	Three French Moralists and The Gallantry of France	Edmund Gosse		hq
+37600	The Fight for Constantinople: A Story of the Gallipoli Peninsula	Percy F. Westerman		!ahz
+47271	The Second Dandy Chater	Tom Gallon		el
+21470	The Missing Ship: The Log of the "Ouzel" Galley	William Henry Giles Kingston		ah
+19876	On the Fringe of the Great Fight	George Gallie Nasmith		!bhz
+48989	Tinman	Tom Gallon		+
+10949	The Romance of Zion Chapel [3d ed.]	Richard Le Gallienne		l
+51677	The Mentor: The National Gallery—London, Vol. 4, Num. 4, Serial No. 104, April 1, 1916	John C. Van Dyke		j
+11008	Antwerp to Gallipoli: A Year of the War on Many Fronts—and Behind Them	Arthur Ruhl		htz
+15025	Prose Fancies	Richard Le Gallienne		
+10812	The Worshipper of the Image	Richard Le Gallienne		
+54047	Best Lincoln stories, tersely told	J. E. Gallaher		bh
+56859	La "National Gallery"	Armand Dayot	fr	hj
+64854	Little Dinners With the Sphinx, and Other Prose Fancies	Richard Le Gallienne		
+27110	The Eternal Wall	Raymond Z. Gallun		!x
+10922	Young Lives	Richard Le Gallienne		
+41754	Jimmy Quixote: A Novel	Tom Gallon		
+8705	The Doré Bible Gallery, Volume 5			jr
+10447	October Vagabonds	Richard Le Gallienne		t
+8702	The Doré Bible Gallery, Volume 2			+jr
+54709	The Galleon's Gold; or, Frank Reade, Jr.'s Deep Sea Search.	Luis Senarens		+ax
+24643	A Treatise on the Art of Dancing	Giovanni-Andrea Gallini		hj
+8709	The Doré Bible Gallery, Volume 9			+jr
+48701	The Black Galley	Wilhelm Raabe		+ah
+67661	Gallipoli Diary	John Graham Gillam		!bhz
+61750	Round the Galley Fire	William Clark Russell		ay
+10913	English Poems	Richard Le Gallienne		o
+37225	The Galley Slave's Ring; or, The Family of Lebrenn	Eugène Sue		h
+16299	Henry Gally: A critical essay on characteristic-writings from his translation of The moral characters of…	Henry Gally		
+8704	The Doré Bible Gallery, Volume 4			+jr
+51843	The Oregon Question	Albert Gallatin		h
+19313	The Silk-Hat Soldier, and Other Poems in War Time	Richard Le Gallienne		hoz
+47211	The Idol of the Blind: A Novel	Tom Gallon		
+57614	The Spanish Galleon	Charles Sumner Seeley		a
+73027	Percival's picture gallery	A. L. O. E.		jr
+37448	Comet's Burial	Raymond Z. Gallun		!x
+34302	The Operatic Problem	William Johnson Galloway		j
+63797	Dawn of the Demigods	Raymond Z. Gallun		!x
+65703	Follas Novas: Versos en Gallego	Rosalía de Castro	gl	o
+66460	The Book of Gallant Vagabonds	Henry Beston		!ab
+58831	Cordova: A city of the Moors	Albert Frederick Calvert and Walter M. Gallichan		hj
+34937	Tieck's Essay on the Boydell Shakspere Gallery	George H. Danton		!j
+70823	Retrospective exhibition of important works of John Singer Sargent, February 23rd to March 22nd, 1924	Grand Central Art Galleries		j
+73926	The crystal ray	Raymond Z. Gallun		!axz
+10457	The Lonely Dancer and Other Poems	Richard Le Gallienne		o
+8715	Gallantry: Dizain des Fetes Galantes	James Branch Cabell		!uy
+72477	These charming people: being a tapestry of the fortunes, follies, adventures, gallantries and general…	Michael Arlen		+l
+8707	The Doré Bible Gallery, Volume 7			+jr
+4672	The Galleries of the Exposition	Eugen Neuhaus		!j
+32192	Peace with Mexico	Albert Gallatin		hq
+8703	The Doré Bible Gallery, Volume 3			+fjrv
+26936	The Gallery	Rog Phillips		+!x
+32054	Stamped Caution	Raymond Z. Gallun		+!x
+31728	My Brave and Gallant Gentleman: A Romance of British Columbia	Robert Watson		+l
+10826	The Book-Bills of Narcissus	Richard Le Gallienne		
+10910	Robert Louis Stevenson, an Elegy; and Other Poems	Richard Le Gallienne		+o
+6149	The Boy Aviators' Treasure Quest; Or, The Golden Galleon	John Henry Goldfrap		ac
+71367	Poppy Ott and the galloping snail	Leo Edwards		+acu
+59288	French Painting of the 19th Century in the National Gallery of Art	Grose Evans		!hj
+8708	The Doré Bible Gallery, Volume 8			jr
+3267	Old Love Stories Retold	Richard Le Gallienne		bly
+64032	Return of a Legend	Raymond Z. Gallun		!x
+25106	"The Gallant, Good Riou", and Jack Renton	Louis Becke		ahz
+67036	Plain Sermons, preached at Archbishop Tenison's Chapel, Regent Street. Second Series	James Galloway Cowan		r
+52769	A True Account of the Voyage of the Nottingham-Galley of London,	Christopher Langman and others		ah
+8520	Voyage d'un Habitant de la Lune à Paris à la Fin du XVIIIe Siècle	Pierre Gallet	fr	ux
+62186	Space Oasis	Raymond Z. Gallun		+!x
+64505	Give Back a World	Raymond Z. Gallun		+!x
+69111	A gallop among American scenery	Augustus E. Silliman		ht
+76629	Gallio: or, The tyranny of science	J. W. N. Sullivan		q
+76337	Maid Margaret of Galloway: The life story of her whom four centuries have called "the fair maid of Galloway"	S. R. Crockett		+hl
+17619	A Jongleur Strayed	Richard Le Gallienne		o
+69321	Historical sketches of old Charing.	James Galloway		h
+35940	The Golden Galleon	Robert Leighton		ah
+32930	A Gallant Grenadier: A Tale of the Crimean War	F. S. Brereton		!ah
+35544	Cabinet Portrait Gallery of British Worthies. Volume I			bh
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz
+64743	Plain Sermons, Preached at Archbishop Tenison's Chapel, Regent Street	James Galloway Cowan		r
+61951	The Raiders of Saturn's Ring	Raymond Z. Gallun		!xz
+71770	The gallery gods	Murray Leinster		!ey
+74913	Told in gallant deeds: A child's history of the war	Marie Belloc Lowndes		chz
+75441	Terror out of the past	Raymond Z. Gallun		!ax
+64034	Souvenirs du célèbre marcheur Gallot, le roi des marcheurs. Première partie	Yves Gallot	fr	+abt
+61927	Invaders of the Forbidden Moon	Raymond Z. Gallun		!x
+57483	The Napoleon Gallery	Etienne Achille Réveil		hz
+31929	Big Pill	Raymond Z. Gallun		+!x
+57482	The Picture Gallery Explored			chj
+32780	Asteroid of Fear	Raymond Z. Gallun		+!x
+64113	Tres utile et compendieulx Traicte de l'art et science d'orthographie gallicane dedans lequel sont comprinses…		fr	
+64812	Eyes That Watch	Raymond Z. Gallun		!x
+64741	The Ritual Movement	James Galloway Cowan		hr
+64733	Christian Marriage Indissoluble: A Plain Sermon	James Galloway Cowan		r
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr
+64735	"Bear ye one another's burdens." A Plain Sermon on the Lancashire Distress	James Galloway Cowan		hr
+74218	Il muto di Gallura: Racconto storico sardo	Enrico Costa	it	h
+64734	The Cause and Cure of the Cattle Plague: A Plain Sermon	James Galloway Cowan		r
+20917	The Cultivation of The Native Grape, and Manufacture of American Wines	George Husmann		ks
+25373	Woodward's Graperies and Horticultural Buildings	George E. Woodward and F. W. Woodward		jn
+45978	The grapes of New York	U. P. Hedrick		!s
+46787	Grapes of wrath	Boyd Cable		hz
+21649	A Cluster of Grapes			o
+73984	Sinking of the "Titanic": most appalling ocean horror; with graphic descriptions of hundreds swept to eternity…	Jay Henry Mowbray		+h
+31195	English Caricaturists and Graphic Humourists of the Nineteenth Century.	Graham Everitt		hju
+13509	Grappling with the Monster; Or, the Curse and the Cure of Strong Drink	T. S. Arthur		r
+39779	American grape training: An account of the leading forms now in use of training the American grapes	L. H. Bailey		s
+35667	Sour Grapes: A Book of Poems	William Carlos Williams		!o
+29659	Manual of American grape-growing	U. P. Hedrick		s
+31481	Tales from the Lands of Nuts and Grapes (Spanish and Portuguese Folklore)	Charles Sellers		fvy
+22227	The 4-D Doodler	Graph Waldeyer		ux
+70739	Burning truths from Billy's bat: A graphic description of the remarkable conversion of Rev. "Billy" Sunday…	Billy Sunday		+br
+54349	Printing in Relation to Graphic Art	George French		j
+59875	Graphic illustrations of abortion and the diseases of menstruation	A. B. Granville		s
+52075	Historie van het huis van Adriaan: Eene grappige vertelling		nl	cu
+33552	Acanthus and Wild Grape	Frank Oliver Call		o
+77297	Annals of the great strikes in the United States: A reliable history and graphic description of the causes and…	J. A. Dacus		
+59503	Home Manufacture and Use of Unfermented Grape Juice	George C. Husmann		k
+77594	"The Daily Graphic" special war cartoons, no. 1	Daily graphic		
+56318	Wellington's Army, 1809-1814	Charles Oman		hz
+9602	History of the French Revolution from 1789 to 1814	M. Mignet		h
+26946	The Defence of Stonington (Connecticut) Against a British Squadron, August 9th to 12th, 1814	J. Hammond Trumbull		hz
+67318	History of the war in the Peninsula and in the south of France from the year 1807 to the year 1814, vol. 1	William Francis Patrick Napier		hz
+15911	Narrative of a Voyage to the Northwest Coast of America in the years 1811, 1812, 1813, and 1814 or the First…	Gabriel Franchère		aht
+27410	Travels in France during the years 1814-15	Archibald Alison and Patrick Fraser Tytler		ht
+69964	History of the war in the Peninsula and in the south of France from the year 1807 to the year 1814, vol. 6	William Francis Patrick Napier		hz
+69220	History of the war in the Peninsula and in the south of France from the year 1807 to the year 1814, vol. 5	William Francis Patrick Napier		hz
+68187	History of the war in the Peninsula and in the south of France from the year 1807 to the year 1814, vol. 3	William Francis Patrick Napier		hz
+68536	History of the war in the Peninsula and in the south of France from the year 1807 to the year 1814, vol. 4	William Francis Patrick Napier		hz
+45905	Storia d'Italia dal 1789 al 1814, tomo V	Carlo Botta	it	hz
+72974	Recollections of James Anthony Gardner, commander R.N. (1775–1814)	James Anthony Gardner		bhz
+45903	Storia d'Italia dal 1789 al 1814, tomo III	Carlo Botta	it	hz
+67554	History of the war in the Peninsula and in the south of France from the year 1807 to the year 1814, vol. 2	William Francis Patrick Napier		hz
+45904	Storia d'Italia dal 1789 al 1814, tomo IV	Carlo Botta	it	hz
+45901	Storia d'Italia dal 1789 al 1814, tomo I	Carlo Botta	it	h
+18622	Captain Sam: The Boy Scouts of 1814	George Cary Eggleston		ach
+18479	The Campaigns of the British Army at Washington and New Orleans 1814-1815	G. R. Gleig		hz
+57936	Adventures with the Connaught Rangers, 1809-1814	William Grattan		bhz
+36859	The Invasion of France in 1814	Erckmann-Chatrian		hl
+52707	Marie-Louise et la cour d'Autriche entre les deux abdications (1814-1815)	Claude-François Méneval	fr	bh
+30363	Souvenirs militaires de 1804 à 1814	Raymond-Aymery-Philippe-Joseph de Montesquiou Fezensac	fr	bhz
+45906	Storia d'Italia dal 1789 al 1814, tomo VI	Carlo Botta	it	h
+45902	Storia d'Italia dal 1789 al 1814, tomo II	Carlo Botta	it	hz
+15891	Französisch-slavische Kämpfe in der Bocca di Cattaro 1806-1814.	Nikolaj Velimirović	de	hz
+19234	Récit d'une excursion de l'impératrice Marie-Louise aux glaciers de Savoie en juillet 1814	Claude-François Méneval	fr	bht
+36212	La rivoluzione di Milano dell'Aprile 1814	Leopoldo Armaroli and Carlo Verri	it	h
+35264	Professor Unrat, oder, Das Ende eines Tyrannen	Heinrich Mann	de	+
+43821	Hymnen an die Nacht / Die Christenheit oder Europa	Novalis	de	oqr
+6889	Laokoon: Oder, Über die Grenzen der Malerei und Poesie	Gotthold Ephraim Lessing	de	jq
+49896	Die Sandwich-Inseln, oder das Inselreich von Hawaii.	Reinhold Anrep-Elmpt	de	ht
+56281	Schwabylon, oder Der sturmfreie Junggeselle	Roda Roda	de	u
+10353	Satyros oder Der vergötterte Waldteufel	Johann Wolfgang von Goethe	de	+dfv
+39575	Aurelia, oder, Der Traum und das Leben	Gérard de Nerval	de	
+6646	Das Käthchen von Heilbronn: Oder, die Feuerprobe	Heinrich von Kleist	de	+dh
+50691	Ameisenbüchlein; oder, Anweisung zu einer vernünftigen Erziehung der Erzieher	Christian Gotthilf Salzmann	de	
+51289	Bibliotheca Gynaecologica et Obstetricia, oder, Verzeichniss aller auf dem Gebiete der Gynaekologie und…		de	
+51695	Der Vampyr, oder: Die Todtenbraut. Zweiter Theil.	Theodor Hildebrand	de	lwx
+2889	Flametti: oder vom Dandysmus der Armen	Hugo Ball	de	
+52486	Adelina; oder, Der Abschied vom neunzehnten Lebensjahre. Aufzeichnungen	Bohuslav Kokoschka	de	+!
+54368	Die Harpyen von Madrit, oder die Postkutsche	Alonso de Castillo Solórzano	de	a
+7236	Der Sturm, oder Die bezauberte Insel	William Shakespeare	de	+d
+6643	Das Mädchen aus der Feenwelt; oder, Der Bauer als Millionär	Ferdinand Raimund	de	+dlx
+7225	Die Irrungen, oder die Doppelten Zwillinge	William Shakespeare	de	+du
+72254	Percy Wynn: oder ein seltsames Kind der Neuen Welt.	Francis J. Finn	de	+c
+76640	Onkel Tom's Hütte: oder die Geschichte eines christlichen Sklaven. Band 2 (von 3).	Harriet Beecher Stowe	de	h
+69977	Onkel Tom's Hütte: oder die Geschichte eines christlichen Sklaven. Band 3 (von 3).	Harriet Beecher Stowe	de	
+51694	Der Vampyr, oder: Die Todtenbraut. Erster Theil.	Theodor Hildebrand	de	w
+40138	Der Hirtenknabe Nikolas; oder, Der deutsche Kinderkreuzzug im Jahre 1212	Leopold Schefer	de	h
+6504	Der Parasit, oder, die Kunst sein Glück zu machen	Friedrich Schiller and L.-B. Picard	de	+du
+77888	Prophezeiungen: Alter Aberglaube oder neue Wahrheit?	Max Kemmerich	de	
+48253	Emma und Bertha oder die Zwillingsschwestern	Caroline Reinhold	de	
+6835	Zerbin, oder die neuere Philosophie	Jakob Michael Reinhold Lenz	de	q
+48090	Begegnisse eines jungen Thierquälers oder »Der Gerechte erbarmt sich auch seines Thieres.«	J. Alois Meier	de	c
+53217	Cölestine, oder der eheliche Verdacht; Erster Theil (von 2)	Julian Chownitz	de	l
+46817	Die Schlüssel des Himmelreichs; oder, Sankt Peters Wanderung auf Erden	August Strindberg	de	+dfv
+12660	Soll die plattdeutsche Sprache gepflegt oder ausgerottet werden?	Ludolf Wienbarg	de	
+31459	Onkel Tom's Hütte: oder die Geschichte eines christlichen Sklaven. Band 1 (von 3).	Harriet Beecher Stowe	de	
+24371	Die Inselbauern; oder, Die Leute auf Hemsö	August Strindberg	de	
+21860	Olivia oder Die unsichtbare Lampe	Jakob Wassermann	de	
+53218	Cölestine, oder der eheliche Verdacht; Zweiter Theil (von 2)	Julian Chownitz	de	
+35603	Meister Autor; oder, die Geschichten vom versunkenen Garten	Wilhelm Raabe	de	
+78251	(CHCl=CH)3As (Levisite); oder, Der einzig gerechte Krieg: Roman	Johannes Robert Becher	de	!
+78423	Lehre vom Schluss: oder, Erste Analytik (Organon III)	Aristotle	de	
+46576	Thekla, oder die Flucht nach der Türkei.	August Schrader	de	h
+62178	Fuxloh; oder, Die Taten und Anschläge des Kasper Dullhäubel: Ein Schelmenroman	Hans Watzlik	de	+fuv
+58949	Die Berg-Maria, oder: Wer nur den lieben Gott läßt walten.	L. A. Wollenweber	de	h
+57079	Herrn Dames Aufzeichnungen: oder, Begebenheiten aus einem merkwürdigen Stadtteil	Franziska Reventlow	de	
+59229	Henriette, oder die schöne Sängerin: Eine Geschichte unserer Tage	Ludwig Rellstab	de	
+49276	A History of Matrimonial Institutions, Vol. 3 of 3	George Elliott Howard		h
+49247	A History of Matrimonial Institutions, Vol. 2 of 3	George Elliott Howard		h
+47836	The Matron's Manual of Midwifery, and the Diseases of Women During Pregnancy and in Childbed	Frederick Hollick		
+49107	A History of Matrimonial Institutions, Vol. 1 of 3	George Elliott Howard		h
+31500	The Position of Woman in Primitive Society: A Study of the Matriarchy	C. Gasquoine Hartley		h
+41475	Old Times in Dixie Land: A Southern Matron's Memories	Caroline E. Merrick		bh
+6288	You Never Know Your Luck; being the story of a matrimonial deserter. Complete	Gilbert Parker		
+42400	Mr. Punch's Book of Love: Being the Humours of Courtship and Matrimony			u
+21565	The Queen's Matrimonial Ladder	William Hone		dhou
+21646	How to Become Rich: A Treatise on Phrenology, Choice of Professions and Matrimony	William Windsor		p
+13971	The Fifteen Comforts of Matrimony: Responses from Men			ou
+10785	Matrimonial Openings	W. W. Jacobs		+luy
+38657	Love Among the Lions: A Matrimonial Experience	F. Anstey		lu
+13972	The Fifteen Comforts of Matrimony: Responses From Women			o
+13800	The Pleasures of a Single Life, Or, The Miseries of Matrimony			ou
+31311	Vocations Explained: Matrimony, Virginity, the Religious State and the Priesthood	Dennis J. Downing		r
+43913	Aus dem Matrosenleben	Friedrich Gerstäcker	de	a
+37360	Object: matrimony	Montague Glass		+lu
+6285	You Never Know Your Luck; being the story of a matrimonial deserter. Volume 1.	Gilbert Parker		
+6286	You Never Know Your Luck; being the story of a matrimonial deserter. Volume 2.	Gilbert Parker		
+76390	Matrimonis a Montserrat ó Buscant la perduda: Anada en dos actes i en diferents quadros	Conrad Roure	ca	+du
+75916	Un matrimonio eccentrico: romanzo	Luigi Gualdo	it	
+79028	The matrimonial bureau	Carolyn Wells and Harry Persons Taber		
+67516	Object, Matrimony	B. M. Bower		+lu
+6287	You Never Know Your Luck; being the story of a matrimonial deserter. Volume 3.	Gilbert Parker		+
+20299	Unwritten Literature of Hawaii: The Sacred Songs of the Hula	Nathaniel Bright Emerson		fjor
+62354	The Pleasures of the Table	George H. Ellwanger		hk
+7521	The History of Education	Ellwood Patterson Cubberley		h
+6925	The History of Thomas Ellwood Written By Himself	Thomas Ellwood		bh
+33144	The Oriental Rug	William De Lancey Ellwanger		j
+69961	The story of my house	George H. Ellwanger		j
+6568	Sociology and Modern Social Problems	Charles A. Ellwood		
+70643	Coca and Cocaine: Their history, medical and economic uses, and medicinal preparations	William Martindale		h
+48328	Coca and its Therapeutic Application, Third Edition	Angelo Mariani		h
+37942	A Tale of the Kloster: A Romance of the German Mystics of the Cocalico	Brother Jabez and Ulysses Sidney Koons		hr
+69982	La cocarde rouge	Stanley John Weyman	fr	+h
+77439	Gent d'ara: Comedia en dos actes	Eduard Coca i Vallmajor	ca	
+42442	The Wonderful Story of Ravalette	Paschal Beverly Randolph		x
+66501	Ravachol und die Pariser Anarchisten	Arthur Holitscher	de	h
+39871	Bikey the Skicycle and Other Tales of Jimmieboy	John Kendrick Bangs		+acuy
+25048	Soldan's Geschichte der Hexenprozesse. Zweiter Band	Wilhelm Gottlieb Soldan	de	h
+49218	Von der Hexe die eine Heilige war	Agnes Günther	de	+
+48476	Die Hexenrichter von Würzburg: Historische Novelle	Franz von Seeburg	de	+h
+69066	Die Hexe: Eine Erzählung	Wilhelm Weigand	de	h
+60295	Die Hexe von Norderoog	Anton von Perfall	de	+
+3975	The Ink-Stain (Tache d'encre) — Complete	René Bazin		+
+11318	De reis om de wereld in tachtig dagen	Jules Verne	nl	a
+52098	Tachyhippodamia; Or, The new secret of taming horses	Willis J. Powell and J. S. Rarey		
+44814	Onze oude dorpskerken: Tachtig schetsen van dorpskerken in Nederland	Herman van der Kloot Meijburg	nl	!hj
+3974	The Ink-Stain (Tache d'encre) — Volume 3	René Bazin		+l
+3973	The Ink-Stain (Tache d'encre) — Volume 2	René Bazin		+
+3972	The Ink-Stain (Tache d'encre) — Volume 1	René Bazin		+
+33580	Les caquets de l'accouchée		fr	u
+8390	Buddhism and Buddhists in China	Lewis Hodous		hr
+70725	The Republic of Costa Rica	Gustavo Niederlein		hins
+3297	Schnock: ein niederländisches Gemälde	Friedrich Hebbel	de	u
+75525	Die vom Niederrhein: Roman	Rudolf Herzog	de	+
+75352	Das Protistenreich: eine populäre Uebersicht über das Formengebiet der niedersten Lebewesen; Mit einem…	Ernst Haeckel	de	s
+38650	Wartalun: Der Niedergang eines Geschlechts	Waldemar Bonsels	de	
+75371	Das Cistercienserstift Heiligenkreuz in Niederösterreich	Abtei Heiligenkreuz	de	hjr
+35806	Niederländische Volkslieder		de	+fjv
+77705	Disarm! Disarm!: Adapted from the German romance "Die waffen nieder"	Bertha von Suttner		z
+52725	Harck Olufs aus der Insul Amron im Stifte Ripen in Jütland, gebürtig, sonderbare Avanturen, so sich mit ihm…	Otto Riese and Hark Oluf	de	abh
+75532	Sonderlinge	Peter Rosegger	de	+u
+58780	Durch den Nebel: Roman	Princess of Schleswig-Holstein-Sonderburg-Augustenburg Feodora	de	+
+31748	Pemrose Lorry, Camp Fire Girl	Isabel Hornibrook		ac
+62371	Pemrose Lorry, Radio Amateur	Isabel Hornibrook		+ac
+18519	Manifesto da Serenissima Sra. Rainha de Hungria, e Bohemia, Arquiduqueza de Austria, &c. mandado publicar e…	Johann Daniel von Menzel	pt	hz
+48231	Het Duitsche Witboek: Documenten aangaande het uitbreken van den oorlog	Germany. Auswärtiges Amt	nl	hz
+66255	Voorstel tot uitbreiding der tegenwoordig in de scheikunde gebruikte structuur-formules in de ruimte	J. H. van 't Hoff	nl	s
+72536	Elämä aatteiden puolesta	Malwida von Meysenbug	fi	!b
+50062	En qvinna af vår tid: Karaktersteckning	Marie Linder	sv	
+55356	Bolshevismi ja olot Venäjällä	K. N. Rauhala	fi	h
+34133	Ποίος ήτον ο φονεύς του αδελφού μου	G. M. Vizyenos	el	
+36704	L'Illustration, No. 3272, 11 Novembre 1905		fr	hj

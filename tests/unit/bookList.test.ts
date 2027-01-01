@@ -1,6 +1,16 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { it } from 'node:test';
-import { BookList, distance, fold } from '../../src/find/bookList.ts';
+import {
+  BookList,
+  distance,
+  fold,
+  keyWords,
+  popularCount,
+  rareFile,
+  startOf,
+} from '../../src/find/bookList.ts';
 
 const rows = [
   '1342\tPride and Prejudice\tJane Austen\t\tl',
@@ -44,4 +54,21 @@ it('reads what is known about a book', () => {
   const [textbook] = list.search('psychology');
   assert.equal(textbook.id, 'openstax/psychology');
   assert.equal(textbook.pdf?.megabytes, 48);
+});
+
+it('needs only small files to find a rare book', () => {
+  const read = (name: string) =>
+    readFileSync(join(import.meta.dirname, '../../public/find', name), 'utf8');
+  assert.equal(read('popular.txt').split('\n').length, popularCount);
+
+  const title = 'The Adventures of Harry Richmond — Complete';
+  assert.ok(!read('popular.txt').includes(title));
+  const files = keyWords('adventures harry richmond').map((word) => rareFile(startOf(word)));
+  const rareBooks = new BookList();
+  for (const name of files) rareBooks.add(read(name), popularCount);
+  const found = rareBooks.search('adventures harry richmond').map((book) => book.title);
+  assert.ok(found.includes(title));
+  // The book is in more than one of the files, but only once in the results.
+  assert.equal(found.filter((name) => name === title).length, 1);
+  assert.deepEqual(keyWords('He'), ['he']);
 });

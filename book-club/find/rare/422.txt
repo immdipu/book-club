@@ -1,0 +1,964 @@
+lets-read/3a5fe782-88f3-474b-878f-c256fc8f0015	Nina and Peter	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3a5fe782-88f3-474b-878f-c256fc8f0015/Nina-and-Peter_eng_PORTRAIT_V12024.04.03T113510+0000.pdf	https://letsread-images.hamropatro.com/ic_q7Ms38xGSSPiz8rwum3hkR_s=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/1997baeb-5f71-48da-8ec3-7db64ecc634d.jpg
+lets-read/4cdd5ad6-5fb0-4035-8a78-1d1cc978dbfd	Doctor Nina	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4cdd5ad6-5fb0-4035-8a78-1d1cc978dbfd/Doutora-Nina_eng_PORTRAIT_V12024.04.03T113328+0000.pdf	https://letsread-images.hamropatro.com/0kMpUg4pYSEOgrvJOOuK4W1rCmM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/dcdb164b-55bf-425a-b29d-2e88ab952fe7.png
+22975	La niña robada	Hendrik Conscience	es	
+50027	El sí de las niñas	Leandro Fernández de Moratín	es	d
+55215	Cuando la tierra era niña	Nathaniel Hawthorne	es	cfv
+33345	Lafcadio Hearn	Nina H. Kennard		b
+52283	Th. M. Dostojewsky: Eine biographische Studie	Nina Hoffmann	de	b
+42772	It Pays to Smile	Nina Wilcox Putnam		!a
+8897	Nina Balatka	Anthony Trollope		+l
+50371	When Gretel Was Fifteen	Nina Rhoades		+ch
+73301	Four girls of forty years ago	Nina Rhoades		+c
+11657	La Niña de Luzmela	Concha Espina	es	
+32279	The Children on the Top Floor	Nina Rhoades		+c
+75482	Maisie's merry Christmas	Nina Rhoades		+c
+74904	A real Cinderella	Nina Rhoades		+c
+66222	Mrs. Siddons	Nina H. Kennard		bd
+76955	Nora's twin sister	Nina Rhoades		c
+33728	Believe You Me!	Nina Wilcox Putnam		!u
+32417	The Girl from Arizona	Nina Rhoades		c
+78525	Nina's peril: a novel	Alex. McVeigh Miller		
+78965	Orthodoxy	Nina Wilcox Putnam		!
+78675	"Magyarland," volume 2 (of 2): being the narrative of our travels through the highlands and lowlands of…	Nina Elizabeth Mazuchelli		
+77586	"Magyarland," volume 1 (of 2): being the narrative of our travels through the highlands and lowlands of…	Nina Elizabeth Mazuchelli		
+78606	Say it with bricks/Say it with oil: A few remarks about husbands/A few remarks about wives	Nina Wilcox Putnam and Ring Lardner		!
+lets-read/8aa12fe0-4d6d-4c7d-b59a-a41a6d133f27	3 Earth Tales	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/8aa12fe0-4d6d-4c7d-b59a-a41a6d133f27/3-Earth-Tales__PORTRAIT_V12024.04.03T181226+0000.pdf	https://letsread-images.hamropatro.com/RyKcKqvGLwfQCL1oAHF0JuHijUo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/aaf7de9b-116a-456f-b2b3-a16aabd9a4a3.jpg
+lets-read/673e9498-681e-48ef-a0f9-88692e975831	A Dancer's Tale	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/673e9498-681e-48ef-a0f9-88692e975831/A-Dancers-Tale_eng_PORTRAIT_V12024.04.04T040454+0000.pdf	https://letsread-images.hamropatro.com/7woG64Q8u-KF5GmOFY3IYbObJXE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/c0590b9f-f22e-4680-bf8d-93fb1d00ea13.jpg
+lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/76cf0ce0-2851-407c-8020-1ec599127c9b/Kisah-Peniup-Seruling_eng_PORTRAIT_V12024.04.03T173854+0000.pdf	https://letsread-images.hamropatro.com/oYQfhEJKUt2B0xofoLc23F6Q9g0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/5f069bc9-1d9e-4429-a97a-3d08e3a203ed.jpg
+25918	Heads and tales: or, Anecdotes and stories of quadrupeds and other beasts, chiefly connected with incidents in…			nuy
+677	The Heroes; Or, Greek Fairy Tales for My Children	Charles Kingsley		cfv
+28074	The Buccaneer: A Tale	S. C. Hall		ah
+38112	Mighty Mikko: A Book of Finnish Fairy Tales and Folk Tales	Parker Fillmore		+cfv
+26153	The Last of the Legions and Other Tales of Long Ago	Arthur Conan Doyle		hy
+10814	Legends, Tales and Poems	Gustavo Adolfo Bécquer		fov
+14851	Uncle Silas: A Tale of Bartram-Haugh	Joseph Sheridan Le Fanu		ew
+42401	Vathek; An Arabian Tale	William Beckford		wx
+17705	The Tales of the Heptameron, Vol. 5 (of 5)	Queen Marguerite		ly
+51880	Buddhist birth stories; or, Jataka tales, Volume 1			frvy
+26995	Montezuma's Castle, and Other Weird Tales	Charles B. Cory		afvy
+4737	A Tale of a Tub	Jonathan Swift		u
+49057	Tales of King Arthur and the Round Table, Adapted from the Book of Romance			+fhv
+17703	The Tales of the Heptameron, Vol. 3 (of 5)	Queen Marguerite		ly
+17704	The Tales of the Heptameron, Vol. 4 (of 5)	Queen Marguerite		ly
+24735	Stanford Stories: Tales of a Young University	Charles K. Field and Will Irwin		y
+25153	Tales of a Wayside Inn	Henry Wadsworth Longfellow		o
+1539	The Winter's Tale	William Shakespeare		+d
+18450	Hawaiian folk tales: a collection of native legends			fv
+71092	Gypsy folk-tales	Francis Hindes Groome		+fv
+25625	Historic Tales: The Romance of Reality. Vol. 08 (of 15), Russian	Charles Morris		h
+27920	Ben Comee: A tale of Rogers's Rangers, 1758-59	M. J. Canavan		+ah
+20748	Favorite Fairy Tales			+cfv
+67180	Korean Fairy Tales	William Elliot Griffis		fv
+41283	The Heroes of Asgard: Tales from Scandinavian Mythology	Annie Keary and Eliza Keary		fv
+7885	Celtic Fairy Tales			+cfv
+20657	Tales from Shakespeare	Charles Lamb and Mary Lamb		cd
+4761	The Cossacks: A Tale of 1852	Leo Tolstoy		+h
+25673	Historic Tales: The Romance of Reality. Vol. 11 (of 15), Roman	Charles Morris		fhv
+513	The snow-image, and other twice-told tales	Nathaniel Hawthorne		y
+15575	The Tale of Samuel Whiskers; Or, The Roly-Poly Pudding	Beatrix Potter		+acu
+26451	A Stable for Nightmares; or, Weird Tales	Joseph Sheridan Le Fanu and Charles L. Young		ey
+19805	The Tale of Mr. Tod	Beatrix Potter		+acu
+25103	Historic Tales: The Romance of Reality. Vol. 02 (of 15), American (2)	Charles Morris		hz
+22752	The Pirate of Panama: A Tale of the Fight for Buried Treasure	William MacLeod Raine		+a
+55219	The Prose Tales of Alexander Pushkin	Aleksandr Sergeevich Pushkin		y
+56665	Tales and Stories	Mary Wollstonecraft Shelley		y
+62509	Russian Folk-Tales	A. N. Afanas'ev		+fv
+71091	Father Duffy's story: a tale of humor and heroism, of life and death with the Fighting Sixty-ninth	Francis Patrick Duffy		bhz
+49913	Nine Unlikely Tales	E. Nesbit		+cfuxy
+25555	Fairy Tales of the Slav Peasants and Herdsmen	Alexander Chodzko		fvy
+28099	Wigwam Evenings: Sioux Folk Tales Retold	Charles A. Eastman and Elaine Goodale Eastman		cfv
+14797	The Tale of Timmy Tiptoes	Beatrix Potter		c
+344	The Merry Men, and Other Tales and Fables	Robert Louis Stevenson		y
+15284	The Tale of Johnny Town-Mouse	Beatrix Potter		+cf
+21817	Handy Andy: A Tale of Irish Life. Volume 1	Samuel Lover		u
+1197	Taras Bulba, and Other Tales	Nikolai Vasilevich Gogol		hy
+30127	Tales from Dickens	Hallie Erminie Rives and Charles Dickens		y
+6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fv
+35707	Popular Rhymes and Nursery Tales	J. O. Halliwell-Phillipps		cfv
+21322	The tale of Betsy Butterfly	Arthur Scott Bailey		+c
+5247	The Old Wives' Tale	Arnold Bennett		
+33931	Popular Tales	Charles Perrault		cfvy
+24935	Famous Tales of Fact and Fancy			+cfv
+40321	Grim Tales	E. Nesbit		+ewxy
+26711	Jewish Fairy Tales and Legends	Gertrude Landa		+cfv
+12851	Folk Tales from the Russian	Verra Xenophontovna Kalamatiano de Blumenthal		cfv
+5701	The tale of Fatty Coon	Arthur Scott Bailey		+acu
+678	The Cricket on the Hearth: A Fairy Tale of Home	Charles Dickens		
+54683	The Wild Irish Girl: A National Tale	Sydney Morgan		l
+35587	The Headless Horseman: A Strange Tale of Texas	Mayne Reid		aw
+29042	A Tangled Tale	Lewis Carroll		+my
+7386	Egyptian Tales, Translated from the Papyri: First series, IVth to XIIth dynasty	W. M. Flinders Petrie		fvy
+241	Clotelle; Or, The Colored Heroine, a tale of the Southern States; Or, The President's Daughter	William Wells Brown		
+43016	Chaucer's Works, Volume 5 — Notes to the Canterbury Tales	Geoffrey Chaucer		+
+15234	The Tale of the Pie and the Patty Pan	Beatrix Potter		+c
+37488	Asgard Stories: Tales from Norse Mythology	Mary H. Foster and Mabel H. Cummings		+!cfv
+14916	Fairy Tales Every Child Should Know			cfv
+21975	The Barbadoes Girl: A Tale for Young People	Mrs. Hofland		c
+4357	American Fairy Tales	L. Frank Baum		cfuxy
+52719	Four and Twenty Fairy Tales			fvy
+37381	Snowdrop & Other Tales	Jacob Grimm and Wilhelm Grimm		+fvy
+294	The Captain of the Polestar, and Other Tales	Arthur Conan Doyle		ay
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy
+46944	The Golden Maiden, and other folk tales and fairy stories told in Armenia	A. G. Seklemian		fvy
+28112	Alonzo and Melissa; Or, The Unfeeling Father: An American Tale	I. Mitchell and Daniel Jackson		lw
+6378	Victory: An Island Tale	Joseph Conrad		+
+16867	The Adventures of Odysseus and The Tales of Troy	Padraic Colum		+!afv
+21040	Brazilian Tales	Medeiros e Albuquerque and others		y
+27000	What the Moon Saw: and Other Tales	H. C. Andersen		+fy
+8935	Dream Tales and Prose Poems	Ivan Sergeevich Turgenev		+y
+4514	Tales of Men and Ghosts	Edith Wharton		y
+14593	Norse Tales and Sketches	Alexander Lange Kielland		y
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv
+37884	Folk-Tales of the Khasis	Mrs. Rafy		fv
+55539	Korean Tales	Horace Newton Allen		fv
+23462	More Russian Picture Tales	Valerian Viliamovich Karrik		+cfv
+21844	The tale of Turkey Proudfoot	Arthur Scott Bailey		+cu
+266	Confessio Amantis; Or, Tales of the Seven Deadly Sins	John Gower		o
+35853	Japanese Fairy Tales	Grace James		+fvy
+3152	The Junior Classics, Volume 1: Fairy and wonder tales			+cfv
+7413	Egyptian Tales, Translated from the Papyri: Second series, XVIIIth to XIXth dynasty	W. M. Flinders Petrie		fhvy
+42981	The Folk-Tales of the Magyars			fv
+24811	Viking Tales	Jennie Hall		+cfhv
+21426	The tale of Daddy Longlegs	Arthur Scott Bailey		+acu
+29756	The Cat of Bubastes: A Tale of Ancient Egypt	G. A. Henty		ah
+3056	Wessex Tales	Thomas Hardy		y
+67256	Belgian Fairy Tales	William Elliot Griffis		fv
+14877	The Tale of Ginger and Pickles	Beatrix Potter		cu
+24614	The science of fairy tales: an inquiry into fairy mythology	Edwin Sidney Hartland		fv
+22321	John Splendid: The Tale of a Poor Gentleman, and the Little Wars of Lorn	Neil Munro		ah
+8649	Indian Tales	Rudyard Kipling		afy
+35377	A Wonder Book and Tanglewood Tales, for Girls and Boys	Nathaniel Hawthorne		cfv
+27779	Solomon Crow's Christmas Pockets and Other Tales	Ruth McEnery Stuart		cy
+28094	Mediaeval Tales			fhv
+44536	Georgian Folk Tales			+fvy
+26448	The Dragon of Wantley: His Tale	Owen Wister		+afu
+32954	The Black Arrow: A Tale of the Two Roses	Robert Louis Stevenson		ahz
+40814	Ruth Hall: A Domestic Tale of the Present Time	Fanny Fern		
+1202	Tales of Unrest	Joseph Conrad		+y
+22474	Fringilla: Some Tales In Verse	R. D. Blackmore		+o
+31377	Weird Tales. Vol. 1 (of 2)	E. T. A. Hoffmann		xy
+23667	Woodland Tales	Ernest Thompson Seton		+cfv
+7871	Dutch Fairy Tales for Young Folks	William Elliot Griffis		+cfvy
+56426	The Mummy! A Tale of the Twenty-Second Century	Mrs. Loudon		x
+20431	The Tale of Beowulf, Sometime King of the Folk of the Weder Geats			fv
+49001	Mother's Nursery Tales	Katharine Pyle		+cfv
+426	Tales and Fantasies	Robert Louis Stevenson		y
+34705	Russian Fairy Tales from the Skazki of Polevoi	P. Polevoi		+fv
+57399	Village Folk-Tales of Ceylon, Volume 2 (of 3)			fv
+11310	Hindu Tales from the Sanskrit			+cfv
+9455	Tales and Novels — Volume 03	Maria Edgeworth		l
+1916	The Great Stone Face, and Other Tales of the White Mountains	Nathaniel Hawthorne		y
+21836	The tale of Jasper Jay	Arthur Scott Bailey		+cu
+28636	The Grey Woman and other Tales	Elizabeth Cleghorn Gaskell		y
+51275	The sleeping beauty and other fairy tales from the old French	Arthur Quiller-Couch and others		cfv
+26962	Wilson's Tales of the Borders and of Scotland, Volume 17			fhvy
+32046	Tales from the German, comprising specimens from the most celebrated authors			y
+62514	Jataka tales	Ellen C. Babbitt		+cfv
+44622	In the Days of Giants: A Book of Norse Tales	Abbie Farwell Brown		+fv
+37472	Zanzibar Tales: Told by Natives of the East Coast of Africa			+fv
+7841	A primary reader: old-time stories, fairy tales and myths retold by children	E. Louise Smythe		+cfv
+34453	More Celtic Fairy Tales			+fvy
+46051	South American Jungle Tales	Horacio Quiroga		+cy
+24714	Fairy Tales from Brazil: How and Why Tales from Brazilian Folk-Lore	Elsie Spicer Eells		+!cfv
+38571	Hero Tales and Legends of the Serbians	Woislav M. Petrovitch and Vuk Stefanović Karadžić		fov
+26356	A brother to dragons, and other old-time tales	Amélie Rives		+hxy
+28932	Eskimo Folk-Tales			+fv
+24881	The tale of Grumpy Weasel	Arthur Scott Bailey		+cu
+35862	Celtic Folk and Fairy Tales			+fvy
+31763	Irish Fairy Tales			+fv
+44433	Jaufry the Knight and the Fair Brunissende: A Tale of the Times of King Arthur	Jean Bernard Lafon Mary-Lafon		+afhv
+44362	The Adventures of Harry Rochester: A Tale of the Days of Marlborough and Eugene	Herbert Strang		ah
+36385	Tales from the Fjeld: A Second Series of Popular Tales	Peter Christen Asbjørnsen		+fvy
+23845	Talents, Incorporated	Murray Leinster		!x
+11028	Philippine Folk-Tales	Clara Kern Bayliss and others		+fv
+13508	Weird Tales from Northern Seas	Jonas Lie		+fvy
+7518	More Jataka Tales	Ellen C. Babbitt		+cfv
+15868	The Man Without a Country, and Other Tales	Edward Everett Hale		y
+48351	Wonder Tales from Many Lands	Katharine Pyle		+cfvy
+46441	Mr. Midshipman Glover, R.N.: A Tale of the Royal Navy of To-day	T. T. Jeans		a
+58889	Village Folk-Tales of Ceylon, Volume 3 (of 3)	H. Parker		fv
+2039	Evangeline: A Tale of Acadie	Henry Wadsworth Longfellow		hlo
+53707	St. Leon: A Tale of the Sixteenth Century	William Godwin		hw
+292	Beauty and the Beast, and Tales of Home	Bayard Taylor		
+33511	Tales of Passed Times	Charles Perrault		fvy
+36668	Polish Fairy Tales	A. J. Gliński		+fv
+864	The Master of Ballantrae: A Winter's Tale	Robert Louis Stevenson		ah
+7838	Fifty-One Tales	Lord Dunsany		+!fvxy
+64807	Turkish fairy tales and folk tales			+fv
+52545	The Princess Nobody: A Tale of Fairyland	Andrew Lang		+cfvx
+45279	American Indian Fairy Tales	W. T. Larned		+cfv
+48761	Sixty Folk-Tales from Exclusively Slavonic Sources			+fvy
+45791	In Vanity Fair: A Tale of Frocks and Femininity	Eleanor Hoyt Brainerd		
+53700	Tales from the Works of G. A. Henty	G. A. Henty		+acy
+40660	The Interpreter: A Tale of the War	G. J. Whyte-Melville		h
+53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ah
+22304	Nicanor - Teller of Tales : A Story of Roman Britain	C. Bryson Taylor		+h
+50011	Myths and Folk-tales of the Russians, Western Slavs, and Magyars	Jeremiah Curtin		+fv
+2684	Five Tales	John Galsworthy		+y
+32326	Tales of Troy and Greece	Andrew Lang		afv
+38895	The Cloister and the Hearth: A Tale of the Middle Ages	Charles Reade		+hl
+11699	J. S. Le Fanu's Ghostly Tales, Volume 1	Joseph Sheridan Le Fanu		ewxy
+30664	Callista : a Tale of the Third Century	John Henry Newman		h
+3833	Australian Legendary Tales: folk-lore of the Noongahburrahs as told to the Piccaninnies	K. Langloh Parker		+fv
+15145	My Book of Favourite Fairy Tales	Edric Vredenburg		+cfv
+10095	The Twilight of the Gods, and Other Tales	Richard Garnett		fvy
+14098	Hieroglyphic Tales	Horace Walpole		uxy
+43447	The tale of Reddy Woodpecker	Arthur Scott Bailey		+c
+30092	Lords of the Housetops: Thirteen Cat Tales			!y
+2799	Eben Holden: A Tale of the North Country	Irving Bacheller		+a
+20552	Roumanian Fairy Tales			+fv
+2856	Moon of Israel: A Tale of the Exodus	H. Rider Haggard		+h
+16726	Four Weird Tales	Algernon Blackwood		wxy
+40402	Sagas from the Far East; or, Kalmouk and Mongolian Traditionary Tales			afv
+45617	Redskin and Cow-Boy: A Tale of the Western Plains	G. A. Henty		+ah
+67650	Tales of the Samurai	Asataro Miyamori		fvy
+42677	Fires - Book 1: The Stone, and Other Tales	Wilfrid Wilson Gibson		!y
+1086	A Horse's Tale	Mark Twain		acu
+25513	Edmund Dulac's Fairy-Book: Fairy Tales of the Allied Nations	Edmund Dulac		+cfv
+42572	The Adopted Daughter: A Tale for Young Persons	Elizabeth Sandham		c
+75759	The coasts of illusion: A study of travel tales	Clark B. Firestone		!ftv
+41432	The Tale of a Field Hospital	Frederick Treves		hz
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy
+55012	Dred: A Tale of the Great Dismal Swamp	Harriet Beecher Stowe		h
+2791	Essays and Tales	Joseph Addison		
+66870	Tibetan Tales, Derived from Indian Sources			fv
+36715	Yekl: A Tale of the New York Ghetto	Abraham Cahan		
+2516	Redgauntlet: A Tale of the Eighteenth Century	Walter Scott		h
+8576	By Sheer Pluck: A Tale of the Ashanti War	G. A. Henty		ah
+48828	Cunnie Rabbit, Mr. Spider and the Other Beef: West African Folk Tales	Florence M. Cronise and Henry W. Ward		fv
+34956	Fairy Tales From All Nations	Anthony R. Montalba		fvy
+22168	The golden spears, and other fairy tales	Edmund Leamy		cfvy
+56614	Village Folk-Tales of Ceylon, Volume 1 (of 3)			fv
+23024	Grimm Tales Made Gay	Guy Wetmore Carryl		fouv
+40705	Tom Wallis: A Tale of the South Seas	Louis Becke		a
+51708	Tolstoi for the young: Select tales from Tolstoi	Leo Tolstoy		+cy
+40364	The Blue Raider: A Tale of Adventure in the Southern Seas	Herbert Strang		+a
+5175	Pearl-Maiden: A Tale of the Fall of Jerusalem	H. Rider Haggard		h
+54682	Zuñi Folk Tales	Frank Hamilton Cushing		+fv
+53726	Cædwalla; or, The Saxons in the Isle of Wight: A Tale	Frank Cowper		ah
+8129	A Dreamer's Tales	Lord Dunsany		!xy
+299	Tales from Two Hemispheres	Hjalmar Hjorth Boyesen		y
+47822	The Gladiators. A Tale of Rome and Judæa	G. J. Whyte-Melville		h
+10835	Dr. Johnson's Works: Life, Poems, and Tales, Volume 1	Samuel Johnson		bo
+6051	Stella Fregelius: A Tale of Three Destinies	H. Rider Haggard		
+14154	The Tale of Terror: A Study of the Gothic Romance	Edith Birkhead		w
+40346	The Spanish brothers: A tale of the sixteenth century	Deborah Alcock		ah
+19461	Tales of Wonder Every Child Should Know			+cfv
+21412	The tale of Bobby Bobolink	Arthur Scott Bailey		+c
+48763	A Book of Giants: Tales of Very Tall Men of Myth, Legend, History, and Science.	Henry Wysham Lanier		fv
+54734	Tales of Laughter			+cfuy
+67085	Icelandic Fairy Tales	Angus W. Hall		cfvy
+76176	Kitty-cat tales	Alice van Leer Carrick		!cfvy
+7870	Tales of Daring and Danger	G. A. Henty		ahy
+18604	The Ice-Maiden: and Other Tales.	H. C. Andersen		fvy
+9439	Tales and Novels — Volume 04	Maria Edgeworth		u
+40569	Tales of Mean Streets	Arthur Morrison		y
+42963	The Weird Orient: Nine Mystic Tales	Henry Iliowizi		fvy
+45214	The Russian Grandmother's Wonder Tales	Louise Seymour Houghton and Friedrich S. Krauss		+cfuv
+43395	The Washer of the Ford: Legendary moralities and barbaric tales	William Sharp		+fv
+15164	Folk Tales Every Child Should Know			+cfv
+46460	Gunboat and Gun-runner: A Tale of the Persian Gulf	T. T. Jeans		a
+11082	Old Saint Paul's: A Tale of the Plague and the Fire	William Harrison Ainsworth		h
+22656	Red Cap Tales, Stolen from the Treasure Chest of the Wizard of the North	S. R. Crockett and Walter Scott		acfhv
+30129	Old French Fairy Tales	Sophie Ségur		cfv
+6073	Smith and the Pharaohs, and other Tales	H. Rider Haggard		afvy
+47178	Fairy Tales from Many Lands	Katharine Pyle		+cfv
+47348	Boscobel; or, the royal oak: A tale of the year 1651	William Harrison Ainsworth		h
+46966	Adam Hepburn's Vow: A Tale of Kirk and Covenant	Annie S. Swan		h
+1055	'Twixt Land & Sea: Tales	Joseph Conrad		+y
+1476	Chance: A Tale in Two Parts	Joseph Conrad		+l
+14150	The Light in the Clearing: A Tale of the North Country in the Time of Silas Wright	Irving Bacheller		+h
+35060	Santal folk tales	A. Campbell		+fv
+36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfvy
+17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+
+52636	The Queen Who Flew: A Fairy Tale	Ford Madox Ford		+fx
+57827	The Story of Rustem, and other Persian hero tales from Firdusi	Elizabeth D. Renninger		cfv
+44447	Fairy Realm: A Collection of the Favourite Old Tales Told in Verse	Tom Hood		+fov
+27467	Stories to read or tell from fairy tales and folklore			+cfvy
+29672	Cossack Fairy Tales and Folk Tales			+fv
+9368	Welsh Fairy Tales	William Elliot Griffis		+fv
+43399	Blackfeet Tales of Glacier National Park	James Willard Schultz		+fhv
+69185	Tales of the Long Bow	G. K. Chesterton		uy
+39801	Fighting with French: A Tale of the New Army	Herbert Strang		+hz
+66638	Ireland in Fiction: A Guide to Irish Novels, Tales, Romances, and Folk-lore	Stephen J. M. Brown		!
+30834	Fairy Tales from the German Forests	Margaret Arndt		cfvxy
+48613	Across the Andes: A tale of wandering days among the mountains of Bolivia and the jungles of the upper Amazon	Charles Johnson Post		at
+11882	Colonel Quaritch, V.C.: A Tale of Country Life	H. Rider Haggard		
+40108	Tales of Secret Egypt	Sax Rohmer		!aexy
+21619	The tale of Nimble Deer	Arthur Scott Bailey		+c
+36923	Pawnee Hero Stories and Folk-Tales	George Bird Grinnell		+fv
+40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		h
+3242	The Doctor : A Tale of the Rockies	Ralph Connor		+
+52596	Czech Folk Tales			+fv
+5075	The Lion of the North: A Tale of the Times of Gustavus Adolphus	G. A. Henty		ahz
+47008	With the Allies to Pekin: A Tale of the Relief of the Legations	G. A. Henty		ah
+38779	Translations from the German (Vol 3 of 3): Tales by Musæus, Tieck, Richter	Thomas Carlyle and others		y
+13821	Tales of Wonder	Lord Dunsany		!xy
+14615	The Sable Cloud: A Southern Tale With Northern Comments (1861)	Nehemiah Adams		h
+47810	The White Conquerors: A Tale of Toltec and Aztec	Kirk Munroe		ah
+11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afv
+50906	Savrola: A Tale of the Revolution in Laurania	Winston Churchill		!h
+12445	The Water-Witch; Or, the Skimmer of the Seas: A Tale	James Fenimore Cooper		ah
+53113	Myths and Tales from the White Mountain Apache	Pliny Earle Goddard		+fv
+45038	Perlycross: A Tale of the Western Hills	R. D. Blackmore		
+44559	Nightmare Tales	H. P. Blavatsky		fvy
+51665	Tippoo Sultaun: A tale of the Mysore war	Meadows Taylor		ah
+48452	The Old House, and Other Tales	Fyodor Sologub		+!y
+11547	Blackfoot Lodge Tales: The Story of a Prairie People	George Bird Grinnell		+fv
+23318	The Nine Lives of A Cat: A Tale of Wonder	Charles H. Bennett		+acou
+40955	The Brownie of Bodsbeck, and Other Tales (Vol. 1 of 2)	James Hogg		fhv
+16052	The Brownies and Other Tales	Juliana Horatia Ewing		cy
+34627	The Dealings of Captain Sharkey, and Other Tales of Pirates	Arthur Conan Doyle		ay
+67111	The sacred tree: Being the second part of 'The tale of Genji'	Murasaki Shikibu		!
+18713	Violets and Other Tales	Alice Moore Dunbar-Nelson		oy
+27784	Tales of the Malayan Coast	Rounsevelle Wildman		ay
+26070	Chinese Folk-Lore Tales	J. Macgowan		fv
+47825	Darkness and Dawn; Or, Scenes in the Days of Nero. An Historic Tale	F. W. Farrar		h
+28293	The tale of Jolly Robin	Arthur Scott Bailey		+acu
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl
+44115	Lady Sybil's Choice: A Tale of the Crusades	Emily Sarah Holt		+h
+32777	The Great Keinplatz Experiment and Other Tales of Twilight and the Unseen	Arthur Conan Doyle		+ey
+3244	To Him That Hath: A Tale of the West of Today	Ralph Connor		+
+11656	The Great Shadow and Other Napoleonic Tales	Arthur Conan Doyle		+ah
+52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfv
+42822	Semiramis: A Tale of Battle and of Love	Edward Peple		ah
+9107	Tales and Novels — Volume 09	Maria Edgeworth		
+8826	Tales and Novels — Volume 01	Maria Edgeworth		cy
+8937	Tales and Novels — Volume 07	Maria Edgeworth		
+9321	Tales and Novels — Volume 08	Maria Edgeworth		
+8531	Tales and Novels — Volume 10	Maria Edgeworth		
+53755	The Taleef Shereef; Or, Indian Materia Medica			s
+8720	Tales and Novels — Volume 02	Maria Edgeworth		
+5713	Tales of War	Lord Dunsany		+!hyz
+9620	Tales and Novels — Volume 06	Maria Edgeworth		
+74232	Special talents and defects: Their significance for education	Leta Stetter Hollingworth		p
+9414	Tales and Novels — Volume 05	Maria Edgeworth		
+44996	Rank and Talent; A Novel, Vol. 2 (of 3)	William Pitt Scargill		
+53324	Tales of the R.I.C.			h
+5217	Tales	George Crabbe		o
+53455	Rank and Talent; A Novel, Vol. 1 (of 3)	William Pitt Scargill		
+54864	Rank and Talent; A Novel, Vol. 3 (of 3)	William Pitt Scargill		l
+10454	Tales for Young and Old			aly
+9844	W. A. G.'s Tale	Margaret Turnbull		+c
+lets-read/4667843e-60d1-40ae-a1c2-11a80a3da8a7	The Timid Train	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4667843e-60d1-40ae-a1c2-11a80a3da8a7/The-Timid-Train__PORTRAIT_V12024.04.03T182003+0000.pdf	https://letsread-images.hamropatro.com/sabJkO7sRY1op6JHL2Qshu-Kswk=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/01cb8b17-cb0c-4e49-9ecb-464bee8556f1.jpg
+25718	The Watchers of the Trails: A Book of Animal Life	Charles G. D. Roberts		n
+21608	The Dawn of Reason; or, Mental Traits in the Lower Animals	James Weir		ps
+1015	The Oregon Trail: Sketches of Prairie and Rocky-Mountain Life	Francis Parkman		ht
+6966	Traité General de la Cuisine Maigre	Auguste Hélie	fr	k
+21723	Songs of the cattle trail and cow camp			+fov
+326	Steep Trails	John Muir		nt
+11987	By Advice of Counsel	Arthur Cheney Train		e
+25092	The Roman Traitor, Vol. 1	Henry William Herbert		h
+25018	Amusement: A Force in Christian Training	Marvin R. Vincent		r
+25858	The Radio Boys Trailing a Voice; Or, Solving a Wireless Mystery	Allen Chapman		+!ac
+25096	The Roman Traitor, Vol. 2	Henry William Herbert		h
+28551	The Trail of the Goldseekers: A Record of Travel in Prose and Verse	Hamlin Garland		aot
+41478	Memory: How to Develop, Train, and Use It	William Walker Atkinson		p
+39862	English Traits	Ralph Waldo Emerson		t
+22233	Blazed trail stories, and Stories of the wild life	Stewart Edward White		+ay
+28115	The Great Sioux Trail: A Story of Mountain and Plain	Joseph A. Altsheler		+ah
+22311	Followers of the Trail	Zoe Meyer		cn
+25596	The Keepers of the Trail: A Story of the Great Woods	Joseph A. Altsheler		+ah
+21681	A Little Traitor to the South	Cyrus Townsend Brady		+hl
+12797	The Log of a Cowboy: A Narrative of the Old Trail Days	Andy Adams		ah
+27150	Penny of Top Hill Trail	Belle Kanaris Maniates		+al
+12296	Camps and Trails in China	Roy Chapman Andrews and Yvette Borup Andrews		!ant
+7984	The Old Santa Fe Trail: The Story of a Great Highway	Henry Inman		ah
+5122	The Trail of the Lonesome Pine	John Fox		+l
+68074	Old Indian trails	Walter McClintock		ht
+26911	Crooked Trails and Straight	William MacLeod Raine		+ae
+5067	The Rainbow Trail	Zane Grey		+al
+3098	The Paths of Inland Commerce; A Chronicle of Trail, Road, and Waterway	Archer Butler Hulbert		h
+52489	Traité élémentaire de chimie, tomes 1 & 2	Antoine Laurent Lavoisier	fr	s
+13172	True Stories of Crime From the District Attorney's Office	Arthur Cheney Train		e
+42131	Traité sur la tolérance	Voltaire	fr	hqr
+22284	The Forbidden Trail	Honoré Morrow		+
+51899	Loafing along Death Valley trails: a personal narrative of people and places	William Caruthers		+!aht
+75177	Marine bayonet training	United States. Marine Corps		hz
+70797	Personal hygiene and physical training for women	Anna M. Galbraith		
+41519	Thought-Culture; Or, Practical Mental Training	William Walker Atkinson		p
+25811	The Automobile Girls in the Berkshires; Or, The Ghost of Lost Man's Trail	Laura Dent Crane		+ac
+40887	On the Trail of the Immigrant	Edward Alfred Steiner		b
+54568	A handbook of invalid cooking: for the use of nurses in training, nurses in private practice, and others who…	Mary A. Boland		k
+18525	On the Trail: An Outdoor Book for Girls	Lina Beard and Adelia B. Beard		cn
+55793	Tube, Train, Tram, and Car; or, Up-to-date locomotion	Arthur H. Beavan		hs
+56398	Practical Training for Running, Walking, Rowing, Wrestling, Boxing, Jumping, and All Kinds of Athletic Feats	Ed. James		
+40663	Two on the Trail: A Story of Canada Snows	E. E. Cowper		+ac
+19552	The Plattsburg Manual: A Handbook for Military Training	O. O. Ellis and E. B. Garey		!hz
+22306	Human Traits and their Social Significance	Irwin Edman		pq
+46730	Naval Occasions, and Some Traits of the Sailor-man	Bartimeus		!hyz
+5233	The Iron Trail	Rex Beach		+a
+49384	Selling Home Furnishings: A Training Program	Roscoe R. Rau and Walter F. Shaw		i
+55725	The Train Boy	Horatio Alger		+
+9913	The Trail Book	Mary Austin		+acfv
+41268	Manual Training Toys for the Boy's Workshop	Harris W. Moore		+c
+55508	Miller's Mind training for children Book 2 (of 3)	William Emer Miller		c
+13559	The Backwoods of Canada	Catharine Parr Strickland Traill		t
+12225	Tales of lonely trails	Zane Grey		+at
+42032	The Trail of the Seneca	James A. Braden		ah
+52487	Traité élémentaire de chimie, tome 1	Antoine Laurent Lavoisier	fr	s
+10810	The Young Trail Hunters	Samuel Woodworth Cozzens		ac
+65454	The trail of the swinging lanterns: a racy, railroading review of transportation matters, methods and men	John Morison Copeland		h
+68964	Sniping in France: With notes on the scientific training of scouts, observers, and snipers	H. Hesketh-Prichard		hz
+53897	Trails of the Pathfinders	George Bird Grinnell		ah
+38265	My Life in Many States and in Foreign Lands, Dictated in My Seventy-Fourth Year	George Francis Train		abht
+44671	Jack in the Rockies: A Boy's Adventures with a Pack Train	George Bird Grinnell		ac
+3413	The Blazed Trail	Stewart Edward White		+a
+44734	Training for the Trenches	Leslie Vickers		hz
+42527	Trails Through Western Woods	Helen Fitzgerald Sanders		fhv
+32950	Camp and Trail	Stewart Edward White		
+53073	God's Country: The Trail to Happiness	James Oliver Curwood		nqr
+42623	Camping on the St. Lawrence; Or, On the Trail of the Early Discoverers	Everett T. Tomlinson		ach
+15750	Pee-wee Harris on the Trail	Percy Keese Fitzhugh		+acu
+41235	The Sunset Trail	Alfred Henry Lewis		+ah
+29543	Ox-Team Days on the Oregon Trail	Ezra Meeker and Howard R. Driggs		!bht
+2550	Tales of Trail and Town	Bret Harte		y
+43897	Antoine of Oregon: A Story of the Oregon Trail	James Otis		ach
+29119	They of the High Trails	Hamlin Garland		+a
+5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+a
+18180	Tom Slade on Mystery Trail	Percy Keese Fitzhugh		+ac
+51692	Ann Crosses a Secret Trail	Harriet Pyne Grove		+c
+44600	Martha of California: A Story of the California Trail	James Otis		ach
+67039	Mind and Hand: Manual Training the Chief Factor in Education	Charles H. Ham		
+47382	The Sounds of Spoken English: A Manual of Ear Training for English Students	Walter Ripman		
+5268	Courts and Criminals	Arthur Cheney Train		h
+14776	The Arabian Art of Taming and Training Wild & Vicious Horses	P. R. Kincaid and John J. Stutzman		n
+18277	The Training of a Public Speaker	Grenville Kleiser		
+31279	A Review of Hoffman's Race Traits and Tendencies of the American Negro	Kelly Miller		h
+46503	Gold-Seeking on the Dalton Trail	Arthur R. Thompson		ach
+56288	North American Wild Flowers	Catharine Parr Strickland Traill		jn
+23144	The War Trail: The Hunt of the Wild Horse	Mayne Reid		ah
+12878	The Radio Boys in the Thousand Islands; Or, The Yankee-Canadian Wireless Trail	Frank Honeywell		+ac
+55525	Trains at Work	Mary Elting		+!c
+1014	The Lure of the Dim Trails	B. M. Bower		a
+56584	Daily Training	E. F. Benson and Eustace Miles		
+20710	Pluck on the Long Trail; Or, Boy Scouts in the Rockies	Edwin L. Sabin		+ac
+55509	Miller's Mind training for children Book 3 (of 3)	William Emer Miller		c
+41166	Trails and Tramps in Alaska and Newfoundland	William S. Thomas		ant
+27404	Where the strange trails go down: Sulu, Borneo, Celebes, Bali, Java, Sumatra, Straits Settlements, Malay…	E. Alexander Powell		!at
+30324	The Pathless Trail	Arthur O. Friel		+!a
+39937	The Long Dim Trail	Forrestine C. Hooker		+a
+7867	Crooked Trails	Frederic Remington		hz
+42115	The Trail-Hunter: A Tale of the Far West	Gustave Aimard		a
+50105	Grace Harlowe's Overland Riders on the Old Apache Trail	Josephine Chase		+a
+39779	American grape training: An account of the leading forms now in use of training the American grapes	L. H. Bailey		s
+69859	Table traits, with something on them	Dr. Doran		fkuv
+8382	Canadian Crusoes: A Tale of the Rice Lake Plains	Catharine Parr Strickland Traill		ac
+51771	The Trail of the Elk	Mikkjel Fønhus		+!fv
+19477	The Young Trailers: A Story of Early Kentucky	Joseph A. Altsheler		ah
+36974	Old Trails on the Niagara Frontier	Frank H. Severance		h
+10440	Tutt and Mr. Tutt	Arthur Cheney Train		e
+51341	Nine Thousand Miles on a Pullman Train	Milton M. Shaw		at
+73768	Chroniques de J. Froissart, tome 06/13: 1360-1366 (Depuis les préliminaires du traité de Brétigny jusqu'aux…	Jean Froissart	fr	hz
+45582	Jack Ranger's Gun Club; Or, From Schoolroom to Camp and Trail	Clarence Young		+ac
+19527	The Yukon Trail: A Tale of the North	William MacLeod Raine		+ah
+29694	The Treasure Trail: A Romance of the Land of Gold and Sunshine	Marah Ellis Ryan		al
+46795	The Pioneer Boys on the Great Lakes; or, On the Trail of the Iroquois	St. George Rathborne		ach
+11151	The Lost Trail	Edward Sylvester Ellis		al
+17829	The Trained Memory	Warren Hilton		!p
+46027	The Khaki Boys at Camp Sterling; Or, Training for the Big Fight in France	Josephine Chase		+a
+20712	Trail's End	George W. Ogden		!a
+30113	The One-Way Trail: A story of the cattle country	Ridgwell Cullum		+a
+6916	English Men of Letters: Coleridge	H. D. Traill		b
+42206	The Camp Fire Girls at the End of the Trail	Margaret Vandercook		!ac
+55923	Carl the Trailer	Harry Castlemon		+a
+53327	Samurai Trails: A Chronicle of Wanderings on the Japanese High Road	Lucian Swift Kirtland		!t
+13345	Vanguards of the Plains: A Romance of the Old Santa Fé Trail	Margaret Hill McCarter		ah
+27077	Dangers of the Trail in 1865: A Narrative of Actual Events	Charles E. Young		abht
+2535	Openings in the Old Trail	Bret Harte		y
+65260	The Physical Training of Children	Pye Henry Chavasse		
+4684	The U. P. Trail	Zane Grey		+al
+49355	Traité de l'administration des bibliothèques publiques	Gabriel Richou	fr	h
+43989	The Trail of The Badger: A Story of the Colorado Border Thirty Years Ago	Sidford F. Hamp		ah
+52488	Traité élémentaire de chimie, tome 2	Antoine Laurent Lavoisier	fr	s
+51158	The Train Wire: A Discussion of the Science of Train Dispatching	John Alexander Anderson		
+54814	Miller's Mind training for children Book 1 (of 3)	William Emer Miller		c
+4991	The Pony Rider Boys in New Mexico; Or, The End of the Silver Trail	Frank Gee Patchin		+ac
+55931	California Missions: A Guide to the Historic Trails of the Padres	Karl F. Brown		!hjt
+31367	The Training of a Forester	Gifford Pinchot		n
+3247	The Patrol of the Sun Dance Trail	Ralph Connor		+ah
+52649	Traitor and True: A Romance	John Bloundelle-Burton		hl
+4098	On the Trail of Grant and Lee	Frederick Trevor Hill		bhz
+39320	Traité des eunuques	Charles Ancillon	fr	hq
+35971	Traité élémentaire de la peinture,	da Vinci Leonardo	fr	j
+19763	Overland Red: A Romance of the Moonstone Cañon Trail	Henry Herbert Knibbs		+a
+2063	The Trail of the White Mule	B. M. Bower		+a
+5087	The Treasure-Train	Arthur B. Reeve		+e
+43210	The War-Trail Fort: Further Adventures of Thomas Fox and Pitamakan	James Willard Schultz		+ach
+50464	The Lonesome Trail	John G. Neihardt		+!
+30320	Trail Tales	James David Gillilan		ahy
+54766	The Traitor: A Story of the Fall of the Invisible Empire	Thomas Dixon		+h
+13946	Camp and Trail: A Story of the Maine Woods	Isabel Hornibrook		a
+38351	A trip to California in 1853: Recollections of a gold seeking trip by ox train across the plains and mountains…	Washington Bailey		+abht
+3241	Corporal Cameron of the North West Mounted Police: A Tale of the Macleod Trail	Ralph Connor		+a
+12424	The Trail of the Tramp	A-No. 1		b
+14876	The Forest Runners: A Story of the Great War Trail in Early Kentucky	Joseph A. Altsheler		ah
+55624	The Young Train Dispatcher	Burton Egbert Stevenson		+!a
+6905	The Boy Aviators in Africa; Or, an Aerial Ivory Trail	John Henry Goldfrap		ac
+61628	Courts, Criminals and the Camorra	Arthur Cheney Train		h
+9932	The Last Trail	Zane Grey		+ah
+31384	In the Early Days along the Overland Trail in Nebraska Territory, in 1852	Gilbert L. Cole		aht
+36895	William the Third	H. D. Traill		bh
+44987	The Pioneer Trail	Alfred Lambourne		ht
+23270	On the Indian Trail	Egerton Ryerson Young		hrt
+72886	Infantry training, 1905	Great Britain. War Office		hz
+57569	Hints on Child-training	H. Clay Trumbull		
+29162	The Traitors	E. Phillips Oppenheim		+a
+50014	The Trail of the Green Doll	Margaret Sutton		+!ce
+38617	The River Motor Boat Boys on the Mississippi; Or, On the Trail to the Gulf	Harry Gordon		+ac
+6479	Lady Mary and Her Nurse; Or, A Peep into the Canadian Forest	Catharine Parr Strickland Traill		cn
+38582	Abraham Lincoln's Cardinal Traits;	Clark S. Beardslee		bhq
+45507	The Pony Rider Boys in Louisiana; or, Following the Game Trails in the Canebrake	Frank Gee Patchin		+ac
+32319	The Trail of the Sandhill Stag	Ernest Thompson Seton		+an
+45029	On the Yukon Trail	Roy J. Snell		+!ac
+24102	Owen Clancy's Happy Trail; Or, The Motor Wizard in California	Burt L. Standish		+au
+70991	The book of The Cheese: Being traits and stories of "Ye Olde Cheshire Cheese"			h
+12920	The "Goldfish"	Arthur Cheney Train		
+31250	Old Plymouth Trails	Winthrop Packard		ht
+34597	McAllister and His Double	Arthur Cheney Train		eu
+75697	The end of the trail: The far west from New Mexico to British Columbia	E. Alexander Powell		!ht
+54480	The Tell-Tale: An Original Collection of Moral and Amusing Stories	Catharine Parr Strickland Traill		cy
+20327	The Boy Scouts on the Trail	George Durston		+ach
+60912	On the Training of Parents	Ernest Hamlin Abbott		
+56081	A Traitor in London	Fergus Hume		+e
+10696	The Danger Trail	James Oliver Curwood		+al
+30212	The Great Cattle Trail	Edward Sylvester Ellis		a
+35078	The Mesa Trail	H. Bedford-Jones		+a
+40546	A Fortune Hunter; Or, The Old Stone Corral: A Tale of the Santa Fe Trail	John Dunloe Carteret		ah
+61589	The Training of Wild Animals	Frank Charles Bostock		bn
+73001	Rube Burrow, king of outlaws, and his band of train robbers: An accurate and faithful history of their…	George W. Agee		beh
+73207	The Morgan trail: a story of Hashknife Hartley	W. C. Tuttle		+!au
+10683	Lettre à l'Empereur Alexandre sur la traite des noirs	William Wilberforce	fr	h
+49863	Traits of American Humour, Vol. 1 of 3			uy
+49865	Traits of American Humour, Vol. 3 of 3			u
+78700	The trail of the White Knight	Bruce Graeme		!
+39578	The Broncho Rider Boys on the Wyoming Trail	Frank Fowler		ac
+49785	Scouting Dave: The Trail Hunter	James L. Bowen		+a
+67377	White Mountain Trails	Winthrop Packard		nt
+19174	The Man Who Rocked the Earth	Arthur Cheney Train and Robert Williams Wood		x
+44061	Crossed Trails in Mexico	Helen Randolph		+ace
+6111	Over Prairie Trails	Frederick Philip Grove		bnt
+46968	The Boy Scouts on War Trails in Belgium; Or, Caught Between Hostile Armies	Herbert Carter		ach
+26075	The Erie Train Boy	Horatio Alger		+a
+36522	The Trail of the Axe: A Story of Red Sand Valley	Ridgwell Cullum		+a
+45028	The Boy Scouts on the Trail; or, Scouting through the Big Game Country	Herbert Carter		ac
+67823	The Lone Trail	Luke Allan		+!ae
+38969	Ralph, the Train Dispatcher; Or, The Mystery of the Pay Car	Allen Chapman		+ae
+49286	Custer's Last Shot; or, The Boy Trailer of the Little Horn	J. M. Travers		ah
+5194	The Ivory Trail	Talbot Mundy		+a
+10878	The Mule: A Treatise on the Breeding, Training, and Uses to Which He May Be Put	Harvey Riley		hnsz
+9857	The Long Labrador Trail	Dillon Wallace		at
+11683	Where the Trail Divides	Will Lillibridge		+ah
+38970	Phil Bradley's Snow-shoe Trail; Or, The Mountain Boys in the Canada Wilds	Silas K. Boone		ac
+58534	The Prisoner at the Bar: Sidelights on the Administration of Criminal Justice	Arthur Cheney Train		
+17066	Tangled Trails: A Western Detective Story	William MacLeod Raine		+ae
+31791	Training the Teacher	A. F. Schauffler and others		r
+48947	Boy Scouts on the Trail	John Garth		+ac
+65891	El Morro Trails: El Morro National Monument, New Mexico	Southwest Parks and Monuments Association		hnt
+34269	Rookie rhymes, by the men of the 1st and 2nd provisional training regiments, Plattsburg, New York	Plattsburgh Barracks		+houz
+69526	Arizona ghost trails	Richard J. Hinton		h
+74746	Esther: A story of the Oregon trail	Ann S. Stephens		ahl
+71214	Your boy and his training: A practical treatise on boy-training	Edwin Seward Puller		p
+57186	Bayonet Training Manual Used by the British Forces			hz
+55880	The Young Train Master	Burton Egbert Stevenson		+!a
+19113	The Emigrant Trail	Geraldine Bonner		+h
+44078	The Trail Boys of the Plains; Or, The Hunt for the Big Buffalo	W. Bert Foster		+ac
+30825	The Camp Fire Girls on Ellen's Isle; Or, The Trail of the Seven Cedars	Hildegard G. Frey		+!ac
+54630	Camp Lenape on the Long Trail	Carl Saxon		+ac
+75064	The war record of the Fifth Company, New England Regiment, Second Plattsburg Training Camp			hz
+41099	Traité touchant le commun usage de l'escriture françoise	Louis Meigret	fr	
+5718	The Great Salt Lake Trail	Henry Inman and Buffalo Bill		ah
+12142	Sterne	H. D. Traill		b
+15520	With Methuen's Column on an Ambulance Train	E. N. Bennett		bhz
+12980	The Pony Rider Boys with the Texas Rangers; Or, On the Trail of the Border Bandits	Frank Gee Patchin		+acu
+71908	From trail to railway through the Appalachians	Albert Perry Brigham		ht
+6210	The Trail of the Sword, Complete	Gilbert Parker		+ahl
+73521	Opening the iron trail: or, Terry as a "U. Pay." man (a semi-centennial story)	Edwin L. Sabin		+ah
+15739	Traité de la Vérité de la Religion Chrétienne	Hugo Grotius	fr	qr
+69341	Bonanza: A story of the Gold Trail	William MacLeod Raine		+ah
+58568	Tales of the Trail: Short Stories of Western Life	Henry Inman		ahy
+29183	Partners of the Out-Trail	Harold Bindloss		+a
+67617	Nick Carter Stories No. 147, July 3, 1915: On Death's Trail; or, Nick Carter's Strangest Case	Nicholas Carter and Ralph Boston		+e
+37510	By Trench and Trail in Song and Story	Angus Mackay		+o
+42439	"The Santa Fe Trail," and Other Poems	Joseph Robert Wilson		+o
+30925	The Wilderness Trail	Francis William Sullivan		+a
+77231	The trail of the Golden Horn	H. A. Cody		l
+36888	The War Trail	Elmer Russell Gregor		+ah
+29885	The Cariboo Trail	Agnes C. Laut		h
+64231	Buffalo Bill and the Overland Trail	Edwin L. Sabin		+ach
+8607	In the Forest; Or, Pictures of Life and Scenery in the Woods of Canada: A Tale	Catharine Parr Strickland Traill		+cn
+28013	Old New England Traits			h
+45485	The Sky Trail	Graham M. Dean		+!a
+29113	The Trail of a Sourdough	May Kellogg Sullivan		ah
+66753	Traitor's Choice	Paul W. Fairman		+!x
+33453	A Traitor's Wooing	Headon Hill		el
+52358	The Desert Trail	Dane Coolidge		a
+22192	Ce que vaut une femme: Traité d'éducation morale et pratique des jeunes filles	Éline Roch	fr	
+31828	Vocal Expression: A Class-book of Voice Training and Interpretation	Katherine Jewell Everts		
+62947	The Balkan Trail	Frederick Ferdinand Moore		ht
+65438	The Moon Maker	Arthur Cheney Train and Robert Williams Wood		ax
+6715	Isobel : A Romance of the Northern Trail	James Oliver Curwood		+al
+29589	Rodney, the Ranger, with Daniel Morgan on Trail and Battlefield	John V. Lane		ach
+6813	Lost in the Backwoods: A Tale of the Canadian Forest	Catharine Parr Strickland Traill		a
+29792	Buffalo Bill's spy trailer: or, The stranger in camp	Prentiss Ingraham		ae
+64383	Ansiedlungen in den Urwäldern von Canada.	Catharine Parr Strickland Traill	de	t
+65487	Lightning Jo, the Terror of the Santa Fe Trail: A Tale of the Present Day	Edward Sylvester Ellis		ah
+10389	Northern Trails, Book I.	William J. Long		cn
+60661	Haney's Art of Training Animals	W. H. Burroughs		n
+10534	The Double Traitor	E. Phillips Oppenheim		+e
+49864	Traits of American Humour, Vol. 2 of 3			u
+68360	Nick Carter Stories No. 158, September 18, 1915: The blue veil; or, Nick Carter's torn trail.	Nicholas Carter		+e
+63059	Trains of Recollection	D. B. Hanna		bh
+12895	Capt. W. F. Drannan, Chief of Scouts, As Pilot to Emigrant and Government Trains, Across the Plains of the…	William F. Drannan		+abh
+11093	Trailin'!	Max Brand		+a
+68914	The traitor's way	S. Levett Yeats		+hl
+8410	Jack of the Pony Express; Or, The Young Rider of the Mountain Trails	Frank V. Webster		+ac
+14545	Copper Streak Trail	Eugene Manlove Rhodes		+a
+28638	Rimrock Trail	J. Allan, Dunn		+a
+6068	The Pony Rider Boys in Montana; Or, The Mystery of the Old Custer Trail	Frank Gee Patchin		+ac
+55799	Lassen Trails: A Brief Guide to the Trails of Lassen Volcanic National Park	Stephen Halsey Matteson		nt
+60296	Tillicums of the Trail	George Charles Fraser Pringle		aty
+12764	The Forty-Niners: A Chronicle of the California Trail and El Dorado	Stewart Edward White		h
+66052	Florida trails as seen from Jacksonville to Key West and from November to April inclusive	Winthrop Packard		nt
+58396	Elements of Trench Warfare: Bayonet Training	William H. Waldron		hz
+68440	The long trail: A story of African adventure	Herbert Strang		+a
+37346	Mortmain	Arthur Cheney Train		+
+14542	The Lonesome Trail and Other Stories	B. M. Bower		+auy
+60269	Along the Mohawk Trail; Or, Boy Scouts on Lake Champlain	Percy Keese Fitzhugh		+ac
+71572	The gold seekers of '49: a personal narrative of the overland trail and adventures in California and Oregon…	Kimball Webster		abh
+69766	The training of teachers in the United States of America	Amy Blanche Bramwell and H. Millicent Hughes		h
+10916	Parent and Child Volume III., Child Study and Training	Mosiah Hall		
+35136	Pilgrim Trails: A Plymouth-to-Provincetown Sketchbook	Frances Lester Warner		ht
+14905	Traité du Pouvoir du Magistrat Politique sur les choses sacrées	Hugo Grotius	fr	hqr
+17477	The Trail Horde	Charles Alden Seltzer		+a
+31487	Boy Scouts on the Great Divide; Or, The Ending of the Trail	G. Harvey Ralphson		+ace
+34442	The Voodoo Gold Trail	Walter Walden		+a
+63431	Trail and Trading Post; or, The Young Hunters of the Ohio	Edward Stratemeyer		+ah
+12731	The High School Boys' Training Hike	H. Irving Hancock		+ac
+6433	On the Trail of Pontiac; Or, The Pioneer Boys of the Ohio	Edward Stratemeyer		+ach
+39256	Petit traité des punitions et des récompenses à l'usage des maîtres et des parents	Félix Hément	fr	p
+69943	The training of an infantry company	E. Kirkpatrick		hz
+34884	Tales of the Trains	Charles Lever		uy
+76073	Traidor, inconfeso y martir: Drama histórico en tres actos y en verso	José Zorrilla	es	dh
+53507	The New Army in Training	Rudyard Kipling		hz
+21205	The Gold Trail	Harold Bindloss		a
+23252	The Indian On The Trail	Mary Hartwell Catherwood		+l
+68931	Colonel Crockett, the Texan trailer	Edward Sylvester Ellis		ah
+34034	The Belovéd Traitor	Frank L. Packard		+
+71411	The fort in the wilderness: or, The soldier boys of the Indian trails	Edward Stratemeyer		+ah
+34454	The Secret Trails	Charles G. D. Roberts		anuy
+70414	Training Infantry	John F. Morrison		hz
+78756	Sun-Dog trails	W. C. Tuttle		!
+26041	Aunt Jo's scrap bag, Volume 1: My boys, etc.	Louisa May Alcott		+cy
+22234	Aunt Jo's scrap-bag, Volume 5: Jimmy's cruise in the Pinafore, etc.	Louisa May Alcott		cy
+783	The Lost City	Jos. E. Badger		ax
+19736	Six little Bunkers at Aunt Jo's	Laura Lee Hope		+c
+38975	Karl Marx en zijne voorgangers	Jos. Loopuit	nl	hq
+68507	Redlaw, the half-breed; or, The tangled trail. A tale of the settlements	Jos. E. Badger		ae
+57310	Aunt Jo's scrap-bag, Volume 4: My girls, etc.	Louisa May Alcott		cy
+66407	The Scarlet Shoulders; or, The Miner Rangers	Jos. E. Badger		+h
+68673	Outlaw Jack; or, the mountain devil	Jos. E. Badger		+ah
+66248	The Texas Hawks; or, The Strange Decoy	Jos. E. Badger		+a
+66227	Delaware Tom; or, The Traitor Guide	Jos. E. Badger		+ah
+68699	Dusky Dick: or, Old Toby Castor's great campaign	Jos. E. Badger		+ah
+69490	The Wood King; or, Daniel Boone's last trail	Jos. E. Badger		+ahl
+38211	De H. Nikolaas in het folklore	Jos. Schrijnen	nl	frv
+57309	Aunt Jo's scrap-bag, Volume 3: Cupid and Chow-chow, etc.	Louisa May Alcott		cuy
+70249	Uncle Jo's Old Coat	Eleanora H. Stooke		c
+63362	Het Anarchisme in de Arbeidersbeweging	Jos. Loopuit	nl	hq
+2664	Zanoni	Edward Bulwer Lytton Lytton		x
+1565	The Last Days of Pompeii	Edward Bulwer Lytton Lytton		h
+9774	Alice, or the Mysteries — Complete	Edward Bulwer Lytton Lytton		l
+7683	Harold : the Last of the Saxon Kings — Volume 12	Edward Bulwer Lytton Lytton		h
+7684	Harold : the Last of the Saxon Kings — Complete	Edward Bulwer Lytton Lytton		hl
+14195	The Haunted and the Haunters; Or, The House and the Brain	Edward Bulwer Lytton Lytton		ew
+7701	A Strange Story — Complete	Edward Bulwer Lytton Lytton		x
+6156	Athens: Its Rise and Fall, Complete	Edward Bulwer Lytton Lytton		h
+7691	Lucretia — Complete	Edward Bulwer Lytton Lytton		
+7623	Pelham — Complete	Edward Bulwer Lytton Lytton		
+7649	Ernest Maltravers — Complete	Edward Bulwer Lytton Lytton		
+1396	Rienzi, the Last of the Roman Tribunes	Edward Bulwer Lytton Lytton		h
+7614	Eugene Aram — Complete	Edward Bulwer Lytton Lytton		e
+7727	The Last of the Barons — Complete	Edward Bulwer Lytton Lytton		h
+7671	What Will He Do with It? — Complete	Edward Bulwer Lytton Lytton		
+2461	The Lady of Lyons; Or, Love and Pride	Edward Bulwer Lytton Lytton		+d
+7630	Devereux — Complete	Edward Bulwer Lytton Lytton		
+7714	"My Novel" — Complete	Edward Bulwer Lytton Lytton		
+34298	The Poetical Works of Sir Edward Bulwer Lytton, Bart. M.P.	Edward Bulwer Lytton Lytton		o
+7605	The Caxtons: A Family Picture — Complete	Edward Bulwer Lytton Lytton		
+28412	La race future	Edward Bulwer Lytton Lytton	fr	x
+7658	Kenelm Chillingly — Complete	Edward Bulwer Lytton Lytton		
+7639	The Disowned — Complete	Edward Bulwer Lytton Lytton		a
+53285	Historical Characters: Mackintosh, Talleyrand, Canning, Cobbett, Peel	Henry Lytton Bulwer Dalling and Bulwer		bh
+9755	Night and Morning, Complete	Edward Bulwer Lytton Lytton		
+1852	Lucile	Edward Robert Bulwer Lytton Lytton		+lo
+7756	Godolphin, Complete	Edward Bulwer Lytton Lytton		
+8206	The Pilgrims of the Rhine	Edward Bulwer Lytton Lytton		lx
+9761	Leila or, the Siege of Granada, Complete	Edward Bulwer Lytton Lytton		h
+7749	The Parisians — Complete	Edward Bulwer Lytton Lytton		
+7608	Zicci: A Tale — Complete	Edward Bulwer Lytton Lytton		x
+8654	The Fallen Star, or, the History of a False Religion by E.L. Bulwer; And, A Dissertation on the Origin of Evil…	Edward Bulwer Lytton Lytton and Henry Brougham Brougham and Vaux		qr
+47196	Essai sur Talleyrand	Henry Lytton Bulwer Dalling and Bulwer	fr	bh
+65357	Ismael; an oriental tale. With other poems	Edward Bulwer Lytton Lytton		ho
+8573	Pausanias, the Spartan; The Haunted and the Haunters	Edward Bulwer Lytton Lytton		hlw
+9762	Calderon the Courtier, a Tale	Edward Bulwer Lytton Lytton		h
+7761	Falkland, Complete	Edward Bulwer Lytton Lytton		
+7702	"My Novel" — Volume 01	Edward Bulwer Lytton Lytton		
+7686	Lucretia — Volume 02	Edward Bulwer Lytton Lytton		
+7704	"My Novel" — Volume 03	Edward Bulwer Lytton Lytton		
+6155	Athens: Its Rise and Fall, Book V	Edward Bulwer Lytton Lytton		h
+7705	"My Novel" — Volume 04	Edward Bulwer Lytton Lytton		lu
+7606	Zicci: A Tale — Volume 01	Edward Bulwer Lytton Lytton		elx
+7709	"My Novel" — Volume 08	Edward Bulwer Lytton Lytton		
+6151	Athens: Its Rise and Fall, Book I	Edward Bulwer Lytton Lytton		h
+7680	Harold : the Last of the Saxon Kings — Volume 09	Edward Bulwer Lytton Lytton		h
+7720	The Last of the Barons — Volume 06	Edward Bulwer Lytton Lytton		h
+7736	Tomlinsoniana	Edward Bulwer Lytton Lytton		q
+6152	Athens: Its Rise and Fall, Book II	Edward Bulwer Lytton Lytton		h
+7685	Lucretia — Volume 01	Edward Bulwer Lytton Lytton		h
+7688	Lucretia — Volume 04	Edward Bulwer Lytton Lytton		l
+7673	Harold : the Last of the Saxon Kings — Volume 02	Edward Bulwer Lytton Lytton		h
+7711	"My Novel" — Volume 10	Edward Bulwer Lytton Lytton		
+9772	Alice, or the Mysteries — Book 10	Edward Bulwer Lytton Lytton		
+9771	Alice, or the Mysteries — Book 09	Edward Bulwer Lytton Lytton		
+7743	The Parisians — Volume 07	Edward Bulwer Lytton Lytton		h
+9773	Alice, or the Mysteries — Book 11	Edward Bulwer Lytton Lytton		
+7666	What Will He Do with It? — Volume 08	Edward Bulwer Lytton Lytton		
+7617	Pelham — Volume 03	Edward Bulwer Lytton Lytton		
+9757	Leila or, the Siege of Granada, Book II.	Edward Bulwer Lytton Lytton		h
+7708	"My Novel" — Volume 07	Edward Bulwer Lytton Lytton		
+7712	"My Novel" — Volume 11	Edward Bulwer Lytton Lytton		
+7724	The Last of the Barons — Volume 10	Edward Bulwer Lytton Lytton		h
+7627	Devereux — Volume 04	Edward Bulwer Lytton Lytton		
+7707	"My Novel" — Volume 06	Edward Bulwer Lytton Lytton		
+9756	Leila or, the Siege of Granada, Book I.	Edward Bulwer Lytton Lytton		hl
+9765	Alice, or the Mysteries — Book 03	Edward Bulwer Lytton Lytton		
+7689	Lucretia — Volume 05	Edward Bulwer Lytton Lytton		
+7692	A Strange Story — Volume 01	Edward Bulwer Lytton Lytton		
+7619	Pelham — Volume 05	Edward Bulwer Lytton Lytton		
+7625	Devereux — Volume 02	Edward Bulwer Lytton Lytton		l
+7678	Harold : the Last of the Saxon Kings — Volume 07	Edward Bulwer Lytton Lytton		h
+7734	Paul Clifford — Volume 07	Edward Bulwer Lytton Lytton		e
+9769	Alice, or the Mysteries — Book 07	Edward Bulwer Lytton Lytton		
+7695	A Strange Story — Volume 04	Edward Bulwer Lytton Lytton		ex
+7715	The Last of the Barons — Volume 01	Edward Bulwer Lytton Lytton		h
+7629	Devereux — Volume 06	Edward Bulwer Lytton Lytton		h
+7662	What Will He Do with It? — Volume 04	Edward Bulwer Lytton Lytton		
+7717	The Last of the Barons — Volume 03	Edward Bulwer Lytton Lytton		h
+7713	"My Novel" — Volume 12	Edward Bulwer Lytton Lytton		l
+7620	Pelham — Volume 06	Edward Bulwer Lytton Lytton		e
+6154	Athens: Its Rise and Fall, Book IV	Edward Bulwer Lytton Lytton		h
+7607	Zicci: A Tale — Volume 02	Edward Bulwer Lytton Lytton		x
+7710	"My Novel" — Volume 09	Edward Bulwer Lytton Lytton		
+7741	The Parisians — Volume 05	Edward Bulwer Lytton Lytton		
+7681	Harold : the Last of the Saxon Kings — Volume 10	Edward Bulwer Lytton Lytton		h
+76426	A blighted life: A true story	Rosina Bulwer Lytton Lytton		b
+7677	Harold : the Last of the Saxon Kings — Volume 06	Edward Bulwer Lytton Lytton		h
+7706	"My Novel" — Volume 05	Edward Bulwer Lytton Lytton		+
+7616	Pelham — Volume 02	Edward Bulwer Lytton Lytton		
+7679	Harold : the Last of the Saxon Kings — Volume 08	Edward Bulwer Lytton Lytton		h
+7740	The Parisians — Volume 04	Edward Bulwer Lytton Lytton		l
+9758	Leila or, the Siege of Granada, Book III.	Edward Bulwer Lytton Lytton		hl
+7726	The Last of the Barons — Volume 12	Edward Bulwer Lytton Lytton		h
+7690	Lucretia — Volume 06	Edward Bulwer Lytton Lytton		
+7659	What Will He Do with It? — Volume 01	Edward Bulwer Lytton Lytton		
+7682	Harold : the Last of the Saxon Kings — Volume 11	Edward Bulwer Lytton Lytton		h
+7675	Harold : the Last of the Saxon Kings — Volume 04	Edward Bulwer Lytton Lytton		h
+7636	The Disowned — Volume 06	Edward Bulwer Lytton Lytton		
+7687	Lucretia — Volume 03	Edward Bulwer Lytton Lytton		
+7618	Pelham — Volume 04	Edward Bulwer Lytton Lytton		
+7660	What Will He Do with It? — Volume 02	Edward Bulwer Lytton Lytton		
+7728	Paul Clifford — Volume 01	Edward Bulwer Lytton Lytton		
+7718	The Last of the Barons — Volume 04	Edward Bulwer Lytton Lytton		h
+7674	Harold : the Last of the Saxon Kings — Volume 03	Edward Bulwer Lytton Lytton		h
+7737	The Parisians — Volume 01	Edward Bulwer Lytton Lytton		h
+7631	The Disowned — Volume 01	Edward Bulwer Lytton Lytton		a
+9770	Alice, or the Mysteries — Book 08	Edward Bulwer Lytton Lytton		l
+65468	Zanoni: Yli-ihmisen elämäntarina	Edward Bulwer Lytton Lytton	fi	
+7626	Devereux — Volume 03	Edward Bulwer Lytton Lytton		
+7598	The Caxtons: A Family Picture — Volume 13	Edward Bulwer Lytton Lytton		
+7729	Paul Clifford — Volume 02	Edward Bulwer Lytton Lytton		e
+7624	Devereux — Volume 01	Edward Bulwer Lytton Lytton		h
+7719	The Last of the Barons — Volume 05	Edward Bulwer Lytton Lytton		h
+9764	Alice, or the Mysteries — Book 02	Edward Bulwer Lytton Lytton		l
+7672	Harold : the Last of the Saxon Kings — Volume 01	Edward Bulwer Lytton Lytton		h
+7615	Pelham — Volume 01	Edward Bulwer Lytton Lytton		
+7694	A Strange Story — Volume 03	Edward Bulwer Lytton Lytton		
+7638	The Disowned — Volume 08	Edward Bulwer Lytton Lytton		
+7663	What Will He Do with It? — Volume 05	Edward Bulwer Lytton Lytton		
+7723	The Last of the Barons — Volume 09	Edward Bulwer Lytton Lytton		h
+7747	The Parisians — Volume 11	Edward Bulwer Lytton Lytton		
+7744	The Parisians — Volume 08	Edward Bulwer Lytton Lytton		h
+7621	Pelham — Volume 07	Edward Bulwer Lytton Lytton		
+9759	Leila or, the Siege of Granada, Book IV.	Edward Bulwer Lytton Lytton		hl
+7632	The Disowned — Volume 02	Edward Bulwer Lytton Lytton		
+7657	Kenelm Chillingly — Volume 08	Edward Bulwer Lytton Lytton		l
+9767	Alice, or the Mysteries — Book 05	Edward Bulwer Lytton Lytton		
+7731	Paul Clifford — Volume 04	Edward Bulwer Lytton Lytton		
+9760	Leila or, the Siege of Granada, Book V.	Edward Bulwer Lytton Lytton		h
+7759	Falkland, Book 3.	Edward Bulwer Lytton Lytton		l
+7748	The Parisians — Volume 12	Edward Bulwer Lytton Lytton		h
+7742	The Parisians — Volume 06	Edward Bulwer Lytton Lytton		
+7746	The Parisians — Volume 10	Edward Bulwer Lytton Lytton		h
+7721	The Last of the Barons — Volume 07	Edward Bulwer Lytton Lytton		h
+7754	Godolphin, Volume 5.	Edward Bulwer Lytton Lytton		
+26786	Pompeijin viimeiset päivät	Edward Bulwer Lytton Lytton	fi	!h
+7628	Devereux — Volume 05	Edward Bulwer Lytton Lytton		h
+7676	Harold : the Last of the Saxon Kings — Volume 05	Edward Bulwer Lytton Lytton		h
+7716	The Last of the Barons — Volume 02	Edward Bulwer Lytton Lytton		h
+7738	The Parisians — Volume 02	Edward Bulwer Lytton Lytton		
+7652	Kenelm Chillingly — Volume 03	Edward Bulwer Lytton Lytton		
+7588	The Caxtons: A Family Picture — Volume 03	Edward Bulwer Lytton Lytton		
+7599	The Caxtons: A Family Picture — Volume 14	Edward Bulwer Lytton Lytton		
+7732	Paul Clifford — Volume 05	Edward Bulwer Lytton Lytton		ael
+6153	Athens: Its Rise and Fall, Book III	Edward Bulwer Lytton Lytton		h
+7665	What Will He Do with It? — Volume 07	Edward Bulwer Lytton Lytton		l
+9768	Alice, or the Mysteries — Book 06	Edward Bulwer Lytton Lytton		l
+7622	Pelham — Volume 08	Edward Bulwer Lytton Lytton		eh
+7722	The Last of the Barons — Volume 08	Edward Bulwer Lytton Lytton		h
+9763	Alice, or the Mysteries — Book 01	Edward Bulwer Lytton Lytton		
+7586	The Caxtons: A Family Picture — Volume 01	Edward Bulwer Lytton Lytton		u
+7703	"My Novel" — Volume 02	Edward Bulwer Lytton Lytton		
+7593	The Caxtons: A Family Picture — Volume 08	Edward Bulwer Lytton Lytton		
+7592	The Caxtons: A Family Picture — Volume 07	Edward Bulwer Lytton Lytton		
+7730	Paul Clifford — Volume 03	Edward Bulwer Lytton Lytton		ae
+7750	Godolphin, Volume 1.	Edward Bulwer Lytton Lytton		
+64806	Kauhujen talo	Edward Bulwer Lytton Lytton	fi	ew
+7693	A Strange Story — Volume 02	Edward Bulwer Lytton Lytton		
+7587	The Caxtons: A Family Picture — Volume 02	Edward Bulwer Lytton Lytton		
+7668	What Will He Do with It? — Volume 10	Edward Bulwer Lytton Lytton		
+7699	A Strange Story — Volume 08	Edward Bulwer Lytton Lytton		qx
+7696	A Strange Story — Volume 05	Edward Bulwer Lytton Lytton		ex
+7661	What Will He Do with It? — Volume 03	Edward Bulwer Lytton Lytton		
+9754	Night and Morning, Volume 5	Edward Bulwer Lytton Lytton		
+7590	The Caxtons: A Family Picture — Volume 05	Edward Bulwer Lytton Lytton		
+7655	Kenelm Chillingly — Volume 06	Edward Bulwer Lytton Lytton		
+7653	Kenelm Chillingly — Volume 04	Edward Bulwer Lytton Lytton		
+7611	Eugene Aram — Volume 03	Edward Bulwer Lytton Lytton		el
+7745	The Parisians — Volume 09	Edward Bulwer Lytton Lytton		l
+7637	The Disowned — Volume 07	Edward Bulwer Lytton Lytton		
+7645	Ernest Maltravers — Volume 06	Edward Bulwer Lytton Lytton		
+7634	The Disowned — Volume 04	Edward Bulwer Lytton Lytton		
+9766	Alice, or the Mysteries — Book 04	Edward Bulwer Lytton Lytton		
+7594	The Caxtons: A Family Picture — Volume 09	Edward Bulwer Lytton Lytton		
+7641	Ernest Maltravers — Volume 02	Edward Bulwer Lytton Lytton		l
+7697	A Strange Story — Volume 06	Edward Bulwer Lytton Lytton		lx
+7725	The Last of the Barons — Volume 11	Edward Bulwer Lytton Lytton		h
+7612	Eugene Aram — Volume 04	Edward Bulwer Lytton Lytton		ae
+9752	Night and Morning, Volume 3	Edward Bulwer Lytton Lytton		l
+7591	The Caxtons: A Family Picture — Volume 06	Edward Bulwer Lytton Lytton		
+7602	The Caxtons: A Family Picture — Volume 16	Edward Bulwer Lytton Lytton		
+7609	Eugene Aram — Volume 01	Edward Bulwer Lytton Lytton		e
+7670	What Will He Do with It? — Volume 12	Edward Bulwer Lytton Lytton		
+7733	Paul Clifford — Volume 06	Edward Bulwer Lytton Lytton		eu
+7596	The Caxtons: A Family Picture — Volume 11	Edward Bulwer Lytton Lytton		
+7633	The Disowned — Volume 03	Edward Bulwer Lytton Lytton		
+7642	Ernest Maltravers — Volume 03	Edward Bulwer Lytton Lytton		
+7610	Eugene Aram — Volume 02	Edward Bulwer Lytton Lytton		
+7635	The Disowned — Volume 05	Edward Bulwer Lytton Lytton		
+7664	What Will He Do with It? — Volume 06	Edward Bulwer Lytton Lytton		
+7601	The Caxtons: A Family Picture — Volume 15	Edward Bulwer Lytton Lytton		
+7698	A Strange Story — Volume 07	Edward Bulwer Lytton Lytton		
+7656	Kenelm Chillingly — Volume 07	Edward Bulwer Lytton Lytton		
+7604	The Caxtons: A Family Picture — Volume 18	Edward Bulwer Lytton Lytton		l
+7739	The Parisians — Volume 03	Edward Bulwer Lytton Lytton		
+7595	The Caxtons: A Family Picture — Volume 10	Edward Bulwer Lytton Lytton		
+7650	Kenelm Chillingly — Volume 01	Edward Bulwer Lytton Lytton		
+7751	Godolphin, Volume 2.	Edward Bulwer Lytton Lytton		l
+7752	Godolphin, Volume 3.	Edward Bulwer Lytton Lytton		
+7597	The Caxtons: A Family Picture — Volume 12	Edward Bulwer Lytton Lytton		
+7667	What Will He Do with It? — Volume 09	Edward Bulwer Lytton Lytton		
+7757	Falkland, Book 1.	Edward Bulwer Lytton Lytton		
+9751	Night and Morning, Volume 2	Edward Bulwer Lytton Lytton		
+7644	Ernest Maltravers — Volume 05	Edward Bulwer Lytton Lytton		
+7613	Eugene Aram — Volume 05	Edward Bulwer Lytton Lytton		
+7654	Kenelm Chillingly — Volume 05	Edward Bulwer Lytton Lytton		
+7669	What Will He Do with It? — Volume 11	Edward Bulwer Lytton Lytton		
+7758	Falkland, Book 2.	Edward Bulwer Lytton Lytton		l
+7647	Ernest Maltravers — Volume 08	Edward Bulwer Lytton Lytton		l
+7648	Ernest Maltravers — Volume 09	Edward Bulwer Lytton Lytton		
+7643	Ernest Maltravers — Volume 04	Edward Bulwer Lytton Lytton		
+7755	Godolphin, Volume 6.	Edward Bulwer Lytton Lytton		
+9753	Night and Morning, Volume 4	Edward Bulwer Lytton Lytton		h
+7651	Kenelm Chillingly — Volume 02	Edward Bulwer Lytton Lytton		a
+9750	Night and Morning, Volume 1	Edward Bulwer Lytton Lytton		
+7589	The Caxtons: A Family Picture — Volume 04	Edward Bulwer Lytton Lytton		
+7640	Ernest Maltravers — Volume 01	Edward Bulwer Lytton Lytton		
+7646	Ernest Maltravers — Volume 07	Edward Bulwer Lytton Lytton		
+7760	Falkland, Book 4.	Edward Bulwer Lytton Lytton		l
+34241	Kenelm Chillingly: Hänen elämänvaiheensa ja mielipiteensä	Edward Bulwer Lytton Lytton	fi	
+7603	The Caxtons: A Family Picture — Volume 17	Edward Bulwer Lytton Lytton		
+57363	Rienzi: Rooman viimeinen tribuuni	Edward Bulwer Lytton Lytton	fi	h
+18492	Star Surgeon	Alan Edward Nourse		!x
+49531	A Man Obsessed	Alan Edward Nourse		+!ex
+41565	Consignment	Alan Edward Nourse		+!ex
+22867	Meeting of the Board	Alan Edward Nourse		!x
+49165	Brightside Crossing	Alan Edward Nourse		+!x
+31976	Derelict	Alan Edward Nourse		+!x
+40777	Autobiography of Charles Clinton Nourse	Charles Clinton Nourse		bh
+68748	Peacemaker	Alan Edward Nourse		+!x
+23882	Gold in the Sky	Alan Edward Nourse		+!x
+22997	Second Sight	Alan Edward Nourse		+!x
+24276	The Coffin Cure	Alan Edward Nourse		!x
+22881	My Friend Bobby	Alan Edward Nourse		!x
+22869	The Dark Door	Alan Edward Nourse		+!x
+22866	An Ounce of Cure	Alan Edward Nourse		!uy
+66313	Journey for the Brave	Alan Edward Nourse		+!x
+22876	The Link	Alan Edward Nourse		+!x
+63759	The Brain Sinner	Alan Edward Nourse		+!x
+51321	Prime Difference	Alan Edward Nourse		+!x
+31094	Bear Trap	Alan Edward Nourse		+!xz
+65936	Wanderlust	Alan Edward Nourse		+!ax
+24275	Letter of the Law	Alan Edward Nourse		!xy
+24274	The Native Soil	Alan Edward Nourse		!x
+60291	Bramble Bush	Alan Edward Nourse		!x
+22882	Image of the Gods	Alan Edward Nourse		+!x
+44407	Mémoire sur les avantages qu'il y auroit à changer absolument la nourriture des gens de mer	Antoine Poissonnier-Desperrières and chevalier de La Coudraye	fr	h
+22875	Circus	Alan Edward Nourse		+!x
+15146	Les misères de Londres, 1. La nourrisseuse d'enfants	Ponson du Terrail	fr	+
+24290	PRoblem	Alan Edward Nourse		!x
+64963	Heir Apparent	Alan Edward Nourse		+!lx
+60412	Rx	Alan Edward Nourse		+!x
+31236	Martyr	Alan Edward Nourse		+!x
+66288	The Fifty-Fourth of July	Alan Edward Nourse		+!x
+31932	Contamination Crew	Alan Edward Nourse		!x
+31223	Infinite Intruder	Alan Edward Nourse		+!x
+63742	Sixty-Year Extension	Alan Edward Nourse		+!x
+32142	Marley's Chain	Alan Edward Nourse		+!x
+77851	Nourmahal, an Oriental romance. Vol. 1 of 3	Michael J. Quin		
+78239	Nourmahal, an Oriental romance. Vol. 2 of 3	Michael J. Quin		
+78143	Nourmahal, an Oriental romance. Vol. 3 of 3	Michael J. Quin		
+70219	Historia natural y moral de las Indias (vol. 1 of 2)	José de Acosta	es	h
+50430	Historia natural y moral de las Indias (vol. 2 of 2)	José de Acosta	es	h
+78702	Archways of life	Mercedes de Acosta		!
+7567	Widger's Quotes and Images from The Ink Stain by René Bazin	René Bazin		!
+3975	The Ink-Stain (Tache d'encre) — Complete	René Bazin		+
+50564	The History of Ink, Including Its Etymology, Chemistry, and Bibliography	Thaddeus Davids		hs
+1483	Forty Centuries of Ink	David Nunes Carvalho		hs
+39110	Phil May's Gutter-Snipes: 50 Original Sketches in Pen & Ink			ju
+68996	Angel: A sketch in Indian ink	B. M. Croker		+
+3974	The Ink-Stain (Tache d'encre) — Volume 3	René Bazin		+l
+3973	The Ink-Stain (Tache d'encre) — Volume 2	René Bazin		+
+3972	The Ink-Stain (Tache d'encre) — Volume 1	René Bazin		+
+37868	Ανάλεκτα Τόμος Πρώτος	Angelos Vlachos	el	+
+38426	De afsluiting en droogmaking der Zuiderzee. Weerlegging van bezwaren.	A. A. Beekman	nl	h
+36317	Ontwerp van wet tot afsluiting en droogmaking van de Zuiderzee met toelichtende memorie	Cornelis Lely	nl	hs
+48397	Luotsina Mississippi-joella: Humoristinen kertomus	Mark Twain	fi	u
+48419	Kansantaruja Laatokan luoteis-rannikolta: kesällä 1879	Theodor Schvindt	fi	fhv
+50599	Luotsi ja hänen vaimonsa	Jonas Lie	fi	!
+44545	Nuori luotsi: Nelinäytöksinen kansannäytelmä	Yrjö Weijola	fi	d
+76231	Ikuiset uhritulet	Lauri Luoto	fi	h
+76746	Torpan tyttö: Kaksinäytöksinen näytelmä	Kaarlo Luoto	fi	d
+34985	Six Women and the Invasion	Marguerite-Yerta Méléra and Gabrielle Yerta		+!h
+76549	Jubelklangen: Andliga sånger		sv	+jor
+73762	It Jubeljier: (1793-1813)	Simke Kloosterman	fy	+h
+30525	Det Nya Riket: Skildringar från attentatens och jubelfesternas tidevarv	August Strindberg	sv	h
+36716	Een verheugd volk en een jubelende stad	Johanna Maria Sielof	nl	h
+4815	The Rise of the Dutch Republic — Volume 14: 1568, part I	John Lothrop Motley		h
+4816	The Rise of the Dutch Republic — Volume 15: 1568, part II	John Lothrop Motley		hz
+49387	Chambers's Journal of Popular Literature, Science, and Art, No. 710			
+65284	Massasoit's Town Sowams in Pokanoket, Its History Legends and Traditions	Virginia Baker		h
+37004	Three Accounts of Peterloo by Eyewitnesses	William George Hylton Jolliffe Hylton and others		hz
+41191	Jenifer's Prayer	Oliver Crane		
+78870	Blame it on Brother Bill	W. C. Tuttle		!
+62107	Egész az északi polusig!; A ki a szivét a homlokán hordja	Mór Jókai	hu	a

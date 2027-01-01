@@ -1,5 +1,5 @@
-// The list of free books, and the search in it. The list comes with the app, so what people type never leaves their
-// device. scripts/find/make-list.mjs makes the files.
+// The list of free books, and the search in it. The list comes with the app, so the search needs no other site. It is
+// in many small files, so nobody downloads all of it. scripts/find/make-list.mjs makes the files.
 import { topics } from './topics.ts';
 
 export type FoundBook = {
@@ -88,6 +88,8 @@ type Penalty = (row: Row) => number | null;
 
 export class BookList {
   private rows: Row[] = [];
+  /** A rare book is in the files of several words. */
+  private known = new Set<string>();
   /** Every word of the list, and how often it is there. Made when somebody makes a typo. */
   private vocabulary: Map<string, number> | null = null;
 
@@ -95,6 +97,8 @@ export class BookList {
   add(text: string, rank: number) {
     const folded = fold(text).split('\n');
     text.split('\n').forEach((row, index) => {
+      if (this.known.has(row)) return;
+      this.known.add(row);
       const [, title, author] = folded[index].split('\t');
       const [, , , language, marks] = row.split('\t', 5);
       const rareness = Math.log2(rank + index + 1);
@@ -214,44 +218,58 @@ function penaltyFor(phrase: string, words: string[]): Penalty {
 
 // ---- Loading
 
-/** Where books that are ready as a PDF stand among the others. */
-const rankOfReadyBooks = 1000;
+/** So many books are in popular.txt. The others are in the files of the words in their title and name. */
+export const popularCount = 3300;
+const rareFileCount = 1000;
+
+/** The words that say something about the book. "He" is a small word, but also a whole title. */
+export function keyWords(text: string): string[] {
+  const words = fold(text).split(' ').filter(Boolean);
+  const main = words.filter((word) => word.length > 2 && !smallWords.has(word));
+  return main.length > 0 ? main : words;
+}
+
+/** The first letters of a word decide in which file its books are. So half a word is enough to find them. */
+export const startOf = (word: string) => word.slice(0, 4);
+
+/** The file with the rare books that have a word with this start. Many starts share one file. */
+export function rareFile(start: string): string {
+  let number = 0;
+  for (const letter of start) {
+    number = (number * 31 + letter.codePointAt(0)!) % rareFileCount;
+  }
+  return `rare/${number}.txt`;
+}
 
 const list = new BookList();
-let loading: Promise<void> | null = null;
+const loading = new Map<string, Promise<void>>();
 
 export const findFile = (path: string) => new URL(`./find/${path}`, document.baseURI).href;
 
-async function readFile(name: string): Promise<string> {
+async function addFile(name: string, rank: number) {
   const response = await fetch(findFile(name));
   if (!response.ok) throw new Error(`${name} answered ${response.status}`);
-  return response.text();
+  list.add(await response.text(), rank);
 }
 
-/** Loads the list. `onMore` is called when the popular books are there, and again when all are. */
-export function loadBookList(onMore: () => void): Promise<void> {
-  loading ??= (async () => {
-    const rest = readFile('rest.txt');
-    rest.catch(() => {});
-    const popular = await readFile('popular.txt');
-    const ready = await readFile('ready.txt');
-    list.add(popular, 0);
-    list.add(ready, rankOfReadyBooks);
-    onMore();
-    // In small parts, because a slow phone needs a second for all of it.
-    const rows = (await rest).split('\n');
-    const popularCount = popular.split('\n').length;
-    for (let start = 0; start < rows.length; start += 5000) {
-      await new Promise((resolve) => setTimeout(resolve));
-      list.add(rows.slice(start, start + 5000).join('\n'), popularCount + start);
-    }
-    onMore();
-  })();
-  // After a failure the next call tries again.
-  loading.catch(() => {
-    loading = null;
-  });
-  return loading;
+function loadOnce(name: string, rank: number): Promise<void> {
+  let file = loading.get(name);
+  if (!file) {
+    file = addFile(name, rank);
+    loading.set(name, file);
+    // After a failure the next call tries again.
+    file.catch(() => loading.delete(name));
+  }
+  return file;
+}
+
+/** Loads the popular books, and the rare ones that have these words. */
+export async function loadBooksFor(query: string): Promise<void> {
+  const rareFiles = keyWords(query).map((word) => rareFile(startOf(word)));
+  await Promise.all([
+    loadOnce('popular.txt', 0),
+    ...rareFiles.map((name) => loadOnce(name, popularCount)),
+  ]);
 }
 
 export const searchBooks = (query: string) => list.search(query);

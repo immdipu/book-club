@@ -1,0 +1,107 @@
+27058	The Indian Question	Francis Amasa Walker		h
+32027	Banking	William Amasa Scott		hi
+26854	The Trembling of a Leaf: Little Stories of the South Sea Islands	W. Somerset Maugham		+!y
+43200	Cornell Nature-Study Leaflets	New York State College of Agriculture		n
+10726	Outlines of Lessons in Botany, Part I; from Seed to Leaf	Jane Newell Moore		ns
+49479	That House I Bought: A little leaf from life	Henry Edward Warner		u
+12429	The Last Leaf	James Kendall Hosmer		bh
+18754	Ohio Biological Survey, Bull. 10, Vol. 11, No. 6	Bruce Fink and Leafy Jane Corrington Hilker		ns
+35903	Rose Leaf and Apple Leaf	Rennell Rodd		o
+71867	The leaf	Robert F. Young		+!xy
+27139	A Leaf from the Old Forest	John D. Cossar		o
+62296	The Fly Leaf, No. 1, Vol. 1, December 1895			o
+62591	The Fly Leaf, No. 4, Vol. 1, March 1896			dou
+62430	The Fly Leaf, No. 2, Vol. 1, January 1896			o
+62452	The Fly Leaf, No. 3, Vol. 1, February 1896			ou
+62763	The Fly Leaf, No. 5, Vol. 1, April 1896			o
+38315	Artistic Anatomy of Animals	Édouard Cuyer		js
+21242	On the Irrawaddy: A Story of the First Burmese War	G. A. Henty		ahz
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst
+22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		t
+43075	A Civil Servant in Burma	Herbert Thirkell White		bh
+30064	Peeps at Many Lands: Burma	R. Talbot Kelly		t
+64271	Burmah and the Burmese	Kenneth R. H. Mackenzie		hz
+71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt
+45915	The Pacification of Burma	C. H. T. Crosthwaite		hz
+45774	Ralph Denham's Adventures in Burma: A Tale of the Burmese Jungle	G. Norway		a
+23229	For Love of the King: A Burmese Masque	Oscar Wilde		d
+14049	The Pointing Man: A Burmese Mystery	Marjorie Douie		e
+40001	An English Girl's First Impressions of Burmah	Beth Ellis		t
+51080	Among the Burmans: A Record of Fifteen Years of Work and its Fruitage	Henry Park Cochrane		rt
+34578	The Life or Legend of Gaudama, the Buddha of the Burmese (Volume I)	Paul Ambroise Bigandet		bhr
+18239	The Road to Mandalay: A Tale of Burma	B. M. Croker		
+73184	Four years in Upper Burma	W. R. Winston		h
+59673	The Life or Legend of Gaudama, the Buddha of the Burmese (Volume II)	Paul Ambroise Bigandet		hr
+36171	Told on the Pagoda: Tales of Burmah	Mimosa		fvy
+61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		h
+72797	Ten years in Burma	Julius Smith		bhr
+59086	Life and Travel in Lower Burmah: A Retrospect	C. T. Paske		ht
+38128	Memoirs of Leonora Christina, Daughter of Christian IV. of Denmark	Leonora Christina Ulfeldt		bh
+41072	Leonora Christina Ulfeldt's "Jammers-minde". En egenhændig skildring af hendes fangenskab i Blaataarn i aarene…	Leonora Christina Ulfeldt	da	bh
+48123	Echoes of Old Lancashire	William E. A. Axon		h
+71463	Hanky Panky: A book of conjuring tricks	Wiljalba Frikell		
+68059	The man among the monkeys; or, Ninety days in apeland	Léon Gozlan		a
+57470	Captured by Apes; or, How Philip Garland Became King of Apeland	Harry Prentice		a
+72977	La barca dels afligits: Marina en un acte	Apeles Mestres	ca	+d
+76894	Llibre d'horas	Apeles Mestres	ca	o
+16001	Willy Reilly	William Carleton		hl
+70018	Some architectural problems of to-day	C. H. Reilly		j
+62002	A Plain Statement of the Doctrines Objected to in the Church of Rome	Joseph Reilly		hqr
+23018	Goethe's Faust	J. D. Bierens de Haan	nl	q
+74512	Kenttä ja kasarmi: Kertomuksia tasavallan armeijasta	Pentti Haanpää	fi	
+15083	Jerusalem	Jacob Israël de Haan	nl	+
+76542	Korven raatajat: Kuvaus torpparioloista	Vilho Haanpää	fi	
+70603	Maantietä pitkin	Pentti Haanpää	fi	
+77927	Tuuli käy heidän ylitseen: kertomuksia	Pentti Haanpää	fi	
+77934	Kolmen Töräpään tarina	Pentti Haanpää	fi	
+77877	Hota-Leenan poika: Muutaman miehen onni, elämä ja sen tapahtumat	Pentti Haanpää	fi	
+73131	Unhuman tour: (Kusamakura)	Soseki Natsume		
+68402	Im Herzen von Asien. Erster Band.	Sven Anders Hedin	de	at
+68403	Im Herzen von Asien. Zweiter Band.	Sven Anders Hedin	de	t
+74946	En Asie centrale: du Kohistan à la Caspienne	Gabriel Bonvalot	fr	at
+74841	En Asie centrale: De Moscou en Bactriane	Gabriel Bonvalot	fr	t
+39939	Kuningas Henrik Viides	William Shakespeare	fi	dh
+45008	Viidakkopoika	Rudyard Kipling	fi	ac
+47034	Liukas-kielinen: Komedia viidessä näytöksessä	Friedrich Schiller and L.-B. Picard	fi	d
+49729	Don Ranudo de Colibrados eli Köyhyys ja Ylpeys: Komedia viidessä näytöksessä	Ludvig Holberg	fi	d
+51625	Reviisori: Huvinäytelmä viidessä näytöksessä	Nikolai Vasilevich Gogol	fi	du
+46488	Emilia Galotti: Murhenäytelmä viidessä näytöksessä	Gotthold Ephraim Lessing	fi	d
+49552	Kavaluus ja rakkaus: Murhenäytelmä viidessä näytöksessä	Friedrich Schiller	fi	d
+18246	Kuninkaan-alut: Historiallinen näytelmä viidessä näytöksessä	Henrik Ibsen	fi	dh
+47048	Selima: Sadullinen komedia viidessä näytöksessä	Friedrich Schiller	fi	d
+64389	Tarzanin viidakkoseikkailuja: Seikkailuja Afrikan aarniometsissä	Edgar Rice Burroughs	fi	a
+54511	Regina von Emmeritz: Näytelmä viidessä näytöksessä	Zacharias Topelius	fi	dh
+49909	Anttonius Putronius eli Antto Puuronen: Ilveilys viidessä näytelmässä	Ludvig Holberg	fi	du
+18322	Daniel Hjort: Murhenäytelmä viidessä näytöksessä ja neljässä kuvaelmassa	J. J. Wecksell	fi	dh
+48145	Salaminin kuninkaat: Murhe-näytelmä viidessä näytöksessä	Johan Ludvig Runeberg	fi	d
+65435	Konkurssi: Näytelmä neljässä näytöksessä, viidessä muutoksessa	Bjørnstjerne Bjørnson	fi	d
+19650	Aksel ja Valpuri: Murhenäytelmä viidessä näytöksessä	Adam Oehlenschläger	fi	dh
+66994	Saul: Murhenäytelmän mukainen runoelma viidessä näytöksessä	Antti Törneroos	fi	dfov
+76107	Roistoväkeä eli Ylemmistä ja alemmisto: Huvinäytelmä viidessä näytöksessä	Thomas Overskou	fi	du
+20573	Lalli: Murhenäytelmä viidessä näytöksessä	Evald Ferdinand Jahnsson	fi	dfv
+59989	Hans Lange: Näytelmä viidessä näytöksessä	Paul Heyse	fi	dh
+25233	Elämän taistelusta: Näytelmä viidessä näytöksessä	Fredrik Berndtson	fi	dhz
+29169	Dictionnaire des calembours et des jeux de mots, lazzis, coqs-à-l'âne, quolibets, quiproquos, amphigouris…	Eugène Le Gai and Pierre-Alexandre Gratet-Duplessis	fr	+u
+41933	Hihhuleita: Kuvauksia Itä-Suomesta	Jacob Ahrenberg	fi	h
+56116	Kuvaelmia itä-suomalaisten vanhoista tavoista 6: Naimistavat	Johannes Häyhä	fi	fh
+43322	Kotona: Kuvaelma Itä-Suomesta	Jacob Ahrenberg	fi	h
+56115	Kuvaelmia itä-suomalaisten vanhoista tavoista 5: Kesäaskareet	Johannes Häyhä	fi	fhr
+56114	Kuvaelmia itä-suomalaisten vanhoista tavoista 4: Talvitoimet	Johannes Häyhä	fi	fhv
+43243	Nevalaiset: Historiallis-romantillinen kertomus Itä-Suomesta	Johan Albert Bergman	fi	hl
+56092	Kuvaelmia itä-suomalaisten vanhoista tavoista 2: Maahanpanijaiset	Johannes Häyhä	fi	fh
+56091	Kuvaelmia itä-suomalaisten vanhoista tavoista 1: Joulun vietto	Johannes Häyhä	fi	fh
+18393	Haapakoskelaiset: Romaani Itä-Suomesta	Jacob Ahrenberg	fi	h
+16315	Nurmeksen kapina: Historiallinen kertomus Itä-Suomesta	Johan Albert Bergman	fi	h
+72383	Kotivarkaus: Kuvaus Itä-Suomesta	Aatto Suppanen	fi	
+56093	Kuvaelmia itä-suomalaisten vanhoista tavoista 3: Kylänluvut	Johannes Häyhä	fi	fh
+11543	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 545, May 5, 1832			
+52474	Kaksi kansanrunokokoelmaa viime vuosisadalta ynnä "Suru-Runot Suomalaiset"	Aukusti Robert Niemi	fi	fov
+19088	Maksimilian Aukusti Myhrberg	Julius Krohn	fi	bhz
+18808	Yrjö Aukusti Wallin ja hänen matkansa Arabiassa	Julius Krohn	fi	bht
+19727	Merimiehen matkamuistelmia 1	Aukusti Högman	fi	abh
+75903	Erämaan profeetta: Historiallinen elämäkerrallinen romaani	Aukusti Alfred Oravala	fi	bhr
+64256	Kuka nyt vävyksi? Kaksinäytöksinen ilveily	Aukusti Edvard Korhonen and Sakari Ruotsalo	fi	du
+19873	Merimiehen matkamuistelmia 2	Aukusti Högman	fi	abt
+68808	Pöhölyék	Géza Gárdonyi	hu	
+43521	Niitä näitä runouden alalta	E. J. Blom	fi	o
+57682	The Girl's Own Paper, Vol. XX. No. 996, January 28, 1899			+hy

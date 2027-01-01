@@ -1,0 +1,106 @@
+3012	The Acharnians	Aristophanes		+du
+16901	Madame Rose; Pierre de Villerglé	Amédée Achard	fr	+l
+17808	Belle-Rose	Amédée Achard	fr	+ahl
+10774	Récits d'un soldat: Une armée prisonnière; Une campagne devant Paris	Amédée Achard	fr	+hz
+39277	Die Achatnen Kugeln: Roman	Kasimir Edschmid	de	+!a
+20256	Memoir of the Life of John Quincy Adams.	Josiah Quincy		bh
+74869	Staffordshire pottery and its history	Josiah C. Wedgwood		h
+44205	Gregg's Commerce of the Prairies, 1831-1839, part 2	Josiah Gregg		ht
+49129	Father Henson's Story of His Own Life	Josiah Henson		bh
+53609	The Life of Josiah Henson, Formerly a Slave, Now an Inhabitant of Canada	Josiah Henson		bh
+40078	My Life	Josiah Flynt		b
+26937	A syllabus of Kentucky folk-songs	Hubert G. Shearin and Josiah Henry Combs		!fjv
+40036	Tramping with Tramps: Studies and Sketches of Vagabond Life	Josiah Flynt		h
+44038	Through the Yukon Gold Diggings: A Narrative of Personal Travel	Josiah Edward Spurr		aht
+30190	Around the World with Josiah Allen's Wife	Marietta Holley		+tu
+56657	Life in the Soudan	Josiah Williams		t
+16290	The Bible Book by Book	Josiah Blake Tidwell		r
+63641	The New York Tombs Inside and Out!	John Josiah Munro		bh
+7251	Sweet Cicely — or Josiah Allen as a Politician	Marietta Holley		+
+71072	John Baskerville, type-founder and printer, 1706-1775	Josiah H. Benton		bhj
+33677	The Sources of Religious Insight	Josiah Royce		qr
+15771	The Bible Period by Period	Josiah Blake Tidwell		hr
+36203	'Neath the Hoof of the Tartar; Or, The Scourge of God	Miklós Jósika		h
+22532	Mary Louise and Josie O'Gorman	Emma Speed Sampson		+ce
+74857	Empty churches: The rural-urban dilemma	Charles Josiah Galpin		hr
+32557	An Humble Address and Earnest Appeal to Those Respectable Personages in Great-Britain and Ireland, Who, by…	Josiah Tucker		h
+37427	Scientific Culture, and Other Essays	Josiah P. Cooke		s
+60974	Josie O'Gorman	Emma Speed Sampson		+ce
+64621	Josiah Allen's Wife as a P. A. and P. I.: Samantha at the Centennial.	Marietta Holley		u
+68813	Josiah in New York; or, A coupon from the Fresh Air Fund	James Otis		ac
+67793	A csehek Magyarországban (1. kötet): Korrajz első Mátyás király idejéből	Miklós Jósika	hu	h
+64430	Josie O'Gorman and the Meddlesome Major	Emma Speed Sampson		+e
+63859	My Wayward Pardner; or, My Trials with Josiah, America, the Widow Bump, and Etcetery	Marietta Holley		+u
+35040	Notes of an Itinerant Policeman	Josiah Flynt		bh
+59283	Josiah Allen on the Woman Question	Marietta Holley		u
+75797	Deseti brat: Izvirni roman	Josip Jurčič	sl	fv
+36816	King Matthias and the Beggar Boy	Miklós Jósika		ah
+77780	Abafi: regény	Miklós Jósika	hu	
+62664	Three little lines: Silverton Railroad, Silverton, Gladstone & Northerly, Silverton Northern	Josie Moore Crum		!h
+67794	A csehek Magyarországban (2. kötet): Korrajz első Mátyás király idejéből	Miklós Jósika	hu	hz
+59159	Josiah's Secret: A Play	Marietta Holley		du
+59100	Josiah's Alarm, and Abel Perry's Funeral	Marietta Holley		+u
+18567	Tintinnalogia: or, The art of ringing : Wherein is laid down plain and easie rules for ringing all sorts of…	Richard Duckworth and Fabian Stedman		j
+42528	Tintoretto	S. L. Bensusan		!bj
+24197	The Tinted Venus: A Farcical Romance	F. Anstey		+lu
+20296	The stranger in France: or, a tour from Devonshire to Paris illustrated by engravings in aqua tint of sketches…	John Carr		ht
+70417	Tinting and toning of Eastman positive motion picture film: Second edition—revised	Eastman Kodak Company		j
+62576	Tinta	Dezső Kosztolányi	hu	
+66045	Creepin' Tintypes	W. C. Tuttle		+!au
+18030	Tintta Jaakko: Kuvaelma kansan elämästä	Pietari Päivärinta	fi	
+1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		h
+76195	The Mulfuzāt Timūry =: or, Autobiographical memoirs of the Moghul emperor Timūr	Timur		bhz
+49333	Coplas por la muerte de su padre	Jorge Manrique	es	o
+43033	La lucha por la vida: Mala hierba	Pío Baroja	es	
+43432	La lucha por la vida: La busca	Pío Baroja	es	
+26314	Viajes por España	Pedro Antonio de Alarcón	es	t
+40544	La lucha por la vida: Aurora roja	Pío Baroja	es	
+38836	Catalogo de los Objetos Etnologicos y Arqueologicos Exhibidos por la Expedición Hemenway	Jesse Walter Fewkes and others	es	h
+15046	Un paseo por Paris, retratos al natural	Roque Barcia	es	t
+64188	La simulación en la lucha por la vida	José Ingenieros	es	ps
+47784	Sí sé por qué: Novela	Felipe Trigo	es	
+12274	Viajes por Filipinas: De Manila á Marianas	Juan Alvarez Guerra	es	t
+23961	Manifesto anti-Dantas e por extenso	José de Almada Negreiros	pt	!
+12276	Viajes por Filipinas: De Manila á Tayabas	Juan Alvarez Guerra	es	t
+12275	Viajes por Filipinas: De Manila á Albay	Juan Alvarez Guerra	es	t
+16111	Opúsculos por Alexandre Herculano - Tomo 01	Alexandre Herculano	pt	
+24031	El teatro por dentro	Eduardo Zamacois	es	!d
+61022	Guerra de Granada: Hecha por el rey D. Felipe II, contra los Moriscos de aquel reino, sus rebeldes; Seguida de…	Diego Hurtado de Mendoza	es	hz
+19062	Eco da Voz Portugueza por Terras de Santa Cruz	Antonio Feliciano de Castilho	pt	ho
+16922	Opúsculos por Alexandre Herculano - Tomo 02	Alexandre Herculano	pt	hj
+23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	pt	o
+70662	Cultura e opulencia do Brasil por suas drogas e minas: com varias noticias curiosas do modo de fazer o…	André João Antonil	pt	his
+28967	Diario de la expedicion reduccional del ano 1780, mandada practicar por orden del Virey de Buenos Aires	Francisco Gavino de Arias	es	h
+24289	Ley, porque V. Magestade ha por bem restituir aos indios do Grão Pará, e Maranhão a liberdade das suas…		pt	h
+73044	Por las dos Américas: Notas y reflexiones	Enrique Molina	es	!t
+13492	Viajes por Europa y América	Gorgonio Petano y Mazariegos	es	t
+17036	Opúsculos por Alexandre Herculano - Tomo 07	Alexandre Herculano	pt	hs
+17177	Opúsculos por Alexandre Herculano - Tomo 04	Alexandre Herculano	pt	hq
+76273	Por kaj kontraŭ Esperanto: Dialogo	Henri Vallienne	eo	
+20149	Paródia ao primeiro canto dos Lusíadas de Camões por quatro estudantes de Évora em 1589	Manuel Luiz Freire and others	pt	ou
+18330	Opúsculos por Alexandre Herculano - Tomo 09	Alexandre Herculano	pt	
+17895	Opúsculos por Alexandre Herculano - Tomo 05	Alexandre Herculano	pt	h
+35131	O descobrimento do Brasil por Pedro Alvares Cabral	António Arthur Baldaque da Silva	pt	h
+19641	Relaçam dedicada A Serenissima Senhora Rainha da Gram Bretanha da Jornada que fes de Lixboa the Por-ts Mouth	Sebastião da Fonseca	pt	ht
+30566	Opúsculos por Alexandre Herculano - Tomo 03	Alexandre Herculano	pt	h
+30801	Opúsculos por Alexandre Herculano - Tomo 06	Alexandre Herculano	pt	h
+21684	Opúsculos por Alexandre Herculano - Tomo 08	Alexandre Herculano	pt	q
+31744	Continuação do Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt	ou
+31743	Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt	
+32790	Carta de Elmano da Cunha em resposta a outra Bom-senso e Bom-gosto, dirigida por Anthero do Quental ao…	Elmano da Cunha	pt	
+10387	A Century Too Soon: The Age of Tyranny	John R. Musick		h
+70292	Least said, soonest mended	Agnes Giberne		+
+42247	Nuts to crack; or Quips, quirks, anecdote and facete of Oxford and Cambridge Scholars	Richard Gooch		hu
+41713	Quips and Quiddities: A Quintessence of Quirks, Quaint, Quizzical, and Quotable			+u
+29169	Dictionnaire des calembours et des jeux de mots, lazzis, coqs-à-l'âne, quolibets, quiproquos, amphigouris…	Eugène Le Gai and Pierre-Alexandre Gratet-Duplessis	fr	+u
+49697	Dissertationem de hominibvs post mortem sangvisvgis, vvlgo sic dictis Vampyren	Johann Christoph Pohl and Johann Gottlob Hertel	la	hpw
+76235	Az egri csillagok (I. kötet): Bornemissza Gergely élete	Géza Gárdonyi	hu	ah
+76236	Az egri csillagok (II. kötet): Bornemissza Gergely élete	Géza Gárdonyi	hu	ah
+72674	Őszi csillagok	Knut Hamsun	hu	
+34236	I Vårbrytningen	August Strindberg	sv	
+12838	Kirot: Yhdeksan-katkelmainen unelma	Johannes Linnankoski	fi	
+14950	Kirottua työtä: Kuvaus Savon kansan elämästä	Kauppis-Heikki	fi	h
+54739	Noidan kirot: Kuvaus Lapin rajoilta	Väinö Kataja	fi	
+27290	Kauneuden kirous	Wilhelm Heinrich Riehl	fi	
+75291	Rakkauden kirous: Romaani	Toivo Tarvas	fi	
+24386	Het vroolijke leven	Jeanne Kloos-Reyneke van Stuwe	nl	+

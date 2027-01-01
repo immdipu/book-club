@@ -1,0 +1,135 @@
+4194	Diary of Samuel Pepys — Volume 70: December 1668	Samuel Pepys		bh
+4125	Diary of Samuel Pepys — Complete 1660 N.S.	Samuel Pepys		bh
+4195	Diary of Samuel Pepys — Complete 1668 N.S.	Samuel Pepys		bh
+3331	The Diary of Samuel Pepys	Samuel Pepys		bh
+4138	Diary of Samuel Pepys — Complete 1662 N.S.	Samuel Pepys		bh
+4171	Diary of Samuel Pepys — Complete 1666 N.S.	Samuel Pepys		bh
+4131	Diary of Samuel Pepys — Complete 1661 N.S.	Samuel Pepys		+bh
+4183	Diary of Samuel Pepys — Volume 60: December 1667	Samuel Pepys		bh
+4162	Diary of Samuel Pepys — Complete 1665 N.S.	Samuel Pepys		bh
+4124	Diary of Samuel Pepys — Volume 08: October/November/December 1660	Samuel Pepys		+bh
+4130	Diary of Samuel Pepys — Volume 13: November/December 1661	Samuel Pepys		+bh
+4144	Diary of Samuel Pepys — Volume 25: November/December 1663	Samuel Pepys		bh
+4161	Diary of Samuel Pepys — Volume 40: November/December 1665	Samuel Pepys		bh
+4184	Diary of Samuel Pepys — Complete 1667 N.S.	Samuel Pepys		bh
+4152	Diary of Samuel Pepys — Volume 32: December 1664	Samuel Pepys		bh
+4145	Diary of Samuel Pepys — Complete 1663 N.S.	Samuel Pepys		bh
+4137	Diary of Samuel Pepys — Volume 19: November/December 1662	Samuel Pepys		bh
+4170	Diary of Samuel Pepys — Volume 48: December 1666	Samuel Pepys		bh
+4167	Diary of Samuel Pepys — Volume 45: August/September 1666	Samuel Pepys		+bh
+4153	Diary of Samuel Pepys — Complete 1664 N.S.	Samuel Pepys		bh
+4199	Diary of Samuel Pepys — Complete 1669 N.S.	Samuel Pepys		bh
+48353	Samuel Pepys and the Royal Navy	J. R. Tanner		bhz
+4135	Diary of Samuel Pepys — Volume 17: July/August 1662	Samuel Pepys		bh
+4192	Diary of Samuel Pepys — Volume 68: September/October 1668	Samuel Pepys		bh
+51757	Samuel Pepys and the World He Lived In	Henry B. Wheatley		bh
+7554	Quotes and Images From The Diary of Samuel Pepys	Samuel Pepys		!bh
+4187	Diary of Samuel Pepys — Volume 63: March 1667-68	Samuel Pepys		bh
+4186	Diary of Samuel Pepys — Volume 62: February 1667-68	Samuel Pepys		bh
+4118	Diary of Samuel Pepys — Volume 02: January 1659-1660	Samuel Pepys		bh
+4160	Diary of Samuel Pepys — Volume 39: October 1665	Samuel Pepys		bh
+4151	Diary of Samuel Pepys — Volume 31: October/November 1664	Samuel Pepys		+bh
+4126	Diary of Samuel Pepys — Volume 09: January/February/March 1660-61	Samuel Pepys		+bh
+4157	Diary of Samuel Pepys — Volume 36: July 1665	Samuel Pepys		bh
+4117	Diary of Samuel Pepys — Volume 01: Preface and Life	Samuel Pepys		bh
+4148	Diary of Samuel Pepys — Volume 28: April/May 1664	Samuel Pepys		bh
+4165	Diary of Samuel Pepys — Volume 43: May/June 1666	Samuel Pepys		bh
+4168	Diary of Samuel Pepys — Volume 46: October 1666	Samuel Pepys		bh
+4166	Diary of Samuel Pepys — Volume 44: July 1666	Samuel Pepys		bhz
+4159	Diary of Samuel Pepys — Volume 38: September 1665	Samuel Pepys		bh
+4122	Diary of Samuel Pepys — Volume 06: June/July 1660	Samuel Pepys		+bh
+4123	Diary of Samuel Pepys — Volume 07: August/September 1660	Samuel Pepys		+bh
+4191	Diary of Samuel Pepys — Volume 67: August 1668	Samuel Pepys		bh
+4181	Diary of Samuel Pepys — Volume 58: October 1667	Samuel Pepys		bh
+4197	Diary of Samuel Pepys — Volume 72: February/March 1668-69	Samuel Pepys		bh
+4188	Diary of Samuel Pepys — Volume 64: April 1668	Samuel Pepys		bh
+4163	Diary of Samuel Pepys — Volume 41: January/February 1665-66	Samuel Pepys		bh
+4172	Diary of Samuel Pepys — Volume 49: January 1666-67	Samuel Pepys		bh
+4139	Diary of Samuel Pepys — Volume 20: January/February 1662-63	Samuel Pepys		bh
+4185	Diary of Samuel Pepys — Volume 61: January 1667-68	Samuel Pepys		bh
+4196	Diary of Samuel Pepys — Volume 71: January 1668-69	Samuel Pepys		bh
+4193	Diary of Samuel Pepys — Volume 69: November 1668	Samuel Pepys		bh
+4169	Diary of Samuel Pepys — Volume 47: November 1666	Samuel Pepys		bh
+4136	Diary of Samuel Pepys — Volume 18: September/October 1662	Samuel Pepys		bh
+4155	Diary of Samuel Pepys — Volume 34: March/April 1664-65	Samuel Pepys		+bh
+4121	Diary of Samuel Pepys — Volume 05: May 1660	Samuel Pepys		bh
+4150	Diary of Samuel Pepys — Volume 30: August/September 1664	Samuel Pepys		bh
+4175	Diary of Samuel Pepys — Volume 52: April 1667	Samuel Pepys		bh
+4202	Quotations from Diary of Samuel Pepys	Samuel Pepys		!bh
+4174	Diary of Samuel Pepys — Volume 51: March 1666-67	Samuel Pepys		bh
+4198	Diary of Samuel Pepys — Volume 73: April/May 1669	Samuel Pepys		bh
+4143	Diary of Samuel Pepys — Volume 24: September/October 1663	Samuel Pepys		bh
+4158	Diary of Samuel Pepys — Volume 37: August 1665	Samuel Pepys		bh
+4133	Diary of Samuel Pepys — Volume 15: March/April 1661-62	Samuel Pepys		+bh
+4134	Diary of Samuel Pepys — Volume 16: May/June 1662	Samuel Pepys		+bh
+4178	Diary of Samuel Pepys — Volume 55: July 1667	Samuel Pepys		bh
+4140	Diary of Samuel Pepys — Volume 21: March/April 1662-63	Samuel Pepys		bh
+4128	Diary of Samuel Pepys — Volume 11: June/July/August 1661	Samuel Pepys		+bh
+4190	Diary of Samuel Pepys — Volume 66: June/July 1668	Samuel Pepys		+bh
+4132	Diary of Samuel Pepys — Volume 14: January/February 1661-62	Samuel Pepys		bh
+4173	Diary of Samuel Pepys — Volume 50: February 1666-67	Samuel Pepys		bh
+4141	Diary of Samuel Pepys — Volume 22: May/June 1663	Samuel Pepys		bh
+4149	Diary of Samuel Pepys — Volume 29: June/July 1664	Samuel Pepys		bh
+4119	Diary of Samuel Pepys — Volume 03: February 1659-1660	Samuel Pepys		+bh
+4156	Diary of Samuel Pepys — Volume 35: May/June 1665	Samuel Pepys		bh
+4177	Diary of Samuel Pepys — Volume 54: June 1667	Samuel Pepys		bh
+4120	Diary of Samuel Pepys — Volume 04: March/April 1659-1660	Samuel Pepys		+bh
+4127	Diary of Samuel Pepys — Volume 10: April/May 1661	Samuel Pepys		+bh
+4129	Diary of Samuel Pepys — Volume 12: September/October 1661	Samuel Pepys		bh
+4182	Diary of Samuel Pepys — Volume 59: November 1667	Samuel Pepys		bh
+4154	Diary of Samuel Pepys — Volume 33: January/February 1664-65	Samuel Pepys		bh
+4147	Diary of Samuel Pepys — Volume 27: March 1663-64	Samuel Pepys		bh
+4146	Diary of Samuel Pepys — Volume 26: January/February 1663-64	Samuel Pepys		bh
+4176	Diary of Samuel Pepys — Volume 53: May 1667	Samuel Pepys		bh
+4180	Diary of Samuel Pepys — Volume 57: September 1667	Samuel Pepys		bh
+4142	Diary of Samuel Pepys — Volume 23: July/August 1663	Samuel Pepys		bh
+4179	Diary of Samuel Pepys — Volume 56: August 1667	Samuel Pepys		bh
+4164	Diary of Samuel Pepys — Volume 42: March/April 1665-66	Samuel Pepys		bh
+4189	Diary of Samuel Pepys — Volume 65: May 1668	Samuel Pepys		bh
+12257	The Go-Getter: A Story That Tells You How to be One	Peter B. Kyne		+!
+44459	Lee and Longstreet at High Tide: Gettysburg in the Light of the Official Records	Helen Dortch Longstreet		!hz
+5604	Getting Married	Bernard Shaw		d
+3679	Getting Gold: A Practical Treatise for Prospectors, Miners and Students	J. C. F. Johnson		hs
+50504	The Battle of Gettysburg: The Country, the Contestants, the Results	W. C. Storrick		hz
+56209	Gettysburg National Military Park, Pennsylvania	Frederick Tilberg		hz
+33121	The Battle of Gettysburg	Franklin Aretas Haskell		hz
+43027	Getting Gold: A Gold-Mining Handbook for Practical Men	J. C. F. Johnson		hs
+3728	The Getting of Wisdom	Henry Handel Richardson		
+49530	The Battle of Gettysburg, 1863	Samuel Adams Drake		hz
+54358	Gettysburg: Stories of the Red Harvest and the Aftermath	Elsie Singmaster		+!hyz
+3811	The Star of Gettysburg: A Story of Southern High Tide	Joseph A. Altsheler		+h
+67971	Getting ready to be a mother: a little book of information and advice for the young woman who is looking…	Carolyn Conant Van Blarcom		!
+20762	Chancellorsville and Gettysburg	Abner Doubleday		bhz
+28764	Getting Acquainted with the Trees	J. Horace McFarland		n
+14743	The Fun of Getting Thin: How to Be Happy and Reduce the Waist Line	Samuel G. Blythe		
+31258	Our campaign around Gettysburg	John Lockwood		bhz
+15523	Getting Together	Ian Hay		h
+29582	The Tricks of the Town: or, Ways and Means of getting Money	John Thomson		u
+37025	Getting at the Inner Man, and, Fifty Years on the Lecture Platform	Robert Shackleton and Russell H. Conwell		b
+29591	Getting to know Spain	Dee Day		ch
+22902	The Liberty Boys Running the Blockade; or, Getting Out of New York	Harry Moore		+ah
+77799	The mission-box: or, Doing good and getting good	Lucy Ellen Guernsey		
+26133	Trial of Duncan Terig, alias Clerk, and Alexander Bane Macdonald	Walter Scott		h
+10999	Tales of Bengal	S. B. Banerjea		y
+78542	Precious bane	Mary Webb		
+41730	Dixie After the War	Myrta Lockett Avary		h
+52070	A Virginia Girl in the Civil War, 1861-1865	Myrta Lockett Avary		+bhz
+12211	A Spirit of Avarice	W. W. Jacobs		+uy
+34308	Avarice--Anger: Two of the Seven Cardinal Sins	Eugène Sue		
+50617	Maailman loppu: Romaani ankarasta elämästä avaruudessa	K. N. Rauhala	fi	x
+75223	Avaruuden portilla: Runoja	Väinö Siikaniemi	fi	o
+20735	Mrs. Mary Eales's receipts. (1733)	Mary Eales		hk
+38659	The Harlot's Progress (1733), The Rake's Progress (Ms., ca. 1778-1780)	Theophilus Cibber		d
+73106	The castaway: Three great men ruined in one year—a king, a cad and a castaway	Hallie Erminie Rives		+
+19929	Cad Metti, The Female Detective Strategist; Or, Dudie Dunne Again in the Field	Old Sleuth		+e
+65345	Under Three Flags: A Story of Mystery	Bert Leston Taylor and Alvin T. Thoits		e
+20829	Souvenirs de voyage	Mercier-Thoinnet	fr	t
+63927	Die Kegelschnitte Gottes	Bertha Eckstein-Diener	de	
+61392	De nuttige handwerken: handboekje ten dienste der lagere school	A. Teunisse and A. M. van der Velden	nl	
+9058	Ein treuer Diener seines Herrn	Franz Grillparzer	de	+d
+17526	Sprotje heeft een dienst	M. Scharten-Antink	nl	!
+78378	Lord Lister No. 0045: Het gestolen dienstmeisje	Kurt Matull and Theo von Blankensee	nl	
+63897	Dread-Flame of M'Tonak	Henry Hasse		+!x
+68119	Address of President Roosevelt at Keokuk, Iowa, October 1, 1907	Theodore Roosevelt		h
+60981	The Useless Bugbreeders	James Stamers		ux
+31060	De slavernij in Suriname,	J. Wolbers	nl	h

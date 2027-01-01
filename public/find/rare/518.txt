@@ -1,0 +1,88 @@
+27027	A Chronicle of London from 1089 to 1483			h
+45593	Holinshed's Chronicles, vol. 3 of 6, slice 4 of 9: England, 1462-1483, Edward IV	Raphael Holinshed		hz
+45611	Holinshed's Chronicles, vol. 3 of 6, slice 6 of 9: England, 1483-1485, Richard III	Raphael Holinshed		h
+43311	Histoire de France 1466-1483 (Volume 8/19)	Jules Michelet	fr	h
+45614	Holinshed's Chronicles, vol. 3 of 6, slice 5 of 9: England, 1483, Edward V	Raphael Holinshed		h
+26127	Gouden Daden	Cornelis Johannes Kieviet	nl	ah
+11208	De legende en de heldhaftige, vroolijke en roemrijke daden van Uilenspiegel en Lamme Goedzak in Vlaanderenland…	Charles de Coster	nl	hu
+20060	Gevleugelde Daden: Avonturen der Eerste Hollandsche Luchtschippers	Herman Heijermans	nl	au
+45767	Abraham Lincoln geschetst in zijn leven en daden	G. W. Bacon	nl	bh
+49300	Biscayne Bay, Dade Co., Florida, Between the 25th and 26th Degrees of Latitude.			nst
+73094	I ragazzi d'una volta e i ragazzi d'adesso	marchesa Colombi	it	
+25777	El idilio de un enfermo	Armando Palacio Valdés	es	
+42071	Cognac-idillek: novellák	Tamás Kóbor	hu	y
+60115	Idillii spezzati	Antonio Fogazzaro	it	
+60429	Hermano kaj Doroteo: Eposo idilia	Johann Wolfgang von Goethe	eo	o
+25917	Gold Out of Celebes	Aylward Edward Dingle		+a
+13420	Across China on Foot	Edwin John Dingle		!t
+50000	John Gutenberg, First Master Printer	Franz von Dingelstedt		bh
+63233	China's Revolution, 1911-1912: A Historical and Political Record of the Civil War	Edwin John Dingle		!hz
+39678	In Dingsda	Johannes Schlaf	de	+
+23374	The Dingo Boys: The Squatters of Wallaby Range	George Manville Fenn		+ac
+46997	Storia d'Inghilterra, vol 2	Thomas Babington Macaulay Macaulay	it	h
+30057	The Pirate Woman	Aylward Edward Dingle		a
+46996	Storia d'Inghilterra, vol 1	Thomas Babington Macaulay Macaulay	it	h
+70421	Dingaansdag	C. Louis Leipoldt	af	o
+78808	Über die letzten Dinge	Otto Weininger	de	
+48097	Stille Welten: Neue Stimmungen aus Dingsda	Johannes Schlaf	de	
+46890	Die Dinge, die unendlich uns umkreisen	Eugen Roth	de	!o
+52652	The Busy Life of Eighty-Five Years of Ezra Meeker	Ezra Meeker		abh
+13589	The Theory of the Theatre, and Other Principles of Dramatic Criticism	Clayton Meeker Hamilton		d
+30776	Materials and Methods of Fiction	Clayton Meeker Hamilton		
+30183	A Manual of the Art of Fiction	Clayton Meeker Hamilton		
+22132	Giants on the Earth	S. P. Meek		+!x
+29543	Ox-Team Days on the Oregon Trail	Ezra Meeker and Howard R. Driggs		!bht
+63046	Mr. Meek—Musketeer	Clifford D. Simak		+!ax
+23762	Blessed are the meek	G. C. Edmondson		!x
+26989	B. C. 30,000	S. P. Meek		+!ax
+63130	Mr. Meek Plays Polo	Clifford D. Simak		+!ux
+29069	Poisoned Air	S. P. Meek		+!ex
+29401	The Solar Magnet	S. P. Meek		+!x
+29326	The Great Drought	S. P. Meek		+!x
+78768	The terrible meek: A one-act stage play for three voices : to be played in darkness	Charles Rann Kennedy		
+48539	A system of pyrotechny: Comprehending the theory and practice, with the application of chemistry; designed for…	James Cutbush		hsz
+56353	Pyrometry: A Practical Treatise on the Measurement of High Temperatures	Charles R. Darling		s
+64922	Pyrotechnics: The History and Art of Firework Making	Alan St. H. Brock		hj
+76038	Pyrotechny: or, The art of making fireworks, at little cost, and with complete safety and cleanliness.	Practicus		
+40892	The pyrotechnist's treasury: or, Complete art of making fireworks	Thomas Kentish		
+58756	A manual of pyrotechny: or, A familiar system of recreative fire-works	G. W. Mortimer		
+51141	Charlie Bell, The Waif of Elm Island	Elijah Kellogg		+ach
+49924	The Elm-tree on the Mall	Anatole France		r
+50993	Lion Ben of Elm Island	Elijah Kellogg		+a
+54767	The Hard-Scrabble of Elm Island	Elijah Kellogg		+ac
+50475	The Young Ship-Builders of Elm Island	Elijah Kellogg		+ac
+29008	The Elm Tree Tales	F. Burge Griswold		y
+59760	The Detective's Clew: Or, The Tragedy of Elm Grove	O. S. Adams		+e
+44599	Beyond the Marne: Quincy, Huiry, Voisins before and during the battle	Henriette Cuvru-Magot		+bhz
+8518	Fritiofs Saga	Esaias Tegnér		+fov
+3759	Fridthjof's Saga; a Norse romance	Esaias Tegnér		fov
+59689	The Frithiof Saga	Esaias Tegnér		fov
+73424	Poimintoja Jaakko Fellmanin muistiinpanoista Lapissa	Jakob Esaiaksenpoika Fellman	fi	bhr
+11205	20.000 Mijlen onder Zee: Oostelijk Halfrond	Jules Verne	nl	ax
+11393	20.000 Mijlen onder Zee: Westelijk Halfrond	Jules Verne	nl	ax
+42379	Öreg szekér fakó hám: Újabb elbeszélések	Kálmán Mikszáth	hu	y
+62872	Ne bántsuk egymást: Ujabb tréfák	Frigyes Karinthy	hu	uy
+77392	Gyulai Pál kritikai dolgozatainak újabb gyüjteménye, 1850-1904	Pál Gyulai	hu	!
+63666	Napraforgók: Ujabb beszélyek	Mór Jókai	hu	h
+57058	Őszi fény: Ujabb elbeszélések	Mór Jókai	hu	y
+64688	A barátfalvi lévita; Ujabb elbeszélések	Mór Jókai	hu	h
+44938	Jälkipoimintoja 3: Kanttilaiset; Muistelmia katovuosilta	Pietari Päivärinta	fi	h
+52174	Seikkailu jalkamatkalla: Viisinäytöksinen laulunäytelmä	C. Hostrup	fi	ad
+51406	Kuningasten jälkeläinen: Seikkailuromaani	Franz Treller	fi	!ah
+44937	Jälkipoimintoja 2: Omistaan eläjiä	Pietari Päivärinta	fi	
+44936	Jälkipoimintoja 1: Volmari	Pietari Päivärinta	fi	h
+73451	Siirtolaisen elämän vaiheet; Haaksirikon jälkeen: Kaksi kertomusta Austraaliasta	Karl Listner and Friedrich Gerstäcker	fi	a
+74520	Kevät: Runoja	Huugo Jalkanen	fi	!
+72503	Jalkamatkoilta	Anders Ramsay	fi	at
+74202	Rakkausuhri: Runoja	Huugo Jalkanen	fi	!o
+73684	Tuomion jälkeen: Kertomuksia	Ilma Virtala	fi	y
+72246	Nurhosen jälk. & Kumpp.	Antti Saarela	fi	b
+74784	Elämän helle: Runoja	Huugo Jalkanen	fi	!o
+78568	Piilopirtissä: Kertomus Ison-vihan jälkeiseltä ajalta	John Bergh	fi	
+50452	Viestini menneiltä sukupolvilta	Matilda Roslin-Kalliola	fi	b
+19720	De zomer in Kaschmir	F. Michel	nl	t
+78038	Sodoma	Lilian Priuli-Bon		
+22011	Relation de l'Islande	Isaac de La Peyrère	fr	ht
+26680	Relation du groenland	Isaac de La Peyrère	fr	h
+23143	Sancti Hilarii: Epistola Ad Abram Filiam Suam (Circa Finem Anni 558 Missa.)	Hilary	la	r
+62863	Chambers's Journal of Popular Literature, Science, and Art, No. 743, March 23, 1878			

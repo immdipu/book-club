@@ -1,0 +1,33 @@
+64257	The Three Voyages of William Barents to the Arctic Regions (1594, 1595, and 1596)	Gerrit de Veer		aht
+29574	Seven Minor Epics of the English Renaissance (1596-1624)	William Barksted and others		o
+47395	L'Illustration, No. 1596, 27 Septembre 1873		fr	h
+26692	A Daughter of Raasay: A Tale of the '45	William MacLeod Raine		+ahl
+43721	Blackwood's Edinburgh Magazine, Vol. 66, No 405, July 1849			
+11442	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 405, December 19, 1829			
+66715	Histoire des légumes	Georges Gibault	fr	hs
+71131	El Gíbaro: Cuadro de costumbres de la isla de Puerto Rico	Manuel A. Alonso	es	
+29833	Πελοποννησιακός Πόλεμος, Τόμος πρώτος	Thucydides	el	+hz
+29834	Πελοποννησιακός Πόλεμος, Τόμος δεύτερος	Thucydides	el	+hz
+29836	Πελοποννησιακός Πόλεμος, Τόμος τέταρτος	Thucydides	el	+hz
+29835	Πελοποννησιακός Πόλεμος, Τόμος τρίτος	Thucydides	el	+hz
+29420	American Rural Highways	T. R. Agg		s
+32072	Algumas lições de psicologia e pedologia	António Aurélio da Costa Ferreira	pt	p
+67932	Revue de l'histoire de la Licorne, par un naturaliste de Montpellier	Pierre Joseph Amoreux	fr	fhv
+8523	Val d'Arno	John Ruskin		hj
+30461	A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola	Camilo Castelo Branco	pt	dl
+64282	Val Sinestra	Martha Morton		+
+11500	De val van Antwerpen (october 1914)	Jozef Muls	nl	!hz
+50348	Anna omassa kodissaan	L. M. Montgomery	fi	
+44674	Kuvauksia ruotsalaisesta talonpojan kodista	Sigurd	fi	
+50481	Koditon: Romaani	Hector Malot	fi	c
+15341	Jouluaattona juomarin kodissa	Evald Ferdinand Jahnsson	fi	d
+47381	Samasta kodista	Marja Salmela	fi	
+78564	Kodin kukka ja uhrikuusi: Runoelmia	Eino Leino	fi	
+66261	Constantinople de Byzance à Stamboul.	Celâl Esad Arseven	fr	!hj
+43562	Company G: a record of the services of one company of the 157th N. Y. Vols. in the War of the Rebellion, from…	A. R. Barlow		hz
+76235	Az egri csillagok (I. kötet): Bornemissza Gergely élete	Géza Gárdonyi	hu	ah
+76236	Az egri csillagok (II. kötet): Bornemissza Gergely élete	Géza Gárdonyi	hu	ah
+33691	Sandman Time	Ilsien Nathalie Gaylord		+co
+48671	Risti ja noitarumpu: Olaus Sirman tarina	Arvi Järventaus	fi	h
+32666	Ιδανικός σύζυγος: Δράμα εις τέσσαρας πράξεις	Oscar Wilde	el	d
+49102	Tampereen kaupunki: Muisto Sen Satavuotis-Juhlastansa Lokakuun 1. päivänä 1879	Karl Otto Johan Blåfield and Henrik August Reinholm	fi	h

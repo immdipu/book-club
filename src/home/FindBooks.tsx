@@ -1,7 +1,7 @@
 import { Search, X } from 'lucide-react';
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { openFound } from '../book/openBook.ts';
-import { type FoundBook, loadBookList, searchBooks } from '../find/bookList.ts';
+import { type FoundBook, loadBooksFor, searchBooks } from '../find/bookList.ts';
 import { coverOf, openBookDrawing } from '../find/covers.ts';
 import { startReading } from '../room/opening.ts';
 import { set, useApp } from '../state.ts';
@@ -27,8 +27,8 @@ export function SearchField() {
         autoCorrect="off"
         spellCheck={false}
         maxLength={100}
-        // Gets the list early, so it is there when the first word is typed.
-        onFocus={() => void loadBookList(() => {}).catch(() => {})}
+        // Gets the popular books early, so they are there when the first word is typed.
+        onFocus={() => void loadBooksFor('').catch(() => {})}
         onChange={(event) => set({ bookQuery: event.target.value })}
         onKeyDown={(event) => {
           if (event.key === 'Escape') clear();
@@ -45,30 +45,36 @@ export function SearchField() {
   );
 }
 
-/** Loads the list. Returns how much of it is there. */
-function useBookList(): 'nothing' | 'some' | 'all' | 'failed' {
-  const [loaded, setLoaded] = useState<'nothing' | 'some' | 'all' | 'failed'>('nothing');
+type Loaded = { query: string; isComplete: boolean };
+
+/** Loads the books for these words. Returns null until they are there or have failed. */
+function useBooksFor(query: string): Loaded | null {
+  const [loaded, setLoaded] = useState<Loaded | null>(null);
   useEffect(() => {
     let isGone = false;
-    const show = (state: typeof loaded) => {
-      if (!isGone) setLoaded(state);
+    const show = (isComplete: boolean) => {
+      if (!isGone) setLoaded({ query, isComplete });
     };
-    loadBookList(() => show('some')).then(
-      () => show('all'),
-      () => show('failed'),
-    );
+    // Waits for a pause, so nothing is downloaded for half a word.
+    const pause = setTimeout(() => {
+      loadBooksFor(query).then(
+        () => show(true),
+        () => show(false),
+      );
+    }, 300);
     return () => {
       isGone = true;
+      clearTimeout(pause);
     };
-  }, []);
-  return loaded;
+  }, [query]);
+  return loaded?.query === query ? loaded : null;
 }
 
 export function FoundBooks() {
-  const loaded = useBookList();
   // Typing goes on while a slow phone is still searching.
   const query = useDeferredValue(useApp((state) => state.bookQuery.trim()));
-  // `loaded` is here because more books are found when more of the list is there.
+  const loaded = useBooksFor(query);
+  // `loaded` is here because the rare books come a moment after the popular ones.
   const books = useMemo(() => searchBooks(query), [query, loaded]);
 
   if (books.length > 0) {
@@ -82,14 +88,14 @@ export function FoundBooks() {
       </ul>
     );
   }
-  if (loaded === 'failed') {
+  if (!loaded) return <p className="found-nothing">Searching…</p>;
+  if (!loaded.isComplete) {
     return (
       <p className="found-nothing">
         The list of books couldn’t load. Check your connection and try again.
       </p>
     );
   }
-  if (loaded !== 'all') return <p className="found-nothing">Searching…</p>;
   return (
     <p className="found-nothing">
       <b>No free book found for “{query}”.</b>

@@ -3,6 +3,10 @@
 `make-list.mjs` reads the catalogues of three free libraries and keeps only the books that may be shared.
 The app downloads a book from the places below when somebody opens it. It never changes a PDF.
 
+The list itself is small for the people who search. They download `popular.txt` with 3,300 books (0.1 MB) when they tap
+the search field, and for every word they type a file from `rare/` (about 10 KB) with the other books that have
+that word.
+
 | Library                                                 | Books  | Kept only if                                      | The file comes from                      |
 | ------------------------------------------------------- | ------ | ------------------------------------------------- | ---------------------------------------- |
 | [Project Gutenberg](https://www.gutenberg.org)          | 75,522 | the catalogue says "Public domain in the USA."    | a copy of its EPUB files on Hugging Face |

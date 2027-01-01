@@ -6,7 +6,7 @@ import { createWriteStream, existsSync } from 'node:fs';
 import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pipeline } from 'node:stream/promises';
-import { fold } from '../../src/find/bookList.ts';
+import { fold, popularCount, rareFile, startOf, keyWords } from '../../src/find/bookList.ts';
 import { topics } from '../../src/find/topics.ts';
 
 const folder = process.argv[2];
@@ -290,13 +290,53 @@ const books = (await readCatalogue())
   });
 const ready = [...(await readTextbooks()), ...(await readPictureBooks())];
 
-const popularCount = 5000;
-const toText = (rows) => rows.map((row) => row.join('\t')).join('\n');
-await rm(join(output, 'places'), { recursive: true, force: true });
-await mkdir(join(output, 'places'), { recursive: true });
-await writeFile(join(output, 'popular.txt'), toText(books.slice(0, popularCount)));
-await writeFile(join(output, 'rest.txt'), toText(books.slice(popularCount)));
-await writeFile(join(output, 'ready.txt'), toText(ready));
+// Everybody who searches downloads the popular books, so there are not many picture books among them.
+const popularPdfs = ready.slice(0, 300);
+const popularTexts = books.slice(0, popularCount - popularPdfs.length);
+const popular = [...popularTexts.slice(0, 1000), ...popularPdfs, ...popularTexts.slice(1000)];
+const rare = [...ready.slice(popularPdfs.length), ...books.slice(popularTexts.length)];
+
+/** Puts a rare book into the group of every word in its title and name, as long as there is space. */
+function groupByWords(rows) {
+  const maxInGroup = 300;
+  const counts = new Map();
+  for (const [, title, author] of rows) {
+    for (const word of keyWords(`${title} ${author}`)) {
+      counts.set(word, (counts.get(word) ?? 0) + 1);
+    }
+  }
+  const rarest = (text) => keyWords(text).sort((a, b) => counts.get(a) - counts.get(b))[0];
+
+  const groups = new Map();
+  for (const row of rows) {
+    const [, title, author] = row;
+    const words = keyWords(`${title} ${author}`);
+    // These two always find the book, also when the group is full.
+    const sure = [rarest(title), rarest(author)].filter(Boolean);
+    for (const start of new Set([...words, ...sure].map(startOf))) {
+      if (!groups.has(start)) groups.set(start, []);
+      const group = groups.get(start);
+      const isSure = sure.some((word) => startOf(word) === start);
+      if (isSure || group.length < maxInGroup) group.push(row);
+    }
+  }
+  return groups;
+}
+
+const rareFiles = new Map();
+for (const [start, rows] of groupByWords(rare)) {
+  const name = rareFile(start);
+  if (!rareFiles.has(name)) rareFiles.set(name, new Set());
+  for (const row of rows) rareFiles.get(name).add(row);
+}
+
+const toText = (rows) => [...rows].map((row) => row.join('\t')).join('\n');
+for (const name of ['places', 'rare']) {
+  await rm(join(output, name), { recursive: true, force: true });
+  await mkdir(join(output, name), { recursive: true });
+}
+await writeFile(join(output, 'popular.txt'), toText(popular));
+for (const [name, rows] of rareFiles) await writeFile(join(output, name), toText(rows));
 
 for (const [group, rows] of Map.groupBy(books, ([id]) => Math.floor(id / 1000))) {
   const entries = rows.map(([id]) => [id, [...places.get(id), copies.get(id) ?? '']]);
