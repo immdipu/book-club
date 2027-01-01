@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import type { AddressInfo } from 'node:net';
 import { join } from 'node:path';
 import { after, before } from 'node:test';
+import { gzipSync } from 'node:zlib';
 import {
   type Browser,
   type BrowserContext,
@@ -14,7 +15,7 @@ import {
   type Frame,
   type Page,
 } from 'playwright-core';
-import { createServer, preview, type PreviewServer, type ViteDevServer } from 'vite';
+import { createServer, type Plugin, preview, type PreviewServer, type ViteDevServer } from 'vite';
 
 export const isBuilt = Boolean(process.env.BUILT);
 export const pdfs = join(import.meta.dirname, '../pdfs');
@@ -32,12 +33,26 @@ const anyPort = { port: 0, strictPort: true, host: true };
 const portOf = ({ httpServer }: ViteDevServer | PreviewServer) =>
   (httpServer!.address() as AddressInfo).port;
 
+/** GitHub Pages packs files on their way, also those that only get larger by it, and tells the packed size. */
+const packLikeGitHub: Plugin = {
+  name: 'pack-like-github',
+  configurePreviewServer({ config, middlewares }) {
+    middlewares.use((request, response, next) => {
+      const path = request.url!.split('?')[0];
+      if (!/^\/find\/.*\.(z|json|txt)$/.test(path)) return next();
+      const packed = gzipSync(readFileSync(join(config.root, config.build.outDir, path)));
+      response.writeHead(200, { 'content-encoding': 'gzip', 'content-length': packed.length });
+      response.end(packed);
+    });
+  },
+};
+
 before(async () => {
   server = await createServer({ server: anyPort, logLevel: 'error' });
   await server.listen();
   roomAddress = `http://localhost:${portOf(server)}/room`;
   if (isBuilt) {
-    builtServer = await preview({ preview: anyPort, logLevel: 'error' });
+    builtServer = await preview({ preview: anyPort, logLevel: 'error', plugins: [packLikeGitHub] });
     builtApp = `http://127.0.0.1:${portOf(builtServer)}`;
   }
   browser = await chromium.launch({

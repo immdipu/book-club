@@ -40,7 +40,10 @@ export async function download(url: string, { signal, range, onProgress }: Optio
         stop();
         throw new WrongAnswer(`${url} answered ${response.status}`);
       }
-      if (!isPart) total = Number(response.headers.get('content-length'));
+      // For a file that the server has packed, this is the packed size, and that can be the larger one.
+      // Other sites hide that they packed a file. They only do it with text, which always gets smaller.
+      const isPacked = response.headers.has('content-encoding');
+      if (!isPart && !isPacked) total = Number(response.headers.get('content-length'));
       const reader = response.body.getReader();
       while (true) {
         const { value } = await reader.read();
@@ -51,7 +54,6 @@ export async function download(url: string, { signal, range, onProgress }: Optio
         done += value.length;
         onProgress?.(done, total);
       }
-      // It can be more, because `total` is the packed size of a file that the server has packed.
       if (done < total) throw new Error(`${url} ended too early`);
     } finally {
       clearTimeout(timer);
