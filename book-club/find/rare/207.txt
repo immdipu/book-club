@@ -2,487 +2,487 @@ lets-read/4ecf1bee-44e3-4a6e-b894-6d909274db6b	A Special Cake for Dad	Let’s Re
 lets-read/aa3ab12d-100d-4c76-8e8b-36252f65ba14	What Dad Says	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/aa3ab12d-100d-4c76-8e8b-36252f65ba14/ពុកថា_eng_PORTRAIT_V12024.04.03T113336+0000.pdf	https://letsread-images.hamropatro.com/a8ES0B6D_Eh65QR5jiGVhq3c9VI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/af1c5218-d2c4-44b1-ab5c-101447d7a09b.png
 lets-read/00d93b86-51e3-428f-a960-9febeb7743aa	Chicken Little Finding Dad	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/00d93b86-51e3-428f-a960-9febeb7743aa/Gà-con-tìm-bố_eng_PORTRAIT_V12024.04.02T185819+0000.pdf	https://letsread-images.hamropatro.com/jxX2JKOC82yGiHQDecl8CmVdchQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/d59afd85-0ec0-4925-8709-7b701c26bde8.jpg
 lets-read/3b6220e9-a70a-4e08-b6a1-0cc045a061fb	Let's Go Fishing, Dad!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3b6220e9-a70a-4e08-b6a1-0cc045a061fb/Ayo-Mancing,-Pak!_eng_PORTRAIT_V12024.04.03T145016+0000.pdf	https://letsread-images.hamropatro.com/kgxaCmlk9_iNpFmMaBrWoH3dsc4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/0e3bf4d1-26ce-47d3-9aca-4481dc7c835f.png
-25489	Peck's bad boy abroad: Being a humorous description of the bad boy and his dad in their journeys through…	George W. Peck		tu
-48596	Take It from Dad	George Griswold Livermore		u
-48990	Old-Dad	Eleanor Hallowell Abbott		+!
-65641	Dad	Albert Payson Terhune		+h
-59354	Gloria: A Girl and Her Dad	Lilian Garis		+c
+25489	Peck's bad boy abroad: Being a humorous description of the bad boy and his dad in their journeys through…	George W. Peck		tu	9
+48596	Take It from Dad	George Griswold Livermore		u	
+48990	Old-Dad	Eleanor Hallowell Abbott		+!	
+65641	Dad	Albert Payson Terhune		+h	
+59354	Gloria: A Girl and Her Dad	Lilian Garis		+c	
 lets-read/4e8e236f-4f1e-4760-a753-6cd5423ed106_signed	Mga kaibigan - FSL	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4e8e236f-4f1e-4760-a753-6cd5423ed106_signed/Friends_eng_PORTRAIT_V12024.04.02T163516+0000.pdf	https://letsread-images.hamropatro.com/Fh3uEArRu9buwQztR3-WfKfcBj0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/099ef401-d4ea-47b3-b21b-a330bd0e1479.jpg
-17786	Mga Dakilang Pilipino; o ang kaibigan ng mga nagaaral	Jose N. Sevilla	tl	bh
-47397	Zion National Park, Bryce Canyon, Cedar Breaks, Kaibab Forest, North Rim of Grand Canyon	Union Pacific Railroad Company		hnt
+17786	Mga Dakilang Pilipino; o ang kaibigan ng mga nagaaral	Jose N. Sevilla	tl	bh	3
+47397	Zion National Park, Bryce Canyon, Cedar Breaks, Kaibab Forest, North Rim of Grand Canyon	Union Pacific Railroad Company		hnt	7
 lets-read/6253e9df-c6f4-4558-9bc5-956d86ceb7c2	The Starfish Castle	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6253e9df-c6f4-4558-9bc5-956d86ceb7c2/Lâu-đài-sao-biển_eng_PORTRAIT_V12024.04.03T155612+0000.pdf	https://letsread-images.hamropatro.com/2LrkY8VozA_r8cbcNnl3LBC0un8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/c00307af-8e4a-40e8-a72d-a26ba738a0e6.png
-34219	The Enchanted Castle	E. Nesbit		+acx
-32475	The Memoirs of the Conquistador Bernal Diaz del Castillo, Vol 2 (of 2)	Bernal Díaz del Castillo		bhz
-22275	VC — A Chronicle of Castle Barfield and of the Crimea	David Christie Murray		h
-21333	Doom Castle	Neil Munro		ah
-26995	Montezuma's Castle, and Other Weird Tales	Charles B. Cory		afvy
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h
-25112	The Life of King Edward VII	J. Castell Hopkins		bh
-23203	Scenas Contemporaneas	Camilo Castelo Branco	pt	
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		
-43609	Castles and Chateaux of Old Navarre and the Basque Provinces	M. F. Mansfield		hjt
-2083	In Search of the Castaways; Or, The Children of Captain Grant	Jules Verne		a
-48602	The Early Norman Castles of the British Isles.	Ella Sophia Armitage		hj
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h
-63832	The castles and abbeys of England; Vol. 2 of 2	William Beattie		hj
-62488	Castles of Ireland: Some Fortress Histories and Legends	Constance Louisa Adams		!fhv
-46597	In Search of the Castaways	Jules Verne		a
-42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston		
-21664	George at the Fort; Or, Life Among the Soldiers	Harry Castlemon		a
-63088	The castles and abbeys of England; Vol. 1 of 2	William Beattie		hj
-23346	O Arrependimento	Camilo Castelo Branco	pt	
-42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h
-42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h
-42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston		
-42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		h
-23345	A Gratidão	Camilo Castelo Branco	pt	
-16425	Amor de Perdição: Memorias d'uma familia	Camilo Castelo Branco	pt	
-26988	Amor de Salvação	Camilo Castelo Branco	pt	
-46678	Castles and Chateaux of Old Burgundy	M. F. Mansfield		hj
-77375	Mission from Cape Coast Castle to Ashantee: with a statistical account of that kingdom, and geographical…	T. Edward Bowdich		
-22274	Julia And Her Romeo: A Chronicle Of Castle Barfield	David Christie Murray		l
-26025	Carlota Angela	Camilo Castelo Branco	pt	l
-41646	Emmeline, the Orphan of the Castle	Charlotte Smith		lw
-59037	Cantares gallegos	Rosalía de Castro	gl	o
-41521	South Africa and the Boer-British War, Volume I	J. Castell Hopkins and Murat Halstead		hz
-27541	Agulha em Palheiro	Camilo Castelo Branco	pt	
-44286	"If Youth but Knew!"	Agnes Castle and Egerton Castle		+ah
-65880	Las cien mejores poesías (lí­ricas) de la lengua castellana		es	o
-64945	Verdadera historia de los sucesos de la conquista de la Nueva-España (1 de 3)	Bernal Díaz del Castillo	es	bh
-26913	O Assassino de Macario: Comedia em tres actos	Camilo Castelo Branco	pt	du
-53754	The Captain of the Wight: A Romance of Carisbrooke Castle in 1488	Frank Cowper		ah
-40630	British Castles	Charles Henry Ashdown		hjz
-55696	Rose of the World	Agnes Castle and Egerton Castle		+l
-73255	Historia de la lengua y literatura castellana, Tomo 1: Desde los orígenes hasta Carlos V	Julio Cejador y Frauca	es	h
-399	Cast Upon the Breakers	Horatio Alger		+
-2866	Windsor Castle	William Harrison Ainsworth		fhv
-65738	El conde Lucanor	Infante of Castile Juan Manuel	es	y
-44374	The Robber Baron of Bedford Castle	Albert J. Foster and Edith E. Cuthell		ahl
-27155	Infelizes: Historias Vividas	Ana de Castro Osório	pt	y
-14048	The nameless castle	Mór Jókai		+ah
-39911	The Army Mule, and Other War Sketches	Henry A. Castle		hu
-51779	Our sentimental garden	Agnes Castle and Egerton Castle		n
-47462	Castara	William Habington		o
-11918	The Castle Inn	Stanley John Weyman		+ah
-51261	Stirling Castle, its place in Scottish history	Eric Stair-Kerr		hz
-25181	Castel Gavone: Storia del secolo XV	Anton Giulio Barrili	it	h
-73257	Historia de la lengua y literatura castellana, Tomo 2: Época de Carlos V	Julio Cejador y Frauca	es	h
-59052	Fata Morgana: A Romance of Art Student Life in Paris	J. André Castaigne		+al
-41345	Windsor Castle	Edward Thomas		hj
-2075	Crotchet Castle	Thomas Love Peacock		u
-37211	Castles and Chateaux of Old Touraine and the Loire Country	M. F. Mansfield		hjt
-12461	Castles in the Air	Emmuska Orczy Orczy		u
-5897	Castle Richmond	Anthony Trollope		hl
-47216	The Building of Castello de San Marcos	Albert C. Manucy		hz
-56050	Castillo de San Marcos	United States. National Park Service		hz
-78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke		
-42307	Frank in the Woods	Harry Castlemon		+ac
-49410	The Works of Garcilasso de la Vega, Surnamed the Prince of Castilian Poets, Translated into English Verse	Garcilaso de la Vega		o
-49607	Montezuma Castle National Monument, Arizona (1977)	Albert H. Schroeder and Homer F. Hastings		h
-46386	The Castaways of Pete's Patch	Carroll Watson Rankin		+ac
-43126	The Children of the Castle	Mrs. Molesworth		+cfv
-51238	The Pride of Jennico: Being a Memoir of Captain Basil Jennico	Agnes Castle and Egerton Castle		hl
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht
-42101	Frank on the Prairie	Harry Castlemon		+ac
-42113	The First Capture; or, Hauling Down the Flag of England	Harry Castlemon		+hz
-68150	Salt mines and castles: The discovery and restitution of looted European art	Thomas Carr Howe		!hj
-54116	Castle Blair: A Story of Youthful Days	Flora L. Shaw		+c
-48402	Motor Matt's Peril; or, Cast Away in the Bahamas	Stanley R. Matthews		+a
-56216	Rodney, the Overseer	Harry Castlemon		hz
-8898	Cliff Castles and Cave Dwellings of Europe	S. Baring-Gould		hj
-4227	Tom Swift and His Wireless Message; Or, The Castaways of Earthquake Island	Victor Appleton		+ac
-5349	Castle Craneycrow	George Barr McCutcheon		+lu
-21238	The Castaways	Mayne Reid		a
-34024	Ruth Fielding at Lighthouse Point; or, Nita, the Girl Castaway	Alice B. Emerson		+ac
-71930	Isabel of Castile and the making of the Spanish nation, 1451-1504	Ierne L. Plunket		!h
-37857	The Haunted Mine	Harry Castlemon		+ac
-41337	Catálogo Monumental de España; Provincia de Álava	Cristóbal de Castro	es	hj
-54954	Oscar in Africa	Harry Castlemon		a
-63231	Castes In India	B. R. Ambedkar		
-55923	Carl the Trailer	Harry Castlemon		+a
-59560	Animal Castration	Alexandre François Augustin Liautard		s
-53837	Antología de prosistas castellanos		es	!
-54049	Sailor Jack, the Trader	Harry Castlemon		h
-25077	Castellinaria, and Other Sicilian Diversions	Henry Festing Jones		t
-42382	The Wilderness Castaways	Dillon Wallace		+a
-4592	Cast Adrift	T. S. Arthur		+
-21085	The Wreck of the Nancy Bell; Or, Cast Away on Kerguelen Land	John C. Hutcheson		a
-64947	Verdadera historia de los sucesos de la conquista de la Nueva-España (3 de 3)	Bernal Díaz del Castillo	es	h
-69878	Mappa de Portugal antigo, e moderno, tomo 1 (of 3): Parte I, II	João Bautista de Castro	pt	h
-40802	The Behavior of the Honey Bee in Pollen Collecting	Dana Brackenridge Casteel		!ns
-17927	A Queda d'um Anjo: Romance	Camilo Castelo Branco	pt	
-52287	A Struggle for a Fortune	Harry Castlemon		+
-30863	A Castle in Spain: A Novel	James De Mille		+al
-16149	Máximas Morales en Ilocano y Castellano		es	cr
-42358	Frank at Don Carlos' Rancho	Harry Castlemon		ac
-55730	Joe Wayring at Home; or, The Adventures of a Fly-Rod	Harry Castlemon		+ac
-53420	Frank Nelson in the Forecastle; Or, The Sportman's Club Among the Whalers	Harry Castlemon		ac
-41259	Dan Carter and the Haunted Castle	Mildred A. Wirt		+!ac
-42099	Frank Before Vicksburg	Harry Castlemon		ahz
-55402	Our Fellows; Or, Skirmishes with the Swamp Dragoons	Harry Castlemon		a
-17349	Frank among the Rancheros	Harry Castlemon		a
-51738	Julian Mortimer: A Brave Boy's Struggle for Home and Fortune	Harry Castlemon		ac
-53666	George in Camp; or, Life on the Plains	Harry Castlemon		+a
-54583	Brian Fitz-Count: A Story of Wallingford Castle and Dorchester Abbey	A. D. Crake		h
-7470	Castilian Days	John Hay		ht
-26242	The Bill-Toppers	J. André Castaigne		+
-26045	The Light of Scarthey: A Romance	Egerton Castle		l
-62669	The Castle of Twilight	Margaret Horton Potter		h
-53479	Don Gordon's Shooting-Box	Harry Castlemon		ac
-32368	Peerless prestidigitation: Being a collection of entirely new ideas and effects in the fascinating art of…	Herbert De Caston		
-62624	O Bem e o Mal: Romance	Camilo Castelo Branco	pt	
-70984	En las orillas del Sar	Rosalía de Castro	es	o
-26028	Descripcion é historia del castillo de la aljafería	Mariano Nougués Secall	es	hj
-23986	Cast Away in the Cold	I. I. Hayes		ac
-51688	The Air of Castor Oil	Jim Harmon		+!px
-53742	Recuerdos de Italia (parte 2 de 2)	Emilio Castelar	es	ht
-64946	Verdadera historia de los sucesos de la conquista de la Nueva-España (2 de 3)	Bernal Díaz del Castillo	es	hz
-49485	Natalìa ed altri racconti	Enrico Castelnuovo	it	y
-25449	The Young Castellan: A Tale of the English Civil War	George Manville Fenn		+ah
-54741	A Sailor in Spite of Himself	Harry Castlemon		+ac
-19901	The Castle Of The Shadows	A. M. Williamson		e
-53362	A Rebellion in Dixie	Harry Castlemon		+h
-55683	Go-Ahead; Or, The Fisher-Boy's Motto	Harry Castlemon		ac
-61600	The castaways of the flag: the final adventures of the Swiss family Robinson	Jules Verne		+a
-41168	The Siege of Norwich Castle: A story of the last struggle against the Conqueror	M. M. Blake		hl
-49184	Alla finestra: Novelle	Enrico Castelnuovo	it	y
-73106	The castaway: Three great men ruined in one year—a king, a cad and a castaway	Hallie Erminie Rives		+
-53741	Recuerdos de Italia (parte 1 de 2)	Emilio Castelar	es	hjt
-6958	Frank on the Lower Mississippi	Harry Castlemon		ah
-797	L'Abbesse De Castro	Stendhal	fr	hl
-12202	The Castaway	W. W. Jacobs		+uy
-12405	Frank, the Young Naturalist	Harry Castlemon		ac
-77405	Romantic castles and palaces: as seen and described by famous writers			
-55843	Snagged and Sunk; Or, The Adventures of a Canvas Canoe	Harry Castlemon		+ac
-50325	The Castle of Ehrenstein	G. P. R. James		hlwx
-61339	Claros varones de Castilla, y Letras	Fernando del Pulgar	es	bh
-23491	The Castaways	Harry Collingwood		a
-52256	The Lead Pencil Manufactory of A. W. Faber at Stein near Nürnberg, Bavaria	Faber-Castell		hi
-56676	The Buried Treasure; Or, Old Jordan's "Haunt"	Harry Castlemon		+
-33885	Historia de los Judíos en España	Adolfo de Castro	es	h
-69319	Prehistoric villages, castles, and towers of southwestern Colorado	Jesse Walter Fewkes		h
-47092	Historia de la decadencia de España	Antonio Cánovas del Castillo	es	h
-27952	The Enchanted Castle: A Book of Fairy Tales from Flowerland			cfv
-28616	Penshurst Castle in the Time of Sir Philip Sidney	Emma Marshall		h
-33226	No Moss; Or, The Career of a Rolling Stone	Harry Castlemon		ac
-30176	O Carrasco de Victor Hugo José Alves	Camilo Castelo Branco	pt	h
-32002	A Chave do Enigma	Antonio Feliciano de Castilho	pt	
-27364	A Filha do Arcediago	Camilo Castelo Branco	pt	
-26103	Annos de Prosa; A Gratido; O Arrependimento	Camilo Castelo Branco	pt	
-71806	Shuddering castle	Wilbur Finley Fauley		alx
-51006	Obil, Keeper of Camels: being the parable of the man whom the disciples saw casting out devils	Lucia Chase Bell		+r
-56227	The Bath Comedy	Agnes Castle and Egerton Castle		+hlu
-34952	Nas trevas: Sonetos sentimentaes e humoristicos	Camilo Castelo Branco	pt	o
-36406	Mercedes of Castile; Or, The Voyage to Cathay	James Fenimore Cooper		ah
-63618	A Little House in War Time	Agnes Castle and Egerton Castle		h
-26110	O Olho de Vidro	Camilo Castelo Branco	pt	h
-11909	Bob the Castaway; Or, The Wreck of the Eagle	Frank V. Webster		+ac
-29968	Quatro Novelas	Ana de Castro Osório	pt	
-22977	Lagrimas Abençoadas	Camilo Castelo Branco	pt	
-56682	I Moncalvo	Enrico Castelnuovo	it	
-12199	The Chase of Saint-Castin and Other Stories of the French in the New World	Mary Hartwell Catherwood		+hy
-65707	The Crime of Caste in Our Country	Benjamin Rush Davenport		h
-30428	Elam Storm, the Wolfer; Or, The Lost Nugget	Harry Castlemon		+a
-3616	The O'Conors of Castle Conor, County Mayo	Anthony Trollope		+lu
-70664	O sangue	Camilo Castelo Branco	pt	
-46875	Nuovi racconti	Enrico Castelnuovo	it	y
-64169	Tom Newcombe; Or, the Boy of Bad Habits	Harry Castlemon		ac
-24463	Noites de insomnia, offerecidas a quem não póde dormir. Nº 01 (de 12)	Camilo Castelo Branco	pt	
-29435	O que fazem mulheres: Romance philosophico	Camilo Castelo Branco	pt	
-53544	George at the Wheel; Or, Life in the Pilot-House	Harry Castlemon		+ac
-34756	Livro de Consolação: Romance	Camilo Castelo Branco	pt	
-14330	Die Äbtissin von Castro	Stendhal	de	hl
-42422	The Passing of the Storm, and Other Poems	Alfred Castner King		o
-41802	Frank in the Mountains	Harry Castlemon		a
-33781	I misteri del castello d'Udolfo, vol. 1	Ann Ward Radcliffe	it	hw
-37178	Cecil Castlemaine's Gage, Lady Marabout's Troubles, and Other Stories	Ouida		y
-56381	Guy Harris, the Runaway	Harry Castlemon		a
-34609	King of the Castle	George Manville Fenn		+
-49847	The Pilgrim of Castile; or, El Pelegrino in Su Patria	Lope de Vega		ahl
-75420	Behind the prison bars: A reminder of our duties toward those who have been so unfortunate as to be cast into…	E. E. Byrum		q
-57407	"My Merry Rockhurst"	Agnes Castle and Egerton Castle		+ah
-13809	Mountain Idylls, and Other Poems	Alfred Castner King		o
-29740	A Neta do Arcediago	Camilo Castelo Branco	pt	
-48352	Discorso sopra la calamita	Benedetto Castelli	it	hs
-61767	Winged Arrow's Medicine; Or, The Massacre at Fort Phil Kearney	Harry Castlemon		+ah
-21278	The Old Castle and Other Stories			+cy
-60220	The Camp in the Foot-Hills; or, Oscar on Horseback	Harry Castlemon		a
-53064	Die casting: dies--machines--methods	Chester L. Lucas		
-56449	Snowed Up; or, The Sportman's Club in the Mountains	Harry Castlemon		a
-54368	Die Harpyen von Madrit, oder die Postkutsche	Alonso de Castillo Solórzano	de	a
-48625	Il Professore Romualdo	Enrico Castelnuovo	it	
-69413	Pamela Pounce: A tale of tempestuous petticoats	Agnes Castle and Egerton Castle		h
-65703	Follas Novas: Versos en Gallego	Rosalía de Castro	gl	o
-31694	Estrellas Funestas	Camilo Castelo Branco	pt	
-42387	Casta diva	Gerolamo Rovetta	it	
-64179	The antiquities of Bridgnorth: with some historical notices of the town and castle	George Bellett		h
-19062	Eco da Voz Portugueza por Terras de Santa Cruz	Antonio Feliciano de Castilho	pt	ho
-62052	Bailey's Dam	Steven D. Smith and George J. Castille		hz
-68905	A brazileira de Prazins: scenas do Minho.	Camilo Castelo Branco	pt	
-70182	Tom Swift and his flying boat;: or, The castaways of the giant iceberg	Victor Appleton		+acx
-56408	The Mail Carrier	Harry Castlemon		+
-23110	A Morte de D. Ignez de Castro	Manuel Maria Barbosa du Bocage and Luís de Camões	pt	fov
-47046	La legge del popolo Ebreo	David Castelli	it	hr
-35287	Awd Isaac, The Steeple Chase, and Other Poems	John Castillo		+or
-30461	A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola	Camilo Castelo Branco	pt	dl
-62319	Cosmic Castaway	Carl Jacobi		!xz
-64280	Two Ways of Becoming a Hunter	Harry Castlemon		ac
-23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	pt	o
-24514	Luiz de Camões: notas biograficas	Camilo Castelo Branco	pt	b
-27350	Noites de insomnia, offerecidas a quem não póde dormir. Nº 06 (de 12)	Camilo Castelo Branco	pt	h
-62866	The Young Game-Warden	Harry Castlemon		+a
-70576	Felicidade pela Agricultura (Vol. II)	Antonio Feliciano de Castilho	pt	s
-30663	Dal primo piano alla soffitta	Enrico Castelnuovo	it	h
-28207	Noites de insomnia, offerecidas a quem não póde dormir. Nº 12 (de 12)	Camilo Castelo Branco	pt	hq
-9985	Pocahontas: A Poem	Virginia Carter Castleman		ho
-24977	The Perfectionists	Arnold Castle		+x
-35570	The casting away of Mrs. Lecks and Mrs. Aleshine	Frank R. Stockton		au
-28155	Noites de insomnia, offerecidas a quem não póde dormir. Nº 09 (de 12)	Camilo Castelo Branco	pt	
-69122	Felicidade pela Agricultura (Vol. I)	Antonio Feliciano de Castilho	pt	qs
-24957	Noites de insomnia, offerecidas a quem não póde dormir. Nº 03 (de 12)	Camilo Castelo Branco	pt	
-25844	Voltareis ó Christo?	Camilo Castelo Branco	pt	
-64011	El Buscapié	Adolfo de Castro		
-36651	The Castle of Andalusia: A Comic Opera, in Three Acts	John O'Keeffe		+du
-69711	The star dreamer: A romance	Agnes Castle and Egerton Castle		l
-22508	Nova Castro: tragedia	João Baptista Gomes Júnior	pt	d
-60407	The Mystery of Lost River Canyon	Harry Castlemon		ace
-29417	D. Antonio Alves Martins: bispo de Vizeu: esboço biographico	Camilo Castelo Branco	pt	bh
-60838	The Rod and Gun Club	Harry Castlemon		ac
-26017	O Regicida	Camilo Castelo Branco	pt	hl
-67928	The Cruise of the Royal Mail Steamer Dunottar Castle Round Scotland on Her Trial Trip	Walter Scott Dalgleish		t
-42976	Nozze d'oro: romanzo	Enrico Castelnuovo	it	
-61486	The Steel Horse: The Rambles of a Bicycle	Harry Castlemon		+ac
-24691	O vinho do Porto: processo de uma bestialidade ingleza	Camilo Castelo Branco	pt	u
-62000	Radio Boys in the Secret Service; Or, Cast Away on an Iceberg	J. W. Duffield		+ac
-68156	Can Grande's castle	Amy Lowell		+o
-65980	The Invisible Enemy	Arnold Castle		xz
-68932	O esqueleto: Romance	Camilo Castelo Branco	pt	
-25846	O General Carlos Ribeiro	Camilo Castelo Branco	pt	
-74375	Piebald rats and selection: An experimental test of the effectiveness of selection and of the theory of…	William E. Castle and John C. Phillips		!s
-60890	The Sportsman's Club in the Saddle	Harry Castlemon		a
-24464	Noites de insomnia, offerecidas a quem não póde dormir. Nº 02 (de 12)	Camilo Castelo Branco	pt	
-33782	I misteri del castello d'Udolfo, vol. 2	Ann Ward Radcliffe	it	elw
-24480	Castilië en Andalusië	Jane Dieulafoy	nl	t
-76741	From sawdust to Windsor Castle	Whimsical Walker		bj
-33783	I misteri del castello d'Udolfo, vol. 3	Ann Ward Radcliffe	it	w
-69103	Saudades de D. Ignez de Castro	Maria de Lara e Meneses	pt	fov
-28127	O presbyterio da montanha	Antonio Feliciano de Castilho	pt	
-68699	Dusky Dick: or, Old Toby Castor's great campaign	Jos. E. Badger		+ah
-6436	Castle Nowhere	Constance Fenimore Woolson		a
-63461	O Romance de um Homem Rico	Camilo Castelo Branco	pt	
-64934	The Castlecourt Diamond Mystery	Geraldine Bonner		e
-19532	Sol de Inverno	António Joaquim de Castro Feijó	pt	o
-32623	Geographic Variation in the Pocket Gopher, Cratogeomys castanops, in Coahuila, México	Robert J. Russell and Rollin H. Baker		!ns
-19375	A senhora Rattazzi	Camilo Castelo Branco	pt	u
-61842	The Castaway	Nelson S. Bond		+!x
-60849	When Day is Done	Arnold Castle		+axy
-27820	Noites de insomnia, offerecidas a quem não póde dormir. Nº 07 (de 12)	Camilo Castelo Branco	pt	h
-73799	Fernando IV de Castilla, o, Dos muertes a un tiempo: Novela histórica del siglo XIV	Víctor África Bolangero	es	h
-32003	A espada de Alexandre	Camilo Castelo Branco	pt	q
-64366	The Young Wild-Fowlers	Harry Castlemon		ac
-28310	Scenas da Foz	Camilo Castelo Branco	pt	
-25114	Noites de insomnia, offerecidas a quem não póde dormir. Nº 04 (de 12)	Camilo Castelo Branco	pt	
-28206	Noites de insomnia, offerecidas a quem não póde dormir. Nº 11 (de 12)	Camilo Castelo Branco	pt	
-32586	O condemnado, drama em tres actos e quatro quadros;	Camilo Castelo Branco	pt	d
-33788	Estrellas Propícias	Camilo Castelo Branco	pt	
-31346	Camillo Castello Branco	Antonio da Silva Pinto	pt	b
-64445	Cosmic Castaway	Stanley Mullen		!x
-18076	The Boy Trapper	Harry Castlemon		+ac
-28128	Noites de insomnia, offerecidas a quem não póde dormir. Nº 08 (de 12)	Camilo Castelo Branco	pt	
-59950	Junior Park Ranger Program: Montezuma Castle and Tuzigoot National Monuments	United States. National Park Service		ch
-71957	Two men on a mill: The story of the restoration of Baxter's Mill	A. Harold Castonguay		!h
-12808	Frank on a Gun-Boat	Harry Castlemon		ahz
-33133	Klytia: A Story of Heidelberg Castle	Adolf Hausrath		h
-63943	Ás Mulheres Portuguêsas	Ana de Castro Osório	pt	
-60984	The Sportsman's Club Afloat	Harry Castlemon		ac
-19442	Il fallo d'una donna onesta	Enrico Castelnuovo	it	
-34892	Castle Hohenwald: A Romance	Adolf Streckfuss		l
-63488	Ambições: Romance	Ana de Castro Osório	pt	
-65021	A Primavera	Antonio Feliciano de Castilho	pt	o
-71678	Prima di partire: nuovi racconti	Enrico Castelnuovo	it	y
-28201	Noites de insomnia, offerecidas a quem não póde dormir. Nº 10 (de 12)	Camilo Castelo Branco	pt	
-20103	A princeza na berlinda	Urbano de Castro	pt	u
-24339	Suicida	Camilo Castelo Branco	pt	
-35703	Four and Twenty Beds	Nancy Casteel Vogel		u
-60322	The Missing Pocket-Book; Or, Tom Mason's Luck	Harry Castlemon		+ac
-32207	A Mixture of Genius	Arnold Castle		x
-71320	Tenda e castello	Roberto Sacchetti	it	l
-20398	Benjamin Constant	Hippolyte Castille	fr	bh
-33784	I misteri del castello d'Udolfo, vol. 4	Ann Ward Radcliffe	it	lw
-59667	Racconti e bozzetti	Enrico Castelnuovo	it	y
-27084	Noites de insomnia, offerecidas a quem não póde dormir. Nº 05 (de 12)	Camilo Castelo Branco	pt	bh
-63401	The Happy Castaway	Robert Emmett McDowell		+!aux
-75881	Il quaderno della zia: novella	Enrico Castelnuovo	it	
-29300	Rodney, the Partisan	Harry Castlemon		h
-16752	Caste	William Alexander Fraser		h
-22616	Salve, Rei!	Camilo Castelo Branco	pt	o
-33606	The Fairy School of Castle Frank	Grant Balfour		cx
-30030	I coniugi Varedo	Enrico Castelnuovo	it	
-28391	True To His Colors	Harry Castlemon		h
-78160	El castigo sin venganza: Tragedia	Lope de Vega	es	
-50695	Muistelmia vuosien 1808-1809 sodasta: Kansan suusta kokoillut	Kaarle Alfred Castrén	fi	hz
-62892	I Tre Giulj	Giovanni Battista Casti	it	ou
-31831	Marcy, the Refugee	Harry Castlemon		ah
-29387	Marcy the Blockade Runner	Harry Castlemon		ah
-65649	Mathias Aleksanteri Castrén	Anna-Maria Tallgren	fi	b
-56868	The Boy Traders; Or, The Sportsman's Club Among the Boers	Harry Castlemon		ac
-30032	Nella lotta	Enrico Castelnuovo	it	
+34219	The Enchanted Castle	E. Nesbit		+acx	2
+32475	The Memoirs of the Conquistador Bernal Diaz del Castillo, Vol 2 (of 2)	Bernal Díaz del Castillo		bhz	
+22275	VC — A Chronicle of Castle Barfield and of the Crimea	David Christie Murray		h	
+21333	Doom Castle	Neil Munro		ah	
+26995	Montezuma's Castle, and Other Weird Tales	Charles B. Cory		afvy	
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+25112	The Life of King Edward VII	J. Castell Hopkins		bh	3
+23203	Scenas Contemporaneas	Camilo Castelo Branco	pt		
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
+43609	Castles and Chateaux of Old Navarre and the Basque Provinces	M. F. Mansfield		hjt	29
+2083	In Search of the Castaways; Or, The Children of Captain Grant	Jules Verne		a	
+48602	The Early Norman Castles of the British Isles.	Ella Sophia Armitage		hj	6
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
+63832	The castles and abbeys of England; Vol. 2 of 2	William Beattie		hj	21
+62488	Castles of Ireland: Some Fortress Histories and Legends	Constance Louisa Adams		!fhv	3
+46597	In Search of the Castaways	Jules Verne		a	27
+42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston			3
+21664	George at the Fort; Or, Life Among the Soldiers	Harry Castlemon		a	
+63088	The castles and abbeys of England; Vol. 1 of 2	William Beattie		hj	20
+23346	O Arrependimento	Camilo Castelo Branco	pt		
+42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h	3
+42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h	3
+42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston			3
+42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		h	2
+23345	A Gratidão	Camilo Castelo Branco	pt		
+16425	Amor de Perdição: Memorias d'uma familia	Camilo Castelo Branco	pt		
+26988	Amor de Salvação	Camilo Castelo Branco	pt		
+46678	Castles and Chateaux of Old Burgundy	M. F. Mansfield		hj	18
+77375	Mission from Cape Coast Castle to Ashantee: with a statistical account of that kingdom, and geographical…	T. Edward Bowdich			9
+22274	Julia And Her Romeo: A Chronicle Of Castle Barfield	David Christie Murray		l	
+26025	Carlota Angela	Camilo Castelo Branco	pt	l	
+41646	Emmeline, the Orphan of the Castle	Charlotte Smith		lw	
+59037	Cantares gallegos	Rosalía de Castro	gl	o	
+41521	South Africa and the Boer-British War, Volume I	J. Castell Hopkins and Murat Halstead		hz	4
+27541	Agulha em Palheiro	Camilo Castelo Branco	pt		
+44286	"If Youth but Knew!"	Agnes Castle and Egerton Castle		+ah	2
+65880	Las cien mejores poesías (lí­ricas) de la lengua castellana		es	o	
+64945	Verdadera historia de los sucesos de la conquista de la Nueva-España (1 de 3)	Bernal Díaz del Castillo	es	bh	
+26913	O Assassino de Macario: Comedia em tres actos	Camilo Castelo Branco	pt	du	
+53754	The Captain of the Wight: A Romance of Carisbrooke Castle in 1488	Frank Cowper		ah	
+40630	British Castles	Charles Henry Ashdown		hjz	5
+55696	Rose of the World	Agnes Castle and Egerton Castle		+l	
+73255	Historia de la lengua y literatura castellana, Tomo 1: Desde los orígenes hasta Carlos V	Julio Cejador y Frauca	es	h	4
+399	Cast Upon the Breakers	Horatio Alger		+	
+2866	Windsor Castle	William Harrison Ainsworth		fhv	
+65738	El conde Lucanor	Infante of Castile Juan Manuel	es	y	
+44374	The Robber Baron of Bedford Castle	Albert J. Foster and Edith E. Cuthell		ahl	
+27155	Infelizes: Historias Vividas	Ana de Castro Osório	pt	y	
+14048	The nameless castle	Mór Jókai		+ah	
+39911	The Army Mule, and Other War Sketches	Henry A. Castle		hu	
+51779	Our sentimental garden	Agnes Castle and Egerton Castle		n	5
+47462	Castara	William Habington		o	
+11918	The Castle Inn	Stanley John Weyman		+ah	
+51261	Stirling Castle, its place in Scottish history	Eric Stair-Kerr		hz	
+25181	Castel Gavone: Storia del secolo XV	Anton Giulio Barrili	it	h	
+73257	Historia de la lengua y literatura castellana, Tomo 2: Época de Carlos V	Julio Cejador y Frauca	es	h	3
+59052	Fata Morgana: A Romance of Art Student Life in Paris	J. André Castaigne		+al	3
+41345	Windsor Castle	Edward Thomas		hj	3
+2075	Crotchet Castle	Thomas Love Peacock		u	
+37211	Castles and Chateaux of Old Touraine and the Loire Country	M. F. Mansfield		hjt	9
+12461	Castles in the Air	Emmuska Orczy Orczy		u	
+5897	Castle Richmond	Anthony Trollope		hl	
+47216	The Building of Castello de San Marcos	Albert C. Manucy		hz	
+56050	Castillo de San Marcos	United States. National Park Service		hz	6
+78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke			3
+42307	Frank in the Woods	Harry Castlemon		+ac	
+49410	The Works of Garcilasso de la Vega, Surnamed the Prince of Castilian Poets, Translated into English Verse	Garcilaso de la Vega		o	
+49607	Montezuma Castle National Monument, Arizona (1977)	Albert H. Schroeder and Homer F. Hastings		h	3
+46386	The Castaways of Pete's Patch	Carroll Watson Rankin		+ac	
+43126	The Children of the Castle	Mrs. Molesworth		+cfv	
+51238	The Pride of Jennico: Being a Memoir of Captain Basil Jennico	Agnes Castle and Egerton Castle		hl	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+42101	Frank on the Prairie	Harry Castlemon		+ac	
+42113	The First Capture; or, Hauling Down the Flag of England	Harry Castlemon		+hz	
+68150	Salt mines and castles: The discovery and restitution of looted European art	Thomas Carr Howe		!hj	2
+54116	Castle Blair: A Story of Youthful Days	Flora L. Shaw		+c	
+48402	Motor Matt's Peril; or, Cast Away in the Bahamas	Stanley R. Matthews		+a	
+56216	Rodney, the Overseer	Harry Castlemon		hz	
+8898	Cliff Castles and Cave Dwellings of Europe	S. Baring-Gould		hj	
+4227	Tom Swift and His Wireless Message; Or, The Castaways of Earthquake Island	Victor Appleton		+ac	
+5349	Castle Craneycrow	George Barr McCutcheon		+lu	
+21238	The Castaways	Mayne Reid		a	
+34024	Ruth Fielding at Lighthouse Point; or, Nita, the Girl Castaway	Alice B. Emerson		+ac	
+71930	Isabel of Castile and the making of the Spanish nation, 1451-1504	Ierne L. Plunket		!h	10
+37857	The Haunted Mine	Harry Castlemon		+ac	
+41337	Catálogo Monumental de España; Provincia de Álava	Cristóbal de Castro	es	hj	40
+54954	Oscar in Africa	Harry Castlemon		a	
+63231	Castes In India	B. R. Ambedkar			
+55923	Carl the Trailer	Harry Castlemon		+a	
+59560	Animal Castration	Alexandre François Augustin Liautard		s	3
+53837	Antología de prosistas castellanos		es	!	
+54049	Sailor Jack, the Trader	Harry Castlemon		h	
+25077	Castellinaria, and Other Sicilian Diversions	Henry Festing Jones		t	
+42382	The Wilderness Castaways	Dillon Wallace		+a	
+4592	Cast Adrift	T. S. Arthur		+	
+21085	The Wreck of the Nancy Bell; Or, Cast Away on Kerguelen Land	John C. Hutcheson		a	
+64947	Verdadera historia de los sucesos de la conquista de la Nueva-España (3 de 3)	Bernal Díaz del Castillo	es	h	
+69878	Mappa de Portugal antigo, e moderno, tomo 1 (of 3): Parte I, II	João Bautista de Castro	pt	h	
+40802	The Behavior of the Honey Bee in Pollen Collecting	Dana Brackenridge Casteel		!ns	
+17927	A Queda d'um Anjo: Romance	Camilo Castelo Branco	pt		
+52287	A Struggle for a Fortune	Harry Castlemon		+	
+30863	A Castle in Spain: A Novel	James De Mille		+al	
+16149	Máximas Morales en Ilocano y Castellano		es	cr	
+42358	Frank at Don Carlos' Rancho	Harry Castlemon		ac	
+55730	Joe Wayring at Home; or, The Adventures of a Fly-Rod	Harry Castlemon		+ac	
+53420	Frank Nelson in the Forecastle; Or, The Sportman's Club Among the Whalers	Harry Castlemon		ac	
+41259	Dan Carter and the Haunted Castle	Mildred A. Wirt		+!ac	
+42099	Frank Before Vicksburg	Harry Castlemon		ahz	
+55402	Our Fellows; Or, Skirmishes with the Swamp Dragoons	Harry Castlemon		a	
+17349	Frank among the Rancheros	Harry Castlemon		a	
+51738	Julian Mortimer: A Brave Boy's Struggle for Home and Fortune	Harry Castlemon		ac	
+53666	George in Camp; or, Life on the Plains	Harry Castlemon		+a	
+54583	Brian Fitz-Count: A Story of Wallingford Castle and Dorchester Abbey	A. D. Crake		h	
+7470	Castilian Days	John Hay		ht	
+26242	The Bill-Toppers	J. André Castaigne		+	
+26045	The Light of Scarthey: A Romance	Egerton Castle		l	
+62669	The Castle of Twilight	Margaret Horton Potter		h	2
+53479	Don Gordon's Shooting-Box	Harry Castlemon		ac	
+32368	Peerless prestidigitation: Being a collection of entirely new ideas and effects in the fascinating art of…	Herbert De Caston			
+62624	O Bem e o Mal: Romance	Camilo Castelo Branco	pt		
+70984	En las orillas del Sar	Rosalía de Castro	es	o	
+26028	Descripcion é historia del castillo de la aljafería	Mariano Nougués Secall	es	hj	
+23986	Cast Away in the Cold	I. I. Hayes		ac	4
+51688	The Air of Castor Oil	Jim Harmon		+!px	
+53742	Recuerdos de Italia (parte 2 de 2)	Emilio Castelar	es	ht	
+64946	Verdadera historia de los sucesos de la conquista de la Nueva-España (2 de 3)	Bernal Díaz del Castillo	es	hz	
+49485	Natalìa ed altri racconti	Enrico Castelnuovo	it	y	
+25449	The Young Castellan: A Tale of the English Civil War	George Manville Fenn		+ah	
+54741	A Sailor in Spite of Himself	Harry Castlemon		+ac	
+19901	The Castle Of The Shadows	A. M. Williamson		e	
+53362	A Rebellion in Dixie	Harry Castlemon		+h	
+55683	Go-Ahead; Or, The Fisher-Boy's Motto	Harry Castlemon		ac	
+61600	The castaways of the flag: the final adventures of the Swiss family Robinson	Jules Verne		+a	
+41168	The Siege of Norwich Castle: A story of the last struggle against the Conqueror	M. M. Blake		hl	
+49184	Alla finestra: Novelle	Enrico Castelnuovo	it	y	
+73106	The castaway: Three great men ruined in one year—a king, a cad and a castaway	Hallie Erminie Rives		+	
+53741	Recuerdos de Italia (parte 1 de 2)	Emilio Castelar	es	hjt	
+6958	Frank on the Lower Mississippi	Harry Castlemon		ah	
+797	L'Abbesse De Castro	Stendhal	fr	hl	
+12202	The Castaway	W. W. Jacobs		+uy	
+12405	Frank, the Young Naturalist	Harry Castlemon		ac	
+77405	Romantic castles and palaces: as seen and described by famous writers				5
+55843	Snagged and Sunk; Or, The Adventures of a Canvas Canoe	Harry Castlemon		+ac	
+50325	The Castle of Ehrenstein	G. P. R. James		hlwx	
+61339	Claros varones de Castilla, y Letras	Fernando del Pulgar	es	bh	
+23491	The Castaways	Harry Collingwood		a	
+52256	The Lead Pencil Manufactory of A. W. Faber at Stein near Nürnberg, Bavaria	Faber-Castell		hi	
+56676	The Buried Treasure; Or, Old Jordan's "Haunt"	Harry Castlemon		+	
+33885	Historia de los Judíos en España	Adolfo de Castro	es	h	
+69319	Prehistoric villages, castles, and towers of southwestern Colorado	Jesse Walter Fewkes		h	8
+47092	Historia de la decadencia de España	Antonio Cánovas del Castillo	es	h	
+27952	The Enchanted Castle: A Book of Fairy Tales from Flowerland			cfv	4
+28616	Penshurst Castle in the Time of Sir Philip Sidney	Emma Marshall		h	
+33226	No Moss; Or, The Career of a Rolling Stone	Harry Castlemon		ac	
+30176	O Carrasco de Victor Hugo José Alves	Camilo Castelo Branco	pt	h	
+32002	A Chave do Enigma	Antonio Feliciano de Castilho	pt		
+27364	A Filha do Arcediago	Camilo Castelo Branco	pt		
+26103	Annos de Prosa; A Gratido; O Arrependimento	Camilo Castelo Branco	pt		
+71806	Shuddering castle	Wilbur Finley Fauley		alx	
+51006	Obil, Keeper of Camels: being the parable of the man whom the disciples saw casting out devils	Lucia Chase Bell		+r	
+56227	The Bath Comedy	Agnes Castle and Egerton Castle		+hlu	
+34952	Nas trevas: Sonetos sentimentaes e humoristicos	Camilo Castelo Branco	pt	o	
+36406	Mercedes of Castile; Or, The Voyage to Cathay	James Fenimore Cooper		ah	
+63618	A Little House in War Time	Agnes Castle and Egerton Castle		h	
+26110	O Olho de Vidro	Camilo Castelo Branco	pt	h	
+11909	Bob the Castaway; Or, The Wreck of the Eagle	Frank V. Webster		+ac	
+29968	Quatro Novelas	Ana de Castro Osório	pt		
+22977	Lagrimas Abençoadas	Camilo Castelo Branco	pt		
+56682	I Moncalvo	Enrico Castelnuovo	it		
+12199	The Chase of Saint-Castin and Other Stories of the French in the New World	Mary Hartwell Catherwood		+hy	
+65707	The Crime of Caste in Our Country	Benjamin Rush Davenport		h	3
+30428	Elam Storm, the Wolfer; Or, The Lost Nugget	Harry Castlemon		+a	
+3616	The O'Conors of Castle Conor, County Mayo	Anthony Trollope		+lu	
+70664	O sangue	Camilo Castelo Branco	pt		
+46875	Nuovi racconti	Enrico Castelnuovo	it	y	
+64169	Tom Newcombe; Or, the Boy of Bad Habits	Harry Castlemon		ac	
+24463	Noites de insomnia, offerecidas a quem não póde dormir. Nº 01 (de 12)	Camilo Castelo Branco	pt		
+29435	O que fazem mulheres: Romance philosophico	Camilo Castelo Branco	pt		
+53544	George at the Wheel; Or, Life in the Pilot-House	Harry Castlemon		+ac	
+34756	Livro de Consolação: Romance	Camilo Castelo Branco	pt		
+14330	Die Äbtissin von Castro	Stendhal	de	hl	
+42422	The Passing of the Storm, and Other Poems	Alfred Castner King		o	
+41802	Frank in the Mountains	Harry Castlemon		a	
+33781	I misteri del castello d'Udolfo, vol. 1	Ann Ward Radcliffe	it	hw	
+37178	Cecil Castlemaine's Gage, Lady Marabout's Troubles, and Other Stories	Ouida		y	
+56381	Guy Harris, the Runaway	Harry Castlemon		a	
+34609	King of the Castle	George Manville Fenn		+	
+49847	The Pilgrim of Castile; or, El Pelegrino in Su Patria	Lope de Vega		ahl	
+75420	Behind the prison bars: A reminder of our duties toward those who have been so unfortunate as to be cast into…	E. E. Byrum		q	2
+57407	"My Merry Rockhurst"	Agnes Castle and Egerton Castle		+ah	
+13809	Mountain Idylls, and Other Poems	Alfred Castner King		o	
+29740	A Neta do Arcediago	Camilo Castelo Branco	pt		
+48352	Discorso sopra la calamita	Benedetto Castelli	it	hs	
+61767	Winged Arrow's Medicine; Or, The Massacre at Fort Phil Kearney	Harry Castlemon		+ah	
+21278	The Old Castle and Other Stories			+cy	
+60220	The Camp in the Foot-Hills; or, Oscar on Horseback	Harry Castlemon		a	
+53064	Die casting: dies--machines--methods	Chester L. Lucas			4
+56449	Snowed Up; or, The Sportman's Club in the Mountains	Harry Castlemon		a	
+54368	Die Harpyen von Madrit, oder die Postkutsche	Alonso de Castillo Solórzano	de	a	
+48625	Il Professore Romualdo	Enrico Castelnuovo	it		
+69413	Pamela Pounce: A tale of tempestuous petticoats	Agnes Castle and Egerton Castle		h	
+65703	Follas Novas: Versos en Gallego	Rosalía de Castro	gl	o	
+31694	Estrellas Funestas	Camilo Castelo Branco	pt		
+42387	Casta diva	Gerolamo Rovetta	it		
+64179	The antiquities of Bridgnorth: with some historical notices of the town and castle	George Bellett		h	
+19062	Eco da Voz Portugueza por Terras de Santa Cruz	Antonio Feliciano de Castilho	pt	ho	
+62052	Bailey's Dam	Steven D. Smith and George J. Castille		hz	2
+68905	A brazileira de Prazins: scenas do Minho.	Camilo Castelo Branco	pt		3
+70182	Tom Swift and his flying boat;: or, The castaways of the giant iceberg	Victor Appleton		+acx	
+56408	The Mail Carrier	Harry Castlemon		+	
+23110	A Morte de D. Ignez de Castro	Manuel Maria Barbosa du Bocage and Luís de Camões	pt	fov	
+47046	La legge del popolo Ebreo	David Castelli	it	hr	
+35287	Awd Isaac, The Steeple Chase, and Other Poems	John Castillo		+or	
+30461	A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola	Camilo Castelo Branco	pt	dl	
+62319	Cosmic Castaway	Carl Jacobi		!xz	
+64280	Two Ways of Becoming a Hunter	Harry Castlemon		ac	
+23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	pt	o	
+24514	Luiz de Camões: notas biograficas	Camilo Castelo Branco	pt	b	
+27350	Noites de insomnia, offerecidas a quem não póde dormir. Nº 06 (de 12)	Camilo Castelo Branco	pt	h	
+62866	The Young Game-Warden	Harry Castlemon		+a	
+70576	Felicidade pela Agricultura (Vol. II)	Antonio Feliciano de Castilho	pt	s	
+30663	Dal primo piano alla soffitta	Enrico Castelnuovo	it	h	
+28207	Noites de insomnia, offerecidas a quem não póde dormir. Nº 12 (de 12)	Camilo Castelo Branco	pt	hq	
+9985	Pocahontas: A Poem	Virginia Carter Castleman		ho	
+24977	The Perfectionists	Arnold Castle		+x	
+35570	The casting away of Mrs. Lecks and Mrs. Aleshine	Frank R. Stockton		au	9
+28155	Noites de insomnia, offerecidas a quem não póde dormir. Nº 09 (de 12)	Camilo Castelo Branco	pt		
+69122	Felicidade pela Agricultura (Vol. I)	Antonio Feliciano de Castilho	pt	qs	
+24957	Noites de insomnia, offerecidas a quem não póde dormir. Nº 03 (de 12)	Camilo Castelo Branco	pt		
+25844	Voltareis ó Christo?	Camilo Castelo Branco	pt		
+64011	El Buscapié	Adolfo de Castro			
+36651	The Castle of Andalusia: A Comic Opera, in Three Acts	John O'Keeffe		+du	
+69711	The star dreamer: A romance	Agnes Castle and Egerton Castle		l	
+22508	Nova Castro: tragedia	João Baptista Gomes Júnior	pt	d	
+60407	The Mystery of Lost River Canyon	Harry Castlemon		ace	
+29417	D. Antonio Alves Martins: bispo de Vizeu: esboço biographico	Camilo Castelo Branco	pt	bh	
+60838	The Rod and Gun Club	Harry Castlemon		ac	
+26017	O Regicida	Camilo Castelo Branco	pt	hl	
+67928	The Cruise of the Royal Mail Steamer Dunottar Castle Round Scotland on Her Trial Trip	Walter Scott Dalgleish		t	4
+42976	Nozze d'oro: romanzo	Enrico Castelnuovo	it		
+61486	The Steel Horse: The Rambles of a Bicycle	Harry Castlemon		+ac	
+24691	O vinho do Porto: processo de uma bestialidade ingleza	Camilo Castelo Branco	pt	u	
+62000	Radio Boys in the Secret Service; Or, Cast Away on an Iceberg	J. W. Duffield		+ac	
+68156	Can Grande's castle	Amy Lowell		+o	
+65980	The Invisible Enemy	Arnold Castle		xz	
+68932	O esqueleto: Romance	Camilo Castelo Branco	pt		
+25846	O General Carlos Ribeiro	Camilo Castelo Branco	pt		
+74375	Piebald rats and selection: An experimental test of the effectiveness of selection and of the theory of…	William E. Castle and John C. Phillips		!s	
+60890	The Sportsman's Club in the Saddle	Harry Castlemon		a	
+24464	Noites de insomnia, offerecidas a quem não póde dormir. Nº 02 (de 12)	Camilo Castelo Branco	pt		
+33782	I misteri del castello d'Udolfo, vol. 2	Ann Ward Radcliffe	it	elw	
+24480	Castilië en Andalusië	Jane Dieulafoy	nl	t	
+76741	From sawdust to Windsor Castle	Whimsical Walker		bj	3
+33783	I misteri del castello d'Udolfo, vol. 3	Ann Ward Radcliffe	it	w	
+69103	Saudades de D. Ignez de Castro	Maria de Lara e Meneses	pt	fov	
+28127	O presbyterio da montanha	Antonio Feliciano de Castilho	pt		
+68699	Dusky Dick: or, Old Toby Castor's great campaign	Jos. E. Badger		+ah	
+6436	Castle Nowhere	Constance Fenimore Woolson		a	
+63461	O Romance de um Homem Rico	Camilo Castelo Branco	pt		
+64934	The Castlecourt Diamond Mystery	Geraldine Bonner		e	
+19532	Sol de Inverno	António Joaquim de Castro Feijó	pt	o	
+32623	Geographic Variation in the Pocket Gopher, Cratogeomys castanops, in Coahuila, México	Robert J. Russell and Rollin H. Baker		!ns	
+19375	A senhora Rattazzi	Camilo Castelo Branco	pt	u	
+61842	The Castaway	Nelson S. Bond		+!x	
+60849	When Day is Done	Arnold Castle		+axy	
+27820	Noites de insomnia, offerecidas a quem não póde dormir. Nº 07 (de 12)	Camilo Castelo Branco	pt	h	
+73799	Fernando IV de Castilla, o, Dos muertes a un tiempo: Novela histórica del siglo XIV	Víctor África Bolangero	es	h	4
+32003	A espada de Alexandre	Camilo Castelo Branco	pt	q	
+64366	The Young Wild-Fowlers	Harry Castlemon		ac	
+28310	Scenas da Foz	Camilo Castelo Branco	pt		
+25114	Noites de insomnia, offerecidas a quem não póde dormir. Nº 04 (de 12)	Camilo Castelo Branco	pt		
+28206	Noites de insomnia, offerecidas a quem não póde dormir. Nº 11 (de 12)	Camilo Castelo Branco	pt		
+32586	O condemnado, drama em tres actos e quatro quadros;	Camilo Castelo Branco	pt	d	
+33788	Estrellas Propícias	Camilo Castelo Branco	pt		
+31346	Camillo Castello Branco	Antonio da Silva Pinto	pt	b	
+64445	Cosmic Castaway	Stanley Mullen		!x	
+18076	The Boy Trapper	Harry Castlemon		+ac	
+28128	Noites de insomnia, offerecidas a quem não póde dormir. Nº 08 (de 12)	Camilo Castelo Branco	pt		
+59950	Junior Park Ranger Program: Montezuma Castle and Tuzigoot National Monuments	United States. National Park Service		ch	
+71957	Two men on a mill: The story of the restoration of Baxter's Mill	A. Harold Castonguay		!h	
+12808	Frank on a Gun-Boat	Harry Castlemon		ahz	
+33133	Klytia: A Story of Heidelberg Castle	Adolf Hausrath		h	
+63943	Ás Mulheres Portuguêsas	Ana de Castro Osório	pt		
+60984	The Sportsman's Club Afloat	Harry Castlemon		ac	
+19442	Il fallo d'una donna onesta	Enrico Castelnuovo	it		
+34892	Castle Hohenwald: A Romance	Adolf Streckfuss		l	
+63488	Ambições: Romance	Ana de Castro Osório	pt		
+65021	A Primavera	Antonio Feliciano de Castilho	pt	o	
+71678	Prima di partire: nuovi racconti	Enrico Castelnuovo	it	y	
+28201	Noites de insomnia, offerecidas a quem não póde dormir. Nº 10 (de 12)	Camilo Castelo Branco	pt		
+20103	A princeza na berlinda	Urbano de Castro	pt	u	
+24339	Suicida	Camilo Castelo Branco	pt		
+35703	Four and Twenty Beds	Nancy Casteel Vogel		u	
+60322	The Missing Pocket-Book; Or, Tom Mason's Luck	Harry Castlemon		+ac	
+32207	A Mixture of Genius	Arnold Castle		x	
+71320	Tenda e castello	Roberto Sacchetti	it	l	
+20398	Benjamin Constant	Hippolyte Castille	fr	bh	
+33784	I misteri del castello d'Udolfo, vol. 4	Ann Ward Radcliffe	it	lw	
+59667	Racconti e bozzetti	Enrico Castelnuovo	it	y	
+27084	Noites de insomnia, offerecidas a quem não póde dormir. Nº 05 (de 12)	Camilo Castelo Branco	pt	bh	
+63401	The Happy Castaway	Robert Emmett McDowell		+!aux	
+75881	Il quaderno della zia: novella	Enrico Castelnuovo	it		
+29300	Rodney, the Partisan	Harry Castlemon		h	
+16752	Caste	William Alexander Fraser		h	
+22616	Salve, Rei!	Camilo Castelo Branco	pt	o	
+33606	The Fairy School of Castle Frank	Grant Balfour		cx	
+30030	I coniugi Varedo	Enrico Castelnuovo	it		
+28391	True To His Colors	Harry Castlemon		h	
+78160	El castigo sin venganza: Tragedia	Lope de Vega	es		
+50695	Muistelmia vuosien 1808-1809 sodasta: Kansan suusta kokoillut	Kaarle Alfred Castrén	fi	hz	
+62892	I Tre Giulj	Giovanni Battista Casti	it	ou	
+31831	Marcy, the Refugee	Harry Castlemon		ah	
+29387	Marcy the Blockade Runner	Harry Castlemon		ah	
+65649	Mathias Aleksanteri Castrén	Anna-Maria Tallgren	fi	b	
+56868	The Boy Traders; Or, The Sportsman's Club Among the Boers	Harry Castlemon		ac	
+30032	Nella lotta	Enrico Castelnuovo	it		
 lets-read/1eb43654-6087-4446-b730-3b5317523fea	Tone's Big Drop	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/1eb43654-6087-4446-b730-3b5317523fea/Tones-Big-Drop__PORTRAIT_V12024.04.03T184600+0000.pdf	https://letsread-images.hamropatro.com/rb9IlnU0As40Cz7INcGxzhzCVBc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/07c00b7b-f50e-49d8-838e-422327aba803.png
-27125	The Splash of a Drop	A. M. Worthington		s
-37939	Liquid Drops and Globules, Their Formation and Movements	Charles R. Darling		s
-14101	Dew Drops, Vol. 37, No. 10, March 8, 1914			+coy
-48849	Frank Armstrong, Drop Kicker	Matthew M. Colton		+ac
-14138	Dew Drops, Vol. 37, No. 18, May 3, 1914			+coy
-11439	The Snow-Drop	Sarah S. Mower		+o
-70636	Dropped stitches in Tennessee history	John Allison		h
-14180	Dew Drops, Vol. 37, No. 17, April 26, 1914			+coy
-14116	Dew Drops, Vol. 37, No. 07, February 15, 1914			+coy
-14147	Dew Drops, Vol. 37, No. 34, August 23, 1914			+coy
-14111	Dew Drops, Vol. 37, No. 15, April 12, 1914			+cy
-14148	Dew Drops, Vol. 37, No. 08, February 22, 1914			+cy
-14283	Dew Drops, Vol. 37, No. 16, April 19, 1914			+coy
-15494	Dew Drops, Vol. 37, No. 09, March 1, 1914			+cy
-70349	When the squadron dropped anchor	Thomson Burtis		+!ah
-65868	The Story of the Sun: New York, 1833-1918	Frank Michael O'Brien		h
-22796	Impressions of America During the Years 1833, 1834 and 1835. Volume 1 (of 2)	Tyrone Power		ht
-27484	Journal of a Visit to Constantinople and Some of the Greek Islands in the Spring and Summer of 1833	John Auldjo		t
-51105	My Memoirs, Vol. VI, 1832 to 1833	Alexandre Dumas		b
-54693	A Book for a Rainy Day; or, Recollections of the Events of the Years 1766-1833	John Thomas Smith		bh
-54466	Letters to Madame Hanska, born Countess Rzewuska, afterwards Madame Honoré de Balzac, 1833-1846	Honoré de Balzac		b
-42438	The Rise of Rail-Power in War and Conquest, 1833-1914	Edwin A. Pratt		hz
-77854	Chronicles of a pioneer school from 1792 to 1833: being the history of Miss Sarah Pierce and her Litchfield…			
-12092	The Oxford Movement; Twelve Years, 1833-1845	R. W. Church		hr
-47770	The Saturday Magazine, No. 65, July 6th, 1833			ahn
-53577	The Saturday Magazine, No. 66, July 1833			hj
-77216	Paroles d'un croyant, 1833	Félicité Robert de Lamennais	fr	
-77872	Mexico in den ereignißvollen Jahren 1832 und 1833	Carl Christian Becher	de	
-2786	Jack and Jill	Louisa May Alcott		+c
-20533	Jill the Reckless	P. G. Wodehouse		+!lu
-45289	Jack and Jill and Old Dame Gill			c
-43141	Jill: A Flower Girl	L. T. Meade		+
-15678	The House That Jill Built, after Jack's Had Proved a Failure	E. C. Gardner		ju
-65755	Jill, Vol. 1 (of 2)	E. A. Dillwyn		a
-37043	Jill's Red Bag	Amy Le Feuvre		+c
-65758	Jill, Vol. 2 (of 2)	E. A. Dillwyn		a
-37269	The Triumph of Jill	F. E. Mills Young		l
-65334	Ecclesiastical History of England, Volume 3—The Church of the Restoration [part 1]	John Stoughton		h
-62837	Ecclesiastical History of England, Volume 1—The Church of the Civil Wars	John Stoughton		h
-65014	The ecclesiastical architecture of Scotland from the earliest Christian times to the seventeenth century; vol…	David MacGibbon and Thomas Ross		hj
-67727	Ecclesiastical History of England, Volume 5—The Church of the Revolution	John Stoughton		h
-56494	Ecclesiastical Vestments: Their development and history	Robert Alexander Stewart Macalister		h
-19737	The Principles of Gothic Ecclesiastical Architecture, Elucidated by Question and Answer, 4th ed.	Matthew Holbeche Bloxam		hjw
-58614	Mediæval London, Volume 2: Ecclesiastical	Walter Besant		h
-67413	Ecclesiastical History of England, Volume 4—The Church of the Restoration [part 2]	John Stoughton		h
-39913	Expositor's Bible: The Book of Ecclesiastes	Samuel Cox		hqr
-8021	The Bible, King James version, Book 21: Ecclesiastes			hqr
-44655	A Christian Directory, Part 3: Christian Ecclesiastics	Richard Baxter		r
-64226	Ecclesiastical History of England, Volume 2—The Church of the Commonwealth	John Stoughton		h
-52391	Outlines of Ecclesiastical History	B. H. Roberts		hr
-72761	A commentary on Ecclesiastes	Thomas Pelham Dale		r
-61799	The Ecclesiastical Orders of Knighthood	James Herman Van der Veldt		h
-38274	Ecclesiastical Curiosities			hj
-39226	Irish Ecclesiastical Record, Volume 1, May 1865			h
-34733	Hymni ecclesiae	John Henry Newman		or
-46603	The Irish Ecclesiastical Record, Volume 1, October, 1864			h
-52639	Moses and Aaron: Civil and Ecclesiastical Rites, Used by the Ancient Hebrews	Thomas Goodwin		hr
-12475	Fires of Driftwood	Isabel Ecclestone Mackay		+o
-8326	The Bible, Douay-Rheims, Book 26: Ecclesiasticus			+qr
-38751	The Irish Ecclesiastical Record, Volume 1, November 1864			hr
-39098	The Irish Ecclesiastical Record, Volume 1, July 1865			hr
-4284	The Window-Gazer	Isabel Ecclestone Mackay		+l
-10438	Up the Hill and Over	Isabel Ecclestone Mackay		+
-12324	The Elizabethan Parish in its Ecclesiastical and Financial Aspects	Sedley Lynch Ware		h
-17002	History and Ecclesiastical Relations of the Churches of the Presbyterial Order at Amoy, China	John Van Nest Talmage		hr
-35465	The Irish Ecclesiastical Record, Volume 1, February, 1865			h
-8248	The World English Bible (WEB): Ecclesiastes			+qr
-35893	The Irish Ecclesiastical Record, Volume 1, January 1865			h
-36889	The Irish Ecclesiastical Record, Volume 1, April 1865			h
-33708	The Irish Ecclesiastical Record, Volume 1, August 1865			h
-8323	The Bible, Douay-Rheims, Book 23: Ecclesiastes			+qr
-65871	The Rejuvenation of Miss Semaphore: A Farcical Novel	Charlotte O'Conor Eccles		u
-70679	The Irish ecclesiastical record, Volume 1, September 1865			hr
-33436	The Irish Ecclesiastical Record, Volume 1, December 1864			h
-15582	Chartvlarivm Ecclesiae Sancti Petri de Bvrgo Valentiae Ordinis Sancti Avgvstini	Ulysse Chevalier	la	h
-36883	The Irish Ecclesiastical Record, Volume 1, March 1865			h
-31749	The Irish ecclesiastical record. Volume 1, Index			hr
-37044	The Irish Ecclesiastical Record, Volume 1, June 1865			hr
-42338	Klingsors letzter Sommer	Hermann Hesse	de	!
-31199	Die Letzten	Rainer Maria Rilke	de	+
-51517	Der letzte Hansbur: Ein Bauernroman aus der Lüneburger Heide	Hermann Löns	de	+
-40218	Die letzte Freude	Emmy Ball-Hennings	de	+o
-78808	Über die letzten Dinge	Otto Weininger	de	
-32989	Zu Guter Letzt	Wilhelm Busch	de	+o
-64245	Die letzten zwanzig Jahre deutscher Litteraturgeschichte 1880–1900	Emil Thomas	de	h
-55578	Der letzte Sommer: Eine Erzählung in Briefen	Ricarda Huch	de	
-5801	Huttens letzte Tage	Conrad Ferdinand Meyer	de	+dh
-71681	Kapitänleutnant v. Möllers letzte Fahrt	K. E. Selow-Serman	de	ahz
-9066	Der letzte Zentaur	Paul Heyse	de	fvx
-25753	Radio Boys Loyalty; Or, Bill Brown Listens In	Wayne Whipple and S. F. Aaron		+ac
-47674	Shameless Wayne: A Romance of the last Feud of Wayne and Ratcliffe	Halliwell Sutcliffe		+hl
-55762	Outpost in the Wilderness: Fort Wayne, 1706-1828	Charles R. Poinsatte		h
-45174	Dorothy Dixon Wins Her Wings	Dorothy Wayne		+acl
-44782	Dorothy Dixon and the Mystery Plane	Dorothy Wayne		+ae
-44670	Dorothy Dixon and the Double Cousin	Dorothy Wayne		+e
-54916	A Prince to Order	Charles Stokes Wayne		ae
-11861	Radio Boys Cronies; Or, Bill Brown's Radio	Wayne Whipple and S. F. Aaron		c
-43149	Waynflete	Christabel R. Coleridge		h
-45417	Dorothy Dixon Solves the Conway Case	Dorothy Wayne		+ae
-52760	Campaign for Petersburg	Richard Wayne Lykes		hz
-65890	The Death of Captain Wells	Allan H. Dougall and Public Library of Fort Wayne and Allen County		hz
-65856	Cincinnati's "Old Cunny": A Notorious Purveyor of Human Flesh	Linden F. Edwards and Public Library of Fort Wayne and Allen County		!bh
-64870	St. Clair's Defeat	Public Library of Fort Wayne and Allen County		hz
-64756	General Harmar's Campaign	Public Library of Fort Wayne and Allen County		hz
-64871	Gene Stratton Porter, Best-Seller	Public Library of Fort Wayne and Allen County		b
-64730	Crawford's Defeat: A Tale of the Frontier in 1812	Public Library of Fort Wayne and Allen County		hu
-64762	Some Historic Trees	Public Library of Fort Wayne and Allen County		fhn
-70862	Earle Wayne's nobility	Georgie Sheldon		l
-65372	The Allen County War Memorial Coliseum	Otto H. Adams and Public Library of Fort Wayne and Allen County		!hj
-64829	Scott's Wabash Expedition, 1791	Public Library of Fort Wayne and Allen County		hz
-64828	The French and British at Three Rivers	Public Library of Fort Wayne and Allen County		h
-65371	Old Fort Chartres on the Mississippi River	John T. Faris and Public Library of Fort Wayne and Allen County		hz
-65646	General Anthony Wayne's Expedition into the Indian Country	Public Library of Fort Wayne and Allen County		hz
-65940	Colonel Sion S. Bass, 1827-1862	Public Library of Fort Wayne and Allen County		bhz
-65941	George Croghan	Public Library of Fort Wayne and Allen County		bhz
-58588	Petersburg National Military Park, Virginia	Richard Wayne Lykes		hz
-65943	A Soldier's Life on the Western Frontier in 1813	Public Library of Fort Wayne and Allen County		hz
-65397	Anthony Wayne, 1745-1796	Randolph C. Downes and Public Library of Fort Wayne and Allen County		!bhz
-64763	The Irish War	David Burr and Public Library of Fort Wayne and Allen County		h
-65499	Diary of Captain John Cooke, 1794	John Cooke and Public Library of Fort Wayne and Allen County		bhz
-36077	De Nederlandsche Geslachtsnamen in Oorsprong, Geschiedenis en Beteekenis	Johan Winkler	nl	h
-37719	La vita in Palermo cento e più anni fa, Volume 1	Giuseppe Pitrè	it	h
-37720	La vita in Palermo cento e più anni fa, Volume 2	Giuseppe Pitrè	it	h
-42649	Avvenimenti faceti: Raccolti da un Anonimo Siciliano del secolo XVIII	Giuseppe Pitrè	it	fuv
-43630	Pagan Origin of Partialist Doctrines	John Claudius Pitrat		hr
-26091	Les enfants des Tuileries	Olga de Pitray	fr	c
-15823	Voyages abracadabrants du gros Philéas	Olga de Pitray	fr	u
-73756	O. Henry memorial award prize stories of 1923			+y
-76802	O. Henry Memorial Award prize stories of 1927			y
-11512	O. Henry Memorial Award Prize Stories of 1921			+!y
-11721	O. Henry Memorial Award Prize Stories of 1920			+y
-12094	O. Henry Memorial Award Prize Stories of 1919			+y
-30028	The Award of Justice; Or, Told in the Rockies: A Pen Picture of the West	A. Maynard Barbour		a
-25773	On the portraits of English authors on gardening: with biographical notices of them	Samuel Felton		bhn
-47090	A Treatise on Hat-Making and Felting	John Thomson		hs
-7372	Septimius Felton, or, the Elixir of Life	Nathaniel Hawthorne		
-7497	Further Adventures of Quincy Adams Sawyer and Mason Corner Folks	Charles Felton Pidgin		+
-16414	Quincy Adams Sawyer and Mason's Corner Folks	Charles Felton Pidgin		lu
-68647	Samuel Reynolds House of Siam, pioneer medical missionary, 1847-1876	George Haws Feltus		bh
-75946	Feltalálók, felfedezők, nagy emberek	Wilhelm Ostwald	hu	bqs
-67412	The Corsican Lovers	Charles Felton Pidgin		+h
-67760	The Memoirs of a Swine in the Land of Kultur; or, How it Felt to be a Prisoner of War	Benjamin Muse		!bhz
-61676	American life: a narrative of two years' city and country residence in the United States	Mrs. Felton		t
-35714	How She Felt in Her First Corset, and Other Poems	Matthew W. Alderson		+o
-73953	The diary of a Russian lady: reminiscences of Barbara Doukhovskoy (née princesse Galitzine)	Varvara Dukhovskaia		b
-75843	Herrana ja heittiönä: Pommarin ja värvärin muistelmia sotavuosilta	Sulo-Weikko Pekkola	fi	bhz
-54228	El buey suelto... Cuadros edificantes de la vida de un solterón	José María de Pereda	es	
-35790	A Fantasy of Far Japan; Or, Summer Dream Dialogues	Kencho Suematsu		hq
-48365	Öfversigt af Nordiska Mytologien	Daniel Anton Sundén	sv	fv
-53438	Kreikkalaisten ja Roomalaisten Mytologiia, eli Jumalaistarut ja Sankarisadut	Kaarlo Koskimies	fi	fv
-18066	Columbus: De ontdekker van Amerika	John S. C. Abbott	nl	abh
-66297	Antony van Leeuwenhoek, de ontdekker der infusorien, 1675-1875	P. J. Haaxman	nl	bs
-29627	Vóór vier Eeuwen: Een Volksboek over de Ontdekking van Amerika	Pieter Louwerse	nl	h
-75633	Novellenbuch, 2. Band: Dorfgeschichten	Ernst Wichert and others	de	+y
-57620	Wichita	Fred Harvey		h
-60382	Nella nebbia	Bruno Sperani	it	
-35436	Mr. Claghorn's Daughter	Hilary Trent		
+27125	The Splash of a Drop	A. M. Worthington		s	
+37939	Liquid Drops and Globules, Their Formation and Movements	Charles R. Darling		s	3
+14101	Dew Drops, Vol. 37, No. 10, March 8, 1914			+coy	
+48849	Frank Armstrong, Drop Kicker	Matthew M. Colton		+ac	
+14138	Dew Drops, Vol. 37, No. 18, May 3, 1914			+coy	
+11439	The Snow-Drop	Sarah S. Mower		+o	
+70636	Dropped stitches in Tennessee history	John Allison		h	2
+14180	Dew Drops, Vol. 37, No. 17, April 26, 1914			+coy	
+14116	Dew Drops, Vol. 37, No. 07, February 15, 1914			+coy	
+14147	Dew Drops, Vol. 37, No. 34, August 23, 1914			+coy	
+14111	Dew Drops, Vol. 37, No. 15, April 12, 1914			+cy	
+14148	Dew Drops, Vol. 37, No. 08, February 22, 1914			+cy	
+14283	Dew Drops, Vol. 37, No. 16, April 19, 1914			+coy	
+15494	Dew Drops, Vol. 37, No. 09, March 1, 1914			+cy	
+70349	When the squadron dropped anchor	Thomson Burtis		+!ah	
+65868	The Story of the Sun: New York, 1833-1918	Frank Michael O'Brien		h	11
+22796	Impressions of America During the Years 1833, 1834 and 1835. Volume 1 (of 2)	Tyrone Power		ht	
+27484	Journal of a Visit to Constantinople and Some of the Greek Islands in the Spring and Summer of 1833	John Auldjo		t	
+51105	My Memoirs, Vol. VI, 1832 to 1833	Alexandre Dumas		b	
+54693	A Book for a Rainy Day; or, Recollections of the Events of the Years 1766-1833	John Thomas Smith		bh	4
+54466	Letters to Madame Hanska, born Countess Rzewuska, afterwards Madame Honoré de Balzac, 1833-1846	Honoré de Balzac		b	
+42438	The Rise of Rail-Power in War and Conquest, 1833-1914	Edwin A. Pratt		hz	
+77854	Chronicles of a pioneer school from 1792 to 1833: being the history of Miss Sarah Pierce and her Litchfield…				10
+12092	The Oxford Movement; Twelve Years, 1833-1845	R. W. Church		hr	
+47770	The Saturday Magazine, No. 65, July 6th, 1833			ahn	
+53577	The Saturday Magazine, No. 66, July 1833			hj	
+77216	Paroles d'un croyant, 1833	Félicité Robert de Lamennais	fr		
+77872	Mexico in den ereignißvollen Jahren 1832 und 1833	Carl Christian Becher	de		
+2786	Jack and Jill	Louisa May Alcott		+c	
+20533	Jill the Reckless	P. G. Wodehouse		+!lu	
+45289	Jack and Jill and Old Dame Gill			c	15
+43141	Jill: A Flower Girl	L. T. Meade		+	
+15678	The House That Jill Built, after Jack's Had Proved a Failure	E. C. Gardner		ju	3
+65755	Jill, Vol. 1 (of 2)	E. A. Dillwyn		a	
+37043	Jill's Red Bag	Amy Le Feuvre		+c	2
+65758	Jill, Vol. 2 (of 2)	E. A. Dillwyn		a	
+37269	The Triumph of Jill	F. E. Mills Young		l	
+65334	Ecclesiastical History of England, Volume 3—The Church of the Restoration [part 1]	John Stoughton		h	
+62837	Ecclesiastical History of England, Volume 1—The Church of the Civil Wars	John Stoughton		h	2
+65014	The ecclesiastical architecture of Scotland from the earliest Christian times to the seventeenth century; vol…	David MacGibbon and Thomas Ross		hj	
+67727	Ecclesiastical History of England, Volume 5—The Church of the Revolution	John Stoughton		h	
+56494	Ecclesiastical Vestments: Their development and history	Robert Alexander Stewart Macalister		h	2
+19737	The Principles of Gothic Ecclesiastical Architecture, Elucidated by Question and Answer, 4th ed.	Matthew Holbeche Bloxam		hjw	9
+58614	Mediæval London, Volume 2: Ecclesiastical	Walter Besant		h	9
+67413	Ecclesiastical History of England, Volume 4—The Church of the Restoration [part 2]	John Stoughton		h	
+39913	Expositor's Bible: The Book of Ecclesiastes	Samuel Cox		hqr	
+8021	The Bible, King James version, Book 21: Ecclesiastes			hqr	
+44655	A Christian Directory, Part 3: Christian Ecclesiastics	Richard Baxter		r	
+64226	Ecclesiastical History of England, Volume 2—The Church of the Commonwealth	John Stoughton		h	
+52391	Outlines of Ecclesiastical History	B. H. Roberts		hr	
+72761	A commentary on Ecclesiastes	Thomas Pelham Dale		r	
+61799	The Ecclesiastical Orders of Knighthood	James Herman Van der Veldt		h	
+38274	Ecclesiastical Curiosities			hj	2
+39226	Irish Ecclesiastical Record, Volume 1, May 1865			h	
+34733	Hymni ecclesiae	John Henry Newman		or	
+46603	The Irish Ecclesiastical Record, Volume 1, October, 1864			h	
+52639	Moses and Aaron: Civil and Ecclesiastical Rites, Used by the Ancient Hebrews	Thomas Goodwin		hr	
+12475	Fires of Driftwood	Isabel Ecclestone Mackay		+o	
+8326	The Bible, Douay-Rheims, Book 26: Ecclesiasticus			+qr	
+38751	The Irish Ecclesiastical Record, Volume 1, November 1864			hr	
+39098	The Irish Ecclesiastical Record, Volume 1, July 1865			hr	
+4284	The Window-Gazer	Isabel Ecclestone Mackay		+l	
+10438	Up the Hill and Over	Isabel Ecclestone Mackay		+	
+12324	The Elizabethan Parish in its Ecclesiastical and Financial Aspects	Sedley Lynch Ware		h	
+17002	History and Ecclesiastical Relations of the Churches of the Presbyterial Order at Amoy, China	John Van Nest Talmage		hr	
+35465	The Irish Ecclesiastical Record, Volume 1, February, 1865			h	
+8248	The World English Bible (WEB): Ecclesiastes			+qr	
+35893	The Irish Ecclesiastical Record, Volume 1, January 1865			h	
+36889	The Irish Ecclesiastical Record, Volume 1, April 1865			h	
+33708	The Irish Ecclesiastical Record, Volume 1, August 1865			h	
+8323	The Bible, Douay-Rheims, Book 23: Ecclesiastes			+qr	
+65871	The Rejuvenation of Miss Semaphore: A Farcical Novel	Charlotte O'Conor Eccles		u	
+70679	The Irish ecclesiastical record, Volume 1, September 1865			hr	
+33436	The Irish Ecclesiastical Record, Volume 1, December 1864			h	
+15582	Chartvlarivm Ecclesiae Sancti Petri de Bvrgo Valentiae Ordinis Sancti Avgvstini	Ulysse Chevalier	la	h	
+36883	The Irish Ecclesiastical Record, Volume 1, March 1865			h	
+31749	The Irish ecclesiastical record. Volume 1, Index			hr	
+37044	The Irish Ecclesiastical Record, Volume 1, June 1865			hr	
+42338	Klingsors letzter Sommer	Hermann Hesse	de	!	
+31199	Die Letzten	Rainer Maria Rilke	de	+	
+51517	Der letzte Hansbur: Ein Bauernroman aus der Lüneburger Heide	Hermann Löns	de	+	
+40218	Die letzte Freude	Emmy Ball-Hennings	de	+o	
+78808	Über die letzten Dinge	Otto Weininger	de		
+32989	Zu Guter Letzt	Wilhelm Busch	de	+o	
+64245	Die letzten zwanzig Jahre deutscher Litteraturgeschichte 1880–1900	Emil Thomas	de	h	
+55578	Der letzte Sommer: Eine Erzählung in Briefen	Ricarda Huch	de		
+5801	Huttens letzte Tage	Conrad Ferdinand Meyer	de	+dh	
+71681	Kapitänleutnant v. Möllers letzte Fahrt	K. E. Selow-Serman	de	ahz	
+9066	Der letzte Zentaur	Paul Heyse	de	fvx	
+25753	Radio Boys Loyalty; Or, Bill Brown Listens In	Wayne Whipple and S. F. Aaron		+ac	
+47674	Shameless Wayne: A Romance of the last Feud of Wayne and Ratcliffe	Halliwell Sutcliffe		+hl	
+55762	Outpost in the Wilderness: Fort Wayne, 1706-1828	Charles R. Poinsatte		h	
+45174	Dorothy Dixon Wins Her Wings	Dorothy Wayne		+acl	
+44782	Dorothy Dixon and the Mystery Plane	Dorothy Wayne		+ae	
+44670	Dorothy Dixon and the Double Cousin	Dorothy Wayne		+e	
+54916	A Prince to Order	Charles Stokes Wayne		ae	
+11861	Radio Boys Cronies; Or, Bill Brown's Radio	Wayne Whipple and S. F. Aaron		c	
+43149	Waynflete	Christabel R. Coleridge		h	
+45417	Dorothy Dixon Solves the Conway Case	Dorothy Wayne		+ae	
+52760	Campaign for Petersburg	Richard Wayne Lykes		hz	7
+65890	The Death of Captain Wells	Allan H. Dougall and Public Library of Fort Wayne and Allen County		hz	
+65856	Cincinnati's "Old Cunny": A Notorious Purveyor of Human Flesh	Linden F. Edwards and Public Library of Fort Wayne and Allen County		!bh	
+64870	St. Clair's Defeat	Public Library of Fort Wayne and Allen County		hz	
+64756	General Harmar's Campaign	Public Library of Fort Wayne and Allen County		hz	
+64871	Gene Stratton Porter, Best-Seller	Public Library of Fort Wayne and Allen County		b	
+64730	Crawford's Defeat: A Tale of the Frontier in 1812	Public Library of Fort Wayne and Allen County		hu	
+64762	Some Historic Trees	Public Library of Fort Wayne and Allen County		fhn	
+70862	Earle Wayne's nobility	Georgie Sheldon		l	
+65372	The Allen County War Memorial Coliseum	Otto H. Adams and Public Library of Fort Wayne and Allen County		!hj	
+64829	Scott's Wabash Expedition, 1791	Public Library of Fort Wayne and Allen County		hz	
+64828	The French and British at Three Rivers	Public Library of Fort Wayne and Allen County		h	
+65371	Old Fort Chartres on the Mississippi River	John T. Faris and Public Library of Fort Wayne and Allen County		hz	
+65646	General Anthony Wayne's Expedition into the Indian Country	Public Library of Fort Wayne and Allen County		hz	
+65940	Colonel Sion S. Bass, 1827-1862	Public Library of Fort Wayne and Allen County		bhz	
+65941	George Croghan	Public Library of Fort Wayne and Allen County		bhz	
+58588	Petersburg National Military Park, Virginia	Richard Wayne Lykes		hz	5
+65943	A Soldier's Life on the Western Frontier in 1813	Public Library of Fort Wayne and Allen County		hz	
+65397	Anthony Wayne, 1745-1796	Randolph C. Downes and Public Library of Fort Wayne and Allen County		!bhz	
+64763	The Irish War	David Burr and Public Library of Fort Wayne and Allen County		h	
+65499	Diary of Captain John Cooke, 1794	John Cooke and Public Library of Fort Wayne and Allen County		bhz	
+36077	De Nederlandsche Geslachtsnamen in Oorsprong, Geschiedenis en Beteekenis	Johan Winkler	nl	h	
+37719	La vita in Palermo cento e più anni fa, Volume 1	Giuseppe Pitrè	it	h	
+37720	La vita in Palermo cento e più anni fa, Volume 2	Giuseppe Pitrè	it	h	
+42649	Avvenimenti faceti: Raccolti da un Anonimo Siciliano del secolo XVIII	Giuseppe Pitrè	it	fuv	
+43630	Pagan Origin of Partialist Doctrines	John Claudius Pitrat		hr	
+26091	Les enfants des Tuileries	Olga de Pitray	fr	c	2
+15823	Voyages abracadabrants du gros Philéas	Olga de Pitray	fr	u	3
+73756	O. Henry memorial award prize stories of 1923			+y	
+76802	O. Henry Memorial Award prize stories of 1927			y	
+11512	O. Henry Memorial Award Prize Stories of 1921			+!y	
+11721	O. Henry Memorial Award Prize Stories of 1920			+y	
+12094	O. Henry Memorial Award Prize Stories of 1919			+y	
+30028	The Award of Justice; Or, Told in the Rockies: A Pen Picture of the West	A. Maynard Barbour		a	
+25773	On the portraits of English authors on gardening: with biographical notices of them	Samuel Felton		bhn	
+47090	A Treatise on Hat-Making and Felting	John Thomson		hs	
+7372	Septimius Felton, or, the Elixir of Life	Nathaniel Hawthorne			
+7497	Further Adventures of Quincy Adams Sawyer and Mason Corner Folks	Charles Felton Pidgin		+	
+16414	Quincy Adams Sawyer and Mason's Corner Folks	Charles Felton Pidgin		lu	5
+68647	Samuel Reynolds House of Siam, pioneer medical missionary, 1847-1876	George Haws Feltus		bh	
+75946	Feltalálók, felfedezők, nagy emberek	Wilhelm Ostwald	hu	bqs	
+67412	The Corsican Lovers	Charles Felton Pidgin		+h	
+67760	The Memoirs of a Swine in the Land of Kultur; or, How it Felt to be a Prisoner of War	Benjamin Muse		!bhz	
+61676	American life: a narrative of two years' city and country residence in the United States	Mrs. Felton		t	
+35714	How She Felt in Her First Corset, and Other Poems	Matthew W. Alderson		+o	
+73953	The diary of a Russian lady: reminiscences of Barbara Doukhovskoy (née princesse Galitzine)	Varvara Dukhovskaia		b	
+75843	Herrana ja heittiönä: Pommarin ja värvärin muistelmia sotavuosilta	Sulo-Weikko Pekkola	fi	bhz	
+54228	El buey suelto... Cuadros edificantes de la vida de un solterón	José María de Pereda	es		
+35790	A Fantasy of Far Japan; Or, Summer Dream Dialogues	Kencho Suematsu		hq	
+48365	Öfversigt af Nordiska Mytologien	Daniel Anton Sundén	sv	fv	
+53438	Kreikkalaisten ja Roomalaisten Mytologiia, eli Jumalaistarut ja Sankarisadut	Kaarlo Koskimies	fi	fv	
+18066	Columbus: De ontdekker van Amerika	John S. C. Abbott	nl	abh	
+66297	Antony van Leeuwenhoek, de ontdekker der infusorien, 1675-1875	P. J. Haaxman	nl	bs	
+29627	Vóór vier Eeuwen: Een Volksboek over de Ontdekking van Amerika	Pieter Louwerse	nl	h	3
+75633	Novellenbuch, 2. Band: Dorfgeschichten	Ernst Wichert and others	de	+y	
+57620	Wichita	Fred Harvey		h	5
+60382	Nella nebbia	Bruno Sperani	it		
+35436	Mr. Claghorn's Daughter	Hilary Trent			

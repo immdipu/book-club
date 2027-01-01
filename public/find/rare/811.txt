@@ -1,55 +1,55 @@
-20590	Letters & Lettering: A Treatise with 200 Examples	Frank Chouteau Brown		j
-1921	The Chouans	Honoré de Balzac		h
-50485	Petit histoire des grandes rois de Angleterre	Ephrem Chouinard	fr	hu
-37669	In the Arctic Seas	Francis Leopold M'Clintock		aht
-2233	A Damsel in Distress	P. G. Wodehouse		+!lu
-20718	The Damsel and the Sage: A Woman's Whimsies	Elinor Glyn		+q
-28774	Finnish Arts; Or, Sir Thor and Damsel Thure, a Ballad			+fov
-68721	Earth dams, a study	Burr Bassell		s
-4496	The Gentleman of Fifty and The Damsel of Nineteen (An early uncompleted fragment)	George Meredith		+lu
-39035	Nederlandsch handboek voor roeisport	Pieter Helbert Damsté and Frans Eduard Pels Rijcken	nl	
-43786	A Gentleman-at-Arms: Being Passages in the Life of Sir Christopher Rudd, Knight	Herbert Strang		ah
-56056	The Young Circus Rider; or, the Mystery of Robert Rudd			+ac
-2011	Rudder Grange	Frank R. Stockton		+u
-3677	On Our Selection	Steele Rudd		+u
-11671	The Rudder Grangers Abroad and Other Stories	Frank R. Stockton		uy
-34448	Rick and Ruddy: The Story of a Boy and His Dog	Howard Roger Garis		+!ac
-78216	The Dashwoods: a sequel to "On an Australian farm"	Steele Rudd		
-62093	Rick and Ruddy Out West	Howard Roger Garis		+!ac
-25235	A Dialogue Between Dean Swift and Tho. Prior, Esq.			d
-37047	The history of the life and adventures of Mr. Duncan Campbell: a gentleman, who, tho' deaf and dumb, writes…			a
-41916	Nestleton Magna: A Story of Yorkshire Methodism	J. Jackson Wray		h
-16959	'Way Down East	Joseph Rhode Grismer and Lottie Blair Parker		l
-54424	Lotta Schmidt, and Other Stories	Anthony Trollope		y
-43022	La lotta politica in Italia, Volume 1 (of 3)	Alfredo Oriani	it	h
-17970	The Olden Time Series, Vol. 1: Curiosities of the Old Lottery	Henry M. Brooks		h
-43024	La lotta politica in Italia, Volume 3 (of 3)	Alfredo Oriani	it	h
-43023	La lotta politica in Italia, Volume 2 (of 3)	Alfredo Oriani	it	h
-77478	A history of English lotteries: now for the first time written	John Ashton		
-40491	The Red Lottery Ticket	Fortuné Du Boisgobey		+
-75129	Lotte civili	Edmondo De Amicis	it	
-71295	Le lotte di classe in Francia dal 1848 al 1850	Karl Marx	it	h
-30032	Nella lotta	Enrico Castelnuovo	it	
-76058	Aspasia: A romance of art and love in ancient Hellas	Robert Hamerling		hl
-31643	Asparagus, its culture for home use and for market	F. M. Hexamer		n
-45713	Aspazio: Tragedio en Kvin Aktoj	Aleksander Świętochowski	eo	dh
-64986	Aspasia	Robert Hamerling	nl	h
-58143	Suomen kultainen kirja I	Sigurd Wettenhovi-Aspa	fi	h
-43040	Consumers and Wage-Earners: The Ethics of Buying Cheap	J. Elliot Ross		iq
-29915	About sugar buying for jobbers: how you can lessen business risks by trading in refined sugar futures	B. W. Dyer		i
-23030	Buying a Horse	William Dean Howells		u
-51516	L'Académie des sciences et les académiciens de 1666 à 1793	Joseph Bertrand	fr	hms
-14541	Séance De L'académie Française Du 2 Mai 1901	M. Berthelot and Jules Lemaître	fr	bh
-1193	The Coxon Fund	Henry James		
-49640	The Mentor: Photography, Vol. 6, Num. 12, Serial No. 160, August 1, 1918	Paul Anderson		j
-68338	Nick Carter Stories No. 160, October 2, 1915: The Yellow Label; or, Nick Carter and the Society Looters.	Nicholas Carter		+e
-76785	Cro-knitting: The new art of worsted work : also crocheted lattice work	Bernhard Ulmann Company		
-66814	Éjfél: Magyar irók misztikus novellái		hu	y
-30467	Thet Oera Linda Bok, Naar een Handschrift uit de Dertiende Eeuw		fy	fhv
-11375	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 278, Supplementary Number (1828)			hj
-68563	Nappy has a new friend	Inez Hogan		+!ac
-69793	Caught napping			ru
-15598	Advis de la deffaicte des Anglois et autres heretiques	M. Sainct Maixant	fr	hz
-67965	Aniwee; or, the Warrior Queen	Florence Dixie		ah
-42470	Kuun tarinoita	Julius Krohn	fi	fvy
-13565	Jaakko Juteini ja hänen kirjallinen toimintansa	Kuuno A. TalviOja	fi	bh
+20590	Letters & Lettering: A Treatise with 200 Examples	Frank Chouteau Brown		j	10
+1921	The Chouans	Honoré de Balzac		h	
+50485	Petit histoire des grandes rois de Angleterre	Ephrem Chouinard	fr	hu	
+37669	In the Arctic Seas	Francis Leopold M'Clintock		aht	
+2233	A Damsel in Distress	P. G. Wodehouse		+!lu	
+20718	The Damsel and the Sage: A Woman's Whimsies	Elinor Glyn		+q	
+28774	Finnish Arts; Or, Sir Thor and Damsel Thure, a Ballad			+fov	
+68721	Earth dams, a study	Burr Bassell		s	3
+4496	The Gentleman of Fifty and The Damsel of Nineteen (An early uncompleted fragment)	George Meredith		+lu	
+39035	Nederlandsch handboek voor roeisport	Pieter Helbert Damsté and Frans Eduard Pels Rijcken	nl		
+43786	A Gentleman-at-Arms: Being Passages in the Life of Sir Christopher Rudd, Knight	Herbert Strang		ah	6
+56056	The Young Circus Rider; or, the Mystery of Robert Rudd			+ac	
+2011	Rudder Grange	Frank R. Stockton		+u	
+3677	On Our Selection	Steele Rudd		+u	
+11671	The Rudder Grangers Abroad and Other Stories	Frank R. Stockton		uy	
+34448	Rick and Ruddy: The Story of a Boy and His Dog	Howard Roger Garis		+!ac	
+78216	The Dashwoods: a sequel to "On an Australian farm"	Steele Rudd			6
+62093	Rick and Ruddy Out West	Howard Roger Garis		+!ac	
+25235	A Dialogue Between Dean Swift and Tho. Prior, Esq.			d	
+37047	The history of the life and adventures of Mr. Duncan Campbell: a gentleman, who, tho' deaf and dumb, writes…			a	
+41916	Nestleton Magna: A Story of Yorkshire Methodism	J. Jackson Wray		h	
+16959	'Way Down East	Joseph Rhode Grismer and Lottie Blair Parker		l	
+54424	Lotta Schmidt, and Other Stories	Anthony Trollope		y	
+43022	La lotta politica in Italia, Volume 1 (of 3)	Alfredo Oriani	it	h	
+17970	The Olden Time Series, Vol. 1: Curiosities of the Old Lottery	Henry M. Brooks		h	3
+43024	La lotta politica in Italia, Volume 3 (of 3)	Alfredo Oriani	it	h	
+43023	La lotta politica in Italia, Volume 2 (of 3)	Alfredo Oriani	it	h	
+77478	A history of English lotteries: now for the first time written	John Ashton			9
+40491	The Red Lottery Ticket	Fortuné Du Boisgobey		+	
+75129	Lotte civili	Edmondo De Amicis	it		
+71295	Le lotte di classe in Francia dal 1848 al 1850	Karl Marx	it	h	
+30032	Nella lotta	Enrico Castelnuovo	it		
+76058	Aspasia: A romance of art and love in ancient Hellas	Robert Hamerling		hl	
+31643	Asparagus, its culture for home use and for market	F. M. Hexamer		n	4
+45713	Aspazio: Tragedio en Kvin Aktoj	Aleksander Świętochowski	eo	dh	
+64986	Aspasia	Robert Hamerling	nl	h	2
+58143	Suomen kultainen kirja I	Sigurd Wettenhovi-Aspa	fi	h	
+43040	Consumers and Wage-Earners: The Ethics of Buying Cheap	J. Elliot Ross		iq	
+29915	About sugar buying for jobbers: how you can lessen business risks by trading in refined sugar futures	B. W. Dyer		i	
+23030	Buying a Horse	William Dean Howells		u	
+51516	L'Académie des sciences et les académiciens de 1666 à 1793	Joseph Bertrand	fr	hms	
+14541	Séance De L'académie Française Du 2 Mai 1901	M. Berthelot and Jules Lemaître	fr	bh	
+1193	The Coxon Fund	Henry James			
+49640	The Mentor: Photography, Vol. 6, Num. 12, Serial No. 160, August 1, 1918	Paul Anderson		j	
+68338	Nick Carter Stories No. 160, October 2, 1915: The Yellow Label; or, Nick Carter and the Society Looters.	Nicholas Carter		+e	
+76785	Cro-knitting: The new art of worsted work : also crocheted lattice work	Bernhard Ulmann Company			6
+66814	Éjfél: Magyar irók misztikus novellái		hu	y	5
+30467	Thet Oera Linda Bok, Naar een Handschrift uit de Dertiende Eeuw		fy	fhv	
+11375	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 278, Supplementary Number (1828)			hj	
+68563	Nappy has a new friend	Inez Hogan		+!ac	
+69793	Caught napping			ru	
+15598	Advis de la deffaicte des Anglois et autres heretiques	M. Sainct Maixant	fr	hz	
+67965	Aniwee; or, the Warrior Queen	Florence Dixie		ah	9
+42470	Kuun tarinoita	Julius Krohn	fi	fvy	
+13565	Jaakko Juteini ja hänen kirjallinen toimintansa	Kuuno A. TalviOja	fi	bh	

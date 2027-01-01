@@ -1,722 +1,722 @@
 lets-read/1856ebf0-8f68-4828-b573-b41a3b1dca66	Papa's Farm	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/1856ebf0-8f68-4828-b573-b41a3b1dca66/Papas-Farm_eng_PORTRAIT_V12025.12.29T152532+0000.pdf	https://letsread-images.hamropatro.com/dfpc1NwCTrzA8TbkHrIHhgqxzXk=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/311ad0f3-df73-46a1-8a69-25d4678068be.jpg
 lets-read/dc5f960d-3f80-4dfc-bfd3-6b3c5b5af97c	Papa's Jawada Cake	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/dc5f960d-3f80-4dfc-bfd3-6b3c5b5af97c/Apakah-Kamu-Suka_eng_PORTRAIT_V12025.12.29T151742+0000.pdf	https://letsread-images.hamropatro.com/E8HT97bAxBLbWo-vu5oW7L5nHtI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/e4f3abaf-32cc-4100-8446-77215322c2f2.png
 lets-read/6755ed4d-d859-4c07-97ad-ffc1f352a58e	Papa and the Snake	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6755ed4d-d859-4c07-97ad-ffc1f352a58e/Papa-and-the-Snake_eng_PORTRAIT_V12024.04.04T022103+0000.pdf	https://letsread-images.hamropatro.com/cft-SETjq0pQxHdCYWx3KQIAq78=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/c5f5a7f1-f54a-4864-963f-8e4dfbf39152.png
-61779	Crises in the History of the Papacy	Joseph McCabe		h
-55628	Dealings with the Inquisition; Or, Papal Rome, Her Priests, and Her Jesuits	Giacinto Achilli		bh
-75707	Fountains of Papal Rome	Fanny Davenport Rogers MacVeagh		hj
-61419	The Empire and the Papacy, 918-1273	T. F. Tout		h
-36205	Η Φόνισσα	Alexandros Papadiamantes	el	
-48648	Doctor Papa	Sophie May		+cu
-17838	L'aeroplano del papa: Romanzo profetico in versi liberi	F. T. Marinetti	it	o
-16242	The Purpose of the Papacy	John S. Vaughan		hr
-69737	Papa's own girl: A novel	Marie Stevens Howland		
-35910	Jovinian: A Story of the Early Days of Papal Rome	William Henry Giles Kingston		h
-42070	Πρωτοχρονιάτικα διηγήματα	Alexandros Papadiamantes	el	y
-52759	An Essay on Papal Infallibility	John Sinclair		hqr
-39600	Ελληνική Εποποιία, Ο Εωσφόρος: [Ιωάννης Τσιμισκής]	Ch. Papantoniou	el	+h
-30164	Le monete di Venezia descritte ed illustrate da Nicolò Papadopoli Aldobrandini, v. 1	Nicolò Papadopoli Aldobrandini	it	h
-31653	Πασχαλινές ιστορίες	Alexandros Papadiamantes	el	y
-70469	Papa Bouchard	Molly Elliot Seawell		
-67843	El papa del mar	Vicente Blasco Ibáñez	es	
-75860	Papà Eccellenza: dramma in tre atti	Gerolamo Rovetta	it	d
-33395	Η νοσταλγός	Alexandros Papadiamantes	el	
-4601	Papa Hamlet	Bjarne P. Holmsen	de	+d
-77157	Roman Catholic opposition to Papal Infallibility	W. J. Sparrow-Simpson		
-36845	Χριστουγεννιάτικα διηγήματα	Alexandros Papadiamantes	el	y
-34723	Η Γυφτοπούλα	Alexandros Papadiamantes	el	
-35978	Ο Πεντάρφανος	Alexandros Papadiamantes	el	+
-33354	Η χολεριασμένη: Τα μετά θάνατον	Alexandros Papadiamantes	el	y
-35114	Πεζοί Ρυθμοί	Zacharias L. Papantoniou	el	o
-32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c
+61779	Crises in the History of the Papacy	Joseph McCabe		h	
+55628	Dealings with the Inquisition; Or, Papal Rome, Her Priests, and Her Jesuits	Giacinto Achilli		bh	
+75707	Fountains of Papal Rome	Fanny Davenport Rogers MacVeagh		hj	11
+61419	The Empire and the Papacy, 918-1273	T. F. Tout		h	3
+36205	Η Φόνισσα	Alexandros Papadiamantes	el		
+48648	Doctor Papa	Sophie May		+cu	
+17838	L'aeroplano del papa: Romanzo profetico in versi liberi	F. T. Marinetti	it	o	
+16242	The Purpose of the Papacy	John S. Vaughan		hr	
+69737	Papa's own girl: A novel	Marie Stevens Howland			
+35910	Jovinian: A Story of the Early Days of Papal Rome	William Henry Giles Kingston		h	2
+42070	Πρωτοχρονιάτικα διηγήματα	Alexandros Papadiamantes	el	y	
+52759	An Essay on Papal Infallibility	John Sinclair		hqr	
+39600	Ελληνική Εποποιία, Ο Εωσφόρος: [Ιωάννης Τσιμισκής]	Ch. Papantoniou	el	+h	
+30164	Le monete di Venezia descritte ed illustrate da Nicolò Papadopoli Aldobrandini, v. 1	Nicolò Papadopoli Aldobrandini	it	h	
+31653	Πασχαλινές ιστορίες	Alexandros Papadiamantes	el	y	
+70469	Papa Bouchard	Molly Elliot Seawell			2
+67843	El papa del mar	Vicente Blasco Ibáñez	es		
+75860	Papà Eccellenza: dramma in tre atti	Gerolamo Rovetta	it	d	
+33395	Η νοσταλγός	Alexandros Papadiamantes	el		
+4601	Papa Hamlet	Bjarne P. Holmsen	de	+d	
+77157	Roman Catholic opposition to Papal Infallibility	W. J. Sparrow-Simpson			
+36845	Χριστουγεννιάτικα διηγήματα	Alexandros Papadiamantes	el	y	
+34723	Η Γυφτοπούλα	Alexandros Papadiamantes	el		
+35978	Ο Πεντάρφανος	Alexandros Papadiamantes	el	+	
+33354	Η χολεριασμένη: Τα μετά θάνατον	Alexandros Papadiamantes	el	y	
+35114	Πεζοί Ρυθμοί	Zacharias L. Papantoniou	el	o	
+32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c	
 lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/08874a9b-1db3-4e29-969d-0c6e1893f31d/Cái-kéo-ăn-bánh_eng_PORTRAIT_V12024.04.03T155017+0000.pdf	https://letsread-images.hamropatro.com/7yRBUSpx6FsUcMETRIQdJNXYZ3U=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/3c9768fd-3b37-4f03-a777-0f6223aaaf14.png
-10706	The History of Rome (Volumes 1-5)	Theodor Mommsen		h
-48966	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 1	Theodor Mommsen		h
-49483	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 2	Theodor Mommsen		h
-10704	The History of Rome, Book IV	Theodor Mommsen		h
-10705	The History of Rome, Book V	Theodor Mommsen		h
-10703	The History of Rome, Book III	Theodor Mommsen		h
-3060	Römische Geschichte — Buch 1	Theodor Mommsen	de	h
-10701	The History of Rome, Book I	Theodor Mommsen		h
-10702	The History of Rome, Book II	Theodor Mommsen		h
-3065	Römische Geschichte — Buch 8	Theodor Mommsen	de	hz
-68220	Compendio del derecho público romano	Theodor Mommsen	es	h
-3064	Römische Geschichte — Buch 5	Theodor Mommsen	de	h
-3061	Römische Geschichte — Buch 2	Theodor Mommsen	de	h
-3062	Römische Geschichte — Buch 3	Theodor Mommsen	de	h
-3063	Römische Geschichte — Buch 4	Theodor Mommsen	de	h
-26599	A Black Adonis	Linn Boyd Porter		+
-10119	Adonais	Percy Bysshe Shelley		o
-21762	On the Firing Line in Education	Adoniram Judson Ladd		
-1045	Venus and Adonis	William Shakespeare		fov
-70894	The life of Adoniram Judson	Edward Judson		bh
-49663	Adonijah: A Tale of the Jewish Dispersion.	Jane Margaret Strickland		h
-25694	Venus et Adonis	William Shakespeare	fr	fov
-20923	A Negro Explorer at the North Pole	Matthew Alexander Henson		abht
-23200	The Journal of Negro History, Volume 5, 1920			h
-15359	The Negro	W. E. B. Du Bois		!h
-13642	The Journal of Negro History, Volume 1, January 1916			h
-57343	The Negro in Chicago: A Study of Race Relations and a Race Riot	Chicago Commission on Race Relations		h
-15041	The Negro Problem			!h
-18772	Twentieth century Negro literature: or, A cyclopedia of thought on the vital topics relating to the American…			bh
-44343	The Journal of Negro History, Volume 8, 1923			h
-26507	The Future of the American Negro	Booker T. Washington		h
-12101	A Social History of the American Negro	Benjamin Griffith Brawley		h
-20752	The Journal of Negro History, Volume 2, 1917			h
-16598	History of the American Negro in the Great World War	William Allison Sweeney		hz
-11986	The Book of American Negro Poetry			o
-24484	The Journal of Negro History, Volume 7, 1922			h
-69378	Negro workaday songs	Howard Washington Odum and Guy Benton Johnson		!j
-36021	The Negro in the United States; a selected bibliography. Compiled by Dorothy B. Porter	Dorothy Porter Wesley		!h
-66398	The Gift of Black Folk: The Negroes in the Making of America	W. E. B. Du Bois		!h
-29501	Negro Migration during the War	Emmett J. Scott		!h
-22240	Masterpieces of Negro Eloquence			h
-15454	Imperium in Imperio: A Study of the Negro Race Problem. A Novel	Sutton E. Griggs		
-22149	The Journal of Negro History, Volume 6, 1921			h
-65715	Narrative, of a five years' expedition against the Revolted Negroes of Surinam, in Guiana on the Wild Coast of…	John Gabriel Stedman		hz
-50130	The Negro in the American Rebellion: His Heroism and His Fidelity	William Wells Brown		hz
-11490	American Negro Slavery	Ulrich Bonnell Phillips		hz
-39742	Half a Man: The Status of the Negro in New York	Mary White Ovington		h
-34847	Following the color line: An account of Negro citizenship in the American democracy			h
-38963	The History of the Negro Church	Carter Godwin Woodson		h
-71448	Fire!!: A quarterly devoted to the younger Negro artists, Volume 1, Number 1			+do
-11089	The Education of the Negro Prior to 1861	Carter Godwin Woodson		h
-76889	Caroling dusk: an anthology of verse by Negro poets			o
-67473	The Negro in Tennessee, 1790-1865	C. Perry Patterson		!h
-11102	History of Negro Soldiers in the Spanish-American War, and Other Items of Interest	Edward A. Johnson		hz
-39078	Religious Folk-Songs of the Southern Negroes	Howard Washington Odum		jr
-51450	La Sirena Negra	Emilia Pardo Bazán	es	
-71171	The Negro in American fiction	Sterling A. Brown		!
-36457	A Treatise on Meteorological Instruments	Enrico Angelo Lodovico Negretti and Joseph Zambra		s
-43136	Mou-Setsé: A Negro Hero; The Orphans' Pilgimage: A Story of Trust in God	L. T. Meade		+c
-71436	A narrative of travels on the Amazon and Rio Negro,: with an account of the native tribes, and observations on…	Alfred Russel Wallace		hnst
-19435	The mule-bone: a comedy of Negro life in three acts	Langston Hughes and Zora Neale Hurston		+!du
-39237	The Conquest: The Story of a Negro Pioneer	Oscar Micheaux		h
-37747	Guerra de razas (Negros contra Blancos en Cuba)	Rafael Conte and José M. Capmany	es	h
-28577	The Negrito and Allied Types in the Philippines and The Ilongot or Ibilao of Luzon	David P. Barrows		
-31279	A Review of Hoffman's Race Traits and Tendencies of the American Negro	Kelly Miller		h
-24613	The Negro and the Nation	George Spring Merriam		h
-23620	Orpheu Nº1	José de Almada Negreiros and others	pt	!do
-37986	L'Imperatore Giuliano l'Apostata: studio storico	Gaetano Negri	it	bh
-31268	Civilization the Primal Need of the Race, and The Attitude of the American Mind Toward the Negro Intellect	Alexander Crummell		h
-45833	La araña negra, t. 5/9	Vicente Blasco Ibáñez	es	
-38704	La case de l'oncle Tom; ou, vie des nègres en Amérique	Harriet Beecher Stowe	fr	+
-35189	Historical Romance of the American Negro	Charles Henry Fowler		hl
-45837	La araña negra, t. 9/9	Vicente Blasco Ibáñez	es	
-53530	Goat Alley: A Tragedy of Negro Life	Ernest Howard Culbertson		+!d
-20329	Negritos of Zambales	William Allan Reed		h
-45830	La araña negra, t. 2/9	Vicente Blasco Ibáñez	es	
-45829	La araña negra, t. 1/9	Vicente Blasco Ibáñez	es	
-35399	The Negro in the South	W. E. B. Du Bois and Booker T. Washington		!h
-45835	La araña negra, t. 7/9	Vicente Blasco Ibáñez	es	h
-10968	A Century of Negro Migration	Carter Godwin Woodson		h
-35256	Your Negro Neighbor	Benjamin Griffith Brawley		h
-36239	Fatalità	Ada Negri	it	o
-61063	Negroes and Negro "Slavery:" the first an inferior race: the latter its normal condition.	John H. Van Evrie		h
-72823	A journey to Central Africa: Or, Life and landscapes from Egypt to the Negro kingdoms of the White Nile	Bayard Taylor		t
-24712	The Negro at Work in New York City: A Study in Economic Progress	George Edmund Haynes		!h
-3114	The Education of the Negro	Charles Dudley Warner		h
-41590	Negro Tales	Joseph S. Cotter		+y
-64981	Negro Journalism: An Essay on the History and Present Conditions of the Negro Press	George William Gore		!h
-67193	The Truth About Lynching and the Negro in the South	Winfield H. Collins		h
-35352	Papers of the American Negro Academy. (The American Negro Academy. Occasional Papers, No. 18-19.)	Archibald Henry Grimké and others		h
-45831	La araña negra, t. 3/9	Vicente Blasco Ibáñez	es	h
-27649	Church work among the Negroes in the South	Robert Strange		hr
-23961	Manifesto anti-Dantas e por extenso	José de Almada Negreiros	pt	!
-31328	The Early Negro Convention Movement	John Wesley Cromwell		h
-36063	Tempeste	Ada Negri	it	o
-45834	La araña negra, t. 6/9	Vicente Blasco Ibáñez	es	
-45836	La araña negra, t. 8/9	Vicente Blasco Ibáñez	es	
-31302	The Negro: What is His Ethnological Status? 2nd Ed.	Ariel		hr
-36792	Esilio	Ada Negri	it	o
-60003	Negro Poets and Their Poems	Robert Thomas Kerlin		o
-31330	Modern Industrialism and the Negroes of the United States	Archibald Henry Grimké		h
-76586	Negro myths from the Georgia coast, told in the vernacular	Charles C. Jones		+fv
-18723	Proyecto de traslacion de las fronteras de Buenos Aires al Rio Negro y Colorado	Sebastian Undiano y Gastelu	es	hz
-19106	Reconocimiento del fuerte del Carmen del Rio Negro	Ambrosio Cramer	es	ht
-67093	Sidelights on Negro Soldiers	Charles H. Williams		hz
-59116	Why is the Negro Lynched?	Frederick Douglass		h
-35063	The Negro in Literature and Art in the United States	Benjamin Griffith Brawley		hj
-36060	Dal profondo	Ada Negri	it	o
-70834	The negro: the southerner's problem	Thomas Nelson Page		h
-73870	Negro life in New York's Harlem: A lively picture of a popular and interesting section	Wallace Thurman		h
-36062	Orazioni	Ada Negri	it	b
-45832	La araña negra, t. 4/9	Vicente Blasco Ibáñez	es	
-31322	Alexander Crummell: An Apostle of Negro Culture	William Henry Ferris		bh
-15907	De la littérature des nègres, ou Recherches sur leurs facultés intellectuelles, leurs qualités morales et leur…	Henri Grégoire	fr	hq
-60739	La négresse blonde	Georges Fourest	fr	ou
-70600	Wanted—Leaders!: A study of Negro development	Theodore DeBose Bratton		h
-71626	Granny Maumee; The rider of dreams; Simon the Cyrenian: Plays for a negro theater	Ridgely Torrence		+d
-39930	El proletario en España y el Negro en Cuba	Ramón J. Espinosa	es	h
-35449	The Negro and the elective franchise. A series of papers and a sermon	Archibald Henry Grimké and others		h
-31255	The educated Negro and his mission	W. S. Scarborough		
-63468	Occupations of the Negroes	Henry Gannett		hi
-68205	John Jasper: The unmatched Negro philosopher and preacher	William E. Hatcher		bhr
-35592	Some Current Folk-Songs of the Negro	W. H. Thomas		fhjv
-36061	Maternità	Ada Negri	it	o
-70741	A decade of negro extension work, 1914-1924	O. B. Martin		hs
-15459	Cham et Japhet, ou De l'émigration des nègres chez les blancs considérée comme moyen providentiel de régénérer…	A. de Chancel	fr	hqr
-22801	A Invenção do Dia Claro	José de Almada Negreiros	pt	!jq
-22730	O Jardim da Pierrette	José de Almada Negreiros	pt	!dlu
-70404	The Negro as a soldier	Christian A. Fleetwood		hz
-70095	Le Nègre du "Narcisse"	Joseph Conrad	fr	+
-31333	The Disfranchisement of the Negro	John L. Love		h
-69256	Considerations on the Negroe cause commonly so called	Samuel Estwick		hq
-62559	Diario del piloto de la Real Armada, D. Basilio Villarino, del reconocimiento, que hizo del Río Negro, en la…	Basilio Villarino	es	abht
-78434	The Negroland of the Arabs examined and explained: or, an inquiry into the early history and geography of…	William Desborough Cooley		
-31261	The defects of the Negro church	Orishatukeh Faduma		hr
-69835	The Negro and the nation	Hubert H. Harrison		h
-64819	Service by the Educated Negro	Roscoe Conkling Bruce		h
-22615	A Scena do Odio	José de Almada Negreiros	pt	!o
-29714	The Negro Farmer	Carl Kelsey		hs
-65050	Brief for the higher education of the negro	Kelly Miller		h
-22802	Litoral	José de Almada Negreiros	pt	!o
-23133	K4 O Quadrado Azul	José de Almada Negreiros	pt	!o
-61818	On Being Negro in America	J. Saunders Redding		!
-65455	Chinese vs. Negroes as American Citizens	Samuel Raymond Scottron		h
-23879	A Engomadeira: Novela Vulgar Lisboeta	José de Almada Negreiros	pt	!
-17715	Le Négrier, Vol. II	Edouard Corbière	fr	ah
-68234	Martha Schofield, pioneer Negro educator	Matilda A. Evans		bh
-78747	The blacker the berry: a novel of negro life	Wallace Thurman		
-17714	Le Négrier, Vol. I	Edouard Corbière	fr	a
-31301	A Comparative Study of the Negro Problem	Charles C. Cook		h
-66997	Plantation echoes: a collection of original Negro dialect poems	Elliott Blaine Henderson		+o
-22969	Exposição Amadeo de Souza Cardoso - Liga Naval de Lisboa	José de Almada Negreiros	pt	!j
-59528	A Glance at the Past and Present of the Negro: An Address	Robert H. Terrell		h
-66329	What the Negro Has Done for Liberty in America	John Moore		hz
-59802	Census Statistics of the Negro: A Paper	Walter F. Willcox		!h
-70087	Winona: A tale of Negro life in the South and Southwest	Pauline E. Hopkins		+h
-74184	The negro workers: address delivered Tuesday, October 30, 1923, at Commonwealth Casino, 135th Street and…	Eugene V. Debs		
-32698	Thoughts on the Religious Instruction of the Negroes of this Country	William S. Plumer		hr
-60538	The Trial of Captain John Kimber, for the Murder of Two Female Negro Slaves, on Board the Recovery, African…	Student of the Temple		hz
-17717	Le Négrier, Vol. IV	Edouard Corbière	fr	ah
-63511	The Negro Laborer: A Word to Him	W. H. Councill		h
-29943	Le Tour du Monde; Éducation des nègres aux États-Unis		fr	h
-70167	The horrors of the Negro slavery existing in our West Indian islands			h
-67349	The Negro Migrant in Pittsburgh	Abraham Epstein		h
-17716	Le Négrier, Vol. III	Edouard Corbière	fr	a
-56972	Light Ahead for the Negro	Edward A. Johnson		x
-66562	Mission Work among the Negroes and the Indians:	Catholic Church. Commission for Catholic Missions among the Colored People and the Indians		hr
-31323	The Demand and the Supply of Increased Efficiency in the Negro Ministry	Jesse Edward Moorland		hr
-19894	In gondoleta	Antonio Negri	it	o
-60180	Education of the Negroes Since 1860	J. L. M. Curry		h
-70099	Petition and memorial of David Quinn, asking for the re-establishment of Negro slavery in the United States	David Quinn		h
-78199	A trip to California: and several addresses to the Negro farmers' congress of North Carolina	Thomas Sewell Inborden		
-54873	Vingt mille lieues sous les mers	Jules Verne	fr	ax
-5096	Vingt Mille Lieues Sous Les Mers — Part 2	Jules Verne	fr	ax
-5095	Vingt Mille Lieues Sous Les Mers — Part 1	Jules Verne	fr	ax
-17591	Frei Luiz de Sousa	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	d
-63915	Les Filles Publiques sous la Terreur	Hector Fleischmann	fr	h
-38166	Mémoires pour servir à l'Histoire de France sous Napoléon, Tome 1/2	Gaspard Gourgaud	fr	bhz
-38696	Mémoires pour servir à l'Histoire de France sous Napoléon, Tome 2/2	Gaspard Gourgaud	fr	hz
-20635	Une fête de Noël sous Jacques Cartier	Ernest Myrand	fr	h
-504	The Fifth String	John Philip Sousa		jl
-63349	La société bordelaise sous Louis XV et le salon de Mme Duplessy	André Grellet-Dumazeau	fr	h
-43849	Journal du corsaire Jean Doublet de Honfleur, lieutenant de frégate sous Louis XIV	Jean Doublet	fr	abh
-44198	Cinq-Mars; ou, Une conjuration sous Louis XIII (Tome 1 of 2)	Alfred de Vigny	fr	h
-11893	Journal d'un sous-officier, 1870	Amédée Delorme	fr	bhz
-2589	The Experiences of a Bandmaster	John Philip Sousa		bj
-37990	Sous la neige	Edith Wharton	fr	+
-16812	Le culte du moi 1: Sous l'oeil des barbares	Maurice Barrès	fr	q
-8876	Ma captivité en Abyssinie ...sous l'empereur Théodoros	Henry Blanc	fr	bh
-71272	Sous le soleil de Satan	Georges Bernanos	fr	+
-71738	Sous les déodars	Rudyard Kipling	fr	+wy
-44199	Cinq-Mars; ou, Une conjuration sous Louis XIII (Tome 2 of 2)	Alfred de Vigny	fr	h
-58661	Histoire de la caricature au moyen âge et sous la renaissance	Champfleury	fr	hj
-21011	Tratado das Ilhas Novas	Francisco de Sousa	pt	ht
-23851	A gravura em Portugal: breves apontamentos para a sua história	Francisco Marques Sousa Viterbo	pt	hj
-45411	Trois mois sous la neige: Journal d'un jeune habitant du Jura	J. Jacques Porchat	fr	
-11905	Sous les marronniers: Contes et récits	Eugène Muller	fr	y
-17809	Sous le burnous	Hector France	fr	h
-67910	Journal d'une Comédienne Française sous la Terreur Bolchevik, 1917-1918	Paulette Pax	fr	bh
-67273	Le Feu sous la Cendre	Henri Ardel	fr	+
-64909	Les caravanes d'un chirurgien d'ambulances pendant le siége de Paris et sous la commune	Désiré Joseph Joulin	fr	h
-71054	Sous d'humbles toits	Henri Bachelin	fr	+
-33817	Ensino intuitivo	João José de Sousa Telles	pt	
-18611	Les vrais sous-offs: Réponse à M. Descaves	Georges Darien and Édouard Dubus	fr	hz
-73370	Sous l'Étoile du Matin	Adolphe Retté	fr	r
-71831	Sous les marronniers en fleurs	Henri Bachelin	fr	+
-73252	Sous le fouet: mœurs d'Outre-Rhin	Charles-Étienne	fr	
-35134	L'Amérique sous le nom de pays de Fou-Sang	Charles Hippolyte Paravey	fr	h
-68312	Sous les eaux tumultueuses	Dora Melegari	fr	q
-29282	Un philosophe sous les toits	Émile Souvestre	fr	
-19021	Le bonheur à cinq sous	René Boylesve	fr	
-28230	Conséquences du système de cour établi sous François 1er	P.-L. Roederer	fr	h
-20440	Une Intrigante sous le règne de Frontenac	J. B. Caouette	fr	h
-24620	José Estevão	Eduardo de Sousa	pt	bh
-1325	Twenty Years at Hull House; with Autobiographical Notes	Jane Addams		bh
-6173	The Note-Books of Samuel Butler	Samuel Butler		bq
-61522	The £1,000,000 bank-note, and other new stories	Mark Twain		uy
-54162	The New English Canaan of Thomas Morton with Introductory Matter and Notes	Thomas Morton		h
-35508	Benjamin Franklin: Representative selections, with introduction, bibliograpy, and notes	Benjamin Franklin		!b
-46938	The Works of Horace, with English Notes	Horace	la	o
-31511	A History of Witchcraft in England from 1558 to 1718	Wallace Notestein		!h
-26861	The Temple of Nature; or, the Origin of Society: A Poem, with Philosophical Notes	Erasmus Darwin		oq
-31604	Works of Martin Luther, with Introductions and Notes (Volume I)	Martin Luther		hr
-73959	The provincial letters of Blaise Pascal: A new translation, with historical introduction and notes, by the…	Blaise Pascal		hqr
-34904	Works of Martin Luther, with Introductions and Notes (Volume II)	Martin Luther		r
-26382	Ancient America, in Notes on American Archaeology	John D. Baldwin		h
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv
-56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fv
-43016	Chaucer's Works, Volume 5 — Notes to the Canterbury Tales	Geoffrey Chaucer		+
-4999	The Notebooks of Leonardo Da Vinci — Volume 2	da Vinci Leonardo		j
-58611	New Hampshire, A Poem; with Notes and Grace Notes	Robert Frost		+!o
-46953	A History of Champagne, with Notes on the Other Sparkling Wines of France	Henry Vizetelly		hk
-13182	Prefaces and prologues to famous books: with introductions, notes and illustrations			
-14945	Cato Maior de Senectute with Introduction and Notes	Marcus Tullius Cicero		q
-42682	The Heritage of Dress: Being Notes on the History and Evolution of Clothes	Wilfred Mark Webb		hj
-3182	Some Rambling Notes of an Idle Excursion	Mark Twain		tu
-46326	Brick and Marble in the Middle Ages: Notes of Tours in the North of Italy	George Edmund Street		hjtw
-4998	The Notebooks of Leonardo Da Vinci — Volume 1	da Vinci Leonardo		jq
-21267	Lincoln's Birthday: a comprehensive view of Lincoln as given in the most noteworthy essays, orations and…			!bh
-771	Biographical Notes on the Pseudonymous Bells	Charlotte Brontë		b
-36279	Wood and garden: Notes and thoughts, practical and critical, of a working amateur	Gertrude Jekyll		n
-32495	Notes and Queries, Number 80, May 10, 1851			fhv
-55540	The North-West Amazons: Notes of some months spent among cannibal tribes	Thomas Whiffen		ht
-55228	Notes on the New Testament, Explanatory and Practical: Revelation	Albert Barnes		r
-71811	The books of Chronicles: With maps, notes and introduction	W. A. L. Elmslie		!h
-48403	The Kingdom of Georgia: Notes of travel in a land of women, wine, and song	John Oliver Wardrop		ht
-45738	Dissertations on the English Language, with Notes, Historical and Critical;	Noah Webster		g
-49270	African Nature Notes and Reminiscences	Frederick Courteney Selous		nt
-34316	Anglo-Saxon Primer, With Grammar, Notes, and Glossary	Henry Sweet		
-12494	Note-Book of Anton Chekhov	Anton Pavlovich Chekhov		+!b
-23533	A War-time Journal, Germany 1914 and German Travel Notes	Harriet Julia Campbell Jephson		bh
-65836	Drawings in pen & pencil from Dürer's day to ours, with notes and appreciations	George Sheringham		j
-44563	Thackerayana: Notes and Anecdotes			bu
-28476	Notes and Queries, Number 194, July 16, 1853			h
-1083	The Arrow of Gold: A Story Between Two Notes	Joseph Conrad		+h
-1143	Notes on Life & Letters	Joseph Conrad		
-382	Edinburgh: Picturesque Notes	Robert Louis Stevenson		t
-14613	The foundations of Japan: Notes made during journeys of 6,000 miles in the rural districts as a basis for a…	J. W. Robertson Scott		!t
-46731	Some Notes on Shipbuilding and Shipping in Colonial Virginia	Cerinda W. Evans		!h
-48364	Noted Speeches of Abraham Lincoln, Including the Lincoln-Douglas Debate	Abraham Lincoln		bh
-11013	Letters of a Traveller; Or, Notes of Things Seen in Europe and America	William Cullen Bryant		t
-15566	Notes to Shakespeare, Volume III: The Tragedies	Samuel Johnson		!
-5424	Icelandic Primer with Grammar, Notes and Glossary	Henry Sweet		fv
-73150	Notes on democracy	H. L. Mencken		
-43684	Eothen; with an Introduction and Notes	Alexander William Kinglake		t
-32343	An Englishman in Paris: Notes and Recollections	Albert D. Vandam		b
-38424	Notes of a Son and Brother	Henry James		b
-52877	Subsidiary Notes as to the Introduction of Female Nursing into Military Hospitals in Peace and War	Florence Nightingale		hz
-51621	Sinhalese Folklore Notes, Ceylon	Arthur A. Perera		fv
-5223	The Satyricon — Volume 06: Editor's Notes	Petronius Arbiter		
-4695	Notes to the Complete Poetical Works of Percy Bysshe Shelley	Mary Wollstonecraft Shelley		o
-977	American Notes	Rudyard Kipling		t
-71924	The secrets of black arts!: A key note to witchcraft, devination [sic], omens, forwarnings, apparitions…			fhv
-11251	Famous Reviews, Selected and Edited with Introductory Notes by R. Brimley Johnson			
-43327	Rodin: The Man and His Art, with Leaves from His Note-book	Judith Cladel		!bj
-43555	Selections from Early Middle English, 1130-1250. Part 2: Notes			+
-48693	Notes on Railroad Accidents	Charles Francis Adams		h
-44594	Explanatory Notes of a Pack of Cavalier Playing Cards, Temp. Charles II.	Edmund Goldsmid		hu
-54601	A Treasury of Canadian Verse, with Brief Biographical Notes			o
-50555	Bibliographic Notes on One Hundred Books Famous in English Literature	Henry Watson Kent		
-56544	"Monsieur Henri": A Foot-Note to French History	Louise Imogen Guiney		bhz
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt
-55068	Notes on the Floridian Peninsula; Its Literary History, Indian Tribes and Antiquities	Daniel G. Brinton		h
-19687	The Square of Sevens: An Authoritative Method of Cartomancy with a Prefatory Note	Edward Prime-Stevenson		
-39946	Trees: A Woodland Notebook	Herbert Maxwell		ns
-39548	The Forged Note: A Romance of the Darker Races	Oscar Micheaux		+l
-58450	George Edmund Street: Unpublished Notes and Reprinted Papers	George Edmund Street		bhjw
-47105	Notes and Queries for Worcestershire	John Noake		h
-42781	Notes and Queries, Number 166, January 1, 1853			fhv
-54086	Human Leopards: an account of the trials of Human Leopards before the Special Commission Court; with a note on…	Kenneth James Beatty		!h
-8089	Passages from the American Notebooks, Volume 2.	Nathaniel Hawthorne		b
-68964	Sniping in France: With notes on the scientific training of scouts, observers, and snipers	H. Hesketh-Prichard		hz
-47456	Notes on Bookbinding for Libraries	John Cotton Dana		
-71882	The taste of honey: The note book of a linguist	Edna Worthley Underwood		!b
-45660	Life and adventures of Frank and Jesse James, the noted western outlaws	J. A. Dacus		bhz
-50053	Notes on the Iroquois	Henry Rowe Schoolcraft		h
-20954	Notes and Queries, Number 179, April 2, 1853.			fv
-3050	Notes of a War Correspondent	Richard Harding Davis		hz
-27775	Des Feldpredigers Schmelzle Reise nach Flätz mit fortgehenden Noten	Jean Paul	de	au
-8088	Passages from the American Notebooks, Volume 1	Nathaniel Hawthorne		b
-4354	By the Ionian Sea: Notes of a Ramble in Southern Italy	George Gissing		t
-40584	Lancashire: Brief Historical and Descriptive Notes	Leo H. Grindon		h
-69603	Bisayan grammar and notes on Bisayan rhetoric and poetics and Filipino dialectology	Norberto Romuáldez		
-14366	Argentina from a British Point of View, and Notes on Argentine Life			h
-15342	Notes of a Twenty-Five Years' Service in the Hudson's Bay Territory. Volume I.	John McLean		bht
-45084	Notes on Collecting and Preserving Natural-History Objects			ns
-54171	Notes of hospital life from November, 1861, to August, 1863			bhz
-41250	Mearing Stones: Leaves from My Note-Book on Tramp in Donegal	Joseph Campbell		ftv
-41584	Notes on the Book of Deuteronomy, Volume II	Charles Henry Mackintosh		r
-54702	A Translation of Octavia, a Latin Tragedy, with Notes and Introduction			dh
-20237	Art in England: Notes and Studies	Dutton Cook		bhj
-19126	Raemaekers' Cartoons: With Accompanying Notes by Well-known English Writers	Louis Raemaekers		hjz
-45871	A Fleet in Being: Notes of Two Trips With The Channel Squadron	Rudyard Kipling		t
-23027	Notes and Queries, Number 69, February 22, 1851			fhv
-7876	Passages from the English Notebooks, Volume 1.	Nathaniel Hawthorne		bt
-27347	Appearances: Being Notes of Travel	G. Lowes Dickinson		t
-42039	Notes and Queries, Number 137, June 12, 1852			h
-46977	A rational wages system: some notes on the method of paying the worker a reward for efficiency in addition to…	Henry Atkinson		i
-27173	An Account of the expedition to Carthagena, with explanatory notes and observations	Charles Knowles		hz
-45708	Spring notes from Tennessee	Bradford Torrey		hnt
-73368	Alpine notes and the climbing foot	George Wherry		t
-22369	Notes and Queries, Number 182, April 23, 1853			h
-43708	Willis's Current Notes, No. 13, January 1852			h
-23205	Notes and Queries, Number 71, March 8, 1851			
-51429	The Bird Watcher in the Shetlands, with Some Notes on Seals—and Digressions	Edmund Selous		nt
-27004	Notes and Queries, Number 204, September 24, 1853			
-27605	Notes and Queries, Number 227, March 4, 1854			
-42784	Notes and Queries, Number 169, January 22, 1853			fhv
-32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		n
-42789	Notes and Queries, Number 174, February 26, 1853			fhv
-52513	Notes of a naturalist in South America	John Ball		nt
-68821	Notes sur l'Amour	Claude Anet	fr	+q
-40596	Notes on the book of Exodus	Charles Henry Mackintosh		r
-44333	Hesperothen; Notes from the West, Vol. 2 (of 2)	William Howard Russell		ht
-38701	Notes and Queries, Vol. IV, Number 101, October 4, 1851			h
-42790	Notes and Queries, Number 175, March 5, 1853			h
-46241	Some Notes on Early Woodcut Books, with a Chapter on Illuminated Manuscripts	William Morris		hj
-42791	Notes and Queries, Number 176, March 12, 1853			
-29928	Why Bewick Succeeded: A Note in the History of Wood Engraving	Jacob Kainen		!hj
-39891	Jewel Mysteries, from a Dealer's Note Book	Max Pemberton		ey
-1863	Notes on a Journey from Cornhill to Grand Cairo	William Makepeace Thackeray		tu
-16864	Notes of a Twenty-Five Years' Service in the Hudson's Bay Territory. Volume II.	John McLean		ht
-75213	Account of the Skerryvore lighthouse: with notes on the illumination of lighthouses	Alan Stevenson		h
-20150	Notes on My Books	Joseph Conrad		
-33820	An Architect's Note-Book in Spain	M. Digby Wyatt		hjt
-13521	Notes and Queries, Number 09, December 29, 1849			hj
-42038	Notes and Queries, Number 136, June 5, 1852			fhv
-27010	Notes and Queries, Number 213, November 26, 1853			fhv
-41372	Willis's Current Notes, No. 14, February 1852			h
-53694	Bouquiniana: notes et notules d'un bibliologue	Bernard Henri Gausseron	fr	
-53936	Notes on the Mangue: An Extinct Dialect Formerly Spoken in Nicaragua	Daniel G. Brinton		
-56078	Notes Geographical and Historical, Relating to the Town of Brooklyn in Kings County on Long-Island	Gabriel Furman		h
-39920	Yarmouth Notes, 1830-1872. Collated from the File of the Norwich Mercury	Frederick Danby Palmer		h
-7877	Passages from the English Notebooks, Volume 2.	Nathaniel Hawthorne		bt
-43537	Hesperothen; Notes from the West, Vol. 1 (of 2)	William Howard Russell		ht
-64506	Notes on Noses	Eden Warwick		p
-7878	Passages from the English Notebooks, Complete	Nathaniel Hawthorne		bt
-40582	Notes and Queries, Vol. V, Number 115, January 10, 1852			
-42821	Notes and Queries, Number 243, June 24, 1854			
-40249	In a Cheshire Garden: Natural History Notes	Geoffrey Egerton-Warburton		n
-11929	Notes and Queries, Number 15, February 9, 1850			h
-27007	Notes and Queries, Number 210, November 5, 1853			fhv
-60866	On the Margin: Notes and Essays	Aldous Huxley		!
-37915	Notes on the Book of Genesis	Charles Henry Mackintosh		r
-51952	A Journalist's Note-Book	Frank Frankfort Moore		u
-37778	Notes and Queries, Vol. IV, Number 91, July 26, 1851			fhv
-7780	Notes to Shakespeare — Volume 01: Comedies	Samuel Johnson		!
-42818	Notes and Queries, Number 240, June 3, 1854			h
-22138	Notes and Queries, Number 54, November 9, 1850			
-2037	Novel Notes	Jerome K. Jerome		u
-29689	Henry the Sixth: a reprint of John Blacman's memoir, with translation and notes	John Blakman		bh
-63784	Lead Smelting and Refining, With Some Notes on Lead Mining			s
-25190	A Tramp's Notebook	Morley Roberts		t
-42788	Notes and Queries, Number 173, February 19, 1853			fhv
-60178	Leaves from the Note-Books of Lady Dorothy Nevill	Dorothy Nevill		bh
-71154	Lectures on painting, delivered at the Royal Academy: With additional observations and notes	Henry Fuseli		j
-7880	Passages from the French and Italian Notebooks, Volume 2.	Nathaniel Hawthorne		t
-42037	Notes and Queries, Number 135, May 29, 1852			
-52110	The Key Note: A Novel	Clara Louise Burnham		+l
-40779	Notes and Queries, Vol. V, Number 122, February 28, 1852			fhv
-42795	Notes and Queries, Number 178, March 26, 1853			h
-66703	The Story of a Boulder; or, Gleanings from the Note-book of a Field Geologist	Archibald Geikie		s
-24803	Notes and Queries, Number 60, December 21, 1850			
-42794	Notes and Queries, Index to Eighth Volume, July-December 1853			+
-40610	Notes on the Book of Leviticus	Charles Henry Mackintosh		r
-4673	Notes by the way in a sailor's life	Arthur E. Knights		abht
-64662	The real Argentine: Notes and Impressions of a Year in the Argentine and Uruguay	J. A. Hammerton		t
-1546	Sonnets on Sundry Notes of Music	William Shakespeare		o
-13712	Notes and Queries, Number 27, May 4, 1850			fhv
-56348	From Dublin to Chicago: Some Notes on a Tour in America	George A. Birmingham		t
-39997	Library Notes	A. P. Russell		q
-64773	The history of the London Burkers: Containing a faithful and authentic account of the horrid acts of the noted…			eh
-7296	John M. Synge: a Few Personal Recollections, with Biographical Notes	John Masefield		+!b
-22126	Notes and Queries, Number 35, June 29, 1850			h
-42782	Notes and Queries, Number 167, January 8, 1853			h
-42787	Notes and Queries, Number 172, February 12, 1853			fhuv
-75027	La cuisine creole: a collection of culinary recipes from leading chefs and noted Creole housewives, who have…	Lafcadio Hearn		+k
-40716	Notes and Queries, Vol. V, Number 118, January 31, 1852			h
-41171	Notes and Queries, Vol. V, Number 128, April 10, 1852			
-23282	Notes and Queries, Number 74, March 29, 1851			
-40910	Notes and Queries, Vol. V, Number 125, March 20, 1852			h
-60040	Notes on Novelists, with Some Other Notes	Henry James		
-13540	Notes and Queries, Number 53, November 2, 1850			h
-37753	Notes on the Mammals of Gogebic and Ontonagon Counties, Michigan, 1920	Lee R. Dice and Harley Bakwel Sherman		!hns
-32392	Notes on agriculture in Cyprus and its products	William Bevan		hs
-12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		t
-71968	Chinese pictures: notes on photographs made in China	Isabella L. Bird		t
-76141	Note di un viaggio in Persia nel 1862	Filippo De Filippi	it	t
-47838	Notes on the History of Argentine Independence	Charles W. Whittemore		h
-11707	Notes and Queries, Number 13, January 26, 1850			h
-40804	Notes and Queries, Vol. V, Number 123, March 6, 1852			fhv
-13513	Notes and Queries, Number 04, November 24, 1849			h
-36026	From Pillar to Post: Leaves from a Lecturer's Note-Book	John Kendrick Bangs		btu
-28367	Rambles Beyond Railways; or, Notes in Cornwall taken A-foot	Wilkie Collins		t
-40171	Notes and Queries, Vol. V, Number 114, January 3, 1852			
-11636	Notes and Queries, Number 05, December 1, 1849			h
-38433	Notes and Queries, Vol. IV, Number 97, September 6, 1851			h
-40843	Notes and Queries, Vol. V, Number 124, March 13, 1852			fv
-72921	Terence's Andrian, a comedy, in five acts: Translated into English prose, with critical and explanatory notes.	Terence		d
-27008	Notes and Queries, Number 211, November 12, 1853			h
-40987	Notes and Queries, Vol. V, Number 126, March 27, 1852			h
-41476	Notes and Queries, Vol. V, Number 134, May 22, 1852			h
-42291	The Christian Mother; or, Notes for Mothers' Meetings	Maria Eliza Hoare		+r
-40773	Notes and Queries, Vol. V, Number 121, February 21, 1852			fhv
-68502	A note on the position and extent of the great temple enclosure of Tenochtitlan,	Alfred Percival Maudslay		hj
-42785	Notes and Queries, Number 170, January 29, 1853			
-28478	Notes and Queries, Number 196, July 30, 1853			fhv
-31385	Notes on the Diplomatic History of the Jewish Question	Lucien Wolf		h
-54951	The History of the Lives and Bloody Exploits of the Most Noted Pirates; Their Trials and Executions	Ezra Baldwin Strong		hz
-53907	The Universal Counterfeit and Altered Bank Note Detector, at Sight	Henry C. Foote		h
-3380	Staccato Notes of a Vanished Summer (from Literature and Life)	William Dean Howells		
-17128	Noteworthy families (modern science): An index to kinships in near degrees between persons whose achievements…	Francis Galton and Edgar Schuster		!s
-29772	Notes de Voltaire et de Condorcet sur les pensées de Pascal	Blaise Pascal and others	fr	q
-76277	Notes d'un voyage en Corse	Prosper Mérimée	fr	ht
-28831	Key-Notes of American Liberty			h
-40728	Notes on the Bibliography of Yucatan and Central America	Adolph Francis Alphonse Bandelier		h
-74858	Whitehall: historical and architectural notes	W. J. Loftie		hj
-6881	Note Book of an English Opium-Eater	Thomas De Quincey		eq
-44681	Notes of a Journey on the Upper Mekong, Siam	H. Warington Smyth		ht
-41571	Notes on the Book of Deuteronomy, Volume I	Charles Henry Mackintosh		r
-42786	Notes and Queries, Number 171, February 5, 1853			fhv
-42922	Notes and Queries, Index to Ninth Volume, January-June 1854			+h
-73878	Introductory notes on lying-in institutions: Together with a proposal for organising an institution for…	Florence Nightingale		
-8603	Notes and Queries, Number 01, November 3, 1849			h
-15232	Notes and Queries, Number 51, October 19, 1850			
-35888	Notes and Letters on the Natural History of Norfolk	Thomas Browne		ns
-43597	Notes on the Fenland; with A Description of the Shippea Man	Thomas McKenny Hughes		s
-26770	Notes and Queries, Index of Volume 3, January-June, 1851			+h
-13406	Notes and Queries, Number 43, August 24, 1850			fv
-27011	Notes and Queries, Number 214, December 3, 1853			
-36751	Engraving for Illustration: Historical and Practical Notes	Joseph Kirkbride		hj
-13411	Notes and Queries, Number 42, August 17, 1850			
-7881	Passages from the French and Italian Notebooks, Complete	Nathaniel Hawthorne		t
-40742	Notes and Queries, Vol. V, Number 119, February 7, 1852			
-28475	Notes and Queries, Number 193, July 9, 1853			h
-70895	Notes on witchcraft	George Lyman Kittredge		h
-41295	Notes and Queries, Vol. V, Number 131, May 1, 1852			fhv
-42792	Notes and Queries, Number 177, March 19, 1853			fhv
-42820	Notes and Queries, Number 242, June 17, 1854			h
-27538	Notes and Queries, No. 209, October 29 1853			h
-71535	Notes taken during travels in Africa	John Davidson		t
-20364	Notes and Queries, Number 189, June 11, 1853			h
-39076	Notes and Queries, Vol. IV, Number 105, November 1, 1851			h
-12018	Notes and Queries, Number 17, February 23, 1850			fhv
-22625	Notes and Queries, Number 67, February 8, 1851			h
-20410	Notes and Queries, Number 187, May 28, 1853			h
-23204	Notes and Queries, Number 70, March 1, 1851			h
-43709	Willis's Current Notes, No. 15, March 1852			h
-7879	Passages from the French and Italian Notebooks, Volume 1.	Nathaniel Hawthorne		t
-38491	Notes and Queries, Vol. IV, Number 98, September 13, 1851			
-17978	Leaves from a Field Note-Book	J. H. Morgan		bhz
-22624	Notes and Queries, Number 52, October 26, 1850			fhv
-57074	Rambles in Yucatan; or, Notes of Travel Through the Peninsula	Benjamin Moore Norman		ht
-16409	Notes and Queries, Number 20, March 16, 1850			fhv
-41205	Notes and Queries, Vol. V, Number 129, April 17, 1852			fhv
-12589	Notes and Queries, Number 31, June 1, 1850			fhv
-40166	Notes and Queries, Index of Volume 4, July-December, 1851			+h
-21445	Notes and Queries, Number 181, April 16, 1853			
-42780	Notes and Queries, Number 139, June 26, 1852			fv
-25254	Notes on Islam	Ahmed Hussain		r
-43710	Willis's Current Notes, No. 16, April 1852			
-13571	Notes and Queries, Index of Volume 2, May-December, 1850			+
-41254	Notes and Queries, Vol. V, Number 130, April 24, 1852			h
-42002	Notes and Queries, Number 222, January 28, 1854			
-20407	Notes and Queries, Number 184, May 7, 1853			fhv
-31843	Of Six Mediæval Women; To Which Is Added A Note on Mediæval Gardens	Alice Kemp-Welch		bh
-15640	Notes and Queries, Number 64, January 18, 1851			h
-22339	Notes and Queries, Number 66, February 1, 1851			bfhv
-42783	Notes and Queries, Number 168, January 15, 1853			h
-42779	Notes and Queries, Number 138, June 19, 1852			fhv
-11651	Notes and Queries, Number 07, December 15, 1849			h
-32812	History of Cuba; or, Notes of a Traveller in the Tropics	Maturin M. Ballou		ht
-38324	Notes and Queries, Vol. IV, Number 92, August 2, 1851			fhv
-76295	Notes from Calais base, and pictures of its many activities	C. E. Montague		hz
-20369	Notes and Queries, Number 190, June 18, 1853			h
-36835	Notes and Queries, Vol. III, Number 83, May 31, 1851			h
-68781	Trichocosmos: Notes historical, æsthetical, ethnological, physiological, anecdotal and tonsorial, on the hair…			hj
-69774	Nature's invitation: Notes of a bird-gazer, North and South	Bradford Torrey		nt
-23235	Notes and Queries, Number 197, August 6, 1853			h
-40743	Notes and Queries, Vol. V, Number 120, February 14, 1852			fhv
-42004	Notes and Queries, Number 225, February 18, 1854			fhv
-11577	Notes and Queries, Number 03, November 17, 1849			
-28405	Notes and Queries, Number 223, February 4, 1854			h
-13362	Notes and Queries, Number 38, July 20, 1850			fhv
-38350	Notes and Queries, Vol. IV, Number 94, August 16, 1851			h
-39393	Notes and Queries, Vol. IV, Number 111, December 13, 1851			h
-40642	Notes and Queries, Vol. V, Number 116, January 17, 1852			fhv
-26767	Notes and Queries, Number 208, October 22, 1853			
-27006	Notes and Queries, Number 207, October 15, 1853			fhv
-75944	The Royal Exchange: a note on the occasion of the bicentenary of the Royal Exchange Assurance	A. E. W. Mason		hi
-12198	Notes and Queries, Number 22, March 30, 1850			
-28214	Notes and Queries, Number 236, May 6, 1854			h
-38656	Notes and Queries, Vol. IV, Number 100, September 27, 1851			
-23225	Notes and Queries, Number 73, March 22, 1851			fhov
-36624	Adventures of Working Men. From the Notebook of a Working Surgeon	George Manville Fenn		b
-18440	Logic: Deductive and Inductive	Carveth Read		q
-31796	Logic, Inductive and Deductive	William Minto		q
-6560	Deductive Logic	St. George William Joseph Stock		q
-76219	Deductions from the World War	Hugo Friedrich Philipp Johann Freytag-Loringhoven		hz
-18197	Notes d'une mère: Cours d'éducation maternelle	Louise d' Alq	fr	
-39363	Observations d'un sourd et muèt sur un cours élémentaire d'éducation des sourds et muèts publié en 1779 par M…	Pierre Desloges	fr	
-22192	Ce que vaut une femme: Traité d'éducation morale et pratique des jeunes filles	Éline Roch	fr	
-75373	Essai d'éducation nationale, ou, plan d'études pour la jeunesse	Louis-René de Caradeuc de La Chalotais	fr	q
-78823	The French powder mystery: A problem in deduction	Ellery Queen		
-38348	The Energy System of Matter: A Deduction from Terrestrial Energy Phenomena	James Weir		s
-71487	Les mains propres: Essai d'éducation sans dogme	Michel Corday	fr	q
-33672	The Essential Faith of the Universal Church; Deduced from the Sacred Records	Harriet Martineau		r
-33102	Bloodletting Instruments in the National Museum of History and Technology	Audrey B. Davis and Toby A. Appel		h
-14513	Audrey	Mary Johnston		ah
-31173	Anxious Audrey	Mabel Quiller-Couch		+c
-73229	Audrey: or, Children of light	O. F. Walton		+c
-29766	Audrey Craven	May Sinclair		+
-31114	Wunderbare Reise des kleinen Nils Holgersson mit den Wildgänsen: Ein Kinderbuch	Selma Lagerlöf	de	ac
-64768	Primitive time-reckoning: a study in the origins and first development of the art of counting time among the…	Martin P. Nilsson		!h
-44624	Sweden	Victor Alfred Nilsson		h
-66480	Le Merveilleux voyage de Nils Holgersson à travers la Suède	Selma Lagerlöf	fr	+acx
-49720	Nils Tufvesson och hans moder: Bonderoman	Gustaf af Geijerstam	sv	+
-35918	Dry fish and wet: Tales from a Norwegian seaport	Anthon Bernhard Elias Nilsen		y
-71887	Advice to a wife and mother in two parts: Embracing advice to a wife, and advice to a mother	Pye Henry Chavasse		
-6595	Advice to a Mother on the Management of Her Children	Pye Henry Chavasse		
-41835	Puvis de Chavannes	François Crastre		bj
-65260	The Physical Training of Children	Pye Henry Chavasse		
-40066	Páginas sevillanas	Manuel Chaves Rey	es	h
-41307	Nous marions Virginie	Eugène Chavette	fr	+du
-18623	Le saucisson à pattes I	Eugène Chavette	fr	+h
-32002	A Chave do Enigma	Antonio Feliciano de Castilho	pt	
-35905	Cosas nuevas y viejas (apuntes sevillanos)	Manuel Chaves Rey	es	h
-17639	A Alma Nova	Guilherme Avelino Chave de Azevedo	pt	o
-42762	Memoria historica sobre as ilhas dos Açores	Francisco Affonso Da Costa Chaves E Mello	pt	h
-16795	La conquête d'une cuisinière I	Eugène Chavette	fr	+u
-16796	La conquête d'une cuisinière II	Eugène Chavette	fr	+
-29179	Patrice, ou les pionniers de l'Amérique du nord	H. de Chavannes de la Giraudière	fr	ah
-19431	Le saucisson à pattes II	Eugène Chavette	fr	+eu
-4144	Diary of Samuel Pepys — Volume 25: November/December 1663	Samuel Pepys		bh
-4145	Diary of Samuel Pepys — Complete 1663 N.S.	Samuel Pepys		bh
-66922	An Account of Two Voyages to New-England, Made During the Years 1638, 1663	John Josselyn		ht
-13981	Histoire du Chevalier d'Iberville (1663-1706)	Adam Charles Gustave Desmazures	fr	bhz
-4143	Diary of Samuel Pepys — Volume 24: September/October 1663	Samuel Pepys		bh
-4141	Diary of Samuel Pepys — Volume 22: May/June 1663	Samuel Pepys		bh
-4147	Diary of Samuel Pepys — Volume 27: March 1663-64	Samuel Pepys		bh
-4146	Diary of Samuel Pepys — Volume 26: January/February 1663-64	Samuel Pepys		bh
-4142	Diary of Samuel Pepys — Volume 23: July/August 1663	Samuel Pepys		bh
-40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h
-50732	Rebilius Cruso: Robinson Crusoe, in Latin; a book to lighten tedium to a learner	Daniel Defoe	la	
-65436	The Rebirth of Turkey	Clair Price		bh
-60655	Star of Rebirth	Bernard Wall		+xy
-73089	Prehistoria de Puerto-Rico	Cayetano Coll y Toste	es	h
-77353	Historia de la instrucción pública en Puerto Rico hasta el año de 1898	Cayetano Coll y Toste	es	
-41123	Voyage à Cayenne, dans les deux Amériques et chez les anthropophages (Vol. 1 de 2)	Louis Ange Pitou	fr	bht
-73179	Colon en Puerto-Rico	Cayetano Coll y Toste	es	h
-28184	The Rubaiyat of Omar Cayenne	Gelett Burgess		ou
-41124	Voyage à Cayenne, dans les deux Amériques et chez les anthropophages (Vol. 2 de 2)	Louis Ange Pitou	fr	ht
-53857	Journael ofte gedenckwaerdige beschrijvinghe van de Oost-Indische Reyse van Willem Ysbrantsz. Bontekoe	Willem Ysbrantsz. Bontekoe	nl	aht
-44167	The Royal Observatory, Greenwich: A Glance at Its History and Work	E. Walter Maunder		hs
-29362	The goat-gland transplantation: as originated and successfully performed by J. R. Brinkley, M. D., of Milford…	Sydney Blanshard Flower		h
-24930	Glances at Europe	Horace Greeley		t
-12911	A Backward Glance at Eighty: Recollections & Comment	Charles A. Murdock		bh
-10266	The Glands Regulating Personality	Louis Berman		hps
-71142	A translation of Glanville	Ranulf de Glanville		h
-20524	Culm Rock	Glance Gaylord		+
-36602	Tales from the Veld	Ernest Glanville		+fuvy
-48975	The Gland Stealers	Bertram Gayton		!u
-64461	Roraima and British Guiana, With a Glance at Bermuda, the West Indies, and the Spanish Main	J. W. Boddam-Whetham		at
-31171	1931: A Glance at the Twentieth Century	Henry Hartshorne		x
-63136	Valencia and Murcia, a glance at African Spain	Albert Frederick Calvert		ht
-66834	Victor Hugo à vingt ans: Glanes romantiques	Pierre Dufay and Victor Hugo	fr	+b
-17615	In Search of the Okapi	Ernest Glanville		+a
-36600	The Golden Rock	Ernest Glanville		a
-78507	African wanderings: or, an expedition from Sennaar to Taka, Basa, and Beni-Amer, with a particular glance at…	Ferdinand Werne		
-72187	Dear Nan Glanders	Beta McGavin		ux
-77671	How glands affect personality	Grace Kinckle Adams		!
-60489	A Short Treatise on the Section of the Prostate Gland in Lithotomy	C. Aston Key		
-62158	A letter addressed to the Right Honourable Lord Robert Grosvenor, M.P.	Ieuan Glan Geirionydd		hr
-55443	Psycho-Analysis and the War Neuroses	Sándor Ferenczi and others		!hp
-46185	The Devil	Ferenc Molnár		+d
-48749	Liliom: a legend in seven scenes and a prologue	Ferenc Molnár		+d
-39449	Les Mystères du Louvre	Octave Féré	fr	h
-69689	A Pál-utcai fiúk: Regény kis diákok számára	Ferenc Molnár	hu	c
-75451	The play's the thing	Ferenc Molnár and P. G. Wodehouse		+!du
-75610	Fashions for men, and The swan: Two plays by Franz Molnar	Ferenc Molnár		+d
-47835	Gróf Kaczaifalvi László avagy a természetes ember	Ferenc Verseghy	hu	
-73813	Játék a kastélyban: Anekdota három felvonásban	Ferenc Molnár	hu	d
-75135	Az aruvimi erdő titka és egyéb szatirák	Ferenc Molnár	hu	uy
-75194	Napnyugati mesék	Ferenc Herczeg	hu	uy
-75079	A Gyurkovics-lányok	Ferenc Herczeg	hu	
-75236	Magdolna és egyéb elbeszélések	Ferenc Molnár	hu	y
-76136	Tanulmányok II.	Ferenc Herczeg	hu	
-77642	Az ördög: Vígjáték három felvonásban	Ferenc Molnár	hu	
-73883	Riviera: Vígjáték két felvonásban	Ferenc Molnár	hu	+du
-75819	Az arany hegedű: regény	Ferenc Herczeg	hu	
-75286	Szerelmesek	Ferenc Herczeg	hu	
-75582	A fehér páva: Kisvárosi történet	Ferenc Herczeg	hu	
-75626	Böske, Erzsi, Erzsébet	Ferenc Herczeg	hu	
-69771	Rabok	Ferenc Molnár	hu	
-69853	Andor: Regény	Ferenc Molnár	hu	
-70712	Egy haditudósító emlékei: 1914 november - 1915 november	Ferenc Molnár	hu	hz
-73823	Liliom: Egy csirkefogó élete és halála	Ferenc Molnár	hu	+d
-18365	Az arany szalamandra	Ferenc Donászy	hu	
-75701	Els sots feréstechs	Raimón Casellas	ca	
-75035	Az élet kapuja: Elbeszélés	Ferenc Herczeg	hu	
-75255	Napváros	Ferenc Herczeg	hu	
-77577	Andor és András: Budapesti történet	Ferenc Herczeg	hu	
-76135	Tanulmányok I.	Ferenc Herczeg	hu	bh
-75082	Egy pesti leány története	Ferenc Molnár	hu	
-70799	Az éhes város	Ferenc Molnár	hu	
-73909	Egy gazdátlan csónak története: Regény	Ferenc Molnár	hu	
-75207	Álomország: Regény	Ferenc Herczeg	hu	
-77540	Mesék	Ferenc Herczeg	hu	f
-69811	Ismerősök (feljegyzések, krónikák)	Ferenc Molnár	hu	
-76158	Toll: Rövid igaz történetek, megjegyzések, feljegyzések, kuriózumok gyüjteménye	Ferenc Molnár	hu	bu
-75753	A hét sváb: regény	Ferenc Herczeg	hu	h
-73913	A gőzoszlop	Ferenc Molnár	hu	
-73846	Olympia: Vígjáték három felvonásban	Ferenc Molnár	hu	du
-73901	Ketten beszélnek: (Tárczák, rajzok)	Ferenc Molnár	hu	
-64356	Deák Ferencz és családja (1. kötet)	Károly Eötvös	hu	bh
-64357	Deák Ferencz és családja (2. kötet)	Károly Eötvös	hu	bh
-70027	Az óriás és egyéb elbeszélések	Ferenc Molnár	hu	y
-77489	Egy, kettő, három: Vígjáték egy felvonásban	Ferenc Molnár	hu	
-73993	A farkas: Vigjáték három felvonásban	Ferenc Molnár	hu	d
-75124	Az első fecske, és egyéb elbeszélések	Ferenc Herczeg	hu	y
-72580	A vörös daru	Sári Ferenczi	hu	h
-75224	Kultaviulu	Ferenc Herczeg	fi	!
-77650	A vörös malom: Színjáték két részben, 26 képben	Ferenc Molnár	hu	
-77731	Szinház: Három egyfelvonásos	Ferenc Molnár	hu	
-70519	A csókok éjszakája és egyéb elbeszélések	Ferenc Molnár	hu	y
-72613	Mary	Sári Ferenczi	hu	
-69804	Muzsika: Elbeszélések	Ferenc Molnár	hu	y
-77615	Fenn és lenn: regény	Ferenc Herczeg	hu	
-77502	Kék róka: Szinjáték három felvonásban	Ferenc Herczeg	hu	
-77758	A jó tündér: Vígjáték három felvonásban, utójátékkal	Ferenc Molnár	hu	
-77307	A honszerző: regény	Ferenc Herczeg	hu	
-77462	Az üvegcipő: Vígjáték három felvonásban	Ferenc Molnár	hu	
-77555	Magdaléna két élete: Regény	Ferenc Herczeg	hu	
-77564	Szabolcs házassága: Regény	Ferenc Herczeg	hu	
-77726	A hattyú: Vígjáték három felvonásban	Ferenc Molnár	hu	
-78359	Gyurka ja Sándor	Ferenc Herczeg	fi	
-77409	Arianna: Tizenhat elbeszélés	Ferenc Herczeg	hu	
-78999	Pakanoita: Romaani	Ferenc Herczeg	fi	
-78867	Suokukka	Ferenc Herczeg	fi	
-78331	Gyurkovicsin tytöt	Ferenc Herczeg	fi	
-78344	Gyurkovicsin pojat	Ferenc Herczeg	fi	
-1267	Kai Lung's Golden Hours	Ernest Bramah		fuv
-1076	The Wallet of Kai Lung	Ernest Bramah		uxy
-57940	La donna fiorentina del buon tempo antico	Isidoro Del Lungo	it	h
-66786	A Text-Book of Horseshoeing, for Horseshoers and Veterinarians	A. Lungwitz		s
-52916	Geyer und das Obererzgebirge in Sage und Geschichte	Hermann Lungwitz and Max Grohmann	de	fhv
-65051	La pace domestica; L'elisir di lunga vita; La borsa: Racconti scelti	Honoré de Balzac	it	y
-47758	Altes und Neues über Karl Stülpner	Hermann Lungwitz	de	bh
-10165	Across the Zodiac	Percy Greg		x
-78789	The book of talismans, amulets, and zodiacal gems	William Thomas Pavitt and Kate Pavitt		
-24011	Zodiac Town: the rhymes of Amos and Ann	Nancy Byrd Turner		+!co
-73116	A way of life: An address to Yale students Sunday evening, April 20th, 1913	William Osler		q
-46179	Two years and four months in a lunatic asylum: from August 20th, 1863 to December 20th, 1865	Hiram Chase		bp
-45096	Punch, or the London Charivari, Volume 148, January 20th 1915			+u
-69449	The island of anarchy: A fragment of history in the 20th century	Elizabeth Waterhouse		
-71975	A mediaeval burglary: A lecture delivered at the John Rylands Library on the 20th January, 1915	T. F. Tout		h
-44737	Im Sattel durch Zentralasien: 6000 Kilometer in 176 Tagen	Erich von Salzmann	de	at
-75202	Balbus; or, the future of architecture	Christian Augustus Barman		!j
-32778	A Pushcart at the Curb	John Dos Passos		!o
-40138	Der Hirtenknabe Nikolas; oder, Der deutsche Kinderkreuzzug im Jahre 1212	Leopold Schefer	de	h
-11132	Robert Ier et Raoul de Bourgogne, rois de France (923-936)	Philippe Lauer	fr	h
-39007	Μυστικό του Γάμου - Φάρσα της Ζωής	Giannes Kampyses	el	dp
-31401	Ο Άγιος Δημήτριος: Μυστήριον εις πράξεις 3	Platon Rodokanakes	el	dfhrv
-57632	The Legend of the Lincoln Imp	H. J. Kesson		fouv
-78699	Ruhtinasöitä	Joseph Kessel	fi	!
-63564	A nagy per, mely ezer éve folyik s még sincs vége (2. kötet)	Károly Eötvös	hu	h
-63563	A nagy per, mely ezer éve folyik s még sincs vége (1. kötet)	Károly Eötvös	hu	h
-63565	A nagy per, mely ezer éve folyik s még sincs vége (3. kötet)	Károly Eötvös	hu	h
-16062	In het gebied van het Tsadmeer met de expeditie Tilho	L. Roserot de Melin	nl	ht
-77919	Sinbad: A romance	C. Kay-Scott		!
-78486	Preerian prinsessa: 3-näytöksinen huvinäytelmä	Kaarle Halme	fi	
+10706	The History of Rome (Volumes 1-5)	Theodor Mommsen		h	2
+48966	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 1	Theodor Mommsen		h	9
+49483	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 2	Theodor Mommsen		h	
+10704	The History of Rome, Book IV	Theodor Mommsen		h	
+10705	The History of Rome, Book V	Theodor Mommsen		h	
+10703	The History of Rome, Book III	Theodor Mommsen		h	
+3060	Römische Geschichte — Buch 1	Theodor Mommsen	de	h	
+10701	The History of Rome, Book I	Theodor Mommsen		h	
+10702	The History of Rome, Book II	Theodor Mommsen		h	
+3065	Römische Geschichte — Buch 8	Theodor Mommsen	de	hz	
+68220	Compendio del derecho público romano	Theodor Mommsen	es	h	
+3064	Römische Geschichte — Buch 5	Theodor Mommsen	de	h	
+3061	Römische Geschichte — Buch 2	Theodor Mommsen	de	h	
+3062	Römische Geschichte — Buch 3	Theodor Mommsen	de	h	
+3063	Römische Geschichte — Buch 4	Theodor Mommsen	de	h	
+26599	A Black Adonis	Linn Boyd Porter		+	
+10119	Adonais	Percy Bysshe Shelley		o	
+21762	On the Firing Line in Education	Adoniram Judson Ladd			
+1045	Venus and Adonis	William Shakespeare		fov	
+70894	The life of Adoniram Judson	Edward Judson		bh	
+49663	Adonijah: A Tale of the Jewish Dispersion.	Jane Margaret Strickland		h	
+25694	Venus et Adonis	William Shakespeare	fr	fov	
+20923	A Negro Explorer at the North Pole	Matthew Alexander Henson		abht	
+23200	The Journal of Negro History, Volume 5, 1920			h	
+15359	The Negro	W. E. B. Du Bois		!h	
+13642	The Journal of Negro History, Volume 1, January 1916			h	
+57343	The Negro in Chicago: A Study of Race Relations and a Race Riot	Chicago Commission on Race Relations		h	18
+15041	The Negro Problem			!h	
+18772	Twentieth century Negro literature: or, A cyclopedia of thought on the vital topics relating to the American…			bh	5
+44343	The Journal of Negro History, Volume 8, 1923			h	
+26507	The Future of the American Negro	Booker T. Washington		h	
+12101	A Social History of the American Negro	Benjamin Griffith Brawley		h	
+20752	The Journal of Negro History, Volume 2, 1917			h	
+16598	History of the American Negro in the Great World War	William Allison Sweeney		hz	12
+11986	The Book of American Negro Poetry			o	
+24484	The Journal of Negro History, Volume 7, 1922			h	
+69378	Negro workaday songs	Howard Washington Odum and Guy Benton Johnson		!j	5
+36021	The Negro in the United States; a selected bibliography. Compiled by Dorothy B. Porter	Dorothy Porter Wesley		!h	
+66398	The Gift of Black Folk: The Negroes in the Making of America	W. E. B. Du Bois		!h	
+29501	Negro Migration during the War	Emmett J. Scott		!h	
+22240	Masterpieces of Negro Eloquence			h	
+15454	Imperium in Imperio: A Study of the Negro Race Problem. A Novel	Sutton E. Griggs			
+22149	The Journal of Negro History, Volume 6, 1921			h	
+65715	Narrative, of a five years' expedition against the Revolted Negroes of Surinam, in Guiana on the Wild Coast of…	John Gabriel Stedman		hz	4
+50130	The Negro in the American Rebellion: His Heroism and His Fidelity	William Wells Brown		hz	
+11490	American Negro Slavery	Ulrich Bonnell Phillips		hz	
+39742	Half a Man: The Status of the Negro in New York	Mary White Ovington		h	
+34847	Following the color line: An account of Negro citizenship in the American democracy			h	5
+38963	The History of the Negro Church	Carter Godwin Woodson		h	3
+71448	Fire!!: A quarterly devoted to the younger Negro artists, Volume 1, Number 1			+do	
+11089	The Education of the Negro Prior to 1861	Carter Godwin Woodson		h	
+76889	Caroling dusk: an anthology of verse by Negro poets			o	
+67473	The Negro in Tennessee, 1790-1865	C. Perry Patterson		!h	
+11102	History of Negro Soldiers in the Spanish-American War, and Other Items of Interest	Edward A. Johnson		hz	3
+39078	Religious Folk-Songs of the Southern Negroes	Howard Washington Odum		jr	
+51450	La Sirena Negra	Emilia Pardo Bazán	es		
+71171	The Negro in American fiction	Sterling A. Brown		!	
+36457	A Treatise on Meteorological Instruments	Enrico Angelo Lodovico Negretti and Joseph Zambra		s	5
+43136	Mou-Setsé: A Negro Hero; The Orphans' Pilgimage: A Story of Trust in God	L. T. Meade		+c	
+71436	A narrative of travels on the Amazon and Rio Negro,: with an account of the native tribes, and observations on…	Alfred Russel Wallace		hnst	3
+19435	The mule-bone: a comedy of Negro life in three acts	Langston Hughes and Zora Neale Hurston		+!du	
+39237	The Conquest: The Story of a Negro Pioneer	Oscar Micheaux		h	
+37747	Guerra de razas (Negros contra Blancos en Cuba)	Rafael Conte and José M. Capmany	es	h	6
+28577	The Negrito and Allied Types in the Philippines and The Ilongot or Ibilao of Luzon	David P. Barrows			
+31279	A Review of Hoffman's Race Traits and Tendencies of the American Negro	Kelly Miller		h	
+24613	The Negro and the Nation	George Spring Merriam		h	
+23620	Orpheu Nº1	José de Almada Negreiros and others	pt	!do	
+37986	L'Imperatore Giuliano l'Apostata: studio storico	Gaetano Negri	it	bh	
+31268	Civilization the Primal Need of the Race, and The Attitude of the American Mind Toward the Negro Intellect	Alexander Crummell		h	
+45833	La araña negra, t. 5/9	Vicente Blasco Ibáñez	es		
+38704	La case de l'oncle Tom; ou, vie des nègres en Amérique	Harriet Beecher Stowe	fr	+	
+35189	Historical Romance of the American Negro	Charles Henry Fowler		hl	4
+45837	La araña negra, t. 9/9	Vicente Blasco Ibáñez	es		
+53530	Goat Alley: A Tragedy of Negro Life	Ernest Howard Culbertson		+!d	
+20329	Negritos of Zambales	William Allan Reed		h	4
+45830	La araña negra, t. 2/9	Vicente Blasco Ibáñez	es		
+45829	La araña negra, t. 1/9	Vicente Blasco Ibáñez	es		
+35399	The Negro in the South	W. E. B. Du Bois and Booker T. Washington		!h	
+45835	La araña negra, t. 7/9	Vicente Blasco Ibáñez	es	h	
+10968	A Century of Negro Migration	Carter Godwin Woodson		h	
+35256	Your Negro Neighbor	Benjamin Griffith Brawley		h	
+36239	Fatalità	Ada Negri	it	o	
+61063	Negroes and Negro "Slavery:" the first an inferior race: the latter its normal condition.	John H. Van Evrie		h	
+72823	A journey to Central Africa: Or, Life and landscapes from Egypt to the Negro kingdoms of the White Nile	Bayard Taylor		t	2
+24712	The Negro at Work in New York City: A Study in Economic Progress	George Edmund Haynes		!h	
+3114	The Education of the Negro	Charles Dudley Warner		h	
+41590	Negro Tales	Joseph S. Cotter		+y	
+64981	Negro Journalism: An Essay on the History and Present Conditions of the Negro Press	George William Gore		!h	
+67193	The Truth About Lynching and the Negro in the South	Winfield H. Collins		h	
+35352	Papers of the American Negro Academy. (The American Negro Academy. Occasional Papers, No. 18-19.)	Archibald Henry Grimké and others		h	
+45831	La araña negra, t. 3/9	Vicente Blasco Ibáñez	es	h	
+27649	Church work among the Negroes in the South	Robert Strange		hr	
+23961	Manifesto anti-Dantas e por extenso	José de Almada Negreiros	pt	!	
+31328	The Early Negro Convention Movement	John Wesley Cromwell		h	
+36063	Tempeste	Ada Negri	it	o	
+45834	La araña negra, t. 6/9	Vicente Blasco Ibáñez	es		
+45836	La araña negra, t. 8/9	Vicente Blasco Ibáñez	es		
+31302	The Negro: What is His Ethnological Status? 2nd Ed.	Ariel		hr	
+36792	Esilio	Ada Negri	it	o	
+60003	Negro Poets and Their Poems	Robert Thomas Kerlin		o	7
+31330	Modern Industrialism and the Negroes of the United States	Archibald Henry Grimké		h	
+76586	Negro myths from the Georgia coast, told in the vernacular	Charles C. Jones		+fv	
+18723	Proyecto de traslacion de las fronteras de Buenos Aires al Rio Negro y Colorado	Sebastian Undiano y Gastelu	es	hz	
+19106	Reconocimiento del fuerte del Carmen del Rio Negro	Ambrosio Cramer	es	ht	
+67093	Sidelights on Negro Soldiers	Charles H. Williams		hz	
+59116	Why is the Negro Lynched?	Frederick Douglass		h	
+35063	The Negro in Literature and Art in the United States	Benjamin Griffith Brawley		hj	
+36060	Dal profondo	Ada Negri	it	o	
+70834	The negro: the southerner's problem	Thomas Nelson Page		h	
+73870	Negro life in New York's Harlem: A lively picture of a popular and interesting section	Wallace Thurman		h	
+36062	Orazioni	Ada Negri	it	b	
+45832	La araña negra, t. 4/9	Vicente Blasco Ibáñez	es		
+31322	Alexander Crummell: An Apostle of Negro Culture	William Henry Ferris		bh	
+15907	De la littérature des nègres, ou Recherches sur leurs facultés intellectuelles, leurs qualités morales et leur…	Henri Grégoire	fr	hq	
+60739	La négresse blonde	Georges Fourest	fr	ou	5
+70600	Wanted—Leaders!: A study of Negro development	Theodore DeBose Bratton		h	
+71626	Granny Maumee; The rider of dreams; Simon the Cyrenian: Plays for a negro theater	Ridgely Torrence		+d	
+39930	El proletario en España y el Negro en Cuba	Ramón J. Espinosa	es	h	
+35449	The Negro and the elective franchise. A series of papers and a sermon	Archibald Henry Grimké and others		h	
+31255	The educated Negro and his mission	W. S. Scarborough			
+63468	Occupations of the Negroes	Henry Gannett		hi	
+68205	John Jasper: The unmatched Negro philosopher and preacher	William E. Hatcher		bhr	
+35592	Some Current Folk-Songs of the Negro	W. H. Thomas		fhjv	
+36061	Maternità	Ada Negri	it	o	
+70741	A decade of negro extension work, 1914-1924	O. B. Martin		hs	2
+15459	Cham et Japhet, ou De l'émigration des nègres chez les blancs considérée comme moyen providentiel de régénérer…	A. de Chancel	fr	hqr	
+22801	A Invenção do Dia Claro	José de Almada Negreiros	pt	!jq	
+22730	O Jardim da Pierrette	José de Almada Negreiros	pt	!dlu	
+70404	The Negro as a soldier	Christian A. Fleetwood		hz	
+70095	Le Nègre du "Narcisse"	Joseph Conrad	fr	+	
+31333	The Disfranchisement of the Negro	John L. Love		h	
+69256	Considerations on the Negroe cause commonly so called	Samuel Estwick		hq	
+62559	Diario del piloto de la Real Armada, D. Basilio Villarino, del reconocimiento, que hizo del Río Negro, en la…	Basilio Villarino	es	abht	
+78434	The Negroland of the Arabs examined and explained: or, an inquiry into the early history and geography of…	William Desborough Cooley			3
+31261	The defects of the Negro church	Orishatukeh Faduma		hr	
+69835	The Negro and the nation	Hubert H. Harrison		h	
+64819	Service by the Educated Negro	Roscoe Conkling Bruce		h	
+22615	A Scena do Odio	José de Almada Negreiros	pt	!o	
+29714	The Negro Farmer	Carl Kelsey		hs	
+65050	Brief for the higher education of the negro	Kelly Miller		h	
+22802	Litoral	José de Almada Negreiros	pt	!o	
+23133	K4 O Quadrado Azul	José de Almada Negreiros	pt	!o	
+61818	On Being Negro in America	J. Saunders Redding		!	
+65455	Chinese vs. Negroes as American Citizens	Samuel Raymond Scottron		h	
+23879	A Engomadeira: Novela Vulgar Lisboeta	José de Almada Negreiros	pt	!	
+17715	Le Négrier, Vol. II	Edouard Corbière	fr	ah	
+68234	Martha Schofield, pioneer Negro educator	Matilda A. Evans		bh	
+78747	The blacker the berry: a novel of negro life	Wallace Thurman			
+17714	Le Négrier, Vol. I	Edouard Corbière	fr	a	
+31301	A Comparative Study of the Negro Problem	Charles C. Cook		h	
+66997	Plantation echoes: a collection of original Negro dialect poems	Elliott Blaine Henderson		+o	
+22969	Exposição Amadeo de Souza Cardoso - Liga Naval de Lisboa	José de Almada Negreiros	pt	!j	
+59528	A Glance at the Past and Present of the Negro: An Address	Robert H. Terrell		h	
+66329	What the Negro Has Done for Liberty in America	John Moore		hz	
+59802	Census Statistics of the Negro: A Paper	Walter F. Willcox		!h	
+70087	Winona: A tale of Negro life in the South and Southwest	Pauline E. Hopkins		+h	
+74184	The negro workers: address delivered Tuesday, October 30, 1923, at Commonwealth Casino, 135th Street and…	Eugene V. Debs			
+32698	Thoughts on the Religious Instruction of the Negroes of this Country	William S. Plumer		hr	
+60538	The Trial of Captain John Kimber, for the Murder of Two Female Negro Slaves, on Board the Recovery, African…	Student of the Temple		hz	
+17717	Le Négrier, Vol. IV	Edouard Corbière	fr	ah	
+63511	The Negro Laborer: A Word to Him	W. H. Councill		h	
+29943	Le Tour du Monde; Éducation des nègres aux États-Unis		fr	h	
+70167	The horrors of the Negro slavery existing in our West Indian islands			h	
+67349	The Negro Migrant in Pittsburgh	Abraham Epstein		h	4
+17716	Le Négrier, Vol. III	Edouard Corbière	fr	a	
+56972	Light Ahead for the Negro	Edward A. Johnson		x	
+66562	Mission Work among the Negroes and the Indians:	Catholic Church. Commission for Catholic Missions among the Colored People and the Indians		hr	
+31323	The Demand and the Supply of Increased Efficiency in the Negro Ministry	Jesse Edward Moorland		hr	
+19894	In gondoleta	Antonio Negri	it	o	
+60180	Education of the Negroes Since 1860	J. L. M. Curry		h	
+70099	Petition and memorial of David Quinn, asking for the re-establishment of Negro slavery in the United States	David Quinn		h	
+78199	A trip to California: and several addresses to the Negro farmers' congress of North Carolina	Thomas Sewell Inborden			
+54873	Vingt mille lieues sous les mers	Jules Verne	fr	ax	30
+5096	Vingt Mille Lieues Sous Les Mers — Part 2	Jules Verne	fr	ax	
+5095	Vingt Mille Lieues Sous Les Mers — Part 1	Jules Verne	fr	ax	
+17591	Frei Luiz de Sousa	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	d	
+63915	Les Filles Publiques sous la Terreur	Hector Fleischmann	fr	h	4
+38166	Mémoires pour servir à l'Histoire de France sous Napoléon, Tome 1/2	Gaspard Gourgaud	fr	bhz	
+38696	Mémoires pour servir à l'Histoire de France sous Napoléon, Tome 2/2	Gaspard Gourgaud	fr	hz	
+20635	Une fête de Noël sous Jacques Cartier	Ernest Myrand	fr	h	
+504	The Fifth String	John Philip Sousa		jl	
+63349	La société bordelaise sous Louis XV et le salon de Mme Duplessy	André Grellet-Dumazeau	fr	h	
+43849	Journal du corsaire Jean Doublet de Honfleur, lieutenant de frégate sous Louis XIV	Jean Doublet	fr	abh	
+44198	Cinq-Mars; ou, Une conjuration sous Louis XIII (Tome 1 of 2)	Alfred de Vigny	fr	h	
+11893	Journal d'un sous-officier, 1870	Amédée Delorme	fr	bhz	
+2589	The Experiences of a Bandmaster	John Philip Sousa		bj	
+37990	Sous la neige	Edith Wharton	fr	+	
+16812	Le culte du moi 1: Sous l'oeil des barbares	Maurice Barrès	fr	q	
+8876	Ma captivité en Abyssinie ...sous l'empereur Théodoros	Henry Blanc	fr	bh	
+71272	Sous le soleil de Satan	Georges Bernanos	fr	+	
+71738	Sous les déodars	Rudyard Kipling	fr	+wy	
+44199	Cinq-Mars; ou, Une conjuration sous Louis XIII (Tome 2 of 2)	Alfred de Vigny	fr	h	
+58661	Histoire de la caricature au moyen âge et sous la renaissance	Champfleury	fr	hj	3
+21011	Tratado das Ilhas Novas	Francisco de Sousa	pt	ht	
+23851	A gravura em Portugal: breves apontamentos para a sua história	Francisco Marques Sousa Viterbo	pt	hj	
+45411	Trois mois sous la neige: Journal d'un jeune habitant du Jura	J. Jacques Porchat	fr		
+11905	Sous les marronniers: Contes et récits	Eugène Muller	fr	y	
+17809	Sous le burnous	Hector France	fr	h	
+67910	Journal d'une Comédienne Française sous la Terreur Bolchevik, 1917-1918	Paulette Pax	fr	bh	
+67273	Le Feu sous la Cendre	Henri Ardel	fr	+	
+64909	Les caravanes d'un chirurgien d'ambulances pendant le siége de Paris et sous la commune	Désiré Joseph Joulin	fr	h	
+71054	Sous d'humbles toits	Henri Bachelin	fr	+	
+33817	Ensino intuitivo	João José de Sousa Telles	pt		
+18611	Les vrais sous-offs: Réponse à M. Descaves	Georges Darien and Édouard Dubus	fr	hz	
+73370	Sous l'Étoile du Matin	Adolphe Retté	fr	r	
+71831	Sous les marronniers en fleurs	Henri Bachelin	fr	+	
+73252	Sous le fouet: mœurs d'Outre-Rhin	Charles-Étienne	fr		
+35134	L'Amérique sous le nom de pays de Fou-Sang	Charles Hippolyte Paravey	fr	h	
+68312	Sous les eaux tumultueuses	Dora Melegari	fr	q	
+29282	Un philosophe sous les toits	Émile Souvestre	fr		
+19021	Le bonheur à cinq sous	René Boylesve	fr		
+28230	Conséquences du système de cour établi sous François 1er	P.-L. Roederer	fr	h	
+20440	Une Intrigante sous le règne de Frontenac	J. B. Caouette	fr	h	
+24620	José Estevão	Eduardo de Sousa	pt	bh	
+1325	Twenty Years at Hull House; with Autobiographical Notes	Jane Addams		bh	
+6173	The Note-Books of Samuel Butler	Samuel Butler		bq	
+61522	The £1,000,000 bank-note, and other new stories	Mark Twain		uy	
+54162	The New English Canaan of Thomas Morton with Introductory Matter and Notes	Thomas Morton		h	
+35508	Benjamin Franklin: Representative selections, with introduction, bibliograpy, and notes	Benjamin Franklin		!b	
+46938	The Works of Horace, with English Notes	Horace	la	o	
+31511	A History of Witchcraft in England from 1558 to 1718	Wallace Notestein		!h	
+26861	The Temple of Nature; or, the Origin of Society: A Poem, with Philosophical Notes	Erasmus Darwin		oq	
+31604	Works of Martin Luther, with Introductions and Notes (Volume I)	Martin Luther		hr	
+73959	The provincial letters of Blaise Pascal: A new translation, with historical introduction and notes, by the…	Blaise Pascal		hqr	
+34904	Works of Martin Luther, with Introductions and Notes (Volume II)	Martin Luther		r	
+26382	Ancient America, in Notes on American Archaeology	John D. Baldwin		h	5
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
+56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fv	
+43016	Chaucer's Works, Volume 5 — Notes to the Canterbury Tales	Geoffrey Chaucer		+	
+4999	The Notebooks of Leonardo Da Vinci — Volume 2	da Vinci Leonardo		j	
+58611	New Hampshire, A Poem; with Notes and Grace Notes	Robert Frost		+!o	
+46953	A History of Champagne, with Notes on the Other Sparkling Wines of France	Henry Vizetelly		hk	21
+13182	Prefaces and prologues to famous books: with introductions, notes and illustrations				
+14945	Cato Maior de Senectute with Introduction and Notes	Marcus Tullius Cicero		q	
+42682	The Heritage of Dress: Being Notes on the History and Evolution of Clothes	Wilfred Mark Webb		hj	2
+3182	Some Rambling Notes of an Idle Excursion	Mark Twain		tu	
+46326	Brick and Marble in the Middle Ages: Notes of Tours in the North of Italy	George Edmund Street		hjtw	33
+4998	The Notebooks of Leonardo Da Vinci — Volume 1	da Vinci Leonardo		jq	
+21267	Lincoln's Birthday: a comprehensive view of Lincoln as given in the most noteworthy essays, orations and…			!bh	
+771	Biographical Notes on the Pseudonymous Bells	Charlotte Brontë		b	
+36279	Wood and garden: Notes and thoughts, practical and critical, of a working amateur	Gertrude Jekyll		n	7
+32495	Notes and Queries, Number 80, May 10, 1851			fhv	
+55540	The North-West Amazons: Notes of some months spent among cannibal tribes	Thomas Whiffen		ht	7
+55228	Notes on the New Testament, Explanatory and Practical: Revelation	Albert Barnes		r	3
+71811	The books of Chronicles: With maps, notes and introduction	W. A. L. Elmslie		!h	4
+48403	The Kingdom of Georgia: Notes of travel in a land of women, wine, and song	John Oliver Wardrop		ht	2
+45738	Dissertations on the English Language, with Notes, Historical and Critical;	Noah Webster		g	
+49270	African Nature Notes and Reminiscences	Frederick Courteney Selous		nt	
+34316	Anglo-Saxon Primer, With Grammar, Notes, and Glossary	Henry Sweet			
+12494	Note-Book of Anton Chekhov	Anton Pavlovich Chekhov		+!b	
+23533	A War-time Journal, Germany 1914 and German Travel Notes	Harriet Julia Campbell Jephson		bh	
+65836	Drawings in pen & pencil from Dürer's day to ours, with notes and appreciations	George Sheringham		j	21
+44563	Thackerayana: Notes and Anecdotes			bu	10
+28476	Notes and Queries, Number 194, July 16, 1853			h	
+1083	The Arrow of Gold: A Story Between Two Notes	Joseph Conrad		+h	
+1143	Notes on Life & Letters	Joseph Conrad			
+382	Edinburgh: Picturesque Notes	Robert Louis Stevenson		t	
+14613	The foundations of Japan: Notes made during journeys of 6,000 miles in the rural districts as a basis for a…	J. W. Robertson Scott		!t	7
+46731	Some Notes on Shipbuilding and Shipping in Colonial Virginia	Cerinda W. Evans		!h	
+48364	Noted Speeches of Abraham Lincoln, Including the Lincoln-Douglas Debate	Abraham Lincoln		bh	
+11013	Letters of a Traveller; Or, Notes of Things Seen in Europe and America	William Cullen Bryant		t	
+15566	Notes to Shakespeare, Volume III: The Tragedies	Samuel Johnson		!	
+5424	Icelandic Primer with Grammar, Notes and Glossary	Henry Sweet		fv	
+73150	Notes on democracy	H. L. Mencken			
+43684	Eothen; with an Introduction and Notes	Alexander William Kinglake		t	
+32343	An Englishman in Paris: Notes and Recollections	Albert D. Vandam		b	
+38424	Notes of a Son and Brother	Henry James		b	
+52877	Subsidiary Notes as to the Introduction of Female Nursing into Military Hospitals in Peace and War	Florence Nightingale		hz	
+51621	Sinhalese Folklore Notes, Ceylon	Arthur A. Perera		fv	
+5223	The Satyricon — Volume 06: Editor's Notes	Petronius Arbiter			
+4695	Notes to the Complete Poetical Works of Percy Bysshe Shelley	Mary Wollstonecraft Shelley		o	
+977	American Notes	Rudyard Kipling		t	
+71924	The secrets of black arts!: A key note to witchcraft, devination [sic], omens, forwarnings, apparitions…			fhv	
+11251	Famous Reviews, Selected and Edited with Introductory Notes by R. Brimley Johnson				
+43327	Rodin: The Man and His Art, with Leaves from His Note-book	Judith Cladel		!bj	9
+43555	Selections from Early Middle English, 1130-1250. Part 2: Notes			+	
+48693	Notes on Railroad Accidents	Charles Francis Adams		h	
+44594	Explanatory Notes of a Pack of Cavalier Playing Cards, Temp. Charles II.	Edmund Goldsmid		hu	9
+54601	A Treasury of Canadian Verse, with Brief Biographical Notes			o	
+50555	Bibliographic Notes on One Hundred Books Famous in English Literature	Henry Watson Kent			
+56544	"Monsieur Henri": A Foot-Note to French History	Louise Imogen Guiney		bhz	
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+55068	Notes on the Floridian Peninsula; Its Literary History, Indian Tribes and Antiquities	Daniel G. Brinton		h	
+19687	The Square of Sevens: An Authoritative Method of Cartomancy with a Prefatory Note	Edward Prime-Stevenson			
+39946	Trees: A Woodland Notebook	Herbert Maxwell		ns	8
+39548	The Forged Note: A Romance of the Darker Races	Oscar Micheaux		+l	
+58450	George Edmund Street: Unpublished Notes and Reprinted Papers	George Edmund Street		bhjw	
+47105	Notes and Queries for Worcestershire	John Noake		h	
+42781	Notes and Queries, Number 166, January 1, 1853			fhv	
+54086	Human Leopards: an account of the trials of Human Leopards before the Special Commission Court; with a note on…	Kenneth James Beatty		!h	3
+8089	Passages from the American Notebooks, Volume 2.	Nathaniel Hawthorne		b	
+68964	Sniping in France: With notes on the scientific training of scouts, observers, and snipers	H. Hesketh-Prichard		hz	6
+47456	Notes on Bookbinding for Libraries	John Cotton Dana			
+71882	The taste of honey: The note book of a linguist	Edna Worthley Underwood		!b	
+45660	Life and adventures of Frank and Jesse James, the noted western outlaws	J. A. Dacus		bhz	
+50053	Notes on the Iroquois	Henry Rowe Schoolcraft		h	
+20954	Notes and Queries, Number 179, April 2, 1853.			fv	
+3050	Notes of a War Correspondent	Richard Harding Davis		hz	2
+27775	Des Feldpredigers Schmelzle Reise nach Flätz mit fortgehenden Noten	Jean Paul	de	au	
+8088	Passages from the American Notebooks, Volume 1	Nathaniel Hawthorne		b	
+4354	By the Ionian Sea: Notes of a Ramble in Southern Italy	George Gissing		t	
+40584	Lancashire: Brief Historical and Descriptive Notes	Leo H. Grindon		h	3
+69603	Bisayan grammar and notes on Bisayan rhetoric and poetics and Filipino dialectology	Norberto Romuáldez			
+14366	Argentina from a British Point of View, and Notes on Argentine Life			h	5
+15342	Notes of a Twenty-Five Years' Service in the Hudson's Bay Territory. Volume I.	John McLean		bht	
+45084	Notes on Collecting and Preserving Natural-History Objects			ns	
+54171	Notes of hospital life from November, 1861, to August, 1863			bhz	
+41250	Mearing Stones: Leaves from My Note-Book on Tramp in Donegal	Joseph Campbell		ftv	2
+41584	Notes on the Book of Deuteronomy, Volume II	Charles Henry Mackintosh		r	
+54702	A Translation of Octavia, a Latin Tragedy, with Notes and Introduction			dh	
+20237	Art in England: Notes and Studies	Dutton Cook		bhj	
+19126	Raemaekers' Cartoons: With Accompanying Notes by Well-known English Writers	Louis Raemaekers		hjz	3
+45871	A Fleet in Being: Notes of Two Trips With The Channel Squadron	Rudyard Kipling		t	
+23027	Notes and Queries, Number 69, February 22, 1851			fhv	
+7876	Passages from the English Notebooks, Volume 1.	Nathaniel Hawthorne		bt	
+27347	Appearances: Being Notes of Travel	G. Lowes Dickinson		t	
+42039	Notes and Queries, Number 137, June 12, 1852			h	
+46977	A rational wages system: some notes on the method of paying the worker a reward for efficiency in addition to…	Henry Atkinson		i	
+27173	An Account of the expedition to Carthagena, with explanatory notes and observations	Charles Knowles		hz	
+45708	Spring notes from Tennessee	Bradford Torrey		hnt	
+73368	Alpine notes and the climbing foot	George Wherry		t	
+22369	Notes and Queries, Number 182, April 23, 1853			h	
+43708	Willis's Current Notes, No. 13, January 1852			h	
+23205	Notes and Queries, Number 71, March 8, 1851				
+51429	The Bird Watcher in the Shetlands, with Some Notes on Seals—and Digressions	Edmund Selous		nt	
+27004	Notes and Queries, Number 204, September 24, 1853				
+27605	Notes and Queries, Number 227, March 4, 1854				
+42784	Notes and Queries, Number 169, January 22, 1853			fhv	
+32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		n	
+42789	Notes and Queries, Number 174, February 26, 1853			fhv	
+52513	Notes of a naturalist in South America	John Ball		nt	
+68821	Notes sur l'Amour	Claude Anet	fr	+q	
+40596	Notes on the book of Exodus	Charles Henry Mackintosh		r	
+44333	Hesperothen; Notes from the West, Vol. 2 (of 2)	William Howard Russell		ht	
+38701	Notes and Queries, Vol. IV, Number 101, October 4, 1851			h	
+42790	Notes and Queries, Number 175, March 5, 1853			h	
+46241	Some Notes on Early Woodcut Books, with a Chapter on Illuminated Manuscripts	William Morris		hj	
+42791	Notes and Queries, Number 176, March 12, 1853				
+29928	Why Bewick Succeeded: A Note in the History of Wood Engraving	Jacob Kainen		!hj	
+39891	Jewel Mysteries, from a Dealer's Note Book	Max Pemberton		ey	
+1863	Notes on a Journey from Cornhill to Grand Cairo	William Makepeace Thackeray		tu	
+16864	Notes of a Twenty-Five Years' Service in the Hudson's Bay Territory. Volume II.	John McLean		ht	
+75213	Account of the Skerryvore lighthouse: with notes on the illumination of lighthouses	Alan Stevenson		h	12
+20150	Notes on My Books	Joseph Conrad			
+33820	An Architect's Note-Book in Spain	M. Digby Wyatt		hjt	26
+13521	Notes and Queries, Number 09, December 29, 1849			hj	
+42038	Notes and Queries, Number 136, June 5, 1852			fhv	
+27010	Notes and Queries, Number 213, November 26, 1853			fhv	
+41372	Willis's Current Notes, No. 14, February 1852			h	
+53694	Bouquiniana: notes et notules d'un bibliologue	Bernard Henri Gausseron	fr		
+53936	Notes on the Mangue: An Extinct Dialect Formerly Spoken in Nicaragua	Daniel G. Brinton			
+56078	Notes Geographical and Historical, Relating to the Town of Brooklyn in Kings County on Long-Island	Gabriel Furman		h	
+39920	Yarmouth Notes, 1830-1872. Collated from the File of the Norwich Mercury	Frederick Danby Palmer		h	
+7877	Passages from the English Notebooks, Volume 2.	Nathaniel Hawthorne		bt	
+43537	Hesperothen; Notes from the West, Vol. 1 (of 2)	William Howard Russell		ht	
+64506	Notes on Noses	Eden Warwick		p	3
+7878	Passages from the English Notebooks, Complete	Nathaniel Hawthorne		bt	
+40582	Notes and Queries, Vol. V, Number 115, January 10, 1852				
+42821	Notes and Queries, Number 243, June 24, 1854				
+40249	In a Cheshire Garden: Natural History Notes	Geoffrey Egerton-Warburton		n	
+11929	Notes and Queries, Number 15, February 9, 1850			h	
+27007	Notes and Queries, Number 210, November 5, 1853			fhv	
+60866	On the Margin: Notes and Essays	Aldous Huxley		!	
+37915	Notes on the Book of Genesis	Charles Henry Mackintosh		r	
+51952	A Journalist's Note-Book	Frank Frankfort Moore		u	
+37778	Notes and Queries, Vol. IV, Number 91, July 26, 1851			fhv	
+7780	Notes to Shakespeare — Volume 01: Comedies	Samuel Johnson		!	
+42818	Notes and Queries, Number 240, June 3, 1854			h	
+22138	Notes and Queries, Number 54, November 9, 1850				
+2037	Novel Notes	Jerome K. Jerome		u	
+29689	Henry the Sixth: a reprint of John Blacman's memoir, with translation and notes	John Blakman		bh	
+63784	Lead Smelting and Refining, With Some Notes on Lead Mining			s	9
+25190	A Tramp's Notebook	Morley Roberts		t	
+42788	Notes and Queries, Number 173, February 19, 1853			fhv	
+60178	Leaves from the Note-Books of Lady Dorothy Nevill	Dorothy Nevill		bh	
+71154	Lectures on painting, delivered at the Royal Academy: With additional observations and notes	Henry Fuseli		j	
+7880	Passages from the French and Italian Notebooks, Volume 2.	Nathaniel Hawthorne		t	
+42037	Notes and Queries, Number 135, May 29, 1852				
+52110	The Key Note: A Novel	Clara Louise Burnham		+l	
+40779	Notes and Queries, Vol. V, Number 122, February 28, 1852			fhv	
+42795	Notes and Queries, Number 178, March 26, 1853			h	
+66703	The Story of a Boulder; or, Gleanings from the Note-book of a Field Geologist	Archibald Geikie		s	
+24803	Notes and Queries, Number 60, December 21, 1850				
+42794	Notes and Queries, Index to Eighth Volume, July-December 1853			+	
+40610	Notes on the Book of Leviticus	Charles Henry Mackintosh		r	
+4673	Notes by the way in a sailor's life	Arthur E. Knights		abht	
+64662	The real Argentine: Notes and Impressions of a Year in the Argentine and Uruguay	J. A. Hammerton		t	3
+1546	Sonnets on Sundry Notes of Music	William Shakespeare		o	
+13712	Notes and Queries, Number 27, May 4, 1850			fhv	
+56348	From Dublin to Chicago: Some Notes on a Tour in America	George A. Birmingham		t	
+39997	Library Notes	A. P. Russell		q	
+64773	The history of the London Burkers: Containing a faithful and authentic account of the horrid acts of the noted…			eh	
+7296	John M. Synge: a Few Personal Recollections, with Biographical Notes	John Masefield		+!b	
+22126	Notes and Queries, Number 35, June 29, 1850			h	
+42782	Notes and Queries, Number 167, January 8, 1853			h	
+42787	Notes and Queries, Number 172, February 12, 1853			fhuv	
+75027	La cuisine creole: a collection of culinary recipes from leading chefs and noted Creole housewives, who have…	Lafcadio Hearn		+k	
+40716	Notes and Queries, Vol. V, Number 118, January 31, 1852			h	
+41171	Notes and Queries, Vol. V, Number 128, April 10, 1852				
+23282	Notes and Queries, Number 74, March 29, 1851				
+40910	Notes and Queries, Vol. V, Number 125, March 20, 1852			h	
+60040	Notes on Novelists, with Some Other Notes	Henry James			
+13540	Notes and Queries, Number 53, November 2, 1850			h	
+37753	Notes on the Mammals of Gogebic and Ontonagon Counties, Michigan, 1920	Lee R. Dice and Harley Bakwel Sherman		!hns	
+32392	Notes on agriculture in Cyprus and its products	William Bevan		hs	
+12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		t	
+71968	Chinese pictures: notes on photographs made in China	Isabella L. Bird		t	6
+76141	Note di un viaggio in Persia nel 1862	Filippo De Filippi	it	t	
+47838	Notes on the History of Argentine Independence	Charles W. Whittemore		h	
+11707	Notes and Queries, Number 13, January 26, 1850			h	
+40804	Notes and Queries, Vol. V, Number 123, March 6, 1852			fhv	
+13513	Notes and Queries, Number 04, November 24, 1849			h	
+36026	From Pillar to Post: Leaves from a Lecturer's Note-Book	John Kendrick Bangs		btu	
+28367	Rambles Beyond Railways; or, Notes in Cornwall taken A-foot	Wilkie Collins		t	
+40171	Notes and Queries, Vol. V, Number 114, January 3, 1852				
+11636	Notes and Queries, Number 05, December 1, 1849			h	
+38433	Notes and Queries, Vol. IV, Number 97, September 6, 1851			h	
+40843	Notes and Queries, Vol. V, Number 124, March 13, 1852			fv	
+72921	Terence's Andrian, a comedy, in five acts: Translated into English prose, with critical and explanatory notes.	Terence		d	
+27008	Notes and Queries, Number 211, November 12, 1853			h	
+40987	Notes and Queries, Vol. V, Number 126, March 27, 1852			h	
+41476	Notes and Queries, Vol. V, Number 134, May 22, 1852			h	
+42291	The Christian Mother; or, Notes for Mothers' Meetings	Maria Eliza Hoare		+r	
+40773	Notes and Queries, Vol. V, Number 121, February 21, 1852			fhv	
+68502	A note on the position and extent of the great temple enclosure of Tenochtitlan,	Alfred Percival Maudslay		hj	
+42785	Notes and Queries, Number 170, January 29, 1853				
+28478	Notes and Queries, Number 196, July 30, 1853			fhv	
+31385	Notes on the Diplomatic History of the Jewish Question	Lucien Wolf		h	
+54951	The History of the Lives and Bloody Exploits of the Most Noted Pirates; Their Trials and Executions	Ezra Baldwin Strong		hz	
+53907	The Universal Counterfeit and Altered Bank Note Detector, at Sight	Henry C. Foote		h	
+3380	Staccato Notes of a Vanished Summer (from Literature and Life)	William Dean Howells			
+17128	Noteworthy families (modern science): An index to kinships in near degrees between persons whose achievements…	Francis Galton and Edgar Schuster		!s	
+29772	Notes de Voltaire et de Condorcet sur les pensées de Pascal	Blaise Pascal and others	fr	q	
+76277	Notes d'un voyage en Corse	Prosper Mérimée	fr	ht	3
+28831	Key-Notes of American Liberty			h	
+40728	Notes on the Bibliography of Yucatan and Central America	Adolph Francis Alphonse Bandelier		h	
+74858	Whitehall: historical and architectural notes	W. J. Loftie		hj	3
+6881	Note Book of an English Opium-Eater	Thomas De Quincey		eq	
+44681	Notes of a Journey on the Upper Mekong, Siam	H. Warington Smyth		ht	
+41571	Notes on the Book of Deuteronomy, Volume I	Charles Henry Mackintosh		r	
+42786	Notes and Queries, Number 171, February 5, 1853			fhv	
+42922	Notes and Queries, Index to Ninth Volume, January-June 1854			+h	
+73878	Introductory notes on lying-in institutions: Together with a proposal for organising an institution for…	Florence Nightingale			2
+8603	Notes and Queries, Number 01, November 3, 1849			h	4
+15232	Notes and Queries, Number 51, October 19, 1850				
+35888	Notes and Letters on the Natural History of Norfolk	Thomas Browne		ns	
+43597	Notes on the Fenland; with A Description of the Shippea Man	Thomas McKenny Hughes		s	
+26770	Notes and Queries, Index of Volume 3, January-June, 1851			+h	
+13406	Notes and Queries, Number 43, August 24, 1850			fv	
+27011	Notes and Queries, Number 214, December 3, 1853				
+36751	Engraving for Illustration: Historical and Practical Notes	Joseph Kirkbride		hj	4
+13411	Notes and Queries, Number 42, August 17, 1850				
+7881	Passages from the French and Italian Notebooks, Complete	Nathaniel Hawthorne		t	
+40742	Notes and Queries, Vol. V, Number 119, February 7, 1852				
+28475	Notes and Queries, Number 193, July 9, 1853			h	
+70895	Notes on witchcraft	George Lyman Kittredge		h	
+41295	Notes and Queries, Vol. V, Number 131, May 1, 1852			fhv	
+42792	Notes and Queries, Number 177, March 19, 1853			fhv	
+42820	Notes and Queries, Number 242, June 17, 1854			h	
+27538	Notes and Queries, No. 209, October 29 1853			h	
+71535	Notes taken during travels in Africa	John Davidson		t	
+20364	Notes and Queries, Number 189, June 11, 1853			h	
+39076	Notes and Queries, Vol. IV, Number 105, November 1, 1851			h	
+12018	Notes and Queries, Number 17, February 23, 1850			fhv	
+22625	Notes and Queries, Number 67, February 8, 1851			h	
+20410	Notes and Queries, Number 187, May 28, 1853			h	
+23204	Notes and Queries, Number 70, March 1, 1851			h	
+43709	Willis's Current Notes, No. 15, March 1852			h	
+7879	Passages from the French and Italian Notebooks, Volume 1.	Nathaniel Hawthorne		t	
+38491	Notes and Queries, Vol. IV, Number 98, September 13, 1851				
+17978	Leaves from a Field Note-Book	J. H. Morgan		bhz	
+22624	Notes and Queries, Number 52, October 26, 1850			fhv	
+57074	Rambles in Yucatan; or, Notes of Travel Through the Peninsula	Benjamin Moore Norman		ht	3
+16409	Notes and Queries, Number 20, March 16, 1850			fhv	
+41205	Notes and Queries, Vol. V, Number 129, April 17, 1852			fhv	
+12589	Notes and Queries, Number 31, June 1, 1850			fhv	
+40166	Notes and Queries, Index of Volume 4, July-December, 1851			+h	
+21445	Notes and Queries, Number 181, April 16, 1853				
+42780	Notes and Queries, Number 139, June 26, 1852			fv	
+25254	Notes on Islam	Ahmed Hussain		r	
+43710	Willis's Current Notes, No. 16, April 1852				
+13571	Notes and Queries, Index of Volume 2, May-December, 1850			+	
+41254	Notes and Queries, Vol. V, Number 130, April 24, 1852			h	
+42002	Notes and Queries, Number 222, January 28, 1854				
+20407	Notes and Queries, Number 184, May 7, 1853			fhv	
+31843	Of Six Mediæval Women; To Which Is Added A Note on Mediæval Gardens	Alice Kemp-Welch		bh	2
+15640	Notes and Queries, Number 64, January 18, 1851			h	
+22339	Notes and Queries, Number 66, February 1, 1851			bfhv	
+42783	Notes and Queries, Number 168, January 15, 1853			h	
+42779	Notes and Queries, Number 138, June 19, 1852			fhv	
+11651	Notes and Queries, Number 07, December 15, 1849			h	
+32812	History of Cuba; or, Notes of a Traveller in the Tropics	Maturin M. Ballou		ht	
+38324	Notes and Queries, Vol. IV, Number 92, August 2, 1851			fhv	
+76295	Notes from Calais base, and pictures of its many activities	C. E. Montague		hz	9
+20369	Notes and Queries, Number 190, June 18, 1853			h	
+36835	Notes and Queries, Vol. III, Number 83, May 31, 1851			h	
+68781	Trichocosmos: Notes historical, æsthetical, ethnological, physiological, anecdotal and tonsorial, on the hair…			hj	
+69774	Nature's invitation: Notes of a bird-gazer, North and South	Bradford Torrey		nt	
+23235	Notes and Queries, Number 197, August 6, 1853			h	
+40743	Notes and Queries, Vol. V, Number 120, February 14, 1852			fhv	
+42004	Notes and Queries, Number 225, February 18, 1854			fhv	
+11577	Notes and Queries, Number 03, November 17, 1849				
+28405	Notes and Queries, Number 223, February 4, 1854			h	
+13362	Notes and Queries, Number 38, July 20, 1850			fhv	
+38350	Notes and Queries, Vol. IV, Number 94, August 16, 1851			h	
+39393	Notes and Queries, Vol. IV, Number 111, December 13, 1851			h	
+40642	Notes and Queries, Vol. V, Number 116, January 17, 1852			fhv	
+26767	Notes and Queries, Number 208, October 22, 1853				
+27006	Notes and Queries, Number 207, October 15, 1853			fhv	
+75944	The Royal Exchange: a note on the occasion of the bicentenary of the Royal Exchange Assurance	A. E. W. Mason		hi	3
+12198	Notes and Queries, Number 22, March 30, 1850				
+28214	Notes and Queries, Number 236, May 6, 1854			h	
+38656	Notes and Queries, Vol. IV, Number 100, September 27, 1851				
+23225	Notes and Queries, Number 73, March 22, 1851			fhov	
+36624	Adventures of Working Men. From the Notebook of a Working Surgeon	George Manville Fenn		b	3
+18440	Logic: Deductive and Inductive	Carveth Read		q	
+31796	Logic, Inductive and Deductive	William Minto		q	
+6560	Deductive Logic	St. George William Joseph Stock		q	
+76219	Deductions from the World War	Hugo Friedrich Philipp Johann Freytag-Loringhoven		hz	
+18197	Notes d'une mère: Cours d'éducation maternelle	Louise d' Alq	fr		
+39363	Observations d'un sourd et muèt sur un cours élémentaire d'éducation des sourds et muèts publié en 1779 par M…	Pierre Desloges	fr		
+22192	Ce que vaut une femme: Traité d'éducation morale et pratique des jeunes filles	Éline Roch	fr		
+75373	Essai d'éducation nationale, ou, plan d'études pour la jeunesse	Louis-René de Caradeuc de La Chalotais	fr	q	
+78823	The French powder mystery: A problem in deduction	Ellery Queen			
+38348	The Energy System of Matter: A Deduction from Terrestrial Energy Phenomena	James Weir		s	
+71487	Les mains propres: Essai d'éducation sans dogme	Michel Corday	fr	q	
+33672	The Essential Faith of the Universal Church; Deduced from the Sacred Records	Harriet Martineau		r	
+33102	Bloodletting Instruments in the National Museum of History and Technology	Audrey B. Davis and Toby A. Appel		h	13
+14513	Audrey	Mary Johnston		ah	
+31173	Anxious Audrey	Mabel Quiller-Couch		+c	
+73229	Audrey: or, Children of light	O. F. Walton		+c	
+29766	Audrey Craven	May Sinclair		+	
+31114	Wunderbare Reise des kleinen Nils Holgersson mit den Wildgänsen: Ein Kinderbuch	Selma Lagerlöf	de	ac	3
+64768	Primitive time-reckoning: a study in the origins and first development of the art of counting time among the…	Martin P. Nilsson		!h	
+44624	Sweden	Victor Alfred Nilsson		h	
+66480	Le Merveilleux voyage de Nils Holgersson à travers la Suède	Selma Lagerlöf	fr	+acx	
+49720	Nils Tufvesson och hans moder: Bonderoman	Gustaf af Geijerstam	sv	+	
+35918	Dry fish and wet: Tales from a Norwegian seaport	Anthon Bernhard Elias Nilsen		y	
+71887	Advice to a wife and mother in two parts: Embracing advice to a wife, and advice to a mother	Pye Henry Chavasse			
+6595	Advice to a Mother on the Management of Her Children	Pye Henry Chavasse			
+41835	Puvis de Chavannes	François Crastre		bj	
+65260	The Physical Training of Children	Pye Henry Chavasse			
+40066	Páginas sevillanas	Manuel Chaves Rey	es	h	
+41307	Nous marions Virginie	Eugène Chavette	fr	+du	
+18623	Le saucisson à pattes I	Eugène Chavette	fr	+h	
+32002	A Chave do Enigma	Antonio Feliciano de Castilho	pt		
+35905	Cosas nuevas y viejas (apuntes sevillanos)	Manuel Chaves Rey	es	h	
+17639	A Alma Nova	Guilherme Avelino Chave de Azevedo	pt	o	
+42762	Memoria historica sobre as ilhas dos Açores	Francisco Affonso Da Costa Chaves E Mello	pt	h	
+16795	La conquête d'une cuisinière I	Eugène Chavette	fr	+u	
+16796	La conquête d'une cuisinière II	Eugène Chavette	fr	+	
+29179	Patrice, ou les pionniers de l'Amérique du nord	H. de Chavannes de la Giraudière	fr	ah	
+19431	Le saucisson à pattes II	Eugène Chavette	fr	+eu	
+4144	Diary of Samuel Pepys — Volume 25: November/December 1663	Samuel Pepys		bh	
+4145	Diary of Samuel Pepys — Complete 1663 N.S.	Samuel Pepys		bh	
+66922	An Account of Two Voyages to New-England, Made During the Years 1638, 1663	John Josselyn		ht	
+13981	Histoire du Chevalier d'Iberville (1663-1706)	Adam Charles Gustave Desmazures	fr	bhz	3
+4143	Diary of Samuel Pepys — Volume 24: September/October 1663	Samuel Pepys		bh	
+4141	Diary of Samuel Pepys — Volume 22: May/June 1663	Samuel Pepys		bh	
+4147	Diary of Samuel Pepys — Volume 27: March 1663-64	Samuel Pepys		bh	
+4146	Diary of Samuel Pepys — Volume 26: January/February 1663-64	Samuel Pepys		bh	
+4142	Diary of Samuel Pepys — Volume 23: July/August 1663	Samuel Pepys		bh	
+40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h	
+50732	Rebilius Cruso: Robinson Crusoe, in Latin; a book to lighten tedium to a learner	Daniel Defoe	la		
+65436	The Rebirth of Turkey	Clair Price		bh	2
+60655	Star of Rebirth	Bernard Wall		+xy	
+73089	Prehistoria de Puerto-Rico	Cayetano Coll y Toste	es	h	2
+77353	Historia de la instrucción pública en Puerto Rico hasta el año de 1898	Cayetano Coll y Toste	es		
+41123	Voyage à Cayenne, dans les deux Amériques et chez les anthropophages (Vol. 1 de 2)	Louis Ange Pitou	fr	bht	
+73179	Colon en Puerto-Rico	Cayetano Coll y Toste	es	h	
+28184	The Rubaiyat of Omar Cayenne	Gelett Burgess		ou	
+41124	Voyage à Cayenne, dans les deux Amériques et chez les anthropophages (Vol. 2 de 2)	Louis Ange Pitou	fr	ht	
+53857	Journael ofte gedenckwaerdige beschrijvinghe van de Oost-Indische Reyse van Willem Ysbrantsz. Bontekoe	Willem Ysbrantsz. Bontekoe	nl	aht	
+44167	The Royal Observatory, Greenwich: A Glance at Its History and Work	E. Walter Maunder		hs	3
+29362	The goat-gland transplantation: as originated and successfully performed by J. R. Brinkley, M. D., of Milford…	Sydney Blanshard Flower		h	
+24930	Glances at Europe	Horace Greeley		t	
+12911	A Backward Glance at Eighty: Recollections & Comment	Charles A. Murdock		bh	
+10266	The Glands Regulating Personality	Louis Berman		hps	
+71142	A translation of Glanville	Ranulf de Glanville		h	
+20524	Culm Rock	Glance Gaylord		+	
+36602	Tales from the Veld	Ernest Glanville		+fuvy	3
+48975	The Gland Stealers	Bertram Gayton		!u	
+64461	Roraima and British Guiana, With a Glance at Bermuda, the West Indies, and the Spanish Main	J. W. Boddam-Whetham		at	
+31171	1931: A Glance at the Twentieth Century	Henry Hartshorne		x	
+63136	Valencia and Murcia, a glance at African Spain	Albert Frederick Calvert		ht	
+66834	Victor Hugo à vingt ans: Glanes romantiques	Pierre Dufay and Victor Hugo	fr	+b	
+17615	In Search of the Okapi	Ernest Glanville		+a	
+36600	The Golden Rock	Ernest Glanville		a	
+78507	African wanderings: or, an expedition from Sennaar to Taka, Basa, and Beni-Amer, with a particular glance at…	Ferdinand Werne			
+72187	Dear Nan Glanders	Beta McGavin		ux	
+77671	How glands affect personality	Grace Kinckle Adams		!	
+60489	A Short Treatise on the Section of the Prostate Gland in Lithotomy	C. Aston Key			
+62158	A letter addressed to the Right Honourable Lord Robert Grosvenor, M.P.	Ieuan Glan Geirionydd		hr	
+55443	Psycho-Analysis and the War Neuroses	Sándor Ferenczi and others		!hp	
+46185	The Devil	Ferenc Molnár		+d	
+48749	Liliom: a legend in seven scenes and a prologue	Ferenc Molnár		+d	
+39449	Les Mystères du Louvre	Octave Féré	fr	h	3
+69689	A Pál-utcai fiúk: Regény kis diákok számára	Ferenc Molnár	hu	c	4
+75451	The play's the thing	Ferenc Molnár and P. G. Wodehouse		+!du	
+75610	Fashions for men, and The swan: Two plays by Franz Molnar	Ferenc Molnár		+d	
+47835	Gróf Kaczaifalvi László avagy a természetes ember	Ferenc Verseghy	hu		3
+73813	Játék a kastélyban: Anekdota három felvonásban	Ferenc Molnár	hu	d	
+75135	Az aruvimi erdő titka és egyéb szatirák	Ferenc Molnár	hu	uy	
+75194	Napnyugati mesék	Ferenc Herczeg	hu	uy	
+75079	A Gyurkovics-lányok	Ferenc Herczeg	hu		
+75236	Magdolna és egyéb elbeszélések	Ferenc Molnár	hu	y	
+76136	Tanulmányok II.	Ferenc Herczeg	hu		
+77642	Az ördög: Vígjáték három felvonásban	Ferenc Molnár	hu		
+73883	Riviera: Vígjáték két felvonásban	Ferenc Molnár	hu	+du	
+75819	Az arany hegedű: regény	Ferenc Herczeg	hu		
+75286	Szerelmesek	Ferenc Herczeg	hu		
+75582	A fehér páva: Kisvárosi történet	Ferenc Herczeg	hu		
+75626	Böske, Erzsi, Erzsébet	Ferenc Herczeg	hu		
+69771	Rabok	Ferenc Molnár	hu		
+69853	Andor: Regény	Ferenc Molnár	hu		
+70712	Egy haditudósító emlékei: 1914 november - 1915 november	Ferenc Molnár	hu	hz	
+73823	Liliom: Egy csirkefogó élete és halála	Ferenc Molnár	hu	+d	
+18365	Az arany szalamandra	Ferenc Donászy	hu		
+75701	Els sots feréstechs	Raimón Casellas	ca		
+75035	Az élet kapuja: Elbeszélés	Ferenc Herczeg	hu		
+75255	Napváros	Ferenc Herczeg	hu		
+77577	Andor és András: Budapesti történet	Ferenc Herczeg	hu		3
+76135	Tanulmányok I.	Ferenc Herczeg	hu	bh	
+75082	Egy pesti leány története	Ferenc Molnár	hu		
+70799	Az éhes város	Ferenc Molnár	hu		
+73909	Egy gazdátlan csónak története: Regény	Ferenc Molnár	hu		
+75207	Álomország: Regény	Ferenc Herczeg	hu		
+77540	Mesék	Ferenc Herczeg	hu	f	10
+69811	Ismerősök (feljegyzések, krónikák)	Ferenc Molnár	hu		
+76158	Toll: Rövid igaz történetek, megjegyzések, feljegyzések, kuriózumok gyüjteménye	Ferenc Molnár	hu	bu	
+75753	A hét sváb: regény	Ferenc Herczeg	hu	h	
+73913	A gőzoszlop	Ferenc Molnár	hu		
+73846	Olympia: Vígjáték három felvonásban	Ferenc Molnár	hu	du	
+73901	Ketten beszélnek: (Tárczák, rajzok)	Ferenc Molnár	hu		
+64356	Deák Ferencz és családja (1. kötet)	Károly Eötvös	hu	bh	
+64357	Deák Ferencz és családja (2. kötet)	Károly Eötvös	hu	bh	
+70027	Az óriás és egyéb elbeszélések	Ferenc Molnár	hu	y	
+77489	Egy, kettő, három: Vígjáték egy felvonásban	Ferenc Molnár	hu		
+73993	A farkas: Vigjáték három felvonásban	Ferenc Molnár	hu	d	
+75124	Az első fecske, és egyéb elbeszélések	Ferenc Herczeg	hu	y	
+72580	A vörös daru	Sári Ferenczi	hu	h	
+75224	Kultaviulu	Ferenc Herczeg	fi	!	
+77650	A vörös malom: Színjáték két részben, 26 képben	Ferenc Molnár	hu		
+77731	Szinház: Három egyfelvonásos	Ferenc Molnár	hu		
+70519	A csókok éjszakája és egyéb elbeszélések	Ferenc Molnár	hu	y	
+72613	Mary	Sári Ferenczi	hu		
+69804	Muzsika: Elbeszélések	Ferenc Molnár	hu	y	
+77615	Fenn és lenn: regény	Ferenc Herczeg	hu		5
+77502	Kék róka: Szinjáték három felvonásban	Ferenc Herczeg	hu		
+77758	A jó tündér: Vígjáték három felvonásban, utójátékkal	Ferenc Molnár	hu		
+77307	A honszerző: regény	Ferenc Herczeg	hu		
+77462	Az üvegcipő: Vígjáték három felvonásban	Ferenc Molnár	hu		
+77555	Magdaléna két élete: Regény	Ferenc Herczeg	hu		
+77564	Szabolcs házassága: Regény	Ferenc Herczeg	hu		
+77726	A hattyú: Vígjáték három felvonásban	Ferenc Molnár	hu		
+78359	Gyurka ja Sándor	Ferenc Herczeg	fi		
+77409	Arianna: Tizenhat elbeszélés	Ferenc Herczeg	hu		
+78999	Pakanoita: Romaani	Ferenc Herczeg	fi		
+78867	Suokukka	Ferenc Herczeg	fi		
+78331	Gyurkovicsin tytöt	Ferenc Herczeg	fi		
+78344	Gyurkovicsin pojat	Ferenc Herczeg	fi		
+1267	Kai Lung's Golden Hours	Ernest Bramah		fuv	
+1076	The Wallet of Kai Lung	Ernest Bramah		uxy	
+57940	La donna fiorentina del buon tempo antico	Isidoro Del Lungo	it	h	
+66786	A Text-Book of Horseshoeing, for Horseshoers and Veterinarians	A. Lungwitz		s	13
+52916	Geyer und das Obererzgebirge in Sage und Geschichte	Hermann Lungwitz and Max Grohmann	de	fhv	
+65051	La pace domestica; L'elisir di lunga vita; La borsa: Racconti scelti	Honoré de Balzac	it	y	
+47758	Altes und Neues über Karl Stülpner	Hermann Lungwitz	de	bh	
+10165	Across the Zodiac	Percy Greg		x	
+78789	The book of talismans, amulets, and zodiacal gems	William Thomas Pavitt and Kate Pavitt			3
+24011	Zodiac Town: the rhymes of Amos and Ann	Nancy Byrd Turner		+!co	
+73116	A way of life: An address to Yale students Sunday evening, April 20th, 1913	William Osler		q	
+46179	Two years and four months in a lunatic asylum: from August 20th, 1863 to December 20th, 1865	Hiram Chase		bp	
+45096	Punch, or the London Charivari, Volume 148, January 20th 1915			+u	3
+69449	The island of anarchy: A fragment of history in the 20th century	Elizabeth Waterhouse			
+71975	A mediaeval burglary: A lecture delivered at the John Rylands Library on the 20th January, 1915	T. F. Tout		h	
+44737	Im Sattel durch Zentralasien: 6000 Kilometer in 176 Tagen	Erich von Salzmann	de	at	10
+75202	Balbus; or, the future of architecture	Christian Augustus Barman		!j	
+32778	A Pushcart at the Curb	John Dos Passos		!o	
+40138	Der Hirtenknabe Nikolas; oder, Der deutsche Kinderkreuzzug im Jahre 1212	Leopold Schefer	de	h	
+11132	Robert Ier et Raoul de Bourgogne, rois de France (923-936)	Philippe Lauer	fr	h	
+39007	Μυστικό του Γάμου - Φάρσα της Ζωής	Giannes Kampyses	el	dp	
+31401	Ο Άγιος Δημήτριος: Μυστήριον εις πράξεις 3	Platon Rodokanakes	el	dfhrv	
+57632	The Legend of the Lincoln Imp	H. J. Kesson		fouv	
+78699	Ruhtinasöitä	Joseph Kessel	fi	!	
+63564	A nagy per, mely ezer éve folyik s még sincs vége (2. kötet)	Károly Eötvös	hu	h	
+63563	A nagy per, mely ezer éve folyik s még sincs vége (1. kötet)	Károly Eötvös	hu	h	
+63565	A nagy per, mely ezer éve folyik s még sincs vége (3. kötet)	Károly Eötvös	hu	h	
+16062	In het gebied van het Tsadmeer met de expeditie Tilho	L. Roserot de Melin	nl	ht	
+77919	Sinbad: A romance	C. Kay-Scott		!	
+78486	Preerian prinsessa: 3-näytöksinen huvinäytelmä	Kaarle Halme	fi		

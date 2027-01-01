@@ -1,162 +1,162 @@
-1687	Parmenides	Plato		q
-796	La Chartreuse De Parme	Stendhal	fr	hl
-43581	Fruits of the Hawaiian Islands	Gerrit Parmile Wilder		ns
-57638	The Chartreuse of Parma	Stendhal		hl
-33755	A Short History of England, Ireland and Scotland	Mary Platt Parmele		h
-61305	Cronaca di Fra Salimbene parmigiano vol. II	da Parma Salimbene	it	h
-66374	The Charterhouse of Parma, Volume 1	Stendhal		hl
-16930	A Short History of Russia	Mary Platt Parmele		h
-16910	A Short History of France	Mary Platt Parmele		h
-29197	A Short History of Spain	Mary Platt Parmele		h
-61304	Cronaca di Fra Salimbene parmigiano vol. I	da Parma Salimbene	it	bh
-66025	The Lady Poverty: A XIII. Century Allegory	da Parma Giovanni		fhrv
-34072	The Evolution of an Empire: A Brief Historical Sketch of Germany	Mary Platt Parmele		h
-64146	Mons Spes, et novellæ aliæ	E. Parmalee Prentice and others	la	y
-66375	The Charterhouse of Parma, Volume 2	Stendhal		hl
-34071	The Evolution of an Empire: A Brief Historical Sketch of France	Mary Platt Parmele		h
-74026	Terremoto: storia del secolo XVI	Parmenio Bettòli	it	h
-34397	A Short History of Germany	Mary Platt Parmele		h
-6134	The Evolution of an Empire: A Brief Historical Sketch of England	Mary Platt Parmele		h
-68287	Dragons and Cherry Blossoms	Alice A. Parmelee Morris		t
-67572	Haukkavuoren aarre: Kertomus	Eino Into Parmanen	fi	afv
-73036	Merkillisiä tapahtumia: Kertomus	Eino Into Parmanen	fi	a
-27458	Aeschylus' Prometheus Bound and the Seven Against Thebes	Aeschylus		dfv
-8714	Four Plays of Aeschylus	Aeschylus		+dfv
-8604	The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies	Aeschylus		+dfv
-59225	The Lyrical Dramas of Aeschylus Translated into English Verse	Aeschylus		d
-53174	Æschylos Tragedies and Fragments	Aeschylus		d
-66023	Tragedias	Aeschylus	es	!d
-7073	Specimens of Greek Tragedy — Aeschylus and Sophocles	Aeschylus and Sophocles		dfv
-39208	Ευμενίδες	Aeschylus	el	+dfv
-39251	Προμηθεύς Δεσμώτης	Aeschylus	el	dfv
-39536	Αγαμέμνων	Aeschylus	el	+d
-39409	Πέρσαι	Aeschylus	el	d
-13215	Edwy the Fair or the First Chronicle of Aescendune	A. D. Crake		ah
-13305	Alfgar the Dane or the Second Chronicle of Aescendune	A. D. Crake		h
-54332	The Æsculapian Labyrinth Explored; Or, Medical Mystery Illustrated	William Taplin		u
-39073	Χοηφόροι	Aeschylus	el	+d
-17996	Επτά επί Θήβας	Aeschylus	el	+dfv
-53137	Agamemnon: Murhenäytelmä	Aeschylus	fi	dfv
-13375	The Rival Heirs; being the Third and Last Chronicle of Aescendune	A. D. Crake		h
-57697	Prometheus Geboeid	Aeschylus	nl	dfv
-24781	The Birth of Yugoslavia, Volume 2	Henry Baerlein		!h
-22414	The Birth of Yugoslavia, Volume 1	Henry Baerlein		!h
-12140	Roman Farm Management: The Treatises of Cato and Varro	Marcus Porcius Cato and Marcus Terentius Varro		hs
-45842	The erratic flame	Ysabel De Teresa		+!
-13132	Principles of Freedom	Terence J. MacSwiney		hq
-41126	The wolf-cub: a novel of Spain	Patrick Casey and Terence Casey		+h
-55114	Teresa of Watling Street: A Fantasia on Modern Themes	Arnold Bennett		+ae
-72921	Terence's Andrian, a comedy, in five acts: Translated into English prose, with critical and explanatory notes.	Terence		d
-16400	De M. Terenti Varronis Libris Grammaticis	Marcus Terentius Varro	la	h
-19185	Santa Teresa: An Appreciation	Alexander Whyte and Teresa		br
-29684	Prefaces to Terence's Comedies and Plautus's Comedies (1694)	Lawrence Echard		d
-43153	Donna Teresa	Frances Mary Peard		+
-62302	Scritti politici	Terenzio Mamiani della Rovere	it	hq
-14614	Sister Teresa	George Moore		
-63021	Gespräche im Zwielicht	Terese Robinson	de	
-16831	The Improvement of Human Reason	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv
-34572	The Awakening of the Soul	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv
-26947	La transformación de las razas en América	Agustín Alvarez	es	hqr
-41937	Camping	Alexandra Agusta Guttman Lockwine		acu
-13915	Novena sa Maloualhating Ama,t, Doctor at Ilao nang Santa Iglesia na si San Agustin	Juan Serrano	tl	r
-76276	El lindo don Diego: Comedia	Agustín Moreto	es	du
-48857	Figuras americanas: Galería de hombres illustres	Miguel Agustin Pérez	es	bh
-71339	España y los Estados Unidos de Norte América: a propósito de la guerra	Agustín Aragón	es	hq
-77566	Caoidh airson cor na Gaidhealtachd agus fogradh nan Gaidheal	Duncan Stewart		
-78815	Maidean i mBéarra agus dánta eile	Osborn Bergin	ga	
-67541	Sämtliche Werke 9-10: Die Brüder Karamasoff	Fyodor Dostoyevsky	de	!
-38241	Uncle's Dream; and The Permanent Husband	Fyodor Dostoyevsky		+y
-60340	Sämtliche Werke 3-4: Der Idiot	Fyodor Dostoyevsky	de	+!
-76662	Sämtliche Werke 20: Aus dem Dunkel der Großstadt : Acht Novellen	Fyodor Dostoyevsky	de	!y
-38336	Der Großinquisitor	Fyodor Dostoyevsky	de	!q
-76944	Dostoevsky	André Gide		b
-61906	Sämtliche Werke 5-6: Die Dämonen	Fyodor Dostoyevsky	de	+!
-58238	Sämtliche Werke 1-2: Rodion Raskolnikoff (Schuld und Sühne)	Fyodor Dostoyevsky	de	+!
-48527	Der Doppelgänger	Fyodor Dostoyevsky	de	
-52283	Th. M. Dostojewsky: Eine biographische Studie	Nina Hoffmann	de	b
-35339	Sämtliche Werke 14: Arme Leute; Der Doppelgänger : Zwei Romane	Fyodor Dostoyevsky	de	!
-34225	Zápisky z mrtvého domu	Fyodor Dostoyevsky	cs	
-63723	Sämtliche Werke 7-8: Der Jüngling	Fyodor Dostoyevsky	de	!
-16824	Les possédés	Fyodor Dostoyevsky	fr	
-52005	Sorrettuja ja solvaistuja: Romaani	Fyodor Dostoyevsky	fi	
-75698	Sämtliche Werke 15: Helle Nächte : Vier Novellen	Fyodor Dostoyevsky	de	+!
-66543	Sämtliche Werke 11: Autobiographische Schriften	Fyodor Dostoyevsky	de	!b
-67241	Sämtliche Werke 13: Politische Schriften	Fyodor Dostoyevsky	de	!qr
-31657	Um club da Má-Lingua	Fyodor Dostoyevsky	pt	
-67240	Sämtliche Werke 12: Literarische Schriften	Fyodor Dostoyevsky	de	!
-45263	Rikos ja rangaistus	Fyodor Dostoyevsky	fi	
-76832	Sämtliche Werke 21: Der Spieler. Der ewige Gatte : Zwei Romane	Fyodor Dostoyevsky	de	!
-52537	Kahden sydämen salaisuudet: Eriskummallinen kertomus	Fyodor Dostoyevsky	fi	
-36389	Drei Meister: Balzac, Dickens, Dostojewski	Stefan Zweig	de	
-75923	Sämtliche Werke 16: Das Gut Stepantschikowo und seine Bewohner	Fyodor Dostoyevsky	de	+!u
-14918	Souvenirs de la maison des morts	Fyodor Dostoyevsky	fr	
-49110	Pelaaja	Fyodor Dostoyevsky	fi	
-76485	Sämtliche Werke 19: Die Erniedrigten und Beleidigten	Fyodor Dostoyevsky	de	+!
-19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a
-76303	Sämtliche Werke 18: Aus einem Totenhause	Fyodor Dostoyevsky	de	!
-49251	Muistelmia kuolleesta talosta	Fyodor Dostoyevsky	fi	
-37525	Dvojník. Nétička Nezvánova a Malinký Hrdina	Fyodor Dostoyevsky	cs	
-15557	Carnet d'un inconnu (Stépantchikovo)	Fyodor Dostoyevsky	fr	+
-74060	Riivaajat 1/3	Fyodor Dostoyevsky	fi	!
-60916	Dostoïevsky (Articles et Causeries)	André Gide	fr	pq
-74079	Riivaajat 2/3	Fyodor Dostoyevsky	fi	!
-71690	Karamazovin veljekset II: Romaani	Fyodor Dostoyevsky	fi	
-71662	Karamazovin veljekset I: Romaani	Fyodor Dostoyevsky	fi	
-52067	Vieras rouva	Fyodor Dostoyevsky	fi	
-52698	Kristus inkvisitorin edessä	Fyodor Dostoyevsky	fi	qr
-76110	Sämtliche Werke 17: Onkelchens Traum und andere Humoresken	Fyodor Dostoyevsky	de	+!uy
-74107	Riivaajat 3/3	Fyodor Dostoyevsky	fi	!
-57986	The Emigrant	L. F. Dostoevskaia		!
-66117	Trois hommes: Pascal, Ibsen, Dostoïevski	André Suarès	fr	q
-27319	Valkoisia öitä	Fyodor Dostoyevsky	fi	
-76986	Sämtliche Werke 22: Ein kleiner Held: Vier Novellen	Fyodor Dostoyevsky	de	!y
-62751	Lempeäluontoinen: Fantastillinen kertomus	Fyodor Dostoyevsky	fi	
-26629	Werwolves	Elliott O'Donnell		!fv
-18233	Animal Ghosts; Or, Animal Hauntings and the Hereafter	Elliott O'Donnell		!frvw
-20034	Scottish Ghost Stories	Elliott O'Donnell		!fvwy
-14317	The Sorcery Club	Elliott O'Donnell		+!wx
-44397	Haunted Places in England	Elliott O'Donnell		!ey
-40823	Ghostly Phenomena	Elliott O'Donnell		!fv
-44026	Riding for Ladies: With Hints on the Stable	Power O'Donoghue		
-34263	The Banshee	Elliott O'Donnell		!fhv
-30440	Byways of Ghost-Land	Elliott O'Donnell		!fqrvw
-51568	Some Haunted Houses of England & Wales.	Elliott O'Donnell		!ey
-50775	Twenty Years' Experience as a Ghost Hunter	Elliott O'Donnell		!b
-49978	Rossa's Recollections, 1838 to 1898	Jeremiah O'Donovan Rossa		bh
-32340	The O'Donoghue: Tale of Ireland Fifty Years Ago	Charles Lever		h
-46281	A Monograph of Odontoglossum	Jas. Bateman		ns
-39501	Ladies on Horseback	Power O'Donoghue		
-18640	Phineas Redux	Anthony Trollope		+
-63052	Knox Eat and Reduce Plan; Including Choice-of-Foods Chart	Charles B. Knox Gelatine Co.		k
-69222	The apparatus used by the Greeks and Romans in the setting of fractures and the reduction of dislocations	John Stewart Milne		h
-14743	The Fun of Getting Thin: How to Be Happy and Reduce the Waist Line	Samuel G. Blythe		
-28967	Diario de la expedicion reduccional del ano 1780, mandada practicar por orden del Virey de Buenos Aires	Francisco Gavino de Arias	es	h
-7121	Da Firenze a Digione: Impressioni di un reduce Garibaldino	Ettore Socci	it	bhz
-57907	Seventeen trips through Somáliland	H. G. C. Swayne		nt
-26787	Alf the Freebooter, Little Danneved and Swayne Trost, and Other Ballads			+afov
-38494	A magunk szerelme: Versek	Endre Ady	hu	o
-73726	A püspök lelke: Regény nagyon kevés szerelemmel, a lelkiismeretről és vallásról és az életnek igazi…	H. G. Wells	hu	r
-42272	Balgatag szerelem: Elbeszélések	Gábor Oláh	hu	y
-73764	A szerelem és Lewisham úr	H. G. Wells	hu	l
-75286	Szerelmesek	Ferenc Herczeg	hu	
-68863	N. N. (Egy szerelem-gyermek): Regényke	Gyula Krúdy	hu	
-55667	Szerelem bolondjai	Mór Jókai	hu	
-66842	Szerelem (2. kötet): Móricz Zsigmond egyfelvonásosai	Zsigmond Móricz	hu	d
-64802	Hajnali szerenád: Versek	Árpád Tóth	hu	o
-62436	Szeretve mind a vérpadig (2. rész)	Mór Jókai	hu	h
-66841	Szerelem (1. kötet): Móricz Zsigmond egyfelvonásosai	Zsigmond Móricz	hu	du
-62435	Szeretve mind a vérpadig (1. rész)	Mór Jókai	hu	h
-48322	Carl Scharnhorst. Abenteuer eines deutschen Knaben in Amerika.	Armand	de	ah
-40222	Klagen eines Knaben	Carl Ehrenstein	de	+!q
-57915	Die Ammen-Uhr: Aus des Knaben Wunderhorn	Ludwig Achim Arnim and Clemens Brentano	de	cfov
-47249	La jeso de knabinoj: Triakta proza komedio	Leandro Fernández de Moratín	eo	du
-9496	Das Leiden eines Knaben	Conrad Ferdinand Meyer	de	+h
-22801	A Invenção do Dia Claro	José de Almada Negreiros	pt	!jq
-34291	Quanto basta a respeito do dia 25 de abril de 1828	Manuel Cipriano da Costa	pt	h
-77624	Mariners catalans célebres: Discurs llegit en l'Associació Catalanista d'Excursions Científicas lo día 28…	Lluís Maria Soler y Puig	ca	
-73800	Beschryvinge van de volk-plantinge Zuriname: vertonende de opkomst dier zelver colonie, de aanbouw en…	J. D. Herlein	nl	h
-4828	The Rise of the Dutch Republic — Volume 26: 1577, part III	John Lothrop Motley		hz
-4829	The Rise of the Dutch Republic — Volume 27: 1577-78	John Lothrop Motley		h
-4827	The Rise of the Dutch Republic — Volume 25: 1577, part II	John Lothrop Motley		hz
-62630	The Ancient Rows of Great Yarmouth	Edward John Lupson		hj
-26773	Honkakannel 1	Esa Paavo-Kallio	fi	fov
+1687	Parmenides	Plato		q	
+796	La Chartreuse De Parme	Stendhal	fr	hl	
+43581	Fruits of the Hawaiian Islands	Gerrit Parmile Wilder		ns	6
+57638	The Chartreuse of Parma	Stendhal		hl	
+33755	A Short History of England, Ireland and Scotland	Mary Platt Parmele		h	
+61305	Cronaca di Fra Salimbene parmigiano vol. II	da Parma Salimbene	it	h	
+66374	The Charterhouse of Parma, Volume 1	Stendhal		hl	
+16930	A Short History of Russia	Mary Platt Parmele		h	
+16910	A Short History of France	Mary Platt Parmele		h	
+29197	A Short History of Spain	Mary Platt Parmele		h	
+61304	Cronaca di Fra Salimbene parmigiano vol. I	da Parma Salimbene	it	bh	
+66025	The Lady Poverty: A XIII. Century Allegory	da Parma Giovanni		fhrv	
+34072	The Evolution of an Empire: A Brief Historical Sketch of Germany	Mary Platt Parmele		h	
+64146	Mons Spes, et novellæ aliæ	E. Parmalee Prentice and others	la	y	
+66375	The Charterhouse of Parma, Volume 2	Stendhal		hl	
+34071	The Evolution of an Empire: A Brief Historical Sketch of France	Mary Platt Parmele		h	
+74026	Terremoto: storia del secolo XVI	Parmenio Bettòli	it	h	
+34397	A Short History of Germany	Mary Platt Parmele		h	
+6134	The Evolution of an Empire: A Brief Historical Sketch of England	Mary Platt Parmele		h	
+68287	Dragons and Cherry Blossoms	Alice A. Parmelee Morris		t	14
+67572	Haukkavuoren aarre: Kertomus	Eino Into Parmanen	fi	afv	
+73036	Merkillisiä tapahtumia: Kertomus	Eino Into Parmanen	fi	a	
+27458	Aeschylus' Prometheus Bound and the Seven Against Thebes	Aeschylus		dfv	
+8714	Four Plays of Aeschylus	Aeschylus		+dfv	
+8604	The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies	Aeschylus		+dfv	
+59225	The Lyrical Dramas of Aeschylus Translated into English Verse	Aeschylus		d	
+53174	Æschylos Tragedies and Fragments	Aeschylus		d	
+66023	Tragedias	Aeschylus	es	!d	
+7073	Specimens of Greek Tragedy — Aeschylus and Sophocles	Aeschylus and Sophocles		dfv	
+39208	Ευμενίδες	Aeschylus	el	+dfv	
+39251	Προμηθεύς Δεσμώτης	Aeschylus	el	dfv	
+39536	Αγαμέμνων	Aeschylus	el	+d	
+39409	Πέρσαι	Aeschylus	el	d	
+13215	Edwy the Fair or the First Chronicle of Aescendune	A. D. Crake		ah	
+13305	Alfgar the Dane or the Second Chronicle of Aescendune	A. D. Crake		h	
+54332	The Æsculapian Labyrinth Explored; Or, Medical Mystery Illustrated	William Taplin		u	
+39073	Χοηφόροι	Aeschylus	el	+d	
+17996	Επτά επί Θήβας	Aeschylus	el	+dfv	
+53137	Agamemnon: Murhenäytelmä	Aeschylus	fi	dfv	
+13375	The Rival Heirs; being the Third and Last Chronicle of Aescendune	A. D. Crake		h	
+57697	Prometheus Geboeid	Aeschylus	nl	dfv	
+24781	The Birth of Yugoslavia, Volume 2	Henry Baerlein		!h	
+22414	The Birth of Yugoslavia, Volume 1	Henry Baerlein		!h	
+12140	Roman Farm Management: The Treatises of Cato and Varro	Marcus Porcius Cato and Marcus Terentius Varro		hs	
+45842	The erratic flame	Ysabel De Teresa		+!	
+13132	Principles of Freedom	Terence J. MacSwiney		hq	
+41126	The wolf-cub: a novel of Spain	Patrick Casey and Terence Casey		+h	
+55114	Teresa of Watling Street: A Fantasia on Modern Themes	Arnold Bennett		+ae	2
+72921	Terence's Andrian, a comedy, in five acts: Translated into English prose, with critical and explanatory notes.	Terence		d	
+16400	De M. Terenti Varronis Libris Grammaticis	Marcus Terentius Varro	la	h	
+19185	Santa Teresa: An Appreciation	Alexander Whyte and Teresa		br	
+29684	Prefaces to Terence's Comedies and Plautus's Comedies (1694)	Lawrence Echard		d	
+43153	Donna Teresa	Frances Mary Peard		+	
+62302	Scritti politici	Terenzio Mamiani della Rovere	it	hq	
+14614	Sister Teresa	George Moore			
+63021	Gespräche im Zwielicht	Terese Robinson	de		
+16831	The Improvement of Human Reason	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv	
+34572	The Awakening of the Soul	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv	
+26947	La transformación de las razas en América	Agustín Alvarez	es	hqr	
+41937	Camping	Alexandra Agusta Guttman Lockwine		acu	2
+13915	Novena sa Maloualhating Ama,t, Doctor at Ilao nang Santa Iglesia na si San Agustin	Juan Serrano	tl	r	
+76276	El lindo don Diego: Comedia	Agustín Moreto	es	du	
+48857	Figuras americanas: Galería de hombres illustres	Miguel Agustin Pérez	es	bh	
+71339	España y los Estados Unidos de Norte América: a propósito de la guerra	Agustín Aragón	es	hq	
+77566	Caoidh airson cor na Gaidhealtachd agus fogradh nan Gaidheal	Duncan Stewart			
+78815	Maidean i mBéarra agus dánta eile	Osborn Bergin	ga		
+67541	Sämtliche Werke 9-10: Die Brüder Karamasoff	Fyodor Dostoyevsky	de	!	
+38241	Uncle's Dream; and The Permanent Husband	Fyodor Dostoyevsky		+y	
+60340	Sämtliche Werke 3-4: Der Idiot	Fyodor Dostoyevsky	de	+!	
+76662	Sämtliche Werke 20: Aus dem Dunkel der Großstadt : Acht Novellen	Fyodor Dostoyevsky	de	!y	
+38336	Der Großinquisitor	Fyodor Dostoyevsky	de	!q	
+76944	Dostoevsky	André Gide		b	
+61906	Sämtliche Werke 5-6: Die Dämonen	Fyodor Dostoyevsky	de	+!	
+58238	Sämtliche Werke 1-2: Rodion Raskolnikoff (Schuld und Sühne)	Fyodor Dostoyevsky	de	+!	
+48527	Der Doppelgänger	Fyodor Dostoyevsky	de		
+52283	Th. M. Dostojewsky: Eine biographische Studie	Nina Hoffmann	de	b	
+35339	Sämtliche Werke 14: Arme Leute; Der Doppelgänger : Zwei Romane	Fyodor Dostoyevsky	de	!	
+34225	Zápisky z mrtvého domu	Fyodor Dostoyevsky	cs		
+63723	Sämtliche Werke 7-8: Der Jüngling	Fyodor Dostoyevsky	de	!	
+16824	Les possédés	Fyodor Dostoyevsky	fr		
+52005	Sorrettuja ja solvaistuja: Romaani	Fyodor Dostoyevsky	fi		
+75698	Sämtliche Werke 15: Helle Nächte : Vier Novellen	Fyodor Dostoyevsky	de	+!	
+66543	Sämtliche Werke 11: Autobiographische Schriften	Fyodor Dostoyevsky	de	!b	
+67241	Sämtliche Werke 13: Politische Schriften	Fyodor Dostoyevsky	de	!qr	
+31657	Um club da Má-Lingua	Fyodor Dostoyevsky	pt		
+67240	Sämtliche Werke 12: Literarische Schriften	Fyodor Dostoyevsky	de	!	
+45263	Rikos ja rangaistus	Fyodor Dostoyevsky	fi		
+76832	Sämtliche Werke 21: Der Spieler. Der ewige Gatte : Zwei Romane	Fyodor Dostoyevsky	de	!	
+52537	Kahden sydämen salaisuudet: Eriskummallinen kertomus	Fyodor Dostoyevsky	fi		
+36389	Drei Meister: Balzac, Dickens, Dostojewski	Stefan Zweig	de		
+75923	Sämtliche Werke 16: Das Gut Stepantschikowo und seine Bewohner	Fyodor Dostoyevsky	de	+!u	
+14918	Souvenirs de la maison des morts	Fyodor Dostoyevsky	fr		
+49110	Pelaaja	Fyodor Dostoyevsky	fi		
+76485	Sämtliche Werke 19: Die Erniedrigten und Beleidigten	Fyodor Dostoyevsky	de	+!	
+19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a	
+76303	Sämtliche Werke 18: Aus einem Totenhause	Fyodor Dostoyevsky	de	!	
+49251	Muistelmia kuolleesta talosta	Fyodor Dostoyevsky	fi		
+37525	Dvojník. Nétička Nezvánova a Malinký Hrdina	Fyodor Dostoyevsky	cs		
+15557	Carnet d'un inconnu (Stépantchikovo)	Fyodor Dostoyevsky	fr	+	
+74060	Riivaajat 1/3	Fyodor Dostoyevsky	fi	!	
+60916	Dostoïevsky (Articles et Causeries)	André Gide	fr	pq	
+74079	Riivaajat 2/3	Fyodor Dostoyevsky	fi	!	
+71690	Karamazovin veljekset II: Romaani	Fyodor Dostoyevsky	fi		
+71662	Karamazovin veljekset I: Romaani	Fyodor Dostoyevsky	fi		
+52067	Vieras rouva	Fyodor Dostoyevsky	fi		
+52698	Kristus inkvisitorin edessä	Fyodor Dostoyevsky	fi	qr	
+76110	Sämtliche Werke 17: Onkelchens Traum und andere Humoresken	Fyodor Dostoyevsky	de	+!uy	
+74107	Riivaajat 3/3	Fyodor Dostoyevsky	fi	!	
+57986	The Emigrant	L. F. Dostoevskaia		!	
+66117	Trois hommes: Pascal, Ibsen, Dostoïevski	André Suarès	fr	q	
+27319	Valkoisia öitä	Fyodor Dostoyevsky	fi		
+76986	Sämtliche Werke 22: Ein kleiner Held: Vier Novellen	Fyodor Dostoyevsky	de	!y	
+62751	Lempeäluontoinen: Fantastillinen kertomus	Fyodor Dostoyevsky	fi		
+26629	Werwolves	Elliott O'Donnell		!fv	16
+18233	Animal Ghosts; Or, Animal Hauntings and the Hereafter	Elliott O'Donnell		!frvw	
+20034	Scottish Ghost Stories	Elliott O'Donnell		!fvwy	
+14317	The Sorcery Club	Elliott O'Donnell		+!wx	
+44397	Haunted Places in England	Elliott O'Donnell		!ey	
+40823	Ghostly Phenomena	Elliott O'Donnell		!fv	
+44026	Riding for Ladies: With Hints on the Stable	Power O'Donoghue			7
+34263	The Banshee	Elliott O'Donnell		!fhv	
+30440	Byways of Ghost-Land	Elliott O'Donnell		!fqrvw	
+51568	Some Haunted Houses of England & Wales.	Elliott O'Donnell		!ey	
+50775	Twenty Years' Experience as a Ghost Hunter	Elliott O'Donnell		!b	
+49978	Rossa's Recollections, 1838 to 1898	Jeremiah O'Donovan Rossa		bh	
+32340	The O'Donoghue: Tale of Ireland Fifty Years Ago	Charles Lever		h	6
+46281	A Monograph of Odontoglossum	Jas. Bateman		ns	14
+39501	Ladies on Horseback	Power O'Donoghue			
+18640	Phineas Redux	Anthony Trollope		+	12
+63052	Knox Eat and Reduce Plan; Including Choice-of-Foods Chart	Charles B. Knox Gelatine Co.		k	
+69222	The apparatus used by the Greeks and Romans in the setting of fractures and the reduction of dislocations	John Stewart Milne		h	6
+14743	The Fun of Getting Thin: How to Be Happy and Reduce the Waist Line	Samuel G. Blythe			
+28967	Diario de la expedicion reduccional del ano 1780, mandada practicar por orden del Virey de Buenos Aires	Francisco Gavino de Arias	es	h	
+7121	Da Firenze a Digione: Impressioni di un reduce Garibaldino	Ettore Socci	it	bhz	
+57907	Seventeen trips through Somáliland	H. G. C. Swayne		nt	4
+26787	Alf the Freebooter, Little Danneved and Swayne Trost, and Other Ballads			+afov	
+38494	A magunk szerelme: Versek	Endre Ady	hu	o	
+73726	A püspök lelke: Regény nagyon kevés szerelemmel, a lelkiismeretről és vallásról és az életnek igazi…	H. G. Wells	hu	r	
+42272	Balgatag szerelem: Elbeszélések	Gábor Oláh	hu	y	
+73764	A szerelem és Lewisham úr	H. G. Wells	hu	l	
+75286	Szerelmesek	Ferenc Herczeg	hu		
+68863	N. N. (Egy szerelem-gyermek): Regényke	Gyula Krúdy	hu		
+55667	Szerelem bolondjai	Mór Jókai	hu		
+66842	Szerelem (2. kötet): Móricz Zsigmond egyfelvonásosai	Zsigmond Móricz	hu	d	
+64802	Hajnali szerenád: Versek	Árpád Tóth	hu	o	
+62436	Szeretve mind a vérpadig (2. rész)	Mór Jókai	hu	h	
+66841	Szerelem (1. kötet): Móricz Zsigmond egyfelvonásosai	Zsigmond Móricz	hu	du	
+62435	Szeretve mind a vérpadig (1. rész)	Mór Jókai	hu	h	
+48322	Carl Scharnhorst. Abenteuer eines deutschen Knaben in Amerika.	Armand	de	ah	
+40222	Klagen eines Knaben	Carl Ehrenstein	de	+!q	
+57915	Die Ammen-Uhr: Aus des Knaben Wunderhorn	Ludwig Achim Arnim and Clemens Brentano	de	cfov	
+47249	La jeso de knabinoj: Triakta proza komedio	Leandro Fernández de Moratín	eo	du	
+9496	Das Leiden eines Knaben	Conrad Ferdinand Meyer	de	+h	
+22801	A Invenção do Dia Claro	José de Almada Negreiros	pt	!jq	
+34291	Quanto basta a respeito do dia 25 de abril de 1828	Manuel Cipriano da Costa	pt	h	
+77624	Mariners catalans célebres: Discurs llegit en l'Associació Catalanista d'Excursions Científicas lo día 28…	Lluís Maria Soler y Puig	ca		
+73800	Beschryvinge van de volk-plantinge Zuriname: vertonende de opkomst dier zelver colonie, de aanbouw en…	J. D. Herlein	nl	h	3
+4828	The Rise of the Dutch Republic — Volume 26: 1577, part III	John Lothrop Motley		hz	
+4829	The Rise of the Dutch Republic — Volume 27: 1577-78	John Lothrop Motley		h	
+4827	The Rise of the Dutch Republic — Volume 25: 1577, part II	John Lothrop Motley		hz	
+62630	The Ancient Rows of Great Yarmouth	Edward John Lupson		hj	5
+26773	Honkakannel 1	Esa Paavo-Kallio	fi	fov	

@@ -1,127 +1,127 @@
-22793	The Standard Oratorios: Their Stories, Their Music, And Their Composers	George P. Upton		hj
-24967	First Oration of Cicero Against Catiline	Marcus Tullius Cicero	la	h
-226	Cicero's Orations	Marcus Tullius Cicero	la	h
-21827	M. Fabi Quintiliani institutionis oratoriae liber decimus	Quintilian	la	q
-9776	Cicero's Brutus or History of Famous Orators; also His Orator, or Accomplished Speaker.	Marcus Tullius Cicero		hq
-15017	A Dialogue Concerning Oratory, or the Causes of Corrupt Eloquence	Cornelius Tacitus		q
-66982	New Century Speaker and Writer: Being a Standard Work on Composition and Oratory	Henry Davenport Northrop		+
-12200	Delsarte System of Oratory	Delaumosne		
-11080	The Orations of Marcus Tullius Cicero, Volume 4	Marcus Tullius Cicero		h
-21267	Lincoln's Birthday: a comprehensive view of Lincoln as given in the most noteworthy essays, orations and…			!bh
-12606	The Great Speeches and Orations of Daniel Webster	Daniel Webster and Edwin Percy Whipple		h
-9060	The Public Orations of Demosthenes, volume 1	Demosthenes		h
-38223	The History of Mendelssohn's Oratorio 'Elijah'	F. G. Edwards		hj
-9061	The Public Orations of Demosthenes, volume 2	Demosthenes		h
-74925	The Greek orators	J. F. Dobson		h
-30150	Prize Orations of the Intercollegiate Peace Association	Intercollegiate Peace Association		h
-55490	Representative British Orations Volume 2 (of 4)			h
-14182	The World's Best Orations, Vol. 1 (of 10)			
-16227	The uses of astronomy: An oration delivered at Albany on the 28th of July, 1856	Edward Everett		s
-55489	Representative British Orations Volume 1 (of 4)			h
-18597	Stories of Achievement, Volume III, Orators and Reformers			!bh
-40272	L'élite: écrivains, orateurs sacrés, peintres, sculpteurs	Georges Rodenbach	fr	j
-37704	An Oration on the Life and Services of Thomas Paine	Robert Green Ingersoll		bh
-49291	Beadle's Dime National Speaker, Embodying Gems of Oratory and Wit, Particularly Adapted to American Schools…			o
-8822	Les grands orateurs de la Révolution	F.-A. Aulard	fr	h
-55174	Oratory Sacred and Secular; Or, The Extemporaneous Speaker	William Pittenger		
-76789	Oration on Voltaire	Victor Hugo and Julius Moritzen		b
-6969	The Orations of Lysias	Lysias		h
-55491	Representative British Orations Volume 3 (of 4)			h
-22084	Oration on the Life and Character of Henry Winter Davis	John A. J. Creswell		bh
-58102	Representative British Orations Volume 4 (of 4)			h
-62784	Oration: The American Mind	Charles W. Lyons		hqr
-17363	Israël en Égypte: Étude sur un oratorio de G.F. Hændel	Maurice Bouchor	fr	j
-58645	Oration on Charles Sumner, Addressed to Colored People			bh
-10459	The Celtic Twilight	W. B. Yeats		+fv
-49507	Siegfried & The Twilight of the Gods	Richard Wagner		+dfv
-10095	The Twilight of the Gods, and Other Tales	Richard Garnett		fvy
-22848	Sandhya: Songs of twilight	Dhan Gopal Mukerji		o
-32777	The Great Keinplatz Experiment and Other Tales of Twilight and the Unseen	Arthur Conan Doyle		+ey
-1751	Twilight Land	Howard Pyle		+fvxy
-9497	Twilight in Italy	D. H. Lawrence		+t
-55276	Twilight	Julia Frankau		+
-594	Twilight Stories			+!choy
-14756	The Man in the Twilight	Ridgwell Cullum		+a
-62669	The Castle of Twilight	Margaret Horton Potter		h
-12007	Cousin Hatty's Hymns and Twilight Stories			+cr
-70844	Twilight sleep	Edith Wharton		
-34458	The Twilight of the Souls	Louis Couperus		+
-71824	Twilight stories	Catharine Shaw		+cry
-64318	April twilights, and other poems	Willa Cather		+o
-69938	Told in the twilight	F. E. Weatherly		+co
-8156	Twilight and Dawn; Or, Simple Talks on the Six Days of Creation	Caroline Pridham		cr
-71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji		
-59289	The Twilight Years	Kirk Drussai and Garen Drussai		+!x
-34741	The Two Twilights	Henry A. Beers		o
-73915	Twiljocht-teltsjes: Maerkes	Simke Kloosterman	fy	+cfvy
-7294	Battle Studies; Ancient and Modern Battle	Charles Jean Jacques Joseph Ardant du Picq		!hz
-5114	Ardath: The Story of a Dead Self	Marie Corelli		
-51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh
-51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh
-76167	Stanley's Emin Pasha expedition	A.-J. Wauters		hz
-6260	Donovan Pasha, and Some People of Egypt — Complete	Gilbert Parker		
-6258	Donovan Pasha, and Some People of Egypt — Volume 3	Gilbert Parker		+h
-6259	Donovan Pasha, and Some People of Egypt — Volume 4	Gilbert Parker		+h
-59691	Emin Pasha	M. C. Plehn		bh
-6256	Donovan Pasha, and Some People of Egypt — Volume 1	Gilbert Parker		
-6257	Donovan Pasha, and Some People of Egypt — Volume 2	Gilbert Parker		h
-32530	Armageddon—2419 A.D.	Philip Francis Nowlan		xz
-25438	The Airlords of Han	Philip Francis Nowlan		axz
-9949	The Bark Covered House	William Nowlin		+h
-46392	Illustrations of the Family of Psittacidæ, or Parrots	Edward Lear		jn
-38698	Dal mio verziere : saggi di polemica e di critica	Jolanda	it	
-45594	Sotto il velame: Saggio di un'interpretazione generale del poema sacro	Giovanni Pascoli	it	q
-62813	Foscolo, Manzoni, Leopardi: saggi	Arturo Graf	it	
-69324	L'anima, la natura e la saggezza	Ralph Waldo Emerson	it	q
-49429	Mezzo secolo di patriotismo: Saggi storici	Romualdo Bonfadini	it	h
-74265	La guerra e la pace nel mondo antico: un saggio	Ettore Ciccotti	it	h
-63058	Saggio di ricerche sulla satira contro il villano	Domenico Merlini	it	h
-28325	Gli 'ismi' contemporanei: (Verismo, Simbolismo, Idealismo, Cosmopolitanismo) ed altri saggi di critica…	Luigi Capuana	it	
-38675	Hoof and Claw	Charles G. D. Roberts		ny
-27945	Het Leven der Dieren: Deel 2, Hoofdstuk 02: De Papegaaien; Hoofdstuk 03: De Duifvogels	Alfred Edmund Brehm	nl	ns
-44811	Het Leven der Dieren. Derde Deel, Hoofdstuk 1 tot 4, De Kruipende Dieren	Alfred Edmund Brehm	nl	ns
-36203	'Neath the Hoof of the Tartar; Or, The Scourge of God	Miklós Jósika		h
-36839	Beknopte Geschiedenis van Friesland in Hoofdtrekken	W. Eekhoff	nl	h
-20129	Het Leven der Dieren: Deel 1, Hoofdstuk 04: De Roofdieren	Alfred Edmund Brehm	nl	ns
-42746	Granida	P. C. Hooft	nl	d
-16701	Het Leven der Dieren: Deel 1, Hoofdstuk 01: De Apen	Alfred Edmund Brehm	nl	ns
-27927	Het Leven der Dieren: Deel 2, Hoofdstuk 04: De Hoendervogels	Alfred Edmund Brehm	nl	ns
-34691	Hoofbeats on the Turnpike	Mildred A. Wirt		+!ce
-20530	Het Leven der Dieren: Deel 1, Hoofdstuk 07: De Knaagdieren	Alfred Edmund Brehm	nl	ns
-27914	Het Leven der Dieren: Deel 2, Hoofdstuk 05: De Ralvogels; Hoofdstuk 06: De Kraanvogels	Alfred Edmund Brehm	nl	ns
-44834	Het Leven der Dieren. Deel 3, Hoofdstuk 5: De Amphibiën	Alfred Edmund Brehm	nl	ns
-29170	The Hoofer	Walter M. Miller		+!x
-13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	h
-39404	Het Leven der Dieren: Deel 2, Hoofdstuk 10: De Stootvogels	Alfred Edmund Brehm	nl	ns
-61566	Het Leven der Dieren, Deel 3, Hoofdstuk 6: De Wormen	Alfred Edmund Brehm	nl	ns
-23925	Het Leven der Dieren: Deel 1, Hoofdstuk 11: De Evenvingerigen	Alfred Edmund Brehm	nl	ns
-24008	Het Leven der Dieren: Deel 1, Hoofdstuk 12: Sirenen; Hoofdstuk 13: Walvischachtigen	Alfred Edmund Brehm	nl	ns
-20542	Het Leven der Dieren: Deel 1, Hoofdstuk 08: De Tandeloozen; Hoofdstuk 09: De Slurfdieren; Hoofdstuk 10: De…	Alfred Edmund Brehm	nl	ns
-40808	Het Leven der Dieren: Deel 2, Hoofdstuk 11 tot 14: Hoenderkoeten; Nandoes; Kasuarisvogels; Struisen…	Alfred Edmund Brehm	nl	ns
-61275	Het Leven der Dieren, Deel 3, Hoofdstuk 04: De Insecten	Alfred Edmund Brehm	nl	ns
-28746	Het Leven der Dieren: Deel 2, Hoofdstuk 01: De Boomvogels.	Alfred Edmund Brehm	nl	ns
-24009	Het Leven der Dieren: Deel 1, Hoofdstuk 14: Buideldieren; Hoofdstuk 15: Kloakdieren	Alfred Edmund Brehm	nl	ns
-17304	Het Leven der Dieren: Deel 1, Hoofdstuk 02: De Halfapen; Hoofdstuk 03: De Vleermuizen	Alfred Edmund Brehm	nl	ns
-61292	Het Leven der Dieren, Deel 3, Hoofdstuk 5: De Spinachtigen	Alfred Edmund Brehm	nl	ns
-18516	Het Leven der Dieren: Deel 1, Hoofdstuk 05: Robben; Hoofdstuk 06: Insecteneters	Alfred Edmund Brehm	nl	ns
-27955	Mandalay, de jongste hoofdstad van Birma		nl	h
-63262	The Hoofs of Pegasus	Letitia Stockett		+o
-32834	Het Leven der Dieren: Hoofdstuk 7: De Pluviervogels	Alfred Edmund Brehm	nl	ns
-32824	Het Leven der Dieren: Hoofdstuk 8: De Vinduikers; Hoofdstuk 9: de Stormvogels	Alfred Edmund Brehm	nl	ns
-69878	Mappa de Portugal antigo, e moderno, tomo 1 (of 3): Parte I, II	João Bautista de Castro	pt	h
-53855	Iberia Won; A poem descriptive of the Peninsular War	T. M. Hughes		hoz
-70886	Introdução á archeologia da peninsula Iberica	Augusto Filipe Simões	pt	h
-53104	Popular sayings from old Iberia			+
-41868	Ιστορία του Ιωάννου Καποδιστρίου Κυβερνήτου της Ελλάδος	Tryphon E. Euangelides	el	+bh
-40139	Σύντομος αφήγησις του βίου του Ιωάννου Καποδιστρίου	Laurentios S. Vrokines	el	+bh
-42683	God: Outlines of the new theology, based on facts, science, nature, reason, intuition, revelation and common…	T. D. Curtis		qr
-33817	Ensino intuitivo	João José de Sousa Telles	pt	
-20175	Φθινόπωρο	Kostantinos Chatzopoulos	el	
-61547	The Undying Fire: A contemporary novel	H. G. Wells		+q
-34156	The Undying Past	Hermann Sudermann		+
-4834	The Rise of the Dutch Republic — Volume 32: 1582-84	John Lothrop Motley		hz
-50891	Viehättävä rouva y.m. luonnekuvia	Jerome K. Jerome	fi	uy
-57902	Viehättävä vastustajatar: Seikkailuromaani	Olli Karila	fi	ael
-75046	Aseistettu rakkaus	Rafael Sabatini	fi	ah
-64713	Eri asein: Valikoima runoja	August Strindberg	fi	o
-37026	Kahdeksan kuukautta Shpalernajassa	Kyösti Wilkuna	fi	h
+22793	The Standard Oratorios: Their Stories, Their Music, And Their Composers	George P. Upton		hj	
+24967	First Oration of Cicero Against Catiline	Marcus Tullius Cicero	la	h	
+226	Cicero's Orations	Marcus Tullius Cicero	la	h	
+21827	M. Fabi Quintiliani institutionis oratoriae liber decimus	Quintilian	la	q	
+9776	Cicero's Brutus or History of Famous Orators; also His Orator, or Accomplished Speaker.	Marcus Tullius Cicero		hq	
+15017	A Dialogue Concerning Oratory, or the Causes of Corrupt Eloquence	Cornelius Tacitus		q	
+66982	New Century Speaker and Writer: Being a Standard Work on Composition and Oratory	Henry Davenport Northrop		+	5
+12200	Delsarte System of Oratory	Delaumosne			
+11080	The Orations of Marcus Tullius Cicero, Volume 4	Marcus Tullius Cicero		h	
+21267	Lincoln's Birthday: a comprehensive view of Lincoln as given in the most noteworthy essays, orations and…			!bh	
+12606	The Great Speeches and Orations of Daniel Webster	Daniel Webster and Edwin Percy Whipple		h	
+9060	The Public Orations of Demosthenes, volume 1	Demosthenes		h	
+38223	The History of Mendelssohn's Oratorio 'Elijah'	F. G. Edwards		hj	
+9061	The Public Orations of Demosthenes, volume 2	Demosthenes		h	
+74925	The Greek orators	J. F. Dobson		h	
+30150	Prize Orations of the Intercollegiate Peace Association	Intercollegiate Peace Association		h	
+55490	Representative British Orations Volume 2 (of 4)			h	
+14182	The World's Best Orations, Vol. 1 (of 10)				
+16227	The uses of astronomy: An oration delivered at Albany on the 28th of July, 1856	Edward Everett		s	
+55489	Representative British Orations Volume 1 (of 4)			h	
+18597	Stories of Achievement, Volume III, Orators and Reformers			!bh	
+40272	L'élite: écrivains, orateurs sacrés, peintres, sculpteurs	Georges Rodenbach	fr	j	
+37704	An Oration on the Life and Services of Thomas Paine	Robert Green Ingersoll		bh	
+49291	Beadle's Dime National Speaker, Embodying Gems of Oratory and Wit, Particularly Adapted to American Schools…			o	
+8822	Les grands orateurs de la Révolution	F.-A. Aulard	fr	h	
+55174	Oratory Sacred and Secular; Or, The Extemporaneous Speaker	William Pittenger			
+76789	Oration on Voltaire	Victor Hugo and Julius Moritzen		b	
+6969	The Orations of Lysias	Lysias		h	
+55491	Representative British Orations Volume 3 (of 4)			h	
+22084	Oration on the Life and Character of Henry Winter Davis	John A. J. Creswell		bh	
+58102	Representative British Orations Volume 4 (of 4)			h	
+62784	Oration: The American Mind	Charles W. Lyons		hqr	
+17363	Israël en Égypte: Étude sur un oratorio de G.F. Hændel	Maurice Bouchor	fr	j	
+58645	Oration on Charles Sumner, Addressed to Colored People			bh	
+10459	The Celtic Twilight	W. B. Yeats		+fv	
+49507	Siegfried & The Twilight of the Gods	Richard Wagner		+dfv	5
+10095	The Twilight of the Gods, and Other Tales	Richard Garnett		fvy	
+22848	Sandhya: Songs of twilight	Dhan Gopal Mukerji		o	
+32777	The Great Keinplatz Experiment and Other Tales of Twilight and the Unseen	Arthur Conan Doyle		+ey	
+1751	Twilight Land	Howard Pyle		+fvxy	
+9497	Twilight in Italy	D. H. Lawrence		+t	
+55276	Twilight	Julia Frankau		+	
+594	Twilight Stories			+!choy	
+14756	The Man in the Twilight	Ridgwell Cullum		+a	
+62669	The Castle of Twilight	Margaret Horton Potter		h	2
+12007	Cousin Hatty's Hymns and Twilight Stories			+cr	
+70844	Twilight sleep	Edith Wharton			
+34458	The Twilight of the Souls	Louis Couperus		+	
+71824	Twilight stories	Catharine Shaw		+cry	
+64318	April twilights, and other poems	Willa Cather		+o	
+69938	Told in the twilight	F. E. Weatherly		+co	9
+8156	Twilight and Dawn; Or, Simple Talks on the Six Days of Creation	Caroline Pridham		cr	
+71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji			
+59289	The Twilight Years	Kirk Drussai and Garen Drussai		+!x	
+34741	The Two Twilights	Henry A. Beers		o	
+73915	Twiljocht-teltsjes: Maerkes	Simke Kloosterman	fy	+cfvy	5
+7294	Battle Studies; Ancient and Modern Battle	Charles Jean Jacques Joseph Ardant du Picq		!hz	
+5114	Ardath: The Story of a Dead Self	Marie Corelli			
+51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh	
+51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh	
+76167	Stanley's Emin Pasha expedition	A.-J. Wauters		hz	3
+6260	Donovan Pasha, and Some People of Egypt — Complete	Gilbert Parker			
+6258	Donovan Pasha, and Some People of Egypt — Volume 3	Gilbert Parker		+h	
+6259	Donovan Pasha, and Some People of Egypt — Volume 4	Gilbert Parker		+h	
+59691	Emin Pasha	M. C. Plehn		bh	
+6256	Donovan Pasha, and Some People of Egypt — Volume 1	Gilbert Parker			
+6257	Donovan Pasha, and Some People of Egypt — Volume 2	Gilbert Parker		h	
+32530	Armageddon—2419 A.D.	Philip Francis Nowlan		xz	
+25438	The Airlords of Han	Philip Francis Nowlan		axz	
+9949	The Bark Covered House	William Nowlin		+h	
+46392	Illustrations of the Family of Psittacidæ, or Parrots	Edward Lear		jn	3
+38698	Dal mio verziere : saggi di polemica e di critica	Jolanda	it		
+45594	Sotto il velame: Saggio di un'interpretazione generale del poema sacro	Giovanni Pascoli	it	q	
+62813	Foscolo, Manzoni, Leopardi: saggi	Arturo Graf	it		
+69324	L'anima, la natura e la saggezza	Ralph Waldo Emerson	it	q	
+49429	Mezzo secolo di patriotismo: Saggi storici	Romualdo Bonfadini	it	h	
+74265	La guerra e la pace nel mondo antico: un saggio	Ettore Ciccotti	it	h	
+63058	Saggio di ricerche sulla satira contro il villano	Domenico Merlini	it	h	
+28325	Gli 'ismi' contemporanei: (Verismo, Simbolismo, Idealismo, Cosmopolitanismo) ed altri saggi di critica…	Luigi Capuana	it		
+38675	Hoof and Claw	Charles G. D. Roberts		ny	
+27945	Het Leven der Dieren: Deel 2, Hoofdstuk 02: De Papegaaien; Hoofdstuk 03: De Duifvogels	Alfred Edmund Brehm	nl	ns	3
+44811	Het Leven der Dieren. Derde Deel, Hoofdstuk 1 tot 4, De Kruipende Dieren	Alfred Edmund Brehm	nl	ns	9
+36203	'Neath the Hoof of the Tartar; Or, The Scourge of God	Miklós Jósika		h	
+36839	Beknopte Geschiedenis van Friesland in Hoofdtrekken	W. Eekhoff	nl	h	
+20129	Het Leven der Dieren: Deel 1, Hoofdstuk 04: De Roofdieren	Alfred Edmund Brehm	nl	ns	6
+42746	Granida	P. C. Hooft	nl	d	
+16701	Het Leven der Dieren: Deel 1, Hoofdstuk 01: De Apen	Alfred Edmund Brehm	nl	ns	5
+27927	Het Leven der Dieren: Deel 2, Hoofdstuk 04: De Hoendervogels	Alfred Edmund Brehm	nl	ns	3
+34691	Hoofbeats on the Turnpike	Mildred A. Wirt		+!ce	
+20530	Het Leven der Dieren: Deel 1, Hoofdstuk 07: De Knaagdieren	Alfred Edmund Brehm	nl	ns	5
+27914	Het Leven der Dieren: Deel 2, Hoofdstuk 05: De Ralvogels; Hoofdstuk 06: De Kraanvogels	Alfred Edmund Brehm	nl	ns	
+44834	Het Leven der Dieren. Deel 3, Hoofdstuk 5: De Amphibiën	Alfred Edmund Brehm	nl	ns	3
+29170	The Hoofer	Walter M. Miller		+!x	
+13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	h	
+39404	Het Leven der Dieren: Deel 2, Hoofdstuk 10: De Stootvogels	Alfred Edmund Brehm	nl	ns	8
+61566	Het Leven der Dieren, Deel 3, Hoofdstuk 6: De Wormen	Alfred Edmund Brehm	nl	ns	
+23925	Het Leven der Dieren: Deel 1, Hoofdstuk 11: De Evenvingerigen	Alfred Edmund Brehm	nl	ns	7
+24008	Het Leven der Dieren: Deel 1, Hoofdstuk 12: Sirenen; Hoofdstuk 13: Walvischachtigen	Alfred Edmund Brehm	nl	ns	
+20542	Het Leven der Dieren: Deel 1, Hoofdstuk 08: De Tandeloozen; Hoofdstuk 09: De Slurfdieren; Hoofdstuk 10: De…	Alfred Edmund Brehm	nl	ns	3
+40808	Het Leven der Dieren: Deel 2, Hoofdstuk 11 tot 14: Hoenderkoeten; Nandoes; Kasuarisvogels; Struisen…	Alfred Edmund Brehm	nl	ns	
+61275	Het Leven der Dieren, Deel 3, Hoofdstuk 04: De Insecten	Alfred Edmund Brehm	nl	ns	11
+28746	Het Leven der Dieren: Deel 2, Hoofdstuk 01: De Boomvogels.	Alfred Edmund Brehm	nl	ns	19
+24009	Het Leven der Dieren: Deel 1, Hoofdstuk 14: Buideldieren; Hoofdstuk 15: Kloakdieren	Alfred Edmund Brehm	nl	ns	2
+17304	Het Leven der Dieren: Deel 1, Hoofdstuk 02: De Halfapen; Hoofdstuk 03: De Vleermuizen	Alfred Edmund Brehm	nl	ns	
+61292	Het Leven der Dieren, Deel 3, Hoofdstuk 5: De Spinachtigen	Alfred Edmund Brehm	nl	ns	3
+18516	Het Leven der Dieren: Deel 1, Hoofdstuk 05: Robben; Hoofdstuk 06: Insecteneters	Alfred Edmund Brehm	nl	ns	
+27955	Mandalay, de jongste hoofdstad van Birma		nl	h	
+63262	The Hoofs of Pegasus	Letitia Stockett		+o	
+32834	Het Leven der Dieren: Hoofdstuk 7: De Pluviervogels	Alfred Edmund Brehm	nl	ns	3
+32824	Het Leven der Dieren: Hoofdstuk 8: De Vinduikers; Hoofdstuk 9: de Stormvogels	Alfred Edmund Brehm	nl	ns	
+69878	Mappa de Portugal antigo, e moderno, tomo 1 (of 3): Parte I, II	João Bautista de Castro	pt	h	
+53855	Iberia Won; A poem descriptive of the Peninsular War	T. M. Hughes		hoz	
+70886	Introdução á archeologia da peninsula Iberica	Augusto Filipe Simões	pt	h	5
+53104	Popular sayings from old Iberia			+	
+41868	Ιστορία του Ιωάννου Καποδιστρίου Κυβερνήτου της Ελλάδος	Tryphon E. Euangelides	el	+bh	5
+40139	Σύντομος αφήγησις του βίου του Ιωάννου Καποδιστρίου	Laurentios S. Vrokines	el	+bh	
+42683	God: Outlines of the new theology, based on facts, science, nature, reason, intuition, revelation and common…	T. D. Curtis		qr	
+33817	Ensino intuitivo	João José de Sousa Telles	pt		
+20175	Φθινόπωρο	Kostantinos Chatzopoulos	el		
+61547	The Undying Fire: A contemporary novel	H. G. Wells		+q	
+34156	The Undying Past	Hermann Sudermann		+	
+4834	The Rise of the Dutch Republic — Volume 32: 1582-84	John Lothrop Motley		hz	
+50891	Viehättävä rouva y.m. luonnekuvia	Jerome K. Jerome	fi	uy	
+57902	Viehättävä vastustajatar: Seikkailuromaani	Olli Karila	fi	ael	
+75046	Aseistettu rakkaus	Rafael Sabatini	fi	ah	
+64713	Eri asein: Valikoima runoja	August Strindberg	fi	o	
+37026	Kahdeksan kuukautta Shpalernajassa	Kyösti Wilkuna	fi	h	

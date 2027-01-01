@@ -1,272 +1,272 @@
 lets-read/1dbcab16-6108-4cf2-92b9-6364a7e6382d	Ocean Deep	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/1dbcab16-6108-4cf2-92b9-6364a7e6382d/Ocean-Deep_eng_PORTRAIT_V12024.04.03T162148+0000.pdf	https://letsread-images.hamropatro.com/zoaWkuuBk14d7QXzPxfB42tcotM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/7fd274f0-8ffd-440d-942c-9d7a4d7a2b27.jpg
-23677	The moving picture boys on the coast: or, Showing up the perils of the deep	Victor Appleton		+a
-25995	As We Sweep Through The Deep	Gordon Stables		+ahl
-23493	Under the Waves: Diving in Deep Waters	R. M. Ballantyne		a
-1713	Lincoln; An Account of his Personal Life, Especially of its Springs of Action as Revealed and Deepened by the…	Nathaniel W. Stephenson		bhz
-15985	Deephaven and Selected Stories & Sketches	Sarah Orne Jewett		y
-11482	Deep Waters	W. W. Jacobs		+uy
-21726	Deep Down, a Tale of the Cornish Mines	R. M. Ballantyne		a
-55940	Theosophy and Life's Deeper Problems	Annie Besant		qr
-19709	Danger in Deep Space	Carey Rockwell		+!ax
-42284	Love Among the Ruins	Warwick Deeping		+h
-1625	The frozen deep	Wilkie Collins		+a
-10617	Within the Deep	R. Cadwallader Smith		+ns
-52715	A Woman's War: A Novel	Warwick Deeping		+
-52139	Uther and Igraine	Warwick Deeping		+fv
-22243	Dwell Deep; or, Hilda Thorn's Life Story	Amy Le Feuvre		+r
-50176	The Pride of Eve	Warwick Deeping		+
-75093	The cradle of the deep	Joan Lowell		+!ab
-33816	The Hollow Tree and Deep Woods Book	Albert Bigelow Paine		+acuy
-12418	The Land of Deepening Shadow: Germany-at-War	D. Thomas Curtin		!h
-27324	Where Deep Seas Moan	E. Gallienne Robin		+fv
-35044	The Boys of the Wireless; Or, A Stirring Rescue from the Deep	Frank V. Webster		+ac
-46064	The Deep Lake Mystery	Carolyn Wells		+e
-64380	The fauna of the deep sea	Sydney J. Hickson		ns
-11581	From out the Vasty Deep	Marie Belloc Lowndes		+e
-37909	The Bobbsey Twins on the Deep Blue Sea	Laura Lee Hope		+ac
-55654	The Deep Sea's Toll	James B. Connolly		+!a
-48115	The King Behind the King	Warwick Deeping		+h
-50995	Mad Barbara	Warwick Deeping		h
-39130	Dr. Grenfell's Parish: The Deep Sea Fisherman	Norman Duncan		bh
-51091	The Deep One	Neil P. Ruzic		!x
-54709	The Galleon's Gold; or, Frank Reade, Jr.'s Deep Sea Search.	Luis Senarens		+ax
-63270	Deep-Sea Plunderings	Frank Thomas Bullen		a
-56707	Bertrand of Brittany	Warwick Deeping		+h
-65445	Deep Waters; Or, A Strange Story	R. H. Crozier		r
-72311	The deep space scrolls	Robert F. Young		!frvx
-72330	The mighty deep: and what we know of it	Agnes Giberne		s
-21657	Deep Furrows	Herbert Joseph Moorhouse		h
-72401	How deep the grooves	Philip José Farmer		!xy
-71021	Battling with waves and lawyers: a genuine history of perils of the deep and an authentic record of the most…			h
-34017	Deep Moat Grange	S. R. Crockett		e
-67586	Martin Valliant	Warwick Deeping		+h
-77774	By the deep sea: a popular introduction to the wild life of the British shores	Edward Step		
-57758	Bess of the Woods	Warwick Deeping		+l
-65850	The House of Spies	Warwick Deeping		+a
-10465	The Outdoor Girls of Deepdale; Or, camping and tramping for fun and health	Laura Lee Hope		+ace
-69369	Deep channel	Margaret Prescott Montague		+
-36572	What and Where is God? A Human Answer to the Deep Religious Cry of the Modern Soul	Richard La Rue Swain		qr
-67475	Where Stillwater Runs Deep	B. M. Bower		
-63544	The Red Saint	Warwick Deeping		+h
-20312	Out of the deep: Words for the sorrowful	Charles Kingsley		+r
-65149	The House of Adventure	Warwick Deeping		+h
-60270	Deep Sea Hunters in the Frozen Seas	A. Hyatt Verrill		+ac
-71996	Jack Derringer: A tale of deep water	Basil Lubbock		a
-32531	Deepfreeze	Robert Donald Locke		x
-58287	The Slanderers	Warwick Deeping		+
-61867	The Deep Sea Hunters: Adventures on a Whaler	A. Hyatt Verrill		ac
-78545	More than skin deep	Erle Stanley Gardner		!
-59096	The Seven Streams	Warwick Deeping		+ah
-57172	Life and Adventures of Frances Namon Sorcho	Captain Louis Sorcho Great Deep Sea Diving Co.		ab
+23677	The moving picture boys on the coast: or, Showing up the perils of the deep	Victor Appleton		+a	
+25995	As We Sweep Through The Deep	Gordon Stables		+ahl	
+23493	Under the Waves: Diving in Deep Waters	R. M. Ballantyne		a	
+1713	Lincoln; An Account of his Personal Life, Especially of its Springs of Action as Revealed and Deepened by the…	Nathaniel W. Stephenson		bhz	
+15985	Deephaven and Selected Stories & Sketches	Sarah Orne Jewett		y	
+11482	Deep Waters	W. W. Jacobs		+uy	
+21726	Deep Down, a Tale of the Cornish Mines	R. M. Ballantyne		a	
+55940	Theosophy and Life's Deeper Problems	Annie Besant		qr	
+19709	Danger in Deep Space	Carey Rockwell		+!ax	
+42284	Love Among the Ruins	Warwick Deeping		+h	
+1625	The frozen deep	Wilkie Collins		+a	
+10617	Within the Deep	R. Cadwallader Smith		+ns	2
+52715	A Woman's War: A Novel	Warwick Deeping		+	
+52139	Uther and Igraine	Warwick Deeping		+fv	
+22243	Dwell Deep; or, Hilda Thorn's Life Story	Amy Le Feuvre		+r	
+50176	The Pride of Eve	Warwick Deeping		+	
+75093	The cradle of the deep	Joan Lowell		+!ab	2
+33816	The Hollow Tree and Deep Woods Book	Albert Bigelow Paine		+acuy	6
+12418	The Land of Deepening Shadow: Germany-at-War	D. Thomas Curtin		!h	
+27324	Where Deep Seas Moan	E. Gallienne Robin		+fv	
+35044	The Boys of the Wireless; Or, A Stirring Rescue from the Deep	Frank V. Webster		+ac	
+46064	The Deep Lake Mystery	Carolyn Wells		+e	
+64380	The fauna of the deep sea	Sydney J. Hickson		ns	3
+11581	From out the Vasty Deep	Marie Belloc Lowndes		+e	
+37909	The Bobbsey Twins on the Deep Blue Sea	Laura Lee Hope		+ac	
+55654	The Deep Sea's Toll	James B. Connolly		+!a	2
+48115	The King Behind the King	Warwick Deeping		+h	
+50995	Mad Barbara	Warwick Deeping		h	
+39130	Dr. Grenfell's Parish: The Deep Sea Fisherman	Norman Duncan		bh	
+51091	The Deep One	Neil P. Ruzic		!x	
+54709	The Galleon's Gold; or, Frank Reade, Jr.'s Deep Sea Search.	Luis Senarens		+ax	
+63270	Deep-Sea Plunderings	Frank Thomas Bullen		a	2
+56707	Bertrand of Brittany	Warwick Deeping		+h	
+65445	Deep Waters; Or, A Strange Story	R. H. Crozier		r	
+72311	The deep space scrolls	Robert F. Young		!frvx	
+72330	The mighty deep: and what we know of it	Agnes Giberne		s	3
+21657	Deep Furrows	Herbert Joseph Moorhouse		h	
+72401	How deep the grooves	Philip José Farmer		!xy	
+71021	Battling with waves and lawyers: a genuine history of perils of the deep and an authentic record of the most…			h	5
+34017	Deep Moat Grange	S. R. Crockett		e	
+67586	Martin Valliant	Warwick Deeping		+h	
+77774	By the deep sea: a popular introduction to the wild life of the British shores	Edward Step			21
+57758	Bess of the Woods	Warwick Deeping		+l	
+65850	The House of Spies	Warwick Deeping		+a	
+10465	The Outdoor Girls of Deepdale; Or, camping and tramping for fun and health	Laura Lee Hope		+ace	
+69369	Deep channel	Margaret Prescott Montague		+	
+36572	What and Where is God? A Human Answer to the Deep Religious Cry of the Modern Soul	Richard La Rue Swain		qr	
+67475	Where Stillwater Runs Deep	B. M. Bower			
+63544	The Red Saint	Warwick Deeping		+h	
+20312	Out of the deep: Words for the sorrowful	Charles Kingsley		+r	
+65149	The House of Adventure	Warwick Deeping		+h	
+60270	Deep Sea Hunters in the Frozen Seas	A. Hyatt Verrill		+ac	
+71996	Jack Derringer: A tale of deep water	Basil Lubbock		a	
+32531	Deepfreeze	Robert Donald Locke		x	
+58287	The Slanderers	Warwick Deeping		+	
+61867	The Deep Sea Hunters: Adventures on a Whaler	A. Hyatt Verrill		ac	
+78545	More than skin deep	Erle Stanley Gardner		!	
+59096	The Seven Streams	Warwick Deeping		+ah	
+57172	Life and Adventures of Frances Namon Sorcho	Captain Louis Sorcho Great Deep Sea Diving Co.		ab	
 lets-read/051a7287-05f5-4894-bf59-8d7c89dbb0c5	Kitten Phyu Wah and the Bully	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/051a7287-05f5-4894-bf59-8d7c89dbb0c5/ဟင့်အင်း_eng_PORTRAIT_V12024.04.03T144331+0000.pdf	https://letsread-images.hamropatro.com/9tN3lmn-ZWAw116mueiub1feTcg=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b9dfa4d8-0276-4bf2-8cdc-92ffb2272673.jpg
-30241	The Person and Work of The Holy Spirit	R. A. Torrey		r
-49917	St John Damascene on Holy Images (πρὸς τοὺς διαβάλλοντας τᾶς ἁγίας εἰκόνας). Followed by Three Sermons on the…	John of Damascus		hqr
-21112	The Causes of the Corruption of the Traditional Text of the Holy Gospels	John William Burgon		hr
-44101	The Holy Roman Empire	James Bryce Bryce		h
-395	The Holy War, Made by King Shaddai Upon Diabolus, for the Regaining of the Metropolis of the World; Or, The…	John Bunyan		frvz
-46176	The Knights of the Round Table: Stories of King Arthur and the Holy Grail	William Henry Frost		+afv
-44895	No cross, no crown: a discourse shewing the nature and discipline of the holy cross of Christ	William Penn		r
-38960	The Traditional Text of the Holy Gospels	John William Burgon		r
-42205	Studies on the Legend of the Holy Grail	Alfred Trübner Nutt		fv
-8884	Travels in Syria and the Holy Land	John Lewis Burckhardt		ht
-13601	Expositions of Holy Scripture: Romans Corinthians (To II Corinthians, Chap. V)	Alexander Maclaren		r
-5174	Allan and the Holy Flower	H. Rider Haggard		a
-12561	A Visit to the Holy Land, Egypt, and Italy	Ida Pfeiffer		t
-22098	The Seventh Day Sabbath, a Perpetual Sign, from the Beginning to the Entering into the Gates of the Holy City…	Joseph Bates		hr
-33596	Mary, Help of Christians, and the Fourteen Saints Invoked as Holy Helpers			r
-45149	The House of the Lord: A Study of Holy Sanctuaries Ancient and Modern	James E. Talmage		hr
-71513	Book of Needs of the Holy Orthodox Church: with an appendix containing offices for the laying on of hands	Russkaia pravoslavnaia tserkov		r
-750	The High History of the Holy Graal			+fhv
-36797	The Principles of Secularism	George Jacob Holyoake		qr
-15172	The Ceremonies of the Holy-Week at Rome	Charles Michael Baggs		hr
-38147	St. Peter, His Name and His Office, as Set Forth in Holy Scripture	T. W. Allies		r
-39123	Life and Character of Richard Carlile	George Jacob Holyoake		bh
-49953	The Queen's Maries: A Romance of Holyrood	G. J. Whyte-Melville		ahl
-38104	English Secularism: A Confession of Belief	George Jacob Holyoake		qr
-7069	Expositions of Holy Scripture: Genesis, Exodus, Leviticus and Numbers	Alexander Maclaren		r
-8070	Expositions of Holy Scripture: St. John Chapters I to XIV	Alexander Maclaren		r
-37703	About The Holy Bible: A Lecture	Robert Green Ingersoll		qr
-51452	"Those Holy Fields." Palestine, Illustrated by Pen and Pencil	Samuel Manning		ht
-8200	Expositions of Holy Scripture: St. Luke	Alexander Maclaren		r
-36795	Bygones Worth Remembering, Vol. 1 (of 2)	George Jacob Holyoake		bhq
-51496	Maximilian I, Holy Roman Emperor	R. W. Seton-Watson		bh
-36801	A Logic of Facts; Or, Every-day Reasoning	George Jacob Holyoake		q
-21807	The Holy Cross and Other Tales	Eugene Field		y
-52260	The Visitor's Hand-Book for Holyhead	Thomas Jackson		ht
-6135	When the Holy Ghost is Come	Samuel Logan Brengle		r
-55958	The Holy Land	John Kelman		rt
-7925	Expositions of Holy Scripture: Psalms	Alexander Maclaren		r
-33178	The Holy Earth	L. H. Bailey		qr
-37700	Biblical Extracts; Or, The Holy Scriptures Analyzed;	Robert Cooper		+qr
-29314	Out-of-Doors in the Holy Land: Impressions of Travel in Body and Spirit	Henry Van Dyke		rt
-25412	Addresses on the Revised Version of Holy Scripture	C. J. Ellicott		hr
-46187	Letters from the Holy Land	Elizabeth Butler		rt
-52146	The Juvenile Bible: Being a brief concordance of the Holy Scriptures, in verse.			+cor
-58671	The Holyhead Road: The Mail-coach Road to Dublin. Vol. 1	Charles G. Harper		ht
-19822	With the British Army in The Holy Land	H. O. Lock		hz
-58841	The Holyhead Road: The Mail-coach Road to Dublin. Vol. 2	Charles G. Harper		ht
-52261	A record of St. Cybi's Church, Holyhead: and the sermon preached after its restoration, 1879	Arthur Penrhyn Stanley		hjr
-71363	The Holy Land and Syria	Frank G. Carpenter		hrt
-29268	The Holy See and the Wandering of the Nations, from St. Leo I to St. Gregory I	T. W. Allies		h
-34855	The Abiding Presence of the Holy Ghost in the Soul	Bede Jarrett		r
-8397	Expositions of Holy Scripture: the Acts	Alexander Maclaren		r
-6999	How to Live a Holy Life	Charles Ebert Orr		+r
-8069	Expositions of Holy Scripture: Isaiah and Jeremiah	Alexander Maclaren		r
-7351	Expositions of Holy Scripture : St. Matthew Chaps. IX to XXVIII	Alexander Maclaren		r
-8381	Expositions of Holy Scripture: St. John Chaps. XV to XXI	Alexander Maclaren		r
-37706	John Ronge; The Holy Coat of Treves; New German-Catholic Church	Johannes Ronge		hr
-49306	The Holy Isle: A Legend of Bardsey Abbey	Father Ignatius		fhorv
-54645	The True Ministers of Christ Accredited by the Holy Spirit: A Sermon	Philip Gell		r
-8860	Palestine, or, the Holy Land: From the Earliest Period to the Present Time	Michael Russell		h
-16423	A Coal From The Altar, To Kindle The Holy Fire of Zeale	Samuel Ward		qr
-36799	The History of the Last Trial by Jury for Atheism in England	George Jacob Holyoake		bhq
-33290	The Door of Heaven: A Manual for Holy Communion	Arthur Edward Burgett		cr
-61962	The Holy Piby	Robert Athlyi Rogers		r
-76888	Before the Most Holy =: (Coram Sanctissimo)	Mother Mary Loyola		r
-8071	Expositions of Holy Scripture: St. Mark	Alexander Maclaren		r
-62204	The Sabbath: a sermon preached in Holy Trinity Church, Hurdsfield, on Sunday Evening, January 30, 1853, in…	John Martindale Farrar		hr
-69537	The holy war "made in Germany"	C. Snouck Hurgronje		!hz
-36796	Bygones Worth Remembering, Vol. 2 (of 2)	George Jacob Holyoake		bhq
-36798	The Limits of Atheism; Or, Why Should Sceptics Be Outlaws?	George Jacob Holyoake		qr
-72786	Of holy disobedience	A. J. Muste		!hqrz
-50074	The Chapel of the Holy Spirit in the Church of St. Peter's, Cranley Gardens, S.W.	Percy C. Morris		hjr
-36800	Ludicrous Aspects Of Christianity	Austin Holyoake		qr
-16779	A Ryght Profytable Treatyse Compendiously Drawen Out Of Many and Dyvers Wrytynges Of Holy Men	Thomas Betson		r
-62141	An Earnest Exhortation to a Frequent Reception of the Holy Sacrament of the Lord's Supper	James Allan Park		r
-78909	As holy and enchanted	Kris Neville		!
-62157	The Chester and Holyhead Railway and Its Prospects	William Morgan		h
-25023	The Biography of a Grizzly	Ernest Thompson Seton		+bn
-11901	Tommy and Grizel	J. M. Barrie		+l
-42277	The Grizzly, Our Greatest Wild Animal	Enos A. Mills		n
-10977	The grizzly king: a romance of the wild	James Oliver Curwood		+an
-72637	Le grizzly	James Oliver Curwood	fr	+a
-25897	Aratra Pentelici, Seven Lectures on the Elements of Sculpture	John Ruskin		jq
-5781	Le grand Meaulnes	Alain-Fournier	fr	
-3190	1601: Conversation as it was by the Social Fireside in the Time of the Tudors	Mark Twain		du
-52713	Ireland under the Tudors, with a Succinct Account of the Earlier History. Vol. 3 (of 3)	Richard Bagwell		h
-22546	The reign of Mary Tudor	James Anthony Froude		h
-40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h
-62809	A glossary of Tudor and Stuart words, especially from the dramatists	Walter W. Skeat		+
-18971	Jacobean Embroidery: Its Forms and Fillings, Including Late Tudor	Ada Wentworth Fitzwilliam and A. F. Morris Hands		hj
-56286	Tudor school-boy life: the dialogues of Juan Luis Vives	Juan Luis Vives		+dh
-42046	Ireland under the Tudors, with a Succinct Account of the Earlier History. Vol. 1 (of 3)	Richard Bagwell		h
-45805	Recently Recovered "Lost" Tudor Plays with some others			+dh
-39133	The Dramas of Victor Hugo: Mary Tudor, Marion de Lorme, Esmeralda	Victor Hugo		+d
-48334	Ireland under the Tudors, with a Succinct Account of the Earlier History. Vol. 2 (of 3)	Richard Bagwell		h
-62134	London in the Time of the Tudors	Walter Besant		h
-48184	Mary Tudor, Queen of France	Mary Croom Brown		bh
-32675	The Strife of the Roses and Days of the Tudors in the West	W. H. Hamilton Rogers		h
-26398	Tudor and Stuart Love Songs			+o
-54168	English Lands, Letters and Kings, vol. 1: From Celt to Tudor	Donald Grant Mitchell		h
-59681	The Century World's Fair Book for Boys and Girls	Tudor Jenks		ac
-48057	Ten Tudor Statesmen	Arthur D. Innes		bh
-6727	England under the Tudors	Arthur D. Innes		h
-16835	An Interpretation of Rudolf Eucken's Philosophy	W. Tudor Jones		qr
-65584	Dramas (2 de 2): Lucrecia Borgia; María Tudor; La Esmeralda; Ruy Blas	Victor Hugo	es	d
-74013	A vagyon tudománya	J. A. Hobson	hu	i
-24335	Margaret Tudor: A Romance of Old St. Augustine	Annie T. Colcock		ahl
-36993	Body, Parentage and Character in History: Notes on the Tudor Period	Furneaux Jordan		h
-75811	Nagy tudósok		hu	b
-27916	Gabriel and the Hour Book	Evaleen Stein		ch
-19389	Child Songs of Cheer	Evaleen Stein		+co
-50268	Troubadour Tales	Evaleen Stein		y
-72004	H.P. Lovecraft, an evaluation	Joseph Payne Brennan		!
-50756	Hatanpään Heikki ja hänen morsiamensa: Kertomus Tuomas piispan ajoilta	Evald Ferdinand Jahnsson	fi	h
-50634	Among the Trees Again	Evaleen Stein		o
-16584	Bartholdus Simonis	Evald Ferdinand Jahnsson	fi	dhl
-14801	En ollenkaan muista	Evald Ferdinand Jahnsson	fi	d
-46278	Fra Mindebo: Jyske Folkeæventyr	Evald Tang Kristensen	da	+fv
-20252	Raatimiehen tytär	Evald Ferdinand Jahnsson	fi	dhl
-15341	Jouluaattona juomarin kodissa	Evald Ferdinand Jahnsson	fi	d
-73539	Retusen velkojat: Ilveily 1:ssä näytöksessä	Evald Jakku	fi	du
-20573	Lalli: Murhenäytelmä viidessä näytöksessä	Evald Ferdinand Jahnsson	fi	dfv
-73100	Kilpakosijat: Kaksinäytöksinen pila	Evald Jakku	fi	du
-20854	Muuan suomalainen soturi Kristiina kuningattaren aikakaudella	Evald Ferdinand Jahnsson	fi	h
-39356	The Political Doctrines of Sun Yat-sen: An Exposition of the San Min Chu I	Paul Myron Anthony Linebarger		!h
-45188	The International Development of China	Yat-sen Sun		hi
-44453	Chroniques de J. Froissart, tome 01/13, 1re partie: 1307-1340 (Depuis l'avénement d'Édouard II jusqu'au siége…	Jean Froissart	fr	h
-452	Lavengro: The Scholar, the Gypsy, the Priest	George Borrow		a
-56083	De Soto, Coronado, Cabrillo: Explorers of the Northern Mystery	David Lavender		!h
-43584	The Mystery of the Secret Band	Edith Lavell		+ce
-2905	The Burning Spear: Being the Experiences of Mr. John Lavender in the Time of War	John Galsworthy		+u
-43582	The Mystery at Dark Cedars	Edith Lavell		+ce
-48478	Linda Carlton's Ocean Flight	Edith Lavell		+a
-2234	Sketches in Lavender, Blue and Green	Jerome K. Jerome		uy
-45457	Linda Carlton's Island Adventure	Edith Lavell		+a
-57403	The Letters of a Portuguese Nun	Gabriel Joseph de Lavergne Guilleragues		
-70396	Chroniques de J. Froissart, tome 10/13: 1380-1382 (Depuis l'avènement de Charles VI jusqu'au commencement de…	Jean Froissart	fr	hz
-24248	The Girl Scouts' Good Turn	Edith Lavell		+c
-21662	Hawthorn and Lavender, with Other Verses	William Ernest Henley		o
-48855	Chroniques de J. Froissart, tome 01/13, 2ème partie: 1307-1340 (Depuis l'avénement d'Édouard II jusqu'au siége…	Jean Froissart	fr	hz
-1266	Lavender and Old Lace	Myrtle Reed		+l
-55386	The Girl Scouts on the Ranch	Edith Lavell		+ac
-43583	The Mystery of the Fires	Edith Lavell		+ce
-55858	The Girl Scouts' Canoe Trip	Edith Lavell		+ac
-53337	Linda Carlton's Hollywood Flight	Edith Lavell		+ac
-55213	The Girl Scouts at Miss Allen's School	Edith Lavell		+c
-22877	Lavengro: The Scholar; The Gypsy; The Priest, Vol. 1 (of 2)	George Borrow		b
-76154	London Lavender: An entertainment	E. V. Lucas		u
-55760	Ambrose Lavendale, Diplomat	E. Phillips Oppenheim		+aeh
-44862	Linda Carlton, Air Pilot	Edith Lavell		+ac
-64315	The Girl Scouts' Captain	Edith Lavell		+c
-34427	Dr. Lavendar's People	Margaret Wade Campbell Deland		+
-38989	Laid up in Lavender	Stanley John Weyman		+
-22878	Lavengro: The Scholar; The Gypsy; The Priest, Vol. 2 (of 2)	George Borrow		
-19820	La Péninsule Des Balkans — Tome I	Emile de Laveleye	fr	h
-62105	The Girl Scouts' Vacation Adventures	Edith Lavell		+ac
-66978	Lettres portugaises	Gabriel Joseph de Lavergne Guilleragues	fr	l
-72973	Les nuits champêtres	J.-Charles Laveaux	fr	
-61679	The Girl Scouts' Motor Trip	Edith Lavell		+ac
-63407	Linda Carlton's Perilous Summer	Edith Lavell		+ace
-77192	L'aventure	Pierre Veber	fr	
-5610	The Cardinal's snuff-box	Henry Harland		l
-36879	Nicotiana; Or, The Smoker's and Snuff-Taker's Companion	Henry James Meller		h
-55957	A Study of Army Camp Life during American Revolution	Mary Hazel Snuff		hz
-29852	The Ivory Snuff Box	Frederic Arnold Kummer		+e
-13916	Marie Bashkirtseff (From Childhood to Girlhood)	Marie Bashkirtseff		+b
-47248	The Heroic Record of the British Navy: A Short History of the Naval War, 1914-1918	Archibald Hurd and H. H. Bashford		!hz
-39681	The Corner of Harley Street	H. H. Bashford		!
-33085	The Admirable Bashville; Or, Constancy Unrewarded	Bernard Shaw		d
-41225	The Bashful Lover (Novels of Paul de Kock Volume XIX)	Paul de Kock		lu
-39802	Tommy Wideawake	H. H. Bashford		+!c
-43755	Bashfulness Cured: Ease and Elegance of Manner Quickly Gained			
-61284	Bashan and I	Thomas Mann		
-56765	The Bashful Earthquake, & Other Fables and Verses	Oliver Herford		ouy
-64587	Augustus Carp, Esq., by Himself: Being the Autobiography of a Really Good Man	H. H. Bashford		!u
-35029	Half-Past Bedtime	H. H. Bashford		+!cx
-20754	The Blunders of a Bashful Man	Metta Victoria Fuller Victor		+lu
-18106	Lettres de Marie Bashkirtseff	Marie Bashkirtseff	fr	+b
-61857	Bashful Fifteen	L. T. Meade		+c
-46501	Some Zulu Customs and Folk-lore	L. H. Samuelson		fv
-46166	History of the Zulu War	Alexander Wilmot		hz
-2842	Black Heart and White Heart: A Zulu Idyll	H. Rider Haggard		ah
-68255	A history of the Zulu Rebellion, 1906, and of Dinuzulu's arrest, trial, and expatriation	James Stuart		hz
-42956	The Story of the Zulu Campaign	Waller Ashe and Edmund Verney Wyatt-Edgell		hz
-38175	Perils in the Transvaal and Zululand	H. C. Adams		ah
-75320	History of the Zulu war and its origin	Frances E. Colenso		hz
-32567	Forging the Blades: A Tale of the Zulu Rebellion	Bertram Mitford		+ah
-21393	Hendricks the Hunter; Or, The Border Farm: A Tale of Zululand	William Henry Giles Kingston		ah
-37264	Yankee Girls in Zulu Land	Louise Vescelius Sheldon		ht
-32934	The Young Colonists: A Story of the Zulu and Boer Wars	G. A. Henty		ah
-63348	Trial of Pedro de Zulueta, jun., on a Charge of Slave Trading, under 5 Geo. IV, cap. 113, on Friday the 27th…	Pedro de Zulueta and William Brodie Gurney		h
-32908	The Ruined Cities of Zululand	Hugh Mulleneux Walmsley		ah
-36978	Le chef d'orchestre: théorie de son art	Hector Berlioz	fr	j
-54583	Brian Fitz-Count: A Story of Wallingford Castle and Dorchester Abbey	A. D. Crake		h
-50964	Leonora D'Orco: A Historical Romance	G. P. R. James		hl
-44620	Le crime d'Orcival	Emile Gaboriau	fr	+e
-77243	Dorcas Dene, detective: Her adventures	George R. Sims		
-78210	Dorcas Dene, detective: Her adventures (second series)	George R. Sims		
-4706	Yama [The Pit], a Novel in Three Parts	A. I. Kuprin		!
-52340	The Salving of the "Fusi Yama": A Post-War Story of the Sea	Percy F. Westerman		!a
-41321	Japanese Swords	Yamanaka & Company		hj
-19546	De beklimming van den Fuji-yama	J. Philipson-Radersma	nl	t
-40955	The Brownie of Bodsbeck, and Other Tales (Vol. 1 of 2)	James Hogg		fhv
-41796	The Brownie of Bodsbeck, and Other Tales (Vol. 2 of 2)	James Hogg		fvy
-51427	Glorious Deeds of Australasians in the Great War	E. C. Buley		hz
-8916	Bulemanns Haus	Theodor Storm	de	
-11054	Poems (1786), Volume I.	Helen Maria Williams		o
-29324	A Poetical Review of the Literary and Moral Character of the late Samuel Johnson (1786)	John Courtenay		bo
-43919	Ali Baba en de veertig roovers (Verhaal uit de Duizend en een Nacht)		nl	fhv
-52554	Eksyksissä	Gustaf af Geijerstam	fi	!
-14043	Een kijkje op de Tentoonstelling te Milaan	Ph. J. Ketner	nl	hjt
-74399	Lord Lister No. 0122: De wedrennen van York	Kurt Matull and others	nl	!
+30241	The Person and Work of The Holy Spirit	R. A. Torrey		r	
+49917	St John Damascene on Holy Images (πρὸς τοὺς διαβάλλοντας τᾶς ἁγίας εἰκόνας). Followed by Three Sermons on the…	John of Damascus		hqr	
+21112	The Causes of the Corruption of the Traditional Text of the Holy Gospels	John William Burgon		hr	
+44101	The Holy Roman Empire	James Bryce Bryce		h	
+395	The Holy War, Made by King Shaddai Upon Diabolus, for the Regaining of the Metropolis of the World; Or, The…	John Bunyan		frvz	
+46176	The Knights of the Round Table: Stories of King Arthur and the Holy Grail	William Henry Frost		+afv	
+44895	No cross, no crown: a discourse shewing the nature and discipline of the holy cross of Christ	William Penn		r	
+38960	The Traditional Text of the Holy Gospels	John William Burgon		r	
+42205	Studies on the Legend of the Holy Grail	Alfred Trübner Nutt		fv	
+8884	Travels in Syria and the Holy Land	John Lewis Burckhardt		ht	
+13601	Expositions of Holy Scripture: Romans Corinthians (To II Corinthians, Chap. V)	Alexander Maclaren		r	
+5174	Allan and the Holy Flower	H. Rider Haggard		a	
+12561	A Visit to the Holy Land, Egypt, and Italy	Ida Pfeiffer		t	
+22098	The Seventh Day Sabbath, a Perpetual Sign, from the Beginning to the Entering into the Gates of the Holy City…	Joseph Bates		hr	
+33596	Mary, Help of Christians, and the Fourteen Saints Invoked as Holy Helpers			r	4
+45149	The House of the Lord: A Study of Holy Sanctuaries Ancient and Modern	James E. Talmage		hr	3
+71513	Book of Needs of the Holy Orthodox Church: with an appendix containing offices for the laying on of hands	Russkaia pravoslavnaia tserkov		r	
+750	The High History of the Holy Graal			+fhv	
+36797	The Principles of Secularism	George Jacob Holyoake		qr	
+15172	The Ceremonies of the Holy-Week at Rome	Charles Michael Baggs		hr	
+38147	St. Peter, His Name and His Office, as Set Forth in Holy Scripture	T. W. Allies		r	
+39123	Life and Character of Richard Carlile	George Jacob Holyoake		bh	
+49953	The Queen's Maries: A Romance of Holyrood	G. J. Whyte-Melville		ahl	
+38104	English Secularism: A Confession of Belief	George Jacob Holyoake		qr	
+7069	Expositions of Holy Scripture: Genesis, Exodus, Leviticus and Numbers	Alexander Maclaren		r	
+8070	Expositions of Holy Scripture: St. John Chapters I to XIV	Alexander Maclaren		r	
+37703	About The Holy Bible: A Lecture	Robert Green Ingersoll		qr	
+51452	"Those Holy Fields." Palestine, Illustrated by Pen and Pencil	Samuel Manning		ht	10
+8200	Expositions of Holy Scripture: St. Luke	Alexander Maclaren		r	
+36795	Bygones Worth Remembering, Vol. 1 (of 2)	George Jacob Holyoake		bhq	
+51496	Maximilian I, Holy Roman Emperor	R. W. Seton-Watson		bh	
+36801	A Logic of Facts; Or, Every-day Reasoning	George Jacob Holyoake		q	
+21807	The Holy Cross and Other Tales	Eugene Field		y	
+52260	The Visitor's Hand-Book for Holyhead	Thomas Jackson		ht	
+6135	When the Holy Ghost is Come	Samuel Logan Brengle		r	
+55958	The Holy Land	John Kelman		rt	8
+7925	Expositions of Holy Scripture: Psalms	Alexander Maclaren		r	
+33178	The Holy Earth	L. H. Bailey		qr	
+37700	Biblical Extracts; Or, The Holy Scriptures Analyzed;	Robert Cooper		+qr	
+29314	Out-of-Doors in the Holy Land: Impressions of Travel in Body and Spirit	Henry Van Dyke		rt	
+25412	Addresses on the Revised Version of Holy Scripture	C. J. Ellicott		hr	
+46187	Letters from the Holy Land	Elizabeth Butler		rt	5
+52146	The Juvenile Bible: Being a brief concordance of the Holy Scriptures, in verse.			+cor	
+58671	The Holyhead Road: The Mail-coach Road to Dublin. Vol. 1	Charles G. Harper		ht	5
+19822	With the British Army in The Holy Land	H. O. Lock		hz	
+58841	The Holyhead Road: The Mail-coach Road to Dublin. Vol. 2	Charles G. Harper		ht	5
+52261	A record of St. Cybi's Church, Holyhead: and the sermon preached after its restoration, 1879	Arthur Penrhyn Stanley		hjr	
+71363	The Holy Land and Syria	Frank G. Carpenter		hrt	8
+29268	The Holy See and the Wandering of the Nations, from St. Leo I to St. Gregory I	T. W. Allies		h	
+34855	The Abiding Presence of the Holy Ghost in the Soul	Bede Jarrett		r	
+8397	Expositions of Holy Scripture: the Acts	Alexander Maclaren		r	
+6999	How to Live a Holy Life	Charles Ebert Orr		+r	
+8069	Expositions of Holy Scripture: Isaiah and Jeremiah	Alexander Maclaren		r	
+7351	Expositions of Holy Scripture : St. Matthew Chaps. IX to XXVIII	Alexander Maclaren		r	
+8381	Expositions of Holy Scripture: St. John Chaps. XV to XXI	Alexander Maclaren		r	
+37706	John Ronge; The Holy Coat of Treves; New German-Catholic Church	Johannes Ronge		hr	
+49306	The Holy Isle: A Legend of Bardsey Abbey	Father Ignatius		fhorv	
+54645	The True Ministers of Christ Accredited by the Holy Spirit: A Sermon	Philip Gell		r	
+8860	Palestine, or, the Holy Land: From the Earliest Period to the Present Time	Michael Russell		h	
+16423	A Coal From The Altar, To Kindle The Holy Fire of Zeale	Samuel Ward		qr	
+36799	The History of the Last Trial by Jury for Atheism in England	George Jacob Holyoake		bhq	
+33290	The Door of Heaven: A Manual for Holy Communion	Arthur Edward Burgett		cr	
+61962	The Holy Piby	Robert Athlyi Rogers		r	
+76888	Before the Most Holy =: (Coram Sanctissimo)	Mother Mary Loyola		r	
+8071	Expositions of Holy Scripture: St. Mark	Alexander Maclaren		r	
+62204	The Sabbath: a sermon preached in Holy Trinity Church, Hurdsfield, on Sunday Evening, January 30, 1853, in…	John Martindale Farrar		hr	
+69537	The holy war "made in Germany"	C. Snouck Hurgronje		!hz	
+36796	Bygones Worth Remembering, Vol. 2 (of 2)	George Jacob Holyoake		bhq	
+36798	The Limits of Atheism; Or, Why Should Sceptics Be Outlaws?	George Jacob Holyoake		qr	
+72786	Of holy disobedience	A. J. Muste		!hqrz	
+50074	The Chapel of the Holy Spirit in the Church of St. Peter's, Cranley Gardens, S.W.	Percy C. Morris		hjr	
+36800	Ludicrous Aspects Of Christianity	Austin Holyoake		qr	
+16779	A Ryght Profytable Treatyse Compendiously Drawen Out Of Many and Dyvers Wrytynges Of Holy Men	Thomas Betson		r	
+62141	An Earnest Exhortation to a Frequent Reception of the Holy Sacrament of the Lord's Supper	James Allan Park		r	
+78909	As holy and enchanted	Kris Neville		!	
+62157	The Chester and Holyhead Railway and Its Prospects	William Morgan		h	
+25023	The Biography of a Grizzly	Ernest Thompson Seton		+bn	3
+11901	Tommy and Grizel	J. M. Barrie		+l	
+42277	The Grizzly, Our Greatest Wild Animal	Enos A. Mills		n	
+10977	The grizzly king: a romance of the wild	James Oliver Curwood		+an	
+72637	Le grizzly	James Oliver Curwood	fr	+a	
+25897	Aratra Pentelici, Seven Lectures on the Elements of Sculpture	John Ruskin		jq	2
+5781	Le grand Meaulnes	Alain-Fournier	fr		
+3190	1601: Conversation as it was by the Social Fireside in the Time of the Tudors	Mark Twain		du	
+52713	Ireland under the Tudors, with a Succinct Account of the Earlier History. Vol. 3 (of 3)	Richard Bagwell		h	
+22546	The reign of Mary Tudor	James Anthony Froude		h	
+40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h	
+62809	A glossary of Tudor and Stuart words, especially from the dramatists	Walter W. Skeat		+	
+18971	Jacobean Embroidery: Its Forms and Fillings, Including Late Tudor	Ada Wentworth Fitzwilliam and A. F. Morris Hands		hj	3
+56286	Tudor school-boy life: the dialogues of Juan Luis Vives	Juan Luis Vives		+dh	
+42046	Ireland under the Tudors, with a Succinct Account of the Earlier History. Vol. 1 (of 3)	Richard Bagwell		h	
+45805	Recently Recovered "Lost" Tudor Plays with some others			+dh	
+39133	The Dramas of Victor Hugo: Mary Tudor, Marion de Lorme, Esmeralda	Victor Hugo		+d	
+48334	Ireland under the Tudors, with a Succinct Account of the Earlier History. Vol. 2 (of 3)	Richard Bagwell		h	
+62134	London in the Time of the Tudors	Walter Besant		h	20
+48184	Mary Tudor, Queen of France	Mary Croom Brown		bh	
+32675	The Strife of the Roses and Days of the Tudors in the West	W. H. Hamilton Rogers		h	2
+26398	Tudor and Stuart Love Songs			+o	
+54168	English Lands, Letters and Kings, vol. 1: From Celt to Tudor	Donald Grant Mitchell		h	
+59681	The Century World's Fair Book for Boys and Girls	Tudor Jenks		ac	25
+48057	Ten Tudor Statesmen	Arthur D. Innes		bh	
+6727	England under the Tudors	Arthur D. Innes		h	
+16835	An Interpretation of Rudolf Eucken's Philosophy	W. Tudor Jones		qr	
+65584	Dramas (2 de 2): Lucrecia Borgia; María Tudor; La Esmeralda; Ruy Blas	Victor Hugo	es	d	5
+74013	A vagyon tudománya	J. A. Hobson	hu	i	
+24335	Margaret Tudor: A Romance of Old St. Augustine	Annie T. Colcock		ahl	
+36993	Body, Parentage and Character in History: Notes on the Tudor Period	Furneaux Jordan		h	
+75811	Nagy tudósok		hu	b	
+27916	Gabriel and the Hour Book	Evaleen Stein		ch	
+19389	Child Songs of Cheer	Evaleen Stein		+co	
+50268	Troubadour Tales	Evaleen Stein		y	
+72004	H.P. Lovecraft, an evaluation	Joseph Payne Brennan		!	
+50756	Hatanpään Heikki ja hänen morsiamensa: Kertomus Tuomas piispan ajoilta	Evald Ferdinand Jahnsson	fi	h	
+50634	Among the Trees Again	Evaleen Stein		o	
+16584	Bartholdus Simonis	Evald Ferdinand Jahnsson	fi	dhl	
+14801	En ollenkaan muista	Evald Ferdinand Jahnsson	fi	d	
+46278	Fra Mindebo: Jyske Folkeæventyr	Evald Tang Kristensen	da	+fv	
+20252	Raatimiehen tytär	Evald Ferdinand Jahnsson	fi	dhl	
+15341	Jouluaattona juomarin kodissa	Evald Ferdinand Jahnsson	fi	d	
+73539	Retusen velkojat: Ilveily 1:ssä näytöksessä	Evald Jakku	fi	du	
+20573	Lalli: Murhenäytelmä viidessä näytöksessä	Evald Ferdinand Jahnsson	fi	dfv	
+73100	Kilpakosijat: Kaksinäytöksinen pila	Evald Jakku	fi	du	
+20854	Muuan suomalainen soturi Kristiina kuningattaren aikakaudella	Evald Ferdinand Jahnsson	fi	h	
+39356	The Political Doctrines of Sun Yat-sen: An Exposition of the San Min Chu I	Paul Myron Anthony Linebarger		!h	
+45188	The International Development of China	Yat-sen Sun		hi	3
+44453	Chroniques de J. Froissart, tome 01/13, 1re partie: 1307-1340 (Depuis l'avénement d'Édouard II jusqu'au siége…	Jean Froissart	fr	h	
+452	Lavengro: The Scholar, the Gypsy, the Priest	George Borrow		a	10
+56083	De Soto, Coronado, Cabrillo: Explorers of the Northern Mystery	David Lavender		!h	10
+43584	The Mystery of the Secret Band	Edith Lavell		+ce	
+2905	The Burning Spear: Being the Experiences of Mr. John Lavender in the Time of War	John Galsworthy		+u	
+43582	The Mystery at Dark Cedars	Edith Lavell		+ce	
+48478	Linda Carlton's Ocean Flight	Edith Lavell		+a	
+2234	Sketches in Lavender, Blue and Green	Jerome K. Jerome		uy	
+45457	Linda Carlton's Island Adventure	Edith Lavell		+a	
+57403	The Letters of a Portuguese Nun	Gabriel Joseph de Lavergne Guilleragues			
+70396	Chroniques de J. Froissart, tome 10/13: 1380-1382 (Depuis l'avènement de Charles VI jusqu'au commencement de…	Jean Froissart	fr	hz	
+24248	The Girl Scouts' Good Turn	Edith Lavell		+c	
+21662	Hawthorn and Lavender, with Other Verses	William Ernest Henley		o	
+48855	Chroniques de J. Froissart, tome 01/13, 2ème partie: 1307-1340 (Depuis l'avénement d'Édouard II jusqu'au siége…	Jean Froissart	fr	hz	
+1266	Lavender and Old Lace	Myrtle Reed		+l	
+55386	The Girl Scouts on the Ranch	Edith Lavell		+ac	
+43583	The Mystery of the Fires	Edith Lavell		+ce	
+55858	The Girl Scouts' Canoe Trip	Edith Lavell		+ac	
+53337	Linda Carlton's Hollywood Flight	Edith Lavell		+ac	
+55213	The Girl Scouts at Miss Allen's School	Edith Lavell		+c	
+22877	Lavengro: The Scholar; The Gypsy; The Priest, Vol. 1 (of 2)	George Borrow		b	
+76154	London Lavender: An entertainment	E. V. Lucas		u	
+55760	Ambrose Lavendale, Diplomat	E. Phillips Oppenheim		+aeh	
+44862	Linda Carlton, Air Pilot	Edith Lavell		+ac	
+64315	The Girl Scouts' Captain	Edith Lavell		+c	
+34427	Dr. Lavendar's People	Margaret Wade Campbell Deland		+	
+38989	Laid up in Lavender	Stanley John Weyman		+	
+22878	Lavengro: The Scholar; The Gypsy; The Priest, Vol. 2 (of 2)	George Borrow			
+19820	La Péninsule Des Balkans — Tome I	Emile de Laveleye	fr	h	
+62105	The Girl Scouts' Vacation Adventures	Edith Lavell		+ac	
+66978	Lettres portugaises	Gabriel Joseph de Lavergne Guilleragues	fr	l	
+72973	Les nuits champêtres	J.-Charles Laveaux	fr		
+61679	The Girl Scouts' Motor Trip	Edith Lavell		+ac	
+63407	Linda Carlton's Perilous Summer	Edith Lavell		+ace	
+77192	L'aventure	Pierre Veber	fr		
+5610	The Cardinal's snuff-box	Henry Harland		l	
+36879	Nicotiana; Or, The Smoker's and Snuff-Taker's Companion	Henry James Meller		h	
+55957	A Study of Army Camp Life during American Revolution	Mary Hazel Snuff		hz	
+29852	The Ivory Snuff Box	Frederic Arnold Kummer		+e	
+13916	Marie Bashkirtseff (From Childhood to Girlhood)	Marie Bashkirtseff		+b	
+47248	The Heroic Record of the British Navy: A Short History of the Naval War, 1914-1918	Archibald Hurd and H. H. Bashford		!hz	
+39681	The Corner of Harley Street	H. H. Bashford		!	
+33085	The Admirable Bashville; Or, Constancy Unrewarded	Bernard Shaw		d	
+41225	The Bashful Lover (Novels of Paul de Kock Volume XIX)	Paul de Kock		lu	
+39802	Tommy Wideawake	H. H. Bashford		+!c	
+43755	Bashfulness Cured: Ease and Elegance of Manner Quickly Gained				
+61284	Bashan and I	Thomas Mann			
+56765	The Bashful Earthquake, & Other Fables and Verses	Oliver Herford		ouy	3
+64587	Augustus Carp, Esq., by Himself: Being the Autobiography of a Really Good Man	H. H. Bashford		!u	2
+35029	Half-Past Bedtime	H. H. Bashford		+!cx	
+20754	The Blunders of a Bashful Man	Metta Victoria Fuller Victor		+lu	
+18106	Lettres de Marie Bashkirtseff	Marie Bashkirtseff	fr	+b	
+61857	Bashful Fifteen	L. T. Meade		+c	
+46501	Some Zulu Customs and Folk-lore	L. H. Samuelson		fv	
+46166	History of the Zulu War	Alexander Wilmot		hz	
+2842	Black Heart and White Heart: A Zulu Idyll	H. Rider Haggard		ah	
+68255	A history of the Zulu Rebellion, 1906, and of Dinuzulu's arrest, trial, and expatriation	James Stuart		hz	3
+42956	The Story of the Zulu Campaign	Waller Ashe and Edmund Verney Wyatt-Edgell		hz	
+38175	Perils in the Transvaal and Zululand	H. C. Adams		ah	2
+75320	History of the Zulu war and its origin	Frances E. Colenso		hz	
+32567	Forging the Blades: A Tale of the Zulu Rebellion	Bertram Mitford		+ah	
+21393	Hendricks the Hunter; Or, The Border Farm: A Tale of Zululand	William Henry Giles Kingston		ah	
+37264	Yankee Girls in Zulu Land	Louise Vescelius Sheldon		ht	2
+32934	The Young Colonists: A Story of the Zulu and Boer Wars	G. A. Henty		ah	
+63348	Trial of Pedro de Zulueta, jun., on a Charge of Slave Trading, under 5 Geo. IV, cap. 113, on Friday the 27th…	Pedro de Zulueta and William Brodie Gurney		h	
+32908	The Ruined Cities of Zululand	Hugh Mulleneux Walmsley		ah	3
+36978	Le chef d'orchestre: théorie de son art	Hector Berlioz	fr	j	
+54583	Brian Fitz-Count: A Story of Wallingford Castle and Dorchester Abbey	A. D. Crake		h	
+50964	Leonora D'Orco: A Historical Romance	G. P. R. James		hl	
+44620	Le crime d'Orcival	Emile Gaboriau	fr	+e	
+77243	Dorcas Dene, detective: Her adventures	George R. Sims			
+78210	Dorcas Dene, detective: Her adventures (second series)	George R. Sims			
+4706	Yama [The Pit], a Novel in Three Parts	A. I. Kuprin		!	
+52340	The Salving of the "Fusi Yama": A Post-War Story of the Sea	Percy F. Westerman		!a	
+41321	Japanese Swords	Yamanaka & Company		hj	
+19546	De beklimming van den Fuji-yama	J. Philipson-Radersma	nl	t	
+40955	The Brownie of Bodsbeck, and Other Tales (Vol. 1 of 2)	James Hogg		fhv	
+41796	The Brownie of Bodsbeck, and Other Tales (Vol. 2 of 2)	James Hogg		fvy	
+51427	Glorious Deeds of Australasians in the Great War	E. C. Buley		hz	
+8916	Bulemanns Haus	Theodor Storm	de		
+11054	Poems (1786), Volume I.	Helen Maria Williams		o	
+29324	A Poetical Review of the Literary and Moral Character of the late Samuel Johnson (1786)	John Courtenay		bo	
+43919	Ali Baba en de veertig roovers (Verhaal uit de Duizend en een Nacht)		nl	fhv	
+52554	Eksyksissä	Gustaf af Geijerstam	fi	!	
+14043	Een kijkje op de Tentoonstelling te Milaan	Ph. J. Ketner	nl	hjt	
+74399	Lord Lister No. 0122: De wedrennen van York	Kurt Matull and others	nl	!	

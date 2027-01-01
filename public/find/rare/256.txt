@@ -6,160 +6,160 @@ lets-read/3b6220e9-a70a-4e08-b6a1-0cc045a061fb	Let's Go Fishing, Dad!	Let’s Re
 lets-read/75bb4ec9-a9c4-4b19-a11c-c7f8271984f5	Gundu Fish and Kutti Fish	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/75bb4ec9-a9c4-4b19-a11c-c7f8271984f5/Gundu-Fish-and-Kutti-Fish_eng_PORTRAIT_V12024.04.03T150204+0000.pdf	https://letsread-images.hamropatro.com/eBdFWU7s53o2GJgDnLzqMbZPShg=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a546e9a4-3a2b-4d8f-b523-dee66cdcfb84.jpg
 lets-read/90b97600-dbac-447c-8f9e-9110e11e60a8	"My fish!" "No, my fish!"	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/90b97600-dbac-447c-8f9e-9110e11e60a8/My-fish!-No,-my-fish!__PORTRAIT_V12024.04.03T182822+0000.pdf	https://letsread-images.hamropatro.com/vYKlx_7HYpgdUgFs41QnNTulwAU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f5688df2-af13-4ca2-83ea-b2d0a16dfaa3.jpg
 lets-read/ae31ac17-7afe-4b73-b8ab-36fccb869dce	The Day It Rained Fish	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/ae31ac17-7afe-4b73-b8ab-36fccb869dce/The-Day-It-Rained-Fish_eng_PORTRAIT_V12024.04.03T172934+0000.pdf	https://letsread-images.hamropatro.com/aRXmmC9AM3aLnABrzZdse7Ff9Zw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/d2955538-29bf-4299-a0a5-67bfe2764475.jpg
-5347	Understood Betsy	Dorothy Canfield Fisher		+!c
-21008	The Boy With the U. S. Fisheries	Francis Rolt-Wheeler		!ac
-23344	The Magic Fishbone	Charles Dickens		cfx
-19598	How to Live: Rules for Healthful Living Based on Modern Science	Irving Fisher and Eugene Lyman Fisk		
-46614	A Guide to the Study of Fishes, Volume 1 (of 2)	David Starr Jordan		ns
-23768	The Squirrel-Cage	Dorothy Canfield Fisher		+!
-51702	A Guide to the Study of Fishes, Volume 2 (of 2)	David Starr Jordan		s
-19487	Bell's Cathedrals: The Cathedral Church of Hereford	A. Hugh Fisher		hj
-49369	A History of Lancashire	Henry Fishwick		h
-25095	Joe Strong, the Boy Fish; or, Marvelous Doings in a Big Tank	Vance Barnum		+ac
-46680	Fishing with the fly: sketches by lovers of the art, with illustrations of standard flies			n
-68034	Memories, by Admiral of the Fleet, Lord Fisher	John Arbuthnot Fisher Fisher		bhz
-27111	History of New Brunswick	Peter Fisher		h
-18542	How to Cook Fish	Myrtle Reed		+k
-31186	What Shall We Do Now?: Five Hundred Games and Pastimes	Dorothy Canfield Fisher		!c
-69497	Records, by Admiral of the Fleet, Lord Fisher	John Arbuthnot Fisher Fisher		bhz
-48673	Elementary Composition	Dorothy Canfield Fisher and George R. Carpenter		!
-3043	The Quaker Colonies: A Chronicle of the Proprietors of the Delaware	Sydney George Fisher		h
-45536	Little Fishers: and Their Nets	Pansy		+
-72060	An introduction to the study of fishes	Albert C. L. G. Günther		s
-43797	Favorite Fish and Fishing	James A. Henshall		n
-46607	Jelly-Fish, Star-Fish, and Sea-Urchins: Being a Research on Primitive Nervous Systems	George John Romanes		ns
-47305	The imprudence of Prue	Sophie Fisher		ahlu
-9937	Woman's Institute Library of Cookery. Volume 3: Soup; Meat; Poultry and Game; Fish and Shell Fish	Woman's Institute of Domestic Arts and Sciences		k
-71695	Calvin Wilson Mateer, forty-five years a missionary in Shantung, China: a biography	D. W. Fisher		bhr
-911	Tales of the Fish Patrol	Jack London		ay
-32464	A Supplication for the Beggars	Simon Fish		h
-1139	Fisherman's Luck and Some Other Uncertain Things	Henry Van Dyke		n
-14957	The Brimming Cup	Dorothy Canfield Fisher		+!l
-4542	Checkmates for Three Pieces	William Brett Fishburne		
-2196	An Iceland Fisherman	Pierre Loti		l
-49927	Pearl-Fishing; Choice Stories from Dickens' Household Words; First Series	Charles Dickens		y
-52454	Eben Holden's Last Day A-Fishing	Irving Bacheller		+
-23459	Fishy-Winkle	Jean C. Archer		+c
-34193	The True Benjamin Franklin	Sydney George Fisher		bh
-25590	The Silly Jelly-Fish	Basil Hall Chamberlain		+acfuv
-45748	Mr. Punch with Rod and Gun: The Humours of Fishing and Shooting			+u
-37713	Fishes, Flowers, & Fire as Elements and Deities in the Phallic Faiths & Worship of the Ancient Religions of…			frv
-30024	The Fisher-Boy Urashima			+cfv
-71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt
-38032	Game Birds and Game Fishes of the Pacific Coast	Harry Thom Payne		n
-53548	Jean Cabot at Ashton	Gertrude Fisher Scott		
-53447	The Fishing Industry	William E. Gibbs		his
-50334	Pearl-Fishing; Choice Stories from Dickens' Household Words; Second Series	Charles Dickens		y
-53525	A Handbook of Fish Cookery: How to buy, dress, cook, and eat fish	Lucy H. Yates		k
-70111	New-England's rarities discovered: In birds, beasts, fishes, serpents, and plants of that country	John Josselyn		hnst
-55152	Whale Fishery of New England			hz
-3799	Landholding in England	Joseph Fisher		h
-55226	Superior fishing: or, The striped bass, trout, and black bass of the Northern States	Robert Barnwell Roosevelt		at
-50124	Frederick William Maitland, Downing Professor of the Laws of England	H. A. L. Fisher		bh
-15035	Fishing Grounds of the Gulf of Maine	Walter H. Rich		hs
-8896	Outlines of Universal History, Designed as a Text-book and for Private Reading	George Park Fisher		h
-26632	The Bounty of the Chesapeake: Fishing in Colonial Virginia	James Wharton		h
-48195	A Report upon the Mollusk Fisheries of Massachusetts	Massachusetts. Commissioners on Fisheries and Game and David Lawrence Belding		!s
-3157	The Path of Empire: A Chronicle of the United States as a World Power	Carl Russell Fish		h
-52103	Lays of ancient babyland: to which are added divers small histories not known to the ancients	Richard Trott Fisher		+cfov
-54959	The Pearl Fishers	H. De Vere Stacpoole		+a
-21057	The Log of the Flying Fish: A Story of Aerial and Submarine Peril and Adventure	Harry Collingwood		ax
-5618	Six Plays	Florence Henrietta Fisher Darwin		+d
-50944	Salmonia; Or, Days of Fly Fishing	Humphry Davy		nq
-50255	Fishpingle: A Romance of the Countryside	Horace Annesley Vachell		l
-47290	Barney Blake, the Boy Privateer; or, The Cruise of the Queer Fish	Herrick Johnstone		au
-72133	The octopus: or, The "devil-fish" of fiction and of fact	Henry Lee		fsv
-17475	The Lobster Fishery of Maine	John N. Cobb		hs
-56267	The Game Fish, of the Northern States and British Provinces	Robert Barnwell Roosevelt		n
-11221	The Bent Twig	Dorothy Canfield Fisher		!
-71043	Around the clock in Europe: A travel sequence	Charles Fish Howell		t
-24719	Amateur Fish Culture	Charles Edward Walker		s
-13091	Hillsboro People	Dorothy Canfield Fisher		!
-37742	Fishes of the Big Blue River Basin, Kansas	W. L. Minckley		!ns
-72140	The home-maker	Dorothy Canfield Fisher		+!
-34523	Fishes of Chautauqua, Cowley and Elk Counties, Kansas	Artie L. Metcalf		ns
-72612	Uncle Wiggily's fishing trip: or, The good luck he had with the clothes hook; and How the Pip and Skee were…	Howard Roger Garis		+!acu
-37725	The Fisher Girl	Bjørnstjerne Bjørnson		
-53521	Oysters and fish	Thomas J. Murrey		k
-75435	Fish preferred	P. G. Wodehouse		+!u
-29346	Tales of fishes	Zane Grey		+a
-76250	On the borders of pigmy land	Ruth B. Fisher		!abrt
-55683	Go-Ahead; Or, The Fisher-Boy's Motto	Harry Castlemon		ac
-40446	Red Palmer: A Practical Treatise on Fly Fishing	James Tayler		
-62463	Tropical Fish Handbook	Guenther-Lothar Schott		n
-32085	Christine: A Fife Fisher Girl	Amelia E. Barr		+
-46169	Fishing with Floating Flies	Samuel G. Camp		
-42568	The Cornish Fishermen's Watch-Night, and Other Stories			ry
-75562	The Assassination Bureau, Ltd.	Jack London and Robert L. Fish		!a
-61045	A Montessori Mother	Dorothy Canfield Fisher		!
-23188	Michael Penguyne; Or, Fisher Life on the Cornish Coast	William Henry Giles Kingston		+h
-35616	Home Fires in France	Dorothy Canfield Fisher		!h
-39130	Dr. Grenfell's Parish: The Deep Sea Fisherman	Norman Duncan		bh
-51475	East in the Morning	David E. Fisher		x
-71687	The art and mystery of curing, preserving, and potting all kinds of meats, game, and fish; also, the art of…			k
-31050	A New Order of Fishlike Amphibia From the Pennsylvanian of Kansas	Theodore H. Eaton and Peggy Lou Stewart		!s
-41144	The Fishguard Invasion by the French in 1797	Margaret Ellen James		hz
-35351	Fishing and Shooting Sketches	Grover Cleveland		n
-12730	The High School Boys' Fishing Trip	H. Irving Hancock		+ac
-56206	My Book of Ten Fishes	Rosalie G. Mendel		+c
-66258	Raw Material	Dorothy Canfield Fisher		!
-37451	Rough-Hewn	Dorothy Canfield Fisher		!
-16369	Fishing with a Worm	Bliss Perry		
-26072	Scotch Loch-Fishing	William Senior		t
-62877	The Little Princess in the Wood	Helen Dean Fish		c
-25688	The transformation of Job: a tale of the High Sierras	Frederick Vining Fisher		+
-75927	Vikings of to-day: Or, life and medical work among the fishermen of Labrador	Wilfred Thomason Grenfell		ht
-31513	Fishes of the Wakarusa River in Kansas	James E. Deacon and Artie L. Metcalf		!ns
-34787	Fish Populations, Following a Drought, in the Neosho and Marais des Cygnes Rivers of Kansas	James E. Deacon		!ns
-17171	New England Salmon Hatcheries and Salmon Fisheries in the Late 19th Century			hs
-34672	Fish Stories	Henry Abbott		nuy
-24446	John Corwell, Sailor and Miner; and, Poisonous Fish	Louis Becke		a
-77078	Saïd the fisherman	Marmaduke William Pickthall		a
-19895	The American Revolution and the Boer War, An Open Letter to Mr. Charles Francis Adams on His Pamphlet "The…	Sydney George Fisher		hz
-35553	The Anglican Friar, and the Fish which he Took by Hook and by Crook	Novice		+fuv
-30179	The Note-Book of an Attaché: Seven Months in the War Zone	Eric Fisher Wood		!bhz
-71615	Loaves and fishes	Bernard Capes		+ah
-51180	Santa Claus Gets His Wish: A Christmas Play in One Act For Young Children	Blanche Proctor Fisher		+cd
-6158	The True Citizen: How to Become One	William Fisher Markwick and William Alexander Smith		q
-19537	Punky Dunk and the Gold Fish			c
-31897	You Don't Make Wine Like the Greeks Did	David E. Fisher		+x
-38425	Geographic Variation in the North American Cyprinid Fish, Hybopsis gracilis	Leonard J. Olund and Frank B. Cross		!ns
-66423	A Concise Practical Treatise on Artificial Fly Fishing for Trout	Grey Drake		
-67401	Forest Scenes in Norway and Sweden: Being Extracts from the Journal of a Fisherman	Henry Newland		atu
-24639	The Colonial Mortuary Bard; "'Reo," The Fisherman; and The Black Bream of Australia	Louis Becke		auy
-61796	For the Birds	U.S. Fish and Wildlife Service		n
-69389	The Arctic regions and the northern whale-fishery	William Scoresby		hnst
-35918	Dry fish and wet: Tales from a Norwegian seaport	Anthon Bernhard Elias Nilsen		y
-61770	Dorymates: A Tale of the Fishing Banks	Kirk Munroe		ac
-66427	Fish Fry	Arnold Marmor		+!uxy
-24642	"Five-Head" Creek; and Fish Drugging in the Pacific	Louis Becke		ant
-37278	Fly Fishing in Wonderland	Orange Perry Barnes		nt
-30140	Gone Fishing	James H. Schmitz		!xy
-28719	Fishing in British Columbia	Thomas Wilson Lambert		t
-72037	Odyssey of a hero	Vardis Fisher		+!
-76233	Waiting for sailing orders: Fisher-life at the Land's End.	George Gladstone		c
-33560	A New Genus of Pennsylvanian Fish (Crossopterygii, Coelacanthiformes) from Kansas	Joan Echols		!s
-76693	The care of the skin and hair: and other general health hints	Morris Fishbein		!
-64319	The History of Esculent Fish	Roger North		s
-61973	The Giant Fish of Florida	J. Turner-Turner		nt
-8067	The Boy Scouts on Sturgeon Island; or, Marooned Among the Game-fish Poachers	Herbert Carter		ac
-17039	The Salmon Fishery of Penobscot Bay and River in 1895-96	Hugh M. Smith		s
-62846	Take a Can of Salmon	United States. Bureau of Commercial Fisheries		k
-12417	Fishin' Jimmy	Annie Trumbull Slosson		
-60568	The Fishdollar Affair	Richard McKenna		!aux
-69929	The cowboy and the lady and her pa: A story of a fish out of water	Irvin S. Cobb		+lu
-35780	Two Fishers, and Other Poems	Herbert E. Palmer		+!o
-61147	The Day of Glory	Dorothy Canfield Fisher		!
-78558	The zoology of the voyage of H.M.S. Beagle, [vol. 4 of 5]: Fish	Leonard Jenyns		
-60283	The Birds and the Bees	David E. Fisher		+x
-63394	Bill Bolton and the Flying Fish	Noel Sainsbury		+a
-69504	The northern whale-fishery	William Scoresby		hs
-66316	Over 250 Ways to Cook and Serve Fish and Other Productions of the Sea	Shute & Merchant		k
-78652	A fisher girl of France	Fernand Calmettes		
-78989	The facts about rejuvenation	Morris Fishbein		!
-58923	Select Books Published by Mr. T. Fisher Unwin	T. Fisher Unwin		
-77464	A fishing trip on the planet Mars	F. H. Sidney		
-77251	Hänen poikansa vaimo	Dorothy Canfield Fisher	fi	!
+5347	Understood Betsy	Dorothy Canfield Fisher		+!c	3
+21008	The Boy With the U. S. Fisheries	Francis Rolt-Wheeler		!ac	4
+23344	The Magic Fishbone	Charles Dickens		cfx	
+19598	How to Live: Rules for Healthful Living Based on Modern Science	Irving Fisher and Eugene Lyman Fisk			
+46614	A Guide to the Study of Fishes, Volume 1 (of 2)	David Starr Jordan		ns	26
+23768	The Squirrel-Cage	Dorothy Canfield Fisher		+!	
+51702	A Guide to the Study of Fishes, Volume 2 (of 2)	David Starr Jordan		s	23
+19487	Bell's Cathedrals: The Cathedral Church of Hereford	A. Hugh Fisher		hj	5
+49369	A History of Lancashire	Henry Fishwick		h	2
+25095	Joe Strong, the Boy Fish; or, Marvelous Doings in a Big Tank	Vance Barnum		+ac	
+46680	Fishing with the fly: sketches by lovers of the art, with illustrations of standard flies			n	5
+68034	Memories, by Admiral of the Fleet, Lord Fisher	John Arbuthnot Fisher Fisher		bhz	4
+27111	History of New Brunswick	Peter Fisher		h	
+18542	How to Cook Fish	Myrtle Reed		+k	
+31186	What Shall We Do Now?: Five Hundred Games and Pastimes	Dorothy Canfield Fisher		!c	5
+69497	Records, by Admiral of the Fleet, Lord Fisher	John Arbuthnot Fisher Fisher		bhz	4
+48673	Elementary Composition	Dorothy Canfield Fisher and George R. Carpenter		!	
+3043	The Quaker Colonies: A Chronicle of the Proprietors of the Delaware	Sydney George Fisher		h	
+45536	Little Fishers: and Their Nets	Pansy		+	
+72060	An introduction to the study of fishes	Albert C. L. G. Günther		s	23
+43797	Favorite Fish and Fishing	James A. Henshall		n	4
+46607	Jelly-Fish, Star-Fish, and Sea-Urchins: Being a Research on Primitive Nervous Systems	George John Romanes		ns	3
+47305	The imprudence of Prue	Sophie Fisher		ahlu	
+9937	Woman's Institute Library of Cookery. Volume 3: Soup; Meat; Poultry and Game; Fish and Shell Fish	Woman's Institute of Domestic Arts and Sciences		k	4
+71695	Calvin Wilson Mateer, forty-five years a missionary in Shantung, China: a biography	D. W. Fisher		bhr	
+911	Tales of the Fish Patrol	Jack London		ay	
+32464	A Supplication for the Beggars	Simon Fish		h	
+1139	Fisherman's Luck and Some Other Uncertain Things	Henry Van Dyke		n	
+14957	The Brimming Cup	Dorothy Canfield Fisher		+!l	
+4542	Checkmates for Three Pieces	William Brett Fishburne			
+2196	An Iceland Fisherman	Pierre Loti		l	
+49927	Pearl-Fishing; Choice Stories from Dickens' Household Words; First Series	Charles Dickens		y	
+52454	Eben Holden's Last Day A-Fishing	Irving Bacheller		+	6
+23459	Fishy-Winkle	Jean C. Archer		+c	
+34193	The True Benjamin Franklin	Sydney George Fisher		bh	
+25590	The Silly Jelly-Fish	Basil Hall Chamberlain		+acfuv	
+45748	Mr. Punch with Rod and Gun: The Humours of Fishing and Shooting			+u	6
+37713	Fishes, Flowers, & Fire as Elements and Deities in the Phallic Faiths & Worship of the Ancient Religions of…			frv	
+30024	The Fisher-Boy Urashima			+cfv	
+71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt	6
+38032	Game Birds and Game Fishes of the Pacific Coast	Harry Thom Payne		n	8
+53548	Jean Cabot at Ashton	Gertrude Fisher Scott			
+53447	The Fishing Industry	William E. Gibbs		his	3
+50334	Pearl-Fishing; Choice Stories from Dickens' Household Words; Second Series	Charles Dickens		y	
+53525	A Handbook of Fish Cookery: How to buy, dress, cook, and eat fish	Lucy H. Yates		k	
+70111	New-England's rarities discovered: In birds, beasts, fishes, serpents, and plants of that country	John Josselyn		hnst	2
+55152	Whale Fishery of New England			hz	3
+3799	Landholding in England	Joseph Fisher		h	
+55226	Superior fishing: or, The striped bass, trout, and black bass of the Northern States	Robert Barnwell Roosevelt		at	
+50124	Frederick William Maitland, Downing Professor of the Laws of England	H. A. L. Fisher		bh	
+15035	Fishing Grounds of the Gulf of Maine	Walter H. Rich		hs	
+8896	Outlines of Universal History, Designed as a Text-book and for Private Reading	George Park Fisher		h	
+26632	The Bounty of the Chesapeake: Fishing in Colonial Virginia	James Wharton		h	
+48195	A Report upon the Mollusk Fisheries of Massachusetts	Massachusetts. Commissioners on Fisheries and Game and David Lawrence Belding		!s	3
+3157	The Path of Empire: A Chronicle of the United States as a World Power	Carl Russell Fish		h	
+52103	Lays of ancient babyland: to which are added divers small histories not known to the ancients	Richard Trott Fisher		+cfov	
+54959	The Pearl Fishers	H. De Vere Stacpoole		+a	
+21057	The Log of the Flying Fish: A Story of Aerial and Submarine Peril and Adventure	Harry Collingwood		ax	
+5618	Six Plays	Florence Henrietta Fisher Darwin		+d	
+50944	Salmonia; Or, Days of Fly Fishing	Humphry Davy		nq	
+50255	Fishpingle: A Romance of the Countryside	Horace Annesley Vachell		l	
+47290	Barney Blake, the Boy Privateer; or, The Cruise of the Queer Fish	Herrick Johnstone		au	
+72133	The octopus: or, The "devil-fish" of fiction and of fact	Henry Lee		fsv	
+17475	The Lobster Fishery of Maine	John N. Cobb		hs	
+56267	The Game Fish, of the Northern States and British Provinces	Robert Barnwell Roosevelt		n	3
+11221	The Bent Twig	Dorothy Canfield Fisher		!	
+71043	Around the clock in Europe: A travel sequence	Charles Fish Howell		t	
+24719	Amateur Fish Culture	Charles Edward Walker		s	
+13091	Hillsboro People	Dorothy Canfield Fisher		!	
+37742	Fishes of the Big Blue River Basin, Kansas	W. L. Minckley		!ns	
+72140	The home-maker	Dorothy Canfield Fisher		+!	
+34523	Fishes of Chautauqua, Cowley and Elk Counties, Kansas	Artie L. Metcalf		ns	
+72612	Uncle Wiggily's fishing trip: or, The good luck he had with the clothes hook; and How the Pip and Skee were…	Howard Roger Garis		+!acu	7
+37725	The Fisher Girl	Bjørnstjerne Bjørnson			
+53521	Oysters and fish	Thomas J. Murrey		k	
+75435	Fish preferred	P. G. Wodehouse		+!u	
+29346	Tales of fishes	Zane Grey		+a	3
+76250	On the borders of pigmy land	Ruth B. Fisher		!abrt	3
+55683	Go-Ahead; Or, The Fisher-Boy's Motto	Harry Castlemon		ac	
+40446	Red Palmer: A Practical Treatise on Fly Fishing	James Tayler			
+62463	Tropical Fish Handbook	Guenther-Lothar Schott		n	
+32085	Christine: A Fife Fisher Girl	Amelia E. Barr		+	
+46169	Fishing with Floating Flies	Samuel G. Camp			
+42568	The Cornish Fishermen's Watch-Night, and Other Stories			ry	2
+75562	The Assassination Bureau, Ltd.	Jack London and Robert L. Fish		!a	
+61045	A Montessori Mother	Dorothy Canfield Fisher		!	
+23188	Michael Penguyne; Or, Fisher Life on the Cornish Coast	William Henry Giles Kingston		+h	
+35616	Home Fires in France	Dorothy Canfield Fisher		!h	
+39130	Dr. Grenfell's Parish: The Deep Sea Fisherman	Norman Duncan		bh	
+51475	East in the Morning	David E. Fisher		x	
+71687	The art and mystery of curing, preserving, and potting all kinds of meats, game, and fish; also, the art of…			k	
+31050	A New Order of Fishlike Amphibia From the Pennsylvanian of Kansas	Theodore H. Eaton and Peggy Lou Stewart		!s	
+41144	The Fishguard Invasion by the French in 1797	Margaret Ellen James		hz	
+35351	Fishing and Shooting Sketches	Grover Cleveland		n	3
+12730	The High School Boys' Fishing Trip	H. Irving Hancock		+ac	
+56206	My Book of Ten Fishes	Rosalie G. Mendel		+c	
+66258	Raw Material	Dorothy Canfield Fisher		!	
+37451	Rough-Hewn	Dorothy Canfield Fisher		!	
+16369	Fishing with a Worm	Bliss Perry			
+26072	Scotch Loch-Fishing	William Senior		t	
+62877	The Little Princess in the Wood	Helen Dean Fish		c	2
+25688	The transformation of Job: a tale of the High Sierras	Frederick Vining Fisher		+	
+75927	Vikings of to-day: Or, life and medical work among the fishermen of Labrador	Wilfred Thomason Grenfell		ht	3
+31513	Fishes of the Wakarusa River in Kansas	James E. Deacon and Artie L. Metcalf		!ns	
+34787	Fish Populations, Following a Drought, in the Neosho and Marais des Cygnes Rivers of Kansas	James E. Deacon		!ns	
+17171	New England Salmon Hatcheries and Salmon Fisheries in the Late 19th Century			hs	
+34672	Fish Stories	Henry Abbott		nuy	
+24446	John Corwell, Sailor and Miner; and, Poisonous Fish	Louis Becke		a	
+77078	Saïd the fisherman	Marmaduke William Pickthall		a	
+19895	The American Revolution and the Boer War, An Open Letter to Mr. Charles Francis Adams on His Pamphlet "The…	Sydney George Fisher		hz	
+35553	The Anglican Friar, and the Fish which he Took by Hook and by Crook	Novice		+fuv	
+30179	The Note-Book of an Attaché: Seven Months in the War Zone	Eric Fisher Wood		!bhz	
+71615	Loaves and fishes	Bernard Capes		+ah	
+51180	Santa Claus Gets His Wish: A Christmas Play in One Act For Young Children	Blanche Proctor Fisher		+cd	
+6158	The True Citizen: How to Become One	William Fisher Markwick and William Alexander Smith		q	
+19537	Punky Dunk and the Gold Fish			c	
+31897	You Don't Make Wine Like the Greeks Did	David E. Fisher		+x	
+38425	Geographic Variation in the North American Cyprinid Fish, Hybopsis gracilis	Leonard J. Olund and Frank B. Cross		!ns	
+66423	A Concise Practical Treatise on Artificial Fly Fishing for Trout	Grey Drake			
+67401	Forest Scenes in Norway and Sweden: Being Extracts from the Journal of a Fisherman	Henry Newland		atu	
+24639	The Colonial Mortuary Bard; "'Reo," The Fisherman; and The Black Bream of Australia	Louis Becke		auy	
+61796	For the Birds	U.S. Fish and Wildlife Service		n	3
+69389	The Arctic regions and the northern whale-fishery	William Scoresby		hnst	
+35918	Dry fish and wet: Tales from a Norwegian seaport	Anthon Bernhard Elias Nilsen		y	
+61770	Dorymates: A Tale of the Fishing Banks	Kirk Munroe		ac	3
+66427	Fish Fry	Arnold Marmor		+!uxy	
+24642	"Five-Head" Creek; and Fish Drugging in the Pacific	Louis Becke		ant	
+37278	Fly Fishing in Wonderland	Orange Perry Barnes		nt	2
+30140	Gone Fishing	James H. Schmitz		!xy	
+28719	Fishing in British Columbia	Thomas Wilson Lambert		t	
+72037	Odyssey of a hero	Vardis Fisher		+!	
+76233	Waiting for sailing orders: Fisher-life at the Land's End.	George Gladstone		c	
+33560	A New Genus of Pennsylvanian Fish (Crossopterygii, Coelacanthiformes) from Kansas	Joan Echols		!s	
+76693	The care of the skin and hair: and other general health hints	Morris Fishbein		!	
+64319	The History of Esculent Fish	Roger North		s	
+61973	The Giant Fish of Florida	J. Turner-Turner		nt	7
+8067	The Boy Scouts on Sturgeon Island; or, Marooned Among the Game-fish Poachers	Herbert Carter		ac	
+17039	The Salmon Fishery of Penobscot Bay and River in 1895-96	Hugh M. Smith		s	
+62846	Take a Can of Salmon	United States. Bureau of Commercial Fisheries		k	
+12417	Fishin' Jimmy	Annie Trumbull Slosson			
+60568	The Fishdollar Affair	Richard McKenna		!aux	
+69929	The cowboy and the lady and her pa: A story of a fish out of water	Irvin S. Cobb		+lu	
+35780	Two Fishers, and Other Poems	Herbert E. Palmer		+!o	
+61147	The Day of Glory	Dorothy Canfield Fisher		!	
+78558	The zoology of the voyage of H.M.S. Beagle, [vol. 4 of 5]: Fish	Leonard Jenyns			5
+60283	The Birds and the Bees	David E. Fisher		+x	
+63394	Bill Bolton and the Flying Fish	Noel Sainsbury		+a	
+69504	The northern whale-fishery	William Scoresby		hs	
+66316	Over 250 Ways to Cook and Serve Fish and Other Productions of the Sea	Shute & Merchant		k	
+78652	A fisher girl of France	Fernand Calmettes			3
+78989	The facts about rejuvenation	Morris Fishbein		!	
+58923	Select Books Published by Mr. T. Fisher Unwin	T. Fisher Unwin			
+77464	A fishing trip on the planet Mars	F. H. Sidney			
+77251	Hänen poikansa vaimo	Dorothy Canfield Fisher	fi	!	
 lets-read/95e3deef-519e-423f-b824-6a183b41b9a7	Can I Eat the Mango?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/95e3deef-519e-423f-b824-6a183b41b9a7/Hau-Bele-Han-Haas-Ka-_eng_PORTRAIT_V12024.04.03T080951+0000.pdf	https://letsread-images.hamropatro.com/AZ-pk7nEwZPmXHEoujZzHHk3WPs=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/63825f1a-fd4a-4460-b5b6-a1f186ce2a36.jpg
 lets-read/8c1b0998-7955-4da2-bdb5-f80ebca752fb	My Hero Is You: How Kids Can Fight COVID-19!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/8c1b0998-7955-4da2-bdb5-f80ebca752fb/My-Hero-Is-You-How-Kids-Can-Fight-COVID-19!_eng_PORTRAIT_V12024.04.03T141030+0000.pdf	https://letsread-images.hamropatro.com/Q3_BxEVr5nYPua7IIFcP-LsV39Q=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/c7bce3b4-f8b1-4490-a99a-08f042865d53.jpg
 lets-read/df0333a9-69ed-4df1-bee7-386be86440e0	We Can Do It	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/df0333a9-69ed-4df1-bee7-386be86440e0/ພວກເຮົາເຮັດໄດ້_eng_PORTRAIT_V12024.04.03T223342+0000.pdf	https://letsread-images.hamropatro.com/bW6PsQytK3qwG4hApEkvP8zEjEg=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/eca10932-4a64-4166-b293-21c7ada9e725.png
@@ -178,314 +178,314 @@ lets-read/208be41e-ccb7-4c67-9550-d35d9f0301a4	My Big Sister Can Do Anything	Let
 lets-read/35e33498-5153-4dc8-8753-41d4edfa5a1c	Duma Can Do It Too!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/35e33498-5153-4dc8-8753-41d4edfa5a1c/Duma-Juga-Bisa!_eng_PORTRAIT_V12024.04.03T153315+0000.pdf	https://letsread-images.hamropatro.com/OwLiMviD1_tkmx4pIDtf3SVFRhI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/dc9be6f2-31c3-4954-9dfb-b614cc2d0d27.jpg
 lets-read/4a07360d-3824-4e26-9aa0-7774258a991d	I Can Do It!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4a07360d-3824-4e26-9aa0-7774258a991d/Kudu-Bisa_eng_PORTRAIT_V12024.04.03T144847+0000.pdf	https://letsread-images.hamropatro.com/a9TbQIlkgA0TyD0IjDgy1YGAoQk=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/46bd2ce3-de51-4c0c-8c7d-57fbf2d8ba29.jpg
 lets-read/9aaeed0b-bda9-4b3c-bfd7-f3c14210928c	My Big Sister Can See Dragons	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9aaeed0b-bda9-4b3c-bfd7-f3c14210928c/My-Big-Sister-Can-See-Dragons_eng_PORTRAIT_V12024.04.03T173827+0000.pdf	https://letsread-images.hamropatro.com/M7HzeW53rwCVj2SsANde7z-29-Q=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/32cda8b7-02cf-4c54-993b-de2cc587a808.jpg
-19500	Can You Forgive Her?	Anthony Trollope		+l
-3317	Now It Can Be Told	Philip Gibbs		!hz
-10763	It can be done: Poems of inspiration			!o
-25990	Bird Houses Boys Can Build	Albert Frederick Siepert		cn
-32241	Dickens' Stories About Children Every Child Can Read	Charles Dickens		cy
-2175	You Never Can Tell	Bernard Shaw		d
-47760	Three Hundred Things a Bright Boy Can Do			c
-28983	How Girls Can Help Their Country	Juliette Gordon Low and others		+c
-46228	It Never Can Happen Again	William De Morgan		
-56588	New Ideas for Work and Play: What a Girl Can Make and Do	Lina Beard and Adelia B. Beard		c
-9619	Who Can Be Happy and Free in Russia?	Nikolai Alekseevich Nekrasov		o
-56939	Making Tin Can Toys	Edward Thatcher		
-46786	Why I Believe in Poverty as the Richest Experience That Can Come to a Boy	Edward William Bok		bq
-24436	Anything You Can Do ...	Randall Garrett		!x
-33952	What you can do with your will power	Russell H. Conwell		
-32996	The Ten-foot Chain; or, Can Love Survive the Shackles? A Unique Symposium	Achmed Abdullah and others		+!y
-65451	Kill Me if You Can!	Randall Garrett		!x
-6090	What Can She Do?	Edward Payson Roe		
-42024	A cup of sweets, that can never cloy: or, delightful tales for good children	Elizabeth Sandham and Elizabeth Semple		cy
-29915	About sugar buying for jobbers: how you can lessen business risks by trading in refined sugar futures	B. W. Dyer		i
-66069	Choice Recipes and Menus Using Canned Foods	American Can Company. Home Economics Department		k
-31374	The Dramatist; Or, Stop Him Who Can! A Comedy, in Five Acts	Frederick Reynolds		du
-62230	Kitchen Tested Recipes from Canned Foods	American Can Company. Home Economics Department		k
-32273	Stories of Our Naval Heroes Every Child Can Read			+chz
-68156	Can Grande's castle	Amy Lowell		+o
-12607	You Can Search Me	George V. Hobart		u
-64671	Secret Diplomacy: How Far Can It Be Eliminated?	Paul S. Reinsch		hq
-68031	"How Can I Help to Abolish Slavery?" or, Counsels to the Newly Converted	Maria Weston Chapman		hq
-71876	The Fairchilds: or, "Do what you can"	Lucy Ellen Guernsey		+
-32907	You Too Can Be A Millionaire	Noel M. Loomis		+!x
-62235	Preserving Louisiana's Legacy: Everyone Can Help	Nancy W. Hawkins		h
-34491	Ralph Clavering; Or, We Must Try Before We Can Do	William Henry Giles Kingston		c
+19500	Can You Forgive Her?	Anthony Trollope		+l	34
+3317	Now It Can Be Told	Philip Gibbs		!hz	
+10763	It can be done: Poems of inspiration			!o	
+25990	Bird Houses Boys Can Build	Albert Frederick Siepert		cn	3
+32241	Dickens' Stories About Children Every Child Can Read	Charles Dickens		cy	
+2175	You Never Can Tell	Bernard Shaw		d	
+47760	Three Hundred Things a Bright Boy Can Do			c	8
+28983	How Girls Can Help Their Country	Juliette Gordon Low and others		+c	3
+46228	It Never Can Happen Again	William De Morgan			
+56588	New Ideas for Work and Play: What a Girl Can Make and Do	Lina Beard and Adelia B. Beard		c	14
+9619	Who Can Be Happy and Free in Russia?	Nikolai Alekseevich Nekrasov		o	
+56939	Making Tin Can Toys	Edward Thatcher			2
+46786	Why I Believe in Poverty as the Richest Experience That Can Come to a Boy	Edward William Bok		bq	
+24436	Anything You Can Do ...	Randall Garrett		!x	
+33952	What you can do with your will power	Russell H. Conwell			
+32996	The Ten-foot Chain; or, Can Love Survive the Shackles? A Unique Symposium	Achmed Abdullah and others		+!y	
+65451	Kill Me if You Can!	Randall Garrett		!x	
+6090	What Can She Do?	Edward Payson Roe			
+42024	A cup of sweets, that can never cloy: or, delightful tales for good children	Elizabeth Sandham and Elizabeth Semple		cy	
+29915	About sugar buying for jobbers: how you can lessen business risks by trading in refined sugar futures	B. W. Dyer		i	
+66069	Choice Recipes and Menus Using Canned Foods	American Can Company. Home Economics Department		k	4
+31374	The Dramatist; Or, Stop Him Who Can! A Comedy, in Five Acts	Frederick Reynolds		du	
+62230	Kitchen Tested Recipes from Canned Foods	American Can Company. Home Economics Department		k	
+32273	Stories of Our Naval Heroes Every Child Can Read			+chz	
+68156	Can Grande's castle	Amy Lowell		+o	
+12607	You Can Search Me	George V. Hobart		u	
+64671	Secret Diplomacy: How Far Can It Be Eliminated?	Paul S. Reinsch		hq	
+68031	"How Can I Help to Abolish Slavery?" or, Counsels to the Newly Converted	Maria Weston Chapman		hq	
+71876	The Fairchilds: or, "Do what you can"	Lucy Ellen Guernsey		+	
+32907	You Too Can Be A Millionaire	Noel M. Loomis		+!x	
+62235	Preserving Louisiana's Legacy: Everyone Can Help	Nancy W. Hawkins		h	2
+34491	Ralph Clavering; Or, We Must Try Before We Can Do	William Henry Giles Kingston		c	
 lets-read/82c4ca88-e606-46f9-84ff-c2ae4afc8b9e	Pishi Caught in a Storm	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/82c4ca88-e606-46f9-84ff-c2ae4afc8b9e/Pishi-Caught-in-a-Storm__PORTRAIT_V12024.04.03T182114+0000.pdf	https://letsread-images.hamropatro.com/XrzsWdHS1KXwg4AzAADcVBxMziE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/45da2340-32e2-456f-b235-a8dcb89e5d21.jpg
-45667	The Boy Scouts Along the Susquehanna; or, The Silver Fox Patrol Caught in a Flood	Herbert Carter		ac
-2451	Caught in the Net	Emile Gaboriau		
-46968	The Boy Scouts on War Trails in Belgium; Or, Caught Between Hostile Armies	Herbert Carter		ach
-34247	Caught in a Trap	John C. Hutcheson		
-51343	Motor Matt's Reverse; or, Caught in a Losing Cause	Stanley R. Matthews		+a
-37343	Caught by the Turks	Francis Yeats-Brown		bhz
-32995	Our Caughnawagas in Egypt	Louis Jackson		hz
-69793	Caught napping			ru
-3529	Letters Written During a Short Residence in Sweden, Norway, and Denmark	Mary Wollstonecraft		t
-37955	The Life and Letters of Mary Wollstonecraft Shelley, Volume 1 (of 2)	Julian Marshall		b
-56665	Tales and Stories	Mary Wollstonecraft Shelley		y
-65228	Eminent literary and scientific men of Italy, Spain, and Portugal. Vol. 3 (of 3)	James Montgomery and Mary Wollstonecraft Shelley		bh
-33644	The Secret of the Ninth Planet	Donald A. Wollheim		!ax
-23233	Posthumous Works of the Author of A Vindication of the Rights of Woman	Mary Wollstonecraft		
-62757	A vindication of the rights of men, in a letter to the Right Honourable Edmund Burke; occasioned by his…	Mary Wollstonecraft		hq
-65030	Eminent literary and scientific men of Italy, Spain, and Portugal. Vol. 1 (of 3)	James Montgomery and Mary Wollstonecraft Shelley		bh
-48584	Big Game Shooting, volume 1 (of 2)	Clive Phillipps-Wolley		n
-53384	Pygmies & Papuans: The Stone Age To-day in Dutch New Guinea	A. F. R. Wollaston		ant
-16357	Mary: A Fiction	Mary Wollstonecraft		
-52790	History of a Six Weeks' Tour Through a Part of France, Switzerland, Germany, and Holland:	Mary Wollstonecraft Shelley and Percy Bysshe Shelley		t
-31214	Broad-Sword and Single-Stick	Rowland George Allanson-Winn Headley and Clive Phillipps-Wolley		h
-37956	The Life and Letters of Mary Wollstonecraft Shelley, Volume 2 (of 2)	Julian Marshall		b
-48816	Big Game Shooting, volume 2 (of 2)	Clive Phillipps-Wolley		an
-62404	Frankenstein, ou le Prométhée moderne Volume 1 (of 3)	Mary Wollstonecraft Shelley	fr	wx
-6447	Proserpine and Midas	Mary Wollstonecraft Shelley		dfv
-65317	Lives of the most eminent literary and scientific men of France, Vol. 1 (of 2)	Mary Wollstonecraft Shelley		b
-65361	Lives of the most eminent literary and scientific men of France, Vol. 2 (of 2)	Mary Wollstonecraft Shelley		b
-67466	Thoughts on the Education of Daughters	Mary Wollstonecraft		q
-65110	Eminent literary and scientific men of Italy, Spain, and Portugal. Vol. 2 (of 3)	James Montgomery and Mary Wollstonecraft Shelley		bhs
-4695	Notes to the Complete Poetical Works of Percy Bysshe Shelley	Mary Wollstonecraft Shelley		o
-50713	One Against the Moon	Donald A. Wollheim		+!ax
-64329	Falkner: A Novel	Mary Wollstonecraft Shelley		
-66749	The Fortunes of Perkin Warbeck: a romance	Mary Wollstonecraft Shelley		h
-38584	On the Variation of Species, with Especial Reference to the Insecta	Thomas Vernon Wollaston		s
-62406	Frankenstein, ou le Prométhée moderne Volume 3 (of 3)	Mary Wollstonecraft Shelley	fr	wx
-48835	Sport in the Crimea and Caucasus	Clive Phillipps-Wolley		at
-45870	Gold, Gold, in Cariboo! A Story of Adventure in British Columbia	Clive Phillipps-Wolley		+ah
-62405	Frankenstein, ou le Prométhée moderne Volume 2 (of 3)	Mary Wollstonecraft Shelley	fr	wx
-64275	Original stories from real life	Mary Wollstonecraft		c
-74280	Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 1 of 2	Mary Wollstonecraft Shelley		t
-67847	Memoirs and Posthumous Works of Mary Wollstonecraft Godwin, Vol. 1	Mary Wollstonecraft and William Godwin		b
-36507	Mary Wollstonecraft's Original Stories	Mary Wollstonecraft		c
-68724	An historical and moral view of the origin and progress of the French Revolution; and the effect it has…	Mary Wollstonecraft		hq
-63337	Valperga Volume 1 (of 3)	Mary Wollstonecraft Shelley		h
-59448	Mary Wollstonecraft and the beginnings of female emancipation in France and England	Jacob Bouten		bh
-63339	Valperga Volume 3 (of 3)	Mary Wollstonecraft Shelley		h
-74301	Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 2 of 2	Mary Wollstonecraft Shelley		ht
-11161	Mary Wollaston	Henry Kitchell Webster		+
-69139	Nothing	Donald A. Wollheim		+!xy
-64557	Lodore, Vol. 3 (of 3)	Mary Wollstonecraft Shelley		
-62544	Technique of Eye Dissections	Frederic A. Woll		
-73218	Saknarth	Donald A. Wollheim		+!x
-7186	Was ihr wollt	William Shakespeare	de	dlu
-63338	Valperga Volume 2 (of 3)	Mary Wollstonecraft Shelley		h
-68725	Snap: A legend of the Lone Mountain	Clive Phillipps-Wolley		+c
-73148	Pogo Planet	Donald A. Wollheim		+!aux
-64555	Lodore, Vol. 1 (of 3)	Mary Wollstonecraft Shelley		
-66545	The Heir of Mondolfo	Mary Wollstonecraft Shelley		l
-61797	The Planet That Time Forgot	Donald A. Wollheim		!x
-64846	The Planet of Illusion	Donald A. Wollheim		+!x
-64556	Lodore, Vol. 2 (of 3)	Mary Wollstonecraft Shelley		
-58949	Die Berg-Maria, oder: Wer nur den lieben Gott läßt walten.	L. A. Wollenweber	de	h
-70109	Historic Jamaica	Frank Cundall		h
-40589	A Brief History of Wood-engraving From Its Invention	Joseph Cundall		hj
-66169	Robin Hood and His Merry Foresters	Joseph Cundall		afv
-37714	Birket Foster, R.W.S.	H. M. Cundall		bj
-22776	From a Terrace in Prague	B. Granville Baker		!fhtv
-27822	Zwei Prager Geschichten	Rainer Maria Rilke	de	y
-22499	La crisi: commedia in tre atti	Marco Praga	it	d
-46533	The Story of Prague	Francis Lützow		h
-72074	Pragmatism and idealism	William Caldwell		q
-33727	Creative Intelligence: Essays in the Pragmatic Attitude	John Dewey and others		!q
-3816	The Witch of Prague: A Fantastic Tale	F. Marion Crawford		+x
-10970	Pragmatism	D. L. Murray		!q
-41320	Severins Gang in die Finsternis: Ein Prager Gespensterroman	Paul Leppin	de	w
-37552	The pragmatic theory of truth as developed by Peirce, James, and Dewey	Denton Loring Geyer		q
-39902	La moglie ideale: commedia in tre atti	Marco Praga	it	d
-48609	Le vergini: commedia in quattro atti	Marco Praga	it	d
-7503	Mozart auf der Reise nach Prag	Eduard Mörike	de	
-36855	Gabriel: A Story of the Jews in Prague	S. Kohn		h
-75762	Die deutsche Dampfer-Expedition zum Nyassa-See.	Max Prager	de	ht
-13627	Memorie del Presbiterio: Scene di Provincia	Emilio Praga	it	
-63057	Ruins of Buddhistic Temples in Prågå Valley—Tyandis Båråbudur, Mendut and Pawon	I. Groneman		hjrt
-61822	Alleluja: dramma in tre atti	Marco Praga	it	d
-63984	Aus Prager Gassen und Nächten	Egon Erwin Kisch	de	
-68221	Reisen durch die Inselwelt der Südsee	Max Prager	de	ht
-40000	Extinct birds: An attempt to unite in one volume a short account of those birds which have become extinct in…	Lionel Walter Rothschild Rothschild		ns
-9457	Travels in Arabia; comprehending an account of those territories in Hedjaz which the Mohammedans regard as…	John Lewis Burckhardt		ht
-76850	The watchmakers' hand book: intended as a workshop companion for those engaged in watchmaking and allied…	Claudius Saunier		
-75494	The workwoman's guide: containing instructions to the inexperienced in cutting out and completing those…	Sarah Josepha Buell Hale		+
-27977	Austral English: A dictionary of Australasian words, phrases and usages with those aboriginal-Australian and…	Edward Ellis Morris		
-18751	A text-book of assaying: for the use of those connected with mines.	C. Beringer and J. J. Beringer		s
-42990	In Unfamiliar England	Thos. D. Murphy		ht
-52302	Those Brewster Children	Florence Morse Kingsley		cl
-39340	The Surprising Adventures of Sir Toady Lion with Those of General Napoleon Smith	S. R. Crockett		aclu
-75935	Golden treasury of famous books: A guide to good reading for boys and girls, and for the enjoyment of those…	Marjory MacMurchy Willison		c
-45567	On Old-World Highways	Thos. D. Murphy		t
-3185	Those Extraordinary Twins	Mark Twain		u
-57580	On Sunset Highways: A Book of Motor Rambles in California	Thos. D. Murphy		t
-45711	Radiant Motherhood: A Book for Those Who are Creating the Future	Marie Carmichael Stopes		!
-74437	Those barren leaves	Aldous Huxley		!
-40335	The Bath Keepers; Or, Paris in Those Days, v.1	Paul de Kock		h
-7427	Toasts and Forms of Public Address for Those Who Wish to Say the Right Thing in the Right Way	William Pittenger		
-37144	Observations on madness and melancholy: including practical remarks on those diseases together with cases and…	John Haslam		p
-51452	"Those Holy Fields." Palestine, Illustrated by Pen and Pencil	Samuel Manning		ht
-38626	Heimatlos: Two stories for children, and for those who love children	Johanna Spyri		c
-60126	Pens and types: or, Hints and helps for those who write, print, read, teach, or learn	Benjamin Drew		
-17297	British Highways and Byways from a Motor Car	Thos. D. Murphy		ht
-40518	The Bath Keepers; Or, Paris in Those Days, v.2	Paul de Kock		
-20111	With Those Who Wait	Frances Wilson Huard		!h
-16552	The Next of Kin: Those who Wait and Wonder	Nellie L. McClung		hz
-17148	Cessions of Land by Indian Tribes to the United States: Illustrated by Those in the State of Indiana	Charles C. Royce		h
-55097	A Book of Nimble Beasts: Bunny Rabbit, Squirrel, Toad, and "Those Sort of People"	Douglas English		cn
-40454	Frivolities, Especially Addressed to Those Who Are Tired of Being Serious	Richard Marsh		+uy
-75826	Gifts of fortune, and hints for those about to travel	H. M. Tomlinson		!t
-44222	Those Times and These	Irvin S. Cobb		uy
-49299	A Plain and Easie Method for Preserving (by God's Blessing) Those That Are Well from the Infection of the…	Thomas Willis		h
-68285	Practical hints to builders and those contemplating building	National Sheet Metal Roofing Co.		j
-20399	Kate Carnegie and Those Ministers	Ian Maclaren		
-55715	Those Smith Boys on the Diamond; or, Nip and Tuck for Victory	Howard Roger Garis		+!ac
-60359	Oregon, the Picturesque	Thos. D. Murphy		t
-75420	Behind the prison bars: A reminder of our duties toward those who have been so unfortunate as to be cast into…	E. E. Byrum		q
-56767	Those Other Animals	G. A. Henty		n
-23993	Those Who Smiled, and Eleven Other Stories	Perceval Gibbon		+y
-68146	The vigilantes of Montana; Or, popular justice in the Rocky Mountains	Thos. J. Dimsdale		hz
-43536	None so deaf as those who won't hear: A comedietta in one act	Herbert Pelham Curtis		+du
-67947	A Handy Guide for Beggars: Especially Those of the Poetic Fraternity	Vachel Lindsay		+ot
-37304	Those Dale Girls	Frances Carruth Prindle		l
-32557	An Humble Address and Earnest Appeal to Those Respectable Personages in Great-Britain and Ireland, Who, by…	Josiah Tucker		h
-36006	Diphtheria: how to recognize the disease, how to keep from catching it, how to treat those who do catch it	United States. Public Health Service		
-60409	The Life of Gen. Thos. J. Jackson, "Stonewall"	Mary L. Williamson		bchz
-8539	In Those Days: The Story of an Old Man	Judah Steinberg		+
-73786	Mabel Wynn: or, "Those boys"	Faye Huntington		+r
-65975	The Making of a Man: Being a Description of Artificial Limbs and How They May Be Adopted by Those Who Have…	George R. Fuller Co.		
-63804	L'esprit dans l'histoire: Recherches et curiosités sur les mots historiques	Edouard Fournier	fr	h
-28176	Mémoires de Constant, premier valet de chambre de l'empereur, sur la vie privée de Napoléon, sa famille et sa…	Louis Constant Wairy	fr	bh
-63380	Proverbes sur les femmes, l'amitié, l'amour et le mariage	P.-M. Quitard	fr	u
-42131	Traité sur la tolérance	Voltaire	fr	hqr
-44488	Études sur l'Islam et les tribus Maures: Les Brakna	Paul Marty	fr	h
-26336	Rapport sur l'Instruction Publique, les 10, 11 et 19 Septembre 1791	Charles Maurice de Talleyrand-Périgord	fr	h
-35444	Aphorismes sur la sagesse dans la vie	Arthur Schopenhauer	fr	q
-49318	Afloat (Sur l'eau)	Guy de Maupassant		t
-54393	Prétextes: Réflexions sur quelques points de littérature et de morale	André Gide	fr	
-43233	Recherches sur les substances radioactives	Marie Curie	fr	s
-13863	Regrets sur ma vieille robe de chambre	Denis Diderot	fr	q
-43644	G. H. Q. (Montreuil-Sur-Mer) by "G.S.O."	Frank Fox		!hz
-47479	Le massacre des amazones: études critiques sur deux cents bas-bleus contemporains	Han Ryner	fr	
-68821	Notes sur l'Amour	Claude Anet	fr	+q
-27931	Les Ruines, ou méditation sur les révolutions des empires	C.-F. Volney	fr	hq
-62051	Notice bio-bibliographique sur La Boëtie, suivie de La Servitude volontaire	J.-F. Payen and Estienne de La Boétie	fr	bq
-73912	Observations sur l'orthographe ou ortografie française, suivies d'une histoire de la réforme orthographique…	Ambroise Firmin-Didot	fr	h
-15458	Essai sur la littérature merveilleuse des noirs, suivi de Contes indigènes de l'Ouest africain français - Tome…	François-Victor Equilbecq	fr	fv
-27610	Expériences et observations sur l'électricité faites à Philadelphie en Amérique	Benjamin Franklin	fr	hs
-59365	Études sur l'industrie et la classe industrielle à Paris au XIIIe et au XIVe siècle	Gustave Fagniez	fr	h
-5105	Tartarin sur les Alpes	Alphonse Daudet	fr	u
-47623	Recherches nouvelles sur l'histoire ancienne, tome II	C.-F. Volney	fr	h
-53636	The Martyrdom of Belgium	des lois et des coutumes de la guerre Belgium. Commission d'enquête sur la violation des règles du droit des gens and Gerard Cooreman		hz
-46444	Physique de l'Amour: Essai sur l'instinct sexuel	Remy de Gourmont	fr	pq
-29772	Notes de Voltaire et de Condorcet sur les pensées de Pascal	Blaise Pascal and others	fr	q
-44402	Les illusions musicales et la vérité sur l'expression	Johannès Weber	fr	j
-10683	Lettre à l'Empereur Alexandre sur la traite des noirs	William Wilberforce	fr	h
-26082	Mémoires sur la vie publique et privée de Fouquet, surintendant des finance et sur son frère l'abbé Fouquet		fr	bh
-40025	Recherches nouvelles sur l'histoire ancienne, tome I	C.-F. Volney	fr	h
-14806	La Jangada: Huit cent lieues sur l'Amazone	Jules Verne	fr	a
-74499	Le dernier rapport d'un Européen sur Ghât et les Touareg de l'Aïr: (Journal de voyage d'Erwin de Bary…	Erwin von Bary	fr	
-39410	Méthode d'équitation basée sur de nouveaux principes	François Baucher	fr	
-18480	Boulogne-sur-Mer: St. Patrick's native town	William Fleming		bh
-62318	Essai sur le commerce	Richard Cantillon	fr	hi
-68675	La Provence: Usages, coutumes, idiomes depuis les origines; le Félibrige et son action sur la langue…	Henri Oddo	fr	h
-47196	Essai sur Talleyrand	Henry Lytton Bulwer Dalling and Bulwer	fr	bh
-74801	Rapport sur une mission botanique exécutée en 1884 dans le nord, le sud et l'ouest de la Tunisie	A. Letourneux	fr	st
-26749	La rêverie esthétique; essai sur la psychologie du poète	Paul Souriau	fr	pq
-35089	Curiosités historiques sur Louis XIII, Louis XIV, Louis XV, Mme de Maintenon, Mme de Pompadour, Mme du Barry…	J.-A. Le Roi	fr	h
-59140	Étude sur les maladies éteintes et les maladies nouvelles	Charles Anglada	fr	h
-75917	A la pagaïe: sur l'Escaut, le canal de Willebroeck, la Sambre et l'Oise	Robert Louis Stevenson	fr	t
-75221	Étude sur la Franc-Maçonnerie	Félix Dupanloup	fr	hr
-33738	Documents Inédits sur Alfred de Musset	Maurice Clouard	fr	bj
-46842	Un jardin sur l'Oronte	Maurice Barrès	fr	hl
-22007	Catalogue d'ouvrages sur l'histoire de l'Amérique et en particulier sur celle du Canada	G.-B. Faribault	fr	h
-61258	Avis au peuple sur sa santé	S. A. D. Tissot	fr	h
-73526	Rapport sur un voyage botanique en Algérie, de Philippeville à Biskra et dans les Monts Aurès, entrepris en…	E. Cosson	fr	st
-38660	Observations grammaticales sur quelques articles du Dictionnaire du mauvais langage	Guy-Marie Deplace	fr	
-39363	Observations d'un sourd et muèt sur un cours élémentaire d'éducation des sourds et muèts publié en 1779 par M…	Pierre Desloges	fr	
-15907	De la littérature des nègres, ou Recherches sur leurs facultés intellectuelles, leurs qualités morales et leur…	Henri Grégoire	fr	hq
-10697	Discours sur la nécessité et les moyens de détruire l'esclavage dans les colonies	André-Daniel Laffon de Ladébat	fr	hq
-19232	De l'influence des passions sur le bonheur des individus et des nations	Madame de Staël	fr	hq
-30582	Atar-Gull, Un Corsaire, Le Parisien en Mer, Voyages et Aventures sur Mer de Narcisse Gelin.	Eugène Sue	fr	ah
-18889	Mémoire sur la réunion des trois services, des postes aux chevaux, de la poste aux lettres, et des…	M. Fenis	fr	hi
-70676	Lettres sur l'histoire de France	Augustin Thierry	fr	h
-21413	Où va le monde?: Considérations philosophiques sur l'organisation sociale de demain	Walther Rathenau	fr	hq
-18084	Rapport au Ministre des Finances sur l'Administration des Postes	Édouard Vandal	fr	h
-14905	Traité du Pouvoir du Magistrat Politique sur les choses sacrées	Hugo Grotius	fr	hqr
-62106	Le gibet de Montfaucon (étude sur le vieux Paris)	Firmin Maillard	fr	h
-49542	Essai sur l'origine de Toulon: Mémoire pour servir à l'origine de cette ville	Henri Vidal	fr	h
-41364	De waarheid over Esperanto en Ido = La vérité sur l'Esperanto et l'Ido	Antoon Jozef Witteryck	fr	
-44242	Note sur l'invasion des Sarrasins dans le Lyonnais	Aimé Vingtrinier	fr	h
-17840	De la télépathie: Étude sur la transmission de la pensée	Émile Hureau	fr	ps
-17734	Le positivisme anglais: Etude sur Stuart Mill	Hippolyte Taine	fr	q
-26609	Essai sur l'éducation des aveugles	Valentin Haüy	fr	
-20700	Études sur la Littérature française au XIXe siècle - Tome 1	Alexandre Rodolphe Vinet	fr	
-42192	Notes sur Laclos et Les Liaisons Dangereuses	Jacques de Boisjoslin and George Mossé	fr	q
-41066	Essai sur l'Histoire Religieuse des Nations Slaves	Valerian Krasinski	fr	h
-67963	Loi du 29 juillet 1881 sur la Liberté de la Presse		fr	h
-74080	Essais sur la necessité et les moyens de plaire	M. de Moncrif	fr	q
-14827	Étude sur Shakspeare	François Guizot	fr	bd
-68307	Sur la route de Palmyre	Paule Henry-Bordeaux	fr	!t
-44407	Mémoire sur les avantages qu'il y auroit à changer absolument la nourriture des gens de mer	Antoine Poissonnier-Desperrières and chevalier de La Coudraye	fr	h
-69887	Considerations politiques sur les coups d'estat	Gabriel Naudé	fr	q
-73279	Dissertation sur la nature et la propagation du feu	Gabrielle Emilie Le Tonnelier de Breteuil Du Châtelet	fr	s
-73406	Études sur la flore du Sénégal	Joseph Vallot	fr	hs
-7173	Sur la pierre blanche	Anatole France	fr	
-17458	Le Roman Historique a l'Epoque Romantique - Essai sur l'Influence de Walter Scott	Louis Maigron	fr	h
-72759	Le signe sur les mains: roman	Emile Baumann	fr	+r
-53284	La "noire idole": Étude sur la Morphinomanie	Laurent Tailhade	fr	p
-17602	Quelques recherches sur le tombeau de Virgile au mont Pausilipe (1840)	Gabriel Peignot	fr	h
-29175	Lettre de Defrance à Bion, sur sa réponse aux objections contre l'établissement de la régie intéressée des…	Jean Claude Defrance	fr	hi
-9824	Observations Géologiques sur les Îles Volcaniques Explorées par l'Expédition du "Beagle"	Charles Darwin	fr	s
-19266	Etudes sur Aristophane	Emile Deschanel	fr	d
-30395	Essai historique sur l'origine des Hongrois	A. de Gérando	fr	h
-17363	Israël en Égypte: Étude sur un oratorio de G.F. Hændel	Maurice Bouchor	fr	j
-72145	Propos sur le christianisme	Alain	fr	hqr
-71298	Edict du Roy, & Declaration sur les precedents Edicts de Pacification	Henry IV	fr	h
-63409	La nouvelle Robinsonnette: Aventures d'une fillette sur une île déserte	E. Granstrem	fr	ac
-17555	Lettre de m. l'abbé Fortis à mylord comte de Bute, sur les moeurs et usages des Morlaques, appellés…	Alberto Fortis	fr	h
-27170	Jeppe sur la Monto; aŭ la Transformita Kamparano	Ludvig Holberg	eo	!du
-68764	Observations sur l'organisation des postes et messageries, présentées au Corps législatif	Joachim de Pérez	fr	h
-74810	Rapport sur une mission botanique exécutée en 1884 dans la région saharienne, au nord des grands chotts et…	Napoléon Doumet-Adanson	fr	st
-65969	Félicité: Étude sur la poésie de Marceline Desbordes-Valmore	Robert Montesquiou-Fézensac	fr	
-31022	Reproduction, par les procédés héliographiques Motteroz, du Carnet de Robespierre trouvé sur lui au moment de…	Maximilien Robespierre	fr	bh
-29758	Considérations générales sur l'état actuel du Japon	Charles Montblanc	fr	h
-69189	Opinion de Defrance, sur les postes et messageries: Séance du 16 Pluviôse, an V	Jean Claude Defrance	fr	h
-67086	Réflexions sur le suicide	Madame de Staël	fr	q
-15286	Réflexions sur le sort des Noirs dans nos colonies	Daniel Lescallier	fr	h
-35754	Mémoire sur l'origine Japonaise, Arabe et Basque de la civilisation des peuples du plateau de Bogota	Charles Hippolyte Paravey	fr	h
-68314	Caen démoli: Recueil de notices sur des monuments détruits ou défigurés, et sur l'ancien port de Caen	Gaston Lavalley	fr	hj
-77249	Aphrodisiaque externe, ou Traité du fouet et de ses effets sur le physique de l'amour: Ouvrage…	Amédée Doppet	fr	
-70789	Le bol de Chine; ou, divagations sur les beaux-arts	Pierre Mille	fr	jq
-58532	Une rencontre: roman de deux touristes sur le Saint-Laurent et le Saguenay	William Dean Howells	fr	at
-31475	Observations critiques sur l'archélogie dite préhistorique, spécialement en ce qui concerne la race celtique…	Félix Marie Louis Jean Robiou de La Tréhonnais	fr	h
-77734	Les incertitudes de l'heure présente: réflexions sur la politique, les guerres, les alliances, le droit, la…	Gustave Le Bon	fr	
-68728	Opinion par Defrance, sur les postes et messageries: Séance du 28 Fructidor, an IV	Jean Claude Defrance	fr	h
-67245	Sur la vaste Terre	Pierre Mille	fr	
-77899	Opinions sur le roman	René Boylesve	fr	
-77062	La vérité sur le prétendu Silphion de la Cyrénaïque: ("Silphium cyrenaicum", du Dr Laval): ce qu'il est, ce…	F. Hérincq	fr	s
-78379	Réflexions sur Stendhal	René Boylesve	fr	
-62933	Notes sur Londres	Brada	fr	h
-35569	Die Stadt ohne Juden: Ein Roman von übermorgen	Hugo Bettauer	de	
-14236	En el fondo del abismo: La justicia infalible	Georges Ohnet	es	
-3918	Serge Panine — Complete	Georges Ohnet		+
-13904	Un antiguo rencor	Georges Ohnet	es	
-14251	L'Ame de Pierre	Georges Ohnet	fr	+
-55371	Der Weg ohne Heimkehr: Ein Martyrium in Briefen	Armin T. Wegner	de	!h
-3914	Serge Panine — Volume 01	Georges Ohnet		
-7583	Widger's Quotes and Images from Serge Panine by George Ohnet	Georges Ohnet		!
-69149	The woman of mystery	Georges Ohnet		+e
-20950	La Grande Marnière	Georges Ohnet	fr	l
-3915	Serge Panine — Volume 02	Georges Ohnet		+l
-3916	Serge Panine — Volume 03	Georges Ohnet		+
-3917	Serge Panine — Volume 04	Georges Ohnet		+
-11677	Ohne den Vater: Erzählung aus dem Kriege	Agnes Sapper	de	+h
-63743	Idole des Zwanzigsten Jahrhunderts. VIII. Moral ohne Religion	Otto Cohausz	de	qr
-18073	Marchand de Poison: Les Batailles de la Vie	Georges Ohnet	fr	+
-76037	Ursula tädin onnettomuus: Novelli	Georges Ohnet	fi	!
-46623	At War with Society; or, Tales of the Outcasts	James M'Levy		ey
-73838	The Vatican swindle: (Les caves du Vatican)	André Gide		!
-6739	Les Caves du Vatican	André Gide	fr	
-71203	Father Tom and the Pope: Or, a night in the Vatican	Samuel Ferguson		ru
-11299	O cancioneiro portuguez da Vaticana	Teófilo Braga	pt	ho
-14507	Het Vatikaan		nl	hj
-2790	Христо Ботев, Стихотворения	Khristo Botev	bg	o
-29348	Virginia Under Charles I And Cromwell, 1625-1660	Wilcomb E. Washburn		h
-32808	Oberman	Etienne Pivert de Senancour	fr	
-9613	The Young Buglers	G. A. Henty		ah
-62057	Buffalo Bill's boy bugler: or, The last of the Indian ring	Prentiss Ingraham		ah
-31049	Bugle Blasts	William E. Crane		bhz
-2583	The Value of Zeta(3) to 1,000,000 places			m
-42643	Il nemico è in noi	Luigi Capuana	it	
-36418	Voetbal-Sport: over haar voor- en nadeelen, eenige harer strijdvragen en haar rationeele beoefening	Jac. Samson	nl	
+45667	The Boy Scouts Along the Susquehanna; or, The Silver Fox Patrol Caught in a Flood	Herbert Carter		ac	
+2451	Caught in the Net	Emile Gaboriau			
+46968	The Boy Scouts on War Trails in Belgium; Or, Caught Between Hostile Armies	Herbert Carter		ach	
+34247	Caught in a Trap	John C. Hutcheson			
+51343	Motor Matt's Reverse; or, Caught in a Losing Cause	Stanley R. Matthews		+a	
+37343	Caught by the Turks	Francis Yeats-Brown		bhz	
+32995	Our Caughnawagas in Egypt	Louis Jackson		hz	
+69793	Caught napping			ru	
+3529	Letters Written During a Short Residence in Sweden, Norway, and Denmark	Mary Wollstonecraft		t	
+37955	The Life and Letters of Mary Wollstonecraft Shelley, Volume 1 (of 2)	Julian Marshall		b	
+56665	Tales and Stories	Mary Wollstonecraft Shelley		y	
+65228	Eminent literary and scientific men of Italy, Spain, and Portugal. Vol. 3 (of 3)	James Montgomery and Mary Wollstonecraft Shelley		bh	
+33644	The Secret of the Ninth Planet	Donald A. Wollheim		!ax	
+23233	Posthumous Works of the Author of A Vindication of the Rights of Woman	Mary Wollstonecraft			29
+62757	A vindication of the rights of men, in a letter to the Right Honourable Edmund Burke; occasioned by his…	Mary Wollstonecraft		hq	
+65030	Eminent literary and scientific men of Italy, Spain, and Portugal. Vol. 1 (of 3)	James Montgomery and Mary Wollstonecraft Shelley		bh	
+48584	Big Game Shooting, volume 1 (of 2)	Clive Phillipps-Wolley		n	4
+53384	Pygmies & Papuans: The Stone Age To-day in Dutch New Guinea	A. F. R. Wollaston		ant	4
+16357	Mary: A Fiction	Mary Wollstonecraft			
+52790	History of a Six Weeks' Tour Through a Part of France, Switzerland, Germany, and Holland:	Mary Wollstonecraft Shelley and Percy Bysshe Shelley		t	
+31214	Broad-Sword and Single-Stick	Rowland George Allanson-Winn Headley and Clive Phillipps-Wolley		h	
+37956	The Life and Letters of Mary Wollstonecraft Shelley, Volume 2 (of 2)	Julian Marshall		b	
+48816	Big Game Shooting, volume 2 (of 2)	Clive Phillipps-Wolley		an	3
+62404	Frankenstein, ou le Prométhée moderne Volume 1 (of 3)	Mary Wollstonecraft Shelley	fr	wx	
+6447	Proserpine and Midas	Mary Wollstonecraft Shelley		dfv	
+65317	Lives of the most eminent literary and scientific men of France, Vol. 1 (of 2)	Mary Wollstonecraft Shelley		b	
+65361	Lives of the most eminent literary and scientific men of France, Vol. 2 (of 2)	Mary Wollstonecraft Shelley		b	
+67466	Thoughts on the Education of Daughters	Mary Wollstonecraft		q	
+65110	Eminent literary and scientific men of Italy, Spain, and Portugal. Vol. 2 (of 3)	James Montgomery and Mary Wollstonecraft Shelley		bhs	
+4695	Notes to the Complete Poetical Works of Percy Bysshe Shelley	Mary Wollstonecraft Shelley		o	
+50713	One Against the Moon	Donald A. Wollheim		+!ax	
+64329	Falkner: A Novel	Mary Wollstonecraft Shelley			
+66749	The Fortunes of Perkin Warbeck: a romance	Mary Wollstonecraft Shelley		h	
+38584	On the Variation of Species, with Especial Reference to the Insecta	Thomas Vernon Wollaston		s	
+62406	Frankenstein, ou le Prométhée moderne Volume 3 (of 3)	Mary Wollstonecraft Shelley	fr	wx	
+48835	Sport in the Crimea and Caucasus	Clive Phillipps-Wolley		at	
+45870	Gold, Gold, in Cariboo! A Story of Adventure in British Columbia	Clive Phillipps-Wolley		+ah	
+62405	Frankenstein, ou le Prométhée moderne Volume 2 (of 3)	Mary Wollstonecraft Shelley	fr	wx	
+64275	Original stories from real life	Mary Wollstonecraft		c	
+74280	Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 1 of 2	Mary Wollstonecraft Shelley		t	
+67847	Memoirs and Posthumous Works of Mary Wollstonecraft Godwin, Vol. 1	Mary Wollstonecraft and William Godwin		b	
+36507	Mary Wollstonecraft's Original Stories	Mary Wollstonecraft		c	
+68724	An historical and moral view of the origin and progress of the French Revolution; and the effect it has…	Mary Wollstonecraft		hq	
+63337	Valperga Volume 1 (of 3)	Mary Wollstonecraft Shelley		h	
+59448	Mary Wollstonecraft and the beginnings of female emancipation in France and England	Jacob Bouten		bh	
+63339	Valperga Volume 3 (of 3)	Mary Wollstonecraft Shelley		h	
+74301	Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 2 of 2	Mary Wollstonecraft Shelley		ht	
+11161	Mary Wollaston	Henry Kitchell Webster		+	
+69139	Nothing	Donald A. Wollheim		+!xy	
+64557	Lodore, Vol. 3 (of 3)	Mary Wollstonecraft Shelley			
+62544	Technique of Eye Dissections	Frederic A. Woll			6
+73218	Saknarth	Donald A. Wollheim		+!x	
+7186	Was ihr wollt	William Shakespeare	de	dlu	
+63338	Valperga Volume 2 (of 3)	Mary Wollstonecraft Shelley		h	
+68725	Snap: A legend of the Lone Mountain	Clive Phillipps-Wolley		+c	
+73148	Pogo Planet	Donald A. Wollheim		+!aux	
+64555	Lodore, Vol. 1 (of 3)	Mary Wollstonecraft Shelley			
+66545	The Heir of Mondolfo	Mary Wollstonecraft Shelley		l	
+61797	The Planet That Time Forgot	Donald A. Wollheim		!x	
+64846	The Planet of Illusion	Donald A. Wollheim		+!x	
+64556	Lodore, Vol. 2 (of 3)	Mary Wollstonecraft Shelley			
+58949	Die Berg-Maria, oder: Wer nur den lieben Gott läßt walten.	L. A. Wollenweber	de	h	2
+70109	Historic Jamaica	Frank Cundall		h	10
+40589	A Brief History of Wood-engraving From Its Invention	Joseph Cundall		hj	11
+66169	Robin Hood and His Merry Foresters	Joseph Cundall		afv	
+37714	Birket Foster, R.W.S.	H. M. Cundall		bj	4
+22776	From a Terrace in Prague	B. Granville Baker		!fhtv	2
+27822	Zwei Prager Geschichten	Rainer Maria Rilke	de	y	
+22499	La crisi: commedia in tre atti	Marco Praga	it	d	
+46533	The Story of Prague	Francis Lützow		h	12
+72074	Pragmatism and idealism	William Caldwell		q	
+33727	Creative Intelligence: Essays in the Pragmatic Attitude	John Dewey and others		!q	
+3816	The Witch of Prague: A Fantastic Tale	F. Marion Crawford		+x	
+10970	Pragmatism	D. L. Murray		!q	
+41320	Severins Gang in die Finsternis: Ein Prager Gespensterroman	Paul Leppin	de	w	
+37552	The pragmatic theory of truth as developed by Peirce, James, and Dewey	Denton Loring Geyer		q	
+39902	La moglie ideale: commedia in tre atti	Marco Praga	it	d	
+48609	Le vergini: commedia in quattro atti	Marco Praga	it	d	
+7503	Mozart auf der Reise nach Prag	Eduard Mörike	de		
+36855	Gabriel: A Story of the Jews in Prague	S. Kohn		h	
+75762	Die deutsche Dampfer-Expedition zum Nyassa-See.	Max Prager	de	ht	
+13627	Memorie del Presbiterio: Scene di Provincia	Emilio Praga	it		
+63057	Ruins of Buddhistic Temples in Prågå Valley—Tyandis Båråbudur, Mendut and Pawon	I. Groneman		hjrt	
+61822	Alleluja: dramma in tre atti	Marco Praga	it	d	
+63984	Aus Prager Gassen und Nächten	Egon Erwin Kisch	de		
+68221	Reisen durch die Inselwelt der Südsee	Max Prager	de	ht	
+40000	Extinct birds: An attempt to unite in one volume a short account of those birds which have become extinct in…	Lionel Walter Rothschild Rothschild		ns	11
+9457	Travels in Arabia; comprehending an account of those territories in Hedjaz which the Mohammedans regard as…	John Lewis Burckhardt		ht	
+76850	The watchmakers' hand book: intended as a workshop companion for those engaged in watchmaking and allied…	Claudius Saunier			22
+75494	The workwoman's guide: containing instructions to the inexperienced in cutting out and completing those…	Sarah Josepha Buell Hale		+	7
+27977	Austral English: A dictionary of Australasian words, phrases and usages with those aboriginal-Australian and…	Edward Ellis Morris			
+18751	A text-book of assaying: for the use of those connected with mines.	C. Beringer and J. J. Beringer		s	2
+42990	In Unfamiliar England	Thos. D. Murphy		ht	6
+52302	Those Brewster Children	Florence Morse Kingsley		cl	
+39340	The Surprising Adventures of Sir Toady Lion with Those of General Napoleon Smith	S. R. Crockett		aclu	3
+75935	Golden treasury of famous books: A guide to good reading for boys and girls, and for the enjoyment of those…	Marjory MacMurchy Willison		c	
+45567	On Old-World Highways	Thos. D. Murphy		t	4
+3185	Those Extraordinary Twins	Mark Twain		u	
+57580	On Sunset Highways: A Book of Motor Rambles in California	Thos. D. Murphy		t	4
+45711	Radiant Motherhood: A Book for Those Who are Creating the Future	Marie Carmichael Stopes		!	
+74437	Those barren leaves	Aldous Huxley		!	
+40335	The Bath Keepers; Or, Paris in Those Days, v.1	Paul de Kock		h	
+7427	Toasts and Forms of Public Address for Those Who Wish to Say the Right Thing in the Right Way	William Pittenger			
+37144	Observations on madness and melancholy: including practical remarks on those diseases together with cases and…	John Haslam		p	
+51452	"Those Holy Fields." Palestine, Illustrated by Pen and Pencil	Samuel Manning		ht	10
+38626	Heimatlos: Two stories for children, and for those who love children	Johanna Spyri		c	
+60126	Pens and types: or, Hints and helps for those who write, print, read, teach, or learn	Benjamin Drew			
+17297	British Highways and Byways from a Motor Car	Thos. D. Murphy		ht	2
+40518	The Bath Keepers; Or, Paris in Those Days, v.2	Paul de Kock			
+20111	With Those Who Wait	Frances Wilson Huard		!h	
+16552	The Next of Kin: Those who Wait and Wonder	Nellie L. McClung		hz	
+17148	Cessions of Land by Indian Tribes to the United States: Illustrated by Those in the State of Indiana	Charles C. Royce		h	
+55097	A Book of Nimble Beasts: Bunny Rabbit, Squirrel, Toad, and "Those Sort of People"	Douglas English		cn	6
+40454	Frivolities, Especially Addressed to Those Who Are Tired of Being Serious	Richard Marsh		+uy	
+75826	Gifts of fortune, and hints for those about to travel	H. M. Tomlinson		!t	3
+44222	Those Times and These	Irvin S. Cobb		uy	
+49299	A Plain and Easie Method for Preserving (by God's Blessing) Those That Are Well from the Infection of the…	Thomas Willis		h	
+68285	Practical hints to builders and those contemplating building	National Sheet Metal Roofing Co.		j	4
+20399	Kate Carnegie and Those Ministers	Ian Maclaren			2
+55715	Those Smith Boys on the Diamond; or, Nip and Tuck for Victory	Howard Roger Garis		+!ac	
+60359	Oregon, the Picturesque	Thos. D. Murphy		t	2
+75420	Behind the prison bars: A reminder of our duties toward those who have been so unfortunate as to be cast into…	E. E. Byrum		q	2
+56767	Those Other Animals	G. A. Henty		n	2
+23993	Those Who Smiled, and Eleven Other Stories	Perceval Gibbon		+y	
+68146	The vigilantes of Montana; Or, popular justice in the Rocky Mountains	Thos. J. Dimsdale		hz	
+43536	None so deaf as those who won't hear: A comedietta in one act	Herbert Pelham Curtis		+du	
+67947	A Handy Guide for Beggars: Especially Those of the Poetic Fraternity	Vachel Lindsay		+ot	
+37304	Those Dale Girls	Frances Carruth Prindle		l	
+32557	An Humble Address and Earnest Appeal to Those Respectable Personages in Great-Britain and Ireland, Who, by…	Josiah Tucker		h	
+36006	Diphtheria: how to recognize the disease, how to keep from catching it, how to treat those who do catch it	United States. Public Health Service			
+60409	The Life of Gen. Thos. J. Jackson, "Stonewall"	Mary L. Williamson		bchz	4
+8539	In Those Days: The Story of an Old Man	Judah Steinberg		+	
+73786	Mabel Wynn: or, "Those boys"	Faye Huntington		+r	
+65975	The Making of a Man: Being a Description of Artificial Limbs and How They May Be Adopted by Those Who Have…	George R. Fuller Co.			
+63804	L'esprit dans l'histoire: Recherches et curiosités sur les mots historiques	Edouard Fournier	fr	h	
+28176	Mémoires de Constant, premier valet de chambre de l'empereur, sur la vie privée de Napoléon, sa famille et sa…	Louis Constant Wairy	fr	bh	
+63380	Proverbes sur les femmes, l'amitié, l'amour et le mariage	P.-M. Quitard	fr	u	
+42131	Traité sur la tolérance	Voltaire	fr	hqr	
+44488	Études sur l'Islam et les tribus Maures: Les Brakna	Paul Marty	fr	h	6
+26336	Rapport sur l'Instruction Publique, les 10, 11 et 19 Septembre 1791	Charles Maurice de Talleyrand-Périgord	fr	h	
+35444	Aphorismes sur la sagesse dans la vie	Arthur Schopenhauer	fr	q	
+49318	Afloat (Sur l'eau)	Guy de Maupassant		t	3
+54393	Prétextes: Réflexions sur quelques points de littérature et de morale	André Gide	fr		
+43233	Recherches sur les substances radioactives	Marie Curie	fr	s	
+13863	Regrets sur ma vieille robe de chambre	Denis Diderot	fr	q	
+43644	G. H. Q. (Montreuil-Sur-Mer) by "G.S.O."	Frank Fox		!hz	
+47479	Le massacre des amazones: études critiques sur deux cents bas-bleus contemporains	Han Ryner	fr		
+68821	Notes sur l'Amour	Claude Anet	fr	+q	
+27931	Les Ruines, ou méditation sur les révolutions des empires	C.-F. Volney	fr	hq	
+62051	Notice bio-bibliographique sur La Boëtie, suivie de La Servitude volontaire	J.-F. Payen and Estienne de La Boétie	fr	bq	
+73912	Observations sur l'orthographe ou ortografie française, suivies d'une histoire de la réforme orthographique…	Ambroise Firmin-Didot	fr	h	
+15458	Essai sur la littérature merveilleuse des noirs, suivi de Contes indigènes de l'Ouest africain français - Tome…	François-Victor Equilbecq	fr	fv	
+27610	Expériences et observations sur l'électricité faites à Philadelphie en Amérique	Benjamin Franklin	fr	hs	
+59365	Études sur l'industrie et la classe industrielle à Paris au XIIIe et au XIVe siècle	Gustave Fagniez	fr	h	
+5105	Tartarin sur les Alpes	Alphonse Daudet	fr	u	
+47623	Recherches nouvelles sur l'histoire ancienne, tome II	C.-F. Volney	fr	h	
+53636	The Martyrdom of Belgium	des lois et des coutumes de la guerre Belgium. Commission d'enquête sur la violation des règles du droit des gens and Gerard Cooreman		hz	
+46444	Physique de l'Amour: Essai sur l'instinct sexuel	Remy de Gourmont	fr	pq	
+29772	Notes de Voltaire et de Condorcet sur les pensées de Pascal	Blaise Pascal and others	fr	q	
+44402	Les illusions musicales et la vérité sur l'expression	Johannès Weber	fr	j	
+10683	Lettre à l'Empereur Alexandre sur la traite des noirs	William Wilberforce	fr	h	
+26082	Mémoires sur la vie publique et privée de Fouquet, surintendant des finance et sur son frère l'abbé Fouquet		fr	bh	
+40025	Recherches nouvelles sur l'histoire ancienne, tome I	C.-F. Volney	fr	h	
+14806	La Jangada: Huit cent lieues sur l'Amazone	Jules Verne	fr	a	
+74499	Le dernier rapport d'un Européen sur Ghât et les Touareg de l'Aïr: (Journal de voyage d'Erwin de Bary…	Erwin von Bary	fr		
+39410	Méthode d'équitation basée sur de nouveaux principes	François Baucher	fr		
+18480	Boulogne-sur-Mer: St. Patrick's native town	William Fleming		bh	
+62318	Essai sur le commerce	Richard Cantillon	fr	hi	
+68675	La Provence: Usages, coutumes, idiomes depuis les origines; le Félibrige et son action sur la langue…	Henri Oddo	fr	h	3
+47196	Essai sur Talleyrand	Henry Lytton Bulwer Dalling and Bulwer	fr	bh	
+74801	Rapport sur une mission botanique exécutée en 1884 dans le nord, le sud et l'ouest de la Tunisie	A. Letourneux	fr	st	
+26749	La rêverie esthétique; essai sur la psychologie du poète	Paul Souriau	fr	pq	
+35089	Curiosités historiques sur Louis XIII, Louis XIV, Louis XV, Mme de Maintenon, Mme de Pompadour, Mme du Barry…	J.-A. Le Roi	fr	h	
+59140	Étude sur les maladies éteintes et les maladies nouvelles	Charles Anglada	fr	h	
+75917	A la pagaïe: sur l'Escaut, le canal de Willebroeck, la Sambre et l'Oise	Robert Louis Stevenson	fr	t	
+75221	Étude sur la Franc-Maçonnerie	Félix Dupanloup	fr	hr	
+33738	Documents Inédits sur Alfred de Musset	Maurice Clouard	fr	bj	
+46842	Un jardin sur l'Oronte	Maurice Barrès	fr	hl	
+22007	Catalogue d'ouvrages sur l'histoire de l'Amérique et en particulier sur celle du Canada	G.-B. Faribault	fr	h	
+61258	Avis au peuple sur sa santé	S. A. D. Tissot	fr	h	
+73526	Rapport sur un voyage botanique en Algérie, de Philippeville à Biskra et dans les Monts Aurès, entrepris en…	E. Cosson	fr	st	
+38660	Observations grammaticales sur quelques articles du Dictionnaire du mauvais langage	Guy-Marie Deplace	fr		
+39363	Observations d'un sourd et muèt sur un cours élémentaire d'éducation des sourds et muèts publié en 1779 par M…	Pierre Desloges	fr		
+15907	De la littérature des nègres, ou Recherches sur leurs facultés intellectuelles, leurs qualités morales et leur…	Henri Grégoire	fr	hq	
+10697	Discours sur la nécessité et les moyens de détruire l'esclavage dans les colonies	André-Daniel Laffon de Ladébat	fr	hq	
+19232	De l'influence des passions sur le bonheur des individus et des nations	Madame de Staël	fr	hq	
+30582	Atar-Gull, Un Corsaire, Le Parisien en Mer, Voyages et Aventures sur Mer de Narcisse Gelin.	Eugène Sue	fr	ah	
+18889	Mémoire sur la réunion des trois services, des postes aux chevaux, de la poste aux lettres, et des…	M. Fenis	fr	hi	
+70676	Lettres sur l'histoire de France	Augustin Thierry	fr	h	
+21413	Où va le monde?: Considérations philosophiques sur l'organisation sociale de demain	Walther Rathenau	fr	hq	
+18084	Rapport au Ministre des Finances sur l'Administration des Postes	Édouard Vandal	fr	h	
+14905	Traité du Pouvoir du Magistrat Politique sur les choses sacrées	Hugo Grotius	fr	hqr	
+62106	Le gibet de Montfaucon (étude sur le vieux Paris)	Firmin Maillard	fr	h	
+49542	Essai sur l'origine de Toulon: Mémoire pour servir à l'origine de cette ville	Henri Vidal	fr	h	
+41364	De waarheid over Esperanto en Ido = La vérité sur l'Esperanto et l'Ido	Antoon Jozef Witteryck	fr		
+44242	Note sur l'invasion des Sarrasins dans le Lyonnais	Aimé Vingtrinier	fr	h	
+17840	De la télépathie: Étude sur la transmission de la pensée	Émile Hureau	fr	ps	
+17734	Le positivisme anglais: Etude sur Stuart Mill	Hippolyte Taine	fr	q	
+26609	Essai sur l'éducation des aveugles	Valentin Haüy	fr		
+20700	Études sur la Littérature française au XIXe siècle - Tome 1	Alexandre Rodolphe Vinet	fr		
+42192	Notes sur Laclos et Les Liaisons Dangereuses	Jacques de Boisjoslin and George Mossé	fr	q	
+41066	Essai sur l'Histoire Religieuse des Nations Slaves	Valerian Krasinski	fr	h	
+67963	Loi du 29 juillet 1881 sur la Liberté de la Presse		fr	h	
+74080	Essais sur la necessité et les moyens de plaire	M. de Moncrif	fr	q	
+14827	Étude sur Shakspeare	François Guizot	fr	bd	
+68307	Sur la route de Palmyre	Paule Henry-Bordeaux	fr	!t	
+44407	Mémoire sur les avantages qu'il y auroit à changer absolument la nourriture des gens de mer	Antoine Poissonnier-Desperrières and chevalier de La Coudraye	fr	h	
+69887	Considerations politiques sur les coups d'estat	Gabriel Naudé	fr	q	
+73279	Dissertation sur la nature et la propagation du feu	Gabrielle Emilie Le Tonnelier de Breteuil Du Châtelet	fr	s	
+73406	Études sur la flore du Sénégal	Joseph Vallot	fr	hs	
+7173	Sur la pierre blanche	Anatole France	fr		
+17458	Le Roman Historique a l'Epoque Romantique - Essai sur l'Influence de Walter Scott	Louis Maigron	fr	h	
+72759	Le signe sur les mains: roman	Emile Baumann	fr	+r	
+53284	La "noire idole": Étude sur la Morphinomanie	Laurent Tailhade	fr	p	
+17602	Quelques recherches sur le tombeau de Virgile au mont Pausilipe (1840)	Gabriel Peignot	fr	h	
+29175	Lettre de Defrance à Bion, sur sa réponse aux objections contre l'établissement de la régie intéressée des…	Jean Claude Defrance	fr	hi	
+9824	Observations Géologiques sur les Îles Volcaniques Explorées par l'Expédition du "Beagle"	Charles Darwin	fr	s	
+19266	Etudes sur Aristophane	Emile Deschanel	fr	d	
+30395	Essai historique sur l'origine des Hongrois	A. de Gérando	fr	h	
+17363	Israël en Égypte: Étude sur un oratorio de G.F. Hændel	Maurice Bouchor	fr	j	
+72145	Propos sur le christianisme	Alain	fr	hqr	
+71298	Edict du Roy, & Declaration sur les precedents Edicts de Pacification	Henry IV	fr	h	
+63409	La nouvelle Robinsonnette: Aventures d'une fillette sur une île déserte	E. Granstrem	fr	ac	3
+17555	Lettre de m. l'abbé Fortis à mylord comte de Bute, sur les moeurs et usages des Morlaques, appellés…	Alberto Fortis	fr	h	
+27170	Jeppe sur la Monto; aŭ la Transformita Kamparano	Ludvig Holberg	eo	!du	
+68764	Observations sur l'organisation des postes et messageries, présentées au Corps législatif	Joachim de Pérez	fr	h	
+74810	Rapport sur une mission botanique exécutée en 1884 dans la région saharienne, au nord des grands chotts et…	Napoléon Doumet-Adanson	fr	st	
+65969	Félicité: Étude sur la poésie de Marceline Desbordes-Valmore	Robert Montesquiou-Fézensac	fr		
+31022	Reproduction, par les procédés héliographiques Motteroz, du Carnet de Robespierre trouvé sur lui au moment de…	Maximilien Robespierre	fr	bh	
+29758	Considérations générales sur l'état actuel du Japon	Charles Montblanc	fr	h	
+69189	Opinion de Defrance, sur les postes et messageries: Séance du 16 Pluviôse, an V	Jean Claude Defrance	fr	h	
+67086	Réflexions sur le suicide	Madame de Staël	fr	q	
+15286	Réflexions sur le sort des Noirs dans nos colonies	Daniel Lescallier	fr	h	
+35754	Mémoire sur l'origine Japonaise, Arabe et Basque de la civilisation des peuples du plateau de Bogota	Charles Hippolyte Paravey	fr	h	
+68314	Caen démoli: Recueil de notices sur des monuments détruits ou défigurés, et sur l'ancien port de Caen	Gaston Lavalley	fr	hj	2
+77249	Aphrodisiaque externe, ou Traité du fouet et de ses effets sur le physique de l'amour: Ouvrage…	Amédée Doppet	fr		
+70789	Le bol de Chine; ou, divagations sur les beaux-arts	Pierre Mille	fr	jq	
+58532	Une rencontre: roman de deux touristes sur le Saint-Laurent et le Saguenay	William Dean Howells	fr	at	
+31475	Observations critiques sur l'archélogie dite préhistorique, spécialement en ce qui concerne la race celtique…	Félix Marie Louis Jean Robiou de La Tréhonnais	fr	h	
+77734	Les incertitudes de l'heure présente: réflexions sur la politique, les guerres, les alliances, le droit, la…	Gustave Le Bon	fr		
+68728	Opinion par Defrance, sur les postes et messageries: Séance du 28 Fructidor, an IV	Jean Claude Defrance	fr	h	
+67245	Sur la vaste Terre	Pierre Mille	fr		
+77899	Opinions sur le roman	René Boylesve	fr		
+77062	La vérité sur le prétendu Silphion de la Cyrénaïque: ("Silphium cyrenaicum", du Dr Laval): ce qu'il est, ce…	F. Hérincq	fr	s	
+78379	Réflexions sur Stendhal	René Boylesve	fr		
+62933	Notes sur Londres	Brada	fr	h	
+35569	Die Stadt ohne Juden: Ein Roman von übermorgen	Hugo Bettauer	de		
+14236	En el fondo del abismo: La justicia infalible	Georges Ohnet	es		
+3918	Serge Panine — Complete	Georges Ohnet		+	
+13904	Un antiguo rencor	Georges Ohnet	es		
+14251	L'Ame de Pierre	Georges Ohnet	fr	+	4
+55371	Der Weg ohne Heimkehr: Ein Martyrium in Briefen	Armin T. Wegner	de	!h	
+3914	Serge Panine — Volume 01	Georges Ohnet			
+7583	Widger's Quotes and Images from Serge Panine by George Ohnet	Georges Ohnet		!	
+69149	The woman of mystery	Georges Ohnet		+e	
+20950	La Grande Marnière	Georges Ohnet	fr	l	
+3915	Serge Panine — Volume 02	Georges Ohnet		+l	
+3916	Serge Panine — Volume 03	Georges Ohnet		+	
+3917	Serge Panine — Volume 04	Georges Ohnet		+	
+11677	Ohne den Vater: Erzählung aus dem Kriege	Agnes Sapper	de	+h	
+63743	Idole des Zwanzigsten Jahrhunderts. VIII. Moral ohne Religion	Otto Cohausz	de	qr	
+18073	Marchand de Poison: Les Batailles de la Vie	Georges Ohnet	fr	+	
+76037	Ursula tädin onnettomuus: Novelli	Georges Ohnet	fi	!	
+46623	At War with Society; or, Tales of the Outcasts	James M'Levy		ey	
+73838	The Vatican swindle: (Les caves du Vatican)	André Gide		!	
+6739	Les Caves du Vatican	André Gide	fr		
+71203	Father Tom and the Pope: Or, a night in the Vatican	Samuel Ferguson		ru	
+11299	O cancioneiro portuguez da Vaticana	Teófilo Braga	pt	ho	
+14507	Het Vatikaan		nl	hj	
+2790	Христо Ботев, Стихотворения	Khristo Botev	bg	o	
+29348	Virginia Under Charles I And Cromwell, 1625-1660	Wilcomb E. Washburn		h	
+32808	Oberman	Etienne Pivert de Senancour	fr		
+9613	The Young Buglers	G. A. Henty		ah	
+62057	Buffalo Bill's boy bugler: or, The last of the Indian ring	Prentiss Ingraham		ah	
+31049	Bugle Blasts	William E. Crane		bhz	
+2583	The Value of Zeta(3) to 1,000,000 places			m	
+42643	Il nemico è in noi	Luigi Capuana	it		
+36418	Voetbal-Sport: over haar voor- en nadeelen, eenige harer strijdvragen en haar rationeele beoefening	Jac. Samson	nl		

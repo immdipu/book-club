@@ -1,13 +1,15 @@
 // Makes the list of books that people can search on the start screen, in public/find.
 //   node scripts/find/make-list.mjs <folder>
-// The catalogues are downloaded into that folder, about 150 MB. What is there already is used again.
+// The catalogues and the covers are downloaded into that folder, about 500 MB. What is there already is used again.
 import { spawn } from 'node:child_process';
 import { createWriteStream, existsSync } from 'node:fs';
 import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pipeline } from 'node:stream/promises';
 import { fold, popularCount, rareFile, startOf, keyWords } from '../../src/find/bookList.ts';
+import { maxWholeSize, zipAddress } from '../../src/find/getBook.ts';
 import { topics } from '../../src/find/topics.ts';
+import { downloadCovers, makeSmallCovers, namedCovers } from './covers.mjs';
 
 const folder = process.argv[2];
 if (!folder) throw new Error('Which folder? node scripts/find/make-list.mjs <folder>');
@@ -266,13 +268,20 @@ async function readTextbooks() {
 // ---- The files
 
 // A row of the list has these columns, with tabs between them:
-//   number or name, title, writer or library, language if not English, marks
+//   number or name, title, writer or library, language if not English, marks, size in megabytes if it is large
 // and for a book that is ready as a PDF also:
-//   size in megabytes if it is large, address of the PDF, address of the cover
+//   address of the PDF, address of the cover
 
 const places = await findPlaces();
 const copies = await findCopies();
 const names = new Set();
+
+/** People see this before they tap a book with many pictures. */
+function megabytesOf(id) {
+  const [, , size] = places.get(id);
+  return size >= 2e6 && size <= maxWholeSize ? Math.round(size / 1e6) : '';
+}
+
 const books = (await readCatalogue())
   .filter((record) => isWanted(record) && places.has(record.id))
   .sort((a, b) => b.downloads - a.downloads || a.id - b.id)
@@ -282,6 +291,7 @@ const books = (await readCatalogue())
     authorOf(record.people),
     record.language === 'en' ? '' : record.language,
     marksOf(record),
+    megabytesOf(record.id),
   ])
   // Many books are there more than once. The first one is the one that most people read.
   .filter(([, title, author, language]) => {
@@ -293,6 +303,24 @@ const ready = [...(await readTextbooks()), ...(await readPictureBooks())];
 // Everybody who searches downloads the popular books, so there are not many picture books among them.
 const popularPdfs = ready.slice(0, 300);
 const popularTexts = books.slice(0, popularCount - popularPdfs.length);
+
+const originals = join(folder, 'covers');
+await downloadCovers(
+  popularTexts.map(([id]) => {
+    const [zip, start, size] = places.get(id);
+    return [id, zipAddress(zip), start, size];
+  }),
+  originals,
+);
+const withCover = await makeSmallCovers(
+  popularTexts.map(([id]) => id).filter((id) => !namedCovers.has(id)),
+  originals,
+  join(output, 'covers'),
+);
+for (const book of popularTexts) {
+  if (withCover.has(book[0])) book[4] += '#';
+  if (namedCovers.has(book[0])) book[4] += '-';
+}
 const popular = [...popularTexts.slice(0, 1000), ...popularPdfs, ...popularTexts.slice(1000)];
 const rare = [...ready.slice(popularPdfs.length), ...books.slice(popularTexts.length)];
 
@@ -345,4 +373,4 @@ for (const [group, rows] of Map.groupBy(books, ([id]) => Math.floor(id / 1000)))
     JSON.stringify(Object.fromEntries(entries)),
   );
 }
-console.log(books.length, 'texts,', ready.length, 'PDFs');
+console.log(books.length, 'texts,', ready.length, 'PDFs,', withCover.size, 'covers');

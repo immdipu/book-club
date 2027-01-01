@@ -7,584 +7,584 @@ lets-read/bb3e9b99-2cf4-4a79-8ff0-1e1c8c4d25e9	Sister, Sister, Why Don’t Thing
 lets-read/40976079-a32d-490e-b2bf-1079a8907301	Sister, Sister, Why Don't Things Fall Up?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/40976079-a32d-490e-b2bf-1079a8907301/Sister,-Sister,-Why-Dont-Things-Fall-Up_eng_PORTRAIT_V12024.04.03T173133+0000.pdf	https://letsread-images.hamropatro.com/guDlXE6BUD07xRFLaWJoD5zjbaA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/c9ae0172-29f1-4d58-9a22-0968cae2f088.jpg
 lets-read/6ca8890c-4716-4345-8936-4a012f80f100	The Boy Who Always Hears "Don't!"	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6ca8890c-4716-4345-8936-4a012f80f100/The-Boy-Who-Always-Hears-Dont!_eng_PORTRAIT_V12024.08.24T201536+0000.pdf	https://letsread-images.hamropatro.com/1U9MJbpHEVk6dznPGwPCIngAHME=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/0abda580-fbbb-4604-84c1-b6a7fec1f505.png
 lets-read/0c382c4d-965d-4767-9a35-a36e49a35922	Don't Take My Guavas!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0c382c4d-965d-4767-9a35-a36e49a35922/Berebut-Jambu-Hutan_eng_PORTRAIT_V12026.10.21T231442+0000.pdf	https://letsread-images.hamropatro.com/sRy0c_Y-fQ0Da81G9EPlyEidWOc=/300x400/smart/https://storage.googleapis.com/lets-read-asia/assets/images/ec967c5d-b8b7-4275-9e57-7c9ba919f851.png
-53368	Don't marry: or, Advice on how, when and who to marry	James W. Donovan		
-26557	If you don't write fiction	Charles Phelps Cushing		!
-51193	Pictures Don't Lie	Katherine MacLean		!x
-42467	The College Freshman's Don't Book	George Fullerton Evans		!u
-27375	If Winter Don't	Barry Pain		+u
-51074	Don't Shoot	Robert Zacks		+ux
-24005	But, I Don't Think	Randall Garrett		+!x
-66463	Don't Panic!	Robert W. Krepps		+!xz
-43117	Maud Florence Nellie; or, Don't care!	Christabel R. Coleridge		
-68203	Don't look now	Henry Kuttner		+!xy
-51740	Don't Look Now	Leonard Rubin		+xy
-31897	You Don't Make Wine Like the Greeks Did	David E. Fisher		+x
-24064	Damned If You Don't	Randall Garrett		!x
-60935	Don't Think About It	William W. Stuart		+cw
-66529	You Don't Walk Alone	Frank M. Robinson		+!x
-64568	I don't know, do you?	Marilla M. Ricker		qr
-31009	If at First You Don't...	John Brudy		ux
-21243	The Madigans	Miriam Michelson		
-21532	The University of Michigan	Wilfred Byron Shaw		!h
-19332	Michael Angelo Buonarroti	Charles Holroyd		bj
-65868	The Story of the Sun: New York, 1833-1918	Frank Michael O'Brien		h
-42732	The Englishman in China During the Victorian Era, Vol. 1 (of 2)	Alexander Michie		bh
-68907	The true prophecies or prognostications of Michael Nostradamus, physician to Henry II. Francis II. and Charles…	Nostradamus		fhv
-3586	Essays of Michel de Montaigne — Volume 06	Michel de Montaigne		q
-60789	Storia dei musulmani di Sicilia, vol. III, parte II	Michele Amari	it	h
-3581	Essays of Michel de Montaigne — Volume 01	Michel de Montaigne		q
-23257	Clair de Lune	Michael Strange		+d
-5637	Literary and Philosophical Essays: French, German and Italian	Michel de Montaigne and others		q
-3599	Essays of Michel de Montaigne — Volume 19	Michel de Montaigne		q
-26284	El Mar	Jules Michelet	es	s
-56053	The Day of Doom; Or, a Poetical Description of the Great and Last Judgement	Michael Wigglesworth		or
-11242	The Life of Michelangelo Buonarroti	John Addington Symonds		bhj
-10314	The Sonnets of Michael Angelo Buonarroti and Tommaso Campanella; Now for the First Time Translated into Rhymed…	Michelangelo Buonarroti and Tommaso Campanella		o
-31420	La Sorcière: The Witch of the Middle Ages	Jules Michelet		h
-65735	Michael Faraday, His Life and Work	Silvanus P. Thompson		bs
-26859	Histoire de France 1724-1759 (Volume 18/19)	Jules Michelet	fr	+h
-43321	Histoire de France 814-1189 (Volume 2/19)	Jules Michelet	fr	h
-49104	The History of the Crusades (vol. 1 of 3)	J. Fr. Michaud		h
-1842	Michael Strogoff; Or, The Courier of the Czar	Jules Verne		a
-47396	Michael Faraday	J. H. Gladstone		bs
-48437	The Art and Practice of Hawking	E. B. Michell		hn
-3582	Essays of Michel de Montaigne — Volume 02	Michel de Montaigne		q
-52811	Anarchy and Anarchists	Michael J. Schaack		h
-11753	Experimental Determination of the Velocity of Light	Albert A. Michelson		s
-4584	Mont-Saint-Michel and Chartres	Henry Adams		hjqr
-32762	Michelangelo	Romain Rolland		bj
-3585	Essays of Michel de Montaigne — Volume 05	Michel de Montaigne		q
-49168	Essais de Montaigne (self-édition) - Volume II	Michel de Montaigne	fr	q
-19362	In the year 2889	Michel Verne and Jules Verne		x
-16434	Autobiography of Friedrich Froebel $c translated and annotated by Emilie Michaelis ... and H. Keatley Moore.	Friedrich Fröbel		b
-60788	Storia dei musulmani di Sicilia, vol. III, parte I	Michele Amari	it	h
-73109	Sonnets and madrigals of Michelangelo Buonarroti	Michelangelo Buonarroti		o
-3598	Essays of Michel de Montaigne — Volume 18	Michel de Montaigne		q
-46763	Michael Faraday, Man of Science	Walter Jerrold		bs
-42845	The Sea (La Mer)	Jules Michelet		q
-46599	Le lettere di Michelangelo Buonarroti	Michelangelo Buonarroti	it	bj
-3587	Essays of Michel de Montaigne — Volume 07	Michel de Montaigne		q
-46887	Storia dei musulmani di Sicilia, vol. I	Michele Amari	it	h
-16990	The Story of Troy	Michael Clarke and Homer		fhv
-45761	Society, Manners and Politics in the United States	Michel Chevalier		h
-53037	Der Weltverkehr	Michael Geistbeck	de	h
-3583	Essays of Michel de Montaigne — Volume 03	Michel de Montaigne		q
-27770	The Battaile of Agincourt	Michael Drayton		hoz
-55280	An Enquiry into the Life and Legend of Michael Scot	J. Wood Brown		bh
-70838	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 1 (of…	Michel de Montaigne		qt
-7551	Quotes and Images From The Works of Michel De Montaigne	Michel de Montaigne		!q
-42694	Histoire de France 1440-1465 (Volume 7/19)	Jules Michelet	fr	hz
-45167	The Siberian Overland Route from Peking to Petersburg,	Alexander Michie		ht
-88	Price/Cost Indexes from 1875 to 1989; Estimated to 2010	Michael Hart		!i
-53349	Our Cavalry	Michael Frederic Rimington		hz
-61112	A New Light of Alchymie	Michal Sedziwój and Paracelsus		hqrs
-3597	Essays of Michel de Montaigne — Volume 17	Michel de Montaigne		q
-17873	Minor Poems of Michael Drayton	Michael Drayton		o
-3584	Essays of Michel de Montaigne — Volume 04	Michel de Montaigne		q
-15172	The Ceremonies of the Holy-Week at Rome	Charles Michael Baggs		hr
-44876	The Cruise of the Midge (Vol. 2 of 2)	Michael Scott		a
-46830	The Roadmender	Michael Fairless		qr
-58706	Essais de Montaigne (self-édition) - Volume IV	Michel de Montaigne	fr	q
-49167	The History of the Crusades (vol. 3 of 3)	J. Fr. Michaud		hz
-68245	Saint Michel et le Mont-Saint-Michel	Abel Anastase Germain and others	fr	r
-7281	Tom Cringle's Log	Michael Scott		ah
-26515	L'isthme de Panama	Michel Chevalier	fr	h
-44548	The Englishman in China During the Victorian Era, Vol. 2 (of 2)	Alexander Michie		h
-31682	Life of John Keats	William Michael Rossetti		bo
-30762	Der Moses des Michelangelo	Sigmund Freud	de	jp
-3589	Essays of Michel de Montaigne — Volume 09	Michel de Montaigne		q
-43341	The bird	Jules Michelet		n
-49072	The Yser and the Belgian Coast: An Illustrated History and Guide	Pneu Michelin		htz
-39238	The homesteader: a novel	Oscar Micheaux		+h
-14468	The Felon's Track; Or, History of the Attempted Outbreak in Ireland	Michael Doheny		h
-45790	Winged Wheels in France	Michael Myers Shoemaker		t
-3594	Essays of Michel de Montaigne — Volume 14	Michel de Montaigne		q
-44598	Ein Blick in die Zukunft	Richard Michaelis	de	x
-42186	Histoire de France 1415-1440 (Volume 6/19)	Jules Michelet	fr	hz
-19376	Mrs. Piper & the Society for Psychical Research	Michael Sage		hr
-49118	The History of the Crusades (vol. 2 of 3)	J. Fr. Michaud		hz
-66886	From Immigrant to Inventor	Michael Pupin		b
-52293	On the various forces of nature and their relations to each other	Michael Faraday		cs
-23279	La mer	Jules Michelet	fr	+s
-39548	The Forged Note: A Romance of the Darker Races	Oscar Micheaux		+l
-58801	Essais de Montaigne (self-édition) - Volume III	Michel de Montaigne	fr	q
-789	The Gathering of Brother Hilarius	Michael Fairless		+hl
-53118	Excursions in Victorian Bibliography	Michael Sadleir		!
-481	In the Bishop's Carriage	Miriam Michelson		+lu
-17212	Michelangelo	Estelle M. Hurll		j
-38243	Histoire de France - Moyen Âge; (Vol. 1 / 10)	Jules Michelet	fr	h
-3591	Essays of Michel de Montaigne — Volume 11	Michel de Montaigne		q
-41967	Histoire de France 1364-1415 (Volume 5/19)	Jules Michelet	fr	hz
-33679	Seeds of Michigan Weeds	W. J. Beal		ns
-66077	Good Health and How We Won It, With an Account of the New Hygiene	Upton Sinclair and Michael Williams		!
-76162	André Michaux's Travels into Kentucky, 1793-96; François André Michaux's Travels West of Alleghany Mountains…	André Michaux and others		bhst
-3596	Essays of Michel de Montaigne — Volume 16	Michel de Montaigne		q
-2072	Michael	E. F. Benson		
-24490	Histoire de France 1758-1789 (Volume 19/19)	Jules Michelet	fr	+h
-7442	Michel Strogoff: De Moscou a Irkoutsk	Jules Verne	fr	ah
-1730	Michael, Brother of Jerry	Jack London		a
-70839	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 2 (of…	Michel de Montaigne		ht
-3592	Essays of Michel de Montaigne — Volume 12	Michel de Montaigne		q
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh
-6253	Michel and Angele [A Ladder of Swords] — Complete	Gilbert Parker		hl
-44287	The insect	Jules Michelet		ns
-39237	The Conquest: The Story of a Negro Pioneer	Oscar Micheaux		h
-14187	The Dangerous Age: Letters and Fragments from a Woman's Diary	Karin Michaëlis		+
-41486	La Sorcière	Jules Michelet	fr	+fhqv
-44875	The Cruise of the Midge (Vol. 1 of 2)	Michael Scott		a
-33543	The Amphibians and Reptiles of Michoacán, México	William Edward Duellman		!ns
-74244	The pageant of Parliament, vol. 1 of 2	Michael MacDonagh		h
-39660	Sylvia & Michael: The later adventures of Sylvia Scarlett	Compton MacKenzie		!
-47969	Histoire de France (Volume 1/19)	Jules Michelet	fr	h
-3588	Essays of Michel de Montaigne — Volume 08	Michel de Montaigne		hqz
-22552	Histoire de France 1305-1364 (Volume 4/19)	Jules Michelet	fr	h
-39751	Being Well-Born: An Introduction to Eugenics	Michael F. Guyer		!qs
-50253	Camp Mates in Michigan; or, with Pack and Paddle in the Pine Woods	St. George Rathborne		ac
-3593	Essays of Michel de Montaigne — Volume 13	Michel de Montaigne		q
-32050	The Plants of Michigan	Henry A. Gleason		!ns
-49829	The Geological History of Fossil Butte National Monument and Fossil Basin	Paul O. McGrew and Michael Casilliano		!s
-43311	Histoire de France 1466-1483 (Volume 8/19)	Jules Michelet	fr	h
-41394	Michigan Trees: A Handbook of the Native and Most Important Introduced Species	Charles Herbert Otis		n
-45953	Mémoires de Luther écrits par lui-même, Tome I	Jules Michelet and Martin Luther	fr	bh
-45979	Les casseurs de bois	Michel Corday	fr	al
-3590	Essays of Michel de Montaigne — Volume 10	Michel de Montaigne		q
-15448	Elizabethan Sonnet Cycles: Idea, Fidesa and Chloris	Michael Drayton and others		o
-3305	Ballads of Peace in War	Michael Earls		o
-44617	Mémoires de Luther écrits par lui-même, Tome II	Jules Michelet and Martin Luther	fr	bh
-62542	Infamous Day: Marines at Pearl Harbor, 7 December 1941	Robert Cressman and J. Michael Wenger		hz
-49123	Lille Before and During the War	Pneu Michelin		hz
-3595	Essays of Michel de Montaigne — Volume 15	Michel de Montaigne		q
-46888	Storia dei musulmani di Sicilia, vol. II	Michele Amari	it	h
-51288	Man of Distinction	Michael Shaara		!x
-41969	Le Peuple / Nos Fils	Jules Michelet	fr	h
-57122	Climate and Health in Hot Countries and the Outlines of Tropical Climatology	George Michael James Giles		
-40375	The London Venture	Michael Arlen		l
-47331	Michael and His Lost Angel: A Play in Five Acts	Henry Arthur Jones		+d
-6821	Der Hofmeister	Jakob Michael Reinhold Lenz	de	+d
-44066	Wanderings in Ireland	Michael Myers Shoemaker		t
-43105	De vogel	Jules Michelet	nl	n
-47114	La guerra del Vespro Siciliano vol. 2	Michele Amari	it	hz
-48567	Vertheidigung des Herrn Wieland gegen die Wolken, von dem Verfasser der Wolken	Jakob Michael Reinhold Lenz	de	
-42141	Histoire de France 1516-1547 (Volume 10/19)	Jules Michelet	fr	h
-50474	History of the Scottish expedition to Norway in 1612	Thomas Michell		h
-15813	Michelangelo Gedichte und Briefe	Michelangelo Buonarroti	de	!jo
-77863	Technique of modern tactics	P. S. Bond and Michael Joseph McDonough		
-69333	1812: A tale of Cape Cod	Michael Fitzgerald		h
-50827	Orphans of the Void	Michael Shaara		!x
-6988	History of the Ottawa and Chippewa Indians of Michigan	Andrew J. Blackbird		bh
-37361	Pan Michael: An Historical Novel of Poland, the Ukraine, and Turkey	Henryk Sienkiewicz		ah
-46981	Psicologia criminale	Michele Longo	it	p
-6003	Story of Aeneas	Michael Clarke		fhv
-39528	Mohave Pottery	A. L. Kroeber and Michael J. Harner		!j
-36885	Rheims and the Battles for its Possession	Pneu Michelin		hz
-13998	Ireland and the Home Rule Movement	Michael McDonnell		h
-41992	Histoire de France - Moyen Âge; (Vol. 3 / 10)	Jules Michelet	fr	h
-37753	Notes on the Mammals of Gogebic and Ontonagon Counties, Michigan, 1920	Lee R. Dice and Harley Bakwel Sherman		!hns
-38244	Histoire de France - Moyen Âge; (Vol. 2 / 10)	Jules Michelet	fr	h
-39877	Histoire de France 1661-1690 (Volume 15/19)	Jules Michelet	fr	+h
-32157	Priests, Women, and Families	Jules Michelet		h
-9816	Lo, Michael!	Grace Livingston Hill		
-45445	Tutkielmia: Valikoima	Michel de Montaigne	fi	hq
-40095	Des jésuites	Jules Michelet and Edgar Quinet	fr	h
-42021	Histoire de France - Moyen Âge; (Vol. 4 / 10)	Jules Michelet	fr	h
-26328	Intercession: A Sermon Preached by the Rev. B. N. Michelson, B.A.	B. N. Michelson		hr
-45296	Carlo Darwin	Michele Lessona	it	bhs
-51342	Citizen Jell	Michael Shaara		+!x
-835	The Grey Brethren, and Other Fragments in Prose and Verse	Michael Fairless		oy
-68123	The chronicles of Michael Danevitch of the Russian Secret Service	Dick Donovan		ey
-34064	Der Courier des Czaar (Michael Strogoff)	Jules Verne	de	ah
-26511	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 2	Ernest Michel	fr	t
-39222	An Annotated Check List of the Mammals of Michoacán, México	E. Raymond Hall and Bernardo Villa Ramírez		!ns
-72987	Michael Robartes and the dancer	W. B. Yeats		o
-20415	Histoire de France 1180-1304 (Volume 3/19)	Jules Michelet	fr	h
-39876	Histoire de France 1598-1628 (Volume 13/19)	Jules Michelet	fr	+h
-70840	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 3 (of…	Michel de Montaigne		t
-9489	Michael O'Halloran	Gene Stratton-Porter		+
-68213	Michael Field	Mary Sturgeon		bo
-40189	Histoire de France 1689-1715 (Volume 16/19)	Jules Michelet	fr	+hz
-70687	Naturgeschichte einer Kerze: Sechs Vorlesungen für die Jugend; Mit einem Lebensabriß Faraday's	Michael Faraday	de	cs
-23188	Michael Penguyne; Or, Fisher Life on the Cornish Coast	William Henry Giles Kingston		+h
-55149	Michigan's Copper Country in Early Photos	B. E. Tyler		hz
-49307	C.A. Coey's School of Motoring, 1424-26 Michigan Ave. Chicago	Charles Andrew Coey		h
-18738	Les Femmes de la Révolution	Jules Michelet	fr	hz
-31856	Führer für Pilzfreunde	Edmund Michael	de	n
-5753	St. George and St. Michael	George MacDonald		h
-47522	Légendes démocratiques du Nord	Jules Michelet	fr	h
-47267	C. M. Bellmanin Lauluja ja Loiluja	Carl Michael Bellman	fi	ou
-50848	Soldier Boy	Michael Shaara		+!axz
-46217	The Romantic Lady	Michael Arlen		l
-28036	Public School Education	Michael Müller		hr
-13383	Les Pardaillan — Tome 03 : La Fausta	Michel Zévaco	fr	+hl
-42744	Histoire de France 1547-1572 (Volume 11/19)	Jules Michelet	fr	h
-34907	The Irish on the Somme	Michael MacDonagh		hz
-6250	Michel and Angele [A Ladder of Swords] — Volume 1	Gilbert Parker		hl
-67198	Constantino Brumidi, Michelangelo of the United States Capitol	Myrtle Cheney Murdock		!bhj
-47207	Plaisirs d'auto	Michel Corday	fr	+
-30602	Histoire de France 1618-1661 (Volume 14/19)	Jules Michelet	fr	+hz
-71913	The green hat	Michael Arlen		+l
-6830	Der Landprediger	Jakob Michael Reinhold Lenz	de	
-29332	Histoire de France 1715-1723 (Volume 17/19)	Jules Michelet	fr	+h
-6832	Die Soldaten	Jakob Michael Reinhold Lenz	de	+d
-5869	Michael's Crag	Grant Allen		+
-31886	Pretty Michal	Mór Jókai		hl
-26510	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 1	Ernest Michel	fr	t
-33508	A New Subspecies of Lizard, Cnemidophorus sacki, from Michoacán, México	William Edward Duellman		!ns
-68855	The Chattanooga Campaign: With especial reference to Wisconsin's participation therein	Michael Hendrick Fitch		hz
-19720	De zomer in Kaschmir	F. Michel	nl	t
-39335	Histoire de France 1573-1598 (Volume 12/19)	Jules Michelet	fr	h
-52316	Vlissinger Michiel, of Neerlands glorie ter zee: Tweede omgewerkte Druk.	Pieter Louwerse	nl	+bhz
-43960	Les Forestiers du Michigan	Gustave Aimard and J. Berlioz d' Auriac	fr	a
-5752	St. George and St. Michael, Volume 3	George MacDonald		h
-72651	May Fair: being an entertainment purporting to reveal to gentlefolk the real state of affairs existing in the…	Michael Arlen		+l
-8860	Palestine, or, the Holy Land: From the Earliest Period to the Present Time	Michael Russell		h
-69303	Michelangelo	Edward C. Strutt		bhj
-59525	Le littoral de la France, vol. 1: Côtes Normandes de Dunkerque au Mont Saint-Michel	Valentine Vattier d'Ambroyse	fr	ht
-72477	These charming people: being a tapestry of the fortunes, follies, adventures, gallantries and general…	Michael Arlen		+l
-63588	Within the Pale: The True Story of Anti-Semitic Persecution in Russia	Michael Davitt		h
-71429	Histoire du XIXe siècle (volume 1/3): I. Directoire. Origine des Bonaparte	Jules Michelet	fr	h
-13207	Les Pardaillan — Tome 01	Michel Zévaco	fr	+hl
-75295	Sketches of lowly life in a great city	Michael Angelo Woolf		+ju
-70888	On the relative motion of the earth and the luminiferous æther	Albert A. Michelson and Edward Williams Morley		
-66292	The Sling and the Stone	Michael Shaara		+!x
-28568	L'oiseau	Jules Michelet	fr	n
-56784	The Theory and Practice of Brewing	Michael Combrune		ks
-29057	Address delivered by Hon. Henry H. Crapo, Governor of Michigan, before the Central Michigan Agricultural…	Henry Howland Crapo		hs
-33222	The Irish at the Front	Michael MacDonagh		hz
-76434	A brief history of the Tenth Michigan Cavalry	L. S. Trowbridge		hz
-46502	Valikoima Frans Mikael Franzénin runoelmia	Frans Michael Franzén	fi	o
-13727	Les Pardaillan — Tome 06 : Les amours du Chico	Michel Zévaco	fr	ahl
-64369	Le Mont Saint-Michel, son histoire et sa légende	Joséphine Amory de Langerack	fr	fhv
-51703	Les révélées: roman	Michel Corday	fr	+
-13339	Les Pardaillan — Tome 02 : L'épopée d'amour	Michel Zévaco	fr	+h
-33463	Le chat de la mère Michel: Complainte	Emile de La Bédollière	fr	ou
-72638	Our coming world	Alfred Charles Michaud		!x
-60394	Choix de cinquante dessins de Michel-Angelo	Michelangelo Buonarroti	fr	j
-35116	Saint Michael: A Romance	E. Werner		l
-63696	The Vanisher	Michael Shaara		+!x
-73774	"Piracy": A romantic chronicle of these days	Michael Arlen		
-42662	Histoire de France 1484-1515 (Volume 9/19)	Jules Michelet	fr	h
-17453	Up in Ardmuirland	Michael Barrett		
-58716	The Day of Doom; Or, A Poetical Description of the Great and Last Judgment	Michael Wigglesworth		or
-6251	Michel and Angele [A Ladder of Swords] — Volume 2	Gilbert Parker		hl
-13524	Les Pardaillan — Tome 05 : Pardaillan et Fausta	Michel Zévaco	fr	ah
-5750	St. George and St. Michael, Volume 1	George MacDonald		h
-19257	Michael McGrath, Postmaster	Ralph Connor		
-33648	The Mammals of Warren Woods, Berrien County, Michigan	Lee R. Dice		!ns
-13523	Les Pardaillan — Tome 04 : Fausta Vaincue	Michel Zévaco	fr	+h
-5751	St. George and St. Michael, Volume 2	George MacDonald		h
-22655	Nelka	Michael Moukhanoff		b
-74150	Gun play	Michael J. Phillips		+ay
-34889	Reminiscences, Incidents, Battles, Marches and Camp Life of the Old 4th Michigan Infantry in War of Rebellion…	Orvey S. Barrett		+bhz
-16330	The Young Priest's Keepsake	Michael J. Phelan		r
-6833	Der Waldbruder, ein Pendant zu Werthers Leiden	Jakob Michael Reinhold Lenz	de	
-59330	Looking Further Forward	Richard Michaelis		x
-6835	Zerbin, oder die neuere Philosophie	Jakob Michael Reinhold Lenz	de	q
-6252	Michel and Angele [A Ladder of Swords] — Volume 3	Gilbert Parker		h
-71487	Les mains propres: Essai d'éducation sans dogme	Michel Corday	fr	q
-29409	La guerra del Vespro Siciliano vol. 1	Michele Amari	it	h
-75265	Notes on the Royal Academy Exhibition, 1868	William Michael Rossetti and Algernon Charles Swinburne		j
-59399	The Ayenbite of Inwyt (Remorse of Conscience)	Dan Michel and d'Orléans Laurent		+hqr
-26823	Michel Strogoff: Pièce à grand spectacle en 5 actes et 16 tableaux	Adolphe d' Ennery and Jules Verne	fr	+ad
-34314	A New Pocket Gopher (Thomomys) and A New Spiny Pocket Mouse (Liomys) from Michoacán, Mexico	E. Raymond Hall and Bernardo Villa Ramírez		!ns
-79008	Wheels	Michael Zuroy		!
-68837	Elsie Lindtner	Karin Michaëlis		+
-73847	Histoire du XIXe siècle (volume 3/3): III. Jusqu'à Waterloo	Jules Michelet	fr	h
-17912	Kommunistinen yhteiskunta vuonna 2000	Richard Michaelis	fi	
-65280	Borgia: A Period Play	Michael Field		+dh
-61070	Poems of Adoration	Michael Field		+or
-72364	In the name of Time: a tragedy	Michael Field		+dh
-57131	Michelangelo	H. Knackfuss	de	bhj
-31121	A Calendar of Scottish Saints	Michael Barrett		h
-28200	Renan, Taine, Michelet: Les maîtres de l'histoire	Gabriel Monod	fr	bh
-31652	Conquest Over Time	Michael Shaara		+!x
-33507	The Mammals of Washtenaw County, Michigan	Norman Asa Wood		hns
-60507	The Super Opener	Michael Zuroy		!x
-62067	Genealogie der familie Franssen te Tegelen, van 1651 tot heden	Matthias Hubertus Henricus Michels	nl	h
-49066	In Egitto: La caccia della jena	Michele Lessona	it	t
-33719	Martelaren van Rusland	Jules Michelet	nl	h
-32321	The Book	Michael Shaara		+!x
-56333	Helleenit ja barbaarit: Romaani persialaissotien ajoilta	Sophus Michaëlis	fi	h
-6819	Der Engländer	Jakob Michael Reinhold Lenz	de	+d
-34315	Two New Meadow Mice from Michoacán Mexico	E. Raymond Hall		!s
-73199	Histoire du XIXe siècle (volume 2/3): II. Jusqu'au dix-huit Brumaire	Jules Michelet	fr	h
-78133	A steam voyage down the Danube, vol. 1 of 2: With sketches of Hungary, Wallachia, Servia, and Turkey, &c.	Michael J. Quin		
-23176	A Michigan Man	Elia Wilkinson Peattie		
-32230	Wainer	Michael Shaara		!x
-37053	Insurrections et guerre des barricades dans les grandes villes	Christophe-Michel Roguet	fr	hz
-77626	La venuta dei Normanni in Sicilia nella poesia e nella leggenda	Michele Catalano	it	
-47799	Michaël Choræi Samlade skaldestycken	Michaël Choraeus	sv	o
-72241	The willow weaver, and seven other tales	Michael Wood		y
-32550	Rich Living	Michael Cathal		+x
-77258	Life of John Brown	Michael Gold		!
-77857	Michelangelo élete	Romain Rolland	hu	
-77432	Desolate splendour	Michael Sadleir		!
-78281	Four-billion dollar door	Michael Shaara		!
-72152	Giovanna: Tarina kauniiden tornien kaupungista	Sophus Michaëlis	fi	hl
-78729	Michael Fairless: her life and writings	William Scott Palmer and A. M., Haggard		!
-8338	The Bible, Douay-Rheims, Book 38: Micheas			+hr
-77851	Nourmahal, an Oriental romance. Vol. 1 of 3	Michael J. Quin		
-78308	A steam voyage down the Danube, vol. 2 of 2: With sketches of Hungary, Wallachia, Servia, and Turkey, &c.	Michael J. Quin		
-34123	Familiar Letters of John Adams and His Wife Abigail Adams During the Revolution	John Adams and Abigail Adams		bh
-11057	The Wife of his Youth and Other Stories of the Color Line, and Selected Essays	Charles W. Chesnutt		y
-18875	The Prairie Wife	Arthur Stringer		+l
-1586	Man and Wife	Wilkie Collins		+
-2601	Heartsease; Or, The Brother's Wife	Charlotte M. Yonge		l
-71887	Advice to a wife and mother in two parts: Embracing advice to a wife, and advice to a mother	Pye Henry Chavasse		
-31018	A Farmer's Wife: The Story of Ruth	James Hartwell Willard		cfrv
-24001	The Physical Life of Woman: Advice to the Maiden, Wife and Mother	George H. Napheys		
-2727	Allan's Wife	H. Rider Haggard		a
-47874	My Wife and I; Or, Harry Henderson's History	Harriet Beecher Stowe		l
-5583	The Burgomaster's Wife — Complete	Georg Ebers		h
-18309	Emerson's Wife and Other Western Stories	Florence Finch Kelly		aey
-35485	The Doctor's Wife: A Novel	M. E. Braddon		
-72813	The family Robinson Crusoe: or, journal of a father shipwrecked, with his wife and children, on an uninhabited…	Johann David Wyss		ac
-35117	Lord Tony's Wife: An Adventure of the Scarlet Pimpernel	Emmuska Orczy Orczy		ah
-54549	Betsy Gaskins (Dimicrat), Wife of Jobe Gaskins (Republican)	W. I. Hood		u
-47344	William Sharp (Fiona Macleod): A Memoir Compiled by His Wife Elizabeth A. Sharp	Elizabeth A. Sharp		b
-50512	Mr. Wayt's Wife's Sister	Marion Harland		
-38825	Letters of a Diplomat's Wife, 1883-1900	Mary King Waddington		bh
-54987	Seth's Brother's Wife: A Study of Life in the Greater New York	Harold Frederic		
-2271	He Fell in Love with His Wife	Edward Payson Roe		+l
-37965	Cæsar's Wife: A Comedy in Three Acts	W. Somerset Maugham		+!d
-17400	The Wright's Chaste Wife	Adam	enm	+o
-55636	Orlóff and His Wife: Tales of the Barefoot Brigade	Maksim Gorky		+y
-70288	Conjure wife	Fritz Leiber		!wx
-46160	Malaeska: The Indian Wife of the White Hunter	Ann S. Stephens		h
-30190	Around the World with Josiah Allen's Wife	Marietta Holley		+tu
-32439	The Doctor, his Wife, and the Clock	Anna Katharine Green		e
-54795	The Poacher's Wife	Eden Phillpotts		+!el
-17955	The Trials of the Soldier's Wife: A Tale of the Second American Revolution	Alex. St. Clair Abrams		h
-31879	Coelebs In Search of a Wife	Hannah More		l
-40837	Whoso Findeth a Wife	William Le Queux		e
-43911	A dreadful temptation: or, A young wife's ambition	Alex. McVeigh Miller		+
-36295	The Pastor's Wife	Elizabeth Von Arnim		l
-43037	Guy Kenmore's Wife, and The Rose and the Lily	Alex. McVeigh Miller		+l
-76591	The deserted wife	Emma Dorothy Eliza Nevitte Southworth		
-30855	The Wife of Sir Isaac Harman	H. G. Wells		
-49892	The Mentor: The Wife in Art, Vol. 1, Num. 28, Serial No. 28	Gustav Kobbé		hj
-40676	This Man's Wife	George Manville Fenn		+l
-23607	A Circuit Rider's Wife	Corra Harris		
-37953	Italian Letters of a Diplomat's Wife: January-May, 1880; February-April, 1904	Mary King Waddington		bt
-18708	Dr. Dumany's Wife	Mór Jókai		
-4767	The Mayor's Wife	Anna Katharine Green		e
-11970	Wife in Name Only	Charlotte M. Brame		+l
-40566	Moth and Rust; Together with Geoffrey's Wife and The Pitfall	Mary Cholmondeley		+y
-44558	The Wonderful Story of Blue Beard, and His Last Wife			fv
-20711	Daily Thoughts: selected from the writings of Charles Kingsley by his wife	Charles Kingsley		qr
-45107	Frey and His Wife	Maurice Hewlett		+fhv
-21025	The Village Wife's Lament	Maurice Hewlett		+o
-71564	Luke's wife	Evelyn R. Garratt		+l
-14549	Rule a Wife, and Have a Wife	John Fletcher		+du
-32927	The Induna's Wife	Bertram Mitford		+h
-78470	The rejected wife	Ann S. Stephens		
-74308	A diplomat's wife in Mexico: Letters from the American Embassy at Mexico City, covering the dramatic period…	Edith O'Shaughnessy		bht
-35366	Tom Clark and His Wife	Paschal Beverly Randolph		
-13449	The Plain Man and His Wife	Arnold Bennett		
-76190	A Confederate surgeon's letters to his wife	Spencer Glasgow Welch		+!bhz
-6823	Army Letters from an Officer's Wife, 1871-1888	Frances Marie Antoinette Mack Roe		bh
-32144	Jan Vedder's Wife	Amelia E. Barr		+
-37446	King Lear's Wife; The Crier by Night; The Riding to Lithend; Midsummer-Eve; Laodice and Danaë	Gordon Bottomley		+d
-57167	My Japanese Wife: A Japanese Idyl	Clive Holland		!l
-35526	Cora and The Doctor; or, Revelations of A Physician's Wife	Madeline Leslie		
-51460	A Husband for My Wife	William W. Stuart		+x
-5582	The Burgomaster's Wife — Volume 05	Georg Ebers		h
-21949	Hubert's Wife	Minnie Mary Lee		
-7508	A Mummer's Wife	George Moore		
-15588	The Pilot and His Wife	Jonas Lie		
-70837	Thrice wedded, but only once a wife	Georgie Sheldon		l
-38752	The story of a doctor's telephone: told by his wife	Ellen M. Firebaugh		+u
-64720	Lettres d'un Innocent: The Letters of Captain Dreyfus to His Wife	Alfred Dreyfus		bh
-57042	The art of taking a wife	Paolo Mantegazza		q
-5580	The Burgomaster's Wife — Volume 03	Georg Ebers		h
-63985	Katharine von Bora: Dr. Martin Luther's Wife	Armin Stein		bh
-35074	His Unknown Wife	Louis Tracy		+al
-57406	What a Young Wife Ought to Know	Emma F. Angell Drake		
-74070	A Resident's wife in Nigeria	Constance Belcher Larymore		bt
-5581	The Burgomaster's Wife — Volume 04	Georg Ebers		h
-65718	A Whaleman's Wife	Frank Thomas Bullen		a
-24837	The Trader's Wife	Louis Becke		+
-67352	The congressman's wife, a story of American politics	John D. Barry		+
-29544	Jolly Sally Pendleton; Or, the Wife Who Was Not a Wife	Laura Jean Libbey		+l
-58253	The Minister's Wife	Mrs. Oliphant		
-48892	Marriage with a deceased wife's sister	Mayow Wynell Mayow		r
-17259	His Second Wife	Ernest Poole		+
-12084	Revelations of a Wife	Adele Garrison		+l
-74294	Once a first wife	Norman Arkawy		!x
-5579	The Burgomaster's Wife — Volume 02	Georg Ebers		h
-35913	The Child Wife	Mayne Reid		l
-58553	An Astronomer's Wife: The Biography of Angeline Hall	Angelo Hall		b
-36928	Memoir of Mary L. Ware, Wife of Henry Ware, Jr.	Edward B. Hall		bhr
-64621	Josiah Allen's Wife as a P. A. and P. I.: Samantha at the Centennial.	Marietta Holley		u
-69261	A vagrant wife	Florence Warden		l
-28814	Letters to his wife Mary Borrow	George Borrow		+bt
-5578	The Burgomaster's Wife — Volume 01	Georg Ebers		h
-64001	J. Comyns Carr: Stray Memories, by His Wife	Alice Vansittart Strettel Carr		bj
-78994	The perfect wife	Phyllis Bottome		!
-35294	A Wife's Duty: A Tale	Amelia Opie		l
-64125	Joe Leslie's Wife; or, a Skeleton in the Closet	Alexander Robertson		+e
-62084	The Deceased Wife's Sister, and My Beautiful Neighbour, v. 3	William Clark Russell		+l
-77295	Brandon Coyle's wife: a sequel to "A skeleton in the closet"	Emma Dorothy Eliza Nevitte Southworth		
-78365	Only a girl-wife	Ruth Lamb		
-62059	The Irish Peasant; Or, The History of Peter Lacy and His Wife Susan	Religious Tract Society		+r
-58556	The Lament of the Mormon Wife: A Poem	Marietta Holley		+o
-35587	The Headless Horseman: A Strange Tale of Texas	Mayne Reid		aw
-65278	A Tract on Monetary Reform	John Maynard Keynes		i
-46037	A Revision of the Treaty	John Maynard Keynes		hi
-75392	The wonders of radium	Maynard Shipley		hs
-21241	The Rifle Rangers	Mayne Reid		+ah
-23193	The White Chief: A Legend of Northern Mexico	Mayne Reid		+ah
-16016	Going to Maynooth	William Carleton		
-27911	The Giraffe Hunters	Mayne Reid		a
-25164	The Flag of Distress: A Story of the South Sea	Mayne Reid		+a
-21239	The Cliff Climbers	Mayne Reid		a
-23648	Gaspar the Gaucho: A Story of the Gran Chaco	Mayne Reid		a
-25665	Popular Adventure Tales	Mayne Reid		ac
-21236	The Boy Hunters	Mayne Reid		ac
-23576	Quadrupeds, What They Are and Where Found: A Book of Zoology for Boys	Mayne Reid		cns
-24268	The desert home: or, The adventures of a lost family in the wilderness	Mayne Reid		a
-27981	The Plant Hunters: Adventures Among the Himalaya Mountains	Mayne Reid		a
-25203	The Land of Fire: A Tale of Adventure	Mayne Reid		a
-23144	The War Trail: The Hunt of the Wild Horse	Mayne Reid		ah
-27993	Bruin: The Grand Bear Hunt	Mayne Reid		a
-23499	The Hunters' Feast: Conversations Around the Camp Fire	Mayne Reid		a
-21238	The Castaways	Mayne Reid		a
-25091	Reflections on Dr. Swift's Letter to Harley (1712) and The British Academy (1712)	Mr. Oldmixon and Arthur Maynwaring		
-21240	The Lone Ranche	Mayne Reid		ah
-25666	The Boy Tar	Mayne Reid		a
-35784	Gwen Wynn: A Romance of the Wye	Mayne Reid		l
-46066	Manual of Taxidermy	C. J. Maynard		n
-21247	Browning's Heroines	Ethel Colburn Mayne		o
-35295	The Maroon	Mayne Reid		ah
-35620	Osceola the Seminole; or, The Red Fawn of the Flower Land	Mayne Reid		ah
-23140	The Death Shot: A Story Retold	Mayne Reid		+al
-27913	The Quadroon: Adventures in the Far West	Mayne Reid		a
-55079	Poems	Theodore Maynard		o
-72640	The pearl of patience: Or, Maurice, and Kitty Maynard	Madeline Leslie		+c
-23129	The Young Voyageurs: Boy Hunters in the North	Mayne Reid		ac
-23268	The Scalp Hunters	Mayne Reid		+a
-70452	The man-eaters and other odd people: A popular description of singular races of man.	Mayne Reid		a
-23853	Ran Away to Sea	Mayne Reid		a
-31410	The Boy Slaves	Mayne Reid		a
-21237	The Bush Boys: History and Adventures of a Cape Farmer and his Family	Mayne Reid		ah
-2172	That Mainwaring Affair	A. Maynard Barbour		e
-24814	The Forest Exiles: The Perils of a Peruvian Family in the Wilds of the Amazon	Mayne Reid		a
-34667	The Vee-Boers: A Tale of Adventure in Southern Africa	Mayne Reid		a
-76795	The origin and development of the atomic theory	Maynard Shipley		hs
-35213	Afloat in the Forest; Or, A Voyage among the Tree-Tops	Mayne Reid		a
-73921	Domestic service	Lucy Maynard Salmon		h
-27982	The Ocean Waifs: A Story of Adventure on Land and Sea	Mayne Reid		a
-35702	The White Gauntlet	Mayne Reid		hl
-34668	The Young Yagers: A Narrative of Hunting Adventures in Southern Africa	Mayne Reid		a
-27980	Wood Rangers: The Trappers of Sonora	Mayne Reid		ah
-10682	Les chasseurs de chevelures	Mayne Reid	fr	+a
-28033	The Wild Huntress: Love in the Wilderness	Mayne Reid		al
-35911	Odd people: Being a popular description of singular races of man	Mayne Reid		
-75464	Principles of electricity	Maynard Shipley		s
-63061	Sir Francis Drake: His Voyage, 1595	Thomas Maynarde		hz
-69036	The island pirate, a tale of the Mississippi	Mayne Reid		+a
-25127	The Tiger Hunter	Mayne Reid		ah
-75150	X-ray, violet ray, and other rays: With their use in modern medicine	Maynard Shipley		hs
-20176	The Drone	Rutherford Mayne		+!du
-21892	At the Time Appointed	A. Maynard Barbour		a
-29191	Le cheval sauvage	Mayne Reid	fr	a
-63910	A Woman and the War	Frances Evelyn Maynard Greville Warwick		h
-36604	The White Squaw	Mayne Reid		+a
-33339	Les enfants des bois	Mayne Reid	fr	a
-35443	Lost Lenore: The Adventures of a Rolling Stone	Mayne Reid		a
-35649	The Lost Mountain: A Tale of Sonora	Mayne Reid		a
-27996	The Free Lances: A Romance of the Mexican Valley	Mayne Reid		ahl
-36603	The Yellow Chief	Mayne Reid		
-64287	Progress in the household	Lucy Maynard Salmon		hi
-30028	The Award of Justice; Or, Told in the Rockies: A Pen Picture of the West	A. Maynard Barbour		a
-31044	The Turn of the Road	Rutherford Mayne		+!dj
-35195	The Fatal Cord, and The Falcon Rover	Mayne Reid		a
-26894	A fond de cale	Mayne Reid	fr	a
-35214	The Guerilla Chief, and Other Tales	Mayne Reid		ah
-35648	Mayne Reid: A Memoir of his Life	Elizabeth Hyde Reid		b
-23070	Clara Maynard; Or, The True and the False: A Tale of the Times	William Henry Giles Kingston		
-67230	Kapinapäällikön pojat: Seikkailuja Etelä-Afrikan rajaseuduilla	Mayne Reid	fi	a
-77928	Hypnotism made plain	Maynard Shipley		
-35670	No Quarter!	Mayne Reid		h
-15764	Kullankaivajat ja indiaanit: Kertomus Pohjois-Meksikosta	Mayne Reid	fi	ah
-35197	The Bandolero; Or, A Marriage among the Mountains	Mayne Reid		hl
-35912	The Finger of Fate: A Romance	Mayne Reid		l
-68379	Under Blanco's eye; or, Hal Maynard among the Cuban insurgents	Douglas Wells		+ah
-61702	Mississipin metsästäjäpojat	Mayne Reid	fi	a
-66481	Merille karannut: Seikkailuromaani Afrikan rannikolta	Mayne Reid	fi	a
-78604	The intelligence of invertebrate animals	Maynard Shipley		
-63381	Saarroksissa Himalajalla: Saksalaisten veljesten seikkailuja	Mayne Reid	fi	!a
-63612	Valkoinen hevonen	Mayne Reid	fi	a
-64617	Valkoinen päällikkö: Kertomus Pohjois-Meksikosta	Mayne Reid	fi	ah
-61256	Tiikerien pyydystäjä	Mayne Reid	fi	a
-14056	The French Impressionists (1860-1900)	Camille Mauclair		hj
-41234	Scrambles Amongst the Alps in the Years 1860-69	Edward Whymper		aht
-24972	Reminiscences of Forts Sumter and Moultrie in 1860-'61	Abner Doubleday		hz
-61240	History of Botany (1530-1860)	Julius Sachs		hs
-76006	Frosten: Skildring från 1860-talets Västerbotten	Astrid Väring	sv	+!h
-30455	Essays in English Literature, 1780-1860	George Saintsbury		
-47943	The Curiosities of Dudley and the Black Country, From 1800 to 1860	C. F. G. Clark		h
-75853	Memories of an Old Etonian, 1860-1912	G. Greville Moore		bh
-76598	Ricordi di gioventù: Cose vedute o sapute - 1847-1860	Giovanni Visconti Venosta	it	bh
-10807	The Constitutional History of England from 1760 to 1860	Charles Duke Yonge		h
-32172	Children's Stories in American Literature, 1660-1860	Henrietta Christian Wright		ch
-19995	The Atlantic Monthly, Volume 05, No. 28, February, 1860			jmq
-52007	Discoveries and Inventions: A lecture by Abraham Lincoln delivered in 1860	Abraham Lincoln		h
-11604	The Atlantic Monthly, Volume 06, No. 33, July, 1860			js
-49101	A Middy's Recollections, 1853-1860	Victor Alexander Montagu		bhz
-75139	Garibaldi, Vol. 2 (of 2): (1860-1882)	Giuseppe Guerzoni	it	bhz
-68317	The Cornhill Magazine (Vol. I, No. 4, April 1860)			o
-11465	The Atlantic Monthly, Volume 06, No. 38, December, 1860			hz
-11061	The Atlantic Monthly, Volume 06, No. 34, August, 1860			
-11173	The Atlantic Monthly, Volume 05, No. 27, January, 1860			j
-9389	The Atlantic Monthly, Volume 05, No. 29, March, 1860			
-68316	The Cornhill Magazine (Vol. I, No. 3, March 1860)			hj
-9486	The Atlantic Monthly, Volume 05, No. 32, June, 1860			hi
-66075	The Cornhill Magazine, Vol. I, January 1860			
-11087	The Atlantic Monthly, Volume 06, No. 35, September, 1860			jno
-11103	The Atlantic Monthly, Volume 06, No. 37, November, 1860			
-9396	The Atlantic Monthly, Volume 05, No. 30, April, 1860			o
-10854	The Atlantic Monthly, Volume 06, No. 36, October, 1860			t
-70507	The Cornhill Magazine (Vol. I, No. 5, May 1860)			
-65663	List of post offices in Canada, with the names of the postmasters ... 1860	Canada. Post Office Department		h
-73537	The American historical novel (on American themes) before 1860: the early novels of James Fenimore Cooper…	Ernest Erwin Leisy		!h
-9472	The Atlantic Monthly, Volume 05, No. 31, May, 1860			pq
-70508	The Cornhill Magazine (Vol. I, No. 6, June 1860)			eh
-68175	The Cornhill Magazine, February, 1860 (Vol. I, No. 2)			oy
-62271	A Boy's Experience in the Civil War, 1860-1865	Thomas Hughes		bhz
-72469	The journal of prison discipline and philanthropy (Vol. XV, No. I, January 1860)	Philadelphia Society for Alleviating the Miseries of Public Prisons		
-74811	Matkamuistelmia Egyptistä, Siinailta ja Palestiinasta 1859-1860	G. E. Beskow	fi	t
-72436	Nälkävuodet 1860-luvulla	A. Meurman	fi	h
-17284	Rome in 1860	Edward Dicey		h
-78462	History of the recent discoveries at Cyrene: made during an expedition to the Cyrenaica in 1860-61, under the…	R. Murdoch Smith and Edwin A. Porcher		
-60180	Education of the Negroes Since 1860	J. L. M. Curry		h
-72622	Narrative of the Portuguese embassy to Abyssinia during the years 1520-1527	Francisco Alvares		ht
-22141	Joy in Service; Forgetting, and Pressing Onward; Until the Day Dawn	George Tybout Purves		r
-77450	Upward and onward: or, The history of Rob. Merritt	Lucy Ellen Guernsey		
-54832	Geschichte des Zeitalters der Entdeckungen	Sophus Ruge	de	h
-47070	Unter den Wilden: Entdeckungen und Abenteuer	Adolf Heilborn	de	at
-16280	Beiträge zur Entdeckung und Erforschung Africa's.	Gerhard Rohlfs	de	ht
-56991	Mene tekel! Eine Entdeckungsreise nach Europa	Arnold von der Passer	de	x
-31321	Martin Behaim aus Nürnberg. Der geistige Entdecker Amerika's	Alexander Ziegler	de	bh
-1389	Gobseck	Honoré de Balzac		
-51672	Copyright Renewals 1978	Library of Congress. Copyright Office		
-78638	Motion pictures and filmstrips, 1978: Catalog of copyright entries, fourth series, volume 1, part 4	Library of Congress. Copyright Office		
-47020	Tähdistälukija	Walter Scott	fi	h
-74072	Ihmisten tähden: 3-näytöksinen näytelmä	Martti Wuori	fi	d
-14775	Elämän hawainnoita 03: Suku=ylpeys; Tahdon woima	Pietari Päivärinta	fi	h
-71394	Minä tahdon kostaa	Emmuska Orczy Orczy	fi	h
-62814	Tähdenlento: Virolaisen runoilijattaren Koidulan elämä	Aino Kallas	fi	bh
-74722	Ankarat tähdet: Romaani	Vilho Helanen	fi	
-75911	Moeder en kind: Zwangerschap bevalling en verzorging van zuigelingen	C. N. van de Poll	nl	
-24212	Im Saal: Novelle	Theodor Storm	de	
-56882	Susien saaliina	Jack London	fi	a
-67219	De stille kracht	Louis Couperus	nl	
-31854	Λόγοι Φιλιππικοί Θεοδώρου : Δεληγιάννη Απαγγελθέντες εντός και εκτός του Συνδερίου Εμμέτρως δε Διασκευασθέντες	Georgios Souris	el	hu
-74311	Jälleennäkeminen: Novelleja	Juho Hoikkanen	fi	y
-74278	Tuonen ahventa onkimassa	Juho Hoikkanen	fi	
-74114	Viinamäen Eenokki: Kertomus	Juho Hoikkanen	fi	
-74561	Sokkosilla	Juho Hoikkanen	fi	
-74273	Jylhänmäkeläiset	Juho Hoikkanen	fi	
-73989	Suuria pyrkimyksiä	Juho Hoikkanen	fi	
-73871	Lohilahden opettaja: Romaani	Juho Hoikkanen	fi	
-33641	Marathon	Gerardus Henri Betz	nl	h
-57534	Kynällä ja kiväärillä: "Sissin" itsenäisyys- ja vapaustaistelumme ajalta	Eino Railo	fi	h
+53368	Don't marry: or, Advice on how, when and who to marry	James W. Donovan			
+26557	If you don't write fiction	Charles Phelps Cushing		!	
+51193	Pictures Don't Lie	Katherine MacLean		!x	
+42467	The College Freshman's Don't Book	George Fullerton Evans		!u	
+27375	If Winter Don't	Barry Pain		+u	
+51074	Don't Shoot	Robert Zacks		+ux	
+24005	But, I Don't Think	Randall Garrett		+!x	
+66463	Don't Panic!	Robert W. Krepps		+!xz	
+43117	Maud Florence Nellie; or, Don't care!	Christabel R. Coleridge			
+68203	Don't look now	Henry Kuttner		+!xy	
+51740	Don't Look Now	Leonard Rubin		+xy	
+31897	You Don't Make Wine Like the Greeks Did	David E. Fisher		+x	
+24064	Damned If You Don't	Randall Garrett		!x	
+60935	Don't Think About It	William W. Stuart		+cw	
+66529	You Don't Walk Alone	Frank M. Robinson		+!x	
+64568	I don't know, do you?	Marilla M. Ricker		qr	
+31009	If at First You Don't...	John Brudy		ux	
+21243	The Madigans	Miriam Michelson			5
+21532	The University of Michigan	Wilfred Byron Shaw		!h	4
+19332	Michael Angelo Buonarroti	Charles Holroyd		bj	4
+65868	The Story of the Sun: New York, 1833-1918	Frank Michael O'Brien		h	11
+42732	The Englishman in China During the Victorian Era, Vol. 1 (of 2)	Alexander Michie		bh	
+68907	The true prophecies or prognostications of Michael Nostradamus, physician to Henry II. Francis II. and Charles…	Nostradamus		fhv	
+3586	Essays of Michel de Montaigne — Volume 06	Michel de Montaigne		q	
+60789	Storia dei musulmani di Sicilia, vol. III, parte II	Michele Amari	it	h	
+3581	Essays of Michel de Montaigne — Volume 01	Michel de Montaigne		q	
+23257	Clair de Lune	Michael Strange		+d	
+5637	Literary and Philosophical Essays: French, German and Italian	Michel de Montaigne and others		q	
+3599	Essays of Michel de Montaigne — Volume 19	Michel de Montaigne		q	
+26284	El Mar	Jules Michelet	es	s	
+56053	The Day of Doom; Or, a Poetical Description of the Great and Last Judgement	Michael Wigglesworth		or	
+11242	The Life of Michelangelo Buonarroti	John Addington Symonds		bhj	
+10314	The Sonnets of Michael Angelo Buonarroti and Tommaso Campanella; Now for the First Time Translated into Rhymed…	Michelangelo Buonarroti and Tommaso Campanella		o	
+31420	La Sorcière: The Witch of the Middle Ages	Jules Michelet		h	
+65735	Michael Faraday, His Life and Work	Silvanus P. Thompson		bs	
+26859	Histoire de France 1724-1759 (Volume 18/19)	Jules Michelet	fr	+h	
+43321	Histoire de France 814-1189 (Volume 2/19)	Jules Michelet	fr	h	
+49104	The History of the Crusades (vol. 1 of 3)	J. Fr. Michaud		h	
+1842	Michael Strogoff; Or, The Courier of the Czar	Jules Verne		a	
+47396	Michael Faraday	J. H. Gladstone		bs	
+48437	The Art and Practice of Hawking	E. B. Michell		hn	
+3582	Essays of Michel de Montaigne — Volume 02	Michel de Montaigne		q	
+52811	Anarchy and Anarchists	Michael J. Schaack		h	7
+11753	Experimental Determination of the Velocity of Light	Albert A. Michelson		s	
+4584	Mont-Saint-Michel and Chartres	Henry Adams		hjqr	
+32762	Michelangelo	Romain Rolland		bj	6
+3585	Essays of Michel de Montaigne — Volume 05	Michel de Montaigne		q	
+49168	Essais de Montaigne (self-édition) - Volume II	Michel de Montaigne	fr	q	
+19362	In the year 2889	Michel Verne and Jules Verne		x	
+16434	Autobiography of Friedrich Froebel $c translated and annotated by Emilie Michaelis ... and H. Keatley Moore.	Friedrich Fröbel		b	
+60788	Storia dei musulmani di Sicilia, vol. III, parte I	Michele Amari	it	h	
+73109	Sonnets and madrigals of Michelangelo Buonarroti	Michelangelo Buonarroti		o	2
+3598	Essays of Michel de Montaigne — Volume 18	Michel de Montaigne		q	
+46763	Michael Faraday, Man of Science	Walter Jerrold		bs	
+42845	The Sea (La Mer)	Jules Michelet		q	
+46599	Le lettere di Michelangelo Buonarroti	Michelangelo Buonarroti	it	bj	
+3587	Essays of Michel de Montaigne — Volume 07	Michel de Montaigne		q	
+46887	Storia dei musulmani di Sicilia, vol. I	Michele Amari	it	h	
+16990	The Story of Troy	Michael Clarke and Homer		fhv	
+45761	Society, Manners and Politics in the United States	Michel Chevalier		h	
+53037	Der Weltverkehr	Michael Geistbeck	de	h	20
+3583	Essays of Michel de Montaigne — Volume 03	Michel de Montaigne		q	
+27770	The Battaile of Agincourt	Michael Drayton		hoz	
+55280	An Enquiry into the Life and Legend of Michael Scot	J. Wood Brown		bh	
+70838	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 1 (of…	Michel de Montaigne		qt	3
+7551	Quotes and Images From The Works of Michel De Montaigne	Michel de Montaigne		!q	
+42694	Histoire de France 1440-1465 (Volume 7/19)	Jules Michelet	fr	hz	
+45167	The Siberian Overland Route from Peking to Petersburg,	Alexander Michie		ht	
+88	Price/Cost Indexes from 1875 to 1989; Estimated to 2010	Michael Hart		!i	
+53349	Our Cavalry	Michael Frederic Rimington		hz	
+61112	A New Light of Alchymie	Michal Sedziwój and Paracelsus		hqrs	
+3597	Essays of Michel de Montaigne — Volume 17	Michel de Montaigne		q	
+17873	Minor Poems of Michael Drayton	Michael Drayton		o	
+3584	Essays of Michel de Montaigne — Volume 04	Michel de Montaigne		q	
+15172	The Ceremonies of the Holy-Week at Rome	Charles Michael Baggs		hr	
+44876	The Cruise of the Midge (Vol. 2 of 2)	Michael Scott		a	
+46830	The Roadmender	Michael Fairless		qr	
+58706	Essais de Montaigne (self-édition) - Volume IV	Michel de Montaigne	fr	q	2
+49167	The History of the Crusades (vol. 3 of 3)	J. Fr. Michaud		hz	
+68245	Saint Michel et le Mont-Saint-Michel	Abel Anastase Germain and others	fr	r	36
+7281	Tom Cringle's Log	Michael Scott		ah	
+26515	L'isthme de Panama	Michel Chevalier	fr	h	
+44548	The Englishman in China During the Victorian Era, Vol. 2 (of 2)	Alexander Michie		h	
+31682	Life of John Keats	William Michael Rossetti		bo	
+30762	Der Moses des Michelangelo	Sigmund Freud	de	jp	
+3589	Essays of Michel de Montaigne — Volume 09	Michel de Montaigne		q	
+43341	The bird	Jules Michelet		n	9
+49072	The Yser and the Belgian Coast: An Illustrated History and Guide	Pneu Michelin		htz	18
+39238	The homesteader: a novel	Oscar Micheaux		+h	
+14468	The Felon's Track; Or, History of the Attempted Outbreak in Ireland	Michael Doheny		h	5
+45790	Winged Wheels in France	Michael Myers Shoemaker		t	7
+3594	Essays of Michel de Montaigne — Volume 14	Michel de Montaigne		q	
+44598	Ein Blick in die Zukunft	Richard Michaelis	de	x	
+42186	Histoire de France 1415-1440 (Volume 6/19)	Jules Michelet	fr	hz	
+19376	Mrs. Piper & the Society for Psychical Research	Michael Sage		hr	
+49118	The History of the Crusades (vol. 2 of 3)	J. Fr. Michaud		hz	
+66886	From Immigrant to Inventor	Michael Pupin		b	4
+52293	On the various forces of nature and their relations to each other	Michael Faraday		cs	
+23279	La mer	Jules Michelet	fr	+s	
+39548	The Forged Note: A Romance of the Darker Races	Oscar Micheaux		+l	
+58801	Essais de Montaigne (self-édition) - Volume III	Michel de Montaigne	fr	q	
+789	The Gathering of Brother Hilarius	Michael Fairless		+hl	
+53118	Excursions in Victorian Bibliography	Michael Sadleir		!	
+481	In the Bishop's Carriage	Miriam Michelson		+lu	
+17212	Michelangelo	Estelle M. Hurll		j	
+38243	Histoire de France - Moyen Âge; (Vol. 1 / 10)	Jules Michelet	fr	h	
+3591	Essays of Michel de Montaigne — Volume 11	Michel de Montaigne		q	
+41967	Histoire de France 1364-1415 (Volume 5/19)	Jules Michelet	fr	hz	
+33679	Seeds of Michigan Weeds	W. J. Beal		ns	13
+66077	Good Health and How We Won It, With an Account of the New Hygiene	Upton Sinclair and Michael Williams		!	4
+76162	André Michaux's Travels into Kentucky, 1793-96; François André Michaux's Travels West of Alleghany Mountains…	André Michaux and others		bhst	4
+3596	Essays of Michel de Montaigne — Volume 16	Michel de Montaigne		q	
+2072	Michael	E. F. Benson			
+24490	Histoire de France 1758-1789 (Volume 19/19)	Jules Michelet	fr	+h	
+7442	Michel Strogoff: De Moscou a Irkoutsk	Jules Verne	fr	ah	
+1730	Michael, Brother of Jerry	Jack London		a	
+70839	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 2 (of…	Michel de Montaigne		ht	4
+3592	Essays of Michel de Montaigne — Volume 12	Michel de Montaigne		q	
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
+6253	Michel and Angele [A Ladder of Swords] — Complete	Gilbert Parker		hl	
+44287	The insect	Jules Michelet		ns	10
+39237	The Conquest: The Story of a Negro Pioneer	Oscar Micheaux		h	
+14187	The Dangerous Age: Letters and Fragments from a Woman's Diary	Karin Michaëlis		+	
+41486	La Sorcière	Jules Michelet	fr	+fhqv	
+44875	The Cruise of the Midge (Vol. 1 of 2)	Michael Scott		a	
+33543	The Amphibians and Reptiles of Michoacán, México	William Edward Duellman		!ns	2
+74244	The pageant of Parliament, vol. 1 of 2	Michael MacDonagh		h	
+39660	Sylvia & Michael: The later adventures of Sylvia Scarlett	Compton MacKenzie		!	
+47969	Histoire de France (Volume 1/19)	Jules Michelet	fr	h	
+3588	Essays of Michel de Montaigne — Volume 08	Michel de Montaigne		hqz	
+22552	Histoire de France 1305-1364 (Volume 4/19)	Jules Michelet	fr	h	
+39751	Being Well-Born: An Introduction to Eugenics	Michael F. Guyer		!qs	3
+50253	Camp Mates in Michigan; or, with Pack and Paddle in the Pine Woods	St. George Rathborne		ac	
+3593	Essays of Michel de Montaigne — Volume 13	Michel de Montaigne		q	
+32050	The Plants of Michigan	Henry A. Gleason		!ns	
+49829	The Geological History of Fossil Butte National Monument and Fossil Basin	Paul O. McGrew and Michael Casilliano		!s	3
+43311	Histoire de France 1466-1483 (Volume 8/19)	Jules Michelet	fr	h	
+41394	Michigan Trees: A Handbook of the Native and Most Important Introduced Species	Charles Herbert Otis		n	5
+45953	Mémoires de Luther écrits par lui-même, Tome I	Jules Michelet and Martin Luther	fr	bh	
+45979	Les casseurs de bois	Michel Corday	fr	al	
+3590	Essays of Michel de Montaigne — Volume 10	Michel de Montaigne		q	
+15448	Elizabethan Sonnet Cycles: Idea, Fidesa and Chloris	Michael Drayton and others		o	
+3305	Ballads of Peace in War	Michael Earls		o	
+44617	Mémoires de Luther écrits par lui-même, Tome II	Jules Michelet and Martin Luther	fr	bh	
+62542	Infamous Day: Marines at Pearl Harbor, 7 December 1941	Robert Cressman and J. Michael Wenger		hz	2
+49123	Lille Before and During the War	Pneu Michelin		hz	9
+3595	Essays of Michel de Montaigne — Volume 15	Michel de Montaigne		q	
+46888	Storia dei musulmani di Sicilia, vol. II	Michele Amari	it	h	
+51288	Man of Distinction	Michael Shaara		!x	
+41969	Le Peuple / Nos Fils	Jules Michelet	fr	h	
+57122	Climate and Health in Hot Countries and the Outlines of Tropical Climatology	George Michael James Giles			
+40375	The London Venture	Michael Arlen		l	
+47331	Michael and His Lost Angel: A Play in Five Acts	Henry Arthur Jones		+d	
+6821	Der Hofmeister	Jakob Michael Reinhold Lenz	de	+d	
+44066	Wanderings in Ireland	Michael Myers Shoemaker		t	5
+43105	De vogel	Jules Michelet	nl	n	22
+47114	La guerra del Vespro Siciliano vol. 2	Michele Amari	it	hz	
+48567	Vertheidigung des Herrn Wieland gegen die Wolken, von dem Verfasser der Wolken	Jakob Michael Reinhold Lenz	de		
+42141	Histoire de France 1516-1547 (Volume 10/19)	Jules Michelet	fr	h	
+50474	History of the Scottish expedition to Norway in 1612	Thomas Michell		h	
+15813	Michelangelo Gedichte und Briefe	Michelangelo Buonarroti	de	!jo	
+77863	Technique of modern tactics	P. S. Bond and Michael Joseph McDonough			3
+69333	1812: A tale of Cape Cod	Michael Fitzgerald		h	
+50827	Orphans of the Void	Michael Shaara		!x	
+6988	History of the Ottawa and Chippewa Indians of Michigan	Andrew J. Blackbird		bh	
+37361	Pan Michael: An Historical Novel of Poland, the Ukraine, and Turkey	Henryk Sienkiewicz		ah	
+46981	Psicologia criminale	Michele Longo	it	p	
+6003	Story of Aeneas	Michael Clarke		fhv	
+39528	Mohave Pottery	A. L. Kroeber and Michael J. Harner		!j	
+36885	Rheims and the Battles for its Possession	Pneu Michelin		hz	9
+13998	Ireland and the Home Rule Movement	Michael McDonnell		h	
+41992	Histoire de France - Moyen Âge; (Vol. 3 / 10)	Jules Michelet	fr	h	
+37753	Notes on the Mammals of Gogebic and Ontonagon Counties, Michigan, 1920	Lee R. Dice and Harley Bakwel Sherman		!hns	
+38244	Histoire de France - Moyen Âge; (Vol. 2 / 10)	Jules Michelet	fr	h	
+39877	Histoire de France 1661-1690 (Volume 15/19)	Jules Michelet	fr	+h	
+32157	Priests, Women, and Families	Jules Michelet		h	
+9816	Lo, Michael!	Grace Livingston Hill			
+45445	Tutkielmia: Valikoima	Michel de Montaigne	fi	hq	
+40095	Des jésuites	Jules Michelet and Edgar Quinet	fr	h	
+42021	Histoire de France - Moyen Âge; (Vol. 4 / 10)	Jules Michelet	fr	h	
+26328	Intercession: A Sermon Preached by the Rev. B. N. Michelson, B.A.	B. N. Michelson		hr	
+45296	Carlo Darwin	Michele Lessona	it	bhs	
+51342	Citizen Jell	Michael Shaara		+!x	
+835	The Grey Brethren, and Other Fragments in Prose and Verse	Michael Fairless		oy	
+68123	The chronicles of Michael Danevitch of the Russian Secret Service	Dick Donovan		ey	
+34064	Der Courier des Czaar (Michael Strogoff)	Jules Verne	de	ah	
+26511	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 2	Ernest Michel	fr	t	5
+39222	An Annotated Check List of the Mammals of Michoacán, México	E. Raymond Hall and Bernardo Villa Ramírez		!ns	
+72987	Michael Robartes and the dancer	W. B. Yeats		o	
+20415	Histoire de France 1180-1304 (Volume 3/19)	Jules Michelet	fr	h	
+39876	Histoire de France 1598-1628 (Volume 13/19)	Jules Michelet	fr	+h	
+70840	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 3 (of…	Michel de Montaigne		t	
+9489	Michael O'Halloran	Gene Stratton-Porter		+	
+68213	Michael Field	Mary Sturgeon		bo	
+40189	Histoire de France 1689-1715 (Volume 16/19)	Jules Michelet	fr	+hz	
+70687	Naturgeschichte einer Kerze: Sechs Vorlesungen für die Jugend; Mit einem Lebensabriß Faraday's	Michael Faraday	de	cs	2
+23188	Michael Penguyne; Or, Fisher Life on the Cornish Coast	William Henry Giles Kingston		+h	
+55149	Michigan's Copper Country in Early Photos	B. E. Tyler		hz	19
+49307	C.A. Coey's School of Motoring, 1424-26 Michigan Ave. Chicago	Charles Andrew Coey		h	
+18738	Les Femmes de la Révolution	Jules Michelet	fr	hz	
+31856	Führer für Pilzfreunde	Edmund Michael	de	n	
+5753	St. George and St. Michael	George MacDonald		h	
+47522	Légendes démocratiques du Nord	Jules Michelet	fr	h	
+47267	C. M. Bellmanin Lauluja ja Loiluja	Carl Michael Bellman	fi	ou	
+50848	Soldier Boy	Michael Shaara		+!axz	
+46217	The Romantic Lady	Michael Arlen		l	
+28036	Public School Education	Michael Müller		hr	
+13383	Les Pardaillan — Tome 03 : La Fausta	Michel Zévaco	fr	+hl	
+42744	Histoire de France 1547-1572 (Volume 11/19)	Jules Michelet	fr	h	
+34907	The Irish on the Somme	Michael MacDonagh		hz	
+6250	Michel and Angele [A Ladder of Swords] — Volume 1	Gilbert Parker		hl	
+67198	Constantino Brumidi, Michelangelo of the United States Capitol	Myrtle Cheney Murdock		!bhj	11
+47207	Plaisirs d'auto	Michel Corday	fr	+	
+30602	Histoire de France 1618-1661 (Volume 14/19)	Jules Michelet	fr	+hz	
+71913	The green hat	Michael Arlen		+l	
+6830	Der Landprediger	Jakob Michael Reinhold Lenz	de		
+29332	Histoire de France 1715-1723 (Volume 17/19)	Jules Michelet	fr	+h	
+6832	Die Soldaten	Jakob Michael Reinhold Lenz	de	+d	
+5869	Michael's Crag	Grant Allen		+	
+31886	Pretty Michal	Mór Jókai		hl	
+26510	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 1	Ernest Michel	fr	t	3
+33508	A New Subspecies of Lizard, Cnemidophorus sacki, from Michoacán, México	William Edward Duellman		!ns	
+68855	The Chattanooga Campaign: With especial reference to Wisconsin's participation therein	Michael Hendrick Fitch		hz	
+19720	De zomer in Kaschmir	F. Michel	nl	t	2
+39335	Histoire de France 1573-1598 (Volume 12/19)	Jules Michelet	fr	h	
+52316	Vlissinger Michiel, of Neerlands glorie ter zee: Tweede omgewerkte Druk.	Pieter Louwerse	nl	+bhz	
+43960	Les Forestiers du Michigan	Gustave Aimard and J. Berlioz d' Auriac	fr	a	
+5752	St. George and St. Michael, Volume 3	George MacDonald		h	
+72651	May Fair: being an entertainment purporting to reveal to gentlefolk the real state of affairs existing in the…	Michael Arlen		+l	
+8860	Palestine, or, the Holy Land: From the Earliest Period to the Present Time	Michael Russell		h	
+69303	Michelangelo	Edward C. Strutt		bhj	
+59525	Le littoral de la France, vol. 1: Côtes Normandes de Dunkerque au Mont Saint-Michel	Valentine Vattier d'Ambroyse	fr	ht	8
+72477	These charming people: being a tapestry of the fortunes, follies, adventures, gallantries and general…	Michael Arlen		+l	
+63588	Within the Pale: The True Story of Anti-Semitic Persecution in Russia	Michael Davitt		h	
+71429	Histoire du XIXe siècle (volume 1/3): I. Directoire. Origine des Bonaparte	Jules Michelet	fr	h	
+13207	Les Pardaillan — Tome 01	Michel Zévaco	fr	+hl	
+75295	Sketches of lowly life in a great city	Michael Angelo Woolf		+ju	31
+70888	On the relative motion of the earth and the luminiferous æther	Albert A. Michelson and Edward Williams Morley			
+66292	The Sling and the Stone	Michael Shaara		+!x	
+28568	L'oiseau	Jules Michelet	fr	n	
+56784	The Theory and Practice of Brewing	Michael Combrune		ks	
+29057	Address delivered by Hon. Henry H. Crapo, Governor of Michigan, before the Central Michigan Agricultural…	Henry Howland Crapo		hs	
+33222	The Irish at the Front	Michael MacDonagh		hz	
+76434	A brief history of the Tenth Michigan Cavalry	L. S. Trowbridge		hz	5
+46502	Valikoima Frans Mikael Franzénin runoelmia	Frans Michael Franzén	fi	o	
+13727	Les Pardaillan — Tome 06 : Les amours du Chico	Michel Zévaco	fr	ahl	
+64369	Le Mont Saint-Michel, son histoire et sa légende	Joséphine Amory de Langerack	fr	fhv	
+51703	Les révélées: roman	Michel Corday	fr	+	
+13339	Les Pardaillan — Tome 02 : L'épopée d'amour	Michel Zévaco	fr	+h	
+33463	Le chat de la mère Michel: Complainte	Emile de La Bédollière	fr	ou	
+72638	Our coming world	Alfred Charles Michaud		!x	
+60394	Choix de cinquante dessins de Michel-Angelo	Michelangelo Buonarroti	fr	j	9
+35116	Saint Michael: A Romance	E. Werner		l	
+63696	The Vanisher	Michael Shaara		+!x	
+73774	"Piracy": A romantic chronicle of these days	Michael Arlen			
+42662	Histoire de France 1484-1515 (Volume 9/19)	Jules Michelet	fr	h	
+17453	Up in Ardmuirland	Michael Barrett			
+58716	The Day of Doom; Or, A Poetical Description of the Great and Last Judgment	Michael Wigglesworth		or	
+6251	Michel and Angele [A Ladder of Swords] — Volume 2	Gilbert Parker		hl	
+13524	Les Pardaillan — Tome 05 : Pardaillan et Fausta	Michel Zévaco	fr	ah	
+5750	St. George and St. Michael, Volume 1	George MacDonald		h	
+19257	Michael McGrath, Postmaster	Ralph Connor			
+33648	The Mammals of Warren Woods, Berrien County, Michigan	Lee R. Dice		!ns	
+13523	Les Pardaillan — Tome 04 : Fausta Vaincue	Michel Zévaco	fr	+h	
+5751	St. George and St. Michael, Volume 2	George MacDonald		h	
+22655	Nelka	Michael Moukhanoff		b	
+74150	Gun play	Michael J. Phillips		+ay	
+34889	Reminiscences, Incidents, Battles, Marches and Camp Life of the Old 4th Michigan Infantry in War of Rebellion…	Orvey S. Barrett		+bhz	
+16330	The Young Priest's Keepsake	Michael J. Phelan		r	
+6833	Der Waldbruder, ein Pendant zu Werthers Leiden	Jakob Michael Reinhold Lenz	de		
+59330	Looking Further Forward	Richard Michaelis		x	
+6835	Zerbin, oder die neuere Philosophie	Jakob Michael Reinhold Lenz	de	q	
+6252	Michel and Angele [A Ladder of Swords] — Volume 3	Gilbert Parker		h	
+71487	Les mains propres: Essai d'éducation sans dogme	Michel Corday	fr	q	
+29409	La guerra del Vespro Siciliano vol. 1	Michele Amari	it	h	
+75265	Notes on the Royal Academy Exhibition, 1868	William Michael Rossetti and Algernon Charles Swinburne		j	
+59399	The Ayenbite of Inwyt (Remorse of Conscience)	Dan Michel and d'Orléans Laurent		+hqr	
+26823	Michel Strogoff: Pièce à grand spectacle en 5 actes et 16 tableaux	Adolphe d' Ennery and Jules Verne	fr	+ad	
+34314	A New Pocket Gopher (Thomomys) and A New Spiny Pocket Mouse (Liomys) from Michoacán, Mexico	E. Raymond Hall and Bernardo Villa Ramírez		!ns	
+79008	Wheels	Michael Zuroy		!	
+68837	Elsie Lindtner	Karin Michaëlis		+	
+73847	Histoire du XIXe siècle (volume 3/3): III. Jusqu'à Waterloo	Jules Michelet	fr	h	
+17912	Kommunistinen yhteiskunta vuonna 2000	Richard Michaelis	fi		
+65280	Borgia: A Period Play	Michael Field		+dh	
+61070	Poems of Adoration	Michael Field		+or	
+72364	In the name of Time: a tragedy	Michael Field		+dh	
+57131	Michelangelo	H. Knackfuss	de	bhj	12
+31121	A Calendar of Scottish Saints	Michael Barrett		h	
+28200	Renan, Taine, Michelet: Les maîtres de l'histoire	Gabriel Monod	fr	bh	
+31652	Conquest Over Time	Michael Shaara		+!x	
+33507	The Mammals of Washtenaw County, Michigan	Norman Asa Wood		hns	
+60507	The Super Opener	Michael Zuroy		!x	
+62067	Genealogie der familie Franssen te Tegelen, van 1651 tot heden	Matthias Hubertus Henricus Michels	nl	h	
+49066	In Egitto: La caccia della jena	Michele Lessona	it	t	
+33719	Martelaren van Rusland	Jules Michelet	nl	h	
+32321	The Book	Michael Shaara		+!x	
+56333	Helleenit ja barbaarit: Romaani persialaissotien ajoilta	Sophus Michaëlis	fi	h	
+6819	Der Engländer	Jakob Michael Reinhold Lenz	de	+d	
+34315	Two New Meadow Mice from Michoacán Mexico	E. Raymond Hall		!s	
+73199	Histoire du XIXe siècle (volume 2/3): II. Jusqu'au dix-huit Brumaire	Jules Michelet	fr	h	
+78133	A steam voyage down the Danube, vol. 1 of 2: With sketches of Hungary, Wallachia, Servia, and Turkey, &c.	Michael J. Quin			3
+23176	A Michigan Man	Elia Wilkinson Peattie			
+32230	Wainer	Michael Shaara		!x	
+37053	Insurrections et guerre des barricades dans les grandes villes	Christophe-Michel Roguet	fr	hz	
+77626	La venuta dei Normanni in Sicilia nella poesia e nella leggenda	Michele Catalano	it		
+47799	Michaël Choræi Samlade skaldestycken	Michaël Choraeus	sv	o	
+72241	The willow weaver, and seven other tales	Michael Wood		y	
+32550	Rich Living	Michael Cathal		+x	
+77258	Life of John Brown	Michael Gold		!	
+77857	Michelangelo élete	Romain Rolland	hu		
+77432	Desolate splendour	Michael Sadleir		!	
+78281	Four-billion dollar door	Michael Shaara		!	
+72152	Giovanna: Tarina kauniiden tornien kaupungista	Sophus Michaëlis	fi	hl	
+78729	Michael Fairless: her life and writings	William Scott Palmer and A. M., Haggard		!	
+8338	The Bible, Douay-Rheims, Book 38: Micheas			+hr	
+77851	Nourmahal, an Oriental romance. Vol. 1 of 3	Michael J. Quin			
+78308	A steam voyage down the Danube, vol. 2 of 2: With sketches of Hungary, Wallachia, Servia, and Turkey, &c.	Michael J. Quin			
+34123	Familiar Letters of John Adams and His Wife Abigail Adams During the Revolution	John Adams and Abigail Adams		bh	
+11057	The Wife of his Youth and Other Stories of the Color Line, and Selected Essays	Charles W. Chesnutt		y	
+18875	The Prairie Wife	Arthur Stringer		+l	
+1586	Man and Wife	Wilkie Collins		+	
+2601	Heartsease; Or, The Brother's Wife	Charlotte M. Yonge		l	
+71887	Advice to a wife and mother in two parts: Embracing advice to a wife, and advice to a mother	Pye Henry Chavasse			
+31018	A Farmer's Wife: The Story of Ruth	James Hartwell Willard		cfrv	
+24001	The Physical Life of Woman: Advice to the Maiden, Wife and Mother	George H. Napheys			
+2727	Allan's Wife	H. Rider Haggard		a	
+47874	My Wife and I; Or, Harry Henderson's History	Harriet Beecher Stowe		l	
+5583	The Burgomaster's Wife — Complete	Georg Ebers		h	
+18309	Emerson's Wife and Other Western Stories	Florence Finch Kelly		aey	
+35485	The Doctor's Wife: A Novel	M. E. Braddon			
+72813	The family Robinson Crusoe: or, journal of a father shipwrecked, with his wife and children, on an uninhabited…	Johann David Wyss		ac	2
+35117	Lord Tony's Wife: An Adventure of the Scarlet Pimpernel	Emmuska Orczy Orczy		ah	
+54549	Betsy Gaskins (Dimicrat), Wife of Jobe Gaskins (Republican)	W. I. Hood		u	9
+47344	William Sharp (Fiona Macleod): A Memoir Compiled by His Wife Elizabeth A. Sharp	Elizabeth A. Sharp		b	
+50512	Mr. Wayt's Wife's Sister	Marion Harland			
+38825	Letters of a Diplomat's Wife, 1883-1900	Mary King Waddington		bh	2
+54987	Seth's Brother's Wife: A Study of Life in the Greater New York	Harold Frederic			
+2271	He Fell in Love with His Wife	Edward Payson Roe		+l	
+37965	Cæsar's Wife: A Comedy in Three Acts	W. Somerset Maugham		+!d	
+17400	The Wright's Chaste Wife	Adam	enm	+o	
+55636	Orlóff and His Wife: Tales of the Barefoot Brigade	Maksim Gorky		+y	
+70288	Conjure wife	Fritz Leiber		!wx	
+46160	Malaeska: The Indian Wife of the White Hunter	Ann S. Stephens		h	
+30190	Around the World with Josiah Allen's Wife	Marietta Holley		+tu	
+32439	The Doctor, his Wife, and the Clock	Anna Katharine Green		e	
+54795	The Poacher's Wife	Eden Phillpotts		+!el	
+17955	The Trials of the Soldier's Wife: A Tale of the Second American Revolution	Alex. St. Clair Abrams		h	
+31879	Coelebs In Search of a Wife	Hannah More		l	
+40837	Whoso Findeth a Wife	William Le Queux		e	
+43911	A dreadful temptation: or, A young wife's ambition	Alex. McVeigh Miller		+	
+36295	The Pastor's Wife	Elizabeth Von Arnim		l	
+43037	Guy Kenmore's Wife, and The Rose and the Lily	Alex. McVeigh Miller		+l	
+76591	The deserted wife	Emma Dorothy Eliza Nevitte Southworth			
+30855	The Wife of Sir Isaac Harman	H. G. Wells			
+49892	The Mentor: The Wife in Art, Vol. 1, Num. 28, Serial No. 28	Gustav Kobbé		hj	
+40676	This Man's Wife	George Manville Fenn		+l	
+23607	A Circuit Rider's Wife	Corra Harris			
+37953	Italian Letters of a Diplomat's Wife: January-May, 1880; February-April, 1904	Mary King Waddington		bt	
+18708	Dr. Dumany's Wife	Mór Jókai			
+4767	The Mayor's Wife	Anna Katharine Green		e	
+11970	Wife in Name Only	Charlotte M. Brame		+l	
+40566	Moth and Rust; Together with Geoffrey's Wife and The Pitfall	Mary Cholmondeley		+y	
+44558	The Wonderful Story of Blue Beard, and His Last Wife			fv	
+20711	Daily Thoughts: selected from the writings of Charles Kingsley by his wife	Charles Kingsley		qr	
+45107	Frey and His Wife	Maurice Hewlett		+fhv	
+21025	The Village Wife's Lament	Maurice Hewlett		+o	
+71564	Luke's wife	Evelyn R. Garratt		+l	
+14549	Rule a Wife, and Have a Wife	John Fletcher		+du	
+32927	The Induna's Wife	Bertram Mitford		+h	
+78470	The rejected wife	Ann S. Stephens			
+74308	A diplomat's wife in Mexico: Letters from the American Embassy at Mexico City, covering the dramatic period…	Edith O'Shaughnessy		bht	
+35366	Tom Clark and His Wife	Paschal Beverly Randolph			
+13449	The Plain Man and His Wife	Arnold Bennett			
+76190	A Confederate surgeon's letters to his wife	Spencer Glasgow Welch		+!bhz	
+6823	Army Letters from an Officer's Wife, 1871-1888	Frances Marie Antoinette Mack Roe		bh	
+32144	Jan Vedder's Wife	Amelia E. Barr		+	
+37446	King Lear's Wife; The Crier by Night; The Riding to Lithend; Midsummer-Eve; Laodice and Danaë	Gordon Bottomley		+d	
+57167	My Japanese Wife: A Japanese Idyl	Clive Holland		!l	
+35526	Cora and The Doctor; or, Revelations of A Physician's Wife	Madeline Leslie			
+51460	A Husband for My Wife	William W. Stuart		+x	
+5582	The Burgomaster's Wife — Volume 05	Georg Ebers		h	
+21949	Hubert's Wife	Minnie Mary Lee			
+7508	A Mummer's Wife	George Moore			
+15588	The Pilot and His Wife	Jonas Lie			
+70837	Thrice wedded, but only once a wife	Georgie Sheldon		l	
+38752	The story of a doctor's telephone: told by his wife	Ellen M. Firebaugh		+u	
+64720	Lettres d'un Innocent: The Letters of Captain Dreyfus to His Wife	Alfred Dreyfus		bh	
+57042	The art of taking a wife	Paolo Mantegazza		q	
+5580	The Burgomaster's Wife — Volume 03	Georg Ebers		h	
+63985	Katharine von Bora: Dr. Martin Luther's Wife	Armin Stein		bh	
+35074	His Unknown Wife	Louis Tracy		+al	
+57406	What a Young Wife Ought to Know	Emma F. Angell Drake			
+74070	A Resident's wife in Nigeria	Constance Belcher Larymore		bt	3
+5581	The Burgomaster's Wife — Volume 04	Georg Ebers		h	
+65718	A Whaleman's Wife	Frank Thomas Bullen		a	
+24837	The Trader's Wife	Louis Becke		+	
+67352	The congressman's wife, a story of American politics	John D. Barry		+	
+29544	Jolly Sally Pendleton; Or, the Wife Who Was Not a Wife	Laura Jean Libbey		+l	
+58253	The Minister's Wife	Mrs. Oliphant			
+48892	Marriage with a deceased wife's sister	Mayow Wynell Mayow		r	
+17259	His Second Wife	Ernest Poole		+	
+12084	Revelations of a Wife	Adele Garrison		+l	
+74294	Once a first wife	Norman Arkawy		!x	
+5579	The Burgomaster's Wife — Volume 02	Georg Ebers		h	
+35913	The Child Wife	Mayne Reid		l	
+58553	An Astronomer's Wife: The Biography of Angeline Hall	Angelo Hall		b	
+36928	Memoir of Mary L. Ware, Wife of Henry Ware, Jr.	Edward B. Hall		bhr	
+64621	Josiah Allen's Wife as a P. A. and P. I.: Samantha at the Centennial.	Marietta Holley		u	19
+69261	A vagrant wife	Florence Warden		l	
+28814	Letters to his wife Mary Borrow	George Borrow		+bt	
+5578	The Burgomaster's Wife — Volume 01	Georg Ebers		h	
+64001	J. Comyns Carr: Stray Memories, by His Wife	Alice Vansittart Strettel Carr		bj	
+78994	The perfect wife	Phyllis Bottome		!	
+35294	A Wife's Duty: A Tale	Amelia Opie		l	
+64125	Joe Leslie's Wife; or, a Skeleton in the Closet	Alexander Robertson		+e	
+62084	The Deceased Wife's Sister, and My Beautiful Neighbour, v. 3	William Clark Russell		+l	
+77295	Brandon Coyle's wife: a sequel to "A skeleton in the closet"	Emma Dorothy Eliza Nevitte Southworth			3
+78365	Only a girl-wife	Ruth Lamb			4
+62059	The Irish Peasant; Or, The History of Peter Lacy and His Wife Susan	Religious Tract Society		+r	
+58556	The Lament of the Mormon Wife: A Poem	Marietta Holley		+o	
+35587	The Headless Horseman: A Strange Tale of Texas	Mayne Reid		aw	
+65278	A Tract on Monetary Reform	John Maynard Keynes		i	
+46037	A Revision of the Treaty	John Maynard Keynes		hi	
+75392	The wonders of radium	Maynard Shipley		hs	
+21241	The Rifle Rangers	Mayne Reid		+ah	
+23193	The White Chief: A Legend of Northern Mexico	Mayne Reid		+ah	
+16016	Going to Maynooth	William Carleton			
+27911	The Giraffe Hunters	Mayne Reid		a	
+25164	The Flag of Distress: A Story of the South Sea	Mayne Reid		+a	
+21239	The Cliff Climbers	Mayne Reid		a	
+23648	Gaspar the Gaucho: A Story of the Gran Chaco	Mayne Reid		a	
+25665	Popular Adventure Tales	Mayne Reid		ac	6
+21236	The Boy Hunters	Mayne Reid		ac	
+23576	Quadrupeds, What They Are and Where Found: A Book of Zoology for Boys	Mayne Reid		cns	
+24268	The desert home: or, The adventures of a lost family in the wilderness	Mayne Reid		a	
+27981	The Plant Hunters: Adventures Among the Himalaya Mountains	Mayne Reid		a	
+25203	The Land of Fire: A Tale of Adventure	Mayne Reid		a	
+23144	The War Trail: The Hunt of the Wild Horse	Mayne Reid		ah	
+27993	Bruin: The Grand Bear Hunt	Mayne Reid		a	
+23499	The Hunters' Feast: Conversations Around the Camp Fire	Mayne Reid		a	
+21238	The Castaways	Mayne Reid		a	
+25091	Reflections on Dr. Swift's Letter to Harley (1712) and The British Academy (1712)	Mr. Oldmixon and Arthur Maynwaring			
+21240	The Lone Ranche	Mayne Reid		ah	
+25666	The Boy Tar	Mayne Reid		a	
+35784	Gwen Wynn: A Romance of the Wye	Mayne Reid		l	
+46066	Manual of Taxidermy	C. J. Maynard		n	
+21247	Browning's Heroines	Ethel Colburn Mayne		o	
+35295	The Maroon	Mayne Reid		ah	
+35620	Osceola the Seminole; or, The Red Fawn of the Flower Land	Mayne Reid		ah	
+23140	The Death Shot: A Story Retold	Mayne Reid		+al	
+27913	The Quadroon: Adventures in the Far West	Mayne Reid		a	
+55079	Poems	Theodore Maynard		o	
+72640	The pearl of patience: Or, Maurice, and Kitty Maynard	Madeline Leslie		+c	
+23129	The Young Voyageurs: Boy Hunters in the North	Mayne Reid		ac	
+23268	The Scalp Hunters	Mayne Reid		+a	
+70452	The man-eaters and other odd people: A popular description of singular races of man.	Mayne Reid		a	
+23853	Ran Away to Sea	Mayne Reid		a	
+31410	The Boy Slaves	Mayne Reid		a	
+21237	The Bush Boys: History and Adventures of a Cape Farmer and his Family	Mayne Reid		ah	
+2172	That Mainwaring Affair	A. Maynard Barbour		e	
+24814	The Forest Exiles: The Perils of a Peruvian Family in the Wilds of the Amazon	Mayne Reid		a	
+34667	The Vee-Boers: A Tale of Adventure in Southern Africa	Mayne Reid		a	5
+76795	The origin and development of the atomic theory	Maynard Shipley		hs	
+35213	Afloat in the Forest; Or, A Voyage among the Tree-Tops	Mayne Reid		a	3
+73921	Domestic service	Lucy Maynard Salmon		h	
+27982	The Ocean Waifs: A Story of Adventure on Land and Sea	Mayne Reid		a	
+35702	The White Gauntlet	Mayne Reid		hl	
+34668	The Young Yagers: A Narrative of Hunting Adventures in Southern Africa	Mayne Reid		a	
+27980	Wood Rangers: The Trappers of Sonora	Mayne Reid		ah	
+10682	Les chasseurs de chevelures	Mayne Reid	fr	+a	
+28033	The Wild Huntress: Love in the Wilderness	Mayne Reid		al	
+35911	Odd people: Being a popular description of singular races of man	Mayne Reid			2
+75464	Principles of electricity	Maynard Shipley		s	
+63061	Sir Francis Drake: His Voyage, 1595	Thomas Maynarde		hz	
+69036	The island pirate, a tale of the Mississippi	Mayne Reid		+a	
+25127	The Tiger Hunter	Mayne Reid		ah	
+75150	X-ray, violet ray, and other rays: With their use in modern medicine	Maynard Shipley		hs	
+20176	The Drone	Rutherford Mayne		+!du	
+21892	At the Time Appointed	A. Maynard Barbour		a	
+29191	Le cheval sauvage	Mayne Reid	fr	a	
+63910	A Woman and the War	Frances Evelyn Maynard Greville Warwick		h	
+36604	The White Squaw	Mayne Reid		+a	
+33339	Les enfants des bois	Mayne Reid	fr	a	
+35443	Lost Lenore: The Adventures of a Rolling Stone	Mayne Reid		a	
+35649	The Lost Mountain: A Tale of Sonora	Mayne Reid		a	
+27996	The Free Lances: A Romance of the Mexican Valley	Mayne Reid		ahl	
+36603	The Yellow Chief	Mayne Reid			
+64287	Progress in the household	Lucy Maynard Salmon		hi	
+30028	The Award of Justice; Or, Told in the Rockies: A Pen Picture of the West	A. Maynard Barbour		a	
+31044	The Turn of the Road	Rutherford Mayne		+!dj	
+35195	The Fatal Cord, and The Falcon Rover	Mayne Reid		a	
+26894	A fond de cale	Mayne Reid	fr	a	
+35214	The Guerilla Chief, and Other Tales	Mayne Reid		ah	
+35648	Mayne Reid: A Memoir of his Life	Elizabeth Hyde Reid		b	
+23070	Clara Maynard; Or, The True and the False: A Tale of the Times	William Henry Giles Kingston			
+67230	Kapinapäällikön pojat: Seikkailuja Etelä-Afrikan rajaseuduilla	Mayne Reid	fi	a	
+77928	Hypnotism made plain	Maynard Shipley			
+35670	No Quarter!	Mayne Reid		h	
+15764	Kullankaivajat ja indiaanit: Kertomus Pohjois-Meksikosta	Mayne Reid	fi	ah	
+35197	The Bandolero; Or, A Marriage among the Mountains	Mayne Reid		hl	2
+35912	The Finger of Fate: A Romance	Mayne Reid		l	
+68379	Under Blanco's eye; or, Hal Maynard among the Cuban insurgents	Douglas Wells		+ah	
+61702	Mississipin metsästäjäpojat	Mayne Reid	fi	a	
+66481	Merille karannut: Seikkailuromaani Afrikan rannikolta	Mayne Reid	fi	a	
+78604	The intelligence of invertebrate animals	Maynard Shipley			
+63381	Saarroksissa Himalajalla: Saksalaisten veljesten seikkailuja	Mayne Reid	fi	!a	
+63612	Valkoinen hevonen	Mayne Reid	fi	a	
+64617	Valkoinen päällikkö: Kertomus Pohjois-Meksikosta	Mayne Reid	fi	ah	
+61256	Tiikerien pyydystäjä	Mayne Reid	fi	a	
+14056	The French Impressionists (1860-1900)	Camille Mauclair		hj	
+41234	Scrambles Amongst the Alps in the Years 1860-69	Edward Whymper		aht	14
+24972	Reminiscences of Forts Sumter and Moultrie in 1860-'61	Abner Doubleday		hz	
+61240	History of Botany (1530-1860)	Julius Sachs		hs	
+76006	Frosten: Skildring från 1860-talets Västerbotten	Astrid Väring	sv	+!h	
+30455	Essays in English Literature, 1780-1860	George Saintsbury			
+47943	The Curiosities of Dudley and the Black Country, From 1800 to 1860	C. F. G. Clark		h	3
+75853	Memories of an Old Etonian, 1860-1912	G. Greville Moore		bh	
+76598	Ricordi di gioventù: Cose vedute o sapute - 1847-1860	Giovanni Visconti Venosta	it	bh	
+10807	The Constitutional History of England from 1760 to 1860	Charles Duke Yonge		h	
+32172	Children's Stories in American Literature, 1660-1860	Henrietta Christian Wright		ch	
+19995	The Atlantic Monthly, Volume 05, No. 28, February, 1860			jmq	
+52007	Discoveries and Inventions: A lecture by Abraham Lincoln delivered in 1860	Abraham Lincoln		h	
+11604	The Atlantic Monthly, Volume 06, No. 33, July, 1860			js	
+49101	A Middy's Recollections, 1853-1860	Victor Alexander Montagu		bhz	
+75139	Garibaldi, Vol. 2 (of 2): (1860-1882)	Giuseppe Guerzoni	it	bhz	6
+68317	The Cornhill Magazine (Vol. I, No. 4, April 1860)			o	
+11465	The Atlantic Monthly, Volume 06, No. 38, December, 1860			hz	
+11061	The Atlantic Monthly, Volume 06, No. 34, August, 1860				
+11173	The Atlantic Monthly, Volume 05, No. 27, January, 1860			j	
+9389	The Atlantic Monthly, Volume 05, No. 29, March, 1860				
+68316	The Cornhill Magazine (Vol. I, No. 3, March 1860)			hj	
+9486	The Atlantic Monthly, Volume 05, No. 32, June, 1860			hi	
+66075	The Cornhill Magazine, Vol. I, January 1860				2
+11087	The Atlantic Monthly, Volume 06, No. 35, September, 1860			jno	
+11103	The Atlantic Monthly, Volume 06, No. 37, November, 1860				
+9396	The Atlantic Monthly, Volume 05, No. 30, April, 1860			o	
+10854	The Atlantic Monthly, Volume 06, No. 36, October, 1860			t	
+70507	The Cornhill Magazine (Vol. I, No. 5, May 1860)				
+65663	List of post offices in Canada, with the names of the postmasters ... 1860	Canada. Post Office Department		h	
+73537	The American historical novel (on American themes) before 1860: the early novels of James Fenimore Cooper…	Ernest Erwin Leisy		!h	
+9472	The Atlantic Monthly, Volume 05, No. 31, May, 1860			pq	
+70508	The Cornhill Magazine (Vol. I, No. 6, June 1860)			eh	
+68175	The Cornhill Magazine, February, 1860 (Vol. I, No. 2)			oy	
+62271	A Boy's Experience in the Civil War, 1860-1865	Thomas Hughes		bhz	
+72469	The journal of prison discipline and philanthropy (Vol. XV, No. I, January 1860)	Philadelphia Society for Alleviating the Miseries of Public Prisons			
+74811	Matkamuistelmia Egyptistä, Siinailta ja Palestiinasta 1859-1860	G. E. Beskow	fi	t	
+72436	Nälkävuodet 1860-luvulla	A. Meurman	fi	h	
+17284	Rome in 1860	Edward Dicey		h	
+78462	History of the recent discoveries at Cyrene: made during an expedition to the Cyrenaica in 1860-61, under the…	R. Murdoch Smith and Edwin A. Porcher			21
+60180	Education of the Negroes Since 1860	J. L. M. Curry		h	
+72622	Narrative of the Portuguese embassy to Abyssinia during the years 1520-1527	Francisco Alvares		ht	
+22141	Joy in Service; Forgetting, and Pressing Onward; Until the Day Dawn	George Tybout Purves		r	
+77450	Upward and onward: or, The history of Rob. Merritt	Lucy Ellen Guernsey			
+54832	Geschichte des Zeitalters der Entdeckungen	Sophus Ruge	de	h	25
+47070	Unter den Wilden: Entdeckungen und Abenteuer	Adolf Heilborn	de	at	3
+16280	Beiträge zur Entdeckung und Erforschung Africa's.	Gerhard Rohlfs	de	ht	
+56991	Mene tekel! Eine Entdeckungsreise nach Europa	Arnold von der Passer	de	x	
+31321	Martin Behaim aus Nürnberg. Der geistige Entdecker Amerika's	Alexander Ziegler	de	bh	
+1389	Gobseck	Honoré de Balzac			
+51672	Copyright Renewals 1978	Library of Congress. Copyright Office			
+78638	Motion pictures and filmstrips, 1978: Catalog of copyright entries, fourth series, volume 1, part 4	Library of Congress. Copyright Office			
+47020	Tähdistälukija	Walter Scott	fi	h	
+74072	Ihmisten tähden: 3-näytöksinen näytelmä	Martti Wuori	fi	d	
+14775	Elämän hawainnoita 03: Suku=ylpeys; Tahdon woima	Pietari Päivärinta	fi	h	
+71394	Minä tahdon kostaa	Emmuska Orczy Orczy	fi	h	
+62814	Tähdenlento: Virolaisen runoilijattaren Koidulan elämä	Aino Kallas	fi	bh	
+74722	Ankarat tähdet: Romaani	Vilho Helanen	fi		
+75911	Moeder en kind: Zwangerschap bevalling en verzorging van zuigelingen	C. N. van de Poll	nl		2
+24212	Im Saal: Novelle	Theodor Storm	de		
+56882	Susien saaliina	Jack London	fi	a	
+67219	De stille kracht	Louis Couperus	nl		
+31854	Λόγοι Φιλιππικοί Θεοδώρου : Δεληγιάννη Απαγγελθέντες εντός και εκτός του Συνδερίου Εμμέτρως δε Διασκευασθέντες	Georgios Souris	el	hu	
+74311	Jälleennäkeminen: Novelleja	Juho Hoikkanen	fi	y	
+74278	Tuonen ahventa onkimassa	Juho Hoikkanen	fi		
+74114	Viinamäen Eenokki: Kertomus	Juho Hoikkanen	fi		
+74561	Sokkosilla	Juho Hoikkanen	fi		
+74273	Jylhänmäkeläiset	Juho Hoikkanen	fi		
+73989	Suuria pyrkimyksiä	Juho Hoikkanen	fi		
+73871	Lohilahden opettaja: Romaani	Juho Hoikkanen	fi		
+33641	Marathon	Gerardus Henri Betz	nl	h	
+57534	Kynällä ja kiväärillä: "Sissin" itsenäisyys- ja vapaustaistelumme ajalta	Eino Railo	fi	h	

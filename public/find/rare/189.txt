@@ -1,19 +1,19 @@
 lets-read/b43ab124-2579-4370-939b-d31688eacc4d	What's In the Pot?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/b43ab124-2579-4370-939b-d31688eacc4d/Whats-In-the-Pot__PORTRAIT_V12024.04.03T185249+0000.pdf	https://letsread-images.hamropatro.com/KGybOfq9zGzcRS1dsblI5QhnQ2k=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/0450ade0-ef09-4e2c-96a8-a07b8baf6139.png
-25969	Chimney-Pot Papers	Charles S. Brooks		
-23893	The Melting-Pot	Israel Zangwill		d
-54686	Piping hot! (Pot-bouille): a realistic novel	Émile Zola		+
-8907	Pot-Bouille	Émile Zola	fr	+
-42531	The Honey-Pot	Countess Barcynska		+!
-25553	My Flower-pot			cor
-16468	The Pot of Gold, and Other Stories	Mary Eleanor Wilkins Freeman		cfvy
-31229	Pot-Boilers	Clive Bell		!j
-33656	The Ranch Girls' Pot of Gold	Margaret Vandercook		!ac
-5806	The Pot Boiler: A Comedy in Four Acts	Upton Sinclair		+!du
-66764	Nick Carter Stories No. 140, May 15, 1915: The Melting-Pot	Nicholas Carter and C. C. Waddell		+e
-6309	Ma Cousine Pot-Au-Feu	Léon de Tinseau	fr	
-70265	The pot of basil	Bernard Capes		hl
-70753	Le pot au noir	Louis Chadourne	fr	+
-77263	The history of a pot of varnish			
+25969	Chimney-Pot Papers	Charles S. Brooks			
+23893	The Melting-Pot	Israel Zangwill		d	
+54686	Piping hot! (Pot-bouille): a realistic novel	Émile Zola		+	4
+8907	Pot-Bouille	Émile Zola	fr	+	
+42531	The Honey-Pot	Countess Barcynska		+!	
+25553	My Flower-pot			cor	
+16468	The Pot of Gold, and Other Stories	Mary Eleanor Wilkins Freeman		cfvy	3
+31229	Pot-Boilers	Clive Bell		!j	
+33656	The Ranch Girls' Pot of Gold	Margaret Vandercook		!ac	
+5806	The Pot Boiler: A Comedy in Four Acts	Upton Sinclair		+!du	
+66764	Nick Carter Stories No. 140, May 15, 1915: The Melting-Pot	Nicholas Carter and C. C. Waddell		+e	
+6309	Ma Cousine Pot-Au-Feu	Léon de Tinseau	fr		
+70265	The pot of basil	Bernard Capes		hl	
+70753	Le pot au noir	Louis Chadourne	fr	+	
+77263	The history of a pot of varnish				3
 lets-read/4a356260-976d-4b5c-a454-5d18c5874d83	Smart Sona Helps Her Mother	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4a356260-976d-4b5c-a454-5d18c5874d83/Smart-Sona-Helps-Her-Mother_eng_PORTRAIT_V12024.05.11T072046+0000.pdf	https://letsread-images.hamropatro.com/_xXf3lfqHL-7o4fXJbKPpiHFaaE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6de1d10f-eef3-44d8-bbdf-e86c11cc0b6d.jpeg
 lets-read/225460bc-50c0-4238-9e70-6d4426967449	The Adventures of Mboza and her Rooster	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/225460bc-50c0-4238-9e70-6d4426967449/The-Adventures-of-Mboza-and-her-Rooster_eng_PORTRAIT_V12024.04.02T183002+0000.pdf	https://letsread-images.hamropatro.com/0xGIeKZTD6Ipqg8Dl4N1Mr5G8eY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/28f64270-88a9-4387-9732-f76dd4fda8c0.jpg
 lets-read/6da9ea41-fc84-4e92-b592-e810453aa93d	The Day My Cat Lost Her Mind	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6da9ea41-fc84-4e92-b592-e810453aa93d/The-Day-My-Cat-Lost-Her-Mind_eng_PORTRAIT_V12024.04.03T161934+0000.pdf	https://letsread-images.hamropatro.com/HfCSDrb5cSEoARpDvydRVanzalc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/bb14e0d5-abf7-4170-96db-aa6f4178d1b0.jpg
@@ -23,621 +23,621 @@ lets-read/817fcf06-144b-4a87-a825-b4cc4a95e036	Tara Finds Her Stars	Let’s Read
 lets-read/0b803965-3564-4d07-9dfe-5af5bdc58670	Tara Finds Her Stars	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0b803965-3564-4d07-9dfe-5af5bdc58670/Tara-Finds-Her-Stars_eng_PORTRAIT_V12024.04.03T180305+0000.pdf	https://letsread-images.hamropatro.com/ASpGoa-DPC8JzG9wBIM3_qAK0KU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/82f8d36a-2531-4a01-af60-998929032f84.jpg
 lets-read/d9c7ff37-77af-42aa-93f0-c11e005ec92d	Dolly and Her Little Red Umbrella	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/d9c7ff37-77af-42aa-93f0-c11e005ec92d/Dolly-and-Her-Little-Red-Umbrella_eng_PORTRAIT_V12024.04.03T173640+0000.pdf	https://letsread-images.hamropatro.com/WG46PVW2T08FyqIllixvjYkZYOc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2a995ed1-4583-46b9-a6f2-7c72d06673d3.png
 lets-read/ffd1e501-9b5a-4654-bf68-02f0fffd0497	How Hen Got Her Cluck	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/ffd1e501-9b5a-4654-bf68-02f0fffd0497/How-Hen-Got-Her-Cluck_eng_PORTRAIT_V12024.04.03T173605+0000.pdf	https://letsread-images.hamropatro.com/ZcO2HcznBRdxyrzJ0qof7TpeAuc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/7dd3b7b8-470e-4ff1-9bd7-929a6757d31f.png
-27201	Woman on Her Own, False Gods and The Red Robe	Eugène Brieux		+d
-25701	Royal Edinburgh: Her Saints, Kings, Prophets and Poets	Mrs. Oliphant		bh
-43044	George Eliot's Life, as Related in Her Letters and Journals. Vol. 2 (of 3)	George Eliot		b
-43045	George Eliot's Life, as Related in Her Letters and Journals. Vol. 3 (of 3)	George Eliot		bt
-50206	The Mystical Element of Religion, as studied in Saint Catherine of Genoa and her friends, Volume 2 (of 2)	Friedrich Hügel		bpr
-19500	Can You Forgive Her?	Anthony Trollope		+l
-27454	In Her Own Right	John Reed Scott		+l
-41687	How France Built Her Cathedrals: A Study in the Twelfth and Thirteenth Centuries	Elizabeth Boyle O'Reilly		hjw
-4107	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Complete	Azel Ames		h
-19011	Charlotte Brontë and Her Circle	Clement King Shorter		b
-70591	Elizabeth Montagu, the queen of the bluestockings, Volume 1 (of 2): Her correspondence from 1720 to 1761	Mrs. Montagu		+bh
-138	George Sand: Some Aspects of Her Life and Writings	René Doumic		b
-9999	Harriet, the Moses of Her People	Sarah H. Bradford		bh
-49732	Florence Nightingale to Her Nurses	Florence Nightingale		
-54569	Jane Austen and Her Country-house Comedy	W. H. Helm		
-13545	Mary at the farm, and book of recipes compiled during her visit among the "Pennsylvania Germans"	Edith M. Thomas		k
-52622	Jane Austen and Her Times	G. E. Mitton		bh
-22274	Julia And Her Romeo: A Chronicle Of Castle Barfield	David Christie Murray		l
-20804	Lucretia Borgia According to Original Documents and Correspondence of Her Day	Ferdinand Gregorovius		bh
-42386	Sixty Years a Queen: The Story of Her Majesty's Reign	Herbert Maxwell		h
-20837	Peggy in Her Blue Frock	Eliza Orne White		+c
-2511	The History of Henry Esmond, Esq., a Colonel in the Service of Her Majesty Queen Anne	William Makepeace Thackeray		h
-450	Susan Lenox: Her Fall and Rise	David Graham Phillips		+
-1327	Elizabeth and Her German Garden	Elizabeth Von Arnim		
-56003	Old Virginia and Her Neighbours, Vol. 1 (of 2)	John Fiske		h
-27804	The Boarding School: Familiar conversations between a governess and her pupils.			c
-70809	Jane Austen and her works	Sarah Tytler		b
-48337	Her Lord and Master	Martha Morton		
-55628	Dealings with the Inquisition; Or, Papal Rome, Her Priests, and Her Jesuits	Giacinto Achilli		bh
-52125	Nell and Her Grandfather, Told from Charles Dickens's "The Old Curiosity Shop"	Charles Dickens		+
-20817	The Mother and Her Child	William S. Sadler and Lena K. Sadler		!
-65090	Report to Her Majesty's Principal Secretary of State For the Home Department, from the Poor Law Commissioners…	Edwin Chadwick		h
-25658	Daisy Ashford: Her Book	Daisy Ashford and Angela Ashford		!uy
-75138	The girlhood of Queen Victoria, vol. 1 (of 2): A selection from Her Majesty's diaries between the years 1832…	Queen of Great Britain Victoria		bh
-70914	Caroline the Illustrious, vol. 2 (of 2): Queen-Consort of George II. and sometime Queen-Regent; a study of her…	W. H. Wilkins		bh
-38236	Shireen and her Friends: Pages from the Life of a Persian Cat	Gordon Stables		+
-10590	Lady Mary Wortley Montague, Her Life and Letters (1689-1762)	Lewis Melville and Mary Wortley Montagu		bh
-41605	Abigail Adams and Her Times	Laura Elizabeth Howe Richards		bh
-23404	A Little Girl to her Flowers in Verse			co
-76394	The love of an uncrowned queen: Sophie Dorothea, consort of George I, and her correspondence with Philip…	W. H. Wilkins		bh
-43325	Her Benny: A Story of Street Life	Silas K. Hocking		+c
-47521	Life and Times of Her Majesty Caroline Matilda, Vol. 1 (of 3)	Lascelles Wraxall		bh
-70644	Caroline the Illustrious, vol. 1 (of 2): Queen-Consort of George II. and sometime Queen-Regent; a study of her…	W. H. Wilkins		bh
-11680	George Eliot; a Critical Study of Her Life, Writings and Philosophy	George Willis Cooke		b
-40586	Billie Bradley and Her Classmates; Or, The Secret of the Locked Tower	Janet D. Wheeler		+ac
-53009	Patience Sparhawk and Her Times: A Novel	Gertrude Franklin Horn Atherton		+
-49583	Life and Times of Her Majesty Caroline Matilda, Vol. 2 (of 3)	Lascelles Wraxall		bh
-56033	Old Virginia and Her Neighbours, Vol. 2 (of 2)	John Fiske		h
-12020	A Woman of the World: Her Counsel to Other People's Sons and Daughters	Ella Wheeler Wilcox		
-61159	Life of Octavia Hill as Told in Her Letters	Octavia Hill		b
-43571	The Mother of Washington and Her Times	Sara Agnes Rice Pryor		bh
-22778	The Remarkable Adventures of an Old Woman and Her Pig			cou
-60135	Mexico and Her People of To-day	Nevin O. Winter		h
-3693	Louisa of Prussia and Her Times: A Historical Novel	L. Mühlbach		h
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht
-48357	Elsie and Her Loved Ones	Martha Finley		ac
-50427	The Nine Days' Queen, Lady Jane Grey, and Her Times	Richard Davey		bh
-2778	Jewel: A Chapter in Her Life	Clara Louise Burnham		+
-2553	Jeanne D'Arc: Her Life And Death	Mrs. Oliphant		bh
-50205	The Mystical Element of Religion, as studied in Saint Catherine of Genoa and her friends, Volume 1 (of 2)	Friedrich Hügel		bhqr
-51057	Lady Jane Grey and Her Times	Ida A. Taylor		h
-65787	Bess of Hardwick and Her Circle	Maud Stepney Rawson		bh
-59270	Armenia and Her People; or, The Story of Armenia by an Armenian	George H. Filian		h
-46762	Bessie and Her Friends	Joanna H. Mathews		+c
-49616	Lady Hollyhock and Her Friends: A Book of Nature Dolls and Others	Margaret Coulson Walker		cn
-35749	The Adventures of Fleet Foot and Her Fawns	Allen Chaffee		+!cn
-77854	Chronicles of a pioneer school from 1792 to 1833: being the history of Miss Sarah Pierce and her Litchfield…			
-45963	Mildred at Home: With Something About Her Relatives and Friends.	Martha Finley		
-904	Her Father's Daughter	Gene Stratton-Porter		
-46363	Her Dark Inheritance	E. Burke Collins		+w
-3544	How He Lied to Her Husband	Bernard Shaw		+du
-55765	The Faery Queen and Her Knights: Stories Retold from Edmund Spenser	Alfred John Church and Edmund Spenser		+acfv
-21275	The Goat and Her Kid	Harriet Myrtle		+c
-40354	Confessions of a Young Lady: Her Doings and Misdoings	Richard Marsh		+u
-6402	The romance of Isabel Lady Burton: The story of her life. Volume II	Isabel Burton and W. H. Wilkins		bht
-46292	Selina: Her Hopeful Efforts and Her Livelier Failures	George Madden Martin		+
-41854	Polly the Pagan: Her Lost Love Letters	Isabel Anderson		alu
-63748	Mary Boyle, her book	Mary Louisa Boyle		b
-41000	Her Majesty's Minister	William Le Queux		el
-33285	Her Royal Highness Woman	Max O'Rell		u
-45551	Aunt Affable's Story of Old Mother Bantry and Her Cat			+cou
-3464	Tish: The chronicle of her escapades and excursions	Mary Roberts Rinehart		+!au
-67640	The Tuberculosis Nurse: Her Function and Her Qualifications	Ellen N. La Motte		!
-70592	Elizabeth Montagu, the queen of the bluestockings, Volume 2 (of 2): Her correspondence from 1720 to 1761	Mrs. Montagu		+bh
-52214	Bessie on Her Travels	Joanna H. Mathews		+ac
-54147	Dorothy Dale and Her Chums	Margaret Penrose		+ac
-6595	Advice to a Mother on the Management of Her Children	Pye Henry Chavasse		
-38114	Islam, Her Moral And Spiritual Value: A Rational And Pyschological Study	Arthur Glyn Leonard		pqr
-45276	Dame Trot and Her Cat			co
-45174	Dorothy Dixon Wins Her Wings	Dorothy Wayne		+acl
-1275	Alexandria and Her Schools	Charles Kingsley		hq
-75448	Dorothy Dix—her book: Every-day help for every-day people	Dorothy Dix		
-53522	Ann and Her Mother	O. Douglas		
-25022	Narrative of the shipwreck of the brig Betsey, of Wiscasset, Maine, and murder of five of her crew, by…	Daniel Collins		abh
-41302	The Letters of Her Mother to Elizabeth	W. R. H. Trowbridge		u
-17117	An Elegy on the Glory of Her Sex, Mrs. Mary Blaize	Oliver Goldsmith		ou
-10980	Lady John Russell: A Memoir with Selections from Her Diaries and Correspondence			bh
-5792	The Stories Mother Nature Told Her Children	Jane Andrews		cny
-52787	Pussy Black-Face; Or, The Story of a Kitten and Her Friends	Marshall Saunders		+c
-55722	Woman and Her Wits: Epigrams on Woman, Love, and Beauty			
-6854	Anne Bradstreet and Her Time	Helen Campbell		bh
-71578	Bonnie Scotland and what we owe her	William Elliot Griffis		ht
-48129	The Red Cow and Her Friends	Peter McArthur		nu
-48227	The Land of Evangeline: The Authentic Story of Her Country and Her People	John Frederic Herbin and Henry Wadsworth Longfellow		h
-69974	Fashion parade: knit and crochet for him and her	American Thread Company		+
-13103	Great Britain and Her Queen	Anne E. Keeling		bh
-55298	Her Husband's Purse	Helen Reimensnyder Martin		
-37429	Polly and Her Friends Abroad	Lillian Elizabeth Roy		+ac
-29485	Faro Nell and Her Friends: Wolfville Stories	Alfred Henry Lewis		ay
-18037	The story of Ida Pfeiffer and her travels in many lands			abt
-55369	Life and Times of Her Majesty Caroline Matilda, Vol. 3 (of 3)	Lascelles Wraxall		bh
-45804	Elsie and Her Namesakes	Martha Finley		c
-53692	The Flying Girl and Her Chum	L. Frank Baum		+ac
-38627	Queen Victoria as I Knew Her	Theodore Martin		bh
-57472	Fanny Burney and Her Friends: Select Passages from Her Diary and Other Writings	Fanny Burney		b
-40214	The Swan and Her Crew	G. Christopher Davies		a
-21861	The Doll and Her Friends	Julia Charlotte Maitland		c
-3451	Marie Antoinette and Her Son	L. Mühlbach		h
-45872	Pretty Geraldine, the New York Salesgirl; or, Wedded to Her Choice	Alex. McVeigh Miller		l
-55212	Why Frau Frohmann Raised Her Prices, and Other Stories	Anthony Trollope		y
-31721	Elizabeth Gilbert and Her Work for the Blind	Frances Martin		bh
-48049	Ellen Terry and Her Sisters	T. Edgar Pemberton		bdh
-62786	Spain and Her Colonies, Compiled from the Best Authorities			h
-6910	Life of Her Most Gracious Majesty the Queen — Volume 1	Sarah Tytler		bh
-60535	Woman Triumphant: The story of her struggles for freedom, education and political rights.	Rudolf Cronau		h
-53788	Elizabeth, Her Folks	Ethel M. Kelley		+c
-69201	Spiritual vampirism: The history of Etherial Softdown, and her friends of the "New Light"	Charles W. Webber		
-5165	Innocent : her fancy and his fact	Marie Corelli		+l
-17085	Juliana Horatia Ewing And Her Books	Horatia K. F. Gatty Eden		bc
-23478	Self-Denial; or, Alice Wood, and Her Missionary Society	American Sunday-School Union		cr
-41093	Her Royal Highness: A Romance of the Chancelleries of Europe	William Le Queux		hl
-12677	Personality Plus: Some Experiences of Emma McChesney and Her Son, Jock	Edna Ferber		+!
-34944	Brenda, Her School and Her Club	Helen Leah Reed		c
-42129	Her Majesty's Mails	William Lewins		h
-867	Mrs. Korner Sins Her Mercies	Jerome K. Jerome		+u
-51683	The Surprising and Singular Adventures of a Hen as Related by Herself to Her Family of Chickens			ac
-1908	Her Prairie Knight	B. M. Bower		+al
-37893	Oxford and Her Colleges: A View from the Radcliffe Library	Goldwin Smith		hj
-21488	Saved from the Sea; Or, The Loss of the Viper, and her Crew's Saharan Adventures	William Henry Giles Kingston		a
-6479	Lady Mary and Her Nurse; Or, A Peep into the Canadian Forest	Catharine Parr Strickland Traill		cn
-20699	Dotty Dimple at Her Grandmother's	Sophie May		+c
-55814	The Comic Adventures of Old Mother Hubbard, and Her Dog	Sarah Catherine Martin		cu
-7086	Life of Her Most Gracious Majesty the Queen — Volume 2	Sarah Tytler		bh
-15954	Mary Jane—Her Visit	Clara Ingram Judson		+!c
-61505	Sappho and her influence	David M. Robinson		!bho
-34825	She Buildeth Her House	Will Levington Comfort		+l
-59764	Brazil and Her People of To-day	Nevin O. Winter		ht
-67646	All for Love; or, Her Heart's Sacrifice	Alex. McVeigh Miller		l
-4101	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 1	Azel Ames		h
-776	Hermione and Her Little Group of Serious Thinkers	Don Marquis		+u
-72166	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 2 (of 3)	Hester Stanhope		bh
-17133	Mildred's Inheritance; Just Her Way; Ann's Own Way	Annie F. Johnston		cy
-4106	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 6	Azel Ames		h
-8392	Hin und Her: Ein Buch für die Kinder	Henry H. Fick	de	+c
-56510	Slicko, the Jumping Squirrel: Her Many Adventures	Richard Barnum		+ac
-13034	Mary Minds Her Business	George Weston		+!
-55678	Mrs. Radigan: Her Biography, with that of Miss Pearl Veal, and the Memoirs of J. Madison Mudison	Nelson Lloyd		
-30966	Miss Mouse and Her Boys	Mrs. Molesworth		+c
-6894	Chimes of Mission Bells; an historical sketch of California and her missions	Maria Antonia Field		!h
-4104	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 4	Azel Ames		h
-22755	The Adventures of the Little Woman, Her Dog and the Pedlar			co
-60438	Chile and Her People of To-day	Nevin O. Winter		ht
-67177	Woman; Her Position and Influence in Ancient Greece and Rome, and Among the Early Christians	James Donaldson		h
-33055	Her Season in Bath: A Story of Bygone Days	Emma Marshall		h
-37788	Judith Shakespeare: Her love affairs and other adventures	William Black		h
-56017	The black barque: a tale of the pirate slave-ship Gentle Hand on her last African cruise	T. Jenkins Hains		a
-72165	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 1 (of 3)	Hester Stanhope		bht
-36395	Ruth Fielding in the Red Cross; Or, Doing Her Best for Uncle Sam	Alice B. Emerson		+ch
-74317	Scotland under her early kings, Volume 1 (of 2): a history of the kingdom to the close of the thirteenth…	Eben William Robertson		h
-4105	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 5	Azel Ames		h
-76491	Mary Russell Mitford and her surroundings	Constance Hill		bh
-43137	The Girl and Her Fortune	L. T. Meade		+
-75056	Her kingdom: A story of the Westmoreland Fells	Amy Le Feuvre		+l
-5896	Her Weight in Gold	George Barr McCutcheon		+lu
-50934	Augusta Tabor: Her Side of the Scandal	Caroline Bancroft		!bh
-4103	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 3	Azel Ames		h
-35727	Her Infinite Variety	Brand Whitlock		+h
-71953	Ninon de l'Enclos and her century	Mary C. Rowsell		bh
-36401	The Turn of the Tide: The Story of How Margaret Solved Her Problem	Eleanor H. Porter		+
-54944	The Last Days of Mary Stuart, and the journal of Bourgoyne her physician	Samuel Cowan		bh
-55558	The Boarding School; Lessons of a Preceptress to Her Pupils	Hannah Webster Foster		
-71804	The romance of Isabel Lady Burton: The story of her life. Volume I	Isabel Burton and W. H. Wilkins		b
-6045	The Hollow of Her Hand	George Barr McCutcheon		+e
-59999	Argentina and Her People of To-day	Nevin O. Winter		ht
-23348	Old Mother Hubbard and Her Dog			cou
-56563	Her Sailor: A Love Story	Marshall Saunders		+l
-62842	In Fashions: for Him, for Her, in Knits, in Crochets	American Thread Company		+
-74331	The remains of the late Mrs. Richard Trench: being selections from her journals, letters, & other papers	Melesina Chenevix St. George Trench		b
-4102	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 2	Azel Ames		h
-18987	Susan Clegg and Her Neighbors' Affairs	Anne Warner		+u
-30837	A City Schoolgirl and Her Friends	May Baldwin		cl
-14897	"That Old-Time Child, Roberta": Her Home-Life on the Farm	Sophie Fox Sea		+c
-33086	The Duchess of Wrexe, Her Decline and Death; A Romantic Commentary	Hugh Walpole		
-6469	Queen Victoria, her girlhood and womanhood	Grace Greenwood		bh
-25458	Surprising Stories about the Mouse and Her Sons, and the Funny Pigs.			cy
-78579	The letters of Madame de Sévigné: To her daughter and friends	Marie de Rabutin-Chantal Sévigné		
-61654	Blackie, a Lost Cat: Her Many Adventures	Richard Barnum		+ac
-75179	Her Majesty the King: A romance of the harem	James Jeffrey Roche		lu
-59511	Sarah Bernhardt as I knew her: the memoirs of Madame Pierre Berton as told to Basil Woon	Pierre Berton		!bd
-24347	Emmy Lou: Her Book and Heart	George Madden Martin		+c
-75930	Her evil genius: or, Within love's call	Adelaide Stirling		+
-67277	Life of Her Majesty Queen Victoria	Millicent Garrett Fawcett		bh
-70315	The old lady shows her medals	J. M. Barrie		+d
-77715	The story of Mary Jones and her Bible	Mary E. Ropes		
-33853	Jessica Trent: Her Life on a Ranch	Evelyn Raymond		+ac
-57922	Julia France and Her Times: A Novel	Gertrude Franklin Horn Atherton		+h
-15111	Randy and Her Friends	Amy Brooks		c
-68908	Mother Bunny and her flowers	Laura Rountree Smith		cn
-25714	Mother Hubbard, Her Picture Book,	Walter Crane		c
-60820	Frances Mary Buss and her work for education	Annie E. Ridley		bh
-34227	Her Letter, His Answer & Her Last Letter	Bret Harte		o
-35462	Sharing Her Crime: A Novel	May Agnes Fleming		+e
-56407	A Sketch of the Life of Elizabeth T. Stone and of Her Persecutions	Elizabeth T. Stone		bhpr
-6599	The Letters of "Norah" on Her Tour Through Ireland	Norah		ht
-74007	Her own way	Eglanton Thorne		+
-38198	Frederica and her Guardians; Or, The Perils of Orphanhood	Margaret M. Robertson		+
-59985	Cuba and Her People of To-day	C. H. Forbes-Lindsay		h
-64444	My empress; twenty-three years of intimate life with the empress of all the Russias from her marriage to the…	Marfa Mouchanow		bh
-21296	Mother Carey's Chicken: Her Voyage to the Unknown Isle	George Manville Fenn		+a
-70131	How he won her	Emma Dorothy Eliza Nevitte Southworth		+h
-72257	Fifteen years of a dancer's life: With some account of her distinguished friends	Loie Fuller		b
-10048	Billie Bradley and Her Inheritance; Or, The Queer Homestead at Cherry Corners	Janet D. Wheeler		+ac
-73098	A gypsy against her will: or, Worth her weight in gold	Emma Leslie		+
-16198	Her own way: A play in four acts	Clyde Fitch		+d
-30909	The Church: Her Books and Her Sacraments	E. E. Holmes		r
-67912	Modern Woman: Her Intentions	Florence Farr		q
-33240	Mammy Tittleback and Her Family: A True Story of Seventeen Cats	Helen Hunt Jackson		+c
-38634	Montgomery, the Capital City of Alabama: Her Resources and Advantages	Montgomery Montgomery Real Estate Agents' Association		h
-8699	Woman and Her Saviour in Persia	Thomas Laurie		h
-71152	A lady and her husband	Amber Reeves Blanco White		!
-72164	A scrap of paper: The inner history of German diplomacy and her scheme of world-wide conquest	Emile Joseph Dillon		hz
-64888	In Trust: The Story of a Lady and Her Lover	Mrs. Oliphant		l
-25657	Deborah Dent and Her Donkey and Madam Fig's Gala			uy
-29945	Jan and Her Job	L. Allen Harker		+
-38383	Memoirs of Mrs. Rebecca Steward, Containing: A Full Sketch of Her Life	T. G. Steward		br
-62756	Margaret and Her Friends	Caroline Wells Healey Dall and Margaret Fuller		fqv
-72167	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 3 (of 3)	Hester Stanhope		bht
-75231	A girl and her ways	Amy Le Feuvre		+
-37289	Susan Clegg and Her Love Affairs	Anne Warner		
-59153	The Original Poems of Edward Edwin Foot, of Her Majesty's Customs, London	Edward Edwin Foot		o
-72957	The aristocrats: being the impressions of the Lady Helen Pole during her sojourn in the Great North Woods as…	Gertrude Franklin Horn Atherton		
-37445	The Lady and Her Horse	T. A. Jenkins		
-8890	Mary Jane: Her Book	Clara Ingram Judson		+!c
-58002	Bertha's Visit to Her Uncle in England; vol. 1 [of 3]	Mrs. Marcet		h
-15899	Susan Clegg and Her Friend Mrs. Lathrop	Anne Warner		+u
-35528	The Secret of the Sands; Or, The "Water Lily" and her Crew	Harry Collingwood		a
-69651	Where England sets her feet: a romance	Bernard Capes		hl
-16520	The Girl and Her Religion	Margaret Slattery		r
-59702	Excursions to Cairo, Jerusalem, Damascus, and Balbec From the United States Ship Delaware, During Her Recent…	George Jones		ht
-67928	The Cruise of the Royal Mail Steamer Dunottar Castle Round Scotland on Her Trial Trip	Walter Scott Dalgleish		t
-70446	Olivia: or, It was for her sake	Charles Garvice		+l
-12584	Phebe, Her Profession	Anna Chapin Ray		+
-75402	Her own people	B. M. Croker		+l
-9635	The End of Her Honeymoon	Marie Belloc Lowndes		e
-18682	A Declaration of the Causes, which mooved the chiefe Commanders of the Nauie of her most excellent Maiestie…	England and Wales. Sovereign		hz
-65012	Disappeared From Her Home: A Novel	Catherine Louisa Pirkis		e
-71668	Julia Cary and her kitten	M. E. Miller		+c
-74340	In love's hands: or, For her heart's sake	Bertha M. Clay		+l
-76043	Every woman her own flower gardener: A handy manual of flower gardening for ladies	S. O. Johnson		n
-76337	Maid Margaret of Galloway: The life story of her whom four centuries have called "the fair maid of Galloway"	S. R. Crockett		+hl
-28149	Her Ladyship's Elephant	David Dwight Wells		lu
-25453	How the Fairy Violet Lost and Won Her Wings	Marianne L. B. Ker		cfv
-60138	Edith and Her Ayah, and Other Stories	A. L. O. E.		cry
-20428	Bertha and Her Baptism	Nehemiah Adams		r
-58003	Bertha's Visit to Her Uncle in England; vol. 2 [of 3]	Mrs. Marcet		c
-59367	Guatemala and Her People of To-day	Nevin O. Winter		ht
-58660	Pussy and Her Language	Marvin R. Clark and Alphonse Leon Grimaldi		nu
-77243	Dorcas Dene, detective: Her adventures	George R. Sims		
-65032	Wind in Her Hair	Kris Neville		+!x
-63191	Winkie, the Wily Woodchuck: Her Many Adventures	Richard Barnum		+ac
-76440	The history of Tabby, a favourite cat: As related by herself to her kitten	E. Smyth		c
-56819	The Babes in the Basket; or, Daph and Her Charge	Sarah S. Baker		h
-77881	Old Mexico and her lost provinces: A journey in Mexico, southern California, and Arizona by way of Cuba	William Henry Bishop		
-32757	Tried for Her Life	Emma Dorothy Eliza Nevitte Southworth		+
-76696	Little Eyebright and her pund o' care	Agnes Giberne		r
-60005	Gambling; or, Fortuna, her temple and shrine.	James Harold Romain		q
-15883	The London-Bawd: With Her Character and Life			u
-69707	Princess Sukey: The story of a pigeon and her human friends	Marshall Saunders		+c
-35949	The Girl in Her Teens	Margaret Slattery		
-78452	Lectures on ancient ethnography and geography, volume 2 (of 2): comprising Greece and her colonies, Epirus…	Barthold Georg Niebuhr		
-17888	Comfort Pease and her Gold Ring	Mary Eleanor Wilkins Freeman		+cy
-64128	Her Serene Highness: A Novel	David Graham Phillips		+l
-69929	The cowboy and the lady and her pa: A story of a fish out of water	Irvin S. Cobb		+lu
-78828	Queen of the jesters, and her strange adventures in old Paris	Max Pemberton		
-32637	The Envoy, Her	H. B. Fyfe		!x
-70582	Her fairy prince	Gertrude Warden		
-78803	Jenny Lind the artist, 1820-1851: a memoir of Madame Jenny Lind Goldschmidt, her art-life and dramatic career…	Henry Scott Holland and W. S. Rockstro		
-76985	Sally in her fur coat	Eliza Orne White		c
-59354	Gloria: A Girl and Her Dad	Lilian Garis		+c
-35714	How She Felt in Her First Corset, and Other Poems	Matthew W. Alderson		+o
-58004	Bertha's Visit to Her Uncle in England; vol. 3 [of 3]	Mrs. Marcet		ch
-70865	History of Zionism, 1600-1918, Vol. 2 (of 2)	Nahum Sokolow		h
-27238	Woodworking Tools 1600-1900	Peter C. Welsh		h
-70864	History of Zionism, 1600-1918, Vol. 1 (of 2)	Nahum Sokolow		h
-61660	Early voyages and travels in the Levant: I.—The diary of Master Thomas Dallam, 1599-1600. II.—Extracts from…	John Covel and Thomas Dallam		bht
-48594	Touring in 1600: A Study in the Development of Travel as a Means of Education	E. S. Bates		ht
-4089	The American Nation: A History — Volume 1: European Background of American History, 1300-1600	Edward Potts Cheyney		h
-70165	Elizabeth Hooton: First Quaker woman preacher (1600-1672)	Emily Manners		bh
-47552	L'Illustration, No. 1600, 25 octobre 1873		fr	h
-4874	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1600-02	John Lothrop Motley		hz
-4873	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1600	John Lothrop Motley		hz
-20179	The Ship of Fools, Volume 1	Sebastian Brant		ou
-23203	Scenas Contemporaneas	Camilo Castelo Branco	pt	
-22471	The Fair Play Settlers of the West Branch Valley, 1769-1784	George D. Wolf		h
-9624	Directions for Cookery, in its Various Branches	Eliza Leslie		+k
-23034	Captain Canot; Or, Twenty Years of an African Slaver	Theodore Canot and Brantz Mayer		abh
-23346	O Arrependimento	Camilo Castelo Branco	pt	
-37368	The Right to Privacy	Samuel D. Warren and Louis Dembitz Brandeis		
-49420	Brandelli	Olindo Guerrini	it	
-27353	Indian Conjuring	L. H. Branson		
-23345	A Gratidão	Camilo Castelo Branco	pt	
-16807	Falling in Love; With Other Essays on More Exact Branches of Science	Grant Allen		s
-16425	Amor de Perdição: Memorias d'uma familia	Camilo Castelo Branco	pt	
-26988	Amor de Salvação	Camilo Castelo Branco	pt	
-47588	Friedrich Nietzsche	Georg Brandes		bq
-26025	Carlota Angela	Camilo Castelo Branco	pt	l
-40398	The Turn of the Balance	Brand Whitlock		
-27541	Agulha em Palheiro	Camilo Castelo Branco	pt	
-71928	The gunsmith's manual: A complete handbook for the American gunsmith, being a practical guide to all branches…	J. Parish Stelle and Wm. B. Harrison		h
-42515	The book of the ladies	Pierre de Bourdeille Brantôme		bh
-52072	Life of Joseph Brant—Thayendanegea (Vol. I.)	William L. Stone		bh
-20841	Os Pobres	Raul Brandão	pt	
-47950	Main Currents in Nineteenth Century Literature - 5. The Romantic School in France	Georg Brandes		h
-48042	Main Currents in Nineteenth Century Literature - 6. Young Germany	Georg Brandes		h
-47781	Main Currents in Nineteenth Century Literature - 2. The Romantic School in Germany	Georg Brandes		
-26913	O Assassino de Macario: Comedia em tres actos	Camilo Castelo Branco	pt	du
-50724	William Shakespeare: A Critical Study	Georg Brandes		
-10066	Gunman's Reckoning	Max Brand		+ae
-57517	Imported Americans	Broughton Brandenburg		!h
-8160	Recollections of My Childhood and Youth	Georg Brandes		b
-57819	Other People's Money, and How the Bankers Use It	Louis Dembitz Brandeis		hi
-8771	Jurgen: A Comedy of Justice	James Branch Cabell		!fvx
-288	The Certain Hour (Dizain des Poëtes)	James Branch Cabell		!
-49999	Eminent Authors of the Nineteenth Century: Literary Portraits	Georg Brandes		b
-53353	Life of Joseph Brant—Thayendanegea (Vol. II)	William L. Stone		bhz
-37887	Mexico, Aztec, Spanish and Republican, Vol. 1 of 2	Brantz Mayer		h
-16035	The Food of the Gods	Brandon Head		hk
-36669	Knitting, Crochet, and Netting, with Twelve Illustrations	Eléonore Riego de la Branchardière		+
-39220	Vies des dames galantes	Pierre de Bourdeille Brantôme	fr	
-44052	Profitable Stock Exchange Investments	Henry Voorce Brandenburg & Co.		i
-47892	Main Currents in Nineteenth Century Literature - 4. Naturalism in England	Georg Brandes		
-49538	Mexico, Aztec, Spanish and Republican, Vol. 2 of 2	Brantz Mayer		h
-22820	The crooked house	Brandon Fleming		+e
-47794	Main Currents in Nineteenth Century Literature - 3. The Reaction in France	Georg Brandes		h
-25835	The Branding Iron	Katharine Newlin Burt		+!
-11639	Figures of Earth: A Comedy of Appearances	James Branch Cabell		!ax
-1897	The Seventh Man	Max Brand		+a
-40621	Little Tony of Italy	Madeline Brandeis		+c
-38918	Vignettes of Manhattan; Outlines in Local Color	Brander Matthews		y
-20194	The Petticoat Commando: Boer Women in Secret Service	Johanna Brandt		!hz
-47675	Main Currents in Nineteenth Century Literature - 1. The Emigrant Literature	Georg Brandes		h
-40608	Mitz and Fritz of Germany	Madeline Brandeis		+ac
-16356	Brannon's Picture of The Isle of Wight	George Brannon		t
-10882	The Eagle's Shadow	James Branch Cabell		!l
-27436	Brand Blotters	William MacLeod Raine		+a
-12281	Cattle Brands: A Collection of Western Camp-Fire Stories	Andy Adams		ay
-49505	The romance of the microscope: an interesting description of its uses in all branches of science, industry…	C. A. Ealand		hs
-569	The Complete Works of Brann, the Iconoclast — Volume 12	William Cowper Brann		bh
-31581	The Scarlet Lake Mystery: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!aex
-9903	Way of the Lawless	Max Brand		+a
-46463	Brani inediti dei Promessi Sposi, vol. 2	Alessandro Manzoni	it	
-37844	The Brontë Family, with special reference to Patrick Branwell Brontë. Vol. 2 of 2	Francis A. Leyland		bh
-40277	The Little Indian Weaver	Madeline Brandeis		+c
-56894	Nancy Brandon's Mystery	Lilian Garis		+c
-37843	The Brontë Family, with special reference to Patrick Branwell Brontë. Vol. 1 of 2	Francis A. Leyland		bh
-41015	Shaun O'Day of Ireland	Madeline Brandeis		+acfv
-28457	Golden Stars in Tatting and Crochet	Eléonore Riego de la Branchardière		
-21891	The Brand of Silence: A Detective Story	Johnston McCulley		+!e
-30733	The Fate of Felix Brand	Florence Finch Kelly		
-67026	Lives of Fair and Gallant Ladies. Vol 2.	Pierre de Bourdeille Brantôme		h
-30401	The Flying Stingaree: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-567	The Complete Works of Brann, the Iconoclast — Volume 01	William Cowper Brann		
-28813	The Electronic Mind Reader: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!aex
-32059	The Pirates of Shan: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-568	The Complete Works of Brann, the Iconoclast — Volume 10	William Cowper Brann		i
-45497	Nancy Brandon	Lilian Garis		+c
-11752	Chivalry: Dizain des Reines	James Branch Cabell		!h
-17927	A Queda d'um Anjo: Romance	Camilo Castelo Branco	pt	
-47311	Wanderungen durch die Mark Brandenburg, Dritter Teil	Theodor Fontane	de	ht
-39434	Vistas of New York	Brander Matthews		y
-49603	Moderne Geister: Literarische Bildnisse aus dem neunzehnten Jahrhundert	Georg Brandes	de	
-10886	The Untamed	Max Brand		+a
-45728	The Happy Average	Brand Whitlock		l
-31589	The Blue Ghost Mystery: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acex
-11195	Alcatraz	Max Brand		a
-76300	Lion yarn book: Describing latest creations in worsted work	Lion Brand Yarn		+
-33568	History of the War Between Mexico and the United States, with a Preliminary View of its Origin, Volume 1	Brantz Mayer		hz
-28849	Smugglers' Reef: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-48310	Stephen H. Branch's Alligator, Vol. 1 no. 01, April 24, 1858			atu
-62902	The 13th District: A Story of a Candidate	Brand Whitlock		
-40592	The Little Spanish Dancer	Madeline Brandeis		+c
-22463	Chivalry	James Branch Cabell		!h
-53729	In Partnership: Studies in story-telling	Brander Matthews and H. C. Bunner		+y
-69779	Something about Eve: A comedy of fig-leaves	James Branch Cabell		!ux
-16746	Inquiries and Opinions	Brander Matthews		
-40856	Little Philippe of Belgium	Madeline Brandeis		+c
-11880	Ronicky Doone	Max Brand		+a
-47587	Anatole France	Georg Brandes		b
-62624	O Bem e o Mal: Romance	Camilo Castelo Branco	pt	
-76893	Artistic embroidery: containing practical instructions in the ornamental branches of needlework	Ella Rodman Church		j
-32089	Memoir of Jared Sparks, LL.D.	Brantz Mayer		bh
-61222	The Crochet Book, Fourth Series	Eléonore Riego de la Branchardière		
-47817	The Brand: A Tale of the Flathead Reservation	Therese Broderick		!a
-33618	The Branding Needle; or, The Monastery of Charolles	Eugène Sue		h
-48932	Stephen H. Branch's Alligator, Vol. 1 no. 04, May 15, 1858			hu
-67043	The High Place: A Comedy of Disenchantment	James Branch Cabell		!x
-51042	The Nakimu Caves, Glacier Dominion Park, B. C.	Canada. National Parks Branch		nst
-63364	Dramatische Werken: De comedie der liefde; Brand; Peer Gynt	Henrik Ibsen	nl	+d
-17134	Taboo	James Branch Cabell		!fuv
-12436	The Night Horseman	Max Brand		+a
-16174	The Gun-Brand	James B. Hendryx		+!a
-9488	The Line of Love; Dizain des Mariages	James Branch Cabell		!l
-39618	Humus	Raul Brandão	pt	
-35762	Memórias	Raul Brandão	pt	b
-45618	Deadwood Dick Jr. Branded; or, Red Rover at Powder Pocket.	Edward L. Wheeler		+a
-48931	Stephen H. Branch's Alligator, Vol. 1 no. 03, May 8, 1858			u
-30176	O Carrasco de Victor Hugo José Alves	Camilo Castelo Branco	pt	h
-25923	Brandon of the Engineers	Harold Bindloss		+ah
-27364	A Filha do Arcediago	Camilo Castelo Branco	pt	
-49051	Stephen H. Branch's Alligator, Vol. 1 no. 07, June 5, 1858			u
-26103	Annos de Prosa; A Gratido; O Arrependimento	Camilo Castelo Branco	pt	
-55015	Stephen H. Branch's Alligator, Vol. 1 no. 23, September 25, 1858			h
-40664	The Wee Scotch Piper	Madeline Brandeis		+c
-40806	Little Jeanne of France	Madeline Brandeis		+ch
-72661	Playwrights on playmaking: and other studies of the stage	Brander Matthews		d
-34952	Nas trevas: Sonetos sentimentaes e humoristicos	Camilo Castelo Branco	pt	o
-10601	The Rangeland Avenger	Max Brand		+a
-49020	Stephen H. Branch's Alligator, Vol. 1 no. 05, May 22, 1858			u
-9608	The Cords of Vanity: A Comedy of Shirking	James Branch Cabell		!u
-26110	O Olho de Vidro	Camilo Castelo Branco	pt	h
-66234	The Abergeldie Winter Book	Eléonore Riego de la Branchardière		
-36790	A Book About the Theater	Brander Matthews		dj
-22977	Lagrimas Abençoadas	Camilo Castelo Branco	pt	
-9663	Domnei: A Comedy of Woman-Worship	James Branch Cabell		!l
-67648	Forty Years of It	Brand Whitlock		bh
-67744	The Silver Stallion: A Comedy of Redemption	James Branch Cabell		!x
-32269	The Caves of Fear: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-32270	The Golden Skull: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-54877	Stephen H. Branch's Alligator, Vol. 1 no. 13, July 17, 1858			u
-70664	O sangue	Camilo Castelo Branco	pt	
-24463	Noites de insomnia, offerecidas a quem não póde dormir. Nº 01 (de 12)	Camilo Castelo Branco	pt	
-29435	O que fazem mulheres: Romance philosophico	Camilo Castelo Branco	pt	
-17014	The War Chief of the Six Nations: A Chronicle of Joseph Brant	Louis Aubrey Wood		bh
-20044	Riders of the Silences	Max Brand		+a
-34756	Livro de Consolação: Romance	Camilo Castelo Branco	pt	
-68868	Bulldog	Max Brand		+a
-9829	The Jewel Merchants: A Comedy in One Act	James Branch Cabell		!du
-10324	Bull Hunter	Max Brand		+a
-46031	Brani inediti dei Promessi Sposi, vol. 1	Alessandro Manzoni	it	h
-67596	The Gold Brick	Brand Whitlock		
-49021	Stephen H. Branch's Alligator, Vol. 1 no. 06, May 29, 1858			h
-54806	Stephen H. Branch's Alligator, Vol. 1 no. 10, June 26, 1858			b
-19472	Branded	Francis Lynde		e
-31598	The Egyptian Cat Mystery: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acex
-48930	Stephen H. Branch's Alligator, Vol. 1 no. 02, May 1, 1858			hu
-33066	The Garden of Eden	Max Brand		+a
-33793	The Seven-Branched Candlestick: The Schooldays of Young American Jew	Gilbert W. Gabriel		+
-10041	The Rivet in Grandfather's Neck: A Comedy of Limitations	James Branch Cabell		!u
-29740	A Neta do Arcediago	Camilo Castelo Branco	pt	
-54894	Stephen H. Branch's Alligator, Vol. 1 no. 15, July 31, 1858			eu
-45937	Polnische Geschichte	Clemens Brandenburger	de	h
-50925	A Visit to Newfoundland	Mary Lydia Branch		t
-9925	Black Jack	Max Brand		+
-31694	Estrellas Funestas	Camilo Castelo Branco	pt	
-49052	Stephen H. Branch's Alligator, Vol. 1 no. 08, June 12, 1858			u
-32454	Calvert and Penn	Brantz Mayer		h
-8715	Gallantry: Dizain des Fetes Galantes	James Branch Cabell		!uy
-68905	A brazileira de Prazins: scenas do Minho.	Camilo Castelo Branco	pt	
-15008	Свет	Branislav Nušić	sr	du
-11093	Trailin'!	Max Brand		+a
-49053	Stephen H. Branch's Alligator, Vol. 1 no. 09, June 19, 1858			hu
-54834	Stephen H. Branch's Alligator, Vol. 1 no. 12, July 10, 1858			h
-30461	A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola	Camilo Castelo Branco	pt	dl
-54978	Stephen H. Branch's Alligator, Vol. 1 no. 17, August 14, 1858			bh
-23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	pt	o
-9791	Harrigan	Max Brand		+a
-32038	The Flaming Mountain: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-37029	Americanisms and Briticisms; with other essays on other isms	Brander Matthews		
-31495	The Wailing Octopus: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-77608	A brand new world	Ray Cummings		!
-24514	Luiz de Camões: notas biograficas	Camilo Castelo Branco	pt	b
-55090	Stephen H. Branch's Alligator, Vol. 1 no. 20, September 4, 1858			hu
-72292	Joseph Hergesheimer, an essay in interpretation	James Branch Cabell		!
-27350	Noites de insomnia, offerecidas a quem não póde dormir. Nº 06 (de 12)	Camilo Castelo Branco	pt	h
-55007	Stephen H. Branch's Alligator, Vol. 1 no. 21, September 11, 1858			hu
-54818	Stephen H. Branch's Alligator, Vol. 1 no. 11, July 3, 1858			ou
-45499	Brand	Henrik Ibsen	fi	d
-28207	Noites de insomnia, offerecidas a quem não póde dormir. Nº 12 (de 12)	Camilo Castelo Branco	pt	hq
-29047	Captain Brand of the "Centipede"	H. A. Wise		a
-61217	1,492,633 Marlon Brandos	Vance Aandahl		+xy
-67306	The Laughter of Slim Malone	Max Brand		a
-11510	Fascinating San Francisco	Fred Brandt and Andrew Y. Wood		hjkt
-28155	Noites de insomnia, offerecidas a quem não póde dormir. Nº 09 (de 12)	Camilo Castelo Branco	pt	
-24957	Noites de insomnia, offerecidas a quem não póde dormir. Nº 03 (de 12)	Camilo Castelo Branco	pt	
-25844	Voltareis ó Christo?	Camilo Castelo Branco	pt	
-36333	Little Erik of Sweden	Madeline Brandeis		+ac
-66146	The Cream of the Jest: A comedy of evasions	James Branch Cabell		!x
-57530	Volcanoes of the United States	Steven R. Brantley		s
-29417	D. Antonio Alves Martins: bispo de Vizeu: esboço biographico	Camilo Castelo Branco	pt	bh
-64306	Artificial fire-works: improved to the modern practice, from the minutest to the highest branches	Robert Jones		h
-26017	O Regicida	Camilo Castelo Branco	pt	hl
-37180	Penelope Brandling: A Tale of the Welsh coast in the Eighteenth Century	Vernon Lee		hw
-24691	O vinho do Porto: processo de uma bestialidade ingleza	Camilo Castelo Branco	pt	u
-67503	Parts of Speech: Essays on English	Brander Matthews		
-68932	O esqueleto: Romance	Camilo Castelo Branco	pt	
-59292	Voltaire	Georg Brandes	sv	bh
-25846	O General Carlos Ribeiro	Camilo Castelo Branco	pt	
-73212	In de Hollandsche Branding: Een Jongensboek van de Zee	Jan Feith	nl	ac
-74748	Straws and prayer-books; dizain des diversions	James Branch Cabell		!qu
-24464	Noites de insomnia, offerecidas a quem não póde dormir. Nº 02 (de 12)	Camilo Castelo Branco	pt	
-55004	Stephen H. Branch's Alligator, Vol. 1 no. 18, August 21, 1858			hu
-58335	The Knitting Book	Eléonore Riego de la Branchardière		
-63461	O Romance de um Homem Rico	Camilo Castelo Branco	pt	
-19375	A senhora Rattazzi	Camilo Castelo Branco	pt	u
-57767	The Andalusian Knitting and Netting Book	Eléonore Riego de la Branchardière		+
-27820	Noites de insomnia, offerecidas a quem não póde dormir. Nº 07 (de 12)	Camilo Castelo Branco	pt	h
-32003	A espada de Alexandre	Camilo Castelo Branco	pt	q
-10218	Stauder	G. N. Brandt	da	n
-33498	Bransford of Rainbow Range	Eugene Manlove Rhodes		+a
-28310	Scenas da Foz	Camilo Castelo Branco	pt	
-65778	A Sagebrush Cinderella	Max Brand		+l
-17914	Mistress Branican	Jules Verne	fr	a
-25114	Noites de insomnia, offerecidas a quem não póde dormir. Nº 04 (de 12)	Camilo Castelo Branco	pt	
-28206	Noites de insomnia, offerecidas a quem não póde dormir. Nº 11 (de 12)	Camilo Castelo Branco	pt	
-31233	Rittmeister Brand; Bertram Vogelweid	Marie von Ebner-Eschenbach	de	+
-32586	O condemnado, drama em tres actos e quatro quadros;	Camilo Castelo Branco	pt	d
-33788	Estrellas Propícias	Camilo Castelo Branco	pt	
-31346	Camillo Castello Branco	Antonio da Silva Pinto	pt	b
-28128	Noites de insomnia, offerecidas a quem não póde dormir. Nº 08 (de 12)	Camilo Castelo Branco	pt	
-77100	The handsome Brandons	Katharine Tynan		l
-26803	King Hacon's Death, and Bran and the Black Dog: Two Ballads			fov
-28201	Noites de insomnia, offerecidas a quem não póde dormir. Nº 10 (de 12)	Camilo Castelo Branco	pt	
-24339	Suicida	Camilo Castelo Branco	pt	
-77151	The olive branch, and other stories	A. L. O. E.		
-27084	Noites de insomnia, offerecidas a quem não póde dormir. Nº 05 (de 12)	Camilo Castelo Branco	pt	bh
-32381	Christo não volta (Resposta ao «Voltareis, ó Christo?» de Camillo Castello-Branco)	Alberto Pimentel	pt	
-64530	Spacemen are born	Bolling Branham		x
-77295	Brandon Coyle's wife: a sequel to "A skeleton in the closet"	Emma Dorothy Eliza Nevitte Southworth		
-78264	From the hidden way: Dizain des Échos	James Branch Cabell		!
-18583	Brancas; Les amours de Quaterquem	Alfred Assollant	fr	+l
-58548	The Descent of the Branch into the Waters of Sorrow, to Bring up the Election of Grace	J. Church		r
-22616	Salve, Rei!	Camilo Castelo Branco	pt	o
-63918	Bob Hazard, dam builder	Carl Brandt		+a
-65660	De millioenen uit Deli	J. van den Brand	nl	h
-27941	Supplemento ao n.º 7 das Insomnias de Camillo Castello Branco	Anselmo de Moraes	pt	b
-65305	Christmas Magic for All Your Gifts, Using "Scotch" Brand Tapes and "Sasheen" Brand Ribbon	Minnesota Mining and Manufacturing Company		
-77373	Fire brands	W. C. Tuttle		!
-69471	Onnen maille: Romaani	Max Brand	fi	a
-72633	Eight brand new bits of Christmas cheer	John Kendrick Bangs		o
-58388	Colored Branches of the Louisville Free Public Library	Louisville Free Public Library		h
-32296	Pero da Covilhan: Episodio Romantico do Seculo XV	Zephyrino Brandão	pt	ahl
-65681	Nog eens: de millioenen uit Deli	J. van den Brand	nl	h
-78531	Lord Lister No. 0338: De brand in de chemische fabriek	Kurt Matull and others	nl	!
-56992	Stephen H. Branch's Alligator, Vol. 1 no. 14, July 24, 1858	Stephen H. Branch		eu
-78657	Bransford in Arcadia: or, The little eohippus	Eugene Manlove Rhodes		
-2662	Under the Greenwood Tree; Or, The Mellstock Quire	Thomas Hardy		jl
-41200	The Voyages of Pedro Fernandez de Quiros, 1595 to 1606. Volume 1	Pedro Fernandes de Queirós		aht
-46051	South American Jungle Tales	Horacio Quiroga		+cy
-54064	La cruz en América (Arqueología Argentina)	Adán Quiroga	es	h
-42247	Nuts to crack; or Quips, quirks, anecdote and facete of Oxford and Cambridge Scholars	Richard Gooch		hu
-41713	Quips and Quiddities: A Quintessence of Quirks, Quaint, Quizzical, and Quotable			+u
-45740	The Boy Scouts of Lakeville High	Leslie W. Quirk		+ac
-19166	The Quirt	B. M. Bower		+
-20852	Descripcion del rio Paraguay, desde la boca del Xauru hasta la confluencia del Parana	José Quiroga	es	ht
-57735	Kelion Franklin Peddicord of Quirk's Scouts, Morgan's Kentucky Cavalry, C. S. A.	India W. P. Logan		bhz
-56995	The Campaign of Waterloo: A Military History	John Codman Ropes		hz
-54294	Charlie Codman's Cruise: A Story for Boys	Horatio Alger		+ac
-26446	The Trial and Execution, for Petit Treason, of Mark and Phillis, Slaves of Capt. John Codman	Abner Cheney Goodell		h
-7932	Brook Farm: Historic and Personal Memoirs	John Thomas Codman		bh
-28704	Free Ships: The Restoration of the American Carrying Trade	John Codman		hi
-36332	An Address Delivered at the Interment of Mrs. Harriet Storrs, Consort of Rev. Richard S. Storrs, Braintree…	John Codman		br
-31511	A History of Witchcraft in England from 1558 to 1718	Wallace Notestein		!h
-14442	Memoirs of Major Alexander Ramkins (1718)	Daniel Defoe		abhz
-36137	The Preface to the Aeneis of Virgil (1718)	Joseph Trapp		
-43572	A Commentary to Kant's 'Critique of Pure Reason'	Norman Kemp Smith		!q
-21984	Kemps Nine Daies Wonder: Performed in a Daunce from London to Norwich	William Kemp		btu
-47748	The reason why: a careful collection of many hundreds of reasons for things which, though generally believed…	Robert Kemp Philp		s
-31422	The Kempton-Wace Letters	Jack London and Anna Strunsky Walling		+!l
-15415	Tramping on Life	Harry Kemp		+!b
-72882	The face of China: Travels in east, north, central and western China	E. G. Kemp		t
-60377	The Following of Christ, in Four Books	à Kempis Thomas		qr
-78164	The practical housewife: A complete encyclopædia of domestic economy and family medical guide	Robert Kemp Philp		
-16759	The Chronicle of the Canons Regular of Mount St. Agnes	à Kempis Thomas		hr
-57824	L'imitation de Jésus-Christ	à Kempis Thomas	fr	qr
-39606	Ande Trembath: A Tale of Old Cornwall England	Matthew Stanley Kemp		h
-71965	The face of Manchuria, Korea, & Russian Turkestan	E. G. Kemp		ht
-31843	Of Six Mediæval Women; To Which Is Added A Note on Mediæval Gardens	Alice Kemp-Welch		bh
-71727	Chinese mettle	E. G. Kemp		!ht
-18748	Transactions of the American Society of Civil Engineers, Vol. LXX, Dec. 1910	A. Kempkey		hj
-62449	Maximilian in Mexico	J. Kemper		hz
-57849	The Battle of San Jacinto and the San Jacinto Campaign	Louis Wiltz Kemp and Edward W. Kilman		!hz
-45664	Gedichte	Friederike Kempner	de	+o
-61410	An Attempt to Analyse the Automaton Chess Player of Mr. De Kempelen	Robert Willis		
-17681	Lippa: a novel	Beatrice Kemp		!l
-41544	Leadwork, Old and Ornamental and for the most part English	W. R. Lethaby		hj
-66260	Londinium, Architecture and the Crafts	W. R. Lethaby		hj
-66302	The Church of Sancta Sophia, Constantinople: A Study of Byzantine Building	W. R. Lethaby and Harold Swainson		hjr
-40271	London Before the Conquest	W. R. Lethaby		h
-58338	The life and correspondence of Sir Anthony Panizzi, K.C.B., Vol. 1 (of 2)	Louis Fagan		bh
-59552	The life and correspondence of Sir Anthony Panizzi, K.C.B., Vol. 2 (of 2)	Louis Fagan		bh
-63374	Confessions of a railroad signalman	James O. Fagan		bh
-26822	La Pupille	Fagan	fr	+dlu
-24717	Danger! A True History of a Great City's Wiles and Temptations	William F. Howe and Abraham H. Hummel		eh
-13811	Peter Stuyvesant, the Last Dutch Governor of New Amsterdam	John S. C. Abbott		bh
-28776	Stuyvesant: A Franconia Story	Jacob Abbott		+c
-65159	Talks with Tolstoi	Aleksandr Borisovich Golʹdenveĭzer		!bq
-69689	A Pál-utcai fiúk: Regény kis diákok számára	Ferenc Molnár	hu	c
-53978	Veien til Skjønhed, Sundhed og et Langt Liv	Boyd Laynard	no	
-23039	Marit Skjölte	Kristofer Janson	fi	
-64511	Black Priestess of Varda	Erik Fennel		x
-72037	Odyssey of a hero	Vardis Fisher		+!
-75920	Kardinaalin nuuskarasia	Henry Harland	fi	l
-15969	Mestarin nuuskarasia	Robert Kiljander	fi	du
-71440	Aarniometsän tytär: Seikkailukertomus intiaaneista ja uudisasukkaista Pohjois-Amerikan vapaussodan ajoilta	Charles R. Kenyon	fi	ahl
-14733	Elämän hawainnoita 01: Uudistalo; Halla=aamuna; Mökin Maiju; Noidan rangaistus	Pietari Päivärinta	fi	
-63617	The Ultimate Eve	H. Sanford Effron		!x
-56854	A kik kétszer halnak meg (1. rész)	Mór Jókai	hu	h
-56855	A kik kétszer halnak meg (2. rész)	Mór Jókai	hu	
+27201	Woman on Her Own, False Gods and The Red Robe	Eugène Brieux		+d	
+25701	Royal Edinburgh: Her Saints, Kings, Prophets and Poets	Mrs. Oliphant		bh	4
+43044	George Eliot's Life, as Related in Her Letters and Journals. Vol. 2 (of 3)	George Eliot		b	
+43045	George Eliot's Life, as Related in Her Letters and Journals. Vol. 3 (of 3)	George Eliot		bt	
+50206	The Mystical Element of Religion, as studied in Saint Catherine of Genoa and her friends, Volume 2 (of 2)	Friedrich Hügel		bpr	
+19500	Can You Forgive Her?	Anthony Trollope		+l	34
+27454	In Her Own Right	John Reed Scott		+l	
+41687	How France Built Her Cathedrals: A Study in the Twelfth and Thirteenth Centuries	Elizabeth Boyle O'Reilly		hjw	8
+4107	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Complete	Azel Ames		h	2
+19011	Charlotte Brontë and Her Circle	Clement King Shorter		b	
+70591	Elizabeth Montagu, the queen of the bluestockings, Volume 1 (of 2): Her correspondence from 1720 to 1761	Mrs. Montagu		+bh	4
+138	George Sand: Some Aspects of Her Life and Writings	René Doumic		b	
+9999	Harriet, the Moses of Her People	Sarah H. Bradford		bh	
+49732	Florence Nightingale to Her Nurses	Florence Nightingale			
+54569	Jane Austen and Her Country-house Comedy	W. H. Helm			
+13545	Mary at the farm, and book of recipes compiled during her visit among the "Pennsylvania Germans"	Edith M. Thomas		k	3
+52622	Jane Austen and Her Times	G. E. Mitton		bh	
+22274	Julia And Her Romeo: A Chronicle Of Castle Barfield	David Christie Murray		l	
+20804	Lucretia Borgia According to Original Documents and Correspondence of Her Day	Ferdinand Gregorovius		bh	
+42386	Sixty Years a Queen: The Story of Her Majesty's Reign	Herbert Maxwell		h	12
+20837	Peggy in Her Blue Frock	Eliza Orne White		+c	
+2511	The History of Henry Esmond, Esq., a Colonel in the Service of Her Majesty Queen Anne	William Makepeace Thackeray		h	
+450	Susan Lenox: Her Fall and Rise	David Graham Phillips		+	
+1327	Elizabeth and Her German Garden	Elizabeth Von Arnim			
+56003	Old Virginia and Her Neighbours, Vol. 1 (of 2)	John Fiske		h	
+27804	The Boarding School: Familiar conversations between a governess and her pupils.			c	
+70809	Jane Austen and her works	Sarah Tytler		b	3
+48337	Her Lord and Master	Martha Morton			
+55628	Dealings with the Inquisition; Or, Papal Rome, Her Priests, and Her Jesuits	Giacinto Achilli		bh	
+52125	Nell and Her Grandfather, Told from Charles Dickens's "The Old Curiosity Shop"	Charles Dickens		+	
+20817	The Mother and Her Child	William S. Sadler and Lena K. Sadler		!	2
+65090	Report to Her Majesty's Principal Secretary of State For the Home Department, from the Poor Law Commissioners…	Edwin Chadwick		h	6
+25658	Daisy Ashford: Her Book	Daisy Ashford and Angela Ashford		!uy	
+75138	The girlhood of Queen Victoria, vol. 1 (of 2): A selection from Her Majesty's diaries between the years 1832…	Queen of Great Britain Victoria		bh	4
+70914	Caroline the Illustrious, vol. 2 (of 2): Queen-Consort of George II. and sometime Queen-Regent; a study of her…	W. H. Wilkins		bh	5
+38236	Shireen and her Friends: Pages from the Life of a Persian Cat	Gordon Stables		+	2
+10590	Lady Mary Wortley Montague, Her Life and Letters (1689-1762)	Lewis Melville and Mary Wortley Montagu		bh	
+41605	Abigail Adams and Her Times	Laura Elizabeth Howe Richards		bh	
+23404	A Little Girl to her Flowers in Verse			co	
+76394	The love of an uncrowned queen: Sophie Dorothea, consort of George I, and her correspondence with Philip…	W. H. Wilkins		bh	6
+43325	Her Benny: A Story of Street Life	Silas K. Hocking		+c	3
+47521	Life and Times of Her Majesty Caroline Matilda, Vol. 1 (of 3)	Lascelles Wraxall		bh	
+70644	Caroline the Illustrious, vol. 1 (of 2): Queen-Consort of George II. and sometime Queen-Regent; a study of her…	W. H. Wilkins		bh	5
+11680	George Eliot; a Critical Study of Her Life, Writings and Philosophy	George Willis Cooke		b	
+40586	Billie Bradley and Her Classmates; Or, The Secret of the Locked Tower	Janet D. Wheeler		+ac	
+53009	Patience Sparhawk and Her Times: A Novel	Gertrude Franklin Horn Atherton		+	
+49583	Life and Times of Her Majesty Caroline Matilda, Vol. 2 (of 3)	Lascelles Wraxall		bh	
+56033	Old Virginia and Her Neighbours, Vol. 2 (of 2)	John Fiske		h	
+12020	A Woman of the World: Her Counsel to Other People's Sons and Daughters	Ella Wheeler Wilcox			
+61159	Life of Octavia Hill as Told in Her Letters	Octavia Hill		b	
+43571	The Mother of Washington and Her Times	Sara Agnes Rice Pryor		bh	3
+22778	The Remarkable Adventures of an Old Woman and Her Pig			cou	
+60135	Mexico and Her People of To-day	Nevin O. Winter		h	4
+3693	Louisa of Prussia and Her Times: A Historical Novel	L. Mühlbach		h	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+48357	Elsie and Her Loved Ones	Martha Finley		ac	
+50427	The Nine Days' Queen, Lady Jane Grey, and Her Times	Richard Davey		bh	
+2778	Jewel: A Chapter in Her Life	Clara Louise Burnham		+	
+2553	Jeanne D'Arc: Her Life And Death	Mrs. Oliphant		bh	
+50205	The Mystical Element of Religion, as studied in Saint Catherine of Genoa and her friends, Volume 1 (of 2)	Friedrich Hügel		bhqr	
+51057	Lady Jane Grey and Her Times	Ida A. Taylor		h	
+65787	Bess of Hardwick and Her Circle	Maud Stepney Rawson		bh	7
+59270	Armenia and Her People; or, The Story of Armenia by an Armenian	George H. Filian		h	4
+46762	Bessie and Her Friends	Joanna H. Mathews		+c	
+49616	Lady Hollyhock and Her Friends: A Book of Nature Dolls and Others	Margaret Coulson Walker		cn	3
+35749	The Adventures of Fleet Foot and Her Fawns	Allen Chaffee		+!cn	3
+77854	Chronicles of a pioneer school from 1792 to 1833: being the history of Miss Sarah Pierce and her Litchfield…				10
+45963	Mildred at Home: With Something About Her Relatives and Friends.	Martha Finley			
+904	Her Father's Daughter	Gene Stratton-Porter			
+46363	Her Dark Inheritance	E. Burke Collins		+w	
+3544	How He Lied to Her Husband	Bernard Shaw		+du	
+55765	The Faery Queen and Her Knights: Stories Retold from Edmund Spenser	Alfred John Church and Edmund Spenser		+acfv	
+21275	The Goat and Her Kid	Harriet Myrtle		+c	
+40354	Confessions of a Young Lady: Her Doings and Misdoings	Richard Marsh		+u	
+6402	The romance of Isabel Lady Burton: The story of her life. Volume II	Isabel Burton and W. H. Wilkins		bht	
+46292	Selina: Her Hopeful Efforts and Her Livelier Failures	George Madden Martin		+	
+41854	Polly the Pagan: Her Lost Love Letters	Isabel Anderson		alu	
+63748	Mary Boyle, her book	Mary Louisa Boyle		b	5
+41000	Her Majesty's Minister	William Le Queux		el	
+33285	Her Royal Highness Woman	Max O'Rell		u	
+45551	Aunt Affable's Story of Old Mother Bantry and Her Cat			+cou	8
+3464	Tish: The chronicle of her escapades and excursions	Mary Roberts Rinehart		+!au	
+67640	The Tuberculosis Nurse: Her Function and Her Qualifications	Ellen N. La Motte		!	2
+70592	Elizabeth Montagu, the queen of the bluestockings, Volume 2 (of 2): Her correspondence from 1720 to 1761	Mrs. Montagu		+bh	3
+52214	Bessie on Her Travels	Joanna H. Mathews		+ac	
+54147	Dorothy Dale and Her Chums	Margaret Penrose		+ac	
+6595	Advice to a Mother on the Management of Her Children	Pye Henry Chavasse			
+38114	Islam, Her Moral And Spiritual Value: A Rational And Pyschological Study	Arthur Glyn Leonard		pqr	
+45276	Dame Trot and Her Cat			co	6
+45174	Dorothy Dixon Wins Her Wings	Dorothy Wayne		+acl	
+1275	Alexandria and Her Schools	Charles Kingsley		hq	
+75448	Dorothy Dix—her book: Every-day help for every-day people	Dorothy Dix			
+53522	Ann and Her Mother	O. Douglas			
+25022	Narrative of the shipwreck of the brig Betsey, of Wiscasset, Maine, and murder of five of her crew, by…	Daniel Collins		abh	
+41302	The Letters of Her Mother to Elizabeth	W. R. H. Trowbridge		u	
+17117	An Elegy on the Glory of Her Sex, Mrs. Mary Blaize	Oliver Goldsmith		ou	
+10980	Lady John Russell: A Memoir with Selections from Her Diaries and Correspondence			bh	
+5792	The Stories Mother Nature Told Her Children	Jane Andrews		cny	
+52787	Pussy Black-Face; Or, The Story of a Kitten and Her Friends	Marshall Saunders		+c	
+55722	Woman and Her Wits: Epigrams on Woman, Love, and Beauty				
+6854	Anne Bradstreet and Her Time	Helen Campbell		bh	
+71578	Bonnie Scotland and what we owe her	William Elliot Griffis		ht	4
+48129	The Red Cow and Her Friends	Peter McArthur		nu	
+48227	The Land of Evangeline: The Authentic Story of Her Country and Her People	John Frederic Herbin and Henry Wadsworth Longfellow		h	
+69974	Fashion parade: knit and crochet for him and her	American Thread Company		+	2
+13103	Great Britain and Her Queen	Anne E. Keeling		bh	3
+55298	Her Husband's Purse	Helen Reimensnyder Martin			
+37429	Polly and Her Friends Abroad	Lillian Elizabeth Roy		+ac	
+29485	Faro Nell and Her Friends: Wolfville Stories	Alfred Henry Lewis		ay	
+18037	The story of Ida Pfeiffer and her travels in many lands			abt	
+55369	Life and Times of Her Majesty Caroline Matilda, Vol. 3 (of 3)	Lascelles Wraxall		bh	
+45804	Elsie and Her Namesakes	Martha Finley		c	
+53692	The Flying Girl and Her Chum	L. Frank Baum		+ac	
+38627	Queen Victoria as I Knew Her	Theodore Martin		bh	
+57472	Fanny Burney and Her Friends: Select Passages from Her Diary and Other Writings	Fanny Burney		b	
+40214	The Swan and Her Crew	G. Christopher Davies		a	2
+21861	The Doll and Her Friends	Julia Charlotte Maitland		c	
+3451	Marie Antoinette and Her Son	L. Mühlbach		h	
+45872	Pretty Geraldine, the New York Salesgirl; or, Wedded to Her Choice	Alex. McVeigh Miller		l	
+55212	Why Frau Frohmann Raised Her Prices, and Other Stories	Anthony Trollope		y	
+31721	Elizabeth Gilbert and Her Work for the Blind	Frances Martin		bh	
+48049	Ellen Terry and Her Sisters	T. Edgar Pemberton		bdh	4
+62786	Spain and Her Colonies, Compiled from the Best Authorities			h	
+6910	Life of Her Most Gracious Majesty the Queen — Volume 1	Sarah Tytler		bh	
+60535	Woman Triumphant: The story of her struggles for freedom, education and political rights.	Rudolf Cronau		h	8
+53788	Elizabeth, Her Folks	Ethel M. Kelley		+c	
+69201	Spiritual vampirism: The history of Etherial Softdown, and her friends of the "New Light"	Charles W. Webber			
+5165	Innocent : her fancy and his fact	Marie Corelli		+l	
+17085	Juliana Horatia Ewing And Her Books	Horatia K. F. Gatty Eden		bc	
+23478	Self-Denial; or, Alice Wood, and Her Missionary Society	American Sunday-School Union		cr	
+41093	Her Royal Highness: A Romance of the Chancelleries of Europe	William Le Queux		hl	
+12677	Personality Plus: Some Experiences of Emma McChesney and Her Son, Jock	Edna Ferber		+!	
+34944	Brenda, Her School and Her Club	Helen Leah Reed		c	
+42129	Her Majesty's Mails	William Lewins		h	
+867	Mrs. Korner Sins Her Mercies	Jerome K. Jerome		+u	
+51683	The Surprising and Singular Adventures of a Hen as Related by Herself to Her Family of Chickens			ac	
+1908	Her Prairie Knight	B. M. Bower		+al	
+37893	Oxford and Her Colleges: A View from the Radcliffe Library	Goldwin Smith		hj	3
+21488	Saved from the Sea; Or, The Loss of the Viper, and her Crew's Saharan Adventures	William Henry Giles Kingston		a	
+6479	Lady Mary and Her Nurse; Or, A Peep into the Canadian Forest	Catharine Parr Strickland Traill		cn	
+20699	Dotty Dimple at Her Grandmother's	Sophie May		+c	
+55814	The Comic Adventures of Old Mother Hubbard, and Her Dog	Sarah Catherine Martin		cu	
+7086	Life of Her Most Gracious Majesty the Queen — Volume 2	Sarah Tytler		bh	
+15954	Mary Jane—Her Visit	Clara Ingram Judson		+!c	
+61505	Sappho and her influence	David M. Robinson		!bho	
+34825	She Buildeth Her House	Will Levington Comfort		+l	
+59764	Brazil and Her People of To-day	Nevin O. Winter		ht	4
+67646	All for Love; or, Her Heart's Sacrifice	Alex. McVeigh Miller		l	
+4101	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 1	Azel Ames		h	
+776	Hermione and Her Little Group of Serious Thinkers	Don Marquis		+u	
+72166	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 2 (of 3)	Hester Stanhope		bh	
+17133	Mildred's Inheritance; Just Her Way; Ann's Own Way	Annie F. Johnston		cy	
+4106	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 6	Azel Ames		h	
+8392	Hin und Her: Ein Buch für die Kinder	Henry H. Fick	de	+c	
+56510	Slicko, the Jumping Squirrel: Her Many Adventures	Richard Barnum		+ac	
+13034	Mary Minds Her Business	George Weston		+!	
+55678	Mrs. Radigan: Her Biography, with that of Miss Pearl Veal, and the Memoirs of J. Madison Mudison	Nelson Lloyd			
+30966	Miss Mouse and Her Boys	Mrs. Molesworth		+c	
+6894	Chimes of Mission Bells; an historical sketch of California and her missions	Maria Antonia Field		!h	
+4104	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 4	Azel Ames		h	
+22755	The Adventures of the Little Woman, Her Dog and the Pedlar			co	
+60438	Chile and Her People of To-day	Nevin O. Winter		ht	4
+67177	Woman; Her Position and Influence in Ancient Greece and Rome, and Among the Early Christians	James Donaldson		h	
+33055	Her Season in Bath: A Story of Bygone Days	Emma Marshall		h	
+37788	Judith Shakespeare: Her love affairs and other adventures	William Black		h	
+56017	The black barque: a tale of the pirate slave-ship Gentle Hand on her last African cruise	T. Jenkins Hains		a	
+72165	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 1 (of 3)	Hester Stanhope		bht	
+36395	Ruth Fielding in the Red Cross; Or, Doing Her Best for Uncle Sam	Alice B. Emerson		+ch	
+74317	Scotland under her early kings, Volume 1 (of 2): a history of the kingdom to the close of the thirteenth…	Eben William Robertson		h	
+4105	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 5	Azel Ames		h	
+76491	Mary Russell Mitford and her surroundings	Constance Hill		bh	4
+43137	The Girl and Her Fortune	L. T. Meade		+	
+75056	Her kingdom: A story of the Westmoreland Fells	Amy Le Feuvre		+l	
+5896	Her Weight in Gold	George Barr McCutcheon		+lu	
+50934	Augusta Tabor: Her Side of the Scandal	Caroline Bancroft		!bh	2
+4103	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 3	Azel Ames		h	
+35727	Her Infinite Variety	Brand Whitlock		+h	
+71953	Ninon de l'Enclos and her century	Mary C. Rowsell		bh	
+36401	The Turn of the Tide: The Story of How Margaret Solved Her Problem	Eleanor H. Porter		+	
+54944	The Last Days of Mary Stuart, and the journal of Bourgoyne her physician	Samuel Cowan		bh	
+55558	The Boarding School; Lessons of a Preceptress to Her Pupils	Hannah Webster Foster			
+71804	The romance of Isabel Lady Burton: The story of her life. Volume I	Isabel Burton and W. H. Wilkins		b	2
+6045	The Hollow of Her Hand	George Barr McCutcheon		+e	
+59999	Argentina and Her People of To-day	Nevin O. Winter		ht	4
+23348	Old Mother Hubbard and Her Dog			cou	
+56563	Her Sailor: A Love Story	Marshall Saunders		+l	
+62842	In Fashions: for Him, for Her, in Knits, in Crochets	American Thread Company		+	
+74331	The remains of the late Mrs. Richard Trench: being selections from her journals, letters, & other papers	Melesina Chenevix St. George Trench		b	
+4102	The Mayflower and Her Log; July 15, 1620-May 6, 1621 — Volume 2	Azel Ames		h	
+18987	Susan Clegg and Her Neighbors' Affairs	Anne Warner		+u	
+30837	A City Schoolgirl and Her Friends	May Baldwin		cl	
+14897	"That Old-Time Child, Roberta": Her Home-Life on the Farm	Sophie Fox Sea		+c	
+33086	The Duchess of Wrexe, Her Decline and Death; A Romantic Commentary	Hugh Walpole			
+6469	Queen Victoria, her girlhood and womanhood	Grace Greenwood		bh	
+25458	Surprising Stories about the Mouse and Her Sons, and the Funny Pigs.			cy	2
+78579	The letters of Madame de Sévigné: To her daughter and friends	Marie de Rabutin-Chantal Sévigné			
+61654	Blackie, a Lost Cat: Her Many Adventures	Richard Barnum		+ac	
+75179	Her Majesty the King: A romance of the harem	James Jeffrey Roche		lu	2
+59511	Sarah Bernhardt as I knew her: the memoirs of Madame Pierre Berton as told to Basil Woon	Pierre Berton		!bd	2
+24347	Emmy Lou: Her Book and Heart	George Madden Martin		+c	4
+75930	Her evil genius: or, Within love's call	Adelaide Stirling		+	
+67277	Life of Her Majesty Queen Victoria	Millicent Garrett Fawcett		bh	
+70315	The old lady shows her medals	J. M. Barrie		+d	
+77715	The story of Mary Jones and her Bible	Mary E. Ropes			5
+33853	Jessica Trent: Her Life on a Ranch	Evelyn Raymond		+ac	
+57922	Julia France and Her Times: A Novel	Gertrude Franklin Horn Atherton		+h	
+15111	Randy and Her Friends	Amy Brooks		c	
+68908	Mother Bunny and her flowers	Laura Rountree Smith		cn	7
+25714	Mother Hubbard, Her Picture Book,	Walter Crane		c	9
+60820	Frances Mary Buss and her work for education	Annie E. Ridley		bh	
+34227	Her Letter, His Answer & Her Last Letter	Bret Harte		o	4
+35462	Sharing Her Crime: A Novel	May Agnes Fleming		+e	
+56407	A Sketch of the Life of Elizabeth T. Stone and of Her Persecutions	Elizabeth T. Stone		bhpr	
+6599	The Letters of "Norah" on Her Tour Through Ireland	Norah		ht	
+74007	Her own way	Eglanton Thorne		+	
+38198	Frederica and her Guardians; Or, The Perils of Orphanhood	Margaret M. Robertson		+	
+59985	Cuba and Her People of To-day	C. H. Forbes-Lindsay		h	14
+64444	My empress; twenty-three years of intimate life with the empress of all the Russias from her marriage to the…	Marfa Mouchanow		bh	
+21296	Mother Carey's Chicken: Her Voyage to the Unknown Isle	George Manville Fenn		+a	
+70131	How he won her	Emma Dorothy Eliza Nevitte Southworth		+h	
+72257	Fifteen years of a dancer's life: With some account of her distinguished friends	Loie Fuller		b	4
+10048	Billie Bradley and Her Inheritance; Or, The Queer Homestead at Cherry Corners	Janet D. Wheeler		+ac	
+73098	A gypsy against her will: or, Worth her weight in gold	Emma Leslie		+	
+16198	Her own way: A play in four acts	Clyde Fitch		+d	
+30909	The Church: Her Books and Her Sacraments	E. E. Holmes		r	
+67912	Modern Woman: Her Intentions	Florence Farr		q	
+33240	Mammy Tittleback and Her Family: A True Story of Seventeen Cats	Helen Hunt Jackson		+c	
+38634	Montgomery, the Capital City of Alabama: Her Resources and Advantages	Montgomery Montgomery Real Estate Agents' Association		h	3
+8699	Woman and Her Saviour in Persia	Thomas Laurie		h	
+71152	A lady and her husband	Amber Reeves Blanco White		!	
+72164	A scrap of paper: The inner history of German diplomacy and her scheme of world-wide conquest	Emile Joseph Dillon		hz	
+64888	In Trust: The Story of a Lady and Her Lover	Mrs. Oliphant		l	
+25657	Deborah Dent and Her Donkey and Madam Fig's Gala			uy	
+29945	Jan and Her Job	L. Allen Harker		+	
+38383	Memoirs of Mrs. Rebecca Steward, Containing: A Full Sketch of Her Life	T. G. Steward		br	
+62756	Margaret and Her Friends	Caroline Wells Healey Dall and Margaret Fuller		fqv	
+72167	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 3 (of 3)	Hester Stanhope		bht	
+75231	A girl and her ways	Amy Le Feuvre		+	
+37289	Susan Clegg and Her Love Affairs	Anne Warner			
+59153	The Original Poems of Edward Edwin Foot, of Her Majesty's Customs, London	Edward Edwin Foot		o	
+72957	The aristocrats: being the impressions of the Lady Helen Pole during her sojourn in the Great North Woods as…	Gertrude Franklin Horn Atherton			
+37445	The Lady and Her Horse	T. A. Jenkins			
+8890	Mary Jane: Her Book	Clara Ingram Judson		+!c	
+58002	Bertha's Visit to Her Uncle in England; vol. 1 [of 3]	Mrs. Marcet		h	
+15899	Susan Clegg and Her Friend Mrs. Lathrop	Anne Warner		+u	
+35528	The Secret of the Sands; Or, The "Water Lily" and her Crew	Harry Collingwood		a	
+69651	Where England sets her feet: a romance	Bernard Capes		hl	
+16520	The Girl and Her Religion	Margaret Slattery		r	
+59702	Excursions to Cairo, Jerusalem, Damascus, and Balbec From the United States Ship Delaware, During Her Recent…	George Jones		ht	
+67928	The Cruise of the Royal Mail Steamer Dunottar Castle Round Scotland on Her Trial Trip	Walter Scott Dalgleish		t	4
+70446	Olivia: or, It was for her sake	Charles Garvice		+l	
+12584	Phebe, Her Profession	Anna Chapin Ray		+	
+75402	Her own people	B. M. Croker		+l	
+9635	The End of Her Honeymoon	Marie Belloc Lowndes		e	
+18682	A Declaration of the Causes, which mooved the chiefe Commanders of the Nauie of her most excellent Maiestie…	England and Wales. Sovereign		hz	
+65012	Disappeared From Her Home: A Novel	Catherine Louisa Pirkis		e	
+71668	Julia Cary and her kitten	M. E. Miller		+c	
+74340	In love's hands: or, For her heart's sake	Bertha M. Clay		+l	
+76043	Every woman her own flower gardener: A handy manual of flower gardening for ladies	S. O. Johnson		n	
+76337	Maid Margaret of Galloway: The life story of her whom four centuries have called "the fair maid of Galloway"	S. R. Crockett		+hl	4
+28149	Her Ladyship's Elephant	David Dwight Wells		lu	
+25453	How the Fairy Violet Lost and Won Her Wings	Marianne L. B. Ker		cfv	
+60138	Edith and Her Ayah, and Other Stories	A. L. O. E.		cry	
+20428	Bertha and Her Baptism	Nehemiah Adams		r	
+58003	Bertha's Visit to Her Uncle in England; vol. 2 [of 3]	Mrs. Marcet		c	
+59367	Guatemala and Her People of To-day	Nevin O. Winter		ht	5
+58660	Pussy and Her Language	Marvin R. Clark and Alphonse Leon Grimaldi		nu	
+77243	Dorcas Dene, detective: Her adventures	George R. Sims			
+65032	Wind in Her Hair	Kris Neville		+!x	
+63191	Winkie, the Wily Woodchuck: Her Many Adventures	Richard Barnum		+ac	
+76440	The history of Tabby, a favourite cat: As related by herself to her kitten	E. Smyth		c	
+56819	The Babes in the Basket; or, Daph and Her Charge	Sarah S. Baker		h	
+77881	Old Mexico and her lost provinces: A journey in Mexico, southern California, and Arizona by way of Cuba	William Henry Bishop			10
+32757	Tried for Her Life	Emma Dorothy Eliza Nevitte Southworth		+	
+76696	Little Eyebright and her pund o' care	Agnes Giberne		r	
+60005	Gambling; or, Fortuna, her temple and shrine.	James Harold Romain		q	
+15883	The London-Bawd: With Her Character and Life			u	
+69707	Princess Sukey: The story of a pigeon and her human friends	Marshall Saunders		+c	
+35949	The Girl in Her Teens	Margaret Slattery			
+78452	Lectures on ancient ethnography and geography, volume 2 (of 2): comprising Greece and her colonies, Epirus…	Barthold Georg Niebuhr			
+17888	Comfort Pease and her Gold Ring	Mary Eleanor Wilkins Freeman		+cy	
+64128	Her Serene Highness: A Novel	David Graham Phillips		+l	
+69929	The cowboy and the lady and her pa: A story of a fish out of water	Irvin S. Cobb		+lu	
+78828	Queen of the jesters, and her strange adventures in old Paris	Max Pemberton			2
+32637	The Envoy, Her	H. B. Fyfe		!x	
+70582	Her fairy prince	Gertrude Warden			
+78803	Jenny Lind the artist, 1820-1851: a memoir of Madame Jenny Lind Goldschmidt, her art-life and dramatic career…	Henry Scott Holland and W. S. Rockstro			3
+76985	Sally in her fur coat	Eliza Orne White		c	
+59354	Gloria: A Girl and Her Dad	Lilian Garis		+c	
+35714	How She Felt in Her First Corset, and Other Poems	Matthew W. Alderson		+o	
+58004	Bertha's Visit to Her Uncle in England; vol. 3 [of 3]	Mrs. Marcet		ch	
+70865	History of Zionism, 1600-1918, Vol. 2 (of 2)	Nahum Sokolow		h	9
+27238	Woodworking Tools 1600-1900	Peter C. Welsh		h	6
+70864	History of Zionism, 1600-1918, Vol. 1 (of 2)	Nahum Sokolow		h	13
+61660	Early voyages and travels in the Levant: I.—The diary of Master Thomas Dallam, 1599-1600. II.—Extracts from…	John Covel and Thomas Dallam		bht	
+48594	Touring in 1600: A Study in the Development of Travel as a Means of Education	E. S. Bates		ht	4
+4089	The American Nation: A History — Volume 1: European Background of American History, 1300-1600	Edward Potts Cheyney		h	
+70165	Elizabeth Hooton: First Quaker woman preacher (1600-1672)	Emily Manners		bh	
+47552	L'Illustration, No. 1600, 25 octobre 1873		fr	h	2
+4874	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1600-02	John Lothrop Motley		hz	
+4873	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1600	John Lothrop Motley		hz	
+20179	The Ship of Fools, Volume 1	Sebastian Brant		ou	7
+23203	Scenas Contemporaneas	Camilo Castelo Branco	pt		
+22471	The Fair Play Settlers of the West Branch Valley, 1769-1784	George D. Wolf		h	
+9624	Directions for Cookery, in its Various Branches	Eliza Leslie		+k	
+23034	Captain Canot; Or, Twenty Years of an African Slaver	Theodore Canot and Brantz Mayer		abh	
+23346	O Arrependimento	Camilo Castelo Branco	pt		
+37368	The Right to Privacy	Samuel D. Warren and Louis Dembitz Brandeis			
+49420	Brandelli	Olindo Guerrini	it		
+27353	Indian Conjuring	L. H. Branson			
+23345	A Gratidão	Camilo Castelo Branco	pt		
+16807	Falling in Love; With Other Essays on More Exact Branches of Science	Grant Allen		s	
+16425	Amor de Perdição: Memorias d'uma familia	Camilo Castelo Branco	pt		
+26988	Amor de Salvação	Camilo Castelo Branco	pt		
+47588	Friedrich Nietzsche	Georg Brandes		bq	
+26025	Carlota Angela	Camilo Castelo Branco	pt	l	
+40398	The Turn of the Balance	Brand Whitlock			
+27541	Agulha em Palheiro	Camilo Castelo Branco	pt		
+71928	The gunsmith's manual: A complete handbook for the American gunsmith, being a practical guide to all branches…	J. Parish Stelle and Wm. B. Harrison		h	
+42515	The book of the ladies	Pierre de Bourdeille Brantôme		bh	6
+52072	Life of Joseph Brant—Thayendanegea (Vol. I.)	William L. Stone		bh	
+20841	Os Pobres	Raul Brandão	pt		
+47950	Main Currents in Nineteenth Century Literature - 5. The Romantic School in France	Georg Brandes		h	
+48042	Main Currents in Nineteenth Century Literature - 6. Young Germany	Georg Brandes		h	
+47781	Main Currents in Nineteenth Century Literature - 2. The Romantic School in Germany	Georg Brandes			
+26913	O Assassino de Macario: Comedia em tres actos	Camilo Castelo Branco	pt	du	
+50724	William Shakespeare: A Critical Study	Georg Brandes			
+10066	Gunman's Reckoning	Max Brand		+ae	
+57517	Imported Americans	Broughton Brandenburg		!h	3
+8160	Recollections of My Childhood and Youth	Georg Brandes		b	
+57819	Other People's Money, and How the Bankers Use It	Louis Dembitz Brandeis		hi	
+8771	Jurgen: A Comedy of Justice	James Branch Cabell		!fvx	
+288	The Certain Hour (Dizain des Poëtes)	James Branch Cabell		!	
+49999	Eminent Authors of the Nineteenth Century: Literary Portraits	Georg Brandes		b	
+53353	Life of Joseph Brant—Thayendanegea (Vol. II)	William L. Stone		bhz	
+37887	Mexico, Aztec, Spanish and Republican, Vol. 1 of 2	Brantz Mayer		h	2
+16035	The Food of the Gods	Brandon Head		hk	4
+36669	Knitting, Crochet, and Netting, with Twelve Illustrations	Eléonore Riego de la Branchardière		+	
+39220	Vies des dames galantes	Pierre de Bourdeille Brantôme	fr		
+44052	Profitable Stock Exchange Investments	Henry Voorce Brandenburg & Co.		i	
+47892	Main Currents in Nineteenth Century Literature - 4. Naturalism in England	Georg Brandes			
+49538	Mexico, Aztec, Spanish and Republican, Vol. 2 of 2	Brantz Mayer		h	27
+22820	The crooked house	Brandon Fleming		+e	
+47794	Main Currents in Nineteenth Century Literature - 3. The Reaction in France	Georg Brandes		h	
+25835	The Branding Iron	Katharine Newlin Burt		+!	
+11639	Figures of Earth: A Comedy of Appearances	James Branch Cabell		!ax	
+1897	The Seventh Man	Max Brand		+a	
+40621	Little Tony of Italy	Madeline Brandeis		+c	8
+38918	Vignettes of Manhattan; Outlines in Local Color	Brander Matthews		y	
+20194	The Petticoat Commando: Boer Women in Secret Service	Johanna Brandt		!hz	
+47675	Main Currents in Nineteenth Century Literature - 1. The Emigrant Literature	Georg Brandes		h	
+40608	Mitz and Fritz of Germany	Madeline Brandeis		+ac	11
+16356	Brannon's Picture of The Isle of Wight	George Brannon		t	4
+10882	The Eagle's Shadow	James Branch Cabell		!l	
+27436	Brand Blotters	William MacLeod Raine		+a	
+12281	Cattle Brands: A Collection of Western Camp-Fire Stories	Andy Adams		ay	
+49505	The romance of the microscope: an interesting description of its uses in all branches of science, industry…	C. A. Ealand		hs	
+569	The Complete Works of Brann, the Iconoclast — Volume 12	William Cowper Brann		bh	
+31581	The Scarlet Lake Mystery: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!aex	
+9903	Way of the Lawless	Max Brand		+a	
+46463	Brani inediti dei Promessi Sposi, vol. 2	Alessandro Manzoni	it		
+37844	The Brontë Family, with special reference to Patrick Branwell Brontë. Vol. 2 of 2	Francis A. Leyland		bh	
+40277	The Little Indian Weaver	Madeline Brandeis		+c	2
+56894	Nancy Brandon's Mystery	Lilian Garis		+c	
+37843	The Brontë Family, with special reference to Patrick Branwell Brontë. Vol. 1 of 2	Francis A. Leyland		bh	
+41015	Shaun O'Day of Ireland	Madeline Brandeis		+acfv	3
+28457	Golden Stars in Tatting and Crochet	Eléonore Riego de la Branchardière			
+21891	The Brand of Silence: A Detective Story	Johnston McCulley		+!e	
+30733	The Fate of Felix Brand	Florence Finch Kelly			
+67026	Lives of Fair and Gallant Ladies. Vol 2.	Pierre de Bourdeille Brantôme		h	
+30401	The Flying Stingaree: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+567	The Complete Works of Brann, the Iconoclast — Volume 01	William Cowper Brann			
+28813	The Electronic Mind Reader: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!aex	
+32059	The Pirates of Shan: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+568	The Complete Works of Brann, the Iconoclast — Volume 10	William Cowper Brann		i	
+45497	Nancy Brandon	Lilian Garis		+c	
+11752	Chivalry: Dizain des Reines	James Branch Cabell		!h	
+17927	A Queda d'um Anjo: Romance	Camilo Castelo Branco	pt		
+47311	Wanderungen durch die Mark Brandenburg, Dritter Teil	Theodor Fontane	de	ht	
+39434	Vistas of New York	Brander Matthews		y	5
+49603	Moderne Geister: Literarische Bildnisse aus dem neunzehnten Jahrhundert	Georg Brandes	de		
+10886	The Untamed	Max Brand		+a	
+45728	The Happy Average	Brand Whitlock		l	
+31589	The Blue Ghost Mystery: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acex	
+11195	Alcatraz	Max Brand		a	
+76300	Lion yarn book: Describing latest creations in worsted work	Lion Brand Yarn		+	8
+33568	History of the War Between Mexico and the United States, with a Preliminary View of its Origin, Volume 1	Brantz Mayer		hz	
+28849	Smugglers' Reef: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+48310	Stephen H. Branch's Alligator, Vol. 1 no. 01, April 24, 1858			atu	
+62902	The 13th District: A Story of a Candidate	Brand Whitlock			
+40592	The Little Spanish Dancer	Madeline Brandeis		+c	9
+22463	Chivalry	James Branch Cabell		!h	7
+53729	In Partnership: Studies in story-telling	Brander Matthews and H. C. Bunner		+y	
+69779	Something about Eve: A comedy of fig-leaves	James Branch Cabell		!ux	
+16746	Inquiries and Opinions	Brander Matthews			
+40856	Little Philippe of Belgium	Madeline Brandeis		+c	4
+11880	Ronicky Doone	Max Brand		+a	
+47587	Anatole France	Georg Brandes		b	
+62624	O Bem e o Mal: Romance	Camilo Castelo Branco	pt		
+76893	Artistic embroidery: containing practical instructions in the ornamental branches of needlework	Ella Rodman Church		j	10
+32089	Memoir of Jared Sparks, LL.D.	Brantz Mayer		bh	
+61222	The Crochet Book, Fourth Series	Eléonore Riego de la Branchardière			
+47817	The Brand: A Tale of the Flathead Reservation	Therese Broderick		!a	
+33618	The Branding Needle; or, The Monastery of Charolles	Eugène Sue		h	
+48932	Stephen H. Branch's Alligator, Vol. 1 no. 04, May 15, 1858			hu	
+67043	The High Place: A Comedy of Disenchantment	James Branch Cabell		!x	5
+51042	The Nakimu Caves, Glacier Dominion Park, B. C.	Canada. National Parks Branch		nst	
+63364	Dramatische Werken: De comedie der liefde; Brand; Peer Gynt	Henrik Ibsen	nl	+d	
+17134	Taboo	James Branch Cabell		!fuv	
+12436	The Night Horseman	Max Brand		+a	
+16174	The Gun-Brand	James B. Hendryx		+!a	
+9488	The Line of Love; Dizain des Mariages	James Branch Cabell		!l	
+39618	Humus	Raul Brandão	pt		
+35762	Memórias	Raul Brandão	pt	b	
+45618	Deadwood Dick Jr. Branded; or, Red Rover at Powder Pocket.	Edward L. Wheeler		+a	
+48931	Stephen H. Branch's Alligator, Vol. 1 no. 03, May 8, 1858			u	
+30176	O Carrasco de Victor Hugo José Alves	Camilo Castelo Branco	pt	h	
+25923	Brandon of the Engineers	Harold Bindloss		+ah	
+27364	A Filha do Arcediago	Camilo Castelo Branco	pt		
+49051	Stephen H. Branch's Alligator, Vol. 1 no. 07, June 5, 1858			u	
+26103	Annos de Prosa; A Gratido; O Arrependimento	Camilo Castelo Branco	pt		
+55015	Stephen H. Branch's Alligator, Vol. 1 no. 23, September 25, 1858			h	
+40664	The Wee Scotch Piper	Madeline Brandeis		+c	
+40806	Little Jeanne of France	Madeline Brandeis		+ch	9
+72661	Playwrights on playmaking: and other studies of the stage	Brander Matthews		d	
+34952	Nas trevas: Sonetos sentimentaes e humoristicos	Camilo Castelo Branco	pt	o	
+10601	The Rangeland Avenger	Max Brand		+a	
+49020	Stephen H. Branch's Alligator, Vol. 1 no. 05, May 22, 1858			u	
+9608	The Cords of Vanity: A Comedy of Shirking	James Branch Cabell		!u	
+26110	O Olho de Vidro	Camilo Castelo Branco	pt	h	
+66234	The Abergeldie Winter Book	Eléonore Riego de la Branchardière			
+36790	A Book About the Theater	Brander Matthews		dj	3
+22977	Lagrimas Abençoadas	Camilo Castelo Branco	pt		
+9663	Domnei: A Comedy of Woman-Worship	James Branch Cabell		!l	
+67648	Forty Years of It	Brand Whitlock		bh	
+67744	The Silver Stallion: A Comedy of Redemption	James Branch Cabell		!x	
+32269	The Caves of Fear: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+32270	The Golden Skull: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+54877	Stephen H. Branch's Alligator, Vol. 1 no. 13, July 17, 1858			u	
+70664	O sangue	Camilo Castelo Branco	pt		
+24463	Noites de insomnia, offerecidas a quem não póde dormir. Nº 01 (de 12)	Camilo Castelo Branco	pt		
+29435	O que fazem mulheres: Romance philosophico	Camilo Castelo Branco	pt		
+17014	The War Chief of the Six Nations: A Chronicle of Joseph Brant	Louis Aubrey Wood		bh	
+20044	Riders of the Silences	Max Brand		+a	
+34756	Livro de Consolação: Romance	Camilo Castelo Branco	pt		
+68868	Bulldog	Max Brand		+a	
+9829	The Jewel Merchants: A Comedy in One Act	James Branch Cabell		!du	
+10324	Bull Hunter	Max Brand		+a	
+46031	Brani inediti dei Promessi Sposi, vol. 1	Alessandro Manzoni	it	h	
+67596	The Gold Brick	Brand Whitlock			
+49021	Stephen H. Branch's Alligator, Vol. 1 no. 06, May 29, 1858			h	
+54806	Stephen H. Branch's Alligator, Vol. 1 no. 10, June 26, 1858			b	
+19472	Branded	Francis Lynde		e	
+31598	The Egyptian Cat Mystery: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acex	
+48930	Stephen H. Branch's Alligator, Vol. 1 no. 02, May 1, 1858			hu	
+33066	The Garden of Eden	Max Brand		+a	
+33793	The Seven-Branched Candlestick: The Schooldays of Young American Jew	Gilbert W. Gabriel		+	
+10041	The Rivet in Grandfather's Neck: A Comedy of Limitations	James Branch Cabell		!u	
+29740	A Neta do Arcediago	Camilo Castelo Branco	pt		
+54894	Stephen H. Branch's Alligator, Vol. 1 no. 15, July 31, 1858			eu	
+45937	Polnische Geschichte	Clemens Brandenburger	de	h	
+50925	A Visit to Newfoundland	Mary Lydia Branch		t	
+9925	Black Jack	Max Brand		+	
+31694	Estrellas Funestas	Camilo Castelo Branco	pt		
+49052	Stephen H. Branch's Alligator, Vol. 1 no. 08, June 12, 1858			u	
+32454	Calvert and Penn	Brantz Mayer		h	
+8715	Gallantry: Dizain des Fetes Galantes	James Branch Cabell		!uy	
+68905	A brazileira de Prazins: scenas do Minho.	Camilo Castelo Branco	pt		3
+15008	Свет	Branislav Nušić	sr	du	
+11093	Trailin'!	Max Brand		+a	
+49053	Stephen H. Branch's Alligator, Vol. 1 no. 09, June 19, 1858			hu	
+54834	Stephen H. Branch's Alligator, Vol. 1 no. 12, July 10, 1858			h	
+30461	A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola	Camilo Castelo Branco	pt	dl	
+54978	Stephen H. Branch's Alligator, Vol. 1 no. 17, August 14, 1858			bh	
+23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	pt	o	
+9791	Harrigan	Max Brand		+a	
+32038	The Flaming Mountain: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+37029	Americanisms and Briticisms; with other essays on other isms	Brander Matthews			
+31495	The Wailing Octopus: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+77608	A brand new world	Ray Cummings		!	
+24514	Luiz de Camões: notas biograficas	Camilo Castelo Branco	pt	b	
+55090	Stephen H. Branch's Alligator, Vol. 1 no. 20, September 4, 1858			hu	
+72292	Joseph Hergesheimer, an essay in interpretation	James Branch Cabell		!	
+27350	Noites de insomnia, offerecidas a quem não póde dormir. Nº 06 (de 12)	Camilo Castelo Branco	pt	h	
+55007	Stephen H. Branch's Alligator, Vol. 1 no. 21, September 11, 1858			hu	
+54818	Stephen H. Branch's Alligator, Vol. 1 no. 11, July 3, 1858			ou	
+45499	Brand	Henrik Ibsen	fi	d	
+28207	Noites de insomnia, offerecidas a quem não póde dormir. Nº 12 (de 12)	Camilo Castelo Branco	pt	hq	
+29047	Captain Brand of the "Centipede"	H. A. Wise		a	
+61217	1,492,633 Marlon Brandos	Vance Aandahl		+xy	
+67306	The Laughter of Slim Malone	Max Brand		a	
+11510	Fascinating San Francisco	Fred Brandt and Andrew Y. Wood		hjkt	
+28155	Noites de insomnia, offerecidas a quem não póde dormir. Nº 09 (de 12)	Camilo Castelo Branco	pt		
+24957	Noites de insomnia, offerecidas a quem não póde dormir. Nº 03 (de 12)	Camilo Castelo Branco	pt		
+25844	Voltareis ó Christo?	Camilo Castelo Branco	pt		
+36333	Little Erik of Sweden	Madeline Brandeis		+ac	
+66146	The Cream of the Jest: A comedy of evasions	James Branch Cabell		!x	
+57530	Volcanoes of the United States	Steven R. Brantley		s	6
+29417	D. Antonio Alves Martins: bispo de Vizeu: esboço biographico	Camilo Castelo Branco	pt	bh	
+64306	Artificial fire-works: improved to the modern practice, from the minutest to the highest branches	Robert Jones		h	
+26017	O Regicida	Camilo Castelo Branco	pt	hl	
+37180	Penelope Brandling: A Tale of the Welsh coast in the Eighteenth Century	Vernon Lee		hw	
+24691	O vinho do Porto: processo de uma bestialidade ingleza	Camilo Castelo Branco	pt	u	
+67503	Parts of Speech: Essays on English	Brander Matthews			
+68932	O esqueleto: Romance	Camilo Castelo Branco	pt		
+59292	Voltaire	Georg Brandes	sv	bh	
+25846	O General Carlos Ribeiro	Camilo Castelo Branco	pt		
+73212	In de Hollandsche Branding: Een Jongensboek van de Zee	Jan Feith	nl	ac	3
+74748	Straws and prayer-books; dizain des diversions	James Branch Cabell		!qu	
+24464	Noites de insomnia, offerecidas a quem não póde dormir. Nº 02 (de 12)	Camilo Castelo Branco	pt		
+55004	Stephen H. Branch's Alligator, Vol. 1 no. 18, August 21, 1858			hu	
+58335	The Knitting Book	Eléonore Riego de la Branchardière			2
+63461	O Romance de um Homem Rico	Camilo Castelo Branco	pt		
+19375	A senhora Rattazzi	Camilo Castelo Branco	pt	u	
+57767	The Andalusian Knitting and Netting Book	Eléonore Riego de la Branchardière		+	
+27820	Noites de insomnia, offerecidas a quem não póde dormir. Nº 07 (de 12)	Camilo Castelo Branco	pt	h	
+32003	A espada de Alexandre	Camilo Castelo Branco	pt	q	
+10218	Stauder	G. N. Brandt	da	n	
+33498	Bransford of Rainbow Range	Eugene Manlove Rhodes		+a	
+28310	Scenas da Foz	Camilo Castelo Branco	pt		
+65778	A Sagebrush Cinderella	Max Brand		+l	
+17914	Mistress Branican	Jules Verne	fr	a	
+25114	Noites de insomnia, offerecidas a quem não póde dormir. Nº 04 (de 12)	Camilo Castelo Branco	pt		
+28206	Noites de insomnia, offerecidas a quem não póde dormir. Nº 11 (de 12)	Camilo Castelo Branco	pt		
+31233	Rittmeister Brand; Bertram Vogelweid	Marie von Ebner-Eschenbach	de	+	
+32586	O condemnado, drama em tres actos e quatro quadros;	Camilo Castelo Branco	pt	d	
+33788	Estrellas Propícias	Camilo Castelo Branco	pt		
+31346	Camillo Castello Branco	Antonio da Silva Pinto	pt	b	
+28128	Noites de insomnia, offerecidas a quem não póde dormir. Nº 08 (de 12)	Camilo Castelo Branco	pt		
+77100	The handsome Brandons	Katharine Tynan		l	
+26803	King Hacon's Death, and Bran and the Black Dog: Two Ballads			fov	
+28201	Noites de insomnia, offerecidas a quem não póde dormir. Nº 10 (de 12)	Camilo Castelo Branco	pt		
+24339	Suicida	Camilo Castelo Branco	pt		
+77151	The olive branch, and other stories	A. L. O. E.			3
+27084	Noites de insomnia, offerecidas a quem não póde dormir. Nº 05 (de 12)	Camilo Castelo Branco	pt	bh	
+32381	Christo não volta (Resposta ao «Voltareis, ó Christo?» de Camillo Castello-Branco)	Alberto Pimentel	pt		
+64530	Spacemen are born	Bolling Branham		x	
+77295	Brandon Coyle's wife: a sequel to "A skeleton in the closet"	Emma Dorothy Eliza Nevitte Southworth			3
+78264	From the hidden way: Dizain des Échos	James Branch Cabell		!	
+18583	Brancas; Les amours de Quaterquem	Alfred Assollant	fr	+l	
+58548	The Descent of the Branch into the Waters of Sorrow, to Bring up the Election of Grace	J. Church		r	
+22616	Salve, Rei!	Camilo Castelo Branco	pt	o	
+63918	Bob Hazard, dam builder	Carl Brandt		+a	
+65660	De millioenen uit Deli	J. van den Brand	nl	h	
+27941	Supplemento ao n.º 7 das Insomnias de Camillo Castello Branco	Anselmo de Moraes	pt	b	
+65305	Christmas Magic for All Your Gifts, Using "Scotch" Brand Tapes and "Sasheen" Brand Ribbon	Minnesota Mining and Manufacturing Company			4
+77373	Fire brands	W. C. Tuttle		!	
+69471	Onnen maille: Romaani	Max Brand	fi	a	
+72633	Eight brand new bits of Christmas cheer	John Kendrick Bangs		o	
+58388	Colored Branches of the Louisville Free Public Library	Louisville Free Public Library		h	
+32296	Pero da Covilhan: Episodio Romantico do Seculo XV	Zephyrino Brandão	pt	ahl	
+65681	Nog eens: de millioenen uit Deli	J. van den Brand	nl	h	
+78531	Lord Lister No. 0338: De brand in de chemische fabriek	Kurt Matull and others	nl	!	
+56992	Stephen H. Branch's Alligator, Vol. 1 no. 14, July 24, 1858	Stephen H. Branch		eu	
+78657	Bransford in Arcadia: or, The little eohippus	Eugene Manlove Rhodes			
+2662	Under the Greenwood Tree; Or, The Mellstock Quire	Thomas Hardy		jl	
+41200	The Voyages of Pedro Fernandez de Quiros, 1595 to 1606. Volume 1	Pedro Fernandes de Queirós		aht	
+46051	South American Jungle Tales	Horacio Quiroga		+cy	
+54064	La cruz en América (Arqueología Argentina)	Adán Quiroga	es	h	6
+42247	Nuts to crack; or Quips, quirks, anecdote and facete of Oxford and Cambridge Scholars	Richard Gooch		hu	
+41713	Quips and Quiddities: A Quintessence of Quirks, Quaint, Quizzical, and Quotable			+u	
+45740	The Boy Scouts of Lakeville High	Leslie W. Quirk		+ac	
+19166	The Quirt	B. M. Bower		+	
+20852	Descripcion del rio Paraguay, desde la boca del Xauru hasta la confluencia del Parana	José Quiroga	es	ht	
+57735	Kelion Franklin Peddicord of Quirk's Scouts, Morgan's Kentucky Cavalry, C. S. A.	India W. P. Logan		bhz	
+56995	The Campaign of Waterloo: A Military History	John Codman Ropes		hz	
+54294	Charlie Codman's Cruise: A Story for Boys	Horatio Alger		+ac	
+26446	The Trial and Execution, for Petit Treason, of Mark and Phillis, Slaves of Capt. John Codman	Abner Cheney Goodell		h	
+7932	Brook Farm: Historic and Personal Memoirs	John Thomas Codman		bh	
+28704	Free Ships: The Restoration of the American Carrying Trade	John Codman		hi	
+36332	An Address Delivered at the Interment of Mrs. Harriet Storrs, Consort of Rev. Richard S. Storrs, Braintree…	John Codman		br	
+31511	A History of Witchcraft in England from 1558 to 1718	Wallace Notestein		!h	
+14442	Memoirs of Major Alexander Ramkins (1718)	Daniel Defoe		abhz	
+36137	The Preface to the Aeneis of Virgil (1718)	Joseph Trapp			
+43572	A Commentary to Kant's 'Critique of Pure Reason'	Norman Kemp Smith		!q	
+21984	Kemps Nine Daies Wonder: Performed in a Daunce from London to Norwich	William Kemp		btu	
+47748	The reason why: a careful collection of many hundreds of reasons for things which, though generally believed…	Robert Kemp Philp		s	5
+31422	The Kempton-Wace Letters	Jack London and Anna Strunsky Walling		+!l	
+15415	Tramping on Life	Harry Kemp		+!b	
+72882	The face of China: Travels in east, north, central and western China	E. G. Kemp		t	17
+60377	The Following of Christ, in Four Books	à Kempis Thomas		qr	
+78164	The practical housewife: A complete encyclopædia of domestic economy and family medical guide	Robert Kemp Philp			
+16759	The Chronicle of the Canons Regular of Mount St. Agnes	à Kempis Thomas		hr	
+57824	L'imitation de Jésus-Christ	à Kempis Thomas	fr	qr	
+39606	Ande Trembath: A Tale of Old Cornwall England	Matthew Stanley Kemp		h	
+71965	The face of Manchuria, Korea, & Russian Turkestan	E. G. Kemp		ht	3
+31843	Of Six Mediæval Women; To Which Is Added A Note on Mediæval Gardens	Alice Kemp-Welch		bh	2
+71727	Chinese mettle	E. G. Kemp		!ht	3
+18748	Transactions of the American Society of Civil Engineers, Vol. LXX, Dec. 1910	A. Kempkey		hj	
+62449	Maximilian in Mexico	J. Kemper		hz	
+57849	The Battle of San Jacinto and the San Jacinto Campaign	Louis Wiltz Kemp and Edward W. Kilman		!hz	
+45664	Gedichte	Friederike Kempner	de	+o	
+61410	An Attempt to Analyse the Automaton Chess Player of Mr. De Kempelen	Robert Willis			
+17681	Lippa: a novel	Beatrice Kemp		!l	
+41544	Leadwork, Old and Ornamental and for the most part English	W. R. Lethaby		hj	4
+66260	Londinium, Architecture and the Crafts	W. R. Lethaby		hj	9
+66302	The Church of Sancta Sophia, Constantinople: A Study of Byzantine Building	W. R. Lethaby and Harold Swainson		hjr	12
+40271	London Before the Conquest	W. R. Lethaby		h	4
+58338	The life and correspondence of Sir Anthony Panizzi, K.C.B., Vol. 1 (of 2)	Louis Fagan		bh	3
+59552	The life and correspondence of Sir Anthony Panizzi, K.C.B., Vol. 2 (of 2)	Louis Fagan		bh	2
+63374	Confessions of a railroad signalman	James O. Fagan		bh	
+26822	La Pupille	Fagan	fr	+dlu	
+24717	Danger! A True History of a Great City's Wiles and Temptations	William F. Howe and Abraham H. Hummel		eh	
+13811	Peter Stuyvesant, the Last Dutch Governor of New Amsterdam	John S. C. Abbott		bh	
+28776	Stuyvesant: A Franconia Story	Jacob Abbott		+c	
+65159	Talks with Tolstoi	Aleksandr Borisovich Golʹdenveĭzer		!bq	
+69689	A Pál-utcai fiúk: Regény kis diákok számára	Ferenc Molnár	hu	c	4
+53978	Veien til Skjønhed, Sundhed og et Langt Liv	Boyd Laynard	no		
+23039	Marit Skjölte	Kristofer Janson	fi		
+64511	Black Priestess of Varda	Erik Fennel		x	
+72037	Odyssey of a hero	Vardis Fisher		+!	
+75920	Kardinaalin nuuskarasia	Henry Harland	fi	l	
+15969	Mestarin nuuskarasia	Robert Kiljander	fi	du	
+71440	Aarniometsän tytär: Seikkailukertomus intiaaneista ja uudisasukkaista Pohjois-Amerikan vapaussodan ajoilta	Charles R. Kenyon	fi	ahl	
+14733	Elämän hawainnoita 01: Uudistalo; Halla=aamuna; Mökin Maiju; Noidan rangaistus	Pietari Päivärinta	fi		
+63617	The Ultimate Eve	H. Sanford Effron		!x	
+56854	A kik kétszer halnak meg (1. rész)	Mór Jókai	hu	h	
+56855	A kik kétszer halnak meg (2. rész)	Mór Jókai	hu		

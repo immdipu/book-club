@@ -1,384 +1,384 @@
 lets-read/a8e720f3-0b65-4318-b69a-33b204c8b9ae	Kantaji Temple	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/a8e720f3-0b65-4318-b69a-33b204c8b9ae/কান্তজির-মন্দির_eng_PORTRAIT_V12024.04.03T102639+0000.pdf	https://letsread-images.hamropatro.com/Myox7wkdYfBDaXUHKHYxEOqBjwo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a5517968-4c1d-42c8-b4c0-d276a5c7e183.jpg
-46873	Zum ewigen Frieden: Ein philosophischer Entwurf	Immanuel Kant	de	hq
-49543	Kant's gesammelte Schriften. Band V. Kritik der praktischen Vernunft.	Immanuel Kant	de	q
-43572	A Commentary to Kant's 'Critique of Pure Reason'	Norman Kemp Smith		!q
-41197	Beobachtungen über das Gefühl des Schönen und Erhabenen	Immanuel Kant	de	q
-56182	Die Religion innerhalb der Grenzen der bloßen Vernunft	Immanuel Kant	de	qr
-47880	The Philosophy of Immanuel Kant	A. D. Lindsay		q
-36076	Träume eines Geistersehers, erläutert durch Träume der Metaphysik	Immanuel Kant	de	q
-7078	Kanteletar: Suomen kansan wanhoja lauluja ja wirsiä		fi	fov
-46060	Of the Injustice of Counterfeiting Books	Immanuel Kant		q
-38754	Was heißt: sich im Denken orientieren?	Immanuel Kant	de	q
-15780	An Outline of the History of Christian Thought Since Kant	Edward Caldwell Moore		hqr
-24763	La Kantistino	Wilhelm Hauff	eo	!e
-38295	Von der Macht des Gemüts, durch den bloßen Vorsatz seiner krankhaften Gefühle Meister zu sein	Immanuel Kant	de	q
-31276	Heinrich von Kleist und die Kantische Philosophie	Ernst Cassirer	de	q
-38982	Dictatorship vs. Democracy (Terrorism and Communism): a reply to Karl Kantsky	Leon Trotsky		hq
-35192	Kant und Goethe	Georg Simmel	de	q
-32701	Kant's Theory of Knowledge	H. A. Prichard		q
-67499	Kennisleer contra Materie-Realisme: Bijdrage tot "Kritiek" en Kantbegrip	Leo Polak	nl	q
-44938	Jälkipoimintoja 3: Kanttilaiset; Muistelmia katovuosilta	Pietari Päivärinta	fi	h
-45985	Kantelettaren tutkimuksia 1	Julius Krohn	fi	fov
-38755	Über die Vulkane im Monde	Immanuel Kant	de	s
-45986	Kantelettaren tutkimuksia 2	Julius Krohn	fi	fov
-50117	Kukkia Kantelettaren kaskilta	Kaarlo Koskimies	fi	fov
-53461	Ikuiseen rauhaan: Valtio-oikeudellinen tutkielma	Immanuel Kant	fi	!hq
-67952	Kant-breviarium: Kant világnézete és életfelfogása	Immanuel Kant	hu	q
-48176	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, I	Elias Lönnrot	fi	fov
-68216	Kant prolegomenái minden leendő metafizikához	Immanuel Kant	hu	q
-48177	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, II	Elias Lönnrot	fi	fov
-48202	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, IV	Elias Lönnrot	fi	fov
-48201	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, III	Elias Lönnrot	fi	fov
-73837	Kantopään lukuhuoneella: Kansannäytelmä kahdessa näytöksessä	Väinö Kataja	fi	d
+46873	Zum ewigen Frieden: Ein philosophischer Entwurf	Immanuel Kant	de	hq	
+49543	Kant's gesammelte Schriften. Band V. Kritik der praktischen Vernunft.	Immanuel Kant	de	q	
+43572	A Commentary to Kant's 'Critique of Pure Reason'	Norman Kemp Smith		!q	
+41197	Beobachtungen über das Gefühl des Schönen und Erhabenen	Immanuel Kant	de	q	
+56182	Die Religion innerhalb der Grenzen der bloßen Vernunft	Immanuel Kant	de	qr	
+47880	The Philosophy of Immanuel Kant	A. D. Lindsay		q	
+36076	Träume eines Geistersehers, erläutert durch Träume der Metaphysik	Immanuel Kant	de	q	
+7078	Kanteletar: Suomen kansan wanhoja lauluja ja wirsiä		fi	fov	
+46060	Of the Injustice of Counterfeiting Books	Immanuel Kant		q	
+38754	Was heißt: sich im Denken orientieren?	Immanuel Kant	de	q	
+15780	An Outline of the History of Christian Thought Since Kant	Edward Caldwell Moore		hqr	
+24763	La Kantistino	Wilhelm Hauff	eo	!e	
+38295	Von der Macht des Gemüts, durch den bloßen Vorsatz seiner krankhaften Gefühle Meister zu sein	Immanuel Kant	de	q	
+31276	Heinrich von Kleist und die Kantische Philosophie	Ernst Cassirer	de	q	
+38982	Dictatorship vs. Democracy (Terrorism and Communism): a reply to Karl Kantsky	Leon Trotsky		hq	
+35192	Kant und Goethe	Georg Simmel	de	q	
+32701	Kant's Theory of Knowledge	H. A. Prichard		q	
+67499	Kennisleer contra Materie-Realisme: Bijdrage tot "Kritiek" en Kantbegrip	Leo Polak	nl	q	
+44938	Jälkipoimintoja 3: Kanttilaiset; Muistelmia katovuosilta	Pietari Päivärinta	fi	h	
+45985	Kantelettaren tutkimuksia 1	Julius Krohn	fi	fov	
+38755	Über die Vulkane im Monde	Immanuel Kant	de	s	
+45986	Kantelettaren tutkimuksia 2	Julius Krohn	fi	fov	
+50117	Kukkia Kantelettaren kaskilta	Kaarlo Koskimies	fi	fov	
+53461	Ikuiseen rauhaan: Valtio-oikeudellinen tutkielma	Immanuel Kant	fi	!hq	
+67952	Kant-breviarium: Kant világnézete és életfelfogása	Immanuel Kant	hu	q	
+48176	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, I	Elias Lönnrot	fi	fov	
+68216	Kant prolegomenái minden leendő metafizikához	Immanuel Kant	hu	q	
+48177	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, II	Elias Lönnrot	fi	fov	
+48202	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, IV	Elias Lönnrot	fi	fov	
+48201	Kantele Taikka Suomen Kansan sekä Wanhoja että Nykyisempiä Runoja ja Lauluja, III	Elias Lönnrot	fi	fov	
+73837	Kantopään lukuhuoneella: Kansannäytelmä kahdessa näytöksessä	Väinö Kataja	fi	d	
 lets-read/202d46d3-2445-4848-8358-5c62eb81f6e3	Momo's Timetable	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/202d46d3-2445-4848-8358-5c62eb81f6e3/ពេលវេលារបស់មូមូ_eng_PORTRAIT_V12024.04.03T165014+0000.pdf	https://letsread-images.hamropatro.com/2iRgBnQgWaHXpQ5pRhPyir_Z1pM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/8e1b0a7c-16c9-4eed-9e98-941cab0c8622.jpg
 lets-read/7bbbb14e-0b06-4867-af95-9b179a91bdc3	Momo and the Crab	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/7bbbb14e-0b06-4867-af95-9b179a91bdc3/Momo-lan-Yuyu_eng_PORTRAIT_V12024.04.03T145120+0000.pdf	https://letsread-images.hamropatro.com/sdrf7iQplv4A0gYJM661u7xfE54=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fa7ec2a5-0427-4427-b6ab-c40686c019b9.jpg
-33051	Momotaro; or, Little Peachling			acfv
+33051	Momotaro; or, Little Peachling			acfv	
 lets-read/36daf59f-020a-4458-93d8-89e63a6acc9d	Cicada Sings	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/36daf59f-020a-4458-93d8-89e63a6acc9d/Cicada-Sings_eng_PORTRAIT_V12024.08.15T160801+0000.pdf	https://letsread-images.hamropatro.com/OD4ZRgnEx3Ysb4YTnss8ECeJcSk=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/d724dc1e-f203-4ca0-8ba5-6c4087bb7982.jpg
-59315	The Periodical Cicada, "the 17-year Locust"	United States. Department of Agriculture		ns
+59315	The Periodical Cicada, "the 17-year Locust"	United States. Department of Agriculture		ns	
 lets-read/5c4392c1-9e78-4068-82f5-b42dd2cf4517	I Am Not Afraid!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5c4392c1-9e78-4068-82f5-b42dd2cf4517/I-Am-Not-Afraid!_eng_PORTRAIT_V12024.04.04T022824+0000.pdf	https://letsread-images.hamropatro.com/bu4_C0oAbJ_Vmo2QFuzVWT4fM9k=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/452067a5-d56e-4be7-9ff6-efbd8bfed5b1.jpg
-2709	The Man Who Was Afraid	Maksim Gorky		+
-73421	Be not afraid: Stories from the New Testament	Catharine Shaw		+cr
-47285	Sindbad the Sailor, & Other Stories from the Arabian Nights			afv
-46449	The Manufacture of Paper	R. W. Sindall		hs
-22570	Wo Gritlis Kinder hingekommen sind	Johanna Spyri	de	c
-43287	Father Thrift and His Animal Friends	Joseph C. Sindelar		+c
-76982	Folk tales of Sind and Guzarat	C. A. Kincaid		frv
-61354	Die fünf Waldstädte: Ein Buch für Menschen, die jung sind	Paul Keller	de	+c
-20888	The Blood of the Conquerors	Harvey Fergusson		!h
-55870	A History of Architecture in all Countries, Volumes 1 and 2, 3rd ed.	James Fergusson		hj
-54620	Rude Stone Monuments in All Countries: Their Age and Uses	James Fergusson		hj
-4223	The Mystery of a Hansom Cab	Fergus Hume		e
-8646	An Essay on the History of Civil Society, Eighth Edition	Adam Ferguson		hq
-55511	The Silver Bullet	Fergus Hume		+e
-23474	The Bishop's Secret	Fergus Hume		e
-60619	Astronomy Explained Upon Sir Isaac Newton's Principles	James Ferguson		s
-55872	A History of Architecture in All Countries, Volume 2, 3rd ed.	James Fergusson		hj
-55871	A History of Architecture in all Countries, Volume 1, 3rd ed.	James Fergusson		hj
-51374	The golden gems of life: or, Gathered jewels for the home circle	Smith C. Ferguson and Emory Adams Allen		
-19069	The Silent House	Fergus Hume		+e
-35900	The River-Names of Europe	Robert Ferguson		+h
-41071	A Son of Perdition: An Occult Romance	Fergus Hume		+lx
-43288	The Third Volume	Fergus Hume		+e
-56080	The Fever of Life	Fergus Hume		+
-40411	The Potter's Craft: A Practical Guide for the Studio and Workshop	Charles Fergus Binns		j
-36346	The Mandarin's Fan	Fergus Hume		+el
-55457	A Creature of the Night: An Italian Enigma	Fergus Hume		e
-56241	The Indian Bangle	Fergus Hume		+el
-53578	The Mausoleum at Halicarnassus Restored in Conformity With the Recently Discovered Remains	James Fergusson		hj
-4531	The Secret Passage	Fergus Hume		+e
-24769	The Opal Serpent	Fergus Hume		+e
-55309	The Crimson Cryptogram: A Detective Story	Fergus Hume		+e
-55378	Miss Mephistopheles: A Novel	Fergus Hume		+
-42056	The Red Window	Fergus Hume		+e
-15356	Red Money	Fergus Hume		+
-56177	The Island of Fantasy: A Romance	Fergus Hume		l
-2989	Garrison's finish: A romance of the race-course	W. B. M. Ferguson		+!l
-71700	The chronicles of Fairy land	Fergus Hume		+acfx
-4946	Madame Midas	Fergus Hume		h
-55956	The Lost Parchment: A Detective Story	Fergus Hume		+e
-55510	Lady Jim of Curzon Street: A Novel	Fergus Hume		
-37520	Surnames as a Science	Robert Ferguson		h
-55404	The Man with a Secret: A Novel	Fergus Hume		
-56230	The Amethyst Cross	Fergus Hume		+el
-43189	The Harlequin Opal: A Romance. Vol. 3 (of 3)	Fergus Hume		al
-54979	The Yellow Holly	Fergus Hume		+e
-55101	The White Room	Fergus Hume		+e
-55376	The Piccadilly Puzzle: A Mysterious Story	Fergus Hume		+e
-55960	The Lady from Nowhere: A Detective Story	Fergus Hume		+e
-56081	A Traitor in London	Fergus Hume		+e
-55102	The Wooden Hand: A Detective Story	Fergus Hume		+e
-55137	The Mystery Queen	Fergus Hume		+e
-55305	The Black Patch	Fergus Hume		+e
-56243	The Mikado Jewel	Fergus Hume		+e
-56432	The Peacock of Jewels	Fergus Hume		+e
-55617	Monsieur Judas: A Paradox	Fergus Hume		+e
-55417	The Gentleman Who Vanished: A Psychological Phantasy	Fergus Hume		ex
-55831	The Spider	Fergus Hume		+e
-55571	Whom God Hath Joined: A Question of Marriage	Fergus Hume		
-55783	Tracked by a Tattoo: A Mystery	Fergus Hume		+e
-56087	In Queer Street	Fergus Hume		+e
-43187	The Harlequin Opal: A Romance. Vol. 1 (of 3)	Fergus Hume		+al
-55689	The Clock Struck One	Fergus Hume		+el
-43188	The Harlequin Opal: A Romance. Vol. 2 (of 3)	Fergus Hume		+al
-27630	A Princess in Calico	Edith Ferguson Black		+
-56242	The Gates of Dawn	Fergus Hume		+l
-55782	The Turnpike House	Fergus Hume		+
-18587	The Chums of Scranton High	Donald Ferguson		c
-55311	The Girl from Malta	Fergus Hume		+el
-55961	The Millionaire Mystery	Fergus Hume		+e
-13251	The Chums of Scranton High on the Cinder Path	Donald Ferguson		ac
-56233	The Purple Fern	Fergus Hume		+e
-63503	Greek Imperialism	William Scott Ferguson		h
-56237	The Pink Shop	Fergus Hume		+e
-55748	The Red Bicycle	Fergus Hume		+e
-12941	The Scranton High Chums on the Cinder Path	Donald Ferguson		ac
-68133	The history of the proceedings in the case of Margaret, commonly called Peg, only lawful sister to John Bull…	Adam Ferguson		h
-55348	The Red-headed Man	Fergus Hume		+e
-17433	Arkansas Governors and United States Senators	John L. Ferguson		!bh
-69857	Pride and Passion: Robert Burns, 1759-1796	J. De Lancey Ferguson		!bh
-56356	The Scarlet Bat: A Detective Story	Fergus Hume		+e
-55312	The Rainbow Feather	Fergus Hume		+el
-10037	A Beautiful Possibility	Edith Ferguson Black		+
-55642	The Sacred Herb	Fergus Hume		+e
-55795	The Sealed Message	Fergus Hume		+al
-71203	Father Tom and the Pope: Or, a night in the Vatican	Samuel Ferguson		ru
-35240	A Woman's Burden: A Novel	Fergus Hume		+e
-34835	The Pagan's Cup	Fergus Hume		+
-55310	The Lone Inn: A Mystery	Fergus Hume		+e
-55313	The Vanishing of Tera	Fergus Hume		+e
-35146	The Solitary Farm	Fergus Hume		+e
-55420	For the Defence	Fergus Hume		+
-34531	The Pilgrim's Shell; Or, Fergan the Quarryman: A Tale from the Feudal Times	Eugène Sue		h
-13250	The Chums of Scranton High at Ice Hockey	Donald Ferguson		c
-12940	The Chums of Scranton High out for the Pennant	Donald Ferguson		c
-28147	Letters on the Cholera Morbus.	J. Gillkrest and William Fergusson		
-56385	Jonah's Luck	Fergus Hume		+e
-71922	Essays in American history	Henry Ferguson		h
-26063	A Coin of Edward VII: A Detective Story	Fergus Hume		+e
-56841	The Disappearing Eye	Fergus Hume		+e
-66587	Cliquot: A Racing Story of Ideal Beauty	Kate Lee Ferguson		+al
-77438	The Black Company: A mystery story	W. B. M. Ferguson		!l
-3154	The Surprising Adventures of Baron Munchausen	Rudolf Erich Raspe		au
-58566	Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger	Ingersoll Lockwood		ax
-57094	The Autobiography of Lieutenant-General Sir Harry Smith, Baronet of Aliwal on the Sutlej, G.C.B.	Harry George Wakelyn Smith		bhz
-46455	Life on a Mediaeval Barony	William Stearns Davis		h
-5182	The Old English Baron: a Gothic Story	Clara Reeve		hwx
-12848	Las inquietudes de Shanti Andia	Pío Baroja	es	
-50398	Aventures de Baron de Münchausen	Rudolf Erich Raspe and Gottfried August Bürger	fr	au
-2401	The Memoirs of General Baron de Marbot	Jean-Baptiste-Antoine-Marcelin Marbot		bhz
-40827	La voz de la conseja, t.1	Pío Baroja and others	es	y
-44374	The Robber Baron of Bedford Castle	Albert J. Foster and Edith E. Cuthell		ahl
-63481	The Baronial Halls, and Ancient Picturesque Edifices of England; Vol. 1 of 2	S. C. Hall		hj
-7727	The Last of the Barons — Complete	Edward Bulwer Lytton Lytton		h
-547	Baron Trigault's Vengeance	Emile Gaboriau		e
-63482	The Baronial Halls, and Ancient Picturesque Edifices of England; Vol. 2 of 2	S. C. Hall		hj
-5621	Baron d'Holbach : a Study of Eighteenth Century Radicalism in France	Max Pearson Cushing		bhqr
-38507	The Memoirs of Charles-Lewis, Baron de Pollnitz, Volume III	Karl Ludwig Pöllnitz		bh
-38501	The Memoirs of Charles-Lewis, Baron de Pollnitz, Volume II	Karl Ludwig Pöllnitz		bht
-43017	Mala Hierba	Pío Baroja	es	
-38495	The Memoirs of Charles-Lewis, Baron de Pollnitz, Volume I	Karl Ludwig Pöllnitz		bht
-13264	Zalacaín El Aventurero	Pío Baroja	es	a
-43033	La lucha por la vida: Mala hierba	Pío Baroja	es	
-49280	Los Caminos del Mundo	Pío Baroja	es	h
-16003	The Black Baronet; or, The Chronicles Of Ballytrain	William Carleton		
-43077	A Clerk of Oxford, and His Adventures in the Barons' War	Evelyn Everett-Green		h
-48674	A Hundred Years Hence: The Expectations of an Optimist	T. Baron Russell		qx
-13257	The American Baron: A Novel	James De Mille		+a
-56324	The city of the discreet	Pío Baroja		+!
-54285	El Sabor de la Venganza	Pío Baroja	es	
-2668	The Life and Adventures of Baron Trenck, Volume 1	Friedrich Trenck		abh
-49725	Jean Barois	Roger Martin du Gard	fr	!
-43432	La lucha por la vida: La busca	Pío Baroja	es	
-73719	Barocke Kirchen und Klöster Unterfrankens	Josef M. Ritz	de	!hj
-23921	Barometer and Weather Guide			s
-50726	La Ruta del Aventurero	Pío Baroja	es	a
-39149	Ciphers for the little folks: A method of teaching the greatest work of Sir Francis Bacon, baron of Verulam…	Dorothy Crain		!c
-50126	Los Recursos de la Astucia	Pío Baroja	es	
-48783	El Escuadrón del Brigante	Pío Baroja	es	h
-47103	El aprendiz de conspirador	Pío Baroja	es	h
-40544	La lucha por la vida: Aurora roja	Pío Baroja	es	
-53517	Los Caudillos de 1830	Pío Baroja	es	h
-39274	Baron Bruno; Or, The Unbelieving Philosopher, and Other Fairy Stories	Louisa Morgan		fv
-37762	Souvenirs de Charles-Henri Baron de Gleichen	Charles Henri Gleichen	fr	bh
-38734	Mémoires du Baron de Bonnefoux, Capitaine de vaisseau, 1782-1855	Pierre-Marie-Joseph Bonnefoux	fr	bhz
-2669	The Life and Adventures of Baron Trenck, Volume 2	Friedrich Trenck		bh
-36910	Mémoires du général baron de Marbot (2/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bhz
-71338	Barotseland: eight years among the Barotse	D. E. C. Stirke		h
-38630	The History of the Ten "Lost" Tribes: Anglo-Israelism Examined	David Baron		h
-55157	Las Furias	Pío Baroja	es	h
-74566	La nave de los locos: novela	Pío Baroja	es	
-36909	Mémoires du général baron de Marbot (1/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bh
-51045	Ephemerides Barometricae Mutinenses (anni M.DC.XCIV)	Bernardino Ramazzini and others	la	hs
-8444	Cæsar or Nothing	Pío Baroja		
-8496	The Quest	Pío Baroja		
-21463	Voyages and Travels of Count Funnibos and Baron Stilkin	William Henry Giles Kingston		u
-29722	The Baron's Yule Feast: A Christmas Rhyme	Thomas Cooper		o
-34674	The Baron's Sons: A Romance of the Hungarian Revolution of 1848	Mór Jókai		+h
-49470	Con la Pluma y con el Sable: Crónica de 1820 a 1823	Pío Baroja	es	h
-51858	Los Contrastes de la Vida	Pío Baroja	es	h
-38519	The Memoirs of Charles-Lewis, Baron de Pollnitz, Volume IV	Karl Ludwig Pöllnitz		bht
-10392	The Reminiscences of Sir Henry Hawkins (Baron Brampton)	Henry Hawkins Brampton		bh
-8436	Speculations from Political Economy	Charles Baron Clarke		i
-66498	The Boy and the Baron	Adeline Knapp		+ah
-26112	A Tar-Heel Baron	Mabell S. C. Smith		+
-69513	The aneroid barometer: its construction and use	George W. Plympton		
-53003	La Veleta de Gastizar	Pío Baroja	es	
-8148	Youth and Egolatry	Pío Baroja		!bq
-15317	The Baronet's Bride; Or, A Woman's Vengeance	May Agnes Fleming		+
-61189	El amor, el dandysmo y la intriga	Pío Baroja	es	
-54120	La Isabelina	Pío Baroja	es	h
-19653	Im Schatten der Titanen: Erinnerungen an Baronin Jenny von Gustedt	Lily Braun	de	bh
-63200	Baron von Münchhausens merkværdige reiser og eventyr	Rudolf Erich Raspe	no	+afuv
-27115	The Cattle-Baron's Daughter	Harold Bindloss		+
-36911	Mémoires du général baron de Marbot (3/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bhz
-7720	The Last of the Barons — Volume 06	Edward Bulwer Lytton Lytton		h
-65055	A báróné ténsasszony: Regény	Lajos Tolnai	hu	
-58298	La dama errante	Pío Baroja	es	
-7724	The Last of the Barons — Volume 10	Edward Bulwer Lytton Lytton		h
-61183	Weeds	Pío Baroja		+
-63680	Las figuras de cera: novela	Pío Baroja	es	h
-7715	The Last of the Barons — Volume 01	Edward Bulwer Lytton Lytton		h
-7717	The Last of the Barons — Volume 03	Edward Bulwer Lytton Lytton		h
-58746	Memoir of the Life and Services of Vice-Admiral Sir Jahleel Brenton, Baronet, K.C.B.			bhz
-73457	L'apotecari de Malgrat: Comedia en un acte y en prosa	Teodoro Baró	ca	+du
-7726	The Last of the Barons — Volume 12	Edward Bulwer Lytton Lytton		h
-7718	The Last of the Barons — Volume 04	Edward Bulwer Lytton Lytton		h
-15719	Baron Olson och andra historier	Sigge Strömberg	sv	uy
-7719	The Last of the Barons — Volume 05	Edward Bulwer Lytton Lytton		h
-7723	The Last of the Barons — Volume 09	Edward Bulwer Lytton Lytton		h
-6644	Der Barometermacher auf der Zauberinsel	Ferdinand Raimund	de	+dux
-7721	The Last of the Barons — Volume 07	Edward Bulwer Lytton Lytton		h
-7716	The Last of the Barons — Volume 02	Edward Bulwer Lytton Lytton		h
-7722	The Last of the Barons — Volume 08	Edward Bulwer Lytton Lytton		h
-7725	The Last of the Barons — Volume 11	Edward Bulwer Lytton Lytton		h
-65607	Berzsenyi báró és családja: Tollrajzok a mai Budapestről	Zoltán Ambrus	hu	
-77352	La neboda: Comedia en tres actes en prosa	Teodoro Baró	ca	
-64977	The Protocols and world revolution: including a translation and analysis of the "Protocols of the meetings of…	Sergiei Nilus		!h
-709	The Princess and Curdie	George MacDonald		+cfx
-4162	Diary of Samuel Pepys — Complete 1665 N.S.	Samuel Pepys		bh
-4161	Diary of Samuel Pepys — Volume 40: November/December 1665	Samuel Pepys		bh
-40106	Loimologia: Or, an Historical Account of the Plague in London in 1665	Nathaniel Hodges and John Quincy		h
-4160	Diary of Samuel Pepys — Volume 39: October 1665	Samuel Pepys		bh
-4157	Diary of Samuel Pepys — Volume 36: July 1665	Samuel Pepys		bh
-4971	The Great Intendant : A Chronicle of Jean Talon in Canada, 1665-1672	Thomas Chapais		h
-4159	Diary of Samuel Pepys — Volume 38: September 1665	Samuel Pepys		bh
-4163	Diary of Samuel Pepys — Volume 41: January/February 1665-66	Samuel Pepys		bh
-4158	Diary of Samuel Pepys — Volume 37: August 1665	Samuel Pepys		bh
-4156	Diary of Samuel Pepys — Volume 35: May/June 1665	Samuel Pepys		bh
-4164	Diary of Samuel Pepys — Volume 42: March/April 1665-66	Samuel Pepys		bh
-42572	The Adopted Daughter: A Tale for Young Persons	Elizabeth Sandham		c
-12021	Adopting an Abandoned Farm	Kate Sanborn		bnu
-40679	History of the Origin, Formation, and Adoption of the Constitution of the United States, Vol. 2	George Ticknor Curtis		h
-40400	History of the Origin, Formation, and Adoption of the Constitution of the United States, Vol. 1	George Ticknor Curtis		h
-46059	The Adopting of Rosa Marie	Carroll Watson Rankin		c
-39282	The Adopted Son: The Story of Moses	James Hartwell Willard		cfrv
-71569	Christopher Columbus (1440-1506): the first American citizen (by adoption)	W. L. Alden		bh
-70434	Americans by adoption: Brief biographies of great citizens born in foreign lands	Joseph Husband		bh
-28364	Bases para a unificação da ortografia que deve ser adoptada nas escolas e publicações oficiais		pt	
-71906	The adopted son: or, illustrations of the Lord's prayer	A. L. O. E.		cr
-58513	Mary Louise Adopts a Soldier	L. Frank Baum and Emma Speed Sampson		
-53889	She hath done what she could: A discourse addressed to the ratepayers of St. Marylebone, urging the adoption…	Matthew Feilde		h
-65975	The Making of a Man: Being a Description of Artificial Limbs and How They May Be Adopted by Those Who Have…	George R. Fuller Co.		
-70151	Myra: the child of adoption : A romance of real life	Ann S. Stephens		l
-50537	Kokeita suomalaisessa laulannassa	Elias Lönnrot	fi	o
-47267	C. M. Bellmanin Lauluja ja Loiluja	Carl Michael Bellman	fi	ou
-55205	Ranskalaista laulurunoutta	Alfred de Musset and others	fi	!o
-43236	Kuninkaan tuomio: Näytelmä 3:ssa näytöksessä lauluineen	Otto Engb. Jaatinen	fi	dh
-52530	1868 ja 1968: Leikkikuvailus lauluilla kahdessa näytöksessä	August Blanche	fi	d
-52174	Seikkailu jalkamatkalla: Viisinäytöksinen laulunäytelmä	C. Hostrup	fi	ad
-53195	Laulu Hiawathasta	Henry Wadsworth Longfellow	fi	fov
-50703	Vuoksen varrella: 1-näytöksinen laulunsekainen kansannäytelmä	Martti Wuori	fi	d
-50199	Omantunnon mato: 3-näytöksinen (4 kuvaelmaa) kansannäytelmä lauluineen	Ludwig Anzengruber	fi	d
-14649	Sata ja yksi laulua; Hiihtäjän virsiä; Pyhä kevät	Eino Leino	fi	o
-12780	Laulu tulipunaisesta kukasta	Johannes Linnankoski	fi	
-49646	Lauluja Anakreonilta, ynnä myös Laulu Sapfolta	Anacreon	fi	o
-51512	Laukkuryssä: Laulunsekainen ilveily yhdessä näytöksessä	Aleksanteri Rahkonen	fi	du
-76333	Runokirja: Valikoima tekijän laulurunoudesta	Eino Leino	fi	fov
-14351	Maaliskuun lauluja; Tarina suuresta tammesta; Yökehrääjä	Eino Leino	fi	o
-74330	Nahkapoikia eli Ylpeys sen teki: 4-näyt. laulunsekainen näytelmä	Martti Wuori	fi	d
-74615	Lauluja vanhasta kaupungista: Kokoelma runoja	Larin-Kyösti	fi	
-13429	Nimettömiä lauluja	Aaro Hellaakoski	fi	o
-72841	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 3		fi	fov
-45371	Seikkailu saaristossa: Laulunsekainen huvinäytelmä kahdessa näytöksessä	Zacharias Topelius	fi	adl
-52504	Kalatyttö: Kuvailus laululla yhdessä näytöksessä	Laura Calonius	fi	d
-73872	Lyhtylasien laulu: Ynnä muita runoja	L. Onerva	fi	!o
-76479	Kuolevan laulun mailta: ynnä Pohjan saloilta	Lauri Hannikainen	fi	ftv
-59278	Kalevalan laulumailta: Elias Lönnrotin poluilla Vienan Karjalassa	Into Konrad Inha	fi	fhtv
-74415	Soutajan lauluja: Kokoelma pieniä runoja	Ilmari Kianto	fi	!o
-11294	Juhana Herttuan ja Catharina Jagellonican lauluja	Eino Leino	fi	o
-75941	Sydän ja kuolema: Elegioja, lauluja ja epitaafeja	Veikko Antero Koskenniemi	fi	!o
-51283	Maa kuuluu kaikille! Matkoiltani Laukon laulumailla	Arvid Järnefelt	fi	h
-72976	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 4		fi	fov
-75885	Sydänpäivän lauluja	Larin-Kyösti	fi	o
-54449	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 1		fi	fov
-74396	Lauluja ja runoelmia	Ilmari Kianto	fi	!o
-72711	Laivan kannella: 2-näytöksinen laulunäytelmä	Pasi Jääskeläinen	fi	dj
-75919	Egyptin pimeys: Kolminäytöksinen maalaisnäytelmä lauluineen	Kaarle Halme	fi	d
-72259	Laulu vaakalinnusta: Runoja	Martti Haavio	fi	!o
-20285	Velhovuorella: Yksinäytöksinen laulunsekainen idylli	Erik Bögh	fi	dfv
-72703	Lemmen lauluja: Valikoima	Eino Leino	fi	o
-65864	Kardinaalin laulu: Kertomus lintumaailmasta	Gene Stratton-Porter	fi	!n
-75468	Koitereen rannalla: Yksinäytöksinen laulunäytelmä	Lauri Soini	fi	d
-72459	Salon lapsia: Yksinäytöksinen laulukuvaelma	Johannes Linnankoski	fi	d
-70617	Laululintunen: Laulusekainen näytelmä yhdessä näytöksessä	Eduard Jacobson	fi	du
-71763	Laulu Ihanista silmistä: Runoja	Martti Haavio	fi	!o
-73890	Kosken laulu: Avioliittotarina	Ilma Virtala	fi	
-20882	Nadeschda: Yhdeksän laulua	Johan Ludvig Runeberg	fi	o
-74743	Kolmen teinin lauluja	Heikki Asunta and others	fi	!o
-72920	Puijolla: Laulunsekainen näytelmä	Kustaa Killinen	fi	dlu
-74497	Laululoi Aunukselazil: Lauluettavie da saneldavie heimokanzan laululoi da runoloi Aunuksen kielel		fi	
-65216	Lasten lauluja	Immi Hellén	fi	co
-72376	Juhannus-iltana: Laulunsekainen kansannäytelmä yhdessä näytöksessä	Urho Wiljo Walakorpi	fi	!d
-29330	Laulajat: Jutelma	Marie Sophie Schwartz	fi	l
-77085	Koti kulta: Kaksinäytöksinen laulanäytelmä lapsille	Lauri Soini	fi	cd
-72809	Merentakaisia lauluja: Katsaus virolaiseen laulurunouteen ja valikoima runokäännöksiä		fi	o
-72965	Wähänen Laulu-kirja		fi	o
-62373	Ylioppilaan kosinta: 1-näytöksinen laulunsekainen kansannäytyelmä	Ruupert Kainulainen	fi	!dlu
-71994	Lauluja	Antti Rytkönen	fi	o
-72833	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 2		fi	fov
-15814	Lauluja ja ballaadeja	Robert Burns	fi	o
-61356	Juhannustulilla: Laulunsekainen kansanpila	Larin-Kyösti	fi	dfluv
-73309	Kyllikki ja Lemminkäinen: Laulurunoja	Hilja Liinamaa-Pärssinen	fi	fov
-62388	Laatokan kalastajat: 3-näytöksinen kansannäytelmä lauluineen ja tansseineen	Ruupert Kainulainen	fi	!d
-63425	Leipä ja laulu: Kokoelma kertomuksia ja taruja	Larin-Kyösti	fi	y
-76345	»Ei» on parempi kuin »kyllä»: 1-näytöksinen laulunäytelmä	J. L. Heiberg	fi	du
-59544	Viisikymmentä runoa ja kuusi laulua	Paavo Korhonen	fi	o
-72691	Lauluja ja ballaadeja	Aino Kallas	fi	fov
-73262	Lappalaisia lauluja		fi	fov
-73006	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 5		fi	fov
-71582	Kansallisia lauluja	Lauri Soini	fi	o
-60909	Kulkurin lauluja	Larin-Kyösti	fi	o
-66043	Kuljeksiva teatteriseura: Kaksinäytöksinen ilveily lauluineen	August Blanche	fi	du
-36019	Korven kaikuja: Hengellisiä lauluja	Efraim Jaakkola	fi	or
-76436	Lemun rannalla: Laulunäytelmä kahdessa kuvaelmassa	Karl Rosendahl	fi	dl
-60430	Kyläisiä lauluja	Larin-Kyösti	fi	o
-61145	Aucassin ja Nicolette: Laulutarina		fi	hlo
-60130	Kylän lauluja	Larin-Kyösti	fi	o
-60801	Hiljaisina hetkinä: Toinen kokoelma laulurunoja	Ilmari Kianto	fi	!o
-26406	Rikas eno: Laulunsekainen huvinäytelmä kahdessa näytöksessä	August Blanche	fi	du
-65603	Vanha laulu: Kolminäytöksinen näytelmä	Kaarlo Asp	fi	!d
-77381	Lauluja rakkaudesta	Larin-Kyösti	fi	
-60778	Suomalaisia lauluja	Olivier August Johan Carlenius	fi	o
-60763	Koottuja suomalaisia lauluja. 1 osa		fi	jo
-78233	Kohden kunnahia: Uusia hengellisiä lauluja ja runoelmia	Niilo Mantere	fi	
-43082	Stromboli and the Guns	Francis Henry Gribble		+hu
-41701	The Love Affairs of Lord Byron	Francis Henry Gribble		b
-46074	Lausanne	Francis Henry Gribble		h
-74682	The life of the emperor Francis Joseph	Francis Henry Gribble		bh
-50738	Geneva	Francis Henry Gribble		h
-32640	Histoire du véritable Gribouille	George Sand	fr	cfx
-77240	The romance of the Oxford colleges	Francis Henry Gribble		
-59773	Verstand schafft Leiden: Schauspiel in vier Akten	Aleksandr Sergeyevich Griboyedov	de	+d
-47836	The Matron's Manual of Midwifery, and the Diseases of Women During Pregnancy and in Childbed	Frederick Hollick		
-7129	The Prospective Mother, a Handbook for Women During Pregnancy	J. Morris Slemons		
-73208	An address to British females on the moral management of pregnancy and labour, and some cursory observations…	William Cooke		h
-28888	Il Re prega: Romanzo	Ferdinando Petruccelli della Gattina	it	
-55482	Machines at Work	Mary Elting		+!c
-55525	Trains at Work	Mary Elting		+!c
-55476	Ships at Work	Mary Elting		+!c
-40653	A Will and No Will; or, A Bone for the Lawyers. (1746) The New Play Criticiz'd, or the Plague of Envy. (1747)	Charles Macklin		+du
-38142	The Seven Cardinal Sins: Envy and Indolence	Eugène Sue		
-69779	Something about Eve: A comedy of fig-leaves	James Branch Cabell		!ux
-53136	Fig Culture	Gustavus A. Eisen and F. S. Earle		s
-67485	The Little Fig-tree Stories	Mary Hallock Foote		cy
-41903	Einstein et l'univers: Une lueur dans le mystère des choses	Charles Nordmann	fr	s
-38925	Les énigmes de l'Univers	Ernst Haeckel	fr	qs
-41874	Turha voitto: Kertomus	Anton Pavlovich Chekhov	fi	y
-33796	Manuscrit de mil huit cent quatorze, trouvé dans les voitures impériales prises à Waterloo, contenant…	Agathon-Jean-François Fain	fr	bhz
-41745	Keksijän voitto: Romaani	Väinö Airola	fi	
-72097	Voittojen päiviltä	Verner von Heidenstam	fi	h
-44687	Sorretun voitto: Historiallinen kertomus	Eva Ljungberg	fi	hl
-57257	Taistelu ja voitto: Kuvaelmia Rooman keisariajalta	Viktor Schultze	fi	h
-75335	Voittoisa nainen	Pierre de Coulevain	fi	
-76578	Voittamaton: Kertomus suomalaisesta sisusta olympialaisissa kisoissa	Viljo Kojo	fi	!
-77639	Kuoleman voittaja	Franz Werfel	fi	
-72791	Voiton päivä; Vala; Kotiin: Historiallisia näytelmiä	Kyösti Wilkuna	fi	dhz
-57822	La vita Italiana nel Seicento		it	h
-23552	The phantom of Bogue Holauba	Charles Egbert Craddock		w
-69176	Cenno storico sull'antichissima città di Ruvo nella Peucezia	Giovanni Jatta	it	h
-63356	Sir Charles Warren and Spion Kop: A Vindication	Defender		hz
-75572	Muuan katuvallankumous	Knut Hamsun	fi	
-20881	Säveliä: Hämeestä ja muualta		fi	o
-20854	Muuan suomalainen soturi Kristiina kuningattaren aikakaudella	Evald Ferdinand Jahnsson	fi	h
-13566	Muuan markkinamies	Juhani Aho	fi	
-71270	Muuan äiti	Maila Talvio	fi	
+2709	The Man Who Was Afraid	Maksim Gorky		+	
+73421	Be not afraid: Stories from the New Testament	Catharine Shaw		+cr	4
+47285	Sindbad the Sailor, & Other Stories from the Arabian Nights			afv	
+46449	The Manufacture of Paper	R. W. Sindall		hs	4
+22570	Wo Gritlis Kinder hingekommen sind	Johanna Spyri	de	c	2
+43287	Father Thrift and His Animal Friends	Joseph C. Sindelar		+c	4
+76982	Folk tales of Sind and Guzarat	C. A. Kincaid		frv	
+61354	Die fünf Waldstädte: Ein Buch für Menschen, die jung sind	Paul Keller	de	+c	3
+20888	The Blood of the Conquerors	Harvey Fergusson		!h	
+55870	A History of Architecture in all Countries, Volumes 1 and 2, 3rd ed.	James Fergusson		hj	44
+54620	Rude Stone Monuments in All Countries: Their Age and Uses	James Fergusson		hj	18
+4223	The Mystery of a Hansom Cab	Fergus Hume		e	
+8646	An Essay on the History of Civil Society, Eighth Edition	Adam Ferguson		hq	
+55511	The Silver Bullet	Fergus Hume		+e	
+23474	The Bishop's Secret	Fergus Hume		e	
+60619	Astronomy Explained Upon Sir Isaac Newton's Principles	James Ferguson		s	3
+55872	A History of Architecture in All Countries, Volume 2, 3rd ed.	James Fergusson		hj	27
+55871	A History of Architecture in all Countries, Volume 1, 3rd ed.	James Fergusson		hj	17
+51374	The golden gems of life: or, Gathered jewels for the home circle	Smith C. Ferguson and Emory Adams Allen			
+19069	The Silent House	Fergus Hume		+e	
+35900	The River-Names of Europe	Robert Ferguson		+h	
+41071	A Son of Perdition: An Occult Romance	Fergus Hume		+lx	
+43288	The Third Volume	Fergus Hume		+e	
+56080	The Fever of Life	Fergus Hume		+	
+40411	The Potter's Craft: A Practical Guide for the Studio and Workshop	Charles Fergus Binns		j	9
+36346	The Mandarin's Fan	Fergus Hume		+el	
+55457	A Creature of the Night: An Italian Enigma	Fergus Hume		e	
+56241	The Indian Bangle	Fergus Hume		+el	
+53578	The Mausoleum at Halicarnassus Restored in Conformity With the Recently Discovered Remains	James Fergusson		hj	2
+4531	The Secret Passage	Fergus Hume		+e	
+24769	The Opal Serpent	Fergus Hume		+e	
+55309	The Crimson Cryptogram: A Detective Story	Fergus Hume		+e	
+55378	Miss Mephistopheles: A Novel	Fergus Hume		+	
+42056	The Red Window	Fergus Hume		+e	
+15356	Red Money	Fergus Hume		+	
+56177	The Island of Fantasy: A Romance	Fergus Hume		l	
+2989	Garrison's finish: A romance of the race-course	W. B. M. Ferguson		+!l	
+71700	The chronicles of Fairy land	Fergus Hume		+acfx	5
+4946	Madame Midas	Fergus Hume		h	
+55956	The Lost Parchment: A Detective Story	Fergus Hume		+e	
+55510	Lady Jim of Curzon Street: A Novel	Fergus Hume			
+37520	Surnames as a Science	Robert Ferguson		h	
+55404	The Man with a Secret: A Novel	Fergus Hume			
+56230	The Amethyst Cross	Fergus Hume		+el	
+43189	The Harlequin Opal: A Romance. Vol. 3 (of 3)	Fergus Hume		al	
+54979	The Yellow Holly	Fergus Hume		+e	
+55101	The White Room	Fergus Hume		+e	
+55376	The Piccadilly Puzzle: A Mysterious Story	Fergus Hume		+e	
+55960	The Lady from Nowhere: A Detective Story	Fergus Hume		+e	
+56081	A Traitor in London	Fergus Hume		+e	
+55102	The Wooden Hand: A Detective Story	Fergus Hume		+e	
+55137	The Mystery Queen	Fergus Hume		+e	
+55305	The Black Patch	Fergus Hume		+e	
+56243	The Mikado Jewel	Fergus Hume		+e	
+56432	The Peacock of Jewels	Fergus Hume		+e	
+55617	Monsieur Judas: A Paradox	Fergus Hume		+e	
+55417	The Gentleman Who Vanished: A Psychological Phantasy	Fergus Hume		ex	
+55831	The Spider	Fergus Hume		+e	
+55571	Whom God Hath Joined: A Question of Marriage	Fergus Hume			
+55783	Tracked by a Tattoo: A Mystery	Fergus Hume		+e	
+56087	In Queer Street	Fergus Hume		+e	
+43187	The Harlequin Opal: A Romance. Vol. 1 (of 3)	Fergus Hume		+al	
+55689	The Clock Struck One	Fergus Hume		+el	
+43188	The Harlequin Opal: A Romance. Vol. 2 (of 3)	Fergus Hume		+al	
+27630	A Princess in Calico	Edith Ferguson Black		+	
+56242	The Gates of Dawn	Fergus Hume		+l	
+55782	The Turnpike House	Fergus Hume		+	
+18587	The Chums of Scranton High	Donald Ferguson		c	
+55311	The Girl from Malta	Fergus Hume		+el	
+55961	The Millionaire Mystery	Fergus Hume		+e	
+13251	The Chums of Scranton High on the Cinder Path	Donald Ferguson		ac	
+56233	The Purple Fern	Fergus Hume		+e	
+63503	Greek Imperialism	William Scott Ferguson		h	
+56237	The Pink Shop	Fergus Hume		+e	
+55748	The Red Bicycle	Fergus Hume		+e	
+12941	The Scranton High Chums on the Cinder Path	Donald Ferguson		ac	
+68133	The history of the proceedings in the case of Margaret, commonly called Peg, only lawful sister to John Bull…	Adam Ferguson		h	
+55348	The Red-headed Man	Fergus Hume		+e	
+17433	Arkansas Governors and United States Senators	John L. Ferguson		!bh	
+69857	Pride and Passion: Robert Burns, 1759-1796	J. De Lancey Ferguson		!bh	
+56356	The Scarlet Bat: A Detective Story	Fergus Hume		+e	
+55312	The Rainbow Feather	Fergus Hume		+el	
+10037	A Beautiful Possibility	Edith Ferguson Black		+	
+55642	The Sacred Herb	Fergus Hume		+e	
+55795	The Sealed Message	Fergus Hume		+al	
+71203	Father Tom and the Pope: Or, a night in the Vatican	Samuel Ferguson		ru	
+35240	A Woman's Burden: A Novel	Fergus Hume		+e	
+34835	The Pagan's Cup	Fergus Hume		+	
+55310	The Lone Inn: A Mystery	Fergus Hume		+e	
+55313	The Vanishing of Tera	Fergus Hume		+e	
+35146	The Solitary Farm	Fergus Hume		+e	
+55420	For the Defence	Fergus Hume		+	
+34531	The Pilgrim's Shell; Or, Fergan the Quarryman: A Tale from the Feudal Times	Eugène Sue		h	
+13250	The Chums of Scranton High at Ice Hockey	Donald Ferguson		c	
+12940	The Chums of Scranton High out for the Pennant	Donald Ferguson		c	
+28147	Letters on the Cholera Morbus.	J. Gillkrest and William Fergusson			
+56385	Jonah's Luck	Fergus Hume		+e	
+71922	Essays in American history	Henry Ferguson		h	
+26063	A Coin of Edward VII: A Detective Story	Fergus Hume		+e	
+56841	The Disappearing Eye	Fergus Hume		+e	
+66587	Cliquot: A Racing Story of Ideal Beauty	Kate Lee Ferguson		+al	
+77438	The Black Company: A mystery story	W. B. M. Ferguson		!l	
+3154	The Surprising Adventures of Baron Munchausen	Rudolf Erich Raspe		au	
+58566	Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger	Ingersoll Lockwood		ax	2
+57094	The Autobiography of Lieutenant-General Sir Harry Smith, Baronet of Aliwal on the Sutlej, G.C.B.	Harry George Wakelyn Smith		bhz	3
+46455	Life on a Mediaeval Barony	William Stearns Davis		h	4
+5182	The Old English Baron: a Gothic Story	Clara Reeve		hwx	
+12848	Las inquietudes de Shanti Andia	Pío Baroja	es		4
+50398	Aventures de Baron de Münchausen	Rudolf Erich Raspe and Gottfried August Bürger	fr	au	19
+2401	The Memoirs of General Baron de Marbot	Jean-Baptiste-Antoine-Marcelin Marbot		bhz	
+40827	La voz de la conseja, t.1	Pío Baroja and others	es	y	
+44374	The Robber Baron of Bedford Castle	Albert J. Foster and Edith E. Cuthell		ahl	
+63481	The Baronial Halls, and Ancient Picturesque Edifices of England; Vol. 1 of 2	S. C. Hall		hj	21
+7727	The Last of the Barons — Complete	Edward Bulwer Lytton Lytton		h	
+547	Baron Trigault's Vengeance	Emile Gaboriau		e	
+63482	The Baronial Halls, and Ancient Picturesque Edifices of England; Vol. 2 of 2	S. C. Hall		hj	16
+5621	Baron d'Holbach : a Study of Eighteenth Century Radicalism in France	Max Pearson Cushing		bhqr	
+38507	The Memoirs of Charles-Lewis, Baron de Pollnitz, Volume III	Karl Ludwig Pöllnitz		bh	
+38501	The Memoirs of Charles-Lewis, Baron de Pollnitz, Volume II	Karl Ludwig Pöllnitz		bht	
+43017	Mala Hierba	Pío Baroja	es		
+38495	The Memoirs of Charles-Lewis, Baron de Pollnitz, Volume I	Karl Ludwig Pöllnitz		bht	
+13264	Zalacaín El Aventurero	Pío Baroja	es	a	
+43033	La lucha por la vida: Mala hierba	Pío Baroja	es		
+49280	Los Caminos del Mundo	Pío Baroja	es	h	
+16003	The Black Baronet; or, The Chronicles Of Ballytrain	William Carleton			
+43077	A Clerk of Oxford, and His Adventures in the Barons' War	Evelyn Everett-Green		h	
+48674	A Hundred Years Hence: The Expectations of an Optimist	T. Baron Russell		qx	
+13257	The American Baron: A Novel	James De Mille		+a	2
+56324	The city of the discreet	Pío Baroja		+!	
+54285	El Sabor de la Venganza	Pío Baroja	es		
+2668	The Life and Adventures of Baron Trenck, Volume 1	Friedrich Trenck		abh	
+49725	Jean Barois	Roger Martin du Gard	fr	!	
+43432	La lucha por la vida: La busca	Pío Baroja	es		
+73719	Barocke Kirchen und Klöster Unterfrankens	Josef M. Ritz	de	!hj	26
+23921	Barometer and Weather Guide			s	
+50726	La Ruta del Aventurero	Pío Baroja	es	a	
+39149	Ciphers for the little folks: A method of teaching the greatest work of Sir Francis Bacon, baron of Verulam…	Dorothy Crain		!c	
+50126	Los Recursos de la Astucia	Pío Baroja	es		
+48783	El Escuadrón del Brigante	Pío Baroja	es	h	
+47103	El aprendiz de conspirador	Pío Baroja	es	h	
+40544	La lucha por la vida: Aurora roja	Pío Baroja	es		
+53517	Los Caudillos de 1830	Pío Baroja	es	h	
+39274	Baron Bruno; Or, The Unbelieving Philosopher, and Other Fairy Stories	Louisa Morgan		fv	
+37762	Souvenirs de Charles-Henri Baron de Gleichen	Charles Henri Gleichen	fr	bh	
+38734	Mémoires du Baron de Bonnefoux, Capitaine de vaisseau, 1782-1855	Pierre-Marie-Joseph Bonnefoux	fr	bhz	
+2669	The Life and Adventures of Baron Trenck, Volume 2	Friedrich Trenck		bh	
+36910	Mémoires du général baron de Marbot (2/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bhz	
+71338	Barotseland: eight years among the Barotse	D. E. C. Stirke		h	3
+38630	The History of the Ten "Lost" Tribes: Anglo-Israelism Examined	David Baron		h	
+55157	Las Furias	Pío Baroja	es	h	
+74566	La nave de los locos: novela	Pío Baroja	es		
+36909	Mémoires du général baron de Marbot (1/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bh	
+51045	Ephemerides Barometricae Mutinenses (anni M.DC.XCIV)	Bernardino Ramazzini and others	la	hs	
+8444	Cæsar or Nothing	Pío Baroja			
+8496	The Quest	Pío Baroja			
+21463	Voyages and Travels of Count Funnibos and Baron Stilkin	William Henry Giles Kingston		u	
+29722	The Baron's Yule Feast: A Christmas Rhyme	Thomas Cooper		o	
+34674	The Baron's Sons: A Romance of the Hungarian Revolution of 1848	Mór Jókai		+h	
+49470	Con la Pluma y con el Sable: Crónica de 1820 a 1823	Pío Baroja	es	h	
+51858	Los Contrastes de la Vida	Pío Baroja	es	h	
+38519	The Memoirs of Charles-Lewis, Baron de Pollnitz, Volume IV	Karl Ludwig Pöllnitz		bht	
+10392	The Reminiscences of Sir Henry Hawkins (Baron Brampton)	Henry Hawkins Brampton		bh	
+8436	Speculations from Political Economy	Charles Baron Clarke		i	
+66498	The Boy and the Baron	Adeline Knapp		+ah	3
+26112	A Tar-Heel Baron	Mabell S. C. Smith		+	
+69513	The aneroid barometer: its construction and use	George W. Plympton			
+53003	La Veleta de Gastizar	Pío Baroja	es		
+8148	Youth and Egolatry	Pío Baroja		!bq	
+15317	The Baronet's Bride; Or, A Woman's Vengeance	May Agnes Fleming		+	
+61189	El amor, el dandysmo y la intriga	Pío Baroja	es		
+54120	La Isabelina	Pío Baroja	es	h	
+19653	Im Schatten der Titanen: Erinnerungen an Baronin Jenny von Gustedt	Lily Braun	de	bh	
+63200	Baron von Münchhausens merkværdige reiser og eventyr	Rudolf Erich Raspe	no	+afuv	16
+27115	The Cattle-Baron's Daughter	Harold Bindloss		+	
+36911	Mémoires du général baron de Marbot (3/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bhz	
+7720	The Last of the Barons — Volume 06	Edward Bulwer Lytton Lytton		h	
+65055	A báróné ténsasszony: Regény	Lajos Tolnai	hu		5
+58298	La dama errante	Pío Baroja	es		
+7724	The Last of the Barons — Volume 10	Edward Bulwer Lytton Lytton		h	
+61183	Weeds	Pío Baroja		+	
+63680	Las figuras de cera: novela	Pío Baroja	es	h	
+7715	The Last of the Barons — Volume 01	Edward Bulwer Lytton Lytton		h	
+7717	The Last of the Barons — Volume 03	Edward Bulwer Lytton Lytton		h	
+58746	Memoir of the Life and Services of Vice-Admiral Sir Jahleel Brenton, Baronet, K.C.B.			bhz	
+73457	L'apotecari de Malgrat: Comedia en un acte y en prosa	Teodoro Baró	ca	+du	
+7726	The Last of the Barons — Volume 12	Edward Bulwer Lytton Lytton		h	
+7718	The Last of the Barons — Volume 04	Edward Bulwer Lytton Lytton		h	
+15719	Baron Olson och andra historier	Sigge Strömberg	sv	uy	
+7719	The Last of the Barons — Volume 05	Edward Bulwer Lytton Lytton		h	
+7723	The Last of the Barons — Volume 09	Edward Bulwer Lytton Lytton		h	
+6644	Der Barometermacher auf der Zauberinsel	Ferdinand Raimund	de	+dux	
+7721	The Last of the Barons — Volume 07	Edward Bulwer Lytton Lytton		h	
+7716	The Last of the Barons — Volume 02	Edward Bulwer Lytton Lytton		h	
+7722	The Last of the Barons — Volume 08	Edward Bulwer Lytton Lytton		h	
+7725	The Last of the Barons — Volume 11	Edward Bulwer Lytton Lytton		h	
+65607	Berzsenyi báró és családja: Tollrajzok a mai Budapestről	Zoltán Ambrus	hu		
+77352	La neboda: Comedia en tres actes en prosa	Teodoro Baró	ca		
+64977	The Protocols and world revolution: including a translation and analysis of the "Protocols of the meetings of…	Sergiei Nilus		!h	
+709	The Princess and Curdie	George MacDonald		+cfx	
+4162	Diary of Samuel Pepys — Complete 1665 N.S.	Samuel Pepys		bh	
+4161	Diary of Samuel Pepys — Volume 40: November/December 1665	Samuel Pepys		bh	
+40106	Loimologia: Or, an Historical Account of the Plague in London in 1665	Nathaniel Hodges and John Quincy		h	
+4160	Diary of Samuel Pepys — Volume 39: October 1665	Samuel Pepys		bh	
+4157	Diary of Samuel Pepys — Volume 36: July 1665	Samuel Pepys		bh	
+4971	The Great Intendant : A Chronicle of Jean Talon in Canada, 1665-1672	Thomas Chapais		h	
+4159	Diary of Samuel Pepys — Volume 38: September 1665	Samuel Pepys		bh	
+4163	Diary of Samuel Pepys — Volume 41: January/February 1665-66	Samuel Pepys		bh	
+4158	Diary of Samuel Pepys — Volume 37: August 1665	Samuel Pepys		bh	
+4156	Diary of Samuel Pepys — Volume 35: May/June 1665	Samuel Pepys		bh	
+4164	Diary of Samuel Pepys — Volume 42: March/April 1665-66	Samuel Pepys		bh	
+42572	The Adopted Daughter: A Tale for Young Persons	Elizabeth Sandham		c	
+12021	Adopting an Abandoned Farm	Kate Sanborn		bnu	
+40679	History of the Origin, Formation, and Adoption of the Constitution of the United States, Vol. 2	George Ticknor Curtis		h	
+40400	History of the Origin, Formation, and Adoption of the Constitution of the United States, Vol. 1	George Ticknor Curtis		h	
+46059	The Adopting of Rosa Marie	Carroll Watson Rankin		c	
+39282	The Adopted Son: The Story of Moses	James Hartwell Willard		cfrv	4
+71569	Christopher Columbus (1440-1506): the first American citizen (by adoption)	W. L. Alden		bh	
+70434	Americans by adoption: Brief biographies of great citizens born in foreign lands	Joseph Husband		bh	
+28364	Bases para a unificação da ortografia que deve ser adoptada nas escolas e publicações oficiais		pt		
+71906	The adopted son: or, illustrations of the Lord's prayer	A. L. O. E.		cr	
+58513	Mary Louise Adopts a Soldier	L. Frank Baum and Emma Speed Sampson			
+53889	She hath done what she could: A discourse addressed to the ratepayers of St. Marylebone, urging the adoption…	Matthew Feilde		h	
+65975	The Making of a Man: Being a Description of Artificial Limbs and How They May Be Adopted by Those Who Have…	George R. Fuller Co.			
+70151	Myra: the child of adoption : A romance of real life	Ann S. Stephens		l	
+50537	Kokeita suomalaisessa laulannassa	Elias Lönnrot	fi	o	
+47267	C. M. Bellmanin Lauluja ja Loiluja	Carl Michael Bellman	fi	ou	
+55205	Ranskalaista laulurunoutta	Alfred de Musset and others	fi	!o	
+43236	Kuninkaan tuomio: Näytelmä 3:ssa näytöksessä lauluineen	Otto Engb. Jaatinen	fi	dh	
+52530	1868 ja 1968: Leikkikuvailus lauluilla kahdessa näytöksessä	August Blanche	fi	d	
+52174	Seikkailu jalkamatkalla: Viisinäytöksinen laulunäytelmä	C. Hostrup	fi	ad	
+53195	Laulu Hiawathasta	Henry Wadsworth Longfellow	fi	fov	
+50703	Vuoksen varrella: 1-näytöksinen laulunsekainen kansannäytelmä	Martti Wuori	fi	d	
+50199	Omantunnon mato: 3-näytöksinen (4 kuvaelmaa) kansannäytelmä lauluineen	Ludwig Anzengruber	fi	d	
+14649	Sata ja yksi laulua; Hiihtäjän virsiä; Pyhä kevät	Eino Leino	fi	o	
+12780	Laulu tulipunaisesta kukasta	Johannes Linnankoski	fi		
+49646	Lauluja Anakreonilta, ynnä myös Laulu Sapfolta	Anacreon	fi	o	
+51512	Laukkuryssä: Laulunsekainen ilveily yhdessä näytöksessä	Aleksanteri Rahkonen	fi	du	
+76333	Runokirja: Valikoima tekijän laulurunoudesta	Eino Leino	fi	fov	
+14351	Maaliskuun lauluja; Tarina suuresta tammesta; Yökehrääjä	Eino Leino	fi	o	
+74330	Nahkapoikia eli Ylpeys sen teki: 4-näyt. laulunsekainen näytelmä	Martti Wuori	fi	d	
+74615	Lauluja vanhasta kaupungista: Kokoelma runoja	Larin-Kyösti	fi		
+13429	Nimettömiä lauluja	Aaro Hellaakoski	fi	o	
+72841	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 3		fi	fov	
+45371	Seikkailu saaristossa: Laulunsekainen huvinäytelmä kahdessa näytöksessä	Zacharias Topelius	fi	adl	
+52504	Kalatyttö: Kuvailus laululla yhdessä näytöksessä	Laura Calonius	fi	d	
+73872	Lyhtylasien laulu: Ynnä muita runoja	L. Onerva	fi	!o	
+76479	Kuolevan laulun mailta: ynnä Pohjan saloilta	Lauri Hannikainen	fi	ftv	
+59278	Kalevalan laulumailta: Elias Lönnrotin poluilla Vienan Karjalassa	Into Konrad Inha	fi	fhtv	
+74415	Soutajan lauluja: Kokoelma pieniä runoja	Ilmari Kianto	fi	!o	
+11294	Juhana Herttuan ja Catharina Jagellonican lauluja	Eino Leino	fi	o	
+75941	Sydän ja kuolema: Elegioja, lauluja ja epitaafeja	Veikko Antero Koskenniemi	fi	!o	
+51283	Maa kuuluu kaikille! Matkoiltani Laukon laulumailla	Arvid Järnefelt	fi	h	
+72976	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 4		fi	fov	
+75885	Sydänpäivän lauluja	Larin-Kyösti	fi	o	
+54449	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 1		fi	fov	
+74396	Lauluja ja runoelmia	Ilmari Kianto	fi	!o	
+72711	Laivan kannella: 2-näytöksinen laulunäytelmä	Pasi Jääskeläinen	fi	dj	
+75919	Egyptin pimeys: Kolminäytöksinen maalaisnäytelmä lauluineen	Kaarle Halme	fi	d	
+72259	Laulu vaakalinnusta: Runoja	Martti Haavio	fi	!o	
+20285	Velhovuorella: Yksinäytöksinen laulunsekainen idylli	Erik Bögh	fi	dfv	
+72703	Lemmen lauluja: Valikoima	Eino Leino	fi	o	
+65864	Kardinaalin laulu: Kertomus lintumaailmasta	Gene Stratton-Porter	fi	!n	
+75468	Koitereen rannalla: Yksinäytöksinen laulunäytelmä	Lauri Soini	fi	d	
+72459	Salon lapsia: Yksinäytöksinen laulukuvaelma	Johannes Linnankoski	fi	d	
+70617	Laululintunen: Laulusekainen näytelmä yhdessä näytöksessä	Eduard Jacobson	fi	du	
+71763	Laulu Ihanista silmistä: Runoja	Martti Haavio	fi	!o	
+73890	Kosken laulu: Avioliittotarina	Ilma Virtala	fi		
+20882	Nadeschda: Yhdeksän laulua	Johan Ludvig Runeberg	fi	o	
+74743	Kolmen teinin lauluja	Heikki Asunta and others	fi	!o	
+72920	Puijolla: Laulunsekainen näytelmä	Kustaa Killinen	fi	dlu	
+74497	Laululoi Aunukselazil: Lauluettavie da saneldavie heimokanzan laululoi da runoloi Aunuksen kielel		fi		
+65216	Lasten lauluja	Immi Hellén	fi	co	
+72376	Juhannus-iltana: Laulunsekainen kansannäytelmä yhdessä näytöksessä	Urho Wiljo Walakorpi	fi	!d	
+29330	Laulajat: Jutelma	Marie Sophie Schwartz	fi	l	
+77085	Koti kulta: Kaksinäytöksinen laulanäytelmä lapsille	Lauri Soini	fi	cd	
+72809	Merentakaisia lauluja: Katsaus virolaiseen laulurunouteen ja valikoima runokäännöksiä		fi	o	
+72965	Wähänen Laulu-kirja		fi	o	
+62373	Ylioppilaan kosinta: 1-näytöksinen laulunsekainen kansannäytyelmä	Ruupert Kainulainen	fi	!dlu	
+71994	Lauluja	Antti Rytkönen	fi	o	
+72833	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 2		fi	fov	
+15814	Lauluja ja ballaadeja	Robert Burns	fi	o	
+61356	Juhannustulilla: Laulunsekainen kansanpila	Larin-Kyösti	fi	dfluv	
+73309	Kyllikki ja Lemminkäinen: Laulurunoja	Hilja Liinamaa-Pärssinen	fi	fov	
+62388	Laatokan kalastajat: 3-näytöksinen kansannäytelmä lauluineen ja tansseineen	Ruupert Kainulainen	fi	!d	
+63425	Leipä ja laulu: Kokoelma kertomuksia ja taruja	Larin-Kyösti	fi	y	
+76345	»Ei» on parempi kuin »kyllä»: 1-näytöksinen laulunäytelmä	J. L. Heiberg	fi	du	
+59544	Viisikymmentä runoa ja kuusi laulua	Paavo Korhonen	fi	o	
+72691	Lauluja ja ballaadeja	Aino Kallas	fi	fov	
+73262	Lappalaisia lauluja		fi	fov	
+73006	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 5		fi	fov	
+71582	Kansallisia lauluja	Lauri Soini	fi	o	
+60909	Kulkurin lauluja	Larin-Kyösti	fi	o	
+66043	Kuljeksiva teatteriseura: Kaksinäytöksinen ilveily lauluineen	August Blanche	fi	du	
+36019	Korven kaikuja: Hengellisiä lauluja	Efraim Jaakkola	fi	or	
+76436	Lemun rannalla: Laulunäytelmä kahdessa kuvaelmassa	Karl Rosendahl	fi	dl	
+60430	Kyläisiä lauluja	Larin-Kyösti	fi	o	
+61145	Aucassin ja Nicolette: Laulutarina		fi	hlo	
+60130	Kylän lauluja	Larin-Kyösti	fi	o	
+60801	Hiljaisina hetkinä: Toinen kokoelma laulurunoja	Ilmari Kianto	fi	!o	
+26406	Rikas eno: Laulunsekainen huvinäytelmä kahdessa näytöksessä	August Blanche	fi	du	
+65603	Vanha laulu: Kolminäytöksinen näytelmä	Kaarlo Asp	fi	!d	
+77381	Lauluja rakkaudesta	Larin-Kyösti	fi		
+60778	Suomalaisia lauluja	Olivier August Johan Carlenius	fi	o	
+60763	Koottuja suomalaisia lauluja. 1 osa		fi	jo	
+78233	Kohden kunnahia: Uusia hengellisiä lauluja ja runoelmia	Niilo Mantere	fi		
+43082	Stromboli and the Guns	Francis Henry Gribble		+hu	
+41701	The Love Affairs of Lord Byron	Francis Henry Gribble		b	
+46074	Lausanne	Francis Henry Gribble		h	
+74682	The life of the emperor Francis Joseph	Francis Henry Gribble		bh	
+50738	Geneva	Francis Henry Gribble		h	
+32640	Histoire du véritable Gribouille	George Sand	fr	cfx	11
+77240	The romance of the Oxford colleges	Francis Henry Gribble			
+59773	Verstand schafft Leiden: Schauspiel in vier Akten	Aleksandr Sergeyevich Griboyedov	de	+d	
+47836	The Matron's Manual of Midwifery, and the Diseases of Women During Pregnancy and in Childbed	Frederick Hollick			7
+7129	The Prospective Mother, a Handbook for Women During Pregnancy	J. Morris Slemons			
+73208	An address to British females on the moral management of pregnancy and labour, and some cursory observations…	William Cooke		h	
+28888	Il Re prega: Romanzo	Ferdinando Petruccelli della Gattina	it		
+55482	Machines at Work	Mary Elting		+!c	8
+55525	Trains at Work	Mary Elting		+!c	18
+55476	Ships at Work	Mary Elting		+!c	14
+40653	A Will and No Will; or, A Bone for the Lawyers. (1746) The New Play Criticiz'd, or the Plague of Envy. (1747)	Charles Macklin		+du	
+38142	The Seven Cardinal Sins: Envy and Indolence	Eugène Sue			3
+69779	Something about Eve: A comedy of fig-leaves	James Branch Cabell		!ux	
+53136	Fig Culture	Gustavus A. Eisen and F. S. Earle		s	
+67485	The Little Fig-tree Stories	Mary Hallock Foote		cy	
+41903	Einstein et l'univers: Une lueur dans le mystère des choses	Charles Nordmann	fr	s	
+38925	Les énigmes de l'Univers	Ernst Haeckel	fr	qs	
+41874	Turha voitto: Kertomus	Anton Pavlovich Chekhov	fi	y	
+33796	Manuscrit de mil huit cent quatorze, trouvé dans les voitures impériales prises à Waterloo, contenant…	Agathon-Jean-François Fain	fr	bhz	
+41745	Keksijän voitto: Romaani	Väinö Airola	fi		
+72097	Voittojen päiviltä	Verner von Heidenstam	fi	h	
+44687	Sorretun voitto: Historiallinen kertomus	Eva Ljungberg	fi	hl	
+57257	Taistelu ja voitto: Kuvaelmia Rooman keisariajalta	Viktor Schultze	fi	h	
+75335	Voittoisa nainen	Pierre de Coulevain	fi		
+76578	Voittamaton: Kertomus suomalaisesta sisusta olympialaisissa kisoissa	Viljo Kojo	fi	!	
+77639	Kuoleman voittaja	Franz Werfel	fi		
+72791	Voiton päivä; Vala; Kotiin: Historiallisia näytelmiä	Kyösti Wilkuna	fi	dhz	
+57822	La vita Italiana nel Seicento		it	h	
+23552	The phantom of Bogue Holauba	Charles Egbert Craddock		w	
+69176	Cenno storico sull'antichissima città di Ruvo nella Peucezia	Giovanni Jatta	it	h	
+63356	Sir Charles Warren and Spion Kop: A Vindication	Defender		hz	
+75572	Muuan katuvallankumous	Knut Hamsun	fi		
+20881	Säveliä: Hämeestä ja muualta		fi	o	
+20854	Muuan suomalainen soturi Kristiina kuningattaren aikakaudella	Evald Ferdinand Jahnsson	fi	h	
+13566	Muuan markkinamies	Juhani Aho	fi		
+71270	Muuan äiti	Maila Talvio	fi		

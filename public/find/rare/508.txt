@@ -1,11 +1,11 @@
 lets-read/11b3cb90-a599-4aeb-8a56-5fc60d13801c	An Unexpected Adventure	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/11b3cb90-a599-4aeb-8a56-5fc60d13801c/An-Unexpected-Adventure_eng_PORTRAIT_V12024.04.03T065519+0000.pdf	https://letsread-images.hamropatro.com/RJt2lr2wyK8_O7gLs4RBK6jWxpQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/db633c23-b45a-4961-b64e-493d47e5f5e0.jpg
 lets-read/6fbff820-15d7-42f4-89a3-17e67046b5fb	The Unexpected Friend	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6fbff820-15d7-42f4-89a3-17e67046b5fb/The-Unexpected-Friend_eng_PORTRAIT_V12024.09.06T120651+0000.pdf	https://letsread-images.hamropatro.com/qAg8VO9nSxYq7w_a-30mwj1xUBQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6b74b3aa-ab14-45ef-a008-caeae6caff08.jpg
-41593	Unexplored Spain	Abel Chapman and Walter John Buck		ant
-49245	The Unexploited West	Ernest J. Chambers		hns
-66409	Tales of the Unexpected	H. G. Wells		xy
-5183	The Unexpurgated Case Against Woman Suffrage	Almroth Wright		
-2605	Noto: An Unexplored Corner of Japan	Percival Lowell		t
-33725	Unexplored!	Allen Chaffee		!a
+41593	Unexplored Spain	Abel Chapman and Walter John Buck		ant	40
+49245	The Unexploited West	Ernest J. Chambers		hns	6
+66409	Tales of the Unexpected	H. G. Wells		xy	
+5183	The Unexpurgated Case Against Woman Suffrage	Almroth Wright			
+2605	Noto: An Unexplored Corner of Japan	Percival Lowell		t	
+33725	Unexplored!	Allen Chaffee		!a	
 lets-read/5d49910c-afb4-4c08-8b97-95fe0a26f9d0	Playing With Sand	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5d49910c-afb4-4c08-8b97-95fe0a26f9d0/Bermain--Pasir_eng_PORTRAIT_V12024.12.02T191952+0000.pdf	https://letsread-images.hamropatro.com/oJDqgV8v2bbmNTmyabbxbFfmTWU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/1b7934db-a54d-44ac-be87-64768a2f836c.png
 lets-read/4b001cd3-5b98-4f35-90d4-902de2595455	What Will You Play?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4b001cd3-5b98-4f35-90d4-902de2595455/Bamain-Apo_eng_PORTRAIT_V12024.08.09T195403+0000.pdf	https://letsread-images.hamropatro.com/iDEb1kCOx9p0yP5lRawlGzCD-WU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/8e6dcc13-a887-4fd0-8b81-1728c3024f46.jpg
 lets-read/9f6c79db-3e27-41de-afc7-c5395972d64c	I Only Want To Play This	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9f6c79db-3e27-41de-afc7-c5395972d64c/ខ្ញុំចង់លេងតែអានេះ_eng_PORTRAIT_V12024.04.03T224612+0000.pdf	https://letsread-images.hamropatro.com/TBSRYTVu7YNiItgrEaRq02YDw0M=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/8875701d-2386-4d84-8fee-4a391c7cfa8b.png
@@ -17,711 +17,711 @@ lets-read/6c0db406-2d66-4055-9c18-d42bff9ed0d1	Paper Play	Let’s Read		+A		http
 lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous Play for Children	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/757f3d60-3eab-489d-80cb-a28cd8d6c016/Long-Live-Friendship!-A-Humorous-Play-for-Children__PORTRAIT_V12024.04.03T181359+0000.pdf	https://letsread-images.hamropatro.com/FLvImW1-wuBxDGigIXrfHrRs7oI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ef2b7af6-4e6b-4712-b7a4-d9b023b7f0c4.jpg
 lets-read/1eab5555-e83a-451d-8544-dd0e8b1cb8f6	Paper Play	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/1eab5555-e83a-451d-8544-dd0e8b1cb8f6/Paper-Play_eng_PORTRAIT_V12024.04.03T175504+0000.pdf	https://letsread-images.hamropatro.com/SCNe2ffQ3JLVO-8NRvK3kWqm-7c=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/8b2de3b6-f287-42cd-9e20-83f08fdae754.jpg
 lets-read/bded6b10-70cb-4602-afbd-514c9018bee0	Foxy Joxy Plays a Trick	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/bded6b10-70cb-4602-afbd-514c9018bee0/Foxy-Joxy-Plays-a-Trick__PORTRAIT_V12024.04.03T185155+0000.pdf	https://letsread-images.hamropatro.com/InVKDlHLLktFwRjcfl579lxANU4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/22ddc24f-f346-43c1-ac65-b06fde4c65df.png
-10865	Play-Making: A Manual of Craftsmanship	William Archer		d
-37431	Pride and Prejudice, a play founded on Jane Austen's novel	Steele MacKaye and Jane Austen		d
-808	The Complete Plays of Gilbert and Sullivan	Arthur Sullivan and W. S. Gilbert		+dju
-41653	Seven Short Plays	Gregory		+d
-37970	Contemporary One-Act Plays			+!d
-8714	Four Plays of Aeschylus	Aeschylus		+dfv
-8499	Plays: the Father; Countess Julie; the Outlaw; the Stronger	August Strindberg		+!d
-42148	Three Plays	Luigi Pirandello		+d
-41839	The Boy's Playbook of Science	John Henry Pepper		cs
-58411	The Play of Man	Karl Groos		p
-43304	The Nō Plays of Japan	Arthur Waley		+!d
-22471	The Fair Play Settlers of the West Branch Valley, 1769-1784	George D. Wolf		h
-36984	Fifty Contemporary One-Act Plays			+d
-21936	Theft: A Play In Four Acts	Jack London		d
-28041	Selections from the Poems and Plays of Robert Browning	Robert Browning		do
-21978	An Analysis of the Lever Escapement	H. R. Playtner		
-33403	Geography and Plays	Gertrude Stein		+do
-23234	Semiramis, and Other Plays	Olive Tilford Dargan		+!d
-24912	Finger plays for nursery and kindergarten	Emilie Poulsson		co
-28026	Great Pianists on Piano Playing	James Francis Cooke		!j
-55426	William Wycherley [Four Plays]	William Wycherley		+du
-45375	Plays by August Strindberg, First Series	August Strindberg		+d
-14347	Plays by August Strindberg, Second series	August Strindberg		+d
-25456	Princess Polly At Play	Amy Brooks		+c
-22035	Dramatized Rhythm Plays	John N. Richards		cd
-2502	Chitra, a Play in One Act	Rabindranath Tagore		+dfv
-22397	Shakespearean Playhouses	Joseph Quincy Adams		dh
-6789	Don Carlos: A Play	Friedrich Schiller		+d
-67886	Pictured Puzzles and Word Play	A. Cyril Pearson		
-25660	Games for the Playground, Home, School and Gymnasium	Jessie H. Bancroft		
-39211	Piano Playing, with Piano Questions Answered	Josef Hofmann		!j
-28399	Four Plays of Gil Vicente	Gil Vicente		d
-26144	The Unicorn from the Stars and Other Plays	W. B. Yeats and Gregory		+d
-1755	Ivanoff: A Play	Anton Pavlovich Chekhov		+d
-71333	History of the pianoforte and pianoforte players	Oskar Bie		hj
-45584	Facts and Speculations on the Origin and History of Playing Cards	William Andrew Chatto		h
-46091	The Octoroon; or, Life in Louisiana. A Play in Five acts	Dion Boucicault		+d
-42950	Prophetical, Educational and Playing Cards	John King Van Rensselaer		hr
-46445	The Library of Work and Play: Guide and Index	Cheshire Lowton Boone		c
-39755	The Story of Peter Pan, Retold from the fairy play by Sir James Barrie	Daniel O'Connor and J. M. Barrie		cfv
-27552	Representative Plays by American Dramatists: 1856-1911: Rip van	Charles Burke		+d
-33907	One-Act Plays by Modern Authors			+!d
-36725	On the Cross: A Romance of the Passion Play at Oberammergau	Wilhelmine von Hillern		+l
-10672	Game and Playe of the Chesse	de Cessolis Jacobus and William Caxton		hq
-12578	Shakespeare's play of the Merchant of Venice	William Shakespeare		d
-44732	The Library of Work and Play: Housekeeping	Elizabeth Hale Gilman		
-48440	The Plays of Philip Massinger, Vol. I	Philip Massinger		d
-5085	Characters of Shakespeare's Plays	William Hazlitt		d
-76323	Saint Joan: A chronicle play in six scenes and an epilogue	Bernard Shaw		+d
-43502	Votes for Women: A Play in Three Acts	Elizabeth Robins		+d
-46412	A Select Collection of Old English Plays, Volume 10			+d
-55945	Exiles: A Play in Three Acts	James Joyce		+d
-4269	Complete Plays of John Galsworthy	John Galsworthy		+d
-25531	Representative Plays by American Dramatists: 1856-1911: The Moth and the Flame	Clyde Fitch		d
-41311	Five Plays	Lord Dunsany		+!dfvx
-46791	A Select Collection of Old English Plays, Volume 12	Robert Dodsley		+d
-16435	The Atlantic Book of Modern Plays			+!d
-6786	The Piccolomini: A Play	Friedrich Schiller		+dh
-44302	Plays by August Strindberg, Fourth Series	August Strindberg		+d
-49422	A Select Collection of Old English Plays, Volume 13	Robert Dodsley		+du
-55769	Robert Greene: [Six Plays]	Robert Greene		!d
-25781	The Ghost Breaker: A Novel Based Upon the Play	Charles Goddard and Paul Dickey		+aelx
-44750	The Library of Work and Play: Home Decoration	Charles Franklin Warner		cj
-72351	Travels in the footsteps of Bruce in Algeria and Tunis	R. Lambert Playfair		ht
-8500	Plays: Comrades; Facing Death; Pariah; Easter	August Strindberg		+!d
-45794	A Select Collection of Old English Plays, Volume 05			d
-65112	Rachel: A Play in Three Acts	Angelina Weld Grimké		+!d
-45805	Recently Recovered "Lost" Tudor Plays with some others			+dh
-77587	The chief Elizabethan dramatists, excluding Shakespeare: selected plays by Lyly, Peele, Greene, Marlowe, Kyd…			
-5053	Plays by August Strindberg: Creditors. Pariah.	August Strindberg		+d
-37961	He Who Gets Slapped: A Play in Four Acts	Leonid Andreyev		+!d
-49852	The Life of Man: A Play in Five Acts	Leonid Andreyev		+d
-45083	The Library of Work and Play: Mechanics, Indoors and Out	Fred T. Hodgson		c
-59685	Original Plays, Second Series	W. S. Gilbert		+d
-51113	Plays, written by Sir John Vanbrugh, volume the first	John Vanbrugh		+d
-9162	Becket and other plays	Alfred Tennyson Tennyson		+d
-45160	The Shakespeare-Expositor: An Aid to the Perfect Understanding of Shakespeare's Plays	Thomas Keightley		+d
-21625	Play the Game!	Ruth Comfort Mitchell		+cl
-17621	One Day More: A Play In One Act	Joseph Conrad		+d
-41930	A Select Collection of Old English Plays, Volume 11			+d
-13928	Plays, Acting and Music: A Book Of Theory	Arthur Symons		djq
-44233	Plays by August Strindberg, Third Series	August Strindberg		+d
-6587	King Arthur's Socks and Other Village Plays	Floyd Dell		+!du
-7172	Early Plays — Catiline, the Warrior's Barrow, Olaf Liljekrans	Henrik Ibsen		+d
-45004	The Library of Work and Play: Working in Metals	Charles Conrad Sleffel		+
-56588	New Ideas for Work and Play: What a Girl Can Make and Do	Lina Beard and Adelia B. Beard		c
-40736	The Second Mrs. Tanqueray: A Play in Four Acts	Arthur Wing Pinero		+d
-57239	Japanese Plays and Playfellows	Osman Edwards		dt
-69937	Shakespeare's Roman plays and their background	Mungo William MacCallum		d
-18131	The Rescue of the Princess Winsome: A Fairy Play for Old and Young	Annie F. Johnston		+acdx
-23375	Jack at Sea: All Work and No Play Made Him a Dull Boy	George Manville Fenn		+a
-49180	A Select Collection of Old English Plays, Volume 15	Robert Dodsley		+d
-44594	Explanatory Notes of a Pack of Cavalier Playing Cards, Temp. Charles II.	Edmund Goldsmid		hu
-52231	Little Folks' Christmas Stories and Plays			+cdy
-7805	First Plays	A. A. Milne		+d
-45154	The Library of Work and Play: Outdoor Work	Mary Rogers Miller		cn
-9792	Redemption and two other plays	Leo Tolstoy		+d
-46992	Three Plays by Brieux	Eugène Brieux		+!d
-40700	Dandy Dick: A Play in Three Acts	Arthur Wing Pinero		+du
-25565	Representative Plays by American Dramatists: 1856-1911: The New York Idea	Langdon Elwyn Mitchell		+du
-56262	When We Were Strolling Players in the East	Louise Jordan Miln		bt
-44092	Plays of Old Japan: The 'No'			!d
-41647	A Fool's Paradise: An Original Play in Three Acts	Sydney Grundy		+d
-14706	Greybeards at Play: Literature and Art for Old Gentlemen	G. K. Chesterton		ou
-3068	Washington Square Plays	Lewis Beach and others		!d
-14095	The Thirteenth Chair: A Play in Three Acts	Bayard Veiller		+de
-6785	Wallenstein's Camp: A Play	Friedrich Schiller		+dh
-8094	Certain Noble Plays of Japan: From the manuscripts of Ernest Fenollosa			!d
-47170	A Select Collection of Old English Plays, Volume 03			+d
-49438	The Fourteenth of July, and Danton: Two Plays of the French Revolution	Romain Rolland		+dh
-47596	Four Short Plays	Florence Eveleen Eleanore Olliffe Bell		+d
-49550	A Select Collection of Old English Plays			+d
-38909	Andromache: A Play in Three Acts	Gilbert Murray		+!dfv
-49778	The Profligate: A Play in Four Acts	Arthur Wing Pinero		+d
-3702	Foul Play	Charles Reade and Dion Boucicault		+l
-19975	Base-ball: How to become a player, with the origin, history and explanation of the game	John Montgomery Ward		h
-37962	Plays: Lady Frederick, The Explorer, A Man of Honour	W. Somerset Maugham		+!du
-13894	The Great Adventure: A Play of Fancy in Four Acts	Arnold Bennett		+d
-47293	Bird Children: The Little Playmates of the Flower Children	Elizabeth Gordon		cno
-49181	The Fool: A Play in Four Acts	Channing Pollock		+d
-39828	Early American Plays, 1714-1830	Oscar Wegelin		!dh
-11140	Rollo at Play; Or, Safe Amusements	Jacob Abbott		+c
-719	The Plays of W. E. Henley and R. L. Stevenson	William Ernest Henley and Robert Louis Stevenson		+d
-13005	Representative Plays by American Dramatists: 1856-1911: Francesca da Rimini	George H. Boker		+dh
-53606	Burlesque Plays and Poems			+dou
-16575	An inquiry into the permanent causes of the decline and fall of powerful and wealthy nations: Designed to shew…	William Playfair		hi
-14734	Second Plays	A. A. Milne		+cdu
-10467	A Select Collection of Old English Plays, Volume 08			+d
-13277	Stage Confidences: Talks About Players and Play Acting	Clara Morris		bd
-38000	Bridge; its Principles and Rules of Play	J. B. Elwell		
-59191	Four Mystery Plays	Rudolf Steiner		dr
-41560	The Playground of Satan	Beatrice C. Baskerville		+hl
-14602	War Brides: A Play in One Act	Marion Craig Wentworth		+dh
-67988	The Vortex: A Play in Three Acts	Noël Coward		!d
-73023	Handbook of violin playing	Carl Schroeder		j
-55286	Three Lancashire Plays: The Game; The Northerners; Zack	Harold Brighouse		+!d
-905	Within the Law: From the Play of Bayard Veiller	Marvin Dana and Bayard Veiller		de
-26660	Plays: Complete Edition, Including the Posthumous Plays	Leo Tolstoy		d
-53387	The Two Christmas Boxes: A Play for Girls	Elsie Duncan Yale		+cd
-64102	Flowers from Shakespeare's Garden: A Posy from the Plays	William Shakespeare		do
-13537	The Library of Work and Play: Gardening and Farming.	Ellen Eddy Shaw		+!cn
-32813	The Wives of Henry the Eighth and the Parts They Played in History	Martin A. S. Hume		h
-53832	A Strike in Santa Land: A Play in One Act	Effa E. Preston		+!cd
-5698	Fanny's First Play	Bernard Shaw		+du
-53389	An Uninvited Member: A Play for Girls in Two Scenes	Elizabeth F. Guptill		+cd
-15151	A Book of the Play	Dutton Cook		dh
-10550	A Select Collection of Old English Plays, Volume 09			+du
-35683	Association Football, and How To Play It	John Cameron		
-49771	The Unknown; A Play in Three Acts	W. Somerset Maugham		+!d
-46933	The librarian at play	Edmund Lester Pearson		+u
-6332	Playful Poems			+ou
-8207	The Philosophy of the Plays of Shakspere Unfolded	Delia Salter Bacon		dq
-19393	Plays of Near & Far	Lord Dunsany		+!dfvx
-39708	The Mortal Gods, and Other Plays	Olive Tilford Dargan		+!d
-45228	Such is Life: A Play in Five Acts	Frank Wedekind		+d
-19826	The White Christmas and other Merry Christmas Plays	Walter Ben Hare		+cdr
-65635	Work and Play in Girls' Schools	Dorothea Beale and others		
-2914	The Mob: A Play in Four Acts	John Galsworthy		+d
-46419	Shorter Bible Plays	Rita Benton		+cdr
-53086	The Inventor. Introducing the Wishing Box. A Christmas Play	Elsie Duncan Yale		cd
-55001	In a Toy Shop: A Christmas Play for Small Children	Effa E. Preston		+!cd
-2916	The Foundations (An Extravagant Play)	John Galsworthy		+d
-46198	Conquest; Or, A Piece of Jade; a New Play in Three Acts	Marie Carmichael Stopes		+!d
-47609	Nursery Comedies: Twelve Tiny Plays for Children	Florence Eveleen Eleanore Olliffe Bell		+cdu
-1311	If: A Play in Four Acts	Lord Dunsany		+!d
-48474	Scorn of Women: A Play In Three Acts	Jack London		+d
-5618	Six Plays	Florence Henrietta Fisher Darwin		+d
-10747	Chantecler: Play in Four Acts	Edmond Rostand		!d
-47331	Michael and His Lost Angel: A Play in Five Acts	Henry Arthur Jones		+d
-4216	Touch and Go: A Play in Three Acts	D. H. Lawrence		+d
-19028	Irish Plays and Playwrights	Cornelius Weygandt		!dfhv
-55611	Karma: A Re-incarnation Play	Algernon Blackwood and V. A. Pearn		+dr
-3142	Plays and Puritans	Charles Kingsley		dh
-59770	The Plays of Roswitha	Hrotsvitha		+!dh
-10388	A Collection of Old English Plays, Volume 1			d
-19101	The girl with the green eyes: A play in four acts	Clyde Fitch		+d
-51114	Plays, written by Sir John Vanbrugh, volume the second	John Vanbrugh		+du
-2920	Four Short Plays	John Galsworthy		+d
-40653	A Will and No Will; or, A Bone for the Lawyers. (1746) The New Play Criticiz'd, or the Plague of Envy. (1747)	Charles Macklin		+du
-52298	Budge & Toddie; Or, Helen's Babies at Play	John Habberton		cu
-68209	George Bernard Shaw: His Plays	H. L. Mencken		d
-21937	Modern Icelandic Plays	Jóhann Sigurjónsson		+d
-17841	The Old Flute-Player: A Romance of To-day	Edward Marshall and Charles Turner Dazey		l
-37967	More Portmanteau Plays	Stuart Walker		+!d
-11172	Abraham Lincoln: A Play	John Drinkwater		+dh
-28415	History Plays for the Grammar Grades	Mary Ella Lyng		+cdh
-49596	The Sorrows of Belgium: A Play in Six Scenes	Leonid Andreyev		+dhz
-11020	Angels and Ministers, and Other Victorian Plays	Laurence Housman		+!dh
-23603	The Music Master; Novelized from the Play	Charles Klein		+j
-10336	A Select Collection of Old English Plays, Volume 07			+d
-13147	Savva and the Life of Man: Two plays by Leonid Andreyev	Leonid Andreyev		+d
-45331	The Library of Work and Play: Electricity and Its Everyday Uses	John F. Woodhull		s
-36002	Time in the Play of Hamlet	Edward Payson Vining		d
-54145	The Decline and Fall of Whist: An Old Fashioned View of New Fangled Play	John Petch Hewby		u
-12794	Judith, a Play in Three Acts; Founded on the Apocryphal Book of Judith	Arnold Bennett		+dfrv
-24622	The Pianolist: A Guide for Pianola Players	Gustav Kobbé		j
-2912	The Fugitive: A Play in Four Acts	John Galsworthy		+d
-6790	Demetrius: A Play	Friedrich Schiller		+dh
-11283	Plays of Gods and Men	Lord Dunsany		+!dfv
-36538	Playing With Fire	Amelia E. Barr		+h
-10722	Plays	Aleksandr Nikolaevich Ostrovsky		+d
-9050	A Select Collection of Old English Plays, Volume 01			d
-46108	The Playwork Book	Ann Macbeth		c
-2907	Joy: A Play on the Letter "I"	John Galsworthy		+d
-15290	Why the Chimes Rang: A Play in One Act	Elizabeth A. McFadden and Raymond MacDonald Alden		!cd
-29811	The Two Story Mittens and the Little Play Mittens	Aunt Fanny		+c
-20225	The Story of a Play	William Dean Howells		
-39973	How to Produce Amateur Plays: A Practical Manual	Barrett H. Clark		d
-54141	A Party in Mother Goose Land: A One Act Play for Primary Children	Effa E. Preston		+!cdfv
-49349	Catlin's historic origin of the playing cards: Their original design and subsequent use	H. D. Catlin		h
-39243	Six One-Act Plays	Margaret Scott Oliver		+d
-47830	The Burgomaster of Stilemonde: A Play in Three Acts	Maurice Maeterlinck		+dh
-10925	A Collection of Old English Plays, Volume 4			+d
-33398	A Select Collection of Old English Plays, Volume 14			+d
-71187	Three plays by Frederic Hebbel	Friedrich Hebbel		+!d
-54698	Woodbarrow Farm: Play in Three Acts	Jerome K. Jerome		+du
-3834	Hassan : the story of Hassan of Bagdad, and how he came to make the golden journey to Samarkand : a play in…	James Elroy Flecker		+d
-20172	The Flutter of the Goldleaf, and Other Plays	Olive Tilford Dargan and Frederick Peterson		+!d
-37685	The Brass Bottle: A Farcical Fantastic Play in Four Acts	F. Anstey		+dux
-14588	Three Wonder Plays	Gregory		+dfv
-24786	Games and Play for School Morale			+c
-34860	East of Suez: A Play in Seven Scenes	W. Somerset Maugham		+!d
-71638	The day's play	A. A. Milne		+uy
-19652	A Ball Player's Career	Adrian C. Anson		bh
-52096	Plays			+d
-45760	Plays and Lyrics	Cale Young Rice		+do
-76719	The new art of writing plays	Lope de Vega		!
-55289	Dealing in Futures: A Play in Three Acts	Harold Brighouse		+!d
-52088	Tête-d'Or: A play in three acts	Paul Claudel		+d
-53236	A Thanksgiving dream: A one act play for primary children	Effa E. Preston		!cd
-56362	A Troublesome Flock: A Mother Goose Play for Children	Elizabeth F. Guptill		+cd
-75556	Little Metacomet: or, The Indian playmate	Hezekiah Butterworth		+ch
-52891	Motor Matt's Make Up; or, Playing a New Rôle	Stanley R. Matthews		+a
-17218	The Black Cat: A Play in Three Acts	John Todhunter		+d
-34184	Magda: A Play in Four Acts	Hermann Sudermann		+d
-16249	Bought and Paid For; From the Play of George Broadhurst	Arthur Hornblow and George Howells Broadhurst		+d
-37416	The Princess of Bagdad: A Play In Three Acts	Alexandre Dumas		+d
-70942	Tish plays the game	Mary Roberts Rinehart		+!u
-59057	Original Plays [First Series]	W. S. Gilbert		+d
-65773	Playing with Fire: A Story of the Soudan War	James Grant		hl
-9400	A Select Collection of Old English Plays, Volume 02			+d
-18163	Patriotic Plays and Pageants for Young People	Constance D'Arcy Mackay		+!cdh
-54535	The Changed Valentines, and Other Plays for St. Valentine's Day	Elizabeth F. Guptill		+dlu
-7765	Night Must Fall : a Play in Three Acts	Emlyn Williams		+!de
-12038	Representative Plays by American Dramatists: 1856-1911:	Montrose Jonas Moses		d
-74498	Festival plays: one-act pieces for New Year's day, St. Valentine's day, Easter, All Hallowe'en, Christmas and…	Marguerite Merington		+
-33321	Two plays for dancers	W. B. Yeats		+dfv
-34650	A Gentleman Player; His Adventures on a Secret Mission for Queen Elizabeth	Robert Neilson Stephens		ah
-7764	Little Bear at Work and at Play	Frances Margaret Fox		!cy
-5059	Plays : Fifth Series	John Galsworthy		+d
-63660	The Game of Chess: A Play in One Act	Kenneth Sawyer Goodman		+d
-16635	The climbers: A play in four acts	Clyde Fitch		+d
-54699	The Last of the De Mullins: A Play Without a Preface	St. John Hankin		+d
-37303	The Girls of Central High on the Stage; Or, The Play That Took The Prize	Gertrude W. Morrison		+c
-44221	The Revolt: A Play In One Act	Ellis Parker Butler		+du
-11661	The Piper: A Play in Four Acts	Josephine Preston Peabody		+dfv
-40120	The vampire cat: a play in one act from the Japanese legend of the Nabeshima cat	Gerard Van Etten		+dfvw
-43248	Little Playfellows:			cy
-77336	Hecuba and other plays	Euripides		
-75137	Suffered in vain: or, A plaything of fate	Bertha M. Clay		
-72661	Playwrights on playmaking: and other studies of the stage	Brander Matthews		d
-9848	A Select Collection of Old English Plays, Volume 06			d
-75451	The play's the thing	Ferenc Molnár and P. G. Wodehouse		+!du
-10656	A Collection of Old English Plays, Volume 2			+d
-17750	Laugh and play: A collection of original stories			+cy
-28466	A Catalogue of Play Equipment	Jean Lee Hunt		c
-18230	How to Write a Play			d
-67190	The Asbestos Society of Sinners: detailing the diversions of Dives and others on the playground of Pluto, with…	Lawrence Daniel Fogg		fuv
-15629	The southern cross: A play in four acts	Foxhall Daingerfield		+dh
-65920	St. Nicholas Book of Plays & Operettas (Second Series)			+cd
-5056	Plays : Second Series	John Galsworthy		+d
-13006	Representative Plays by American Dramatists: 1856-1911: Paul Kauvar; or, Anarchy	Steele MacKaye		+dh
-75610	Fashions for men, and The swan: Two plays by Franz Molnar	Ferenc Molnár		+d
-19931	The reckoning: a play in one act	Percival Wilde		+d
-33521	Little Frankie at His Plays	Madeline Leslie		+c
-35128	Wagner : The Story of the Boy Who Wrote Little Plays	Thomas Tapper		+!bcj
-5060	Six Short Plays	John Galsworthy		+d
-17960	Giles Corey, Yeoman: A Play	Mary Eleanor Wilkins Freeman		+dh
-71067	Mary Rose: A play in three acts	J. M. Barrie		+d
-38653	Such Things Are: A Play, in Five Acts	Mrs. Inchbald		+d
-5058	Plays : Fourth Series	John Galsworthy		+d
-41369	In Honour Bound: An Original Play, in One Act.	Sydney Grundy		+du
-29089	Testimony of the Sonnets as to the Authorship of the Shakespearean Plays and Poems	Jesse Johnson		
-45166	How Robin Hood Once Was a Wait: A Miracle Play or Christmas Masque	Rowland Gibson Hazard		+d
-74583	Wood-folk comedies: The play of wild-animal life on a natural stage	William J. Long		
-69962	The virgin of the sun: A play, in five acts	August von Kotzebue		d
-46240	Chains: A Play, in Four Acts	Elizabeth Baker		+!d
-10320	Dotty Dimple at Play	Sophie May		+c
-67570	The Play-day Book: New Stories for Little Folks	Fanny Fern		cy
-60167	Three Plays	A. A. Milne		+d
-67331	Illustrations of the Huttonian Theory of the Earth	John Playfair		s
-16956	Bunny Brown and His Sister Sue Playing Circus	Laura Lee Hope		+ac
-49504	God's Playthings	Marjorie Bowen		h
-73707	Playmate Polly	Amy Ella Blanchard		+c
-22426	The Players	Everett B. Cole		+!ax
-14519	Five Little Plays	Alfred Sutro		+d
-75238	The motion picture chums' new idea: or, The first educational photo playhouse	Victor Appleton		+ac
-5426	Princess Polly's Playmates	Amy Brooks		+c
-65237	The Secret Play	Ralph Henry Barbour		+c
-54803	Playing Santa Claus, and Other Christmas Tales	Sarah P. Doughty		cy
-5055	Plays : First Series	John Galsworthy		+d
-71628	The band played on	Lester Del Rey		+!x
-17902	Sunny Boy and His Playmates	Ramy Allison White		+c
-12948	The Boy Scouts with the Motion Picture Players	Robert Shaler		ac
-68598	The band played on	C. Shook		+x
-34473	Robert E. Lee: A Story and a Play	Ruth Hill		+bdhz
-78748	Four plays	A. A. Milne		
-78768	The terrible meek: A one-act stage play for three voices : to be played in darkness	Charles Rann Kennedy		
+10865	Play-Making: A Manual of Craftsmanship	William Archer		d	
+37431	Pride and Prejudice, a play founded on Jane Austen's novel	Steele MacKaye and Jane Austen		d	
+808	The Complete Plays of Gilbert and Sullivan	Arthur Sullivan and W. S. Gilbert		+dju	
+41653	Seven Short Plays	Gregory		+d	
+37970	Contemporary One-Act Plays			+!d	
+8714	Four Plays of Aeschylus	Aeschylus		+dfv	
+8499	Plays: the Father; Countess Julie; the Outlaw; the Stronger	August Strindberg		+!d	
+42148	Three Plays	Luigi Pirandello		+d	
+41839	The Boy's Playbook of Science	John Henry Pepper		cs	5
+58411	The Play of Man	Karl Groos		p	
+43304	The Nō Plays of Japan	Arthur Waley		+!d	
+22471	The Fair Play Settlers of the West Branch Valley, 1769-1784	George D. Wolf		h	
+36984	Fifty Contemporary One-Act Plays			+d	
+21936	Theft: A Play In Four Acts	Jack London		d	
+28041	Selections from the Poems and Plays of Robert Browning	Robert Browning		do	
+21978	An Analysis of the Lever Escapement	H. R. Playtner			
+33403	Geography and Plays	Gertrude Stein		+do	
+23234	Semiramis, and Other Plays	Olive Tilford Dargan		+!d	
+24912	Finger plays for nursery and kindergarten	Emilie Poulsson		co	5
+28026	Great Pianists on Piano Playing	James Francis Cooke		!j	4
+55426	William Wycherley [Four Plays]	William Wycherley		+du	
+45375	Plays by August Strindberg, First Series	August Strindberg		+d	
+14347	Plays by August Strindberg, Second series	August Strindberg		+d	
+25456	Princess Polly At Play	Amy Brooks		+c	
+22035	Dramatized Rhythm Plays	John N. Richards		cd	
+2502	Chitra, a Play in One Act	Rabindranath Tagore		+dfv	
+22397	Shakespearean Playhouses	Joseph Quincy Adams		dh	8
+6789	Don Carlos: A Play	Friedrich Schiller		+d	
+67886	Pictured Puzzles and Word Play	A. Cyril Pearson			27
+25660	Games for the Playground, Home, School and Gymnasium	Jessie H. Bancroft			6
+39211	Piano Playing, with Piano Questions Answered	Josef Hofmann		!j	
+28399	Four Plays of Gil Vicente	Gil Vicente		d	
+26144	The Unicorn from the Stars and Other Plays	W. B. Yeats and Gregory		+d	
+1755	Ivanoff: A Play	Anton Pavlovich Chekhov		+d	
+71333	History of the pianoforte and pianoforte players	Oskar Bie		hj	10
+45584	Facts and Speculations on the Origin and History of Playing Cards	William Andrew Chatto		h	5
+46091	The Octoroon; or, Life in Louisiana. A Play in Five acts	Dion Boucicault		+d	
+42950	Prophetical, Educational and Playing Cards	John King Van Rensselaer		hr	5
+46445	The Library of Work and Play: Guide and Index	Cheshire Lowton Boone		c	3
+39755	The Story of Peter Pan, Retold from the fairy play by Sir James Barrie	Daniel O'Connor and J. M. Barrie		cfv	
+27552	Representative Plays by American Dramatists: 1856-1911: Rip van	Charles Burke		+d	
+33907	One-Act Plays by Modern Authors			+!d	
+36725	On the Cross: A Romance of the Passion Play at Oberammergau	Wilhelmine von Hillern		+l	
+10672	Game and Playe of the Chesse	de Cessolis Jacobus and William Caxton		hq	
+12578	Shakespeare's play of the Merchant of Venice	William Shakespeare		d	
+44732	The Library of Work and Play: Housekeeping	Elizabeth Hale Gilman			
+48440	The Plays of Philip Massinger, Vol. I	Philip Massinger		d	
+5085	Characters of Shakespeare's Plays	William Hazlitt		d	
+76323	Saint Joan: A chronicle play in six scenes and an epilogue	Bernard Shaw		+d	
+43502	Votes for Women: A Play in Three Acts	Elizabeth Robins		+d	
+46412	A Select Collection of Old English Plays, Volume 10			+d	
+55945	Exiles: A Play in Three Acts	James Joyce		+d	
+4269	Complete Plays of John Galsworthy	John Galsworthy		+d	
+25531	Representative Plays by American Dramatists: 1856-1911: The Moth and the Flame	Clyde Fitch		d	
+41311	Five Plays	Lord Dunsany		+!dfvx	
+46791	A Select Collection of Old English Plays, Volume 12	Robert Dodsley		+d	
+16435	The Atlantic Book of Modern Plays			+!d	
+6786	The Piccolomini: A Play	Friedrich Schiller		+dh	
+44302	Plays by August Strindberg, Fourth Series	August Strindberg		+d	
+49422	A Select Collection of Old English Plays, Volume 13	Robert Dodsley		+du	
+55769	Robert Greene: [Six Plays]	Robert Greene		!d	
+25781	The Ghost Breaker: A Novel Based Upon the Play	Charles Goddard and Paul Dickey		+aelx	
+44750	The Library of Work and Play: Home Decoration	Charles Franklin Warner		cj	2
+72351	Travels in the footsteps of Bruce in Algeria and Tunis	R. Lambert Playfair		ht	14
+8500	Plays: Comrades; Facing Death; Pariah; Easter	August Strindberg		+!d	
+45794	A Select Collection of Old English Plays, Volume 05			d	
+65112	Rachel: A Play in Three Acts	Angelina Weld Grimké		+!d	
+45805	Recently Recovered "Lost" Tudor Plays with some others			+dh	
+77587	The chief Elizabethan dramatists, excluding Shakespeare: selected plays by Lyly, Peele, Greene, Marlowe, Kyd…				3
+5053	Plays by August Strindberg: Creditors. Pariah.	August Strindberg		+d	
+37961	He Who Gets Slapped: A Play in Four Acts	Leonid Andreyev		+!d	
+49852	The Life of Man: A Play in Five Acts	Leonid Andreyev		+d	
+45083	The Library of Work and Play: Mechanics, Indoors and Out	Fred T. Hodgson		c	3
+59685	Original Plays, Second Series	W. S. Gilbert		+d	
+51113	Plays, written by Sir John Vanbrugh, volume the first	John Vanbrugh		+d	
+9162	Becket and other plays	Alfred Tennyson Tennyson		+d	
+45160	The Shakespeare-Expositor: An Aid to the Perfect Understanding of Shakespeare's Plays	Thomas Keightley		+d	
+21625	Play the Game!	Ruth Comfort Mitchell		+cl	
+17621	One Day More: A Play In One Act	Joseph Conrad		+d	
+41930	A Select Collection of Old English Plays, Volume 11			+d	
+13928	Plays, Acting and Music: A Book Of Theory	Arthur Symons		djq	
+44233	Plays by August Strindberg, Third Series	August Strindberg		+d	
+6587	King Arthur's Socks and Other Village Plays	Floyd Dell		+!du	
+7172	Early Plays — Catiline, the Warrior's Barrow, Olaf Liljekrans	Henrik Ibsen		+d	
+45004	The Library of Work and Play: Working in Metals	Charles Conrad Sleffel		+	4
+56588	New Ideas for Work and Play: What a Girl Can Make and Do	Lina Beard and Adelia B. Beard		c	14
+40736	The Second Mrs. Tanqueray: A Play in Four Acts	Arthur Wing Pinero		+d	
+57239	Japanese Plays and Playfellows	Osman Edwards		dt	2
+69937	Shakespeare's Roman plays and their background	Mungo William MacCallum		d	
+18131	The Rescue of the Princess Winsome: A Fairy Play for Old and Young	Annie F. Johnston		+acdx	
+23375	Jack at Sea: All Work and No Play Made Him a Dull Boy	George Manville Fenn		+a	
+49180	A Select Collection of Old English Plays, Volume 15	Robert Dodsley		+d	
+44594	Explanatory Notes of a Pack of Cavalier Playing Cards, Temp. Charles II.	Edmund Goldsmid		hu	9
+52231	Little Folks' Christmas Stories and Plays			+cdy	
+7805	First Plays	A. A. Milne		+d	
+45154	The Library of Work and Play: Outdoor Work	Mary Rogers Miller		cn	3
+9792	Redemption and two other plays	Leo Tolstoy		+d	
+46992	Three Plays by Brieux	Eugène Brieux		+!d	
+40700	Dandy Dick: A Play in Three Acts	Arthur Wing Pinero		+du	
+25565	Representative Plays by American Dramatists: 1856-1911: The New York Idea	Langdon Elwyn Mitchell		+du	
+56262	When We Were Strolling Players in the East	Louise Jordan Miln		bt	6
+44092	Plays of Old Japan: The 'No'			!d	
+41647	A Fool's Paradise: An Original Play in Three Acts	Sydney Grundy		+d	
+14706	Greybeards at Play: Literature and Art for Old Gentlemen	G. K. Chesterton		ou	
+3068	Washington Square Plays	Lewis Beach and others		!d	
+14095	The Thirteenth Chair: A Play in Three Acts	Bayard Veiller		+de	
+6785	Wallenstein's Camp: A Play	Friedrich Schiller		+dh	
+8094	Certain Noble Plays of Japan: From the manuscripts of Ernest Fenollosa			!d	
+47170	A Select Collection of Old English Plays, Volume 03			+d	
+49438	The Fourteenth of July, and Danton: Two Plays of the French Revolution	Romain Rolland		+dh	
+47596	Four Short Plays	Florence Eveleen Eleanore Olliffe Bell		+d	
+49550	A Select Collection of Old English Plays			+d	
+38909	Andromache: A Play in Three Acts	Gilbert Murray		+!dfv	
+49778	The Profligate: A Play in Four Acts	Arthur Wing Pinero		+d	
+3702	Foul Play	Charles Reade and Dion Boucicault		+l	
+19975	Base-ball: How to become a player, with the origin, history and explanation of the game	John Montgomery Ward		h	
+37962	Plays: Lady Frederick, The Explorer, A Man of Honour	W. Somerset Maugham		+!du	
+13894	The Great Adventure: A Play of Fancy in Four Acts	Arnold Bennett		+d	
+47293	Bird Children: The Little Playmates of the Flower Children	Elizabeth Gordon		cno	
+49181	The Fool: A Play in Four Acts	Channing Pollock		+d	
+39828	Early American Plays, 1714-1830	Oscar Wegelin		!dh	
+11140	Rollo at Play; Or, Safe Amusements	Jacob Abbott		+c	
+719	The Plays of W. E. Henley and R. L. Stevenson	William Ernest Henley and Robert Louis Stevenson		+d	
+13005	Representative Plays by American Dramatists: 1856-1911: Francesca da Rimini	George H. Boker		+dh	
+53606	Burlesque Plays and Poems			+dou	
+16575	An inquiry into the permanent causes of the decline and fall of powerful and wealthy nations: Designed to shew…	William Playfair		hi	
+14734	Second Plays	A. A. Milne		+cdu	
+10467	A Select Collection of Old English Plays, Volume 08			+d	
+13277	Stage Confidences: Talks About Players and Play Acting	Clara Morris		bd	
+38000	Bridge; its Principles and Rules of Play	J. B. Elwell			
+59191	Four Mystery Plays	Rudolf Steiner		dr	
+41560	The Playground of Satan	Beatrice C. Baskerville		+hl	
+14602	War Brides: A Play in One Act	Marion Craig Wentworth		+dh	
+67988	The Vortex: A Play in Three Acts	Noël Coward		!d	
+73023	Handbook of violin playing	Carl Schroeder		j	8
+55286	Three Lancashire Plays: The Game; The Northerners; Zack	Harold Brighouse		+!d	
+905	Within the Law: From the Play of Bayard Veiller	Marvin Dana and Bayard Veiller		de	
+26660	Plays: Complete Edition, Including the Posthumous Plays	Leo Tolstoy		d	
+53387	The Two Christmas Boxes: A Play for Girls	Elsie Duncan Yale		+cd	
+64102	Flowers from Shakespeare's Garden: A Posy from the Plays	William Shakespeare		do	7
+13537	The Library of Work and Play: Gardening and Farming.	Ellen Eddy Shaw		+!cn	
+32813	The Wives of Henry the Eighth and the Parts They Played in History	Martin A. S. Hume		h	
+53832	A Strike in Santa Land: A Play in One Act	Effa E. Preston		+!cd	
+5698	Fanny's First Play	Bernard Shaw		+du	
+53389	An Uninvited Member: A Play for Girls in Two Scenes	Elizabeth F. Guptill		+cd	
+15151	A Book of the Play	Dutton Cook		dh	
+10550	A Select Collection of Old English Plays, Volume 09			+du	
+35683	Association Football, and How To Play It	John Cameron			
+49771	The Unknown; A Play in Three Acts	W. Somerset Maugham		+!d	
+46933	The librarian at play	Edmund Lester Pearson		+u	
+6332	Playful Poems			+ou	
+8207	The Philosophy of the Plays of Shakspere Unfolded	Delia Salter Bacon		dq	
+19393	Plays of Near & Far	Lord Dunsany		+!dfvx	
+39708	The Mortal Gods, and Other Plays	Olive Tilford Dargan		+!d	
+45228	Such is Life: A Play in Five Acts	Frank Wedekind		+d	
+19826	The White Christmas and other Merry Christmas Plays	Walter Ben Hare		+cdr	3
+65635	Work and Play in Girls' Schools	Dorothea Beale and others			3
+2914	The Mob: A Play in Four Acts	John Galsworthy		+d	
+46419	Shorter Bible Plays	Rita Benton		+cdr	6
+53086	The Inventor. Introducing the Wishing Box. A Christmas Play	Elsie Duncan Yale		cd	
+55001	In a Toy Shop: A Christmas Play for Small Children	Effa E. Preston		+!cd	
+2916	The Foundations (An Extravagant Play)	John Galsworthy		+d	
+46198	Conquest; Or, A Piece of Jade; a New Play in Three Acts	Marie Carmichael Stopes		+!d	
+47609	Nursery Comedies: Twelve Tiny Plays for Children	Florence Eveleen Eleanore Olliffe Bell		+cdu	
+1311	If: A Play in Four Acts	Lord Dunsany		+!d	
+48474	Scorn of Women: A Play In Three Acts	Jack London		+d	
+5618	Six Plays	Florence Henrietta Fisher Darwin		+d	
+10747	Chantecler: Play in Four Acts	Edmond Rostand		!d	
+47331	Michael and His Lost Angel: A Play in Five Acts	Henry Arthur Jones		+d	
+4216	Touch and Go: A Play in Three Acts	D. H. Lawrence		+d	
+19028	Irish Plays and Playwrights	Cornelius Weygandt		!dfhv	
+55611	Karma: A Re-incarnation Play	Algernon Blackwood and V. A. Pearn		+dr	
+3142	Plays and Puritans	Charles Kingsley		dh	
+59770	The Plays of Roswitha	Hrotsvitha		+!dh	
+10388	A Collection of Old English Plays, Volume 1			d	
+19101	The girl with the green eyes: A play in four acts	Clyde Fitch		+d	
+51114	Plays, written by Sir John Vanbrugh, volume the second	John Vanbrugh		+du	
+2920	Four Short Plays	John Galsworthy		+d	
+40653	A Will and No Will; or, A Bone for the Lawyers. (1746) The New Play Criticiz'd, or the Plague of Envy. (1747)	Charles Macklin		+du	
+52298	Budge & Toddie; Or, Helen's Babies at Play	John Habberton		cu	3
+68209	George Bernard Shaw: His Plays	H. L. Mencken		d	
+21937	Modern Icelandic Plays	Jóhann Sigurjónsson		+d	
+17841	The Old Flute-Player: A Romance of To-day	Edward Marshall and Charles Turner Dazey		l	
+37967	More Portmanteau Plays	Stuart Walker		+!d	
+11172	Abraham Lincoln: A Play	John Drinkwater		+dh	
+28415	History Plays for the Grammar Grades	Mary Ella Lyng		+cdh	
+49596	The Sorrows of Belgium: A Play in Six Scenes	Leonid Andreyev		+dhz	
+11020	Angels and Ministers, and Other Victorian Plays	Laurence Housman		+!dh	
+23603	The Music Master; Novelized from the Play	Charles Klein		+j	
+10336	A Select Collection of Old English Plays, Volume 07			+d	
+13147	Savva and the Life of Man: Two plays by Leonid Andreyev	Leonid Andreyev		+d	
+45331	The Library of Work and Play: Electricity and Its Everyday Uses	John F. Woodhull		s	3
+36002	Time in the Play of Hamlet	Edward Payson Vining		d	
+54145	The Decline and Fall of Whist: An Old Fashioned View of New Fangled Play	John Petch Hewby		u	
+12794	Judith, a Play in Three Acts; Founded on the Apocryphal Book of Judith	Arnold Bennett		+dfrv	
+24622	The Pianolist: A Guide for Pianola Players	Gustav Kobbé		j	
+2912	The Fugitive: A Play in Four Acts	John Galsworthy		+d	
+6790	Demetrius: A Play	Friedrich Schiller		+dh	
+11283	Plays of Gods and Men	Lord Dunsany		+!dfv	
+36538	Playing With Fire	Amelia E. Barr		+h	
+10722	Plays	Aleksandr Nikolaevich Ostrovsky		+d	
+9050	A Select Collection of Old English Plays, Volume 01			d	
+46108	The Playwork Book	Ann Macbeth		c	
+2907	Joy: A Play on the Letter "I"	John Galsworthy		+d	
+15290	Why the Chimes Rang: A Play in One Act	Elizabeth A. McFadden and Raymond MacDonald Alden		!cd	
+29811	The Two Story Mittens and the Little Play Mittens	Aunt Fanny		+c	
+20225	The Story of a Play	William Dean Howells			
+39973	How to Produce Amateur Plays: A Practical Manual	Barrett H. Clark		d	3
+54141	A Party in Mother Goose Land: A One Act Play for Primary Children	Effa E. Preston		+!cdfv	
+49349	Catlin's historic origin of the playing cards: Their original design and subsequent use	H. D. Catlin		h	
+39243	Six One-Act Plays	Margaret Scott Oliver		+d	
+47830	The Burgomaster of Stilemonde: A Play in Three Acts	Maurice Maeterlinck		+dh	
+10925	A Collection of Old English Plays, Volume 4			+d	
+33398	A Select Collection of Old English Plays, Volume 14			+d	
+71187	Three plays by Frederic Hebbel	Friedrich Hebbel		+!d	
+54698	Woodbarrow Farm: Play in Three Acts	Jerome K. Jerome		+du	
+3834	Hassan : the story of Hassan of Bagdad, and how he came to make the golden journey to Samarkand : a play in…	James Elroy Flecker		+d	
+20172	The Flutter of the Goldleaf, and Other Plays	Olive Tilford Dargan and Frederick Peterson		+!d	
+37685	The Brass Bottle: A Farcical Fantastic Play in Four Acts	F. Anstey		+dux	
+14588	Three Wonder Plays	Gregory		+dfv	
+24786	Games and Play for School Morale			+c	
+34860	East of Suez: A Play in Seven Scenes	W. Somerset Maugham		+!d	
+71638	The day's play	A. A. Milne		+uy	
+19652	A Ball Player's Career	Adrian C. Anson		bh	6
+52096	Plays			+d	
+45760	Plays and Lyrics	Cale Young Rice		+do	
+76719	The new art of writing plays	Lope de Vega		!	
+55289	Dealing in Futures: A Play in Three Acts	Harold Brighouse		+!d	
+52088	Tête-d'Or: A play in three acts	Paul Claudel		+d	
+53236	A Thanksgiving dream: A one act play for primary children	Effa E. Preston		!cd	
+56362	A Troublesome Flock: A Mother Goose Play for Children	Elizabeth F. Guptill		+cd	
+75556	Little Metacomet: or, The Indian playmate	Hezekiah Butterworth		+ch	
+52891	Motor Matt's Make Up; or, Playing a New Rôle	Stanley R. Matthews		+a	
+17218	The Black Cat: A Play in Three Acts	John Todhunter		+d	
+34184	Magda: A Play in Four Acts	Hermann Sudermann		+d	
+16249	Bought and Paid For; From the Play of George Broadhurst	Arthur Hornblow and George Howells Broadhurst		+d	
+37416	The Princess of Bagdad: A Play In Three Acts	Alexandre Dumas		+d	
+70942	Tish plays the game	Mary Roberts Rinehart		+!u	
+59057	Original Plays [First Series]	W. S. Gilbert		+d	
+65773	Playing with Fire: A Story of the Soudan War	James Grant		hl	
+9400	A Select Collection of Old English Plays, Volume 02			+d	
+18163	Patriotic Plays and Pageants for Young People	Constance D'Arcy Mackay		+!cdh	
+54535	The Changed Valentines, and Other Plays for St. Valentine's Day	Elizabeth F. Guptill		+dlu	
+7765	Night Must Fall : a Play in Three Acts	Emlyn Williams		+!de	
+12038	Representative Plays by American Dramatists: 1856-1911:	Montrose Jonas Moses		d	
+74498	Festival plays: one-act pieces for New Year's day, St. Valentine's day, Easter, All Hallowe'en, Christmas and…	Marguerite Merington		+	
+33321	Two plays for dancers	W. B. Yeats		+dfv	
+34650	A Gentleman Player; His Adventures on a Secret Mission for Queen Elizabeth	Robert Neilson Stephens		ah	
+7764	Little Bear at Work and at Play	Frances Margaret Fox		!cy	
+5059	Plays : Fifth Series	John Galsworthy		+d	
+63660	The Game of Chess: A Play in One Act	Kenneth Sawyer Goodman		+d	
+16635	The climbers: A play in four acts	Clyde Fitch		+d	
+54699	The Last of the De Mullins: A Play Without a Preface	St. John Hankin		+d	
+37303	The Girls of Central High on the Stage; Or, The Play That Took The Prize	Gertrude W. Morrison		+c	
+44221	The Revolt: A Play In One Act	Ellis Parker Butler		+du	
+11661	The Piper: A Play in Four Acts	Josephine Preston Peabody		+dfv	
+40120	The vampire cat: a play in one act from the Japanese legend of the Nabeshima cat	Gerard Van Etten		+dfvw	
+43248	Little Playfellows:			cy	
+77336	Hecuba and other plays	Euripides			
+75137	Suffered in vain: or, A plaything of fate	Bertha M. Clay			
+72661	Playwrights on playmaking: and other studies of the stage	Brander Matthews		d	
+9848	A Select Collection of Old English Plays, Volume 06			d	
+75451	The play's the thing	Ferenc Molnár and P. G. Wodehouse		+!du	
+10656	A Collection of Old English Plays, Volume 2			+d	
+17750	Laugh and play: A collection of original stories			+cy	
+28466	A Catalogue of Play Equipment	Jean Lee Hunt		c	2
+18230	How to Write a Play			d	
+67190	The Asbestos Society of Sinners: detailing the diversions of Dives and others on the playground of Pluto, with…	Lawrence Daniel Fogg		fuv	
+15629	The southern cross: A play in four acts	Foxhall Daingerfield		+dh	
+65920	St. Nicholas Book of Plays & Operettas (Second Series)			+cd	6
+5056	Plays : Second Series	John Galsworthy		+d	
+13006	Representative Plays by American Dramatists: 1856-1911: Paul Kauvar; or, Anarchy	Steele MacKaye		+dh	
+75610	Fashions for men, and The swan: Two plays by Franz Molnar	Ferenc Molnár		+d	
+19931	The reckoning: a play in one act	Percival Wilde		+d	
+33521	Little Frankie at His Plays	Madeline Leslie		+c	
+35128	Wagner : The Story of the Boy Who Wrote Little Plays	Thomas Tapper		+!bcj	
+5060	Six Short Plays	John Galsworthy		+d	
+17960	Giles Corey, Yeoman: A Play	Mary Eleanor Wilkins Freeman		+dh	
+71067	Mary Rose: A play in three acts	J. M. Barrie		+d	
+38653	Such Things Are: A Play, in Five Acts	Mrs. Inchbald		+d	
+5058	Plays : Fourth Series	John Galsworthy		+d	
+41369	In Honour Bound: An Original Play, in One Act.	Sydney Grundy		+du	
+29089	Testimony of the Sonnets as to the Authorship of the Shakespearean Plays and Poems	Jesse Johnson			
+45166	How Robin Hood Once Was a Wait: A Miracle Play or Christmas Masque	Rowland Gibson Hazard		+d	
+74583	Wood-folk comedies: The play of wild-animal life on a natural stage	William J. Long			2
+69962	The virgin of the sun: A play, in five acts	August von Kotzebue		d	
+46240	Chains: A Play, in Four Acts	Elizabeth Baker		+!d	
+10320	Dotty Dimple at Play	Sophie May		+c	
+67570	The Play-day Book: New Stories for Little Folks	Fanny Fern		cy	3
+60167	Three Plays	A. A. Milne		+d	
+67331	Illustrations of the Huttonian Theory of the Earth	John Playfair		s	
+16956	Bunny Brown and His Sister Sue Playing Circus	Laura Lee Hope		+ac	
+49504	God's Playthings	Marjorie Bowen		h	
+73707	Playmate Polly	Amy Ella Blanchard		+c	
+22426	The Players	Everett B. Cole		+!ax	
+14519	Five Little Plays	Alfred Sutro		+d	
+75238	The motion picture chums' new idea: or, The first educational photo playhouse	Victor Appleton		+ac	
+5426	Princess Polly's Playmates	Amy Brooks		+c	
+65237	The Secret Play	Ralph Henry Barbour		+c	
+54803	Playing Santa Claus, and Other Christmas Tales	Sarah P. Doughty		cy	
+5055	Plays : First Series	John Galsworthy		+d	
+71628	The band played on	Lester Del Rey		+!x	
+17902	Sunny Boy and His Playmates	Ramy Allison White		+c	
+12948	The Boy Scouts with the Motion Picture Players	Robert Shaler		ac	
+68598	The band played on	C. Shook		+x	
+34473	Robert E. Lee: A Story and a Play	Ruth Hill		+bdhz	
+78748	Four plays	A. A. Milne			
+78768	The terrible meek: A one-act stage play for three voices : to be played in darkness	Charles Rann Kennedy			
 lets-read/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5	Komang and the Seeds of Hope	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5/Komang-dan-Benih-Harapan-_eng_PORTRAIT_V12026.10.02T152242+0000.pdf	https://letsread-images.hamropatro.com/_N7A3o6Cyu9BQkXjFYgHlbPfcfU=/300x400/smart/https://storage.googleapis.com/lets-read-asia/assets/images/1b198d7c-345b-4e4c-895b-7452b017a20b.png
-10832	Carnacki, the Ghost Finder	William Hope Hodgson		ewxy
-45181	Heraldry for Craftsmen & Designers	W. H. St. John Hope		j
-20981	Tristram of Blent: An Episode in the Story of an Ancient House	Anthony Hope		+
-10542	The Boats of the "Glen Carrig"	William Hope Hodgson		awx
-1145	Rupert of Hentzau: From The Memoirs of Fritz Von Tarlenheim	Anthony Hope		+ah
-46971	Surrey	A. R. Hope Moncrieff		hnt
-10966	The Ghost Pirates	William Hope Hodgson		+ewx
-14453	The Hope of the Gospel	George MacDonald		r
-47549	Bonnie Scotland	A. R. Hope Moncrieff		ht
-68061	Lud-in-the-Mist	Hope Mirrlees		!x
-41438	The Heart of Princess Osra	Anthony Hope		+hl
-40583	The God in the Car: A Novel	Anthony Hope		+
-30436	Hope Mills; Or, Between Friend and Sweetheart	Amanda M. Douglas		+
-714	The Bobbsey Twins in the Country	Laura Lee Hope		+ac
-55899	Kew Gardens	A. R. Hope Moncrieff		hn
-17412	The Bobbsey Twins	Laura Lee Hope		+c
-47478	Middlesex	A. R. Hope Moncrieff		t
-737	The Bobbsey Twins at School	Laura Lee Hope		+ac
-40414	Sophy of Kravonia: A Novel	Anthony Hope		+a
-52058	Isle of Wight	A. R. Hope Moncrieff		ht
-26156	Hopes and Fears	Charlotte M. Yonge		
-46292	Selina: Her Hopeful Efforts and Her Livelier Failures	George Madden Martin		+
-49630	Tales of two people	Anthony Hope		+lu
-24801	El prisionero de Zenda	Anthony Hope	es	ahl
-38796	Second String	Anthony Hope		+
-14136	The Outdoor Girls at the Hostess House; Or, Doing Their Best for the Soldiers	Laura Lee Hope		+ac
-47319	The Intrusions of Peggy	Anthony Hope		+l
-10057	The Secret of the Tower	Anthony Hope		+
-41182	Mrs. Maxon Protests	Anthony Hope		+
-37576	The Golden Hope: A Story of the Time of King Alexander the Great	Robert H. Fuller		+ah
-20133	Bunny Brown and His Sister Sue at Aunt Lu's City Home	Laura Lee Hope		+c
-3262	The Pilgrims of Hope and Chants for Socialists	William Morris		o
-43083	A Young Man's Year	Anthony Hope		+
-45749	A Change of Air	Anthony Hope		+
-14623	Six little Bunkers at Grandma Bell's	Laura Lee Hope		+c
-19171	The Moving Picture Girls; Or, First Appearances in Photo Dramas	Laura Lee Hope		+
-42222	Double Harness	Anthony Hope		+l
-41599	Mr. Witt's Widow: A Frivolous Tale	Anthony Hope		+l
-40570	The Chronicles of Count Antonio	Anthony Hope		+ahl
-20328	Simon Dale	Anthony Hope		+h
-19555	Bunny Brown and His Sister Sue on Grandpa's Farm	Laura Lee Hope		+ac
-19318	The Outdoor Girls in the Saddle; Or, The Girl Miner of Gold Run	Laura Lee Hope		+ac
-19295	The Outdoor Girls at Ocean View; Or, The Box That Was Found in the Sand	Laura Lee Hope		+ac
-41822	Phroso: A Romance	Anthony Hope		+al
-48642	A Servant of the Public	Anthony Hope		+
-24034	The King's Mirror	Anthony Hope		+
-45141	Pirates' Hope	Francis Lynde		a
-70625	Debts hopeful and desperate: Financing the Plymouth Colony	Ruth A. McIntyre		hi
-17813	At Ypres with Best-Dunkley	Thomas Hope Floyd		!bhz
-428	Frivolous Cupid	Anthony Hope		+lu
-53537	The Heart of Scotland	A. R. Hope Moncrieff		ht
-53808	The Hope of the Katzekopfs; or, The Sorrows of Selfishness. A Fairy Tale.	Francis Edward Paget		cfv
-24985	Comedies of Courtship	Anthony Hope		+luy
-8493	The Last Hope	Henry Seton Merriman		+h
-3404	April Hopes	William Dean Howells		+l
-15169	The Bobbsey Twins in a Great City	Laura Lee Hope		+c
-19561	The Outdoor Girls in a Motor Car; Or, The Haunted Mansion of Shadow Valley	Laura Lee Hope		+ac
-20309	Bunny Brown and His Sister Sue in the Sunny South	Laura Lee Hope		+ac
-18699	The Moving Picture Girls at Sea	Laura Lee Hope		+a
-5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+lo
-38222	The Quest of the 'Golden Hope': A Seventeenth Century Story of Adventure	Percy F. Westerman		!ah
-20347	The Moving Picture Girls Snowbound	Laura Lee Hope		+ac
-19425	The Story of a Stuffed Elephant	Laura Lee Hope		+c
-20311	The Bobbsey Twins on Blueberry Island	Laura Lee Hope		+ac
-17492	Six little Bunkers at Cousin Tom's	Laura Lee Hope		+ac
-19565	Bunny Brown and His Sister Sue and Their Shetland Pony	Laura Lee Hope		+ac
-17096	Bunny Brown and His Sister Sue at Camp Rest-A-While	Laura Lee Hope		+ac
-18461	Six little Bunkers at Mammy June's	Laura Lee Hope		+c
-6307	The Story of a Bold Tin Soldier	Laura Lee Hope		+ac
-51642	Lucinda	Anthony Hope		+l
-55772	The Peddler Spy; or, Dutchmen and Yankees. A Tale of the Capture of Good Hope	W. J. Hamilton		+ah
-17095	Bunny Brown and His Sister Sue on an Auto Tour	Laura Lee Hope		+ac
-18420	The Bobbsey Twins at Home	Laura Lee Hope		+ac
-37909	The Bobbsey Twins on the Deep Blue Sea	Laura Lee Hope		+ac
-29737	The Leper in England: with some account of English lazar-houses	Robert Charles Hope		h
-1203	Dolly Dialogues	Anthony Hope		+u
-18421	Bunny Brown and His Sister Sue Keeping Store	Laura Lee Hope		+c
-19816	Six little Bunkers at Cowboy Jack's	Laura Lee Hope		+ac
-17679	The Story of a Nodding Donkey	Laura Lee Hope		+c
-19736	Six little Bunkers at Aunt Jo's	Laura Lee Hope		+c
-20326	Six little Bunkers at Uncle Fred's	Laura Lee Hope		+ac
-20349	The Moving Picture Girls at Rocky Ranch	Laura Lee Hope		+a
-17064	The Story of a Plush Bear	Laura Lee Hope		+c
-19333	The Story of a China Cat	Laura Lee Hope		+c
-19311	The Outdoor Girls in Florida; Or, Wintering in the Sunny South	Laura Lee Hope		+ac
-39547	Beaumaroy Home from the Wars	Anthony Hope		+
-48737	Turkish Harems & Circassian Homes	Andrée Hope		ht
-13909	The Indiscretion of the Duchess	Anthony Hope		+l
-62887	The Highlands and Islands of Scotland	A. R. Hope Moncrieff		t
-11063	A man of mark	Anthony Hope		+e
-41865	Leaves for a Christmas Bough: Love, Truth, and Hope			cy
-27316	That Gospel Sermon on the Blessed Hope	Dwight Lyman Moody		+r
-17761	Six little Bunkers at Grandpa Ford's	Laura Lee Hope		+cu
-33293	The Great Miss Driver	Anthony Hope		+
-16756	The Bobbsey Twins at the County Fair	Laura Lee Hope		+ac
-19294	The Outdoor Girls on Pine Island; Or, A Cave and What It Contained	Laura Lee Hope		+ac
-21886	Prisoners of Hope: A Tale of Colonial Virginia	Mary Johnston		+h
-36817	Rome	M. A. R. Tuker and Hope Malleson		h
-28935	Captain Dieppe	Anthony Hope		+a
-40697	Sport Royal, and Other Stories	Anthony Hope		+y
-20324	The Outdoor Girls at Bluff Point; Or a Wreck and a Rescue	Laura Lee Hope		+ac
-17097	Bunny Brown and His Sister Sue in the Big Woods	Laura Lee Hope		+ac
-14526	The Little City of Hope: A Christmas Story	F. Marion Crawford		
-19752	Quisanté	Anthony Hope		
-19969	The Moving Picture Girls at Oak Farm	Laura Lee Hope		+ac
-5948	The Bobbsey Twins on a Houseboat	Laura Lee Hope		+ac
-17277	The Story of a Monkey on a Stick	Laura Lee Hope		+ac
-63935	The Counterplot	Hope Mirrlees		!
-17276	The Story of a Candy Rabbit	Laura Lee Hope		+c
-8211	The Outdoor Girls at Wild Rose Lodge; or, the Hermit of Moonlight Falls	Laura Lee Hope		ac
-71239	The Bobbsey twins at Cloverbank	Laura Lee Hope		+ac
-4987	The Outdoor Girls at Rainbow Lake; Or, The Stirring Cruise of the Motor Boat Gem	Laura Lee Hope		+ac
-5732	Bunny Brown and His Sister Sue	Laura Lee Hope		+c
-52712	The Two Treaties; or, Hope for Jerusalem	Edward Hoare		hr
-33591	Wait and Hope; Or, A Plucky Boy's Luck	Horatio Alger		+a
-76018	Hope Leslie: or, early times in the Massachusetts, volume 2 (of 2)	Catharine Maria Sedgwick		hl
-5617	The Bobbsey Twins in Washington	Laura Lee Hope		+ac
-65351	The Story of the Indian Mutiny	A. R. Hope Moncrieff		h
-69129	The story of a sawdust doll	Laura Lee Hope		+acx
-6950	The Bobbsey Twins at the Seashore	Laura Lee Hope		+ac
-76028	Hope Leslie: or, early times in the Massachusetts, volume 1 (of 2)	Catharine Maria Sedgwick		h
-7975	Memoirs of James Robert Hope-Scott, Volume 2	Robert Ornsby		bh
-6055	The Bobbsey Twins at Snow Lodge	Laura Lee Hope		+ac
-14755	Father Stafford	Anthony Hope		+
-73317	Little Miss Moth: The story of three maidens: Charity, Hope, and Faith	Amy Le Feuvre		+ac
-20348	The Moving Picture Girls in War Plays	Laura Lee Hope		+c
-36105	Hope Benham: A Story for Girls	Nora Perry		c
-50078	The Forlorn Hope: A Tale of Old Chelsea	S. C. Hall		h
-63844	Chronicles of an Old Inn; Or, A Few Words about Gray's Inn	Andrée Hope		h
-5845	The Story of a Calico Clown	Laura Lee Hope		+cu
-6324	The Story of a White Rocking Horse	Laura Lee Hope		+ac
-19607	The Outdoor Girls in a Winter Camp	Laura Lee Hope		+ac
-17878	Bunny Brown and his Sister Sue Giving a Show	Laura Lee Hope		+c
-5804	The Story of a Lamb on Wheels	Laura Lee Hope		ac
-10465	The Outdoor Girls of Deepdale; Or, camping and tramping for fun and health	Laura Lee Hope		+ace
-67645	Dialogue	Anthony Hope		
-20134	Bunny Brown and His Sister Sue at Christmas Tree Cove	Laura Lee Hope		+ac
-6576	The Bobbsey Twins at Meadow Brook	Laura Lee Hope		+c
-7494	The Outdoor Girls in Army Service; Or, Doing Their Bit for the Soldier Boys	Laura Lee Hope		+ach
-30715	Where There's Hope	Jerome Bixby		+!x
-65926	Madeleine: One of Love's Jansenists	Hope Mirrlees		!h
-68399	The hope of happiness	Meredith Nicholson		+l
-58473	The Good Hope	Herman Heijermans		+!d
-5952	The Bobbsey Twins in the Great West	Laura Lee Hope		+ac
-36629	Hope Hathaway: A Story of Western Ranch Life	Frances Parker		+
-12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		h
-70358	Bunny Brown and his sister Sue and their trick dog	Laura Lee Hope		+c
-74217	The Bobbsey twins keeping house	Laura Lee Hope		+c
-71309	Six little Bunkers at Captain Ben's	Laura Lee Hope		+ac
-39112	The Blessed Hope: A Sermon on the Death of Mrs. Francis Cunningham	Edward Hoare		br
-60211	The Outdoor Girls Around the Campfire; or, The Old Maid of the Mountains	Laura Lee Hope		+ac
-72039	The story of a woolly dog	Laura Lee Hope		+c
-71791	Six little Bunkers at farmer Joel's	Laura Lee Hope		+ac
-36876	Helena's Path	Anthony Hope		lu
-74486	Zendan vanki	Anthony Hope	fi	l
-30908	The Bible in its Making: The most Wonderful Book in the World	Mildred Duff and Noel Hope		hr
-37554	The Bobbsey Twins at Cedar Camp	Laura Lee Hope		+ac
-77706	The Pilgrimage of Grace, 1536-1537, and the Exeter Conspiracy, 1538, Volume 1 (of 2)	Madeleine Hope Dodds and Ruth Dodds		!
-16482	Muistoja lapsen ja hopeahapsen 2	Anders Ramsay	fi	h
-71175	Bunny Brown and his sister Sue on the rolling ocean	Laura Lee Hope		+ac
-63243	Hope Farm Notes	Herbert W. Collingwood		n
-17118	The Moving Picture Girls Under the Palms	Laura Lee Hope		+ac
-24660	Hope and Have; or, Fanny Grant Among the Indians: A Story for Young People	Oliver Optic		+ch
-65202	The Bobbsey Twins and Baby May	Laura Lee Hope		+ac
-60073	The Forlorn Hope: A Novel (Vol. 2 of 2)	Edmund Yates		
-78639	The Pilgrimage of Grace, 1536-1537, and the Exeter Conspiracy, 1538, Volume 2 (of 2)	Madeleine Hope Dodds and Ruth Dodds		!
-16483	Muistoja lapsen ja hopeahapsen 3	Anders Ramsay	fi	bh
-36925	Indian and Other Tales	M. L. Hope		y
-60072	The Forlorn Hope: A Novel (Vol. 1 of 2)	Edmund Yates		
-31307	One Purple Hope!	Henry Hasse		+!x
-16481	Muistoja lapsen ja hopeahapsen 1	Anders Ramsay	fi	b
-74850	Presidentin kilpakosijat	Anthony Hope	fi	
-79023	The master hope	Phyllis Bottome		!
-71321	The convict's child: or, the helmet of hope.	A. L. O. E.		+
-72749	Hopeaviulu: Runoja	Elina Vaara	fi	!o
-62245	Hopeaparvi: Seikkailuromaani	Rex Beach	fi	a
-57957	Hopeakauha: Satuja ja kertomuksia	Alli Nissinen	fi	cfvy
-41484	History of the Reformation in the Sixteenth Century, Volume 5	J. H. Merle d'Aubigné		h
-57546	Émile Zola, Novelist and Reformer: An Account of His Life & Work	Ernest Alfred Vizetelly		b
-60774	History of the Reformation in Europe in the Time of Calvin. Vol. 3 (of 8)	J. H. Merle d'Aubigné		h
-65984	History of the Reformation in Europe in the Time of Calvin, Vol. 6 (of 8)	J. H. Merle d'Aubigné		h
-60035	History of the Reformation in Europe in the Time of Calvin. Vol. 4 (of 8)	J. H. Merle d'Aubigné		h
-65278	A Tract on Monetary Reform	John Maynard Keynes		i
-40798	A History of the Reformation (Vol. 2 of 2)	Thomas M. Lindsay		h
-43735	The Oxford Reformers: John Colet, Erasmus, and Thomas More	Frederic Seebohm		bh
-59352	History of the Reformation in Europe in the Time of Calvin. Vol. 1 (of 8)	J. H. Merle d'Aubigné		h
-40858	History of the Reformation in the Sixteenth Century, Volume 1	J. H. Merle d'Aubigné		h
-40615	A History of the Reformation (Vol. 1 of 2)	Thomas M. Lindsay		h
-28104	The Pulpit Of The Reformation, Nos. 1, 2, 3 and 4.	John Welch and others		r
-47766	The Propaganda for Reform in Proprietary Medicines, Vol. 1 of 2	Council on Pharmacy and Chemistry		
-47767	The Propaganda for Reform in Proprietary Medicines, Vol. 2 of 2	Council on Pharmacy and Chemistry		
-48250	The History of the Reformation of Religion in Scotland	John Knox		h
-41470	History of the Reformation in the Sixteenth Century, Volume 2	J. H. Merle d'Aubigné		h
-19756	La réforme postale en France	François-Guillaume Barrillon	fr	h
-41253	History of the Reformation of the Sixteenth Century, Volume 3	J. H. Merle d'Aubigné		h
-61277	History of the Reformation in Europe in the Time of Calvin, Vol. 5 (of 8)	J. H. Merle d'Aubigné		h
-70086	Sketch of the Reformation in England	John J. Blunt		h
-73695	Domestic Annals of Scotland from the Reformation to the Revolution, Volume 2 (of 2)	Robert Chambers		h
-14016	John Knox and the Reformation	Andrew Lang		bh
-47000	Marriage, As It Was, As It Is, and As It Should Be: A Plea for Reform	Annie Besant		q
-74322	History of the Protestants of France, from the commencement of the Reformation to the present time	G. de Félice		h
-18879	The Age of the Reformation	Preserved Smith		h
-48809	Plans and Illustrations of Prisons and Reformatories			jp
-70123	A Yankee in Canada, with Anti-slavery and reform papers.	Henry David Thoreau		ht
-9580	Anti-Slavery Poems and Songs of Labor and Reform, Complete	John Greenleaf Whittier		o
-8077	The Mind in the Making: The Relation of Intelligence to Social Reform	James Harvey Robinson		q
-60832	Essays on Educational Reformers	Robert Hebert Quick		h
-39966	Curiosities of Christian History Prior to the Reformation	James Paterson		h
-40971	History of the Great Reformation of the Sixteenth Century in Germany, Switzerland, &c., Volume 4	J. H. Merle d'Aubigné		h
-51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh
-63456	Andreas Vesalius, the Reformer of Anatomy	James Moores Ball		bh
-22023	The Scottish Reformation	Alexander F. Mitchell		h
-10532	Beacon Lights of History, Volume 06: Renaissance and Reformation	John Lord		h
-49230	Millbank Penitentiary: An Experiment in Reformation	Arthur Griffiths		h
-37997	The American Reformed Cattle Doctor	George H. Dadd		n
-50328	The Eve of the Reformation	Francis Aidan Gasquet		h
-73694	Domestic Annals of Scotland from the Reformation to the Revolution, Volume 1 (of 2)	Robert Chambers		h
-61913	History of the Reformation in Europe in the Time of Calvin, Vol. 7 (of 8)	J. H. Merle d'Aubigné		h
-27271	Dolly Reforming Herself: A Comedy in Four Acts	Henry Arthur Jones		du
-66849	Captain Bill McDonald, Texas Ranger: A Story of Frontier Reform	Albert Bigelow Paine		bh
-36762	The Reform of Education	Giovanni Gentile		!q
-35460	Apollonius of Tyana, the Philosopher-Reformer of the First Century A.D.	G. R. S. Mead		bhqr
-24934	Spiritual Reformers in the 16th & 17th Centuries	Rufus M. Jones		hqr
-55467	Sir Rowland Hill: The Story of a Great Reform	Eleanor C. Hill Smyth		bh
-54067	A Colonial Reformer, Vol. 1 (of 3)	Rolf Boldrewood		
-58483	Comenius and the Beginnings of Educational Reform	W. S. Monroe		h
-12381	The Auchensaugh Renovation of the National Covenant and	Reformed Presbytery of North America		hr
-51229	The Reformation and the Renaissance (1485-1547)			h
-51680	History of the Life of Gustavus Adolphus II., the Hero-General of the Reformation	Harriet Earhart Monroe		bhz
-39104	Sketches of Reforms and Reformers, of Great Britain and Ireland	Henry B. Stanton		h
-73912	Observations sur l'orthographe ou ortografie française, suivies d'une histoire de la réforme orthographique…	Ambroise Firmin-Didot	fr	h
-52945	Reformed Logic	D. B. McLachlan		q
-14748	For the Faith: A Story of the Young Pioneers of Reformation in Oxford	Evelyn Everett-Green		hl
-53338	Peace and Reform (1815-1837)			h
-62913	History of the Reformation in Europe in the Time of Calvin, Vol. 8 (of 8)	J. H. Merle d'Aubigné		h
-47630	Birth of a Reformation; Or, The Life and Labors of Daniel S. Warner	A. L. Byers		bhr
-16797	Luther and the Reformation:	Joseph Augustus Seiss		bh
-18597	Stories of Achievement, Volume III, Orators and Reformers			!bh
-65267	Rebels and Reformers: Biographies for Young People	Arthur Ponsonby Ponsonby and Dorothea Ponsonby		!bc
-1499	Beacon Lights of History, Volume 3 part 2: Renaissance and Reformation	John Lord		h
-16872	Percy Bysshe Shelley as a Philosopher and Reformer	Charles Sotheran		bq
-11067	Reform Cookery Book (4th edition)	Mrs. Mill		+k
-40211	Church Reform	Richard Carlile		qr
-71974	The reformation in Poland: Some social and economic aspects	Paul Fox		!h
-32483	Sketches of Church History, from A.D. 33 to the Reformation	James Craigie Robertson		h
-55652	A Colonial Reformer, Vol. 2 (of 3)	Rolf Boldrewood		
-13200	Act, Declaration, & Testimony for the Whole of our Covenanted Reformation, as Attained to, and Established in…	Reformed Presbytery of North America		hr
-70179	English spelling and spelling reform	Thomas Raynesford Lounsbury		
-9579	Songs of Labor and Reform	John Greenleaf Whittier		o
-39480	Das Nationaltheater des Neuen Deutschlands. Eine Reformschrift	Eduard Devrient	de	dj
-13330	The Last Reformation	F. G. Smith		hr
-54366	A Colonial Reformer, Vol. 3 (of 3)	Rolf Boldrewood		h
-34923	Breaking with the Past; Or, Catholic Principles Abandoned at the Reformation	Francis Aidan Gasquet		hr
-64263	Practicable Socialism: Essays on Social Reform	S. A. Barnett and S. A. Barnett		
-19663	Reprezentação à Academia Real das Ciências sobre a refórma da ortografia		pt	
-71012	At the "Sign of the Golden Fleece": A Story of Reformation Days	Emma Leslie		h
-23191	Count Ulrich of Lindburg: A Tale of the Reformation in Germany	William Henry Giles Kingston		h
-69636	Salome Shepard, reformer	Helen M. Winslow		
-62461	A Reforma	Thomas M. Lindsay	pt	h
-15199	The Reformed Librarie-Keeper (1650)	John Dury		hqr
-9596	Reform and Politics	John Greenleaf Whittier		qr
-64220	Railway Reform		fr	hi
-77435	Die evangelische Kirche im Jahrhundert der Reformation	Georg Buchwald	de	
-78250	La réforme intellectuelle et morale	Ernest Renan	fr	
-71619	Thomas, der Leutpriester: Erzählung aus der Reformationszeit	Margarete Lenk	de	+h
-77324	The dark year of Dundee: A tale of the Scottish Reformation	Deborah Alcock		
-21628	Imaginary Conversations and Poems: A Selection	Walter Savage Landor		o
-53967	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. I)	Emmanuel-Auguste-Dieudonné Las Cases		bh
-27830	Conversation: What to say and how to say it	Mary Greer Conklin		
-3190	1601: Conversation as it was by the Social Fireside in the Time of the Tudors	Mark Twain		du
-40861	The Journal of the Debates in the Convention which Framed the Constitution of the United States, May-September…	United States. Constitutional Convention and James Madison		h
-53968	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. II)	Emmanuel-Auguste-Dieudonné Las Cases		bh
-53970	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. IV)	Emmanuel-Auguste-Dieudonné Las Cases		bh
-53969	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. III)	Emmanuel-Auguste-Dieudonné Las Cases		bh
-11748	French Conversation and Composition	Harry Vincent Wann		
-15411	A voyage to the South Sea: Undertaken by command of His Majesty for the purpose of conveying the bread-fruit…	William Bligh		bhtz
-21421	The Magnificent Montez: From Courtesan to Convert	Horace Wyndham		bh
-11449	An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens	William Carey		hqr
-26908	Conversations on Chemistry, V. 1-2	Mrs. Marcet		s
-63995	The Art of Conversation: Twelve Golden Rules	Josephine Turck Baker		
-27804	The Boarding School: Familiar conversations between a governess and her pupils.			c
-24574	Loss and gain: The story of a convert	John Henry Newman		r
-32097	Encyclopaedia Britannica, 11th Edition, "Convention" to "Copyright"			
-24561	A Report of the Debates and Proceedings in the Secret Sessions of the Conference Convention	L. E. Chittenden		h
-76305	The Catholic Church and conversion	G. K. Chesterton		r
-48208	Convict Life at the Minnesota State Prison, Stillwater, Minnesota	William Casper Heilbron		h
-66559	Conversations on the Plurality of Worlds	M. de Fontenelle		qs
-41355	Miss Ravenel's conversion from secession to loyalty	John William De Forest		hz
-42469	Convenient Houses, With Fifty Plans for the Housekeeper	Louis H. Gibson		j
-3418	Captain Brassbound's Conversion	Bernard Shaw		d
-42176	Long Will	Florence Converse		+!h
-2958	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 08: Convent Affairs	Giacomo Casanova		bl
-12867	The Banquet (Il Convito)	Dante Alighieri		q
-30935	Encyclopaedia Britannica, 11th Edition, "Constantine Pavlovich" to "Convention"			h
-26974	Prisoners their own warders: a record of the convict prison at Singapore in the Straits Settlements…	John Frederick Adolphus McNair and W. D. Bayliss		h
-13333	Correspondence & Conversations of Alexis de Tocqueville with Nassau William Senior from 1834 to 1859, Volume 2	Alexis de Tocqueville and Nassau William Senior		hq
-50793	Cousin Lucy's Conversations	Jacob Abbott		+c
-29472	Select Conversations with an Uncle (Now Extinct) and Two Other Reminiscences	H. G. Wells		u
-23499	The Hunters' Feast: Conversations Around the Camp Fire	Mayne Reid		a
-50960	Dave Dawson on Convoy Patrol	Robert Sidney Bowen		+!ah
-72627	Observations on the new constitution, and on the Federal and State conventions, by a Columbian patriot	Mercy Otis Warren		!h
-40799	An Address to Free Coloured Americans	Anti-slavery Convention of American Women		h
-60186	Polite Conversation in Three Dialogues	Jonathan Swift		+du
-2362	The Story of Wellesley	Florence Converse		!h
-34863	Conversation: Its Faults and Its Graces			
-55703	In Our Convent Days	Agnes Repplier		
-46843	Conversazioni critiche	Giosuè Carducci	it	
-65638	The Principles of the Art of Conversation	J. P. Mahaffy		
-36691	Conversations on Natural Philosophy, in which the Elements of that Science are Familiarly Explained	Mrs. Marcet and Thomas P. Jones		s
-37883	Steve P. Holcombe, the Converted Gambler: His Life and Work	Gross Alexander		br
-72166	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 2 (of 3)	Hester Stanhope		bh
-24179	Conversion of a High Priest into a Christian Worker	M. Golden		br
-31328	The Early Negro Convention Movement	John Wesley Cromwell		h
-13987	Speech of John Hossack, Convicted of a Violation of the Fugitive Slave Law	John Hossack		hq
-56299	From Convent to Conflict; Or, A Nun's Account of the Invasion of Belgium	Sister Marie Antoine		bhz
-72165	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 1 (of 3)	Hester Stanhope		bht
-33631	The Story of a Strange Career: Being the Autobiography of a Convict			+b
-59238	An Easy Introduction to Spanish Conversation	Mariano Velázquez de la Cadena		+
-72862	Catching of the whale and seal: or, Henry Acton's conversation to his son William on the whale and seal…			hn
-10831	The Village in the Mountains; Conversion of Peter Bayssière; and History of a Bible	Sampson Vryling Stoddard Wilder		hr
-16424	Some Christian Convictions	Henry Sloane Coffin		r
-11475	The Convert	W. W. Jacobs		+uy
-70739	Burning truths from Billy's bat: A graphic description of the remarkable conversion of Rev. "Billy" Sunday…	Billy Sunday		+br
-51164	The Convict: A Tale	G. P. R. James		
-45571	The convolvulus: a comedy in three acts	Allen Norton		+du
-52552	Venna Hastings: Story of an Eastern Mormon Convert	Julia Farr		+h
-28303	The Smart Set: Correspondence & Conversations	Clyde Fitch		+
-51742	The Wyandotte Convention: an address	John Alexander Martin		h
-27958	In Convent Walls	Emily Sarah Holt		+h
-31848	A Proposal for the Better Supplying of Churches in Our Foreign Plantations, and for Converting the Savage…	George Berkeley		hr
-72202	The life, trial and conversations of Robert Emmet, Esq., leader of the Irish insurrection of 1803: also, the…			bh
-72290	Pneumatic conveying	Ernest George Phillips		
-63864	The Man Without a Conscience; Or, From Rogue to Convict	Nicholas Carter		+e
-32148	International Incidents for Discussion in Conversation Classes	L. Oppenheim		
-72167	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 3 (of 3)	Hester Stanhope		bht
-74429	L'homme né de la guerre: témoignage d'un converti (Yser-Artois, 1915)	Henri Ghéon	fr	+bhr
-9891	Conversations d'une petite fille avec sa poupée	Madame de Renneville	fr	c
-71170	Modern daughters: Conversations with various American girls and one man	Alexander Black		+
-66033	Direct Conversion of Energy	William R. Corliss		!
-21221	Conversion des Sauvages qui ont esté baptizés en la Nouvelle France, cette année 1610	Marc Lescarbot	fr	h
-33747	An Engagement of Convenience: A Novel	Louis Zangwill		l
-33533	The Convict's Farewell: with Advice to Criminals, before and after Trial	James Parkerson		eo
-77579	The youth of Madame de Longueville, or new revelations of court and convent in the seventeenth century	Victor Cousin		
-23007	The Village Convict	Heman White Chaplin		+
-64114	The Convict Ship, Volume 2 (of 3)	William Clark Russell		h
-58176	The Life and Experiences of an Ex-Convict in Port Macquarie	Woomera		bh
-74842	Les confessions d'un converti	Robert Hugh Benson	fr	br
-30772	Minutes of the Proceedings of the Second Convention of Delegates from the Abolition Societies Established in…			h
-64321	The Convict Ship, Volume 3 (of 3)	William Clark Russell		+ah
-28535	Out of This World Convention	Forrest J. Ackerman		!x
-63964	The Convict Ship, Volume 1 (of 3)	William Clark Russell		h
-68031	"How Can I Help to Abolish Slavery?" or, Counsels to the Newly Converted	Maria Weston Chapman		hq
-63610	Speeches at the Constitutional Convention	Robert Smalls		h
-77364	Les conversations d'Émilie	Louise Florence Pétronille Tardieu d'Esclavelles Epinay	fr	
-76775	Perte et gain: histoire d'un converti	John Henry Newman	fr	r
-70268	Du Diable à Dieu: Histoire d'une conversion	Adolphe Retté	fr	br
-58020	The Trial and Conviction of John Church			+hr
-57456	The Sufferings and Escape of Capt. Chas. H. Brown From an Awful Imprisonment by Chilian Convicts	Charles H. Brown		abh
-58026	The Trial and Conviction of That Infamous Hypocrite John Church			hr
-59772	Convict B 14: A Novel	R. K. Weekes		+el
-77793	Conversation	J. Frank Davis		
-58072	The Unity of the Church Essential to the Conversion of the World	James Henry Alexander Gwyther		r
-78446	The Irish cause and "the Irish Convention": Authorized report of speech delivered on May 21, 1917, in the…	William O'Brien		
-45159	The Persian Mystics: Jalálu'd-dín Rúmí	Maulana Jalal al-Din Rumi		br
-61724	The Mesnevi	Maulana Jalal al-Din Rumi		+oqr
-57068	The Festival of Spring, from the Díván of Jeláleddín	Maulana Jalal al-Din Rumi		o
-14754	An Illustrated History of Ireland from AD 400 to 1800	Mary Francis Cusack		h
-44344	Blackwood's Edinburgh Magazine, Vol. 65, No. 400, February, 1849			hz
-75893	The up-to-date sandwich book: 400 ways to make a sandwich	Eva Greene Fuller		k
-11446	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 400, November 21, 1829			bhou
-75300	Manners for the metropolis: An entrance key to the fantastic life of the 400	Frank Crowninshield		u
-44429	A Tour Through the Pyrenees	Hippolyte Taine		t
-52061	A Book of the Pyrenees	S. Baring-Gould		ht
-20124	Béarn and the Pyrenees: A legendary tour to the country of Henri Quatre	Louisa Stuart Costello		fhtv
-14812	A Midsummer Drive Through the Pyrenees	Edwin Asa Dix		t
-21761	Synopsis of Some Genera of the Large Pyrenomycetes	C. G. Lloyd		s
-75369	The Pyrenees	Hilaire Belloc		t
-10403	'Twixt France and Spain; Or, A Spring in the Pyrenees	E. Ernest Bilbrough		t
-65082	Voyage aux Pyrénées	Hippolyte Taine	fr	t
-61000	The Book of Trinity College Dublin 1591-1891	Trinity College		h
-60151	Annals of the Turkish Empire, from 1591 to 1659	Mustafa Naima		h
-46876	L'Illustration, No. 1591, 23 Août 1873		fr	h
-36826	Le barbier de Séville; ou, la précaution inutile	Pierre Augustin Caron de Beaumarchais	fr	+dlu
-44089	A dissertation on the inutility of the amputation of limbs	Johann Ulrich Bilguer		hz
-49133	Le bocche inutili: dramma in tre atti	Annie Vivanti	it	d
-48727	Le ore inutili: novelle	Amalia Guglielminetti	it	y
-57357	Svenska folk-sagor och äfventyr. Första delen (häfte 1 och häfte 2)		sv	fv
-54044	Onnellisten saari: Kaksi kertomusta kokoelmasta 'Svenska öden och äfventyr'	August Strindberg	fi	a
-62623	Afrikanska reseminnen: äfventyr och intryck från en utflykt till de svartes verldsdel	Georg Edvard von Alfthan	sv	at
-45118	Our Standard-Bearer; Or, The Life of General Uysses S. Grant	Oliver Optic		bh
-40296	Ο Σάνσελλορ	Jules Verne	el	a
-14456	The Uphill Climb	B. M. Bower		
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht
-59084	A Modern Legionary	John Patrick Le Poer		a
-64565	A happy New Year, and other verses	Charles Edward de la Poer Beresford		+o
-65808	Pecan Diseases and Pests and Their Control	David W. Rosburg and D. R. King		s
-61544	De avonturen van Jan Kodde	D. A. Poldermans	nl	+ac
-27845	Κύκλωψ	Euripides	el	dfv
-71120	Meri ja nainen: seikkailuja Priki Delfinellä puoli vuosisataa sitten	Erkki West	fi	ah
+10832	Carnacki, the Ghost Finder	William Hope Hodgson		ewxy	
+45181	Heraldry for Craftsmen & Designers	W. H. St. John Hope		j	35
+20981	Tristram of Blent: An Episode in the Story of an Ancient House	Anthony Hope		+	
+10542	The Boats of the "Glen Carrig"	William Hope Hodgson		awx	
+1145	Rupert of Hentzau: From The Memoirs of Fritz Von Tarlenheim	Anthony Hope		+ah	
+46971	Surrey	A. R. Hope Moncrieff		hnt	10
+10966	The Ghost Pirates	William Hope Hodgson		+ewx	
+14453	The Hope of the Gospel	George MacDonald		r	
+47549	Bonnie Scotland	A. R. Hope Moncrieff		ht	22
+68061	Lud-in-the-Mist	Hope Mirrlees		!x	
+41438	The Heart of Princess Osra	Anthony Hope		+hl	3
+40583	The God in the Car: A Novel	Anthony Hope		+	
+30436	Hope Mills; Or, Between Friend and Sweetheart	Amanda M. Douglas		+	
+714	The Bobbsey Twins in the Country	Laura Lee Hope		+ac	
+55899	Kew Gardens	A. R. Hope Moncrieff		hn	2
+17412	The Bobbsey Twins	Laura Lee Hope		+c	
+47478	Middlesex	A. R. Hope Moncrieff		t	5
+737	The Bobbsey Twins at School	Laura Lee Hope		+ac	
+40414	Sophy of Kravonia: A Novel	Anthony Hope		+a	
+52058	Isle of Wight	A. R. Hope Moncrieff		ht	9
+26156	Hopes and Fears	Charlotte M. Yonge			
+46292	Selina: Her Hopeful Efforts and Her Livelier Failures	George Madden Martin		+	
+49630	Tales of two people	Anthony Hope		+lu	
+24801	El prisionero de Zenda	Anthony Hope	es	ahl	
+38796	Second String	Anthony Hope		+	
+14136	The Outdoor Girls at the Hostess House; Or, Doing Their Best for the Soldiers	Laura Lee Hope		+ac	
+47319	The Intrusions of Peggy	Anthony Hope		+l	
+10057	The Secret of the Tower	Anthony Hope		+	
+41182	Mrs. Maxon Protests	Anthony Hope		+	
+37576	The Golden Hope: A Story of the Time of King Alexander the Great	Robert H. Fuller		+ah	
+20133	Bunny Brown and His Sister Sue at Aunt Lu's City Home	Laura Lee Hope		+c	
+3262	The Pilgrims of Hope and Chants for Socialists	William Morris		o	
+43083	A Young Man's Year	Anthony Hope		+	
+45749	A Change of Air	Anthony Hope		+	
+14623	Six little Bunkers at Grandma Bell's	Laura Lee Hope		+c	
+19171	The Moving Picture Girls; Or, First Appearances in Photo Dramas	Laura Lee Hope		+	
+42222	Double Harness	Anthony Hope		+l	
+41599	Mr. Witt's Widow: A Frivolous Tale	Anthony Hope		+l	
+40570	The Chronicles of Count Antonio	Anthony Hope		+ahl	
+20328	Simon Dale	Anthony Hope		+h	
+19555	Bunny Brown and His Sister Sue on Grandpa's Farm	Laura Lee Hope		+ac	
+19318	The Outdoor Girls in the Saddle; Or, The Girl Miner of Gold Run	Laura Lee Hope		+ac	
+19295	The Outdoor Girls at Ocean View; Or, The Box That Was Found in the Sand	Laura Lee Hope		+ac	
+41822	Phroso: A Romance	Anthony Hope		+al	
+48642	A Servant of the Public	Anthony Hope		+	
+24034	The King's Mirror	Anthony Hope		+	
+45141	Pirates' Hope	Francis Lynde		a	
+70625	Debts hopeful and desperate: Financing the Plymouth Colony	Ruth A. McIntyre		hi	
+17813	At Ypres with Best-Dunkley	Thomas Hope Floyd		!bhz	
+428	Frivolous Cupid	Anthony Hope		+lu	
+53537	The Heart of Scotland	A. R. Hope Moncrieff		ht	6
+53808	The Hope of the Katzekopfs; or, The Sorrows of Selfishness. A Fairy Tale.	Francis Edward Paget		cfv	
+24985	Comedies of Courtship	Anthony Hope		+luy	
+8493	The Last Hope	Henry Seton Merriman		+h	
+3404	April Hopes	William Dean Howells		+l	
+15169	The Bobbsey Twins in a Great City	Laura Lee Hope		+c	
+19561	The Outdoor Girls in a Motor Car; Or, The Haunted Mansion of Shadow Valley	Laura Lee Hope		+ac	
+20309	Bunny Brown and His Sister Sue in the Sunny South	Laura Lee Hope		+ac	
+18699	The Moving Picture Girls at Sea	Laura Lee Hope		+a	
+5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+lo	
+38222	The Quest of the 'Golden Hope': A Seventeenth Century Story of Adventure	Percy F. Westerman		!ah	
+20347	The Moving Picture Girls Snowbound	Laura Lee Hope		+ac	
+19425	The Story of a Stuffed Elephant	Laura Lee Hope		+c	
+20311	The Bobbsey Twins on Blueberry Island	Laura Lee Hope		+ac	
+17492	Six little Bunkers at Cousin Tom's	Laura Lee Hope		+ac	
+19565	Bunny Brown and His Sister Sue and Their Shetland Pony	Laura Lee Hope		+ac	
+17096	Bunny Brown and His Sister Sue at Camp Rest-A-While	Laura Lee Hope		+ac	
+18461	Six little Bunkers at Mammy June's	Laura Lee Hope		+c	
+6307	The Story of a Bold Tin Soldier	Laura Lee Hope		+ac	
+51642	Lucinda	Anthony Hope		+l	
+55772	The Peddler Spy; or, Dutchmen and Yankees. A Tale of the Capture of Good Hope	W. J. Hamilton		+ah	
+17095	Bunny Brown and His Sister Sue on an Auto Tour	Laura Lee Hope		+ac	
+18420	The Bobbsey Twins at Home	Laura Lee Hope		+ac	
+37909	The Bobbsey Twins on the Deep Blue Sea	Laura Lee Hope		+ac	
+29737	The Leper in England: with some account of English lazar-houses	Robert Charles Hope		h	
+1203	Dolly Dialogues	Anthony Hope		+u	
+18421	Bunny Brown and His Sister Sue Keeping Store	Laura Lee Hope		+c	
+19816	Six little Bunkers at Cowboy Jack's	Laura Lee Hope		+ac	
+17679	The Story of a Nodding Donkey	Laura Lee Hope		+c	
+19736	Six little Bunkers at Aunt Jo's	Laura Lee Hope		+c	
+20326	Six little Bunkers at Uncle Fred's	Laura Lee Hope		+ac	
+20349	The Moving Picture Girls at Rocky Ranch	Laura Lee Hope		+a	
+17064	The Story of a Plush Bear	Laura Lee Hope		+c	
+19333	The Story of a China Cat	Laura Lee Hope		+c	
+19311	The Outdoor Girls in Florida; Or, Wintering in the Sunny South	Laura Lee Hope		+ac	
+39547	Beaumaroy Home from the Wars	Anthony Hope		+	
+48737	Turkish Harems & Circassian Homes	Andrée Hope		ht	
+13909	The Indiscretion of the Duchess	Anthony Hope		+l	
+62887	The Highlands and Islands of Scotland	A. R. Hope Moncrieff		t	3
+11063	A man of mark	Anthony Hope		+e	
+41865	Leaves for a Christmas Bough: Love, Truth, and Hope			cy	
+27316	That Gospel Sermon on the Blessed Hope	Dwight Lyman Moody		+r	
+17761	Six little Bunkers at Grandpa Ford's	Laura Lee Hope		+cu	
+33293	The Great Miss Driver	Anthony Hope		+	
+16756	The Bobbsey Twins at the County Fair	Laura Lee Hope		+ac	
+19294	The Outdoor Girls on Pine Island; Or, A Cave and What It Contained	Laura Lee Hope		+ac	
+21886	Prisoners of Hope: A Tale of Colonial Virginia	Mary Johnston		+h	
+36817	Rome	M. A. R. Tuker and Hope Malleson		h	3
+28935	Captain Dieppe	Anthony Hope		+a	
+40697	Sport Royal, and Other Stories	Anthony Hope		+y	
+20324	The Outdoor Girls at Bluff Point; Or a Wreck and a Rescue	Laura Lee Hope		+ac	
+17097	Bunny Brown and His Sister Sue in the Big Woods	Laura Lee Hope		+ac	
+14526	The Little City of Hope: A Christmas Story	F. Marion Crawford			
+19752	Quisanté	Anthony Hope			
+19969	The Moving Picture Girls at Oak Farm	Laura Lee Hope		+ac	
+5948	The Bobbsey Twins on a Houseboat	Laura Lee Hope		+ac	
+17277	The Story of a Monkey on a Stick	Laura Lee Hope		+ac	
+63935	The Counterplot	Hope Mirrlees		!	
+17276	The Story of a Candy Rabbit	Laura Lee Hope		+c	
+8211	The Outdoor Girls at Wild Rose Lodge; or, the Hermit of Moonlight Falls	Laura Lee Hope		ac	
+71239	The Bobbsey twins at Cloverbank	Laura Lee Hope		+ac	
+4987	The Outdoor Girls at Rainbow Lake; Or, The Stirring Cruise of the Motor Boat Gem	Laura Lee Hope		+ac	
+5732	Bunny Brown and His Sister Sue	Laura Lee Hope		+c	
+52712	The Two Treaties; or, Hope for Jerusalem	Edward Hoare		hr	
+33591	Wait and Hope; Or, A Plucky Boy's Luck	Horatio Alger		+a	
+76018	Hope Leslie: or, early times in the Massachusetts, volume 2 (of 2)	Catharine Maria Sedgwick		hl	
+5617	The Bobbsey Twins in Washington	Laura Lee Hope		+ac	
+65351	The Story of the Indian Mutiny	A. R. Hope Moncrieff		h	
+69129	The story of a sawdust doll	Laura Lee Hope		+acx	
+6950	The Bobbsey Twins at the Seashore	Laura Lee Hope		+ac	
+76028	Hope Leslie: or, early times in the Massachusetts, volume 1 (of 2)	Catharine Maria Sedgwick		h	
+7975	Memoirs of James Robert Hope-Scott, Volume 2	Robert Ornsby		bh	
+6055	The Bobbsey Twins at Snow Lodge	Laura Lee Hope		+ac	
+14755	Father Stafford	Anthony Hope		+	
+73317	Little Miss Moth: The story of three maidens: Charity, Hope, and Faith	Amy Le Feuvre		+ac	
+20348	The Moving Picture Girls in War Plays	Laura Lee Hope		+c	
+36105	Hope Benham: A Story for Girls	Nora Perry		c	
+50078	The Forlorn Hope: A Tale of Old Chelsea	S. C. Hall		h	4
+63844	Chronicles of an Old Inn; Or, A Few Words about Gray's Inn	Andrée Hope		h	
+5845	The Story of a Calico Clown	Laura Lee Hope		+cu	
+6324	The Story of a White Rocking Horse	Laura Lee Hope		+ac	
+19607	The Outdoor Girls in a Winter Camp	Laura Lee Hope		+ac	
+17878	Bunny Brown and his Sister Sue Giving a Show	Laura Lee Hope		+c	
+5804	The Story of a Lamb on Wheels	Laura Lee Hope		ac	
+10465	The Outdoor Girls of Deepdale; Or, camping and tramping for fun and health	Laura Lee Hope		+ace	
+67645	Dialogue	Anthony Hope			
+20134	Bunny Brown and His Sister Sue at Christmas Tree Cove	Laura Lee Hope		+ac	
+6576	The Bobbsey Twins at Meadow Brook	Laura Lee Hope		+c	
+7494	The Outdoor Girls in Army Service; Or, Doing Their Bit for the Soldier Boys	Laura Lee Hope		+ach	
+30715	Where There's Hope	Jerome Bixby		+!x	
+65926	Madeleine: One of Love's Jansenists	Hope Mirrlees		!h	
+68399	The hope of happiness	Meredith Nicholson		+l	
+58473	The Good Hope	Herman Heijermans		+!d	
+5952	The Bobbsey Twins in the Great West	Laura Lee Hope		+ac	
+36629	Hope Hathaway: A Story of Western Ranch Life	Frances Parker		+	
+12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		h	
+70358	Bunny Brown and his sister Sue and their trick dog	Laura Lee Hope		+c	
+74217	The Bobbsey twins keeping house	Laura Lee Hope		+c	
+71309	Six little Bunkers at Captain Ben's	Laura Lee Hope		+ac	
+39112	The Blessed Hope: A Sermon on the Death of Mrs. Francis Cunningham	Edward Hoare		br	
+60211	The Outdoor Girls Around the Campfire; or, The Old Maid of the Mountains	Laura Lee Hope		+ac	
+72039	The story of a woolly dog	Laura Lee Hope		+c	
+71791	Six little Bunkers at farmer Joel's	Laura Lee Hope		+ac	
+36876	Helena's Path	Anthony Hope		lu	
+74486	Zendan vanki	Anthony Hope	fi	l	
+30908	The Bible in its Making: The most Wonderful Book in the World	Mildred Duff and Noel Hope		hr	
+37554	The Bobbsey Twins at Cedar Camp	Laura Lee Hope		+ac	
+77706	The Pilgrimage of Grace, 1536-1537, and the Exeter Conspiracy, 1538, Volume 1 (of 2)	Madeleine Hope Dodds and Ruth Dodds		!	
+16482	Muistoja lapsen ja hopeahapsen 2	Anders Ramsay	fi	h	
+71175	Bunny Brown and his sister Sue on the rolling ocean	Laura Lee Hope		+ac	
+63243	Hope Farm Notes	Herbert W. Collingwood		n	
+17118	The Moving Picture Girls Under the Palms	Laura Lee Hope		+ac	
+24660	Hope and Have; or, Fanny Grant Among the Indians: A Story for Young People	Oliver Optic		+ch	
+65202	The Bobbsey Twins and Baby May	Laura Lee Hope		+ac	
+60073	The Forlorn Hope: A Novel (Vol. 2 of 2)	Edmund Yates			
+78639	The Pilgrimage of Grace, 1536-1537, and the Exeter Conspiracy, 1538, Volume 2 (of 2)	Madeleine Hope Dodds and Ruth Dodds		!	
+16483	Muistoja lapsen ja hopeahapsen 3	Anders Ramsay	fi	bh	
+36925	Indian and Other Tales	M. L. Hope		y	
+60072	The Forlorn Hope: A Novel (Vol. 1 of 2)	Edmund Yates			
+31307	One Purple Hope!	Henry Hasse		+!x	
+16481	Muistoja lapsen ja hopeahapsen 1	Anders Ramsay	fi	b	
+74850	Presidentin kilpakosijat	Anthony Hope	fi		
+79023	The master hope	Phyllis Bottome		!	
+71321	The convict's child: or, the helmet of hope.	A. L. O. E.		+	
+72749	Hopeaviulu: Runoja	Elina Vaara	fi	!o	
+62245	Hopeaparvi: Seikkailuromaani	Rex Beach	fi	a	
+57957	Hopeakauha: Satuja ja kertomuksia	Alli Nissinen	fi	cfvy	
+41484	History of the Reformation in the Sixteenth Century, Volume 5	J. H. Merle d'Aubigné		h	
+57546	Émile Zola, Novelist and Reformer: An Account of His Life & Work	Ernest Alfred Vizetelly		b	3
+60774	History of the Reformation in Europe in the Time of Calvin. Vol. 3 (of 8)	J. H. Merle d'Aubigné		h	
+65984	History of the Reformation in Europe in the Time of Calvin, Vol. 6 (of 8)	J. H. Merle d'Aubigné		h	
+60035	History of the Reformation in Europe in the Time of Calvin. Vol. 4 (of 8)	J. H. Merle d'Aubigné		h	
+65278	A Tract on Monetary Reform	John Maynard Keynes		i	
+40798	A History of the Reformation (Vol. 2 of 2)	Thomas M. Lindsay		h	
+43735	The Oxford Reformers: John Colet, Erasmus, and Thomas More	Frederic Seebohm		bh	
+59352	History of the Reformation in Europe in the Time of Calvin. Vol. 1 (of 8)	J. H. Merle d'Aubigné		h	
+40858	History of the Reformation in the Sixteenth Century, Volume 1	J. H. Merle d'Aubigné		h	
+40615	A History of the Reformation (Vol. 1 of 2)	Thomas M. Lindsay		h	
+28104	The Pulpit Of The Reformation, Nos. 1, 2, 3 and 4.	John Welch and others		r	
+47766	The Propaganda for Reform in Proprietary Medicines, Vol. 1 of 2	Council on Pharmacy and Chemistry			5
+47767	The Propaganda for Reform in Proprietary Medicines, Vol. 2 of 2	Council on Pharmacy and Chemistry			6
+48250	The History of the Reformation of Religion in Scotland	John Knox		h	
+41470	History of the Reformation in the Sixteenth Century, Volume 2	J. H. Merle d'Aubigné		h	
+19756	La réforme postale en France	François-Guillaume Barrillon	fr	h	
+41253	History of the Reformation of the Sixteenth Century, Volume 3	J. H. Merle d'Aubigné		h	
+61277	History of the Reformation in Europe in the Time of Calvin, Vol. 5 (of 8)	J. H. Merle d'Aubigné		h	
+70086	Sketch of the Reformation in England	John J. Blunt		h	
+73695	Domestic Annals of Scotland from the Reformation to the Revolution, Volume 2 (of 2)	Robert Chambers		h	
+14016	John Knox and the Reformation	Andrew Lang		bh	
+47000	Marriage, As It Was, As It Is, and As It Should Be: A Plea for Reform	Annie Besant		q	
+74322	History of the Protestants of France, from the commencement of the Reformation to the present time	G. de Félice		h	
+18879	The Age of the Reformation	Preserved Smith		h	
+48809	Plans and Illustrations of Prisons and Reformatories			jp	4
+70123	A Yankee in Canada, with Anti-slavery and reform papers.	Henry David Thoreau		ht	
+9580	Anti-Slavery Poems and Songs of Labor and Reform, Complete	John Greenleaf Whittier		o	
+8077	The Mind in the Making: The Relation of Intelligence to Social Reform	James Harvey Robinson		q	
+60832	Essays on Educational Reformers	Robert Hebert Quick		h	
+39966	Curiosities of Christian History Prior to the Reformation	James Paterson		h	
+40971	History of the Great Reformation of the Sixteenth Century in Germany, Switzerland, &c., Volume 4	J. H. Merle d'Aubigné		h	
+51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh	
+63456	Andreas Vesalius, the Reformer of Anatomy	James Moores Ball		bh	12
+22023	The Scottish Reformation	Alexander F. Mitchell		h	
+10532	Beacon Lights of History, Volume 06: Renaissance and Reformation	John Lord		h	
+49230	Millbank Penitentiary: An Experiment in Reformation	Arthur Griffiths		h	
+37997	The American Reformed Cattle Doctor	George H. Dadd		n	
+50328	The Eve of the Reformation	Francis Aidan Gasquet		h	
+73694	Domestic Annals of Scotland from the Reformation to the Revolution, Volume 1 (of 2)	Robert Chambers		h	
+61913	History of the Reformation in Europe in the Time of Calvin, Vol. 7 (of 8)	J. H. Merle d'Aubigné		h	
+27271	Dolly Reforming Herself: A Comedy in Four Acts	Henry Arthur Jones		du	
+66849	Captain Bill McDonald, Texas Ranger: A Story of Frontier Reform	Albert Bigelow Paine		bh	
+36762	The Reform of Education	Giovanni Gentile		!q	
+35460	Apollonius of Tyana, the Philosopher-Reformer of the First Century A.D.	G. R. S. Mead		bhqr	
+24934	Spiritual Reformers in the 16th & 17th Centuries	Rufus M. Jones		hqr	
+55467	Sir Rowland Hill: The Story of a Great Reform	Eleanor C. Hill Smyth		bh	2
+54067	A Colonial Reformer, Vol. 1 (of 3)	Rolf Boldrewood			
+58483	Comenius and the Beginnings of Educational Reform	W. S. Monroe		h	
+12381	The Auchensaugh Renovation of the National Covenant and	Reformed Presbytery of North America		hr	
+51229	The Reformation and the Renaissance (1485-1547)			h	
+51680	History of the Life of Gustavus Adolphus II., the Hero-General of the Reformation	Harriet Earhart Monroe		bhz	
+39104	Sketches of Reforms and Reformers, of Great Britain and Ireland	Henry B. Stanton		h	
+73912	Observations sur l'orthographe ou ortografie française, suivies d'une histoire de la réforme orthographique…	Ambroise Firmin-Didot	fr	h	
+52945	Reformed Logic	D. B. McLachlan		q	
+14748	For the Faith: A Story of the Young Pioneers of Reformation in Oxford	Evelyn Everett-Green		hl	
+53338	Peace and Reform (1815-1837)			h	
+62913	History of the Reformation in Europe in the Time of Calvin, Vol. 8 (of 8)	J. H. Merle d'Aubigné		h	
+47630	Birth of a Reformation; Or, The Life and Labors of Daniel S. Warner	A. L. Byers		bhr	4
+16797	Luther and the Reformation:	Joseph Augustus Seiss		bh	
+18597	Stories of Achievement, Volume III, Orators and Reformers			!bh	
+65267	Rebels and Reformers: Biographies for Young People	Arthur Ponsonby Ponsonby and Dorothea Ponsonby		!bc	
+1499	Beacon Lights of History, Volume 3 part 2: Renaissance and Reformation	John Lord		h	
+16872	Percy Bysshe Shelley as a Philosopher and Reformer	Charles Sotheran		bq	
+11067	Reform Cookery Book (4th edition)	Mrs. Mill		+k	
+40211	Church Reform	Richard Carlile		qr	
+71974	The reformation in Poland: Some social and economic aspects	Paul Fox		!h	
+32483	Sketches of Church History, from A.D. 33 to the Reformation	James Craigie Robertson		h	
+55652	A Colonial Reformer, Vol. 2 (of 3)	Rolf Boldrewood			
+13200	Act, Declaration, & Testimony for the Whole of our Covenanted Reformation, as Attained to, and Established in…	Reformed Presbytery of North America		hr	
+70179	English spelling and spelling reform	Thomas Raynesford Lounsbury			
+9579	Songs of Labor and Reform	John Greenleaf Whittier		o	
+39480	Das Nationaltheater des Neuen Deutschlands. Eine Reformschrift	Eduard Devrient	de	dj	
+13330	The Last Reformation	F. G. Smith		hr	
+54366	A Colonial Reformer, Vol. 3 (of 3)	Rolf Boldrewood		h	
+34923	Breaking with the Past; Or, Catholic Principles Abandoned at the Reformation	Francis Aidan Gasquet		hr	
+64263	Practicable Socialism: Essays on Social Reform	S. A. Barnett and S. A. Barnett			
+19663	Reprezentação à Academia Real das Ciências sobre a refórma da ortografia		pt		
+71012	At the "Sign of the Golden Fleece": A Story of Reformation Days	Emma Leslie		h	
+23191	Count Ulrich of Lindburg: A Tale of the Reformation in Germany	William Henry Giles Kingston		h	
+69636	Salome Shepard, reformer	Helen M. Winslow			
+62461	A Reforma	Thomas M. Lindsay	pt	h	
+15199	The Reformed Librarie-Keeper (1650)	John Dury		hqr	
+9596	Reform and Politics	John Greenleaf Whittier		qr	
+64220	Railway Reform		fr	hi	
+77435	Die evangelische Kirche im Jahrhundert der Reformation	Georg Buchwald	de		9
+78250	La réforme intellectuelle et morale	Ernest Renan	fr		
+71619	Thomas, der Leutpriester: Erzählung aus der Reformationszeit	Margarete Lenk	de	+h	
+77324	The dark year of Dundee: A tale of the Scottish Reformation	Deborah Alcock			6
+21628	Imaginary Conversations and Poems: A Selection	Walter Savage Landor		o	
+53967	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. I)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
+27830	Conversation: What to say and how to say it	Mary Greer Conklin			
+3190	1601: Conversation as it was by the Social Fireside in the Time of the Tudors	Mark Twain		du	
+40861	The Journal of the Debates in the Convention which Framed the Constitution of the United States, May-September…	United States. Constitutional Convention and James Madison		h	
+53968	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. II)	Emmanuel-Auguste-Dieudonné Las Cases		bh	2
+53970	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. IV)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
+53969	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. III)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
+11748	French Conversation and Composition	Harry Vincent Wann			
+15411	A voyage to the South Sea: Undertaken by command of His Majesty for the purpose of conveying the bread-fruit…	William Bligh		bhtz	
+21421	The Magnificent Montez: From Courtesan to Convert	Horace Wyndham		bh	
+11449	An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens	William Carey		hqr	
+26908	Conversations on Chemistry, V. 1-2	Mrs. Marcet		s	
+63995	The Art of Conversation: Twelve Golden Rules	Josephine Turck Baker			
+27804	The Boarding School: Familiar conversations between a governess and her pupils.			c	
+24574	Loss and gain: The story of a convert	John Henry Newman		r	
+32097	Encyclopaedia Britannica, 11th Edition, "Convention" to "Copyright"				
+24561	A Report of the Debates and Proceedings in the Secret Sessions of the Conference Convention	L. E. Chittenden		h	
+76305	The Catholic Church and conversion	G. K. Chesterton		r	
+48208	Convict Life at the Minnesota State Prison, Stillwater, Minnesota	William Casper Heilbron		h	6
+66559	Conversations on the Plurality of Worlds	M. de Fontenelle		qs	
+41355	Miss Ravenel's conversion from secession to loyalty	John William De Forest		hz	
+42469	Convenient Houses, With Fifty Plans for the Housekeeper	Louis H. Gibson		j	4
+3418	Captain Brassbound's Conversion	Bernard Shaw		d	
+42176	Long Will	Florence Converse		+!h	
+2958	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 08: Convent Affairs	Giacomo Casanova		bl	
+12867	The Banquet (Il Convito)	Dante Alighieri		q	
+30935	Encyclopaedia Britannica, 11th Edition, "Constantine Pavlovich" to "Convention"			h	
+26974	Prisoners their own warders: a record of the convict prison at Singapore in the Straits Settlements…	John Frederick Adolphus McNair and W. D. Bayliss		h	4
+13333	Correspondence & Conversations of Alexis de Tocqueville with Nassau William Senior from 1834 to 1859, Volume 2	Alexis de Tocqueville and Nassau William Senior		hq	
+50793	Cousin Lucy's Conversations	Jacob Abbott		+c	
+29472	Select Conversations with an Uncle (Now Extinct) and Two Other Reminiscences	H. G. Wells		u	
+23499	The Hunters' Feast: Conversations Around the Camp Fire	Mayne Reid		a	
+50960	Dave Dawson on Convoy Patrol	Robert Sidney Bowen		+!ah	
+72627	Observations on the new constitution, and on the Federal and State conventions, by a Columbian patriot	Mercy Otis Warren		!h	
+40799	An Address to Free Coloured Americans	Anti-slavery Convention of American Women		h	
+60186	Polite Conversation in Three Dialogues	Jonathan Swift		+du	
+2362	The Story of Wellesley	Florence Converse		!h	
+34863	Conversation: Its Faults and Its Graces				
+55703	In Our Convent Days	Agnes Repplier			
+46843	Conversazioni critiche	Giosuè Carducci	it		
+65638	The Principles of the Art of Conversation	J. P. Mahaffy			
+36691	Conversations on Natural Philosophy, in which the Elements of that Science are Familiarly Explained	Mrs. Marcet and Thomas P. Jones		s	3
+37883	Steve P. Holcombe, the Converted Gambler: His Life and Work	Gross Alexander		br	
+72166	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 2 (of 3)	Hester Stanhope		bh	
+24179	Conversion of a High Priest into a Christian Worker	M. Golden		br	
+31328	The Early Negro Convention Movement	John Wesley Cromwell		h	
+13987	Speech of John Hossack, Convicted of a Violation of the Fugitive Slave Law	John Hossack		hq	
+56299	From Convent to Conflict; Or, A Nun's Account of the Invasion of Belgium	Sister Marie Antoine		bhz	
+72165	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 1 (of 3)	Hester Stanhope		bht	
+33631	The Story of a Strange Career: Being the Autobiography of a Convict			+b	
+59238	An Easy Introduction to Spanish Conversation	Mariano Velázquez de la Cadena		+	
+72862	Catching of the whale and seal: or, Henry Acton's conversation to his son William on the whale and seal…			hn	
+10831	The Village in the Mountains; Conversion of Peter Bayssière; and History of a Bible	Sampson Vryling Stoddard Wilder		hr	
+16424	Some Christian Convictions	Henry Sloane Coffin		r	
+11475	The Convert	W. W. Jacobs		+uy	
+70739	Burning truths from Billy's bat: A graphic description of the remarkable conversion of Rev. "Billy" Sunday…	Billy Sunday		+br	
+51164	The Convict: A Tale	G. P. R. James			
+45571	The convolvulus: a comedy in three acts	Allen Norton		+du	
+52552	Venna Hastings: Story of an Eastern Mormon Convert	Julia Farr		+h	
+28303	The Smart Set: Correspondence & Conversations	Clyde Fitch		+	
+51742	The Wyandotte Convention: an address	John Alexander Martin		h	
+27958	In Convent Walls	Emily Sarah Holt		+h	
+31848	A Proposal for the Better Supplying of Churches in Our Foreign Plantations, and for Converting the Savage…	George Berkeley		hr	
+72202	The life, trial and conversations of Robert Emmet, Esq., leader of the Irish insurrection of 1803: also, the…			bh	
+72290	Pneumatic conveying	Ernest George Phillips			3
+63864	The Man Without a Conscience; Or, From Rogue to Convict	Nicholas Carter		+e	
+32148	International Incidents for Discussion in Conversation Classes	L. Oppenheim			
+72167	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 3 (of 3)	Hester Stanhope		bht	
+74429	L'homme né de la guerre: témoignage d'un converti (Yser-Artois, 1915)	Henri Ghéon	fr	+bhr	
+9891	Conversations d'une petite fille avec sa poupée	Madame de Renneville	fr	c	
+71170	Modern daughters: Conversations with various American girls and one man	Alexander Black		+	5
+66033	Direct Conversion of Energy	William R. Corliss		!	
+21221	Conversion des Sauvages qui ont esté baptizés en la Nouvelle France, cette année 1610	Marc Lescarbot	fr	h	
+33747	An Engagement of Convenience: A Novel	Louis Zangwill		l	
+33533	The Convict's Farewell: with Advice to Criminals, before and after Trial	James Parkerson		eo	
+77579	The youth of Madame de Longueville, or new revelations of court and convent in the seventeenth century	Victor Cousin			
+23007	The Village Convict	Heman White Chaplin		+	
+64114	The Convict Ship, Volume 2 (of 3)	William Clark Russell		h	
+58176	The Life and Experiences of an Ex-Convict in Port Macquarie	Woomera		bh	
+74842	Les confessions d'un converti	Robert Hugh Benson	fr	br	
+30772	Minutes of the Proceedings of the Second Convention of Delegates from the Abolition Societies Established in…			h	
+64321	The Convict Ship, Volume 3 (of 3)	William Clark Russell		+ah	
+28535	Out of This World Convention	Forrest J. Ackerman		!x	
+63964	The Convict Ship, Volume 1 (of 3)	William Clark Russell		h	
+68031	"How Can I Help to Abolish Slavery?" or, Counsels to the Newly Converted	Maria Weston Chapman		hq	
+63610	Speeches at the Constitutional Convention	Robert Smalls		h	
+77364	Les conversations d'Émilie	Louise Florence Pétronille Tardieu d'Esclavelles Epinay	fr		
+76775	Perte et gain: histoire d'un converti	John Henry Newman	fr	r	
+70268	Du Diable à Dieu: Histoire d'une conversion	Adolphe Retté	fr	br	
+58020	The Trial and Conviction of John Church			+hr	
+57456	The Sufferings and Escape of Capt. Chas. H. Brown From an Awful Imprisonment by Chilian Convicts	Charles H. Brown		abh	
+58026	The Trial and Conviction of That Infamous Hypocrite John Church			hr	
+59772	Convict B 14: A Novel	R. K. Weekes		+el	
+77793	Conversation	J. Frank Davis			
+58072	The Unity of the Church Essential to the Conversion of the World	James Henry Alexander Gwyther		r	
+78446	The Irish cause and "the Irish Convention": Authorized report of speech delivered on May 21, 1917, in the…	William O'Brien			
+45159	The Persian Mystics: Jalálu'd-dín Rúmí	Maulana Jalal al-Din Rumi		br	
+61724	The Mesnevi	Maulana Jalal al-Din Rumi		+oqr	
+57068	The Festival of Spring, from the Díván of Jeláleddín	Maulana Jalal al-Din Rumi		o	
+14754	An Illustrated History of Ireland from AD 400 to 1800	Mary Francis Cusack		h	5
+44344	Blackwood's Edinburgh Magazine, Vol. 65, No. 400, February, 1849			hz	
+75893	The up-to-date sandwich book: 400 ways to make a sandwich	Eva Greene Fuller		k	
+11446	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 400, November 21, 1829			bhou	
+75300	Manners for the metropolis: An entrance key to the fantastic life of the 400	Frank Crowninshield		u	
+44429	A Tour Through the Pyrenees	Hippolyte Taine		t	
+52061	A Book of the Pyrenees	S. Baring-Gould		ht	3
+20124	Béarn and the Pyrenees: A legendary tour to the country of Henri Quatre	Louisa Stuart Costello		fhtv	
+14812	A Midsummer Drive Through the Pyrenees	Edwin Asa Dix		t	
+21761	Synopsis of Some Genera of the Large Pyrenomycetes	C. G. Lloyd		s	3
+75369	The Pyrenees	Hilaire Belloc		t	3
+10403	'Twixt France and Spain; Or, A Spring in the Pyrenees	E. Ernest Bilbrough		t	
+65082	Voyage aux Pyrénées	Hippolyte Taine	fr	t	7
+61000	The Book of Trinity College Dublin 1591-1891	Trinity College		h	12
+60151	Annals of the Turkish Empire, from 1591 to 1659	Mustafa Naima		h	
+46876	L'Illustration, No. 1591, 23 Août 1873		fr	h	
+36826	Le barbier de Séville; ou, la précaution inutile	Pierre Augustin Caron de Beaumarchais	fr	+dlu	
+44089	A dissertation on the inutility of the amputation of limbs	Johann Ulrich Bilguer		hz	
+49133	Le bocche inutili: dramma in tre atti	Annie Vivanti	it	d	
+48727	Le ore inutili: novelle	Amalia Guglielminetti	it	y	
+57357	Svenska folk-sagor och äfventyr. Första delen (häfte 1 och häfte 2)		sv	fv	
+54044	Onnellisten saari: Kaksi kertomusta kokoelmasta 'Svenska öden och äfventyr'	August Strindberg	fi	a	
+62623	Afrikanska reseminnen: äfventyr och intryck från en utflykt till de svartes verldsdel	Georg Edvard von Alfthan	sv	at	
+45118	Our Standard-Bearer; Or, The Life of General Uysses S. Grant	Oliver Optic		bh	
+40296	Ο Σάνσελλορ	Jules Verne	el	a	4
+14456	The Uphill Climb	B. M. Bower			
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+59084	A Modern Legionary	John Patrick Le Poer		a	
+64565	A happy New Year, and other verses	Charles Edward de la Poer Beresford		+o	
+65808	Pecan Diseases and Pests and Their Control	David W. Rosburg and D. R. King		s	
+61544	De avonturen van Jan Kodde	D. A. Poldermans	nl	+ac	
+27845	Κύκλωψ	Euripides	el	dfv	
+71120	Meri ja nainen: seikkailuja Priki Delfinellä puoli vuosisataa sitten	Erkki West	fi	ah	

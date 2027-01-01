@@ -1,312 +1,312 @@
 lets-read/e2e1f106-a51b-4c05-be87-8da74ee6288e	The Happy Yellow Circle	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e2e1f106-a51b-4c05-be87-8da74ee6288e/Lingkaran-Kuning-yang-Bahagia__PORTRAIT_V12024.04.03T183122+0000.pdf	https://letsread-images.hamropatro.com/zW619gi8m2J1QVmPagwbZtyRXsA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fd347ea8-c33b-4324-aa8b-b7fd3121eca2.png
 lets-read/138bbcbf-a40a-4576-bcf5-f7163452303e	Veeru goes to the Circus	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/138bbcbf-a40a-4576-bcf5-f7163452303e/Veeru-goes-to-the-Circus_eng_PORTRAIT_V12024.04.03T182741+0000.pdf	https://letsread-images.hamropatro.com/Og0uI4VK5DtX40XseWrCSr4E6ew=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/0b7353d8-a3b7-412d-bd70-69c75a738ab8.jpg
 lets-read/a46382ed-3318-4bb2-b762-c3d8caea0b05	Over the Blue Circle	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/a46382ed-3318-4bb2-b762-c3d8caea0b05/Over-the-Blue-Circle_eng_PORTRAIT_V12024.04.03T180821+0000.pdf	https://letsread-images.hamropatro.com/MWICwemJV4hsBBKLiT3G8XgXbdw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a38b2aa5-dc5f-4a6c-bde4-e8b1e4190313.jpg
-23241	My Daily Meditation for the Circling Year	John Henry Jowett		+r
-2863	Satires of Circumstance, Lyrics and Reveries, with Miscellaneous Pieces	Thomas Hardy		+o
-53305	A system of practical medicine. By American authors. Vol. 3: Diseases of the respiratory, circulatory, and…			
-19011	Charlotte Brontë and Her Circle	Clement King Shorter		b
-21546	Nero, the Circus Lion: His Many Adventures	Richard Barnum		+ac
-434	The Circular Staircase	Mary Roberts Rinehart		+!e
-45239	Little Orphan Annie, and Billy Miller's Circus-Show	James Whitcomb Riley		co
-38945	Canute the Great, 995 (circa)-1035, and the Rise of Danish Imperialism during the Viking Age	Laurence Marcellus Larson		h
-34520	Bible Readings for the Home Circle			r
-38456	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume I	Karl Scherzer		hst
-2345	The Adventure of the Red Circle	Arthur Conan Doyle		+e
-51374	The golden gems of life: or, Gathered jewels for the home circle	Smith C. Ferguson and Emory Adams Allen		
-47424	The Shakespearean Myth: William Shakespeare and Circumstantial Evidence	Appleton Morgan		h
-44231	The Miraculous Medal: Its Origin, History, Circulation, Results	Jean-Marie Aladel		bhr
-38478	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume III	Karl Scherzer		ht
-55250	The Chautauquan, Vol. 05, December 1884, No. 3	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-51196	The Chautauquan, Vol. 04, October 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hqs
-2939	William Harvey and the Discovery of the Circulation of the Blood	Thomas Henry Huxley		bhs
-45179	The Invention of the Track Circuit	American Railway Association		h
-49517	Theatrical and Circus Life	John J. Jennings		dhu
-55112	The Chautauquan, Vol. 04, December 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h
-55053	The Chautauquan, Vol. 05, February 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs
-54775	Circus Life and Circus Celebrities	Thomas Frost		bhj
-6982	Hawthorne and His Circle	Julian Hawthorne		b
-22521	The Young Acrobat of the Great North American Circus	Horatio Alger		+ac
-10212	Peck's Bad Boy with the Circus	George W. Peck		u
-47448	Harvey's Views on the Use of the Circulation of the Blood	John Green Curtis		bhs
-55134	The Chautauquan, Vol. 04, April 1884, No. 7	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hjr
-2478	The Circus Boys on the Plains; Or, The Young Advance Agents Ahead of the Show	Edgar B. P. Darlington		+ac
-46793	Clown, the Circus Dog	A. Vimar		ac
-7478	Toby Tyler; Or, Ten Weeks with a Circus	James Otis		ac
-19767	George Borrow and His Circle	Clement King Shorter		b
-48165	The Chautauquan, Vol. 03, January 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h
-50358	The Oxford Circus: A Novel of Oxford and Youth	Hamish Miles and Raymond Mortimer		!
-65787	Bess of Hardwick and Her Circle	Maud Stepney Rawson		bh
-52043	The Chautauquan, Vol. 04, November 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hs
-39560	Fairy Circles	Villamaria		fvx
-55218	The Chautauquan, Vol. 05, October 1884, No. 1	Chautauqua Literary and Scientific Circle and Chautauqua Institution		s
-49217	The Chautauquan, Vol. 03, May 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h
-55241	The Chautauquan, Vol. 05, November 1884, No. 2	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-55194	The Chautauquan, Vol. 04, June 1884, No. 9	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-55251	The Chautauquan, Vol. 05, January 1885, No. 4	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hr
-78211	Circe: A dramatic fantasy	Isaac Flagg		
-49705	The Chautauquan, Vol. 03, June 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hz
-42395	The Circle: A Comedy in Three Acts	W. Somerset Maugham		+!d
-48620	The Third Circle	Frank Norris		e
-48326	The Chautauquan, Vol. 03, February 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h
-39103	The circus, and other essays and fugitive pieces	Joyce Kilmer		
-48166	The Chautauquan, Vol. 03, December 1882	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hjr
-55132	The Chautauquan, Vol. 04, February 1884, No. 5.	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-53806	Suburban Residences, and How to Circumvent Them	J. E. Panton		u
-38462	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume II	Karl Scherzer		hst
-55060	The Chautauquan, Vol. 05, March 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-56056	The Young Circus Rider; or, the Mystery of Robert Rudd			+ac
-48327	The Chautauquan, Vol. 03, March 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hr
-50360	The Chautauquan, Vol. 03, April 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-18761	The Circular Study	Anna Katharine Green		e
-55331	The Chautauquan, Vol. 05, May 1885, No. 8	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-55061	The Chautauquan, Vol. 05, April 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs
-10842	The Life of Captain James Cook, the Circumnavigator	Arthur Kitson		abh
-55394	The Chautauquan, Vol. 05, June 1885, No. 9	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs
-23826	A sketch of the life of the late Henry Cooper, barrister-at-Law, of the Norfolk circuit; as also, of his…	William Cooper		b
-77441	The homosexual in literature: a chronological bibliography, circa 700 B.C.-1958	Noel I. Garde		!
-55133	The Chautauquan, Vol. 04, March 1884, No. 6	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h
-39056	Bruce of the Circle A	Harold Titus		+!
-38579	Recitations for the Social Circle. Selected and Original			o
-55208	The Chautauquan, Vol. 04, July 1884, No. 10	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hj
-52397	Motor Matt's Short Circuit; or, The Mahout's Vow	Stanley R. Matthews		+a
-55692	The Surgery of Ritual Circumcision	Jacob Snowman		r
-47615	The Saddle Boys at Circle Ranch; Or, In at the Grand Round-Up	James Carson		ac
-55444	The Chautauquan, Vol. 05, July 1885, No. 10	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-45192	Among the Esquimaux; or, Adventures under the Arctic Circle	Edward Sylvester Ellis		a
-23607	A Circuit Rider's Wife	Corra Harris		
-53652	The Chautauquan, Vol. 04, January 1884	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h
-4795	The Circassian Slave, or, the Sultan's favorite : a story of Constantinople and the Caucasus	Maturin M. Ballou		ahl
-18701	Choice Readings for the Home Circle			cr
-19053	Theory of circulation by respiration: synopsis of its principles and history	Emma Willard		s
-38968	First at the North Pole; Or, Two Boys in the Arctic Circle	Edward Stratemeyer		+ac
-55158	The Chautauquan, Vol. 04, May 1884, No. 8	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-24066	Dr. Johnson and His Circle	John Cann Bailey		bh
-859	Polly of the Circus	Margaret Mayo		+
-51745	The Brownie Scouts in the Circus	Mildred A. Wirt		+!ac
-60258	New lands within the Arctic circle	Julius Payer		ht
-29978	Shelley, Godwin and Their Circle	Henry Noel Brailsford		!h
-48737	Turkish Harems & Circassian Homes	Andrée Hope		ht
-2474	The Circus Boys on the Flying Rings; Or, Making the Start in the Sawdust Life	Edgar B. P. Darlington		+ac
-50403	The Chautauquan, Vol. 03, July 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		t
-74840	The circuit rider: A tale of the heroic age	Edward Eggleston		hl
-62113	On the Road With a Circus	William Carter Thompson		t
-16991	The Circus Comes to Town	Lebbeus Mitchell		+!ac
-2477	The Circus Boys on the Mississippi; Or, Afloat with the Big Show on the Big River	Edgar B. P. Darlington		+ac
-2475	The Circus Boys Across the Continent; Or, Winning New Laurels on the Tanbark	Edgar B. P. Darlington		+ac
-10749	The Circus Procession			co
-35821	Leo the Circus Boy; or, Life under the great white canvas	Edward Stratemeyer		+ac
-28642	Joe Strong on the Trapeze; Or, The Daring Feats of a Young Circus Performer	Vance Barnum		+ac
-68413	Jack the runaway; or, On the road with a circus	Frank V. Webster		+ac
-68208	Circle of Confusion	George O. Smith		+!x
-16956	Bunny Brown and His Sister Sue Playing Circus	Laura Lee Hope		+ac
-68726	The Crystal Circe	Henry Kuttner		+!x
-69682	Tom Swift circling the globe; or, The daring cruise of the Air Monarch	Victor Appleton		+ac
-34485	The Circassian Chief: A Romance of Russia	William Henry Giles Kingston		ah
-55907	The Golden Circle	Roy J. Snell		+!ce
-69806	The Circe of the deserts	Paule Henry-Bordeaux		!bht
-24543	The circuit riders	R. C. FitzPatrick		+x
-2476	The Circus Boys in Dixie Land; Or, Winning the Plaudits of the Sunny South	Edgar B. P. Darlington		+ac
-32922	A Veldt Official: A Novel of Circumstance	Bertram Mitford		a
-62743	Grace Harlowe's Overland Riders at Circle O Ranch	Josephine Chase		+acu
-36219	Sawdust & Spangles: Stories & Secrets of the Circus	W. C. Coup		bh
-65655	Billy Whiskers at the Circus	Frances Trego Montgomery		acu
-67539	"Around the Circle": One Thousand Miles Through the Rocky Mountains	Denver and Rio Grande Railroad Company		t
-60209	The Bear Family at Home, and How the Circus Came to Visit Them	Curtis Dwight Wilbur		+ac
-31424	Report of the Proceedings at the Examination of Charles G. Davis, Esq., on the Charge of Aiding and Abetting…	Charles G. Davis and United States. Circuit Court		h
-23143	Sancti Hilarii: Epistola Ad Abram Filiam Suam (Circa Finem Anni 558 Missa.)	Hilary	la	r
-61661	Circular Saws	Humbert Wolfe		fuvy
-12247	Le Circuit de l'Est [programme]	Commune de Amiens/Nancy	fr	h
-64331	The Martian Circe	Raymond F. Jones		+!x
-22875	Circus	Alan Edward Nourse		+!x
-61517	Bread and Circuses	Helen Parry Eden		!o
-57561	Guida pei monti della Brianza e per le terre circonvicine	Ignazio Cantù	it	ht
-32885	Circle of Flight	Richard Stockham		+x
-32213	Hoiman and the Solar Circuit	G. Gordon Dewey		+!ux
-57083	The Barbarity of Circumcision as a Remedy for Congenital Abnormality	Herbert Snow		hq
-59347	Circe's Daughter	Priscilla Craven		+
-69283	The necessity of disinterment, under existing circumstances	William Cooke		h
-77284	The Scrubtown sewing circle's Thanksgiving: An old ladies' sociable	Maude Livingston Hall Gray		
-45021	Jack the Giant Killer	Percival Leigh		+acfov
-24816	Life at Puget Sound: With Sketches of Travel in Washington Territory, British Columbia, Oregon and California	Caroline C. Leighton		ht
-1860	Westward Ho! Or, The Voyages and Adventures of Sir Amyas Leigh, Knight, of Burrough, in the County of Devon…	Charles Kingsley		ah
-10861	Paris under the Commune	John Leighton		hz
-41282	The Strange Adventures of Andrew Battell, of Leigh, in Angola and the Adjoining Regions	Andrew Battell		ht
-42060	The Town: Its Memorable Characters and Events	Leigh Hunt		h
-10991	Dogs and All about Them	Robert Leighton		hn
-30262	Frederic Lord Leighton: An Illustrated Record of His Life and Work	Ernest Rhys		bj
-38569	Fifty-One Years of Victorian Life	Margaret Elizabeth Leigh Child-Villiers Jersey		bh
-23619	The Royal Picture Alphabet	John Leighton		cou
-10635	Stories from the Italian Poets: with Lives of the Writers, Volume 2	Leigh Hunt		fv
-50914	Dreadnoughts of the Dogger: A Story of the War on the North Sea	Robert Leighton		+ah
-21650	London Town	Felix Leigh		+co
-41289	The Magazine Style-Code	Leigh H. Irvine		
-42644	A Jar of Honey from Mount Hybla	Leigh Hunt		fv
-26120	Chats on Old Lace and Needlework	Emily Leigh Lowes		hj
-35934	The life, letters and work of Frederic Leighton. Volume I	Russell Barrington		bj
-35935	The life, letters and work of Frederic Leighton. Volume II	Russell Barrington		bj
-46120	Comic Arithmetic	Percival Leigh		u
-14149	The Pilots of Pomona: A Story of the Orkney Islands	Robert Leighton		ac
-55297	Hazelhurst	Enid Leigh Hunt		
-2521	Lizzie Leigh	Elizabeth Cleghorn Gaskell		+y
-44806	Portraits of Children of the Mobility	Percival Leigh		u
-36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hqr
-20251	Christmas Comes but Once a Year	John Leighton		u
-29456	The Comic Latin Grammar: A new and facetious introduction to the Latin tongue	Percival Leigh		u
-42948	Coaches and Coaching	Leigh Hunt		tu
-41642	The Court of Cacus; Or, The Story of Burke and Hare	Alexander Leighton		h
-32664	Black Amazon of Mars	Leigh Brackett		+!ax
-9415	Olaf the Glorious: A Story of the Viking Age	Robert Leighton		+ah
-49682	Carols of Cockayne	Henry S. Leigh		ou
-51437	Boy of My Heart	Marie Connor Leighton		+bhz
-35733	Leigh Hunt's Relations with Byron, Shelley and Keats	Barnette Miller		bh
-27024	The Path of Dreams	Leigh Gordon Giltner		+o
-62688	A guide, descriptive and historical, through the Town of Shrewsbury	W. A. Leighton		ht
-22544	A World is Born	Leigh Brackett		+!x
-12981	The Thirsty Sword: A Story of the Norse Invasion of Scotland (1262-1263)	Robert Leighton		+ah
-19878	The Passaic Flood of 1903	Marshall Ora Leighton		!hs
-63917	Lorelei of the Red Mist	Leigh Brackett and Ray Bradbury		+!ax
-10885	Stories from the Italian Poets: with Lives of the Writers, Volume 1	Leigh Hunt		b
-70021	Edna Browning;: or, the Leighton homestead. A novel	Mary Jane Holmes		
-58236	Predecessors of Cleopatra	Leigh North		h
-25893	Beatrice Leigh at College: A Story for Girls	Julia Augusta Schwartz		+!c
-28260	Captain Sword and Captain Pen: A Poem	Leigh Hunt		o
-64043	Enchantress of Venus	Leigh Brackett		+!x
-23924	Kiddie the Scout	Robert Leighton		+a
-14628	The Sweet and Touching Tale of Fleur & Blanchefleur	Mrs. Leighton		fhlv
-72439	The road to Sinharat	Leigh Brackett		+!x
-62996	The Jewel of Bas	Leigh Brackett		+!x
-31116	Where I Wasn't Going	Walt Richmond and Leigh Richmond		!x
-62349	The Blue Behemoth	Leigh Brackett		+!ax
-68718	Out of the sea	Leigh Brackett		+!x
-63872	The Beast-Jewel of Mars	Leigh Brackett		+!x
-35180	Sergeant Silk, the Prairie Scout	Robert Leighton		+ae
-61890	The Dragon-Queen of Jupiter	Leigh Brackett		+!axz
-63956	Queen of the Martian Catacombs	Leigh Brackett		+!x
-62249	Outpost on Io	Leigh Brackett		+!xz
-69051	Romances of the old town of Edinburgh	Alexander Leighton		fhvy
-30242	Prologue to an Analogue	Leigh Richmond		+!x
-62382	Thralls of the Endless Night	Leigh Brackett		+!x
-29789	Poppa Needs Shorts	Walt Richmond and Leigh Richmond		!uy
-63686	Last Call From Sector 9G	Leigh Brackett		+!x
-33072	Stevenson's Perfect Virtues, as Exemplified by Leigh Hunt	Luther Albertus Brewer		b
-36929	Leighton	A. L. Baldry		bj
-62316	Citadel of Lost Ships	Leigh Brackett		+!x
-62037	Child of the Sun	Leigh Brackett		+!x
-56437	Rice Papers	Hugh Leigh Norris		auy
-35940	The Golden Galleon	Robert Leighton		ah
-77027	A brief summary in plain language of the most important laws concerning women: together with a few…	Barbara Leigh Smith Bodichon		h
-37385	Embryology: The Beginnings of Life	Gerald R. Leighton		s
-61844	The Stellar Legion	Leigh Brackett		+!x
-64026	Shannach—The Last	Leigh Brackett		+!ax
-76393	English ways and by-ways: Being the letters of John and Ruth Dobson written from England to their friend…	Leighton Parks		tu
-63062	Terror Out of Space	Leigh Brackett		+!x
-22459	The Books of the New Testament	Leighton Pullan		hr
-63516	The Vanishing Venusians	Leigh Brackett		+!x
-64689	The True Grecian Bend: A Story in Verse	Larry Leigh		ou
-70310	The starmen	Leigh Brackett		+!x
-72296	Trial of Jane Leigh Perrot, at Taunton Assizes, on Saturday the 29th day of March, 1800; charged with stealing…	Jane Cholmeley Leigh Perrot		h
-58312	London Cries & Public Edifices	John Leighton		hj
-33446	Lace Curtain Cleaning: A Successful Home Business	Sarah Ann Leigh		i
-60247	A Tour of Historic Richmond	Frances Leigh Williams		ht
-44795	Aids to Reflection; and, The Confessions of an Inquiring Spirit	Samuel Taylor Coleridge		qr
-19019	Aids to Forensic Medicine and Toxicology	W. G. Aitchison Robertson		
-20819	Aims and Aids for Girls and Young Women	G. S. Weaver		
-19777	Aids to the Study of the Maya Codices	Cyrus Thomas		h
-77776	Of the making of a book: a few technical suggestions intended to serve as aids to authors			
-59745	America: Being the Latest, and Most Accurate Description of the Nevv VVorld	John Ogilby		h
-22821	The Blot on the Kaiser's 'Scutcheon	Newell Dwight Hillis		hz
-2880	A Blot in the 'Scutcheon	Robert Browning		+d
-34164	A Blot on the Scutcheon	Mabel Winifred Knowles		+h
-36715	Yekl: A Tale of the New York Ghetto	Abraham Cahan		
-2803	The Rise of David Levinsky	Abraham Cahan		
-43028	The Imported Bridegroom, and Other Stories of the New York Ghetto	Abraham Cahan		y
-39166	The White Terror and The Red: A Novel of Revolutionary Russia	Abraham Cahan		hz
-18536	Cahangahangang Buhay ni Santa Margarita de Cortona	Cleto R. Ignacio	tl	bh
-1020	Sword Blades and Poppy Seed	Amy Lowell		+o
-41440	Poppea of the Post-Office	Mabel Osgood Wright		hl
-42184	The Silver Poppy	Arthur Stringer		
-36138	Poppy: The Story of a South African Girl	Cynthia Stockley		+
-8919	Pole Poppenspäler: Novelle	Theodor Storm	de	
-29153	Poppy's Presents	O. F. Walton		+c
-72125	Nibbles Poppelty-Poppett	Edith B. Davidson		ac
-59937	The Yellow Poppy	D. K. Broster		+h
-71367	Poppy Ott and the galloping snail	Leo Edwards		+acu
-75550	Poppy Ott and the stuttering parrot	Leo Edwards		+aceu
-71240	Poppy Ott's pedigreed pickles	Leo Edwards		+acu
-72218	Abraham Poppius: elämäkerta ja runot	Abraham Poppius and A. H. Bergholm	fi	bo
-27529	The peace negotiations between the governments of the South African Republic and the Orange Free State, and…	J. D. Kestell and D. E. van Velden		hz
-61799	The Ecclesiastical Orders of Knighthood	James Herman Van der Veldt		h
-24602	Through Veld and Forest: An African Story	Harry Collingwood		a
-38168	From Veldt Camp Fires	H. A. Bryden		a
-36602	Tales from the Veld	Ernest Glanville		+fuvy
-27859	Amo	Henry van de Velde	de	!jq
-32895	A Veldt Vendetta	Bertram Mitford		a
-36421	By Veldt and Kopje	W. C. Scully		h
-32070	Specimens of German Romance; Vol. I. The Patricians	C. F. van der Velde		hl
-32444	Tales from the German. Volume II.	C. F. van der Velde		hy
-32919	Renshaw Fanning's Quest: A Tale of the High Veldt	Bertram Mitford		a
-32478	Tales from the German. Volume I.	C. F. van der Velde		hy
-61392	De nuttige handwerken: handboekje ten dienste der lagere school	A. Teunisse and A. M. van der Velden	nl	
-8083	The Allis Family; or, Scenes of Western Life	Velda Allis Eddy		h
-36635	Amitié amoureuse	Hermine Oudinot Lecomte du Noüy	fr	+l
-56619	General History of Connecticut, from Its First Settlement Under George Fenwick to its Latest Period of Amity…	Samuel Peters		h
-20612	Fort Amity	Arthur Quiller-Couch		h
-51107	Woman and Puppet, Etc.	Pierre Louÿs		+l
-4708	Les chansons de Bilitis	Pierre Louÿs	fr	+o
-36900	Archipel	Pierre Louÿs	fr	
-26685	Aphrodite: Moeurs antiques	Pierre Louÿs	fr	+
-51725	Sanguines	Pierre Louÿs	fr	+fv
-30553	Les aventures du roi Pausole	Pierre Louÿs	fr	+u
-26868	La femme et le pantin: roman espagnol	Pierre Louÿs	fr	+l
-60720	La Prisonnière (Sodome et Gomorrhe III)	Marcel Proust	fr	
-15288	Sodome et Gomorrhe - Première partie	Marcel Proust	fr	
-15075	Sodome et Gomorrhe - Deuxième partie	Marcel Proust	fr	
-23161	Sodom and Gomorrah, Texas	R. A. Lafferty		+!ux
-78038	Sodoma	Lilian Priuli-Bon		
-58613	The Phœnix of Sodom; or, the Vere Street Coterie	Robert Holloway		h
-40901	The Gentleman and Lady's Book of Politeness and Propriety of Deportment, Dedicated to the Youth of Both Sexes	Elisabeth Celnart		
-69485	Letters on the equality of the sexes, and the condition of woman	Sarah Grimké		hqr
-57575	Motherhood and the Relationships of the Sexes	C. Gasquoine Hartley		hq
-60219	The Sexes in Science and History	Eliza Burt Gamble		hq
-63081	Love's Coming-of-Age: A series of papers on the relations of the sexes	Edward Carpenter		
-28251	A Preliminary Study of the Emotion of Love between the Sexes	Sanford Bell		p
-62660	De psychologie der sexen: De sexen in hare verhouding tot de maatschappij	Havelock Ellis	nl	p
-77781	Blunders in behaviour corrected: A concise code of deportment for both sexes	Observer of men and things		
-44048	Legal Chemistry	Alfred Naquet		s
-39372	The Recent Mammals of Tamaulipas, México	Ticul Alvarez		!ns
-38366	A New Subspecies of Ground Squirrel (Spermophilus spilosoma) from Tamaulipas, Mexico	Ticul Alvarez		!ns
-38441	A New Species of Wood Rat (Neotoma) from Northeastern Mexico	Ticul Alvarez		!ns
-27022	A New Subspecies of the Black Myotis (Bat) from Eastern Mexico	E. Raymond Hall and Ticul Alvarez		!ns
-33509	Taxonomic Status of Some Mice of The Peromyscus boylii Group in Eastern Mexico, With Description of a New…	Ticul Alvarez		!s
-73140	Some religious and moral teachings of Al-Ghazzali: Being brief extracts from his Ihya-u-Ulum-id-din	Ghazzali		!qr
-42397	Ιστορία της Αρχαίας Ελληνικής Λογοτεχνίας	Gilbert Murray	el	!h
-38524	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Β	Spyridon Trikoupes	el	+hz
-41868	Ιστορία του Ιωάννου Καποδιστρίου Κυβερνήτου της Ελλάδος	Tryphon E. Euangelides	el	+bh
-38414	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Α	Spyridon Trikoupes	el	+h
-39069	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Δ	Spyridon Trikoupes	el	+hz
-38765	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Γ	Spyridon Trikoupes	el	+hz
-42511	Οι χαιρετισμοί της Ηλιογέννητης	Kostes Palamas	el	+fov
-31865	Λόγια της Πλώρης: Θαλασσινά Διηγήματα	Andreas Karkavitsas	el	ay
-42510	Ιστορία της Αλώσεως του Βυζαντίου υπό των Φράγκων και της αυτόθι εξουσίας αυτών	Epameinondas I. Stamatiades	el	+hz
-35320	Το μυθιστόρημα του Τριστάνου και της Ιζόλδης	Joseph Bédier	el	fhlv
-32215	Ιστορία της Ρωμιοσύνης, Πρώτος τόμος	Argyris Eftaliotis	el	h
-39007	Μυστικό του Γάμου - Φάρσα της Ζωής	Giannes Kampyses	el	dp
-36586	Παραμύθια της Χαλιμάς Τόμος 1		el	fv
-35560	Quo Vadis (Πού πηγαίνεις): Μυθιστόρημα της Νερωνικής Εποχής	Henryk Sienkiewicz	el	h
-32799	Διηγήματα της ξενιτειάς	Christos Christovasilis	el	y
-31434	Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης	D. K. Vyzantios	el	du
-33351	Ο Γεροστάθης; ή Αναμνήσεις της παιδικής μου ηλικίας	Leon Melas	el	+
-59042	The Stock Exchange	Charles Duguid		i
-42790	Notes and Queries, Number 175, March 5, 1853			h
-1855	Ban and Arriere Ban: A Rally of Fugitive Rhymes	Andrew Lang		+o
-38152	The Girl Scouts Rally; or, Rosanna Wins	Katherine Keene Galt		+c
-30961	The Rushton Boys at Rally Hall; Or, Great Days in School and Out	Spencer Davenport		+ac
-39792	Das Lied vom blöden Ritter	Heinrich Heine	de	+o
-66602	At the Queen's Mercy	Mabel Fuller Blodgett		+!a
-53393	Natuurkunde in de Huiskamer: ongeveer 100 proeven met huishoudelijke voorwerpen.	Tom Tit	nl	cs
-70437	The eagle's masque	Tom Tit		cou
-33444	Sulamith: A Romance of Antiquity	A. I. Kuprin		!hl
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht
-71237	Exiles of the sky	Samuel Spewack		+!
-66001	Ragatz en Pfeffers		nl	hjt
-56871	Der Pfefferkuchenbäcker und Lebküchler	F. H. Stegmann	de	k
+23241	My Daily Meditation for the Circling Year	John Henry Jowett		+r	
+2863	Satires of Circumstance, Lyrics and Reveries, with Miscellaneous Pieces	Thomas Hardy		+o	
+53305	A system of practical medicine. By American authors. Vol. 3: Diseases of the respiratory, circulatory, and…				6
+19011	Charlotte Brontë and Her Circle	Clement King Shorter		b	
+21546	Nero, the Circus Lion: His Many Adventures	Richard Barnum		+ac	
+434	The Circular Staircase	Mary Roberts Rinehart		+!e	
+45239	Little Orphan Annie, and Billy Miller's Circus-Show	James Whitcomb Riley		co	7
+38945	Canute the Great, 995 (circa)-1035, and the Rise of Danish Imperialism during the Viking Age	Laurence Marcellus Larson		h	6
+34520	Bible Readings for the Home Circle			r	25
+38456	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume I	Karl Scherzer		hst	4
+2345	The Adventure of the Red Circle	Arthur Conan Doyle		+e	
+51374	The golden gems of life: or, Gathered jewels for the home circle	Smith C. Ferguson and Emory Adams Allen			
+47424	The Shakespearean Myth: William Shakespeare and Circumstantial Evidence	Appleton Morgan		h	3
+44231	The Miraculous Medal: Its Origin, History, Circulation, Results	Jean-Marie Aladel		bhr	
+38478	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume III	Karl Scherzer		ht	
+55250	The Chautauquan, Vol. 05, December 1884, No. 3	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+51196	The Chautauquan, Vol. 04, October 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hqs	
+2939	William Harvey and the Discovery of the Circulation of the Blood	Thomas Henry Huxley		bhs	
+45179	The Invention of the Track Circuit	American Railway Association		h	
+49517	Theatrical and Circus Life	John J. Jennings		dhu	9
+55112	The Chautauquan, Vol. 04, December 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h	
+55053	The Chautauquan, Vol. 05, February 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs	
+54775	Circus Life and Circus Celebrities	Thomas Frost		bhj	
+6982	Hawthorne and His Circle	Julian Hawthorne		b	
+22521	The Young Acrobat of the Great North American Circus	Horatio Alger		+ac	
+10212	Peck's Bad Boy with the Circus	George W. Peck		u	
+47448	Harvey's Views on the Use of the Circulation of the Blood	John Green Curtis		bhs	
+55134	The Chautauquan, Vol. 04, April 1884, No. 7	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hjr	
+2478	The Circus Boys on the Plains; Or, The Young Advance Agents Ahead of the Show	Edgar B. P. Darlington		+ac	
+46793	Clown, the Circus Dog	A. Vimar		ac	7
+7478	Toby Tyler; Or, Ten Weeks with a Circus	James Otis		ac	
+19767	George Borrow and His Circle	Clement King Shorter		b	3
+48165	The Chautauquan, Vol. 03, January 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h	
+50358	The Oxford Circus: A Novel of Oxford and Youth	Hamish Miles and Raymond Mortimer		!	
+65787	Bess of Hardwick and Her Circle	Maud Stepney Rawson		bh	7
+52043	The Chautauquan, Vol. 04, November 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hs	
+39560	Fairy Circles	Villamaria		fvx	3
+55218	The Chautauquan, Vol. 05, October 1884, No. 1	Chautauqua Literary and Scientific Circle and Chautauqua Institution		s	
+49217	The Chautauquan, Vol. 03, May 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h	
+55241	The Chautauquan, Vol. 05, November 1884, No. 2	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+55194	The Chautauquan, Vol. 04, June 1884, No. 9	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+55251	The Chautauquan, Vol. 05, January 1885, No. 4	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hr	
+78211	Circe: A dramatic fantasy	Isaac Flagg			
+49705	The Chautauquan, Vol. 03, June 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hz	
+42395	The Circle: A Comedy in Three Acts	W. Somerset Maugham		+!d	
+48620	The Third Circle	Frank Norris		e	
+48326	The Chautauquan, Vol. 03, February 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h	
+39103	The circus, and other essays and fugitive pieces	Joyce Kilmer			
+48166	The Chautauquan, Vol. 03, December 1882	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hjr	
+55132	The Chautauquan, Vol. 04, February 1884, No. 5.	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+53806	Suburban Residences, and How to Circumvent Them	J. E. Panton		u	3
+38462	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume II	Karl Scherzer		hst	
+55060	The Chautauquan, Vol. 05, March 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+56056	The Young Circus Rider; or, the Mystery of Robert Rudd			+ac	
+48327	The Chautauquan, Vol. 03, March 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hr	
+50360	The Chautauquan, Vol. 03, April 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+18761	The Circular Study	Anna Katharine Green		e	
+55331	The Chautauquan, Vol. 05, May 1885, No. 8	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+55061	The Chautauquan, Vol. 05, April 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs	
+10842	The Life of Captain James Cook, the Circumnavigator	Arthur Kitson		abh	
+55394	The Chautauquan, Vol. 05, June 1885, No. 9	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs	
+23826	A sketch of the life of the late Henry Cooper, barrister-at-Law, of the Norfolk circuit; as also, of his…	William Cooper		b	
+77441	The homosexual in literature: a chronological bibliography, circa 700 B.C.-1958	Noel I. Garde		!	
+55133	The Chautauquan, Vol. 04, March 1884, No. 6	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h	
+39056	Bruce of the Circle A	Harold Titus		+!	
+38579	Recitations for the Social Circle. Selected and Original			o	
+55208	The Chautauquan, Vol. 04, July 1884, No. 10	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hj	
+52397	Motor Matt's Short Circuit; or, The Mahout's Vow	Stanley R. Matthews		+a	
+55692	The Surgery of Ritual Circumcision	Jacob Snowman		r	
+47615	The Saddle Boys at Circle Ranch; Or, In at the Grand Round-Up	James Carson		ac	
+55444	The Chautauquan, Vol. 05, July 1885, No. 10	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+45192	Among the Esquimaux; or, Adventures under the Arctic Circle	Edward Sylvester Ellis		a	
+23607	A Circuit Rider's Wife	Corra Harris			
+53652	The Chautauquan, Vol. 04, January 1884	Chautauqua Literary and Scientific Circle and Chautauqua Institution		h	
+4795	The Circassian Slave, or, the Sultan's favorite : a story of Constantinople and the Caucasus	Maturin M. Ballou		ahl	
+18701	Choice Readings for the Home Circle			cr	4
+19053	Theory of circulation by respiration: synopsis of its principles and history	Emma Willard		s	
+38968	First at the North Pole; Or, Two Boys in the Arctic Circle	Edward Stratemeyer		+ac	
+55158	The Chautauquan, Vol. 04, May 1884, No. 8	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+24066	Dr. Johnson and His Circle	John Cann Bailey		bh	
+859	Polly of the Circus	Margaret Mayo		+	
+51745	The Brownie Scouts in the Circus	Mildred A. Wirt		+!ac	
+60258	New lands within the Arctic circle	Julius Payer		ht	7
+29978	Shelley, Godwin and Their Circle	Henry Noel Brailsford		!h	
+48737	Turkish Harems & Circassian Homes	Andrée Hope		ht	
+2474	The Circus Boys on the Flying Rings; Or, Making the Start in the Sawdust Life	Edgar B. P. Darlington		+ac	
+50403	The Chautauquan, Vol. 03, July 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		t	
+74840	The circuit rider: A tale of the heroic age	Edward Eggleston		hl	6
+62113	On the Road With a Circus	William Carter Thompson		t	
+16991	The Circus Comes to Town	Lebbeus Mitchell		+!ac	2
+2477	The Circus Boys on the Mississippi; Or, Afloat with the Big Show on the Big River	Edgar B. P. Darlington		+ac	
+2475	The Circus Boys Across the Continent; Or, Winning New Laurels on the Tanbark	Edgar B. P. Darlington		+ac	
+10749	The Circus Procession			co	3
+35821	Leo the Circus Boy; or, Life under the great white canvas	Edward Stratemeyer		+ac	
+28642	Joe Strong on the Trapeze; Or, The Daring Feats of a Young Circus Performer	Vance Barnum		+ac	
+68413	Jack the runaway; or, On the road with a circus	Frank V. Webster		+ac	
+68208	Circle of Confusion	George O. Smith		+!x	
+16956	Bunny Brown and His Sister Sue Playing Circus	Laura Lee Hope		+ac	
+68726	The Crystal Circe	Henry Kuttner		+!x	
+69682	Tom Swift circling the globe; or, The daring cruise of the Air Monarch	Victor Appleton		+ac	
+34485	The Circassian Chief: A Romance of Russia	William Henry Giles Kingston		ah	
+55907	The Golden Circle	Roy J. Snell		+!ce	
+69806	The Circe of the deserts	Paule Henry-Bordeaux		!bht	
+24543	The circuit riders	R. C. FitzPatrick		+x	
+2476	The Circus Boys in Dixie Land; Or, Winning the Plaudits of the Sunny South	Edgar B. P. Darlington		+ac	
+32922	A Veldt Official: A Novel of Circumstance	Bertram Mitford		a	
+62743	Grace Harlowe's Overland Riders at Circle O Ranch	Josephine Chase		+acu	
+36219	Sawdust & Spangles: Stories & Secrets of the Circus	W. C. Coup		bh	
+65655	Billy Whiskers at the Circus	Frances Trego Montgomery		acu	2
+67539	"Around the Circle": One Thousand Miles Through the Rocky Mountains	Denver and Rio Grande Railroad Company		t	4
+60209	The Bear Family at Home, and How the Circus Came to Visit Them	Curtis Dwight Wilbur		+ac	
+31424	Report of the Proceedings at the Examination of Charles G. Davis, Esq., on the Charge of Aiding and Abetting…	Charles G. Davis and United States. Circuit Court		h	
+23143	Sancti Hilarii: Epistola Ad Abram Filiam Suam (Circa Finem Anni 558 Missa.)	Hilary	la	r	
+61661	Circular Saws	Humbert Wolfe		fuvy	
+12247	Le Circuit de l'Est [programme]	Commune de Amiens/Nancy	fr	h	
+64331	The Martian Circe	Raymond F. Jones		+!x	
+22875	Circus	Alan Edward Nourse		+!x	
+61517	Bread and Circuses	Helen Parry Eden		!o	
+57561	Guida pei monti della Brianza e per le terre circonvicine	Ignazio Cantù	it	ht	
+32885	Circle of Flight	Richard Stockham		+x	
+32213	Hoiman and the Solar Circuit	G. Gordon Dewey		+!ux	
+57083	The Barbarity of Circumcision as a Remedy for Congenital Abnormality	Herbert Snow		hq	
+59347	Circe's Daughter	Priscilla Craven		+	
+69283	The necessity of disinterment, under existing circumstances	William Cooke		h	
+77284	The Scrubtown sewing circle's Thanksgiving: An old ladies' sociable	Maude Livingston Hall Gray			
+45021	Jack the Giant Killer	Percival Leigh		+acfov	23
+24816	Life at Puget Sound: With Sketches of Travel in Washington Territory, British Columbia, Oregon and California	Caroline C. Leighton		ht	
+1860	Westward Ho! Or, The Voyages and Adventures of Sir Amyas Leigh, Knight, of Burrough, in the County of Devon…	Charles Kingsley		ah	
+10861	Paris under the Commune	John Leighton		hz	7
+41282	The Strange Adventures of Andrew Battell, of Leigh, in Angola and the Adjoining Regions	Andrew Battell		ht	
+42060	The Town: Its Memorable Characters and Events	Leigh Hunt		h	2
+10991	Dogs and All about Them	Robert Leighton		hn	
+30262	Frederic Lord Leighton: An Illustrated Record of His Life and Work	Ernest Rhys		bj	5
+38569	Fifty-One Years of Victorian Life	Margaret Elizabeth Leigh Child-Villiers Jersey		bh	
+23619	The Royal Picture Alphabet	John Leighton		cou	3
+10635	Stories from the Italian Poets: with Lives of the Writers, Volume 2	Leigh Hunt		fv	
+50914	Dreadnoughts of the Dogger: A Story of the War on the North Sea	Robert Leighton		+ah	
+21650	London Town	Felix Leigh		+co	12
+41289	The Magazine Style-Code	Leigh H. Irvine			
+42644	A Jar of Honey from Mount Hybla	Leigh Hunt		fv	2
+26120	Chats on Old Lace and Needlework	Emily Leigh Lowes		hj	11
+35934	The life, letters and work of Frederic Leighton. Volume I	Russell Barrington		bj	14
+35935	The life, letters and work of Frederic Leighton. Volume II	Russell Barrington		bj	13
+46120	Comic Arithmetic	Percival Leigh		u	3
+14149	The Pilots of Pomona: A Story of the Orkney Islands	Robert Leighton		ac	
+55297	Hazelhurst	Enid Leigh Hunt			
+2521	Lizzie Leigh	Elizabeth Cleghorn Gaskell		+y	
+44806	Portraits of Children of the Mobility	Percival Leigh		u	10
+36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hqr	
+20251	Christmas Comes but Once a Year	John Leighton		u	
+29456	The Comic Latin Grammar: A new and facetious introduction to the Latin tongue	Percival Leigh		u	
+42948	Coaches and Coaching	Leigh Hunt		tu	
+41642	The Court of Cacus; Or, The Story of Burke and Hare	Alexander Leighton		h	
+32664	Black Amazon of Mars	Leigh Brackett		+!ax	
+9415	Olaf the Glorious: A Story of the Viking Age	Robert Leighton		+ah	
+49682	Carols of Cockayne	Henry S. Leigh		ou	11
+51437	Boy of My Heart	Marie Connor Leighton		+bhz	
+35733	Leigh Hunt's Relations with Byron, Shelley and Keats	Barnette Miller		bh	
+27024	The Path of Dreams	Leigh Gordon Giltner		+o	
+62688	A guide, descriptive and historical, through the Town of Shrewsbury	W. A. Leighton		ht	12
+22544	A World is Born	Leigh Brackett		+!x	
+12981	The Thirsty Sword: A Story of the Norse Invasion of Scotland (1262-1263)	Robert Leighton		+ah	
+19878	The Passaic Flood of 1903	Marshall Ora Leighton		!hs	5
+63917	Lorelei of the Red Mist	Leigh Brackett and Ray Bradbury		+!ax	
+10885	Stories from the Italian Poets: with Lives of the Writers, Volume 1	Leigh Hunt		b	
+70021	Edna Browning;: or, the Leighton homestead. A novel	Mary Jane Holmes			
+58236	Predecessors of Cleopatra	Leigh North		h	
+25893	Beatrice Leigh at College: A Story for Girls	Julia Augusta Schwartz		+!c	
+28260	Captain Sword and Captain Pen: A Poem	Leigh Hunt		o	
+64043	Enchantress of Venus	Leigh Brackett		+!x	
+23924	Kiddie the Scout	Robert Leighton		+a	
+14628	The Sweet and Touching Tale of Fleur & Blanchefleur	Mrs. Leighton		fhlv	
+72439	The road to Sinharat	Leigh Brackett		+!x	
+62996	The Jewel of Bas	Leigh Brackett		+!x	
+31116	Where I Wasn't Going	Walt Richmond and Leigh Richmond		!x	
+62349	The Blue Behemoth	Leigh Brackett		+!ax	
+68718	Out of the sea	Leigh Brackett		+!x	
+63872	The Beast-Jewel of Mars	Leigh Brackett		+!x	
+35180	Sergeant Silk, the Prairie Scout	Robert Leighton		+ae	
+61890	The Dragon-Queen of Jupiter	Leigh Brackett		+!axz	
+63956	Queen of the Martian Catacombs	Leigh Brackett		+!x	
+62249	Outpost on Io	Leigh Brackett		+!xz	
+69051	Romances of the old town of Edinburgh	Alexander Leighton		fhvy	
+30242	Prologue to an Analogue	Leigh Richmond		+!x	
+62382	Thralls of the Endless Night	Leigh Brackett		+!x	
+29789	Poppa Needs Shorts	Walt Richmond and Leigh Richmond		!uy	
+63686	Last Call From Sector 9G	Leigh Brackett		+!x	
+33072	Stevenson's Perfect Virtues, as Exemplified by Leigh Hunt	Luther Albertus Brewer		b	
+36929	Leighton	A. L. Baldry		bj	8
+62316	Citadel of Lost Ships	Leigh Brackett		+!x	
+62037	Child of the Sun	Leigh Brackett		+!x	
+56437	Rice Papers	Hugh Leigh Norris		auy	
+35940	The Golden Galleon	Robert Leighton		ah	
+77027	A brief summary in plain language of the most important laws concerning women: together with a few…	Barbara Leigh Smith Bodichon		h	
+37385	Embryology: The Beginnings of Life	Gerald R. Leighton		s	
+61844	The Stellar Legion	Leigh Brackett		+!x	
+64026	Shannach—The Last	Leigh Brackett		+!ax	
+76393	English ways and by-ways: Being the letters of John and Ruth Dobson written from England to their friend…	Leighton Parks		tu	
+63062	Terror Out of Space	Leigh Brackett		+!x	
+22459	The Books of the New Testament	Leighton Pullan		hr	
+63516	The Vanishing Venusians	Leigh Brackett		+!x	
+64689	The True Grecian Bend: A Story in Verse	Larry Leigh		ou	
+70310	The starmen	Leigh Brackett		+!x	
+72296	Trial of Jane Leigh Perrot, at Taunton Assizes, on Saturday the 29th day of March, 1800; charged with stealing…	Jane Cholmeley Leigh Perrot		h	
+58312	London Cries & Public Edifices	John Leighton		hj	9
+33446	Lace Curtain Cleaning: A Successful Home Business	Sarah Ann Leigh		i	
+60247	A Tour of Historic Richmond	Frances Leigh Williams		ht	2
+44795	Aids to Reflection; and, The Confessions of an Inquiring Spirit	Samuel Taylor Coleridge		qr	
+19019	Aids to Forensic Medicine and Toxicology	W. G. Aitchison Robertson			
+20819	Aims and Aids for Girls and Young Women	G. S. Weaver			
+19777	Aids to the Study of the Maya Codices	Cyrus Thomas		h	
+77776	Of the making of a book: a few technical suggestions intended to serve as aids to authors				
+59745	America: Being the Latest, and Most Accurate Description of the Nevv VVorld	John Ogilby		h	47
+22821	The Blot on the Kaiser's 'Scutcheon	Newell Dwight Hillis		hz	
+2880	A Blot in the 'Scutcheon	Robert Browning		+d	
+34164	A Blot on the Scutcheon	Mabel Winifred Knowles		+h	
+36715	Yekl: A Tale of the New York Ghetto	Abraham Cahan			
+2803	The Rise of David Levinsky	Abraham Cahan			
+43028	The Imported Bridegroom, and Other Stories of the New York Ghetto	Abraham Cahan		y	
+39166	The White Terror and The Red: A Novel of Revolutionary Russia	Abraham Cahan		hz	
+18536	Cahangahangang Buhay ni Santa Margarita de Cortona	Cleto R. Ignacio	tl	bh	
+1020	Sword Blades and Poppy Seed	Amy Lowell		+o	
+41440	Poppea of the Post-Office	Mabel Osgood Wright		hl	
+42184	The Silver Poppy	Arthur Stringer			
+36138	Poppy: The Story of a South African Girl	Cynthia Stockley		+	
+8919	Pole Poppenspäler: Novelle	Theodor Storm	de		
+29153	Poppy's Presents	O. F. Walton		+c	
+72125	Nibbles Poppelty-Poppett	Edith B. Davidson		ac	5
+59937	The Yellow Poppy	D. K. Broster		+h	
+71367	Poppy Ott and the galloping snail	Leo Edwards		+acu	
+75550	Poppy Ott and the stuttering parrot	Leo Edwards		+aceu	
+71240	Poppy Ott's pedigreed pickles	Leo Edwards		+acu	
+72218	Abraham Poppius: elämäkerta ja runot	Abraham Poppius and A. H. Bergholm	fi	bo	
+27529	The peace negotiations between the governments of the South African Republic and the Orange Free State, and…	J. D. Kestell and D. E. van Velden		hz	
+61799	The Ecclesiastical Orders of Knighthood	James Herman Van der Veldt		h	
+24602	Through Veld and Forest: An African Story	Harry Collingwood		a	
+38168	From Veldt Camp Fires	H. A. Bryden		a	
+36602	Tales from the Veld	Ernest Glanville		+fuvy	3
+27859	Amo	Henry van de Velde	de	!jq	
+32895	A Veldt Vendetta	Bertram Mitford		a	
+36421	By Veldt and Kopje	W. C. Scully		h	3
+32070	Specimens of German Romance; Vol. I. The Patricians	C. F. van der Velde		hl	
+32444	Tales from the German. Volume II.	C. F. van der Velde		hy	
+32919	Renshaw Fanning's Quest: A Tale of the High Veldt	Bertram Mitford		a	
+32478	Tales from the German. Volume I.	C. F. van der Velde		hy	
+61392	De nuttige handwerken: handboekje ten dienste der lagere school	A. Teunisse and A. M. van der Velden	nl		
+8083	The Allis Family; or, Scenes of Western Life	Velda Allis Eddy		h	
+36635	Amitié amoureuse	Hermine Oudinot Lecomte du Noüy	fr	+l	
+56619	General History of Connecticut, from Its First Settlement Under George Fenwick to its Latest Period of Amity…	Samuel Peters		h	
+20612	Fort Amity	Arthur Quiller-Couch		h	
+51107	Woman and Puppet, Etc.	Pierre Louÿs		+l	
+4708	Les chansons de Bilitis	Pierre Louÿs	fr	+o	
+36900	Archipel	Pierre Louÿs	fr		
+26685	Aphrodite: Moeurs antiques	Pierre Louÿs	fr	+	
+51725	Sanguines	Pierre Louÿs	fr	+fv	
+30553	Les aventures du roi Pausole	Pierre Louÿs	fr	+u	
+26868	La femme et le pantin: roman espagnol	Pierre Louÿs	fr	+l	
+60720	La Prisonnière (Sodome et Gomorrhe III)	Marcel Proust	fr		
+15288	Sodome et Gomorrhe - Première partie	Marcel Proust	fr		
+15075	Sodome et Gomorrhe - Deuxième partie	Marcel Proust	fr		
+23161	Sodom and Gomorrah, Texas	R. A. Lafferty		+!ux	
+78038	Sodoma	Lilian Priuli-Bon			13
+58613	The Phœnix of Sodom; or, the Vere Street Coterie	Robert Holloway		h	
+40901	The Gentleman and Lady's Book of Politeness and Propriety of Deportment, Dedicated to the Youth of Both Sexes	Elisabeth Celnart			
+69485	Letters on the equality of the sexes, and the condition of woman	Sarah Grimké		hqr	
+57575	Motherhood and the Relationships of the Sexes	C. Gasquoine Hartley		hq	
+60219	The Sexes in Science and History	Eliza Burt Gamble		hq	
+63081	Love's Coming-of-Age: A series of papers on the relations of the sexes	Edward Carpenter			
+28251	A Preliminary Study of the Emotion of Love between the Sexes	Sanford Bell		p	
+62660	De psychologie der sexen: De sexen in hare verhouding tot de maatschappij	Havelock Ellis	nl	p	
+77781	Blunders in behaviour corrected: A concise code of deportment for both sexes	Observer of men and things			
+44048	Legal Chemistry	Alfred Naquet		s	2
+39372	The Recent Mammals of Tamaulipas, México	Ticul Alvarez		!ns	
+38366	A New Subspecies of Ground Squirrel (Spermophilus spilosoma) from Tamaulipas, Mexico	Ticul Alvarez		!ns	
+38441	A New Species of Wood Rat (Neotoma) from Northeastern Mexico	Ticul Alvarez		!ns	
+27022	A New Subspecies of the Black Myotis (Bat) from Eastern Mexico	E. Raymond Hall and Ticul Alvarez		!ns	
+33509	Taxonomic Status of Some Mice of The Peromyscus boylii Group in Eastern Mexico, With Description of a New…	Ticul Alvarez		!s	
+73140	Some religious and moral teachings of Al-Ghazzali: Being brief extracts from his Ihya-u-Ulum-id-din	Ghazzali		!qr	
+42397	Ιστορία της Αρχαίας Ελληνικής Λογοτεχνίας	Gilbert Murray	el	!h	
+38524	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Β	Spyridon Trikoupes	el	+hz	
+41868	Ιστορία του Ιωάννου Καποδιστρίου Κυβερνήτου της Ελλάδος	Tryphon E. Euangelides	el	+bh	5
+38414	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Α	Spyridon Trikoupes	el	+h	
+39069	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Δ	Spyridon Trikoupes	el	+hz	
+38765	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Γ	Spyridon Trikoupes	el	+hz	
+42511	Οι χαιρετισμοί της Ηλιογέννητης	Kostes Palamas	el	+fov	
+31865	Λόγια της Πλώρης: Θαλασσινά Διηγήματα	Andreas Karkavitsas	el	ay	
+42510	Ιστορία της Αλώσεως του Βυζαντίου υπό των Φράγκων και της αυτόθι εξουσίας αυτών	Epameinondas I. Stamatiades	el	+hz	
+35320	Το μυθιστόρημα του Τριστάνου και της Ιζόλδης	Joseph Bédier	el	fhlv	
+32215	Ιστορία της Ρωμιοσύνης, Πρώτος τόμος	Argyris Eftaliotis	el	h	
+39007	Μυστικό του Γάμου - Φάρσα της Ζωής	Giannes Kampyses	el	dp	
+36586	Παραμύθια της Χαλιμάς Τόμος 1		el	fv	
+35560	Quo Vadis (Πού πηγαίνεις): Μυθιστόρημα της Νερωνικής Εποχής	Henryk Sienkiewicz	el	h	
+32799	Διηγήματα της ξενιτειάς	Christos Christovasilis	el	y	
+31434	Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης	D. K. Vyzantios	el	du	
+33351	Ο Γεροστάθης; ή Αναμνήσεις της παιδικής μου ηλικίας	Leon Melas	el	+	
+59042	The Stock Exchange	Charles Duguid		i	
+42790	Notes and Queries, Number 175, March 5, 1853			h	
+1855	Ban and Arriere Ban: A Rally of Fugitive Rhymes	Andrew Lang		+o	
+38152	The Girl Scouts Rally; or, Rosanna Wins	Katherine Keene Galt		+c	
+30961	The Rushton Boys at Rally Hall; Or, Great Days in School and Out	Spencer Davenport		+ac	
+39792	Das Lied vom blöden Ritter	Heinrich Heine	de	+o	
+66602	At the Queen's Mercy	Mabel Fuller Blodgett		+!a	
+53393	Natuurkunde in de Huiskamer: ongeveer 100 proeven met huishoudelijke voorwerpen.	Tom Tit	nl	cs	8
+70437	The eagle's masque	Tom Tit		cou	
+33444	Sulamith: A Romance of Antiquity	A. I. Kuprin		!hl	3
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+71237	Exiles of the sky	Samuel Spewack		+!	
+66001	Ragatz en Pfeffers		nl	hjt	
+56871	Der Pfefferkuchenbäcker und Lebküchler	F. H. Stegmann	de	k	

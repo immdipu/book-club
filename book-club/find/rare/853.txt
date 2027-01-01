@@ -1,116 +1,116 @@
-26599	A Black Adonis	Linn Boyd Porter		+
-42220	History of Linn County Iowa	Luther Albertus Brewer and Barthinius L. Wick		h
-2443	The Story of the Mormons, from the Date of Their Origin to the Year 1901	William Alexander Linn		h
-20771	Species Plantarum, Sections I-III	Carl von Linné	la	s
-22642	L'Innocente	Gabriele D'Annunzio	it	
-49154	Life of a Scotch Naturalist: Thomas Edward, Associate of the Linnean Society.	Samuel Smiles		bn
-27049	Species Plantarum, Sections IV-V	Carl von Linné	la	s
-46683	Chronique du crime et de l'innocence, tome 1/8	J.-B.-J. Champagnac	fr	hz
-46491	Journal of the Proceedings of the Linnean Society - Vol. 4	Linnean Society of London		ns
-34779	Lachesis Lapponica; Or, A Tour in Lapland, Volume 1	Carl von Linné		nst
-20750	Journal of the Proceedings of the Linnean Society - Vol. 3	Linnean Society of London		ns
-31010	Species Plantarum, Sections XI-XIII	Carl von Linné	la	s
-36059	Lachesis Lapponica; Or, A Tour in Lapland, Volume 2	Carl von Linné		nt
-62147	Au temps de l'innocence	Edith Wharton	fr	!l
-75956	Memoir on the Dodo (Didus ineptus, Linn.)	Richard Owen		hs
-30104	Species Plantarum, Sections VI-X	Carl von Linné	la	s
-47195	A Nest of Linnets	Frank Frankfort Moore		
-54551	Chronique du crime et de l'innocence, tome 5/8	J.-B.-J. Champagnac	fr	eh
-47352	Chronique du crime et de l'innocence, tome 3/8	J.-B.-J. Champagnac	fr	h
-34160	Lives of Eminent Zoologists, from Aristotle to Linnæus	William MacGillivray		bhs
-47164	Chronique du crime et de l'innocence, tome 2/8	J.-B.-J. Champagnac	fr	eh
-55242	The Black Ghost of the Highway	Gertrude Linnell		+a
-38212	The Making of William Edwards; or, The Story of the Bridge of Beauty	G. Linnaeus Banks		h
-52443	Chronique du crime et de l'innocence, tome 4/8	J.-B.-J. Champagnac	fr	hz
-64320	The Manchester Man	G. Linnaeus Banks		h
-57867	Robin Linnet	E. F. Benson		dh
-55265	Chronique du crime et de l'innocence, tome 7/8	J.-B.-J. Champagnac	fr	h
-25964	Batalo pri la Domo Heikkilä	Johannes Linnankoski	eo	!
-12935	The Song of the Blood-Red Flower	Johannes Linnankoski		+
-44137	Turun linnassa: Kertomus Juhana-herttuan ajoilta	Volmar Lindman	fi	h
-45726	Linnamäen taru; Kaksi yötä: Kaksi historiallista kertomusta	Volmar Lindman	fi	h
-12780	Laulu tulipunaisesta kukasta	Johannes Linnankoski	fi	
-65297	L'innesto: Commedia in tre atti	Luigi Pirandello	it	d
-43072	Simson ja Delila: Kolminäytöksinen näytelmä	Johannes Linnankoski	fi	dfrv
-59996	Chronique du crime et de l'innocence, tome 8/8	J.-B.-J. Champagnac	fr	eh
-65448	Chronique du crime et de l'innocence, tome 6/8	J.-B.-J. Champagnac	fr	eh
-11914	Pakolaiset	Johannes Linnankoski	fi	
-44313	Jeftan tytär: Yksinäytöksinen runoelma	Johannes Linnankoski	fi	do
-76258	Hilja, maitotyttö: ynnä muita sirpaleita	Johannes Linnankoski	fi	y
-44389	Ikuinen taistelu	Johannes Linnankoski	fi	dfv
-72423	Kynäilijä: Helppotajuinen opas kirjoitusten sepittämisessä	Johannes Linnankoski	fi	
-68509	Harmaa linna: eli Kertomus Ristilän hovista	Axel Gabriel Ingelius	fi	
-50947	Harmaja linna: Romaani	Juho Koskimaa	fi	l
-12838	Kirot: Yhdeksan-katkelmainen unelma	Johannes Linnankoski	fi	
-72459	Salon lapsia: Yksinäytöksinen laulukuvaelma	Johannes Linnankoski	fi	d
-51159	Turun linna	Adolf Waldemar Jahnsson	fi	h
-61038	Kultainen linna: Satuja Suomen lapsille	Alfred Saukkonen	fi	cfvy
-26188	Taistelu Heikkilän talosta	Johannes Linnankoski	fi	
-56879	Suomalainen linnanneiti josta tuli kuningatar	Kyösti Wilkuna	fi	fhlv
-58438	Kyläkertomuksia I	Roopert Linna	fi	uy
-11940	Seitsemän veljestä: kertomus	Aleksis Kivi	fi	
-55747	Eerik XIV ja Juhana III: I. Veljesviha	Louise Stjernström	fi	hl
-71690	Karamazovin veljekset II: Romaani	Fyodor Dostoyevsky	fi	
-71662	Karamazovin veljekset I: Romaani	Fyodor Dostoyevsky	fi	
-44944	Veljekset	Guy de Maupassant	fi	
-49498	Rameaun veljenpoika: Filosofinen vuorokeskustelu	Denis Diderot	fi	q
-68702	Veljesten kesken: Yksinäytöksinen huvinäytelmä	Paul Heyse	fi	du
-50222	Veljekset: Talvinen tarina	Robert Louis Stevenson	fi	h
-71014	Alexis Kivi och hans roman "Seitsemän veljestä"	Arvid Mörne	sv	b
-60706	Kultahanhi: Grimm-veljesten satuja	Jacob Grimm and Wilhelm Grimm	fi	cfv
-18115	Veljekset	Arvid Järnefelt	fi	
-63381	Saarroksissa Himalajalla: Saksalaisten veljesten seikkailuja	Mayne Reid	fi	!a
-76959	Korsikan veljekset	Alexandre Dumas	fi	
-28238	Veljekset: Uutelo	K. J. Gummerus	fi	h
-61713	Veljeni	Pierre Loti	fi	
-28281	Cecilia Valdés o la Loma del Ángel	Cirilo Villaverde	es	h
-24833	Nova academia de pintura	Cirilo Volkmar Machado	pt	j
-27229	"Brother Bosch", an Airman's Escape from Germany	Gerald Featherstone Knight		bhz
-47348	Boscobel; or, the royal oak: A tale of the year 1651	William Harrison Ainsworth		h
-46960	Beasts & Men	Jean de Boschère		+fv
-76853	Blank en Bruin	Hilbrandt Boschma	nl	cr
-20876	Door Noorwegen	G. Bosch	nl	t
-60224	Boschgeheimen	William J. Long	nl	!n
-46263	Kabouters in het Bosch	Kees Valkenstein	nl	+cfv
-61129	Het Boschvolkje	William J. Long	nl	!n
-32406	The City Curious	Jean de Boschère		!acu
-13999	Auvergne	G. Bosch	nl	t
-19866	Zuid-Tirol	G. Bosch	nl	t
-36339	Boscobel	Thomas Blount		hz
-77127	Bosch en heide	Jac. P. Thijsse	nl	
-76492	L'heréu Noradell: Estudi de família catalana	Carles Bosch de la Trinxeria	ca	
-659	Paul the Peddler; Or, The Fortunes of a Young Street Merchant	Horatio Alger		+c
-55772	The Peddler Spy; or, Dutchmen and Yankees. A Tale of the Capture of Good Hope	W. J. Hamilton		+ah
-33372	The Peddler's Boy; Or, I'll Be Somebody	Francis C. Woodworth		c
-61877	Dangerous Dilemmas: Startling but True	James Anderson Peddie		y
-57735	Kelion Franklin Peddicord of Quirk's Scouts, Morgan's Kentucky Cavalry, C. S. A.	India W. P. Logan		bhz
-61244	Cosas que fueron: Cuadros de costumbres	Pedro Antonio de Alarcón	es	
-54228	El buey suelto... Cuadros edificantes de la vida de un solterón	José María de Pereda	es	
-71131	El Gíbaro: Cuadro de costumbres de la isla de Puerto Rico	Manuel A. Alonso	es	
-67354	La Tosca: Drama trágico en cuatro actos divididos en cinco cuadros	Victorien Sardou	es	d
-76860	Vidas cruzadas: Cinedrama en dos partes, dividida la primera en diez cuadros y la segunda en tres y un…	Jacinto Benavente	es	dl
-77614	La arlesiana: Drama en tres actos y cinco cuadros	Alphonse Daudet	es	
-78597	La Sirena: Drama en quatre actes y un cuadro	Josep Pin i Soler	ca	
-24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s
-61665	A mudança que é possivel na vida	Henry Drummond	pt	r
-53422	Free Trapper's Pass; or, the Gold-seeker's Daughter!	William R. Eyster		ah
-68371	The luckless trapper; or, The haunted hunter	William R. Eyster		a
-65587	Wild Nat, the Trooper; or, The Cedar Swamp Brigade	William R. Eyster		ah
-37028	Piet Uijs, of lijden en strijd der voortrekkers in Natal	C. W. H. Van der Post	nl	ah
-60398	Westover of Wanalah: A story of love and life in Old Virginia	George Cary Eggleston		hl
-72556	Wesblock, the autobiography of an automaton	Harry McDonald Walters		
-48687	L'Illustration, No. 0074, 25 Juillet 1844		fr	h
-49160	Satu-Ruijan maa: Kertomuksia	Arvi Järventaus	fi	fvy
-66067	Salattu maa: Suurmetsästäjä Allan Quatermainin seikkailuja Keski-Afrikassa	H. Rider Haggard	fi	a
-51283	Maa kuuluu kaikille! Matkoiltani Laukon laulumailla	Arvid Järnefelt	fi	h
-50527	Luvattu maa	Paul Bourget	fi	l
-72664	Islanti: tarun ja runon maa	Into Konrad Inha	fi	fhv
-65879	Hilligenlei (Pyhä maa)	Gustav Frenssen	fi	
-71560	Luvattu maa: Romaani	Alvilde Prydz	fi	
-60678	Maa-orja: Kertomus Aleksanteri I:sen hallituskaudelta Wenäjällä	Oskar Höcker	fi	h
-25518	Vandiemenin maa	Theodor Dielitz and Charles Rowcroft	fi	ah
-78649	Valkea maa: uusia runoja	Niilo Mantere	fi	
-59612	Hehkuvan kevään maa	Hilja Haahti	fi	!
-78998	Unelmien maa: Romaani	Bernt Lie	fi	
-61099	Lumottu maa: Kertomus nuorisolle	Ilmari Tulimaa	fi	acx
-74843	Männyn käpyjä: Saloiltamme poimittuja	Jonas Viktor Leiman	fi	
+26599	A Black Adonis	Linn Boyd Porter		+	
+42220	History of Linn County Iowa	Luther Albertus Brewer and Barthinius L. Wick		h	10
+2443	The Story of the Mormons, from the Date of Their Origin to the Year 1901	William Alexander Linn		h	
+20771	Species Plantarum, Sections I-III	Carl von Linné	la	s	
+22642	L'Innocente	Gabriele D'Annunzio	it		
+49154	Life of a Scotch Naturalist: Thomas Edward, Associate of the Linnean Society.	Samuel Smiles		bn	2
+27049	Species Plantarum, Sections IV-V	Carl von Linné	la	s	
+46683	Chronique du crime et de l'innocence, tome 1/8	J.-B.-J. Champagnac	fr	hz	
+46491	Journal of the Proceedings of the Linnean Society - Vol. 4	Linnean Society of London		ns	
+34779	Lachesis Lapponica; Or, A Tour in Lapland, Volume 1	Carl von Linné		nst	4
+20750	Journal of the Proceedings of the Linnean Society - Vol. 3	Linnean Society of London		ns	
+31010	Species Plantarum, Sections XI-XIII	Carl von Linné	la	s	
+36059	Lachesis Lapponica; Or, A Tour in Lapland, Volume 2	Carl von Linné		nt	3
+62147	Au temps de l'innocence	Edith Wharton	fr	!l	
+75956	Memoir on the Dodo (Didus ineptus, Linn.)	Richard Owen		hs	4
+30104	Species Plantarum, Sections VI-X	Carl von Linné	la	s	
+47195	A Nest of Linnets	Frank Frankfort Moore			
+54551	Chronique du crime et de l'innocence, tome 5/8	J.-B.-J. Champagnac	fr	eh	
+47352	Chronique du crime et de l'innocence, tome 3/8	J.-B.-J. Champagnac	fr	h	
+34160	Lives of Eminent Zoologists, from Aristotle to Linnæus	William MacGillivray		bhs	
+47164	Chronique du crime et de l'innocence, tome 2/8	J.-B.-J. Champagnac	fr	eh	
+55242	The Black Ghost of the Highway	Gertrude Linnell		+a	
+38212	The Making of William Edwards; or, The Story of the Bridge of Beauty	G. Linnaeus Banks		h	
+52443	Chronique du crime et de l'innocence, tome 4/8	J.-B.-J. Champagnac	fr	hz	
+64320	The Manchester Man	G. Linnaeus Banks		h	
+57867	Robin Linnet	E. F. Benson		dh	
+55265	Chronique du crime et de l'innocence, tome 7/8	J.-B.-J. Champagnac	fr	h	
+25964	Batalo pri la Domo Heikkilä	Johannes Linnankoski	eo	!	
+12935	The Song of the Blood-Red Flower	Johannes Linnankoski		+	
+44137	Turun linnassa: Kertomus Juhana-herttuan ajoilta	Volmar Lindman	fi	h	
+45726	Linnamäen taru; Kaksi yötä: Kaksi historiallista kertomusta	Volmar Lindman	fi	h	
+12780	Laulu tulipunaisesta kukasta	Johannes Linnankoski	fi		
+65297	L'innesto: Commedia in tre atti	Luigi Pirandello	it	d	
+43072	Simson ja Delila: Kolminäytöksinen näytelmä	Johannes Linnankoski	fi	dfrv	
+59996	Chronique du crime et de l'innocence, tome 8/8	J.-B.-J. Champagnac	fr	eh	
+65448	Chronique du crime et de l'innocence, tome 6/8	J.-B.-J. Champagnac	fr	eh	
+11914	Pakolaiset	Johannes Linnankoski	fi		
+44313	Jeftan tytär: Yksinäytöksinen runoelma	Johannes Linnankoski	fi	do	
+76258	Hilja, maitotyttö: ynnä muita sirpaleita	Johannes Linnankoski	fi	y	
+44389	Ikuinen taistelu	Johannes Linnankoski	fi	dfv	
+72423	Kynäilijä: Helppotajuinen opas kirjoitusten sepittämisessä	Johannes Linnankoski	fi		
+68509	Harmaa linna: eli Kertomus Ristilän hovista	Axel Gabriel Ingelius	fi		
+50947	Harmaja linna: Romaani	Juho Koskimaa	fi	l	
+12838	Kirot: Yhdeksan-katkelmainen unelma	Johannes Linnankoski	fi		
+72459	Salon lapsia: Yksinäytöksinen laulukuvaelma	Johannes Linnankoski	fi	d	
+51159	Turun linna	Adolf Waldemar Jahnsson	fi	h	
+61038	Kultainen linna: Satuja Suomen lapsille	Alfred Saukkonen	fi	cfvy	
+26188	Taistelu Heikkilän talosta	Johannes Linnankoski	fi		
+56879	Suomalainen linnanneiti josta tuli kuningatar	Kyösti Wilkuna	fi	fhlv	
+58438	Kyläkertomuksia I	Roopert Linna	fi	uy	
+11940	Seitsemän veljestä: kertomus	Aleksis Kivi	fi		
+55747	Eerik XIV ja Juhana III: I. Veljesviha	Louise Stjernström	fi	hl	
+71690	Karamazovin veljekset II: Romaani	Fyodor Dostoyevsky	fi		
+71662	Karamazovin veljekset I: Romaani	Fyodor Dostoyevsky	fi		
+44944	Veljekset	Guy de Maupassant	fi		
+49498	Rameaun veljenpoika: Filosofinen vuorokeskustelu	Denis Diderot	fi	q	
+68702	Veljesten kesken: Yksinäytöksinen huvinäytelmä	Paul Heyse	fi	du	
+50222	Veljekset: Talvinen tarina	Robert Louis Stevenson	fi	h	
+71014	Alexis Kivi och hans roman "Seitsemän veljestä"	Arvid Mörne	sv	b	
+60706	Kultahanhi: Grimm-veljesten satuja	Jacob Grimm and Wilhelm Grimm	fi	cfv	
+18115	Veljekset	Arvid Järnefelt	fi		
+63381	Saarroksissa Himalajalla: Saksalaisten veljesten seikkailuja	Mayne Reid	fi	!a	
+76959	Korsikan veljekset	Alexandre Dumas	fi		
+28238	Veljekset: Uutelo	K. J. Gummerus	fi	h	
+61713	Veljeni	Pierre Loti	fi		
+28281	Cecilia Valdés o la Loma del Ángel	Cirilo Villaverde	es	h	
+24833	Nova academia de pintura	Cirilo Volkmar Machado	pt	j	
+27229	"Brother Bosch", an Airman's Escape from Germany	Gerald Featherstone Knight		bhz	
+47348	Boscobel; or, the royal oak: A tale of the year 1651	William Harrison Ainsworth		h	2
+46960	Beasts & Men	Jean de Boschère		+fv	4
+76853	Blank en Bruin	Hilbrandt Boschma	nl	cr	9
+20876	Door Noorwegen	G. Bosch	nl	t	
+60224	Boschgeheimen	William J. Long	nl	!n	
+46263	Kabouters in het Bosch	Kees Valkenstein	nl	+cfv	3
+61129	Het Boschvolkje	William J. Long	nl	!n	
+32406	The City Curious	Jean de Boschère		!acu	7
+13999	Auvergne	G. Bosch	nl	t	
+19866	Zuid-Tirol	G. Bosch	nl	t	
+36339	Boscobel	Thomas Blount		hz	
+77127	Bosch en heide	Jac. P. Thijsse	nl		23
+76492	L'heréu Noradell: Estudi de família catalana	Carles Bosch de la Trinxeria	ca		
+659	Paul the Peddler; Or, The Fortunes of a Young Street Merchant	Horatio Alger		+c	
+55772	The Peddler Spy; or, Dutchmen and Yankees. A Tale of the Capture of Good Hope	W. J. Hamilton		+ah	
+33372	The Peddler's Boy; Or, I'll Be Somebody	Francis C. Woodworth		c	
+61877	Dangerous Dilemmas: Startling but True	James Anderson Peddie		y	
+57735	Kelion Franklin Peddicord of Quirk's Scouts, Morgan's Kentucky Cavalry, C. S. A.	India W. P. Logan		bhz	
+61244	Cosas que fueron: Cuadros de costumbres	Pedro Antonio de Alarcón	es		
+54228	El buey suelto... Cuadros edificantes de la vida de un solterón	José María de Pereda	es		
+71131	El Gíbaro: Cuadro de costumbres de la isla de Puerto Rico	Manuel A. Alonso	es		16
+67354	La Tosca: Drama trágico en cuatro actos divididos en cinco cuadros	Victorien Sardou	es	d	
+76860	Vidas cruzadas: Cinedrama en dos partes, dividida la primera en diez cuadros y la segunda en tres y un…	Jacinto Benavente	es	dl	
+77614	La arlesiana: Drama en tres actos y cinco cuadros	Alphonse Daudet	es		
+78597	La Sirena: Drama en quatre actes y un cuadro	Josep Pin i Soler	ca		
+24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s	8
+61665	A mudança que é possivel na vida	Henry Drummond	pt	r	
+53422	Free Trapper's Pass; or, the Gold-seeker's Daughter!	William R. Eyster		ah	
+68371	The luckless trapper; or, The haunted hunter	William R. Eyster		a	
+65587	Wild Nat, the Trooper; or, The Cedar Swamp Brigade	William R. Eyster		ah	
+37028	Piet Uijs, of lijden en strijd der voortrekkers in Natal	C. W. H. Van der Post	nl	ah	
+60398	Westover of Wanalah: A story of love and life in Old Virginia	George Cary Eggleston		hl	
+72556	Wesblock, the autobiography of an automaton	Harry McDonald Walters			
+48687	L'Illustration, No. 0074, 25 Juillet 1844		fr	h	
+49160	Satu-Ruijan maa: Kertomuksia	Arvi Järventaus	fi	fvy	
+66067	Salattu maa: Suurmetsästäjä Allan Quatermainin seikkailuja Keski-Afrikassa	H. Rider Haggard	fi	a	
+51283	Maa kuuluu kaikille! Matkoiltani Laukon laulumailla	Arvid Järnefelt	fi	h	
+50527	Luvattu maa	Paul Bourget	fi	l	
+72664	Islanti: tarun ja runon maa	Into Konrad Inha	fi	fhv	
+65879	Hilligenlei (Pyhä maa)	Gustav Frenssen	fi		
+71560	Luvattu maa: Romaani	Alvilde Prydz	fi		
+60678	Maa-orja: Kertomus Aleksanteri I:sen hallituskaudelta Wenäjällä	Oskar Höcker	fi	h	
+25518	Vandiemenin maa	Theodor Dielitz and Charles Rowcroft	fi	ah	
+78649	Valkea maa: uusia runoja	Niilo Mantere	fi		
+59612	Hehkuvan kevään maa	Hilja Haahti	fi	!	
+78998	Unelmien maa: Romaani	Bernt Lie	fi		
+61099	Lumottu maa: Kertomus nuorisolle	Ilmari Tulimaa	fi	acx	
+74843	Männyn käpyjä: Saloiltamme poimittuja	Jonas Viktor Leiman	fi		

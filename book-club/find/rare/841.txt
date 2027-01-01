@@ -1,120 +1,120 @@
 lets-read/3f0602c2-4046-4f71-a21c-208d084ac940	Three Dessert Orders	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3f0602c2-4046-4f71-a21c-208d084ac940/Tiga-Pesanan-Pelanggan_eng_PORTRAIT_V12025.12.29T151629+0000.pdf	https://letsread-images.hamropatro.com/2qqoMGFw3OYzYhwdyVidTJpHrSo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/4687dad7-c9b4-45e5-8710-521b3709593b.jpg
-9939	Woman's Institute Library of Cookery. Volume 5: Fruit and Fruit Desserts; Canning and Drying; Jelly Making…	Woman's Institute of Domestic Arts and Sciences		k
-9938	Woman's Institute Library of Cookery. Volume 4: Salads and Sandwiches; Cold and Frozen Desserts; Cakes…	Woman's Institute of Domestic Arts and Sciences		k
-44560	Three Courses and a Dessert	William Clarke		uy
-70445	Host and Guest: a book about dinners, dinner-giving, wines, and desserts	A. V. Kirwan		k
-29730	Desserts and Salads	Gesine Lemcke		k
-13479	Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1.	Alcide Dessalines d' Orbigny	es	hnst
-63670	50 Wonderful Ways to Use Lucerne Sour Cream, From Appetizers to Desserts	American Dairy Association and Lucerne Foods		k
-12533	Sans dessus dessous	Jules Verne	fr	ax
-64685	Secrets of Making Frozen Desserts at Home: 150 Tested Recipes			+k
-50638	Orpheus in de Dessa	Augusta de Wit	nl	
-60394	Choix de cinquante dessins de Michel-Angelo	Michelangelo Buonarroti	fr	j
-38707	Wackenroders "Herzensergießungen eines kunstliebenden Klosterbruders" in ihrem Verhältnis zu Vasari	Ernst Dessauer	de	jq
-75199	Le dessous: roman	Rachilde	fr	+
-74711	Par-dessus le mur	Frédéric Boutet	fr	+l
-64987	Vrouwenleven in de Dessa	Marie Ovink-Soer	nl	
-56952	Poèmes et dessins de la fille née sans mère: 18 dessins, 51 poèmes	Francis Picabia	fr	jo
-77897	Bettina's best desserts	Louise Bennett Weaver and Helen Cowles LeCron		!
-15761	Om utvandringen, dess betydelse och orsaker	Knut Wicksell	sv	hi
+9939	Woman's Institute Library of Cookery. Volume 5: Fruit and Fruit Desserts; Canning and Drying; Jelly Making…	Woman's Institute of Domestic Arts and Sciences		k	3
+9938	Woman's Institute Library of Cookery. Volume 4: Salads and Sandwiches; Cold and Frozen Desserts; Cakes…	Woman's Institute of Domestic Arts and Sciences		k	4
+44560	Three Courses and a Dessert	William Clarke		uy	38
+70445	Host and Guest: a book about dinners, dinner-giving, wines, and desserts	A. V. Kirwan		k	3
+29730	Desserts and Salads	Gesine Lemcke		k	
+13479	Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1.	Alcide Dessalines d' Orbigny	es	hnst	
+63670	50 Wonderful Ways to Use Lucerne Sour Cream, From Appetizers to Desserts	American Dairy Association and Lucerne Foods		k	
+12533	Sans dessus dessous	Jules Verne	fr	ax	
+64685	Secrets of Making Frozen Desserts at Home: 150 Tested Recipes			+k	
+50638	Orpheus in de Dessa	Augusta de Wit	nl		
+60394	Choix de cinquante dessins de Michel-Angelo	Michelangelo Buonarroti	fr	j	9
+38707	Wackenroders "Herzensergießungen eines kunstliebenden Klosterbruders" in ihrem Verhältnis zu Vasari	Ernst Dessauer	de	jq	
+75199	Le dessous: roman	Rachilde	fr	+	
+74711	Par-dessus le mur	Frédéric Boutet	fr	+l	
+64987	Vrouwenleven in de Dessa	Marie Ovink-Soer	nl		
+56952	Poèmes et dessins de la fille née sans mère: 18 dessins, 51 poèmes	Francis Picabia	fr	jo	
+77897	Bettina's best desserts	Louise Bennett Weaver and Helen Cowles LeCron		!	8
+15761	Om utvandringen, dess betydelse och orsaker	Knut Wicksell	sv	hi	
 lets-read/999df917-bb6a-4474-88f3-69f849db0f69	Little Rhino and the Too Tall Bike	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/999df917-bb6a-4474-88f3-69f849db0f69/កូនរមាសចង់ជិះកង់_eng_PORTRAIT_V12024.04.03T103542+0000.pdf	https://letsread-images.hamropatro.com/VX-zZhiRdU99KbkiHyoR88hCq5o=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/35f13409-cc9f-49b2-a127-5535d411dcec.
-39871	Bikey the Skicycle and Other Tales of Jimmieboy	John Kendrick Bangs		+acuy
+39871	Bikey the Skicycle and Other Tales of Jimmieboy	John Kendrick Bangs		+acuy	
 lets-read/db2ed7af-7b24-426b-aa81-baadb352f0ef	Tin Trong, the Little Bus	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/db2ed7af-7b24-426b-aa81-baadb352f0ef/Tin-Trong,-the-Little-Bus_eng_PORTRAIT_V12024.04.02T183341+0000.pdf	https://letsread-images.hamropatro.com/0RyVIIB6ZDCy4sJb0OEAnZ50h4A=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/68c24737-f182-4dd6-a9e2-060a1e4ffaa8.jpg
-22731	Tin-types taken in the streets of New York: a series of stories and sketches portraying many singular phases…	Lemuel Ely Quigg		+y
-30852	The Tin Woodman of Oz	L. Frank Baum		cx
-26840	Tin Foil and Its Combinations for Filling Teeth	Henry Lovejoy Ambler		
-56939	Making Tin Can Toys	Edward Thatcher		
-34467	In Camp With A Tin Soldier	John Kendrick Bangs		acu
-18056	The Tin Soldier	Temple Bailey		+
-6307	The Story of a Bold Tin Soldier	Laura Lee Hope		+ac
-73990	Nigeria and its tin fields	Albert Frederick Calvert		h
-27222	The Tin Box, and What it Contained	Horatio Alger		+
-30864	The Missing Tin Box; Or, The Stolen Railroad Bonds	Edward Stratemeyer		+ae
-78987	A tin cup trophy	W. C. Tuttle		!
-26723	A Little Maid of Ticonderoga	Alice Turner Curtis		+!ach
-50853	Ticonderoga: A Story of Early Frontier Life in the Mohawk Valley	G. P. R. James		h
-42341	Of the Capture of Ticonderoga: His Captivity and Treatment by the British	Ethan Allen		bhz
-50493	The Black Eagle; or, Ticonderoga	G. P. R. James		h
-55561	Fort Ticonderoga: A Short History	Stephen H. P. Pell		hz
-66252	The Black Watch at Ticonderoga and Major Duncan Campbell of Inverawe	Frederick B. Richards		bhz
-9242	Old Ticonderoga, a Picture of the Past	Nathaniel Hawthorne		hz
-33110	Corporal 'Lige's Recruit: A Story of Crown Point and Ticonderoga	James Otis		ah
-35080	A Hero of Ticonderoga	Rowland Evans Robinson		ah
-30952	With Ethan Allen at Ticonderoga	W. Bert Foster		ach
-25708	The Hero of Ticonderoga; or, Ethan Allen and His Green Mountain Boys	John De Morgan		+ah
-24650	The Gentle Art of Making Enemies	James McNeill Whistler		j
-238	Dear Enemy	Jean Webster		+
-24770	A Prisoner of Morro; Or, In the Hands of the Enemy	Upton Sinclair		+!ahz
-44991	Lily Norris' Enemy	Joanna H. Mathews		c
-16613	Bolshevism: The Enemy of Political and Industrial Democracy	John Spargo		!h
-1302	The Enemies of Books	William Blades		h
-40420	La voz de España contra todos sus enemigos	José María Avilés	es	h
-38458	The Enemies of Women (Los enemigos de la mujer)	Vicente Blasco Ibáñez		lz
-78501	My mortal enemy	Willa Cather		
-37139	Los enemigos de la mujer	Vicente Blasco Ibáñez	es	
-18800	Last Enemy	H. Beam Piper		!x
-40954	Potential Enemy	Mack Reynolds		!x
-29137	El enemigo	Jacinto Octavio Picón	es	
-73586	An enemy of peace	Robert Silverberg		+x
-23036	Dave Darrin After the Mine Layers; Or, Hitting the Enemy a Hard Naval Blow	H. Irving Hancock		+ahz
-50941	Motor Matt's Enemies; or, A Struggle for the Right	Stanley R. Matthews		+a
-18264	Within The Enemy's Lines	Oliver Optic		ahz
-18579	Taken by the Enemy	Oliver Optic		ah
-11107	Theobald, the Iron-Hearted; Or, Love to Enemies	César Malan		+h
-31312	Air Service Boys Over the Enemy's Lines; Or, The German Spy's Secret	Charles Amory Beach		ah
-14675	Secret Enemies of True Republicanism	Andrew B. Smolnikar		hqr
-9965	An Enemy to the King	Robert Neilson Stephens		ahl
-61558	Frank Merriwell's Strong Arm; Or, Saving an Enemy	Burt L. Standish		+ac
-61695	Uncle Wiggily and the Pirates; Or, How the Enemy Craft of Pirate Fox was Sunk	Howard Roger Garis		+!ac
-13020	The Boy Allies at Verdun; Or, Saving France from the Enemy	Clair W. Hayes		+ah
-32139	An Appeal to Honour and Justice, Though It Be of His Worst Enemies.	Daniel Defoe		h
-9789	Army Boys in the French Trenches; Or, Hand to Hand Fighting with the Enemy	Homer Randall		+ax
-71599	Kitty's enemy: or, the boy next door.	Eleanora H. Stooke		+c
-65980	The Invisible Enemy	Arnold Castle		xz
-68374	Friends and Enemies	Fritz Leiber		+!x
-71637	The enemy	Richard Wilson		+!xz
-59575	Dearest Enemy	Fox B. Holden		+!xz
-77802	No enemy: A tale of reconstruction	Ford Madox Ford		z
-75364	Enemies: A tale for little lads and lasses	Marian Isabel Hurrell		c
-78203	The horrors of Wittenberg: Official report to the British government	Robert Younger Blanesburgh and Great Britain. Government Committee on Treatment by the Enemy of British Prisoners of War		
-58535	The Gracious Designs of God, Accomplished by the Malice of His Enemies	J. Church		r
-18975	The North Pole: Its Discovery in 1909 under the auspices of the Peary Arctic Club	Robert E. Peary		!aht
-39254	Held by Chinese Brigands	Charles Gilson		a
-39387	Submarine U93	Charles Gilson		ah
-26155	Two Wonderful Detectives; Or, Jack and Gil's Marvelous Skill	Old Sleuth		+e
-39399	Treasure of Kings	Charles Gilson		+a
-43862	In the Morning Glow: Short Stories	Roy Rolfe Gilson		+cy
-40735	Miss Primrose: A Novel	Roy Rolfe Gilson		+
-39185	Across the Cameroons: A Story of War and Adventure	Charles Gilson		+ah
-39255	The Fire-Gods: A Tale of the Congo	Charles Gilson		+a
-78834	Nuoren rouvan kesä	Cécile Gilson	fi	
-72946	Turrets, towers, and temples: The great buildings of the world, as seen and described by famous writers			j
-43108	White Turrets	Mrs. Molesworth		+
-66799	Ditching Procedure, B-29s with Four-Gun Turret	United States. Army Air Forces		hz
-74097	El mètode objectiu	Ramón Turró	ca	pq
-57032	Deutsche Flagge, sei gegrüsst!	Hans Satow	de	h
-66449	Modern dancing and dancers	J. E. Crawford Flitch		hj
-71995	The strange story of the Dunmow flitch	J. W. Robertson Scott		!h
-4482	Lord Ormont and His Aminta — Complete	George Meredith		l
-4480	Lord Ormont and His Aminta — Volume 4	George Meredith		
-4479	Lord Ormont and His Aminta — Volume 3	George Meredith		+
-4478	Lord Ormont and His Aminta — Volume 2	George Meredith		
-4477	Lord Ormont and His Aminta — Volume 1	George Meredith		
-4481	Lord Ormont and His Aminta — Volume 5	George Meredith		+
-22363	The country of the Neutrals: (as far as comprised in the county of Elgin) from Champlain to Talbot	James H. Coyne		h
-50012	A Duel in the Dark: An Original Farce, in One Act	J. Stirling Coyne		+du
-49728	How to Settle Accounts with your Laundress: An Original Farce, in One Act	J. Stirling Coyne		+dlu
-58114	What will they say at Brompton? A Comedetta, in One Act.	J. Stirling Coyne		du
-38553	Emmy Lou's Road to Grace: Being a Little Pilgrim's Progress	George Madden Martin		+c
-67918	Little Pilgrim at Aunt Lou's	Ella Rodman Church		+c
-12496	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 287, December 15, 1827			h
-48081	Ruecas de Marfil (Novelas)	Concha Espina	es	
-45878	The "Ayesha," being the adventures of the landing squad of the "Emden"	Hellmuth von Mücke		!hz
-18043	Göteborgsflickor, och andra historier	Sigge Strömberg	sv	luy
-67697	Tales from a Dugout	Arthur Guy Empey		+!bhz
-43694	Nyomor	Sándor Bródy	hu	
-51013	Le pain dur: Drame en trois actes	Paul Claudel	fr	+d
-51906	Suuri oppi: Johdatus kungfutselaiseen elämänkatsomukseen	Confucius	fi	hqr
-15908	Johdanto Suomen kirjallishistoriaan	Rietrik Polén	fi	h
-75278	Mistä tulen, mihin menen?: Johdantoa salaisiin tieteihin	Carl Du Prel	fi	pqr
-67782	Billy ja etsivä: Seikkailuromaani Meksikon sodista	Edgar Rice Burroughs	fi	a
+22731	Tin-types taken in the streets of New York: a series of stories and sketches portraying many singular phases…	Lemuel Ely Quigg		+y	2
+30852	The Tin Woodman of Oz	L. Frank Baum		cx	4
+26840	Tin Foil and Its Combinations for Filling Teeth	Henry Lovejoy Ambler			
+56939	Making Tin Can Toys	Edward Thatcher			2
+34467	In Camp With A Tin Soldier	John Kendrick Bangs		acu	
+18056	The Tin Soldier	Temple Bailey		+	
+6307	The Story of a Bold Tin Soldier	Laura Lee Hope		+ac	
+73990	Nigeria and its tin fields	Albert Frederick Calvert		h	15
+27222	The Tin Box, and What it Contained	Horatio Alger		+	
+30864	The Missing Tin Box; Or, The Stolen Railroad Bonds	Edward Stratemeyer		+ae	
+78987	A tin cup trophy	W. C. Tuttle		!	
+26723	A Little Maid of Ticonderoga	Alice Turner Curtis		+!ach	
+50853	Ticonderoga: A Story of Early Frontier Life in the Mohawk Valley	G. P. R. James		h	
+42341	Of the Capture of Ticonderoga: His Captivity and Treatment by the British	Ethan Allen		bhz	
+50493	The Black Eagle; or, Ticonderoga	G. P. R. James		h	
+55561	Fort Ticonderoga: A Short History	Stephen H. P. Pell		hz	9
+66252	The Black Watch at Ticonderoga and Major Duncan Campbell of Inverawe	Frederick B. Richards		bhz	3
+9242	Old Ticonderoga, a Picture of the Past	Nathaniel Hawthorne		hz	
+33110	Corporal 'Lige's Recruit: A Story of Crown Point and Ticonderoga	James Otis		ah	3
+35080	A Hero of Ticonderoga	Rowland Evans Robinson		ah	
+30952	With Ethan Allen at Ticonderoga	W. Bert Foster		ach	
+25708	The Hero of Ticonderoga; or, Ethan Allen and His Green Mountain Boys	John De Morgan		+ah	
+24650	The Gentle Art of Making Enemies	James McNeill Whistler		j	
+238	Dear Enemy	Jean Webster		+	
+24770	A Prisoner of Morro; Or, In the Hands of the Enemy	Upton Sinclair		+!ahz	
+44991	Lily Norris' Enemy	Joanna H. Mathews		c	
+16613	Bolshevism: The Enemy of Political and Industrial Democracy	John Spargo		!h	
+1302	The Enemies of Books	William Blades		h	
+40420	La voz de España contra todos sus enemigos	José María Avilés	es	h	
+38458	The Enemies of Women (Los enemigos de la mujer)	Vicente Blasco Ibáñez		lz	
+78501	My mortal enemy	Willa Cather			2
+37139	Los enemigos de la mujer	Vicente Blasco Ibáñez	es		
+18800	Last Enemy	H. Beam Piper		!x	
+40954	Potential Enemy	Mack Reynolds		!x	
+29137	El enemigo	Jacinto Octavio Picón	es		
+73586	An enemy of peace	Robert Silverberg		+x	
+23036	Dave Darrin After the Mine Layers; Or, Hitting the Enemy a Hard Naval Blow	H. Irving Hancock		+ahz	13
+50941	Motor Matt's Enemies; or, A Struggle for the Right	Stanley R. Matthews		+a	
+18264	Within The Enemy's Lines	Oliver Optic		ahz	
+18579	Taken by the Enemy	Oliver Optic		ah	
+11107	Theobald, the Iron-Hearted; Or, Love to Enemies	César Malan		+h	
+31312	Air Service Boys Over the Enemy's Lines; Or, The German Spy's Secret	Charles Amory Beach		ah	
+14675	Secret Enemies of True Republicanism	Andrew B. Smolnikar		hqr	
+9965	An Enemy to the King	Robert Neilson Stephens		ahl	
+61558	Frank Merriwell's Strong Arm; Or, Saving an Enemy	Burt L. Standish		+ac	
+61695	Uncle Wiggily and the Pirates; Or, How the Enemy Craft of Pirate Fox was Sunk	Howard Roger Garis		+!ac	3
+13020	The Boy Allies at Verdun; Or, Saving France from the Enemy	Clair W. Hayes		+ah	
+32139	An Appeal to Honour and Justice, Though It Be of His Worst Enemies.	Daniel Defoe		h	
+9789	Army Boys in the French Trenches; Or, Hand to Hand Fighting with the Enemy	Homer Randall		+ax	
+71599	Kitty's enemy: or, the boy next door.	Eleanora H. Stooke		+c	
+65980	The Invisible Enemy	Arnold Castle		xz	
+68374	Friends and Enemies	Fritz Leiber		+!x	
+71637	The enemy	Richard Wilson		+!xz	
+59575	Dearest Enemy	Fox B. Holden		+!xz	
+77802	No enemy: A tale of reconstruction	Ford Madox Ford		z	
+75364	Enemies: A tale for little lads and lasses	Marian Isabel Hurrell		c	
+78203	The horrors of Wittenberg: Official report to the British government	Robert Younger Blanesburgh and Great Britain. Government Committee on Treatment by the Enemy of British Prisoners of War			
+58535	The Gracious Designs of God, Accomplished by the Malice of His Enemies	J. Church		r	
+18975	The North Pole: Its Discovery in 1909 under the auspices of the Peary Arctic Club	Robert E. Peary		!aht	42
+39254	Held by Chinese Brigands	Charles Gilson		a	
+39387	Submarine U93	Charles Gilson		ah	
+26155	Two Wonderful Detectives; Or, Jack and Gil's Marvelous Skill	Old Sleuth		+e	
+39399	Treasure of Kings	Charles Gilson		+a	
+43862	In the Morning Glow: Short Stories	Roy Rolfe Gilson		+cy	2
+40735	Miss Primrose: A Novel	Roy Rolfe Gilson		+	
+39185	Across the Cameroons: A Story of War and Adventure	Charles Gilson		+ah	
+39255	The Fire-Gods: A Tale of the Congo	Charles Gilson		+a	
+78834	Nuoren rouvan kesä	Cécile Gilson	fi		
+72946	Turrets, towers, and temples: The great buildings of the world, as seen and described by famous writers			j	11
+43108	White Turrets	Mrs. Molesworth		+	
+66799	Ditching Procedure, B-29s with Four-Gun Turret	United States. Army Air Forces		hz	
+74097	El mètode objectiu	Ramón Turró	ca	pq	
+57032	Deutsche Flagge, sei gegrüsst!	Hans Satow	de	h	12
+66449	Modern dancing and dancers	J. E. Crawford Flitch		hj	8
+71995	The strange story of the Dunmow flitch	J. W. Robertson Scott		!h	4
+4482	Lord Ormont and His Aminta — Complete	George Meredith		l	
+4480	Lord Ormont and His Aminta — Volume 4	George Meredith			
+4479	Lord Ormont and His Aminta — Volume 3	George Meredith		+	
+4478	Lord Ormont and His Aminta — Volume 2	George Meredith			
+4477	Lord Ormont and His Aminta — Volume 1	George Meredith			
+4481	Lord Ormont and His Aminta — Volume 5	George Meredith		+	
+22363	The country of the Neutrals: (as far as comprised in the county of Elgin) from Champlain to Talbot	James H. Coyne		h	
+50012	A Duel in the Dark: An Original Farce, in One Act	J. Stirling Coyne		+du	
+49728	How to Settle Accounts with your Laundress: An Original Farce, in One Act	J. Stirling Coyne		+dlu	
+58114	What will they say at Brompton? A Comedetta, in One Act.	J. Stirling Coyne		du	
+38553	Emmy Lou's Road to Grace: Being a Little Pilgrim's Progress	George Madden Martin		+c	
+67918	Little Pilgrim at Aunt Lou's	Ella Rodman Church		+c	
+12496	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 287, December 15, 1827			h	
+48081	Ruecas de Marfil (Novelas)	Concha Espina	es		
+45878	The "Ayesha," being the adventures of the landing squad of the "Emden"	Hellmuth von Mücke		!hz	
+18043	Göteborgsflickor, och andra historier	Sigge Strömberg	sv	luy	
+67697	Tales from a Dugout	Arthur Guy Empey		+!bhz	
+43694	Nyomor	Sándor Bródy	hu		
+51013	Le pain dur: Drame en trois actes	Paul Claudel	fr	+d	
+51906	Suuri oppi: Johdatus kungfutselaiseen elämänkatsomukseen	Confucius	fi	hqr	
+15908	Johdanto Suomen kirjallishistoriaan	Rietrik Polén	fi	h	
+75278	Mistä tulen, mihin menen?: Johdantoa salaisiin tieteihin	Carl Du Prel	fi	pqr	
+67782	Billy ja etsivä: Seikkailuromaani Meksikon sodista	Edgar Rice Burroughs	fi	a	

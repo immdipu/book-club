@@ -1,134 +1,134 @@
 lets-read/3a00c602-ed5d-4aee-bd16-4447b59e2d69	When a Hungry Lion Meets a Puppy	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3a00c602-ed5d-4aee-bd16-4447b59e2d69/តោចង់ស៊ីកូនឆ្កែ_eng_PORTRAIT_V12024.04.03T111746+0000.pdf	https://letsread-images.hamropatro.com/ppyQ2Jo2odvdqx0Vpxcvr93MxVo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6d32556b-b3fb-4eda-965c-66b8423193b4.png
 lets-read/8f691f01-2af0-4fcb-8fa0-450c069f9f81	Samir is Hungry	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/8f691f01-2af0-4fcb-8fa0-450c069f9f81/आज-के-खाने__PORTRAIT_V12025.04.11T175416+0000.pdf	https://letsread-images.hamropatro.com/o2nQvJYfv4RYgvc542CQTgWRy6I=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/112ff005-df42-4b0e-96ac-07cf675d8363.jpg
-8387	Hunger	Knut Hamsun		+
-9604	Hung Lou Meng, or, the Dream of the Red Chamber, a Chinese Novel, Book II	Xueqin Cao		
-2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+y
-30655	Ein Hungerkünstler	Franz Kafka	de	y
-60408	Elizabeth, Empress of Austria and Queen of Hungary	Carl Küchler		bh
-48699	The Hungry Heart: A Novel	David Graham Phillips		+
-42970	The Gates of India: Being an Historical Narrative	Thomas Hungerford Holdich		ht
-40242	The Modern Railroad	Edward Hungerford		h
-73932	Bodily changes in pain, hunger, fear, and rage: an account of recent researches into the function of emotional…	Walter B. Cannon		ps
-50038	The story of Hungary	Ármin Vámbéry		h
-54602	Ancient and Modern Furniture and Woodwork	John Hungerford Pollen		hj
-40087	With the Doughboy in France: A Few Chapters of an American Effort	Edward Hungerford		hz
-39540	The Revolutionary Movement of 1848-9 in Italy, Austria-Hungary, and Germany	C. Edmund Maurice		hz
-43371	Our Little Hungarian Cousin	Mary F. Nixon-Roulet		+c
-40884	The Personality of American Cities	Edward Hungerford		ht
-40125	The Railroad Problem	Edward Hungerford		hi
-2943	The Great Hunger	Johan Bojer		+!a
-54441	The British Navy in Battle	Arthur Joseph Hungerford Pollen		hz
-38921	The Romance of a Great Store	Edward Hungerford		bhi
-5659	Stories by Foreign Authors: Polish, Greek, Belgian, Hungarian			y
-12548	The Secret Memoirs of the Courts of Europe: William II, Germany; Francis Joseph, Austria-Hungary, Volume I…	Fontenoy		bh
-24419	Germany, Bohemia, and Hungary, Visited in 1837. Vol. II	G. R. Gleig		ht
-39021	The Story of the Rome, Watertown, and Ogdensburg Railroad	Edward Hungerford		h
-39838	Our Railroads To-Morrow	Edward Hungerford		h
-34674	The Baron's Sons: A Romance of the Hungarian Revolution of 1848	Mór Jókai		+h
-70152	The Hungry Tiger of Oz	Ruth Plumly Thompson		+!cux
-69481	Austria-Hungary	G. E. Mitton		h
-76725	Hungarian grammar	Charles Arthur Ginever and Ilona De Györy Ginever		
-34819	The Village Notary: A Romance of Hungarian Life	József Eötvös		+h
-52456	Harps Hung up in Babylon	Arthur Colton		+o
-32204	Hungarian Sketches in Peace and War	Mór Jókai		h
-58751	The Friendly Five: A Story	Mary C. Hungerford		c
-60728	Hunger	Knut Hamsun	de	+
-57476	Philip: The Story of a Boy Violinist	Virginia C. Young and Mary C. Hungerford		cj
-75227	Hungarian literature: An historical & critical survey	Emil Reich		h
-18519	Manifesto da Serenissima Sra. Rainha de Hungria, e Bohemia, Arquiduqueza de Austria, &c. mandado publicar e…	Johann Daniel von Menzel	pt	hz
-67722	Condensed History of the Mexican War and Its Glorious Results	Daniel E. Hungerford and others		hz
-27620	Mrs. Hungerford	Helen C. Black		b
-78133	A steam voyage down the Danube, vol. 1 of 2: With sketches of Hungary, Wallachia, Servia, and Turkey, &c.	Michael J. Quin		
-78308	A steam voyage down the Danube, vol. 2 of 2: With sketches of Hungary, Wallachia, Servia, and Turkey, &c.	Michael J. Quin		
-78696	Hungary and Democracy	Cecil J. C. Street		!
+8387	Hunger	Knut Hamsun		+	
+9604	Hung Lou Meng, or, the Dream of the Red Chamber, a Chinese Novel, Book II	Xueqin Cao			
+2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+y	
+30655	Ein Hungerkünstler	Franz Kafka	de	y	
+60408	Elizabeth, Empress of Austria and Queen of Hungary	Carl Küchler		bh	
+48699	The Hungry Heart: A Novel	David Graham Phillips		+	
+42970	The Gates of India: Being an Historical Narrative	Thomas Hungerford Holdich		ht	5
+40242	The Modern Railroad	Edward Hungerford		h	7
+73932	Bodily changes in pain, hunger, fear, and rage: an account of recent researches into the function of emotional…	Walter B. Cannon		ps	6
+50038	The story of Hungary	Ármin Vámbéry		h	3
+54602	Ancient and Modern Furniture and Woodwork	John Hungerford Pollen		hj	15
+40087	With the Doughboy in France: A Few Chapters of an American Effort	Edward Hungerford		hz	3
+39540	The Revolutionary Movement of 1848-9 in Italy, Austria-Hungary, and Germany	C. Edmund Maurice		hz	
+43371	Our Little Hungarian Cousin	Mary F. Nixon-Roulet		+c	
+40884	The Personality of American Cities	Edward Hungerford		ht	
+40125	The Railroad Problem	Edward Hungerford		hi	
+2943	The Great Hunger	Johan Bojer		+!a	
+54441	The British Navy in Battle	Arthur Joseph Hungerford Pollen		hz	3
+38921	The Romance of a Great Store	Edward Hungerford		bhi	
+5659	Stories by Foreign Authors: Polish, Greek, Belgian, Hungarian			y	
+12548	The Secret Memoirs of the Courts of Europe: William II, Germany; Francis Joseph, Austria-Hungary, Volume I…	Fontenoy		bh	
+24419	Germany, Bohemia, and Hungary, Visited in 1837. Vol. II	G. R. Gleig		ht	
+39021	The Story of the Rome, Watertown, and Ogdensburg Railroad	Edward Hungerford		h	
+39838	Our Railroads To-Morrow	Edward Hungerford		h	
+34674	The Baron's Sons: A Romance of the Hungarian Revolution of 1848	Mór Jókai		+h	
+70152	The Hungry Tiger of Oz	Ruth Plumly Thompson		+!cux	5
+69481	Austria-Hungary	G. E. Mitton		h	10
+76725	Hungarian grammar	Charles Arthur Ginever and Ilona De Györy Ginever			
+34819	The Village Notary: A Romance of Hungarian Life	József Eötvös		+h	
+52456	Harps Hung up in Babylon	Arthur Colton		+o	
+32204	Hungarian Sketches in Peace and War	Mór Jókai		h	
+58751	The Friendly Five: A Story	Mary C. Hungerford		c	
+60728	Hunger	Knut Hamsun	de	+	
+57476	Philip: The Story of a Boy Violinist	Virginia C. Young and Mary C. Hungerford		cj	
+75227	Hungarian literature: An historical & critical survey	Emil Reich		h	
+18519	Manifesto da Serenissima Sra. Rainha de Hungria, e Bohemia, Arquiduqueza de Austria, &c. mandado publicar e…	Johann Daniel von Menzel	pt	hz	
+67722	Condensed History of the Mexican War and Its Glorious Results	Daniel E. Hungerford and others		hz	
+27620	Mrs. Hungerford	Helen C. Black		b	
+78133	A steam voyage down the Danube, vol. 1 of 2: With sketches of Hungary, Wallachia, Servia, and Turkey, &c.	Michael J. Quin			3
+78308	A steam voyage down the Danube, vol. 2 of 2: With sketches of Hungary, Wallachia, Servia, and Turkey, &c.	Michael J. Quin			
+78696	Hungary and Democracy	Cecil J. C. Street		!	
 lets-read/4ce4076e-6f3a-4528-88d8-dad94c5f2738	When Mama is Away	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4ce4076e-6f3a-4528-88d8-dad94c5f2738/When-Mama-is-Away_eng_PORTRAIT_V12024.04.03T094105+0000.pdf	https://letsread-images.hamropatro.com/4BSpU8IjbFrtrWsbNYUw4CA7oPw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6275b3c4-502f-4808-b360-3f8ba5b86955.png
 lets-read/cca9db74-1d0b-44b9-9094-1506e7d848b3	Tip ran away from home	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/cca9db74-1d0b-44b9-9094-1506e7d848b3/Tít-bỏ-nhà_eng_PORTRAIT_V12024.04.03T160731+0000.pdf	https://letsread-images.hamropatro.com/tyQ4tCKDHl1a_F66O6OfsbV5kak=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/01e6b55d-cec7-49e5-967b-18bce6dc2659.png
 lets-read/287b5078-a1ba-4b85-ac4a-af8d5cd8bf88	Run Away to the Stars	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/287b5078-a1ba-4b85-ac4a-af8d5cd8bf88/Run-Away-to-the-Stars_eng_PORTRAIT_V12024.04.03T163510+0000.pdf	https://letsread-images.hamropatro.com/kJya0ZBSiRaHQfvcagTBRmJOZcQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6530dea3-d60d-444c-a5bc-68bd5ee2ada1.jpg
-6093	Far Away and Long Ago: A History of My Early Life	W. H. Hudson		b
-69467	A laugh a day keeps the doctor away	Irvin S. Cobb		+uy
-48402	Motor Matt's Peril; or, Cast Away in the Bahamas	Stanley R. Matthews		+a
-50479	Far-away Stories	William John Locke		+y
-21085	The Wreck of the Nancy Bell; Or, Cast Away on Kerguelen Land	John C. Hutcheson		a
-23853	Ran Away to Sea	Mayne Reid		a
-23986	Cast Away in the Cold	I. I. Hayes		ac
-21715	Away in the Wilderness	R. M. Ballantyne		a
-11098	Happy and Gay Marching Away			+co
-75474	Three little Trippertrots: How they ran away and how they got back again	Howard Roger Garis		+!ac
-6627	Barriers Burned Away	Edward Payson Roe		
-67199	Return to Gone-Away	Elizabeth Enright		+!ac
-56199	Away to school: 'Ólta'góó	Cecil S. King		c
-17773	Slavery's Passed Away and Other Songs			+ho
-35570	The casting away of Mrs. Lecks and Mrs. Aleshine	Frank R. Stockton		au
-6468	On a Torn-Away World; Or, the Captives of the Great Earthquake	Roy Rockwood		+ax
-62000	Radio Boys in the Secret Service; Or, Cast Away on an Iceberg	J. W. Duffield		+ac
-71401	Ran away from the Dutch: Or, Borneo from South to North	M. T. H. Perelaer		ah
-65896	So Many Worlds Away...	Dwight V. Swain		+!x
-73490	The blowing away of Mr. Bushy Tail	Edith B. Davidson		+ac
-58998	The Church, the Falling Away, and the Restoration	J. W. Shepherd		hr
-59019	The Road Away from Revolution	Woodrow Wilson		hq
-20932	Advice to a Young Man upon First Going to Oxford	Edward Berens		hr
-21027	The Trial of Charles Random de Berenger, Sir Thomas Cochrane, commonly called Lord Cochrane, the Hon. Andrew…			h
-22125	The Venetian Painters of the Renaissance	Bernard Berenson		!hj
-27188	The Wonder	J. D. Beresford		
-17408	The Florentine Painters of the Renaissance	Bernard Berenson		!hj
-68395	Handbuch der Geschichte der Buchdruckerkunst. Erster Teil	Carl Berendt Lorck	de	h
-54346	Queens of the Renaissance	M. Beresford Ryley		h
-63218	Lord William Beresford, V.C., Some Memories of a Famous Sportsman, Soldier and Wit	Stuart Menzies		bh
-17480	The Digger Movement in the Days of the Commonwealth	Lewis Henry Berens		h
-71743	Wanderings in London, Piccadilly, Mayfair, and Pall Mall	E. Beresford Chancellor		ht
-15351	H. G. Wells	J. D. Beresford		b
-53611	Goslings	J. D. Beresford		
-15116	The Jervaise Comedy	J. D. Beresford		
-53028	The Hampdenshire Wonder	J. D. Beresford		x
-75632	Unterricht in der Beredsamkeit	Quintilian	de	
-30542	Berenice	E. Phillips Oppenheim		+
-60888	Handbuch der Geschichte der Buchdruckerkunst. Zweiter Teil	Carl Berendt Lorck	de	h
-22479	The Psychical Researcher's Tale - The Sceptical Poltergeist	J. D. Beresford		x
-61246	The Prisoners of Hartling	J. D. Beresford		+
-24278	The Green Beret	Tom Purdom		+xy
-16814	Le culte du moi 3: Le jardin de Bérénice	Maurice Barrès	fr	
-35397	Christmas Stories	Edward Berens		y
-34213	Kort og sandfærdig Beretning om den vidtudraabte Besættelse udi Thisted	Árni Magnússon	da	h
-59534	Berels Berta: Eine Bauerngeschichte aus dem Luxemburgischen	Jean-Pierre Zanen	de	+
-59549	Signs & Wonders	J. D. Beresford		x
-64565	A happy New Year, and other verses	Charles Edward de la Poer Beresford		+o
-66931	Uit de schooljaren van Hans Doncker	Fred. Berens	nl	c
-34899	Berend Veltink	Harm Boom	nl	+
-19954	L'amie rustique et autres vers divers	François Bérenger de La Tour d'Albenas	fr	+o
-34272	Beretning om Folke-Høiskolen i Rødding	Christian Flor	da	h
-34647	Letters of a Javanese Princess	Raden Adjeng Kartini		b
-35220	Door duisternis tot licht: Gedachten over en voor het Javaansche volk	Raden Adjeng Kartini	nl	bh
-3672	The 2000 CIA World Factbook	United States. Central Intelligence Agency		
-25439	Looking Backward: 2000-1887	Edward Bellamy		x
-29135	With the Night Mail: A Story of 2000 A.D.	Rudyard Kipling		x
-44307	A. D. 2000	Alvarado M. Fuller		x
-49207	Anno Domini 2000; or, Woman's Destiny	Julius Vogel		x
-17912	Kommunistinen yhteiskunta vuonna 2000	Richard Michaelis	fi	
-16694	Vuonna 2000: Katsaus vuoteen 1887	Edward Bellamy	fi	x
-54160	The Lushei Kuki Clans	John Shakespear		h
-46155	The Fantastic Clan: The Cactus Family	J. J. Thornber and Frances Bonker		!ns
-67609	Clan Traditions and Popular Tales of the Western Highlands and Islands			fhv
-21319	Three Boys; Or, The Chiefs of the Clan Mackhai	George Manville Fenn		+a
-4789	Black Caesar's Clan : A Florida Mystery Story	Albert Payson Terhune		+ael
-37340	The Clan Fraser in Canada: Souvenir of the First Annual Gathering	Alexander Fraser		h
-11048	La Presse Clandestine dans la Belgique Occupée	Jean Massart	fr	bh
-55706	My Lady Clancarty: being the true story of the Earl of Clancarty and Lady Elizabeth Spencer	Mary Imlay Taylor		hl
-24102	Owen Clancy's Happy Trail; Or, The Motor Wizard in California	Burt L. Standish		+au
-55463	Owen Clancy's Run of Luck; or, The Motor Wizard in the Garage	Burt L. Standish		+a
-2686	The Book of Snobs	William Makepeace Thackeray		u
-60089	Der Snob	Carl Sternheim	de	du
-52848	Space Nomads: Meteorites in Sky, Field, and Laboratory	Lincoln LaPaz and Jean LaPaz		!s
-983	Tour through the Eastern Counties of England, 1722	Daniel Defoe		ht
-5708	Stray Pearls: Memoirs of Margaret De Ribaumont, Viscountess of Bellaise	Charlotte M. Yonge		h
-14119	The White Riband; Or, A Young Female's Folly	F. Tennyson Jesse		!
-39511	The Psychological Origin and the Nature of Religion	James H. Leuba		pr
-34310	Paashi Leubelfing	Conrad Ferdinand Meyer	fi	h
-53802	Drowsy	John Ames Mitchell		+l
-66768	A Town Is Drowning	Frederik Pohl and C. M. Kornbluth		+!x
-16121	Brothers of Pity and Other Tales of Beasts and Men	Juliana Horatia Ewing		cy
-29476	Lettres de Mmes. de Villars, de Coulanges et de La Fayette, de Ninon de L'Enclos et de Mademoiselle Aïssé	Marie Gigault de Bellefonds Villars and others	fr	
-51052	Gereformeerde dogmatiek. Eerste deel. Inleiding. Principia.	Herman Bavinck	nl	r
-17996	Επτά επί Θήβας	Aeschylus	el	+dfv
-75537	Wurra-Wurra: A legend of Saint Patrick at Tara	Curtis Dunham		fhrv
-15754	Ihmekös tuo	Matti Kurikka	fi	du
-78383	Empfindungen aus meinem Leben	Amand Berghofer	de	
+6093	Far Away and Long Ago: A History of My Early Life	W. H. Hudson		b	
+69467	A laugh a day keeps the doctor away	Irvin S. Cobb		+uy	
+48402	Motor Matt's Peril; or, Cast Away in the Bahamas	Stanley R. Matthews		+a	
+50479	Far-away Stories	William John Locke		+y	
+21085	The Wreck of the Nancy Bell; Or, Cast Away on Kerguelen Land	John C. Hutcheson		a	
+23853	Ran Away to Sea	Mayne Reid		a	
+23986	Cast Away in the Cold	I. I. Hayes		ac	4
+21715	Away in the Wilderness	R. M. Ballantyne		a	
+11098	Happy and Gay Marching Away			+co	
+75474	Three little Trippertrots: How they ran away and how they got back again	Howard Roger Garis		+!ac	
+6627	Barriers Burned Away	Edward Payson Roe			
+67199	Return to Gone-Away	Elizabeth Enright		+!ac	
+56199	Away to school: 'Ólta'góó	Cecil S. King		c	
+17773	Slavery's Passed Away and Other Songs			+ho	
+35570	The casting away of Mrs. Lecks and Mrs. Aleshine	Frank R. Stockton		au	9
+6468	On a Torn-Away World; Or, the Captives of the Great Earthquake	Roy Rockwood		+ax	
+62000	Radio Boys in the Secret Service; Or, Cast Away on an Iceberg	J. W. Duffield		+ac	
+71401	Ran away from the Dutch: Or, Borneo from South to North	M. T. H. Perelaer		ah	
+65896	So Many Worlds Away...	Dwight V. Swain		+!x	
+73490	The blowing away of Mr. Bushy Tail	Edith B. Davidson		+ac	4
+58998	The Church, the Falling Away, and the Restoration	J. W. Shepherd		hr	
+59019	The Road Away from Revolution	Woodrow Wilson		hq	
+20932	Advice to a Young Man upon First Going to Oxford	Edward Berens		hr	
+21027	The Trial of Charles Random de Berenger, Sir Thomas Cochrane, commonly called Lord Cochrane, the Hon. Andrew…			h	
+22125	The Venetian Painters of the Renaissance	Bernard Berenson		!hj	
+27188	The Wonder	J. D. Beresford			
+17408	The Florentine Painters of the Renaissance	Bernard Berenson		!hj	
+68395	Handbuch der Geschichte der Buchdruckerkunst. Erster Teil	Carl Berendt Lorck	de	h	
+54346	Queens of the Renaissance	M. Beresford Ryley		h	2
+63218	Lord William Beresford, V.C., Some Memories of a Famous Sportsman, Soldier and Wit	Stuart Menzies		bh	10
+17480	The Digger Movement in the Days of the Commonwealth	Lewis Henry Berens		h	
+71743	Wanderings in London, Piccadilly, Mayfair, and Pall Mall	E. Beresford Chancellor		ht	11
+15351	H. G. Wells	J. D. Beresford		b	
+53611	Goslings	J. D. Beresford			
+15116	The Jervaise Comedy	J. D. Beresford			
+53028	The Hampdenshire Wonder	J. D. Beresford		x	
+75632	Unterricht in der Beredsamkeit	Quintilian	de		
+30542	Berenice	E. Phillips Oppenheim		+	3
+60888	Handbuch der Geschichte der Buchdruckerkunst. Zweiter Teil	Carl Berendt Lorck	de	h	3
+22479	The Psychical Researcher's Tale - The Sceptical Poltergeist	J. D. Beresford		x	
+61246	The Prisoners of Hartling	J. D. Beresford		+	
+24278	The Green Beret	Tom Purdom		+xy	
+16814	Le culte du moi 3: Le jardin de Bérénice	Maurice Barrès	fr		
+35397	Christmas Stories	Edward Berens		y	
+34213	Kort og sandfærdig Beretning om den vidtudraabte Besættelse udi Thisted	Árni Magnússon	da	h	
+59534	Berels Berta: Eine Bauerngeschichte aus dem Luxemburgischen	Jean-Pierre Zanen	de	+	
+59549	Signs & Wonders	J. D. Beresford		x	
+64565	A happy New Year, and other verses	Charles Edward de la Poer Beresford		+o	
+66931	Uit de schooljaren van Hans Doncker	Fred. Berens	nl	c	2
+34899	Berend Veltink	Harm Boom	nl	+	
+19954	L'amie rustique et autres vers divers	François Bérenger de La Tour d'Albenas	fr	+o	
+34272	Beretning om Folke-Høiskolen i Rødding	Christian Flor	da	h	
+34647	Letters of a Javanese Princess	Raden Adjeng Kartini		b	
+35220	Door duisternis tot licht: Gedachten over en voor het Javaansche volk	Raden Adjeng Kartini	nl	bh	2
+3672	The 2000 CIA World Factbook	United States. Central Intelligence Agency			
+25439	Looking Backward: 2000-1887	Edward Bellamy		x	
+29135	With the Night Mail: A Story of 2000 A.D.	Rudyard Kipling		x	
+44307	A. D. 2000	Alvarado M. Fuller		x	
+49207	Anno Domini 2000; or, Woman's Destiny	Julius Vogel		x	
+17912	Kommunistinen yhteiskunta vuonna 2000	Richard Michaelis	fi		
+16694	Vuonna 2000: Katsaus vuoteen 1887	Edward Bellamy	fi	x	
+54160	The Lushei Kuki Clans	John Shakespear		h	2
+46155	The Fantastic Clan: The Cactus Family	J. J. Thornber and Frances Bonker		!ns	3
+67609	Clan Traditions and Popular Tales of the Western Highlands and Islands			fhv	
+21319	Three Boys; Or, The Chiefs of the Clan Mackhai	George Manville Fenn		+a	
+4789	Black Caesar's Clan : A Florida Mystery Story	Albert Payson Terhune		+ael	
+37340	The Clan Fraser in Canada: Souvenir of the First Annual Gathering	Alexander Fraser		h	2
+11048	La Presse Clandestine dans la Belgique Occupée	Jean Massart	fr	bh	3
+55706	My Lady Clancarty: being the true story of the Earl of Clancarty and Lady Elizabeth Spencer	Mary Imlay Taylor		hl	
+24102	Owen Clancy's Happy Trail; Or, The Motor Wizard in California	Burt L. Standish		+au	
+55463	Owen Clancy's Run of Luck; or, The Motor Wizard in the Garage	Burt L. Standish		+a	
+2686	The Book of Snobs	William Makepeace Thackeray		u	
+60089	Der Snob	Carl Sternheim	de	du	
+52848	Space Nomads: Meteorites in Sky, Field, and Laboratory	Lincoln LaPaz and Jean LaPaz		!s	10
+983	Tour through the Eastern Counties of England, 1722	Daniel Defoe		ht	
+5708	Stray Pearls: Memoirs of Margaret De Ribaumont, Viscountess of Bellaise	Charlotte M. Yonge		h	
+14119	The White Riband; Or, A Young Female's Folly	F. Tennyson Jesse		!	
+39511	The Psychological Origin and the Nature of Religion	James H. Leuba		pr	
+34310	Paashi Leubelfing	Conrad Ferdinand Meyer	fi	h	
+53802	Drowsy	John Ames Mitchell		+l	3
+66768	A Town Is Drowning	Frederik Pohl and C. M. Kornbluth		+!x	
+16121	Brothers of Pity and Other Tales of Beasts and Men	Juliana Horatia Ewing		cy	4
+29476	Lettres de Mmes. de Villars, de Coulanges et de La Fayette, de Ninon de L'Enclos et de Mademoiselle Aïssé	Marie Gigault de Bellefonds Villars and others	fr		
+51052	Gereformeerde dogmatiek. Eerste deel. Inleiding. Principia.	Herman Bavinck	nl	r	
+17996	Επτά επί Θήβας	Aeschylus	el	+dfv	
+75537	Wurra-Wurra: A legend of Saint Patrick at Tara	Curtis Dunham		fhrv	3
+15754	Ihmekös tuo	Matti Kurikka	fi	du	
+78383	Empfindungen aus meinem Leben	Amand Berghofer	de		

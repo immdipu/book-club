@@ -13,592 +13,592 @@ lets-read/225460bc-50c0-4238-9e70-6d4426967449	The Adventures of Mboza and her R
 lets-read/6955dfb9-6bff-4653-94a1-bdc8f9615dd3	The Adventures of a Frog that was once a Prince	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6955dfb9-6bff-4653-94a1-bdc8f9615dd3/The-Adventures-of-a-Frog-that-was-once-a-Prince_eng_PORTRAIT_V12024.04.02T192410+0000.pdf	https://letsread-images.hamropatro.com/T_H8OoRiC63gDmuYhkDC0raqtuA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/3f34d45d-38ad-4b05-a6df-081c3d387365.jpg
 lets-read/09b11f63-b787-4e7a-9596-6486db71e9ae	Masky's Night of Adventure	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/09b11f63-b787-4e7a-9596-6486db71e9ae/Maskys-Night-of-Adventure_eng_PORTRAIT_V12024.04.03T203620+0000.pdf	https://letsread-images.hamropatro.com/iuC49gtO6j2gjmoakq2hDSIb8Z0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/dd59bc90-9f64-4d5d-9e30-9f731d805f1a.jpg
 lets-read/58ffcaaf-e51d-4778-b541-eb6188186f2b	New Friends, New Adventures	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/58ffcaaf-e51d-4778-b541-eb6188186f2b/کتابیں-باتیں-کرتی-ہیں_eng_PORTRAIT_V12026.06.24T161542+0000.pdf	https://letsread-images.hamropatro.com/U_FAiA0nqagQSenL5PjkFO9VgJM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/0fe1d33f-ab0d-44d5-b2e1-2d9b232fe276.jpg
-54149	A History of Advertising from the Earliest Times.	Henry Sampson		hi
-1376	The Little White Bird; Or, Adventures in Kensington Gardens	J. M. Barrie		
-32325	The Adventures of Huckleberry Finn (Tom Sawyer's Comrade)	Mark Twain		+a
-4084	The Adventures of Peregrine Pickle	T. Smollett		u
-21760	The Wonder Island Boys: Adventures on Strange Islands	Roger T. Finlay		+ac
-3154	The Surprising Adventures of Baron Munchausen	Rudolf Erich Raspe		au
-5157	How I found Livingstone: Travels, adventures, and discoveres in Central Africa, including an account of four…	Henry M. Stanley		bht
-39341	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 1	Frederick Whymper		ahz
-7193	The Adventures of Tom Sawyer, Part 1.	Mark Twain		a
-27021	An Explorer's Adventures in Tibet	Arnold Henry Savage Landor		aht
-58566	Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger	Ingersoll Lockwood		ax
-27917	The Strange Adventures of Mr. Middleton	Wardon Allan Curtis		au
-520	The Life and Adventures of Santa Claus	L. Frank Baum		acfv
-4045	Omoo: Adventures in the South Seas	Herman Melville		a
-22407	The adventures of Piang, the Moro jungle boy: a book for young and old	Florence Partello Stuart		!ac
-21416	Randy of the River; Or, The Adventures of a Young Deckhand	Horatio Alger		+ac
-27300	The Young Adventurer; or, Tom's Trip Across the Plains	Horatio Alger		+ac
-20833	Exciting Adventures of Mister Robert Robin	Reuben Bertram Oldfield		+ac
-11866	The Life and Most Surprising Adventures of Robinson Crusoe, of York, Mariner (1801)	Daniel Defoe		a
-21626	Adrift in the Wilds; Or, The Adventures of Two Shipwrecked Boys	Edward Sylvester Ellis		ah
-1860	Westward Ho! Or, The Voyages and Adventures of Sir Amyas Leigh, Knight, of Burrough, in the County of Devon…	Charles Kingsley		ah
-23523	Adventures in Toyland; What the Marionette Told Molly	Edith King Hall		+cx
-15384	The Real Adventure	Henry Kitchell Webster		l
-3810	The Man-Eaters of Tsavo, and Other East African Adventures	J. H. Patterson		ah
-66991	Memories and Adventures	Arthur Conan Doyle		ab
-22816	The Adventures of Buster Bear	Thornton W. Burgess		+!cu
-50054	The Female Quixote; or, The Adventures of Arabella, v. 1-2	Charlotte Lennox		u
-26667	The Strange Adventures of Captain Dangerous, Vol. 1	George Augustus Sala		ah
-22744	The Adventurous Seven: Their Hazardous Undertaking	Bessie Marchant		ac
-707	Raffles: Further Adventures of the Amateur Cracksman	E. W. Hornung		ey
-16867	The Adventures of Odysseus and The Tales of Troy	Padraic Colum		+!afv
-21634	The Life and Adventures of Nat Love	Nat Love		abh
-37599	The Legend of the Glorious Adventures of Tyl Ulenspiegel in the land of Flanders and elsewhere	Charles de Coster		+fhv
-28291	Our Home in the Silver West: A Story of Struggle and Adventure	Gordon Stables		ah
-1825	The Adventures of Reddy Fox	Thornton W. Burgess		+!ac
-45033	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 4	Frederick Whymper		aht
-21546	Nero, the Circus Lion: His Many Adventures	Richard Barnum		+ac
-12623	The Life and Adventures of Robinson Crusoe (1808)	Daniel Defoe		a
-25849	The Launch Boys' Adventures in Northern Waters	Edward Sylvester Ellis		ae
-561	The Further Adventures of Robinson Crusoe	Daniel Defoe		a
-38961	Narrative of the surveying voyages of His Majesty's ships Adventure and Beagle, between the years 1826 and…	Philip Parker King		ht
-4017	The Hollow Needle; Further adventures of Arsène Lupin	Maurice Leblanc		+e
-25569	An African Adventure	Isaac Frederick Marcosson		!ht
-21513	The Life and Adventures of Peter Wilkins, Volume 1 (of 2)	Robert Paltock		ax
-43596	The Adventures of Sammy Jay	Thornton W. Burgess		+!ac
-322	St. Ives: Being the Adventures of a French Prisoner in England	Robert Louis Stevenson		ahl
-2346	The Adventure of the Bruce-Partington Plans	Arthur Conan Doyle		+e
-39342	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 2	Frederick Whymper		ahz
-77095	The history and adventures of the renowned Don Quixote	Miguel de Cervantes Saavedra		au
-45812	Insect Adventures	Jean-Henri Fabre and Louise Hasbrouck Zimm		cn
-64809	An Adventure	C. A. E. Moberly and Eleanor F. Jourdain		ab
-27666	Seek and Find; or, The Adventures of a Smart Boy	Oliver Optic		+ac
-21015	The Adventures of Jimmy Skunk	Thornton W. Burgess		+!cu
-46866	The Adventures of Peter Cottontail	Thornton W. Burgess		+!ac
-43549	Trans-Himalaya: Discoveries and Adventurers in Tibet. Vol. 2 (of 2)	Sven Anders Hedin		rt
-26154	The Joyous Adventures of Aristide Pujol	William John Locke		au
-2347	The Adventure of the Dying Detective	Arthur Conan Doyle		+ey
-43241	The Adventures of François	S. Weir Mitchell		+ah
-33858	The Adventurous Simplicissimus	Hans Jakob Christoph von Grimmelshausen		h
-39343	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 3	Frederick Whymper		ahz
-43497	Trans-Himalaya: Discoveries and Adventurers in Tibet. Vol. 1 (of 2)	Sven Anders Hedin		aht
-21675	The Olden Time Series, Vol. 4: Quaint and Curious Advertisements	Henry M. Brooks		hu
-41935	The Adventures of Ulysses the Wanderer	Guy Thorne and Homer		+afv
-44362	The Adventures of Harry Rochester: A Tale of the Days of Marlborough and Eugene	Herbert Strang		ah
-490	Life and Adventures of Calamity Jane	Calamity Jane		abh
-11239	The Life and Adventures of Robinson Crusoe of York, Mariner, Volume 1	Daniel Defoe		a
-6422	The Life, Adventures & Piracies of the Famous Captain Singleton	Daniel Defoe		a
-46952	The Adventures of Old Man Coyote	Thornton W. Burgess		+!ac
-41282	The Strange Adventures of Andrew Battell, of Leigh, in Angola and the Adjoining Regions	Andrew Battell		ht
-1372	The Adventures of Captain Bonneville, U. S. A., in the Rocky Mountains and the Far West	Washington Irving and Benjamin Louis Eulalie de Bonneville		aht
-794	The Wouldbegoods: Being the Further Adventures of the Treasure Seekers	E. Nesbit		+ac
-1644	The Adventures of Gerard	Arthur Conan Doyle		+auyz
-5110	The Adventures of Jerry Muskrat	Thornton W. Burgess		+!ac
-52396	The Mary Frances knitting and crocheting book: or, Adventures among the knitting people	Jane Eayre Fryer		+c
-7194	The Adventures of Tom Sawyer, Part 2.	Mark Twain		+acu
-3777	Tom Swift and His Electric Rifle; Or, Daring Adventures in Elephant Land	Victor Appleton		+ac
-29413	The Voyages and Adventures of Captain Hatteras	Jules Verne		a
-2344	The Adventure of the Cardboard Box	Arthur Conan Doyle		e
-11368	Stories of Inventors: The Adventures of Inventors and Engineers	Russell Doubleday		bh
-21599	Tum Tum, the Jolly Elephant: His Many Adventures	Richard Barnum		+ac
-44274	My Adventures with Your Money	George Graham Rice		bi
-1752	El Dorado: An Adventure of the Scarlet Pimpernel	Emmuska Orczy Orczy		ah
-7464	The Adventures of Sally	P. G. Wodehouse		+!u
-10605	Adventures in Contentment	David Grayson		nq
-43816	Incredible Adventures	Algernon Blackwood		xy
-12630	The Adventures of Old Mr. Toad	Thornton W. Burgess		+!ac
-52472	Captain Cuellar's Adventures in Connaught & Ulster A.D. 1588.	Hugh Allingham and Francisco de Cuellar		hz
-36461	The Female Soldier; Or, The Surprising Life and Adventures of Hannah Snell			abh
-20921	Adventures in the Arts	Marsden Hartley		j
-42279	The Great Company: being a history of the honourable company of merchants-adventurers trading into Hudson's…	Beckles Willson		h
-37952	The Adventures of Chatterer the Red Squirrel	Thornton W. Burgess		+!ac
-2349	The Adventure of the Devil's Foot	Arthur Conan Doyle		ey
-7104	Adventures of Huckleberry Finn, Chapters 21 to 25	Mark Twain		+u
-44369	Pals: Young Australians in Sport and Adventure	Joseph Bowes		+ac
-10592	Adventures in Friendship	David Grayson		q
-24683	Nan Sherwood at Palm Beach; or, Strange adventures among the orange groves	Annie Roe Carr		+ac
-44776	Adventures of the Ojibbeway and Ioway Indians in England, France, and Belgium; Vol. 1 (of 2)	George Catlin		aht
-5844	The Adventures of Johnny Chuck	Thornton W. Burgess		+!ac
-40364	The Blue Raider: A Tale of Adventure in the Southern Seas	Herbert Strang		+a
-6758	The Adventures of Sir Launcelot Greaves	T. Smollett		a
-61545	The Totall Discourse of the Rare Adventures & Painefull Peregrinations of Long Nineteene Yeares Travayles	William Lithgow		aht
-43314	Adventures on the Roof of the World	Aubrey Le Blond		at
-28981	Adventures in the Rifle Brigade, in the Peninsula, France, and the Netherlands	J. Kincaid		bhz
-46329	The Swamp Doctor's Adventures in The South-West	John S. Robb		au
-33823	The Gay Adventure: A Romance	Richard Bird		+!lu
-21331	The Adventures of Hajji Baba of Ispahan	James Justinian Morier		a
-14375	The Adventures of Grandfather Frog	Thornton W. Burgess		+!acu
-6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz
-15227	The Adventures of Prince Lazybones, and Other Stories	Helen Ashe Hays		cxy
-16259	The Surprising Adventures of the Magical Monarch of Mo and His People	L. Frank Baum		cux
-2345	The Adventure of the Red Circle	Arthur Conan Doyle		+e
-4644	The Adventures of Mr. Verdant Green	Cuthbert Bede		hu
-5846	The Adventures of Poor Mrs. Quack	Thornton W. Burgess		+!ac
-54125	Beyond the Old Frontier: Adventures of Indian-Fighters, Hunters, and Fur-Traders	George Bird Grinnell		ah
-12986	The Card, a Story of Adventure in the Five Towns	Arnold Bennett		a
-46950	The Adventures of Bob White	Thornton W. Burgess		+!cn
-4452	The Adventures of Harry Richmond — Complete	George Meredith		+
-39800	The Adventures of Dick Trevanion: A Story of Eighteen Hundred and Four	Herbert Strang		+ah
-2343	The Adventure of Wisteria Lodge	Arthur Conan Doyle		+e
-27431	The Adventures of Daniel Boone: the Kentucky rifleman	Francis L. Hawks		abh
-405	Adventures and Letters of Richard Harding Davis	Richard Harding Davis		b
-20509	Daring and Suffering: A History of the Great Railroad Adventure	William Pittenger		ahz
-40168	The Old Adam: A Story of Adventure	Arnold Bennett		a
-56322	The Mary Frances Story Book; or, Adventures Among the Story People	Jane Eayre Fryer		+acfy
-38066	The Adventures of a Grain of Dust	Hallam Hawksworth		n
-46641	Tent Work in Palestine: A Record of Discovery and Adventure	C. R. Conder		ht
-18304	American Adventures: A Second Trip 'Abroad at home'	Julian Street		t
-42953	The Motor Scout: A Story of Adventure in South America	Herbert Strang		+a
-38389	Stanley's Adventures in the Wilds of Africa	Joel Tyler Headley and Willis Fletcher Johnson		abht
-39304	The Memoirs of Jacques Casanova de Seingalt, Vol. IV (of VI), "Adventures In The South"	Giacomo Casanova		ab
-57917	The Boy's Hakluyt: English Voyages of Adventure and Discovery	Edwin M. Bacon and Richard Hakluyt		ach
-2479	The Friendly Road: New Adventures in Contentment	David Grayson		t
-4020	Arcadian Adventures with the Idle Rich	Stephen Leacock		u
-18765	Famous Adventures and Prison Escapes of the Civil War	Basil Wilson Duke and others		bhz
-19092	The Adventures of Paddy Beaver	Thornton W. Burgess		+!cn
-7106	Adventures of Huckleberry Finn, Chapters 31 to 35	Mark Twain		+a
-10075	A Narrative of the Life and Adventures of Venture, a Native of Africa, but Resident above Sixty Years in the…	Venture Smith		bh
-15398	Narrative of the Life and Adventures of Henry Bibb, an American Slave, Written by Himself	Henry Bibb		bh
-7434	The Adventures of Joel Pepper	Margaret Sidney		+ac
-21254	In Africa: Hunting Adventures in the Big Game Country	John T. McCutcheon		at
-23998	The World's Greatest Books — Volume 19 — Travel and Adventure			at
-45022	Bernard Brooks' Adventures: The Experience of a Plucky Boy	Horatio Alger		+ac
-53098	The Mary Frances Garden Book; or, Adventures Among the Garden People	Jane Eayre Fryer		+cn
-11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afv
-74281	Seven years in South Africa, volume 1 (of 2): travels, researches, and hunting adventures, between the diamond…	Emil Holub		ant
-50273	The Adventures of M. D'Haricot	J. Storer Clouston		+au
-73564	The buccaneers and marooners of America: Being an account of the famous adventures and daring deeds of certain…	A. O. Exquemelin and Daniel Defoe		ahz
-51919	Rancho Del Muerto, and Other Stories of Adventure	Charles King		ael
-41366	The Flying Boat: A Story of Adventure and Misadventure	Herbert Strang		a
-46951	The Adventures of Bobby Coon	Thornton W. Burgess		+!ac
-44693	The Adventure Girls at K Bar O	Clair Blank		+!ac
-55867	The Life and Adventures of Rear-Admiral John Paul Jones, Commonly Called Paul Jones	John S. C. Abbott		bhz
-16274	The Life and Adventures of Kit Carson, the Nestor of the Rocky Mountains, from Facts Narrated by Himself	De Witt C. Peters		abh
-45075	Life and adventures of "Billy" Dixon of Adobe Walls, Texas panhandle: A narrative in which is described many…	Billy Dixon		abh
-20131	The Mask: A Story of Love and Adventure	Arthur Hornblow		+al
-50181	Adventures of a Soldier, Written by Himself	Edward Costello		bhz
-7102	Adventures of Huckleberry Finn, Chapters 11 to 15	Mark Twain		+a
-41446	The Heart of Pinocchio: New Adventures of the Celebrated Little Puppet	Collodi Nipote		+ac
-41708	Jack the Hunchback: A Story of Adventure on the Coast of Maine	James Otis		ac
-38215	The Mary Frances cook book: or, Adventures among the kitchen people	Jane Eayre Fryer		+ck
-50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy
-7101	Adventures of Huckleberry Finn, Chapters 06 to 10	Mark Twain		+a
-30347	Adventures in the Philippine Islands	Paul P. de La Gironière		abht
-73858	The twelve adventurers, and other stories	Charlotte Brontë		afvx
-26668	The Strange Adventures of Captain Dangerous, Vol. 2	George Augustus Sala		a
-11263	The Adventures of a Special Correspondent Among the Various Races and Countries of Central Asia	Jules Verne		a
-2098	A Thief in the Night: A Book of Raffles' Adventures	E. W. Hornung		ae
-14732	The Adventures of Unc' Billy Possum	Thornton W. Burgess		+!acu
-22778	The Remarkable Adventures of an Old Woman and Her Pig			cou
-38447	Adventures in Swaziland: The Story of a South African Boer	Owen Rowe O'Neil		ah
-7107	Adventures of Huckleberry Finn, Chapters 36 to the Last	Mark Twain		+a
-7195	The Adventures of Tom Sawyer, Part 3.	Mark Twain		+ac
-15281	Uncle Wiggily's Adventures	Howard Roger Garis		+!ac
-4355	David Crockett: His Life and Adventures	John S. C. Abbott		abh
-16770	The Adventure of Two Dutch Dolls and a 'Golliwogg'	Bertha Upton		+acux
-7768	The Adventures of Ulysses	Charles Lamb		acfv
-43465	The Kangaroo Hunters; Or, Adventures in the Bush	Anne Bowman		a
-50394	"Boy" the Wandering Dog: Adventures of a Fox-Terrier	Marshall Saunders		+ac
-15521	The Adventures of Prickly Porky	Thornton W. Burgess		+!acu
-73414	The adventuress: A Craig Kennedy detective story	Arthur B. Reeve		+e
-21268	The Search for the Silver City: A Tale of Adventure in Yucatan	James Otis		a
-33214	The White Queen of Okoyong: A True Story of Adventure, Heroism and Faith	W. P. Livingstone		+abhr
-312	Young Adventure: A Book of Poems	Stephen Vincent Benét		+o
-39850	Cattle-Ranch to College: The True Tales of a Boy's Adventures in the Far West	Russell Doubleday		abh
-41176	The Great Airship: A Tale of Adventure.	F. S. Brereton		+!a
-54593	Adventures of an Aide-de-Camp; or, A Campaign in Calabria, Volume 1 (of 3)	James Grant		ahl
-16868	Adventures of a Despatch Rider	William Henry Lowe Watson		+bhz
-35117	Lord Tony's Wife: An Adventure of the Scarlet Pimpernel	Emmuska Orczy Orczy		ah
-51308	My Strange Rescue, and Other Stories of Sport and Adventure in Canada	J. Macdonald Oxley		acy
-55199	The True Travels, Adventures, and Observations of Captain John Smith into Europe, Asia, Africa, and America	John Smith		abht
-45720	Jack, the Young Ranchman: A Boy's Adventures in the Rockies	George Bird Grinnell		+ac
-40163	Árminius Vambéry, his life and adventures	Ármin Vámbéry		abt
-42357	The Adventure of Princess Sylvia	A. M. Williamson		al
-39490	A Lad of Grit: A Story of Adventure on Land and Sea in Restoration Times	Percy F. Westerman		!ah
-28165	The Adventures of a Squirrel, Supposed to be Related by Himself			+ac
-31395	Railway Adventures and Anecdotes: Extending over More Than Fifty Years			h
-73272	Books and bidders: The adventures of a bibliophile	A. S. W. Rosenbach		b
-1218	The Adventures of Jimmie Dale	Frank L. Packard		+e
-4230	Tom Swift and His Motor-Cycle; Or, Fun and Adventures on the Road	Victor Appleton		+ac
-39340	The Surprising Adventures of Sir Toady Lion with Those of General Napoleon Smith	S. R. Crockett		aclu
-4990	The Adventures of a Boy Reporter	Harry Steele Morrison		ac
-21320	Mass' George: A Boy's Adventures in the Old Savannah	George Manville Fenn		+ach
-51967	The Life and Adventures of Peter Wilkins, Complete (Volumes 1 and 2)	Robert Paltock		ax
-53081	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 3/3	Mateo Alemán		al
-38010	The Adventures of John Jewitt	John Rodgers Jewitt		abh
-50879	A Baptist Abroad: Travels and Adventures of Europe and all Bible Lands	Walter Andrew Whittle		rt
-3785	In the Reign of Terror: The Adventures of a Westminster Boy	G. A. Henty		ah
-34462	Adventures and Enthusiasms	E. V. Lucas		u
-35749	The Adventures of Fleet Foot and Her Fawns	Allen Chaffee		+!cn
-1994	Adventures Among Books	Andrew Lang		
-47582	The adventures of Captain Mago; or, a Phoenician expedition, B.C. 1000	David-Léon Cahun		ah
-48291	Strange Stories of the Great Valley: The Adventures of a Boy Pioneer	Abbie Johnston Grosvenor		+ah
-7198	The Adventures of Tom Sawyer, Part 6.	Mark Twain		+a
-7200	The Adventures of Tom Sawyer, Part 8.	Mark Twain		+a
-15715	My adventures as a spy	Robert Stephenson Smyth Baden-Powell Baden-Powell of Gilwell		bhz
-26596	Anna the Adventuress	E. Phillips Oppenheim		+
-42758	True Tales of Mountain Adventures: For Non-Climbers Young and Old	Aubrey Le Blond		ay
-21699	The Rover of the Andes: A Tale of Adventure on South America	R. M. Ballantyne		a
-45688	The adventures of Kimble Bent: A story of wild life in the New Zealand bush	James Cowan		abhz
-50701	On the Plantation: A Story of a Georgia Boy's Adventures during the War	Joel Chandler Harris		+ahz
-52616	Adventures of a Telegraph Boy; or, "Number 91"	Horatio Alger		+ac
-39615	The Life and Adventures of Bruce, the African Traveller	Francis Bond Head		abht
-30619	Epistle Sermons, Vol. 3: Trinity Sunday to Advent	Martin Luther		r
-12068	Camp-Fire and Cotton-Field: Southern Adventure in Time of War.	Thomas Wallace Knox		h
-71042	Poster advertising: Being a talk on the subject of posting as an advertising medium, with helpful hints and…	George Henry Edward Hawkins		+i
-45370	The Adventurous Life of a Versatile Artist: Houdini			bhj
-44671	Jack in the Rockies: A Boy's Adventures with a Pack Train	George Bird Grinnell		ac
-25301	The Adventures of Danny Meadow Mouse	Thornton W. Burgess		+!ac
-13760	John Rutherford, the White Chief: A Story of Adventure in New Zealand	George L. Craik		ah
-55035	The Marvellous Adventures and Rare Conceits of Master Tyll Owlglass			fuvy
-21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac
-909	The Adventures of Col. Daniel Boon	John Filson		abh
-46475	The Green Hand: Adventures of a Naval Lieutenant	George Cupples		ahu
-7196	The Adventures of Tom Sawyer, Part 4.	Mark Twain		a
-30494	The Adventures of A Brownie	Dinah Maria Mulock Craik		cux
-45660	Life and adventures of Frank and Jesse James, the noted western outlaws	J. A. Dacus		bhz
-21404	From Powder Monkey to Admiral: A Story of Naval Adventure	William Henry Giles Kingston		ah
-32101	The Crimson Gardenia and Other Tales of Adventure	Rex Beach		+aly
-19079	The Adventures of Lightfoot the Deer	Thornton W. Burgess		+!cn
-44077	Adventures in Alaska	Samuel Hall Young		abhrt
-54595	Adventures of an Aide-de-Camp; or, A Campaign in Calabria, Volume 3 (of 3)	James Grant		ah
-7197	The Adventures of Tom Sawyer, Part 5.	Mark Twain		+a
-11016	The Port of Adventure	C. N. Williamson and A. M. Williamson		+l
-46015	The Gypsy's Parson: his experiences and adventures	George Hall		b
-52806	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 1/3	Mateo Alemán		
-20910	South American Fights and Fighters, and Other Tales of Adventure	Cyrus Townsend Brady		ah
-29562	The clock that had no hands, and nineteen other essays about advertising	Herbert Kaufman		i
-44404	Adrift in the Unknown; or, Queer Adventures in a Queer Realm	William Wallace Cook		ax
-7105	Adventures of Huckleberry Finn, Chapters 26 to 30	Mark Twain		+a
-24621	The American family Robinson: or, The adventures of a family lost in the great desert of the West.	D. W. Belisle		ah
-18968	Adventure of a Kite	Harriet Myrtle		+ac
-34808	The Swiss Family Robinson; or, Adventures on a Desert Island	Johann David Wyss		a
-44375	The Bee Hunters: A Tale of Adventure	Gustave Aimard		a
-42252	Adventures While Preaching the Gospel of Beauty	Vachel Lindsay		+ot
-13894	The Great Adventure: A Play of Fancy in Four Acts	Arnold Bennett		+d
-7070	The Treasure of the Incas: A Story of Adventure in Peru	G. A. Henty		+a
-40493	The King of Diamonds: A Tale of Mystery and Adventure	Louis Tracy		+ae
-56690	Adventures of the Teenie Weenies	William Donahey		+!acy
-21455	Dick Cheveley: His Adventures and Misadventures	William Henry Giles Kingston		a
-38296	Wild Adventures round the Pole	Gordon Stables		a
-42874	In the grip of the Mullah: A tale of adventure in Somaliland	F. S. Brereton		!ah
-43284	Wilderness, A Journal of Quiet Adventure in Alaska	Rockwell Kent		+!bnt
-12518	The Adventures of a Forty-niner	Daniel Knower		abh
-21888	Canoe Boys and Campfires; Or, Adventures on Winding Waters	William Murray Graydon		+ac
-25665	Popular Adventure Tales	Mayne Reid		ac
-48142	The Adventures of Two Alabama Boys	H. J. Crumpton and Washington Bryan Crumpton		abh
-52229	Adventures of Sonny Bear	Frances Margaret Fox		+!ac
-1163	Adventure	Jack London		+a
-20618	The Boy Land Boomer; Or, Dick Arbuckle's Adventures in Oklahoma	Edward Stratemeyer		+ac
-43077	A Clerk of Oxford, and His Adventures in the Barons' War	Evelyn Everett-Green		h
-2392	Further Adventures of Lad	Albert Payson Terhune		+afy
-30970	Miss Cayley's Adventures	Grant Allen		+au
-17452	Adventures in Criticism	Arthur Quiller-Couch		
-24400	The Adventures of the Chevalier De La Salle and His Companions, in Their Explorations of the Prairies…	John S. C. Abbott		ah
-49935	Bull-dog Drummond: The Adventures of a Demobilised Officer Who Found Peace Dull	H. C. McNeile		+ae
-6016	Roast Beef, Medium: The Business Adventures of Emma McChesney	Edna Ferber		+!u
-44153	The Adventures of a Suburbanite	Ellis Parker Butler		u
-44777	Adventures of the Ojibbeway and Ioway Indians in England, France, and Belgium; Vol. 2 (of 2)	George Catlin		ht
-21059	The Adventures of Dick Maitland: A Tale of Unknown Africa	Harry Collingwood		a
-43702	The Adventures of a Modest Man	Robert W. Chambers		+lu
-52612	Travels and adventures in South and Central America. First series	Ramón Páez		at
-7103	Adventures of Huckleberry Finn, Chapters 16 to 20	Mark Twain		+a
-15583	Adventures of Buffalo Bill from boyhood to manhood	Prentiss Ingraham		acfv
-74550	Great short stories, Volume 3 (of 3): Romance & Adventure			l
-49911	My adventures during the late war: A narrative of shipwreck, captivity, escapes from French prisons, and sea…	Donat Henchy O'Brien		abhz
-61557	The Red Reign: The True Story of an Adventurous Year in Russia	Kellogg Durland		h
-15597	Stories of American Life and Adventure	Edward Eggleston		+chy
-40003	Australian Heroes and Adventurers	William T. Pyke		ah
-9896	My Days of Adventure	Ernest Alfred Vizetelly		bhz
-43716	The adventurers	Gustave Aimard		a
-30039	Adventurers of the Far North: A Chronicle of the Frozen Seas	Stephen Leacock		aht
-75246	It pays to advertise: A farcical fact in three acts	Roi Cooper Megrue and Walter Hackett		+du
-13133	Ten Reasons Proposed to His Adversaries for Disputation in the Name	Edmund Campion		hr
-40875	Adventurings in the Psychical	H. Addington Bruce		!p
-70188	Advertising by motion pictures	Ernest A. Dench		i
-30377	The Adventurers of England on Hudson Bay	Agnes C. Laut		ah
-29908	The Adventurer	C. M. Kornbluth		!x
-29278	The Innocent Adventuress	Mary Hastings Bradley		+!al
-33643	In the Day of Adversity	John Bloundelle-Burton		h
-41837	The secret mark: an adventure story for girls	Roy J. Snell		+!ae
-21987	The Village Pulpit, Volume II. Trinity to Advent	S. Baring-Gould		r
-39313	Rome and Turkey in Connexion with the Second Advent	Edward Hoare		hr
-6901	The Happy Adventurers	Lydia Miller Middleton		+acx
-69271	The adventurous lady	J. C. Snaith		al
-65149	The House of Adventure	Warwick Deeping		+h
-61394	Life Incidents, in Connection with the Great Advent Movement, as Illustrated by the Three Angels of Revelation…	James White		bhr
-65844	The Flag of the Adventurer	Sydney C. Grier		a
-62777	Kings in Adversity	Edward S. Van Zile		h
-59463	His Great Adventure	Robert Herrick		+a
-74988	The tunnel thru the air: or, Looking back from 1940	William D. Gann		lrx
-51461	A Pail of Air	Fritz Leiber		+!xy
-780	The War in the Air	H. G. Wells		xz
-27277	Little Brothers of the Air	Olive Thorne Miller		n
-28226	The War in the Air; Vol. 1	Walter Alexander Raleigh		hz
-25997	Air Service Boys Flying for Victory; Or, Bombing the Last German Stronghold	Charles Amory Beach		ahz
-29734	Experiments and Observations on Different Kinds of Air	Joseph Priestley		hs
-12641	The Queen of the Air: Being a Study of the Greek Myths of Cloud and Storm	John Ruskin		fqv
-25206	Rollo's Philosophy. [Air]	Jacob Abbott		+acs
-73448	20 hrs., 40 min.: our flight in the Friendship : the American girl, first across the Atlantic by air, tells…	Amelia Earhart		abht
-6981	The Open Air	Richard Jefferies		n
-1284	Tom Swift and His Air Scout; Or, Uncle Sam's Mastery of the Sky	Victor Appleton		+ax
-73177	Cool air	H. P. Lovecraft		wxy
-42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ah
-71757	Waves and ripples in water, air, and æther: Being a course of Christmas lectures delivered at the Royal…	J. A. Fleming		s
-52394	The Banner Boy Scouts in the Air	George A. Warren		+ac
-55268	How it flies: or, The conquest of the air : the story of man's endeavors to fly and of the inventions by which…	Richard Ferris		s
-45576	The Motor Boys Over the Rockies; Or, A Mystery of the Air	Clarence Young		+ace
-12461	Castles in the Air	Emmuska Orczy Orczy		u
-46117	The Dreadnought of the Air	Percy F. Westerman		!az
-15285	The Hosts of the Air	Joseph A. Altsheler		+ah
-28448	The campfire girls of Roselawn: or, A strange message from the air	Margaret Penrose		+ace
-1363	Tom Swift Among the Fire Fighters; Or, Battling with Flames from the Air	Victor Appleton		+acx
-46127	The Motor Boys Over the Ocean; Or, A Marvelous Rescue in Mid-Air	Clarence Young		+ac
-53168	In the Royal Naval Air Service	Harold Rosher		+bhz
-48422	Air Men o' War	Boyd Cable		hxyz
-47901	Motor Matt's Air Ship; or, The Rival Inventors	Stanley R. Matthews		+a
-36252	Sounding the Ocean of Air	Abbott Lawrence Rotch		s
-952	Tom Swift and His Air Glider; Or, Seeking the Platinum Treasure	Victor Appleton		+acx
-12826	The Air Trust	George Allan England		+x
-6458	Air Service Boys in the Big Battle; Or, Silencing the Big Guns	Charles Amory Beach		achz
-45749	A Change of Air	Anthony Hope		+
-861	The Dominion of the Air: The Story of Aerial Navigation	John M. Bacon		h
-18117	Georges Guynemer: Knight of the Air	Henry Bordeaux		!bhz
-45727	The Boy Aviators with the Air Raiders: A Story of the Great World War	John Henry Goldfrap		ach
-50635	Dave Dawson with the Eighth Air Force	Robert Sidney Bowen		+!ah
-25674	USAF Fact Sheet 95-03	United States. Air Force		hz
-777	The mastery of the air	William J. Claxton		hz
-75114	The new air world: The science of meteorology simplified	Willis L. Moore		s
-66809	Survival at Altitude for Heavy and Very Heavy Bomber Crews	United States. Army Air Forces. Air Force		hz
-62068	The Face of the Earth as Seen from the Air	Willis T. Lee		s
-70689	Slipstream: the autobiography of an air craftsman	Eugene E. Wilson		!bhz
-51581	The Way of the Air: A Description of Modern Aviation	Edgar Charles Middleton		ahz
-33834	Air Service Boys Over the Rhine; Or, Fighting Above the Clouds	Charles Amory Beach		+ahz
-45308	The Adventure Girls in the Air	Clair Blank		+!ac
-52095	Dave Dawson with the Air Corps	Robert Sidney Bowen		+!aeh
-41458	The Gay Triangle: The Romance of the First Air Adventurers	William Le Queux		al
-47554	Gypsies of the Air	Bess Moyer		+ac
-55965	Air Monster	Edwin Green		a
-35316	Dragons of the Air: An Account of Extinct Flying Reptiles	H. G. Seeley		s
-24570	High Adventure: A Narrative of Air Fighting in France	James Norman Hall		hz
-20053	The Rover Boys in the Air; Or, From College Campus to the Clouds	Edward Stratemeyer		+ac
-51335	Fresh Air Fiend	Kris Neville		+!x
-51688	The Air of Castor Oil	Jim Harmon		+!px
-12631	The Seven Little Sisters Who Live on the Round Ball That Floats in the Air	Jane Andrews		c
-74171	Cities in the air	Edmond Hamilton		!xz
-57421	Rockets, Missiles, and Spacecraft of the National Air and Space Museum, Smithsonian Institution	Lynne C. Murphy		!h
-48655	Dave Dashaway, Air Champion; Or, Wizard Work in the Clouds	Roy Rockwood		+ac
-50824	The Flying Machine Boys on Secret Service; Or, The Capture in the Air	Frank Walton		+ace
-38060	Out of the Air	Inez Haynes Gillmore		+!l
-75637	Winged warfare: Hunting the Huns in the air	William Avery Bishop		abhz
-31312	Air Service Boys Over the Enemy's Lines; Or, The German Spy's Secret	Charles Amory Beach		ah
-6908	The Air Ship Boys : Or, the Quest of the Aztec Treasure	H. L. Sayler		+ac
-10584	Air Service Boys over the Atlantic; Or, The Longest Flight on Record	Charles Amory Beach		ah
-33405	Familiar Talks on Science: World-Building and Life; Earth, Air and Water.	Elisha Gray		s
-44862	Linda Carlton, Air Pilot	Edith Lavell		+ac
-45549	The Air Mystery of Isle La Motte	E. J. Craine		+ace
-54256	Frank Reade Jr.'s Air Wonder, The "Kite"; Or, A Six Weeks' Flight Over the Andes	Luis Senarens		+ax
-57562	Painting by Immersion and by Compressed Air: A Practical Handbook	Arthur Seymour Jennings		
-71771	The radio girls of Roselawn: or, A strange message from the air	Margaret Penrose		+ace
-6827	Boy Scouts of the Air on Lost Island	Gordon Stuart		+ac
-69682	Tom Swift circling the globe; or, The daring cruise of the Air Monarch	Victor Appleton		+ac
-56660	You're on the Air	William Heyliger		+
-37362	Beautiful Bulbous Plants for the Open Air	John Weathers		n
-46606	Sir Walter Raleigh and the Air History: A Personal Recollection	H. A. Jones		+bhz
-6082	Our Pilots in the Air	William Perry Brown		+hz
-71081	An account of a useful discovery to distill double the usual quantity of sea-water, by blowing showers of air…	Stephen Hales		hs
-10599	Lost in the Air	Roy J. Snell		+!a
-55977	Flight, an epic of the air	Irwin R. Franklyn		!a
-14665	Through the Air to the North Pole	Roy Rockwood		+ax
-31426	Eagles of the Sky; Or, With Jack Ralston Along the Air Lanes	Ambrose Newcomb		a
-70323	Exploration of Aïr: Out of the world north of Nigeria	Angus Buchanan		at
-39849	Gearr-sgeoil air Sir Seoras Uilleam Ros	Alexander Fraser	gla	+bh
-33976	Jane, Stewardess of the Air Lines	Ruthe S. Wheeler		+a
-35808	The Boy Scouts of the Air in Indian Land	Gordon Stuart		+ac
-36443	King of the Air; Or, To Morocco on an Aeroplane	Herbert Strang		+a
-35132	The Promise of Air	Algernon Blackwood		
-23418	Desert Air	Robert Hichens		+
-67493	Tales of the Air Mail Pilots	Burt M. McConnell		!ah
-67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e
-68813	Josiah in New York; or, A coupon from the Fresh Air Fund	James Otis		ac
-63122	Geography of the Air	A. W. Greely		s
-76025	Joe Strong on the high wire: or, Motor-cycle perils of the air	Vance Barnum		+ac
-29069	Poisoned Air	S. P. Meek		+!ex
-73477	The terrors of the upper air	Frank Orndorff		+!aexy
-74709	A knight of the air: or, The aerial rivals	Henry Tracey Coxwell		a
-73976	Air Service boys flying for France: or, The young heroes of the Lafayette Escadrille	Charles Amory Beach		ah
-26106	U.S. Patent 4,293,314: Gelled Fuel-Air Explosive	Bertram O. Stull		hsz
-75112	The air splasher	Richard Howells Watkins		+a
-71315	How to get an air job	Jack Byrne		!i
-58770	Beryl of the Biplane: Being the Romance of an Air-Woman of To-Day	William Le Queux		al
-62640	The History and Romance of Air Mail Stamps	Emil Bruechig		+ahjz
-66799	Ditching Procedure, B-29s with Four-Gun Turret	United States. Army Air Forces		hz
-61030	Technical School, Sioux Falls Army Air Field	Northwestern Bell Telephone Company		h
-71708	The Bird boys: Or, the young sky pilots' first air voyage	John Luther Langworthy		+ac
-74130	Prize of the air	Ben Conlon		+al
-77592	Buckin' the air	Bud La Mar		
-77176	In mid-air	R. J. McSwiney		
-66251	Is Tomorrow Hitler's? 200 Questions on the Battle of Mankind	H. R. Knickerbocker		h
-20590	Letters & Lettering: A Treatise with 200 Examples	Frank Chouteau Brown		j
-75178	Across the sub-Arctics of Canada: A journey of 3,200 miles by canoe and snowshoe through the Barren Lands	J. W. Tyrrell		aht
-66198	Notes and Queries, Number 200, August 27, 1853			h
-26651	The Flaming Jewel	Robert W. Chambers		+e
-53669	Portable Flame Thrower M2-2	United States. War Department		hz
-39279	Mysterious Psychic Forces	Camille Flammarion		pqs
-43835	Lumen	Camille Flammarion		q
-23664	Flamsted quarries	Mary E. Waller		
-591	Flame and Shadow	Sara Teasdale		o
-25531	Representative Plays by American Dramatists: 1856-1911: The Moth and the Flame	Clyde Fitch		d
-42245	Thunder and Lightning	Camille Flammarion		ns
-41941	Urania	Camille Flammarion		lx
-41905	Captives of the Flame	Samuel R. Delany		+x
-45842	The erratic flame	Ysabel De Teresa		+!
-45898	The Thread of Flame	Basil King		+
-33941	The Methods of Glass Blowing and of Working Silica in the Oxy-Gas Flame	W. A. Shenstone		
-60601	The Flame	Gabriele D'Annunzio		
-36495	Astronomical Myths: Based on Flammarions's "History of the Heavens"	J. F. Blake and Camille Flammarion		fhsv
-15927	The Vehement Flame	Margaret Wade Campbell Deland		+l
-33234	Shadows of Flames: A Novel	Amélie Rives		+
-19585	De Wereld vóór de schepping van den mensch	Camille Flammarion	nl	hs
-42016	The Purple Flame	Roy J. Snell		+!a
-40176	Pippin; A Wandering Flame	Laura Elizabeth Howe Richards		+l
-4702	The Flaming Forest	James Oliver Curwood		+a
-21119	Flaming June	George de Horne Vaizey		+
-43124	The Flaming Sword in Serbia and Elsewhere	M. A. Stobart		bhz
-57489	Omega: The Last days of the World	Camille Flammarion		x
-23380	Fighting the Flames	R. M. Ballantyne		ah
-52123	Poèmes (nouvelle série): Les soirs, Les débacles, Les flambeaux noirs	Emile Verhaeren	fr	o
-17180	The Riddle of the Frozen Flame	Mary E. Hanshew and Thomas W. Hanshew		+e
-43244	Dante e gli Ebrei: Studio	Flaminio Servi	it	ho
-52240	The Inner Flame: A Novel	Clara Louise Burnham		+l
-52933	Uranie	Camille Flammarion	fr	qx
-30445	The Flamp, The Ameliorator, and The Schoolboy's Apprentice	E. V. Lucas		+acy
-61582	Flaming Youth	Samuel Hopkins Adams		+!
-75417	The story of Flamenca: The first modern novel, arranged from the Provençal original of the Thirteenth Century…			hl
-2889	Flametti: oder vom Dandysmus der Armen	Hugo Ball	de	
-37083	Through Shot and Flame	J. D. Kestell		bhz
-15746	The Flamingo Feather	Kirk Munroe		ach
-32038	The Flaming Mountain: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-64764	Flame-Jewel of the Ancients	Edwin L. Graber		x
-69562	Gas and flame in modern warfare	Samuel James Manson Auld		!hz
-62321	The Flame Breathers	Ray Cummings		+!x
-29293	Priestess of the Flame	Sewell Peaslee Wright		+!x
-34008	Poèmes: Les bords de la route. Les Flamandes. Les Moines	Emile Verhaeren	fr	o
-69721	The flame-gatherers	Margaret Horton Potter		h
-63897	Dread-Flame of M'Tonak	Henry Hasse		+!x
-74239	Dreams of an astronomer	Camille Flammarion		qx
-14253	Flames	Robert Hichens		+q
-62218	City of the Living Flame	Henry Hasse		+!x
-32411	Queen of the Flaming Diamond	Leroy Yerxa		+ax
-61369	Out of the Flame	Osbert Sitwell		!o
-60930	Komet und Erde: Eine astronomische Erzählung	Camille Flammarion	de	sx
-61717	The Space Flame	Alexander M. Phillips		+!x
-14399	Ce que disait la flamme	Hector Bernier	fr	+
-35069	The Sign of Flame	E. Werner		
-58042	Princess White Flame	Gertrude Crownfield		+acfx
-29936	Flamedown	H. B. Fyfe		+!ux
-65982	Flames of the Storm	W. C. Tuttle		+!a
-77380	Granada in Flammen: Roman	Ludwig Huna	de	
-63713	Land Beyond the Flame	Evelyn Goldstein		+x
-77461	Le second voyage de Vasco da Gama à Calicut: relation flamande éditée vers MDIV reproduite avec une…		fr	
-78209	The immortal flame	Marie Bjelke Petersen		!
-33102	Bloodletting Instruments in the National Museum of History and Technology	Audrey B. Davis and Toby A. Appel		h
-7478	Toby Tyler; Or, Ten Weeks with a Circus	James Otis		ac
-53133	The High Toby	H. B. Marriott Watson		+ael
-68699	Dusky Dick: or, Old Toby Castor's great campaign	Jos. E. Badger		+ah
-46234	Guingamor, Lanval, Tyolet, Bisclaveret: Four lais rendered into English prose	de France Marie		fhv
-75496	Työlakko: Näytelmä kolmessa näytöksessä	Urho Wiljo Walakorpi	fi	!d
-12565	An Account of the English Colony in New South Wales, Volume 1	David Collins and Philip Gidley King		h
-63532	Within a Budding Grove	Marcel Proust		
-14137	A Compilation of the Messages and Papers of the Presidents. Volume 8, part 2: Grover Cleveland	Grover Cleveland		h
-15863	A Compilation of the Messages and Papers of the Presidents. Volume 8, part 3: Grover Cleveland, First Term	Grover Cleveland		bh
-56060	Presidential Problems	Grover Cleveland		bh
-47177	The Sunbonnet Babies in Italy	Eulalie Osgood Grover		+!act
-61852	Kittens and Cats: A First Reader	Eulalie Osgood Grover		+!c
-45155	The Overall Boys in Switzerland	Eulalie Osgood Grover		+!ac
-44808	Betty Lee, Senior	Harriet Pyne Grove		+c
-46375	The Phantom Treasure	Harriet Pyne Grove		+c
-51692	Ann Crosses a Secret Trail	Harriet Pyne Grove		+c
-54971	The S. P. Mystery	Harriet Pyne Grove		+ac
-44804	Betty Lee, Junior	Harriet Pyne Grove		+c
-45530	The Secret of Steeple Rocks	Harriet Pyne Grove		+a
-75119	Report on the geology of the Henry Mountains	Grove Karl Gilbert		s
-37661	The War of the Axe; Or, Adventures in South Africa	J. Percy Groves		a
-5029	State of the Union Addresses	Grover Cleveland		h
-6111	Over Prairie Trails	Frederick Philip Grove		bnt
-29631	Journal of a Residence at Bagdad	Anthony Norris Groves		bh
-35351	Fishing and Shooting Sketches	Grover Cleveland		n
-24293	Christian Devotedness	Anthony Norris Groves		r
-62903	Greycliff Heroines	Harriet Pyne Grove		+c
-28365	Rural Problems of Today	Ernest R. Groves		p
-62079	Cathalina at Greycliff	Harriet Pyne Grove		+ch
-62654	The Greycliff Girls in Camp	Harriet Pyne Grove		+ac
-62442	Greycliff Wings	Harriet Pyne Grove		+ac
-68159	Good citizenship	Grover Cleveland		h
-37022	The awful Australian	Montague Grover		u
-34605	Betty Lee, Freshman	Harriet Pyne Grove		+c
-66779	The Strange Likeness	Harriet Pyne Grove		+c
-67359	Comparison of Woods for Butter Boxes	Grover Dean Turnbow		!s
-34728	Betty Lee, Sophomore	Harriet Pyne Grove		+c
-35016	A Letter to Grover Cleveland	Lysander Spooner		q
-34603	Epidemics Examined and Explained: or, Living Germs Proved by Analogy to be a Source of Disease	John Grove		hqs
-62063	The Girls of Greycliff	Harriet Pyne Grove		+c
-29205	Grove of the Unborn	Lyn Venable		x
-59760	The Detective's Clew: Or, The Tragedy of Elm Grove	O. S. Adams		+e
-42225	The Ordeal of Mark Twain	Van Wyck Brooks		!b
-42221	The World of H.G. Wells	Van Wyck Brooks		!
-47613	The Mystery Hunters at the Haunted Lodge	Capwell Wyckoff		+ace
-53774	The Mercer Boys in the Ghost Patrol	Capwell Wyckoff		+acw
-55335	The Mercer Boys' Cruise in the Lassie	Capwell Wyckoff		+ac
-55560	The Mercer Boys' Mystery Case	Capwell Wyckoff		+ace
-64493	The Workers: An Experiment in Reality. The West	Walter A. Wyckoff		bh
-9967	Mr. Waddington of Wyck	May Sinclair		+
-53673	The Mercer Boys on a Treasure Hunt	Capwell Wyckoff		+ac
-75217	In the camp of the Black Rider	Capwell Wyckoff		+ac
-57509	The Mercer Boys at Woodcrest	Capwell Wyckoff		+ce
-64400	The Workers: An Experiment in Reality. The East	Walter A. Wyckoff		bh
-59443	A Day with a Tramp, and Other Days	Walter A. Wyckoff		bh
-61403	Spiro Mounds: Prehistoric Gateway ... Present-Day Enigma	Don G. Wyckoff and D. E. Peterson		h
-49437	Páginas escogidas	Antonio Machado	es	o
-60100	Anthony Trollope; His Work, Associates and Literary Originals	T. H. S. Escott		b
-61407	The Escorial: a historical and descriptive account of the Spanish royal palace, monastery and mausoleum	Albert Frederick Calvert		hj
-43276	Almacen de recetas escogidas y probadas		es	k
-39001	Social Transformations of the Victorian Age: A Survey of Court and Country	T. H. S. Escott		h
-74908	Cuentos escogidos	Guy de Maupassant	es	y
-29394	Historia alegre de Portugal: leitura para o povo e para as escolas	Manuel Pinheiro Chagas	pt	h
-39444	Páginas escogidas	Armando Palacio Valdés	es	
-48212	Le feu (Journal d'une Escouade)	Henri Barbusse	fr	+hz
-70820	Blair of Balaclava: A hero of the Light Brigade	Escott Lynn		ah
-50458	The Toxins and Venoms and Their Antibodies	M. Emm. Pozzi-Escot		s
-21066	Harry Escombe: A Tale of Adventure in Peru	Harry Collingwood		a
-28364	Bases para a unificação da ortografia que deve ser adoptada nas escolas e publicações oficiais		pt	
-60927	Comedias escogidas	Leandro Fernández de Moratín and Molière	es	d
-25593	Contos escolhidos de D. Antonio de Trueba	Antonio de Trueba	pt	y
-75133	El conde de Candespina (1 de 2): novela histórica original	Patricio de la Escosura	es	h
-44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es	
-75134	El conde de Candespina (2 de 2): novela histórica original	Patricio de la Escosura	es	h
-24844	O Ensino da Historia da Arte nos Lyceus e as excursões escolares	Joaquim de Vasconcellos	pt	hj
-75973	Ni rey ni roque (1-2 de 4): episodio histórico del reinado de Felipe II, año de 1595	Patricio de la Escosura	es	h
-75974	Ni rey ni roque (3-4 de 4): episodio histórico del reinado de Felipe II, año de 1595	Patricio de la Escosura	es	h
-64205	La civiltà del secolo del Rinascimento in Italia, Volume I	Jacob Burckhardt	it	h
-50306	Rinaldo ardito: Frammenti inediti pubblicati sul manoscritto originale	Lodovico Ariosto	it	aflov
-51706	La vita Italiana nel Rinascimento: Conferenze tenute a Firenze nel 1892		it	h
-64206	La civiltà del secolo del Rinascimento in Italia, Volume II	Jacob Burckhardt	it	h
-36699	Barnaby: A Novel	Rina Ramsay		+
-39148	How Justice Grew: Virginia Counties, An Abstract of Their Formation	Martha W. Hiden		!h
-77014	Select works of Porphyry: Containing his four books on abstinence from animal food; his treatise on the…	Porphyry		qr
-44948	Abstracts of Papers Read at the First International Eugenics Congress	International Eugenics Congress		s
-55064	An Abstract of the Proceedings of the Select Committee of the House of Commons, Appointed Session, 1849, to…	Peninsular and Oriental Steam Navigation Company and Great Britain. Parliament. House of Commons. Select Committee to Inquire into the Contract Packet Service		h
-42937	Einfache Erzählung von dem schrecklichen Absturze des Schrofenberges und der dadurch erfolgten Verwüstung bei…	Sebastian Dachauer	de	h
-41656	Tom Moore: An Unhistorical Romance	Theodore Burt Sayre		+l
-68443	Comedias, tomo 1 de 3: Los Acarnienses, los Caballeros, las Nubes	Aristophanes	es	d
-48684	Analectabiblion, Tome 2 (of 2)	Auguste François Louis Scipion de Grimoard Beauvoir Du Roure	fr	
-48683	Analectabiblion, Tome 1 (of 2)	Auguste François Louis Scipion de Grimoard Beauvoir Du Roure	fr	
-76390	Matrimonis a Montserrat ó Buscant la perduda: Anada en dos actes i en diferents quadros	Conrad Roure	ca	+du
-39178	"Der Tag"; or, The Tragic Man	J. M. Barrie		+d
-52016	Ein Tag; Ivar Bye: Zwei Erzählungen	Bjørnstjerne Bjørnson	de	+y
-72801	Tag und Nacht: Der Stunden schneller Wechsellauf vom Morgengrauen bis Mitternacht		de	+o
-43570	Der jüngste Tag: Ein groteskes Spiel	Leo Matthias	de	+!d
-77701	Ueber den Umgang mit Menschen	Adolf Knigge	de	
-47939	Nicht der Mörder, der Ermordete ist schuldig: Eine Novelle	Franz Werfel	de	
-50293	Das Glück ist immer da! Heitere Geschichten und Plaudereien	Otto Ernst Schmidt	de	uy
-64525	Schön ist die Jugend: Zwei Erzählungen	Hermann Hesse	de	!y
-51303	Seefahrt ist not!	Gorch Fock	de	
-35176	Der Mensch ist gut	Leonhard Frank	de	!
-25783	Experimentelle Untersuchungen über die Frage »Ist die Furcht vor Krankheitsübertragung durch das Telephon…	Carl Weiss	de	s
-31713	Geschichte der Ilchane, das ist der Mongolen in Persien	Joseph Hammer-Purgstall	de	h
-11139	Haabløse Slægter	Herman Bang	da	+
-73963	Ut stiltme en stoarm: LXXV Sonetten	Douwe Kalma	fy	o
-68878	Deklaracio	Takeo Arishima	eo	
+54149	A History of Advertising from the Earliest Times.	Henry Sampson		hi	10
+1376	The Little White Bird; Or, Adventures in Kensington Gardens	J. M. Barrie			
+32325	The Adventures of Huckleberry Finn (Tom Sawyer's Comrade)	Mark Twain		+a	
+4084	The Adventures of Peregrine Pickle	T. Smollett		u	
+21760	The Wonder Island Boys: Adventures on Strange Islands	Roger T. Finlay		+ac	
+3154	The Surprising Adventures of Baron Munchausen	Rudolf Erich Raspe		au	
+5157	How I found Livingstone: Travels, adventures, and discoveres in Central Africa, including an account of four…	Henry M. Stanley		bht	
+39341	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 1	Frederick Whymper		ahz	11
+7193	The Adventures of Tom Sawyer, Part 1.	Mark Twain		a	2
+27021	An Explorer's Adventures in Tibet	Arnold Henry Savage Landor		aht	
+58566	Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger	Ingersoll Lockwood		ax	2
+27917	The Strange Adventures of Mr. Middleton	Wardon Allan Curtis		au	
+520	The Life and Adventures of Santa Claus	L. Frank Baum		acfv	
+4045	Omoo: Adventures in the South Seas	Herman Melville		a	
+22407	The adventures of Piang, the Moro jungle boy: a book for young and old	Florence Partello Stuart		!ac	
+21416	Randy of the River; Or, The Adventures of a Young Deckhand	Horatio Alger		+ac	2
+27300	The Young Adventurer; or, Tom's Trip Across the Plains	Horatio Alger		+ac	
+20833	Exciting Adventures of Mister Robert Robin	Reuben Bertram Oldfield		+ac	
+11866	The Life and Most Surprising Adventures of Robinson Crusoe, of York, Mariner (1801)	Daniel Defoe		a	
+21626	Adrift in the Wilds; Or, The Adventures of Two Shipwrecked Boys	Edward Sylvester Ellis		ah	
+1860	Westward Ho! Or, The Voyages and Adventures of Sir Amyas Leigh, Knight, of Burrough, in the County of Devon…	Charles Kingsley		ah	
+23523	Adventures in Toyland; What the Marionette Told Molly	Edith King Hall		+cx	3
+15384	The Real Adventure	Henry Kitchell Webster		l	
+3810	The Man-Eaters of Tsavo, and Other East African Adventures	J. H. Patterson		ah	
+66991	Memories and Adventures	Arthur Conan Doyle		ab	2
+22816	The Adventures of Buster Bear	Thornton W. Burgess		+!cu	
+50054	The Female Quixote; or, The Adventures of Arabella, v. 1-2	Charlotte Lennox		u	
+26667	The Strange Adventures of Captain Dangerous, Vol. 1	George Augustus Sala		ah	
+22744	The Adventurous Seven: Their Hazardous Undertaking	Bessie Marchant		ac	
+707	Raffles: Further Adventures of the Amateur Cracksman	E. W. Hornung		ey	
+16867	The Adventures of Odysseus and The Tales of Troy	Padraic Colum		+!afv	2
+21634	The Life and Adventures of Nat Love	Nat Love		abh	2
+37599	The Legend of the Glorious Adventures of Tyl Ulenspiegel in the land of Flanders and elsewhere	Charles de Coster		+fhv	3
+28291	Our Home in the Silver West: A Story of Struggle and Adventure	Gordon Stables		ah	3
+1825	The Adventures of Reddy Fox	Thornton W. Burgess		+!ac	
+45033	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 4	Frederick Whymper		aht	10
+21546	Nero, the Circus Lion: His Many Adventures	Richard Barnum		+ac	
+12623	The Life and Adventures of Robinson Crusoe (1808)	Daniel Defoe		a	
+25849	The Launch Boys' Adventures in Northern Waters	Edward Sylvester Ellis		ae	
+561	The Further Adventures of Robinson Crusoe	Daniel Defoe		a	
+38961	Narrative of the surveying voyages of His Majesty's ships Adventure and Beagle, between the years 1826 and…	Philip Parker King		ht	14
+4017	The Hollow Needle; Further adventures of Arsène Lupin	Maurice Leblanc		+e	
+25569	An African Adventure	Isaac Frederick Marcosson		!ht	6
+21513	The Life and Adventures of Peter Wilkins, Volume 1 (of 2)	Robert Paltock		ax	
+43596	The Adventures of Sammy Jay	Thornton W. Burgess		+!ac	
+322	St. Ives: Being the Adventures of a French Prisoner in England	Robert Louis Stevenson		ahl	
+2346	The Adventure of the Bruce-Partington Plans	Arthur Conan Doyle		+e	
+39342	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 2	Frederick Whymper		ahz	10
+77095	The history and adventures of the renowned Don Quixote	Miguel de Cervantes Saavedra		au	5
+45812	Insect Adventures	Jean-Henri Fabre and Louise Hasbrouck Zimm		cn	7
+64809	An Adventure	C. A. E. Moberly and Eleanor F. Jourdain		ab	
+27666	Seek and Find; or, The Adventures of a Smart Boy	Oliver Optic		+ac	
+21015	The Adventures of Jimmy Skunk	Thornton W. Burgess		+!cu	
+46866	The Adventures of Peter Cottontail	Thornton W. Burgess		+!ac	8
+43549	Trans-Himalaya: Discoveries and Adventurers in Tibet. Vol. 2 (of 2)	Sven Anders Hedin		rt	11
+26154	The Joyous Adventures of Aristide Pujol	William John Locke		au	
+2347	The Adventure of the Dying Detective	Arthur Conan Doyle		+ey	
+43241	The Adventures of François	S. Weir Mitchell		+ah	
+33858	The Adventurous Simplicissimus	Hans Jakob Christoph von Grimmelshausen		h	
+39343	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 3	Frederick Whymper		ahz	9
+43497	Trans-Himalaya: Discoveries and Adventurers in Tibet. Vol. 1 (of 2)	Sven Anders Hedin		aht	11
+21675	The Olden Time Series, Vol. 4: Quaint and Curious Advertisements	Henry M. Brooks		hu	
+41935	The Adventures of Ulysses the Wanderer	Guy Thorne and Homer		+afv	
+44362	The Adventures of Harry Rochester: A Tale of the Days of Marlborough and Eugene	Herbert Strang		ah	2
+490	Life and Adventures of Calamity Jane	Calamity Jane		abh	
+11239	The Life and Adventures of Robinson Crusoe of York, Mariner, Volume 1	Daniel Defoe		a	
+6422	The Life, Adventures & Piracies of the Famous Captain Singleton	Daniel Defoe		a	
+46952	The Adventures of Old Man Coyote	Thornton W. Burgess		+!ac	5
+41282	The Strange Adventures of Andrew Battell, of Leigh, in Angola and the Adjoining Regions	Andrew Battell		ht	
+1372	The Adventures of Captain Bonneville, U. S. A., in the Rocky Mountains and the Far West	Washington Irving and Benjamin Louis Eulalie de Bonneville		aht	
+794	The Wouldbegoods: Being the Further Adventures of the Treasure Seekers	E. Nesbit		+ac	
+1644	The Adventures of Gerard	Arthur Conan Doyle		+auyz	
+5110	The Adventures of Jerry Muskrat	Thornton W. Burgess		+!ac	
+52396	The Mary Frances knitting and crocheting book: or, Adventures among the knitting people	Jane Eayre Fryer		+c	14
+7194	The Adventures of Tom Sawyer, Part 2.	Mark Twain		+acu	2
+3777	Tom Swift and His Electric Rifle; Or, Daring Adventures in Elephant Land	Victor Appleton		+ac	
+29413	The Voyages and Adventures of Captain Hatteras	Jules Verne		a	20
+2344	The Adventure of the Cardboard Box	Arthur Conan Doyle		e	
+11368	Stories of Inventors: The Adventures of Inventors and Engineers	Russell Doubleday		bh	4
+21599	Tum Tum, the Jolly Elephant: His Many Adventures	Richard Barnum		+ac	
+44274	My Adventures with Your Money	George Graham Rice		bi	
+1752	El Dorado: An Adventure of the Scarlet Pimpernel	Emmuska Orczy Orczy		ah	
+7464	The Adventures of Sally	P. G. Wodehouse		+!u	
+10605	Adventures in Contentment	David Grayson		nq	
+43816	Incredible Adventures	Algernon Blackwood		xy	
+12630	The Adventures of Old Mr. Toad	Thornton W. Burgess		+!ac	2
+52472	Captain Cuellar's Adventures in Connaught & Ulster A.D. 1588.	Hugh Allingham and Francisco de Cuellar		hz	
+36461	The Female Soldier; Or, The Surprising Life and Adventures of Hannah Snell			abh	
+20921	Adventures in the Arts	Marsden Hartley		j	
+42279	The Great Company: being a history of the honourable company of merchants-adventurers trading into Hudson's…	Beckles Willson		h	8
+37952	The Adventures of Chatterer the Red Squirrel	Thornton W. Burgess		+!ac	
+2349	The Adventure of the Devil's Foot	Arthur Conan Doyle		ey	
+7104	Adventures of Huckleberry Finn, Chapters 21 to 25	Mark Twain		+u	3
+44369	Pals: Young Australians in Sport and Adventure	Joseph Bowes		+ac	
+10592	Adventures in Friendship	David Grayson		q	
+24683	Nan Sherwood at Palm Beach; or, Strange adventures among the orange groves	Annie Roe Carr		+ac	
+44776	Adventures of the Ojibbeway and Ioway Indians in England, France, and Belgium; Vol. 1 (of 2)	George Catlin		aht	
+5844	The Adventures of Johnny Chuck	Thornton W. Burgess		+!ac	
+40364	The Blue Raider: A Tale of Adventure in the Southern Seas	Herbert Strang		+a	
+6758	The Adventures of Sir Launcelot Greaves	T. Smollett		a	
+61545	The Totall Discourse of the Rare Adventures & Painefull Peregrinations of Long Nineteene Yeares Travayles	William Lithgow		aht	
+43314	Adventures on the Roof of the World	Aubrey Le Blond		at	23
+28981	Adventures in the Rifle Brigade, in the Peninsula, France, and the Netherlands	J. Kincaid		bhz	
+46329	The Swamp Doctor's Adventures in The South-West	John S. Robb		au	19
+33823	The Gay Adventure: A Romance	Richard Bird		+!lu	
+21331	The Adventures of Hajji Baba of Ispahan	James Justinian Morier		a	4
+14375	The Adventures of Grandfather Frog	Thornton W. Burgess		+!acu	
+6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz	
+15227	The Adventures of Prince Lazybones, and Other Stories	Helen Ashe Hays		cxy	
+16259	The Surprising Adventures of the Magical Monarch of Mo and His People	L. Frank Baum		cux	3
+2345	The Adventure of the Red Circle	Arthur Conan Doyle		+e	
+4644	The Adventures of Mr. Verdant Green	Cuthbert Bede		hu	5
+5846	The Adventures of Poor Mrs. Quack	Thornton W. Burgess		+!ac	
+54125	Beyond the Old Frontier: Adventures of Indian-Fighters, Hunters, and Fur-Traders	George Bird Grinnell		ah	2
+12986	The Card, a Story of Adventure in the Five Towns	Arnold Bennett		a	
+46950	The Adventures of Bob White	Thornton W. Burgess		+!cn	6
+4452	The Adventures of Harry Richmond — Complete	George Meredith		+	
+39800	The Adventures of Dick Trevanion: A Story of Eighteen Hundred and Four	Herbert Strang		+ah	
+2343	The Adventure of Wisteria Lodge	Arthur Conan Doyle		+e	
+27431	The Adventures of Daniel Boone: the Kentucky rifleman	Francis L. Hawks		abh	
+405	Adventures and Letters of Richard Harding Davis	Richard Harding Davis		b	
+20509	Daring and Suffering: A History of the Great Railroad Adventure	William Pittenger		ahz	
+40168	The Old Adam: A Story of Adventure	Arnold Bennett		a	
+56322	The Mary Frances Story Book; or, Adventures Among the Story People	Jane Eayre Fryer		+acfy	5
+38066	The Adventures of a Grain of Dust	Hallam Hawksworth		n	3
+46641	Tent Work in Palestine: A Record of Discovery and Adventure	C. R. Conder		ht	7
+18304	American Adventures: A Second Trip 'Abroad at home'	Julian Street		t	3
+42953	The Motor Scout: A Story of Adventure in South America	Herbert Strang		+a	
+38389	Stanley's Adventures in the Wilds of Africa	Joel Tyler Headley and Willis Fletcher Johnson		abht	3
+39304	The Memoirs of Jacques Casanova de Seingalt, Vol. IV (of VI), "Adventures In The South"	Giacomo Casanova		ab	
+57917	The Boy's Hakluyt: English Voyages of Adventure and Discovery	Edwin M. Bacon and Richard Hakluyt		ach	2
+2479	The Friendly Road: New Adventures in Contentment	David Grayson		t	
+4020	Arcadian Adventures with the Idle Rich	Stephen Leacock		u	
+18765	Famous Adventures and Prison Escapes of the Civil War	Basil Wilson Duke and others		bhz	12
+19092	The Adventures of Paddy Beaver	Thornton W. Burgess		+!cn	
+7106	Adventures of Huckleberry Finn, Chapters 31 to 35	Mark Twain		+a	2
+10075	A Narrative of the Life and Adventures of Venture, a Native of Africa, but Resident above Sixty Years in the…	Venture Smith		bh	
+15398	Narrative of the Life and Adventures of Henry Bibb, an American Slave, Written by Himself	Henry Bibb		bh	
+7434	The Adventures of Joel Pepper	Margaret Sidney		+ac	
+21254	In Africa: Hunting Adventures in the Big Game Country	John T. McCutcheon		at	20
+23998	The World's Greatest Books — Volume 19 — Travel and Adventure			at	
+45022	Bernard Brooks' Adventures: The Experience of a Plucky Boy	Horatio Alger		+ac	6
+53098	The Mary Frances Garden Book; or, Adventures Among the Garden People	Jane Eayre Fryer		+cn	19
+11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afv	
+74281	Seven years in South Africa, volume 1 (of 2): travels, researches, and hunting adventures, between the diamond…	Emil Holub		ant	9
+50273	The Adventures of M. D'Haricot	J. Storer Clouston		+au	16
+73564	The buccaneers and marooners of America: Being an account of the famous adventures and daring deeds of certain…	A. O. Exquemelin and Daniel Defoe		ahz	3
+51919	Rancho Del Muerto, and Other Stories of Adventure	Charles King		ael	14
+41366	The Flying Boat: A Story of Adventure and Misadventure	Herbert Strang		a	
+46951	The Adventures of Bobby Coon	Thornton W. Burgess		+!ac	5
+44693	The Adventure Girls at K Bar O	Clair Blank		+!ac	
+55867	The Life and Adventures of Rear-Admiral John Paul Jones, Commonly Called Paul Jones	John S. C. Abbott		bhz	
+16274	The Life and Adventures of Kit Carson, the Nestor of the Rocky Mountains, from Facts Narrated by Himself	De Witt C. Peters		abh	
+45075	Life and adventures of "Billy" Dixon of Adobe Walls, Texas panhandle: A narrative in which is described many…	Billy Dixon		abh	
+20131	The Mask: A Story of Love and Adventure	Arthur Hornblow		+al	
+50181	Adventures of a Soldier, Written by Himself	Edward Costello		bhz	
+7102	Adventures of Huckleberry Finn, Chapters 11 to 15	Mark Twain		+a	2
+41446	The Heart of Pinocchio: New Adventures of the Celebrated Little Puppet	Collodi Nipote		+ac	
+41708	Jack the Hunchback: A Story of Adventure on the Coast of Maine	James Otis		ac	
+38215	The Mary Frances cook book: or, Adventures among the kitchen people	Jane Eayre Fryer		+ck	8
+50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy	
+7101	Adventures of Huckleberry Finn, Chapters 06 to 10	Mark Twain		+a	3
+30347	Adventures in the Philippine Islands	Paul P. de La Gironière		abht	3
+73858	The twelve adventurers, and other stories	Charlotte Brontë		afvx	
+26668	The Strange Adventures of Captain Dangerous, Vol. 2	George Augustus Sala		a	
+11263	The Adventures of a Special Correspondent Among the Various Races and Countries of Central Asia	Jules Verne		a	
+2098	A Thief in the Night: A Book of Raffles' Adventures	E. W. Hornung		ae	
+14732	The Adventures of Unc' Billy Possum	Thornton W. Burgess		+!acu	
+22778	The Remarkable Adventures of an Old Woman and Her Pig			cou	
+38447	Adventures in Swaziland: The Story of a South African Boer	Owen Rowe O'Neil		ah	3
+7107	Adventures of Huckleberry Finn, Chapters 36 to the Last	Mark Twain		+a	3
+7195	The Adventures of Tom Sawyer, Part 3.	Mark Twain		+ac	3
+15281	Uncle Wiggily's Adventures	Howard Roger Garis		+!ac	
+4355	David Crockett: His Life and Adventures	John S. C. Abbott		abh	
+16770	The Adventure of Two Dutch Dolls and a 'Golliwogg'	Bertha Upton		+acux	4
+7768	The Adventures of Ulysses	Charles Lamb		acfv	
+43465	The Kangaroo Hunters; Or, Adventures in the Bush	Anne Bowman		a	
+50394	"Boy" the Wandering Dog: Adventures of a Fox-Terrier	Marshall Saunders		+ac	
+15521	The Adventures of Prickly Porky	Thornton W. Burgess		+!acu	2
+73414	The adventuress: A Craig Kennedy detective story	Arthur B. Reeve		+e	
+21268	The Search for the Silver City: A Tale of Adventure in Yucatan	James Otis		a	
+33214	The White Queen of Okoyong: A True Story of Adventure, Heroism and Faith	W. P. Livingstone		+abhr	2
+312	Young Adventure: A Book of Poems	Stephen Vincent Benét		+o	
+39850	Cattle-Ranch to College: The True Tales of a Boy's Adventures in the Far West	Russell Doubleday		abh	8
+41176	The Great Airship: A Tale of Adventure.	F. S. Brereton		+!a	
+54593	Adventures of an Aide-de-Camp; or, A Campaign in Calabria, Volume 1 (of 3)	James Grant		ahl	
+16868	Adventures of a Despatch Rider	William Henry Lowe Watson		+bhz	5
+35117	Lord Tony's Wife: An Adventure of the Scarlet Pimpernel	Emmuska Orczy Orczy		ah	
+51308	My Strange Rescue, and Other Stories of Sport and Adventure in Canada	J. Macdonald Oxley		acy	2
+55199	The True Travels, Adventures, and Observations of Captain John Smith into Europe, Asia, Africa, and America	John Smith		abht	
+45720	Jack, the Young Ranchman: A Boy's Adventures in the Rockies	George Bird Grinnell		+ac	
+40163	Árminius Vambéry, his life and adventures	Ármin Vámbéry		abt	8
+42357	The Adventure of Princess Sylvia	A. M. Williamson		al	
+39490	A Lad of Grit: A Story of Adventure on Land and Sea in Restoration Times	Percy F. Westerman		!ah	
+28165	The Adventures of a Squirrel, Supposed to be Related by Himself			+ac	
+31395	Railway Adventures and Anecdotes: Extending over More Than Fifty Years			h	
+73272	Books and bidders: The adventures of a bibliophile	A. S. W. Rosenbach		b	19
+1218	The Adventures of Jimmie Dale	Frank L. Packard		+e	
+4230	Tom Swift and His Motor-Cycle; Or, Fun and Adventures on the Road	Victor Appleton		+ac	
+39340	The Surprising Adventures of Sir Toady Lion with Those of General Napoleon Smith	S. R. Crockett		aclu	3
+4990	The Adventures of a Boy Reporter	Harry Steele Morrison		ac	
+21320	Mass' George: A Boy's Adventures in the Old Savannah	George Manville Fenn		+ach	
+51967	The Life and Adventures of Peter Wilkins, Complete (Volumes 1 and 2)	Robert Paltock		ax	12
+53081	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 3/3	Mateo Alemán		al	
+38010	The Adventures of John Jewitt	John Rodgers Jewitt		abh	
+50879	A Baptist Abroad: Travels and Adventures of Europe and all Bible Lands	Walter Andrew Whittle		rt	5
+3785	In the Reign of Terror: The Adventures of a Westminster Boy	G. A. Henty		ah	
+34462	Adventures and Enthusiasms	E. V. Lucas		u	
+35749	The Adventures of Fleet Foot and Her Fawns	Allen Chaffee		+!cn	3
+1994	Adventures Among Books	Andrew Lang			
+47582	The adventures of Captain Mago; or, a Phoenician expedition, B.C. 1000	David-Léon Cahun		ah	5
+48291	Strange Stories of the Great Valley: The Adventures of a Boy Pioneer	Abbie Johnston Grosvenor		+ah	
+7198	The Adventures of Tom Sawyer, Part 6.	Mark Twain		+a	2
+7200	The Adventures of Tom Sawyer, Part 8.	Mark Twain		+a	2
+15715	My adventures as a spy	Robert Stephenson Smyth Baden-Powell Baden-Powell of Gilwell		bhz	
+26596	Anna the Adventuress	E. Phillips Oppenheim		+	
+42758	True Tales of Mountain Adventures: For Non-Climbers Young and Old	Aubrey Le Blond		ay	4
+21699	The Rover of the Andes: A Tale of Adventure on South America	R. M. Ballantyne		a	
+45688	The adventures of Kimble Bent: A story of wild life in the New Zealand bush	James Cowan		abhz	
+50701	On the Plantation: A Story of a Georgia Boy's Adventures during the War	Joel Chandler Harris		+ahz	5
+52616	Adventures of a Telegraph Boy; or, "Number 91"	Horatio Alger		+ac	
+39615	The Life and Adventures of Bruce, the African Traveller	Francis Bond Head		abht	
+30619	Epistle Sermons, Vol. 3: Trinity Sunday to Advent	Martin Luther		r	
+12068	Camp-Fire and Cotton-Field: Southern Adventure in Time of War.	Thomas Wallace Knox		h	
+71042	Poster advertising: Being a talk on the subject of posting as an advertising medium, with helpful hints and…	George Henry Edward Hawkins		+i	8
+45370	The Adventurous Life of a Versatile Artist: Houdini			bhj	4
+44671	Jack in the Rockies: A Boy's Adventures with a Pack Train	George Bird Grinnell		ac	
+25301	The Adventures of Danny Meadow Mouse	Thornton W. Burgess		+!ac	
+13760	John Rutherford, the White Chief: A Story of Adventure in New Zealand	George L. Craik		ah	
+55035	The Marvellous Adventures and Rare Conceits of Master Tyll Owlglass			fuvy	3
+21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac	
+909	The Adventures of Col. Daniel Boon	John Filson		abh	
+46475	The Green Hand: Adventures of a Naval Lieutenant	George Cupples		ahu	
+7196	The Adventures of Tom Sawyer, Part 4.	Mark Twain		a	3
+30494	The Adventures of A Brownie	Dinah Maria Mulock Craik		cux	2
+45660	Life and adventures of Frank and Jesse James, the noted western outlaws	J. A. Dacus		bhz	
+21404	From Powder Monkey to Admiral: A Story of Naval Adventure	William Henry Giles Kingston		ah	
+32101	The Crimson Gardenia and Other Tales of Adventure	Rex Beach		+aly	
+19079	The Adventures of Lightfoot the Deer	Thornton W. Burgess		+!cn	
+44077	Adventures in Alaska	Samuel Hall Young		abhrt	
+54595	Adventures of an Aide-de-Camp; or, A Campaign in Calabria, Volume 3 (of 3)	James Grant		ah	
+7197	The Adventures of Tom Sawyer, Part 5.	Mark Twain		+a	3
+11016	The Port of Adventure	C. N. Williamson and A. M. Williamson		+l	
+46015	The Gypsy's Parson: his experiences and adventures	George Hall		b	11
+52806	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 1/3	Mateo Alemán			
+20910	South American Fights and Fighters, and Other Tales of Adventure	Cyrus Townsend Brady		ah	
+29562	The clock that had no hands, and nineteen other essays about advertising	Herbert Kaufman		i	
+44404	Adrift in the Unknown; or, Queer Adventures in a Queer Realm	William Wallace Cook		ax	
+7105	Adventures of Huckleberry Finn, Chapters 26 to 30	Mark Twain		+a	2
+24621	The American family Robinson: or, The adventures of a family lost in the great desert of the West.	D. W. Belisle		ah	
+18968	Adventure of a Kite	Harriet Myrtle		+ac	
+34808	The Swiss Family Robinson; or, Adventures on a Desert Island	Johann David Wyss		a	
+44375	The Bee Hunters: A Tale of Adventure	Gustave Aimard		a	
+42252	Adventures While Preaching the Gospel of Beauty	Vachel Lindsay		+ot	
+13894	The Great Adventure: A Play of Fancy in Four Acts	Arnold Bennett		+d	
+7070	The Treasure of the Incas: A Story of Adventure in Peru	G. A. Henty		+a	
+40493	The King of Diamonds: A Tale of Mystery and Adventure	Louis Tracy		+ae	
+56690	Adventures of the Teenie Weenies	William Donahey		+!acy	4
+21455	Dick Cheveley: His Adventures and Misadventures	William Henry Giles Kingston		a	
+38296	Wild Adventures round the Pole	Gordon Stables		a	
+42874	In the grip of the Mullah: A tale of adventure in Somaliland	F. S. Brereton		!ah	
+43284	Wilderness, A Journal of Quiet Adventure in Alaska	Rockwell Kent		+!bnt	4
+12518	The Adventures of a Forty-niner	Daniel Knower		abh	
+21888	Canoe Boys and Campfires; Or, Adventures on Winding Waters	William Murray Graydon		+ac	
+25665	Popular Adventure Tales	Mayne Reid		ac	6
+48142	The Adventures of Two Alabama Boys	H. J. Crumpton and Washington Bryan Crumpton		abh	
+52229	Adventures of Sonny Bear	Frances Margaret Fox		+!ac	2
+1163	Adventure	Jack London		+a	
+20618	The Boy Land Boomer; Or, Dick Arbuckle's Adventures in Oklahoma	Edward Stratemeyer		+ac	
+43077	A Clerk of Oxford, and His Adventures in the Barons' War	Evelyn Everett-Green		h	
+2392	Further Adventures of Lad	Albert Payson Terhune		+afy	
+30970	Miss Cayley's Adventures	Grant Allen		+au	4
+17452	Adventures in Criticism	Arthur Quiller-Couch			
+24400	The Adventures of the Chevalier De La Salle and His Companions, in Their Explorations of the Prairies…	John S. C. Abbott		ah	
+49935	Bull-dog Drummond: The Adventures of a Demobilised Officer Who Found Peace Dull	H. C. McNeile		+ae	
+6016	Roast Beef, Medium: The Business Adventures of Emma McChesney	Edna Ferber		+!u	
+44153	The Adventures of a Suburbanite	Ellis Parker Butler		u	4
+44777	Adventures of the Ojibbeway and Ioway Indians in England, France, and Belgium; Vol. 2 (of 2)	George Catlin		ht	
+21059	The Adventures of Dick Maitland: A Tale of Unknown Africa	Harry Collingwood		a	
+43702	The Adventures of a Modest Man	Robert W. Chambers		+lu	
+52612	Travels and adventures in South and Central America. First series	Ramón Páez		at	9
+7103	Adventures of Huckleberry Finn, Chapters 16 to 20	Mark Twain		+a	3
+15583	Adventures of Buffalo Bill from boyhood to manhood	Prentiss Ingraham		acfv	
+74550	Great short stories, Volume 3 (of 3): Romance & Adventure			l	
+49911	My adventures during the late war: A narrative of shipwreck, captivity, escapes from French prisons, and sea…	Donat Henchy O'Brien		abhz	
+61557	The Red Reign: The True Story of an Adventurous Year in Russia	Kellogg Durland		h	12
+15597	Stories of American Life and Adventure	Edward Eggleston		+chy	
+40003	Australian Heroes and Adventurers	William T. Pyke		ah	3
+9896	My Days of Adventure	Ernest Alfred Vizetelly		bhz	
+43716	The adventurers	Gustave Aimard		a	
+30039	Adventurers of the Far North: A Chronicle of the Frozen Seas	Stephen Leacock		aht	
+75246	It pays to advertise: A farcical fact in three acts	Roi Cooper Megrue and Walter Hackett		+du	
+13133	Ten Reasons Proposed to His Adversaries for Disputation in the Name	Edmund Campion		hr	
+40875	Adventurings in the Psychical	H. Addington Bruce		!p	
+70188	Advertising by motion pictures	Ernest A. Dench		i	
+30377	The Adventurers of England on Hudson Bay	Agnes C. Laut		ah	2
+29908	The Adventurer	C. M. Kornbluth		!x	
+29278	The Innocent Adventuress	Mary Hastings Bradley		+!al	
+33643	In the Day of Adversity	John Bloundelle-Burton		h	
+41837	The secret mark: an adventure story for girls	Roy J. Snell		+!ae	
+21987	The Village Pulpit, Volume II. Trinity to Advent	S. Baring-Gould		r	
+39313	Rome and Turkey in Connexion with the Second Advent	Edward Hoare		hr	
+6901	The Happy Adventurers	Lydia Miller Middleton		+acx	
+69271	The adventurous lady	J. C. Snaith		al	
+65149	The House of Adventure	Warwick Deeping		+h	
+61394	Life Incidents, in Connection with the Great Advent Movement, as Illustrated by the Three Angels of Revelation…	James White		bhr	
+65844	The Flag of the Adventurer	Sydney C. Grier		a	
+62777	Kings in Adversity	Edward S. Van Zile		h	
+59463	His Great Adventure	Robert Herrick		+a	
+74988	The tunnel thru the air: or, Looking back from 1940	William D. Gann		lrx	
+51461	A Pail of Air	Fritz Leiber		+!xy	
+780	The War in the Air	H. G. Wells		xz	
+27277	Little Brothers of the Air	Olive Thorne Miller		n	
+28226	The War in the Air; Vol. 1	Walter Alexander Raleigh		hz	6
+25997	Air Service Boys Flying for Victory; Or, Bombing the Last German Stronghold	Charles Amory Beach		ahz	
+29734	Experiments and Observations on Different Kinds of Air	Joseph Priestley		hs	
+12641	The Queen of the Air: Being a Study of the Greek Myths of Cloud and Storm	John Ruskin		fqv	
+25206	Rollo's Philosophy. [Air]	Jacob Abbott		+acs	
+73448	20 hrs., 40 min.: our flight in the Friendship : the American girl, first across the Atlantic by air, tells…	Amelia Earhart		abht	15
+6981	The Open Air	Richard Jefferies		n	
+1284	Tom Swift and His Air Scout; Or, Uncle Sam's Mastery of the Sky	Victor Appleton		+ax	
+73177	Cool air	H. P. Lovecraft		wxy	
+42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ah	
+71757	Waves and ripples in water, air, and æther: Being a course of Christmas lectures delivered at the Royal…	J. A. Fleming		s	18
+52394	The Banner Boy Scouts in the Air	George A. Warren		+ac	
+55268	How it flies: or, The conquest of the air : the story of man's endeavors to fly and of the inventions by which…	Richard Ferris		s	9
+45576	The Motor Boys Over the Rockies; Or, A Mystery of the Air	Clarence Young		+ace	
+12461	Castles in the Air	Emmuska Orczy Orczy		u	
+46117	The Dreadnought of the Air	Percy F. Westerman		!az	
+15285	The Hosts of the Air	Joseph A. Altsheler		+ah	
+28448	The campfire girls of Roselawn: or, A strange message from the air	Margaret Penrose		+ace	
+1363	Tom Swift Among the Fire Fighters; Or, Battling with Flames from the Air	Victor Appleton		+acx	
+46127	The Motor Boys Over the Ocean; Or, A Marvelous Rescue in Mid-Air	Clarence Young		+ac	
+53168	In the Royal Naval Air Service	Harold Rosher		+bhz	
+48422	Air Men o' War	Boyd Cable		hxyz	
+47901	Motor Matt's Air Ship; or, The Rival Inventors	Stanley R. Matthews		+a	
+36252	Sounding the Ocean of Air	Abbott Lawrence Rotch		s	2
+952	Tom Swift and His Air Glider; Or, Seeking the Platinum Treasure	Victor Appleton		+acx	
+12826	The Air Trust	George Allan England		+x	
+6458	Air Service Boys in the Big Battle; Or, Silencing the Big Guns	Charles Amory Beach		achz	
+45749	A Change of Air	Anthony Hope		+	
+861	The Dominion of the Air: The Story of Aerial Navigation	John M. Bacon		h	
+18117	Georges Guynemer: Knight of the Air	Henry Bordeaux		!bhz	
+45727	The Boy Aviators with the Air Raiders: A Story of the Great World War	John Henry Goldfrap		ach	
+50635	Dave Dawson with the Eighth Air Force	Robert Sidney Bowen		+!ah	
+25674	USAF Fact Sheet 95-03	United States. Air Force		hz	
+777	The mastery of the air	William J. Claxton		hz	
+75114	The new air world: The science of meteorology simplified	Willis L. Moore		s	6
+66809	Survival at Altitude for Heavy and Very Heavy Bomber Crews	United States. Army Air Forces. Air Force		hz	4
+62068	The Face of the Earth as Seen from the Air	Willis T. Lee		s	16
+70689	Slipstream: the autobiography of an air craftsman	Eugene E. Wilson		!bhz	
+51581	The Way of the Air: A Description of Modern Aviation	Edgar Charles Middleton		ahz	
+33834	Air Service Boys Over the Rhine; Or, Fighting Above the Clouds	Charles Amory Beach		+ahz	
+45308	The Adventure Girls in the Air	Clair Blank		+!ac	
+52095	Dave Dawson with the Air Corps	Robert Sidney Bowen		+!aeh	
+41458	The Gay Triangle: The Romance of the First Air Adventurers	William Le Queux		al	
+47554	Gypsies of the Air	Bess Moyer		+ac	
+55965	Air Monster	Edwin Green		a	
+35316	Dragons of the Air: An Account of Extinct Flying Reptiles	H. G. Seeley		s	3
+24570	High Adventure: A Narrative of Air Fighting in France	James Norman Hall		hz	
+20053	The Rover Boys in the Air; Or, From College Campus to the Clouds	Edward Stratemeyer		+ac	
+51335	Fresh Air Fiend	Kris Neville		+!x	
+51688	The Air of Castor Oil	Jim Harmon		+!px	
+12631	The Seven Little Sisters Who Live on the Round Ball That Floats in the Air	Jane Andrews		c	
+74171	Cities in the air	Edmond Hamilton		!xz	
+57421	Rockets, Missiles, and Spacecraft of the National Air and Space Museum, Smithsonian Institution	Lynne C. Murphy		!h	11
+48655	Dave Dashaway, Air Champion; Or, Wizard Work in the Clouds	Roy Rockwood		+ac	
+50824	The Flying Machine Boys on Secret Service; Or, The Capture in the Air	Frank Walton		+ace	
+38060	Out of the Air	Inez Haynes Gillmore		+!l	
+75637	Winged warfare: Hunting the Huns in the air	William Avery Bishop		abhz	2
+31312	Air Service Boys Over the Enemy's Lines; Or, The German Spy's Secret	Charles Amory Beach		ah	
+6908	The Air Ship Boys : Or, the Quest of the Aztec Treasure	H. L. Sayler		+ac	
+10584	Air Service Boys over the Atlantic; Or, The Longest Flight on Record	Charles Amory Beach		ah	
+33405	Familiar Talks on Science: World-Building and Life; Earth, Air and Water.	Elisha Gray		s	
+44862	Linda Carlton, Air Pilot	Edith Lavell		+ac	
+45549	The Air Mystery of Isle La Motte	E. J. Craine		+ace	
+54256	Frank Reade Jr.'s Air Wonder, The "Kite"; Or, A Six Weeks' Flight Over the Andes	Luis Senarens		+ax	
+57562	Painting by Immersion and by Compressed Air: A Practical Handbook	Arthur Seymour Jennings			13
+71771	The radio girls of Roselawn: or, A strange message from the air	Margaret Penrose		+ace	
+6827	Boy Scouts of the Air on Lost Island	Gordon Stuart		+ac	
+69682	Tom Swift circling the globe; or, The daring cruise of the Air Monarch	Victor Appleton		+ac	
+56660	You're on the Air	William Heyliger		+	
+37362	Beautiful Bulbous Plants for the Open Air	John Weathers		n	
+46606	Sir Walter Raleigh and the Air History: A Personal Recollection	H. A. Jones		+bhz	
+6082	Our Pilots in the Air	William Perry Brown		+hz	
+71081	An account of a useful discovery to distill double the usual quantity of sea-water, by blowing showers of air…	Stephen Hales		hs	
+10599	Lost in the Air	Roy J. Snell		+!a	
+55977	Flight, an epic of the air	Irwin R. Franklyn		!a	
+14665	Through the Air to the North Pole	Roy Rockwood		+ax	
+31426	Eagles of the Sky; Or, With Jack Ralston Along the Air Lanes	Ambrose Newcomb		a	
+70323	Exploration of Aïr: Out of the world north of Nigeria	Angus Buchanan		at	3
+39849	Gearr-sgeoil air Sir Seoras Uilleam Ros	Alexander Fraser	gla	+bh	
+33976	Jane, Stewardess of the Air Lines	Ruthe S. Wheeler		+a	
+35808	The Boy Scouts of the Air in Indian Land	Gordon Stuart		+ac	
+36443	King of the Air; Or, To Morocco on an Aeroplane	Herbert Strang		+a	
+35132	The Promise of Air	Algernon Blackwood			
+23418	Desert Air	Robert Hichens		+	
+67493	Tales of the Air Mail Pilots	Burt M. McConnell		!ah	3
+67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e	
+68813	Josiah in New York; or, A coupon from the Fresh Air Fund	James Otis		ac	
+63122	Geography of the Air	A. W. Greely		s	
+76025	Joe Strong on the high wire: or, Motor-cycle perils of the air	Vance Barnum		+ac	
+29069	Poisoned Air	S. P. Meek		+!ex	
+73477	The terrors of the upper air	Frank Orndorff		+!aexy	
+74709	A knight of the air: or, The aerial rivals	Henry Tracey Coxwell		a	
+73976	Air Service boys flying for France: or, The young heroes of the Lafayette Escadrille	Charles Amory Beach		ah	
+26106	U.S. Patent 4,293,314: Gelled Fuel-Air Explosive	Bertram O. Stull		hsz	
+75112	The air splasher	Richard Howells Watkins		+a	
+71315	How to get an air job	Jack Byrne		!i	
+58770	Beryl of the Biplane: Being the Romance of an Air-Woman of To-Day	William Le Queux		al	
+62640	The History and Romance of Air Mail Stamps	Emil Bruechig		+ahjz	
+66799	Ditching Procedure, B-29s with Four-Gun Turret	United States. Army Air Forces		hz	
+61030	Technical School, Sioux Falls Army Air Field	Northwestern Bell Telephone Company		h	
+71708	The Bird boys: Or, the young sky pilots' first air voyage	John Luther Langworthy		+ac	
+74130	Prize of the air	Ben Conlon		+al	
+77592	Buckin' the air	Bud La Mar			
+77176	In mid-air	R. J. McSwiney			
+66251	Is Tomorrow Hitler's? 200 Questions on the Battle of Mankind	H. R. Knickerbocker		h	
+20590	Letters & Lettering: A Treatise with 200 Examples	Frank Chouteau Brown		j	10
+75178	Across the sub-Arctics of Canada: A journey of 3,200 miles by canoe and snowshoe through the Barren Lands	J. W. Tyrrell		aht	4
+66198	Notes and Queries, Number 200, August 27, 1853			h	
+26651	The Flaming Jewel	Robert W. Chambers		+e	
+53669	Portable Flame Thrower M2-2	United States. War Department		hz	5
+39279	Mysterious Psychic Forces	Camille Flammarion		pqs	
+43835	Lumen	Camille Flammarion		q	
+23664	Flamsted quarries	Mary E. Waller			
+591	Flame and Shadow	Sara Teasdale		o	
+25531	Representative Plays by American Dramatists: 1856-1911: The Moth and the Flame	Clyde Fitch		d	
+42245	Thunder and Lightning	Camille Flammarion		ns	
+41941	Urania	Camille Flammarion		lx	3
+41905	Captives of the Flame	Samuel R. Delany		+x	
+45842	The erratic flame	Ysabel De Teresa		+!	
+45898	The Thread of Flame	Basil King		+	
+33941	The Methods of Glass Blowing and of Working Silica in the Oxy-Gas Flame	W. A. Shenstone			
+60601	The Flame	Gabriele D'Annunzio			
+36495	Astronomical Myths: Based on Flammarions's "History of the Heavens"	J. F. Blake and Camille Flammarion		fhsv	8
+15927	The Vehement Flame	Margaret Wade Campbell Deland		+l	
+33234	Shadows of Flames: A Novel	Amélie Rives		+	
+19585	De Wereld vóór de schepping van den mensch	Camille Flammarion	nl	hs	24
+42016	The Purple Flame	Roy J. Snell		+!a	
+40176	Pippin; A Wandering Flame	Laura Elizabeth Howe Richards		+l	
+4702	The Flaming Forest	James Oliver Curwood		+a	
+21119	Flaming June	George de Horne Vaizey		+	
+43124	The Flaming Sword in Serbia and Elsewhere	M. A. Stobart		bhz	3
+57489	Omega: The Last days of the World	Camille Flammarion		x	5
+23380	Fighting the Flames	R. M. Ballantyne		ah	
+52123	Poèmes (nouvelle série): Les soirs, Les débacles, Les flambeaux noirs	Emile Verhaeren	fr	o	
+17180	The Riddle of the Frozen Flame	Mary E. Hanshew and Thomas W. Hanshew		+e	
+43244	Dante e gli Ebrei: Studio	Flaminio Servi	it	ho	
+52240	The Inner Flame: A Novel	Clara Louise Burnham		+l	
+52933	Uranie	Camille Flammarion	fr	qx	3
+30445	The Flamp, The Ameliorator, and The Schoolboy's Apprentice	E. V. Lucas		+acy	
+61582	Flaming Youth	Samuel Hopkins Adams		+!	
+75417	The story of Flamenca: The first modern novel, arranged from the Provençal original of the Thirteenth Century…			hl	
+2889	Flametti: oder vom Dandysmus der Armen	Hugo Ball	de		
+37083	Through Shot and Flame	J. D. Kestell		bhz	
+15746	The Flamingo Feather	Kirk Munroe		ach	
+32038	The Flaming Mountain: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+64764	Flame-Jewel of the Ancients	Edwin L. Graber		x	
+69562	Gas and flame in modern warfare	Samuel James Manson Auld		!hz	
+62321	The Flame Breathers	Ray Cummings		+!x	
+29293	Priestess of the Flame	Sewell Peaslee Wright		+!x	
+34008	Poèmes: Les bords de la route. Les Flamandes. Les Moines	Emile Verhaeren	fr	o	
+69721	The flame-gatherers	Margaret Horton Potter		h	
+63897	Dread-Flame of M'Tonak	Henry Hasse		+!x	
+74239	Dreams of an astronomer	Camille Flammarion		qx	
+14253	Flames	Robert Hichens		+q	
+62218	City of the Living Flame	Henry Hasse		+!x	
+32411	Queen of the Flaming Diamond	Leroy Yerxa		+ax	
+61369	Out of the Flame	Osbert Sitwell		!o	
+60930	Komet und Erde: Eine astronomische Erzählung	Camille Flammarion	de	sx	
+61717	The Space Flame	Alexander M. Phillips		+!x	
+14399	Ce que disait la flamme	Hector Bernier	fr	+	
+35069	The Sign of Flame	E. Werner			
+58042	Princess White Flame	Gertrude Crownfield		+acfx	
+29936	Flamedown	H. B. Fyfe		+!ux	
+65982	Flames of the Storm	W. C. Tuttle		+!a	
+77380	Granada in Flammen: Roman	Ludwig Huna	de		
+63713	Land Beyond the Flame	Evelyn Goldstein		+x	
+77461	Le second voyage de Vasco da Gama à Calicut: relation flamande éditée vers MDIV reproduite avec une…		fr		
+78209	The immortal flame	Marie Bjelke Petersen		!	
+33102	Bloodletting Instruments in the National Museum of History and Technology	Audrey B. Davis and Toby A. Appel		h	13
+7478	Toby Tyler; Or, Ten Weeks with a Circus	James Otis		ac	
+53133	The High Toby	H. B. Marriott Watson		+ael	
+68699	Dusky Dick: or, Old Toby Castor's great campaign	Jos. E. Badger		+ah	
+46234	Guingamor, Lanval, Tyolet, Bisclaveret: Four lais rendered into English prose	de France Marie		fhv	
+75496	Työlakko: Näytelmä kolmessa näytöksessä	Urho Wiljo Walakorpi	fi	!d	
+12565	An Account of the English Colony in New South Wales, Volume 1	David Collins and Philip Gidley King		h	2
+63532	Within a Budding Grove	Marcel Proust			
+14137	A Compilation of the Messages and Papers of the Presidents. Volume 8, part 2: Grover Cleveland	Grover Cleveland		h	
+15863	A Compilation of the Messages and Papers of the Presidents. Volume 8, part 3: Grover Cleveland, First Term	Grover Cleveland		bh	
+56060	Presidential Problems	Grover Cleveland		bh	
+47177	The Sunbonnet Babies in Italy	Eulalie Osgood Grover		+!act	7
+61852	Kittens and Cats: A First Reader	Eulalie Osgood Grover		+!c	3
+45155	The Overall Boys in Switzerland	Eulalie Osgood Grover		+!ac	7
+44808	Betty Lee, Senior	Harriet Pyne Grove		+c	
+46375	The Phantom Treasure	Harriet Pyne Grove		+c	
+51692	Ann Crosses a Secret Trail	Harriet Pyne Grove		+c	
+54971	The S. P. Mystery	Harriet Pyne Grove		+ac	
+44804	Betty Lee, Junior	Harriet Pyne Grove		+c	
+45530	The Secret of Steeple Rocks	Harriet Pyne Grove		+a	
+75119	Report on the geology of the Henry Mountains	Grove Karl Gilbert		s	11
+37661	The War of the Axe; Or, Adventures in South Africa	J. Percy Groves		a	
+5029	State of the Union Addresses	Grover Cleveland		h	
+6111	Over Prairie Trails	Frederick Philip Grove		bnt	
+29631	Journal of a Residence at Bagdad	Anthony Norris Groves		bh	
+35351	Fishing and Shooting Sketches	Grover Cleveland		n	3
+24293	Christian Devotedness	Anthony Norris Groves		r	
+62903	Greycliff Heroines	Harriet Pyne Grove		+c	
+28365	Rural Problems of Today	Ernest R. Groves		p	
+62079	Cathalina at Greycliff	Harriet Pyne Grove		+ch	
+62654	The Greycliff Girls in Camp	Harriet Pyne Grove		+ac	
+62442	Greycliff Wings	Harriet Pyne Grove		+ac	
+68159	Good citizenship	Grover Cleveland		h	
+37022	The awful Australian	Montague Grover		u	
+34605	Betty Lee, Freshman	Harriet Pyne Grove		+c	
+66779	The Strange Likeness	Harriet Pyne Grove		+c	
+67359	Comparison of Woods for Butter Boxes	Grover Dean Turnbow		!s	
+34728	Betty Lee, Sophomore	Harriet Pyne Grove		+c	
+35016	A Letter to Grover Cleveland	Lysander Spooner		q	
+34603	Epidemics Examined and Explained: or, Living Germs Proved by Analogy to be a Source of Disease	John Grove		hqs	
+62063	The Girls of Greycliff	Harriet Pyne Grove		+c	
+29205	Grove of the Unborn	Lyn Venable		x	
+59760	The Detective's Clew: Or, The Tragedy of Elm Grove	O. S. Adams		+e	
+42225	The Ordeal of Mark Twain	Van Wyck Brooks		!b	
+42221	The World of H.G. Wells	Van Wyck Brooks		!	
+47613	The Mystery Hunters at the Haunted Lodge	Capwell Wyckoff		+ace	
+53774	The Mercer Boys in the Ghost Patrol	Capwell Wyckoff		+acw	
+55335	The Mercer Boys' Cruise in the Lassie	Capwell Wyckoff		+ac	
+55560	The Mercer Boys' Mystery Case	Capwell Wyckoff		+ace	
+64493	The Workers: An Experiment in Reality. The West	Walter A. Wyckoff		bh	4
+9967	Mr. Waddington of Wyck	May Sinclair		+	
+53673	The Mercer Boys on a Treasure Hunt	Capwell Wyckoff		+ac	
+75217	In the camp of the Black Rider	Capwell Wyckoff		+ac	
+57509	The Mercer Boys at Woodcrest	Capwell Wyckoff		+ce	
+64400	The Workers: An Experiment in Reality. The East	Walter A. Wyckoff		bh	
+59443	A Day with a Tramp, and Other Days	Walter A. Wyckoff		bh	
+61403	Spiro Mounds: Prehistoric Gateway ... Present-Day Enigma	Don G. Wyckoff and D. E. Peterson		h	
+49437	Páginas escogidas	Antonio Machado	es	o	
+60100	Anthony Trollope; His Work, Associates and Literary Originals	T. H. S. Escott		b	
+61407	The Escorial: a historical and descriptive account of the Spanish royal palace, monastery and mausoleum	Albert Frederick Calvert		hj	
+43276	Almacen de recetas escogidas y probadas		es	k	
+39001	Social Transformations of the Victorian Age: A Survey of Court and Country	T. H. S. Escott		h	
+74908	Cuentos escogidos	Guy de Maupassant	es	y	
+29394	Historia alegre de Portugal: leitura para o povo e para as escolas	Manuel Pinheiro Chagas	pt	h	
+39444	Páginas escogidas	Armando Palacio Valdés	es		
+48212	Le feu (Journal d'une Escouade)	Henri Barbusse	fr	+hz	
+70820	Blair of Balaclava: A hero of the Light Brigade	Escott Lynn		ah	2
+50458	The Toxins and Venoms and Their Antibodies	M. Emm. Pozzi-Escot		s	
+21066	Harry Escombe: A Tale of Adventure in Peru	Harry Collingwood		a	
+28364	Bases para a unificação da ortografia que deve ser adoptada nas escolas e publicações oficiais		pt		
+60927	Comedias escogidas	Leandro Fernández de Moratín and Molière	es	d	
+25593	Contos escolhidos de D. Antonio de Trueba	Antonio de Trueba	pt	y	
+75133	El conde de Candespina (1 de 2): novela histórica original	Patricio de la Escosura	es	h	
+44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es		
+75134	El conde de Candespina (2 de 2): novela histórica original	Patricio de la Escosura	es	h	
+24844	O Ensino da Historia da Arte nos Lyceus e as excursões escolares	Joaquim de Vasconcellos	pt	hj	
+75973	Ni rey ni roque (1-2 de 4): episodio histórico del reinado de Felipe II, año de 1595	Patricio de la Escosura	es	h	
+75974	Ni rey ni roque (3-4 de 4): episodio histórico del reinado de Felipe II, año de 1595	Patricio de la Escosura	es	h	
+64205	La civiltà del secolo del Rinascimento in Italia, Volume I	Jacob Burckhardt	it	h	
+50306	Rinaldo ardito: Frammenti inediti pubblicati sul manoscritto originale	Lodovico Ariosto	it	aflov	
+51706	La vita Italiana nel Rinascimento: Conferenze tenute a Firenze nel 1892		it	h	
+64206	La civiltà del secolo del Rinascimento in Italia, Volume II	Jacob Burckhardt	it	h	
+36699	Barnaby: A Novel	Rina Ramsay		+	
+39148	How Justice Grew: Virginia Counties, An Abstract of Their Formation	Martha W. Hiden		!h	
+77014	Select works of Porphyry: Containing his four books on abstinence from animal food; his treatise on the…	Porphyry		qr	
+44948	Abstracts of Papers Read at the First International Eugenics Congress	International Eugenics Congress		s	
+55064	An Abstract of the Proceedings of the Select Committee of the House of Commons, Appointed Session, 1849, to…	Peninsular and Oriental Steam Navigation Company and Great Britain. Parliament. House of Commons. Select Committee to Inquire into the Contract Packet Service		h	
+42937	Einfache Erzählung von dem schrecklichen Absturze des Schrofenberges und der dadurch erfolgten Verwüstung bei…	Sebastian Dachauer	de	h	
+41656	Tom Moore: An Unhistorical Romance	Theodore Burt Sayre		+l	
+68443	Comedias, tomo 1 de 3: Los Acarnienses, los Caballeros, las Nubes	Aristophanes	es	d	
+48684	Analectabiblion, Tome 2 (of 2)	Auguste François Louis Scipion de Grimoard Beauvoir Du Roure	fr		
+48683	Analectabiblion, Tome 1 (of 2)	Auguste François Louis Scipion de Grimoard Beauvoir Du Roure	fr		
+76390	Matrimonis a Montserrat ó Buscant la perduda: Anada en dos actes i en diferents quadros	Conrad Roure	ca	+du	
+39178	"Der Tag"; or, The Tragic Man	J. M. Barrie		+d	
+52016	Ein Tag; Ivar Bye: Zwei Erzählungen	Bjørnstjerne Bjørnson	de	+y	
+72801	Tag und Nacht: Der Stunden schneller Wechsellauf vom Morgengrauen bis Mitternacht		de	+o	4
+43570	Der jüngste Tag: Ein groteskes Spiel	Leo Matthias	de	+!d	
+77701	Ueber den Umgang mit Menschen	Adolf Knigge	de		
+47939	Nicht der Mörder, der Ermordete ist schuldig: Eine Novelle	Franz Werfel	de		
+50293	Das Glück ist immer da! Heitere Geschichten und Plaudereien	Otto Ernst Schmidt	de	uy	
+64525	Schön ist die Jugend: Zwei Erzählungen	Hermann Hesse	de	!y	
+51303	Seefahrt ist not!	Gorch Fock	de		
+35176	Der Mensch ist gut	Leonhard Frank	de	!	
+25783	Experimentelle Untersuchungen über die Frage »Ist die Furcht vor Krankheitsübertragung durch das Telephon…	Carl Weiss	de	s	
+31713	Geschichte der Ilchane, das ist der Mongolen in Persien	Joseph Hammer-Purgstall	de	h	
+11139	Haabløse Slægter	Herman Bang	da	+	
+73963	Ut stiltme en stoarm: LXXV Sonetten	Douwe Kalma	fy	o	
+68878	Deklaracio	Takeo Arishima	eo		

@@ -1,22 +1,22 @@
-58117	Musical Instruments, Historic, Rare and Unique	Alfred J. Hipkins		hj
-71701	Repton and its neighbourhood: a descriptive guide of the archæology, &c. of the district	F. C. Hipkins		h
-74883	Poems from the Divan of Hafiz	Ḥāfiẓ		o
-49716	Sonnets from Hafez & Other Verses	Elizabeth Bridges Daryush and Ḥāfiẓ		!o
-51392	Hafiz in London	Justin H. McCarthy		o
-77453	Songs of Hafiz	Ḥāfiẓ		!
-41998	Pottery of the ancient Pueblos. (1886 N 04 / 1882-1883 (pages 257-360))	William Henry Holmes		j
-64637	Doomsday 257 A.G.!	Bryce Walton		!ax
-53468	Pam and the Countess	E. E. Cowper		+ac
-48372	A Canadian Farm Mystery; Or, Pam the Pioneer	Bessie Marchant		+ace
-45666	Little Peter: A Christmas Morality for Children of any Age	Lucas Malet		c
-12686	Murder in Any Degree	Owen Johnson		+
-78830	On yacht etiquette: What to do, and how to do it; courtesies, discipline, ceremonies and routine for any and…	Howard Patterson		
-76744	Round the world in any number of days	Maurice Baring		t
-36368	If Any Man Sin	H. A. Cody		+
-43652	Les mystères d'Udolphe	Ann Ward Radcliffe	fr	w
-33781	I misteri del castello d'Udolfo, vol. 1	Ann Ward Radcliffe	it	hw
-33782	I misteri del castello d'Udolfo, vol. 2	Ann Ward Radcliffe	it	elw
-33783	I misteri del castello d'Udolfo, vol. 3	Ann Ward Radcliffe	it	w
-33784	I misteri del castello d'Udolfo, vol. 4	Ann Ward Radcliffe	it	lw
-18955	Hiwaga ng Pagibig	Balbino B. Nanong	tl	l
-15226	Nanon	George Sand	fr	
+58117	Musical Instruments, Historic, Rare and Unique	Alfred J. Hipkins		hj	9
+71701	Repton and its neighbourhood: a descriptive guide of the archæology, &c. of the district	F. C. Hipkins		h	
+74883	Poems from the Divan of Hafiz	Ḥāfiẓ		o	
+49716	Sonnets from Hafez & Other Verses	Elizabeth Bridges Daryush and Ḥāfiẓ		!o	
+51392	Hafiz in London	Justin H. McCarthy		o	
+77453	Songs of Hafiz	Ḥāfiẓ		!	
+41998	Pottery of the ancient Pueblos. (1886 N 04 / 1882-1883 (pages 257-360))	William Henry Holmes		j	10
+64637	Doomsday 257 A.G.!	Bryce Walton		!ax	
+53468	Pam and the Countess	E. E. Cowper		+ac	
+48372	A Canadian Farm Mystery; Or, Pam the Pioneer	Bessie Marchant		+ace	
+45666	Little Peter: A Christmas Morality for Children of any Age	Lucas Malet		c	
+12686	Murder in Any Degree	Owen Johnson		+	
+78830	On yacht etiquette: What to do, and how to do it; courtesies, discipline, ceremonies and routine for any and…	Howard Patterson			
+76744	Round the world in any number of days	Maurice Baring		t	3
+36368	If Any Man Sin	H. A. Cody		+	
+43652	Les mystères d'Udolphe	Ann Ward Radcliffe	fr	w	2
+33781	I misteri del castello d'Udolfo, vol. 1	Ann Ward Radcliffe	it	hw	
+33782	I misteri del castello d'Udolfo, vol. 2	Ann Ward Radcliffe	it	elw	
+33783	I misteri del castello d'Udolfo, vol. 3	Ann Ward Radcliffe	it	w	
+33784	I misteri del castello d'Udolfo, vol. 4	Ann Ward Radcliffe	it	lw	
+18955	Hiwaga ng Pagibig	Balbino B. Nanong	tl	l	
+15226	Nanon	George Sand	fr		

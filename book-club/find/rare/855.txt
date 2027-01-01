@@ -1,46 +1,46 @@
-60687	The Magician's Own Book, or, the Whole Art of Conjuring	George Arnold and Frank Cahill		
-35919	Les cahiers du Capitaine Coignet (1799-1815)	Jean-Roch Coignet	fr	+bhz
-23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	pt	o
-70144	Mes cahiers rouges au temps de la Commune	Maxime Vuillaume	fr	+h
-71330	Fábulas—folhas cahidas	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	fov
-18986	Response in the Living and Non-Living	Jagadis Chandra Bose		s
-40050	Life Movements in Plants, Volume II	Jagadis Chandra Bose		s
-48280	Life Movements in Plants, Volume I	Jagadis Chandra Bose		s
-45956	Tagebuch eines bösen Buben	Metta Victoria Fuller Victor	de	+cu
-66132	Du Bose Heyward: A Critical and Biographical Sketch	Hervey Allen		b
-19856	A Study of Pueblo Architecture: Tusayan and Cibola	Victor Mindeleff and Cosmos Mindeleff		hj
-71003	Tusayan katcinas	Jesse Walter Fewkes		r
-70076	The Tusayan ritual: A study on the influence of environment on aboriginal cults	Jesse Walter Fewkes		frv
-48952	Phases of Irish History	Eoin Mac Neill		h
-41380	The History of Burke and Hare, and of the Resurrectionist Times	George Mac Gregor		hz
-33883	Friend Mac Donald	Max O'Rell		tu
-74521	The Prospector, and The Silver Queen	Cy Warman and Fitz-Mac		
-59406	King Penda's Captain: A Romance of Fighting in the Days of the Anglo-Saxons	Mac Kenzie Mac Bride		ahl
-11395	Cheerful—By Request	Edna Ferber		+!
-69439	Physiological economy in nutrition, with special reference to the minimal proteid requirement of the healthy…	R. H. Chittenden		+s
-3314	The City That Was: A Requiem of Old San Francisco	Will Irwin		h
-75050	Brief biographies from American history, for the fifth and sixth grades: Required by the syllabus for…	Edna Henry Lee Turpin		bch
-10131	Required Poems for Reading and Memorizing			+co
-21919	Teachers' outlines for studies in English, based on the requirements for admission to college	Gilbert Sykes Blakely		
-72180	Requiem	Edmond Hamilton		+!x
-69860	Médée: tragédie	Hilaire Bernard de Requeleyne Longepierre	fr	+dfv
-22659	Rede, gehalten bei der Eröffnung der Versammlung deutscher Naturforscher und Ärzte in Berlin, am 18. September…	Alexander von Humboldt	de	s
-47438	Elementary Instruction in the Art of Illuminating and Missal Painting on Vellum	D. Laurent de Lara		j
-75328	Els vells: Drama en tres actes	Ignasi Iglesias	ca	+d
-15956	Vellenaux: a novel	E. W. Forrest		h
-32691	El Tresor del Vell Cavaller	Erckmann-Chatrian	ca	a
-39320	Traité des eunuques	Charles Ancillon	fr	hq
-36579	Teaching the Child Patriotism	Kate Upson Clark		
-17228	"Swingin round the cirkle": His ideas of men, politics, and things, as set forth in his letters to the public…	David Ross Locke		u
-70448	Tokology: A book for every woman	Alice B. Stockham		
-17713	Ars grammaticae Iaponicae linguae	Diego Collado	la	
-56512	Schiff vor Anker: Erzählungen	Gorch Fock	de	+!ay
-23592	Breakaway	Stanley Gimble		+xy
-51593	Essays Literary, Critical and Historical	Thomas O'Hagan		
-69544	The exploits of Captain O'Hagan	Sax Rohmer		!au
-37154	Songs of Heroic Days	Thomas O'Hagan		ho
-35657	Eaux printanières	Ivan Sergeevich Turgenev	fr	
-23589	La cité des eaux	Henri de Régnier	fr	
-68312	Sous les eaux tumultueuses	Dora Melegari	fr	q
-59374	Die Steinbergs: Eine Erzählung aus der Zeit der Befreiungskriege	Josephine Siebe	de	h
-60987	Sulikki: Kertomus pakanuuden viime ajoilta Hämeessä	Johan Albert Bergman	fi	h
+60687	The Magician's Own Book, or, the Whole Art of Conjuring	George Arnold and Frank Cahill			5
+35919	Les cahiers du Capitaine Coignet (1799-1815)	Jean-Roch Coignet	fr	+bhz	
+23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	pt	o	
+70144	Mes cahiers rouges au temps de la Commune	Maxime Vuillaume	fr	+h	
+71330	Fábulas—folhas cahidas	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	fov	
+18986	Response in the Living and Non-Living	Jagadis Chandra Bose		s	
+40050	Life Movements in Plants, Volume II	Jagadis Chandra Bose		s	4
+48280	Life Movements in Plants, Volume I	Jagadis Chandra Bose		s	7
+45956	Tagebuch eines bösen Buben	Metta Victoria Fuller Victor	de	+cu	3
+66132	Du Bose Heyward: A Critical and Biographical Sketch	Hervey Allen		b	
+19856	A Study of Pueblo Architecture: Tusayan and Cibola	Victor Mindeleff and Cosmos Mindeleff		hj	9
+71003	Tusayan katcinas	Jesse Walter Fewkes		r	4
+70076	The Tusayan ritual: A study on the influence of environment on aboriginal cults	Jesse Walter Fewkes		frv	
+48952	Phases of Irish History	Eoin Mac Neill		h	
+41380	The History of Burke and Hare, and of the Resurrectionist Times	George Mac Gregor		hz	
+33883	Friend Mac Donald	Max O'Rell		tu	
+74521	The Prospector, and The Silver Queen	Cy Warman and Fitz-Mac			4
+59406	King Penda's Captain: A Romance of Fighting in the Days of the Anglo-Saxons	Mac Kenzie Mac Bride		ahl	
+11395	Cheerful—By Request	Edna Ferber		+!	
+69439	Physiological economy in nutrition, with special reference to the minimal proteid requirement of the healthy…	R. H. Chittenden		+s	
+3314	The City That Was: A Requiem of Old San Francisco	Will Irwin		h	
+75050	Brief biographies from American history, for the fifth and sixth grades: Required by the syllabus for…	Edna Henry Lee Turpin		bch	3
+10131	Required Poems for Reading and Memorizing			+co	
+21919	Teachers' outlines for studies in English, based on the requirements for admission to college	Gilbert Sykes Blakely			
+72180	Requiem	Edmond Hamilton		+!x	
+69860	Médée: tragédie	Hilaire Bernard de Requeleyne Longepierre	fr	+dfv	
+22659	Rede, gehalten bei der Eröffnung der Versammlung deutscher Naturforscher und Ärzte in Berlin, am 18. September…	Alexander von Humboldt	de	s	
+47438	Elementary Instruction in the Art of Illuminating and Missal Painting on Vellum	D. Laurent de Lara		j	2
+75328	Els vells: Drama en tres actes	Ignasi Iglesias	ca	+d	
+15956	Vellenaux: a novel	E. W. Forrest		h	
+32691	El Tresor del Vell Cavaller	Erckmann-Chatrian	ca	a	
+39320	Traité des eunuques	Charles Ancillon	fr	hq	
+36579	Teaching the Child Patriotism	Kate Upson Clark			
+17228	"Swingin round the cirkle": His ideas of men, politics, and things, as set forth in his letters to the public…	David Ross Locke		u	3
+70448	Tokology: A book for every woman	Alice B. Stockham			
+17713	Ars grammaticae Iaponicae linguae	Diego Collado	la		
+56512	Schiff vor Anker: Erzählungen	Gorch Fock	de	+!ay	
+23592	Breakaway	Stanley Gimble		+xy	
+51593	Essays Literary, Critical and Historical	Thomas O'Hagan			
+69544	The exploits of Captain O'Hagan	Sax Rohmer		!au	
+37154	Songs of Heroic Days	Thomas O'Hagan		ho	
+35657	Eaux printanières	Ivan Sergeevich Turgenev	fr		
+23589	La cité des eaux	Henri de Régnier	fr		
+68312	Sous les eaux tumultueuses	Dora Melegari	fr	q	
+59374	Die Steinbergs: Eine Erzählung aus der Zeit der Befreiungskriege	Josephine Siebe	de	h	2
+60987	Sulikki: Kertomus pakanuuden viime ajoilta Hämeessä	Johan Albert Bergman	fi	h	

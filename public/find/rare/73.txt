@@ -3,535 +3,535 @@ lets-read/08d65fe8-f06e-4d53-bcad-eca904a22d22	Neema's Birthday	Let’s Read		+A
 lets-read/42c330f2-0f0d-4d3d-b76b-8de696994863	The Birthday Present	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/42c330f2-0f0d-4d3d-b76b-8de696994863/The-Birthday-Present_eng_PORTRAIT_V12024.04.03T150256+0000.pdf	https://letsread-images.hamropatro.com/B48NybOy5Ux4O_fgjVA09I8g5ts=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/1d388990-5be6-45ae-be33-c86ec3daacdc.jpg
 lets-read/fddde1e5-61ec-410b-b80f-d2e869b52c2e	Puppy's Birthday Party	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/fddde1e5-61ec-410b-b80f-d2e869b52c2e/Puppys-Birthday-Party_eng_PORTRAIT_V12024.04.03T151106+0000.pdf	https://letsread-images.hamropatro.com/cv1y8vrXCaipsk2YJu-7RTBVL4o=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/4b3291d0-8241-4d7c-8b4e-285d44c7b6c5.jpg
 lets-read/3002cadd-afde-4346-8ef4-a3f4b095a75e	The Birthday Chocolate	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3002cadd-afde-4346-8ef4-a3f4b095a75e/The-Birthday-Chocolate_eng_PORTRAIT_V12024.04.03T150512+0000.pdf	https://letsread-images.hamropatro.com/T7EXdWN9iiet_boMcoOMKb2ejf4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2288f3c8-db2e-489b-a773-20675860289f.jpg
-51880	Buddhist birth stories; or, Jataka tales, Volume 1			frvy
-24781	The Birth of Yugoslavia, Volume 2	Henry Baerlein		!h
-27591	The Birthright	Joseph Hocking		+l
-22414	The Birth of Yugoslavia, Volume 1	Henry Baerlein		!h
-21267	Lincoln's Birthday: a comprehensive view of Lincoln as given in the most noteworthy essays, orations and…			!bh
-31257	Dainty's Cruel Rivals; Or, The Fatal Birthday	Alex. McVeigh Miller		l
-54506	The Birth and Babyhood of the Telephone	Thomas Augustus Watson		bh
-40977	The Life of Abraham Lincoln, from His Birth to His Inauguration as President	Ward Hill Lamon		bh
-31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fov
-54599	The Case for Birth Control: A Supplementary Brief and Statement of Facts	Margaret Sanger		!
-46984	The Gâtakamâlâ; Or, Garland of Birth-Stories	Aryasura		frv
-71074	The legend of Perseus, Volume 1 (of 3): The supernatural birth	Edwin Sidney Hartland		fv
-56571	The Birth of Civilization in the Near East	Henri Frankfort		h
-26036	The Sylvan Cabin: A Centenary Ode on the Birth of Lincoln, and Other Verse	Edward Smyth Jones		!o
-55592	Good stories for great birthdays	Frances Jenkins Olcott		!chy
-15140	Washington's Birthday: its history, observance, spirit, and significance as related in prose and verse, with a…			!h
-43428	Kensington Palace, the birthplace of the Queen	Ernest Law		hj
-581	Ginx's Baby: His Birth and Other Misfortunes; a Satire	Edward Jenkins		u
-44229	The Birth of the Nation, Jamestown, 1607	Sara Agnes Rice Pryor		h
-35791	Babylonian-Assyrian Birth-Omens and Their Cultural Significance	Morris Jastrow		fhr
-14478	The Story of the American Legion: The Birth of the Legion	George Seay Wheat		hz
-29972	The Fathers of Confederation: A Chronicle of the Birth of the Dominion	A. H. U. Colquhoun		h
-54858	The Historical Evidence for the Virgin Birth	Vincent Taylor		!hr
-43569	Bobby in Search of a Birthday	Lebbeus Mitchell		+!c
-10621	Birthright: A Novel	T. S. Stribling		!
-66192	The Myth of the Birth of the Hero: A psychological interpretation of mythology	Otto Rank		fpv
-47630	Birth of a Reformation; Or, The Life and Labors of Daniel S. Warner	A. L. Byers		bhr
-13298	The California Birthday Book			o
-30639	Border, Breed Nor Birth	Mack Reynolds		!xz
-57835	George Washington Birthplace National Monument, Virginia	J. Paul Hudson		h
-69287	Aus dem Leben der Antike	Theodor Birt	de	h
-55078	The Birthplace	Henry James		
-68641	The descent of the sun: A cycle of birth			fvx
-35694	Voices; Birth-Marks; The Man and the Elephant	Mathew Joseph Holt		
-62103	The American Spirit in the Writings of Americans of Foreign Birth			
-21901	The Birthday Party: A Story for Little Folks	Oliver Optic		+c
-18534	The Hurricane Guide	William Radcliff Birt		s
-76901	Birth control laws: shall we keep them, change them, or abolish them	Mary Ware Dennett		h
-26793	The Expedition to Birting's Land, and Other Ballads			+fov
-16614	The Birth-Time of the World and Other Scientific Essays	John Joly		s
-18287	Songs of the Springtides and Birthday Ode	Algernon Charles Swinburne		o
-73659	Lily's birthday	Madeline Leslie		c
-8773	Birth Control: A Statement of Christian Doctrine against the Neo-Malthusians	Halliday Sutherland		!qr
-15412	The Virgin-Birth of Our Lord	B. W. Randolph		hr
-61637	Debate on birth control. Margaret Sanger and Winter Russell	Margaret Sanger and Winter Russell		!h
-68350	Address of President Roosevelt on the occasion of the celebration of the hundredth anniversary of the birth of…	Theodore Roosevelt		h
-66379	Birthday Present	Arnold Marmor		+!elx
-59329	Birthright	April Smith		+x
-76384	Charity's birthday text	Agnes Giberne		+c
-61495	Dutch Methods of Birth Control	Margaret Sanger		!
-73050	Birth control and the state: A plea and a forecast	C. P. Blacker		!q
-34142	By Birth a Lady	George Manville Fenn		
-57051	Rooman miehä: Maailmankuva elämäkertoina	Theodor Birt	fi	bh
+51880	Buddhist birth stories; or, Jataka tales, Volume 1			frvy	
+24781	The Birth of Yugoslavia, Volume 2	Henry Baerlein		!h	
+27591	The Birthright	Joseph Hocking		+l	
+22414	The Birth of Yugoslavia, Volume 1	Henry Baerlein		!h	
+21267	Lincoln's Birthday: a comprehensive view of Lincoln as given in the most noteworthy essays, orations and…			!bh	
+31257	Dainty's Cruel Rivals; Or, The Fatal Birthday	Alex. McVeigh Miller		l	
+54506	The Birth and Babyhood of the Telephone	Thomas Augustus Watson		bh	3
+40977	The Life of Abraham Lincoln, from His Birth to His Inauguration as President	Ward Hill Lamon		bh	3
+31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fov	
+54599	The Case for Birth Control: A Supplementary Brief and Statement of Facts	Margaret Sanger		!	3
+46984	The Gâtakamâlâ; Or, Garland of Birth-Stories	Aryasura		frv	
+71074	The legend of Perseus, Volume 1 (of 3): The supernatural birth	Edwin Sidney Hartland		fv	
+56571	The Birth of Civilization in the Near East	Henri Frankfort		h	5
+26036	The Sylvan Cabin: A Centenary Ode on the Birth of Lincoln, and Other Verse	Edward Smyth Jones		!o	
+55592	Good stories for great birthdays	Frances Jenkins Olcott		!chy	2
+15140	Washington's Birthday: its history, observance, spirit, and significance as related in prose and verse, with a…			!h	
+43428	Kensington Palace, the birthplace of the Queen	Ernest Law		hj	8
+581	Ginx's Baby: His Birth and Other Misfortunes; a Satire	Edward Jenkins		u	
+44229	The Birth of the Nation, Jamestown, 1607	Sara Agnes Rice Pryor		h	2
+35791	Babylonian-Assyrian Birth-Omens and Their Cultural Significance	Morris Jastrow		fhr	
+14478	The Story of the American Legion: The Birth of the Legion	George Seay Wheat		hz	
+29972	The Fathers of Confederation: A Chronicle of the Birth of the Dominion	A. H. U. Colquhoun		h	
+54858	The Historical Evidence for the Virgin Birth	Vincent Taylor		!hr	
+43569	Bobby in Search of a Birthday	Lebbeus Mitchell		+!c	
+10621	Birthright: A Novel	T. S. Stribling		!	2
+66192	The Myth of the Birth of the Hero: A psychological interpretation of mythology	Otto Rank		fpv	
+47630	Birth of a Reformation; Or, The Life and Labors of Daniel S. Warner	A. L. Byers		bhr	4
+13298	The California Birthday Book			o	
+30639	Border, Breed Nor Birth	Mack Reynolds		!xz	
+57835	George Washington Birthplace National Monument, Virginia	J. Paul Hudson		h	4
+69287	Aus dem Leben der Antike	Theodor Birt	de	h	3
+55078	The Birthplace	Henry James			
+68641	The descent of the sun: A cycle of birth			fvx	
+35694	Voices; Birth-Marks; The Man and the Elephant	Mathew Joseph Holt			
+62103	The American Spirit in the Writings of Americans of Foreign Birth				
+21901	The Birthday Party: A Story for Little Folks	Oliver Optic		+c	
+18534	The Hurricane Guide	William Radcliff Birt		s	
+76901	Birth control laws: shall we keep them, change them, or abolish them	Mary Ware Dennett		h	
+26793	The Expedition to Birting's Land, and Other Ballads			+fov	
+16614	The Birth-Time of the World and Other Scientific Essays	John Joly		s	
+18287	Songs of the Springtides and Birthday Ode	Algernon Charles Swinburne		o	
+73659	Lily's birthday	Madeline Leslie		c	
+8773	Birth Control: A Statement of Christian Doctrine against the Neo-Malthusians	Halliday Sutherland		!qr	
+15412	The Virgin-Birth of Our Lord	B. W. Randolph		hr	
+61637	Debate on birth control. Margaret Sanger and Winter Russell	Margaret Sanger and Winter Russell		!h	
+68350	Address of President Roosevelt on the occasion of the celebration of the hundredth anniversary of the birth of…	Theodore Roosevelt		h	
+66379	Birthday Present	Arnold Marmor		+!elx	
+59329	Birthright	April Smith		+x	
+76384	Charity's birthday text	Agnes Giberne		+c	
+61495	Dutch Methods of Birth Control	Margaret Sanger		!	
+73050	Birth control and the state: A plea and a forecast	C. P. Blacker		!q	
+34142	By Birth a Lady	George Manville Fenn			
+57051	Rooman miehä: Maailmankuva elämäkertoina	Theodor Birt	fi	bh	
 lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0c816d85-370d-418d-bda1-d68105fa58a2/Rohana_eng_PORTRAIT_V12024.04.03T153234+0000.pdf	https://letsread-images.hamropatro.com/B7bi_wST9ipESMERKJkoiVaLDIY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fa955d13-268b-44f1-84fd-f00bd6b08890.jpg
-56914	The Book of Elves and Fairies for Story-Telling and Reading Aloud and for the Children's Own Reading	Frances Jenkins Olcott		+!cfvy
-15983	Read-Aloud Plays	Horace Holley		+!d
-24873	Lucy Maud Montgomery Short Stories, 1896 to 1901	L. M. Montgomery		+cy
-73639	History for ready reference, Volume 7: Recent history (1901 to 1910)	J. N. Larned		h
-3197	Mark Twain's Letters — Volume 5 (1901-1906)	Mark Twain		b
-2443	The Story of the Mormons, from the Date of Their Origin to the Year 1901	William Alexander Linn		h
-51260	Anzeiger des Germanischen Nationalmuseums, Jahrgang 1901		de	h
-13331	Bell's Cathedrals: The Cathedral Church of Chichester (1901)	Hubert C. Corlette		hj
-71897	History for ready reference, Volume 6: Recent history - 1894-5 to 1901 A-Z	J. N. Larned		h
-47490	Birds and Nature Vol. 09 No. 4 [April 1901]			n
-12031	Collected Poems 1901-1918 in Two Volumes. Volume I.	Walter De la Mare		o
-12032	Collected Poems 1901-1918 in Two Volumes. Volume II.	Walter De la Mare		+o
-50005	Birds and Nature Vol. 10 No. 5 [December 1901]			no
-15504	Mr. Edward Arnold's New and Popular Books, December, 1901			
-49981	Birds and Nature, Vol 10 No. 2 [September 1901]			no
-48611	Fall and Holiday Trade, Season 1900-1901, Nerlich & Co. Illustrated Catalogue	Nerlich & Co.		
-49982	Birds and Nature, Vol. 10 No. 3 [October 1901]			no
-47488	Birds and Nature Vol. 09 No. 2 [February 1901]			no
-47636	Birds and Nature Vol. 09 No. 5 [May 1901]			no
-49988	Birds and Nature, Vol. 10 No. 4 [November 1901]			no
-47489	Birds and Nature Vol. 09 No. 3 [March 1901]			ns
-49969	Birds and Nature, Vol. 10 No. 1 [June 1901]			no
-47487	Birds and Nature Vol. 09 No. 1 [January 1901]			n
-14541	Séance De L'académie Française Du 2 Mai 1901	M. Berthelot and Jules Lemaître	fr	bh
-54399	Gasoline and Oil Stoves, "New Process" and "Standard." 1901	Standard Lighting Company		
-71481	The Ohio Naturalist, Vol. 1, No. 5, March, 1901	Ohio State University. Biological Club		n
-70983	The Ohio naturalist, Vol. 1, No. 3, January, 1901	Ohio State University. Biological Club		ns
-78522	Samhain, Issue 1, October 1901			
-69491	The Ohio naturalist, Vol. 1, No. 8, June 1901	Ohio State University. Biological Club		ns
-69092	The Ohio naturalist, Vol. 1, No. 4, February 1901	Ohio State University. Biological Club		ns
-71494	The Ohio naturalist, Vol. I, No. 6, April, 1901	Ohio State University. Biological Club		n
-71495	The Ohio Naturalist, Vol. I, No. 7, May, 1901	Ohio State University. Biological Club		ns
-64155	Crosby Lockwood & Son's Catalogue of Scientific, Technical and Industrial Books, January, 1901	Crosby Lockwood and Son		
-71507	The Ohio Naturalist, Vol. II, No. 1, November, 1901	Ohio State University. Biological Club		ns
-56904	The Journal of Prison Discipline and Philanthropy (New Series, No. 40, January 1901)	Pennsylvania Prison Society		hr
-74702	The Bee, No. 30, Thursday, July 25, 1901			h
-71531	The Ohio Naturalist, vol. II, no. 2, December, 1901	Ohio State University. Biological Club		ns
-58286	A Short List of the Publications of E. & F. N. Spon, Ltd. June 1901	E. & F. N. Spon		
-23795	Katie Robertson: A girls story of factory life	Margaret E. Winslow		c
-22095	The Red Cross Girls with the Russian Army	Margaret Vandercook		!ah
-2770	Five Little Peppers and How They Grew	Margaret Sidney		+c
-51783	The Description of a New World, Called the Blazing-World	Margaret Cavendish Newcastle		x
-17705	The Tales of the Heptameron, Vol. 5 (of 5)	Queen Marguerite		ly
-17703	The Tales of the Heptameron, Vol. 3 (of 5)	Queen Marguerite		ly
-17704	The Tales of the Heptameron, Vol. 4 (of 5)	Queen Marguerite		ly
-25801	The Girl Scouts in Beechwood Forest	Margaret Vandercook		+!ac
-24828	Margaret Montfort	Laura Elizabeth Howe Richards		+
-28788	Jeux et exercices des jeunes filles	Marguerite Du Parquet	fr	c
-25275	Margaret of Anjou	Jacob Abbott		h
-22293	Three Margarets	Laura Elizabeth Howe Richards		+c
-25873	The Motor Girls on Crystal Bay; or, The Secret of the Red Oar	Margaret Penrose		+ace
-3841	Memoirs of Marguerite de Valois, Queen of Navarre — Complete	Queen Marguerite		bh
-39037	Life Without and Life Within; or, Reviews, Narratives, Essays, and Poems.	Margaret Fuller		o
-1689	The Pivot of Civilization	Margaret Sanger		!
-25838	Fair Margaret: A Portrait	F. Marion Crawford		
-47971	Field Book of Western Wild Flowers	Margaret Armstrong and J. J. Thornber		!n
-74750	Coming of age in Samoa: A psychological study of primitive youth for western civilisation	Margaret Mead		!p
-26280	The Renewal of Life; How and When to Tell the Story to the Young	Margaret Warner Morley		
-53679	Philosophical Letters: or, modest Reflections upon some Opinions in Natural Philosophy	Margaret Cavendish Newcastle		hq
-22294	Robert Louis Stevenson	Margaret Moyes Black		b
-27343	Fireside Stories for Girls in Their Teens	Margaret W. Eggleston		+!cy
-26347	I marginalen	Olaf Homén	sv	
-11526	Summer on the Lakes, in 1843	Margaret Fuller		t
-46732	The Story of Perugia	Margaret Symonds and Lina Duff Gordon		!h
-47136	Schopenhauer	Margrieta Beer		bq
-342	Margaret Ogilvy	J. M. Barrie		+b
-50056	The Dance: Its Place in Art and Life	Troy Kinney and Margaret West Kinney		j
-53134	The Admiral's Daughter	Margaret Stuart Lane		+h
-30472	Needlework As Art	Marianne Margaret Compton Cust Alford		j
-56610	Margaret Sanger: an autobiography.	Margaret Sanger		!bh
-16327	At Home and Abroad; Or, Things and Thoughts in America and Europe	Margaret Fuller		t
-19528	Sixty Years of California Song	Margaret Blake Alverson		bhj
-53200	The Camp Fire Girls by the Blue Lagoon	Margaret Vandercook		!ac
-33609	Marguerite de Valois	Alexandre Dumas and Auguste Maquet		+h
-42548	The Camp Fire Girls on a Yacht	Margaret Love Sanderson		ac
-38569	Fifty-One Years of Victorian Life	Margaret Elizabeth Leigh Child-Villiers Jersey		bh
-39005	The American Gentleman's Guide to Politeness and Fashion	Margaret C. Conkling		
-8660	Woman and the New Race	Margaret Sanger		!q
-24053	The Little Lame Prince	Margaret Waters and Dinah Maria Mulock Craik		cf
-30834	Fairy Tales from the German Forests	Margaret Arndt		cfvxy
-43884	Hallowed Heritage: The Life of Virginia	Dorothy Margaret Torpey		h
-7434	The Adventures of Joel Pepper	Margaret Sidney		+ac
-7566	Quotes and Images From Memoirs of Marguerite de Valois	Queen Marguerite		!bh
-14849	Leaves of life, for daily inspiration	Margaret Bird Steinmetz		+!r
-51863	Seven Centuries of Lace	Maria Margaret Pollen		hj
-42691	The Joys of Being a Woman, and Other Papers	Winifred Margaretta Kirkland		u
-52888	What Every Girl Should Know	Margaret Sanger		!
-26519	To Love	Margaret Peterson		l
-7855	The Vision of Desire	Margaret Pedler		l
-44121	History of Scotland	Margaret MacArthur		h
-22673	Plantation sketches	Margaret Devereux		bh
-13105	Memoirs of Margaret Fuller Ossoli, Volume I	Margaret Fuller		b
-13856	La reine Margot - Tome I	Alexandre Dumas and Auguste Maquet	fr	h
-15595	Vocational Guidance for Girls	Marguerite Dickson		!
-26277	Margarita's Soul: The Romantic Recollections of a Man of Fifty	Josephine Daskam Bacon		!l
-25406	Marguerite	Anatole France		+!
-18790	The Insect Folk	Margaret Warner Morley		+cn
-48385	Sylvia Arden Decides	Margaret Piper Chalmers		+!
-49616	Lady Hollyhock and Her Friends: A Book of Nature Dolls and Others	Margaret Coulson Walker		cn
-60598	The Fireless Cook Book	Margaret Johnes Mitchell		k
-5708	Stray Pearls: Memoirs of Margaret De Ribaumont, Viscountess of Bellaise	Charlotte M. Yonge		h
-12967	Memoirs and Historical Chronicles of the Courts of Europe	Queen Marguerite and others		bh
-38528	The First Governess of the Netherlands, Margaret of Austria	Eleanor E. Tremayne		bh
-44828	Wild Margaret	Charles Garvice		+l
-45324	The Young O'Briens: Being an Account of Their Sojourn in London	Margaret Westrup		+c
-26635	The Rose-Garden Husband	Margaret Widdemer		+!l
-36082	White House China of the Lincoln Administration in the Museum of History and Technology	Margaret Brown Klapthor		!h
-74354	Ancient Egyptian legends	Margaret Alice Murray		!fv
-28448	The campfire girls of Roselawn: or, A strange message from the air	Margaret Penrose		+ace
-40881	Workhouse Characters, and other sketches of the life of the poor.	Margaret Wynne Nevinson		
-39326	The History of Margaret Catchpole, a Suffolk Girl	Richard Cobbold		h
-49548	Walks near Edinburgh	Margaret Warrender		ht
-75359	The crime at Black Dudley	Margery Allingham		+!e
-44637	Brother Billy	Frances Margaret Fox		+!ac
-54022	Dorothy Dale in the West	Margaret Penrose		+ac
-4321	Margot Asquith, an Autobiography - Two Volumes in One	Margot Asquith		b
-44915	Margaret Brown's French Cookery Book	Margaret Brown		k
-52229	Adventures of Sonny Bear	Frances Margaret Fox		+!ac
-15435	Object Lessons on the Human Body	Sarah F. Buckelew and Margaret W. Lewis		+
-13106	Memoirs of Margaret Fuller Ossoli, Volume II	Margaret Fuller		b
-5560	Margery (Gred): A Tale Of Old Nuremberg — Complete	Georg Ebers		h
-54147	Dorothy Dale and Her Chums	Margaret Penrose		+ac
-58404	Grounds of Natural Philosophy: Divided into Thirteen Parts	Margaret Cavendish Newcastle		hq
-10954	The Girl Aviators' Sky Cruise	Margaret Burnham		+ac
-52740	Doing My Bit For Ireland	Margaret Skinnider		bhz
-1667	My Aunt Margaret's Mirror	Walter Scott		xy
-38710	Istar of Babylon: A Phantasy	Margaret Horton Potter		fv
-54021	Dorothy Dale's Promise	Margaret Penrose		+ac
-31790	Family Limitation	Margaret Sanger		!
-26024	Marge Askinforit	Barry Pain		u
-45657	The Camp Fire Girls Amid the Snows	Margaret Vandercook		!ac
-49624	Ballad of the Lost Hare	Margaret Sidney		+co
-9590	Margaret Smith's Journal, and Tales and Sketches, Complete	John Greenleaf Whittier		h
-14492	Notable Women of Modern China	Margaret E. Burton		!bh
-32511	Margaret Fuller (Marchesa Ossoli)	Julia Ward Howe		b
-49663	Adonijah: A Tale of the Jewish Dispersion.	Jane Margaret Strickland		h
-52402	The Princess Pourquoi	Margaret Pollock Sherwood		f
-17745	The Courage of Marge O'Doone	James Oliver Curwood		+a
-58590	La Réunion, a French Settlement in Texas	William Jackson Hammond and Margaret F. Hammond		h
-38726	Index to Kindergarten Songs Including Singing Games and Folk Songs	Margery Closey Quigley		+cj
-33532	The Camp Fire Girls Behind the Lines	Margaret Vandercook		!achz
-15927	The Vehement Flame	Margaret Wade Campbell Deland		+l
-45236	The Camp Fire Girls in Glorious France	Margaret Vandercook		!ch
-39865	Margaret Vincent: A Novel	W. K. Clifford		+l
-71128	Five little Peppers in the Little Brown House	Margaret Sidney		+c
-16715	Sir Walter Scott as a Critic of Literature	Margaret Ball		
-41558	Dorothy Dale's Great Secret	Margaret Penrose		+c
-55837	The Rainbow Bridge	Frances Margaret Fox		+!c
-67298	Stormy, Misty's Foal	Marguerite Henry		+!ac
-55039	The Man Who Found Himself (Uncle Simon)	Margaret Robson Stacpoole and H. De Vere Stacpoole		+
-55243	The Puzzle in the Pond	Margaret Sutton		+!ce
-48087	Nancy Pembroke in Nova Scotia	Margaret T. Van Epps		+ac
-38555	Dorothy Dale in the City	Margaret Penrose		+c
-34926	The Camp Fire Girls in After Years	Margaret Vandercook		!c
-39063	The Motor Girls in the Mountains; or, The Gypsy Girl's Secret	Margaret Penrose		+ace
-13857	La reine Margot - Tome II	Alexandre Dumas and Auguste Maquet	fr	+h
-42206	The Camp Fire Girls at the End of the Trail	Margaret Vandercook		!ac
-9780	Fair Margaret	H. Rider Haggard		+ahl
-13345	Vanguards of the Plains: A Romance of the Old Santa Fé Trail	Margaret Hill McCarter		ah
-52634	Women's Work	A. A. Brooke and Margaret Whitley		h
-18844	The Rebellion of Margaret	Geraldine Mockler		
-23266	Janet's Love and Service	Margaret M. Robertson		h
-53730	The Red Cross Girls in Belgium	Margaret Vandercook		!hz
-73825	Wild flowers of the north-eastern states: Being three hundred and eight individuals common to the…	Ellen Miller and Margaret C. Whiting		n
-3159	The Hermit of Far End	Margaret Pedler		
-54634	With a camera in Majorca	Margaret D'Este		t
-860	Baby Mine	Margaret Mayo		lu
-38676	Adenoids and Diseased Tonsils: Their Effect on General Intelligence	Margaret Cobb Rogers		p
-16091	Dorothy Dale's Camping Days	Margaret Penrose		+ac
-76658	My life in Sarawak	Margaret Brooke		bh
-60866	On the Margin: Notes and Essays	Aldous Huxley		!
-515	Margret Howth: A Story of To-day	Rebecca Harding Davis		
-10936	The Girl Aviators' Motor Butterfly	Margaret Burnham		+ac
-15653	Dorothy Dale's Queer Holidays	Margaret Penrose		+c
-44543	Le Tour de l'Espagne en Automobile	Pierre Marge	fr	t
-34929	The Ranch Girls in Europe	Margaret Vandercook		!ac
-50604	The Phantom Friend	Margaret Sutton		+!e
-53579	The Wisdom of Fools	Margaret Wade Campbell Deland		+
-42797	The Worn Doorstep	Margaret Pollock Sherwood		h
-37390	My Memoirs	Marguerite Steinheil		b
-55928	The House of Dreams-Come-True	Margaret Pedler		l
-37949	Scarlett of the Mounted	Marguerite Merington		a
-50014	The Trail of the Green Doll	Margaret Sutton		+!ce
-65196	Floral Illustrations of the Seasons	Margaret Roscoe		jn
-62669	The Castle of Twilight	Margaret Horton Potter		h
-23649	The Sugar-Plumb	Margery Two-Shoes		+co
-39243	Six One-Act Plays	Margaret Scott Oliver		+d
-67851	The Jews in Great Britain	Moses Margoliouth		h
-4348	Poor, Dear Margaret Kirby	Kathleen Thompson Norris		+!
-18538	I Married a Ranger	Dama Margaret Smith		!btu
-1348	A Master's Degree	Margaret Hill McCarter		+
-859	Polly of the Circus	Margaret Mayo		+
-27930	David Fleming's Forgiveness	Margaret M. Robertson		h
-56097	The Ranch Girls at Boarding School	Margaret Vandercook		!c
-71146	Phronsie Pepper: The youngest of the "Five Little Peppers"	Margaret Sidney		+c
-16480	Beechenbrook	Margaret Junkin Preston		o
-18478	John Ward, Preacher	Margaret Wade Campbell Deland		+
-21226	Christie Redfern's Troubles	Margaret M. Robertson		+
-13044	The Idler in France	Marguerite Blessington		hjt
-30897	A Little Housekeeping Book for a Little Girl; Or, Margaret's Saturday Mornings	Caroline French Benton		+c
-47995	Little Mitchell: The Story of a Mountain Squirrel	Margaret Warner Morley		+ac
-47841	The Haunted Fountain	Margaret Sutton		+!ce
-33605	The Girl Aviators and the Phantom Airship	Margaret Burnham		+aex
-46862	Margareeta: Historiallisia kertomuksia I	Santeri Ivalo	fi	h
-22004	The Genius	Margaret Horton Potter		h
-33656	The Ranch Girls' Pot of Gold	Margaret Vandercook		!ac
-36360	Faithful Margaret: A Novel	J. M. Simpson		l
-33990	The Red Cross Girls with Pershing to Victory	Margaret Vandercook		!h
-67783	Gaudenzia, Pride of the Palio	Marguerite Henry		+!ac
-3838	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 1	Queen Marguerite		bh
-33959	The Reclaimers	Margaret Hill McCarter		+
-26351	La ruelle mal assortie	Queen Marguerite	fr	dlu
-41691	Darkey Ways in Dixie	Margaret A. Richard		+o
-5632	Five Little Peppers Midway	Margaret Sidney		+c
-20870	The Motor Girls Through New England; or, Held by the Gypsies	Margaret Penrose		+ac
-22938	The Camp Fire Girls in the Outside World	Margaret Vandercook		!c
-54910	The Rising Tide	Margaret Wade Campbell Deland		+
-76532	Gay's year on Sunset Island	Marguerite Aspinwall		!ac
-6987	Five Little Peppers Abroad	Margaret Sidney		+ac
-72639	Economic effects of the world war upon women and children in Great Britain	Irene Osgood Andrews and Margaret A. Hobbs		!hi
-5629	Dorothy Dale: A Girl of To-Day	Margaret Penrose		+c
-74498	Festival plays: one-act pieces for New Year's day, St. Valentine's day, Easter, All Hallowe'en, Christmas and…	Marguerite Merington		+
-7424	The Wishing-Ring Man	Margaret Widdemer		+!l
-24963	Allison Bain; Or, By a Way She Knew Not	Margaret M. Robertson		+
-7764	Little Bear at Work and at Play	Frances Margaret Fox		!cy
-47756	Voyage en automobile dans la Hongrie pittoresque	Pierre Marge	fr	
-23725	Viking Boys	Jessie Margaret Edmondston Saxby		ah
-40006	Margaret Capel: A Novel, vol. 1 of 3	Ellen Wallace		h
-6315	The Awakening of Helena Richie	Margaret Wade Campbell Deland		+
-29320	Niels Holgersson's Wonderbare Reis	Selma Lagerlöf and Margaretha Meijboom	nl	cx
-16427	The Splendid Folly	Margaret Pedler		jl
-2438	Daphne: An Autumn Pastoral	Margaret Pollock Sherwood		+
-54649	Dorothy Dale's School Rivals	Margaret Penrose		+c
-36229	The Camp Fire Girls' Careers	Margaret Vandercook		!c
-29234	Presentation Pieces in the Museum of History and Technology	Margaret Brown Klapthor		!hj
-45317	A Memorial of Mrs. Margaret Breckinridge	John Breckinridge and Samuel Miller		br
-53573	The Girl Scouts of the Round Table	Margaret Vandercook		+!ac
-18576	The Cave Boy of the Age of Stone	Margaret A. McIntyre		+ach
-2789	The Motor Girls on a Tour	Margaret Penrose		+ac
-3824	The Lamp of Fate	Margaret Pedler		
-41144	The Fishguard Invasion by the French in 1797	Margaret Ellen James		hz
-47989	The Yellow Phantom	Margaret Sutton		+!ace
-39075	Mending and Repair of Books	Margaret Wright Brown		
-36401	The Turn of the Tide: The Story of How Margaret Solved Her Problem	Eleanor H. Porter		+
-72776	Flowers and their friends	Margaret Warner Morley		cs
-6160	Fletcher of Madeley	Margaret Allen		bh
-18351	A Woman's Love Letters	Sophia Margaretta Hensley		+lo
-37911	The Motor Girls at Lookout Beach; Or, In Quest of the Runaways	Margaret Penrose		+ac
-23187	Mistress Margery	Emily Sarah Holt		h
-2387	The Voice	Margaret Wade Campbell Deland		+r
-8662	The Camp Fire Girls at Sunrise Hill	Margaret Vandercook		!c
-27505	Winning the Wilderness	Margaret Hill McCarter		+h
-31524	The Price of the Prairie: A Story of Kansas	Margaret Hill McCarter		+h
-29517	John and Betty's History Visit	Margaret Williamson		cht
-35178	Ben Pepper	Margaret Sidney		+c
-37207	Winona of the Camp Fire	Margaret Widdemer		+!ac
-69317	The Radio Girls on Station Island: The wireless from the steam yacht	Margaret Penrose		+ac
-6474	The Iron Woman	Margaret Wade Campbell Deland		+
-38197	The Twa Miss Dawsons	Margaret M. Robertson		+
-47067	Margaret Mahaney Talks About Turkeys	Margaret Mahaney		s
-63168	The Soul of a Cat, and Other Stories	Margaret Benson		y
-69649	The Ranch Girls and the silver arrow	Margaret Vandercook		+!ac
-7498	Five Little Peppers Grown Up	Margaret Sidney		+c
-3839	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 2	Queen Marguerite		bh
-33289	The Loves of Ambrose	Margaret Vandercook		!l
-50007	La garçonne	V. Margueritte	fr	+
-69430	Madame Margot: A grotesque legend of old Charleston	John Bennett		fhv
-2685	The Way to Peace	Margaret Wade Campbell Deland		+
-13125	Deer Godchild	Marguerite Bernard and Edith Serrell		+
-40054	Margaret Capel: A Novel, vol. 3 of 3	Ellen Wallace		+hl
-73165	The House of de Mailly: A romance	Margaret Horton Potter		+hl
-59845	The Able McLaughlins	Margaret Wilson		+!h
-2487	Cross Roads	Margaret E. Sangster		!o
-6418	Five Little Peppers and their Friends	Margaret Sidney		+c
-5555	Margery (Gred): A Tale Of Old Nuremberg — Volume 04	Georg Ebers		h
-50932	Petrified Forest National Monument, Arizona	Dama Margaret Smith		!hs
-3840	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 3	Queen Marguerite		bhz
-23323	Stephen Grattan's Faith: A Canadian Story	Margaret M. Robertson		+
-62304	Black'erchief Dick	Margery Allingham		+!ahl
-34985	Six Women and the Invasion	Marguerite-Yerta Méléra and Gabrielle Yerta		+!h
-71771	The radio girls of Roselawn: or, A strange message from the air	Margaret Penrose		+ace
-6459	The Girl Aviators on Golden Wings	Margaret Burnham		+ac
-4914	The Motor Girls	Margaret Penrose		+ac
-7210	The Motor Girls on Waters Blue; Or, the Strange Cruise of the Tartar	Margaret Penrose		+ac
-34928	The Ranch Girls at Home Again	Margaret Vandercook		!a
-73167	Captain Margaret	John Masefield		+!al
-33530	Dorothy Dale at Glenwood School	Margaret Penrose		+c
-13282	The Island of Faith	Margaret E. Sangster		+!l
-72473	Spellbinders	Margaret Culkin Banning		+!
-75737	Desultory thoughts and reflections	Marguerite Blessington		q
-72563	This marrying	Margaret Culkin Banning		!l
-39829	The Toy Shop: A Romantic Story of Lincoln the Man	Margarita Spalding Gerry		+h
-32024	The Motor Girls on the Coast; or, The Waif From the Sea	Margaret Penrose		+ac
-38196	Eunice	Margaret M. Robertson		+
-20258	Hunter's Marjory: A story for girls	Margaret Bruce Clarke		c
-34427	Dr. Lavendar's People	Margaret Wade Campbell Deland		+
-49939	Paul Nicolay: Elämänkuvaus	Margareta Langenskjöld	fi	!bhr
-21227	Shenac's Work at Home	Margaret M. Robertson		+
-17126	Five Happy Weeks	Margaret Elizabeth Munson Sangster		+c
-73029	Half loaves	Margaret Culkin Banning		+!
-33409	The Ranch Girls at Rainbow Lodge	Margaret Vandercook		+!ac
-68133	The history of the proceedings in the case of Margaret, commonly called Peg, only lawful sister to John Bull…	Adam Ferguson		h
-74956	Margery Daw: A novel	Bertha M. Clay		+
-36831	A Tree with a Bird in it:	Margaret Widdemer		!o
-31393	The Camp Fire Girls on the Field of Honor	Margaret Vandercook		!ch
-70848	A godly medytacyon of the christen sowle, concerninge a loue towardes God and hys Christe	Queen Marguerite		qr
-64014	The Vanderlark	Margaret St. Clair		+!x
-38198	Frederica and her Guardians; Or, The Perils of Orphanhood	Margaret M. Robertson		+
-73708	Margie's venture: or, When the ship comes home	Mary E. Ropes		l
-24978	Thirty Indian legends	Margaret Bemister		+!fvy
-27281	Deux farces inédites attribuées à la reine Marguerite de Navarre	Queen Marguerite	fr	d
-63847	Garden of Evil	Margaret St. Clair		+!x
-74582	The Wolf-slayer; [Margaret Kaurner]	Christoph von Schmid		
-24335	Margaret Tudor: A Romance of Old St. Augustine	Annie T. Colcock		ahl
-28162	The Invader: A Novel	Margaret L. Woods		
-40053	Margaret Capel: A Novel, vol. 2 of 3	Ellen Wallace		+
-66780	Subject to Vanity	Margaret Benson		n
-31540	Marguerite De Roberval: A Romance of the Days of Jacques Cartier	Thomas Guthrie Marquis		ahl
-36130	The Campfire Girls on Station Island; Or, The Wireless from the Steam Yacht	Margaret Penrose		+ac
-72644	Dorothy Dale to the rescue	Margaret Penrose		+ce
-31792	An Old Chester Secret	Margaret Wade Campbell Deland		+
-18536	Cahangahangang Buhay ni Santa Margarita de Cortona	Cleto R. Ignacio	tl	bh
-69721	The flame-gatherers	Margaret Horton Potter		h
-71215	Our Davie Pepper	Margaret Sidney		+c
-62756	Margaret and Her Friends	Caroline Wells Healey Dall and Margaret Fuller		fqv
-22904	I've Married Marjorie	Margaret Widdemer		+!
-30374	Futurist Stories	Margery Verner Reed		+y
-70429	The Radio Girls on the program: or, Singing and reciting at the sending station	Margaret Penrose		+ac
-76490	The sea girl: A tale of Nantucket in the clipper ship days	Marguerite Aspinwall		!ah
-5557	Margery (Gred): A Tale Of Old Nuremberg — Volume 06	Georg Ebers		h
-34927	The Ranch Girls and Their Great Adventure	Margaret Vandercook		!al
-61295	Little Wanderers	Margaret Warner Morley		cns
-72040	Dorothy Dale's engagement	Margaret Penrose		+acl
-64745	Flowering Evil	Margaret St. Clair		+!wxy
-7081	The Motor Girls on Cedar Lake; Or, the Hermit of Fern Island	Margaret Penrose		+ac
-63202	Margaret Maliphant	Alice Vansittart Strettel Carr		+
-69549	The painted room	Margaret Wilson		+!
-74411	Le printemps tourmenté	Paul Margueritte	fr	
-27808	Mémoires de Frédérique Sophie Wilhelmine de Prusse, margrave de Bareith. Tome 1	Margravine Wilhelmine	fr	bh
-68590	The Christmas Bishop	Winifred Margaretta Kirkland		+
-70351	Tante Million	Paul Margueritte	fr	
-70102	Adam, Ève et Brid'oison	Paul Margueritte	fr	
-6945	Marguerite Verne; Or, Scenes from Canadian Life	Rebecca Agatha Armour		
-12796	Lea; Margareta	Aleksis Kivi	fi	d
-19039	Margherita Pusterla: Racconto storico	Cesare Cantù	it	h
-59394	The Margenes	Miriam Allen De Ford		!xy
-27809	Mémoires de Frédérique Sophie Wilhelmine de Prusse, margrave de Bareith. Tome 2	Margravine Wilhelmine	fr	bh
-64144	Femmes nouvelles	Paul Margueritte and V. Margueritte	fr	
-27186	Jours d'épreuve: Moeurs bourgeoises	Paul Margueritte	fr	+
-28744	Ballads of Robin Hood and other Outlaws	Frank Sidgwick		+fov
-25511	Ballads of Mystery and Miracle and Fyttes of Mirth	Frank Sidgwick		+fov
-47616	The Children's Book of Gardening	Alfred Sidgwick and Mrs. Paynter		cn
-20469	Ballads of Romance and Chivalry	Frank Sidgwick		o
-28432	Home Life in Germany	Alfred Sidgwick		h
-51578	The Progress of the Women's Suffrage Movement	Eleanor Mildred Sidgwick		h
-57558	Walking essays	Arthur Sidgwick		
-23155	Western Characters; or, Types of Border Life in the Western States	John Ludlum McConnel		y
-31884	A Guest at the Ludlow, and Other Stories	Bill Nye		uy
-2524	My Lady Ludlow	Elizabeth Cleghorn Gaskell		
-40928	Johnny Ludlow, Second Series	Henry Wood		+e
-72852	The age of the crusades	James M. Ludlow		hz
-40915	Johnny Ludlow, First Series	Henry Wood		+cy
-40519	The Captain of the Janizaries	James M. Ludlow		ah
-40963	Johnny Ludlow, Sixth Series	Henry Wood		+ey
-40940	Johnny Ludlow, Fourth Series	Henry Wood		+
-44290	A King of Tyre: A Tale of the Times of Ezra and Nehemiah	James M. Ludlow		h
-53851	Deborah: A tale of the times of Judas Maccabaeus	James M. Ludlow		+h
-40936	Johnny Ludlow, Third Series	Henry Wood		+y
-40951	Johnny Ludlow, Fifth Series	Henry Wood		+y
-23170	A Brace Of Boys	Fitz Hugh Ludlow		cu
-32247	The Battle of Allatoona, October 5th, 1864	William Ludlow		hz
-59724	The Baritone's Parish; or, "All Things to All Men"	James M. Ludlow		+
-68417	The lighting of the Christmas tree	Josephine Ludlow Palmer and others		+d
-24250	Lecturas fáciles con ejercicios	Lawrence A. Wilkins and Max Aaron Luria	es	
-8500	Plays: Comrades; Facing Death; Pariah; Easter	August Strindberg		+!d
-11556	Facing the Flag	Jules Verne		ax
-8997	Ritchie's Fabulae Faciles: A First Latin Reader	Francis Ritchie		cfv
-1737	Facino Cane	Honoré de Balzac		
-68120	Army Pulse Radiation Facility	U.S. Army Ballistic Research Laboratory		s
-31128	Facing Death; Or, The Hero of the Vaughan Pit: A Tale of the Coal Mines	G. A. Henty		+h
-6461	Facing the World	Horatio Alger		+a
-77562	Facing old age: a study of old age dependency in the United States and old age pensions	Abraham Epstein		
-71155	Facing the chair: Story of the Americanization of two foreignborn workmen	John Dos Passos		!h
-47536	The Country's Need of Greater Railway Facilities and Terminals	James J. Hill		hi
-6973	The Boy Aviators' Polar Dash; or, Facing Death in the Antarctic	John Henry Goldfrap		ac
-19957	Facing the German Foe	James Fiske		+ah
-78567	Two ways of facing life	Florence E. Burch		
-29540	Grace, Actual and Habitual: A Dogmatic Treatise	Joseph Pohle		r
-19612	History of Dogma, Volume 1	Adolf von Harnack		hr
-19613	History of Dogma, Volume 2	Adolf von Harnack		h
-41491	Browning and Dogma	Ethel M. Naish		r
-69005	Gereformeerde dogmatiek. Vierde deel	Herman Bavinck	nl	r
-11686	Without Dogma: A Novel of Modern Poland	Henryk Sienkiewicz		
-67966	Gereformeerde dogmatiek. Tweede deel.	Herman Bavinck	nl	r
-56301	Hacia una Moral sin Dogmas: Lecciones sobre Emerson y el Eticismo	José Ingenieros	es	q
-51052	Gereformeerde dogmatiek. Eerste deel. Inleiding. Principia.	Herman Bavinck	nl	r
-68527	Gereformeerde dogmatiek. Derde deel	Herman Bavinck	nl	r
-56279	The Origin and Development of Christian Dogma: An essay in the science of history	Charles A. H. Tuthill		hr
-71487	Les mains propres: Essai d'éducation sans dogme	Michel Corday	fr	q
-48013	Forty Thousand Miles Over Land and Water	Ethel Gwendoline Vincent		t
-51280	Newfoundland to Cochin China	Ethel Gwendoline Vincent		t
-35784	Gwen Wynn: A Romance of the Wye	Mayne Reid		l
-74425	An Englishwoman's twenty-five years in tropical Africa: Being the biography of Gwen Elen Lewis, missionary to…	George Hawker		bh
-57017	The heritage of unrest	Gwendolen Overton		
-77349	Gwendoline	Agnes Giberne		
-54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh
-40750	Les grands explorateurs: La Mission Marchand (Congo-Nil)	Paul d' Ivoi	fr	ah
-41888	De Mortuis Nil Nisi Bona	Ernest Evan Spicer and Ernest Charles Pegler		u
-37659	Vondel's Lucifer	Joost van den Vondel		do
-52542	De complete werken van Joost van Vondel. Op de Aankomste van de Koninginne van 't Zuiden te Hierusalem, [etc.]	Joost van den Vondel	nl	o
-21800	De complete werken van Joost van Vondel. Eerste deel	Joost van den Vondel	nl	do
-56706	De complete werken van Joost van Vondel. Davids Lofzang van Jeruzalem	Joost van den Vondel	nl	o
-48607	De complete werken van Joost van Vondel. Vorstelijke warande der dieren	Joost van den Vondel	nl	fov
-49910	De complete werken van Joost van Vondel. De Heerlijkheid van Salomon	Joost van den Vondel	nl	o
-55929	De complete werken van Joost van Vondel. Hymnus of Lofzang van de Kristelijke Ridder, [etc.]	Joost van den Vondel	nl	o
-48113	De complete werken van Joost van Vondel. Vergelijking van de Verlossinge der Kindren Israels met de…	Joost van den Vondel	nl	o
-48956	De complete werken van Joost van Vondel. De Vaderen	Joost van den Vondel	nl	dforv
-17076	Lucifer: Treurspel	Joost van den Vondel	nl	d
-30473	De complete werken van Joost van Vondel. Het Pascha	Joost van den Vondel	nl	dfv
-73881	Ryysyrannan Jooseppi: Köyhälistökuvaus Suomesta	Ilmari Kianto	fi	!
-57073	De complete werken van Joost van Vondel. De Amsteldamsche Hecuba	Joost van den Vondel	nl	+d
-75444	Suru-Runot Suomalaiset	Gabriel Joosefinpoika Calamnius	fi	ho
-75429	Vähäinen cocous suomalaisista runoista: Turusa 1755	Gabriel Joosefinpoika Calamnius	fi	o
-63324	Pulmusparvi	Jooseppi Mustakallio	fi	o
-60251	Joosef vakkamestari	Johanna Spyri	fi	
-27163	Suspended Judgments: Essays on Books and Sensations	John Cowper Powys		!
-53157	Wood and Stone: A Romance	John Cowper Powys		!l
-21668	The Complex Vision	John Cowper Powys		!q
-12914	One Hundred Best Books	John Cowper Powys		!
-26933	Visions and Revisions: A Book of Literary Devotions	John Cowper Powys		!
-53339	Rodmoor: A Romance	John Cowper Powys		!l
-61121	The Lay of the Sheriff	Philip Lybbe Powys Lybbe		ou
-78556	Cup-bearers of wine and hellebore	Llewelyn Powys		
-44990	Torpedoes and Torpedo Warfare	Charles William Sleeman		hz
-51347	Submarines, Mines and Torpedoes in the War	Charles W. Domville-Fife		!hz
-51748	Torpedo War, and Submarine Explosions	Robert Fulton		hz
-67838	Instructions for the Management of Harvey's Sea Torpedo	Frederick Harvey		hz
-54069	The Boy Inventors' Diving Torpedo Boat	Richard Bonner		+ac
-76987	Spar-torpedo instructions for the United States Navy	United States. Navy Department. Bureau of Ordnance		hz
-76361	The odyssey of a torpedoed tramp	Maurice Larrouy		ah
-62862	Törpék és óriások	Zoltán Ambrus	hu	
-67260	L'odyssée d'un transport torpillé	Maurice Larrouy	fr	ah
-60161	Rajalahden torppa: Kertomus viimeisestä Suomen sodasta	J. O. Åberg	fi	h
-76542	Korven raatajat: Kuvaus torpparioloista	Vilho Haanpää	fi	
-72309	Takamaan torpparit	Nestor Niemelä	fi	
-34908	Torpan tyttö II: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi	h
-76746	Torpan tyttö: Kaksinäytöksinen näytelmä	Kaarlo Luoto	fi	d
-76561	Torpparit: 3-näytöksinen näytelmä	Urho Wiljo Walakorpi	fi	!d
-35011	Torpan poika: Kuvaus kansan elämästä	Pietari Päivärinta	fi	
-34798	Torpan tyttö I: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi	
-61650	Lehtiviidan torppari: Nykyajan kuvaus	Eero Järvinen	fi	h
-34720	We Were There at the Oklahoma Land Run	Jim Kjelgaard		+!ach
-50157	Billie Bradley and the School Mystery; Or, The Girl From Oklahoma	Janet D. Wheeler		+ac
-20618	The Boy Land Boomer; Or, Dick Arbuckle's Adventures in Oklahoma	Edward Stratemeyer		+ac
-30620	Two New Pelycosaurs from the Lower Permian of Oklahoma	Richard C. Fox		!s
-34449	A New Extinct Emydid Turtle from the Lower Pliocene of Oklahoma	Edwin C. Galbreath		!s
-28706	Oklahoma Sunshine	Freeman Edwin Miller		+o
-14953	Oklahoma and Other Poems	Freeman Edwin Miller		o
-34371	Pliocene and Pleistocene Records of Fossil Turtles from Western Kansas and Oklahoma	Edwin C. Galbreath		!ns
-24801	El prisionero de Zenda	Anthony Hope	es	ahl
-74486	Zendan vanki	Anthony Hope	fi	l
-57329	Knuckles and Gloves	Bohun Lynch		h
-29040	Como e porque sou romancista	José Martiniano de Alencar	pt	b
-26488	L'art de payer ses dettes et de satisfaire ses créanciers sans débourser un sou	Emile Marco de Saint-Hilaire	fr	qu
-20510	Ade's Fables	George Ade		uy
-41320	Severins Gang in die Finsternis: Ein Prager Gespensterroman	Paul Leppin	de	w
-56107	Leppirannan Lauri: Romaani	Jaakko Nikkinen	fi	
-78447	Isän toivo eli Rikkaus ja rakkaus	Juho Leppä	fi	
-46624	Dalmatinische Reise	Hermann Bahr	de	+t
-72588	Világok harca: Mars-lakók a földön	H. G. Wells	hu	xz
-74761	Kun piiat ovat lakossa: Ivallinen ilveily 3:na näytöksenä	Martti Wuori	fi	du
-66370	A régi ház: Regény	Cécile Tormay	hu	
-67712	A Bélteky ház: Tanregény (1. kötet)	András Fáy	hu	
-67713	A Bélteky ház: Tanregény (2. kötet)	András Fáy	hu	
-66963	A Molitor-ház: Detektivregény	Lajos Biró	hu	e
-66772	A Dobay-ház: Regény	György Szemere	hu	
-62929	Egy barátságos ház története: Regény	Károly Lovik	hu	
-66311	Lord Lister No. 0002: De straf van den juweelenvervalscher	Kurt Matull and Theo von Blankensee	nl	e
+56914	The Book of Elves and Fairies for Story-Telling and Reading Aloud and for the Children's Own Reading	Frances Jenkins Olcott		+!cfvy	
+15983	Read-Aloud Plays	Horace Holley		+!d	
+24873	Lucy Maud Montgomery Short Stories, 1896 to 1901	L. M. Montgomery		+cy	
+73639	History for ready reference, Volume 7: Recent history (1901 to 1910)	J. N. Larned		h	2
+3197	Mark Twain's Letters — Volume 5 (1901-1906)	Mark Twain		b	
+2443	The Story of the Mormons, from the Date of Their Origin to the Year 1901	William Alexander Linn		h	
+51260	Anzeiger des Germanischen Nationalmuseums, Jahrgang 1901		de	h	8
+13331	Bell's Cathedrals: The Cathedral Church of Chichester (1901)	Hubert C. Corlette		hj	5
+71897	History for ready reference, Volume 6: Recent history - 1894-5 to 1901 A-Z	J. N. Larned		h	8
+47490	Birds and Nature Vol. 09 No. 4 [April 1901]			n	
+12031	Collected Poems 1901-1918 in Two Volumes. Volume I.	Walter De la Mare		o	
+12032	Collected Poems 1901-1918 in Two Volumes. Volume II.	Walter De la Mare		+o	
+50005	Birds and Nature Vol. 10 No. 5 [December 1901]			no	
+15504	Mr. Edward Arnold's New and Popular Books, December, 1901				
+49981	Birds and Nature, Vol 10 No. 2 [September 1901]			no	
+48611	Fall and Holiday Trade, Season 1900-1901, Nerlich & Co. Illustrated Catalogue	Nerlich & Co.			27
+49982	Birds and Nature, Vol. 10 No. 3 [October 1901]			no	
+47488	Birds and Nature Vol. 09 No. 2 [February 1901]			no	
+47636	Birds and Nature Vol. 09 No. 5 [May 1901]			no	
+49988	Birds and Nature, Vol. 10 No. 4 [November 1901]			no	
+47489	Birds and Nature Vol. 09 No. 3 [March 1901]			ns	
+49969	Birds and Nature, Vol. 10 No. 1 [June 1901]			no	
+47487	Birds and Nature Vol. 09 No. 1 [January 1901]			n	
+14541	Séance De L'académie Française Du 2 Mai 1901	M. Berthelot and Jules Lemaître	fr	bh	
+54399	Gasoline and Oil Stoves, "New Process" and "Standard." 1901	Standard Lighting Company			4
+71481	The Ohio Naturalist, Vol. 1, No. 5, March, 1901	Ohio State University. Biological Club		n	
+70983	The Ohio naturalist, Vol. 1, No. 3, January, 1901	Ohio State University. Biological Club		ns	
+78522	Samhain, Issue 1, October 1901				
+69491	The Ohio naturalist, Vol. 1, No. 8, June 1901	Ohio State University. Biological Club		ns	
+69092	The Ohio naturalist, Vol. 1, No. 4, February 1901	Ohio State University. Biological Club		ns	
+71494	The Ohio naturalist, Vol. I, No. 6, April, 1901	Ohio State University. Biological Club		n	2
+71495	The Ohio Naturalist, Vol. I, No. 7, May, 1901	Ohio State University. Biological Club		ns	
+64155	Crosby Lockwood & Son's Catalogue of Scientific, Technical and Industrial Books, January, 1901	Crosby Lockwood and Son			
+71507	The Ohio Naturalist, Vol. II, No. 1, November, 1901	Ohio State University. Biological Club		ns	
+56904	The Journal of Prison Discipline and Philanthropy (New Series, No. 40, January 1901)	Pennsylvania Prison Society		hr	
+74702	The Bee, No. 30, Thursday, July 25, 1901			h	
+71531	The Ohio Naturalist, vol. II, no. 2, December, 1901	Ohio State University. Biological Club		ns	
+58286	A Short List of the Publications of E. & F. N. Spon, Ltd. June 1901	E. & F. N. Spon			
+23795	Katie Robertson: A girls story of factory life	Margaret E. Winslow		c	
+22095	The Red Cross Girls with the Russian Army	Margaret Vandercook		!ah	
+2770	Five Little Peppers and How They Grew	Margaret Sidney		+c	
+51783	The Description of a New World, Called the Blazing-World	Margaret Cavendish Newcastle		x	
+17705	The Tales of the Heptameron, Vol. 5 (of 5)	Queen Marguerite		ly	7
+17703	The Tales of the Heptameron, Vol. 3 (of 5)	Queen Marguerite		ly	4
+17704	The Tales of the Heptameron, Vol. 4 (of 5)	Queen Marguerite		ly	7
+25801	The Girl Scouts in Beechwood Forest	Margaret Vandercook		+!ac	
+24828	Margaret Montfort	Laura Elizabeth Howe Richards		+	
+28788	Jeux et exercices des jeunes filles	Marguerite Du Parquet	fr	c	3
+25275	Margaret of Anjou	Jacob Abbott		h	
+22293	Three Margarets	Laura Elizabeth Howe Richards		+c	
+25873	The Motor Girls on Crystal Bay; or, The Secret of the Red Oar	Margaret Penrose		+ace	
+3841	Memoirs of Marguerite de Valois, Queen of Navarre — Complete	Queen Marguerite		bh	
+39037	Life Without and Life Within; or, Reviews, Narratives, Essays, and Poems.	Margaret Fuller		o	
+1689	The Pivot of Civilization	Margaret Sanger		!	
+25838	Fair Margaret: A Portrait	F. Marion Crawford			
+47971	Field Book of Western Wild Flowers	Margaret Armstrong and J. J. Thornber		!n	32
+74750	Coming of age in Samoa: A psychological study of primitive youth for western civilisation	Margaret Mead		!p	3
+26280	The Renewal of Life; How and When to Tell the Story to the Young	Margaret Warner Morley			
+53679	Philosophical Letters: or, modest Reflections upon some Opinions in Natural Philosophy	Margaret Cavendish Newcastle		hq	
+22294	Robert Louis Stevenson	Margaret Moyes Black		b	
+27343	Fireside Stories for Girls in Their Teens	Margaret W. Eggleston		+!cy	
+26347	I marginalen	Olaf Homén	sv		
+11526	Summer on the Lakes, in 1843	Margaret Fuller		t	
+46732	The Story of Perugia	Margaret Symonds and Lina Duff Gordon		!h	15
+47136	Schopenhauer	Margrieta Beer		bq	
+342	Margaret Ogilvy	J. M. Barrie		+b	
+50056	The Dance: Its Place in Art and Life	Troy Kinney and Margaret West Kinney		j	24
+53134	The Admiral's Daughter	Margaret Stuart Lane		+h	
+30472	Needlework As Art	Marianne Margaret Compton Cust Alford		j	15
+56610	Margaret Sanger: an autobiography.	Margaret Sanger		!bh	
+16327	At Home and Abroad; Or, Things and Thoughts in America and Europe	Margaret Fuller		t	
+19528	Sixty Years of California Song	Margaret Blake Alverson		bhj	4
+53200	The Camp Fire Girls by the Blue Lagoon	Margaret Vandercook		!ac	
+33609	Marguerite de Valois	Alexandre Dumas and Auguste Maquet		+h	
+42548	The Camp Fire Girls on a Yacht	Margaret Love Sanderson		ac	
+38569	Fifty-One Years of Victorian Life	Margaret Elizabeth Leigh Child-Villiers Jersey		bh	
+39005	The American Gentleman's Guide to Politeness and Fashion	Margaret C. Conkling			
+8660	Woman and the New Race	Margaret Sanger		!q	
+24053	The Little Lame Prince	Margaret Waters and Dinah Maria Mulock Craik		cf	
+30834	Fairy Tales from the German Forests	Margaret Arndt		cfvxy	
+43884	Hallowed Heritage: The Life of Virginia	Dorothy Margaret Torpey		h	
+7434	The Adventures of Joel Pepper	Margaret Sidney		+ac	
+7566	Quotes and Images From Memoirs of Marguerite de Valois	Queen Marguerite		!bh	
+14849	Leaves of life, for daily inspiration	Margaret Bird Steinmetz		+!r	
+51863	Seven Centuries of Lace	Maria Margaret Pollen		hj	28
+42691	The Joys of Being a Woman, and Other Papers	Winifred Margaretta Kirkland		u	
+52888	What Every Girl Should Know	Margaret Sanger		!	
+26519	To Love	Margaret Peterson		l	
+7855	The Vision of Desire	Margaret Pedler		l	
+44121	History of Scotland	Margaret MacArthur		h	
+22673	Plantation sketches	Margaret Devereux		bh	
+13105	Memoirs of Margaret Fuller Ossoli, Volume I	Margaret Fuller		b	
+13856	La reine Margot - Tome I	Alexandre Dumas and Auguste Maquet	fr	h	
+15595	Vocational Guidance for Girls	Marguerite Dickson		!	8
+26277	Margarita's Soul: The Romantic Recollections of a Man of Fifty	Josephine Daskam Bacon		!l	2
+25406	Marguerite	Anatole France		+!	3
+18790	The Insect Folk	Margaret Warner Morley		+cn	
+48385	Sylvia Arden Decides	Margaret Piper Chalmers		+!	
+49616	Lady Hollyhock and Her Friends: A Book of Nature Dolls and Others	Margaret Coulson Walker		cn	3
+60598	The Fireless Cook Book	Margaret Johnes Mitchell		k	
+5708	Stray Pearls: Memoirs of Margaret De Ribaumont, Viscountess of Bellaise	Charlotte M. Yonge		h	
+12967	Memoirs and Historical Chronicles of the Courts of Europe	Queen Marguerite and others		bh	
+38528	The First Governess of the Netherlands, Margaret of Austria	Eleanor E. Tremayne		bh	3
+44828	Wild Margaret	Charles Garvice		+l	
+45324	The Young O'Briens: Being an Account of Their Sojourn in London	Margaret Westrup		+c	
+26635	The Rose-Garden Husband	Margaret Widdemer		+!l	
+36082	White House China of the Lincoln Administration in the Museum of History and Technology	Margaret Brown Klapthor		!h	
+74354	Ancient Egyptian legends	Margaret Alice Murray		!fv	
+28448	The campfire girls of Roselawn: or, A strange message from the air	Margaret Penrose		+ace	
+40881	Workhouse Characters, and other sketches of the life of the poor.	Margaret Wynne Nevinson			
+39326	The History of Margaret Catchpole, a Suffolk Girl	Richard Cobbold		h	
+49548	Walks near Edinburgh	Margaret Warrender		ht	
+75359	The crime at Black Dudley	Margery Allingham		+!e	
+44637	Brother Billy	Frances Margaret Fox		+!ac	3
+54022	Dorothy Dale in the West	Margaret Penrose		+ac	
+4321	Margot Asquith, an Autobiography - Two Volumes in One	Margot Asquith		b	
+44915	Margaret Brown's French Cookery Book	Margaret Brown		k	
+52229	Adventures of Sonny Bear	Frances Margaret Fox		+!ac	2
+15435	Object Lessons on the Human Body	Sarah F. Buckelew and Margaret W. Lewis		+	
+13106	Memoirs of Margaret Fuller Ossoli, Volume II	Margaret Fuller		b	
+5560	Margery (Gred): A Tale Of Old Nuremberg — Complete	Georg Ebers		h	
+54147	Dorothy Dale and Her Chums	Margaret Penrose		+ac	
+58404	Grounds of Natural Philosophy: Divided into Thirteen Parts	Margaret Cavendish Newcastle		hq	
+10954	The Girl Aviators' Sky Cruise	Margaret Burnham		+ac	
+52740	Doing My Bit For Ireland	Margaret Skinnider		bhz	
+1667	My Aunt Margaret's Mirror	Walter Scott		xy	
+38710	Istar of Babylon: A Phantasy	Margaret Horton Potter		fv	
+54021	Dorothy Dale's Promise	Margaret Penrose		+ac	
+31790	Family Limitation	Margaret Sanger		!	
+26024	Marge Askinforit	Barry Pain		u	
+45657	The Camp Fire Girls Amid the Snows	Margaret Vandercook		!ac	
+49624	Ballad of the Lost Hare	Margaret Sidney		+co	4
+9590	Margaret Smith's Journal, and Tales and Sketches, Complete	John Greenleaf Whittier		h	
+14492	Notable Women of Modern China	Margaret E. Burton		!bh	5
+32511	Margaret Fuller (Marchesa Ossoli)	Julia Ward Howe		b	
+49663	Adonijah: A Tale of the Jewish Dispersion.	Jane Margaret Strickland		h	
+52402	The Princess Pourquoi	Margaret Pollock Sherwood		f	
+17745	The Courage of Marge O'Doone	James Oliver Curwood		+a	
+58590	La Réunion, a French Settlement in Texas	William Jackson Hammond and Margaret F. Hammond		h	
+38726	Index to Kindergarten Songs Including Singing Games and Folk Songs	Margery Closey Quigley		+cj	
+33532	The Camp Fire Girls Behind the Lines	Margaret Vandercook		!achz	
+15927	The Vehement Flame	Margaret Wade Campbell Deland		+l	
+45236	The Camp Fire Girls in Glorious France	Margaret Vandercook		!ch	
+39865	Margaret Vincent: A Novel	W. K. Clifford		+l	
+71128	Five little Peppers in the Little Brown House	Margaret Sidney		+c	
+16715	Sir Walter Scott as a Critic of Literature	Margaret Ball			
+41558	Dorothy Dale's Great Secret	Margaret Penrose		+c	
+55837	The Rainbow Bridge	Frances Margaret Fox		+!c	
+67298	Stormy, Misty's Foal	Marguerite Henry		+!ac	5
+55039	The Man Who Found Himself (Uncle Simon)	Margaret Robson Stacpoole and H. De Vere Stacpoole		+	
+55243	The Puzzle in the Pond	Margaret Sutton		+!ce	
+48087	Nancy Pembroke in Nova Scotia	Margaret T. Van Epps		+ac	
+38555	Dorothy Dale in the City	Margaret Penrose		+c	
+34926	The Camp Fire Girls in After Years	Margaret Vandercook		!c	
+39063	The Motor Girls in the Mountains; or, The Gypsy Girl's Secret	Margaret Penrose		+ace	
+13857	La reine Margot - Tome II	Alexandre Dumas and Auguste Maquet	fr	+h	
+42206	The Camp Fire Girls at the End of the Trail	Margaret Vandercook		!ac	
+9780	Fair Margaret	H. Rider Haggard		+ahl	2
+13345	Vanguards of the Plains: A Romance of the Old Santa Fé Trail	Margaret Hill McCarter		ah	
+52634	Women's Work	A. A. Brooke and Margaret Whitley		h	
+18844	The Rebellion of Margaret	Geraldine Mockler			
+23266	Janet's Love and Service	Margaret M. Robertson		h	
+53730	The Red Cross Girls in Belgium	Margaret Vandercook		!hz	
+73825	Wild flowers of the north-eastern states: Being three hundred and eight individuals common to the…	Ellen Miller and Margaret C. Whiting		n	21
+3159	The Hermit of Far End	Margaret Pedler			
+54634	With a camera in Majorca	Margaret D'Este		t	6
+860	Baby Mine	Margaret Mayo		lu	
+38676	Adenoids and Diseased Tonsils: Their Effect on General Intelligence	Margaret Cobb Rogers		p	
+16091	Dorothy Dale's Camping Days	Margaret Penrose		+ac	
+76658	My life in Sarawak	Margaret Brooke		bh	5
+60866	On the Margin: Notes and Essays	Aldous Huxley		!	
+515	Margret Howth: A Story of To-day	Rebecca Harding Davis			
+10936	The Girl Aviators' Motor Butterfly	Margaret Burnham		+ac	
+15653	Dorothy Dale's Queer Holidays	Margaret Penrose		+c	3
+44543	Le Tour de l'Espagne en Automobile	Pierre Marge	fr	t	
+34929	The Ranch Girls in Europe	Margaret Vandercook		!ac	
+50604	The Phantom Friend	Margaret Sutton		+!e	
+53579	The Wisdom of Fools	Margaret Wade Campbell Deland		+	
+42797	The Worn Doorstep	Margaret Pollock Sherwood		h	
+37390	My Memoirs	Marguerite Steinheil		b	9
+55928	The House of Dreams-Come-True	Margaret Pedler		l	
+37949	Scarlett of the Mounted	Marguerite Merington		a	
+50014	The Trail of the Green Doll	Margaret Sutton		+!ce	
+65196	Floral Illustrations of the Seasons	Margaret Roscoe		jn	20
+62669	The Castle of Twilight	Margaret Horton Potter		h	2
+23649	The Sugar-Plumb	Margery Two-Shoes		+co	
+39243	Six One-Act Plays	Margaret Scott Oliver		+d	
+67851	The Jews in Great Britain	Moses Margoliouth		h	
+4348	Poor, Dear Margaret Kirby	Kathleen Thompson Norris		+!	
+18538	I Married a Ranger	Dama Margaret Smith		!btu	
+1348	A Master's Degree	Margaret Hill McCarter		+	
+859	Polly of the Circus	Margaret Mayo		+	
+27930	David Fleming's Forgiveness	Margaret M. Robertson		h	
+56097	The Ranch Girls at Boarding School	Margaret Vandercook		!c	
+71146	Phronsie Pepper: The youngest of the "Five Little Peppers"	Margaret Sidney		+c	4
+16480	Beechenbrook	Margaret Junkin Preston		o	
+18478	John Ward, Preacher	Margaret Wade Campbell Deland		+	
+21226	Christie Redfern's Troubles	Margaret M. Robertson		+	
+13044	The Idler in France	Marguerite Blessington		hjt	
+30897	A Little Housekeeping Book for a Little Girl; Or, Margaret's Saturday Mornings	Caroline French Benton		+c	
+47995	Little Mitchell: The Story of a Mountain Squirrel	Margaret Warner Morley		+ac	
+47841	The Haunted Fountain	Margaret Sutton		+!ce	
+33605	The Girl Aviators and the Phantom Airship	Margaret Burnham		+aex	
+46862	Margareeta: Historiallisia kertomuksia I	Santeri Ivalo	fi	h	
+22004	The Genius	Margaret Horton Potter		h	
+33656	The Ranch Girls' Pot of Gold	Margaret Vandercook		!ac	
+36360	Faithful Margaret: A Novel	J. M. Simpson		l	
+33990	The Red Cross Girls with Pershing to Victory	Margaret Vandercook		!h	
+67783	Gaudenzia, Pride of the Palio	Marguerite Henry		+!ac	4
+3838	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 1	Queen Marguerite		bh	
+33959	The Reclaimers	Margaret Hill McCarter		+	
+26351	La ruelle mal assortie	Queen Marguerite	fr	dlu	
+41691	Darkey Ways in Dixie	Margaret A. Richard		+o	
+5632	Five Little Peppers Midway	Margaret Sidney		+c	
+20870	The Motor Girls Through New England; or, Held by the Gypsies	Margaret Penrose		+ac	
+22938	The Camp Fire Girls in the Outside World	Margaret Vandercook		!c	
+54910	The Rising Tide	Margaret Wade Campbell Deland		+	
+76532	Gay's year on Sunset Island	Marguerite Aspinwall		!ac	
+6987	Five Little Peppers Abroad	Margaret Sidney		+ac	
+72639	Economic effects of the world war upon women and children in Great Britain	Irene Osgood Andrews and Margaret A. Hobbs		!hi	
+5629	Dorothy Dale: A Girl of To-Day	Margaret Penrose		+c	
+74498	Festival plays: one-act pieces for New Year's day, St. Valentine's day, Easter, All Hallowe'en, Christmas and…	Marguerite Merington		+	
+7424	The Wishing-Ring Man	Margaret Widdemer		+!l	
+24963	Allison Bain; Or, By a Way She Knew Not	Margaret M. Robertson		+	
+7764	Little Bear at Work and at Play	Frances Margaret Fox		!cy	
+47756	Voyage en automobile dans la Hongrie pittoresque	Pierre Marge	fr		
+23725	Viking Boys	Jessie Margaret Edmondston Saxby		ah	
+40006	Margaret Capel: A Novel, vol. 1 of 3	Ellen Wallace		h	
+6315	The Awakening of Helena Richie	Margaret Wade Campbell Deland		+	
+29320	Niels Holgersson's Wonderbare Reis	Selma Lagerlöf and Margaretha Meijboom	nl	cx	
+16427	The Splendid Folly	Margaret Pedler		jl	
+2438	Daphne: An Autumn Pastoral	Margaret Pollock Sherwood		+	
+54649	Dorothy Dale's School Rivals	Margaret Penrose		+c	
+36229	The Camp Fire Girls' Careers	Margaret Vandercook		!c	
+29234	Presentation Pieces in the Museum of History and Technology	Margaret Brown Klapthor		!hj	
+45317	A Memorial of Mrs. Margaret Breckinridge	John Breckinridge and Samuel Miller		br	
+53573	The Girl Scouts of the Round Table	Margaret Vandercook		+!ac	
+18576	The Cave Boy of the Age of Stone	Margaret A. McIntyre		+ach	
+2789	The Motor Girls on a Tour	Margaret Penrose		+ac	
+3824	The Lamp of Fate	Margaret Pedler			
+41144	The Fishguard Invasion by the French in 1797	Margaret Ellen James		hz	
+47989	The Yellow Phantom	Margaret Sutton		+!ace	
+39075	Mending and Repair of Books	Margaret Wright Brown			
+36401	The Turn of the Tide: The Story of How Margaret Solved Her Problem	Eleanor H. Porter		+	
+72776	Flowers and their friends	Margaret Warner Morley		cs	6
+6160	Fletcher of Madeley	Margaret Allen		bh	
+18351	A Woman's Love Letters	Sophia Margaretta Hensley		+lo	
+37911	The Motor Girls at Lookout Beach; Or, In Quest of the Runaways	Margaret Penrose		+ac	
+23187	Mistress Margery	Emily Sarah Holt		h	
+2387	The Voice	Margaret Wade Campbell Deland		+r	
+8662	The Camp Fire Girls at Sunrise Hill	Margaret Vandercook		!c	
+27505	Winning the Wilderness	Margaret Hill McCarter		+h	4
+31524	The Price of the Prairie: A Story of Kansas	Margaret Hill McCarter		+h	
+29517	John and Betty's History Visit	Margaret Williamson		cht	
+35178	Ben Pepper	Margaret Sidney		+c	
+37207	Winona of the Camp Fire	Margaret Widdemer		+!ac	
+69317	The Radio Girls on Station Island: The wireless from the steam yacht	Margaret Penrose		+ac	
+6474	The Iron Woman	Margaret Wade Campbell Deland		+	
+38197	The Twa Miss Dawsons	Margaret M. Robertson		+	
+47067	Margaret Mahaney Talks About Turkeys	Margaret Mahaney		s	
+63168	The Soul of a Cat, and Other Stories	Margaret Benson		y	4
+69649	The Ranch Girls and the silver arrow	Margaret Vandercook		+!ac	
+7498	Five Little Peppers Grown Up	Margaret Sidney		+c	
+3839	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 2	Queen Marguerite		bh	
+33289	The Loves of Ambrose	Margaret Vandercook		!l	
+50007	La garçonne	V. Margueritte	fr	+	
+69430	Madame Margot: A grotesque legend of old Charleston	John Bennett		fhv	
+2685	The Way to Peace	Margaret Wade Campbell Deland		+	
+13125	Deer Godchild	Marguerite Bernard and Edith Serrell		+	
+40054	Margaret Capel: A Novel, vol. 3 of 3	Ellen Wallace		+hl	
+73165	The House of de Mailly: A romance	Margaret Horton Potter		+hl	2
+59845	The Able McLaughlins	Margaret Wilson		+!h	
+2487	Cross Roads	Margaret E. Sangster		!o	
+6418	Five Little Peppers and their Friends	Margaret Sidney		+c	
+5555	Margery (Gred): A Tale Of Old Nuremberg — Volume 04	Georg Ebers		h	
+50932	Petrified Forest National Monument, Arizona	Dama Margaret Smith		!hs	
+3840	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 3	Queen Marguerite		bhz	
+23323	Stephen Grattan's Faith: A Canadian Story	Margaret M. Robertson		+	
+62304	Black'erchief Dick	Margery Allingham		+!ahl	
+34985	Six Women and the Invasion	Marguerite-Yerta Méléra and Gabrielle Yerta		+!h	
+71771	The radio girls of Roselawn: or, A strange message from the air	Margaret Penrose		+ace	
+6459	The Girl Aviators on Golden Wings	Margaret Burnham		+ac	
+4914	The Motor Girls	Margaret Penrose		+ac	
+7210	The Motor Girls on Waters Blue; Or, the Strange Cruise of the Tartar	Margaret Penrose		+ac	
+34928	The Ranch Girls at Home Again	Margaret Vandercook		!a	
+73167	Captain Margaret	John Masefield		+!al	
+33530	Dorothy Dale at Glenwood School	Margaret Penrose		+c	
+13282	The Island of Faith	Margaret E. Sangster		+!l	
+72473	Spellbinders	Margaret Culkin Banning		+!	
+75737	Desultory thoughts and reflections	Marguerite Blessington		q	
+72563	This marrying	Margaret Culkin Banning		!l	
+39829	The Toy Shop: A Romantic Story of Lincoln the Man	Margarita Spalding Gerry		+h	
+32024	The Motor Girls on the Coast; or, The Waif From the Sea	Margaret Penrose		+ac	
+38196	Eunice	Margaret M. Robertson		+	
+20258	Hunter's Marjory: A story for girls	Margaret Bruce Clarke		c	
+34427	Dr. Lavendar's People	Margaret Wade Campbell Deland		+	
+49939	Paul Nicolay: Elämänkuvaus	Margareta Langenskjöld	fi	!bhr	
+21227	Shenac's Work at Home	Margaret M. Robertson		+	
+17126	Five Happy Weeks	Margaret Elizabeth Munson Sangster		+c	
+73029	Half loaves	Margaret Culkin Banning		+!	
+33409	The Ranch Girls at Rainbow Lodge	Margaret Vandercook		+!ac	
+68133	The history of the proceedings in the case of Margaret, commonly called Peg, only lawful sister to John Bull…	Adam Ferguson		h	
+74956	Margery Daw: A novel	Bertha M. Clay		+	
+36831	A Tree with a Bird in it:	Margaret Widdemer		!o	3
+31393	The Camp Fire Girls on the Field of Honor	Margaret Vandercook		!ch	
+70848	A godly medytacyon of the christen sowle, concerninge a loue towardes God and hys Christe	Queen Marguerite		qr	
+64014	The Vanderlark	Margaret St. Clair		+!x	
+38198	Frederica and her Guardians; Or, The Perils of Orphanhood	Margaret M. Robertson		+	
+73708	Margie's venture: or, When the ship comes home	Mary E. Ropes		l	
+24978	Thirty Indian legends	Margaret Bemister		+!fvy	
+27281	Deux farces inédites attribuées à la reine Marguerite de Navarre	Queen Marguerite	fr	d	
+63847	Garden of Evil	Margaret St. Clair		+!x	
+74582	The Wolf-slayer; [Margaret Kaurner]	Christoph von Schmid			
+24335	Margaret Tudor: A Romance of Old St. Augustine	Annie T. Colcock		ahl	
+28162	The Invader: A Novel	Margaret L. Woods			
+40053	Margaret Capel: A Novel, vol. 2 of 3	Ellen Wallace		+	
+66780	Subject to Vanity	Margaret Benson		n	3
+31540	Marguerite De Roberval: A Romance of the Days of Jacques Cartier	Thomas Guthrie Marquis		ahl	
+36130	The Campfire Girls on Station Island; Or, The Wireless from the Steam Yacht	Margaret Penrose		+ac	
+72644	Dorothy Dale to the rescue	Margaret Penrose		+ce	2
+31792	An Old Chester Secret	Margaret Wade Campbell Deland		+	
+18536	Cahangahangang Buhay ni Santa Margarita de Cortona	Cleto R. Ignacio	tl	bh	
+69721	The flame-gatherers	Margaret Horton Potter		h	
+71215	Our Davie Pepper	Margaret Sidney		+c	
+62756	Margaret and Her Friends	Caroline Wells Healey Dall and Margaret Fuller		fqv	
+22904	I've Married Marjorie	Margaret Widdemer		+!	
+30374	Futurist Stories	Margery Verner Reed		+y	
+70429	The Radio Girls on the program: or, Singing and reciting at the sending station	Margaret Penrose		+ac	
+76490	The sea girl: A tale of Nantucket in the clipper ship days	Marguerite Aspinwall		!ah	
+5557	Margery (Gred): A Tale Of Old Nuremberg — Volume 06	Georg Ebers		h	
+34927	The Ranch Girls and Their Great Adventure	Margaret Vandercook		!al	
+61295	Little Wanderers	Margaret Warner Morley		cns	2
+72040	Dorothy Dale's engagement	Margaret Penrose		+acl	2
+64745	Flowering Evil	Margaret St. Clair		+!wxy	
+7081	The Motor Girls on Cedar Lake; Or, the Hermit of Fern Island	Margaret Penrose		+ac	
+63202	Margaret Maliphant	Alice Vansittart Strettel Carr		+	
+69549	The painted room	Margaret Wilson		+!	
+74411	Le printemps tourmenté	Paul Margueritte	fr		
+27808	Mémoires de Frédérique Sophie Wilhelmine de Prusse, margrave de Bareith. Tome 1	Margravine Wilhelmine	fr	bh	
+68590	The Christmas Bishop	Winifred Margaretta Kirkland		+	
+70351	Tante Million	Paul Margueritte	fr		
+70102	Adam, Ève et Brid'oison	Paul Margueritte	fr		
+6945	Marguerite Verne; Or, Scenes from Canadian Life	Rebecca Agatha Armour			
+12796	Lea; Margareta	Aleksis Kivi	fi	d	
+19039	Margherita Pusterla: Racconto storico	Cesare Cantù	it	h	
+59394	The Margenes	Miriam Allen De Ford		!xy	
+27809	Mémoires de Frédérique Sophie Wilhelmine de Prusse, margrave de Bareith. Tome 2	Margravine Wilhelmine	fr	bh	
+64144	Femmes nouvelles	Paul Margueritte and V. Margueritte	fr		
+27186	Jours d'épreuve: Moeurs bourgeoises	Paul Margueritte	fr	+	
+28744	Ballads of Robin Hood and other Outlaws	Frank Sidgwick		+fov	
+25511	Ballads of Mystery and Miracle and Fyttes of Mirth	Frank Sidgwick		+fov	
+47616	The Children's Book of Gardening	Alfred Sidgwick and Mrs. Paynter		cn	
+20469	Ballads of Romance and Chivalry	Frank Sidgwick		o	
+28432	Home Life in Germany	Alfred Sidgwick		h	
+51578	The Progress of the Women's Suffrage Movement	Eleanor Mildred Sidgwick		h	
+57558	Walking essays	Arthur Sidgwick			
+23155	Western Characters; or, Types of Border Life in the Western States	John Ludlum McConnel		y	
+31884	A Guest at the Ludlow, and Other Stories	Bill Nye		uy	
+2524	My Lady Ludlow	Elizabeth Cleghorn Gaskell			
+40928	Johnny Ludlow, Second Series	Henry Wood		+e	
+72852	The age of the crusades	James M. Ludlow		hz	
+40915	Johnny Ludlow, First Series	Henry Wood		+cy	
+40519	The Captain of the Janizaries	James M. Ludlow		ah	
+40963	Johnny Ludlow, Sixth Series	Henry Wood		+ey	
+40940	Johnny Ludlow, Fourth Series	Henry Wood		+	
+44290	A King of Tyre: A Tale of the Times of Ezra and Nehemiah	James M. Ludlow		h	
+53851	Deborah: A tale of the times of Judas Maccabaeus	James M. Ludlow		+h	
+40936	Johnny Ludlow, Third Series	Henry Wood		+y	
+40951	Johnny Ludlow, Fifth Series	Henry Wood		+y	
+23170	A Brace Of Boys	Fitz Hugh Ludlow		cu	
+32247	The Battle of Allatoona, October 5th, 1864	William Ludlow		hz	
+59724	The Baritone's Parish; or, "All Things to All Men"	James M. Ludlow		+	
+68417	The lighting of the Christmas tree	Josephine Ludlow Palmer and others		+d	
+24250	Lecturas fáciles con ejercicios	Lawrence A. Wilkins and Max Aaron Luria	es		4
+8500	Plays: Comrades; Facing Death; Pariah; Easter	August Strindberg		+!d	
+11556	Facing the Flag	Jules Verne		ax	
+8997	Ritchie's Fabulae Faciles: A First Latin Reader	Francis Ritchie		cfv	
+1737	Facino Cane	Honoré de Balzac			
+68120	Army Pulse Radiation Facility	U.S. Army Ballistic Research Laboratory		s	2
+31128	Facing Death; Or, The Hero of the Vaughan Pit: A Tale of the Coal Mines	G. A. Henty		+h	
+6461	Facing the World	Horatio Alger		+a	
+77562	Facing old age: a study of old age dependency in the United States and old age pensions	Abraham Epstein			
+71155	Facing the chair: Story of the Americanization of two foreignborn workmen	John Dos Passos		!h	
+47536	The Country's Need of Greater Railway Facilities and Terminals	James J. Hill		hi	
+6973	The Boy Aviators' Polar Dash; or, Facing Death in the Antarctic	John Henry Goldfrap		ac	
+19957	Facing the German Foe	James Fiske		+ah	
+78567	Two ways of facing life	Florence E. Burch			
+29540	Grace, Actual and Habitual: A Dogmatic Treatise	Joseph Pohle		r	
+19612	History of Dogma, Volume 1	Adolf von Harnack		hr	
+19613	History of Dogma, Volume 2	Adolf von Harnack		h	
+41491	Browning and Dogma	Ethel M. Naish		r	
+69005	Gereformeerde dogmatiek. Vierde deel	Herman Bavinck	nl	r	
+11686	Without Dogma: A Novel of Modern Poland	Henryk Sienkiewicz			
+67966	Gereformeerde dogmatiek. Tweede deel.	Herman Bavinck	nl	r	
+56301	Hacia una Moral sin Dogmas: Lecciones sobre Emerson y el Eticismo	José Ingenieros	es	q	
+51052	Gereformeerde dogmatiek. Eerste deel. Inleiding. Principia.	Herman Bavinck	nl	r	
+68527	Gereformeerde dogmatiek. Derde deel	Herman Bavinck	nl	r	
+56279	The Origin and Development of Christian Dogma: An essay in the science of history	Charles A. H. Tuthill		hr	
+71487	Les mains propres: Essai d'éducation sans dogme	Michel Corday	fr	q	
+48013	Forty Thousand Miles Over Land and Water	Ethel Gwendoline Vincent		t	3
+51280	Newfoundland to Cochin China	Ethel Gwendoline Vincent		t	3
+35784	Gwen Wynn: A Romance of the Wye	Mayne Reid		l	
+74425	An Englishwoman's twenty-five years in tropical Africa: Being the biography of Gwen Elen Lewis, missionary to…	George Hawker		bh	
+57017	The heritage of unrest	Gwendolen Overton			
+77349	Gwendoline	Agnes Giberne			
+54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh	
+40750	Les grands explorateurs: La Mission Marchand (Congo-Nil)	Paul d' Ivoi	fr	ah	
+41888	De Mortuis Nil Nisi Bona	Ernest Evan Spicer and Ernest Charles Pegler		u	7
+37659	Vondel's Lucifer	Joost van den Vondel		do	3
+52542	De complete werken van Joost van Vondel. Op de Aankomste van de Koninginne van 't Zuiden te Hierusalem, [etc.]	Joost van den Vondel	nl	o	
+21800	De complete werken van Joost van Vondel. Eerste deel	Joost van den Vondel	nl	do	
+56706	De complete werken van Joost van Vondel. Davids Lofzang van Jeruzalem	Joost van den Vondel	nl	o	
+48607	De complete werken van Joost van Vondel. Vorstelijke warande der dieren	Joost van den Vondel	nl	fov	
+49910	De complete werken van Joost van Vondel. De Heerlijkheid van Salomon	Joost van den Vondel	nl	o	
+55929	De complete werken van Joost van Vondel. Hymnus of Lofzang van de Kristelijke Ridder, [etc.]	Joost van den Vondel	nl	o	
+48113	De complete werken van Joost van Vondel. Vergelijking van de Verlossinge der Kindren Israels met de…	Joost van den Vondel	nl	o	
+48956	De complete werken van Joost van Vondel. De Vaderen	Joost van den Vondel	nl	dforv	
+17076	Lucifer: Treurspel	Joost van den Vondel	nl	d	
+30473	De complete werken van Joost van Vondel. Het Pascha	Joost van den Vondel	nl	dfv	
+73881	Ryysyrannan Jooseppi: Köyhälistökuvaus Suomesta	Ilmari Kianto	fi	!	
+57073	De complete werken van Joost van Vondel. De Amsteldamsche Hecuba	Joost van den Vondel	nl	+d	
+75444	Suru-Runot Suomalaiset	Gabriel Joosefinpoika Calamnius	fi	ho	
+75429	Vähäinen cocous suomalaisista runoista: Turusa 1755	Gabriel Joosefinpoika Calamnius	fi	o	
+63324	Pulmusparvi	Jooseppi Mustakallio	fi	o	
+60251	Joosef vakkamestari	Johanna Spyri	fi		
+27163	Suspended Judgments: Essays on Books and Sensations	John Cowper Powys		!	
+53157	Wood and Stone: A Romance	John Cowper Powys		!l	
+21668	The Complex Vision	John Cowper Powys		!q	
+12914	One Hundred Best Books	John Cowper Powys		!	
+26933	Visions and Revisions: A Book of Literary Devotions	John Cowper Powys		!	
+53339	Rodmoor: A Romance	John Cowper Powys		!l	
+61121	The Lay of the Sheriff	Philip Lybbe Powys Lybbe		ou	
+78556	Cup-bearers of wine and hellebore	Llewelyn Powys			
+44990	Torpedoes and Torpedo Warfare	Charles William Sleeman		hz	5
+51347	Submarines, Mines and Torpedoes in the War	Charles W. Domville-Fife		!hz	
+51748	Torpedo War, and Submarine Explosions	Robert Fulton		hz	
+67838	Instructions for the Management of Harvey's Sea Torpedo	Frederick Harvey		hz	
+54069	The Boy Inventors' Diving Torpedo Boat	Richard Bonner		+ac	
+76987	Spar-torpedo instructions for the United States Navy	United States. Navy Department. Bureau of Ordnance		hz	3
+76361	The odyssey of a torpedoed tramp	Maurice Larrouy		ah	
+62862	Törpék és óriások	Zoltán Ambrus	hu		
+67260	L'odyssée d'un transport torpillé	Maurice Larrouy	fr	ah	
+60161	Rajalahden torppa: Kertomus viimeisestä Suomen sodasta	J. O. Åberg	fi	h	
+76542	Korven raatajat: Kuvaus torpparioloista	Vilho Haanpää	fi		
+72309	Takamaan torpparit	Nestor Niemelä	fi		
+34908	Torpan tyttö II: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi	h	
+76746	Torpan tyttö: Kaksinäytöksinen näytelmä	Kaarlo Luoto	fi	d	
+76561	Torpparit: 3-näytöksinen näytelmä	Urho Wiljo Walakorpi	fi	!d	
+35011	Torpan poika: Kuvaus kansan elämästä	Pietari Päivärinta	fi		
+34798	Torpan tyttö I: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi		
+61650	Lehtiviidan torppari: Nykyajan kuvaus	Eero Järvinen	fi	h	
+34720	We Were There at the Oklahoma Land Run	Jim Kjelgaard		+!ach	
+50157	Billie Bradley and the School Mystery; Or, The Girl From Oklahoma	Janet D. Wheeler		+ac	
+20618	The Boy Land Boomer; Or, Dick Arbuckle's Adventures in Oklahoma	Edward Stratemeyer		+ac	
+30620	Two New Pelycosaurs from the Lower Permian of Oklahoma	Richard C. Fox		!s	
+34449	A New Extinct Emydid Turtle from the Lower Pliocene of Oklahoma	Edwin C. Galbreath		!s	
+28706	Oklahoma Sunshine	Freeman Edwin Miller		+o	
+14953	Oklahoma and Other Poems	Freeman Edwin Miller		o	
+34371	Pliocene and Pleistocene Records of Fossil Turtles from Western Kansas and Oklahoma	Edwin C. Galbreath		!ns	
+24801	El prisionero de Zenda	Anthony Hope	es	ahl	
+74486	Zendan vanki	Anthony Hope	fi	l	
+57329	Knuckles and Gloves	Bohun Lynch		h	
+29040	Como e porque sou romancista	José Martiniano de Alencar	pt	b	
+26488	L'art de payer ses dettes et de satisfaire ses créanciers sans débourser un sou	Emile Marco de Saint-Hilaire	fr	qu	
+20510	Ade's Fables	George Ade		uy	
+41320	Severins Gang in die Finsternis: Ein Prager Gespensterroman	Paul Leppin	de	w	
+56107	Leppirannan Lauri: Romaani	Jaakko Nikkinen	fi		
+78447	Isän toivo eli Rikkaus ja rakkaus	Juho Leppä	fi		
+46624	Dalmatinische Reise	Hermann Bahr	de	+t	
+72588	Világok harca: Mars-lakók a földön	H. G. Wells	hu	xz	
+74761	Kun piiat ovat lakossa: Ivallinen ilveily 3:na näytöksenä	Martti Wuori	fi	du	
+66370	A régi ház: Regény	Cécile Tormay	hu		
+67712	A Bélteky ház: Tanregény (1. kötet)	András Fáy	hu		
+67713	A Bélteky ház: Tanregény (2. kötet)	András Fáy	hu		
+66963	A Molitor-ház: Detektivregény	Lajos Biró	hu	e	
+66772	A Dobay-ház: Regény	György Szemere	hu		
+62929	Egy barátságos ház története: Regény	Károly Lovik	hu		
+66311	Lord Lister No. 0002: De straf van den juweelenvervalscher	Kurt Matull and Theo von Blankensee	nl	e	

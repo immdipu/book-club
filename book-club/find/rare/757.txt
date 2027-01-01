@@ -1,252 +1,252 @@
 lets-read/8c1b0998-7955-4da2-bdb5-f80ebca752fb	My Hero Is You: How Kids Can Fight COVID-19!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/8c1b0998-7955-4da2-bdb5-f80ebca752fb/My-Hero-Is-You-How-Kids-Can-Fight-COVID-19!_eng_PORTRAIT_V12024.04.03T141030+0000.pdf	https://letsread-images.hamropatro.com/Q3_BxEVr5nYPua7IIFcP-LsV39Q=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/c7bce3b4-f8b1-4490-a99a-08f042865d53.jpg
-16251	A Book for Kids	C. J. Dennis		+co
-64536	English Folk-Song and Dance	Frank Kidson and Mary Neal		hj
+16251	A Book for Kids	C. J. Dennis		+co	2
+64536	English Folk-Song and Dance	Frank Kidson and Mary Neal		hj	3
 lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/b67a0722-1c37-494e-bbd7-995b42f79955/Mahatma-Gandhi-The-Salt-March__PORTRAIT_V12024.04.03T181110+0000.pdf	https://letsread-images.hamropatro.com/2HCTXJ39jRxiUPPQf2yX8Up83qM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/71d7f3ee-0a2f-472a-b31d-a49d87ae852b.jpg
-21562	The Gulf and Inland Waters	A. T. Mahan		hz
-7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fv
-25912	Sea Power in its Relations to the War of 1812. Volume 2	A. T. Mahan		hz
-40461	Indian Home Rule	Mahatma Gandhi		hqr
-71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		qr
-46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fqrv
-75283	Outlines of Mahayana Buddhism	Daisetz Teitaro Suzuki		!hqr
-19630	Maha-bharata			fov
-72412	Mahan on naval warfare: Selections from the writing of Rear Admiral Alfred T. Mahan	A. T. Mahan		bhz
-40373	A Guide to Health	Mahatma Gandhi		q
-15749	The Interest of America in Sea Power, Present and Future	A. T. Mahan		hz
-10366	Freedom's Battle	Mahatma Gandhi		hr
-52588	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 1	A. T. Mahan		hz
-20987	Story of the War in South Africa, 1899-1900	A. T. Mahan		hz
-16914	The Life of Nelson, Volume 1	A. T. Mahan		bhz
-73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhv
-16915	The Life of Nelson, Volume 2	A. T. Mahan		bhz
-18314	Types of Naval Officers, Drawn from the History of the British Navy	A. T. Mahan		hz
-71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fqrv
-16602	The Major Operations of the Navies in the War of American Independence	A. T. Mahan		hz
-52589	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 2	A. T. Mahan		hz
-35298	Rambles and Studies in Greece	J. P. Mahaffy		ht
-24461	Third class in Indian railways	Mahatma Gandhi		
-41954	The Wheel of Fortune	Mahatma Gandhi		hqr
-71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fqrv
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr
-2764	The Mahatma and the Hare: A Dream Story	H. Rider Haggard		+x
-76145	La jeune Inde	Mahatma Gandhi	fr	hq
-65058	Old Greek Education	J. P. Mahaffy		h
-71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fqrv
-71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		qr
-65638	The Principles of the Art of Conversation	J. P. Mahaffy		
-57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh
-71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		qr
-28377	Lessons of the war with Spain and other articles	A. T. Mahan		hz
-37183	La filleule de Lagardère; I	Paul Mahalin	fr	ae
-10928	Bengal Dacoits and Tigers	Maharani of Cooch Behar Sunity Devee		+a
-38621	Doctrine of the Will	Asa Mahan		pqr
-27750	Admiral Farragut	A. T. Mahan		bhz
-47067	Margaret Mahaney Talks About Turkeys	Margaret Mahaney		s
-60119	Isis very much unveiled, being the story of the great Mahatma hoax	Fydell Edmund Garrett		hqr
-36086	L'hôtellerie sanglante	Paul Mahalin	fr	aeh
-18830	Mahal na Ejercicio ó Devocion nang Pitong Arao na Domingo		tl	r
-36354	Problems in Greek history	J. P. Mahaffy		h
-54833	Abraham Lincoln in Our Own County	Henry Mahan Beardsley		bh
-37184	La filleule de Lagardère; II	Paul Mahalin	fr	al
-59132	What Have the Greeks Done for Modern Civilisation?	J. P. Mahaffy		hq
-67205	Mahatma Gandhi	Romain Rolland	fr	b
-60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov
-73215	Mahatma Gandhi	Romain Rolland	fi	bh
-1895	Armadale	Wilkie Collins		e
-56777	The Evolution of Naval Armament	Frederick Leslie Robertson		hz
-26655	Tristán o el pesimismo	Armando Palacio Valdés	es	
-25777	El idilio de un enfermo	Armando Palacio Valdés	es	
-25761	St. Bernard of Clairvaux's Life of St. Malachy of Armagh	Bernard		bh
-32530	Armageddon—2419 A.D.	Philip Francis Nowlan		xz
-74406	Navies of the world: giving concise descriptions of the plans, armament and armor of the naval vessels of…	Edward W. Very		hz
-39016	La guerre injuste: lettres d'un Espagnol	Armando Palacio Valdés	fr	h
-69077	Half hours on the quarter-deck: The Spanish Armada to Sir Cloudesley Shovel 1670			hz
-54835	Le musée du Louvre, tome 2 (of 2)	Armand Dayot	fr	hj
-30053	Los Puritanos, y otros cuentos	Armando Palacio Valdés	es	y
-52942	The Year after the Armada, and Other Historical Studies	Martin A. S. Hume		hz
-38411	Froth: A Novel	Armando Palacio Valdés		
-11529	La Espuma	Armando Palacio Valdés	es	
-24601	El cuarto poder	Armando Palacio Valdés	es	
-38393	The Fourth Estate, vol. 1	Armando Palacio Valdés		
-51023	Le musée du Louvre, tome 1 (of 2)	Armand Dayot	fr	j
-31013	La hermana San Sulpicio	Armando Palacio Valdés	es	
-38293	The Joy of Captain Ribot	Armando Palacio Valdés		
-37969	The Marquis of Peñalta (Marta y María): A Realistic Social Novel	Armando Palacio Valdés		
-31056	The Grandee	Armando Palacio Valdés		
-38814	La novela de un novelista	Armando Palacio Valdés	es	
-42376	Semblanzas literarias	Armando Palacio Valdés	es	
-39613	Papeles del doctor Angélico	Armando Palacio Valdés	es	
-42323	La guerra injusta; cartas de un español	Armando Palacio Valdés	es	h
-50930	Armand de Pontmartin, sa vie et ses oeuvres, 1811-1890	Edmond Biré	fr	b
-39444	Páginas escogidas	Armando Palacio Valdés	es	
-38394	The Fourth Estate, vol. 2	Armando Palacio Valdés		
-17158	Armageddon—And After	W. L. Courtney		hq
-3334	Drake's Great Armada	Walter Bigges		ahz
-39990	Años de juventud del doctor Angélico	Armando Palacio Valdés	es	
-43294	Les Jeudis de Madame Charbonneau	Armand Pontmartin	fr	u
-40810	Maximina	Armando Palacio Valdés	es	
-32235	Aguas fuertes	Armando Palacio Valdés	es	u
-37637	Los majos de Cádiz	Armando Palacio Valdés	es	
-48322	Carl Scharnhorst. Abenteuer eines deutschen Knaben in Amerika.	Armand	de	ah
-63827	Asleep in Armageddon	Ray Bradbury		+!wxy
-22942	Clare Avery: A Story of the Spanish Armada	Emily Sarah Holt		+h
-29831	Riverita	Armando Palacio Valdés	es	
-30425	El maestrante	Armando Palacio Valdés	es	
-32364	Marta y María: novela de costumbres	Armando Palacio Valdés	es	
-42727	La alegría del capitán Ribot	Armando Palacio Valdés	es	
-56859	La "National Gallery"	Armand Dayot	fr	hj
-62179	Le Petit Art d'Aimer	Armand Silvestre	fr	q
-36573	La aldea perdida	Armando Palacio Valdés	es	
-12080	Contes irrévérencieux	Armand Silvestre	fr	uy
-56927	The Spanish Armada, 1588	John Pine		hz
-66021	Armageddon, 1970	Robert W. Krepps		+!x
-30535	El origen del pensamiento	Armando Palacio Valdés	es	
-31637	La Fe	Armando Palacio Valdés	es	
-36940	El señorito Octavio	Armando Palacio Valdés	es	
-33244	Maximina	Armando Palacio Valdés		
-44723	Diderot et le Curé de Montchauvet	Armand Gasté	fr	+h
-71312	Leprosy: in its clinical & pathological aspects	G. Armauer Hansen and Carl Looft		s
-12331	Contes à la brune	Armand Silvestre	fr	ly
-74073	Vérben, vasban: Kis képek a nagy háboruból (inter arma)	Zsigmond Móricz	hu	hz
-62559	Diario del piloto de la Real Armada, D. Basilio Villarino, del reconocimiento, que hizo del Río Negro, en la…	Basilio Villarino	es	abht
-27543	Effeitos do Hypnotismo	A. Armando	pt	du
-65072	The Time Armada	Fox B. Holden		+!x
-63552	Armazindy	James Whitcomb Riley		o
-23202	Armand Durand; ou, La promesse accomplie	Mrs. Leprohon	fr	l
-52369	Hakalan rahat: Näytelmä kahdessa näytöksessä	Armas E. Turunen	fi	d
-53068	Rakkautta ja politiikkaa: Huvinäytelmä 1:ssä näytöksessä	Armas E. Turunen	fi	d
-53167	Patruunan palveluksessa: Näytelmä 3:ssa näytöksessä	Armas E. Turunen	fi	d
-78984	'Gainst the might of Spain: A story of the days of the great Armada	Percy F. Westerman		!z
-78875	Au pays des souvenirs: mes maîtres et mes maîtresses	Armand Silvestre	fr	
-36212	La rivoluzione di Milano dell'Aprile 1814	Leopoldo Armaroli and Carlo Verri	it	h
-20874	Raios de extincta luz	Antero de Quental	pt	o
-26164	Child-Land: Picture-Pages for the Little Ones			+cy
-38302	The Lonely Ones	Edward W. Ludwig		+!x
-54732	Songs for the Little Ones at Home			+co
-48357	Elsie and Her Loved Ones	Martha Finley		ac
-54223	Onesimus: Memoirs of a Disciple of St. Paul	Edwin Abbott Abbott		h
-11563	Morning Bells; Or, Waking Thoughts for Little Ones	Frances Ridley Havergal		+cr
-41679	Our Little Ones and The Nursery, Vol. V, No. 9, July 1885			coy
-11241	Wee Ones' Bible Stories			cr
-44592	Light for Little Ones	Mary F. Waterbury		+cr
-69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy
-74120	The hairy ones shall dance	Manly Wade Wellman		+!wx
-42928	Uno degli onesti: Commedia in un atto	Roberto Bracco	it	d
-63967	The Timeless Ones	Frank Belknap Long		+!x
-67607	In the Nursery: Happy Hours for the Little Ones			+coy
-36293	Nearly Bedtime: Five Short Stories for the Little Ones	H. Mary Wilson		+cy
-71883	The high ones	Poul Anderson		!x
-73355	The deadly ones	F. L. Wallace		!x
-27143	The Cavern of the Shining Ones	Hal K. Wells		x
-63398	The Hairy Ones	Basil Wells		+!ax
-72440	The smart ones	Jack Sharkey		+!xy
-62880	The Glebe 1914/01 (Vol. 1, No. 4): Love of One's Neighbor	Leonid Andreyev		!d
-64350	Among the Scented Ones	Basil Wells		+!ax
-19442	Il fallo d'una donna onesta	Enrico Castelnuovo	it	
-66428	The Frightful Ones	Richard Maples		+xy
-36449	The Nineteenth Century Apostle of the Little Ones	E. Uhlrich		br
-65064	The Old Ones	Betsy Curtis		+!x
-7184	A Heart-Song of To-day (Disturbed by Fire from the 'Unruly Member'): A Novel	Annie G. Savigny		l
-46261	Friends of France: The Field Service of the American Ambulance described by its members			hz
-53389	An Uninvited Member: A Play for Girls in Two Scenes	Elizabeth F. Guptill		+cd
-20645	The family and its members	Anna Garlin Spencer		
-52987	Treatise on the Anatomy and Physiology of the Mucous Membranes	Xavier Bichat		s
-16999	Servia, Youngest Member of the European Family	A. A. Paton		ht
-46357	L'expédition de la Jeannette au pôle Nord, racontée par tous les membres de l'expédition - volume 1		fr	ht
-50762	Sketches of Fifteen Members of Worcester Fire Society	Isaac Davis		bh
-3316	How Members of Congress Are Bribed	J. Hampton Moore		h
-6494	Mr. World and Miss Church-Member: A Twentieth Century Allegory	W. S. Harris		r
-54963	L'expédition de la Jeannette au pôle Nord, racontée par tous les membres de l'expédition - volume 2		fr	aht
-27746	Schedule of Salaries for Teachers, members of the Supervising staff and others.	Boston. School Committee		h
-56717	Members of the Family	Owen Wister		+u
-20457	La Defaite des Sauvages Armouchiquois par le Sagamos Membertou et ses alliez Sauvages, en la Nouvelle France…	Marc Lescarbot	fr	hz
-22422	Tired Church Members	Anna Bartlett Warner		r
-12358	Preliminary Announcement & List of Members	Society for Pure English		h
-31689	Membership Drive	Murray F. Yaco		ux
-63326	A Letter of affectionate remonstrance addressed to the members of the Established Church in Norwich and in…	John Alexander		r
-57255	A History of the Trial of Castner Hanway and Others, for Treason, at Philadelphia in November, 1851	Member of the Philadelphia bar		h
-63330	The Members of the Established Church Vindicated	William Geary		r
-48856	The Emancipation of South America	Bartolomé Mitre		bh
-17368	Heaven and its Wonders and Hell	Emanuel Swedenborg		qr
-51857	La vera cuciniera genovese	Emanuele Rossi	it	k
-50656	The Conspiracy of Gianluigi Fieschi, or, Genoa in the sixteenth century.	Emanuele Celesia		h
-47525	Aunt Crete's Emancipation	Grace Livingston Hill		
-11248	The Delights of Wisdom Pertaining to Conjugial Love	Emanuel Swedenborg		qr
-16044	Earths In Our Solar System Which Are Called Planets, and Earths In The Starry Heaven Their Inhabitants, And…	Emanuel Swedenborg		rx
-6633	A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics - Volume 2	Thomas D'Arcy McGee		h
-6632	A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics — Volume 1	Thomas D'Arcy McGee		h
-6706	The Emancipation of Massachusetts	Brooks Adams		h
-6634	A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics — Complete	Thomas D'Arcy McGee		h
-22082	The Emancipation Proclamation	Abraham Lincoln		h
-51306	A Dog Day; or, The Angel in the House	Walter Emanuel		+u
-16627	Angelic Wisdom Concerning the Divine Love and the Divine Wisdom	Emanuel Swedenborg		qr
-42705	La emancipacion de los esclavos en los Estados Unidos	Rafael M. de Labra	es	h
-15768	The Gist of Swedenborg	Emanuel Swedenborg		!r
-4311	The Emancipated	George Gissing		
-14026	Spiritual Life and the Word of God	Emanuel Swedenborg		qr
-51227	Émancipées	Albert Cim	fr	
-39204	The Lincoln Year Book: Axioms and Aphorisms from the Great Emancipator	Abraham Lincoln		bh
-59448	Mary Wollstonecraft and the beginnings of female emancipation in France and England	Jacob Bouten		bh
-48070	Linguaggio e proverbi marinareschi	Emanuele Celesia	it	f
-16771	Jacqueline of Golden River	V. R. Emanuel		+!a
-67821	Life of Emanuel Swedenborg	William White		bqr
-40946	Emancipation and Emigration			h
-18507	Angelic Wisdom about Divine Providence	Emanuel Swedenborg		!qr
-5965	The Devolutionist and the Emancipatrix	Homer Eon Flint		x
-48682	I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele	Carlo Dossi	it	ju
-63033	Emanuel Swedenborg's Investigations in Natural Science and the Basis for His Statements Concerning the…	Martin Ramström		s
-67621	Hilda's Home: A Story of Woman's Emancipation	Rosa Graul		h
-57061	Moonlight Schools for the Emancipation of Adult Illiterates	Cora Wilson Stewart		!h
-60248	The Messiah of the Cylinder	V. R. Emanuel		+!x
-65929	The Illustrators of Montmartre	Frank L. Emanuel		j
-65753	Earl Russell and the Slave Power	Union and Emancipation Society		hz
-5699	The Emancipatrix	Homer Eon Flint		+x
-62523	Kristiina Lauritsantytär 2 (of 3): Emäntä	Sigrid Undset	fi	h
-69645	Turckse slavernie	Emanuel d' Aranda	nl	bh
-72692	Portaankorvan emäntä: Kuvaus Ruotsin rajoilta	Väinö Kataja	fi	
-74054	Harmaalan emäntä: Kyläkertomus	Veikko Korhonen	fi	
-15217	Sillankorvan emäntä	Hilja Kilpi	fi	d
-37393	Aumolan emäntä: Novelli	Johan Albert Bergman	fi	
-63845	Isännät ja emännät: Kolminäytöksinen kansannäytelmä	Hanna Hämeenniemi	fi	du
-58936	Soljalan emäntä	Eino Railo	fi	
-35056	Olli Oivallinen eli "Hyvä kaikkiin kelpaa"	Emanuel Törmälä	fi	a
-53726	Cædwalla; or, The Saxons in the Isle of Wight: A Tale	Frank Cowper		ah
-42302	Digters uit Suid-Afrika	Jan F. E. Celliers and others	af	+!o
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh
-43726	The Days of Auld Lang Syne	Ian Maclaren		+u
-7019	For Auld Lang Syne: A Book of Friendship			
-68517	Auld lang syne	F. Max Müller		b
-45586	Auld Lang Syne: Selections from the Papers of the "Pen and Pencil Club"			o
-11735	Scientific American Supplement, No. 481, March 21, 1885			js
-12598	The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 481, March 19, 1831			o
-27443	A Lucta Civil Brazileira e o Sebastianismo Portuguez	José Soares da Cunha e Costa	pt	h
-39992	Poesias	A. A. Soares de Passos	pt	o
-63599	When Thoughts Will Soar: A romance of the immediate future	Bertha von Suttner		l
-36956	Heroes of Israel	Theodore Gerald Soares		+r
-74214	Cupid and the law: a collection of short stories	Rae Soares		+y
-44933	Punch or the London Charivari, Vol. 148, February 10, 1915			ehu
-46829	Punch, Or the London Charivari, Volume 148, January 6th, 1915			hu
-44654	Punch, or the London Charivari, Vol. 148, February 3, 1915			hu
-45095	Punch, or the London Charivari, Volume 148, January 13th 1915			hu
-45096	Punch, or the London Charivari, Volume 148, January 20th 1915			+u
-45342	Punch or the London Charivari, Vol. 148, January 27, 1915			u
-44179	Punch, or The London Charivari, Vol. 148, February 17th 1915			hu
-75329	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 148, Vol. III, October 30, 1886			aht
-67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e
-31699	"Bring Me His Ears"	Clarence Edward Mulford		a
-66387	Pink Ears	Murray Leinster		+!ey
-64772	The Rocketeers Have Shaggy Ears	Keith Bennett		+x
-60513	Rabbits Have Long Ears	Lawrence F. Willard		uxy
-24691	O vinho do Porto: processo de uma bestialidade ingleza	Camilo Castelo Branco	pt	u
-39837	L'Illustration, No. 0041, 9 Décembre 1843		fr	hz
-77779	Lord Lister No. 0041: Een weddenschap zonder winner	Kurt Matull and Theo von Blankensee	nl	
-48896	"Verdaj fajreroj": Kolekto da versaĵoj	Roman Frenkel	eo	o
-72591	A mennyei küldönc	Dezső Szomory	hu	x
-56920	Ajas: Szomorujáték	Sophocles	hu	dfhv
-64619	Az élet diadala: Novellák	Dezső Szomory	hu	y
-76064	A párizsi regény	Dezső Szomory	hu	
-61638	Szomoru napok: Regény	Mór Jókai	hu	
-63627	Elbukottak	Dezső Szomory	hu	
-74055	Mindennapi problémák	István Szomaházy	hu	u
-62894	A pékné	Dezső Szomory	hu	
-37163	Savo ja Savonlinna: Utukuvia muinaisuudesta	Yrjö Sakari Yrjö-Koskinen	fi	fhvz
+21562	The Gulf and Inland Waters	A. T. Mahan		hz	4
+7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fv	
+25912	Sea Power in its Relations to the War of 1812. Volume 2	A. T. Mahan		hz	4
+40461	Indian Home Rule	Mahatma Gandhi		hqr	
+71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		qr	
+46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+75283	Outlines of Mahayana Buddhism	Daisetz Teitaro Suzuki		!hqr	
+19630	Maha-bharata			fov	
+72412	Mahan on naval warfare: Selections from the writing of Rear Admiral Alfred T. Mahan	A. T. Mahan		bhz	4
+40373	A Guide to Health	Mahatma Gandhi		q	
+15749	The Interest of America in Sea Power, Present and Future	A. T. Mahan		hz	
+10366	Freedom's Battle	Mahatma Gandhi		hr	
+52588	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 1	A. T. Mahan		hz	7
+20987	Story of the War in South Africa, 1899-1900	A. T. Mahan		hz	
+16914	The Life of Nelson, Volume 1	A. T. Mahan		bhz	
+73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhv	
+16915	The Life of Nelson, Volume 2	A. T. Mahan		bhz	
+18314	Types of Naval Officers, Drawn from the History of the British Navy	A. T. Mahan		hz	
+71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+16602	The Major Operations of the Navies in the War of American Independence	A. T. Mahan		hz	
+52589	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 2	A. T. Mahan		hz	2
+35298	Rambles and Studies in Greece	J. P. Mahaffy		ht	3
+24461	Third class in Indian railways	Mahatma Gandhi			
+41954	The Wheel of Fortune	Mahatma Gandhi		hqr	
+71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fqrv	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
+2764	The Mahatma and the Hare: A Dream Story	H. Rider Haggard		+x	
+76145	La jeune Inde	Mahatma Gandhi	fr	hq	
+65058	Old Greek Education	J. P. Mahaffy		h	
+71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		qr	
+65638	The Principles of the Art of Conversation	J. P. Mahaffy			
+57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh	
+71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		qr	
+28377	Lessons of the war with Spain and other articles	A. T. Mahan		hz	
+37183	La filleule de Lagardère; I	Paul Mahalin	fr	ae	
+10928	Bengal Dacoits and Tigers	Maharani of Cooch Behar Sunity Devee		+a	
+38621	Doctrine of the Will	Asa Mahan		pqr	
+27750	Admiral Farragut	A. T. Mahan		bhz	2
+47067	Margaret Mahaney Talks About Turkeys	Margaret Mahaney		s	
+60119	Isis very much unveiled, being the story of the great Mahatma hoax	Fydell Edmund Garrett		hqr	
+36086	L'hôtellerie sanglante	Paul Mahalin	fr	aeh	
+18830	Mahal na Ejercicio ó Devocion nang Pitong Arao na Domingo		tl	r	
+36354	Problems in Greek history	J. P. Mahaffy		h	8
+54833	Abraham Lincoln in Our Own County	Henry Mahan Beardsley		bh	
+37184	La filleule de Lagardère; II	Paul Mahalin	fr	al	
+59132	What Have the Greeks Done for Modern Civilisation?	J. P. Mahaffy		hq	
+67205	Mahatma Gandhi	Romain Rolland	fr	b	
+60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
+73215	Mahatma Gandhi	Romain Rolland	fi	bh	
+1895	Armadale	Wilkie Collins		e	
+56777	The Evolution of Naval Armament	Frederick Leslie Robertson		hz	2
+26655	Tristán o el pesimismo	Armando Palacio Valdés	es		
+25777	El idilio de un enfermo	Armando Palacio Valdés	es		
+25761	St. Bernard of Clairvaux's Life of St. Malachy of Armagh	Bernard		bh	
+32530	Armageddon—2419 A.D.	Philip Francis Nowlan		xz	
+74406	Navies of the world: giving concise descriptions of the plans, armament and armor of the naval vessels of…	Edward W. Very		hz	19
+39016	La guerre injuste: lettres d'un Espagnol	Armando Palacio Valdés	fr	h	
+69077	Half hours on the quarter-deck: The Spanish Armada to Sir Cloudesley Shovel 1670			hz	12
+54835	Le musée du Louvre, tome 2 (of 2)	Armand Dayot	fr	hj	11
+30053	Los Puritanos, y otros cuentos	Armando Palacio Valdés	es	y	
+52942	The Year after the Armada, and Other Historical Studies	Martin A. S. Hume		hz	
+38411	Froth: A Novel	Armando Palacio Valdés			
+11529	La Espuma	Armando Palacio Valdés	es		
+24601	El cuarto poder	Armando Palacio Valdés	es		
+38393	The Fourth Estate, vol. 1	Armando Palacio Valdés			
+51023	Le musée du Louvre, tome 1 (of 2)	Armand Dayot	fr	j	11
+31013	La hermana San Sulpicio	Armando Palacio Valdés	es		
+38293	The Joy of Captain Ribot	Armando Palacio Valdés			
+37969	The Marquis of Peñalta (Marta y María): A Realistic Social Novel	Armando Palacio Valdés			
+31056	The Grandee	Armando Palacio Valdés			
+38814	La novela de un novelista	Armando Palacio Valdés	es		
+42376	Semblanzas literarias	Armando Palacio Valdés	es		
+39613	Papeles del doctor Angélico	Armando Palacio Valdés	es		
+42323	La guerra injusta; cartas de un español	Armando Palacio Valdés	es	h	
+50930	Armand de Pontmartin, sa vie et ses oeuvres, 1811-1890	Edmond Biré	fr	b	
+39444	Páginas escogidas	Armando Palacio Valdés	es		
+38394	The Fourth Estate, vol. 2	Armando Palacio Valdés			
+17158	Armageddon—And After	W. L. Courtney		hq	
+3334	Drake's Great Armada	Walter Bigges		ahz	
+39990	Años de juventud del doctor Angélico	Armando Palacio Valdés	es		
+43294	Les Jeudis de Madame Charbonneau	Armand Pontmartin	fr	u	
+40810	Maximina	Armando Palacio Valdés	es		
+32235	Aguas fuertes	Armando Palacio Valdés	es	u	
+37637	Los majos de Cádiz	Armando Palacio Valdés	es		
+48322	Carl Scharnhorst. Abenteuer eines deutschen Knaben in Amerika.	Armand	de	ah	
+63827	Asleep in Armageddon	Ray Bradbury		+!wxy	
+22942	Clare Avery: A Story of the Spanish Armada	Emily Sarah Holt		+h	
+29831	Riverita	Armando Palacio Valdés	es		
+30425	El maestrante	Armando Palacio Valdés	es		
+32364	Marta y María: novela de costumbres	Armando Palacio Valdés	es		
+42727	La alegría del capitán Ribot	Armando Palacio Valdés	es		
+56859	La "National Gallery"	Armand Dayot	fr	hj	9
+62179	Le Petit Art d'Aimer	Armand Silvestre	fr	q	5
+36573	La aldea perdida	Armando Palacio Valdés	es		
+12080	Contes irrévérencieux	Armand Silvestre	fr	uy	3
+56927	The Spanish Armada, 1588	John Pine		hz	
+66021	Armageddon, 1970	Robert W. Krepps		+!x	
+30535	El origen del pensamiento	Armando Palacio Valdés	es		
+31637	La Fe	Armando Palacio Valdés	es		
+36940	El señorito Octavio	Armando Palacio Valdés	es		
+33244	Maximina	Armando Palacio Valdés			
+44723	Diderot et le Curé de Montchauvet	Armand Gasté	fr	+h	
+71312	Leprosy: in its clinical & pathological aspects	G. Armauer Hansen and Carl Looft		s	
+12331	Contes à la brune	Armand Silvestre	fr	ly	
+74073	Vérben, vasban: Kis képek a nagy háboruból (inter arma)	Zsigmond Móricz	hu	hz	2
+62559	Diario del piloto de la Real Armada, D. Basilio Villarino, del reconocimiento, que hizo del Río Negro, en la…	Basilio Villarino	es	abht	
+27543	Effeitos do Hypnotismo	A. Armando	pt	du	
+65072	The Time Armada	Fox B. Holden		+!x	
+63552	Armazindy	James Whitcomb Riley		o	
+23202	Armand Durand; ou, La promesse accomplie	Mrs. Leprohon	fr	l	
+52369	Hakalan rahat: Näytelmä kahdessa näytöksessä	Armas E. Turunen	fi	d	
+53068	Rakkautta ja politiikkaa: Huvinäytelmä 1:ssä näytöksessä	Armas E. Turunen	fi	d	
+53167	Patruunan palveluksessa: Näytelmä 3:ssa näytöksessä	Armas E. Turunen	fi	d	
+78984	'Gainst the might of Spain: A story of the days of the great Armada	Percy F. Westerman		!z	
+78875	Au pays des souvenirs: mes maîtres et mes maîtresses	Armand Silvestre	fr		
+36212	La rivoluzione di Milano dell'Aprile 1814	Leopoldo Armaroli and Carlo Verri	it	h	
+20874	Raios de extincta luz	Antero de Quental	pt	o	
+26164	Child-Land: Picture-Pages for the Little Ones			+cy	10
+38302	The Lonely Ones	Edward W. Ludwig		+!x	
+54732	Songs for the Little Ones at Home			+co	20
+48357	Elsie and Her Loved Ones	Martha Finley		ac	
+54223	Onesimus: Memoirs of a Disciple of St. Paul	Edwin Abbott Abbott		h	
+11563	Morning Bells; Or, Waking Thoughts for Little Ones	Frances Ridley Havergal		+cr	
+41679	Our Little Ones and The Nursery, Vol. V, No. 9, July 1885			coy	3
+11241	Wee Ones' Bible Stories			cr	
+44592	Light for Little Ones	Mary F. Waterbury		+cr	
+69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy	4
+74120	The hairy ones shall dance	Manly Wade Wellman		+!wx	
+42928	Uno degli onesti: Commedia in un atto	Roberto Bracco	it	d	
+63967	The Timeless Ones	Frank Belknap Long		+!x	
+67607	In the Nursery: Happy Hours for the Little Ones			+coy	5
+36293	Nearly Bedtime: Five Short Stories for the Little Ones	H. Mary Wilson		+cy	
+71883	The high ones	Poul Anderson		!x	
+73355	The deadly ones	F. L. Wallace		!x	
+27143	The Cavern of the Shining Ones	Hal K. Wells		x	
+63398	The Hairy Ones	Basil Wells		+!ax	
+72440	The smart ones	Jack Sharkey		+!xy	
+62880	The Glebe 1914/01 (Vol. 1, No. 4): Love of One's Neighbor	Leonid Andreyev		!d	
+64350	Among the Scented Ones	Basil Wells		+!ax	
+19442	Il fallo d'una donna onesta	Enrico Castelnuovo	it		
+66428	The Frightful Ones	Richard Maples		+xy	
+36449	The Nineteenth Century Apostle of the Little Ones	E. Uhlrich		br	
+65064	The Old Ones	Betsy Curtis		+!x	
+7184	A Heart-Song of To-day (Disturbed by Fire from the 'Unruly Member'): A Novel	Annie G. Savigny		l	
+46261	Friends of France: The Field Service of the American Ambulance described by its members			hz	13
+53389	An Uninvited Member: A Play for Girls in Two Scenes	Elizabeth F. Guptill		+cd	
+20645	The family and its members	Anna Garlin Spencer			
+52987	Treatise on the Anatomy and Physiology of the Mucous Membranes	Xavier Bichat		s	
+16999	Servia, Youngest Member of the European Family	A. A. Paton		ht	
+46357	L'expédition de la Jeannette au pôle Nord, racontée par tous les membres de l'expédition - volume 1		fr	ht	
+50762	Sketches of Fifteen Members of Worcester Fire Society	Isaac Davis		bh	
+3316	How Members of Congress Are Bribed	J. Hampton Moore		h	
+6494	Mr. World and Miss Church-Member: A Twentieth Century Allegory	W. S. Harris		r	2
+54963	L'expédition de la Jeannette au pôle Nord, racontée par tous les membres de l'expédition - volume 2		fr	aht	
+27746	Schedule of Salaries for Teachers, members of the Supervising staff and others.	Boston. School Committee		h	
+56717	Members of the Family	Owen Wister		+u	2
+20457	La Defaite des Sauvages Armouchiquois par le Sagamos Membertou et ses alliez Sauvages, en la Nouvelle France…	Marc Lescarbot	fr	hz	
+22422	Tired Church Members	Anna Bartlett Warner		r	
+12358	Preliminary Announcement & List of Members	Society for Pure English		h	
+31689	Membership Drive	Murray F. Yaco		ux	
+63326	A Letter of affectionate remonstrance addressed to the members of the Established Church in Norwich and in…	John Alexander		r	
+57255	A History of the Trial of Castner Hanway and Others, for Treason, at Philadelphia in November, 1851	Member of the Philadelphia bar		h	
+63330	The Members of the Established Church Vindicated	William Geary		r	
+48856	The Emancipation of South America	Bartolomé Mitre		bh	3
+17368	Heaven and its Wonders and Hell	Emanuel Swedenborg		qr	
+51857	La vera cuciniera genovese	Emanuele Rossi	it	k	
+50656	The Conspiracy of Gianluigi Fieschi, or, Genoa in the sixteenth century.	Emanuele Celesia		h	
+47525	Aunt Crete's Emancipation	Grace Livingston Hill			
+11248	The Delights of Wisdom Pertaining to Conjugial Love	Emanuel Swedenborg		qr	
+16044	Earths In Our Solar System Which Are Called Planets, and Earths In The Starry Heaven Their Inhabitants, And…	Emanuel Swedenborg		rx	
+6633	A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics - Volume 2	Thomas D'Arcy McGee		h	
+6632	A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics — Volume 1	Thomas D'Arcy McGee		h	
+6706	The Emancipation of Massachusetts	Brooks Adams		h	
+6634	A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics — Complete	Thomas D'Arcy McGee		h	
+22082	The Emancipation Proclamation	Abraham Lincoln		h	
+51306	A Dog Day; or, The Angel in the House	Walter Emanuel		+u	
+16627	Angelic Wisdom Concerning the Divine Love and the Divine Wisdom	Emanuel Swedenborg		qr	
+42705	La emancipacion de los esclavos en los Estados Unidos	Rafael M. de Labra	es	h	
+15768	The Gist of Swedenborg	Emanuel Swedenborg		!r	
+4311	The Emancipated	George Gissing			
+14026	Spiritual Life and the Word of God	Emanuel Swedenborg		qr	
+51227	Émancipées	Albert Cim	fr		
+39204	The Lincoln Year Book: Axioms and Aphorisms from the Great Emancipator	Abraham Lincoln		bh	
+59448	Mary Wollstonecraft and the beginnings of female emancipation in France and England	Jacob Bouten		bh	
+48070	Linguaggio e proverbi marinareschi	Emanuele Celesia	it	f	
+16771	Jacqueline of Golden River	V. R. Emanuel		+!a	
+67821	Life of Emanuel Swedenborg	William White		bqr	
+40946	Emancipation and Emigration			h	
+18507	Angelic Wisdom about Divine Providence	Emanuel Swedenborg		!qr	
+5965	The Devolutionist and the Emancipatrix	Homer Eon Flint		x	
+48682	I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele	Carlo Dossi	it	ju	
+63033	Emanuel Swedenborg's Investigations in Natural Science and the Basis for His Statements Concerning the…	Martin Ramström		s	
+67621	Hilda's Home: A Story of Woman's Emancipation	Rosa Graul		h	
+57061	Moonlight Schools for the Emancipation of Adult Illiterates	Cora Wilson Stewart		!h	3
+60248	The Messiah of the Cylinder	V. R. Emanuel		+!x	
+65929	The Illustrators of Montmartre	Frank L. Emanuel		j	6
+65753	Earl Russell and the Slave Power	Union and Emancipation Society		hz	
+5699	The Emancipatrix	Homer Eon Flint		+x	
+62523	Kristiina Lauritsantytär 2 (of 3): Emäntä	Sigrid Undset	fi	h	
+69645	Turckse slavernie	Emanuel d' Aranda	nl	bh	
+72692	Portaankorvan emäntä: Kuvaus Ruotsin rajoilta	Väinö Kataja	fi		
+74054	Harmaalan emäntä: Kyläkertomus	Veikko Korhonen	fi		
+15217	Sillankorvan emäntä	Hilja Kilpi	fi	d	
+37393	Aumolan emäntä: Novelli	Johan Albert Bergman	fi		
+63845	Isännät ja emännät: Kolminäytöksinen kansannäytelmä	Hanna Hämeenniemi	fi	du	
+58936	Soljalan emäntä	Eino Railo	fi		
+35056	Olli Oivallinen eli "Hyvä kaikkiin kelpaa"	Emanuel Törmälä	fi	a	
+53726	Cædwalla; or, The Saxons in the Isle of Wight: A Tale	Frank Cowper		ah	
+42302	Digters uit Suid-Afrika	Jan F. E. Celliers and others	af	+!o	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+43726	The Days of Auld Lang Syne	Ian Maclaren		+u	
+7019	For Auld Lang Syne: A Book of Friendship				
+68517	Auld lang syne	F. Max Müller		b	
+45586	Auld Lang Syne: Selections from the Papers of the "Pen and Pencil Club"			o	
+11735	Scientific American Supplement, No. 481, March 21, 1885			js	15
+12598	The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 481, March 19, 1831			o	
+27443	A Lucta Civil Brazileira e o Sebastianismo Portuguez	José Soares da Cunha e Costa	pt	h	
+39992	Poesias	A. A. Soares de Passos	pt	o	
+63599	When Thoughts Will Soar: A romance of the immediate future	Bertha von Suttner		l	
+36956	Heroes of Israel	Theodore Gerald Soares		+r	
+74214	Cupid and the law: a collection of short stories	Rae Soares		+y	
+44933	Punch or the London Charivari, Vol. 148, February 10, 1915			ehu	5
+46829	Punch, Or the London Charivari, Volume 148, January 6th, 1915			hu	2
+44654	Punch, or the London Charivari, Vol. 148, February 3, 1915			hu	5
+45095	Punch, or the London Charivari, Volume 148, January 13th 1915			hu	3
+45096	Punch, or the London Charivari, Volume 148, January 20th 1915			+u	3
+45342	Punch or the London Charivari, Vol. 148, January 27, 1915			u	4
+44179	Punch, or The London Charivari, Vol. 148, February 17th 1915			hu	2
+75329	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 148, Vol. III, October 30, 1886			aht	
+67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e	
+31699	"Bring Me His Ears"	Clarence Edward Mulford		a	
+66387	Pink Ears	Murray Leinster		+!ey	
+64772	The Rocketeers Have Shaggy Ears	Keith Bennett		+x	
+60513	Rabbits Have Long Ears	Lawrence F. Willard		uxy	
+24691	O vinho do Porto: processo de uma bestialidade ingleza	Camilo Castelo Branco	pt	u	
+39837	L'Illustration, No. 0041, 9 Décembre 1843		fr	hz	
+77779	Lord Lister No. 0041: Een weddenschap zonder winner	Kurt Matull and Theo von Blankensee	nl		
+48896	"Verdaj fajreroj": Kolekto da versaĵoj	Roman Frenkel	eo	o	
+72591	A mennyei küldönc	Dezső Szomory	hu	x	
+56920	Ajas: Szomorujáték	Sophocles	hu	dfhv	
+64619	Az élet diadala: Novellák	Dezső Szomory	hu	y	
+76064	A párizsi regény	Dezső Szomory	hu		
+61638	Szomoru napok: Regény	Mór Jókai	hu		
+63627	Elbukottak	Dezső Szomory	hu		
+74055	Mindennapi problémák	István Szomaházy	hu	u	
+62894	A pékné	Dezső Szomory	hu		
+37163	Savo ja Savonlinna: Utukuvia muinaisuudesta	Yrjö Sakari Yrjö-Koskinen	fi	fhvz	

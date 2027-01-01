@@ -1,497 +1,497 @@
 lets-read/e3eb502c-15c6-4765-a59c-bd3a7b941516	Watch Out! The Tiger Is Here	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e3eb502c-15c6-4765-a59c-bd3a7b941516/Watch-Out!-The-Tiger-Is-Here_eng_PORTRAIT_V12024.04.03T092920+0000.pdf	https://letsread-images.hamropatro.com/LbyGJApmRlro5oEkLgWmnuNzlTQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/908ba50d-1356-438a-bc9f-8c9c5fb74d02.png
 lets-read/1de64e60-1553-44a0-b460-2389ac4eb3c1	Satya, Watch Out!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/1de64e60-1553-44a0-b460-2389ac4eb3c1/Satya,-Watch-Out!__PORTRAIT_V12024.04.03T182220+0000.pdf	https://letsread-images.hamropatro.com/wtXhc95FgwzdX9vDXlXqyGWjsh0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/92e694d5-e90b-4445-91b7-a77bb7a4cb98.jpg
-25718	The Watchers of the Trails: A Book of Animal Life	Charles G. D. Roberts		n
-25186	The Border Watch: A Story of the Great Chief's Last Stand	Joseph A. Altsheler		ah
-17021	Watch and Clock Escapements			
-76850	The watchmakers' hand book: intended as a workshop companion for those engaged in watchmaking and allied…	Claudius Saunier		
-29579	Watchbird	Robert Sheckley		!x
-28116	"The Red Watch": With the First Canadian Division in Flanders	John Allister Currie		hz
-50186	Brigadier Frederick; and, The Dean's Watch	Erckmann-Chatrian		h
-20375	Watch yourself go by	Al. G. Field		+bu
-40510	The Watcher, and other weird stories	Joseph Sheridan Le Fanu		ewy
-42381	Watched by Wild Animals	Enos A. Mills		nt
-936	The Village Watch-Tower	Kate Douglas Smith Wiggin		y
-21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac
-50175	Bird Watching	Edmund Selous		n
-27521	The Watchers of the Plains: A Tale of the Western Prairies	Ridgwell Cullum		+ah
-48497	The Silent Watchers	Bennet Copplestone		hz
-51429	The Bird Watcher in the Shetlands, with Some Notes on Seals—and Digressions	Edmund Selous		nt
-40842	A Watcher in The Woods	Dallas Lore Sharp		n
-12161	Night watches [complete]	W. W. Jacobs		+uy
-38693	The Watchers: A Novel	A. E. W. Mason		+h
-38340	Rules and Practice for Adjusting Watches	Walter J. Kleinlein		
-51844	Someone to watch over me	H. L. Gold and Floyd C. Gale		+!x
-57402	The Watcher by the Threshold	John Buchan		afv
-47330	Weather Warnings for Watchers			s
-16367	Watch—Work—Wait	Sarah A. Myers		c
-49267	A Watch-dog of the North Sea: A Naval Story of the Great War	Percy F. Westerman		!ah
-6574	Watchers of the Sky	Alfred Noyes		!hos
-10565	Watch-Dogs	W. W. Jacobs		+uy
-28038	Watch and Wait; or, The Young Fugitives	Oliver Optic		+c
-42568	The Cornish Fishermen's Watch-Night, and Other Stories			ry
-28689	Duncan Polite, the Watchman of Glenoro	Mary Esther Miller MacGregor		!
-29934	The Auburndale Watch Company: first American attempt toward the dollar watch	Edwin A. Battison		!h
-66252	The Black Watch at Ticonderoga and Major Duncan Campbell of Inverawe	Frederick B. Richards		bhz
-36273	The Automobile Girls at Newport; Or, Watching the Summer Parade	Laura Dent Crane		+ac
-44774	Mamie's Watchword	Joanna H. Mathews		c
-12152	Keeping watch [Night watches, Part 2.]	W. W. Jacobs		+uy
-18248	Lucy Raymond; Or, The Children's Watchword	Agnes Maule Machar		cr
-12159	Easy money [Night watches, Part 9.]	W. W. Jacobs		+luy
-12154	The weaker vessel [Night watches, Part 4.]	W. W. Jacobs		+y
-65294	Legends of the Black Watch; or, Forty-second Highlanders	James Grant		afhv
-12151	Back to back [Night watches, Part 1.]	W. W. Jacobs		+uy
-69662	Watching on the Rhine	Violet R. Markham		!ht
-12155	Stepping backwards [Night watches, Part 5.]	W. W. Jacobs		+uy
-12157	The unknown [Night watches, Part 7.]	W. W. Jacobs		+uy
-72355	Watch and ward	Henry James		+l
-12160	His other self [Night watches, Part 10.]	W. W. Jacobs		+uy
-12156	The three sisters [Night watches, Part 6.]	W. W. Jacobs		
-12153	The understudy [Night watches, Part 3.]	W. W. Jacobs		+uy
-24558	Watch the Sky	James H. Schmitz		!x
-23054	The Dean's Watch	Erckmann-Chatrian		+e
-12158	The vigil [Night watches, Part 8.]	W. W. Jacobs		+uy
-8198	The Fourth Watch	H. A. Cody		+a
-63972	The Watchers	Roger D. Aycock		!x
-74095	The life watch	Lester Del Rey		!xz
-33278	The Black Watch: A Record in Action	Joe Cassells		bhz
-64812	Eyes That Watch	Raymond Z. Gallun		!x
-58113	An Act to Provide for the Paving, Gravelling, Lighting, and Watching Certain Footways and Carriageways in and…			h
-78738	The watchers	George H. Smith		!z
+25718	The Watchers of the Trails: A Book of Animal Life	Charles G. D. Roberts		n	2
+25186	The Border Watch: A Story of the Great Chief's Last Stand	Joseph A. Altsheler		ah	
+17021	Watch and Clock Escapements				4
+76850	The watchmakers' hand book: intended as a workshop companion for those engaged in watchmaking and allied…	Claudius Saunier			22
+29579	Watchbird	Robert Sheckley		!x	
+28116	"The Red Watch": With the First Canadian Division in Flanders	John Allister Currie		hz	3
+50186	Brigadier Frederick; and, The Dean's Watch	Erckmann-Chatrian		h	
+20375	Watch yourself go by	Al. G. Field		+bu	8
+40510	The Watcher, and other weird stories	Joseph Sheridan Le Fanu		ewy	
+42381	Watched by Wild Animals	Enos A. Mills		nt	
+936	The Village Watch-Tower	Kate Douglas Smith Wiggin		y	
+21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac	
+50175	Bird Watching	Edmund Selous		n	
+27521	The Watchers of the Plains: A Tale of the Western Prairies	Ridgwell Cullum		+ah	
+48497	The Silent Watchers	Bennet Copplestone		hz	
+51429	The Bird Watcher in the Shetlands, with Some Notes on Seals—and Digressions	Edmund Selous		nt	
+40842	A Watcher in The Woods	Dallas Lore Sharp		n	
+12161	Night watches [complete]	W. W. Jacobs		+uy	
+38693	The Watchers: A Novel	A. E. W. Mason		+h	
+38340	Rules and Practice for Adjusting Watches	Walter J. Kleinlein			
+51844	Someone to watch over me	H. L. Gold and Floyd C. Gale		+!x	
+57402	The Watcher by the Threshold	John Buchan		afv	
+47330	Weather Warnings for Watchers			s	3
+16367	Watch—Work—Wait	Sarah A. Myers		c	
+49267	A Watch-dog of the North Sea: A Naval Story of the Great War	Percy F. Westerman		!ah	
+6574	Watchers of the Sky	Alfred Noyes		!hos	
+10565	Watch-Dogs	W. W. Jacobs		+uy	
+28038	Watch and Wait; or, The Young Fugitives	Oliver Optic		+c	
+42568	The Cornish Fishermen's Watch-Night, and Other Stories			ry	2
+28689	Duncan Polite, the Watchman of Glenoro	Mary Esther Miller MacGregor		!	
+29934	The Auburndale Watch Company: first American attempt toward the dollar watch	Edwin A. Battison		!h	5
+66252	The Black Watch at Ticonderoga and Major Duncan Campbell of Inverawe	Frederick B. Richards		bhz	3
+36273	The Automobile Girls at Newport; Or, Watching the Summer Parade	Laura Dent Crane		+ac	
+44774	Mamie's Watchword	Joanna H. Mathews		c	
+12152	Keeping watch [Night watches, Part 2.]	W. W. Jacobs		+uy	
+18248	Lucy Raymond; Or, The Children's Watchword	Agnes Maule Machar		cr	
+12159	Easy money [Night watches, Part 9.]	W. W. Jacobs		+luy	
+12154	The weaker vessel [Night watches, Part 4.]	W. W. Jacobs		+y	
+65294	Legends of the Black Watch; or, Forty-second Highlanders	James Grant		afhv	
+12151	Back to back [Night watches, Part 1.]	W. W. Jacobs		+uy	
+69662	Watching on the Rhine	Violet R. Markham		!ht	
+12155	Stepping backwards [Night watches, Part 5.]	W. W. Jacobs		+uy	
+12157	The unknown [Night watches, Part 7.]	W. W. Jacobs		+uy	
+72355	Watch and ward	Henry James		+l	
+12160	His other self [Night watches, Part 10.]	W. W. Jacobs		+uy	
+12156	The three sisters [Night watches, Part 6.]	W. W. Jacobs			
+12153	The understudy [Night watches, Part 3.]	W. W. Jacobs		+uy	
+24558	Watch the Sky	James H. Schmitz		!x	
+23054	The Dean's Watch	Erckmann-Chatrian		+e	
+12158	The vigil [Night watches, Part 8.]	W. W. Jacobs		+uy	
+8198	The Fourth Watch	H. A. Cody		+a	
+63972	The Watchers	Roger D. Aycock		!x	
+74095	The life watch	Lester Del Rey		!xz	
+33278	The Black Watch: A Record in Action	Joe Cassells		bhz	
+64812	Eyes That Watch	Raymond Z. Gallun		!x	
+58113	An Act to Provide for the Paving, Gravelling, Lighting, and Watching Certain Footways and Carriageways in and…			h	
+78738	The watchers	George H. Smith		!z	
 lets-read/463c112e-582c-40c1-a5bd-d2b0c88f7559	Sani and Suri	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/463c112e-582c-40c1-a5bd-d2b0c88f7559/Sani-and-Suri_eng_PORTRAIT_V12024.04.02T182309+0000.pdf	https://letsread-images.hamropatro.com/w1wadYmS4zLeVTnB3PG3HMmBD7M=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/3e3f7252-dd23-4bfa-95d5-40d8636b21f0.jpg
-65715	Narrative, of a five years' expedition against the Revolted Negroes of Surinam, in Guiana on the Wild Coast of…	John Gabriel Stedman		hz
-56138	Zakflora voor Suriname [Deel I]	A. A. Pulle	nl	ns
-26082	Mémoires sur la vie publique et privée de Fouquet, surintendant des finance et sur son frère l'abbé Fouquet		fr	bh
-8100	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Compleet	John Gabriel Stedman	nl	ht
-47063	Sechs Jahre in Surinam	A. Kappler	de	h
-21896	Nicolas Foucquet, surintendant des finances	Arthur de Marsy	fr	bh
-8098	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Deel 3	John Gabriel Stedman	nl	hz
-8099	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Deel 4	John Gabriel Stedman	nl	h
-8097	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Deel 2	John Gabriel Stedman	nl	ht
-8096	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Deel 1	John Gabriel Stedman	nl	ht
-31060	De slavernij in Suriname,	J. Wolbers	nl	h
-8426	Poems of Paul Verlaine	Paul Verlaine		!o
-15112	Œuvres complètes - Volume 1	Paul Verlaine	fr	o
-27658	Het Verloren Tooverland	J. Blicher-Clausen	nl	+
-23239	La copa de Verlaine	Emilio Carrere	es	b
-27555	Een verlaten post	Johanna van Woude	nl	+
-44528	Der Selbstarzt bei äußeren Verletzungen und Entzündungen aller Art	William Lee	de	
-10354	Die Laune des Verliebten	Johann Wolfgang von Goethe	de	+d
-46881	Mijn verlustiging	Willem Bilderdijk	nl	+o
-48113	De complete werken van Joost van Vondel. Vergelijking van de Verlossinge der Kindren Israels met de…	Joost van den Vondel	nl	o
-34327	Paul Verlaine	Stefan Zweig		b
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv
-54640	Novellen: Die zweite Liebhaberin; Verlust und Gewinn	Melchior Meyr	de	
-61039	Poésies religieuses	Paul Verlaine	fr	or
-35881	Verloving en Huwelijk in vroeger dagen	Laurentius Knappert	nl	h
-68965	Sammlung Göschen: Verzeichnis der bis jetzt erschienen Bände	G. J. Göschen'sche Verlagshandlung	de	
-50241	Mariquita, och andra historier från verldens utkanter	Konni Zilliacus	sv	y
-62623	Afrikanska reseminnen: äfventyr och intryck från en utflykt till de svartes verldsdel	Georg Edvard von Alfthan	sv	at
-29837	De verliefde ezel	Louis Couperus	nl	+fuvx
-35887	Een Zwerver Verliefd	Arthur van Schendel	nl	
-65678	Paul Verlaine: Hänen elämänsä ja runoutensa	Anna-Maria Tallgren	fi	bo
-5050	State of the Union Addresses (1790-2008)	United States. Presidents		h
-8	Abraham Lincoln's Second Inaugural Address	Abraham Lincoln		h
-16739	The Greatest Thing In the World and Other Addresses	Henry Drummond		+r
-13930	African and European Addresses	Theodore Roosevelt		h
-24527	Fragments of Science: A Series of Detached Essays, Addresses, and Reviews. V. 1-2	John Tyndall		s
-16729	Lay Sermons, Addresses and Reviews	Thomas Henry Huxley		s
-9	Abraham Lincoln's First Inaugural Address	Abraham Lincoln		h
-104	Inaugural Address of Franklin Delano Roosevelt	Franklin D. Roosevelt		h
-5032	State of the Union Addresses	Theodore Roosevelt		h
-47119	Fragments of Earth Lore: Sketches & Addresses Geological and Geographical	James Geikie		s
-71683	Miscellanies: embracing Nature, addresses, and lectures	Ralph Waldo Emerson		q
-48399	Kingless Folk, and Other Addresses on Bible Animals	John Adams		nr
-51645	Letters on Natural Magic; Addressed to Sir Walter Scott, Bart.	David Brewster		hs
-251	1995 United States Congressional Address Book	United States		
-17427	President Wilson's Addresses	Woodrow Wilson		h
-4938	U.S. Presidential Inaugural Addresses	United States. Presidents		h
-32848	Speeches and Addresses of H. R. H. the Prince of Wales: 1863-1888	Edward VII		h
-5041	State of the Union Addresses	John F. Kennedy		!h
-5038	State of the Union Addresses	Franklin D. Roosevelt		h
-57545	Letter on Corpulence, Addressed to the Public	William Banting		b
-53852	Letters to Catherine E. Beecher, in reply to an essay on slavery and abolitionism, addressed to A. E. Grimké	Angelina Emily Grimké		h
-50736	Address: Centauri	F. L. Wallace		!x
-28001	Inaugural Presidential Address, Official Transcript	Barack Obama		h
-5010	State of the Union Addresses	George Washington		h
-5045	State of the Union Addresses	Jimmy Carter		!h
-5040	State of the Union Addresses	Dwight D. Eisenhower		!h
-22681	The Life and Public Service of General Zachary Taylor: An Address	Abraham Lincoln		bh
-35890	Letters on the Improvement of the Mind, Addressed to a Lady	Mrs. Chapone		r
-5015	State of the Union Addresses of John Quincy Adams	John Quincy Adams		h
-5024	State of the Union Addresses	Abraham Lincoln		h
-31839	John Brown: An Address at the 14th Anniversary of Storer College	Frederick Douglass		h
-33494	The Library and Society: Reprints of Papers and Addresses			h
-54135	Whist; or, Bumblepuppy? Thirteen Lectures Addressed to Children	John Petch Hewby		c
-24668	In our first year of war: messages and addresses to the Congress and the people, March 5, 1917, to January 8…	Woodrow Wilson		h
-5047	State of the Union Addresses	George Bush		!h
-14274	Lincoln's Inaugurals, Addresses and Letters (Selections)	Abraham Lincoln		h
-7427	Toasts and Forms of Public Address for Those Who Wish to Say the Right Thing in the Right Way	William Pittenger		
-5019	State of the Union Addresses	James K. Polk		h
-55160	The War and the Gospel: Sermons and Addresses During the Present War	Henry Wace		hrz
-73116	A way of life: An address to Yale students Sunday evening, April 20th, 1913	William Osler		q
-10510	Inaugural Presidential Address	Bill Clinton		h
-40799	An Address to Free Coloured Americans	Anti-slavery Convention of American Women		h
-3769	Rejected Addresses; Or, The New Theatrum Poetarum	James Smith and Horace Smith		ou
-33340	Weighed and Wanting: Addresses on the Ten Commandments	Dwight Lyman Moody		r
-5030	State of the Union Addresses	Benjamin Harrison		h
-5042	State of the Union Addresses	Lyndon B. Johnson		!h
-16136	American Addresses, with a Lecture on the Study of Biology	Thomas Henry Huxley		s
-5046	State of the Union Addresses	Ronald Reagan		!h
-5012	State of the Union Addresses	Thomas Jefferson		h
-38379	An Address to Men of Science	Richard Carlile		qr
-5049	State of the Union Addresses	George W. Bush		h
-50950	State of the Union Addresses of Barack Obama, 2009-2016	Barack Obama		
-5033	State of the Union Addresses	William H. Taft		h
-5034	State of the Union Addresses	Woodrow Wilson		h
-5016	State of the Union Addresses	Andrew Jackson		h
-74681	Presidential addresses and state papers, Volume 3 (of 7)	Theodore Roosevelt		h
-5039	State of the Union Addresses	Harry S. Truman		!h
-36774	The Teacher: Essays and Addresses on Education	George Herbert Palmer and Alice Freeman Palmer		q
-40698	Address to the People of the United States, together with the Proceedings and Resolutions of the Pro-Slavery…			h
-2498	Addresses by Henry Drummond	Henry Drummond		+r
-15279	A Letter Addressed to the Abbe Raynal, on the Affairs of North America, in Which the Mistakes in the Abbe's…	Thomas Paine		h
-28000	Inaugural Presidential Address	Barack Obama		h
-5011	State of the Union Addresses	John Adams		h
-5017	State of the Union Addresses	Martin Van Buren		h
-5029	State of the Union Addresses	Grover Cleveland		h
-61205	The Principal Speeches and Addresses of His Royal Highness the Prince Consort	Prince Consort Albert		h
-5013	State of the Union Addresses	James Madison		h
-25412	Addresses on the Revised Version of Holy Scripture	C. J. Ellicott		hr
-5036	State of the Union Addresses	Calvin Coolidge		h
-40454	Frivolities, Especially Addressed to Those Who Are Tired of Being Serious	Richard Marsh		+uy
-33520	Wondrous Love, and other Gospel addresses	Dwight Lyman Moody		+r
-9469	The Call of the Twentieth Century, an Address to Young Men	David Starr Jordan		q
-31104	The place of anarchism in socialistic evolution: an address delivered in Paris	Petr Alekseevich Kropotkin		q
-14497	Addresses by the Right Reverend Phillips Brooks	Phillips Brooks		r
-19758	Address by Honorable William C. Redfield, Secretary of Commerce at Conference of Regional Chairmen of the…	United States. Council of National Defense. Highways Transport Committee		h
-64197	Magna Carta, and Other Addresses	William D. Guthrie		h
-74680	Presidential addresses and state papers, Volume 2 (of 7)	Theodore Roosevelt		h
-5018	State of the Union Addresses	John Tyler		h
-19937	The Departing Soul's Address to the Body: A Fragment of a Semi-Saxon Poem			+hor
-57953	Inaugural Presidential Address	Donald Trump		h
-5027	State of the Union Addresses	Rutherford Birchard Hayes		h
-34573	Speeches, Addresses, and Occasional Sermons, Volume 1 (of 3)	Theodore Parker		qr
-12506	Critiques and Addresses	Thomas Henry Huxley		q
-74572	Presidential addresses and state papers, Volume 1 (of 7)	Theodore Roosevelt		
-2990	Never Again! A Protest and a Warning Addressed to the Peoples of Europe	Edward Carpenter		hqz
-5048	State of the Union Addresses	Bill Clinton		h
-34637	Speeches, Addresses, and Occasional Sermons, Volume 2 (of 3)	Theodore Parker		r
-2361	Why Go to College? An Address	Alice Freeman Palmer		
-75664	Address delivered before the British Association assembled at Belfast	John Tyndall		hqrs
-5044	State of the Union Addresses	Gerald R. Ford		!h
-54191	An Address to the Sisters of St. Peter's Home, Brompton	Edward Meyrick Goulburn		r
-4052	Address to the Inhabitants of the Colonies, established in New South Wales And Norfolk Island	Richard Johnson		hr
-5031	State of the Union Addresses	William McKinley		h
-5043	State of the Union Addresses	Richard M. Nixon		!h
-72291	Education and life: papers and addresses	James H. Baker		
-25040	Bilingualism: Address delivered before the Quebec Canadian Club	N. A. Belcourt		h
-6669	Godliness : being reports of a series of addresses delivered at James's Hall, London, W. during 1881	Catherine Mumford Booth		r
-5026	State of the Union Addresses	Ulysses S. Grant		h
-34688	Speeches, Addresses, and Occasional Sermons, Volume 3 (of 3)	Theodore Parker		hqr
-41173	Address to the Non-Slaveholders of the South	Lewis Tappan		h
-5025	State of the Union Addresses	Andrew Johnson		h
-5037	State of the Union Addresses	Herbert Hoover		!h
-76020	Presidential addresses and state papers, Volume 4 (of 7)	Theodore Roosevelt		h
-19759	Address by Honorable Franklin K. Lane, Secretary of the Interior at Conference of Regional Chairmen of the…	United States. Council of National Defense. Highways Transport Committee		h
-67919	Three addresses on the relations subsisting between the white and colored people of the United States	Frederick Douglass		h
-5014	State of the Union Addresses	James Monroe		h
-5022	State of the Union Addresses	Franklin Pierce		h
-71106	Social legislation and social activity: being addresses delivered at the sixth annual meeting of the American…	American Academy of Political and Social Science		h
-34417	Walt Whitman: An Address	Robert Green Ingersoll		
-69296	Addresses in America, 1919	John Galsworthy		
-5035	State of the Union Addresses	Warren G. Harding		h
-29343	Three Addresses to Girls at School	J. M. Wilson		r
-28901	Social Rights And Duties: Addresses to Ethical Societies. Vol 1 [of 2]	Leslie Stephen		q
-5020	State of the Union Addresses	Zachary Taylor		h
-5023	State of the Union Addresses	James Buchanan		h
-5028	State of the Union Addresses	Chester Alan Arthur		h
-51742	The Wyandotte Convention: an address	John Alexander Martin		h
-5021	State of the Union Addresses	Millard Fillmore		h
-24472	The Heroic Women of Early Indiana Methodism: An Address Delivered Before the Indiana Methodist Historical…	T. A. Goodwin		h
-75337	An address to Highlanders respecting their native Gaelic: Showing its and the broad Scotch's superiority over…	Archibald Farquharson		
-33023	An Address, Delivered Before the Was-ah Ho-de-no-son-ne or New Confederacy of the Iroquois	Henry Rowe Schoolcraft and William H. C. Hosmer		h
-46099	The Vitality of "Mormonism": An Address	James E. Talmage		qr
-68081	Address of Hon. Theodore Roosevelt, delivered at Boston, Mass., Saturday, April 27, 1912	Theodore Roosevelt		h
-68266	Address of President Roosevelt at the Lincoln dinner of the Republican club of the city of New York…	Theodore Roosevelt		h
-29057	Address delivered by Hon. Henry H. Crapo, Governor of Michigan, before the Central Michigan Agricultural…	Henry Howland Crapo		hs
-68309	Address of President Roosevelt at Chautauqua, New York, August 11, 1905	Theodore Roosevelt		h
-73807	Address of President McKinley, at the dedication of the Grant Monument, New York, April 27, 1897	William McKinley		h
-51607	Address delivered at the quarter-centennial celebration of the admission of Kansas as a state	John Alexander Martin		h
-68840	Address of President Coolidge before the National Council of the Boy Scouts of America	Calvin Coolidge		h
-68136	Address of President Roosevelt at Cairo, Illinois, October 3, 1907	Theodore Roosevelt		h
-67040	Address to the Inhabitants of Rugby about the Cholera Morbus	Thomas Arnold		
-70613	A reply to "The affectionate and Christian address of many thousands of women of Great Britain and Ireland, to…	Harriet Beecher Stowe		h
-68350	Address of President Roosevelt on the occasion of the celebration of the hundredth anniversary of the birth of…	Theodore Roosevelt		h
-16512	An apology for atheism: addressed to religious investigators of every denomination by one of its apostles	Charles Southwell		qr
-56917	Addresses: by John A. Martin. Delivered in Kansas.	John Alexander Martin		h
-36332	An Address Delivered at the Interment of Mrs. Harriet Storrs, Consort of Rev. Richard S. Storrs, Braintree…	John Codman		br
-68449	Address of President Roosevelt at the laying of the corner stone of the office building of the House of…	Theodore Roosevelt		h
-36952	Collectanea de Diversis Rebus: Addresses and Papers	Peter Eade		
-32557	An Humble Address and Earnest Appeal to Those Respectable Personages in Great-Britain and Ireland, Who, by…	Josiah Tucker		h
-69823	Public health and insurance: American addresses	Arthur Newsholme		h
-34793	Address to the First Graduating Class of Rutgers Female College	Henry M. Pierce		
-68119	Address of President Roosevelt at Keokuk, Iowa, October 1, 1907	Theodore Roosevelt		h
-68422	Address of the President at the unveiling of the monument to General Sheridan, Wednesday, November 25, 1908	Theodore Roosevelt		hz
-68189	Independence: Rectorial address delivered at St. Andrews October 10, 1923	Rudyard Kipling		q
-36957	Social Rights And Duties: Addresses to Ethical Societies. Vol 2 [of 2]	Leslie Stephen		q
-33732	Sketches in Verse: respectfully addressed to the Norfolk Yeomenry	James Parkerson		o
-16822	Memorial Addresses on the Life and Character of William H. F. Lee (A Representative from Virginia)			bh
-53889	She hath done what she could: A discourse addressed to the ratepayers of St. Marylebone, urging the adoption…	Matthew Feilde		h
-6144	Report of Commemorative Services with the Sermons and Addresses at the Seabury Centenary, 1883-1885.	Episcopal Church. Diocese of Connecticut		h
-26750	Memorial Address on the Life and Character of Abraham Lincoln	George Bancroft		bh
-68052	Address of President Roosevelt on the Occasion of the Laying of the Corner Stone of the Pilgrim Memorial…	Theodore Roosevelt		h
-68070	Address of President Roosevelt at Canton, Ohio, September 30, 1907	Theodore Roosevelt		h
-73208	An address to British females on the moral management of pregnancy and labour, and some cursory observations…	William Cooke		h
-68181	Address of President Roosevelt at St. Louis, Missouri, October 2, 1907	Theodore Roosevelt		h
-66230	An Address to the People of New-England	Samuel Hopkins		hr
-31315	Charles Sumner Centenary: Historical Address	Archibald Henry Grimké		bh
-33456	An Address to a Wealthy Libertine	James Parkerson		o
-59528	A Glance at the Past and Present of the Negro: An Address	Robert H. Terrell		h
-64469	Wages in 1873: Address read before the Social Science Association at Norwich	Thomas Brassey Brassey		hi
-74184	The negro workers: address delivered Tuesday, October 30, 1923, at Commonwealth Casino, 135th Street and…	Eugene V. Debs		
-67367	The Importance of Marking Historic Spots, an Address	Henry W. Shoemaker		!h
-75874	Personal rights: A presidential address delivered to the forty-first annual meeting of the Personal Rights…	Mona Caird		q
-14729	A Review and Exposition, of the Falsehoods and Misrepresentations, of a Pamphlet Addressed to the Republicans…	Elector		h
-63326	A Letter of affectionate remonstrance addressed to the members of the Established Church in Norwich and in…	John Alexander		r
-72293	The social center: a means of common understanding. An address delivered by the Hon. Woodrow Wilson, Governor…	Woodrow Wilson		
-62232	A letter to a country clergyman, occasioned by his address to Lord Teignmouth	John Owen		hr
-75348	Address, delivered in Craigie Hall, Edinburgh, February 24th, 1871	Josephine Elizabeth Grey Butler		q
-35663	Two Addresses	N. Rigby		hr
-58419	An Address Given in to the Late King James by the Titular Archbishop of Dublin			hr
-62185	An Address to Lord Teignmouth, president of the British and Foreign Bible Society, occasioned by his address…	Thomas Sikes		hr
-59861	The Declaration of Independence: An Address	Winslow Warren		h
-62158	A letter addressed to the Right Honourable Lord Robert Grosvenor, M.P.	Ieuan Glan Geirionydd		hr
-77327	The work of the War Refugees Committee: An address given by Lady Lugard to the Royal Society of Arts, March…	Flora L. Shaw		
-77551	A sketch of the early days of the woolen industry in North Andover, Massachusetts: an address delivered before…	Nathaniel Stevens		
-78199	A trip to California: and several addresses to the Negro farmers' congress of North Carolina	Thomas Sewell Inborden		
-58645	Oration on Charles Sumner, Addressed to Colored People			bh
-53622	What Nietzsche Taught	Willard Huntington Wright		bq
-46377	A Practical Handbook on the Distillation of Alcohol from Farm Products	F. B. Wright		s
-48534	With the Flag to Pretoria: A History of the Boer War of 1899-1900. Volume 1	Herbert Wrigley Wilson		hz
-4315	The Life of Sir Richard Burton	Thomas Wright		bt
-75033	The old and the new Peru: A story of the ancient inheritance and the modern growth and enterprise of a great…	Marie Robinson Wright		h
-59351	A History of Domestic Manners and Sentiments in England During the Middle Ages	Thomas Wright		h
-62873	Vampires and Vampirism	Dudley Wright		fhvw
-67672	The Wright Brothers	Fred C. Kelly		!bh
-47364	Rustic Speech and Folk-Lore	Elizabeth Mary Wright		!fv
-53480	The Leardo Map of the World, 1452 or 1453	John Kirtland Wright		!hj
-42437	Aunt Jimmy's Will	Mabel Osgood Wright		
-45866	The Spider's Web	Reginald Wright Kauffman		+!e
-50957	Man and the Glacial Period	G. Frederick Wright		hs
-11896	Citizen Bird: Scenes from Bird-Life in Plain English for Beginners	Mabel Osgood Wright and Elliott Coues		+cn
-26674	The Life and Times of John Wilkins	P. A. Wright Henderson		bh
-14150	The Light in the Clearing: A Tale of the North Country in the Time of Silas Wright	Irving Bacheller		+h
-4735	The Shepherd of the Hills	Harold Bell Wright		+
-39886	Modern Painting, Its Tendency and Meaning	Willard Huntington Wright		j
-35087	The Eleusinian Mysteries and Rites	Dudley Wright		fhrv
-3265	The Re-Creation of Brian Kent	Harold Bell Wright		
-59964	The Open Window: Tales of the Months	Mabel Osgood Wright		ny
-38739	The Wright Brothers' Engines and Their Design	Leonard S. Hobbs		!h
-43370	Candy-Making at Home	Mary M.‏ Wright		k
-41440	Poppea of the Post-Office	Mabel Osgood Wright		hl
-11715	The Eyes of the World	Harold Bell Wright		
-32715	A History of the Third French Republic	C. H. C. Wright		!h
-43994	Caleb Wright: A Story of the West	John Habberton		
-65106	The Great White North	Helen S. Wright		!ah
-17514	The Garden, You, and I	Mabel Osgood Wright		n
-4265	Heroes Every Child Should Know	Hamilton Wright Mabie		+cfv
-17400	The Wright's Chaste Wife	Adam	enm	+o
-6622	Legends That Every Child Should Know; a Selection of the Great Legends of All Times for Young People	Hamilton Wright Mabie		cfv
-30426	Rhymes Old and New : collected by M.E.S. Wright			+cfov
-17444	General Scott	Marcus J. Wright		bhz
-66201	The Life and Works of Joseph Wright, A.R.A., commonly called "Wright of Derby"	William Bemrose		bj
-44367	The Mentor: Walter Scott, Vol. 4, Num. 15, Serial No. 115, September 15, 1916	Hamilton Wright Mabie		
-49805	The Mentor: Famous English Poets, Vol. 1, Num. 44, Serial No. 44	Hamilton Wright Mabie		o
-14367	When a man's a man	Harold Bell Wright		
-22670	Jack Wright and His Electric Stage; or, Leagued Against the James Boys	Luis Senarens		+a
-12991	The Uncrowned King	Harold Bell Wright		
-43942	Plague	Thomas Wright Jackson		hs
-62793	Gray Lady and the Birds: Stories of the Bird Year for Home and School	Mabel Osgood Wright		cny
-5183	The Unexpurgated Case Against Woman Suffrage	Almroth Wright		
-10914	Die Brüder Wright	A. Hildebrandt	de	bh
-77232	Bolivia: The central highway of South America, a land of rich resources and varied interest	Marie Robinson Wright		
-38753	Running Sands	Reginald Wright Kauffman		+!l
-6384	That Printer of Udell's: A Story of the Middle West	Harold Bell Wright		
-32172	Children's Stories in American Literature, 1660-1860	Henrietta Christian Wright		ch
-50814	Prize Money	Quincy Wright		!hz
-52885	Scenes in North Wales	G. N. Wright		fhtv
-71462	Nature readers: Sea-side and way-side. No. 1	Julia McNair Wright		cn
-6105	Their Yesterdays	Harold Bell Wright		lq
-57725	Wright Brothers National Memorial, North Carolina	Omega G. East		!hz
-66194	The Wright Brothers			bh
-78333	The geographical lore of the time of the Crusades: A study in the history of medieval science and tradition in…	John Kirtland Wright		!
-51560	The Mentor: American Novelists, Vol. 1, No. 25	Hamilton Wright Mabie		
-51731	The Mentor: American Pioneer Prose Writers,	Hamilton Wright Mabie		b
-69417	Grotesque architecture; or, rural amusement	William Wrighte		j
-14411	The Children's Six Minutes	Bruce S. Wright		+cr
-72044	Nature readers: Sea-side and way-side. No. 3	Julia McNair Wright		+cn
-6143	Essays on Work and Culture	Hamilton Wright Mabie		
-11561	People of the Whirlpool	Mabel Osgood Wright		u
-9314	The Calling of Dan Matthews	Harold Bell Wright		+
-38436	The Azure Rose: A Novel	Reginald Wright Kauffman		+!lu
-42345	Children's Stories in American History	Henrietta Christian Wright		ch
-73115	The house of bondage	Reginald Wright Kauffman		!
-72508	Nature readers: Sea-side and way-side. No. 4	Julia McNair Wright		cs
-65995	The Mine with the Iron Door	Harold Bell Wright		al
-71843	Nature readers: Seaside and wayside No. 2	Julia McNair Wright		+cn
-35634	The Word Hoosier; John Finley	Jacob Piatt Dunn and Sarah A. Finley Wrigley		h
-69983	An original theory or new hypothesis of the universe	Thomas Wright		qs
-39075	Mending and Repair of Books	Margaret Wright Brown		
-71097	The unwelcome child: Or, The crime of an undesigned and undesired maternity	Henry Clarke Wright		q
-65554	Greek Athletics	F. A. Wright		h
-18439	What the Mother of a Deaf Child Ought to Know	John Dutton Wright		
-26357	Is the Young Man Absalom Safe?	David Wright		+r
-65503	60 New Trimmed Gift Ideas	Wm. E. Wright & Sons Co.		+
-6997	The Winning of Barbara Worth	Harold Bell Wright		ahl
-33899	Optical Projection. Part 1: The Projection of Lantern Slides	Lewis Wright and Russell Stuart Wright		
-19645	Under the Trees and Elsewhere	Hamilton Wright Mabie		n
-59205	Feminism in Greek Literature from Homer to Aristotle	F. A. Wright		h
-68232	The story of the Thirty-third N. Y. S. Vols: or Two years campaigning in Virginia and Maryland	David Wright Judd		hz
-29353	Vampires of Space	Sewell Peaslee Wright		!ax
-71682	Writers of Knickerbocker New York	Hamilton Wright Mabie		bh
-60985	Misinforming a Nation	Willard Huntington Wright		
-29293	Priestess of the Flame	Sewell Peaslee Wright		+!x
-13867	Kijkjes in een mooi werk over Chili	Marie Robinson Wright	nl	ht
-9410	Helen of the Old House	Harold Bell Wright		
-34593	Famous Flyers and Their Famous Flights	Jack Wright		+ach
-64041	Dogtown	Mabel Osgood Wright		c
-16736	Books and Culture	Hamilton Wright Mabie		
-67204	The Memoirs of a Failure: with an Account of the Man and His Manuscript	Daniel Wright Kittredge		+!
-4757	The Long Ago	J. W. Wright		b
-69466	A few days in Athens	Frances Wright		q
-71747	The film: Its use in popular education	M. Jackson-Wrigley		!
-59060	The Disappearance of Kimball Webb	Rowland Wright		+e
-62425	The Ruins of the Roman City of Uriconium, at Wroxeter, near Shrewsbury	Thomas Wright		h
-34675	Adventures Among the Red Indians	Sidney Harry Wright		ahz
-29118	The Terror from the Depths	Sewell Peaslee Wright		!ax
-20838	The Infra-Medians	Sewell Peaslee Wright		+!x
-71960	The conquest of cancer	H. W. S. Wright		!
-17152	Rosa's Quest	Anna Potter Wright		+r
-29309	The Death-Traps of FX-31	Sewell Peaslee Wright		!ax
-61371	Captain of the Kali	Gary Wright		+!axz
-57642	The Black Bear	William H. Wright		afn
-31606	Twelve Preludes for the Pianoforte Op. 25: I. Prelude in F Major	N. Louise Wright		j
-32900	Rats in the Belfry	David Wright O'Brien		+x
-28705	The God in the Box	Sewell Peaslee Wright		+!x
-32458	After Two Nights of the Ear-ache	Farnsworth Wright		y
-71702	Kun mies on mies	Harold Bell Wright	fi	
-64110	At the Sign of the Fox: A Romance	Mabel Osgood Wright		l
-64717	A Sermon preached at Christ Church, Kensington, on May 1, 1859	William Wright		hr
-25787	On the Edge of the Arctic; Or, An Aeroplane in Snowland	H. L. Sayler		ac
-26670	Making a Fireplace	Henry H. Saylor		j
-54056	In the Clouds for Uncle Sam; or, Morey Marshall of the Signal Corps	H. L. Sayler		+a
-49416	The Airship Boys' Ocean Flyer; Or, New York to London in Twelve Hours	H. L. Sayler		+a
-45810	Over Periscope Pond: Letters from two American girls in Paris October 1916-January 1918	Esther Sayles Root and Marjorie Crocker		!bh
-55534	The Aeroplane Express; or, The Boy Aeronaut's Grit	H. L. Sayler		+a
-6908	The Air Ship Boys : Or, the Quest of the Aztec Treasure	H. L. Sayler		+ac
-57000	The Boy Aeronauts' Club; or, Flying for Fun	H. L. Sayler		+ac
-54579	The Stolen Aeroplane; or, How Bud Wilson Made Good	H. L. Sayler		+ac
-58709	When Scout Meets Scout; or, The Aeroplane Spy	H. L. Sayler		+ac
-36872	Making a Rose Garden	Henry H. Saylor		n
-34447	Across the Prairie in a Motor Caravan	Frances Hatton Eva Hasell and Iris Eugenie Friend Sayle		!rt
-57882	A Cruise in the Sky; or, The Legend of the Great Pink Pearl	H. L. Sayler		+ac
-58381	Battling the Bighorn; or, The Aeroplane in the Rockies	H. L. Sayler		+a
-55082	Everybody's Book of Luck			fv
-26165	Lady Luck	Hugh Wiley		+u
-40487	Happy-go-lucky	Ian Hay		lu
-17699	The Evolution of Love	Emil Lucka		pq
-53093	The Defence of Lucknow	T. F. Wilson		hz
-36297	Visual Illusions: Their Causes, Characteristics and Applications	Matthew Luckiesh		!jp
-17625	Artificial Light: Its Influence upon Civilization	Matthew Luckiesh		!h
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz
-1139	Fisherman's Luck and Some Other Uncertain Things	Henry Van Dyke		n
-18019	The Luckiest Girl in the School	Angela Brazil		c
-6288	You Never Know Your Luck; being the story of a matrimonial deserter. Complete	Gilbert Parker		
-54265	Luck and Pluck; or, John Oakley's Inheritance	Horatio Alger		+c
-4967	Luck, or Cunning, as the Main Means of Organic Modification	Samuel Butler		qs
-46920	The Pony Rider Boys on the Blue Ridge; or, A Lucky Find in the Carolina Mountains	Frank Gee Patchin		+ac
-39453	Kit Musgrave's Luck	Harold Bindloss		+a
-28725	Harding's luck	E. Nesbit		+ac
-5417	Struggling Upward, or Luke Larkin's Luck	Horatio Alger		+c
-18817	Ralestone Luck	Andre Norton		+!a
-45670	Seeteufel: Abenteuer aus meinem Leben	Felix Luckner	de	!abh
-4581	The Thrall of Leif the Lucky: A Story of Viking Days	Ottilie A. Liljencrantz		+ah
-39923	The Lucky Seventh	Ralph Henry Barbour		+c
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz
-17291	The Luck of Thirteen: Wanderings and Flight through Montenegro and Serbia	Jan Gordon and Cora Gordon		t
-74903	Greasy luck: A whaling sketch book	Gordon Grant		!hj
-52480	Country Luck	John Habberton		
-38833	The Lucky Piece: A Tale of the North Woods	Albert Bigelow Paine		al
-43542	Beginners Luck	Emily Hahn		+!
-72612	Uncle Wiggily's fishing trip: or, The good luck he had with the clothes hook; and How the Pip and Skee were…	Howard Roger Garis		+!acu
-12923	The Laird's Luck and Other Fireside Tales	Arthur Quiller-Couch		hy
-12823	Joe's Luck; Or, Always Wide Awake	Horatio Alger		+a
-47975	Motor Matt's Hard Luck; or, The Balloon-House Plot	Stanley R. Matthews		+a
-55463	Owen Clancy's Run of Luck; or, The Motor Wizard in the Garage	Burt L. Standish		+a
-16576	Connor Magan's Luck and Other Stories	M. T. W.		acy
-72332	The luck of the bean-rows, a fairy tale	Charles Nodier		fv
-37619	Luck at the Diamond Fields	Dalrymple J. Belgrave		ah
-30841	The Rover Boys in the Land of Luck; Or, Stirring Adventures in the Oil Fields	Edward Stratemeyer		+ac
-73765	Count Luckner, the Sea Devil	Lowell Thomas and Felix Luckner		+!abh
-8510	Lucky Pehr	August Strindberg		+dfv
-16859	Woman's Endurance	A. D. Luckhoff		bhrz
-76585	Just his luck	Oliver Optic		+ac
-57690	The Luck of the Vails: A Novel	E. F. Benson		+
-67380	A Lucky Deal; or The 'Cutest Boy in Wall Street	Self-made man		+ac
-50835	The Luckiest Man in Denv	C. M. Kornbluth		+!xz
-27909	Dick Leslie's Luck: A Story of Shipwreck and Adventure	Harry Collingwood		a
-33591	Wait and Hope; Or, A Plucky Boy's Luck	Horatio Alger		+a
-15940	The Luck of the Mounted: A Tale of the Royal Northwest Mounted Police	Ralph S. Kendall		a
-73484	The lucky little stiff	H. P. S. Greene		+ahuz
-66708	Following a Chance Clew; Or, Nick Carter's Lucky Find	Nicholas Carter		+e
-68962	Best o' luck: How a fighting Kentuckian won the thanks of Britain's King	Alexander McClintock		bhz
-68371	The luckless trapper; or, The haunted hunter	William R. Eyster		a
-63268	The Happy-go-lucky Morgans	Edward Thomas		
-14083	Tom Fairfield's Pluck and Luck; Or, Working to Clear His Name	Allen Chapman		+ac
-36388	Airship Andy; Or, The Luck of a Brave Boy	Frank V. Webster		+ac
-74504	Lucky, the Boy Scout	Elmer Sherwood		+
-59987	Luck on the Wing: Thirteen Stories of a Sky Spy	Elmer Haslett		bhyz
-30572	Silver and Gold: A Story of Luck and Love in a Western Mining Camp	Dane Coolidge		+al
-31813	Checkers: A Hard-luck Story	Henry Blossom		
-16129	In Luck at Last	Walter Besant		+
-30437	Larson's Luck	Gerald Vance		+ax
-6285	You Never Know Your Luck; being the story of a matrimonial deserter. Volume 1.	Gilbert Parker		
-56385	Jonah's Luck	Fergus Hume		+e
-73525	Then luck came in	Andrew A. Caffrey		+!a
-72673	Sinclair's luck: A story of adventure in East Africa	Percy F. Westerman		!a
-57301	The Luck of the Dudley Grahams	Alice Calhoun Haines		+!
-32569	The Luck of Gerard Ridgeley	Bertram Mitford		a
-6286	You Never Know Your Luck; being the story of a matrimonial deserter. Volume 2.	Gilbert Parker		
-69532	What luck! A study in opposites	Abbie Farwell Brown		+c
-68743	Spaceman's luck	George O. Smith		+!x
-28565	Good Luck	L. T. Meade		+
-67448	Born to Good Luck; or The Boy Who Succeeded.	Self-made man		+ac
-60322	The Missing Pocket-Book; Or, Tom Mason's Luck	Harry Castlemon		+ac
-59247	Pee-wee Harris in Luck	Percy Keese Fitzhugh		+acu
-71200	An aviator's luck: or, The Camp Knox plot	Frank Cobb		+ac
-70449	Bluffer's luck	W. C. Tuttle		+!
-57751	Queer Luck: Poker Stories from the New York Sun	David A. Curtis		y
-78926	The luck of San Miguel	W. C. Tuttle		!
-59113	The Luck of the Kid	Ridgwell Cullum		+a
-6287	You Never Know Your Luck; being the story of a matrimonial deserter. Volume 3.	Gilbert Parker		+
-27050	De Canibus Britannicis: Of Englishe Dogges	John Caius		ns
-57384	"The One" Dog and "The Others": A Study of Canine Character	Frances E. Slaughter		fn
-28864	A New Subspecies of Microtus montanus from Montana and Comments on Microtus canicaudus Miller	E. Raymond Hall and Keith R. Kelson		!ns
-299	Tales from Two Hemispheres	Hjalmar Hjorth Boyesen		y
-19908	Essays on Scandinavian Literature	Hjalmar Hjorth Boyesen		
-34646	The Story of Norway	Hjalmar Hjorth Boyesen		h
-53070	The Modern Vikings: Stories of Life and Sport in the Norseland	Hjalmar Hjorth Boyesen		ac
-784	Boyhood in Norway: Stories of Boy-Life in the Land of the Midnight Sun	Hjalmar Hjorth Boyesen		cy
-44569	The Diatomaceæ of Philadelphia and Vicinity	Charles S. Boyer		s
-54498	The Wise and Ingenious Companion, French and English;	Abel Boyer		
-13929	Ilka on the Hill-Top and Other Stories	Hjalmar Hjorth Boyesen		y
-61342	A White King in East Africa	John Boyes		abht
-23174	A Good-For-Nothing	Hjalmar Hjorth Boyesen		
-9200	Klein Zaches, genannt Zinnober: Ein Märchen	E. T. A. Hoffmann	de	fvx
-74594	Gena of the Appalachians	Clarence Monroe Wallin		
-18692	Une Pupille Genante	Roger Dombre	fr	
-27326	Diccionario Bagobo-Español	Mateo Gisbert	es	
-71303	Mazedonien: Erlebnisse und Beobachtungen eines Naturforschers im Gefolge des deutschen Heeres	Franz Doflein	de	hst
-75185	Der Ameisenlöwe: eine biologische, tierpsychologische und reflexbiologische Untersuchung	Franz Doflein	de	s
-73445	Kokki-kirja: elikkä Neuvoja tarpeellisempien Joka-aikaisten Pitoruokien Laitokseen		fi	hk
-45635	Mnais und Ginevra	Heinrich Mann	de	+
-31802	Η Νέα Διαθήκη : κατά το Βατικανό Χειρόγραφο		el	+r
-29015	Η νέα γυναίκα: Δράμα εις πράξεις τέσσαρας	Kalliroe Parren	el	d
-36300	Διηγήματα, Νέα Σειρά	Pan. Axiotes	el	y
-74663	Huhtikuun-Manta	Maila Talvio	fi	
-56901	Tukkikauppa: Nelinäytöksinen kuvaus kansan elämästä	E. Huhtinen	fi	d
+65715	Narrative, of a five years' expedition against the Revolted Negroes of Surinam, in Guiana on the Wild Coast of…	John Gabriel Stedman		hz	4
+56138	Zakflora voor Suriname [Deel I]	A. A. Pulle	nl	ns	
+26082	Mémoires sur la vie publique et privée de Fouquet, surintendant des finance et sur son frère l'abbé Fouquet		fr	bh	
+8100	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Compleet	John Gabriel Stedman	nl	ht	
+47063	Sechs Jahre in Surinam	A. Kappler	de	h	
+21896	Nicolas Foucquet, surintendant des finances	Arthur de Marsy	fr	bh	
+8098	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Deel 3	John Gabriel Stedman	nl	hz	
+8099	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Deel 4	John Gabriel Stedman	nl	h	
+8097	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Deel 2	John Gabriel Stedman	nl	ht	
+8096	Reize naar Surinamen en door de binnenste gedeelten van Guiana — Deel 1	John Gabriel Stedman	nl	ht	
+31060	De slavernij in Suriname,	J. Wolbers	nl	h	
+8426	Poems of Paul Verlaine	Paul Verlaine		!o	
+15112	Œuvres complètes - Volume 1	Paul Verlaine	fr	o	
+27658	Het Verloren Tooverland	J. Blicher-Clausen	nl	+	
+23239	La copa de Verlaine	Emilio Carrere	es	b	
+27555	Een verlaten post	Johanna van Woude	nl	+	
+44528	Der Selbstarzt bei äußeren Verletzungen und Entzündungen aller Art	William Lee	de		
+10354	Die Laune des Verliebten	Johann Wolfgang von Goethe	de	+d	
+46881	Mijn verlustiging	Willem Bilderdijk	nl	+o	
+48113	De complete werken van Joost van Vondel. Vergelijking van de Verlossinge der Kindren Israels met de…	Joost van den Vondel	nl	o	
+34327	Paul Verlaine	Stefan Zweig		b	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+54640	Novellen: Die zweite Liebhaberin; Verlust und Gewinn	Melchior Meyr	de		
+61039	Poésies religieuses	Paul Verlaine	fr	or	
+35881	Verloving en Huwelijk in vroeger dagen	Laurentius Knappert	nl	h	3
+68965	Sammlung Göschen: Verzeichnis der bis jetzt erschienen Bände	G. J. Göschen'sche Verlagshandlung	de		
+50241	Mariquita, och andra historier från verldens utkanter	Konni Zilliacus	sv	y	
+62623	Afrikanska reseminnen: äfventyr och intryck från en utflykt till de svartes verldsdel	Georg Edvard von Alfthan	sv	at	
+29837	De verliefde ezel	Louis Couperus	nl	+fuvx	
+35887	Een Zwerver Verliefd	Arthur van Schendel	nl		
+65678	Paul Verlaine: Hänen elämänsä ja runoutensa	Anna-Maria Tallgren	fi	bo	
+5050	State of the Union Addresses (1790-2008)	United States. Presidents		h	4
+8	Abraham Lincoln's Second Inaugural Address	Abraham Lincoln		h	
+16739	The Greatest Thing In the World and Other Addresses	Henry Drummond		+r	
+13930	African and European Addresses	Theodore Roosevelt		h	
+24527	Fragments of Science: A Series of Detached Essays, Addresses, and Reviews. V. 1-2	John Tyndall		s	
+16729	Lay Sermons, Addresses and Reviews	Thomas Henry Huxley		s	
+9	Abraham Lincoln's First Inaugural Address	Abraham Lincoln		h	
+104	Inaugural Address of Franklin Delano Roosevelt	Franklin D. Roosevelt		h	
+5032	State of the Union Addresses	Theodore Roosevelt		h	
+47119	Fragments of Earth Lore: Sketches & Addresses Geological and Geographical	James Geikie		s	5
+71683	Miscellanies: embracing Nature, addresses, and lectures	Ralph Waldo Emerson		q	
+48399	Kingless Folk, and Other Addresses on Bible Animals	John Adams		nr	
+51645	Letters on Natural Magic; Addressed to Sir Walter Scott, Bart.	David Brewster		hs	2
+251	1995 United States Congressional Address Book	United States			
+17427	President Wilson's Addresses	Woodrow Wilson		h	
+4938	U.S. Presidential Inaugural Addresses	United States. Presidents		h	
+32848	Speeches and Addresses of H. R. H. the Prince of Wales: 1863-1888	Edward VII		h	
+5041	State of the Union Addresses	John F. Kennedy		!h	
+5038	State of the Union Addresses	Franklin D. Roosevelt		h	
+57545	Letter on Corpulence, Addressed to the Public	William Banting		b	
+53852	Letters to Catherine E. Beecher, in reply to an essay on slavery and abolitionism, addressed to A. E. Grimké	Angelina Emily Grimké		h	
+50736	Address: Centauri	F. L. Wallace		!x	
+28001	Inaugural Presidential Address, Official Transcript	Barack Obama		h	
+5010	State of the Union Addresses	George Washington		h	
+5045	State of the Union Addresses	Jimmy Carter		!h	
+5040	State of the Union Addresses	Dwight D. Eisenhower		!h	
+22681	The Life and Public Service of General Zachary Taylor: An Address	Abraham Lincoln		bh	
+35890	Letters on the Improvement of the Mind, Addressed to a Lady	Mrs. Chapone		r	
+5015	State of the Union Addresses of John Quincy Adams	John Quincy Adams		h	
+5024	State of the Union Addresses	Abraham Lincoln		h	
+31839	John Brown: An Address at the 14th Anniversary of Storer College	Frederick Douglass		h	
+33494	The Library and Society: Reprints of Papers and Addresses			h	
+54135	Whist; or, Bumblepuppy? Thirteen Lectures Addressed to Children	John Petch Hewby		c	
+24668	In our first year of war: messages and addresses to the Congress and the people, March 5, 1917, to January 8…	Woodrow Wilson		h	
+5047	State of the Union Addresses	George Bush		!h	
+14274	Lincoln's Inaugurals, Addresses and Letters (Selections)	Abraham Lincoln		h	
+7427	Toasts and Forms of Public Address for Those Who Wish to Say the Right Thing in the Right Way	William Pittenger			
+5019	State of the Union Addresses	James K. Polk		h	
+55160	The War and the Gospel: Sermons and Addresses During the Present War	Henry Wace		hrz	
+73116	A way of life: An address to Yale students Sunday evening, April 20th, 1913	William Osler		q	
+10510	Inaugural Presidential Address	Bill Clinton		h	
+40799	An Address to Free Coloured Americans	Anti-slavery Convention of American Women		h	
+3769	Rejected Addresses; Or, The New Theatrum Poetarum	James Smith and Horace Smith		ou	
+33340	Weighed and Wanting: Addresses on the Ten Commandments	Dwight Lyman Moody		r	
+5030	State of the Union Addresses	Benjamin Harrison		h	
+5042	State of the Union Addresses	Lyndon B. Johnson		!h	
+16136	American Addresses, with a Lecture on the Study of Biology	Thomas Henry Huxley		s	
+5046	State of the Union Addresses	Ronald Reagan		!h	
+5012	State of the Union Addresses	Thomas Jefferson		h	
+38379	An Address to Men of Science	Richard Carlile		qr	
+5049	State of the Union Addresses	George W. Bush		h	
+50950	State of the Union Addresses of Barack Obama, 2009-2016	Barack Obama			
+5033	State of the Union Addresses	William H. Taft		h	
+5034	State of the Union Addresses	Woodrow Wilson		h	
+5016	State of the Union Addresses	Andrew Jackson		h	
+74681	Presidential addresses and state papers, Volume 3 (of 7)	Theodore Roosevelt		h	
+5039	State of the Union Addresses	Harry S. Truman		!h	
+36774	The Teacher: Essays and Addresses on Education	George Herbert Palmer and Alice Freeman Palmer		q	
+40698	Address to the People of the United States, together with the Proceedings and Resolutions of the Pro-Slavery…			h	
+2498	Addresses by Henry Drummond	Henry Drummond		+r	
+15279	A Letter Addressed to the Abbe Raynal, on the Affairs of North America, in Which the Mistakes in the Abbe's…	Thomas Paine		h	
+28000	Inaugural Presidential Address	Barack Obama		h	
+5011	State of the Union Addresses	John Adams		h	
+5017	State of the Union Addresses	Martin Van Buren		h	
+5029	State of the Union Addresses	Grover Cleveland		h	
+61205	The Principal Speeches and Addresses of His Royal Highness the Prince Consort	Prince Consort Albert		h	
+5013	State of the Union Addresses	James Madison		h	
+25412	Addresses on the Revised Version of Holy Scripture	C. J. Ellicott		hr	
+5036	State of the Union Addresses	Calvin Coolidge		h	
+40454	Frivolities, Especially Addressed to Those Who Are Tired of Being Serious	Richard Marsh		+uy	
+33520	Wondrous Love, and other Gospel addresses	Dwight Lyman Moody		+r	
+9469	The Call of the Twentieth Century, an Address to Young Men	David Starr Jordan		q	
+31104	The place of anarchism in socialistic evolution: an address delivered in Paris	Petr Alekseevich Kropotkin		q	
+14497	Addresses by the Right Reverend Phillips Brooks	Phillips Brooks		r	
+19758	Address by Honorable William C. Redfield, Secretary of Commerce at Conference of Regional Chairmen of the…	United States. Council of National Defense. Highways Transport Committee		h	
+64197	Magna Carta, and Other Addresses	William D. Guthrie		h	
+74680	Presidential addresses and state papers, Volume 2 (of 7)	Theodore Roosevelt		h	
+5018	State of the Union Addresses	John Tyler		h	
+19937	The Departing Soul's Address to the Body: A Fragment of a Semi-Saxon Poem			+hor	
+57953	Inaugural Presidential Address	Donald Trump		h	
+5027	State of the Union Addresses	Rutherford Birchard Hayes		h	
+34573	Speeches, Addresses, and Occasional Sermons, Volume 1 (of 3)	Theodore Parker		qr	
+12506	Critiques and Addresses	Thomas Henry Huxley		q	
+74572	Presidential addresses and state papers, Volume 1 (of 7)	Theodore Roosevelt			
+2990	Never Again! A Protest and a Warning Addressed to the Peoples of Europe	Edward Carpenter		hqz	
+5048	State of the Union Addresses	Bill Clinton		h	
+34637	Speeches, Addresses, and Occasional Sermons, Volume 2 (of 3)	Theodore Parker		r	
+2361	Why Go to College? An Address	Alice Freeman Palmer			
+75664	Address delivered before the British Association assembled at Belfast	John Tyndall		hqrs	
+5044	State of the Union Addresses	Gerald R. Ford		!h	
+54191	An Address to the Sisters of St. Peter's Home, Brompton	Edward Meyrick Goulburn		r	
+4052	Address to the Inhabitants of the Colonies, established in New South Wales And Norfolk Island	Richard Johnson		hr	
+5031	State of the Union Addresses	William McKinley		h	
+5043	State of the Union Addresses	Richard M. Nixon		!h	
+72291	Education and life: papers and addresses	James H. Baker			
+25040	Bilingualism: Address delivered before the Quebec Canadian Club	N. A. Belcourt		h	
+6669	Godliness : being reports of a series of addresses delivered at James's Hall, London, W. during 1881	Catherine Mumford Booth		r	
+5026	State of the Union Addresses	Ulysses S. Grant		h	
+34688	Speeches, Addresses, and Occasional Sermons, Volume 3 (of 3)	Theodore Parker		hqr	
+41173	Address to the Non-Slaveholders of the South	Lewis Tappan		h	
+5025	State of the Union Addresses	Andrew Johnson		h	
+5037	State of the Union Addresses	Herbert Hoover		!h	
+76020	Presidential addresses and state papers, Volume 4 (of 7)	Theodore Roosevelt		h	
+19759	Address by Honorable Franklin K. Lane, Secretary of the Interior at Conference of Regional Chairmen of the…	United States. Council of National Defense. Highways Transport Committee		h	
+67919	Three addresses on the relations subsisting between the white and colored people of the United States	Frederick Douglass		h	
+5014	State of the Union Addresses	James Monroe		h	
+5022	State of the Union Addresses	Franklin Pierce		h	
+71106	Social legislation and social activity: being addresses delivered at the sixth annual meeting of the American…	American Academy of Political and Social Science		h	
+34417	Walt Whitman: An Address	Robert Green Ingersoll			
+69296	Addresses in America, 1919	John Galsworthy			
+5035	State of the Union Addresses	Warren G. Harding		h	
+29343	Three Addresses to Girls at School	J. M. Wilson		r	
+28901	Social Rights And Duties: Addresses to Ethical Societies. Vol 1 [of 2]	Leslie Stephen		q	
+5020	State of the Union Addresses	Zachary Taylor		h	
+5023	State of the Union Addresses	James Buchanan		h	
+5028	State of the Union Addresses	Chester Alan Arthur		h	
+51742	The Wyandotte Convention: an address	John Alexander Martin		h	
+5021	State of the Union Addresses	Millard Fillmore		h	
+24472	The Heroic Women of Early Indiana Methodism: An Address Delivered Before the Indiana Methodist Historical…	T. A. Goodwin		h	
+75337	An address to Highlanders respecting their native Gaelic: Showing its and the broad Scotch's superiority over…	Archibald Farquharson			
+33023	An Address, Delivered Before the Was-ah Ho-de-no-son-ne or New Confederacy of the Iroquois	Henry Rowe Schoolcraft and William H. C. Hosmer		h	
+46099	The Vitality of "Mormonism": An Address	James E. Talmage		qr	
+68081	Address of Hon. Theodore Roosevelt, delivered at Boston, Mass., Saturday, April 27, 1912	Theodore Roosevelt		h	
+68266	Address of President Roosevelt at the Lincoln dinner of the Republican club of the city of New York…	Theodore Roosevelt		h	
+29057	Address delivered by Hon. Henry H. Crapo, Governor of Michigan, before the Central Michigan Agricultural…	Henry Howland Crapo		hs	
+68309	Address of President Roosevelt at Chautauqua, New York, August 11, 1905	Theodore Roosevelt		h	
+73807	Address of President McKinley, at the dedication of the Grant Monument, New York, April 27, 1897	William McKinley		h	
+51607	Address delivered at the quarter-centennial celebration of the admission of Kansas as a state	John Alexander Martin		h	
+68840	Address of President Coolidge before the National Council of the Boy Scouts of America	Calvin Coolidge		h	
+68136	Address of President Roosevelt at Cairo, Illinois, October 3, 1907	Theodore Roosevelt		h	
+67040	Address to the Inhabitants of Rugby about the Cholera Morbus	Thomas Arnold			
+70613	A reply to "The affectionate and Christian address of many thousands of women of Great Britain and Ireland, to…	Harriet Beecher Stowe		h	
+68350	Address of President Roosevelt on the occasion of the celebration of the hundredth anniversary of the birth of…	Theodore Roosevelt		h	
+16512	An apology for atheism: addressed to religious investigators of every denomination by one of its apostles	Charles Southwell		qr	
+56917	Addresses: by John A. Martin. Delivered in Kansas.	John Alexander Martin		h	
+36332	An Address Delivered at the Interment of Mrs. Harriet Storrs, Consort of Rev. Richard S. Storrs, Braintree…	John Codman		br	
+68449	Address of President Roosevelt at the laying of the corner stone of the office building of the House of…	Theodore Roosevelt		h	
+36952	Collectanea de Diversis Rebus: Addresses and Papers	Peter Eade			
+32557	An Humble Address and Earnest Appeal to Those Respectable Personages in Great-Britain and Ireland, Who, by…	Josiah Tucker		h	
+69823	Public health and insurance: American addresses	Arthur Newsholme		h	
+34793	Address to the First Graduating Class of Rutgers Female College	Henry M. Pierce			
+68119	Address of President Roosevelt at Keokuk, Iowa, October 1, 1907	Theodore Roosevelt		h	
+68422	Address of the President at the unveiling of the monument to General Sheridan, Wednesday, November 25, 1908	Theodore Roosevelt		hz	
+68189	Independence: Rectorial address delivered at St. Andrews October 10, 1923	Rudyard Kipling		q	
+36957	Social Rights And Duties: Addresses to Ethical Societies. Vol 2 [of 2]	Leslie Stephen		q	
+33732	Sketches in Verse: respectfully addressed to the Norfolk Yeomenry	James Parkerson		o	
+16822	Memorial Addresses on the Life and Character of William H. F. Lee (A Representative from Virginia)			bh	
+53889	She hath done what she could: A discourse addressed to the ratepayers of St. Marylebone, urging the adoption…	Matthew Feilde		h	
+6144	Report of Commemorative Services with the Sermons and Addresses at the Seabury Centenary, 1883-1885.	Episcopal Church. Diocese of Connecticut		h	
+26750	Memorial Address on the Life and Character of Abraham Lincoln	George Bancroft		bh	
+68052	Address of President Roosevelt on the Occasion of the Laying of the Corner Stone of the Pilgrim Memorial…	Theodore Roosevelt		h	
+68070	Address of President Roosevelt at Canton, Ohio, September 30, 1907	Theodore Roosevelt		h	
+73208	An address to British females on the moral management of pregnancy and labour, and some cursory observations…	William Cooke		h	
+68181	Address of President Roosevelt at St. Louis, Missouri, October 2, 1907	Theodore Roosevelt		h	
+66230	An Address to the People of New-England	Samuel Hopkins		hr	
+31315	Charles Sumner Centenary: Historical Address	Archibald Henry Grimké		bh	
+33456	An Address to a Wealthy Libertine	James Parkerson		o	
+59528	A Glance at the Past and Present of the Negro: An Address	Robert H. Terrell		h	
+64469	Wages in 1873: Address read before the Social Science Association at Norwich	Thomas Brassey Brassey		hi	
+74184	The negro workers: address delivered Tuesday, October 30, 1923, at Commonwealth Casino, 135th Street and…	Eugene V. Debs			
+67367	The Importance of Marking Historic Spots, an Address	Henry W. Shoemaker		!h	
+75874	Personal rights: A presidential address delivered to the forty-first annual meeting of the Personal Rights…	Mona Caird		q	
+14729	A Review and Exposition, of the Falsehoods and Misrepresentations, of a Pamphlet Addressed to the Republicans…	Elector		h	
+63326	A Letter of affectionate remonstrance addressed to the members of the Established Church in Norwich and in…	John Alexander		r	
+72293	The social center: a means of common understanding. An address delivered by the Hon. Woodrow Wilson, Governor…	Woodrow Wilson			
+62232	A letter to a country clergyman, occasioned by his address to Lord Teignmouth	John Owen		hr	
+75348	Address, delivered in Craigie Hall, Edinburgh, February 24th, 1871	Josephine Elizabeth Grey Butler		q	
+35663	Two Addresses	N. Rigby		hr	
+58419	An Address Given in to the Late King James by the Titular Archbishop of Dublin			hr	
+62185	An Address to Lord Teignmouth, president of the British and Foreign Bible Society, occasioned by his address…	Thomas Sikes		hr	
+59861	The Declaration of Independence: An Address	Winslow Warren		h	
+62158	A letter addressed to the Right Honourable Lord Robert Grosvenor, M.P.	Ieuan Glan Geirionydd		hr	
+77327	The work of the War Refugees Committee: An address given by Lady Lugard to the Royal Society of Arts, March…	Flora L. Shaw			
+77551	A sketch of the early days of the woolen industry in North Andover, Massachusetts: an address delivered before…	Nathaniel Stevens			
+78199	A trip to California: and several addresses to the Negro farmers' congress of North Carolina	Thomas Sewell Inborden			
+58645	Oration on Charles Sumner, Addressed to Colored People			bh	
+53622	What Nietzsche Taught	Willard Huntington Wright		bq	
+46377	A Practical Handbook on the Distillation of Alcohol from Farm Products	F. B. Wright		s	11
+48534	With the Flag to Pretoria: A History of the Boer War of 1899-1900. Volume 1	Herbert Wrigley Wilson		hz	43
+4315	The Life of Sir Richard Burton	Thomas Wright		bt	
+75033	The old and the new Peru: A story of the ancient inheritance and the modern growth and enterprise of a great…	Marie Robinson Wright		h	
+59351	A History of Domestic Manners and Sentiments in England During the Middle Ages	Thomas Wright		h	15
+62873	Vampires and Vampirism	Dudley Wright		fhvw	
+67672	The Wright Brothers	Fred C. Kelly		!bh	4
+47364	Rustic Speech and Folk-Lore	Elizabeth Mary Wright		!fv	
+53480	The Leardo Map of the World, 1452 or 1453	John Kirtland Wright		!hj	2
+42437	Aunt Jimmy's Will	Mabel Osgood Wright			
+45866	The Spider's Web	Reginald Wright Kauffman		+!e	
+50957	Man and the Glacial Period	G. Frederick Wright		hs	7
+11896	Citizen Bird: Scenes from Bird-Life in Plain English for Beginners	Mabel Osgood Wright and Elliott Coues		+cn	3
+26674	The Life and Times of John Wilkins	P. A. Wright Henderson		bh	
+14150	The Light in the Clearing: A Tale of the North Country in the Time of Silas Wright	Irving Bacheller		+h	
+4735	The Shepherd of the Hills	Harold Bell Wright		+	
+39886	Modern Painting, Its Tendency and Meaning	Willard Huntington Wright		j	
+35087	The Eleusinian Mysteries and Rites	Dudley Wright		fhrv	
+3265	The Re-Creation of Brian Kent	Harold Bell Wright			
+59964	The Open Window: Tales of the Months	Mabel Osgood Wright		ny	
+38739	The Wright Brothers' Engines and Their Design	Leonard S. Hobbs		!h	4
+43370	Candy-Making at Home	Mary M.‏ Wright		k	
+41440	Poppea of the Post-Office	Mabel Osgood Wright		hl	
+11715	The Eyes of the World	Harold Bell Wright			
+32715	A History of the Third French Republic	C. H. C. Wright		!h	
+43994	Caleb Wright: A Story of the West	John Habberton			
+65106	The Great White North	Helen S. Wright		!ah	7
+17514	The Garden, You, and I	Mabel Osgood Wright		n	
+4265	Heroes Every Child Should Know	Hamilton Wright Mabie		+cfv	
+17400	The Wright's Chaste Wife	Adam	enm	+o	
+6622	Legends That Every Child Should Know; a Selection of the Great Legends of All Times for Young People	Hamilton Wright Mabie		cfv	
+30426	Rhymes Old and New : collected by M.E.S. Wright			+cfov	
+17444	General Scott	Marcus J. Wright		bhz	2
+66201	The Life and Works of Joseph Wright, A.R.A., commonly called "Wright of Derby"	William Bemrose		bj	3
+44367	The Mentor: Walter Scott, Vol. 4, Num. 15, Serial No. 115, September 15, 1916	Hamilton Wright Mabie			
+49805	The Mentor: Famous English Poets, Vol. 1, Num. 44, Serial No. 44	Hamilton Wright Mabie		o	
+14367	When a man's a man	Harold Bell Wright			
+22670	Jack Wright and His Electric Stage; or, Leagued Against the James Boys	Luis Senarens		+a	
+12991	The Uncrowned King	Harold Bell Wright			2
+43942	Plague	Thomas Wright Jackson		hs	2
+62793	Gray Lady and the Birds: Stories of the Bird Year for Home and School	Mabel Osgood Wright		cny	9
+5183	The Unexpurgated Case Against Woman Suffrage	Almroth Wright			
+10914	Die Brüder Wright	A. Hildebrandt	de	bh	8
+77232	Bolivia: The central highway of South America, a land of rich resources and varied interest	Marie Robinson Wright			29
+38753	Running Sands	Reginald Wright Kauffman		+!l	
+6384	That Printer of Udell's: A Story of the Middle West	Harold Bell Wright			
+32172	Children's Stories in American Literature, 1660-1860	Henrietta Christian Wright		ch	
+50814	Prize Money	Quincy Wright		!hz	
+52885	Scenes in North Wales	G. N. Wright		fhtv	3
+71462	Nature readers: Sea-side and way-side. No. 1	Julia McNair Wright		cn	7
+6105	Their Yesterdays	Harold Bell Wright		lq	
+57725	Wright Brothers National Memorial, North Carolina	Omega G. East		!hz	7
+66194	The Wright Brothers			bh	6
+78333	The geographical lore of the time of the Crusades: A study in the history of medieval science and tradition in…	John Kirtland Wright		!	11
+51560	The Mentor: American Novelists, Vol. 1, No. 25	Hamilton Wright Mabie			
+51731	The Mentor: American Pioneer Prose Writers,	Hamilton Wright Mabie		b	
+69417	Grotesque architecture; or, rural amusement	William Wrighte		j	4
+14411	The Children's Six Minutes	Bruce S. Wright		+cr	
+72044	Nature readers: Sea-side and way-side. No. 3	Julia McNair Wright		+cn	7
+6143	Essays on Work and Culture	Hamilton Wright Mabie			
+11561	People of the Whirlpool	Mabel Osgood Wright		u	
+9314	The Calling of Dan Matthews	Harold Bell Wright		+	
+38436	The Azure Rose: A Novel	Reginald Wright Kauffman		+!lu	
+42345	Children's Stories in American History	Henrietta Christian Wright		ch	
+73115	The house of bondage	Reginald Wright Kauffman		!	
+72508	Nature readers: Sea-side and way-side. No. 4	Julia McNair Wright		cs	8
+65995	The Mine with the Iron Door	Harold Bell Wright		al	
+71843	Nature readers: Seaside and wayside No. 2	Julia McNair Wright		+cn	11
+35634	The Word Hoosier; John Finley	Jacob Piatt Dunn and Sarah A. Finley Wrigley		h	
+69983	An original theory or new hypothesis of the universe	Thomas Wright		qs	6
+39075	Mending and Repair of Books	Margaret Wright Brown			
+71097	The unwelcome child: Or, The crime of an undesigned and undesired maternity	Henry Clarke Wright		q	
+65554	Greek Athletics	F. A. Wright		h	
+18439	What the Mother of a Deaf Child Ought to Know	John Dutton Wright			
+26357	Is the Young Man Absalom Safe?	David Wright		+r	
+65503	60 New Trimmed Gift Ideas	Wm. E. Wright & Sons Co.		+	2
+6997	The Winning of Barbara Worth	Harold Bell Wright		ahl	
+33899	Optical Projection. Part 1: The Projection of Lantern Slides	Lewis Wright and Russell Stuart Wright			9
+19645	Under the Trees and Elsewhere	Hamilton Wright Mabie		n	
+59205	Feminism in Greek Literature from Homer to Aristotle	F. A. Wright		h	
+68232	The story of the Thirty-third N. Y. S. Vols: or Two years campaigning in Virginia and Maryland	David Wright Judd		hz	4
+29353	Vampires of Space	Sewell Peaslee Wright		!ax	
+71682	Writers of Knickerbocker New York	Hamilton Wright Mabie		bh	3
+60985	Misinforming a Nation	Willard Huntington Wright			
+29293	Priestess of the Flame	Sewell Peaslee Wright		+!x	
+13867	Kijkjes in een mooi werk over Chili	Marie Robinson Wright	nl	ht	
+9410	Helen of the Old House	Harold Bell Wright			
+34593	Famous Flyers and Their Famous Flights	Jack Wright		+ach	
+64041	Dogtown	Mabel Osgood Wright		c	3
+16736	Books and Culture	Hamilton Wright Mabie			
+67204	The Memoirs of a Failure: with an Account of the Man and His Manuscript	Daniel Wright Kittredge		+!	
+4757	The Long Ago	J. W. Wright		b	
+69466	A few days in Athens	Frances Wright		q	
+71747	The film: Its use in popular education	M. Jackson-Wrigley		!	
+59060	The Disappearance of Kimball Webb	Rowland Wright		+e	
+62425	The Ruins of the Roman City of Uriconium, at Wroxeter, near Shrewsbury	Thomas Wright		h	4
+34675	Adventures Among the Red Indians	Sidney Harry Wright		ahz	
+29118	The Terror from the Depths	Sewell Peaslee Wright		!ax	
+20838	The Infra-Medians	Sewell Peaslee Wright		+!x	
+71960	The conquest of cancer	H. W. S. Wright		!	
+17152	Rosa's Quest	Anna Potter Wright		+r	
+29309	The Death-Traps of FX-31	Sewell Peaslee Wright		!ax	
+61371	Captain of the Kali	Gary Wright		+!axz	
+57642	The Black Bear	William H. Wright		afn	
+31606	Twelve Preludes for the Pianoforte Op. 25: I. Prelude in F Major	N. Louise Wright		j	
+32900	Rats in the Belfry	David Wright O'Brien		+x	
+28705	The God in the Box	Sewell Peaslee Wright		+!x	
+32458	After Two Nights of the Ear-ache	Farnsworth Wright		y	
+71702	Kun mies on mies	Harold Bell Wright	fi		
+64110	At the Sign of the Fox: A Romance	Mabel Osgood Wright		l	
+64717	A Sermon preached at Christ Church, Kensington, on May 1, 1859	William Wright		hr	
+25787	On the Edge of the Arctic; Or, An Aeroplane in Snowland	H. L. Sayler		ac	
+26670	Making a Fireplace	Henry H. Saylor		j	
+54056	In the Clouds for Uncle Sam; or, Morey Marshall of the Signal Corps	H. L. Sayler		+a	
+49416	The Airship Boys' Ocean Flyer; Or, New York to London in Twelve Hours	H. L. Sayler		+a	
+45810	Over Periscope Pond: Letters from two American girls in Paris October 1916-January 1918	Esther Sayles Root and Marjorie Crocker		!bh	
+55534	The Aeroplane Express; or, The Boy Aeronaut's Grit	H. L. Sayler		+a	
+6908	The Air Ship Boys : Or, the Quest of the Aztec Treasure	H. L. Sayler		+ac	
+57000	The Boy Aeronauts' Club; or, Flying for Fun	H. L. Sayler		+ac	
+54579	The Stolen Aeroplane; or, How Bud Wilson Made Good	H. L. Sayler		+ac	
+58709	When Scout Meets Scout; or, The Aeroplane Spy	H. L. Sayler		+ac	
+36872	Making a Rose Garden	Henry H. Saylor		n	
+34447	Across the Prairie in a Motor Caravan	Frances Hatton Eva Hasell and Iris Eugenie Friend Sayle		!rt	
+57882	A Cruise in the Sky; or, The Legend of the Great Pink Pearl	H. L. Sayler		+ac	
+58381	Battling the Bighorn; or, The Aeroplane in the Rockies	H. L. Sayler		+a	
+55082	Everybody's Book of Luck			fv	2
+26165	Lady Luck	Hugh Wiley		+u	
+40487	Happy-go-lucky	Ian Hay		lu	
+17699	The Evolution of Love	Emil Lucka		pq	
+53093	The Defence of Lucknow	T. F. Wilson		hz	
+36297	Visual Illusions: Their Causes, Characteristics and Applications	Matthew Luckiesh		!jp	4
+17625	Artificial Light: Its Influence upon Civilization	Matthew Luckiesh		!h	3
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+1139	Fisherman's Luck and Some Other Uncertain Things	Henry Van Dyke		n	
+18019	The Luckiest Girl in the School	Angela Brazil		c	
+6288	You Never Know Your Luck; being the story of a matrimonial deserter. Complete	Gilbert Parker			
+54265	Luck and Pluck; or, John Oakley's Inheritance	Horatio Alger		+c	
+4967	Luck, or Cunning, as the Main Means of Organic Modification	Samuel Butler		qs	
+46920	The Pony Rider Boys on the Blue Ridge; or, A Lucky Find in the Carolina Mountains	Frank Gee Patchin		+ac	
+39453	Kit Musgrave's Luck	Harold Bindloss		+a	
+28725	Harding's luck	E. Nesbit		+ac	
+5417	Struggling Upward, or Luke Larkin's Luck	Horatio Alger		+c	
+18817	Ralestone Luck	Andre Norton		+!a	
+45670	Seeteufel: Abenteuer aus meinem Leben	Felix Luckner	de	!abh	5
+4581	The Thrall of Leif the Lucky: A Story of Viking Days	Ottilie A. Liljencrantz		+ah	
+39923	The Lucky Seventh	Ralph Henry Barbour		+c	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+17291	The Luck of Thirteen: Wanderings and Flight through Montenegro and Serbia	Jan Gordon and Cora Gordon		t	
+74903	Greasy luck: A whaling sketch book	Gordon Grant		!hj	13
+52480	Country Luck	John Habberton			
+38833	The Lucky Piece: A Tale of the North Woods	Albert Bigelow Paine		al	
+43542	Beginners Luck	Emily Hahn		+!	
+72612	Uncle Wiggily's fishing trip: or, The good luck he had with the clothes hook; and How the Pip and Skee were…	Howard Roger Garis		+!acu	7
+12923	The Laird's Luck and Other Fireside Tales	Arthur Quiller-Couch		hy	
+12823	Joe's Luck; Or, Always Wide Awake	Horatio Alger		+a	
+47975	Motor Matt's Hard Luck; or, The Balloon-House Plot	Stanley R. Matthews		+a	
+55463	Owen Clancy's Run of Luck; or, The Motor Wizard in the Garage	Burt L. Standish		+a	
+16576	Connor Magan's Luck and Other Stories	M. T. W.		acy	2
+72332	The luck of the bean-rows, a fairy tale	Charles Nodier		fv	4
+37619	Luck at the Diamond Fields	Dalrymple J. Belgrave		ah	
+30841	The Rover Boys in the Land of Luck; Or, Stirring Adventures in the Oil Fields	Edward Stratemeyer		+ac	
+73765	Count Luckner, the Sea Devil	Lowell Thomas and Felix Luckner		+!abh	2
+8510	Lucky Pehr	August Strindberg		+dfv	
+16859	Woman's Endurance	A. D. Luckhoff		bhrz	
+76585	Just his luck	Oliver Optic		+ac	
+57690	The Luck of the Vails: A Novel	E. F. Benson		+	
+67380	A Lucky Deal; or The 'Cutest Boy in Wall Street	Self-made man		+ac	
+50835	The Luckiest Man in Denv	C. M. Kornbluth		+!xz	
+27909	Dick Leslie's Luck: A Story of Shipwreck and Adventure	Harry Collingwood		a	
+33591	Wait and Hope; Or, A Plucky Boy's Luck	Horatio Alger		+a	
+15940	The Luck of the Mounted: A Tale of the Royal Northwest Mounted Police	Ralph S. Kendall		a	
+73484	The lucky little stiff	H. P. S. Greene		+ahuz	
+66708	Following a Chance Clew; Or, Nick Carter's Lucky Find	Nicholas Carter		+e	
+68962	Best o' luck: How a fighting Kentuckian won the thanks of Britain's King	Alexander McClintock		bhz	
+68371	The luckless trapper; or, The haunted hunter	William R. Eyster		a	
+63268	The Happy-go-lucky Morgans	Edward Thomas			
+14083	Tom Fairfield's Pluck and Luck; Or, Working to Clear His Name	Allen Chapman		+ac	
+36388	Airship Andy; Or, The Luck of a Brave Boy	Frank V. Webster		+ac	
+74504	Lucky, the Boy Scout	Elmer Sherwood		+	
+59987	Luck on the Wing: Thirteen Stories of a Sky Spy	Elmer Haslett		bhyz	
+30572	Silver and Gold: A Story of Luck and Love in a Western Mining Camp	Dane Coolidge		+al	
+31813	Checkers: A Hard-luck Story	Henry Blossom			
+16129	In Luck at Last	Walter Besant		+	
+30437	Larson's Luck	Gerald Vance		+ax	
+6285	You Never Know Your Luck; being the story of a matrimonial deserter. Volume 1.	Gilbert Parker			
+56385	Jonah's Luck	Fergus Hume		+e	
+73525	Then luck came in	Andrew A. Caffrey		+!a	
+72673	Sinclair's luck: A story of adventure in East Africa	Percy F. Westerman		!a	
+57301	The Luck of the Dudley Grahams	Alice Calhoun Haines		+!	
+32569	The Luck of Gerard Ridgeley	Bertram Mitford		a	
+6286	You Never Know Your Luck; being the story of a matrimonial deserter. Volume 2.	Gilbert Parker			
+69532	What luck! A study in opposites	Abbie Farwell Brown		+c	
+68743	Spaceman's luck	George O. Smith		+!x	
+28565	Good Luck	L. T. Meade		+	
+67448	Born to Good Luck; or The Boy Who Succeeded.	Self-made man		+ac	
+60322	The Missing Pocket-Book; Or, Tom Mason's Luck	Harry Castlemon		+ac	
+59247	Pee-wee Harris in Luck	Percy Keese Fitzhugh		+acu	
+71200	An aviator's luck: or, The Camp Knox plot	Frank Cobb		+ac	
+70449	Bluffer's luck	W. C. Tuttle		+!	
+57751	Queer Luck: Poker Stories from the New York Sun	David A. Curtis		y	
+78926	The luck of San Miguel	W. C. Tuttle		!	
+59113	The Luck of the Kid	Ridgwell Cullum		+a	
+6287	You Never Know Your Luck; being the story of a matrimonial deserter. Volume 3.	Gilbert Parker		+	
+27050	De Canibus Britannicis: Of Englishe Dogges	John Caius		ns	
+57384	"The One" Dog and "The Others": A Study of Canine Character	Frances E. Slaughter		fn	
+28864	A New Subspecies of Microtus montanus from Montana and Comments on Microtus canicaudus Miller	E. Raymond Hall and Keith R. Kelson		!ns	
+299	Tales from Two Hemispheres	Hjalmar Hjorth Boyesen		y	
+19908	Essays on Scandinavian Literature	Hjalmar Hjorth Boyesen			
+34646	The Story of Norway	Hjalmar Hjorth Boyesen		h	6
+53070	The Modern Vikings: Stories of Life and Sport in the Norseland	Hjalmar Hjorth Boyesen		ac	
+784	Boyhood in Norway: Stories of Boy-Life in the Land of the Midnight Sun	Hjalmar Hjorth Boyesen		cy	
+44569	The Diatomaceæ of Philadelphia and Vicinity	Charles S. Boyer		s	9
+54498	The Wise and Ingenious Companion, French and English;	Abel Boyer			
+13929	Ilka on the Hill-Top and Other Stories	Hjalmar Hjorth Boyesen		y	
+61342	A White King in East Africa	John Boyes		abht	3
+23174	A Good-For-Nothing	Hjalmar Hjorth Boyesen			
+9200	Klein Zaches, genannt Zinnober: Ein Märchen	E. T. A. Hoffmann	de	fvx	
+74594	Gena of the Appalachians	Clarence Monroe Wallin			
+18692	Une Pupille Genante	Roger Dombre	fr		
+27326	Diccionario Bagobo-Español	Mateo Gisbert	es		
+71303	Mazedonien: Erlebnisse und Beobachtungen eines Naturforschers im Gefolge des deutschen Heeres	Franz Doflein	de	hst	49
+75185	Der Ameisenlöwe: eine biologische, tierpsychologische und reflexbiologische Untersuchung	Franz Doflein	de	s	9
+73445	Kokki-kirja: elikkä Neuvoja tarpeellisempien Joka-aikaisten Pitoruokien Laitokseen		fi	hk	
+45635	Mnais und Ginevra	Heinrich Mann	de	+	
+31802	Η Νέα Διαθήκη : κατά το Βατικανό Χειρόγραφο		el	+r	
+29015	Η νέα γυναίκα: Δράμα εις πράξεις τέσσαρας	Kalliroe Parren	el	d	
+36300	Διηγήματα, Νέα Σειρά	Pan. Axiotes	el	y	
+74663	Huhtikuun-Manta	Maila Talvio	fi		
+56901	Tukkikauppa: Nelinäytöksinen kuvaus kansan elämästä	E. Huhtinen	fi	d	

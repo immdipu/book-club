@@ -6,183 +6,183 @@ lets-read/6d9d4949-c402-4c1c-a240-59d6c5537c79	The Great Teacher	Let’s Read		+
 lets-read/6daf214e-15fd-43a6-be8c-80a7038c3580	Who Will Be My Teacher?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6daf214e-15fd-43a6-be8c-80a7038c3580/Sino-ang-Magiging-Titser-Ko-sa-Pasukan_eng_PORTRAIT_V12024.04.02T175123+0000.pdf	https://letsread-images.hamropatro.com/b9LBEXYTQ_Uzg2KJtNvV2eJJaFY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6a456af4-2077-4ddf-8cd1-443225d8dc58.jpg
 lets-read/abec7452-b721-45e3-9555-db00a819a431	The Teacher: Rokeya Sakhawat Hossain	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/abec7452-b721-45e3-9555-db00a819a431/শিক্ষক---রোকেয়া-সাখাওয়াত-হোসেন_eng_PORTRAIT_V12024.04.02T173840+0000.pdf	https://letsread-images.hamropatro.com/vvc5dqoBZXpBrfqeJ8ZFpTa9lx4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2180a1f3-16c9-4b3c-8775-70c02022b883.jpg
 lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teacher	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/fcb2f1d4-6288-4108-b7f3-2bbfad816a49/Abdul-Kalam-A-Lesson-for-My-Teacher__PORTRAIT_V12024.04.03T181224+0000.pdf	https://letsread-images.hamropatro.com/V71Qc1NKTDLOMVsGelyaOVaQKNU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fecdcc8f-331a-4e6e-9459-e31d2495f5b3.jpg
-39855	The Teaching of Epictetus	Epictetus		q
-37681	The Teaching of Geometry	David Eugene Smith		m
-29855	The Rosicrucian Mysteries: An Elementary Exposition of Their Secret Teachings	Max Heindel		qr
-24974	Ontario Teachers' Manuals: Literature	Ontario. Department of Education		
-14554	An explanation of the Baltimore catechism of Christian doctrine: for the use of Sunday-school teachers and…	Thomas L. Kinkead and others		r
-42053	Διδαχή των Δώδεκα αποστόλων = Teaching of the Twelve Apostles			+r
-6964	Telling Fortunes By Tea Leaves: How to Read Your Fate in a Teacup	Cicely Kent		r
-26709	Lord, Teach Us To Pray	Andrew Murray		r
-18909	Poems Teachers Ask For			+o
-40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h
-15535	Violin Mastery: Talks with Master Violinists and Teachers	Frederick Herman Martens		j
-2689	Over the Teacups	Oliver Wendell Holmes		
-19469	Poems Teachers Ask For, Book Two			+o
-53300	Nature's Teachings: Human Invention Anticipated by Nature	J. G. Wood		s
-16658	Piano and song: How to teach, how to learn, and how to form a judgment of musical performances	Friedrich Wieck		j
-38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhr
-12769	How to Teach	George D. Strayer and Naomi Norsworthy		!
-25711	Freedom in Science and Teaching.	Ernst Haeckel		s
-70630	Public opinion and the teaching of history in the United States	Bessie Louise Pierce		!h
-75434	The books of the Apocrypha: their origin, teaching and contents	W. O. E. Oesterley		hr
-67873	Volcanoes: What They are and What They Teach	John W. Judd		s
-46815	William Oughtred: A Great Seventeenth-Century Teacher of Mathematics	Florian Cajori		bhm
-8177	The Esperanto Teacher: A Simple Course for Non-Grammarians	Helen Fryer		
-54943	How to teach a foreign language	Otto Jespersen		
-15604	Piano Mastery: Talks with Master Pianists and Teachers	Harriette Brower		j
-29604	College Teaching	Paul Klapper		
-47749	Letters from a Sûfî Teacher	Sharaf al-Din Ahmad ibn Yahya Maniri		r
-55468	Storm in a Teacup	Eden Phillpotts		+!
-52666	Glimpses of Ocean Life; Or, Rock-Pools and the Lessons they Teach	John Harper		ns
-24656	Ontario Teachers' Manuals: Household Management	Ontario. Department of Education		k
-30296	The Philosophy of Teaching	Nathaniel Sands		q
-37290	The life and teaching of Karl Marx	Max Beer		bh
-73140	Some religious and moral teachings of Al-Ghazzali: Being brief extracts from his Ihya-u-Ulum-id-din	Ghazzali		!qr
-15713	What Philately Teaches	John N. Luff		hj
-12291	The Teacher	Jacob Abbott		
-13588	The Young Gentleman and Lady's Monitor, and English Teacher's Assistant	John Hamilton Moore		
-14577	The Teaching of History	E. C. Hartwell		!h
-41602	Outline Studies in the New Testament for Bible Teachers	Jesse Lyman Hurlbut		+r
-39014	Outline Studies in the Old Testament for Bible Teachers	Jesse Lyman Hurlbut		hr
-20557	Ontario Teachers' Manuals: Household Science in Rural Schools	Ontario. Department of Education		
-60126	Pens and types: or, Hints and helps for those who write, print, read, teach, or learn	Benjamin Drew		
-50751	The Teacup Club	Elisa Armstrong Bengough		u
-39149	Ciphers for the little folks: A method of teaching the greatest work of Sir Francis Bacon, baron of Verulam…	Dorothy Crain		!c
-16987	Craftsmanship in Teaching	William C. Bagley		
-41851	Copper Work: A Text Book for Teachers and Students in the Manual Arts	Augustus F. Rose		+j
-6109	How to Study and Teaching How to Study	Frank M. McMurry		
-54628	The History Teacher's Magazine, Vol. I, No. 2, October, 1909			h
-11580	The Teaching of Jesus	George Jackson		r
-13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr
-36774	The Teacher: Essays and Addresses on Education	George Herbert Palmer and Alice Freeman Palmer		q
-38248	Pottery, for Artists, Craftsmen & Teachers	George James Cox		j
-15800	How to Teach Religion	George Herbert Betts		r
-24046	John Eliot's First Indian Teacher and Interpreter Cockenoe-de-Long Island and The Story of His Career from the…	William Wallace Tooker		bh
-10853	Our Gift	Teachers of the School Street Universalist Sunday School. Boston		cr
-72495	A brief course in the teaching process	George D. Strayer		!
-44754	A Manual for Teaching Biblical History	Eugene Kohn		hr
-51439	Taxidermy without a Teacher	Walter Porter Manton		n
-50082	Talks on Teaching Literature	Arlo Bates		
-54495	How to Teach Manners in the School-room	Julia M. Dewey		+
-54562	The History Teacher's Magazine, Vol. I, No. 1, September, 1909			h
-13561	Browning as a Philosophical and Religious Teacher	Henry Jones		qr
-51958	The Mountain School-Teacher	Melville Davisson Post		+
-74846	A Moslem seeker after God: showing Islam at its best in the life and teaching of al-Ghazali, mystic and…	Samuel Marinus Zwemer		bhr
-36579	Teaching the Child Patriotism	Kate Upson Clark		
-18119	How to Teach Phonics	Lida Myrtle Williams		
-55333	The History Teacher's Magazine, Vol. I, No. 4, December, 1909			h
-13488	An Essay on Mediæval Economic Teaching	George O'Brien		!hi
-74966	Rigby's reliable candy teacher and soda and ice cream formulas	W. O. Rigby		ik
-69457	Stories from the olden time: Teacher's text book, course IV, part I	Josephine L. Baldwin		r
-31791	Training the Teacher	A. F. Schauffler and others		r
-35601	Franz Liszt : The Story of a Boy Who Became a Great Pianist and Teacher	Thomas Tapper		+!bcj
-73581	The blackboard clock: device desk book for the primary teacher, for teaching pupils in first year and…	Eva Aldrich		+
-55165	The History Teacher's Magazine, Vol. I, No. 3, November, 1909			h
-55354	What Does History Teach?	John Stuart Blackie		hq
-13482	What the Schools Teach and Might Teach	John Franklin Bobbitt		
-7020	Louis Agassiz as a Teacher; illustrative extracts on his method of instruction	Lane Cooper		!s
-30957	Adequate Preparation for the Teacher of Biological Sciences in Secondary Schools	J. Daley McDonald		s
-20744	Mary S. Peake: The Colored Teacher at Fortress Monroe	Lewis C. Lockwood		bhr
-11701	The Makers and Teachers of Judaism	Charles Foster Kent		h
-36498	The teaching of art related to the home: suggestions for content and method in related art instruction in the…	Florence Fallgatter and Elsie Wilson Gwynne		!j
-17268	Ontario Teachers' Manuals: History	Ontario. Department of Education		h
-67315	Twenty Talks to Teachers	Thomas E. Sanders		
-17307	Principles of Teaching	Adam S. Bennion		!r
-69616	A teacher's gift			+c
-21919	Teachers' outlines for studies in English, based on the requirements for admission to college	Gilbert Sykes Blakely		
-58461	Reading: How to Teach It	Sarah Louise Arnold		
-57818	The History Teacher's Magazine, Vol. I, No. 9, May, 1910			h
-69766	The training of teachers in the United States of America	Amy Blanche Bramwell and H. Millicent Hughes		h
-9560	The Vaudois Teacher, and other poems	John Greenleaf Whittier		o
-27746	Schedule of Salaries for Teachers, members of the Supervising staff and others.	Boston. School Committee		h
-76925	Elementary lathe practice: As adapted to the teaching of machine shop practice in technical schools	T. J. Palmateer		
-65441	Learning to Spell: A Manual for Teachers Using the Aldine Speller	Catherine T. Bryce and others		
-12942	The Highland Fling and How to Teach it	Horatio N. Grant		+
-69787	The splendour of Asia: The story and teaching of the Buddha	L. Adams Beck		bhr
-61727	How to Teach Reading in the Public Schools	S. H. Clark		
-35360	Joseph Smith the Prophet-Teacher: A Discourse	B. H. Roberts		bhr
-73388	The gospel object book: A hand-book on object teaching for ministers, teachers of children and adults	C. H. Woolston		+r
-37443	The fascinating Boston: how to dance and how to teach the popular new social favorite	Alfonso Josephs Sheafe		
-7036	The Poorhouse Waif and His Divine Teacher: A True Story	Isabel C. Byrum		bhr
-59891	Reginald Bateman, Teacher and Soldier	Reginald Bateman		bho
-66667	Penmanship: Teaching and Supervision	Leta Severance Hiles		
-59650	The New Teaching of History	H. G. Wells		h
-57891	The History Teacher's Magazine, Vol. I, No. 5, January 1910			h
-78371	The knitting teacher's assistant: Designed for the use of national girls' schools			
-64440	Dat Nie Testament vun unsen Herrn un Heiland Jesus Christus		de	+r
-12004	Essays on some unsettled Questions of Political Economy	John Stuart Mill		i
-1486	The Unseen World, and Other Essays	John Fiske		qrs
-44557	An Unsentimental Journey through Cornwall	Dinah Maria Mulock Craik		t
-32777	The Great Keinplatz Experiment and Other Tales of Twilight and the Unseen	Arthur Conan Doyle		+ey
-37033	Über die Schönheit häßlicher Bilder. Ein Vademecum für Romantiker unserer Zeit	Max Brod	de	!j
-75232	The unseen universe: or, physical speculations on a future state	Balfour Stewart and Peter Guthrie Tait		qrs
-51147	Unser Familien-Arzt: Allöopathische, Homöopathische, Hydropathische, Eclectische und Kräuter-Heilmethode	H. R. Stout	de	
-53738	The Unseen Hand; or, James Renfew and His Boy Helpers	Elijah Kellogg		+
-43891	Du deutsches Kind! Eine Gabe für unsere Jugend		de	cy
-1960	Sight Unseen	Mary Roberts Rinehart		+!e
-46267	Gnadenreiche, unsere Königin	Franz Jung	de	+!
-51758	From an Unseen Censor	Rosel George Brown		+!aux
-56317	Unsere Haustiere vom Standpunkte ihrer wilden Verwandten	Th. Zell	de	ns
-39623	Der Held unserer Zeit: Kaukasische Lebensbilder	Mikhail Iurevich Lermontov	de	a
-10049	Old Lady Mary: A Story of the Seen and the Unseen	Mrs. Oliphant		
-21787	Shelled by an Unseen Foe	James Fiske		+ah
-10050	A Little Pilgrim: Stories of the Seen and the Unseen	Mrs. Oliphant		+qr
-15875	The Unseen Bridegroom; Or, Wedded For a Week	May Agnes Fleming		+l
-68599	The unseen blushers	Alfred Bester		+!xy
-43392	Die Nutzpflanzen unserer Kolonien und ihre wirtschaftliche Bedeutung für das Mutterland	Diedrich Westermann	de	hs
-68679	The unseen ear	Natalie Sumner Lincoln		e
-15410	A Little Pilgrim in the Unseen	Mrs. Oliphant		+r
-18242	Behind the Arras: A Book of the Unseen	Bliss Carman		+o
-12075	Kriegsbüchlein für unsere Kinder	Agnes Sapper	de	+ch
-63548	Die Philosophie unserer Klassiker: Lessing, Herder, Schiller, Goethe	Karl Vorländer	de	q
-52183	Unser täglich Gift: Gedichte	Otfried Krzyzanowski	de	+o
-75470	Das Land unserer Liebe: Roman	Walter Bloem	de	
-69472	Aus dem Leben unserer Vögel	Arabella B. Buckley	de	cn
-60208	Unsere Nachbarn: Neue Skizzen	Ada Christen	de	
-66797	Idisa: eine thüringisch-fränkische Sage für unsere Jugend	Heinrich Langbein	de	acfv
-63443	Twenty Unsettled Miles in the Northeast Boundary	Thomas C. Mendenhall		h
-63589	Fräulein Doctor im Irrenhause: Eine Begebenheit aus unserer Zeit	Julie Thenen	de	
-64769	Unsere Hochzeitsreise in die Urwälder von Kamerun	Jenny Claren	de	at
-59229	Henriette, oder die schöne Sängerin: Eine Geschichte unserer Tage	Ludwig Rellstab	de	
-22553	Memoirs of the Court of George IV. 1820-1830 (Vol 1)	Richard Plantagenet Temple Nugent Brydges Chandos Grenville Buckingham and Chandos		hz
-20982	Memoirs of the Courts and Cabinets of George the Third	Richard Plantagenet Temple Nugent Brydges Chandos Grenville Buckingham and Chandos		h
-43114	The Gold Kloof	H. A. Bryden		a
-28634	Religious Life of Virginia in the Seventeenth Century	G. MacLaren Brydon		!h
-38168	From Veldt Camp Fires	H. A. Bryden		a
-64063	The Bryd	Noel M. Loomis		+!xz
-32914	Tales of South Africa	H. A. Bryden		ay
-36340	From Chart House to Bush Hut	C. W. Bryde		abt
-42216	On the History of Gunter's Scale and the Slide Rule During the Seventeenth Century	Florian Cajori		hm
-32570	Zeppelin: The Story of a Great Achievement	Harry Vissering		bhz
-29035	L'alcòva d'acciaio: Romanzo vissuto	F. T. Marinetti	it	h
-52341	Het Leven der Dieren. Deel 3. Afdeling 2. De Visschen	Alfred Edmund Brehm	nl	ns
-57495	Visser's Nederlandsch-Indisch Vegetarisch Kookboek	J. M. J. Catenius-van der Meijden	nl	k
-34391	De vliegende Hollander	Piet Visser	nl	ah
-33284	De Zwervers van het Groote Leger: Historisch verhaal uit het tijdperk 1810-1813	Piet Visser	nl	h
-64542	Visszaemlékezéseim (1. kötet)	Alajos Degré	hu	bh
-64543	Visszaemlékezéseim (2. kötet)	Alajos Degré	hu	h
-53041	Numantia	Miguel de Cervantes Saavedra		d
-18222	The Religion of Numa	Jesse Benedict Carter		h
-69808	Numa Roumestan	Alphonse Daudet		
-16848	Numa Roumestan: Moeurs Parisiennes	Alphonse Daudet	fr	
-53901	The Merman and the Figure-Head	Clara F. Guernsey		+fluvx
-20054	The Mermaid: A Love Tale	L. Dougall		l
-57531	Mermaid	Grant M. Overton		+
-31082	The Mermaid of Druid Lake, and Other Stories	Charles Weathers Bump		+axy
-62183	Maiden Mona the Mermaid: A Fairy Play for Fairy People	Frederick A. Dixon		+cdx
-28824	The mermaid's prophecy, and other songs relating to Queen Dagmar	George Borrow		+fov
-50311	Mont Oriol; or, A Romance of Auvergne: A Novel	Guy de Maupassant		
-13999	Auvergne	G. Bosch	nl	t
-44811	Het Leven der Dieren. Derde Deel, Hoofdstuk 1 tot 4, De Kruipende Dieren	Alfred Edmund Brehm	nl	ns
-77842	Microbe hunters	Paul De Kruif		!
-50629	An Account of the Abipones, an Equestrian People of Paraguay, (1 of 3)	Martin Dobrizhoffer		h
-50621	An Account of the Abipones, an Equestrian People of Paraguay, (2 of 3)	Martin Dobrizhoffer		h
-73264	Timotheus: or, The future of the theatre	Bonamy Dobrée		!dx
-23289	Le Diable amoureux; L'Honneur perdu et recouvré; Rachel ou la belle juive	Jacques Cazotte	fr	x
-21289	Album chulo-gaiato ou collecção de receitas para fazer rir		pt	ouy
-39888	Thirty Days in Lithuania in 1919	Peter Saurusaitis		ht
-44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es	
-74578	Maan tomu-uurna: Runoja	L. Onerva	fi	!
-17033	Lukinverkkoja: Pieniä tomupiiloja jotka kotionneamme haittaavat	Harriet Beecher Stowe	fi	
-78353	Naamioita I-II: Väinämöisen kosinta; Hiiden miekka; Pentti Pääkkönen; Lydian kuningas; Meiram; Melankolia	Eino Leino	fi	
+39855	The Teaching of Epictetus	Epictetus		q	
+37681	The Teaching of Geometry	David Eugene Smith		m	18
+29855	The Rosicrucian Mysteries: An Elementary Exposition of Their Secret Teachings	Max Heindel		qr	
+24974	Ontario Teachers' Manuals: Literature	Ontario. Department of Education			
+14554	An explanation of the Baltimore catechism of Christian doctrine: for the use of Sunday-school teachers and…	Thomas L. Kinkead and others		r	
+42053	Διδαχή των Δώδεκα αποστόλων = Teaching of the Twelve Apostles			+r	
+6964	Telling Fortunes By Tea Leaves: How to Read Your Fate in a Teacup	Cicely Kent		r	
+26709	Lord, Teach Us To Pray	Andrew Murray		r	
+18909	Poems Teachers Ask For			+o	
+40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h	
+15535	Violin Mastery: Talks with Master Violinists and Teachers	Frederick Herman Martens		j	
+2689	Over the Teacups	Oliver Wendell Holmes			
+19469	Poems Teachers Ask For, Book Two			+o	
+53300	Nature's Teachings: Human Invention Anticipated by Nature	J. G. Wood		s	26
+16658	Piano and song: How to teach, how to learn, and how to form a judgment of musical performances	Friedrich Wieck		j	
+38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhr	
+12769	How to Teach	George D. Strayer and Naomi Norsworthy		!	
+25711	Freedom in Science and Teaching.	Ernst Haeckel		s	
+70630	Public opinion and the teaching of history in the United States	Bessie Louise Pierce		!h	
+75434	The books of the Apocrypha: their origin, teaching and contents	W. O. E. Oesterley		hr	
+67873	Volcanoes: What They are and What They Teach	John W. Judd		s	4
+46815	William Oughtred: A Great Seventeenth-Century Teacher of Mathematics	Florian Cajori		bhm	
+8177	The Esperanto Teacher: A Simple Course for Non-Grammarians	Helen Fryer			
+54943	How to teach a foreign language	Otto Jespersen			
+15604	Piano Mastery: Talks with Master Pianists and Teachers	Harriette Brower		j	
+29604	College Teaching	Paul Klapper			
+47749	Letters from a Sûfî Teacher	Sharaf al-Din Ahmad ibn Yahya Maniri		r	
+55468	Storm in a Teacup	Eden Phillpotts		+!	
+52666	Glimpses of Ocean Life; Or, Rock-Pools and the Lessons they Teach	John Harper		ns	
+24656	Ontario Teachers' Manuals: Household Management	Ontario. Department of Education		k	
+30296	The Philosophy of Teaching	Nathaniel Sands		q	
+37290	The life and teaching of Karl Marx	Max Beer		bh	
+73140	Some religious and moral teachings of Al-Ghazzali: Being brief extracts from his Ihya-u-Ulum-id-din	Ghazzali		!qr	
+15713	What Philately Teaches	John N. Luff		hj	7
+12291	The Teacher	Jacob Abbott			
+13588	The Young Gentleman and Lady's Monitor, and English Teacher's Assistant	John Hamilton Moore			
+14577	The Teaching of History	E. C. Hartwell		!h	
+41602	Outline Studies in the New Testament for Bible Teachers	Jesse Lyman Hurlbut		+r	
+39014	Outline Studies in the Old Testament for Bible Teachers	Jesse Lyman Hurlbut		hr	
+20557	Ontario Teachers' Manuals: Household Science in Rural Schools	Ontario. Department of Education			
+60126	Pens and types: or, Hints and helps for those who write, print, read, teach, or learn	Benjamin Drew			
+50751	The Teacup Club	Elisa Armstrong Bengough		u	
+39149	Ciphers for the little folks: A method of teaching the greatest work of Sir Francis Bacon, baron of Verulam…	Dorothy Crain		!c	
+16987	Craftsmanship in Teaching	William C. Bagley			
+41851	Copper Work: A Text Book for Teachers and Students in the Manual Arts	Augustus F. Rose		+j	4
+6109	How to Study and Teaching How to Study	Frank M. McMurry			
+54628	The History Teacher's Magazine, Vol. I, No. 2, October, 1909			h	
+11580	The Teaching of Jesus	George Jackson		r	
+13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr	
+36774	The Teacher: Essays and Addresses on Education	George Herbert Palmer and Alice Freeman Palmer		q	
+38248	Pottery, for Artists, Craftsmen & Teachers	George James Cox		j	2
+15800	How to Teach Religion	George Herbert Betts		r	
+24046	John Eliot's First Indian Teacher and Interpreter Cockenoe-de-Long Island and The Story of His Career from the…	William Wallace Tooker		bh	
+10853	Our Gift	Teachers of the School Street Universalist Sunday School. Boston		cr	
+72495	A brief course in the teaching process	George D. Strayer		!	
+44754	A Manual for Teaching Biblical History	Eugene Kohn		hr	
+51439	Taxidermy without a Teacher	Walter Porter Manton		n	
+50082	Talks on Teaching Literature	Arlo Bates			
+54495	How to Teach Manners in the School-room	Julia M. Dewey		+	
+54562	The History Teacher's Magazine, Vol. I, No. 1, September, 1909			h	
+13561	Browning as a Philosophical and Religious Teacher	Henry Jones		qr	
+51958	The Mountain School-Teacher	Melville Davisson Post		+	
+74846	A Moslem seeker after God: showing Islam at its best in the life and teaching of al-Ghazali, mystic and…	Samuel Marinus Zwemer		bhr	
+36579	Teaching the Child Patriotism	Kate Upson Clark			
+18119	How to Teach Phonics	Lida Myrtle Williams			
+55333	The History Teacher's Magazine, Vol. I, No. 4, December, 1909			h	
+13488	An Essay on Mediæval Economic Teaching	George O'Brien		!hi	
+74966	Rigby's reliable candy teacher and soda and ice cream formulas	W. O. Rigby		ik	
+69457	Stories from the olden time: Teacher's text book, course IV, part I	Josephine L. Baldwin		r	
+31791	Training the Teacher	A. F. Schauffler and others		r	
+35601	Franz Liszt : The Story of a Boy Who Became a Great Pianist and Teacher	Thomas Tapper		+!bcj	
+73581	The blackboard clock: device desk book for the primary teacher, for teaching pupils in first year and…	Eva Aldrich		+	
+55165	The History Teacher's Magazine, Vol. I, No. 3, November, 1909			h	
+55354	What Does History Teach?	John Stuart Blackie		hq	
+13482	What the Schools Teach and Might Teach	John Franklin Bobbitt			
+7020	Louis Agassiz as a Teacher; illustrative extracts on his method of instruction	Lane Cooper		!s	
+30957	Adequate Preparation for the Teacher of Biological Sciences in Secondary Schools	J. Daley McDonald		s	
+20744	Mary S. Peake: The Colored Teacher at Fortress Monroe	Lewis C. Lockwood		bhr	
+11701	The Makers and Teachers of Judaism	Charles Foster Kent		h	
+36498	The teaching of art related to the home: suggestions for content and method in related art instruction in the…	Florence Fallgatter and Elsie Wilson Gwynne		!j	
+17268	Ontario Teachers' Manuals: History	Ontario. Department of Education		h	
+67315	Twenty Talks to Teachers	Thomas E. Sanders			
+17307	Principles of Teaching	Adam S. Bennion		!r	
+69616	A teacher's gift			+c	4
+21919	Teachers' outlines for studies in English, based on the requirements for admission to college	Gilbert Sykes Blakely			
+58461	Reading: How to Teach It	Sarah Louise Arnold			
+57818	The History Teacher's Magazine, Vol. I, No. 9, May, 1910			h	
+69766	The training of teachers in the United States of America	Amy Blanche Bramwell and H. Millicent Hughes		h	
+9560	The Vaudois Teacher, and other poems	John Greenleaf Whittier		o	
+27746	Schedule of Salaries for Teachers, members of the Supervising staff and others.	Boston. School Committee		h	
+76925	Elementary lathe practice: As adapted to the teaching of machine shop practice in technical schools	T. J. Palmateer			4
+65441	Learning to Spell: A Manual for Teachers Using the Aldine Speller	Catherine T. Bryce and others			
+12942	The Highland Fling and How to Teach it	Horatio N. Grant		+	
+69787	The splendour of Asia: The story and teaching of the Buddha	L. Adams Beck		bhr	
+61727	How to Teach Reading in the Public Schools	S. H. Clark			
+35360	Joseph Smith the Prophet-Teacher: A Discourse	B. H. Roberts		bhr	
+73388	The gospel object book: A hand-book on object teaching for ministers, teachers of children and adults	C. H. Woolston		+r	
+37443	The fascinating Boston: how to dance and how to teach the popular new social favorite	Alfonso Josephs Sheafe			
+7036	The Poorhouse Waif and His Divine Teacher: A True Story	Isabel C. Byrum		bhr	
+59891	Reginald Bateman, Teacher and Soldier	Reginald Bateman		bho	
+66667	Penmanship: Teaching and Supervision	Leta Severance Hiles			
+59650	The New Teaching of History	H. G. Wells		h	
+57891	The History Teacher's Magazine, Vol. I, No. 5, January 1910			h	
+78371	The knitting teacher's assistant: Designed for the use of national girls' schools				
+64440	Dat Nie Testament vun unsen Herrn un Heiland Jesus Christus		de	+r	
+12004	Essays on some unsettled Questions of Political Economy	John Stuart Mill		i	
+1486	The Unseen World, and Other Essays	John Fiske		qrs	
+44557	An Unsentimental Journey through Cornwall	Dinah Maria Mulock Craik		t	2
+32777	The Great Keinplatz Experiment and Other Tales of Twilight and the Unseen	Arthur Conan Doyle		+ey	
+37033	Über die Schönheit häßlicher Bilder. Ein Vademecum für Romantiker unserer Zeit	Max Brod	de	!j	
+75232	The unseen universe: or, physical speculations on a future state	Balfour Stewart and Peter Guthrie Tait		qrs	
+51147	Unser Familien-Arzt: Allöopathische, Homöopathische, Hydropathische, Eclectische und Kräuter-Heilmethode	H. R. Stout	de		
+53738	The Unseen Hand; or, James Renfew and His Boy Helpers	Elijah Kellogg		+	
+43891	Du deutsches Kind! Eine Gabe für unsere Jugend		de	cy	2
+1960	Sight Unseen	Mary Roberts Rinehart		+!e	
+46267	Gnadenreiche, unsere Königin	Franz Jung	de	+!	
+51758	From an Unseen Censor	Rosel George Brown		+!aux	
+56317	Unsere Haustiere vom Standpunkte ihrer wilden Verwandten	Th. Zell	de	ns	10
+39623	Der Held unserer Zeit: Kaukasische Lebensbilder	Mikhail Iurevich Lermontov	de	a	
+10049	Old Lady Mary: A Story of the Seen and the Unseen	Mrs. Oliphant			
+21787	Shelled by an Unseen Foe	James Fiske		+ah	
+10050	A Little Pilgrim: Stories of the Seen and the Unseen	Mrs. Oliphant		+qr	
+15875	The Unseen Bridegroom; Or, Wedded For a Week	May Agnes Fleming		+l	
+68599	The unseen blushers	Alfred Bester		+!xy	
+43392	Die Nutzpflanzen unserer Kolonien und ihre wirtschaftliche Bedeutung für das Mutterland	Diedrich Westermann	de	hs	4
+68679	The unseen ear	Natalie Sumner Lincoln		e	
+15410	A Little Pilgrim in the Unseen	Mrs. Oliphant		+r	
+18242	Behind the Arras: A Book of the Unseen	Bliss Carman		+o	
+12075	Kriegsbüchlein für unsere Kinder	Agnes Sapper	de	+ch	
+63548	Die Philosophie unserer Klassiker: Lessing, Herder, Schiller, Goethe	Karl Vorländer	de	q	
+52183	Unser täglich Gift: Gedichte	Otfried Krzyzanowski	de	+o	
+75470	Das Land unserer Liebe: Roman	Walter Bloem	de		
+69472	Aus dem Leben unserer Vögel	Arabella B. Buckley	de	cn	6
+60208	Unsere Nachbarn: Neue Skizzen	Ada Christen	de		
+66797	Idisa: eine thüringisch-fränkische Sage für unsere Jugend	Heinrich Langbein	de	acfv	
+63443	Twenty Unsettled Miles in the Northeast Boundary	Thomas C. Mendenhall		h	
+63589	Fräulein Doctor im Irrenhause: Eine Begebenheit aus unserer Zeit	Julie Thenen	de		
+64769	Unsere Hochzeitsreise in die Urwälder von Kamerun	Jenny Claren	de	at	
+59229	Henriette, oder die schöne Sängerin: Eine Geschichte unserer Tage	Ludwig Rellstab	de		
+22553	Memoirs of the Court of George IV. 1820-1830 (Vol 1)	Richard Plantagenet Temple Nugent Brydges Chandos Grenville Buckingham and Chandos		hz	
+20982	Memoirs of the Courts and Cabinets of George the Third	Richard Plantagenet Temple Nugent Brydges Chandos Grenville Buckingham and Chandos		h	
+43114	The Gold Kloof	H. A. Bryden		a	
+28634	Religious Life of Virginia in the Seventeenth Century	G. MacLaren Brydon		!h	
+38168	From Veldt Camp Fires	H. A. Bryden		a	
+64063	The Bryd	Noel M. Loomis		+!xz	
+32914	Tales of South Africa	H. A. Bryden		ay	
+36340	From Chart House to Bush Hut	C. W. Bryde		abt	
+42216	On the History of Gunter's Scale and the Slide Rule During the Seventeenth Century	Florian Cajori		hm	
+32570	Zeppelin: The Story of a Great Achievement	Harry Vissering		bhz	9
+29035	L'alcòva d'acciaio: Romanzo vissuto	F. T. Marinetti	it	h	
+52341	Het Leven der Dieren. Deel 3. Afdeling 2. De Visschen	Alfred Edmund Brehm	nl	ns	9
+57495	Visser's Nederlandsch-Indisch Vegetarisch Kookboek	J. M. J. Catenius-van der Meijden	nl	k	
+34391	De vliegende Hollander	Piet Visser	nl	ah	
+33284	De Zwervers van het Groote Leger: Historisch verhaal uit het tijdperk 1810-1813	Piet Visser	nl	h	3
+64542	Visszaemlékezéseim (1. kötet)	Alajos Degré	hu	bh	
+64543	Visszaemlékezéseim (2. kötet)	Alajos Degré	hu	h	
+53041	Numantia	Miguel de Cervantes Saavedra		d	
+18222	The Religion of Numa	Jesse Benedict Carter		h	
+69808	Numa Roumestan	Alphonse Daudet			
+16848	Numa Roumestan: Moeurs Parisiennes	Alphonse Daudet	fr		
+53901	The Merman and the Figure-Head	Clara F. Guernsey		+fluvx	
+20054	The Mermaid: A Love Tale	L. Dougall		l	
+57531	Mermaid	Grant M. Overton		+	
+31082	The Mermaid of Druid Lake, and Other Stories	Charles Weathers Bump		+axy	
+62183	Maiden Mona the Mermaid: A Fairy Play for Fairy People	Frederick A. Dixon		+cdx	
+28824	The mermaid's prophecy, and other songs relating to Queen Dagmar	George Borrow		+fov	
+50311	Mont Oriol; or, A Romance of Auvergne: A Novel	Guy de Maupassant			
+13999	Auvergne	G. Bosch	nl	t	
+44811	Het Leven der Dieren. Derde Deel, Hoofdstuk 1 tot 4, De Kruipende Dieren	Alfred Edmund Brehm	nl	ns	9
+77842	Microbe hunters	Paul De Kruif		!	3
+50629	An Account of the Abipones, an Equestrian People of Paraguay, (1 of 3)	Martin Dobrizhoffer		h	
+50621	An Account of the Abipones, an Equestrian People of Paraguay, (2 of 3)	Martin Dobrizhoffer		h	
+73264	Timotheus: or, The future of the theatre	Bonamy Dobrée		!dx	
+23289	Le Diable amoureux; L'Honneur perdu et recouvré; Rachel ou la belle juive	Jacques Cazotte	fr	x	
+21289	Album chulo-gaiato ou collecção de receitas para fazer rir		pt	ouy	
+39888	Thirty Days in Lithuania in 1919	Peter Saurusaitis		ht	
+44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es		
+74578	Maan tomu-uurna: Runoja	L. Onerva	fi	!	
+17033	Lukinverkkoja: Pieniä tomupiiloja jotka kotionneamme haittaavat	Harriet Beecher Stowe	fi		
+78353	Naamioita I-II: Väinämöisen kosinta; Hiiden miekka; Pentti Pääkkönen; Lydian kuningas; Meiram; Melankolia	Eino Leino	fi		

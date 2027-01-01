@@ -9,11 +9,19 @@ const blockTags = listOf(
 );
 const emptyTags = listOf('area base br col embed hr img input link meta source track wbr');
 const skippedTags = listOf(
-  'audio button canvas figcaption figure head iframe math nav noscript object rp rt script select style svg template textarea title video',
+  'audio button canvas head iframe math nav noscript object rp rt script select style svg template textarea title video',
 );
-/** Captions without their picture, page numbers of the paper book, and the pages that Project Gutenberg adds. */
-const skippedNames =
-  /\b(pg-boilerplate|pagenum|pageno|page-?break|x-ebookmaker-pageno|caption|figcenter|figleft|figright|illus\w*)\b/;
+/** Page numbers of the paper book, and the pages that Project Gutenberg adds. */
+const skippedNames = /\b(pg-boilerplate|pagenum|pageno|page-?break|x-ebookmaker-pageno)\b/;
+/** A picture with its caption. */
+const figureNames = /\b(capt\w*|fig\w*|illus\w*)\b/;
+/** Lines below a picture that are not about what it shows. */
+const uselessCaption =
+  /^\W*(copyright|(view |click |see )?(larger|enlarge)|full size|to face|facing|page \d|p\. \d|frontispiece|back$)/i;
+/** The first letter of a chapter as a picture. The letter itself is in the text too. */
+const letterPicture = /drop[-_]|dropcap|initial/i;
+/** A small picture that opens a large one. Both are in the EPUB. */
+const largePicture = /([^/]+\.(?:jpe?g|png|gif))\.id-\d+\.wrap-/i;
 /** Parts that are about the file and not of the book. */
 const extraParts =
   /\b(titlepage|halftitlepage|imprint|colophon|copyright-page|cover|toc|landmarks|loi)\b/;
@@ -31,6 +39,7 @@ type Open = {
   keepsSpaces: boolean;
   /** A link to another place in the book. */
   isLink: boolean;
+  largePicture: string | null;
   /** The small number of a footnote. It gets brackets, or it would stick to the word before it. */
   isNote: boolean;
 };
@@ -57,6 +66,9 @@ class HtmlReader {
   private level = 0;
   private linkedLetters = 0;
   private wasContents = false;
+  /** The pictures of this block, and their words for people who can't see them. */
+  private pictures: string[] = [];
+  private pictureWords = '';
 
   constructor(blocks: Block[]) {
     this.blocks = blocks;
@@ -100,20 +112,59 @@ class HtmlReader {
     }
     const kind = this.around('kind') ?? 'text';
     const level = kind === 'heading' ? this.level || 2 : 0;
-    const block = tidy({ kind, level, spans: this.spans });
+    let block = tidy({ kind, level, spans: this.spans });
+    if (kind === 'heading' && block.spans.length === 0) {
+      block = tidy({ kind, level, spans: [{ text: this.pictureWords, face: 'text' }] });
+    }
     const isContents = kind !== 'heading' && this.isContents(textOf(block));
+    const isInText = kind !== 'heading' && kind !== 'picture' && block.spans.length > 0;
+    const pictures = this.pictures.map((path): Block => ({
+      kind: 'picture',
+      level: 0,
+      spans: [],
+      picture: { path, isInText },
+    }));
     this.spans = [];
     this.level = 0;
     this.linkedLetters = 0;
-    if (block.spans.length === 0) return;
+    this.pictures = [];
+    this.pictureWords = '';
+    // The picture of a chapter comes below its heading, on the same page.
+    if (kind === 'heading' && block.spans.length > 0) this.blocks.push(block);
+    this.blocks.push(...pictures);
+    if (kind === 'picture') this.addCaption(block);
+    if (kind === 'heading') this.wasContents = false;
+    if (kind === 'heading' || kind === 'picture' || block.spans.length === 0) return;
 
-    if (block.kind !== 'heading' && textOf(block).includes('\n')) block.kind = 'verse';
+    if (textOf(block).includes('\n')) block.kind = 'verse';
     if (!isContents) this.blocks.push(block);
     else if (!this.wasContents && this.blocks[this.blocks.length - 1]?.kind === 'heading') {
       // The heading above the list of contents.
       this.blocks.pop();
     }
     this.wasContents = isContents;
+  }
+
+  /** A caption without its picture is dropped. */
+  private addCaption({ spans }: Block) {
+    const above = this.blocks[this.blocks.length - 1];
+    if (above?.kind !== 'picture' || spans.length === 0) return;
+    if (uselessCaption.test(textOf({ spans }))) return;
+    if (above.spans.length > 0) above.spans.push({ text: '\n', face: 'text' });
+    above.spans.push(...spans);
+  }
+
+  private addPicture(tag: string) {
+    const words = attribute(tag, 'alt');
+    // The first letter of a chapter can be a picture.
+    if (/^\p{P}?\p{L}$/u.test(words)) {
+      this.add(words);
+      return;
+    }
+    const path = attribute(tag, 'src');
+    if (!path || letterPicture.test(`${attribute(tag, 'class')} ${path}`)) return;
+    this.pictures.push(this.around('largePicture') ?? path);
+    this.pictureWords ||= words;
   }
 
   /** A line of the list of contents. It has the page numbers of the paper book, and the app has its own list. */
@@ -160,6 +211,7 @@ class HtmlReader {
       isOneBlock: name === 'hgroup' || /\bstanza\b/.test(names),
       keepsSpaces: name === 'pre',
       isLink: name === 'a' && attribute(tag, 'href').includes('#'),
+      largePicture: attribute(tag, 'href').match(largePicture)?.[1] ?? null,
       isNote,
     });
   }
@@ -169,11 +221,7 @@ class HtmlReader {
     if (name === 'br') this.add('\n');
     if (name === 'li') this.add('• ');
     if (isNote) this.add('[');
-    if (name === 'img') {
-      // The first letter of a chapter can be a picture.
-      const letter = attribute(tag, 'alt');
-      if (/^\p{P}?\p{L}$/u.test(letter)) this.add(letter);
-    }
+    if (name === 'img') this.addPicture(tag);
     const isCell = name === 'td' || name === 'th';
     if (isCell && this.spans.length > 0 && !/· ?$/.test(this.lastLetters())) this.add(' · ');
   }
@@ -187,6 +235,7 @@ class HtmlReader {
 function kindOf(name: string, names: string): Block['kind'] | null {
   if (/^h[1-6]$/.test(name) || name === 'hgroup') return 'heading';
   if (name === 'pre' || verseNames.test(names)) return 'verse';
+  if (name === 'figure' || name === 'figcaption' || figureNames.test(names)) return 'picture';
   if (name === 'blockquote' || name === 'dd') return 'quote';
   return null;
 }

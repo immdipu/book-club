@@ -1,87 +1,87 @@
-8395	The Gods of Pegana	Lord Dunsany		+!fovx
-61077	The King of Elfland's Daughter	Lord Dunsany		!x
-7477	The Book of Wonder	Lord Dunsany		!fvxy
-8183	Time and the Gods	Lord Dunsany		!fvy
-7838	Fifty-One Tales	Lord Dunsany		+!fvxy
-10806	The Sword of Welleran and Other Stories	Lord Dunsany		!xy
-41311	Five Plays	Lord Dunsany		+!dfvx
-8129	A Dreamer's Tales	Lord Dunsany		!xy
-40605	The Motor Boat Club at Nantucket; or, The Mystery of the Dunstan Heir	H. Irving Hancock		+ace
-13821	Tales of Wonder	Lord Dunsany		!xy
-4282	Don Rodriguez; Chronicles of Shadow Valley	Lord Dunsany		!ax
-13978	The horse shoe: the true legend of St. Dunstan and the devil, showing how the horse-shoe came to be a charm…	Edward G. Flight		fouv
-5713	Tales of War	Lord Dunsany		+!hyz
-19393	Plays of Near & Far	Lord Dunsany		+!dfvx
-13664	Selections from the Writings of Lord Dunsany	Lord Dunsany		+!dfvx
-1311	If: A Play in Four Acts	Lord Dunsany		+!d
-27193	Through St. Dunstan's to Light	James H. Rawlinson		bhz
-11283	Plays of Gods and Men	Lord Dunsany		+!dfv
-11440	Tales of Three Hemispheres	Lord Dunsany		!xy
-13820	Unhappy Far-Off Things	Lord Dunsany		!ho
-66950	The Goblin Groom: a Tale of Dunse	R. O. Fenwick		fov
-20732	The Carmina of Caius Valerius Catullus	Gaius Valerius Catullus		o
-18867	The Poems and Fragments of Catullus	Gaius Valerius Catullus		o
-23294	Catulli Carmina	Gaius Valerius Catullus and Robinson Ellis	la	o
-19051	Modern Religious Cults and Movements	Gaius Glenn Atkins		hr
-74834	The pioneers of Unadilla village, 1784-1840: and, Reminiscences of village life and of Panama and California…	Francis W. Halsey and Gaius Leonard Halsey		h
-40796	Foods and Household Management: A Textbook of the Household Arts	Helen Kinne and Anna M. Cooley		k
-50056	The Dance: Its Place in Art and Life	Troy Kinney and Margaret West Kinney		j
-47585	Clothing and Health: An Elementary Textbook of Home Making	Helen Kinne and Anna M. Cooley		+
-63625	Broken Butterflies	Henry W. Kinney		
-24906	History of the Eighty-sixth Regiment, Illinois Volunteer Infantry, during its term of service	J. R. Kinnear		hz
-19209	The Andes and the Amazon; Or, Across the Continent of South America	James Orton		nst
-53562	Underground Treasures: How and Where to Find Them	James Orton		s
-15047	Bases da ortografia portuguesa	A. R. Gonçalves Viana and G. de Vasconcellos Abreu	pt	
-56153	Evening Tales	Jean-Baptiste Frédéric Ortoli		+cfvy
-35138	Literature for Children	Orton Lowe		c
-16486	Celebrated Claimants from Perkin Warbeck to Arthur Orton			h
-73912	Observations sur l'orthographe ou ortografie française, suivies d'une histoire de la réforme orthographique…	Ambroise Firmin-Didot	fr	h
-61594	Tratado de Ortografía Valenciana Clásica	José Nebot Pérez	es	
-34344	The Boy Spy	Joseph Orton Kerbey		bhz
-28652	Bobby of Cloverfield Farm	Helen Fuller Orton		+c
-19853	Bob Hunt in Canada	George W. Orton		+!ac
-28364	Bases para a unificação da ortografia que deve ser adoptada nas escolas e publicações oficiais		pt	
-28586	Prince and Rover of Cloverfield Farm	Helen Fuller Orton		+c
-30252	The Four-Faced Visitors of Ezekiel	Arthur W. Orton		rx
-19663	Reprezentação à Academia Real das Ciências sobre a refórma da ortografia		pt	
-62017	A Religious Tract, Recommending a Christian's Duty, Most Respectfully, to the Parishioners of Orton on the…	Joseph Phillimore		r
-3625	Honoré de Balzac	Albert Keim and Louis Lumet		b
-44340	Gérôme	Albert Keim		bj
-48834	The great diamond hoax: and other stirring incidents in the life of Asbury Harpending	Asbury Harpending		abh
-50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy
-62779	The moon hoax: or, A discovery that the moon has a vast population of human beings	Richard Adams Locke		x
-60119	Isis very much unveiled, being the story of the great Mahatma hoax	Fydell Edmund Garrett		hqr
-52612	Travels and adventures in South and Central America. First series	Ramón Páez		at
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh
-56309	Madame Sans-Gêne, Tome 2	Edmond Lepelletier and others	fr	hu
-42472	Madame Sans-Gêne, Tome 1	Edmond Lepelletier and others	fr	h
-36972	L'Abbé de l'Épée: sa vie, son apostolat, ses travaux, sa lutte et ses succès	Ferdinand Berthier	fr	bh
-29737	The Leper in England: with some account of English lazar-houses	Robert Charles Hope		h
-17360	Emile Zola, Sa Vie—Son Oeuvre	Edmond Lepelletier	fr	b
-43980	Madame Sans-Gêne, Tome 3	Edmond Lepelletier and others	fr	h
-69443	The kiss to the leper	François Mauriac		!
-38512	Lola Montez: An adventuress of the 'forties	Edmund B. D'Auvergne		!bh
-74453	Veillées d'Auvergne	Jean Ajalbert	fr	
-64153	Les cinquante et ung arretz d'amours	d'Auvergne Martial	fr	lu
-26435	L'amant rendu cordelier a l'observance d'amour	d'Auvergne Martial	fr	o
-70497	The Oxford Methodists: Memoirs of the Rev. Messrs. Clayton, Ingham, Gambold, Hervey, and Broughton, with…	L. Tyerman		bh
-70153	Historia del levantamiento, guerra y revolución de España (5 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz
-69159	Historia del levantamiento, guerra y revolución de España (2 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz
-48316	De ridders van den halven toren	A. C. C. de Vletter	nl	+
-68978	Historia del levantamiento, guerra y revolución de España (1 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz
-69660	Historia del levantamiento, guerra y revolución de España (4 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz
-69411	Historia del levantamiento, guerra y revolución de España (3 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	h
-49394	Ricordi intorno alle Cinque Giornate di Milano (18-22 marzo 1848)	Luigi Torelli	it	hz
-63030	Tauromaquia completa, ó sea, El arte de torear en plaza	Francisco Montes	es	hq
-77942	Hans de Klokkeluider: of de Duivel in den toren	Johan Fabricius	nl	!
-46580	Geschichte des Prinzen Biribinker	Christoph Martin Wieland	de	fuv
-20128	Tolstoi's leven	Pavel Ivanovich Biriukov	nl	b
-16492	Biribi: Discipline militaire	Georges Darien	fr	+
-15310	Dictionnaire François—Onontagué	John Gilmary Shea	fr	h
-20993	Sir Ludar	Talbot Baines Reed		+ah
-62559	Diario del piloto de la Real Armada, D. Basilio Villarino, del reconocimiento, que hizo del Río Negro, en la…	Basilio Villarino	es	abht
-39859	Teerelän perhe	Santeri Alkio	fi	
-58044	Napaseudun yössä: Romaani Huippuvuorilta	Øvre Richter Frich	fi	a
-75406	Silmä yössä: Romaani	Maila Talvio	fi	
-71241	Laivoja yössä	Beatrice Harraden	fi	
-33632	Evangelines Genvordigheder: Til Kvinder med rødt Haar	Elinor Glyn	da	+u
+8395	The Gods of Pegana	Lord Dunsany		+!fovx	
+61077	The King of Elfland's Daughter	Lord Dunsany		!x	
+7477	The Book of Wonder	Lord Dunsany		!fvxy	
+8183	Time and the Gods	Lord Dunsany		!fvy	3
+7838	Fifty-One Tales	Lord Dunsany		+!fvxy	
+10806	The Sword of Welleran and Other Stories	Lord Dunsany		!xy	
+41311	Five Plays	Lord Dunsany		+!dfvx	
+8129	A Dreamer's Tales	Lord Dunsany		!xy	
+40605	The Motor Boat Club at Nantucket; or, The Mystery of the Dunstan Heir	H. Irving Hancock		+ace	
+13821	Tales of Wonder	Lord Dunsany		!xy	
+4282	Don Rodriguez; Chronicles of Shadow Valley	Lord Dunsany		!ax	
+13978	The horse shoe: the true legend of St. Dunstan and the devil, showing how the horse-shoe came to be a charm…	Edward G. Flight		fouv	
+5713	Tales of War	Lord Dunsany		+!hyz	
+19393	Plays of Near & Far	Lord Dunsany		+!dfvx	
+13664	Selections from the Writings of Lord Dunsany	Lord Dunsany		+!dfvx	
+1311	If: A Play in Four Acts	Lord Dunsany		+!d	
+27193	Through St. Dunstan's to Light	James H. Rawlinson		bhz	
+11283	Plays of Gods and Men	Lord Dunsany		+!dfv	
+11440	Tales of Three Hemispheres	Lord Dunsany		!xy	
+13820	Unhappy Far-Off Things	Lord Dunsany		!ho	
+66950	The Goblin Groom: a Tale of Dunse	R. O. Fenwick		fov	
+20732	The Carmina of Caius Valerius Catullus	Gaius Valerius Catullus		o	
+18867	The Poems and Fragments of Catullus	Gaius Valerius Catullus		o	
+23294	Catulli Carmina	Gaius Valerius Catullus and Robinson Ellis	la	o	
+19051	Modern Religious Cults and Movements	Gaius Glenn Atkins		hr	
+74834	The pioneers of Unadilla village, 1784-1840: and, Reminiscences of village life and of Panama and California…	Francis W. Halsey and Gaius Leonard Halsey		h	
+40796	Foods and Household Management: A Textbook of the Household Arts	Helen Kinne and Anna M. Cooley		k	3
+50056	The Dance: Its Place in Art and Life	Troy Kinney and Margaret West Kinney		j	24
+47585	Clothing and Health: An Elementary Textbook of Home Making	Helen Kinne and Anna M. Cooley		+	4
+63625	Broken Butterflies	Henry W. Kinney			
+24906	History of the Eighty-sixth Regiment, Illinois Volunteer Infantry, during its term of service	J. R. Kinnear		hz	
+19209	The Andes and the Amazon; Or, Across the Continent of South America	James Orton		nst	17
+53562	Underground Treasures: How and Where to Find Them	James Orton		s	
+15047	Bases da ortografia portuguesa	A. R. Gonçalves Viana and G. de Vasconcellos Abreu	pt		
+56153	Evening Tales	Jean-Baptiste Frédéric Ortoli		+cfvy	
+35138	Literature for Children	Orton Lowe		c	
+16486	Celebrated Claimants from Perkin Warbeck to Arthur Orton			h	
+73912	Observations sur l'orthographe ou ortografie française, suivies d'une histoire de la réforme orthographique…	Ambroise Firmin-Didot	fr	h	
+61594	Tratado de Ortografía Valenciana Clásica	José Nebot Pérez	es		
+34344	The Boy Spy	Joseph Orton Kerbey		bhz	4
+28652	Bobby of Cloverfield Farm	Helen Fuller Orton		+c	
+19853	Bob Hunt in Canada	George W. Orton		+!ac	
+28364	Bases para a unificação da ortografia que deve ser adoptada nas escolas e publicações oficiais		pt		
+28586	Prince and Rover of Cloverfield Farm	Helen Fuller Orton		+c	
+30252	The Four-Faced Visitors of Ezekiel	Arthur W. Orton		rx	
+19663	Reprezentação à Academia Real das Ciências sobre a refórma da ortografia		pt		
+62017	A Religious Tract, Recommending a Christian's Duty, Most Respectfully, to the Parishioners of Orton on the…	Joseph Phillimore		r	
+3625	Honoré de Balzac	Albert Keim and Louis Lumet		b	
+44340	Gérôme	Albert Keim		bj	
+48834	The great diamond hoax: and other stirring incidents in the life of Asbury Harpending	Asbury Harpending		abh	
+50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy	
+62779	The moon hoax: or, A discovery that the moon has a vast population of human beings	Richard Adams Locke		x	
+60119	Isis very much unveiled, being the story of the great Mahatma hoax	Fydell Edmund Garrett		hqr	
+52612	Travels and adventures in South and Central America. First series	Ramón Páez		at	9
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+56309	Madame Sans-Gêne, Tome 2	Edmond Lepelletier and others	fr	hu	
+42472	Madame Sans-Gêne, Tome 1	Edmond Lepelletier and others	fr	h	
+36972	L'Abbé de l'Épée: sa vie, son apostolat, ses travaux, sa lutte et ses succès	Ferdinand Berthier	fr	bh	
+29737	The Leper in England: with some account of English lazar-houses	Robert Charles Hope		h	
+17360	Emile Zola, Sa Vie—Son Oeuvre	Edmond Lepelletier	fr	b	
+43980	Madame Sans-Gêne, Tome 3	Edmond Lepelletier and others	fr	h	
+69443	The kiss to the leper	François Mauriac		!	
+38512	Lola Montez: An adventuress of the 'forties	Edmund B. D'Auvergne		!bh	
+74453	Veillées d'Auvergne	Jean Ajalbert	fr		
+64153	Les cinquante et ung arretz d'amours	d'Auvergne Martial	fr	lu	
+26435	L'amant rendu cordelier a l'observance d'amour	d'Auvergne Martial	fr	o	
+70497	The Oxford Methodists: Memoirs of the Rev. Messrs. Clayton, Ingham, Gambold, Hervey, and Broughton, with…	L. Tyerman		bh	
+70153	Historia del levantamiento, guerra y revolución de España (5 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz	
+69159	Historia del levantamiento, guerra y revolución de España (2 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz	
+48316	De ridders van den halven toren	A. C. C. de Vletter	nl	+	3
+68978	Historia del levantamiento, guerra y revolución de España (1 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz	
+69660	Historia del levantamiento, guerra y revolución de España (4 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz	
+69411	Historia del levantamiento, guerra y revolución de España (3 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	h	
+49394	Ricordi intorno alle Cinque Giornate di Milano (18-22 marzo 1848)	Luigi Torelli	it	hz	
+63030	Tauromaquia completa, ó sea, El arte de torear en plaza	Francisco Montes	es	hq	
+77942	Hans de Klokkeluider: of de Duivel in den toren	Johan Fabricius	nl	!	5
+46580	Geschichte des Prinzen Biribinker	Christoph Martin Wieland	de	fuv	
+20128	Tolstoi's leven	Pavel Ivanovich Biriukov	nl	b	3
+16492	Biribi: Discipline militaire	Georges Darien	fr	+	
+15310	Dictionnaire François—Onontagué	John Gilmary Shea	fr	h	
+20993	Sir Ludar	Talbot Baines Reed		+ah	
+62559	Diario del piloto de la Real Armada, D. Basilio Villarino, del reconocimiento, que hizo del Río Negro, en la…	Basilio Villarino	es	abht	
+39859	Teerelän perhe	Santeri Alkio	fi		
+58044	Napaseudun yössä: Romaani Huippuvuorilta	Øvre Richter Frich	fi	a	
+75406	Silmä yössä: Romaani	Maila Talvio	fi		
+71241	Laivoja yössä	Beatrice Harraden	fi		
+33632	Evangelines Genvordigheder: Til Kvinder med rødt Haar	Elinor Glyn	da	+u	

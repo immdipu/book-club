@@ -1,44 +1,44 @@
-53629	The Life and Letters of Ogier Ghiselin de Busbecq, Vol. 1 (of 2)	Ogier Ghislain de Busbecq		bh
-53681	The Life and Letters of Ogier Ghiselin de Busbecq, Volumes 1 and 2	Ogier Ghislain de Busbecq		bh
-53630	The Life and Letters of Ogier Ghiselin de Busbecq, Vol. 2 (of 2)	Ogier Ghislain de Busbecq		bh
-65414	Travels into Turkey	Ogier Ghislain de Busbecq		ht
-61485	J. Ogier de Gombauld, 1570-1666	René Pocard du Cosquer de Kerviler	fr	bo
-54028	Three Heroines of New England Romance	Harriet Elizabeth Prescott Spofford and others		hl
-22608	A Book for All Readers	Ainsworth Rand Spofford		
-48167	The Children of the Valley	Harriet Elizabeth Prescott Spofford		+c
-52035	Karhu-Antin Anni ja Spof'in pistooli: Kertomus Suomen sodan ajoilta 1808-09	J. O. Åberg	fi	h
-61340	The Art of Story-Telling	Marie L. Shedlock		
-51639	Implement sheds	K. J. T. Ekblaw		s
-45844	Our Little Persian Cousin	E. Cutler Shedd		+c
-17074	The Pianoforte Sonata	J. S. Shedlock		hj
-5957	The Art of the Story-Teller	Marie L. Shedlock		
-47340	Earthquakes	Kaye M. Shedlock and L. C. Pakiser		s
-13204	Sermons to the Natural Man	William G. T. Shedd		r
-71029	Jasper's old shed, and how the light shone in	A. M. Coker		+
-63934	Patch	William Shedenhelm		+xy
-17088	The Iron Furrow	George C. Shedd		+
-30037	In the Shadow of the Hills	George C. Shedd		+
-25926	The 1926 Tatler			bh
-62678	Some Common Birds Useful to the Farmer (1926 edition)	F. E. L. Beal		ns
-31309	Der Trotzkopf: Eine Pensionsgeschichte für erwachsene Mädchen	Emmy von Rhoden	de	+c
-38553	Emmy Lou's Road to Grace: Being a Little Pilgrim's Progress	George Madden Martin		+c
-40218	Die letzte Freude	Emmy Ball-Hennings	de	+o
-24347	Emmy Lou: Her Book and Heart	George Madden Martin		+c
-72117	Het hol van Kaan	Emmy J. Belinfante	nl	+a
-29757	The Story of a Tinder-box	Charles Meymott Tidy		chs
-46657	Die Mumie von Rotterdam. Erster Theil	Georg Döring	de	
-46778	Die Mumie von Rotterdam. Zweiter Theil	Georg Döring	de	al
-68174	The Princess Athura: A romance of Iran	Samuel W. Odell		+hl
-59519	Hunting the Hun	James Belton and E. G. Odell		bhz
-34234	A Lonely Flute	Odell Shepard		+!o
-46929	Totuus	Émile Zola	fi	e
-72472	Ara vus prec	T. S. Eliot		!o
-49534	Pähkinänrusentaja ja hiirikuningas	E. T. A. Hoffmann	fi	!acfx
-37689	Kolmetoista vuotta Pähkinälinnassa		fi	b
-61746	Pahkakuppi ynnä muita kertomuksia	Kalle Kajander	fi	y
-71517	Refraction and muscular imbalance, as simplified through the use of the ski-optometer	Daniel Woolf		
-16779	A Ryght Profytable Treatyse Compendiously Drawen Out Of Many and Dyvers Wrytynges Of Holy Men	Thomas Betson		r
-15783	Utan anförare: Fem svenskors fjellvandring i Norge	Eva Wigström	sv	t
-56969	Nincsen ördög; A Magláy család; A ki holta után áll boszut	Mór Jókai	hu	
-56662	Hangok a vihar után	Mór Jókai	hu	ah
-66214	De kár megvénülni! Regény egy vén öcsém-uram élményei után	Mór Jókai	hu	u
+53629	The Life and Letters of Ogier Ghiselin de Busbecq, Vol. 1 (of 2)	Ogier Ghislain de Busbecq		bh	
+53681	The Life and Letters of Ogier Ghiselin de Busbecq, Volumes 1 and 2	Ogier Ghislain de Busbecq		bh	
+53630	The Life and Letters of Ogier Ghiselin de Busbecq, Vol. 2 (of 2)	Ogier Ghislain de Busbecq		bh	
+65414	Travels into Turkey	Ogier Ghislain de Busbecq		ht	
+61485	J. Ogier de Gombauld, 1570-1666	René Pocard du Cosquer de Kerviler	fr	bo	
+54028	Three Heroines of New England Romance	Harriet Elizabeth Prescott Spofford and others		hl	12
+22608	A Book for All Readers	Ainsworth Rand Spofford			25
+48167	The Children of the Valley	Harriet Elizabeth Prescott Spofford		+c	
+52035	Karhu-Antin Anni ja Spof'in pistooli: Kertomus Suomen sodan ajoilta 1808-09	J. O. Åberg	fi	h	
+61340	The Art of Story-Telling	Marie L. Shedlock			
+51639	Implement sheds	K. J. T. Ekblaw		s	
+45844	Our Little Persian Cousin	E. Cutler Shedd		+c	
+17074	The Pianoforte Sonata	J. S. Shedlock		hj	
+5957	The Art of the Story-Teller	Marie L. Shedlock			
+47340	Earthquakes	Kaye M. Shedlock and L. C. Pakiser		s	
+13204	Sermons to the Natural Man	William G. T. Shedd		r	
+71029	Jasper's old shed, and how the light shone in	A. M. Coker		+	
+63934	Patch	William Shedenhelm		+xy	
+17088	The Iron Furrow	George C. Shedd		+	
+30037	In the Shadow of the Hills	George C. Shedd		+	
+25926	The 1926 Tatler			bh	2
+62678	Some Common Birds Useful to the Farmer (1926 edition)	F. E. L. Beal		ns	
+31309	Der Trotzkopf: Eine Pensionsgeschichte für erwachsene Mädchen	Emmy von Rhoden	de	+c	2
+38553	Emmy Lou's Road to Grace: Being a Little Pilgrim's Progress	George Madden Martin		+c	
+40218	Die letzte Freude	Emmy Ball-Hennings	de	+o	
+24347	Emmy Lou: Her Book and Heart	George Madden Martin		+c	4
+72117	Het hol van Kaan	Emmy J. Belinfante	nl	+a	
+29757	The Story of a Tinder-box	Charles Meymott Tidy		chs	3
+46657	Die Mumie von Rotterdam. Erster Theil	Georg Döring	de		
+46778	Die Mumie von Rotterdam. Zweiter Theil	Georg Döring	de	al	
+68174	The Princess Athura: A romance of Iran	Samuel W. Odell		+hl	
+59519	Hunting the Hun	James Belton and E. G. Odell		bhz	
+34234	A Lonely Flute	Odell Shepard		+!o	
+46929	Totuus	Émile Zola	fi	e	
+72472	Ara vus prec	T. S. Eliot		!o	
+49534	Pähkinänrusentaja ja hiirikuningas	E. T. A. Hoffmann	fi	!acfx	
+37689	Kolmetoista vuotta Pähkinälinnassa		fi	b	
+61746	Pahkakuppi ynnä muita kertomuksia	Kalle Kajander	fi	y	
+71517	Refraction and muscular imbalance, as simplified through the use of the ski-optometer	Daniel Woolf			3
+16779	A Ryght Profytable Treatyse Compendiously Drawen Out Of Many and Dyvers Wrytynges Of Holy Men	Thomas Betson		r	
+15783	Utan anförare: Fem svenskors fjellvandring i Norge	Eva Wigström	sv	t	
+56969	Nincsen ördög; A Magláy család; A ki holta után áll boszut	Mór Jókai	hu		
+56662	Hangok a vihar után	Mór Jókai	hu	ah	
+66214	De kár megvénülni! Regény egy vén öcsém-uram élményei után	Mór Jókai	hu	u	

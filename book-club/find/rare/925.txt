@@ -1,71 +1,71 @@
-25778	Polly's Business Venture	Lillian Elizabeth Roy		l
-26698	Privy Seal: His Last Venture	Ford Madox Ford		+h
-47176	Drawn at a Venture: A Collection of Drawings	Fougasse		!ju
-45960	A Naval Venture: The War Story of an Armoured Cruiser	T. T. Jeans		ah
-10075	A Narrative of the Life and Adventures of Venture, a Native of Africa, but Resident above Sixty Years in the…	Venture Smith		bh
-53235	The Practical Magician and Ventriloquist's Guide			
-41919	Camp Venture: A Story of the Virginia Mountains	George Cary Eggleston		a
-18164	Potash & Perlmutter: Their Copartnership Ventures and Adventures	Montague Glass		+u
-43765	The Twin Ventriloquists; or, Nimble Ike and Jack the Juggler	Old Sleuth		+au
-6470	Le Ventre de Paris	Émile Zola	fr	
-76365	Ant ventures	Blanche Elizabeth Wade		+ac
-40375	The London Venture	Michael Arlen		l
-52904	Ventures Into Verse	H. L. Mencken		+o
-68663	L'anfiteatro Flavio nei suoi venti secoli di storia	Mariano Colagrossi	it	hj
-28403	Racconti umoristici: In cerca di morte; Re per ventiquattrore	Iginio Ugo Tarchetti	it	uy
-6365	Richard Dare's Venture; Or, Striking Out for Himself	Edward Stratemeyer		+ac
-12131	A Golden Venture	W. W. Jacobs		+uy
-67846	Venti anni dopo	Alexandre Dumas and Auguste Maquet	it	ah
-22632	Á ventura	Teixeira de Pascoais	pt	o
-73708	Margie's venture: or, When the ship comes home	Mary E. Ropes		l
-67618	Nick Carter Stories No. 146, June 26, 1915: Paying the Price; or, Nick Carter's Perilous Venture	Nicholas Carter and C. C. Waddell		+e
-43171	Antonio Canova (1757-1822), e l'arte de' suoi tempi	Adolfo Venturi	it	bhj
-68799	A successful venture	Ellen Douglas Deland		+
-71836	La ventego de Shakespeare	William Shakespeare	eo	d
-17986	Dialogo sopra la generatione de venti, baleni, tuoni, fulgori, fiumi, laghi, valli et montagne	Camillo Agrippa	it	hqs
-11216	The Happy Venture	Edith Ballinger Price		+!c
-66533	Benton's Venture	Ralph Henry Barbour		+c
-67555	Adhesiones á la Venta de los Ferro-carriles de la Provincia	Manuel B. Gonnet	es	hi
-61549	Knock at a Venture	Eden Phillpotts		!l
-36936	Lectures on Ventilation	Lewis W. Leeds		s
-67179	Nimble Ike, the Trick Ventriloquist: A Rousing Tale of Fun and Frolic	Old Sleuth		+a
-67130	A Woman Ventures: A Novel	David Graham Phillips		+
-37149	Fritz to the Front, or, the Ventriloquist Scamp-Hunter	Edward L. Wheeler		+ae
-57980	The Magic and Science of Jewels and Stones	Isidore Kozminsky		hqrs
-57940	La donna fiorentina del buon tempo antico	Isidoro Del Lungo	it	h
-51511	An encyclopedist of the dark ages: Isidore of Seville	Ernest Brehaut		bh
-54246	The Clergy and the Pulpit in Their Relations to the People.	Isidore Mullois		r
-13744	Isidora	George Sand	fr	
-57319	San Isidro	Schuyler Crowninshield		+
-50288	Rauhaton yö: Huvinäytelmä yhdessä näytöksessä	Isidor Lundström	fi	dlu
-5423	L'homme Qui Rit	Victor Hugo	fr	+
-18090	Jean qui grogne et Jean qui rit	Sophie Ségur	fr	+c
-71496	Native life in East Africa: the results of an ethnological research expedition	Karl Weule		
-55892	Die Anfänge der Naturbeherrschung. 1. Frühformen der Mechanik	Karl Weule	de	h
-72124	Negerleben in Ostafrika: Ergebnisse einer Ethnologischen Forschungsreise	Karl Weule	de	t
-36297	Visual Illusions: Their Causes, Characteristics and Applications	Matthew Luckiesh		!jp
-43515	Visual Signaling	United States. Army. Signal Corps		hz
-67265	Researches on the Visual Organs of the Trilobites	Gustaf Lindström		s
-44241	Jerusalem Explored, Volume 2—Plates	Ermete Pierotti		+hj
-41569	Jerusalem Explored, Volume 1—Text	Ermete Pierotti		h
-72999	The suspicions of Ermengarde	Maxwell Gray		
-26791	Ermeline: a ballad			+afov
-77488	Ermesinde: Historische Erzählung aus dem 12. und 13. Jahrhundert		de	
-61291	A Narrative of the Captivity and Adventures of John Tanner (U.S. Interpreter at the Saut de Ste. Marie)	John Tanner		bh
-46279	Los Merodeadores de Fronteras	Gustave Aimard	es	a
-75971	Die Heiligen der Merowinger	Carl Albrecht Bernoulli	de	h
-42896	Angèle Méraud	Charles Mérouvel	fr	+
-70064	Estudios americanos (primera serie)	Martín García Mérou	es	ht
-78135	Histoire poétique des Mérovingiens	Godefroid Kurth	fr	
-35566	History of the Postage Stamps of the United States of America	John K. Tiffany		h
-66022	The Astral World—Higher Occult Powers	Joel Tiffany		qr
-6564	The Love-Tiff	Molière		+dlu
-27293	A sketch of the life and services of Gen. Otho Holland Williams: read before the Maryland Historical Society…	Osmond Tiffany		bhz
-38734	Mémoires du Baron de Bonnefoux, Capitaine de vaisseau, 1782-1855	Pierre-Marie-Joseph Bonnefoux	fr	bhz
-26943	Le Vaisseau fantôme (Der Fliegende Holländer)	Richard Wagner	fr	+dfjv
-6817	Chaitanya and the Vaishnava Poets of Bengal	John Beames		hor
-65054	Muistelmia hyönteismaailmasta: Kuvauksia hyönteisten tavoista ja vaistosta	Jean-Henri Fabre	fi	ns
-42456	El Jayón: Drama en tres actos	Concha Espina	es	d
-51336	What is POSAT?	Phyllis Sterling Smith		x
-52577	Verkaro de V. N. Devjatnin, Libro Unua	V. N. Devjatnin	eo	b
-75080	Kulku-ukon kertomuksia kansan elämästä	Juho Heikki Reijonen	fi	u
+25778	Polly's Business Venture	Lillian Elizabeth Roy		l	
+26698	Privy Seal: His Last Venture	Ford Madox Ford		+h	
+47176	Drawn at a Venture: A Collection of Drawings	Fougasse		!ju	20
+45960	A Naval Venture: The War Story of an Armoured Cruiser	T. T. Jeans		ah	
+10075	A Narrative of the Life and Adventures of Venture, a Native of Africa, but Resident above Sixty Years in the…	Venture Smith		bh	
+53235	The Practical Magician and Ventriloquist's Guide				
+41919	Camp Venture: A Story of the Virginia Mountains	George Cary Eggleston		a	
+18164	Potash & Perlmutter: Their Copartnership Ventures and Adventures	Montague Glass		+u	
+43765	The Twin Ventriloquists; or, Nimble Ike and Jack the Juggler	Old Sleuth		+au	
+6470	Le Ventre de Paris	Émile Zola	fr		
+76365	Ant ventures	Blanche Elizabeth Wade		+ac	5
+40375	The London Venture	Michael Arlen		l	
+52904	Ventures Into Verse	H. L. Mencken		+o	
+68663	L'anfiteatro Flavio nei suoi venti secoli di storia	Mariano Colagrossi	it	hj	8
+28403	Racconti umoristici: In cerca di morte; Re per ventiquattrore	Iginio Ugo Tarchetti	it	uy	
+6365	Richard Dare's Venture; Or, Striking Out for Himself	Edward Stratemeyer		+ac	
+12131	A Golden Venture	W. W. Jacobs		+uy	
+67846	Venti anni dopo	Alexandre Dumas and Auguste Maquet	it	ah	
+22632	Á ventura	Teixeira de Pascoais	pt	o	
+73708	Margie's venture: or, When the ship comes home	Mary E. Ropes		l	
+67618	Nick Carter Stories No. 146, June 26, 1915: Paying the Price; or, Nick Carter's Perilous Venture	Nicholas Carter and C. C. Waddell		+e	
+43171	Antonio Canova (1757-1822), e l'arte de' suoi tempi	Adolfo Venturi	it	bhj	
+68799	A successful venture	Ellen Douglas Deland		+	
+71836	La ventego de Shakespeare	William Shakespeare	eo	d	
+17986	Dialogo sopra la generatione de venti, baleni, tuoni, fulgori, fiumi, laghi, valli et montagne	Camillo Agrippa	it	hqs	
+11216	The Happy Venture	Edith Ballinger Price		+!c	
+66533	Benton's Venture	Ralph Henry Barbour		+c	
+67555	Adhesiones á la Venta de los Ferro-carriles de la Provincia	Manuel B. Gonnet	es	hi	
+61549	Knock at a Venture	Eden Phillpotts		!l	
+36936	Lectures on Ventilation	Lewis W. Leeds		s	
+67179	Nimble Ike, the Trick Ventriloquist: A Rousing Tale of Fun and Frolic	Old Sleuth		+a	
+67130	A Woman Ventures: A Novel	David Graham Phillips		+	
+37149	Fritz to the Front, or, the Ventriloquist Scamp-Hunter	Edward L. Wheeler		+ae	
+57980	The Magic and Science of Jewels and Stones	Isidore Kozminsky		hqrs	3
+57940	La donna fiorentina del buon tempo antico	Isidoro Del Lungo	it	h	
+51511	An encyclopedist of the dark ages: Isidore of Seville	Ernest Brehaut		bh	
+54246	The Clergy and the Pulpit in Their Relations to the People.	Isidore Mullois		r	
+13744	Isidora	George Sand	fr		
+57319	San Isidro	Schuyler Crowninshield		+	
+50288	Rauhaton yö: Huvinäytelmä yhdessä näytöksessä	Isidor Lundström	fi	dlu	
+5423	L'homme Qui Rit	Victor Hugo	fr	+	
+18090	Jean qui grogne et Jean qui rit	Sophie Ségur	fr	+c	3
+71496	Native life in East Africa: the results of an ethnological research expedition	Karl Weule			27
+55892	Die Anfänge der Naturbeherrschung. 1. Frühformen der Mechanik	Karl Weule	de	h	
+72124	Negerleben in Ostafrika: Ergebnisse einer Ethnologischen Forschungsreise	Karl Weule	de	t	42
+36297	Visual Illusions: Their Causes, Characteristics and Applications	Matthew Luckiesh		!jp	4
+43515	Visual Signaling	United States. Army. Signal Corps		hz	
+67265	Researches on the Visual Organs of the Trilobites	Gustaf Lindström		s	2
+44241	Jerusalem Explored, Volume 2—Plates	Ermete Pierotti		+hj	38
+41569	Jerusalem Explored, Volume 1—Text	Ermete Pierotti		h	
+72999	The suspicions of Ermengarde	Maxwell Gray			
+26791	Ermeline: a ballad			+afov	
+77488	Ermesinde: Historische Erzählung aus dem 12. und 13. Jahrhundert		de		3
+61291	A Narrative of the Captivity and Adventures of John Tanner (U.S. Interpreter at the Saut de Ste. Marie)	John Tanner		bh	
+46279	Los Merodeadores de Fronteras	Gustave Aimard	es	a	
+75971	Die Heiligen der Merowinger	Carl Albrecht Bernoulli	de	h	
+42896	Angèle Méraud	Charles Mérouvel	fr	+	
+70064	Estudios americanos (primera serie)	Martín García Mérou	es	ht	
+78135	Histoire poétique des Mérovingiens	Godefroid Kurth	fr		
+35566	History of the Postage Stamps of the United States of America	John K. Tiffany		h	
+66022	The Astral World—Higher Occult Powers	Joel Tiffany		qr	
+6564	The Love-Tiff	Molière		+dlu	
+27293	A sketch of the life and services of Gen. Otho Holland Williams: read before the Maryland Historical Society…	Osmond Tiffany		bhz	
+38734	Mémoires du Baron de Bonnefoux, Capitaine de vaisseau, 1782-1855	Pierre-Marie-Joseph Bonnefoux	fr	bhz	
+26943	Le Vaisseau fantôme (Der Fliegende Holländer)	Richard Wagner	fr	+dfjv	
+6817	Chaitanya and the Vaishnava Poets of Bengal	John Beames		hor	
+65054	Muistelmia hyönteismaailmasta: Kuvauksia hyönteisten tavoista ja vaistosta	Jean-Henri Fabre	fi	ns	
+42456	El Jayón: Drama en tres actos	Concha Espina	es	d	
+51336	What is POSAT?	Phyllis Sterling Smith		x	
+52577	Verkaro de V. N. Devjatnin, Libro Unua	V. N. Devjatnin	eo	b	
+75080	Kulku-ukon kertomuksia kansan elämästä	Juho Heikki Reijonen	fi	u	

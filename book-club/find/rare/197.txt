@@ -5,118 +5,118 @@ lets-read/f285c9ad-b614-4667-831d-9ebc1a7de8df	The Brave Little Bird	Let’s Rea
 lets-read/7fe3dc5d-b832-4925-b8e3-10cd04cae544	The Bravest One	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/7fe3dc5d-b832-4925-b8e3-10cd04cae544/သတ္တိအရှိဆုံးသူ_eng_PORTRAIT_V12024.04.03T144259+0000.pdf	https://letsread-images.hamropatro.com/G7n0w2k67PVp-YfBBPB38dO8iEs=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2a3c7702-81dc-4265-b5aa-60af35831f0e.jpg
 lets-read/b14e6674-3bfb-4096-981c-94d2d0a5dd71	Brave Rima	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/b14e6674-3bfb-4096-981c-94d2d0a5dd71/Brave-Rima_eng_PORTRAIT_V12024.04.03T150059+0000.pdf	https://letsread-images.hamropatro.com/QhSr3td4mI9jIlaQe-Y284BGz3M=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/aadfbb6c-5aa9-4191-83c0-80bf4945f4c2.jpg
 lets-read/ae618144-fec8-4933-bf8d-ca6c26924c0c	Tori the Brave	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/ae618144-fec8-4933-bf8d-ca6c26924c0c/រឿង-តូរីដ៏ក្លាហាន_eng_PORTRAIT_V12024.04.03T192421+0000.pdf	https://letsread-images.hamropatro.com/kcWyc_ZJSzq_IKxJYy9gbmRsoqo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9f0795f1-29a3-45ee-a23a-924e33e47ba2.jpg
-25480	The Book of Brave Old Ballads			+fov
-22571	Frank Merriwell's Bravery	Burt L. Standish		+ae
-21290	Os Bravos do Mindello	Faustino da Fonseca	pt	h
-13942	Brave Men and Women: Their Struggles, Failures, And Triumphs	Osgood E. Fuller		bh
-75487	Deeds of heroism and bravery: The book of heroes and personal daring			hz
-4503	Geschichte vom braven Kasperl und dem schönen Annerl	Clemens Brentano	de	+l
-7318	The Bravest of the Brave — or, with Peterborough in Spain	G. A. Henty		ah
-5747	Do and Dare — a Brave Boy's Fight for Fortune	Horatio Alger		+ach
-9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+c
-19007	Danger signals: Remarkable, exciting and unique examples of the bravery, daring and stoicism in the midst of…	John A. Hill and Jasper Ewing Brady		ay
-53148	Ballads of Bravery			+o
-10363	The Bravo: A Tale	James Fenimore Cooper		h
-11978	Brave Tom; Or, The Battle That Won	Edward Sylvester Ellis		ach
-24581	Colonel John Brown, of Pittsfield, Massachusetts, the Brave Accuser of Benedict Arnold	Archibald Murray Howe		bh
-41036	Brave Deeds of Union Soldiers	Samuel Scoville		hz
-21292	Brave and True	George Manville Fenn		acy
-2706	The Bravo of Venice: A Romance	Heinrich Zschokke		hw
-10024	Beneath the Banner: Being Narratives of Noble Lives and Brave Deeds	F. J. Cross		b
-51738	Julian Mortimer: A Brave Boy's Struggle for Home and Fortune	Harry Castlemon		ac
-76664	Ballads of American bravery			o
-20138	True Words for Brave Men: A Book for Soldiers' and Sailors' Libraries	Charles Kingsley		+hrz
-65654	Brave British soldiers and the Victoria Cross			chz
-18581	Adrift in New York: Tom and Florence Braving the World	Horatio Alger		+
-59904	Tony, the Hero; Or, A Brave Boy's Adventures with a Tramp	Horatio Alger		+ac
-49554	Bravo, Bob! De padvinder uit Canada	Andrew Home	nl	+a
-56175	The Gray Scalp; Or, The Blackfoot Brave	Edward Willett		a
-73507	Stories of Elizabethan heroes: Stirring records of the intrepid bravery and boundless resource of the men of…	Edward Gilliat		ah
-49645	The Mentor: Belgium the Brave, Vol. 8, Num. 3, Serial No. 199, March 15, 1920	Ruth Kedzie Wood		hz
-26875	The Boy Scout Fire Fighters; Or Jack Danby's Bravest Deed	Robert Maitland		+ac
-37907	Brave Old Salt; or, Life on the Quarter Deck: A Story of the Great Rebellion	Oliver Optic		+ah
-59909	Pep: The Story of a Brave Dog	Clarence Hawkes		+ac
-24911	Young Glory and the Spanish cruiser: or, a brave fight against odds	Walter Fenton Mott		+ahz
-16156	Then Marched the Brave	Harriet T. Comstock		+h
-65069	The Brave Walk Alone	John McGreevey		+!x
-66313	Journey for the Brave	Alan Edward Nourse		+!x
-31728	My Brave and Gallant Gentleman: A Romance of British Columbia	Robert Watson		+l
-71477	Brave Bessie Westland: A story of Quaker persecution	Emma Leslie		h
-36388	Airship Andy; Or, The Luck of a Brave Boy	Frank V. Webster		+ac
-58509	Brave Belgians	Camille Buffin		hz
-74440	Two brave boys, and, The wrong twin	Mary E. Ropes		+ac
-65205	The Bravest Girl in School	Ethel Talbot		+c
-60305	The Last Brave Invader	Charles L. Fontenay		+!x
-77374	The brave little maid of Goldau	Mary Elizabeth Jennings		
+25480	The Book of Brave Old Ballads			+fov	3
+22571	Frank Merriwell's Bravery	Burt L. Standish		+ae	
+21290	Os Bravos do Mindello	Faustino da Fonseca	pt	h	
+13942	Brave Men and Women: Their Struggles, Failures, And Triumphs	Osgood E. Fuller		bh	2
+75487	Deeds of heroism and bravery: The book of heroes and personal daring			hz	22
+4503	Geschichte vom braven Kasperl und dem schönen Annerl	Clemens Brentano	de	+l	
+7318	The Bravest of the Brave — or, with Peterborough in Spain	G. A. Henty		ah	
+5747	Do and Dare — a Brave Boy's Fight for Fortune	Horatio Alger		+ach	
+9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+c	
+19007	Danger signals: Remarkable, exciting and unique examples of the bravery, daring and stoicism in the midst of…	John A. Hill and Jasper Ewing Brady		ay	
+53148	Ballads of Bravery			+o	5
+10363	The Bravo: A Tale	James Fenimore Cooper		h	
+11978	Brave Tom; Or, The Battle That Won	Edward Sylvester Ellis		ach	
+24581	Colonel John Brown, of Pittsfield, Massachusetts, the Brave Accuser of Benedict Arnold	Archibald Murray Howe		bh	
+41036	Brave Deeds of Union Soldiers	Samuel Scoville		hz	
+21292	Brave and True	George Manville Fenn		acy	
+2706	The Bravo of Venice: A Romance	Heinrich Zschokke		hw	
+10024	Beneath the Banner: Being Narratives of Noble Lives and Brave Deeds	F. J. Cross		b	
+51738	Julian Mortimer: A Brave Boy's Struggle for Home and Fortune	Harry Castlemon		ac	
+76664	Ballads of American bravery			o	
+20138	True Words for Brave Men: A Book for Soldiers' and Sailors' Libraries	Charles Kingsley		+hrz	
+65654	Brave British soldiers and the Victoria Cross			chz	3
+18581	Adrift in New York: Tom and Florence Braving the World	Horatio Alger		+	
+59904	Tony, the Hero; Or, A Brave Boy's Adventures with a Tramp	Horatio Alger		+ac	
+49554	Bravo, Bob! De padvinder uit Canada	Andrew Home	nl	+a	
+56175	The Gray Scalp; Or, The Blackfoot Brave	Edward Willett		a	
+73507	Stories of Elizabethan heroes: Stirring records of the intrepid bravery and boundless resource of the men of…	Edward Gilliat		ah	
+49645	The Mentor: Belgium the Brave, Vol. 8, Num. 3, Serial No. 199, March 15, 1920	Ruth Kedzie Wood		hz	
+26875	The Boy Scout Fire Fighters; Or Jack Danby's Bravest Deed	Robert Maitland		+ac	
+37907	Brave Old Salt; or, Life on the Quarter Deck: A Story of the Great Rebellion	Oliver Optic		+ah	
+59909	Pep: The Story of a Brave Dog	Clarence Hawkes		+ac	
+24911	Young Glory and the Spanish cruiser: or, a brave fight against odds	Walter Fenton Mott		+ahz	
+16156	Then Marched the Brave	Harriet T. Comstock		+h	
+65069	The Brave Walk Alone	John McGreevey		+!x	
+66313	Journey for the Brave	Alan Edward Nourse		+!x	
+31728	My Brave and Gallant Gentleman: A Romance of British Columbia	Robert Watson		+l	
+71477	Brave Bessie Westland: A story of Quaker persecution	Emma Leslie		h	
+36388	Airship Andy; Or, The Luck of a Brave Boy	Frank V. Webster		+ac	
+58509	Brave Belgians	Camille Buffin		hz	
+74440	Two brave boys, and, The wrong twin	Mary E. Ropes		+ac	
+65205	The Bravest Girl in School	Ethel Talbot		+c	
+60305	The Last Brave Invader	Charles L. Fontenay		+!x	
+77374	The brave little maid of Goldau	Mary Elizabeth Jennings			
 lets-read/162db5c2-141b-4df3-aa2f-79222448709e	The Pitha Book	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/162db5c2-141b-4df3-aa2f-79222448709e/মায়ের-পিঠার-বই_eng_PORTRAIT_V12024.04.03T102521+0000.pdf	https://letsread-images.hamropatro.com/U_2I1xW-OXbbKbA97JyNLChLvCA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/242d93c5-ee2f-4870-9e9c-d601ffd698ee.jpg
-11962	A Mind That Found Itself: An Autobiography	Clifford Whittingham Beers		bp
-46893	How Paris Amuses Itself	F. Berkeley Smith		t
-41120	Bathseba: Davidin puheluja itsensä kanssa	Volter Kilpi	fi	
-61445	A House Divided Against Itself (Complete)	Mrs. Oliphant		
-15440	Kansallista itsetutkistelua: Suomalaisia kulttuuri-ääriviivoja	Volter Kilpi	fi	h
-61444	A House Divided Against Itself; vol. 3 of 3	Mrs. Oliphant		+l
-61442	A House Divided Against Itself; vol. 1 of 3	Mrs. Oliphant		
-60508	Henry Esmondin historia: Hänen itsensä kertomana	William Makepeace Thackeray	fi	h
-61443	A House Divided Against Itself; vol. 2 of 3	Mrs. Oliphant		
-62237	Pulska Musta: Hevosen elämänvaiheet, sen itsensä kertomat	Anna Sewell	fi	
-58177	Itsenäinen Suomi, unelmasta todellisuuteen	Edv. Hjelt	fi	bh
-57534	Kynällä ja kiväärillä: "Sissin" itsenäisyys- ja vapaustaistelumme ajalta	Eino Railo	fi	h
-78404	Australia ja sen itsetietoinen kansa	Lauri Laiho and Arthur Maurice Hyde	fi	
-69871	Bradford's history of the Plymouth settlement, 1608-1650	William Bradford		h
-44232	L'Illustration, No. 1608, 20 décembre 1873		fr	h
-4881	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1608a	John Lothrop Motley		hz
-4882	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1608b	John Lothrop Motley		hz
-45259	The Life & Letters of Peter Ilich Tchaikovsky	Modest Chaikovskii		bj
-35232	A Letter to American Workingmen, from the Socialist Soviet Republic of Russia	Vladimir Il'ich Lenin		hq
-11292	Секунд вечности, источњачки роман	Dragutin J. Ilić	sr	
-67585	The Psychology of the Emotions	Th. Ribot		p
-73932	Bodily changes in pain, hunger, fear, and rage: an account of recent researches into the function of emotional…	Walter B. Cannon		ps
-1233	The Origin and Nature of the Emotions; Miscellaneous Papers	George Washington Crile		p
-28251	A Preliminary Study of the Emotion of Love between the Sexes	Sanford Bell		p
-53971	Anmärkningar och nödvändiga Upplysningar vid Herr C. J. Holms Anteckningar öfver Fälttågen emot Ryssland åren…	Gustav Magnus Adlercreutz	sv	hz
-53972	Anteckningar öfver Fälttågen emot Ryssland åren 1808 och 1809	Carl Johan Holm	sv	hz
-43946	The Sea-beach at Ebb-tide	Augusta Foote Arnold		ns
-1604	The Ebb-Tide: A Trio And Quartette	Robert Louis Stevenson and Lloyd Osbourne		+a
-46294	The Immigrant Tide, Its Ebb and Flow	Edward Alfred Steiner		h
-36715	Yekl: A Tale of the New York Ghetto	Abraham Cahan		
-41762	The Queer, the Quaint and the Quizzical: A Cabinet for the Curious	Frank H. Stauffer		h
-41713	Quips and Quiddities: A Quintessence of Quirks, Quaint, Quizzical, and Quotable			+u
-77028	Uncle Tweazy and his quizzical neighbours, vol. 2 of 3: a comi-satiric novel	Montrose Author of the Observant pedestrian		lu
-77997	Uncle Tweazy and his quizzical neighbours, vol. 1 of 3: a comi-satiric novel	Montrose Author of the Observant pedestrian		l
-43873	Giacomo Puccini	Wakeling W. Dry		bhj
-52445	Mythologia Fennica	Christfrid Ganander	sv	fv
-73105	Ganarás el pan...	Pedro Mata	es	
-46679	Uudempia Uloswalituita Satuja	Christfrid Ganander	fi	fv
-74960	Maan-Miehen Huone- ja Koti-Aptheeki	Christfrid Ganander	fi	
-74961	Runo-Kirja: Jumalan kunniaksi!	Christfrid Ganander	fi	or
-64477	Eläinden Tauti-Kirja	Christfrid Ganander	fi	n
-70111	New-England's rarities discovered: In birds, beasts, fishes, serpents, and plants of that country	John Josselyn		hnst
-66922	An Account of Two Voyages to New-England, Made During the Years 1638, 1663	John Josselyn		ht
-64997	The Joss: A Reversion	Richard Marsh		+elw
-48286	Mogreb-el-Acksa: A Journey in Morocco	R. B. Cunninghame Graham		t
-62542	Infamous Day: Marines at Pearl Harbor, 7 December 1941	Robert Cressman and J. Michael Wenger		hz
-20920	Morale: A Story of the War of 1941-43	Murray Leinster		+!xz
-69689	A Pál-utcai fiúk: Regény kis diákok számára	Ferenc Molnár	hu	c
-74073	Vérben, vasban: Kis képek a nagy háboruból (inter arma)	Zsigmond Móricz	hu	hz
-57233	A kis királyok (1. rész)	Mór Jókai	hu	
-57234	A kis királyok (2. rész)	Mór Jókai	hu	h
-44042	Runous ja runouden muodot: Kirjoitelmia. Runoja.	B. F. Godenhjelm	fi	o
-36477	Les Dieux ont soif	Anatole France	fr	hz
-21221	Conversion des Sauvages qui ont esté baptizés en la Nouvelle France, cette année 1610	Marc Lescarbot	fr	h
-39618	Humus	Raul Brandão	pt	
-45057	Ambrose Gwinett; or, a sea-side story: a melo-drama, in three acts	Douglas William Jerrold		+d
-77959	The gold of Ophir	D. Howard Gwinn		
-67808	Winchester, Painted by Wilfrid Ball	Telford Varley		hjt
-59363	Ecology on Rollins Island	Varley Lang		+x
-74495	La Bella Venere (La Belle Vénus): contes	Théo Varlet	fr	
-50654	In the Wonderful Land of Hez; or, The Mystery of the Fountain of Youth	Cornelius Shea		a
-66600	Short Story-Writing: An Art or a Trade?	N. Bryllion Fagin		!
-68945	Pesti album: Krúdy Gyula feljegyzései és elbeszélései	Gyula Krúdy	hu	y
-69811	Ismerősök (feljegyzések, krónikák)	Ferenc Molnár	hu	
-64824	Feljegyzések	Ignotus	hu	
-76158	Toll: Rövid igaz történetek, megjegyzések, feljegyzések, kuriózumok gyüjteménye	Ferenc Molnár	hu	bu
-9805	The second William Penn: a true account of incidents that happened along the old Sante Fe trail in the sixties	W. H. Ryus		h
-29369	Merkwaardige Kasteelen in Nederland, Deel II (van VI)	J. van Lennep and W. J. Hofdijk	nl	hjz
-58515	De Twee Broeders: Een Kennemer Legende uit de jaren 1420-1436	Cornelis Johannes Kieviet and W. J. Hofdijk	nl	+h
-32305	Σαικσπήρου Δράματα, Ο Βασιλιάς Ληρ	William Shakespeare	el	d
-60674	Den finska Sampo-myten	C. A. Gottlund	sv	fv
+11962	A Mind That Found Itself: An Autobiography	Clifford Whittingham Beers		bp	
+46893	How Paris Amuses Itself	F. Berkeley Smith		t	3
+41120	Bathseba: Davidin puheluja itsensä kanssa	Volter Kilpi	fi		
+61445	A House Divided Against Itself (Complete)	Mrs. Oliphant			
+15440	Kansallista itsetutkistelua: Suomalaisia kulttuuri-ääriviivoja	Volter Kilpi	fi	h	
+61444	A House Divided Against Itself; vol. 3 of 3	Mrs. Oliphant		+l	
+61442	A House Divided Against Itself; vol. 1 of 3	Mrs. Oliphant			
+60508	Henry Esmondin historia: Hänen itsensä kertomana	William Makepeace Thackeray	fi	h	
+61443	A House Divided Against Itself; vol. 2 of 3	Mrs. Oliphant			
+62237	Pulska Musta: Hevosen elämänvaiheet, sen itsensä kertomat	Anna Sewell	fi		
+58177	Itsenäinen Suomi, unelmasta todellisuuteen	Edv. Hjelt	fi	bh	
+57534	Kynällä ja kiväärillä: "Sissin" itsenäisyys- ja vapaustaistelumme ajalta	Eino Railo	fi	h	
+78404	Australia ja sen itsetietoinen kansa	Lauri Laiho and Arthur Maurice Hyde	fi		
+69871	Bradford's history of the Plymouth settlement, 1608-1650	William Bradford		h	
+44232	L'Illustration, No. 1608, 20 décembre 1873		fr	h	
+4881	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1608a	John Lothrop Motley		hz	
+4882	History of the United Netherlands from the Death of William the Silent to the Twelve Year's Truce, 1608b	John Lothrop Motley		hz	
+45259	The Life & Letters of Peter Ilich Tchaikovsky	Modest Chaikovskii		bj	7
+35232	A Letter to American Workingmen, from the Socialist Soviet Republic of Russia	Vladimir Il'ich Lenin		hq	
+11292	Секунд вечности, источњачки роман	Dragutin J. Ilić	sr		
+67585	The Psychology of the Emotions	Th. Ribot		p	
+73932	Bodily changes in pain, hunger, fear, and rage: an account of recent researches into the function of emotional…	Walter B. Cannon		ps	6
+1233	The Origin and Nature of the Emotions; Miscellaneous Papers	George Washington Crile		p	
+28251	A Preliminary Study of the Emotion of Love between the Sexes	Sanford Bell		p	
+53971	Anmärkningar och nödvändiga Upplysningar vid Herr C. J. Holms Anteckningar öfver Fälttågen emot Ryssland åren…	Gustav Magnus Adlercreutz	sv	hz	
+53972	Anteckningar öfver Fälttågen emot Ryssland åren 1808 och 1809	Carl Johan Holm	sv	hz	
+43946	The Sea-beach at Ebb-tide	Augusta Foote Arnold		ns	21
+1604	The Ebb-Tide: A Trio And Quartette	Robert Louis Stevenson and Lloyd Osbourne		+a	
+46294	The Immigrant Tide, Its Ebb and Flow	Edward Alfred Steiner		h	4
+36715	Yekl: A Tale of the New York Ghetto	Abraham Cahan			
+41762	The Queer, the Quaint and the Quizzical: A Cabinet for the Curious	Frank H. Stauffer		h	
+41713	Quips and Quiddities: A Quintessence of Quirks, Quaint, Quizzical, and Quotable			+u	
+77028	Uncle Tweazy and his quizzical neighbours, vol. 2 of 3: a comi-satiric novel	Montrose Author of the Observant pedestrian		lu	
+77997	Uncle Tweazy and his quizzical neighbours, vol. 1 of 3: a comi-satiric novel	Montrose Author of the Observant pedestrian		l	
+43873	Giacomo Puccini	Wakeling W. Dry		bhj	
+52445	Mythologia Fennica	Christfrid Ganander	sv	fv	
+73105	Ganarás el pan...	Pedro Mata	es		
+46679	Uudempia Uloswalituita Satuja	Christfrid Ganander	fi	fv	
+74960	Maan-Miehen Huone- ja Koti-Aptheeki	Christfrid Ganander	fi		
+74961	Runo-Kirja: Jumalan kunniaksi!	Christfrid Ganander	fi	or	
+64477	Eläinden Tauti-Kirja	Christfrid Ganander	fi	n	
+70111	New-England's rarities discovered: In birds, beasts, fishes, serpents, and plants of that country	John Josselyn		hnst	2
+66922	An Account of Two Voyages to New-England, Made During the Years 1638, 1663	John Josselyn		ht	
+64997	The Joss: A Reversion	Richard Marsh		+elw	
+48286	Mogreb-el-Acksa: A Journey in Morocco	R. B. Cunninghame Graham		t	
+62542	Infamous Day: Marines at Pearl Harbor, 7 December 1941	Robert Cressman and J. Michael Wenger		hz	2
+20920	Morale: A Story of the War of 1941-43	Murray Leinster		+!xz	
+69689	A Pál-utcai fiúk: Regény kis diákok számára	Ferenc Molnár	hu	c	4
+74073	Vérben, vasban: Kis képek a nagy háboruból (inter arma)	Zsigmond Móricz	hu	hz	2
+57233	A kis királyok (1. rész)	Mór Jókai	hu		
+57234	A kis királyok (2. rész)	Mór Jókai	hu	h	
+44042	Runous ja runouden muodot: Kirjoitelmia. Runoja.	B. F. Godenhjelm	fi	o	
+36477	Les Dieux ont soif	Anatole France	fr	hz	
+21221	Conversion des Sauvages qui ont esté baptizés en la Nouvelle France, cette année 1610	Marc Lescarbot	fr	h	
+39618	Humus	Raul Brandão	pt		
+45057	Ambrose Gwinett; or, a sea-side story: a melo-drama, in three acts	Douglas William Jerrold		+d	
+77959	The gold of Ophir	D. Howard Gwinn			
+67808	Winchester, Painted by Wilfrid Ball	Telford Varley		hjt	6
+59363	Ecology on Rollins Island	Varley Lang		+x	
+74495	La Bella Venere (La Belle Vénus): contes	Théo Varlet	fr		
+50654	In the Wonderful Land of Hez; or, The Mystery of the Fountain of Youth	Cornelius Shea		a	
+66600	Short Story-Writing: An Art or a Trade?	N. Bryllion Fagin		!	
+68945	Pesti album: Krúdy Gyula feljegyzései és elbeszélései	Gyula Krúdy	hu	y	
+69811	Ismerősök (feljegyzések, krónikák)	Ferenc Molnár	hu		
+64824	Feljegyzések	Ignotus	hu		
+76158	Toll: Rövid igaz történetek, megjegyzések, feljegyzések, kuriózumok gyüjteménye	Ferenc Molnár	hu	bu	
+9805	The second William Penn: a true account of incidents that happened along the old Sante Fe trail in the sixties	W. H. Ryus		h	
+29369	Merkwaardige Kasteelen in Nederland, Deel II (van VI)	J. van Lennep and W. J. Hofdijk	nl	hjz	
+58515	De Twee Broeders: Een Kennemer Legende uit de jaren 1420-1436	Cornelis Johannes Kieviet and W. J. Hofdijk	nl	+h	
+32305	Σαικσπήρου Δράματα, Ο Βασιλιάς Ληρ	William Shakespeare	el	d	
+60674	Den finska Sampo-myten	C. A. Gottlund	sv	fv	

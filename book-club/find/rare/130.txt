@@ -1,86 +1,86 @@
-28326	Aladdin of London; Or, Lodestar	Max Pemberton		
-53161	A View of Sir Isaac Newton's Philosophy	Henry Pemberton		s
-12411	The Long White Cloud: "Ao Tea Roa"	William Pember Reeves		h
-40270	Nooks and Corners of Pembrokeshire	H. Thornhill Timmins		ht
-46023	The Garden of Swords	Max Pemberton		+h
-26514	The Iron Pirate: A Plain Tale of Strange Happenings on the Sea	Max Pemberton		a
-39891	Jewel Mysteries, from a Dealer's Note Book	Max Pemberton		ey
-48087	Nancy Pembroke in Nova Scotia	Margaret T. Van Epps		+ac
-17428	Pembroke: A Novel	Mary Eleanor Wilkins Freeman		+
-55993	The Diamond Ship	Max Pemberton		ae
-14999	A Briefe Introduction to Geography	William Pemble		h
-48049	Ellen Terry and Her Sisters	T. Edgar Pemberton		bdh
-54674	White Motley: A Novel	Max Pemberton		
-42763	Swords Reluctant	Max Pemberton		+
-35336	The Lady Evelyn: A Story of To-day	Max Pemberton		el
-58691	Round about a Pound a Week	Mrs. Pember Reeves		+h
-60645	New Zealand	William Pember Reeves		t
-63870	A Southern Woman's Story	Phoebe Yates Pember		bhz
-28595	The Man Who Drove the Car	Max Pemberton		+eu
-41507	Freezing a Mother-in-Law; or, Suspended Animation: A farce in one act	T. Edgar Pemberton		+du
-29462	The House Under the Sea: A Romance	Max Pemberton		+al
-78976	The show girl	Max Pemberton		
-22995	Miss Pat at School	Pemberton Ginther		+!
-35540	The Great White Army	Max Pemberton		h
-72678	Christine of the hills	Max Pemberton		+
-78828	Queen of the jesters, and her strange adventures in old Paris	Max Pemberton		
-10339	An Antarctic Mystery	Jules Verne		a
-3414	The South Pole; an account of the Norwegian Antarctic expedition in the "Fram," 1910-1912 — Volume 1	Roald Amundsen		aht
-71127	The lands of silence: A history of Arctic and Antarctic exploration	Clements R. Markham		ht
-3415	The South Pole; an account of the Norwegian antarctic expedition in the "Fram," 1910-1912 — Volume 2	Roald Amundsen		aht
-72211	Through the first Antarctic night, 1898-1899: a narrative of the voyage of the "Belgica" among newly…	Frederick Albert Cook		aht
-36922	Antarctic Penguins: A Study of Their Social Habits	G. Murray Levick		ns
-69138	Shackleton in the Antarctic: Being the story of the British Antarctic expedition, 1907-1909	Ernest Henry Shackleton		ah
-45945	Antaño i Ogaño: Novelas i Cuentos de la Vida Hispano-Americana	José Victorino Lastarria	es	y
-69343	Neves de antanho	António Maria José de Melo César e Meneses Sabugosa	pt	h
-43734	Relation d'un voyage du Pole Arctique au Pole Antarctique par le centre du monde		fr	at
-72061	In the great white land: a tale of the Antarctic Ocean	Gordon Stables		a
-66187	Beyond the Great South Wall: The Secret of the Antarctic	Frank Savile		a
-6973	The Boy Aviators' Polar Dash; or, Facing Death in the Antarctic	John Henry Goldfrap		ac
-57857	Antar: A Bedoueen Romance			flv
-51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh
-10368	The Vizier of the Two-Horned Alexander	Frank R. Stockton		x
-44726	An Old New Zealander; or, Te Rauparaha, the Napoleon of the South.	Thomas Lindsay Buick		bh
-41540	Mga Paquigpulong sa Iningles ug Binisaya	Gregorio de Santiago Vela		
-43237	The Spirit Land	Samuel B. Emmons		hqr
-36182	The Whale House of the Chilkat	George Thornton Emmons		fhjv
-47745	A Sub and a Submarine: The Story of H.M. Submarine R19 in the Great War	Percy F. Westerman		!ahz
-40328	Ahasvero nell'Isola del Diavolo: versi	David Levi	it	hoqr
-38637	Il diavolo nell'ampolla	Adolfo Albertazzi	it	y
-62579	Il Diavolo	Arturo Graf	it	fhqrv
-73195	Il palazzo del diavolo, vol. 2/2: Leggenda mantovana	Ulisse Barbieri	it	h
-73194	Il palazzo del diavolo, vol. 1/2: Leggenda mantovana	Ulisse Barbieri	it	h
-17858	Il ritratto del diavolo	Anton Giulio Barrili	it	h
-18153	Oscar; Or, The Boy Who Had His Own Way	Walter Aimwell		c
-72775	Clinton: or, boy-life in the country	Walter Aimwell		c
-67950	Marcus; or, The Boy-Tamer	Walter Aimwell		c
-75385	Jessie: or, trying to be somebody	Walter Aimwell		c
-67723	Whistler; or, The Manly Boy	Walter Aimwell		c
-74467	Jerry; or, the sailor boy ashore: Being the seventh—a fragment—in the series of the "Aimwell Stories"	Walter Aimwell		
-21316	The Adventures of Don Lavington: Nolens Volens	George Manville Fenn		+a
-53272	Säätynsä uhri	Edith Wharton	fi	
-52994	Uhrilauluja	Rabindranath Tagore	fi	o
-48424	Uhri: Perheromaani	Selma Anttila	fi	
-47101	Savu-uhri: Kolminäytöksinen huvinäytelmä	Maria Jotuni	fi	d
-14894	Elämän hawainnoita 06: Rakkauden suurin uhri; Sortunut; Olkkos=Kaisa	Pietari Päivärinta	fi	
-15395	Unelmiensa uhri: Romaani	Marja Salmela	fi	
-52721	Rakkauden uhri	Émile Zola	fi	l
-72755	Ihanteensa uhri: Rakkaustarina	Agnes Osterloh	fi	l
-65299	Kalevan uhri: Näytelmä 4:ssä näytöksessä	Eero Eerola		dfv
-76231	Ikuiset uhritulet	Lauri Luoto	fi	h
-60753	Uhriliekki: Runoja	Aarni Kouta	fi	o
-77536	Uhri: Kolminäytöksinen näytelmä	Kaarle Halme	fi	
-78701	Yhteiskunnan uhri: Eräs elämäntarina	Anna Mathilda Cecilia Johannesdotter Johansson	fi	
-78564	Kodin kukka ja uhrikuusi: Runoelmia	Eino Leino	fi	
-41745	Keksijän voitto: Romaani	Väinö Airola	fi	
-73962	Die Buben der Frau Opterberg: Roman	Rudolf Herzog	de	+a
-38133	Jumalan kiitos, pöytä on katettu: Huvinäytelmä yhdessä näytöksessä	Roderich Benedix	fi	du
-54817	Auskultantin päiväkirja: Pöytälaatikon salaisuuksia	Ilmari Kianto	fi	!b
-33850	The Slizzers	Jerome Bixby		+!xy
-38080	Fædrene æde Druer, Roman	Gustav Wied	da	+
-11396	Fædra: Brudstykker af et Livs Historie	Herman Bang	da	+
-50711	Salliman oikkuja	Santeri Alkio	fi	
-20339	Pahassa pulassa	Robert Kiljander	fi	du
-15090	Isäin pahat teot lasten päällä	Pietari Päivärinta	fi	
-18447	Bland ödebygder och skär: Berättelser från Finland	Ina Lange	sv	+y
-71077	Suomen rahvaan olo Pietarissa: to'ellinen tapaus	Tuomas Friman	fi	h
+28326	Aladdin of London; Or, Lodestar	Max Pemberton			
+53161	A View of Sir Isaac Newton's Philosophy	Henry Pemberton		s	
+12411	The Long White Cloud: "Ao Tea Roa"	William Pember Reeves		h	2
+40270	Nooks and Corners of Pembrokeshire	H. Thornhill Timmins		ht	4
+46023	The Garden of Swords	Max Pemberton		+h	
+26514	The Iron Pirate: A Plain Tale of Strange Happenings on the Sea	Max Pemberton		a	
+39891	Jewel Mysteries, from a Dealer's Note Book	Max Pemberton		ey	
+48087	Nancy Pembroke in Nova Scotia	Margaret T. Van Epps		+ac	
+17428	Pembroke: A Novel	Mary Eleanor Wilkins Freeman		+	
+55993	The Diamond Ship	Max Pemberton		ae	
+14999	A Briefe Introduction to Geography	William Pemble		h	
+48049	Ellen Terry and Her Sisters	T. Edgar Pemberton		bdh	4
+54674	White Motley: A Novel	Max Pemberton			
+42763	Swords Reluctant	Max Pemberton		+	
+35336	The Lady Evelyn: A Story of To-day	Max Pemberton		el	
+58691	Round about a Pound a Week	Mrs. Pember Reeves		+h	
+60645	New Zealand	William Pember Reeves		t	4
+63870	A Southern Woman's Story	Phoebe Yates Pember		bhz	
+28595	The Man Who Drove the Car	Max Pemberton		+eu	
+41507	Freezing a Mother-in-Law; or, Suspended Animation: A farce in one act	T. Edgar Pemberton		+du	
+29462	The House Under the Sea: A Romance	Max Pemberton		+al	
+78976	The show girl	Max Pemberton			
+22995	Miss Pat at School	Pemberton Ginther		+!	
+35540	The Great White Army	Max Pemberton		h	
+72678	Christine of the hills	Max Pemberton		+	
+78828	Queen of the jesters, and her strange adventures in old Paris	Max Pemberton			2
+10339	An Antarctic Mystery	Jules Verne		a	
+3414	The South Pole; an account of the Norwegian Antarctic expedition in the "Fram," 1910-1912 — Volume 1	Roald Amundsen		aht	
+71127	The lands of silence: A history of Arctic and Antarctic exploration	Clements R. Markham		ht	13
+3415	The South Pole; an account of the Norwegian antarctic expedition in the "Fram," 1910-1912 — Volume 2	Roald Amundsen		aht	
+72211	Through the first Antarctic night, 1898-1899: a narrative of the voyage of the "Belgica" among newly…	Frederick Albert Cook		aht	12
+36922	Antarctic Penguins: A Study of Their Social Habits	G. Murray Levick		ns	6
+69138	Shackleton in the Antarctic: Being the story of the British Antarctic expedition, 1907-1909	Ernest Henry Shackleton		ah	7
+45945	Antaño i Ogaño: Novelas i Cuentos de la Vida Hispano-Americana	José Victorino Lastarria	es	y	
+69343	Neves de antanho	António Maria José de Melo César e Meneses Sabugosa	pt	h	
+43734	Relation d'un voyage du Pole Arctique au Pole Antarctique par le centre du monde		fr	at	
+72061	In the great white land: a tale of the Antarctic Ocean	Gordon Stables		a	
+66187	Beyond the Great South Wall: The Secret of the Antarctic	Frank Savile		a	
+6973	The Boy Aviators' Polar Dash; or, Facing Death in the Antarctic	John Henry Goldfrap		ac	
+57857	Antar: A Bedoueen Romance			flv	
+51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh	
+10368	The Vizier of the Two-Horned Alexander	Frank R. Stockton		x	4
+44726	An Old New Zealander; or, Te Rauparaha, the Napoleon of the South.	Thomas Lindsay Buick		bh	
+41540	Mga Paquigpulong sa Iningles ug Binisaya	Gregorio de Santiago Vela			
+43237	The Spirit Land	Samuel B. Emmons		hqr	
+36182	The Whale House of the Chilkat	George Thornton Emmons		fhjv	
+47745	A Sub and a Submarine: The Story of H.M. Submarine R19 in the Great War	Percy F. Westerman		!ahz	
+40328	Ahasvero nell'Isola del Diavolo: versi	David Levi	it	hoqr	
+38637	Il diavolo nell'ampolla	Adolfo Albertazzi	it	y	
+62579	Il Diavolo	Arturo Graf	it	fhqrv	
+73195	Il palazzo del diavolo, vol. 2/2: Leggenda mantovana	Ulisse Barbieri	it	h	
+73194	Il palazzo del diavolo, vol. 1/2: Leggenda mantovana	Ulisse Barbieri	it	h	
+17858	Il ritratto del diavolo	Anton Giulio Barrili	it	h	
+18153	Oscar; Or, The Boy Who Had His Own Way	Walter Aimwell		c	
+72775	Clinton: or, boy-life in the country	Walter Aimwell		c	3
+67950	Marcus; or, The Boy-Tamer	Walter Aimwell		c	3
+75385	Jessie: or, trying to be somebody	Walter Aimwell		c	3
+67723	Whistler; or, The Manly Boy	Walter Aimwell		c	3
+74467	Jerry; or, the sailor boy ashore: Being the seventh—a fragment—in the series of the "Aimwell Stories"	Walter Aimwell			
+21316	The Adventures of Don Lavington: Nolens Volens	George Manville Fenn		+a	
+53272	Säätynsä uhri	Edith Wharton	fi		
+52994	Uhrilauluja	Rabindranath Tagore	fi	o	
+48424	Uhri: Perheromaani	Selma Anttila	fi		
+47101	Savu-uhri: Kolminäytöksinen huvinäytelmä	Maria Jotuni	fi	d	
+14894	Elämän hawainnoita 06: Rakkauden suurin uhri; Sortunut; Olkkos=Kaisa	Pietari Päivärinta	fi		
+15395	Unelmiensa uhri: Romaani	Marja Salmela	fi		
+52721	Rakkauden uhri	Émile Zola	fi	l	
+72755	Ihanteensa uhri: Rakkaustarina	Agnes Osterloh	fi	l	
+65299	Kalevan uhri: Näytelmä 4:ssä näytöksessä	Eero Eerola		dfv	
+76231	Ikuiset uhritulet	Lauri Luoto	fi	h	
+60753	Uhriliekki: Runoja	Aarni Kouta	fi	o	
+77536	Uhri: Kolminäytöksinen näytelmä	Kaarle Halme	fi		
+78701	Yhteiskunnan uhri: Eräs elämäntarina	Anna Mathilda Cecilia Johannesdotter Johansson	fi		
+78564	Kodin kukka ja uhrikuusi: Runoelmia	Eino Leino	fi		
+41745	Keksijän voitto: Romaani	Väinö Airola	fi		
+73962	Die Buben der Frau Opterberg: Roman	Rudolf Herzog	de	+a	
+38133	Jumalan kiitos, pöytä on katettu: Huvinäytelmä yhdessä näytöksessä	Roderich Benedix	fi	du	
+54817	Auskultantin päiväkirja: Pöytälaatikon salaisuuksia	Ilmari Kianto	fi	!b	
+33850	The Slizzers	Jerome Bixby		+!xy	
+38080	Fædrene æde Druer, Roman	Gustav Wied	da	+	
+11396	Fædra: Brudstykker af et Livs Historie	Herman Bang	da	+	
+50711	Salliman oikkuja	Santeri Alkio	fi		
+20339	Pahassa pulassa	Robert Kiljander	fi	du	
+15090	Isäin pahat teot lasten päällä	Pietari Päivärinta	fi		
+18447	Bland ödebygder och skär: Berättelser från Finland	Ina Lange	sv	+y	
+71077	Suomen rahvaan olo Pietarissa: to'ellinen tapaus	Tuomas Friman	fi	h	

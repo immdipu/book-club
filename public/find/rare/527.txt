@@ -2,344 +2,344 @@ lets-read/99e64ec7-16d1-4b8a-86c8-2c3c7018cfcf	Rabbit and Dog	Let’s Read		+A		
 lets-read/9f793272-35c5-4804-80aa-52e6e0d40433	The Wit of Brown Rabbit	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9f793272-35c5-4804-80aa-52e6e0d40433/Mưu-trí-của-Thỏ-Nâu_eng_PORTRAIT_V12024.04.03T153959+0000.pdf	https://letsread-images.hamropatro.com/Vz0P8nDqEqgQHpVCsNqzS6mymfc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fb2412da-87c9-4926-84ff-978397ddd50a.jpg
 lets-read/faf41f15-b7ef-4dbb-805d-8ec0624b71bb	I am a Rabbit	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/faf41f15-b7ef-4dbb-805d-8ec0624b71bb/ယုန်ဆိုတာယုံပါ_eng_PORTRAIT_V12024.04.03T144121+0000.pdf	https://letsread-images.hamropatro.com/eagEmOlSrKoYcYyhR4v1AlLc-Ko=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/bf6c7612-a9dc-4fca-92d0-555936a00d96.jpg
 lets-read/d4ff5216-c992-4e8f-97d2-dd2c6cbb382c	Clever Rabbit	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/d4ff5216-c992-4e8f-97d2-dd2c6cbb382c/Clever-Rabbit_eng_PORTRAIT_V12024.04.03T150431+0000.pdf	https://letsread-images.hamropatro.com/t-RX9vuoSR6V9Bgf9VxbguAyYRA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/33eb8e24-070d-4dc2-acb0-79dbb15d6d6a.jpg
-22282	Uncle Remus and Brer Rabbit	Joel Chandler Harris		+fvy
-45265	The Story of a Fierce Bad Rabbit	Beatrix Potter		c
-8072	National Epics	Kate Milner Rabb		fv
-48828	Cunnie Rabbit, Mr. Spider and the Other Beef: West African Folk Tales	Florence M. Cronise and Henry W. Ward		fv
-21497	Little Jack Rabbit and the Squirrel Brothers	David Cory		+!ac
-5791	Mrs. Peter Rabbit	Thornton W. Burgess		+!ac
-16982	Bunny Rabbit's Diary	Mary Frances Blaisdell		+c
-18648	Bumper the White Rabbit	George Ethelbert Walsh		+ac
-52905	Little Jack Rabbit and Danny Fox	David Cory		+!ac
-24628	The tale of Jimmy Rabbit	Arthur Scott Bailey		+ac
-60098	Mr. Rabbit at Home	Joel Chandler Harris		+cfv
-55097	A Book of Nimble Beasts: Bunny Rabbit, Squirrel, Toad, and "Those Sort of People"	Douglas English		cn
-28204	How Mr. Rabbit Lost his Tail	Albert Bigelow Paine		+cfuv
-61688	Flop Ear, the Funny Rabbit: His Many Adventures	Richard Barnum		+acu
-28846	Little Jack Rabbit's Adventures	David Cory		+!ac
-70574	Little Jack Rabbit's big blue book	David Cory		+!ac
-20756	Rabbi and Priest: A Story	Milton Goldsmith		!h
-71185	The adventures of Uncle Wiggily, the bunny rabbit gentleman with the twinkling pink nose	Howard Roger Garis		+!acy
-17276	The Story of a Candy Rabbit	Laura Lee Hope		+c
-69200	Little Jack Rabbit and Mr. Wicked Wolf	David Cory		+!acu
-18667	Doctor Rabbit and Brushtail the Fox	Thomas C. Hinkle		+cu
-28193	Mr. Rabbit's Wedding	Albert Bigelow Paine		+cu
-12909	Romance of the Rabbit	Francis Jammes		!
-34201	An Amicable Controversy with a Jewish Rabbi, on The Messiah's Coming	John Ranicar Park		r
-57556	Doctor Rabbit and Ki-Yi Coyote	Thomas C. Hinkle		+ac
-36052	Little Jack Rabbit and Uncle John Hare	David Cory		+!acfv
-36053	Little Jack Rabbit and Chippy Chipmunk	David Cory		+!ac
-28874	Comments on the Taxonomy and Geographic Distribution of Some North American Rabbits	E. Raymond Hall and Keith R. Kelson		!ns
-34446	Cottontail Rabbits in Relation to Trees and Farm Crops	David E. Lantz		ns
-57729	Bumper the White Rabbit and His Friends	George Ethelbert Walsh		+ac
-64078	Nibble Rabbit Makes More Friends	John Breck		+c
-71515	The second adventures of Uncle Wiggily: The bunny rabbit gentleman and his muskrat lady housekeeper	Howard Roger Garis		+!acy
-71676	Edwin, the young rabbit fancier, and other stories			+cy
-57469	Doctor Rabbit and Tom Wildcat	Thomas C. Hinkle		+acu
-18063	Rabbi Saunderson	Ian Maclaren		
-57908	Bumper the White Rabbit in the Woods	George Ethelbert Walsh		+ac
-60513	Rabbits Have Long Ears	Lawrence F. Willard		uxy
-62720	A Short Narrative of an Extraordinary Delivery of Rabbets, Perform'd by Mr. John Howard Surgeon at Guilford	Nathanael St. André		h
+22282	Uncle Remus and Brer Rabbit	Joel Chandler Harris		+fvy	5
+45265	The Story of a Fierce Bad Rabbit	Beatrix Potter		c	
+8072	National Epics	Kate Milner Rabb		fv	
+48828	Cunnie Rabbit, Mr. Spider and the Other Beef: West African Folk Tales	Florence M. Cronise and Henry W. Ward		fv	2
+21497	Little Jack Rabbit and the Squirrel Brothers	David Cory		+!ac	
+5791	Mrs. Peter Rabbit	Thornton W. Burgess		+!ac	
+16982	Bunny Rabbit's Diary	Mary Frances Blaisdell		+c	
+18648	Bumper the White Rabbit	George Ethelbert Walsh		+ac	
+52905	Little Jack Rabbit and Danny Fox	David Cory		+!ac	
+24628	The tale of Jimmy Rabbit	Arthur Scott Bailey		+ac	2
+60098	Mr. Rabbit at Home	Joel Chandler Harris		+cfv	3
+55097	A Book of Nimble Beasts: Bunny Rabbit, Squirrel, Toad, and "Those Sort of People"	Douglas English		cn	6
+28204	How Mr. Rabbit Lost his Tail	Albert Bigelow Paine		+cfuv	
+61688	Flop Ear, the Funny Rabbit: His Many Adventures	Richard Barnum		+acu	
+28846	Little Jack Rabbit's Adventures	David Cory		+!ac	
+70574	Little Jack Rabbit's big blue book	David Cory		+!ac	6
+20756	Rabbi and Priest: A Story	Milton Goldsmith		!h	
+71185	The adventures of Uncle Wiggily, the bunny rabbit gentleman with the twinkling pink nose	Howard Roger Garis		+!acy	7
+17276	The Story of a Candy Rabbit	Laura Lee Hope		+c	
+69200	Little Jack Rabbit and Mr. Wicked Wolf	David Cory		+!acu	
+18667	Doctor Rabbit and Brushtail the Fox	Thomas C. Hinkle		+cu	
+28193	Mr. Rabbit's Wedding	Albert Bigelow Paine		+cu	
+12909	Romance of the Rabbit	Francis Jammes		!	
+34201	An Amicable Controversy with a Jewish Rabbi, on The Messiah's Coming	John Ranicar Park		r	
+57556	Doctor Rabbit and Ki-Yi Coyote	Thomas C. Hinkle		+ac	
+36052	Little Jack Rabbit and Uncle John Hare	David Cory		+!acfv	
+36053	Little Jack Rabbit and Chippy Chipmunk	David Cory		+!ac	
+28874	Comments on the Taxonomy and Geographic Distribution of Some North American Rabbits	E. Raymond Hall and Keith R. Kelson		!ns	
+34446	Cottontail Rabbits in Relation to Trees and Farm Crops	David E. Lantz		ns	
+57729	Bumper the White Rabbit and His Friends	George Ethelbert Walsh		+ac	
+64078	Nibble Rabbit Makes More Friends	John Breck		+c	
+71515	The second adventures of Uncle Wiggily: The bunny rabbit gentleman and his muskrat lady housekeeper	Howard Roger Garis		+!acy	9
+71676	Edwin, the young rabbit fancier, and other stories			+cy	3
+57469	Doctor Rabbit and Tom Wildcat	Thomas C. Hinkle		+acu	
+18063	Rabbi Saunderson	Ian Maclaren			
+57908	Bumper the White Rabbit in the Woods	George Ethelbert Walsh		+ac	
+60513	Rabbits Have Long Ears	Lawrence F. Willard		uxy	
+62720	A Short Narrative of an Extraordinary Delivery of Rabbets, Perform'd by Mr. John Howard Surgeon at Guilford	Nathanael St. André		h	
 lets-read/3a00c602-ed5d-4aee-bd16-4447b59e2d69	When a Hungry Lion Meets a Puppy	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3a00c602-ed5d-4aee-bd16-4447b59e2d69/តោចង់ស៊ីកូនឆ្កែ_eng_PORTRAIT_V12024.04.03T111746+0000.pdf	https://letsread-images.hamropatro.com/ppyQ2Jo2odvdqx0Vpxcvr93MxVo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6d32556b-b3fb-4eda-965c-66b8423193b4.png
 lets-read/6a297bbc-c87e-4643-84ee-494948787fcb	The Animals Meeting	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6a297bbc-c87e-4643-84ee-494948787fcb/The-Animals-Meeting_eng_PORTRAIT_V12024.04.03T150105+0000.pdf	https://letsread-images.hamropatro.com/O8cS_gUta1DQhejpbqyg5R4gMoQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f2422b4f-ecdf-4cc7-9c75-23d5704146a4.jpg
-64977	The Protocols and world revolution: including a translation and analysis of the "Protocols of the meetings of…	Sergiei Nilus		!h
-23544	Glaucoma: A symposium presented at a meeting of the Chicago Ophthalmological Society, November 17, 1913			
-20903	Northern Nut Growers Association Report of the Proceedings at the Twenty-Fifth Annual Meeting			ns
-25935	Northern Nut Growers Association Report of the Proceedings at the 43rd Annual Meeting			ns
-22721	Northern Nut Growers Association Report of the Proceedings at the Thirty-Eighth Annual Meeting			s
-21516	Northern Nut Growers Association Report of the Proceedings at the Forty-Second Annual Meeting			n
-47134	Papers and Proceedings of the Thirty-Fifth General Meeting of the American Library Association			h
-51218	Proceedings of the New York Historical Association [1906]	New York State Historical Association. Meeting		hz
-25566	Northern Nut Growers Association Report of the Proceedings at the Fifteenth Annual Meeting			ns
-44406	Papers and Proceedings of the Twenty-Third General Meeting of the American Library Association			
-45756	Papers and Proceedings of the Thirty-Fourth Annual Meeting of the American Library Association			
-25597	Northern Nut Growers Association, Report of the Proceedings at the Seventh Annual Meeting			s
-36055	The Impending Crisis of the South: How to Meet It	Hinton Rowan Helper		h
-22312	Northern Nut Growers Association Report of the Proceedings at the Second Annual Meeting			n
-51833	Meeting of the Minds	Robert Sheckley		+!x
-25703	Northern Nut Growers Association Report of the Proceedings at the 44th Annual Meeting			s
-40121	The Meeting-Place of Geology and History	John William Dawson		hrs
-18288	Northern Nut Growers Association, report of the proceedings at the sixth annual meeting			s
-23656	Northern Nut Growers Association, Report of the Proceedings at the Third Annual Meeting			s
-19373	Northern Nut Growers Association, Report Of The Proceedings At The Tenth Annual Meeting.			ns
-21773	Four Meetings	Henry James		+
-14798	Making Both Ends Meet: The income and outlay of New York working girls	Sue Ainslie Clark and Edith Wyatt		!h
-19050	Northern Nut Growers Association, report of the proceedings at the eighth annual meeting			s
-20221	Northern Nut Growers Association Report of the Proceedings at the Twenty-Fourth Annual Meeting			s
-70222	Meet Mr Mulliner	P. G. Wodehouse		+!uy
-72869	Meet the Tiger	Leslie Charteris		+!ae
-20032	Northern Nut Growers Report of the Proceedings at the Twenty-First Annual Meeting			s
-20534	A Sermon Preached at the Quaker's Meeting House, in Gracechurch-Street, London, Eighth Month 12th, 1694.	William Penn		hr
-54403	Where the Twain Meet	Mary Gaunt		ht
-24629	Northern Nut Growers Association Report of the Proceedings at the Eleventh Annual Meeting			s
-24552	Northern Nut Growers Association, Report of the Proceedings at the Fourth Annual Meeting			ns
-30896	When Ghost Meets Ghost	William De Morgan		+u
-25775	Northern Nut Growers Association Report of the Proceedings at the 13th Annual Meeting			n
-42291	The Christian Mother; or, Notes for Mothers' Meetings	Maria Eliza Hoare		+r
-25675	Northern Nut Growers Association Report of the Proceedings at the Fourteenth Annual Meeting			s
-49545	Social Work; Essays on the Meeting Ground of Doctor and Social Worker	Richard C. Cabot		
-22867	Meeting of the Board	Alan Edward Nourse		!x
-53691	Men We Meet in the Field; or, The Bullshire Hounds	A. G. Bagot		y
-52245	Where Science and Religion Meet	William Scott Palmer		qrs
-10448	The Anti-Slavery Harp: A Collection of Songs for Anti-Slavery Meetings			+hjo
-51473	The Donkey, the Elephant, and the Goat at a Public Meeting	Jack Preston		du
-19728	Northern Nut Growers Association Report of the Proceedings at the Twelfth Annual Meeting			n
-24559	Northern Nut Growers Association Report of the Proceedings at the Fifth Annual Meeting			s
-69547	Never the twain shall meet	Peter B. Kyne		+!
-71106	Social legislation and social activity: being addresses delivered at the sixth annual meeting of the American…	American Academy of Political and Social Science		h
-26013	Northern Nut Growers Association Report of the Proceedings at the 41st Annual Meeting			n
-11899	Meetkundig Schoolboek	Hendrik Sluijters	nl	m
-74865	Where the Atlantic meets the land	H. Caldwell Lipsett		l
-58709	When Scout Meets Scout; or, The Aeroplane Spy	H. L. Sayler		+ac
-71868	Never meet again	Algis Budrys		+!x
-66707	Meeting at the Summit	Ivar Jorgensen		x
-72248	Boy meets dyevitza	Robert F. Young		!lx
-58414	The Anti-slavery Harp: A Collection of Songs for Anti-slavery Meetings	William Wells Brown		+hjo
-20495	Um meeting na parvonia: poemeto escripto num canto		pt	o
-23165	The Man Who Stole A Meeting-House	J. T. Trowbridge		+u
-65053	Meet Me in Tomorrow	Chester S. Geier		+!x
-75874	Personal rights: A presidential address delivered to the forty-first annual meeting of the Personal Rights…	Mona Caird		q
-23759	Sagen van Koning Arthur en de Ridders van de Tafelronde	Nelly Montijn-de Fouw	nl	fhv
-22961	Nell, of Shorne Mills: or, One heart's burden	Charles Garvice		+l
-61542	Roma nella memoria e nelle immaginazioni del Medio Evo vol. II	Arturo Graf	it	fhv
-72900	Lo Stato e l'istruzione pubblica nell'Impero Romano	Corrado Barbagallo	it	h
-52125	Nell and Her Grandfather, Told from Charles Dickens's "The Old Curiosity Shop"	Charles Dickens		+
-24903	Molly Brown's Senior Days	Nell Speed		+c
-24332	The Life of Mrs. Robert Louis Stevenson	Nellie Van de Grift Sanchez		bh
-49314	Six Months in Mexico	Nellie Bly		t
-59251	Spanish and Indian place names of California: Their Meaning and Their Romance	Nellie Van de Grift Sanchez		h
-12880	Three Times and Out	Mervin C. Simmons and Nellie L. McClung		bhz
-45588	Near the Top of the World: Stories of Norway, Sweden & Denmark	Nelle E. Moore		+cfvy
-40179	The Carter Girls' Week-End Camp	Nell Speed		+ac
-43697	Nelly's First Schooldays	Josephine Franklin		c
-48913	Il Vino: Undici conferenze fatte nell'inverno dell'anno 1880		it	fhsv
-40328	Ahasvero nell'Isola del Diavolo: versi	David Levi	it	hoqr
-45751	Nellie's Housekeeping	Joanna H. Mathews		c
-40178	The Carter Girls' Mysterious Neighbors	Nell Speed		+c
-29485	Faro Nell and Her Friends: Wolfville Stories	Alfred Henry Lewis		ay
-38637	Il diavolo nell'ampolla	Adolfo Albertazzi	it	y
-40177	The Carter Girls	Nell Speed		+
-29861	In Times Like These	Nellie L. McClung		
-76573	Chinese recipes	Nellie C. Wong		+k
-32453	Molly Brown's Sophomore Days	Nell Speed		+ch
-36684	Molly Brown's Freshman Days	Nell Speed		+c
-4376	Sowing Seeds in Danny	Nellie L. McClung		+
-16552	The Next of Kin: Those who Wait and Wonder	Nellie L. McClung		hz
-36089	Back at School with the Tucker Twins	Nell Speed		cu
-36046	Vacation with the Tucker Twins	Nell Speed		cu
-61179	Viaggi di Gulliver nelle lontane regioni	Jonathan Swift	it	au
-36671	A House Party with the Tucker Twins	Nell Speed		+c
-36018	At Boarding School with the Tucker Twins	Nell Speed		c
-20632	Molly Brown's Orchard Home	Nell Speed		al
-50570	Custis-Lee Mansion: The Robert E. Lee Memorial, Virginia	Murray H. Nelligan		bhz
-7808	Grand-Daddy Whiskers, M.D.	Nellie M. Leonard		+cu
-29597	Neighbor Nelly Socks	Sarah L. Barrow		+cu
-61541	Roma nella memoria e nelle immaginazioni del Medio Evo vol. I	Arturo Graf	it	fhv
-60092	La donna nella vita e nelle opere di Giacomo Leopardi	Emma Boghen Conigliani	it	bo
-31370	Mistress Nell: A Merry Tale of a Merry Time	George Cochrane Hazelton		+h
-10221	Purple Springs	Nellie L. McClung		l
-36733	Molly Brown's College Friends	Nell Speed		+
-76199	La vita nell'esercito: Novelle militari	A. Olivieri Sangiacomo	it	y
-6441	Uncle Robert's Geography (Uncle Robert's Visit, V.3)	Francis W. Parker and Nellie Lathrop Helm		+cn
-10164	The Black Creek Stopping-House, and Other Stories	Nellie L. McClung		y
-43172	La delinquenza nella Rivoluzione francese	Cesare Lombroso	it	hp
-36230	Molly Brown's Post-Graduate Days	Nell Speed		
-49231	Il romanzo della guerra nell'anno 1914	Alfredo Panzini	it	hz
-54596	Nelly Channell	Sarah Doudney		+
-75351	Won over: The story of a boy's life	Nellie Hellis		+
-43117	Maud Florence Nellie; or, Don't care!	Christabel R. Coleridge		
-74581	Left with a trust	Nellie Hellis		
-69176	Cenno storico sull'antichissima città di Ruvo nella Peucezia	Giovanni Jatta	it	h
-17574	My Beautiful Lady. Nelly Dale	Thomas Woolner		o
-34430	Nelly's Silver Mine: A Story of Colorado Life	Helen Hunt Jackson		+c
-69984	The mystery of Central Park: A novel	Nellie Bly		e
-73754	Nellie Arundel: A tale of home life	Catharine Shaw		+
-43512	Nellina: Dramma in tre atti	Roberto Bracco	it	d
-36736	Molly Brown of Kentucky	Nell Speed		+z
-36717	Molly Brown's Junior Days	Nell Speed		+c
-59958	La filosofia italiana nelle sue relazioni con la filosofia europea	Bertrando Spaventa	it	hq
-75089	Gleanings from Chinese folklore	Nellie Naomi Russell		fv
-22076	The Second Chance	Nellie L. McClung		+l
-36672	Tripping with the Tucker Twins	Nell Speed		c
-71244	Nelly: or, The best inheritance.	Lucy Ellen Guernsey		+c
-75712	Un dramma nell'Oceano Pacifico	Emilio Salgari	it	a
-62096	The Ballad of Venus Nell	Nelson S. Bond		+!x
-23652	The Entertaining History of Jobson & Nell			+cu
-7767	The Graymouse Family	Nellie M. Leonard		+c
-62690	La città italiana nell'alto Medio Evo: Il periodo langobardo-franco	Guido Mengozzi	it	h
-60382	Nella nebbia	Bruno Sperani	it	
-60853	Rachel Jackson	Nellie Treanor Stokes		bh
-60183	Nella vita: novelle	Salvatore Di Giacomo	it	y
-56775	Un cavallo nella luna: Novelle	Luigi Pirandello	it	y
-76454	Little King Davie: or, "Kings and priests unto God"	Nellie Hellis		cr
-32599	Il dolore nell'arte: discorso	Antonio Fogazzaro	it	jq
-77626	La venuta dei Normanni in Sicilia nella poesia e nella leggenda	Michele Catalano	it	
-59344	Colored Americans in the Wars of 1776 and 1812	William C. Nell		hz
-77121	Amore nell'arte	Iginio Ugo Tarchetti	it	
-77247	Lost Nellie: and other stories	Pansy		
-77483	Nelly's dark days	Hesba Stretton		
-30032	Nella lotta	Enrico Castelnuovo	it	
-57160	Dell'antico stato del lago di Pusiano nell'alto Milanese	Carlo Redaelli	it	hs
-78636	Roma nella cultura moderna: Discorso tenuto in Campidoglio ... il 21 aprile 1910, commemorando il municipio…	Guglielmo Ferrero	it	
-26194	The Grain Ship	Morgan Robertson		a
-26408	A Budget of Paradoxes, Volume II	Augustus De Morgan		mqu
-18136	The Mysteries of Free Masonry	William Morgan		hr
-23539	"Where Angels Fear to Tread" and Other Stories of the Sea	Morgan Robertson		ay
-54683	The Wild Irish Girl: A National Tale	Sydney Morgan		l
-34368	Sex-linked Inheritance in Drosophila	Thomas Hunt Morgan and Calvin B. Bridges		s
-55343	Ambassador Morgenthau's Story	Henry Morgenthau		bh
-38976	The Necklace of Princess Fiorimonde, and Other Stories	Mary De Morgan		+fvxy
-54462	Animal Behaviour	C. Lloyd Morgan		pqs
-29777	The Identification of the Writer of the Anonymous Letter to Lord Monteagle in 1605	William Parker Monteagle and George Blacker Morgan		hz
-53189	The History of Parliamentary Taxation in England	Shepard Ashman Morgan		!h
-47424	The Shakespearean Myth: William Shakespeare and Circumstantial Evidence	Appleton Morgan		h
-68662	Elements of arithmetic	Augustus De Morgan		m
-33541	Galgenlieder nebst dem 'Gingganz'	Christian Morgenstern	de	+ou
-46228	It Never Can Happen Again	William De Morgan		
-22253	L'Humanité préhistorique	J. de Morgan	fr	h
-59052	Fata Morgana: A Romance of Art Student Life in Paris	J. André Castaigne		+al
-12347	The Morgesons: A Novel	Elizabeth Stoddard		+
-63538	All in a Life-time	Henry Morgenthau and French Strother		bh
-29120	A Morgadinha dos Cannaviaes	Júlio Dinis	pt	
-15898	Stufen: Eine Entwickelung in Aphorismen und Tagebuch-Notizen	Christian Morgenstern	de	bq
-41712	Connie Morgan in the lumber camps	James B. Hendryx		+!a
-49685	Geiriadur Cymraeg a Saesneg Byr	Owen Morgan Edwards	cy	
-49818	Animal Life and Intelligence	C. Lloyd Morgan		s
-40337	Connie Morgan in Alaska	James B. Hendryx		!a
-28345	Somehow Good	William De Morgan		+
-3260	A Short History of Wales	Owen Morgan Edwards		h
-64174	Wireless Telegraph Construction For Amateurs	Alfred Powell Morgan		!
-66702	Wireless Telegraphy and Telephony Simply Explained	Alfred Powell Morgan		!
-48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hl
-49363	Oakdale Boys in Camp	Morgan Scott		+ac
-51838	Personal Reminiscences of the War of 1861-5	W. H. Morgan		bhz
-48277	Ben Stone at Oakdale	Morgan Scott		c
-44773	A Likely Story	William De Morgan		+u
-25004	A Confederate Girl's Diary	Sarah Morgan Dawson		bh
-63041	Morgue Ship	Ray Bradbury		+!xyz
-31232	History of Morgan's Cavalry	Basil Wilson Duke		bhz
-50033	"Morgan's Men," a Narrative of Personal Experiences	Henry Lane Stone		bhz
-69875	The windfairies, and other tales	Mary De Morgan		cfxy
-55421	Secrets of the Bosphorus	Henry Morgenthau		hz
-3680	Cartrefi Cymru	Owen Morgan Edwards	cy	bht
-29316	Sir Henry Morgan, Buccaneer: A Romance of the Spanish Main	Cyrus Townsend Brady		+ah
-46371	The Cruise of the "Lively Bee"; Or, A Boy's Adventures in the War of 1812	John De Morgan		+ach
-39274	Baron Bruno; Or, The Unbelieving Philosopher, and Other Fairy Stories	Louisa Morgan		fv
-8112	Houses and House-Life of the American Aborigines	Lewis Henry Morgan		j
-63878	Home-made Electrical Apparatus	Alfred Powell Morgan		!s
-50792	The Great Oakdale Mystery	Morgan Scott		+ae
-63540	Evolution and Adaptation	Thomas Hunt Morgan		s
-29786	Raiding with Morgan	Byron A. Dunn		+ah
-48742	The Missionary: An Indian Tale; vol. I	Sydney Morgan		hl
-63345	Lessons in Wireless Telegraphy	Alfred Powell Morgan		!
-46293	Germany's Dishonoured Army: Additional records of German atrocities in France	J. H. Morgan		hz
-41513	The New Boys at Oakdale	Morgan Scott		+c
-9623	Wir fanden einen Pfad: Neue Gedichte	Christian Morgenstern	de	+o
-64046	Home-made Toy Motors	Alfred Powell Morgan		!
-46617	The Plan of Salvation	John Morgan		r
-57198	Regeneration	Thomas Hunt Morgan		s
-35510	The Preparation of Plantation Rubber	Sidney Morgan		!s
-73207	The Morgan trail: a story of Hashknife Hartley	W. C. Tuttle		+!au
-52679	German Atrocities: An Official Investigation	J. H. Morgan		hz
-38008	Mated from the Morgue: A Tale of the Second Empire	John Augustus O'Shea		
-48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hl
-67017	First notions of logic (preparatory to the study of geometry)	Augustus De Morgan		mq
-29534	The Myxomycetes of the Miami Valley, Ohio	A. P. Morgan		s
-17978	Leaves from a Field Note-Book	J. H. Morgan		bhz
-30701	A Critique of the Theory of Evolution	Thomas Hunt Morgan		s
-75262	Calvin Morgan McClung historical collection: of books, pamphlets, manuscripts, pictures and maps relating to…	Knoxville Lawson McGhee Library		!h
-72801	Tag und Nacht: Der Stunden schneller Wechsellauf vom Morgengrauen bis Mitternacht		de	+o
-64296	Model Flying Machines	Alfred Powell Morgan		!
-48467	Boys of Oakdale Academy	Morgan Scott		+c
-52591	The Gunroom	Charles Morgan		+!a
-29589	Rodney, the Ranger, with Daniel Morgan on Trail and Battlefield	John V. Lane		ach
-39808	Wit and Wisdom of Lord Tredegar	Godfrey Charles Morgan		h
-30461	A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola	Camilo Castelo Branco	pt	dl
-22948	Rival Pitchers of Oakdale	Morgan Scott		+c
-38919	Een vriendelijke morgenstond; De ganzenkoopman van Neurenberg	F. Lohr and Gustav Nieritz	nl	
-67279	Twinkle Toes and His Magic Mittens	Laura Rountree Smith and F. R. Morgan		+c
-60952	Von morgens bis mitternachts	Georg Kaiser	de	+d
-69268	Over the border	Morgan Robertson		ax
-57460	The genetic and the operative evidence relating to secondary sexual characters	Thomas Hunt Morgan		s
-63601	Im Morgenlicht. Kriegs-, Jagd- und Reise-Erlebnisse in Ostafrika	Hans Paasche	de	aht
-28574	Connie Morgan in the fur country	James B. Hendryx		+!a
-65125	A Journey of a Jayhawker	W. Y. Morgan		tu
-54574	Lustreise ins Morgenland, Zweiter Theil (von 2)	Titus Tobler	de	t
-65744	A Jayhawker in Europe	W. Y. Morgan		t
-8194	Yr Hwiangerddi	Owen Morgan Edwards	cy	+cfov
-63268	The Happy-go-lucky Morgans	Edward Thomas		
-37513	Spencer's Philosophy of Science	C. Lloyd Morgan		q
-42885	In het rijk van Siameezen en Maleiers	Hans Morgenthaler	nl	t
-54573	Lustreise ins Morgenland, Erster Theil (von 2)	Titus Tobler	de	at
-60501	Aus dem Morgenlande: Altes und Neues	Heinrich Brugsch	de	bh
-74814	Justin Morgan, founder of his race: the romantic history of a horse	Eleanor Waring Burnham		!hn
-63077	How To Build A 20-Foot Bi-Plane Glider	Alfred Powell Morgan		!
-71234	Some possible bearings of genetics on pathology	Thomas Hunt Morgan		s
-34626	Sustos da Vida nos Perigos da Cura	Bento Morganti	pt	h
-70273	The boy who brought Christmas	Alice Morgan		c
-25708	The Hero of Ticonderoga; or, Ethan Allen and His Green Mountain Boys	John De Morgan		+ah
-34625	Juizo Verdadeiro sobre a carta contra os Medicos, Cirurgioens e Boticarios	Bento Morganti	pt	u
-62163	David Morgan, the Welsh Jacobite	W. Llewellin		bh
-57735	Kelion Franklin Peddicord of Quirk's Scouts, Morgan's Kentucky Cavalry, C. S. A.	India W. P. Logan		bhz
-77869	Eau de morgue	Arthur T. Harris		
-77509	Bill of the wild streak	Howard E. Morgan		
-62157	The Chester and Holyhead Railway and Its Prospects	William Morgan		h
-78814	Absenteeism	Sydney Morgan		
-78296	Old Slowpoke	Howard E. Morgan		
-56885	Morganin miljoonat: Salapoliisiromaani	Sven Elvestad	fi	e
-26338	Alguns homens do meu tempo: impressões litterarias	Maria Amalia Vaz de Carvalho	pt	b
-70672	Scenas do século XVIII em Portugal	Maria Amalia Vaz de Carvalho	pt	bh
-30404	Pelo mundo fóra	Maria Amalia Vaz de Carvalho	pt	t
-29550	Mulheres e creanças: notas sobre educação	Maria Amalia Vaz de Carvalho	pt	
-26411	Villa Nova de Gaia	João Vaz	pt	hl
-63406	Contos e Phantasias	Maria Amalia Vaz de Carvalho	pt	y
-72787	On the constitution of atoms and molecules	Niels Bohr		!
-47464	The Theory of Spectra and Atomic Constitution: Three Essays	Niels Bohr		!
-70708	The atom and the Bohr theory of its structure: an elementary presentation	Helge Holst and Hendrik Anthony Kramers		!s
-72800	The quantum postulate and the recent development of atomic theory	Niels Bohr		!
-73087	On the quantum theory of radiation and the structure of the atom	Niels Bohr		!
-73082	On the effect of electric and magnetic fields on spectral lines	Niels Bohr		!
-49977	La Tétralogie de l'Anneau du Nibelung	Richard Wagner	fr	djq
-20069	Caruso and Tetrazzini on the Art of Singing	Luisa Tetrazzini and Enrico Caruso		j
-65146	How to Sing	Luisa Tetrazzini		j
-64288	Against Tetrarch	A. A. O. Gilmour		+x
-30255	The Skull	Philip K. Dick		+!x
-12793	Cobwebs from an Empty Skull	Ambrose Bierce		uy
-53896	Christmas Speakin' at Skaggs's Skule	Marie Irish		+cdu
-71268	Skull-face	Robert E. Howard		ex
-77605	The Moon of Skulls	Robert E. Howard		w
-70540	Skulls in the stars	Robert E. Howard		+aex
-32270	The Golden Skull: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-60614	Rat in the Skull	Rog Phillips		+!xy
-60414	The Viking's Skull	John R. Carling		h
-34412	A New Species of Heteromyid Rodent from the Middle Oligocene of Northeast Colorado with Remarks on the Skull	Edwin C. Galbreath		!s
-61267	The Surgery of the Skull and Brain	Louis Bathe Rawling		
-31759	The Infant's Skull; Or, The End of the World. A Tale of the Millennium	Eugène Sue		h
-32499	To a Skull on My Bookshelf	Elizabeth Virginia Raplee		!o
-44157	Entre Nous: Lectures françaises à l'usage des écoles primaires - I	Lucie Vos and others	fr	+c
-15626	Contes et historiettes à l'usage des jeunes enfants	Zulma Carraud	fr	cy
-4935	Pathologie Verbale, ou Lésions de certains mots dans le cours de l'usage	Emile Littré	fr	
-39256	Petit traité des punitions et des récompenses à l'usage des maîtres et des parents	Félix Hément	fr	p
-25839	Apologues modernes, à l'usage du Dauphin	Sylvain Maréchal	fr	+fv
-27555	Een verlaten post	Johanna van Woude	nl	+
-74781	De drie vrouwen in het Heilige Woud	Augusta de Wit	nl	
-18120	In de Oer-wouden van Afrika	Jules Verne	nl	a
-65697	De pelsjagers van de Arkansas: Tafereelen uit de wouden en prairien van Amerika	Gustave Aimard	nl	ah
-10434	Wyandotté; Or, The Hutted Knoll: A Tale	James Fenimore Cooper		hz
-73811	American painting and its tradition: as represented by Inness, Wyant, Martin, Homer, La Farge, Whistler…	John C. Van Dyke		hj
-16947	Wyandot Government: A Short Study of Tribal Society	John Wesley Powell		
-51742	The Wyandotte Convention: an address	John Alexander Martin		h
-43924	Histoire de la civilisation égyptienne des origines à la conquête d'Alexandre	Gustave Jéquier	fr	h
-28379	If, Yes and Perhaps	Edward Everett Hale		u
-16624	No and Yes	Mary Baker Eddy		qr
-72305	The yes men of Venus	Ron Goulart		!aux
-18892	A Thoughtless Yes	Helen H. Gardener		y
-77719	Yes and no, Volume 1 (of 2): A tale of the day	Constantine Henry Phipps Normanby		
-77720	Yes and no, Volume 2 (of 2): A tale of the day	Constantine Henry Phipps Normanby		
-50463	Kulissien takana	Kristofer Janson	fi	
-52224	Amerikasta palatessa: Pilanäytelmä 1:ssä näytöksessä	Aapo Selja	fi	du
-76431	Omalla konnulla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi	du
-60785	Ollin-Mikko, Aapon-Ulla ja Ullan-Eino: Kertomus kylän takalistolta	Väinö Kataja	fi	
-34054	Sipolan Aapon kosioretki	Jussi	fi	u
-78691	Oikealla uralla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi	
-59082	The Sense of Taste	Harry L. Hollingworth and Albert T. Poffenberger		!ps
+64977	The Protocols and world revolution: including a translation and analysis of the "Protocols of the meetings of…	Sergiei Nilus		!h	
+23544	Glaucoma: A symposium presented at a meeting of the Chicago Ophthalmological Society, November 17, 1913				
+20903	Northern Nut Growers Association Report of the Proceedings at the Twenty-Fifth Annual Meeting			ns	
+25935	Northern Nut Growers Association Report of the Proceedings at the 43rd Annual Meeting			ns	
+22721	Northern Nut Growers Association Report of the Proceedings at the Thirty-Eighth Annual Meeting			s	
+21516	Northern Nut Growers Association Report of the Proceedings at the Forty-Second Annual Meeting			n	
+47134	Papers and Proceedings of the Thirty-Fifth General Meeting of the American Library Association			h	
+51218	Proceedings of the New York Historical Association [1906]	New York State Historical Association. Meeting		hz	
+25566	Northern Nut Growers Association Report of the Proceedings at the Fifteenth Annual Meeting			ns	
+44406	Papers and Proceedings of the Twenty-Third General Meeting of the American Library Association				
+45756	Papers and Proceedings of the Thirty-Fourth Annual Meeting of the American Library Association				
+25597	Northern Nut Growers Association, Report of the Proceedings at the Seventh Annual Meeting			s	
+36055	The Impending Crisis of the South: How to Meet It	Hinton Rowan Helper		h	
+22312	Northern Nut Growers Association Report of the Proceedings at the Second Annual Meeting			n	
+51833	Meeting of the Minds	Robert Sheckley		+!x	
+25703	Northern Nut Growers Association Report of the Proceedings at the 44th Annual Meeting			s	
+40121	The Meeting-Place of Geology and History	John William Dawson		hrs	
+18288	Northern Nut Growers Association, report of the proceedings at the sixth annual meeting			s	
+23656	Northern Nut Growers Association, Report of the Proceedings at the Third Annual Meeting			s	
+19373	Northern Nut Growers Association, Report Of The Proceedings At The Tenth Annual Meeting.			ns	
+21773	Four Meetings	Henry James		+	
+14798	Making Both Ends Meet: The income and outlay of New York working girls	Sue Ainslie Clark and Edith Wyatt		!h	
+19050	Northern Nut Growers Association, report of the proceedings at the eighth annual meeting			s	
+20221	Northern Nut Growers Association Report of the Proceedings at the Twenty-Fourth Annual Meeting			s	
+70222	Meet Mr Mulliner	P. G. Wodehouse		+!uy	
+72869	Meet the Tiger	Leslie Charteris		+!ae	
+20032	Northern Nut Growers Report of the Proceedings at the Twenty-First Annual Meeting			s	
+20534	A Sermon Preached at the Quaker's Meeting House, in Gracechurch-Street, London, Eighth Month 12th, 1694.	William Penn		hr	
+54403	Where the Twain Meet	Mary Gaunt		ht	
+24629	Northern Nut Growers Association Report of the Proceedings at the Eleventh Annual Meeting			s	
+24552	Northern Nut Growers Association, Report of the Proceedings at the Fourth Annual Meeting			ns	
+30896	When Ghost Meets Ghost	William De Morgan		+u	
+25775	Northern Nut Growers Association Report of the Proceedings at the 13th Annual Meeting			n	
+42291	The Christian Mother; or, Notes for Mothers' Meetings	Maria Eliza Hoare		+r	
+25675	Northern Nut Growers Association Report of the Proceedings at the Fourteenth Annual Meeting			s	
+49545	Social Work; Essays on the Meeting Ground of Doctor and Social Worker	Richard C. Cabot			
+22867	Meeting of the Board	Alan Edward Nourse		!x	
+53691	Men We Meet in the Field; or, The Bullshire Hounds	A. G. Bagot		y	
+52245	Where Science and Religion Meet	William Scott Palmer		qrs	
+10448	The Anti-Slavery Harp: A Collection of Songs for Anti-Slavery Meetings			+hjo	
+51473	The Donkey, the Elephant, and the Goat at a Public Meeting	Jack Preston		du	
+19728	Northern Nut Growers Association Report of the Proceedings at the Twelfth Annual Meeting			n	
+24559	Northern Nut Growers Association Report of the Proceedings at the Fifth Annual Meeting			s	
+69547	Never the twain shall meet	Peter B. Kyne		+!	
+71106	Social legislation and social activity: being addresses delivered at the sixth annual meeting of the American…	American Academy of Political and Social Science		h	
+26013	Northern Nut Growers Association Report of the Proceedings at the 41st Annual Meeting			n	
+11899	Meetkundig Schoolboek	Hendrik Sluijters	nl	m	
+74865	Where the Atlantic meets the land	H. Caldwell Lipsett		l	
+58709	When Scout Meets Scout; or, The Aeroplane Spy	H. L. Sayler		+ac	
+71868	Never meet again	Algis Budrys		+!x	
+66707	Meeting at the Summit	Ivar Jorgensen		x	
+72248	Boy meets dyevitza	Robert F. Young		!lx	
+58414	The Anti-slavery Harp: A Collection of Songs for Anti-slavery Meetings	William Wells Brown		+hjo	
+20495	Um meeting na parvonia: poemeto escripto num canto		pt	o	
+23165	The Man Who Stole A Meeting-House	J. T. Trowbridge		+u	
+65053	Meet Me in Tomorrow	Chester S. Geier		+!x	
+75874	Personal rights: A presidential address delivered to the forty-first annual meeting of the Personal Rights…	Mona Caird		q	
+23759	Sagen van Koning Arthur en de Ridders van de Tafelronde	Nelly Montijn-de Fouw	nl	fhv	4
+22961	Nell, of Shorne Mills: or, One heart's burden	Charles Garvice		+l	
+61542	Roma nella memoria e nelle immaginazioni del Medio Evo vol. II	Arturo Graf	it	fhv	
+72900	Lo Stato e l'istruzione pubblica nell'Impero Romano	Corrado Barbagallo	it	h	
+52125	Nell and Her Grandfather, Told from Charles Dickens's "The Old Curiosity Shop"	Charles Dickens		+	
+24903	Molly Brown's Senior Days	Nell Speed		+c	
+24332	The Life of Mrs. Robert Louis Stevenson	Nellie Van de Grift Sanchez		bh	
+49314	Six Months in Mexico	Nellie Bly		t	
+59251	Spanish and Indian place names of California: Their Meaning and Their Romance	Nellie Van de Grift Sanchez		h	3
+12880	Three Times and Out	Mervin C. Simmons and Nellie L. McClung		bhz	
+45588	Near the Top of the World: Stories of Norway, Sweden & Denmark	Nelle E. Moore		+cfvy	10
+40179	The Carter Girls' Week-End Camp	Nell Speed		+ac	
+43697	Nelly's First Schooldays	Josephine Franklin		c	
+48913	Il Vino: Undici conferenze fatte nell'inverno dell'anno 1880		it	fhsv	
+40328	Ahasvero nell'Isola del Diavolo: versi	David Levi	it	hoqr	
+45751	Nellie's Housekeeping	Joanna H. Mathews		c	
+40178	The Carter Girls' Mysterious Neighbors	Nell Speed		+c	
+29485	Faro Nell and Her Friends: Wolfville Stories	Alfred Henry Lewis		ay	
+38637	Il diavolo nell'ampolla	Adolfo Albertazzi	it	y	
+40177	The Carter Girls	Nell Speed		+	
+29861	In Times Like These	Nellie L. McClung			
+76573	Chinese recipes	Nellie C. Wong		+k	
+32453	Molly Brown's Sophomore Days	Nell Speed		+ch	
+36684	Molly Brown's Freshman Days	Nell Speed		+c	
+4376	Sowing Seeds in Danny	Nellie L. McClung		+	
+16552	The Next of Kin: Those who Wait and Wonder	Nellie L. McClung		hz	
+36089	Back at School with the Tucker Twins	Nell Speed		cu	
+36046	Vacation with the Tucker Twins	Nell Speed		cu	
+61179	Viaggi di Gulliver nelle lontane regioni	Jonathan Swift	it	au	9
+36671	A House Party with the Tucker Twins	Nell Speed		+c	
+36018	At Boarding School with the Tucker Twins	Nell Speed		c	
+20632	Molly Brown's Orchard Home	Nell Speed		al	
+50570	Custis-Lee Mansion: The Robert E. Lee Memorial, Virginia	Murray H. Nelligan		bhz	5
+7808	Grand-Daddy Whiskers, M.D.	Nellie M. Leonard		+cu	
+29597	Neighbor Nelly Socks	Sarah L. Barrow		+cu	
+61541	Roma nella memoria e nelle immaginazioni del Medio Evo vol. I	Arturo Graf	it	fhv	
+60092	La donna nella vita e nelle opere di Giacomo Leopardi	Emma Boghen Conigliani	it	bo	
+31370	Mistress Nell: A Merry Tale of a Merry Time	George Cochrane Hazelton		+h	
+10221	Purple Springs	Nellie L. McClung		l	
+36733	Molly Brown's College Friends	Nell Speed		+	
+76199	La vita nell'esercito: Novelle militari	A. Olivieri Sangiacomo	it	y	
+6441	Uncle Robert's Geography (Uncle Robert's Visit, V.3)	Francis W. Parker and Nellie Lathrop Helm		+cn	
+10164	The Black Creek Stopping-House, and Other Stories	Nellie L. McClung		y	
+43172	La delinquenza nella Rivoluzione francese	Cesare Lombroso	it	hp	
+36230	Molly Brown's Post-Graduate Days	Nell Speed			
+49231	Il romanzo della guerra nell'anno 1914	Alfredo Panzini	it	hz	
+54596	Nelly Channell	Sarah Doudney		+	
+75351	Won over: The story of a boy's life	Nellie Hellis		+	
+43117	Maud Florence Nellie; or, Don't care!	Christabel R. Coleridge			
+74581	Left with a trust	Nellie Hellis			2
+69176	Cenno storico sull'antichissima città di Ruvo nella Peucezia	Giovanni Jatta	it	h	
+17574	My Beautiful Lady. Nelly Dale	Thomas Woolner		o	
+34430	Nelly's Silver Mine: A Story of Colorado Life	Helen Hunt Jackson		+c	
+69984	The mystery of Central Park: A novel	Nellie Bly		e	
+73754	Nellie Arundel: A tale of home life	Catharine Shaw		+	2
+43512	Nellina: Dramma in tre atti	Roberto Bracco	it	d	
+36736	Molly Brown of Kentucky	Nell Speed		+z	
+36717	Molly Brown's Junior Days	Nell Speed		+c	
+59958	La filosofia italiana nelle sue relazioni con la filosofia europea	Bertrando Spaventa	it	hq	
+75089	Gleanings from Chinese folklore	Nellie Naomi Russell		fv	
+22076	The Second Chance	Nellie L. McClung		+l	
+36672	Tripping with the Tucker Twins	Nell Speed		c	
+71244	Nelly: or, The best inheritance.	Lucy Ellen Guernsey		+c	
+75712	Un dramma nell'Oceano Pacifico	Emilio Salgari	it	a	3
+62096	The Ballad of Venus Nell	Nelson S. Bond		+!x	
+23652	The Entertaining History of Jobson & Nell			+cu	
+7767	The Graymouse Family	Nellie M. Leonard		+c	
+62690	La città italiana nell'alto Medio Evo: Il periodo langobardo-franco	Guido Mengozzi	it	h	
+60382	Nella nebbia	Bruno Sperani	it		
+60853	Rachel Jackson	Nellie Treanor Stokes		bh	
+60183	Nella vita: novelle	Salvatore Di Giacomo	it	y	
+56775	Un cavallo nella luna: Novelle	Luigi Pirandello	it	y	
+76454	Little King Davie: or, "Kings and priests unto God"	Nellie Hellis		cr	
+32599	Il dolore nell'arte: discorso	Antonio Fogazzaro	it	jq	
+77626	La venuta dei Normanni in Sicilia nella poesia e nella leggenda	Michele Catalano	it		
+59344	Colored Americans in the Wars of 1776 and 1812	William C. Nell		hz	
+77121	Amore nell'arte	Iginio Ugo Tarchetti	it		
+77247	Lost Nellie: and other stories	Pansy			
+77483	Nelly's dark days	Hesba Stretton			
+30032	Nella lotta	Enrico Castelnuovo	it		
+57160	Dell'antico stato del lago di Pusiano nell'alto Milanese	Carlo Redaelli	it	hs	
+78636	Roma nella cultura moderna: Discorso tenuto in Campidoglio ... il 21 aprile 1910, commemorando il municipio…	Guglielmo Ferrero	it		
+26194	The Grain Ship	Morgan Robertson		a	
+26408	A Budget of Paradoxes, Volume II	Augustus De Morgan		mqu	
+18136	The Mysteries of Free Masonry	William Morgan		hr	
+23539	"Where Angels Fear to Tread" and Other Stories of the Sea	Morgan Robertson		ay	
+54683	The Wild Irish Girl: A National Tale	Sydney Morgan		l	
+34368	Sex-linked Inheritance in Drosophila	Thomas Hunt Morgan and Calvin B. Bridges		s	4
+55343	Ambassador Morgenthau's Story	Henry Morgenthau		bh	14
+38976	The Necklace of Princess Fiorimonde, and Other Stories	Mary De Morgan		+fvxy	3
+54462	Animal Behaviour	C. Lloyd Morgan		pqs	4
+29777	The Identification of the Writer of the Anonymous Letter to Lord Monteagle in 1605	William Parker Monteagle and George Blacker Morgan		hz	
+53189	The History of Parliamentary Taxation in England	Shepard Ashman Morgan		!h	
+47424	The Shakespearean Myth: William Shakespeare and Circumstantial Evidence	Appleton Morgan		h	3
+68662	Elements of arithmetic	Augustus De Morgan		m	
+33541	Galgenlieder nebst dem 'Gingganz'	Christian Morgenstern	de	+ou	
+46228	It Never Can Happen Again	William De Morgan			
+22253	L'Humanité préhistorique	J. de Morgan	fr	h	12
+59052	Fata Morgana: A Romance of Art Student Life in Paris	J. André Castaigne		+al	3
+12347	The Morgesons: A Novel	Elizabeth Stoddard		+	
+63538	All in a Life-time	Henry Morgenthau and French Strother		bh	2
+29120	A Morgadinha dos Cannaviaes	Júlio Dinis	pt		
+15898	Stufen: Eine Entwickelung in Aphorismen und Tagebuch-Notizen	Christian Morgenstern	de	bq	
+41712	Connie Morgan in the lumber camps	James B. Hendryx		+!a	
+49685	Geiriadur Cymraeg a Saesneg Byr	Owen Morgan Edwards	cy		
+49818	Animal Life and Intelligence	C. Lloyd Morgan		s	
+40337	Connie Morgan in Alaska	James B. Hendryx		!a	2
+28345	Somehow Good	William De Morgan		+	
+3260	A Short History of Wales	Owen Morgan Edwards		h	
+64174	Wireless Telegraph Construction For Amateurs	Alfred Powell Morgan		!	33
+66702	Wireless Telegraphy and Telephony Simply Explained	Alfred Powell Morgan		!	29
+48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hl	
+49363	Oakdale Boys in Camp	Morgan Scott		+ac	
+51838	Personal Reminiscences of the War of 1861-5	W. H. Morgan		bhz	
+48277	Ben Stone at Oakdale	Morgan Scott		c	
+44773	A Likely Story	William De Morgan		+u	
+25004	A Confederate Girl's Diary	Sarah Morgan Dawson		bh	
+63041	Morgue Ship	Ray Bradbury		+!xyz	
+31232	History of Morgan's Cavalry	Basil Wilson Duke		bhz	
+50033	"Morgan's Men," a Narrative of Personal Experiences	Henry Lane Stone		bhz	
+69875	The windfairies, and other tales	Mary De Morgan		cfxy	3
+55421	Secrets of the Bosphorus	Henry Morgenthau		hz	5
+3680	Cartrefi Cymru	Owen Morgan Edwards	cy	bht	3
+29316	Sir Henry Morgan, Buccaneer: A Romance of the Spanish Main	Cyrus Townsend Brady		+ah	2
+46371	The Cruise of the "Lively Bee"; Or, A Boy's Adventures in the War of 1812	John De Morgan		+ach	
+39274	Baron Bruno; Or, The Unbelieving Philosopher, and Other Fairy Stories	Louisa Morgan		fv	
+8112	Houses and House-Life of the American Aborigines	Lewis Henry Morgan		j	
+63878	Home-made Electrical Apparatus	Alfred Powell Morgan		!s	41
+50792	The Great Oakdale Mystery	Morgan Scott		+ae	
+63540	Evolution and Adaptation	Thomas Hunt Morgan		s	3
+29786	Raiding with Morgan	Byron A. Dunn		+ah	
+48742	The Missionary: An Indian Tale; vol. I	Sydney Morgan		hl	
+63345	Lessons in Wireless Telegraphy	Alfred Powell Morgan		!	14
+46293	Germany's Dishonoured Army: Additional records of German atrocities in France	J. H. Morgan		hz	
+41513	The New Boys at Oakdale	Morgan Scott		+c	
+9623	Wir fanden einen Pfad: Neue Gedichte	Christian Morgenstern	de	+o	
+64046	Home-made Toy Motors	Alfred Powell Morgan		!	15
+46617	The Plan of Salvation	John Morgan		r	
+57198	Regeneration	Thomas Hunt Morgan		s	9
+35510	The Preparation of Plantation Rubber	Sidney Morgan		!s	4
+73207	The Morgan trail: a story of Hashknife Hartley	W. C. Tuttle		+!au	
+52679	German Atrocities: An Official Investigation	J. H. Morgan		hz	
+38008	Mated from the Morgue: A Tale of the Second Empire	John Augustus O'Shea			
+48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hl	
+67017	First notions of logic (preparatory to the study of geometry)	Augustus De Morgan		mq	
+29534	The Myxomycetes of the Miami Valley, Ohio	A. P. Morgan		s	
+17978	Leaves from a Field Note-Book	J. H. Morgan		bhz	
+30701	A Critique of the Theory of Evolution	Thomas Hunt Morgan		s	5
+75262	Calvin Morgan McClung historical collection: of books, pamphlets, manuscripts, pictures and maps relating to…	Knoxville Lawson McGhee Library		!h	
+72801	Tag und Nacht: Der Stunden schneller Wechsellauf vom Morgengrauen bis Mitternacht		de	+o	4
+64296	Model Flying Machines	Alfred Powell Morgan		!	14
+48467	Boys of Oakdale Academy	Morgan Scott		+c	
+52591	The Gunroom	Charles Morgan		+!a	
+29589	Rodney, the Ranger, with Daniel Morgan on Trail and Battlefield	John V. Lane		ach	
+39808	Wit and Wisdom of Lord Tredegar	Godfrey Charles Morgan		h	
+30461	A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola	Camilo Castelo Branco	pt	dl	
+22948	Rival Pitchers of Oakdale	Morgan Scott		+c	
+38919	Een vriendelijke morgenstond; De ganzenkoopman van Neurenberg	F. Lohr and Gustav Nieritz	nl		
+67279	Twinkle Toes and His Magic Mittens	Laura Rountree Smith and F. R. Morgan		+c	
+60952	Von morgens bis mitternachts	Georg Kaiser	de	+d	
+69268	Over the border	Morgan Robertson		ax	
+57460	The genetic and the operative evidence relating to secondary sexual characters	Thomas Hunt Morgan		s	
+63601	Im Morgenlicht. Kriegs-, Jagd- und Reise-Erlebnisse in Ostafrika	Hans Paasche	de	aht	23
+28574	Connie Morgan in the fur country	James B. Hendryx		+!a	
+65125	A Journey of a Jayhawker	W. Y. Morgan		tu	
+54574	Lustreise ins Morgenland, Zweiter Theil (von 2)	Titus Tobler	de	t	
+65744	A Jayhawker in Europe	W. Y. Morgan		t	
+8194	Yr Hwiangerddi	Owen Morgan Edwards	cy	+cfov	4
+63268	The Happy-go-lucky Morgans	Edward Thomas			
+37513	Spencer's Philosophy of Science	C. Lloyd Morgan		q	
+42885	In het rijk van Siameezen en Maleiers	Hans Morgenthaler	nl	t	
+54573	Lustreise ins Morgenland, Erster Theil (von 2)	Titus Tobler	de	at	
+60501	Aus dem Morgenlande: Altes und Neues	Heinrich Brugsch	de	bh	
+74814	Justin Morgan, founder of his race: the romantic history of a horse	Eleanor Waring Burnham		!hn	
+63077	How To Build A 20-Foot Bi-Plane Glider	Alfred Powell Morgan		!	7
+71234	Some possible bearings of genetics on pathology	Thomas Hunt Morgan		s	
+34626	Sustos da Vida nos Perigos da Cura	Bento Morganti	pt	h	
+70273	The boy who brought Christmas	Alice Morgan		c	
+25708	The Hero of Ticonderoga; or, Ethan Allen and His Green Mountain Boys	John De Morgan		+ah	
+34625	Juizo Verdadeiro sobre a carta contra os Medicos, Cirurgioens e Boticarios	Bento Morganti	pt	u	
+62163	David Morgan, the Welsh Jacobite	W. Llewellin		bh	
+57735	Kelion Franklin Peddicord of Quirk's Scouts, Morgan's Kentucky Cavalry, C. S. A.	India W. P. Logan		bhz	
+77869	Eau de morgue	Arthur T. Harris			
+77509	Bill of the wild streak	Howard E. Morgan			
+62157	The Chester and Holyhead Railway and Its Prospects	William Morgan		h	
+78814	Absenteeism	Sydney Morgan			
+78296	Old Slowpoke	Howard E. Morgan			
+56885	Morganin miljoonat: Salapoliisiromaani	Sven Elvestad	fi	e	
+26338	Alguns homens do meu tempo: impressões litterarias	Maria Amalia Vaz de Carvalho	pt	b	
+70672	Scenas do século XVIII em Portugal	Maria Amalia Vaz de Carvalho	pt	bh	
+30404	Pelo mundo fóra	Maria Amalia Vaz de Carvalho	pt	t	
+29550	Mulheres e creanças: notas sobre educação	Maria Amalia Vaz de Carvalho	pt		
+26411	Villa Nova de Gaia	João Vaz	pt	hl	
+63406	Contos e Phantasias	Maria Amalia Vaz de Carvalho	pt	y	
+72787	On the constitution of atoms and molecules	Niels Bohr		!	
+47464	The Theory of Spectra and Atomic Constitution: Three Essays	Niels Bohr		!	
+70708	The atom and the Bohr theory of its structure: an elementary presentation	Helge Holst and Hendrik Anthony Kramers		!s	3
+72800	The quantum postulate and the recent development of atomic theory	Niels Bohr		!	
+73087	On the quantum theory of radiation and the structure of the atom	Niels Bohr		!	
+73082	On the effect of electric and magnetic fields on spectral lines	Niels Bohr		!	
+49977	La Tétralogie de l'Anneau du Nibelung	Richard Wagner	fr	djq	
+20069	Caruso and Tetrazzini on the Art of Singing	Luisa Tetrazzini and Enrico Caruso		j	
+65146	How to Sing	Luisa Tetrazzini		j	
+64288	Against Tetrarch	A. A. O. Gilmour		+x	
+30255	The Skull	Philip K. Dick		+!x	
+12793	Cobwebs from an Empty Skull	Ambrose Bierce		uy	2
+53896	Christmas Speakin' at Skaggs's Skule	Marie Irish		+cdu	
+71268	Skull-face	Robert E. Howard		ex	
+77605	The Moon of Skulls	Robert E. Howard		w	
+70540	Skulls in the stars	Robert E. Howard		+aex	
+32270	The Golden Skull: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+60614	Rat in the Skull	Rog Phillips		+!xy	
+60414	The Viking's Skull	John R. Carling		h	
+34412	A New Species of Heteromyid Rodent from the Middle Oligocene of Northeast Colorado with Remarks on the Skull	Edwin C. Galbreath		!s	
+61267	The Surgery of the Skull and Brain	Louis Bathe Rawling			9
+31759	The Infant's Skull; Or, The End of the World. A Tale of the Millennium	Eugène Sue		h	
+32499	To a Skull on My Bookshelf	Elizabeth Virginia Raplee		!o	
+44157	Entre Nous: Lectures françaises à l'usage des écoles primaires - I	Lucie Vos and others	fr	+c	6
+15626	Contes et historiettes à l'usage des jeunes enfants	Zulma Carraud	fr	cy	
+4935	Pathologie Verbale, ou Lésions de certains mots dans le cours de l'usage	Emile Littré	fr		
+39256	Petit traité des punitions et des récompenses à l'usage des maîtres et des parents	Félix Hément	fr	p	
+25839	Apologues modernes, à l'usage du Dauphin	Sylvain Maréchal	fr	+fv	
+27555	Een verlaten post	Johanna van Woude	nl	+	
+74781	De drie vrouwen in het Heilige Woud	Augusta de Wit	nl		
+18120	In de Oer-wouden van Afrika	Jules Verne	nl	a	5
+65697	De pelsjagers van de Arkansas: Tafereelen uit de wouden en prairien van Amerika	Gustave Aimard	nl	ah	
+10434	Wyandotté; Or, The Hutted Knoll: A Tale	James Fenimore Cooper		hz	
+73811	American painting and its tradition: as represented by Inness, Wyant, Martin, Homer, La Farge, Whistler…	John C. Van Dyke		hj	8
+16947	Wyandot Government: A Short Study of Tribal Society	John Wesley Powell			
+51742	The Wyandotte Convention: an address	John Alexander Martin		h	
+43924	Histoire de la civilisation égyptienne des origines à la conquête d'Alexandre	Gustave Jéquier	fr	h	5
+28379	If, Yes and Perhaps	Edward Everett Hale		u	
+16624	No and Yes	Mary Baker Eddy		qr	
+72305	The yes men of Venus	Ron Goulart		!aux	
+18892	A Thoughtless Yes	Helen H. Gardener		y	
+77719	Yes and no, Volume 1 (of 2): A tale of the day	Constantine Henry Phipps Normanby			
+77720	Yes and no, Volume 2 (of 2): A tale of the day	Constantine Henry Phipps Normanby			
+50463	Kulissien takana	Kristofer Janson	fi		
+52224	Amerikasta palatessa: Pilanäytelmä 1:ssä näytöksessä	Aapo Selja	fi	du	
+76431	Omalla konnulla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi	du	
+60785	Ollin-Mikko, Aapon-Ulla ja Ullan-Eino: Kertomus kylän takalistolta	Väinö Kataja	fi		
+34054	Sipolan Aapon kosioretki	Jussi	fi	u	
+78691	Oikealla uralla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi		
+59082	The Sense of Taste	Harry L. Hollingworth and Albert T. Poffenberger		!ps	

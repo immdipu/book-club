@@ -5,514 +5,514 @@ lets-read/3423b88e-2a7c-4444-bd99-6ea5e3784253	What Does Uncle Bobo Look Like?	L
 lets-read/166348ab-69e3-44f0-bfa0-91bb5bc695c6	Everything looks new!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/166348ab-69e3-44f0-bfa0-91bb5bc695c6/Everything-looks-new!_eng_PORTRAIT_V12024.04.03T173730+0000.pdf	https://letsread-images.hamropatro.com/TB8vjRxai-QMQes_gHvFs1UqMf8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/4ab8acd4-0820-4a43-8a87-d48b41ccdd4e.jpg
 lets-read/69bd5e94-15cd-4b82-b2e9-04ca819527fd	Look Up	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/69bd5e94-15cd-4b82-b2e9-04ca819527fd/Look-Up_eng_PORTRAIT_V12024.04.03T172420+0000.pdf	https://letsread-images.hamropatro.com/-i_uayRxEocrMxKiDXHMJv3ROU0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/dd773f0b-ff34-4171-adf9-5f3feb25a273.jpeg
 lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9c587447-b5ac-4dc0-9302-3c54af9d48dc/Kim-Looks-for-K-and-G-Words_eng_PORTRAIT_V12024.04.03T192518+0000.pdf	https://letsread-images.hamropatro.com/kjYsbO904_RcC-Bm7nIa-dvalw0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2699dbe2-1180-4caa-b6fa-8582c1086863.jpg
-74988	The tunnel thru the air: or, Looking back from 1940	William D. Gann		lrx
-36308	Songs From Alice in Wonderland and Through the Looking-Glass	Lewis Carroll		co
-27853	How the Flag Became Old Glory	Emma Look Scott		h
-25439	Looking Backward: 2000-1887	Edward Bellamy		x
-11502	An Englishman Looks at the World	H. G. Wells		
-75230	The doctor looks at literature: Psychological studies of life and letters	Joseph Collins		p
-43471	They Looked and Loved; Or, Won by Faith	Alex. McVeigh Miller		l
-69503	Looking toward sunset			o
-50237	The 'Look About You' Nature Study Books, Book 3 [of 7]	Thomas W. Hoare		+cn
-8445	Look Back on Happiness	Knut Hamsun		+
-50347	The 'Look About You' Nature Study Books, Book 4 [of 7]	Thomas W. Hoare		+cn
-50236	The 'Look About You' Nature Study Books, Book 2 [of 7]	Thomas W. Hoare		+cn
-16340	A Cynic Looks at Life	Ambrose Bierce		q
-67971	Getting ready to be a mother: a little book of information and advice for the young woman who is looking…	Carolyn Conant Van Blarcom		!
-63017	Dress and Look Slender	Jane Warren Wells		!
-23394	Look! We Have Come Through!	D. H. Lawrence		o
-72731	A drunk man looks at the thistle	Hugh MacDiarmid		!o
-15625	The Lookout Man	B. M. Bower		
-12071	The torch bearer: a look forward and back at the Woman's journal, the organ of the woman's movement	Agnes E. Ryan		h
-19963	Stop Look and Dig	George O. Smith		+!ex
-59934	Looking Back	Seymour John Fortescue		bhz
-46286	Looking Back: An Autobiography	Merrick Abner Richardson		bh
-65075	Look to the Stars	Willard E. Hawkins		!ax
-37911	The Motor Girls at Lookout Beach; Or, In Quest of the Runaways	Margaret Penrose		+ac
-71193	The doctor looks at biography: Psychological studies of life and letters	Joseph Collins		bp
-20236	Fair to Look Upon	Mary Belle Freeley		u
-50148	Looking forward: a dream of the United States of the Americas in 1999	Arthur Bird		x
-55621	Humors Looking Glasse	Samuel Rowlands		ou
-21395	The Last Look: A Tale of the Spanish Inquisition	William Henry Giles Kingston		h
-68203	Don't look now	Henry Kuttner		+!xy
-51740	Don't Look Now	Leonard Rubin		+xy
-69690	Look out for paint: A farce comedy in three acts	Cornelius Shea		+du
-26885	The Looking-Glass for the Mind; or, Intellectual Mirror	M. Berquin		cy
-75017	Look on the sunny side: and other sketches	Ruth Lamb		y
-15222	Looking Seaward Again	Walter Runciman Runciman		ay
-59330	Looking Further Forward	Richard Michaelis		x
-34242	Chattanooga or Lookout Mountain and Missionary Ridge from Moccasin Point	Bradford Ripley Wood		hz
-71383	The look of the thing and other stories	A. L. O. E.		+ry
-65875	Point Park, Lookout Mountain and Chattanooga Battlefields	United States. National Park Service		hz
-77807	Gods of the lightning; Outside looking in	Maxwell Anderson and others		!
-78884	The looker-on: A romance of journalistic London	William Le Queux		
+74988	The tunnel thru the air: or, Looking back from 1940	William D. Gann		lrx	
+36308	Songs From Alice in Wonderland and Through the Looking-Glass	Lewis Carroll		co	8
+27853	How the Flag Became Old Glory	Emma Look Scott		h	2
+25439	Looking Backward: 2000-1887	Edward Bellamy		x	
+11502	An Englishman Looks at the World	H. G. Wells			
+75230	The doctor looks at literature: Psychological studies of life and letters	Joseph Collins		p	2
+43471	They Looked and Loved; Or, Won by Faith	Alex. McVeigh Miller		l	
+69503	Looking toward sunset			o	8
+50237	The 'Look About You' Nature Study Books, Book 3 [of 7]	Thomas W. Hoare		+cn	4
+8445	Look Back on Happiness	Knut Hamsun		+	
+50347	The 'Look About You' Nature Study Books, Book 4 [of 7]	Thomas W. Hoare		+cn	5
+50236	The 'Look About You' Nature Study Books, Book 2 [of 7]	Thomas W. Hoare		+cn	3
+16340	A Cynic Looks at Life	Ambrose Bierce		q	
+67971	Getting ready to be a mother: a little book of information and advice for the young woman who is looking…	Carolyn Conant Van Blarcom		!	8
+63017	Dress and Look Slender	Jane Warren Wells		!	7
+23394	Look! We Have Come Through!	D. H. Lawrence		o	
+72731	A drunk man looks at the thistle	Hugh MacDiarmid		!o	
+15625	The Lookout Man	B. M. Bower			
+12071	The torch bearer: a look forward and back at the Woman's journal, the organ of the woman's movement	Agnes E. Ryan		h	
+19963	Stop Look and Dig	George O. Smith		+!ex	
+59934	Looking Back	Seymour John Fortescue		bhz	2
+46286	Looking Back: An Autobiography	Merrick Abner Richardson		bh	2
+65075	Look to the Stars	Willard E. Hawkins		!ax	
+37911	The Motor Girls at Lookout Beach; Or, In Quest of the Runaways	Margaret Penrose		+ac	
+71193	The doctor looks at biography: Psychological studies of life and letters	Joseph Collins		bp	3
+20236	Fair to Look Upon	Mary Belle Freeley		u	
+50148	Looking forward: a dream of the United States of the Americas in 1999	Arthur Bird		x	
+55621	Humors Looking Glasse	Samuel Rowlands		ou	
+21395	The Last Look: A Tale of the Spanish Inquisition	William Henry Giles Kingston		h	
+68203	Don't look now	Henry Kuttner		+!xy	
+51740	Don't Look Now	Leonard Rubin		+xy	
+69690	Look out for paint: A farce comedy in three acts	Cornelius Shea		+du	
+26885	The Looking-Glass for the Mind; or, Intellectual Mirror	M. Berquin		cy	3
+75017	Look on the sunny side: and other sketches	Ruth Lamb		y	
+15222	Looking Seaward Again	Walter Runciman Runciman		ay	
+59330	Looking Further Forward	Richard Michaelis		x	
+34242	Chattanooga or Lookout Mountain and Missionary Ridge from Moccasin Point	Bradford Ripley Wood		hz	
+71383	The look of the thing and other stories	A. L. O. E.		+ry	
+65875	Point Park, Lookout Mountain and Chattanooga Battlefields	United States. National Park Service		hz	
+77807	Gods of the lightning; Outside looking in	Maxwell Anderson and others		!	
+78884	The looker-on: A romance of journalistic London	William Le Queux			
 lets-read/db1066b7-767a-462e-9e41-bceaae36f116	The Greedy Little Octopus	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/db1066b7-767a-462e-9e41-bceaae36f116/ប៉ុន្តែខ្ញុំនៅតែឃ្លាន_eng_PORTRAIT_V12024.04.03T134732+0000.pdf	https://letsread-images.hamropatro.com/68RaWqDpw1rLxbhXrXeNS9C-ePc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/e8a2c583-08af-4fcc-9529-fa0a97f442bf.jpg
-268	The Octopus : A Story of California	Frank Norris		+
-49948	The Catholic World, Vol. 16, October 1872-March 1873			hr
-63593	Outing; Vol. XIII.; October, 1888 to March, 1889			
-25633	Blackwood's Edinburgh Magazine - Volume 62, No. 384, October 1847			
-46091	The Octoroon; or, Life in Louisiana. A Play in Five acts	Dion Boucicault		+d
-4124	Diary of Samuel Pepys — Volume 08: October/November/December 1660	Samuel Pepys		+bh
-23240	Blackwood's Edinburgh Magazine, No. CCCXXXVI. October, 1843. Vol. LIV.			q
-43524	The Catholic World, Vol. 10, October, 1869 to March, 1870			hqr
-59364	The Catholic World, Vol. 26, October, 1877, to March, 1878			hqr
-47296	The Popular Science Monthly, October, 1900			hs
-43842	McClure's Magazine, Vol. XXXI, No. 6, October, 1908			bj
-41411	Harper's New Monthly Magazine, Vol. III, No. XVII, October 1851			hz
-27693	Little Folks (October 1884)			+cy
-56022	The Catholic World, Vol. 20, October 1874‐March 1875			oqr
-16360	Scientific American Supplement, No. 561, October 2, 1886			s
-48046	Farnham's Travels in the Great Western Prairies, etc., part 1, May 21-October 16, 1839	Thomas Jefferson Farnham		aht
-11734	Scientific American Supplement, No. 460, October 25, 1884			s
-40068	The Catholic World, Vol. 02, October, 1865 to March, 1866			hr
-51196	The Chautauquan, Vol. 04, October 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hqs
-49711	The National Geographic Magazine, Vol. I., No. 1, October, 1888			t
-11647	Scientific American Supplement, No. 458, October 11, 1884			s
-33452	Harper's New Monthly Magazine, No. V, October, 1850, Volume I.			
-29882	Astounding Stories of Super-Science, October, 1930			!axy
-51032	The Catholic World, Vol. 18, October, 1873, to March, 1874.			r
-39459	The Contemporary Review, Volume 36, October 1879			hz
-48889	The Catholic World, Vol. 14, October 1871-March 1872			or
-54617	The Catholic World, Vol. 22, October, 1875, to March, 1876			r
-49425	The Wide World Magazine, Vol. 22, No. 127, October to March, 1909			at
-25216	The Atlantic Monthly, Volume 18, No. 108, October, 1866			o
-55218	The Chautauquan, Vol. 05, October 1884, No. 1	Chautauqua Literary and Scientific Circle and Chautauqua Institution		s
-29200	Harper's Young People, October 19, 1880			cy
-43032	The Catholic World, Vol. 04, October, 1866 to March, 1867			qr
-27717	Buchanan's Journal of Man, October 1887			pq
-55841	The Catholic World, Vol. 06, October, 1867 to March, 1868.			r
-45318	The Knickerbocker, Vol. 10, No. 4, October 1837			h
-56631	The Catholic World, Vol. 08, October, 1868, to March, 1869.			hr
-45765	Harper's New Monthly Magazine, Vol. V, No. XXIX., October, 1852			hr
-47017	Ainslee's magazine, Volume 16, No. 3, October, 1905			+y
-32733	The Journal of Lieut. John L. Hardenbergh of the Second New York Continental Regiment from May 1 to October 3…	John Leonard Hardenbergh		bhz
-46710	Appletons' Popular Science Monthly, October 1899			q
-4192	Diary of Samuel Pepys — Volume 68: September/October 1668	Samuel Pepys		bh
-52131	The Mentor: The Yosemite Valley, Vol 4, Num. 16, Serial No. 116, October 2, 1916	Dwight L. Elmendorf		hnt
-55383	Graham's Magazine, Vol. XXXV, No. 4, October 1849			oy
-55031	October, and Other Poems; with Occasional Verses on the War	Robert Bridges		o
-56955	Catholic World, Vol. 24, October, 1876, to March, 1877			hqr
-13964	Lippincott's Magazine of Popular Literature and Science, Volume 12, No. 31, October, 1873			ht
-67730	Farnham's Travels in the Great Western Prairies, etc., part 2, October 21-December 4, 1839	Thomas Jefferson Farnham and Pierre-Jean de Smet		ht
-14989	Scientific American Supplement No. 822, October 3, 1891			s
-26005	Armour's Monthly Cook Book, Volume 2, No. 12, October 1913			k
-987	The Scientific Monthly, October to December, 1915			s
-52411	The southern literary messenger, Vol. I., No. 2, October, 1834			o
-38701	Notes and Queries, Vol. IV, Number 101, October 4, 1851			h
-45360	Punch, or the London Charivari, Vol. 109, October 26, 1895			u
-54031	Graham's Magazine, Vol. XXXVII, No. 4, October 1850			jo
-54589	The American Missionary — Volume 33, No. 10, October, 1879			hr
-47579	Birds and All Nature, Vol. 4, No. 4, October 1898			n
-19996	The Atlantic Monthly, Volume 16, No. 96, October 1865			o
-8296	Scientific American Supplement, No. 303, October 22, 1881			s
-36564	The International Monthly, Volume 4, No. 3, October, 1851			j
-45810	Over Periscope Pond: Letters from two American girls in Paris October 1916-January 1918	Esther Sayles Root and Marjorie Crocker		!bh
-11459	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 396, October 31, 1829			hjot
-54628	The History Teacher's Magazine, Vol. I, No. 2, October, 1909			h
-17466	St. Nicholas Magazine for Boys and Girls, Vol. 5, October 1878, No. 12			coy
-49642	The Girl's Own Paper, Vol. XX, No. 983, October 29, 1898			cy
-13641	The American Missionary — Volume 42, No. 10, October, 1888			hr
-46603	The Irish Ecclesiastical Record, Volume 1, October, 1864			h
-4160	Diary of Samuel Pepys — Volume 39: October 1665	Samuel Pepys		bh
-4151	Diary of Samuel Pepys — Volume 31: October/November 1664	Samuel Pepys		+bh
-72133	The octopus: or, The "devil-fish" of fiction and of fact	Henry Lee		fsv
-19093	Lippincott's Magazine of Popular Literature and Science, Volume 22. October, 1878.			hj
-39676	Blackwood's Edinburgh Magazine, Vol. 64 No. 396 October 1848			
-11863	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 572, October 20, 1832			
-47752	Graham's Magazine, Vol. XLI, No. 4, October 1852			o
-29110	Blackwood's Edinburgh Magazine, Volume 58, Number 360, October 1845			hq
-6413	From October to Brest-Litovsk	Leon Trotsky		h
-45087	Punch, or the London Charavari, Volume 93, October 8, 1887			du
-69706	Proceedings [of the] fourth National Conservation Congress [at] Indianapolis, October 1-4, 1912	United States. National Conservation Congress		h
-24531	The Continental Monthly, Vol. 2 No 4, October, 1862			h
-16361	Lippincott's Magazine of Popular Literature and Science, October, 1877. Vol XX - No. 118			ht
-18293	The Girl's Own Paper, Vol. VIII, No. 354, October 9, 1886			co
-48540	Birds and Nature Vol. 08, No. 3, October 1900			no
-49392	Harper's Young People, October 11, 1881			acy
-49982	Birds and Nature, Vol. 10 No. 3 [October 1901]			no
-28138	The Nursery, October 1877, Vol. XXII. No. 4			+coy
-46339	The Fantasy Fan, October 1933			!xy
-4168	Diary of Samuel Pepys — Volume 46: October 1666	Samuel Pepys		bh
-49179	The Girl's Own Paper, Vol. XX, No. 979, October 1, 1898			h
-28092	Punch or the London Charivari, Vol. 147, October 7, 1914			hu
-15666	The American Missionary — Volume 48, No. 10, October, 1894			hr
-30116	Graham's Magazine Vol XXXIII No. 4 October 1848			o
-14631	The American Missionary — Volume 44, No. 10, October, 1890			hr
-48106	Birds and All Nature, Vol. 6, No. 3, October 1899			n
-73219	The American Red Cross Bulletin (Vol. IV, No. 4, October 1909)	American National Red Cross		h
-16159	The American Missionary — Volume 43, No. 10, October, 1889			hr
-42159	The Nursery, October 1881, Vol. XXX			+c
-55790	Captain Billy's Whiz Bang, Vol. 2. No. 13, October, 1920			ouy
-55069	The American Missionary — Volume 34, No. 10, October, 1880			hr
-4181	Diary of Samuel Pepys — Volume 58: October 1667	Samuel Pepys		bh
-44618	Blackwood's Edinburgh Magazine, Vol. 68, No 420, October 1850			h
-49571	The Girl's Own Paper, Vol. XX, No. 982, October 22, 1898			+h
-53377	The American Missionary — Volume 32, No. 10, October, 1878			hr
-55299	The Forum, October 1914			hz
-15232	Notes and Queries, Number 51, October 19, 1850			
-55412	A list of books published by Chatto & Windus, October 1892	Chatto & Windus		+
-11222	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 395, October 24, 1829			o
-15926	The Bay State Monthly — Volume 2, No. 1, October, 1884			bh
-27538	Notes and Queries, No. 209, October 29 1853			h
-4136	Diary of Samuel Pepys — Volume 18: September/October 1662	Samuel Pepys		bh
-55498	Homer Martin, a Reminiscence, October 28, 1836-February 12, 1897	Elizabeth Gilbert Martin		bj
-14987	The Brochure Series of Architectural Illustration, Vol. 01, No. 10, October 1895.			j
-36530	Blackwood's Edinburgh Magazine, Volume 60, No. 372, October 1846			no
-16087	The Atlantic Monthly, Volume 14, No. 84, October, 1864			ahz
-22624	Notes and Queries, Number 52, October 26, 1850			fhv
-49587	Harper's Young People, October 18, 1881			ach
-12468	Punch, or the London Charivari, Volume 99, October 25, 1890			u
-11245	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 393, October 10, 1829			h
-11358	The Atlantic Monthly, Volume 08, No. 48, October, 1861			ht
-15838	The Atlantic Monthly, Volume 12, No. 72, October, 1863			
-28712	The American Missionary — Volume 54, No. 04, October, 1900			hr
-40047	Punch, or the London Charivari, Vol. 107, October 20, 1894			ou
-39351	Punch, or the London Charivari, October 21st 1893			+dou
-49241	The Girl's Own Paper, Vol. XX, No. 981, October 15, 1898			
-56587	The American Missionary — Volume 35, No. 10, October, 1881			hr
-29264	Diary from November 12, 1862, to October 18, 1863	Adam Gurowski		bhz
-40944	Program for October 1929: The Wyoming Valley Woman's Club of Wilkes-Barre	Wyoming Valley Woman's Club		h
-50704	The National Geographic Magazine, Vol. I., No. 4, October, 1889			hns
-11281	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 334, October 4, 1828			jo
-33929	Dixmude: The epic of the French marines (October 17-November 10, 1914)	Charles Le Goffic		hz
-4143	Diary of Samuel Pepys — Volume 24: September/October 1663	Samuel Pepys		bh
-10447	October Vagabonds	Richard Le Gallienne		t
-10077	The Atlantic Monthly, Volume 10, No. 60, October, 1862			h
-26767	Notes and Queries, Number 208, October 22, 1853			
-27006	Notes and Queries, Number 207, October 15, 1853			fhv
-51679	The Unpopular Review, Vol. 2, No. 4, October-December 1914, including Vol. 2 Index			
-53737	L'Illustration, No. 3736, 10 Octobre 1914		fr	hz
-66551	The Little Review, October 1915 (Vol. 2, No. 7)			!jo
-15889	Scientific American Supplement, No. 613, October 1, 1887			s
-18195	The Girl's Own Paper, Vol. VIII: No. 353, October 2, 1886.			c
-18414	The Girl's Own Paper, Vol. VIII, No. 355, October 16, 1886			!c
-30144	Discours par Maximilien Robespierre — 21 octobre 1789-1er juillet 1794	Maximilien Robespierre	fr	h
-23802	The Arena, Volume 4, No. 23, October, 1891			
-14057	Punch, or the London Charivari, Volume 101, October 24, 1891			u
-14931	Punch, or the London Charivari, Volume 1, October 9, 1841			du
-38270	The Atlantic Monthly, Volume 20, No. 120, October, 1867			y
-46770	'Neath Verdun, August-October, 1914	Maurice Genevoix		+!hz
-10047	Punchinello, Volume 2, No. 29, October 15, 1870			eu
-16323	The Continental Monthly, Vol. 4, No. 4, October, 1863			h
-18395	The Girl's Own Paper, Vol. VIII: No. 356, October 23, 1886.			cy
-47514	L'Illustration, No. 1599, 18 Octobre 1873		fr	hz
-46506	A Catalogue of Books and Announcements of Methuen and Company, October 1902	Methuen & Co.		
-47916	The Brochure Series of Architectural Illustration, vol. 06, No. 10, October 1900			hj
-52931	Pulp and Paper Magazine, Vol. XIII, No. 20, October 15, 1916			
-10435	The Atlantic Monthly, Volume 02, No. 12, October, 1858			o
-10711	Punch, or the London Charivari, Volume 153, October 3, 1917			u
-11076	Punch, or the London Charivari, Volume 153, October 24, 1917			u
-27421	Punch or the London Charivari, October 10, 1920			u
-45693	Blackwood's Edinburgh Magazine, Volume 66, No. 408, October 1849			
-55446	L'Illustration, No. 3739, 31 Octobre 1914		fr	hz
-63149	The Century Illustrated Monthly Magazine, October, 1913			
-9381	The Atlantic Monthly, Volume 04, No. 24, October, 1859			o
-77856	The war of Antichrist with the Church and Christian civilization: Lectures delivered in Edinburgh in October…	George F. Dillon		
-38864	Notes and Queries, Vol. IV, Number 103, October 18, 1851			h
-46930	Punch, or the London Charivari, Vol. 109, October 5th 1895			u
-47552	L'Illustration, No. 1600, 25 octobre 1873		fr	h
-76024	St. Nicholas, Vol. 13, No. 12, October 1886			abcoy
-18501	The Girl's Own Paper, Vol. VIII, No. 357, October 30, 1886			cy
-49185	The Girl's Own Paper, Vol. XX, No. 980, October 8, 1898			c
-54252	The Irish Penny Journal, Vol. 1 No. 15, October 10, 1840			fhov
-13994	Punch, or the London Charivari, Volume 101, October 10, 1891			ou
-37796	A Catalogue of Books Published by Methuen and Co., October 1909	Methuen & Co.		+
-10854	The Atlantic Monthly, Volume 06, No. 36, October, 1860			t
-4129	Diary of Samuel Pepys — Volume 12: September/October 1661	Samuel Pepys		bh
-71983	The Cornhill Magazine (vol. XLI, no. 244 new series, October 1916)			
-11456	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 392, October 3, 1829			o
-11864	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 570, October 13, 1832			hot
-12306	Punch, or the London Charivari, Volume 99, October 4, 1890			u
-11903	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 573, October 27, 1832			hjo
-38773	Notes and Queries, Vol. IV, Number 102, October 11, 1851			fhv
-44020	Punch, or the London Charivari, Vol. 105, October 14th 1893			+u
-14007	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 569, October 6, 1832			
-54258	The Irish Penny Journal, Vol. 1 No. 16, October 17, 1840			fhv
-11491	Punch, or the London Charivari, Volume 153, October 31, 1917			hu
-49454	The Mentor: Reclaiming the Desert, Vol. 6, Num. 17, Serial No. 165, October 15, 1918	C. J. Blanchard		hs
-54087	L'Illustration, No. 3737, 17 Octobre 1914		fr	hz
-16522	The Nursery, No. 106, October, 1875. Vol. XVIII.			+c
-69545	Oliver October	George Barr McCutcheon		+
-71845	The Philistine: a periodical of protest (Vol. III, No. 5, October 1896)			
-67995	Graham's Magazine, Vol. XXI, No. 4, October 1842			oy
-47606	Punch, or the London Charivari, Vol. 109, October 19 1895			u
-7992	Better Homes in America: Plan Book for Demonstration Week October 9 to 14, 1922	Marie Mattingly Meloney		h
-20779	Punch, or the London Charivari, Volume 159, October 27, 1920			ouy
-29395	Lippincott's Magazine of Popular Literature and Science, Vol. 26, October, 1880			aht
-45393	Rückreise von Java nach Europa mit der sogenannten englischen Überlandpost im September und October 1848	Franz Wilhelm Junghuhn	de	ht
-11246	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 394, October 17, 1829			u
-46784	Punch, Or the London Charivari, Volume 107, October 27th, 1894			+u
-27005	Notes and Queries, Number 206, October 8, 1853			h
-24941	The Nursery, October 1873, Vol. XIV. No. 4			+coy
-64333	The Little Review, October 1914 (Vol. 1, No. 7)			!o
-67422	The black cat, vol. I, no. 1, October 1895			y
-75032	Blackwood's Edinburgh Magazine, Vol. 76, No. 468, October, 1854			qrs
-14932	Punch, or the London Charivari, Volume 1, October 16, 1841			u
-45646	Punch, or the London Charivari, Volume 107, October 6, 1894			+u
-46360	Punch, or the London Charivari, Volume 107, October 13, 1894			u
-49719	Harper's Young People, October 25, 1881			coy
-13480	Notes and Queries, Number 49, October 5, 1850			h
-10036	Punchinello, Volume 2, No. 28, October 8, 1870			u
-14509	Lippincott's Magazine, October 1885			
-31495	The Wailing Octopus: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-55753	The Review, Vol. 1, No. 10, October, 1911			p
-11369	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 280, October 27, 1827			do
-10721	Punch, or the London Charivari, Volume 153, October 10, 1917			hu
-54290	The Irish Penny Journal, Vol. 1 No. 18, October 31, 1840			fv
-14934	Punch, or the London Charivari, Volume 1, October 30, 1841			du
-39362	Punch, or the London Charivari, October 28th 1893			+u
-47370	Punch, or the London Charivari, Vol. 109, October 12, 1895			u
-64518	Short Stories. Early October, 1923			+y
-38926	Notes and Queries, Vol. IV, Number 104, October 25, 1851			h
-68338	Nick Carter Stories No. 160, October 2, 1915: The Yellow Label; or, Nick Carter and the Society Looters.	Nicholas Carter		+e
-49360	Harper's Young People, October 4, 1881			acoy
-54238	The Irish Penny Journal, Vol. 1 No. 14, October 3, 1840			hj
-75329	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 148, Vol. III, October 30, 1886			aht
-74318	The southern literary messenger, Vol. II., No. 11, October, 1836			ho
-15945	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 279, October 20, 1827			ho
-10903	Punch, or the London Charivari, Volume 153, October 17, 1917			hu
-12467	Punch, or the London Charivari, Volume 99, October 11, 1890			u
-57984	Scribner's Magazine, Volume 26, October 1899			h
-68136	Address of President Roosevelt at Cairo, Illinois, October 3, 1907	Theodore Roosevelt		h
-14933	Punch, or the London Charivari, Volume 1, October 23, 1841			du
-14930	Punch, or the London Charivari, Volume 1, October 2, 1841			u
-29180	Harper's Young People, October 12, 1880			cy
-15751	A Selection of Books Published by Methuen and Co. Ltd., October 1910	Methuen & Co.		
-13551	Notes and Queries, Number 50, October 12, 1850			
-54267	The Irish Penny Journal, Vol. 1 No. 17, October 24, 1840			fhv
-10091	Punchinello, Volume 2, No. 31, October 29, 1870			u
-65148	Graham's Magazine, Vol. XIX, No. 4, October 1841			o
-15935	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 276, October 6, 1827			dhjo
-15944	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 277, October 13, 1827			
-75204	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 146, vol. III, October 16, 1886			
-10092	Punchinello, Volume 2, No. 30, October 22, 1870			u
-11282	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 336, October 18, 1828			hos
-36886	McClure's Magazine, Vol. 1, No. 5, October 1893			
-15594	Punch, or the London Charivari, Volume 103, October 22, 1892			u
-47851	The Knickerbocker, Vol. 22, No. 4, October 1843			y
-36350	The American Missionary — Volume 39, No. 10, October, 1885			h
-39332	Punch, or the London Charivari, Vol. 105 October 7, 1893			u
-68119	Address of President Roosevelt at Keokuk, Iowa, October 1, 1907	Theodore Roosevelt		h
-28324	Supplement to "Punch, Or The London Charivari."—October 14, 1914			hu
-50183	Chambers's Journal of Popular Literature, Science, and Art, No. 720, October 13, 1877			
-28673	The Christian Foundation, Or, Scientific and Religious Journal, Volume I, No. 10. October, 1880			r
-47414	L'Illustration, No. 1597, 4 octobre 1873		fr	h
-68189	Independence: Rectorial address delivered at St. Andrews October 10, 1923	Rudyard Kipling		q
-10035	Punchinello, Volume 2, No. 27, October 1, 1870			u
-28360	Punch, or the London Charivari, Vol. 147, October 14, 1914			ehu
-74484	The Octoroon	M. E. Braddon		
-58187	The American Bee Journal, Vol. VI, No. 4, October 1870			n
-16031	The Great Round World and What Is Going On In It, Vol. 1, No. 50, October 21, 1897			h
-75211	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 147, vol. III, October 23, 1886			fhv
-64940	The Fantasy Fan, Volume 2, Number 2, October 1934			!oxy
-15453	Punch, or the London Charivari, Volume 103, October 15, 1892			+u
-12438	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 335, October 11, 1828			hjno
-29238	Harper's Young People, October 26, 1880			cy
-61188	The Kansas University Quarterly, Vol. I, No. 2, October 1892			m
-15605	Punch, or the London Charivari, Volume 103, October 29, 1892			u
-15439	Punch, or the London Charivari, Volume 103, October 1, 1892			u
-72571	Munsey's Magazine, Vol. VI, No. 1, October 1891			h
-62454	Trotwood's Monthly, Vol. I, No. 1, October 1905			nos
-39327	L'Illustration, No. 0034, 21 Octobre 1843		fr	h
-47477	L'Illustration, No. 1598, 11 octobre 1873		fr	h
-16030	The Great Round World and What Is Going On In It, Vol. 1, No. 49, October 14, 1897			h
-34262	Octavia, the Octoroon	J. F. Lee		h
-11500	De val van Antwerpen (october 1914)	Jozef Muls	nl	!hz
-58888	Graham's Magazine, Vol. XXXI, No. 4, October 1847			oy
-68405	The Philistine: a periodical of protest (Vol. I, No. 5, October 1895)			u
-16032	The Great Round World and What Is Going On In It, Vol. 1, No. 51, October 28, 1897			hz
-72940	The magazine of history with notes and queries, Vol. II, No. 4, October 1905			hz
-74501	Chambers's journal of popular literature, science, and art, fifth series, no. 145, vol. III, October 9, 1886			
-13995	Punch, or the London Charivari, Volume 101, October 3, 1891			du
-68181	Address of President Roosevelt at St. Louis, Missouri, October 2, 1907	Theodore Roosevelt		h
-16029	The Great Round World and What Is Going On In It, Vol. 1, No. 48, October 7, 1897			hz
-74500	Chambers's journal of popular literature, science, and art, fifth series, no. 144, vol. III, October 2, 1886			
-19382	Punch, or the London Charivari, Volume 159, October 13, 1920			u
-76964	Blackwood's Edinburgh Magazine, Vol. 70, No. 432, October, 1851			
-66199	Notes and Queries, Number 205, October 1, 1853			
-78522	Samhain, Issue 1, October 1901			
-31048	A battery at close quarters: a paper read before the Ohio Commandery of the Loyal Legion, October 6, 1909	Henry M. Neil		hz
-39405	L'Illustration, No. 0035, 28 Octobre 1843		fr	
-15441	Punch, or the London Charivari, Volume 103, October 8, 1892			u
-14053	Punch, or the London Charivari, Volume 101, October 17, 1891			dou
-33161	Harper's Round Table, October 22, 1895			ac
-39117	L'Illustration, No. 0033, 14 Octobre 1843		fr	h
-11336	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 337, October 25, 1828			o
-78460	The great oil octopus			
-33158	Harper's Round Table, October 8, 1895			ay
-33181	Harper's Round Table, October 29, 1895			+acfv
-32247	The Battle of Allatoona, October 5th, 1864	William Ludlow		hz
-74184	The negro workers: address delivered Tuesday, October 30, 1923, at Commonwealth Casino, 135th Street and…	Eugene V. Debs		
-29174	Harper's Young People, October 5, 1880			ac
-38987	L'Illustration, No. 0032, 7 Octobre 1843		fr	h
-68019	The Yale Literary Magazine (Vol. LXXXVIII, No. 1, October 1922)			oy
+268	The Octopus : A Story of California	Frank Norris		+	
+49948	The Catholic World, Vol. 16, October 1872-March 1873			hr	
+63593	Outing; Vol. XIII.; October, 1888 to March, 1889				
+25633	Blackwood's Edinburgh Magazine - Volume 62, No. 384, October 1847				
+46091	The Octoroon; or, Life in Louisiana. A Play in Five acts	Dion Boucicault		+d	
+4124	Diary of Samuel Pepys — Volume 08: October/November/December 1660	Samuel Pepys		+bh	
+23240	Blackwood's Edinburgh Magazine, No. CCCXXXVI. October, 1843. Vol. LIV.			q	
+43524	The Catholic World, Vol. 10, October, 1869 to March, 1870			hqr	
+59364	The Catholic World, Vol. 26, October, 1877, to March, 1878			hqr	
+47296	The Popular Science Monthly, October, 1900			hs	
+43842	McClure's Magazine, Vol. XXXI, No. 6, October, 1908			bj	4
+41411	Harper's New Monthly Magazine, Vol. III, No. XVII, October 1851			hz	
+27693	Little Folks (October 1884)			+cy	2
+56022	The Catholic World, Vol. 20, October 1874‐March 1875			oqr	
+16360	Scientific American Supplement, No. 561, October 2, 1886			s	
+48046	Farnham's Travels in the Great Western Prairies, etc., part 1, May 21-October 16, 1839	Thomas Jefferson Farnham		aht	
+11734	Scientific American Supplement, No. 460, October 25, 1884			s	10
+40068	The Catholic World, Vol. 02, October, 1865 to March, 1866			hr	
+51196	The Chautauquan, Vol. 04, October 1883	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hqs	
+49711	The National Geographic Magazine, Vol. I., No. 1, October, 1888			t	
+11647	Scientific American Supplement, No. 458, October 11, 1884			s	9
+33452	Harper's New Monthly Magazine, No. V, October, 1850, Volume I.				
+29882	Astounding Stories of Super-Science, October, 1930			!axy	
+51032	The Catholic World, Vol. 18, October, 1873, to March, 1874.			r	
+39459	The Contemporary Review, Volume 36, October 1879			hz	
+48889	The Catholic World, Vol. 14, October 1871-March 1872			or	
+54617	The Catholic World, Vol. 22, October, 1875, to March, 1876			r	
+49425	The Wide World Magazine, Vol. 22, No. 127, October to March, 1909			at	8
+25216	The Atlantic Monthly, Volume 18, No. 108, October, 1866			o	
+55218	The Chautauquan, Vol. 05, October 1884, No. 1	Chautauqua Literary and Scientific Circle and Chautauqua Institution		s	
+29200	Harper's Young People, October 19, 1880			cy	
+43032	The Catholic World, Vol. 04, October, 1866 to March, 1867			qr	
+27717	Buchanan's Journal of Man, October 1887			pq	
+55841	The Catholic World, Vol. 06, October, 1867 to March, 1868.			r	
+45318	The Knickerbocker, Vol. 10, No. 4, October 1837			h	
+56631	The Catholic World, Vol. 08, October, 1868, to March, 1869.			hr	
+45765	Harper's New Monthly Magazine, Vol. V, No. XXIX., October, 1852			hr	3
+47017	Ainslee's magazine, Volume 16, No. 3, October, 1905			+y	
+32733	The Journal of Lieut. John L. Hardenbergh of the Second New York Continental Regiment from May 1 to October 3…	John Leonard Hardenbergh		bhz	
+46710	Appletons' Popular Science Monthly, October 1899			q	
+4192	Diary of Samuel Pepys — Volume 68: September/October 1668	Samuel Pepys		bh	
+52131	The Mentor: The Yosemite Valley, Vol 4, Num. 16, Serial No. 116, October 2, 1916	Dwight L. Elmendorf		hnt	
+55383	Graham's Magazine, Vol. XXXV, No. 4, October 1849			oy	2
+55031	October, and Other Poems; with Occasional Verses on the War	Robert Bridges		o	
+56955	Catholic World, Vol. 24, October, 1876, to March, 1877			hqr	
+13964	Lippincott's Magazine of Popular Literature and Science, Volume 12, No. 31, October, 1873			ht	
+67730	Farnham's Travels in the Great Western Prairies, etc., part 2, October 21-December 4, 1839	Thomas Jefferson Farnham and Pierre-Jean de Smet		ht	2
+14989	Scientific American Supplement No. 822, October 3, 1891			s	
+26005	Armour's Monthly Cook Book, Volume 2, No. 12, October 1913			k	
+987	The Scientific Monthly, October to December, 1915			s	
+52411	The southern literary messenger, Vol. I., No. 2, October, 1834			o	
+38701	Notes and Queries, Vol. IV, Number 101, October 4, 1851			h	
+45360	Punch, or the London Charivari, Vol. 109, October 26, 1895			u	
+54031	Graham's Magazine, Vol. XXXVII, No. 4, October 1850			jo	2
+54589	The American Missionary — Volume 33, No. 10, October, 1879			hr	
+47579	Birds and All Nature, Vol. 4, No. 4, October 1898			n	
+19996	The Atlantic Monthly, Volume 16, No. 96, October 1865			o	
+8296	Scientific American Supplement, No. 303, October 22, 1881			s	6
+36564	The International Monthly, Volume 4, No. 3, October, 1851			j	
+45810	Over Periscope Pond: Letters from two American girls in Paris October 1916-January 1918	Esther Sayles Root and Marjorie Crocker		!bh	
+11459	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 396, October 31, 1829			hjot	
+54628	The History Teacher's Magazine, Vol. I, No. 2, October, 1909			h	
+17466	St. Nicholas Magazine for Boys and Girls, Vol. 5, October 1878, No. 12			coy	2
+49642	The Girl's Own Paper, Vol. XX, No. 983, October 29, 1898			cy	
+13641	The American Missionary — Volume 42, No. 10, October, 1888			hr	
+46603	The Irish Ecclesiastical Record, Volume 1, October, 1864			h	
+4160	Diary of Samuel Pepys — Volume 39: October 1665	Samuel Pepys		bh	
+4151	Diary of Samuel Pepys — Volume 31: October/November 1664	Samuel Pepys		+bh	
+72133	The octopus: or, The "devil-fish" of fiction and of fact	Henry Lee		fsv	
+19093	Lippincott's Magazine of Popular Literature and Science, Volume 22. October, 1878.			hj	4
+39676	Blackwood's Edinburgh Magazine, Vol. 64 No. 396 October 1848				
+11863	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 572, October 20, 1832				
+47752	Graham's Magazine, Vol. XLI, No. 4, October 1852			o	4
+29110	Blackwood's Edinburgh Magazine, Volume 58, Number 360, October 1845			hq	
+6413	From October to Brest-Litovsk	Leon Trotsky		h	
+45087	Punch, or the London Charavari, Volume 93, October 8, 1887			du	3
+69706	Proceedings [of the] fourth National Conservation Congress [at] Indianapolis, October 1-4, 1912	United States. National Conservation Congress		h	
+24531	The Continental Monthly, Vol. 2 No 4, October, 1862			h	
+16361	Lippincott's Magazine of Popular Literature and Science, October, 1877. Vol XX - No. 118			ht	5
+18293	The Girl's Own Paper, Vol. VIII, No. 354, October 9, 1886			co	
+48540	Birds and Nature Vol. 08, No. 3, October 1900			no	
+49392	Harper's Young People, October 11, 1881			acy	
+49982	Birds and Nature, Vol. 10 No. 3 [October 1901]			no	
+28138	The Nursery, October 1877, Vol. XXII. No. 4			+coy	
+46339	The Fantasy Fan, October 1933			!xy	
+4168	Diary of Samuel Pepys — Volume 46: October 1666	Samuel Pepys		bh	
+49179	The Girl's Own Paper, Vol. XX, No. 979, October 1, 1898			h	
+28092	Punch or the London Charivari, Vol. 147, October 7, 1914			hu	2
+15666	The American Missionary — Volume 48, No. 10, October, 1894			hr	
+30116	Graham's Magazine Vol XXXIII No. 4 October 1848			o	
+14631	The American Missionary — Volume 44, No. 10, October, 1890			hr	
+48106	Birds and All Nature, Vol. 6, No. 3, October 1899			n	
+73219	The American Red Cross Bulletin (Vol. IV, No. 4, October 1909)	American National Red Cross		h	5
+16159	The American Missionary — Volume 43, No. 10, October, 1889			hr	
+42159	The Nursery, October 1881, Vol. XXX			+c	
+55790	Captain Billy's Whiz Bang, Vol. 2. No. 13, October, 1920			ouy	
+55069	The American Missionary — Volume 34, No. 10, October, 1880			hr	
+4181	Diary of Samuel Pepys — Volume 58: October 1667	Samuel Pepys		bh	
+44618	Blackwood's Edinburgh Magazine, Vol. 68, No 420, October 1850			h	
+49571	The Girl's Own Paper, Vol. XX, No. 982, October 22, 1898			+h	
+53377	The American Missionary — Volume 32, No. 10, October, 1878			hr	
+55299	The Forum, October 1914			hz	
+15232	Notes and Queries, Number 51, October 19, 1850				
+55412	A list of books published by Chatto & Windus, October 1892	Chatto & Windus		+	
+11222	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 395, October 24, 1829			o	
+15926	The Bay State Monthly — Volume 2, No. 1, October, 1884			bh	
+27538	Notes and Queries, No. 209, October 29 1853			h	
+4136	Diary of Samuel Pepys — Volume 18: September/October 1662	Samuel Pepys		bh	
+55498	Homer Martin, a Reminiscence, October 28, 1836-February 12, 1897	Elizabeth Gilbert Martin		bj	
+14987	The Brochure Series of Architectural Illustration, Vol. 01, No. 10, October 1895.			j	
+36530	Blackwood's Edinburgh Magazine, Volume 60, No. 372, October 1846			no	
+16087	The Atlantic Monthly, Volume 14, No. 84, October, 1864			ahz	
+22624	Notes and Queries, Number 52, October 26, 1850			fhv	
+49587	Harper's Young People, October 18, 1881			ach	
+12468	Punch, or the London Charivari, Volume 99, October 25, 1890			u	
+11245	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 393, October 10, 1829			h	
+11358	The Atlantic Monthly, Volume 08, No. 48, October, 1861			ht	
+15838	The Atlantic Monthly, Volume 12, No. 72, October, 1863				
+28712	The American Missionary — Volume 54, No. 04, October, 1900			hr	
+40047	Punch, or the London Charivari, Vol. 107, October 20, 1894			ou	
+39351	Punch, or the London Charivari, October 21st 1893			+dou	2
+49241	The Girl's Own Paper, Vol. XX, No. 981, October 15, 1898				
+56587	The American Missionary — Volume 35, No. 10, October, 1881			hr	
+29264	Diary from November 12, 1862, to October 18, 1863	Adam Gurowski		bhz	
+40944	Program for October 1929: The Wyoming Valley Woman's Club of Wilkes-Barre	Wyoming Valley Woman's Club		h	
+50704	The National Geographic Magazine, Vol. I., No. 4, October, 1889			hns	
+11281	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 334, October 4, 1828			jo	
+33929	Dixmude: The epic of the French marines (October 17-November 10, 1914)	Charles Le Goffic		hz	
+4143	Diary of Samuel Pepys — Volume 24: September/October 1663	Samuel Pepys		bh	
+10447	October Vagabonds	Richard Le Gallienne		t	
+10077	The Atlantic Monthly, Volume 10, No. 60, October, 1862			h	
+26767	Notes and Queries, Number 208, October 22, 1853				
+27006	Notes and Queries, Number 207, October 15, 1853			fhv	
+51679	The Unpopular Review, Vol. 2, No. 4, October-December 1914, including Vol. 2 Index				
+53737	L'Illustration, No. 3736, 10 Octobre 1914		fr	hz	5
+66551	The Little Review, October 1915 (Vol. 2, No. 7)			!jo	
+15889	Scientific American Supplement, No. 613, October 1, 1887			s	2
+18195	The Girl's Own Paper, Vol. VIII: No. 353, October 2, 1886.			c	
+18414	The Girl's Own Paper, Vol. VIII, No. 355, October 16, 1886			!c	
+30144	Discours par Maximilien Robespierre — 21 octobre 1789-1er juillet 1794	Maximilien Robespierre	fr	h	
+23802	The Arena, Volume 4, No. 23, October, 1891				
+14057	Punch, or the London Charivari, Volume 101, October 24, 1891			u	
+14931	Punch, or the London Charivari, Volume 1, October 9, 1841			du	
+38270	The Atlantic Monthly, Volume 20, No. 120, October, 1867			y	
+46770	'Neath Verdun, August-October, 1914	Maurice Genevoix		+!hz	
+10047	Punchinello, Volume 2, No. 29, October 15, 1870			eu	
+16323	The Continental Monthly, Vol. 4, No. 4, October, 1863			h	
+18395	The Girl's Own Paper, Vol. VIII: No. 356, October 23, 1886.			cy	
+47514	L'Illustration, No. 1599, 18 Octobre 1873		fr	hz	
+46506	A Catalogue of Books and Announcements of Methuen and Company, October 1902	Methuen & Co.			
+47916	The Brochure Series of Architectural Illustration, vol. 06, No. 10, October 1900			hj	3
+52931	Pulp and Paper Magazine, Vol. XIII, No. 20, October 15, 1916				
+10435	The Atlantic Monthly, Volume 02, No. 12, October, 1858			o	
+10711	Punch, or the London Charivari, Volume 153, October 3, 1917			u	2
+11076	Punch, or the London Charivari, Volume 153, October 24, 1917			u	3
+27421	Punch or the London Charivari, October 10, 1920			u	4
+45693	Blackwood's Edinburgh Magazine, Volume 66, No. 408, October 1849				
+55446	L'Illustration, No. 3739, 31 Octobre 1914		fr	hz	2
+63149	The Century Illustrated Monthly Magazine, October, 1913				16
+9381	The Atlantic Monthly, Volume 04, No. 24, October, 1859			o	
+77856	The war of Antichrist with the Church and Christian civilization: Lectures delivered in Edinburgh in October…	George F. Dillon			
+38864	Notes and Queries, Vol. IV, Number 103, October 18, 1851			h	
+46930	Punch, or the London Charivari, Vol. 109, October 5th 1895			u	
+47552	L'Illustration, No. 1600, 25 octobre 1873		fr	h	2
+76024	St. Nicholas, Vol. 13, No. 12, October 1886			abcoy	5
+18501	The Girl's Own Paper, Vol. VIII, No. 357, October 30, 1886			cy	
+49185	The Girl's Own Paper, Vol. XX, No. 980, October 8, 1898			c	
+54252	The Irish Penny Journal, Vol. 1 No. 15, October 10, 1840			fhov	
+13994	Punch, or the London Charivari, Volume 101, October 10, 1891			ou	
+37796	A Catalogue of Books Published by Methuen and Co., October 1909	Methuen & Co.		+	
+10854	The Atlantic Monthly, Volume 06, No. 36, October, 1860			t	
+4129	Diary of Samuel Pepys — Volume 12: September/October 1661	Samuel Pepys		bh	
+71983	The Cornhill Magazine (vol. XLI, no. 244 new series, October 1916)				
+11456	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 392, October 3, 1829			o	
+11864	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 570, October 13, 1832			hot	
+12306	Punch, or the London Charivari, Volume 99, October 4, 1890			u	
+11903	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 573, October 27, 1832			hjo	
+38773	Notes and Queries, Vol. IV, Number 102, October 11, 1851			fhv	
+44020	Punch, or the London Charivari, Vol. 105, October 14th 1893			+u	6
+14007	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 569, October 6, 1832				
+54258	The Irish Penny Journal, Vol. 1 No. 16, October 17, 1840			fhv	
+11491	Punch, or the London Charivari, Volume 153, October 31, 1917			hu	2
+49454	The Mentor: Reclaiming the Desert, Vol. 6, Num. 17, Serial No. 165, October 15, 1918	C. J. Blanchard		hs	
+54087	L'Illustration, No. 3737, 17 Octobre 1914		fr	hz	5
+16522	The Nursery, No. 106, October, 1875. Vol. XVIII.			+c	3
+69545	Oliver October	George Barr McCutcheon		+	
+71845	The Philistine: a periodical of protest (Vol. III, No. 5, October 1896)				
+67995	Graham's Magazine, Vol. XXI, No. 4, October 1842			oy	
+47606	Punch, or the London Charivari, Vol. 109, October 19 1895			u	
+7992	Better Homes in America: Plan Book for Demonstration Week October 9 to 14, 1922	Marie Mattingly Meloney		h	
+20779	Punch, or the London Charivari, Volume 159, October 27, 1920			ouy	8
+29395	Lippincott's Magazine of Popular Literature and Science, Vol. 26, October, 1880			aht	2
+45393	Rückreise von Java nach Europa mit der sogenannten englischen Überlandpost im September und October 1848	Franz Wilhelm Junghuhn	de	ht	
+11246	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 394, October 17, 1829			u	
+46784	Punch, Or the London Charivari, Volume 107, October 27th, 1894			+u	
+27005	Notes and Queries, Number 206, October 8, 1853			h	
+24941	The Nursery, October 1873, Vol. XIV. No. 4			+coy	
+64333	The Little Review, October 1914 (Vol. 1, No. 7)			!o	
+67422	The black cat, vol. I, no. 1, October 1895			y	2
+75032	Blackwood's Edinburgh Magazine, Vol. 76, No. 468, October, 1854			qrs	
+14932	Punch, or the London Charivari, Volume 1, October 16, 1841			u	
+45646	Punch, or the London Charivari, Volume 107, October 6, 1894			+u	
+46360	Punch, or the London Charivari, Volume 107, October 13, 1894			u	
+49719	Harper's Young People, October 25, 1881			coy	
+13480	Notes and Queries, Number 49, October 5, 1850			h	
+10036	Punchinello, Volume 2, No. 28, October 8, 1870			u	
+14509	Lippincott's Magazine, October 1885				
+31495	The Wailing Octopus: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+55753	The Review, Vol. 1, No. 10, October, 1911			p	
+11369	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 280, October 27, 1827			do	
+10721	Punch, or the London Charivari, Volume 153, October 10, 1917			hu	2
+54290	The Irish Penny Journal, Vol. 1 No. 18, October 31, 1840			fv	
+14934	Punch, or the London Charivari, Volume 1, October 30, 1841			du	
+39362	Punch, or the London Charivari, October 28th 1893			+u	2
+47370	Punch, or the London Charivari, Vol. 109, October 12, 1895			u	
+64518	Short Stories. Early October, 1923			+y	4
+38926	Notes and Queries, Vol. IV, Number 104, October 25, 1851			h	
+68338	Nick Carter Stories No. 160, October 2, 1915: The Yellow Label; or, Nick Carter and the Society Looters.	Nicholas Carter		+e	
+49360	Harper's Young People, October 4, 1881			acoy	
+54238	The Irish Penny Journal, Vol. 1 No. 14, October 3, 1840			hj	
+75329	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 148, Vol. III, October 30, 1886			aht	
+74318	The southern literary messenger, Vol. II., No. 11, October, 1836			ho	
+15945	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 279, October 20, 1827			ho	
+10903	Punch, or the London Charivari, Volume 153, October 17, 1917			hu	2
+12467	Punch, or the London Charivari, Volume 99, October 11, 1890			u	
+57984	Scribner's Magazine, Volume 26, October 1899			h	4
+68136	Address of President Roosevelt at Cairo, Illinois, October 3, 1907	Theodore Roosevelt		h	
+14933	Punch, or the London Charivari, Volume 1, October 23, 1841			du	
+14930	Punch, or the London Charivari, Volume 1, October 2, 1841			u	
+29180	Harper's Young People, October 12, 1880			cy	
+15751	A Selection of Books Published by Methuen and Co. Ltd., October 1910	Methuen & Co.			
+13551	Notes and Queries, Number 50, October 12, 1850				
+54267	The Irish Penny Journal, Vol. 1 No. 17, October 24, 1840			fhv	
+10091	Punchinello, Volume 2, No. 31, October 29, 1870			u	
+65148	Graham's Magazine, Vol. XIX, No. 4, October 1841			o	
+15935	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 276, October 6, 1827			dhjo	
+15944	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 277, October 13, 1827				
+75204	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 146, vol. III, October 16, 1886				
+10092	Punchinello, Volume 2, No. 30, October 22, 1870			u	
+11282	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 336, October 18, 1828			hos	
+36886	McClure's Magazine, Vol. 1, No. 5, October 1893				4
+15594	Punch, or the London Charivari, Volume 103, October 22, 1892			u	
+47851	The Knickerbocker, Vol. 22, No. 4, October 1843			y	
+36350	The American Missionary — Volume 39, No. 10, October, 1885			h	
+39332	Punch, or the London Charivari, Vol. 105 October 7, 1893			u	2
+68119	Address of President Roosevelt at Keokuk, Iowa, October 1, 1907	Theodore Roosevelt		h	
+28324	Supplement to "Punch, Or The London Charivari."—October 14, 1914			hu	4
+50183	Chambers's Journal of Popular Literature, Science, and Art, No. 720, October 13, 1877				
+28673	The Christian Foundation, Or, Scientific and Religious Journal, Volume I, No. 10. October, 1880			r	
+47414	L'Illustration, No. 1597, 4 octobre 1873		fr	h	
+68189	Independence: Rectorial address delivered at St. Andrews October 10, 1923	Rudyard Kipling		q	
+10035	Punchinello, Volume 2, No. 27, October 1, 1870			u	
+28360	Punch, or the London Charivari, Vol. 147, October 14, 1914			ehu	
+74484	The Octoroon	M. E. Braddon			
+58187	The American Bee Journal, Vol. VI, No. 4, October 1870			n	
+16031	The Great Round World and What Is Going On In It, Vol. 1, No. 50, October 21, 1897			h	
+75211	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 147, vol. III, October 23, 1886			fhv	
+64940	The Fantasy Fan, Volume 2, Number 2, October 1934			!oxy	
+15453	Punch, or the London Charivari, Volume 103, October 15, 1892			+u	
+12438	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 335, October 11, 1828			hjno	
+29238	Harper's Young People, October 26, 1880			cy	
+61188	The Kansas University Quarterly, Vol. I, No. 2, October 1892			m	
+15605	Punch, or the London Charivari, Volume 103, October 29, 1892			u	
+15439	Punch, or the London Charivari, Volume 103, October 1, 1892			u	
+72571	Munsey's Magazine, Vol. VI, No. 1, October 1891			h	2
+62454	Trotwood's Monthly, Vol. I, No. 1, October 1905			nos	
+39327	L'Illustration, No. 0034, 21 Octobre 1843		fr	h	
+47477	L'Illustration, No. 1598, 11 octobre 1873		fr	h	
+16030	The Great Round World and What Is Going On In It, Vol. 1, No. 49, October 14, 1897			h	
+34262	Octavia, the Octoroon	J. F. Lee		h	
+11500	De val van Antwerpen (october 1914)	Jozef Muls	nl	!hz	
+58888	Graham's Magazine, Vol. XXXI, No. 4, October 1847			oy	
+68405	The Philistine: a periodical of protest (Vol. I, No. 5, October 1895)			u	
+16032	The Great Round World and What Is Going On In It, Vol. 1, No. 51, October 28, 1897			hz	
+72940	The magazine of history with notes and queries, Vol. II, No. 4, October 1905			hz	
+74501	Chambers's journal of popular literature, science, and art, fifth series, no. 145, vol. III, October 9, 1886				
+13995	Punch, or the London Charivari, Volume 101, October 3, 1891			du	
+68181	Address of President Roosevelt at St. Louis, Missouri, October 2, 1907	Theodore Roosevelt		h	
+16029	The Great Round World and What Is Going On In It, Vol. 1, No. 48, October 7, 1897			hz	
+74500	Chambers's journal of popular literature, science, and art, fifth series, no. 144, vol. III, October 2, 1886				
+19382	Punch, or the London Charivari, Volume 159, October 13, 1920			u	6
+76964	Blackwood's Edinburgh Magazine, Vol. 70, No. 432, October, 1851				
+66199	Notes and Queries, Number 205, October 1, 1853				
+78522	Samhain, Issue 1, October 1901				
+31048	A battery at close quarters: a paper read before the Ohio Commandery of the Loyal Legion, October 6, 1909	Henry M. Neil		hz	
+39405	L'Illustration, No. 0035, 28 Octobre 1843		fr		
+15441	Punch, or the London Charivari, Volume 103, October 8, 1892			u	
+14053	Punch, or the London Charivari, Volume 101, October 17, 1891			dou	
+33161	Harper's Round Table, October 22, 1895			ac	
+39117	L'Illustration, No. 0033, 14 Octobre 1843		fr	h	
+11336	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 337, October 25, 1828			o	
+78460	The great oil octopus				
+33158	Harper's Round Table, October 8, 1895			ay	
+33181	Harper's Round Table, October 29, 1895			+acfv	
+32247	The Battle of Allatoona, October 5th, 1864	William Ludlow		hz	
+74184	The negro workers: address delivered Tuesday, October 30, 1923, at Commonwealth Casino, 135th Street and…	Eugene V. Debs			
+29174	Harper's Young People, October 5, 1880			ac	
+38987	L'Illustration, No. 0032, 7 Octobre 1843		fr	h	
+68019	The Yale Literary Magazine (Vol. LXXXVIII, No. 1, October 1922)			oy	
 lets-read/0e887a17-db79-423a-990d-deedd4c30b72	Nephews and Nieces	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0e887a17-db79-423a-990d-deedd4c30b72/ក្មួយៗ_eng_PORTRAIT_V12024.04.03T112130+0000.pdf	https://letsread-images.hamropatro.com/1LXzuDMk6ZMKU12IyYc0SlOSS_w=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a65d25fd-f469-4247-8f2a-9f72a9dca923.png
-17249	Added Upon	Nephi Anderson		+rx
-49382	The Life of Nephi, the Son of Lehi	George Q. Cannon		ch
-54001	Il nipotismo di Roma, or, The History of the Popes Nephews	Gregorio Leti		h
-28563	Hints on Horsemanship, to a Nephew and Niece	George Greenwood		
-16534	A Young Folks' History of the Church of Jesus Christ of Latter-day Saints	Nephi Anderson		+ch
-54590	Talk of Uncle George to His Nephew about Draw Poker	Uncle George		
-13756	Story of Chester Lawrence	Nephi Anderson		+
-12684	Dorian	Nephi Anderson		+
-32960	The Competitive Nephew	Montague Glass		+u
-35974	Corianton: A Nephite Story	B. H. Roberts		hr
-31667	The Nephews: A Play, in Five Acts.	August Wilhelm Iffland		d
-71133	Won at last: or, Mrs. Briscoe's nephews	Agnes Giberne		+
-27432	The Fifth Queen Crowned	Ford Madox Ford		+hl
-26698	Privy Seal: His Last Venture	Ford Madox Ford		+h
-48860	The Brown Owl: A Fairy Story	Ford Madox Ford		+cfvx
-20909	Under the Tree	Elizabeth Madox Roberts		+co
-42801	The Young Lovell: A Romance	Ford Madox Ford		ahlx
-50658	The Feather	Ford Madox Ford		+afx
-27339	The Pagan Madonna	Harold MacGrath		+a
-52636	The Queen Who Flew: A Fairy Tale	Ford Madox Ford		+fx
-68341	The book of witches	Oliver Madox Hueffer		fhv
-17642	Romance	Joseph Conrad and Ford Madox Ford		+a
-14888	The Inheritors	Joseph Conrad and Ford Madox Ford		+x
-12047	Legends of the Madonna as Represented in the Fine Arts	Mrs. Jameson		hjr
-44080	Madonna Mary	Mrs. Oliphant		
-17373	The Madonna in Art	Estelle M. Hurll		j
-2460	The Madonna of the Future	Henry James		
-42418	Donne, madonne e bimbi	Alfredo Panzini	it	y
-30188	The Fifth Queen: And How She Came to Court	Ford Madox Ford		+h
-6705	Mrs. Shelley	Lucy Madox Brown Rossetti		b
-42271	La Madonna di Mamà: Romanzo del tempo della guerra	Alfredo Panzini	it	
-74183	My heart and my flesh	Elizabeth Madox Roberts		
-64248	Some do not...: A novel	Ford Madox Ford		+
-67622	No More Parades: A novel	Ford Madox Ford		h
-71529	A call: The tale of two passions	Ford Madox Ford		+
-14032	An Enquiry into the Truth of the Tradition, Concerning the Discovery of America, by Prince Madog ab Owen…	John Williams		h
-75172	The nature of a crime	Joseph Conrad and Ford Madox Ford		
-27735	In the Great Steep's Garden	Elizabeth Madox Roberts		o
-78426	The English novel: From the earliest days to the death of Joseph Conrad	Ford Madox Ford		
-57418	A Modern Madonna	Caroline Abbot Stanley		+
-77802	No enemy: A tale of reconstruction	Ford Madox Ford		z
-61708	Madonna: Novellen	Ernst Rosmer	de	+
-45249	The History of Signboards, from the Earliest times to the Present Day	Jacob Larwood and John Camden Hotten		h
-31225	The Life and Times of Ulric Zwingli	Johann Jakob Hottinger		bh
-73413	Reynard the fox in South Africa: or, Hottentot Fables and Tales, chiefly translated from original manuscripts…	W. H. I. Bleek		+fv
-55677	Hottentotit: Koulumuistelmia	Jalmari Kara	fi	
-3747	Orlando Furioso	Lodovico Ariosto	it	fhov
-49063	Orlando Furioso, Tomo II	Lodovico Ariosto	es	o
-46201	Orlando Furioso, Tomo I	Lodovico Ariosto	es	afov
-54165	Ariosto, Shakespeare and Corneille	Benedetto Croce		q
-50306	Rinaldo ardito: Frammenti inediti pubblicati sul manoscritto originale	Lodovico Ariosto	it	aflov
-57780	Lettere di Lodovico Ariosto	Lodovico Ariosto	it	bh
-71932	Roland Furieux, tome 1: Traduction nouvelle par Francisque Reynard	Lodovico Ariosto	fr	afov
-72671	Roland Furieux, tome 3: Traduction nouvelle par Francisque Reynard	Lodovico Ariosto	fr	fov
-72055	Roland Furieux, tome 2: Traduction nouvelle par Francisque Reynard	Lodovico Ariosto	fr	fov
-72939	Roland Furieux, tome 4: Traduction nouvelle par Francisque Reynard	Lodovico Ariosto	fr	fov
-22849	The History of Tasmania , Volume II	John West		h
-2660	Early Australian Voyages: Pelsart, Tasman, Dampier	John Pinkerton		aht
-16257	The Turtles of Tasman	Jack London		+
-24362	The History of Tasmania, Volume I	John West		h
-66275	Wayside Sketches in Tasmania	S. H. Wintle		t
-27702	Mr. Stubbs's Brother	James Otis		c
-55074	The Cruise of the Sally D	James Otis		ah
-41708	Jack the Hunchback: A Story of Adventure on the Coast of Maine	James Otis		ac
-30684	The Boys of '98	James Otis		hz
-21783	A manual of pronunciation: for practical use in schools and families	Otis Ashmore		
-43806	Sarah Dillard's Ride: A Story of the Carolinas in 1780	James Otis		ch
-21268	The Search for the Silver City: A Tale of Adventure in Yucatan	James Otis		a
-7478	Toby Tyler; Or, Ten Weeks with a Circus	James Otis		ac
-29224	The Group: A Farce	Mercy Otis Warren		dhu
-43766	With Porter in the Essex	James Otis		ah
-43897	Antoine of Oregon: A Story of the Oregon Trail	James Otis		ach
-44600	Martha of California: A Story of the California Trail	James Otis		ach
-44724	The Boy Spies of Philadelphia	James Otis		ach
-44651	With the Swamp Fox: A Story of General Marion's Young Spies	James Otis		ahz
-41997	The Light Keepers: A Story of the United States Light-house Service	James Otis		ah
-44100	Ruth of Boston: A Story of the Massachusetts Bay Colony	James Otis		ch
-37647	The Adventures of a Country Boy at a Country Fair	James Otis		ac
-72627	Observations on the new constitution, and on the Federal and State conventions, by a Columbian patriot	Mercy Otis Warren		!h
-41394	Michigan Trees: A Handbook of the Native and Most Important Introduced Species	Charles Herbert Otis		n
-44616	Mary of Plymouth: A Story of the Pilgrim Settlement	James Otis		ch
-10086	The Minute Boys of the Mohawk Valley	James Otis		ach
-43714	The Boy Spies with the Regulators	James Otis		ch
-55151	The Armed Ship America; Or, When We Sailed from Salem	James Otis		ahz
-42327	Peter of New Amsterdam: A Story of Old New York	James Otis		ch
-23627	Messenger No. 48	James Otis		ac
-43961	The Life Savers: A story of the United States life-saving service	James Otis		hz
-17606	Throwing-sticks in the National Museum	Otis Tufton Mason		
-32648	The Minute Boys of York Town	James Otis		ach
-43420	Off Santiago with Sampson	James Otis		achz
-35046	Teddy and Carrots: Two Merchants of Newpaper Row	James Otis		+c
-28697	Down the Slope	James Otis		a
-722	James Otis, the Pre-Revolutionist	John Clark Ridpath and others		bh
-32678	Commodore Barney's Young Spies	James Otis		ach
-24251	Left Behind; Or, Ten Days a Newsboy	James Otis		ac
-48344	Benjamin of Ohio: A Story of the Settlement of Marietta	James Otis		ach
-33242	An Amateur Fireman	James Otis		ac
-31556	Dick in the Desert	James Otis		ac
-33587	Six Thousand Country Churches	Charles Otis Gill and Gifford Pinchot		r
-48571	Philip of Texas: A Story of Sheep Raising in Texas	James Otis		ac
-7465	Richard of Jamestown : a Story of the Virginia Colony	James Otis		ach
-76656	The Minute Boys of the Wyoming Valley	James Otis		ach
-33110	Corporal 'Lige's Recruit: A Story of Crown Point and Ticonderoga	James Otis		ah
-4293	Neal, the Miller: A Son of Liberty	James Otis		h
-31265	Aunt Hannah and Seth	James Otis		ac
-73791	Thirsty blades	Otis Adelbert Kline and E. Hoffmann Price		+!afvx
-63561	Wrecked on Spider Island; Or, How Ned Rogers Found the Treasure	James Otis		ac
-64070	The Secret Chart; or, Treasure Hunting in Hayti	James Otis		a
-74953	The radio ghost	Otis Adelbert Kline		+ex
-27984	Ralph Gurney's Oil Speculation	James Otis		a
-34799	A Runaway Brig; Or, An Accidental Cruise	James Otis		ac
-74436	Tim and Tip: or, The adventures of a boy and a dog	James Otis		ac
-32291	Paul Bunyan and His Loggers	Otis T. Howd and Cloice R. Howd		fv
-76504	The Minute Boys of South Carolina: A story of "How we boys aided Marion the Swamp Fox"	James Otis		ach
-5882	A District Messenger Boy, and A Necktie Party	James Otis		ac
-32249	The Princess and Joe Potter	James Otis		ac
-62258	Meteor-Men of Mars	Harry Cord and Otis Adelbert Kline		+ax
-68813	Josiah in New York; or, A coupon from the Fresh Air Fund	James Otis		ac
-32723	The Minute Boys of Boston	James Otis		ach
-32555	The Club at Crow's Corner	James Otis		c
-75968	The Minute Boys of Philadelphia	James Otis		ach
-67880	With Perry on Lake Erie: a tale of 1812	James Otis		ah
-33890	On the Kentucky Frontier: A Story of the Fighting Pioneers of the West	James Otis		ah
-34558	Defending the Island: A story of Bar Harbor in 1758	James Otis		ach
-77596	Maza of the Moon	Otis Adelbert Kline		z
-31555	Under the Liberty Tree: A Story of The 'Boston Massacre'	James Otis		ch
-61619	Six giants and a griffin, and other stories	Sarah Elizabeth Birdsall Otis		+acx
-77287	The Minute Boys of Long Island: A story of New York in 1776 as told by Ephraim Lyttle	James Otis		
-17903	Writing the Photoplay	J. Berg Esenwein and Arthur Leeds		d
-590	Robert Louis Stevenson: A Record, an Estimate, and a Memorial	Alexander H. Japp		b
-13845	Manasse Jäppinen	Maiju Lassila	fi	
-49314	Six Months in Mexico	Nellie Bly		t
-69984	The mystery of Central Park: A novel	Nellie Bly		e
-58100	Words; Their Use and Abuse	William Mathews		
-22314	Mysticism and its results: Being an inquiry into the uses and abuses of secrecy	John Delafield		hqr
-15910	A Short View of the Frauds and Abuses Committed by Apothecaries	Christopher Merret		hq
-74516	De Duodecim Abusionibus Sæculi		la	
-66016	Observation on the Use and Abuse of Mercury, and on the Precautions Necessary in Its Employment	Alexander Philip Wilson Philip		h
-31744	Continuação do Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt	ou
-31743	Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt	
-59272	The Use and Abuse of Church Bells; With Practical Suggestions Concerning Them	Walter Blunt		hr
-13035	The Goop Directory of Juvenile Offenders Famous for their Misdeeds and Serving as a Salutary Example for all…	Gelett Burgess		+cou
-10046	Salute to Adventurers	John Buchan		+ah
-17130	Das blaue Fenster: Novellen	Hugo Salus	de	y
-73505	Salute	Thomson Burtis		+!a
-64760	Le Salut par les Juifs	Léon Bloy	fr	hqr
-57790	Regles pour les officieres du monastere de l'Annonciade, fondé à Genes l'année de notre Salut 1604	Ordine della Santissima Annunziata	fr	hr
-57788	Avis pour les religieuses de l'ordre de l'Annonciade celeste, fondé à Genes l'année de notre Salut 1604	Ordine della Santissima Annunziata	fr	r
-17966	Life History of the Kangaroo Rat	Charles Taylor Vorhies and Walter P. Taylor		!ns
-71426	The journal of Frederick Horneman's travels, from Cairo to Mourzouk, the capital of the kingdom of Fezzan, in…	Friedrich Hornemann		ht
-42017	Tom Burnaby: A Story of Uganda and the Great Congo Forest	Herbert Strang		ah
-48502	Der Held von Uganda: Leben und Wirken des Pioniermissionars Alexander Mackay	Carl Schneider	de	bh
-78527	Quer durch Uganda: eine Forschungsreise in Zentralafrika, 1911/1912	Rudolf Kmunke	de	
-16607	Blackwood's Edinburgh Magazine — Volume 54, No. 337, November, 1843			t
-65747	Johann Sebastian Bach	Ludwig Ziemssen		bj
-45340	Sallimus: Itämainen kertomus	Voltaire	fi	
-53329	Daimoni: Itämainen tarina	Mikhail Iurevich Lermontov	fi	fov
-76204	Nykyisten kauheuksien juuret Itämerenmaakunnissa	A. Meurman	fi	h
-20466	Itämeren risteilijä	Viktor Rydberg	fi	h
-16838	Valkoinen kameeli ja muita kertomuksia itämailta	Valter Juva	fi	ay
-72484	Itämaalaisia haaveiluja	Valfrid Hedman	fi	o
-74760	Aurelia: Itämainen kuvaus Kristuksen ajoilta	Hilda Huntuvuori	fi	!h
-65409	Itämerenmaakuntien venäläistyttämisyritys vuosina 1886-1906	Maanpakolainen	fi	h
-68888	How Jack Mackenzie won his epaulettes	Gordon Stables		a
-31669	Ιλιάδος Ραψωδία Α: Μεταφρασθείσα εις δημοτικούς στίχους	Homer	el	fv
-50190	Vankien ystävä: Piirteitä Mathilda Wreden elämästä ja toiminnasta	Evy Fogelberg	fi	bh
-78820	Lord Lister No. 0348: De variété-ster	Kurt Matull and others	nl	!
-32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c
-57285	Uroita: Kreikkalaisia sankaritaruja	Charles Kingsley	fi	fv
+17249	Added Upon	Nephi Anderson		+rx	
+49382	The Life of Nephi, the Son of Lehi	George Q. Cannon		ch	
+54001	Il nipotismo di Roma, or, The History of the Popes Nephews	Gregorio Leti		h	
+28563	Hints on Horsemanship, to a Nephew and Niece	George Greenwood			
+16534	A Young Folks' History of the Church of Jesus Christ of Latter-day Saints	Nephi Anderson		+ch	
+54590	Talk of Uncle George to His Nephew about Draw Poker	Uncle George			
+13756	Story of Chester Lawrence	Nephi Anderson		+	
+12684	Dorian	Nephi Anderson		+	
+32960	The Competitive Nephew	Montague Glass		+u	
+35974	Corianton: A Nephite Story	B. H. Roberts		hr	
+31667	The Nephews: A Play, in Five Acts.	August Wilhelm Iffland		d	
+71133	Won at last: or, Mrs. Briscoe's nephews	Agnes Giberne		+	
+27432	The Fifth Queen Crowned	Ford Madox Ford		+hl	
+26698	Privy Seal: His Last Venture	Ford Madox Ford		+h	
+48860	The Brown Owl: A Fairy Story	Ford Madox Ford		+cfvx	
+20909	Under the Tree	Elizabeth Madox Roberts		+co	
+42801	The Young Lovell: A Romance	Ford Madox Ford		ahlx	
+50658	The Feather	Ford Madox Ford		+afx	
+27339	The Pagan Madonna	Harold MacGrath		+a	
+52636	The Queen Who Flew: A Fairy Tale	Ford Madox Ford		+fx	
+68341	The book of witches	Oliver Madox Hueffer		fhv	
+17642	Romance	Joseph Conrad and Ford Madox Ford		+a	
+14888	The Inheritors	Joseph Conrad and Ford Madox Ford		+x	
+12047	Legends of the Madonna as Represented in the Fine Arts	Mrs. Jameson		hjr	
+44080	Madonna Mary	Mrs. Oliphant			
+17373	The Madonna in Art	Estelle M. Hurll		j	2
+2460	The Madonna of the Future	Henry James			
+42418	Donne, madonne e bimbi	Alfredo Panzini	it	y	
+30188	The Fifth Queen: And How She Came to Court	Ford Madox Ford		+h	
+6705	Mrs. Shelley	Lucy Madox Brown Rossetti		b	
+42271	La Madonna di Mamà: Romanzo del tempo della guerra	Alfredo Panzini	it		
+74183	My heart and my flesh	Elizabeth Madox Roberts			
+64248	Some do not...: A novel	Ford Madox Ford		+	
+67622	No More Parades: A novel	Ford Madox Ford		h	
+71529	A call: The tale of two passions	Ford Madox Ford		+	
+14032	An Enquiry into the Truth of the Tradition, Concerning the Discovery of America, by Prince Madog ab Owen…	John Williams		h	
+75172	The nature of a crime	Joseph Conrad and Ford Madox Ford			
+27735	In the Great Steep's Garden	Elizabeth Madox Roberts		o	
+78426	The English novel: From the earliest days to the death of Joseph Conrad	Ford Madox Ford			
+57418	A Modern Madonna	Caroline Abbot Stanley		+	
+77802	No enemy: A tale of reconstruction	Ford Madox Ford		z	
+61708	Madonna: Novellen	Ernst Rosmer	de	+	
+45249	The History of Signboards, from the Earliest times to the Present Day	Jacob Larwood and John Camden Hotten		h	3
+31225	The Life and Times of Ulric Zwingli	Johann Jakob Hottinger		bh	
+73413	Reynard the fox in South Africa: or, Hottentot Fables and Tales, chiefly translated from original manuscripts…	W. H. I. Bleek		+fv	
+55677	Hottentotit: Koulumuistelmia	Jalmari Kara	fi		
+3747	Orlando Furioso	Lodovico Ariosto	it	fhov	
+49063	Orlando Furioso, Tomo II	Lodovico Ariosto	es	o	2
+46201	Orlando Furioso, Tomo I	Lodovico Ariosto	es	afov	2
+54165	Ariosto, Shakespeare and Corneille	Benedetto Croce		q	
+50306	Rinaldo ardito: Frammenti inediti pubblicati sul manoscritto originale	Lodovico Ariosto	it	aflov	
+57780	Lettere di Lodovico Ariosto	Lodovico Ariosto	it	bh	
+71932	Roland Furieux, tome 1: Traduction nouvelle par Francisque Reynard	Lodovico Ariosto	fr	afov	
+72671	Roland Furieux, tome 3: Traduction nouvelle par Francisque Reynard	Lodovico Ariosto	fr	fov	
+72055	Roland Furieux, tome 2: Traduction nouvelle par Francisque Reynard	Lodovico Ariosto	fr	fov	
+72939	Roland Furieux, tome 4: Traduction nouvelle par Francisque Reynard	Lodovico Ariosto	fr	fov	
+22849	The History of Tasmania , Volume II	John West		h	
+2660	Early Australian Voyages: Pelsart, Tasman, Dampier	John Pinkerton		aht	
+16257	The Turtles of Tasman	Jack London		+	
+24362	The History of Tasmania, Volume I	John West		h	
+66275	Wayside Sketches in Tasmania	S. H. Wintle		t	
+27702	Mr. Stubbs's Brother	James Otis		c	
+55074	The Cruise of the Sally D	James Otis		ah	
+41708	Jack the Hunchback: A Story of Adventure on the Coast of Maine	James Otis		ac	
+30684	The Boys of '98	James Otis		hz	6
+21783	A manual of pronunciation: for practical use in schools and families	Otis Ashmore			
+43806	Sarah Dillard's Ride: A Story of the Carolinas in 1780	James Otis		ch	
+21268	The Search for the Silver City: A Tale of Adventure in Yucatan	James Otis		a	
+7478	Toby Tyler; Or, Ten Weeks with a Circus	James Otis		ac	
+29224	The Group: A Farce	Mercy Otis Warren		dhu	
+43766	With Porter in the Essex	James Otis		ah	
+43897	Antoine of Oregon: A Story of the Oregon Trail	James Otis		ach	5
+44600	Martha of California: A Story of the California Trail	James Otis		ach	5
+44724	The Boy Spies of Philadelphia	James Otis		ach	
+44651	With the Swamp Fox: A Story of General Marion's Young Spies	James Otis		ahz	
+41997	The Light Keepers: A Story of the United States Light-house Service	James Otis		ah	
+44100	Ruth of Boston: A Story of the Massachusetts Bay Colony	James Otis		ch	2
+37647	The Adventures of a Country Boy at a Country Fair	James Otis		ac	
+72627	Observations on the new constitution, and on the Federal and State conventions, by a Columbian patriot	Mercy Otis Warren		!h	
+41394	Michigan Trees: A Handbook of the Native and Most Important Introduced Species	Charles Herbert Otis		n	5
+44616	Mary of Plymouth: A Story of the Pilgrim Settlement	James Otis		ch	5
+10086	The Minute Boys of the Mohawk Valley	James Otis		ach	
+43714	The Boy Spies with the Regulators	James Otis		ch	
+55151	The Armed Ship America; Or, When We Sailed from Salem	James Otis		ahz	
+42327	Peter of New Amsterdam: A Story of Old New York	James Otis		ch	8
+23627	Messenger No. 48	James Otis		ac	
+43961	The Life Savers: A story of the United States life-saving service	James Otis		hz	
+17606	Throwing-sticks in the National Museum	Otis Tufton Mason			2
+32648	The Minute Boys of York Town	James Otis		ach	
+43420	Off Santiago with Sampson	James Otis		achz	
+35046	Teddy and Carrots: Two Merchants of Newpaper Row	James Otis		+c	2
+28697	Down the Slope	James Otis		a	
+722	James Otis, the Pre-Revolutionist	John Clark Ridpath and others		bh	
+32678	Commodore Barney's Young Spies	James Otis		ach	
+24251	Left Behind; Or, Ten Days a Newsboy	James Otis		ac	
+48344	Benjamin of Ohio: A Story of the Settlement of Marietta	James Otis		ach	10
+33242	An Amateur Fireman	James Otis		ac	
+31556	Dick in the Desert	James Otis		ac	
+33587	Six Thousand Country Churches	Charles Otis Gill and Gifford Pinchot		r	19
+48571	Philip of Texas: A Story of Sheep Raising in Texas	James Otis		ac	6
+7465	Richard of Jamestown : a Story of the Virginia Colony	James Otis		ach	
+76656	The Minute Boys of the Wyoming Valley	James Otis		ach	
+33110	Corporal 'Lige's Recruit: A Story of Crown Point and Ticonderoga	James Otis		ah	3
+4293	Neal, the Miller: A Son of Liberty	James Otis		h	
+31265	Aunt Hannah and Seth	James Otis		ac	
+73791	Thirsty blades	Otis Adelbert Kline and E. Hoffmann Price		+!afvx	
+63561	Wrecked on Spider Island; Or, How Ned Rogers Found the Treasure	James Otis		ac	
+64070	The Secret Chart; or, Treasure Hunting in Hayti	James Otis		a	
+74953	The radio ghost	Otis Adelbert Kline		+ex	
+27984	Ralph Gurney's Oil Speculation	James Otis		a	
+34799	A Runaway Brig; Or, An Accidental Cruise	James Otis		ac	
+74436	Tim and Tip: or, The adventures of a boy and a dog	James Otis		ac	
+32291	Paul Bunyan and His Loggers	Otis T. Howd and Cloice R. Howd		fv	
+76504	The Minute Boys of South Carolina: A story of "How we boys aided Marion the Swamp Fox"	James Otis		ach	
+5882	A District Messenger Boy, and A Necktie Party	James Otis		ac	
+32249	The Princess and Joe Potter	James Otis		ac	
+62258	Meteor-Men of Mars	Harry Cord and Otis Adelbert Kline		+ax	
+68813	Josiah in New York; or, A coupon from the Fresh Air Fund	James Otis		ac	
+32723	The Minute Boys of Boston	James Otis		ach	
+32555	The Club at Crow's Corner	James Otis		c	
+75968	The Minute Boys of Philadelphia	James Otis		ach	
+67880	With Perry on Lake Erie: a tale of 1812	James Otis		ah	
+33890	On the Kentucky Frontier: A Story of the Fighting Pioneers of the West	James Otis		ah	
+34558	Defending the Island: A story of Bar Harbor in 1758	James Otis		ach	
+77596	Maza of the Moon	Otis Adelbert Kline		z	
+31555	Under the Liberty Tree: A Story of The 'Boston Massacre'	James Otis		ch	
+61619	Six giants and a griffin, and other stories	Sarah Elizabeth Birdsall Otis		+acx	
+77287	The Minute Boys of Long Island: A story of New York in 1776 as told by Ephraim Lyttle	James Otis			
+17903	Writing the Photoplay	J. Berg Esenwein and Arthur Leeds		d	
+590	Robert Louis Stevenson: A Record, an Estimate, and a Memorial	Alexander H. Japp		b	
+13845	Manasse Jäppinen	Maiju Lassila	fi		
+49314	Six Months in Mexico	Nellie Bly		t	
+69984	The mystery of Central Park: A novel	Nellie Bly		e	
+58100	Words; Their Use and Abuse	William Mathews			
+22314	Mysticism and its results: Being an inquiry into the uses and abuses of secrecy	John Delafield		hqr	
+15910	A Short View of the Frauds and Abuses Committed by Apothecaries	Christopher Merret		hq	
+74516	De Duodecim Abusionibus Sæculi		la		
+66016	Observation on the Use and Abuse of Mercury, and on the Precautions Necessary in Its Employment	Alexander Philip Wilson Philip		h	
+31744	Continuação do Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt	ou	
+31743	Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt		
+59272	The Use and Abuse of Church Bells; With Practical Suggestions Concerning Them	Walter Blunt		hr	
+13035	The Goop Directory of Juvenile Offenders Famous for their Misdeeds and Serving as a Salutary Example for all…	Gelett Burgess		+cou	
+10046	Salute to Adventurers	John Buchan		+ah	
+17130	Das blaue Fenster: Novellen	Hugo Salus	de	y	
+73505	Salute	Thomson Burtis		+!a	
+64760	Le Salut par les Juifs	Léon Bloy	fr	hqr	
+57790	Regles pour les officieres du monastere de l'Annonciade, fondé à Genes l'année de notre Salut 1604	Ordine della Santissima Annunziata	fr	hr	
+57788	Avis pour les religieuses de l'ordre de l'Annonciade celeste, fondé à Genes l'année de notre Salut 1604	Ordine della Santissima Annunziata	fr	r	
+17966	Life History of the Kangaroo Rat	Charles Taylor Vorhies and Walter P. Taylor		!ns	3
+71426	The journal of Frederick Horneman's travels, from Cairo to Mourzouk, the capital of the kingdom of Fezzan, in…	Friedrich Hornemann		ht	7
+42017	Tom Burnaby: A Story of Uganda and the Great Congo Forest	Herbert Strang		ah	
+48502	Der Held von Uganda: Leben und Wirken des Pioniermissionars Alexander Mackay	Carl Schneider	de	bh	
+78527	Quer durch Uganda: eine Forschungsreise in Zentralafrika, 1911/1912	Rudolf Kmunke	de		31
+16607	Blackwood's Edinburgh Magazine — Volume 54, No. 337, November, 1843			t	
+65747	Johann Sebastian Bach	Ludwig Ziemssen		bj	
+45340	Sallimus: Itämainen kertomus	Voltaire	fi		
+53329	Daimoni: Itämainen tarina	Mikhail Iurevich Lermontov	fi	fov	
+76204	Nykyisten kauheuksien juuret Itämerenmaakunnissa	A. Meurman	fi	h	
+20466	Itämeren risteilijä	Viktor Rydberg	fi	h	
+16838	Valkoinen kameeli ja muita kertomuksia itämailta	Valter Juva	fi	ay	
+72484	Itämaalaisia haaveiluja	Valfrid Hedman	fi	o	
+74760	Aurelia: Itämainen kuvaus Kristuksen ajoilta	Hilda Huntuvuori	fi	!h	
+65409	Itämerenmaakuntien venäläistyttämisyritys vuosina 1886-1906	Maanpakolainen	fi	h	
+68888	How Jack Mackenzie won his epaulettes	Gordon Stables		a	
+31669	Ιλιάδος Ραψωδία Α: Μεταφρασθείσα εις δημοτικούς στίχους	Homer	el	fv	
+50190	Vankien ystävä: Piirteitä Mathilda Wreden elämästä ja toiminnasta	Evy Fogelberg	fi	bh	
+78820	Lord Lister No. 0348: De variété-ster	Kurt Matull and others	nl	!	
+32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c	
+57285	Uroita: Kreikkalaisia sankaritaruja	Charles Kingsley	fi	fv	

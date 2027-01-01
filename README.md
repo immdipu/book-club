@@ -89,6 +89,9 @@ downloaded when someone taps it.
 
 - **Classics** come from Project Gutenberg as EPUB files. The app reads the text and sets it on
   pages of its own, so it works like any other PDF.
+- **Covers and drawings** are the real ones of the old books, where the library has them. About half of the
+  popular books have a real cover, and the others get a coloured one. A book with many drawings can have
+  25 MB, so the search shows the size.
 - **Textbooks and picture books** come from OpenStax and Let's Read. They are PDFs already.
 
 All of them are free to share: their copyright has ended in the USA, or their makers give them away

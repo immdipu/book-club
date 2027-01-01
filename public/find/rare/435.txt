@@ -1,482 +1,482 @@
 lets-read/d80f6fa5-2144-4689-ab15-2776d1f199e3	Inside the World Wide Web	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/d80f6fa5-2144-4689-ab15-2776d1f199e3/Inside-the-World-Wide-Web__PORTRAIT_V12024.04.03T185451+0000.pdf	https://letsread-images.hamropatro.com/lWaOch5bRBqDYLrkVVl79P7PS7o=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a7081e02-b110-41b8-a7b2-7191beab3028.jpg
 lets-read/ed74bcb0-b871-47d1-9173-e7c741b1d071	What's Inside the Book?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/ed74bcb0-b871-47d1-9173-e7c741b1d071/Whats-Inside-the-Book_eng_PORTRAIT_V12024.04.03T162127+0000.pdf	https://letsread-images.hamropatro.com/y7lwfht0QgFUFUsmT7WUU8bS8Kc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/96269740-57cc-40f5-b6f7-005fb4262076.jpg
 lets-read/5de96e8b-2ab7-45e6-830c-bf8892e56f68	The Inside Book	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5de96e8b-2ab7-45e6-830c-bf8892e56f68/The-Inside-Book_eng_PORTRAIT_V12024.04.02T174414+0000.pdf	https://letsread-images.hamropatro.com/9akAIlp2YiKdpNiTf_nRnTjr0oY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/3099f176-a26e-4d0d-b7c9-89563f4f54d8.png
-62909	Army and Navy Uniforms and Insignia	Dion Williams		hz
-38738	American Military Insignia, 1800-1851	J. Duncan, Campbell		!hz
-14477	The Inside Story of the Peace Conference	Emile Joseph Dillon		h
-5364	The Inside of the Cup — Complete	Winston Churchill		
-33291	Pitching in a Pinch; or, Baseball from the Inside	Christy Mathewson		b
-51184	Inside Earth	Poul Anderson		!x
-52202	Washington, its sights and insights [1909]	Harriet Earhart Monroe		hjt
-63641	The New York Tombs Inside and Out!	John Josiah Munro		bh
-56036	Inside the Lines	Earl Derr Biggers and Robert Welles Ritchie		aehl
-29313	War from the inside: the story of the 132nd Regiment Pennsylvania Volunteer Infantry in the war for the…	Frederick L. Hitchcock		bhz
-77835	A cowboy detective: a true story of twenty-two years with a world-famous detective agency; giving the inside…	Charles A. Siringo		
-32178	Los gringos; or, An inside view of Mexico and California: with wanderings in Peru, Chili, and Polynesia	H. A. Wise		at
-33677	The Sources of Religious Insight	Josiah Royce		qr
-66371	Inside the Russian Revolution	Rheta Childe Dorr		hz
-53089	The Creature Inside	Jack Sharkey		!x
-43649	Over the Front in an Aeroplane, and Scenes Inside the French and Flemish Trenches	Ralph Pulitzer		hz
-18355	Insights and Heresies Pertaining to the Evolution of the Soul	Ammyeetis		qr
-5362	The Inside of the Cup — Volume 07	Winston Churchill		r
-56862	Market Harborough, and Inside the Bar	G. J. Whyte-Melville		u
-5363	The Inside of the Cup — Volume 08	Winston Churchill		+r
-28608	Inside John Barth	William W. Stuart		+x
-5359	The Inside of the Cup — Volume 04	Winston Churchill		+
-63223	The Man Inside	Natalie Sumner Lincoln		+e
-68829	Mistake inside	James Blish		+!x
-73613	How much Bolshevism is there in America?: Also a series of articles entitled "Russia from the inside"	Arno Dosch-Fleurot and Hector J. Boon		h
-5356	The Inside of the Cup — Volume 01	Winston Churchill		h
-5361	The Inside of the Cup — Volume 06	Winston Churchill		
-70503	Washington, its sights and insights [1903]	Harriet Earhart Monroe		hjt
-5358	The Inside of the Cup — Volume 03	Winston Churchill		+
-5360	The Inside of the Cup — Volume 05	Winston Churchill		
-66317	Inside Illinois: Mineral Resources	Illinois State Geological Survey		s
-71166	Wisdom while you wait: Being a foretaste of the glories of the 'Insidecompletuar Britanniaware' ...	E. V. Lucas and Charles L. Graves		u
-5357	The Inside of the Cup — Volume 02	Winston Churchill		r
-65729	John Harper's Insight	Dick Purcell		
-32272	Insidekick	Jesse F. Bone		!aux
-36656	A Seasonable Warning and Caution against the Insinuations of Papists and Jacobites in favour of the Pretender	Daniel Defoe		hr
-78955	Inside information	W. C. Tuttle		!
+62909	Army and Navy Uniforms and Insignia	Dion Williams		hz	14
+38738	American Military Insignia, 1800-1851	J. Duncan, Campbell		!hz	9
+14477	The Inside Story of the Peace Conference	Emile Joseph Dillon		h	
+5364	The Inside of the Cup — Complete	Winston Churchill			
+33291	Pitching in a Pinch; or, Baseball from the Inside	Christy Mathewson		b	
+51184	Inside Earth	Poul Anderson		!x	
+52202	Washington, its sights and insights [1909]	Harriet Earhart Monroe		hjt	5
+63641	The New York Tombs Inside and Out!	John Josiah Munro		bh	7
+56036	Inside the Lines	Earl Derr Biggers and Robert Welles Ritchie		aehl	
+29313	War from the inside: the story of the 132nd Regiment Pennsylvania Volunteer Infantry in the war for the…	Frederick L. Hitchcock		bhz	3
+77835	A cowboy detective: a true story of twenty-two years with a world-famous detective agency; giving the inside…	Charles A. Siringo			4
+32178	Los gringos; or, An inside view of Mexico and California: with wanderings in Peru, Chili, and Polynesia	H. A. Wise		at	
+33677	The Sources of Religious Insight	Josiah Royce		qr	
+66371	Inside the Russian Revolution	Rheta Childe Dorr		hz	
+53089	The Creature Inside	Jack Sharkey		!x	
+43649	Over the Front in an Aeroplane, and Scenes Inside the French and Flemish Trenches	Ralph Pulitzer		hz	
+18355	Insights and Heresies Pertaining to the Evolution of the Soul	Ammyeetis		qr	
+5362	The Inside of the Cup — Volume 07	Winston Churchill		r	
+56862	Market Harborough, and Inside the Bar	G. J. Whyte-Melville		u	
+5363	The Inside of the Cup — Volume 08	Winston Churchill		+r	
+28608	Inside John Barth	William W. Stuart		+x	
+5359	The Inside of the Cup — Volume 04	Winston Churchill		+	
+63223	The Man Inside	Natalie Sumner Lincoln		+e	
+68829	Mistake inside	James Blish		+!x	
+73613	How much Bolshevism is there in America?: Also a series of articles entitled "Russia from the inside"	Arno Dosch-Fleurot and Hector J. Boon		h	
+5356	The Inside of the Cup — Volume 01	Winston Churchill		h	
+5361	The Inside of the Cup — Volume 06	Winston Churchill			
+70503	Washington, its sights and insights [1903]	Harriet Earhart Monroe		hjt	11
+5358	The Inside of the Cup — Volume 03	Winston Churchill		+	
+5360	The Inside of the Cup — Volume 05	Winston Churchill			
+66317	Inside Illinois: Mineral Resources	Illinois State Geological Survey		s	4
+71166	Wisdom while you wait: Being a foretaste of the glories of the 'Insidecompletuar Britanniaware' ...	E. V. Lucas and Charles L. Graves		u	3
+5357	The Inside of the Cup — Volume 02	Winston Churchill		r	
+65729	John Harper's Insight	Dick Purcell			
+32272	Insidekick	Jesse F. Bone		!aux	
+36656	A Seasonable Warning and Caution against the Insinuations of Papists and Jacobites in favour of the Pretender	Daniel Defoe		hr	
+78955	Inside information	W. C. Tuttle		!	
 lets-read/279a93c3-3f79-4904-a5c2-7b96f9a75f1e	Bath Time for Chunnu and Munnu	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/279a93c3-3f79-4904-a5c2-7b96f9a75f1e/Bath-Time-for-Chunnu-and-Munnu_eng_PORTRAIT_V12024.04.03T095329+0000.pdf	https://letsread-images.hamropatro.com/LLJbSVLFfgBUfF1v8n9cFwI5bf8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/310806c4-e0e6-4683-bf0c-04da7ed9cde9.jpg
 lets-read/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493	A Bath for Plush Camel	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493/Lạc-đà-bông-đi-tắm_eng_PORTRAIT_V12024.04.03T154814+0000.pdf	https://letsread-images.hamropatro.com/FcpM10b6b_eybJG-EmZb8pJJnt0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/12d67762-57a6-4dcc-95a9-326de9069b20.png
-37586	Women's Bathing and Swimming Costume in the United States	Claudia Brush Kidwell		h
-30444	The Turkish Bath, Its Design and Construction	Robert Owen Allsop		j
-37921	The Bath Road: History, Fashion, & Frivolity on an Old Highway	Charles G. Harper		ht
-25656	The Mystery of a Turkish Bath	Rita		e
-40335	The Bath Keepers; Or, Paris in Those Days, v.1	Paul de Kock		h
-47844	The Young Collector's Handbook of Ants, Bees, Dragon-flies, Earwigs, Crickets, and Flies	W. Harcourt Bath		n
-13582	The Excavations of Roman Baths at Bath	Charles Edward Davis		h
-26366	The electric bath	George M. Schweig		
-40518	The Bath Keepers; Or, Paris in Those Days, v.2	Paul de Kock		
-54336	Bath and Wells: A Sketch-Book	D. S. Andrews		hjt
-58586	Bird Houses, Baths and Feeding Shelters: How to Make and Where to Place Them	Edmund J. Sawyer		!n
-33055	Her Season in Bath: A Story of Bygone Days	Emma Marshall		h
-74519	The uses of water in health and disease: A practical treatise on the bath, its history and uses	John Harvey Kellogg		
-35054	Les Rues de Paris, tome troisième	Bathild Bouniol	fr	bh
-56227	The Bath Comedy	Agnes Castle and Egerton Castle		+hlu
-29159	Acid Bath	Bill Garson		+!x
-31746	Les rues de Paris, tome premier	Bathild Bouniol	fr	bh
-64653	Biographical catalogue of the portraits at Longleat in the county of Wilts, the seat of the Marquis of Bath	Mary Louisa Boyle		bhj
-76117	The swimming baths of London	R. E. Dudgeon		h
-65266	Les Rues de Paris, tome deuxième	Bathild Bouniol	fr	bh
-26068	The Bath Tatting Book			+
-58990	The eastern or Turkish bath: its history, revival in Britain, and application to the purposes of health	Erasmus Wilson		h
-75757	Baths and bathing			
-61267	The Surgery of the Skull and Brain	Louis Bathe Rawling		
-41120	Bathseba: Davidin puheluja itsensä kanssa	Volter Kilpi	fi	
-73251	Life in a tub; with a description of the Turkish bath	Diogenes [pseudonym]		
-62531	Luxurious Bathing	Andrew White Tuer		
-37326	Turkish and Other Baths: A Guide to Good Health and Longevity	Gordon Stables		
-77828	There's not a bathing suit in Russia & other bare facts	Will Rogers		
-26745	Travels in Peru, on the Coast, in the Sierra, Across the Cordilleras and the Andes, into the Primeval Forests	Johann Jakob von Tschudi		nt
-914	The Uncommercial Traveller	Charles Dickens		t
-5891	Travels in West Africa: Congo Français, Corisco and Cameroons	Mary Henrietta Kingsley		t
-65473	Gulliver's Travels	Jonathan Swift		ax
-36483	Wilhelm Meister's apprenticeship and travels, vol. 1 (of 2)	Johann Wolfgang von Goethe		
-32977	From Sea to Sea; Letters of Travel	Rudyard Kipling		t
-55593	Travels in Peru and India	Clements R. Markham		hst
-5157	How I found Livingstone: Travels, adventures, and discoveres in Central Africa, including an account of four…	Henry M. Stanley		bht
-48785	The travels of Pedro de Cieza de Léon; part 2	Pedro de Cieza de León		fhv
-66299	Among Cannibals: An Account of Four Years' Travels in Australia and of Camp Life With the Aborigines of…	Carl Lumholtz		at
-48770	The travels of Pedro de Cieza de Léon, A.D. 1532-50,	Pedro de Cieza de León		ht
-58566	Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger	Ingersoll Lockwood		ax
-24816	Life at Puget Sound: With Sketches of Travel in Washington Territory, British Columbia, Oregon and California	Caroline C. Leighton		ht
-6322	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 1	Alexander von Humboldt and Aimé Bonpland		st
-46559	Travels in the Central Parts of Indo-China (Siam), Cambodia, and Laos (Vol. 1 of 2)	Henri Mouhot		ht
-23066	The Prairie Traveler: A Hand-book for Overland Expeditions	Randolph B. Marcy		ht
-28729	Travels in China, Containing Descriptions, Observations, and Comparisons, Made and Collected in the Course of…	John Barrow		ht
-25371	Northern Travel: Summer and Winter Pictures of Sweden, Denmark and Lapland	Bayard Taylor		t
-38784	Maximilian, Prince of Wied's, Travels in the Interior of North America, 1832-1834, part 1	Maximilian Wied		ht
-52569	The Bondage and Travels of Johann Schiltberger, a Native of Bavaria, in Europe, Asia, and Africa, 1396-1427	Johannes Schiltberger		bhtz
-28551	The Trail of the Goldseekers: A Record of Travel in Prose and Verse	Hamlin Garland		aot
-51492	Armenia, Travels and Studies (Volume 1 of 2)	H. F. B. Lynch		ht
-45975	The Little Lame Prince and His Travelling Cloak	Dinah Maria Mulock Craik		cx
-60328	The Boy Travellers on the Congo	Thomas Wallace Knox and Henry M. Stanley		at
-73138	Travels and discoveries in North and Central Africa: Including accounts of Tripoli, the Sahara, the remarkable…	Heinrich Barth		aht
-24777	Celebrated Travels and Travellers, Part 1.	Jules Verne		ht
-5266	Travels in the Interior of Africa — Volume 01	Mungo Park		ht
-63678	Travels Through North and South Carolina, Georgia, East and West Florida, the Cherokee Country, the Extensive…	William Bartram		hnt
-42749	Some Heroes of Travel	W. H. Davenport Adams		acht
-53205	Letters from Switzerland and Travels in Italy	Johann Wolfgang von Goethe		t
-46446	Shifts and expedients of camp life, travel & exploration	William Barry Lord and Thomas Baines		at
-7014	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 2	Alexander von Humboldt and Aimé Bonpland		nst
-61660	Early voyages and travels in the Levant: I.—The diary of Master Thomas Dallam, 1599-1600. II.—Extracts from…	John Covel and Thomas Dallam		bht
-2809	Main-Travelled Roads	Hamlin Garland		+y
-46906	Palmer's Journal of Travels Over the Rocky Mountains, 1845-1846	Joel Palmer		abht
-40131	Early Travels in Palestine			ht
-487	Songs of Travel, and Other Verses	Robert Louis Stevenson		+o
-33129	Incidents of Travel in Yucatan, Vol. I.	John L. Stephens		ht
-7345	Travels in Alaska	John Muir		nt
-9457	Travels in Arabia; comprehending an account of those territories in Hedjaz which the Mohammedans regard as…	John Lewis Burckhardt		ht
-41755	Greater Britain: A Record of Travel in English-Speaking Countries During 1866-7	Charles Wentworth Dilke		ht
-282	Eothen; Or, Traces of Travel Brought Home from the East	Alexander William Kinglake		t
-24818	Sketches of Travel in Normandy and Maine	Edward A. Freeman		hjt
-4974	Australia Twice Traversed	Ernest Giles		aht
-10803	A General History and Collection of Voyages and Travels — Volume 02	Robert Kerr		ht
-10600	A General History and Collection of Voyages and Travels — Volume 01	Robert Kerr		ht
-48403	The Kingdom of Georgia: Notes of travel in a land of women, wine, and song	John Oliver Wardrop		ht
-26658	Celebrated Travels and Travellers, Part 3.	Jules Verne		ht
-41751	Travels in Central Asia	Ármin Vámbéry		ht
-76319	Travels and discoveries in North and Central Africa, Vol. 4 (of 5): being a journal of an expedition…	Heinrich Barth		ht
-37534	A travers chants: études musicales, adorations, boutades et critiques	Hector Berlioz	fr	j
-13130	A General History and Collection of Voyages and Travels — Volume 10	Robert Kerr		ht
-627	Essays of Travel	Robert Louis Stevenson		t
-8884	Travels in Syria and the Holy Land	John Lewis Burckhardt		ht
-75590	The journal of George Fox, vol. 2 of 2: Being an historical account of his life, travels, sufferings, and…	George Fox		bhr
-23533	A War-time Journal, Germany 1914 and German Travel Notes	Harriet Julia Campbell Jephson		bh
-72676	The Cotton Kingdom, volume 1 (of 2): A traveller's observations on cotton and slavery in the American Slave…	Frederick Law Olmsted		h
-21338	The Vnfortunate Traveller, or The Life of Jack Wilton	Thomas Nash		u
-12325	A General History and Collection of Voyages and Travels — Volume 03	Robert Kerr		ht
-53597	Narrative of Travels in Europe, Asia, and Africa, in the Seventeenth Century, Vol. I	Evliya Çelebi		ht
-14681	The art of travel: or, Shifts and contrivances available in wild countries	Francis Galton		at
-41913	Travels Through North America, During the Years 1825 and 1826. v. 1-2	Duke of Saxe-Weimar-Eisenach Bernhard		ht
-75559	The journal of George Fox, vol. 1 of 2: Being an historical account of his life, travels, sufferings, and…	George Fox		bhr
-48235	Maximilian, Prince of Wied's, Travels in the Interior of North America, 1832-1834, part 3 and appendix	Maximilian Wied		ht
-5305	Travels in the Interior of Africa — Volume 02	Mungo Park		aht
-25784	Celebrated Travels and Travellers, Part 2.	Jules Verne		aht
-53177	Travels on the Amazon	Alfred Russel Wallace		nst
-74976	Travels in the interior districts of Africa: performed under the direction and patronage of the African…	Mungo Park		ht
-75759	The coasts of illusion: A study of travel tales	Clark B. Firestone		!ftv
-2311	Travels through France and Italy	T. Smollett		t
-53568	Armenia, Travels and Studies (Volume 2 of 2)	H. F. B. Lynch		ht
-54281	The Voiage and Travayle of Sir John Maundeville Knight	John Mandeville		hrt
-12089	Letters of Travel (1892-1913)	Rudyard Kipling		t
-61545	The Totall Discourse of the Rare Adventures & Painefull Peregrinations of Long Nineteene Yeares Travayles	William Lithgow		aht
-40280	Retrospect of Western Travel, Volume 1 (of 2)	Harriet Martineau		ht
-45396	From the Cape to Cairo: The First Traverse of Africa from South to North	Ewart Scott Grogan and Arthur H. Sharp		!aht
-54531	Travels to Discover the Source of the Nile, Volume 3 (of 5)	James Bruce		ht
-43872	Billy Whiskers' Travels	Frances Trego Montgomery		+ac
-11013	Letters of a Traveller; Or, Notes of Things Seen in Europe and America	William Cullen Bryant		t
-22094	Travels in the Great Desert of Sahara, in the Years of 1845 and 1846	James Richardson		ht
-48046	Farnham's Travels in the Great Western Prairies, etc., part 1, May 21-October 16, 1839	Thomas Jefferson Farnham		aht
-72351	Travels in the footsteps of Bruce in Algeria and Tunis	R. Lambert Playfair		ht
-29787	England, Picturesque and Descriptive: A Reminiscence of Foreign Travel	Joel Cook		ht
-7254	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 3	Alexander von Humboldt and Aimé Bonpland		nt
-42061	The American Egypt: A Record of Travel in Yucatan	Channing Arnold and Frederick J. Tabor Frost		ht
-76317	Travels and discoveries in North and Central Africa, Vol. 2 (of 5): being a journal of an expedition…	Heinrich Barth		t
-75292	Travels to Tana and Persia: A narrative of Italian travels in Persia, in the 15th and 16th centuries	Giosofat Barbaro and Ambrogio Contarini		ht
-76316	Travels and discoveries in North and Central Africa, Vol. 1 (of 5): being a journal of an expedition…	Heinrich Barth		ht
-42571	Travels in South Kensington	Moncure Daniel Conway		hjt
-46560	Travels in the Central Parts of Indo-China (Siam), Cambodia, and Laos (Vol. 2 of 2)	Henri Mouhot		at
-74151	Travels in Ethiopia, above the second cataract of the Nile: exhibiting the state of that country, and its…	G. A. Hoskins		ht
-32747	Travels in Tartary, Thibet, and China during the years 1844-5-6. Volume 1	Evariste Régis Huc		t
-54180	Travels to Discover the Source of the Nile, Volume 1 (of 5)	James Bruce		aht
-23998	The World's Greatest Books — Volume 19 — Travel and Adventure			at
-45148	Pharisaism, Its Aim and Its Method	R. Travers Herford		hr
-74281	Seven years in South Africa, volume 1 (of 2): travels, researches, and hunting adventures, between the diamond…	Emil Holub		ant
-55123	Perkins, the Fakeer: A Travesty on Reincarnation	Edward S. Van Zile		u
-70838	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 1 (of…	Michel de Montaigne		qt
-71129	Travels in Nubia	John Lewis Burckhardt and Association for Promoting the Discovery of the Interior Parts of Africa		bht
-54425	The English-American, His Travail by Sea and Land: or, A New Survey of the West-India's	Thomas Gage		ht
-52896	Life and Travel in India	Anna Harriette Leonowens		ht
-48594	Touring in 1600: A Study in the Development of Travel as a Means of Education	E. S. Bates		ht
-56076	Travels in Southern Europe and the Levant, 1810-1817	C. R. Cockerell		hjt
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst
-54181	Travels to Discover the Source of the Nile, Volume 2 (of 5)	James Bruce		ht
-54255	Narrative of Travels in Europe, Asia, and Africa, in the Seventeenth Century, Vol. II	Evliya Çelebi		ht
-7430	Familiar Spanish Travels	William Dean Howells		t
-31479	Celebrated Women Travellers of the Nineteenth Century	W. H. Davenport Adams		bht
-47150	A Book of Burlesque: Sketches of English Stage Travestie and Parody	William Davenport Adams		+u
-61521	The Modern Traveller	Hilaire Belloc		ou
-53536	A travers l'Exposition	É. Lamarque	fr	c
-55805	Travels in a Tree-top	Charles C. Abbott		nt
-71849	Travels into North America, Volume 1 (of 3)	Pehr Kalm		hst
-48960	Travels in Brazil	Henry Koster		ht
-25972	Two little travellers: A story for girls	Frances Browne Arthur		c
-50653	Travels in the interior of Brazil	John Mawe		ht
-13287	A General History and Collection of Voyages and Travels — Volume 07	Robert Kerr		ht
-13403	English Travellers of the Renaissance	Clare Howard		!ht
-55199	The True Travels, Adventures, and Observations of Captain John Smith into Europe, Asia, Africa, and America	John Smith		abht
-43745	With the World's Great Travellers, Volume 4			t
-1992	Travels in England during the reign of Queen Elizabeth; with Fragmenta regalia	Paul Hentzner and Robert Naunton		ht
-12460	Pomona's Travels	Frank R. Stockton		tu
-59396	The Boy Travellers in South America	Thomas Wallace Knox		at
-18634	First impressions of the New World on two travellers from the Old, in the autumn of 1858	Isabella Strange Trotter		ht
-61346	The Boy Travellers in Mexico	Thomas Wallace Knox		act
-38942	The Oregon Territory, Its History and Discovery	Travers Twiss		h
-13366	A General History and Collection of Voyages and Travels — Volume 08	Robert Kerr		ht
-50879	A Baptist Abroad: Travels and Adventures of Europe and all Bible Lands	Walter Andrew Whittle		rt
-11681	Marco Paul's Voyages and Travels; Vermont	Jacob Abbott		ac
-47612	Safar Nameh, Persian Pictures: A Book Of Travel	Gertrude Lowthian Bell		t
-56502	Travels to Discover the Source of the Nile, Volume 4 (of 5)	James Bruce		ht
-71436	A narrative of travels on the Amazon and Rio Negro,: with an account of the native tribes, and observations on…	Alfred Russel Wallace		hnst
-39615	The Life and Adventures of Bruce, the African Traveller	Francis Bond Head		abht
-45899	Studies of Travel: Italy	Edward A. Freeman		hjt
-14233	Over Strand and Field: A Record of Travel through Brittany	Gustave Flaubert		t
-33269	Travels in Tartary, Thibet, and China During the years 1844-5-6. Volume 2	Evariste Régis Huc		t
-54215	The Life of Sophia Jex-Blake	Graham Travers		b
-13606	A General History and Collection of Voyages and Travels - Volume 18	Robert Kerr and William Stevenson		ht
-28323	Travels in North America, From Modern Writers	William Bingley		cht
-72452	Travels in Africa, Egypt, and Syria, from the year 1792 to 1798	William George Browne		ht
-33130	Incidents of Travel in Yucatan, Vol. II.	John L. Stephens		aht
-76162	André Michaux's Travels into Kentucky, 1793-96; François André Michaux's Travels West of Alleghany Mountains…	André Michaux and others		bhst
-1392	The Seven Poor Travellers	Charles Dickens		y
-40281	Retrospect of Western Travel, Volume 2 (of 2)	Harriet Martineau		ht
-71754	Narrative of travels and discoveries in Northern and Central Africa, in the years 1822, 1823, and 1824	Dixon Denham and others		ht
-39199	The Fortunate Isles: Life and Travel in Majorca, Minorca and Iviza	Mary Stuart Boyd		t
-17882	Consolations in Travel; or, the Last Days of a Philosopher	Humphry Davy		qt
-41639	Reminiscences of Travel in Australia, America, and Egypt	Richard Tangye		t
-15376	A General History and Collection of Voyages and Travels, Volume 11	Robert Kerr		ht
-5249	Travels in England in 1782	Karl Philipp Moritz		t
-64348	Travels in Turkey and back to England	Edmund Chishull		ht
-70839	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 2 (of…	Michel de Montaigne		ht
-73398	Travels in the East Indian archipelago	Albert S. Bickmore		nt
-13055	A General History and Collection of Voyages and Travels — Volume 09	Robert Kerr		ht
-47392	Maximilian, Prince of Wied's, Travels in the Interior of North America, 1832-1834, part 2	Maximilian Wied		ht
-12667	Travels of Richard and John Lander into the interior of Africa, for the discovery of the course and…	Robert Huish		ht
-45162	How to Travel	Thomas Wallace Knox		t
-55282	Work [Travail]	Émile Zola		
-41960	Travels in Arabia	Bayard Taylor		ht
-52268	Wonder Stories of Travel	Eliot McCormick and others		at
-76193	Mr. Ray's travels, Vol. 2: A collection of curious travels and voyages. Containing Dr Leonhart Rauwolf's…	John Ray and Leonhard Rauwolf		hst
-76320	Travels and discoveries in North and Central Africa, Vol. 5 (of 5): being a journal of an expedition…	Heinrich Barth		ht
-52612	Travels and adventures in South and Central America. First series	Ramón Páez		at
-27410	Travels in France during the years 1814-15	Archibald Alison and Patrick Fraser Tytler		ht
-58074	Travels Into Bokhara (Volume 1 of 3)	Alexander Burnes		ht
-24971	Travels in the Far East	Ellen Mary Hayes Peck		t
-52214	Bessie on Her Travels	Joanna H. Mathews		+ac
-15282	Uncle Wiggily's Travels	Howard Roger Garis		+!ac
-49287	Travel Stories Retold from St. Nicholas			at
-74291	Seven years in South Africa, volume 2 (of 2): travels, researches, and hunting adventures, between the diamond…	Emil Holub		at
-27347	Appearances: Being Notes of Travel	G. Lowes Dickinson		t
-72103	Travels into North America, Volume 2 (of 3)	Pehr Kalm		hst
-37889	Incidents of Travel in Greece, Turkey, Russia, and Poland, Vol. 1 (of 2)	John L. Stephens		ht
-63912	The American Encyclopedia of History, Biography and Travel	Thomas H. Prescott		bht
-72677	The Cotton Kingdom, volume 2 (of 2): A traveller's observations on cotton and slavery in the American Slave…	Frederick Law Olmsted		ht
-44038	Through the Yukon Gold Diggings: A Narrative of Personal Travel	Josiah Edward Spurr		aht
-67730	Farnham's Travels in the Great Western Prairies, etc., part 2, October 21-December 4, 1839	Thomas Jefferson Farnham and Pierre-Jean de Smet		ht
-39090	Travelers Five Along Life's Highway	Annie F. Johnston		
-41030	Pioneer Roads and Experiences of Travelers (Volume 2)	Archer Butler Hulbert		ht
-8564	Life and Travels of Mungo Park	Mungo Park		abt
-72882	The face of China: Travels in east, north, central and western China	E. G. Kemp		t
-59021	The Boy Travellers in the Far East, Part Fifth	Thomas Wallace Knox		act
-71426	The journal of Frederick Horneman's travels, from Cairo to Mourzouk, the capital of the kingdom of Fezzan, in…	Friedrich Hornemann		ht
-76318	Travels and discoveries in North and Central Africa, Vol. 3 (of 5): being a journal of an expedition…	Heinrich Barth		ht
-10619	An Englishman's travels in America: his observations of life and manners in the free and slave states	John Benwell		ht
-10356	Travels in Morocco, Volume 2.	James Richardson		ht
-42253	Danza macàbra	Camillo Antona-Traversi	it	d
-70011	Travels through Central Africa to Timbuctoo; and across the Great Desert, to Morocco, performed in the years…	René Caillié and M. Jomard		ht
-39496	Poems on Travel			ot
-27014	Trade and travel in the Far East: or Recollections of twenty-one years passed in Java, Singapore, Australia…	G. F. Davidson		t
-45078	How the World Travels	Alice A. Methley		ht
-41067	Pioneer Roads and Experiences of Travelers (Volume 1)	Archer Butler Hulbert		h
-49753	Travels Through the Interior Parts of North America, in the Years 1766, 1767 and 1768	Jonathan Carver		ht
-14611	A General History and Collection of Voyages and Travels — Volume 15	Robert Kerr		aht
-18037	The story of Ida Pfeiffer and her travels in many lands			abt
-65765	A Traveler at Forty	Theodore Dreiser		t
-72737	Travels into North America, Volume 3 (of 3)	Pehr Kalm		hnst
-13225	A General History and Collection of Voyages and Travels — Volume 06	Robert Kerr		ht
-10939	After Waterloo: Reminiscences of European Travel 1815-1819	William Edward Frye		bht
-36505	Travels in the Steppes of the Caspian Sea, the Crimea, the Caucasus, &c.	Xavier Hommaire de Hell and Adèle Hommaire de Hell		t
-60086	The Boy Travellers in The Russian Empire	Thomas Wallace Knox		acht
-36069	Explorers and Travellers	A. W. Greely		ht
-45132	Studies of Travel: Greece	Edward A. Freeman		fhtv
-48479	Travels in Kamtschatka, During the Years 1787 and 1788, Volume 1	Jean-Baptiste-Barthélemy Lesseps		ht
-20714	Other Main-Travelled Roads	Hamlin Garland		+y
-9480	In the Heart of the Vosges and Other Sketches by a "Devious Traveller"	Matilda Betham-Edwards		t
-67560	All the World Over: Interesting Stories of Travel, Thrilling Adventure and Home Life	Ella Farman Pratt and others		aty
-5398	A Traveller in War-Time	Winston Churchill		ht
-7489	Through Central Borneo; an Account of Two Years' Travel in the Land of Head-Hunters Between the Years 1913 and…	Carl Lumholtz		t
-37947	Incidents of Travel in Greece, Turkey, Russia, and Poland, Vol. 2 (of 2)	John L. Stephens		at
-77625	Die Brücke im Dschungel	B. Traven	de	!
-14423	A General History and Collection of Voyages and Travels — Volume 12	Robert Kerr		ht
-31908	With the World's Great Travellers, Volume 1			t
-78139	Wilhelm Meister's apprenticeship and travels, vol. 2 (of 2)	Johann Wolfgang von Goethe		
-7982	A Traveller in Little Things	W. H. Hudson		nt
-56985	The Boy Travellers in the Far East [Part First]	Thomas Wallace Knox		act
-12514	A General History and Collection of Voyages and Travels — Volume 04	Robert Kerr		htz
-60585	The Life, Travels, and Literary Career of Bayard Taylor	Russell H. Conwell		bt
-13405	The Travels and Adventures of Monsieur Violet in California, Sonora, and Western Texas	Frederick Marryat		ah
-13381	A General History and Collection of Voyages and Travels — Volume 14	Robert Kerr		ht
-40830	Twenty-Five Years in a Waggon in South Africa: Sport and Travel in South Africa	Andrew A. Anderson		aht
-60696	The Boy Travellers in Australasia	Thomas Wallace Knox		act
-35632	With the World's Great Travellers, Volume 3			t
-21391	Great African Travellers: From Mungo Park to Livingstone and Stanley	William Henry Giles Kingston		bht
-14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah
-69184	Travels in Western Australia	May Vivienne		t
-4308	The Town Traveller	George Gissing		+
-16471	A General History and Collection of Voyages and Travels, Volume 16	Robert Kerr		ht
-39629	Irma in Italy: A Travel Story	Helen Leah Reed		ct
-39684	Albania: A narrative of recent travel	E. F. Knight		t
-55856	The Travels and Extraordinary Adventures of Bob the Squirrel			ac
-67973	Secrets of Polar Travel	Robert E. Peary		t
-45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhz
-56276	The Comical Pilgrim; or, Travels of a Cynick Philosopher...			tu
-40953	A Traveler in Time	August Derleth		+!xy
-29314	Out-of-Doors in the Holy Land: Impressions of Travel in Body and Spirit	Henry Van Dyke		rt
-21256	Travels through the South of France and the Interior of Provinces of Provence and Languedoc in the Years 1807…	lieutenant-colonel Pinkney		ht
-71043	Around the clock in Europe: A travel sequence	Charles Fish Howell		t
-27245	Food for the traveler: what to eat and why	Dora C. C. L. Roper		t
-27874	Foot-prints of Travel; Or, Journeyings in Many Lands	Maturin M. Ballou		t
-8449	A Traveler from Altruria: Romance	William Dean Howells		
-14984	A General History and Collection of Voyages and Travels - Volume 05	Robert Kerr		htz
-72329	Travels of Lady Hester Stanhope, Volume 3 (of 3)	Hester Stanhope		abht
-51759	Traveling Companion Wanted	Richard Wilson		+!ax
-64247	Travels Into Bokhara (Volume 2 of 3)	Alexander Burnes		aht
-21556	Travels and Adventures of Monsieur Violet	Frederick Marryat		a
-36972	L'Abbé de l'Épée: sa vie, son apostolat, ses travaux, sa lutte et ses succès	Ferdinand Berthier	fr	bh
-14359	Macmillan & Co.'s General Catalogue of Works in the Departments of History, Biography, Travels, and Belles…	Macmillan & Co.		
-17783	The Traveling Engineers' Association to Improve the Locomotive Engine Service of American Railroads	Traveling Engineers' Association		
-44992	Travelling Sketches	Anthony Trollope		tu
-67668	Hints to Travellers, Scientific and General, Vol. 2	Royal Geographical Society		st
-14464	A General History and Collection of Voyages and Travels — Volume 13	Robert Kerr		ht
-35162	Gullible's Travels, Etc.	Ring Lardner		+uy
-66480	Le Merveilleux voyage de Nils Holgersson à travers la Suède	Selma Lagerlöf	fr	+acx
-2843	Little Travels and Roadside Sketches	William Makepeace Thackeray		t
-37691	The Travelling Companions: A Story in Scenes	F. Anstey		+tu
-67903	The pillars of Hercules: or, A narrative of travels in Spain and Morocco in 1848; vol. 1	David Urquhart		ht
-26511	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 2	Ernest Michel	fr	t
-71182	Travels in Kordofan: Embracing a description of that province of Egypt, and of some of the bordering…	Ignaz Pallme		ht
-52667	The Ingenious and Diverting Letters of the Lady ---- Travels into Spain	Madame d' Aulnoy		t
-20382	Ranching, Sport and Travel	Thomas Carson		abt
-70840	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 3 (of…	Michel de Montaigne		t
-71935	Arab and Druze at home: A record of travel and intercourse with the peoples east of the Jordan	W. Ewing		t
-21463	Voyages and Travels of Count Funnibos and Baron Stilkin	William Henry Giles Kingston		u
-71103	The pillars of Hercules: or, A narrative of travels in Spain and Morocco in 1848; vol. 2	David Urquhart		t
-39518	The Little Washingtons' Travels	Lillian Elizabeth Roy		act
-4030	Travellers' Stories	Eliza Lee Cabot Follen		t
-33472	With the World's Great Travellers, Volume 2			t
-69847	Travels through Central Africa to Timbuctoo; and across the Great Desert, to Morocco, performed in the years…	René Caillié		aht
-70650	Les roses d'Ispahan: La Perse en automobile à travers la Russie et le Caucase	Claude Anet	fr	+t
-71535	Notes taken during travels in Africa	John Davidson		t
-70833	A narrative of travels in northern Africa in the years 1818, 19, and 20; accompanied by geographical notices…	G. F. Lyon		ht
-72270	Travels of Lady Hester Stanhope, Volume 1 (of 3)	Hester Stanhope		abht
-21461	Fred Markham in Russia; Or, The Boy Travellers in the Land of the Czar	William Henry Giles Kingston		a
-49286	Custer's Last Shot; or, The Boy Trailer of the Little Horn	J. M. Travers		ah
-57074	Rambles in Yucatan; or, Notes of Travel Through the Peninsula	Benjamin Moore Norman		ht
-66386	Travels into Bokhara (Volume 3 of 3)	Alexander Burnes		ht
-58045	Travels in the Interior of Brazil	George Gardner		hnt
-10355	Travels in Morocco, Volume 1.	James Richardson		ht
-57962	Select Specimens of Natural History Collected in Travels to Discover the Source of the Nile. Volume 5.	James Bruce		nst
-48728	By-gone Tourist Days: Letters of Travel	Laura G. Case Collins		t
-72155	Travels in southern Abyssinia, Volume 1 (of 2): through the country of Adal to the kingdom of Shoa	Charles Johnston		ht
-74676	Travels in Eastern Africa, volume 2 (of 2): with the narrative of a residence in Mozambique	Lyons McLeod		
-60170	Travels Amongst American Indians, Their Ancient Earthworks and Temples	Lindesay Brine		h
-66096	Travels through the states of North America, and the provinces of Upper and Lower Canada, during the years…	Isaac Weld		ht
-76484	Der Schatz der Sierra Madre	B. Traven	de	+!a
-32812	History of Cuba; or, Notes of a Traveller in the Tropics	Maturin M. Ballou		ht
-46588	Jack Harkaway in New York; or, The Adventures of the Travelers' Club	Bracebridge Hemyng		+au
-75826	Gifts of fortune, and hints for those about to travel	H. M. Tomlinson		!t
-72315	Travels of Lady Hester Stanhope, Volume 2 (of 3)	Hester Stanhope		bht
-75192	Three little Trippertrots on their travels: The wonderful things they saw and the wonderful things they did	Howard Roger Garis		+!ac
-50391	The Travelling Thirds	Gertrude Franklin Horn Atherton		a
-22115	A Fantasy of Mediterranean Travel	Samuel G. Bayne		tu
-20112	Lill's travels in Santa Claus Land, and other stories	Ellis Towne and others		+cy
-68617	Travels in Western Africa in 1845 & 1846, Volume 1 (of 2)	John Duncan		ht
-26735	Stories and Legends of Travel and History, for Children	Grace Greenwood		ach
-49755	Brief Diversions: Being Tales, Travesties and Epigrams	J. B. Priestley		!uy
-13404	Tom Tufton's Travels	Evelyn Everett-Green		a
-70726	The traveller's oracle; or, maxims for locomotion, part 2 (of 2): Containing precepts for promoting the…	John Jervis		t
-70394	Travels in the Upper Egyptian deserts	Arthur E. P. Brome Weigall		t
-75907	Das Totenschiff: Die Geschichte eine amerikanischen Seemanns	B. Traven	de	+!
-58175	The Boy Travellers in the Far East, Part Second	Thomas Wallace Knox		act
-31042	A travers Paris	Crafty	fr	u
-58608	The Boy Travellers in the Far East, Part Third	Thomas Wallace Knox		act
-70818	A travers les cactus: Traversée de l'Algérie à bicyclette	Édouard de Perrodil	fr	t
-63334	Ireland in Travail	Joice NanKivell Loch and Sydney Loch		+!hz
-72174	Travelogue	Roger D. Aycock		!x
-76702	Letters to the young from the Old World: Notes of travel	D. L. Miller		ct
-67798	Mona Maclean, Medical Student: A Novel	Graham Travers		+
-77012	Die Weiße Rose	B. Traven	de	!
-66656	Die Geschichte einer Bombe	B. Traven	de	+!y
-25336	A Traviata: Operetta buffa em 1 acto em verso	Nicolau T. Leroy	pt	djlu
-58837	The Boy Travellers in the Far East, Part Fourth	Thomas Wallace Knox		act
-11545	Travels in the United States of America	William Priest		ht
-76111	Der Wobbly	B. Traven	de	+!
-75795	Die Baumwollpflücker: Als Fortsetzungsroman im »Vorwärts« (1925)	B. Traven	de	+!
-67067	Nachttänze der Indianer	B. Traven	de	!y
-67068	Die Medizin	B. Traven	de	+!y
-70863	On the effect of the motion of a body upon the velocity with which it is traversed by light	H. Fizeau		
-66657	Die Dynamitpatrone	B. Traven	de	!y
-67286	Im tropischen Busch	B. Traven	de	!
-67066	Mein Roman »Das Totenschiff«	B. Traven	de	!
-51783	The Description of a New World, Called the Blazing-World	Margaret Cavendish Newcastle		x
-22233	Blazed trail stories, and Stories of the wild life	Stewart Edward White		+ay
-40113	The Flags of the World: Their History, Blazonry, and Associations	F. Edward Hulme		hj
-39334	Blazing the Way; Or, True Stories, Songs and Sketches of Puget Sound	Emily Inez Denny		h
-3413	The Blazed Trail	Stewart Edward White		+a
-41777	Blazing Arrow: A Tale of the Frontier	Edward Sylvester Ellis		a
-2794	Found at Blazing Star	Bret Harte		al
-74082	Farmer Bluff's dog Blazer: or, At the eleventh hour	Florence E. Burch		+c
-63939	The storm of London: a social rhapsody	Fernande Blaze de Bury		u
-5434	The Physiology of Taste; Or, Transcendental Gastronomy	Brillat-Savarin		kq
-73759	The ships and sailors of old Salem: the record of a brilliant era of American achievement	Ralph Delahaye Paine		ahz
-11620	My Brilliant Career	Miles Franklin		
-22741	Physiologie du goût	Brillat-Savarin	fr	kq
-69767	All about miniature plants and gardens indoors and out	Bernice Brilmayer		!n
-46271	The Island of Yellow Sands: An Adventure and Mystery Story for Boys	Ethel C. Brill		!ace
-43293	The Secret Cache: An Adventure and Mystery Story for Boys	Ethel C. Brill		+!ace
-43905	South from Hudson Bay: An Adventure and Mystery Story for Boys	Ethel C. Brill		+!ac
-36179	The Rover Boys on a Tour; or, Last Days at Brill College	Edward Stratemeyer		+ac
-78663	The whistle: Extract from a letter written by Franklin to Madame Brillon November, 1779	Benjamin Franklin		
-21460	The Ferryman of Brill, and Other Stories	William Henry Giles Kingston		hy
-78357	Lord Lister No. 0044: Het briljanten halssnoer van Flora Palmerston	Kurt Matull and Theo von Blankensee	nl	
-17946	Eirik the Red's Saga			fhv
-19699	Encyclopaedia Britannica, 11th Edition, "Bréquigny, Louis Georges Oudard Feudrix de" to "Bulgaria"			
-59584	Ultima Thule; or, A Summer in Iceland. vol. 1/2	Richard Francis Burton		t
-59585	Ultima Thule; or, A Summer in Iceland. vol. 2/2	Richard Francis Burton		t
-49786	A Princess of Thule	William Black		
-30334	Ultima Thule	Mack Reynolds		!x
-1825	The Adventures of Reddy Fox	Thornton W. Burgess		+!ac
-43447	The tale of Reddy Woodpecker	Arthur Scott Bailey		+c
-56387	Frederick the Great and the Rise of Prussia	William Fiddian Reddaway		bhz
-45055	God redde Nederland	Jan Kuiper	nl	h
-61818	On Being Negro in America	J. Saunders Redding		!
-71928	The gunsmith's manual: A complete handbook for the American gunsmith, being a practical guide to all branches…	J. Parish Stelle and Wm. B. Harrison		h
-43082	Stromboli and the Guns	Francis Henry Gribble		+hu
-332	The Burial of the Guns	Thomas Nelson Page		h
-3653	The Guns of Bull Run: A Story of the Civil War's Eve	Joseph A. Altsheler		+h
-40345	A Song of the Guns	Gilbert Frankau		hoz
-47310	A Treatise on Gunshot Wounds	T. Longmore		hz
-6458	Air Service Boys in the Big Battle; Or, Silencing the Big Guns	Charles Amory Beach		achz
-5207	The Guns of Shiloh: A Story of the Great Western Campaign	Joseph A. Altsheler		hz
-48341	Gunshot Roentgenograms: a collection of Roentgenograms taken in Constantinople during the Turko-Balkan War…	Clyde S. Ford		hsz
-56120	Pop-Guns: One Serious and One Funny	Aunt Fanny		cu
-10107	With British Guns in Italy: A Tribute to Italian Achievement	Hugh Dalton Dalton		!bhz
-19814	Three years in France with the Guns: Being Episodes in the life of a Field Battery	C. A. Rose		hz
-17967	Navy boys behind the big guns: or, Sinking the German U-boats	Halsey Davidson		+ah
-67056	The Japanese New Year's Festival, Games and Pastimes	Helen Cowen Gunsaulus		h
-37628	Servants of the Guns	Jeffery E. Jeffery		h
-14574	Gunsight Pass: How Oil Came to the Cattle Country and Brought a New West	William MacLeod Raine		+h
-36211	Men, Women and Guns	H. C. McNeile		+hz
-8697	Guns and Snowshoes; Or, the Winter Outing of the Young Hunters	Edward Stratemeyer		+ac
-33481	The Guns of Europe	Joseph A. Altsheler		+ah
-73190	Under the guns: A woman's reminiscences of the Civil War	Annie Wittenmyer		bhz
-5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a
-63614	With the Guns	Cecil J. C. Street		!hz
-72146	Hidden guns	Henry W. Patterson		+ay
-363	The Oakdale Affair	Edgar Rice Burroughs		e
-49363	Oakdale Boys in Camp	Morgan Scott		+ac
-48277	Ben Stone at Oakdale	Morgan Scott		c
-50792	The Great Oakdale Mystery	Morgan Scott		+ae
-41513	The New Boys at Oakdale	Morgan Scott		+c
-48467	Boys of Oakdale Academy	Morgan Scott		+c
-22948	Rival Pitchers of Oakdale	Morgan Scott		+c
-43487	The Depot for Prisoners of War at Norman Cross, Huntingdonshire. 1796 to 1816	Thomas Walker		hz
-67010	Une grande dame de la cour de Louis XV: La duchesse d'Aiguillon (1726-1796)	Paul d' Estrée and Albert Callet	fr	bh
-70869	The Ballantyne Press and its founders, 1796-1908			h
-44356	Bonaparte et les Républiques Italiennes (1796-1799)	Paul Gaffarel	fr	h
-11305	La Campagna del 1796 nel Veneto	Eugenio Barbarich	it	hz
-69857	Pride and Passion: Robert Burns, 1759-1796	J. De Lancey Ferguson		!bh
-43176	I Francesi in Italia (1796-1815)	Vittorio Fiorini	it	hz
-49688	Suomen herännäisyyden historia XIX:llä vuosisadalla I. 1796-1835	Mauno Rosendal	fi	h
-53350	Il Falco (Cronaca del 1796)	Alessandro Varaldo	it	h
-65397	Anthony Wayne, 1745-1796	Randolph C. Downes and Public Library of Fort Wayne and Allen County		!bhz
-63731	Syria, the Desert & the Sown	Gertrude Lowthian Bell		t
-8219	The Desert and the Sown	Mary Hallock Foote		+
-22592	Ifigenio en Taŭrido	Johann Wolfgang von Goethe	eo	d
-38426	De afsluiting en droogmaking der Zuiderzee. Weerlegging van bezwaren.	A. A. Beekman	nl	h
-47821	Viimeinen Ateenalainen	Viktor Rydberg	fi	h
-18144	Timon Ateenalainen	William Shakespeare	fi	d
-48449	Wijsheid en schoonheid uit Indië	Henri Borel	nl	t
-10975	Vitaulium: Hofwyck en Spaansche Wijsheit	Constantijn Huygens	nl	o
-61289	Wijsheid en Schoonheid uit China	Henri Borel	nl	t
-63493	Boesman-Stories, Deel 2. Dierstories en ander verhale	G. R. Von Wielligh	af	+fvy
-62330	Boesman-Stories, Deel 1. Mitologie en legendes	G. R. Von Wielligh	af	+fv
-63998	Boesman-Stories, Deel 3. Die boesman self, sy sedes, gewoontes en bekwaamhede	G. R. Von Wielligh	af	+f
-61525	Iets oor die Boesmankultuur	Reenen J. Van Reenen	af	h
-64676	Boesman-Stories, Deel 4. Gemengde Vertellings, mees van 'n Awontuurlike Aard	G. R. Von Wielligh	af	+afvy
-41281	Il perduto amore	Umberto Fracchia	it	
-71039	The illustrated story of evolution	Marshall J. Gauvin		!hs
-28231	Ninnoli	Gerolamo Rovetta	it	
+37586	Women's Bathing and Swimming Costume in the United States	Claudia Brush Kidwell		h	
+30444	The Turkish Bath, Its Design and Construction	Robert Owen Allsop		j	3
+37921	The Bath Road: History, Fashion, & Frivolity on an Old Highway	Charles G. Harper		ht	4
+25656	The Mystery of a Turkish Bath	Rita		e	
+40335	The Bath Keepers; Or, Paris in Those Days, v.1	Paul de Kock		h	
+47844	The Young Collector's Handbook of Ants, Bees, Dragon-flies, Earwigs, Crickets, and Flies	W. Harcourt Bath		n	4
+13582	The Excavations of Roman Baths at Bath	Charles Edward Davis		h	2
+26366	The electric bath	George M. Schweig			
+40518	The Bath Keepers; Or, Paris in Those Days, v.2	Paul de Kock			
+54336	Bath and Wells: A Sketch-Book	D. S. Andrews		hjt	6
+58586	Bird Houses, Baths and Feeding Shelters: How to Make and Where to Place Them	Edmund J. Sawyer		!n	
+33055	Her Season in Bath: A Story of Bygone Days	Emma Marshall		h	
+74519	The uses of water in health and disease: A practical treatise on the bath, its history and uses	John Harvey Kellogg			
+35054	Les Rues de Paris, tome troisième	Bathild Bouniol	fr	bh	
+56227	The Bath Comedy	Agnes Castle and Egerton Castle		+hlu	
+29159	Acid Bath	Bill Garson		+!x	
+31746	Les rues de Paris, tome premier	Bathild Bouniol	fr	bh	
+64653	Biographical catalogue of the portraits at Longleat in the county of Wilts, the seat of the Marquis of Bath	Mary Louisa Boyle		bhj	2
+76117	The swimming baths of London	R. E. Dudgeon		h	
+65266	Les Rues de Paris, tome deuxième	Bathild Bouniol	fr	bh	
+26068	The Bath Tatting Book			+	
+58990	The eastern or Turkish bath: its history, revival in Britain, and application to the purposes of health	Erasmus Wilson		h	
+75757	Baths and bathing				
+61267	The Surgery of the Skull and Brain	Louis Bathe Rawling			9
+41120	Bathseba: Davidin puheluja itsensä kanssa	Volter Kilpi	fi		
+73251	Life in a tub; with a description of the Turkish bath	Diogenes [pseudonym]			
+62531	Luxurious Bathing	Andrew White Tuer			
+37326	Turkish and Other Baths: A Guide to Good Health and Longevity	Gordon Stables			
+77828	There's not a bathing suit in Russia & other bare facts	Will Rogers			3
+26745	Travels in Peru, on the Coast, in the Sierra, Across the Cordilleras and the Andes, into the Primeval Forests	Johann Jakob von Tschudi		nt	
+914	The Uncommercial Traveller	Charles Dickens		t	
+5891	Travels in West Africa: Congo Français, Corisco and Cameroons	Mary Henrietta Kingsley		t	
+65473	Gulliver's Travels	Jonathan Swift		ax	
+36483	Wilhelm Meister's apprenticeship and travels, vol. 1 (of 2)	Johann Wolfgang von Goethe			
+32977	From Sea to Sea; Letters of Travel	Rudyard Kipling		t	
+55593	Travels in Peru and India	Clements R. Markham		hst	4
+5157	How I found Livingstone: Travels, adventures, and discoveres in Central Africa, including an account of four…	Henry M. Stanley		bht	
+48785	The travels of Pedro de Cieza de Léon; part 2	Pedro de Cieza de León		fhv	
+66299	Among Cannibals: An Account of Four Years' Travels in Australia and of Camp Life With the Aborigines of…	Carl Lumholtz		at	22
+48770	The travels of Pedro de Cieza de Léon, A.D. 1532-50,	Pedro de Cieza de León		ht	2
+58566	Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger	Ingersoll Lockwood		ax	2
+24816	Life at Puget Sound: With Sketches of Travel in Washington Territory, British Columbia, Oregon and California	Caroline C. Leighton		ht	
+6322	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 1	Alexander von Humboldt and Aimé Bonpland		st	
+46559	Travels in the Central Parts of Indo-China (Siam), Cambodia, and Laos (Vol. 1 of 2)	Henri Mouhot		ht	14
+23066	The Prairie Traveler: A Hand-book for Overland Expeditions	Randolph B. Marcy		ht	2
+28729	Travels in China, Containing Descriptions, Observations, and Comparisons, Made and Collected in the Course of…	John Barrow		ht	2
+25371	Northern Travel: Summer and Winter Pictures of Sweden, Denmark and Lapland	Bayard Taylor		t	
+38784	Maximilian, Prince of Wied's, Travels in the Interior of North America, 1832-1834, part 1	Maximilian Wied		ht	
+52569	The Bondage and Travels of Johann Schiltberger, a Native of Bavaria, in Europe, Asia, and Africa, 1396-1427	Johannes Schiltberger		bhtz	
+28551	The Trail of the Goldseekers: A Record of Travel in Prose and Verse	Hamlin Garland		aot	
+51492	Armenia, Travels and Studies (Volume 1 of 2)	H. F. B. Lynch		ht	12
+45975	The Little Lame Prince and His Travelling Cloak	Dinah Maria Mulock Craik		cx	2
+60328	The Boy Travellers on the Congo	Thomas Wallace Knox and Henry M. Stanley		at	19
+73138	Travels and discoveries in North and Central Africa: Including accounts of Tripoli, the Sahara, the remarkable…	Heinrich Barth		aht	6
+24777	Celebrated Travels and Travellers, Part 1.	Jules Verne		ht	20
+5266	Travels in the Interior of Africa — Volume 01	Mungo Park		ht	
+63678	Travels Through North and South Carolina, Georgia, East and West Florida, the Cherokee Country, the Extensive…	William Bartram		hnt	2
+42749	Some Heroes of Travel	W. H. Davenport Adams		acht	
+53205	Letters from Switzerland and Travels in Italy	Johann Wolfgang von Goethe		t	
+46446	Shifts and expedients of camp life, travel & exploration	William Barry Lord and Thomas Baines		at	13
+7014	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 2	Alexander von Humboldt and Aimé Bonpland		nst	
+61660	Early voyages and travels in the Levant: I.—The diary of Master Thomas Dallam, 1599-1600. II.—Extracts from…	John Covel and Thomas Dallam		bht	
+2809	Main-Travelled Roads	Hamlin Garland		+y	
+46906	Palmer's Journal of Travels Over the Rocky Mountains, 1845-1846	Joel Palmer		abht	
+40131	Early Travels in Palestine			ht	
+487	Songs of Travel, and Other Verses	Robert Louis Stevenson		+o	
+33129	Incidents of Travel in Yucatan, Vol. I.	John L. Stephens		ht	5
+7345	Travels in Alaska	John Muir		nt	
+9457	Travels in Arabia; comprehending an account of those territories in Hedjaz which the Mohammedans regard as…	John Lewis Burckhardt		ht	
+41755	Greater Britain: A Record of Travel in English-Speaking Countries During 1866-7	Charles Wentworth Dilke		ht	8
+282	Eothen; Or, Traces of Travel Brought Home from the East	Alexander William Kinglake		t	
+24818	Sketches of Travel in Normandy and Maine	Edward A. Freeman		hjt	
+4974	Australia Twice Traversed	Ernest Giles		aht	3
+10803	A General History and Collection of Voyages and Travels — Volume 02	Robert Kerr		ht	
+10600	A General History and Collection of Voyages and Travels — Volume 01	Robert Kerr		ht	
+48403	The Kingdom of Georgia: Notes of travel in a land of women, wine, and song	John Oliver Wardrop		ht	2
+26658	Celebrated Travels and Travellers, Part 3.	Jules Verne		ht	19
+41751	Travels in Central Asia	Ármin Vámbéry		ht	3
+76319	Travels and discoveries in North and Central Africa, Vol. 4 (of 5): being a journal of an expedition…	Heinrich Barth		ht	20
+37534	A travers chants: études musicales, adorations, boutades et critiques	Hector Berlioz	fr	j	
+13130	A General History and Collection of Voyages and Travels — Volume 10	Robert Kerr		ht	
+627	Essays of Travel	Robert Louis Stevenson		t	
+8884	Travels in Syria and the Holy Land	John Lewis Burckhardt		ht	
+75590	The journal of George Fox, vol. 2 of 2: Being an historical account of his life, travels, sufferings, and…	George Fox		bhr	
+23533	A War-time Journal, Germany 1914 and German Travel Notes	Harriet Julia Campbell Jephson		bh	
+72676	The Cotton Kingdom, volume 1 (of 2): A traveller's observations on cotton and slavery in the American Slave…	Frederick Law Olmsted		h	
+21338	The Vnfortunate Traveller, or The Life of Jack Wilton	Thomas Nash		u	
+12325	A General History and Collection of Voyages and Travels — Volume 03	Robert Kerr		ht	
+53597	Narrative of Travels in Europe, Asia, and Africa, in the Seventeenth Century, Vol. I	Evliya Çelebi		ht	
+14681	The art of travel: or, Shifts and contrivances available in wild countries	Francis Galton		at	4
+41913	Travels Through North America, During the Years 1825 and 1826. v. 1-2	Duke of Saxe-Weimar-Eisenach Bernhard		ht	
+75559	The journal of George Fox, vol. 1 of 2: Being an historical account of his life, travels, sufferings, and…	George Fox		bhr	
+48235	Maximilian, Prince of Wied's, Travels in the Interior of North America, 1832-1834, part 3 and appendix	Maximilian Wied		ht	
+5305	Travels in the Interior of Africa — Volume 02	Mungo Park		aht	
+25784	Celebrated Travels and Travellers, Part 2.	Jules Verne		aht	22
+53177	Travels on the Amazon	Alfred Russel Wallace		nst	
+74976	Travels in the interior districts of Africa: performed under the direction and patronage of the African…	Mungo Park		ht	15
+75759	The coasts of illusion: A study of travel tales	Clark B. Firestone		!ftv	5
+2311	Travels through France and Italy	T. Smollett		t	
+53568	Armenia, Travels and Studies (Volume 2 of 2)	H. F. B. Lynch		ht	11
+54281	The Voiage and Travayle of Sir John Maundeville Knight	John Mandeville		hrt	24
+12089	Letters of Travel (1892-1913)	Rudyard Kipling		t	
+61545	The Totall Discourse of the Rare Adventures & Painefull Peregrinations of Long Nineteene Yeares Travayles	William Lithgow		aht	
+40280	Retrospect of Western Travel, Volume 1 (of 2)	Harriet Martineau		ht	
+45396	From the Cape to Cairo: The First Traverse of Africa from South to North	Ewart Scott Grogan and Arthur H. Sharp		!aht	
+54531	Travels to Discover the Source of the Nile, Volume 3 (of 5)	James Bruce		ht	
+43872	Billy Whiskers' Travels	Frances Trego Montgomery		+ac	3
+11013	Letters of a Traveller; Or, Notes of Things Seen in Europe and America	William Cullen Bryant		t	
+22094	Travels in the Great Desert of Sahara, in the Years of 1845 and 1846	James Richardson		ht	7
+48046	Farnham's Travels in the Great Western Prairies, etc., part 1, May 21-October 16, 1839	Thomas Jefferson Farnham		aht	
+72351	Travels in the footsteps of Bruce in Algeria and Tunis	R. Lambert Playfair		ht	14
+29787	England, Picturesque and Descriptive: A Reminiscence of Foreign Travel	Joel Cook		ht	20
+7254	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 3	Alexander von Humboldt and Aimé Bonpland		nt	
+42061	The American Egypt: A Record of Travel in Yucatan	Channing Arnold and Frederick J. Tabor Frost		ht	3
+76317	Travels and discoveries in North and Central Africa, Vol. 2 (of 5): being a journal of an expedition…	Heinrich Barth		t	11
+75292	Travels to Tana and Persia: A narrative of Italian travels in Persia, in the 15th and 16th centuries	Giosofat Barbaro and Ambrogio Contarini		ht	
+76316	Travels and discoveries in North and Central Africa, Vol. 1 (of 5): being a journal of an expedition…	Heinrich Barth		ht	22
+42571	Travels in South Kensington	Moncure Daniel Conway		hjt	23
+46560	Travels in the Central Parts of Indo-China (Siam), Cambodia, and Laos (Vol. 2 of 2)	Henri Mouhot		at	8
+74151	Travels in Ethiopia, above the second cataract of the Nile: exhibiting the state of that country, and its…	G. A. Hoskins		ht	28
+32747	Travels in Tartary, Thibet, and China during the years 1844-5-6. Volume 1	Evariste Régis Huc		t	
+54180	Travels to Discover the Source of the Nile, Volume 1 (of 5)	James Bruce		aht	
+23998	The World's Greatest Books — Volume 19 — Travel and Adventure			at	
+45148	Pharisaism, Its Aim and Its Method	R. Travers Herford		hr	
+74281	Seven years in South Africa, volume 1 (of 2): travels, researches, and hunting adventures, between the diamond…	Emil Holub		ant	9
+55123	Perkins, the Fakeer: A Travesty on Reincarnation	Edward S. Van Zile		u	
+70838	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 1 (of…	Michel de Montaigne		qt	3
+71129	Travels in Nubia	John Lewis Burckhardt and Association for Promoting the Discovery of the Interior Parts of Africa		bht	5
+54425	The English-American, His Travail by Sea and Land: or, A New Survey of the West-India's	Thomas Gage		ht	
+52896	Life and Travel in India	Anna Harriette Leonowens		ht	
+48594	Touring in 1600: A Study in the Development of Travel as a Means of Education	E. S. Bates		ht	4
+56076	Travels in Southern Europe and the Levant, 1810-1817	C. R. Cockerell		hjt	
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+54181	Travels to Discover the Source of the Nile, Volume 2 (of 5)	James Bruce		ht	
+54255	Narrative of Travels in Europe, Asia, and Africa, in the Seventeenth Century, Vol. II	Evliya Çelebi		ht	
+7430	Familiar Spanish Travels	William Dean Howells		t	
+31479	Celebrated Women Travellers of the Nineteenth Century	W. H. Davenport Adams		bht	2
+47150	A Book of Burlesque: Sketches of English Stage Travestie and Parody	William Davenport Adams		+u	
+61521	The Modern Traveller	Hilaire Belloc		ou	
+53536	A travers l'Exposition	É. Lamarque	fr	c	4
+55805	Travels in a Tree-top	Charles C. Abbott		nt	
+71849	Travels into North America, Volume 1 (of 3)	Pehr Kalm		hst	
+48960	Travels in Brazil	Henry Koster		ht	
+25972	Two little travellers: A story for girls	Frances Browne Arthur		c	
+50653	Travels in the interior of Brazil	John Mawe		ht	
+13287	A General History and Collection of Voyages and Travels — Volume 07	Robert Kerr		ht	
+13403	English Travellers of the Renaissance	Clare Howard		!ht	
+55199	The True Travels, Adventures, and Observations of Captain John Smith into Europe, Asia, Africa, and America	John Smith		abht	
+43745	With the World's Great Travellers, Volume 4			t	
+1992	Travels in England during the reign of Queen Elizabeth; with Fragmenta regalia	Paul Hentzner and Robert Naunton		ht	
+12460	Pomona's Travels	Frank R. Stockton		tu	3
+59396	The Boy Travellers in South America	Thomas Wallace Knox		at	22
+18634	First impressions of the New World on two travellers from the Old, in the autumn of 1858	Isabella Strange Trotter		ht	
+61346	The Boy Travellers in Mexico	Thomas Wallace Knox		act	22
+38942	The Oregon Territory, Its History and Discovery	Travers Twiss		h	
+13366	A General History and Collection of Voyages and Travels — Volume 08	Robert Kerr		ht	
+50879	A Baptist Abroad: Travels and Adventures of Europe and all Bible Lands	Walter Andrew Whittle		rt	5
+11681	Marco Paul's Voyages and Travels; Vermont	Jacob Abbott		ac	
+47612	Safar Nameh, Persian Pictures: A Book Of Travel	Gertrude Lowthian Bell		t	
+56502	Travels to Discover the Source of the Nile, Volume 4 (of 5)	James Bruce		ht	
+71436	A narrative of travels on the Amazon and Rio Negro,: with an account of the native tribes, and observations on…	Alfred Russel Wallace		hnst	3
+39615	The Life and Adventures of Bruce, the African Traveller	Francis Bond Head		abht	
+45899	Studies of Travel: Italy	Edward A. Freeman		hjt	
+14233	Over Strand and Field: A Record of Travel through Brittany	Gustave Flaubert		t	
+33269	Travels in Tartary, Thibet, and China During the years 1844-5-6. Volume 2	Evariste Régis Huc		t	
+54215	The Life of Sophia Jex-Blake	Graham Travers		b	
+13606	A General History and Collection of Voyages and Travels - Volume 18	Robert Kerr and William Stevenson		ht	
+28323	Travels in North America, From Modern Writers	William Bingley		cht	
+72452	Travels in Africa, Egypt, and Syria, from the year 1792 to 1798	William George Browne		ht	4
+33130	Incidents of Travel in Yucatan, Vol. II.	John L. Stephens		aht	11
+76162	André Michaux's Travels into Kentucky, 1793-96; François André Michaux's Travels West of Alleghany Mountains…	André Michaux and others		bhst	4
+1392	The Seven Poor Travellers	Charles Dickens		y	
+40281	Retrospect of Western Travel, Volume 2 (of 2)	Harriet Martineau		ht	
+71754	Narrative of travels and discoveries in Northern and Central Africa, in the years 1822, 1823, and 1824	Dixon Denham and others		ht	14
+39199	The Fortunate Isles: Life and Travel in Majorca, Minorca and Iviza	Mary Stuart Boyd		t	6
+17882	Consolations in Travel; or, the Last Days of a Philosopher	Humphry Davy		qt	
+41639	Reminiscences of Travel in Australia, America, and Egypt	Richard Tangye		t	2
+15376	A General History and Collection of Voyages and Travels, Volume 11	Robert Kerr		ht	
+5249	Travels in England in 1782	Karl Philipp Moritz		t	
+64348	Travels in Turkey and back to England	Edmund Chishull		ht	
+70839	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 2 (of…	Michel de Montaigne		ht	4
+73398	Travels in the East Indian archipelago	Albert S. Bickmore		nt	4
+13055	A General History and Collection of Voyages and Travels — Volume 09	Robert Kerr		ht	
+47392	Maximilian, Prince of Wied's, Travels in the Interior of North America, 1832-1834, part 2	Maximilian Wied		ht	
+12667	Travels of Richard and John Lander into the interior of Africa, for the discovery of the course and…	Robert Huish		ht	
+45162	How to Travel	Thomas Wallace Knox		t	
+55282	Work [Travail]	Émile Zola			
+41960	Travels in Arabia	Bayard Taylor		ht	
+52268	Wonder Stories of Travel	Eliot McCormick and others		at	3
+76193	Mr. Ray's travels, Vol. 2: A collection of curious travels and voyages. Containing Dr Leonhart Rauwolf's…	John Ray and Leonhard Rauwolf		hst	
+76320	Travels and discoveries in North and Central Africa, Vol. 5 (of 5): being a journal of an expedition…	Heinrich Barth		ht	9
+52612	Travels and adventures in South and Central America. First series	Ramón Páez		at	9
+27410	Travels in France during the years 1814-15	Archibald Alison and Patrick Fraser Tytler		ht	
+58074	Travels Into Bokhara (Volume 1 of 3)	Alexander Burnes		ht	
+24971	Travels in the Far East	Ellen Mary Hayes Peck		t	5
+52214	Bessie on Her Travels	Joanna H. Mathews		+ac	
+15282	Uncle Wiggily's Travels	Howard Roger Garis		+!ac	3
+49287	Travel Stories Retold from St. Nicholas			at	
+74291	Seven years in South Africa, volume 2 (of 2): travels, researches, and hunting adventures, between the diamond…	Emil Holub		at	9
+27347	Appearances: Being Notes of Travel	G. Lowes Dickinson		t	
+72103	Travels into North America, Volume 2 (of 3)	Pehr Kalm		hst	
+37889	Incidents of Travel in Greece, Turkey, Russia, and Poland, Vol. 1 (of 2)	John L. Stephens		ht	
+63912	The American Encyclopedia of History, Biography and Travel	Thomas H. Prescott		bht	11
+72677	The Cotton Kingdom, volume 2 (of 2): A traveller's observations on cotton and slavery in the American Slave…	Frederick Law Olmsted		ht	
+44038	Through the Yukon Gold Diggings: A Narrative of Personal Travel	Josiah Edward Spurr		aht	
+67730	Farnham's Travels in the Great Western Prairies, etc., part 2, October 21-December 4, 1839	Thomas Jefferson Farnham and Pierre-Jean de Smet		ht	2
+39090	Travelers Five Along Life's Highway	Annie F. Johnston			
+41030	Pioneer Roads and Experiences of Travelers (Volume 2)	Archer Butler Hulbert		ht	2
+8564	Life and Travels of Mungo Park	Mungo Park		abt	
+72882	The face of China: Travels in east, north, central and western China	E. G. Kemp		t	17
+59021	The Boy Travellers in the Far East, Part Fifth	Thomas Wallace Knox		act	16
+71426	The journal of Frederick Horneman's travels, from Cairo to Mourzouk, the capital of the kingdom of Fezzan, in…	Friedrich Hornemann		ht	7
+76318	Travels and discoveries in North and Central Africa, Vol. 3 (of 5): being a journal of an expedition…	Heinrich Barth		ht	11
+10619	An Englishman's travels in America: his observations of life and manners in the free and slave states	John Benwell		ht	
+10356	Travels in Morocco, Volume 2.	James Richardson		ht	
+42253	Danza macàbra	Camillo Antona-Traversi	it	d	
+70011	Travels through Central Africa to Timbuctoo; and across the Great Desert, to Morocco, performed in the years…	René Caillié and M. Jomard		ht	2
+39496	Poems on Travel			ot	
+27014	Trade and travel in the Far East: or Recollections of twenty-one years passed in Java, Singapore, Australia…	G. F. Davidson		t	
+45078	How the World Travels	Alice A. Methley		ht	4
+41067	Pioneer Roads and Experiences of Travelers (Volume 1)	Archer Butler Hulbert		h	
+49753	Travels Through the Interior Parts of North America, in the Years 1766, 1767 and 1768	Jonathan Carver		ht	
+14611	A General History and Collection of Voyages and Travels — Volume 15	Robert Kerr		aht	
+18037	The story of Ida Pfeiffer and her travels in many lands			abt	
+65765	A Traveler at Forty	Theodore Dreiser		t	4
+72737	Travels into North America, Volume 3 (of 3)	Pehr Kalm		hnst	
+13225	A General History and Collection of Voyages and Travels — Volume 06	Robert Kerr		ht	
+10939	After Waterloo: Reminiscences of European Travel 1815-1819	William Edward Frye		bht	
+36505	Travels in the Steppes of the Caspian Sea, the Crimea, the Caucasus, &c.	Xavier Hommaire de Hell and Adèle Hommaire de Hell		t	
+60086	The Boy Travellers in The Russian Empire	Thomas Wallace Knox		acht	18
+36069	Explorers and Travellers	A. W. Greely		ht	6
+45132	Studies of Travel: Greece	Edward A. Freeman		fhtv	
+48479	Travels in Kamtschatka, During the Years 1787 and 1788, Volume 1	Jean-Baptiste-Barthélemy Lesseps		ht	
+20714	Other Main-Travelled Roads	Hamlin Garland		+y	
+9480	In the Heart of the Vosges and Other Sketches by a "Devious Traveller"	Matilda Betham-Edwards		t	
+67560	All the World Over: Interesting Stories of Travel, Thrilling Adventure and Home Life	Ella Farman Pratt and others		aty	30
+5398	A Traveller in War-Time	Winston Churchill		ht	
+7489	Through Central Borneo; an Account of Two Years' Travel in the Land of Head-Hunters Between the Years 1913 and…	Carl Lumholtz		t	
+37947	Incidents of Travel in Greece, Turkey, Russia, and Poland, Vol. 2 (of 2)	John L. Stephens		at	
+77625	Die Brücke im Dschungel	B. Traven	de	!	
+14423	A General History and Collection of Voyages and Travels — Volume 12	Robert Kerr		ht	
+31908	With the World's Great Travellers, Volume 1			t	
+78139	Wilhelm Meister's apprenticeship and travels, vol. 2 (of 2)	Johann Wolfgang von Goethe			
+7982	A Traveller in Little Things	W. H. Hudson		nt	
+56985	The Boy Travellers in the Far East [Part First]	Thomas Wallace Knox		act	17
+12514	A General History and Collection of Voyages and Travels — Volume 04	Robert Kerr		htz	
+60585	The Life, Travels, and Literary Career of Bayard Taylor	Russell H. Conwell		bt	
+13405	The Travels and Adventures of Monsieur Violet in California, Sonora, and Western Texas	Frederick Marryat		ah	
+13381	A General History and Collection of Voyages and Travels — Volume 14	Robert Kerr		ht	
+40830	Twenty-Five Years in a Waggon in South Africa: Sport and Travel in South Africa	Andrew A. Anderson		aht	2
+60696	The Boy Travellers in Australasia	Thomas Wallace Knox		act	21
+35632	With the World's Great Travellers, Volume 3			t	
+21391	Great African Travellers: From Mungo Park to Livingstone and Stanley	William Henry Giles Kingston		bht	4
+14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah	
+69184	Travels in Western Australia	May Vivienne		t	5
+4308	The Town Traveller	George Gissing		+	
+16471	A General History and Collection of Voyages and Travels, Volume 16	Robert Kerr		ht	
+39629	Irma in Italy: A Travel Story	Helen Leah Reed		ct	
+39684	Albania: A narrative of recent travel	E. F. Knight		t	
+55856	The Travels and Extraordinary Adventures of Bob the Squirrel			ac	
+67973	Secrets of Polar Travel	Robert E. Peary		t	14
+45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhz	
+56276	The Comical Pilgrim; or, Travels of a Cynick Philosopher...			tu	
+40953	A Traveler in Time	August Derleth		+!xy	
+29314	Out-of-Doors in the Holy Land: Impressions of Travel in Body and Spirit	Henry Van Dyke		rt	
+21256	Travels through the South of France and the Interior of Provinces of Provence and Languedoc in the Years 1807…	lieutenant-colonel Pinkney		ht	
+71043	Around the clock in Europe: A travel sequence	Charles Fish Howell		t	
+27245	Food for the traveler: what to eat and why	Dora C. C. L. Roper		t	
+27874	Foot-prints of Travel; Or, Journeyings in Many Lands	Maturin M. Ballou		t	3
+8449	A Traveler from Altruria: Romance	William Dean Howells			
+14984	A General History and Collection of Voyages and Travels - Volume 05	Robert Kerr		htz	
+72329	Travels of Lady Hester Stanhope, Volume 3 (of 3)	Hester Stanhope		abht	
+51759	Traveling Companion Wanted	Richard Wilson		+!ax	
+64247	Travels Into Bokhara (Volume 2 of 3)	Alexander Burnes		aht	
+21556	Travels and Adventures of Monsieur Violet	Frederick Marryat		a	
+36972	L'Abbé de l'Épée: sa vie, son apostolat, ses travaux, sa lutte et ses succès	Ferdinand Berthier	fr	bh	
+14359	Macmillan & Co.'s General Catalogue of Works in the Departments of History, Biography, Travels, and Belles…	Macmillan & Co.			
+17783	The Traveling Engineers' Association to Improve the Locomotive Engine Service of American Railroads	Traveling Engineers' Association			3
+44992	Travelling Sketches	Anthony Trollope		tu	
+67668	Hints to Travellers, Scientific and General, Vol. 2	Royal Geographical Society		st	4
+14464	A General History and Collection of Voyages and Travels — Volume 13	Robert Kerr		ht	
+35162	Gullible's Travels, Etc.	Ring Lardner		+uy	
+66480	Le Merveilleux voyage de Nils Holgersson à travers la Suède	Selma Lagerlöf	fr	+acx	
+2843	Little Travels and Roadside Sketches	William Makepeace Thackeray		t	
+37691	The Travelling Companions: A Story in Scenes	F. Anstey		+tu	6
+67903	The pillars of Hercules: or, A narrative of travels in Spain and Morocco in 1848; vol. 1	David Urquhart		ht	
+26511	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 2	Ernest Michel	fr	t	5
+71182	Travels in Kordofan: Embracing a description of that province of Egypt, and of some of the bordering…	Ignaz Pallme		ht	
+52667	The Ingenious and Diverting Letters of the Lady ---- Travels into Spain	Madame d' Aulnoy		t	
+20382	Ranching, Sport and Travel	Thomas Carson		abt	
+70840	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 3 (of…	Michel de Montaigne		t	
+71935	Arab and Druze at home: A record of travel and intercourse with the peoples east of the Jordan	W. Ewing		t	2
+21463	Voyages and Travels of Count Funnibos and Baron Stilkin	William Henry Giles Kingston		u	
+71103	The pillars of Hercules: or, A narrative of travels in Spain and Morocco in 1848; vol. 2	David Urquhart		t	
+39518	The Little Washingtons' Travels	Lillian Elizabeth Roy		act	
+4030	Travellers' Stories	Eliza Lee Cabot Follen		t	
+33472	With the World's Great Travellers, Volume 2			t	
+69847	Travels through Central Africa to Timbuctoo; and across the Great Desert, to Morocco, performed in the years…	René Caillié		aht	
+70650	Les roses d'Ispahan: La Perse en automobile à travers la Russie et le Caucase	Claude Anet	fr	+t	11
+71535	Notes taken during travels in Africa	John Davidson		t	
+70833	A narrative of travels in northern Africa in the years 1818, 19, and 20; accompanied by geographical notices…	G. F. Lyon		ht	7
+72270	Travels of Lady Hester Stanhope, Volume 1 (of 3)	Hester Stanhope		abht	
+21461	Fred Markham in Russia; Or, The Boy Travellers in the Land of the Czar	William Henry Giles Kingston		a	
+49286	Custer's Last Shot; or, The Boy Trailer of the Little Horn	J. M. Travers		ah	
+57074	Rambles in Yucatan; or, Notes of Travel Through the Peninsula	Benjamin Moore Norman		ht	3
+66386	Travels into Bokhara (Volume 3 of 3)	Alexander Burnes		ht	
+58045	Travels in the Interior of Brazil	George Gardner		hnt	
+10355	Travels in Morocco, Volume 1.	James Richardson		ht	
+57962	Select Specimens of Natural History Collected in Travels to Discover the Source of the Nile. Volume 5.	James Bruce		nst	3
+48728	By-gone Tourist Days: Letters of Travel	Laura G. Case Collins		t	7
+72155	Travels in southern Abyssinia, Volume 1 (of 2): through the country of Adal to the kingdom of Shoa	Charles Johnston		ht	
+74676	Travels in Eastern Africa, volume 2 (of 2): with the narrative of a residence in Mozambique	Lyons McLeod			
+60170	Travels Amongst American Indians, Their Ancient Earthworks and Temples	Lindesay Brine		h	6
+66096	Travels through the states of North America, and the provinces of Upper and Lower Canada, during the years…	Isaac Weld		ht	4
+76484	Der Schatz der Sierra Madre	B. Traven	de	+!a	
+32812	History of Cuba; or, Notes of a Traveller in the Tropics	Maturin M. Ballou		ht	
+46588	Jack Harkaway in New York; or, The Adventures of the Travelers' Club	Bracebridge Hemyng		+au	
+75826	Gifts of fortune, and hints for those about to travel	H. M. Tomlinson		!t	3
+72315	Travels of Lady Hester Stanhope, Volume 2 (of 3)	Hester Stanhope		bht	
+75192	Three little Trippertrots on their travels: The wonderful things they saw and the wonderful things they did	Howard Roger Garis		+!ac	
+50391	The Travelling Thirds	Gertrude Franklin Horn Atherton		a	
+22115	A Fantasy of Mediterranean Travel	Samuel G. Bayne		tu	2
+20112	Lill's travels in Santa Claus Land, and other stories	Ellis Towne and others		+cy	8
+68617	Travels in Western Africa in 1845 & 1846, Volume 1 (of 2)	John Duncan		ht	
+26735	Stories and Legends of Travel and History, for Children	Grace Greenwood		ach	
+49755	Brief Diversions: Being Tales, Travesties and Epigrams	J. B. Priestley		!uy	
+13404	Tom Tufton's Travels	Evelyn Everett-Green		a	
+70726	The traveller's oracle; or, maxims for locomotion, part 2 (of 2): Containing precepts for promoting the…	John Jervis		t	
+70394	Travels in the Upper Egyptian deserts	Arthur E. P. Brome Weigall		t	6
+75907	Das Totenschiff: Die Geschichte eine amerikanischen Seemanns	B. Traven	de	+!	
+58175	The Boy Travellers in the Far East, Part Second	Thomas Wallace Knox		act	16
+31042	A travers Paris	Crafty	fr	u	10
+58608	The Boy Travellers in the Far East, Part Third	Thomas Wallace Knox		act	15
+70818	A travers les cactus: Traversée de l'Algérie à bicyclette	Édouard de Perrodil	fr	t	
+63334	Ireland in Travail	Joice NanKivell Loch and Sydney Loch		+!hz	
+72174	Travelogue	Roger D. Aycock		!x	
+76702	Letters to the young from the Old World: Notes of travel	D. L. Miller		ct	3
+67798	Mona Maclean, Medical Student: A Novel	Graham Travers		+	
+77012	Die Weiße Rose	B. Traven	de	!	3
+66656	Die Geschichte einer Bombe	B. Traven	de	+!y	
+25336	A Traviata: Operetta buffa em 1 acto em verso	Nicolau T. Leroy	pt	djlu	
+58837	The Boy Travellers in the Far East, Part Fourth	Thomas Wallace Knox		act	14
+11545	Travels in the United States of America	William Priest		ht	
+76111	Der Wobbly	B. Traven	de	+!	
+75795	Die Baumwollpflücker: Als Fortsetzungsroman im »Vorwärts« (1925)	B. Traven	de	+!	
+67067	Nachttänze der Indianer	B. Traven	de	!y	
+67068	Die Medizin	B. Traven	de	+!y	
+70863	On the effect of the motion of a body upon the velocity with which it is traversed by light	H. Fizeau			
+66657	Die Dynamitpatrone	B. Traven	de	!y	
+67286	Im tropischen Busch	B. Traven	de	!	
+67066	Mein Roman »Das Totenschiff«	B. Traven	de	!	
+51783	The Description of a New World, Called the Blazing-World	Margaret Cavendish Newcastle		x	
+22233	Blazed trail stories, and Stories of the wild life	Stewart Edward White		+ay	
+40113	The Flags of the World: Their History, Blazonry, and Associations	F. Edward Hulme		hj	10
+39334	Blazing the Way; Or, True Stories, Songs and Sketches of Puget Sound	Emily Inez Denny		h	
+3413	The Blazed Trail	Stewart Edward White		+a	
+41777	Blazing Arrow: A Tale of the Frontier	Edward Sylvester Ellis		a	
+2794	Found at Blazing Star	Bret Harte		al	
+74082	Farmer Bluff's dog Blazer: or, At the eleventh hour	Florence E. Burch		+c	2
+63939	The storm of London: a social rhapsody	Fernande Blaze de Bury		u	
+5434	The Physiology of Taste; Or, Transcendental Gastronomy	Brillat-Savarin		kq	
+73759	The ships and sailors of old Salem: the record of a brilliant era of American achievement	Ralph Delahaye Paine		ahz	8
+11620	My Brilliant Career	Miles Franklin			
+22741	Physiologie du goût	Brillat-Savarin	fr	kq	4
+69767	All about miniature plants and gardens indoors and out	Bernice Brilmayer		!n	5
+46271	The Island of Yellow Sands: An Adventure and Mystery Story for Boys	Ethel C. Brill		!ace	
+43293	The Secret Cache: An Adventure and Mystery Story for Boys	Ethel C. Brill		+!ace	
+43905	South from Hudson Bay: An Adventure and Mystery Story for Boys	Ethel C. Brill		+!ac	
+36179	The Rover Boys on a Tour; or, Last Days at Brill College	Edward Stratemeyer		+ac	
+78663	The whistle: Extract from a letter written by Franklin to Madame Brillon November, 1779	Benjamin Franklin			
+21460	The Ferryman of Brill, and Other Stories	William Henry Giles Kingston		hy	
+78357	Lord Lister No. 0044: Het briljanten halssnoer van Flora Palmerston	Kurt Matull and Theo von Blankensee	nl		
+17946	Eirik the Red's Saga			fhv	
+19699	Encyclopaedia Britannica, 11th Edition, "Bréquigny, Louis Georges Oudard Feudrix de" to "Bulgaria"				5
+59584	Ultima Thule; or, A Summer in Iceland. vol. 1/2	Richard Francis Burton		t	9
+59585	Ultima Thule; or, A Summer in Iceland. vol. 2/2	Richard Francis Burton		t	6
+49786	A Princess of Thule	William Black			
+30334	Ultima Thule	Mack Reynolds		!x	
+1825	The Adventures of Reddy Fox	Thornton W. Burgess		+!ac	
+43447	The tale of Reddy Woodpecker	Arthur Scott Bailey		+c	
+56387	Frederick the Great and the Rise of Prussia	William Fiddian Reddaway		bhz	5
+45055	God redde Nederland	Jan Kuiper	nl	h	15
+61818	On Being Negro in America	J. Saunders Redding		!	
+71928	The gunsmith's manual: A complete handbook for the American gunsmith, being a practical guide to all branches…	J. Parish Stelle and Wm. B. Harrison		h	
+43082	Stromboli and the Guns	Francis Henry Gribble		+hu	
+332	The Burial of the Guns	Thomas Nelson Page		h	
+3653	The Guns of Bull Run: A Story of the Civil War's Eve	Joseph A. Altsheler		+h	
+40345	A Song of the Guns	Gilbert Frankau		hoz	
+47310	A Treatise on Gunshot Wounds	T. Longmore		hz	
+6458	Air Service Boys in the Big Battle; Or, Silencing the Big Guns	Charles Amory Beach		achz	
+5207	The Guns of Shiloh: A Story of the Great Western Campaign	Joseph A. Altsheler		hz	
+48341	Gunshot Roentgenograms: a collection of Roentgenograms taken in Constantinople during the Turko-Balkan War…	Clyde S. Ford		hsz	13
+56120	Pop-Guns: One Serious and One Funny	Aunt Fanny		cu	
+10107	With British Guns in Italy: A Tribute to Italian Achievement	Hugh Dalton Dalton		!bhz	
+19814	Three years in France with the Guns: Being Episodes in the life of a Field Battery	C. A. Rose		hz	
+17967	Navy boys behind the big guns: or, Sinking the German U-boats	Halsey Davidson		+ah	
+67056	The Japanese New Year's Festival, Games and Pastimes	Helen Cowen Gunsaulus		h	
+37628	Servants of the Guns	Jeffery E. Jeffery		h	
+14574	Gunsight Pass: How Oil Came to the Cattle Country and Brought a New West	William MacLeod Raine		+h	
+36211	Men, Women and Guns	H. C. McNeile		+hz	
+8697	Guns and Snowshoes; Or, the Winter Outing of the Young Hunters	Edward Stratemeyer		+ac	
+33481	The Guns of Europe	Joseph A. Altsheler		+ah	
+73190	Under the guns: A woman's reminiscences of the Civil War	Annie Wittenmyer		bhz	
+5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a	
+63614	With the Guns	Cecil J. C. Street		!hz	
+72146	Hidden guns	Henry W. Patterson		+ay	
+363	The Oakdale Affair	Edgar Rice Burroughs		e	
+49363	Oakdale Boys in Camp	Morgan Scott		+ac	
+48277	Ben Stone at Oakdale	Morgan Scott		c	
+50792	The Great Oakdale Mystery	Morgan Scott		+ae	
+41513	The New Boys at Oakdale	Morgan Scott		+c	
+48467	Boys of Oakdale Academy	Morgan Scott		+c	
+22948	Rival Pitchers of Oakdale	Morgan Scott		+c	
+43487	The Depot for Prisoners of War at Norman Cross, Huntingdonshire. 1796 to 1816	Thomas Walker		hz	7
+67010	Une grande dame de la cour de Louis XV: La duchesse d'Aiguillon (1726-1796)	Paul d' Estrée and Albert Callet	fr	bh	2
+70869	The Ballantyne Press and its founders, 1796-1908			h	4
+44356	Bonaparte et les Républiques Italiennes (1796-1799)	Paul Gaffarel	fr	h	
+11305	La Campagna del 1796 nel Veneto	Eugenio Barbarich	it	hz	
+69857	Pride and Passion: Robert Burns, 1759-1796	J. De Lancey Ferguson		!bh	
+43176	I Francesi in Italia (1796-1815)	Vittorio Fiorini	it	hz	
+49688	Suomen herännäisyyden historia XIX:llä vuosisadalla I. 1796-1835	Mauno Rosendal	fi	h	
+53350	Il Falco (Cronaca del 1796)	Alessandro Varaldo	it	h	
+65397	Anthony Wayne, 1745-1796	Randolph C. Downes and Public Library of Fort Wayne and Allen County		!bhz	
+63731	Syria, the Desert & the Sown	Gertrude Lowthian Bell		t	8
+8219	The Desert and the Sown	Mary Hallock Foote		+	
+22592	Ifigenio en Taŭrido	Johann Wolfgang von Goethe	eo	d	
+38426	De afsluiting en droogmaking der Zuiderzee. Weerlegging van bezwaren.	A. A. Beekman	nl	h	
+47821	Viimeinen Ateenalainen	Viktor Rydberg	fi	h	
+18144	Timon Ateenalainen	William Shakespeare	fi	d	
+48449	Wijsheid en schoonheid uit Indië	Henri Borel	nl	t	
+10975	Vitaulium: Hofwyck en Spaansche Wijsheit	Constantijn Huygens	nl	o	
+61289	Wijsheid en Schoonheid uit China	Henri Borel	nl	t	
+63493	Boesman-Stories, Deel 2. Dierstories en ander verhale	G. R. Von Wielligh	af	+fvy	
+62330	Boesman-Stories, Deel 1. Mitologie en legendes	G. R. Von Wielligh	af	+fv	
+63998	Boesman-Stories, Deel 3. Die boesman self, sy sedes, gewoontes en bekwaamhede	G. R. Von Wielligh	af	+f	
+61525	Iets oor die Boesmankultuur	Reenen J. Van Reenen	af	h	
+64676	Boesman-Stories, Deel 4. Gemengde Vertellings, mees van 'n Awontuurlike Aard	G. R. Von Wielligh	af	+afvy	
+41281	Il perduto amore	Umberto Fracchia	it		
+71039	The illustrated story of evolution	Marshall J. Gauvin		!hs	5
+28231	Ninnoli	Gerolamo Rovetta	it		

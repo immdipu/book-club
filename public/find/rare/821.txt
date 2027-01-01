@@ -1,226 +1,226 @@
 lets-read/0c8cdc0d-3da2-4d01-8448-52a7e36273ce	Glow, Mama!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0c8cdc0d-3da2-4d01-8448-52a7e36273ce/Sampai-Mama-Menyala_eng_PORTRAIT_V12024.12.02T230728+0000.pdf	https://letsread-images.hamropatro.com/ohMvqlIFnL4bmqYrepDDnzojt2c=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/8e8f13c2-9ae0-4a22-98c6-ecbf27017b84.png
 lets-read/d0320be5-e4a3-4197-9dbb-e95868a24049	This is How My Face Glows	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/d0320be5-e4a3-4197-9dbb-e95868a24049/This-is-How-My-Face-Glows_eng_PORTRAIT_V12024.04.03T161839+0000.pdf	https://letsread-images.hamropatro.com/9vWK3V7_8m5h_bkhycDX0bmz2YA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/70c18874-21d9-4334-b08c-b8a6b28e3cf9.jpg
 lets-read/5d1d57a1-fb2c-42a8-bad4-23dbb1eee925	Why Can't We Glow Like Fireflies?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5d1d57a1-fb2c-42a8-bad4-23dbb1eee925/Why-Cant-We-Glow-Like-Fireflies__PORTRAIT_V12024.04.04T040628+0000.pdf	https://letsread-images.hamropatro.com/jL4QM26M290q5YzdSjJUMSZNUKk=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/986d3eec-c0c3-472d-8fb3-05f702cc4a46.jpg
-20956	In The Yule-Log Glow, Book IV	Harrison S. Morris		+o
-27868	The Glow-Worm and Other Beetles	Jean-Henri Fabre		ns
-43862	In the Morning Glow: Short Stories	Roy Rolfe Gilson		+cy
-20586	In The Yule-Log Glow—Book 3			+fov
-18720	In the Yule-Log Glow, Book I			y
-19084	In the Yule-Log Glow, Book II			y
-67362	Glow Worm	Harlan Ellison		+!xy
-20430	The After-glow of a Great Reign	Arthur F. Winnington Ingram		hr
-32484	Moon Glow	G. L. Vandenburg		+x
-31364	B-12's Moon Glow	Charles A. Stearns		+x
-8209	Poems 1817	John Keats		o
-60433	Letters of John Keats to Fanny Brawne	John Keats		b
-16434	Autobiography of Friedrich Froebel $c translated and annotated by Emilie Michaelis ... and H. Keatley Moore.	Friedrich Fröbel		b
-41688	Keats	Sidney Colvin		b
-36356	Life of John Keats: His Life and Poetry, His Friends, Critics and After-Fame	Sidney Colvin		bo
-31682	Life of John Keats	William Michael Rossetti		bo
-30451	A Day with Keats	May Byron		b
-51120	Poèmes et Poésies	John Keats	fr	o
-35733	Leigh Hunt's Relations with Byron, Shelley and Keats	Barnette Miller		bh
-65550	The Mosquito Fleet	Bern Keating		!hz
-45897	Runoelmia	John Keats	fi	!o
-26134	The Last Twelve Verses of the Gospel According to S. Mark	John William Burgon		hr
-36264	A Harmony of the Gospels for Students of the Life of Christ	A. T. Robertson and John Albert Broadus		r
-26881	The Gospel of Luke, an exposition	Charles Rosenbury Erdman		!r
-44073	The Aquarian Gospel of Jesus the Christ	Levi		+fqrv
-35895	The Gospel of Buddha, Compiled from Ancient Records	Paul Carus		qr
-21112	The Causes of the Corruption of the Traditional Text of the Holy Gospels	John William Burgon		hr
-38960	The Traditional Text of the Holy Gospels	John William Burgon		r
-40535	They Who Knock at Our Gates: A Complete Gospel of Immigration	Mary Antin		h
-37494	The Gospel According to Peter: A Study	Walter Richard Cassels		hr
-6516	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Complete	William Wake		hr
-45620	The Lost and Hostile Gospels	S. Baring-Gould		h
-38500	The great painters' gospel: pictures representing scenes and incidents in the life of Our Lord Jesus Christ…	Henry Turner Bailey		jr
-47109	Gospel Doctrine: Selections from the Sermons and Writings of Joseph F. Smith	Joseph F. Smith		r
-75543	An illustrated commentary on the Gospel according to St. John	Lyman Abbott		r
-14453	The Hope of the Gospel	George MacDonald		r
-45522	The Gospel of Slavery: A Primer of Freedom	Abel C. Thomas		ho
-38590	The Story of Anna Kingsford and Edward Maitland and of the new Gospel of Interpretation	Edward Maitland		bhqr
-46337	The Gospel of St. John	Joseph MacRory		r
-40811	Expositor's Bible: The Gospel of Matthew	John Monro Gibson		r
-49434	A Compendium of the Doctrines of the Gospel			r
-42252	Adventures While Preaching the Gospel of Beauty	Vachel Lindsay		+ot
-41362	The Gospel of St. John: A Series of Discourses.	Frederick Denison Maurice		r
-37120	The Expositor's Bible: The Gospel According to St. Mark	G. A. Chadwick		r
-39967	Sources of the Synoptic Gospels	Carl S. Patton		r
-28208	The Gospel Day; Or, the Light of Christianity	Charles Ebert Orr		r
-55160	The War and the Gospel: Sermons and Addresses During the Present War	Henry Wace		hrz
-10369	Memoir and Diary of John Yeardley, Minister of the Gospel	John Yeardley		bhr
-46635	Gospel Philosophy	J. H. Ward		qr
-10325	The Gospel of the Pentateuch: A Set of Parish Sermons	Charles Kingsley		r
-46536	The Gospel: An Exposition of its First Principles	B. H. Roberts		r
-73070	Gita and gospel	J. N. Farquhar		qr
-40458	The Real Jesus of the Four Gospels	John Birdseye Atwater		qr
-33288	The Expositor's Bible: The Gospel of St. John, Vol. II	Marcus Dods		r
-25941	Autobiography of Frank G. Allen, Minister of the Gospel	F. G. Allen		br
-39856	Expositor's Bible: The Gospel of St Luke	Henry Burton		r
-41490	The decadent: being the gospel of inaction : wherein are set forth in romance form certain reflections…	Ralph Adams Cram		q
-50536	Gospel Themes: A Treatise on Salient Features of "Mormonism"	Orson F. Whitney		r
-23261	Oowikapun, or, How the Gospel reached the Nelson River Indians	Egerton Ryerson Young		h
-33520	Wondrous Love, and other Gospel addresses	Dwight Lyman Moody		+r
-33151	The Expositor's Bible: The Gospel of St. John, Vol. I	Marcus Dods		r
-33128	A Collection of Gospel Hymns in Ojibway and English			+jr
-27316	That Gospel Sermon on the Blessed Hope	Dwight Lyman Moody		+r
-49588	One year in Scandinavia: results of the gospel in Denmark and Sweden; sketches and observations on the country…	Erastus Fairbanks Snow		bhrt
-10955	The Gospels in the Second Century	W. Sanday		hr
-16184	His Life: A Complete Story in the Words of the Four Gospels	William E. Barton and others		+r
-52743	The Believer Not Ashamed of the Gospel	Edward Hoare		hr
-18578	Our Unitarian Gospel	Minot J. Savage		qr
-36270	The Gospel of Evolution	Edward B. Aveling		qrs
-52646	The Breadth, Freeness, and Yet Exclusiveness of the Gospel	Edward Hoare		r
-60553	The Criticism of the Fourth Gospel	W. Sanday		hqr
-17626	The Lost Gospel and Its Contents	M. F. Sadler		r
-15185	Quiet Talks on John's Gospel	S. D. Gordon		+r
-6512	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 6, Clement	William Wake		hr
-6511	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 5, St. Paul	William Wake		hr
-6508	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 2, the…	William Wake		+hr
-36267	When Were Our Gospels Written?	Charles Bradlaugh		hqr
-6509	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 3, Infancy of…	William Wake		fhrv
-57432	On Mule Back Thru Central America with the Gospel	Mattie Crawford		+!abrt
-6507	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 1, Mary	William Wake		hr
-6510	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 4, Nicodemus	William Wake		hr
-73388	The gospel object book: A hand-book on object teaching for ministers, teachers of children and adults	C. H. Woolston		+r
-6515	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 9, Hermas	William Wake		hr
-6513	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 7, Barnabas	William Wake		hr
-25826	The Gospel of the Hereafter	J. Paterson Smyth		qr
-6514	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 8, Ignatius	William Wake		hr
-73056	The gospel of freedom	Robert Herrick		
-59993	The Restoration of the Gospel	Osborne J. P. Widtsoe		!hr
-58014	The Nature of a Gospel Church	J. Church		r
-55682	Quincas Borba	Machado de Assis	pt	
-34960	A Verdade a Passo Lento ou Guerra do Escaravelho contra a Borboleta Constitucional do Porto		pt	h
-35508	Benjamin Franklin: Representative selections, with introduction, bibliograpy, and notes	Benjamin Franklin		!b
-27552	Representative Plays by American Dramatists: 1856-1911: Rip van	Charles Burke		+d
-30210	Comic Bible Sketches, Reprinted from "The Freethinker"	G. W. Foote		ru
-17009	Studies in Occultism; A Series of Reprints from the Writings of H. P. Blavatsky	H. P. Blavatsky		r
-25531	Representative Plays by American Dramatists: 1856-1911: The Moth and the Flame	Clyde Fitch		d
-872	Reprinted Pieces	Charles Dickens		ty
-24016	Photographic Reproduction Processes	P. C. Duchochois		j
-76844	Medieval rhetoric and poetic to 1400: Interpreted from representative works	Charles Sears Baldwin		h
-76707	Ancient rhetoric and poetic: Interpreted from representative works	Charles Sears Baldwin		
-9328	Cleveland Past and Present: Its Representative Men			bh
-18013	Representation of Deities of the Maya Manuscripts	Paul Schellhas		frv
-25565	Representative Plays by American Dramatists: 1856-1911: The New York Idea	Langdon Elwyn Mitchell		+du
-32389	Favorite Fairy Tales: The Childhood Choice of Representative Men and Women			+cfv
-58450	George Edmund Street: Unpublished Notes and Reprinted Papers	George Edmund Street		bhjw
-27752	Aphrodisiacs and Anti-aphrodisiacs: Three Essays on the Powers of Reproduction	John Davenport		hq
-47657	Report of Governor's Representatives for California at Alaska-Yukon-Pacific Exposition Commission	California. Alaska-Yukon-Pacific exposition commission and others		h
-13005	Representative Plays by American Dramatists: 1856-1911: Francesca da Rimini	George H. Boker		+dh
-24708	The Biology, Physiology and Sociology of Reproduction	Winfield Scott Hall		ps
-12047	Legends of the Madonna as Represented in the Fine Arts	Mrs. Jameson		hjr
-33494	The Library and Society: Reprints of Papers and Addresses			h
-73811	American painting and its tradition: as represented by Inness, Wyant, Martin, Homer, La Farge, Whistler…	John C. Van Dyke		hj
-55490	Representative British Orations Volume 2 (of 4)			h
-64260	Lyra Celtica: An Anthology of Representative Celtic Poetry			fov
-73404	Enfranchisement of women: Reprinted from the Westminster and Foreign Quarterly Review, for July 1851	Harriet Hardy Taylor Mill		
-14459	Proportional Representation Applied to Party Government: A New Electoral System	T. R. Ashworth and Henry Ashworth		
-2442	History of the Impeachment of Andrew Johnson, President of the United States, by the House of Representatives…	Edmund G. Ross		hz
-50958	Representative Women of Deseret: A Book of Biographical Sketches	Augusta Joyce Crocheron		bhr
-60972	A Practical Hand-book of Drawing for Modern Methods of Reproduction	Charles G. Harper		j
-9630	Proportional Representation: A Study in Methods of Election	John H. Humphreys		
-29689	Henry the Sixth: a reprint of John Blacman's memoir, with translation and notes	John Blakman		bh
-55489	Representative British Orations Volume 1 (of 4)			h
-70646	Ludus Coventriæ: A collection of mysteries, formerly represented at Coventry on the feast of Corpus Christi			+d
-40613	Arguments before the Committee on Patents of the House of Representatives, conjointly with the Senate…	United States. Congress. House. Committee on Patents and United States. Congress. Senate. Committee on Patents		h
-61250	History of the Origin of Representative Government in Europe	François Guizot		h
-4318	Reproduction of Copyrighted Works by Educators and Librarians	Library of Congress. Copyright Office		
-11363	Bayard: the Good Knight Without Fear and Without Reproach	Christopher Hare		bhz
-28103	The Doctrines of Predestination, Reprobation, and Election	Robert Wallace		r
-12038	Representative Plays by American Dramatists: 1856-1911:	Montrose Jonas Moses		d
-32255	Cathedral Cities of Spain: 60 Reproductions from Original Water Colours	W. W. Collins		j
-13006	Representative Plays by American Dramatists: 1856-1911: Paul Kauvar; or, Anarchy	Steele MacKaye		+dh
-42924	Les réprouvés et les élus (t.1)	Émile Souvestre	fr	
-65245	Emblems of Mortality; representing, in upwards of fifty cuts, death seizing all ranks and degrees of people			jo
-38231	Arguments before the Committee on Patents of the House of Representatives, on H. R. 11943, to Amend Title 60…	United States. Congress. House. Committee on Patents		hj
-55491	Representative British Orations Volume 3 (of 4)			h
-24577	The hindered hand: or, The reign of the repressionist	Sutton E. Griggs		
-42594	Les réprouvés et les élus (t.2)	Émile Souvestre	fr	+
-37450	Aspects of Reproduction and Development in the Prairie Vole (Microtus ochrogaster)	Henry S. Fitch		!ns
-29221	Representative Plays by American Dramatists: 1765-1819			d
-67408	La verbena de la Paloma; o, El boticario y las chulapas y celos mal reprimidos		es	du
-58102	Representative British Orations Volume 4 (of 4)			h
-75459	Le Père Lebonnard: Comédie en 4 actes, en vers, reprise à la Comédie Française le 4 août 1904	Jean Aicard	fr	+du
-71220	Report of the naval committee to the House of Representatives, August, 1850, in favor of the establishment of…	United States. Congress. House. Committee on Naval Affairs		hz
-19663	Reprezentação à Academia Real das Ciências sobre a refórma da ortografia		pt	
-15656	Representation of the Impiety and Immorality of the English Stage (1704); Some Thoughts Concerning the Stage…			!hr
-12836	Good Stories Reprinted from the Ladies' Home Journal of Philadelphia			+uy
-16822	Memorial Addresses on the Life and Character of William H. F. Lee (A Representative from Virginia)			bh
-15519	Representative Plays by American Dramatists: 1856-1911: Love in '76	Oliver Bell Bunce		dh
-12988	Representative Plays by American Dramatists: 1856-1911: In Mizzoura	Augustus Thomas		+d
-68337	A caution to Great Britain and her colonies, in a short representation of the calamitous state of the enslaved…	Anthony Benezet		h
-31191	A Letter to the Hon. Samuel A. Eliot, Representative in Congress From the City of Boston, In Reply to His…	Franklin Dexter		hq
-28401	Free and Impartial Thoughts, on the Sovereignty of God, The Doctrines of Election, Reprobation, and Original…	Richard Finch		hqr
-31022	Reproduction, par les procédés héliographiques Motteroz, du Carnet de Robespierre trouvé sur lui au moment de…	Maximilien Robespierre	fr	bh
-57459	Reprint of Two Tracts	Jean Paul Marat		hs
-77461	Le second voyage de Vasco da Gama à Calicut: relation flamande éditée vers MDIV reproduite avec une…		fr	
-61620	The mark of Zorro	Johnston McCulley		+!a
-53631	Canyon de Chelly: The Story of Its Ruins and People	Zorro A. Bradley		!h
-53294	Recuerdos Del Tiempo Viejo	José Zorrilla	es	b
-55480	Granada, Poema Oriental, precedido de la Leyenda de al-Hamar, Tomo 1	José Zorrilla	es	fov
-72159	The further adventures of Zorro	Johnston McCulley		+!a
-76073	Traidor, inconfeso y martir: Drama histórico en tres actos y en verso	José Zorrilla	es	dh
-58275	Granada, Poema Oriental, precedido de la Leyenda de al-Hamar, Tomo 2	José Zorrilla	es	ho
-71254	Ukraine, the land and its people: an introduction to its geography	Stepan Rudnytskyi		s
-53551	Sarita, the Carlist	Arthur W. Marchmont		hl
-62674	Sári biró: Vigjáték	Zsigmond Móricz	hu	+du
-72580	A vörös daru	Sári Ferenczi	hu	h
-72613	Mary	Sári Ferenczi	hu	
-62191	Hong Kong	Gene Gleason		!h
-74720	Du Niger au golfe de Guinée par le pays de Kong et le Mossi, tome 1 (de 2)	Louis Gustave Binger	fr	ht
-74721	Du Niger au golfe de Guinée par le pays de Kong et le Mossi, tome 2 (de 2)	Louis Gustave Binger	fr	ht
-1077	The Mirror of Kong Ho	Ernest Bramah		u
-36942	Kongens Fald	Johannes V. Jensen	da	+
-64622	Vajra-chhediká, the "Kin Kong King," or Diamond Sútra			qr
-75721	Kongoerinnerungen: Zwölf Jahre Arbeit und Abenteuer im Innern Afrikas	Paul Landbeck	de	aht
-55574	Raporto pri la oka kongreso de esperantistoj (Krakovo 1912)	Ned Katryn	eo	h
-48509	Reminiscences of the King of Roumania	Mite Kremnitz		bh
-43532	Miten haluatte	William Shakespeare	fi	d
-47441	Miten Uli-renki tulee onnelliseksi: Romaani	Jeremias Gotthelf	fi	
-27708	Loppiaisaatto eli Miten mielitte	William Shakespeare	fi	d
-37791	Η νεράιδα του Πάγου	H. C. Andersen	el	+cfv
-43094	Thy Sea is Great, Our Boats are Small, and Other Hymns of To-Day	Henry Van Dyke		or
-32906	Thy Name Is Woman	Bryce Walton		+!x
-32878	Thy Rocks and Rills	Robert E. Gilbert		+!x
-62115	Arte de louceiro: Tratado sobre o modo de fazer as louças de barro mais grossas	Nicolas-Christiern de Thy Milly	pt	j
-32287	Know Thy Neighbor	Elisabeth R. Lewis		+ex
-73123	"Thy kingdom come.": A tale for boys and girls.	M. H.		c
-27490	De vroolijke tocht	Cyriel Buysse	nl	t
-70575	Marooned on Australia: being the narration by Diedrich Buys of his discoveries and exploits in Terra Australis…	Ernest Favenc		ah
-48025	Uit Vlaanderen	Cyriel Buysse	nl	
-48178	De Eenzame; "Klok" "Klok"; Een lustige broeder	Cyriel Buysse and Jaak Boonen	nl	+
-48496	Te Lande	Cyriel Buysse	nl	
-10346	C'Était ainsi...	Cyriel Buysse	fr	+
-18069	Lente	Cyriel Buysse	nl	
-47812	Guustje en Zieneken: Schetsen uit het boerenleven	Cyriel Buysse	nl	
-16881	Het leven van Rozeke van Dalen, deel 1	Cyriel Buysse	nl	
-16882	Het leven van Rozeke van Dalen, deel 2	Cyriel Buysse	nl	
-48104	De Biezenstekker	Cyriel Buysse	nl	
-49164	't Bolleken	Cyriel Buysse	nl	
-18130	Oorlogsvisioenen	Cyriel Buysse	nl	
-25515	De roman van den schaatsenrijder	Cyriel Buysse	nl	a
-18793	Broeder en Zuster	Cyriel Buysse	nl	
-17525	De Zwarte Kost	Cyriel Buysse	nl	
-17336	Plus-Que-Parfait	Cyriel Buysse	nl	
-25554	Van hoog en laag	Cyriel Buysse	nl	
-36115	Peccavi	E. W. Hornung		+
-27158	Il peccato di Loreta	Alberto Boccardi	it	
-12276	Viajes por Filipinas: De Manila á Tayabas	Juan Alvarez Guerra	es	t
-58310	John Lackland	Kate Norgate		bh
-12950	L'Immortel	Alphonse Daudet	fr	
-73058	L'immoraliste	André Gide	fr	
-28993	L'Immorale: Racconto	Enrico Annibale Butti	it	
-41483	The Yazoo Mystery: A Novel	Irving Craddock		a
-28956	Tharon of Lost Valley	Vingie E. Roe		+!a
-63123	The Eyes of Thar	Henry Kuttner		+!x
-33529	The Return of Tharn	Howard Browne		!ax
-46461	L'Illustration, No. 0063, 11 Mai 1844		fr	h
-47154	Hirven-hiihtäjät	Johan Ludvig Runeberg	fi	o
-77057	Hirviherrat: Kolminäytöksinen huvinäytelmä	Kl. U. Suomela	fi	!du
-58208	Hirvenhovissa: Kertomus	Elisabeth Maria Beskow	fi	
-58564	Hirvenhovin Elisa	Elisabeth Maria Beskow	fi	
-77459	Valkoinen hirvi: Romaani	Kaarle Halme	fi	
-34881	Μένων	Plato	el	+q
-69797	Wera Njedin: Erzählungen und Skizzen	Annette Kolb	de	!y
+20956	In The Yule-Log Glow, Book IV	Harrison S. Morris		+o	
+27868	The Glow-Worm and Other Beetles	Jean-Henri Fabre		ns	
+43862	In the Morning Glow: Short Stories	Roy Rolfe Gilson		+cy	2
+20586	In The Yule-Log Glow—Book 3			+fov	
+18720	In the Yule-Log Glow, Book I			y	
+19084	In the Yule-Log Glow, Book II			y	
+67362	Glow Worm	Harlan Ellison		+!xy	
+20430	The After-glow of a Great Reign	Arthur F. Winnington Ingram		hr	
+32484	Moon Glow	G. L. Vandenburg		+x	
+31364	B-12's Moon Glow	Charles A. Stearns		+x	
+8209	Poems 1817	John Keats		o	
+60433	Letters of John Keats to Fanny Brawne	John Keats		b	
+16434	Autobiography of Friedrich Froebel $c translated and annotated by Emilie Michaelis ... and H. Keatley Moore.	Friedrich Fröbel		b	
+41688	Keats	Sidney Colvin		b	
+36356	Life of John Keats: His Life and Poetry, His Friends, Critics and After-Fame	Sidney Colvin		bo	
+31682	Life of John Keats	William Michael Rossetti		bo	
+30451	A Day with Keats	May Byron		b	
+51120	Poèmes et Poésies	John Keats	fr	o	
+35733	Leigh Hunt's Relations with Byron, Shelley and Keats	Barnette Miller		bh	
+65550	The Mosquito Fleet	Bern Keating		!hz	
+45897	Runoelmia	John Keats	fi	!o	
+26134	The Last Twelve Verses of the Gospel According to S. Mark	John William Burgon		hr	
+36264	A Harmony of the Gospels for Students of the Life of Christ	A. T. Robertson and John Albert Broadus		r	
+26881	The Gospel of Luke, an exposition	Charles Rosenbury Erdman		!r	
+44073	The Aquarian Gospel of Jesus the Christ	Levi		+fqrv	
+35895	The Gospel of Buddha, Compiled from Ancient Records	Paul Carus		qr	5
+21112	The Causes of the Corruption of the Traditional Text of the Holy Gospels	John William Burgon		hr	
+38960	The Traditional Text of the Holy Gospels	John William Burgon		r	
+40535	They Who Knock at Our Gates: A Complete Gospel of Immigration	Mary Antin		h	
+37494	The Gospel According to Peter: A Study	Walter Richard Cassels		hr	
+6516	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Complete	William Wake		hr	2
+45620	The Lost and Hostile Gospels	S. Baring-Gould		h	
+38500	The great painters' gospel: pictures representing scenes and incidents in the life of Our Lord Jesus Christ…	Henry Turner Bailey		jr	22
+47109	Gospel Doctrine: Selections from the Sermons and Writings of Joseph F. Smith	Joseph F. Smith		r	
+75543	An illustrated commentary on the Gospel according to St. John	Lyman Abbott		r	9
+14453	The Hope of the Gospel	George MacDonald		r	
+45522	The Gospel of Slavery: A Primer of Freedom	Abel C. Thomas		ho	30
+38590	The Story of Anna Kingsford and Edward Maitland and of the new Gospel of Interpretation	Edward Maitland		bhqr	
+46337	The Gospel of St. John	Joseph MacRory		r	
+40811	Expositor's Bible: The Gospel of Matthew	John Monro Gibson		r	
+49434	A Compendium of the Doctrines of the Gospel			r	
+42252	Adventures While Preaching the Gospel of Beauty	Vachel Lindsay		+ot	
+41362	The Gospel of St. John: A Series of Discourses.	Frederick Denison Maurice		r	
+37120	The Expositor's Bible: The Gospel According to St. Mark	G. A. Chadwick		r	
+39967	Sources of the Synoptic Gospels	Carl S. Patton		r	
+28208	The Gospel Day; Or, the Light of Christianity	Charles Ebert Orr		r	
+55160	The War and the Gospel: Sermons and Addresses During the Present War	Henry Wace		hrz	
+10369	Memoir and Diary of John Yeardley, Minister of the Gospel	John Yeardley		bhr	
+46635	Gospel Philosophy	J. H. Ward		qr	
+10325	The Gospel of the Pentateuch: A Set of Parish Sermons	Charles Kingsley		r	
+46536	The Gospel: An Exposition of its First Principles	B. H. Roberts		r	
+73070	Gita and gospel	J. N. Farquhar		qr	
+40458	The Real Jesus of the Four Gospels	John Birdseye Atwater		qr	
+33288	The Expositor's Bible: The Gospel of St. John, Vol. II	Marcus Dods		r	
+25941	Autobiography of Frank G. Allen, Minister of the Gospel	F. G. Allen		br	
+39856	Expositor's Bible: The Gospel of St Luke	Henry Burton		r	
+41490	The decadent: being the gospel of inaction : wherein are set forth in romance form certain reflections…	Ralph Adams Cram		q	
+50536	Gospel Themes: A Treatise on Salient Features of "Mormonism"	Orson F. Whitney		r	
+23261	Oowikapun, or, How the Gospel reached the Nelson River Indians	Egerton Ryerson Young		h	
+33520	Wondrous Love, and other Gospel addresses	Dwight Lyman Moody		+r	
+33151	The Expositor's Bible: The Gospel of St. John, Vol. I	Marcus Dods		r	
+33128	A Collection of Gospel Hymns in Ojibway and English			+jr	
+27316	That Gospel Sermon on the Blessed Hope	Dwight Lyman Moody		+r	
+49588	One year in Scandinavia: results of the gospel in Denmark and Sweden; sketches and observations on the country…	Erastus Fairbanks Snow		bhrt	
+10955	The Gospels in the Second Century	W. Sanday		hr	
+16184	His Life: A Complete Story in the Words of the Four Gospels	William E. Barton and others		+r	
+52743	The Believer Not Ashamed of the Gospel	Edward Hoare		hr	
+18578	Our Unitarian Gospel	Minot J. Savage		qr	
+36270	The Gospel of Evolution	Edward B. Aveling		qrs	
+52646	The Breadth, Freeness, and Yet Exclusiveness of the Gospel	Edward Hoare		r	
+60553	The Criticism of the Fourth Gospel	W. Sanday		hqr	
+17626	The Lost Gospel and Its Contents	M. F. Sadler		r	
+15185	Quiet Talks on John's Gospel	S. D. Gordon		+r	
+6512	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 6, Clement	William Wake		hr	
+6511	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 5, St. Paul	William Wake		hr	
+6508	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 2, the…	William Wake		+hr	
+36267	When Were Our Gospels Written?	Charles Bradlaugh		hqr	
+6509	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 3, Infancy of…	William Wake		fhrv	
+57432	On Mule Back Thru Central America with the Gospel	Mattie Crawford		+!abrt	2
+6507	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 1, Mary	William Wake		hr	
+6510	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 4, Nicodemus	William Wake		hr	
+73388	The gospel object book: A hand-book on object teaching for ministers, teachers of children and adults	C. H. Woolston		+r	
+6515	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 9, Hermas	William Wake		hr	
+6513	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 7, Barnabas	William Wake		hr	
+25826	The Gospel of the Hereafter	J. Paterson Smyth		qr	
+6514	The suppressed Gospels and Epistles of the original New Testament of Jesus the Christ, Volume 8, Ignatius	William Wake		hr	
+73056	The gospel of freedom	Robert Herrick			
+59993	The Restoration of the Gospel	Osborne J. P. Widtsoe		!hr	
+58014	The Nature of a Gospel Church	J. Church		r	
+55682	Quincas Borba	Machado de Assis	pt		
+34960	A Verdade a Passo Lento ou Guerra do Escaravelho contra a Borboleta Constitucional do Porto		pt	h	
+35508	Benjamin Franklin: Representative selections, with introduction, bibliograpy, and notes	Benjamin Franklin		!b	
+27552	Representative Plays by American Dramatists: 1856-1911: Rip van	Charles Burke		+d	
+30210	Comic Bible Sketches, Reprinted from "The Freethinker"	G. W. Foote		ru	12
+17009	Studies in Occultism; A Series of Reprints from the Writings of H. P. Blavatsky	H. P. Blavatsky		r	
+25531	Representative Plays by American Dramatists: 1856-1911: The Moth and the Flame	Clyde Fitch		d	
+872	Reprinted Pieces	Charles Dickens		ty	
+24016	Photographic Reproduction Processes	P. C. Duchochois		j	
+76844	Medieval rhetoric and poetic to 1400: Interpreted from representative works	Charles Sears Baldwin		h	
+76707	Ancient rhetoric and poetic: Interpreted from representative works	Charles Sears Baldwin			
+9328	Cleveland Past and Present: Its Representative Men			bh	
+18013	Representation of Deities of the Maya Manuscripts	Paul Schellhas		frv	
+25565	Representative Plays by American Dramatists: 1856-1911: The New York Idea	Langdon Elwyn Mitchell		+du	
+32389	Favorite Fairy Tales: The Childhood Choice of Representative Men and Women			+cfv	
+58450	George Edmund Street: Unpublished Notes and Reprinted Papers	George Edmund Street		bhjw	
+27752	Aphrodisiacs and Anti-aphrodisiacs: Three Essays on the Powers of Reproduction	John Davenport		hq	
+47657	Report of Governor's Representatives for California at Alaska-Yukon-Pacific Exposition Commission	California. Alaska-Yukon-Pacific exposition commission and others		h	
+13005	Representative Plays by American Dramatists: 1856-1911: Francesca da Rimini	George H. Boker		+dh	
+24708	The Biology, Physiology and Sociology of Reproduction	Winfield Scott Hall		ps	
+12047	Legends of the Madonna as Represented in the Fine Arts	Mrs. Jameson		hjr	
+33494	The Library and Society: Reprints of Papers and Addresses			h	
+73811	American painting and its tradition: as represented by Inness, Wyant, Martin, Homer, La Farge, Whistler…	John C. Van Dyke		hj	8
+55490	Representative British Orations Volume 2 (of 4)			h	
+64260	Lyra Celtica: An Anthology of Representative Celtic Poetry			fov	
+73404	Enfranchisement of women: Reprinted from the Westminster and Foreign Quarterly Review, for July 1851	Harriet Hardy Taylor Mill			
+14459	Proportional Representation Applied to Party Government: A New Electoral System	T. R. Ashworth and Henry Ashworth			
+2442	History of the Impeachment of Andrew Johnson, President of the United States, by the House of Representatives…	Edmund G. Ross		hz	
+50958	Representative Women of Deseret: A Book of Biographical Sketches	Augusta Joyce Crocheron		bhr	
+60972	A Practical Hand-book of Drawing for Modern Methods of Reproduction	Charles G. Harper		j	5
+9630	Proportional Representation: A Study in Methods of Election	John H. Humphreys			
+29689	Henry the Sixth: a reprint of John Blacman's memoir, with translation and notes	John Blakman		bh	
+55489	Representative British Orations Volume 1 (of 4)			h	
+70646	Ludus Coventriæ: A collection of mysteries, formerly represented at Coventry on the feast of Corpus Christi			+d	
+40613	Arguments before the Committee on Patents of the House of Representatives, conjointly with the Senate…	United States. Congress. House. Committee on Patents and United States. Congress. Senate. Committee on Patents		h	
+61250	History of the Origin of Representative Government in Europe	François Guizot		h	
+4318	Reproduction of Copyrighted Works by Educators and Librarians	Library of Congress. Copyright Office			
+11363	Bayard: the Good Knight Without Fear and Without Reproach	Christopher Hare		bhz	
+28103	The Doctrines of Predestination, Reprobation, and Election	Robert Wallace		r	
+12038	Representative Plays by American Dramatists: 1856-1911:	Montrose Jonas Moses		d	
+32255	Cathedral Cities of Spain: 60 Reproductions from Original Water Colours	W. W. Collins		j	19
+13006	Representative Plays by American Dramatists: 1856-1911: Paul Kauvar; or, Anarchy	Steele MacKaye		+dh	
+42924	Les réprouvés et les élus (t.1)	Émile Souvestre	fr		
+65245	Emblems of Mortality; representing, in upwards of fifty cuts, death seizing all ranks and degrees of people			jo	21
+38231	Arguments before the Committee on Patents of the House of Representatives, on H. R. 11943, to Amend Title 60…	United States. Congress. House. Committee on Patents		hj	
+55491	Representative British Orations Volume 3 (of 4)			h	
+24577	The hindered hand: or, The reign of the repressionist	Sutton E. Griggs			6
+42594	Les réprouvés et les élus (t.2)	Émile Souvestre	fr	+	
+37450	Aspects of Reproduction and Development in the Prairie Vole (Microtus ochrogaster)	Henry S. Fitch		!ns	
+29221	Representative Plays by American Dramatists: 1765-1819			d	
+67408	La verbena de la Paloma; o, El boticario y las chulapas y celos mal reprimidos		es	du	
+58102	Representative British Orations Volume 4 (of 4)			h	
+75459	Le Père Lebonnard: Comédie en 4 actes, en vers, reprise à la Comédie Française le 4 août 1904	Jean Aicard	fr	+du	4
+71220	Report of the naval committee to the House of Representatives, August, 1850, in favor of the establishment of…	United States. Congress. House. Committee on Naval Affairs		hz	
+19663	Reprezentação à Academia Real das Ciências sobre a refórma da ortografia		pt		
+15656	Representation of the Impiety and Immorality of the English Stage (1704); Some Thoughts Concerning the Stage…			!hr	
+12836	Good Stories Reprinted from the Ladies' Home Journal of Philadelphia			+uy	
+16822	Memorial Addresses on the Life and Character of William H. F. Lee (A Representative from Virginia)			bh	
+15519	Representative Plays by American Dramatists: 1856-1911: Love in '76	Oliver Bell Bunce		dh	
+12988	Representative Plays by American Dramatists: 1856-1911: In Mizzoura	Augustus Thomas		+d	
+68337	A caution to Great Britain and her colonies, in a short representation of the calamitous state of the enslaved…	Anthony Benezet		h	
+31191	A Letter to the Hon. Samuel A. Eliot, Representative in Congress From the City of Boston, In Reply to His…	Franklin Dexter		hq	
+28401	Free and Impartial Thoughts, on the Sovereignty of God, The Doctrines of Election, Reprobation, and Original…	Richard Finch		hqr	
+31022	Reproduction, par les procédés héliographiques Motteroz, du Carnet de Robespierre trouvé sur lui au moment de…	Maximilien Robespierre	fr	bh	
+57459	Reprint of Two Tracts	Jean Paul Marat		hs	
+77461	Le second voyage de Vasco da Gama à Calicut: relation flamande éditée vers MDIV reproduite avec une…		fr		
+61620	The mark of Zorro	Johnston McCulley		+!a	
+53631	Canyon de Chelly: The Story of Its Ruins and People	Zorro A. Bradley		!h	7
+53294	Recuerdos Del Tiempo Viejo	José Zorrilla	es	b	
+55480	Granada, Poema Oriental, precedido de la Leyenda de al-Hamar, Tomo 1	José Zorrilla	es	fov	
+72159	The further adventures of Zorro	Johnston McCulley		+!a	
+76073	Traidor, inconfeso y martir: Drama histórico en tres actos y en verso	José Zorrilla	es	dh	
+58275	Granada, Poema Oriental, precedido de la Leyenda de al-Hamar, Tomo 2	José Zorrilla	es	ho	
+71254	Ukraine, the land and its people: an introduction to its geography	Stepan Rudnytskyi		s	
+53551	Sarita, the Carlist	Arthur W. Marchmont		hl	
+62674	Sári biró: Vigjáték	Zsigmond Móricz	hu	+du	
+72580	A vörös daru	Sári Ferenczi	hu	h	
+72613	Mary	Sári Ferenczi	hu		
+62191	Hong Kong	Gene Gleason		!h	
+74720	Du Niger au golfe de Guinée par le pays de Kong et le Mossi, tome 1 (de 2)	Louis Gustave Binger	fr	ht	17
+74721	Du Niger au golfe de Guinée par le pays de Kong et le Mossi, tome 2 (de 2)	Louis Gustave Binger	fr	ht	23
+1077	The Mirror of Kong Ho	Ernest Bramah		u	
+36942	Kongens Fald	Johannes V. Jensen	da	+	
+64622	Vajra-chhediká, the "Kin Kong King," or Diamond Sútra			qr	
+75721	Kongoerinnerungen: Zwölf Jahre Arbeit und Abenteuer im Innern Afrikas	Paul Landbeck	de	aht	9
+55574	Raporto pri la oka kongreso de esperantistoj (Krakovo 1912)	Ned Katryn	eo	h	
+48509	Reminiscences of the King of Roumania	Mite Kremnitz		bh	
+43532	Miten haluatte	William Shakespeare	fi	d	
+47441	Miten Uli-renki tulee onnelliseksi: Romaani	Jeremias Gotthelf	fi		
+27708	Loppiaisaatto eli Miten mielitte	William Shakespeare	fi	d	
+37791	Η νεράιδα του Πάγου	H. C. Andersen	el	+cfv	
+43094	Thy Sea is Great, Our Boats are Small, and Other Hymns of To-Day	Henry Van Dyke		or	
+32906	Thy Name Is Woman	Bryce Walton		+!x	
+32878	Thy Rocks and Rills	Robert E. Gilbert		+!x	
+62115	Arte de louceiro: Tratado sobre o modo de fazer as louças de barro mais grossas	Nicolas-Christiern de Thy Milly	pt	j	
+32287	Know Thy Neighbor	Elisabeth R. Lewis		+ex	
+73123	"Thy kingdom come.": A tale for boys and girls.	M. H.		c	
+27490	De vroolijke tocht	Cyriel Buysse	nl	t	
+70575	Marooned on Australia: being the narration by Diedrich Buys of his discoveries and exploits in Terra Australis…	Ernest Favenc		ah	
+48025	Uit Vlaanderen	Cyriel Buysse	nl		
+48178	De Eenzame; "Klok" "Klok"; Een lustige broeder	Cyriel Buysse and Jaak Boonen	nl	+	
+48496	Te Lande	Cyriel Buysse	nl		
+10346	C'Était ainsi...	Cyriel Buysse	fr	+	
+18069	Lente	Cyriel Buysse	nl		
+47812	Guustje en Zieneken: Schetsen uit het boerenleven	Cyriel Buysse	nl		
+16881	Het leven van Rozeke van Dalen, deel 1	Cyriel Buysse	nl		
+16882	Het leven van Rozeke van Dalen, deel 2	Cyriel Buysse	nl		
+48104	De Biezenstekker	Cyriel Buysse	nl		
+49164	't Bolleken	Cyriel Buysse	nl		
+18130	Oorlogsvisioenen	Cyriel Buysse	nl		
+25515	De roman van den schaatsenrijder	Cyriel Buysse	nl	a	
+18793	Broeder en Zuster	Cyriel Buysse	nl		
+17525	De Zwarte Kost	Cyriel Buysse	nl		
+17336	Plus-Que-Parfait	Cyriel Buysse	nl		
+25554	Van hoog en laag	Cyriel Buysse	nl		
+36115	Peccavi	E. W. Hornung		+	
+27158	Il peccato di Loreta	Alberto Boccardi	it		
+12276	Viajes por Filipinas: De Manila á Tayabas	Juan Alvarez Guerra	es	t	
+58310	John Lackland	Kate Norgate		bh	
+12950	L'Immortel	Alphonse Daudet	fr		
+73058	L'immoraliste	André Gide	fr		
+28993	L'Immorale: Racconto	Enrico Annibale Butti	it		
+41483	The Yazoo Mystery: A Novel	Irving Craddock		a	
+28956	Tharon of Lost Valley	Vingie E. Roe		+!a	
+63123	The Eyes of Thar	Henry Kuttner		+!x	
+33529	The Return of Tharn	Howard Browne		!ax	
+46461	L'Illustration, No. 0063, 11 Mai 1844		fr	h	
+47154	Hirven-hiihtäjät	Johan Ludvig Runeberg	fi	o	
+77057	Hirviherrat: Kolminäytöksinen huvinäytelmä	Kl. U. Suomela	fi	!du	
+58208	Hirvenhovissa: Kertomus	Elisabeth Maria Beskow	fi		
+58564	Hirvenhovin Elisa	Elisabeth Maria Beskow	fi		
+77459	Valkoinen hirvi: Romaani	Kaarle Halme	fi		
+34881	Μένων	Plato	el	+q	
+69797	Wera Njedin: Erzählungen und Skizzen	Annette Kolb	de	!y	

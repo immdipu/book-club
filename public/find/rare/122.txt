@@ -1,356 +1,356 @@
 lets-read/e3f7f0a3-8cef-4f69-b5a9-06deb3e58111	A Very Special Plush	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e3f7f0a3-8cef-4f69-b5a9-06deb3e58111/Chú-thú-bông-đặc-biệt_eng_PORTRAIT_V12024.04.02T185842+0000.pdf	https://letsread-images.hamropatro.com/PeHexQwKxesOOjTpPbcLZ2wTcSU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6a7ff19f-4111-4d37-bbd3-caad9fb3fb73.png
 lets-read/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493	A Bath for Plush Camel	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493/Lạc-đà-bông-đi-tắm_eng_PORTRAIT_V12024.04.03T154814+0000.pdf	https://letsread-images.hamropatro.com/FcpM10b6b_eybJG-EmZb8pJJnt0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/12d67762-57a6-4dcc-95a9-326de9069b20.png
-26211	Histoire des Plus Célèbres Amateurs Étrangers	Antoine Jules Dumesnil	fr	hj
-44285	Histoire de la prostitution chez tous les peuples du monde depuis l'antiquité la plus reculée jusqu'à nos…	P. L. Jacob	fr	h
-55700	Nouvel atlas de poche des champignons Comestibles et Vénéneux les plus répandus. Série II (Première édition)	Paul Dumée	fr	ns
-27970	Histoire de l'Afrique Septentrionale (Berbérie) depuis les temps les plus reculés jusqu'à la conquête…	Ernest Mercier	fr	h
-49264	My Escape from Donington Hall, Preceded by an Account of the Siege of Kiao-Chow in 1915	Gunther Plüschow		bhz
-12677	Personality Plus: Some Experiences of Emma McChesney and Her Son, Jock	Edna Ferber		+!
-17064	The Story of a Plush Bear	Laura Lee Hope		+c
-34715	Nouvel atlas de poche des champignons Comestibles et Vénéneux les plus répandus. Série I (Troisième édition)	Paul Dumée	fr	ns
-11622	Plus fort que Sherlock Holmès	Mark Twain	fr	el
-63037	Die Abenteuer des Fliegers von Tsingtau: Meine Erlebnisse in drei Erdteilen	Gunther Plüschow	de	abh
-17004	Histoire des plus célèbres amateurs italiens et de leurs relations avec les artistes	Antoine Jules Dumesnil	fr	hj
-68557	You no longer count (Tu n'es plus rien!)	René Boylesve		h
-38913	Manuel des difficultés les plus communes de la langue française, adapté au jeune âge et suivi d'un recueil de…	Thomas Maguire	fr	c
-24045	Recueil des expressions vicieuses et des anglicismes les plus fréquents	Jules Fabien Gingras	fr	
-28894	Two Plus Two Makes Crazy	Walter J. Sheldon		!uxy
-61785	The Plus Food for Minus Meals	Kellogg Company		k
-61766	Asteroid H277—Plus	Harry Walton		ex
-17668	Plus fort que la haine	Léon de Tinseau	fr	
-17336	Plus-Que-Parfait	Cyriel Buysse	nl	
+26211	Histoire des Plus Célèbres Amateurs Étrangers	Antoine Jules Dumesnil	fr	hj	
+44285	Histoire de la prostitution chez tous les peuples du monde depuis l'antiquité la plus reculée jusqu'à nos…	P. L. Jacob	fr	h	
+55700	Nouvel atlas de poche des champignons Comestibles et Vénéneux les plus répandus. Série II (Première édition)	Paul Dumée	fr	ns	17
+27970	Histoire de l'Afrique Septentrionale (Berbérie) depuis les temps les plus reculés jusqu'à la conquête…	Ernest Mercier	fr	h	
+49264	My Escape from Donington Hall, Preceded by an Account of the Siege of Kiao-Chow in 1915	Gunther Plüschow		bhz	
+12677	Personality Plus: Some Experiences of Emma McChesney and Her Son, Jock	Edna Ferber		+!	
+17064	The Story of a Plush Bear	Laura Lee Hope		+c	
+34715	Nouvel atlas de poche des champignons Comestibles et Vénéneux les plus répandus. Série I (Troisième édition)	Paul Dumée	fr	ns	15
+11622	Plus fort que Sherlock Holmès	Mark Twain	fr	el	
+63037	Die Abenteuer des Fliegers von Tsingtau: Meine Erlebnisse in drei Erdteilen	Gunther Plüschow	de	abh	
+17004	Histoire des plus célèbres amateurs italiens et de leurs relations avec les artistes	Antoine Jules Dumesnil	fr	hj	
+68557	You no longer count (Tu n'es plus rien!)	René Boylesve		h	
+38913	Manuel des difficultés les plus communes de la langue française, adapté au jeune âge et suivi d'un recueil de…	Thomas Maguire	fr	c	
+24045	Recueil des expressions vicieuses et des anglicismes les plus fréquents	Jules Fabien Gingras	fr		
+28894	Two Plus Two Makes Crazy	Walter J. Sheldon		!uxy	
+61785	The Plus Food for Minus Meals	Kellogg Company		k	
+61766	Asteroid H277—Plus	Harry Walton		ex	
+17668	Plus fort que la haine	Léon de Tinseau	fr		
+17336	Plus-Que-Parfait	Cyriel Buysse	nl		
 lets-read/0c97ed23-84aa-48a4-88f8-83df3d50d19b	Munni, the Lamb	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0c97ed23-84aa-48a4-88f8-83df3d50d19b/Munni,-the-Lamb_eng_PORTRAIT_V12024.04.02T183035+0000.pdf	https://letsread-images.hamropatro.com/HPHGkLWwYtbCuHRkvqgK-CPpWGY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/c7895e13-d8a0-458a-9a3e-cc474aa330bb.jpg
-20657	Tales from Shakespeare	Charles Lamb and Mary Lamb		cd
-26619	Minnie's Pet Lamb	Madeline Leslie		c
-3883	Memoirs of the Courts of Louis XV and XVI. — Complete	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh
-40988	The Works of Charles and Mary Lamb — Volume 1	Charles Lamb and Mary Lamb		
-43343	The Vegetable Lamb of Tartary: A Curious Fable of the Cotton Plant.	Henry Lee		fhv
-43566	A Dissertation upon Roast Pig	Charles Lamb		u
-14129	The Works of Charles Lamb in Four Volumes, Volume 4	Charles Lamb		
-40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h
-74693	A Yankee doctor in paradise	S. M. Lambert		ab
-34175	Domestic Animals	Richard Lamb Allen		s
-16517	Liza of Lambeth	W. Somerset Maugham		+!
-62838	Lamb Slaughtering, Cutting, Preserving, and Cooking on the Farm	H. Russell Cross and others		ks
-11576	The Works of Charles and Mary Lamb — Volume 4	Charles Lamb and Mary Lamb		do
-72351	Travels in the footsteps of Bruce in Algeria and Tunis	R. Lambert Playfair		ht
-17977	Charles Lamb	Walter Jerrold		b
-7768	The Adventures of Ulysses	Charles Lamb		acfv
-10851	The Works of Charles and Mary Lamb — Volume 6	Charles Lamb and Mary Lamb		+
-56140	In the Footprints of Charles Lamb	Benjamin Ellis Martin		b
-10125	The Best Letters of Charles Lamb	Charles Lamb		b
-47643	Mary Lamb	Anne Gilchrist		b
-9365	The Works of Charles and Mary Lamb — Volume 5	Charles Lamb and Mary Lamb		b
-1943	Louis Lambert	Honoré de Balzac		
-10130	The Works of Charles and Mary Lamb — Volume 3	Charles Lamb and Mary Lamb		cy
-30121	The Art of Confectionary	Edward Lambert		k
-30295	The Social Work of the Salvation Army	Edwin Gifford Lamb		h
-33502	My Knitting Book	Miss Lambert		
-43808	Mary's Little Lamb: A Picture Guessing Story for Little Children	Edith Francis Foster		+c
-58510	Madame Adam (Juliette Lambert), la grande Française: from Louis Philippe until 1917	Winifred Stephens Whale		bh
-7561	Quotes and Images From Memoirs of Louis XV. and XVI.	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		!h
-3876	Memoirs of the Courts of Louis XV and XVI. — Volume 1	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh
-10961	Lawn Tennis for Ladies	Mrs. Lambert Chambers		!
-2797	The Wolves and the Lamb	William Makepeace Thackeray		+d
-13294	Food for the Lambs; or, Helps for Young Christians	Charles Ebert Orr		r
-3878	Memoirs of the Courts of Louis XV and XVI. — Volume 3	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh
-44987	The Pioneer Trail	Alfred Lambourne		ht
-68359	Poetry for children	Charles Lamb and Mary Lamb		co
-3882	Memoirs of the Courts of Louis XV and XVI. — Volume 7	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh
-3881	Memoirs of the Courts of Louis XV and XVI. — Volume 6	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh
-54638	Julia and the Pet-Lamb; or, Good Temper and Compassion Rewarded			+c
-24015	A Masque of Days	Charles Lamb		ou
-43087	Total Per Cent Lambing Rules	Thomas Boylan		s
-39177	De wijzen van het Oosten	Cornelis Hille Ris Lambers	nl	qr
-24592	The tale of Snowball Lamb	Arthur Scott Bailey		+ac
-57595	My Crochet Sampler	Miss Lambert		
-3877	Memoirs of the Courts of Louis XV and XVI. — Volume 2	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh
-38995	The Sheep and Lamb	Thomas Miller		+c
-3880	Memoirs of the Courts of Louis XV and XVI. — Volume 5	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh
-3879	Memoirs of the Courts of Louis XV and XVI. — Volume 4	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh
-71907	Arthur Glyn: and other stories	Ruth Lamb		y
-73416	Of no account	Ruth Lamb		
-55454	Fanny Lambert: A Novel	H. De Vere Stacpoole		+
-73569	Comfortable Mrs. Crook, and other sketches	Ruth Lamb		y
-6166	Charles Lamb: A Memoir	Barry Cornwall		b
-58970	Handbook of German Idioms	Marcus Bachman Lambert		+
-46747	Gabriel Lambert	Alexandre Dumas	fr	
-71661	Holiday stories	Ruth Lamb		y
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv
-5804	The Story of a Lamb on Wheels	Laura Lee Hope		ac
-28719	Fishing in British Columbia	Thomas Wilson Lambert		t
-75017	Look on the sunny side: and other sketches	Ruth Lamb		y
-64739	Paula Monti; or, The Hôtel Lambert	Eugène Sue		
-68773	Glenarvon, Volume 2 (of 3)	Caroline Lamb		hw
-68754	Glenarvon, Volume 1 (of 3)	Caroline Lamb		w
-71061	A wilful ward	Ruth Lamb		
-23547	Sam Lambert and the New Way Store: A Book for Clothiers and Their Clerks			i
-71790	Series of plans of Boston showing existing ways and owners of property 1630-1635-1640-1645	George Lamb		h
-57484	The Golden South: Memories of Australian Home Life from 1843 to 1888	Kathleen Lambert		bht
-67328	The Life of That Wonderful and Extraordinarily Heavy Man, Daniel Lambert			bh
-68352	The sociable Sand Witch	Thomas Lambert Sappington		+cfx
-65825	Marching Sands	Harold Lamb		+!ah
-75153	The little grey lamb, and other Christmas poems	Herbert H. Gowen		!or
-68776	Glenarvon, Volume 3 (of 3)	Caroline Lamb		lw
-66103	Lambkin's Remains	Hilaire Belloc		
-75574	Van het toovervischje: Een oud sprookje op nieuw verteld en berijmd	Lambertus Cornelis Steenhuizen	nl	+cfv
-71760	Aunt Milly's diamonds	Ruth Lamb		
-75752	Hoe Piggelmee groot werd: Oorspronkelijk sprookje vervolg op het toovervischje	Lambertus Cornelis Steenhuizen	nl	+cfov
-74838	The evolution of mathematical physics: being the Rouse Ball lecture for 1924	Horace Lamb		
-79012	The wolves and the lamb	J. S. Fletcher		
-66961	Plet: A Christmas Tale of the Wasatch	Alfred Lambourne		+o
-70836	Too close fisted, and other stories	Ruth Lamb		+y
-77633	Servants and service	Ruth Lamb		
-62391	Little Susan and her lamb	American Sunday-School Union		cr
-58180	My Knitting Book (Second Series)	Miss Lambert		
-78930	Taught by experience	Ruth Lamb		
-18235	Het Geuldal	L. H. J. Lamberts Hurrelbrinck	nl	hnt
-78365	Only a girl-wife	Ruth Lamb		
-77531	Midsummer at Hay-Lodge	Ruth Lamb		
-35701	Sekavia solmuja: Huvinäytelmä 3:ssa näytöksessä	J. Lamberg	fi	d
+20657	Tales from Shakespeare	Charles Lamb and Mary Lamb		cd	3
+26619	Minnie's Pet Lamb	Madeline Leslie		c	
+3883	Memoirs of the Courts of Louis XV and XVI. — Complete	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	2
+40988	The Works of Charles and Mary Lamb — Volume 1	Charles Lamb and Mary Lamb			
+43343	The Vegetable Lamb of Tartary: A Curious Fable of the Cotton Plant.	Henry Lee		fhv	
+43566	A Dissertation upon Roast Pig	Charles Lamb		u	4
+14129	The Works of Charles Lamb in Four Volumes, Volume 4	Charles Lamb			
+40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h	
+74693	A Yankee doctor in paradise	S. M. Lambert		ab	
+34175	Domestic Animals	Richard Lamb Allen		s	9
+16517	Liza of Lambeth	W. Somerset Maugham		+!	
+62838	Lamb Slaughtering, Cutting, Preserving, and Cooking on the Farm	H. Russell Cross and others		ks	
+11576	The Works of Charles and Mary Lamb — Volume 4	Charles Lamb and Mary Lamb		do	
+72351	Travels in the footsteps of Bruce in Algeria and Tunis	R. Lambert Playfair		ht	14
+17977	Charles Lamb	Walter Jerrold		b	
+7768	The Adventures of Ulysses	Charles Lamb		acfv	
+10851	The Works of Charles and Mary Lamb — Volume 6	Charles Lamb and Mary Lamb		+	
+56140	In the Footprints of Charles Lamb	Benjamin Ellis Martin		b	5
+10125	The Best Letters of Charles Lamb	Charles Lamb		b	
+47643	Mary Lamb	Anne Gilchrist		b	
+9365	The Works of Charles and Mary Lamb — Volume 5	Charles Lamb and Mary Lamb		b	
+1943	Louis Lambert	Honoré de Balzac			
+10130	The Works of Charles and Mary Lamb — Volume 3	Charles Lamb and Mary Lamb		cy	
+30121	The Art of Confectionary	Edward Lambert		k	
+30295	The Social Work of the Salvation Army	Edwin Gifford Lamb		h	
+33502	My Knitting Book	Miss Lambert			
+43808	Mary's Little Lamb: A Picture Guessing Story for Little Children	Edith Francis Foster		+c	5
+58510	Madame Adam (Juliette Lambert), la grande Française: from Louis Philippe until 1917	Winifred Stephens Whale		bh	
+7561	Quotes and Images From Memoirs of Louis XV. and XVI.	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		!h	
+3876	Memoirs of the Courts of Louis XV and XVI. — Volume 1	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+10961	Lawn Tennis for Ladies	Mrs. Lambert Chambers		!	
+2797	The Wolves and the Lamb	William Makepeace Thackeray		+d	
+13294	Food for the Lambs; or, Helps for Young Christians	Charles Ebert Orr		r	
+3878	Memoirs of the Courts of Louis XV and XVI. — Volume 3	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+44987	The Pioneer Trail	Alfred Lambourne		ht	
+68359	Poetry for children	Charles Lamb and Mary Lamb		co	13
+3882	Memoirs of the Courts of Louis XV and XVI. — Volume 7	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+3881	Memoirs of the Courts of Louis XV and XVI. — Volume 6	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+54638	Julia and the Pet-Lamb; or, Good Temper and Compassion Rewarded			+c	
+24015	A Masque of Days	Charles Lamb		ou	3
+43087	Total Per Cent Lambing Rules	Thomas Boylan		s	
+39177	De wijzen van het Oosten	Cornelis Hille Ris Lambers	nl	qr	
+24592	The tale of Snowball Lamb	Arthur Scott Bailey		+ac	
+57595	My Crochet Sampler	Miss Lambert			3
+3877	Memoirs of the Courts of Louis XV and XVI. — Volume 2	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+38995	The Sheep and Lamb	Thomas Miller		+c	
+3880	Memoirs of the Courts of Louis XV and XVI. — Volume 5	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+3879	Memoirs of the Courts of Louis XV and XVI. — Volume 4	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	
+71907	Arthur Glyn: and other stories	Ruth Lamb		y	
+73416	Of no account	Ruth Lamb			
+55454	Fanny Lambert: A Novel	H. De Vere Stacpoole		+	
+73569	Comfortable Mrs. Crook, and other sketches	Ruth Lamb		y	
+6166	Charles Lamb: A Memoir	Barry Cornwall		b	
+58970	Handbook of German Idioms	Marcus Bachman Lambert		+	
+46747	Gabriel Lambert	Alexandre Dumas	fr		
+71661	Holiday stories	Ruth Lamb		y	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+5804	The Story of a Lamb on Wheels	Laura Lee Hope		ac	
+28719	Fishing in British Columbia	Thomas Wilson Lambert		t	
+75017	Look on the sunny side: and other sketches	Ruth Lamb		y	
+64739	Paula Monti; or, The Hôtel Lambert	Eugène Sue			2
+68773	Glenarvon, Volume 2 (of 3)	Caroline Lamb		hw	
+68754	Glenarvon, Volume 1 (of 3)	Caroline Lamb		w	
+71061	A wilful ward	Ruth Lamb			
+23547	Sam Lambert and the New Way Store: A Book for Clothiers and Their Clerks			i	
+71790	Series of plans of Boston showing existing ways and owners of property 1630-1635-1640-1645	George Lamb		h	
+57484	The Golden South: Memories of Australian Home Life from 1843 to 1888	Kathleen Lambert		bht	
+67328	The Life of That Wonderful and Extraordinarily Heavy Man, Daniel Lambert			bh	
+68352	The sociable Sand Witch	Thomas Lambert Sappington		+cfx	
+65825	Marching Sands	Harold Lamb		+!ah	
+75153	The little grey lamb, and other Christmas poems	Herbert H. Gowen		!or	
+68776	Glenarvon, Volume 3 (of 3)	Caroline Lamb		lw	
+66103	Lambkin's Remains	Hilaire Belloc			
+75574	Van het toovervischje: Een oud sprookje op nieuw verteld en berijmd	Lambertus Cornelis Steenhuizen	nl	+cfv	4
+71760	Aunt Milly's diamonds	Ruth Lamb			
+75752	Hoe Piggelmee groot werd: Oorspronkelijk sprookje vervolg op het toovervischje	Lambertus Cornelis Steenhuizen	nl	+cfov	6
+74838	The evolution of mathematical physics: being the Rouse Ball lecture for 1924	Horace Lamb			
+79012	The wolves and the lamb	J. S. Fletcher			
+66961	Plet: A Christmas Tale of the Wasatch	Alfred Lambourne		+o	
+70836	Too close fisted, and other stories	Ruth Lamb		+y	
+77633	Servants and service	Ruth Lamb			
+62391	Little Susan and her lamb	American Sunday-School Union		cr	
+58180	My Knitting Book (Second Series)	Miss Lambert			
+78930	Taught by experience	Ruth Lamb			
+18235	Het Geuldal	L. H. J. Lamberts Hurrelbrinck	nl	hnt	
+78365	Only a girl-wife	Ruth Lamb			4
+77531	Midsummer at Hay-Lodge	Ruth Lamb			
+35701	Sekavia solmuja: Huvinäytelmä 3:ssa näytöksessä	J. Lamberg	fi	d	
 lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teacher	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/fcb2f1d4-6288-4108-b7f3-2bbfad816a49/Abdul-Kalam-A-Lesson-for-My-Teacher__PORTRAIT_V12024.04.03T181224+0000.pdf	https://letsread-images.hamropatro.com/V71Qc1NKTDLOMVsGelyaOVaQKNU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fecdcc8f-331a-4e6e-9459-e31d2495f5b3.jpg
-39971	Bonaparte in Egypt and the Egyptians of To-day	Abdullah Browne		h
-6036	The Kasîdah of Hâjî Abdû El-Yezdî	Richard Francis Burton		oq
-32996	The Ten-foot Chain; or, Can Love Survive the Shackles? A Unique Symposium	Achmed Abdullah and others		+!y
-2334	The Works of Rudyard Kipling: One Volume Edition	Rudyard Kipling		+oy
-32977	From Sea to Sea; Letters of Travel	Rudyard Kipling		t
-2819	Barrack-room ballads	Rudyard Kipling		+o
-30568	Kipling Stories and Poems Every Child Should Know, Book II	Rudyard Kipling		coy
-556	Rewards and Fairies	Rudyard Kipling		+cfvy
-16578	The Kipling Reader	Rudyard Kipling		+aoy
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y
-8649	Indian Tales	Rudyard Kipling		afy
-323	Verses 1889-1896	Rudyard Kipling		+o
-21777	The Years Between	Rudyard Kipling		+o
-2569	The Day's Work	Rudyard Kipling		+y
-64638	The Irish Guards in the Great War, Volume 1 (of 2): The First Battalion	Rudyard Kipling		hz
-40708	Beast and Man in India	John Lockwood Kipling		fn
-3006	Stalky & Co.	Rudyard Kipling		+cuy
-2876	The Light That Failed	Rudyard Kipling		+
-7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou
-13085	A Diversity of Creatures	Rudyard Kipling		+xy
-54183	Le livre de la Jungle	Rudyard Kipling	fr	ac
-6120	Soldiers Three	Rudyard Kipling		+uy
-9790	Traffics and Discoveries	Rudyard Kipling		+y
-12089	Letters of Travel (1892-1913)	Rudyard Kipling		t
-2381	Actions and reactions	Rudyard Kipling		+y
-977	American Notes	Rudyard Kipling		t
-27870	The Seven Seas	Rudyard Kipling		+o
-23163	The Eyes of Asia	Rudyard Kipling		+hyz
-2821	The story of the Gadsbys	Rudyard Kipling		+
-29135	With the Night Mail: A Story of 2000 A.D.	Rudyard Kipling		x
-2163	The Bridge-Builders	Rudyard Kipling		+y
-2828	Under the Deodars	Rudyard Kipling		+y
-72881	The Irish Guards in the Great War, Volume 2 (of 2): The Second Battalion and Appendices	Rudyard Kipling		+hz
-45871	A Fleet in Being: Notes of Two Trips With The Channel Squadron	Rudyard Kipling		t
-15529	Songs from Books	Rudyard Kipling		+o
-17689	Sea Warfare	Rudyard Kipling		hz
-2227	Soldiers Three - Part 2	Rudyard Kipling		y
-57538	Index for Works of Rudyard Kipling	Rudyard Kipling		!
-62346	In Black and White	Rudyard Kipling		y
-54830	The Graves of the Fallen	Rudyard Kipling		hjz
-28537	Soldier Stories	Rudyard Kipling		+hyz
-37091	A Song of the English	Rudyard Kipling		+o
-71002	Debits and credits	Rudyard Kipling		+y
-2138	The Day's Work - Part 1	Rudyard Kipling		+y
-59332	Abaft the Funnel	Rudyard Kipling		+auy
-45008	Viidakkopoika	Rudyard Kipling	fi	ac
-63619	Land and Sea Tales for Boys and Girls	Rudyard Kipling		acyz
-61834	The City of Dreadful Night	Rudyard Kipling		
-60260	The Five Nations, Volume I	Rudyard Kipling		+o
-18045	Rudyard Kipling	John Palmer		b
-71832	Monseigneur l'Éléphant	Rudyard Kipling	fr	+auy
-78240	Many inventions	Rudyard Kipling		
-47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a
-62561	Letters of Marque	Rudyard Kipling		t
-44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y
-71738	Sous les déodars	Rudyard Kipling	fr	+wy
-12454	France at War: On the Frontier of Civilization	Rudyard Kipling		hz
-60261	The Five Nations, Volume II	Rudyard Kipling		+o
-34113	An Almanac of Twelve Sports	Rudyard Kipling		o
-62207	Simples Contes des Collines	Rudyard Kipling	fr	y
-61218	Capitaines Courageux: Une histoire du banc de Terre-Neuve	Rudyard Kipling	fr	+a
-53507	The New Army in Training	Rudyard Kipling		hz
-63487	Wee Willie Winkie, and Other Stories. Volume 2 (of 2)	Rudyard Kipling		+ay
-53585	Meren urhoja: Kertomus suurilta matalikoilta	Rudyard Kipling	fi	a
-32991	How Shakspere Came to Write the Tempest	Rudyard Kipling		
-54408	Valittuja kertomuksia	Rudyard Kipling	fi	y
-68189	Independence: Rectorial address delivered at St. Andrews October 10, 1923	Rudyard Kipling		q
-72641	Actions et réactions	Rudyard Kipling	fr	+y
-63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	y
-74052	L'histoire des Gadsby	Rudyard Kipling	fr	+l
-67704	Doctors	Rudyard Kipling		
-73007	Le Chat Maltais	Rudyard Kipling	fr	y
-54398	Kertomuksia Intiasta	Rudyard Kipling	fi	y
-72244	Lettres de voyage (1892-1913)	Rudyard Kipling	fr	t
-73998	Le retour d'Imray	Rudyard Kipling	fr	ey
-64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	t
-53326	Sotilaskertomuksia	Rudyard Kipling	fi	y
-74332	Veikeitä juttuja pienille lapsille	Rudyard Kipling	fi	!cy
-76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	ay
-58988	Character Sketches of Romance, Fiction, and the Drama, Vol. 4	Ebenezer Cobham Brewer		
-58596	Character Sketches of Romance, Fiction, and the Drama, Vol. 2	Ebenezer Cobham Brewer		
-11431	Character Sketches of Romance, Fiction and the Drama, Vol. 1	Ebenezer Cobham Brewer		
-20851	Character Sketches of Romance, Fiction and the Drama, Vol. 3	Ebenezer Cobham Brewer		
-40652	A Guide to the Scientific Knowledge of Things Familiar	Ebenezer Cobham Brewer		s
-39929	A Dialogue upon the Gardens of the Right Honorouble the Lord Viscount Cobham at Stow in Buckinghamshire	William Gilpin		hjqt
-11106	The Girl at Cobhurst	Frank R. Stockton		lu
-27875	Teckningar och drömmar	Fredrika Charlotta Tengström Runeberg	sv	o
-12688	Vänrikki Stoolin tarinat (suom. Cajander)	Johan Ludvig Runeberg	fi	hoz
-28986	Young Swaigder; or, The Force of Runes, and Other Ballads	George Borrow		+fov
-13101	Samlade arbeten II	Johan Ludvig Runeberg	sv	o
-13100	Samlade arbeten I	Johan Ludvig Runeberg	sv	o
-12757	Vänrikki Stoolin tarinat (suom. Manninen)	Johan Ludvig Runeberg	fi	ho
-47985	Lyyrillisiä runoelmia 2	Johan Ludvig Runeberg	fi	o
-20883	Lyyrillisiä runoelmia 1	Johan Ludvig Runeberg	fi	o
-16211	Fjalar Kuningas	Johan Ludvig Runeberg	fi	o
-52266	Sigrid Liljeholm: Roman	Fredrika Charlotta Tengström Runeberg	sv	h
-51479	Friaren från landet: Lustspel	Johan Ludvig Runeberg	sv	+du
-48098	En voi: Perhekuvaus kahdessa näytöksessä	Johan Ludvig Runeberg	fi	d
-48209	Suorasanaisia runoelmia	Johan Ludvig Runeberg	fi	o
-54356	Runeberg Suomen kansan runoilijana	Valfrid Vasenius	fi	b
-21026	Vähemmät eepilliset runoelmat	Johan Ludvig Runeberg	fi	o
-48145	Salaminin kuninkaat: Murhe-näytelmä viidessä näytöksessä	Johan Ludvig Runeberg	fi	d
-47154	Hirven-hiihtäjät	Johan Ludvig Runeberg	fi	o
-18624	Rouva Katariina Boije ja hänen tyttärensä: Kertomus ison vihan ajoilta	Fredrika Charlotta Tengström Runeberg	fi	h
-16034	Jouluilta: Kolmilauluinen runoelma	Johan Ludvig Runeberg	fi	o
-76343	Johan Ludvig Runeberg	Maila Talvio	fi	b
-16071	Fredrika Runeberg	Alexandra Gripenberg	fi	b
-20882	Nadeschda: Yhdeksän laulua	Johan Ludvig Runeberg	fi	o
-8669	Hanna	Johan Ludvig Runeberg	fi	o
-15987	Kuvauksia ja unelmia: Valikoima kertomuksia	Fredrika Charlotta Tengström Runeberg	fi	y
-62540	Dikter af Alceste	Hjalmar Johannes Runeberg	sv	o
-26621	The Story of Madras	Glyn Barlow		h
-9809	The Price of Things	Elinor Glyn		
-40893	The Career of Katherine Bush	Elinor Glyn		l
-42457	Owen Glyndwr and the Last Struggle for Welsh Independence	A. G. Bradley		h
-56043	Rock-climbing in the English Lake District	Owen Glynne Jones		ab
-17821	Red Hair	Elinor Glyn		+l
-38114	Islam, Her Moral And Spiritual Value: A Rational And Pyschological Study	Arthur Glyn Leonard		pqr
-25215	Three Things	Elinor Glyn		q
-16692	Beyond The Rocks: A Love Story	Elinor Glyn		l
-20718	The Damsel and the Sage: A Woman's Whimsies	Elinor Glyn		+q
-10959	The Visits of Elizabeth	Elinor Glyn		u
-12450	The Reason Why	Elinor Glyn		l
-8899	Three Weeks	Elinor Glyn		+l
-20512	Man and Maid	Elinor Glyn		l
-5310	The Point of View	Elinor Glyn		l
-11900	Elizabeth Visits America	Elinor Glyn		t
-49715	Your Affectionate Godmother	Elinor Glyn		
-17048	The Man and the Moment	Elinor Glyn		l
-21312	Glyn Severn's Schooldays	George Manville Fenn		ac
-16974	The Story of the "9th King's" in France	Enos Herbert Glynne Roberts		hz
-11624	The reflections of Ambrosine: a novel	Elinor Glyn		+l
-13530	Halcyone	Elinor Glyn		
-63453	John Law of Lauriston	A. W. Wiston-Glynn		bhi
-51644	The Vicissitudes of Evangeline	Elinor Glyn		+l
-9470	His Hour	Elinor Glyn		+l
-33632	Evangelines Genvordigheder: Til Kvinder med rødt Haar	Elinor Glyn	da	+u
-20929	Little Novels of Italy	Maurice Hewlett		+y
-41778	Epitome of the Pharmacopeia of the United States and the National Formulary	Albion Walter Hewlett and others		!
-22803	Helen Redeemed and Other Poems	Maurice Hewlett		fov
-14813	The Life and Death of Richard Yea-and-Nay	Maurice Hewlett		+h
-70205	Designs for Crazy Daisy Winder: Crochet Time Cut in Half	Esther Parnell Hewlett		+!
-18730	Lore of Proserpine	Maurice Hewlett		
-8464	Rest Harrow: A Comedy of Resolution	Maurice Hewlett		+
-3427	Kilo : being the love story of Eliph' Hewlitt, book agent	Ellis Parker Butler		lu
-65757	Last Essays of Maurice Hewlett	Maurice Hewlett		
-29868	Love and Lucy	Maurice Hewlett		+l
-61466	The Queen's Quair; or, The Six Years' Tragedy	Maurice Hewlett		+h
-45107	Frey and His Wife	Maurice Hewlett		+fhv
-21025	The Village Wife's Lament	Maurice Hewlett		+o
-29545	The Spanish Jade	Maurice Hewlett		+ahl
-23643	Gudrid the Fair: A Tale of the Discovery of America	Maurice Hewlett		+h
-8934	The Forest Lovers	Maurice Hewlett		+ahl
-15495	In a Green Shade: A Country Commentary	Maurice Hewlett		
-59963	Halfway House: A Comedy of Degrees	Maurice Hewlett		+lu
-5755	The Fool Errant	Maurice Hewlett		l
-8858	Earthwork out of Tuscany: Being Impressions and Translations of Maurice Hewlett	Maurice Hewlett		jt
-21885	The Ruinous Face	Maurice Hewlett		+fhv
-78969	A lovers' tale	Maurice Hewlett		
-54504	Master and Maid	L. Allen Harker		l
-54538	Miss Esperance and Mr Wycherly	L. Allen Harker		
-7335	Jack Harkaway and His Son's Escape from the Brigands of Greece	Bracebridge Hemyng		+a
-45523	Famous Authors (Men)	E. F. Harkins		b
-46548	Children of the Dear Cotswolds	L. Allen Harker		y
-54418	Mr. Wycherly's Wards	L. Allen Harker		+u
-46653	The Slave of the Mine; or, Jack Harkaway in 'Frisco	Bracebridge Hemyng		+a
-18609	Hark! The Herald Angels Sing	Felix Mendelssohn-Bartholdy		jr
-46588	Jack Harkaway in New York; or, The Adventures of the Travelers' Club	Bracebridge Hemyng		+au
-20320	Jack Harkaway's Boy Tinker Among The Turks	Bracebridge Hemyng		+a
-45610	Little Pilgrimages Among the Men Who Have Written Famous Books	E. F. Harkins		b
-52725	Harck Olufs aus der Insul Amron im Stifte Ripen in Jütland, gebürtig, sonderbare Avanturen, so sich mit ihm…	Otto Riese and Hark Oluf	de	abh
-65162	The Vagaries of Tod and Peter	L. Allen Harker		cu
-10396	Andy the Acrobat	Peter T. Harkness		+ac
-29945	Jan and Her Job	L. Allen Harker		+
-69340	Sard Harker: A novel	John Masefield		+!ahl
-22999	The Ffolliots of Redmarley	L. Allen Harker		
-14651	Kauppaneuvoksen härkä: Nelinäytöksinen komedia	Teuvo Pakkala	fi	du
-47100	Musta härkä	Maria Jotuni	fi	cfvx
-59012	Young Jack Harkaway Fighting the Pirates of the Red Sea	Bracebridge Hemyng		+a
-15637	Härkmanin pojat	Betty Elfving	fi	h
-76798	Tulia y.m. kuvauksia	Iivo Härkönen	fi	y
-59954	Suomen kansan peikkosatuja ynnä legendoja ja kertomussatuja	Iivo Härkönen	fi	fuvy
-65108	Salon pojat: Mäenlaskumatkoista koulutielle	Iivo Härkönen	fi	ac
-59917	Suomen kansan eläinsatuja: Ensimmäinen sarja suomalaisia satuja lapsille	Iivo Härkönen	fi	cfv
-60094	Suomen kansan seikkailusatuja	Iivo Härkönen	fi	acfv
-4470	Diana of the Crossways — Complete	George Meredith		
-3016	What Diantha Did	Charlotte Perkins Gilman		+
-16101	Diane of the Green Van	Leona Dalrymple		!al
-18842	Elizabethan Sonnet-Cycles: Delia - Diana	Henry Constable and Samuel Daniel		o
-54501	Two Dianas in Somaliland: The Record of a Shooting Trip	Agnes Herbert		!at
-66106	Tales of the Wild and the Wonderful [1867]	Mary Diana Dods		fvy
-39953	Diane de Poitiers	M. Capefigue	fr	bhj
-4467	Diana of the Crossways — Volume 3	George Meredith		
-13453	The Testing of Diana Mallory	Humphry Ward		l
-37974	Diana Tempest, Volume II	Mary Cholmondeley		+l
-66320	The Young Diana: An Experiment of the Future	Marie Corelli		
-53170	Betrayed Armenia	Diana Agabeg Apcar		h
-4468	Diana of the Crossways — Volume 4	George Meredith		
-48726	Diane of Ville Marie: A Romance of French Canada	Blanche Lucile Macdonnell		ahl
-37973	Diana Tempest, Volume I	Mary Cholmondeley		+
-37975	Diana Tempest, Volume III	Mary Cholmondeley		+l
-4469	Diana of the Crossways — Volume 5	George Meredith		
-67337	The Two Dianas, Volume 1 (of 3)	Paul Meurice		h
-4465	Diana of the Crossways — Volume 1	George Meredith		
-4466	Diana of the Crossways — Volume 2	George Meredith		
-65597	Tales of the Wild and the Wonderful [1825]	Mary Diana Dods		fvy
-33355	Oahu Traveler's guide	Bill Gleasner and Diana C. Gleasner		t
-67338	The Two Dianas, Volume 2 (of 3)	Paul Meurice		h
-67339	The Two Dianas, Volume 3 (of 3)	Paul Meurice		h
-77479	Diana: A novel	Emil Ludwig		!
-29824	Diana	Susan Warner		+
-58470	Diana Trelawny	Mrs. Oliphant		
-69885	The extraordinary confessions of Diana Please	Bernard Capes		+
-65383	Diana of Kara-Kara	Edgar Wallace		+
-65311	The Chaste Diana	L. Adams Beck		+hl
-64411	Diana degli Embriaci: Storia del XII secolo	Anton Giulio Barrili	it	ahl
-57262	Diane de Lancy; Les pretendus de la meunière	Ponson du Terrail	fr	h
-27227	Kuinka anopista päästään: Komedia yhdessä näytöksessä	Manuel Juan Diana	fi	du
-42061	The American Egypt: A Record of Travel in Yucatan	Channing Arnold and Frederick J. Tabor Frost		ht
-14325	Taboo and genetics: A study of the biological, sociological and psychological foundation of the family	Melvin M. Knight and others		!ps
-18172	This World Is Taboo	Murray Leinster		!x
-52398	Silver Queen: The Fabulous Story of Baby Doe Tabor	Caroline Bancroft		+!bh
-13876	The Great Taboo	Grant Allen		+afv
-17134	Taboo	James Branch Cabell		!fuv
-18742	Willie Mouse	Alta Tabor		+ac
-50934	Augusta Tabor: Her Side of the Scandal	Caroline Bancroft		!bh
-45297	Sota ja rauha III	Leo Tolstoy	fi	hz
-45271	Sota ja rauha I	Leo Tolstoy	fi	hz
-45284	Sota ja rauha II	Leo Tolstoy	fi	hz
-45298	Sota ja rauha IV	Leo Tolstoy	fi	hz
-53461	Ikuiseen rauhaan: Valtio-oikeudellinen tutkielma	Immanuel Kant	fi	!hq
-55356	Bolshevismi ja olot Venäjällä	K. N. Rauhala	fi	h
-20501	Kun rauhan mies sotaa kävi	Heinrich Zschokke	fi	h
-50288	Rauhaton yö: Huvinäytelmä yhdessä näytöksessä	Isidor Lundström	fi	dlu
-73934	Suomen historiallisia kertomuksia 2: Uskonpuhdistuksesta Uudenkaupungin rauhaan	Veikko Korhonen	fi	h
-50617	Maailman loppu: Romaani ankarasta elämästä avaruudessa	K. N. Rauhala	fi	x
-13874	Rauhan erakko	Juhani Aho	fi	
-3107	As We Go	Charles Dudley Warner		
-30620	Two New Pelycosaurs from the Lower Permian of Oklahoma	Richard C. Fox		!s
-50168	Vekkulit ja kekkulit: Leikki-näytelmä kahdessa näytöksessä	Antero Warelius	fi	du
-52048	Mikkelin kekkerit: Yksinäytöksinen ilveily	Vihtori Niemi	fi	du
-62956	Jed's boy: a story of adventures in the great world war	Warren Lee Goss		ah
-44265	Siipirikko: Ernst Ahlgren kirjailijana ja ihmisenä	Helmi Krohn	fi	!b
-59515	Z	Charles L. Fontenay		+!x
-36630	L'Illustration, No. 3269, 21 Octobre 1905		fr	dhj
+39971	Bonaparte in Egypt and the Egyptians of To-day	Abdullah Browne		h	
+6036	The Kasîdah of Hâjî Abdû El-Yezdî	Richard Francis Burton		oq	
+32996	The Ten-foot Chain; or, Can Love Survive the Shackles? A Unique Symposium	Achmed Abdullah and others		+!y	
+2334	The Works of Rudyard Kipling: One Volume Edition	Rudyard Kipling		+oy	
+32977	From Sea to Sea; Letters of Travel	Rudyard Kipling		t	
+2819	Barrack-room ballads	Rudyard Kipling		+o	
+30568	Kipling Stories and Poems Every Child Should Know, Book II	Rudyard Kipling		coy	
+556	Rewards and Fairies	Rudyard Kipling		+cfvy	
+16578	The Kipling Reader	Rudyard Kipling		+aoy	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
+8649	Indian Tales	Rudyard Kipling		afy	
+323	Verses 1889-1896	Rudyard Kipling		+o	
+21777	The Years Between	Rudyard Kipling		+o	
+2569	The Day's Work	Rudyard Kipling		+y	
+64638	The Irish Guards in the Great War, Volume 1 (of 2): The First Battalion	Rudyard Kipling		hz	7
+40708	Beast and Man in India	John Lockwood Kipling		fn	8
+3006	Stalky & Co.	Rudyard Kipling		+cuy	
+2876	The Light That Failed	Rudyard Kipling		+	
+7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou	
+13085	A Diversity of Creatures	Rudyard Kipling		+xy	
+54183	Le livre de la Jungle	Rudyard Kipling	fr	ac	
+6120	Soldiers Three	Rudyard Kipling		+uy	
+9790	Traffics and Discoveries	Rudyard Kipling		+y	
+12089	Letters of Travel (1892-1913)	Rudyard Kipling		t	
+2381	Actions and reactions	Rudyard Kipling		+y	2
+977	American Notes	Rudyard Kipling		t	
+27870	The Seven Seas	Rudyard Kipling		+o	
+23163	The Eyes of Asia	Rudyard Kipling		+hyz	
+2821	The story of the Gadsbys	Rudyard Kipling		+	
+29135	With the Night Mail: A Story of 2000 A.D.	Rudyard Kipling		x	
+2163	The Bridge-Builders	Rudyard Kipling		+y	
+2828	Under the Deodars	Rudyard Kipling		+y	
+72881	The Irish Guards in the Great War, Volume 2 (of 2): The Second Battalion and Appendices	Rudyard Kipling		+hz	
+45871	A Fleet in Being: Notes of Two Trips With The Channel Squadron	Rudyard Kipling		t	
+15529	Songs from Books	Rudyard Kipling		+o	
+17689	Sea Warfare	Rudyard Kipling		hz	
+2227	Soldiers Three - Part 2	Rudyard Kipling		y	
+57538	Index for Works of Rudyard Kipling	Rudyard Kipling		!	
+62346	In Black and White	Rudyard Kipling		y	
+54830	The Graves of the Fallen	Rudyard Kipling		hjz	
+28537	Soldier Stories	Rudyard Kipling		+hyz	3
+37091	A Song of the English	Rudyard Kipling		+o	4
+71002	Debits and credits	Rudyard Kipling		+y	
+2138	The Day's Work - Part 1	Rudyard Kipling		+y	
+59332	Abaft the Funnel	Rudyard Kipling		+auy	
+45008	Viidakkopoika	Rudyard Kipling	fi	ac	
+63619	Land and Sea Tales for Boys and Girls	Rudyard Kipling		acyz	
+61834	The City of Dreadful Night	Rudyard Kipling			
+60260	The Five Nations, Volume I	Rudyard Kipling		+o	
+18045	Rudyard Kipling	John Palmer		b	
+71832	Monseigneur l'Éléphant	Rudyard Kipling	fr	+auy	
+78240	Many inventions	Rudyard Kipling			
+47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a	
+62561	Letters of Marque	Rudyard Kipling		t	
+44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y	
+71738	Sous les déodars	Rudyard Kipling	fr	+wy	
+12454	France at War: On the Frontier of Civilization	Rudyard Kipling		hz	
+60261	The Five Nations, Volume II	Rudyard Kipling		+o	
+34113	An Almanac of Twelve Sports	Rudyard Kipling		o	
+62207	Simples Contes des Collines	Rudyard Kipling	fr	y	
+61218	Capitaines Courageux: Une histoire du banc de Terre-Neuve	Rudyard Kipling	fr	+a	
+53507	The New Army in Training	Rudyard Kipling		hz	
+63487	Wee Willie Winkie, and Other Stories. Volume 2 (of 2)	Rudyard Kipling		+ay	
+53585	Meren urhoja: Kertomus suurilta matalikoilta	Rudyard Kipling	fi	a	
+32991	How Shakspere Came to Write the Tempest	Rudyard Kipling			
+54408	Valittuja kertomuksia	Rudyard Kipling	fi	y	
+68189	Independence: Rectorial address delivered at St. Andrews October 10, 1923	Rudyard Kipling		q	
+72641	Actions et réactions	Rudyard Kipling	fr	+y	
+63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	y	
+74052	L'histoire des Gadsby	Rudyard Kipling	fr	+l	
+67704	Doctors	Rudyard Kipling			
+73007	Le Chat Maltais	Rudyard Kipling	fr	y	
+54398	Kertomuksia Intiasta	Rudyard Kipling	fi	y	
+72244	Lettres de voyage (1892-1913)	Rudyard Kipling	fr	t	
+73998	Le retour d'Imray	Rudyard Kipling	fr	ey	
+64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	t	
+53326	Sotilaskertomuksia	Rudyard Kipling	fi	y	
+74332	Veikeitä juttuja pienille lapsille	Rudyard Kipling	fi	!cy	
+76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	ay	
+58988	Character Sketches of Romance, Fiction, and the Drama, Vol. 4	Ebenezer Cobham Brewer			
+58596	Character Sketches of Romance, Fiction, and the Drama, Vol. 2	Ebenezer Cobham Brewer			
+11431	Character Sketches of Romance, Fiction and the Drama, Vol. 1	Ebenezer Cobham Brewer			
+20851	Character Sketches of Romance, Fiction and the Drama, Vol. 3	Ebenezer Cobham Brewer			
+40652	A Guide to the Scientific Knowledge of Things Familiar	Ebenezer Cobham Brewer		s	
+39929	A Dialogue upon the Gardens of the Right Honorouble the Lord Viscount Cobham at Stow in Buckinghamshire	William Gilpin		hjqt	
+11106	The Girl at Cobhurst	Frank R. Stockton		lu	
+27875	Teckningar och drömmar	Fredrika Charlotta Tengström Runeberg	sv	o	
+12688	Vänrikki Stoolin tarinat (suom. Cajander)	Johan Ludvig Runeberg	fi	hoz	
+28986	Young Swaigder; or, The Force of Runes, and Other Ballads	George Borrow		+fov	
+13101	Samlade arbeten II	Johan Ludvig Runeberg	sv	o	
+13100	Samlade arbeten I	Johan Ludvig Runeberg	sv	o	
+12757	Vänrikki Stoolin tarinat (suom. Manninen)	Johan Ludvig Runeberg	fi	ho	
+47985	Lyyrillisiä runoelmia 2	Johan Ludvig Runeberg	fi	o	
+20883	Lyyrillisiä runoelmia 1	Johan Ludvig Runeberg	fi	o	
+16211	Fjalar Kuningas	Johan Ludvig Runeberg	fi	o	
+52266	Sigrid Liljeholm: Roman	Fredrika Charlotta Tengström Runeberg	sv	h	
+51479	Friaren från landet: Lustspel	Johan Ludvig Runeberg	sv	+du	
+48098	En voi: Perhekuvaus kahdessa näytöksessä	Johan Ludvig Runeberg	fi	d	
+48209	Suorasanaisia runoelmia	Johan Ludvig Runeberg	fi	o	
+54356	Runeberg Suomen kansan runoilijana	Valfrid Vasenius	fi	b	
+21026	Vähemmät eepilliset runoelmat	Johan Ludvig Runeberg	fi	o	
+48145	Salaminin kuninkaat: Murhe-näytelmä viidessä näytöksessä	Johan Ludvig Runeberg	fi	d	
+47154	Hirven-hiihtäjät	Johan Ludvig Runeberg	fi	o	
+18624	Rouva Katariina Boije ja hänen tyttärensä: Kertomus ison vihan ajoilta	Fredrika Charlotta Tengström Runeberg	fi	h	
+16034	Jouluilta: Kolmilauluinen runoelma	Johan Ludvig Runeberg	fi	o	
+76343	Johan Ludvig Runeberg	Maila Talvio	fi	b	
+16071	Fredrika Runeberg	Alexandra Gripenberg	fi	b	
+20882	Nadeschda: Yhdeksän laulua	Johan Ludvig Runeberg	fi	o	
+8669	Hanna	Johan Ludvig Runeberg	fi	o	
+15987	Kuvauksia ja unelmia: Valikoima kertomuksia	Fredrika Charlotta Tengström Runeberg	fi	y	
+62540	Dikter af Alceste	Hjalmar Johannes Runeberg	sv	o	
+26621	The Story of Madras	Glyn Barlow		h	
+9809	The Price of Things	Elinor Glyn			
+40893	The Career of Katherine Bush	Elinor Glyn		l	
+42457	Owen Glyndwr and the Last Struggle for Welsh Independence	A. G. Bradley		h	3
+56043	Rock-climbing in the English Lake District	Owen Glynne Jones		ab	4
+17821	Red Hair	Elinor Glyn		+l	
+38114	Islam, Her Moral And Spiritual Value: A Rational And Pyschological Study	Arthur Glyn Leonard		pqr	
+25215	Three Things	Elinor Glyn		q	
+16692	Beyond The Rocks: A Love Story	Elinor Glyn		l	
+20718	The Damsel and the Sage: A Woman's Whimsies	Elinor Glyn		+q	
+10959	The Visits of Elizabeth	Elinor Glyn		u	
+12450	The Reason Why	Elinor Glyn		l	
+8899	Three Weeks	Elinor Glyn		+l	
+20512	Man and Maid	Elinor Glyn		l	
+5310	The Point of View	Elinor Glyn		l	
+11900	Elizabeth Visits America	Elinor Glyn		t	
+49715	Your Affectionate Godmother	Elinor Glyn			3
+17048	The Man and the Moment	Elinor Glyn		l	
+21312	Glyn Severn's Schooldays	George Manville Fenn		ac	
+16974	The Story of the "9th King's" in France	Enos Herbert Glynne Roberts		hz	
+11624	The reflections of Ambrosine: a novel	Elinor Glyn		+l	
+13530	Halcyone	Elinor Glyn			
+63453	John Law of Lauriston	A. W. Wiston-Glynn		bhi	2
+51644	The Vicissitudes of Evangeline	Elinor Glyn		+l	
+9470	His Hour	Elinor Glyn		+l	
+33632	Evangelines Genvordigheder: Til Kvinder med rødt Haar	Elinor Glyn	da	+u	
+20929	Little Novels of Italy	Maurice Hewlett		+y	
+41778	Epitome of the Pharmacopeia of the United States and the National Formulary	Albion Walter Hewlett and others		!	
+22803	Helen Redeemed and Other Poems	Maurice Hewlett		fov	
+14813	The Life and Death of Richard Yea-and-Nay	Maurice Hewlett		+h	
+70205	Designs for Crazy Daisy Winder: Crochet Time Cut in Half	Esther Parnell Hewlett		+!	6
+18730	Lore of Proserpine	Maurice Hewlett			
+8464	Rest Harrow: A Comedy of Resolution	Maurice Hewlett		+	
+3427	Kilo : being the love story of Eliph' Hewlitt, book agent	Ellis Parker Butler		lu	
+65757	Last Essays of Maurice Hewlett	Maurice Hewlett			
+29868	Love and Lucy	Maurice Hewlett		+l	
+61466	The Queen's Quair; or, The Six Years' Tragedy	Maurice Hewlett		+h	
+45107	Frey and His Wife	Maurice Hewlett		+fhv	
+21025	The Village Wife's Lament	Maurice Hewlett		+o	
+29545	The Spanish Jade	Maurice Hewlett		+ahl	
+23643	Gudrid the Fair: A Tale of the Discovery of America	Maurice Hewlett		+h	
+8934	The Forest Lovers	Maurice Hewlett		+ahl	
+15495	In a Green Shade: A Country Commentary	Maurice Hewlett			
+59963	Halfway House: A Comedy of Degrees	Maurice Hewlett		+lu	
+5755	The Fool Errant	Maurice Hewlett		l	
+8858	Earthwork out of Tuscany: Being Impressions and Translations of Maurice Hewlett	Maurice Hewlett		jt	
+21885	The Ruinous Face	Maurice Hewlett		+fhv	
+78969	A lovers' tale	Maurice Hewlett			
+54504	Master and Maid	L. Allen Harker		l	
+54538	Miss Esperance and Mr Wycherly	L. Allen Harker			
+7335	Jack Harkaway and His Son's Escape from the Brigands of Greece	Bracebridge Hemyng		+a	
+45523	Famous Authors (Men)	E. F. Harkins		b	
+46548	Children of the Dear Cotswolds	L. Allen Harker		y	
+54418	Mr. Wycherly's Wards	L. Allen Harker		+u	
+46653	The Slave of the Mine; or, Jack Harkaway in 'Frisco	Bracebridge Hemyng		+a	
+18609	Hark! The Herald Angels Sing	Felix Mendelssohn-Bartholdy		jr	
+46588	Jack Harkaway in New York; or, The Adventures of the Travelers' Club	Bracebridge Hemyng		+au	
+20320	Jack Harkaway's Boy Tinker Among The Turks	Bracebridge Hemyng		+a	
+45610	Little Pilgrimages Among the Men Who Have Written Famous Books	E. F. Harkins		b	
+52725	Harck Olufs aus der Insul Amron im Stifte Ripen in Jütland, gebürtig, sonderbare Avanturen, so sich mit ihm…	Otto Riese and Hark Oluf	de	abh	
+65162	The Vagaries of Tod and Peter	L. Allen Harker		cu	
+10396	Andy the Acrobat	Peter T. Harkness		+ac	
+29945	Jan and Her Job	L. Allen Harker		+	
+69340	Sard Harker: A novel	John Masefield		+!ahl	
+22999	The Ffolliots of Redmarley	L. Allen Harker			
+14651	Kauppaneuvoksen härkä: Nelinäytöksinen komedia	Teuvo Pakkala	fi	du	
+47100	Musta härkä	Maria Jotuni	fi	cfvx	
+59012	Young Jack Harkaway Fighting the Pirates of the Red Sea	Bracebridge Hemyng		+a	
+15637	Härkmanin pojat	Betty Elfving	fi	h	
+76798	Tulia y.m. kuvauksia	Iivo Härkönen	fi	y	
+59954	Suomen kansan peikkosatuja ynnä legendoja ja kertomussatuja	Iivo Härkönen	fi	fuvy	
+65108	Salon pojat: Mäenlaskumatkoista koulutielle	Iivo Härkönen	fi	ac	
+59917	Suomen kansan eläinsatuja: Ensimmäinen sarja suomalaisia satuja lapsille	Iivo Härkönen	fi	cfv	
+60094	Suomen kansan seikkailusatuja	Iivo Härkönen	fi	acfv	
+4470	Diana of the Crossways — Complete	George Meredith			
+3016	What Diantha Did	Charlotte Perkins Gilman		+	
+16101	Diane of the Green Van	Leona Dalrymple		!al	
+18842	Elizabethan Sonnet-Cycles: Delia - Diana	Henry Constable and Samuel Daniel		o	
+54501	Two Dianas in Somaliland: The Record of a Shooting Trip	Agnes Herbert		!at	4
+66106	Tales of the Wild and the Wonderful [1867]	Mary Diana Dods		fvy	
+39953	Diane de Poitiers	M. Capefigue	fr	bhj	
+4467	Diana of the Crossways — Volume 3	George Meredith			
+13453	The Testing of Diana Mallory	Humphry Ward		l	
+37974	Diana Tempest, Volume II	Mary Cholmondeley		+l	
+66320	The Young Diana: An Experiment of the Future	Marie Corelli			
+53170	Betrayed Armenia	Diana Agabeg Apcar		h	
+4468	Diana of the Crossways — Volume 4	George Meredith			
+48726	Diane of Ville Marie: A Romance of French Canada	Blanche Lucile Macdonnell		ahl	
+37973	Diana Tempest, Volume I	Mary Cholmondeley		+	
+37975	Diana Tempest, Volume III	Mary Cholmondeley		+l	
+4469	Diana of the Crossways — Volume 5	George Meredith			
+67337	The Two Dianas, Volume 1 (of 3)	Paul Meurice		h	
+4465	Diana of the Crossways — Volume 1	George Meredith			
+4466	Diana of the Crossways — Volume 2	George Meredith			
+65597	Tales of the Wild and the Wonderful [1825]	Mary Diana Dods		fvy	
+33355	Oahu Traveler's guide	Bill Gleasner and Diana C. Gleasner		t	3
+67338	The Two Dianas, Volume 2 (of 3)	Paul Meurice		h	
+67339	The Two Dianas, Volume 3 (of 3)	Paul Meurice		h	
+77479	Diana: A novel	Emil Ludwig		!	
+29824	Diana	Susan Warner		+	
+58470	Diana Trelawny	Mrs. Oliphant			
+69885	The extraordinary confessions of Diana Please	Bernard Capes		+	
+65383	Diana of Kara-Kara	Edgar Wallace		+	
+65311	The Chaste Diana	L. Adams Beck		+hl	
+64411	Diana degli Embriaci: Storia del XII secolo	Anton Giulio Barrili	it	ahl	
+57262	Diane de Lancy; Les pretendus de la meunière	Ponson du Terrail	fr	h	
+27227	Kuinka anopista päästään: Komedia yhdessä näytöksessä	Manuel Juan Diana	fi	du	
+42061	The American Egypt: A Record of Travel in Yucatan	Channing Arnold and Frederick J. Tabor Frost		ht	3
+14325	Taboo and genetics: A study of the biological, sociological and psychological foundation of the family	Melvin M. Knight and others		!ps	
+18172	This World Is Taboo	Murray Leinster		!x	
+52398	Silver Queen: The Fabulous Story of Baby Doe Tabor	Caroline Bancroft		+!bh	3
+13876	The Great Taboo	Grant Allen		+afv	
+17134	Taboo	James Branch Cabell		!fuv	
+18742	Willie Mouse	Alta Tabor		+ac	
+50934	Augusta Tabor: Her Side of the Scandal	Caroline Bancroft		!bh	2
+45297	Sota ja rauha III	Leo Tolstoy	fi	hz	
+45271	Sota ja rauha I	Leo Tolstoy	fi	hz	
+45284	Sota ja rauha II	Leo Tolstoy	fi	hz	
+45298	Sota ja rauha IV	Leo Tolstoy	fi	hz	
+53461	Ikuiseen rauhaan: Valtio-oikeudellinen tutkielma	Immanuel Kant	fi	!hq	
+55356	Bolshevismi ja olot Venäjällä	K. N. Rauhala	fi	h	
+20501	Kun rauhan mies sotaa kävi	Heinrich Zschokke	fi	h	
+50288	Rauhaton yö: Huvinäytelmä yhdessä näytöksessä	Isidor Lundström	fi	dlu	
+73934	Suomen historiallisia kertomuksia 2: Uskonpuhdistuksesta Uudenkaupungin rauhaan	Veikko Korhonen	fi	h	
+50617	Maailman loppu: Romaani ankarasta elämästä avaruudessa	K. N. Rauhala	fi	x	
+13874	Rauhan erakko	Juhani Aho	fi		
+3107	As We Go	Charles Dudley Warner			
+30620	Two New Pelycosaurs from the Lower Permian of Oklahoma	Richard C. Fox		!s	
+50168	Vekkulit ja kekkulit: Leikki-näytelmä kahdessa näytöksessä	Antero Warelius	fi	du	
+52048	Mikkelin kekkerit: Yksinäytöksinen ilveily	Vihtori Niemi	fi	du	
+62956	Jed's boy: a story of adventures in the great world war	Warren Lee Goss		ah	
+44265	Siipirikko: Ernst Ahlgren kirjailijana ja ihmisenä	Helmi Krohn	fi	!b	
+59515	Z	Charles L. Fontenay		+!x	
+36630	L'Illustration, No. 3269, 21 Octobre 1905		fr	dhj	4

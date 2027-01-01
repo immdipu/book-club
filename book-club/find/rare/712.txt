@@ -1,281 +1,281 @@
-21125	The Boy Patriot	Edward Sylvester Ellis		ch
-620	Sylvie and Bruno	Lewis Carroll		+cx
-23098	La Femme Abbé	Sylvain Maréchal	fr	+l
-23026	The Phantom of the River	Edward Sylvester Ellis		ah
-25966	Camp-fire and Wigwam	Edward Sylvester Ellis		ach
-21626	Adrift in the Wilds; Or, The Adventures of Two Shipwrecked Boys	Edward Sylvester Ellis		ah
-25859	The Telegraph Messenger Boy; Or, The Straight Road to Success	Edward Sylvester Ellis		ac
-48795	Sylvie and Bruno Concluded (Illustrated)	Lewis Carroll		+x
-25849	The Launch Boys' Adventures in Northern Waters	Edward Sylvester Ellis		ae
-25334	Deerfoot in The Mountains	Edward Sylvester Ellis		ac
-20778	Sylva; Or, A Discourse of Forest Trees. Vol. 1 (of 2)	John Evelyn		ns
-24857	Journeys Through Bookland, Vol. 10: The Guide	Charles Herbert Sylvester		c
-27852	Gold Dust: A Collection of Golden Counsels for the Sanctification of Daily Life	Adrien Sylvain		r
-28331	The Young Ranchers; Or, Fighting the Sioux	Edward Sylvester Ellis		ah
-21864	Journeys Through Bookland, Vol. 6	Charles Herbert Sylvester		coy
-22646	The Hunters of the Ozark	Edward Sylvester Ellis		ah
-27231	The Riflemen of the Miami	Edward Sylvester Ellis		ah
-48630	Sylvie and Bruno (Illustrated)	Lewis Carroll		+x
-54955	The Suffragette: The History of the Women's Militant Suffrage Movement, 1905-1910	E. Sylvia Pankhurst		!h
-4537	Sylvia's Lovers — Complete	Elizabeth Cleghorn Gaskell		h
-7882	The Life of Kit Carson: Hunter, Trapper, Guide, Indian Agent and Colonel U.S.A.	Edward Sylvester Ellis		abh
-49143	The Boy Hunters of Kentucky	Edward Sylvester Ellis		+ac
-17144	The House of the Vampire	George Sylvester Viereck		!w
-72223	Lolly Willowes: or, the loving huntsman	Sylvia Townsend Warner		+!
-40492	Sylvie: souvenirs du Valois	Gérard de Nerval		l
-46227	The Life and Times of Col. Daniel Boone, Hunter, Soldier, and Pioneer	Edward Sylvester Ellis		bh
-11250	Journeys Through Bookland, Vol. 5	Charles Herbert Sylvester		bco
-2123	The Crime of Sylvestre Bonnard	Anatole France		
-49139	The Life of Carmen Sylva (Queen of Roumania)	Natalie Stackelberg		bh
-24532	Journeys Through Bookland, Vol. 8	Charles Herbert Sylvester		acy
-46262	Pilgrim Sorrow: A Cycle of Tales	Carmen Sylva		+fvy
-42357	The Adventure of Princess Sylvia	A. M. Williamson		al
-26036	The Sylvan Cabin: A Centenary Ode on the Birth of Lincoln, and Other Verse	Edward Smyth Jones		!o
-48385	Sylvia Arden Decides	Margaret Piper Chalmers		+!
-42504	The Campers Out; Or, The Right Path and the Wrong	Edward Sylvester Ellis		ac
-44270	Mars and Its Mystery	Edward Sylvester Morse		sx
-48970	Across Texas	Edward Sylvester Ellis		a
-52417	Legends from River & Mountain	Carmen Sylva and Alma Strettell		+fvy
-17253	Dewey and Other Naval Commanders	Edward Sylvester Ellis		bhz
-43675	Ned in the Block-House: A Tale of Early Days in the West	Edward Sylvester Ellis		ach
-34740	Wayside and woodland trees: a pocket guide to the British sylva	Edward Step		ns
-7506	The Huge Hunter; Or, The Steam Man of the Prairies	Edward Sylvester Ellis		ax
-26639	A Brief Commentary on the Apocalypse	Sylvester Bliss		r
-42057	Bill Biddon, Trapper; or, Life in the Northwest	Edward Sylvester Ellis		a
-45970	L'âme enchantée I: Annette et Sylvie	Romain Rolland	fr	+
-16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ah
-51864	Tales, Traditions and Romance of Border and Revolutionary Times	Edward Sylvester Ellis		afhv
-39660	Sylvia & Michael: The later adventures of Sylvia Scarlett	Compton MacKenzie		!
-11978	Brave Tom; Or, The Battle That Won	Edward Sylvester Ellis		ach
-51674	From Memory's Shrine: The Reminscences of Carmen Sylva	Carmen Sylva		bh
-43079	The Boy Patrol on Guard	Edward Sylvester Ellis		ac
-5902	Journeys Through Bookland, Vol. 3	Charles Herbert Sylvester		acoy
-16472	Through Forest and Fire	Edward Sylvester Ellis		ac
-39527	The Early Life and Adventures of Sylvia Scarlett	Compton MacKenzie		+!
-11151	The Lost Trail	Edward Sylvester Ellis		al
-43218	The Boy Patrol Around the Council Fire	Edward Sylvester Ellis		ac
-712	Thomas Jefferson, a Character Sketch	Edward Sylvester Ellis		bh
-16869	Oonomoo the Huron	Edward Sylvester Ellis		ah
-29693	A Waif of the Mountains	Edward Sylvester Ellis		au
-5796	Journeys Through Bookland, Vol. 2	Charles Herbert Sylvester		+cfvy
-45192	Among the Esquimaux; or, Adventures under the Arctic Circle	Edward Sylvester Ellis		a
-56238	Deerfoot on the Prairies	Edward Sylvester Ellis		ac
-5828	In the Pecos Country	Edward Sylvester Ellis		ah
-11337	Cowmen and Rustlers: A Story of the Wyoming Cattle Ranges	Edward Sylvester Ellis		a
-31421	Through Apache Land	Edward Sylvester Ellis		ah
-50823	The Flying Boys in the Sky	Edward Sylvester Ellis		ac
-4534	Sylvia's Lovers — Volume 1	Elizabeth Cleghorn Gaskell		h
-7013	Journeys Through Bookland, Vol. 4	Charles Herbert Sylvester		co
-4535	Sylvia's Lovers — Volume 2	Elizabeth Cleghorn Gaskell		hl
-41777	Blazing Arrow: A Tale of the Frontier	Edward Sylvester Ellis		a
-41434	The Launch Boys' Cruise in the Deerfoot	Edward Sylvester Ellis		a
-5807	Sylvia's Marriage: A Novel	Upton Sinclair		+!
-4536	Sylvia's Lovers — Volume 3	Elizabeth Cleghorn Gaskell		l
-16855	The Land of Mystery	Edward Sylvester Ellis		a
-41784	Wyoming	Edward Sylvester Ellis		ah
-14647	The Cave in the Mountain	Edward Sylvester Ellis		a
-30335	The Wilderness Fugitives	Edward Sylvester Ellis		ah
-30212	The Great Cattle Trail	Edward Sylvester Ellis		a
-20223	Two Boys in Wyoming: A Tale of Adventure	Edward Sylvester Ellis		a
-7493	The Daughter of the Chieftain : the Story of an Indian Girl	Edward Sylvester Ellis		h
-33960	What a Young Husband Ought to Know	Sylvanus Stall		
-59002	Outdoor Life and Indian Stories	Edward Sylvester Ellis		chn
-52775	Ellis's Primary Physiology; Or, Good Health for Boys and Girls	Edward Sylvester Ellis		+c
-59853	A Young Hero; Or, Fighting to Win	Edward Sylvester Ellis		ac
-32355	With the Children on Sundays	Sylvanus Stall		cr
-49860	The Smuggler of King's Cove; or, The Old Chapel Mystery	Sylvanus Cobb		+ae
-31731	Aus meinem Königreich: Tales from the Carpathian Mountains	Carmen Sylva		+fv
-24097	The Story of Red Feather: A Tale of the American Frontier	Edward Sylvester Ellis		ah
-68625	The red wizard, or, the cave captive	Edward Sylvester Ellis		a
-28663	The Ranger; Or, The Fugitives of the Border	Edward Sylvester Ellis		ah
-66331	A Treatise on Bread, and Bread-making	Sylvester Graham		hk
-48533	Sweet Hours	Carmen Sylva		+o
-29892	Up the Forked River; Or, Adventures in South America	Edward Sylvester Ellis		a
-51297	The Pilot and the Bushman	Sylvia Jacobs		x
-65487	Lightning Jo, the Terror of the Santa Fe Trail: A Tale of the Present Day	Edward Sylvester Ellis		ah
-76846	The three sphinxes, and other poems	George Sylvester Viereck		!o
-65923	Little Rifle; or, The Young Fur Hunters	Edward Sylvester Ellis		ac
-55930	Section-Cutting	Sylvester Marsh		s
-60633	Wolf Ear the Indian: A story of the great uprising of 1890-91	Edward Sylvester Ellis		ah
-29667	Adrift on the Pacific: A Boys [sic] Story of the Sea and its Perils	Edward Sylvester Ellis		a
-69168	The phantom hunter; or, love after death	Edward Sylvester Ellis		ehl
-68482	Mad Anthony's scouts; or, The rangers of Kentucky	Edward Sylvester Ellis		ah
-63365	The Flying Boys to the Rescue	Edward Sylvester Ellis		ac
-61984	Sylvia: A Novel	Upton Sinclair		+!l
-72501	Alden the Pony Express rider: or, Racing for life	Edward Sylvester Ellis		ah
-58422	Seth Jones; or, The Captives of the Frontier	Edward Sylvester Ellis		+ah
-25839	Apologues modernes, à l'usage du Dauphin	Sylvain Maréchal	fr	+fv
-26124	Le jugement dernier des rois	Sylvain Maréchal	fr	+d
-66309	The Three Trappers; or, The Apache Chief's Ruse	Edward Sylvester Ellis		a
-66085	Old Ruff, the Trapper; or, The Young Fur-Hunters	Edward Sylvester Ellis		a
-63868	The Boy Miners; Or, The Enchanted Island, A Tale of the Yellowstone Country	Edward Sylvester Ellis		a
-57699	The Young Scout: The Story of a West Point Lieutenant	Edward Sylvester Ellis		a
-2382	Memoir of the Proposed Territory of Arizona	Sylvester Mowry		h
-69696	The Star of India	Edward Sylvester Ellis		ahl
-68931	Colonel Crockett, the Texan trailer	Edward Sylvester Ellis		ah
-61627	Au pays de Sylvie	Marcel Boulenger	fr	
-66335	Wetzel, the Scout; or, The Captives of the Wilderness	Edward Sylvester Ellis		ah
-13174	Sylvi; Kovan onnen lapsia	Minna Canth	fi	d
-14698	Ranching for Sylvia	Harold Bindloss		+l
-60886	Time Payment	Sylvia Jacobs		+xy
-24573	Projet d'une loi portant défense d'apprendre à lire aux femmes	Sylvain Maréchal	fr	
-66157	Joe Napyank; or, The River Rifles	Edward Sylvester Ellis		+ah
-66405	Annette and Sylvie: Being Volume One of The Soul Enchanted	Romain Rolland		+!
-34681	The Frontier Angel: A Romance of Kentucky Rangers' Life	Edward Sylvester Ellis		+ahl
-61006	Young Man from Elsewhen	Sylvia Jacobs		+x
-59147	The Forest Monster; or, Lamora, the Maid of the Canon	Edward Sylvester Ellis		al
-65764	Intiaanin kiitollisuus: Seikkailuja kaukaisessa lännessä	Edward Sylvester Ellis	fi	ah
-73999	Belle Sylvie	Charles Silvestre	fr	+h
-78346	La captive des Mohawks	Edward Sylvester Ellis	fr	
-60539	Virran kummitus: Kertomus intiaanimetsistä	Edward Sylvester Ellis	fi	ah
-77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr	
-20923	A Negro Explorer at the North Pole	Matthew Alexander Henson		abht
-68142	From North Pole to Equator: Studies of Wild Life and Scenes in Many Lands	Alfred Edmund Brehm		nt
-294	The Captain of the Polestar, and Other Tales	Arthur Conan Doyle		ay
-34705	Russian Fairy Tales from the Skazki of Polevoi	P. Polevoi		+fv
-18975	The North Pole: Its Discovery in 1909 under the auspices of the Peary Arctic Club	Robert E. Peary		!aht
-3414	The South Pole; an account of the Norwegian Antarctic expedition in the "Fram," 1910-1912 — Volume 1	Roald Amundsen		aht
-15777	A Voyage Towards the South Pole and Round the World, Volume 1	James Cook		aht
-15869	A Voyage Towards the South Pole and Round the World Volume 2	James Cook		ht
-54484	Cardinal Pole; Or, The Days of Philip and Mary: An Historical Romance	William Harrison Ainsworth		h
-36962	My attainment of the Pole: being the record of the expedition that first reached the boreal center, 1907-1909…	Frederick Albert Cook		abht
-20709	From Pole to Pole: A Book for Young People	Sven Anders Hedin		act
-3415	The South Pole; an account of the Norwegian antarctic expedition in the "Fram," 1910-1912 — Volume 2	Roald Amundsen		aht
-19925	At the Sign of the Barber's Pole: Studies In Hirsute History	William Andrews		h
-52462	Round About the North Pole	W. J. Gordon		aht
-38296	Wild Adventures round the Pole	Gordon Stables		a
-38698	Dal mio verziere : saggi di polemica e di critica	Jolanda	it	
-39013	North-Pole Voyages	Zachariah Atwell Mudge		aht
-50976	The Siege and Conquest of the North Pole	George Bryce		ah
-21733	The Giant of the North: Pokings Round the Pole	R. M. Ballantyne		a
-51918	Pole Baker: A Novel	Will N. Harben		+
-19731	Under the Ocean to the South Pole; Or, the Strange Cruise of the Submarine Wonder	Roy Rockwood		+ax
-54073	Frank Reade Jr.'s Submarine Boat; or, to the North Pole Under the Ice.	Luis Senarens		+ax
-68906	Nearest the Pole	Robert E. Peary		aht
-38968	First at the North Pole; Or, Two Boys in the Arctic Circle	Edward Stratemeyer		+ac
-54333	Miriam: A Tale of Pole Moor and the Greenfield Hills	D. F. E. Sykes		+h
-22759	The English at the North Pole	Jules Verne		ax
-49811	The Mentor: The Conquest of the Poles, Serial No. 37	Robert E. Peary		aht
-66680	The flowering plants of South Africa; vol. 3	I. B. Pole Evans		!jns
-43698	Les français au pôle Nord	Louis Boussenard	fr	a
-76601	The flowering plants of South Africa; vol. 5	I. B. Pole Evans		!ns
-46357	L'expédition de la Jeannette au pôle Nord, racontée par tous les membres de l'expédition - volume 1		fr	ht
-43734	Relation d'un voyage du Pole Arctique au Pole Antarctique par le centre du monde		fr	at
-56696	Arqtiq: A Study of the Marvels at the North Pole	Anna Adolph		+ax
-69947	The flowering plants of South Africa; vol. 4	I. B. Pole Evans		!ns
-67913	My Northern Exposure: The Kawa at the Pole	George S. Chappell		au
-8919	Pole Poppenspäler: Novelle	Theodor Storm	de	
-60242	The Purchase of the North Pole	Jules Verne		ax
-70061	En avion vers le pôle nord	Roald Amundsen	fr	!aht
-54963	L'expédition de la Jeannette au pôle Nord, racontée par tous les membres de l'expédition - volume 2		fr	aht
-39224	Ειρηνικά	Ioannes Polemes	el	o
-14665	Through the Air to the North Pole	Roy Rockwood		+ax
-72957	The aristocrats: being the impressions of the Lady Helen Pole during her sojourn in the Great North Woods as…	Gertrude Franklin Horn Atherton		
-72169	Le peuple du Pôle	Charles Derennes	fr	a
-61181	Vers le pôle	Fridtjof Nansen	fr	aht
-15908	Johdanto Suomen kirjallishistoriaan	Rietrik Polén	fi	h
-74509	D'Europe en Amérique par le pôle nord: voyage du dirigeable "Norge"	Roald Amundsen and Lincoln Ellsworth	fr	
-77580	Lost in the land of ice: or, Daring adventures around the South Pole	Edward Stratemeyer		
-32870	Guelfos e Gibelinos: Tentativa critica sobre a actual polemica litteraria	Eduardo Augusto Vidal	pt	
-31438	Ο Βασιλιάς Ανήλιαγος	Ioannes Polemes	el	d
-62699	Ei rahallakaan: Kertomus	P. Polevoi	fi	
-78323	Dark power	Elisabeth Sanxay Holding		
-75147	The collected stories of Elisabeth Sanxay Holding from Munsey's Magazine, 1920-1928	Elisabeth Sanxay Holding		+y
-68802	Invincible Minnie	Elisabeth Sanxay Holding		+
-68800	Angelica	Elisabeth Sanxay Holding		+
-67429	The Thing Beyond Reason	Elisabeth Sanxay Holding		+e
-70237	The unlit lamp: A study in inter-actions	Elisabeth Sanxay Holding		+l
-68767	Rosaleen among the artists	Elisabeth Sanxay Holding		+
-67376	That's Not Love	Elisabeth Sanxay Holding		+
-67411	Blotted Out	Elisabeth Sanxay Holding		+e
-67254	Out of the Woods	Elisabeth Sanxay Holding		+
-67373	The Worst Joke in the World	Elisabeth Sanxay Holding		+y
-67266	Dogs Always Know	Elisabeth Sanxay Holding		+luy
-30560	Music: An Art and a Language	Walter Raymond Spalding		!j
-21045	Education and the Higher Life	John Lancaster Spalding		qr
-10028	Spalding's Official Baseball Guide - 1913			h
-12890	Elizabethan Demonology	Thomas Alfred Spalding		h
-35631	A Letter on Shakspere's Authorship of The Two Noble Kinsmen	William Spalding		
-9916	Spalding's Baseball Guide and Official League Book for 1895			h
-9477	Spalding's Baseball Guide and Official League Book for 1889			+h
-39829	The Toy Shop: A Romantic Story of Lincoln the Man	Margarita Spalding Gerry		+h
-19452	Le Petit Nord	Anne Grenfell and Katie Spalding		bt
-60403	The Japan expedition. Japan and around the world	J. W. Spalding		ht
-34257	Means and Ends of Education	John Lancaster Spalding		q
-36042	The Cave by the Beech Fork: A Story of Kentucky—1815	Henry S. Spalding		+ah
-61577	The Tahquitch Maiden: A Tale of the San Jacintos	Phebe Estelle Spalding		+afv
-31183	Rembrandt, With a Complete List of His Etchings	Arthur Mayger Hind		+!bj
-22690	Rembrandt and His Works	John Burnet		bj
-20607	Rembrandt	Jozef Israëls		bj
-26496	Rembrandt's Etching Technique: An Example	Peter Morse		j
-32661	Rembrandt van Rijn	Malcolm Bell		bj
-30895	Rembrandt and His Etchings	Louis A. Holman		+!bj
-52178	The Mentor: Rembrandt, Vol. 4, Num. 20, Serial No. 120, December 1, 1916	John C. Van Dyke		bj
-17708	Gaspard de la nuit: Fantaisies à la manière de Rembrandt et de Callot	Aloysius Bertrand	fr	o
-31127	Rembrandt's Amsterdam	Frits Lugt		!hj
-17215	Rembrandt	Mortimer Menpes		bj
-19602	Rembrandt	Estelle M. Hurll		hj
-48915	Account of the Skeleton of the Mammoth	Rembrandt Peale		hs
-71880	Pinocchio under the sea	Gemma Mongiardini-Rembadi		+!ac
-35030	Rembrandt	H. Knackfuss	de	bhj
-73268	Rembrandt	Kurt Pfister	de	bj
-11286	Meesterstukken van Rembrandt Harmensz. Van Rijn	G. Kielder	nl	j
-75668	The strange career of the Chevalier d'Eon de Beaumont: Minister plenipotentiary from France to Great Britain…	J. Buchan Telfer		bh
-8103	Moral Philosophy: Ethics, Deontology and Natural Law	Joseph Rickaby		q
-75490	D'Eon de Beaumont, his life and times: Compiled chiefly from unpublished papers and letters	Octave Homberg and Fernand Jousselin		bh
-66483	Un aventurier au XVIII siècle: Le chevalier d'Éon (1728-1810)	Octave Homberg and Fernand Jousselin	fr	bh
-34128	Sir James Young Simpson and Chloroform (1811-1870)	H. Laing Gordon		bh
-37389	Chlorination of Water	Joseph Race		s
-70723	Drugs that enslave: The opium, morphine, chloral and hashisch habits	H. H. Kane		
-15448	Elizabethan Sonnet Cycles: Idea, Fidesa and Chloris	Michael Drayton and others		o
-68315	On chloroform and other anæsthetics: their action and administration	John Snow		bh
-55639	Les pastorales de Longus, ou Daphnis et Chloé	Longus	fr	fhlv
-4494	The Tale of Chloe: An Episode in the History of Beau Beamish	George Meredith		+l
-67920	A Further Investigation of the Symmetrical Chloride of Paranitroorthosulphobenzoic Acid	William Edwards Henderson		s
-37791	Η νεράιδα του Πάγου	H. C. Andersen	el	+cfv
-32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c
-22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h
-25343	Onderweg in Tunis	Bellonie Chantre	nl	t
-17337	Onder Moeders Vleugels	Louisa May Alcott	nl	c
-11205	20.000 Mijlen onder Zee: Oostelijk Halfrond	Jules Verne	nl	ax
-11393	20.000 Mijlen onder Zee: Westelijk Halfrond	Jules Verne	nl	ax
-33993	Onder de koppensnellers op Borneo	Jan Oost	nl	ah
-41439	De onderaardsche reis van Klaas Klim	Ludvig Holberg	nl	x
-8468	De ondergang der Eerste Wareld	Willem Bilderdijk	nl	fov
-70804	Lord Lister No. 0021: Onder de puinhoopen van Messina	Kurt Matull and Theo von Blankensee	nl	ae
-24115	Onder den rook der mijn	Felix Rutten	nl	+!
-36973	Onder de Mooren: Avontuurlijke reizen door alle werelddeelen	J. Hendrik van Balen	nl	at
-78835	Het onderwijzeresje	Felicie Jehu	nl	
-41642	The Court of Cacus; Or, The Story of Burke and Hare	Alexander Leighton		h
-52492	James Watt und die Erfindung der Dampfmaschine	Georg Biedenkapp	de	bh
-51851	Modernste Kriegswaffen - alte Erfindungen	Franz M. Feldhaus	de	!fhvz
-54296	The German Army in Belgium, the White Book of May 1915	Germany. Auswärtiges Amt		hz
-48231	Het Duitsche Witboek: Documenten aangaande het uitbreken van den oorlog	Germany. Auswärtiges Amt	nl	hz
-24089	The Five Jars	M. R. James		+x
-72251	Egalité des hommes et des femmes: A la Reyne	Marie Le Jars de Gournay	fr	q
-36371	L'art du taupier; ou, méthode amusante et infaillible de prendre les taupes	M. Dralet	fr	n
-42820	Notes and Queries, Number 242, June 17, 1854			h
-71982	The Cornhill Magazine (vol. XLI, no. 242 new series, August 1916)			y
-50691	Ameisenbüchlein; oder, Anweisung zu einer vernünftigen Erziehung der Erzieher	Christian Gotthilf Salzmann	de	
-53973	Max Butziwackel der Ameisenkaiser: Ein Buch für Kinder und große Leute	Vamba	de	+c
-75185	Der Ameisenlöwe: eine biologische, tierpsychologische und reflexbiologische Untersuchung	Franz Doflein	de	s
-25197	Mentana e il dito di Dio	Ernesto Pozzi	it	bh
-47066	Chambers's Journal of Popular Literature, Science, and Art, No. 693			
-73590	Rahab	Waldo David Frank		+!
-48069	Raha: Romaani	Émile Zola	fi	
-52369	Hakalan rahat: Näytelmä kahdessa näytöksessä	Armas E. Turunen	fi	d
-47863	Kahden taalarin raha	A. E. Ingman	fi	afv
-68191	Aarne herran rahat: Kertomus	Selma Lagerlöf	fi	
-54556	Rahanvaihtajat	Upton Sinclair	fi	!
-73598	Rahanhimo: Näytelmä kolmessa näytöksessä	Jeanette Stjernström and Louise Stjernström	fi	d
-28159	Rahan valtaa: Huvinäytelmä 1:ssä näytöksessä	Emmi Haapanen	fi	d
-76271	Pyhä Yrjänä, eli Runous, rakkaus ja raha: kolminäytöksinen huvinäytelmä	Lauri Haarla	fi	du
-39034	Rahaa: Romaani	Victoria Benedictsson	fi	!
-14386	Rahan orja	Eino Leino	fi	
-77813	Enon rahat: Huvinäytelmä 3:ssa näytöksessä	Théodore Barrière	fi	
-28685	Kuuriruhtinas ja Raharuhtinas	L. Mühlbach	fi	h
-68183	A világegyetem élete és megismerésének története a legrégibb időtől napjainkig	Svante Arrhenius	hu	hs
-15764	Kullankaivajat ja indiaanit: Kertomus Pohjois-Meksikosta	Mayne Reid	fi	ah
-67782	Billy ja etsivä: Seikkailuromaani Meksikon sodista	Edgar Rice Burroughs	fi	a
-64617	Valkoinen päällikkö: Kertomus Pohjois-Meksikosta	Mayne Reid	fi	ah
-32194	Alda: L'Esclave Bretonne	Agnes Strickland	fr	h
+21125	The Boy Patriot	Edward Sylvester Ellis		ch	
+620	Sylvie and Bruno	Lewis Carroll		+cx	
+23098	La Femme Abbé	Sylvain Maréchal	fr	+l	
+23026	The Phantom of the River	Edward Sylvester Ellis		ah	
+25966	Camp-fire and Wigwam	Edward Sylvester Ellis		ach	
+21626	Adrift in the Wilds; Or, The Adventures of Two Shipwrecked Boys	Edward Sylvester Ellis		ah	
+25859	The Telegraph Messenger Boy; Or, The Straight Road to Success	Edward Sylvester Ellis		ac	
+48795	Sylvie and Bruno Concluded (Illustrated)	Lewis Carroll		+x	6
+25849	The Launch Boys' Adventures in Northern Waters	Edward Sylvester Ellis		ae	
+25334	Deerfoot in The Mountains	Edward Sylvester Ellis		ac	
+20778	Sylva; Or, A Discourse of Forest Trees. Vol. 1 (of 2)	John Evelyn		ns	
+24857	Journeys Through Bookland, Vol. 10: The Guide	Charles Herbert Sylvester		c	3
+27852	Gold Dust: A Collection of Golden Counsels for the Sanctification of Daily Life	Adrien Sylvain		r	
+28331	The Young Ranchers; Or, Fighting the Sioux	Edward Sylvester Ellis		ah	
+21864	Journeys Through Bookland, Vol. 6	Charles Herbert Sylvester		coy	6
+22646	The Hunters of the Ozark	Edward Sylvester Ellis		ah	
+27231	The Riflemen of the Miami	Edward Sylvester Ellis		ah	
+48630	Sylvie and Bruno (Illustrated)	Lewis Carroll		+x	4
+54955	The Suffragette: The History of the Women's Militant Suffrage Movement, 1905-1910	E. Sylvia Pankhurst		!h	4
+4537	Sylvia's Lovers — Complete	Elizabeth Cleghorn Gaskell		h	
+7882	The Life of Kit Carson: Hunter, Trapper, Guide, Indian Agent and Colonel U.S.A.	Edward Sylvester Ellis		abh	
+49143	The Boy Hunters of Kentucky	Edward Sylvester Ellis		+ac	
+17144	The House of the Vampire	George Sylvester Viereck		!w	
+72223	Lolly Willowes: or, the loving huntsman	Sylvia Townsend Warner		+!	
+40492	Sylvie: souvenirs du Valois	Gérard de Nerval		l	
+46227	The Life and Times of Col. Daniel Boone, Hunter, Soldier, and Pioneer	Edward Sylvester Ellis		bh	
+11250	Journeys Through Bookland, Vol. 5	Charles Herbert Sylvester		bco	
+2123	The Crime of Sylvestre Bonnard	Anatole France			
+49139	The Life of Carmen Sylva (Queen of Roumania)	Natalie Stackelberg		bh	
+24532	Journeys Through Bookland, Vol. 8	Charles Herbert Sylvester		acy	6
+46262	Pilgrim Sorrow: A Cycle of Tales	Carmen Sylva		+fvy	
+42357	The Adventure of Princess Sylvia	A. M. Williamson		al	
+26036	The Sylvan Cabin: A Centenary Ode on the Birth of Lincoln, and Other Verse	Edward Smyth Jones		!o	
+48385	Sylvia Arden Decides	Margaret Piper Chalmers		+!	
+42504	The Campers Out; Or, The Right Path and the Wrong	Edward Sylvester Ellis		ac	
+44270	Mars and Its Mystery	Edward Sylvester Morse		sx	
+48970	Across Texas	Edward Sylvester Ellis		a	
+52417	Legends from River & Mountain	Carmen Sylva and Alma Strettell		+fvy	
+17253	Dewey and Other Naval Commanders	Edward Sylvester Ellis		bhz	4
+43675	Ned in the Block-House: A Tale of Early Days in the West	Edward Sylvester Ellis		ach	
+34740	Wayside and woodland trees: a pocket guide to the British sylva	Edward Step		ns	36
+7506	The Huge Hunter; Or, The Steam Man of the Prairies	Edward Sylvester Ellis		ax	
+26639	A Brief Commentary on the Apocalypse	Sylvester Bliss		r	
+42057	Bill Biddon, Trapper; or, Life in the Northwest	Edward Sylvester Ellis		a	
+45970	L'âme enchantée I: Annette et Sylvie	Romain Rolland	fr	+	
+16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ah	
+51864	Tales, Traditions and Romance of Border and Revolutionary Times	Edward Sylvester Ellis		afhv	3
+39660	Sylvia & Michael: The later adventures of Sylvia Scarlett	Compton MacKenzie		!	
+11978	Brave Tom; Or, The Battle That Won	Edward Sylvester Ellis		ach	
+51674	From Memory's Shrine: The Reminscences of Carmen Sylva	Carmen Sylva		bh	2
+43079	The Boy Patrol on Guard	Edward Sylvester Ellis		ac	
+5902	Journeys Through Bookland, Vol. 3	Charles Herbert Sylvester		acoy	
+16472	Through Forest and Fire	Edward Sylvester Ellis		ac	
+39527	The Early Life and Adventures of Sylvia Scarlett	Compton MacKenzie		+!	
+11151	The Lost Trail	Edward Sylvester Ellis		al	
+43218	The Boy Patrol Around the Council Fire	Edward Sylvester Ellis		ac	
+712	Thomas Jefferson, a Character Sketch	Edward Sylvester Ellis		bh	
+16869	Oonomoo the Huron	Edward Sylvester Ellis		ah	
+29693	A Waif of the Mountains	Edward Sylvester Ellis		au	
+5796	Journeys Through Bookland, Vol. 2	Charles Herbert Sylvester		+cfvy	
+45192	Among the Esquimaux; or, Adventures under the Arctic Circle	Edward Sylvester Ellis		a	
+56238	Deerfoot on the Prairies	Edward Sylvester Ellis		ac	
+5828	In the Pecos Country	Edward Sylvester Ellis		ah	
+11337	Cowmen and Rustlers: A Story of the Wyoming Cattle Ranges	Edward Sylvester Ellis		a	
+31421	Through Apache Land	Edward Sylvester Ellis		ah	
+50823	The Flying Boys in the Sky	Edward Sylvester Ellis		ac	
+4534	Sylvia's Lovers — Volume 1	Elizabeth Cleghorn Gaskell		h	
+7013	Journeys Through Bookland, Vol. 4	Charles Herbert Sylvester		co	
+4535	Sylvia's Lovers — Volume 2	Elizabeth Cleghorn Gaskell		hl	
+41777	Blazing Arrow: A Tale of the Frontier	Edward Sylvester Ellis		a	
+41434	The Launch Boys' Cruise in the Deerfoot	Edward Sylvester Ellis		a	
+5807	Sylvia's Marriage: A Novel	Upton Sinclair		+!	
+4536	Sylvia's Lovers — Volume 3	Elizabeth Cleghorn Gaskell		l	
+16855	The Land of Mystery	Edward Sylvester Ellis		a	
+41784	Wyoming	Edward Sylvester Ellis		ah	
+14647	The Cave in the Mountain	Edward Sylvester Ellis		a	
+30335	The Wilderness Fugitives	Edward Sylvester Ellis		ah	
+30212	The Great Cattle Trail	Edward Sylvester Ellis		a	
+20223	Two Boys in Wyoming: A Tale of Adventure	Edward Sylvester Ellis		a	
+7493	The Daughter of the Chieftain : the Story of an Indian Girl	Edward Sylvester Ellis		h	
+33960	What a Young Husband Ought to Know	Sylvanus Stall			
+59002	Outdoor Life and Indian Stories	Edward Sylvester Ellis		chn	11
+52775	Ellis's Primary Physiology; Or, Good Health for Boys and Girls	Edward Sylvester Ellis		+c	
+59853	A Young Hero; Or, Fighting to Win	Edward Sylvester Ellis		ac	
+32355	With the Children on Sundays	Sylvanus Stall		cr	3
+49860	The Smuggler of King's Cove; or, The Old Chapel Mystery	Sylvanus Cobb		+ae	
+31731	Aus meinem Königreich: Tales from the Carpathian Mountains	Carmen Sylva		+fv	
+24097	The Story of Red Feather: A Tale of the American Frontier	Edward Sylvester Ellis		ah	
+68625	The red wizard, or, the cave captive	Edward Sylvester Ellis		a	
+28663	The Ranger; Or, The Fugitives of the Border	Edward Sylvester Ellis		ah	
+66331	A Treatise on Bread, and Bread-making	Sylvester Graham		hk	
+48533	Sweet Hours	Carmen Sylva		+o	
+29892	Up the Forked River; Or, Adventures in South America	Edward Sylvester Ellis		a	
+51297	The Pilot and the Bushman	Sylvia Jacobs		x	
+65487	Lightning Jo, the Terror of the Santa Fe Trail: A Tale of the Present Day	Edward Sylvester Ellis		ah	
+76846	The three sphinxes, and other poems	George Sylvester Viereck		!o	
+65923	Little Rifle; or, The Young Fur Hunters	Edward Sylvester Ellis		ac	
+55930	Section-Cutting	Sylvester Marsh		s	
+60633	Wolf Ear the Indian: A story of the great uprising of 1890-91	Edward Sylvester Ellis		ah	
+29667	Adrift on the Pacific: A Boys [sic] Story of the Sea and its Perils	Edward Sylvester Ellis		a	
+69168	The phantom hunter; or, love after death	Edward Sylvester Ellis		ehl	
+68482	Mad Anthony's scouts; or, The rangers of Kentucky	Edward Sylvester Ellis		ah	
+63365	The Flying Boys to the Rescue	Edward Sylvester Ellis		ac	
+61984	Sylvia: A Novel	Upton Sinclair		+!l	
+72501	Alden the Pony Express rider: or, Racing for life	Edward Sylvester Ellis		ah	
+58422	Seth Jones; or, The Captives of the Frontier	Edward Sylvester Ellis		+ah	
+25839	Apologues modernes, à l'usage du Dauphin	Sylvain Maréchal	fr	+fv	
+26124	Le jugement dernier des rois	Sylvain Maréchal	fr	+d	
+66309	The Three Trappers; or, The Apache Chief's Ruse	Edward Sylvester Ellis		a	
+66085	Old Ruff, the Trapper; or, The Young Fur-Hunters	Edward Sylvester Ellis		a	
+63868	The Boy Miners; Or, The Enchanted Island, A Tale of the Yellowstone Country	Edward Sylvester Ellis		a	
+57699	The Young Scout: The Story of a West Point Lieutenant	Edward Sylvester Ellis		a	
+2382	Memoir of the Proposed Territory of Arizona	Sylvester Mowry		h	
+69696	The Star of India	Edward Sylvester Ellis		ahl	
+68931	Colonel Crockett, the Texan trailer	Edward Sylvester Ellis		ah	
+61627	Au pays de Sylvie	Marcel Boulenger	fr		
+66335	Wetzel, the Scout; or, The Captives of the Wilderness	Edward Sylvester Ellis		ah	
+13174	Sylvi; Kovan onnen lapsia	Minna Canth	fi	d	
+14698	Ranching for Sylvia	Harold Bindloss		+l	
+60886	Time Payment	Sylvia Jacobs		+xy	
+24573	Projet d'une loi portant défense d'apprendre à lire aux femmes	Sylvain Maréchal	fr		
+66157	Joe Napyank; or, The River Rifles	Edward Sylvester Ellis		+ah	
+66405	Annette and Sylvie: Being Volume One of The Soul Enchanted	Romain Rolland		+!	
+34681	The Frontier Angel: A Romance of Kentucky Rangers' Life	Edward Sylvester Ellis		+ahl	
+61006	Young Man from Elsewhen	Sylvia Jacobs		+x	
+59147	The Forest Monster; or, Lamora, the Maid of the Canon	Edward Sylvester Ellis		al	
+65764	Intiaanin kiitollisuus: Seikkailuja kaukaisessa lännessä	Edward Sylvester Ellis	fi	ah	
+73999	Belle Sylvie	Charles Silvestre	fr	+h	
+78346	La captive des Mohawks	Edward Sylvester Ellis	fr		2
+60539	Virran kummitus: Kertomus intiaanimetsistä	Edward Sylvester Ellis	fi	ah	
+77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr		
+20923	A Negro Explorer at the North Pole	Matthew Alexander Henson		abht	
+68142	From North Pole to Equator: Studies of Wild Life and Scenes in Many Lands	Alfred Edmund Brehm		nt	23
+294	The Captain of the Polestar, and Other Tales	Arthur Conan Doyle		ay	
+34705	Russian Fairy Tales from the Skazki of Polevoi	P. Polevoi		+fv	
+18975	The North Pole: Its Discovery in 1909 under the auspices of the Peary Arctic Club	Robert E. Peary		!aht	42
+3414	The South Pole; an account of the Norwegian Antarctic expedition in the "Fram," 1910-1912 — Volume 1	Roald Amundsen		aht	
+15777	A Voyage Towards the South Pole and Round the World, Volume 1	James Cook		aht	
+15869	A Voyage Towards the South Pole and Round the World Volume 2	James Cook		ht	
+54484	Cardinal Pole; Or, The Days of Philip and Mary: An Historical Romance	William Harrison Ainsworth		h	
+36962	My attainment of the Pole: being the record of the expedition that first reached the boreal center, 1907-1909…	Frederick Albert Cook		abht	4
+20709	From Pole to Pole: A Book for Young People	Sven Anders Hedin		act	4
+3415	The South Pole; an account of the Norwegian antarctic expedition in the "Fram," 1910-1912 — Volume 2	Roald Amundsen		aht	
+19925	At the Sign of the Barber's Pole: Studies In Hirsute History	William Andrews		h	4
+52462	Round About the North Pole	W. J. Gordon		aht	7
+38296	Wild Adventures round the Pole	Gordon Stables		a	
+38698	Dal mio verziere : saggi di polemica e di critica	Jolanda	it		
+39013	North-Pole Voyages	Zachariah Atwell Mudge		aht	
+50976	The Siege and Conquest of the North Pole	George Bryce		ah	
+21733	The Giant of the North: Pokings Round the Pole	R. M. Ballantyne		a	
+51918	Pole Baker: A Novel	Will N. Harben		+	
+19731	Under the Ocean to the South Pole; Or, the Strange Cruise of the Submarine Wonder	Roy Rockwood		+ax	
+54073	Frank Reade Jr.'s Submarine Boat; or, to the North Pole Under the Ice.	Luis Senarens		+ax	
+68906	Nearest the Pole	Robert E. Peary		aht	17
+38968	First at the North Pole; Or, Two Boys in the Arctic Circle	Edward Stratemeyer		+ac	
+54333	Miriam: A Tale of Pole Moor and the Greenfield Hills	D. F. E. Sykes		+h	
+22759	The English at the North Pole	Jules Verne		ax	
+49811	The Mentor: The Conquest of the Poles, Serial No. 37	Robert E. Peary		aht	
+66680	The flowering plants of South Africa; vol. 3	I. B. Pole Evans		!jns	6
+43698	Les français au pôle Nord	Louis Boussenard	fr	a	6
+76601	The flowering plants of South Africa; vol. 5	I. B. Pole Evans		!ns	11
+46357	L'expédition de la Jeannette au pôle Nord, racontée par tous les membres de l'expédition - volume 1		fr	ht	
+43734	Relation d'un voyage du Pole Arctique au Pole Antarctique par le centre du monde		fr	at	
+56696	Arqtiq: A Study of the Marvels at the North Pole	Anna Adolph		+ax	
+69947	The flowering plants of South Africa; vol. 4	I. B. Pole Evans		!ns	7
+67913	My Northern Exposure: The Kawa at the Pole	George S. Chappell		au	
+8919	Pole Poppenspäler: Novelle	Theodor Storm	de		
+60242	The Purchase of the North Pole	Jules Verne		ax	
+70061	En avion vers le pôle nord	Roald Amundsen	fr	!aht	3
+54963	L'expédition de la Jeannette au pôle Nord, racontée par tous les membres de l'expédition - volume 2		fr	aht	
+39224	Ειρηνικά	Ioannes Polemes	el	o	
+14665	Through the Air to the North Pole	Roy Rockwood		+ax	
+72957	The aristocrats: being the impressions of the Lady Helen Pole during her sojourn in the Great North Woods as…	Gertrude Franklin Horn Atherton			
+72169	Le peuple du Pôle	Charles Derennes	fr	a	
+61181	Vers le pôle	Fridtjof Nansen	fr	aht	8
+15908	Johdanto Suomen kirjallishistoriaan	Rietrik Polén	fi	h	
+74509	D'Europe en Amérique par le pôle nord: voyage du dirigeable "Norge"	Roald Amundsen and Lincoln Ellsworth	fr		
+77580	Lost in the land of ice: or, Daring adventures around the South Pole	Edward Stratemeyer			
+32870	Guelfos e Gibelinos: Tentativa critica sobre a actual polemica litteraria	Eduardo Augusto Vidal	pt		
+31438	Ο Βασιλιάς Ανήλιαγος	Ioannes Polemes	el	d	
+62699	Ei rahallakaan: Kertomus	P. Polevoi	fi		
+78323	Dark power	Elisabeth Sanxay Holding			
+75147	The collected stories of Elisabeth Sanxay Holding from Munsey's Magazine, 1920-1928	Elisabeth Sanxay Holding		+y	
+68802	Invincible Minnie	Elisabeth Sanxay Holding		+	
+68800	Angelica	Elisabeth Sanxay Holding		+	
+67429	The Thing Beyond Reason	Elisabeth Sanxay Holding		+e	
+70237	The unlit lamp: A study in inter-actions	Elisabeth Sanxay Holding		+l	
+68767	Rosaleen among the artists	Elisabeth Sanxay Holding		+	
+67376	That's Not Love	Elisabeth Sanxay Holding		+	
+67411	Blotted Out	Elisabeth Sanxay Holding		+e	
+67254	Out of the Woods	Elisabeth Sanxay Holding		+	
+67373	The Worst Joke in the World	Elisabeth Sanxay Holding		+y	
+67266	Dogs Always Know	Elisabeth Sanxay Holding		+luy	
+30560	Music: An Art and a Language	Walter Raymond Spalding		!j	4
+21045	Education and the Higher Life	John Lancaster Spalding		qr	
+10028	Spalding's Official Baseball Guide - 1913			h	
+12890	Elizabethan Demonology	Thomas Alfred Spalding		h	
+35631	A Letter on Shakspere's Authorship of The Two Noble Kinsmen	William Spalding			6
+9916	Spalding's Baseball Guide and Official League Book for 1895			h	
+9477	Spalding's Baseball Guide and Official League Book for 1889			+h	
+39829	The Toy Shop: A Romantic Story of Lincoln the Man	Margarita Spalding Gerry		+h	
+19452	Le Petit Nord	Anne Grenfell and Katie Spalding		bt	2
+60403	The Japan expedition. Japan and around the world	J. W. Spalding		ht	
+34257	Means and Ends of Education	John Lancaster Spalding		q	
+36042	The Cave by the Beech Fork: A Story of Kentucky—1815	Henry S. Spalding		+ah	
+61577	The Tahquitch Maiden: A Tale of the San Jacintos	Phebe Estelle Spalding		+afv	
+31183	Rembrandt, With a Complete List of His Etchings	Arthur Mayger Hind		+!bj	15
+22690	Rembrandt and His Works	John Burnet		bj	4
+20607	Rembrandt	Jozef Israëls		bj	3
+26496	Rembrandt's Etching Technique: An Example	Peter Morse		j	
+32661	Rembrandt van Rijn	Malcolm Bell		bj	18
+30895	Rembrandt and His Etchings	Louis A. Holman		+!bj	
+52178	The Mentor: Rembrandt, Vol. 4, Num. 20, Serial No. 120, December 1, 1916	John C. Van Dyke		bj	
+17708	Gaspard de la nuit: Fantaisies à la manière de Rembrandt et de Callot	Aloysius Bertrand	fr	o	
+31127	Rembrandt's Amsterdam	Frits Lugt		!hj	7
+17215	Rembrandt	Mortimer Menpes		bj	4
+19602	Rembrandt	Estelle M. Hurll		hj	2
+48915	Account of the Skeleton of the Mammoth	Rembrandt Peale		hs	
+71880	Pinocchio under the sea	Gemma Mongiardini-Rembadi		+!ac	3
+35030	Rembrandt	H. Knackfuss	de	bhj	7
+73268	Rembrandt	Kurt Pfister	de	bj	12
+11286	Meesterstukken van Rembrandt Harmensz. Van Rijn	G. Kielder	nl	j	4
+75668	The strange career of the Chevalier d'Eon de Beaumont: Minister plenipotentiary from France to Great Britain…	J. Buchan Telfer		bh	
+8103	Moral Philosophy: Ethics, Deontology and Natural Law	Joseph Rickaby		q	
+75490	D'Eon de Beaumont, his life and times: Compiled chiefly from unpublished papers and letters	Octave Homberg and Fernand Jousselin		bh	
+66483	Un aventurier au XVIII siècle: Le chevalier d'Éon (1728-1810)	Octave Homberg and Fernand Jousselin	fr	bh	
+34128	Sir James Young Simpson and Chloroform (1811-1870)	H. Laing Gordon		bh	
+37389	Chlorination of Water	Joseph Race		s	
+70723	Drugs that enslave: The opium, morphine, chloral and hashisch habits	H. H. Kane			
+15448	Elizabethan Sonnet Cycles: Idea, Fidesa and Chloris	Michael Drayton and others		o	
+68315	On chloroform and other anæsthetics: their action and administration	John Snow		bh	
+55639	Les pastorales de Longus, ou Daphnis et Chloé	Longus	fr	fhlv	
+4494	The Tale of Chloe: An Episode in the History of Beau Beamish	George Meredith		+l	
+67920	A Further Investigation of the Symmetrical Chloride of Paranitroorthosulphobenzoic Acid	William Edwards Henderson		s	
+37791	Η νεράιδα του Πάγου	H. C. Andersen	el	+cfv	
+32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c	
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+25343	Onderweg in Tunis	Bellonie Chantre	nl	t	
+17337	Onder Moeders Vleugels	Louisa May Alcott	nl	c	
+11205	20.000 Mijlen onder Zee: Oostelijk Halfrond	Jules Verne	nl	ax	8
+11393	20.000 Mijlen onder Zee: Westelijk Halfrond	Jules Verne	nl	ax	
+33993	Onder de koppensnellers op Borneo	Jan Oost	nl	ah	
+41439	De onderaardsche reis van Klaas Klim	Ludvig Holberg	nl	x	
+8468	De ondergang der Eerste Wareld	Willem Bilderdijk	nl	fov	
+70804	Lord Lister No. 0021: Onder de puinhoopen van Messina	Kurt Matull and Theo von Blankensee	nl	ae	
+24115	Onder den rook der mijn	Felix Rutten	nl	+!	
+36973	Onder de Mooren: Avontuurlijke reizen door alle werelddeelen	J. Hendrik van Balen	nl	at	6
+78835	Het onderwijzeresje	Felicie Jehu	nl		2
+41642	The Court of Cacus; Or, The Story of Burke and Hare	Alexander Leighton		h	
+52492	James Watt und die Erfindung der Dampfmaschine	Georg Biedenkapp	de	bh	
+51851	Modernste Kriegswaffen - alte Erfindungen	Franz M. Feldhaus	de	!fhvz	9
+54296	The German Army in Belgium, the White Book of May 1915	Germany. Auswärtiges Amt		hz	
+48231	Het Duitsche Witboek: Documenten aangaande het uitbreken van den oorlog	Germany. Auswärtiges Amt	nl	hz	
+24089	The Five Jars	M. R. James		+x	
+72251	Egalité des hommes et des femmes: A la Reyne	Marie Le Jars de Gournay	fr	q	
+36371	L'art du taupier; ou, méthode amusante et infaillible de prendre les taupes	M. Dralet	fr	n	
+42820	Notes and Queries, Number 242, June 17, 1854			h	
+71982	The Cornhill Magazine (vol. XLI, no. 242 new series, August 1916)			y	
+50691	Ameisenbüchlein; oder, Anweisung zu einer vernünftigen Erziehung der Erzieher	Christian Gotthilf Salzmann	de		
+53973	Max Butziwackel der Ameisenkaiser: Ein Buch für Kinder und große Leute	Vamba	de	+c	
+75185	Der Ameisenlöwe: eine biologische, tierpsychologische und reflexbiologische Untersuchung	Franz Doflein	de	s	9
+25197	Mentana e il dito di Dio	Ernesto Pozzi	it	bh	
+47066	Chambers's Journal of Popular Literature, Science, and Art, No. 693				
+73590	Rahab	Waldo David Frank		+!	
+48069	Raha: Romaani	Émile Zola	fi		
+52369	Hakalan rahat: Näytelmä kahdessa näytöksessä	Armas E. Turunen	fi	d	
+47863	Kahden taalarin raha	A. E. Ingman	fi	afv	
+68191	Aarne herran rahat: Kertomus	Selma Lagerlöf	fi		
+54556	Rahanvaihtajat	Upton Sinclair	fi	!	
+73598	Rahanhimo: Näytelmä kolmessa näytöksessä	Jeanette Stjernström and Louise Stjernström	fi	d	
+28159	Rahan valtaa: Huvinäytelmä 1:ssä näytöksessä	Emmi Haapanen	fi	d	
+76271	Pyhä Yrjänä, eli Runous, rakkaus ja raha: kolminäytöksinen huvinäytelmä	Lauri Haarla	fi	du	
+39034	Rahaa: Romaani	Victoria Benedictsson	fi	!	
+14386	Rahan orja	Eino Leino	fi		
+77813	Enon rahat: Huvinäytelmä 3:ssa näytöksessä	Théodore Barrière	fi		
+28685	Kuuriruhtinas ja Raharuhtinas	L. Mühlbach	fi	h	
+68183	A világegyetem élete és megismerésének története a legrégibb időtől napjainkig	Svante Arrhenius	hu	hs	
+15764	Kullankaivajat ja indiaanit: Kertomus Pohjois-Meksikosta	Mayne Reid	fi	ah	
+67782	Billy ja etsivä: Seikkailuromaani Meksikon sodista	Edgar Rice Burroughs	fi	a	
+64617	Valkoinen päällikkö: Kertomus Pohjois-Meksikosta	Mayne Reid	fi	ah	
+32194	Alda: L'Esclave Bretonne	Agnes Strickland	fr	h	

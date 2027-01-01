@@ -1,178 +1,178 @@
 lets-read/52dca109-8dc0-4b3e-b09d-86020a78fa6d	A Gift For Mom	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/52dca109-8dc0-4b3e-b09d-86020a78fa6d/A-Gift-For-Mom_eng_PORTRAIT_V12024.04.04T044616+0000.pdf	https://letsread-images.hamropatro.com/UY7GIPWhzn0LFsLZ1kS4ydwCB-Q=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f9769706-df3a-410a-9845-37e35e779c3e.png
 lets-read/d1833288-b425-4f08-ba47-0ef524cdfc5b	Ling's Special Gift	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/d1833288-b425-4f08-ba47-0ef524cdfc5b/Kado-Spesial-Ling_eng_PORTRAIT_V12024.04.03T172532+0000.pdf	https://letsread-images.hamropatro.com/c_FusZ2d0yNKXKf0AOLdBEt57kg=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9a0e2e4c-0428-4a3a-ab22-1fef0b291dc9.jpg
 lets-read/f5045539-3782-4189-94ca-e6d37dcc9e27	Three Gifts	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f5045539-3782-4189-94ca-e6d37dcc9e27/Three-Gifts_eng_PORTRAIT_V12024.04.03T173532+0000.pdf	https://letsread-images.hamropatro.com/TndpLbIyrqvwRELsm3uo8CLWe3c=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/24f23a10-4f47-4e87-b75e-d7590d9f20cb.png
-57837	The gift of friendship			
-39592	Princess Mary's Gift Book			!oy
-50772	Famous Givers and Their Gifts	Sarah Knowles Bolton		bh
-66398	The Gift of Black Folk: The Negroes in the Making of America	W. E. B. Du Bois		!h
-48883	Sea-gift: A Novel	Edwin W. Fuller		
-65444	Die beiden Freundinnen und ihr Giftmord	Alfred Döblin	de	+!e
-45795	A Christmas Gift to the American Home and the Youth of America	N. P. Gravengaard		r
-17872	Gifts of Genius: A Miscellany of Prose and Poetry by American Authors			o
-31097	Froebel's Gifts	Kate Douglas Smith Wiggin and Nora Archibald Smith		
-5352	Marjorie's Three Gifts	Louisa May Alcott		+c
-55122	The Athelings; or, the Three Gifts. Complete	Mrs. Oliphant		
-54510	The Athelings; or, the Three Gifts. Vol. 1/3	Mrs. Oliphant		
-10853	Our Gift	Teachers of the School Street Universalist Sunday School. Boston		cr
-51700	Gift Card Designing	Pedro J. Lemos		j
-55121	The Athelings; or, the Three Gifts. Vol. 3/3	Mrs. Oliphant		
-51129	A Gift from Earth	Manly Banister		!x
-3227	Defenders of Democracy	Militia of Mercy. Gift Book Committee		hz
-20210	Shakespeare's Christmas Gift to Queen Bess	Anna Benneson McMahan		dh
-33811	The Pearl of Love; or, Josey's Gift	Madeline Leslie		+cr
-26521	Earthmen Bearing Gifts	Fredric Brown		!xy
-75826	Gifts of fortune, and hints for those about to travel	H. M. Tomlinson		!t
-65503	60 New Trimmed Gift Ideas	Wm. E. Wright & Sons Co.		+
-52784	Heavenly Gifts	Aaron L. Kolom		x
-69781	Frederick Warne & Co.'s list of juvenile literature, prize books, and gift books for young people	Frederick Warne and Co.		c
-54937	The Athelings; or, the Three Gifts. Vol. 2/3	Mrs. Oliphant		
-16073	Wreaths of Friendship: A Gift for the Young	T. S. Arthur and Francis C. Woodworth		c
-69616	A teacher's gift			+c
-19029	The Gifts of Asti	Andre Norton		!x
-65298	The Gift	Melvin Sturgis		+x
-52183	Unser täglich Gift: Gedichte	Otfried Krzyzanowski	de	+o
-32487	A Gift For Terra	Fox B. Holden		+!x
-69667	The giftie gien	Malcolm Jameson		+xy
-63975	Tydore's Gift	Alfred Coppel		+!xy
-60980	Remarks of the President in Presenting to Madam Curie a Gift of Radium from the American People	Warren G. Harding		bs
-24975	The Gift Bearer	Charles L. Fontenay		!ux
-72610	The Christmas gift: A story for little folks	Oliver Optic		+c
-65305	Christmas Magic for All Your Gifts, Using "Scotch" Brand Tapes and "Sasheen" Brand Ribbon	Minnesota Mining and Manufacturing Company		
+57837	The gift of friendship				
+39592	Princess Mary's Gift Book			!oy	5
+50772	Famous Givers and Their Gifts	Sarah Knowles Bolton		bh	
+66398	The Gift of Black Folk: The Negroes in the Making of America	W. E. B. Du Bois		!h	
+48883	Sea-gift: A Novel	Edwin W. Fuller			
+65444	Die beiden Freundinnen und ihr Giftmord	Alfred Döblin	de	+!e	8
+45795	A Christmas Gift to the American Home and the Youth of America	N. P. Gravengaard		r	
+17872	Gifts of Genius: A Miscellany of Prose and Poetry by American Authors			o	
+31097	Froebel's Gifts	Kate Douglas Smith Wiggin and Nora Archibald Smith			
+5352	Marjorie's Three Gifts	Louisa May Alcott		+c	
+55122	The Athelings; or, the Three Gifts. Complete	Mrs. Oliphant			
+54510	The Athelings; or, the Three Gifts. Vol. 1/3	Mrs. Oliphant			
+10853	Our Gift	Teachers of the School Street Universalist Sunday School. Boston		cr	
+51700	Gift Card Designing	Pedro J. Lemos		j	5
+55121	The Athelings; or, the Three Gifts. Vol. 3/3	Mrs. Oliphant			
+51129	A Gift from Earth	Manly Banister		!x	
+3227	Defenders of Democracy	Militia of Mercy. Gift Book Committee		hz	
+20210	Shakespeare's Christmas Gift to Queen Bess	Anna Benneson McMahan		dh	2
+33811	The Pearl of Love; or, Josey's Gift	Madeline Leslie		+cr	
+26521	Earthmen Bearing Gifts	Fredric Brown		!xy	
+75826	Gifts of fortune, and hints for those about to travel	H. M. Tomlinson		!t	3
+65503	60 New Trimmed Gift Ideas	Wm. E. Wright & Sons Co.		+	2
+52784	Heavenly Gifts	Aaron L. Kolom		x	
+69781	Frederick Warne & Co.'s list of juvenile literature, prize books, and gift books for young people	Frederick Warne and Co.		c	
+54937	The Athelings; or, the Three Gifts. Vol. 2/3	Mrs. Oliphant			
+16073	Wreaths of Friendship: A Gift for the Young	T. S. Arthur and Francis C. Woodworth		c	6
+69616	A teacher's gift			+c	4
+19029	The Gifts of Asti	Andre Norton		!x	
+65298	The Gift	Melvin Sturgis		+x	
+52183	Unser täglich Gift: Gedichte	Otfried Krzyzanowski	de	+o	
+32487	A Gift For Terra	Fox B. Holden		+!x	
+69667	The giftie gien	Malcolm Jameson		+xy	
+63975	Tydore's Gift	Alfred Coppel		+!xy	
+60980	Remarks of the President in Presenting to Madam Curie a Gift of Radium from the American People	Warren G. Harding		bs	
+24975	The Gift Bearer	Charles L. Fontenay		!ux	
+72610	The Christmas gift: A story for little folks	Oliver Optic		+c	
+65305	Christmas Magic for All Your Gifts, Using "Scotch" Brand Tapes and "Sasheen" Brand Ribbon	Minnesota Mining and Manufacturing Company			4
 lets-read/25d54728-28e0-4006-abaa-9f3c4856fe22	Didi's Scooty	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/25d54728-28e0-4006-abaa-9f3c4856fe22/दिदीको-स्कुटी_eng_PORTRAIT_V12024.04.03T164833+0000.pdf	https://letsread-images.hamropatro.com/WSGSostvTM0UybMxFrViyTNaUA4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/10d821d9-d649-4a5a-812f-6b764207145c.png
 lets-read/99aa56ee-0c4e-4575-a8e2-a3a0217210b0	My Own Scooter	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/99aa56ee-0c4e-4575-a8e2-a3a0217210b0/My-Own-Scooter_eng_PORTRAIT_V12024.04.03T163020+0000.pdf	https://letsread-images.hamropatro.com/w_cAMdg5obAFU9a2IMOLsGCX7zc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2eb25178-8240-46bb-9aa3-3a4c55564425.jpg
-25038	Tam o' the Scoots	Edgar Wallace		+ahz
-48549	March Anson and Scoot Bailey of the U.S. Navy	Marshall McClintock		+!ahz
-25163	At Good Old Siwash	George Fitch		u
-74874	Siwa: the oasis of Jupiter Ammon	Charles Dalrymple Belgrave		!ht
-59592	The Siwash, Their Life, Legends, and Tales: Puget Sound and Pacfic Northwest	J. A. Costello		fhv
-71147	Lord Lister No. 0024: De heilige schat van den Siwa	Kurt Matull and Theo von Blankensee	nl	a
-18872	The Field of Clover	Laurence Housman		+!fx
-39989	The Churches of Paris, from Clovis to Charles X	Sophia Beale		hj
-15798	Clover	Susan Coolidge		c
-54490	Sweet Clover: A Romance of the White City	Clara Louise Burnham		+l
-71686	Clovis, Tome 2 (of 2)	Godefroid Kurth	fr	hz
-19905	Clovers and How to Grow Them	Thomas Shaw		s
-63166	Growing Crimson Clover	L. W. Kephart		!s
-49302	Sweet Clover: Growing the Crop	H. S. Coe		s
-28652	Bobby of Cloverfield Farm	Helen Fuller Orton		+c
-34852	Moonshine & Clover	Laurence Housman		+!fvy
-28586	Prince and Rover of Cloverfield Farm	Helen Fuller Orton		+c
-73931	The cloven foot: A novel	M. E. Braddon		+l
-71239	The Bobbsey twins at Cloverbank	Laura Lee Hope		+ac
-20578	Sermons on Biblical Characters	Clovis Gillham Chappell		+!r
-63165	Crimson Clover: Growing the Crop	J. M. Westgate		s
-69182	Clovis, Tome 1 (of 2)	Godefroid Kurth	fr	h
-33061	Clover and Blue Grass	Eliza Calvert Hall		+uy
-63169	Crimson Clover [1938]	E. A. Hollowell		s
-63170	Crimson Clover [1947]	E. A. Hollowell		s
-62921	Sweet Clover: Harvesting and Thrashing the Seed Crop	H. S. Coe		s
-62998	Sweet-Clover Seed	H. S. Coe and John N. Martin		s
-62782	Sweet Clover: Utilization	H. S. Coe		ns
-26605	A Casa dos Fantasmas - Volume II	Luiz Augusto Rebello da Silva	pt	h
-6362	Three Soldiers	John Dos Passos		+!z
-61887	Una historia de dos ciudades	Charles Dickens	es	hz
-71853	Manhattan Transfer	John Dos Passos		+!
-29120	A Morgadinha dos Cannaviaes	Júlio Dinis	pt	
-39086	Educação nova: As bases	Augusto Joaquim Alves dos Santos	pt	ps
-26776	A philosophia da natureza dos naturalistas	Antero de Quental	pt	q
-36163	Memoria dos feitos macaenses contra os piratas da China	José Ignacio de Andrade	pt	hz
-45111	The Anglo-Saxon Century and the Unification of the English-Speaking People	John R. Dos Passos		h
-14296	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1882-11/12)		pt	u
-25330	A Casa dos Fantasmas - Volume I	Luiz Augusto Rebello da Silva	pt	h
-24202	One Man's Initiation—1917	John Dos Passos		+!hz
-12579	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1883-06)		pt	u
-14620	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-01/02)		pt	u
-13092	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1878-01)		pt	u
-29073	Rosinante to the Road Again	John Dos Passos		!
-24533	O Infante D. Henrique e a arte de navegar dos portuguezes	Vicente de Almeida de Eça	pt	h
-13630	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1882-06/07)		pt	
-28055	Memorias sobre a influencia dos descobrimentos portuguezes no conhecimento das plantas	Francisco Manuel de Melo Ficalho	pt	hs
-32778	A Pushcart at the Curb	John Dos Passos		!o
-24190	No Paiz dos Yankees	Adolfo Ferreira Caminha	pt	
-14622	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-10/11)		pt	
-13093	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1878-02/05)		pt	
-75220	Historias das Ilhas: (Reminiscencias dos Açores e da Madeira)	Maximiliano de Azevedo	pt	l
-16214	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes, (1877-08/09)		pt	
-15668	Breves instrucções aos correspondentes da Academia das Sciencias de Lisboa sobre as remessas dos productos, e…		pt	s
-71155	Facing the chair: Story of the Americanization of two foreignborn workmen	John Dos Passos		!h
-29567	As obras dos Jeronymos	Luciano Cordeiro	pt	hj
-16218	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1877-01/02)		pt	u
-14621	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-03/04)		pt	u
-61395	Streets of Night	John Dos Passos		+!
-27412	Lendas dos Vegetaes	Eduardo Henrique Vieira Coelho de Sequeira	pt	fv
-73440	Canto heróico sobre as façanh. dos portugueses na expedição de Tripoli	José Francisco Cardoso	la	ho
-23216	Sac-Au-Dos	J.-K. Huysmans		h
-73044	Por las dos Américas: Notas y reflexiones	Enrique Molina	es	!t
-42762	Memoria historica sobre as ilhas dos Açores	Francisco Affonso Da Costa Chaves E Mello	pt	h
-71504	Sac au dos à travers l'Espagne	Hector France	fr	t
-29213	Vamiré: Romance dos tempos primitivos	J.-H. Rosny	pt	ax
-76860	Vidas cruzadas: Cinedrama en dos partes, dividida la primera en diez cuadros y la segunda en tres y un…	Jacinto Benavente	es	dl
-20149	Paródia ao primeiro canto dos Lusíadas de Camões por quatro estudantes de Évora em 1589	Manuel Luiz Freire and others	pt	ou
-34041	Relatorio de uma viagem ás terras dos Landins	Joaquim Carlos Paiva de Andrada	pt	ht
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz
-29996	Manifesto dos Estudantes da Universidade de Coimbra á opinião illustrada do paiz	Antero de Quental	pt	h
-73799	Fernando IV de Castilla, o, Dos muertes a un tiempo: Novela histórica del siglo XIV	Víctor África Bolangero	es	h
-16219	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1877-05/06)		pt	u
-24619	O passeio dos bardos ao Baldeador	Floriano Alves da Costa	pt	aot
-33068	Da importancia da Historia Universal Philosophica na esphera dos conhecimentos humanos	Alberto Pimentel	pt	hq
-76390	Matrimonis a Montserrat ó Buscant la perduda: Anada en dos actes i en diferents quadros	Conrad Roure	ca	+du
-27992	Descobrimentos dos Portuguezes nos Seculos XV e XVI	A. F. Marx de Sori	pt	h
-31093	Memória sobre a plantação dos algodões	José de Sá Bettencourt	pt	his
-69596	Instrvcçam sobre a cvltvra das amoreiras, & criaçaõ dos bichos da seda	Rafael Bluteau	pt	is
-22412	Duas Paginas Dos Quatorze Annos	Abílio Manuel Guerra Junqueiro	pt	o
-34287	Crates Mallotes ou Critica Dialogistica dos Grammaticos Defuntos contra a pedantaria do tempo	Robert Guliver	pt	du
-22648	O trophéo	C. Afonso dos Santos	pt	o
-30945	Memoria ácerca dos Portuguezes na Abyssinia	Luiz Augusto Pinto Soveral Soveral	pt	h
-77439	Gent d'ara: Comedia en dos actes	Eduard Coca i Vallmajor	ca	
-16360	Scientific American Supplement, No. 561, October 2, 1886			s
-11695	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 561, August 11, 1832			o
-33998	The Story of Our Hymns	Ernest Edwin Ryden		hjr
-41720	Prisons and Prayer; Or, a Labor of Love	Elizabeth Ryder Wheaton		bhr
-37456	Cycling and Shooting Knickerbocker Stockings	H. P. Ryder		+
-6636	Hold Up Your Heads, Girls! Helps for Girls, in School and Out	Annie H. Ryder		c
-28253	McGill and its Story, 1821-1921	Cyrus MacMillan		h
-47815	Francisco the Filipino	Burtis McGie Little		c
-53385	For Your Sweet Sake: Poems	James E. McGirt		+o
-63818	A Half Century Among the Siamese and the Lāo: An Autobiography	Daniel McGilvary		!bht
-39603	The Public Life of Queen Victoria	John McGilchrist		bh
-22781	32 Caliber	Donald McGibeny		+e
-32652	The Chameleon Man	William P. McGivern		+!uxy
-63703	Down Went McGinty	Fox B. Holden		+!x
-32880	Death Makes a Mistake	William P. McGivern		+!ux
-54549	Betsy Gaskins (Dimicrat), Wife of Jobe Gaskins (Republican)	W. I. Hood		u
-46543	Nature Books Popular and Scientific from The Franklin Bookshop, 1910	Samuel N. Rhoads		n
-50371	When Gretel Was Fifteen	Nina Rhoades		+ch
-73301	Four girls of forty years ago	Nina Rhoades		+c
-32279	The Children on the Top Floor	Nina Rhoades		+c
-75482	Maisie's merry Christmas	Nina Rhoades		+c
-74904	A real Cinderella	Nina Rhoades		+c
-76955	Nora's twin sister	Nina Rhoades		c
-74205	My past is mine	Gerda Rhoads		+x
-32417	The Girl from Arizona	Nina Rhoades		c
-68150	Salt mines and castles: The discovery and restitution of looted European art	Thomas Carr Howe		!hj
-65331	The Cosmic Looters	Edmond Hamilton		+!x
-68338	Nick Carter Stories No. 160, October 2, 1915: The Yellow Label; or, Nick Carter and the Society Looters.	Nicholas Carter		+e
-63580	The Loot of Cities	Arnold Bennett		ey
-75347	Sun Dog loot	W. C. Tuttle		+!aeu
-29457	Loot of the Void	Edwin K. Sloat		+!ax
-75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fvy
-44511	With a Reservist in France	F. A. Bolwell		!bhz
-42570	Johtavat aatteet ihmiskunnan historiassa	Yrjö Sakari Yrjö-Koskinen	fi	hq
-53593	Yhteiskuntasopimuksesta, eli, Valtio-oikeuden johtavat aatteet	Jean-Jacques Rousseau	fi	q
-24026	Joulun-aatto	Charles Dickens	fi	w
-72536	Elämä aatteiden puolesta	Malwida von Meysenbug	fi	!b
-55248	Aatteiden mies: Piirteitä August Fredrik Soldanin elämästä	Juhani Aho	fi	b
-72359	Jutelmia: Kynän pärskeitä	Aatto Suppanen	fi	
-72383	Kotivarkaus: Kuvaus Itä-Suomesta	Aatto Suppanen	fi	
-78862	Kariviittoja	Aatto Suppanen	fi	
-63835	Kekri-aatto: Tapaus Pohja-Savon korvesta	Fabian Collan	fi	
-23289	Le Diable amoureux; L'Honneur perdu et recouvré; Rachel ou la belle juive	Jacques Cazotte	fr	x
-17217	The Atlantic Monthly, Volume 18, No. 110, December, 1866			hj
-39338	Notes and Queries, Vol. IV, Number 110, December 6, 1851			fhv
-67014	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 110, Vol. III, February 6, 1886			
-61962	The Holy Piby	Robert Athlyi Rogers		r
-75135	Az aruvimi erdő titka és egyéb szatirák	Ferenc Molnár	hu	uy
-56214	Im schwarzen Walfisch zu Askalon: Rastlieder	Joseph Victor von Scheffel	de	+ou
-32506	Notes and Queries, Number 228, March 11, 1854			h
-15786	Himlauret eller det profetiska ordet	Fredrik Franson	sv	r
-59612	Hehkuvan kevään maa	Hilja Haahti	fi	!
+25038	Tam o' the Scoots	Edgar Wallace		+ahz	
+48549	March Anson and Scoot Bailey of the U.S. Navy	Marshall McClintock		+!ahz	
+25163	At Good Old Siwash	George Fitch		u	
+74874	Siwa: the oasis of Jupiter Ammon	Charles Dalrymple Belgrave		!ht	4
+59592	The Siwash, Their Life, Legends, and Tales: Puget Sound and Pacfic Northwest	J. A. Costello		fhv	2
+71147	Lord Lister No. 0024: De heilige schat van den Siwa	Kurt Matull and Theo von Blankensee	nl	a	
+18872	The Field of Clover	Laurence Housman		+!fx	
+39989	The Churches of Paris, from Clovis to Charles X	Sophia Beale		hj	32
+15798	Clover	Susan Coolidge		c	
+54490	Sweet Clover: A Romance of the White City	Clara Louise Burnham		+l	
+71686	Clovis, Tome 2 (of 2)	Godefroid Kurth	fr	hz	
+19905	Clovers and How to Grow Them	Thomas Shaw		s	
+63166	Growing Crimson Clover	L. W. Kephart		!s	
+49302	Sweet Clover: Growing the Crop	H. S. Coe		s	
+28652	Bobby of Cloverfield Farm	Helen Fuller Orton		+c	
+34852	Moonshine & Clover	Laurence Housman		+!fvy	
+28586	Prince and Rover of Cloverfield Farm	Helen Fuller Orton		+c	
+73931	The cloven foot: A novel	M. E. Braddon		+l	
+71239	The Bobbsey twins at Cloverbank	Laura Lee Hope		+ac	
+20578	Sermons on Biblical Characters	Clovis Gillham Chappell		+!r	
+63165	Crimson Clover: Growing the Crop	J. M. Westgate		s	
+69182	Clovis, Tome 1 (of 2)	Godefroid Kurth	fr	h	
+33061	Clover and Blue Grass	Eliza Calvert Hall		+uy	
+63169	Crimson Clover [1938]	E. A. Hollowell		s	
+63170	Crimson Clover [1947]	E. A. Hollowell		s	
+62921	Sweet Clover: Harvesting and Thrashing the Seed Crop	H. S. Coe		s	
+62998	Sweet-Clover Seed	H. S. Coe and John N. Martin		s	
+62782	Sweet Clover: Utilization	H. S. Coe		ns	
+26605	A Casa dos Fantasmas - Volume II	Luiz Augusto Rebello da Silva	pt	h	
+6362	Three Soldiers	John Dos Passos		+!z	
+61887	Una historia de dos ciudades	Charles Dickens	es	hz	
+71853	Manhattan Transfer	John Dos Passos		+!	
+29120	A Morgadinha dos Cannaviaes	Júlio Dinis	pt		
+39086	Educação nova: As bases	Augusto Joaquim Alves dos Santos	pt	ps	
+26776	A philosophia da natureza dos naturalistas	Antero de Quental	pt	q	
+36163	Memoria dos feitos macaenses contra os piratas da China	José Ignacio de Andrade	pt	hz	
+45111	The Anglo-Saxon Century and the Unification of the English-Speaking People	John R. Dos Passos		h	
+14296	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1882-11/12)		pt	u	
+25330	A Casa dos Fantasmas - Volume I	Luiz Augusto Rebello da Silva	pt	h	
+24202	One Man's Initiation—1917	John Dos Passos		+!hz	
+12579	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1883-06)		pt	u	
+14620	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-01/02)		pt	u	
+13092	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1878-01)		pt	u	
+29073	Rosinante to the Road Again	John Dos Passos		!	
+24533	O Infante D. Henrique e a arte de navegar dos portuguezes	Vicente de Almeida de Eça	pt	h	
+13630	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1882-06/07)		pt		
+28055	Memorias sobre a influencia dos descobrimentos portuguezes no conhecimento das plantas	Francisco Manuel de Melo Ficalho	pt	hs	
+32778	A Pushcart at the Curb	John Dos Passos		!o	
+24190	No Paiz dos Yankees	Adolfo Ferreira Caminha	pt		
+14622	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-10/11)		pt		
+13093	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1878-02/05)		pt		
+75220	Historias das Ilhas: (Reminiscencias dos Açores e da Madeira)	Maximiliano de Azevedo	pt	l	4
+16214	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes, (1877-08/09)		pt		
+15668	Breves instrucções aos correspondentes da Academia das Sciencias de Lisboa sobre as remessas dos productos, e…		pt	s	
+71155	Facing the chair: Story of the Americanization of two foreignborn workmen	John Dos Passos		!h	
+29567	As obras dos Jeronymos	Luciano Cordeiro	pt	hj	
+16218	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1877-01/02)		pt	u	
+14621	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-03/04)		pt	u	
+61395	Streets of Night	John Dos Passos		+!	
+27412	Lendas dos Vegetaes	Eduardo Henrique Vieira Coelho de Sequeira	pt	fv	
+73440	Canto heróico sobre as façanh. dos portugueses na expedição de Tripoli	José Francisco Cardoso	la	ho	
+23216	Sac-Au-Dos	J.-K. Huysmans		h	
+73044	Por las dos Américas: Notas y reflexiones	Enrique Molina	es	!t	
+42762	Memoria historica sobre as ilhas dos Açores	Francisco Affonso Da Costa Chaves E Mello	pt	h	
+71504	Sac au dos à travers l'Espagne	Hector France	fr	t	
+29213	Vamiré: Romance dos tempos primitivos	J.-H. Rosny	pt	ax	
+76860	Vidas cruzadas: Cinedrama en dos partes, dividida la primera en diez cuadros y la segunda en tres y un…	Jacinto Benavente	es	dl	
+20149	Paródia ao primeiro canto dos Lusíadas de Camões por quatro estudantes de Évora em 1589	Manuel Luiz Freire and others	pt	ou	
+34041	Relatorio de uma viagem ás terras dos Landins	Joaquim Carlos Paiva de Andrada	pt	ht	
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+29996	Manifesto dos Estudantes da Universidade de Coimbra á opinião illustrada do paiz	Antero de Quental	pt	h	
+73799	Fernando IV de Castilla, o, Dos muertes a un tiempo: Novela histórica del siglo XIV	Víctor África Bolangero	es	h	4
+16219	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1877-05/06)		pt	u	
+24619	O passeio dos bardos ao Baldeador	Floriano Alves da Costa	pt	aot	
+33068	Da importancia da Historia Universal Philosophica na esphera dos conhecimentos humanos	Alberto Pimentel	pt	hq	
+76390	Matrimonis a Montserrat ó Buscant la perduda: Anada en dos actes i en diferents quadros	Conrad Roure	ca	+du	
+27992	Descobrimentos dos Portuguezes nos Seculos XV e XVI	A. F. Marx de Sori	pt	h	
+31093	Memória sobre a plantação dos algodões	José de Sá Bettencourt	pt	his	
+69596	Instrvcçam sobre a cvltvra das amoreiras, & criaçaõ dos bichos da seda	Rafael Bluteau	pt	is	
+22412	Duas Paginas Dos Quatorze Annos	Abílio Manuel Guerra Junqueiro	pt	o	
+34287	Crates Mallotes ou Critica Dialogistica dos Grammaticos Defuntos contra a pedantaria do tempo	Robert Guliver	pt	du	
+22648	O trophéo	C. Afonso dos Santos	pt	o	
+30945	Memoria ácerca dos Portuguezes na Abyssinia	Luiz Augusto Pinto Soveral Soveral	pt	h	
+77439	Gent d'ara: Comedia en dos actes	Eduard Coca i Vallmajor	ca		
+16360	Scientific American Supplement, No. 561, October 2, 1886			s	
+11695	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 561, August 11, 1832			o	
+33998	The Story of Our Hymns	Ernest Edwin Ryden		hjr	
+41720	Prisons and Prayer; Or, a Labor of Love	Elizabeth Ryder Wheaton		bhr	2
+37456	Cycling and Shooting Knickerbocker Stockings	H. P. Ryder		+	
+6636	Hold Up Your Heads, Girls! Helps for Girls, in School and Out	Annie H. Ryder		c	
+28253	McGill and its Story, 1821-1921	Cyrus MacMillan		h	
+47815	Francisco the Filipino	Burtis McGie Little		c	5
+53385	For Your Sweet Sake: Poems	James E. McGirt		+o	
+63818	A Half Century Among the Siamese and the Lāo: An Autobiography	Daniel McGilvary		!bht	9
+39603	The Public Life of Queen Victoria	John McGilchrist		bh	
+22781	32 Caliber	Donald McGibeny		+e	
+32652	The Chameleon Man	William P. McGivern		+!uxy	
+63703	Down Went McGinty	Fox B. Holden		+!x	
+32880	Death Makes a Mistake	William P. McGivern		+!ux	
+54549	Betsy Gaskins (Dimicrat), Wife of Jobe Gaskins (Republican)	W. I. Hood		u	9
+46543	Nature Books Popular and Scientific from The Franklin Bookshop, 1910	Samuel N. Rhoads		n	
+50371	When Gretel Was Fifteen	Nina Rhoades		+ch	
+73301	Four girls of forty years ago	Nina Rhoades		+c	
+32279	The Children on the Top Floor	Nina Rhoades		+c	
+75482	Maisie's merry Christmas	Nina Rhoades		+c	
+74904	A real Cinderella	Nina Rhoades		+c	
+76955	Nora's twin sister	Nina Rhoades		c	
+74205	My past is mine	Gerda Rhoads		+x	
+32417	The Girl from Arizona	Nina Rhoades		c	
+68150	Salt mines and castles: The discovery and restitution of looted European art	Thomas Carr Howe		!hj	2
+65331	The Cosmic Looters	Edmond Hamilton		+!x	
+68338	Nick Carter Stories No. 160, October 2, 1915: The Yellow Label; or, Nick Carter and the Society Looters.	Nicholas Carter		+e	
+63580	The Loot of Cities	Arnold Bennett		ey	
+75347	Sun Dog loot	W. C. Tuttle		+!aeu	
+29457	Loot of the Void	Edwin K. Sloat		+!ax	
+75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fvy	
+44511	With a Reservist in France	F. A. Bolwell		!bhz	
+42570	Johtavat aatteet ihmiskunnan historiassa	Yrjö Sakari Yrjö-Koskinen	fi	hq	
+53593	Yhteiskuntasopimuksesta, eli, Valtio-oikeuden johtavat aatteet	Jean-Jacques Rousseau	fi	q	
+24026	Joulun-aatto	Charles Dickens	fi	w	
+72536	Elämä aatteiden puolesta	Malwida von Meysenbug	fi	!b	
+55248	Aatteiden mies: Piirteitä August Fredrik Soldanin elämästä	Juhani Aho	fi	b	
+72359	Jutelmia: Kynän pärskeitä	Aatto Suppanen	fi		
+72383	Kotivarkaus: Kuvaus Itä-Suomesta	Aatto Suppanen	fi		
+78862	Kariviittoja	Aatto Suppanen	fi		
+63835	Kekri-aatto: Tapaus Pohja-Savon korvesta	Fabian Collan	fi		
+23289	Le Diable amoureux; L'Honneur perdu et recouvré; Rachel ou la belle juive	Jacques Cazotte	fr	x	
+17217	The Atlantic Monthly, Volume 18, No. 110, December, 1866			hj	
+39338	Notes and Queries, Vol. IV, Number 110, December 6, 1851			fhv	
+67014	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 110, Vol. III, February 6, 1886				
+61962	The Holy Piby	Robert Athlyi Rogers		r	
+75135	Az aruvimi erdő titka és egyéb szatirák	Ferenc Molnár	hu	uy	
+56214	Im schwarzen Walfisch zu Askalon: Rastlieder	Joseph Victor von Scheffel	de	+ou	
+32506	Notes and Queries, Number 228, March 11, 1854			h	
+15786	Himlauret eller det profetiska ordet	Fredrik Franson	sv	r	
+59612	Hehkuvan kevään maa	Hilja Haahti	fi	!	

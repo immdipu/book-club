@@ -1,349 +1,349 @@
 lets-read/7f32834a-c421-4750-a83d-af7ec8c85ced	The Wood Carver	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/7f32834a-c421-4750-a83d-af7ec8c85ced/The-Wood-Carver_eng_PORTRAIT_V12024.04.03T093812+0000.pdf	https://letsread-images.hamropatro.com/PYePjQCw7PiSRwZ0vfygtXt8Lw8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/dc47609b-584c-414d-b1c0-d2fe4811c8ae.png
-18440	Logic: Deductive and Inductive	Carveth Read		q
-26338	Alguns homens do meu tempo: impressões litterarias	Maria Amalia Vaz de Carvalho	pt	b
-43530	Wood Carvings in English Churches	Francis Bond		hj
-42949	A Manual of Wood Carving	Charles Godfrey Leland and John J. Holtzapffel		j
-46884	The Origin of Man and of His Superstitions	Carveth Read		qs
-5373	Richard Carvel — Complete	Winston Churchill		+h
-39549	The Carved Lions	Mrs. Molesworth		+c
-24824	Os deputados brasileiros nas Côrtes Geraes de 1821	Manuel Emílio Gomes de Carvalho	pt	h
-75117	Writing and rewriting	George Carver and others		!
-15363	Carving and Serving	Mary J. Lincoln		k
-49753	Travels Through the Interior Parts of North America, in the Years 1766, 1767 and 1768	Jonathan Carver		ht
-1483	Forty Centuries of Ink	David Nunes Carvalho		hs
-40722	Dan Carter and the Great Carved Face	Mildred A. Wirt		+!ac
-22232	The Carved Cupboard	Amy Le Feuvre		+
-18184	Animal Carvings from Mounds of the Mississippi Valley	Henry W. Henshaw		j
-47638	A treatise on the culture of the tobacco plant with the manner in which it is usually cured	Jonathan Carver		hs
-49130	Hovey's Handbook of the Mammoth Cave of Kentucky	Horace Carver Hovey		hst
-5366	Richard Carvel — Volume 02	Winston Churchill		+h
-70672	Scenas do século XVIII em Portugal	Maria Amalia Vaz de Carvalho	pt	bh
-39479	The Independence Day Horror at Killsbury	Asenath Carver Coolidge		+
-30404	Pelo mundo fóra	Maria Amalia Vaz de Carvalho	pt	t
-30341	Contos Paraenses	João Marques de Carvalho	pt	y
-5370	Richard Carvel — Volume 06	Winston Churchill		+hl
-5372	Richard Carvel — Volume 08	Winston Churchill		+ahl
-29550	Mulheres e creanças: notas sobre educação	Maria Amalia Vaz de Carvalho	pt	
-5365	Richard Carvel — Volume 01	Winston Churchill		h
-5371	Richard Carvel — Volume 07	Winston Churchill		+h
-28691	Contos do Norte	João Marques de Carvalho	pt	y
-31190	Tratado das Cores	Diogo de Carvalho e Sampaio	pt	js
-5368	Richard Carvel — Volume 04	Winston Churchill		ah
-61231	George Washington Carver National Monument Junior Ranger Activity Book: The Plant Doctor	United States. National Park Service		bcn
-5369	Richard Carvel — Volume 05	Winston Churchill		+h
-5367	Richard Carvel — Volume 03	Winston Churchill		+ah
-27390	Apotheose Camoneana	Xavier de Carvalho	pt	o
-21564	Catecismo d'a Doutrina Labrega	Valentín Lamas Carvajal	gl	
-29161	Entre as Nymphéas	João Marques de Carvalho	pt	
-63406	Contos e Phantasias	Maria Amalia Vaz de Carvalho	pt	y
-21780	Galatéa	António Joaquim de Carvalho	pt	fov
-61104	George Washington Carver National Monument Junior Ranger Activity Book: The Scientist	United States. National Park Service		cns
-32645	Anthero do Quental, e Ramalho Ortigão	Alvaro do Carvalhal	pt	
-19122	Love Instigated: The Story of a Carved Ivory Umbrella Handle	Douglass Sherley		l
-77397	How to make sweet potato flour, starch, sugar, bread and mock cocoanut	George Washington Carver		
+18440	Logic: Deductive and Inductive	Carveth Read		q	
+26338	Alguns homens do meu tempo: impressões litterarias	Maria Amalia Vaz de Carvalho	pt	b	
+43530	Wood Carvings in English Churches	Francis Bond		hj	35
+42949	A Manual of Wood Carving	Charles Godfrey Leland and John J. Holtzapffel		j	3
+46884	The Origin of Man and of His Superstitions	Carveth Read		qs	
+5373	Richard Carvel — Complete	Winston Churchill		+h	
+39549	The Carved Lions	Mrs. Molesworth		+c	
+24824	Os deputados brasileiros nas Côrtes Geraes de 1821	Manuel Emílio Gomes de Carvalho	pt	h	
+75117	Writing and rewriting	George Carver and others		!	
+15363	Carving and Serving	Mary J. Lincoln		k	
+49753	Travels Through the Interior Parts of North America, in the Years 1766, 1767 and 1768	Jonathan Carver		ht	
+1483	Forty Centuries of Ink	David Nunes Carvalho		hs	
+40722	Dan Carter and the Great Carved Face	Mildred A. Wirt		+!ac	
+22232	The Carved Cupboard	Amy Le Feuvre		+	
+18184	Animal Carvings from Mounds of the Mississippi Valley	Henry W. Henshaw		j	2
+47638	A treatise on the culture of the tobacco plant with the manner in which it is usually cured	Jonathan Carver		hs	
+49130	Hovey's Handbook of the Mammoth Cave of Kentucky	Horace Carver Hovey		hst	3
+5366	Richard Carvel — Volume 02	Winston Churchill		+h	
+70672	Scenas do século XVIII em Portugal	Maria Amalia Vaz de Carvalho	pt	bh	
+39479	The Independence Day Horror at Killsbury	Asenath Carver Coolidge		+	
+30404	Pelo mundo fóra	Maria Amalia Vaz de Carvalho	pt	t	
+30341	Contos Paraenses	João Marques de Carvalho	pt	y	
+5370	Richard Carvel — Volume 06	Winston Churchill		+hl	
+5372	Richard Carvel — Volume 08	Winston Churchill		+ahl	
+29550	Mulheres e creanças: notas sobre educação	Maria Amalia Vaz de Carvalho	pt		
+5365	Richard Carvel — Volume 01	Winston Churchill		h	
+5371	Richard Carvel — Volume 07	Winston Churchill		+h	
+28691	Contos do Norte	João Marques de Carvalho	pt	y	
+31190	Tratado das Cores	Diogo de Carvalho e Sampaio	pt	js	9
+5368	Richard Carvel — Volume 04	Winston Churchill		ah	
+61231	George Washington Carver National Monument Junior Ranger Activity Book: The Plant Doctor	United States. National Park Service		bcn	
+5369	Richard Carvel — Volume 05	Winston Churchill		+h	
+5367	Richard Carvel — Volume 03	Winston Churchill		+ah	
+27390	Apotheose Camoneana	Xavier de Carvalho	pt	o	
+21564	Catecismo d'a Doutrina Labrega	Valentín Lamas Carvajal	gl		
+29161	Entre as Nymphéas	João Marques de Carvalho	pt		
+63406	Contos e Phantasias	Maria Amalia Vaz de Carvalho	pt	y	
+21780	Galatéa	António Joaquim de Carvalho	pt	fov	
+61104	George Washington Carver National Monument Junior Ranger Activity Book: The Scientist	United States. National Park Service		cns	
+32645	Anthero do Quental, e Ramalho Ortigão	Alvaro do Carvalhal	pt		
+19122	Love Instigated: The Story of a Carved Ivory Umbrella Handle	Douglass Sherley		l	
+77397	How to make sweet potato flour, starch, sugar, bread and mock cocoanut	George Washington Carver			
 lets-read/1e7a9c03-5fd8-436d-9c59-bbf9dfaafb76	Goodnight, Tinku!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/1e7a9c03-5fd8-436d-9c59-bbf9dfaafb76/Goodnight,-Tinku!_eng_PORTRAIT_V12024.04.03T191903+0000.pdf	https://letsread-images.hamropatro.com/_tN2bPnvw2wOiGMiwbM_5WjOXpk=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f7334b61-d975-4089-84ce-73e459bd3ba8.jpg
-25942	The Translations of Beowulf: A Critical Bibliography	Chauncey Brewster Tinker		!
-23452	The Trial of William Tinkling	Charles Dickens		+acu
-71916	The salon and English letters: Chapters on the interrelations of literature and society in the age of Johnson	Chauncey Brewster Tinker		!h
-1328	The Tinker's Wedding	J. M. Synge		+du
-5749	Comedies by Holberg : Jeppe of the Hill, The Political Tinker, Erasmus Montanus	Ludvig Holberg		+!du
-19010	The Admirable Tinker	Edgar Jepson		+a
-20320	Jack Harkaway's Boy Tinker Among The Turks	Bracebridge Hemyng		+a
-61847	Tinkle, the Trick Pony: His Many Adventures	Richard Barnum		+ac
-24655	Tinker's Dam	Joseph Tinker		+x
+25942	The Translations of Beowulf: A Critical Bibliography	Chauncey Brewster Tinker		!	
+23452	The Trial of William Tinkling	Charles Dickens		+acu	
+71916	The salon and English letters: Chapters on the interrelations of literature and society in the age of Johnson	Chauncey Brewster Tinker		!h	
+1328	The Tinker's Wedding	J. M. Synge		+du	
+5749	Comedies by Holberg : Jeppe of the Hill, The Political Tinker, Erasmus Montanus	Ludvig Holberg		+!du	
+19010	The Admirable Tinker	Edgar Jepson		+a	
+20320	Jack Harkaway's Boy Tinker Among The Turks	Bracebridge Hemyng		+a	
+61847	Tinkle, the Trick Pony: His Many Adventures	Richard Barnum		+ac	
+24655	Tinker's Dam	Joseph Tinker		+x	
 lets-read/0a954ff7-f5e6-4a91-829b-d8a5c4b20204	A Bracelet for Mother	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0a954ff7-f5e6-4a91-829b-d8a5c4b20204/Gelang-untuk-Bunda_eng_PORTRAIT_V12024.04.03T153240+0000.pdf	https://letsread-images.hamropatro.com/_6KSHYN3JENH1-8sy0UHwpjkdRQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ad8da742-923e-44f4-9dad-4260a86a10b3.jpg
-21654	In and Around Berlin	Minerva Brace Norton		t
-18722	Transactions of the American Society of Civil Engineers, vol. LXVIII, Sept. 1910	James H. Brace and others		
-13515	Bracebridge Hall, or The Humorists	Washington Irving		u
-26327	Casa Braccio, Volumes 1 and 2	F. Marion Crawford		+h
-40378	Il trionfo: Dramma in quattro atti	Roberto Bracco	it	d
-14228	Bracebridge Hall	Washington Irving		u
-72437	The life of Poggio Bracciolini	William Shepherd		bh
-37931	Un'avventura di viaggio	Roberto Bracco	it	dlu
-37935	Una donna	Roberto Bracco	it	d
-19037	Transactions of the American Society of Civil Engineers, Vol. LXVIII, Sept. 1910	James H. Brace and Francis Mason		
-37934	Non fare ad altri...	Roberto Bracco	it	du
-50425	Four-Fifty Miles to Freedom	Maurice Andrew Brackenreed Johnston and Kenneth Darlaston Yearsley		bhz
-7335	Jack Harkaway and His Son's Escape from the Brigands of Greece	Bracebridge Hemyng		+a
-38218	La fine dell'amore	Roberto Bracco	it	d
-40377	Infedele: Commedia in tre atti	Roberto Bracco	it	d
-37932	Le disilluse	Roberto Bracco	it	d
-46653	The Slave of the Mine; or, Jack Harkaway in 'Frisco	Bracebridge Hemyng		+a
-21452	Ernest Bracebridge: School Days	William Henry Giles Kingston		c
-9098	Tacitus and Bracciolini. The Annals Forged in the XVth Century	John Wilson Ross		h
-42929	Sperduti nel buio: Dramma in tre atti	Roberto Bracco	it	d
-32664	Black Amazon of Mars	Leigh Brackett		+!ax
-38216	Fiori d'arancio	Roberto Bracco	it	d
-40802	The Behavior of the Honey Bee in Pollen Collecting	Dana Brackenridge Casteel		!ns
-37936	Dopo il veglione o viceversa	Roberto Bracco	it	du
-23312	The Education of American Girls	Anna C. Brackett		
-38217	Don Pietro Caruso	Roberto Bracco	it	d
-6319	Bric-à-brac	Alexandre Dumas	fr	
-43360	Fotografia senza.... - Notte di neve - La chiacchierina	Roberto Bracco	it	d
-73609	A guide to the shell and starfish galleries: (Mollusca, Polyzoa, Brachiopoda, Tunicata, Echinoderma, and…	British Museum. Department of Zoology and others		ns
-38298	Isabella Orsini, duchessa di Bracciano	Francesco Domenico Guerrazzi	it	h
-11121	The bracelets: or, Amiability and industry rewarded	Maria Edgeworth		c
-22544	A World is Born	Leigh Brackett		+!x
-63917	Lorelei of the Red Mist	Leigh Brackett and Ray Bradbury		+!ax
-37933	Lui lei lui	Roberto Bracco	it	du
-33431	The Dangerous Classes of New York, and Twenty Years' Work Among Them	Charles Loring Brace		h
-34475	Materialized apparitions: if not beings from another life, what are they	Edward Augustus Brackett		pr
-46588	Jack Harkaway in New York; or, The Adventures of the Travelers' Club	Bracebridge Hemyng		+au
-64043	Enchantress of Venus	Leigh Brackett		+!x
-76209	Brackenridge's Journal of a voyage up the river Missouri, 1811; Franchère's Voyage to Northwest Coast…	H. M. Brackenridge and Gabriel Franchère		bht
-46213	Nemmeno un bacio: Dramma in tre atti e un epilogo	Roberto Bracco	it	d
-46164	Il piccolo santo: Dramma in cinque atti	Roberto Bracco	it	d
-43285	Il frutto acerbo: Commedia in tre atti	Roberto Bracco	it	d
-72439	The road to Sinharat	Leigh Brackett		+!x
-62996	The Jewel of Bas	Leigh Brackett		+!x
-43356	La piccola fonte: Dramma in quattro atti	Roberto Bracco	it	d
-42928	Uno degli onesti: Commedia in un atto	Roberto Bracco	it	d
-70125	Mexican letters written during the progress of the late war between the United States and Mexico, no. 1.	H. M. Brackenridge		h
-43511	I fantasmi: Dramma in quattro atti	Roberto Bracco	it	d
-62349	The Blue Behemoth	Leigh Brackett		+!ax
-68718	Out of the sea	Leigh Brackett		+!x
-72372	The fool of the family	Bracebridge Hemyng		+u
-63872	The Beast-Jewel of Mars	Leigh Brackett		+!x
-46214	Il perfetto amore: Dialogo in tre atti	Roberto Bracco	it	dl
-46162	Ad armi corte: Commedia in un atto	Roberto Bracco	it	du
-61890	The Dragon-Queen of Jupiter	Leigh Brackett		+!axz
-63956	Queen of the Martian Catacombs	Leigh Brackett		+!x
-38204	Tragedie dell'anima	Roberto Bracco	it	d
-46163	Maschere: Dramma in un atto	Roberto Bracco	it	d
-62249	Outpost on Io	Leigh Brackett		+!xz
-43512	Nellina: Dramma in tre atti	Roberto Bracco	it	d
-62382	Thralls of the Endless Night	Leigh Brackett		+!x
-42927	Il diritto di vivere: Dramma in tre atti	Roberto Bracco	it	d
-63686	Last Call From Sector 9G	Leigh Brackett		+!x
-74662	The mirror and the bracelet: or, Little bullets from Batala	A. L. O. E.		
-43260	Maternità: Dramma in quattro atti	Roberto Bracco	it	d
-62316	Citadel of Lost Ships	Leigh Brackett		+!x
-23170	A Brace Of Boys	Fitz Hugh Ludlow		cu
-29225	The Battle of Bunkers-Hill	H. H. Brackenridge		dh
-33545	Food of the Crow, Corvus brachyrhynchos Brehm, in South-central Kansas	Dwight R. Platt		ns
-62037	Child of the Sun	Leigh Brackett		+!x
-61844	The Stellar Legion	Leigh Brackett		+!x
-64026	Shannach—The Last	Leigh Brackett		+!ax
-63062	Terror Out of Space	Leigh Brackett		+!x
-35048	I pazzi: dramma in quattro atti	Roberto Bracco	it	d
-63516	The Vanishing Venusians	Leigh Brackett		+!x
-70310	The starmen	Leigh Brackett		+!x
-49486	Die große Gauklerin: Ein Roman aus Venedig	Carry Brachvogel	de	
-59012	Young Jack Harkaway Fighting the Pirates of the Red Sea	Bracebridge Hemyng		+a
-72954	Le braconnier de la mer	Jean Mauclère	fr	
-78481	Miss Bracegirdle and others	Stacy Aumonier		
-78427	The Bracknels: a family chronicle	Forrest Reid		
-24288	Das Stunden-Buch	Rainer Maria Rilke	de	+oqr
-22517	Deutsche Literaturgeschichte in einer Stunde	Klabund	de	
-12053	Gladius Dei; Schwere Stunde	Thomas Mann	de	
-49914	Cancionero de Lope de Stúñiga: Códice del siglo XV.		es	ho
-49779	Publicity Stunt	Robert Moore Williams		+!aux
-42311	Eine Stunde hinter Mitternacht	Hermann Hesse	de	!
-72801	Tag und Nacht: Der Stunden schneller Wechsellauf vom Morgengrauen bis Mitternacht		de	+o
-42337	Die erste Stunde nach dem Tode: Eine Gespenstergeschichte	Max Brod	de	!qwx
-73814	It is to laugh: A book of games and stunts	Edna Geister		!u
-61737	Verflossene Stunden: Novelle	Sophie Junghans	de	
-14565	Cosmos: A Sketch of the Physical Description of the Universe, Vol. 1	Alexander von Humboldt		s
-6322	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 1	Alexander von Humboldt and Aimé Bonpland		st
-26640	The Humbugs of the World	P. T. Barnum		u
-7014	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 2	Alexander von Humboldt and Aimé Bonpland		nst
-48217	The Treasure of the Humble	Maurice Maeterlinck		qr
-7254	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 3	Alexander von Humboldt and Aimé Bonpland		nt
-67073	Our Humble Helpers: Familiar Talks on the Domestic Animals	Jean-Henri Fabre		cn
-22492	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 1.	Alexander von Humboldt	de	hnst
-22761	Ideen zu einer Physiognomik der Gewächse	Alexander von Humboldt	de	qst
-67183	Aspects of nature, in different lands and different climates (Vol. 1 of 2)	Alexander von Humboldt		nt
-67420	Letters of Alexander von Humboldt to Varnhagen von Ense.	Alexander von Humboldt		bh
-42088	Nouveau Glossaire Genevois, tome 2/2	Jean Humbert	fr	
-22659	Rede, gehalten bei der Eröffnung der Versammlung deutscher Naturforscher und Ärzte in Berlin, am 18. September…	Alexander von Humboldt	de	s
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz
-68953	Aspects of nature, in different lands and different climates (Vol. 2 of 2)	Alexander von Humboldt		ns
-41843	Nouveau Glossaire Genevois, tome 1/2	Jean Humbert	fr	
-37866	A Humble Enterprise	Ada Cambridge		+
-61831	Cristóbal Colón y el descubrimiento de América, Tomo 1	Alexander von Humboldt	es	h
-27712	Sir Harry Hotspur of Humblethwaite	Anthony Trollope		
-32384	An Humble Proposal to the People of England, for the Increase of their Trade, and Encouragement of Their…	Daniel Defoe		hi
-38638	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 4.	Alexander von Humboldt	de	st
-61832	Cristóbal Colón y el descubrimiento de América, Tomo 2	Alexander von Humboldt	es	bh
-76523	Rich and humble: A story for young people	Oliver Optic		+c
-28280	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 3.	Alexander von Humboldt	de	nt
-20520	The Hero of the Humber; Or, The History of the Late Mr. John Ellerthorpe	Henry Woodcock		bhr
-38096	Humboldt	Robert Green Ingersoll		bs
-74452	Humbug: a study in education	E. M. Delafield		
-31030	Japan	Aimé Humbert	nl	h
-64719	Le trésor des humbles	Maurice Maeterlinck	fr	q
-32557	An Humble Address and Earnest Appeal to Those Respectable Personages in Great-Britain and Ireland, Who, by…	Josiah Tucker		h
-36646	The Philosophic Grammar of American Languages, as Set Forth by Wilhelm von Humboldt	Daniel G. Brinton		q
-61661	Circular Saws	Humbert Wolfe		fuvy
-61598	London Sonnets	Humbert Wolfe		+o
-61440	Shylock reasons with Mr. Chesterton, and other poems	Humbert Wolfe		+o
-73746	The proud girl humbled, or the two school-mates: For little boys and girls	Mrs. Hughs		c
-78243	The silver cat, and other poems	Humbert Wolfe		
-27461	The Orchard of Tears	Sax Rohmer		!
-1182	Dope	Sax Rohmer		!e
-40108	Tales of Secret Egypt	Sax Rohmer		!aexy
-2028	The Yellow Claw	Sax Rohmer		!e
-41619	The Haunting of Low Fennel	Sax Rohmer		!e
-1183	The Return of Dr. Fu-Manchu	Sax Rohmer		!e
-19706	Brood of the Witch-Queen	Sax Rohmer		+!ex
-1159	Fire-Tongue	Sax Rohmer		!e
-6382	Bat Wing	Sax Rohmer		!e
-15323	The Green Eyes of Bâst	Sax Rohmer		!e
-19142	The Devil Doctor	Sax Rohmer		!e
-2126	The Quest of the Sacred Slipper	Sax Rohmer		!ae
-5697	Tales of Chinatown	Sax Rohmer		!ey
-21879	The Sins of Séverac Bablon	Sax Rohmer		!
-17959	The Hand of Fu-Manchu	Sax Rohmer		!ae
-45418	Deutschlands Beruf in der Gegenwart und Zukunft	Theodor Rohmer	de	hq
-18613	The Golden Scorpion	Sax Rohmer		!e
-69544	The exploits of Captain O'Hagan	Sax Rohmer		!au
-22731	Tin-types taken in the streets of New York: a series of stories and sketches portraying many singular phases…	Lemuel Ely Quigg		+y
-64578	Magic Shadows: The Story of the Origin of Motion Pictures	Martin Quigley		!hj
-10058	The Divine Office: A Study of the Roman Breviary	Edward J. Quigley		hr
-72158	History of anthropology	Alfred C. Haddon and A. Hingston Quiggin		!h
-38726	Index to Kindergarten Songs Including Singing Games and Folk Songs	Margery Closey Quigley		+cj
-11078	What Dress Makes of Us	Dorothy Quigley		
-16958	The Cross and the Shamrock	Hugh Quigley		hr
-40489	Le Suicide: Etude de Sociologie	Émile Durkheim	fr	
-55501	Éducation et sociologie	Émile Durkheim	fr	
-52437	The Heart of Cherry McBain: A Novel	Douglas Durkin		!
-72549	A szociológia módszere	Émile Durkheim	hu	
-50113	My Memoirs, Vol. II, 1822 to 1825	Alexandre Dumas		b
-41913	Travels Through North America, During the Years 1825 and 1826. v. 1-2	Duke of Saxe-Weimar-Eisenach Bernhard		ht
-42685	The 'Fan Kwae' at Canton Before Treaty Days 1825-1844	William C. Hunter		h
-61518	Lafayette in America in 1824 and 1825, Vol. 1 (of 2)	Auguste Levasseur		bh
-46110	Pattie's Personal Narrative, 1824-1830; Willard's Inland Trade with New Mexico, 1825, and Downfall of the…	James O. Pattie and others		abht
-33467	Narrative of a Second Expedition to the Shores of the Polar Sea, in the Years 1825, 1826, and 1827	John Franklin and John Richardson		aht
-42482	A Five Years' Residence in Buenos Ayres, During the years 1820 to 1825	George Thomas Love		ht
-15307	The Narrative of Gordon Sellar Who Emigrated to Canada in 1825	Gordon Sellar		bh
-65597	Tales of the Wild and the Wonderful [1825]	Mary Diana Dods		fvy
-61778	Lafayette in America in 1824 and 1825, Vol. 2 (of 2)	Auguste Levasseur		bh
-1472	In a German Pension	Katherine Mansfield		+y
-43761	La Pensée de l'Humanité	Leo Tolstoy	fr	qr
-397	L'Allegro, Il Penseroso, Comus, and Lycidas	John Milton		o
-9954	The story of the invention of steel pens: with a description of the manufacturing process by which they are…	Henry Bore		h
-49887	Pensées d'une amazone	Natalie Clifford Barney	fr	!
-41991	Mathématiques et Mathématiciens: Pensées et Curiosités		fr	mq
-2720	The Pension Beaurepas	Henry James		+
-43861	Granos de oro: Pensamientos Seleccionados en las Obras de José Martí	José Martí	es	!
-60126	Pens and types: or, Hints and helps for those who write, print, read, teach, or learn	Benjamin Drew		
-31309	Der Trotzkopf: Eine Pensionsgeschichte für erwachsene Mädchen	Emmy von Rhoden	de	+c
-56047	Cabezas: Pensadores y Artistas, Políticos	Rubén Darío	es	
-76605	Pensées, maximes et fragments	Arthur Schopenhauer	fr	q
-57982	España invertebrada: Bosquejo de algunos pensamientos históricos	José Ortega y Gasset	es	h
-29772	Notes de Voltaire et de Condorcet sur les pensées de Pascal	Blaise Pascal and others	fr	q
-28616	Penshurst Castle in the Time of Sir Philip Sidney	Emma Marshall		h
-30535	El origen del pensamiento	Armando Palacio Valdés	es	
-49268	Die Mädchen des Pensionats: Humoreske	Ernst Eckstein	de	u
-77562	Facing old age: a study of old age dependency in the United States and old age pensions	Abraham Epstein		
-58579	Miei Pensieri di varia Umanità	Giovanni Pascoli	it	q
-17840	De la télépathie: Étude sur la transmission de la pensée	Émile Hureau	fr	ps
-75601	Hier et demain: pensées brèves	Gustave Le Bon	fr	hpq
-19152	Le journal d'une pensionnaire en vacances	Noémie Dondel Du Faouëdic	fr	c
-47889	Pensieri, Discorsi, Illustrazioni	Francesco Domenico Guerrazzi	it	q
-64680	Pensaci, Giacomino!	Luigi Pirandello	it	d
-75792	Le penseur et la crétine: récits	H.-R. Lenormand	fr	+y
-56892	Pensées sans langage	Francis Picabia	fr	!o
-67283	Pensées d'un mercanti	Pierre Veber	fr	u
-41535	Pistol and Revolver Shooting	A. L. A. Himmelwright		
-75995	Pistol marksmanship	United States. Marine Corps		
-41388	The Modern American Pistol and Revolver	Arthur Corbin Gould		
-41610	The Modern Pistol and How to Shoot It	Walter Winans		
-41335	Automatic Pistol Shooting	Walter Winans		
-39239	Rimatori siculo-toscani del dugento. Serie prima - Pistoiesi-Lucchesi-Pisani		it	o
-75507	Pistols for two	H. L. Mencken and George Jean Nathan		!bu
-67251	Eine feine Woche!	Fritz Pistorius	de	+
-52035	Karhu-Antin Anni ja Spof'in pistooli: Kertomus Suomen sodan ajoilta 1808-09	J. O. Åberg	fi	h
-28863	Der Dichter und das Phantasieren	Sigmund Freud	de	p
-16880	Über die Dichtkunst beim Aristoteles	Aristotle	de	q
-56641	Auswahl aus den Dichtungen Eduard Mörikes	Eduard Mörike	de	o
-37128	Kleine Dichtungen	Robert Walser	de	+y
-40564	Jeremias: Eine dramatische Dichtung in neun Bildern	Stefan Zweig	de	+dr
-48148	Der Dichter Lenz und Friedericke von Sesenheim	Johann Wolfgang von Goethe and others	de	o
-29719	Dichtertje - De Uitvreter - Titaantjes	Nescio	nl	+!y
-13326	Van vijf moderne dichters	P. C. Boutens and others	nl	!o
-40165	Die Versuchung: Ein Gespräch des Dichters mit dem Erzengel und Luzifer	Franz Werfel	de	dq
-27671	Het dichtste bij de Zuidpool	Ernest Henry Shackleton	nl	abht
-29946	Eine Kindheitserinnerung aus »Dichtung und Wahrheit«	Sigmund Freud	de	p
-40391	Der Dichter in Dollarica	Ernst von Wolzogen	de	tu
-60603	Der Tod des Tizian. Idylle. Zwei Dichtungen	Hugo von Hofmannsthal	de	d
-51254	Norby: Eine dramatische Dichtung	Waldemar Bonsels	de	+d
-48086	Walther von der Vogelweide: Ein altdeutscher Dichter	Ludwig Uhland	de	+bo
-67276	Faust: Dramatisch dichtstuk van Goethe [deel 1]	Johann Wolfgang von Goethe	nl	+d
-32450	Über den Expressionismus in der Literatur und die neue Dichtung	Kasimir Edschmid	de	!
-50296	Ludwig Tiecks Genoveva, als romantische Dichtung betrachtet	Johann Ranftl	de	d
-46840	Die Nackten: Eine Dichtung	Alfred Wolfenstein	de	o
-58957	Karlsschüler und Dichter: Geschichtliche Erzählung für die deutsche Jugend	Anton Ohorn	de	ch
-22525	John Lyly	John Dover Wilson		!b
-77587	The chief Elizabethan dramatists, excluding Shakespeare: selected plays by Lyly, Peele, Greene, Marlowe, Kyd…			
-61407	The Escorial: a historical and descriptive account of the Spanish royal palace, monastery and mausoleum	Albert Frederick Calvert		hj
-53578	The Mausoleum at Halicarnassus Restored in Conformity With the Recently Discovered Remains	James Fergusson		hj
-34601	Gammer Gurton's Garland; Or, The Nursery Parnassus			+co
-37503	Gammer Gurton's Needle			+du
-77571	I tolfte timmen: En gammal, dåraktig kvinnas bekännelser	Gertrud Almqvist	sv	
-76487	Folkhumor: Skämtsagor och historier från olika länder för ung och gammal	Elias Grip	sv	+cfuv
-33389	A Pair of Schoolgirls: A Story of School Days	Angela Brazil		+c
-18605	A Pair of Patient Lovers	William Dean Howells		l
-23501	A Pair of Clogs	Amy Walton		cy
-64891	A Pair of Them	Evelyn Raymond		+c
-64016	A Paris pair; Their day's doings	Beatrice Bradshaw Brown		+c
-60944	Ralph 124C 41+: A Romance of the Year 2660	Hugo Gernsback		!x
-40012	Ein Buch, das gern ein Volksbuch werden möchte	Marie von Ebner-Eschenbach	de	+
-3669	A Woman-Hater	Charles Reade		+
-2372	The Woman-Haters	Joseph Crosby Lincoln		+u
-14853	The Stowmarket Mystery; Or, A Legacy of Hate	Louis Tracy		e
-1455	The Hated Son	Honoré de Balzac		h
-71024	The man she hated: or, Won by strategy	Alex. McVeigh Miller		l
-71769	A tragedy of love and hate: or, a woman's vow	Bertha M. Clay		+el
-30815	The hate disease	Murray Leinster		!x
-25644	The Man Who Hated Mars	Randall Garrett		+!x
-73960	The man who hated himself	Walt Coburn		+!a
-35679	Pieces of Hate; And Other Enthusiasms	Heywood Broun		u
-29503	The Hated	Frederik Pohl		+!x
-58303	Swetnam, the Woman-hater, arraigned by women			+d
-64528	Venus Hate	John McGreevey		!x
-49223	Fuochi di bivacco	Alfredo Oriani	it	
-46194	Avioelämää 2: Kahdeksantoista aviojuttua	August Strindberg	fi	
-52537	Kahden sydämen salaisuudet: Eriskummallinen kertomus	Fyodor Dostoyevsky	fi	
-42873	Kuningas Henrik Kahdeksas	William Shakespeare	fi	dh
-52530	1868 ja 1968: Leikkikuvailus lauluilla kahdessa näytöksessä	August Blanche	fi	d
-50168	Vekkulit ja kekkulit: Leikki-näytelmä kahdessa näytöksessä	Antero Warelius	fi	du
-52054	Kahden vuoden loma-aika	Jules Verne	fi	ac
-52771	Kahdeksan serkusta	Louisa May Alcott	fi	c
-52658	Kahden nuoren aviovaimon muistelmat	Honoré de Balzac	fi	!
-50304	Arabian-pulweria: Komedia yhtenä näytöksenä, kahdella waihoksella	Ludvig Holberg	fi	du
-45371	Seikkailu saaristossa: Laulunsekainen huvinäytelmä kahdessa näytöksessä	Zacharias Topelius	fi	adl
-51504	Kepponen: Huvinäytelmä kahdessa näytöksessä	Ernst Lundquist	fi	du
-48098	En voi: Perhekuvaus kahdessa näytöksessä	Johan Ludvig Runeberg	fi	d
-52369	Hakalan rahat: Näytelmä kahdessa näytöksessä	Armas E. Turunen	fi	d
-47863	Kahden taalarin raha	A. E. Ingman	fi	afv
-14607	Kahden talonpojan ulkomaan-matka	Fritz Reuter	fi	u
-45127	Kappale kahden matkaa	Marja Salmela	fi	
-75290	Kahden muurahaisen seikkailut	Nanny Hammarström	fi	ac
-24638	Kahdeksantoista runoniekkaa: Valikoima Korhosen, Lyytisen, Makkosen, Kymäläisen, Puhakan, Räikkösen y.m…		fi	fov
-73837	Kantopään lukuhuoneella: Kansannäytelmä kahdessa näytöksessä	Väinö Kataja	fi	d
-21444	Peritäänkö vihakin? Jutelma kahdessa osassa	K. J. Gummerus	fi	
-65657	Kahden tulen välissä: Romaani Yhdysvaltain kansalaissodasta	Archibald Clavering Gunter	fi	hl
-61140	Valkoiset sisaret: Tarina kahdenneltatoista vuosisadalta	Florence L. Barclay	fi	h
-75803	Ukosta, akasta ja kahdesta kissanpojasta: Kesäinen kertomus sydänsalolaisten hiljaiselosta	Santeri Rissanen	fi	
-37026	Kahdeksan kuukautta Shpalernajassa	Kyösti Wilkuna	fi	h
-53129	Korvenkylän nuoriso: Näytelmä kahdessa näytöksessä	Väikkö Vuokko	fi	d
-77640	Kahden tulen välissä: Kolminäytöksinen huvinäytelmä	Frans Talaskivi	fi	
-79036	Pakolaiset I: Romaani kahdesta maanosasta	Arthur Conan Doyle	fi	
-76436	Lemun rannalla: Laulunäytelmä kahdessa kuvaelmassa	Karl Rosendahl	fi	dl
-59266	Hiltu ja Ragnar: Kertomus kahdesta ihmislapsesta	Frans Eemil Sillanpää	fi	!
-57386	Kahden reportterin seikkailut: Seikkailuromaani	Olli Karila	fi	a
-79037	Pakolaiset II: Romaani kahdesta maanosasta	Arthur Conan Doyle	fi	
-26406	Rikas eno: Laulunsekainen huvinäytelmä kahdessa näytöksessä	August Blanche	fi	du
-66942	The Building in Japan	Teijiro Takagi		j
-32443	Saga of Halfred the Sigskald: A Northern Tale of the Tenth Century	Felix Dahn		afhv
-31221	The Genera of Phyllomedusine Frogs (Anura: Hylidae)	William Edward Duellman		!s
-69380	Zord idő (1. kötet): Regény három részben	Zsigmond Kemény	hu	h
-69381	Zord idő (2. kötet): Regény három részben	Zsigmond Kemény	hu	h
-68979	A rajongók (1. kötet): Regény	Zsigmond Kemény	hu	h
-68980	A rajongók (2. kötet): Regény	Zsigmond Kemény	hu	
-32515	The Maner of the Tryumphe of Caleys and Bulleyn and The Noble Tryumphant Coronacyon of Quene Anne, Wyfe unto…			+h
-47398	Muistoja Naantalista: eli Vanhan Tädin Kertomus	Theodolinda Hahnsson	fi	
-76037	Ursula tädin onnettomuus: Novelli	Georges Ohnet	fi	!
-59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!y
-31443	Ο Σινάνης: Κωμωδία εις πέντε πράξεις	D. K. Vyzantios	el	du
+21654	In and Around Berlin	Minerva Brace Norton		t	
+18722	Transactions of the American Society of Civil Engineers, vol. LXVIII, Sept. 1910	James H. Brace and others			5
+13515	Bracebridge Hall, or The Humorists	Washington Irving		u	
+26327	Casa Braccio, Volumes 1 and 2	F. Marion Crawford		+h	
+40378	Il trionfo: Dramma in quattro atti	Roberto Bracco	it	d	
+14228	Bracebridge Hall	Washington Irving		u	3
+72437	The life of Poggio Bracciolini	William Shepherd		bh	
+37931	Un'avventura di viaggio	Roberto Bracco	it	dlu	
+37935	Una donna	Roberto Bracco	it	d	
+19037	Transactions of the American Society of Civil Engineers, Vol. LXVIII, Sept. 1910	James H. Brace and Francis Mason			2
+37934	Non fare ad altri...	Roberto Bracco	it	du	
+50425	Four-Fifty Miles to Freedom	Maurice Andrew Brackenreed Johnston and Kenneth Darlaston Yearsley		bhz	
+7335	Jack Harkaway and His Son's Escape from the Brigands of Greece	Bracebridge Hemyng		+a	
+38218	La fine dell'amore	Roberto Bracco	it	d	
+40377	Infedele: Commedia in tre atti	Roberto Bracco	it	d	
+37932	Le disilluse	Roberto Bracco	it	d	
+46653	The Slave of the Mine; or, Jack Harkaway in 'Frisco	Bracebridge Hemyng		+a	
+21452	Ernest Bracebridge: School Days	William Henry Giles Kingston		c	
+9098	Tacitus and Bracciolini. The Annals Forged in the XVth Century	John Wilson Ross		h	
+42929	Sperduti nel buio: Dramma in tre atti	Roberto Bracco	it	d	
+32664	Black Amazon of Mars	Leigh Brackett		+!ax	
+38216	Fiori d'arancio	Roberto Bracco	it	d	
+40802	The Behavior of the Honey Bee in Pollen Collecting	Dana Brackenridge Casteel		!ns	
+37936	Dopo il veglione o viceversa	Roberto Bracco	it	du	
+23312	The Education of American Girls	Anna C. Brackett			
+38217	Don Pietro Caruso	Roberto Bracco	it	d	
+6319	Bric-à-brac	Alexandre Dumas	fr		
+43360	Fotografia senza.... - Notte di neve - La chiacchierina	Roberto Bracco	it	d	
+73609	A guide to the shell and starfish galleries: (Mollusca, Polyzoa, Brachiopoda, Tunicata, Echinoderma, and…	British Museum. Department of Zoology and others		ns	9
+38298	Isabella Orsini, duchessa di Bracciano	Francesco Domenico Guerrazzi	it	h	
+11121	The bracelets: or, Amiability and industry rewarded	Maria Edgeworth		c	
+22544	A World is Born	Leigh Brackett		+!x	
+63917	Lorelei of the Red Mist	Leigh Brackett and Ray Bradbury		+!ax	
+37933	Lui lei lui	Roberto Bracco	it	du	
+33431	The Dangerous Classes of New York, and Twenty Years' Work Among Them	Charles Loring Brace		h	
+34475	Materialized apparitions: if not beings from another life, what are they	Edward Augustus Brackett		pr	
+46588	Jack Harkaway in New York; or, The Adventures of the Travelers' Club	Bracebridge Hemyng		+au	
+64043	Enchantress of Venus	Leigh Brackett		+!x	
+76209	Brackenridge's Journal of a voyage up the river Missouri, 1811; Franchère's Voyage to Northwest Coast…	H. M. Brackenridge and Gabriel Franchère		bht	
+46213	Nemmeno un bacio: Dramma in tre atti e un epilogo	Roberto Bracco	it	d	
+46164	Il piccolo santo: Dramma in cinque atti	Roberto Bracco	it	d	
+43285	Il frutto acerbo: Commedia in tre atti	Roberto Bracco	it	d	
+72439	The road to Sinharat	Leigh Brackett		+!x	
+62996	The Jewel of Bas	Leigh Brackett		+!x	
+43356	La piccola fonte: Dramma in quattro atti	Roberto Bracco	it	d	
+42928	Uno degli onesti: Commedia in un atto	Roberto Bracco	it	d	
+70125	Mexican letters written during the progress of the late war between the United States and Mexico, no. 1.	H. M. Brackenridge		h	
+43511	I fantasmi: Dramma in quattro atti	Roberto Bracco	it	d	
+62349	The Blue Behemoth	Leigh Brackett		+!ax	
+68718	Out of the sea	Leigh Brackett		+!x	
+72372	The fool of the family	Bracebridge Hemyng		+u	
+63872	The Beast-Jewel of Mars	Leigh Brackett		+!x	
+46214	Il perfetto amore: Dialogo in tre atti	Roberto Bracco	it	dl	
+46162	Ad armi corte: Commedia in un atto	Roberto Bracco	it	du	
+61890	The Dragon-Queen of Jupiter	Leigh Brackett		+!axz	
+63956	Queen of the Martian Catacombs	Leigh Brackett		+!x	
+38204	Tragedie dell'anima	Roberto Bracco	it	d	
+46163	Maschere: Dramma in un atto	Roberto Bracco	it	d	
+62249	Outpost on Io	Leigh Brackett		+!xz	
+43512	Nellina: Dramma in tre atti	Roberto Bracco	it	d	
+62382	Thralls of the Endless Night	Leigh Brackett		+!x	
+42927	Il diritto di vivere: Dramma in tre atti	Roberto Bracco	it	d	
+63686	Last Call From Sector 9G	Leigh Brackett		+!x	
+74662	The mirror and the bracelet: or, Little bullets from Batala	A. L. O. E.			
+43260	Maternità: Dramma in quattro atti	Roberto Bracco	it	d	
+62316	Citadel of Lost Ships	Leigh Brackett		+!x	
+23170	A Brace Of Boys	Fitz Hugh Ludlow		cu	
+29225	The Battle of Bunkers-Hill	H. H. Brackenridge		dh	
+33545	Food of the Crow, Corvus brachyrhynchos Brehm, in South-central Kansas	Dwight R. Platt		ns	
+62037	Child of the Sun	Leigh Brackett		+!x	
+61844	The Stellar Legion	Leigh Brackett		+!x	
+64026	Shannach—The Last	Leigh Brackett		+!ax	
+63062	Terror Out of Space	Leigh Brackett		+!x	
+35048	I pazzi: dramma in quattro atti	Roberto Bracco	it	d	
+63516	The Vanishing Venusians	Leigh Brackett		+!x	
+70310	The starmen	Leigh Brackett		+!x	
+49486	Die große Gauklerin: Ein Roman aus Venedig	Carry Brachvogel	de		
+59012	Young Jack Harkaway Fighting the Pirates of the Red Sea	Bracebridge Hemyng		+a	
+72954	Le braconnier de la mer	Jean Mauclère	fr		
+78481	Miss Bracegirdle and others	Stacy Aumonier			
+78427	The Bracknels: a family chronicle	Forrest Reid			
+24288	Das Stunden-Buch	Rainer Maria Rilke	de	+oqr	
+22517	Deutsche Literaturgeschichte in einer Stunde	Klabund	de		
+12053	Gladius Dei; Schwere Stunde	Thomas Mann	de		
+49914	Cancionero de Lope de Stúñiga: Códice del siglo XV.		es	ho	
+49779	Publicity Stunt	Robert Moore Williams		+!aux	
+42311	Eine Stunde hinter Mitternacht	Hermann Hesse	de	!	
+72801	Tag und Nacht: Der Stunden schneller Wechsellauf vom Morgengrauen bis Mitternacht		de	+o	4
+42337	Die erste Stunde nach dem Tode: Eine Gespenstergeschichte	Max Brod	de	!qwx	
+73814	It is to laugh: A book of games and stunts	Edna Geister		!u	
+61737	Verflossene Stunden: Novelle	Sophie Junghans	de		
+14565	Cosmos: A Sketch of the Physical Description of the Universe, Vol. 1	Alexander von Humboldt		s	
+6322	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 1	Alexander von Humboldt and Aimé Bonpland		st	
+26640	The Humbugs of the World	P. T. Barnum		u	
+7014	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 2	Alexander von Humboldt and Aimé Bonpland		nst	
+48217	The Treasure of the Humble	Maurice Maeterlinck		qr	
+7254	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 3	Alexander von Humboldt and Aimé Bonpland		nt	
+67073	Our Humble Helpers: Familiar Talks on the Domestic Animals	Jean-Henri Fabre		cn	3
+22492	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 1.	Alexander von Humboldt	de	hnst	
+22761	Ideen zu einer Physiognomik der Gewächse	Alexander von Humboldt	de	qst	
+67183	Aspects of nature, in different lands and different climates (Vol. 1 of 2)	Alexander von Humboldt		nt	
+67420	Letters of Alexander von Humboldt to Varnhagen von Ense.	Alexander von Humboldt		bh	
+42088	Nouveau Glossaire Genevois, tome 2/2	Jean Humbert	fr		
+22659	Rede, gehalten bei der Eröffnung der Versammlung deutscher Naturforscher und Ärzte in Berlin, am 18. September…	Alexander von Humboldt	de	s	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+68953	Aspects of nature, in different lands and different climates (Vol. 2 of 2)	Alexander von Humboldt		ns	
+41843	Nouveau Glossaire Genevois, tome 1/2	Jean Humbert	fr		
+37866	A Humble Enterprise	Ada Cambridge		+	
+61831	Cristóbal Colón y el descubrimiento de América, Tomo 1	Alexander von Humboldt	es	h	
+27712	Sir Harry Hotspur of Humblethwaite	Anthony Trollope			
+32384	An Humble Proposal to the People of England, for the Increase of their Trade, and Encouragement of Their…	Daniel Defoe		hi	
+38638	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 4.	Alexander von Humboldt	de	st	
+61832	Cristóbal Colón y el descubrimiento de América, Tomo 2	Alexander von Humboldt	es	bh	
+76523	Rich and humble: A story for young people	Oliver Optic		+c	
+28280	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 3.	Alexander von Humboldt	de	nt	
+20520	The Hero of the Humber; Or, The History of the Late Mr. John Ellerthorpe	Henry Woodcock		bhr	
+38096	Humboldt	Robert Green Ingersoll		bs	
+74452	Humbug: a study in education	E. M. Delafield			
+31030	Japan	Aimé Humbert	nl	h	28
+64719	Le trésor des humbles	Maurice Maeterlinck	fr	q	
+32557	An Humble Address and Earnest Appeal to Those Respectable Personages in Great-Britain and Ireland, Who, by…	Josiah Tucker		h	
+36646	The Philosophic Grammar of American Languages, as Set Forth by Wilhelm von Humboldt	Daniel G. Brinton		q	
+61661	Circular Saws	Humbert Wolfe		fuvy	
+61598	London Sonnets	Humbert Wolfe		+o	
+61440	Shylock reasons with Mr. Chesterton, and other poems	Humbert Wolfe		+o	
+73746	The proud girl humbled, or the two school-mates: For little boys and girls	Mrs. Hughs		c	
+78243	The silver cat, and other poems	Humbert Wolfe			
+27461	The Orchard of Tears	Sax Rohmer		!	
+1182	Dope	Sax Rohmer		!e	
+40108	Tales of Secret Egypt	Sax Rohmer		!aexy	
+2028	The Yellow Claw	Sax Rohmer		!e	
+41619	The Haunting of Low Fennel	Sax Rohmer		!e	
+1183	The Return of Dr. Fu-Manchu	Sax Rohmer		!e	
+19706	Brood of the Witch-Queen	Sax Rohmer		+!ex	
+1159	Fire-Tongue	Sax Rohmer		!e	
+6382	Bat Wing	Sax Rohmer		!e	
+15323	The Green Eyes of Bâst	Sax Rohmer		!e	
+19142	The Devil Doctor	Sax Rohmer		!e	
+2126	The Quest of the Sacred Slipper	Sax Rohmer		!ae	
+5697	Tales of Chinatown	Sax Rohmer		!ey	
+21879	The Sins of Séverac Bablon	Sax Rohmer		!	
+17959	The Hand of Fu-Manchu	Sax Rohmer		!ae	
+45418	Deutschlands Beruf in der Gegenwart und Zukunft	Theodor Rohmer	de	hq	
+18613	The Golden Scorpion	Sax Rohmer		!e	
+69544	The exploits of Captain O'Hagan	Sax Rohmer		!au	
+22731	Tin-types taken in the streets of New York: a series of stories and sketches portraying many singular phases…	Lemuel Ely Quigg		+y	2
+64578	Magic Shadows: The Story of the Origin of Motion Pictures	Martin Quigley		!hj	5
+10058	The Divine Office: A Study of the Roman Breviary	Edward J. Quigley		hr	
+72158	History of anthropology	Alfred C. Haddon and A. Hingston Quiggin		!h	3
+38726	Index to Kindergarten Songs Including Singing Games and Folk Songs	Margery Closey Quigley		+cj	
+11078	What Dress Makes of Us	Dorothy Quigley			
+16958	The Cross and the Shamrock	Hugh Quigley		hr	
+40489	Le Suicide: Etude de Sociologie	Émile Durkheim	fr		
+55501	Éducation et sociologie	Émile Durkheim	fr		
+52437	The Heart of Cherry McBain: A Novel	Douglas Durkin		!	
+72549	A szociológia módszere	Émile Durkheim	hu		
+50113	My Memoirs, Vol. II, 1822 to 1825	Alexandre Dumas		b	
+41913	Travels Through North America, During the Years 1825 and 1826. v. 1-2	Duke of Saxe-Weimar-Eisenach Bernhard		ht	
+42685	The 'Fan Kwae' at Canton Before Treaty Days 1825-1844	William C. Hunter		h	
+61518	Lafayette in America in 1824 and 1825, Vol. 1 (of 2)	Auguste Levasseur		bh	
+46110	Pattie's Personal Narrative, 1824-1830; Willard's Inland Trade with New Mexico, 1825, and Downfall of the…	James O. Pattie and others		abht	
+33467	Narrative of a Second Expedition to the Shores of the Polar Sea, in the Years 1825, 1826, and 1827	John Franklin and John Richardson		aht	
+42482	A Five Years' Residence in Buenos Ayres, During the years 1820 to 1825	George Thomas Love		ht	
+15307	The Narrative of Gordon Sellar Who Emigrated to Canada in 1825	Gordon Sellar		bh	
+65597	Tales of the Wild and the Wonderful [1825]	Mary Diana Dods		fvy	
+61778	Lafayette in America in 1824 and 1825, Vol. 2 (of 2)	Auguste Levasseur		bh	
+1472	In a German Pension	Katherine Mansfield		+y	
+43761	La Pensée de l'Humanité	Leo Tolstoy	fr	qr	
+397	L'Allegro, Il Penseroso, Comus, and Lycidas	John Milton		o	
+9954	The story of the invention of steel pens: with a description of the manufacturing process by which they are…	Henry Bore		h	
+49887	Pensées d'une amazone	Natalie Clifford Barney	fr	!	
+41991	Mathématiques et Mathématiciens: Pensées et Curiosités		fr	mq	
+2720	The Pension Beaurepas	Henry James		+	
+43861	Granos de oro: Pensamientos Seleccionados en las Obras de José Martí	José Martí	es	!	
+60126	Pens and types: or, Hints and helps for those who write, print, read, teach, or learn	Benjamin Drew			
+31309	Der Trotzkopf: Eine Pensionsgeschichte für erwachsene Mädchen	Emmy von Rhoden	de	+c	2
+56047	Cabezas: Pensadores y Artistas, Políticos	Rubén Darío	es		
+76605	Pensées, maximes et fragments	Arthur Schopenhauer	fr	q	
+57982	España invertebrada: Bosquejo de algunos pensamientos históricos	José Ortega y Gasset	es	h	
+29772	Notes de Voltaire et de Condorcet sur les pensées de Pascal	Blaise Pascal and others	fr	q	
+28616	Penshurst Castle in the Time of Sir Philip Sidney	Emma Marshall		h	
+30535	El origen del pensamiento	Armando Palacio Valdés	es		
+49268	Die Mädchen des Pensionats: Humoreske	Ernst Eckstein	de	u	
+77562	Facing old age: a study of old age dependency in the United States and old age pensions	Abraham Epstein			
+58579	Miei Pensieri di varia Umanità	Giovanni Pascoli	it	q	
+17840	De la télépathie: Étude sur la transmission de la pensée	Émile Hureau	fr	ps	
+75601	Hier et demain: pensées brèves	Gustave Le Bon	fr	hpq	
+19152	Le journal d'une pensionnaire en vacances	Noémie Dondel Du Faouëdic	fr	c	
+47889	Pensieri, Discorsi, Illustrazioni	Francesco Domenico Guerrazzi	it	q	
+64680	Pensaci, Giacomino!	Luigi Pirandello	it	d	
+75792	Le penseur et la crétine: récits	H.-R. Lenormand	fr	+y	
+56892	Pensées sans langage	Francis Picabia	fr	!o	
+67283	Pensées d'un mercanti	Pierre Veber	fr	u	
+41535	Pistol and Revolver Shooting	A. L. A. Himmelwright			4
+75995	Pistol marksmanship	United States. Marine Corps			2
+41388	The Modern American Pistol and Revolver	Arthur Corbin Gould			3
+41610	The Modern Pistol and How to Shoot It	Walter Winans			3
+41335	Automatic Pistol Shooting	Walter Winans			
+39239	Rimatori siculo-toscani del dugento. Serie prima - Pistoiesi-Lucchesi-Pisani		it	o	
+75507	Pistols for two	H. L. Mencken and George Jean Nathan		!bu	
+67251	Eine feine Woche!	Fritz Pistorius	de	+	
+52035	Karhu-Antin Anni ja Spof'in pistooli: Kertomus Suomen sodan ajoilta 1808-09	J. O. Åberg	fi	h	
+28863	Der Dichter und das Phantasieren	Sigmund Freud	de	p	
+16880	Über die Dichtkunst beim Aristoteles	Aristotle	de	q	
+56641	Auswahl aus den Dichtungen Eduard Mörikes	Eduard Mörike	de	o	
+37128	Kleine Dichtungen	Robert Walser	de	+y	
+40564	Jeremias: Eine dramatische Dichtung in neun Bildern	Stefan Zweig	de	+dr	
+48148	Der Dichter Lenz und Friedericke von Sesenheim	Johann Wolfgang von Goethe and others	de	o	
+29719	Dichtertje - De Uitvreter - Titaantjes	Nescio	nl	+!y	
+13326	Van vijf moderne dichters	P. C. Boutens and others	nl	!o	
+40165	Die Versuchung: Ein Gespräch des Dichters mit dem Erzengel und Luzifer	Franz Werfel	de	dq	
+27671	Het dichtste bij de Zuidpool	Ernest Henry Shackleton	nl	abht	
+29946	Eine Kindheitserinnerung aus »Dichtung und Wahrheit«	Sigmund Freud	de	p	
+40391	Der Dichter in Dollarica	Ernst von Wolzogen	de	tu	
+60603	Der Tod des Tizian. Idylle. Zwei Dichtungen	Hugo von Hofmannsthal	de	d	
+51254	Norby: Eine dramatische Dichtung	Waldemar Bonsels	de	+d	
+48086	Walther von der Vogelweide: Ein altdeutscher Dichter	Ludwig Uhland	de	+bo	
+67276	Faust: Dramatisch dichtstuk van Goethe [deel 1]	Johann Wolfgang von Goethe	nl	+d	
+32450	Über den Expressionismus in der Literatur und die neue Dichtung	Kasimir Edschmid	de	!	
+50296	Ludwig Tiecks Genoveva, als romantische Dichtung betrachtet	Johann Ranftl	de	d	
+46840	Die Nackten: Eine Dichtung	Alfred Wolfenstein	de	o	
+58957	Karlsschüler und Dichter: Geschichtliche Erzählung für die deutsche Jugend	Anton Ohorn	de	ch	
+22525	John Lyly	John Dover Wilson		!b	
+77587	The chief Elizabethan dramatists, excluding Shakespeare: selected plays by Lyly, Peele, Greene, Marlowe, Kyd…				3
+61407	The Escorial: a historical and descriptive account of the Spanish royal palace, monastery and mausoleum	Albert Frederick Calvert		hj	
+53578	The Mausoleum at Halicarnassus Restored in Conformity With the Recently Discovered Remains	James Fergusson		hj	2
+34601	Gammer Gurton's Garland; Or, The Nursery Parnassus			+co	
+37503	Gammer Gurton's Needle			+du	
+77571	I tolfte timmen: En gammal, dåraktig kvinnas bekännelser	Gertrud Almqvist	sv		
+76487	Folkhumor: Skämtsagor och historier från olika länder för ung och gammal	Elias Grip	sv	+cfuv	
+33389	A Pair of Schoolgirls: A Story of School Days	Angela Brazil		+c	
+18605	A Pair of Patient Lovers	William Dean Howells		l	
+23501	A Pair of Clogs	Amy Walton		cy	
+64891	A Pair of Them	Evelyn Raymond		+c	
+64016	A Paris pair; Their day's doings	Beatrice Bradshaw Brown		+c	3
+60944	Ralph 124C 41+: A Romance of the Year 2660	Hugo Gernsback		!x	
+40012	Ein Buch, das gern ein Volksbuch werden möchte	Marie von Ebner-Eschenbach	de	+	
+3669	A Woman-Hater	Charles Reade		+	
+2372	The Woman-Haters	Joseph Crosby Lincoln		+u	
+14853	The Stowmarket Mystery; Or, A Legacy of Hate	Louis Tracy		e	
+1455	The Hated Son	Honoré de Balzac		h	
+71024	The man she hated: or, Won by strategy	Alex. McVeigh Miller		l	
+71769	A tragedy of love and hate: or, a woman's vow	Bertha M. Clay		+el	
+30815	The hate disease	Murray Leinster		!x	
+25644	The Man Who Hated Mars	Randall Garrett		+!x	
+73960	The man who hated himself	Walt Coburn		+!a	
+35679	Pieces of Hate; And Other Enthusiasms	Heywood Broun		u	
+29503	The Hated	Frederik Pohl		+!x	
+58303	Swetnam, the Woman-hater, arraigned by women			+d	
+64528	Venus Hate	John McGreevey		!x	
+49223	Fuochi di bivacco	Alfredo Oriani	it		
+46194	Avioelämää 2: Kahdeksantoista aviojuttua	August Strindberg	fi		
+52537	Kahden sydämen salaisuudet: Eriskummallinen kertomus	Fyodor Dostoyevsky	fi		
+42873	Kuningas Henrik Kahdeksas	William Shakespeare	fi	dh	
+52530	1868 ja 1968: Leikkikuvailus lauluilla kahdessa näytöksessä	August Blanche	fi	d	
+50168	Vekkulit ja kekkulit: Leikki-näytelmä kahdessa näytöksessä	Antero Warelius	fi	du	
+52054	Kahden vuoden loma-aika	Jules Verne	fi	ac	
+52771	Kahdeksan serkusta	Louisa May Alcott	fi	c	
+52658	Kahden nuoren aviovaimon muistelmat	Honoré de Balzac	fi	!	
+50304	Arabian-pulweria: Komedia yhtenä näytöksenä, kahdella waihoksella	Ludvig Holberg	fi	du	
+45371	Seikkailu saaristossa: Laulunsekainen huvinäytelmä kahdessa näytöksessä	Zacharias Topelius	fi	adl	
+51504	Kepponen: Huvinäytelmä kahdessa näytöksessä	Ernst Lundquist	fi	du	
+48098	En voi: Perhekuvaus kahdessa näytöksessä	Johan Ludvig Runeberg	fi	d	
+52369	Hakalan rahat: Näytelmä kahdessa näytöksessä	Armas E. Turunen	fi	d	
+47863	Kahden taalarin raha	A. E. Ingman	fi	afv	
+14607	Kahden talonpojan ulkomaan-matka	Fritz Reuter	fi	u	
+45127	Kappale kahden matkaa	Marja Salmela	fi		
+75290	Kahden muurahaisen seikkailut	Nanny Hammarström	fi	ac	
+24638	Kahdeksantoista runoniekkaa: Valikoima Korhosen, Lyytisen, Makkosen, Kymäläisen, Puhakan, Räikkösen y.m…		fi	fov	
+73837	Kantopään lukuhuoneella: Kansannäytelmä kahdessa näytöksessä	Väinö Kataja	fi	d	
+21444	Peritäänkö vihakin? Jutelma kahdessa osassa	K. J. Gummerus	fi		
+65657	Kahden tulen välissä: Romaani Yhdysvaltain kansalaissodasta	Archibald Clavering Gunter	fi	hl	
+61140	Valkoiset sisaret: Tarina kahdenneltatoista vuosisadalta	Florence L. Barclay	fi	h	
+75803	Ukosta, akasta ja kahdesta kissanpojasta: Kesäinen kertomus sydänsalolaisten hiljaiselosta	Santeri Rissanen	fi		
+37026	Kahdeksan kuukautta Shpalernajassa	Kyösti Wilkuna	fi	h	
+53129	Korvenkylän nuoriso: Näytelmä kahdessa näytöksessä	Väikkö Vuokko	fi	d	
+77640	Kahden tulen välissä: Kolminäytöksinen huvinäytelmä	Frans Talaskivi	fi		
+79036	Pakolaiset I: Romaani kahdesta maanosasta	Arthur Conan Doyle	fi		
+76436	Lemun rannalla: Laulunäytelmä kahdessa kuvaelmassa	Karl Rosendahl	fi	dl	
+59266	Hiltu ja Ragnar: Kertomus kahdesta ihmislapsesta	Frans Eemil Sillanpää	fi	!	
+57386	Kahden reportterin seikkailut: Seikkailuromaani	Olli Karila	fi	a	
+79037	Pakolaiset II: Romaani kahdesta maanosasta	Arthur Conan Doyle	fi		
+26406	Rikas eno: Laulunsekainen huvinäytelmä kahdessa näytöksessä	August Blanche	fi	du	
+66942	The Building in Japan	Teijiro Takagi		j	3
+32443	Saga of Halfred the Sigskald: A Northern Tale of the Tenth Century	Felix Dahn		afhv	
+31221	The Genera of Phyllomedusine Frogs (Anura: Hylidae)	William Edward Duellman		!s	
+69380	Zord idő (1. kötet): Regény három részben	Zsigmond Kemény	hu	h	3
+69381	Zord idő (2. kötet): Regény három részben	Zsigmond Kemény	hu	h	
+68979	A rajongók (1. kötet): Regény	Zsigmond Kemény	hu	h	2
+68980	A rajongók (2. kötet): Regény	Zsigmond Kemény	hu		2
+32515	The Maner of the Tryumphe of Caleys and Bulleyn and The Noble Tryumphant Coronacyon of Quene Anne, Wyfe unto…			+h	
+47398	Muistoja Naantalista: eli Vanhan Tädin Kertomus	Theodolinda Hahnsson	fi		
+76037	Ursula tädin onnettomuus: Novelli	Georges Ohnet	fi	!	
+59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!y	
+31443	Ο Σινάνης: Κωμωδία εις πέντε πράξεις	D. K. Vyzantios	el	du	

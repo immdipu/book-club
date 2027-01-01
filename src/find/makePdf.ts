@@ -3,11 +3,16 @@ import { type Block, type TextBook, textOf } from './bookText.ts';
 import { coverOf, openBookDrawing } from './covers.ts';
 import { type Face, faces, type FontTable, Letters, type LoadFont } from './font.ts';
 import { hex, hexText, pdfCreator, PdfFile } from './pdfFile.ts';
+import type { Picture } from './pictures.ts';
 
 type Options = {
   fonts: FontTable;
   loadFont: LoadFont;
-  /** Chooses the cover, and becomes the fingerprint of the PDF. */
+  /** The cover of the old book. Without it the book gets a coloured one. */
+  cover: Picture | null;
+  /** Gives null for a picture that is missing or damaged. */
+  loadPicture: (path: string) => Promise<Picture | null>;
+  /** Chooses the colour of the cover, and becomes the fingerprint of the PDF. */
   id: number;
   /** The lines of the last page. */
   credits: string[];
@@ -51,8 +56,13 @@ const styles = {
   text: { ...plainStyle, indent: 14.3 },
   verse: { ...setApart, hanging: 13.2 },
   quote: setApart,
+  caption: { ...plainStyle, size: 9, line: 12 },
   credits: { ...plainStyle, size: 9.5, line: 14.25, after: 7.6 },
 } satisfies Record<string, Style>;
+
+/** The old pictures are made for a screen where a page is about 600 pixels wide. */
+const pointsPerPixel = 0.45;
+const pictureGap = 9;
 
 // ---- Lines
 
@@ -154,6 +164,7 @@ class Pages {
   private static groupSize = 32;
   private pdf: PdfFile;
   private groups: number[] = [];
+  private pictures: number[] = [];
   readonly rootId: number;
   readonly ids: number[] = [];
 
@@ -162,12 +173,23 @@ class Pages {
     this.rootId = pdf.reserve();
   }
 
-  async add(content: string) {
+  /** Returns the name with which a page can draw the picture. */
+  addPicture({ jpeg, width, height, isGrey }: Picture): string {
+    const colours = isGrey ? 'DeviceGray' : 'DeviceRGB';
+    const details = `/Type/XObject/Subtype/Image/Width ${width}/Height ${height}/ColorSpace/${colours}`;
+    this.pictures.push(this.pdf.addPacked(jpeg, `${details}/BitsPerComponent 8/Filter/DCTDecode`));
+    return `/Picture${this.pictures.length - 1}`;
+  }
+
+  async add(content: string, height = page.height) {
     // Packing waits a moment on every page, and that keeps the app alive during a long book.
     const contentId = await this.pdf.addStream(content);
     if (this.ids.length % Pages.groupSize === 0) this.groups.push(this.pdf.reserve());
     const group = this.groups[this.groups.length - 1];
-    this.ids.push(this.pdf.add(`<</Type/Page/Parent ${group} 0 R/Contents ${contentId} 0 R>>`));
+    const size = height === page.height ? '' : `/MediaBox[0 0 ${page.width} ${round(height)}]`;
+    this.ids.push(
+      this.pdf.add(`<</Type/Page/Parent ${group} 0 R/Contents ${contentId} 0 R${size}>>`),
+    );
   }
 
   finish(fonts: string) {
@@ -179,8 +201,9 @@ class Pages {
         id,
       );
     }
+    const pictures = this.pictures.map((id, index) => `/Picture${index} ${id} 0 R`).join('');
     this.pdf.add(
-      `<</Type/Pages/Count ${this.ids.length}/Kids[${listOf(this.groups)}]/MediaBox[0 0 ${page.width} ${page.height}]/Resources<</Font<<${fonts}>>/ExtGState<</Soft<</ca .75>>/Solid<</ca 1>>>>>>>>`,
+      `<</Type/Pages/Count ${this.ids.length}/Kids[${listOf(this.groups)}]/MediaBox[0 0 ${page.width} ${page.height}]/Resources<</Font<<${fonts}>>/XObject<<${pictures}>>/ExtGState<</Soft<</ca .75>>/Solid<</ca 1>>>>>>>>`,
       this.rootId,
     );
   }
@@ -303,14 +326,18 @@ export async function makePdf(book: TextBook, options: Options): Promise<Blob> {
     content += `${run ? `[<${run}>]TJ\n` : ''}ET\n`;
   };
 
+  const drawInMiddle = (text: Text, line: Line, size: number, baseline: number) => {
+    let width = 0;
+    for (let at = line.from; at < line.to; at += 1) {
+      width += (text.fonts[at].widthOf(text.codes[at]) / 1000) * size;
+    }
+    drawLine(text, line, size, (page.width - width) / 2, baseline);
+  };
+
   const endPage = async () => {
     const number = toText([{ text: String(pages.ids.length + 1), face: 'text' }]);
-    const size = 8;
-    let width = 0;
-    for (const code of number.codes) width += (fonts.text.widthOf(code) / 1000) * size;
     content += `${quietInk}\n`;
-    const line = { from: 0, to: number.codes.length, indent: 0 };
-    drawLine(number, line, size, (page.width - width) / 2, 17);
+    drawInMiddle(number, { from: 0, to: number.codes.length, indent: 0 }, 8, 17);
     await pages.add(content);
     content = '';
     y = 0;
@@ -338,7 +365,73 @@ export async function makePdf(book: TextBook, options: Options): Promise<Blob> {
     }
   };
 
-  const addCover = async () => {
+  type Placed = { name: string; width: number; height: number; caption: Text; lines: Line[] };
+  /** Pictures that did not fit on the page where they belong. */
+  const waiting: Placed[] = [];
+  let pageOfWaiting = 0;
+  const loaded = new Map<string, { name: string; picture: Picture } | null>();
+
+  const loadPicture = async (path: string) => {
+    if (!loaded.has(path)) {
+      const picture = await options.loadPicture(path);
+      loaded.set(path, picture && { name: pages.addPicture(picture), picture });
+    }
+    return loaded.get(path);
+  };
+
+  const addPicture = async ({ picture: place, spans }: Block) => {
+    const found = place && (await loadPicture(place.path));
+    if (!found || found.picture.width < (place.isInText ? 200 : 30)) return;
+    const { size, line } = styles.caption;
+    const caption = toText(spans);
+    const lines = balanceLines(caption, size, columnWidth).slice(0, 12);
+    const { width, height } = found.picture;
+    const maxHeight = columnHeight - lines.length * line;
+    const scale = Math.min(pointsPerPixel, columnWidth / width, maxHeight / height);
+    if (waiting.length === 0) pageOfWaiting = pages.ids.length;
+    waiting.push({
+      name: found.name,
+      width: width * scale,
+      height: height * scale,
+      caption,
+      lines,
+    });
+  };
+
+  /** Draws the pictures. One that doesn't fit waits until text has filled the page, if that is possible. */
+  const placePictures = async (canWait: boolean) => {
+    while (waiting.length > 0) {
+      const { name, width, height, caption, lines } = waiting[0];
+      const { size, line: lineHeight } = styles.caption;
+      const gap = y > 0 ? pictureGap : 0;
+      const space = columnHeight - y - gap - lines.length * lineHeight;
+      // A little smaller is better than a page with an empty half.
+      const scale = Math.min(1, space / height);
+      if (scale < 0.7 && y > 0) {
+        if (canWait && waiting.length === 1 && pageOfWaiting === pages.ids.length) return;
+        await endPage();
+        continue;
+      }
+      waiting.shift();
+      y += gap + height * scale;
+      const left = (page.width - width * scale) / 2;
+      const foot = page.height - page.top - y;
+      content += `q ${round(width * scale)} 0 0 ${round(height * scale)} ${round(left)} ${round(foot)} cm ${name} Do Q\n${quietInk}\n`;
+      for (const line of lines) {
+        y += lineHeight;
+        drawInMiddle(caption, line, size, page.height - page.top - y + 1);
+      }
+      y += pictureGap;
+    }
+  };
+
+  const addRealCover = async (cover: Picture) => {
+    const height = (page.width * cover.height) / cover.width;
+    const name = pages.addPicture(cover);
+    await pages.add(`q ${page.width} 0 0 ${round(height)} 0 0 cm ${name} Do Q`, height);
+  };
+
+  const addColouredCover = async () => {
     const { cloth, drawing } = coverOf(options.id);
     content += `${colour(cloth)} rg 0 0 ${page.width} ${page.height} re f\n${colour(drawing)} rg\n`;
     content += `${pdfPath(openBookDrawing.left)} f\n/Soft gs ${pdfPath(openBookDrawing.right)} f /Solid gs\n1 1 1 rg\n`;
@@ -364,12 +457,19 @@ export async function makePdf(book: TextBook, options: Options): Promise<Blob> {
     content = '';
   };
 
-  await addCover();
+  if (options.cover) await addRealCover(options.cover);
+  else await addColouredCover();
 
   const levels = findLevels(book.blocks);
   let previous: Block['kind'] | null = null;
   for (const [index, block] of book.blocks.entries()) {
+    if (block.kind === 'picture') {
+      await addPicture(block);
+      await placePictures(true);
+      continue;
+    }
     const isHeading = block.kind === 'heading';
+    await placePictures(!isHeading);
     const isChapter = isHeading && block.level <= levels.chapter;
     if (isChapter && previous !== 'heading' && y > 0) await endPage();
     const style: Style = isChapter ? styles.chapter : styles[block.kind];
@@ -405,6 +505,7 @@ export async function makePdf(book: TextBook, options: Options): Promise<Blob> {
     previous = block.kind;
   }
 
+  await placePictures(false);
   if (y > 0) await endPage();
   y = styles.chapter.before;
   for (const line of options.credits) {

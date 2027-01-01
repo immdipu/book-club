@@ -1,378 +1,378 @@
 lets-read/a96c323a-3590-4169-a0a5-b6e9ba224b40	Topsy Turvy	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/a96c323a-3590-4169-a0a5-b6e9ba224b40/Topsy-Turvy_eng_PORTRAIT_V12024.04.03T182703+0000.pdf	https://letsread-images.hamropatro.com/Phsettlhp0X92GDo83hdwsv9MdA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/0d8aafcd-7767-4c8b-96df-8ae9a42ffbeb.jpg
-47128	Billy Topsail, M.D.: A Tale of Adventure With Doctor Luke of the Labrador	Norman Duncan		+a
-44037	The Adventures of Billy Topsail	Norman Duncan		+ac
-34268	Spinning Tops	John Perry		s
-29130	Billy Topsail & Company: A Story for Boys	Norman Duncan		+ac
-10547	Topsy-Turvy	Jules Verne		
-15658	Topsy-Turvy Land: Arabia Pictured for Children	Samuel Marinus Zwemer and Amy E. Zwemer		c
-35213	Afloat in the Forest; Or, A Voyage among the Tree-Tops	Mayne Reid		a
-44319	Miss Heck's Thanksgiving Party; or, Topsy Up To Date	Ida Hamilton Munsell		u
-31269	Upon The Tree-Tops	Olive Thorne Miller		n
-59605	A Topsy-Turvy Christmas	Elizabeth F. Guptill		+cdu
+47128	Billy Topsail, M.D.: A Tale of Adventure With Doctor Luke of the Labrador	Norman Duncan		+a	
+44037	The Adventures of Billy Topsail	Norman Duncan		+ac	
+34268	Spinning Tops	John Perry		s	4
+29130	Billy Topsail & Company: A Story for Boys	Norman Duncan		+ac	
+10547	Topsy-Turvy	Jules Verne			
+15658	Topsy-Turvy Land: Arabia Pictured for Children	Samuel Marinus Zwemer and Amy E. Zwemer		c	
+35213	Afloat in the Forest; Or, A Voyage among the Tree-Tops	Mayne Reid		a	3
+44319	Miss Heck's Thanksgiving Party; or, Topsy Up To Date	Ida Hamilton Munsell		u	
+31269	Upon The Tree-Tops	Olive Thorne Miller		n	
+59605	A Topsy-Turvy Christmas	Elizabeth F. Guptill		+cdu	
 lets-read/e32c39d2-0173-425d-ab74-fab21f302220	Listen to My Body	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e32c39d2-0173-425d-ab74-fab21f302220/Listen-to-My-Body_eng_PORTRAIT_V12026.09.25T182653+0000.pdf	https://letsread-images.hamropatro.com/NKaoY96m6quFERLEUokS2LMjsMU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/20294d62-f5a1-4f1b-950d-88016701ec1b.jpg
-73237	Synonyms and antonyms: An alphabetical list of words in common use, grouped with others of similar and…	Edith B. Ordway		
-71609	Andersonville diary: escape, and list of the dead, with name, co., regiment, date of death and no. of grave in…	John L. Ransom		bhz
-22569	The Listeners and Other Poems	Walter De la Mare		o
-3205	Moby Pronunciation List	Grady Ward		
-3206	Moby Multiple Language Lists of Common Words	Grady Ward		
-3204	Moby Hyphenation List	Grady Ward		
-25753	Radio Boys Loyalty; Or, Bill Brown Listens In	Wayne Whipple and S. F. Aaron		+ac
-72900	Lo Stato e l'istruzione pubblica nell'Impero Romano	Corrado Barbagallo	it	h
-3203	Moby Part of Speech List	Grady Ward		
-212	A List of Factorial Math Constants			m
-17474	How to Listen to Music, 7th ed.	Henry Edward Krehbiel		j
-55673	List of post offices in Canada, with the names of the postmasters ... 1872	Canada. Post Office Department		+h
-31183	Rembrandt, With a Complete List of His Etchings	Arthur Mayger Hind		+!bj
-56070	List of post offices in Canada, with the names of the postmasters ... 1873	Canada. Post Office Department		+h
-54216	The Mary Frances first aid book: with ready reference list of ordinary accidents and illnesses, and approved…	Jane Eayre Fryer		c
-50640	Elements of Surgery	Robert Liston		
-17202	Lists of Stories and Programs for Story Hours			!c
-26515	L'isthme de Panama	Michel Chevalier	fr	h
-67803	A List of Philippine Baptismal Names			!
-44962	Early American poetry, 1610-1820: a list of works in the New York Public Library			o
-52371	Armenia and the Armenians: A List of References in the New York Public Library			
-19157	A Mother's List of Books for Children	Gertrude Weld Arnold		c
-56203	List of post offices in Canada, with the names of the postmasters ... 1864	Canada. Post Office Department		h
-60516	List of post offices in Canada, with the names of the postmasters ... 1874	Canada. Post Office Department		+h
-51811	An abridged list of Commercial Handbooks of Sir Isaac Pitman & Sons, Ltd.	Isaac Pitman & Sons		+i
-10076	Lister's Great Adventure	Harold Bindloss		+al
-35968	A Check-List of the Birds of Idaho	M. Dale Arvey		!ns
-37658	A List of Kegan Paul, Trench & Co.'s Publications (1887)	Trench & Co. Kegan Paul		
-55691	A Complete Classified List of Books, Pamphlets, Etc., Published Exclusively by The Open Court Publishing Co.	Open Court Publishing Company		
-46620	A List of Books Published by Chatto & Windus, September 1891	Chatto & Windus		+
-39222	An Annotated Check List of the Mammals of Michoacán, México	E. Raymond Hall and Bernardo Villa Ramírez		!ns
-22092	Pasarse de listo	Juan Valera	es	
-43384	A Complete List of the Books Included in the S. & C. Series of Elementary Manuals for Mechanics and Students…	E. & F. N. Spon		
-19351	Curlie Carson Listens In	Roy J. Snell		+!ae
-55412	A list of books published by Chatto & Windus, October 1892	Chatto & Windus		+
-68757	List of post offices in Canada, with the names of the postmasters ... 1856	Canada. Post Office Department		h
-33477	Encyclopaedia Britannica, 11th Edition, Volume 5, Appendix: Author List			
-54084	List of post offices in Canada, with the names of the postmasters ... 1865	Canada. Post Office Department		h
-71408	Common names of a selected list of plants	Kling L. Anderson and Clenton E. Owensby		s
-53955	Chatto & Windus's List of Books, May 1883	Chatto & Windus		
-40730	Selected List of Swan Sonnenschein & Co.'s Publications	Swan Sonnenschein & Co.		+
-23309	Klokje Bim-Bam	Alfred Listal	nl	co
-11189	The Madness of Mr. Lister	W. W. Jacobs		+uy
-46619	A List of Books Published by Chatto & Windus, November 1887	Chatto & Windus		
-13688	Mr. Murray's List of New and Recent Publications July, 1890	John Murray		
-40536	Whittaker & Co.'s List of Classical, Educational and Technical Works. July 1889	Whittaker & Co.		
-31639	Complete Classified Price List of School & College Textbooks. January 1915	American Book Company		h
-33991	Encyclopaedia Britannica, 11th Edition, Volume 4, Appendix: Author List			
-56334	List of post offices in Canada, with the names of the postmasters ... 1866	Canada. Post Office Department		h
-65663	List of post offices in Canada, with the names of the postmasters ... 1860	Canada. Post Office Department		h
-69781	Frederick Warne & Co.'s list of juvenile literature, prize books, and gift books for young people	Frederick Warne and Co.		c
-65475	A List of English & American Sequel Stories			+
-77567	List of post offices in Canada, with the names of the postmasters ... 1870	Canada. Post Office Department		
-48631	T. B. Peterson's List of Publications (1857)	T.B. Peterson & Brothers		+
-66212	List, Ye Landsmen! A Romance of Incident	William Clark Russell		a
-37055	An Alphabetical List of Books Contained in Bohn's Libraries (1892)	George Bell & Sons		
-38552	Select List of Books ... Relating to the Far East			
-34546	Additions to the List of the Birds of Louisiana	George H. Lowery		!ns
-23702	A List To Starboard	Francis Hopkinson Smith		+a
-69214	List of post offices in Canada, with the names of the postmasters ... 1863	Canada. Post Office Department		h
-69748	Lord Lister No. 0461: De moord op John Cormick	Kurt Matull and others	nl	!e
-75849	Aggravating ladies: Being a list of works published under the pseudonym of "a lady," with preliminary…	Olphar Hamst		
-72506	Listen, children ... listen!	Wallace West		+!w
-69924	A list of books published by Chatto & Windus, March 1895	Chatto & Windus		+
-12253	Wholesale Price List of Newspapers and Periodicals	D. D. Cottrell's Subscription Agency		h
-69455	Lord Lister No. 0378: De Aanslag op de Londensche Beurs	Kurt Matull and others	nl	!e
-71430	Lord Lister No. 0304: De wraak eener vrouw	Felix Hageman and others	nl	!e
-58380	A Short List of Scientific Books Published and Sold by E. & F. N. Spon, Limited. September 1909	E. & F. N. Spon		
-74540	Lord Lister No. 0312: In de klauwen van een woekeraar	Kurt Matull and others	nl	!
-59453	A Short List of Scientific Books Published by E. & F. N. Spon, Ltd. September 1915	E. & F. N. Spon		
-58377	A Short List of Scientific Books Published by E. & F. N. Spon, Limited. February 1914	E. & F. N. Spon		
-68937	Lord Lister No. 0372: Een Bolsjewistisch avontuur	Kurt Matull and others	nl	!ae
-31679	North American Yellow Bats, 'Dasypterus,' and a List of the Named Kinds of the Genus Lasiurus Gray	E. Raymond Hall and J. Knox Jones		!ns
-69653	Lord Lister No. 0382: De agent van Lenin	Kurt Matull and others	nl	!e
-47779	A List of Educational Works Published by Methuen & Company - June 1900	Methuen & Co.		
-76188	Lord Lister No. 0328: Het raadsel van Niassa	Kurt Matull and others	nl	!a
-67982	Lord Lister No. 0383: De Fabrieksbaas	Kurt Matull and others	nl	!
-55789	List of Books in Belles Lettres Published by John Lane, The Bodley Head, 1895	Bodley Head		+
-34429	Check-list of the birds of Kansas	Harrison Bruce Tordoff		!n
-70063	Lord Lister No. 0115: Een Sinterklaas-verrassing	Theo von Blankensee and Kurt Matull	nl	e
-69041	Lord Lister No. 0375: Amor en Mercurius	Kurt Matull and others	nl	!a
-71415	Lord Lister No. 0114: Raffles in Groningen	Kurt Matull and Theo von Blankensee	nl	a
-67537	Lord Lister No. 0392: Het Eiland der Menscheneters	Felix Hageman and others	nl	!a
-67955	Lord Lister No. 0384: Het Diamanten Halssnoer	Kurt Matull and others	nl	!e
-12358	Preliminary Announcement & List of Members	Society for Pure English		h
-71703	Lord Lister No. 0305: De schijndooden	Kurt Matull and others	nl	!e
-67911	Lord Lister No. 0388: Een nieuwe Strijd	Kurt Matull and others	nl	!e
-37237	Digital PDP15 Price List, April, 1970	Digital Equipment Corporation		
-69020	Lord Lister No. 0373: De krankzinnige	Kurt Matull and others	nl	!e
-67868	Lord Lister No. 0390: Eleonore Manoury	Kurt Matull and others	nl	!a
-69157	Lord Lister No. 0376: De moord in Short Gardens	Theo von Blankensee and others	nl	+!e
-73451	Siirtolaisen elämän vaiheet; Haaksirikon jälkeen: Kaksi kertomusta Austraaliasta	Karl Listner and Friedrich Gerstäcker	fi	a
-70807	Lord Lister No. 0301: Het einde van een schrikbewind	Kurt Matull and others	nl	!ae
-69424	Lord Lister No. 0377: De Heuvel van den Dooden Man	Kurt Matull and others	nl	!eh
-65682	Lord Lister No. 0001: De Groote Onbekende	Kurt Matull and Theo von Blankensee	nl	e
-69726	Lord Lister No. 0019: De erfenis van Eaglestone	Kurt Matull and Theo von Blankensee	nl	+e
-72494	Lord Lister No. 0306: Een avontuur van Koning Alfonso	Theo von Blankensee and others	nl	!e
-66784	Lord Lister No. 0007: De speelvorst van Monaco	Kurt Matull and Theo von Blankensee	nl	e
-71075	Lord Lister No. 0302: Chesterton en Chesterton	Kurt Matull and others	nl	!ae
-73290	Lord Lister No. 0119: Het Genootschap der Droomers	Theo von Blankensee and Kurt Matull	nl	e
-75649	Lord Lister No. 0319: Het komplot tegen Judenitsch	Kurt Matull and others	nl	!ah
-36649	Selected List of Nimmo, Hay, & Mitchell's Publications [1890]			+
-67444	Lord Lister No. 0394: Het einde van Irwin Stanley	Felix Hageman and others	nl	!ae
-66803	Lord Lister No. 0398: Duister New-York	Kurt Matull and others	nl	!e
-69661	Lord Lister No. 0017: De gestrafte Don Juan	Kurt Matull and Theo von Blankensee	nl	e
-67943	Lord Lister No. 0385: De Hotelratten	Kurt Matull and others	nl	!e
-66352	Lord Lister No. 0003: De Ridderordendiefstal in het Koninklijk Paleis	Kurt Matull and Theo von Blankensee	nl	+e
-73130	Lord Lister No. 0027: Letter R. 100	Theo von Blankensee and Kurt Matull	nl	e
-66611	Lord Lister No. 0005: De zwarte man in het slaapvertrek	Kurt Matull and Theo von Blankensee	nl	e
-74456	Lord Lister No. 0029: Het Indische raadsel	Kurt Matull and Theo von Blankensee	nl	a
-58489	A Short List of Scientific Books Published by E. & F. N. Spon, Limited. June 1913	E. & F. N. Spon		
-70370	Lord Lister No. 0020: De bloeddorstige	Kurt Matull and Theo von Blankensee	nl	e
-70805	Lord Lister No. 0022: De goudmaker	Kurt Matull and Theo von Blankensee	nl	e
-71147	Lord Lister No. 0024: De heilige schat van den Siwa	Kurt Matull and Theo von Blankensee	nl	a
-69680	Lord Lister No. 0018: Het geheim van de verminkte kinderen	Kurt Matull and Theo von Blankensee	nl	+ae
-62597	Design of a Steel Railroad Warehouse	Louis Liston Tallyn		j
-68190	Lord Lister No. 0013: De inbraak in den slaapwagen	Kurt Matull and Theo von Blankensee	nl	+ae
-68368	Lord Lister No. 0014: De verwisselde detective	Kurt Matull and Theo von Blankensee	nl	e
-70804	Lord Lister No. 0021: Onder de puinhoopen van Messina	Kurt Matull and Theo von Blankensee	nl	ae
-67236	Lord Lister No. 0008: In de Catacomben van Parijs	Kurt Matull and Theo von Blankensee	nl	ae
-70337	Lord Lister No. 0356: Het verdrag met de Oekraïne	Theo von Blankensee and others	nl	!e
-71148	Lord Lister No. 0111: De gestolen familiejuweelen	Kurt Matull and Theo von Blankensee	nl	aeu
-72785	Lord Lister No. 0117: De museumdiefstal	Theo von Blankensee and Kurt Matull	nl	e
-67523	Lord Lister No. 0011: De diamanten van den hertog van Norfolk	Kurt Matull and Theo von Blankensee	nl	e
-66594	Lord Lister No. 0004: De millioenenschat in de Doodkist	Kurt Matull and Theo von Blankensee	nl	ae
-67442	Lord Lister No. 0010: De beeltenis der Indische	Kurt Matull and Theo von Blankensee	nl	a
-68857	Lord Lister No. 0015: De zilveren apostel	Kurt Matull and Theo von Blankensee	nl	ae
-57784	Chatto & Windus's List of Books, July 1878	Chatto & Windus		
-68139	Lord Lister No. 0012: Verzonken schatten	Kurt Matull and Theo von Blankensee	nl	+a
-58286	A Short List of the Publications of E. & F. N. Spon, Ltd. June 1901	E. & F. N. Spon		
-66311	Lord Lister No. 0002: De straf van den juweelenvervalscher	Kurt Matull and Theo von Blankensee	nl	e
-73634	Lord Lister No. 0310: Het geheim der steppen	Kurt Matull and others	nl	!a
-69325	Lord Lister No. 0016: Bij de Parijsche Apachen	Theo von Blankensee and others	nl	!e
-74399	Lord Lister No. 0122: De wedrennen van York	Kurt Matull and others	nl	!
-78771	Because he listened in	W. C. Tuttle		!
-73137	Lord Lister No. 0308: Het geheim van Waverghem	Theo von Blankensee and others	nl	!e
-62326	A List of C. Kegan Paul & Co.'s Publications [1879]	C. Kegan Paul & Co.		
-75575	Lord Lister No. 0125: Een vreemde geschiedenis	Kurt Matull and Theo von Blankensee	nl	
-66633	Lord Lister No. 0006: De dubbelganger van den bankdirecteur	Kurt Matull and Theo von Blankensee	nl	e
-69634	Lord Lister No. 0381: De Misdaad in Sutherland Avenue	Kurt Matull and others	nl	!e
-78872	The divine and moral songs of Isaac Watts: An essay thereon and a tentative list of editions	Wilbur Macey Stone		
-71959	Lord Lister No. 0116: Een drama uit de groote wereld	Theo von Blankensee and Kurt Matull	nl	e
-75791	Lord Lister No. 0031: Vier vaders	Kurt Matull and Theo von Blankensee	nl	e
-78820	Lord Lister No. 0348: De variété-ster	Kurt Matull and others	nl	!
-72493	Lord Lister No. 0026: Inspecteur Baxter in het krankzinnigengesticht	Theo von Blankensee and Kurt Matull	nl	e
-77779	Lord Lister No. 0041: Een weddenschap zonder winner	Kurt Matull and Theo von Blankensee	nl	
-73818	Lord Lister No. 0028: De koning van de club	Kurt Matull and Theo von Blankensee	nl	e
-75085	Lord Lister No. 0030: De Directeur der Koloniale Vereeniging	Kurt Matull and Theo von Blankensee	nl	a
-74821	Lord Lister No. 0053: Een huwelijksreis	Kurt Matull and Theo von Blankensee	nl	eu
-67244	Lord Lister No. 0009: Om goud en liefde	Kurt Matull and Theo von Blankensee	nl	el
-77693	Lord Lister No. 0040: De valsche spoorwegdief	Kurt Matull and Theo von Blankensee	nl	
-70806	Lord Lister No. 0023: Het geheim van den ring	Kurt Matull and Theo von Blankensee	nl	+e
-65996	Lord Lister No. 0399: Een gevaarlijk Avontuur	Kurt Matull and Theo von Blankensee	nl	ae
-71652	Lord Lister No. 0025: De bankdirecteur	Kurt Matull and Theo von Blankensee	nl	e
-77573	Lord Lister No. 0039: De krankzinnige van Hanwell	Kurt Matull and Theo von Blankensee	nl	
-77451	Lord Lister No. 0036: De mooie jongedame	Kurt Matull and Theo von Blankensee	nl	
-32876	Castle of Terror	E. J. Liston		+aex
-78531	Lord Lister No. 0338: De brand in de chemische fabriek	Kurt Matull and others	nl	!
-78532	Lord Lister No. 0344: Het raadsel van Harrow Road	Kurt Matull and others	nl	!
-77126	Lord Lister No. 0034: De kamerheer van den Koning van Servië	Kurt Matull and Theo von Blankensee	nl	
-77255	Lord Lister No. 0035: De man, die veertig draken doodde	Kurt Matull and Theo von Blankensee	nl	
-77460	Lord Lister No. 0037: De Diamantenkoningin	Kurt Matull and Theo von Blankensee	nl	
-77521	Lord Lister No. 0038: Een Museumdiefstal	Kurt Matull and Theo von Blankensee	nl	
-78819	Lord Lister No. 0051: De veertig dieven	Kurt Matull and Theo von Blankensee	nl	
-78680	Lord Lister No. 0046: Vereeniging ter bevordering der goede zeden	Kurt Matull and Theo von Blankensee	nl	
-78338	Lord Lister No. 0042: Ongewenschte wraak	Kurt Matull and Theo von Blankensee	nl	
-78357	Lord Lister No. 0044: Het briljanten halssnoer van Flora Palmerston	Kurt Matull and Theo von Blankensee	nl	
-78378	Lord Lister No. 0045: Het gestolen dienstmeisje	Kurt Matull and Theo von Blankensee	nl	
-77964	Lord Lister No. 0336: Een avontuur in Alaska	Kurt Matull and others	nl	!
-78683	Lord Lister No. 0345: De bankroovers	Kurt Matull and others	nl	!
-71502	American politics (non-partisan) from the beginning to date: embodying a history of all the political parties…	Thomas V. Cooper and Hector T. Fenton		h
-69826	Monarchs of minstrelsy, from "Daddy" Rice to date	Edw. Le Roy Rice		bhj
-2443	The Story of the Mormons, from the Date of Their Origin to the Year 1901	William Alexander Linn		h
-20531	Up To Date Business			i
-41158	Golden Alaska: A Complete Account to Date of the Yukon Valley	Ernest Ingersoll		ht
-51438	Hyde Park from Domesday-book to Date	John Ashton		h
-55793	Tube, Train, Tram, and Car; or, Up-to-date locomotion	Arthur H. Beavan		hs
-984	Who Was Who: 5000 B. C. to Date			bu
-20901	In Apple-Blossom Time: A Fairy-Tale to Date	Clara Louise Burnham		+l
-34501	Wolf and Coyote Trapping: An Up-to-Date Wolf Hunter's Guide	A. R. Harding		n
-47761	The Dates of Variously-shaped Shields, with Coincident Dates and Examples	George Grazebrook		hj
-75893	The up-to-date sandwich book: 400 ways to make a sandwich	Eva Greene Fuller		k
-31124	A diary without dates	Enid Bagnold		+!
-46847	Il duca d'Atene	Niccolò Tommaseo	it	h
-64073	Dateline: Mars	Richard Wilson		!x
-69385	Nick Carter Stories No. 124, January 23, 1915: The girl kidnaper; or, Nick Carter's up-to-date clew.	Nicholas Carter and Burke Jenkins		+e
-63129	Propos de peintre, deuxième série: Dates	Jacques-Émile Blanche	fr	j
-23361	Père Antoine's Date-Palm	Thomas Bailey Aldrich		y
-72497	Date of publication, 2083 A.D.	Joseph Samachson		+!x
-78335	The limerick up to date book	Ethel Watts Mumford Grant		
-1188	The Lair of the White Worm	Bram Stoker		fvwx
-1668	The Tapestried Chamber, and Death of the Laird's Jock	Walter Scott		hwy
-44573	The Entail; or, The Lairds of Grippy	John Galt		
-28258	À terre & en l'air...	Félix Nadar	fr	bh
-54053	The Laird of Norlaw; A Scottish Story	Mrs. Oliphant		
-12923	The Laird's Luck and Other Fireside Tales	Arthur Quiller-Couch		hy
-74499	Le dernier rapport d'un Européen sur Ghât et les Touareg de l'Aïr: (Journal de voyage d'Erwin de Bary…	Erwin von Bary	fr	
-32841	The Laird o' Coul's Ghost	William Ogilvie		fv
-77546	The captain of the "Mary Rose": A tale of to-morrow	W. Laird Clowes		z
-72803	Tracked to his lair; or, The pursuit of the Midnight Raider	Spencer Dair		+ae
-35841	The Last Laird of MacNab			h
-69515	In the tiger's lair	Leo E. Miller		+a
-77558	Black America: A study of the ex-slave and his late master	W. Laird Clowes		
-65690	Lair of the Dragonbird	Robert Silverberg		+x
-3841	Memoirs of Marguerite de Valois, Queen of Navarre — Complete	Queen Marguerite		bh
-33609	Marguerite de Valois	Alexandre Dumas and Auguste Maquet		+h
-7566	Quotes and Images From Memoirs of Marguerite de Valois	Queen Marguerite		!bh
-47769	Saragossa: A Story of Spanish Valor	Benito Pérez Galdós		h
-40492	Sylvie: souvenirs du Valois	Gérard de Nerval		l
-3838	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 1	Queen Marguerite		bh
-38914	Válogatott magyar népdalok	János Erdélyi	hu	fov
-3839	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 2	Queen Marguerite		bh
-3840	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 3	Queen Marguerite		bhz
-29542	The Valor of Cappen Varra	Poul Anderson		+!afvx
-67481	Los valores literarios	Azorín	es	!
-55393	Astrologian järjellinen perusta. Lisäys: Lasten kasvatus astrologian valossa	Alfred H. Barley and Alan Leo	fi	r
-56515	Fleurs sauvages: Poésies	Léonise Valois	fr	o
-76175	"... és a felelősségtől való rettegés": "A kontárság kultuszának" folytatása	Émile Faguet	hu	
-64393	Lettere di molte valorose donne	Ortensio Landi	it	h
-44216	Téli zöld: Válogatott elbeszélések az ifjuság számára	Mór Jókai	hu	chy
-73471	Ihminen uusimpien tieteellisten ja salatieteellisten tutkimusten valossa: Viisi esitelmää	Willie Angervo	fi	qr
-18744	Tuonelan joutsen; Sota valosta; Johan Wilhelm	Eino Leino	fi	dfov
-60317	Saratoga National Historical Park Junior Ranger Program	William Valosin		ch
-66233	Természet, ember, társadalom: Válogatott tanulmányok	Ralph Waldo Emerson	hu	q
-35970	Valo tulee! Näytelmä 1:ssä näytöksessä	Maria Ramstedt	fi	d
-19646	Valoa kansalle	Wilho Soini	fi	d
-49525	First Lensman	E. E. Smith		!xz
-23169	The Diamond Lens	Fitz James O'Brien		xy
-70483	Children of the lens	E. E. Smith		!xz
-69584	Gray Lensman	E. E. Smith		!axz
-68885	Le livre du chevalier de La Tour Landry pour l'enseignement de ses filles	Geoffroy de La Tour Landry	fr	h
-70494	Second stage Lensmen	E. E. Smith		!xz
-68981	Through a pocket lens	Henry Scherren		ns
-68602	Le Harem entr'ouvert	A. R. de Lens	fr	+
-35491	Boris Lensky	Ossip Schubin		+j
-68528	Derrière les vieux murs en ruines: roman marocain	A. R. de Lens	fr	+
-56702	Rhandensche Jongens	J. Lens	nl	+c
-64674	L'ensorcelée	J. Barbey d'Aurevilly	fr	h
-68847	The hollow lens	Henry Leverage		+e
-48734	Les Misérables, v. 4/5: The Idyll and the Epic	Victor Hugo		h
-1264	The Wheels of Chance: A Bicycling Idyll	H. G. Wells		au
-2842	Black Heart and White Heart: A Zulu Idyll	H. Rider Haggard		ah
-20226	Snow-bound: a winter idyll	John Greenleaf Whittier		o
-39774	Les gosses dans les ruines: Idylle de guerre	Paul Gsell	fr	+d
-41573	South-Sea Idyls	Charles Warren Stoddard		t
-42692	An Idyll of All Fools' Day	Josephine Daskam Bacon		!lu
-20918	Auld Licht Idylls	J. M. Barrie		
-49426	A Country Idyl, and Other Stories	Sarah Knowles Bolton		+y
-34416	The River's Children: An Idyl of the Mississippi	Ruth McEnery Stuart		
-7032	Prose Idylls, New and Old	Charles Kingsley		n
-34177	The Idyl of Twin Fires	Walter Prichard Eaton		+!l
-3051	An Open-Eyed Conspiracy; An Idyl of Saratoga	William Dean Howells		
-33218	A Top-Floor Idyl	George Van Schaick		+l
-14943	An American Idyll: The Life of Carleton H. Parker	Cornelia Stratton Parker		!b
-54947	The Martyrs' Idyl, and Shorter Poems	Louise Imogen Guiney		o
-42640	The Last Christmas Tree: An Idyl of Immortality	James Lane Allen		q
-48959	Moorland Idylls	Grant Allen		n
-51103	A Chautauqua Idyl	Grace Livingston Hill		+r
-8590	Auld Licht Idyls	J. M. Barrie		
-60603	Der Tod des Tizian. Idylle. Zwei Dichtungen	Hugo von Hofmannsthal	de	d
-57167	My Japanese Wife: A Japanese Idyl	Clive Holland		!l
-23809	An Idyl of the East Side	Thomas A. Janvier		
-13809	Mountain Idylls, and Other Poems	Alfred Castner King		o
-9563	Mabel Martin, a Harvest Idyl; and other poems	John Greenleaf Whittier		o
-64161	Idylls of the Sea, and Other Marine Sketches	Frank Thomas Bullen		a
-31928	A golfing idyll: or, The Skipper's round with the Deil on the Links of St. Andrews	Violet Flint		fouv
-51404	Plain Living: A Bush Idyll	Rolf Boldrewood		
-14414	Lancashire Idylls (1898)	Marshall Mather		+y
-29305	Sielanka: An Idyll	Henryk Sienkiewicz		
-75281	Dorset dear: Idylls of country life	M. E. Francis		+uy
-31896	Idyllic Monologues: Old and New World Verses	Madison Julius Cawein		+o
-66517	A Tragic Idyl	Paul Bourget		
-45042	A Mock Idyl	Percy Ross		l
-66367	Jenny: A Village Idyl	M. A. Curtois		
-23009	A Modern Idyll	Frank Harris		+
-69382	Quaker idyls	Sarah M. H. Gardner		y
-74527	Idylls of the Bible	Frances Ellen Watkins Harper		
-72807	Idylls of the Skillet Fork	Payson Sibley Wild		+o
-46551	Das zerstörte Idyll: Novellen	Hans Flesch-Brunningen	de	+!y
-53914	Theocritos' Idyller	Theocritus	sv	fov
-47355	Haapakallio: Idyllin-tapainen kuvaelma Hämeenlinnasta	Theodolinda Hahnsson	fi	
-76499	Hawaiian idylls of love and death	Herbert H. Gowen		!fvy
-20285	Velhovuorella: Yksinäytöksinen laulunsekainen idylli	Erik Bögh	fi	dfv
-62853	Idyllios á beira d'agua	Alberto Pimentel	pt	
-72980	Kysymys: Idylli	Georg Ebers	fi	
-78253	An idyl of the Wabash, and other stories	Anna Nicholas		
-59079	Uuteen elämään: Idylli erämaasta	Väinö Kataja	fi	
-27442	Belgium: From the Roman Invasion to the Present Day	Emile Cammaerts		h
-21680	Die Jungfrau von Treiden	Adelbert Cammerer	de	+hl
-73566	Aeroplane construction: A handbook on the various methods and details of construction employed in the building…	Sydney Camm		!
-68100	Model aeroplanes	F. J. Camm		!
-12644	Through the Iron Bars: Two Years of German Occupation in Belgium	Emile Cammaerts		h
-77282	Neufchâtel and cream cheese: farm manufacture and use	K. J. Matheson and F. R. Cammack		!
-59465	Pugilistica: The History of British Boxing, Volume 1 (of 3)	Henry Downes Miles		h
-56398	Practical Training for Running, Walking, Rowing, Wrestling, Boxing, Jumping, and All Kinds of Athletic Feats	Ed. James		
-61649	Pugilistica: The History of British Boxing, Volume 2 (of 3)	Henry Downes Miles		h
-64111	Pugilistica: The History of British Boxing, Volume 3 (of 3)	Henry Downes Miles		h
-24538	1914	John Denton Pinkstone French		hz
-12354	Pink and White Tyranny	Harriet Beecher Stowe		
-11892	Gardening for the Million	Alfred Pink		n
-76641	The Molly Maguires and the detectives	Allan Pinkerton		h
-2660	Early Australian Voyages: Pelsart, Tasman, Dampier	John Pinkerton		aht
-16977	Food and Health	Lydia E. Pinkham Medicine Company		+k
-34973	The Spy of the Rebellion	Allan Pinkerton		bhz
-48747	Who Ate the Pink Sweetmeat? And Other Christmas Stories	Susan Coolidge and others		cy
-29612	Treatise on the Diseases of Women	Lydia Estes Pinkham		
-17762	The Burglar's Fate, and The Detectives	Allan Pinkerton		e
-21256	Travels through the South of France and the Interior of Provinces of Provence and Languedoc in the Years 1807…	lieutenant-colonel Pinkney		ht
-30636	The Somnambulist and the Detective; The Murderer and the Fortune Teller	Allan Pinkerton		be
-5901	Dyke Darrel the Railroad Detective; Or, The Crime of the Midnight Express	A. Frank Pinkerton		+e
-32007	The Spiritualists and the Detectives	Allan Pinkerton		e
-71185	The adventures of Uncle Wiggily, the bunny rabbit gentleman with the twinkling pink nose	Howard Roger Garis		+!acy
-5695	Jim Cummings; Or, The Great Adams Express Robbery	A. Frank Pinkerton		e
-33922	True Detective Stories from the Archives of the Pinkertons	Cleveland Moffett		eh
-60099	Cecilia of the Pink Roses	Katharine Haviland-Taylor		+l
-35686	Mississippi Outlaws and the Detectives	Allan Pinkerton		eh
-56237	The Pink Shop	Fergus Hume		+e
-20497	Bucholz and the Detectives	Allan Pinkerton		e
-73580	Procrustes: or, The future of English education	M. Alderton Pink		
-66387	Pink Ears	Murray Leinster		+!ey
-57882	A Cruise in the Sky; or, The Legend of the Great Pink Pearl	H. L. Sayler		+ac
-9409	Five Thousand Dollars Reward	A. Frank Pinkerton		+e
-37258	Pink Gods and Blue Demons	Cynthia Stockley		+
-78138	Pink grass planet	Sam Merwin		!
-77425	The test of Donald Norton	Robert E. Pinkerton		!
-22631	An Account of Timbuctoo and Housa Territories in the Interior of Africa	Abd Salam Shabeeny		ht
-15066	La Vuelta de Martín Fierro	José Hernández	es	o
-35882	A vuela pluma: colección de artículos literarios y políticos	Juan Valera	es	
-54112	Todo al Vuelo	Rubén Darío	es	
-63816	La vuelta al mundo de un novelista; vol. 2/3	Vicente Blasco Ibáñez	es	t
-23957	Al primer vuelo	José María de Pereda	es	
-63810	La vuelta al mundo de un novelista; vol. 1/3	Vicente Blasco Ibáñez	es	t
-67917	La vuelta al mundo de un novelista; vol. 3/3	Vicente Blasco Ibáñez	es	t
-44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es	
-49582	Das Gemeinsame	René Arcos	de	+!
-77850	Über die spezielle und die allgemeine Relativitätstheorie: (Gemeinverständlich)	Albert Einstein	de	
-59547	Die Welträtsel: Gemeinverständliche Studien über Monistische Philosophie	Ernst Haeckel	de	qs
-64676	Boesman-Stories, Deel 4. Gemengde Vertellings, mees van 'n Awontuurlike Aard	G. R. Von Wielligh	af	+afvy
-29661	De Dominee en zijn Gemeente	Ian Maclaren	nl	ru
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst
-39048	The Slaves of the Padishah	Mór Jókai		ahl
-21874	The Bay and Padie book: Kiddie songs	Furnley Maurice		+co
-50219	A Journal of the Disasters in Affghanistan, 1841-2	Florentia Wynch Sale		bhz
-33496	Scenes and Adventures in Affghanistan	William Taylor		hz
-43827	The Law Inevitable	Louis Couperus		+
-1675	New Forces in Old China: An Inevitable Awakening	Arthur Judson Brown		!ht
-43005	The Inevitable	Louis Couperus		+
-56041	The Inevitable Crimes of Celibacy	Thomas E. Watson		hqr
-48842	Dumbells of Business	Louis Custer Martin Reed		u
-51478	Dumbwaiter	James Stamers		ux
-2051	Dickory Cronke: The Dumb Philosopher, or, Great Britain's Wonder	Daniel Defoe		q
-37047	The history of the life and adventures of Mr. Duncan Campbell: a gentleman, who, tho' deaf and dumb, writes…			a
-42353	Deaf and Dumb!	Elizabeth Sandham		c
-29841	Anecdotes & Incidents of the Deaf and Dumb	W. R. Roe		
-76672	A brief narrative of the life of Mrs. Adele M. Jewel (being deaf and dumb)	Adele M. Jewel		b
-57190	Seeing the West: Suggestions for the Westbound Traveller	K. E. M. Dumbell		ht
-7229	Rujub, the Juggler	G. A. Henty		ach
-59332	Abaft the Funnel	Rudyard Kipling		+auy
-77780	Abafi: regény	Miklós Jósika	hu	
-28009	Szopka	Artur Oppman	pl	fov
-64416	Der Uebel grösstes ...	Käte Lubowski	de	+j
-63035	Eleonora Lubomirski	J. O. Åberg	fi	hl
-70974	Luvattomilla teillä: Matkustukset ja seikkailut Tiibetissä	Arnold Henry Savage Landor	fi	at
-31669	Ιλιάδος Ραψωδία Α: Μεταφρασθείσα εις δημοτικούς στίχους	Homer	el	fv
-33354	Η χολεριασμένη: Τα μετά θάνατον	Alexandros Papadiamantes	el	y
-59185	Die Hohkönigsburg: Eine Fehdegeschichte aus dem Wasgau	Julius Wolff	de	h
+73237	Synonyms and antonyms: An alphabetical list of words in common use, grouped with others of similar and…	Edith B. Ordway			
+71609	Andersonville diary: escape, and list of the dead, with name, co., regiment, date of death and no. of grave in…	John L. Ransom		bhz	2
+22569	The Listeners and Other Poems	Walter De la Mare		o	
+3205	Moby Pronunciation List	Grady Ward			
+3206	Moby Multiple Language Lists of Common Words	Grady Ward			
+3204	Moby Hyphenation List	Grady Ward			
+25753	Radio Boys Loyalty; Or, Bill Brown Listens In	Wayne Whipple and S. F. Aaron		+ac	
+72900	Lo Stato e l'istruzione pubblica nell'Impero Romano	Corrado Barbagallo	it	h	
+3203	Moby Part of Speech List	Grady Ward			
+212	A List of Factorial Math Constants			m	
+17474	How to Listen to Music, 7th ed.	Henry Edward Krehbiel		j	
+55673	List of post offices in Canada, with the names of the postmasters ... 1872	Canada. Post Office Department		+h	
+31183	Rembrandt, With a Complete List of His Etchings	Arthur Mayger Hind		+!bj	15
+56070	List of post offices in Canada, with the names of the postmasters ... 1873	Canada. Post Office Department		+h	
+54216	The Mary Frances first aid book: with ready reference list of ordinary accidents and illnesses, and approved…	Jane Eayre Fryer		c	5
+50640	Elements of Surgery	Robert Liston			3
+17202	Lists of Stories and Programs for Story Hours			!c	
+26515	L'isthme de Panama	Michel Chevalier	fr	h	
+67803	A List of Philippine Baptismal Names			!	
+44962	Early American poetry, 1610-1820: a list of works in the New York Public Library			o	
+52371	Armenia and the Armenians: A List of References in the New York Public Library				
+19157	A Mother's List of Books for Children	Gertrude Weld Arnold		c	
+56203	List of post offices in Canada, with the names of the postmasters ... 1864	Canada. Post Office Department		h	
+60516	List of post offices in Canada, with the names of the postmasters ... 1874	Canada. Post Office Department		+h	
+51811	An abridged list of Commercial Handbooks of Sir Isaac Pitman & Sons, Ltd.	Isaac Pitman & Sons		+i	
+10076	Lister's Great Adventure	Harold Bindloss		+al	
+35968	A Check-List of the Birds of Idaho	M. Dale Arvey		!ns	
+37658	A List of Kegan Paul, Trench & Co.'s Publications (1887)	Trench & Co. Kegan Paul			
+55691	A Complete Classified List of Books, Pamphlets, Etc., Published Exclusively by The Open Court Publishing Co.	Open Court Publishing Company			
+46620	A List of Books Published by Chatto & Windus, September 1891	Chatto & Windus		+	
+39222	An Annotated Check List of the Mammals of Michoacán, México	E. Raymond Hall and Bernardo Villa Ramírez		!ns	
+22092	Pasarse de listo	Juan Valera	es		
+43384	A Complete List of the Books Included in the S. & C. Series of Elementary Manuals for Mechanics and Students…	E. & F. N. Spon			
+19351	Curlie Carson Listens In	Roy J. Snell		+!ae	
+55412	A list of books published by Chatto & Windus, October 1892	Chatto & Windus		+	
+68757	List of post offices in Canada, with the names of the postmasters ... 1856	Canada. Post Office Department		h	
+33477	Encyclopaedia Britannica, 11th Edition, Volume 5, Appendix: Author List				
+54084	List of post offices in Canada, with the names of the postmasters ... 1865	Canada. Post Office Department		h	
+71408	Common names of a selected list of plants	Kling L. Anderson and Clenton E. Owensby		s	
+53955	Chatto & Windus's List of Books, May 1883	Chatto & Windus			
+40730	Selected List of Swan Sonnenschein & Co.'s Publications	Swan Sonnenschein & Co.		+	
+23309	Klokje Bim-Bam	Alfred Listal	nl	co	11
+11189	The Madness of Mr. Lister	W. W. Jacobs		+uy	
+46619	A List of Books Published by Chatto & Windus, November 1887	Chatto & Windus			
+13688	Mr. Murray's List of New and Recent Publications July, 1890	John Murray			
+40536	Whittaker & Co.'s List of Classical, Educational and Technical Works. July 1889	Whittaker & Co.			
+31639	Complete Classified Price List of School & College Textbooks. January 1915	American Book Company		h	
+33991	Encyclopaedia Britannica, 11th Edition, Volume 4, Appendix: Author List				
+56334	List of post offices in Canada, with the names of the postmasters ... 1866	Canada. Post Office Department		h	
+65663	List of post offices in Canada, with the names of the postmasters ... 1860	Canada. Post Office Department		h	
+69781	Frederick Warne & Co.'s list of juvenile literature, prize books, and gift books for young people	Frederick Warne and Co.		c	
+65475	A List of English & American Sequel Stories			+	
+77567	List of post offices in Canada, with the names of the postmasters ... 1870	Canada. Post Office Department			
+48631	T. B. Peterson's List of Publications (1857)	T.B. Peterson & Brothers		+	
+66212	List, Ye Landsmen! A Romance of Incident	William Clark Russell		a	
+37055	An Alphabetical List of Books Contained in Bohn's Libraries (1892)	George Bell & Sons			
+38552	Select List of Books ... Relating to the Far East				
+34546	Additions to the List of the Birds of Louisiana	George H. Lowery		!ns	
+23702	A List To Starboard	Francis Hopkinson Smith		+a	
+69214	List of post offices in Canada, with the names of the postmasters ... 1863	Canada. Post Office Department		h	
+69748	Lord Lister No. 0461: De moord op John Cormick	Kurt Matull and others	nl	!e	
+75849	Aggravating ladies: Being a list of works published under the pseudonym of "a lady," with preliminary…	Olphar Hamst			
+72506	Listen, children ... listen!	Wallace West		+!w	
+69924	A list of books published by Chatto & Windus, March 1895	Chatto & Windus		+	
+12253	Wholesale Price List of Newspapers and Periodicals	D. D. Cottrell's Subscription Agency		h	
+69455	Lord Lister No. 0378: De Aanslag op de Londensche Beurs	Kurt Matull and others	nl	!e	
+71430	Lord Lister No. 0304: De wraak eener vrouw	Felix Hageman and others	nl	!e	
+58380	A Short List of Scientific Books Published and Sold by E. & F. N. Spon, Limited. September 1909	E. & F. N. Spon			
+74540	Lord Lister No. 0312: In de klauwen van een woekeraar	Kurt Matull and others	nl	!	
+59453	A Short List of Scientific Books Published by E. & F. N. Spon, Ltd. September 1915	E. & F. N. Spon			
+58377	A Short List of Scientific Books Published by E. & F. N. Spon, Limited. February 1914	E. & F. N. Spon			
+68937	Lord Lister No. 0372: Een Bolsjewistisch avontuur	Kurt Matull and others	nl	!ae	
+31679	North American Yellow Bats, 'Dasypterus,' and a List of the Named Kinds of the Genus Lasiurus Gray	E. Raymond Hall and J. Knox Jones		!ns	
+69653	Lord Lister No. 0382: De agent van Lenin	Kurt Matull and others	nl	!e	
+47779	A List of Educational Works Published by Methuen & Company - June 1900	Methuen & Co.			
+76188	Lord Lister No. 0328: Het raadsel van Niassa	Kurt Matull and others	nl	!a	
+67982	Lord Lister No. 0383: De Fabrieksbaas	Kurt Matull and others	nl	!	
+55789	List of Books in Belles Lettres Published by John Lane, The Bodley Head, 1895	Bodley Head		+	
+34429	Check-list of the birds of Kansas	Harrison Bruce Tordoff		!n	
+70063	Lord Lister No. 0115: Een Sinterklaas-verrassing	Theo von Blankensee and Kurt Matull	nl	e	
+69041	Lord Lister No. 0375: Amor en Mercurius	Kurt Matull and others	nl	!a	
+71415	Lord Lister No. 0114: Raffles in Groningen	Kurt Matull and Theo von Blankensee	nl	a	
+67537	Lord Lister No. 0392: Het Eiland der Menscheneters	Felix Hageman and others	nl	!a	
+67955	Lord Lister No. 0384: Het Diamanten Halssnoer	Kurt Matull and others	nl	!e	
+12358	Preliminary Announcement & List of Members	Society for Pure English		h	
+71703	Lord Lister No. 0305: De schijndooden	Kurt Matull and others	nl	!e	
+67911	Lord Lister No. 0388: Een nieuwe Strijd	Kurt Matull and others	nl	!e	
+37237	Digital PDP15 Price List, April, 1970	Digital Equipment Corporation			
+69020	Lord Lister No. 0373: De krankzinnige	Kurt Matull and others	nl	!e	
+67868	Lord Lister No. 0390: Eleonore Manoury	Kurt Matull and others	nl	!a	
+69157	Lord Lister No. 0376: De moord in Short Gardens	Theo von Blankensee and others	nl	+!e	
+73451	Siirtolaisen elämän vaiheet; Haaksirikon jälkeen: Kaksi kertomusta Austraaliasta	Karl Listner and Friedrich Gerstäcker	fi	a	
+70807	Lord Lister No. 0301: Het einde van een schrikbewind	Kurt Matull and others	nl	!ae	
+69424	Lord Lister No. 0377: De Heuvel van den Dooden Man	Kurt Matull and others	nl	!eh	
+65682	Lord Lister No. 0001: De Groote Onbekende	Kurt Matull and Theo von Blankensee	nl	e	
+69726	Lord Lister No. 0019: De erfenis van Eaglestone	Kurt Matull and Theo von Blankensee	nl	+e	
+72494	Lord Lister No. 0306: Een avontuur van Koning Alfonso	Theo von Blankensee and others	nl	!e	
+66784	Lord Lister No. 0007: De speelvorst van Monaco	Kurt Matull and Theo von Blankensee	nl	e	
+71075	Lord Lister No. 0302: Chesterton en Chesterton	Kurt Matull and others	nl	!ae	
+73290	Lord Lister No. 0119: Het Genootschap der Droomers	Theo von Blankensee and Kurt Matull	nl	e	
+75649	Lord Lister No. 0319: Het komplot tegen Judenitsch	Kurt Matull and others	nl	!ah	
+36649	Selected List of Nimmo, Hay, & Mitchell's Publications [1890]			+	
+67444	Lord Lister No. 0394: Het einde van Irwin Stanley	Felix Hageman and others	nl	!ae	
+66803	Lord Lister No. 0398: Duister New-York	Kurt Matull and others	nl	!e	
+69661	Lord Lister No. 0017: De gestrafte Don Juan	Kurt Matull and Theo von Blankensee	nl	e	
+67943	Lord Lister No. 0385: De Hotelratten	Kurt Matull and others	nl	!e	
+66352	Lord Lister No. 0003: De Ridderordendiefstal in het Koninklijk Paleis	Kurt Matull and Theo von Blankensee	nl	+e	
+73130	Lord Lister No. 0027: Letter R. 100	Theo von Blankensee and Kurt Matull	nl	e	
+66611	Lord Lister No. 0005: De zwarte man in het slaapvertrek	Kurt Matull and Theo von Blankensee	nl	e	
+74456	Lord Lister No. 0029: Het Indische raadsel	Kurt Matull and Theo von Blankensee	nl	a	
+58489	A Short List of Scientific Books Published by E. & F. N. Spon, Limited. June 1913	E. & F. N. Spon			
+70370	Lord Lister No. 0020: De bloeddorstige	Kurt Matull and Theo von Blankensee	nl	e	
+70805	Lord Lister No. 0022: De goudmaker	Kurt Matull and Theo von Blankensee	nl	e	
+71147	Lord Lister No. 0024: De heilige schat van den Siwa	Kurt Matull and Theo von Blankensee	nl	a	
+69680	Lord Lister No. 0018: Het geheim van de verminkte kinderen	Kurt Matull and Theo von Blankensee	nl	+ae	
+62597	Design of a Steel Railroad Warehouse	Louis Liston Tallyn		j	
+68190	Lord Lister No. 0013: De inbraak in den slaapwagen	Kurt Matull and Theo von Blankensee	nl	+ae	
+68368	Lord Lister No. 0014: De verwisselde detective	Kurt Matull and Theo von Blankensee	nl	e	
+70804	Lord Lister No. 0021: Onder de puinhoopen van Messina	Kurt Matull and Theo von Blankensee	nl	ae	
+67236	Lord Lister No. 0008: In de Catacomben van Parijs	Kurt Matull and Theo von Blankensee	nl	ae	
+70337	Lord Lister No. 0356: Het verdrag met de Oekraïne	Theo von Blankensee and others	nl	!e	
+71148	Lord Lister No. 0111: De gestolen familiejuweelen	Kurt Matull and Theo von Blankensee	nl	aeu	
+72785	Lord Lister No. 0117: De museumdiefstal	Theo von Blankensee and Kurt Matull	nl	e	
+67523	Lord Lister No. 0011: De diamanten van den hertog van Norfolk	Kurt Matull and Theo von Blankensee	nl	e	
+66594	Lord Lister No. 0004: De millioenenschat in de Doodkist	Kurt Matull and Theo von Blankensee	nl	ae	
+67442	Lord Lister No. 0010: De beeltenis der Indische	Kurt Matull and Theo von Blankensee	nl	a	
+68857	Lord Lister No. 0015: De zilveren apostel	Kurt Matull and Theo von Blankensee	nl	ae	
+57784	Chatto & Windus's List of Books, July 1878	Chatto & Windus			
+68139	Lord Lister No. 0012: Verzonken schatten	Kurt Matull and Theo von Blankensee	nl	+a	
+58286	A Short List of the Publications of E. & F. N. Spon, Ltd. June 1901	E. & F. N. Spon			
+66311	Lord Lister No. 0002: De straf van den juweelenvervalscher	Kurt Matull and Theo von Blankensee	nl	e	
+73634	Lord Lister No. 0310: Het geheim der steppen	Kurt Matull and others	nl	!a	
+69325	Lord Lister No. 0016: Bij de Parijsche Apachen	Theo von Blankensee and others	nl	!e	
+74399	Lord Lister No. 0122: De wedrennen van York	Kurt Matull and others	nl	!	
+78771	Because he listened in	W. C. Tuttle		!	
+73137	Lord Lister No. 0308: Het geheim van Waverghem	Theo von Blankensee and others	nl	!e	
+62326	A List of C. Kegan Paul & Co.'s Publications [1879]	C. Kegan Paul & Co.			
+75575	Lord Lister No. 0125: Een vreemde geschiedenis	Kurt Matull and Theo von Blankensee	nl		
+66633	Lord Lister No. 0006: De dubbelganger van den bankdirecteur	Kurt Matull and Theo von Blankensee	nl	e	
+69634	Lord Lister No. 0381: De Misdaad in Sutherland Avenue	Kurt Matull and others	nl	!e	
+78872	The divine and moral songs of Isaac Watts: An essay thereon and a tentative list of editions	Wilbur Macey Stone			
+71959	Lord Lister No. 0116: Een drama uit de groote wereld	Theo von Blankensee and Kurt Matull	nl	e	
+75791	Lord Lister No. 0031: Vier vaders	Kurt Matull and Theo von Blankensee	nl	e	
+78820	Lord Lister No. 0348: De variété-ster	Kurt Matull and others	nl	!	
+72493	Lord Lister No. 0026: Inspecteur Baxter in het krankzinnigengesticht	Theo von Blankensee and Kurt Matull	nl	e	
+77779	Lord Lister No. 0041: Een weddenschap zonder winner	Kurt Matull and Theo von Blankensee	nl		
+73818	Lord Lister No. 0028: De koning van de club	Kurt Matull and Theo von Blankensee	nl	e	
+75085	Lord Lister No. 0030: De Directeur der Koloniale Vereeniging	Kurt Matull and Theo von Blankensee	nl	a	
+74821	Lord Lister No. 0053: Een huwelijksreis	Kurt Matull and Theo von Blankensee	nl	eu	
+67244	Lord Lister No. 0009: Om goud en liefde	Kurt Matull and Theo von Blankensee	nl	el	
+77693	Lord Lister No. 0040: De valsche spoorwegdief	Kurt Matull and Theo von Blankensee	nl		
+70806	Lord Lister No. 0023: Het geheim van den ring	Kurt Matull and Theo von Blankensee	nl	+e	
+65996	Lord Lister No. 0399: Een gevaarlijk Avontuur	Kurt Matull and Theo von Blankensee	nl	ae	
+71652	Lord Lister No. 0025: De bankdirecteur	Kurt Matull and Theo von Blankensee	nl	e	
+77573	Lord Lister No. 0039: De krankzinnige van Hanwell	Kurt Matull and Theo von Blankensee	nl		
+77451	Lord Lister No. 0036: De mooie jongedame	Kurt Matull and Theo von Blankensee	nl		
+32876	Castle of Terror	E. J. Liston		+aex	
+78531	Lord Lister No. 0338: De brand in de chemische fabriek	Kurt Matull and others	nl	!	
+78532	Lord Lister No. 0344: Het raadsel van Harrow Road	Kurt Matull and others	nl	!	
+77126	Lord Lister No. 0034: De kamerheer van den Koning van Servië	Kurt Matull and Theo von Blankensee	nl		
+77255	Lord Lister No. 0035: De man, die veertig draken doodde	Kurt Matull and Theo von Blankensee	nl		
+77460	Lord Lister No. 0037: De Diamantenkoningin	Kurt Matull and Theo von Blankensee	nl		
+77521	Lord Lister No. 0038: Een Museumdiefstal	Kurt Matull and Theo von Blankensee	nl		
+78819	Lord Lister No. 0051: De veertig dieven	Kurt Matull and Theo von Blankensee	nl		
+78680	Lord Lister No. 0046: Vereeniging ter bevordering der goede zeden	Kurt Matull and Theo von Blankensee	nl		
+78338	Lord Lister No. 0042: Ongewenschte wraak	Kurt Matull and Theo von Blankensee	nl		
+78357	Lord Lister No. 0044: Het briljanten halssnoer van Flora Palmerston	Kurt Matull and Theo von Blankensee	nl		
+78378	Lord Lister No. 0045: Het gestolen dienstmeisje	Kurt Matull and Theo von Blankensee	nl		
+77964	Lord Lister No. 0336: Een avontuur in Alaska	Kurt Matull and others	nl	!	
+78683	Lord Lister No. 0345: De bankroovers	Kurt Matull and others	nl	!	
+71502	American politics (non-partisan) from the beginning to date: embodying a history of all the political parties…	Thomas V. Cooper and Hector T. Fenton		h	4
+69826	Monarchs of minstrelsy, from "Daddy" Rice to date	Edw. Le Roy Rice		bhj	30
+2443	The Story of the Mormons, from the Date of Their Origin to the Year 1901	William Alexander Linn		h	
+20531	Up To Date Business			i	
+41158	Golden Alaska: A Complete Account to Date of the Yukon Valley	Ernest Ingersoll		ht	7
+51438	Hyde Park from Domesday-book to Date	John Ashton		h	12
+55793	Tube, Train, Tram, and Car; or, Up-to-date locomotion	Arthur H. Beavan		hs	9
+984	Who Was Who: 5000 B. C. to Date			bu	
+20901	In Apple-Blossom Time: A Fairy-Tale to Date	Clara Louise Burnham		+l	
+34501	Wolf and Coyote Trapping: An Up-to-Date Wolf Hunter's Guide	A. R. Harding		n	
+47761	The Dates of Variously-shaped Shields, with Coincident Dates and Examples	George Grazebrook		hj	3
+75893	The up-to-date sandwich book: 400 ways to make a sandwich	Eva Greene Fuller		k	
+31124	A diary without dates	Enid Bagnold		+!	
+46847	Il duca d'Atene	Niccolò Tommaseo	it	h	
+64073	Dateline: Mars	Richard Wilson		!x	
+69385	Nick Carter Stories No. 124, January 23, 1915: The girl kidnaper; or, Nick Carter's up-to-date clew.	Nicholas Carter and Burke Jenkins		+e	
+63129	Propos de peintre, deuxième série: Dates	Jacques-Émile Blanche	fr	j	
+23361	Père Antoine's Date-Palm	Thomas Bailey Aldrich		y	
+72497	Date of publication, 2083 A.D.	Joseph Samachson		+!x	
+78335	The limerick up to date book	Ethel Watts Mumford Grant			12
+1188	The Lair of the White Worm	Bram Stoker		fvwx	
+1668	The Tapestried Chamber, and Death of the Laird's Jock	Walter Scott		hwy	
+44573	The Entail; or, The Lairds of Grippy	John Galt			
+28258	À terre & en l'air...	Félix Nadar	fr	bh	
+54053	The Laird of Norlaw; A Scottish Story	Mrs. Oliphant			
+12923	The Laird's Luck and Other Fireside Tales	Arthur Quiller-Couch		hy	
+74499	Le dernier rapport d'un Européen sur Ghât et les Touareg de l'Aïr: (Journal de voyage d'Erwin de Bary…	Erwin von Bary	fr		
+32841	The Laird o' Coul's Ghost	William Ogilvie		fv	
+77546	The captain of the "Mary Rose": A tale of to-morrow	W. Laird Clowes		z	9
+72803	Tracked to his lair; or, The pursuit of the Midnight Raider	Spencer Dair		+ae	
+35841	The Last Laird of MacNab			h	
+69515	In the tiger's lair	Leo E. Miller		+a	
+77558	Black America: A study of the ex-slave and his late master	W. Laird Clowes			
+65690	Lair of the Dragonbird	Robert Silverberg		+x	
+3841	Memoirs of Marguerite de Valois, Queen of Navarre — Complete	Queen Marguerite		bh	
+33609	Marguerite de Valois	Alexandre Dumas and Auguste Maquet		+h	
+7566	Quotes and Images From Memoirs of Marguerite de Valois	Queen Marguerite		!bh	
+47769	Saragossa: A Story of Spanish Valor	Benito Pérez Galdós		h	
+40492	Sylvie: souvenirs du Valois	Gérard de Nerval		l	
+3838	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 1	Queen Marguerite		bh	
+38914	Válogatott magyar népdalok	János Erdélyi	hu	fov	2
+3839	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 2	Queen Marguerite		bh	
+3840	Memoirs of Marguerite de Valois, Queen of Navarre — Volume 3	Queen Marguerite		bhz	
+29542	The Valor of Cappen Varra	Poul Anderson		+!afvx	
+67481	Los valores literarios	Azorín	es	!	
+55393	Astrologian järjellinen perusta. Lisäys: Lasten kasvatus astrologian valossa	Alfred H. Barley and Alan Leo	fi	r	
+56515	Fleurs sauvages: Poésies	Léonise Valois	fr	o	
+76175	"... és a felelősségtől való rettegés": "A kontárság kultuszának" folytatása	Émile Faguet	hu		
+64393	Lettere di molte valorose donne	Ortensio Landi	it	h	
+44216	Téli zöld: Válogatott elbeszélések az ifjuság számára	Mór Jókai	hu	chy	
+73471	Ihminen uusimpien tieteellisten ja salatieteellisten tutkimusten valossa: Viisi esitelmää	Willie Angervo	fi	qr	
+18744	Tuonelan joutsen; Sota valosta; Johan Wilhelm	Eino Leino	fi	dfov	
+60317	Saratoga National Historical Park Junior Ranger Program	William Valosin		ch	
+66233	Természet, ember, társadalom: Válogatott tanulmányok	Ralph Waldo Emerson	hu	q	
+35970	Valo tulee! Näytelmä 1:ssä näytöksessä	Maria Ramstedt	fi	d	
+19646	Valoa kansalle	Wilho Soini	fi	d	
+49525	First Lensman	E. E. Smith		!xz	
+23169	The Diamond Lens	Fitz James O'Brien		xy	
+70483	Children of the lens	E. E. Smith		!xz	3
+69584	Gray Lensman	E. E. Smith		!axz	3
+68885	Le livre du chevalier de La Tour Landry pour l'enseignement de ses filles	Geoffroy de La Tour Landry	fr	h	
+70494	Second stage Lensmen	E. E. Smith		!xz	2
+68981	Through a pocket lens	Henry Scherren		ns	3
+68602	Le Harem entr'ouvert	A. R. de Lens	fr	+	
+35491	Boris Lensky	Ossip Schubin		+j	
+68528	Derrière les vieux murs en ruines: roman marocain	A. R. de Lens	fr	+	
+56702	Rhandensche Jongens	J. Lens	nl	+c	10
+64674	L'ensorcelée	J. Barbey d'Aurevilly	fr	h	
+68847	The hollow lens	Henry Leverage		+e	
+48734	Les Misérables, v. 4/5: The Idyll and the Epic	Victor Hugo		h	
+1264	The Wheels of Chance: A Bicycling Idyll	H. G. Wells		au	
+2842	Black Heart and White Heart: A Zulu Idyll	H. Rider Haggard		ah	
+20226	Snow-bound: a winter idyll	John Greenleaf Whittier		o	
+39774	Les gosses dans les ruines: Idylle de guerre	Paul Gsell	fr	+d	
+41573	South-Sea Idyls	Charles Warren Stoddard		t	
+42692	An Idyll of All Fools' Day	Josephine Daskam Bacon		!lu	
+20918	Auld Licht Idylls	J. M. Barrie			
+49426	A Country Idyl, and Other Stories	Sarah Knowles Bolton		+y	
+34416	The River's Children: An Idyl of the Mississippi	Ruth McEnery Stuart			
+7032	Prose Idylls, New and Old	Charles Kingsley		n	
+34177	The Idyl of Twin Fires	Walter Prichard Eaton		+!l	
+3051	An Open-Eyed Conspiracy; An Idyl of Saratoga	William Dean Howells			
+33218	A Top-Floor Idyl	George Van Schaick		+l	
+14943	An American Idyll: The Life of Carleton H. Parker	Cornelia Stratton Parker		!b	
+54947	The Martyrs' Idyl, and Shorter Poems	Louise Imogen Guiney		o	
+42640	The Last Christmas Tree: An Idyl of Immortality	James Lane Allen		q	
+48959	Moorland Idylls	Grant Allen		n	
+51103	A Chautauqua Idyl	Grace Livingston Hill		+r	2
+8590	Auld Licht Idyls	J. M. Barrie			
+60603	Der Tod des Tizian. Idylle. Zwei Dichtungen	Hugo von Hofmannsthal	de	d	
+57167	My Japanese Wife: A Japanese Idyl	Clive Holland		!l	
+23809	An Idyl of the East Side	Thomas A. Janvier			
+13809	Mountain Idylls, and Other Poems	Alfred Castner King		o	
+9563	Mabel Martin, a Harvest Idyl; and other poems	John Greenleaf Whittier		o	
+64161	Idylls of the Sea, and Other Marine Sketches	Frank Thomas Bullen		a	
+31928	A golfing idyll: or, The Skipper's round with the Deil on the Links of St. Andrews	Violet Flint		fouv	
+51404	Plain Living: A Bush Idyll	Rolf Boldrewood			
+14414	Lancashire Idylls (1898)	Marshall Mather		+y	
+29305	Sielanka: An Idyll	Henryk Sienkiewicz			
+75281	Dorset dear: Idylls of country life	M. E. Francis		+uy	
+31896	Idyllic Monologues: Old and New World Verses	Madison Julius Cawein		+o	
+66517	A Tragic Idyl	Paul Bourget			
+45042	A Mock Idyl	Percy Ross		l	
+66367	Jenny: A Village Idyl	M. A. Curtois			
+23009	A Modern Idyll	Frank Harris		+	
+69382	Quaker idyls	Sarah M. H. Gardner		y	
+74527	Idylls of the Bible	Frances Ellen Watkins Harper			
+72807	Idylls of the Skillet Fork	Payson Sibley Wild		+o	
+46551	Das zerstörte Idyll: Novellen	Hans Flesch-Brunningen	de	+!y	
+53914	Theocritos' Idyller	Theocritus	sv	fov	
+47355	Haapakallio: Idyllin-tapainen kuvaelma Hämeenlinnasta	Theodolinda Hahnsson	fi		
+76499	Hawaiian idylls of love and death	Herbert H. Gowen		!fvy	
+20285	Velhovuorella: Yksinäytöksinen laulunsekainen idylli	Erik Bögh	fi	dfv	
+62853	Idyllios á beira d'agua	Alberto Pimentel	pt		
+72980	Kysymys: Idylli	Georg Ebers	fi		
+78253	An idyl of the Wabash, and other stories	Anna Nicholas			
+59079	Uuteen elämään: Idylli erämaasta	Väinö Kataja	fi		
+27442	Belgium: From the Roman Invasion to the Present Day	Emile Cammaerts		h	3
+21680	Die Jungfrau von Treiden	Adelbert Cammerer	de	+hl	
+73566	Aeroplane construction: A handbook on the various methods and details of construction employed in the building…	Sydney Camm		!	9
+68100	Model aeroplanes	F. J. Camm		!	8
+12644	Through the Iron Bars: Two Years of German Occupation in Belgium	Emile Cammaerts		h	
+77282	Neufchâtel and cream cheese: farm manufacture and use	K. J. Matheson and F. R. Cammack		!	2
+59465	Pugilistica: The History of British Boxing, Volume 1 (of 3)	Henry Downes Miles		h	3
+56398	Practical Training for Running, Walking, Rowing, Wrestling, Boxing, Jumping, and All Kinds of Athletic Feats	Ed. James			3
+61649	Pugilistica: The History of British Boxing, Volume 2 (of 3)	Henry Downes Miles		h	3
+64111	Pugilistica: The History of British Boxing, Volume 3 (of 3)	Henry Downes Miles		h	2
+24538	1914	John Denton Pinkstone French		hz	4
+12354	Pink and White Tyranny	Harriet Beecher Stowe			
+11892	Gardening for the Million	Alfred Pink		n	
+76641	The Molly Maguires and the detectives	Allan Pinkerton		h	12
+2660	Early Australian Voyages: Pelsart, Tasman, Dampier	John Pinkerton		aht	
+16977	Food and Health	Lydia E. Pinkham Medicine Company		+k	
+34973	The Spy of the Rebellion	Allan Pinkerton		bhz	4
+48747	Who Ate the Pink Sweetmeat? And Other Christmas Stories	Susan Coolidge and others		cy	
+29612	Treatise on the Diseases of Women	Lydia Estes Pinkham			
+17762	The Burglar's Fate, and The Detectives	Allan Pinkerton		e	3
+21256	Travels through the South of France and the Interior of Provinces of Provence and Languedoc in the Years 1807…	lieutenant-colonel Pinkney		ht	
+30636	The Somnambulist and the Detective; The Murderer and the Fortune Teller	Allan Pinkerton		be	
+5901	Dyke Darrel the Railroad Detective; Or, The Crime of the Midnight Express	A. Frank Pinkerton		+e	
+32007	The Spiritualists and the Detectives	Allan Pinkerton		e	3
+71185	The adventures of Uncle Wiggily, the bunny rabbit gentleman with the twinkling pink nose	Howard Roger Garis		+!acy	7
+5695	Jim Cummings; Or, The Great Adams Express Robbery	A. Frank Pinkerton		e	
+33922	True Detective Stories from the Archives of the Pinkertons	Cleveland Moffett		eh	
+60099	Cecilia of the Pink Roses	Katharine Haviland-Taylor		+l	
+35686	Mississippi Outlaws and the Detectives	Allan Pinkerton		eh	
+56237	The Pink Shop	Fergus Hume		+e	
+20497	Bucholz and the Detectives	Allan Pinkerton		e	3
+73580	Procrustes: or, The future of English education	M. Alderton Pink			
+66387	Pink Ears	Murray Leinster		+!ey	
+57882	A Cruise in the Sky; or, The Legend of the Great Pink Pearl	H. L. Sayler		+ac	
+9409	Five Thousand Dollars Reward	A. Frank Pinkerton		+e	
+37258	Pink Gods and Blue Demons	Cynthia Stockley		+	
+78138	Pink grass planet	Sam Merwin		!	
+77425	The test of Donald Norton	Robert E. Pinkerton		!	
+22631	An Account of Timbuctoo and Housa Territories in the Interior of Africa	Abd Salam Shabeeny		ht	
+15066	La Vuelta de Martín Fierro	José Hernández	es	o	
+35882	A vuela pluma: colección de artículos literarios y políticos	Juan Valera	es		
+54112	Todo al Vuelo	Rubén Darío	es		
+63816	La vuelta al mundo de un novelista; vol. 2/3	Vicente Blasco Ibáñez	es	t	
+23957	Al primer vuelo	José María de Pereda	es		
+63810	La vuelta al mundo de un novelista; vol. 1/3	Vicente Blasco Ibáñez	es	t	
+67917	La vuelta al mundo de un novelista; vol. 3/3	Vicente Blasco Ibáñez	es	t	
+44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es		
+49582	Das Gemeinsame	René Arcos	de	+!	
+77850	Über die spezielle und die allgemeine Relativitätstheorie: (Gemeinverständlich)	Albert Einstein	de		
+59547	Die Welträtsel: Gemeinverständliche Studien über Monistische Philosophie	Ernst Haeckel	de	qs	
+64676	Boesman-Stories, Deel 4. Gemengde Vertellings, mees van 'n Awontuurlike Aard	G. R. Von Wielligh	af	+afvy	
+29661	De Dominee en zijn Gemeente	Ian Maclaren	nl	ru	
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+39048	The Slaves of the Padishah	Mór Jókai		ahl	
+21874	The Bay and Padie book: Kiddie songs	Furnley Maurice		+co	
+50219	A Journal of the Disasters in Affghanistan, 1841-2	Florentia Wynch Sale		bhz	
+33496	Scenes and Adventures in Affghanistan	William Taylor		hz	
+43827	The Law Inevitable	Louis Couperus		+	
+1675	New Forces in Old China: An Inevitable Awakening	Arthur Judson Brown		!ht	
+43005	The Inevitable	Louis Couperus		+	
+56041	The Inevitable Crimes of Celibacy	Thomas E. Watson		hqr	
+48842	Dumbells of Business	Louis Custer Martin Reed		u	
+51478	Dumbwaiter	James Stamers		ux	
+2051	Dickory Cronke: The Dumb Philosopher, or, Great Britain's Wonder	Daniel Defoe		q	
+37047	The history of the life and adventures of Mr. Duncan Campbell: a gentleman, who, tho' deaf and dumb, writes…			a	
+42353	Deaf and Dumb!	Elizabeth Sandham		c	
+29841	Anecdotes & Incidents of the Deaf and Dumb	W. R. Roe			
+76672	A brief narrative of the life of Mrs. Adele M. Jewel (being deaf and dumb)	Adele M. Jewel		b	
+57190	Seeing the West: Suggestions for the Westbound Traveller	K. E. M. Dumbell		ht	
+7229	Rujub, the Juggler	G. A. Henty		ach	
+59332	Abaft the Funnel	Rudyard Kipling		+auy	
+77780	Abafi: regény	Miklós Jósika	hu		3
+28009	Szopka	Artur Oppman	pl	fov	
+64416	Der Uebel grösstes ...	Käte Lubowski	de	+j	3
+63035	Eleonora Lubomirski	J. O. Åberg	fi	hl	
+70974	Luvattomilla teillä: Matkustukset ja seikkailut Tiibetissä	Arnold Henry Savage Landor	fi	at	
+31669	Ιλιάδος Ραψωδία Α: Μεταφρασθείσα εις δημοτικούς στίχους	Homer	el	fv	
+33354	Η χολεριασμένη: Τα μετά θάνατον	Alexandros Papadiamantes	el	y	
+59185	Die Hohkönigsburg: Eine Fehdegeschichte aus dem Wasgau	Julius Wolff	de	h	

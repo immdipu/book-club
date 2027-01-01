@@ -1,45 +1,45 @@
-74988	The tunnel thru the air: or, Looking back from 1940	William D. Gann		lrx
-10770	The Former Philippines Thru Foreign Eyes	Tomás de Comyn and others		h
-49194	The History of Coaches	George Athelstane Thrupp		hj
-30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fvy
-20914	A Window in Thrums	J. M. Barrie		+
-54439	A Girl of Virginia	Lucy M. Thruston		+l
-33935	Food Habits of the Thrushes of the United States	F. E. L. Beal		ns
-57432	On Mule Back Thru Central America with the Gospel	Mattie Crawford		+!abrt
-70006	The hermit thrush	F. Schuyler Mathews		no
-37	The 1990 United States Census	United States. Bureau of the Census		
-29	The 1990 United States Census [incomplete]	United States. Bureau of the Census		
-46346	The History of Miss Betsy Thoughtless	Eliza Fowler Haywood		
-38513	The Lives of the III. Normans, Kings of England: William the First, William the Second, Henrie the First	John Hayward		h
-30323	The Book of Religions	John Hayward		r
-67612	Love in Excess; or, the Fatal Enquiry	Eliza Fowler Haywood		l
-62973	Building and Flying an Aeroplane	Charles B. Hayward		
-10889	The Life and Romances of Mrs. Eliza Haywood	George Frisbie Whicher		b
-63234	Dirigible Balloons	Charles B. Hayward		h
-70221	Through Timbuctu and across the great Sahara	A. H. W. Haywood		!at
-15455	Life's Progress Through the Passions; Or, The Adventures of Natura	Eliza Fowler Haywood		
-56800	Romantic Canada	Victoria Hayward		t
-10804	The Fortunate Foundlings	Eliza Fowler Haywood		
-51318	The Prisoner of the Mill; or, Captain Hayward's "Body Guard"	Harry Hazelton		+ah
-19943	The Hippodrome	Rachel Hayward		+
-62472	Aviation Book	Haywood Leslie Davis		chz
-62397	Colonel Edward Buncombe, Fifth North Carolina Continental Regiment	Marshall De Lancey Haywood		bhz
-45508	La Política de los Estados Unidos en el Continente Americano	Raúl de Cárdenas y Echarte	es	!h
-29684	Prefaces to Terence's Comedies and Plautus's Comedies (1694)	Lawrence Echard		d
-14562	The Land-War in Ireland: A History for the Times	James Godkin		hz
-7257	Reflections and Comments 1865-1895	Edwin Lawrence Godkin		
-29368	Patrick Henry	Moses Coit Tyler		bh
-45838	The A B C of Cooking: for men with no experience of cooking on small boats, patrol boats, in camps, on…	Adeline Balch Coit		+k
-29639	Is civilization a disease?	Stanton Coit		q
-32986	Thomas Stanley: His Original Lyrics, Complete, In Their Collated Readings of 1647, 1651, 1657.	Thomas Stanley		o
-53144	Correspondence of the Family of Haddock, 1657-1719			hz
-47524	Elsket and Other Stories	Thomas Nelson Page		y
-23017	Elsket	Thomas Nelson Page		+l
-43275	Hvad Skovsøen gemte	Palle Rosenkrantz	da	+e
-41198	Skovstrup-Folk: To Fortællinger	Ingvor Bondesen	da	+y
-61022	Guerra de Granada: Hecha por el rey D. Felipe II, contra los Moriscos de aquel reino, sus rebeldes; Seguida de…	Diego Hurtado de Mendoza	es	hz
-14861	Kivesjärveläiset; Simo Hurtta; Bellerophon	Eino Leino	fi	fov
-59511	Sarah Bernhardt as I knew her: the memoirs of Madame Pierre Berton as told to Basil Woon	Pierre Berton		!bd
-28670	Arizona's yesterday: Being the narrative of John H. Cady, pioneer	John H. Cady and Basil Woon		!abh
-54821	Rheinische Seher und Propheten: Ein Beitrag zur Kulturgeschichte	Paul Bahlmann	de	fhv
-60722	Caxi Neljättä Kymmendä Satua	Henrik Achrenius	fi	fvy
+74988	The tunnel thru the air: or, Looking back from 1940	William D. Gann		lrx	
+10770	The Former Philippines Thru Foreign Eyes	Tomás de Comyn and others		h	
+49194	The History of Coaches	George Athelstane Thrupp		hj	11
+30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fvy	2
+20914	A Window in Thrums	J. M. Barrie		+	
+54439	A Girl of Virginia	Lucy M. Thruston		+l	
+33935	Food Habits of the Thrushes of the United States	F. E. L. Beal		ns	
+57432	On Mule Back Thru Central America with the Gospel	Mattie Crawford		+!abrt	2
+70006	The hermit thrush	F. Schuyler Mathews		no	3
+37	The 1990 United States Census	United States. Bureau of the Census			
+29	The 1990 United States Census [incomplete]	United States. Bureau of the Census			
+46346	The History of Miss Betsy Thoughtless	Eliza Fowler Haywood			
+38513	The Lives of the III. Normans, Kings of England: William the First, William the Second, Henrie the First	John Hayward		h	
+30323	The Book of Religions	John Hayward		r	
+67612	Love in Excess; or, the Fatal Enquiry	Eliza Fowler Haywood		l	
+62973	Building and Flying an Aeroplane	Charles B. Hayward			10
+10889	The Life and Romances of Mrs. Eliza Haywood	George Frisbie Whicher		b	
+63234	Dirigible Balloons	Charles B. Hayward		h	6
+70221	Through Timbuctu and across the great Sahara	A. H. W. Haywood		!at	7
+15455	Life's Progress Through the Passions; Or, The Adventures of Natura	Eliza Fowler Haywood			
+56800	Romantic Canada	Victoria Hayward		t	12
+10804	The Fortunate Foundlings	Eliza Fowler Haywood			
+51318	The Prisoner of the Mill; or, Captain Hayward's "Body Guard"	Harry Hazelton		+ah	
+19943	The Hippodrome	Rachel Hayward		+	
+62472	Aviation Book	Haywood Leslie Davis		chz	4
+62397	Colonel Edward Buncombe, Fifth North Carolina Continental Regiment	Marshall De Lancey Haywood		bhz	
+45508	La Política de los Estados Unidos en el Continente Americano	Raúl de Cárdenas y Echarte	es	!h	
+29684	Prefaces to Terence's Comedies and Plautus's Comedies (1694)	Lawrence Echard		d	
+14562	The Land-War in Ireland: A History for the Times	James Godkin		hz	
+7257	Reflections and Comments 1865-1895	Edwin Lawrence Godkin			
+29368	Patrick Henry	Moses Coit Tyler		bh	
+45838	The A B C of Cooking: for men with no experience of cooking on small boats, patrol boats, in camps, on…	Adeline Balch Coit		+k	
+29639	Is civilization a disease?	Stanton Coit		q	
+32986	Thomas Stanley: His Original Lyrics, Complete, In Their Collated Readings of 1647, 1651, 1657.	Thomas Stanley		o	
+53144	Correspondence of the Family of Haddock, 1657-1719			hz	
+47524	Elsket and Other Stories	Thomas Nelson Page		y	
+23017	Elsket	Thomas Nelson Page		+l	
+43275	Hvad Skovsøen gemte	Palle Rosenkrantz	da	+e	
+41198	Skovstrup-Folk: To Fortællinger	Ingvor Bondesen	da	+y	
+61022	Guerra de Granada: Hecha por el rey D. Felipe II, contra los Moriscos de aquel reino, sus rebeldes; Seguida de…	Diego Hurtado de Mendoza	es	hz	
+14861	Kivesjärveläiset; Simo Hurtta; Bellerophon	Eino Leino	fi	fov	
+59511	Sarah Bernhardt as I knew her: the memoirs of Madame Pierre Berton as told to Basil Woon	Pierre Berton		!bd	2
+28670	Arizona's yesterday: Being the narrative of John H. Cady, pioneer	John H. Cady and Basil Woon		!abh	
+54821	Rheinische Seher und Propheten: Ein Beitrag zur Kulturgeschichte	Paul Bahlmann	de	fhv	
+60722	Caxi Neljättä Kymmendä Satua	Henrik Achrenius	fi	fvy	

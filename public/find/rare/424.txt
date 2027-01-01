@@ -6,222 +6,222 @@ lets-read/c16c0d76-7c03-4f06-a31c-1b82904869fb	The Ok Om Bok Festival	Let’s Re
 lets-read/42b0facb-b4bd-4651-997d-60cef35015f8	Sutiha and the Stilt Festival	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/42b0facb-b4bd-4651-997d-60cef35015f8/Festival-Egrang-Sutiha_eng_PORTRAIT_V12024.04.03T153306+0000.pdf	https://letsread-images.hamropatro.com/torwksgfzG4vvpWS8daEp35qU24=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/220a55c2-8fa1-4909-8705-cbd8de431b7d.jpg
 lets-read/8e910392-71f9-4275-afd6-e2b36ad47e0d	The Green Bean Festival	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/8e910392-71f9-4275-afd6-e2b36ad47e0d/The-Green-Bean-Festival_eng_PORTRAIT_V12024.04.03T150132+0000.pdf	https://letsread-images.hamropatro.com/ZVuyi3HAE7bvEMaLnVyJBeeudRY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/bb07e2db-f6ba-4ab4-bf43-939181bc964c.png
 lets-read/0e9ceaec-7269-4cd0-a5e9-14141b223199	Festival	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0e9ceaec-7269-4cd0-a5e9-14141b223199/जात्रा_eng_PORTRAIT_V12024.04.03T180303+0000.pdf	https://letsread-images.hamropatro.com/qZDBvIZFNVSuHNdupetlvRuQrcc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/11d9a9b8-bc52-46bf-9001-b3b615aa9129.jpg
-59952	Greek Athletic Sports and Festivals	E. Norman Gardiner		h
-70963	Heortology: A history of the Christian festivals from their origin to the present day	K. A. Heinrich Kellner		hr
-68553	The festival	H. P. Lovecraft		wxy
-26544	The Dance Festivals of the Alaskan Eskimo	Ernest William Hawkes		r
-47956	Christmastide: Its History, Festivities, and Carols	William Sandys		h
-29553	Bunte Steine: Ein Festgeschenk	Adalbert Stifter	de	y
-5130	Don Juan, ou le Festin de pierre	Molière	fr	+d
-57068	The Festival of Spring, from the Díván of Jeláleddín	Maulana Jalal al-Din Rumi		o
-71656	The home-life of Borneo head-hunters: Its festivals and folk-lore	William Henry Furness		fv
-72492	Christmas carols: Old English carols for Christmas and other festivals			+j
-25077	Castellinaria, and Other Sicilian Diversions	Henry Festing Jones		t
-23558	The Samuel Butler Collection at Saint John's College, Cambridge	Henry Festing Jones and A. T. Bartholomew		bj
-51693	The Brownie Scouts in the Cherry Festival	Mildred A. Wirt		+!ac
-24652	Diversions in Sicily	Henry Festing Jones		t
-2993	Samuel Butler: A Sketch	Henry Festing Jones		b
-38129	Armenian legends and festivals	Louis A. Boettiger		!fhv
-45625	The Story of the Munsters at Etreux, Festubert, Rue du Bois and Hulloch	Jessie Louisa Moore Rickard		!hz
-74498	Festival plays: one-act pieces for New Year's day, St. Valentine's day, Easter, All Hallowe'en, Christmas and…	Marguerite Merington		+
-67056	The Japanese New Year's Festival, Games and Pastimes	Helen Cowen Gunsaulus		h
-26626	Our little brown house, a poem of West Point: written for the New Year's festival at the cadets'…	Maria L. Stewart		+ho
-4056	Two Festivals	Eliza Lee Cabot Follen		+c
-69592	The popular superstitions and festive amusements of the Highlanders of Scotland	William Grant Stewart		fhv
-64687	To Be "Talked About" Use Cookie 'n' Cracker Cookin'	Jeanette Hindman Elliott and Alfred Festen		k
-56239	Festländer und Meere im Wechsel der Zeiten	Wilhelm Bölsche	de	s
-75118	Christmas under three flags: Being memories of holiday festivities in the White House with "Old Hickory," in…	Mary Emily Donelson Wilcox		bh
-64107	Christmas in Sweden; or, A festival of light	Sarah Gertrude Pomeroy		c
-22045	La festa dels reis	William Shakespeare	ca	dlu
-67815	Hilaria. The Festive Board			ou
-33491	Die Festungen gegenüber den gezogenen Geschützen	M. von Prittwitz	de	hjz
-78468	Gaston de Blondeville, vol. 1 of 4: or the court of Henry III. keeping festival in Ardenne, a romance. St…	Ann Ward Radcliffe		w
+59952	Greek Athletic Sports and Festivals	E. Norman Gardiner		h	8
+70963	Heortology: A history of the Christian festivals from their origin to the present day	K. A. Heinrich Kellner		hr	
+68553	The festival	H. P. Lovecraft		wxy	
+26544	The Dance Festivals of the Alaskan Eskimo	Ernest William Hawkes		r	
+47956	Christmastide: Its History, Festivities, and Carols	William Sandys		h	3
+29553	Bunte Steine: Ein Festgeschenk	Adalbert Stifter	de	y	
+5130	Don Juan, ou le Festin de pierre	Molière	fr	+d	
+57068	The Festival of Spring, from the Díván of Jeláleddín	Maulana Jalal al-Din Rumi		o	
+71656	The home-life of Borneo head-hunters: Its festivals and folk-lore	William Henry Furness		fv	7
+72492	Christmas carols: Old English carols for Christmas and other festivals			+j	9
+25077	Castellinaria, and Other Sicilian Diversions	Henry Festing Jones		t	
+23558	The Samuel Butler Collection at Saint John's College, Cambridge	Henry Festing Jones and A. T. Bartholomew		bj	
+51693	The Brownie Scouts in the Cherry Festival	Mildred A. Wirt		+!ac	
+24652	Diversions in Sicily	Henry Festing Jones		t	
+2993	Samuel Butler: A Sketch	Henry Festing Jones		b	
+38129	Armenian legends and festivals	Louis A. Boettiger		!fhv	
+45625	The Story of the Munsters at Etreux, Festubert, Rue du Bois and Hulloch	Jessie Louisa Moore Rickard		!hz	
+74498	Festival plays: one-act pieces for New Year's day, St. Valentine's day, Easter, All Hallowe'en, Christmas and…	Marguerite Merington		+	
+67056	The Japanese New Year's Festival, Games and Pastimes	Helen Cowen Gunsaulus		h	
+26626	Our little brown house, a poem of West Point: written for the New Year's festival at the cadets'…	Maria L. Stewart		+ho	
+4056	Two Festivals	Eliza Lee Cabot Follen		+c	
+69592	The popular superstitions and festive amusements of the Highlanders of Scotland	William Grant Stewart		fhv	
+64687	To Be "Talked About" Use Cookie 'n' Cracker Cookin'	Jeanette Hindman Elliott and Alfred Festen		k	3
+56239	Festländer und Meere im Wechsel der Zeiten	Wilhelm Bölsche	de	s	
+75118	Christmas under three flags: Being memories of holiday festivities in the White House with "Old Hickory," in…	Mary Emily Donelson Wilcox		bh	
+64107	Christmas in Sweden; or, A festival of light	Sarah Gertrude Pomeroy		c	2
+22045	La festa dels reis	William Shakespeare	ca	dlu	
+67815	Hilaria. The Festive Board			ou	
+33491	Die Festungen gegenüber den gezogenen Geschützen	M. von Prittwitz	de	hjz	
+78468	Gaston de Blondeville, vol. 1 of 4: or the court of Henry III. keeping festival in Ardenne, a romance. St…	Ann Ward Radcliffe		w	
 lets-read/9fbafbf1-0ff9-447f-a9b0-4e5861069558	Luh Ayu Manik Mas: Defender of the Environment	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9fbafbf1-0ff9-447f-a9b0-4e5861069558/Luh-Ayu-Manik-Mas,-Pahlawan-Lingkungan_eng_PORTRAIT_V12024.04.03T155342+0000.pdf	https://letsread-images.hamropatro.com/BalLJiqGo2w-lzkDNttWjr02e2I=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f0b85a59-f86f-4ebd-8180-bd085c29662e.jpg
 lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/631cff04-fa95-4bbf-a68b-1884afc94f53/Perempuan-Penjaga-Rimba_eng_PORTRAIT_V12026.10.02T150322+0000.pdf	https://letsread-images.hamropatro.com/0X4vQkGC7oyvMPwnOVCTUC02K8E=/300x400/smart/https://storage.googleapis.com/lets-read-asia/assets/images/2c0de2d4-265d-47bd-b044-2a14fb6a806e.jpg
-65855	The Bloody Theatre, or Martyrs Mirror of the Defenseless Christians	Thieleman J. van Braght		h
-12245	The Defendant	G. K. Chesterton		
-22650	The Defence of Guenevere and Other Poems	William Morris		+fov
-25482	The Armed Forces Officer	United States. Department of Defense		hz
-26453	La pianta dei sospiri	Defendente Sacchi	it	
-64237	Old Age Deferred	Arnold Lorand		
-33689	Oscar Wilde, Art and Morality: A Defence of "The Picture of Dorian Gray"			jq
-75293	The war drama of the Eagles: Napoleon's standard-bearers on the battlefield in victory and defeat from…	Edward Fraser		hz
-1270	In Defense of Women	H. L. Mencken		q
-28767	The Defenders	Philip K. Dick		+!x
-24842	The Defence of Duffer's Drift	E. D. Swinton		dhz
-62739	King Leopold's Soliloquy: A Defense of His Congo Rule	Mark Twain		dhu
-15158	In Time of Emergency	United States. Office of Civil Defense		
-47422	A Defence of Virginia	Robert Lewis Dabney		h
-59209	The Defensive Armour and the Weapons and Engines of War of Mediæval Times, and of the "Renaissance."	R. Coltman Clephan		hz
-53093	The Defence of Lucknow	T. F. Wilson		hz
-26923	Emergency Childbirth	United States. Office of Civil Defense and United States. Public Health Service		
-43466	Not Guilty: A Defence of the Bottom Dog	Robert Blatchford		q
-26946	The Defence of Stonington (Connecticut) Against a British Squadron, August 9th to 12th, 1814	J. Hammond Trumbull		hz
-3171	In Defence of Harriet Shelley	Mark Twain		
-39893	Defenseless America	Hudson Maxim		hz
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h
-50799	The River Motor Boat Boys on the Rio Grande: In Defense of the Rambler	Harry Gordon		+ac
-50472	The Lone Star Defenders: a chronicle of the Third Texas Cavalry, Ross' Brigade	S. B. Barron		bhz
-18932	Mental Defectives and Sexual Offenders	New Zealand. Committee of Inquiry into Mental Defectives and Sexual Offenders		p
-45884	English Coast Defences	George Clinch		hz
-74232	Special talents and defects: Their significance for education	Leta Stetter Hollingworth		p
-49930	Unitarianism Defended	John Hamilton Thom and others		r
-69362	Mendel's principles of heredity: A defence	William Bateson and Gregor Mendel		s
-24364	The Defeat of Youth, and Other Poems	Aldous Huxley		!o
-41203	Six Discourses on the Miracles of Our Saviour, and Defences of His Discourses	Thomas Woolston		hqr
-38288	Our National Defense: The Patriotism of Peace	George Hebard Maxwell		h
-45801	The House of Defence v. 2	E. F. Benson		+
-47037	The Boy Scouts at the Battle of Saratoga: The Story of General Burgoyne's Defeat	Herbert Carter		ach
-47730	Defense of the Faith and the Saints (Volume 1 of 2)	B. H. Roberts		hr
-58797	David Crockett: scout, small boy, pilgrim, mountaineer, soldier, bear-hunter, and Congressman, defender of the…	Charles Fletcher Allen		bh
-52819	Defense of the Faith and the Saints (Volume 2 of 2)	B. H. Roberts		r
-36458	Mentally Defective Children	Alfred Binet and Théodore Simon		p
-36591	Marital Power Exemplified in Mrs. Packard's Trial, and Self-Defence from the Charge of Insanity	E. P. W. Packard		bh
-42368	Narrative of the Suffering & Defeat of the North-Western Army, Under General Winchester	William Atherton		hz
-49296	Retained for the Defence: A Farce, in One Act	John Oxenford		+du
-19758	Address by Honorable William C. Redfield, Secretary of Commerce at Conference of Regional Chairmen of the…	United States. Council of National Defense. Highways Transport Committee		h
-28820	Counsel for the Defense	Leroy Scott		+el
-38103	Trial of C. B. Reynolds For Blasphemy, at Morristown, N. J., May 1887: Defence	Robert Green Ingersoll		hqr
-15074	His Majesties Declaration Defended	John Dryden		!h
-3227	Defenders of Democracy	Militia of Mercy. Gift Book Committee		hz
-6295	No Defense, Complete	Gilbert Parker		+h
-49925	In Defense of the Flag: A true war story	David W. Stafford		bhz
-45800	The House of Defence v. 1	E. F. Benson		
-64462	The Defeat of Varus and the German Frontier Policy of Augustus	W. A. Oldfather and H. V. Canter		h
-20181	A Defective Santa Claus	James Whitcomb Riley		+cou
-63648	Defense Mech	Ray Bradbury		+!px
-19759	Address by Honorable Franklin K. Lane, Secretary of the Interior at Conference of Regional Chairmen of the…	United States. Council of National Defense. Highways Transport Committee		h
-73730	Callinicus: A defence of chemical warfare	J. B. S. Haldane		!hqsz
-40905	Defenders of Democracy			hz
-8225	A Series of Letters, in Defence of Divine Revelation	Hosea Ballou		qr
-10094	A Soldier of Virginia: A Tale of Colonel Washington and Braddock's Defeat	Burton Egbert Stevenson		!h
-71475	Jurgen and the law: A statement, with exhibits, of the Court's opinion, and the brief for the defendants on…			
-69454	A defence of modern spiritualism	Alfred Russel Wallace		qr
-10784	Sentence Deferred	W. W. Jacobs		+uy
-19757	'Return Loads' to Increase Transport Resources by Avoiding Waste of Empty Vehicle Running.	United States. Council of National Defense. Highways Transport Committee		h
-54662	A Defence of the Inquiry into Mesmerism & Phrenology	William Armes		pqs
-62829	Frank Merriwell's Setback; Or, True Pluck Welcomes Defeat	Burt L. Standish		+aclu
-66495	Canada; its Defences, Condition, and Resources	William Howard Russell		h
-12535	Witness for the Defence	A. E. W. Mason		+
-55104	Colony Treatment of the Insane and Other Defectives	P. L. Murphy		p
-18878	Return-Loads Bureaus to Save Waste in Transportation	United States. Council of National Defense. Highways Transport Committee		hi
-55420	For the Defence	Fergus Hume		+
-75081	Notices on the outlasting war sites	Belgium. Ministère de la défense nationale		hz
-33235	A Defence of the Hessians	J. G. Rosengarten		hz
-57596	An essay in defence of the female sex	Judith Drake and Mary Astell		
-68832	In self-defense	W. C. Tuttle		+!aluy
-71125	How the shortage of skilled mechanics is being overcome by training the unskilled	United States. Council of National Defense. Committee on Labor. Section on Industrial Training for the War Emergency		h
-19799	The Rural Motor Express	United States. Council of National Defense. Highways Transport Committee		h
-60941	Jack Straw in Mexico: How the Engineers Defended the Great Hydro-Electric Plant	Irving Crump		!a
-64870	St. Clair's Defeat	Public Library of Fort Wayne and Allen County		hz
-74536	William Sedley: or, the evil day deferred	Mary Ann Kilner		
-31261	The defects of the Negro church	Orishatukeh Faduma		hr
-64730	Crawford's Defeat: A Tale of the Frontier in 1812	Public Library of Fort Wayne and Allen County		hu
-77051	The defender	Nicholas Kalashnikoff		!ac
-24573	Projet d'une loi portant défense d'apprendre à lire aux femmes	Sylvain Maréchal	fr	
-62356	Defensa obligada contra acusaciones gratuitas	Bernardino Nozaleda	es	bhr
-34558	Defending the Island: A story of Bar Harbor in 1758	James Otis		ach
-63356	Sir Charles Warren and Spion Kop: A Vindication	Defender		hz
-6294	No Defense, Volume 3.	Gilbert Parker		+
-74336	For the defence of Canada	Canada. Military Service Council		hz
-69152	A journal containing an accurate and interesting account of the hardships, sufferings, battles, defeat, and…	Elias Darnell		bhz
-6292	No Defense, Volume 1.	Gilbert Parker		+h
-59890	Our Union and Its Defenders	J. Howard Pugh		h
-6293	No Defense, Volume 2.	Gilbert Parker		+h
-77848	Defending his flag: or, A boy in blue and a boy in grey	Edward Stratemeyer		z
-62200	Sabbath Defence Tactics: a manual	James Bridges		hr
-5219	The Satyricon — Volume 02: Dinner of Trimalchio	Petronius Arbiter		
-24794	The Arbiter: A Novel	Florence Eveleen Eleanore Olliffe Bell		
-5218	The Satyricon — Volume 01: Introduction	Petronius Arbiter		u
-5223	The Satyricon — Volume 06: Editor's Notes	Petronius Arbiter		
-5220	The Satyricon — Volume 03: Encolpius and His Companions	Petronius Arbiter		
-5221	The Satyricon — Volume 04 : Escape by Sea	Petronius Arbiter		
-52587	Pax mundi: A concise account of the progress of the movement for peace by means of arbitration…	K. P. Arnoldson		hq
-5222	The Satyricon — Volume 05: Crotona Affairs	Petronius Arbiter		fv
-5611	The Satyricon of Petronius Arbiter	Petronius Arbiter		
-53321	Le Satyricon	Petronius Arbiter	fr	
-28962	Tribunaes de Arbitros-Avindores	Teixeira Bastos	pt	hi
-28914	Paz e Arbitragem	S. de Magalhães Lima	pt	hqz
-359	Good Stories for Great Holidays	Frances Jenkins Olcott		!cfvy
-3308	The Bontoc Igorot	Albert Ernest Jenks		h
-51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh
-3481	The Life of George Borrow	Herbert George Jenkins		b
-52590	The Night Club	Herbert George Jenkins		u
-55592	Good stories for great birthdays	Frances Jenkins Olcott		!chy
-56914	The Book of Elves and Fairies for Story-Telling and Reading Aloud and for the Children's Own Reading	Frances Jenkins Olcott		+!cfvy
-55274	The Wind-Jammers	T. Jenkins Hains		a
-33211	An Artilleryman's Diary	Jenkins Lloyd Jones		+bhz
-55723	The Chief Mate's Yarns: Twelve Tales of the Sea	T. Jenkins Hains		+ay
-698	Memoir of Fleeming Jenkin	Robert Louis Stevenson		b
-581	Ginx's Baby: His Birth and Other Misfortunes; a Satire	Edward Jenkins		u
-55780	The Strife of the Sea	T. Jenkins Hains		ay
-55320	The Voyage of the Arrow to the China Seas.	T. Jenkins Hains		a
-55832	Richard Judkins' Wooing: A Tale of Virginia in the Revolution	T. Jenkins Hains		hz
-59681	The Century World's Fair Book for Boys and Girls	Tudor Jenks		ac
-55076	Bahama Bill, Mate of the Wrecking Sloop Sea-Horse	T. Jenkins Hains		a
-33353	Patricia Brent, Spinster	Herbert George Jenkins		lu
-56017	The black barque: a tale of the pirate slave-ship Gentle Hand on her last African cruise	T. Jenkins Hains		a
-31263	Bark Kathleen sunk by a whale: to which is added an account of two like occurrences, the loss of ships Ann…	Thomas H. Jenkins		ah
-33261	Bindle: Some Chapters in the Life of Joseph Bindle	Herbert George Jenkins		+u
-41985	Poems	Elinor Jenkins		o
-48416	Jenkkejä maailmalla II	Mark Twain	fi	tu
-32285	Adventures of Bindle	Herbert George Jenkins		+u
-41422	Barbara Lynn: A Tale of the Dales and Fells.	Emily J. Jenkinson		+
-37324	Mrs. Bindle: Some Incidents from the Domestic Life of the Bindles	Herbert George Jenkins		+u
-12434	Twelve Studies on the Making of a Nation: The Beginnings of Israel's History	Charles Foster Kent and Jeremiah Whipple Jenks		hr
-33277	John Dene of Toronto: A Comedy of Whitehall	Herbert George Jenkins		+u
-13073	Mr. Trunnell, Mate of the Ship "Pirate"	T. Jenkins Hains		+a
-69385	Nick Carter Stories No. 124, January 23, 1915: The girl kidnaper; or, Nick Carter's up-to-date clew.	Nicholas Carter and Burke Jenkins		+e
-48415	Jenkkejä maailmalla I	Mark Twain	fi	tu
-37445	The Lady and Her Horse	T. A. Jenkins		
-73845	Vision by radio, radio photographs, radio photograms	C. Francis Jenkins		
-33558	Thoracic and Coracoid Arteries In Two Families of Birds, Columbidae and Hirundinidae	Marion Anne Jenkinson		s
-76628	Beyond the hills	Maysel Jenkinson		+ac
-68460	Nick Carter Stories No. 121, January 2, 1915: The call of death; or, Nick Carter's clever assistant	Nicholas Carter and Burke Jenkins		+e
-62081	The Timber Pirate	Charles Christopher Jenkins		a
-10778	The Prose Marmion: A Tale of the Scottish Border	Sara D. Jenkins and Walter Scott		ahl
-28084	Malcolm Sage, Detective	Herbert George Jenkins		e
-70573	Bucolic Beatitudes	MacGregor Jenkins		n
-64210	Types of Prose Narratives: A Text-Book for the Story Writer	Harriott Ely Fansler		
-49559	Modern Design in Jewellery and Fans			j
-6064	Memoirs of Lady Fanshawe	Ann Fanshawe		bh
-7085	Fanshawe	Nathaniel Hawthorne		l
-77248	Fan's silken string	Annette Lyster		
-58413	The Billiard Room Mystery	Brian Flynn		!e
-25809	The Mascot of Sweet Briar Gulch	Henry Wallace Phillips		+a
-3265	The Re-Creation of Brian Kent	Harold Bell Wright		
-70263	Daughter of the sky: The story of Amelia Earhart	Paul L. Briand		+!b
-54583	Brian Fitz-Count: A Story of Wallingford Castle and Dorchester Abbey	A. D. Crake		h
-29203	Ruth Fielding at Briarwood Hall; or, Solving the Campus Mystery	Alice B. Emerson		+ce
-68319	Out of the briars: an autobiography and sketch of the Twenty-ninth Regiment, Connecticut volunteers	A. H. Newton		bhr
-58622	The briary-bush: a novel	Floyd Dell		+!
-58149	La séparation des Églises et de l'État	Aristide Briand	fr	h
-34988	The Professor's Mystery	Wells Hastings and Brian Hooker		+el
-75195	The mystery of the Peacock's Eye	Brian Flynn		!e
-34894	Briarwood Girls	Julia Lestarjette Glover		+c
-75209	The case of the Black Twenty-Two	Brian Flynn		!e
-56963	Fun o' the Forge: Stories	Brian O'Higgins		!uy
-57561	Guida pei monti della Brianza e per le terre circonvicine	Ignazio Cantù	it	ht
-60945	Novelle brianzuole	Cesare Cantù	it	fhvy
-53480	The Leardo Map of the World, 1452 or 1453	John Kirtland Wright		!hj
-3309	Manners and Monuments of Prehistoric Peoples	Jean-François-Albert du Pouget Nadaillac		h
-1207	Nada the Lily	H. Rider Haggard		+ah
-28258	À terre & en l'air...	Félix Nadar	fr	bh
-65937	Que nada se sabe	Francisco Sánchez	es	q
-35150	Chignole (la guerre aérienne)	Marcel Nadaud	fr	+ahz
-14403	1001 Questions and Answers on Orthography and Reading	B. A. Hathaway		
-2585	The First 1001 Fibonacci Numbers			m
-57015	The Girl's Own Paper, Vol. XX. No. 1001, March 4, 1899			ch
-38443	The Croxley Master: A Great Tale Of The Prize Ring	Arthur Conan Doyle		+a
-50540	A Turkish Woman's European Impressions	hanoum Zeyneb		bt
-40221	Gedichte	Georg Trakl	de	+o
-47056	Cyprus: Historical and Descriptive	Franz von Löher		ht
-73693	Vain oblations	Katharine Fullerton Gerould		+
-54071	Ludwig Richter. Ein deutscher Maler und Hausfreund.	Johannes Ninck	de	bj
-56969	Nincsen ördög; A Magláy család; A ki holta után áll boszut	Mór Jókai	hu	
-76653	The patriarch of one hundred years: being reminiscences, historical and biographical, of Rev. Henry Boehm	Henry Boehm		bhr
-70013	Acoustics of auditoriums	Floyd Rowe Watson		!j
-71522	How to become a scientist: Giving interesting and instructive experiments in chemistry, mechanics, acoustics…	Aaron A. Warford		cs
-49539	Chambers's Journal of Popular Literature, Science, and Art, No. 712			
-49486	Die große Gauklerin: Ein Roman aus Venedig	Carry Brachvogel	de	
-68573	Petunia blossoms: Ballads and poems	Dorothea Auguste Gunhilde Schrage		o
+65855	The Bloody Theatre, or Martyrs Mirror of the Defenseless Christians	Thieleman J. van Braght		h	12
+12245	The Defendant	G. K. Chesterton			
+22650	The Defence of Guenevere and Other Poems	William Morris		+fov	
+25482	The Armed Forces Officer	United States. Department of Defense		hz	
+26453	La pianta dei sospiri	Defendente Sacchi	it		
+64237	Old Age Deferred	Arnold Lorand			
+33689	Oscar Wilde, Art and Morality: A Defence of "The Picture of Dorian Gray"			jq	
+75293	The war drama of the Eagles: Napoleon's standard-bearers on the battlefield in victory and defeat from…	Edward Fraser		hz	6
+1270	In Defense of Women	H. L. Mencken		q	
+28767	The Defenders	Philip K. Dick		+!x	
+24842	The Defence of Duffer's Drift	E. D. Swinton		dhz	
+62739	King Leopold's Soliloquy: A Defense of His Congo Rule	Mark Twain		dhu	3
+15158	In Time of Emergency	United States. Office of Civil Defense			5
+47422	A Defence of Virginia	Robert Lewis Dabney		h	
+59209	The Defensive Armour and the Weapons and Engines of War of Mediæval Times, and of the "Renaissance."	R. Coltman Clephan		hz	5
+53093	The Defence of Lucknow	T. F. Wilson		hz	
+26923	Emergency Childbirth	United States. Office of Civil Defense and United States. Public Health Service			
+43466	Not Guilty: A Defence of the Bottom Dog	Robert Blatchford		q	
+26946	The Defence of Stonington (Connecticut) Against a British Squadron, August 9th to 12th, 1814	J. Hammond Trumbull		hz	
+3171	In Defence of Harriet Shelley	Mark Twain			
+39893	Defenseless America	Hudson Maxim		hz	4
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+50799	The River Motor Boat Boys on the Rio Grande: In Defense of the Rambler	Harry Gordon		+ac	
+50472	The Lone Star Defenders: a chronicle of the Third Texas Cavalry, Ross' Brigade	S. B. Barron		bhz	
+18932	Mental Defectives and Sexual Offenders	New Zealand. Committee of Inquiry into Mental Defectives and Sexual Offenders		p	
+45884	English Coast Defences	George Clinch		hz	4
+74232	Special talents and defects: Their significance for education	Leta Stetter Hollingworth		p	4
+49930	Unitarianism Defended	John Hamilton Thom and others		r	
+69362	Mendel's principles of heredity: A defence	William Bateson and Gregor Mendel		s	
+24364	The Defeat of Youth, and Other Poems	Aldous Huxley		!o	
+41203	Six Discourses on the Miracles of Our Saviour, and Defences of His Discourses	Thomas Woolston		hqr	
+38288	Our National Defense: The Patriotism of Peace	George Hebard Maxwell		h	
+45801	The House of Defence v. 2	E. F. Benson		+	
+47037	The Boy Scouts at the Battle of Saratoga: The Story of General Burgoyne's Defeat	Herbert Carter		ach	
+47730	Defense of the Faith and the Saints (Volume 1 of 2)	B. H. Roberts		hr	
+58797	David Crockett: scout, small boy, pilgrim, mountaineer, soldier, bear-hunter, and Congressman, defender of the…	Charles Fletcher Allen		bh	
+52819	Defense of the Faith and the Saints (Volume 2 of 2)	B. H. Roberts		r	
+36458	Mentally Defective Children	Alfred Binet and Théodore Simon		p	
+36591	Marital Power Exemplified in Mrs. Packard's Trial, and Self-Defence from the Charge of Insanity	E. P. W. Packard		bh	
+42368	Narrative of the Suffering & Defeat of the North-Western Army, Under General Winchester	William Atherton		hz	
+49296	Retained for the Defence: A Farce, in One Act	John Oxenford		+du	
+19758	Address by Honorable William C. Redfield, Secretary of Commerce at Conference of Regional Chairmen of the…	United States. Council of National Defense. Highways Transport Committee		h	
+28820	Counsel for the Defense	Leroy Scott		+el	
+38103	Trial of C. B. Reynolds For Blasphemy, at Morristown, N. J., May 1887: Defence	Robert Green Ingersoll		hqr	
+15074	His Majesties Declaration Defended	John Dryden		!h	
+3227	Defenders of Democracy	Militia of Mercy. Gift Book Committee		hz	
+6295	No Defense, Complete	Gilbert Parker		+h	
+49925	In Defense of the Flag: A true war story	David W. Stafford		bhz	
+45800	The House of Defence v. 1	E. F. Benson			
+64462	The Defeat of Varus and the German Frontier Policy of Augustus	W. A. Oldfather and H. V. Canter		h	
+20181	A Defective Santa Claus	James Whitcomb Riley		+cou	6
+63648	Defense Mech	Ray Bradbury		+!px	
+19759	Address by Honorable Franklin K. Lane, Secretary of the Interior at Conference of Regional Chairmen of the…	United States. Council of National Defense. Highways Transport Committee		h	
+73730	Callinicus: A defence of chemical warfare	J. B. S. Haldane		!hqsz	
+40905	Defenders of Democracy			hz	5
+8225	A Series of Letters, in Defence of Divine Revelation	Hosea Ballou		qr	
+10094	A Soldier of Virginia: A Tale of Colonel Washington and Braddock's Defeat	Burton Egbert Stevenson		!h	
+71475	Jurgen and the law: A statement, with exhibits, of the Court's opinion, and the brief for the defendants on…				
+69454	A defence of modern spiritualism	Alfred Russel Wallace		qr	
+10784	Sentence Deferred	W. W. Jacobs		+uy	
+19757	'Return Loads' to Increase Transport Resources by Avoiding Waste of Empty Vehicle Running.	United States. Council of National Defense. Highways Transport Committee		h	
+54662	A Defence of the Inquiry into Mesmerism & Phrenology	William Armes		pqs	
+62829	Frank Merriwell's Setback; Or, True Pluck Welcomes Defeat	Burt L. Standish		+aclu	
+66495	Canada; its Defences, Condition, and Resources	William Howard Russell		h	
+12535	Witness for the Defence	A. E. W. Mason		+	
+55104	Colony Treatment of the Insane and Other Defectives	P. L. Murphy		p	
+18878	Return-Loads Bureaus to Save Waste in Transportation	United States. Council of National Defense. Highways Transport Committee		hi	
+55420	For the Defence	Fergus Hume		+	
+75081	Notices on the outlasting war sites	Belgium. Ministère de la défense nationale		hz	4
+33235	A Defence of the Hessians	J. G. Rosengarten		hz	
+57596	An essay in defence of the female sex	Judith Drake and Mary Astell			
+68832	In self-defense	W. C. Tuttle		+!aluy	
+71125	How the shortage of skilled mechanics is being overcome by training the unskilled	United States. Council of National Defense. Committee on Labor. Section on Industrial Training for the War Emergency		h	9
+19799	The Rural Motor Express	United States. Council of National Defense. Highways Transport Committee		h	
+60941	Jack Straw in Mexico: How the Engineers Defended the Great Hydro-Electric Plant	Irving Crump		!a	
+64870	St. Clair's Defeat	Public Library of Fort Wayne and Allen County		hz	
+74536	William Sedley: or, the evil day deferred	Mary Ann Kilner			
+31261	The defects of the Negro church	Orishatukeh Faduma		hr	
+64730	Crawford's Defeat: A Tale of the Frontier in 1812	Public Library of Fort Wayne and Allen County		hu	
+77051	The defender	Nicholas Kalashnikoff		!ac	
+24573	Projet d'une loi portant défense d'apprendre à lire aux femmes	Sylvain Maréchal	fr		
+62356	Defensa obligada contra acusaciones gratuitas	Bernardino Nozaleda	es	bhr	
+34558	Defending the Island: A story of Bar Harbor in 1758	James Otis		ach	
+63356	Sir Charles Warren and Spion Kop: A Vindication	Defender		hz	
+6294	No Defense, Volume 3.	Gilbert Parker		+	
+74336	For the defence of Canada	Canada. Military Service Council		hz	
+69152	A journal containing an accurate and interesting account of the hardships, sufferings, battles, defeat, and…	Elias Darnell		bhz	
+6292	No Defense, Volume 1.	Gilbert Parker		+h	
+59890	Our Union and Its Defenders	J. Howard Pugh		h	
+6293	No Defense, Volume 2.	Gilbert Parker		+h	
+77848	Defending his flag: or, A boy in blue and a boy in grey	Edward Stratemeyer		z	2
+62200	Sabbath Defence Tactics: a manual	James Bridges		hr	
+5219	The Satyricon — Volume 02: Dinner of Trimalchio	Petronius Arbiter			
+24794	The Arbiter: A Novel	Florence Eveleen Eleanore Olliffe Bell			
+5218	The Satyricon — Volume 01: Introduction	Petronius Arbiter		u	
+5223	The Satyricon — Volume 06: Editor's Notes	Petronius Arbiter			
+5220	The Satyricon — Volume 03: Encolpius and His Companions	Petronius Arbiter			
+5221	The Satyricon — Volume 04 : Escape by Sea	Petronius Arbiter			
+52587	Pax mundi: A concise account of the progress of the movement for peace by means of arbitration…	K. P. Arnoldson		hq	
+5222	The Satyricon — Volume 05: Crotona Affairs	Petronius Arbiter		fv	
+5611	The Satyricon of Petronius Arbiter	Petronius Arbiter			
+53321	Le Satyricon	Petronius Arbiter	fr		
+28962	Tribunaes de Arbitros-Avindores	Teixeira Bastos	pt	hi	
+28914	Paz e Arbitragem	S. de Magalhães Lima	pt	hqz	
+359	Good Stories for Great Holidays	Frances Jenkins Olcott		!cfvy	
+3308	The Bontoc Igorot	Albert Ernest Jenks		h	10
+51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh	
+3481	The Life of George Borrow	Herbert George Jenkins		b	4
+52590	The Night Club	Herbert George Jenkins		u	
+55592	Good stories for great birthdays	Frances Jenkins Olcott		!chy	2
+56914	The Book of Elves and Fairies for Story-Telling and Reading Aloud and for the Children's Own Reading	Frances Jenkins Olcott		+!cfvy	
+55274	The Wind-Jammers	T. Jenkins Hains		a	
+33211	An Artilleryman's Diary	Jenkins Lloyd Jones		+bhz	
+55723	The Chief Mate's Yarns: Twelve Tales of the Sea	T. Jenkins Hains		+ay	
+698	Memoir of Fleeming Jenkin	Robert Louis Stevenson		b	
+581	Ginx's Baby: His Birth and Other Misfortunes; a Satire	Edward Jenkins		u	
+55780	The Strife of the Sea	T. Jenkins Hains		ay	2
+55320	The Voyage of the Arrow to the China Seas.	T. Jenkins Hains		a	
+55832	Richard Judkins' Wooing: A Tale of Virginia in the Revolution	T. Jenkins Hains		hz	
+59681	The Century World's Fair Book for Boys and Girls	Tudor Jenks		ac	25
+55076	Bahama Bill, Mate of the Wrecking Sloop Sea-Horse	T. Jenkins Hains		a	
+33353	Patricia Brent, Spinster	Herbert George Jenkins		lu	
+56017	The black barque: a tale of the pirate slave-ship Gentle Hand on her last African cruise	T. Jenkins Hains		a	
+31263	Bark Kathleen sunk by a whale: to which is added an account of two like occurrences, the loss of ships Ann…	Thomas H. Jenkins		ah	
+33261	Bindle: Some Chapters in the Life of Joseph Bindle	Herbert George Jenkins		+u	
+41985	Poems	Elinor Jenkins		o	
+48416	Jenkkejä maailmalla II	Mark Twain	fi	tu	
+32285	Adventures of Bindle	Herbert George Jenkins		+u	
+41422	Barbara Lynn: A Tale of the Dales and Fells.	Emily J. Jenkinson		+	
+37324	Mrs. Bindle: Some Incidents from the Domestic Life of the Bindles	Herbert George Jenkins		+u	
+12434	Twelve Studies on the Making of a Nation: The Beginnings of Israel's History	Charles Foster Kent and Jeremiah Whipple Jenks		hr	
+33277	John Dene of Toronto: A Comedy of Whitehall	Herbert George Jenkins		+u	
+13073	Mr. Trunnell, Mate of the Ship "Pirate"	T. Jenkins Hains		+a	
+69385	Nick Carter Stories No. 124, January 23, 1915: The girl kidnaper; or, Nick Carter's up-to-date clew.	Nicholas Carter and Burke Jenkins		+e	
+48415	Jenkkejä maailmalla I	Mark Twain	fi	tu	
+37445	The Lady and Her Horse	T. A. Jenkins			
+73845	Vision by radio, radio photographs, radio photograms	C. Francis Jenkins			10
+33558	Thoracic and Coracoid Arteries In Two Families of Birds, Columbidae and Hirundinidae	Marion Anne Jenkinson		s	
+76628	Beyond the hills	Maysel Jenkinson		+ac	
+68460	Nick Carter Stories No. 121, January 2, 1915: The call of death; or, Nick Carter's clever assistant	Nicholas Carter and Burke Jenkins		+e	
+62081	The Timber Pirate	Charles Christopher Jenkins		a	
+10778	The Prose Marmion: A Tale of the Scottish Border	Sara D. Jenkins and Walter Scott		ahl	
+28084	Malcolm Sage, Detective	Herbert George Jenkins		e	
+70573	Bucolic Beatitudes	MacGregor Jenkins		n	
+64210	Types of Prose Narratives: A Text-Book for the Story Writer	Harriott Ely Fansler			
+49559	Modern Design in Jewellery and Fans			j	15
+6064	Memoirs of Lady Fanshawe	Ann Fanshawe		bh	
+7085	Fanshawe	Nathaniel Hawthorne		l	
+77248	Fan's silken string	Annette Lyster			
+58413	The Billiard Room Mystery	Brian Flynn		!e	
+25809	The Mascot of Sweet Briar Gulch	Henry Wallace Phillips		+a	
+3265	The Re-Creation of Brian Kent	Harold Bell Wright			
+70263	Daughter of the sky: The story of Amelia Earhart	Paul L. Briand		+!b	6
+54583	Brian Fitz-Count: A Story of Wallingford Castle and Dorchester Abbey	A. D. Crake		h	
+29203	Ruth Fielding at Briarwood Hall; or, Solving the Campus Mystery	Alice B. Emerson		+ce	
+68319	Out of the briars: an autobiography and sketch of the Twenty-ninth Regiment, Connecticut volunteers	A. H. Newton		bhr	3
+58622	The briary-bush: a novel	Floyd Dell		+!	
+58149	La séparation des Églises et de l'État	Aristide Briand	fr	h	
+34988	The Professor's Mystery	Wells Hastings and Brian Hooker		+el	
+75195	The mystery of the Peacock's Eye	Brian Flynn		!e	
+34894	Briarwood Girls	Julia Lestarjette Glover		+c	
+75209	The case of the Black Twenty-Two	Brian Flynn		!e	
+56963	Fun o' the Forge: Stories	Brian O'Higgins		!uy	
+57561	Guida pei monti della Brianza e per le terre circonvicine	Ignazio Cantù	it	ht	
+60945	Novelle brianzuole	Cesare Cantù	it	fhvy	
+53480	The Leardo Map of the World, 1452 or 1453	John Kirtland Wright		!hj	2
+3309	Manners and Monuments of Prehistoric Peoples	Jean-François-Albert du Pouget Nadaillac		h	3
+1207	Nada the Lily	H. Rider Haggard		+ah	
+28258	À terre & en l'air...	Félix Nadar	fr	bh	
+65937	Que nada se sabe	Francisco Sánchez	es	q	
+35150	Chignole (la guerre aérienne)	Marcel Nadaud	fr	+ahz	
+14403	1001 Questions and Answers on Orthography and Reading	B. A. Hathaway			
+2585	The First 1001 Fibonacci Numbers			m	
+57015	The Girl's Own Paper, Vol. XX. No. 1001, March 4, 1899			ch	
+38443	The Croxley Master: A Great Tale Of The Prize Ring	Arthur Conan Doyle		+a	
+50540	A Turkish Woman's European Impressions	hanoum Zeyneb		bt	
+40221	Gedichte	Georg Trakl	de	+o	
+47056	Cyprus: Historical and Descriptive	Franz von Löher		ht	
+73693	Vain oblations	Katharine Fullerton Gerould		+	
+54071	Ludwig Richter. Ein deutscher Maler und Hausfreund.	Johannes Ninck	de	bj	
+56969	Nincsen ördög; A Magláy család; A ki holta után áll boszut	Mór Jókai	hu		
+76653	The patriarch of one hundred years: being reminiscences, historical and biographical, of Rev. Henry Boehm	Henry Boehm		bhr	
+70013	Acoustics of auditoriums	Floyd Rowe Watson		!j	6
+71522	How to become a scientist: Giving interesting and instructive experiments in chemistry, mechanics, acoustics…	Aaron A. Warford		cs	
+49539	Chambers's Journal of Popular Literature, Science, and Art, No. 712				
+49486	Die große Gauklerin: Ein Roman aus Venedig	Carry Brachvogel	de		
+68573	Petunia blossoms: Ballads and poems	Dorothea Auguste Gunhilde Schrage		o	

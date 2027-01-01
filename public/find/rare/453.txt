@@ -1,213 +1,213 @@
-44585	The Boy Mechanic, Book 2: 1000 Things for Boys to Do			c
-49445	Mechanics: The Science of Machinery	A. Russell Bond		h
-58391	The engineer's sketch-book of mechanical movements, devices, appliances, contrivances and details employed in…	Thomas Walter Barber		
-12299	The Mechanical Properties of Wood	Samuel J. Record		s
-2900	The Age of Invention: A Chronicle of Mechanical Conquest	Holland Thompson		h
-46094	The Romance of Modern Mechanism	Archibald Williams		
-50846	Mechanics of the Household	E. S. Keene		s
-47981	Langley Memoir on Mechanical Flight, Parts I and II	S. P. Langley and Charles M. Manly		hs
-46836	Mechanical Devices in the Home	Edith Allen		
-61732	Experimental Mechanics	Robert S. Ball		
-45083	The Library of Work and Play: Mechanics, Indoors and Out	Fred T. Hodgson		c
-39791	Farm Mechanics: Machinery and Its Use to Save Hand Labor on the Farm.	Herbert A. Shearer		s
-37595	Ecological Studies of the Timber Wolf in Northeastern Minnesota	L. David Mech and others		ns
-67166	Self-Help Mechanical Drawing: An Educational Treatise	N. Hawkins		
-36372	Type: A Primer of Information About the Mechanical Features of Printing Types	A. A. Stewart		
-33514	A Mechanico-Physiological Theory of Organic Evolution	Carl Nägeli		s
-44019	A Course of Mechanical, Magnetical, Optical, Hydrostatical and Pneumatical Experiments	William Whiston and Francis Hauksbee		s
-44950	Plane and Plank; or, The Mishaps of a Mechanic	Oliver Optic		+c
-33862	The Mechanism of Life	Stéphane Leduc		s
-30889	The mechanism of the human voice	Emil Behnke		j
-19219	La méchante femme mise à la raison	William Shakespeare	fr	dlu
-18791	Outlines of a mechanical theory of storms: containing the true law of lunar influence, with practical…	Thomas Bassnett		s
-53202	A Mechanical Account of Poisons in Several Essays	Richard Mead		s
-72217	Moxon's mechanick exercises, volume 1 (of 2): The doctrine of handy-works applied to the art of printing	Joseph Moxon		h
-75010	Second sight secrets and mechanical magic	Herman Pinetti		
-75418	Ouroboros; or, the mechanical extension of mankind	Garet Garrett		iq
-66078	A Treatise on Mechanics	Henry Kater and Dionysius Lardner		s
-29444	The Machinery of the Universe: Mechanical Conceptions of Physical Phenomena	A. E. Dolbear		s
-64055	A Theory of the Mechanism of Survival: The Fourth Dimension and Its Applications	W. Whately Smith		q
-43384	A Complete List of the Books Included in the S. & C. Series of Elementary Manuals for Mechanics and Students…	E. & F. N. Spon		
-50678	Snug Harbor; or, The Champlain Mechanics	Oliver Optic		+ac
-15680	De Usu Ratiocinii Mechanici in Medicina	Herman Boerhaave	la	hs
-55892	Die Anfänge der Naturbeherrschung. 1. Frühformen der Mechanik	Karl Weule	de	h
-71304	A mechanical and critical enquiry into the nature of hermaphrodites	James Parsons		hs
-70409	Vacuum cleaning systems: A treatise on the principles and practice of mechanical cleaning	M. S. Cooley		
-63648	Defense Mech	Ray Bradbury		+!px
-60765	The Young Mechanic	James Lukin		
-57894	How to Do Mechanical Tricks	A. Anderson		s
-68118	Correlated courses in woodwork and mechanical drawing	Ira Samuel Griffith		
-73958	Thoughts on the mechanism of societies	Charles Casaux		hiq
-35811	Matelda and the cloister of Hellfde: extracts from the Book of Matilda of Magdeburg	Mechthild		hr
-69975	Linotype mechanism	Alvin Garfield Swank and Raymond Means		
-71522	How to become a scientist: Giving interesting and instructive experiments in chemistry, mechanics, acoustics…	Aaron A. Warford		cs
-7122	The Emigrant Mechanic and Other Tales in Verse	Thomas Cowherd		+o
-46908	Gott betet	Mechtild Lichnowsky	de	+!oq
-71125	How the shortage of skilled mechanics is being overcome by training the unskilled	United States. Council of National Defense. Committee on Labor. Section on Industrial Training for the War Emergency		h
-70308	On the mechanism of the physiological action of the cathartics	John Bruce MacCallum		b
-67386	A Preliminary Dissertation on the Mechanisms of the Heavens	Mary Somerville		s
-15690	Het Nut der Mechanistische Methode in de Geneeskunde	Herman Boerhaave	nl	s
-55355	Leo Mechelinin elämä	Th. Rein	fi	b
-78991	Moxon's Mechanick exercises, volume 2 (of 2): The doctrine of handy-works applied to the art of printing	Joseph Moxon		
-59157	Escape Mechanism	Charles E. Fritch		!xy
-25583	Northern Nut Growers Association Incorporated 39th Annual Report			s
-20903	Northern Nut Growers Association Report of the Proceedings at the Twenty-Fifth Annual Meeting			ns
-25935	Northern Nut Growers Association Report of the Proceedings at the 43rd Annual Meeting			ns
-22721	Northern Nut Growers Association Report of the Proceedings at the Thirty-Eighth Annual Meeting			s
-22587	Northern Nut Growers Association Thirty-Fourth Annual Report 1943			s
-21516	Northern Nut Growers Association Report of the Proceedings at the Forty-Second Annual Meeting			n
-25831	Northern Nut Growers Association Report of the Proceedings at the Thirty-Seventh Annual Report			s
-47428	Johnny Nut and the Golden Goose	Charles Deulin		acfuv
-25566	Northern Nut Growers Association Report of the Proceedings at the Fifteenth Annual Meeting			ns
-37968	The Nut Culturist	Andrew S. Fuller		s
-25597	Northern Nut Growers Association, Report of the Proceedings at the Seventh Annual Meeting			s
-22312	Northern Nut Growers Association Report of the Proceedings at the Second Annual Meeting			n
-25703	Northern Nut Growers Association Report of the Proceedings at the 44th Annual Meeting			s
-18288	Northern Nut Growers Association, report of the proceedings at the sixth annual meeting			s
-23656	Northern Nut Growers Association, Report of the Proceedings at the Third Annual Meeting			s
-19373	Northern Nut Growers Association, Report Of The Proceedings At The Tenth Annual Meeting.			ns
-19050	Northern Nut Growers Association, report of the proceedings at the eighth annual meeting			s
-20221	Northern Nut Growers Association Report of the Proceedings at the Twenty-Fourth Annual Meeting			s
-20032	Northern Nut Growers Report of the Proceedings at the Twenty-First Annual Meeting			s
-24629	Northern Nut Growers Association Report of the Proceedings at the Eleventh Annual Meeting			s
-24552	Northern Nut Growers Association, Report of the Proceedings at the Fourth Annual Meeting			ns
-25775	Northern Nut Growers Association Report of the Proceedings at the 13th Annual Meeting			n
-25675	Northern Nut Growers Association Report of the Proceedings at the Fourteenth Annual Meeting			s
-19728	Northern Nut Growers Association Report of the Proceedings at the Twelfth Annual Meeting			n
-24559	Northern Nut Growers Association Report of the Proceedings at the Fifth Annual Meeting			s
-26013	Northern Nut Growers Association Report of the Proceedings at the 41st Annual Meeting			n
-74533	The triumph of the nut, and other parodies	Christopher Ward		+
-23588	A Filbert Is a Nut	Rick Raphael		!uxy
-54774	Fortunes and dreams: A practical manual of fortune telling, divination and the interpretation of dreams, signs…	Astra Cielo		!r
-77597	Signs, omens and superstitions	Astra Cielo		!
-47062	La fille du ciel: Drame Chinois	Judith Gautier and Pierre Loti	fr	+dh
-28374	Tra cielo e terra: Romanzo	Anton Giulio Barrili	it	
-66980	L'Arc-en-Ciel	Henri Deberly	fr	o
-5311	Parnassus on Wheels	Christopher Morley		+!au
-16201	Parnaso Filipino	Eduardo Martín de la Cámara	es	o
-34601	Gammer Gurton's Garland; Or, The Nursery Parnassus			+co
-11254	Poetical Works of Johnson, Parnell, Gray, and Smollett	Samuel Johnson and others		bo
-16110	Viage al Parnaso	Miguel de Cervantes Saavedra	es	o
-1060	Grass of Parnassus	Andrew Lang		o
-70205	Designs for Crazy Daisy Winder: Crochet Time Cut in Half	Esther Parnell Hewlett		+!
-13963	Ireland Since Parnell	D. D. Sheehan		h
-41682	The Youth of Parnassus, and Other Stories	Logan Pearsall Smith		y
-60895	Charles Stewart Parnell: His Love Story and Political Life	Kitty O'Shea		bh
-70764	Parnaso portuguez moderno: precedido de um estudo da poesia moderna portugueza		pt	o
-36574	Baby Jane's Mission	Reginald Parnell		ac
-6122	Tobogganing on Parnassus	Franklin P. Adams		!ou
-11884	Aenmerkinge op de Missive van Parnas		nl	hq
-33276	Viagem ao Parnaso	Frei Ugedio	pt	ou
-76431	Omalla konnulla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi	du
-31460	Oma tupa, oma lupa	J. Pärn	fi	
-78691	Oikealla uralla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi	
-18757	Prince Henry the Navigator, the Hero of Portugal and of Modern Discovery, 1394-1460 A.D.	C. Raymond Beazley		bh
-12632	Yesterdays with Authors	James Thomas Fields		bh
-76978	The North-Americans of yesterday: a comparative study of North-American Indian life, customs, and products, on…	Frederick Samuel Dellenbaugh		h
-14884	Famous Violinists of To-day and Yesterday	Henry Charles Lahee		hj
-19130	Stonehenge, today & yesterday	Frank Stevens		h
-53348	Some Irish Yesterdays	E. Oe. Somerville and Martin Ross		u
-52533	"England and Yesterday": A Book of Short Poems	Louise Imogen Guiney		o
-33168	Famous Singers of To-day and Yesterday	Henry Charles Lahee		bhj
-3827	The Days Before Yesterday	Frederic Hamilton		bh
-41009	A Rose of Yesterday	F. Marion Crawford		
-11124	Northumberland Yesterday and To-day	Jean F. Terry		h
-60901	The Vanished Pomps of Yesterday	Frederic Hamilton		bh
-55238	Italian Yesterdays, vol. 1	Hugh Fraser		bht
-4006	Yesterdays	Ella Wheeler Wilcox		+o
-55239	Italian Yesterdays, vol. 2	Hugh Fraser		hr
-50905	Yesterday House	Fritz Leiber		+!x
-40314	Yester und Li: Die Geschichte einer Sehnsucht	Bernhard Kellermann	de	+
-6105	Their Yesterdays	Harold Bell Wright		lq
-55240	More Italian Yesterdays	Hugh Fraser		h
-53357	The Day Before Yesterday	Richard Middleton		coy
-1878	A Millionaire of Yesterday	E. Phillips Oppenheim		+a
-60842	Yesterdays in the Philippines	Joseph Earle Stevens		ht
-64827	Yesterday's Revenge	H. L. Nichols		x
-28670	Arizona's yesterday: Being the narrative of John H. Cady, pioneer	John H. Cady and Basil Woon		!abh
-63526	A Woman of Yesterday	Caroline Atwater Mason		r
-31027	Walt Whitman, Yesterday & Today	Henry Eduard Legler		bo
-27051	The Trail to Yesterday	Charles Alden Seltzer		+al
-65218	Hero From Yesterday	Randall Garrett and Robert Silverberg		+!x
-25136	The Pomp of Yesterday	Joseph Hocking		+h
-33759	The Key to Yesterday	Charles Neville Buck		!l
-33296	Five Young Men: Messages of Yesterday for the Young Men of To-day	Charles Reynolds Brown		r
-78765	Day before yesterday	W. C. Tuttle		!
-27197	Modern Spiritualism	Uriah Smith		hqr
-12364	The United States in the Light of Prophecy	Uriah Smith		hr
-54373	The state of the dead and the destiny of the wicked	Uriah Smith		r
-55873	Eri uria	Maria	fi	
-60576	Americans by Choice	John Palmer Gavit		h
-48698	La Gaviota: A Spanish novel	Fernán Caballero		h
-68630	The lively adventures of Gavin Hamilton	Molly Elliot Seawell		ah
-28967	Diario de la expedicion reduccional del ano 1780, mandada practicar por orden del Virey de Buenos Aires	Francisco Gavino de Arias	es	h
-77698	Molly Gavin's own cookbook	Molly Gavin		
-50412	The Americans in the Great War; v. 2. The Battle of Saint Mihiel			hz
-37641	In Illud: Omnia mihi tradita sunt a Patre	Athanasius	la	r
-55669	The Brighton Boys at St. Mihiel	James R. Driscoll		ah
-75278	Mistä tulen, mihin menen?: Johdantoa salaisiin tieteihin	Carl Du Prel	fi	pqr
-38447	Adventures in Swaziland: The Story of a South African Boer	Owen Rowe O'Neil		ah
-62209	Some Observations Upon the Civilization of the Western Barbarians, Particularly of the English	John B. Swazey		hq
-39761	The Knack of Managing	Lewis K. Urquhart and Herbert Watson		i
-55740	Dürer	H. Knackfuss	de	bj
-53504	A. von Menzel	H. Knackfuss	de	bj
-17422	Fine Knacks for Ladies	John Dowland		+jo
-59697	Tizian	H. Knackfuss	de	bhj
-35030	Rembrandt	H. Knackfuss	de	bhj
-60502	Rubens	H. Knackfuss	de	bj
-60824	Raffael	H. Knackfuss	de	bj
-58543	Velazquez	H. Knackfuss	de	bhj
-62389	Holbein der jüngere	H. Knackfuss	de	bj
-59097	A. van Dyck	H. Knackfuss	de	bj
-57131	Michelangelo	H. Knackfuss	de	bhj
-58365	Franz Hals	H. Knackfuss	de	bhj
-58257	Murillo	H. Knackfuss	de	bj
-48615	The Shogun's Daughter	Robert Ames Bennet		+ah
-17745	The Courage of Marge O'Doone	James Oliver Curwood		+a
-2784	Colonel Starbottle's Client	Bret Harte		
-51955	The Man of Last Resort; Or, The Clients of Randolph Mason	Melville Davisson Post		e
-34171	Toppleton's Client; Or, A Spirit in Exile	John Kendrick Bangs		ux
-32221	The Case and Exceptions: Stories of Counsel and Clients	Frederick Trevor Hill		ey
-41186	Sant of the Secret Service: Some Revelations of Spies and Spying	William Le Queux		e
-16749	Holinshed's Chronicles, vol. 2 of 6, slice 03 of 12: England, 1100-1127, Henry I	Raphael Holinshed		h
-67950	Marcus; or, The Boy-Tamer	Walter Aimwell		c
-23927	A Tame Surrender, A Story of The Chicago Strike	Charles King		hl
-22561	Tame Animals			+cn
-62505	Tamba, the Tame Tiger: His Many Adventures	Richard Barnum		+ac
-64586	The Jay Bird Who Went Tame	John Breck		+c
-62731	The Lands of the Tamed Turk; or, the Balkan States of to-day	Blair Jaekel		ht
-72287	The history of a tame robin			
-78238	Leaves from the notebook of a tamed cynic	Reinhold Niebuhr		!
-41147	Henri IV en Gascogne (1553-1589)	Charles de Batz-Trenquelléon	fr	h
-38924	Kevät-ajoilta: Kuvaelmia lasten maailmasta	Mathilda Roos	fi	c
-47286	Kevättä ja kesää: Valikoima kirjailijan suorasanaisesta tuotannosta	Joel Lehtonen	fi	!
-9082	Muistatko—? Kukkia Keväiseltä Niityltä	Juhani Aho	fi	
-14649	Sata ja yksi laulua; Hiihtäjän virsiä; Pyhä kevät	Eino Leino	fi	o
-51485	Päiväkirja matkaltani Venäjällä, ja käynti Leo Tolstoin luona keväällä 1899	Arvid Järnefelt	fi	bt
-38151	Kevätkukka: Perhetarina	Mathilda Roos	fi	
-13920	Kevät ja takatalvi	Juhani Aho	fi	
-74520	Kevät: Runoja	Huugo Jalkanen	fi	!
-76445	Arkadia: Elämäni kuvia maailmaa kuvastelevilta palkeilta kansallisen kevättunnelman ajoilta	Kaarle Halme	fi	bh
-57053	Kuloa ja kevättä: Novelleja	Aino Kallas	fi	y
-71720	Kevätsade: Valikoima ruotsalaista lyriikkaa		fi	!o
-75964	Keväthartaus	Einari Vuorela	fi	!o
-70798	Kansan keskeltä: Kuvaus keväältä 1899	Maila Talvio	fi	h
-58203	Elämän keväässä: Tyttökirja Barbro Bertingistä ja hänen tovereistaan	Elisabeth Kuylenstierna-Wenster	fi	c
-64261	Kevät	Sigrid Undset	fi	
-70772	Suomesta pois: Kuvaus keväältä 1899	Maila Talvio	fi	d
-68736	Uusi kevät ja muita runoja	Lauri Henrik Pohjanpää	fi	!o
-61206	Kaukainen kevät: Runoja	L. Onerva	fi	!o
-78635	Keväisiä lupauksia; Alikapteeni Kablukovin elämästä	Leonid Andreyev	fi	
-59612	Hehkuvan kevään maa	Hilja Haahti	fi	!
-60478	Toisen oma: Kevät-unelma	Väinö Kataja	fi	
-61714	Kevään ajoilta: Jutelmia	Samuli Suomalainen	fi	
-50183	Chambers's Journal of Popular Literature, Science, and Art, No. 720, October 13, 1877			
-4830	The Rise of the Dutch Republic — Volume 28: 1578, part II	John Lothrop Motley		hz
-4831	The Rise of the Dutch Republic — Volume 29: 1578, part III	John Lothrop Motley		hz
-34577	Έργα Ποιήματα - Πεζά Τόμος Δεύτερος	Kostas Krystalles	el	o
-31852	Ποιήματα και Πεζά τινα	Ioannes Velaras	el	o
-34169	Έργα Ποιήματα - Πεζά Τόμος Πρώτος	Kostas Krystalles	el	o
-31853	Ποιήματα, Τόμος Δεύτερος, Ανέκδοτα	Georgios Souris	el	o
-32741	Ποιήματα - Τόμος Πέμπτος - Φασουλής Φιλόσοφος	Georgios Souris	el	+oqu
-20545	Pukkisen pidot	Robert Kiljander	fi	du
-34054	Sipolan Aapon kosioretki	Jussi	fi	u
+44585	The Boy Mechanic, Book 2: 1000 Things for Boys to Do			c	17
+49445	Mechanics: The Science of Machinery	A. Russell Bond		h	3
+58391	The engineer's sketch-book of mechanical movements, devices, appliances, contrivances and details employed in…	Thomas Walter Barber			32
+12299	The Mechanical Properties of Wood	Samuel J. Record		s	3
+2900	The Age of Invention: A Chronicle of Mechanical Conquest	Holland Thompson		h	
+46094	The Romance of Modern Mechanism	Archibald Williams			7
+50846	Mechanics of the Household	E. S. Keene		s	7
+47981	Langley Memoir on Mechanical Flight, Parts I and II	S. P. Langley and Charles M. Manly		hs	17
+46836	Mechanical Devices in the Home	Edith Allen			3
+61732	Experimental Mechanics	Robert S. Ball			6
+45083	The Library of Work and Play: Mechanics, Indoors and Out	Fred T. Hodgson		c	3
+39791	Farm Mechanics: Machinery and Its Use to Save Hand Labor on the Farm.	Herbert A. Shearer		s	2
+37595	Ecological Studies of the Timber Wolf in Northeastern Minnesota	L. David Mech and others		ns	5
+67166	Self-Help Mechanical Drawing: An Educational Treatise	N. Hawkins			17
+36372	Type: A Primer of Information About the Mechanical Features of Printing Types	A. A. Stewart			
+33514	A Mechanico-Physiological Theory of Organic Evolution	Carl Nägeli		s	
+44019	A Course of Mechanical, Magnetical, Optical, Hydrostatical and Pneumatical Experiments	William Whiston and Francis Hauksbee		s	2
+44950	Plane and Plank; or, The Mishaps of a Mechanic	Oliver Optic		+c	
+33862	The Mechanism of Life	Stéphane Leduc		s	6
+30889	The mechanism of the human voice	Emil Behnke		j	2
+19219	La méchante femme mise à la raison	William Shakespeare	fr	dlu	
+18791	Outlines of a mechanical theory of storms: containing the true law of lunar influence, with practical…	Thomas Bassnett		s	
+53202	A Mechanical Account of Poisons in Several Essays	Richard Mead		s	
+72217	Moxon's mechanick exercises, volume 1 (of 2): The doctrine of handy-works applied to the art of printing	Joseph Moxon		h	
+75010	Second sight secrets and mechanical magic	Herman Pinetti			
+75418	Ouroboros; or, the mechanical extension of mankind	Garet Garrett		iq	
+66078	A Treatise on Mechanics	Henry Kater and Dionysius Lardner		s	5
+29444	The Machinery of the Universe: Mechanical Conceptions of Physical Phenomena	A. E. Dolbear		s	
+64055	A Theory of the Mechanism of Survival: The Fourth Dimension and Its Applications	W. Whately Smith		q	
+43384	A Complete List of the Books Included in the S. & C. Series of Elementary Manuals for Mechanics and Students…	E. & F. N. Spon			
+50678	Snug Harbor; or, The Champlain Mechanics	Oliver Optic		+ac	
+15680	De Usu Ratiocinii Mechanici in Medicina	Herman Boerhaave	la	hs	
+55892	Die Anfänge der Naturbeherrschung. 1. Frühformen der Mechanik	Karl Weule	de	h	
+71304	A mechanical and critical enquiry into the nature of hermaphrodites	James Parsons		hs	
+70409	Vacuum cleaning systems: A treatise on the principles and practice of mechanical cleaning	M. S. Cooley			11
+63648	Defense Mech	Ray Bradbury		+!px	
+60765	The Young Mechanic	James Lukin			2
+57894	How to Do Mechanical Tricks	A. Anderson		s	
+68118	Correlated courses in woodwork and mechanical drawing	Ira Samuel Griffith			15
+73958	Thoughts on the mechanism of societies	Charles Casaux		hiq	
+35811	Matelda and the cloister of Hellfde: extracts from the Book of Matilda of Magdeburg	Mechthild		hr	
+69975	Linotype mechanism	Alvin Garfield Swank and Raymond Means			
+71522	How to become a scientist: Giving interesting and instructive experiments in chemistry, mechanics, acoustics…	Aaron A. Warford		cs	
+7122	The Emigrant Mechanic and Other Tales in Verse	Thomas Cowherd		+o	
+46908	Gott betet	Mechtild Lichnowsky	de	+!oq	
+71125	How the shortage of skilled mechanics is being overcome by training the unskilled	United States. Council of National Defense. Committee on Labor. Section on Industrial Training for the War Emergency		h	9
+70308	On the mechanism of the physiological action of the cathartics	John Bruce MacCallum		b	
+67386	A Preliminary Dissertation on the Mechanisms of the Heavens	Mary Somerville		s	
+15690	Het Nut der Mechanistische Methode in de Geneeskunde	Herman Boerhaave	nl	s	
+55355	Leo Mechelinin elämä	Th. Rein	fi	b	
+78991	Moxon's Mechanick exercises, volume 2 (of 2): The doctrine of handy-works applied to the art of printing	Joseph Moxon			3
+59157	Escape Mechanism	Charles E. Fritch		!xy	
+25583	Northern Nut Growers Association Incorporated 39th Annual Report			s	
+20903	Northern Nut Growers Association Report of the Proceedings at the Twenty-Fifth Annual Meeting			ns	
+25935	Northern Nut Growers Association Report of the Proceedings at the 43rd Annual Meeting			ns	
+22721	Northern Nut Growers Association Report of the Proceedings at the Thirty-Eighth Annual Meeting			s	
+22587	Northern Nut Growers Association Thirty-Fourth Annual Report 1943			s	
+21516	Northern Nut Growers Association Report of the Proceedings at the Forty-Second Annual Meeting			n	
+25831	Northern Nut Growers Association Report of the Proceedings at the Thirty-Seventh Annual Report			s	
+47428	Johnny Nut and the Golden Goose	Charles Deulin		acfuv	29
+25566	Northern Nut Growers Association Report of the Proceedings at the Fifteenth Annual Meeting			ns	
+37968	The Nut Culturist	Andrew S. Fuller		s	4
+25597	Northern Nut Growers Association, Report of the Proceedings at the Seventh Annual Meeting			s	
+22312	Northern Nut Growers Association Report of the Proceedings at the Second Annual Meeting			n	
+25703	Northern Nut Growers Association Report of the Proceedings at the 44th Annual Meeting			s	
+18288	Northern Nut Growers Association, report of the proceedings at the sixth annual meeting			s	
+23656	Northern Nut Growers Association, Report of the Proceedings at the Third Annual Meeting			s	
+19373	Northern Nut Growers Association, Report Of The Proceedings At The Tenth Annual Meeting.			ns	
+19050	Northern Nut Growers Association, report of the proceedings at the eighth annual meeting			s	
+20221	Northern Nut Growers Association Report of the Proceedings at the Twenty-Fourth Annual Meeting			s	
+20032	Northern Nut Growers Report of the Proceedings at the Twenty-First Annual Meeting			s	
+24629	Northern Nut Growers Association Report of the Proceedings at the Eleventh Annual Meeting			s	
+24552	Northern Nut Growers Association, Report of the Proceedings at the Fourth Annual Meeting			ns	
+25775	Northern Nut Growers Association Report of the Proceedings at the 13th Annual Meeting			n	
+25675	Northern Nut Growers Association Report of the Proceedings at the Fourteenth Annual Meeting			s	
+19728	Northern Nut Growers Association Report of the Proceedings at the Twelfth Annual Meeting			n	
+24559	Northern Nut Growers Association Report of the Proceedings at the Fifth Annual Meeting			s	
+26013	Northern Nut Growers Association Report of the Proceedings at the 41st Annual Meeting			n	
+74533	The triumph of the nut, and other parodies	Christopher Ward		+	
+23588	A Filbert Is a Nut	Rick Raphael		!uxy	
+54774	Fortunes and dreams: A practical manual of fortune telling, divination and the interpretation of dreams, signs…	Astra Cielo		!r	
+77597	Signs, omens and superstitions	Astra Cielo		!	
+47062	La fille du ciel: Drame Chinois	Judith Gautier and Pierre Loti	fr	+dh	
+28374	Tra cielo e terra: Romanzo	Anton Giulio Barrili	it		
+66980	L'Arc-en-Ciel	Henri Deberly	fr	o	
+5311	Parnassus on Wheels	Christopher Morley		+!au	
+16201	Parnaso Filipino	Eduardo Martín de la Cámara	es	o	
+34601	Gammer Gurton's Garland; Or, The Nursery Parnassus			+co	
+11254	Poetical Works of Johnson, Parnell, Gray, and Smollett	Samuel Johnson and others		bo	
+16110	Viage al Parnaso	Miguel de Cervantes Saavedra	es	o	
+1060	Grass of Parnassus	Andrew Lang		o	
+70205	Designs for Crazy Daisy Winder: Crochet Time Cut in Half	Esther Parnell Hewlett		+!	6
+13963	Ireland Since Parnell	D. D. Sheehan		h	
+41682	The Youth of Parnassus, and Other Stories	Logan Pearsall Smith		y	
+60895	Charles Stewart Parnell: His Love Story and Political Life	Kitty O'Shea		bh	
+70764	Parnaso portuguez moderno: precedido de um estudo da poesia moderna portugueza		pt	o	
+36574	Baby Jane's Mission	Reginald Parnell		ac	2
+6122	Tobogganing on Parnassus	Franklin P. Adams		!ou	
+11884	Aenmerkinge op de Missive van Parnas		nl	hq	
+33276	Viagem ao Parnaso	Frei Ugedio	pt	ou	
+76431	Omalla konnulla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi	du	
+31460	Oma tupa, oma lupa	J. Pärn	fi		
+78691	Oikealla uralla: Huvinäytelmä kolmessa näytöksessä	Aapo Pärnänen	fi		
+18757	Prince Henry the Navigator, the Hero of Portugal and of Modern Discovery, 1394-1460 A.D.	C. Raymond Beazley		bh	7
+12632	Yesterdays with Authors	James Thomas Fields		bh	
+76978	The North-Americans of yesterday: a comparative study of North-American Indian life, customs, and products, on…	Frederick Samuel Dellenbaugh		h	
+14884	Famous Violinists of To-day and Yesterday	Henry Charles Lahee		hj	
+19130	Stonehenge, today & yesterday	Frank Stevens		h	2
+53348	Some Irish Yesterdays	E. Oe. Somerville and Martin Ross		u	4
+52533	"England and Yesterday": A Book of Short Poems	Louise Imogen Guiney		o	
+33168	Famous Singers of To-day and Yesterday	Henry Charles Lahee		bhj	3
+3827	The Days Before Yesterday	Frederic Hamilton		bh	
+41009	A Rose of Yesterday	F. Marion Crawford			
+11124	Northumberland Yesterday and To-day	Jean F. Terry		h	7
+60901	The Vanished Pomps of Yesterday	Frederic Hamilton		bh	
+55238	Italian Yesterdays, vol. 1	Hugh Fraser		bht	
+4006	Yesterdays	Ella Wheeler Wilcox		+o	
+55239	Italian Yesterdays, vol. 2	Hugh Fraser		hr	
+50905	Yesterday House	Fritz Leiber		+!x	
+40314	Yester und Li: Die Geschichte einer Sehnsucht	Bernhard Kellermann	de	+	
+6105	Their Yesterdays	Harold Bell Wright		lq	
+55240	More Italian Yesterdays	Hugh Fraser		h	
+53357	The Day Before Yesterday	Richard Middleton		coy	
+1878	A Millionaire of Yesterday	E. Phillips Oppenheim		+a	
+60842	Yesterdays in the Philippines	Joseph Earle Stevens		ht	5
+64827	Yesterday's Revenge	H. L. Nichols		x	
+28670	Arizona's yesterday: Being the narrative of John H. Cady, pioneer	John H. Cady and Basil Woon		!abh	
+63526	A Woman of Yesterday	Caroline Atwater Mason		r	
+31027	Walt Whitman, Yesterday & Today	Henry Eduard Legler		bo	
+27051	The Trail to Yesterday	Charles Alden Seltzer		+al	
+65218	Hero From Yesterday	Randall Garrett and Robert Silverberg		+!x	
+25136	The Pomp of Yesterday	Joseph Hocking		+h	
+33759	The Key to Yesterday	Charles Neville Buck		!l	
+33296	Five Young Men: Messages of Yesterday for the Young Men of To-day	Charles Reynolds Brown		r	
+78765	Day before yesterday	W. C. Tuttle		!	
+27197	Modern Spiritualism	Uriah Smith		hqr	
+12364	The United States in the Light of Prophecy	Uriah Smith		hr	
+54373	The state of the dead and the destiny of the wicked	Uriah Smith		r	
+55873	Eri uria	Maria	fi		
+60576	Americans by Choice	John Palmer Gavit		h	
+48698	La Gaviota: A Spanish novel	Fernán Caballero		h	
+68630	The lively adventures of Gavin Hamilton	Molly Elliot Seawell		ah	
+28967	Diario de la expedicion reduccional del ano 1780, mandada practicar por orden del Virey de Buenos Aires	Francisco Gavino de Arias	es	h	
+77698	Molly Gavin's own cookbook	Molly Gavin			
+50412	The Americans in the Great War; v. 2. The Battle of Saint Mihiel			hz	36
+37641	In Illud: Omnia mihi tradita sunt a Patre	Athanasius	la	r	
+55669	The Brighton Boys at St. Mihiel	James R. Driscoll		ah	
+75278	Mistä tulen, mihin menen?: Johdantoa salaisiin tieteihin	Carl Du Prel	fi	pqr	
+38447	Adventures in Swaziland: The Story of a South African Boer	Owen Rowe O'Neil		ah	3
+62209	Some Observations Upon the Civilization of the Western Barbarians, Particularly of the English	John B. Swazey		hq	
+39761	The Knack of Managing	Lewis K. Urquhart and Herbert Watson		i	2
+55740	Dürer	H. Knackfuss	de	bj	29
+53504	A. von Menzel	H. Knackfuss	de	bj	19
+17422	Fine Knacks for Ladies	John Dowland		+jo	
+59697	Tizian	H. Knackfuss	de	bhj	23
+35030	Rembrandt	H. Knackfuss	de	bhj	7
+60502	Rubens	H. Knackfuss	de	bj	18
+60824	Raffael	H. Knackfuss	de	bj	23
+58543	Velazquez	H. Knackfuss	de	bhj	6
+62389	Holbein der jüngere	H. Knackfuss	de	bj	33
+59097	A. van Dyck	H. Knackfuss	de	bj	11
+57131	Michelangelo	H. Knackfuss	de	bhj	12
+58365	Franz Hals	H. Knackfuss	de	bhj	10
+58257	Murillo	H. Knackfuss	de	bj	10
+48615	The Shogun's Daughter	Robert Ames Bennet		+ah	
+17745	The Courage of Marge O'Doone	James Oliver Curwood		+a	
+2784	Colonel Starbottle's Client	Bret Harte			
+51955	The Man of Last Resort; Or, The Clients of Randolph Mason	Melville Davisson Post		e	
+34171	Toppleton's Client; Or, A Spirit in Exile	John Kendrick Bangs		ux	
+32221	The Case and Exceptions: Stories of Counsel and Clients	Frederick Trevor Hill		ey	
+41186	Sant of the Secret Service: Some Revelations of Spies and Spying	William Le Queux		e	
+16749	Holinshed's Chronicles, vol. 2 of 6, slice 03 of 12: England, 1100-1127, Henry I	Raphael Holinshed		h	
+67950	Marcus; or, The Boy-Tamer	Walter Aimwell		c	3
+23927	A Tame Surrender, A Story of The Chicago Strike	Charles King		hl	
+22561	Tame Animals			+cn	
+62505	Tamba, the Tame Tiger: His Many Adventures	Richard Barnum		+ac	
+64586	The Jay Bird Who Went Tame	John Breck		+c	2
+62731	The Lands of the Tamed Turk; or, the Balkan States of to-day	Blair Jaekel		ht	4
+72287	The history of a tame robin				
+78238	Leaves from the notebook of a tamed cynic	Reinhold Niebuhr		!	
+41147	Henri IV en Gascogne (1553-1589)	Charles de Batz-Trenquelléon	fr	h	
+38924	Kevät-ajoilta: Kuvaelmia lasten maailmasta	Mathilda Roos	fi	c	
+47286	Kevättä ja kesää: Valikoima kirjailijan suorasanaisesta tuotannosta	Joel Lehtonen	fi	!	
+9082	Muistatko—? Kukkia Keväiseltä Niityltä	Juhani Aho	fi		
+14649	Sata ja yksi laulua; Hiihtäjän virsiä; Pyhä kevät	Eino Leino	fi	o	
+51485	Päiväkirja matkaltani Venäjällä, ja käynti Leo Tolstoin luona keväällä 1899	Arvid Järnefelt	fi	bt	
+38151	Kevätkukka: Perhetarina	Mathilda Roos	fi		
+13920	Kevät ja takatalvi	Juhani Aho	fi		
+74520	Kevät: Runoja	Huugo Jalkanen	fi	!	
+76445	Arkadia: Elämäni kuvia maailmaa kuvastelevilta palkeilta kansallisen kevättunnelman ajoilta	Kaarle Halme	fi	bh	
+57053	Kuloa ja kevättä: Novelleja	Aino Kallas	fi	y	
+71720	Kevätsade: Valikoima ruotsalaista lyriikkaa		fi	!o	
+75964	Keväthartaus	Einari Vuorela	fi	!o	
+70798	Kansan keskeltä: Kuvaus keväältä 1899	Maila Talvio	fi	h	
+58203	Elämän keväässä: Tyttökirja Barbro Bertingistä ja hänen tovereistaan	Elisabeth Kuylenstierna-Wenster	fi	c	
+64261	Kevät	Sigrid Undset	fi		
+70772	Suomesta pois: Kuvaus keväältä 1899	Maila Talvio	fi	d	
+68736	Uusi kevät ja muita runoja	Lauri Henrik Pohjanpää	fi	!o	
+61206	Kaukainen kevät: Runoja	L. Onerva	fi	!o	
+78635	Keväisiä lupauksia; Alikapteeni Kablukovin elämästä	Leonid Andreyev	fi		
+59612	Hehkuvan kevään maa	Hilja Haahti	fi	!	
+60478	Toisen oma: Kevät-unelma	Väinö Kataja	fi		
+61714	Kevään ajoilta: Jutelmia	Samuli Suomalainen	fi		
+50183	Chambers's Journal of Popular Literature, Science, and Art, No. 720, October 13, 1877				
+4830	The Rise of the Dutch Republic — Volume 28: 1578, part II	John Lothrop Motley		hz	
+4831	The Rise of the Dutch Republic — Volume 29: 1578, part III	John Lothrop Motley		hz	
+34577	Έργα Ποιήματα - Πεζά Τόμος Δεύτερος	Kostas Krystalles	el	o	
+31852	Ποιήματα και Πεζά τινα	Ioannes Velaras	el	o	
+34169	Έργα Ποιήματα - Πεζά Τόμος Πρώτος	Kostas Krystalles	el	o	
+31853	Ποιήματα, Τόμος Δεύτερος, Ανέκδοτα	Georgios Souris	el	o	
+32741	Ποιήματα - Τόμος Πέμπτος - Φασουλής Φιλόσοφος	Georgios Souris	el	+oqu	
+20545	Pukkisen pidot	Robert Kiljander	fi	du	
+34054	Sipolan Aapon kosioretki	Jussi	fi	u	

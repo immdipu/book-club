@@ -1,17 +1,24 @@
-// The text of a book, before it is set on pages: headings, paragraphs and verses, with italics.
+// The text of a book, before it is set on pages: headings, paragraphs and verses, with italics, and pictures.
 import type { Face } from './font.ts';
 
 export type Span = { text: string; face: Face };
 export type Block = {
-  kind: 'heading' | 'text' | 'verse' | 'quote';
+  kind: 'heading' | 'text' | 'verse' | 'quote' | 'picture';
   /** 1 to 6 for a heading, 0 for the rest. */
   level: number;
-  /** A line break inside a block is "\n". */
+  /** A line break inside a block is "\n". Below a picture this is the caption. */
   spans: Span[];
+  picture?: {
+    /** Where its file is. */
+    path: string;
+    /** It is in a paragraph with text. A small one is only a sign there, and not worth a place of its own. */
+    isInText: boolean;
+  };
 };
 export type TextBook = { title: string; author: string; language: string; blocks: Block[] };
 
-export const textOf = (block: Block) => block.spans.map((span) => span.text).join('');
+export const textOf = (block: Pick<Block, 'spans'>) =>
+  block.spans.map((span) => span.text).join('');
 
 /** Marks for the typesetter that nobody sees: soft hyphens, joiners, and very thin spaces. */
 const hiddenLetters = /[\u00ad\u200a-\u200f\u2028-\u202e\u2060-\u2064\ufeff]/g;
@@ -65,6 +72,8 @@ export function cleanBook(book: TextBook): TextBook {
   const firstHeading = blocks.findIndex((block) => block.kind === 'heading');
   const titlePage = blocks.slice(0, Math.max(0, firstHeading));
   if (titlePage.map(textOf).join('').length < 1000) blocks = blocks.slice(titlePage.length);
+  // The picture that faces the title page opens the book.
+  const firstPicture = titlePage.find((block) => block.kind === 'picture');
 
   const letters = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
   const title = letters(book.title);
@@ -81,6 +90,7 @@ export function cleanBook(book: TextBook): TextBook {
     const isTwice = block.kind === 'heading' && next?.kind === 'heading';
     return !isTwice || textOf(block) !== textOf(next);
   });
+  if (firstPicture && !blocks.includes(firstPicture)) blocks = [firstPicture, ...blocks];
   return { ...book, blocks };
 }
 

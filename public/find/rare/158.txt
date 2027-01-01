@@ -1,396 +1,396 @@
 lets-read/bbe62353-4422-41d2-8172-bdfb9294edd3	Smart Tactics	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/bbe62353-4422-41d2-8172-bdfb9294edd3/Taktik-Jitu_eng_PORTRAIT_V12024.04.03T115547+0000.pdf	https://letsread-images.hamropatro.com/B2XmIIKKyabFfV2zEDMLuZa_qbQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/4d1a6814-04e0-459e-b6c9-13361e73b125.jpg
-64927	Tactics, Volume 1 (of 2). Introduction and Formal Tactics of Infantry	W. Balck		!hz
-24765	A Treatise on the Tactical Use of the Three Arms: Infantry, Artillery, and Cavalry	Francis J. Lippitt		hz
-66305	Machine-Gun Tactics	R. V. K. Applin		!hz
-23473	Lectures on Land Warfare; A tactical Manual for the Use of Infantry Officers			hz
-77863	Technique of modern tactics	P. S. Bond and Michael Joseph McDonough		
-59317	Tactics and duties for trench fighting	Georges Etienne Bertrand and Oscar N. Solbert		!hz
-54976	The Molecular Tactics of a Crystal	William Thomson Kelvin		s
-52640	A General's Letters to His Son on Minor Tactics			hz
-24966	Survival Tactics	Al Sevcik		+x
-62200	Sabbath Defence Tactics: a manual	James Bridges		hr
-76776	Minor tactics of the chalk stream and kindred studies	G. E. M. Skues		
+64927	Tactics, Volume 1 (of 2). Introduction and Formal Tactics of Infantry	W. Balck		!hz	5
+24765	A Treatise on the Tactical Use of the Three Arms: Infantry, Artillery, and Cavalry	Francis J. Lippitt		hz	
+66305	Machine-Gun Tactics	R. V. K. Applin		!hz	
+23473	Lectures on Land Warfare; A tactical Manual for the Use of Infantry Officers			hz	
+77863	Technique of modern tactics	P. S. Bond and Michael Joseph McDonough			3
+59317	Tactics and duties for trench fighting	Georges Etienne Bertrand and Oscar N. Solbert		!hz	2
+54976	The Molecular Tactics of a Crystal	William Thomson Kelvin		s	
+52640	A General's Letters to His Son on Minor Tactics			hz	
+24966	Survival Tactics	Al Sevcik		+x	
+62200	Sabbath Defence Tactics: a manual	James Bridges		hr	
+76776	Minor tactics of the chalk stream and kindred studies	G. E. M. Skues			
 lets-read/76613a83-dea8-47b7-9928-4f3b251b54b6	Armenians of Dhaka	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/76613a83-dea8-47b7-9928-4f3b251b54b6/ঢাকার-আর্মেনিয়ানরা_eng_PORTRAIT_V12024.04.03T122235+0000.pdf	https://letsread-images.hamropatro.com/S3vbolo29lf6hKBGZbhnqVpCQLI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/4d887ec5-3c73-4e76-bc8b-7d5f96316a0b.jpg
-45864	La vie en France au moyen âge d'après quelques moralistes du temps	Charles Victor Langlois	fr	+h
-43123	The Native Races [of the Pacific states], Volume 3, Myths and Languages	Hubert Howe Bancroft		fv
-22693	A Book of Myths	Jean Lang		fv
-21197	Diego Collado's Grammar of the Japanese Language	Diego Collado		h
-21665	A Brief History of the English Language and Literature, Vol. 2	J. M. D. Meiklejohn		h
-63701	A Key Into the Language of America, or an Help to the Language of the Natives in That Part of America Called…	Roger Williams		h
-25604	A Manual of the Malay language	William Edward Maxwell		
-53038	Language: Its Nature, Development and Origin	Otto Jespersen		
-641	The Violet Fairy Book	Andrew Lang		+cfv
-3027	The Orange Fairy Book	Andrew Lang		+cfv
-16338	The Homeric Hymns	Andrew Lang		fov
-29637	Introduction to the study of history	Charles Victor Langlois and Charles Seignobos		h
-32856	Lectures on the Science of Language	F. Max Müller		
-34902	Basque Legends; With an Essay on the Basque Language	Wentworth Webster		+fv
-14593	Norse Tales and Sketches	Alexander Lange Kielland		y
-2435	The Crimson Fairy Book	Andrew Lang		+cfv
-2832	Myth, Ritual and Religion, Vol. 1 (of 2)	Andrew Lang		frv
-17451	Sign Language Among North American Indians Compared With That Among Other Peoples And Deaf-Mutes	Garrick Mallery		
-40096	Encyclopaedia Britannica, 11th Edition, "Independence, Declaration of" to "Indo-European Languages"			h
-43661	The Vision and Creed of Piers Ploughman, Volume 2	William Langland		+o
-66883	Introduction aux études historiques	Charles Victor Langlois and Charles Seignobos	fr	h
-3454	The Lilac Fairy Book	Andrew Lang		+fvy
-3282	The Brown Fairy Book	Andrew Lang		+cfv
-3206	Moby Multiple Language Lists of Common Words	Grady Ward		
-41975	A Dictionary of the First or Oldest Words in the English Language	Herbert Coleridge		+h
-35306	Encyclopaedia Britannica, 11th Edition, "English Language" to "Epsom Salts"			
-24583	Langstroth on the Hive and the Honey-Bee: A Bee Keeper's Manual	L. L. Langstroth		ns
-37806	Encyclopaedia Britannica, 11th Edition, "Franciscans" to "French Language"			hr
-5430	Preface to a Dictionary of the English Language	Samuel Johnson		
-48470	The Story of Joan of Arc	Andrew Lang		+bhz
-39429	Histoire du moyen âge 395-1270	Charles Victor Langlois	fr	h
-2733	Romano Lavo-Lil: Word Book of the Romany; Or, English Gypsy Language	George Borrow		+o
-12621	The Book of Dreams and Ghosts	Andrew Lang		fpvy
-31935	Sumerian Liturgies and Psalms	Stephen Langdon		fhrv
-54482	Dictionnaire de la langue verte	Alfred Delvau	fr	
-45738	Dissertations on the English Language, with Notes, Historical and Critical;	Noah Webster		g
-46287	The Book of Vagabonds and Beggars, with a Vocabulary of Their Language			h
-14437	Historical View of the Languages and Literature of the Slavic Nations	Talvj		h
-52545	The Princess Nobody: A Tale of Fairyland	Andrew Lang		+cfvx
-39665	A History of the Gipsies: with Specimens of the Gipsy Language	Walter Simson		h
-469	The Duchesse of Langeais	Honoré de Balzac		l
-32326	Tales of Troy and Greece	Andrew Lang		afv
-47800	Highways and Byways in the Border	Andrew Lang and John Lang		fhtv
-30560	Music: An Art and a Language	Walter Raymond Spalding		!j
-40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h
-21933	Much Darker Days	Andrew Lang		eu
-56613	History of English Literature from "Beowulf" to Swinburne	Andrew Lang		
-3833	Australian Legendary Tales: folk-lore of the Noongahburrahs as told to the Piccaninnies	K. Langloh Parker		+fv
-21821	The Mark of Cain	Andrew Lang		e
-35492	Dictionary of the Chinook Jargon, or Indian Trade Language, of the North Pacific Coast			+
-45724	Social Origins and Primal Law	Andrew Lang and J. J. Atkinson		q
-2073	The Valet's Tragedy, and Other Studies	Andrew Lang		h
-74745	The weary blues	Langston Hughes		+!o
-14080	Custom and Myth	Andrew Lang		fv
-47981	Langley Memoir on Mechanical Flight, Parts I and II	S. P. Langley and Charles M. Manly		hs
-44354	Dictionnaire de nos fautes contre la langue française	Raoul Rinfret	fr	
-12674	Cock Lane and Common-Sense	Andrew Lang		fv
-18679	Historical Mysteries	Andrew Lang		eh
-41350	Stories from the Faerie Queen, Told to the Children	Edmund Spenser and Jean Lang		+acfv
-18279	The composition of Indian geographical names, illustrated from the Algonkin languages	J. Hammond Trumbull		
-46145	The Book of Princes and Princesses	Mrs. Lang		ch
-46480	Magic and Religion	Andrew Lang		qr
-2763	The World's Desire	H. Rider Haggard and Andrew Lang		+fhv
-14016	John Knox and the Reformation	Andrew Lang		bh
-45896	The World of Homer	Andrew Lang		h
-41685	Encyclopaedia Britannica, 11th Edition, "Latin Language" to "Lefebvre, François-Joseph"			
-648	Wild Wales: Its People, Language and Scenery	George Borrow		t
-74563	A new, practical and easy method of learning the Portuguese language	F. Ahn		
-53094	Outline of the history of the English language and literature			h
-70957	The treasury of languages: A rudimentary dictionary of universal philology			
-15955	A Short History of Scotland	Andrew Lang		h
-1054	A Collection of Ballads	Andrew Lang		+fov
-2563	Memoirs of the Comtesse Du Barry	Etienne-Léon Lamothe-Langon		bh
-67907	Robinson Crusoe, Told to the Children by John Lang	Daniel Defoe		ac
-21935	Prince Prigio	Andrew Lang		cfx
-43544	The philosophy of life, and philosophy of language, in a course of lectures	Friedrich von Schlegel		q
-51631	Dictionnaire étymologique, historique et anecdotique des proverbes et des locutions proverbiales de la Langue…	P.-M. Quitard	fr	
-41877	The Lure of the Mississippi	D. Lange		+ah
-25589	He	Andrew Lang and Walter Herries Pollock		ax
-37665	Wild Wales: The People, Language, & Scenery	George Borrow		t
-43926	Dictionnaire du bon langage	N.-J. Carpentier	fr	
-19719	The Art of Writing & Speaking the English Language	Sherwin Cody		!
-2018	The Library	Andrew Lang		
-38143	Encyclopaedia Britannica, 11th Edition, "Grasshopper" to "Greek Language"			
-42910	The Mystery of Mary Stuart	Andrew Lang		bh
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh
-36794	Myth, Ritual And Religion, Vol. 2 (of 2)	Andrew Lang		frv
-26192	A Handbook of the Cornish Language	Henry Jenner		
-3319	Letters to Dead Authors	Andrew Lang		
-76097	The art of writing & speaking the English language: How to read and what to read	Sherwin Cody		!
-1594	Essays in Little	Andrew Lang		
-54943	How to teach a foreign language	Otto Jespersen		
-3654	Alfred Tennyson	Andrew Lang		b
-3819	The Euahlayi Tribe: A Study of Aboriginal Life in Australia	K. Langloh Parker		fv
-5127	Shakespeare, Bacon, and the Great Unknown	Andrew Lang		h
-58650	Introduction to the study of the history of language	Herbert A. Strong and others		
-1631	A Monk of Fife	Andrew Lang		h
-12353	The Making of Religion	Andrew Lang		hpr
-25565	Representative Plays by American Dramatists: 1856-1911: The New York Idea	Langdon Elwyn Mitchell		+du
-52230	Catalogue of the Manuscripts in the Spanish Language in the British Museum. Vol. 4	Pascual de Gayangos and British Museum. Department of Manuscripts		
-74669	The twelve best short stories in the French language			
-64432	Anguish Languish	Howard L. Chace		!fouy
-1994	Adventures Among Books	Andrew Lang		
-1961	Books and Bookmen	Andrew Lang		u
-1991	Old Friends: Essays in Epistolary Parody	Andrew Lang		u
-10576	The Aeroplane Boys Flight; Or, A Hydroplane Roundup	John Luther Langworthy		ac
-21337	'That Very Mab'	May Kendall and Andrew Lang		x
-37396	The Strange Story Book	Mrs. Lang		+acxy
-1973	Tales of Troy: Ulysses, the Sacker of Cities	Andrew Lang		fhv
-7972	Homer and His Age	Andrew Lang		hq
-41288	Beginners' Book in Language. A Book for the Third Grade	Harry Jewett Jeschke		+c
-43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		ht
-28436	A Handbook of the English Language	R. G. Latham		g
-19078	The Red Book of Heroes	Mrs. Lang		b
-64577	The New Astronomy	S. P. Langley		s
-68956	The companions of Pickle	Andrew Lang		bh
-16358	The English Gipsies and Their Language	Charles Godfrey Leland		
-28570	Astronomy of To-day: A Popular Introduction in Non-Technical Language	Cecil Goodrich Julius Dolmage		s
-19435	The mule-bone: a comedy of Negro life in three acts	Langston Hughes and Zora Neale Hurston		+!du
-54694	International Language and Science	Leopold Pfaundler von Hadermur and others		s
-3138	Ballades & Rhymes from Ballades in Blue China and Rhymes a la Mode	Andrew Lang		o
-44897	Grammar of the New Zealand language (2nd edition)	Robert Maunsell		
-53331	Lexique comparé de la langue de Molière et des écrivains du XVIIe siècle	F. Génin	fr	
-57992	Des variations du langage français depuis le XIIe siècle	F. Génin	fr	
-73585	Introduction to the science of language, Volume 1 (of 2)	A. H. Sayce		
-14419	Grammatical Sketch of the Heve Language	Buckingham Smith		
-15864	Garman and Worse: A Norwegian Novel	Alexander Lange Kielland		
-43726	The Days of Auld Lang Syne	Ian Maclaren		+u
-23596	Dictionnaire grammatical du mauvais langage	Étienne Molard	fr	+
-47371	First Lessons in the Maori Language, with a Short Vocabulary	W. L. Williams		
-24679	Lilith: The legend of the first woman	Ada Langworthy Collier		+fov
-45716	The Life of Our Lord in Simple Language for Little Children			+cr
-6652	The Humorous Poetry of the English Language; from Chaucer to Saxe			ou
-31033	James VI and the Gowrie Mystery	Andrew Lang		h
-16737	International Language, Past, Present & Future	Walter John Clark		
-14576	Modern Mythology	Andrew Lang		fv
-45173	Ballades and Verses Vain	Andrew Lang		o
-58205	The Frontiers of Language and Nationality in Europe	Leon Dominian		h
-15571	Mary Cary: "Frequently Martha"	Kate Langley Bosher		+c
-738	The Puzzle of Dickens's Last Plot	Andrew Lang		
-72521	Astronomy in a nutshell: The chief facts and principles explained in popular language for the general reader…	Garrett Putman Serviss		s
-35815	The International Auxiliary Language Esperanto: Grammar & Commentary	George Cox		
-37407	William Blake: A Study of His Life and Art Work	Irene Langridge		bjo
-1060	Grass of Parnassus	Andrew Lang		o
-1645	Rhymes a la Mode	Andrew Lang		o
-56545	L'Alfabet européen appliqué aux langues asiatiques	C.-F. Volney	fr	
-34595	The English Language	R. G. Latham		h
-51908	In Indian Tents	Abby Langdon Alger		+fv
-15672	Dictionary of the Chinook Jargon, or, Trade Language of Oregon	George Gibbs		+h
-7019	For Auld Lang Syne: A Book of Friendship			
-21934	The Gold Of Fairnilee	Andrew Lang		+afhv
-11145	The Discovery of Yellowstone Park	Nathaniel Pitt Langford		aht
-45363	The Secret of the Totem	Andrew Lang		
-3229	Helen of Troy	Andrew Lang		fov
-6807	Pickle the Spy; Or, the Incognito of Prince Charles	Andrew Lang		hz
-62598	An essay on the origin of language, based on modern researches, and especially on the works of M. Renan	F. W. Farrar		
-67517	Apes and Monkeys: Their Life and Language	R. L. Garner		ns
-42443	Vadertje Langbeen	Jean Webster	nl	+cl
-44466	The First Man-Carrying Aeroplane Capable of Sustained Free Flight: Langley's Success as a Pioneer in Aviation	Albert Francis Zahm		bh
-4088	Sir Walter Scott and the Border Minstrelsy	Andrew Lang		fv
-48902	Sidsel Langröckchen	Hans Aanrud	de	ac
-77844	Haut-Sénégal-Niger (Soudan français), Tome 1 (de 3): le pays, les peuples, les langues	Maurice Delafosse	fr	
-2444	Oxford	Andrew Lang		h
-40469	An Historical Summary of the Post Office in Scotland	T. B. Lang		h
-64135	Vigilante Days and Ways	Nathaniel Pitt Langford		hz
-17042	Illustration of the Method of Recording Indian Languages	James Owen Dorsey and others		fv
-1395	Letters on Literature	Andrew Lang		
-46961	The Principles of Language-Study	Harold E. Palmer		
-44084	Langs lijnen van geleidelijkheid	Louis Couperus	nl	+
-46546	Method in the Study of Totemism	Andrew Lang		
-2022	Angling Sketches	Andrew Lang		u
-30530	Skipper Worse	Alexander Lange Kielland		
-16225	Music as a Language: Lectures to Music Students	Ethel Home		j
-5762	Grammar and Vocabulary of the Lau Language, Solomon Islands	W. G. Ivens		+
-21256	Travels through the South of France and the Interior of Provinces of Provence and Languedoc in the Years 1807…	lieutenant-colonel Pinkney		ht
-38684	Parson Kelly	A. E. W. Mason and Andrew Lang		+ahu
-51597	Gourmet	Allen Kim Lang		xy
-18526	Eating in Two or Three Languages	Irvin S. Cobb		tu
-45793	Momus Triumphans: or, the Plagiaries of the English Stage (1688[1687])	Gerard Langbaine		d
-24567	Blind Man's Lantern	Allen Kim Lang		+x
-68127	Stories from the Iliad; Or, the siege of Troy	Jean Lang		+cfv
-14416	Stories of the Border Marches	John Lang and Jean Lang		fhv
-21994	Prince Ricardo of Pantouflia: Being the Adventures of Prince Prigio's Son	Andrew Lang		+acfx
-2422	Introduction to the Compleat Angler	Andrew Lang		b
-13984	In the Wrong Paradise, and Other Stories	Andrew Lang		ay
-31766	Five Hundred Mistakes of Daily Occurrence in Speaking, Pronouncing, and Writing the English Language…	Walton Burgess		
-51824	World in a Bottle	Allen Kim Lang		x
-43349	An Irishman's Difficulties with the Dutch Language	J. Irwin Brown		tu
-32552	American Languages, and Why We Should Study Them	Daniel G. Brinton		h
-14898	In the Amazon Jungle: Adventures in Remote Parts of the Upper Amazon River, Including a Sojourn Among Cannibal…	Algot Lange		abt
-2566	How to Fail in Literature: A Lecture	Andrew Lang		u
-1855	Ban and Arriere Ban: A Rally of Fugitive Rhymes	Andrew Lang		+o
-26529	The Dakotan Languages, and Their Relations to Other Languages	A. W. Williamson		
-1746	New Collected Rhymes	Andrew Lang		+o
-24756	The Story of General Gordon	Jean Lang		bhz
-49514	Literature of the Indian Languages	Henry Rowe Schoolcraft		h
-41534	Langford of the Three Bars	Kate Boyles Bingham and Virgil D. Boyles		+!a
-76014	The dinky ducklings	Lang Campbell		+ac
-44702	Reminiscences of a Prisoner of War and His Escape	Daniel Avery Langworthy		+bhz
-69969	The golden whales of California, and other rhymes in the American language	Vachel Lindsay		o
-68675	La Provence: Usages, coutumes, idiomes depuis les origines; le Félibrige et son action sur la langue…	Henri Oddo	fr	h
-52605	Eine langweilige Geschichte: Aus den Aufzeichnungen eines alten Mannes	Anton Pavlovich Chekhov	de	
-16529	Lost Leaders	Andrew Lang		t
-19087	The King Nobody Wanted	Norman F. Langford		+hr
-20902	The Clyde Mystery	Andrew Lang		fv
-75066	Lars Porsena: or, the future of swearing and improper language	Robert Graves		!
-78843	Anthologie féminine: Anthologie des femmes écrivains, poètes et prosateurs, depuis l'origine de la langue…	Louise d' Alq	fr	
-69747	The gold rock of the Chippewa	D. Lange		+ah
-68251	Van pool tot pool: Mijn 75000 kilometer lange reis verteld aan alle jongens en meisjes	Sven Anders Hedin	nl	at
-64554	The Etymology and Syntax of the English Language Explained and Illustrated	Alexander Crombie		
-69802	L'Anglais mangeur d'opium	Thomas De Quincey	fr	b
-51160	XXXII Ballades in Blue China [1885]	Andrew Lang		o
-68517	Auld lang syne	F. Max Müller		b
-52429	Fifteen Institute Lessons in Language, Arithmetic, and U.S. History	William Francis Lewis Sanders		h
-23276	The White Rose of Langley	Emily Sarah Holt		+h
-14121	Langs den Congo tot Brazzaville	A. Kloos	nl	ht
-38444	A Discourse Being Introductory to his Course of Lectures on Elocution and the English Language (1759)	Thomas Sheridan		h
-19807	Sketch of Grammar of the Chippeway Languages	John Summerfield		
-17594	Lectures on Language, as Particularly Connected with English Grammar.	William Stevens Balch		g
-31351	A Record of Study in Aboriginal American Languages	Daniel G. Brinton		
-18818	On the Evolution of Language	John Wesley Powell		
-12969	L'auberge de l'ange gardien	Sophie Ségur	fr	+c
-19483	La manière de bien traduire d'une langue en aultre	Etienne Dolet	fr	
-31273	The Arawack Language of Guiana in its Linguistic and Ethnological Relations	Daniel G. Brinton		h
-62126	Captivating Bible Stories for Young People, Written in Simple Language	Charlotte M. Yonge		+cr
-67150	"Bobbie", a Story of the Confederacy	Kate Langley Bosher		h
-38660	Observations grammaticales sur quelques articles du Dictionnaire du mauvais langage	Guy-Marie Deplace	fr	
-45586	Auld Lang Syne: Selections from the Papers of the "Pen and Pencil Club"			o
-14723	How It Happened	Kate Langley Bosher		+
-10698	The Aeroplane Boys on the Wing; Or, Aeroplane Chums in the Tropics	John Luther Langworthy		ac
-49939	Paul Nicolay: Elämänkuvaus	Margareta Langenskjöld	fi	!bhr
-59054	My Two Countries	Nancy Witcher Langhorne Astor Astor		!b
-67185	The Bird Boys' Aeroplane Wonder; Or, Young Aviators on a Cattle Ranch	John Luther Langworthy		ac
-18978	The Wiradyuri and Other Languages of New South Wales	R. H. Mathews		
-65421	Esthétique de la langue française	Remy de Gourmont	fr	
-61245	Sir Walter Scott	Andrew Lang		b
-31462	Oliver Goldsmith	E. S. Lang Buckland		b
-17031	The Disentanglers	Andrew Lang		+u
-53978	Veien til Skjønhed, Sundhed og et Langt Liv	Boyd Laynard	no	
-74860	Elsie: a Christmas story	Alexander Lange Kielland		
-20167	Nieuw-Guinee en de exploratie der "Meervlakte"	J. W. Langeler and L. A. C. M. Doorman	nl	ht
-65126	An Eel by the Tail	Allen Kim Lang		xy
-12602	Contes, anecdotes et récits Canadiens dans le langage du terroir	Aristide Filiatreault	fr	fuvy
-61827	Langs de Zuiderzee	Jac. P. Thijsse	nl	t
-55834	Arbeiders: Roman	Alexander Lange Kielland	nl	
-70067	Cheese and its economical uses in the diet	C. F. Langworthy and Caroline Louisa Hunt		k
-8819	In Troubadour-Land: A Ramble in Provence and Languedoc	S. Baring-Gould		t
-64369	Le Mont Saint-Michel, son histoire et sa légende	Joséphine Amory de Langerack	fr	fhv
-16207	Adèle Dubois: a story of the lovely Miramichi Valley in New Brunswick	Mary Langdon Bradbury Savage		
-22031	The Airplane Boys among the Clouds; Or, Young Aviators in a Wreck	John Luther Langworthy		ac
-38913	Manuel des difficultés les plus communes de la langue française, adapté au jeune âge et suivi d'un recueil de…	Thomas Maguire	fr	c
-63947	Rue and Roses	Angela Langer		
-39182	Jaakoppi	Alexander Lange Kielland	fi	
-6075	Miss Gibbie Gault	Kate Langley Bosher		+
-61081	Cinderella Story	Allen Kim Lang		ux
-10069	Account of the Romansh Language	Joseph Planta		h
-52769	A True Account of the Voyage of the Nottingham-Galley of London,	Christopher Langman and others		ah
-74934	Poems of evolution	Langdon Smith		o
-48493	Langs de kust van Afrika	Alphonse Jean René Fleuriot de Langle	nl	ht
-36646	The Philosophic Grammar of American Languages, as Set Forth by Wilhelm von Humboldt	Daniel G. Brinton		q
-69183	Langs den Nijl: Herinneringen eener reis in Egypte		nl	t
-59363	Ecology on Rollins Island	Varley Lang		+x
-24864	The Great Potlatch Riots	Allen Kim Lang		ux
-41193	Työmiehiä: Romaani	Alexander Lange Kielland	fi	
-16946	Kitty Canary: A Novel	Kate Langley Bosher		l
-15426	Pixy's Holiday Journey	George Lang		+ac
-58660	Pussy and Her Language	Marvin R. Clark and Alphonse Leon Grimaldi		nu
-61294	The Cruise of the Little Dipper, and Other Fairy Tales	Susanne K. Langer		+!cfv
-61316	The Chemically Pure Warriors	Allen Kim Lang		xz
-77027	A brief summary in plain language of the most important laws concerning women: together with a few…	Barbara Leigh Smith Bodichon		h
-78985	An introduction to philology: (the science of language)	Clement Wood		
-12972	People Like That: A Novel	Kate Langley Bosher		+
-73937	I, gardener	Allen Kim Lang		+exy
-59321	Kutnar, Son of Pic	George Langford		+a
-71814	The railhead at Kysyl Khoto	Allen Kim Lang		x
-62690	La città italiana nell'alto Medio Evo: Il periodo langobardo-franco	Guido Mengozzi	it	h
-71991	A boy's text book on gas engines: a book for boys describing and explaining in simple language the automobile…	Fay Leone Faurote		
-33105	Hymns in the Chinook Jargon Language	Myron Eells		+jr
-15649	A philosophicall essay for the reunion of the languages: or, The art of knowing all by the mastery of one	Pierre Besnier		q
-67887	A lángban álló szigettenger	Jules Verne	hu	ah
-58198	Pic the Weapon-Maker	George Langford		+ah
-64640	Machine of Klamugra	Allen Kim Lang		x
-73868	Box-garden	Allen Kim Lang		+xy
-57919	Dictionnaire critique et raisonné du langage vicieux ou réputé vicieux	de Cancarnaux Platt	fr	
-34711	The Life of Roger Langdon, Told by himself. With additions by his daughter Ellen.	Roger Langdon and Ellen Langdon		b
-31849	Langs Rotte, Maas en Schie. I.	J. M. Droogendijk and J. S. Verburg	nl	h
-12971	The Man in Lonely Land	Kate Langley Bosher		+l
-50942	Myrkkyä	Alexander Lange Kielland	fi	
-36697	Revisiting the Earth	James Langdon Hill		
-21866	The Gundungurra Language	R. H. Mathews		
-71708	The Bird boys: Or, the young sky pilots' first air voyage	John Luther Langworthy		+ac
-63931	Guest Expert	Allen Kim Lang		xy
-69663	Yhteiskunnan hylkäämä: Langenneen naisen päiväkirja	Margarete Böhme	fi	
-61633	Der Klausenhof: Roman	Angela Langer	de	+
-77926	Salmagundi: or, The whimwhams and opinions of Launcelot Langstaff, esq., and others	William Irving and others		
-68358	Underground Movement	Allen Kim Lang		+x
-72834	Langs Slingerpaden: een verhaal uit de Berkelstreek	H. J. Krebbers	nl	
-64737	Les femmes et le langage	Remy de Gourmont	fr	q
-15024	"Sämre folk": En berättelse	Ina Lange	sv	+
-60791	The War with Russia; Its Origin and Cause	John Alfred Langford		hz
-16061	Op de olifantenjacht in Oeganda	Langsdorff	nl	aht
-65292	Teräshermoinen mies: Seikkailukertomus Villistä Lännestä	Kurt Lange	fi	a
-31531	O Sprawie Glodowej W Galicyi 1866	Karol Langie	pl	h
-28664	Langsam-Schnellzüge in Österreich	Ignotus	de	h
-62380	Stromaufwärts: Aus einem Frauenleben	Angela Langer	de	b
-73449	Drie blyspelen	Pieter Langendijk	nl	+du
-66797	Idisa: eine thüringisch-fränkische Sage für unsere Jugend	Heinrich Langbein	de	acfv
-64600	Kalkkarokäärme	Kurt Lange	fi	ae
-62723	Elämän langat	Anna Baadsgaard	fi	
-15932	The Literature of the Ancient Egyptians	E. A. Wallis Budge		fhv
-9914	The Babylonian Legends of the Creation	E. A. Wallis Budge		+fv
-26408	A Budget of Paradoxes, Volume II	Augustus De Morgan		mqu
-11277	Egyptian Ideas of the Future Life	E. A. Wallis Budge		hr
-48649	The Rosetta Stone	E. A. Wallis Budge		h
-7096	The Babylonian Story of the Deluge as Told by Assyrian Tablets from Nineveh	E. A. Wallis Budge		fhrv
-53323	Evenings at Home; Or, The Juvenile Budget Opened	John Aikin and Mrs. Barbauld		cy
-18764	Life in Morocco and Glimpses Beyond	Budgett Meakin		t
-29419	The Book of Anecdotes and Budget of Fun;			uy
-52298	Budge & Toddie; Or, Helen's Babies at Play	John Habberton		cu
-54530	The knife-grinder's budget of pictures & poetry, for boys and girls			co
-40113	The Flags of the World: Their History, Blazonry, and Associations	F. Edward Hulme		hj
-39783	Canzoni & Ripostes	Ezra Pound and T. E. Hulme		+!o
-34176	Proverb Lore	F. Edward Hulme		
-45671	Myth-Land	F. Edward Hulme		fv
-53624	Art-Studies from Nature, as Applied to Design	F. Edward Hulme and others		jn
-51522	Leather for Libraries	E. Wyndham Hulme and others		h
-48119	Hulme's Journal, 1818-19; Flower's Letters from Lexington and the Illinois, 1819; Flower's Letters from the…	Thomas Hulme and others		ht
-77830	Natural history, lore and legend: Being some few examples of quaint and by-gone beliefs gathered in from…	F. Edward Hulme		
-57471	A Settler's 35 Years' Experience in Victoria, Australia	E. Hulme		bht
-30765	News writing: The gathering , handling and writing of news stories	M. Lyle Spencer		!
-30623	The Missourian	Eugene P. Lyle		!ah
-70808	Edith Lyle: A novel	Mary Jane Holmes		
-35307	Jasper Lyle	Mrs. Ward		a
-40299	Memorie di un vecchio carbonaro ravegnano	Primo Uccellini	it	bh
-78226	La région du Tchad et du Ouadaï; études ethnographiques, dialecte Toubou, Tome 1 (de 2)	Henri Carbou	fr	!
-27298	Marvel Carbureter and Heat Control			
-3546	The Eureka Stockade	Raffaello Carboni		bh
-16396	A Conspiracy of the Carbonari	L. Mühlbach		h
-21223	The Carbonels	Charlotte M. Yonge		h
-78227	La région du Tchad et du Ouadaï; études ethnographiques, dialecte Toubou, Tome 2 (de 2)	Henri Carbou	fr	!
-28372	La carbonaria	Giambattista della Porta	it	du
-58749	Inducements to the Colored People of the United States to Emigrate to British Guiana	Richard Hildreth and Edward Carbery		ht
-45764	Harper's New Monthly Magazine, Vol. V, No. XXV, June, 1852			
-60511	The American Practitioner and News. Vol. XXV. No. 3. Feb. 1, 1898			
-68486	The Kobzar of the Ukraine	Taras Shevchenko		+o
-78316	Taras Shevchenko, the poet of Ukraine: selected poems	Taras Shevchenko		!
-42247	Nuts to crack; or Quips, quirks, anecdote and facete of Oxford and Cambridge Scholars	Richard Gooch		hu
-26647	Nuts for Future Historians to Crack			bh
-11130	Greek in a Nutshell	James Strong		+
-65563	Nuts in Family Meals: A Guide for Consumers	United States. Agricultural Research Service. Consumer and Food Economics Research Division		k
-39662	The Magic Nuts	Mrs. Molesworth		+acx
-31685	Nuts and Nutcrackers	Charles Lever		u
-16616	The Nuts of Knowledge: Lyrical Poems Old and New	George William Russell		o
-69528	Nuts to crack: A galaxy of puzzles, riddles, conundrums, etc.			+u
-18189	Growing Nuts in the North	Carl Weschcke		!n
-31481	Tales from the Lands of Nuts and Grapes (Spanish and Portuguese Folklore)	Charles Sellers		fvy
-43807	Little Bessie, the careless girl, or, Squirrels, nuts, and water-cresses	Josephine Franklin		+c
-5591	The Nuts: A Christmas Story for my Children and Grandchildren	Georg Ebers		c
-9322	The Nation in a Nutshell	George M. Towle		h
-19038	English walnuts: What you need to know about planting, cultivating and harvesting this most delicious of nuts			!ns
-15633	Etimología de los Nombres de Razas de Filipinas	T. H. Pardo de Tavera	es	
-44529	Dulce Nombre (Novela)	Concha Espina	es	
-15757	Consideraciones Sobre el Origen del Nombre de los Números en Tagalog	T. H. Pardo de Tavera	es	
-62211	Nuevas investigaciones sobre el origen del nombre América	Jules Marcou	es	h
-27936	Histoire des nombres et de la numération mécanique	Jacomy-Régnier	fr	hmq
-38440	A Distributional Study of the Amphibians of the Isthmus of Tehuantepec, México	William Edward Duellman		!ns
-7360	The Tryal of William Penn & William Mead for Causing a Tumult			hr
-75845	The genuine tryal of Dr. Nosmoth, a physician in Pekin: For the murder of the Mandarin Tonwin, treasurer to…			deu
-68414	The tryal of Mr. Daniel Sutton, for the high crime of preserving the lives of His Majesty's liege subjects, by…	Daniel Sutton		h
-35094	The Art of English Poetry (1708)	Edward Bysshe		!o
-17709	La philosophie sociale dans le theatre d'Ibsen	Ossip Lourié	fr	dq
-67924	Les Gueules Noires	Emile Morel	fr	
-60680	La gueuse parfumée: Récits provençaux	Paul Arène	fr	y
-27619	Le Noël des Petits Gueux	Max Du Veuzit	fr	+d
-44602	Turhaa lemmen touhua	William Shakespeare	fi	d
-20022	"Sequil"; Or, Things Whitch Aint Finished in the First	Henry A. Shute		+cu
-57324	The Battle of Tsu-shima	V. I. Semenov		hz
-75280	Metsäpirtissä: Satunäytelmä	Antti Rytkönen	fi	d
-71994	Lauluja	Antti Rytkönen	fi	o
-76125	Matin, Kaisun ja kissan retket: y.m. lastenrunoja	Antti Rytkönen	fi	co
-35656	Risto Rytkönen	Petter Wilhelm Aurén	fi	a
-34584	Hyvä poika ja kelpo sotamies eli Sydän oikeassa paikassa	Franz Hoffmann	fi	ac
-35056	Olli Oivallinen eli "Hyvä kaikkiin kelpaa"	Emanuel Törmälä	fi	a
+45864	La vie en France au moyen âge d'après quelques moralistes du temps	Charles Victor Langlois	fr	+h	
+43123	The Native Races [of the Pacific states], Volume 3, Myths and Languages	Hubert Howe Bancroft		fv	
+22693	A Book of Myths	Jean Lang		fv	3
+21197	Diego Collado's Grammar of the Japanese Language	Diego Collado		h	
+21665	A Brief History of the English Language and Literature, Vol. 2	J. M. D. Meiklejohn		h	
+63701	A Key Into the Language of America, or an Help to the Language of the Natives in That Part of America Called…	Roger Williams		h	
+25604	A Manual of the Malay language	William Edward Maxwell			
+53038	Language: Its Nature, Development and Origin	Otto Jespersen			
+641	The Violet Fairy Book	Andrew Lang		+cfv	
+3027	The Orange Fairy Book	Andrew Lang		+cfv	
+16338	The Homeric Hymns	Andrew Lang		fov	
+29637	Introduction to the study of history	Charles Victor Langlois and Charles Seignobos		h	
+32856	Lectures on the Science of Language	F. Max Müller			
+34902	Basque Legends; With an Essay on the Basque Language	Wentworth Webster		+fv	
+14593	Norse Tales and Sketches	Alexander Lange Kielland		y	
+2435	The Crimson Fairy Book	Andrew Lang		+cfv	
+2832	Myth, Ritual and Religion, Vol. 1 (of 2)	Andrew Lang		frv	
+17451	Sign Language Among North American Indians Compared With That Among Other Peoples And Deaf-Mutes	Garrick Mallery			5
+40096	Encyclopaedia Britannica, 11th Edition, "Independence, Declaration of" to "Indo-European Languages"			h	6
+43661	The Vision and Creed of Piers Ploughman, Volume 2	William Langland		+o	3
+66883	Introduction aux études historiques	Charles Victor Langlois and Charles Seignobos	fr	h	
+3454	The Lilac Fairy Book	Andrew Lang		+fvy	
+3282	The Brown Fairy Book	Andrew Lang		+cfv	
+3206	Moby Multiple Language Lists of Common Words	Grady Ward			
+41975	A Dictionary of the First or Oldest Words in the English Language	Herbert Coleridge		+h	
+35306	Encyclopaedia Britannica, 11th Edition, "English Language" to "Epsom Salts"				
+24583	Langstroth on the Hive and the Honey-Bee: A Bee Keeper's Manual	L. L. Langstroth		ns	
+37806	Encyclopaedia Britannica, 11th Edition, "Franciscans" to "French Language"			hr	
+5430	Preface to a Dictionary of the English Language	Samuel Johnson			
+48470	The Story of Joan of Arc	Andrew Lang		+bhz	3
+39429	Histoire du moyen âge 395-1270	Charles Victor Langlois	fr	h	23
+2733	Romano Lavo-Lil: Word Book of the Romany; Or, English Gypsy Language	George Borrow		+o	
+12621	The Book of Dreams and Ghosts	Andrew Lang		fpvy	
+31935	Sumerian Liturgies and Psalms	Stephen Langdon		fhrv	4
+54482	Dictionnaire de la langue verte	Alfred Delvau	fr		
+45738	Dissertations on the English Language, with Notes, Historical and Critical;	Noah Webster		g	
+46287	The Book of Vagabonds and Beggars, with a Vocabulary of Their Language			h	
+14437	Historical View of the Languages and Literature of the Slavic Nations	Talvj		h	
+52545	The Princess Nobody: A Tale of Fairyland	Andrew Lang		+cfvx	14
+39665	A History of the Gipsies: with Specimens of the Gipsy Language	Walter Simson		h	
+469	The Duchesse of Langeais	Honoré de Balzac		l	
+32326	Tales of Troy and Greece	Andrew Lang		afv	3
+47800	Highways and Byways in the Border	Andrew Lang and John Lang		fhtv	
+30560	Music: An Art and a Language	Walter Raymond Spalding		!j	4
+40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h	
+21933	Much Darker Days	Andrew Lang		eu	
+56613	History of English Literature from "Beowulf" to Swinburne	Andrew Lang			
+3833	Australian Legendary Tales: folk-lore of the Noongahburrahs as told to the Piccaninnies	K. Langloh Parker		+fv	
+21821	The Mark of Cain	Andrew Lang		e	
+35492	Dictionary of the Chinook Jargon, or Indian Trade Language, of the North Pacific Coast			+	
+45724	Social Origins and Primal Law	Andrew Lang and J. J. Atkinson		q	
+2073	The Valet's Tragedy, and Other Studies	Andrew Lang		h	
+74745	The weary blues	Langston Hughes		+!o	
+14080	Custom and Myth	Andrew Lang		fv	
+47981	Langley Memoir on Mechanical Flight, Parts I and II	S. P. Langley and Charles M. Manly		hs	17
+44354	Dictionnaire de nos fautes contre la langue française	Raoul Rinfret	fr		
+12674	Cock Lane and Common-Sense	Andrew Lang		fv	
+18679	Historical Mysteries	Andrew Lang		eh	
+41350	Stories from the Faerie Queen, Told to the Children	Edmund Spenser and Jean Lang		+acfv	
+18279	The composition of Indian geographical names, illustrated from the Algonkin languages	J. Hammond Trumbull			
+46145	The Book of Princes and Princesses	Mrs. Lang		ch	5
+46480	Magic and Religion	Andrew Lang		qr	
+2763	The World's Desire	H. Rider Haggard and Andrew Lang		+fhv	
+14016	John Knox and the Reformation	Andrew Lang		bh	
+45896	The World of Homer	Andrew Lang		h	
+41685	Encyclopaedia Britannica, 11th Edition, "Latin Language" to "Lefebvre, François-Joseph"				
+648	Wild Wales: Its People, Language and Scenery	George Borrow		t	
+74563	A new, practical and easy method of learning the Portuguese language	F. Ahn			
+53094	Outline of the history of the English language and literature			h	
+70957	The treasury of languages: A rudimentary dictionary of universal philology				
+15955	A Short History of Scotland	Andrew Lang		h	
+1054	A Collection of Ballads	Andrew Lang		+fov	
+2563	Memoirs of the Comtesse Du Barry	Etienne-Léon Lamothe-Langon		bh	
+67907	Robinson Crusoe, Told to the Children by John Lang	Daniel Defoe		ac	
+21935	Prince Prigio	Andrew Lang		cfx	5
+43544	The philosophy of life, and philosophy of language, in a course of lectures	Friedrich von Schlegel		q	
+51631	Dictionnaire étymologique, historique et anecdotique des proverbes et des locutions proverbiales de la Langue…	P.-M. Quitard	fr		
+41877	The Lure of the Mississippi	D. Lange		+ah	
+25589	He	Andrew Lang and Walter Herries Pollock		ax	
+37665	Wild Wales: The People, Language, & Scenery	George Borrow		t	
+43926	Dictionnaire du bon langage	N.-J. Carpentier	fr		
+19719	The Art of Writing & Speaking the English Language	Sherwin Cody		!	
+2018	The Library	Andrew Lang			5
+38143	Encyclopaedia Britannica, 11th Edition, "Grasshopper" to "Greek Language"				5
+42910	The Mystery of Mary Stuart	Andrew Lang		bh	3
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+36794	Myth, Ritual And Religion, Vol. 2 (of 2)	Andrew Lang		frv	
+26192	A Handbook of the Cornish Language	Henry Jenner			
+3319	Letters to Dead Authors	Andrew Lang			
+76097	The art of writing & speaking the English language: How to read and what to read	Sherwin Cody		!	
+1594	Essays in Little	Andrew Lang			
+54943	How to teach a foreign language	Otto Jespersen			
+3654	Alfred Tennyson	Andrew Lang		b	
+3819	The Euahlayi Tribe: A Study of Aboriginal Life in Australia	K. Langloh Parker		fv	
+5127	Shakespeare, Bacon, and the Great Unknown	Andrew Lang		h	3
+58650	Introduction to the study of the history of language	Herbert A. Strong and others			
+1631	A Monk of Fife	Andrew Lang		h	
+12353	The Making of Religion	Andrew Lang		hpr	
+25565	Representative Plays by American Dramatists: 1856-1911: The New York Idea	Langdon Elwyn Mitchell		+du	
+52230	Catalogue of the Manuscripts in the Spanish Language in the British Museum. Vol. 4	Pascual de Gayangos and British Museum. Department of Manuscripts			
+74669	The twelve best short stories in the French language				
+64432	Anguish Languish	Howard L. Chace		!fouy	
+1994	Adventures Among Books	Andrew Lang			
+1961	Books and Bookmen	Andrew Lang		u	6
+1991	Old Friends: Essays in Epistolary Parody	Andrew Lang		u	
+10576	The Aeroplane Boys Flight; Or, A Hydroplane Roundup	John Luther Langworthy		ac	
+21337	'That Very Mab'	May Kendall and Andrew Lang		x	
+37396	The Strange Story Book	Mrs. Lang		+acxy	2
+1973	Tales of Troy: Ulysses, the Sacker of Cities	Andrew Lang		fhv	
+7972	Homer and His Age	Andrew Lang		hq	
+41288	Beginners' Book in Language. A Book for the Third Grade	Harry Jewett Jeschke		+c	4
+43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		ht	
+28436	A Handbook of the English Language	R. G. Latham		g	
+19078	The Red Book of Heroes	Mrs. Lang		b	17
+64577	The New Astronomy	S. P. Langley		s	19
+68956	The companions of Pickle	Andrew Lang		bh	
+16358	The English Gipsies and Their Language	Charles Godfrey Leland			
+28570	Astronomy of To-day: A Popular Introduction in Non-Technical Language	Cecil Goodrich Julius Dolmage		s	2
+19435	The mule-bone: a comedy of Negro life in three acts	Langston Hughes and Zora Neale Hurston		+!du	
+54694	International Language and Science	Leopold Pfaundler von Hadermur and others		s	
+3138	Ballades & Rhymes from Ballades in Blue China and Rhymes a la Mode	Andrew Lang		o	
+44897	Grammar of the New Zealand language (2nd edition)	Robert Maunsell			
+53331	Lexique comparé de la langue de Molière et des écrivains du XVIIe siècle	F. Génin	fr		
+57992	Des variations du langage français depuis le XIIe siècle	F. Génin	fr		
+73585	Introduction to the science of language, Volume 1 (of 2)	A. H. Sayce			
+14419	Grammatical Sketch of the Heve Language	Buckingham Smith			
+15864	Garman and Worse: A Norwegian Novel	Alexander Lange Kielland			
+43726	The Days of Auld Lang Syne	Ian Maclaren		+u	
+23596	Dictionnaire grammatical du mauvais langage	Étienne Molard	fr	+	
+47371	First Lessons in the Maori Language, with a Short Vocabulary	W. L. Williams			
+24679	Lilith: The legend of the first woman	Ada Langworthy Collier		+fov	
+45716	The Life of Our Lord in Simple Language for Little Children			+cr	4
+6652	The Humorous Poetry of the English Language; from Chaucer to Saxe			ou	
+31033	James VI and the Gowrie Mystery	Andrew Lang		h	4
+16737	International Language, Past, Present & Future	Walter John Clark			
+14576	Modern Mythology	Andrew Lang		fv	
+45173	Ballades and Verses Vain	Andrew Lang		o	
+58205	The Frontiers of Language and Nationality in Europe	Leon Dominian		h	14
+15571	Mary Cary: "Frequently Martha"	Kate Langley Bosher		+c	
+738	The Puzzle of Dickens's Last Plot	Andrew Lang			
+72521	Astronomy in a nutshell: The chief facts and principles explained in popular language for the general reader…	Garrett Putman Serviss		s	9
+35815	The International Auxiliary Language Esperanto: Grammar & Commentary	George Cox			
+37407	William Blake: A Study of His Life and Art Work	Irene Langridge		bjo	8
+1060	Grass of Parnassus	Andrew Lang		o	
+1645	Rhymes a la Mode	Andrew Lang		o	
+56545	L'Alfabet européen appliqué aux langues asiatiques	C.-F. Volney	fr		3
+34595	The English Language	R. G. Latham		h	
+51908	In Indian Tents	Abby Langdon Alger		+fv	
+15672	Dictionary of the Chinook Jargon, or, Trade Language of Oregon	George Gibbs		+h	
+7019	For Auld Lang Syne: A Book of Friendship				
+21934	The Gold Of Fairnilee	Andrew Lang		+afhv	3
+11145	The Discovery of Yellowstone Park	Nathaniel Pitt Langford		aht	
+45363	The Secret of the Totem	Andrew Lang			
+3229	Helen of Troy	Andrew Lang		fov	
+6807	Pickle the Spy; Or, the Incognito of Prince Charles	Andrew Lang		hz	
+62598	An essay on the origin of language, based on modern researches, and especially on the works of M. Renan	F. W. Farrar			
+67517	Apes and Monkeys: Their Life and Language	R. L. Garner		ns	6
+42443	Vadertje Langbeen	Jean Webster	nl	+cl	
+44466	The First Man-Carrying Aeroplane Capable of Sustained Free Flight: Langley's Success as a Pioneer in Aviation	Albert Francis Zahm		bh	
+4088	Sir Walter Scott and the Border Minstrelsy	Andrew Lang		fv	
+48902	Sidsel Langröckchen	Hans Aanrud	de	ac	
+77844	Haut-Sénégal-Niger (Soudan français), Tome 1 (de 3): le pays, les peuples, les langues	Maurice Delafosse	fr		5
+2444	Oxford	Andrew Lang		h	4
+40469	An Historical Summary of the Post Office in Scotland	T. B. Lang		h	
+64135	Vigilante Days and Ways	Nathaniel Pitt Langford		hz	3
+17042	Illustration of the Method of Recording Indian Languages	James Owen Dorsey and others		fv	
+1395	Letters on Literature	Andrew Lang			
+46961	The Principles of Language-Study	Harold E. Palmer			
+44084	Langs lijnen van geleidelijkheid	Louis Couperus	nl	+	
+46546	Method in the Study of Totemism	Andrew Lang			
+2022	Angling Sketches	Andrew Lang		u	
+30530	Skipper Worse	Alexander Lange Kielland			
+16225	Music as a Language: Lectures to Music Students	Ethel Home		j	
+5762	Grammar and Vocabulary of the Lau Language, Solomon Islands	W. G. Ivens		+	
+21256	Travels through the South of France and the Interior of Provinces of Provence and Languedoc in the Years 1807…	lieutenant-colonel Pinkney		ht	
+38684	Parson Kelly	A. E. W. Mason and Andrew Lang		+ahu	
+51597	Gourmet	Allen Kim Lang		xy	
+18526	Eating in Two or Three Languages	Irvin S. Cobb		tu	
+45793	Momus Triumphans: or, the Plagiaries of the English Stage (1688[1687])	Gerard Langbaine		d	
+24567	Blind Man's Lantern	Allen Kim Lang		+x	
+68127	Stories from the Iliad; Or, the siege of Troy	Jean Lang		+cfv	
+14416	Stories of the Border Marches	John Lang and Jean Lang		fhv	
+21994	Prince Ricardo of Pantouflia: Being the Adventures of Prince Prigio's Son	Andrew Lang		+acfx	3
+2422	Introduction to the Compleat Angler	Andrew Lang		b	
+13984	In the Wrong Paradise, and Other Stories	Andrew Lang		ay	
+31766	Five Hundred Mistakes of Daily Occurrence in Speaking, Pronouncing, and Writing the English Language…	Walton Burgess			
+51824	World in a Bottle	Allen Kim Lang		x	
+43349	An Irishman's Difficulties with the Dutch Language	J. Irwin Brown		tu	
+32552	American Languages, and Why We Should Study Them	Daniel G. Brinton		h	
+14898	In the Amazon Jungle: Adventures in Remote Parts of the Upper Amazon River, Including a Sojourn Among Cannibal…	Algot Lange		abt	
+2566	How to Fail in Literature: A Lecture	Andrew Lang		u	
+1855	Ban and Arriere Ban: A Rally of Fugitive Rhymes	Andrew Lang		+o	
+26529	The Dakotan Languages, and Their Relations to Other Languages	A. W. Williamson			
+1746	New Collected Rhymes	Andrew Lang		+o	
+24756	The Story of General Gordon	Jean Lang		bhz	
+49514	Literature of the Indian Languages	Henry Rowe Schoolcraft		h	
+41534	Langford of the Three Bars	Kate Boyles Bingham and Virgil D. Boyles		+!a	
+76014	The dinky ducklings	Lang Campbell		+ac	3
+44702	Reminiscences of a Prisoner of War and His Escape	Daniel Avery Langworthy		+bhz	
+69969	The golden whales of California, and other rhymes in the American language	Vachel Lindsay		o	
+68675	La Provence: Usages, coutumes, idiomes depuis les origines; le Félibrige et son action sur la langue…	Henri Oddo	fr	h	3
+52605	Eine langweilige Geschichte: Aus den Aufzeichnungen eines alten Mannes	Anton Pavlovich Chekhov	de		
+16529	Lost Leaders	Andrew Lang		t	
+19087	The King Nobody Wanted	Norman F. Langford		+hr	4
+20902	The Clyde Mystery	Andrew Lang		fv	
+75066	Lars Porsena: or, the future of swearing and improper language	Robert Graves		!	
+78843	Anthologie féminine: Anthologie des femmes écrivains, poètes et prosateurs, depuis l'origine de la langue…	Louise d' Alq	fr		
+69747	The gold rock of the Chippewa	D. Lange		+ah	
+68251	Van pool tot pool: Mijn 75000 kilometer lange reis verteld aan alle jongens en meisjes	Sven Anders Hedin	nl	at	8
+64554	The Etymology and Syntax of the English Language Explained and Illustrated	Alexander Crombie			
+69802	L'Anglais mangeur d'opium	Thomas De Quincey	fr	b	
+51160	XXXII Ballades in Blue China [1885]	Andrew Lang		o	
+68517	Auld lang syne	F. Max Müller		b	
+52429	Fifteen Institute Lessons in Language, Arithmetic, and U.S. History	William Francis Lewis Sanders		h	
+23276	The White Rose of Langley	Emily Sarah Holt		+h	
+14121	Langs den Congo tot Brazzaville	A. Kloos	nl	ht	
+38444	A Discourse Being Introductory to his Course of Lectures on Elocution and the English Language (1759)	Thomas Sheridan		h	
+19807	Sketch of Grammar of the Chippeway Languages	John Summerfield			
+17594	Lectures on Language, as Particularly Connected with English Grammar.	William Stevens Balch		g	
+31351	A Record of Study in Aboriginal American Languages	Daniel G. Brinton			
+18818	On the Evolution of Language	John Wesley Powell			
+12969	L'auberge de l'ange gardien	Sophie Ségur	fr	+c	
+19483	La manière de bien traduire d'une langue en aultre	Etienne Dolet	fr		
+31273	The Arawack Language of Guiana in its Linguistic and Ethnological Relations	Daniel G. Brinton		h	
+62126	Captivating Bible Stories for Young People, Written in Simple Language	Charlotte M. Yonge		+cr	27
+67150	"Bobbie", a Story of the Confederacy	Kate Langley Bosher		h	
+38660	Observations grammaticales sur quelques articles du Dictionnaire du mauvais langage	Guy-Marie Deplace	fr		
+45586	Auld Lang Syne: Selections from the Papers of the "Pen and Pencil Club"			o	
+14723	How It Happened	Kate Langley Bosher		+	
+10698	The Aeroplane Boys on the Wing; Or, Aeroplane Chums in the Tropics	John Luther Langworthy		ac	
+49939	Paul Nicolay: Elämänkuvaus	Margareta Langenskjöld	fi	!bhr	
+59054	My Two Countries	Nancy Witcher Langhorne Astor Astor		!b	
+67185	The Bird Boys' Aeroplane Wonder; Or, Young Aviators on a Cattle Ranch	John Luther Langworthy		ac	
+18978	The Wiradyuri and Other Languages of New South Wales	R. H. Mathews			
+65421	Esthétique de la langue française	Remy de Gourmont	fr		
+61245	Sir Walter Scott	Andrew Lang		b	
+31462	Oliver Goldsmith	E. S. Lang Buckland		b	
+17031	The Disentanglers	Andrew Lang		+u	
+53978	Veien til Skjønhed, Sundhed og et Langt Liv	Boyd Laynard	no		
+74860	Elsie: a Christmas story	Alexander Lange Kielland			
+20167	Nieuw-Guinee en de exploratie der "Meervlakte"	J. W. Langeler and L. A. C. M. Doorman	nl	ht	5
+65126	An Eel by the Tail	Allen Kim Lang		xy	
+12602	Contes, anecdotes et récits Canadiens dans le langage du terroir	Aristide Filiatreault	fr	fuvy	
+61827	Langs de Zuiderzee	Jac. P. Thijsse	nl	t	20
+55834	Arbeiders: Roman	Alexander Lange Kielland	nl		
+70067	Cheese and its economical uses in the diet	C. F. Langworthy and Caroline Louisa Hunt		k	
+8819	In Troubadour-Land: A Ramble in Provence and Languedoc	S. Baring-Gould		t	
+64369	Le Mont Saint-Michel, son histoire et sa légende	Joséphine Amory de Langerack	fr	fhv	
+16207	Adèle Dubois: a story of the lovely Miramichi Valley in New Brunswick	Mary Langdon Bradbury Savage			
+22031	The Airplane Boys among the Clouds; Or, Young Aviators in a Wreck	John Luther Langworthy		ac	
+38913	Manuel des difficultés les plus communes de la langue française, adapté au jeune âge et suivi d'un recueil de…	Thomas Maguire	fr	c	
+63947	Rue and Roses	Angela Langer			
+39182	Jaakoppi	Alexander Lange Kielland	fi		
+6075	Miss Gibbie Gault	Kate Langley Bosher		+	
+61081	Cinderella Story	Allen Kim Lang		ux	
+10069	Account of the Romansh Language	Joseph Planta		h	
+52769	A True Account of the Voyage of the Nottingham-Galley of London,	Christopher Langman and others		ah	
+74934	Poems of evolution	Langdon Smith		o	
+48493	Langs de kust van Afrika	Alphonse Jean René Fleuriot de Langle	nl	ht	3
+36646	The Philosophic Grammar of American Languages, as Set Forth by Wilhelm von Humboldt	Daniel G. Brinton		q	
+69183	Langs den Nijl: Herinneringen eener reis in Egypte		nl	t	4
+59363	Ecology on Rollins Island	Varley Lang		+x	
+24864	The Great Potlatch Riots	Allen Kim Lang		ux	
+41193	Työmiehiä: Romaani	Alexander Lange Kielland	fi		
+16946	Kitty Canary: A Novel	Kate Langley Bosher		l	
+15426	Pixy's Holiday Journey	George Lang		+ac	
+58660	Pussy and Her Language	Marvin R. Clark and Alphonse Leon Grimaldi		nu	
+61294	The Cruise of the Little Dipper, and Other Fairy Tales	Susanne K. Langer		+!cfv	4
+61316	The Chemically Pure Warriors	Allen Kim Lang		xz	
+77027	A brief summary in plain language of the most important laws concerning women: together with a few…	Barbara Leigh Smith Bodichon		h	
+78985	An introduction to philology: (the science of language)	Clement Wood			
+12972	People Like That: A Novel	Kate Langley Bosher		+	
+73937	I, gardener	Allen Kim Lang		+exy	
+59321	Kutnar, Son of Pic	George Langford		+a	
+71814	The railhead at Kysyl Khoto	Allen Kim Lang		x	
+62690	La città italiana nell'alto Medio Evo: Il periodo langobardo-franco	Guido Mengozzi	it	h	
+71991	A boy's text book on gas engines: a book for boys describing and explaining in simple language the automobile…	Fay Leone Faurote			10
+33105	Hymns in the Chinook Jargon Language	Myron Eells		+jr	
+15649	A philosophicall essay for the reunion of the languages: or, The art of knowing all by the mastery of one	Pierre Besnier		q	
+67887	A lángban álló szigettenger	Jules Verne	hu	ah	15
+58198	Pic the Weapon-Maker	George Langford		+ah	
+64640	Machine of Klamugra	Allen Kim Lang		x	
+73868	Box-garden	Allen Kim Lang		+xy	
+57919	Dictionnaire critique et raisonné du langage vicieux ou réputé vicieux	de Cancarnaux Platt	fr		
+34711	The Life of Roger Langdon, Told by himself. With additions by his daughter Ellen.	Roger Langdon and Ellen Langdon		b	
+31849	Langs Rotte, Maas en Schie. I.	J. M. Droogendijk and J. S. Verburg	nl	h	9
+12971	The Man in Lonely Land	Kate Langley Bosher		+l	
+50942	Myrkkyä	Alexander Lange Kielland	fi		
+36697	Revisiting the Earth	James Langdon Hill			
+21866	The Gundungurra Language	R. H. Mathews			
+71708	The Bird boys: Or, the young sky pilots' first air voyage	John Luther Langworthy		+ac	
+63931	Guest Expert	Allen Kim Lang		xy	
+69663	Yhteiskunnan hylkäämä: Langenneen naisen päiväkirja	Margarete Böhme	fi		
+61633	Der Klausenhof: Roman	Angela Langer	de	+	
+77926	Salmagundi: or, The whimwhams and opinions of Launcelot Langstaff, esq., and others	William Irving and others			6
+68358	Underground Movement	Allen Kim Lang		+x	
+72834	Langs Slingerpaden: een verhaal uit de Berkelstreek	H. J. Krebbers	nl		
+64737	Les femmes et le langage	Remy de Gourmont	fr	q	
+15024	"Sämre folk": En berättelse	Ina Lange	sv	+	
+60791	The War with Russia; Its Origin and Cause	John Alfred Langford		hz	
+16061	Op de olifantenjacht in Oeganda	Langsdorff	nl	aht	
+65292	Teräshermoinen mies: Seikkailukertomus Villistä Lännestä	Kurt Lange	fi	a	
+31531	O Sprawie Glodowej W Galicyi 1866	Karol Langie	pl	h	
+28664	Langsam-Schnellzüge in Österreich	Ignotus	de	h	
+62380	Stromaufwärts: Aus einem Frauenleben	Angela Langer	de	b	
+73449	Drie blyspelen	Pieter Langendijk	nl	+du	
+66797	Idisa: eine thüringisch-fränkische Sage für unsere Jugend	Heinrich Langbein	de	acfv	
+64600	Kalkkarokäärme	Kurt Lange	fi	ae	
+62723	Elämän langat	Anna Baadsgaard	fi		
+15932	The Literature of the Ancient Egyptians	E. A. Wallis Budge		fhv	
+9914	The Babylonian Legends of the Creation	E. A. Wallis Budge		+fv	
+26408	A Budget of Paradoxes, Volume II	Augustus De Morgan		mqu	
+11277	Egyptian Ideas of the Future Life	E. A. Wallis Budge		hr	
+48649	The Rosetta Stone	E. A. Wallis Budge		h	
+7096	The Babylonian Story of the Deluge as Told by Assyrian Tablets from Nineveh	E. A. Wallis Budge		fhrv	
+53323	Evenings at Home; Or, The Juvenile Budget Opened	John Aikin and Mrs. Barbauld		cy	4
+18764	Life in Morocco and Glimpses Beyond	Budgett Meakin		t	4
+29419	The Book of Anecdotes and Budget of Fun;			uy	
+52298	Budge & Toddie; Or, Helen's Babies at Play	John Habberton		cu	3
+54530	The knife-grinder's budget of pictures & poetry, for boys and girls			co	
+40113	The Flags of the World: Their History, Blazonry, and Associations	F. Edward Hulme		hj	10
+39783	Canzoni & Ripostes	Ezra Pound and T. E. Hulme		+!o	
+34176	Proverb Lore	F. Edward Hulme			15
+45671	Myth-Land	F. Edward Hulme		fv	
+53624	Art-Studies from Nature, as Applied to Design	F. Edward Hulme and others		jn	24
+51522	Leather for Libraries	E. Wyndham Hulme and others		h	
+48119	Hulme's Journal, 1818-19; Flower's Letters from Lexington and the Illinois, 1819; Flower's Letters from the…	Thomas Hulme and others		ht	
+77830	Natural history, lore and legend: Being some few examples of quaint and by-gone beliefs gathered in from…	F. Edward Hulme			
+57471	A Settler's 35 Years' Experience in Victoria, Australia	E. Hulme		bht	
+30765	News writing: The gathering , handling and writing of news stories	M. Lyle Spencer		!	
+30623	The Missourian	Eugene P. Lyle		!ah	
+70808	Edith Lyle: A novel	Mary Jane Holmes			
+35307	Jasper Lyle	Mrs. Ward		a	
+40299	Memorie di un vecchio carbonaro ravegnano	Primo Uccellini	it	bh	
+78226	La région du Tchad et du Ouadaï; études ethnographiques, dialecte Toubou, Tome 1 (de 2)	Henri Carbou	fr	!	
+27298	Marvel Carbureter and Heat Control				
+3546	The Eureka Stockade	Raffaello Carboni		bh	
+16396	A Conspiracy of the Carbonari	L. Mühlbach		h	
+21223	The Carbonels	Charlotte M. Yonge		h	
+78227	La région du Tchad et du Ouadaï; études ethnographiques, dialecte Toubou, Tome 2 (de 2)	Henri Carbou	fr	!	
+28372	La carbonaria	Giambattista della Porta	it	du	
+58749	Inducements to the Colored People of the United States to Emigrate to British Guiana	Richard Hildreth and Edward Carbery		ht	
+45764	Harper's New Monthly Magazine, Vol. V, No. XXV, June, 1852				3
+60511	The American Practitioner and News. Vol. XXV. No. 3. Feb. 1, 1898				
+68486	The Kobzar of the Ukraine	Taras Shevchenko		+o	2
+78316	Taras Shevchenko, the poet of Ukraine: selected poems	Taras Shevchenko		!	
+42247	Nuts to crack; or Quips, quirks, anecdote and facete of Oxford and Cambridge Scholars	Richard Gooch		hu	
+26647	Nuts for Future Historians to Crack			bh	
+11130	Greek in a Nutshell	James Strong		+	
+65563	Nuts in Family Meals: A Guide for Consumers	United States. Agricultural Research Service. Consumer and Food Economics Research Division		k	
+39662	The Magic Nuts	Mrs. Molesworth		+acx	
+31685	Nuts and Nutcrackers	Charles Lever		u	2
+16616	The Nuts of Knowledge: Lyrical Poems Old and New	George William Russell		o	
+69528	Nuts to crack: A galaxy of puzzles, riddles, conundrums, etc.			+u	
+18189	Growing Nuts in the North	Carl Weschcke		!n	
+31481	Tales from the Lands of Nuts and Grapes (Spanish and Portuguese Folklore)	Charles Sellers		fvy	
+43807	Little Bessie, the careless girl, or, Squirrels, nuts, and water-cresses	Josephine Franklin		+c	
+5591	The Nuts: A Christmas Story for my Children and Grandchildren	Georg Ebers		c	
+9322	The Nation in a Nutshell	George M. Towle		h	
+19038	English walnuts: What you need to know about planting, cultivating and harvesting this most delicious of nuts			!ns	
+15633	Etimología de los Nombres de Razas de Filipinas	T. H. Pardo de Tavera	es		
+44529	Dulce Nombre (Novela)	Concha Espina	es		
+15757	Consideraciones Sobre el Origen del Nombre de los Números en Tagalog	T. H. Pardo de Tavera	es		
+62211	Nuevas investigaciones sobre el origen del nombre América	Jules Marcou	es	h	
+27936	Histoire des nombres et de la numération mécanique	Jacomy-Régnier	fr	hmq	
+38440	A Distributional Study of the Amphibians of the Isthmus of Tehuantepec, México	William Edward Duellman		!ns	
+7360	The Tryal of William Penn & William Mead for Causing a Tumult			hr	
+75845	The genuine tryal of Dr. Nosmoth, a physician in Pekin: For the murder of the Mandarin Tonwin, treasurer to…			deu	
+68414	The tryal of Mr. Daniel Sutton, for the high crime of preserving the lives of His Majesty's liege subjects, by…	Daniel Sutton		h	
+35094	The Art of English Poetry (1708)	Edward Bysshe		!o	
+17709	La philosophie sociale dans le theatre d'Ibsen	Ossip Lourié	fr	dq	
+67924	Les Gueules Noires	Emile Morel	fr		8
+60680	La gueuse parfumée: Récits provençaux	Paul Arène	fr	y	
+27619	Le Noël des Petits Gueux	Max Du Veuzit	fr	+d	
+44602	Turhaa lemmen touhua	William Shakespeare	fi	d	
+20022	"Sequil"; Or, Things Whitch Aint Finished in the First	Henry A. Shute		+cu	
+57324	The Battle of Tsu-shima	V. I. Semenov		hz	
+75280	Metsäpirtissä: Satunäytelmä	Antti Rytkönen	fi	d	
+71994	Lauluja	Antti Rytkönen	fi	o	
+76125	Matin, Kaisun ja kissan retket: y.m. lastenrunoja	Antti Rytkönen	fi	co	
+35656	Risto Rytkönen	Petter Wilhelm Aurén	fi	a	
+34584	Hyvä poika ja kelpo sotamies eli Sydän oikeassa paikassa	Franz Hoffmann	fi	ac	
+35056	Olli Oivallinen eli "Hyvä kaikkiin kelpaa"	Emanuel Törmälä	fi	a	

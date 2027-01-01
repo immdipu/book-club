@@ -1,280 +1,280 @@
 lets-read/c8738f18-e21a-4d77-b1e4-73c0cf2a86e2	Kailari	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/c8738f18-e21a-4d77-b1e4-73c0cf2a86e2/कैलारी_eng_PORTRAIT_V12024.04.03T133633+0000.pdf	https://letsread-images.hamropatro.com/ixJUFQ_SgQ4MeVDf_ZXPycANtDg=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/88230445-22e1-40cf-b1e7-2e9ef20790d7.jpg
-12178	Tuuli ja tähkä ynnä muita runoja	Uuno Kailas	fi	o
-16652	Yrjänä Kailanen ja hänen poikansa	Gustaf Schröder	fi	ah
-13428	Valitut teokset 1910-1922	Eino Kaila	fi	!q
-72899	Paljain jaloin: Runoja	Uuno Kailas	fi	o
-71684	Silmästä silmään: Runoja	Uuno Kailas	fi	o
-71648	Purjehtijat	Uuno Kailas	fi	o
+12178	Tuuli ja tähkä ynnä muita runoja	Uuno Kailas	fi	o	
+16652	Yrjänä Kailanen ja hänen poikansa	Gustaf Schröder	fi	ah	
+13428	Valitut teokset 1910-1922	Eino Kaila	fi	!q	
+72899	Paljain jaloin: Runoja	Uuno Kailas	fi	o	
+71684	Silmästä silmään: Runoja	Uuno Kailas	fi	o	
+71648	Purjehtijat	Uuno Kailas	fi	o	
 lets-read/ee35f96f-8ff0-4542-bb9c-eefa3c75f776	Cricket at the Zoo	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/ee35f96f-8ff0-4542-bb9c-eefa3c75f776/Cricket-at-the-Zoo__PORTRAIT_V12024.04.03T181202+0000.pdf	https://letsread-images.hamropatro.com/VYTUWyn0K_eVPZPcdMWMSKE3LJw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/53104153-c377-4cc8-ad8f-b81813e7134b.jpg
-678	The Cricket on the Hearth: A Fairy Tale of Home	Charles Dickens		
-3490	The Admirable Crichton	J. M. Barrie		+du
-20795	The Cricket on the Hearth	Charles Dickens		
-52022	The Cricket Field: Or, the History and Science of the Game of Cricket	James Pycroft		h
-52684	Cricket	A. G. Steel and R. H. Lyttelton		h
-21948	Little Busybodies: The Life of Crickets, Ants, Bees, Beetles, and Other Busybodies	Jeannette Augustus Marks and Julia Moody		+!cns
-24513	Cricket at the Seashore	Elizabeth Weston Timlow		+c
-50373	Cricket			h
-13167	More Cricket Songs	Norman Gale		o
-47844	The Young Collector's Handbook of Ants, Bees, Dragon-flies, Earwigs, Crickets, and Flies	W. Harcourt Bath		n
-47354	Cricket Songs	Norman Gale		+ou
-48468	A "Bawl" for American Cricket	Jones Wister		
-55472	Ski-running	D. M. M. Crichton Somerville and Willi Rickmer Rickmers		!
-33173	A Thief in the Night: Further adventures of A. J. Raffles, Cricketer and Cracksman	E. W. Hornung		ae
-25943	The tale of Chirpy Cricket	Arthur Scott Bailey		+c
-43162	Hugh Crichton's Romance	Christabel R. Coleridge		l
-67430	Cricket	Elizabeth Weston Timlow		+c
-17343	Brendan's Fabulous Voyage	John Patrick Crichton-Stuart Bute		fhrv
-58702	The Cricket of Abel, Hirst, and Shrewsbury			
-7856	The Cheerful Cricket and Others	Jeannette Augustus Marks		+!cy
-73075	Willow the king: The story of a cricket match	J. C. Snaith		+u
-66091	Eunice and Cricket	Elizabeth Weston Timlow		c
-37147	The Cricket's Friends: Tales Told by the Cricket, Teapot, and Saucepan	Virginia W. Johnson		acy
-78602	A whizzer on Willer Crick	W. C. Tuttle		!
-25759	Lives of the Most Eminent Painters Sculptors and Architects, Vol. 02 (of 10)	Giorgio Vasari		bhj
-28421	Lives of the Most Eminent Painters Sculptors and Architects, Vol. 05 (of 10)	Giorgio Vasari		bhj
-26860	Lives of the Most Eminent Painters Sculptors and Architects, Vol. 03 (of 10)	Giorgio Vasari		bhj
-31938	Lives of the most Eminent Painters Sculptors and Architects, Vol. 08 (of 10)	Giorgio Vasari		bhj
-28422	Lives of the most Eminent Painters Sculptors and Architects, Vol. 06 (of 10)	Giorgio Vasari		bhj
-33203	Lives of the most Eminent Painters Sculptors and Architects, Vol. 10 (of 10)	Giorgio Vasari		bhj
-73397	Vasari on technique: Being the introduction to the three arts of design, architecture, sculpture, and…	Giorgio Vasari		j
-31845	Lives of the most Eminent Painters Sculptors and Architects, Vol. 07 (of 10)	Giorgio Vasari		bhj
-22458	The Swedish Revolution Under Gustavus Vasa	Paul Barron Watson		bh
-21212	The Lives of the Painters, Sculptors & Architects, Volume 1 (of 8)	Giorgio Vasari		bhj
-17754	Gustavus Vasa	William Sidney Walker		ho
-38707	Wackenroders "Herzensergießungen eines kunstliebenden Klosterbruders" in ihrem Verhältnis zu Vasari	Ernst Dessauer	de	jq
-20942	Vasárnapi Könyv. 1914. Első félév 10. füzet		hu	hi
-30060	Vasárnapi Könyv. 1914. Első félév 9. füzet		hu	hi
-30430	Vasárnapi Könyv. 1914. Első félév 15. füzet		hu	hns
-30346	Vasárnapi Könyv. 1914. Első félév 12. füzet		hu	
-30163	Vasárnapi Könyv. 1916. Első félév 20. füzet		hu	hir
-34726	Vasárnapi Könyv. 1914. Első félév 17. füzet		hu	bis
-22431	Dave Darrin on Mediterranean Service; or, With Dan Dalzell on European Duty	H. Irving Hancock		+a
-55824	From Dan to Beersheba	John Philip Newman		hrt
-53345	Dan, the Newsboy	Horatio Alger		+a
-20224	The Invisible Government	Dan Smoot		!
-74667	History of the big bonanza: an authentic account of the discovery, history, and working of the world-renowned…	Dan De Quille		
-69928	My fight for Irish freedom	Dan Breen		!bhz
-40721	Dan Carter and the Cub Honor	Mildred A. Wirt		+!c
-41260	Dan Carter-- Cub Scout	Mildred A. Wirt		+!ac
-40722	Dan Carter and the Great Carved Face	Mildred A. Wirt		+!ac
-41259	Dan Carter and the Haunted Castle	Mildred A. Wirt		+!ac
-9314	The Calling of Dan Matthews	Harold Bell Wright		+
-41261	Dan Carter and the Money Box	Mildred A. Wirt		+!ace
-60584	Aromatics and the Soul: A Study of Smells	Dan McKenzie		ps
-10134	John Wesley, Jr.	Dan B. Brummitt		+r
-41262	Dan Carter, Cub Scout, and the River Camp	Mildred A. Wirt		+!ace
-18317	David Ramms arv	Dan Andersson	sv	
-64699	A History of the Comstock Silver Lode & Mines	Dan De Quille		hz
-68436	Only a farm boy; or, Dan Hardy's rise in life	Frank V. Webster		+c
-16742	Dan Merrithew	Lawrence Perry		+a
-36232	The Shooting of Dan McGrew, A Novel. Based on the Famous Poem of Robert Service	Marvin Dana and Robert W. Service		+!
-62599	The Adventures of Diggeldy Dan	Edwin P. Norwood		+acx
-59399	The Ayenbite of Inwyt (Remorse of Conscience)	Dan Michel and d'Orléans Laurent		+hqr
-75098	Hooking a sky ride	Dan Morrissey		ay
-31788	The Double Spy	Dan T. Moore		+x
-68698	Dick and Dr. Dan; Or, the boy monster hunters of the Bad Lands	C. Little		+ac
-32547	Essays in Radical Empiricism	William James		!q
-59134	The historians' history of the world in twenty-five volumes, volume 07: the history of the later Roman Empire			h
-56836	The Foundation of the Ottoman Empire; a history of the Osmanlis up to the death of Bayezid I (1300-1403)	Herbert Adams Gibbons		h
-58119	The Destruction of the Greek Empire and the Story of the Capture of Constantinople by the Turks	Edwin Pears		hz
-1397	The Ruins; Or, Meditation on the Revolutions of Empires and the Law of Nature	C.-F. Volney		hq
-76054	The government of the Ottoman Empire in the time of Suleiman the Magnificent	Albert Howe Lybyer		h
-48966	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 1	Theodor Mommsen		h
-37756	The Byzantine Empire	Charles Oman		h
-44101	The Holy Roman Empire	James Bryce Bryce		h
-69630	The treatment of Armenians in the Ottoman Empire			!hz
-39092	The Conflict of Religions in the Early Roman Empire	T. R. Glover		hr
-27787	The American Empire	Scott Nearing		!h
-12400	Bismarck and the Foundation of the German Empire	James Wycliffe Headlam		bhz
-54038	The life and times of Cleopatra, Queen of Egypt: a study in the origin of the Roman Empire	Arthur E. P. Brome Weigall		bh
-49483	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 2	Theodor Mommsen		h
-49540	Days to Remember: The British Empire in the Great War	John Buchan and Henry John Newbolt		hz
-16167	The Seven Great Monarchies Of The Ancient Eastern World, Vol 7: The Sassanian or New Persian Empire	George Rawlinson		h
-52588	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 1	A. T. Mahan		hz
-66609	Augustus: The Life and Times of the Founder of the Roman Empire	Evelyn S. Shuckburgh		bh
-58124	The historians' history of the world in twenty-five volumes, volume 06: the early Roman Empire			h
-51338	L'autre monde; ou, Histoire comique des Etats et Empires de la Lune	Cyrano de Bergerac	fr	qux
-45099	The Rise of the Russian Empire	Saki		h
-19255	Deeds that Won the Empire	W. H. Fitchett		hz
-20110	Canada: the Empire of the North	Agnes C. Laut		h
-46481	The Turkish Empire, Its Growth and Decay	G. Shaw-Lefevre Eversley		hz
-15269	The Empire of Russia: From the Remotest Periods to the Present Time	John S. C. Abbott		h
-71150	Schools of Gaul in the last century of the Western Empire: A study of pagan and Christian education in the…	T. J. Haarhoff		!h
-45498	History of the Union Jack and Flags of the Empire	Barlow Cumberland		h
-41391	Constantinople: The Story of the Old Capital of the Empire	William Holden Hutton		h
-57554	The Comedy & Tragedy of the Second Empire	Edward Legge		h
-46235	The Passing of the Turkish Empire in Europe	B. Granville Baker		!h
-61419	The Empire and the Papacy, 918-1273	T. F. Tout		h
-65978	Champions of the fleet: Captains and men-of-war and days that helped to make the empire	Edward Fraser		hz
-52589	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 2	A. T. Mahan		hz
-16070	The Empire of Austria; Its Rise and Present Power	John S. C. Abbott		hz
-53829	Pagan Ideas of Immortality During the Early Roman Empire	Clifford Herschel Moore		hqr
-73203	History of the Moorish Empire in Europe, Vol. 1 (of 3)	S. P. Scott		h
-54823	The Campaign of Sedan: The Downfall of the Second Empire, August-September 1870	George Hooper		hz
-1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		h
-40243	The Hittites: The story of a forgotten empire	A. H. Sayce		h
-18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ah
-24091	Despoilers of the Golden Empire	Randall Garrett		!x
-38508	Empires and Emperors of Russia, China, Korea, and Japan	Péter Vay		ht
-10581	Uncle Bernac: A Memory of the Empire	Arthur Conan Doyle		h
-77637	Napoleon and Josephine: The rise of the empire	Walter Geer		
-3779	The world war: a history of the nations and empires involved and a study of the events culminating in the…	Logan Marshall		hz
-47347	Empire Partnership	John Wesley Dafoe		h
-73214	History of the Moorish Empire in Europe, Vol. 2 (of 3)	S. P. Scott		hz
-68703	Constantine the Great: The reorganization of the Empire and the triumph of the Church	John B. Firth		bh
-73492	History of the Moorish Empire in Europe, Vol. 3 (of 3)	S. P. Scott		h
-70589	Tarzan and the lost empire	Edgar Rice Burroughs		ax
-613	The Constitution of the Empire of Japan, 1889	Japan		h
-27931	Les Ruines, ou méditation sur les révolutions des empires	C.-F. Volney	fr	hq
-38721	The Roman Empire in the Light of Prophecy	W.E. Vine		hr
-28215	Empire	Clifford D. Simak		+!x
-60086	The Boy Travellers in The Russian Empire	Thomas Wallace Knox		acht
-3157	The Path of Empire: A Chronicle of the United States as a World Power	Carl Russell Fish		h
-8532	Andivius Hedulio: Adventures of a Roman Nobleman in the Days of the Empire	Edward Lucas White		ah
-60151	Annals of the Turkish Empire, from 1591 to 1659	Mustafa Naima		h
-71422	The pioneer West: Narratives of the westward march of empire			h
-40838	The Empire Makers: A Romance of Adventure and War in South Africa	Hume Nesbit		ah
-44564	History of the Kingdom of Siam and of the revolutions that have caused the overthrow of the empire, up to A.D…	F. H. Turpin		h
-47842	Queen Moo's Talisman: The Fall of the Maya Empire	Alice D. Le Plongeon		fhov
-73120	An account of the empire of Marocco, and the districts of Suse and Tafilelt; compiled from miscellaneous…	James Grey Jackson		ht
-6673	Young Knights of the Empire : Their Code, and Further Scout Yarns	Robert Stephenson Smyth Baden-Powell Baden-Powell of Gilwell		c
-54766	The Traitor: A Story of the Fall of the Invisible Empire	Thomas Dixon		+h
-41698	A Prince of Anahuac: A Histori-traditional Story Antedating the Aztec Empire	James A. Porter		h
-63148	Men Who Have Made the Empire	George Chetwynd Griffith		bh
-18182	Heralds of Empire	Agnes C. Laut		+ah
-16600	Cecil Rhodes, Man and Empire-Maker	Catherine Radziwill		bh
-20515	The Eagle of the Empire: A Story of Waterloo	Cyrus Townsend Brady		+ahz
-44072	The Seat of Empire	Charles Carleton Coffin		ht
-67356	The United Empire Loyalists: A Chronicle of the Great Migration [1920 ed.]	W. Stewart Wallace		!h
-35184	The Character of the British Empire	Ramsay Muir		h
-16630	Empire Builders	Francis Lynde		+a
-7343	The Church and the Empire	D. J. Medley		h
-38008	Mated from the Morgue: A Tale of the Second Empire	John Augustus O'Shea		
-28690	The Empire of the East	Helen Barrett Montgomery		hj
-61572	General History of Civilisation in Europe, From the Fall of the Roman Empire Till the French Revolution. A…	François Guizot		h
-11977	The United Empire Loyalists: A Chronicle of the Great Migration [1914 ed.]	W. Stewart Wallace		!h
-50162	Songs of love and empire	E. Nesbit		ho
-18661	The Empire Annual for Girls, 1911			cy
-18840	A Dream of Empire; Or, The House of Blennerhassett	William Henry Venable		h
-34072	The Evolution of an Empire: A Brief Historical Sketch of Germany	Mary Platt Parmele		h
-48169	The post of honour: stories of daring deeds done by men of the British Empire in the Great War	Richard Wilson		hy
-16873	"Colony,"--or "Free State"? "Dependence,"--or "Just Connection"? "Empire,"--or "Union"?	Alpheus Henry Snow		h
-30072	Angelot: A Story of the First Empire	Eleanor C. Price		+h
-68886	King Edward's realm: Story of the making of the Empire	C. S. Dawe		hz
-11297	Travels through the Empire of Morocco	John Buffa		ht
-34071	The Evolution of an Empire: A Brief Historical Sketch of France	Mary Platt Parmele		h
-23014	"A Soldier Of The Empire"	Thomas Nelson Page		h
-67334	Course of Empire	Richard Wilson		+!uxy
-74262	Westward empire: or, the great drama of human progress	Elias Lyman Magoon		h
-6134	The Evolution of an Empire: A Brief Historical Sketch of England	Mary Platt Parmele		h
-73018	Histoire du Bas-Empire. Tome 02	Charles Le Beau	fr	h
-73571	Histoire du Bas-Empire. Tome 03	Charles Le Beau	fr	h
-74290	Histoire du Bas-Empire. Tome 04	Charles Le Beau	fr	h
-16698	The King's Arrow: A Tale of the United Empire Loyalists	H. A. Cody		+ah
-72414	Histoire du Bas-Empire. Tome 01	Charles Le Beau	fr	h
-62730	Babes of the Empire: An alphabet for young England	Thomas Stevens		c
-36858	The Blockade of Phalsburg: An Episode of the End of the Empire	Erckmann-Chatrian		hl
-19134	The Empire of Love	W. J. Dawson		qr
-61810	Revolt in the Ice Empire	Ray Cummings		+!x
-6747	The Log of the Empire State	Geneve L. A. Shaffer		!ht
-58356	The Passing of Empire	H. Fielding		h
-40175	Physics	Willis E. Tower and others		!s
-25829	The Dark Tower	Phyllis Bottome		+!
-72421	The room in the tower, and other stories	E. F. Benson		ewy
-72946	Turrets, towers, and temples: The great buildings of the world, as seen and described by famous writers			j
-49850	The Tower of London: A Historical Romance, Illustrated	William Harrison Ainsworth		h
-70083	The tower treasure	Franklin W. Dixon		+ce
-42538	The Round Towers of Ireland; or, The History of the Tuath-De-Danaans	Henry O'Brien		fhrv
-32282	Elevator Systems of the Eiffel Tower, 1889	Robert M. Vogel		hj
-12375	Masters of space: Morse and the telegraph; Thompson and the cable; Bell and the telephone; Marconi and the…	Walter Kellogg Towers		h
-40586	Billie Bradley and Her Classmates; Or, The Secret of the Locked Tower	Janet D. Wheeler		+ac
-55504	The Tower of London	Arthur Poyser		hjz
-13436	Authorised Guide to the Tower of London	W. J. Loftie		hjt
-53764	The Tower Menagerie: comprising the natural history of the animals contained in that establishment; with…	Edward Turner Bennett		hns
-936	The Village Watch-Tower	Kate Douglas Smith Wiggin		y
-49966	Geology of Devils Tower National Monument, Wyoming	Charles Sherwood Robinson		s
-10057	The Secret of the Tower	Anthony Hope		+
-38771	The Little Princess of Tower Hill	L. T. Meade		c
-39051	Ralph in the Switch Tower; Or, Clearing the Track	Allen Chapman		+a
-65712	The Tower of London, (Vol. 1 of 2)	Ronald Sutherland Gower		h
-40415	Tower's Little Primer, for the youngest class in primary school	Anna E. Tower		+c
-68039	The Tower of London, (Vol. 2 of 2)	Ronald Sutherland Gower		h
-14873	Instructions on Modern American Bridge Building	G. B. N. Tower		
-56340	Tower of Ivory: A Novel	Gertrude Franklin Horn Atherton		
-72985	The tower	W. B. Yeats		o
-28288	Vanished towers and chimes of Flanders	George Wharton Edwards		hjr
-58587	Devils Tower National Monument, Wyoming (1984)	United States. National Park Service		fhntv
-34703	The Tower of Oblivion	Oliver Onions		+!
-1830	Wyndham Towers	Thomas Bailey Aldrich		ho
-62979	The Ivory Tower	Henry James		!
-23387	Washed Ashore; Or, The Tower of Stormount Bay	William Henry Giles Kingston		ac
-69319	Prehistoric villages, castles, and towers of southwestern Colorado	Jesse Walter Fewkes		h
-72339	The towers of Titan	Ben Bova		!x
-23894	Billie Bradley at Three Towers Hall; Or, Leading a Needed Rebellion	Janet D. Wheeler		+ac
-23104	The Blue Tower	Evelyn E. Smith		!x
-58271	The Tower of London	William Benham		hj
-23149	In the Control Tower	Will Mohler		x
-72522	Nightmare tower	Sam Merwin		!x
-66640	Illustrations of the Croton Aqueduct	F. B. Tower		h
-66011	Devils Tower National Monument: A History	Ray H. Mattison		!h
-69199	A boke made by John Fryth, prysoner in the Tower of London	John Frith		hqr
-69611	The Tower Rooms	Mary Grant Bruce		+!
-58226	The Ghost in the Tower: An Episode in Jacobia	Earl H. Reed		uwx
-65521	Guardians of the Tower	Randall Garrett		+!x
-32538	The Tower of Dago	Mór Jókai		+
-68544	St. Cuthbert's tower	Florence Warden		
-62408	Rumpty-Dudget's Tower: A Fairy Tale	Julian Hawthorne		cfvx
-59748	Devils Tower National Monument, Wyoming (1949)	United States. National Park Service		hnst
-76999	Freston Tower: A tale of the times of Cardinal Wolsey	Richard Cobbold		h
-62222	Remarks upon the proposed destruction of the tower of the Parish Church of St. John, Hampstead	George Gilbert Scott		hj
-57616	The Secret of Wyvern Towers	T. W. Speight		+e
-52495	Amurath to Amurath	Gertrude Lowthian Bell		ht
-75365	Amurinmaan retki: suomalainen kommunismin koe	F. H. B. Lagus	fi	h
-2960	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 10: under the Leads	Giacomo Casanova		bh
-2980	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 30: Old Age and Death	Giacomo Casanova		b
-2958	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 08: Convent Affairs	Giacomo Casanova		bl
-2975	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 25: Russia and Poland	Giacomo Casanova		bht
-2951	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 01: Childhood	Giacomo Casanova		b
-37650	An Enquiry into the Causes of the Frequent Executions at Tyburn (1725)	Bernard Mandeville		h
-2961	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 11: Paris and Holland	Giacomo Casanova		b
-2957	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 07: Venice	Giacomo Casanova		bh
-2953	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 03: Military Career	Giacomo Casanova		abh
-2963	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 13: Holland and Germany	Giacomo Casanova		bh
-2956	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 06: Paris	Giacomo Casanova		abh
-2952	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 02: a Cleric in Naples	Giacomo Casanova		bh
-2962	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 12: Return to Paris	Giacomo Casanova		bh
-2964	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 14: Switzerland	Giacomo Casanova		abu
-2954	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 04: Return to Venice	Giacomo Casanova		ab
-2969	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 19: Back Again to Paris	Giacomo Casanova		bh
-2955	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 05: Milan and Mantua	Giacomo Casanova		bh
-2974	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 24: London to Berlin	Giacomo Casanova		abh
-2968	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 18: Return to Naples	Giacomo Casanova		bht
-2976	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 26: Spain	Giacomo Casanova		bh
-2977	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 27: Expelled from Spain	Giacomo Casanova		ab
-2973	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 23: English	Giacomo Casanova		bh
-2978	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 28: Rome	Giacomo Casanova		bh
-2972	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 22: to London	Giacomo Casanova		bh
-2970	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 20: Milan	Giacomo Casanova		bh
-2979	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 29: Florence to Trieste	Giacomo Casanova		abh
-2967	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 17: Return to Italy	Giacomo Casanova		b
-2966	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 16: Depart Switzerland	Giacomo Casanova		abl
-2971	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 21: South of France	Giacomo Casanova		ab
-3926	Monsieur, Madame, and Bébé — Complete	Gustave Droz		u
-56869	The Art of Being Happy	Joseph Droz		q
-3925	Monsieur, Madame, and Bébé — Volume 03	Gustave Droz		u
-7575	Widger's Quotes and Images from Monsieur, Madame, and Bébé by Gustave Droz	Gustave Droz		!
-3924	Monsieur, Madame, and Bébé — Volume 02	Gustave Droz		+lu
-3923	Monsieur, Madame, and Bébé — Volume 01	Gustave Droz		u
-50965	Märchen (Illustriert von Alfred Kubin)	H. C. Andersen	de	fv
-75988	Die andere Seite: Ein phantastischer Roman	Alfred Kubin	de	!x
-69140	Remember me, Kama!	Walter Kubilius		+!x
-70496	Turn backward, o time!	Walter Kubilius		!x
-62244	Galactic Ghost	Walter Kubilius		+!x
-10362	Sketches of the East Africa Campaign	Robert Valentine Dolbey		hz
-33154	The Telephone	A. E. Dolbear		s
-29444	The Machinery of the Universe: Mechanical Conceptions of Physical Phenomena	A. E. Dolbear		s
-43037	Guy Kenmore's Wife, and The Rose and the Lily	Alex. McVeigh Miller		+l
-60293	An geöffneter Tür	Clara Sudermann	de	+
-35817	Tradicions religiosas de Catalunya	Agna de Valldaura	ca	fhrv
-63021	Gespräche im Zwielicht	Terese Robinson	de	
-66214	De kár megvénülni! Regény egy vén öcsém-uram élményei után	Mór Jókai	hu	u
+678	The Cricket on the Hearth: A Fairy Tale of Home	Charles Dickens			
+3490	The Admirable Crichton	J. M. Barrie		+du	
+20795	The Cricket on the Hearth	Charles Dickens			
+52022	The Cricket Field: Or, the History and Science of the Game of Cricket	James Pycroft		h	
+52684	Cricket	A. G. Steel and R. H. Lyttelton		h	5
+21948	Little Busybodies: The Life of Crickets, Ants, Bees, Beetles, and Other Busybodies	Jeannette Augustus Marks and Julia Moody		+!cns	
+24513	Cricket at the Seashore	Elizabeth Weston Timlow		+c	
+50373	Cricket			h	4
+13167	More Cricket Songs	Norman Gale		o	
+47844	The Young Collector's Handbook of Ants, Bees, Dragon-flies, Earwigs, Crickets, and Flies	W. Harcourt Bath		n	4
+47354	Cricket Songs	Norman Gale		+ou	
+48468	A "Bawl" for American Cricket	Jones Wister			
+55472	Ski-running	D. M. M. Crichton Somerville and Willi Rickmer Rickmers		!	3
+33173	A Thief in the Night: Further adventures of A. J. Raffles, Cricketer and Cracksman	E. W. Hornung		ae	
+25943	The tale of Chirpy Cricket	Arthur Scott Bailey		+c	
+43162	Hugh Crichton's Romance	Christabel R. Coleridge		l	
+67430	Cricket	Elizabeth Weston Timlow		+c	2
+17343	Brendan's Fabulous Voyage	John Patrick Crichton-Stuart Bute		fhrv	
+58702	The Cricket of Abel, Hirst, and Shrewsbury				10
+7856	The Cheerful Cricket and Others	Jeannette Augustus Marks		+!cy	
+73075	Willow the king: The story of a cricket match	J. C. Snaith		+u	
+66091	Eunice and Cricket	Elizabeth Weston Timlow		c	2
+37147	The Cricket's Friends: Tales Told by the Cricket, Teapot, and Saucepan	Virginia W. Johnson		acy	
+78602	A whizzer on Willer Crick	W. C. Tuttle		!	
+25759	Lives of the Most Eminent Painters Sculptors and Architects, Vol. 02 (of 10)	Giorgio Vasari		bhj	7
+28421	Lives of the Most Eminent Painters Sculptors and Architects, Vol. 05 (of 10)	Giorgio Vasari		bhj	17
+26860	Lives of the Most Eminent Painters Sculptors and Architects, Vol. 03 (of 10)	Giorgio Vasari		bhj	8
+31938	Lives of the most Eminent Painters Sculptors and Architects, Vol. 08 (of 10)	Giorgio Vasari		bhj	37
+28422	Lives of the most Eminent Painters Sculptors and Architects, Vol. 06 (of 10)	Giorgio Vasari		bhj	11
+33203	Lives of the most Eminent Painters Sculptors and Architects, Vol. 10 (of 10)	Giorgio Vasari		bhj	11
+73397	Vasari on technique: Being the introduction to the three arts of design, architecture, sculpture, and…	Giorgio Vasari		j	6
+31845	Lives of the most Eminent Painters Sculptors and Architects, Vol. 07 (of 10)	Giorgio Vasari		bhj	19
+22458	The Swedish Revolution Under Gustavus Vasa	Paul Barron Watson		bh	
+21212	The Lives of the Painters, Sculptors & Architects, Volume 1 (of 8)	Giorgio Vasari		bhj	
+17754	Gustavus Vasa	William Sidney Walker		ho	
+38707	Wackenroders "Herzensergießungen eines kunstliebenden Klosterbruders" in ihrem Verhältnis zu Vasari	Ernst Dessauer	de	jq	
+20942	Vasárnapi Könyv. 1914. Első félév 10. füzet		hu	hi	
+30060	Vasárnapi Könyv. 1914. Első félév 9. füzet		hu	hi	3
+30430	Vasárnapi Könyv. 1914. Első félév 15. füzet		hu	hns	
+30346	Vasárnapi Könyv. 1914. Első félév 12. füzet		hu		
+30163	Vasárnapi Könyv. 1916. Első félév 20. füzet		hu	hir	
+34726	Vasárnapi Könyv. 1914. Első félév 17. füzet		hu	bis	2
+22431	Dave Darrin on Mediterranean Service; or, With Dan Dalzell on European Duty	H. Irving Hancock		+a	
+55824	From Dan to Beersheba	John Philip Newman		hrt	13
+53345	Dan, the Newsboy	Horatio Alger		+a	
+20224	The Invisible Government	Dan Smoot		!	
+74667	History of the big bonanza: an authentic account of the discovery, history, and working of the world-renowned…	Dan De Quille			10
+69928	My fight for Irish freedom	Dan Breen		!bhz	
+40721	Dan Carter and the Cub Honor	Mildred A. Wirt		+!c	
+41260	Dan Carter-- Cub Scout	Mildred A. Wirt		+!ac	
+40722	Dan Carter and the Great Carved Face	Mildred A. Wirt		+!ac	
+41259	Dan Carter and the Haunted Castle	Mildred A. Wirt		+!ac	
+9314	The Calling of Dan Matthews	Harold Bell Wright		+	
+41261	Dan Carter and the Money Box	Mildred A. Wirt		+!ace	
+60584	Aromatics and the Soul: A Study of Smells	Dan McKenzie		ps	
+10134	John Wesley, Jr.	Dan B. Brummitt		+r	
+41262	Dan Carter, Cub Scout, and the River Camp	Mildred A. Wirt		+!ace	
+18317	David Ramms arv	Dan Andersson	sv		
+64699	A History of the Comstock Silver Lode & Mines	Dan De Quille		hz	
+68436	Only a farm boy; or, Dan Hardy's rise in life	Frank V. Webster		+c	
+16742	Dan Merrithew	Lawrence Perry		+a	
+36232	The Shooting of Dan McGrew, A Novel. Based on the Famous Poem of Robert Service	Marvin Dana and Robert W. Service		+!	4
+62599	The Adventures of Diggeldy Dan	Edwin P. Norwood		+acx	
+59399	The Ayenbite of Inwyt (Remorse of Conscience)	Dan Michel and d'Orléans Laurent		+hqr	
+75098	Hooking a sky ride	Dan Morrissey		ay	
+31788	The Double Spy	Dan T. Moore		+x	
+68698	Dick and Dr. Dan; Or, the boy monster hunters of the Bad Lands	C. Little		+ac	
+32547	Essays in Radical Empiricism	William James		!q	
+59134	The historians' history of the world in twenty-five volumes, volume 07: the history of the later Roman Empire			h	6
+56836	The Foundation of the Ottoman Empire; a history of the Osmanlis up to the death of Bayezid I (1300-1403)	Herbert Adams Gibbons		h	4
+58119	The Destruction of the Greek Empire and the Story of the Capture of Constantinople by the Turks	Edwin Pears		hz	3
+1397	The Ruins; Or, Meditation on the Revolutions of Empires and the Law of Nature	C.-F. Volney		hq	
+76054	The government of the Ottoman Empire in the time of Suleiman the Magnificent	Albert Howe Lybyer		h	
+48966	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 1	Theodor Mommsen		h	9
+37756	The Byzantine Empire	Charles Oman		h	4
+44101	The Holy Roman Empire	James Bryce Bryce		h	
+69630	The treatment of Armenians in the Ottoman Empire			!hz	
+39092	The Conflict of Religions in the Early Roman Empire	T. R. Glover		hr	
+27787	The American Empire	Scott Nearing		!h	
+12400	Bismarck and the Foundation of the German Empire	James Wycliffe Headlam		bhz	
+54038	The life and times of Cleopatra, Queen of Egypt: a study in the origin of the Roman Empire	Arthur E. P. Brome Weigall		bh	3
+49483	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 2	Theodor Mommsen		h	
+49540	Days to Remember: The British Empire in the Great War	John Buchan and Henry John Newbolt		hz	
+16167	The Seven Great Monarchies Of The Ancient Eastern World, Vol 7: The Sassanian or New Persian Empire	George Rawlinson		h	7
+52588	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 1	A. T. Mahan		hz	7
+66609	Augustus: The Life and Times of the Founder of the Roman Empire	Evelyn S. Shuckburgh		bh	
+58124	The historians' history of the world in twenty-five volumes, volume 06: the early Roman Empire			h	6
+51338	L'autre monde; ou, Histoire comique des Etats et Empires de la Lune	Cyrano de Bergerac	fr	qux	6
+45099	The Rise of the Russian Empire	Saki		h	
+19255	Deeds that Won the Empire	W. H. Fitchett		hz	
+20110	Canada: the Empire of the North	Agnes C. Laut		h	16
+46481	The Turkish Empire, Its Growth and Decay	G. Shaw-Lefevre Eversley		hz	
+15269	The Empire of Russia: From the Remotest Periods to the Present Time	John S. C. Abbott		h	
+71150	Schools of Gaul in the last century of the Western Empire: A study of pagan and Christian education in the…	T. J. Haarhoff		!h	
+45498	History of the Union Jack and Flags of the Empire	Barlow Cumberland		h	
+41391	Constantinople: The Story of the Old Capital of the Empire	William Holden Hutton		h	4
+57554	The Comedy & Tragedy of the Second Empire	Edward Legge		h	3
+46235	The Passing of the Turkish Empire in Europe	B. Granville Baker		!h	15
+61419	The Empire and the Papacy, 918-1273	T. F. Tout		h	3
+65978	Champions of the fleet: Captains and men-of-war and days that helped to make the empire	Edward Fraser		hz	4
+52589	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 2	A. T. Mahan		hz	2
+16070	The Empire of Austria; Its Rise and Present Power	John S. C. Abbott		hz	
+53829	Pagan Ideas of Immortality During the Early Roman Empire	Clifford Herschel Moore		hqr	
+73203	History of the Moorish Empire in Europe, Vol. 1 (of 3)	S. P. Scott		h	
+54823	The Campaign of Sedan: The Downfall of the Second Empire, August-September 1870	George Hooper		hz	3
+1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		h	
+40243	The Hittites: The story of a forgotten empire	A. H. Sayce		h	
+18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ah	
+24091	Despoilers of the Golden Empire	Randall Garrett		!x	
+38508	Empires and Emperors of Russia, China, Korea, and Japan	Péter Vay		ht	2
+10581	Uncle Bernac: A Memory of the Empire	Arthur Conan Doyle		h	
+77637	Napoleon and Josephine: The rise of the empire	Walter Geer			
+3779	The world war: a history of the nations and empires involved and a study of the events culminating in the…	Logan Marshall		hz	
+47347	Empire Partnership	John Wesley Dafoe		h	
+73214	History of the Moorish Empire in Europe, Vol. 2 (of 3)	S. P. Scott		hz	
+68703	Constantine the Great: The reorganization of the Empire and the triumph of the Church	John B. Firth		bh	6
+73492	History of the Moorish Empire in Europe, Vol. 3 (of 3)	S. P. Scott		h	
+70589	Tarzan and the lost empire	Edgar Rice Burroughs		ax	
+613	The Constitution of the Empire of Japan, 1889	Japan		h	
+27931	Les Ruines, ou méditation sur les révolutions des empires	C.-F. Volney	fr	hq	
+38721	The Roman Empire in the Light of Prophecy	W.E. Vine		hr	
+28215	Empire	Clifford D. Simak		+!x	
+60086	The Boy Travellers in The Russian Empire	Thomas Wallace Knox		acht	18
+3157	The Path of Empire: A Chronicle of the United States as a World Power	Carl Russell Fish		h	
+8532	Andivius Hedulio: Adventures of a Roman Nobleman in the Days of the Empire	Edward Lucas White		ah	
+60151	Annals of the Turkish Empire, from 1591 to 1659	Mustafa Naima		h	
+71422	The pioneer West: Narratives of the westward march of empire			h	
+40838	The Empire Makers: A Romance of Adventure and War in South Africa	Hume Nesbit		ah	
+44564	History of the Kingdom of Siam and of the revolutions that have caused the overthrow of the empire, up to A.D…	F. H. Turpin		h	
+47842	Queen Moo's Talisman: The Fall of the Maya Empire	Alice D. Le Plongeon		fhov	
+73120	An account of the empire of Marocco, and the districts of Suse and Tafilelt; compiled from miscellaneous…	James Grey Jackson		ht	5
+6673	Young Knights of the Empire : Their Code, and Further Scout Yarns	Robert Stephenson Smyth Baden-Powell Baden-Powell of Gilwell		c	
+54766	The Traitor: A Story of the Fall of the Invisible Empire	Thomas Dixon		+h	
+41698	A Prince of Anahuac: A Histori-traditional Story Antedating the Aztec Empire	James A. Porter		h	
+63148	Men Who Have Made the Empire	George Chetwynd Griffith		bh	4
+18182	Heralds of Empire	Agnes C. Laut		+ah	
+16600	Cecil Rhodes, Man and Empire-Maker	Catherine Radziwill		bh	
+20515	The Eagle of the Empire: A Story of Waterloo	Cyrus Townsend Brady		+ahz	
+44072	The Seat of Empire	Charles Carleton Coffin		ht	
+67356	The United Empire Loyalists: A Chronicle of the Great Migration [1920 ed.]	W. Stewart Wallace		!h	
+35184	The Character of the British Empire	Ramsay Muir		h	
+16630	Empire Builders	Francis Lynde		+a	3
+7343	The Church and the Empire	D. J. Medley		h	
+38008	Mated from the Morgue: A Tale of the Second Empire	John Augustus O'Shea			
+28690	The Empire of the East	Helen Barrett Montgomery		hj	
+61572	General History of Civilisation in Europe, From the Fall of the Roman Empire Till the French Revolution. A…	François Guizot		h	
+11977	The United Empire Loyalists: A Chronicle of the Great Migration [1914 ed.]	W. Stewart Wallace		!h	
+50162	Songs of love and empire	E. Nesbit		ho	
+18661	The Empire Annual for Girls, 1911			cy	3
+18840	A Dream of Empire; Or, The House of Blennerhassett	William Henry Venable		h	
+34072	The Evolution of an Empire: A Brief Historical Sketch of Germany	Mary Platt Parmele		h	
+48169	The post of honour: stories of daring deeds done by men of the British Empire in the Great War	Richard Wilson		hy	
+16873	"Colony,"--or "Free State"? "Dependence,"--or "Just Connection"? "Empire,"--or "Union"?	Alpheus Henry Snow		h	
+30072	Angelot: A Story of the First Empire	Eleanor C. Price		+h	
+68886	King Edward's realm: Story of the making of the Empire	C. S. Dawe		hz	
+11297	Travels through the Empire of Morocco	John Buffa		ht	
+34071	The Evolution of an Empire: A Brief Historical Sketch of France	Mary Platt Parmele		h	
+23014	"A Soldier Of The Empire"	Thomas Nelson Page		h	
+67334	Course of Empire	Richard Wilson		+!uxy	
+74262	Westward empire: or, the great drama of human progress	Elias Lyman Magoon		h	
+6134	The Evolution of an Empire: A Brief Historical Sketch of England	Mary Platt Parmele		h	
+73018	Histoire du Bas-Empire. Tome 02	Charles Le Beau	fr	h	
+73571	Histoire du Bas-Empire. Tome 03	Charles Le Beau	fr	h	
+74290	Histoire du Bas-Empire. Tome 04	Charles Le Beau	fr	h	
+16698	The King's Arrow: A Tale of the United Empire Loyalists	H. A. Cody		+ah	
+72414	Histoire du Bas-Empire. Tome 01	Charles Le Beau	fr	h	
+62730	Babes of the Empire: An alphabet for young England	Thomas Stevens		c	
+36858	The Blockade of Phalsburg: An Episode of the End of the Empire	Erckmann-Chatrian		hl	
+19134	The Empire of Love	W. J. Dawson		qr	
+61810	Revolt in the Ice Empire	Ray Cummings		+!x	
+6747	The Log of the Empire State	Geneve L. A. Shaffer		!ht	
+58356	The Passing of Empire	H. Fielding		h	
+40175	Physics	Willis E. Tower and others		!s	15
+25829	The Dark Tower	Phyllis Bottome		+!	
+72421	The room in the tower, and other stories	E. F. Benson		ewy	
+72946	Turrets, towers, and temples: The great buildings of the world, as seen and described by famous writers			j	11
+49850	The Tower of London: A Historical Romance, Illustrated	William Harrison Ainsworth		h	20
+70083	The tower treasure	Franklin W. Dixon		+ce	
+42538	The Round Towers of Ireland; or, The History of the Tuath-De-Danaans	Henry O'Brien		fhrv	3
+32282	Elevator Systems of the Eiffel Tower, 1889	Robert M. Vogel		hj	5
+12375	Masters of space: Morse and the telegraph; Thompson and the cable; Bell and the telephone; Marconi and the…	Walter Kellogg Towers		h	
+40586	Billie Bradley and Her Classmates; Or, The Secret of the Locked Tower	Janet D. Wheeler		+ac	
+55504	The Tower of London	Arthur Poyser		hjz	7
+13436	Authorised Guide to the Tower of London	W. J. Loftie		hjt	
+53764	The Tower Menagerie: comprising the natural history of the animals contained in that establishment; with…	Edward Turner Bennett		hns	6
+936	The Village Watch-Tower	Kate Douglas Smith Wiggin		y	
+49966	Geology of Devils Tower National Monument, Wyoming	Charles Sherwood Robinson		s	
+10057	The Secret of the Tower	Anthony Hope		+	
+38771	The Little Princess of Tower Hill	L. T. Meade		c	
+39051	Ralph in the Switch Tower; Or, Clearing the Track	Allen Chapman		+a	
+65712	The Tower of London, (Vol. 1 of 2)	Ronald Sutherland Gower		h	14
+40415	Tower's Little Primer, for the youngest class in primary school	Anna E. Tower		+c	2
+68039	The Tower of London, (Vol. 2 of 2)	Ronald Sutherland Gower		h	14
+14873	Instructions on Modern American Bridge Building	G. B. N. Tower			
+56340	Tower of Ivory: A Novel	Gertrude Franklin Horn Atherton			
+72985	The tower	W. B. Yeats		o	
+28288	Vanished towers and chimes of Flanders	George Wharton Edwards		hjr	3
+58587	Devils Tower National Monument, Wyoming (1984)	United States. National Park Service		fhntv	9
+34703	The Tower of Oblivion	Oliver Onions		+!	
+1830	Wyndham Towers	Thomas Bailey Aldrich		ho	
+62979	The Ivory Tower	Henry James		!	
+23387	Washed Ashore; Or, The Tower of Stormount Bay	William Henry Giles Kingston		ac	
+69319	Prehistoric villages, castles, and towers of southwestern Colorado	Jesse Walter Fewkes		h	8
+72339	The towers of Titan	Ben Bova		!x	
+23894	Billie Bradley at Three Towers Hall; Or, Leading a Needed Rebellion	Janet D. Wheeler		+ac	
+23104	The Blue Tower	Evelyn E. Smith		!x	
+58271	The Tower of London	William Benham		hj	3
+23149	In the Control Tower	Will Mohler		x	
+72522	Nightmare tower	Sam Merwin		!x	
+66640	Illustrations of the Croton Aqueduct	F. B. Tower		h	6
+66011	Devils Tower National Monument: A History	Ray H. Mattison		!h	
+69199	A boke made by John Fryth, prysoner in the Tower of London	John Frith		hqr	
+69611	The Tower Rooms	Mary Grant Bruce		+!	
+58226	The Ghost in the Tower: An Episode in Jacobia	Earl H. Reed		uwx	
+65521	Guardians of the Tower	Randall Garrett		+!x	
+32538	The Tower of Dago	Mór Jókai		+	
+68544	St. Cuthbert's tower	Florence Warden			
+62408	Rumpty-Dudget's Tower: A Fairy Tale	Julian Hawthorne		cfvx	
+59748	Devils Tower National Monument, Wyoming (1949)	United States. National Park Service		hnst	
+76999	Freston Tower: A tale of the times of Cardinal Wolsey	Richard Cobbold		h	
+62222	Remarks upon the proposed destruction of the tower of the Parish Church of St. John, Hampstead	George Gilbert Scott		hj	
+57616	The Secret of Wyvern Towers	T. W. Speight		+e	
+52495	Amurath to Amurath	Gertrude Lowthian Bell		ht	44
+75365	Amurinmaan retki: suomalainen kommunismin koe	F. H. B. Lagus	fi	h	4
+2960	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 10: under the Leads	Giacomo Casanova		bh	
+2980	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 30: Old Age and Death	Giacomo Casanova		b	
+2958	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 08: Convent Affairs	Giacomo Casanova		bl	
+2975	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 25: Russia and Poland	Giacomo Casanova		bht	
+2951	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 01: Childhood	Giacomo Casanova		b	
+37650	An Enquiry into the Causes of the Frequent Executions at Tyburn (1725)	Bernard Mandeville		h	
+2961	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 11: Paris and Holland	Giacomo Casanova		b	
+2957	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 07: Venice	Giacomo Casanova		bh	
+2953	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 03: Military Career	Giacomo Casanova		abh	
+2963	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 13: Holland and Germany	Giacomo Casanova		bh	
+2956	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 06: Paris	Giacomo Casanova		abh	
+2952	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 02: a Cleric in Naples	Giacomo Casanova		bh	
+2962	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 12: Return to Paris	Giacomo Casanova		bh	
+2964	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 14: Switzerland	Giacomo Casanova		abu	
+2954	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 04: Return to Venice	Giacomo Casanova		ab	
+2969	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 19: Back Again to Paris	Giacomo Casanova		bh	
+2955	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 05: Milan and Mantua	Giacomo Casanova		bh	
+2974	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 24: London to Berlin	Giacomo Casanova		abh	
+2968	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 18: Return to Naples	Giacomo Casanova		bht	
+2976	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 26: Spain	Giacomo Casanova		bh	
+2977	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 27: Expelled from Spain	Giacomo Casanova		ab	
+2973	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 23: English	Giacomo Casanova		bh	
+2978	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 28: Rome	Giacomo Casanova		bh	
+2972	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 22: to London	Giacomo Casanova		bh	
+2970	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 20: Milan	Giacomo Casanova		bh	
+2979	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 29: Florence to Trieste	Giacomo Casanova		abh	
+2967	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 17: Return to Italy	Giacomo Casanova		b	
+2966	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 16: Depart Switzerland	Giacomo Casanova		abl	
+2971	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 21: South of France	Giacomo Casanova		ab	
+3926	Monsieur, Madame, and Bébé — Complete	Gustave Droz		u	
+56869	The Art of Being Happy	Joseph Droz		q	
+3925	Monsieur, Madame, and Bébé — Volume 03	Gustave Droz		u	
+7575	Widger's Quotes and Images from Monsieur, Madame, and Bébé by Gustave Droz	Gustave Droz		!	
+3924	Monsieur, Madame, and Bébé — Volume 02	Gustave Droz		+lu	
+3923	Monsieur, Madame, and Bébé — Volume 01	Gustave Droz		u	
+50965	Märchen (Illustriert von Alfred Kubin)	H. C. Andersen	de	fv	
+75988	Die andere Seite: Ein phantastischer Roman	Alfred Kubin	de	!x	12
+69140	Remember me, Kama!	Walter Kubilius		+!x	
+70496	Turn backward, o time!	Walter Kubilius		!x	
+62244	Galactic Ghost	Walter Kubilius		+!x	
+10362	Sketches of the East Africa Campaign	Robert Valentine Dolbey		hz	
+33154	The Telephone	A. E. Dolbear		s	
+29444	The Machinery of the Universe: Mechanical Conceptions of Physical Phenomena	A. E. Dolbear		s	
+43037	Guy Kenmore's Wife, and The Rose and the Lily	Alex. McVeigh Miller		+l	
+60293	An geöffneter Tür	Clara Sudermann	de	+	
+35817	Tradicions religiosas de Catalunya	Agna de Valldaura	ca	fhrv	
+63021	Gespräche im Zwielicht	Terese Robinson	de		
+66214	De kár megvénülni! Regény egy vén öcsém-uram élményei után	Mór Jókai	hu	u	

@@ -1,64 +1,64 @@
-57003	The Intimate Letters of Hester Piozzi and Penelope Pennington, 1788-1821	Hester Lynch Piozzi and Penelope Pennington		bh
-45648	Lady Penelope	Morley Roberts		+u
-1217	Penelope's Experiences in Scotland	Kate Douglas Smith Wiggin		t
-74216	La pénétration saharienne (1830-1906)	Augustin Bernard and Napoléon Lacroix	fr	h
-1391	Penelope's Irish Experiences	Kate Douglas Smith Wiggin		tu
-19357	The New Penelope, and Other Stories and Poems	Frances Fuller Victor		oy
-1278	Penelope's English Experiences	Kate Douglas Smith Wiggin		tu
-1868	Penelope's Postscripts	Kate Douglas Smith Wiggin		t
-50180	Penelope: A Comedy in Three Acts	W. Somerset Maugham		+!du
-21231	Penelope and the Others: Story of Five Country Children	Amy Walton		c
-52055	The Heart of Penelope	Marie Belloc Lowndes		
-39244	Patroclus and Penelope: A Chat in the Saddle	Theodore Ayrault Dodge		
-44159	Penelope: or, Love's labour lost. A novel. Volume 2 (of 3)	William Pitt Scargill		l
-28877	Penelope's Progress	Kate Douglas Smith Wiggin		au
-42962	Παραμύθι χωρίς όνομα	Penelope Stephanou Delta	el	fv
-37180	Penelope Brandling: A Tale of the Welsh coast in the Eighteenth Century	Vernon Lee		hw
-72432	Penelope: or, Love's labour lost. A novel. Volume 1 (of 3)	William Pitt Scargill		
-72660	Penelope: or, Love's labour lost. A novel. Volume 3 (of 3)	William Pitt Scargill		
-39974	Handbook of Alabama Archaeology: Part I, Point Types	James W. Cambron and David C. Hulse		!
-45798	Die Judenbuche	Annette von Droste-Hülshoff	de	+
-15747	Reading Made Easy for Foreigners - Third Reader	John Ludwig Hülshof		g
-78314	Two hundred recipes for making salads, with thirty recipes for dressings and sauces	Olive M. Hulse		
-22646	The Hunters of the Ozark	Edward Sylvester Ellis		ah
-36675	Scenes and Adventures in the Semi-Alpine Region of the Ozark Mountains of Missouri and Arkansas	Henry Rowe Schoolcraft		ht
-17354	Cave Regions of the Ozarks and Black Hills	Luella Agnes Owen		ns
-35207	The Courier of the Ozarks	Byron A. Dunn		+ah
-6069	The Pony Rider Boys in the Ozarks; Or, The Secret of Ruby Mountain	Frank Gee Patchin		+ac
-39373	Lord Kelvin: An account of his scientific life and work	Andrew Gray		bs
-1334	Paul Kelver	Jerome K. Jerome		+
-78610	Reflections on the motive power of heat: and on machines fitted to develop that power	Sadi Carnot and William Thomson Kelvin		
-54976	The Molecular Tactics of a Crystal	William Thomson Kelvin		s
-13264	Zalacaín El Aventurero	Pío Baroja	es	a
-50673	The Mentor: American Mural Painters, vol. 2, Num 15, Serial No. 67, September 15, 1914	Arthur Hoeber		bj
-50803	The Mentor: Painters of Western Life, Vol 3, Num. 9, Serial No. 85, June 15, 1915	Arthur Hoeber		hj
-54019	Farthest North	Charles Lanman		abh
-53939	Adventures of an Angler in Canada, Nova Scotia and the United States	Charles Lanman		ant
-48408	Letters from the Alleghany Mountains	Charles Lanman		ht
-53940	Haw-Ho-Noo; Or, Records of a Tourist	Charles Lanman		ht
-49506	A Summer in the Wilderness	Charles Lanman		ht
-53942	Letters from a Landscape Painter	Charles Lanman		t
-48358	A Tour to the River Saguenay, in Lower Canada	Charles Lanman		nt
-457	The Price She Paid	David Graham Phillips		+
-16249	Bought and Paid For; From the Play of George Broadhurst	Arthur Hornblow and George Howells Broadhurst		+d
-64757	Paid off	Walt Coburn		+!a
-47388	Agua de Nieve (Novela)	Concha Espina	es	
-52469	La Anexión de Puerto-Rico a los Estados Unidos de America	Juan B. Nieves	es	h
-31649	Chiaroscuro: Vertellingen tusschen licht en donker	Carel van Nievelt	nl	
-24675	Ontboezemingen	Carel van Nievelt	nl	t
-48587	Die stählerne Mauer: Reise zur deutschen Front, 1915, Zweiter Teil	Ludwig Ganghofer	de	hz
-36382	Der Unterkiefer des Homo Heidelbergensis: Aus den Sanden von Mauer bei Heidelberg	Otto Schoetensack	de	s
-53013	Anweisung zum Weinbau an Gebäuden, Mauern, Lauben und Bäumen	Johann Gottfried Bornemann	de	n
-66770	Aus grauen Mauern und grünen Weiten	Gustav Riess	de	f
-60119	Isis very much unveiled, being the story of the great Mahatma hoax	Fydell Edmund Garrett		hqr
-30184	The Fairy Changeling and Other Poems	Dora Sigerson Shorter		+fov
-9483	The Story and Song of Black Roderick	Dora Sigerson Shorter		+flov
-75220	Historias das Ilhas: (Reminiscencias dos Açores e da Madeira)	Maximiliano de Azevedo	pt	l
-21011	Tratado das Ilhas Novas	Francisco de Sousa	pt	ht
-27413	Á Ilha da Madeira	José Ramos Coelho	pt	o
-21429	Portugal e Ilhas Adjacentes: Exposição Ethnografica Portugueza	Adolfo Coelho	pt	h
-42762	Memoria historica sobre as ilhas dos Açores	Francisco Affonso Da Costa Chaves E Mello	pt	h
-31576	Memoria sobre a descoberta das ilhas de Porto Santo e Madeira 1418-1419	Emiliano Augusto de Bettencourt	pt	h
-36404	Memoria hydrografica das ilhas de Cabo Verde	F. A. Cabral	pt	st
-14775	Elämän hawainnoita 03: Suku=ylpeys; Tahdon woima	Pietari Päivärinta	fi	h
-69884	Uittomiehiä ja kullankaivajia	Stewart Edward White	fi	a
+57003	The Intimate Letters of Hester Piozzi and Penelope Pennington, 1788-1821	Hester Lynch Piozzi and Penelope Pennington		bh	4
+45648	Lady Penelope	Morley Roberts		+u	
+1217	Penelope's Experiences in Scotland	Kate Douglas Smith Wiggin		t	
+74216	La pénétration saharienne (1830-1906)	Augustin Bernard and Napoléon Lacroix	fr	h	3
+1391	Penelope's Irish Experiences	Kate Douglas Smith Wiggin		tu	
+19357	The New Penelope, and Other Stories and Poems	Frances Fuller Victor		oy	
+1278	Penelope's English Experiences	Kate Douglas Smith Wiggin		tu	
+1868	Penelope's Postscripts	Kate Douglas Smith Wiggin		t	
+50180	Penelope: A Comedy in Three Acts	W. Somerset Maugham		+!du	
+21231	Penelope and the Others: Story of Five Country Children	Amy Walton		c	
+52055	The Heart of Penelope	Marie Belloc Lowndes			
+39244	Patroclus and Penelope: A Chat in the Saddle	Theodore Ayrault Dodge			
+44159	Penelope: or, Love's labour lost. A novel. Volume 2 (of 3)	William Pitt Scargill		l	
+28877	Penelope's Progress	Kate Douglas Smith Wiggin		au	
+42962	Παραμύθι χωρίς όνομα	Penelope Stephanou Delta	el	fv	
+37180	Penelope Brandling: A Tale of the Welsh coast in the Eighteenth Century	Vernon Lee		hw	
+72432	Penelope: or, Love's labour lost. A novel. Volume 1 (of 3)	William Pitt Scargill			
+72660	Penelope: or, Love's labour lost. A novel. Volume 3 (of 3)	William Pitt Scargill			
+39974	Handbook of Alabama Archaeology: Part I, Point Types	James W. Cambron and David C. Hulse		!	
+45798	Die Judenbuche	Annette von Droste-Hülshoff	de	+	
+15747	Reading Made Easy for Foreigners - Third Reader	John Ludwig Hülshof		g	
+78314	Two hundred recipes for making salads, with thirty recipes for dressings and sauces	Olive M. Hulse			
+22646	The Hunters of the Ozark	Edward Sylvester Ellis		ah	
+36675	Scenes and Adventures in the Semi-Alpine Region of the Ozark Mountains of Missouri and Arkansas	Henry Rowe Schoolcraft		ht	
+17354	Cave Regions of the Ozarks and Black Hills	Luella Agnes Owen		ns	
+35207	The Courier of the Ozarks	Byron A. Dunn		+ah	
+6069	The Pony Rider Boys in the Ozarks; Or, The Secret of Ruby Mountain	Frank Gee Patchin		+ac	
+39373	Lord Kelvin: An account of his scientific life and work	Andrew Gray		bs	
+1334	Paul Kelver	Jerome K. Jerome		+	
+78610	Reflections on the motive power of heat: and on machines fitted to develop that power	Sadi Carnot and William Thomson Kelvin			
+54976	The Molecular Tactics of a Crystal	William Thomson Kelvin		s	
+13264	Zalacaín El Aventurero	Pío Baroja	es	a	
+50673	The Mentor: American Mural Painters, vol. 2, Num 15, Serial No. 67, September 15, 1914	Arthur Hoeber		bj	
+50803	The Mentor: Painters of Western Life, Vol 3, Num. 9, Serial No. 85, June 15, 1915	Arthur Hoeber		hj	
+54019	Farthest North	Charles Lanman		abh	2
+53939	Adventures of an Angler in Canada, Nova Scotia and the United States	Charles Lanman		ant	
+48408	Letters from the Alleghany Mountains	Charles Lanman		ht	
+53940	Haw-Ho-Noo; Or, Records of a Tourist	Charles Lanman		ht	
+49506	A Summer in the Wilderness	Charles Lanman		ht	
+53942	Letters from a Landscape Painter	Charles Lanman		t	
+48358	A Tour to the River Saguenay, in Lower Canada	Charles Lanman		nt	
+457	The Price She Paid	David Graham Phillips		+	
+16249	Bought and Paid For; From the Play of George Broadhurst	Arthur Hornblow and George Howells Broadhurst		+d	
+64757	Paid off	Walt Coburn		+!a	
+47388	Agua de Nieve (Novela)	Concha Espina	es		
+52469	La Anexión de Puerto-Rico a los Estados Unidos de America	Juan B. Nieves	es	h	
+31649	Chiaroscuro: Vertellingen tusschen licht en donker	Carel van Nievelt	nl		
+24675	Ontboezemingen	Carel van Nievelt	nl	t	
+48587	Die stählerne Mauer: Reise zur deutschen Front, 1915, Zweiter Teil	Ludwig Ganghofer	de	hz	
+36382	Der Unterkiefer des Homo Heidelbergensis: Aus den Sanden von Mauer bei Heidelberg	Otto Schoetensack	de	s	3
+53013	Anweisung zum Weinbau an Gebäuden, Mauern, Lauben und Bäumen	Johann Gottfried Bornemann	de	n	
+66770	Aus grauen Mauern und grünen Weiten	Gustav Riess	de	f	
+60119	Isis very much unveiled, being the story of the great Mahatma hoax	Fydell Edmund Garrett		hqr	
+30184	The Fairy Changeling and Other Poems	Dora Sigerson Shorter		+fov	
+9483	The Story and Song of Black Roderick	Dora Sigerson Shorter		+flov	
+75220	Historias das Ilhas: (Reminiscencias dos Açores e da Madeira)	Maximiliano de Azevedo	pt	l	4
+21011	Tratado das Ilhas Novas	Francisco de Sousa	pt	ht	
+27413	Á Ilha da Madeira	José Ramos Coelho	pt	o	
+21429	Portugal e Ilhas Adjacentes: Exposição Ethnografica Portugueza	Adolfo Coelho	pt	h	
+42762	Memoria historica sobre as ilhas dos Açores	Francisco Affonso Da Costa Chaves E Mello	pt	h	
+31576	Memoria sobre a descoberta das ilhas de Porto Santo e Madeira 1418-1419	Emiliano Augusto de Bettencourt	pt	h	
+36404	Memoria hydrografica das ilhas de Cabo Verde	F. A. Cabral	pt	st	
+14775	Elämän hawainnoita 03: Suku=ylpeys; Tahdon woima	Pietari Päivärinta	fi	h	
+69884	Uittomiehiä ja kullankaivajia	Stewart Edward White	fi	a	

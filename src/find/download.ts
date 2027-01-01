@@ -8,8 +8,9 @@ type Options = {
 /** The server gave an answer, but not the file. Asking again would not help. */
 class WrongAnswer extends Error {}
 
-/** So long may a server be silent, in milliseconds. */
-const maxSilence = 15_000;
+/** So long may a server be silent, in milliseconds. Now and then one never answers, and a second try works at once. */
+const maxSilence = 8_000;
+const maxSilenceOfLastTry = 15_000;
 /** A smaller download starts again when the line breaks. */
 const worthKeeping = 1_000_000;
 
@@ -18,11 +19,13 @@ export async function download(url: string, { signal, range, onProgress }: Optio
   let chunks: Uint8Array<ArrayBuffer>[] = [];
   let done = 0;
   let total = range ? range[1] - range[0] : 0;
+  let isLastTry = false;
 
   const loadTheRest = async () => {
     const attempt = new AbortController();
+    const silence = isLastTry ? maxSilenceOfLastTry : maxSilence;
     const stop = () => attempt.abort();
-    let timer = setTimeout(stop, maxSilence);
+    let timer = setTimeout(stop, silence);
     signal.addEventListener('abort', stop);
     try {
       signal.throwIfAborted();
@@ -43,7 +46,7 @@ export async function download(url: string, { signal, range, onProgress }: Optio
         const { value } = await reader.read();
         if (!value) break;
         clearTimeout(timer);
-        timer = setTimeout(stop, maxSilence);
+        timer = setTimeout(stop, silence);
         chunks.push(value);
         done += value.length;
         onProgress?.(done, total);
@@ -56,7 +59,6 @@ export async function download(url: string, { signal, range, onProgress }: Optio
     }
   };
 
-  let isLastTry = false;
   while (true) {
     const doneBefore = done;
     try {

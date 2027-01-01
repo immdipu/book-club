@@ -1,95 +1,95 @@
 lets-read/a1a826f7-1ef4-4e93-94f0-c6aba724539c	Rimi's Red Book	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/a1a826f7-1ef4-4e93-94f0-c6aba724539c/Rimis-Red-Book_eng_PORTRAIT_V12024.04.03T150044+0000.pdf	https://letsread-images.hamropatro.com/d5bq4FSuCTJlijvTToKjweIW_YM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/070ccc2d-c657-43a3-a10f-58b16e9f9760.jpg
-53349	Our Cavalry	Michael Frederic Rimington		hz
-13005	Representative Plays by American Dramatists: 1856-1911: Francesca da Rimini	George H. Boker		+dh
-15131	With Rimington	L. March Phillipps		bhz
+53349	Our Cavalry	Michael Frederic Rimington		hz	
+13005	Representative Plays by American Dramatists: 1856-1911: Francesca da Rimini	George H. Boker		+dh	
+15131	With Rimington	L. March Phillipps		bhz	
 lets-read/a501558d-e131-40e8-b422-41a3689dd138	The Fascinating Fibonaccis	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/a501558d-e131-40e8-b422-41a3689dd138/The-Fascinating-Fibonaccis_eng_PORTRAIT_V12024.04.03T180537+0000.pdf	https://letsread-images.hamropatro.com/BsDTbxbrKNYadnk8K-ZLX106SCU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/038481ad-f174-4572-8228-4b9a435cb925.jpg
-14058	Readings on Fascism and National Socialism			hq
-39958	Life History and Ecology of the Five-Lined Skink, Eumeces fasciatus	Henry S. Fitch		!ns
-5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+a
-15610	First Love, and Other Fascinating Stories of Spanish Life			y
-32368	Peerless prestidigitation: Being a collection of entirely new ideas and effects in the fascinating art of…	Herbert De Caston		
-60529	The Fascinating Stranger, and Other Stories	Booth Tarkington		+y
-21954	Het moderne Egypte: Wat er te zien en te hooren valt tusschen Kaïro en Faschoda	A. B. de Guerville	nl	ht
-11510	Fascinating San Francisco	Fred Brandt and Andrew Y. Wood		hjkt
-77090	The pedigree of fascism: A popular essay on the Western philosophy of politics	Aline Lion		hq
-37443	The fascinating Boston: how to dance and how to teach the popular new social favorite	Alfonso Josephs Sheafe		
-31224	Geographic Distribution of the Pocket Mouse, Perognathus fasciatus	J. Knox Jones		!ns
-77375	Mission from Cape Coast Castle to Ashantee: with a statistical account of that kingdom, and geographical…	T. Edward Bowdich		
-8576	By Sheer Pluck: A Tale of the Ashanti War	G. A. Henty		ah
-20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ah
-32910	With Wolseley to Kumasi: A Tale of the First Ashanti War	F. S. Brereton		!ah
-52743	The Believer Not Ashamed of the Gospel	Edward Hoare		hr
-8186	Actes et Paroles, Volume 1	Victor Hugo	fr	q
-8453	Actes et Paroles, Volume 2: Pendant l'exil 1852-1870	Victor Hugo	fr	q
-54231	La casserole: drame en un acte, en prose	Oscar Méténier	fr	+d
-8490	Actes et Paroles, Volume 4: Depuis l'Exil 1876-1885	Victor Hugo	fr	h
-9453	Le Voyage de Monsieur Perrichon: Comédie en quatre actes	Eugène Labiche and Édouard Martin	fr	du
-38849	L'oiseau bleu: Féerie en six actes et douze tableaux	Maurice Maeterlinck	fr	+d
-18321	Acté	Alexandre Dumas	fr	hl
-8454	Actes et Paroles, Volume 3	Victor Hugo	fr	hq
-39637	Les fiançailles: Féerie en cinq actes et onze tableaux	Maurice Maeterlinck	fr	+d
-19540	La Tosca: Drame en cinq actes	Victorien Sardou	fr	d
-51014	Le père humilié: Drame en quatre actes	Paul Claudel	fr	+d
-42592	Le Fils de Coralie: Comédie en quatre actes en prose	Albert Delpit	fr	+d
-75328	Els vells: Drama en tres actes	Ignasi Iglesias	ca	+d
-11037	La veille d'armes: Pièce en cinq actes	Claude Farrère and Lucien Népoty	fr	+!dhz
-51012	L'otage: Drame en trois actes	Paul Claudel	fr	+d
-51013	Le pain dur: Drame en trois actes	Paul Claudel	fr	+d
-14751	Le retour de l'exilé: Drame en cinq actes et huit tableaux	Louis Honoré Fréchette	fr	+d
-48962	Anno 7603: Skuespil i 6 Acter	Johan Herman Wessel	da	+d
-76248	La reina del cor: Comedia lírica en un acte	Ignasi Iglesias	ca	+dl
-75459	Le Père Lebonnard: Comédie en 4 actes, en vers, reprise à la Comédie Française le 4 août 1904	Jean Aicard	fr	+du
-75809	Jesús que torna: Drama en tres actes y en prosa	Angel Guimerá	ca	+d
-12603	La tête de Martin: Comédie en un acte	Eugène Grangé and others	fr	du
-73206	L'essayeuse: pièce en un acte	Pierre Veber	fr	+du
-33422	Les diables noirs: drame en quatre actes	Victorien Sardou	fr	+d
-74541	Les ales d'Ernestina: Drama en tres actes	Prudenci Bertrana	ca	
-66793	L'Aiglon: Drame en six actes, en vers	Edmond Rostand	fr	+d
-9892	La Muette de Portici: Opéra en cinq actes		fr	+d
-75635	La resclosa: Drama en tres actes	Ignasi Iglesias	ca	+d
-26823	Michel Strogoff: Pièce à grand spectacle en 5 actes et 16 tableaux	Adolphe d' Ennery and Jules Verne	fr	+ad
-9893	Le Comte Ory: Opéra en deux actes		fr	+djlu
-73457	L'apotecari de Malgrat: Comedia en un acte y en prosa	Teodoro Baró	ca	+du
-76390	Matrimonis a Montserrat ó Buscant la perduda: Anada en dos actes i en diferents quadros	Conrad Roure	ca	+du
-74795	Gala Placidia: Tragedia en tres actes	Angel Guimerá	ca	dh
-64862	La Princesse lointaine: Pièce en quatre actes, en vers	Edmond Rostand	fr	+d
-72977	La barca dels afligits: Marina en un acte	Apeles Mestres	ca	+d
-72794	El cor del poble: Drama en tres actes	Ignasi Iglesias	ca	+d
-61075	Pelléas et Mélisande: Drame lyrique en cinq actes	Maurice Maeterlinck	fr	+d
-73060	La bona gent: Obra en quatre actes	Santiago Rusiñol	ca	+d
-73777	Andrónica: Tragedia en tres actes y en vers	Angel Guimerá	ca	+dh
-19536	Le pacha trompé ou Les deux ours: Pièce comique en un acte	Ernest Doin	fr	du
-76957	Ja hi van al África: Pessa patriótica en un acte	J. A. Ferrer Fernández	ca	d
-15361	Félix Poutré: Drame historique en quatre actes	Louis Honoré Fréchette	fr	+dh
-57839	Les Romanesques: comédie en trois actes en vers	Edmond Rostand	fr	+dlu
-19519	Le divorce du tailleur: Pièce archi-comique en un acte	Ernest Doin	fr	+du
-23618	Gutenberg, pièce historique en 5 actes, 8 tableaux	Louis Figuier	fr	+dh
-78837	Lo ferrer de tall: Drama en tres actes i en vers	Frederic Soler i Hubert	ca	
-72784	Auteurs, acteurs, spectateurs	Tristan Bernard	fr	+d
-77439	Gent d'ara: Comedia en dos actes	Eduard Coca i Vallmajor	ca	
-77061	Nausica: Tragedia en tres actes treta de l'Odissea d'Homer	Joan Maragall	ca	dfv
-77233	La mare eterna: Drama en tres actes	Ignasi Iglesias	ca	
-77352	La neboda: Comedia en tres actes en prosa	Teodoro Baró	ca	
-77503	L'Arlésienne: Pièce en trois actes et cinq tableaux	Alphonse Daudet	fr	
-77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr	
-77898	Lo Rector de Vallfogona: Drama en tres actes y en vers	Frederic Soler i Hubert	ca	
-78597	La Sirena: Drama en quatre actes y un cuadro	Josep Pin i Soler	ca	
-78279	¡Africa!: Comedia en tres actes y en prosa	A. Ferrer i Codina	ca	
-78712	Una nit de carnaval: Pessa en un acte y en vers	Joaquín Dimas	ca	
-78453	Els idols: Quadre en un acte y en prosa	Carme Karr	ca	
-13689	Sea-Wolves of the Mediterranean: The grand period of the Moslem corsairs	E. Hamilton Currey		hz
-30178	Our Moslem Sisters			hr
-12918	Iranian Influence on Moslem Literature, Part I	Konstantin Aleksandrovich Inostrantzev		fhrv
-74846	A Moslem seeker after God: showing Islam at its best in the life and teaching of al-Ghazali, mystic and…	Samuel Marinus Zwemer		bhr
-63390	Moslem and Frank;	G. L. M. Strauss		h
-11383	Scientific American Supplement, No. 531, March 6, 1886			s
-11538	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 531, January 28, 1832			h
-41239	Tusschen mal en dwaas	P. J. Andriessen and Clementine Helm	nl	u
-49571	The Girl's Own Paper, Vol. XX, No. 982, October 22, 1898			+h
-15506	Philip Winwood	Robert Neilson Stephens		h
-51386	Auf silbernen Gefilden: Ein Mond-Roman	Jerzy Zulawski	de	x
-55267	Ei sitä voi koskaan tietää	Bernard Shaw	fi	!du
-76589	Mitä kylvää sitä niittää: Kertomus	Heikki Meriläinen	fi	h
-64847	Headhunters of Nuamerica	Stanton A. Coblentz		+!x
-59765	Cítanka pro skoly obecné. Díl I	Jan Stastný and others	cs	+c
-65680	Il castello di Trezzo: Novella storica	Giambattista Bazzoni	it	h
+14058	Readings on Fascism and National Socialism			hq	
+39958	Life History and Ecology of the Five-Lined Skink, Eumeces fasciatus	Henry S. Fitch		!ns	
+5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+a	
+15610	First Love, and Other Fascinating Stories of Spanish Life			y	
+32368	Peerless prestidigitation: Being a collection of entirely new ideas and effects in the fascinating art of…	Herbert De Caston			
+60529	The Fascinating Stranger, and Other Stories	Booth Tarkington		+y	
+21954	Het moderne Egypte: Wat er te zien en te hooren valt tusschen Kaïro en Faschoda	A. B. de Guerville	nl	ht	3
+11510	Fascinating San Francisco	Fred Brandt and Andrew Y. Wood		hjkt	
+77090	The pedigree of fascism: A popular essay on the Western philosophy of politics	Aline Lion		hq	
+37443	The fascinating Boston: how to dance and how to teach the popular new social favorite	Alfonso Josephs Sheafe			
+31224	Geographic Distribution of the Pocket Mouse, Perognathus fasciatus	J. Knox Jones		!ns	
+77375	Mission from Cape Coast Castle to Ashantee: with a statistical account of that kingdom, and geographical…	T. Edward Bowdich			9
+8576	By Sheer Pluck: A Tale of the Ashanti War	G. A. Henty		ah	
+20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ah	
+32910	With Wolseley to Kumasi: A Tale of the First Ashanti War	F. S. Brereton		!ah	
+52743	The Believer Not Ashamed of the Gospel	Edward Hoare		hr	
+8186	Actes et Paroles, Volume 1	Victor Hugo	fr	q	
+8453	Actes et Paroles, Volume 2: Pendant l'exil 1852-1870	Victor Hugo	fr	q	
+54231	La casserole: drame en un acte, en prose	Oscar Méténier	fr	+d	
+8490	Actes et Paroles, Volume 4: Depuis l'Exil 1876-1885	Victor Hugo	fr	h	
+9453	Le Voyage de Monsieur Perrichon: Comédie en quatre actes	Eugène Labiche and Édouard Martin	fr	du	
+38849	L'oiseau bleu: Féerie en six actes et douze tableaux	Maurice Maeterlinck	fr	+d	
+18321	Acté	Alexandre Dumas	fr	hl	
+8454	Actes et Paroles, Volume 3	Victor Hugo	fr	hq	
+39637	Les fiançailles: Féerie en cinq actes et onze tableaux	Maurice Maeterlinck	fr	+d	
+19540	La Tosca: Drame en cinq actes	Victorien Sardou	fr	d	
+51014	Le père humilié: Drame en quatre actes	Paul Claudel	fr	+d	
+42592	Le Fils de Coralie: Comédie en quatre actes en prose	Albert Delpit	fr	+d	
+75328	Els vells: Drama en tres actes	Ignasi Iglesias	ca	+d	
+11037	La veille d'armes: Pièce en cinq actes	Claude Farrère and Lucien Népoty	fr	+!dhz	
+51012	L'otage: Drame en trois actes	Paul Claudel	fr	+d	
+51013	Le pain dur: Drame en trois actes	Paul Claudel	fr	+d	
+14751	Le retour de l'exilé: Drame en cinq actes et huit tableaux	Louis Honoré Fréchette	fr	+d	
+48962	Anno 7603: Skuespil i 6 Acter	Johan Herman Wessel	da	+d	
+76248	La reina del cor: Comedia lírica en un acte	Ignasi Iglesias	ca	+dl	
+75459	Le Père Lebonnard: Comédie en 4 actes, en vers, reprise à la Comédie Française le 4 août 1904	Jean Aicard	fr	+du	4
+75809	Jesús que torna: Drama en tres actes y en prosa	Angel Guimerá	ca	+d	
+12603	La tête de Martin: Comédie en un acte	Eugène Grangé and others	fr	du	
+73206	L'essayeuse: pièce en un acte	Pierre Veber	fr	+du	
+33422	Les diables noirs: drame en quatre actes	Victorien Sardou	fr	+d	
+74541	Les ales d'Ernestina: Drama en tres actes	Prudenci Bertrana	ca		
+66793	L'Aiglon: Drame en six actes, en vers	Edmond Rostand	fr	+d	
+9892	La Muette de Portici: Opéra en cinq actes		fr	+d	
+75635	La resclosa: Drama en tres actes	Ignasi Iglesias	ca	+d	
+26823	Michel Strogoff: Pièce à grand spectacle en 5 actes et 16 tableaux	Adolphe d' Ennery and Jules Verne	fr	+ad	
+9893	Le Comte Ory: Opéra en deux actes		fr	+djlu	
+73457	L'apotecari de Malgrat: Comedia en un acte y en prosa	Teodoro Baró	ca	+du	
+76390	Matrimonis a Montserrat ó Buscant la perduda: Anada en dos actes i en diferents quadros	Conrad Roure	ca	+du	
+74795	Gala Placidia: Tragedia en tres actes	Angel Guimerá	ca	dh	
+64862	La Princesse lointaine: Pièce en quatre actes, en vers	Edmond Rostand	fr	+d	
+72977	La barca dels afligits: Marina en un acte	Apeles Mestres	ca	+d	
+72794	El cor del poble: Drama en tres actes	Ignasi Iglesias	ca	+d	
+61075	Pelléas et Mélisande: Drame lyrique en cinq actes	Maurice Maeterlinck	fr	+d	
+73060	La bona gent: Obra en quatre actes	Santiago Rusiñol	ca	+d	
+73777	Andrónica: Tragedia en tres actes y en vers	Angel Guimerá	ca	+dh	
+19536	Le pacha trompé ou Les deux ours: Pièce comique en un acte	Ernest Doin	fr	du	
+76957	Ja hi van al África: Pessa patriótica en un acte	J. A. Ferrer Fernández	ca	d	
+15361	Félix Poutré: Drame historique en quatre actes	Louis Honoré Fréchette	fr	+dh	
+57839	Les Romanesques: comédie en trois actes en vers	Edmond Rostand	fr	+dlu	
+19519	Le divorce du tailleur: Pièce archi-comique en un acte	Ernest Doin	fr	+du	
+23618	Gutenberg, pièce historique en 5 actes, 8 tableaux	Louis Figuier	fr	+dh	
+78837	Lo ferrer de tall: Drama en tres actes i en vers	Frederic Soler i Hubert	ca		
+72784	Auteurs, acteurs, spectateurs	Tristan Bernard	fr	+d	
+77439	Gent d'ara: Comedia en dos actes	Eduard Coca i Vallmajor	ca		
+77061	Nausica: Tragedia en tres actes treta de l'Odissea d'Homer	Joan Maragall	ca	dfv	
+77233	La mare eterna: Drama en tres actes	Ignasi Iglesias	ca		
+77352	La neboda: Comedia en tres actes en prosa	Teodoro Baró	ca		
+77503	L'Arlésienne: Pièce en trois actes et cinq tableaux	Alphonse Daudet	fr		
+77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr		
+77898	Lo Rector de Vallfogona: Drama en tres actes y en vers	Frederic Soler i Hubert	ca		
+78597	La Sirena: Drama en quatre actes y un cuadro	Josep Pin i Soler	ca		
+78279	¡Africa!: Comedia en tres actes y en prosa	A. Ferrer i Codina	ca		
+78712	Una nit de carnaval: Pessa en un acte y en vers	Joaquín Dimas	ca		
+78453	Els idols: Quadre en un acte y en prosa	Carme Karr	ca		
+13689	Sea-Wolves of the Mediterranean: The grand period of the Moslem corsairs	E. Hamilton Currey		hz	
+30178	Our Moslem Sisters			hr	
+12918	Iranian Influence on Moslem Literature, Part I	Konstantin Aleksandrovich Inostrantzev		fhrv	
+74846	A Moslem seeker after God: showing Islam at its best in the life and teaching of al-Ghazali, mystic and…	Samuel Marinus Zwemer		bhr	
+63390	Moslem and Frank;	G. L. M. Strauss		h	
+11383	Scientific American Supplement, No. 531, March 6, 1886			s	7
+11538	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 531, January 28, 1832			h	
+41239	Tusschen mal en dwaas	P. J. Andriessen and Clementine Helm	nl	u	
+49571	The Girl's Own Paper, Vol. XX, No. 982, October 22, 1898			+h	
+15506	Philip Winwood	Robert Neilson Stephens		h	
+51386	Auf silbernen Gefilden: Ein Mond-Roman	Jerzy Zulawski	de	x	
+55267	Ei sitä voi koskaan tietää	Bernard Shaw	fi	!du	
+76589	Mitä kylvää sitä niittää: Kertomus	Heikki Meriläinen	fi	h	
+64847	Headhunters of Nuamerica	Stanton A. Coblentz		+!x	
+59765	Cítanka pro skoly obecné. Díl I	Jan Stastný and others	cs	+c	
+65680	Il castello di Trezzo: Novella storica	Giambattista Bazzoni	it	h	

@@ -7,503 +7,503 @@ lets-read/d05442a7-c8d1-4851-bf9f-6b8fb1f4179b	Counting Animals	Let’s Read		+A
 lets-read/f4688deb-d638-421f-9665-062fe09decd0	Beautiful Water Animals	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f4688deb-d638-421f-9665-062fe09decd0/ສັດນໍ້າທີ່ສວຍງາມ_eng_PORTRAIT_V12024.12.13T193448+0000.pdf	https://letsread-images.hamropatro.com/1ccALYOnzOtxQ9auxTg7HPpNmv0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/e5e6ebf6-6b6e-4d67-8694-21249e6ca7b2.png
 lets-read/4e6a8d74-53f0-46f7-9162-4e44ec20fe7c	Animal Hide-and-Seek	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4e6a8d74-53f0-46f7-9162-4e44ec20fe7c/Animal-Hide-and-Seek_eng_PORTRAIT_V12024.04.03T150139+0000.pdf	https://letsread-images.hamropatro.com/07CIFJMtmwmpvDyDTJaDLZAoohY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/59894842-9a18-4355-b457-deb23f8ebc50.jpg
 lets-read/6a297bbc-c87e-4643-84ee-494948787fcb	The Animals Meeting	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6a297bbc-c87e-4643-84ee-494948787fcb/The-Animals-Meeting_eng_PORTRAIT_V12024.04.03T150105+0000.pdf	https://letsread-images.hamropatro.com/O8cS_gUta1DQhejpbqyg5R4gMoQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f2422b4f-ecdf-4cc7-9c75-23d5704146a4.jpg
-25718	The Watchers of the Trails: A Book of Animal Life	Charles G. D. Roberts		n
-60000	The Living Animals of the World, Volume 1 (of 2)			n
-59058	Aristotle's History of Animals	Aristotle		hs
-21608	The Dawn of Reason; or, Mental Traits in the Lower Animals	James Weir		ps
-21973	Anecdotes of the Habits and Instinct of Animals	R. Lee		n
-3332	The Variation of Animals and Plants under Domestication	Charles Darwin		s
-56506	The Geographical Distribution of Animals, Volume 1	Alfred Russel Wallace		ns
-22829	No Animal Food; and Nutrition and Diet; with Vegetable Recipes	Rupert H. Wheldon		k
-25428	Anecdotes of Animals			cy
-40772	Human Animals	Frank Hamel		fv
-44685	Story of the Bible Animals	J. G. Wood		nr
-38687	Zoological Mythology; or, The Legends of Animals, Volume 1 (of 2)	Angelo De Gubernatis		fv
-42964	Bible animals: being a description of every living creature mentioned in the Scripture, from the ape to the…	J. G. Wood		nr
-56507	The Geographical Distribution of Animals, Volume 2	Alfred Russel Wallace		ns
-38315	Artistic Anatomy of Animals	Édouard Cuyer		js
-34450	The Nature of Animal Light	E. Newton Harvey		!s
-40459	Animal Intelligence	George John Romanes		ps
-19042	Animal Figures in the Maya Codices	Alfred M. Tozzer and Glover M. Allen		fhnv
-38688	Zoological Mythology; or, The Legends of Animals, Volume 2 (of 2)	Angelo De Gubernatis		fv
-52551	The Art of Preserving All Kinds of Animal and Vegetable Substances for Several Years, 2nd ed.	Nicolas Appert		ks
-45923	Parasites: A Treatise on the Entozoa of Man and Animals	T. Spencer Cobbold		ns
-38013	Animals of the Past	Frederic A. Lucas		ns
-60718	The Living Animals of the World, Volume 2 (of 2)			n
-20426	Form and Function: A Contribution to the History of Animal Morphology	E. S. Russell		hs
-34175	Domestic Animals	Richard Lamb Allen		s
-18767	Stories about Animals: with Pictures to Match	Francis C. Woodworth		cfny
-54462	Animal Behaviour	C. Lloyd Morgan		pqs
-48399	Kingless Folk, and Other Addresses on Bible Animals	John Adams		nr
-42414	The Animal World, A Book of Natural History	Theodore Wood		cn
-41705	Anima Poetæ	Samuel Taylor Coleridge		
-38208	The Animal Story Book			cy
-40215	Descriptive Zoopraxography; or, the science of animal locomotion made popular	Eadweard Muybridge		js
-54972	Les fleurs animées - Tome 1	J. J. Grandville	fr	x
-69904	Animal intelligence: Experimental studies	Edward L. Thorndike		ps
-18233	Animal Ghosts; Or, Animal Hauntings and the Hereafter	Elliott O'Donnell		!frvw
-44422	Eccentricities of the Animal Creation.	John Timbs		hn
-48196	Zoölogy: The Science of Animal Life	Ernest Ingersoll		s
-42660	Experiments on Animals	Stephen Paget		hs
-6052	The Minds and Manners of Wild Animals: A Book of Personal Observations	William T. Hornaday		ns
-50776	A Natural History for Young People: Our Animal Friends in Their Native Homes	Phebe Westcott Humphreys		cns
-2871	The Variation of Animals and Plants under Domestication — Volume 1	Charles Darwin		s
-67065	An anatomical disquisition on the motion of the heart & blood in animals	William Harvey		s
-46040	The Kindred of the Wild: A Book of Animal Life	Charles G. D. Roberts		ny
-51949	Horse Stories, and Stories of Other Animals	Thomas Wallace Knox		cny
-73455	Animated cartoons: How they are made, their origin and development	Edwin George Lutz		dj
-67073	Our Humble Helpers: Familiar Talks on the Domestic Animals	Jean-Henri Fabre		cn
-52085	Half hours with the lower animals: protozoans, sponges, corals, shells, insects, and crustaceans	Charles Frederick Holder		ns
-19850	The Human Side of Animals	Royal Dixon		!nqs
-51078	Venoms: Venomous Animals and Antivenomous Serum-therapeutics	A. Calmette		s
-40362	Stories of the Universe: Animal Life	B. Lindsay		ns
-42381	Watched by Wild Animals	Enos A. Mills		nt
-58900	Where Animals Talk: West African Folk Lore Tales	Robert Hamill Nassau		+fv
-41192	Animal Proteins	Hugh Garner Bennett		s
-53363	Glue, gelatine, animal charcoal, phosphorous, cements, pastes and mucilages: comprising the raw materials and…	F. Dawidowsky		
-8075	The Junior Classics, Volume 8: Animal and Nature Stories			cny
-39998	The Science of Animal Locomotion (Zoopraxography)	Eadweard Muybridge		js
-46849	Animal life of the British Isles: a pocket guide to the mammals, reptiles and batrachians of wayside and…	Edward Step		hn
-35490	Seaside Studies in Natural History. Marine Animals of Massachusetts Bay. Radiates.	Elizabeth Cabot Cary Agassiz and Alexander Agassiz		ns
-30310	Special report on diseases of cattle	United States. Bureau of Animal Industry and others		s
-52010	Some Animal Stories	Charles G. D. Roberts		y
-70669	Aesthetical and philosophical essays: introducing the dissertation on the "connection between the animal and…	Friedrich Schiller		q
-42416	Piccole anime	Matilde Serao	it	c
-53764	The Tower Menagerie: comprising the natural history of the animals contained in that establishment; with…	Edward Turner Bennett		hns
-59475	Wild Animals of North America	Edward William Nelson		!ns
-47907	Mr. Punch's "Animal Land"	Edward Tennyson Reed		ju
-10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		n
-52134	Ants and Some Other Insects: An Inquiry Into the Psychic Powers of These Animals	Auguste Forel		ps
-65720	The Place of Animals in Human Thought	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		fhq
-24263	A Hundred Anecdotes of Animals	Percy J. Billinghurst		cy
-77014	Select works of Porphyry: Containing his four books on abstinence from animal food; his treatise on the…	Porphyry		qr
-48010	Animal Parasites and Messmates	P. J. van Beneden		ns
-28897	The Variation of Animals and Plants Under Domestication, Volume II (of 2)	Charles Darwin		s
-49818	Animal Life and Intelligence	C. Lloyd Morgan		s
-17782	Animal Children: The Friends of the Forest and the Plain	Edith Brown Kirkwood		+cno
-2872	The Variation of Animals and Plants under Domestication — Volume 2	Charles Darwin		s
-42277	The Grizzly, Our Greatest Wild Animal	Enos A. Mills		n
-72123	The Arctic World: Its plants, animals, and natural phenomena. With a historical sketch of Arctic discovery…			nst
-40873	Paths of the Mound-Building Indians and Great Game Animals	Archer Butler Hulbert		h
-2932	On the Relations of Man to the Lower Animals	Thomas Henry Huxley		s
-38954	Eye Spy: Afield with Nature Among Flowers and Animate Things	W. Hamilton Gibson		n
-17185	Stories about the Instinct of Animals, Their Characters, and Habits	Thomas Bingley		cn
-33687	Illustrative Anecdotes of the Animal Kingdom	Samuel G. Goodrich		n
-38363	A little brother to the bear, and other animal studies	William J. Long		n
-2284	Animal Heroes	Ernest Thompson Seton		fny
-51933	Tommy Smith's Animals	Edmund Selous		+cn
-62537	Home Life in All Lands—Book III—Animal Friends and Helpers	Charles Morris		+cn
-34461	Red Hunters and the Animal People	Charles A. Eastman		+fnv
-76132	Living lights: A popular account of phosphorescent animals and vegetables	Charles Frederick Holder		ns
-50466	Animal Chums: True Tales about Four-footed Friends	Jean McIntosh		+cy
-57075	Vie privée et publique des animaux		fr	u
-29816	The Industries of Animals	Frédéric Houssay		ns
-43287	Father Thrift and His Animal Friends	Joseph C. Sindelar		+c
-75327	The world of the great forest: how animals, birds, reptiles, insects talk, think, work, and live	Paul B. Du Chaillu		n
-71509	The curiosities of food: or, The dainties and delicacies of different nations obtained from the animal kingdom	P. L. Simmonds		kt
-8729	The Dancing Mouse: A Study in Animal Behavior	Robert Mearns Yerkes		ps
-58214	Public and Private Life of Animals			du
-34984	A Guide for the Study of Animals	Worrallo Whitney and others		ns
-78879	Animals of ancient lands	Carroll Lane Fenton		!
-25887	Lola: or, The thought and speech of animals	Henny Kindermann		fnp
-72063	Once upon a time animal stories	Carolyn Sherwin Bailey		+!cfv
-43090	How to stuff birds and animals: A valuable book giving instruction in collecting, preparing, mounting, and…	Aaron A. Warford		
-44849	Colouration in Animals and Plants	Alfred Tylor		ns
-60517	The Courtship of Animals	W. P. Pycraft		s
-43686	De la démonialité des animaux incubes et succubes	Ludovico Maria Sinistrari	fr	hqr
-9048	Ballads, Founded on Anecdotes Relating to Animals	William Hayley		+co
-59560	Animal Castration	Alexandre François Augustin Liautard		s
-39656	The Square Book of Animals	Arthur Waugh		+co
-30328	A Book of Cheerful Cats and Other Animated Animals	J. G. Francis		cou
-46356	The Toxicity of Caffein: An experimental study on different species of animals	William Salant and J. B. Rieger		s
-18184	Animal Carvings from Mounds of the Mississippi Valley	Henry W. Henshaw		j
-10737	Book about Animals	Rufus Merrill		n
-66755	Animal Life in Field and Garden	Jean-Henri Fabre		ns
-56427	Animal Locomotion; or, walking, swimming, and flying	James Bell Pettigrew		s
-6970	The history of a mouthful of bread: and its effect on the organization of men and animals	Jean Macé		cs
-17068	The Animals' Rebellion	Clifton Bingham		+cux
-64498	Animals' Rights Considered in Relation to Social Progress	Henry S. Salt		q
-39706	Mother West Wind's Animal Friends	Thornton W. Burgess		+!cny
-23067	Stories of Animal Sagacity	William Henry Giles Kingston		cny
-64550	Intelligence in Plants and Animals	Thomas G. Gentry		qs
-43013	Animal Analogues: Verses and Illustrations	Robert Williams Wood		cou
-25568	Domesticated animals: Their relation to man and to his advancement in civilization	Nathaniel Southgate Shaler		hns
-59885	Wild Animals of the Rockies	James P. Gilligan		n
-44763	Gli animali alla guerra	Giulio Caprin	it	!
-61589	The Training of Wild Animals	Frank Charles Bostock		bn
-27933	Forest Neighbors: Life Stories of Wild Animals	William Davenport Hulbert		n
-20222	An ethical problem; or, Sidelights upon scientific experimentation on man and animals	Albert Leffingwell		qs
-70350	Dr. B. Mure's materia medica: or, provings of the principal animal and vegetable poisons of the Brazilian…	Benoît Mure		s
-23211	Curiosités judiciaires et historiques du moyen âge. Procès contre les animaux	Émile Agnel	fr	h
-15134	Supplement to Animal Sanctuaries in Labrador	William Wood		hn
-29839	The House in the Water: A Book of Animal Stories	Charles G. D. Roberts		cny
-14866	Animal Sanctuaries in Labrador	William Wood		n
-71454	Guide to the study of animal ecology	Charles C. Adams		ns
-8502	Common Diseases of Farm Animals	Robert Alexander Craig		ns
-71126	Animal portraiture	Richard Lydekker		jns
-66839	Les fleurs animées - Tome 2	J. J. Grandville	fr	x
-15367	The magic speech flower; or, Little Luke and his animal friends	Melvin Hix		+cf
-32545	The Haunters of the Silences: A Book of Animal Life	Charles G. D. Roberts		ny
-20130	Magazine, or Animadversions on the English Spelling (1703)	G. W.		!
-72336	The romance of the animal world: Interesting descriptions of the strange & curious in natural history	Edmund Selous		ns
-73009	How animals talk: And other pleasant studies of birds and beast	William J. Long		n
-37070	Animismus, Magie und Allmacht der Gedanken	Sigmund Freud	de	pq
-37743	The attitudes of animals in motion, illustrated with the zoopraxiscope	Eadweard Muybridge		js
-61875	Animal Stories from Eskimo Land			+acfvy
-74583	Wood-folk comedies: The play of wild-animal life on a natural stage	William J. Long		
-60132	Wild Animals of Yellowstone National Park	Harold J. Brodrick		n
-4044	What the Animals Do and Say	Eliza Lee Cabot Follen		c
-41507	Freezing a Mother-in-Law; or, Suspended Animation: A farce in one act	T. Edgar Pemberton		+du
-56767	Those Other Animals	G. A. Henty		n
-49639	The Mentor: Game Animals of America, Vol. 4, Num. 13, Serial No. 113, August 15, 1916	William T. Hornaday		hn
-60223	Les animaux et leurs hommes: Les hommes et leurs animaux	Paul Éluard	fr	o
-29261	Animaduersions uppon the annotacions and corrections of some imperfections of impressiones of Chaucer's workes	Francis Thynne		
-58118	Useful Knowledge: Volume 3. Animals	William Bingley		ns
-33434	The Squirrels and other animals	George Waring		cy
-60661	Haney's Art of Training Animals	W. H. Burroughs		n
-63692	Familiar Animals			+c
-22561	Tame Animals			+cn
-64661	8 anime in una bomba: Romanzo esplosivo	F. T. Marinetti	it	
-15003	Draft of a Plan for Beginning Animal Sanctuaries in Labrador	William Wood		n
-64595	Animat	Basil Wells		+!x
-17961	Kindness to Animals; Or, The Sin of Cruelty Exposed and Rebuked	Charlotte Elizabeth		cnr
-27655	De Rariorum Animalium atque Stirpium Historia	John Caius	la	hns
-71400	Trapping wild animals in Malay jungles	Charles Mayer		abt
-77155	Scepticism and animal faith: Introduction to a system of philosophy	George Santayana		
-67007	An Attempt to Investigate the Seat of Animal Life	Henry Curtis		s
-78413	Report of Dr. Benjamin Franklin, and other commissioners, charged by the King of France, with the examination…	France. Commissaires chargés par le roi de l'examen du magnétisme animal		
-67105	The Animals' Christmas Tree	John P. Peters		cfv
-62315	Domestic animals: a story book for children			c
-65970	Which Shall Live—Men or Animals?	Ernest Harold Baynes		qs
-32345	The Animated Pinup	Lewis Parker		+x
-78604	The intelligence of invertebrate animals	Maynard Shipley		
-77207	"Quite wild animals"	Beatrice Curtis Brown		!
-58071	A Letter on Suspended Animation	Henry Hill Hickman		s
-17410	Ànimes atuïdes	Josep Roig i Raventós	ca	!
+25718	The Watchers of the Trails: A Book of Animal Life	Charles G. D. Roberts		n	2
+60000	The Living Animals of the World, Volume 1 (of 2)			n	42
+59058	Aristotle's History of Animals	Aristotle		hs	
+21608	The Dawn of Reason; or, Mental Traits in the Lower Animals	James Weir		ps	
+21973	Anecdotes of the Habits and Instinct of Animals	R. Lee		n	
+3332	The Variation of Animals and Plants under Domestication	Charles Darwin		s	6
+56506	The Geographical Distribution of Animals, Volume 1	Alfred Russel Wallace		ns	18
+22829	No Animal Food; and Nutrition and Diet; with Vegetable Recipes	Rupert H. Wheldon		k	
+25428	Anecdotes of Animals			cy	6
+40772	Human Animals	Frank Hamel		fv	
+44685	Story of the Bible Animals	J. G. Wood		nr	19
+38687	Zoological Mythology; or, The Legends of Animals, Volume 1 (of 2)	Angelo De Gubernatis		fv	
+42964	Bible animals: being a description of every living creature mentioned in the Scripture, from the ape to the…	J. G. Wood		nr	11
+56507	The Geographical Distribution of Animals, Volume 2	Alfred Russel Wallace		ns	10
+38315	Artistic Anatomy of Animals	Édouard Cuyer		js	
+34450	The Nature of Animal Light	E. Newton Harvey		!s	5
+40459	Animal Intelligence	George John Romanes		ps	
+19042	Animal Figures in the Maya Codices	Alfred M. Tozzer and Glover M. Allen		fhnv	4
+38688	Zoological Mythology; or, The Legends of Animals, Volume 2 (of 2)	Angelo De Gubernatis		fv	
+52551	The Art of Preserving All Kinds of Animal and Vegetable Substances for Several Years, 2nd ed.	Nicolas Appert		ks	
+45923	Parasites: A Treatise on the Entozoa of Man and Animals	T. Spencer Cobbold		ns	5
+38013	Animals of the Past	Frederic A. Lucas		ns	
+60718	The Living Animals of the World, Volume 2 (of 2)			n	
+20426	Form and Function: A Contribution to the History of Animal Morphology	E. S. Russell		hs	
+34175	Domestic Animals	Richard Lamb Allen		s	9
+18767	Stories about Animals: with Pictures to Match	Francis C. Woodworth		cfny	19
+54462	Animal Behaviour	C. Lloyd Morgan		pqs	4
+48399	Kingless Folk, and Other Addresses on Bible Animals	John Adams		nr	
+42414	The Animal World, A Book of Natural History	Theodore Wood		cn	6
+41705	Anima Poetæ	Samuel Taylor Coleridge			
+38208	The Animal Story Book			cy	5
+40215	Descriptive Zoopraxography; or, the science of animal locomotion made popular	Eadweard Muybridge		js	26
+54972	Les fleurs animées - Tome 1	J. J. Grandville	fr	x	14
+69904	Animal intelligence: Experimental studies	Edward L. Thorndike		ps	
+18233	Animal Ghosts; Or, Animal Hauntings and the Hereafter	Elliott O'Donnell		!frvw	
+44422	Eccentricities of the Animal Creation.	John Timbs		hn	
+48196	Zoölogy: The Science of Animal Life	Ernest Ingersoll		s	9
+42660	Experiments on Animals	Stephen Paget		hs	
+6052	The Minds and Manners of Wild Animals: A Book of Personal Observations	William T. Hornaday		ns	
+50776	A Natural History for Young People: Our Animal Friends in Their Native Homes	Phebe Westcott Humphreys		cns	9
+2871	The Variation of Animals and Plants under Domestication — Volume 1	Charles Darwin		s	
+67065	An anatomical disquisition on the motion of the heart & blood in animals	William Harvey		s	
+46040	The Kindred of the Wild: A Book of Animal Life	Charles G. D. Roberts		ny	4
+51949	Horse Stories, and Stories of Other Animals	Thomas Wallace Knox		cny	24
+73455	Animated cartoons: How they are made, their origin and development	Edwin George Lutz		dj	18
+67073	Our Humble Helpers: Familiar Talks on the Domestic Animals	Jean-Henri Fabre		cn	3
+52085	Half hours with the lower animals: protozoans, sponges, corals, shells, insects, and crustaceans	Charles Frederick Holder		ns	
+19850	The Human Side of Animals	Royal Dixon		!nqs	
+51078	Venoms: Venomous Animals and Antivenomous Serum-therapeutics	A. Calmette		s	6
+40362	Stories of the Universe: Animal Life	B. Lindsay		ns	
+42381	Watched by Wild Animals	Enos A. Mills		nt	
+58900	Where Animals Talk: West African Folk Lore Tales	Robert Hamill Nassau		+fv	
+41192	Animal Proteins	Hugh Garner Bennett		s	
+53363	Glue, gelatine, animal charcoal, phosphorous, cements, pastes and mucilages: comprising the raw materials and…	F. Dawidowsky			2
+8075	The Junior Classics, Volume 8: Animal and Nature Stories			cny	
+39998	The Science of Animal Locomotion (Zoopraxography)	Eadweard Muybridge		js	
+46849	Animal life of the British Isles: a pocket guide to the mammals, reptiles and batrachians of wayside and…	Edward Step		hn	33
+35490	Seaside Studies in Natural History. Marine Animals of Massachusetts Bay. Radiates.	Elizabeth Cabot Cary Agassiz and Alexander Agassiz		ns	4
+30310	Special report on diseases of cattle	United States. Bureau of Animal Industry and others		s	8
+52010	Some Animal Stories	Charles G. D. Roberts		y	
+70669	Aesthetical and philosophical essays: introducing the dissertation on the "connection between the animal and…	Friedrich Schiller		q	
+42416	Piccole anime	Matilde Serao	it	c	
+53764	The Tower Menagerie: comprising the natural history of the animals contained in that establishment; with…	Edward Turner Bennett		hns	6
+59475	Wild Animals of North America	Edward William Nelson		!ns	14
+47907	Mr. Punch's "Animal Land"	Edward Tennyson Reed		ju	4
+10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		n	
+52134	Ants and Some Other Insects: An Inquiry Into the Psychic Powers of These Animals	Auguste Forel		ps	
+65720	The Place of Animals in Human Thought	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		fhq	9
+24263	A Hundred Anecdotes of Animals	Percy J. Billinghurst		cy	6
+77014	Select works of Porphyry: Containing his four books on abstinence from animal food; his treatise on the…	Porphyry		qr	
+48010	Animal Parasites and Messmates	P. J. van Beneden		ns	
+28897	The Variation of Animals and Plants Under Domestication, Volume II (of 2)	Charles Darwin		s	
+49818	Animal Life and Intelligence	C. Lloyd Morgan		s	
+17782	Animal Children: The Friends of the Forest and the Plain	Edith Brown Kirkwood		+cno	4
+2872	The Variation of Animals and Plants under Domestication — Volume 2	Charles Darwin		s	
+42277	The Grizzly, Our Greatest Wild Animal	Enos A. Mills		n	
+72123	The Arctic World: Its plants, animals, and natural phenomena. With a historical sketch of Arctic discovery…			nst	14
+40873	Paths of the Mound-Building Indians and Great Game Animals	Archer Butler Hulbert		h	4
+2932	On the Relations of Man to the Lower Animals	Thomas Henry Huxley		s	
+38954	Eye Spy: Afield with Nature Among Flowers and Animate Things	W. Hamilton Gibson		n	3
+17185	Stories about the Instinct of Animals, Their Characters, and Habits	Thomas Bingley		cn	
+33687	Illustrative Anecdotes of the Animal Kingdom	Samuel G. Goodrich		n	
+38363	A little brother to the bear, and other animal studies	William J. Long		n	5
+2284	Animal Heroes	Ernest Thompson Seton		fny	
+51933	Tommy Smith's Animals	Edmund Selous		+cn	
+62537	Home Life in All Lands—Book III—Animal Friends and Helpers	Charles Morris		+cn	9
+34461	Red Hunters and the Animal People	Charles A. Eastman		+fnv	
+76132	Living lights: A popular account of phosphorescent animals and vegetables	Charles Frederick Holder		ns	3
+50466	Animal Chums: True Tales about Four-footed Friends	Jean McIntosh		+cy	
+57075	Vie privée et publique des animaux		fr	u	20
+29816	The Industries of Animals	Frédéric Houssay		ns	14
+43287	Father Thrift and His Animal Friends	Joseph C. Sindelar		+c	4
+75327	The world of the great forest: how animals, birds, reptiles, insects talk, think, work, and live	Paul B. Du Chaillu		n	9
+71509	The curiosities of food: or, The dainties and delicacies of different nations obtained from the animal kingdom	P. L. Simmonds		kt	
+8729	The Dancing Mouse: A Study in Animal Behavior	Robert Mearns Yerkes		ps	
+58214	Public and Private Life of Animals			du	19
+34984	A Guide for the Study of Animals	Worrallo Whitney and others		ns	
+78879	Animals of ancient lands	Carroll Lane Fenton		!	4
+25887	Lola: or, The thought and speech of animals	Henny Kindermann		fnp	
+72063	Once upon a time animal stories	Carolyn Sherwin Bailey		+!cfv	2
+43090	How to stuff birds and animals: A valuable book giving instruction in collecting, preparing, mounting, and…	Aaron A. Warford			
+44849	Colouration in Animals and Plants	Alfred Tylor		ns	3
+60517	The Courtship of Animals	W. P. Pycraft		s	6
+43686	De la démonialité des animaux incubes et succubes	Ludovico Maria Sinistrari	fr	hqr	
+9048	Ballads, Founded on Anecdotes Relating to Animals	William Hayley		+co	
+59560	Animal Castration	Alexandre François Augustin Liautard		s	3
+39656	The Square Book of Animals	Arthur Waugh		+co	
+30328	A Book of Cheerful Cats and Other Animated Animals	J. G. Francis		cou	4
+46356	The Toxicity of Caffein: An experimental study on different species of animals	William Salant and J. B. Rieger		s	
+18184	Animal Carvings from Mounds of the Mississippi Valley	Henry W. Henshaw		j	2
+10737	Book about Animals	Rufus Merrill		n	
+66755	Animal Life in Field and Garden	Jean-Henri Fabre		ns	5
+56427	Animal Locomotion; or, walking, swimming, and flying	James Bell Pettigrew		s	6
+6970	The history of a mouthful of bread: and its effect on the organization of men and animals	Jean Macé		cs	
+17068	The Animals' Rebellion	Clifton Bingham		+cux	3
+64498	Animals' Rights Considered in Relation to Social Progress	Henry S. Salt		q	
+39706	Mother West Wind's Animal Friends	Thornton W. Burgess		+!cny	
+23067	Stories of Animal Sagacity	William Henry Giles Kingston		cny	2
+64550	Intelligence in Plants and Animals	Thomas G. Gentry		qs	21
+43013	Animal Analogues: Verses and Illustrations	Robert Williams Wood		cou	
+25568	Domesticated animals: Their relation to man and to his advancement in civilization	Nathaniel Southgate Shaler		hns	2
+59885	Wild Animals of the Rockies	James P. Gilligan		n	3
+44763	Gli animali alla guerra	Giulio Caprin	it	!	
+61589	The Training of Wild Animals	Frank Charles Bostock		bn	4
+27933	Forest Neighbors: Life Stories of Wild Animals	William Davenport Hulbert		n	
+20222	An ethical problem; or, Sidelights upon scientific experimentation on man and animals	Albert Leffingwell		qs	
+70350	Dr. B. Mure's materia medica: or, provings of the principal animal and vegetable poisons of the Brazilian…	Benoît Mure		s	
+23211	Curiosités judiciaires et historiques du moyen âge. Procès contre les animaux	Émile Agnel	fr	h	
+15134	Supplement to Animal Sanctuaries in Labrador	William Wood		hn	
+29839	The House in the Water: A Book of Animal Stories	Charles G. D. Roberts		cny	
+14866	Animal Sanctuaries in Labrador	William Wood		n	
+71454	Guide to the study of animal ecology	Charles C. Adams		ns	
+8502	Common Diseases of Farm Animals	Robert Alexander Craig		ns	
+71126	Animal portraiture	Richard Lydekker		jns	22
+66839	Les fleurs animées - Tome 2	J. J. Grandville	fr	x	4
+15367	The magic speech flower; or, Little Luke and his animal friends	Melvin Hix		+cf	2
+32545	The Haunters of the Silences: A Book of Animal Life	Charles G. D. Roberts		ny	
+20130	Magazine, or Animadversions on the English Spelling (1703)	G. W.		!	
+72336	The romance of the animal world: Interesting descriptions of the strange & curious in natural history	Edmund Selous		ns	
+73009	How animals talk: And other pleasant studies of birds and beast	William J. Long		n	5
+37070	Animismus, Magie und Allmacht der Gedanken	Sigmund Freud	de	pq	
+37743	The attitudes of animals in motion, illustrated with the zoopraxiscope	Eadweard Muybridge		js	
+61875	Animal Stories from Eskimo Land			+acfvy	
+74583	Wood-folk comedies: The play of wild-animal life on a natural stage	William J. Long			2
+60132	Wild Animals of Yellowstone National Park	Harold J. Brodrick		n	4
+4044	What the Animals Do and Say	Eliza Lee Cabot Follen		c	
+41507	Freezing a Mother-in-Law; or, Suspended Animation: A farce in one act	T. Edgar Pemberton		+du	
+56767	Those Other Animals	G. A. Henty		n	2
+49639	The Mentor: Game Animals of America, Vol. 4, Num. 13, Serial No. 113, August 15, 1916	William T. Hornaday		hn	
+60223	Les animaux et leurs hommes: Les hommes et leurs animaux	Paul Éluard	fr	o	
+29261	Animaduersions uppon the annotacions and corrections of some imperfections of impressiones of Chaucer's workes	Francis Thynne			
+58118	Useful Knowledge: Volume 3. Animals	William Bingley		ns	5
+33434	The Squirrels and other animals	George Waring		cy	
+60661	Haney's Art of Training Animals	W. H. Burroughs		n	7
+63692	Familiar Animals			+c	
+22561	Tame Animals			+cn	
+64661	8 anime in una bomba: Romanzo esplosivo	F. T. Marinetti	it		
+15003	Draft of a Plan for Beginning Animal Sanctuaries in Labrador	William Wood		n	
+64595	Animat	Basil Wells		+!x	
+17961	Kindness to Animals; Or, The Sin of Cruelty Exposed and Rebuked	Charlotte Elizabeth		cnr	
+27655	De Rariorum Animalium atque Stirpium Historia	John Caius	la	hns	
+71400	Trapping wild animals in Malay jungles	Charles Mayer		abt	2
+77155	Scepticism and animal faith: Introduction to a system of philosophy	George Santayana			
+67007	An Attempt to Investigate the Seat of Animal Life	Henry Curtis		s	
+78413	Report of Dr. Benjamin Franklin, and other commissioners, charged by the King of France, with the examination…	France. Commissaires chargés par le roi de l'examen du magnétisme animal			
+67105	The Animals' Christmas Tree	John P. Peters		cfv	
+62315	Domestic animals: a story book for children			c	
+65970	Which Shall Live—Men or Animals?	Ernest Harold Baynes		qs	
+32345	The Animated Pinup	Lewis Parker		+x	
+78604	The intelligence of invertebrate animals	Maynard Shipley			
+77207	"Quite wild animals"	Beatrice Curtis Brown		!	3
+58071	A Letter on Suspended Animation	Henry Hill Hickman		s	
+17410	Ànimes atuïdes	Josep Roig i Raventós	ca	!	
 lets-read/84fe6277-654c-49d6-99b1-35f299a52d80	The Lion Runs and the Cow Walks	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/84fe6277-654c-49d6-99b1-35f299a52d80/តោបោល-គោដើរ_eng_PORTRAIT_V12024.04.02T192413+0000.pdf	https://letsread-images.hamropatro.com/lvKCgp8FUkwPFKxY0y4Dh0dkW50=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/44088114-3f99-4c59-963c-91f7055ee2cd.jpg
 lets-read/acc0a4f2-70d8-4b40-9c37-da0ade9c1bf0	Walking in the Garden	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/acc0a4f2-70d8-4b40-9c37-da0ade9c1bf0/ដើរលេងតាមសួន_eng_PORTRAIT_V12024.04.02T192859+0000.pdf	https://letsread-images.hamropatro.com/SLnbf_kK2T0cqBCwXBC2T9aKPlw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/590d5aa7-4e7e-4bc6-86c1-f54ccfaa754f.jpg
 lets-read/43918166-794a-48fb-9a0d-2566d895d7c1	A Walk Among Trees	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/43918166-794a-48fb-9a0d-2566d895d7c1/A-Walk-Among-Trees__PORTRAIT_V12024.04.03T182243+0000.pdf	https://letsread-images.hamropatro.com/BbFgXcPcpET27KTQy0fj8PtrRWA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b2f8983d-b11e-47d9-a455-73162018f0a9.jpg
 lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/19885981-eed4-4d4d-9cdb-b7568c32bc21/Walking-Together_eng_PORTRAIT_V12024.04.03T174342+0000.pdf	https://letsread-images.hamropatro.com/szcy1bctjOQekfTw28NyVH8JsL4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6a504b84-605e-457b-b650-3374cf82eb35.jpg
-25337	Genuine Mediumship; or, The Invisible Powers	William Walker Atkinson		qr
-27058	The Indian Question	Francis Amasa Walker		h
-39308	Walks in Rome	Augustus J. C. Hare		ht
-12480	Clairvoyance and Occult Powers	William Walker Atkinson		r
-832	Robin Hood	J. Walker McSpadden		+!afhv
-14610	Miss Elliot's Girls: Stories of Beasts, Birds, and Butterflies	Mary Spring Walker		cny
-41501	How to Read Human Nature: Its Inner States and Outer Forms	William Walker Atkinson		p
-22739	The Human Aura: Astral Colors and Thought Forms	William Walker Atkinson		qr
-41838	The Art of Logical Thinking; Or, The Laws of Reasoning	William Walker Atkinson		q
-26364	Reincarnation and the Law of Karma	William Walker Atkinson		qr
-16516	Walker's Appeal, with a Brief Sketch of His Life	David Walker and Henry Highland Garnet		bh
-41478	Memory: How to Develop, Train, and Use It	William Walker Atkinson		p
-43558	The Sandman's Hour: Stories for Bedtime	Abbie Phillips Walker		+cy
-13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		r
-49125	Stories from Dickens	J. Walker McSpadden and Charles Dickens		+!cy
-41892	Dynamic Thought; Or, The Law of Vibrant Energy	William Walker Atkinson		qr
-41358	Practical Mind-Reading	William Walker Atkinson		p
-8223	Edgar Huntly; or, Memoirs of a Sleep-Walker	Charles Brockden Brown		ew
-2564	Wanderings among South Sea Savages and in Borneo and the Philippines	H. Wilfrid Walker		t
-47139	Stories from Wagner	J. Walker McSpadden and Richard Wagner		+!cfv
-47925	Pomander Walk	Louis Napoleon Parker		+l
-43954	Practical Psychomancy and Crystal Gazing	William Walker Atkinson		r
-43264	The Phantom Airman	Rowland Walker		a
-46219	An Unsinkable Titanic: Every Ship its own Lifeboat	John Bernard Walker		h
-60749	A Thousand-Mile Walk to the Gulf	John Muir		nt
-51038	Of Ghostes and Spirites, Walking by Night	Ludwig Lavater		hqr
-47578	Country Rambles, and Manchester Walks and Wild Flowers	Leo H. Grindon		nt
-13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		qr
-41519	Thought-Culture; Or, Practical Mental Training	William Walker Atkinson		p
-45113	Nuggets of the New Thought: Several Things That Have Helped People	William Walker Atkinson		pq
-56398	Practical Training for Running, Walking, Rowing, Wrestling, Boxing, Jumping, and All Kinds of Athletic Feats	Ed. James		
-43487	The Depot for Prisoners of War at Norman Cross, Huntingdonshire. 1796 to 1816	Thomas Walker		hz
-56648	Memoirs of the Distinguished Men of Science of Great Britain Living in the Years 1807-8	William Walker		bhs
-44029	Mind and Body; or, Mental States and Physical Conditions	William Walker Atkinson		p
-43265	Under Wolfe's Flag; or, The Fight for the Canadas	Rowland Walker		ah
-49616	Lady Hollyhock and Her Friends: A Book of Nature Dolls and Others	Margaret Coulson Walker		cn
-13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		qr
-43186	Walking Shadows: Sea Tales and Others	Alfred Noyes		!hy
-35409	Beauty: Illustrated Chiefly by an Analysis and Classification of Beauty in Woman	Alexander Walker		pq
-49548	Walks near Edinburgh	Margaret Warrender		ht
-46030	Of Walks and Walking Tours: An Attempt to find a Philosophy and a Creed	Arnold Haultain		nq
-54030	Ben o' Bill's, the Luddite: A Yorkshire Tale	D. F. E. Sykes and George Henry Walker		+h
-12000	A Walk from London to John O'Groat's	Elihu Burritt		ht
-41154	The Walking Delegate	Leroy Scott		+
-52935	Mr. Blake's Walking-Stick: A Christmas Story for Boys and Girls	Edward Eggleston		+c
-18807	He Walked Around the Horses	H. Beam Piper		!ehx
-33018	Legends of the Skyline Drive and the Great Valley of Virginia	Carrie Hunter Willis and Etta Belle Walker		fhv
-59813	The Footpath Way: An Anthology for Walkers			nq
-23941	Country Walks of a Naturalist with His Children	W. Houghton		cn
-29541	A Walk from London to Fulham	Thomas Crofton Croker		ht
-20962	Sandman's Goodnight Stories	Abbie Phillips Walker		+cxy
-44348	Dastral of the Flying Corps	Rowland Walker		ah
-30556	Sleep Walking and Moon Walking: A Medico-Literary Study	J. Sadger		p
-46035	A Spring Walk in Provence	Archibald Marshall		t
-13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr
-3151	The City of Domes : a walk with an architect about the courts and palaces of the Panama-Pacific International…	John D. Barry		hj
-47108	Deserts: Geology and Resources	A. S. Walker		s
-37967	More Portmanteau Plays	Stuart Walker		+!d
-36274	The Age of Tennyson	Hugh Walker		h
-77318	Reincarnation: A study of forgotten truth	E. D. Walker		
-24719	Amateur Fish Culture	Charles Edward Walker		s
-69080	Walker's manly exercises	Donald Walker		
-54707	Going afoot: A book on walking.	Bayard H. Christy		
-31810	The Everett Massacre: A history of the class struggle in the lumber industry	Walker C. Smith		h
-56104	Walks about Washington	Francis E. Leupp		ht
-19910	Boys' Book of Famous Soldiers	J. Walker McSpadden		!bchz
-43129	The Laurel Walk	Mrs. Molesworth		
-44644	Philosophy of the Plan of Salvation: A Book for the Times	James B. Walker		qr
-71437	The Chickamauga Dam and its environs	Robert Sparks Walker		!h
-13708	Walking-Stick Papers	Robert Cortes Holliday		
-76898	The war in Nicaragua	William Walker		bhz
-35796	I Walked in Arden	Jack Randall Crawford		+!
-37731	Alter Ego: A Tale	W. W. Walker		r
-39321	Old Flies in New Dresses	Charles Edward Walker		
-31253	A Morning's Walk from London to Kew	R. Phillips		t
-38932	Steel: The Diary of a Furnace Worker	Charles R. Walker		+!bh
-68589	Sandman's rainy day stories	Abbie Phillips Walker		+cfvy
-69117	The jumping kangaroo and the apple butter cat	John Walker Harrington		+cu
-8598	Introduction to the Dramas of Balzac	Epiphanius Wilson and J. Walker McSpadden		!d
-69106	The silver blade: The true chronicle of a double mystery	Charles Edmonds Walk		e
-68853	Pastiche and prejudice	Arthur Bingham Walkley		
-74428	Straight forward; or, walking in the light: a story for school girls of all ages	Lucy Ellen Guernsey		c
-25895	A Walk through Leicester	Susannah Watts		ht
-35674	Walks and Words of Jesus: A Paragraph Harmony of the Four Evangelists			+r
-69091	The Pampas and Andes: A Thousand Miles' Walk Across South America	Nathaniel H. Bishop		at
-3718	George Walker at Suez	Anthony Trollope		tu
-38661	A Walk and a Drive.	Thomas Miller		+c
-65081	Life of Charles T. Walker, D.D.	Silas Xavier Floyd		bhr
-22212	The Paternoster Ruby	Charles Edmonds Walk		e
-23920	A Matter of Proportion	Anne Walker		+xz
-17754	Gustavus Vasa	William Sidney Walker		ho
-65069	The Brave Walk Alone	John McGreevey		+!x
-58695	Whale Primer, with Special Attention to the California Gray Whale	Theodore J. Walker		ns
-63923	The Old Red Sandstone; or, New Walks in an Old Field	Hugh Miller		s
-75345	The process of gilding and bronzing picture frames	Isaac H. Walker		j
-43927	A Sermon Delivered before His Excellency Levi Lincoln, Governor, His Honor Thomas L. Winthrop, Lieutenant…	James Walker		hr
-68075	The Lenni Lenape, or Delaware Indians	Edwin Robert Walker		h
-65208	Death Walks on Mars	Alan J. Ramm		+ex
-62740	Walker of the Secret Service	Melville Davisson Post		+ae
-62385	Clorinda Walks in Heaven	A. E. Coppard		!y
-70947	A walk in the Grisons: Being a third month in Switzerland	F. Barham Zincke		t
-25894	The Spirit Proper to the Times	James Walker		hr
-57558	Walking essays	Arthur Sidgwick		
-76741	From sawdust to Windsor Castle	Whimsical Walker		bj
-71246	Swiss allmends, and a walk to see them: being a second month in Switzerland	F. Barham Zincke		t
-34887	Australasian Democracy	Henry de Rosenbach Walker		h
-66529	You Don't Walk Alone	Frank M. Robinson		+!x
-61954	The Lady's Walk	Mrs. Oliphant		
-36282	Donald McElroy, Scotch Irishman	Willie Walker Caldwell		h
-62362	An epitome of astronomy, with the new discoveries	William Walker		qs
-77164	Walks and talks of an American farmer in England (Part 1 of 2)	Frederick Law Olmsted		
-64715	Palm Sunday; or, Little Mary's Saturday's walk	Maria Callcott		cnr
-77165	Walks and talks of an American farmer in England (Part 2 of 2): In the years 1850-51.	Frederick Law Olmsted		
-65480	A Sketch of Charles T. Walker, D.D., Pastor of Tabernacle Baptist Church, Augusta, Ga.	Silas Xavier Floyd		bhr
-78678	Outline of a natural system of medical science: Forming the preliminary lectures to two courses: one on…	Alexander Walker		
-42500	The Maine Woods	Henry David Thoreau		nt
-26994	When Life Was Young: At the Old Farm in Maine	C. A. Stephens		b
-43283	The Correspondence of Madame, Princess Palatine, Mother of the Regent; of Marie-Adélaïde de Savoie, Duchesse…	Madame de Maintenon and others		h
-25618	The Second Battalion Royal Dublin Fusiliers in the South African War	Cecil Francis Romer and Arthur Edward Mainwaring		hz
-2809	Main-Travelled Roads	Hamlin Garland		+y
-24818	Sketches of Travel in Normandy and Maine	Edward A. Freeman		hjt
-31522	The Pearl of Orr's Island: A Story of the Coast of Maine	Harriet Beecher Stowe		
-24831	Forests of Maine	Jacob Abbott		+ac
-47950	Main Currents in Nineteenth Century Literature - 5. The Romantic School in France	Georg Brandes		h
-48042	Main Currents in Nineteenth Century Literature - 6. Young Germany	Georg Brandes		h
-47781	Main Currents in Nineteenth Century Literature - 2. The Romantic School in Germany	Georg Brandes		
-29333	War Letters of a Public-School Boy	Henry Paul Mainwaring Jones		bhz
-27116	When Winter Comes to Main Street	Grant M. Overton		
-13574	Keeping fit all the way: how to obtain and maintain health, strength and efficiency	Walter Camp		
-54203	The Prisoners of Mainz	Alec Waugh		!hz
-55100	The West Indies and the Spanish Main	Anthony Trollope		t
-47892	Main Currents in Nineteenth Century Literature - 4. Naturalism in England	Georg Brandes		
-41708	Jack the Hunchback: A Story of Adventure on the Coast of Maine	James Otis		ac
-19396	On the Spanish Main; Or, Some English forays on the Isthmus of Darien	John Masefield		!ahz
-47794	Main Currents in Nineteenth Century Literature - 3. The Reaction in France	Georg Brandes		h
-264	Main Street, and Other Poems	Joyce Kilmer		+o
-50174	On English poetry: being an irregular approach to the psychology of this art, from evidence mainly subjective	Robert Graves		!
-47675	Main Currents in Nineteenth Century Literature - 1. The Emigrant Literature	Georg Brandes		h
-4967	Luck, or Cunning, as the Main Means of Organic Modification	Samuel Butler		qs
-60068	An ethical philosophy of life presented in its main outlines	Felix Adler		bqr
-25022	Narrative of the shipwreck of the brig Betsey, of Wiscasset, Maine, and murder of five of her crew, by…	Daniel Collins		abh
-24454	Across the Spanish Main: A Tale of the Sea in the Days of Queen Bess	Harry Collingwood		ah
-55341	Up in Maine: Stories of Yankee Life Told in Verse	Holman Day		ou
-61416	Orkney and Shetland	John George Flett Moodie Heddle and T. Mainland		hn
-15035	Fishing Grounds of the Gulf of Maine	Walter H. Rich		hs
-49972	Pittsburgh Main Thoroughfares and the Down Town District	Frederick Law Olmsted		!j
-15972	The record of a regiment of the line: being a regimental history of the 1st Battalion Devonshire Regiment…	Mainwaring George Jacson		hz
-20714	Other Main-Travelled Roads	Hamlin Garland		+y
-29316	Sir Henry Morgan, Buccaneer: A Romance of the Spanish Main	Cyrus Townsend Brady		+ah
-45117	The Pony Rider Boys in New England; or, An Exciting Quest in the Maine Wilderness	Frank Gee Patchin		+ac
-45503	Roster and Statistical Record of Company D, of the Eleventh Regiment Maine Infantry Volunteers	Albert Maxfield and Robert Brady		hz
-49951	Wawenock Myth Texts from Maine	Frank G. Speck		fv
-37190	The Main Chance	Meredith Nicholson		l
-67507	Cheating the Junk-Pile: The Purchase and Maintenance of Household Equipments	Ethel R. Peyser		!
-8521	Maintaining Health (Formerly Health and Efficiency)	Rasmus Larssen Alsaker		!
-38795	With Drake on the Spanish Main	Herbert Strang		ah
-17475	The Lobster Fishery of Maine	John N. Cobb		hs
-13946	Camp and Trail: A Story of the Maine Woods	Isabel Hornibrook		a
-19206	Under Drake's Flag: A Tale of the Spanish Main	G. A. Henty		ah
-11495	La Main Gauche	Guy de Maupassant	fr	+
-55342	Pine Tree Ballads: Rhymed Stories of Unplaned Human Natur' up in Maine	Holman Day		+ou
-20340	A Little Maid of Old Maine	Alice Turner Curtis		!ch
-4333	Studies from Court and Cloister: being essays, historical and literary dealing mainly with subjects relating…	J. M. Stone		h
-38632	The Monarchs of the Main; Or, Adventures of the Buccaneers. Volume 2 (of 3)	Walter Thornbury		ah
-38631	The Monarchs of the Main; Or, Adventures of the Buccaneers. Volume 1 (of 3)	Walter Thornbury		ahz
-52783	Deficient Saints: A Tale of Maine	Marshall Saunders		+
-2172	That Mainwaring Affair	A. Maynard Barbour		e
-38633	The Monarchs of the Main; Or, Adventures of the Buccaneers. Volume 3 (of 3)	Walter Thornbury		ah
-44380	The Buccaneer Chief: A Romance of the Spanish Main	Gustave Aimard		ahl
-18606	The Camp Fire Girls in the Maine Woods; Or, The Winnebagos Go Camping	Hildegard G. Frey		!ac
-53549	I Will Maintain	Marjorie Bowen		+h
-65706	Money-Saving Main Dishes	United States. Agricultural Research Service. Human Nutrition Research Division and United States. Agricultural Research Service. Consumer and Food Economics Research Division		+k
-25938	Nancy McVeigh of the Monk Road	R. Henry Mainer		!
-9236	Main Street	Nathaniel Hawthorne		h
-35089	Curiosités historiques sur Louis XIII, Louis XIV, Louis XV, Mme de Maintenon, Mme de Pompadour, Mme du Barry…	J.-A. Le Roi	fr	h
-32809	The West Indies and the Spanish Main	James Rodway		hz
-64461	Roraima and British Guiana, With a Glance at Bermuda, the West Indies, and the Spanish Main	J. W. Boddam-Whetham		at
-63273	Thirty Years From Home; or, a Voice From the Main Deck	Samuel Leech		bhz
-56651	Primus Annus	W. L. Paine and Cyril Lyttleton Mainwaring		
-17657	Belagerung von Mainz	Johann Wolfgang von Goethe	de	hz
-72708	Paddle and portage, from Moosehead Lake to Aroostook River, Maine	Thomas Sedgwick Steele		at
-63395	Freezing Combination Main Dishes	United States. Agricultural Research Service. Human Nutrition Research Division		k
-63873	Camping in the Winter Woods: Adventures of Two Boys in the Maine Woods	Elmer Russell Gregor		+ac
-32246	Adventures and reminiscences of a volunteer: or, A drummer boy from Maine	George T. Ulmer		bhz
-67759	The Demon Trapper of Umbagog: A Thrilling Tale of the Maine Forests	Daniel P. Thompson		a
-61603	Canoe and camera: a two hundred mile tour through the Maine forests	Thomas Sedgwick Steele		ant
-31977	The Fourth Massachusetts Cavalry in the Closing Scenes of the War for the Maintenance of the Union, from…	William B. Arnold and others		hz
-66051	The Millbank Case: A Maine Mystery of To-day	George Dyre Eldridge		e
-28446	Uncle Terry: A Story of the Maine Coast	Charles Clark Munn		a
-71487	Les mains propres: Essai d'éducation sans dogme	Michel Corday	fr	q
-74568	Ritari Galahad: Kylliksi elämäkertaa hänen maineensa selvittämiseksi	John Erskine	fi	
-71427	Two young lumbermen: or, From Maine to Oregon for fortune	Edward Stratemeyer		+a
-77070	The mid of the maintop	Arthur Lee Knight		ach
-61535	Frank Merriwell in Maine; Or, The Lure of 'Way Down East	Burt L. Standish		+acu
-72759	Le signe sur les mains: roman	Emile Baumann	fr	+r
-31389	The Boy Scouts in the Maine Woods; Or, The New Test for the Silver Fox Patrol	Herbert Carter		+ac
-69016	The construction and maintenance of earth roads	Richard Roswell Lyman		!
-68701	La main de Sainte Modestine	Jeanne Schultz	fr	
-70758	An account of some kjoekkenmoeddings, or shell-heaps, in Maine and Massachusetts	Jeffries Wyman		h
-77805	The mainsprings of Russia	Maurice Baring		
-74995	La gardienne de l'idole noire	Maurice Maindron	fr	ah
-17747	La main froide	Fortuné Du Boisgobey	fr	+l
-76560	Taistelujen mainingeissa: Runokokoelma entistä j uutta	Severi Nuormaa	fi	o
-8541	Les mains pleines de roses, pleines d'or et pleines de sang	Arsène Houssaye	fr	+l
-34517	Messere Arlotto Mainardi, Pievano di S. Cresci a Maciuoli	Francesco Domenico Guerrazzi	it	u
-70941	Meren kirja: Mainetekoja ja suuria saavutuksia ulapoilla ja rantamilla, piirteitä merenkulun historiasta ja…	O. A. Joutsen	fi	h
-64379	Meren maininkeja	Larin-Kyösti	fi	o
-72874	Mainio kertomus suutarimestari Siimeon Lestin syntymästä ja sankarillisesta elämästä	Viljo Kojo	fi	!o
-59355	The Journal of the Maine Ornithological Society, Vol. XI. No. 2			n
-77333	Vanha maininki: Runoja	Aleksanteri Aava	fi	
-78391	Maininki ja vaahtopää: Runoja	Aaro Hellaakoski	fi	
-71091	Father Duffy's story: a tale of humor and heroism, of life and death with the Fighting Sixty-ninth	Francis Patrick Duffy		bhz
-24842	The Defence of Duffer's Drift	E. D. Swinton		dhz
-54903	The Latin Hymn-writers and Their Hymns	Samuel Willoughby Duffield		hjr
-49895	Manual of Library Economy	James Duff Brown and W. C. Berwick Sayers		!
-27643	Lucile Triumphant	Elizabeth M. Duffield		+!a
-46732	The Story of Perugia	Margaret Symonds and Lina Duff Gordon		!h
-76362	Africana; or, the heart of heathen Africa, Volume 1 (of 2): Native customs and beliefs	Duff Macdonald		r
-37574	Great Inventions and Discoveries	Willis Duff Piercy		ch
-17816	Letters from Egypt	Lucie Duff Gordon		t
-55919	William Caxton	E. Gordon Duff		bh
-38559	The Story of Assisi	Lina Duff Gordon		!h
-63237	Early Printed Books	E. Gordon Duff		h
-73310	The printers, stationers and bookbinders of Westminster and London from 1476 to 1535	E. Gordon Duff		h
-886	Letters from the Cape	Lucie Duff Gordon		ht
-45146	The Radio Boys Under the Sea; or, The Hunt for Sunken Treasure	J. W. Duffield		ac
-40254	Bert Wilson's Twin Cylinder Racer	J. W. Duffield		a
-33232	Bert Wilson at Panama	J. W. Duffield		+a
-53758	Down South	Duffus Hardy		ht
-39262	Bert Wilson, Wireless Operator	J. W. Duffield		a
-56605	Madame de Staël	Bella Duffy		bh
-32746	The Revival of Irish Literature	Charles Gavan Duffy and others		
-73493	The English provincial printers, stationers and bookbinders to 1557	E. Gordon Duff		h
-45998	Peru in the Guano Age	A. J. Duffield		h
-24195	History of the 159th Regiment, N.Y.S.V.	Edward Duffy		hz
-76363	Africana; or, the heart of heathen Africa, Volume 2 (of 2): Mission life	Duff Macdonald		hrt
-7125	Catherine Booth — a Sketch	Mildred Duff		br
-3701	Letters from High Latitudes	Frederick Temple Blackwood Dufferin and Ava		tu
-23338	The Rubaiyat of Ohow Dryyam	J. L. Duff		!ou
-38560	Bert Wilson at the Wheel	J. W. Duffield		ac
-39020	Bert Wilson's Fadeaway Ball	J. W. Duffield		c
-39870	Bert Wilson, Marathon Winner	J. W. Duffield		a
-25661	Duffels	Edward Eggleston		y
-28728	Bert Wilson on the Gridiron	J. W. Duffield		
-20219	The Lion's Brood	Duffield Osborne		h
-76355	The story of Dr. Duff	A. L. O. E.		br
-17603	Bert Wilson in the Rockies	J. W. Duffield		ac
-62000	Radio Boys in the Secret Service; Or, Cast Away on an Iceberg	J. W. Duffield		+ac
-68130	A handbook of library appliances	James Duff Brown		
-30908	The Bible in its Making: The most Wonderful Book in the World	Mildred Duff and Noel Hope		hr
-62110	Radio Boys in the Flying Service; or, Held For Ransom by Mexican Bandits	J. W. Duffield		ac
-77920	The romance of Captain Duffy	H. De Vere Stacpoole		
-48961	En piga bland pigor	Ester Blenda Nordström	sv	a
-25212	A Glossary of Provincial Words & Phrases in use in Somersetshire	Wadham Pigott Williams		+
-22300	The Menorah Journal, Volume 1, 1915			hr
-17443	Un faccioso más y algunos frailes menos	Benito Pérez Galdós	es	h
-40093	Memoria sobre a cultura da Urumbeba e sobre criação da Cochonilha	Nicolas-Joseph Thiéry de Menonville and others	pt	hist
-53051	Vähäinen kertomus Muinais-Suomalaisten pyhistä menoista	Eero Salmelainen	fi	h
-35259	Menotah: A Tale of the Riel Rebellion	John Trevena		+h
-49637	Account of the Russian Discoveries between Asia and America	William Coxe		h
-53952	Impressions of England; or, Sketches of English Scenery and Society	A. Cleveland Coxe		ht
-16932	The Religious Life of the Zuñi Child	Matilda Coxe Stevenson		frv
-56420	Halloween, a Romaunt; with Lays Meditative and Devotional	A. Cleveland Coxe		+o
-63175	The Sia	Matilda Coxe Stevenson		h
-77398	Crimes of the house of Austria against mankind: Proved by extracts from the histories of Coxe, Schiller…			
-77148	Mission of fear	George Harmon Coxe		!
-281	Father Damien: An Open Letter to the Reverend Dr. Hyde of Honolulu	Robert Louis Stevenson		
-62615	La Bible d'Amiens	John Ruskin	fr	hjr
-40062	Blackwood's Edinburgh Magazine—Volume 62, No. 386, December, 1847			
-11486	The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 386, August 22, 1829			
-53081	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 3/3	Mateo Alemán		al
-52806	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 1/3	Mateo Alemán		
-52938	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 2/3	Mateo Alemán		
-993	Malbone: An Oldport Romance	Thomas Wentworth Higginson		l
-2418	Oldport Days	Thomas Wentworth Higginson		
-55461	The Book of the V.C.	A. L. Haydon		!hz
-32321	The Book	Michael Shaara		+!x
-42598	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 2	Plutarch	el	+bh
-42454	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 1	Plutarch	el	+bh
-42700	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 3	Plutarch	el	+bh
-41008	The Great American Canals (Volume 2, The Erie Canal)	Archer Butler Hulbert		h
-20209	History of Steam on the Erie Canal			h
-26075	The Erie Train Boy	Horatio Alger		+a
-67880	With Perry on Lake Erie: a tale of 1812	James Otis		ah
-27206	Neugesammelte Volkssagen aus dem Lande Baden und den angrenzenden Gegenden		de	fvy
-11149	Little Folded Hands			+cr
-62208	How to Fold Napkins			+j
-43777	Az uj földesur (1. kötet)	Mór Jókai	hu	h
-72588	Világok harca: Mars-lakók a földön	H. G. Wells	hu	xz
-43778	Az uj földesur (2. kötet)	Mór Jókai	hu	h
-64538	Utazás a föld központja felé (1. rész)	Jules Verne	hu	ax
-43779	Az uj földesur (3. kötet)	Mór Jókai	hu	
-64539	Utazás a föld központja felé (2. rész)	Jules Verne	hu	ax
-56874	Föld felett és viz alatt; A véres kenyér; A szegénység utja	Mór Jókai	hu	ah
-56723	Eppur si muove – És mégis mozog a föld (1. rész)	Mór Jókai	hu	h
-56724	Eppur si muove – És mégis mozog a föld (2. rész)	Mór Jókai	hu	
-50239	Kuuden vuosikymmenen ajoilta: Muistelmia Suomesta	August Schauman	fi	bh
-40115	Kuningas Henrik Kuudes II	William Shakespeare	fi	dh
-40174	Kuningas Henrik Kuudes III	William Shakespeare	fi	dh
-40070	Kuningas Henrik Kuudes I	William Shakespeare	fi	dh
-64087	Kuudes osasto	Anton Pavlovich Chekhov	fi	
-13215	Edwy the Fair or the First Chronicle of Aescendune	A. D. Crake		ah
-6320	English literary criticism	Charles Edwyn Vaughan		
-51386	Auf silbernen Gefilden: Ein Mond-Roman	Jerzy Zulawski	de	x
-39633	Μενέξενоς	Plato	el	+q
-68583	Elastic and non-elastic narrow fabrics: and a chapter on narrow fabrics made on knitting machines	Samuel Brown		h
-14538	L'Illustration, No. 3727, 1er Août 1914		fr	hz
-75713	One hundred years with the Baptists of Amherst, N.S., 1810 to 1910: A brief summary of the centenary…	D. A. Steele and Grace McLeod Rogers		!h
-23006	Five Hundred Dollars	Heman White Chaplin		+y
-23004	In Madeira Place	Heman White Chaplin		
-23001	By The Sea	Heman White Chaplin		
-23007	The Village Convict	Heman White Chaplin		+
-23003	The New Minister's Great Opportunity	Heman White Chaplin		u
-23005	Eli	Heman White Chaplin		e
-44423	Kertomuksia	Gustaf Adolf Heman	fi	ly
-23002	Saint Patrick	Heman White Chaplin		h
-38119	Kysymysmerkkejä: Kuinka Muikkulan Matin kirkolla kävi	Gustaf Adolf Heman	fi	
-34789	Kaksi tolppaa; Pohjalais-Maija	Gustaf Adolf Heman	fi	
-56977	Oudewater en omtrek, Geologisch, Mythologisch en Geschiedkundig Geschetst	Willem Cornelis van Zijll	nl	fhsv
-32124	To Choke an Ocean	Jesse F. Bone		!x
-57093	De Dochter van de Zeekapitein: Een Histories Verhaal	D'Arbez	nl	ah
-72937	Suomen kansan eläinkirja: Kertomus Metsolan ja Ilmolan väestä ja elämästä	Eino Railo	fi	cfv
-62520	Nivernain kaunotar: Kertomus eräästä vanhasta aluksesta ja sen väestöstä	Alphonse Daudet	fi	
+25337	Genuine Mediumship; or, The Invisible Powers	William Walker Atkinson		qr	
+27058	The Indian Question	Francis Amasa Walker		h	
+39308	Walks in Rome	Augustus J. C. Hare		ht	
+12480	Clairvoyance and Occult Powers	William Walker Atkinson		r	
+832	Robin Hood	J. Walker McSpadden		+!afhv	
+14610	Miss Elliot's Girls: Stories of Beasts, Birds, and Butterflies	Mary Spring Walker		cny	
+41501	How to Read Human Nature: Its Inner States and Outer Forms	William Walker Atkinson		p	
+22739	The Human Aura: Astral Colors and Thought Forms	William Walker Atkinson		qr	3
+41838	The Art of Logical Thinking; Or, The Laws of Reasoning	William Walker Atkinson		q	
+26364	Reincarnation and the Law of Karma	William Walker Atkinson		qr	
+16516	Walker's Appeal, with a Brief Sketch of His Life	David Walker and Henry Highland Garnet		bh	
+41478	Memory: How to Develop, Train, and Use It	William Walker Atkinson		p	
+43558	The Sandman's Hour: Stories for Bedtime	Abbie Phillips Walker		+cy	
+13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		r	
+49125	Stories from Dickens	J. Walker McSpadden and Charles Dickens		+!cy	
+41892	Dynamic Thought; Or, The Law of Vibrant Energy	William Walker Atkinson		qr	
+41358	Practical Mind-Reading	William Walker Atkinson		p	
+8223	Edgar Huntly; or, Memoirs of a Sleep-Walker	Charles Brockden Brown		ew	
+2564	Wanderings among South Sea Savages and in Borneo and the Philippines	H. Wilfrid Walker		t	3
+47139	Stories from Wagner	J. Walker McSpadden and Richard Wagner		+!cfv	
+47925	Pomander Walk	Louis Napoleon Parker		+l	
+43954	Practical Psychomancy and Crystal Gazing	William Walker Atkinson		r	
+43264	The Phantom Airman	Rowland Walker		a	
+46219	An Unsinkable Titanic: Every Ship its own Lifeboat	John Bernard Walker		h	2
+60749	A Thousand-Mile Walk to the Gulf	John Muir		nt	
+51038	Of Ghostes and Spirites, Walking by Night	Ludwig Lavater		hqr	
+47578	Country Rambles, and Manchester Walks and Wild Flowers	Leo H. Grindon		nt	4
+13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		qr	
+41519	Thought-Culture; Or, Practical Mental Training	William Walker Atkinson		p	
+45113	Nuggets of the New Thought: Several Things That Have Helped People	William Walker Atkinson		pq	
+56398	Practical Training for Running, Walking, Rowing, Wrestling, Boxing, Jumping, and All Kinds of Athletic Feats	Ed. James			3
+43487	The Depot for Prisoners of War at Norman Cross, Huntingdonshire. 1796 to 1816	Thomas Walker		hz	7
+56648	Memoirs of the Distinguished Men of Science of Great Britain Living in the Years 1807-8	William Walker		bhs	
+44029	Mind and Body; or, Mental States and Physical Conditions	William Walker Atkinson		p	
+43265	Under Wolfe's Flag; or, The Fight for the Canadas	Rowland Walker		ah	
+49616	Lady Hollyhock and Her Friends: A Book of Nature Dolls and Others	Margaret Coulson Walker		cn	3
+13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		qr	
+43186	Walking Shadows: Sea Tales and Others	Alfred Noyes		!hy	
+35409	Beauty: Illustrated Chiefly by an Analysis and Classification of Beauty in Woman	Alexander Walker		pq	
+49548	Walks near Edinburgh	Margaret Warrender		ht	
+46030	Of Walks and Walking Tours: An Attempt to find a Philosophy and a Creed	Arnold Haultain		nq	
+54030	Ben o' Bill's, the Luddite: A Yorkshire Tale	D. F. E. Sykes and George Henry Walker		+h	
+12000	A Walk from London to John O'Groat's	Elihu Burritt		ht	
+41154	The Walking Delegate	Leroy Scott		+	
+52935	Mr. Blake's Walking-Stick: A Christmas Story for Boys and Girls	Edward Eggleston		+c	
+18807	He Walked Around the Horses	H. Beam Piper		!ehx	
+33018	Legends of the Skyline Drive and the Great Valley of Virginia	Carrie Hunter Willis and Etta Belle Walker		fhv	
+59813	The Footpath Way: An Anthology for Walkers			nq	
+23941	Country Walks of a Naturalist with His Children	W. Houghton		cn	2
+29541	A Walk from London to Fulham	Thomas Crofton Croker		ht	
+20962	Sandman's Goodnight Stories	Abbie Phillips Walker		+cxy	
+44348	Dastral of the Flying Corps	Rowland Walker		ah	
+30556	Sleep Walking and Moon Walking: A Medico-Literary Study	J. Sadger		p	
+46035	A Spring Walk in Provence	Archibald Marshall		t	2
+13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr	
+3151	The City of Domes : a walk with an architect about the courts and palaces of the Panama-Pacific International…	John D. Barry		hj	
+47108	Deserts: Geology and Resources	A. S. Walker		s	6
+37967	More Portmanteau Plays	Stuart Walker		+!d	
+36274	The Age of Tennyson	Hugh Walker		h	
+77318	Reincarnation: A study of forgotten truth	E. D. Walker			
+24719	Amateur Fish Culture	Charles Edward Walker		s	
+69080	Walker's manly exercises	Donald Walker			12
+54707	Going afoot: A book on walking.	Bayard H. Christy			
+31810	The Everett Massacre: A history of the class struggle in the lumber industry	Walker C. Smith		h	3
+56104	Walks about Washington	Francis E. Leupp		ht	11
+19910	Boys' Book of Famous Soldiers	J. Walker McSpadden		!bchz	
+43129	The Laurel Walk	Mrs. Molesworth			
+44644	Philosophy of the Plan of Salvation: A Book for the Times	James B. Walker		qr	
+71437	The Chickamauga Dam and its environs	Robert Sparks Walker		!h	2
+13708	Walking-Stick Papers	Robert Cortes Holliday			
+76898	The war in Nicaragua	William Walker		bhz	
+35796	I Walked in Arden	Jack Randall Crawford		+!	
+37731	Alter Ego: A Tale	W. W. Walker		r	
+39321	Old Flies in New Dresses	Charles Edward Walker			
+31253	A Morning's Walk from London to Kew	R. Phillips		t	
+38932	Steel: The Diary of a Furnace Worker	Charles R. Walker		+!bh	
+68589	Sandman's rainy day stories	Abbie Phillips Walker		+cfvy	4
+69117	The jumping kangaroo and the apple butter cat	John Walker Harrington		+cu	4
+8598	Introduction to the Dramas of Balzac	Epiphanius Wilson and J. Walker McSpadden		!d	
+69106	The silver blade: The true chronicle of a double mystery	Charles Edmonds Walk		e	
+68853	Pastiche and prejudice	Arthur Bingham Walkley			
+74428	Straight forward; or, walking in the light: a story for school girls of all ages	Lucy Ellen Guernsey		c	
+25895	A Walk through Leicester	Susannah Watts		ht	
+35674	Walks and Words of Jesus: A Paragraph Harmony of the Four Evangelists			+r	
+69091	The Pampas and Andes: A Thousand Miles' Walk Across South America	Nathaniel H. Bishop		at	
+3718	George Walker at Suez	Anthony Trollope		tu	
+38661	A Walk and a Drive.	Thomas Miller		+c	
+65081	Life of Charles T. Walker, D.D.	Silas Xavier Floyd		bhr	4
+22212	The Paternoster Ruby	Charles Edmonds Walk		e	
+23920	A Matter of Proportion	Anne Walker		+xz	
+17754	Gustavus Vasa	William Sidney Walker		ho	
+65069	The Brave Walk Alone	John McGreevey		+!x	
+58695	Whale Primer, with Special Attention to the California Gray Whale	Theodore J. Walker		ns	3
+63923	The Old Red Sandstone; or, New Walks in an Old Field	Hugh Miller		s	
+75345	The process of gilding and bronzing picture frames	Isaac H. Walker		j	
+43927	A Sermon Delivered before His Excellency Levi Lincoln, Governor, His Honor Thomas L. Winthrop, Lieutenant…	James Walker		hr	
+68075	The Lenni Lenape, or Delaware Indians	Edwin Robert Walker		h	
+65208	Death Walks on Mars	Alan J. Ramm		+ex	
+62740	Walker of the Secret Service	Melville Davisson Post		+ae	
+62385	Clorinda Walks in Heaven	A. E. Coppard		!y	
+70947	A walk in the Grisons: Being a third month in Switzerland	F. Barham Zincke		t	
+25894	The Spirit Proper to the Times	James Walker		hr	
+57558	Walking essays	Arthur Sidgwick			
+76741	From sawdust to Windsor Castle	Whimsical Walker		bj	3
+71246	Swiss allmends, and a walk to see them: being a second month in Switzerland	F. Barham Zincke		t	
+34887	Australasian Democracy	Henry de Rosenbach Walker		h	
+66529	You Don't Walk Alone	Frank M. Robinson		+!x	
+61954	The Lady's Walk	Mrs. Oliphant			
+36282	Donald McElroy, Scotch Irishman	Willie Walker Caldwell		h	
+62362	An epitome of astronomy, with the new discoveries	William Walker		qs	
+77164	Walks and talks of an American farmer in England (Part 1 of 2)	Frederick Law Olmsted			2
+64715	Palm Sunday; or, Little Mary's Saturday's walk	Maria Callcott		cnr	
+77165	Walks and talks of an American farmer in England (Part 2 of 2): In the years 1850-51.	Frederick Law Olmsted			
+65480	A Sketch of Charles T. Walker, D.D., Pastor of Tabernacle Baptist Church, Augusta, Ga.	Silas Xavier Floyd		bhr	
+78678	Outline of a natural system of medical science: Forming the preliminary lectures to two courses: one on…	Alexander Walker			
+42500	The Maine Woods	Henry David Thoreau		nt	
+26994	When Life Was Young: At the Old Farm in Maine	C. A. Stephens		b	
+43283	The Correspondence of Madame, Princess Palatine, Mother of the Regent; of Marie-Adélaïde de Savoie, Duchesse…	Madame de Maintenon and others		h	
+25618	The Second Battalion Royal Dublin Fusiliers in the South African War	Cecil Francis Romer and Arthur Edward Mainwaring		hz	4
+2809	Main-Travelled Roads	Hamlin Garland		+y	
+24818	Sketches of Travel in Normandy and Maine	Edward A. Freeman		hjt	
+31522	The Pearl of Orr's Island: A Story of the Coast of Maine	Harriet Beecher Stowe			
+24831	Forests of Maine	Jacob Abbott		+ac	
+47950	Main Currents in Nineteenth Century Literature - 5. The Romantic School in France	Georg Brandes		h	
+48042	Main Currents in Nineteenth Century Literature - 6. Young Germany	Georg Brandes		h	
+47781	Main Currents in Nineteenth Century Literature - 2. The Romantic School in Germany	Georg Brandes			
+29333	War Letters of a Public-School Boy	Henry Paul Mainwaring Jones		bhz	
+27116	When Winter Comes to Main Street	Grant M. Overton			
+13574	Keeping fit all the way: how to obtain and maintain health, strength and efficiency	Walter Camp			
+54203	The Prisoners of Mainz	Alec Waugh		!hz	
+55100	The West Indies and the Spanish Main	Anthony Trollope		t	
+47892	Main Currents in Nineteenth Century Literature - 4. Naturalism in England	Georg Brandes			
+41708	Jack the Hunchback: A Story of Adventure on the Coast of Maine	James Otis		ac	
+19396	On the Spanish Main; Or, Some English forays on the Isthmus of Darien	John Masefield		!ahz	5
+47794	Main Currents in Nineteenth Century Literature - 3. The Reaction in France	Georg Brandes		h	
+264	Main Street, and Other Poems	Joyce Kilmer		+o	
+50174	On English poetry: being an irregular approach to the psychology of this art, from evidence mainly subjective	Robert Graves		!	
+47675	Main Currents in Nineteenth Century Literature - 1. The Emigrant Literature	Georg Brandes		h	
+4967	Luck, or Cunning, as the Main Means of Organic Modification	Samuel Butler		qs	
+60068	An ethical philosophy of life presented in its main outlines	Felix Adler		bqr	
+25022	Narrative of the shipwreck of the brig Betsey, of Wiscasset, Maine, and murder of five of her crew, by…	Daniel Collins		abh	
+24454	Across the Spanish Main: A Tale of the Sea in the Days of Queen Bess	Harry Collingwood		ah	
+55341	Up in Maine: Stories of Yankee Life Told in Verse	Holman Day		ou	
+61416	Orkney and Shetland	John George Flett Moodie Heddle and T. Mainland		hn	6
+15035	Fishing Grounds of the Gulf of Maine	Walter H. Rich		hs	
+49972	Pittsburgh Main Thoroughfares and the Down Town District	Frederick Law Olmsted		!j	6
+15972	The record of a regiment of the line: being a regimental history of the 1st Battalion Devonshire Regiment…	Mainwaring George Jacson		hz	
+20714	Other Main-Travelled Roads	Hamlin Garland		+y	
+29316	Sir Henry Morgan, Buccaneer: A Romance of the Spanish Main	Cyrus Townsend Brady		+ah	2
+45117	The Pony Rider Boys in New England; or, An Exciting Quest in the Maine Wilderness	Frank Gee Patchin		+ac	
+45503	Roster and Statistical Record of Company D, of the Eleventh Regiment Maine Infantry Volunteers	Albert Maxfield and Robert Brady		hz	
+49951	Wawenock Myth Texts from Maine	Frank G. Speck		fv	
+37190	The Main Chance	Meredith Nicholson		l	
+67507	Cheating the Junk-Pile: The Purchase and Maintenance of Household Equipments	Ethel R. Peyser		!	5
+8521	Maintaining Health (Formerly Health and Efficiency)	Rasmus Larssen Alsaker		!	
+38795	With Drake on the Spanish Main	Herbert Strang		ah	
+17475	The Lobster Fishery of Maine	John N. Cobb		hs	
+13946	Camp and Trail: A Story of the Maine Woods	Isabel Hornibrook		a	3
+19206	Under Drake's Flag: A Tale of the Spanish Main	G. A. Henty		ah	
+11495	La Main Gauche	Guy de Maupassant	fr	+	
+55342	Pine Tree Ballads: Rhymed Stories of Unplaned Human Natur' up in Maine	Holman Day		+ou	
+20340	A Little Maid of Old Maine	Alice Turner Curtis		!ch	
+4333	Studies from Court and Cloister: being essays, historical and literary dealing mainly with subjects relating…	J. M. Stone		h	
+38632	The Monarchs of the Main; Or, Adventures of the Buccaneers. Volume 2 (of 3)	Walter Thornbury		ah	
+38631	The Monarchs of the Main; Or, Adventures of the Buccaneers. Volume 1 (of 3)	Walter Thornbury		ahz	
+52783	Deficient Saints: A Tale of Maine	Marshall Saunders		+	
+2172	That Mainwaring Affair	A. Maynard Barbour		e	
+38633	The Monarchs of the Main; Or, Adventures of the Buccaneers. Volume 3 (of 3)	Walter Thornbury		ah	
+44380	The Buccaneer Chief: A Romance of the Spanish Main	Gustave Aimard		ahl	
+18606	The Camp Fire Girls in the Maine Woods; Or, The Winnebagos Go Camping	Hildegard G. Frey		!ac	
+53549	I Will Maintain	Marjorie Bowen		+h	
+65706	Money-Saving Main Dishes	United States. Agricultural Research Service. Human Nutrition Research Division and United States. Agricultural Research Service. Consumer and Food Economics Research Division		+k	
+25938	Nancy McVeigh of the Monk Road	R. Henry Mainer		!	
+9236	Main Street	Nathaniel Hawthorne		h	
+35089	Curiosités historiques sur Louis XIII, Louis XIV, Louis XV, Mme de Maintenon, Mme de Pompadour, Mme du Barry…	J.-A. Le Roi	fr	h	
+32809	The West Indies and the Spanish Main	James Rodway		hz	3
+64461	Roraima and British Guiana, With a Glance at Bermuda, the West Indies, and the Spanish Main	J. W. Boddam-Whetham		at	
+63273	Thirty Years From Home; or, a Voice From the Main Deck	Samuel Leech		bhz	
+56651	Primus Annus	W. L. Paine and Cyril Lyttleton Mainwaring			
+17657	Belagerung von Mainz	Johann Wolfgang von Goethe	de	hz	
+72708	Paddle and portage, from Moosehead Lake to Aroostook River, Maine	Thomas Sedgwick Steele		at	3
+63395	Freezing Combination Main Dishes	United States. Agricultural Research Service. Human Nutrition Research Division		k	
+63873	Camping in the Winter Woods: Adventures of Two Boys in the Maine Woods	Elmer Russell Gregor		+ac	
+32246	Adventures and reminiscences of a volunteer: or, A drummer boy from Maine	George T. Ulmer		bhz	
+67759	The Demon Trapper of Umbagog: A Thrilling Tale of the Maine Forests	Daniel P. Thompson		a	
+61603	Canoe and camera: a two hundred mile tour through the Maine forests	Thomas Sedgwick Steele		ant	4
+31977	The Fourth Massachusetts Cavalry in the Closing Scenes of the War for the Maintenance of the Union, from…	William B. Arnold and others		hz	
+66051	The Millbank Case: A Maine Mystery of To-day	George Dyre Eldridge		e	
+28446	Uncle Terry: A Story of the Maine Coast	Charles Clark Munn		a	
+71487	Les mains propres: Essai d'éducation sans dogme	Michel Corday	fr	q	
+74568	Ritari Galahad: Kylliksi elämäkertaa hänen maineensa selvittämiseksi	John Erskine	fi		
+71427	Two young lumbermen: or, From Maine to Oregon for fortune	Edward Stratemeyer		+a	
+77070	The mid of the maintop	Arthur Lee Knight		ach	3
+61535	Frank Merriwell in Maine; Or, The Lure of 'Way Down East	Burt L. Standish		+acu	
+72759	Le signe sur les mains: roman	Emile Baumann	fr	+r	
+31389	The Boy Scouts in the Maine Woods; Or, The New Test for the Silver Fox Patrol	Herbert Carter		+ac	
+69016	The construction and maintenance of earth roads	Richard Roswell Lyman		!	
+68701	La main de Sainte Modestine	Jeanne Schultz	fr		
+70758	An account of some kjoekkenmoeddings, or shell-heaps, in Maine and Massachusetts	Jeffries Wyman		h	
+77805	The mainsprings of Russia	Maurice Baring			
+74995	La gardienne de l'idole noire	Maurice Maindron	fr	ah	
+17747	La main froide	Fortuné Du Boisgobey	fr	+l	
+76560	Taistelujen mainingeissa: Runokokoelma entistä j uutta	Severi Nuormaa	fi	o	
+8541	Les mains pleines de roses, pleines d'or et pleines de sang	Arsène Houssaye	fr	+l	
+34517	Messere Arlotto Mainardi, Pievano di S. Cresci a Maciuoli	Francesco Domenico Guerrazzi	it	u	
+70941	Meren kirja: Mainetekoja ja suuria saavutuksia ulapoilla ja rantamilla, piirteitä merenkulun historiasta ja…	O. A. Joutsen	fi	h	
+64379	Meren maininkeja	Larin-Kyösti	fi	o	
+72874	Mainio kertomus suutarimestari Siimeon Lestin syntymästä ja sankarillisesta elämästä	Viljo Kojo	fi	!o	
+59355	The Journal of the Maine Ornithological Society, Vol. XI. No. 2			n	
+77333	Vanha maininki: Runoja	Aleksanteri Aava	fi		
+78391	Maininki ja vaahtopää: Runoja	Aaro Hellaakoski	fi		
+71091	Father Duffy's story: a tale of humor and heroism, of life and death with the Fighting Sixty-ninth	Francis Patrick Duffy		bhz	3
+24842	The Defence of Duffer's Drift	E. D. Swinton		dhz	
+54903	The Latin Hymn-writers and Their Hymns	Samuel Willoughby Duffield		hjr	
+49895	Manual of Library Economy	James Duff Brown and W. C. Berwick Sayers		!	9
+27643	Lucile Triumphant	Elizabeth M. Duffield		+!a	
+46732	The Story of Perugia	Margaret Symonds and Lina Duff Gordon		!h	15
+76362	Africana; or, the heart of heathen Africa, Volume 1 (of 2): Native customs and beliefs	Duff Macdonald		r	
+37574	Great Inventions and Discoveries	Willis Duff Piercy		ch	2
+17816	Letters from Egypt	Lucie Duff Gordon		t	2
+55919	William Caxton	E. Gordon Duff		bh	8
+38559	The Story of Assisi	Lina Duff Gordon		!h	4
+63237	Early Printed Books	E. Gordon Duff		h	
+73310	The printers, stationers and bookbinders of Westminster and London from 1476 to 1535	E. Gordon Duff		h	2
+886	Letters from the Cape	Lucie Duff Gordon		ht	
+45146	The Radio Boys Under the Sea; or, The Hunt for Sunken Treasure	J. W. Duffield		ac	
+40254	Bert Wilson's Twin Cylinder Racer	J. W. Duffield		a	
+33232	Bert Wilson at Panama	J. W. Duffield		+a	
+53758	Down South	Duffus Hardy		ht	
+39262	Bert Wilson, Wireless Operator	J. W. Duffield		a	
+56605	Madame de Staël	Bella Duffy		bh	
+32746	The Revival of Irish Literature	Charles Gavan Duffy and others			
+73493	The English provincial printers, stationers and bookbinders to 1557	E. Gordon Duff		h	
+45998	Peru in the Guano Age	A. J. Duffield		h	
+24195	History of the 159th Regiment, N.Y.S.V.	Edward Duffy		hz	
+76363	Africana; or, the heart of heathen Africa, Volume 2 (of 2): Mission life	Duff Macdonald		hrt	
+7125	Catherine Booth — a Sketch	Mildred Duff		br	
+3701	Letters from High Latitudes	Frederick Temple Blackwood Dufferin and Ava		tu	
+23338	The Rubaiyat of Ohow Dryyam	J. L. Duff		!ou	
+38560	Bert Wilson at the Wheel	J. W. Duffield		ac	
+39020	Bert Wilson's Fadeaway Ball	J. W. Duffield		c	
+39870	Bert Wilson, Marathon Winner	J. W. Duffield		a	
+25661	Duffels	Edward Eggleston		y	
+28728	Bert Wilson on the Gridiron	J. W. Duffield			
+20219	The Lion's Brood	Duffield Osborne		h	
+76355	The story of Dr. Duff	A. L. O. E.		br	
+17603	Bert Wilson in the Rockies	J. W. Duffield		ac	
+62000	Radio Boys in the Secret Service; Or, Cast Away on an Iceberg	J. W. Duffield		+ac	
+68130	A handbook of library appliances	James Duff Brown			
+30908	The Bible in its Making: The most Wonderful Book in the World	Mildred Duff and Noel Hope		hr	
+62110	Radio Boys in the Flying Service; or, Held For Ransom by Mexican Bandits	J. W. Duffield		ac	
+77920	The romance of Captain Duffy	H. De Vere Stacpoole			
+48961	En piga bland pigor	Ester Blenda Nordström	sv	a	
+25212	A Glossary of Provincial Words & Phrases in use in Somersetshire	Wadham Pigott Williams		+	
+22300	The Menorah Journal, Volume 1, 1915			hr	
+17443	Un faccioso más y algunos frailes menos	Benito Pérez Galdós	es	h	3
+40093	Memoria sobre a cultura da Urumbeba e sobre criação da Cochonilha	Nicolas-Joseph Thiéry de Menonville and others	pt	hist	
+53051	Vähäinen kertomus Muinais-Suomalaisten pyhistä menoista	Eero Salmelainen	fi	h	
+35259	Menotah: A Tale of the Riel Rebellion	John Trevena		+h	
+49637	Account of the Russian Discoveries between Asia and America	William Coxe		h	
+53952	Impressions of England; or, Sketches of English Scenery and Society	A. Cleveland Coxe		ht	
+16932	The Religious Life of the Zuñi Child	Matilda Coxe Stevenson		frv	
+56420	Halloween, a Romaunt; with Lays Meditative and Devotional	A. Cleveland Coxe		+o	
+63175	The Sia	Matilda Coxe Stevenson		h	12
+77398	Crimes of the house of Austria against mankind: Proved by extracts from the histories of Coxe, Schiller…				
+77148	Mission of fear	George Harmon Coxe		!	
+281	Father Damien: An Open Letter to the Reverend Dr. Hyde of Honolulu	Robert Louis Stevenson			
+62615	La Bible d'Amiens	John Ruskin	fr	hjr	
+40062	Blackwood's Edinburgh Magazine—Volume 62, No. 386, December, 1847				
+11486	The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 386, August 22, 1829				
+53081	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 3/3	Mateo Alemán		al	
+52806	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 1/3	Mateo Alemán			
+52938	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 2/3	Mateo Alemán			
+993	Malbone: An Oldport Romance	Thomas Wentworth Higginson		l	
+2418	Oldport Days	Thomas Wentworth Higginson			
+55461	The Book of the V.C.	A. L. Haydon		!hz	
+32321	The Book	Michael Shaara		+!x	
+42598	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 2	Plutarch	el	+bh	
+42454	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 1	Plutarch	el	+bh	
+42700	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 3	Plutarch	el	+bh	
+41008	The Great American Canals (Volume 2, The Erie Canal)	Archer Butler Hulbert		h	2
+20209	History of Steam on the Erie Canal			h	
+26075	The Erie Train Boy	Horatio Alger		+a	
+67880	With Perry on Lake Erie: a tale of 1812	James Otis		ah	
+27206	Neugesammelte Volkssagen aus dem Lande Baden und den angrenzenden Gegenden		de	fvy	
+11149	Little Folded Hands			+cr	
+62208	How to Fold Napkins			+j	3
+43777	Az uj földesur (1. kötet)	Mór Jókai	hu	h	
+72588	Világok harca: Mars-lakók a földön	H. G. Wells	hu	xz	
+43778	Az uj földesur (2. kötet)	Mór Jókai	hu	h	
+64538	Utazás a föld központja felé (1. rész)	Jules Verne	hu	ax	
+43779	Az uj földesur (3. kötet)	Mór Jókai	hu		
+64539	Utazás a föld központja felé (2. rész)	Jules Verne	hu	ax	
+56874	Föld felett és viz alatt; A véres kenyér; A szegénység utja	Mór Jókai	hu	ah	
+56723	Eppur si muove – És mégis mozog a föld (1. rész)	Mór Jókai	hu	h	
+56724	Eppur si muove – És mégis mozog a föld (2. rész)	Mór Jókai	hu		
+50239	Kuuden vuosikymmenen ajoilta: Muistelmia Suomesta	August Schauman	fi	bh	
+40115	Kuningas Henrik Kuudes II	William Shakespeare	fi	dh	
+40174	Kuningas Henrik Kuudes III	William Shakespeare	fi	dh	
+40070	Kuningas Henrik Kuudes I	William Shakespeare	fi	dh	
+64087	Kuudes osasto	Anton Pavlovich Chekhov	fi		
+13215	Edwy the Fair or the First Chronicle of Aescendune	A. D. Crake		ah	
+6320	English literary criticism	Charles Edwyn Vaughan			
+51386	Auf silbernen Gefilden: Ein Mond-Roman	Jerzy Zulawski	de	x	
+39633	Μενέξενоς	Plato	el	+q	
+68583	Elastic and non-elastic narrow fabrics: and a chapter on narrow fabrics made on knitting machines	Samuel Brown		h	3
+14538	L'Illustration, No. 3727, 1er Août 1914		fr	hz	3
+75713	One hundred years with the Baptists of Amherst, N.S., 1810 to 1910: A brief summary of the centenary…	D. A. Steele and Grace McLeod Rogers		!h	5
+23006	Five Hundred Dollars	Heman White Chaplin		+y	
+23004	In Madeira Place	Heman White Chaplin			
+23001	By The Sea	Heman White Chaplin			
+23007	The Village Convict	Heman White Chaplin		+	
+23003	The New Minister's Great Opportunity	Heman White Chaplin		u	
+23005	Eli	Heman White Chaplin		e	
+44423	Kertomuksia	Gustaf Adolf Heman	fi	ly	
+23002	Saint Patrick	Heman White Chaplin		h	
+38119	Kysymysmerkkejä: Kuinka Muikkulan Matin kirkolla kävi	Gustaf Adolf Heman	fi		
+34789	Kaksi tolppaa; Pohjalais-Maija	Gustaf Adolf Heman	fi		
+56977	Oudewater en omtrek, Geologisch, Mythologisch en Geschiedkundig Geschetst	Willem Cornelis van Zijll	nl	fhsv	
+32124	To Choke an Ocean	Jesse F. Bone		!x	
+57093	De Dochter van de Zeekapitein: Een Histories Verhaal	D'Arbez	nl	ah	
+72937	Suomen kansan eläinkirja: Kertomus Metsolan ja Ilmolan väestä ja elämästä	Eino Railo	fi	cfv	
+62520	Nivernain kaunotar: Kertomus eräästä vanhasta aluksesta ja sen väestöstä	Alphonse Daudet	fi		

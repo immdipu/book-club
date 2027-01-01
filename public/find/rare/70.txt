@@ -1,16 +1,16 @@
 lets-read/22c22034-2633-4a13-9a0d-633855dd744c	Making Tormo for the Festival	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/22c22034-2633-4a13-9a0d-633855dd744c/तोर्मो_eng_PORTRAIT_V12024.04.03T113711+0000.pdf	https://letsread-images.hamropatro.com/9raqWIjnyvkOoKYtHMYaXPrITSQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fad43fc3-e913-4d30-91a6-014924775b7b.jpg
-17497	Ole Mammy's Torment	Annie F. Johnston		
-31465	Tormento	Benito Pérez Galdós	es	
-69121	An outlaw's diary: revolution	Cécile Tormay		h
-75812	An outlaw's diary: the Commune	Cécile Tormay		bh
-36721	House of Torment	Guy Thorne		h
-66370	A régi ház: Regény	Cécile Tormay	hu	
-66344	The Old House: A Novel	Cécile Tormay		+h
-70724	Emberek a kövek között: Regény	Cécile Tormay	hu	
-77751	Megállt az óra: Novellák	Cécile Tormay	hu	
-77739	Viaszfigurák	Cécile Tormay	hu	
-77825	Apró bűnök: Elbeszélések	Cécile Tormay	hu	
-35056	Olli Oivallinen eli "Hyvä kaikkiin kelpaa"	Emanuel Törmälä	fi	a
+17497	Ole Mammy's Torment	Annie F. Johnston			
+31465	Tormento	Benito Pérez Galdós	es		
+69121	An outlaw's diary: revolution	Cécile Tormay		h	3
+75812	An outlaw's diary: the Commune	Cécile Tormay		bh	8
+36721	House of Torment	Guy Thorne		h	
+66370	A régi ház: Regény	Cécile Tormay	hu		
+66344	The Old House: A Novel	Cécile Tormay		+h	
+70724	Emberek a kövek között: Regény	Cécile Tormay	hu		
+77751	Megállt az óra: Novellák	Cécile Tormay	hu		
+77739	Viaszfigurák	Cécile Tormay	hu		
+77825	Apró bűnök: Elbeszélések	Cécile Tormay	hu		
+35056	Olli Oivallinen eli "Hyvä kaikkiin kelpaa"	Emanuel Törmälä	fi	a	
 lets-read/dfa09fd4-9613-49c9-a913-4e13aa513495	Whose Egg is This?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/dfa09fd4-9613-49c9-a913-4e13aa513495/Ini-Milik-Siapa_eng_PORTRAIT_V12024.12.02T194048+0000.pdf	https://letsread-images.hamropatro.com/80wvaoQFUf4kkLOFlX_BuG6E_Pw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b6fba88e-21a8-4158-9289-3fa9703aa1af.jpg
 lets-read/9f6c79db-3e27-41de-afc7-c5395972d64c	I Only Want To Play This	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9f6c79db-3e27-41de-afc7-c5395972d64c/ខ្ញុំចង់លេងតែអានេះ_eng_PORTRAIT_V12024.04.03T224612+0000.pdf	https://letsread-images.hamropatro.com/TBSRYTVu7YNiItgrEaRq02YDw0M=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/8875701d-2386-4d84-8fee-4a391c7cfa8b.png
 lets-read/2c5e78bd-a954-41b2-b128-5c915e69d35f	This...These	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/2c5e78bd-a954-41b2-b128-5c915e69d35f/នេះជា..._eng_PORTRAIT_V12024.04.02T192427+0000.pdf	https://letsread-images.hamropatro.com/Z6CGIYbaliwcgWwM8PdZj1zpwLI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/52b2bc89-79f8-414c-beb8-2505bea8d9f2.jpg
@@ -21,244 +21,244 @@ lets-read/d0320be5-e4a3-4197-9dbb-e95868a24049	This is How My Face Glows	Let’s
 lets-read/dc0de140-f3bd-42f5-8cfb-3de6ce2821c6	Don't Open This Book	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/dc0de140-f3bd-42f5-8cfb-3de6ce2821c6/Dont-Open-This-Book_eng_PORTRAIT_V12024.04.03T163623+0000.pdf	https://letsread-images.hamropatro.com/szqS1kAnt-DMNPd1EVrw1ahGVFQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/d5f2c6b7-da18-4ee0-aabe-703ef4172fea.jpg
 lets-read/67318437-148b-4d53-8a1c-8cc76f92226e	This and That	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/67318437-148b-4d53-8a1c-8cc76f92226e/This-and-That__PORTRAIT_V12024.04.03T181914+0000.pdf	https://letsread-images.hamropatro.com/q5mu_HKeSX_zfW0Acyib9VKAxLI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2e789d59-b156-4f66-93cd-936f67616da2.jpg
 lets-read/f5fb870a-489b-4ec8-9f26-b6cb4d9cf922	Whose Button Is This?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f5fb870a-489b-4ec8-9f26-b6cb4d9cf922/Whose-Button-Is-This_eng_PORTRAIT_V12024.12.30T180307+0000.pdf	https://letsread-images.hamropatro.com/u_u2sbF44CBVu0GwzN9GDJ41e20=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/7ccc5902-34e1-450a-84d2-604284af49a1.jpg
-24921	It's like this, cat	Emily Neville		+!c
-3761	This Country of Ours	H. E. Marshall		ah
-10118	The Folk-lore of Plants	T. F. Thiselton-Dyer		fnv
-26053	This Giddy Globe	Oliver Herford		u
-45362	The Ghost World	T. F. Thiselton-Dyer		fv
-32183	Folk-lore of Shakespeare	T. F. Thiselton-Dyer		dfv
-23681	Cupid's Almanac and Guide to Hearticulture for This Year and Next	Oliver Herford and John Cecil Clay		lu
-4399	A Few Figs from Thistles	Edna St. Vincent Millay		o
-58809	British Popular Customs, Present and Past	T. F. Thiselton-Dyer		fh
-57442	Royalty in All Ages	T. F. Thiselton-Dyer		h
-47053	Domestic folk-lore	T. F. Thiselton-Dyer		fhv
-1147	A Journey from This World to the Next	Henry Fielding		u
-15792	Folk lore: or, Superstitious beliefs in the west of Scotland within this century	James Napier		fhv
-50174	On English poetry: being an irregular approach to the psychology of this art, from evidence mainly subjective	Robert Graves		!
-67576	Thistledown: A Book of Scotch Humour, Character, Folk-lore, Story & Anecdote	Robert Ford		fuv
-17050	Strange Pages from Family Papers	T. F. Thiselton-Dyer		fhv
-25776	This Crowded Earth	Robert Bloch		!x
-48685	Spinster of This Parish	W. B. Maxwell		+
-18172	This World Is Taboo	Murray Leinster		!x
-26260	This Simian World	Clarence Day		qu
-6415	This Freedom	A. S. M. Hutchinson		+!
-39202	Ever Heard This? Over Three Hundred Good Stories	F. W. Chambers		+uy
-72731	A drunk man looks at the thistle	Hugh MacDiarmid		!o
-40676	This Man's Wife	George Manville Fenn		+l
-75864	"This was a man": A comedy in three acts	Noël Coward		+!d
-21229	Thistle and Rose: A Story for Girls	Amy Walton		c
-35857	The Motor Maids by Rose, Shamrock and Thistle	Katherine Stokes		+a
-60481	In this our world	Charlotte Perkins Gilman		+o
-64866	Narrative of an Expedition Through the Upper Mississippi to Itasca Lake, the Actual Source of This River	Henry Rowe Schoolcraft		ht
-51307	This House to Let	William Le Queux		+e
-64251	This Finer Shadow	Harlan Cozad McIntosh		+!
-65511	This Then is Upland Pastures	Adeline Knapp		n
-53516	This Misery of Boots	H. G. Wells		q
-9859	Vom This, der doch etwas wird	Johanna Spyri	de	c
-11324	This Is the End	Stella Benson		+
-33174	The Book of This and That	Robert Lynd		
-22704	To Whom This May Come	Edward Bellamy		x
-72563	This marrying	Margaret Culkin Banning		!l
-23102	This World Must Die!	H. B. Fyfe		!x
-35322	The Thistle and the Cedar of Lebanon	Habeeb Risk Allah		
-17939	A Statement: On the Future of This Church	John Haynes Holmes		!r
-61590	This and That and the Other	Hilaire Belloc		u
-60349	An Account of the Late Intended Insurrection among a Portion of the Blacks of this City	Charleston and James Hamilton		h
-28954	This is Klon Calling	Walter J. Sheldon		!uxy
-19038	English walnuts: What you need to know about planting, cultivating and harvesting this most delicious of nuts			!ns
-34213	Kort og sandfærdig Beretning om den vidtudraabte Besættelse udi Thisted	Árni Magnússon	da	h
-70588	Richardson's New London fashionable gentleman's valentine writer, or, the lover's own book for this year…	Thomas Richardson		+lo
-32324	Sam, This Is You	Murray Leinster		+!lux
-61210	This Way to Christmas	Ruth Sawyer		+!c
-28535	Out of This World Convention	Forrest J. Ackerman		!x
-65874	This World is Ours!	Emil Petaja		+!x
-62353	An Essay Towards Regulating the Trade, and Employing the Poor of This Kingdom	John Cary		hi
-68690	The Vailan or annular theory: A synopsis of Prof. I. N. Vail's argument in support of the claim that this…	Stephen Bowers		s
-61332	This Way to the Egress	Andrew Fetler		+!xy
-32698	Thoughts on the Religious Instruction of the Negroes of this Country	William S. Plumer		hr
-65731	This Troubled World	Eleanor Roosevelt		!hq
-29354	This One Problem	M. C. Pease		+x
-62171	Out of This World	Henry Hasse		+!x
-60044	Against This Age	Maxwell Bodenheim		o
-58538	Is This Your Likeness? A Scriptural Definition of Hypocrisy and Sincerity	J. Church		r
-77180	The girl at Silver Thistle	Max Hale		
+24921	It's like this, cat	Emily Neville		+!c	
+3761	This Country of Ours	H. E. Marshall		ah	
+10118	The Folk-lore of Plants	T. F. Thiselton-Dyer		fnv	
+26053	This Giddy Globe	Oliver Herford		u	4
+45362	The Ghost World	T. F. Thiselton-Dyer		fv	
+32183	Folk-lore of Shakespeare	T. F. Thiselton-Dyer		dfv	
+23681	Cupid's Almanac and Guide to Hearticulture for This Year and Next	Oliver Herford and John Cecil Clay		lu	
+4399	A Few Figs from Thistles	Edna St. Vincent Millay		o	
+58809	British Popular Customs, Present and Past	T. F. Thiselton-Dyer		fh	
+57442	Royalty in All Ages	T. F. Thiselton-Dyer		h	
+47053	Domestic folk-lore	T. F. Thiselton-Dyer		fhv	
+1147	A Journey from This World to the Next	Henry Fielding		u	
+15792	Folk lore: or, Superstitious beliefs in the west of Scotland within this century	James Napier		fhv	
+50174	On English poetry: being an irregular approach to the psychology of this art, from evidence mainly subjective	Robert Graves		!	
+67576	Thistledown: A Book of Scotch Humour, Character, Folk-lore, Story & Anecdote	Robert Ford		fuv	
+17050	Strange Pages from Family Papers	T. F. Thiselton-Dyer		fhv	
+25776	This Crowded Earth	Robert Bloch		!x	
+48685	Spinster of This Parish	W. B. Maxwell		+	
+18172	This World Is Taboo	Murray Leinster		!x	
+26260	This Simian World	Clarence Day		qu	
+6415	This Freedom	A. S. M. Hutchinson		+!	
+39202	Ever Heard This? Over Three Hundred Good Stories	F. W. Chambers		+uy	
+72731	A drunk man looks at the thistle	Hugh MacDiarmid		!o	
+40676	This Man's Wife	George Manville Fenn		+l	
+75864	"This was a man": A comedy in three acts	Noël Coward		+!d	
+21229	Thistle and Rose: A Story for Girls	Amy Walton		c	
+35857	The Motor Maids by Rose, Shamrock and Thistle	Katherine Stokes		+a	
+60481	In this our world	Charlotte Perkins Gilman		+o	
+64866	Narrative of an Expedition Through the Upper Mississippi to Itasca Lake, the Actual Source of This River	Henry Rowe Schoolcraft		ht	
+51307	This House to Let	William Le Queux		+e	
+64251	This Finer Shadow	Harlan Cozad McIntosh		+!	
+65511	This Then is Upland Pastures	Adeline Knapp		n	5
+53516	This Misery of Boots	H. G. Wells		q	
+9859	Vom This, der doch etwas wird	Johanna Spyri	de	c	
+11324	This Is the End	Stella Benson		+	
+33174	The Book of This and That	Robert Lynd			
+22704	To Whom This May Come	Edward Bellamy		x	
+72563	This marrying	Margaret Culkin Banning		!l	
+23102	This World Must Die!	H. B. Fyfe		!x	
+35322	The Thistle and the Cedar of Lebanon	Habeeb Risk Allah			
+17939	A Statement: On the Future of This Church	John Haynes Holmes		!r	
+61590	This and That and the Other	Hilaire Belloc		u	
+60349	An Account of the Late Intended Insurrection among a Portion of the Blacks of this City	Charleston and James Hamilton		h	
+28954	This is Klon Calling	Walter J. Sheldon		!uxy	
+19038	English walnuts: What you need to know about planting, cultivating and harvesting this most delicious of nuts			!ns	
+34213	Kort og sandfærdig Beretning om den vidtudraabte Besættelse udi Thisted	Árni Magnússon	da	h	
+70588	Richardson's New London fashionable gentleman's valentine writer, or, the lover's own book for this year…	Thomas Richardson		+lo	
+32324	Sam, This Is You	Murray Leinster		+!lux	
+61210	This Way to Christmas	Ruth Sawyer		+!c	
+28535	Out of This World Convention	Forrest J. Ackerman		!x	
+65874	This World is Ours!	Emil Petaja		+!x	
+62353	An Essay Towards Regulating the Trade, and Employing the Poor of This Kingdom	John Cary		hi	
+68690	The Vailan or annular theory: A synopsis of Prof. I. N. Vail's argument in support of the claim that this…	Stephen Bowers		s	
+61332	This Way to the Egress	Andrew Fetler		+!xy	
+32698	Thoughts on the Religious Instruction of the Negroes of this Country	William S. Plumer		hr	
+65731	This Troubled World	Eleanor Roosevelt		!hq	
+29354	This One Problem	M. C. Pease		+x	
+62171	Out of This World	Henry Hasse		+!x	
+60044	Against This Age	Maxwell Bodenheim		o	
+58538	Is This Your Likeness? A Scriptural Definition of Hypocrisy and Sincerity	J. Church		r	
+77180	The girl at Silver Thistle	Max Hale			
 lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/76cf0ce0-2851-407c-8020-1ec599127c9b/Kisah-Peniup-Seruling_eng_PORTRAIT_V12024.04.03T173854+0000.pdf	https://letsread-images.hamropatro.com/oYQfhEJKUt2B0xofoLc23F6Q9g0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/5f069bc9-1d9e-4429-a97a-3d08e3a203ed.jpg
-18137	Little Fuzzy	H. Beam Piper		+!x
-19445	Omnilingual	H. Beam Piper		!x
-20727	The Cosmic Computer	H. Beam Piper		!x
-18151	Time Crime	H. Beam Piper		!ex
-20121	Lone Star Planet	H. Beam Piper and John J. McGuire		!ex
-26410	Peak's Island	Anna W. Ford Piper		hl
-17866	Murder in the Gunroom	H. Beam Piper		+!e
-51016	The Pipes of War	B. G. Seton and John Grant		!hjz
-22699	Pipefuls	Christopher Morley		!u
-20728	Space Viking	H. Beam Piper		!xz
-42850	The Pied Piper of Hamelin, and Other Poems	Robert Browning		+fov
-25027	Peter Piper's Practical Principles of Plain and Perfect Pronunciation			c
-30380	Pipe of Peace	James McKimmey		+!xy
-19474	Uller Uprising	H. Beam Piper		!x
-19478	Four-Day Planet	H. Beam Piper		+!x
-48385	Sylvia Arden Decides	Margaret Piper Chalmers		+!
-19376	Mrs. Piper & the Society for Psychical Research	Michael Sage		hr
-14887	Pipe and Pouch: The Smoker's Own Book of Poetry			+o
-32832	Piper in the Woods	Philip K. Dick		+!xy
-18807	He Walked Around the Horses	H. Beam Piper		!ehx
-71706	Violin tone and violin makers	Hidalgo Moya and Towry Piper		j
-18800	Last Enemy	H. Beam Piper		!x
-13908	Pipes O'Pan at Zekesbury	James Whitcomb Riley		+o
-56946	St Nicotine of the Peace Pipe	Edward Vincent Heward		h
-20726	A Slave is a Slave	H. Beam Piper		!x
-5006	Harriet and the Piper	Kathleen Thompson Norris		+!l
-45295	Tom, the Piper's Son			+cou
-19338	The Keeper	H. Beam Piper		+!x
-18831	Time and Time Again	H. Beam Piper		!x
-18346	Null-ABC	H. Beam Piper and John J. McGuire		!xz
-20659	Ministry of Disturbance	H. Beam Piper		!x
-18584	The Edge of the Knife	H. Beam Piper		!x
-18949	Day of the Moron	H. Beam Piper		!x
-20649	Oomphel in the Sky	H. Beam Piper		+!x
-67736	The Chemical Constituents of Piper Methysticum	Alice A. Ball		s
-40664	The Wee Scotch Piper	Madeline Brandeis		+c
-11661	The Piper: A Play in Four Acts	Josephine Preston Peabody		+dfv
-19067	Police Operation	H. Beam Piper		!ex
-18855	The Return	H. Beam Piper and John J. McGuire		+!ax
-18641	Hunter Patrol	H. Beam Piper and John J. McGuire		!x
-18861	Temple Trouble	H. Beam Piper		!xy
-38606	Poultry	Hugh Piper		s
-19370	Ullr Uprising	H. Beam Piper		!x
-18814	The Mercenaries	H. Beam Piper		!x
-36916	The Piper and the Reed	Robert Winkworth Norwood		+or
-19076	Naudsonce	H. Beam Piper		!x
-73065	Too much progress for Piperock	W. C. Tuttle		+!u
-18342	The Answer	H. Beam Piper		!xy
-38761	The Man with the Pan-Pipes, and Other Stories	Mrs. Molesworth		cfvy
-19102	Dearest	H. Beam Piper		!xy
-40709	Facts and Figures Concerning the Hoosac Tunnel	John J. Piper		h
-19194	Rebel Raider	H. Beam Piper		!h
-18261	Operation R.S.V.P.	H. Beam Piper		!x
-62085	Pied Piper of Mars	Frederic Arnold Kummer		!x
-18105	Genesis	H. Beam Piper		+!x
-60664	Pipe Dream	Fritz Leiber		!x
-18632	Crossroads of Destiny	H. Beam Piper		!xy
-11165	Wild Wings: A Romance of Youth	Margaret Piper Chalmers		+!l
-18460	Flight From Tomorrow	H. Beam Piper		!x
-18109	Graveyard of Dreams	H. Beam Piper		+!x
-75062	The catspaw of Piperock	W. C. Tuttle		+!u
-61232	Pipestone National Monument: Junior Ranger Activity Booklet, Ages 8 and Up	United States. National Park Service		chn
-69136	The lure of Piper's Glen	Theodore Goodridge Roberts		+a
-58876	Judith Moore; or, Fashioning a Pipe	Joanna E. Wood		l
-67118	Playing Safe in Piperock	W. C. Tuttle		+!u
-59415	To Pay the Piper	James Blish		!xz
-78651	The hen-punchers of Piperock	W. C. Tuttle		!
-78719	Precedents in Piperock	W. C. Tuttle		!
-41901	The Victorious Attitude	Orison Swett Marden		
-13160	An Iron Will	Orison Swett Marden and Abner Bayley		
-20513	How to Succeed; Or, Stepping-Stones to Fame and Fortune	Orison Swett Marden		
-21622	Architects of Fate; Or, Steps to Success and Power	Orison Swett Marden		
-13720	Mardi, and a voyage thither, Vol. 1 (of 2)	Herman Melville		a
-64059	How They Succeeded: Life Stories of Successful Men Told by Themselves	Orison Swett Marden		b
-53046	Ravished Armenia	Aurora Mardiganian		!bh
-18394	Cheerfulness as a Life Power	Orison Swett Marden		p
-13721	Mardi, and a voyage thither, Vol. 2 (of 2)	Herman Melville		aqx
-4597	Eclectic School Readings: Stories from Life	Orison Swett Marden		cy
-59176	Selling Things	Orison Swett Marden and Joseph Francis MacGrail		i
-50106	Greece and the Ægean Islands	Philip Sanford Marden		!t
-39229	The Mardi Gras Mystery	H. Bedford-Jones		+e
-57651	Ambition and Success	Orison Swett Marden		
-71658	L'apparition : roman	Lucie Delarue-Mardrus	fr	+
-13249	Our Vanishing Wild Life: Its Extermination and Preservation	William T. Hornaday		hn
-46069	Vanished Halls and Cathedrals of France	George Wharton Edwards		hj
-14742	Vanishing England	P. H. Ditchfield		h
-22247	If You Touch Them They Vanish	Gouverneur Morris		+
-45791	In Vanity Fair: A Tale of Frocks and Femininity	Eleanor Hoyt Brainerd		
-2873	The Prehistoric World; Or, Vanished Races	Emory Adams Allen		h
-77645	Från Washingtons salonger och hvardagslif m. m.: Skildringar i bref till en väninna	F. U. Wrangel	sv	
-27616	The Vanishing Race: The Last Great Indian Council	Joseph K. Dixon		fhv
-2757	Vaninka	Alexandre Dumas		h
-1479	A Vanished Arcadia: Being Some Account of the Jesuits in Paraguay 1607-1767	R. B. Cunninghame Graham		h
-22527	Beyond the Vanishing Point	Ray Cummings		+!x
-13350	The Vanity of Human Wishes (1749) and Two Rambler papers (1750)	Samuel Johnson		!ho
-10476	The Vanishing Man: A Detective Romance	R. Austin Freeman		e
-11675	Vanishing Roads and Other Essays	Richard Le Gallienne		
-28237	A Vanished Hand	Sarah Doudney		+
-1699	The Vanished Messenger	E. Phillips Oppenheim		+e
-50499	The Vanishing Point	Coningsby Dawson		+!
-60901	The Vanished Pomps of Yesterday	Frederic Hamilton		bh
-1049	Vanished Arizona: Recollections of the Army Life by a New England Woman	Martha Summerhayes		bh
-39422	The Vanity Girl	Compton MacKenzie		!u
-46380	Vanishing Landmarks: The Trend Toward Bolshevism	Leslie M. Shaw		hq
-46103	Germany's Vanishing Colonies	Gordon Le Sueur		h
-20864	La foire aux vanités, Tome II	William Makepeace Thackeray	fr	
-28288	Vanished towers and chimes of Flanders	George Wharton Edwards		hjr
-3380	Staccato Notes of a Vanished Summer (from Literature and Life)	William Dean Howells		
-55417	The Gentleman Who Vanished: A Psychological Phantasy	Fergus Hume		ex
-19112	La foire aux vanités, Tome I	William Makepeace Thackeray	fr	
-14711	The Boy Allies Under the Sea; Or, The Vanishing Submarines	Clair W. Hayes		+a
-9608	The Cords of Vanity: A Comedy of Shirking	James Branch Cabell		!u
-45912	The Vanishing of Betty Varian	Carolyn Wells		+e
-69350	The vanishers	Arthur J. Burks		+!x
-63007	Spices, Their Nature and Growth; The Vanilla Bean; A Talk on Tea	McCormick & Co.		ks
-66572	The Voyage of Vanishing Men	Stanley Mullen		+!x
-66780	Subject to Vanity	Margaret Benson		n
-35414	The Little Vanities of Mrs. Whittaker: A Novel	John Strange Winter		
-61017	Tales of a Vanishing River	Earl H. Reed		hnt
-18935	Vanity, All Is Vanity: A Lecture on Tobacco and its effects			
-34252	Vanitas: Polite Stories	Vernon Lee		y
-55313	The Vanishing of Tera	Fergus Hume		+e
-63696	The Vanisher	Michael Shaara		+!x
-55441	Vanina Vanini; Pallianon herttuatar: Kaksi kertomusta	Stendhal	fi	!hl
-23868	Vanishing Point	C. C. Beck		+!xy
-57881	The Isle of Vanishing Men: A Narrative of Adventure in Cannibal-land	W. F. Alder		at
-75678	His vanished star	Charles Egbert Craddock		
-74796	Viola's vanity: or, A bitter expiation	Alex. McVeigh Miller		l
-63455	The Vanishing Comrade: A Mystery Story for Girls	Ethel Cook Eliot		+!ce
-63516	The Vanishing Venusians	Leigh Brackett		+!x
-77026	Vanilla culture as practiced in the Seychelles Islands	S. J. Galbraith		s
-57305	The Boy Inventors and the Vanishing Gun	Richard Bonner		+ac
-58983	Audubon the Naturalist: A History of His Life and Time. Vol. 1 (of 2)	Francis Hobart Herrick		bhjn
-15577	A History of the McGuffey Readers	Henry Hobart Vail		h
-77517	The life and times of Selina, Countess of Huntingdon, Vol. 1 of 2	Aaron Crossley Hobart Seymour		
-53834	James Oliver Curwood, Disciple of the Wilds	Hobart Donald Swiggett		b
-34554	Selected Records of Reptiles and Amphibians from Kansas	John Breukelman and Hobart M. Smith		!ns
-16296	Sketches From My Life	Augustus Charles Hobart-Hampden		bhz
-15705	The Silly Syclopedia	George V. Hobart		u
-59168	The Pavement Masters of Siena (1369-1562)	Robert H. Hobart Cust		hj
-31011	The Tadpoles of Bufo cognatus Say	Hobart M. Smith		!s
-20584	You Should Worry Says John Henry	George V. Hobart		u
-58546	Christmas Candles: Plays for Boys and Girls	Elsie Hobart Carter		+cd
-12609	Back to the Woods: The Story of a Fall from Grace	George V. Hobart		+u
-19668	Skiddoo!	George V. Hobart		uy
-70300	Legendary & romantic tales of Indian history	Hobart Caunter		fhv
-12607	You Can Search Me	George V. Hobart		u
-12608	Get Next!	George V. Hobart		uy
-68504	Down the line with John Henry	George V. Hobart		+uy
-33373	Kyphosis and other Variations in Soft-shelled Turtles	Hobart M. Smith		!ns
-35255	The Systematic Status of Eumeces pluvialis Cope	Hobart M. Smith		!ns
-35043	Hybridization Between Two Species of Garter Snakes	Hobart M. Smith		!s
-24654	Chaldea: From the Earliest Times to the Rise of Assyria	Zénaïde A. Ragozin		h
-50569	Herakles, the Hero of Thebes, and Other Heroes of the Myth	Mary E. Burt and Zénaïde A. Ragozin		cfv
-44748	The Witch Hypnotizer	Zena A. Maher		+
-49659	"Born of the Spirit;" or, Gems from the Book of Life	Zenas Osborne		br
-8394	The doings of Raffles Haw	Arthur Conan Doyle		+
-41023	From Workhouse to Westminster: The Life Story of Will Crooks, M.P.	George Haw		bh
-53940	Haw-Ho-Noo; Or, Records of a Tourist	Charles Lanman		ht
-50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy
-6903	Miss Ludington's Sister	Edward Bellamy		
-57156	The Scarecrow; or The Glass of Truth: A Tragedy of the Ludicrous	Percy MacKaye		d
-58125	Colonel Henry Ludington: A Memoir	Willis Fletcher Johnson		bhz
-17166	A Life of St. John for the Young	George Ludington Weed		bcr
-36800	Ludicrous Aspects Of Christianity	Austin Holyoake		qr
-74087	Obras selectas de la celebre monja de Mejico, sor Juana Ines de la Cruz: precedidas de su biografia y juicio…	Sister Juana Inés de la Cruz	es	bo
-44599	Beyond the Marne: Quincy, Huiry, Voisins before and during the battle	Henriette Cuvru-Magot		+bhz
-53736	The Fighting Retreat To Paris	Roger Ingpen		hz
-57211	The Cabinetmaker in Eighteenth-Century Williamsburg	Johannes Heuvel		hj
-69424	Lord Lister No. 0377: De Heuvel van den Dooden Man	Kurt Matull and others	nl	!eh
-27178	Na śmierć, 1863	Jan Gnatowski	pl	
-66222	Mrs. Siddons	Nina H. Kennard		bd
-48121	Maria: Vanhan legendan mukaan	Arvid Järnefelt	fi	
-66994	Saul: Murhenäytelmän mukainen runoelma viidessä näytöksessä	Antti Törneroos	fi	dfov
-50116	Sureeko Suomi Jumalan mielen mukaan?	Mauno Rosendal	fi	hr
-51825	Folksångerna om Robin Hood: Akademisk afhandling	Carl Gustaf Estlander	sv	fhv
-58544	Richard Lejonhjerta i historien och poesin: Akademisk afhandling	Carl Gustaf Estlander	sv	ho
-16639	"The Fotygraft Album"	Francis Marion Wing		+cu
-59722	Janeza Trdine zbrani spisi 1: Bahovi huzarji in Iliri	Janez Trdina	sl	bh
+18137	Little Fuzzy	H. Beam Piper		+!x	
+19445	Omnilingual	H. Beam Piper		!x	
+20727	The Cosmic Computer	H. Beam Piper		!x	
+18151	Time Crime	H. Beam Piper		!ex	
+20121	Lone Star Planet	H. Beam Piper and John J. McGuire		!ex	
+26410	Peak's Island	Anna W. Ford Piper		hl	
+17866	Murder in the Gunroom	H. Beam Piper		+!e	
+51016	The Pipes of War	B. G. Seton and John Grant		!hjz	
+22699	Pipefuls	Christopher Morley		!u	
+20728	Space Viking	H. Beam Piper		!xz	
+42850	The Pied Piper of Hamelin, and Other Poems	Robert Browning		+fov	
+25027	Peter Piper's Practical Principles of Plain and Perfect Pronunciation			c	
+30380	Pipe of Peace	James McKimmey		+!xy	
+19474	Uller Uprising	H. Beam Piper		!x	
+19478	Four-Day Planet	H. Beam Piper		+!x	
+48385	Sylvia Arden Decides	Margaret Piper Chalmers		+!	
+19376	Mrs. Piper & the Society for Psychical Research	Michael Sage		hr	
+14887	Pipe and Pouch: The Smoker's Own Book of Poetry			+o	
+32832	Piper in the Woods	Philip K. Dick		+!xy	
+18807	He Walked Around the Horses	H. Beam Piper		!ehx	
+71706	Violin tone and violin makers	Hidalgo Moya and Towry Piper		j	
+18800	Last Enemy	H. Beam Piper		!x	
+13908	Pipes O'Pan at Zekesbury	James Whitcomb Riley		+o	
+56946	St Nicotine of the Peace Pipe	Edward Vincent Heward		h	
+20726	A Slave is a Slave	H. Beam Piper		!x	
+5006	Harriet and the Piper	Kathleen Thompson Norris		+!l	
+45295	Tom, the Piper's Son			+cou	4
+19338	The Keeper	H. Beam Piper		+!x	
+18831	Time and Time Again	H. Beam Piper		!x	
+18346	Null-ABC	H. Beam Piper and John J. McGuire		!xz	
+20659	Ministry of Disturbance	H. Beam Piper		!x	
+18584	The Edge of the Knife	H. Beam Piper		!x	
+18949	Day of the Moron	H. Beam Piper		!x	
+20649	Oomphel in the Sky	H. Beam Piper		+!x	
+67736	The Chemical Constituents of Piper Methysticum	Alice A. Ball		s	
+40664	The Wee Scotch Piper	Madeline Brandeis		+c	
+11661	The Piper: A Play in Four Acts	Josephine Preston Peabody		+dfv	
+19067	Police Operation	H. Beam Piper		!ex	
+18855	The Return	H. Beam Piper and John J. McGuire		+!ax	
+18641	Hunter Patrol	H. Beam Piper and John J. McGuire		!x	
+18861	Temple Trouble	H. Beam Piper		!xy	
+38606	Poultry	Hugh Piper		s	
+19370	Ullr Uprising	H. Beam Piper		!x	
+18814	The Mercenaries	H. Beam Piper		!x	
+36916	The Piper and the Reed	Robert Winkworth Norwood		+or	
+19076	Naudsonce	H. Beam Piper		!x	
+73065	Too much progress for Piperock	W. C. Tuttle		+!u	
+18342	The Answer	H. Beam Piper		!xy	
+38761	The Man with the Pan-Pipes, and Other Stories	Mrs. Molesworth		cfvy	
+19102	Dearest	H. Beam Piper		!xy	
+40709	Facts and Figures Concerning the Hoosac Tunnel	John J. Piper		h	
+19194	Rebel Raider	H. Beam Piper		!h	
+18261	Operation R.S.V.P.	H. Beam Piper		!x	
+62085	Pied Piper of Mars	Frederic Arnold Kummer		!x	
+18105	Genesis	H. Beam Piper		+!x	
+60664	Pipe Dream	Fritz Leiber		!x	
+18632	Crossroads of Destiny	H. Beam Piper		!xy	
+11165	Wild Wings: A Romance of Youth	Margaret Piper Chalmers		+!l	
+18460	Flight From Tomorrow	H. Beam Piper		!x	
+18109	Graveyard of Dreams	H. Beam Piper		+!x	
+75062	The catspaw of Piperock	W. C. Tuttle		+!u	
+61232	Pipestone National Monument: Junior Ranger Activity Booklet, Ages 8 and Up	United States. National Park Service		chn	
+69136	The lure of Piper's Glen	Theodore Goodridge Roberts		+a	
+58876	Judith Moore; or, Fashioning a Pipe	Joanna E. Wood		l	
+67118	Playing Safe in Piperock	W. C. Tuttle		+!u	
+59415	To Pay the Piper	James Blish		!xz	
+78651	The hen-punchers of Piperock	W. C. Tuttle		!	
+78719	Precedents in Piperock	W. C. Tuttle		!	
+41901	The Victorious Attitude	Orison Swett Marden			
+13160	An Iron Will	Orison Swett Marden and Abner Bayley			
+20513	How to Succeed; Or, Stepping-Stones to Fame and Fortune	Orison Swett Marden			
+21622	Architects of Fate; Or, Steps to Success and Power	Orison Swett Marden			
+13720	Mardi, and a voyage thither, Vol. 1 (of 2)	Herman Melville		a	
+64059	How They Succeeded: Life Stories of Successful Men Told by Themselves	Orison Swett Marden		b	
+53046	Ravished Armenia	Aurora Mardiganian		!bh	
+18394	Cheerfulness as a Life Power	Orison Swett Marden		p	
+13721	Mardi, and a voyage thither, Vol. 2 (of 2)	Herman Melville		aqx	
+4597	Eclectic School Readings: Stories from Life	Orison Swett Marden		cy	
+59176	Selling Things	Orison Swett Marden and Joseph Francis MacGrail		i	
+50106	Greece and the Ægean Islands	Philip Sanford Marden		!t	6
+39229	The Mardi Gras Mystery	H. Bedford-Jones		+e	
+57651	Ambition and Success	Orison Swett Marden			
+71658	L'apparition : roman	Lucie Delarue-Mardrus	fr	+	
+13249	Our Vanishing Wild Life: Its Extermination and Preservation	William T. Hornaday		hn	7
+46069	Vanished Halls and Cathedrals of France	George Wharton Edwards		hj	27
+14742	Vanishing England	P. H. Ditchfield		h	7
+22247	If You Touch Them They Vanish	Gouverneur Morris		+	
+45791	In Vanity Fair: A Tale of Frocks and Femininity	Eleanor Hoyt Brainerd			
+2873	The Prehistoric World; Or, Vanished Races	Emory Adams Allen		h	14
+77645	Från Washingtons salonger och hvardagslif m. m.: Skildringar i bref till en väninna	F. U. Wrangel	sv		18
+27616	The Vanishing Race: The Last Great Indian Council	Joseph K. Dixon		fhv	18
+2757	Vaninka	Alexandre Dumas		h	
+1479	A Vanished Arcadia: Being Some Account of the Jesuits in Paraguay 1607-1767	R. B. Cunninghame Graham		h	
+22527	Beyond the Vanishing Point	Ray Cummings		+!x	
+13350	The Vanity of Human Wishes (1749) and Two Rambler papers (1750)	Samuel Johnson		!ho	
+10476	The Vanishing Man: A Detective Romance	R. Austin Freeman		e	
+11675	Vanishing Roads and Other Essays	Richard Le Gallienne			
+28237	A Vanished Hand	Sarah Doudney		+	
+1699	The Vanished Messenger	E. Phillips Oppenheim		+e	
+50499	The Vanishing Point	Coningsby Dawson		+!	
+60901	The Vanished Pomps of Yesterday	Frederic Hamilton		bh	
+1049	Vanished Arizona: Recollections of the Army Life by a New England Woman	Martha Summerhayes		bh	
+39422	The Vanity Girl	Compton MacKenzie		!u	
+46380	Vanishing Landmarks: The Trend Toward Bolshevism	Leslie M. Shaw		hq	
+46103	Germany's Vanishing Colonies	Gordon Le Sueur		h	
+20864	La foire aux vanités, Tome II	William Makepeace Thackeray	fr		
+28288	Vanished towers and chimes of Flanders	George Wharton Edwards		hjr	3
+3380	Staccato Notes of a Vanished Summer (from Literature and Life)	William Dean Howells			
+55417	The Gentleman Who Vanished: A Psychological Phantasy	Fergus Hume		ex	
+19112	La foire aux vanités, Tome I	William Makepeace Thackeray	fr		
+14711	The Boy Allies Under the Sea; Or, The Vanishing Submarines	Clair W. Hayes		+a	
+9608	The Cords of Vanity: A Comedy of Shirking	James Branch Cabell		!u	
+45912	The Vanishing of Betty Varian	Carolyn Wells		+e	
+69350	The vanishers	Arthur J. Burks		+!x	
+63007	Spices, Their Nature and Growth; The Vanilla Bean; A Talk on Tea	McCormick & Co.		ks	5
+66572	The Voyage of Vanishing Men	Stanley Mullen		+!x	
+66780	Subject to Vanity	Margaret Benson		n	3
+35414	The Little Vanities of Mrs. Whittaker: A Novel	John Strange Winter			
+61017	Tales of a Vanishing River	Earl H. Reed		hnt	
+18935	Vanity, All Is Vanity: A Lecture on Tobacco and its effects				
+34252	Vanitas: Polite Stories	Vernon Lee		y	
+55313	The Vanishing of Tera	Fergus Hume		+e	
+63696	The Vanisher	Michael Shaara		+!x	
+55441	Vanina Vanini; Pallianon herttuatar: Kaksi kertomusta	Stendhal	fi	!hl	
+23868	Vanishing Point	C. C. Beck		+!xy	
+57881	The Isle of Vanishing Men: A Narrative of Adventure in Cannibal-land	W. F. Alder		at	
+75678	His vanished star	Charles Egbert Craddock			
+74796	Viola's vanity: or, A bitter expiation	Alex. McVeigh Miller		l	
+63455	The Vanishing Comrade: A Mystery Story for Girls	Ethel Cook Eliot		+!ce	
+63516	The Vanishing Venusians	Leigh Brackett		+!x	
+77026	Vanilla culture as practiced in the Seychelles Islands	S. J. Galbraith		s	
+57305	The Boy Inventors and the Vanishing Gun	Richard Bonner		+ac	
+58983	Audubon the Naturalist: A History of His Life and Time. Vol. 1 (of 2)	Francis Hobart Herrick		bhjn	4
+15577	A History of the McGuffey Readers	Henry Hobart Vail		h	
+77517	The life and times of Selina, Countess of Huntingdon, Vol. 1 of 2	Aaron Crossley Hobart Seymour			
+53834	James Oliver Curwood, Disciple of the Wilds	Hobart Donald Swiggett		b	3
+34554	Selected Records of Reptiles and Amphibians from Kansas	John Breukelman and Hobart M. Smith		!ns	
+16296	Sketches From My Life	Augustus Charles Hobart-Hampden		bhz	
+15705	The Silly Syclopedia	George V. Hobart		u	
+59168	The Pavement Masters of Siena (1369-1562)	Robert H. Hobart Cust		hj	3
+31011	The Tadpoles of Bufo cognatus Say	Hobart M. Smith		!s	
+20584	You Should Worry Says John Henry	George V. Hobart		u	
+58546	Christmas Candles: Plays for Boys and Girls	Elsie Hobart Carter		+cd	3
+12609	Back to the Woods: The Story of a Fall from Grace	George V. Hobart		+u	
+19668	Skiddoo!	George V. Hobart		uy	
+70300	Legendary & romantic tales of Indian history	Hobart Caunter		fhv	
+12607	You Can Search Me	George V. Hobart		u	
+12608	Get Next!	George V. Hobart		uy	
+68504	Down the line with John Henry	George V. Hobart		+uy	
+33373	Kyphosis and other Variations in Soft-shelled Turtles	Hobart M. Smith		!ns	
+35255	The Systematic Status of Eumeces pluvialis Cope	Hobart M. Smith		!ns	
+35043	Hybridization Between Two Species of Garter Snakes	Hobart M. Smith		!s	
+24654	Chaldea: From the Earliest Times to the Rise of Assyria	Zénaïde A. Ragozin		h	6
+50569	Herakles, the Hero of Thebes, and Other Heroes of the Myth	Mary E. Burt and Zénaïde A. Ragozin		cfv	
+44748	The Witch Hypnotizer	Zena A. Maher		+	
+49659	"Born of the Spirit;" or, Gems from the Book of Life	Zenas Osborne		br	
+8394	The doings of Raffles Haw	Arthur Conan Doyle		+	
+41023	From Workhouse to Westminster: The Life Story of Will Crooks, M.P.	George Haw		bh	
+53940	Haw-Ho-Noo; Or, Records of a Tourist	Charles Lanman		ht	
+50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy	
+6903	Miss Ludington's Sister	Edward Bellamy			
+57156	The Scarecrow; or The Glass of Truth: A Tragedy of the Ludicrous	Percy MacKaye		d	
+58125	Colonel Henry Ludington: A Memoir	Willis Fletcher Johnson		bhz	
+17166	A Life of St. John for the Young	George Ludington Weed		bcr	
+36800	Ludicrous Aspects Of Christianity	Austin Holyoake		qr	
+74087	Obras selectas de la celebre monja de Mejico, sor Juana Ines de la Cruz: precedidas de su biografia y juicio…	Sister Juana Inés de la Cruz	es	bo	
+44599	Beyond the Marne: Quincy, Huiry, Voisins before and during the battle	Henriette Cuvru-Magot		+bhz	
+53736	The Fighting Retreat To Paris	Roger Ingpen		hz	
+57211	The Cabinetmaker in Eighteenth-Century Williamsburg	Johannes Heuvel		hj	
+69424	Lord Lister No. 0377: De Heuvel van den Dooden Man	Kurt Matull and others	nl	!eh	
+27178	Na śmierć, 1863	Jan Gnatowski	pl		
+66222	Mrs. Siddons	Nina H. Kennard		bd	
+48121	Maria: Vanhan legendan mukaan	Arvid Järnefelt	fi		
+66994	Saul: Murhenäytelmän mukainen runoelma viidessä näytöksessä	Antti Törneroos	fi	dfov	
+50116	Sureeko Suomi Jumalan mielen mukaan?	Mauno Rosendal	fi	hr	
+51825	Folksångerna om Robin Hood: Akademisk afhandling	Carl Gustaf Estlander	sv	fhv	
+58544	Richard Lejonhjerta i historien och poesin: Akademisk afhandling	Carl Gustaf Estlander	sv	ho	
+16639	"The Fotygraft Album"	Francis Marion Wing		+cu	2
+59722	Janeza Trdine zbrani spisi 1: Bahovi huzarji in Iliri	Janez Trdina	sl	bh	

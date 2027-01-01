@@ -1,480 +1,480 @@
 lets-read/80bd4775-6818-4ec2-92f9-dc27cfecb21a	Navy and Bora	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/80bd4775-6818-4ec2-92f9-dc27cfecb21a/ណាវីនិងបូរ៉ា_eng_PORTRAIT_V12024.04.03T164954+0000.pdf	https://letsread-images.hamropatro.com/IIA3-b_p0YpkfTAt-KNETMY-i24=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/39837308-f692-416f-b92b-f867e67dfba4.jpg
-68713	A history of the administration of the Royal Navy and of merchant shipping in relation to the Navy from MDIX…	M. Oppenheim		hz
-71794	The history of our Navy from its origin to the present day, 1775-1897, vol. 1 (of 4)	John Randolph Spears		hz
-70320	The Navy of the American Revolution: Its administration, its policy, and its achievements	Charles Oscar Paullin		hz
-71797	The history of our Navy from its origin to the present day, 1775-1897, vol. 4 (of 4)	John Randolph Spears		hz
-62909	Army and Navy Uniforms and Insignia	Dion Williams		hz
-46754	A Short History of the Royal Navy, 1217 to 1688	David Hannay		hz
-46441	Mr. Midshipman Glover, R.N.: A Tale of the Royal Navy of To-day	T. T. Jeans		a
-71796	The history of our Navy from its origin to the present day, 1775-1897, vol. 3 (of 4)	John Randolph Spears		hz
-41677	The British Navy Book	Cyril Field		hz
-40871	Fifty-two Stories of the British Navy, from Damme to Trafalgar.	Alfred H. Miles		hz
-71795	The history of our Navy from its origin to the present day, 1775-1897, vol. 2 (of 4)	John Randolph Spears		hz
-41774	Pincher Martin, O.D.: A Story of the Inner Life of the Royal Navy	H. Taprell Dorling		!ah
-15301	Narratives of Shipwrecks of the Royal Navy; between 1793 and 1849	William O. S. Gilly		hz
-19058	Ordnance Instructions for the United States Navy.	United States. Navy Department. Bureau of Ordnance		hz
-45900	Record of Medals of Honor issued to the officers and enlisted men of the United States Navy, Marine Corps and…	United States. Bureau of Naval Personnel		hz
-18314	Types of Naval Officers, Drawn from the History of the British Navy	A. T. Mahan		hz
-55010	Charlestown Navy Yard: Boston National Historical Park, Massachusetts	United States. National Park Service		hz
-50938	Sign talk: a universal signal code, without apparatus, for use in the Army, the Navy, camping, hunting, and…	Ernest Thompson Seton		+
-47248	The Heroic Record of the British Navy: A Short History of the Naval War, 1914-1918	Archibald Hurd and H. H. Bashford		!hz
-58814	A Short History of the Royal Navy, 1217-1815. Volume II, 1689-1815	David Hannay		hz
-48353	Samuel Pepys and the Royal Navy	J. R. Tanner		bhz
-74624	The Imperial Japanese Navy	Fred T. Jane		
-42138	Pike & Cutlass: Hero Tales of Our Navy	George Gibbs		hz
-38146	Mr. Punch on the Warpath: Humours of the Army, the Navy and the Reserve Forces			u
-21402	Our Sailors: Gallant Deeds of the British Navy during Victoria's Reign	William Henry Giles Kingston		hz
-63596	Our Navy at war	Josephus Daniels		hz
-54441	The British Navy in Battle	Arthur Joseph Hungerford Pollen		hz
-19849	Flag and Fleet: How the British Navy Won the Freedom of the Seas	William Wood		hz
-56027	The Achievement of the British Navy in the World-War	John Leyland		hz
-17547	The Navy as a Fighting Machine	Bradley A. Fiske		hz
-14626	The Boy Allies with the Victorious Fleets; Or, The Fall of the German Navy	Clair W. Hayes		+ah
-41399	Admirals of the British Navy			bhz
-45613	Don Winslow of the Navy	Frank V. Martinek		+ae
-48549	March Anson and Scoot Bailey of the U.S. Navy	Marshall McClintock		+!ahz
-24615	A Middy of the King: A Romance of the Old British Navy	Harry Collingwood		ah
-50469	A Prayer Book for Soldiers and Sailors	Episcopal Church. Army and Navy Commission		r
-18676	Our Navy in the War	Lawrence Perry		hz
-75979	Hearts of Oak: A story of Nelson and the Navy	Gordon Stables		ach
-17967	Navy boys behind the big guns: or, Sinking the German U-boats	Halsey Davidson		+ah
-5729	Peggy Stewart, Navy Girl, at Home	Gabrielle E. Jackson		c
-75773	Two years' captivity in German East Africa: being the personal experiences of Surgeon E. C. H., Royal Navy	E. C. H.		!bhz
-43883	A Brief History of the U. S. S. Imperator, One of the Two Largest Ships in the U. S. Navy.			hz
-36322	The Battleship Boys at Sea; Or, Two Apprentices in Uncle Sam's Navy	Frank Gee Patchin		+ac
-30019	Navy Day	Harry Harrison		!uxy
-71548	The Navy eternal: which is the Navy-that-Floats, the Navy-that-Flies and the Navy-under-the-Sea	Bartimeus		!ahz
-76545	The sailor boy: or, Jack Somers in the navy	Oliver Optic		ach
-67270	The American Navy	French Ensor Chadwick		hz
-60196	Full Speed Ahead: Tales from the Log of a Correspondent with Our Navy	Henry Beston		!ahtz
-33559	At the Fall of Port Arthur; Or, A Young American in the Japanese Navy	Edward Stratemeyer		+ah
-72209	A biographical memoir of the late Dr. Walter Oudney, Captain Hugh Clapperton, both of the Royal Navy, and…	Thomas Nelson		abh
-76987	Spar-torpedo instructions for the United States Navy	United States. Navy Department. Bureau of Ordnance		hz
-12776	Dave Darrin at Vera Cruz: Fighting with the U.S. Navy in Mexico	H. Irving Hancock		ah
-63279	The American Navy and Liberia	Robert Wilson Shufeldt		h
-74251	In ship and prison: A story of five years in the Continental Navy with Captain Samuel Tucker	William P. Chipman		ah
-25764	Reminiscences of Two Years in the United States Navy	John M. Batten		bhz
-72723	Navy boys to the rescue: or, Answering the wireless call for help	Halsey Davidson		+ach
-37328	Medical Life in the Navy	Gordon Stables		ah
+68713	A history of the administration of the Royal Navy and of merchant shipping in relation to the Navy from MDIX…	M. Oppenheim		hz	
+71794	The history of our Navy from its origin to the present day, 1775-1897, vol. 1 (of 4)	John Randolph Spears		hz	26
+70320	The Navy of the American Revolution: Its administration, its policy, and its achievements	Charles Oscar Paullin		hz	
+71797	The history of our Navy from its origin to the present day, 1775-1897, vol. 4 (of 4)	John Randolph Spears		hz	36
+62909	Army and Navy Uniforms and Insignia	Dion Williams		hz	14
+46754	A Short History of the Royal Navy, 1217 to 1688	David Hannay		hz	
+46441	Mr. Midshipman Glover, R.N.: A Tale of the Royal Navy of To-day	T. T. Jeans		a	
+71796	The history of our Navy from its origin to the present day, 1775-1897, vol. 3 (of 4)	John Randolph Spears		hz	25
+41677	The British Navy Book	Cyril Field		hz	3
+40871	Fifty-two Stories of the British Navy, from Damme to Trafalgar.	Alfred H. Miles		hz	
+71795	The history of our Navy from its origin to the present day, 1775-1897, vol. 2 (of 4)	John Randolph Spears		hz	23
+41774	Pincher Martin, O.D.: A Story of the Inner Life of the Royal Navy	H. Taprell Dorling		!ah	
+15301	Narratives of Shipwrecks of the Royal Navy; between 1793 and 1849	William O. S. Gilly		hz	
+19058	Ordnance Instructions for the United States Navy.	United States. Navy Department. Bureau of Ordnance		hz	4
+45900	Record of Medals of Honor issued to the officers and enlisted men of the United States Navy, Marine Corps and…	United States. Bureau of Naval Personnel		hz	
+18314	Types of Naval Officers, Drawn from the History of the British Navy	A. T. Mahan		hz	
+55010	Charlestown Navy Yard: Boston National Historical Park, Massachusetts	United States. National Park Service		hz	12
+50938	Sign talk: a universal signal code, without apparatus, for use in the Army, the Navy, camping, hunting, and…	Ernest Thompson Seton		+	6
+47248	The Heroic Record of the British Navy: A Short History of the Naval War, 1914-1918	Archibald Hurd and H. H. Bashford		!hz	
+58814	A Short History of the Royal Navy, 1217-1815. Volume II, 1689-1815	David Hannay		hz	
+48353	Samuel Pepys and the Royal Navy	J. R. Tanner		bhz	
+74624	The Imperial Japanese Navy	Fred T. Jane			8
+42138	Pike & Cutlass: Hero Tales of Our Navy	George Gibbs		hz	
+38146	Mr. Punch on the Warpath: Humours of the Army, the Navy and the Reserve Forces			u	5
+21402	Our Sailors: Gallant Deeds of the British Navy during Victoria's Reign	William Henry Giles Kingston		hz	
+63596	Our Navy at war	Josephus Daniels		hz	5
+54441	The British Navy in Battle	Arthur Joseph Hungerford Pollen		hz	3
+19849	Flag and Fleet: How the British Navy Won the Freedom of the Seas	William Wood		hz	
+56027	The Achievement of the British Navy in the World-War	John Leyland		hz	
+17547	The Navy as a Fighting Machine	Bradley A. Fiske		hz	
+14626	The Boy Allies with the Victorious Fleets; Or, The Fall of the German Navy	Clair W. Hayes		+ah	
+41399	Admirals of the British Navy			bhz	
+45613	Don Winslow of the Navy	Frank V. Martinek		+ae	
+48549	March Anson and Scoot Bailey of the U.S. Navy	Marshall McClintock		+!ahz	
+24615	A Middy of the King: A Romance of the Old British Navy	Harry Collingwood		ah	
+50469	A Prayer Book for Soldiers and Sailors	Episcopal Church. Army and Navy Commission		r	
+18676	Our Navy in the War	Lawrence Perry		hz	2
+75979	Hearts of Oak: A story of Nelson and the Navy	Gordon Stables		ach	
+17967	Navy boys behind the big guns: or, Sinking the German U-boats	Halsey Davidson		+ah	
+5729	Peggy Stewart, Navy Girl, at Home	Gabrielle E. Jackson		c	
+75773	Two years' captivity in German East Africa: being the personal experiences of Surgeon E. C. H., Royal Navy	E. C. H.		!bhz	
+43883	A Brief History of the U. S. S. Imperator, One of the Two Largest Ships in the U. S. Navy.			hz	
+36322	The Battleship Boys at Sea; Or, Two Apprentices in Uncle Sam's Navy	Frank Gee Patchin		+ac	
+30019	Navy Day	Harry Harrison		!uxy	
+71548	The Navy eternal: which is the Navy-that-Floats, the Navy-that-Flies and the Navy-under-the-Sea	Bartimeus		!ahz	6
+76545	The sailor boy: or, Jack Somers in the navy	Oliver Optic		ach	
+67270	The American Navy	French Ensor Chadwick		hz	
+60196	Full Speed Ahead: Tales from the Log of a Correspondent with Our Navy	Henry Beston		!ahtz	
+33559	At the Fall of Port Arthur; Or, A Young American in the Japanese Navy	Edward Stratemeyer		+ah	
+72209	A biographical memoir of the late Dr. Walter Oudney, Captain Hugh Clapperton, both of the Royal Navy, and…	Thomas Nelson		abh	
+76987	Spar-torpedo instructions for the United States Navy	United States. Navy Department. Bureau of Ordnance		hz	3
+12776	Dave Darrin at Vera Cruz: Fighting with the U.S. Navy in Mexico	H. Irving Hancock		ah	
+63279	The American Navy and Liberia	Robert Wilson Shufeldt		h	
+74251	In ship and prison: A story of five years in the Continental Navy with Captain Samuel Tucker	William P. Chipman		ah	
+25764	Reminiscences of Two Years in the United States Navy	John M. Batten		bhz	
+72723	Navy boys to the rescue: or, Answering the wireless call for help	Halsey Davidson		+ach	
+37328	Medical Life in the Navy	Gordon Stables		ah	
 lets-read/aa4e9f62-a73a-48bb-b055-d7b891e0a4cf	Lights! Camera! Action!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/aa4e9f62-a73a-48bb-b055-d7b891e0a4cf/ភ្លើង!-កាមេរ៉ា!-ចាប់ផ្តើម!​_eng_PORTRAIT_V12025.12.29T110835+0000.pdf	https://letsread-images.hamropatro.com/fu_Og_pB4hC-k1VmxxSBD3FLngA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/0f089935-cc2a-41a0-a7dd-3fc599563c56.jpg
 lets-read/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493	A Bath for Plush Camel	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493/Lạc-đà-bông-đi-tắm_eng_PORTRAIT_V12024.04.03T154814+0000.pdf	https://letsread-images.hamropatro.com/FcpM10b6b_eybJG-EmZb8pJJnt0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/12d67762-57a6-4dcc-95a9-326de9069b20.png
 lets-read/cf552701-55ef-49b7-a9ca-dddc7bf1a9ef	The Day the Vegetables Came to School	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/cf552701-55ef-49b7-a9ca-dddc7bf1a9ef/The-Day-the-Vegetables-Came-to-School__PORTRAIT_V12024.04.03T181537+0000.pdf	https://letsread-images.hamropatro.com/Gshm9il-vOA25bvQakgYXqGr0ec=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9f341f33-9ff7-44aa-abf0-1d848203ad05.jpg
-5891	Travels in West Africa: Congo Français, Corisco and Cameroons	Mary Henrietta Kingsley		t
-25520	The Stock-Feeder's Manual	Charles Alexander Cameron		s
-23653	How It All Came Round	L. T. Meade		+
-11696	The Food of the Gods and How It Came to Earth	H. G. Wells		+x
-6949	Fiat Money Inflation in France: How it Came, What it Brought, and How it Ended	Andrew Dickson White		hi
-23496	How Britannia Came to Rule the Waves	William Henry Giles Kingston		hz
-42655	The Civil War Through the Camera	Henry W. Elson		hz
-74029	La dama de las camelias; Una familia corsa	Alexandre Dumas and Alexandre Dumas	es	l
-51912	The Boss, and How He Came to Rule New York	Alfred Henry Lewis		h
-8821	To The Gold Coast for Gold: A Personal Narrative. Vol. I	Richard Francis Burton and Verney Lovett Cameron		ht
-9474	Cameos from English History, from Rollo to Edward II	Charlotte M. Yonge		ch
-29521	Enamels and Cameos and other Poems	Théophile Gautier		o
-41051	Peter Camenzind	Hermann Hesse	de	!
-22050	Life and Conduct	J. Cameron Lees		qr
-45442	A Camera Actress in the Wilds of Togoland	Meg Gehrts		!bt
-13978	The horse shoe: the true legend of St. Dunstan and the devil, showing how the horse-shoe came to be a charm…	Edward G. Flight		fouv
-12874	The New North	Agnes Deans Cameron		t
-15975	Camera Obscura	Hildebrand	nl	
-18506	To The Gold Coast for Gold: A Personal Narrative. Vol. II	Richard Francis Burton and Verney Lovett Cameron		ht
-68454	Whale hunting with gun and camera	Roy Chapman Andrews		!anst
-56314	Zigzag Journeys in the Camel Country: Arabia in Picture and Story	Samuel Marinus Zwemer and Amy E. Zwemer		ht
-1283	Tom Swift and His Wizard Camera; Or, Thrilling Adventures While Taking Moving Pictures	Victor Appleton		+ac
-50301	The History of the 7th Battalion Queen's Own Cameron Highlanders	James Walter Sandilands and Norman MacLeod		!hz
-37733	Émaux et Camées	Théophile Gautier	fr	o
-45583	Scapa and a Camera	C. W. Burrows		hz
-56598	Harry Coverdale's Courtship, and All That Came of It	Frank E. Smedley		lu
-1297	The Iron Puddler: My Life in the Rolling Mills and What Came of It	James J. Davis		+bh
-35683	Association Football, and How To Play It	John Cameron		
-50542	The Women Who Came in the Mayflower	Annie Russell Marble		h
-18385	Vera Nevill: or, Poor wisdom's chance	H. Lovett Cameron		
-65234	1851; Or, The adventures of Mr. and Mrs. Sandboys and family, who came up to London to enjoy themselves, and…	Henry Mayhew		u
-54634	With a camera in Majorca	Margaret D'Este		t
-14540	When William Came	Saki		
-76612	Jewish influences in American life: volume III of the International Jew, the world's foremost problem : being…	William John Cameron and Henry Ford		hr
-39185	Across the Cameroons: A Story of War and Adventure	Charles Gilson		+ah
-14515	The Nervous Child	Hector Charles Cameron		!p
-41917	The Confounding of Camelia	Anne Douglas Sedgwick		
-3241	Corporal Cameron of the North West Mounted Police: A Tale of the Macleod Trail	Ralph Connor		+a
-30479	The Camerons of Highboro	Beth Bradford Gilchrist		+!
-57624	In savage Africa: or, The adventures of Frank Baldwin from the Gold Coast to Zanzibar.	Verney Lovett Cameron		ah
-6205	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Complete	Gilbert Parker		+hx
-38071	The Guards Came Through, and Other Poems	Arthur Conan Doyle		+hoz
-55694	Flash Evans, Camera News Hawk	Frank Bell		+!ae
-3834	Hassan : the story of Hassan of Bagdad, and how he came to make the golden journey to Samarkand : a play in…	James Elroy Flecker		+d
-53684	In the Desert of Waiting: The Legend of Camel-back Mountain	Annie F. Johnston		fv
-30188	The Fifth Queen: And How She Came to Court	Ford Madox Ford		+h
-54033	When she came home from college	Marian Hurd McNeely and Jean Bingham Wilson		+
-33034	Premo Cameras, 1914	Canadian Kodak Company		
-35960	The Lure of the Camera	Charles S. Olcott		jt
-29280	How the Piano Came to Be	Ellye Howell Glover		hj
-76770	Aspects of Jewish power in the United States: : volume IV of the International Jew, the world's foremost…	William John Cameron and Henry Ford		
-68869	Miss America; pen and camera sketches of the American girl	Alexander Black		
-4400	Hira Singh : when India came to fight in Flanders	Talbot Mundy		ah
-52656	Ten months in a German raider: a prisoner of war aboard the Wolf	John Stanley Cameron		bhz
-13317	Door Holland met pen en camera	Lud. Georges Hamön	nl	t
-51006	Obil, Keeper of Camels: being the parable of the man whom the disciples saw casting out devils	Lucia Chase Bell		+r
-62138	Cannibal-land: Adventures with a camera in the New Hebrides	Martin Johnson		at
-64553	The Cameroons	Albert Frederick Calvert		h
-14574	Gunsight Pass: How Oil Came to the Cattle Country and Brought a New West	William MacLeod Raine		+h
-75287	Bird studies with a camera: with introductory chapters on the outfit and methods of the bird photographer	Frank M. Chapman		ns
-30096	The Camera Fiend	E. W. Hornung		e
-12937	Out with Gun and Camera; or, The Boy Hunters in the Mountains	Edward Stratemeyer		+ac
-3131	How Spring Came in New England	Charles Dudley Warner		+u
-74651	Frank Hardy's choice, and what came of it	Charlotte Grace O'Brien		
-14606	And Thus He Came: A Christmas Fantasy	Cyrus Townsend Brady		+r
-71777	Of Yankee granite: An account of the building of the Bunker Hill Monument	Edward Herbert Cameron		!hj
-53449	How Rifleman Brown Came to Valhalla	Gilbert Frankau		hoz
-64054	Cameo Cutting	John B. Marsh		j
-36110	Odd Bits of Travel with Brush and Camera	Charles M. Taylor		jt
-64816	A Green Cloud Came	Robert A. W. Lowndes		+!x
-35709	Making Your Camera Pay	Frederick C. Davis		
-61603	Canoe and camera: a two hundred mile tour through the Maine forests	Thomas Sedgwick Steele		ant
-69954	The Cameron pride; or, purified by suffering: A novel	Mary Jane Holmes		
-60227	Three Sailor Boys; or, Adrift in the Pacific	Verney Lovett Cameron		+a
-64559	The Magic Cameo: A Love Story	Georgie Sheldon		l
-60379	The Camel and the Needle's Eye	Arthur Ponsonby Ponsonby		q
-6203	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Volume 2.	Gilbert Parker		+
-64988	The Youngest Camel	Kay Boyle		+!ac
-66873	The Cameronians: A Novel, Volume 1 (of 3)	James Grant		h
-30264	Liége on the line of march: an American girl's experiences when the Germans came through Belgium	Glenna Lindsley Bigelow		bhz
-30668	Daisy's Necklace, and What Came of It	Thomas Bailey Aldrich		+
-32991	How Shakspere Came to Write the Tempest	Rudyard Kipling		
-60209	The Bear Family at Home, and How the Circus Came to Visit Them	Curtis Dwight Wilbur		+ac
-74257	Kanamori's life-story: Told by himself; how the Higher Criticism wrecked a Japanese Christian—and how he came…	Paul M. Kanamori		bhr
-60406	The Seven Purposes: An Experience in Psychic Phenomena	Margaret Cameron		r
-35241	Notes on Philippine Birds Collected by Governor W. Cameron Forbes	Outram Bangs		ns
-73525	Then luck came in	Andrew A. Caffrey		+!a
-6204	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Volume 3.	Gilbert Parker		+h
-70197	Captain Kodak: A camera story (third edition)	Alexander Black		+a
-10267	The Outdoor Chums; Or, The First Tour of the Rod, Gun and Camera Club	Quincy Allen		+ac
-66874	The Cameronians: A Novel, Volume 2 (of 3)	James Grant		h
-52989	Peter Camenzind	Hermann Hesse	fi	!
-7356	The Boy Scout Camera Club; Or, the Confession of a Photograph	G. Harvey Ralphson		+ac
-64950	Ihmissyöjäin vankina: Seikkailuja Afrikan aarniometsissä	Verney Lovett Cameron	fi	a
-76619	Hetty's garden-party, and what came of it	Emma Leslie		c
-68874	El la "Camera obscura"	Hildebrand	eo	uy
-74927	Du Cameroun au Caire par le désert de Libye: chasses au Tchad	Bruneau de Laborie	fr	t
-32361	The Prophetic Camera	John McGreevey		!xy
-6202	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Volume 1.	Gilbert Parker		ahlx
-64667	When the Spoilers Came	Robert Moore Williams		+!x
-57825	Jimmy Drury: Candid Camera Detective	David O'Hara		+!ce
-66875	The Cameronians: A Novel, Volume 3 (of 3)	James Grant		h
-77982	The war trail of Big Bear: being the story of the connection of Big Bear and other Cree Indian chiefs and…	William Bleasdell Cameron		
-57529	Lexington and Concord: A Camera Impression	Samuel Chamberlain		!h
-78373	Photography at home: A handbook to the use of the camera in the home for pleasure and profit; with working…	John A. Tennant		!
-78364	The gold standard: How it came into the world and why it will stay. A historical sketch with some practical…	Horace White		
-78137	The warning clock: or, The voice of the new year	Mrs. Cameron		
-78317	The soil solution: The nutrient medium for plant growth	Frank K. Cameron		!
-22719	Old Fort Snelling, 1819-1858	Marcus Lee Hansen		hz
-26949	Vom Musikalisch-Schönen	Eduard Hanslick	de	jq
-44610	Kobolz: Grotesken	Hans Reimann	de	+!uy
-73885	The Cambridge natural history, Vol. 08 (of 10)	Hans Gadow		ns
-55171	Der abenteuerliche Simplicissimus	Hans Jakob Christoph von Grimmelshausen	de	!ah
-43289	Hänsel and Gretel: A Fairy Opera in Three Acts	Engelbert Humperdinck and Adelheid Wette		+dfv
-764	Hans Brinker; Or, The Silver Skates	Mary Mapes Dodge		+c
-4223	The Mystery of a Hansom Cab	Fergus Hume		e
-33858	The Adventurous Simplicissimus	Hans Jakob Christoph von Grimmelshausen		h
-26348	Lisbeth Longfrock	Hans Aanrud		c
-44426	Stories of the Days of King Arthur	Charles Henry Hanson		+acfv
-54466	Letters to Madame Hanska, born Countess Rzewuska, afterwards Madame Honoré de Balzac, 1833-1846	Honoré de Balzac		b
-27609	The Undersea Tube	L. Taylor Hansen		!ax
-23425	Die Kurtisane Jamaica	Hans Bethge	de	+l
-44388	The Science and Philosophy of the Organism	Hans Driesch		qs
-43135	The Riddle of the Purple Emperor	Mary E. Hanshew and Thomas W. Hanshew		+e
-44609	The Northfield Tragedy; or, the Robber's Raid	J. H. Hanson		ehz
-42802	The Riddle of the Mysterious Light	Mary E. Hanshew and Thomas W. Hanshew		+e
-39664	The Hansa Towns	Helen Zimmern		h
-57032	Deutsche Flagge, sei gegrüsst!	Hans Satow	de	h
-45240	Frontier Ballads	Joseph Mills Hanson		o
-42737	The Cape Peninsula: Pen and Colour Sketches	Réné Hansard		hjt
-42150	With Sully into the Sioux Land	Joseph Mills Hanson		ah
-23228	Arabische Nächte	Hans Bethge	de	+o
-72757	Loom and spindle: or life among the early mill girls with a sketch of "the Lowell offering" and some of its…	Harriet Jane Hanson Robinson		bh
-28264	Cleek, the Master Detective	Thomas W. Hanshew		e
-22046	Maxim Gorki	Hans Ostwald		b
-47659	Robert Blum: Ein Zeit- und Charakterbild für das deutsche Volk	Hans Blum	de	bh
-48902	Sidsel Langröckchen	Hans Aanrud	de	ac
-36227	Der Fremde: Ein Gleichniss	Hans von Kahlenberg	de	+!
-50456	Karte und Kroki	Hans Wolff	de	
-48425	Deutsche Humoristen, 3. Band (von 8)	Hans Hoffmann and others	de	+uy
-51517	Der letzte Hansbur: Ein Bauernroman aus der Lüneburger Heide	Hermann Löns	de	+
-17180	The Riddle of the Frozen Flame	Mary E. Hanshew and Thomas W. Hanshew		+e
-75541	Jungen: Vierzehn Geschichten von kleinen ganzen Kerlen	Hans Aanrud	de	+!cy
-32559	Adventures of Hans Sterk: The South African Hunter and Pioneer	Alfred W. Drayson		ah
-58308	A Description of Greenland	Hans Egede		hrt
-2322	Hans Huckebein	Wilhelm Busch	de	+ou
-32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bh
-60617	The Rise and Fall of Prohibition	Charles Hanson Towne		h
-65215	Hans of Iceland, Vol. 2 of 2; The Last Day of a Condemned	Victor Hugo		h
-61423	Cesare Lombroso, a modern man of science	Hans Kurella		bhp
-63460	Die seltsamen Geschichten des Doktor Ulebuhle	Bruno Hans Bürgel	de	cuxy
-56475	Sämmtliche Werke 8: Briefwechsel II, Hans Küchelgarten	Nikolai Vasilevich Gogol	de	!b
-32198	Cleek of Scotland Yard: Detective Stories	Thomas W. Hanshew		e
-75805	Raubwild und Dickhäuter in Deutsch-Ostafrika	Hans Besser	de	hn
-33271	The Riddle of the Night	Thomas W. Hanshew		e
-65214	Hans of Iceland, Vol. 1 of 2	Victor Hugo		l
-56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hj
-49720	Nils Tufvesson och hans moder: Bonderoman	Gustaf af Geijerstam	sv	+
-31866	Hansford: A Tale of Bacon's Rebellion	St. George Tucker		h
-49940	Der Satansgedanke	Rudolf Hans Bartsch	de	fv
-53054	Simplicianische Schriften, Erster Theil (von 2)	Hans Jakob Christoph von Grimmelshausen	de	h
-34178	Græsk Mythologi	Hans Holten-Bechtolsheim	da	fv
-41956	Hans Råskov	Knud Hjortø	da	
-58400	Hans Holbein	Arthur B. Chamberlain		bhj
-14332	Cleek: the Man of the Forty Faces	Thomas W. Hanshew		e
-40737	Die Reise zum Mars	Hans Dominik	de	x
-19971	Hansi	Ida Frohnmeyer	de	+!c
-33279	The Riddle of the Spinning Wheel	Mary E. Hanshew and Thomas W. Hanshew		+e
-51901	Novellen	Hans Arnold	de	y
-16968	The Bad Man: A Novel	Charles Hanson Towne and Porter Emerson Browne		+
-74963	Der Flieger	Rudolf Hans Bartsch	de	ahz
-50984	Die Macht der Drei: Ein Roman aus dem Jahre 1955	Hans Dominik	de	e
-35758	Nixchen. Ein Beitrag zur Psychologie der höheren Tochter	Hans von Kahlenberg	de	+!l
-63601	Im Morgenlicht. Kriegs-, Jagd- und Reise-Erlebnisse in Ostafrika	Hans Paasche	de	aht
-14144	Carl Wilhelm Scheele ett minnesblad på hundrade årsdagen af hans död	P. T. Cleve	sv	bhs
-70774	Hochtouren im tropischen Amerika	Hans Meyer	de	st
-48287	In der Mondnacht: Märchen	Hans Wachenhusen	de	fvy
-71312	Leprosy: in its clinical & pathological aspects	G. Armauer Hansen and Carl Looft		s
-22841	Mr. Joseph Hanson, The Haberdasher	Mary Russell Mitford		u
-52295	Auch ich, auch du: Aufzeichnungen eines Irren.	Hans Siemsen	de	+!
-42885	In het rijk van Siameezen en Maleiers	Hans Morgenthaler	nl	t
-57240	Relativitätstheorie und Erkenntnis Apriori	Hans Reichenbach	de	qs
-54081	Lifvet på Island under sagotiden	Hans Hildebrand	sv	h
-56258	Hans Nielsen Hauge	Jacob B. Bull	fi	bh
-9178	Japanischer Frühling: Nachdichtungen Japanischer Lyrik	Hans Bethge	de	o
-63924	Verrocchio	Hans Mackowsky	de	bhj
-16902	May Brooke	Anna Hanson Dorsey		
-67440	Was der schwarze Hans erlebte: Kindererzählung aus der Heimat	Theodor Zenner	de	+c
-63410	Rumänisches Tagebuch	Hans Carossa	de	bhz
-71458	Kiinan pyhä helmi: Erik Holmin, professori Almkvistin ja Wen Siang'in ihmeelliset seikkailut	Erik Hansen	fi	a
-46551	Das zerstörte Idyll: Novellen	Hans Flesch-Brunningen	de	+!y
-54443	Hans excellens av Madagaskar	Anders Eje	sv	
-66931	Uit de schooljaren van Hans Doncker	Fred. Berens	nl	c
-52327	Die Gnadenwahl: Erzählung	Hans Arthur Thies	de	+
-62016	Acts of 30° & 43° Geo. III. relating to a district in the Parish of Saint Luke, Chelsea, called Hans Town	Great Britain		h
-45330	Arvid Kurck och hans samtida	Volmar Lindman	sv	h
-64375	Liebermann	Hans Rosenhagen	de	bhj
-25999	Der Hansische Stahlhof in London	Reinhold Pauli	de	h
-30077	Die Hanse und England von Eduards III. bis auf Heinrichs VIII. Zeit	Friedrich Schulz	de	h
-57765	Vom sterbenden Rokoko	Rudolf Hans Bartsch	de	+h
-76240	Die Kauzburg: Roman aus dem Tagebuch eines Freundes	Hans Kaboth	de	+
-72038	Captain Mary Miller: A drama	Harriet Jane Hanson Robinson		+d
-76779	Malle Gevallen: Een kluchtig verhaal	Hans Martin	nl	!u
-71014	Alexis Kivi och hans roman "Seitsemän veljestä"	Arvid Mörne	sv	b
-62670	Landschaften	Hans Thoma	de	j
-62178	Fuxloh; oder, Die Taten und Anschläge des Kasper Dullhäubel: Ein Schelmenroman	Hans Watzlik	de	+fuv
-62044	Billy and Hans, My Squirrel Friends: A True History	William James Stillman		bn
-59989	Hans Lange: Näytelmä viidessä näytöksessä	Paul Heyse	fi	dh
-60878	Hans und Suse in der Stadt	Trude Bruns	de	+c
-63110	Hans Thoma und seine Weggenossen: Eine Kunstgabe	Hans Thoma	de	j
-76406	Tenhotar	Hans von Kahlenberg	fi	!
-57293	Ein livländisch Herz: Katharina I. von Russland; geschichtlicher Roman	Hans Freimark	de	+h
-77942	Hans de Klokkeluider: of de Duivel in den toren	Johan Fabricius	nl	!
-41047	International Law. A Treatise. Volume 2 (of 2)	L. Oppenheim		hz
-27998	The New Tenant	E. Phillips Oppenheim		+e
-26023	The League of Nations and Its Problems: Three Lectures	L. Oppenheim		h
-28091	The Double Four	E. Phillips Oppenheim		+e
-5815	The Great Impersonation	E. Phillips Oppenheim		+e
-51544	The State: Its History and Development Viewed Sociologically	Franz Oppenheimer		h
-26596	Anna the Adventuress	E. Phillips Oppenheim		+
-1699	The Vanished Messenger	E. Phillips Oppenheim		+e
-20611	Mr. Grex of Monte Carlo	E. Phillips Oppenheim		+e
-32732	Jacob's Ladder	E. Phillips Oppenheim		
-41402	The Yellow House; Master of Men	E. Phillips Oppenheim		+e
-2287	Havoc	E. Phillips Oppenheim		+e
-77864	The psychology of Jung	James Oppenheim		
-1976	Peter Ruff and the Double Four	E. Phillips Oppenheim		+e
-1442	The Kingdom of the Blind	E. Phillips Oppenheim		+eh
-1314	The Malefactor	E. Phillips Oppenheim		+e
-1447	The Illustrious Prince	E. Phillips Oppenheim		+e
-17197	The Black Box	E. Phillips Oppenheim		+e
-4233	Jeanne of the Marshes	E. Phillips Oppenheim		+l
-22143	The Panama Canal Conflict between Great Britain and the United States of America	L. Oppenheim		h
-2767	The Devil's Paw	E. Phillips Oppenheim		e
-19341	A Maker of History	E. Phillips Oppenheim		+ae
-5091	The Tempting of Tavernake	E. Phillips Oppenheim		+
-13123	The Great Prince Shan	E. Phillips Oppenheim		+e
-29162	The Traitors	E. Phillips Oppenheim		+a
-51076	Aaron Rodd, Diviner	E. Phillips Oppenheim		+ae
-55798	False Evidence	E. Phillips Oppenheim		e
-13369	The Lost Ambassador; Or, The Search For The Missing Delora	E. Phillips Oppenheim		+e
-5743	The Evil Shepherd	E. Phillips Oppenheim		e
-15893	The Lighted Way	E. Phillips Oppenheim		+
-1878	A Millionaire of Yesterday	E. Phillips Oppenheim		+a
-39018	Mr. Marx's Secret	E. Phillips Oppenheim		+e
-45636	Stolen Idols	E. Phillips Oppenheim		a
-17063	A Lost Leader	E. Phillips Oppenheim		+
-40455	Master of Men	E. Phillips Oppenheim		+
-30542	Berenice	E. Phillips Oppenheim		+
-9923	The Box with Broken Seals	E. Phillips Oppenheim		+e
-31535	A Monk of Cruta	E. Phillips Oppenheim		+
-55760	Ambrose Lavendale, Diplomat	E. Phillips Oppenheim		+aeh
-9871	The Avenger	E. Phillips Oppenheim		+e
-9872	The Great Secret	E. Phillips Oppenheim		+e
-30811	The Moving Finger	E. Phillips Oppenheim		+
-10534	The Double Traitor	E. Phillips Oppenheim		+e
-33546	The Missioner	E. Phillips Oppenheim		+r
-34945	The Golden Web	E. Phillips Oppenheim		+e
-8878	The Mischief-Maker	E. Phillips Oppenheim		+
-10371	The Cinema Murder	E. Phillips Oppenheim		+e
-16998	The Betrayal	E. Phillips Oppenheim		+e
-11372	The Nine-Tenths	James Oppenheim		+
-32148	International Incidents for Discussion in Conversation Classes	L. Oppenheim		
-9664	An Amiable Charlatan	E. Phillips Oppenheim		+e
-35361	The Wicked Marquis	E. Phillips Oppenheim		+
-75552	Wild oats	James Oppenheim		+
-35661	Mysterious Mr. Sabin	E. Phillips Oppenheim		+e
-9836	The Pawns Count	E. Phillips Oppenheim		+e
-17356	Nobody's Man	E. Phillips Oppenheim		+
-34035	The Hillman	E. Phillips Oppenheim		+
-17103	The Double Life Of Mr. Alfred Burton	E. Phillips Oppenheim		+
-76735	Winnetou: Het opperhoofd der Apachen	Karl May	nl	a
-17040	The Survivor	E. Phillips Oppenheim		+
-28161	The Master Mummer	E. Phillips Oppenheim		+
-10537	The Governors	E. Phillips Oppenheim		+
-16971	A Prince of Sinners	E. Phillips Oppenheim		+
-59198	The Seven Conundrums	E. Phillips Oppenheim		+e
-61299	Rabeh und das Tschadseegebiet	Max Oppenheim	de	h
-19327	Reize in Taka (Opper-Nubië)	Guillaume Lejean	nl	ht
-10575	The Profiteers	E. Phillips Oppenheim		+
-33988	To Win the Love He Sought	E. Phillips Oppenheim		+l
-33302	The Future of International Law	L. Oppenheim		h
-17272	A People's Man	E. Phillips Oppenheim		+
-77836	The mystery road	E. Phillips Oppenheim		
-57003	The Intimate Letters of Hester Piozzi and Penelope Pennington, 1788-1821	Hester Lynch Piozzi and Penelope Pennington		bh
-51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh
-55434	Early Man in the New World	Kenneth Macgowan and Joseph A. Hester		!h
-48199	Hester: A Story of Contemporary Life, Volume 3 (of 3)	Mrs. Oliphant		l
-40390	Cathedral Cities of France	Herbert Marshall and Hester Marshall		hjt
-16445	Observations and Reflections Made in the Course of a Journey through France, Italy, and Germany, Vol. 1 (of 2)	Hester Lynch Piozzi		t
-48197	Hester: A Story of Contemporary Life, Volume 1 (of 3)	Mrs. Oliphant		l
-2423	Anecdotes of the late Samuel Johnson, LL.D.	Hester Lynch Piozzi		b
-54519	Observations and Reflections Made in the Course of a Journey through France, Italy, and Germany, Vol. 2 (of 2)	Hester Lynch Piozzi		t
-48198	Hester: A Story of Contemporary Life, Volume 2 (of 3)	Mrs. Oliphant		l
-15045	Autobiography, Letters and Literary Remains of Mrs. Piozzi (Thrale) (2nd ed.) (2 vols.)	Hester Lynch Piozzi		b
-51017	Anecdotes of the Learned Pig	James Boswell and Hester Lynch Piozzi		u
-72329	Travels of Lady Hester Stanhope, Volume 3 (of 3)	Hester Stanhope		abht
-72166	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 2 (of 3)	Hester Stanhope		bh
-72270	Travels of Lady Hester Stanhope, Volume 1 (of 3)	Hester Stanhope		abht
-4659	Lady Hester; Or, Ursula's Narrative	Charlotte M. Yonge		
-72165	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 1 (of 3)	Hester Stanhope		bht
-72315	Travels of Lady Hester Stanhope, Volume 2 (of 3)	Hester Stanhope		bht
-72167	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 3 (of 3)	Hester Stanhope		bht
-78779	Dark Hester	Anne Douglas Sedgwick		
-11238	The Fight for Conservation	Gifford Pinchot		h
-38732	The Old Testament in the Light of the Historical Records and Legends of Assyria and Babylonia	Theophilus G. Pinches		fhrv
-2069	The Religion of Babylonia and Assyria	Theophilus G. Pinches		hr
-33291	Pitching in a Pinch; or, Baseball from the Inside	Christy Mathewson		b
-39833	The Old Pincushion; or, Aunt Clotilda's Guests	Mrs. Molesworth		+c
-31367	The Training of a Forester	Gifford Pinchot		n
-40904	The Mystery of the Pinckney Draught	Charles C. Nott		h
-33587	Six Thousand Country Churches	Charles Otis Gill and Gifford Pinchot		r
-33114	The Iron Pincers; or, Mylio and Karvel: A Tale of the Albigensian Crusades	Eugène Sue		h
-63541	The Adventures of a Pincushion, Designed Chiefly for the Use of Young Ladies	Mary Ann Kilner		c
-60792	Adam & Eve & Pinch Me	A. E. Coppard		!y
-34932	Mystery and Confidence: A Tale. Vol. 1	Elizabeth Sibthorpe Pinchard		l
-34933	Mystery and Confidence: A Tale. Vol. 3	Elizabeth Sibthorpe Pinchard		
-77323	Notes on the West Indies, vol. 2 of 2: including observations relative to the Creoles and slaves of the…	George Pinckard		
-34968	Mystery and Confidence: A Tale. Vol. 2	Elizabeth Sibthorpe Pinchard		
-77322	Notes on the West Indies, vol. 1 of 2: including observations relative to the Creoles and slaves of the…	George Pinckard		
-17635	Repertory of The Comedie Humaine, Complete, A — Z	Anatole Cerfberr and Jules François Christophe		!
-2468	Repertory of The Comedie Humaine, Part 1	Anatole Cerfberr and Jules François Christophe		!
-2469	Repertory of The Comedie Humaine, Part 2	Anatole Cerfberr and Jules François Christophe		!
-9840	Vivian Grey	Benjamin Disraeli		
-874	A History of Aeronautics	Evelyn Charles Vivian and W. Lockwood Marsh		!h
-27155	Infelizes: Historias Vividas	Ana de Castro Osório	pt	y
-45053	The Churches and Modern Thought	Vivian Phelips		qr
-54233	The Vivisectors' Directory			s
-46067	How To Ski and How Not To	Vivian Caulfeild		!
-25510	Betty Vivian: A Story of Haddo Court School	L. T. Meade		+c
-50659	Vivian's Lesson	Elizabeth W. Grierson		+c
-47970	The Dwelling House	George Vivian Poore		js
-69184	Travels in Western Australia	May Vivienne		t
-51523	With the Scottish Regiments at the Front	Evelyn Charles Vivian		hz
-32033	Vivisection	Albert Leffingwell		qs
-3315	Down the Mother Lode	Vivia Hemphill		+h
-53722	Viviane	Alfred Tennyson Tennyson	fr	fov
-52974	The British Army from Within	Evelyn Charles Vivian		hz
-37158	The pros and cons of vivisection	Charles Richet		qs
-54904	London (Ancient and Modern) from the Sanitary and Medical Point of View	George Vivian Poore		h
-52491	The Theatrical Primer	Harold Acton Vivian		+cdu
-9924	Viviette	William John Locke		+l
-44488	Études sur l'Islam et les tribus Maures: Les Brakna	Paul Marty	fr	h
-26681	L'Ève future	Auguste Villiers de L'Isle-Adam	fr	x
-32145	The Poetical Works of William Lisle Bowles, Vol. 2	William Lisle Bowles		o
-18915	The Poetical Works of William Lisle Bowles, Vol. 1	William Lisle Bowles		o
-54387	Histoires souveraines	Auguste Villiers de L'Isle-Adam	fr	y
-38380	The Two Tests: The Supernatural Claims of Christianity Tried by Two of Its Own Rules	Lionel Lisle		hqr
-48518	Chez les passants: fantaisies, pamphlets et souvenirs. Suivi de pages inédites	Auguste Villiers de L'Isle-Adam	fr	u
-47963	La doctrine de l'Islam	Bernard Carra de Vaux	fr	r
-62874	Contes cruels	Auguste Villiers de L'Isle-Adam	fr	y
-37138	Isis: Roman	Auguste Villiers de L'Isle-Adam	fr	q
-17623	Le secret de l'échafaud	Auguste Villiers de L'Isle-Adam	fr	
-20024	Crankisms	Lisle de Vaux Matthewman		u
-48781	Histoires insolites	Auguste Villiers de L'Isle-Adam	fr	xy
-61208	Sydney Lisle, the Heiress of St. Quentin	Dorothea Moore		+cl
-22011	Relation de l'Islande	Isaac de La Peyrère	fr	ht
-17399	Tribulat Bonhomet	Auguste Villiers de L'Isle-Adam	fr	qu
-70186	Dans l'ombre chaude de l'Islam	Isabelle Eberhardt and Victor Barrucand	fr	rt
-63285	Nouveaux contes cruels et propos d'au delà	Auguste Villiers de L'Isle-Adam	fr	y
-60604	Under Honour's Flag	Eric Lisle		+ace
-28029	Het Nieuwe Leven (La Vita Nuova)	Dante Alighieri	nl	o
-48490	Pasquale Paoli; ossia, la rotta di Ponte Nuovo	Francesco Domenico Guerrazzi	it	h
-39248	Nuova; or, The New Bee	Vernon L. Kellogg		+!cfx
-54178	La vita operosa: Nuovi racconti d'avventure	Massimo Bontempelli	it	!y
-42608	Nuove "Paesane"	Luigi Capuana	it	y
-71218	La vita nuova	Dante Alighieri	it	fov
-54070	Il nuovo lume delle gioie	Pietro Caliari	it	
-46875	Nuovi racconti	Enrico Castelnuovo	it	y
-27791	I nuovi tartufi	Francesco Domenico Guerrazzi	it	
-52028	Vita nuova (Uusi elämä)	Dante Alighieri	fi	!o
-17736	La Vita Nuova (La Vie Nouvelle)	Dante Alighieri	fr	loq
-59416	Nuovi studii sul genio vol. I (da Colombo a Manzoni)	Cesare Lombroso	it	bp
-72470	Racconti storici - Nuovo volume	Giambattista Bazzoni	it	hy
-71678	Prima di partire: nuovi racconti	Enrico Castelnuovo	it	y
-19888	Nuove storie d'ogni colore	Emilio De Marchi	it	y
-59417	Nuovi studii sul genio vol. II (Origine e natura dei genii)	Cesare Lombroso	it	p
-17905	Vecchie cadenze e nuove	Emilio De Marchi	it	o
-59903	Nuovi versi	Vittorio Betteloni	it	o
-38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov
-4736	Hadda Pada	Guðmundur Kamban		+d
-77194	Grundzüge der Geschichte der Pädagogik	C. A. Funke	de	
-71924	The secrets of black arts!: A key note to witchcraft, devination [sic], omens, forwarnings, apparitions…			fhv
-45157	Reminiscences of a Liverpool Shipowner, 1850-1920	William Bower Forwood		hz
-47788	Motor Matt's Triumph; or, Three Speeds Forward	Stanley R. Matthews		+a
-56178	Forward from Babylon	Louis Golding		+!
-43701	Recollections of a Busy Life: Being the Reminiscences of a Liverpool Merchant 1840-1910	William Bower Forwood		bh
-33120	The forward pass in football	Elmer Berry		
-55982	Forward Pass: A Story of the "New Football"	Ralph Henry Barbour		+c
-12071	The torch bearer: a look forward and back at the Woman's journal, the organ of the woman's movement	Agnes E. Ryan		h
-47930	Brought Forward	R. B. Cunninghame Graham		hz
-74428	Straight forward; or, walking in the light: a story for school girls of all ages	Lucy Ellen Guernsey		c
-50148	Looking forward: a dream of the United States of the Americas in 1999	Arthur Bird		x
-16231	"Forward, March": A Tale of the Spanish-American War	Kirk Munroe		ah
-59330	Looking Further Forward	Richard Michaelis		x
-6656	The Kiltartan Poetry Book; prose translations from the Irish	Gregory		fov
-11260	The Kiltartan History Book	Gregory		+fhv
-76322	The Kiltartan wonder book	Gregory		+cfv
-58799	History of the Australian Bushrangers	George Boxall		h
-73323	Soissons before and during the war			ht
-55791	Grundzüge der Perspektive nebst Anwendungen	Karl Doehlemann	de	jm
-76070	English fragments from Latin medieval service-books: with two coloured facsimiles from medieval prymers			+hr
-36839	Beknopte Geschiedenis van Friesland in Hoofdtrekken	W. Eekhoff	nl	h
-32218	Beknopte handleiding voor eigenaars van kleine tuinen	Henrick Witte	nl	n
-37297	Beknopte geschiedenis van het vaderland	J. A. Wijnne	nl	h
-43788	Vrakets hemmelighet	Robert Louis Stevenson and Lloyd Osbourne	no	+!a
-35287	Awd Isaac, The Steeple Chase, and Other Poems	John Castillo		+or
-56065	Der Luftpirat und sein lenkbares Luftschiff 40: Die Empörung im Weltenfahrzeug		de	ax
-56066	Der Luftpirat und sein lenkbares Luftschiff 42: Im Todeskrater des neuen Planeten		de	ax
-56064	Der Luftpirat und sein lenkbares Luftschiff 1: Der Beherrscher der Lüfte		de	ax
-67210	Des Waldbauern Friedel	Margarete Lenk	de	+h
-56069	Der Luftpirat und sein lenkbares Luftschiff 66: Das Weltenfahrzeug zwischen den Riesen-Kometen		de	x
-56067	Der Luftpirat und sein lenkbares Luftschiff 56: Die Weltenfahrer auf dem Riesen-Planeten		de	ax
-56068	Der Luftpirat und sein lenkbares Luftschiff 63: Die Schreckensreise des Weltenfahrzeuges		de	ax
-71619	Thomas, der Leutpriester: Erzählung aus der Reformationszeit	Margarete Lenk	de	+h
-33026	Végzetes tévedés: Regény	Lenke Beniczkyné Bajza	hu	
-15361	Félix Poutré: Drame historique en quatre actes	Louis Honoré Fréchette	fr	+dh
-50694	Poutaa odottaessa: Ilveily 2:ssa näytöksessä	Väinö Kataja	fi	du
-29182	Lähetyssaarnaajan tytär: Kertomus Tsulujen maasta ja Cetewayo'sta	Charles H. Eden	fi	ah
+5891	Travels in West Africa: Congo Français, Corisco and Cameroons	Mary Henrietta Kingsley		t	
+25520	The Stock-Feeder's Manual	Charles Alexander Cameron		s	
+23653	How It All Came Round	L. T. Meade		+	
+11696	The Food of the Gods and How It Came to Earth	H. G. Wells		+x	
+6949	Fiat Money Inflation in France: How it Came, What it Brought, and How it Ended	Andrew Dickson White		hi	
+23496	How Britannia Came to Rule the Waves	William Henry Giles Kingston		hz	
+42655	The Civil War Through the Camera	Henry W. Elson		hz	26
+74029	La dama de las camelias; Una familia corsa	Alexandre Dumas and Alexandre Dumas	es	l	
+51912	The Boss, and How He Came to Rule New York	Alfred Henry Lewis		h	
+8821	To The Gold Coast for Gold: A Personal Narrative. Vol. I	Richard Francis Burton and Verney Lovett Cameron		ht	
+9474	Cameos from English History, from Rollo to Edward II	Charlotte M. Yonge		ch	
+29521	Enamels and Cameos and other Poems	Théophile Gautier		o	
+41051	Peter Camenzind	Hermann Hesse	de	!	
+22050	Life and Conduct	J. Cameron Lees		qr	
+45442	A Camera Actress in the Wilds of Togoland	Meg Gehrts		!bt	2
+13978	The horse shoe: the true legend of St. Dunstan and the devil, showing how the horse-shoe came to be a charm…	Edward G. Flight		fouv	
+12874	The New North	Agnes Deans Cameron		t	3
+15975	Camera Obscura	Hildebrand	nl		2
+18506	To The Gold Coast for Gold: A Personal Narrative. Vol. II	Richard Francis Burton and Verney Lovett Cameron		ht	
+68454	Whale hunting with gun and camera	Roy Chapman Andrews		!anst	20
+56314	Zigzag Journeys in the Camel Country: Arabia in Picture and Story	Samuel Marinus Zwemer and Amy E. Zwemer		ht	
+1283	Tom Swift and His Wizard Camera; Or, Thrilling Adventures While Taking Moving Pictures	Victor Appleton		+ac	
+50301	The History of the 7th Battalion Queen's Own Cameron Highlanders	James Walter Sandilands and Norman MacLeod		!hz	
+37733	Émaux et Camées	Théophile Gautier	fr	o	5
+45583	Scapa and a Camera	C. W. Burrows		hz	5
+56598	Harry Coverdale's Courtship, and All That Came of It	Frank E. Smedley		lu	
+1297	The Iron Puddler: My Life in the Rolling Mills and What Came of It	James J. Davis		+bh	
+35683	Association Football, and How To Play It	John Cameron			
+50542	The Women Who Came in the Mayflower	Annie Russell Marble		h	
+18385	Vera Nevill: or, Poor wisdom's chance	H. Lovett Cameron			
+65234	1851; Or, The adventures of Mr. and Mrs. Sandboys and family, who came up to London to enjoy themselves, and…	Henry Mayhew		u	4
+54634	With a camera in Majorca	Margaret D'Este		t	6
+14540	When William Came	Saki			
+76612	Jewish influences in American life: volume III of the International Jew, the world's foremost problem : being…	William John Cameron and Henry Ford		hr	
+39185	Across the Cameroons: A Story of War and Adventure	Charles Gilson		+ah	
+14515	The Nervous Child	Hector Charles Cameron		!p	
+41917	The Confounding of Camelia	Anne Douglas Sedgwick			
+3241	Corporal Cameron of the North West Mounted Police: A Tale of the Macleod Trail	Ralph Connor		+a	
+30479	The Camerons of Highboro	Beth Bradford Gilchrist		+!	
+57624	In savage Africa: or, The adventures of Frank Baldwin from the Gold Coast to Zanzibar.	Verney Lovett Cameron		ah	8
+6205	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Complete	Gilbert Parker		+hx	
+38071	The Guards Came Through, and Other Poems	Arthur Conan Doyle		+hoz	
+55694	Flash Evans, Camera News Hawk	Frank Bell		+!ae	
+3834	Hassan : the story of Hassan of Bagdad, and how he came to make the golden journey to Samarkand : a play in…	James Elroy Flecker		+d	
+53684	In the Desert of Waiting: The Legend of Camel-back Mountain	Annie F. Johnston		fv	
+30188	The Fifth Queen: And How She Came to Court	Ford Madox Ford		+h	
+54033	When she came home from college	Marian Hurd McNeely and Jean Bingham Wilson		+	
+33034	Premo Cameras, 1914	Canadian Kodak Company			3
+35960	The Lure of the Camera	Charles S. Olcott		jt	4
+29280	How the Piano Came to Be	Ellye Howell Glover		hj	
+76770	Aspects of Jewish power in the United States: : volume IV of the International Jew, the world's foremost…	William John Cameron and Henry Ford			
+68869	Miss America; pen and camera sketches of the American girl	Alexander Black			6
+4400	Hira Singh : when India came to fight in Flanders	Talbot Mundy		ah	
+52656	Ten months in a German raider: a prisoner of war aboard the Wolf	John Stanley Cameron		bhz	
+13317	Door Holland met pen en camera	Lud. Georges Hamön	nl	t	
+51006	Obil, Keeper of Camels: being the parable of the man whom the disciples saw casting out devils	Lucia Chase Bell		+r	
+62138	Cannibal-land: Adventures with a camera in the New Hebrides	Martin Johnson		at	3
+64553	The Cameroons	Albert Frederick Calvert		h	35
+14574	Gunsight Pass: How Oil Came to the Cattle Country and Brought a New West	William MacLeod Raine		+h	
+75287	Bird studies with a camera: with introductory chapters on the outfit and methods of the bird photographer	Frank M. Chapman		ns	19
+30096	The Camera Fiend	E. W. Hornung		e	
+12937	Out with Gun and Camera; or, The Boy Hunters in the Mountains	Edward Stratemeyer		+ac	
+3131	How Spring Came in New England	Charles Dudley Warner		+u	
+74651	Frank Hardy's choice, and what came of it	Charlotte Grace O'Brien			
+14606	And Thus He Came: A Christmas Fantasy	Cyrus Townsend Brady		+r	
+71777	Of Yankee granite: An account of the building of the Bunker Hill Monument	Edward Herbert Cameron		!hj	3
+53449	How Rifleman Brown Came to Valhalla	Gilbert Frankau		hoz	
+64054	Cameo Cutting	John B. Marsh		j	3
+36110	Odd Bits of Travel with Brush and Camera	Charles M. Taylor		jt	4
+64816	A Green Cloud Came	Robert A. W. Lowndes		+!x	
+35709	Making Your Camera Pay	Frederick C. Davis			
+61603	Canoe and camera: a two hundred mile tour through the Maine forests	Thomas Sedgwick Steele		ant	4
+69954	The Cameron pride; or, purified by suffering: A novel	Mary Jane Holmes			
+60227	Three Sailor Boys; or, Adrift in the Pacific	Verney Lovett Cameron		+a	
+64559	The Magic Cameo: A Love Story	Georgie Sheldon		l	
+60379	The Camel and the Needle's Eye	Arthur Ponsonby Ponsonby		q	
+6203	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Volume 2.	Gilbert Parker		+	
+64988	The Youngest Camel	Kay Boyle		+!ac	
+66873	The Cameronians: A Novel, Volume 1 (of 3)	James Grant		h	
+30264	Liége on the line of march: an American girl's experiences when the Germans came through Belgium	Glenna Lindsley Bigelow		bhz	
+30668	Daisy's Necklace, and What Came of It	Thomas Bailey Aldrich		+	
+32991	How Shakspere Came to Write the Tempest	Rudyard Kipling			
+60209	The Bear Family at Home, and How the Circus Came to Visit Them	Curtis Dwight Wilbur		+ac	
+74257	Kanamori's life-story: Told by himself; how the Higher Criticism wrecked a Japanese Christian—and how he came…	Paul M. Kanamori		bhr	
+60406	The Seven Purposes: An Experience in Psychic Phenomena	Margaret Cameron		r	
+35241	Notes on Philippine Birds Collected by Governor W. Cameron Forbes	Outram Bangs		ns	
+73525	Then luck came in	Andrew A. Caffrey		+!a	
+6204	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Volume 3.	Gilbert Parker		+h	
+70197	Captain Kodak: A camera story (third edition)	Alexander Black		+a	22
+10267	The Outdoor Chums; Or, The First Tour of the Rod, Gun and Camera Club	Quincy Allen		+ac	
+66874	The Cameronians: A Novel, Volume 2 (of 3)	James Grant		h	
+52989	Peter Camenzind	Hermann Hesse	fi	!	
+7356	The Boy Scout Camera Club; Or, the Confession of a Photograph	G. Harvey Ralphson		+ac	
+64950	Ihmissyöjäin vankina: Seikkailuja Afrikan aarniometsissä	Verney Lovett Cameron	fi	a	
+76619	Hetty's garden-party, and what came of it	Emma Leslie		c	
+68874	El la "Camera obscura"	Hildebrand	eo	uy	
+74927	Du Cameroun au Caire par le désert de Libye: chasses au Tchad	Bruneau de Laborie	fr	t	5
+32361	The Prophetic Camera	John McGreevey		!xy	
+6202	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Volume 1.	Gilbert Parker		ahlx	
+64667	When the Spoilers Came	Robert Moore Williams		+!x	
+57825	Jimmy Drury: Candid Camera Detective	David O'Hara		+!ce	
+66875	The Cameronians: A Novel, Volume 3 (of 3)	James Grant		h	
+77982	The war trail of Big Bear: being the story of the connection of Big Bear and other Cree Indian chiefs and…	William Bleasdell Cameron			2
+57529	Lexington and Concord: A Camera Impression	Samuel Chamberlain		!h	10
+78373	Photography at home: A handbook to the use of the camera in the home for pleasure and profit; with working…	John A. Tennant		!	
+78364	The gold standard: How it came into the world and why it will stay. A historical sketch with some practical…	Horace White			
+78137	The warning clock: or, The voice of the new year	Mrs. Cameron			
+78317	The soil solution: The nutrient medium for plant growth	Frank K. Cameron		!	
+22719	Old Fort Snelling, 1819-1858	Marcus Lee Hansen		hz	
+26949	Vom Musikalisch-Schönen	Eduard Hanslick	de	jq	
+44610	Kobolz: Grotesken	Hans Reimann	de	+!uy	
+73885	The Cambridge natural history, Vol. 08 (of 10)	Hans Gadow		ns	39
+55171	Der abenteuerliche Simplicissimus	Hans Jakob Christoph von Grimmelshausen	de	!ah	
+43289	Hänsel and Gretel: A Fairy Opera in Three Acts	Engelbert Humperdinck and Adelheid Wette		+dfv	
+764	Hans Brinker; Or, The Silver Skates	Mary Mapes Dodge		+c	
+4223	The Mystery of a Hansom Cab	Fergus Hume		e	
+33858	The Adventurous Simplicissimus	Hans Jakob Christoph von Grimmelshausen		h	
+26348	Lisbeth Longfrock	Hans Aanrud		c	
+44426	Stories of the Days of King Arthur	Charles Henry Hanson		+acfv	12
+54466	Letters to Madame Hanska, born Countess Rzewuska, afterwards Madame Honoré de Balzac, 1833-1846	Honoré de Balzac		b	
+27609	The Undersea Tube	L. Taylor Hansen		!ax	
+23425	Die Kurtisane Jamaica	Hans Bethge	de	+l	
+44388	The Science and Philosophy of the Organism	Hans Driesch		qs	
+43135	The Riddle of the Purple Emperor	Mary E. Hanshew and Thomas W. Hanshew		+e	
+44609	The Northfield Tragedy; or, the Robber's Raid	J. H. Hanson		ehz	
+42802	The Riddle of the Mysterious Light	Mary E. Hanshew and Thomas W. Hanshew		+e	
+39664	The Hansa Towns	Helen Zimmern		h	6
+57032	Deutsche Flagge, sei gegrüsst!	Hans Satow	de	h	12
+45240	Frontier Ballads	Joseph Mills Hanson		o	9
+42737	The Cape Peninsula: Pen and Colour Sketches	Réné Hansard		hjt	
+42150	With Sully into the Sioux Land	Joseph Mills Hanson		ah	
+23228	Arabische Nächte	Hans Bethge	de	+o	
+72757	Loom and spindle: or life among the early mill girls with a sketch of "the Lowell offering" and some of its…	Harriet Jane Hanson Robinson		bh	
+28264	Cleek, the Master Detective	Thomas W. Hanshew		e	
+22046	Maxim Gorki	Hans Ostwald		b	
+47659	Robert Blum: Ein Zeit- und Charakterbild für das deutsche Volk	Hans Blum	de	bh	
+48902	Sidsel Langröckchen	Hans Aanrud	de	ac	
+36227	Der Fremde: Ein Gleichniss	Hans von Kahlenberg	de	+!	
+50456	Karte und Kroki	Hans Wolff	de		
+48425	Deutsche Humoristen, 3. Band (von 8)	Hans Hoffmann and others	de	+uy	
+51517	Der letzte Hansbur: Ein Bauernroman aus der Lüneburger Heide	Hermann Löns	de	+	
+17180	The Riddle of the Frozen Flame	Mary E. Hanshew and Thomas W. Hanshew		+e	
+75541	Jungen: Vierzehn Geschichten von kleinen ganzen Kerlen	Hans Aanrud	de	+!cy	
+32559	Adventures of Hans Sterk: The South African Hunter and Pioneer	Alfred W. Drayson		ah	
+58308	A Description of Greenland	Hans Egede		hrt	3
+2322	Hans Huckebein	Wilhelm Busch	de	+ou	
+32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bh	5
+60617	The Rise and Fall of Prohibition	Charles Hanson Towne		h	
+65215	Hans of Iceland, Vol. 2 of 2; The Last Day of a Condemned	Victor Hugo		h	2
+61423	Cesare Lombroso, a modern man of science	Hans Kurella		bhp	
+63460	Die seltsamen Geschichten des Doktor Ulebuhle	Bruno Hans Bürgel	de	cuxy	3
+56475	Sämmtliche Werke 8: Briefwechsel II, Hans Küchelgarten	Nikolai Vasilevich Gogol	de	!b	
+32198	Cleek of Scotland Yard: Detective Stories	Thomas W. Hanshew		e	
+75805	Raubwild und Dickhäuter in Deutsch-Ostafrika	Hans Besser	de	hn	5
+33271	The Riddle of the Night	Thomas W. Hanshew		e	
+65214	Hans of Iceland, Vol. 1 of 2	Victor Hugo		l	2
+56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hj	3
+49720	Nils Tufvesson och hans moder: Bonderoman	Gustaf af Geijerstam	sv	+	
+31866	Hansford: A Tale of Bacon's Rebellion	St. George Tucker		h	
+49940	Der Satansgedanke	Rudolf Hans Bartsch	de	fv	
+53054	Simplicianische Schriften, Erster Theil (von 2)	Hans Jakob Christoph von Grimmelshausen	de	h	
+34178	Græsk Mythologi	Hans Holten-Bechtolsheim	da	fv	
+41956	Hans Råskov	Knud Hjortø	da		
+58400	Hans Holbein	Arthur B. Chamberlain		bhj	
+14332	Cleek: the Man of the Forty Faces	Thomas W. Hanshew		e	
+40737	Die Reise zum Mars	Hans Dominik	de	x	
+19971	Hansi	Ida Frohnmeyer	de	+!c	
+33279	The Riddle of the Spinning Wheel	Mary E. Hanshew and Thomas W. Hanshew		+e	
+51901	Novellen	Hans Arnold	de	y	
+16968	The Bad Man: A Novel	Charles Hanson Towne and Porter Emerson Browne		+	
+74963	Der Flieger	Rudolf Hans Bartsch	de	ahz	
+50984	Die Macht der Drei: Ein Roman aus dem Jahre 1955	Hans Dominik	de	e	
+35758	Nixchen. Ein Beitrag zur Psychologie der höheren Tochter	Hans von Kahlenberg	de	+!l	
+63601	Im Morgenlicht. Kriegs-, Jagd- und Reise-Erlebnisse in Ostafrika	Hans Paasche	de	aht	23
+14144	Carl Wilhelm Scheele ett minnesblad på hundrade årsdagen af hans död	P. T. Cleve	sv	bhs	
+70774	Hochtouren im tropischen Amerika	Hans Meyer	de	st	9
+48287	In der Mondnacht: Märchen	Hans Wachenhusen	de	fvy	
+71312	Leprosy: in its clinical & pathological aspects	G. Armauer Hansen and Carl Looft		s	
+22841	Mr. Joseph Hanson, The Haberdasher	Mary Russell Mitford		u	
+52295	Auch ich, auch du: Aufzeichnungen eines Irren.	Hans Siemsen	de	+!	
+42885	In het rijk van Siameezen en Maleiers	Hans Morgenthaler	nl	t	
+57240	Relativitätstheorie und Erkenntnis Apriori	Hans Reichenbach	de	qs	
+54081	Lifvet på Island under sagotiden	Hans Hildebrand	sv	h	
+56258	Hans Nielsen Hauge	Jacob B. Bull	fi	bh	
+9178	Japanischer Frühling: Nachdichtungen Japanischer Lyrik	Hans Bethge	de	o	
+63924	Verrocchio	Hans Mackowsky	de	bhj	20
+16902	May Brooke	Anna Hanson Dorsey			
+67440	Was der schwarze Hans erlebte: Kindererzählung aus der Heimat	Theodor Zenner	de	+c	
+63410	Rumänisches Tagebuch	Hans Carossa	de	bhz	
+71458	Kiinan pyhä helmi: Erik Holmin, professori Almkvistin ja Wen Siang'in ihmeelliset seikkailut	Erik Hansen	fi	a	
+46551	Das zerstörte Idyll: Novellen	Hans Flesch-Brunningen	de	+!y	
+54443	Hans excellens av Madagaskar	Anders Eje	sv		
+66931	Uit de schooljaren van Hans Doncker	Fred. Berens	nl	c	2
+52327	Die Gnadenwahl: Erzählung	Hans Arthur Thies	de	+	
+62016	Acts of 30° & 43° Geo. III. relating to a district in the Parish of Saint Luke, Chelsea, called Hans Town	Great Britain		h	
+45330	Arvid Kurck och hans samtida	Volmar Lindman	sv	h	
+64375	Liebermann	Hans Rosenhagen	de	bhj	28
+25999	Der Hansische Stahlhof in London	Reinhold Pauli	de	h	
+30077	Die Hanse und England von Eduards III. bis auf Heinrichs VIII. Zeit	Friedrich Schulz	de	h	
+57765	Vom sterbenden Rokoko	Rudolf Hans Bartsch	de	+h	
+76240	Die Kauzburg: Roman aus dem Tagebuch eines Freundes	Hans Kaboth	de	+	2
+72038	Captain Mary Miller: A drama	Harriet Jane Hanson Robinson		+d	
+76779	Malle Gevallen: Een kluchtig verhaal	Hans Martin	nl	!u	
+71014	Alexis Kivi och hans roman "Seitsemän veljestä"	Arvid Mörne	sv	b	
+62670	Landschaften	Hans Thoma	de	j	7
+62178	Fuxloh; oder, Die Taten und Anschläge des Kasper Dullhäubel: Ein Schelmenroman	Hans Watzlik	de	+fuv	
+62044	Billy and Hans, My Squirrel Friends: A True History	William James Stillman		bn	
+59989	Hans Lange: Näytelmä viidessä näytöksessä	Paul Heyse	fi	dh	
+60878	Hans und Suse in der Stadt	Trude Bruns	de	+c	
+63110	Hans Thoma und seine Weggenossen: Eine Kunstgabe	Hans Thoma	de	j	10
+76406	Tenhotar	Hans von Kahlenberg	fi	!	
+57293	Ein livländisch Herz: Katharina I. von Russland; geschichtlicher Roman	Hans Freimark	de	+h	2
+77942	Hans de Klokkeluider: of de Duivel in den toren	Johan Fabricius	nl	!	5
+41047	International Law. A Treatise. Volume 2 (of 2)	L. Oppenheim		hz	
+27998	The New Tenant	E. Phillips Oppenheim		+e	
+26023	The League of Nations and Its Problems: Three Lectures	L. Oppenheim		h	
+28091	The Double Four	E. Phillips Oppenheim		+e	
+5815	The Great Impersonation	E. Phillips Oppenheim		+e	
+51544	The State: Its History and Development Viewed Sociologically	Franz Oppenheimer		h	
+26596	Anna the Adventuress	E. Phillips Oppenheim		+	
+1699	The Vanished Messenger	E. Phillips Oppenheim		+e	
+20611	Mr. Grex of Monte Carlo	E. Phillips Oppenheim		+e	
+32732	Jacob's Ladder	E. Phillips Oppenheim			
+41402	The Yellow House; Master of Men	E. Phillips Oppenheim		+e	
+2287	Havoc	E. Phillips Oppenheim		+e	
+77864	The psychology of Jung	James Oppenheim			
+1976	Peter Ruff and the Double Four	E. Phillips Oppenheim		+e	
+1442	The Kingdom of the Blind	E. Phillips Oppenheim		+eh	
+1314	The Malefactor	E. Phillips Oppenheim		+e	
+1447	The Illustrious Prince	E. Phillips Oppenheim		+e	
+17197	The Black Box	E. Phillips Oppenheim		+e	2
+4233	Jeanne of the Marshes	E. Phillips Oppenheim		+l	
+22143	The Panama Canal Conflict between Great Britain and the United States of America	L. Oppenheim		h	
+2767	The Devil's Paw	E. Phillips Oppenheim		e	
+19341	A Maker of History	E. Phillips Oppenheim		+ae	
+5091	The Tempting of Tavernake	E. Phillips Oppenheim		+	
+13123	The Great Prince Shan	E. Phillips Oppenheim		+e	
+29162	The Traitors	E. Phillips Oppenheim		+a	
+51076	Aaron Rodd, Diviner	E. Phillips Oppenheim		+ae	
+55798	False Evidence	E. Phillips Oppenheim		e	
+13369	The Lost Ambassador; Or, The Search For The Missing Delora	E. Phillips Oppenheim		+e	
+5743	The Evil Shepherd	E. Phillips Oppenheim		e	
+15893	The Lighted Way	E. Phillips Oppenheim		+	
+1878	A Millionaire of Yesterday	E. Phillips Oppenheim		+a	
+39018	Mr. Marx's Secret	E. Phillips Oppenheim		+e	
+45636	Stolen Idols	E. Phillips Oppenheim		a	
+17063	A Lost Leader	E. Phillips Oppenheim		+	
+40455	Master of Men	E. Phillips Oppenheim		+	
+30542	Berenice	E. Phillips Oppenheim		+	3
+9923	The Box with Broken Seals	E. Phillips Oppenheim		+e	
+31535	A Monk of Cruta	E. Phillips Oppenheim		+	
+55760	Ambrose Lavendale, Diplomat	E. Phillips Oppenheim		+aeh	
+9871	The Avenger	E. Phillips Oppenheim		+e	
+9872	The Great Secret	E. Phillips Oppenheim		+e	
+30811	The Moving Finger	E. Phillips Oppenheim		+	
+10534	The Double Traitor	E. Phillips Oppenheim		+e	
+33546	The Missioner	E. Phillips Oppenheim		+r	
+34945	The Golden Web	E. Phillips Oppenheim		+e	
+8878	The Mischief-Maker	E. Phillips Oppenheim		+	
+10371	The Cinema Murder	E. Phillips Oppenheim		+e	
+16998	The Betrayal	E. Phillips Oppenheim		+e	
+11372	The Nine-Tenths	James Oppenheim		+	
+32148	International Incidents for Discussion in Conversation Classes	L. Oppenheim			
+9664	An Amiable Charlatan	E. Phillips Oppenheim		+e	
+35361	The Wicked Marquis	E. Phillips Oppenheim		+	
+75552	Wild oats	James Oppenheim		+	
+35661	Mysterious Mr. Sabin	E. Phillips Oppenheim		+e	
+9836	The Pawns Count	E. Phillips Oppenheim		+e	
+17356	Nobody's Man	E. Phillips Oppenheim		+	
+34035	The Hillman	E. Phillips Oppenheim		+	
+17103	The Double Life Of Mr. Alfred Burton	E. Phillips Oppenheim		+	
+76735	Winnetou: Het opperhoofd der Apachen	Karl May	nl	a	
+17040	The Survivor	E. Phillips Oppenheim		+	
+28161	The Master Mummer	E. Phillips Oppenheim		+	
+10537	The Governors	E. Phillips Oppenheim		+	
+16971	A Prince of Sinners	E. Phillips Oppenheim		+	
+59198	The Seven Conundrums	E. Phillips Oppenheim		+e	
+61299	Rabeh und das Tschadseegebiet	Max Oppenheim	de	h	
+19327	Reize in Taka (Opper-Nubië)	Guillaume Lejean	nl	ht	
+10575	The Profiteers	E. Phillips Oppenheim		+	
+33988	To Win the Love He Sought	E. Phillips Oppenheim		+l	
+33302	The Future of International Law	L. Oppenheim		h	
+17272	A People's Man	E. Phillips Oppenheim		+	
+77836	The mystery road	E. Phillips Oppenheim			
+57003	The Intimate Letters of Hester Piozzi and Penelope Pennington, 1788-1821	Hester Lynch Piozzi and Penelope Pennington		bh	4
+51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh	
+55434	Early Man in the New World	Kenneth Macgowan and Joseph A. Hester		!h	7
+48199	Hester: A Story of Contemporary Life, Volume 3 (of 3)	Mrs. Oliphant		l	
+40390	Cathedral Cities of France	Herbert Marshall and Hester Marshall		hjt	20
+16445	Observations and Reflections Made in the Course of a Journey through France, Italy, and Germany, Vol. 1 (of 2)	Hester Lynch Piozzi		t	
+48197	Hester: A Story of Contemporary Life, Volume 1 (of 3)	Mrs. Oliphant		l	
+2423	Anecdotes of the late Samuel Johnson, LL.D.	Hester Lynch Piozzi		b	
+54519	Observations and Reflections Made in the Course of a Journey through France, Italy, and Germany, Vol. 2 (of 2)	Hester Lynch Piozzi		t	
+48198	Hester: A Story of Contemporary Life, Volume 2 (of 3)	Mrs. Oliphant		l	
+15045	Autobiography, Letters and Literary Remains of Mrs. Piozzi (Thrale) (2nd ed.) (2 vols.)	Hester Lynch Piozzi		b	
+51017	Anecdotes of the Learned Pig	James Boswell and Hester Lynch Piozzi		u	
+72329	Travels of Lady Hester Stanhope, Volume 3 (of 3)	Hester Stanhope		abht	
+72166	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 2 (of 3)	Hester Stanhope		bh	
+72270	Travels of Lady Hester Stanhope, Volume 1 (of 3)	Hester Stanhope		abht	
+4659	Lady Hester; Or, Ursula's Narrative	Charlotte M. Yonge			
+72165	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 1 (of 3)	Hester Stanhope		bht	
+72315	Travels of Lady Hester Stanhope, Volume 2 (of 3)	Hester Stanhope		bht	
+72167	Memoirs of the Lady Hester Stanhope, as related by herself in conversations with her physician, vol. 3 (of 3)	Hester Stanhope		bht	
+78779	Dark Hester	Anne Douglas Sedgwick			
+11238	The Fight for Conservation	Gifford Pinchot		h	
+38732	The Old Testament in the Light of the Historical Records and Legends of Assyria and Babylonia	Theophilus G. Pinches		fhrv	2
+2069	The Religion of Babylonia and Assyria	Theophilus G. Pinches		hr	
+33291	Pitching in a Pinch; or, Baseball from the Inside	Christy Mathewson		b	
+39833	The Old Pincushion; or, Aunt Clotilda's Guests	Mrs. Molesworth		+c	
+31367	The Training of a Forester	Gifford Pinchot		n	
+40904	The Mystery of the Pinckney Draught	Charles C. Nott		h	
+33587	Six Thousand Country Churches	Charles Otis Gill and Gifford Pinchot		r	19
+33114	The Iron Pincers; or, Mylio and Karvel: A Tale of the Albigensian Crusades	Eugène Sue		h	
+63541	The Adventures of a Pincushion, Designed Chiefly for the Use of Young Ladies	Mary Ann Kilner		c	10
+60792	Adam & Eve & Pinch Me	A. E. Coppard		!y	
+34932	Mystery and Confidence: A Tale. Vol. 1	Elizabeth Sibthorpe Pinchard		l	
+34933	Mystery and Confidence: A Tale. Vol. 3	Elizabeth Sibthorpe Pinchard			
+77323	Notes on the West Indies, vol. 2 of 2: including observations relative to the Creoles and slaves of the…	George Pinckard			
+34968	Mystery and Confidence: A Tale. Vol. 2	Elizabeth Sibthorpe Pinchard			
+77322	Notes on the West Indies, vol. 1 of 2: including observations relative to the Creoles and slaves of the…	George Pinckard			
+17635	Repertory of The Comedie Humaine, Complete, A — Z	Anatole Cerfberr and Jules François Christophe		!	
+2468	Repertory of The Comedie Humaine, Part 1	Anatole Cerfberr and Jules François Christophe		!	
+2469	Repertory of The Comedie Humaine, Part 2	Anatole Cerfberr and Jules François Christophe		!	
+9840	Vivian Grey	Benjamin Disraeli			
+874	A History of Aeronautics	Evelyn Charles Vivian and W. Lockwood Marsh		!h	
+27155	Infelizes: Historias Vividas	Ana de Castro Osório	pt	y	
+45053	The Churches and Modern Thought	Vivian Phelips		qr	
+54233	The Vivisectors' Directory			s	
+46067	How To Ski and How Not To	Vivian Caulfeild		!	7
+25510	Betty Vivian: A Story of Haddo Court School	L. T. Meade		+c	
+50659	Vivian's Lesson	Elizabeth W. Grierson		+c	
+47970	The Dwelling House	George Vivian Poore		js	2
+69184	Travels in Western Australia	May Vivienne		t	5
+51523	With the Scottish Regiments at the Front	Evelyn Charles Vivian		hz	
+32033	Vivisection	Albert Leffingwell		qs	
+3315	Down the Mother Lode	Vivia Hemphill		+h	
+53722	Viviane	Alfred Tennyson Tennyson	fr	fov	
+52974	The British Army from Within	Evelyn Charles Vivian		hz	
+37158	The pros and cons of vivisection	Charles Richet		qs	
+54904	London (Ancient and Modern) from the Sanitary and Medical Point of View	George Vivian Poore		h	
+52491	The Theatrical Primer	Harold Acton Vivian		+cdu	
+9924	Viviette	William John Locke		+l	
+44488	Études sur l'Islam et les tribus Maures: Les Brakna	Paul Marty	fr	h	6
+26681	L'Ève future	Auguste Villiers de L'Isle-Adam	fr	x	
+32145	The Poetical Works of William Lisle Bowles, Vol. 2	William Lisle Bowles		o	
+18915	The Poetical Works of William Lisle Bowles, Vol. 1	William Lisle Bowles		o	
+54387	Histoires souveraines	Auguste Villiers de L'Isle-Adam	fr	y	
+38380	The Two Tests: The Supernatural Claims of Christianity Tried by Two of Its Own Rules	Lionel Lisle		hqr	
+48518	Chez les passants: fantaisies, pamphlets et souvenirs. Suivi de pages inédites	Auguste Villiers de L'Isle-Adam	fr	u	
+47963	La doctrine de l'Islam	Bernard Carra de Vaux	fr	r	
+62874	Contes cruels	Auguste Villiers de L'Isle-Adam	fr	y	
+37138	Isis: Roman	Auguste Villiers de L'Isle-Adam	fr	q	
+17623	Le secret de l'échafaud	Auguste Villiers de L'Isle-Adam	fr		
+20024	Crankisms	Lisle de Vaux Matthewman		u	7
+48781	Histoires insolites	Auguste Villiers de L'Isle-Adam	fr	xy	
+61208	Sydney Lisle, the Heiress of St. Quentin	Dorothea Moore		+cl	
+22011	Relation de l'Islande	Isaac de La Peyrère	fr	ht	
+17399	Tribulat Bonhomet	Auguste Villiers de L'Isle-Adam	fr	qu	
+70186	Dans l'ombre chaude de l'Islam	Isabelle Eberhardt and Victor Barrucand	fr	rt	
+63285	Nouveaux contes cruels et propos d'au delà	Auguste Villiers de L'Isle-Adam	fr	y	
+60604	Under Honour's Flag	Eric Lisle		+ace	
+28029	Het Nieuwe Leven (La Vita Nuova)	Dante Alighieri	nl	o	
+48490	Pasquale Paoli; ossia, la rotta di Ponte Nuovo	Francesco Domenico Guerrazzi	it	h	3
+39248	Nuova; or, The New Bee	Vernon L. Kellogg		+!cfx	3
+54178	La vita operosa: Nuovi racconti d'avventure	Massimo Bontempelli	it	!y	
+42608	Nuove "Paesane"	Luigi Capuana	it	y	
+71218	La vita nuova	Dante Alighieri	it	fov	
+54070	Il nuovo lume delle gioie	Pietro Caliari	it		
+46875	Nuovi racconti	Enrico Castelnuovo	it	y	
+27791	I nuovi tartufi	Francesco Domenico Guerrazzi	it		
+52028	Vita nuova (Uusi elämä)	Dante Alighieri	fi	!o	
+17736	La Vita Nuova (La Vie Nouvelle)	Dante Alighieri	fr	loq	
+59416	Nuovi studii sul genio vol. I (da Colombo a Manzoni)	Cesare Lombroso	it	bp	
+72470	Racconti storici - Nuovo volume	Giambattista Bazzoni	it	hy	
+71678	Prima di partire: nuovi racconti	Enrico Castelnuovo	it	y	
+19888	Nuove storie d'ogni colore	Emilio De Marchi	it	y	
+59417	Nuovi studii sul genio vol. II (Origine e natura dei genii)	Cesare Lombroso	it	p	
+17905	Vecchie cadenze e nuove	Emilio De Marchi	it	o	
+59903	Nuovi versi	Vittorio Betteloni	it	o	
+38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov	
+4736	Hadda Pada	Guðmundur Kamban		+d	
+77194	Grundzüge der Geschichte der Pädagogik	C. A. Funke	de		
+71924	The secrets of black arts!: A key note to witchcraft, devination [sic], omens, forwarnings, apparitions…			fhv	
+45157	Reminiscences of a Liverpool Shipowner, 1850-1920	William Bower Forwood		hz	
+47788	Motor Matt's Triumph; or, Three Speeds Forward	Stanley R. Matthews		+a	
+56178	Forward from Babylon	Louis Golding		+!	
+43701	Recollections of a Busy Life: Being the Reminiscences of a Liverpool Merchant 1840-1910	William Bower Forwood		bh	
+33120	The forward pass in football	Elmer Berry			
+55982	Forward Pass: A Story of the "New Football"	Ralph Henry Barbour		+c	
+12071	The torch bearer: a look forward and back at the Woman's journal, the organ of the woman's movement	Agnes E. Ryan		h	
+47930	Brought Forward	R. B. Cunninghame Graham		hz	
+74428	Straight forward; or, walking in the light: a story for school girls of all ages	Lucy Ellen Guernsey		c	
+50148	Looking forward: a dream of the United States of the Americas in 1999	Arthur Bird		x	
+16231	"Forward, March": A Tale of the Spanish-American War	Kirk Munroe		ah	
+59330	Looking Further Forward	Richard Michaelis		x	
+6656	The Kiltartan Poetry Book; prose translations from the Irish	Gregory		fov	
+11260	The Kiltartan History Book	Gregory		+fhv	
+76322	The Kiltartan wonder book	Gregory		+cfv	6
+58799	History of the Australian Bushrangers	George Boxall		h	
+73323	Soissons before and during the war			ht	7
+55791	Grundzüge der Perspektive nebst Anwendungen	Karl Doehlemann	de	jm	
+76070	English fragments from Latin medieval service-books: with two coloured facsimiles from medieval prymers			+hr	2
+36839	Beknopte Geschiedenis van Friesland in Hoofdtrekken	W. Eekhoff	nl	h	
+32218	Beknopte handleiding voor eigenaars van kleine tuinen	Henrick Witte	nl	n	
+37297	Beknopte geschiedenis van het vaderland	J. A. Wijnne	nl	h	
+43788	Vrakets hemmelighet	Robert Louis Stevenson and Lloyd Osbourne	no	+!a	
+35287	Awd Isaac, The Steeple Chase, and Other Poems	John Castillo		+or	
+56065	Der Luftpirat und sein lenkbares Luftschiff 40: Die Empörung im Weltenfahrzeug		de	ax	
+56066	Der Luftpirat und sein lenkbares Luftschiff 42: Im Todeskrater des neuen Planeten		de	ax	
+56064	Der Luftpirat und sein lenkbares Luftschiff 1: Der Beherrscher der Lüfte		de	ax	
+67210	Des Waldbauern Friedel	Margarete Lenk	de	+h	4
+56069	Der Luftpirat und sein lenkbares Luftschiff 66: Das Weltenfahrzeug zwischen den Riesen-Kometen		de	x	
+56067	Der Luftpirat und sein lenkbares Luftschiff 56: Die Weltenfahrer auf dem Riesen-Planeten		de	ax	
+56068	Der Luftpirat und sein lenkbares Luftschiff 63: Die Schreckensreise des Weltenfahrzeuges		de	ax	
+71619	Thomas, der Leutpriester: Erzählung aus der Reformationszeit	Margarete Lenk	de	+h	
+33026	Végzetes tévedés: Regény	Lenke Beniczkyné Bajza	hu		
+15361	Félix Poutré: Drame historique en quatre actes	Louis Honoré Fréchette	fr	+dh	
+50694	Poutaa odottaessa: Ilveily 2:ssa näytöksessä	Väinö Kataja	fi	du	
+29182	Lähetyssaarnaajan tytär: Kertomus Tsulujen maasta ja Cetewayo'sta	Charles H. Eden	fi	ah	

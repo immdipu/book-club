@@ -3,589 +3,589 @@ lets-read/f86c1504-8b53-4ca0-8cc8-ffa861e2986c	The Amazing Adventure	Let’s Rea
 lets-read/de0bf701-982a-4b60-971d-30fe6ad82fd0	Amazing Daisy	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/de0bf701-982a-4b60-971d-30fe6ad82fd0/Amazing-Daisy_eng_PORTRAIT_V12024.04.03T192053+0000.pdf	https://letsread-images.hamropatro.com/lPzjjiWFHv_l5FfQZVJTkYmPXL4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9150b2f3-767f-4208-8f2d-a22f03a14d9b.png
 lets-read/5dc26dd6-b427-4f71-b586-06deb280eeb0	An Amazing World	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5dc26dd6-b427-4f71-b586-06deb280eeb0/An-Amazing-World_eng_PORTRAIT_V12024.04.04T035953+0000.pdf	https://letsread-images.hamropatro.com/8MbSBHJJv9cdaBC0bZjpmyeUpyI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/d33d4f62-7cbe-4443-9ce4-1eb5300a9de4.jpg
 lets-read/3bf766f3-8043-4ee0-80e0-557ca1fc733f	Ammachi's Amazing Machines	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3bf766f3-8043-4ee0-80e0-557ca1fc733f/Ammachis-Amazing-Machines__PORTRAIT_V12024.04.03T182311+0000.pdf	https://letsread-images.hamropatro.com/rE4WmyfYlLRVPnSPkzyTkKAcC5I=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f7dfed2a-9f71-4d11-8046-730bc90913c8.jpg
-4488	The Amazing Marriage — Complete	George Meredith		l
-2440	The Naturalist on the River Amazons	Henry Walter Bates		nst
-19209	The Andes and the Amazon; Or, Across the Continent of South America	James Orton		nst
-55540	The North-West Amazons: Notes of some months spent among cannibal tribes	Thomas Whiffen		ht
-57756	Exploration of the Valley of the Amazon, Part 1 (of 2)	William Lewis Herndon and Lardner Gibbon		ht
-53177	Travels on the Amazon	Alfred Russel Wallace		nst
-41581	Amazing Grace, Who Proves That Virtue Has Its Silver Lining	Kate Trimble Sharber		l
-48613	Across the Andes: A tale of wandering days among the mountains of Bolivia and the jungles of the upper Amazon	Charles Johnson Post		at
-1590	The Amazing Interlude	Mary Roberts Rinehart		+!h
-49887	Pensées d'une amazone	Natalie Clifford Barney	fr	!
-71436	A narrative of travels on the Amazon and Rio Negro,: with an account of the native tribes, and observations on…	Alfred Russel Wallace		hnst
-47479	Le massacre des amazones: études critiques sur deux cents bas-bleus contemporains	Han Ryner	fr	
-75473	Brazil, the land of rubber: At the third international rubber and allied trades exhibition, New York, 1912	Exposição internacioncal de borracha de New York Brazil. Commissão and Associação Comercial do Amazonas		hij
-57771	Exploration of the Valley of the Amazon, Part 2 (of 2)	William Lewis Herndon and Lardner Gibbon		hnt
-49989	The Lost Mine of the Amazon: A Hal Keen Mystery Story	Percy Keese Fitzhugh		+ae
-48330	Ferdinand of Bulgaria: The Amazing Career of a Shoddy Czar			bh
-49746	Motor Matt in Brazil; or, Under The Amazon	Stanley R. Matthews		+a
-32664	Black Amazon of Mars	Leigh Brackett		+!ax
-64433	The Amazing Emperor Heliogabalus	John Stuart Hay		h
-41104	The amazing Argentine: a new land of enterprise	John Foster Fraser		ht
-21385	On the Banks of the Amazon	William Henry Giles Kingston		a
-24814	The Forest Exiles: The Perils of a Peruvian Family in the Wilds of the Amazon	Mayne Reid		a
-74382	Up the Amazon and Madeira rivers, through Bolivia and Peru	Edward D. Mathews		ht
-14898	In the Amazon Jungle: Adventures in Remote Parts of the Upper Amazon River, Including a Sojourn Among Cannibal…	Algot Lange		abt
-39933	The Amazing Inheritance	Frances R. Sterrett		+al
-59589	10 Luscious New Cakes, Made by Spry's Amazing New One-Bowl Method	Lever Brothers Company		k
-70075	Palm trees of the Amazon and their uses	Alfred Russel Wallace		nst
-50102	The River Motor Boat Boys on the Amazon; Or, The Secret of Cloud Island	Harry Gordon		+ac
-74678	Unter Wilden am Amazonas: Forschungen und Abenteuer bei Kopfjägern und Menschenfressern	Charles W. Domville-Fife	de	!aht
-32544	The Golden Amazons of Venus	John Murray Reynolds		+!ax
-4486	The Amazing Marriage — Volume 4	George Meredith		+
-70981	The romance of excavation: A record of the amazing discoveries in Egypt, Assyria, Troy, Crete, etc.	David Masters		!ah
-77361	Adrift on the Amazon	Leo E. Miller		
-4484	The Amazing Marriage — Volume 2	George Meredith		+
-4483	The Amazing Marriage — Volume 1	George Meredith		l
-56876	New Amazonia: A Foretaste of the Future	George Corbett		x
-63522	The Amazing City	John Frederick Macdonald		t
-4485	The Amazing Marriage — Volume 3	George Meredith		
-67866	The Wolf-Men: A Tale of Amazing Adventure in the Under-World	David Franklin Powell		ax
-4487	The Amazing Marriage — Volume 5	George Meredith		
-62418	The Amazing Years	W. Pett Ridge		h
-28005	Van de Ganges naar den Amazonenstroom	Ernst Weber	nl	t
-78687	The coming of the Amazons: A satiristic speculation on the scientific future of civilization	Owen Johnson		
-31585	The Amazing Mrs. Mimms	David C. Knight		!x
-33326	Die Amazone	Kasimir Edschmid	de	+!h
-70841	Robinson Crusoe	Daniel Defoe		a
-11866	The Life and Most Surprising Adventures of Robinson Crusoe, of York, Mariner (1801)	Daniel Defoe		a
-6032	Memoirs or Chronicle of the Fourth Crusade and the Conquest of Constantinople	Geoffroi de Villehardouin		h
-26671	The Boy Crusaders: A Story of the Days of Louis IX.	John G. Edgar		ah
-39904	The Life of Crustacea	W. T. Calman		ns
-12623	The Life and Adventures of Robinson Crusoe (1808)	Daniel Defoe		a
-561	The Further Adventures of Robinson Crusoe	Daniel Defoe		a
-5779	The Crushed Flower, and Other Stories	Leonid Andreyev		+y
-49104	The History of the Crusades (vol. 1 of 3)	J. Fr. Michaud		h
-22309	An American Robinson Crusoe for American Boys and Girls	Samuel B. Allison		+ac
-11239	The Life and Adventures of Robinson Crusoe of York, Mariner, Volume 1	Daniel Defoe		a
-24915	Voyages et Aventures Surprenantes de Robinson Crusoé	Daniel Defoe	fr	a
-40429	Robinson Crusoe's Money;	David Ames Wells		i
-68092	Cargoes for Crusoes	Grant M. Overton		
-2899	The Agrarian Crusade: A Chronicle of the Farmer in Politics	Solon J. Buck		!h
-67907	Robinson Crusoe, Told to the Children by John Lang	Daniel Defoe		ac
-52085	Half hours with the lower animals: protozoans, sponges, corals, shells, insects, and crustaceans	Charles Frederick Holder		ns
-6936	Robinson Crusoe — in Words of One Syllable	Daniel Defoe and Lucy Aikin		+ac
-46128	Perseverance Island; Or, The Robinson Crusoe of the Nineteenth Century	Douglas Frazar		a
-44115	Lady Sybil's Choice: A Tale of the Crusades	Emily Sarah Holt		+h
-47648	Geology: The Science of the Earth's Crust	William J. Miller		!s
-49167	The History of the Crusades (vol. 3 of 3)	J. Fr. Michaud		hz
-72852	The age of the crusades	James M. Ludlow		hz
-72813	The family Robinson Crusoe: or, journal of a father shipwrecked, with his wife and children, on an uninhabited…	Johann David Wyss		ac
-41549	"God Wills It!" A Tale of the First Crusade.	William Stearns Davis		+ah
-12308	Winning His Spurs: A Tale of the Crusades	G. A. Henty		ah
-49118	The History of the Crusades (vol. 2 of 3)	J. Fr. Michaud		hz
-21728	The Dog Crusoe and his Master	R. M. Ballantyne		ac
-3034	The Anti-Slavery Crusade: A Chronicle of the Gathering Storm	Jesse Macy		h
-38705	Robinson Crusoe (I/II)	Daniel Defoe	fr	a
-45397	A Boy Crusoe; or, The Golden Treasure of the Virgin Islands	Allan Eric		ac
-40764	Barty Crusoe and His Man Saturday	Frances Hodgson Burnett		+ac
-39918	Crusoe's Island: A Ramble in the Footsteps of Alexander Selkirk	J. Ross Browne		at
-50732	Rebilius Cruso: Robinson Crusoe, in Latin; a book to lighten tedium to a learner	Daniel Defoe	la	
-47780	The Story of the Crusades	E. M. Wilmot-Buxton		h
-57964	Aventures surprenantes de Robinson Crusoé	Daniel Defoe	fr	a
-37652	The Nameless Island: A Story of Some Modern Robinson Crusoes	Percy F. Westerman		+!a
-60344	Robinson Crusoe's Reisen, wunderbare Abenteuer und Erlebnisse	Daniel Defoe	de	a
-38706	Robinson Crusoe (II/II)	Daniel Defoe	fr	a
-8382	Canadian Crusoes: A Tale of the Rice Lake Plains	Catharine Parr Strickland Traill		ac
-41429	Het leven en de lotgevallen van Robinson Crusoe, t. 2	Daniel Defoe	nl	a
-13354	The Boy Knight: A Tale of the Crusades	G. A. Henty		ah
-39720	The Abolition Crusade and Its Consequences: Four Periods of American History	Hilary A. Herbert		hz
-41427	Het leven en de lotgevallen van Robinson Crusoe, t. 1	Daniel Defoe	nl	a
-11441	The Solitary of Juan Fernandez, or the Real Robinson Crusoe	X.-B. Saintine		ah
-37903	The Girl Crusoes: A Story of the South Seas	Herbert Strang		+ac
-7799	An American Robinson Crusoe	Daniel Defoe		+ac
-73030	Robinson Crusoëus	Joachim Heinrich Campe and Daniel Defoe	la	a
-39701	Heroines of the Crusades	C. A. Bloss		bh
-10929	The Dog Crusoe and His Master: A Story of Adventure in the Western Prairies	R. M. Ballantyne		a
-78333	The geographical lore of the time of the Crusades: A study in the history of medieval science and tradition in…	John Kirtland Wright		!
-74851	The story of Robinson Crusoe in Latin: Adapted from Daniel Defoe's famous book [or rather, translated from…	Joachim Heinrich Campe and Daniel Defoe	la	ac
-48387	Robinson Crusoe	Daniel Defoe	fi	a
-49442	Crusoe in New York, and other tales	Edward Everett Hale		+ay
-5252	The voyage of Verrazzano: a chapter in the early history of maritime discovery in America	Henry Cruse Murphy		h
-70639	The life and adventures of Alexander Selkirk, the real Robinson Crusoe: A narrative founded on facts. History…	John Howell		abh
-17618	Jethou; or, Crusoe Life in the Channel Isles	Ernest R. Suffling		a
-2471	The Crusade of the Excelsior	Bret Harte		a
-12523	Crusaders of New France	William Bennett Munro		!h
-70016	A new Robinson Crusoe	W. L. Alden		+au
-24666	The Voyages of the "Ranger" and "Crusader"	William Henry Giles Kingston		ah
-11997	Crusoes of the Frozen North	Gordon Stables		+ac
-33114	The Iron Pincers; or, Mylio and Karvel: A Tale of the Albigensian Crusades	Eugène Sue		h
-72051	The pearl divers and Crusoes of the Sargasso Sea	Gordon Stables		a
-32535	Puss Junior and Robinson Crusoe	David Cory		+!acf
-28525	Het Geld van Robinson Crusoe	David Ames Wells	nl	i
-6350	Via Crucis: A Romance of the Second Crusade	F. Marion Crawford		hl
-16476	The Rover Boys on Land and Sea: The Crusoes of Seven Islands	Edward Stratemeyer		+ac
-66196	The Enchanted Crusade	Robert W. Krepps		+!ahx
-23071	The Rival Crusoes	William Henry Giles Kingston		a
-3696	The Prince and the Page: A Story of the Last Crusade	Charlotte M. Yonge		h
-32311	A Soldier's Trial: An Episode of the Canteen Crusade	Charles King		h
-34849	The Rival Crusoes; Or, The Ship Wreck	Agnes Strickland		a
-64313	Beneath the Red World's Crust	Erik Fennel		+x
-72094	Robinson Crusoe, Jr.: A story for little folks	Oliver Optic		+ac
-60171	Vahram's chronicle of the Armenian kingdom in Cilicia, during the time of the Crusades.	Vahram		hz
-72100	Geological facts; or, the crust of the earth, what it is, and what are its uses	W. G. Barrett		rs
-67761	Stories from the Crusades	Janet Harvey Kelman		+!h
-63520	An American Crusader at Verdun	Philip Sidney Rice		bhz
-79024	Theophano: the crusade of the tenth century : a novel	Frederic Harrison		
-59011	The Last Crusade	George H. Smith		+!xz
-77878	History of the Woman's Temperance Crusade	Annie Wittenmyer		
-77173	The crusades	George W. Cox		
-33838	Descripção de algumas especies novas ou pouco conhecidas de crustaceos	Felix Antonio de Brito Capello	fr	s
-78588	Personal reminiscences of a great crusade	Josephine Elizabeth Grey Butler		
-25316	Frank Merriwell's Son; Or, A Chip Off the Old Block	Burt L. Standish		+ac
-22571	Frank Merriwell's Bravery	Burt L. Standish		+ae
-21958	Frank Merriwell's Races	Burt L. Standish		+a
-59584	Ultima Thule; or, A Summer in Iceland. vol. 1/2	Richard Francis Burton		t
-2621	The Home Book of Verse — Volume 3	Burton Egbert Stevenson		!o
-22265	Frank Merriwell's Cruise	Burt L. Standish		+a
-6886	First Footsteps in East Africa	Richard Francis Burton		aht
-57208	The Jew, The Gypsy and El Islam	Richard Francis Burton		hr
-4315	The Life of Sir Richard Burton	Thomas Wright		bt
-42844	Life and Correspondence of David Hume, Volume 2	John Hill Burton		bhq
-35538	The Squatter and the Don	María Amparo Ruiz de Burton		hl
-66791	The City of the Saints, and Across the Rocky Mountains to California	Richard Francis Burton		ht
-4657	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 1	Richard Francis Burton		ht
-2622	The Home Book of Verse — Volume 4	Burton Egbert Stevenson		!o
-42843	Life and Correspondence of David Hume, Volume 1	John Hill Burton		bq
-69270	Zanzibar; city, island, and coast. Vol. 1 (of 2)	Richard Francis Burton		ht
-4658	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 2	Richard Francis Burton		ht
-54846	The Life of Captain Sir Richard F. Burton, volume 2 (of 2)	Isabel Burton		bht
-54578	The Life of Captain Sir Richard F. Burton, volume 1 (of 2)	Isabel Burton		b
-48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy
-5760	Two Trips to Gorilla Land and the Cataracts of the Congo, Volume 1	Richard Francis Burton		t
-3037	The Age of Big Business: A Chronicle of the Captains of Industry	Burton Jesse Hendrick		hi
-38587	The Victory At Sea	William Sowden Sims and Burton Jesse Hendrick		hz
-52194	Bob Burton; or, The Young Ranchman of the Missouri	Horatio Alger		+a
-50569	Herakles, the Hero of Thebes, and Other Heroes of the Myth	Mary E. Burt and Zénaïde A. Ragozin		cfv
-22136	The Book-Hunter	John Hill Burton		b
-24200	American Men of Mind	Burton Egbert Stevenson		!bh
-66812	The Lake Regions of Central Africa: A Picture of Exploration, Vol. 1	Richard Francis Burton		bht
-59585	Ultima Thule; or, A Summer in Iceland. vol. 2/2	Richard Francis Burton		t
-8821	To The Gold Coast for Gold: A Personal Narrative. Vol. I	Richard Francis Burton and Verney Lovett Cameron		ht
-7111	The Land of Midian (Revisited) — Volume 1	Richard Francis Burton		ast
-41737	Burton of the Flying Corps	Herbert Strang		+ae
-5761	Two Trips to Gorilla Land and the Cataracts of the Congo, Volume 2	Richard Francis Burton		ht
-639	The God-Idea of the Ancients; Or, Sex in Religion	Eliza Burt Gamble		hr
-49494	Latter-Day Sweethearts	Burton Harrison		l
-66813	The Lake Regions of Central Africa: A Picture of Exploration, Vol. 2	Richard Francis Burton		t
-47815	Francisco the Filipino	Burtis McGie Little		c
-42049	Frank Merriwell's Champions; Or, All in the Game	Burt L. Standish		+ac
-25835	The Branding Iron	Katharine Newlin Burt		+!
-17017	The Life and Letters of Walter H. Page, Volume I	Burton Jesse Hendrick		bh
-41656	Tom Moore: An Unhistorical Romance	Theodore Burt Sayre		+l
-6036	The Kasîdah of Hâjî Abdû El-Yezdî	Richard Francis Burton		oq
-39433	Frank Merriwell's Backers; Or, The Pride of His Friends	Burt L. Standish		+a
-41996	Frank Merriwell's Athletes; Or, The Boys Who Won	Burt L. Standish		+a
-8556	The History of England from the Norman Conquest to the Death of John (1066-1216)	George Burton Adams		h
-6402	The romance of Isabel Lady Burton: The story of her life. Volume II	Isabel Burton and W. H. Wilkins		bht
-41591	A Virginia Cousin, & Bar Harbor Tales	Burton Harrison		ly
-46774	The Mission of Poubalov	Frederick R. Burton		
-16508	American Men of Action	Burton Egbert Stevenson		!bh
-7113	The Land of Midian (Revisited) — Volume 2	Richard Francis Burton		t
-18506	To The Gold Coast for Gold: A Personal Narrative. Vol. II	Richard Francis Burton and Verney Lovett Cameron		ht
-17018	The Life and Letters of Walter H. Page, Volume II	Burton Jesse Hendrick		bhz
-40262	Frank Merriwell's Triumph; Or, The Disappearance of Felicia	Burt L. Standish		+a
-70032	Zanzibar; city, island, and coast. Vol. 2 (of 2)	Richard Francis Burton		ht
-14492	Notable Women of Modern China	Margaret E. Burton		!bh
-10904	Frank Merriwell's Nobility; Or, The Tragedy of the Ocean Tramp	Burt L. Standish		+a
-11115	Frank Merriwell at Yale; Or, Freshman Against Freshman	Burt L. Standish		+ac
-50090	The Red Lady	Katharine Newlin Burt		+!e
-43935	William E. Burton: Actor, Author, and Manager	William L. Keese		bd
-29629	The Destroyer: A Tale of International Intrigue	Burton Egbert Stevenson		+!e
-41827	Dick Merriwell Abroad; Or, The Ban of the Terrible Ten	Burt L. Standish		+a
-41866	Dick Merriwell's Trap; Or, The Chap Who Bungled	Burt L. Standish		+ac
-60219	The Sexes in Science and History	Eliza Burt Gamble		hq
-17864	Memories of Childhood's Slavery Days	Annie L. Burton		bh
-52649	Traitor and True: A Romance	John Bloundelle-Burton		hl
-41879	Dick Merriwell's Pranks; Or, Lively Times in the Orient	Burt L. Standish		+au
-39856	Expositor's Bible: The Gospel of St Luke	Henry Burton		r
-38429	Frank Merriwell's Alarm; Or, Doing His Best	Burt L. Standish		+a
-55624	The Young Train Dispatcher	Burton Egbert Stevenson		+!a
-13372	The Gloved Hand	Burton Egbert Stevenson		+!e
-37348	The Old-Fashioned Fairy Book	Burton Harrison		cfvy
-52979	The Sword of Gideon	John Bloundelle-Burton		ahl
-52826	Deficiency and Delinquency: An Interpretation of Mental Testing	James Burt Miner		p
-52102	Across the Salt Seas: A Romance of the War of Succession	John Bloundelle-Burton		ahl
-52548	The Seafarers	John Bloundelle-Burton		al
-34100	Lefty Locke, pitcher-manager	Burt L. Standish		+
-52586	Clash of Arms: A Romance	John Bloundelle-Burton		hl
-24102	Owen Clancy's Happy Trail; Or, The Motor Wizard in California	Burt L. Standish		+au
-34394	The Boy Scouts of Bob's Hill	Charles Pierce Burton		+ac
-41007	The Ku Klux Klan	Annie Cooper Burton		h
-19402	Frank Merriwell's Reward	Burt L. Standish		+ac
-19672	The Holladay case: a tale	Burton Egbert Stevenson		+!e
-55463	Owen Clancy's Run of Luck; or, The Motor Wizard in the Garage	Burt L. Standish		+a
-67003	Wanderings in Three Continents	Richard Francis Burton		t
-52970	Servants of Sin: A Romance	John Bloundelle-Burton		hl
-69112	The quest for the rose of Sharon	Burton Egbert Stevenson		+!a
-30261	Claire: The Blind Love of a Blind Hero, by a Blind Author	Leslie Burton Blades		+l
-52956	A Bitter Heritage: A Modern Story of Love and Adventure	John Bloundelle-Burton		ahl
-19502	Frank Merriwell's Chums	Burt L. Standish		+ac
-21450	Ben Burton: Born and Bred at Sea	William Henry Giles Kingston		a
-56278	Frank Merriwell's Endurance; or, A Square Shooter	Burt L. Standish		+
-52957	The Land of Bondage: A Romance	John Bloundelle-Burton		l
-62917	Tommy Remington's Battle	Burton Egbert Stevenson		+!c
-64407	Dick Merriwell's Aëro Dash; Or, Winning Above the Clouds	Burt L. Standish		+a
-55880	The Young Train Master	Burton Egbert Stevenson		+!a
-71804	The romance of Isabel Lady Burton: The story of her life. Volume I	Isabel Burton and W. H. Wilkins		b
-7520	Snow-Blind	Katharine Newlin Burt		+!
-12736	Masters of the English Novel: A Study of Principles and Personalities	Richard Burton		
-78571	A mission to Gelele, King of Dahome, Vol. 2 (of 2)	Richard Francis Burton		
-35926	The Girl from Alsace	Burton Egbert Stevenson		+!hlz
-69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		t
-76584	Lefty o' the Blue Stockings	Burt L. Standish		+c
-35529	The Charm of Ireland	Burton Egbert Stevenson		!t
-61558	Frank Merriwell's Strong Arm; Or, Saving an Enemy	Burt L. Standish		+ac
-69105	The path of honor: A tale of the war in the Bocage	Burton Egbert Stevenson		+!hl
-10094	A Soldier of Virginia: A Tale of Colonel Washington and Braddock's Defeat	Burton Egbert Stevenson		!h
-38610	Frank Merriwell's New Comedian; Or, The Rise of a Star	Burt L. Standish		+a
-35247	That Affair at Elizabeth	Burton Egbert Stevenson		+!el
-52209	The Silent Shore: A Romance	John Bloundelle-Burton		l
-62421	Frank Merriwell, Jr.'s, Helping Hand; Or, Fair Play and No Favors	Burt L. Standish		+ac
-52733	Denounced: A Romance	John Bloundelle-Burton		hl
-64123	Frank Merriwell's Own Company; Or, Barnstorming in the Middle West	Burt L. Standish		+au
-52210	The Hispaniola Plate (1683-1893)	John Bloundelle-Burton		+ah
-69289	Little comrade: a tale of the great war	Burton Egbert Stevenson		+!hz
-11883	Entertaining Made Easy	Emily Rose Burt		
-52781	Fortune's My Foe: A Romance	John Bloundelle-Burton		ahl
-71945	Frank Merriwell's brother: Or, The greatest triumph of all	Burt L. Standish		+au
-10397	Affairs of State	Burton Egbert Stevenson		+!au
-35127	Frank Merriwell's Return to Yale	Burt L. Standish		+
-46456	Mysterium Arcae Boulé	Burton Egbert Stevenson	la	!e
-62072	Frank Merriwell's Marriage; Or, Inza's Happiest Day	Burt L. Standish		+
-62829	Frank Merriwell's Setback; Or, True Pluck Welcomes Defeat	Burt L. Standish		+aclu
-19597	National character: A Thanksgiving discourse	N. C. Burt		hr
-33643	In the Day of Adversity	John Bloundelle-Burton		h
-67397	The Rockspur Eleven: A Fine Football Story for Boys	Burt L. Standish		+c
-10978	Hidden Creek	Katharine Newlin Burt		+!
-59336	A New System of Sword Exercise for Infantry	Richard Francis Burton		hz
-71780	Direct methods	Thomson Burtis		+!ae
-74121	Moonlight and moonshine	Thomson Burtis		!alu
-63608	Dick Merriwell's Heroic Players; Or, How the Yale Nine Won the Championship	Burt L. Standish		c
-61349	Frank Merriwell, Jr., in Arizona; or, Clearing a Rival's Record	Burt L. Standish		+a
-63815	Frank Merriwell on the Road; Or, The All-Star Combination	Burt L. Standish		+acu
-10067	The Mystery of the Boule Cabinet: A Detective Story	Burton Egbert Stevenson		+!e
-61853	Frank Merriwell's False Friend; Or, An Investment in Human Nature	Burt L. Standish		+
-64242	The Carcellini Emerald, With Other Tales	Burton Harrison		y
-19867	Frank Merriwell, Junior's, Golden Trail; Or, The Fugitive Professor	Burt L. Standish		+ae
-62719	Frank Merriwell's Support; Or, A Triple Play	Burt L. Standish		+
-17103	The Double Life Of Mr. Alfred Burton	E. Phillips Oppenheim		+
-57298	Scott Burton, Forester	Edward G. Cheyney		
-66728	The Kingmakers	Burton Egbert Stevenson		+!h
-67493	Tales of the Air Mail Pilots	Burt M. McConnell		!ah
-64635	Frank Merriwell's First Job; Or, At the Foot of the Ladder	Burt L. Standish		+
-73850	Frank Merriwell's danger	Burt L. Standish		+ac
-32433	How to See a Play	Richard Burton		d
-73505	Salute	Thomson Burtis		+!a
-73579	Marston and me	Thomson Burtis		!ah
-63752	Frank Merriwell on the Boulevards; Or, Astonishing the Europeans	Burt L. Standish		+a
-66721	At Odds with the Regent: A Story of the Cellamare Conspiracy	Burton Egbert Stevenson		+!ah
-62411	Dick Merriwell's Glory; Or, Friends and Foes	Burt L. Standish		+ac
-63483	Frank Merriwell's Chase; Or, Exciting Times Afloat	Burt L. Standish		+a
-68498	The sky sheriff: The pioneer spirit lives again in the Texas Airplane Patrol	Thomson Burtis		+!a
-69104	Cadets of Gascony: Two stories of old France	Burton Egbert Stevenson		+!ahl
-73536	The Kink	Thomson Burtis		+!ay
-28607	The Road and the Roadside	Burton Willis Potter		h
-62639	Frank Merriwell's Trust; Or, Never Say Die	Burt L. Standish		+
-62930	Dick Merriwell's Backers; Or, Well Worth Fighting For	Burt L. Standish		+
-60709	Burton Island State Park: Guide to the Interpretive Nature Trail and Hiking Trail	Stephen Antil		nt
-61535	Frank Merriwell in Maine; Or, The Lure of 'Way Down East	Burt L. Standish		+acu
-61830	Dick Merriwell's Assurance; Or, In His Brother's Footsteps	Burt L. Standish		+ac
-61908	Scott Burton in the Blue Ridge	Edward G. Cheyney		+
-72013	Lefty o' the bush	Burt L. Standish		+
-75250	Lefty o' the Big League	Burt L. Standish		+
-63024	Dick Merriwell's Fighting Chance; Or, The Split in the Varsity	Burt L. Standish		+a
-65914	Shaming the Speed Limit	Burt L. Standish		+alu
-78570	A mission to Gelele, King of Dahome, Vol. 1 (of 2)	Richard Francis Burton		
-77430	Edward Burton	Henry Wood		
-67901	Frank Merriwell in Europe; or, Working His Way Upward	Burt L. Standish		+a
-62830	The Young Section-Hand	Burton Egbert Stevenson		!a
-71783	Sunshine and shadow, or, Paul Burton's surprise: A romance of the American Revolution	Julia A. Moore		+hl
-61174	Dick Merriwell's Day; Or, Iron Nerve	Burt L. Standish		+
-64347	Frank Merriwell's Prosperity; or, Toil Has Its Reward	Burt L. Standish		+
-29976	Weak on Square Roots	Russell Burton		xy
-60463	Frank Merriwell's Diamond Foes; Or, Straight Over the Plate	Burt L. Standish		+c
-70499	Medium boiled	Thomson Burtis		+!a
-63537	Frank Merriwell's Fun; Or, Fearless and True	Burt L. Standish		+
-37295	Soft Candy for Bees	Burton N. Gates		!s
-57194	Scott Burton on the Range	Edward G. Cheyney		+a
-57147	Scott Burton and the Timber Thieves	Edward G. Cheyney		ae
-70349	When the squadron dropped anchor	Thomson Burtis		+!ah
-71618	Holladayn juttu: Salapoliisiromaani	Burton Egbert Stevenson	fi	!e
-58281	The Burton Holmes Lectures, Volume 1 (of 10)	Burton Holmes		!t
-65760	When Titans Drive	Burt L. Standish		+a
-78180	Gold	Burt Leslie		
-77754	Lefty o' the training camp	Burt L. Standish		
-9057	Unspoken Sermons, Series I., II., and III.	George MacDonald		r
-26760	Memories of Bethany	John R. Macduff		r
-41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		h
-697	The Light Princess	George MacDonald		+cfvx
-9393	A Dish of Orts : Chiefly Papers on the Imagination, and on Shakespeare	George MacDonald		q
-709	The Princess and Curdie	George MacDonald		+cfx
-25358	Bert Lloyd's Boyhood: A Story from Nova Scotia	J. Macdonald Oxley		c
-2370	Sir Gibbie	George MacDonald		
-8913	The Portent and Other Stories	George MacDonald		xy
-26133	Trial of Duncan Terig, alias Clerk, and Alexander Bane Macdonald	Walter Scott		h
-2561	Robert Falconer	George MacDonald		
-5773	Annals of a Quiet Neighbourhood	George MacDonald		
-32262	English Verse: Specimens Illustrating its Principles and History	Raymond MacDonald Alden		o
-5676	A Double Story	George MacDonald		+fx
-76362	Africana; or, the heart of heathen Africa, Volume 1 (of 2): Native customs and beliefs	Duff Macdonald		r
-1953	A Book of Strife in the Form of The Diary of an Old Soul	George MacDonald		+or
-18811	The Light Princess and Other Fairy Stories	George MacDonald		+cfvy
-14453	The Hope of the Gospel	George MacDonald		r
-9301	Ranald Bannerman's Boyhood	George MacDonald		+c
-41105	The Secret of Charlotte Brontë	Frederika Macdonald		bh
-41530	In Search of El Dorado: A Wanderer's Experiences	Alexander MacDonald		at
-7127	Malcolm	George MacDonald		l
-18614	At the Back of the North Wind	Elizabeth Lewis and George MacDonald		+cf
-2433	Donal Grant	George MacDonald		
-9183	Wilfrid Cumbermede	George MacDonald		
-8562	The Seaboard Parish, Complete	George MacDonald		
-18810	Alec Forbes of Howglen	George MacDonald		
-51308	My Strange Rescue, and Other Stories of Sport and Adventure in Canada	J. Macdonald Oxley		acy
-2291	David Elginbrod	George MacDonald		
-7174	The Marquis of Lossie	George MacDonald		
-29143	Pius IX. And His Time	Æneas MacDonell Dawson		bhr
-9984	The poetical works of George MacDonald in two volumes — Volume 2	George MacDonald		+o
-5976	Thomas Wingfold, Curate	George MacDonald		
-9103	Miracles of Our Lord	George MacDonald		r
-14109	Edward MacDowell: A Study	Lawrence Gilman		bj
-56176	Guild Court: A London Story	George MacDonald		
-40670	Makers of Modern Agriculture	William Macdonald		bhs
-8201	Mary Marston	George MacDonald		
-59135	Development of Muslim Theology, Jurisprudence, and Constitutional Theory	Duncan Black MacDonald		hr
-8949	Rampolli	George MacDonald		+o
-74244	The pageant of Parliament, vol. 1 of 2	Michael MacDonagh		h
-29000	The Macdermots of Ballycloran	Anthony Trollope		
-30384	The Day of Sir John Macdonald	Joseph Pope		bh
-5969	What's Mine's Mine — Complete	George MacDonald		
-12387	Paul Faber, Surgeon	George MacDonald		
-49931	A Bullet for Cinderella	John D. MacDonald		+!e
-43249	Our Little Canadian Cousin	Elizabeth Roberts MacDonald		c
-18859	Cross Purposes and The Shadows	George MacDonald		+fx
-19809	The Story of a Dewdrop	John R. Macduff		fv
-8902	The Flight of the Shadow	George MacDonald		+
-8879	There & Back	George MacDonald		+
-55891	The Family on Wheels	J. Macdonald Oxley		acu
-72731	A drunk man looks at the thistle	Hugh MacDiarmid		!o
-8886	A Rough Shaking	George MacDonald		+c
-9155	Heather and Snow	George MacDonald		+
-9096	Weighed and Wanting	George MacDonald		
-6364	Warlock o' Glenwarlock: A Homely Romance	George MacDonald		
-9191	Stephen Archer, and Other Tales	George MacDonald		+y
-19599	Troublous Times in Canada	John A. MacDonald		hz
-25459	The Cities of Refuge: or, The Name of Jesus	John R. Macduff		cr
-15290	Why the Chimes Rang: A Play in One Act	Elizabeth A. McFadden and Raymond MacDonald Alden		!cd
-8924	Home Again	George MacDonald		+
-10375	England's Antiphon	George MacDonald		or
-10578	A Hidden Life and Other Poems	George MacDonald		+o
-13759	Secret Societies: A Discussion of Their Character and Claims	David Macdill and others		hqr
-9543	The poetical works of George MacDonald in two volumes — Volume 1	George MacDonald		+o
-14185	Edward MacDowell: A Great American Tone Poet, His Life and Music	John Fielder Porte		bj
-52001	The Little Child's Book of Divinity	John R. Macduff		cr
-42360	The Hart and the Water-Brooks: a practical exposition of the forty-second Psalm.	John R. Macduff		r
-8944	The Elect Lady	George MacDonald		+
-74822	Our trip to Blunderland: or, grand excursion to Blundertown and back	J. H. A. Macdonald		acu
-10093	Gutta-Percha Willie	George MacDonald		+c
-50916	Evening Incense	John R. Macduff		r
-8955	Far Above Rubies	George MacDonald		l
-51148	Common Denominator	John D. MacDonald		!x
-38950	Fletcher of Madeley	Frederic W. Macdonald		bhr
-9471	The Vicar's Daughter	George MacDonald		
-9154	Salted with Fire	George MacDonald		
-5753	St. George and St. Michael	George MacDonald		h
-8553	The Seaboard Parish Volume 3	George MacDonald		+
-33754	Terry's Trials and Triumphs	J. Macdonald Oxley		h
-28507	The Mind of Jesus	John R. Macduff		r
-76363	Africana; or, the heart of heathen Africa, Volume 2 (of 2): Mission life	Duff Macdonald		hrt
-34907	The Irish on the Somme	Michael MacDonagh		hz
-8929	Adela Cathcart, Volume 2	George MacDonald		
-28547	The Words of Jesus	John R. Macduff		r
-53734	What Christmas Did for Jerusha Grumble	John D. MacDonald		+cd
-33714	The Wreckers of Sable Island	J. Macdonald Oxley		ah
-57244	The Lost Explorers: A Story of the Trackless Desert	Alexander MacDonald		a
-8892	Adela Cathcart, Volume 1	George MacDonald		
-5968	What's Mine's Mine — Volume 3	George MacDonald		+
-8552	The Seaboard Parish Volume 2	George MacDonald		r
-36047	The Red Debt: Echoes from Kentucky	Everett MacDonald		h
-5967	What's Mine's Mine — Volume 2	George MacDonald		
-35495	The Radicalism of Shelley and Its Sources	Daniel J. MacDonald		o
-48726	Diane of Ville Marie: A Romance of French Canada	Blanche Lucile Macdonnell		ahl
-5752	St. George and St. Michael, Volume 3	George MacDonald		h
-5966	What's Mine's Mine — Volume 1	George MacDonald		
-53655	Telephoning to Santa Claus	John D. MacDonald		+cd
-5973	Thomas Wingfold, Curate V1	George MacDonald		
-5974	Thomas Wingfold, Curate V2	George MacDonald		r
-53560	With Rogers on the Frontier: A Story of 1756	J. Macdonald Oxley		ah
-33222	The Irish at the Front	Michael MacDonagh		hz
-38599	The Miracle Songs of Jesus	Wilson MacDonald		!or
-13767	Edward MacDowell, His Work and Ideals	Elizabeth Fry Page		bj
-9968	The Young Woodsman; Or, Life in the Forests of Canada	J. Macdonald Oxley		ac
-27344	The Faithful Promiser	John R. Macduff		+r
-5750	St. George and St. Michael, Volume 1	George MacDonald		h
-5751	St. George and St. Michael, Volume 2	George MacDonald		h
-74438	Albyn; or, Scotland and the future	Hugh MacDiarmid		!h
-8551	The Seaboard Parish Volume 1	George MacDonald		
-35530	Fundamental Peace Ideas including The Westphalian Peace Treaty (1648) and The League Of Nations (1919)	Arthur MacDonald		h
-33740	Ti-Ti-Pu: A Boy of Red River	J. Macdonald Oxley		ah
-5975	Thomas Wingfold, Curate V3	George MacDonald		r
-8943	Adela Cathcart, Volume 3	George MacDonald		
-33722	Donalblane of Darien	J. Macdonald Oxley		ah
-33753	In Paths of Peril: A Boy's Adventures in Nova Scotia	J. Macdonald Oxley		ah
-72462	The rasp	Philip MacDonald		+!e
-59873	The Sword of the King	Ronald MacDonald		h
-57635	A Brief Sketch of the Long and Varied Career of Marshall MacDermott, Esq., J.P. of Adelaide, South Australia	Marshall MacDermott		bhz
-27309	De Reis naar de Maan in 28 dagen en 12 uren	Jules Verne	nl	ax
-31114	Wunderbare Reise des kleinen Nils Holgersson mit den Wildgänsen: Ein Kinderbuch	Selma Lagerlöf	de	ac
-2404	Italienische Reise — Band 1	Johann Wolfgang von Goethe	de	t
-56542	Philipp Reis: Inventor of the Telephone	Silvanus P. Thompson		b
-53322	Reisen in den Philippinen	Fedor Jagor	de	t
-26100	Reisontmoetingen van Joachim Polsbroekerwoud en zijne Vrienden	Bernardus Gewin	nl	au
-27241	Reis-impressies	Louis Couperus	nl	jt
-52353	Um die Erde: Eine Reisebeschreibung	J. Hirschberg	de	t
-22355	Schelmuffskys wahrhaftige, kuriöse und sehr gefährliche Reisebeschreibung zu Wasser und zu Lande	Christian Reuter	de	au
-22773	Reis door Nieuw-Grenada en Venezuela	Jules Crevaux	nl	t
-22492	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 1.	Alexander von Humboldt	de	hnst
-26483	Betuwsche novellen, en Een reisgezelschap	Jacobus Jan Cremer	nl	y
-27775	Des Feldpredigers Schmelzle Reise nach Flätz mit fortgehenden Noten	Jean Paul	de	au
-2405	Italienische Reise — Band 2	Johann Wolfgang von Goethe	de	t
-45840	Historias de Reis e Principes	Alberto Pimentel	pt	h
-23437	Reis naar Merw		nl	t
-17379	Quer Durch Borneo; Erster Teil: Ergebnisse seiner Reisen in den Jahren 1894, 1896-97 und 1898-1900	Anton W. Nieuwenhuis	de	t
-46868	Reise nach dem skandinavischen Norden und der Insel Island im Jahre 1845. Erster Band.	Ida Pfeiffer	de	bt
-48488	Reise durch den Stillen Ozean	Max Buchner	de	at
-17383	Quer Durch Borneo; Zweiter Teil: Ergebnisse seiner Reisen in den Jahren 1894, 1896-97 und 1898-1900	Anton W. Nieuwenhuis	de	at
-16102	Reis in Nepal	Gustave Le Bon	nl	aht
-75888	Quer durch Amerika: Ein Reisetagebuch	Karl August Busch	de	t
-38638	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 4.	Alexander von Humboldt	de	st
-33764	De Reis om de Wereld	Charles Darwin	nl	bst
-73627	Reiswijzer van den A.N.W.B., Toeristen-Bond voor Nederland	H. G. Nieuwenhuijs	nl	+t
-46767	Die Bekanntschaft auf der Reise	Charlotte von Ahlefeld	de	
-28280	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 3.	Alexander von Humboldt	de	nt
-29320	Niels Holgersson's Wonderbare Reis	Selma Lagerlöf and Margaretha Meijboom	nl	cx
-47260	Reise über Indien und China nach Japan.	Richard Eisenstein	de	t
-11318	De reis om de wereld in tachtig dagen	Jules Verne	nl	a
-29507	Reisbrieven uit Afrika en Azië	Aletta H. Jacobs	nl	t
-68251	Van pool tot pool: Mijn 75000 kilometer lange reis verteld aan alle jongens en meisjes	Sven Anders Hedin	nl	at
-12255	The Egyptian Conception of Immortality	George Andrew Reisner		hr
-48587	Die stählerne Mauer: Reise zur deutschen Front, 1915, Zweiter Teil	Ludwig Ganghofer	de	hz
-67700	Auf verbotenen Wegen: Reisen und Abenteuer in Tibet	Arnold Henry Savage Landor	de	aht
-10823	Reise durch England und Schottland	Johanna Schopenhauer	de	t
-55633	Eine Reise nach Freiland	Theodor Hertzka	de	x
-65212	Reisebilder und verschiedene Skizzen	Mark Twain	de	tu
-22481	Een Reis naar het Land van de Cacao en de Suiker	Th. Dufau	nl	hst
-44961	Reise zur deutschen Front, 1915	Ludwig Ganghofer	de	hz
-41439	De onderaardsche reis van Klaas Klim	Ludvig Holberg	nl	x
-40737	Die Reise zum Mars	Hans Dominik	de	x
-12266	Von Haparanda bis San Francisco: Reise-Erinnerungen	Ernst Wasserzieher	de	t
-46624	Dalmatinische Reise	Hermann Bahr	de	+t
-63200	Baron von Münchhausens merkværdige reiser og eventyr	Rudolf Erich Raspe	no	+afuv
-19865	Reis door Nubië	E. Amélineau	nl	ht
-55419	Rund um Süd-Amerika: Reisebriefe	Oskar von Riesemann	de	t
-63601	Im Morgenlicht. Kriegs-, Jagd- und Reise-Erlebnisse in Ostafrika	Hans Paasche	de	aht
-66673	Meine Reise um die Welt. Zweite Abteilung	Mark Twain	de	tu
-19675	Herrn Mahlhubers Reiseabenteuer	Friedrich Gerstäcker	de	au
-65973	Das Weserbergland und der Teutoburger Wald	Oswald Reissert	de	!hnt
-13705	Op reis en thuis: Novellen en schetsen	Justus van Maurik	nl	y
-66742	Uit ou Reisbeskrywinge: Dagverhale en ander letterkundige bronne oor die Kaap	W. Blommaert and S. F. N. Gie	af	h
-48374	Meine Reise nach Siam 1888-1889.	James Camille Samson	de	ht
-14561	Reis naar de Fidsji-eilanden	Gerrit Verschuur	nl	ht
-13346	Reis naar Yucatan	Désiré Charnay	nl	ht
-47547	Reise eines Erdbewohners in den Mars	Carl Ignaz Geiger	de	x
-13236	Een reis naar de Philippijnen	Joseph Montano	nl	ht
-15890	Mein erster Aufenthalt in Marokko und Reise südlich vom Atlas durch die Oasen Draa und Tafilet.	Gerhard Rohlfs	de	t
-56561	In het Hol van den Leeuw: Reisschetsen uit Sovjet-Rusland	J. Fabius	nl	!ht
-41379	Reisherinneringen uit Korea en China	A. von Schmidt auf Altenstadt	nl	t
-7503	Mozart auf der Reise nach Prag	Eduard Mörike	de	
-38980	Reisindrukken in het Oosten	Louis Heldring	nl	hrt
-76913	Van pool tot pool: Tweede reis : van de Noordpool naar den Aequator	Sven Anders Hedin	nl	ht
-47193	Reise nach dem skandinavischen Norden und der Insel Island im Jahre 1845. Zweiter Band.	Ida Pfeiffer	de	t
-69183	Langs den Nijl: Herinneringen eener reis in Egypte		nl	t
-14063	Reis naar de Nieuwe Hebriden en de Salomons-eilanden	Alfred Hagen	nl	ht
-46141	Reise in Südamerika. Erster Band.	Ernst Bibra	de	at
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz
-66437	Meine Reise um die Welt. Erste Abteilung	Mark Twain	de	tu
-36813	Kasperle auf Reisen: Eine lustige Geschichte	Josephine Siebe	de	+c
-15039	Reis in Utah en Arizona	Albert Tissandier	nl	ht
-71453	Reis door Noord Amerika: Gedaan door den Heer Pieter Kalm	Pehr Kalm	nl	st
-75362	Die drei Ostindienfahrer: abentheuerliche Reisegeschichten		de	+at
-76953	Dawid se reis na Groenland	David Binney Putnam	af	!act
-17729	Dagboek van mijne reis door het binnenland van Honduras naar Guatemala	J. van Drielst	nl	t
-26102	Reisjes in Zuid-Vlaanderen	Theodoor Sevens	nl	ht
-22045	La festa dels reis	William Shakespeare	ca	dlu
-13696	Reis door Tunis en Algiers	M. G. Brondgeest	nl	t
-54472	"Rojohoppe" viimene reis: Uussi raumlaissi jaarituksi	Hjalmar Nortamo	fi	a
-47706	Transatlantische Reiseskizzen und Christophorus Bärenhäuter. Zweites Bändchen.	Charles Sealsfield	de	t
-19891	De Reis van Prins Scipio Borghese naar de Hemelsche Bergen	Jules Brocherel	nl	ht
-46154	Reise in Südamerika. Zweiter Band.	Ernst Bibra	de	at
-16755	Reis door Griekenland		nl	t
-28866	Gulliver's Reis Naar Liliput	Otto Ernst Schmidt and Jonathan Swift	nl	x
-19835	Een Reisje door de Republiek Costa-Rica	M. Saillard	nl	t
-77467	Teeth and mouth hygiene	Louis Reiss and William J. Fielding		!
-64483	Reisescizzen und Tagebuchblätter aus Deutsch-Ostafrika	Frieda Bülow	de	bt
-71434	Vom Reisen und Reisen lassen	Gerhard Kaestner	de	i
-68221	Reisen durch die Inselwelt der Südsee	Max Prager	de	ht
-58640	Reise ins heilige Land: Im Jahr 1829	Anton Prokesch von Osten	de	ht
-59718	Udo in England: Eine Reiseerzählung	Marie von Bunsen	de	t
-47698	Transatlantische Reiseskizzen und Christopherus Bärenhäuter. Erstes Bändchen.	Charles Sealsfield	de	tu
-62481	Südliche Reise	Henry Benrath	de	t
-20706	Reisherinneringen van een bestuursambtenaar in Zuid-Celebes	L. M. van Klaveren	nl	ht
-57346	Streifzüge im Süden: Reiseskizzen aus Italien und Tunis	Erich Freund	de	t
-59322	A Life of Napoleon Bonaparte, with a Sketch of Josephine, Empress of the French.	Ida M. Tarbell		bhz
-50859	The Mentor: Joan of Arc, v. 3, Num. 22, Serial No. 98, January 1, 1916	Ida M. Tarbell		bhz
-16577	The Business of Being a Woman	Ida M. Tarbell		
-57555	The early life of Abraham Lincoln:	Ida M. Tarbell		bh
-59763	The Tariff in Our Times	Ida M. Tarbell		hi
-46436	The Rising of the Tide: The Story of Sabinsport	Ida M. Tarbell		
-49822	He Knew Lincoln, and Other Billy Brown Stories	Ida M. Tarbell		+hy
-49810	The Mentor: Napoleon Bonaparte, Serial No. 38	Ida M. Tarbell		bhz
-63699	Madame Roland: A Biographical Study	Ida M. Tarbell		bh
-4390	A History of Greek Art	F. B. Tarbell		hj
-54680	Peacemakers—Blessed and Otherwise	Ida M. Tarbell		h
-26010	Valley of the Croen	Lee Tarbell		+ax
-57536	He Knew Lincoln	Ida M. Tarbell		+bh
-50465	The China of Chiang K'ai-Shek: A Political Study	Paul Myron Anthony Linebarger		!h
-43360	Fotografia senza.... - Notte di neve - La chiacchierina	Roberto Bracco	it	d
-22509	O poeta Chiado	Alberto Pimentel	pt	b
-47440	Der Weltuntergang: Eine Phantasie aus dem Jahre 1900	Vinzenz Chiavacci	de	x
-43175	Ugo Foscolo (1778-1827)	Giuseppe Chiarini	it	b
-15136	Amedeide: Poema eroico	Gabriello Chiabrera	it	fhovz
-31649	Chiaroscuro: Vertellingen tusschen licht en donker	Carel van Nievelt	nl	
-16952	In chiave di baritono	Antonio Ghislanzoni	it	h
-73895	Memorie della vita di Giosue Carducci (1835-1907)	Giuseppe Chiarini	it	b
-75817	The illustrated Tarzan book no. 1: Picturized from the novel Tarzan of the apes	Edgar Rice Burroughs		ax
-75484	Anthropoid apes	Robert Hartmann		hs
-31017	Ivory, Apes and Peacocks	James Huneker		j
-67517	Apes and Monkeys: Their Life and Language	R. L. Garner		ns
-12486	Indian Nullification of the Unconstitutional Laws of Massachusetts Relative to the Marshpee Tribe	William Apess		bh
-10843	The Mental Life of Monkeys and Apes: A Study of Ideational Behavior	Robert Mearns Yerkes		ps
-2354	Note on the Resemblances and Differences in the Structure and the Development of the Brain in Man and Apes	Thomas Henry Huxley and Charles Darwin		s
-57470	Captured by Apes; or, How Philip Garland Became King of Apeland	Harry Prentice		a
-65201	Apes and Angels	Richard Edward Connell		+y
-22168	The golden spears, and other fairy tales	Edmund Leamy		cfvy
-29311	Irish Fairy Tales	Edmund Leamy		fvy
-41034	A Philadelphia Lawyer in the London Courts	Thomas Leaming		h
-42555	By the Barrow River, and Other Stories	Edmund Leamy		fvy
-54809	Warwick, Leamington & Kenilworth: A Sketch-Book	Robert Austin		!hj
-12549	Recollections of a Long Life: An Autobiography	Theodore L. Cuyler		bhr
-44450	The World's Great Sermons, Volume 09: Cuyler to Van Dyke			r
-44842	Three Years in Western China	Alexander Hosie		t
-51850	Hosiery manufacture	William Davis		
-44491	Blackwood's Edinburgh Magazine, Vol. 70, No. 434, December, 1851			eh
-19417	Chambers's Edinburgh Journal, No. 434			
-29068	An Introductorie for to Lerne to Read, To Pronounce, and to Speke French Trewly	Giles Du Wés		+
-40523	Die Osternacht. Erste Abtheilung	Leopold Schefer	de	+
-40524	Die Osternacht. Zweite Abtheilung	Leopold Schefer	de	d
-50985	A Treatise on Acupuncturation	James Morss Churchill		
-49189	Viisi viikkoa ilmapallossa	Jules Verne	fi	ahx
-74965	Päivä Veronassa ja viikko Venetsiassa	Hilda Maria Käkikoski	fi	t
-53657	Mnää ja Tasala Vilkk ja Hakkri Iiro: Raumlaissi jaarituksi	Hjalmar Nortamo	fi	u
-19030	Puphejmo: Dramo en tri aktoj	Henrik Ibsen	eo	!d
-23357	Miss Mehetabel's Son	Thomas Bailey Aldrich		
-78275	L'Égypte contemporaine de Méhémet-Ali à Saïd Pacha	Paul Merruau	fr	
-17131	The Colonel of the Red Huzzars	John Reed Scott		+ahl
-44372	Valkoinen armeija Antrean rintamalla	Aarne Sihvo	fi	!hz
-76680	Kertomuksia Etelä-Pohjanmaalta	Matti Rinta	fi	y
-76488	Tykkimiehen muistelmia Karjalan rintamalta	Aarno Karimo	fi	bhz
+4488	The Amazing Marriage — Complete	George Meredith		l	
+2440	The Naturalist on the River Amazons	Henry Walter Bates		nst	2
+19209	The Andes and the Amazon; Or, Across the Continent of South America	James Orton		nst	17
+55540	The North-West Amazons: Notes of some months spent among cannibal tribes	Thomas Whiffen		ht	7
+57756	Exploration of the Valley of the Amazon, Part 1 (of 2)	William Lewis Herndon and Lardner Gibbon		ht	
+53177	Travels on the Amazon	Alfred Russel Wallace		nst	
+41581	Amazing Grace, Who Proves That Virtue Has Its Silver Lining	Kate Trimble Sharber		l	
+48613	Across the Andes: A tale of wandering days among the mountains of Bolivia and the jungles of the upper Amazon	Charles Johnson Post		at	4
+1590	The Amazing Interlude	Mary Roberts Rinehart		+!h	
+49887	Pensées d'une amazone	Natalie Clifford Barney	fr	!	
+71436	A narrative of travels on the Amazon and Rio Negro,: with an account of the native tribes, and observations on…	Alfred Russel Wallace		hnst	3
+47479	Le massacre des amazones: études critiques sur deux cents bas-bleus contemporains	Han Ryner	fr		
+75473	Brazil, the land of rubber: At the third international rubber and allied trades exhibition, New York, 1912	Exposição internacioncal de borracha de New York Brazil. Commissão and Associação Comercial do Amazonas		hij	4
+57771	Exploration of the Valley of the Amazon, Part 2 (of 2)	William Lewis Herndon and Lardner Gibbon		hnt	2
+49989	The Lost Mine of the Amazon: A Hal Keen Mystery Story	Percy Keese Fitzhugh		+ae	
+48330	Ferdinand of Bulgaria: The Amazing Career of a Shoddy Czar			bh	
+49746	Motor Matt in Brazil; or, Under The Amazon	Stanley R. Matthews		+a	
+32664	Black Amazon of Mars	Leigh Brackett		+!ax	
+64433	The Amazing Emperor Heliogabalus	John Stuart Hay		h	
+41104	The amazing Argentine: a new land of enterprise	John Foster Fraser		ht	6
+21385	On the Banks of the Amazon	William Henry Giles Kingston		a	
+24814	The Forest Exiles: The Perils of a Peruvian Family in the Wilds of the Amazon	Mayne Reid		a	
+74382	Up the Amazon and Madeira rivers, through Bolivia and Peru	Edward D. Mathews		ht	3
+14898	In the Amazon Jungle: Adventures in Remote Parts of the Upper Amazon River, Including a Sojourn Among Cannibal…	Algot Lange		abt	
+39933	The Amazing Inheritance	Frances R. Sterrett		+al	
+59589	10 Luscious New Cakes, Made by Spry's Amazing New One-Bowl Method	Lever Brothers Company		k	
+70075	Palm trees of the Amazon and their uses	Alfred Russel Wallace		nst	7
+50102	The River Motor Boat Boys on the Amazon; Or, The Secret of Cloud Island	Harry Gordon		+ac	
+74678	Unter Wilden am Amazonas: Forschungen und Abenteuer bei Kopfjägern und Menschenfressern	Charles W. Domville-Fife	de	!aht	11
+32544	The Golden Amazons of Venus	John Murray Reynolds		+!ax	
+4486	The Amazing Marriage — Volume 4	George Meredith		+	
+70981	The romance of excavation: A record of the amazing discoveries in Egypt, Assyria, Troy, Crete, etc.	David Masters		!ah	4
+77361	Adrift on the Amazon	Leo E. Miller			
+4484	The Amazing Marriage — Volume 2	George Meredith		+	
+4483	The Amazing Marriage — Volume 1	George Meredith		l	
+56876	New Amazonia: A Foretaste of the Future	George Corbett		x	
+63522	The Amazing City	John Frederick Macdonald		t	
+4485	The Amazing Marriage — Volume 3	George Meredith			
+67866	The Wolf-Men: A Tale of Amazing Adventure in the Under-World	David Franklin Powell		ax	
+4487	The Amazing Marriage — Volume 5	George Meredith			
+62418	The Amazing Years	W. Pett Ridge		h	
+28005	Van de Ganges naar den Amazonenstroom	Ernst Weber	nl	t	
+78687	The coming of the Amazons: A satiristic speculation on the scientific future of civilization	Owen Johnson			
+31585	The Amazing Mrs. Mimms	David C. Knight		!x	
+33326	Die Amazone	Kasimir Edschmid	de	+!h	
+70841	Robinson Crusoe	Daniel Defoe		a	5
+11866	The Life and Most Surprising Adventures of Robinson Crusoe, of York, Mariner (1801)	Daniel Defoe		a	
+6032	Memoirs or Chronicle of the Fourth Crusade and the Conquest of Constantinople	Geoffroi de Villehardouin		h	
+26671	The Boy Crusaders: A Story of the Days of Louis IX.	John G. Edgar		ah	
+39904	The Life of Crustacea	W. T. Calman		ns	14
+12623	The Life and Adventures of Robinson Crusoe (1808)	Daniel Defoe		a	
+561	The Further Adventures of Robinson Crusoe	Daniel Defoe		a	
+5779	The Crushed Flower, and Other Stories	Leonid Andreyev		+y	
+49104	The History of the Crusades (vol. 1 of 3)	J. Fr. Michaud		h	
+22309	An American Robinson Crusoe for American Boys and Girls	Samuel B. Allison		+ac	
+11239	The Life and Adventures of Robinson Crusoe of York, Mariner, Volume 1	Daniel Defoe		a	
+24915	Voyages et Aventures Surprenantes de Robinson Crusoé	Daniel Defoe	fr	a	16
+40429	Robinson Crusoe's Money;	David Ames Wells		i	
+68092	Cargoes for Crusoes	Grant M. Overton			
+2899	The Agrarian Crusade: A Chronicle of the Farmer in Politics	Solon J. Buck		!h	
+67907	Robinson Crusoe, Told to the Children by John Lang	Daniel Defoe		ac	
+52085	Half hours with the lower animals: protozoans, sponges, corals, shells, insects, and crustaceans	Charles Frederick Holder		ns	
+6936	Robinson Crusoe — in Words of One Syllable	Daniel Defoe and Lucy Aikin		+ac	
+46128	Perseverance Island; Or, The Robinson Crusoe of the Nineteenth Century	Douglas Frazar		a	
+44115	Lady Sybil's Choice: A Tale of the Crusades	Emily Sarah Holt		+h	
+47648	Geology: The Science of the Earth's Crust	William J. Miller		!s	6
+49167	The History of the Crusades (vol. 3 of 3)	J. Fr. Michaud		hz	
+72852	The age of the crusades	James M. Ludlow		hz	
+72813	The family Robinson Crusoe: or, journal of a father shipwrecked, with his wife and children, on an uninhabited…	Johann David Wyss		ac	2
+41549	"God Wills It!" A Tale of the First Crusade.	William Stearns Davis		+ah	
+12308	Winning His Spurs: A Tale of the Crusades	G. A. Henty		ah	
+49118	The History of the Crusades (vol. 2 of 3)	J. Fr. Michaud		hz	
+21728	The Dog Crusoe and his Master	R. M. Ballantyne		ac	
+3034	The Anti-Slavery Crusade: A Chronicle of the Gathering Storm	Jesse Macy		h	
+38705	Robinson Crusoe (I/II)	Daniel Defoe	fr	a	
+45397	A Boy Crusoe; or, The Golden Treasure of the Virgin Islands	Allan Eric		ac	
+40764	Barty Crusoe and His Man Saturday	Frances Hodgson Burnett		+ac	2
+39918	Crusoe's Island: A Ramble in the Footsteps of Alexander Selkirk	J. Ross Browne		at	8
+50732	Rebilius Cruso: Robinson Crusoe, in Latin; a book to lighten tedium to a learner	Daniel Defoe	la		
+47780	The Story of the Crusades	E. M. Wilmot-Buxton		h	2
+57964	Aventures surprenantes de Robinson Crusoé	Daniel Defoe	fr	a	13
+37652	The Nameless Island: A Story of Some Modern Robinson Crusoes	Percy F. Westerman		+!a	
+60344	Robinson Crusoe's Reisen, wunderbare Abenteuer und Erlebnisse	Daniel Defoe	de	a	5
+38706	Robinson Crusoe (II/II)	Daniel Defoe	fr	a	
+8382	Canadian Crusoes: A Tale of the Rice Lake Plains	Catharine Parr Strickland Traill		ac	
+41429	Het leven en de lotgevallen van Robinson Crusoe, t. 2	Daniel Defoe	nl	a	10
+13354	The Boy Knight: A Tale of the Crusades	G. A. Henty		ah	
+39720	The Abolition Crusade and Its Consequences: Four Periods of American History	Hilary A. Herbert		hz	
+41427	Het leven en de lotgevallen van Robinson Crusoe, t. 1	Daniel Defoe	nl	a	11
+11441	The Solitary of Juan Fernandez, or the Real Robinson Crusoe	X.-B. Saintine		ah	
+37903	The Girl Crusoes: A Story of the South Seas	Herbert Strang		+ac	
+7799	An American Robinson Crusoe	Daniel Defoe		+ac	
+73030	Robinson Crusoëus	Joachim Heinrich Campe and Daniel Defoe	la	a	
+39701	Heroines of the Crusades	C. A. Bloss		bh	
+10929	The Dog Crusoe and His Master: A Story of Adventure in the Western Prairies	R. M. Ballantyne		a	
+78333	The geographical lore of the time of the Crusades: A study in the history of medieval science and tradition in…	John Kirtland Wright		!	11
+74851	The story of Robinson Crusoe in Latin: Adapted from Daniel Defoe's famous book [or rather, translated from…	Joachim Heinrich Campe and Daniel Defoe	la	ac	
+48387	Robinson Crusoe	Daniel Defoe	fi	a	
+49442	Crusoe in New York, and other tales	Edward Everett Hale		+ay	
+5252	The voyage of Verrazzano: a chapter in the early history of maritime discovery in America	Henry Cruse Murphy		h	
+70639	The life and adventures of Alexander Selkirk, the real Robinson Crusoe: A narrative founded on facts. History…	John Howell		abh	5
+17618	Jethou; or, Crusoe Life in the Channel Isles	Ernest R. Suffling		a	3
+2471	The Crusade of the Excelsior	Bret Harte		a	
+12523	Crusaders of New France	William Bennett Munro		!h	
+70016	A new Robinson Crusoe	W. L. Alden		+au	3
+24666	The Voyages of the "Ranger" and "Crusader"	William Henry Giles Kingston		ah	
+11997	Crusoes of the Frozen North	Gordon Stables		+ac	
+33114	The Iron Pincers; or, Mylio and Karvel: A Tale of the Albigensian Crusades	Eugène Sue		h	
+72051	The pearl divers and Crusoes of the Sargasso Sea	Gordon Stables		a	
+32535	Puss Junior and Robinson Crusoe	David Cory		+!acf	
+28525	Het Geld van Robinson Crusoe	David Ames Wells	nl	i	
+6350	Via Crucis: A Romance of the Second Crusade	F. Marion Crawford		hl	
+16476	The Rover Boys on Land and Sea: The Crusoes of Seven Islands	Edward Stratemeyer		+ac	
+66196	The Enchanted Crusade	Robert W. Krepps		+!ahx	
+23071	The Rival Crusoes	William Henry Giles Kingston		a	
+3696	The Prince and the Page: A Story of the Last Crusade	Charlotte M. Yonge		h	
+32311	A Soldier's Trial: An Episode of the Canteen Crusade	Charles King		h	
+34849	The Rival Crusoes; Or, The Ship Wreck	Agnes Strickland		a	
+64313	Beneath the Red World's Crust	Erik Fennel		+x	
+72094	Robinson Crusoe, Jr.: A story for little folks	Oliver Optic		+ac	
+60171	Vahram's chronicle of the Armenian kingdom in Cilicia, during the time of the Crusades.	Vahram		hz	
+72100	Geological facts; or, the crust of the earth, what it is, and what are its uses	W. G. Barrett		rs	11
+67761	Stories from the Crusades	Janet Harvey Kelman		+!h	
+63520	An American Crusader at Verdun	Philip Sidney Rice		bhz	
+79024	Theophano: the crusade of the tenth century : a novel	Frederic Harrison			
+59011	The Last Crusade	George H. Smith		+!xz	
+77878	History of the Woman's Temperance Crusade	Annie Wittenmyer			
+77173	The crusades	George W. Cox			
+33838	Descripção de algumas especies novas ou pouco conhecidas de crustaceos	Felix Antonio de Brito Capello	fr	s	
+78588	Personal reminiscences of a great crusade	Josephine Elizabeth Grey Butler			
+25316	Frank Merriwell's Son; Or, A Chip Off the Old Block	Burt L. Standish		+ac	
+22571	Frank Merriwell's Bravery	Burt L. Standish		+ae	
+21958	Frank Merriwell's Races	Burt L. Standish		+a	
+59584	Ultima Thule; or, A Summer in Iceland. vol. 1/2	Richard Francis Burton		t	9
+2621	The Home Book of Verse — Volume 3	Burton Egbert Stevenson		!o	
+22265	Frank Merriwell's Cruise	Burt L. Standish		+a	
+6886	First Footsteps in East Africa	Richard Francis Burton		aht	
+57208	The Jew, The Gypsy and El Islam	Richard Francis Burton		hr	
+4315	The Life of Sir Richard Burton	Thomas Wright		bt	
+42844	Life and Correspondence of David Hume, Volume 2	John Hill Burton		bhq	
+35538	The Squatter and the Don	María Amparo Ruiz de Burton		hl	
+66791	The City of the Saints, and Across the Rocky Mountains to California	Richard Francis Burton		ht	7
+4657	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 1	Richard Francis Burton		ht	
+2622	The Home Book of Verse — Volume 4	Burton Egbert Stevenson		!o	
+42843	Life and Correspondence of David Hume, Volume 1	John Hill Burton		bq	
+69270	Zanzibar; city, island, and coast. Vol. 1 (of 2)	Richard Francis Burton		ht	2
+4658	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 2	Richard Francis Burton		ht	
+54846	The Life of Captain Sir Richard F. Burton, volume 2 (of 2)	Isabel Burton		bht	
+54578	The Life of Captain Sir Richard F. Burton, volume 1 (of 2)	Isabel Burton		b	2
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy	7
+5760	Two Trips to Gorilla Land and the Cataracts of the Congo, Volume 1	Richard Francis Burton		t	
+3037	The Age of Big Business: A Chronicle of the Captains of Industry	Burton Jesse Hendrick		hi	
+38587	The Victory At Sea	William Sowden Sims and Burton Jesse Hendrick		hz	
+52194	Bob Burton; or, The Young Ranchman of the Missouri	Horatio Alger		+a	
+50569	Herakles, the Hero of Thebes, and Other Heroes of the Myth	Mary E. Burt and Zénaïde A. Ragozin		cfv	
+22136	The Book-Hunter	John Hill Burton		b	
+24200	American Men of Mind	Burton Egbert Stevenson		!bh	
+66812	The Lake Regions of Central Africa: A Picture of Exploration, Vol. 1	Richard Francis Burton		bht	4
+59585	Ultima Thule; or, A Summer in Iceland. vol. 2/2	Richard Francis Burton		t	6
+8821	To The Gold Coast for Gold: A Personal Narrative. Vol. I	Richard Francis Burton and Verney Lovett Cameron		ht	
+7111	The Land of Midian (Revisited) — Volume 1	Richard Francis Burton		ast	
+41737	Burton of the Flying Corps	Herbert Strang		+ae	2
+5761	Two Trips to Gorilla Land and the Cataracts of the Congo, Volume 2	Richard Francis Burton		ht	
+639	The God-Idea of the Ancients; Or, Sex in Religion	Eliza Burt Gamble		hr	
+49494	Latter-Day Sweethearts	Burton Harrison		l	
+66813	The Lake Regions of Central Africa: A Picture of Exploration, Vol. 2	Richard Francis Burton		t	6
+47815	Francisco the Filipino	Burtis McGie Little		c	5
+42049	Frank Merriwell's Champions; Or, All in the Game	Burt L. Standish		+ac	
+25835	The Branding Iron	Katharine Newlin Burt		+!	
+17017	The Life and Letters of Walter H. Page, Volume I	Burton Jesse Hendrick		bh	
+41656	Tom Moore: An Unhistorical Romance	Theodore Burt Sayre		+l	
+6036	The Kasîdah of Hâjî Abdû El-Yezdî	Richard Francis Burton		oq	
+39433	Frank Merriwell's Backers; Or, The Pride of His Friends	Burt L. Standish		+a	
+41996	Frank Merriwell's Athletes; Or, The Boys Who Won	Burt L. Standish		+a	
+8556	The History of England from the Norman Conquest to the Death of John (1066-1216)	George Burton Adams		h	
+6402	The romance of Isabel Lady Burton: The story of her life. Volume II	Isabel Burton and W. H. Wilkins		bht	
+41591	A Virginia Cousin, & Bar Harbor Tales	Burton Harrison		ly	
+46774	The Mission of Poubalov	Frederick R. Burton			
+16508	American Men of Action	Burton Egbert Stevenson		!bh	
+7113	The Land of Midian (Revisited) — Volume 2	Richard Francis Burton		t	
+18506	To The Gold Coast for Gold: A Personal Narrative. Vol. II	Richard Francis Burton and Verney Lovett Cameron		ht	
+17018	The Life and Letters of Walter H. Page, Volume II	Burton Jesse Hendrick		bhz	
+40262	Frank Merriwell's Triumph; Or, The Disappearance of Felicia	Burt L. Standish		+a	
+70032	Zanzibar; city, island, and coast. Vol. 2 (of 2)	Richard Francis Burton		ht	
+14492	Notable Women of Modern China	Margaret E. Burton		!bh	5
+10904	Frank Merriwell's Nobility; Or, The Tragedy of the Ocean Tramp	Burt L. Standish		+a	
+11115	Frank Merriwell at Yale; Or, Freshman Against Freshman	Burt L. Standish		+ac	
+50090	The Red Lady	Katharine Newlin Burt		+!e	
+43935	William E. Burton: Actor, Author, and Manager	William L. Keese		bd	3
+29629	The Destroyer: A Tale of International Intrigue	Burton Egbert Stevenson		+!e	
+41827	Dick Merriwell Abroad; Or, The Ban of the Terrible Ten	Burt L. Standish		+a	
+41866	Dick Merriwell's Trap; Or, The Chap Who Bungled	Burt L. Standish		+ac	
+60219	The Sexes in Science and History	Eliza Burt Gamble		hq	
+17864	Memories of Childhood's Slavery Days	Annie L. Burton		bh	
+52649	Traitor and True: A Romance	John Bloundelle-Burton		hl	
+41879	Dick Merriwell's Pranks; Or, Lively Times in the Orient	Burt L. Standish		+au	
+39856	Expositor's Bible: The Gospel of St Luke	Henry Burton		r	
+38429	Frank Merriwell's Alarm; Or, Doing His Best	Burt L. Standish		+a	
+55624	The Young Train Dispatcher	Burton Egbert Stevenson		+!a	
+13372	The Gloved Hand	Burton Egbert Stevenson		+!e	
+37348	The Old-Fashioned Fairy Book	Burton Harrison		cfvy	3
+52979	The Sword of Gideon	John Bloundelle-Burton		ahl	6
+52826	Deficiency and Delinquency: An Interpretation of Mental Testing	James Burt Miner		p	
+52102	Across the Salt Seas: A Romance of the War of Succession	John Bloundelle-Burton		ahl	
+52548	The Seafarers	John Bloundelle-Burton		al	
+34100	Lefty Locke, pitcher-manager	Burt L. Standish		+	
+52586	Clash of Arms: A Romance	John Bloundelle-Burton		hl	
+24102	Owen Clancy's Happy Trail; Or, The Motor Wizard in California	Burt L. Standish		+au	
+34394	The Boy Scouts of Bob's Hill	Charles Pierce Burton		+ac	
+41007	The Ku Klux Klan	Annie Cooper Burton		h	
+19402	Frank Merriwell's Reward	Burt L. Standish		+ac	
+19672	The Holladay case: a tale	Burton Egbert Stevenson		+!e	
+55463	Owen Clancy's Run of Luck; or, The Motor Wizard in the Garage	Burt L. Standish		+a	
+67003	Wanderings in Three Continents	Richard Francis Burton		t	
+52970	Servants of Sin: A Romance	John Bloundelle-Burton		hl	
+69112	The quest for the rose of Sharon	Burton Egbert Stevenson		+!a	
+30261	Claire: The Blind Love of a Blind Hero, by a Blind Author	Leslie Burton Blades		+l	
+52956	A Bitter Heritage: A Modern Story of Love and Adventure	John Bloundelle-Burton		ahl	
+19502	Frank Merriwell's Chums	Burt L. Standish		+ac	
+21450	Ben Burton: Born and Bred at Sea	William Henry Giles Kingston		a	
+56278	Frank Merriwell's Endurance; or, A Square Shooter	Burt L. Standish		+	
+52957	The Land of Bondage: A Romance	John Bloundelle-Burton		l	
+62917	Tommy Remington's Battle	Burton Egbert Stevenson		+!c	
+64407	Dick Merriwell's Aëro Dash; Or, Winning Above the Clouds	Burt L. Standish		+a	
+55880	The Young Train Master	Burton Egbert Stevenson		+!a	
+71804	The romance of Isabel Lady Burton: The story of her life. Volume I	Isabel Burton and W. H. Wilkins		b	2
+7520	Snow-Blind	Katharine Newlin Burt		+!	
+12736	Masters of the English Novel: A Study of Principles and Personalities	Richard Burton			
+78571	A mission to Gelele, King of Dahome, Vol. 2 (of 2)	Richard Francis Burton			
+35926	The Girl from Alsace	Burton Egbert Stevenson		+!hlz	
+69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		t	
+76584	Lefty o' the Blue Stockings	Burt L. Standish		+c	
+35529	The Charm of Ireland	Burton Egbert Stevenson		!t	13
+61558	Frank Merriwell's Strong Arm; Or, Saving an Enemy	Burt L. Standish		+ac	
+69105	The path of honor: A tale of the war in the Bocage	Burton Egbert Stevenson		+!hl	
+10094	A Soldier of Virginia: A Tale of Colonel Washington and Braddock's Defeat	Burton Egbert Stevenson		!h	
+38610	Frank Merriwell's New Comedian; Or, The Rise of a Star	Burt L. Standish		+a	
+35247	That Affair at Elizabeth	Burton Egbert Stevenson		+!el	
+52209	The Silent Shore: A Romance	John Bloundelle-Burton		l	
+62421	Frank Merriwell, Jr.'s, Helping Hand; Or, Fair Play and No Favors	Burt L. Standish		+ac	
+52733	Denounced: A Romance	John Bloundelle-Burton		hl	
+64123	Frank Merriwell's Own Company; Or, Barnstorming in the Middle West	Burt L. Standish		+au	
+52210	The Hispaniola Plate (1683-1893)	John Bloundelle-Burton		+ah	
+69289	Little comrade: a tale of the great war	Burton Egbert Stevenson		+!hz	
+11883	Entertaining Made Easy	Emily Rose Burt			
+52781	Fortune's My Foe: A Romance	John Bloundelle-Burton		ahl	
+71945	Frank Merriwell's brother: Or, The greatest triumph of all	Burt L. Standish		+au	
+10397	Affairs of State	Burton Egbert Stevenson		+!au	
+35127	Frank Merriwell's Return to Yale	Burt L. Standish		+	
+46456	Mysterium Arcae Boulé	Burton Egbert Stevenson	la	!e	
+62072	Frank Merriwell's Marriage; Or, Inza's Happiest Day	Burt L. Standish		+	
+62829	Frank Merriwell's Setback; Or, True Pluck Welcomes Defeat	Burt L. Standish		+aclu	
+19597	National character: A Thanksgiving discourse	N. C. Burt		hr	
+33643	In the Day of Adversity	John Bloundelle-Burton		h	
+67397	The Rockspur Eleven: A Fine Football Story for Boys	Burt L. Standish		+c	
+10978	Hidden Creek	Katharine Newlin Burt		+!	
+59336	A New System of Sword Exercise for Infantry	Richard Francis Burton		hz	
+71780	Direct methods	Thomson Burtis		+!ae	
+74121	Moonlight and moonshine	Thomson Burtis		!alu	
+63608	Dick Merriwell's Heroic Players; Or, How the Yale Nine Won the Championship	Burt L. Standish		c	
+61349	Frank Merriwell, Jr., in Arizona; or, Clearing a Rival's Record	Burt L. Standish		+a	
+63815	Frank Merriwell on the Road; Or, The All-Star Combination	Burt L. Standish		+acu	
+10067	The Mystery of the Boule Cabinet: A Detective Story	Burton Egbert Stevenson		+!e	
+61853	Frank Merriwell's False Friend; Or, An Investment in Human Nature	Burt L. Standish		+	
+64242	The Carcellini Emerald, With Other Tales	Burton Harrison		y	
+19867	Frank Merriwell, Junior's, Golden Trail; Or, The Fugitive Professor	Burt L. Standish		+ae	
+62719	Frank Merriwell's Support; Or, A Triple Play	Burt L. Standish		+	
+17103	The Double Life Of Mr. Alfred Burton	E. Phillips Oppenheim		+	
+57298	Scott Burton, Forester	Edward G. Cheyney			
+66728	The Kingmakers	Burton Egbert Stevenson		+!h	
+67493	Tales of the Air Mail Pilots	Burt M. McConnell		!ah	3
+64635	Frank Merriwell's First Job; Or, At the Foot of the Ladder	Burt L. Standish		+	
+73850	Frank Merriwell's danger	Burt L. Standish		+ac	
+32433	How to See a Play	Richard Burton		d	
+73505	Salute	Thomson Burtis		+!a	
+73579	Marston and me	Thomson Burtis		!ah	
+63752	Frank Merriwell on the Boulevards; Or, Astonishing the Europeans	Burt L. Standish		+a	
+66721	At Odds with the Regent: A Story of the Cellamare Conspiracy	Burton Egbert Stevenson		+!ah	
+62411	Dick Merriwell's Glory; Or, Friends and Foes	Burt L. Standish		+ac	
+63483	Frank Merriwell's Chase; Or, Exciting Times Afloat	Burt L. Standish		+a	
+68498	The sky sheriff: The pioneer spirit lives again in the Texas Airplane Patrol	Thomson Burtis		+!a	
+69104	Cadets of Gascony: Two stories of old France	Burton Egbert Stevenson		+!ahl	
+73536	The Kink	Thomson Burtis		+!ay	
+28607	The Road and the Roadside	Burton Willis Potter		h	
+62639	Frank Merriwell's Trust; Or, Never Say Die	Burt L. Standish		+	
+62930	Dick Merriwell's Backers; Or, Well Worth Fighting For	Burt L. Standish		+	
+60709	Burton Island State Park: Guide to the Interpretive Nature Trail and Hiking Trail	Stephen Antil		nt	3
+61535	Frank Merriwell in Maine; Or, The Lure of 'Way Down East	Burt L. Standish		+acu	
+61830	Dick Merriwell's Assurance; Or, In His Brother's Footsteps	Burt L. Standish		+ac	
+61908	Scott Burton in the Blue Ridge	Edward G. Cheyney		+	
+72013	Lefty o' the bush	Burt L. Standish		+	
+75250	Lefty o' the Big League	Burt L. Standish		+	
+63024	Dick Merriwell's Fighting Chance; Or, The Split in the Varsity	Burt L. Standish		+a	
+65914	Shaming the Speed Limit	Burt L. Standish		+alu	
+78570	A mission to Gelele, King of Dahome, Vol. 1 (of 2)	Richard Francis Burton			
+77430	Edward Burton	Henry Wood			
+67901	Frank Merriwell in Europe; or, Working His Way Upward	Burt L. Standish		+a	
+62830	The Young Section-Hand	Burton Egbert Stevenson		!a	
+71783	Sunshine and shadow, or, Paul Burton's surprise: A romance of the American Revolution	Julia A. Moore		+hl	
+61174	Dick Merriwell's Day; Or, Iron Nerve	Burt L. Standish		+	
+64347	Frank Merriwell's Prosperity; or, Toil Has Its Reward	Burt L. Standish		+	
+29976	Weak on Square Roots	Russell Burton		xy	
+60463	Frank Merriwell's Diamond Foes; Or, Straight Over the Plate	Burt L. Standish		+c	
+70499	Medium boiled	Thomson Burtis		+!a	
+63537	Frank Merriwell's Fun; Or, Fearless and True	Burt L. Standish		+	
+37295	Soft Candy for Bees	Burton N. Gates		!s	
+57194	Scott Burton on the Range	Edward G. Cheyney		+a	
+57147	Scott Burton and the Timber Thieves	Edward G. Cheyney		ae	
+70349	When the squadron dropped anchor	Thomson Burtis		+!ah	
+71618	Holladayn juttu: Salapoliisiromaani	Burton Egbert Stevenson	fi	!e	
+58281	The Burton Holmes Lectures, Volume 1 (of 10)	Burton Holmes		!t	23
+65760	When Titans Drive	Burt L. Standish		+a	
+78180	Gold	Burt Leslie			
+77754	Lefty o' the training camp	Burt L. Standish			
+9057	Unspoken Sermons, Series I., II., and III.	George MacDonald		r	
+26760	Memories of Bethany	John R. Macduff		r	
+41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		h	
+697	The Light Princess	George MacDonald		+cfvx	
+9393	A Dish of Orts : Chiefly Papers on the Imagination, and on Shakespeare	George MacDonald		q	
+709	The Princess and Curdie	George MacDonald		+cfx	
+25358	Bert Lloyd's Boyhood: A Story from Nova Scotia	J. Macdonald Oxley		c	
+2370	Sir Gibbie	George MacDonald			
+8913	The Portent and Other Stories	George MacDonald		xy	
+26133	Trial of Duncan Terig, alias Clerk, and Alexander Bane Macdonald	Walter Scott		h	
+2561	Robert Falconer	George MacDonald			
+5773	Annals of a Quiet Neighbourhood	George MacDonald			
+32262	English Verse: Specimens Illustrating its Principles and History	Raymond MacDonald Alden		o	
+5676	A Double Story	George MacDonald		+fx	
+76362	Africana; or, the heart of heathen Africa, Volume 1 (of 2): Native customs and beliefs	Duff Macdonald		r	
+1953	A Book of Strife in the Form of The Diary of an Old Soul	George MacDonald		+or	
+18811	The Light Princess and Other Fairy Stories	George MacDonald		+cfvy	
+14453	The Hope of the Gospel	George MacDonald		r	
+9301	Ranald Bannerman's Boyhood	George MacDonald		+c	7
+41105	The Secret of Charlotte Brontë	Frederika Macdonald		bh	
+41530	In Search of El Dorado: A Wanderer's Experiences	Alexander MacDonald		at	2
+7127	Malcolm	George MacDonald		l	
+18614	At the Back of the North Wind	Elizabeth Lewis and George MacDonald		+cf	
+2433	Donal Grant	George MacDonald			
+9183	Wilfrid Cumbermede	George MacDonald			
+8562	The Seaboard Parish, Complete	George MacDonald			
+18810	Alec Forbes of Howglen	George MacDonald			
+51308	My Strange Rescue, and Other Stories of Sport and Adventure in Canada	J. Macdonald Oxley		acy	2
+2291	David Elginbrod	George MacDonald			
+7174	The Marquis of Lossie	George MacDonald			
+29143	Pius IX. And His Time	Æneas MacDonell Dawson		bhr	
+9984	The poetical works of George MacDonald in two volumes — Volume 2	George MacDonald		+o	
+5976	Thomas Wingfold, Curate	George MacDonald			
+9103	Miracles of Our Lord	George MacDonald		r	
+14109	Edward MacDowell: A Study	Lawrence Gilman		bj	
+56176	Guild Court: A London Story	George MacDonald			
+40670	Makers of Modern Agriculture	William Macdonald		bhs	
+8201	Mary Marston	George MacDonald			
+59135	Development of Muslim Theology, Jurisprudence, and Constitutional Theory	Duncan Black MacDonald		hr	
+8949	Rampolli	George MacDonald		+o	
+74244	The pageant of Parliament, vol. 1 of 2	Michael MacDonagh		h	
+29000	The Macdermots of Ballycloran	Anthony Trollope			
+30384	The Day of Sir John Macdonald	Joseph Pope		bh	
+5969	What's Mine's Mine — Complete	George MacDonald			
+12387	Paul Faber, Surgeon	George MacDonald			
+49931	A Bullet for Cinderella	John D. MacDonald		+!e	
+43249	Our Little Canadian Cousin	Elizabeth Roberts MacDonald		c	
+18859	Cross Purposes and The Shadows	George MacDonald		+fx	
+19809	The Story of a Dewdrop	John R. Macduff		fv	
+8902	The Flight of the Shadow	George MacDonald		+	
+8879	There & Back	George MacDonald		+	
+55891	The Family on Wheels	J. Macdonald Oxley		acu	
+72731	A drunk man looks at the thistle	Hugh MacDiarmid		!o	
+8886	A Rough Shaking	George MacDonald		+c	3
+9155	Heather and Snow	George MacDonald		+	
+9096	Weighed and Wanting	George MacDonald			
+6364	Warlock o' Glenwarlock: A Homely Romance	George MacDonald			4
+9191	Stephen Archer, and Other Tales	George MacDonald		+y	
+19599	Troublous Times in Canada	John A. MacDonald		hz	
+25459	The Cities of Refuge: or, The Name of Jesus	John R. Macduff		cr	
+15290	Why the Chimes Rang: A Play in One Act	Elizabeth A. McFadden and Raymond MacDonald Alden		!cd	
+8924	Home Again	George MacDonald		+	
+10375	England's Antiphon	George MacDonald		or	
+10578	A Hidden Life and Other Poems	George MacDonald		+o	
+13759	Secret Societies: A Discussion of Their Character and Claims	David Macdill and others		hqr	
+9543	The poetical works of George MacDonald in two volumes — Volume 1	George MacDonald		+o	
+14185	Edward MacDowell: A Great American Tone Poet, His Life and Music	John Fielder Porte		bj	
+52001	The Little Child's Book of Divinity	John R. Macduff		cr	
+42360	The Hart and the Water-Brooks: a practical exposition of the forty-second Psalm.	John R. Macduff		r	
+8944	The Elect Lady	George MacDonald		+	
+74822	Our trip to Blunderland: or, grand excursion to Blundertown and back	J. H. A. Macdonald		acu	3
+10093	Gutta-Percha Willie	George MacDonald		+c	
+50916	Evening Incense	John R. Macduff		r	
+8955	Far Above Rubies	George MacDonald		l	
+51148	Common Denominator	John D. MacDonald		!x	
+38950	Fletcher of Madeley	Frederic W. Macdonald		bhr	
+9471	The Vicar's Daughter	George MacDonald			
+9154	Salted with Fire	George MacDonald			
+5753	St. George and St. Michael	George MacDonald		h	
+8553	The Seaboard Parish Volume 3	George MacDonald		+	
+33754	Terry's Trials and Triumphs	J. Macdonald Oxley		h	
+28507	The Mind of Jesus	John R. Macduff		r	
+76363	Africana; or, the heart of heathen Africa, Volume 2 (of 2): Mission life	Duff Macdonald		hrt	
+34907	The Irish on the Somme	Michael MacDonagh		hz	
+8929	Adela Cathcart, Volume 2	George MacDonald			
+28547	The Words of Jesus	John R. Macduff		r	
+53734	What Christmas Did for Jerusha Grumble	John D. MacDonald		+cd	
+33714	The Wreckers of Sable Island	J. Macdonald Oxley		ah	
+57244	The Lost Explorers: A Story of the Trackless Desert	Alexander MacDonald		a	
+8892	Adela Cathcart, Volume 1	George MacDonald			
+5968	What's Mine's Mine — Volume 3	George MacDonald		+	
+8552	The Seaboard Parish Volume 2	George MacDonald		r	
+36047	The Red Debt: Echoes from Kentucky	Everett MacDonald		h	
+5967	What's Mine's Mine — Volume 2	George MacDonald			
+35495	The Radicalism of Shelley and Its Sources	Daniel J. MacDonald		o	
+48726	Diane of Ville Marie: A Romance of French Canada	Blanche Lucile Macdonnell		ahl	
+5752	St. George and St. Michael, Volume 3	George MacDonald		h	
+5966	What's Mine's Mine — Volume 1	George MacDonald			
+53655	Telephoning to Santa Claus	John D. MacDonald		+cd	
+5973	Thomas Wingfold, Curate V1	George MacDonald			
+5974	Thomas Wingfold, Curate V2	George MacDonald		r	
+53560	With Rogers on the Frontier: A Story of 1756	J. Macdonald Oxley		ah	
+33222	The Irish at the Front	Michael MacDonagh		hz	
+38599	The Miracle Songs of Jesus	Wilson MacDonald		!or	
+13767	Edward MacDowell, His Work and Ideals	Elizabeth Fry Page		bj	
+9968	The Young Woodsman; Or, Life in the Forests of Canada	J. Macdonald Oxley		ac	
+27344	The Faithful Promiser	John R. Macduff		+r	
+5750	St. George and St. Michael, Volume 1	George MacDonald		h	
+5751	St. George and St. Michael, Volume 2	George MacDonald		h	
+74438	Albyn; or, Scotland and the future	Hugh MacDiarmid		!h	
+8551	The Seaboard Parish Volume 1	George MacDonald			
+35530	Fundamental Peace Ideas including The Westphalian Peace Treaty (1648) and The League Of Nations (1919)	Arthur MacDonald		h	
+33740	Ti-Ti-Pu: A Boy of Red River	J. Macdonald Oxley		ah	
+5975	Thomas Wingfold, Curate V3	George MacDonald		r	
+8943	Adela Cathcart, Volume 3	George MacDonald			
+33722	Donalblane of Darien	J. Macdonald Oxley		ah	
+33753	In Paths of Peril: A Boy's Adventures in Nova Scotia	J. Macdonald Oxley		ah	
+72462	The rasp	Philip MacDonald		+!e	
+59873	The Sword of the King	Ronald MacDonald		h	
+57635	A Brief Sketch of the Long and Varied Career of Marshall MacDermott, Esq., J.P. of Adelaide, South Australia	Marshall MacDermott		bhz	
+27309	De Reis naar de Maan in 28 dagen en 12 uren	Jules Verne	nl	ax	8
+31114	Wunderbare Reise des kleinen Nils Holgersson mit den Wildgänsen: Ein Kinderbuch	Selma Lagerlöf	de	ac	3
+2404	Italienische Reise — Band 1	Johann Wolfgang von Goethe	de	t	
+56542	Philipp Reis: Inventor of the Telephone	Silvanus P. Thompson		b	
+53322	Reisen in den Philippinen	Fedor Jagor	de	t	5
+26100	Reisontmoetingen van Joachim Polsbroekerwoud en zijne Vrienden	Bernardus Gewin	nl	au	2
+27241	Reis-impressies	Louis Couperus	nl	jt	
+52353	Um die Erde: Eine Reisebeschreibung	J. Hirschberg	de	t	
+22355	Schelmuffskys wahrhaftige, kuriöse und sehr gefährliche Reisebeschreibung zu Wasser und zu Lande	Christian Reuter	de	au	
+22773	Reis door Nieuw-Grenada en Venezuela	Jules Crevaux	nl	t	4
+22492	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 1.	Alexander von Humboldt	de	hnst	
+26483	Betuwsche novellen, en Een reisgezelschap	Jacobus Jan Cremer	nl	y	
+27775	Des Feldpredigers Schmelzle Reise nach Flätz mit fortgehenden Noten	Jean Paul	de	au	
+2405	Italienische Reise — Band 2	Johann Wolfgang von Goethe	de	t	
+45840	Historias de Reis e Principes	Alberto Pimentel	pt	h	
+23437	Reis naar Merw		nl	t	
+17379	Quer Durch Borneo; Erster Teil: Ergebnisse seiner Reisen in den Jahren 1894, 1896-97 und 1898-1900	Anton W. Nieuwenhuis	de	t	9
+46868	Reise nach dem skandinavischen Norden und der Insel Island im Jahre 1845. Erster Band.	Ida Pfeiffer	de	bt	
+48488	Reise durch den Stillen Ozean	Max Buchner	de	at	
+17383	Quer Durch Borneo; Zweiter Teil: Ergebnisse seiner Reisen in den Jahren 1894, 1896-97 und 1898-1900	Anton W. Nieuwenhuis	de	at	9
+16102	Reis in Nepal	Gustave Le Bon	nl	aht	
+75888	Quer durch Amerika: Ein Reisetagebuch	Karl August Busch	de	t	7
+38638	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 4.	Alexander von Humboldt	de	st	
+33764	De Reis om de Wereld	Charles Darwin	nl	bst	
+73627	Reiswijzer van den A.N.W.B., Toeristen-Bond voor Nederland	H. G. Nieuwenhuijs	nl	+t	
+46767	Die Bekanntschaft auf der Reise	Charlotte von Ahlefeld	de		
+28280	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 3.	Alexander von Humboldt	de	nt	
+29320	Niels Holgersson's Wonderbare Reis	Selma Lagerlöf and Margaretha Meijboom	nl	cx	
+47260	Reise über Indien und China nach Japan.	Richard Eisenstein	de	t	
+11318	De reis om de wereld in tachtig dagen	Jules Verne	nl	a	4
+29507	Reisbrieven uit Afrika en Azië	Aletta H. Jacobs	nl	t	7
+68251	Van pool tot pool: Mijn 75000 kilometer lange reis verteld aan alle jongens en meisjes	Sven Anders Hedin	nl	at	8
+12255	The Egyptian Conception of Immortality	George Andrew Reisner		hr	
+48587	Die stählerne Mauer: Reise zur deutschen Front, 1915, Zweiter Teil	Ludwig Ganghofer	de	hz	
+67700	Auf verbotenen Wegen: Reisen und Abenteuer in Tibet	Arnold Henry Savage Landor	de	aht	9
+10823	Reise durch England und Schottland	Johanna Schopenhauer	de	t	
+55633	Eine Reise nach Freiland	Theodor Hertzka	de	x	
+65212	Reisebilder und verschiedene Skizzen	Mark Twain	de	tu	4
+22481	Een Reis naar het Land van de Cacao en de Suiker	Th. Dufau	nl	hst	
+44961	Reise zur deutschen Front, 1915	Ludwig Ganghofer	de	hz	
+41439	De onderaardsche reis van Klaas Klim	Ludvig Holberg	nl	x	
+40737	Die Reise zum Mars	Hans Dominik	de	x	
+12266	Von Haparanda bis San Francisco: Reise-Erinnerungen	Ernst Wasserzieher	de	t	
+46624	Dalmatinische Reise	Hermann Bahr	de	+t	
+63200	Baron von Münchhausens merkværdige reiser og eventyr	Rudolf Erich Raspe	no	+afuv	16
+19865	Reis door Nubië	E. Amélineau	nl	ht	
+55419	Rund um Süd-Amerika: Reisebriefe	Oskar von Riesemann	de	t	
+63601	Im Morgenlicht. Kriegs-, Jagd- und Reise-Erlebnisse in Ostafrika	Hans Paasche	de	aht	23
+66673	Meine Reise um die Welt. Zweite Abteilung	Mark Twain	de	tu	
+19675	Herrn Mahlhubers Reiseabenteuer	Friedrich Gerstäcker	de	au	
+65973	Das Weserbergland und der Teutoburger Wald	Oswald Reissert	de	!hnt	14
+13705	Op reis en thuis: Novellen en schetsen	Justus van Maurik	nl	y	
+66742	Uit ou Reisbeskrywinge: Dagverhale en ander letterkundige bronne oor die Kaap	W. Blommaert and S. F. N. Gie	af	h	
+48374	Meine Reise nach Siam 1888-1889.	James Camille Samson	de	ht	2
+14561	Reis naar de Fidsji-eilanden	Gerrit Verschuur	nl	ht	
+13346	Reis naar Yucatan	Désiré Charnay	nl	ht	2
+47547	Reise eines Erdbewohners in den Mars	Carl Ignaz Geiger	de	x	
+13236	Een reis naar de Philippijnen	Joseph Montano	nl	ht	
+15890	Mein erster Aufenthalt in Marokko und Reise südlich vom Atlas durch die Oasen Draa und Tafilet.	Gerhard Rohlfs	de	t	
+56561	In het Hol van den Leeuw: Reisschetsen uit Sovjet-Rusland	J. Fabius	nl	!ht	
+41379	Reisherinneringen uit Korea en China	A. von Schmidt auf Altenstadt	nl	t	
+7503	Mozart auf der Reise nach Prag	Eduard Mörike	de		
+38980	Reisindrukken in het Oosten	Louis Heldring	nl	hrt	4
+76913	Van pool tot pool: Tweede reis : van de Noordpool naar den Aequator	Sven Anders Hedin	nl	ht	6
+47193	Reise nach dem skandinavischen Norden und der Insel Island im Jahre 1845. Zweiter Band.	Ida Pfeiffer	de	t	
+69183	Langs den Nijl: Herinneringen eener reis in Egypte		nl	t	4
+14063	Reis naar de Nieuwe Hebriden en de Salomons-eilanden	Alfred Hagen	nl	ht	
+46141	Reise in Südamerika. Erster Band.	Ernst Bibra	de	at	
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+66437	Meine Reise um die Welt. Erste Abteilung	Mark Twain	de	tu	
+36813	Kasperle auf Reisen: Eine lustige Geschichte	Josephine Siebe	de	+c	
+15039	Reis in Utah en Arizona	Albert Tissandier	nl	ht	
+71453	Reis door Noord Amerika: Gedaan door den Heer Pieter Kalm	Pehr Kalm	nl	st	4
+75362	Die drei Ostindienfahrer: abentheuerliche Reisegeschichten		de	+at	
+76953	Dawid se reis na Groenland	David Binney Putnam	af	!act	4
+17729	Dagboek van mijne reis door het binnenland van Honduras naar Guatemala	J. van Drielst	nl	t	
+26102	Reisjes in Zuid-Vlaanderen	Theodoor Sevens	nl	ht	
+22045	La festa dels reis	William Shakespeare	ca	dlu	
+13696	Reis door Tunis en Algiers	M. G. Brondgeest	nl	t	
+54472	"Rojohoppe" viimene reis: Uussi raumlaissi jaarituksi	Hjalmar Nortamo	fi	a	
+47706	Transatlantische Reiseskizzen und Christophorus Bärenhäuter. Zweites Bändchen.	Charles Sealsfield	de	t	
+19891	De Reis van Prins Scipio Borghese naar de Hemelsche Bergen	Jules Brocherel	nl	ht	3
+46154	Reise in Südamerika. Zweiter Band.	Ernst Bibra	de	at	
+16755	Reis door Griekenland		nl	t	
+28866	Gulliver's Reis Naar Liliput	Otto Ernst Schmidt and Jonathan Swift	nl	x	
+19835	Een Reisje door de Republiek Costa-Rica	M. Saillard	nl	t	
+77467	Teeth and mouth hygiene	Louis Reiss and William J. Fielding		!	
+64483	Reisescizzen und Tagebuchblätter aus Deutsch-Ostafrika	Frieda Bülow	de	bt	
+71434	Vom Reisen und Reisen lassen	Gerhard Kaestner	de	i	
+68221	Reisen durch die Inselwelt der Südsee	Max Prager	de	ht	
+58640	Reise ins heilige Land: Im Jahr 1829	Anton Prokesch von Osten	de	ht	
+59718	Udo in England: Eine Reiseerzählung	Marie von Bunsen	de	t	5
+47698	Transatlantische Reiseskizzen und Christopherus Bärenhäuter. Erstes Bändchen.	Charles Sealsfield	de	tu	
+62481	Südliche Reise	Henry Benrath	de	t	
+20706	Reisherinneringen van een bestuursambtenaar in Zuid-Celebes	L. M. van Klaveren	nl	ht	
+57346	Streifzüge im Süden: Reiseskizzen aus Italien und Tunis	Erich Freund	de	t	
+59322	A Life of Napoleon Bonaparte, with a Sketch of Josephine, Empress of the French.	Ida M. Tarbell		bhz	9
+50859	The Mentor: Joan of Arc, v. 3, Num. 22, Serial No. 98, January 1, 1916	Ida M. Tarbell		bhz	3
+16577	The Business of Being a Woman	Ida M. Tarbell			
+57555	The early life of Abraham Lincoln:	Ida M. Tarbell		bh	10
+59763	The Tariff in Our Times	Ida M. Tarbell		hi	
+46436	The Rising of the Tide: The Story of Sabinsport	Ida M. Tarbell			
+49822	He Knew Lincoln, and Other Billy Brown Stories	Ida M. Tarbell		+hy	
+49810	The Mentor: Napoleon Bonaparte, Serial No. 38	Ida M. Tarbell		bhz	
+63699	Madame Roland: A Biographical Study	Ida M. Tarbell		bh	2
+4390	A History of Greek Art	F. B. Tarbell		hj	
+54680	Peacemakers—Blessed and Otherwise	Ida M. Tarbell		h	
+26010	Valley of the Croen	Lee Tarbell		+ax	
+57536	He Knew Lincoln	Ida M. Tarbell		+bh	
+50465	The China of Chiang K'ai-Shek: A Political Study	Paul Myron Anthony Linebarger		!h	3
+43360	Fotografia senza.... - Notte di neve - La chiacchierina	Roberto Bracco	it	d	
+22509	O poeta Chiado	Alberto Pimentel	pt	b	
+47440	Der Weltuntergang: Eine Phantasie aus dem Jahre 1900	Vinzenz Chiavacci	de	x	
+43175	Ugo Foscolo (1778-1827)	Giuseppe Chiarini	it	b	
+15136	Amedeide: Poema eroico	Gabriello Chiabrera	it	fhovz	
+31649	Chiaroscuro: Vertellingen tusschen licht en donker	Carel van Nievelt	nl		
+16952	In chiave di baritono	Antonio Ghislanzoni	it	h	
+73895	Memorie della vita di Giosue Carducci (1835-1907)	Giuseppe Chiarini	it	b	
+75817	The illustrated Tarzan book no. 1: Picturized from the novel Tarzan of the apes	Edgar Rice Burroughs		ax	31
+75484	Anthropoid apes	Robert Hartmann		hs	12
+31017	Ivory, Apes and Peacocks	James Huneker		j	
+67517	Apes and Monkeys: Their Life and Language	R. L. Garner		ns	6
+12486	Indian Nullification of the Unconstitutional Laws of Massachusetts Relative to the Marshpee Tribe	William Apess		bh	
+10843	The Mental Life of Monkeys and Apes: A Study of Ideational Behavior	Robert Mearns Yerkes		ps	
+2354	Note on the Resemblances and Differences in the Structure and the Development of the Brain in Man and Apes	Thomas Henry Huxley and Charles Darwin		s	
+57470	Captured by Apes; or, How Philip Garland Became King of Apeland	Harry Prentice		a	
+65201	Apes and Angels	Richard Edward Connell		+y	
+22168	The golden spears, and other fairy tales	Edmund Leamy		cfvy	
+29311	Irish Fairy Tales	Edmund Leamy		fvy	
+41034	A Philadelphia Lawyer in the London Courts	Thomas Leaming		h	
+42555	By the Barrow River, and Other Stories	Edmund Leamy		fvy	
+54809	Warwick, Leamington & Kenilworth: A Sketch-Book	Robert Austin		!hj	6
+12549	Recollections of a Long Life: An Autobiography	Theodore L. Cuyler		bhr	
+44450	The World's Great Sermons, Volume 09: Cuyler to Van Dyke			r	
+44842	Three Years in Western China	Alexander Hosie		t	
+51850	Hosiery manufacture	William Davis			2
+44491	Blackwood's Edinburgh Magazine, Vol. 70, No. 434, December, 1851			eh	
+19417	Chambers's Edinburgh Journal, No. 434				
+29068	An Introductorie for to Lerne to Read, To Pronounce, and to Speke French Trewly	Giles Du Wés		+	
+40523	Die Osternacht. Erste Abtheilung	Leopold Schefer	de	+	
+40524	Die Osternacht. Zweite Abtheilung	Leopold Schefer	de	d	
+50985	A Treatise on Acupuncturation	James Morss Churchill			
+49189	Viisi viikkoa ilmapallossa	Jules Verne	fi	ahx	
+74965	Päivä Veronassa ja viikko Venetsiassa	Hilda Maria Käkikoski	fi	t	
+53657	Mnää ja Tasala Vilkk ja Hakkri Iiro: Raumlaissi jaarituksi	Hjalmar Nortamo	fi	u	
+19030	Puphejmo: Dramo en tri aktoj	Henrik Ibsen	eo	!d	
+23357	Miss Mehetabel's Son	Thomas Bailey Aldrich			
+78275	L'Égypte contemporaine de Méhémet-Ali à Saïd Pacha	Paul Merruau	fr		
+17131	The Colonel of the Red Huzzars	John Reed Scott		+ahl	
+44372	Valkoinen armeija Antrean rintamalla	Aarne Sihvo	fi	!hz	
+76680	Kertomuksia Etelä-Pohjanmaalta	Matti Rinta	fi	y	
+76488	Tykkimiehen muistelmia Karjalan rintamalta	Aarno Karimo	fi	bhz	

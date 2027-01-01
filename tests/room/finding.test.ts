@@ -47,7 +47,7 @@ describe('finding free books', { concurrency: 4 }, () => {
     // The next time it is on the shelf, and nothing is downloaded.
     const again = await Room.open('ana', '', context);
     const askedAgain = await fakeSource(again);
-    await again.of('ana').locator('.book-slot .book', { hasText: 'Page 2 of 4' }).waitFor();
+    await again.of('ana').locator('.book-slot .book', { hasText: 'Page 2 of 5' }).waitFor();
     await search(again, 'frankenstein', 'Frankenstein; or, The modern Prometheus');
     await again.waitForPage('ana', 2);
     assert.deepEqual(askedAgain, []);

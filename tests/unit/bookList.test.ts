@@ -14,7 +14,7 @@ import {
 
 const rows = [
   '1342\tPride and Prejudice\tJane Austen\t\tl',
-  '84\tFrankenstein; or, The modern Prometheus\tMary Wollstonecraft Shelley\t\twx',
+  '84\tFrankenstein; or, The modern Prometheus\tMary Wollstonecraft Shelley\t\twx#\t3',
   '1661\tThe Adventures of Sherlock Holmes\tArthur Conan Doyle\t\t+ey',
   '158\tEmma\tJane Austen\t\tl',
   '135\tLes Misérables\tVictor Hugo\t\t!',
@@ -48,12 +48,14 @@ it('reads what is known about a book', () => {
   const [french] = list.search('fantine');
   assert.deepEqual(
     [french.id, french.language, french.isEasy, french.isFreeInUsaOnly, french.pdf],
-    ['gutenberg/17489', 'fr', true, false, undefined],
+    ['gutenberg/17489', 'fr', true, false, ''],
   );
   assert.equal(list.search('les miserables')[0].isFreeInUsaOnly, true);
   const [textbook] = list.search('psychology');
   assert.equal(textbook.id, 'openstax/psychology');
-  assert.equal(textbook.pdf?.megabytes, 48);
+  assert.equal(textbook.megabytes, 48);
+  const [frankenstein] = list.search('frankenstein');
+  assert.deepEqual([frankenstein.cover, frankenstein.megabytes], ['./find/covers/84.webp', 3]);
 });
 
 it('needs only small files to find a rare book', () => {

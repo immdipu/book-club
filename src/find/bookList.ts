@@ -13,8 +13,14 @@ export type FoundBook = {
   isEasy: boolean;
   /** The writer or a translator died less than 70 years ago, so the book is not free everywhere. */
   isFreeInUsaOnly: boolean;
-  /** Only a book that is ready as a PDF has these. */
-  pdf?: { url: string; cover: string; megabytes: number };
+  /** The address of a small picture of the cover, or nothing. */
+  cover: string;
+  /** The cover in the file carries the name of Project Gutenberg, and a changed book may not have that. */
+  hasNamedCover: boolean;
+  /** Only large books have a size. */
+  megabytes: number;
+  /** The address of the file, if the book is ready as a PDF. */
+  pdf: string;
 };
 
 type Row = {
@@ -40,15 +46,19 @@ export const fold = (text: string) =>
 
 /** The columns are described in make-list.mjs. */
 function readRow(text: string): FoundBook {
-  const [id, title, author, language, marks, megabytes, url, cover] = text.split('\t');
+  const [id, title, author, language, marks, megabytes = '', pdf = '', cover = ''] =
+    text.split('\t');
   return {
-    id: url ? id : `gutenberg/${id}`,
+    id: pdf ? id : `gutenberg/${id}`,
     title,
     author,
     language,
     isEasy: marks.includes('+'),
     isFreeInUsaOnly: marks.includes('!'),
-    pdf: url ? { url, cover, megabytes: Number(megabytes) } : undefined,
+    cover: marks.includes('#') ? `./find/covers/${id}.webp` : cover,
+    hasNamedCover: marks.includes('-'),
+    megabytes: Number(megabytes),
+    pdf,
   };
 }
 

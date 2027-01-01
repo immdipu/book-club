@@ -1,148 +1,148 @@
 lets-read/fa918224-5361-43ba-a036-42fee687fab6	I Can Dress Myself!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/fa918224-5361-43ba-a036-42fee687fab6/I-Can-Dress-Myself!_eng_PORTRAIT_V12024.04.03T125722+0000.pdf	https://letsread-images.hamropatro.com/c0-zXHr0zmtwMh7BsGG4M6J_8G0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/5a62f306-1d96-4734-a93e-c33eaa564f39.jpg
 lets-read/cd8edde7-765f-45a4-bc6d-512a1298b0e5	All By Myself	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/cd8edde7-765f-45a4-bc6d-512a1298b0e5/Sampai-di-Mana_eng_PORTRAIT_V12024.04.03T165139+0000.pdf	https://letsread-images.hamropatro.com/ZTdIttU2UQvKWXjnxgTLHbaqPTA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/1f9291d6-088d-4432-ad27-2c0e017d1b52.jpg
-62995	A Book About Myself	Theodore Dreiser		b
-26741	I'm a Stranger Here Myself	Mack Reynolds		+!uxy
-59022	Myself When Young: Confessions	Alec Waugh		!b
-64354	Me, Myself and I	William Tenn		!uxy
-59203	Minna and Myself	Maxwell Bodenheim		+!do
+62995	A Book About Myself	Theodore Dreiser		b	
+26741	I'm a Stranger Here Myself	Mack Reynolds		+!uxy	
+59022	Myself When Young: Confessions	Alec Waugh		!b	
+64354	Me, Myself and I	William Tenn		!uxy	
+59203	Minna and Myself	Maxwell Bodenheim		+!do	
 lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0c816d85-370d-418d-bda1-d68105fa58a2/Rohana_eng_PORTRAIT_V12024.04.03T153234+0000.pdf	https://letsread-images.hamropatro.com/B7bi_wST9ipESMERKJkoiVaLDIY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fa955d13-268b-44f1-84fd-f00bd6b08890.jpg
-66109	Young Engineer's Guide	J. V. Rohan		
-75834	Two new poems: Rohallion; the little dragon	Violet Jacob		o
+66109	Young Engineer's Guide	J. V. Rohan			4
+75834	Two new poems: Rohallion; the little dragon	Violet Jacob		o	
 lets-read/82c4ca88-e606-46f9-84ff-c2ae4afc8b9e	Pishi Caught in a Storm	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/82c4ca88-e606-46f9-84ff-c2ae4afc8b9e/Pishi-Caught-in-a-Storm__PORTRAIT_V12024.04.03T182114+0000.pdf	https://letsread-images.hamropatro.com/XrzsWdHS1KXwg4AzAADcVBxMziE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/45da2340-32e2-456f-b235-a8dcb89e5d21.jpg
-52875	Red Paint at Oxford: Sketches	Pish and Tush		du
-64682	The Painted Veil	W. Somerset Maugham		+!
-27063	The Hero	W. Somerset Maugham		+!
-26854	The Trembling of a Leaf: Little Stories of the South Sea Islands	W. Somerset Maugham		+!y
-27198	The Explorer	W. Somerset Maugham		+!
-16517	Liza of Lambeth	W. Somerset Maugham		+!
-14257	The Magician	W. Somerset Maugham		+!
-48788	On a Chinese Screen	W. Somerset Maugham		!t
-50601	Landed Gentry: A Comedy in Four Acts	W. Somerset Maugham		+!d
-47470	Mrs. Craddock	W. Somerset Maugham		+!l
-49918	The Land of Promise: A Comedy in Four Acts	W. Somerset Maugham		+!d
-37962	Plays: Lady Frederick, The Explorer, A Man of Honour	W. Somerset Maugham		+!du
-47229	The Merry-go-round	W. Somerset Maugham		+!
-42395	The Circle: A Comedy in Three Acts	W. Somerset Maugham		+!d
-50385	Jack Straw: A Farce in Three Acts	W. Somerset Maugham		+!du
-37965	Cæsar's Wife: A Comedy in Three Acts	W. Somerset Maugham		+!d
-49916	The Tenth Man: A Tragic Comedy in Three Acts	W. Somerset Maugham		+!d
-39143	The Making of a Saint	W. Somerset Maugham		+!h
-42986	La Cour de Lunéville au XVIIIe siècle	Gaston Maugras	fr	h
-49771	The Unknown; A Play in Three Acts	W. Somerset Maugham		+!d
-47523	The Bishop's Apron: A study in the origins of a great family	W. Somerset Maugham		+!
-18410	The Canadian	D. Torbett and W. Somerset Maugham		+!
-50820	Mrs. Dot: A Farce	W. Somerset Maugham		+!dlu
-50180	Penelope: A Comedy in Three Acts	W. Somerset Maugham		+!du
-44300	Dernières Années de la Cour de Lunéville	Gaston Maugras	fr	h
-27252	The Land of The Blessed Virgin; Sketches and Impressions in Andalusia	W. Somerset Maugham		!t
-34860	East of Suez: A Play in Seven Scenes	W. Somerset Maugham		+!d
-51606	La Marquise de Boufflers et son fils, le chevalier de Boufflers	Gaston Maugras	fr	bh
-31308	Orientations	W. Somerset Maugham		+!y
-78723	Cakes and ale	W. Somerset Maugham		!
-76609	Les comédiens hors la loi	Gaston Maugras	fr	h
-72507	The Maugham Obsession	August Derleth		!xy
-30532	Astounding Stories, May, 1931			+!axy
-33016	Astounding Stories, August, 1931			+axy
-31893	Astounding Stories, June, 1931			+axy
-30166	Astounding Stories, March, 1931			+!axy
-30452	Astounding Stories, April, 1931			+!axy
-30177	Astounding Stories of Super-Science January 1931			!axy
-31168	Astounding Stories, July, 1931			+!axy
-30124	Astounding Stories, February, 1931			+!axy
-31171	1931: A Glance at the Twentieth Century	Henry Hartshorne		x
-26405	Penguin Persons & Peppermints	Walter Prichard Eaton		!u
-1930	Penguin Island	Anatole France		
-36922	Antarctic Penguins: A Study of Their Social Habits	G. Murray Levick		ns
-18398	Diary Written in the Provincial Lunatic Asylum	Mary Huestis Pengilly		+bp
-23188	Michael Penguyne; Or, Fisher Life on the Cornish Coast	William Henry Giles Kingston		+h
-56287	Simplex Munditiis, Gentlemen	Mortimer Delano de Lannoy and Reginald Harvey Arnold		
-6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz
-46478	Lux Mundi: A Series of Studies in the Religion of the Incarnation,			r
-42394	Stories of the Lifeboat	Frank Mundell		ah
-49280	Los Caminos del Mundo	Pío Baroja	es	h
-5153	Rung Ho! A Novel	Talbot Mundy		ah
-52587	Pax mundi: A concise account of the progress of the movement for peace by means of arbitration…	K. P. Arnoldson		hq
-54988	Gloria Mundi	Harold Frederic		
-26008	Hydriatic treatment of Scarlet Fever in its Different Forms	Charles Munde		
-5315	Told in the East	Talbot Mundy		+h
-63816	La vuelta al mundo de un novelista; vol. 2/3	Vicente Blasco Ibáñez	es	t
-18580	Los favores del mundo	Juan Ruiz de Alarcón	es	d
-4400	Hira Singh : when India came to fight in Flanders	Talbot Mundy		ah
-5194	The Ivory Trail	Talbot Mundy		+a
-75378	Needwood Forest	Francis Noel Clarke Mundy		o
-17143	Der niegeküßte Mund: Drei Erzählungen	Jakob Wassermann	de	y
-13774	Rosa Mundi and Other Stories	Ethel M. Dell		+y
-63810	La vuelta al mundo de un novelista; vol. 1/3	Vicente Blasco Ibáñez	es	t
-18970	Caves of Terror	Talbot Mundy		a
-10551	Affair in Araby	Talbot Mundy		ah
-67917	La vuelta al mundo de un novelista; vol. 3/3	Vicente Blasco Ibáñez	es	t
-51467	Harbaugh's Harfe: Gedichte in Pennsylvanisch-Deutscher Mundart	Henry Harbaugh	de	+o
-10422	Caesar Dies	Talbot Mundy		h
-11357	Jimgrim and Allah's Peace	Talbot Mundy		+a
-30404	Pelo mundo fóra	Maria Amalia Vaz de Carvalho	pt	t
-69586	Om: The secret of Ahbor Valley	Talbot Mundy		+a
-5241	The Eye of Zeitoon	Talbot Mundy		+ah
-13714	Talbot Mundy Biblio			!
-6751	The Winds of the World	Talbot Mundy		+ah
-5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a
-77653	Asoka's alibi	Talbot Mundy		
-30413	Mundanismos	Almachio Diniz	pt	y
-31376	Die sechs Mündungen: Novellen	Kasimir Edschmid	de	+!y
-19307	The Lion of Petra	Talbot Mundy		+ah
-31573	Um novo mundo	Guilherme Read Cabral	pt	ax
-36841	Mundus Foppensis: The Fop Display'd			ou
-27702	Mr. Stubbs's Brother	James Otis		c
-43764	Cambridge and Its Story	Charles William Stubbs		h
-25158	Stubble	George Looms		+
-70828	The early Plantagenets	William Stubbs		h
-61082	Neddie and Beckie Stubtail (Two Nice Bears)	Howard Roger Garis		+!acu
-11007	Jemmy Stubbins, or the Nailer Boy			ch
-36645	Louisiana Beef Cattle	William Carter Stubbs		his
-31943	Leonore Stubbs	Lucy Bethia Walford		+
-76938	Stubborn people	Ernest Haycox		ly
-36763	Stevenson's shrine: the record of a pilgrimage	Laura Stubbs		bt
-57381	Diary Kept by Rifleman B. C. Stubbs of the Second Draft Sent to the Queen Victoria Rifles in France	Bernard C. Stubbs		+bhz
-63804	L'esprit dans l'histoire: Recherches et curiosités sur les mots historiques	Edouard Fournier	fr	h
-44543	Le Tour de l'Espagne en Automobile	Pierre Marge	fr	t
-61894	The World-Struggle for Oil	Pierre Paul Ernest L'Espagnol de la Tramerye		hiz
-41364	De waarheid over Esperanto en Ido = La vérité sur l'Esperanto et l'Ido	Antoon Jozef Witteryck	fr	
-72643	Les cent histoires de Troye: L'epistre de Othea deesse de prudence envoyee a l'esperit chevalereux Hector de…	de Pisan Christine	fr	fv
-71504	Sac au dos à travers l'Espagne	Hector France	fr	t
-18967	The Bastonnais	John Lespérance		h
-69743	Feuilles persanes; La route du Mazandéran, La femme lapidée, L'esprit persan	Claude Anet	fr	t
-36316	L'esprit de la révolution de 1789	P.-L. Roederer	fr	h
-77424	La genèse de l'esprit national égyptien (1863-1882)	Muḥammad Ṣabrī	fr	!
-77350	Quand l'esprit souffle	Adolphe Retté	fr	
-64091	L'esprit impur: roman	Auguste Gilbert de Voisins	fr	+
-77201	L'espionne	Ernest Daudet	fr	
-78284	L'évolution religieuse de l'Espagne au XVIe siècle	Jane Dieulafoy	fr	
-63403	Den ljusa skalpen: Nya präriehistorier	Sigge Strömberg	sv	ahy
-18043	Göteborgsflickor, och andra historier	Sigge Strömberg	sv	luy
-55675	Vildhjärnor: Amerikahistorier	Sigge Strömberg	sv	aly
-55252	Prärielif: Sannsagor och lögnhistorier från vilda västern	Sigge Strömberg	sv	aluy
-15719	Baron Olson och andra historier	Sigge Strömberg	sv	uy
-12119	Krigskorrespondenter och andra lögnare	Sigge Strömberg	sv	u
-70803	Darwin	Gamaliel Bradford		bs
-64309	Gama Is Thee!	Stanley Mullen		!ax
-27540	Vasco da Gama		pt	bh
-74674	Portraits of women	Gamaliel Bradford		
-77461	Le second voyage de Vasco da Gama à Calicut: relation flamande éditée vers MDIV reproduite avec une…		fr	
-60944	Ralph 124C 41+: A Romance of the Year 2660	Hugo Gernsback		!x
-16285	The Way of Salvation in the Lutheran Church	G. H. Gerberding		r
-66628	The Golden Chimney: A Boy's Mine	Elizabeth Gerberding		+a
-71455	Le livre de Girart de Nevers et de la belle Euriant s'amye	de Montreuil Gerbert	fr	hlo
-61793	Seul, à travers l'Atlantique	Alain Gerbault	fr	abt
-20260	Daybreak: A Story for Girls	Florence Alice Sitwell		c
-7814	Daybreak: A Romance of an Old World	James Cowan		lx
-61583	Daybreak in Turkey	James L. Barton		h
-40959	Le Cocu (Novels of Paul de Kock Volume XVIII)	Paul de Kock		+lu
-5644	Sganarelle, ou le Cocu imaginaire	Molière	fr	+du
-70119	Concerning the bi-literal cypher of Francis Bacon discovered in his works	Elizabeth Wells Gallup		h
-15258	Cecilia de Noël	Lanoe Falconer		e
-45444	Letters from an Old Railway Official. Second Series: [To] His Son, a General Manager	Charles De Lano Hine		i
-44853	Letters from an Old Railway Official to His Son, a Division Superintendent	Charles De Lano Hine		i
-47717	Carnet d'une femme	Pierre de Lano	fr	
-29719	Dichtertje - De Uitvreter - Titaantjes	Nescio	nl	+!y
-25303	The Bad Boy at Home, and His Experiences in Trying to Become an Editor	Metta Victoria Fuller Victor		u
-75385	Jessie: or, trying to be somebody	Walter Aimwell		c
-62083	Bei uns im Arzgebirg': Heiteres aus dem Erzgebirge	Max Wenzel	de	+uy
+52875	Red Paint at Oxford: Sketches	Pish and Tush		du	
+64682	The Painted Veil	W. Somerset Maugham		+!	
+27063	The Hero	W. Somerset Maugham		+!	
+26854	The Trembling of a Leaf: Little Stories of the South Sea Islands	W. Somerset Maugham		+!y	
+27198	The Explorer	W. Somerset Maugham		+!	
+16517	Liza of Lambeth	W. Somerset Maugham		+!	
+14257	The Magician	W. Somerset Maugham		+!	
+48788	On a Chinese Screen	W. Somerset Maugham		!t	
+50601	Landed Gentry: A Comedy in Four Acts	W. Somerset Maugham		+!d	
+47470	Mrs. Craddock	W. Somerset Maugham		+!l	
+49918	The Land of Promise: A Comedy in Four Acts	W. Somerset Maugham		+!d	
+37962	Plays: Lady Frederick, The Explorer, A Man of Honour	W. Somerset Maugham		+!du	
+47229	The Merry-go-round	W. Somerset Maugham		+!	
+42395	The Circle: A Comedy in Three Acts	W. Somerset Maugham		+!d	
+50385	Jack Straw: A Farce in Three Acts	W. Somerset Maugham		+!du	
+37965	Cæsar's Wife: A Comedy in Three Acts	W. Somerset Maugham		+!d	
+49916	The Tenth Man: A Tragic Comedy in Three Acts	W. Somerset Maugham		+!d	
+39143	The Making of a Saint	W. Somerset Maugham		+!h	
+42986	La Cour de Lunéville au XVIIIe siècle	Gaston Maugras	fr	h	
+49771	The Unknown; A Play in Three Acts	W. Somerset Maugham		+!d	
+47523	The Bishop's Apron: A study in the origins of a great family	W. Somerset Maugham		+!	
+18410	The Canadian	D. Torbett and W. Somerset Maugham		+!	
+50820	Mrs. Dot: A Farce	W. Somerset Maugham		+!dlu	
+50180	Penelope: A Comedy in Three Acts	W. Somerset Maugham		+!du	
+44300	Dernières Années de la Cour de Lunéville	Gaston Maugras	fr	h	
+27252	The Land of The Blessed Virgin; Sketches and Impressions in Andalusia	W. Somerset Maugham		!t	
+34860	East of Suez: A Play in Seven Scenes	W. Somerset Maugham		+!d	
+51606	La Marquise de Boufflers et son fils, le chevalier de Boufflers	Gaston Maugras	fr	bh	
+31308	Orientations	W. Somerset Maugham		+!y	
+78723	Cakes and ale	W. Somerset Maugham		!	
+76609	Les comédiens hors la loi	Gaston Maugras	fr	h	
+72507	The Maugham Obsession	August Derleth		!xy	
+30532	Astounding Stories, May, 1931			+!axy	
+33016	Astounding Stories, August, 1931			+axy	
+31893	Astounding Stories, June, 1931			+axy	
+30166	Astounding Stories, March, 1931			+!axy	
+30452	Astounding Stories, April, 1931			+!axy	
+30177	Astounding Stories of Super-Science January 1931			!axy	3
+31168	Astounding Stories, July, 1931			+!axy	
+30124	Astounding Stories, February, 1931			+!axy	
+31171	1931: A Glance at the Twentieth Century	Henry Hartshorne		x	
+26405	Penguin Persons & Peppermints	Walter Prichard Eaton		!u	
+1930	Penguin Island	Anatole France			
+36922	Antarctic Penguins: A Study of Their Social Habits	G. Murray Levick		ns	6
+18398	Diary Written in the Provincial Lunatic Asylum	Mary Huestis Pengilly		+bp	
+23188	Michael Penguyne; Or, Fisher Life on the Cornish Coast	William Henry Giles Kingston		+h	
+56287	Simplex Munditiis, Gentlemen	Mortimer Delano de Lannoy and Reginald Harvey Arnold			
+6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz	
+46478	Lux Mundi: A Series of Studies in the Religion of the Incarnation,			r	
+42394	Stories of the Lifeboat	Frank Mundell		ah	
+49280	Los Caminos del Mundo	Pío Baroja	es	h	
+5153	Rung Ho! A Novel	Talbot Mundy		ah	
+52587	Pax mundi: A concise account of the progress of the movement for peace by means of arbitration…	K. P. Arnoldson		hq	
+54988	Gloria Mundi	Harold Frederic			
+26008	Hydriatic treatment of Scarlet Fever in its Different Forms	Charles Munde			
+5315	Told in the East	Talbot Mundy		+h	
+63816	La vuelta al mundo de un novelista; vol. 2/3	Vicente Blasco Ibáñez	es	t	
+18580	Los favores del mundo	Juan Ruiz de Alarcón	es	d	
+4400	Hira Singh : when India came to fight in Flanders	Talbot Mundy		ah	
+5194	The Ivory Trail	Talbot Mundy		+a	
+75378	Needwood Forest	Francis Noel Clarke Mundy		o	
+17143	Der niegeküßte Mund: Drei Erzählungen	Jakob Wassermann	de	y	
+13774	Rosa Mundi and Other Stories	Ethel M. Dell		+y	
+63810	La vuelta al mundo de un novelista; vol. 1/3	Vicente Blasco Ibáñez	es	t	
+18970	Caves of Terror	Talbot Mundy		a	
+10551	Affair in Araby	Talbot Mundy		ah	
+67917	La vuelta al mundo de un novelista; vol. 3/3	Vicente Blasco Ibáñez	es	t	
+51467	Harbaugh's Harfe: Gedichte in Pennsylvanisch-Deutscher Mundart	Henry Harbaugh	de	+o	
+10422	Caesar Dies	Talbot Mundy		h	
+11357	Jimgrim and Allah's Peace	Talbot Mundy		+a	
+30404	Pelo mundo fóra	Maria Amalia Vaz de Carvalho	pt	t	
+69586	Om: The secret of Ahbor Valley	Talbot Mundy		+a	
+5241	The Eye of Zeitoon	Talbot Mundy		+ah	
+13714	Talbot Mundy Biblio			!	
+6751	The Winds of the World	Talbot Mundy		+ah	
+5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a	
+77653	Asoka's alibi	Talbot Mundy			
+30413	Mundanismos	Almachio Diniz	pt	y	
+31376	Die sechs Mündungen: Novellen	Kasimir Edschmid	de	+!y	
+19307	The Lion of Petra	Talbot Mundy		+ah	
+31573	Um novo mundo	Guilherme Read Cabral	pt	ax	
+36841	Mundus Foppensis: The Fop Display'd			ou	
+27702	Mr. Stubbs's Brother	James Otis		c	
+43764	Cambridge and Its Story	Charles William Stubbs		h	17
+25158	Stubble	George Looms		+	
+70828	The early Plantagenets	William Stubbs		h	
+61082	Neddie and Beckie Stubtail (Two Nice Bears)	Howard Roger Garis		+!acu	
+11007	Jemmy Stubbins, or the Nailer Boy			ch	
+36645	Louisiana Beef Cattle	William Carter Stubbs		his	
+31943	Leonore Stubbs	Lucy Bethia Walford		+	
+76938	Stubborn people	Ernest Haycox		ly	
+36763	Stevenson's shrine: the record of a pilgrimage	Laura Stubbs		bt	
+57381	Diary Kept by Rifleman B. C. Stubbs of the Second Draft Sent to the Queen Victoria Rifles in France	Bernard C. Stubbs		+bhz	
+63804	L'esprit dans l'histoire: Recherches et curiosités sur les mots historiques	Edouard Fournier	fr	h	
+44543	Le Tour de l'Espagne en Automobile	Pierre Marge	fr	t	
+61894	The World-Struggle for Oil	Pierre Paul Ernest L'Espagnol de la Tramerye		hiz	
+41364	De waarheid over Esperanto en Ido = La vérité sur l'Esperanto et l'Ido	Antoon Jozef Witteryck	fr		
+72643	Les cent histoires de Troye: L'epistre de Othea deesse de prudence envoyee a l'esperit chevalereux Hector de…	de Pisan Christine	fr	fv	11
+71504	Sac au dos à travers l'Espagne	Hector France	fr	t	
+18967	The Bastonnais	John Lespérance		h	
+69743	Feuilles persanes; La route du Mazandéran, La femme lapidée, L'esprit persan	Claude Anet	fr	t	
+36316	L'esprit de la révolution de 1789	P.-L. Roederer	fr	h	
+77424	La genèse de l'esprit national égyptien (1863-1882)	Muḥammad Ṣabrī	fr	!	
+77350	Quand l'esprit souffle	Adolphe Retté	fr		
+64091	L'esprit impur: roman	Auguste Gilbert de Voisins	fr	+	
+77201	L'espionne	Ernest Daudet	fr		
+78284	L'évolution religieuse de l'Espagne au XVIe siècle	Jane Dieulafoy	fr		
+63403	Den ljusa skalpen: Nya präriehistorier	Sigge Strömberg	sv	ahy	
+18043	Göteborgsflickor, och andra historier	Sigge Strömberg	sv	luy	
+55675	Vildhjärnor: Amerikahistorier	Sigge Strömberg	sv	aly	
+55252	Prärielif: Sannsagor och lögnhistorier från vilda västern	Sigge Strömberg	sv	aluy	
+15719	Baron Olson och andra historier	Sigge Strömberg	sv	uy	
+12119	Krigskorrespondenter och andra lögnare	Sigge Strömberg	sv	u	
+70803	Darwin	Gamaliel Bradford		bs	
+64309	Gama Is Thee!	Stanley Mullen		!ax	
+27540	Vasco da Gama		pt	bh	
+74674	Portraits of women	Gamaliel Bradford			
+77461	Le second voyage de Vasco da Gama à Calicut: relation flamande éditée vers MDIV reproduite avec une…		fr		
+60944	Ralph 124C 41+: A Romance of the Year 2660	Hugo Gernsback		!x	
+16285	The Way of Salvation in the Lutheran Church	G. H. Gerberding		r	
+66628	The Golden Chimney: A Boy's Mine	Elizabeth Gerberding		+a	
+71455	Le livre de Girart de Nevers et de la belle Euriant s'amye	de Montreuil Gerbert	fr	hlo	14
+61793	Seul, à travers l'Atlantique	Alain Gerbault	fr	abt	
+20260	Daybreak: A Story for Girls	Florence Alice Sitwell		c	
+7814	Daybreak: A Romance of an Old World	James Cowan		lx	
+61583	Daybreak in Turkey	James L. Barton		h	
+40959	Le Cocu (Novels of Paul de Kock Volume XVIII)	Paul de Kock		+lu	
+5644	Sganarelle, ou le Cocu imaginaire	Molière	fr	+du	
+70119	Concerning the bi-literal cypher of Francis Bacon discovered in his works	Elizabeth Wells Gallup		h	
+15258	Cecilia de Noël	Lanoe Falconer		e	
+45444	Letters from an Old Railway Official. Second Series: [To] His Son, a General Manager	Charles De Lano Hine		i	
+44853	Letters from an Old Railway Official to His Son, a Division Superintendent	Charles De Lano Hine		i	
+47717	Carnet d'une femme	Pierre de Lano	fr		
+29719	Dichtertje - De Uitvreter - Titaantjes	Nescio	nl	+!y	
+25303	The Bad Boy at Home, and His Experiences in Trying to Become an Editor	Metta Victoria Fuller Victor		u	
+75385	Jessie: or, trying to be somebody	Walter Aimwell		c	3
+62083	Bei uns im Arzgebirg': Heiteres aus dem Erzgebirge	Max Wenzel	de	+uy	

@@ -1,200 +1,200 @@
-22751	Littérature Française (Première Année): Moyen-Âge, Renaissance, Dix-Septième Siècle	Eugène Aubert	fr	
-30781	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 1 - (A)	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-53439	Les voyageurs du XIXe siècle	Jules Verne	fr	ht
-67469	Paris de siècle en siècle	Albert Robida	fr	h
-12137	La Légende des Siècles	Victor Hugo		o
-57656	Dictionnaire d'argot fin-de-siècle	Charles Virmaître	fr	
-29049	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome I	Roger de Rabutin Bussy	fr	hlu
-46142	La femme au dix-huitième siècle	Edmond de Goncourt and Jules de Goncourt	fr	h
-30785	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 5 - (D - E- F)	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-35103	Le Vingtième Siècle: La Vie Électrique	Albert Robida	fr	x
-30783	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 3 - (C suite)	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-55869	Les grands navigateurs du XVIIIe siècle	Jules Verne	fr	ht
-30789	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 9 - (T - U - V - Y - Z)	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-40496	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome III	Roger de Rabutin Bussy	fr	hl
-30787	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 7 - (P)	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-30782	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 2 - (A suite - C)	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-30786	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 6 - (G - H - I - J - K - L - M…	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-53331	Lexique comparé de la langue de Molière et des écrivains du XVIIe siècle	F. Génin	fr	
-68355	Œuvres de Voltaire Tome XIX: Siècle de Louis XIV.—Tome I	Voltaire	fr	h
-57992	Des variations du langage français depuis le XIIe siècle	F. Génin	fr	
-45787	Zofloya, ou le Maure, Histoire du XVe siècle	Charlotte Dacre	fr	hw
-69631	Œuvres de Voltaire Tome XX: Siècle de Louis XIV.—Tome II	Voltaire	fr	h
-44187	Mesdames Nos Aïeules: dix siècles d'élégances	Albert Robida	fr	hj
-40399	Les Usages du Siècle : lettres, conseils pratiques, le Savoir-vivre		fr	
-42986	La Cour de Lunéville au XVIIIe siècle	Gaston Maugras	fr	h
-12749	Études Littéraires; dix-huitième siècle	Émile Faguet	fr	
-40902	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome IV	Roger de Rabutin Bussy	fr	hl
-30788	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 8 - (Q suite - R - S)	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-30784	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 4 - (C suite)	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-67853	Paris de siècle en siècle: Le Cœur de Paris — Splendeurs et souvenirs	Albert Robida	fr	hj
-56072	La vie privée d'autrefois; Arts et métiers, modes, moeurs, usages des parisiens du XIIe au XVIIIe siècle. Les…	Alfred Franklin	fr	+h
-59365	Études sur l'industrie et la classe industrielle à Paris au XIIIe et au XIVe siècle	Gustave Fagniez	fr	h
-54089	La vie nomade et les routes d'Angleterre au 14e siècle	J. J. Jusserand	fr	h
-72885	La Légende des siècles tome I	Victor Hugo	fr	o
-43389	Une Maladie Morale: Le mal du siècle	Paul Charpentier	fr	hq
-28789	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome II	Roger de Rabutin Bussy	fr	h
-76638	La Légende des siècles tome III	Victor Hugo	fr	o
-76396	La Légende des siècles tome II	Victor Hugo	fr	fov
-53950	La Panhypocrisiade, ou le spectacle infernal du seizième siècle	Népomucène-Louis Lemercier	fr	dqu
-29114	La cour et la ville de Madrid vers la fin du XVIIe siècle	Madame d' Aulnoy	fr	t
-58818	Quelques dames du XVIe siècle et leurs peintres	Henri Bouchot	fr	hj
-71429	Histoire du XIXe siècle (volume 1/3): I. Directoire. Origine des Bonaparte	Jules Michelet	fr	h
-46033	La Flandre pendant des trois derniers siècles	Joseph Marie Bruno Constantin Kervyn de Lettenhove	fr	h
-37678	Louis XI et Les États Pontificaux de France au XVe siècle	R. Rey	fr	h
-18919	Du style gothique au dix-neuvième siècle	Eugène-Emmanuel Viollet-le-Duc	fr	hjw
-66483	Un aventurier au XVIII siècle: Le chevalier d'Éon (1728-1810)	Octave Homberg and Fernand Jousselin	fr	bh
-44483	Bellefleur: Roman d'un comédien au XVIIe siècle	François de Nion	fr	h
-63714	Ivan le terrible; ou, La Russie au XVIe siècle	Aleksey Konstantinovich Tolstoy	fr	+h
-76907	La Légende des siècles tome IV	Victor Hugo	fr	o
-20700	Études sur la Littérature française au XIXe siècle - Tome 1	Alexandre Rodolphe Vinet	fr	
-8520	Voyage d'un Habitant de la Lune à Paris à la Fin du XVIIIe Siècle	Pierre Gallet	fr	ux
-74819	M. Renan, l'Allemagne et l'athéisme au XIXe siècle	Ernest Hello	fr	qr
-73847	Histoire du XIXe siècle (volume 3/3): III. Jusqu'à Waterloo	Jules Michelet	fr	h
-11586	L'Ameublement de l'Hôtel de Pitsembourg au milieu du XVIIe siècle	Robert D'Awans	fr	hj
-37305	Roman d'Eustache le moine, pirate fameux du XIIIe siècle		fr	+bfhv
-60618	Fragments d'épopées romanes du XIIe siècle		fr	fhov
-73199	Histoire du XIXe siècle (volume 2/3): II. Jusqu'au dix-huit Brumaire	Jules Michelet	fr	h
-37052	L'Instruction Publique en France et en Italie au dix-neuvième siècle	Charles Dejob	fr	h
-67252	Les poètes du peuple au XIXe siècle	Alphonse Viollet	fr	bo
-16336	Pour la patrie: Roman du XXe siècle	Jules Paul Tardivel	fr	r
-56990	Un grand français du XVIIme siècle : Pierre Paul Riquet et le canal du Midi	Jacques Fernay	fr	bh
-35840	François de Bienville: Scènes de la Vie Canadienne au XVII siècle	Joseph Marmette	fr	h
-78903	Histoire de l'idée laïque en France au XIXe siècle	Georges Weill	fr	
-77395	Virginie de Leyva: ou intérieur d'un couvent de femmes en Italie au commencement du dix-septième siècle	Philarète Chasles	fr	
-78284	L'évolution religieuse de l'Espagne au XVIe siècle	Jane Dieulafoy	fr	
-19022	The Science of Fingerprints: Classification and Uses	United States. Federal Bureau of Investigation		!s
-67375	Jackson's Gymnastics for the Fingers and Wrist	Edwin Ward Jackson		j
-43707	Finger-ring lore: historical, legendary, anecdotal	William Jones		hj
-24912	Finger plays for nursery and kindergarten	Emilie Poulsson		co
-66816	Automatic finger control	U.S. School of Music		j
-24664	Fairy Fingers	Anna Cora Ogden Mowatt Ritchie		
-48621	Light-Fingered Gentry	David Graham Phillips		
-36979	Finger prints	Francis Galton		s
-47911	Dactylography; Or, The Study of Finger-prints	Henry Faulds		hs
-63969	The history and poetry of finger-rings	Charles Edwards		fhov
-34859	The Origin of Finger-Printing	William James Herschel		h
-48406	The Atomic Fingerprint: Neutron Activation Analysis	Bernard Keisch		s
-31663	The Six Fingers of Time	R. A. Lafferty		+!x
-4587	Finger Posts on the Way of Life	T. S. Arthur		+
-69837	An index finger	Tulis Abrojal		q
-68292	Tales from silver lands	Charles Joseph Finger		+cfvy
-77494	Oscar Wilde in outline	Charles Joseph Finger		
-70298	The deformities of the fingers and toes	William Anderson		
-30811	The Moving Finger	E. Phillips Oppenheim		+
-74210	The moving finger	Natalie Sumner Lincoln		e
-9853	The Mystery of the Four Fingers	Fred M. White		+e
-76438	Hints on writing short stories	Charles Joseph Finger		
-61551	The Push of a Finger	Alfred Bester		+!x
-66724	The Four-Fingered Glove; Or, The Cost of a Lie	Nicholas Carter		e
-35912	The Finger of Fate: A Romance	Mayne Reid		l
-78492	Joseph Addison and his time	Charles Joseph Finger		
-30187	Death Points a Finger	Will Levinrew		+e
-77320	Fatal fingers: A mystery	William Le Queux		
-46446	Shifts and expedients of camp life, travel & exploration	William Barry Lord and Thomas Baines		at
-54365	A History of the Old English Letter Foundries	Talbot Baines Reed		hj
-12913	Moral Science; a Compendium of Ethics	Alexander Bain		pq
-21036	My Friend Smith: A Story of School and City Life	Talbot Baines Reed		+c
-21137	Parkhurst Boys, and Other Stories of School Life	Talbot Baines Reed		cy
-21044	The Willoughby Captains	Talbot Baines Reed		+ach
-21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac
-17522	Practical Essays	Alexander Bain		pq
-20991	Follow My Leader: The Boys of Templeton	Talbot Baines Reed		c
-48910	A Digit of the Moon: A Hindoo Love Story	F. W. Bain		flv
-21043	Reginald Cruden	Talbot Baines Reed		
-20935	The Substance of a Dream	F. W. Bain		fv
-24632	The Fifth Form at Saint Dominic's: A School Story	Talbot Baines Reed		+ch
-48909	The Ashes of a God	F. W. Bain		fv
-20994	Kilgorman: A Story of Ireland in 1798	Talbot Baines Reed		ah
-21037	The Cock-House at Fellsgarth	Talbot Baines Reed		+c
-16858	Wit, humor, reason, rhetoric, prose, poetry and story woven into eight popular lectures	George W. Bain		u
-21050	The Master of the Shell	Talbot Baines Reed		h
-20992	Tom, Dick and Harry	Talbot Baines Reed		+acu
-49033	A Draught of the Blue, together with An Essence of the Dusk	F. W. Bain		flov
-21042	Roger Ingleton, Minor	Talbot Baines Reed		+
-21039	Boycotted, and Other Stories	Talbot Baines Reed		+chy
-21038	A Dog with a Bad Name	Talbot Baines Reed		+c
-24963	Allison Bain; Or, By a Way She Knew Not	Margaret M. Robertson		+
-19874	Bubbles of the Foam	F. W. Bain		flvx
-30980	Kidnapped at the Altar; Or, The Romance of that Saucy Jessie Bain	Laura Jean Libbey		+l
-11499	An Essence of the Dusk, 5th Edition	F. W. Bain		fv
-48911	A Mine of Faults	F. W. Bain		fv
-13307	Scattergood Baines	Clarence Budington Kelland		+!
-64598	Comment placer sa fortune	Jacques Bainville	fr	i
-20993	Sir Ludar	Talbot Baines Reed		+ah
-57800	The flow of time in the Connecticut valley: geological imprints	George W. Bain and Howard A. Meyerhoff		!s
-63478	Histoire de France	Jacques Bainville	fr	h
-33322	Observations on the Present State of the Affairs of the River Plate	Thomas Baines		hz
-73478	Bismarck et la France	Jacques Bainville	fr	h
-64322	Les conséquences politiques de la paix	Jacques Bainville	fr	h
-35928	A Syrup of the Bees	F. W. Bain		fv
-74580	Filiations	Jacques Bainville	fr	
-61500	Les Bains de Bade: Petit Roman d'aventures Galantes et morales	René Boylesve	fr	al
-74628	La tasse de saxe	Jacques Bainville	fr	
-65213	Le Dix-huit Brumaire	Jacques Bainville	fr	h
-77229	Comment est née la révolution russe	Jacques Bainville	fr	
-32182	Encyclopaedia Britannica, 11th Edition, "Coquelin, Benoît Constant" to "Costume"			
-14301	Atlantida	Pierre Benoît		+!afv
-70350	Dr. B. Mure's materia medica: or, provings of the principal animal and vegetable poisons of the Brazilian…	Benoît Mure		s
-69281	The secret spring	Pierre Benoît		+!h
-34469	L'Atlantide	Pierre Benoît	fr	!a
-33701	Fraternal Charity	Benôit Valuy		qr
-16884	Ubu Roi, ou, les Polonais	Alfred Jarry	fr	+d
-26759	La vie et la mort du roi Richard III	William Shakespeare	fr	+dh
-25734	Correspondance de Voltaire avec le roi de Prusse	Voltaire and Frederick II	fr	h
-29549	Le Roi s'amuse	Victor Hugo	fr	+d
-56173	Théodore de Neuhoff, Roi de Corse	A. Le Glay	fr	bh
-40939	Under Cover	Wyndham Martyn and Roi Cooper Megrue		+ae
-49761	Le Roi au Masque d'Or	Marcel Schwob	fr	
-75246	It pays to advertise: A farcical fact in three acts	Roi Cooper Megrue and Walter Hackett		+du
-21277	La vie et la mort du roi Richard II	William Shakespeare	fr	dh
-35089	Curiosités historiques sur Louis XIII, Louis XIV, Louis XV, Mme de Maintenon, Mme de Pompadour, Mme du Barry…	J.-A. Le Roi	fr	h
-28485	Voyage autour du monde par la frégate du roi La Boudeuse et la flûte L'Étoile, en 1766, 1767, 1768 & 1769.	Louis-Antoine de Bougainville	fr	ht
-62196	Le roi Voltaire	Arsène Houssaye	fr	bh
-14059	Le Roi des Étudiants	Vinceslas-Eugène Dick	fr	
-12437	Histoire de St. Louis, Roi de France	Richard Girard de Bury	fr	h
-69165	Roi de Camargue	Jean Aicard	fr	
-72773	Le roi des montagnes	Edmond About	fr	+a
-30553	Les aventures du roi Pausole	Pierre Louÿs	fr	+u
-18312	Le roi Lear	William Shakespeare	fr	+d
-21856	Le roi Jean	William Shakespeare	fr	dh
-35010	Childéric, Roi des Francs, (tome second)	Anne Marie Beaufort d'Hautpoul	fr	h
-34991	Childéric, Roi des Francs, (tome premier)	Anne Marie Beaufort d'Hautpoul	fr	h
-64034	Souvenirs du célèbre marcheur Gallot, le roi des marcheurs. Première partie	Yves Gallot	fr	+abt
-78413	Report of Dr. Benjamin Franklin, and other commissioners, charged by the King of France, with the examination…	France. Commissaires chargés par le roi de l'examen du magnétisme animal		
-37050	Le Roi de Rome (1811-1832)	Henri Welschinger	fr	bhz
-28358	Le roi du Klondike	Raymond Auzias-Turenne	fr	+h
-25809	The Mascot of Sweet Briar Gulch	Henry Wallace Phillips		+a
-43483	Cruise of the "Alert": Four years in Patagonian, Polynesian, and Mascarene waters (1878-82)	R. W. Coppinger		nt
-40620	Hilda's Mascot: A Tale of "Maryland, My Maryland"	Mary E. Ireland		c
-39414	The Masculine Cross			hqr
-49417	Las máscaras, vol. 1/2	Ramón Pérez de Ayala	es	!d
-71145	The eternal masculine: Stories of men and boys	Mary Raymond Shipman Andrews		+ay
-49418	Las máscaras, vol. 2/2	Ramón Pérez de Ayala	es	!q
-46163	Maschere: Dramma in un atto	Roberto Bracco	it	d
-46773	Pietro Mascagni, con nota delle opere e ritratto	Giannotto Bastianelli	it	bj
-74010	The boy, me and the cat: Cruise of the Mascot, 1912-1913	Henry Merrihew Plummer		+abt
-25313	Um conto portuguez: episodio da guerra civil: a Maria da Fonte	Miguel J. T. Mascarenhas	pt	h
-25241	Surpreza	Miguel J. T. Mascarenhas	pt	d
-34204	La petite Fadette	George Sand	fr	l
-4347	My Young Alcides: A Faded Photograph	Charlotte M. Yonge		
-39020	Bert Wilson's Fadeaway Ball	J. W. Duffield		c
-47994	Pikku Fadette: Kyläkertomus	George Sand	fi	l
-29390	Astounding Stories of Super-Science April 1930	Anthony Pelcher		+!xy
-54779	Cheap Jack Zita	S. Baring-Gould		+
-34299	Homo-Culture; Or, The Improvement of Offspring Through Wiser Generation	M. L. Holbrook		qs
-18611	Les vrais sous-offs: Réponse à M. Descaves	Georges Darien and Édouard Dubus	fr	hz
-54228	El buey suelto... Cuadros edificantes de la vida de un solterón	José María de Pereda	es	
-29610	Las Solteronas	Claude Mancey	es	u
-58674	Trout Flies of Devon and Cornwall, and When and How to Use Them	G. W. Soltau		n
-77296	A lady's ride across Spanish Honduras	Maria Soltera		
-31695	Folhas Soltas	Alberto Dias Guimarães	pt	o
-46335	Mit liv og levned som jeg selv har forstaaet det	J. Fibiger	da	b
-24548	"Shiloh" as Seen by a Private Soldier	Warren Olney		bhz
-29417	D. Antonio Alves Martins: bispo de Vizeu: esboço biographico	Camilo Castelo Branco	pt	bh
-34961	O Bispo: Nova «Heresia», em verso	Guilherme Braga	pt	o
-62666	Harold's Town and its vicinity: Waltham Abbey, Waltham Cross, Cheshunt, and High Beech, Epping Forest	Freeman Bunting		ht
-53866	Thoughts on the Proposed Inclosure of Waltham (commonly called Epping) and Hainault Forests	Thomas Street		h
-53496	Reminiscences of Epping Forest			hnt
-53863	A Special Mortality among Infants at Loughton, in the Epping Rural Sanitary District	William Henry Power		h
-71434	Vom Reisen und Reisen lassen	Gerhard Kaestner	de	i
+22751	Littérature Française (Première Année): Moyen-Âge, Renaissance, Dix-Septième Siècle	Eugène Aubert	fr		
+30781	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 1 - (A)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	10
+53439	Les voyageurs du XIXe siècle	Jules Verne	fr	ht	28
+67469	Paris de siècle en siècle	Albert Robida	fr	h	
+12137	La Légende des Siècles	Victor Hugo		o	
+57656	Dictionnaire d'argot fin-de-siècle	Charles Virmaître	fr		
+29049	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome I	Roger de Rabutin Bussy	fr	hlu	
+46142	La femme au dix-huitième siècle	Edmond de Goncourt and Jules de Goncourt	fr	h	
+30785	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 5 - (D - E- F)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	11
+35103	Le Vingtième Siècle: La Vie Électrique	Albert Robida	fr	x	43
+30783	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 3 - (C suite)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	11
+55869	Les grands navigateurs du XVIIIe siècle	Jules Verne	fr	ht	25
+30789	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 9 - (T - U - V - Y - Z)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	10
+40496	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome III	Roger de Rabutin Bussy	fr	hl	
+30787	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 7 - (P)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	10
+30782	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 2 - (A suite - C)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	15
+30786	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 6 - (G - H - I - J - K - L - M…	Eugène-Emmanuel Viollet-le-Duc	fr	hj	9
+53331	Lexique comparé de la langue de Molière et des écrivains du XVIIe siècle	F. Génin	fr		
+68355	Œuvres de Voltaire Tome XIX: Siècle de Louis XIV.—Tome I	Voltaire	fr	h	
+57992	Des variations du langage français depuis le XIIe siècle	F. Génin	fr		
+45787	Zofloya, ou le Maure, Histoire du XVe siècle	Charlotte Dacre	fr	hw	
+69631	Œuvres de Voltaire Tome XX: Siècle de Louis XIV.—Tome II	Voltaire	fr	h	
+44187	Mesdames Nos Aïeules: dix siècles d'élégances	Albert Robida	fr	hj	20
+40399	Les Usages du Siècle : lettres, conseils pratiques, le Savoir-vivre		fr		
+42986	La Cour de Lunéville au XVIIIe siècle	Gaston Maugras	fr	h	
+12749	Études Littéraires; dix-huitième siècle	Émile Faguet	fr		
+40902	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome IV	Roger de Rabutin Bussy	fr	hl	
+30788	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 8 - (Q suite - R - S)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	7
+30784	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 4 - (C suite)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	10
+67853	Paris de siècle en siècle: Le Cœur de Paris — Splendeurs et souvenirs	Albert Robida	fr	hj	28
+56072	La vie privée d'autrefois; Arts et métiers, modes, moeurs, usages des parisiens du XIIe au XVIIIe siècle. Les…	Alfred Franklin	fr	+h	
+59365	Études sur l'industrie et la classe industrielle à Paris au XIIIe et au XIVe siècle	Gustave Fagniez	fr	h	
+54089	La vie nomade et les routes d'Angleterre au 14e siècle	J. J. Jusserand	fr	h	
+72885	La Légende des siècles tome I	Victor Hugo	fr	o	
+43389	Une Maladie Morale: Le mal du siècle	Paul Charpentier	fr	hq	
+28789	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome II	Roger de Rabutin Bussy	fr	h	
+76638	La Légende des siècles tome III	Victor Hugo	fr	o	
+76396	La Légende des siècles tome II	Victor Hugo	fr	fov	
+53950	La Panhypocrisiade, ou le spectacle infernal du seizième siècle	Népomucène-Louis Lemercier	fr	dqu	
+29114	La cour et la ville de Madrid vers la fin du XVIIe siècle	Madame d' Aulnoy	fr	t	
+58818	Quelques dames du XVIe siècle et leurs peintres	Henri Bouchot	fr	hj	
+71429	Histoire du XIXe siècle (volume 1/3): I. Directoire. Origine des Bonaparte	Jules Michelet	fr	h	
+46033	La Flandre pendant des trois derniers siècles	Joseph Marie Bruno Constantin Kervyn de Lettenhove	fr	h	
+37678	Louis XI et Les États Pontificaux de France au XVe siècle	R. Rey	fr	h	
+18919	Du style gothique au dix-neuvième siècle	Eugène-Emmanuel Viollet-le-Duc	fr	hjw	
+66483	Un aventurier au XVIII siècle: Le chevalier d'Éon (1728-1810)	Octave Homberg and Fernand Jousselin	fr	bh	
+44483	Bellefleur: Roman d'un comédien au XVIIe siècle	François de Nion	fr	h	
+63714	Ivan le terrible; ou, La Russie au XVIe siècle	Aleksey Konstantinovich Tolstoy	fr	+h	
+76907	La Légende des siècles tome IV	Victor Hugo	fr	o	
+20700	Études sur la Littérature française au XIXe siècle - Tome 1	Alexandre Rodolphe Vinet	fr		
+8520	Voyage d'un Habitant de la Lune à Paris à la Fin du XVIIIe Siècle	Pierre Gallet	fr	ux	
+74819	M. Renan, l'Allemagne et l'athéisme au XIXe siècle	Ernest Hello	fr	qr	
+73847	Histoire du XIXe siècle (volume 3/3): III. Jusqu'à Waterloo	Jules Michelet	fr	h	
+11586	L'Ameublement de l'Hôtel de Pitsembourg au milieu du XVIIe siècle	Robert D'Awans	fr	hj	
+37305	Roman d'Eustache le moine, pirate fameux du XIIIe siècle		fr	+bfhv	
+60618	Fragments d'épopées romanes du XIIe siècle		fr	fhov	
+73199	Histoire du XIXe siècle (volume 2/3): II. Jusqu'au dix-huit Brumaire	Jules Michelet	fr	h	
+37052	L'Instruction Publique en France et en Italie au dix-neuvième siècle	Charles Dejob	fr	h	
+67252	Les poètes du peuple au XIXe siècle	Alphonse Viollet	fr	bo	
+16336	Pour la patrie: Roman du XXe siècle	Jules Paul Tardivel	fr	r	
+56990	Un grand français du XVIIme siècle : Pierre Paul Riquet et le canal du Midi	Jacques Fernay	fr	bh	4
+35840	François de Bienville: Scènes de la Vie Canadienne au XVII siècle	Joseph Marmette	fr	h	
+78903	Histoire de l'idée laïque en France au XIXe siècle	Georges Weill	fr		
+77395	Virginie de Leyva: ou intérieur d'un couvent de femmes en Italie au commencement du dix-septième siècle	Philarète Chasles	fr		
+78284	L'évolution religieuse de l'Espagne au XVIe siècle	Jane Dieulafoy	fr		
+19022	The Science of Fingerprints: Classification and Uses	United States. Federal Bureau of Investigation		!s	8
+67375	Jackson's Gymnastics for the Fingers and Wrist	Edwin Ward Jackson		j	
+43707	Finger-ring lore: historical, legendary, anecdotal	William Jones		hj	8
+24912	Finger plays for nursery and kindergarten	Emilie Poulsson		co	5
+66816	Automatic finger control	U.S. School of Music		j	5
+24664	Fairy Fingers	Anna Cora Ogden Mowatt Ritchie			
+48621	Light-Fingered Gentry	David Graham Phillips			
+36979	Finger prints	Francis Galton		s	3
+47911	Dactylography; Or, The Study of Finger-prints	Henry Faulds		hs	
+63969	The history and poetry of finger-rings	Charles Edwards		fhov	
+34859	The Origin of Finger-Printing	William James Herschel		h	
+48406	The Atomic Fingerprint: Neutron Activation Analysis	Bernard Keisch		s	
+31663	The Six Fingers of Time	R. A. Lafferty		+!x	
+4587	Finger Posts on the Way of Life	T. S. Arthur		+	
+69837	An index finger	Tulis Abrojal		q	
+68292	Tales from silver lands	Charles Joseph Finger		+cfvy	
+77494	Oscar Wilde in outline	Charles Joseph Finger			
+70298	The deformities of the fingers and toes	William Anderson			
+30811	The Moving Finger	E. Phillips Oppenheim		+	
+74210	The moving finger	Natalie Sumner Lincoln		e	
+9853	The Mystery of the Four Fingers	Fred M. White		+e	
+76438	Hints on writing short stories	Charles Joseph Finger			
+61551	The Push of a Finger	Alfred Bester		+!x	
+66724	The Four-Fingered Glove; Or, The Cost of a Lie	Nicholas Carter		e	
+35912	The Finger of Fate: A Romance	Mayne Reid		l	
+78492	Joseph Addison and his time	Charles Joseph Finger			
+30187	Death Points a Finger	Will Levinrew		+e	
+77320	Fatal fingers: A mystery	William Le Queux			
+46446	Shifts and expedients of camp life, travel & exploration	William Barry Lord and Thomas Baines		at	13
+54365	A History of the Old English Letter Foundries	Talbot Baines Reed		hj	8
+12913	Moral Science; a Compendium of Ethics	Alexander Bain		pq	
+21036	My Friend Smith: A Story of School and City Life	Talbot Baines Reed		+c	
+21137	Parkhurst Boys, and Other Stories of School Life	Talbot Baines Reed		cy	
+21044	The Willoughby Captains	Talbot Baines Reed		+ach	
+21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac	
+17522	Practical Essays	Alexander Bain		pq	
+20991	Follow My Leader: The Boys of Templeton	Talbot Baines Reed		c	
+48910	A Digit of the Moon: A Hindoo Love Story	F. W. Bain		flv	
+21043	Reginald Cruden	Talbot Baines Reed			
+20935	The Substance of a Dream	F. W. Bain		fv	
+24632	The Fifth Form at Saint Dominic's: A School Story	Talbot Baines Reed		+ch	
+48909	The Ashes of a God	F. W. Bain		fv	
+20994	Kilgorman: A Story of Ireland in 1798	Talbot Baines Reed		ah	
+21037	The Cock-House at Fellsgarth	Talbot Baines Reed		+c	
+16858	Wit, humor, reason, rhetoric, prose, poetry and story woven into eight popular lectures	George W. Bain		u	
+21050	The Master of the Shell	Talbot Baines Reed		h	
+20992	Tom, Dick and Harry	Talbot Baines Reed		+acu	
+49033	A Draught of the Blue, together with An Essence of the Dusk	F. W. Bain		flov	
+21042	Roger Ingleton, Minor	Talbot Baines Reed		+	
+21039	Boycotted, and Other Stories	Talbot Baines Reed		+chy	
+21038	A Dog with a Bad Name	Talbot Baines Reed		+c	
+24963	Allison Bain; Or, By a Way She Knew Not	Margaret M. Robertson		+	
+19874	Bubbles of the Foam	F. W. Bain		flvx	
+30980	Kidnapped at the Altar; Or, The Romance of that Saucy Jessie Bain	Laura Jean Libbey		+l	
+11499	An Essence of the Dusk, 5th Edition	F. W. Bain		fv	
+48911	A Mine of Faults	F. W. Bain		fv	
+13307	Scattergood Baines	Clarence Budington Kelland		+!	
+64598	Comment placer sa fortune	Jacques Bainville	fr	i	
+20993	Sir Ludar	Talbot Baines Reed		+ah	
+57800	The flow of time in the Connecticut valley: geological imprints	George W. Bain and Howard A. Meyerhoff		!s	4
+63478	Histoire de France	Jacques Bainville	fr	h	
+33322	Observations on the Present State of the Affairs of the River Plate	Thomas Baines		hz	
+73478	Bismarck et la France	Jacques Bainville	fr	h	
+64322	Les conséquences politiques de la paix	Jacques Bainville	fr	h	
+35928	A Syrup of the Bees	F. W. Bain		fv	
+74580	Filiations	Jacques Bainville	fr		
+61500	Les Bains de Bade: Petit Roman d'aventures Galantes et morales	René Boylesve	fr	al	
+74628	La tasse de saxe	Jacques Bainville	fr		
+65213	Le Dix-huit Brumaire	Jacques Bainville	fr	h	
+77229	Comment est née la révolution russe	Jacques Bainville	fr		
+32182	Encyclopaedia Britannica, 11th Edition, "Coquelin, Benoît Constant" to "Costume"				3
+14301	Atlantida	Pierre Benoît		+!afv	
+70350	Dr. B. Mure's materia medica: or, provings of the principal animal and vegetable poisons of the Brazilian…	Benoît Mure		s	
+69281	The secret spring	Pierre Benoît		+!h	
+34469	L'Atlantide	Pierre Benoît	fr	!a	
+33701	Fraternal Charity	Benôit Valuy		qr	
+16884	Ubu Roi, ou, les Polonais	Alfred Jarry	fr	+d	
+26759	La vie et la mort du roi Richard III	William Shakespeare	fr	+dh	
+25734	Correspondance de Voltaire avec le roi de Prusse	Voltaire and Frederick II	fr	h	
+29549	Le Roi s'amuse	Victor Hugo	fr	+d	
+56173	Théodore de Neuhoff, Roi de Corse	A. Le Glay	fr	bh	
+40939	Under Cover	Wyndham Martyn and Roi Cooper Megrue		+ae	
+49761	Le Roi au Masque d'Or	Marcel Schwob	fr		
+75246	It pays to advertise: A farcical fact in three acts	Roi Cooper Megrue and Walter Hackett		+du	
+21277	La vie et la mort du roi Richard II	William Shakespeare	fr	dh	
+35089	Curiosités historiques sur Louis XIII, Louis XIV, Louis XV, Mme de Maintenon, Mme de Pompadour, Mme du Barry…	J.-A. Le Roi	fr	h	
+28485	Voyage autour du monde par la frégate du roi La Boudeuse et la flûte L'Étoile, en 1766, 1767, 1768 & 1769.	Louis-Antoine de Bougainville	fr	ht	
+62196	Le roi Voltaire	Arsène Houssaye	fr	bh	
+14059	Le Roi des Étudiants	Vinceslas-Eugène Dick	fr		
+12437	Histoire de St. Louis, Roi de France	Richard Girard de Bury	fr	h	
+69165	Roi de Camargue	Jean Aicard	fr		
+72773	Le roi des montagnes	Edmond About	fr	+a	
+30553	Les aventures du roi Pausole	Pierre Louÿs	fr	+u	
+18312	Le roi Lear	William Shakespeare	fr	+d	
+21856	Le roi Jean	William Shakespeare	fr	dh	
+35010	Childéric, Roi des Francs, (tome second)	Anne Marie Beaufort d'Hautpoul	fr	h	
+34991	Childéric, Roi des Francs, (tome premier)	Anne Marie Beaufort d'Hautpoul	fr	h	
+64034	Souvenirs du célèbre marcheur Gallot, le roi des marcheurs. Première partie	Yves Gallot	fr	+abt	
+78413	Report of Dr. Benjamin Franklin, and other commissioners, charged by the King of France, with the examination…	France. Commissaires chargés par le roi de l'examen du magnétisme animal			
+37050	Le Roi de Rome (1811-1832)	Henri Welschinger	fr	bhz	
+28358	Le roi du Klondike	Raymond Auzias-Turenne	fr	+h	
+25809	The Mascot of Sweet Briar Gulch	Henry Wallace Phillips		+a	
+43483	Cruise of the "Alert": Four years in Patagonian, Polynesian, and Mascarene waters (1878-82)	R. W. Coppinger		nt	
+40620	Hilda's Mascot: A Tale of "Maryland, My Maryland"	Mary E. Ireland		c	
+39414	The Masculine Cross			hqr	
+49417	Las máscaras, vol. 1/2	Ramón Pérez de Ayala	es	!d	
+71145	The eternal masculine: Stories of men and boys	Mary Raymond Shipman Andrews		+ay	
+49418	Las máscaras, vol. 2/2	Ramón Pérez de Ayala	es	!q	
+46163	Maschere: Dramma in un atto	Roberto Bracco	it	d	
+46773	Pietro Mascagni, con nota delle opere e ritratto	Giannotto Bastianelli	it	bj	
+74010	The boy, me and the cat: Cruise of the Mascot, 1912-1913	Henry Merrihew Plummer		+abt	9
+25313	Um conto portuguez: episodio da guerra civil: a Maria da Fonte	Miguel J. T. Mascarenhas	pt	h	
+25241	Surpreza	Miguel J. T. Mascarenhas	pt	d	
+34204	La petite Fadette	George Sand	fr	l	
+4347	My Young Alcides: A Faded Photograph	Charlotte M. Yonge			
+39020	Bert Wilson's Fadeaway Ball	J. W. Duffield		c	
+47994	Pikku Fadette: Kyläkertomus	George Sand	fi	l	
+29390	Astounding Stories of Super-Science April 1930	Anthony Pelcher		+!xy	
+54779	Cheap Jack Zita	S. Baring-Gould		+	
+34299	Homo-Culture; Or, The Improvement of Offspring Through Wiser Generation	M. L. Holbrook		qs	9
+18611	Les vrais sous-offs: Réponse à M. Descaves	Georges Darien and Édouard Dubus	fr	hz	
+54228	El buey suelto... Cuadros edificantes de la vida de un solterón	José María de Pereda	es		
+29610	Las Solteronas	Claude Mancey	es	u	
+58674	Trout Flies of Devon and Cornwall, and When and How to Use Them	G. W. Soltau		n	
+77296	A lady's ride across Spanish Honduras	Maria Soltera			
+31695	Folhas Soltas	Alberto Dias Guimarães	pt	o	
+46335	Mit liv og levned som jeg selv har forstaaet det	J. Fibiger	da	b	
+24548	"Shiloh" as Seen by a Private Soldier	Warren Olney		bhz	
+29417	D. Antonio Alves Martins: bispo de Vizeu: esboço biographico	Camilo Castelo Branco	pt	bh	
+34961	O Bispo: Nova «Heresia», em verso	Guilherme Braga	pt	o	
+62666	Harold's Town and its vicinity: Waltham Abbey, Waltham Cross, Cheshunt, and High Beech, Epping Forest	Freeman Bunting		ht	10
+53866	Thoughts on the Proposed Inclosure of Waltham (commonly called Epping) and Hainault Forests	Thomas Street		h	
+53496	Reminiscences of Epping Forest			hnt	
+53863	A Special Mortality among Infants at Loughton, in the Epping Rural Sanitary District	William Henry Power		h	
+71434	Vom Reisen und Reisen lassen	Gerhard Kaestner	de	i	

@@ -1,519 +1,519 @@
 lets-read/4e8e236f-4f1e-4760-a753-6cd5423ed106_signed	Mga kaibigan - FSL	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4e8e236f-4f1e-4760-a753-6cd5423ed106_signed/Friends_eng_PORTRAIT_V12024.04.02T163516+0000.pdf	https://letsread-images.hamropatro.com/Fh3uEArRu9buwQztR3-WfKfcBj0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/099ef401-d4ea-47b3-b21b-a330bd0e1479.jpg
-17786	Mga Dakilang Pilipino; o ang kaibigan ng mga nagaaral	Jose N. Sevilla	tl	bh
-18282	Buhay at Mga Ginawâ ni Dr. José Rizal	Pascual Hicaro Poblete	tl	bh
-41540	Mga Paquigpulong sa Iningles ug Binisaya	Gregorio de Santiago Vela		
-18888	Ang mga Anak Dalita	Patricio Mariano	tl	
-20820	Larawan: Mga Sugilanon ug Dinalídalí	Vincente Rama	ceb	y
-18802	Paalaala sa mga Mapagusapin	José Rizal	tl	fv
-18887	Si Rizal at ang mga Diwata: Zarzuelang Tagalog na may Dalawang Yugto	Jose N. Sevilla	tl	bd
+17786	Mga Dakilang Pilipino; o ang kaibigan ng mga nagaaral	Jose N. Sevilla	tl	bh	3
+18282	Buhay at Mga Ginawâ ni Dr. José Rizal	Pascual Hicaro Poblete	tl	bh	
+41540	Mga Paquigpulong sa Iningles ug Binisaya	Gregorio de Santiago Vela			
+18888	Ang mga Anak Dalita	Patricio Mariano	tl		
+20820	Larawan: Mga Sugilanon ug Dinalídalí	Vincente Rama	ceb	y	
+18802	Paalaala sa mga Mapagusapin	José Rizal	tl	fv	
+18887	Si Rizal at ang mga Diwata: Zarzuelang Tagalog na may Dalawang Yugto	Jose N. Sevilla	tl	bd	
 lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/de700c6b-516f-4c95-a6b1-674bd8389c87/ការវះកាត់លើកដំបូងរបស់វេជ្ជបណ្ឌិតសុខា_eng_PORTRAIT_V12024.04.03T124237+0000.pdf	https://letsread-images.hamropatro.com/FU88DBiPJBX-sGiKbodWqdxBBUA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/84a4bd46-4009-4ae8-ab3b-6782a7d82389.jpg
-17921	Manual of Surgery Volume First: General Surgery. Sixth Edition.	Alexis Thomson and Alexander Miles		
-72658	The principles and practice of modern surgery	Roswell Park		
-26038	Drawings and Pharmacy in Al-Zahrawi's 10th-Century Surgical Treatise	Sami Khalaf Hamarneh		hs
-40424	Surgical Instruments in Greek and Roman Times	John Stewart Milne		h
-41710	A System of Operative Surgery, Volume 4 (of 4)			
-24564	A Manual of the Operations of Surgery	Joseph Bell		
-21280	Surgical Experiences in South Africa, 1899-1900	George Henry Makins		hz
-49011	The Annals of the Barber-Surgeons of London			h
-18492	Star Surgeon	Alan Edward Nourse		!x
-41725	Surgery, with special reference to podiatry	Maximilian Stern and Edward Adams		!
-50640	Elements of Surgery	Robert Liston		
-73452	Plastic and cosmetic surgery	Frederick Strange Kolle		
-48929	Backwoods Surgery & Medicine	Charles Stuart Moody		
-12387	Paul Faber, Surgeon	George MacDonald		
-55692	The Surgery of Ritual Circumcision	Jacob Snowman		r
-29307	North American Medical and Surgical Journal, Vol. 2, No. 3, July, 1826			h
-6428	The Surgeon's Daughter	Walter Scott		
-11086	A Surgeon in Belgium	Henry Sessions Souttar		!bhz
-76190	A Confederate surgeon's letters to his wife	Spencer Glasgow Welch		+!bhz
-75773	Two years' captivity in German East Africa: being the personal experiences of Surgeon E. C. H., Royal Navy	E. C. H.		!bhz
-72084	Travels in Western Africa, in the years 1818, 19, 20, and 21, from the river Gambia, through Woolli, Bondoo…	William Gray and Staff Surgeon Dochard		ht
-28322	Pioneer Surgery in Kentucky: A Sketch	David Wendel Yandell		bh
-65622	Commentaries on the Surgery of the War in Portugal, Spain, France, and the Netherlands	G. J. Guthrie		hz
-34157	The Compleat Surgeon	M. Le Clerc		
-70264	Women as army surgeons: Being the history of the Women's Hospital Corps in Paris, Wimereux and Endell Street…	Flora Murray		bhz
-23769	Report on Surgery to the Santa Clara County Medical Society	J. Bradford Cox		
-61267	The Surgery of the Skull and Brain	Louis Bathe Rawling		
-67734	Landmarks Medical and Surgical	Luther Holden and James Shuter		
-77265	A surgeon in khaki	Arthur Anderson Martin		
-37035	Journal of Dr. Elias Cornelius, a Revolutionary Surgeon	Elias Cornelius		bhz
-36624	Adventures of Working Men. From the Notebook of a Working Surgeon	George Manville Fenn		b
-59543	How to Use a Galvanic Battery in Medicine and Surgery	Herbert Tibbits		
-58233	A Surgeon in Arms	R. J. Manion		bhz
-62720	A Short Narrative of an Extraordinary Delivery of Rabbets, Perform'd by Mr. John Howard Surgeon at Guilford	Nathanael St. André		h
-59175	Nashville Journal of Medicine and Surgery, Vol. CX. March, 1916. No. 3			
-58903	The Monthly Review of Dental Surgery, No. VIII. October, 1880. Vol. I.			
-5650	Sketches by Seymour — Complete	Robert Seymour		uy
-14565	Cosmos: A Sketch of the Physical Description of the Universe, Vol. 1	Alexander von Humboldt		s
-29247	The Academic Questions, Treatise De Finibus, and Tusculan Disputations, of M.T. Cicero, With a Sketch of the…	Marcus Tullius Cicero		q
-58988	Character Sketches of Romance, Fiction, and the Drama, Vol. 4	Ebenezer Cobham Brewer		
-26117	Sketches of the Fair Sex, in All Parts of the World.			h
-75942	Lectures and biographical sketches	Ralph Waldo Emerson		bq
-19781	Sketches	Benjamin Disraeli		hl
-21597	Jersey Street and Jersey Lane: Urban and Suburban Sketches	H. C. Bunner		
-1015	The Oregon Trail: Sketches of Prairie and Rocky-Mountain Life	Francis Parkman		ht
-27340	Outdoor Sketching	Francis Hopkinson Smith		jn
-3837	Hospital Sketches	Louisa May Alcott		bh
-24816	Life at Puget Sound: With Sketches of Travel in Washington Territory, British Columbia, Oregon and California	Caroline C. Leighton		ht
-58596	Character Sketches of Romance, Fiction, and the Drama, Vol. 2	Ebenezer Cobham Brewer		
-22731	Tin-types taken in the streets of New York: a series of stories and sketches portraying many singular phases…	Lemuel Ely Quigg		+y
-25470	Mud and Khaki: Sketches from Flanders and France	Vernon Bartlett		!hz
-18893	Sketches and Studies in Italy and Greece, Complete	John Addington Symonds		t
-8744	A Sportsman's Sketches, Volume 2	Ivan Sergeevich Turgenev		+y
-3533	Sunshine Sketches of a Little Town	Stephen Leacock		uy
-15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hr
-14593	Norse Tales and Sketches	Alexander Lange Kielland		y
-16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hr
-58391	The engineer's sketch-book of mechanical movements, devices, appliances, contrivances and details employed in…	Thomas Walter Barber		
-7007	The True Story of My Life: A Sketch	H. C. Andersen		b
-40826	The Group Mind: A Sketch of the Principles of Collective Psychology	William McDougall		p
-16516	Walker's Appeal, with a Brief Sketch of His Life	David Walker and Henry Highland Garnet		bh
-70929	Guatemala: the land of the quetzal; a sketch	William Tufts Brigham		ht
-11431	Character Sketches of Romance, Fiction and the Drama, Vol. 1	Ebenezer Cobham Brewer		
-20851	Character Sketches of Romance, Fiction and the Drama, Vol. 3	Ebenezer Cobham Brewer		
-59322	A Life of Napoleon Bonaparte, with a Sketch of Josephine, Empress of the French.	Ida M. Tarbell		bhz
-57070	Napoleon: A Sketch of His Life, Character, Struggles, and Achievements	Thomas E. Watson		bhz
-584	Our Nig; Or, Sketches from the Life of a Free Black, in a Two-story White House, North	Harriet E. Wilson		+
-53672	Sketches in Crude-oil	John J. McLaurin		h
-75107	Sketch of the Analytical Engine invented by Charles Babbage, Esq.	Luigi Federico Menabrea		
-8597	A Sportsman's Sketches	Ivan Sergeevich Turgenev		+y
-923	A Sketch of the Life of Brig. Gen. Francis Marion and a History of His Brigade	William Dobein James		bhz
-3337	Hunting the Grisly and Other Sketches	Theodore Roosevelt		ahn
-24818	Sketches of Travel in Normandy and Maine	Edward A. Freeman		hjt
-8425	Caesar: A Sketch	James Anthony Froude		bh
-42890	The Paris Sketch Book of Mr. M. A. Titmarsh; and the Irish Sketch Book	William Makepeace Thackeray		tu
-16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		h
-13325	Sketches of the Natural History of Ceylon	James Emerson Tennent		ns
-47119	Fragments of Earth Lore: Sketches & Addresses Geological and Geographical	James Geikie		s
-39124	Voltaire: A Sketch of His Life and Works	J. M. Wheeler and G. W. Foote		bhq
-30210	Comic Bible Sketches, Reprinted from "The Freethinker"	G. W. Foote		ru
-22990	Historical Sketch of the Cathedral of Strasburg			hj
-53861	The Apple-Tree Table, and Other Sketches	Herman Melville		!y
-70086	Sketch of the Reformation in England	John J. Blunt		h
-41566	Curiosities of Superstition, and Sketches of Some Unrevealed Religions	W. H. Davenport Adams		fhr
-3326	The Well-Beloved: A Sketch of a Temperament	Thomas Hardy		
-46680	Fishing with the fly: sketches by lovers of the art, with illustrations of standard flies			n
-40604	Art in America: A Critical and Historial Sketch	S. G. W. Benjamin		hj
-2768	The Paris Sketch Book of Mr. M. A. Titmarsh	William Makepeace Thackeray		tu
-46565	Picturesque Sketches of London, Past and Present	Thomas Miller		h
-46530	Cornish Worthies: Sketches of Some Eminent Cornish Men and Families, Volume 2 (of 2)	Walter H. Tregellas		h
-38164	English Book-Illustration of To-day	R. E. D. Sketchley		j
-42090	Flagg's The Far West, 1836-1837, part 2; and De Smet's Letters and Sketches, 1841-1842	Edmund Flagg and Pierre-Jean de Smet		ht
-15294	A Country Doctor and Selected Stories and Sketches	Sarah Orne Jewett		y
-8090	Our Old Home: A Series of English Sketches	Nathaniel Hawthorne		t
-1870	Reginald in Russia, and Other Sketches	Saki		uy
-46199	Sketch of the History of the Knights Templars	James Burnes		hz
-49765	Some Eminent Women of Our Times: Short Biographical Sketches	Millicent Garrett Fawcett		b
-39298	Modern Leaders: Being a Series of Biographical Sketches	Justin McCarthy		bh
-16935	Thomas Henry Huxley; A Sketch Of His Life And Work	P. Chalmers Mitchell		bs
-46529	Cornish Worthies: Sketches of Some Eminent Cornish Men and Families, Volume 1 (of 2)	Walter H. Tregellas		bh
-46644	Invention and Discovery: Curious Facts and Characteristic Sketches			hs
-71562	Greece and Babylon: A comparative sketch of Mesopotamian, Anatolian and Hellenic religions	Lewis Richard Farnell		hr
-45784	Gallery of Comicalities; Embracing Humorous Sketches	Robert Cruikshank and others		+u
-47450	The Gamekeeper at Home: Sketches of natural history and rural life (Illustrated)	Richard Jefferies		n
-46689	Burgundy: The Splendid Duchy. Stories and Sketches in South Burgundy	Percy Allen		!fhtv
-31799	Sketch of a New Esthetic of Music	Ferruccio Busoni		jq
-46090	Lancashire Sketches	Edwin Waugh		t
-46323	The Soul of the Soldier: Sketches from the Western Battle-Front	Thomas Tiplady		!bhz
-41150	Italy; with sketches of Spain and Portugal	William Beckford		t
-52189	Sketches of Persia	John Malcolm		ht
-39334	Blazing the Way; Or, True Stories, Songs and Sketches of Puget Sound	Emily Inez Denny		h
-14972	Sketches and Studies in Italy and Greece, First Series	John Addington Symonds		t
-47150	A Book of Burlesque: Sketches of English Stage Travestie and Parody	William Davenport Adams		+u
-39911	The Army Mule, and Other War Sketches	Henry A. Castle		hu
-44743	My Sketch Book			hju
-22673	Plantation sketches	Margaret Devereux		bh
-15985	Deephaven and Selected Stories & Sketches	Sarah Orne Jewett		y
-38596	Notable Women Authors of the Day: Biographical Sketches	Helen C. Black		b
-40925	From sketch-book and diary	Elizabeth Butler		t
-43795	Sketches of Central Asia (1868)	Ármin Vámbéry		ht
-37573	Pencil Sketches; or, Outlines of Character and Manners	Eliza Leslie		uy
-37910	Homes of American Statesmen; With Anecdotical, Personal, and Descriptive Sketches			bh
-27969	The county regiment: a sketch of the Second Regiment of Connecticut Volunteer Heavy Artillery, originally the…	Dudley Landon Vaill		!hz
-55781	Willem Adriaan Van Der Stel, and Other Historical Sketches	George McCall Theal		h
-45380	Artists and Arabs; Or, Sketching in Sunshine	Henry Blackburn		jt
-51018	Three Days in the Village, and Other Sketches.	Leo Tolstoy		+y
-3192	The Curious Republic of Gondour, and Other Whimsical Sketches	Mark Twain		uy
-47917	The Old Furniture Book, with a Sketch of Past Days and Ways	N. Hudson Moore		hj
-71936	Pen and pencil sketches of Faröe and Iceland: With an appendix containing translations from the Icelandic and…	Andrew James Symington		ft
-49792	Personal sketches of his own times, Vol. 1 (of 3)	Jonah Barrington		bh
-4226	Empress Josephine: An Historical Sketch of the Days of Napoleon	L. Mühlbach		bh
-62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h
-74088	Famous funny fellows: Brief biographical sketches of American humorists	William Montgomery Clemens		bu
-50423	Zachariah Chandler: An Outline Sketch of His Life and Public Services			bh
-21859	Historical Sketches, Volume I (of 3)	John Henry Newman		h
-53985	The Celtic Christianity of Cornwall: Divers Sketches and Studies	Thomas Taylor		h
-43705	Excursions in the mountains of Ronda and Granada, with characteristic sketches of the inhabitants of southern…	C. Rochfort‏ Scott		t
-53510	Sketch of the Sikhs	John Malcolm		hr
-35434	Above the Snow Line: Mountaineering Sketches Between 1870 and 1880	C. T. Dent		at
-49406	The Dawn of the XIXth Century in England: A social sketch of the times	John Ashton		h
-918	Sketches of Young Gentlemen	Charles Dickens		u
-64312	Turner's Sketches and Drawings	A. J. Finberg		hj
-40394	Sketches from the Subject and Neighbour Lands of Venice	Edward A. Freeman		hjt
-912	Mudfog and Other Sketches	Charles Dickens		uy
-43012	Opium Eating: An Autobiographical Sketch by an Habituate			bhz
-2133	Chinese Sketches	Herbert Allen Giles		h
-38469	The Life of Benjamin Franklin, Illustrated by Tales, Sketches, and Anecdotes	Samuel G. Goodrich		bh
-40881	Workhouse Characters, and other sketches of the life of the poor.	Margaret Wynne Nevinson		
-14634	Sketches and Studies in Italy and Greece, Second Series	John Addington Symonds		hjt
-43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		ht
-14443	Sketches in the House: The Story of a Memorable Session (1893)	T. P. O'Connor		h
-39543	A Holiday in Bed, and Other Sketches	J. M. Barrie		u
-72123	The Arctic World: Its plants, animals, and natural phenomena. With a historical sketch of Arctic discovery…			nst
-40036	Tramping with Tramps: Studies and Sketches of Vagabond Life	Josiah Flynt		h
-2234	Sketches in Lavender, Blue and Green	Jerome K. Jerome		uy
-46397	Legends: Autobiographical Sketches	August Strindberg		b
-21033	Sketch of the Mythology of the North American Indians	John Wesley Powell		fv
-53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		ht
-53952	Impressions of England; or, Sketches of English Scenery and Society	A. Cleveland Coxe		ht
-11376	Autobiographical Sketches	Annie Besant		b
-14419	Grammatical Sketch of the Heve Language	Buckingham Smith		
-53248	Gallant Little Wales: Sketches of its people, places and customs			!t
-54782	Sketches from Eastern History	Theodor Nöldeke		h
-13051	Sketches of Japanese Manners and Customs	J. M. W. Silver		ht
-916	Sketches of Young Couples	Charles Dickens		u
-8091	Sketches and Studies	Nathaniel Hawthorne		bh
-46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!n
-13570	Sketches of the Covenanters	J. C. McFeeters		h
-48213	Religious Studies, Sketches and Poems	Harriet Beecher Stowe		or
-57237	David Cusick's Sketches of Ancient History of the Six Nations	David Cusick		fhv
-18042	A General Sketch of the European War: The First Phase	Hilaire Belloc		hz
-42737	The Cape Peninsula: Pen and Colour Sketches	Réné Hansard		hjt
-9590	Margaret Smith's Journal, and Tales and Sketches, Complete	John Greenleaf Whittier		h
-54083	Sketch-Book of the North	George Eyre-Todd		ht
-54153	Biographical Sketches of the Generals of the Continental Army of the Revolution	Mary Theresa Leiter		bh
-41579	Kimiko, and Other Japanese Sketches	Lafcadio Hearn		
-40529	The Complete Works of Nathaniel Hawthorne, Appendix to Volume XII: Tales, Sketches, and other Papers by…	George Parsons Lathrop		by
-32761	Caxton's Book: A Collection of Essays, Poems, Tales, and Sketches.	W. H. Rhodes		o
-814	Hunting Sketches	Anthony Trollope		u
-72757	Loom and spindle: or life among the early mill girls with a sketch of "the Lowell offering" and some of its…	Harriet Jane Hanson Robinson		bh
-39744	Arne; Early Tales and Sketches	Bjørnstjerne Bjørnson		+
-78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming		
-10362	Sketches of the East Africa Campaign	Robert Valentine Dolbey		hz
-38822	The Genius of Scotland; or, Sketches of Scottish Scenery, Literature and Religion	Robert Turnbull		bhr
-48668	Anthon L. Skanchy: a brief autobiographical sketch of the missionary labors of a valiant soldier for Christ	Anthon L. Skanchy		bhr
-49497	Tuscan folk-lore and sketches, together with some other papers	Isabella Mary Anderton		ftv
-33813	Rodman the Keeper: Southern Sketches	Constance Fenimore Woolson		y
-54627	The Scripture Club of Valley Rest; or, Sketches of Everybody's Neighbours	John Habberton		r
-23826	A sketch of the life of the late Henry Cooper, barrister-at-Law, of the Norfolk circuit; as also, of his…	William Cooper		b
-48343	Clergymen and Doctors: Curious Facts and Characteristic Sketches.			hu
-712	Thomas Jefferson, a Character Sketch	Edward Sylvester Ellis		bh
-50896	Northern Georgia Sketches	Will N. Harben		+y
-54318	The English Lakes: A Sketch-Book	Gordon Home		!jt
-9480	In the Heart of the Vosges and Other Sketches by a "Devious Traveller"	Matilda Betham-Edwards		t
-32883	Fresh light from the ancient monuments: A sketch of the most striking confirmations of the Bible, from recent…	A. H. Sayce		h
-41942	Whitman's Ride Through Savage Lands, with Sketches of Indian Life	Oliver W. Nixon		h
-39104	Sketches of Reforms and Reformers, of Great Britain and Ireland	Henry B. Stanton		h
-54314	Bruges: A Sketch-Book	Joseph Pike		jt
-15752	Personal reminiscences of early days in California, with other sketches: to which is added the story of his…	Stephen J. Field and George C. Gorham		bh
-35246	Arne: A Sketch of Norwegian Country Life	Bjørnstjerne Bjørnson		+
-39539	The Cambrian Sketch-Book: Tales, Scenes, and Legends of Wild Wales	R. Rice Davies		fvy
-39110	Phil May's Gutter-Snipes: 50 Original Sketches in Pen & Ink			ju
-50958	Representative Women of Deseret: A Book of Biographical Sketches	Augusta Joyce Crocheron		bhr
-54325	Surrey: A Sketch-Book	Robert Austin		!jt
-24689	New Italian sketches	John Addington Symonds		t
-8734	East of Paris: Sketches in the Gâtinais, Bourbonnais, and Champagne	Matilda Betham-Edwards		t
-48973	Three Apostles of Quakerism: Popular Sketches of Fox, Penn and Barclay	Benjamin Rhodes		bh
-42501	New York Sketches	Jesse Lynch Williams		t
-7306	Autobiographic Sketches	Thomas De Quincey		b
-44745	The World on Wheels, and Other Sketches	Benjamin F. Taylor		t
-54320	London: A Sketch-Book	Lester G. Hornby		jt
-9248	Other Tales and Sketches	Nathaniel Hawthorne		y
-34666	Original Penny Readings: A Series of Short Sketches	George Manville Fenn		y
-5836	Sketches New and Old, Part 1.	Mark Twain		u
-54315	Cardiff: A Sketch-Book	D. S. Andrews		jt
-35224	Sketches in Canada, and rambles among the red men	Mrs. Jameson		ht
-4638	California, 1849-1913; Or, The Rambling Sketches and Experiences of Sixty-four Years' Residence in that State	L. H. Woolley		abh
-54327	Winchester: A Sketch-Book	Gordon Home		!hjt
-8641	Sketches from Concord and Appledore	Frank Preston Stearns		b
-74903	Greasy luck: A whaling sketch book	Gordon Grant		!hj
-49793	Personal sketches of his own times, Vol. 2 (of 3)	Jonah Barrington		h
-2022	Angling Sketches	Andrew Lang		u
-54166	London at Night: A sketch-book	Frederick Carter		!jt
-25786	American Sketches	Charles Whibley		t
-30233	Folk-lore in Borneo: a sketch	William Henry Furness		fv
-2993	Samuel Butler: A Sketch	Henry Festing Jones		b
-71958	Edinburgh sketches & memories	David Masson		h
-72922	Authors and their public in ancient times: a sketch of literary conditions and of the relations with the…	George Haven Putnam		h
-20296	The stranger in France: or, a tour from Devonshire to Paris illustrated by engravings in aqua tint of sketches…	John Carr		ht
-48754	The Dardanelles: Colour Sketches From Gallipoli	Norman Wilkinson		hjz
-53178	Stories and Sketches by our best authors			y
-69580	Colonial facts and fictions: Humorous sketches	John Milne		uy
-52853	Sketches of St. Augustine	Rufus King Sewall		ht
-4283	Brazilian Sketches	T. B. Ray		rt
-54336	Bath and Wells: A Sketch-Book	D. S. Andrews		hjt
-2598	Urban Sketches	Bret Harte		u
-54198	Canterbury: A Sketch Book	Walter M. Keesey		!jt
-11980	A Tramp's Sketches	Stephen Graham		!t
-39025	Ladies in the Field: Sketches of Sport			
-76055	Malay sketches	Frank Athelstane Swettenham		ty
-15429	Thomas Henry Huxley: A Character Sketch	Leonard Huxley		b
-64738	Phil May: Sketches from "Punch."	Phil May		+ju
-39152	A Biographical Sketch of some of the Most Eminent Individuals which the Principality of Wales has produced…	Robert Williams		bh
-54344	Bristol: A Sketch Book	Dorothy Woollard		!jt
-54324	Stratford-on-Avon: A Sketch-Book	Gordon Home		!hjt
-75272	Willem Janszoon Blaeu, 1571-1638: a sketch of his life and work, with an especial reference to his large world…	Edward Luther Stevenson		bh
-8652	Crowded Out! and Other Sketches	S. Frances Harrison		y
-72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		t
-14494	Scottish sketches	Amelia E. Barr		y
-18462	The Story of the Innumerable Company, and Other Sketches	David Starr Jordan		q
-44992	Travelling Sketches	Anthony Trollope		tu
-756	Arizona Sketches	J. A. Munk		hnt
-17032	The lieutenant and commander: being autobiographical sketches of his own career, from Fragments of voyages and…	Basil Hall		abh
-10760	A Florida Sketch-Book	Bradford Torrey		nt
-20438	Moriah's Mourning and Other Half-Hour Sketches	Ruth McEnery Stuart		uy
-67202	John Greenleaf Whittier: A sketch of his life, with selected poems	Bliss Perry and John Greenleaf Whittier		bo
-2843	Little Travels and Roadside Sketches	William Makepeace Thackeray		t
-54809	Warwick, Leamington & Kenilworth: A Sketch-Book	Robert Austin		!hj
-61993	Sketches of imposture, deception, and credulity	R. A. Davenport		hp
-3271	The Complete Works of Artemus Ward — Part 1: Essays, Sketches, and Letters	Artemus Ward		u
-40704	Franklin: A Sketch	John Bigelow		bh
-27252	The Land of The Blessed Virgin; Sketches and Impressions in Andalusia	W. Somerset Maugham		!t
-12675	Sketches and Tales Illustrative of Life in the Backwoods of New Brunswick	F. Beavan		hty
-9246	Sketches from Memory	Nathaniel Hawthorne		t
-12953	Sketches of Western North Carolina, Historical and Biographical	C. L. Hunter		bh
-4617	Woman's Trials; Or, Tales and Sketches from the Life around Us	T. S. Arthur		+y
-54355	Harrow: A Sketch Book	Walter M. Keesey		!hj
-68319	Out of the briars: an autobiography and sketch of the Twenty-ninth Regiment, Connecticut volunteers	A. H. Newton		bhr
-54197	Cambridge: A Sketch-Book	Walter M. Keesey		!hjt
-16056	A Soldier's Sketches Under Fire	Harold Harvey		bhjz
-47076	The Art of Drinking: A Historical Sketch	Georg Gottfried Gervinus		hkq
-76241	Kakemono: Japanese sketches	A. Herbage Edwards		rt
-53243	Historical Sketches of Colonial Florida	Richard L. Campbell		h
-6894	Chimes of Mission Bells; an historical sketch of California and her missions	Maria Antonia Field		!h
-69203	Sketchbook of the Philadelphia & Boston Face Brick Co.	Philadelphia & Boston Face Brick Co.		j
-37833	The Danes, Sketched by Themselves. Vol. 3 (of 3)			y
-54313	Ampleforth College: A Sketch-Book	Joseph Pike		hj
-7255	Cambridge Sketches	Frank Preston Stearns		h
-5842	Sketches New and Old, Part 7.	Mark Twain		u
-37074	Neghborly Poems and Dialect Sketches	James Whitcomb Riley		o
-63382	The Attack on the Mill, and Other Sketches of War	Émile Zola		+hyz
-68869	Miss America; pen and camera sketches of the American girl	Alexander Black		
-36269	A Few Words About the Devil, and Other Biographical Sketches and Essays	Charles Bradlaugh		bqr
-37832	The Danes, Sketched by Themselves. Vol. 2 (of 3)			hy
-54492	Chester: A Sketch-Book	Joseph Pike		hjt
-32483	Sketches of Church History, from A.D. 33 to the Reformation	James Craigie Robertson		h
-2492	Orpheus in Mayfair, and Other Stories and Sketches	Maurice Baring		y
-49794	Personal sketches of his own times, Vol. 3 (of 3)	Jonah Barrington		bhu
-5802	A Sketch of the Causes, Operations and Results of the San Francisco Vigilance Committee of 1856	Stephen Palfrey Webb		h
-36948	The Gamekeeper at Home: Sketches of Natural History and Rural Life	Richard Jefferies		n
-74957	Indian sketches, taken during an expedition to the Pawnee tribes (Vol. 2 of 2)	John Treat Irving		ht
-16296	Sketches From My Life	Augustus Charles Hobart-Hampden		bhz
-35289	Hospital Sketches	Robert Swain Peabody		
-16766	All on the Irish Shore: Irish Sketches	E. Oe. Somerville and Martin Ross		uy
-69728	Authors at home: Personal and biographical sketches of well-known American writers			b
-31160	Free Joe and Other Georgian Sketches	Joel Chandler Harris		y
-43730	A Thousand Francs Reward; and, Military Sketches	Emile Gaboriau		ehz
-27568	Sketches of Our Life at Sarawak	Henriette McDougall		bh
-49588	One year in Scandinavia: results of the gospel in Denmark and Sweden; sketches and observations on the country…	Erastus Fairbanks Snow		bhrt
-68655	Six modern women: Psychological sketches	Laura Marholm		bp
-62920	Sketches and Cartoons	Charles Dana Gibson		ju
-68996	Angel: A sketch in Indian ink	B. M. Croker		+
-54317	Isle of Wight: A Sketch-Book	Dorothy Woollard		!jt
-54322	Norwich: A sketch book	E. V. Cole		!hj
-7141	Suburban Sketches	William Dean Howells		
-34665	Christmas Penny Readings: Original Sketches for the Season	George Manville Fenn		y
-35351	Fishing and Shooting Sketches	Grover Cleveland		n
-54224	Venice: A Sketch-Book	Fred Richards		jt
-12564	California Sketches, New Series	O. P. Fitzgerald		
-64749	Upper Canada Sketches	Thomas Conant		bh
-39278	The Portland Sketch Book			
-37818	Sketch of the life of Abraham Lincoln	Isaac N. Arnold		bh
-34072	The Evolution of an Empire: A Brief Historical Sketch of Germany	Mary Platt Parmele		h
-45568	The Song of the Rappahannock: Sketches of the Civil War	Ira Seymour Dodd		bhz
-54328	York: A Sketch-Book	Gordon Home		+!hjt
-7125	Catherine Booth — a Sketch	Mildred Duff		br
-19648	Mingo, and Other Sketches in Black and White	Joel Chandler Harris		y
-32967	A Sketch-Book of R. Caldecott's			cjo
-34045	A Christmas Child: A Sketch of a Boy-Life	Mrs. Molesworth		+c
-19807	Sketch of Grammar of the Chippeway Languages	John Summerfield		
-47670	A Sketch of the Life and Times of Judge Haliburton	R. G. Haliburton		bh
-69390	Aristocracy in America. From the sketch-book of a German nobleman. vol. 1 (of 2)	Francis J. Grund		h
-71653	Pittsburgh: a sketch of its early social life	Charles W. Dahlinger		h
-5839	Sketches New and Old, Part 4.	Mark Twain		uy
-50762	Sketches of Fifteen Members of Worcester Fire Society	Isaac Davis		bh
-9245	Biographical Sketches	Nathaniel Hawthorne		bh
-54323	Paris: A Sketch Book	Eugène Béjot		jt
-76466	Glimpses of the dark ages: or, Sketches of the social condition of Europe, from the fifth to the twelfth…			h
-73721	Sketches of the Christian life and public labors of William Miller: Gathered from his memoir by the late…	James White		bhr
-5841	Sketches New and Old, Part 6.	Mark Twain		uy
-67832	Autumnal leaves: tales and sketches in prose and rhyme	Lydia Maria Child		oy
-32204	Hungarian Sketches in Peace and War	Mór Jókai		h
-36818	Visits and Sketches at Home and Abroad, Vol. 1 (of 3)	Mrs. Jameson		t
-37831	The Danes, Sketched by Themselves. Vol. 1 (of 3)			y
-32335	The Old Soldier's Story: Poems and Prose Sketches	James Whitcomb Riley		+ou
-74419	Reuben Sachs: a sketch	Amy Levy		
-54199	Florence: A Sketch-Book	Fred Richards		jt
-5840	Sketches New and Old, Part 5.	Mark Twain		uy
-5838	Sketches New and Old, Part 3.	Mark Twain		u
-60629	Sketches of the War	Charles C. Nott		bhz
-67113	Boy: A Sketch	Marie Corelli		c
-5837	Sketches New and Old, Part 2.	Mark Twain		u
-20493	Stories and Sketches	Harriet S. Caswell		y
-66180	Sketches	Nathaniel Parker Willis		+
-9589	Tales and Sketches	John Greenleaf Whittier		y
-77013	Historical sketches of the south	Emma Langdon Roche		h
-10001	Apocolocyntosis	Lucius Annaeus Seneca		du
-57999	The Tragedies of Seneca	Lucius Annaeus Seneca		d
-6327	The Works of Lucian of Samosata — Volume 01	Lucian		fv
-21258	Devil-Worship in France; or, The Question of Lucifer	Arthur Edward Waite		hr
-47242	The Works of Lucian of Samosata — Volume 04	Lucian		u
-6585	The Works of Lucian of Samosata — Volume 02	Lucian		fqv
-6829	The Works of Lucian of Samosata — Volume 03	Lucian		q
-55484	Lucian the dreamer	J. S. Fletcher		
-46058	Two Tragedies of Seneca: Medea and The Daughters of Troy	Lucius Annaeus Seneca		d
-37659	Vondel's Lucifer	Joost van den Vondel		do
-10430	Trips to the Moon	Lucian		aux
-27643	Lucile Triumphant	Elizabeth M. Duffield		+!a
-56517	The Philosophy of Auguste Comte	Lucien Lévy-Bruhl		!q
-22264	Irish Books and Irish People	Stephen Lucius Gwynn		
-17816	Letters from Egypt	Lucie Duff Gordon		t
-76392	Physical science in the time of Nero: being a translation of the Quaestiones naturales of Seneca	Lucius Annaeus Seneca		hq
-15207	The New Physics and Its Evolution	Lucien Poincaré		qs
-43347	Rossetti	Lucien Pissarro		bj
-38588	Dealings with the Dead, Volume 1 (of 2)	Lucius M. Sargent		u
-22487	Journal of a Young Lady of Virginia, 1782	Lucinda Lee Orr		+bh
-44157	Entre Nous: Lectures françaises à l'usage des écoles primaires - I	Lucie Vos and others	fr	+c
-26171	La volpe di Sparta	Luciano Zùccoli	it	
-28929	El Criterio	Jaime Luciano Balmes	es	q
-50436	Protestantism and Catholicity compared in their effects on the civilization of Europe	Jaime Luciano Balmes		hq
-48149	Fundamental Philosophy, Vol. 1 (of 2)	Jaime Luciano Balmes		q
-6840	Queen Lucia	E. F. Benson		u
-14374	John Redmond's Last Years	Stephen Lucius Gwynn		bh
-13608	Filosofía Fundamental, Tomo I	Jaime Luciano Balmes	es	q
-39675	Dealings with the Dead, Volume 2 (of 2)	Lucius M. Sargent		hu
-42958	Ulster	Stephen Lucius Gwynn		fhtv
-44046	Munster	Stephen Lucius Gwynn		ht
-31724	La gran aldea; costumbres bonaerenses	Lucio Vicente López	es	
-1852	Lucile	Edward Robert Bulwer Lytton Lytton		+lo
-49244	Fundamental Philosophy, Vol. 2 (of 2)	Jaime Luciano Balmes		q
-886	Letters from the Cape	Lucie Duff Gordon		ht
-43096	Leinster	Stephen Lucius Gwynn		ht
-53327	Samurai Trails: A Chronicle of Wanderings on the Japanese High Road	Lucian Swift Kirtland		!t
-34526	Milton's England	Lucia True Ames Mead		h
-51035	Up for Renewal	Lucius Daniel		+x
-15981	Si Tandang Basio Macunat	M. Lucio y Bustamante	tl	
-45519	The Old Log Cabin	Lucian Bottow Watkins		o
-39659	Ethnology of the Ungava District, Hudson Bay Territory	Lucien M. Turner		fh
-17666	Lucia Rudini: Somewhere in Italy	Martha Trent		+h
-43488	Connaught	Stephen Lucius Gwynn		ht
-7382	The Life of the Rt. Hon. Sir Charles W. Dilke, Volume 1	Stephen Lucius Gwynn		bh
-53303	Il Miraggio: Romanzo	Lucio D'Ambra	it	
-34930	Thomas Moore	Stephen Lucius Gwynn		bo
-35711	The myth of the Jewish menace in world affairs	Lucien Wolf		h
-51642	Lucinda	Anthony Hope		+l
-31385	Notes on the Diplomatic History of the Jewish Question	Lucien Wolf		h
-63600	Una Excursión a los Indios Ranqueles - Tomo 1	Lucio V. Mansilla	es	ht
-52744	Il trampolino per le stelle: Tre dialoghi e due racconti	Lucio D'Ambra	it	
-63767	Una excursión a los indios ranqueles - Tomo 2	Lucio V. Mansilla	es	ht
-34346	L'amore di Loredana	Luciano Zùccoli	it	
-43228	Lotgevallen van een jeugdigen natuuronderzoeker	Lucien Biart	nl	ac
-25724	The Other Side of the Door	Lucia Chamberlain		!e
-49060	The Walcott Twins	Lucile Lovell		+cu
-51006	Obil, Keeper of Camels: being the parable of the man whom the disciples saw casting out devils	Lucia Chase Bell		+r
-20554	Nos Hommes et Notre Histoire	Rodolphe Lucien Desdunes	fr	bh
-69678	Memoirs of a millionaire	Lucia True Ames Mead		
-37837	Peter and Polly in Winter	Rose Lucia		+c
-28332	Journal d'une femme de cinquante ans (1/2)	Henriette Lucie Dillon La Tour du Pin Gouvernet	fr	bh
-57629	Lucian's Dialogues prepared for schools	Lucian	el	dfv
-20445	The Coast of Chance	Esther Chamberlain and Lucia Chamberlain		+!el
-39605	Hand-book for horsewomen	Henri Lucien de Bussigny		
-28430	Filosofía Fundamental, Tomo IV	Jaime Luciano Balmes	es	q
-8540	The Life of the Rt. Hon. Sir Charles W. Dilke, Volume 2	Stephen Lucius Gwynn		bh
-17974	Filosofía Fundamental, Tomo III	Jaime Luciano Balmes	es	q
-74310	Lucia in London	E. F. Benson		+u
-48726	Diane of Ville Marie: A Romance of French Canada	Blanche Lucile Macdonnell		ahl
-49963	I Paralipomeni del Lucifero di Mario Rapisardi	Luigi Capuana	it	o
-46568	Donne e fanciulle	Luciano Zùccoli	it	y
-31504	Concerning Justice	Lucilius A. Emery		q
-53471	Il "Damo viennese": Romanzo	Lucio D'Ambra	it	
-74901	Lucia's trust	Catharine Shaw		
-11037	La veille d'armes: Pièce en cinq actes	Claude Farrère and Lucien Népoty	fr	+!dhz
-29567	As obras dos Jeronymos	Luciano Cordeiro	pt	hj
-48672	L'ora topica di Carlo Dossi	Gian Pietro Lucini	it	b
-16132	Filosofía Fundamental, Tomo II	Jaime Luciano Balmes	es	q
-56705	Mrs. Essington: The Romance of a House-party	Esther Chamberlain and Lucia Chamberlain		+!l
-6002	Little Miss By-The-Day	Lucille Van Slyke		
-75876	Lucius Davoren; or, Publicans and sinners, vol. 2	M. E. Braddon		
-60033	Lucien Leuwen; ou, l'Amarante et le Noir. Tome Second	Stendhal	fr	+
-17076	Lucifer: Treurspel	Joost van den Vondel	nl	d
-53291	"Huone" ja "Timon"	Lucian	fi	
-5662	The Potato Child & Others	Lucia Prudence Hall Woodbury		+cy
-59797	El Protestantismo comparado con el Catolicismo en sus relaciones con la Civilización Europea (Vols 1-2)	Jaime Luciano Balmes	es	hr
-67509	Two in Arcadia	Lucine Finch		+lo
-39330	Immortal Youth: A Study in the Will to Create	Lucien Price		!bj
-60030	Lucien Leuwen; ou, l'Amarante et le Noir. Tome Premier	Stendhal	fr	
-71658	L'apparition : roman	Lucie Delarue-Mardrus	fr	+
-68807	A confissão de Lucio,: Narrativa.	Mário de Sá-Carneiro	pt	
-29735	Martians Never Die	Lucius Daniel		+x
-29804	O thesouro do rei Fernando	Luciano Cordeiro	pt	h
-28018	Λουκιανός - Άπαντα, Τόμος Τρίτος	Lucian	el	+fuvx
-59312	Cancer: Its Cause and Treatment, Volume 2 (of 2)	Lucius Duncan Bulkley		
-33630	Geological Report on Asbestos and its Indications, in the Province of Quebec, Canada	Lucius J. Boyd		s
-74364	Rabevel, ou le mal des ardents, Volume 2 (of 3): Le financier Rabevel	Lucien Fabre	fr	l
-12446	Il Designato: Romanzo	Luciano Zùccoli	it	
-28202	Λουκιανός - Άπαντα, Τόμος Πέμπτος	Lucian	el	+hjqu
-59550	Cancer: Its Cause and Treatment, Volume 1 (of 2)	Lucius Duncan Bulkley		
-22641	Lucifero	Mario Rapisardi	it	foqv
-29164	Journal d'une femme de cinquante ans (2/2)	Henriette Lucie Dillon La Tour du Pin Gouvernet	fr	+bh
-75875	Lucius Davoren; or, Publicans and sinners, vol. 1	M. E. Braddon		a
-71926	Rabevel, ou le mal des ardents, Volume 1 (of 3): La jeunesse de Rabevel	Lucien Fabre	fr	
-69010	Lafitte, a play in prologue and four acts	Lucile Rutland and Lucie Levéque Ayres		+dh
-39080	My Mother's Gold Ring: Founded on Fact	Lucius M. Sargent		
-30930	L'idée de Dieu dans la philosophie religieuse de la Chine	Lucien de Rosny	fr	hqr
-28606	Λουκιανός - Άπαντα, Τόμος Έκτος	Lucian	el	+q
-18014	Pile et face	Lucien Biart	fr	
-28348	Inscripções portuguezas	Luciano Cordeiro	pt	h
-34982	In the Land of Dakota: A Little Book of North Dakota Verse	Huldah Lucile Winsted		o
-11724	Roberta	Luciano Zùccoli	it	
-17687	Il libro delle figurazioni ideali	Gian Pietro Lucini	it	oq
-27938	Λουκιανός - Άπαντα, Τόμος Δεύτερος	Lucian	el	+dfuv
-76001	Fredrika Bremer: Kuvaus vuosisatamme alkupuolelta	Lucina Hagman	fi	bh
-73501	Naisten kasvatuksesta: Havaintoja ja mietteitä	Lucina Hagman	fi	
-28061	Λουκιανός - Άπαντα, Τόμος Τέταρτος	Lucian	el	+fv
-58317	Connaissance de la Déesse	Lucien Fabre	fr	o
-28539	Om Lars Johansson (Lucidor den olycklige)	Josef Linck	sv	bh
-74488	Rabevel, ou le mal des ardents, Volume 3 (of 3): La fin de Rabevel	Lucien Fabre	fr	
-27979	La freccia nel fianco	Luciano Zùccoli	it	
-26813	La destinée	Lucie Des Ages	fr	
-53582	Mammals of Washington, Volume 2	Walter Woelber Dalquest		!ns
-34532	A Synopsis of the American Bats of the Genus Pipistrellus	E. Raymond Hall and Walter Woelber Dalquest		!ns
-34311	Geographic Range of the Hooded Skunk, Mephitis macroura	E. Raymond Hall and Walter Woelber Dalquest		!ns
-30260	A New Doglike Carnivore, Genus Cynarctus, From the Clarendonian, Pliocene, of Texas	E. Raymond Hall and Walter Woelber Dalquest		!ns
-34411	Pipistrellus cinnamomeus Miller 1902 Referred to the Genus Myotis	E. Raymond Hall and Walter Woelber Dalquest		!s
-34295	Tadarida femorosacca (Merriam) in Tamaulipas, Mexico	Walter Woelber Dalquest and E. Raymond Hall		!ns
-34303	A New Bat (Genus Myotis) From Mexico	Walter Woelber Dalquest and E. Raymond Hall		!ns
-20858	Ang Bagong Robinson (Tomo 1)	Joachim Heinrich Campe	tl	ac
-46693	The Passport	Richard Bagot		
-27326	Diccionario Bagobo-Español	Mateo Gisbert	es	
-53691	Men We Meet in the Field; or, The Bullshire Hounds	A. G. Bagot		y
-45282	The History of the Devils of Loudun, Volumes I-III	Des Niau		h
-51985	The Trufflers: A Story	Samuel Merwin		+
-24625	Os Filhos do Padre Anselmo	António José da Costa Couto Sá de Albergaria	pt	
-27364	A Filha do Arcediago	Camilo Castelo Branco	pt	
-21961	A Filha do Cabinda	Alfredo Campos	pt	l
-51362	Lex	W. T. Haggert		x
-21039	Boycotted, and Other Stories	Talbot Baines Reed		+chy
-36004	The Pullman boycott: A complete history of the great R. R. strike	W. F. Burns		h
-62478	Proud Lady	Neith Boyce		+
-63181	A Japanese Nightingale	Onoto Watanna		+l
-59565	Me: A Book of Remembrance	Onoto Watanna		+bt
-63681	Tama	Onoto Watanna		flv
-62911	Cattle	Onoto Watanna		
-61238	The diary of Delia : Being a veracious chronicle of the kitchen, with some side-lights on the parlour	Onoto Watanna		+u
-63653	The Heart of Hyacinth	Onoto Watanna		+l
-57920	Marion: The Story of an Artist's Model	Onoto Watanna		+
-64861	The Love of Azalea	Onoto Watanna		+
-64924	A Japanese Blossom	Onoto Watanna		+
-58305	Miss Numè of Japan: A Japanese-American Romance	Onoto Watanna		+l
-58699	Sunny-San	Onoto Watanna		
-59413	The Wooing of Wistaria	Onoto Watanna		hl
-66184	His Royal Nibs	Onoto Watanna		
-71435	Tama: Japanilainen lemmentarina	Onoto Watanna	fi	flv
-58091	The Honorable Miss Moonlight	Onoto Watanna		
-62567	Japanilainen satakieli	Onoto Watanna	fi	l
-5282	The Tales and Novels, v9: Belphegor and Others	Jean de La Fontaine		uy
-29213	Vamiré: Romance dos tempos primitivos	J.-H. Rosny	pt	ax
-56666	Rukousnauha: Romaani	Florence L. Barclay	fi	l
-68973	Y ddwy chwaer: Ffeithiau hanesyddol		cy	h
-74977	La taverna intel·lectual: (De les meves memòries)	Pompeyo Gener	ca	b
+17921	Manual of Surgery Volume First: General Surgery. Sixth Edition.	Alexis Thomson and Alexander Miles			5
+72658	The principles and practice of modern surgery	Roswell Park			
+26038	Drawings and Pharmacy in Al-Zahrawi's 10th-Century Surgical Treatise	Sami Khalaf Hamarneh		hs	
+40424	Surgical Instruments in Greek and Roman Times	John Stewart Milne		h	
+41710	A System of Operative Surgery, Volume 4 (of 4)				13
+24564	A Manual of the Operations of Surgery	Joseph Bell			
+21280	Surgical Experiences in South Africa, 1899-1900	George Henry Makins		hz	7
+49011	The Annals of the Barber-Surgeons of London			h	9
+18492	Star Surgeon	Alan Edward Nourse		!x	
+41725	Surgery, with special reference to podiatry	Maximilian Stern and Edward Adams		!	
+50640	Elements of Surgery	Robert Liston			3
+73452	Plastic and cosmetic surgery	Frederick Strange Kolle			10
+48929	Backwoods Surgery & Medicine	Charles Stuart Moody			
+12387	Paul Faber, Surgeon	George MacDonald			
+55692	The Surgery of Ritual Circumcision	Jacob Snowman		r	
+29307	North American Medical and Surgical Journal, Vol. 2, No. 3, July, 1826			h	
+6428	The Surgeon's Daughter	Walter Scott			
+11086	A Surgeon in Belgium	Henry Sessions Souttar		!bhz	
+76190	A Confederate surgeon's letters to his wife	Spencer Glasgow Welch		+!bhz	
+75773	Two years' captivity in German East Africa: being the personal experiences of Surgeon E. C. H., Royal Navy	E. C. H.		!bhz	
+72084	Travels in Western Africa, in the years 1818, 19, 20, and 21, from the river Gambia, through Woolli, Bondoo…	William Gray and Staff Surgeon Dochard		ht	8
+28322	Pioneer Surgery in Kentucky: A Sketch	David Wendel Yandell		bh	
+65622	Commentaries on the Surgery of the War in Portugal, Spain, France, and the Netherlands	G. J. Guthrie		hz	
+34157	The Compleat Surgeon	M. Le Clerc			
+70264	Women as army surgeons: Being the history of the Women's Hospital Corps in Paris, Wimereux and Endell Street…	Flora Murray		bhz	6
+23769	Report on Surgery to the Santa Clara County Medical Society	J. Bradford Cox			
+61267	The Surgery of the Skull and Brain	Louis Bathe Rawling			9
+67734	Landmarks Medical and Surgical	Luther Holden and James Shuter			
+77265	A surgeon in khaki	Arthur Anderson Martin			
+37035	Journal of Dr. Elias Cornelius, a Revolutionary Surgeon	Elias Cornelius		bhz	
+36624	Adventures of Working Men. From the Notebook of a Working Surgeon	George Manville Fenn		b	3
+59543	How to Use a Galvanic Battery in Medicine and Surgery	Herbert Tibbits			
+58233	A Surgeon in Arms	R. J. Manion		bhz	
+62720	A Short Narrative of an Extraordinary Delivery of Rabbets, Perform'd by Mr. John Howard Surgeon at Guilford	Nathanael St. André		h	
+59175	Nashville Journal of Medicine and Surgery, Vol. CX. March, 1916. No. 3				
+58903	The Monthly Review of Dental Surgery, No. VIII. October, 1880. Vol. I.				
+5650	Sketches by Seymour — Complete	Robert Seymour		uy	7
+14565	Cosmos: A Sketch of the Physical Description of the Universe, Vol. 1	Alexander von Humboldt		s	
+29247	The Academic Questions, Treatise De Finibus, and Tusculan Disputations, of M.T. Cicero, With a Sketch of the…	Marcus Tullius Cicero		q	
+58988	Character Sketches of Romance, Fiction, and the Drama, Vol. 4	Ebenezer Cobham Brewer			
+26117	Sketches of the Fair Sex, in All Parts of the World.			h	
+75942	Lectures and biographical sketches	Ralph Waldo Emerson		bq	
+19781	Sketches	Benjamin Disraeli		hl	
+21597	Jersey Street and Jersey Lane: Urban and Suburban Sketches	H. C. Bunner			2
+1015	The Oregon Trail: Sketches of Prairie and Rocky-Mountain Life	Francis Parkman		ht	
+27340	Outdoor Sketching	Francis Hopkinson Smith		jn	
+3837	Hospital Sketches	Louisa May Alcott		bh	
+24816	Life at Puget Sound: With Sketches of Travel in Washington Territory, British Columbia, Oregon and California	Caroline C. Leighton		ht	
+58596	Character Sketches of Romance, Fiction, and the Drama, Vol. 2	Ebenezer Cobham Brewer			
+22731	Tin-types taken in the streets of New York: a series of stories and sketches portraying many singular phases…	Lemuel Ely Quigg		+y	2
+25470	Mud and Khaki: Sketches from Flanders and France	Vernon Bartlett		!hz	
+18893	Sketches and Studies in Italy and Greece, Complete	John Addington Symonds		t	
+8744	A Sportsman's Sketches, Volume 2	Ivan Sergeevich Turgenev		+y	
+3533	Sunshine Sketches of a Little Town	Stephen Leacock		uy	
+15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hr	
+14593	Norse Tales and Sketches	Alexander Lange Kielland		y	
+16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hr	
+58391	The engineer's sketch-book of mechanical movements, devices, appliances, contrivances and details employed in…	Thomas Walter Barber			32
+7007	The True Story of My Life: A Sketch	H. C. Andersen		b	
+40826	The Group Mind: A Sketch of the Principles of Collective Psychology	William McDougall		p	
+16516	Walker's Appeal, with a Brief Sketch of His Life	David Walker and Henry Highland Garnet		bh	
+70929	Guatemala: the land of the quetzal; a sketch	William Tufts Brigham		ht	7
+11431	Character Sketches of Romance, Fiction and the Drama, Vol. 1	Ebenezer Cobham Brewer			
+20851	Character Sketches of Romance, Fiction and the Drama, Vol. 3	Ebenezer Cobham Brewer			
+59322	A Life of Napoleon Bonaparte, with a Sketch of Josephine, Empress of the French.	Ida M. Tarbell		bhz	9
+57070	Napoleon: A Sketch of His Life, Character, Struggles, and Achievements	Thomas E. Watson		bhz	2
+584	Our Nig; Or, Sketches from the Life of a Free Black, in a Two-story White House, North	Harriet E. Wilson		+	
+53672	Sketches in Crude-oil	John J. McLaurin		h	13
+75107	Sketch of the Analytical Engine invented by Charles Babbage, Esq.	Luigi Federico Menabrea			3
+8597	A Sportsman's Sketches	Ivan Sergeevich Turgenev		+y	
+923	A Sketch of the Life of Brig. Gen. Francis Marion and a History of His Brigade	William Dobein James		bhz	
+3337	Hunting the Grisly and Other Sketches	Theodore Roosevelt		ahn	
+24818	Sketches of Travel in Normandy and Maine	Edward A. Freeman		hjt	
+8425	Caesar: A Sketch	James Anthony Froude		bh	
+42890	The Paris Sketch Book of Mr. M. A. Titmarsh; and the Irish Sketch Book	William Makepeace Thackeray		tu	11
+16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		h	
+13325	Sketches of the Natural History of Ceylon	James Emerson Tennent		ns	2
+47119	Fragments of Earth Lore: Sketches & Addresses Geological and Geographical	James Geikie		s	5
+39124	Voltaire: A Sketch of His Life and Works	J. M. Wheeler and G. W. Foote		bhq	
+30210	Comic Bible Sketches, Reprinted from "The Freethinker"	G. W. Foote		ru	12
+22990	Historical Sketch of the Cathedral of Strasburg			hj	
+53861	The Apple-Tree Table, and Other Sketches	Herman Melville		!y	
+70086	Sketch of the Reformation in England	John J. Blunt		h	
+41566	Curiosities of Superstition, and Sketches of Some Unrevealed Religions	W. H. Davenport Adams		fhr	
+3326	The Well-Beloved: A Sketch of a Temperament	Thomas Hardy			
+46680	Fishing with the fly: sketches by lovers of the art, with illustrations of standard flies			n	5
+40604	Art in America: A Critical and Historial Sketch	S. G. W. Benjamin		hj	42
+2768	The Paris Sketch Book of Mr. M. A. Titmarsh	William Makepeace Thackeray		tu	
+46565	Picturesque Sketches of London, Past and Present	Thomas Miller		h	21
+46530	Cornish Worthies: Sketches of Some Eminent Cornish Men and Families, Volume 2 (of 2)	Walter H. Tregellas		h	
+38164	English Book-Illustration of To-day	R. E. D. Sketchley		j	4
+42090	Flagg's The Far West, 1836-1837, part 2; and De Smet's Letters and Sketches, 1841-1842	Edmund Flagg and Pierre-Jean de Smet		ht	
+15294	A Country Doctor and Selected Stories and Sketches	Sarah Orne Jewett		y	
+8090	Our Old Home: A Series of English Sketches	Nathaniel Hawthorne		t	
+1870	Reginald in Russia, and Other Sketches	Saki		uy	
+46199	Sketch of the History of the Knights Templars	James Burnes		hz	
+49765	Some Eminent Women of Our Times: Short Biographical Sketches	Millicent Garrett Fawcett		b	
+39298	Modern Leaders: Being a Series of Biographical Sketches	Justin McCarthy		bh	
+16935	Thomas Henry Huxley; A Sketch Of His Life And Work	P. Chalmers Mitchell		bs	
+46529	Cornish Worthies: Sketches of Some Eminent Cornish Men and Families, Volume 1 (of 2)	Walter H. Tregellas		bh	
+46644	Invention and Discovery: Curious Facts and Characteristic Sketches			hs	
+71562	Greece and Babylon: A comparative sketch of Mesopotamian, Anatolian and Hellenic religions	Lewis Richard Farnell		hr	
+45784	Gallery of Comicalities; Embracing Humorous Sketches	Robert Cruikshank and others		+u	15
+47450	The Gamekeeper at Home: Sketches of natural history and rural life (Illustrated)	Richard Jefferies		n	7
+46689	Burgundy: The Splendid Duchy. Stories and Sketches in South Burgundy	Percy Allen		!fhtv	6
+31799	Sketch of a New Esthetic of Music	Ferruccio Busoni		jq	
+46090	Lancashire Sketches	Edwin Waugh		t	
+46323	The Soul of the Soldier: Sketches from the Western Battle-Front	Thomas Tiplady		!bhz	
+41150	Italy; with sketches of Spain and Portugal	William Beckford		t	
+52189	Sketches of Persia	John Malcolm		ht	
+39334	Blazing the Way; Or, True Stories, Songs and Sketches of Puget Sound	Emily Inez Denny		h	
+14972	Sketches and Studies in Italy and Greece, First Series	John Addington Symonds		t	
+47150	A Book of Burlesque: Sketches of English Stage Travestie and Parody	William Davenport Adams		+u	
+39911	The Army Mule, and Other War Sketches	Henry A. Castle		hu	
+44743	My Sketch Book			hju	
+22673	Plantation sketches	Margaret Devereux		bh	
+15985	Deephaven and Selected Stories & Sketches	Sarah Orne Jewett		y	
+38596	Notable Women Authors of the Day: Biographical Sketches	Helen C. Black		b	5
+40925	From sketch-book and diary	Elizabeth Butler		t	10
+43795	Sketches of Central Asia (1868)	Ármin Vámbéry		ht	
+37573	Pencil Sketches; or, Outlines of Character and Manners	Eliza Leslie		uy	
+37910	Homes of American Statesmen; With Anecdotical, Personal, and Descriptive Sketches			bh	7
+27969	The county regiment: a sketch of the Second Regiment of Connecticut Volunteer Heavy Artillery, originally the…	Dudley Landon Vaill		!hz	
+55781	Willem Adriaan Van Der Stel, and Other Historical Sketches	George McCall Theal		h	
+45380	Artists and Arabs; Or, Sketching in Sunshine	Henry Blackburn		jt	31
+51018	Three Days in the Village, and Other Sketches.	Leo Tolstoy		+y	
+3192	The Curious Republic of Gondour, and Other Whimsical Sketches	Mark Twain		uy	
+47917	The Old Furniture Book, with a Sketch of Past Days and Ways	N. Hudson Moore		hj	6
+71936	Pen and pencil sketches of Faröe and Iceland: With an appendix containing translations from the Icelandic and…	Andrew James Symington		ft	9
+49792	Personal sketches of his own times, Vol. 1 (of 3)	Jonah Barrington		bh	
+4226	Empress Josephine: An Historical Sketch of the Days of Napoleon	L. Mühlbach		bh	
+62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h	
+74088	Famous funny fellows: Brief biographical sketches of American humorists	William Montgomery Clemens		bu	
+50423	Zachariah Chandler: An Outline Sketch of His Life and Public Services			bh	3
+21859	Historical Sketches, Volume I (of 3)	John Henry Newman		h	
+53985	The Celtic Christianity of Cornwall: Divers Sketches and Studies	Thomas Taylor		h	
+43705	Excursions in the mountains of Ronda and Granada, with characteristic sketches of the inhabitants of southern…	C. Rochfort‏ Scott		t	
+53510	Sketch of the Sikhs	John Malcolm		hr	
+35434	Above the Snow Line: Mountaineering Sketches Between 1870 and 1880	C. T. Dent		at	
+49406	The Dawn of the XIXth Century in England: A social sketch of the times	John Ashton		h	5
+918	Sketches of Young Gentlemen	Charles Dickens		u	
+64312	Turner's Sketches and Drawings	A. J. Finberg		hj	22
+40394	Sketches from the Subject and Neighbour Lands of Venice	Edward A. Freeman		hjt	
+912	Mudfog and Other Sketches	Charles Dickens		uy	
+43012	Opium Eating: An Autobiographical Sketch by an Habituate			bhz	
+2133	Chinese Sketches	Herbert Allen Giles		h	
+38469	The Life of Benjamin Franklin, Illustrated by Tales, Sketches, and Anecdotes	Samuel G. Goodrich		bh	
+40881	Workhouse Characters, and other sketches of the life of the poor.	Margaret Wynne Nevinson			
+14634	Sketches and Studies in Italy and Greece, Second Series	John Addington Symonds		hjt	
+43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		ht	
+14443	Sketches in the House: The Story of a Memorable Session (1893)	T. P. O'Connor		h	
+39543	A Holiday in Bed, and Other Sketches	J. M. Barrie		u	
+72123	The Arctic World: Its plants, animals, and natural phenomena. With a historical sketch of Arctic discovery…			nst	14
+40036	Tramping with Tramps: Studies and Sketches of Vagabond Life	Josiah Flynt		h	
+2234	Sketches in Lavender, Blue and Green	Jerome K. Jerome		uy	
+46397	Legends: Autobiographical Sketches	August Strindberg		b	
+21033	Sketch of the Mythology of the North American Indians	John Wesley Powell		fv	
+53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		ht	3
+53952	Impressions of England; or, Sketches of English Scenery and Society	A. Cleveland Coxe		ht	
+11376	Autobiographical Sketches	Annie Besant		b	
+14419	Grammatical Sketch of the Heve Language	Buckingham Smith			
+53248	Gallant Little Wales: Sketches of its people, places and customs			!t	
+54782	Sketches from Eastern History	Theodor Nöldeke		h	
+13051	Sketches of Japanese Manners and Customs	J. M. W. Silver		ht	3
+916	Sketches of Young Couples	Charles Dickens		u	
+8091	Sketches and Studies	Nathaniel Hawthorne		bh	
+46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!n	
+13570	Sketches of the Covenanters	J. C. McFeeters		h	2
+48213	Religious Studies, Sketches and Poems	Harriet Beecher Stowe		or	
+57237	David Cusick's Sketches of Ancient History of the Six Nations	David Cusick		fhv	
+18042	A General Sketch of the European War: The First Phase	Hilaire Belloc		hz	4
+42737	The Cape Peninsula: Pen and Colour Sketches	Réné Hansard		hjt	
+9590	Margaret Smith's Journal, and Tales and Sketches, Complete	John Greenleaf Whittier		h	
+54083	Sketch-Book of the North	George Eyre-Todd		ht	2
+54153	Biographical Sketches of the Generals of the Continental Army of the Revolution	Mary Theresa Leiter		bh	
+41579	Kimiko, and Other Japanese Sketches	Lafcadio Hearn			
+40529	The Complete Works of Nathaniel Hawthorne, Appendix to Volume XII: Tales, Sketches, and other Papers by…	George Parsons Lathrop		by	
+32761	Caxton's Book: A Collection of Essays, Poems, Tales, and Sketches.	W. H. Rhodes		o	
+814	Hunting Sketches	Anthony Trollope		u	
+72757	Loom and spindle: or life among the early mill girls with a sketch of "the Lowell offering" and some of its…	Harriet Jane Hanson Robinson		bh	
+39744	Arne; Early Tales and Sketches	Bjørnstjerne Bjørnson		+	
+78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming			4
+10362	Sketches of the East Africa Campaign	Robert Valentine Dolbey		hz	
+38822	The Genius of Scotland; or, Sketches of Scottish Scenery, Literature and Religion	Robert Turnbull		bhr	
+48668	Anthon L. Skanchy: a brief autobiographical sketch of the missionary labors of a valiant soldier for Christ	Anthon L. Skanchy		bhr	
+49497	Tuscan folk-lore and sketches, together with some other papers	Isabella Mary Anderton		ftv	
+33813	Rodman the Keeper: Southern Sketches	Constance Fenimore Woolson		y	
+54627	The Scripture Club of Valley Rest; or, Sketches of Everybody's Neighbours	John Habberton		r	
+23826	A sketch of the life of the late Henry Cooper, barrister-at-Law, of the Norfolk circuit; as also, of his…	William Cooper		b	
+48343	Clergymen and Doctors: Curious Facts and Characteristic Sketches.			hu	
+712	Thomas Jefferson, a Character Sketch	Edward Sylvester Ellis		bh	
+50896	Northern Georgia Sketches	Will N. Harben		+y	
+54318	The English Lakes: A Sketch-Book	Gordon Home		!jt	3
+9480	In the Heart of the Vosges and Other Sketches by a "Devious Traveller"	Matilda Betham-Edwards		t	
+32883	Fresh light from the ancient monuments: A sketch of the most striking confirmations of the Bible, from recent…	A. H. Sayce		h	
+41942	Whitman's Ride Through Savage Lands, with Sketches of Indian Life	Oliver W. Nixon		h	
+39104	Sketches of Reforms and Reformers, of Great Britain and Ireland	Henry B. Stanton		h	
+54314	Bruges: A Sketch-Book	Joseph Pike		jt	3
+15752	Personal reminiscences of early days in California, with other sketches: to which is added the story of his…	Stephen J. Field and George C. Gorham		bh	
+35246	Arne: A Sketch of Norwegian Country Life	Bjørnstjerne Bjørnson		+	
+39539	The Cambrian Sketch-Book: Tales, Scenes, and Legends of Wild Wales	R. Rice Davies		fvy	
+39110	Phil May's Gutter-Snipes: 50 Original Sketches in Pen & Ink			ju	14
+50958	Representative Women of Deseret: A Book of Biographical Sketches	Augusta Joyce Crocheron		bhr	
+54325	Surrey: A Sketch-Book	Robert Austin		!jt	3
+24689	New Italian sketches	John Addington Symonds		t	
+8734	East of Paris: Sketches in the Gâtinais, Bourbonnais, and Champagne	Matilda Betham-Edwards		t	
+48973	Three Apostles of Quakerism: Popular Sketches of Fox, Penn and Barclay	Benjamin Rhodes		bh	
+42501	New York Sketches	Jesse Lynch Williams		t	4
+7306	Autobiographic Sketches	Thomas De Quincey		b	
+44745	The World on Wheels, and Other Sketches	Benjamin F. Taylor		t	
+54320	London: A Sketch-Book	Lester G. Hornby		jt	7
+9248	Other Tales and Sketches	Nathaniel Hawthorne		y	
+34666	Original Penny Readings: A Series of Short Sketches	George Manville Fenn		y	
+5836	Sketches New and Old, Part 1.	Mark Twain		u	2
+54315	Cardiff: A Sketch-Book	D. S. Andrews		jt	5
+35224	Sketches in Canada, and rambles among the red men	Mrs. Jameson		ht	
+4638	California, 1849-1913; Or, The Rambling Sketches and Experiences of Sixty-four Years' Residence in that State	L. H. Woolley		abh	
+54327	Winchester: A Sketch-Book	Gordon Home		!hjt	6
+8641	Sketches from Concord and Appledore	Frank Preston Stearns		b	
+74903	Greasy luck: A whaling sketch book	Gordon Grant		!hj	13
+49793	Personal sketches of his own times, Vol. 2 (of 3)	Jonah Barrington		h	
+2022	Angling Sketches	Andrew Lang		u	
+54166	London at Night: A sketch-book	Frederick Carter		!jt	6
+25786	American Sketches	Charles Whibley		t	
+30233	Folk-lore in Borneo: a sketch	William Henry Furness		fv	
+2993	Samuel Butler: A Sketch	Henry Festing Jones		b	
+71958	Edinburgh sketches & memories	David Masson		h	2
+72922	Authors and their public in ancient times: a sketch of literary conditions and of the relations with the…	George Haven Putnam		h	
+20296	The stranger in France: or, a tour from Devonshire to Paris illustrated by engravings in aqua tint of sketches…	John Carr		ht	
+48754	The Dardanelles: Colour Sketches From Gallipoli	Norman Wilkinson		hjz	5
+53178	Stories and Sketches by our best authors			y	
+69580	Colonial facts and fictions: Humorous sketches	John Milne		uy	
+52853	Sketches of St. Augustine	Rufus King Sewall		ht	
+4283	Brazilian Sketches	T. B. Ray		rt	
+54336	Bath and Wells: A Sketch-Book	D. S. Andrews		hjt	6
+2598	Urban Sketches	Bret Harte		u	
+54198	Canterbury: A Sketch Book	Walter M. Keesey		!jt	6
+11980	A Tramp's Sketches	Stephen Graham		!t	
+39025	Ladies in the Field: Sketches of Sport				
+76055	Malay sketches	Frank Athelstane Swettenham		ty	
+15429	Thomas Henry Huxley: A Character Sketch	Leonard Huxley		b	
+64738	Phil May: Sketches from "Punch."	Phil May		+ju	20
+39152	A Biographical Sketch of some of the Most Eminent Individuals which the Principality of Wales has produced…	Robert Williams		bh	
+54344	Bristol: A Sketch Book	Dorothy Woollard		!jt	6
+54324	Stratford-on-Avon: A Sketch-Book	Gordon Home		!hjt	6
+75272	Willem Janszoon Blaeu, 1571-1638: a sketch of his life and work, with an especial reference to his large world…	Edward Luther Stevenson		bh	2
+8652	Crowded Out! and Other Sketches	S. Frances Harrison		y	
+72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		t	11
+14494	Scottish sketches	Amelia E. Barr		y	
+18462	The Story of the Innumerable Company, and Other Sketches	David Starr Jordan		q	
+44992	Travelling Sketches	Anthony Trollope		tu	
+756	Arizona Sketches	J. A. Munk		hnt	
+17032	The lieutenant and commander: being autobiographical sketches of his own career, from Fragments of voyages and…	Basil Hall		abh	
+10760	A Florida Sketch-Book	Bradford Torrey		nt	
+20438	Moriah's Mourning and Other Half-Hour Sketches	Ruth McEnery Stuart		uy	
+67202	John Greenleaf Whittier: A sketch of his life, with selected poems	Bliss Perry and John Greenleaf Whittier		bo	
+2843	Little Travels and Roadside Sketches	William Makepeace Thackeray		t	
+54809	Warwick, Leamington & Kenilworth: A Sketch-Book	Robert Austin		!hj	6
+61993	Sketches of imposture, deception, and credulity	R. A. Davenport		hp	
+3271	The Complete Works of Artemus Ward — Part 1: Essays, Sketches, and Letters	Artemus Ward		u	
+40704	Franklin: A Sketch	John Bigelow		bh	
+27252	The Land of The Blessed Virgin; Sketches and Impressions in Andalusia	W. Somerset Maugham		!t	
+12675	Sketches and Tales Illustrative of Life in the Backwoods of New Brunswick	F. Beavan		hty	
+9246	Sketches from Memory	Nathaniel Hawthorne		t	
+12953	Sketches of Western North Carolina, Historical and Biographical	C. L. Hunter		bh	
+4617	Woman's Trials; Or, Tales and Sketches from the Life around Us	T. S. Arthur		+y	
+54355	Harrow: A Sketch Book	Walter M. Keesey		!hj	6
+68319	Out of the briars: an autobiography and sketch of the Twenty-ninth Regiment, Connecticut volunteers	A. H. Newton		bhr	3
+54197	Cambridge: A Sketch-Book	Walter M. Keesey		!hjt	5
+16056	A Soldier's Sketches Under Fire	Harold Harvey		bhjz	
+47076	The Art of Drinking: A Historical Sketch	Georg Gottfried Gervinus		hkq	
+76241	Kakemono: Japanese sketches	A. Herbage Edwards		rt	
+53243	Historical Sketches of Colonial Florida	Richard L. Campbell		h	
+6894	Chimes of Mission Bells; an historical sketch of California and her missions	Maria Antonia Field		!h	
+69203	Sketchbook of the Philadelphia & Boston Face Brick Co.	Philadelphia & Boston Face Brick Co.		j	10
+37833	The Danes, Sketched by Themselves. Vol. 3 (of 3)			y	
+54313	Ampleforth College: A Sketch-Book	Joseph Pike		hj	4
+7255	Cambridge Sketches	Frank Preston Stearns		h	
+5842	Sketches New and Old, Part 7.	Mark Twain		u	
+37074	Neghborly Poems and Dialect Sketches	James Whitcomb Riley		o	
+63382	The Attack on the Mill, and Other Sketches of War	Émile Zola		+hyz	
+68869	Miss America; pen and camera sketches of the American girl	Alexander Black			6
+36269	A Few Words About the Devil, and Other Biographical Sketches and Essays	Charles Bradlaugh		bqr	
+37832	The Danes, Sketched by Themselves. Vol. 2 (of 3)			hy	
+54492	Chester: A Sketch-Book	Joseph Pike		hjt	6
+32483	Sketches of Church History, from A.D. 33 to the Reformation	James Craigie Robertson		h	
+2492	Orpheus in Mayfair, and Other Stories and Sketches	Maurice Baring		y	
+49794	Personal sketches of his own times, Vol. 3 (of 3)	Jonah Barrington		bhu	
+5802	A Sketch of the Causes, Operations and Results of the San Francisco Vigilance Committee of 1856	Stephen Palfrey Webb		h	
+36948	The Gamekeeper at Home: Sketches of Natural History and Rural Life	Richard Jefferies		n	
+74957	Indian sketches, taken during an expedition to the Pawnee tribes (Vol. 2 of 2)	John Treat Irving		ht	
+16296	Sketches From My Life	Augustus Charles Hobart-Hampden		bhz	
+35289	Hospital Sketches	Robert Swain Peabody			
+16766	All on the Irish Shore: Irish Sketches	E. Oe. Somerville and Martin Ross		uy	
+69728	Authors at home: Personal and biographical sketches of well-known American writers			b	
+31160	Free Joe and Other Georgian Sketches	Joel Chandler Harris		y	
+43730	A Thousand Francs Reward; and, Military Sketches	Emile Gaboriau		ehz	
+27568	Sketches of Our Life at Sarawak	Henriette McDougall		bh	
+49588	One year in Scandinavia: results of the gospel in Denmark and Sweden; sketches and observations on the country…	Erastus Fairbanks Snow		bhrt	
+68655	Six modern women: Psychological sketches	Laura Marholm		bp	
+62920	Sketches and Cartoons	Charles Dana Gibson		ju	9
+68996	Angel: A sketch in Indian ink	B. M. Croker		+	
+54317	Isle of Wight: A Sketch-Book	Dorothy Woollard		!jt	6
+54322	Norwich: A sketch book	E. V. Cole		!hj	4
+7141	Suburban Sketches	William Dean Howells			3
+34665	Christmas Penny Readings: Original Sketches for the Season	George Manville Fenn		y	
+35351	Fishing and Shooting Sketches	Grover Cleveland		n	3
+54224	Venice: A Sketch-Book	Fred Richards		jt	5
+12564	California Sketches, New Series	O. P. Fitzgerald			
+64749	Upper Canada Sketches	Thomas Conant		bh	6
+39278	The Portland Sketch Book				
+37818	Sketch of the life of Abraham Lincoln	Isaac N. Arnold		bh	
+34072	The Evolution of an Empire: A Brief Historical Sketch of Germany	Mary Platt Parmele		h	
+45568	The Song of the Rappahannock: Sketches of the Civil War	Ira Seymour Dodd		bhz	
+54328	York: A Sketch-Book	Gordon Home		+!hjt	4
+7125	Catherine Booth — a Sketch	Mildred Duff		br	
+19648	Mingo, and Other Sketches in Black and White	Joel Chandler Harris		y	
+32967	A Sketch-Book of R. Caldecott's			cjo	8
+34045	A Christmas Child: A Sketch of a Boy-Life	Mrs. Molesworth		+c	
+19807	Sketch of Grammar of the Chippeway Languages	John Summerfield			
+47670	A Sketch of the Life and Times of Judge Haliburton	R. G. Haliburton		bh	
+69390	Aristocracy in America. From the sketch-book of a German nobleman. vol. 1 (of 2)	Francis J. Grund		h	
+71653	Pittsburgh: a sketch of its early social life	Charles W. Dahlinger		h	
+5839	Sketches New and Old, Part 4.	Mark Twain		uy	2
+50762	Sketches of Fifteen Members of Worcester Fire Society	Isaac Davis		bh	
+9245	Biographical Sketches	Nathaniel Hawthorne		bh	
+54323	Paris: A Sketch Book	Eugène Béjot		jt	6
+76466	Glimpses of the dark ages: or, Sketches of the social condition of Europe, from the fifth to the twelfth…			h	
+73721	Sketches of the Christian life and public labors of William Miller: Gathered from his memoir by the late…	James White		bhr	
+5841	Sketches New and Old, Part 6.	Mark Twain		uy	
+67832	Autumnal leaves: tales and sketches in prose and rhyme	Lydia Maria Child		oy	
+32204	Hungarian Sketches in Peace and War	Mór Jókai		h	
+36818	Visits and Sketches at Home and Abroad, Vol. 1 (of 3)	Mrs. Jameson		t	
+37831	The Danes, Sketched by Themselves. Vol. 1 (of 3)			y	
+32335	The Old Soldier's Story: Poems and Prose Sketches	James Whitcomb Riley		+ou	
+74419	Reuben Sachs: a sketch	Amy Levy			
+54199	Florence: A Sketch-Book	Fred Richards		jt	5
+5840	Sketches New and Old, Part 5.	Mark Twain		uy	
+5838	Sketches New and Old, Part 3.	Mark Twain		u	
+60629	Sketches of the War	Charles C. Nott		bhz	
+67113	Boy: A Sketch	Marie Corelli		c	
+5837	Sketches New and Old, Part 2.	Mark Twain		u	
+20493	Stories and Sketches	Harriet S. Caswell		y	
+66180	Sketches	Nathaniel Parker Willis		+	
+9589	Tales and Sketches	John Greenleaf Whittier		y	
+77013	Historical sketches of the south	Emma Langdon Roche		h	2
+10001	Apocolocyntosis	Lucius Annaeus Seneca		du	
+57999	The Tragedies of Seneca	Lucius Annaeus Seneca		d	
+6327	The Works of Lucian of Samosata — Volume 01	Lucian		fv	
+21258	Devil-Worship in France; or, The Question of Lucifer	Arthur Edward Waite		hr	
+47242	The Works of Lucian of Samosata — Volume 04	Lucian		u	
+6585	The Works of Lucian of Samosata — Volume 02	Lucian		fqv	
+6829	The Works of Lucian of Samosata — Volume 03	Lucian		q	
+55484	Lucian the dreamer	J. S. Fletcher			
+46058	Two Tragedies of Seneca: Medea and The Daughters of Troy	Lucius Annaeus Seneca		d	
+37659	Vondel's Lucifer	Joost van den Vondel		do	3
+10430	Trips to the Moon	Lucian		aux	
+27643	Lucile Triumphant	Elizabeth M. Duffield		+!a	
+56517	The Philosophy of Auguste Comte	Lucien Lévy-Bruhl		!q	
+22264	Irish Books and Irish People	Stephen Lucius Gwynn			
+17816	Letters from Egypt	Lucie Duff Gordon		t	2
+76392	Physical science in the time of Nero: being a translation of the Quaestiones naturales of Seneca	Lucius Annaeus Seneca		hq	
+15207	The New Physics and Its Evolution	Lucien Poincaré		qs	
+43347	Rossetti	Lucien Pissarro		bj	
+38588	Dealings with the Dead, Volume 1 (of 2)	Lucius M. Sargent		u	
+22487	Journal of a Young Lady of Virginia, 1782	Lucinda Lee Orr		+bh	
+44157	Entre Nous: Lectures françaises à l'usage des écoles primaires - I	Lucie Vos and others	fr	+c	6
+26171	La volpe di Sparta	Luciano Zùccoli	it		
+28929	El Criterio	Jaime Luciano Balmes	es	q	
+50436	Protestantism and Catholicity compared in their effects on the civilization of Europe	Jaime Luciano Balmes		hq	
+48149	Fundamental Philosophy, Vol. 1 (of 2)	Jaime Luciano Balmes		q	
+6840	Queen Lucia	E. F. Benson		u	
+14374	John Redmond's Last Years	Stephen Lucius Gwynn		bh	
+13608	Filosofía Fundamental, Tomo I	Jaime Luciano Balmes	es	q	
+39675	Dealings with the Dead, Volume 2 (of 2)	Lucius M. Sargent		hu	
+42958	Ulster	Stephen Lucius Gwynn		fhtv	2
+44046	Munster	Stephen Lucius Gwynn		ht	2
+31724	La gran aldea; costumbres bonaerenses	Lucio Vicente López	es		
+1852	Lucile	Edward Robert Bulwer Lytton Lytton		+lo	
+49244	Fundamental Philosophy, Vol. 2 (of 2)	Jaime Luciano Balmes		q	
+886	Letters from the Cape	Lucie Duff Gordon		ht	
+43096	Leinster	Stephen Lucius Gwynn		ht	
+53327	Samurai Trails: A Chronicle of Wanderings on the Japanese High Road	Lucian Swift Kirtland		!t	
+34526	Milton's England	Lucia True Ames Mead		h	4
+51035	Up for Renewal	Lucius Daniel		+x	
+15981	Si Tandang Basio Macunat	M. Lucio y Bustamante	tl		
+45519	The Old Log Cabin	Lucian Bottow Watkins		o	
+39659	Ethnology of the Ungava District, Hudson Bay Territory	Lucien M. Turner		fh	3
+17666	Lucia Rudini: Somewhere in Italy	Martha Trent		+h	
+43488	Connaught	Stephen Lucius Gwynn		ht	
+7382	The Life of the Rt. Hon. Sir Charles W. Dilke, Volume 1	Stephen Lucius Gwynn		bh	
+53303	Il Miraggio: Romanzo	Lucio D'Ambra	it		
+34930	Thomas Moore	Stephen Lucius Gwynn		bo	
+35711	The myth of the Jewish menace in world affairs	Lucien Wolf		h	
+51642	Lucinda	Anthony Hope		+l	
+31385	Notes on the Diplomatic History of the Jewish Question	Lucien Wolf		h	
+63600	Una Excursión a los Indios Ranqueles - Tomo 1	Lucio V. Mansilla	es	ht	
+52744	Il trampolino per le stelle: Tre dialoghi e due racconti	Lucio D'Ambra	it		
+63767	Una excursión a los indios ranqueles - Tomo 2	Lucio V. Mansilla	es	ht	
+34346	L'amore di Loredana	Luciano Zùccoli	it		
+43228	Lotgevallen van een jeugdigen natuuronderzoeker	Lucien Biart	nl	ac	3
+25724	The Other Side of the Door	Lucia Chamberlain		!e	
+49060	The Walcott Twins	Lucile Lovell		+cu	
+51006	Obil, Keeper of Camels: being the parable of the man whom the disciples saw casting out devils	Lucia Chase Bell		+r	
+20554	Nos Hommes et Notre Histoire	Rodolphe Lucien Desdunes	fr	bh	
+69678	Memoirs of a millionaire	Lucia True Ames Mead			
+37837	Peter and Polly in Winter	Rose Lucia		+c	2
+28332	Journal d'une femme de cinquante ans (1/2)	Henriette Lucie Dillon La Tour du Pin Gouvernet	fr	bh	
+57629	Lucian's Dialogues prepared for schools	Lucian	el	dfv	
+20445	The Coast of Chance	Esther Chamberlain and Lucia Chamberlain		+!el	
+39605	Hand-book for horsewomen	Henri Lucien de Bussigny			
+28430	Filosofía Fundamental, Tomo IV	Jaime Luciano Balmes	es	q	
+8540	The Life of the Rt. Hon. Sir Charles W. Dilke, Volume 2	Stephen Lucius Gwynn		bh	
+17974	Filosofía Fundamental, Tomo III	Jaime Luciano Balmes	es	q	
+74310	Lucia in London	E. F. Benson		+u	
+48726	Diane of Ville Marie: A Romance of French Canada	Blanche Lucile Macdonnell		ahl	
+49963	I Paralipomeni del Lucifero di Mario Rapisardi	Luigi Capuana	it	o	
+46568	Donne e fanciulle	Luciano Zùccoli	it	y	
+31504	Concerning Justice	Lucilius A. Emery		q	
+53471	Il "Damo viennese": Romanzo	Lucio D'Ambra	it		
+74901	Lucia's trust	Catharine Shaw			
+11037	La veille d'armes: Pièce en cinq actes	Claude Farrère and Lucien Népoty	fr	+!dhz	
+29567	As obras dos Jeronymos	Luciano Cordeiro	pt	hj	
+48672	L'ora topica di Carlo Dossi	Gian Pietro Lucini	it	b	
+16132	Filosofía Fundamental, Tomo II	Jaime Luciano Balmes	es	q	
+56705	Mrs. Essington: The Romance of a House-party	Esther Chamberlain and Lucia Chamberlain		+!l	
+6002	Little Miss By-The-Day	Lucille Van Slyke			
+75876	Lucius Davoren; or, Publicans and sinners, vol. 2	M. E. Braddon			
+60033	Lucien Leuwen; ou, l'Amarante et le Noir. Tome Second	Stendhal	fr	+	
+17076	Lucifer: Treurspel	Joost van den Vondel	nl	d	
+53291	"Huone" ja "Timon"	Lucian	fi		
+5662	The Potato Child & Others	Lucia Prudence Hall Woodbury		+cy	
+59797	El Protestantismo comparado con el Catolicismo en sus relaciones con la Civilización Europea (Vols 1-2)	Jaime Luciano Balmes	es	hr	
+67509	Two in Arcadia	Lucine Finch		+lo	6
+39330	Immortal Youth: A Study in the Will to Create	Lucien Price		!bj	
+60030	Lucien Leuwen; ou, l'Amarante et le Noir. Tome Premier	Stendhal	fr		
+71658	L'apparition : roman	Lucie Delarue-Mardrus	fr	+	
+68807	A confissão de Lucio,: Narrativa.	Mário de Sá-Carneiro	pt		
+29735	Martians Never Die	Lucius Daniel		+x	
+29804	O thesouro do rei Fernando	Luciano Cordeiro	pt	h	
+28018	Λουκιανός - Άπαντα, Τόμος Τρίτος	Lucian	el	+fuvx	
+59312	Cancer: Its Cause and Treatment, Volume 2 (of 2)	Lucius Duncan Bulkley			
+33630	Geological Report on Asbestos and its Indications, in the Province of Quebec, Canada	Lucius J. Boyd		s	
+74364	Rabevel, ou le mal des ardents, Volume 2 (of 3): Le financier Rabevel	Lucien Fabre	fr	l	
+12446	Il Designato: Romanzo	Luciano Zùccoli	it		
+28202	Λουκιανός - Άπαντα, Τόμος Πέμπτος	Lucian	el	+hjqu	
+59550	Cancer: Its Cause and Treatment, Volume 1 (of 2)	Lucius Duncan Bulkley			
+22641	Lucifero	Mario Rapisardi	it	foqv	
+29164	Journal d'une femme de cinquante ans (2/2)	Henriette Lucie Dillon La Tour du Pin Gouvernet	fr	+bh	
+75875	Lucius Davoren; or, Publicans and sinners, vol. 1	M. E. Braddon		a	
+71926	Rabevel, ou le mal des ardents, Volume 1 (of 3): La jeunesse de Rabevel	Lucien Fabre	fr		
+69010	Lafitte, a play in prologue and four acts	Lucile Rutland and Lucie Levéque Ayres		+dh	
+39080	My Mother's Gold Ring: Founded on Fact	Lucius M. Sargent			
+30930	L'idée de Dieu dans la philosophie religieuse de la Chine	Lucien de Rosny	fr	hqr	
+28606	Λουκιανός - Άπαντα, Τόμος Έκτος	Lucian	el	+q	
+18014	Pile et face	Lucien Biart	fr		
+28348	Inscripções portuguezas	Luciano Cordeiro	pt	h	
+34982	In the Land of Dakota: A Little Book of North Dakota Verse	Huldah Lucile Winsted		o	
+11724	Roberta	Luciano Zùccoli	it		
+17687	Il libro delle figurazioni ideali	Gian Pietro Lucini	it	oq	
+27938	Λουκιανός - Άπαντα, Τόμος Δεύτερος	Lucian	el	+dfuv	
+76001	Fredrika Bremer: Kuvaus vuosisatamme alkupuolelta	Lucina Hagman	fi	bh	
+73501	Naisten kasvatuksesta: Havaintoja ja mietteitä	Lucina Hagman	fi		
+28061	Λουκιανός - Άπαντα, Τόμος Τέταρτος	Lucian	el	+fv	
+58317	Connaissance de la Déesse	Lucien Fabre	fr	o	
+28539	Om Lars Johansson (Lucidor den olycklige)	Josef Linck	sv	bh	
+74488	Rabevel, ou le mal des ardents, Volume 3 (of 3): La fin de Rabevel	Lucien Fabre	fr		
+27979	La freccia nel fianco	Luciano Zùccoli	it		
+26813	La destinée	Lucie Des Ages	fr		
+53582	Mammals of Washington, Volume 2	Walter Woelber Dalquest		!ns	16
+34532	A Synopsis of the American Bats of the Genus Pipistrellus	E. Raymond Hall and Walter Woelber Dalquest		!ns	
+34311	Geographic Range of the Hooded Skunk, Mephitis macroura	E. Raymond Hall and Walter Woelber Dalquest		!ns	
+30260	A New Doglike Carnivore, Genus Cynarctus, From the Clarendonian, Pliocene, of Texas	E. Raymond Hall and Walter Woelber Dalquest		!ns	
+34411	Pipistrellus cinnamomeus Miller 1902 Referred to the Genus Myotis	E. Raymond Hall and Walter Woelber Dalquest		!s	
+34295	Tadarida femorosacca (Merriam) in Tamaulipas, Mexico	Walter Woelber Dalquest and E. Raymond Hall		!ns	
+34303	A New Bat (Genus Myotis) From Mexico	Walter Woelber Dalquest and E. Raymond Hall		!ns	
+20858	Ang Bagong Robinson (Tomo 1)	Joachim Heinrich Campe	tl	ac	
+46693	The Passport	Richard Bagot			
+27326	Diccionario Bagobo-Español	Mateo Gisbert	es		
+53691	Men We Meet in the Field; or, The Bullshire Hounds	A. G. Bagot		y	
+45282	The History of the Devils of Loudun, Volumes I-III	Des Niau		h	
+51985	The Trufflers: A Story	Samuel Merwin		+	
+24625	Os Filhos do Padre Anselmo	António José da Costa Couto Sá de Albergaria	pt		
+27364	A Filha do Arcediago	Camilo Castelo Branco	pt		
+21961	A Filha do Cabinda	Alfredo Campos	pt	l	
+51362	Lex	W. T. Haggert		x	
+21039	Boycotted, and Other Stories	Talbot Baines Reed		+chy	
+36004	The Pullman boycott: A complete history of the great R. R. strike	W. F. Burns		h	
+62478	Proud Lady	Neith Boyce		+	
+63181	A Japanese Nightingale	Onoto Watanna		+l	5
+59565	Me: A Book of Remembrance	Onoto Watanna		+bt	
+63681	Tama	Onoto Watanna		flv	4
+62911	Cattle	Onoto Watanna			
+61238	The diary of Delia : Being a veracious chronicle of the kitchen, with some side-lights on the parlour	Onoto Watanna		+u	
+63653	The Heart of Hyacinth	Onoto Watanna		+l	5
+57920	Marion: The Story of an Artist's Model	Onoto Watanna		+	5
+64861	The Love of Azalea	Onoto Watanna		+	4
+64924	A Japanese Blossom	Onoto Watanna		+	6
+58305	Miss Numè of Japan: A Japanese-American Romance	Onoto Watanna		+l	
+58699	Sunny-San	Onoto Watanna			
+59413	The Wooing of Wistaria	Onoto Watanna		hl	
+66184	His Royal Nibs	Onoto Watanna			
+71435	Tama: Japanilainen lemmentarina	Onoto Watanna	fi	flv	
+58091	The Honorable Miss Moonlight	Onoto Watanna			
+62567	Japanilainen satakieli	Onoto Watanna	fi	l	
+5282	The Tales and Novels, v9: Belphegor and Others	Jean de La Fontaine		uy	
+29213	Vamiré: Romance dos tempos primitivos	J.-H. Rosny	pt	ax	
+56666	Rukousnauha: Romaani	Florence L. Barclay	fi	l	
+68973	Y ddwy chwaer: Ffeithiau hanesyddol		cy	h	
+74977	La taverna intel·lectual: (De les meves memòries)	Pompeyo Gener	ca	b	

@@ -1,151 +1,151 @@
-9842	Y Gododin: A Poem of the Battle of Cattraeth	Aneirin	cy	ho
-21723	Songs of the cattle trail and cow camp			+fov
-22771	Cattle and Their Diseases	Robert Jennings		s
-22520	Cattle and Cattle-breeders	William McCombie		hn
-14391	The Cattle-Raid of Cualnge (Tain Bo Cualnge) : An Old Irish Prose-Epic			+fv
-17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+
-12791	Wells Brothers: The Young Cattle Kings	Andy Adams		+a
-30310	Special report on diseases of cattle	United States. Bureau of Animal Industry and others		s
-39850	Cattle-Ranch to College: The True Tales of a Boy's Adventures in the Far West	Russell Doubleday		abh
-37997	The American Reformed Cattle Doctor	George H. Dadd		n
-12281	Cattle Brands: A Collection of Western Camp-Fire Stories	Andy Adams		ay
-73019	Diseases of cattle, sheep, goats and swine	G. Moussu and Jno. A. W. Dollar		n
-10372	Bunch Grass: A Chronicle of Life on a Cattle Ranch	Horace Annesley Vachell		+
-30113	The One-Way Trail: A story of the cattle country	Ridgwell Cullum		+a
-63623	The Pearl, its story, its charm, and its value	Wallis Richard Cattelle		hj
-11337	Cowmen and Rustlers: A Story of the Wyoming Cattle Ranges	Edward Sylvester Ellis		a
-40419	The Adventures and Vagaries of Twm Shôn Catti	T. J. Llewelyn Prichard		afhv
-30212	The Great Cattle Trail	Edward Sylvester Ellis		a
-50420	History of the beef cattle industry in Illinois	Frank Webster Farley		!hs
-40421	The Comical Adventures of Twm Shon Catty (Thomas Jones, Esq.),	T. J. Llewelyn Prichard		fuv
-14574	Gunsight Pass: How Oil Came to the Cattle Country and Brought a New West	William MacLeod Raine		+h
-62911	Cattle	Onoto Watanna		
-67185	The Bird Boys' Aeroplane Wonder; Or, Young Aviators on a Cattle Ranch	John Luther Langworthy		ac
-56247	Catty Atkins	Clarence Budington Kelland		+!
-36496	On the cattle plague: or, Contagious typhus in horned cattle. Its history, origin, description, and treatment	Honoré Bourguignon		hs
-27115	The Cattle-Baron's Daughter	Harold Bindloss		+
-26903	Determining the Age of Cattle by the Teeth	George W. Pope		ns
-6573	The Boy Ranchers on the Trail; Or, The Diamond X After Cattle Rustlers	Willard F. Baker		+ac
-74524	Manual of veterinary homeopathy: comprising diseases of horses, cattle, sheep, hogs, dogs and poultry and…	F. Humphreys		
-15891	Französisch-slavische Kämpfe in der Bocca di Cattaro 1806-1814.	Nikolaj Velimirović	de	hz
-33972	Florida: An Ideal Cattle State	Florida State Live Stock Association		hs
-36645	Louisiana Beef Cattle	William Carter Stubbs		his
-76663	Das Leben der Renée von Catte: Roman	Elsa von Bonin	de	+!
-73863	On the improved beet root, as winter food for cattle	Pinder Simpson		s
-56718	Catty Atkins, Sailorman	Clarence Budington Kelland		+!ac
-59232	Notes on Diseases of Cattle: Cause, Symptoms and Treatment	Charles James Korinek		ns
-60862	Thirty Degrees Cattywonkus	James Bell		+xy
-64734	The Cause and Cure of the Cattle Plague: A Plain Sermon	James Galloway Cowan		r
-38334	The Homilies of the Anglo-Saxon Church	Abbot of Eynsham Aelfric		hr
-45861	Ælfrics Grammatik und Glossar	Abbot of Eynsham Aelfric	de	
-25065	Blackwood's Edinburgh Magazine, Volume 54, No. 334, August 1843			o
-2653	The Papers and Writings of Abraham Lincoln — Volume 1: 1832-1843	Abraham Lincoln		bh
-29844	Les contemplations: Aujourd'hui, 1843-1856	Victor Hugo	fr	o
-2654	The Papers and Writings of Abraham Lincoln — Volume 2: 1843-1858	Abraham Lincoln		bh
-29843	Les contemplations: Autrefois, 1830-1843	Victor Hugo	fr	o
-23240	Blackwood's Edinburgh Magazine, No. CCCXXXVI. October, 1843. Vol. LIV.			q
-11526	Summer on the Lakes, in 1843	Margaret Fuller		t
-43669	Narrative of the Voyages and Services of the Nemesis from 1840 to 1843	W. H. Hall and W. D. Bernard		hz
-25193	Blackwood's Edinburgh Magazine - Volume 54, No. 338, December 1843			j
-12511	Blackwood's Edinburgh Magazine — Volume 53, No. 332, June, 1843			o
-12263	Blackwood's Edinburgh Magazine — Volume 53, No. 331, May, 1843			ot
-47819	The Knickerbocker, Vol. 22, No. 1, July 1843			o
-12761	Blackwood's Edinburgh Magazine — Volume 53, No. 329, March, 1843			oy
-44591	The Knickerbocker, Vol. 22, No. 6, December 1843			o
-16607	Blackwood's Edinburgh Magazine — Volume 54, No. 337, November, 1843			t
-9992	Blackwood's Edinburgh Magazine — Volume 53, No. 327, January, 1843			h
-47828	The Knickerbocker, Vol. 22, No. 3, September 1843			o
-13062	Blackwood's Edinburgh Magazine — Volume 53, No. 328, February, 1843			h
-14413	Blackwood's Edinburgh Magazine — Volume 54, No. 333, July 1843			
-73736	Robert Merry's Museum, Volumes V-VI (1843)			c
-47805	The Knickerbocker, Vol. 22, No. 5, November 1843			o
-74280	Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 1 of 2	Mary Wollstonecraft Shelley		t
-38906	Ex-President John Quincy Adams in Pittsburgh in 1843	Wilson McCandless and John Quincy Adams		bh
-47920	The Knickerbocker, Vol. 22, No. 2, August 1843			o
-11745	Blackwood's Edinburgh Magazine — Volume 53, No. 330, April 1843			s
-38271	L'Illustration, No. 0023, 5 Août 1843		fr	h
-74301	Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 2 of 2	Mary Wollstonecraft Shelley		ht
-53776	The First Report of the Horncastle Teetotal Society, 1843			h
-38358	L'Illustration, No. 0025, 19 Août 1843		fr	h
-39836	L'Illustration, No. 0042, 16 Décembre 1843		fr	h
-38320	L'Illustration, No. 0024, 12 Août 1843		fr	h
-40011	L'Illustration, No. 0044, 30 Décembre 1843		fr	h
-38159	L'Illustration, No. 0021, 22 Juillet 1843		fr	h
-47851	The Knickerbocker, Vol. 22, No. 4, October 1843			y
-39837	L'Illustration, No. 0041, 9 Décembre 1843		fr	hz
-35166	L'Illustration, No. 0012, 20 Mai 1843		fr	bhj
-38089	L'Illustration, No. 0020, 15 Juillet 1843		fr	h
-33851	L'Illustration, No. 0004, 25 Mars 1843		fr	h
-38725	L'Illustration, No. 0031, 30 Septembre 1843		fr	
-39533	L'Illustration, No. 0038, 18 Novembre 1843		fr	h
-39481	L'Illustration, No. 0037, 11 Novembre 1843		fr	h
-37417	L'Illustration, No. 0018, 1 Juillet 1843		fr	hz
-59579	The American Agriculturist. Vol. II. No. XI, December 1843			ns
-57484	The Golden South: Memories of Australian Home Life from 1843 to 1888	Kathleen Lambert		bht
-38042	L'Illustration, No. 0019, 8 Juillet 1843		fr	
-38392	L'Illustration, No. 0026, 26 Août 1843		fr	
-39327	L'Illustration, No. 0034, 21 Octobre 1843		fr	h
-39901	L'Illustration, No. 0043, 23 Décembre 1843		fr	b
-38576	L'Illustration, No. 0029, 16 Septembre 1843		fr	h
-34212	L'Illustration, No. 0005, 1er Avril 1843		fr	
-62517	Tracts and Handbills of the Religious Tract Society, March 1st, 1843	Religious Tract Society		hr
-39719	L'Illustration, No. 0040, 2 Décembre 1843		fr	h
-39405	L'Illustration, No. 0035, 28 Octobre 1843		fr	
-38442	L'Illustration, No. 0027, 2 Septembre 1843		fr	h
-33408	L'Illustration, No. 0002, 11 Mars 1843		fr	bh
-39589	L'Illustration, No. 0039, 25 Novembre 1843		fr	h
-71540	The Builder, No. 2, February 18, 1843			j
-39117	L'Illustration, No. 0033, 14 Octobre 1843		fr	h
-14753	Blackwood's Edinburgh Magazine — Volume 54, No. 335, September 1843			
-38987	L'Illustration, No. 0032, 7 Octobre 1843		fr	h
-38499	L'Illustration, No. 0028, 9 Septembre 1843		fr	h
-34976	L'Illustration, No. 0008, 22 Avril 1843		fr	h
-39436	L'Illustration, No. 0036, 4 Novembre 1843		fr	o
-38210	L'Illustration, No. 0022, 29 Juillet 1843		fr	h
-33106	L'Illustration, No. 0001, 4 Mars 1843		fr	
-33590	L'Illustration, No. 0003, 18 Mars 1843		fr	h
-34998	L'Illustration, No. 0009, 29 Avril 1843		fr	hj
-34547	L'Illustration, No. 0007, 15 Avril 1843		fr	hj
-37135	L'Illustration, No. 0015, 10 Juin 1843		fr	h
-38639	L'Illustration, No. 0030, 23 Septembre 1843		fr	h
-36868	L'Illustration, No. 0013, 27 Mai 1843		fr	
-35028	L'Illustration, No. 0010, 6 Mai 1843		fr	h
-35100	L'Illustration, No. 0011, 13 Mai 1843		fr	h
-37040	L'Illustration, No. 0014, 3 Juin 1843		fr	hj
-37248	L'Illustration, No. 0016, 17 Juin 1843		fr	
-34516	L'Illustration, No. 0006, 8 Avril 1843		fr	h
-59646	Reseanteckningar från Orienten åren 1843-1849 I	Georg August Wallin	sv	bt
-60707	Reseanteckningar från Orienten åren 1843-1849 II	Georg August Wallin	sv	t
-37319	L'Illustration, No. 0017, 24 Juin 1843		fr	h
-78286	Kmetijske in rokodélske novize, 1843, 10		sl	
-53719	The Nootka Sound Controversy: A dissertation	William R. Manning		h
-51099	Amadis of Gaul, Vol. 2	Vasco de Lobeira		ahl
-52941	Amadis of Gaul, Vol. 3	Vasco de Lobeira		ahl
-55005	Amadis of Gaul, Vol. 4	Vasco de Lobeira		ahl
-53043	Extracts from the Diary of William C. Lobenstine, December 31, 1851-1858	William C. Lobenstine		bht
-23333	Ein Mann: Des Seefahrers und aufrechten Bürgers Joachim Nettelbeck wundersame Lebensgeschichte von ihm selbst…	Joachim Nettelbeck	de	ab
-52725	Harck Olufs aus der Insul Amron im Stifte Ripen in Jütland, gebürtig, sonderbare Avanturen, so sich mit ihm…	Otto Riese and Hark Oluf	de	abh
-75825	Das Leben und die Abentheuer des Armen Mannes im Tockenburg: Von ihm selbst erzählt	Ulrich Bräker	de	b
-20751	Priestley in America, 1794-1804	Edgar Fahs Smith		bhs
-24706	James Cutbush, an American Chemist, 1788-1823	Edgar Fahs Smith		bhs
-57820	The Men on Deck: Master, Mates and Crew, Their Duties and Responsibilities	Felix Riesenberg		h
-59317	Tactics and duties for trench fighting	Georges Etienne Bertrand and Oscar N. Solbert		!hz
-75420	Behind the prison bars: A reminder of our duties toward those who have been so unfortunate as to be cast into…	E. E. Byrum		q
-28901	Social Rights And Duties: Addresses to Ethical Societies. Vol 1 [of 2]	Leslie Stephen		q
-70530	Physician and patient: or, a practical view of the mutual duties, relations and interests of the medical…	Worthington Hooker		
-30238	The Claims of Labour: An essay on the duties of the employers to the employed	Arthur Helps		hq
-65452	American Dangers and Duties	A. D. Mayo		hqr
-69453	Welcome to the ransomed; or, Duties of the colored inhabitants of the District of Columbia	Daniel Alexander Payne		hr
-36957	Social Rights And Duties: Addresses to Ethical Societies. Vol 2 [of 2]	Leslie Stephen		q
-61170	The Pastor: His Qualifications and Duties	H. Harvey		r
-64470	Biblical Revision, its duties and conditions	Henry Alford		hqr
-4364	The Lances of Lynwood	Charlotte M. Yonge		h
-65129	How to Study Fiorillo	Edith Lynwood Winn		j
-51190	The Hymns of Ann Griffiths, of Dolwar Fechan, Translated into English Verse	Ann Griffiths		or
-45996	Der Aether gegen den Schmerz	Johann Friedrich Dieffenbach	de	h
-20537	The Argonauts	Eliza Orzeszkowa		
-61860	Marta	Eliza Orzeszkowa	eo	
-28400	An Obscure Apostle: A Dramatic Story	Eliza Orzeszkowa		
-71903	Kuin unikuva	Eliza Orzeszkowa	fi	
-73961	Costums típicas de la ciutat de Valls	Josep Aladern	ca	fhv
-57499	Femtio fabler för barn	Wilhelm Hey	sv	+cfv
+9842	Y Gododin: A Poem of the Battle of Cattraeth	Aneirin	cy	ho	
+21723	Songs of the cattle trail and cow camp			+fov	
+22771	Cattle and Their Diseases	Robert Jennings		s	3
+22520	Cattle and Cattle-breeders	William McCombie		hn	
+14391	The Cattle-Raid of Cualnge (Tain Bo Cualnge) : An Old Irish Prose-Epic			+fv	
+17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+	
+12791	Wells Brothers: The Young Cattle Kings	Andy Adams		+a	
+30310	Special report on diseases of cattle	United States. Bureau of Animal Industry and others		s	8
+39850	Cattle-Ranch to College: The True Tales of a Boy's Adventures in the Far West	Russell Doubleday		abh	8
+37997	The American Reformed Cattle Doctor	George H. Dadd		n	
+12281	Cattle Brands: A Collection of Western Camp-Fire Stories	Andy Adams		ay	
+73019	Diseases of cattle, sheep, goats and swine	G. Moussu and Jno. A. W. Dollar		n	14
+10372	Bunch Grass: A Chronicle of Life on a Cattle Ranch	Horace Annesley Vachell		+	
+30113	The One-Way Trail: A story of the cattle country	Ridgwell Cullum		+a	
+63623	The Pearl, its story, its charm, and its value	Wallis Richard Cattelle		hj	
+11337	Cowmen and Rustlers: A Story of the Wyoming Cattle Ranges	Edward Sylvester Ellis		a	
+40419	The Adventures and Vagaries of Twm Shôn Catti	T. J. Llewelyn Prichard		afhv	
+30212	The Great Cattle Trail	Edward Sylvester Ellis		a	
+50420	History of the beef cattle industry in Illinois	Frank Webster Farley		!hs	
+40421	The Comical Adventures of Twm Shon Catty (Thomas Jones, Esq.),	T. J. Llewelyn Prichard		fuv	
+14574	Gunsight Pass: How Oil Came to the Cattle Country and Brought a New West	William MacLeod Raine		+h	
+62911	Cattle	Onoto Watanna			
+67185	The Bird Boys' Aeroplane Wonder; Or, Young Aviators on a Cattle Ranch	John Luther Langworthy		ac	
+56247	Catty Atkins	Clarence Budington Kelland		+!	
+36496	On the cattle plague: or, Contagious typhus in horned cattle. Its history, origin, description, and treatment	Honoré Bourguignon		hs	
+27115	The Cattle-Baron's Daughter	Harold Bindloss		+	
+26903	Determining the Age of Cattle by the Teeth	George W. Pope		ns	
+6573	The Boy Ranchers on the Trail; Or, The Diamond X After Cattle Rustlers	Willard F. Baker		+ac	
+74524	Manual of veterinary homeopathy: comprising diseases of horses, cattle, sheep, hogs, dogs and poultry and…	F. Humphreys			
+15891	Französisch-slavische Kämpfe in der Bocca di Cattaro 1806-1814.	Nikolaj Velimirović	de	hz	
+33972	Florida: An Ideal Cattle State	Florida State Live Stock Association		hs	
+36645	Louisiana Beef Cattle	William Carter Stubbs		his	
+76663	Das Leben der Renée von Catte: Roman	Elsa von Bonin	de	+!	
+73863	On the improved beet root, as winter food for cattle	Pinder Simpson		s	
+56718	Catty Atkins, Sailorman	Clarence Budington Kelland		+!ac	
+59232	Notes on Diseases of Cattle: Cause, Symptoms and Treatment	Charles James Korinek		ns	
+60862	Thirty Degrees Cattywonkus	James Bell		+xy	
+64734	The Cause and Cure of the Cattle Plague: A Plain Sermon	James Galloway Cowan		r	
+38334	The Homilies of the Anglo-Saxon Church	Abbot of Eynsham Aelfric		hr	
+45861	Ælfrics Grammatik und Glossar	Abbot of Eynsham Aelfric	de		
+25065	Blackwood's Edinburgh Magazine, Volume 54, No. 334, August 1843			o	
+2653	The Papers and Writings of Abraham Lincoln — Volume 1: 1832-1843	Abraham Lincoln		bh	
+29844	Les contemplations: Aujourd'hui, 1843-1856	Victor Hugo	fr	o	
+2654	The Papers and Writings of Abraham Lincoln — Volume 2: 1843-1858	Abraham Lincoln		bh	
+29843	Les contemplations: Autrefois, 1830-1843	Victor Hugo	fr	o	
+23240	Blackwood's Edinburgh Magazine, No. CCCXXXVI. October, 1843. Vol. LIV.			q	
+11526	Summer on the Lakes, in 1843	Margaret Fuller		t	
+43669	Narrative of the Voyages and Services of the Nemesis from 1840 to 1843	W. H. Hall and W. D. Bernard		hz	5
+25193	Blackwood's Edinburgh Magazine - Volume 54, No. 338, December 1843			j	
+12511	Blackwood's Edinburgh Magazine — Volume 53, No. 332, June, 1843			o	
+12263	Blackwood's Edinburgh Magazine — Volume 53, No. 331, May, 1843			ot	
+47819	The Knickerbocker, Vol. 22, No. 1, July 1843			o	
+12761	Blackwood's Edinburgh Magazine — Volume 53, No. 329, March, 1843			oy	
+44591	The Knickerbocker, Vol. 22, No. 6, December 1843			o	
+16607	Blackwood's Edinburgh Magazine — Volume 54, No. 337, November, 1843			t	
+9992	Blackwood's Edinburgh Magazine — Volume 53, No. 327, January, 1843			h	
+47828	The Knickerbocker, Vol. 22, No. 3, September 1843			o	
+13062	Blackwood's Edinburgh Magazine — Volume 53, No. 328, February, 1843			h	
+14413	Blackwood's Edinburgh Magazine — Volume 54, No. 333, July 1843				
+73736	Robert Merry's Museum, Volumes V-VI (1843)			c	26
+47805	The Knickerbocker, Vol. 22, No. 5, November 1843			o	
+74280	Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 1 of 2	Mary Wollstonecraft Shelley		t	
+38906	Ex-President John Quincy Adams in Pittsburgh in 1843	Wilson McCandless and John Quincy Adams		bh	
+47920	The Knickerbocker, Vol. 22, No. 2, August 1843			o	
+11745	Blackwood's Edinburgh Magazine — Volume 53, No. 330, April 1843			s	
+38271	L'Illustration, No. 0023, 5 Août 1843		fr	h	2
+74301	Rambles in Germany and Italy in 1840, 1842, and 1843, vol. 2 of 2	Mary Wollstonecraft Shelley		ht	
+53776	The First Report of the Horncastle Teetotal Society, 1843			h	
+38358	L'Illustration, No. 0025, 19 Août 1843		fr	h	
+39836	L'Illustration, No. 0042, 16 Décembre 1843		fr	h	
+38320	L'Illustration, No. 0024, 12 Août 1843		fr	h	
+40011	L'Illustration, No. 0044, 30 Décembre 1843		fr	h	
+38159	L'Illustration, No. 0021, 22 Juillet 1843		fr	h	
+47851	The Knickerbocker, Vol. 22, No. 4, October 1843			y	
+39837	L'Illustration, No. 0041, 9 Décembre 1843		fr	hz	
+35166	L'Illustration, No. 0012, 20 Mai 1843		fr	bhj	
+38089	L'Illustration, No. 0020, 15 Juillet 1843		fr	h	
+33851	L'Illustration, No. 0004, 25 Mars 1843		fr	h	
+38725	L'Illustration, No. 0031, 30 Septembre 1843		fr		
+39533	L'Illustration, No. 0038, 18 Novembre 1843		fr	h	
+39481	L'Illustration, No. 0037, 11 Novembre 1843		fr	h	
+37417	L'Illustration, No. 0018, 1 Juillet 1843		fr	hz	
+59579	The American Agriculturist. Vol. II. No. XI, December 1843			ns	
+57484	The Golden South: Memories of Australian Home Life from 1843 to 1888	Kathleen Lambert		bht	
+38042	L'Illustration, No. 0019, 8 Juillet 1843		fr		
+38392	L'Illustration, No. 0026, 26 Août 1843		fr		
+39327	L'Illustration, No. 0034, 21 Octobre 1843		fr	h	
+39901	L'Illustration, No. 0043, 23 Décembre 1843		fr	b	
+38576	L'Illustration, No. 0029, 16 Septembre 1843		fr	h	
+34212	L'Illustration, No. 0005, 1er Avril 1843		fr		
+62517	Tracts and Handbills of the Religious Tract Society, March 1st, 1843	Religious Tract Society		hr	
+39719	L'Illustration, No. 0040, 2 Décembre 1843		fr	h	4
+39405	L'Illustration, No. 0035, 28 Octobre 1843		fr		
+38442	L'Illustration, No. 0027, 2 Septembre 1843		fr	h	3
+33408	L'Illustration, No. 0002, 11 Mars 1843		fr	bh	
+39589	L'Illustration, No. 0039, 25 Novembre 1843		fr	h	
+71540	The Builder, No. 2, February 18, 1843			j	
+39117	L'Illustration, No. 0033, 14 Octobre 1843		fr	h	
+14753	Blackwood's Edinburgh Magazine — Volume 54, No. 335, September 1843				
+38987	L'Illustration, No. 0032, 7 Octobre 1843		fr	h	
+38499	L'Illustration, No. 0028, 9 Septembre 1843		fr	h	
+34976	L'Illustration, No. 0008, 22 Avril 1843		fr	h	2
+39436	L'Illustration, No. 0036, 4 Novembre 1843		fr	o	2
+38210	L'Illustration, No. 0022, 29 Juillet 1843		fr	h	
+33106	L'Illustration, No. 0001, 4 Mars 1843		fr		
+33590	L'Illustration, No. 0003, 18 Mars 1843		fr	h	
+34998	L'Illustration, No. 0009, 29 Avril 1843		fr	hj	
+34547	L'Illustration, No. 0007, 15 Avril 1843		fr	hj	2
+37135	L'Illustration, No. 0015, 10 Juin 1843		fr	h	
+38639	L'Illustration, No. 0030, 23 Septembre 1843		fr	h	
+36868	L'Illustration, No. 0013, 27 Mai 1843		fr		
+35028	L'Illustration, No. 0010, 6 Mai 1843		fr	h	2
+35100	L'Illustration, No. 0011, 13 Mai 1843		fr	h	
+37040	L'Illustration, No. 0014, 3 Juin 1843		fr	hj	
+37248	L'Illustration, No. 0016, 17 Juin 1843		fr		2
+34516	L'Illustration, No. 0006, 8 Avril 1843		fr	h	
+59646	Reseanteckningar från Orienten åren 1843-1849 I	Georg August Wallin	sv	bt	
+60707	Reseanteckningar från Orienten åren 1843-1849 II	Georg August Wallin	sv	t	
+37319	L'Illustration, No. 0017, 24 Juin 1843		fr	h	
+78286	Kmetijske in rokodélske novize, 1843, 10		sl		
+53719	The Nootka Sound Controversy: A dissertation	William R. Manning		h	
+51099	Amadis of Gaul, Vol. 2	Vasco de Lobeira		ahl	
+52941	Amadis of Gaul, Vol. 3	Vasco de Lobeira		ahl	
+55005	Amadis of Gaul, Vol. 4	Vasco de Lobeira		ahl	
+53043	Extracts from the Diary of William C. Lobenstine, December 31, 1851-1858	William C. Lobenstine		bht	
+23333	Ein Mann: Des Seefahrers und aufrechten Bürgers Joachim Nettelbeck wundersame Lebensgeschichte von ihm selbst…	Joachim Nettelbeck	de	ab	
+52725	Harck Olufs aus der Insul Amron im Stifte Ripen in Jütland, gebürtig, sonderbare Avanturen, so sich mit ihm…	Otto Riese and Hark Oluf	de	abh	
+75825	Das Leben und die Abentheuer des Armen Mannes im Tockenburg: Von ihm selbst erzählt	Ulrich Bräker	de	b	
+20751	Priestley in America, 1794-1804	Edgar Fahs Smith		bhs	
+24706	James Cutbush, an American Chemist, 1788-1823	Edgar Fahs Smith		bhs	
+57820	The Men on Deck: Master, Mates and Crew, Their Duties and Responsibilities	Felix Riesenberg		h	
+59317	Tactics and duties for trench fighting	Georges Etienne Bertrand and Oscar N. Solbert		!hz	2
+75420	Behind the prison bars: A reminder of our duties toward those who have been so unfortunate as to be cast into…	E. E. Byrum		q	2
+28901	Social Rights And Duties: Addresses to Ethical Societies. Vol 1 [of 2]	Leslie Stephen		q	
+70530	Physician and patient: or, a practical view of the mutual duties, relations and interests of the medical…	Worthington Hooker			
+30238	The Claims of Labour: An essay on the duties of the employers to the employed	Arthur Helps		hq	
+65452	American Dangers and Duties	A. D. Mayo		hqr	
+69453	Welcome to the ransomed; or, Duties of the colored inhabitants of the District of Columbia	Daniel Alexander Payne		hr	
+36957	Social Rights And Duties: Addresses to Ethical Societies. Vol 2 [of 2]	Leslie Stephen		q	
+61170	The Pastor: His Qualifications and Duties	H. Harvey		r	
+64470	Biblical Revision, its duties and conditions	Henry Alford		hqr	
+4364	The Lances of Lynwood	Charlotte M. Yonge		h	
+65129	How to Study Fiorillo	Edith Lynwood Winn		j	8
+51190	The Hymns of Ann Griffiths, of Dolwar Fechan, Translated into English Verse	Ann Griffiths		or	
+45996	Der Aether gegen den Schmerz	Johann Friedrich Dieffenbach	de	h	
+20537	The Argonauts	Eliza Orzeszkowa			
+61860	Marta	Eliza Orzeszkowa	eo		
+28400	An Obscure Apostle: A Dramatic Story	Eliza Orzeszkowa			
+71903	Kuin unikuva	Eliza Orzeszkowa	fi		
+73961	Costums típicas de la ciutat de Valls	Josep Aladern	ca	fhv	
+57499	Femtio fabler för barn	Wilhelm Hey	sv	+cfv	4

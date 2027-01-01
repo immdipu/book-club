@@ -1,301 +1,301 @@
 lets-read/4191b352-809c-4e16-aeeb-5a0f0643e012	Leyla, the Brave Cub	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4191b352-809c-4e16-aeeb-5a0f0643e012/Leyla,-the-Brave-Cub_eng_PORTRAIT_V12025.12.29T151242+0000.pdf	https://letsread-images.hamropatro.com/c42PnK8CMJAOxBiEHjz4WZmMEzU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/591a57aa-c40e-490b-91ec-51cd215c3d8b.png
-41126	The wolf-cub: a novel of Spain	Patrick Casey and Terence Casey		+h
-40721	Dan Carter and the Cub Honor	Mildred A. Wirt		+!c
-41260	Dan Carter-- Cub Scout	Mildred A. Wirt		+!ac
-41262	Dan Carter, Cub Scout, and the River Camp	Mildred A. Wirt		+!ace
-61888	Chinook, the Cinnamon Cub	Allen Chaffee		+!ac
+41126	The wolf-cub: a novel of Spain	Patrick Casey and Terence Casey		+h	
+40721	Dan Carter and the Cub Honor	Mildred A. Wirt		+!c	
+41260	Dan Carter-- Cub Scout	Mildred A. Wirt		+!ac	
+41262	Dan Carter, Cub Scout, and the River Camp	Mildred A. Wirt		+!ace	
+61888	Chinook, the Cinnamon Cub	Allen Chaffee		+!ac	
 lets-read/f414a7a2-72ab-4cc0-b6ac-f8bb7bc09a6f	The Fear of Bunny	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f414a7a2-72ab-4cc0-b6ac-f8bb7bc09a6f/Nỗi-sợ-của-Thỏ-Con_eng_PORTRAIT_V12024.04.03T154625+0000.pdf	https://letsread-images.hamropatro.com/dt3KK8zSH-LGs2zLBbSX_ZBO_d8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f42b1dff-3c39-4fed-a1c4-86160625ae02.jpg
-2948	Where Angels Fear to Tread	E. M. Forster		+!
-23539	"Where Angels Fear to Tread" and Other Stories of the Sea	Morgan Robertson		ay
-3048	The Little Duke: Richard the Fearless	Charlotte M. Yonge		+ch
-73932	Bodily changes in pain, hunger, fear, and rage: an account of recent researches into the function of emotional…	Walter B. Cannon		ps
-41896	Dave Fearless and the Cave of Mystery; or, Adrift on the Pacific	Roy Rockwood		+ac
-70486	The lurking fear	H. P. Lovecraft		ewxy
-4611	Where No Fear Was: A Book About Fear	Arthur Christopher Benson		pq
-46777	Happiness as Found in Forethought Minus Fearthought	Horace Fletcher		pq
-26156	Hopes and Fears	Charlotte M. Yonge		
-1876	The Shape of Fear	Elia Wilkinson Peattie		ewy
-9944	The Conquest of Fear	Basil King		pqr
-13193	Supreme Personality: Fun in Living. A Doubt, Fear, and Worry Cure	Delmer Eugene Croft		p
-59901	Fear	A. Mosso		ps
-11363	Bayard: the Good Knight Without Fear and Without Reproach	Christopher Hare		bhz
-26941	Wanted—7 Fearless Engineers!	Frederick Orlin Tremaine		+ax
-19592	Frank and Fearless; or, The Fortunes of Jasper Kent	Horatio Alger		+c
-73031	The fear of living: (La peur de vivre)	Henry Bordeaux		+!
-49945	The Wig and the Shoulder of Mutton; or, The Folly of Juvenile Fears			cu
-32269	The Caves of Fear: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx
-74018	Fearful Rock	Manly Wade Wellman		+!hwx
-29498	The Film of Fear	Frederic Arnold Kummer		+e
-73763	Dave Fearless after a sunken treasure: or, The rival ocean divers	Roy Rockwood		+ac
-56425	The Mountain of Fears	Henry C. Rowland		a
-68116	Nick Carter Stories No. 150, July 24, 1915: The House of Fear; or, Nick Carter's Counterstroke.	Nicholas Carter and Ralph Boston		+e
-65186	Beyond the Fearful Forest	Robert W. Krepps		!x
-71139	The fearsome touch of death	Robert E. Howard		ewy
-20403	A Fearful Responsibility and Other Stories	William Dean Howells		y
-50281	Diego Pinzon and the Fearful Voyage He Took Into the Unknown Ocean A.D. 1492	John Russell Coryell		ah
-72021	The dark night: or, The fear of man bringeth a snare	Lucy Ellen Guernsey		+c
-61869	Satellite of Fear	Frederic Arnold Kummer		+!ax
-77800	Old House of Fear	Russell Kirk		!w
-21795	Fred Fearnot's New Ranch	H. K. Shackleford		+al
-62310	The two kinds of fear			+cr
-31737	The Sloths of Kruvny	Vern Fearing		+ux
-32780	Asteroid of Fear	Raymond Z. Gallun		+!x
-63537	Frank Merriwell's Fun; Or, Fearless and True	Burt L. Standish		+
-77148	Mission of fear	George Harmon Coxe		!
-36542	The American Occupation of the Philippines 1898-1912	James H. Blount		h
-46402	Harry Blount, the detective: or, The Martin mystery solved	T. J. Flanagan		e
-52649	Traitor and True: A Romance	John Bloundelle-Burton		hl
-52979	The Sword of Gideon	John Bloundelle-Burton		ahl
-52102	Across the Salt Seas: A Romance of the War of Succession	John Bloundelle-Burton		ahl
-52548	The Seafarers	John Bloundelle-Burton		al
-52586	Clash of Arms: A Romance	John Bloundelle-Burton		hl
-52970	Servants of Sin: A Romance	John Bloundelle-Burton		hl
-52956	A Bitter Heritage: A Modern Story of Love and Adventure	John Bloundelle-Burton		ahl
-52957	The Land of Bondage: A Romance	John Bloundelle-Burton		l
-52209	The Silent Shore: A Romance	John Bloundelle-Burton		l
-52733	Denounced: A Romance	John Bloundelle-Burton		hl
-52210	The Hispaniola Plate (1683-1893)	John Bloundelle-Burton		+ah
-52781	Fortune's My Foe: A Romance	John Bloundelle-Burton		ahl
-33643	In the Day of Adversity	John Bloundelle-Burton		h
-68887	Bishop Joseph Blount Cheshire: His Life and Work	Lawrence Foushee London		!bhr
-36339	Boscobel	Thomas Blount		hz
-47859	Petrarch's Letters to Classical Authors	Francesco Petrarca		!
-19061	Seeing Europe with Famous Authors, Volume 8			t
-16199	Memoirs of the Author of a Vindication of the Rights of Woman	William Godwin		b
-49324	The Authoress of the Odyssey	Samuel Butler		
-53305	A system of practical medicine. By American authors. Vol. 3: Diseases of the respiratory, circulatory, and…			
-39157	A system of practical medicine. By American authors. Vol. 1: Pathology and general diseases			hs
-12216	The pirates own book: authentic narratives of the most celebrated sea robbers	Charles Ellms		ah
-23233	Posthumous Works of the Author of A Vindication of the Rights of Woman	Mary Wollstonecraft		
-18993	History of the World War: An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz
-26910	Stories of Authors, British and American	Edwin Watts Chubb		!b
-15233	Authentic Narrative of the Death of Lord Nelson	William Beatty		bhz
-32046	Tales from the German, comprising specimens from the most celebrated authors			y
-69627	Thoughts: Selected from the writings of favorite authors	Oakland Fabiola hospital association		q
-70548	Parodies of the works of English & American authors, vol. VI			+u
-22401	Stories by American Authors (Volume 4)	Constance Fenimore Woolson and others		y
-33907	One-Act Plays by Modern Authors			+!d
-12743	The Author's Craft	Arnold Bennett		
-12632	Yesterdays with Authors	James Thomas Fields		bh
-4201	Literary Friends and Acquaintance; a Personal Retrospect of American Authorship	William Dean Howells		b
-72240	A collection of Latin maxims & rules, in law and equity: selected from the most eminent authors, on the civil…	Peter Halkerston		
-62396	Parodies of the works of English & American authors, vol. I			u
-39957	Prairie Gold	Iowa Press and Authors' Club		!o
-5066	The Whole Family: a Novel by Twelve Authors	William Dean Howells and others		!
-5741	Stories by Foreign Authors: Russian			y
-42916	Memoirs of Robert-Houdin, ambassador, author and conjurer	Jean-Eugène Robert-Houdin		b
-40412	Through the Year with Famous Authors	Mabel Patterson		b
-1980	Stories by English Authors: Africa (Selected by Scribners)			aey
-8485	Books Fatal to Their Authors	P. H. Ditchfield		bh
-49999	Eminent Authors of the Nineteenth Century: Literary Portraits	Georg Brandes		b
-70547	Parodies of the works of English & American authors, vol. V			u
-70544	Parodies of the works of English & American authors, vol. II			u
-40029	The Gunpowder Plot and Lord Mounteagle's Letter, Being a Proof, with Moral Certitude, of the Authorship of the…	Henry Spink		h
-71892	A system of practical medicine. By American authors. Vol. 5: Diseases of the nervous system			
-17558	My Life as an Author	Martin Farquhar Tupper		b
-8435	The sturdy oak: a composite novel of American politics by fourteen American authors			+!
-67416	West Port Murders: or, An authentic account of the atrocious murders committed by Burke and his associates…			eh
-74591	George Bernard Shaw, his life and works: a critical biography (authorized)	Archibald Henderson		!
-2035	Stories by English Authors: The Orient (Selected by Scribners)			ay
-39843	Women of History: Selected from the Writings of Standard Authors			bh
-38596	Notable Women Authors of the Day: Biographical Sketches	Helen C. Black		b
-74667	History of the big bonanza: an authentic account of the discovery, history, and working of the world-renowned…	Dan De Quille		
-13436	Authorised Guide to the Tower of London	W. J. Loftie		hjt
-3319	Letters to Dead Authors	Andrew Lang		
-30745	Calamities and Quarrels of Authors	Isaac Disraeli		
-28413	The Student's Companion to Latin Authors	George Middleton and Thomas Ross Mills		
-19687	The Square of Sevens: An Authoritative Method of Cartomancy with a Prefatory Note	Edward Prime-Stevenson		
-25773	On the portraits of English authors on gardening: with biographical notices of them	Samuel Felton		bhn
-46737	The Bible: I. Authenticity II. Credibility III. Morality	John E. Remsburg		hqr
-31133	Home Life of Great Authors	Hattie Tyng Griswold		b
-2071	Stories by English Authors: Germany (Selected by Scribners)			y
-13790	Life And Letters Of John Gay (1685-1732), Author of "The Beggar's Opera"	Lewis Melville		b
-70545	Parodies of the works of English & American authors, vol. III			u
-18598	Stories of Achievement, Volume IV, Authors and Journalists			!b
-38889	Literary Shrines: The Haunts of Some Famous American Authors	Theodore F. Wolfe		t
-70546	Parodies of the works of English & American authors, vol. IV			ou
-25075	A Letter from Major Robert Carmichael-Smyth to His Friend, the Author of 'The Clockmaker'	Robert Carmichael-Smyth		h
-21770	The Author of Beltraffio	Henry James		
-5336	Stories by Foreign Authors: Scandinavian			y
-13958	The Authoritative Life of General William Booth, Founder of the Salvation Army	George S. Railton		bh
-2135	Stories by English Authors: London (Selected by Scribners)			y
-19697	By What Authority?	Robert Hugh Benson		hr
-56354	An Appeal to the People in Behalf of Their Rights as Authorized Interpreters of the Bible	Catharine Esther Beecher		r
-36145	No Treason, Vol. VI.: The Constitution of No Authority	Lysander Spooner		q
-11553	The wonders of prayer: A record of well authenticated and wonderful answers to prayer			r
-16282	History of the World War, Volume 3 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz
-8412	Seeing Europe with Famous Authors, Volume 3			ht
-5659	Stories by Foreign Authors: Polish, Greek, Belgian, Hungarian			y
-49204	"Buffalo Bill" from Prairie to Palace: An Authentic History of the Wild West	John M. Burke		abh
-2457	Stories By English Authors: Italy (Selected by Scribners)			y
-28459	In Brief Authority	F. Anstey		+u
-45523	Famous Authors (Men)	E. F. Harkins		b
-12404	Seeing Europe with Famous Authors, Volume 5			ht
-2359	Stories By English Authors: France (Selected by Scribners)			hy
-48227	The Land of Evangeline: The Authentic Story of Her Country and Her People	John Frederic Herbin and Henry Wadsworth Longfellow		h
-17872	Gifts of Genius: A Miscellany of Prose and Poetry by American Authors			o
-5431	Stories by Foreign Authors: German — Volume 1			y
-6040	Stories by English Authors: Ireland			y
-8115	Authors of Greece	T. W. Lumb		
-2588	Stories by English Authors: Scotland (Selected by Scribners)			y
-17778	Sir John French: An Authentic Biography	Cecil Chisholm		!bhz
-52968	Readings from Modern Mexican Authors			
-2368	The Angel and the Author, and Others	Jerome K. Jerome		+u
-74726	History of the World War, Volume 1 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz
-30396	Books and Authors			
-23847	The Peacock and Parrot, on their Tour to Discover the Author of "The Peacock At Home"			ou
-38890	A Literary Pilgrimage Among the Haunts of Famous British Authors	Theodore F. Wolfe		t
-43935	William E. Burton: Actor, Author, and Manager	William L. Keese		bd
-11436	Stories by American Authors, Volume 1	Bayard Taylor and others		y
-50156	Anecdotes about Authors, and Artists	John Timbs		j
-37834	Authors and Writers Associated with Morristown	Julia Keese Colles		h
-67878	Gods of Modern Grub Street: Impressions of Contemporary Authors	Arthur St. John Adcock		!
-8163	Handbook of Universal Literature, From the Best and Latest Authorities	Anne C. Lynch Botta		
-32328	Methods of Authors	Hugo Erichsen		
-18845	Seeing Europe with Famous Authors, Volume 7			t
-9987	Stories by Foreign Authors: Spanish			y
-44740	New Readings of Old Authors. Shakspeare. King Henry 5th			d
-37321	Remarks on a Pamphlet Lately published by the Rev. Mr. Maskelyne, Under the Authority of the Board of…	John Harrison		hs
-62786	Spain and Her Colonies, Compiled from the Best Authorities			h
-53520	The Author's Desk Book	William Dana Orcutt		
-11623	The dramatic works of John Dryden, Volume 1: with a life of the author	Walter Scott and John Dryden		bdo
-11898	Seeing Europe with Famous Authors, Volume 4			t
-19386	An Author's Mind : The Book of Title-pages	Martin Farquhar Tupper		
-19914	Arabic Authors	F. F. Arbuthnot		h
-55690	William Hamilton Gibson: artist—naturalist—author	John Coleman Adams		bjn
-72922	Authors and their public in ancient times: a sketch of literary conditions and of the relations with the…	George Haven Putnam		h
-53178	Stories and Sketches by our best authors			y
-64773	The history of the London Burkers: Containing a faithful and authentic account of the horrid acts of the noted…			eh
-54146	A Few Suggestions to McGraw-Hill Authors.	McGraw-Hill Publishing Company		
-62587	A system of practical medicine. By American authors. Vol. 4: Diseases of the genito-urinary and cutaneous…			
-6039	Stories by English Authors: England			+y
-46243	Divine Authority; Or, the Question: Was Joseph Smith Sent of God?	Orson Pratt		r
-6041	Stories by English Authors: The Sea			ay
-65913	Tirant lo Blanch; a study of its authorship, principal sources and historical setting	Joseph Anthony Vaeth		h
-35457	More Tales by Polish Authors			+!y
-67447	An Authentic History of the Cato-Street Conspiracy	George Theodore Wilkinson		eh
-62347	Twenty-Three Stories by Twenty and Three Authors			+y
-11437	Stories by American Authors, Volume 5			y
-48704	Autobiography of Matthew Scott, Jumbo's Keeper; Also Jumbo's Biography, by the same Author	Matthew Scott		bn
-31006	The Author's Printing and Publishing Assistant	Frederick Saunders		
-12983	Rescuing the Czar: Two authentic diaries arranged and translated	James P. Smythe		bh
-45516	Macmillan's Three-and-Sixpenny Library of Books by Popular Authors December 1905	Macmillan & Co.		
-33477	Encyclopaedia Britannica, 11th Edition, Volume 5, Appendix: Author List			
-49814	A correct and authentic narrative of the Indian war in Florida	James Barr		hz
-19170	Primavera: Poems by Four Authors	Stephen Phillips and others		o
-50366	Proof-reading: A series of essays for readers and their employers, and for authors and editors	F. Horace Teall		
-66500	Illustrations of the author of Waverley: being notices and anecdotes of real characters, scenes, and incidents…	Robert Chambers		h
-36837	The Lure of the Pen: A Book for Would-Be Authors	Flora Klickmann		!
-30261	Claire: The Blind Love of a Blind Hero, by a Blind Author	Leslie Burton Blades		+l
-10588	Seeing Europe with Famous Authors, Volume 1			t
-69728	Authors at home: Personal and biographical sketches of well-known American writers			b
-20462	Ernest Linwood; or, The Inner Life of the Author	Caroline Lee Hentz		
-37072	A Brief Handbook of English Authors	Oscar Fay Adams		
-66661	The Truth About an Author	Arnold Bennett		b
-67577	We Women and Our Authors	Laura Marholm		
-42331	The Duty of Submission to Civil Authority,	J. F. Moor		r
-8777	Authors and Friends	Annie Fields		b
-77725	Popular lectures on scientific subjects: Second series, with an autobiography of the author	Hermann von Helmholtz		
-11452	Stories by American Authors, Volume 6			y
-1333	Robert F. Murray (Author of the Scarlet Gown): His Poems; with a Memoir	R. F. Murray		bo
-77977	Handbook of fictitious names: being a guide to authors, chiefly in the lighter literature of the XIXth…	Olphar Hamst		
-29089	Testimony of the Sonnets as to the Authorship of the Shakespearean Plays and Poems	Jesse Johnson		
-6022	Stories by Foreign Authors: German — Volume 2			y
-54380	A Battle of the Books, recorded by an unknown writer for the use of authors and publishers	Gail Hamilton		u
-60474	The last travels of Ida Pfeiffer: inclusive of a visit to Madagascar, with a biographical memoir of the author	Ida Pfeiffer		bt
-35456	Tales by Polish Authors			+y
-35631	A Letter on Shakspere's Authorship of The Two Noble Kinsmen	William Spalding		
-9188	Aboriginal American Authors	Daniel G. Brinton		h
-8739	Thermidor: d'après les sources originales et les documents authentiques	Ernest Hamel	fr	h
-16743	Aventures merveilleuses mais authentiques du capitaine Corcoran, Première Partie	Alfred Assollant	fr	au
-31146	Stories by American Authors, Volume 8			+y
-17335	Aventures merveilleuses mais authentiques du capitaine Corcoran, Deuxième partie	Alfred Assollant	fr	au
-33991	Encyclopaedia Britannica, 11th Edition, Volume 4, Appendix: Author List			
-73139	Books and authors	Robert Lynd		
-74727	History of the World War, Volume 2 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz
-35602	The Romantic Scottish Ballads: Their Epoch and Authorship	Robert Chambers		
-38132	A Hundred and Sixty Books by Washington Authors			
-74728	History of the World War, Volume 4 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz
-13433	A Reply to Dr. Lightfoot's Essays, by the Author of "Supernatural religion"	Walter Richard Cassels		hqr
-71021	Battling with waves and lawyers: a genuine history of perils of the deep and an authentic record of the most…			h
-11179	Seeing Europe with Famous Authors, Volume 6			t
-33745	Mémoires authentiques de Latude,	Henri Masers de Latude	fr	bh
-74974	Spirit-of-iron (Manitou-pewabic): an authentic novel of the North-West Mounted Police	Harwood Steele		+!ah
-64385	Why Authors Go Wrong, and Other Explanations	Grant M. Overton		q
-74188	The Web: The Authorized History of the American Protective League	Emerson Hough		hz
-71247	When the tree flowered: An authentic tale of the old Sioux world	John G. Neihardt		+!h
-5728	Stories by Foreign Authors: Italian			y
-31194	Stories by American Authors, Volume 9			hy
-71538	Robespierre: the story of Victorien Sardou's play adapted and novelized under his authority	Ange Galdemar and Victorien Sardou		h
-31227	Stories by American Authors, Volume 10			y
-77771	Ukrainian literature: Studies of the leading authors	Clarence Augustus Manning		!
-9503	Seeing Europe with Famous Authors, Volume 2			t
-31064	Stories by American Authors, Volume 2			y
-25994	A Refutation of the Charges Made against the Confederate States of America of Having Authorized the Use of…	Horace Edwin Hayden		hz
-76642	An accurate and authentic journal of the siege of Quebec, 1759			bhz
-31095	Stories by American Authors, Volume 3			y
-65479	An Authentick Account of the Measures and Precautions Used at Venice			h
-31134	Stories by American Authors, Volume 7			+y
-77071	The exploration of Tibesti, Erdi, Borkou, and Ennedi in 1912-1917: a mission entrusted to the author by the…	Jean Tilho		hstz
-62156	International Bridge Authority, Sault Ste. Marie			h
-77776	Of the making of a book: a few technical suggestions intended to serve as aids to authors			
-78278	The authorized life of Marie C. Stopes	Aylmer Maude		
-77028	Uncle Tweazy and his quizzical neighbours, vol. 2 of 3: a comi-satiric novel	Montrose Author of the Observant pedestrian		lu
-77997	Uncle Tweazy and his quizzical neighbours, vol. 1 of 3: a comi-satiric novel	Montrose Author of the Observant pedestrian		l
-78446	The Irish cause and "the Irish Convention": Authorized report of speech delivered on May 21, 1917, in the…	William O'Brien		
-61565	L'Oeuvre Poètique de Charles Baudelaire: Les Fleurs du Mal	Charles Baudelaire	fr	o
-49855	Curiosa: Essais critiques de littérature ancienne ignorée ou mal connue		fr	
-40064	Mal Moulée: A Novel	Ella Wheeler Wilcox		
-41239	Tusschen mal en dwaas	P. J. Andriessen and Clementine Helm	nl	u
-43389	Une Maladie Morale: Le mal du siècle	Paul Charpentier	fr	hq
-62624	O Bem e o Mal: Romance	Camilo Castelo Branco	pt	
-26351	La ruelle mal assortie	Queen Marguerite	fr	dlu
-67408	La verbena de la Paloma; o, El boticario y las chulapas y celos mal reprimidos		es	du
-74364	Rabevel, ou le mal des ardents, Volume 2 (of 3): Le financier Rabevel	Lucien Fabre	fr	l
-71926	Rabevel, ou le mal des ardents, Volume 1 (of 3): La jeunesse de Rabevel	Lucien Fabre	fr	
-75447	Le mal d'aimer	Henri Ardel	fr	+
-68516	La conscience dans le mal: roman	Auguste Gilbert de Voisins	fr	+
-74488	Rabevel, ou le mal des ardents, Volume 3 (of 3): La fin de Rabevel	Lucien Fabre	fr	
-78236	Le Prométhée mal enchaîné	André Gide	fr	
-25777	El idilio de un enfermo	Armando Palacio Valdés	es	
-56668	Une saison en enfer	Arthur Rimbaud	fr	+o
-13187	Dialogue aux enfers entre Machiavel et Montesquieu	Maurice Joly	fr	dq
-48302	La enferma: novela	Eduardo Zamacois	es	!
-68010	La montée aux enfers	Maurice Magre	fr	o
-65275	Le second enfer d'Etienne Dolet	Etienne Dolet	fr	bhq
-32686	Day of the Druid	Knut Enferd		+fhvx
-31744	Continuação do Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt	ou
-31743	Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt	
-51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh
-39523	The Life of Mohammad, the Prophet of Allah	Etienne Dinet and Sliman Ben Ibrahim		bhr
-78376	Knots: A study of marlinespike seamanship which embraces bends, hitches, ties, fastenings and splices and…	Arthur F. Aldridge		
-53042	A Hitch in Space	Fritz Leiber		+!uxy
-19273	The Dead Men's Song	Champion Ingraham Hitchcock		bo
-34818	Stained Glass Tours in England	Charles Hitchcock Sherrill		hjt
-29313	War from the inside: the story of the 132nd Regiment Pennsylvania Volunteer Infantry in the war for the…	Frederick L. Hitchcock		bhz
-34772	Stained Glass Tours in France	Charles Hitchcock Sherrill		jt
-35408	The Religion of Geology and Its Connected Sciences	Edward Hitchcock		rs
-32284	The Hitch Hikers	Vernon L. McCain		xy
-15467	The first soprano	Mary Hitchcock		+r
-73712	Through Bosnia and the Herzegóvina on foot during the insurrection, August and September 1875	Arthur Evans		ht
-71013	The Turk and his lost provinces: Greece, Bulgaria, Servia, Bosnia	William Eleroy Curtis		h
-45338	Through Bosnia and Herzegovina with a Paint Brush	Edward Robson Whitwell		jt
-29905	Viribus unitis: Wie könnte die europäische Cultur nach Bosnien verpflanzt werden?	Josef von Neupauer	de	hi
-73097	Un printemps en Bosnie	Frédéric Kohn-Abrest	fr	ht
-15750	Pee-wee Harris on the Trail	Percy Keese Fitzhugh		+acu
-17767	Pee-wee Harris Adrift	Percy Keese Fitzhugh		+acu
-9833	Pee-wee Harris	Percy Keese Fitzhugh		+cu
-72220	Pee-wee Harris in camp	Percy Keese Fitzhugh		+acu
-59405	Pee-wee Harris, F.O.B. Bridgeboro	Percy Keese Fitzhugh		+acu
-61094	Pee-wee Harris: Fixer	Percy Keese Fitzhugh		+acu
-59247	Pee-wee Harris in Luck	Percy Keese Fitzhugh		+acu
-51639	Implement sheds	K. J. T. Ekblaw		s
-32072	Algumas lições de psicologia e pedologia	António Aurélio da Costa Ferreira	pt	p
-64299	Tarzanin pedot	Edgar Rice Burroughs	fi	a
-75304	The house without windows & Eepersip's life there	Barbara Newhall Follett		!ac
-77795	The voyage of the Norman D.: As told by the cabin-boy	Barbara Newhall Follett		
-38136	The Life of Thomas Wanless, Peasant	A. J. Wilson		
-43978	Uudesta Maailmasta: Hajanaisia matkakuvia Amerikasta	Alexandra Gripenberg	fi	ht
-56225	Hajamietteitä kapinaviikoilta 1/3	Juhani Aho	fi	bhz
-58637	Hajamietteitä kapinaviikoilta 3/3	Juhani Aho	fi	h
-57084	Hajamietteitä kapinaviikoilta 2/3	Juhani Aho	fi	h
+2948	Where Angels Fear to Tread	E. M. Forster		+!	
+23539	"Where Angels Fear to Tread" and Other Stories of the Sea	Morgan Robertson		ay	
+3048	The Little Duke: Richard the Fearless	Charlotte M. Yonge		+ch	
+73932	Bodily changes in pain, hunger, fear, and rage: an account of recent researches into the function of emotional…	Walter B. Cannon		ps	6
+41896	Dave Fearless and the Cave of Mystery; or, Adrift on the Pacific	Roy Rockwood		+ac	
+70486	The lurking fear	H. P. Lovecraft		ewxy	
+4611	Where No Fear Was: A Book About Fear	Arthur Christopher Benson		pq	
+46777	Happiness as Found in Forethought Minus Fearthought	Horace Fletcher		pq	
+26156	Hopes and Fears	Charlotte M. Yonge			
+1876	The Shape of Fear	Elia Wilkinson Peattie		ewy	
+9944	The Conquest of Fear	Basil King		pqr	
+13193	Supreme Personality: Fun in Living. A Doubt, Fear, and Worry Cure	Delmer Eugene Croft		p	
+59901	Fear	A. Mosso		ps	
+11363	Bayard: the Good Knight Without Fear and Without Reproach	Christopher Hare		bhz	
+26941	Wanted—7 Fearless Engineers!	Frederick Orlin Tremaine		+ax	
+19592	Frank and Fearless; or, The Fortunes of Jasper Kent	Horatio Alger		+c	
+73031	The fear of living: (La peur de vivre)	Henry Bordeaux		+!	
+49945	The Wig and the Shoulder of Mutton; or, The Folly of Juvenile Fears			cu	
+32269	The Caves of Fear: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	
+74018	Fearful Rock	Manly Wade Wellman		+!hwx	
+29498	The Film of Fear	Frederic Arnold Kummer		+e	
+73763	Dave Fearless after a sunken treasure: or, The rival ocean divers	Roy Rockwood		+ac	
+56425	The Mountain of Fears	Henry C. Rowland		a	
+68116	Nick Carter Stories No. 150, July 24, 1915: The House of Fear; or, Nick Carter's Counterstroke.	Nicholas Carter and Ralph Boston		+e	
+65186	Beyond the Fearful Forest	Robert W. Krepps		!x	
+71139	The fearsome touch of death	Robert E. Howard		ewy	
+20403	A Fearful Responsibility and Other Stories	William Dean Howells		y	
+50281	Diego Pinzon and the Fearful Voyage He Took Into the Unknown Ocean A.D. 1492	John Russell Coryell		ah	
+72021	The dark night: or, The fear of man bringeth a snare	Lucy Ellen Guernsey		+c	
+61869	Satellite of Fear	Frederic Arnold Kummer		+!ax	
+77800	Old House of Fear	Russell Kirk		!w	
+21795	Fred Fearnot's New Ranch	H. K. Shackleford		+al	
+62310	The two kinds of fear			+cr	
+31737	The Sloths of Kruvny	Vern Fearing		+ux	
+32780	Asteroid of Fear	Raymond Z. Gallun		+!x	
+63537	Frank Merriwell's Fun; Or, Fearless and True	Burt L. Standish		+	
+77148	Mission of fear	George Harmon Coxe		!	
+36542	The American Occupation of the Philippines 1898-1912	James H. Blount		h	
+46402	Harry Blount, the detective: or, The Martin mystery solved	T. J. Flanagan		e	
+52649	Traitor and True: A Romance	John Bloundelle-Burton		hl	
+52979	The Sword of Gideon	John Bloundelle-Burton		ahl	6
+52102	Across the Salt Seas: A Romance of the War of Succession	John Bloundelle-Burton		ahl	
+52548	The Seafarers	John Bloundelle-Burton		al	
+52586	Clash of Arms: A Romance	John Bloundelle-Burton		hl	
+52970	Servants of Sin: A Romance	John Bloundelle-Burton		hl	
+52956	A Bitter Heritage: A Modern Story of Love and Adventure	John Bloundelle-Burton		ahl	
+52957	The Land of Bondage: A Romance	John Bloundelle-Burton		l	
+52209	The Silent Shore: A Romance	John Bloundelle-Burton		l	
+52733	Denounced: A Romance	John Bloundelle-Burton		hl	
+52210	The Hispaniola Plate (1683-1893)	John Bloundelle-Burton		+ah	
+52781	Fortune's My Foe: A Romance	John Bloundelle-Burton		ahl	
+33643	In the Day of Adversity	John Bloundelle-Burton		h	
+68887	Bishop Joseph Blount Cheshire: His Life and Work	Lawrence Foushee London		!bhr	
+36339	Boscobel	Thomas Blount		hz	
+47859	Petrarch's Letters to Classical Authors	Francesco Petrarca		!	
+19061	Seeing Europe with Famous Authors, Volume 8			t	
+16199	Memoirs of the Author of a Vindication of the Rights of Woman	William Godwin		b	
+49324	The Authoress of the Odyssey	Samuel Butler			3
+53305	A system of practical medicine. By American authors. Vol. 3: Diseases of the respiratory, circulatory, and…				6
+39157	A system of practical medicine. By American authors. Vol. 1: Pathology and general diseases			hs	4
+12216	The pirates own book: authentic narratives of the most celebrated sea robbers	Charles Ellms		ah	5
+23233	Posthumous Works of the Author of A Vindication of the Rights of Woman	Mary Wollstonecraft			29
+18993	History of the World War: An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz	
+26910	Stories of Authors, British and American	Edwin Watts Chubb		!b	2
+15233	Authentic Narrative of the Death of Lord Nelson	William Beatty		bhz	
+32046	Tales from the German, comprising specimens from the most celebrated authors			y	
+69627	Thoughts: Selected from the writings of favorite authors	Oakland Fabiola hospital association		q	
+70548	Parodies of the works of English & American authors, vol. VI			+u	
+22401	Stories by American Authors (Volume 4)	Constance Fenimore Woolson and others		y	
+33907	One-Act Plays by Modern Authors			+!d	
+12743	The Author's Craft	Arnold Bennett			
+12632	Yesterdays with Authors	James Thomas Fields		bh	
+4201	Literary Friends and Acquaintance; a Personal Retrospect of American Authorship	William Dean Howells		b	
+72240	A collection of Latin maxims & rules, in law and equity: selected from the most eminent authors, on the civil…	Peter Halkerston			
+62396	Parodies of the works of English & American authors, vol. I			u	
+39957	Prairie Gold	Iowa Press and Authors' Club		!o	
+5066	The Whole Family: a Novel by Twelve Authors	William Dean Howells and others		!	3
+5741	Stories by Foreign Authors: Russian			y	
+42916	Memoirs of Robert-Houdin, ambassador, author and conjurer	Jean-Eugène Robert-Houdin		b	
+40412	Through the Year with Famous Authors	Mabel Patterson		b	
+1980	Stories by English Authors: Africa (Selected by Scribners)			aey	
+8485	Books Fatal to Their Authors	P. H. Ditchfield		bh	
+49999	Eminent Authors of the Nineteenth Century: Literary Portraits	Georg Brandes		b	
+70547	Parodies of the works of English & American authors, vol. V			u	
+70544	Parodies of the works of English & American authors, vol. II			u	3
+40029	The Gunpowder Plot and Lord Mounteagle's Letter, Being a Proof, with Moral Certitude, of the Authorship of the…	Henry Spink		h	
+71892	A system of practical medicine. By American authors. Vol. 5: Diseases of the nervous system				7
+17558	My Life as an Author	Martin Farquhar Tupper		b	
+8435	The sturdy oak: a composite novel of American politics by fourteen American authors			+!	
+67416	West Port Murders: or, An authentic account of the atrocious murders committed by Burke and his associates…			eh	
+74591	George Bernard Shaw, his life and works: a critical biography (authorized)	Archibald Henderson		!	11
+2035	Stories by English Authors: The Orient (Selected by Scribners)			ay	
+39843	Women of History: Selected from the Writings of Standard Authors			bh	
+38596	Notable Women Authors of the Day: Biographical Sketches	Helen C. Black		b	5
+74667	History of the big bonanza: an authentic account of the discovery, history, and working of the world-renowned…	Dan De Quille			10
+13436	Authorised Guide to the Tower of London	W. J. Loftie		hjt	
+3319	Letters to Dead Authors	Andrew Lang			
+30745	Calamities and Quarrels of Authors	Isaac Disraeli			
+28413	The Student's Companion to Latin Authors	George Middleton and Thomas Ross Mills			
+19687	The Square of Sevens: An Authoritative Method of Cartomancy with a Prefatory Note	Edward Prime-Stevenson			
+25773	On the portraits of English authors on gardening: with biographical notices of them	Samuel Felton		bhn	
+46737	The Bible: I. Authenticity II. Credibility III. Morality	John E. Remsburg		hqr	
+31133	Home Life of Great Authors	Hattie Tyng Griswold		b	2
+2071	Stories by English Authors: Germany (Selected by Scribners)			y	
+13790	Life And Letters Of John Gay (1685-1732), Author of "The Beggar's Opera"	Lewis Melville		b	
+70545	Parodies of the works of English & American authors, vol. III			u	
+18598	Stories of Achievement, Volume IV, Authors and Journalists			!b	
+38889	Literary Shrines: The Haunts of Some Famous American Authors	Theodore F. Wolfe		t	
+70546	Parodies of the works of English & American authors, vol. IV			ou	
+25075	A Letter from Major Robert Carmichael-Smyth to His Friend, the Author of 'The Clockmaker'	Robert Carmichael-Smyth		h	
+21770	The Author of Beltraffio	Henry James			
+5336	Stories by Foreign Authors: Scandinavian			y	
+13958	The Authoritative Life of General William Booth, Founder of the Salvation Army	George S. Railton		bh	
+2135	Stories by English Authors: London (Selected by Scribners)			y	
+19697	By What Authority?	Robert Hugh Benson		hr	
+56354	An Appeal to the People in Behalf of Their Rights as Authorized Interpreters of the Bible	Catharine Esther Beecher		r	
+36145	No Treason, Vol. VI.: The Constitution of No Authority	Lysander Spooner		q	
+11553	The wonders of prayer: A record of well authenticated and wonderful answers to prayer			r	
+16282	History of the World War, Volume 3 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz	3
+8412	Seeing Europe with Famous Authors, Volume 3			ht	
+5659	Stories by Foreign Authors: Polish, Greek, Belgian, Hungarian			y	
+49204	"Buffalo Bill" from Prairie to Palace: An Authentic History of the Wild West	John M. Burke		abh	3
+2457	Stories By English Authors: Italy (Selected by Scribners)			y	
+28459	In Brief Authority	F. Anstey		+u	
+45523	Famous Authors (Men)	E. F. Harkins		b	
+12404	Seeing Europe with Famous Authors, Volume 5			ht	
+2359	Stories By English Authors: France (Selected by Scribners)			hy	
+48227	The Land of Evangeline: The Authentic Story of Her Country and Her People	John Frederic Herbin and Henry Wadsworth Longfellow		h	
+17872	Gifts of Genius: A Miscellany of Prose and Poetry by American Authors			o	
+5431	Stories by Foreign Authors: German — Volume 1			y	
+6040	Stories by English Authors: Ireland			y	
+8115	Authors of Greece	T. W. Lumb			
+2588	Stories by English Authors: Scotland (Selected by Scribners)			y	
+17778	Sir John French: An Authentic Biography	Cecil Chisholm		!bhz	
+52968	Readings from Modern Mexican Authors				6
+2368	The Angel and the Author, and Others	Jerome K. Jerome		+u	
+74726	History of the World War, Volume 1 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz	3
+30396	Books and Authors				
+23847	The Peacock and Parrot, on their Tour to Discover the Author of "The Peacock At Home"			ou	
+38890	A Literary Pilgrimage Among the Haunts of Famous British Authors	Theodore F. Wolfe		t	
+43935	William E. Burton: Actor, Author, and Manager	William L. Keese		bd	3
+11436	Stories by American Authors, Volume 1	Bayard Taylor and others		y	
+50156	Anecdotes about Authors, and Artists	John Timbs		j	
+37834	Authors and Writers Associated with Morristown	Julia Keese Colles		h	
+67878	Gods of Modern Grub Street: Impressions of Contemporary Authors	Arthur St. John Adcock		!	6
+8163	Handbook of Universal Literature, From the Best and Latest Authorities	Anne C. Lynch Botta			
+32328	Methods of Authors	Hugo Erichsen			
+18845	Seeing Europe with Famous Authors, Volume 7			t	
+9987	Stories by Foreign Authors: Spanish			y	
+44740	New Readings of Old Authors. Shakspeare. King Henry 5th			d	
+37321	Remarks on a Pamphlet Lately published by the Rev. Mr. Maskelyne, Under the Authority of the Board of…	John Harrison		hs	
+62786	Spain and Her Colonies, Compiled from the Best Authorities			h	
+53520	The Author's Desk Book	William Dana Orcutt			
+11623	The dramatic works of John Dryden, Volume 1: with a life of the author	Walter Scott and John Dryden		bdo	
+11898	Seeing Europe with Famous Authors, Volume 4			t	
+19386	An Author's Mind : The Book of Title-pages	Martin Farquhar Tupper			
+19914	Arabic Authors	F. F. Arbuthnot		h	
+55690	William Hamilton Gibson: artist—naturalist—author	John Coleman Adams		bjn	7
+72922	Authors and their public in ancient times: a sketch of literary conditions and of the relations with the…	George Haven Putnam		h	
+53178	Stories and Sketches by our best authors			y	
+64773	The history of the London Burkers: Containing a faithful and authentic account of the horrid acts of the noted…			eh	
+54146	A Few Suggestions to McGraw-Hill Authors.	McGraw-Hill Publishing Company			
+62587	A system of practical medicine. By American authors. Vol. 4: Diseases of the genito-urinary and cutaneous…				3
+6039	Stories by English Authors: England			+y	
+46243	Divine Authority; Or, the Question: Was Joseph Smith Sent of God?	Orson Pratt		r	
+6041	Stories by English Authors: The Sea			ay	
+65913	Tirant lo Blanch; a study of its authorship, principal sources and historical setting	Joseph Anthony Vaeth		h	
+35457	More Tales by Polish Authors			+!y	
+67447	An Authentic History of the Cato-Street Conspiracy	George Theodore Wilkinson		eh	
+62347	Twenty-Three Stories by Twenty and Three Authors			+y	
+11437	Stories by American Authors, Volume 5			y	
+48704	Autobiography of Matthew Scott, Jumbo's Keeper; Also Jumbo's Biography, by the same Author	Matthew Scott		bn	
+31006	The Author's Printing and Publishing Assistant	Frederick Saunders			
+12983	Rescuing the Czar: Two authentic diaries arranged and translated	James P. Smythe		bh	
+45516	Macmillan's Three-and-Sixpenny Library of Books by Popular Authors December 1905	Macmillan & Co.			
+33477	Encyclopaedia Britannica, 11th Edition, Volume 5, Appendix: Author List				
+49814	A correct and authentic narrative of the Indian war in Florida	James Barr		hz	
+19170	Primavera: Poems by Four Authors	Stephen Phillips and others		o	
+50366	Proof-reading: A series of essays for readers and their employers, and for authors and editors	F. Horace Teall			
+66500	Illustrations of the author of Waverley: being notices and anecdotes of real characters, scenes, and incidents…	Robert Chambers		h	
+36837	The Lure of the Pen: A Book for Would-Be Authors	Flora Klickmann		!	
+30261	Claire: The Blind Love of a Blind Hero, by a Blind Author	Leslie Burton Blades		+l	
+10588	Seeing Europe with Famous Authors, Volume 1			t	
+69728	Authors at home: Personal and biographical sketches of well-known American writers			b	
+20462	Ernest Linwood; or, The Inner Life of the Author	Caroline Lee Hentz			
+37072	A Brief Handbook of English Authors	Oscar Fay Adams			
+66661	The Truth About an Author	Arnold Bennett		b	
+67577	We Women and Our Authors	Laura Marholm			
+42331	The Duty of Submission to Civil Authority,	J. F. Moor		r	
+8777	Authors and Friends	Annie Fields		b	
+77725	Popular lectures on scientific subjects: Second series, with an autobiography of the author	Hermann von Helmholtz			
+11452	Stories by American Authors, Volume 6			y	
+1333	Robert F. Murray (Author of the Scarlet Gown): His Poems; with a Memoir	R. F. Murray		bo	
+77977	Handbook of fictitious names: being a guide to authors, chiefly in the lighter literature of the XIXth…	Olphar Hamst			
+29089	Testimony of the Sonnets as to the Authorship of the Shakespearean Plays and Poems	Jesse Johnson			
+6022	Stories by Foreign Authors: German — Volume 2			y	
+54380	A Battle of the Books, recorded by an unknown writer for the use of authors and publishers	Gail Hamilton		u	
+60474	The last travels of Ida Pfeiffer: inclusive of a visit to Madagascar, with a biographical memoir of the author	Ida Pfeiffer		bt	
+35456	Tales by Polish Authors			+y	
+35631	A Letter on Shakspere's Authorship of The Two Noble Kinsmen	William Spalding			6
+9188	Aboriginal American Authors	Daniel G. Brinton		h	
+8739	Thermidor: d'après les sources originales et les documents authentiques	Ernest Hamel	fr	h	
+16743	Aventures merveilleuses mais authentiques du capitaine Corcoran, Première Partie	Alfred Assollant	fr	au	2
+31146	Stories by American Authors, Volume 8			+y	
+17335	Aventures merveilleuses mais authentiques du capitaine Corcoran, Deuxième partie	Alfred Assollant	fr	au	
+33991	Encyclopaedia Britannica, 11th Edition, Volume 4, Appendix: Author List				
+73139	Books and authors	Robert Lynd			
+74727	History of the World War, Volume 2 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz	2
+35602	The Romantic Scottish Ballads: Their Epoch and Authorship	Robert Chambers			
+38132	A Hundred and Sixty Books by Washington Authors				
+74728	History of the World War, Volume 4 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz	3
+13433	A Reply to Dr. Lightfoot's Essays, by the Author of "Supernatural religion"	Walter Richard Cassels		hqr	
+71021	Battling with waves and lawyers: a genuine history of perils of the deep and an authentic record of the most…			h	5
+11179	Seeing Europe with Famous Authors, Volume 6			t	
+33745	Mémoires authentiques de Latude,	Henri Masers de Latude	fr	bh	5
+74974	Spirit-of-iron (Manitou-pewabic): an authentic novel of the North-West Mounted Police	Harwood Steele		+!ah	
+64385	Why Authors Go Wrong, and Other Explanations	Grant M. Overton		q	
+74188	The Web: The Authorized History of the American Protective League	Emerson Hough		hz	
+71247	When the tree flowered: An authentic tale of the old Sioux world	John G. Neihardt		+!h	
+5728	Stories by Foreign Authors: Italian			y	
+31194	Stories by American Authors, Volume 9			hy	
+71538	Robespierre: the story of Victorien Sardou's play adapted and novelized under his authority	Ange Galdemar and Victorien Sardou		h	
+31227	Stories by American Authors, Volume 10			y	
+77771	Ukrainian literature: Studies of the leading authors	Clarence Augustus Manning		!	
+9503	Seeing Europe with Famous Authors, Volume 2			t	
+31064	Stories by American Authors, Volume 2			y	
+25994	A Refutation of the Charges Made against the Confederate States of America of Having Authorized the Use of…	Horace Edwin Hayden		hz	
+76642	An accurate and authentic journal of the siege of Quebec, 1759			bhz	
+31095	Stories by American Authors, Volume 3			y	
+65479	An Authentick Account of the Measures and Precautions Used at Venice			h	
+31134	Stories by American Authors, Volume 7			+y	
+77071	The exploration of Tibesti, Erdi, Borkou, and Ennedi in 1912-1917: a mission entrusted to the author by the…	Jean Tilho		hstz	2
+62156	International Bridge Authority, Sault Ste. Marie			h	2
+77776	Of the making of a book: a few technical suggestions intended to serve as aids to authors				
+78278	The authorized life of Marie C. Stopes	Aylmer Maude			3
+77028	Uncle Tweazy and his quizzical neighbours, vol. 2 of 3: a comi-satiric novel	Montrose Author of the Observant pedestrian		lu	
+77997	Uncle Tweazy and his quizzical neighbours, vol. 1 of 3: a comi-satiric novel	Montrose Author of the Observant pedestrian		l	
+78446	The Irish cause and "the Irish Convention": Authorized report of speech delivered on May 21, 1917, in the…	William O'Brien			
+61565	L'Oeuvre Poètique de Charles Baudelaire: Les Fleurs du Mal	Charles Baudelaire	fr	o	
+49855	Curiosa: Essais critiques de littérature ancienne ignorée ou mal connue		fr		
+40064	Mal Moulée: A Novel	Ella Wheeler Wilcox			
+41239	Tusschen mal en dwaas	P. J. Andriessen and Clementine Helm	nl	u	
+43389	Une Maladie Morale: Le mal du siècle	Paul Charpentier	fr	hq	
+62624	O Bem e o Mal: Romance	Camilo Castelo Branco	pt		
+26351	La ruelle mal assortie	Queen Marguerite	fr	dlu	
+67408	La verbena de la Paloma; o, El boticario y las chulapas y celos mal reprimidos		es	du	
+74364	Rabevel, ou le mal des ardents, Volume 2 (of 3): Le financier Rabevel	Lucien Fabre	fr	l	
+71926	Rabevel, ou le mal des ardents, Volume 1 (of 3): La jeunesse de Rabevel	Lucien Fabre	fr		
+75447	Le mal d'aimer	Henri Ardel	fr	+	
+68516	La conscience dans le mal: roman	Auguste Gilbert de Voisins	fr	+	
+74488	Rabevel, ou le mal des ardents, Volume 3 (of 3): La fin de Rabevel	Lucien Fabre	fr		
+78236	Le Prométhée mal enchaîné	André Gide	fr		
+25777	El idilio de un enfermo	Armando Palacio Valdés	es		
+56668	Une saison en enfer	Arthur Rimbaud	fr	+o	
+13187	Dialogue aux enfers entre Machiavel et Montesquieu	Maurice Joly	fr	dq	
+48302	La enferma: novela	Eduardo Zamacois	es	!	
+68010	La montée aux enfers	Maurice Magre	fr	o	
+65275	Le second enfer d'Etienne Dolet	Etienne Dolet	fr	bhq	
+32686	Day of the Druid	Knut Enferd		+fhvx	
+31744	Continuação do Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt	ou	
+31743	Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	pt		
+51299	Ibrahim Pasha: Grand Vizir of Suleiman the Magnificent	Hester Donaldson Jenkins		bh	
+39523	The Life of Mohammad, the Prophet of Allah	Etienne Dinet and Sliman Ben Ibrahim		bhr	9
+78376	Knots: A study of marlinespike seamanship which embraces bends, hitches, ties, fastenings and splices and…	Arthur F. Aldridge			6
+53042	A Hitch in Space	Fritz Leiber		+!uxy	
+19273	The Dead Men's Song	Champion Ingraham Hitchcock		bo	4
+34818	Stained Glass Tours in England	Charles Hitchcock Sherrill		hjt	
+29313	War from the inside: the story of the 132nd Regiment Pennsylvania Volunteer Infantry in the war for the…	Frederick L. Hitchcock		bhz	3
+34772	Stained Glass Tours in France	Charles Hitchcock Sherrill		jt	
+35408	The Religion of Geology and Its Connected Sciences	Edward Hitchcock		rs	
+32284	The Hitch Hikers	Vernon L. McCain		xy	
+15467	The first soprano	Mary Hitchcock		+r	
+73712	Through Bosnia and the Herzegóvina on foot during the insurrection, August and September 1875	Arthur Evans		ht	5
+71013	The Turk and his lost provinces: Greece, Bulgaria, Servia, Bosnia	William Eleroy Curtis		h	
+45338	Through Bosnia and Herzegovina with a Paint Brush	Edward Robson Whitwell		jt	
+29905	Viribus unitis: Wie könnte die europäische Cultur nach Bosnien verpflanzt werden?	Josef von Neupauer	de	hi	
+73097	Un printemps en Bosnie	Frédéric Kohn-Abrest	fr	ht	
+15750	Pee-wee Harris on the Trail	Percy Keese Fitzhugh		+acu	
+17767	Pee-wee Harris Adrift	Percy Keese Fitzhugh		+acu	
+9833	Pee-wee Harris	Percy Keese Fitzhugh		+cu	
+72220	Pee-wee Harris in camp	Percy Keese Fitzhugh		+acu	
+59405	Pee-wee Harris, F.O.B. Bridgeboro	Percy Keese Fitzhugh		+acu	
+61094	Pee-wee Harris: Fixer	Percy Keese Fitzhugh		+acu	
+59247	Pee-wee Harris in Luck	Percy Keese Fitzhugh		+acu	
+51639	Implement sheds	K. J. T. Ekblaw		s	
+32072	Algumas lições de psicologia e pedologia	António Aurélio da Costa Ferreira	pt	p	
+64299	Tarzanin pedot	Edgar Rice Burroughs	fi	a	
+75304	The house without windows & Eepersip's life there	Barbara Newhall Follett		!ac	
+77795	The voyage of the Norman D.: As told by the cabin-boy	Barbara Newhall Follett			
+38136	The Life of Thomas Wanless, Peasant	A. J. Wilson			
+43978	Uudesta Maailmasta: Hajanaisia matkakuvia Amerikasta	Alexandra Gripenberg	fi	ht	
+56225	Hajamietteitä kapinaviikoilta 1/3	Juhani Aho	fi	bhz	
+58637	Hajamietteitä kapinaviikoilta 3/3	Juhani Aho	fi	h	
+57084	Hajamietteitä kapinaviikoilta 2/3	Juhani Aho	fi	h	

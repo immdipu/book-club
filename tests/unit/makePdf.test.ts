@@ -2,16 +2,19 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { it } from 'node:test';
-import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
+import { getDocument, OPS } from 'pdfjs-dist/legacy/build/pdf.mjs';
 import { cleanBook, readPlainText, textOf } from '../../src/find/bookText.ts';
 import { readEpub } from '../../src/find/epub.ts';
 import { makePdf } from '../../src/find/makePdf.ts';
+import { readJpeg } from '../../src/find/pictures.ts';
 
 const epub = new Uint8Array(readFileSync(join(import.meta.dirname, '../books/lighthouse.epub')));
 const fonts = join(import.meta.dirname, '../../public/find/fonts');
 const options = {
   fonts: JSON.parse(readFileSync(join(fonts, 'fonts.json'), 'utf8')),
   loadFont: async (file: string) => readFileSync(join(fonts, `${file}.z`)),
+  cover: null,
+  loadPicture: async () => null,
   id: 84,
   credits: ['The last page.'],
 };
@@ -28,16 +31,19 @@ async function readLighthouse() {
 it('keeps the book itself, and nothing about where it is from', async () => {
   const { book, loaded } = await readLighthouse();
   assert.equal(book.rights, 'Public domain in the USA.');
-  assert.ok(loaded < epub.length / 2, 'the picture is not downloaded');
+  assert.ok(loaded < epub.length / 2, 'the picture is not downloaded with the text');
   assert.deepEqual(
     cleanBook(book).blocks.map((block) => `${block.kind}: ${textOf(block)}`),
     [
       'heading: Chapter 1',
       'text: Every evening the cat climbed the ninety‑nine steps of the lighthouse and sat down beside the lamp.',
       'text: “Is it not too bright for you?” asked the keeper—but the cat only closed one eye.',
+      'picture: The cat and\nthe lamp',
       'verse: The sea is wide,\nThe night is long.',
       'heading: Chapter 2',
       'text: One winter the lamp went out. The cat ran down all the steps and woke the keeper.',
+      // The file of this one is missing, so it gets no place on the pages.
+      'picture: The cat and the lamp.',
       'text: A small ship came home that night, and nobody on it ever knew why.',
     ],
   );
@@ -92,4 +98,31 @@ it('finds the book in the plain text of an old copy', () => {
     blocks: readPlainText(text),
   });
   assert.deepEqual(book.blocks.map(textOf), ['CHAPTER I', 'It was a very small ship.']);
+});
+
+it('shows the real cover and the drawings', async () => {
+  const { book } = await readLighthouse();
+  assert.equal(book.cover, 'OEBPS/17_cover.jpg');
+  const loadPicture = async (path: string) => readJpeg(await book.openPicture(path));
+  const cover = await loadPicture(book.cover);
+  const pdf = await makePdf(cleanBook(book), { ...options, cover, loadPicture });
+  const data = new Uint8Array(await pdf.arrayBuffer());
+  const document = await getDocument({ data, verbosity: 0 }).promise;
+  const pictureSizes: number[][] = [];
+  for (let number = 1; number <= document.numPages; number += 1) {
+    const page = await document.getPage(number);
+    const { fnArray, argsArray } = await page.getOperatorList();
+    fnArray.forEach((command, index) => {
+      if (command === OPS.paintImageXObject)
+        pictureSizes.push([number, ...argsArray[index].slice(1)]);
+    });
+  }
+  // The cover fills the first page, and the page has its shape.
+  assert.deepEqual(pictureSizes, [
+    [1, 200, 300],
+    [2, 400, 300],
+  ]);
+  const { width, height } = (await document.getPage(1)).getViewport({ scale: 1 });
+  assert.equal(height / width, 1.5);
+  await document.loadingTask.destroy();
 });

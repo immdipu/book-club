@@ -1,96 +1,96 @@
-60353	Millionen; Der Tod des Iwan Lande: Zwei Novellen	M. Artsybashev	de	+
-76661	Zu stark für dies Leben: Als Fortsetzungsroman im »Vorwärts« (1927)	Iwan Heilbut	de	+!
-5701	The tale of Fatty Coon	Arthur Scott Bailey		+acu
-46951	The Adventures of Bobby Coon	Thornton W. Burgess		+!ac
-64216	Tad Coon's Tricks	John Breck		+cuy
-64397	Tad Coon's Great Adventure	John Breck		+ac
-42124	American Forest Trees	Henry H. Gibson		ns
-22165	My Studio Neighbors	W. Hamilton Gibson		n
-17093	Camp Life in the Woods and the Tricks of Trapping and Trap Making	W. Hamilton Gibson		cn
-42677	Fires - Book 1: The Stone, and Other Tales	Wilfrid Wilson Gibson		!y
-14759	Camping For Boys	H. W. Gibson		cn
-46514	Our Edible Toadstools and Mushrooms and How to Distinguish Them	W. Hamilton Gibson		kn
-37610	Encyclopaedia Britannica, 11th Edition, "Germany" to "Gibson, William"			h
-71542	John G. Paton, missionary to the New Hebrides, volume 1 (of 3): An autobiography edited by his brother	John Gibson Paton		br
-45391	Southerly Busters	George Herbert Gibson		ou
-42641	Friends	Wilfrid Wilson Gibson		!o
-28025	The Story of John G. Paton; Or, Thirty Years Among South Sea Cannibals	John Gibson Paton		bhr
-75687	The cycles of speculation	Thomas Gibson		i
-42469	Convenient Houses, With Fifty Plans for the Housekeeper	Louis H. Gibson		j
-40811	Expositor's Bible: The Gospel of Matthew	John Monro Gibson		r
-41278	Pastoral Days; or, Memories of a New England Year	W. Hamilton Gibson		n
-64604	The Gibson Book: A Collection of Published Works of Charles Dana Gibson. Vol. II	Charles Dana Gibson		ju
-42052	The Golden Helm, and Other Verse	Wilfrid Wilson Gibson		!fov
-42051	Akra the Slave	Wilfrid Wilson Gibson		!ho
-38954	Eye Spy: Afield with Nature Among Flowers and Animate Things	W. Hamilton Gibson		n
-42678	Fires - Book 2: The Ovens, and Other Tales	Wilfrid Wilson Gibson		+!y
-42679	Fires - Book 3: The Hare, and Other Tales	Wilfrid Wilson Gibson		!y
-18959	A Journal From Our Legation in Belgium	Hugh Gibson		bh
-74994	John G. Paton, missionary to the New Hebrides, volume 3 (of 3): An autobiography edited by his brother	John Gibson Paton		bhrt
-49693	The Machine That Floats	Joe Gibson		x
-55690	William Hamilton Gibson: artist—naturalist—author	John Coleman Adams		bjn
-62865	Gibson: New Cartoons; A book of Charles Dana Gibson's latest drawings	Charles Dana Gibson		ju
-75800	John G. Paton, missionary to the New Hebrides, volume 2 (of 3): An autobiography edited by his brother	John Gibson Paton		bhr
-62934	Drawings by Charles Dana Gibson	Charles Dana Gibson		ju
-61643	The book of topiary	Charles H. Curtis and W. Gibson		!hjn
-49089	Recollections of a Pioneer	J. W. Gibson		abh
-62724	Americans, Drawn by Charles Dana Gibson	Charles Dana Gibson		ju
-62948	Poverty Point: A Culture of the Lower Mississippi Valley	Jon L. Gibson		h
-62920	Sketches and Cartoons	Charles Dana Gibson		ju
-62700	Pictures of People	Charles Dana Gibson		ju
-56462	The Old Man; or, Ravings and Ramblings round Conistone	Alexander Craig Gibson		htu
-51304	A Touch of E Flat	Joe Gibson		x
-75026	The wounded Eros: sonnets	Charles Gibson		!lo
-18743	Krindlesyke	Wilfrid Wilson Gibson		+!d
-36456	The Autobiography of an Electron	Charles R. Gibson		s
-45166	How Robin Hood Once Was a Wait: A Miracle Play or Christmas Masque	Rowland Gibson Hazard		+d
-48240	Fort Gibson: A Brief History	Grant Foreman and Carolyn Thomas Foreman		!hz
-68568	Sketches in Egypt	Charles Dana Gibson		ht
-13275	The Gibson Upright	Booth Tarkington and Harry Leon Wilson		+d
-65026	The Social Ladder	Charles Dana Gibson		ju
-62738	London as seen by Charles Dana Gibson	Charles Dana Gibson		jt
-62370	Folk-Speech of Cumberland and Some Districts Adjacent	Alexander Craig Gibson		+uy
-60022	The Log of the Water Wagon; or, The Cruise of the Good Ship "Lithia"	Bert Leston Taylor and W. C. Gibson		u
-65254	We're Off to Mars!	Joe Gibson		+x
-9457	Travels in Arabia; comprehending an account of those territories in Hedjaz which the Mohammedans regard as…	John Lewis Burckhardt		ht
-518	The Enchanted Island of Yew	L. Frank Baum		acx
-4503	Geschichte vom braven Kasperl und dem schönen Annerl	Clemens Brentano	de	+l
-51333	Herr Wenzel auf Rehberg und sein Knecht Kaspar Dinckel	Felix Salten	de	+h
-76711	Kaspar Hauser: Beispiel eines Verbrechens am Seelenleben des Menschen	Anselm Feuerbach	de	bhp
-36813	Kasperle auf Reisen: Eine lustige Geschichte	Josephine Siebe	de	+c
-54927	Kiannan rannoilta Kaspian poikki: Päiväkirjani kotimaassa ja Venäjällä v. 1902	Ilmari Kianto	fi	!bht
-37202	Kasperle auf Burg Himmelhoch	Josephine Siebe	de	+acu
-62178	Fuxloh; oder, Die Taten und Anschläge des Kasper Dullhäubel: Ein Schelmenroman	Hans Watzlik	de	+fuv
-52519	Kaspar Zinglerin sydän	Ingeborg Maria Sick	fi	
-58772	Kunnon Kasper ja kaunis Anni	Clemens Brentano	fi	l
-78421	Kaspar Krumbholtz: Roman	Herman Anders Krüger	de	
-78271	Sonetteja	Kasperi Tanttu	fi	
-453	Emma McChesney and Co.	Edna Ferber		+!il
-38873	The Gentle Reader	Samuel McChord Crothers		
-6016	Roast Beef, Medium: The Business Adventures of Emma McChesney	Edna Ferber		+!u
-75856	The children of Dickens	Samuel McChord Crothers and Charles Dickens		
-12677	Personality Plus: Some Experiences of Emma McChesney and Her Son, Jock	Edna Ferber		+!
-15866	Humanly Speaking	Samuel McChord Crothers		
-78986	Ralph Waldo Emerson: how to know him	Samuel McChord Crothers		
-31997	Miss Muffet's Christmas Party	Samuel McChord Crothers		c
-73172	The Pardoner's Wallet	Samuel McChord Crothers		u
-13401	Scientific American Supplement, No. 520, December 19, 1885			js
-38946	Bib-li-op-e-gis-tic (Pertaining to the art of binding books.—Dibdin)	Trow's Printing and Bookbinding Company		hj
-25961	Bib Ballads	Ring Lardner		ou
-49489	The Boy's Book of Industrial Information	Elisha Noyce		c
-48876	Outlines of Creation	Elisha Noyce		rs
-33766	History of Phosphorus	Eduard Farber		!hs
-56606	Aesthetische Farbenlehre	Conrad Hermann	de	jpq
-6676	Rosy	Mrs. Molesworth		+c
-13324	Apples, Ripe and Rosy, Sir	Mary Catherine Crowley		cy
-40983	Thoughts on the Christian Religion, by a Deist			qr
-37302	An Account of the Growth of Deism in England	William Stephens		h
-39559	Two Chancellors: Prince Gortchakof and Prince Bismarck	Julian Klaczko		bhz
-40530	Essai d'Introduction à l'Histoire Généalogique	Oscar de Poli	fr	h
-21905	A Guide for the Religious Instruction of Jewish Youth	Isaac Samuel Reggio		qr
-17025	Sæfarinn (Ferðin kring um hnöttin neðansjávar)	Jules Verne	is	+ax
-50748	Kulmuja 1: Kuvia elämän varrelta	Väinö Kataja	fi	
-50749	Kulmuja 2: Kuvia elämän varrelta	Väinö Kataja	fi	
-65102	Kainuun mailta: Kansantietoutta Kajaanin kulmilta	Samuli Paulaharju	fi	ftv
-57930	Poliisikoira: Kertomus Bellan suorittamasta urotyöstä Kytölän kulmakunnalla	Tiitus	fi	u
-32143	The Romantic Analogue	W. W. Skupeldyckle		+lx
+60353	Millionen; Der Tod des Iwan Lande: Zwei Novellen	M. Artsybashev	de	+	
+76661	Zu stark für dies Leben: Als Fortsetzungsroman im »Vorwärts« (1927)	Iwan Heilbut	de	+!	
+5701	The tale of Fatty Coon	Arthur Scott Bailey		+acu	
+46951	The Adventures of Bobby Coon	Thornton W. Burgess		+!ac	5
+64216	Tad Coon's Tricks	John Breck		+cuy	2
+64397	Tad Coon's Great Adventure	John Breck		+ac	
+42124	American Forest Trees	Henry H. Gibson		ns	15
+22165	My Studio Neighbors	W. Hamilton Gibson		n	4
+17093	Camp Life in the Woods and the Tricks of Trapping and Trap Making	W. Hamilton Gibson		cn	7
+42677	Fires - Book 1: The Stone, and Other Tales	Wilfrid Wilson Gibson		!y	
+14759	Camping For Boys	H. W. Gibson		cn	
+46514	Our Edible Toadstools and Mushrooms and How to Distinguish Them	W. Hamilton Gibson		kn	4
+37610	Encyclopaedia Britannica, 11th Edition, "Germany" to "Gibson, William"			h	
+71542	John G. Paton, missionary to the New Hebrides, volume 1 (of 3): An autobiography edited by his brother	John Gibson Paton		br	2
+45391	Southerly Busters	George Herbert Gibson		ou	36
+42641	Friends	Wilfrid Wilson Gibson		!o	
+28025	The Story of John G. Paton; Or, Thirty Years Among South Sea Cannibals	John Gibson Paton		bhr	
+75687	The cycles of speculation	Thomas Gibson		i	
+42469	Convenient Houses, With Fifty Plans for the Housekeeper	Louis H. Gibson		j	4
+40811	Expositor's Bible: The Gospel of Matthew	John Monro Gibson		r	
+41278	Pastoral Days; or, Memories of a New England Year	W. Hamilton Gibson		n	20
+64604	The Gibson Book: A Collection of Published Works of Charles Dana Gibson. Vol. II	Charles Dana Gibson		ju	
+42052	The Golden Helm, and Other Verse	Wilfrid Wilson Gibson		!fov	
+42051	Akra the Slave	Wilfrid Wilson Gibson		!ho	
+38954	Eye Spy: Afield with Nature Among Flowers and Animate Things	W. Hamilton Gibson		n	3
+42678	Fires - Book 2: The Ovens, and Other Tales	Wilfrid Wilson Gibson		+!y	
+42679	Fires - Book 3: The Hare, and Other Tales	Wilfrid Wilson Gibson		!y	
+18959	A Journal From Our Legation in Belgium	Hugh Gibson		bh	11
+74994	John G. Paton, missionary to the New Hebrides, volume 3 (of 3): An autobiography edited by his brother	John Gibson Paton		bhrt	
+49693	The Machine That Floats	Joe Gibson		x	
+55690	William Hamilton Gibson: artist—naturalist—author	John Coleman Adams		bjn	7
+62865	Gibson: New Cartoons; A book of Charles Dana Gibson's latest drawings	Charles Dana Gibson		ju	20
+75800	John G. Paton, missionary to the New Hebrides, volume 2 (of 3): An autobiography edited by his brother	John Gibson Paton		bhr	
+62934	Drawings by Charles Dana Gibson	Charles Dana Gibson		ju	17
+61643	The book of topiary	Charles H. Curtis and W. Gibson		!hjn	4
+49089	Recollections of a Pioneer	J. W. Gibson		abh	
+62724	Americans, Drawn by Charles Dana Gibson	Charles Dana Gibson		ju	15
+62948	Poverty Point: A Culture of the Lower Mississippi Valley	Jon L. Gibson		h	
+62920	Sketches and Cartoons	Charles Dana Gibson		ju	9
+62700	Pictures of People	Charles Dana Gibson		ju	32
+56462	The Old Man; or, Ravings and Ramblings round Conistone	Alexander Craig Gibson		htu	
+51304	A Touch of E Flat	Joe Gibson		x	
+75026	The wounded Eros: sonnets	Charles Gibson		!lo	
+18743	Krindlesyke	Wilfrid Wilson Gibson		+!d	
+36456	The Autobiography of an Electron	Charles R. Gibson		s	
+45166	How Robin Hood Once Was a Wait: A Miracle Play or Christmas Masque	Rowland Gibson Hazard		+d	
+48240	Fort Gibson: A Brief History	Grant Foreman and Carolyn Thomas Foreman		!hz	
+68568	Sketches in Egypt	Charles Dana Gibson		ht	11
+13275	The Gibson Upright	Booth Tarkington and Harry Leon Wilson		+d	
+65026	The Social Ladder	Charles Dana Gibson		ju	10
+62738	London as seen by Charles Dana Gibson	Charles Dana Gibson		jt	6
+62370	Folk-Speech of Cumberland and Some Districts Adjacent	Alexander Craig Gibson		+uy	
+60022	The Log of the Water Wagon; or, The Cruise of the Good Ship "Lithia"	Bert Leston Taylor and W. C. Gibson		u	
+65254	We're Off to Mars!	Joe Gibson		+x	
+9457	Travels in Arabia; comprehending an account of those territories in Hedjaz which the Mohammedans regard as…	John Lewis Burckhardt		ht	
+518	The Enchanted Island of Yew	L. Frank Baum		acx	
+4503	Geschichte vom braven Kasperl und dem schönen Annerl	Clemens Brentano	de	+l	
+51333	Herr Wenzel auf Rehberg und sein Knecht Kaspar Dinckel	Felix Salten	de	+h	
+76711	Kaspar Hauser: Beispiel eines Verbrechens am Seelenleben des Menschen	Anselm Feuerbach	de	bhp	
+36813	Kasperle auf Reisen: Eine lustige Geschichte	Josephine Siebe	de	+c	
+54927	Kiannan rannoilta Kaspian poikki: Päiväkirjani kotimaassa ja Venäjällä v. 1902	Ilmari Kianto	fi	!bht	
+37202	Kasperle auf Burg Himmelhoch	Josephine Siebe	de	+acu	
+62178	Fuxloh; oder, Die Taten und Anschläge des Kasper Dullhäubel: Ein Schelmenroman	Hans Watzlik	de	+fuv	
+52519	Kaspar Zinglerin sydän	Ingeborg Maria Sick	fi		
+58772	Kunnon Kasper ja kaunis Anni	Clemens Brentano	fi	l	
+78421	Kaspar Krumbholtz: Roman	Herman Anders Krüger	de		
+78271	Sonetteja	Kasperi Tanttu	fi		
+453	Emma McChesney and Co.	Edna Ferber		+!il	
+38873	The Gentle Reader	Samuel McChord Crothers			
+6016	Roast Beef, Medium: The Business Adventures of Emma McChesney	Edna Ferber		+!u	
+75856	The children of Dickens	Samuel McChord Crothers and Charles Dickens			3
+12677	Personality Plus: Some Experiences of Emma McChesney and Her Son, Jock	Edna Ferber		+!	
+15866	Humanly Speaking	Samuel McChord Crothers			
+78986	Ralph Waldo Emerson: how to know him	Samuel McChord Crothers			
+31997	Miss Muffet's Christmas Party	Samuel McChord Crothers		c	
+73172	The Pardoner's Wallet	Samuel McChord Crothers		u	
+13401	Scientific American Supplement, No. 520, December 19, 1885			js	9
+38946	Bib-li-op-e-gis-tic (Pertaining to the art of binding books.—Dibdin)	Trow's Printing and Bookbinding Company		hj	
+25961	Bib Ballads	Ring Lardner		ou	
+49489	The Boy's Book of Industrial Information	Elisha Noyce		c	12
+48876	Outlines of Creation	Elisha Noyce		rs	6
+33766	History of Phosphorus	Eduard Farber		!hs	2
+56606	Aesthetische Farbenlehre	Conrad Hermann	de	jpq	
+6676	Rosy	Mrs. Molesworth		+c	
+13324	Apples, Ripe and Rosy, Sir	Mary Catherine Crowley		cy	
+40983	Thoughts on the Christian Religion, by a Deist			qr	
+37302	An Account of the Growth of Deism in England	William Stephens		h	
+39559	Two Chancellors: Prince Gortchakof and Prince Bismarck	Julian Klaczko		bhz	
+40530	Essai d'Introduction à l'Histoire Généalogique	Oscar de Poli	fr	h	
+21905	A Guide for the Religious Instruction of Jewish Youth	Isaac Samuel Reggio		qr	
+17025	Sæfarinn (Ferðin kring um hnöttin neðansjávar)	Jules Verne	is	+ax	
+50748	Kulmuja 1: Kuvia elämän varrelta	Väinö Kataja	fi		
+50749	Kulmuja 2: Kuvia elämän varrelta	Väinö Kataja	fi		
+65102	Kainuun mailta: Kansantietoutta Kajaanin kulmilta	Samuli Paulaharju	fi	ftv	
+57930	Poliisikoira: Kertomus Bellan suorittamasta urotyöstä Kytölän kulmakunnalla	Tiitus	fi	u	
+32143	The Romantic Analogue	W. W. Skupeldyckle		+lx	

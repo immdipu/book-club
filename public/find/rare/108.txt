@@ -1,304 +1,304 @@
 lets-read/5eeea514-0f1f-4126-8be2-0e1053d7357a	Suti's Mask	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5eeea514-0f1f-4126-8be2-0e1053d7357a/Copot-Dulu_eng_PORTRAIT_V12024.12.02T192710+0000.pdf	https://letsread-images.hamropatro.com/bQR5-C409ejfR1g2W-TC08NSFc8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/51f5bbea-e3e5-49b8-a8bb-0bddf7fcb259.jpg
 lets-read/09b11f63-b787-4e7a-9596-6486db71e9ae	Masky's Night of Adventure	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/09b11f63-b787-4e7a-9596-6486db71e9ae/Maskys-Night-of-Adventure_eng_PORTRAIT_V12024.04.03T203620+0000.pdf	https://letsread-images.hamropatro.com/iuC49gtO6j2gjmoakq2hDSIb8Z0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/dd59bc90-9f64-4d5d-9e30-9f731d805f1a.jpg
-8677	Behind a Mask; or, a Woman's Power	Louisa May Alcott		
-2751	Man in the Iron Mask (an Essay)	Alexandre Dumas		h
-41169	Sharps and Flats	John Nevil Maskelyne		
-44382	Old Country Inns of England	Henry Parr Maskell and Edward W. Gregory		ht
-46247	The Book of Masks	Remy de Gourmont		
-20131	The Mask: A Story of Love and Adventure	Arthur Hornblow		+al
-74969	Marionettes, masks and shadows	Winifred H. Mills and Louise M. Dunn		!dj
-42419	The True History of the State Prisoner, commonly called the Iron Mask	George Agar Ellis Dover		h
-48394	An Account of the Insects Noxious to Agriculture and Plants in New Zealand	William Miles Maskell		ns
-7368	Lifted Masks; stories	Susan Glaspell		+y
-8681	The Face and the Mask	Robert Barr		+e
-51890	Browere's Life Masks of Great Americans	Charles Henry Hart		hj
-40146	The City of Masks	George Barr McCutcheon		+
-55896	With Mask and Mitt	Albertus T. Dudley		c
-33230	The Gray Mask	Wadsworth Camp		+e
-37321	Remarks on a Pamphlet Lately published by the Rev. Mr. Maskelyne, Under the Authority of the Board of…	John Harrison		hs
-53045	The Masked World	Jack Williamson		+!x
-70207	The man with the iron mask	Marius Topin		h
-22158	The Lure of the Mask	Harold MacGrath		+el
-48884	Love in a Mask; Or, Imprudence and Happiness	Honoré de Balzac		l
-68140	Nick Carter Stories No. 154, August 21, 1915: The mask of death; or, Nick Carter's curious case.	Nicholas Carter and Bertram Lebhar		+e
-9849	The Brown Mask	Percy James Brebner		+ah
-61471	Ivories Ancient and Mediæval	William Maskell		hj
-54269	A Letter to the Rev. William Maskell, A.M.	Mayow Wynell Mayow		hr
-51385	Masks and Faces; or, Before and Behind the Curtain: A Comedy in Two Acts	Tom Taylor and Charles Reade		+du
-17390	Hearts and Masks	Harold MacGrath		+el
-16703	A Comedy of Masks: A Novel	Ernest Christopher Dowson and Arthur Moore		
-68072	Masks, with Jim's beast, Tides, Among the lions, The reason, The house	George Middleton		+!d
-78247	Plays by Leonid Andreyeff: The black maskers; The life of man; The Sabine women	Leonid Andreyev		!
-32905	Mask of Death	Paul Ernst		+!ex
-76567	Die Masken Erwin Reiners: Roman	Jakob Wassermann	de	+
-29524	The Masked Bridal	Georgie Sheldon		l
-69845	The club of masks	Allen Upward		+e
-56998	A Second Letter to the Rev. William Maskell, M.A.	Mayow Wynell Mayow		hr
+8677	Behind a Mask; or, a Woman's Power	Louisa May Alcott			
+2751	Man in the Iron Mask (an Essay)	Alexandre Dumas		h	
+41169	Sharps and Flats	John Nevil Maskelyne			
+44382	Old Country Inns of England	Henry Parr Maskell and Edward W. Gregory		ht	5
+46247	The Book of Masks	Remy de Gourmont			
+20131	The Mask: A Story of Love and Adventure	Arthur Hornblow		+al	
+74969	Marionettes, masks and shadows	Winifred H. Mills and Louise M. Dunn		!dj	14
+42419	The True History of the State Prisoner, commonly called the Iron Mask	George Agar Ellis Dover		h	
+48394	An Account of the Insects Noxious to Agriculture and Plants in New Zealand	William Miles Maskell		ns	
+7368	Lifted Masks; stories	Susan Glaspell		+y	
+8681	The Face and the Mask	Robert Barr		+e	
+51890	Browere's Life Masks of Great Americans	Charles Henry Hart		hj	6
+40146	The City of Masks	George Barr McCutcheon		+	
+55896	With Mask and Mitt	Albertus T. Dudley		c	
+33230	The Gray Mask	Wadsworth Camp		+e	
+37321	Remarks on a Pamphlet Lately published by the Rev. Mr. Maskelyne, Under the Authority of the Board of…	John Harrison		hs	
+53045	The Masked World	Jack Williamson		+!x	
+70207	The man with the iron mask	Marius Topin		h	
+22158	The Lure of the Mask	Harold MacGrath		+el	
+48884	Love in a Mask; Or, Imprudence and Happiness	Honoré de Balzac		l	
+68140	Nick Carter Stories No. 154, August 21, 1915: The mask of death; or, Nick Carter's curious case.	Nicholas Carter and Bertram Lebhar		+e	
+9849	The Brown Mask	Percy James Brebner		+ah	
+61471	Ivories Ancient and Mediæval	William Maskell		hj	4
+54269	A Letter to the Rev. William Maskell, A.M.	Mayow Wynell Mayow		hr	
+51385	Masks and Faces; or, Before and Behind the Curtain: A Comedy in Two Acts	Tom Taylor and Charles Reade		+du	
+17390	Hearts and Masks	Harold MacGrath		+el	
+16703	A Comedy of Masks: A Novel	Ernest Christopher Dowson and Arthur Moore			
+68072	Masks, with Jim's beast, Tides, Among the lions, The reason, The house	George Middleton		+!d	
+78247	Plays by Leonid Andreyeff: The black maskers; The life of man; The Sabine women	Leonid Andreyev		!	
+32905	Mask of Death	Paul Ernst		+!ex	
+76567	Die Masken Erwin Reiners: Roman	Jakob Wassermann	de	+	
+29524	The Masked Bridal	Georgie Sheldon		l	
+69845	The club of masks	Allen Upward		+e	
+56998	A Second Letter to the Rev. William Maskell, M.A.	Mayow Wynell Mayow		hr	
 lets-read/57244f5b-cdd9-4242-a19c-dde913480b25	The Architect: Marina Tabassum	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/57244f5b-cdd9-4242-a19c-dde913480b25/স্থপতি---মেরিনা-তাবাসসুম_eng_PORTRAIT_V12024.04.02T193728+0000.pdf	https://letsread-images.hamropatro.com/7W8GMGA92_O6Jm4NNaKaEjM9MiY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/729db5a4-db14-47ae-b97c-62f7d510a3fe.jpg
-51474	Der Tabak: Studien über seine Kultur und Biologie	C. J. Koning	de	s
-39107	Noções botanicas das especies de Nicociana mais usadas nas fabricas de tabaco, e da sua cultura		pt	hs
-24566	Faithfully Yours	Lou Tabakow		+!ax
+51474	Der Tabak: Studien über seine Kultur und Biologie	C. J. Koning	de	s	
+39107	Noções botanicas das especies de Nicociana mais usadas nas fabricas de tabaco, e da sua cultura		pt	hs	
+24566	Faithfully Yours	Lou Tabakow		+!ax	
 lets-read/ac34d957-64be-4f18-9012-b2de972fcb6c	I Spy!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/ac34d957-64be-4f18-9012-b2de972fcb6c/I-Spy!__PORTRAIT_V12024.04.03T182236+0000.pdf	https://letsread-images.hamropatro.com/qo_d_05vKRtl3uwypgDmWWmLZw8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ab203ee1-3499-4d0a-b4bb-d0f09426f41a.jpg
-10102	The Czar's Spy: The Mystery of a Silent Love	William Le Queux		e
-9845	The Spy	James Fenimore Cooper		hz
-38497	Nurse and Spy in the Union Army	S. Emma E. Edmonds		bhz
-35466	Forty years of 'Spy'	Leslie Ward		bj
-15715	My adventures as a spy	Robert Stephenson Smyth Baden-Powell Baden-Powell of Gilwell		bhz
-41457	The German Spy System from Within			hz
-32632	The Spy: Condensed for use in schools	James Fenimore Cooper		hz
-51094	The Spy: The Story of a Superfluous Man	Maksim Gorky		+
-46567	The flying spy	Camillo De Carlo		!ahz
-38954	Eye Spy: Afield with Nature Among Flowers and Animate Things	W. Hamilton Gibson		n
-30482	The International Spy	Allen Upward		ae
-55666	The German Spy in America	John Price Jones		!hz
-68765	Twenty-five years in the Secret Service: The recollections of a spy	Henri Le Caron		bh
-34973	The Spy of the Rebellion	Allan Pinkerton		bhz
-6807	Pickle the Spy; Or, the Incognito of Prince Charles	Andrew Lang		hz
-12229	Who goes there?: The story of a spy in the Civil War	B. K. Benson		+h
-51687	The Spy in the Elevator	Donald E. Westlake		+!ux
-21955	The Secret Wireless; Or, The Spy Hunt of the Camp Brady Patrol	Lewis E. Theiss		+!ac
-34344	The Boy Spy	Joseph Orton Kerbey		bhz
-55772	The Peddler Spy; or, Dutchmen and Yankees. A Tale of the Capture of Good Hope	W. J. Hamilton		+ah
-46720	The Border Spy; or, The Beautiful Captive of the Rebel Camp	Harry Hazelton		+aeh
-6668	Annette, the Metis Spy: A Heroine of the N.W. Rebellion	J. E. Collins		h
-56620	Ruby Roland, the Girl Spy; or, Simon Kenton's Protege	Frederick Whittaker		ah
-38948	Four Years a Scout and Spy	E. C. Downs		bhz
-1818	The Spy	Richard Harding Davis		+e
-9812	I Spy	Natalie Sumner Lincoln		e
-29792	Buffalo Bill's spy trailer: or, The stranger in camp	Prentiss Ingraham		ae
-66181	Secret History of To-day: Being Revelations of a Diplomatic Spy	Allen Upward		hz
-58709	When Scout Meets Scout; or, The Aeroplane Spy	H. L. Sayler		+ac
-9899	Bob Cook and the German Spy	Paul G. Tomlinson		+e
-33996	The Spy in Black	J. Storer Clouston		+e
-59987	Luck on the Wing: Thirteen Stories of a Sky Spy	Elmer Haslett		bhyz
-68102	The squaw spy; or the rangers of the lava-beds	T. C. Harbaugh		+ah
-23502	The New Forest Spy	George Manville Fenn		+ah
-31788	The Double Spy	Dan T. Moore		+x
-22460	New York Times Current History; The European War, Vol 2, No. 5, August, 1915			hz
-53141	Popular Official Guide to the New York Zoological Park (September 1915)	William T. Hornaday		hn
-22300	The Menorah Journal, Volume 1, 1915			hr
-30637	Writings in the United Amateur, 1915-1922	H. P. Lovecraft		!
-16331	New York Times Current History: The European War from the Beginning to March 1915, Vol 1, No. 2			hz
-20303	The best short stories of 1915, and the yearbook of the American short story			+y
-15478	New York Times Current History: The European War, Vol 2, No. 1, April, 1915			hz
-2888	Yorkshire Dialect Poems (1673-1915) and traditional poems	F. W. Moorman		+o
-18910	Diary of a nursing sister on the Western Front, 1914-1915			+bhz
-17316	Letters of a Soldier, 1914-1915	Eugène Emmanuel Lemercier		!bh
-15480	New York Times Current History; The European War, Vol 2, No. 3, June, 1915			hz
-26377	New York Times Current History; The European War, Vol 2, No. 4, July, 1915			hz
-51551	The Russian Campaign, April to August, 1915	Stanley Washburn		hz
-15479	New York Times Current History; The European War, Vol 2, No. 2, May, 1915			hz
-18880	The New York Times Current History: the European War, February, 1915			hz
-16363	The New York Times Current History of the European War, Vol 1, Issue 4, January 23, 1915			hz
-22628	New-Yorker Staats-Zeitung, 16. Oktober 1915		de	hz
-49264	My Escape from Donington Hall, Preceded by an Account of the Siege of Kiao-Chow in 1915	Gunther Plüschow		bhz
-987	The Scientific Monthly, October to December, 1915			s
-68022	Nick Carter Stories No. 145, June 19, 1915: An Unsolved Mystery; Or, Nick Carter's Government Case	Nicholas Carter and C. C. Waddell		e
-16660	The story of the 6th Battalion, the Durham Light Infantry: France, April 1915-November 1918			hz
-17584	Letters from Mesopotamia in 1915 and January, 1916	Robert Stafford Arthur Palmer		bhz
-16702	The New York Times Current History of the European War, Vol. 1, January 9, 1915			hqz
-51285	With Cavalry in 1915	Frederic Coleman		hz
-54296	The German Army in Belgium, the White Book of May 1915	Germany. Auswärtiges Amt		hz
-40649	Thirty Canadian V.Cs., 23d April 1915 to 30th March 1918	Canadian War Records Office and others		hz
-44933	Punch or the London Charivari, Vol. 148, February 10, 1915			ehu
-50803	The Mentor: Painters of Western Life, Vol 3, Num. 9, Serial No. 85, June 15, 1915	Arthur Hoeber		hj
-49625	The Mentor: Butterflies, Vol. 3, Num. 12, Serial No. 88, August 2, 1915	W. J. Holland		n
-56181	The Ohio Journal of Science. Vol. XVI., No. 2 (December, 1915)			
-54609	The Ohio Journal of Science, Vol. XVI, No. 1, November 1915			s
-46829	Punch, Or the London Charivari, Volume 148, January 6th, 1915			hu
-18177	In the Field (1914-1915): The Impressions of an Officer of Light Cavalry	Marcel Dupont		!bhz
-24281	The Creed of the Old South 1865-1915	Basil L. Gildersleeve		bh
-44654	Punch, or the London Charivari, Vol. 148, February 3, 1915			hu
-65043	The British Campaign in France and Flanders, 1915	Arthur Conan Doyle		hz
-45095	Punch, or the London Charivari, Volume 148, January 13th 1915			hu
-45096	Punch, or the London Charivari, Volume 148, January 20th 1915			+u
-66336	The Little Review, August 1915 (Vol. 2, No. 5)			!o
-57287	The Diary of a French Private: War-Imprisonment, 1914-1915	Gaston Riou		!bh
-66551	The Little Review, October 1915 (Vol. 2, No. 7)			!jo
-48587	Die stählerne Mauer: Reise zur deutschen Front, 1915, Zweiter Teil	Ludwig Ganghofer	de	hz
-67047	The Little Review, December 1915 (Vol. 2, No. 9)			!
-59388	Memories of the future: Being memoirs of the years 1915‒1972, written in the year of grace 1988	Ronald Arbuthnott Knox		!bh
-67617	Nick Carter Stories No. 147, July 3, 1915: On Death's Trail; or, Nick Carter's Strangest Case	Nicholas Carter and Ralph Boston		+e
-66782	Nick Carter Stories No. 141, May 22, 1915: The duplicate night	Nicholas Carter and C. C. Waddell		+e
-62629	Impressions and Experiences of a French Trooper, 1914-1915	Christian Mallet		bhz
-31639	Complete Classified Price List of School & College Textbooks. January 1915	American Book Company		h
-66750	Nick Carter Stories No. 136, April 17, 1915: The Man They Held Back	Nicholas Carter and Roland Ashford Phillips		+ae
-44961	Reise zur deutschen Front, 1915	Ludwig Ganghofer	de	hz
-66217	The Little Review, June-July 1915 (Vol. 2, No. 4)			!jo
-35816	The Philippine Agricultural Review. Vol. VIII, First Quarter, 1915 No. 1			ns
-66647	The Little Review, November 1915 (Vol. 2, No. 8)			!j
-68803	Nick Carter Stories No. 123, January 16, 1915: Half a million ransom; or, Nick Carter and the needy nine.	Nicholas Carter and others		+e
-68360	Nick Carter Stories No. 158, September 18, 1915: The blue veil; or, Nick Carter's torn trail.	Nicholas Carter		+e
-33001	My diary in Serbia: April 1, 1915-Nov. 1, 1915	Monica M. Stanley		+!bhz
-45342	Punch or the London Charivari, Vol. 148, January 27, 1915			u
-62696	Some Common Birds Useful to the Farmer (1915 edition)	F. E. L. Beal		ns
-44179	Punch, or The London Charivari, Vol. 148, February 17th 1915			hu
-68089	Nick Carter Stories No. 151, July 31, 1915: The Mystery of the Crossed Needles; or Nick Carter and the Yellow…	Nicholas Carter and Ralph Boston		+e
-67618	Nick Carter Stories No. 146, June 26, 1915: Paying the Price; or, Nick Carter's Perilous Venture	Nicholas Carter and C. C. Waddell		+e
-68474	Nick Carter Stories No. 157, September 11, 1915: A human counterfeit; or, Nick Carter and the crook's double.	Nicholas Carter and Bertram Lebhar		+e
-68116	Nick Carter Stories No. 150, July 24, 1915: The House of Fear; or, Nick Carter's Counterstroke.	Nicholas Carter and Ralph Boston		+e
-68094	Nick Carter Stories No. 149, July 17, 1915: A Network of Crime; or, Nick Carter's Tangled Skein.	Nicholas Carter and Ralph Boston		+e
-68106	Nick Carter Stories No. 152, August 7, 1915: The Forced Crime; or, Nick Carter's Brazen Clew.	Nicholas Carter and Ralph Boston		+e
-65948	The Little Review, February 1915 (Vol. 1, No. 11)			!do
-68467	Nick Carter Stories No. 122, January 9, 1915: The suicide; or, Nick Carter and the lost head	Nicholas Carter and others		+e
-69385	Nick Carter Stories No. 124, January 23, 1915: The girl kidnaper; or, Nick Carter's up-to-date clew.	Nicholas Carter and Burke Jenkins		+e
-66758	Nick Carter Stories No. 139, May 8, 1915: The Pressing Peril	Nicholas Carter and Roland Ashford Phillips		+e
-68338	Nick Carter Stories No. 160, October 2, 1915: The Yellow Label; or, Nick Carter and the Society Looters.	Nicholas Carter		+e
-68328	Nick Carter Stories No. 156, September 4, 1915: Blood Will Tell; or, Nick Carter's Play in Politics	Nicholas Carter		+e
-74429	L'homme né de la guerre: témoignage d'un converti (Yser-Artois, 1915)	Henri Ghéon	fr	+bhr
-65960	The Little Review, March 1915 (Vol. 2, No. 1)			!djo
-71895	The World Court (Vol. I, No. 2, Sept. 1915)			
-16388	Bulletin de Lille, 1915-12		fr	h
-68108	Nick Carter Stories No. 155, August 28, 1915: The Gordon Elopement; or, Nick Carter's Three of a Kind.	Nicholas Carter and Bertram Lebhar		+e
-66054	The Little Review, April 1915 (Vol. 2, No. 2)			!jo
-66083	The Little Review, May 1915 (Vol. 2, No. 3)			!o
-68499	Nick Carter Stories No. 143, June 5, 1915: The sultan's pearls; or, Nick Carter's Porto Rico trail	Nicholas Carter and C. C. Waddell		+ae
-65805	Nick Carter Stories No. 131, March 13, 1915: A fatal message; or, Nick Carter's slender clew	Nicholas Carter and Roland Ashford Phillips		+e
-66738	Nick Carter Stories No. 133, March 27, 1915: Won by Magic; or, Nick Carter's Mysterious Ear.	Nicholas Carter and Roland Ashford Phillips		+ae
-68082	The blackest page in modern history: Events in Armenia in 1915	Herbert Adams Gibbons		h
-68361	Nick Carter Stories No. 159, September 25, 1915: Driven from cover; or, Nick Carter's double ruse.	Nicholas Carter		e
-12010	The Fourth-Dimensional Reaches of the Exposition: San Francisco, 1915	Cora Lenore Williams		jq
-68460	Nick Carter Stories No. 121, January 2, 1915: The call of death; or, Nick Carter's clever assistant	Nicholas Carter and Burke Jenkins		+e
-67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e
-76695	Racconti di guerra: (Maggio 1915 - Novembre 1916)	Luigi Ambrosini	it	hz
-66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae
-59453	A Short List of Scientific Books Published by E. & F. N. Spon, Ltd. September 1915	E. & F. N. Spon		
-66764	Nick Carter Stories No. 140, May 15, 1915: The Melting-Pot	Nicholas Carter and C. C. Waddell		+e
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae
-24981	Trapped in 'Black Russia': Letters June-November 1915	Ruth Pierce		+bh
-65826	The Little Review, January 1915 (Vol. 1, No. 10)			!o
-70712	Egy haditudósító emlékei: 1914 november - 1915 november	Ferenc Molnár	hu	hz
-71975	A mediaeval burglary: A lecture delivered at the John Rylands Library on the 20th January, 1915	T. F. Tout		h
-65823	The Journal-Lancet, Vol. XXXV, No. 5, March 1, 1915			
-72605	Le livre des heures héroïques et douloureuses des années 1914-1915-1916-1917-1918	André Hellé	fr	hz
-66474	The Little Review, September 1915 (Vol. 2, No. 6)			!o
-66542	Nick Carter Stories No. 138 May 1, 1915; The Traitors of the Tropics; or, Nick Carter's Royal Flush	Nicholas Carter		+ae
-66986	Nick Carter Stories No. 137, April 24, 1915: The Seal of Gijon; Or, Nick Carter's Ice-House Fight	Nicholas Carter and Roland Ashford Phillips		+e
-65694	Egy év történelem: Jegyzetek 1914 tavaszától 1915 nyaráig	Ignotus	hu	hz
-60657	Al fronte (maggio-ottobre 1915)	Luigi Barzini	it	hz
-72098	The World Court (Vol. I, No. 1, Aug. 1915)			h
-63371	Lehrbuch der Botanik für Hochschulen	Eduard Strasburger and others	de	s
-64414	Der Jäger von Fall: Hochlandsroman	Ludwig Ganghofer	de	+
-14777	Hochelagans and Mohawks: A Link in Iroquois History	W. D. Lighthall		h
-30065	Benign Stupors: A Study of a New Manic-Depressive Reaction Type	August Hoch		p
-44565	Die Freigabe der Vernichtung lebensunwerten Lebens	Karl Binding and Alfred Hoche	de	q
-75454	Le Sud-Oranais: études floristiques et phytogéographiques faites au cours d'une exploration dans le Sud-Ouest…	B. P. G. Hochreutiner	fr	!nst
-9495	Die Hochzeit des Mönchs	Conrad Ferdinand Meyer	de	+h
-14590	A New Hochelagan Burying-ground Discovered at Westmount on the Western Spur of Mount Royal, Montreal…	W. D. Lighthall		h
-70774	Hochtouren im tropischen Amerika	Hans Meyer	de	st
-72115	Dogs as home companions: A book for all dog lovers	A. F. Hochwalt		n
-20786	An heiligen Wassern: Roman aus dem schweizerischen Hochgebirge	J. C. Heer	de	+
-66491	Die Hochzeit der Esther Franzenius: Roman	Toni Schwabe	de	+
-57465	König Löwes Hochzeitsschmaus	Sibylle Olfers	de	c
-77988	Der laufende Berg: Hochlandsroman	Ludwig Ganghofer	de	
-64769	Unsere Hochzeitsreise in die Urwälder von Kamerun	Jenny Claren	de	at
-78787	Der Hochlandspfarrer	Ingeborg Maria Sick	de	
-43761	La Pensée de l'Humanité	Leo Tolstoy	fr	qr
-22253	L'Humanité préhistorique	J. de Morgan	fr	h
-73089	Prehistoria de Puerto-Rico	Cayetano Coll y Toste	es	h
-77353	Historia de la instrucción pública en Puerto Rico hasta el año de 1898	Cayetano Coll y Toste	es	
-73179	Colon en Puerto-Rico	Cayetano Coll y Toste	es	h
-39822	Tics and Their Treatment	Henry Meige and E. Feindel		p
-43470	The Sinn Fein Rebellion as I Saw It.	Hamilton Norway		bh
-34477	The Evolution of Sinn Fein	Robert Mitchell Henry		h
-34108	The Sacred Egoism of Sinn Féin	Ernest Augustus Boyd		h
-67251	Eine feine Woche!	Fritz Pistorius	de	+
-34464	Sinn Fein: An Illumination	P. S. O'Hegarty		h
-36842	The Issue: The Case for Sinn Fein	Lector		h
-22501	Fino a Dogali	Alfredo Oriani	it	h
-47480	Della storia d'Italia dalle origini fino ai nostri giorni, sommario. v. 2	Cesare Balbo	it	!h
-25126	Modern Saints and Seers	Jean Finot		hr
-19808	Della storia d'Italia dalle origini fino ai nostri giorni, sommario. v. 1	Cesare Balbo	it	h
-3280	Cap'n Warren's Wards	Joseph Crosby Lincoln		+u
-6718	Cap'n Dan's Daughter	Joseph Crosby Lincoln		+
-3240	Cap'n Eri	Joseph Crosby Lincoln		+u
-16631	The Skipper and the Skipped: Being the Shore Log of Cap'n Aaron Sproul	Holman Day		+u
-13982	Cap'n Abe, Storekeeper: A Story of Cape Cod	James A. Cooper		+al
-75584	Cap'n Jonah's fortune: A story of Cape Cod	James A. Cooper		+
-19944	The Yotsuya Kwaidan or O'Iwa Inari	James S. De Benneville		fv
-42216	On the History of Gunter's Scale and the Slide Rule During the Seventeenth Century	Florian Cajori		hm
-75904	The slide rule: a practical manual	Charles N. Pickworth		m
-20214	Instruction for Using a Slide Rule	W. Stanley		+m
-31574	A New Subspecies of Slider Turtle (Pseudemys scripta) from Coahuila, México	John M. Legler		ns
-76510	The slide valve, simply explained	William John Tennant		
-33899	Optical Projection. Part 1: The Projection of Lantern Slides	Lewis Wright and Russell Stuart Wright		
-43473	The Trappers of Arkansas; or, The Loyal Heart	Gustave Aimard		ah
-45047	The Red River Half-Breed: A Tale of the Wild North-West	Gustave Aimard		a
-43925	The Prairie Flower: A Tale of the Indian Border	Gustave Aimard		ah
-42535	The Tiger-Slayer: A Tale of the Indian Desert	Gustave Aimard		a
-42742	The Indian Chief: The Story of a Revolution	Gustave Aimard		ahz
-42834	The Red Track: A Story of Social Life in Mexico	Gustave Aimard		a
-44672	Stronghand; or, The Noble Revenge	Gustave Aimard		a
-44375	The Bee Hunters: A Tale of Adventure	Gustave Aimard		a
-44454	The Smuggler Chief: A Novel	Gustave Aimard		a
-44196	The Indian Scout: A Story of the Aztec City	Gustave Aimard		ah
-54430	Las noches mejicanas	Gustave Aimard	es	!ah
-40602	The Freebooters: A Story of the Texan War	Gustave Aimard		ah
-42115	The Trail-Hunter: A Tale of the Far West	Gustave Aimard		a
-44514	Last of the Incas: A Romance of the Pampas	Gustave Aimard		+ah
-46279	Los Merodeadores de Fronteras	Gustave Aimard	es	a
-44448	The Queen of the Savannah: A Story of the Mexican War	Gustave Aimard		ah
-43716	The adventurers	Gustave Aimard		a
-42532	The Gold-Seekers: A Tale of California	Gustave Aimard		ah
-43838	The Pearl of the Andes: A Tale of Love and Adventure	Gustave Aimard		+al
-41172	The White Scalper: A Story of the Texan War	Gustave Aimard		ah
-44715	Le Guaranis	Gustave Aimard	fr	a
-42119	The Trapper's Daughter: A Story of the Rocky Mountains	Gustave Aimard		a
-45403	The Flying Horseman	Gustave Aimard		ah
-44574	The Missouri Outlaws	Gustave Aimard		+ah
-42117	The Pirates of the Prairies: Adventures in the American Desert	Gustave Aimard		ah
-40219	The Border Rifles: A Tale of the Texan War	Gustave Aimard		ah
-39401	The frontiersmen: A novel	Gustave Aimard		ah
-49619	Les nuits mexicaines	Gustave Aimard	fr	a
-44399	Stoneheart: A Romance	Gustave Aimard		a
-44380	The Buccaneer Chief: A Romance of the Spanish Main	Gustave Aimard		ahl
-44421	The Rebel Chief: A Tale of Guerilla Life	Gustave Aimard		ah
-13598	Jim l'indien	J. Berlioz d' Auriac and Gustave Aimard	fr	ah
-43923	Le lion du désert: Scènes de la vie indienne dans les prairies	Gustave Aimard	fr	ah
-45401	The Guide of the Desert	Gustave Aimard		a
-45402	The Insurgent Chief	Gustave Aimard		ah
-59683	De lynch-wet	Gustave Aimard	nl	h
-21124	Le fils du Soleil (1879)	Gustave Aimard	fr	+ah
-43960	Les Forestiers du Michigan	Gustave Aimard and J. Berlioz d' Auriac	fr	a
-47903	L'éclaireur	Gustave Aimard	fr	a
-34648	Les terres d'or	Gustave Aimard and J. Berlioz d' Auriac	fr	h
-74688	Le Robinson des Alpes	Gustave Aimard	fr	a
-63728	De spoorzoeker: Schetsen en Tooneelen uit de Amerikaansche wildernis	Gustave Aimard	nl	a
-65517	De graaf de Lhorailles	Gustave Aimard	nl	ahl
-51144	Le Montonéro	Gustave Aimard	fr	h
-36460	Cœur de panthère	Gustave Aimard and J. Berlioz d' Auriac	fr	ah
-70395	De zwervers op de grenzen: Naar de achtste Fransche uitgave	Gustave Aimard	nl	ah
-58084	Cardenio: Scènes de la Vie Mexicaine	Gustave Aimard	fr	h
-65697	De pelsjagers van de Arkansas: Tafereelen uit de wouden en prairien van Amerika	Gustave Aimard	nl	ah
-58069	Les chasseurs mexicains: Scènes de la vie mexicaine	Gustave Aimard	fr	h
-57841	Tiikerikissa: Seikkailuja kaukaisessa Lännessä	Gustave Aimard	fi	a
-57727	Arkansasin sissit: Seikkailuromaani suurilta ruoholakeuksilta	Gustave Aimard	fi	a
-78354	De goudzoekers	Gustave Aimard	nl	
-58000	Araukanien päällikkö: Intiaaniromaani	Gustave Aimard	fi	ah
-57831	Kivisydän: Seikkailuja kaukaisessa Lännessä	Gustave Aimard	fi	a
-28949	Jedermann: Das Spiel vom Sterben des reichen Mannes	Hugo von Hofmannsthal	de	+d
-28014	Jeden miesiąc życia: utwory prozą	Ludwik Bruner	pl	
-69045	Jedermanns Hundebuch: Pflege, Erziehung und Dressur des Haushundes	Ernst von Otto-Kreckwitz	de	n
-10619	An Englishman's travels in America: his observations of life and manners in the free and slave states	John Benwell		ht
-23443	Unspecialist	Murray F. Yaco		xy
-25078	No Moving Parts	Murray F. Yaco		ux
-31689	Membership Drive	Murray F. Yaco		ux
-41274	A New Catalogue of Vulgar Errors	Stephen Fovargue		fq
-73939	Lila ákác: Egy fővárosi fiatalember regénye	Ernő Szép	hu	
-19889	Naughty Miss Bunny	Clara Mulholland		+c
-29435	O que fazem mulheres: Romance philosophico	Camilo Castelo Branco	pt	
-29550	Mulheres e creanças: notas sobre educação	Maria Amalia Vaz de Carvalho	pt	
-63943	Ás Mulheres Portuguêsas	Ana de Castro Osório	pt	
-30919	A mulher; Os Portuguezes em Tanger	J. J. Rodrigues de Matos	pt	h
-26325	A Mulher Portugueza	Eduardo Shwalbach Lucci	pt	h
-59620	Quéda que as Mulheres Têm para os Tolos	Victor Hénaux	pt	q
-52624	Hephaestus, Persephone at Enna, and Sappho in Leucadia	Arthur Stringer		fov
-45186	Ylpeys ja ennakkoluulo	Jane Austen	fi	l
-46112	The Dark Ages, and Other Poems	L.		+o
-56884	"Trip to the Sunny South" in March, 1885	L. S. D.		t
-12660	Soll die plattdeutsche Sprache gepflegt oder ausgerottet werden?	Ludolf Wienbarg	de	
-58220	Blackwood's Edinburgh Magazine, Volume LXII., No. 381, July, 1847			bht
-71040	Elämän pelko	Henry Bordeaux	fi	!
-58521	Pikku herttua eli Rikhard Pelkäämätön	Charlotte M. Yonge	fi	h
-62088	Kun naiset pelkäävät: Yksinäytöksinen huvinäytelmä	Ville Vuoksinen	fi	!du
-23685	Sarmoniou an Aotrou Quere	Jean Quéré	br	+r
+10102	The Czar's Spy: The Mystery of a Silent Love	William Le Queux		e	
+9845	The Spy	James Fenimore Cooper		hz	
+38497	Nurse and Spy in the Union Army	S. Emma E. Edmonds		bhz	
+35466	Forty years of 'Spy'	Leslie Ward		bj	11
+15715	My adventures as a spy	Robert Stephenson Smyth Baden-Powell Baden-Powell of Gilwell		bhz	
+41457	The German Spy System from Within			hz	
+32632	The Spy: Condensed for use in schools	James Fenimore Cooper		hz	
+51094	The Spy: The Story of a Superfluous Man	Maksim Gorky		+	
+46567	The flying spy	Camillo De Carlo		!ahz	
+38954	Eye Spy: Afield with Nature Among Flowers and Animate Things	W. Hamilton Gibson		n	3
+30482	The International Spy	Allen Upward		ae	
+55666	The German Spy in America	John Price Jones		!hz	
+68765	Twenty-five years in the Secret Service: The recollections of a spy	Henri Le Caron		bh	3
+34973	The Spy of the Rebellion	Allan Pinkerton		bhz	4
+6807	Pickle the Spy; Or, the Incognito of Prince Charles	Andrew Lang		hz	
+12229	Who goes there?: The story of a spy in the Civil War	B. K. Benson		+h	
+51687	The Spy in the Elevator	Donald E. Westlake		+!ux	
+21955	The Secret Wireless; Or, The Spy Hunt of the Camp Brady Patrol	Lewis E. Theiss		+!ac	
+34344	The Boy Spy	Joseph Orton Kerbey		bhz	4
+55772	The Peddler Spy; or, Dutchmen and Yankees. A Tale of the Capture of Good Hope	W. J. Hamilton		+ah	
+46720	The Border Spy; or, The Beautiful Captive of the Rebel Camp	Harry Hazelton		+aeh	
+6668	Annette, the Metis Spy: A Heroine of the N.W. Rebellion	J. E. Collins		h	
+56620	Ruby Roland, the Girl Spy; or, Simon Kenton's Protege	Frederick Whittaker		ah	
+38948	Four Years a Scout and Spy	E. C. Downs		bhz	
+1818	The Spy	Richard Harding Davis		+e	
+9812	I Spy	Natalie Sumner Lincoln		e	
+29792	Buffalo Bill's spy trailer: or, The stranger in camp	Prentiss Ingraham		ae	
+66181	Secret History of To-day: Being Revelations of a Diplomatic Spy	Allen Upward		hz	4
+58709	When Scout Meets Scout; or, The Aeroplane Spy	H. L. Sayler		+ac	
+9899	Bob Cook and the German Spy	Paul G. Tomlinson		+e	
+33996	The Spy in Black	J. Storer Clouston		+e	
+59987	Luck on the Wing: Thirteen Stories of a Sky Spy	Elmer Haslett		bhyz	
+68102	The squaw spy; or the rangers of the lava-beds	T. C. Harbaugh		+ah	
+23502	The New Forest Spy	George Manville Fenn		+ah	
+31788	The Double Spy	Dan T. Moore		+x	
+22460	New York Times Current History; The European War, Vol 2, No. 5, August, 1915			hz	5
+53141	Popular Official Guide to the New York Zoological Park (September 1915)	William T. Hornaday		hn	10
+22300	The Menorah Journal, Volume 1, 1915			hr	
+30637	Writings in the United Amateur, 1915-1922	H. P. Lovecraft		!	
+16331	New York Times Current History: The European War from the Beginning to March 1915, Vol 1, No. 2			hz	
+20303	The best short stories of 1915, and the yearbook of the American short story			+y	
+15478	New York Times Current History: The European War, Vol 2, No. 1, April, 1915			hz	4
+2888	Yorkshire Dialect Poems (1673-1915) and traditional poems	F. W. Moorman		+o	
+18910	Diary of a nursing sister on the Western Front, 1914-1915			+bhz	
+17316	Letters of a Soldier, 1914-1915	Eugène Emmanuel Lemercier		!bh	
+15480	New York Times Current History; The European War, Vol 2, No. 3, June, 1915			hz	2
+26377	New York Times Current History; The European War, Vol 2, No. 4, July, 1915			hz	5
+51551	The Russian Campaign, April to August, 1915	Stanley Washburn		hz	6
+15479	New York Times Current History; The European War, Vol 2, No. 2, May, 1915			hz	4
+18880	The New York Times Current History: the European War, February, 1915			hz	4
+16363	The New York Times Current History of the European War, Vol 1, Issue 4, January 23, 1915			hz	7
+22628	New-Yorker Staats-Zeitung, 16. Oktober 1915		de	hz	8
+49264	My Escape from Donington Hall, Preceded by an Account of the Siege of Kiao-Chow in 1915	Gunther Plüschow		bhz	
+987	The Scientific Monthly, October to December, 1915			s	
+68022	Nick Carter Stories No. 145, June 19, 1915: An Unsolved Mystery; Or, Nick Carter's Government Case	Nicholas Carter and C. C. Waddell		e	
+16660	The story of the 6th Battalion, the Durham Light Infantry: France, April 1915-November 1918			hz	
+17584	Letters from Mesopotamia in 1915 and January, 1916	Robert Stafford Arthur Palmer		bhz	
+16702	The New York Times Current History of the European War, Vol. 1, January 9, 1915			hqz	
+51285	With Cavalry in 1915	Frederic Coleman		hz	
+54296	The German Army in Belgium, the White Book of May 1915	Germany. Auswärtiges Amt		hz	
+40649	Thirty Canadian V.Cs., 23d April 1915 to 30th March 1918	Canadian War Records Office and others		hz	
+44933	Punch or the London Charivari, Vol. 148, February 10, 1915			ehu	5
+50803	The Mentor: Painters of Western Life, Vol 3, Num. 9, Serial No. 85, June 15, 1915	Arthur Hoeber		hj	
+49625	The Mentor: Butterflies, Vol. 3, Num. 12, Serial No. 88, August 2, 1915	W. J. Holland		n	
+56181	The Ohio Journal of Science. Vol. XVI., No. 2 (December, 1915)				
+54609	The Ohio Journal of Science, Vol. XVI, No. 1, November 1915			s	
+46829	Punch, Or the London Charivari, Volume 148, January 6th, 1915			hu	2
+18177	In the Field (1914-1915): The Impressions of an Officer of Light Cavalry	Marcel Dupont		!bhz	
+24281	The Creed of the Old South 1865-1915	Basil L. Gildersleeve		bh	
+44654	Punch, or the London Charivari, Vol. 148, February 3, 1915			hu	5
+65043	The British Campaign in France and Flanders, 1915	Arthur Conan Doyle		hz	
+45095	Punch, or the London Charivari, Volume 148, January 13th 1915			hu	3
+45096	Punch, or the London Charivari, Volume 148, January 20th 1915			+u	3
+66336	The Little Review, August 1915 (Vol. 2, No. 5)			!o	
+57287	The Diary of a French Private: War-Imprisonment, 1914-1915	Gaston Riou		!bh	
+66551	The Little Review, October 1915 (Vol. 2, No. 7)			!jo	
+48587	Die stählerne Mauer: Reise zur deutschen Front, 1915, Zweiter Teil	Ludwig Ganghofer	de	hz	
+67047	The Little Review, December 1915 (Vol. 2, No. 9)			!	
+59388	Memories of the future: Being memoirs of the years 1915‒1972, written in the year of grace 1988	Ronald Arbuthnott Knox		!bh	
+67617	Nick Carter Stories No. 147, July 3, 1915: On Death's Trail; or, Nick Carter's Strangest Case	Nicholas Carter and Ralph Boston		+e	
+66782	Nick Carter Stories No. 141, May 22, 1915: The duplicate night	Nicholas Carter and C. C. Waddell		+e	
+62629	Impressions and Experiences of a French Trooper, 1914-1915	Christian Mallet		bhz	
+31639	Complete Classified Price List of School & College Textbooks. January 1915	American Book Company		h	
+66750	Nick Carter Stories No. 136, April 17, 1915: The Man They Held Back	Nicholas Carter and Roland Ashford Phillips		+ae	
+44961	Reise zur deutschen Front, 1915	Ludwig Ganghofer	de	hz	
+66217	The Little Review, June-July 1915 (Vol. 2, No. 4)			!jo	
+35816	The Philippine Agricultural Review. Vol. VIII, First Quarter, 1915 No. 1			ns	
+66647	The Little Review, November 1915 (Vol. 2, No. 8)			!j	
+68803	Nick Carter Stories No. 123, January 16, 1915: Half a million ransom; or, Nick Carter and the needy nine.	Nicholas Carter and others		+e	
+68360	Nick Carter Stories No. 158, September 18, 1915: The blue veil; or, Nick Carter's torn trail.	Nicholas Carter		+e	
+33001	My diary in Serbia: April 1, 1915-Nov. 1, 1915	Monica M. Stanley		+!bhz	
+45342	Punch or the London Charivari, Vol. 148, January 27, 1915			u	4
+62696	Some Common Birds Useful to the Farmer (1915 edition)	F. E. L. Beal		ns	
+44179	Punch, or The London Charivari, Vol. 148, February 17th 1915			hu	2
+68089	Nick Carter Stories No. 151, July 31, 1915: The Mystery of the Crossed Needles; or Nick Carter and the Yellow…	Nicholas Carter and Ralph Boston		+e	
+67618	Nick Carter Stories No. 146, June 26, 1915: Paying the Price; or, Nick Carter's Perilous Venture	Nicholas Carter and C. C. Waddell		+e	
+68474	Nick Carter Stories No. 157, September 11, 1915: A human counterfeit; or, Nick Carter and the crook's double.	Nicholas Carter and Bertram Lebhar		+e	
+68116	Nick Carter Stories No. 150, July 24, 1915: The House of Fear; or, Nick Carter's Counterstroke.	Nicholas Carter and Ralph Boston		+e	
+68094	Nick Carter Stories No. 149, July 17, 1915: A Network of Crime; or, Nick Carter's Tangled Skein.	Nicholas Carter and Ralph Boston		+e	
+68106	Nick Carter Stories No. 152, August 7, 1915: The Forced Crime; or, Nick Carter's Brazen Clew.	Nicholas Carter and Ralph Boston		+e	
+65948	The Little Review, February 1915 (Vol. 1, No. 11)			!do	
+68467	Nick Carter Stories No. 122, January 9, 1915: The suicide; or, Nick Carter and the lost head	Nicholas Carter and others		+e	
+69385	Nick Carter Stories No. 124, January 23, 1915: The girl kidnaper; or, Nick Carter's up-to-date clew.	Nicholas Carter and Burke Jenkins		+e	
+66758	Nick Carter Stories No. 139, May 8, 1915: The Pressing Peril	Nicholas Carter and Roland Ashford Phillips		+e	
+68338	Nick Carter Stories No. 160, October 2, 1915: The Yellow Label; or, Nick Carter and the Society Looters.	Nicholas Carter		+e	
+68328	Nick Carter Stories No. 156, September 4, 1915: Blood Will Tell; or, Nick Carter's Play in Politics	Nicholas Carter		+e	
+74429	L'homme né de la guerre: témoignage d'un converti (Yser-Artois, 1915)	Henri Ghéon	fr	+bhr	
+65960	The Little Review, March 1915 (Vol. 2, No. 1)			!djo	
+71895	The World Court (Vol. I, No. 2, Sept. 1915)				
+16388	Bulletin de Lille, 1915-12		fr	h	
+68108	Nick Carter Stories No. 155, August 28, 1915: The Gordon Elopement; or, Nick Carter's Three of a Kind.	Nicholas Carter and Bertram Lebhar		+e	
+66054	The Little Review, April 1915 (Vol. 2, No. 2)			!jo	
+66083	The Little Review, May 1915 (Vol. 2, No. 3)			!o	
+68499	Nick Carter Stories No. 143, June 5, 1915: The sultan's pearls; or, Nick Carter's Porto Rico trail	Nicholas Carter and C. C. Waddell		+ae	
+65805	Nick Carter Stories No. 131, March 13, 1915: A fatal message; or, Nick Carter's slender clew	Nicholas Carter and Roland Ashford Phillips		+e	
+66738	Nick Carter Stories No. 133, March 27, 1915: Won by Magic; or, Nick Carter's Mysterious Ear.	Nicholas Carter and Roland Ashford Phillips		+ae	
+68082	The blackest page in modern history: Events in Armenia in 1915	Herbert Adams Gibbons		h	
+68361	Nick Carter Stories No. 159, September 25, 1915: Driven from cover; or, Nick Carter's double ruse.	Nicholas Carter		e	
+12010	The Fourth-Dimensional Reaches of the Exposition: San Francisco, 1915	Cora Lenore Williams		jq	
+68460	Nick Carter Stories No. 121, January 2, 1915: The call of death; or, Nick Carter's clever assistant	Nicholas Carter and Burke Jenkins		+e	
+67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e	
+76695	Racconti di guerra: (Maggio 1915 - Novembre 1916)	Luigi Ambrosini	it	hz	
+66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae	
+59453	A Short List of Scientific Books Published by E. & F. N. Spon, Ltd. September 1915	E. & F. N. Spon			
+66764	Nick Carter Stories No. 140, May 15, 1915: The Melting-Pot	Nicholas Carter and C. C. Waddell		+e	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+24981	Trapped in 'Black Russia': Letters June-November 1915	Ruth Pierce		+bh	
+65826	The Little Review, January 1915 (Vol. 1, No. 10)			!o	
+70712	Egy haditudósító emlékei: 1914 november - 1915 november	Ferenc Molnár	hu	hz	
+71975	A mediaeval burglary: A lecture delivered at the John Rylands Library on the 20th January, 1915	T. F. Tout		h	
+65823	The Journal-Lancet, Vol. XXXV, No. 5, March 1, 1915				
+72605	Le livre des heures héroïques et douloureuses des années 1914-1915-1916-1917-1918	André Hellé	fr	hz	25
+66474	The Little Review, September 1915 (Vol. 2, No. 6)			!o	
+66542	Nick Carter Stories No. 138 May 1, 1915; The Traitors of the Tropics; or, Nick Carter's Royal Flush	Nicholas Carter		+ae	
+66986	Nick Carter Stories No. 137, April 24, 1915: The Seal of Gijon; Or, Nick Carter's Ice-House Fight	Nicholas Carter and Roland Ashford Phillips		+e	
+65694	Egy év történelem: Jegyzetek 1914 tavaszától 1915 nyaráig	Ignotus	hu	hz	
+60657	Al fronte (maggio-ottobre 1915)	Luigi Barzini	it	hz	
+72098	The World Court (Vol. I, No. 1, Aug. 1915)			h	
+63371	Lehrbuch der Botanik für Hochschulen	Eduard Strasburger and others	de	s	
+64414	Der Jäger von Fall: Hochlandsroman	Ludwig Ganghofer	de	+	
+14777	Hochelagans and Mohawks: A Link in Iroquois History	W. D. Lighthall		h	
+30065	Benign Stupors: A Study of a New Manic-Depressive Reaction Type	August Hoch		p	
+44565	Die Freigabe der Vernichtung lebensunwerten Lebens	Karl Binding and Alfred Hoche	de	q	
+75454	Le Sud-Oranais: études floristiques et phytogéographiques faites au cours d'une exploration dans le Sud-Ouest…	B. P. G. Hochreutiner	fr	!nst	7
+9495	Die Hochzeit des Mönchs	Conrad Ferdinand Meyer	de	+h	
+14590	A New Hochelagan Burying-ground Discovered at Westmount on the Western Spur of Mount Royal, Montreal…	W. D. Lighthall		h	
+70774	Hochtouren im tropischen Amerika	Hans Meyer	de	st	9
+72115	Dogs as home companions: A book for all dog lovers	A. F. Hochwalt		n	
+20786	An heiligen Wassern: Roman aus dem schweizerischen Hochgebirge	J. C. Heer	de	+	
+66491	Die Hochzeit der Esther Franzenius: Roman	Toni Schwabe	de	+	
+57465	König Löwes Hochzeitsschmaus	Sibylle Olfers	de	c	
+77988	Der laufende Berg: Hochlandsroman	Ludwig Ganghofer	de		
+64769	Unsere Hochzeitsreise in die Urwälder von Kamerun	Jenny Claren	de	at	
+78787	Der Hochlandspfarrer	Ingeborg Maria Sick	de		
+43761	La Pensée de l'Humanité	Leo Tolstoy	fr	qr	
+22253	L'Humanité préhistorique	J. de Morgan	fr	h	12
+73089	Prehistoria de Puerto-Rico	Cayetano Coll y Toste	es	h	2
+77353	Historia de la instrucción pública en Puerto Rico hasta el año de 1898	Cayetano Coll y Toste	es		
+73179	Colon en Puerto-Rico	Cayetano Coll y Toste	es	h	
+39822	Tics and Their Treatment	Henry Meige and E. Feindel		p	
+43470	The Sinn Fein Rebellion as I Saw It.	Hamilton Norway		bh	
+34477	The Evolution of Sinn Fein	Robert Mitchell Henry		h	
+34108	The Sacred Egoism of Sinn Féin	Ernest Augustus Boyd		h	
+67251	Eine feine Woche!	Fritz Pistorius	de	+	
+34464	Sinn Fein: An Illumination	P. S. O'Hegarty		h	
+36842	The Issue: The Case for Sinn Fein	Lector		h	
+22501	Fino a Dogali	Alfredo Oriani	it	h	
+47480	Della storia d'Italia dalle origini fino ai nostri giorni, sommario. v. 2	Cesare Balbo	it	!h	
+25126	Modern Saints and Seers	Jean Finot		hr	
+19808	Della storia d'Italia dalle origini fino ai nostri giorni, sommario. v. 1	Cesare Balbo	it	h	
+3280	Cap'n Warren's Wards	Joseph Crosby Lincoln		+u	
+6718	Cap'n Dan's Daughter	Joseph Crosby Lincoln		+	
+3240	Cap'n Eri	Joseph Crosby Lincoln		+u	
+16631	The Skipper and the Skipped: Being the Shore Log of Cap'n Aaron Sproul	Holman Day		+u	
+13982	Cap'n Abe, Storekeeper: A Story of Cape Cod	James A. Cooper		+al	
+75584	Cap'n Jonah's fortune: A story of Cape Cod	James A. Cooper		+	
+19944	The Yotsuya Kwaidan or O'Iwa Inari	James S. De Benneville		fv	
+42216	On the History of Gunter's Scale and the Slide Rule During the Seventeenth Century	Florian Cajori		hm	
+75904	The slide rule: a practical manual	Charles N. Pickworth		m	4
+20214	Instruction for Using a Slide Rule	W. Stanley		+m	4
+31574	A New Subspecies of Slider Turtle (Pseudemys scripta) from Coahuila, México	John M. Legler		ns	
+76510	The slide valve, simply explained	William John Tennant			9
+33899	Optical Projection. Part 1: The Projection of Lantern Slides	Lewis Wright and Russell Stuart Wright			9
+43473	The Trappers of Arkansas; or, The Loyal Heart	Gustave Aimard		ah	
+45047	The Red River Half-Breed: A Tale of the Wild North-West	Gustave Aimard		a	
+43925	The Prairie Flower: A Tale of the Indian Border	Gustave Aimard		ah	
+42535	The Tiger-Slayer: A Tale of the Indian Desert	Gustave Aimard		a	
+42742	The Indian Chief: The Story of a Revolution	Gustave Aimard		ahz	
+42834	The Red Track: A Story of Social Life in Mexico	Gustave Aimard		a	
+44672	Stronghand; or, The Noble Revenge	Gustave Aimard		a	
+44375	The Bee Hunters: A Tale of Adventure	Gustave Aimard		a	
+44454	The Smuggler Chief: A Novel	Gustave Aimard		a	
+44196	The Indian Scout: A Story of the Aztec City	Gustave Aimard		ah	
+54430	Las noches mejicanas	Gustave Aimard	es	!ah	
+40602	The Freebooters: A Story of the Texan War	Gustave Aimard		ah	
+42115	The Trail-Hunter: A Tale of the Far West	Gustave Aimard		a	
+44514	Last of the Incas: A Romance of the Pampas	Gustave Aimard		+ah	
+46279	Los Merodeadores de Fronteras	Gustave Aimard	es	a	
+44448	The Queen of the Savannah: A Story of the Mexican War	Gustave Aimard		ah	
+43716	The adventurers	Gustave Aimard		a	
+42532	The Gold-Seekers: A Tale of California	Gustave Aimard		ah	
+43838	The Pearl of the Andes: A Tale of Love and Adventure	Gustave Aimard		+al	
+41172	The White Scalper: A Story of the Texan War	Gustave Aimard		ah	
+44715	Le Guaranis	Gustave Aimard	fr	a	
+42119	The Trapper's Daughter: A Story of the Rocky Mountains	Gustave Aimard		a	
+45403	The Flying Horseman	Gustave Aimard		ah	
+44574	The Missouri Outlaws	Gustave Aimard		+ah	
+42117	The Pirates of the Prairies: Adventures in the American Desert	Gustave Aimard		ah	
+40219	The Border Rifles: A Tale of the Texan War	Gustave Aimard		ah	
+39401	The frontiersmen: A novel	Gustave Aimard		ah	
+49619	Les nuits mexicaines	Gustave Aimard	fr	a	
+44399	Stoneheart: A Romance	Gustave Aimard		a	
+44380	The Buccaneer Chief: A Romance of the Spanish Main	Gustave Aimard		ahl	
+44421	The Rebel Chief: A Tale of Guerilla Life	Gustave Aimard		ah	
+13598	Jim l'indien	J. Berlioz d' Auriac and Gustave Aimard	fr	ah	
+43923	Le lion du désert: Scènes de la vie indienne dans les prairies	Gustave Aimard	fr	ah	
+45401	The Guide of the Desert	Gustave Aimard		a	
+45402	The Insurgent Chief	Gustave Aimard		ah	
+59683	De lynch-wet	Gustave Aimard	nl	h	
+21124	Le fils du Soleil (1879)	Gustave Aimard	fr	+ah	
+43960	Les Forestiers du Michigan	Gustave Aimard and J. Berlioz d' Auriac	fr	a	
+47903	L'éclaireur	Gustave Aimard	fr	a	
+34648	Les terres d'or	Gustave Aimard and J. Berlioz d' Auriac	fr	h	
+74688	Le Robinson des Alpes	Gustave Aimard	fr	a	
+63728	De spoorzoeker: Schetsen en Tooneelen uit de Amerikaansche wildernis	Gustave Aimard	nl	a	
+65517	De graaf de Lhorailles	Gustave Aimard	nl	ahl	
+51144	Le Montonéro	Gustave Aimard	fr	h	
+36460	Cœur de panthère	Gustave Aimard and J. Berlioz d' Auriac	fr	ah	
+70395	De zwervers op de grenzen: Naar de achtste Fransche uitgave	Gustave Aimard	nl	ah	
+58084	Cardenio: Scènes de la Vie Mexicaine	Gustave Aimard	fr	h	
+65697	De pelsjagers van de Arkansas: Tafereelen uit de wouden en prairien van Amerika	Gustave Aimard	nl	ah	
+58069	Les chasseurs mexicains: Scènes de la vie mexicaine	Gustave Aimard	fr	h	
+57841	Tiikerikissa: Seikkailuja kaukaisessa Lännessä	Gustave Aimard	fi	a	
+57727	Arkansasin sissit: Seikkailuromaani suurilta ruoholakeuksilta	Gustave Aimard	fi	a	
+78354	De goudzoekers	Gustave Aimard	nl		3
+58000	Araukanien päällikkö: Intiaaniromaani	Gustave Aimard	fi	ah	
+57831	Kivisydän: Seikkailuja kaukaisessa Lännessä	Gustave Aimard	fi	a	
+28949	Jedermann: Das Spiel vom Sterben des reichen Mannes	Hugo von Hofmannsthal	de	+d	
+28014	Jeden miesiąc życia: utwory prozą	Ludwik Bruner	pl		
+69045	Jedermanns Hundebuch: Pflege, Erziehung und Dressur des Haushundes	Ernst von Otto-Kreckwitz	de	n	3
+10619	An Englishman's travels in America: his observations of life and manners in the free and slave states	John Benwell		ht	
+23443	Unspecialist	Murray F. Yaco		xy	
+25078	No Moving Parts	Murray F. Yaco		ux	
+31689	Membership Drive	Murray F. Yaco		ux	
+41274	A New Catalogue of Vulgar Errors	Stephen Fovargue		fq	
+73939	Lila ákác: Egy fővárosi fiatalember regénye	Ernő Szép	hu		
+19889	Naughty Miss Bunny	Clara Mulholland		+c	
+29435	O que fazem mulheres: Romance philosophico	Camilo Castelo Branco	pt		
+29550	Mulheres e creanças: notas sobre educação	Maria Amalia Vaz de Carvalho	pt		
+63943	Ás Mulheres Portuguêsas	Ana de Castro Osório	pt		
+30919	A mulher; Os Portuguezes em Tanger	J. J. Rodrigues de Matos	pt	h	
+26325	A Mulher Portugueza	Eduardo Shwalbach Lucci	pt	h	
+59620	Quéda que as Mulheres Têm para os Tolos	Victor Hénaux	pt	q	
+52624	Hephaestus, Persephone at Enna, and Sappho in Leucadia	Arthur Stringer		fov	
+45186	Ylpeys ja ennakkoluulo	Jane Austen	fi	l	
+46112	The Dark Ages, and Other Poems	L.		+o	
+56884	"Trip to the Sunny South" in March, 1885	L. S. D.		t	
+12660	Soll die plattdeutsche Sprache gepflegt oder ausgerottet werden?	Ludolf Wienbarg	de		
+58220	Blackwood's Edinburgh Magazine, Volume LXII., No. 381, July, 1847			bht	
+71040	Elämän pelko	Henry Bordeaux	fi	!	
+58521	Pikku herttua eli Rikhard Pelkäämätön	Charlotte M. Yonge	fi	h	
+62088	Kun naiset pelkäävät: Yksinäytöksinen huvinäytelmä	Ville Vuoksinen	fi	!du	
+23685	Sarmoniou an Aotrou Quere	Jean Quéré	br	+r	

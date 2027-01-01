@@ -1,257 +1,257 @@
-21804	Aventures d'un Gentilhomme Breton aux îles Philippines	Paul P. de La Gironière	fr	abht
-55456	Aventures d'Alice au pays des merveilles	Lewis Carroll	fr	+c
-50398	Aventures de Baron de Münchausen	Rudolf Erich Raspe and Gottfried August Bürger	fr	au
-24915	Voyages et Aventures Surprenantes de Robinson Crusoé	Daniel Defoe	fr	a
-30779	Les aventures de Télémaque suivies des aventures d'Aristonoüs	François de Salignac de La Mothe- Fénelon	fr	fv
-19738	Aventures extraordinaires d'un savant russe; I. La lune	Georges Le Faure and H. de Graffigny	fr	ax
-16691	Fifth Avenue	Arthur Bartlett Maurice		hj
-13264	Zalacaín El Aventurero	Pío Baroja	es	a
-13771	Aventures de Monsieur Pickwick, Vol. I	Charles Dickens	fr	u
-54983	Les aventures d'une fourmi rouge et les mémoires d'un pierrot	Henri de La Blanchère	fr	
-57964	Aventures surprenantes de Robinson Crusoé	Daniel Defoe	fr	a
-51520	The Downfall of the Dervishes; or, The Avenging of Gordon	E. N. Bennett		hz
-17482	La Aventuroj de Alicio en Mirlando	Lewis Carroll	eo	cx
-51011	The Ghost Camp; or, the Avengers	Rolf Boldrewood		a
-50726	La Ruta del Aventurero	Pío Baroja	es	a
-14789	Aventures de Monsieur Pickwick, Vol. II	Charles Dickens	fr	u
-55637	Les aventures de Télémaque	Aragon	fr	+!fv
-24962	Aventures extraordinaires d'un savant russe; II. Le Soleil et les petites planètes	Georges Le Faure and H. de Graffigny	fr	aux
-42590	Dans l'extrême Far West: Aventures d'un émigrant dans la Colombie anglaise	R. Byron Johnson	fr	aht
-69788	The avenger	Edgar Wallace		+e
-22078	Aventures extraordinaires d'un savant russe; III. Les planètes géantes et les comètes	Georges Le Faure and H. de Graffigny	fr	ax
-53599	L'extraordinaire aventure d'Achmet Pacha Djemaleddine, pirate, amiral, grand d'Espagne et marquis	Claude Farrère	fr	!ah
-24924	Aventures extraordinaires d'un savant russe; IV. Le désert sidéral	Georges Le Faure and H. de Graffigny	fr	ax
-31939	Le Bossu: Aventures de Cape et d'Épée. Volume 1	Paul Féval	fr	+ahl
-55879	La psychologie comme science naturelle, son présent et son avenir	Joseph-Remi-Leopold Delboeuf	fr	pq
-11927	Aventures du Capitaine Hatteras	Jules Verne	fr	a
-33207	The Perfume of Eros: A Fifth Avenue Incident	Edgar Saltus		+l
-77072	Las aventuras de Telémaco seguidas de las de Aristonoo	François de Salignac de La Mothe- Fénelon	es	afv
-18995	L'île des rêves: Aventures d'un Anglais qui s'ennuie	Louis Ulbach	fr	au
-9871	The Avenger	E. Phillips Oppenheim		+e
-18067	L'effrayante aventure	Jules Lermina	fr	e
-10601	The Rangeland Avenger	Max Brand		+a
-30890	Les Aventures De Tom Sawyer	Mark Twain	ca	!ac
-18749	L'art russe: Ses origines, ses éléments constitutifs, son apogée, son avenir	Eugène-Emmanuel Viollet-le-Duc	fr	hj
-54035	Aventures de l'abbé de Choisy habillé en femme	abbé de Choisy	fr	b
-65416	Clubfoot the avenger: being some further adventures of Desmond Okewood, of the Secret Service	Valentine Williams		+e
-63726	Pelléastres. Le poison de la littérature. Crimes de Montmartre et d'ailleurs. Une aventure.	Jean Lorrain	fr	
-16743	Aventures merveilleuses mais authentiques du capitaine Corcoran, Première Partie	Alfred Assollant	fr	au
-17335	Aventures merveilleuses mais authentiques du capitaine Corcoran, Deuxième partie	Alfred Assollant	fr	au
-30582	Atar-Gull, Un Corsaire, Le Parisien en Mer, Voyages et Aventures sur Mer de Narcisse Gelin.	Eugène Sue	fr	ah
-35979	Le Bossu: Aventures de Cape et d'Épée. Volume 6	Paul Féval	fr	+ah
-34559	Le Bossu: Aventures de Cape et d'Épée. Volume 5	Paul Féval	fr	+ah
-15593	Les aventures de M. Colin-Tampon	Jules Girardin	fr	u
-68016	The Girl Avenger; or, The Beautiful Terror of the Maumee	T. C. Harbaugh		ah
-13795	Nouveaux mystères et aventures	Arthur Conan Doyle	fr	ae
-66483	Un aventurier au XVIII siècle: Le chevalier d'Éon (1728-1810)	Octave Homberg and Fernand Jousselin	fr	bh
-69007	Les aventures du capitaine Magon	David-Léon Cahun	fr	ah
-34354	Le Bossu: Aventures de Cape et d'Épée. Volume 4	Paul Féval	fr	+ah
-60634	Divertidas aventuras del nieto de Juan Moreira	Roberto Jorge Payró	es	a
-26790	The Brother Avenged, and Other Ballads			+fov
-30553	Les aventures du roi Pausole	Pierre Louÿs	fr	+u
-15645	Port-Tarascon: Dernières aventures de l'illustre Tartarin	Alphonse Daudet	fr	u
-62619	The Avenger	Damon Knight		+!x
-72802	Douze aventures sentimentales, suivies d'autres histoires d'à présent	Frédéric Boutet	fr	+ly
-47986	Les Aventures d'un fifre.	Louis Reybaud	fr	a
-67372	Ninth Avenue	Maxwell Bodenheim		
-73118	Le fameux chevalier Gaspard de Besse: ses dernières aventures	Jean Aicard	fr	+ah
-33746	Le Bossu: Aventures de Cape et d'Épée. Volume 2	Paul Féval	fr	+ahl
-68501	Le bel avenir	René Boylesve	fr	
-17252	Le sergent Renaud: Aventures parisiennes	Pierre Sales	fr	+
-70770	Abu-Seif: Äventyrsroman från Röda Havet och Mekka	Karl May	sv	+a
-63409	La nouvelle Robinsonnette: Aventures d'une fillette sur une île déserte	E. Granstrem	fr	ac
-15811	Le serment des hommes rouges: Aventures d'un enfant de Paris	Ponson du Terrail	fr	+ah
-34301	Le Bossu: Aventures de Cape et d'Épée. Volume 3	Paul Féval	fr	+ah
-58366	Les aventures du jeune Comte Potowski, Vol. 2 (of 2)	Jean Paul Marat	fr	+h
-64096	Äventyr och hugskott	Albert Engström	sv	uy
-56780	The Hemlock Avenue Mystery	Lily A. Long		+e
-69583	Mon voyage aventureux en Russie communiste	Madeleine Pelletier	fr	bht
-58362	Les aventures du jeune Comte Potowski, Vol. 1 (of 2)	Jean Paul Marat	fr	l
-69634	Lord Lister No. 0381: De Misdaad in Sutherland Avenue	Kurt Matull and others	nl	!e
-78405	D'Archangel au golfe Persique: aventures de cinquante Français en Perse	Émile Zavie	fr	
-61035	Les aventures de Don Juan de Vargas, racontées par lui-même	Henri Ternaux-Compans	fr	a
-77932	Aventures de Jérôme Bardini: roman	Jean Giraudoux	fr	
-65473	Gulliver's Travels	Jonathan Swift		ax
-604	Gulliver of Mars	Edwin Lester Arnold		ax
-42648	Les voyages de Gulliver	Jonathan Swift	fr	x
-40848	The Gully of Bluemansdyke, and Other stories	Arthur Conan Doyle		ey
-61179	Viaggi di Gulliver nelle lontane regioni	Jonathan Swift	it	au
-35162	Gullible's Travels, Etc.	Ring Lardner		+uy
-76610	A tour in Mongolia	Beatrix Manico Gull		t
-42878	De verrezen Gulliver;	Rudolf Erich Raspe	nl	au
-61921	Viaggj del Capitano Lemuel Gulliver in Diversi Paesi Lontani	Jonathan Swift	it	ax
-33542	The New Gulliver, and Other Stories	Barry Pain		+axy
-71432	The black border: Gullah stories of the Carolina coast (with a glossary)	Ambrose Elliott Gonzalez		fvy
-44892	Gulliverin matkat kaukaisilla mailla	Jonathan Swift	fi	aux
-61691	Voyages du Capitaine Lemuel Gulliver, En Divers Pays Eloignes, Tome I de III	Jonathan Swift	fr	a
-76042	Gulliver utazásai	Jonathan Swift	hu	a
-61733	Voyages du Capitaine Lemuel Gulliver, En Divers Pays Eloignes, Tome II de III	Jonathan Swift	fr	ux
-69753	Gulliverin retket	Jonathan Swift	fi	!au
-37442	Gulliver's Reizen naar Lilliput en Brobdingnag	Jonathan Swift	nl	
-28866	Gulliver's Reis Naar Liliput	Otto Ernst Schmidt and Jonathan Swift	nl	x
-61044	The Anatomist Dissected: or the man-midwife finely brought to bed.	Lemuel Gulliver		u
-46493	The Cherokee Nation of Indians. (1887 N 05 / 1883-1884 (pages 121-378))	Charles C. Royce		h
-42616	The Medicine-Men of the Apache. (1892 N 09 / 1887-1888 (pages 443-604))	John Gregory Bourke		r
-27796	Buchanan's Journal of Man, December 1887			hps
-25439	Looking Backward: 2000-1887	Edward Bellamy		x
-11648	Scientific American Supplement, No. 595, May 28, 1887			s
-26317	Buchanan's Journal of Man, May 1887			pqr
-11662	Scientific American Supplement, No. 598, June 18, 1887			js
-50927	Scientific American Architects and Builders Edition, No. 26, Dec., 1887			j
-27648	Buchanan's Journal of Man, August 1887			qrs
-25819	Buchanan's Journal of Man, March 1887			pq
-22336	Buchanan's Journal of Man, February 1887			pq
-52909	The Pansy Magazine, November 1887			c
-27717	Buchanan's Journal of Man, October 1887			pq
-26401	Buchanan's Journal of Man, June 1887			q
-27570	Buchanan's Journal of Man, July 1887			pq
-11736	Scientific American Supplement, No. 586, March 26, 1887			s
-27287	Golden Days for Boys and Girls, Volume VIII, No 25: May 21, 1887			acy
-27703	Buchanan's Journal of Man, September 1887			q
-25890	Buchanan's Journal of Man, April 1887			pqr
-32804	Punch, or the London Charivari, Volume 93, July 23, 1887.			u
-16270	Scientific American Supplement, No. 623, December 10, 1887			js
-48300	Scientific American, Volume 56, No. 9, February 26, 1887			s
-27758	Buchanan's Journal of Man, November 1887			
-16948	Scientific American Supplement, No. 611, September 17, 1887			bs
-37658	A List of Kegan Paul, Trench & Co.'s Publications (1887)	Trench & Co. Kegan Paul		
-53354	Imperialism and Mr. Gladstone (1876-1887)			h
-45087	Punch, or the London Charavari, Volume 93, October 8, 1887			du
-11498	Scientific American Supplement, No. 601, July 9, 1887			s
-16354	Scientific American Supplement, No. 620, November 19,1887			bjs
-40599	Punch, or the London Charivari, Volume 93, December 31, 1887			u
-38103	Trial of C. B. Reynolds For Blasphemy, at Morristown, N. J., May 1887: Defence	Robert Green Ingersoll		hqr
-50016	The Pansy Magazine, Vol. 15, Dec. 1887			+coy
-38936	Punch, or the London Charivari, Vol. 93, November 19, 1887			u
-46619	A List of Books Published by Chatto & Windus, November 1887	Chatto & Windus		
-48435	The American Missionary — Volume 41, No. 03, March, 1887			+hr
-15889	Scientific American Supplement, No. 613, October 1, 1887			s
-11009	Labor's Martyrs: Haymarket 1887, Sacco and Vanzetti 1927	Vito Marcantonio		!bh
-40626	Punch, or the London Charivari, Volume 93, December 24, 1887			u
-39437	Punch or the London Charivari, Vol. 93, December 10, 1887			u
-40645	Punch, or the London Charivari, Vol. 93, November 26, 1887			u
-40629	Punch, or the London Charivari, Volume 93, December 17, 1887			u
-66152	Report on the Migration of Birds in the Spring and Autumn of 1887. Ninth Report	J. A. Harvie-Brown and others		+n
-20234	Derniers essais de littérature et d'esthétique: août 1887-1890	Oscar Wilde	fr	
-39315	Punch, or the London Charivari, Vol. 93, Nov. 12, 1887			ou
-39077	Punch, or the London Charivari, Volume 93, December 3, 1887			u
-70028	A catalogue of remarkable books published by Mr. George Redway (1887)	George Redway		
-65897	The Girl's Own Paper, Vol. VIII, No. 369, January 22, 1887			bc
-65964	The Girl's Own Paper, Vol. VIII, No. 370, January 29, 1887			c
-33717	Punch, or the London Charivari, Vol. 93. September 17, 1887			u
-72955	The Girl's Own Paper, vol. VIII., no. 377, March 19, 1887			oy
-25361	Punch, or the London Charivari, Volume 93, August 13, 1887			u
-57300	The American Missionary — Volume 41, No. 12, December, 1887			hr
-33576	Ticknor and Company Book Catalog (1887)	Ticknor and Company		
-57107	The American Missionary — Volume 41, No. 8, August, 1887			hr
-57994	The American Missionary — Volume 41, No. 4, April, 1887			hr
-65696	The Girl's Own Paper, Vol. VIII, No. 366, January 1, 1887			coy
-57014	The American Missionary — Volume 41, No. 7, July, 1887			hr
-65733	The Girl's Own Paper, Vol. VIII, No. 367, January 8, 1887			
-16694	Vuonna 2000: Katsaus vuoteen 1887	Edward Bellamy	fi	x
-66425	The Girl's Own Paper, Vol. VIII, No. 373, February 19, 1887			ch
-32629	Punch, or the London Charivari, Volume 93, July 9, 1887.			u
-37125	Punch, or the London Charivari, Vol. 93, October 29, 1887			u
-32682	Punch, or the London Charivari, Volume 93, July 16, 1887			u
-66830	The Girl's Own Paper, Vol. VIII, No. 375, March 5, 1887			co
-36537	Punch, or the London Charivari, Vol. 93., October 1, 1887			u
-65756	The Girl's Own Paper, Vol. VIII, Issue 368, January 15, 1887			
-66424	The Girl's Own Paper, Vol. VIII, No. 372, February 12, 1887			chy
-32839	Punch, or the London Charivari, Volume 93. July 30, 1887			dou
-33669	Punch, or the London Charivari, Volume 93. August 6, 1887.			u
-56886	The American Missionary — Volume 41, No. 1, January, 1887			hr
-57108	The American Missionary — Volume 41, No. 9, September, 1887			hr
-56953	The American Missionary — Volume 41, No. 5, May, 1887			hr
-59308	Books Relating to Applied Science, Published by E & F. N. Spon, 1887.	E. & F. N. Spon		js
-66730	The Girl's Own Paper, Vol. VIII, No. 374, February 26, 1887			o
-33459	Punch, or the London Charivari. Volume 93. August 27, 1887			u
-56910	The American Missionary — Volume 41, No. 2, February, 1887			hr
-26089	Punch, or the London Charivari, Vol. 93, September 24, 1887			u
-57013	The American Missionary — Volume 41, No. 6, June, 1887			hr
-57228	The American Missionary — Volume 41, No. 11, November, 1887			hr
-37078	Punch, or the London Charivari, Vol. 93., October 22, 1887			u
-29679	Punch or the London Charivari, Vol. 93, September 3, 1887			u
-33036	Punch, or the London Charivari, Volume 93, August 20, 1887.			u
-33600	Punch, or the London Charivari. Volume 93, September 10, 1887			u
-37465	Punch, or the London Charivari, Vol. 93, November 5, 1887			u
-57174	The American Missionary — Volume 41, No. 10, October, 1887			hr
-36187	Punch, or the London Charivari, Volume 93, October 15th 1887			u
-47586	Everyday Objects; Or, Picturesque Aspects of Natural History.	W. H. Davenport Adams		ns
-25706	Federal Bureau of Investigation FOIA Documents - Unidentified Flying Objects	United States. Federal Bureau of Investigation		h
-55146	Common objects of the microscope	J. G. Wood		ns
-15435	Object Lessons on the Human Body	Sarah F. Buckelew and Margaret W. Lewis		+
-45084	Notes on Collecting and Preserving Natural-History Objects			ns
-54623	The Common Objects of the Country	J. G. Wood		n
-26105	The Oaths, Signs, Ceremonies and Objects of the Ku-Klux-Klan.			h
-16074	The Definite Object: A Romance of New York	Jeffery Farnol		+l
-38836	Catalogo de los Objetos Etnologicos y Arqueologicos Exhibidos por la Expedición Hemenway	Jesse Walter Fewkes and others	es	h
-48183	Glimpses of Nature, and Objects of Interest Described, During a Visit to the Isle of Wight	Mrs. Loudon		cnt
-37283	The Whole Secret Laid Open, Or the Complete Art of Making the Chemical Fulminating Objects,			s
-71416	The Bible object book: A book of object lessons which are different, written in plain English and in common…	C. H. Woolston		cr
-57135	Guide to Historic Plymouth: Localities and Objects of Interest	A. S. Burbank		ht
-72333	Mr. Belloc objects to "The outline of history"	H. G. Wells		hqr
-37360	Object: matrimony	Montague Glass		+lu
-73388	The gospel object book: A hand-book on object teaching for ministers, teachers of children and adults	C. H. Woolston		+r
-29175	Lettre de Defrance à Bion, sur sa réponse aux objections contre l'établissement de la régie intéressée des…	Jean Claude Defrance	fr	hi
-36272	Some Objections To Socialism	Charles Bradlaugh		i
-73557	The principles and objects of geology, with special reference to the geology of Egypt	W. F. Hume		s
-73358	Classified object	John Victor Peterson		x
-67516	Object, Matrimony	B. M. Bower		+lu
-72334	Mr. Belloc still objects to Mr. Wells's "Outline of history"	Hilaire Belloc		hqr
-60225	The preparation & mounting of microscopic objects	Thomas Davies		s
-74097	El mètode objectiu	Ramón Turró	ca	pq
-62002	A Plain Statement of the Doctrines Objected to in the Church of Rome	Joseph Reilly		hqr
-42890	The Paris Sketch Book of Mr. M. A. Titmarsh; and the Irish Sketch Book	William Makepeace Thackeray		tu
-2768	The Paris Sketch Book of Mr. M. A. Titmarsh	William Makepeace Thackeray		tu
-2731	The Christmas Books of Mr. M.A. Titmarsh	William Makepeace Thackeray		u
-1933	The History of Samuel Titmarsh and the Great Hoggarty Diamond	William Makepeace Thackeray		u
-52432	Samuel Titmarsh: Tarina isosta Hoggartyn timantista	William Makepeace Thackeray	fi	!u
-45075	Life and adventures of "Billy" Dixon of Adobe Walls, Texas panhandle: A narrative in which is described many…	Billy Dixon		abh
-74799	Adobe days: being the truthful narrative of the events in the life of a California girl on a sheep ranch and…	Sarah Bixby Smith		bh
-60313	Agriculture of the Hidatsa Indians: An Indian Interpretation	Waheenee and Gilbert Livingstone Wilson		hs
-71706	Violin tone and violin makers	Hidalgo Moya and Towry Piper		j
-16066	L'ingénieux hidalgo Don Quichotte de la Manche - Tome I	Miguel de Cervantes Saavedra	fr	
-16067	L'ingénieux hidalgo Don Quichotte de la Manche - Tome II	Miguel de Cervantes Saavedra	fr	
-74133	Mielevä hidalgo Don Quijote Manchalainen I	Miguel de Cervantes Saavedra	fi	!
-60515	Homecoming	Miguel Hidalgo		+x
-74194	Mielevä hidalgo Don Quijote Manchalainen II:1	Miguel de Cervantes Saavedra	fi	!
-74169	Mielevä hidalgo Don Quijote Manchalainen I:2	Miguel de Cervantes Saavedra	fi	!
-74204	Mielevä hidalgo Don Quijote Manchalainen II:2	Miguel de Cervantes Saavedra	fi	!
-21373	Syd Belton: The Boy Who Would Not Go to Sea	George Manville Fenn		+chu
-40901	The Gentleman and Lady's Book of Politeness and Propriety of Deportment, Dedicated to the Youth of Both Sexes	Elisabeth Celnart		
-46296	Dedica - Scarabocchio	Valentino Carrera	it	d
-73807	Address of President McKinley, at the dedication of the Grant Monument, New York, April 27, 1897	William McKinley		h
-19641	Relaçam dedicada A Serenissima Senhora Rainha da Gram Bretanha da Jornada que fes de Lixboa the Por-ts Mouth	Sebastião da Fonseca	pt	ht
-40184	The Natural Cure of Consumption, Constipation, Bright's Disease, Neuralgia, Rheumatism, "Colds" (Fevers), Etc.	C. E. Page		
-28001	Inaugural Presidential Address, Official Transcript	Barack Obama		h
-40186	Baraboo, Dells, and Devil's Lake Region	Harry Ellsworth Cole		hn
-50950	State of the Union Addresses of Barack Obama, 2009-2016	Barack Obama		
-28000	Inaugural Presidential Address	Barack Obama		h
-25238	A batalha de Toro	António Francisco Barata	pt	hz
-28971	Inaŭgura parolado de Barack Obama	Barack Obama	eo	h
-63057	Ruins of Buddhistic Temples in Prågå Valley—Tyandis Båråbudur, Mendut and Pawon	I. Groneman		hjrt
-62929	Egy barátságos ház története: Regény	Károly Lovik	hu	
-64688	A barátfalvi lévita; Ujabb elbeszélések	Mór Jókai	hu	h
-28785	La baraonda	Gerolamo Rovetta	it	
-45932	The Gasoline Motor	Harold Whiting Slauson		
-70194	Motor-car principles; the gasoline automobile	Roger B. Whitman		
-54399	Gasoline and Oil Stoves, "New Process" and "Standard." 1901	Standard Lighting Company		
-48689	Endres Tuchers Baumeisterbuch der Stadt Nürnberg	Endres Tucher	de	hj
-64188	La simulación en la lucha por la vida	José Ingenieros	es	ps
-40120	The vampire cat: a play in one act from the Japanese legend of the Nabeshima cat	Gerard Van Etten		+dfvw
-12487	A quoi tient l'amour?	Emile Blémont	fr	+ly
-56212	Comme quoi Napoléon n'a jamais existé	J.-B. Pérès	fr	fhv
-16560	The Diving Bell; Or, Pearls to be Sought for	Francis C. Woodworth		+cy
-33988	To Win the Love He Sought	E. Phillips Oppenheim		+l
-24861	L'affaire Sougraine	Pamphile Lemay	fr	+a
-45191	Deutsche Freiheit: Ein Weckruf	Rudolf Eucken	de	q
-14050	Daniel Hjort: Sorgespel i fem akter med fyra tablåer	J. J. Wecksell	sv	+dh
-18322	Daniel Hjort: Murhenäytelmä viidessä näytöksessä ja neljässä kuvaelmassa	J. J. Wecksell	fi	dh
-72449	Valikoima runoelmia	J. J. Wecksell	fi	!o
-58368	Samlade dikter	J. J. Wecksell	sv	+o
-75311	Petúr meg a dinnye és más 30 humor	Andor Gábor	hu	uy
-68573	Petunia blossoms: Ballads and poems	Dorothea Auguste Gunhilde Schrage		o
-75957	Petunia again: Sketches	S. Elizabeth Jackson		u
-58515	De Twee Broeders: Een Kennemer Legende uit de jaren 1420-1436	Cornelis Johannes Kieviet and W. J. Hofdijk	nl	+h
-31401	Ο Άγιος Δημήτριος: Μυστήριον εις πράξεις 3	Platon Rodokanakes	el	dfhrv
-77208	Aufzählung und Beschreibung der Acacien-Arten des Nilgebiets	Georg August Schweinfurth	de	
+21804	Aventures d'un Gentilhomme Breton aux îles Philippines	Paul P. de La Gironière	fr	abht	4
+55456	Aventures d'Alice au pays des merveilles	Lewis Carroll	fr	+c	12
+50398	Aventures de Baron de Münchausen	Rudolf Erich Raspe and Gottfried August Bürger	fr	au	19
+24915	Voyages et Aventures Surprenantes de Robinson Crusoé	Daniel Defoe	fr	a	16
+30779	Les aventures de Télémaque suivies des aventures d'Aristonoüs	François de Salignac de La Mothe- Fénelon	fr	fv	
+19738	Aventures extraordinaires d'un savant russe; I. La lune	Georges Le Faure and H. de Graffigny	fr	ax	24
+16691	Fifth Avenue	Arthur Bartlett Maurice		hj	
+13264	Zalacaín El Aventurero	Pío Baroja	es	a	
+13771	Aventures de Monsieur Pickwick, Vol. I	Charles Dickens	fr	u	
+54983	Les aventures d'une fourmi rouge et les mémoires d'un pierrot	Henri de La Blanchère	fr		9
+57964	Aventures surprenantes de Robinson Crusoé	Daniel Defoe	fr	a	13
+51520	The Downfall of the Dervishes; or, The Avenging of Gordon	E. N. Bennett		hz	
+17482	La Aventuroj de Alicio en Mirlando	Lewis Carroll	eo	cx	
+51011	The Ghost Camp; or, the Avengers	Rolf Boldrewood		a	
+50726	La Ruta del Aventurero	Pío Baroja	es	a	
+14789	Aventures de Monsieur Pickwick, Vol. II	Charles Dickens	fr	u	
+55637	Les aventures de Télémaque	Aragon	fr	+!fv	
+24962	Aventures extraordinaires d'un savant russe; II. Le Soleil et les petites planètes	Georges Le Faure and H. de Graffigny	fr	aux	16
+42590	Dans l'extrême Far West: Aventures d'un émigrant dans la Colombie anglaise	R. Byron Johnson	fr	aht	9
+69788	The avenger	Edgar Wallace		+e	
+22078	Aventures extraordinaires d'un savant russe; III. Les planètes géantes et les comètes	Georges Le Faure and H. de Graffigny	fr	ax	5
+53599	L'extraordinaire aventure d'Achmet Pacha Djemaleddine, pirate, amiral, grand d'Espagne et marquis	Claude Farrère	fr	!ah	
+24924	Aventures extraordinaires d'un savant russe; IV. Le désert sidéral	Georges Le Faure and H. de Graffigny	fr	ax	9
+31939	Le Bossu: Aventures de Cape et d'Épée. Volume 1	Paul Féval	fr	+ahl	
+55879	La psychologie comme science naturelle, son présent et son avenir	Joseph-Remi-Leopold Delboeuf	fr	pq	
+11927	Aventures du Capitaine Hatteras	Jules Verne	fr	a	
+33207	The Perfume of Eros: A Fifth Avenue Incident	Edgar Saltus		+l	
+77072	Las aventuras de Telémaco seguidas de las de Aristonoo	François de Salignac de La Mothe- Fénelon	es	afv	18
+18995	L'île des rêves: Aventures d'un Anglais qui s'ennuie	Louis Ulbach	fr	au	
+9871	The Avenger	E. Phillips Oppenheim		+e	
+18067	L'effrayante aventure	Jules Lermina	fr	e	
+10601	The Rangeland Avenger	Max Brand		+a	
+30890	Les Aventures De Tom Sawyer	Mark Twain	ca	!ac	
+18749	L'art russe: Ses origines, ses éléments constitutifs, son apogée, son avenir	Eugène-Emmanuel Viollet-le-Duc	fr	hj	11
+54035	Aventures de l'abbé de Choisy habillé en femme	abbé de Choisy	fr	b	
+65416	Clubfoot the avenger: being some further adventures of Desmond Okewood, of the Secret Service	Valentine Williams		+e	
+63726	Pelléastres. Le poison de la littérature. Crimes de Montmartre et d'ailleurs. Une aventure.	Jean Lorrain	fr		
+16743	Aventures merveilleuses mais authentiques du capitaine Corcoran, Première Partie	Alfred Assollant	fr	au	2
+17335	Aventures merveilleuses mais authentiques du capitaine Corcoran, Deuxième partie	Alfred Assollant	fr	au	
+30582	Atar-Gull, Un Corsaire, Le Parisien en Mer, Voyages et Aventures sur Mer de Narcisse Gelin.	Eugène Sue	fr	ah	
+35979	Le Bossu: Aventures de Cape et d'Épée. Volume 6	Paul Féval	fr	+ah	
+34559	Le Bossu: Aventures de Cape et d'Épée. Volume 5	Paul Féval	fr	+ah	
+15593	Les aventures de M. Colin-Tampon	Jules Girardin	fr	u	
+68016	The Girl Avenger; or, The Beautiful Terror of the Maumee	T. C. Harbaugh		ah	
+13795	Nouveaux mystères et aventures	Arthur Conan Doyle	fr	ae	
+66483	Un aventurier au XVIII siècle: Le chevalier d'Éon (1728-1810)	Octave Homberg and Fernand Jousselin	fr	bh	
+69007	Les aventures du capitaine Magon	David-Léon Cahun	fr	ah	5
+34354	Le Bossu: Aventures de Cape et d'Épée. Volume 4	Paul Féval	fr	+ah	
+60634	Divertidas aventuras del nieto de Juan Moreira	Roberto Jorge Payró	es	a	
+26790	The Brother Avenged, and Other Ballads			+fov	
+30553	Les aventures du roi Pausole	Pierre Louÿs	fr	+u	
+15645	Port-Tarascon: Dernières aventures de l'illustre Tartarin	Alphonse Daudet	fr	u	
+62619	The Avenger	Damon Knight		+!x	
+72802	Douze aventures sentimentales, suivies d'autres histoires d'à présent	Frédéric Boutet	fr	+ly	
+47986	Les Aventures d'un fifre.	Louis Reybaud	fr	a	
+67372	Ninth Avenue	Maxwell Bodenheim			
+73118	Le fameux chevalier Gaspard de Besse: ses dernières aventures	Jean Aicard	fr	+ah	
+33746	Le Bossu: Aventures de Cape et d'Épée. Volume 2	Paul Féval	fr	+ahl	
+68501	Le bel avenir	René Boylesve	fr		
+17252	Le sergent Renaud: Aventures parisiennes	Pierre Sales	fr	+	
+70770	Abu-Seif: Äventyrsroman från Röda Havet och Mekka	Karl May	sv	+a	
+63409	La nouvelle Robinsonnette: Aventures d'une fillette sur une île déserte	E. Granstrem	fr	ac	3
+15811	Le serment des hommes rouges: Aventures d'un enfant de Paris	Ponson du Terrail	fr	+ah	
+34301	Le Bossu: Aventures de Cape et d'Épée. Volume 3	Paul Féval	fr	+ah	
+58366	Les aventures du jeune Comte Potowski, Vol. 2 (of 2)	Jean Paul Marat	fr	+h	
+64096	Äventyr och hugskott	Albert Engström	sv	uy	
+56780	The Hemlock Avenue Mystery	Lily A. Long		+e	
+69583	Mon voyage aventureux en Russie communiste	Madeleine Pelletier	fr	bht	
+58362	Les aventures du jeune Comte Potowski, Vol. 1 (of 2)	Jean Paul Marat	fr	l	
+69634	Lord Lister No. 0381: De Misdaad in Sutherland Avenue	Kurt Matull and others	nl	!e	
+78405	D'Archangel au golfe Persique: aventures de cinquante Français en Perse	Émile Zavie	fr		
+61035	Les aventures de Don Juan de Vargas, racontées par lui-même	Henri Ternaux-Compans	fr	a	
+77932	Aventures de Jérôme Bardini: roman	Jean Giraudoux	fr		
+65473	Gulliver's Travels	Jonathan Swift		ax	
+604	Gulliver of Mars	Edwin Lester Arnold		ax	
+42648	Les voyages de Gulliver	Jonathan Swift	fr	x	4
+40848	The Gully of Bluemansdyke, and Other stories	Arthur Conan Doyle		ey	
+61179	Viaggi di Gulliver nelle lontane regioni	Jonathan Swift	it	au	9
+35162	Gullible's Travels, Etc.	Ring Lardner		+uy	
+76610	A tour in Mongolia	Beatrix Manico Gull		t	11
+42878	De verrezen Gulliver;	Rudolf Erich Raspe	nl	au	
+61921	Viaggj del Capitano Lemuel Gulliver in Diversi Paesi Lontani	Jonathan Swift	it	ax	
+33542	The New Gulliver, and Other Stories	Barry Pain		+axy	
+71432	The black border: Gullah stories of the Carolina coast (with a glossary)	Ambrose Elliott Gonzalez		fvy	
+44892	Gulliverin matkat kaukaisilla mailla	Jonathan Swift	fi	aux	
+61691	Voyages du Capitaine Lemuel Gulliver, En Divers Pays Eloignes, Tome I de III	Jonathan Swift	fr	a	
+76042	Gulliver utazásai	Jonathan Swift	hu	a	
+61733	Voyages du Capitaine Lemuel Gulliver, En Divers Pays Eloignes, Tome II de III	Jonathan Swift	fr	ux	
+69753	Gulliverin retket	Jonathan Swift	fi	!au	
+37442	Gulliver's Reizen naar Lilliput en Brobdingnag	Jonathan Swift	nl		
+28866	Gulliver's Reis Naar Liliput	Otto Ernst Schmidt and Jonathan Swift	nl	x	
+61044	The Anatomist Dissected: or the man-midwife finely brought to bed.	Lemuel Gulliver		u	
+46493	The Cherokee Nation of Indians. (1887 N 05 / 1883-1884 (pages 121-378))	Charles C. Royce		h	
+42616	The Medicine-Men of the Apache. (1892 N 09 / 1887-1888 (pages 443-604))	John Gregory Bourke		r	
+27796	Buchanan's Journal of Man, December 1887			hps	
+25439	Looking Backward: 2000-1887	Edward Bellamy		x	
+11648	Scientific American Supplement, No. 595, May 28, 1887			s	6
+26317	Buchanan's Journal of Man, May 1887			pqr	
+11662	Scientific American Supplement, No. 598, June 18, 1887			js	11
+50927	Scientific American Architects and Builders Edition, No. 26, Dec., 1887			j	20
+27648	Buchanan's Journal of Man, August 1887			qrs	
+25819	Buchanan's Journal of Man, March 1887			pq	
+22336	Buchanan's Journal of Man, February 1887			pq	
+52909	The Pansy Magazine, November 1887			c	16
+27717	Buchanan's Journal of Man, October 1887			pq	
+26401	Buchanan's Journal of Man, June 1887			q	
+27570	Buchanan's Journal of Man, July 1887			pq	
+11736	Scientific American Supplement, No. 586, March 26, 1887			s	13
+27287	Golden Days for Boys and Girls, Volume VIII, No 25: May 21, 1887			acy	
+27703	Buchanan's Journal of Man, September 1887			q	
+25890	Buchanan's Journal of Man, April 1887			pqr	3
+32804	Punch, or the London Charivari, Volume 93, July 23, 1887.			u	
+16270	Scientific American Supplement, No. 623, December 10, 1887			js	2
+48300	Scientific American, Volume 56, No. 9, February 26, 1887			s	5
+27758	Buchanan's Journal of Man, November 1887				
+16948	Scientific American Supplement, No. 611, September 17, 1887			bs	3
+37658	A List of Kegan Paul, Trench & Co.'s Publications (1887)	Trench & Co. Kegan Paul			
+53354	Imperialism and Mr. Gladstone (1876-1887)			h	
+45087	Punch, or the London Charavari, Volume 93, October 8, 1887			du	3
+11498	Scientific American Supplement, No. 601, July 9, 1887			s	9
+16354	Scientific American Supplement, No. 620, November 19,1887			bjs	2
+40599	Punch, or the London Charivari, Volume 93, December 31, 1887			u	2
+38103	Trial of C. B. Reynolds For Blasphemy, at Morristown, N. J., May 1887: Defence	Robert Green Ingersoll		hqr	
+50016	The Pansy Magazine, Vol. 15, Dec. 1887			+coy	6
+38936	Punch, or the London Charivari, Vol. 93, November 19, 1887			u	
+46619	A List of Books Published by Chatto & Windus, November 1887	Chatto & Windus			
+48435	The American Missionary — Volume 41, No. 03, March, 1887			+hr	
+15889	Scientific American Supplement, No. 613, October 1, 1887			s	2
+11009	Labor's Martyrs: Haymarket 1887, Sacco and Vanzetti 1927	Vito Marcantonio		!bh	
+40626	Punch, or the London Charivari, Volume 93, December 24, 1887			u	
+39437	Punch or the London Charivari, Vol. 93, December 10, 1887			u	3
+40645	Punch, or the London Charivari, Vol. 93, November 26, 1887			u	
+40629	Punch, or the London Charivari, Volume 93, December 17, 1887			u	
+66152	Report on the Migration of Birds in the Spring and Autumn of 1887. Ninth Report	J. A. Harvie-Brown and others		+n	
+20234	Derniers essais de littérature et d'esthétique: août 1887-1890	Oscar Wilde	fr		
+39315	Punch, or the London Charivari, Vol. 93, Nov. 12, 1887			ou	4
+39077	Punch, or the London Charivari, Volume 93, December 3, 1887			u	
+70028	A catalogue of remarkable books published by Mr. George Redway (1887)	George Redway			
+65897	The Girl's Own Paper, Vol. VIII, No. 369, January 22, 1887			bc	
+65964	The Girl's Own Paper, Vol. VIII, No. 370, January 29, 1887			c	
+33717	Punch, or the London Charivari, Vol. 93. September 17, 1887			u	
+72955	The Girl's Own Paper, vol. VIII., no. 377, March 19, 1887			oy	
+25361	Punch, or the London Charivari, Volume 93, August 13, 1887			u	
+57300	The American Missionary — Volume 41, No. 12, December, 1887			hr	
+33576	Ticknor and Company Book Catalog (1887)	Ticknor and Company			
+57107	The American Missionary — Volume 41, No. 8, August, 1887			hr	
+57994	The American Missionary — Volume 41, No. 4, April, 1887			hr	
+65696	The Girl's Own Paper, Vol. VIII, No. 366, January 1, 1887			coy	
+57014	The American Missionary — Volume 41, No. 7, July, 1887			hr	
+65733	The Girl's Own Paper, Vol. VIII, No. 367, January 8, 1887				
+16694	Vuonna 2000: Katsaus vuoteen 1887	Edward Bellamy	fi	x	
+66425	The Girl's Own Paper, Vol. VIII, No. 373, February 19, 1887			ch	
+32629	Punch, or the London Charivari, Volume 93, July 9, 1887.			u	
+37125	Punch, or the London Charivari, Vol. 93, October 29, 1887			u	
+32682	Punch, or the London Charivari, Volume 93, July 16, 1887			u	
+66830	The Girl's Own Paper, Vol. VIII, No. 375, March 5, 1887			co	
+36537	Punch, or the London Charivari, Vol. 93., October 1, 1887			u	3
+65756	The Girl's Own Paper, Vol. VIII, Issue 368, January 15, 1887				
+66424	The Girl's Own Paper, Vol. VIII, No. 372, February 12, 1887			chy	
+32839	Punch, or the London Charivari, Volume 93. July 30, 1887			dou	
+33669	Punch, or the London Charivari, Volume 93. August 6, 1887.			u	
+56886	The American Missionary — Volume 41, No. 1, January, 1887			hr	
+57108	The American Missionary — Volume 41, No. 9, September, 1887			hr	
+56953	The American Missionary — Volume 41, No. 5, May, 1887			hr	
+59308	Books Relating to Applied Science, Published by E & F. N. Spon, 1887.	E. & F. N. Spon		js	
+66730	The Girl's Own Paper, Vol. VIII, No. 374, February 26, 1887			o	
+33459	Punch, or the London Charivari. Volume 93. August 27, 1887			u	
+56910	The American Missionary — Volume 41, No. 2, February, 1887			hr	
+26089	Punch, or the London Charivari, Vol. 93, September 24, 1887			u	3
+57013	The American Missionary — Volume 41, No. 6, June, 1887			hr	
+57228	The American Missionary — Volume 41, No. 11, November, 1887			hr	
+37078	Punch, or the London Charivari, Vol. 93., October 22, 1887			u	
+29679	Punch or the London Charivari, Vol. 93, September 3, 1887			u	
+33036	Punch, or the London Charivari, Volume 93, August 20, 1887.			u	
+33600	Punch, or the London Charivari. Volume 93, September 10, 1887			u	
+37465	Punch, or the London Charivari, Vol. 93, November 5, 1887			u	
+57174	The American Missionary — Volume 41, No. 10, October, 1887			hr	
+36187	Punch, or the London Charivari, Volume 93, October 15th 1887			u	4
+47586	Everyday Objects; Or, Picturesque Aspects of Natural History.	W. H. Davenport Adams		ns	4
+25706	Federal Bureau of Investigation FOIA Documents - Unidentified Flying Objects	United States. Federal Bureau of Investigation		h	
+55146	Common objects of the microscope	J. G. Wood		ns	2
+15435	Object Lessons on the Human Body	Sarah F. Buckelew and Margaret W. Lewis		+	
+45084	Notes on Collecting and Preserving Natural-History Objects			ns	
+54623	The Common Objects of the Country	J. G. Wood		n	
+26105	The Oaths, Signs, Ceremonies and Objects of the Ku-Klux-Klan.			h	
+16074	The Definite Object: A Romance of New York	Jeffery Farnol		+l	
+38836	Catalogo de los Objetos Etnologicos y Arqueologicos Exhibidos por la Expedición Hemenway	Jesse Walter Fewkes and others	es	h	
+48183	Glimpses of Nature, and Objects of Interest Described, During a Visit to the Isle of Wight	Mrs. Loudon		cnt	2
+37283	The Whole Secret Laid Open, Or the Complete Art of Making the Chemical Fulminating Objects,			s	
+71416	The Bible object book: A book of object lessons which are different, written in plain English and in common…	C. H. Woolston		cr	4
+57135	Guide to Historic Plymouth: Localities and Objects of Interest	A. S. Burbank		ht	8
+72333	Mr. Belloc objects to "The outline of history"	H. G. Wells		hqr	
+37360	Object: matrimony	Montague Glass		+lu	
+73388	The gospel object book: A hand-book on object teaching for ministers, teachers of children and adults	C. H. Woolston		+r	
+29175	Lettre de Defrance à Bion, sur sa réponse aux objections contre l'établissement de la régie intéressée des…	Jean Claude Defrance	fr	hi	
+36272	Some Objections To Socialism	Charles Bradlaugh		i	
+73557	The principles and objects of geology, with special reference to the geology of Egypt	W. F. Hume		s	
+73358	Classified object	John Victor Peterson		x	
+67516	Object, Matrimony	B. M. Bower		+lu	
+72334	Mr. Belloc still objects to Mr. Wells's "Outline of history"	Hilaire Belloc		hqr	
+60225	The preparation & mounting of microscopic objects	Thomas Davies		s	
+74097	El mètode objectiu	Ramón Turró	ca	pq	
+62002	A Plain Statement of the Doctrines Objected to in the Church of Rome	Joseph Reilly		hqr	
+42890	The Paris Sketch Book of Mr. M. A. Titmarsh; and the Irish Sketch Book	William Makepeace Thackeray		tu	11
+2768	The Paris Sketch Book of Mr. M. A. Titmarsh	William Makepeace Thackeray		tu	
+2731	The Christmas Books of Mr. M.A. Titmarsh	William Makepeace Thackeray		u	
+1933	The History of Samuel Titmarsh and the Great Hoggarty Diamond	William Makepeace Thackeray		u	
+52432	Samuel Titmarsh: Tarina isosta Hoggartyn timantista	William Makepeace Thackeray	fi	!u	
+45075	Life and adventures of "Billy" Dixon of Adobe Walls, Texas panhandle: A narrative in which is described many…	Billy Dixon		abh	
+74799	Adobe days: being the truthful narrative of the events in the life of a California girl on a sheep ranch and…	Sarah Bixby Smith		bh	
+60313	Agriculture of the Hidatsa Indians: An Indian Interpretation	Waheenee and Gilbert Livingstone Wilson		hs	
+71706	Violin tone and violin makers	Hidalgo Moya and Towry Piper		j	
+16066	L'ingénieux hidalgo Don Quichotte de la Manche - Tome I	Miguel de Cervantes Saavedra	fr		
+16067	L'ingénieux hidalgo Don Quichotte de la Manche - Tome II	Miguel de Cervantes Saavedra	fr		
+74133	Mielevä hidalgo Don Quijote Manchalainen I	Miguel de Cervantes Saavedra	fi	!	
+60515	Homecoming	Miguel Hidalgo		+x	
+74194	Mielevä hidalgo Don Quijote Manchalainen II:1	Miguel de Cervantes Saavedra	fi	!	
+74169	Mielevä hidalgo Don Quijote Manchalainen I:2	Miguel de Cervantes Saavedra	fi	!	
+74204	Mielevä hidalgo Don Quijote Manchalainen II:2	Miguel de Cervantes Saavedra	fi	!	
+21373	Syd Belton: The Boy Who Would Not Go to Sea	George Manville Fenn		+chu	
+40901	The Gentleman and Lady's Book of Politeness and Propriety of Deportment, Dedicated to the Youth of Both Sexes	Elisabeth Celnart			
+46296	Dedica - Scarabocchio	Valentino Carrera	it	d	
+73807	Address of President McKinley, at the dedication of the Grant Monument, New York, April 27, 1897	William McKinley		h	
+19641	Relaçam dedicada A Serenissima Senhora Rainha da Gram Bretanha da Jornada que fes de Lixboa the Por-ts Mouth	Sebastião da Fonseca	pt	ht	
+40184	The Natural Cure of Consumption, Constipation, Bright's Disease, Neuralgia, Rheumatism, "Colds" (Fevers), Etc.	C. E. Page			
+28001	Inaugural Presidential Address, Official Transcript	Barack Obama		h	
+40186	Baraboo, Dells, and Devil's Lake Region	Harry Ellsworth Cole		hn	
+50950	State of the Union Addresses of Barack Obama, 2009-2016	Barack Obama			
+28000	Inaugural Presidential Address	Barack Obama		h	
+25238	A batalha de Toro	António Francisco Barata	pt	hz	
+28971	Inaŭgura parolado de Barack Obama	Barack Obama	eo	h	
+63057	Ruins of Buddhistic Temples in Prågå Valley—Tyandis Båråbudur, Mendut and Pawon	I. Groneman		hjrt	
+62929	Egy barátságos ház története: Regény	Károly Lovik	hu		
+64688	A barátfalvi lévita; Ujabb elbeszélések	Mór Jókai	hu	h	
+28785	La baraonda	Gerolamo Rovetta	it		
+45932	The Gasoline Motor	Harold Whiting Slauson			
+70194	Motor-car principles; the gasoline automobile	Roger B. Whitman			7
+54399	Gasoline and Oil Stoves, "New Process" and "Standard." 1901	Standard Lighting Company			4
+48689	Endres Tuchers Baumeisterbuch der Stadt Nürnberg	Endres Tucher	de	hj	
+64188	La simulación en la lucha por la vida	José Ingenieros	es	ps	
+40120	The vampire cat: a play in one act from the Japanese legend of the Nabeshima cat	Gerard Van Etten		+dfvw	
+12487	A quoi tient l'amour?	Emile Blémont	fr	+ly	
+56212	Comme quoi Napoléon n'a jamais existé	J.-B. Pérès	fr	fhv	
+16560	The Diving Bell; Or, Pearls to be Sought for	Francis C. Woodworth		+cy	
+33988	To Win the Love He Sought	E. Phillips Oppenheim		+l	
+24861	L'affaire Sougraine	Pamphile Lemay	fr	+a	
+45191	Deutsche Freiheit: Ein Weckruf	Rudolf Eucken	de	q	
+14050	Daniel Hjort: Sorgespel i fem akter med fyra tablåer	J. J. Wecksell	sv	+dh	
+18322	Daniel Hjort: Murhenäytelmä viidessä näytöksessä ja neljässä kuvaelmassa	J. J. Wecksell	fi	dh	
+72449	Valikoima runoelmia	J. J. Wecksell	fi	!o	
+58368	Samlade dikter	J. J. Wecksell	sv	+o	
+75311	Petúr meg a dinnye és más 30 humor	Andor Gábor	hu	uy	
+68573	Petunia blossoms: Ballads and poems	Dorothea Auguste Gunhilde Schrage		o	
+75957	Petunia again: Sketches	S. Elizabeth Jackson		u	
+58515	De Twee Broeders: Een Kennemer Legende uit de jaren 1420-1436	Cornelis Johannes Kieviet and W. J. Hofdijk	nl	+h	
+31401	Ο Άγιος Δημήτριος: Μυστήριον εις πράξεις 3	Platon Rodokanakes	el	dfhrv	
+77208	Aufzählung und Beschreibung der Acacien-Arten des Nilgebiets	Georg August Schweinfurth	de		6

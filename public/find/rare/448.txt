@@ -1,577 +1,577 @@
 lets-read/2dabd161-5801-4abe-bbd6-f415afcf272a	Lebo and Gogo's Tea Party	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/2dabd161-5801-4abe-bbd6-f415afcf272a/Lebo-and-Gogos-Tea-Party_eng_PORTRAIT_V12024.04.03T065139+0000.pdf	https://letsread-images.hamropatro.com/G2wvN639t4SAx7AuknGEYZshZ2U=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/e3e1f137-37af-4fea-aa7e-ba330f5c7f13.jpg
 lets-read/e4c34958-d112-4c98-9415-c56b612c5cc3	Where is Gogo?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e4c34958-d112-4c98-9415-c56b612c5cc3/Where-is-Gogo_eng_PORTRAIT_V12024.04.03T191720+0000.pdf	https://letsread-images.hamropatro.com/NIGhIM1I7tj1VaYJ6_PvY_x7D0M=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/6ae5ea42-ed2a-4831-b1fe-040fc0fc73d2.jpg
-1197	Taras Bulba, and Other Tales	Nikolai Vasilevich Gogol		hy
-27973	Der Mantel: Eine Novelle	Nikolai Vasilevich Gogol	de	!y
-31554	Lectures on Russian Literature: Pushkin, Gogol, Turgenef, Tolstoy	Ivan Panin		
-49576	Sämmtliche Werke 4: Mirgorod	Nikolai Vasilevich Gogol	de	!y
-54262	Sämmtliche Werke 1: Die Abenteuer Tschitschikows oder Die toten Seelen I	Nikolai Vasilevich Gogol	de	!
-54263	Sämmtliche Werke 2: Die Abenteuer Tschitschikows oder Die toten Seelen II	Nikolai Vasilevich Gogol	de	!
-55881	Sämmtliche Werke 6: Arabesken, Prosaschriften, Rom	Nikolai Vasilevich Gogol	de	!j
-56174	Sämmtliche Werke 7: Briefwechsel I	Nikolai Vasilevich Gogol	de	!
-13794	Tarass Boulba	Nikolai Vasilevich Gogol	fr	h
-55026	Sämmtliche Werke 3: Abende auf dem Gutshof bei Dikanka; Phantastische Novellen	Nikolai Vasilevich Gogol	de	+!fuvy
-58070	Home Life in Russia, Volumes 1 and 2	Nikolai Vasilevich Gogol		
-58409	Cossack Tales	Nikolai Vasilevich Gogol		fluvy
-49404	Kuolleet sielut	Nikolai Vasilevich Gogol	fi	
-56475	Sämmtliche Werke 8: Briefwechsel II, Hans Küchelgarten	Nikolai Vasilevich Gogol	de	!b
-52496	Nenä	Nikolai Vasilevich Gogol	fi	uy
-51625	Reviisori: Huvinäytelmä viidessä näytöksessä	Nikolai Vasilevich Gogol	fi	du
-51729	Demonien ruhtinatar: Kertomus	Nikolai Vasilevich Gogol	fi	fuvwx
-37721	Ο Γάμος του Κρεντσίνσκη, Κωμωδία εις τρεις πράξεις - Πανδρολογήματα, Κωμωδία εις δύο πράξεις	A. Sukhovo-Kobylin and Nikolai Vasilevich Gogol	el	du
-53660	Riita: Kertomus siitä, kuinka Ivan Ivanovitsh ja Ivan Nikiforovitsh riitaantuivat	Nikolai Vasilevich Gogol	fi	u
-48679	Taras Bulba: Kertomus kasakkavallan mahtavuuden ajoilta	Nikolai Vasilevich Gogol	fi	h
-51747	Viitta: Kertomus	Nikolai Vasilevich Gogol	fi	!y
-52193	Naimapuuhat: 2-näytöksinen huvinäytelmä	Nikolai Vasilevich Gogol	fi	du
+1197	Taras Bulba, and Other Tales	Nikolai Vasilevich Gogol		hy	
+27973	Der Mantel: Eine Novelle	Nikolai Vasilevich Gogol	de	!y	
+31554	Lectures on Russian Literature: Pushkin, Gogol, Turgenef, Tolstoy	Ivan Panin			
+49576	Sämmtliche Werke 4: Mirgorod	Nikolai Vasilevich Gogol	de	!y	
+54262	Sämmtliche Werke 1: Die Abenteuer Tschitschikows oder Die toten Seelen I	Nikolai Vasilevich Gogol	de	!	
+54263	Sämmtliche Werke 2: Die Abenteuer Tschitschikows oder Die toten Seelen II	Nikolai Vasilevich Gogol	de	!	
+55881	Sämmtliche Werke 6: Arabesken, Prosaschriften, Rom	Nikolai Vasilevich Gogol	de	!j	
+56174	Sämmtliche Werke 7: Briefwechsel I	Nikolai Vasilevich Gogol	de	!	
+13794	Tarass Boulba	Nikolai Vasilevich Gogol	fr	h	
+55026	Sämmtliche Werke 3: Abende auf dem Gutshof bei Dikanka; Phantastische Novellen	Nikolai Vasilevich Gogol	de	+!fuvy	
+58070	Home Life in Russia, Volumes 1 and 2	Nikolai Vasilevich Gogol			
+58409	Cossack Tales	Nikolai Vasilevich Gogol		fluvy	
+49404	Kuolleet sielut	Nikolai Vasilevich Gogol	fi		
+56475	Sämmtliche Werke 8: Briefwechsel II, Hans Küchelgarten	Nikolai Vasilevich Gogol	de	!b	
+52496	Nenä	Nikolai Vasilevich Gogol	fi	uy	
+51625	Reviisori: Huvinäytelmä viidessä näytöksessä	Nikolai Vasilevich Gogol	fi	du	
+51729	Demonien ruhtinatar: Kertomus	Nikolai Vasilevich Gogol	fi	fuvwx	
+37721	Ο Γάμος του Κρεντσίνσκη, Κωμωδία εις τρεις πράξεις - Πανδρολογήματα, Κωμωδία εις δύο πράξεις	A. Sukhovo-Kobylin and Nikolai Vasilevich Gogol	el	du	
+53660	Riita: Kertomus siitä, kuinka Ivan Ivanovitsh ja Ivan Nikiforovitsh riitaantuivat	Nikolai Vasilevich Gogol	fi	u	
+48679	Taras Bulba: Kertomus kasakkavallan mahtavuuden ajoilta	Nikolai Vasilevich Gogol	fi	h	
+51747	Viitta: Kertomus	Nikolai Vasilevich Gogol	fi	!y	
+52193	Naimapuuhat: 2-näytöksinen huvinäytelmä	Nikolai Vasilevich Gogol	fi	du	
 lets-read/d9c7ff37-77af-42aa-93f0-c11e005ec92d	Dolly and Her Little Red Umbrella	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/d9c7ff37-77af-42aa-93f0-c11e005ec92d/Dolly-and-Her-Little-Red-Umbrella_eng_PORTRAIT_V12024.04.03T173640+0000.pdf	https://letsread-images.hamropatro.com/WG46PVW2T08FyqIllixvjYkZYOc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2a995ed1-4583-46b9-a6f2-7c72d06673d3.png
-6674	Umbrellas and Their History	William Sangster		hj
-31945	St. Peter's Umbrella: A Novel	Kálmán Mikszáth		
-9216	Beneath an Umbrella (From "Twice Told Tales")	Nathaniel Hawthorne		
-43754	Pictures in Umbria	Katharine S. Macquoid		t
-31267	Taxonomy of the Chipmunks, Eutamias quadrivittatus and Eutamias umbrinus	John A. White		ns
-19122	Love Instigated: The Story of a Carved Ivory Umbrella Handle	Douglass Sherley		l
-74672	Heath's French and English dictionary	Jean Louis de Lolme		
-35550	Archimedes	Thomas Little Heath		bhm
-19742	The Heather-Moon	C. N. Williamson and A. M. Williamson		l
-11449	An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens	William Carey		hqr
-28316	Bournemouth, Poole & Christchurch	Sidney Heath		hjt
-76362	Africana; or, the heart of heathen Africa, Volume 1 (of 2): Native customs and beliefs	Duff Macdonald		r
-43446	White Heather: A Novel (Volume 3 of 3)	William Black		l
-60831	Between Heathenism and Christianity	Charles William Super and others		hqr
-5642	Harry Heathcote of Gangoil: A Tale of Australian Bush-Life	Anthony Trollope		+
-78610	Reflections on the motive power of heat: and on machines fitted to develop that power	Sadi Carnot and William Thomson Kelvin		
-45311	The Norwegian Fjords	A. Heaton Cooper		jt
-13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cr
-55018	Good Times with the Juniors	Lilian M. Heath		+c
-41826	Wild Heather	L. T. Meade		+cl
-30290	Our Homeland Churches and How to Study Them	Sidney Heath		hjr
-34170	Heathen mythology, Illustrated by extracts from the most celebrated writers, both ancient and modern			fv
-46839	The Heart of Wessex	Sidney Heath		ht
-43445	White Heather: A Novel (Volume 2 of 3)	William Black		l
-46769	Flower o' the Heather: A Story of the Killing Times	Robert William MacKenna		+hl
-39047	Nurse Heatherdale's Story	Mrs. Molesworth		+
-33570	Bill the Minder	W. Heath Robinson		cfu
-39566	Curiosities of heat	Lyman Beecher Tefft		qrs
-9155	Heather and Snow	George MacDonald		+
-18750	Wandering Heath	Arthur Quiller-Couch		y
-24635	Exeter	Sidney Heath		hj
-13910	A Book of Exposition	Homer Heath Nugent		
-12818	Heathen Slaves and Christian Rulers	Elizabeth Wheeler Andrew and Katharine C. Bushnell		h
-38169	The Heath Hover Mystery	Bertram Mitford		+e
-27298	Marvel Carbureter and Heat Control			
-15706	Winchester	Sidney Heath		fhjv
-70096	The heathery; or, A monograph of the genus Erica. vol. 6	Henry Cranke Andrews		jns
-43444	White Heather: A Novel (Volume 1 of 3)	William Black		
-58498	The Copernicus of Antiquity (Aristarchus of Samos)	Thomas Little Heath		hs
-76363	Africana; or, the heart of heathen Africa, Volume 2 (of 2): Mission life	Duff Macdonald		hrt
-64904	Some 'Frightful' War Pictures	W. Heath Robinson		hjuz
-28609	The Cornish Riviera	Sidney Heath		fhtv
-38006	The Heatherford Fortune	Georgie Sheldon		
-69639	The heathery; or, A monograph of the genus Erica. vol. 1	Henry Cranke Andrews		ns
-72796	Jack Heaton, wireless operator	A. Frederick Collins		a
-72014	Coloured engravings of heaths; vol. 1	Henry Cranke Andrews		jns
-70072	Coloured engravings of heaths; vol. 4	Henry Cranke Andrews		jns
-70082	The heathery; or, A monograph of the genus Erica. vol. 3	Henry Cranke Andrews		jns
-76905	Sweden	Dudley Heathcote		!t
-58270	Blue Jackets; or, The Adventures of J. Thompson, A.B., Among "the Heathen Chinee"	Edward Greey		a
-78213	Shrapnel shell manufacture: A comprehensive treatise on the forging, machining, and heat-treatment of shells…	Douglas T. Hamilton		
-36919	The Heart's Country	Mary Heaton Vorse		!
-34535	Digby Heathcote: The Early Days of a Country Gentleman's Son and Heir	William Henry Giles Kingston		c
-73043	Jack Heaton, gold seeker	A. Frederick Collins		a
-70078	The heathery; or, A monograph of the genus Erica. vol. 2	Henry Cranke Andrews		ns
-70085	The heathery; or, A monograph of the genus Erica. vol. 4	Henry Cranke Andrews		ns
-31676	Heathen Master Filcsik	Kálmán Mikszáth		y
-71449	Meg of the heather	Evelyn R. Garratt		+l
-70093	The heathery; or, A monograph of the genus Erica. vol. 5	Henry Cranke Andrews		ns
-70062	Coloured engravings of heaths; vol. 3	Henry Cranke Andrews		jns
-70045	Coloured engravings of heaths; vol. 2	Henry Cranke Andrews		jn
-78661	Heather's mistress	Amy Le Feuvre		
-62152	Primrose Hill Park, Regent's Park, and Hampstead Heath	William Ray Smee		h
-46675	Oliver Twist; or, The Parish Boy's Progress. Illustrated	Charles Dickens		
-26450	The Story of Paris	Thomas Okey		h
-22956	Rollo in Paris	Jacob Abbott		act
-42180	Parish Priests and Their People in the Middle Ages in England	Edward Lewes Cutts		h
-62502	Records, Historical and Antiquarian, of Parishes Round Horncastle	J. Conway Walter		h
-63241	Medical Jurisprudence, Volume 1 (of 3)	John Ayrton Paris and J. S. M. Fonblanque		
-54182	Journal d'un bourgeois de Paris, 1405-1449		fr	h
-62958	Pharmacologia	John Ayrton Paris		
-42647	Old and New Paris: Its History, Its People, and Its Places, v. 2	H. Sutherland Edwards		h
-39302	The Memoirs of Jacques Casanova de Seingalt, Vol. II (of VI), "To Paris and Prison"	Giacomo Casanova		abl
-46321	The spell of the heart of France: the towns, villages and châteaux about Paris	André Hallays		hjt
-39989	The Churches of Paris, from Clovis to Charles X	Sophia Beale		hj
-42722	Historic Paris	Jetta S. Wolff		hj
-10861	Paris under the Commune	John Leighton		hz
-42890	The Paris Sketch Book of Mr. M. A. Titmarsh; and the Irish Sketch Book	William Makepeace Thackeray		tu
-3996	An Attic Philosopher in Paris — Volume 1	Émile Souvestre		q
-40488	The Story of an Ancient Parish: Breage with Germoe	H. R. Coulthard		h
-3899	Memoirs of the Court of St. Cloud (Being secret letters from a gentleman at Paris to a nobleman in London) —…	Lewis Goldsmith		bhz
-27102	The Ground Plan of the English Parish Church	A. Hamilton Thompson		hj
-15465	Parisian Points of View	Ludovic Halévy		+uy
-71928	The gunsmith's manual: A complete handbook for the American gunsmith, being a practical guide to all branches…	J. Parish Stelle and Wm. B. Harrison		h
-45336	Paris and Its Story	Thomas Okey		h
-72144	Survey of London, Volume 05 (of 14), the parish of St. Giles-in-the-Fields, part 2	William Edward Riley and George Laurence Gomme		hj
-42231	Old and New Paris: Its History, Its People, and Its Places, v. 1	H. Sutherland Edwards		h
-9169	The Three Cities Trilogy: Paris, Complete	Émile Zola		
-40865	Paris and the Social Revolution	Alvan F. Sanborn		!h
-24867	Dictionnaire complet de l'argot employé dans les Mystères de Paris		fr	
-75205	Le livre commode des adresses de Paris pour 1692, tome 1/2	Monsieur de Blégny	fr	+ht
-2768	The Paris Sketch Book of Mr. M. A. Titmarsh	William Makepeace Thackeray		tu
-56331	The Historical Growth of the English Parish Church	A. Hamilton Thompson		hj
-72534	Histoire des enseignes de Paris	Edouard Fournier	fr	hj
-30651	Paris from the Earliest Period to the Present Day; Volume 1	William Walton		h
-41914	The Stones of Paris in History and Letters, Volume 1 (of 2)	Benjamin Ellis Martin and Charlotte M. Martin		ht
-37937	A Wanderer in Paris	E. V. Lucas		t
-55860	La Comédie humaine - Volume 09. Scènes de la vie parisienne - Tome 01	Honoré de Balzac	fr	
-67469	Paris de siècle en siècle	Albert Robida	fr	h
-63830	Medical Jurisprudence, Volume 2 (of 3)	John Ayrton Paris and J. S. M. Fonblanque		
-1559	A Distinguished Provincial at Paris	Honoré de Balzac		
-61270	Poussières de Paris	Jean Lorrain	fr	
-45394	The Life of Sir Humphry Davy, Bart. LL.D., Volume 1 (of 2)	John Ayrton Paris		bs
-8500	Plays: Comrades; Facing Death; Pariah; Easter	August Strindberg		+!d
-19263	Diary of the Besieged Resident in Paris	Henry Du Pré Labouchere		bhz
-45395	The Life of Sir Humphry Davy, Bart. LL.D., Volume 2 (of 2)	John Ayrton Paris		bhs
-40293	Vie de Bohème: A Patch of Romantic Paris	Orlo Williams		hj
-78435	Murder in Paris	Alice Campbell		!
-32343	An Englishman in Paris: Notes and Recollections	Albert D. Vandam		b
-5053	Plays by August Strindberg: Creditors. Pariah.	August Strindberg		+d
-49907	Paris	Grant Allen		hjt
-71655	Mathematical Problems: Lecture delivered before the International Congress of Mathematicians at Paris in 1900	David Hilbert		!
-56919	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 4/8)	J. B. de Saint-Victor	fr	h
-50495	Bohemian Paris of To-day	W. C. Morrow and Edward Cucuel		hjtu
-55116	Paris Nights, and Other Impressions of Places and People	Arnold Bennett		t
-42367	The Stones of Paris in History and Letters, Volume 2 (of 2)	Benjamin Ellis Martin and Charlotte M. Martin		h
-32888	Paris, From the Earliest Period to the Present Day; Volume 2	William Walton		h
-26007	From Paris to New York by Land	Harry De Windt		at
-8562	The Seaboard Parish, Complete	George MacDonald		
-1496	Massacre at Paris	Christopher Marlowe		+dh
-48373	From Paris to Pekin over Siberian Snows	Victor Meignan		at
-47499	Philosophy in Sport Made Science in Earnest	John Ayrton Paris		cs
-59052	Fata Morgana: A Romance of Art Student Life in Paris	J. André Castaigne		+al
-8998	Paris as It Was and as It Is	Francis William Blagdon		ht
-50974	Le crime et la débauche à Paris; Le divorce	Charles Desmaze	fr	h
-40292	Paris Vistas	Helen Davenport Gibbons		+!bt
-18727	Histoire de Paris depuis le temps des Gaulois jusqu'à nos jours - II	Théophile Lavallée	fr	h
-18865	Histoire de Paris depuis le temps des Gaulois jusqu'à nos jours - I	Théophile Lavallée	fr	h
-47169	Buenos Ayres and the Provinces of the Rio de La Plata	Woodbine Parish		h
-3999	An Attic Philosopher in Paris — Complete	Émile Souvestre		q
-49414	Monsieur Bergeret in Paris	Anatole France		!
-1310	The Annals of the Parish	John Galt		
-13363	The Parish Clerk	P. H. Ditchfield		h
-64454	Illuminated illustrations of Froissart; Selected from the ms. in the Bibliothèque royale, Paris, and from…	Jean Froissart		hjz
-17760	How to Enjoy Paris in 1842	Francis Hervé		t
-33800	The Mysteries of Paris, illustrated with etchings, Vol. 1	Eugène Sue		e
-48685	Spinster of This Parish	W. B. Maxwell		+
-43216	Zut, and Other Parisians	Guy Wetmore Carryl		uy
-39331	Histoire des salons de Paris (Tome 1/6)	Laure Junot Abrantès	fr	h
-73543	Parish life in mediæval England	Francis Aidan Gasquet		h
-24452	Nights: Rome, Venice, in the Aesthetic Eighties; London, Paris, in the Fighting Nineties	Elizabeth Robins Pennell		bhjt
-46893	How Paris Amuses Itself	F. Berkeley Smith		t
-52706	About Paris	Richard Harding Davis		tu
-46932	Voyage en Orient, Volume 2: Les nuits du Ramazan; De Paris à Cythère; Lorely	Gérard de Nerval	fr	t
-40306	Nooks & Corners of Old Paris	Georges Cain		ht
-44664	Histoire des salons de Paris (Tome 5/6)	Laure Junot Abrantès	fr	h
-6405	John Keble's Parishes: A History of Hursley and Otterbourne	Charlotte M. Yonge		h
-8149	Jean-Christophe in Paris: The Market-Place, Antoinette, the House	Romain Rolland		
-46759	Philosophic Nights in Paris	Remy de Gourmont		q
-54493	The Dungeons of Old Paris	Tighe Hopkins		h
-41121	Histoire des salons de Paris (Tome 2/6)	Laure Junot Abrantès	fr	h
-19588	La poste par pigeons voyageurs: Souvenir du siége de Paris	Prudent René-Patrice Dagron	fr	hz
-44676	Histoire des salons de Paris (Tome 6/6)	Laure Junot Abrantès	fr	h
-2961	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 11: Paris and Holland	Giacomo Casanova		b
-40335	The Bath Keepers; Or, Paris in Those Days, v.1	Paul de Kock		h
-18921	Les mystères de Paris, Tome I	Eugène Sue	fr	+e
-60213	Notre Dame de Paris	Charles Hiatt		hj
-63570	Twenty Centuries of Paris	Mabell S. C. Smith		h
-53930	Parisiana	Rubén Darío	es	bh
-64926	Medical Jurisprudence, Volume 3 (of 3)	John Ayrton Paris and J. S. M. Fonblanque		
-51790	Pariisin Notre-Dame 1482	Victor Hugo	fi	!h
-64721	Les grandes chroniques de France (6/6)	Paulin Paris	fr	h
-53736	The Fighting Retreat To Paris	Roger Ingpen		hz
-16943	Paris: With Pen and Pencil	D. W. Bartlett		ht
-6470	Le Ventre de Paris	Émile Zola	fr	
-38997	Paris and the Parisians in 1835 (Vol. 1)	Frances Milton Trollope		ht
-42663	Histoire des salons de Paris (Tome 3/6)	Laure Junot Abrantès	fr	h
-10325	The Gospel of the Pentateuch: A Set of Parish Sermons	Charles Kingsley		r
-47798	Peking-Paris im Automobil	Luigi Barzini	de	aht
-7929	Parisians in the Country	Honoré de Balzac		
-11038	En ballon! Pendant le siege de Paris	Gaston Tissandier	fr	hz
-39710	Paris and the Parisians in 1835 (Vol. 2)	Frances Milton Trollope		ht
-8150	A Street of Paris and Its Inhabitant	Honoré de Balzac		+
-2956	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 06: Paris	Giacomo Casanova		abh
-35125	Dumas' Paris	M. F. Mansfield		bh
-45810	Over Periscope Pond: Letters from two American girls in Paris October 1916-January 1918	Esther Sayles Root and Marjorie Crocker		!bh
-40518	The Bath Keepers; Or, Paris in Those Days, v.2	Paul de Kock		
-8734	East of Paris: Sketches in the Gâtinais, Bourbonnais, and Champagne	Matilda Betham-Edwards		t
-2962	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 12: Return to Paris	Giacomo Casanova		bh
-67853	Paris de siècle en siècle: Le Cœur de Paris — Splendeurs et souvenirs	Albert Robida	fr	hj
-47233	Dr. Stearns's Tour from London to Paris	Samuel Stearns		hqt
-39921	Les vrais mystères de Paris	Eugène François Vidocq	fr	e
-56072	La vie privée d'autrefois; Arts et métiers, modes, moeurs, usages des parisiens du XIIe au XVIIIe siècle. Les…	Alfred Franklin	fr	+h
-59365	Études sur l'industrie et la classe industrielle à Paris au XIIIe et au XIVe siècle	Gustave Fagniez	fr	h
-7749	The Parisians — Complete	Edward Bulwer Lytton Lytton		
-2969	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 19: Back Again to Paris	Giacomo Casanova		bh
-61357	Coins de Paris	Georges Cain	fr	hjt
-20296	The stranger in France: or, a tour from Devonshire to Paris illustrated by engravings in aqua tint of sketches…	John Carr		ht
-12527	Kimono	John Paris		l
-71445	Notre-Dame de Paris - Tome 2	Victor Hugo	fr	+h
-55430	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 2/8)	J. B. de Saint-Victor	fr	h
-15046	Un paseo por Paris, retratos al natural	Roque Barcia	es	t
-48116	A Guide to the Mount's Bay and the Land's End	John Ayrton Paris		hnt
-31104	The place of anarchism in socialistic evolution: an address delivered in Paris	Petr Alekseevich Kropotkin		q
-45927	Seets i' Paris	John Hartley		tu
-67264	La Comédie humaine - Volume 12. Scènes de la vie parisienne et scènes de la vie politique	Honoré de Balzac	fr	e
-75060	The American in Paris; vol. 2 of 2	John Sanderson		t
-42659	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 8/8)	J. B. de Saint-Victor	fr	h
-18327	The Cockaynes in Paris; Or, 'Gone abroad'	Blanchard Jerrold		+u
-43567	Souvenirs de mon dernier voyage à Paris (1795)	Jacques-Henri Meister	fr	h
-19912	The Insurrection in Paris	Davy		hz
-10963	The Grip of Desire: The Story of a Parish-Priest	Hector France		+
-33805	The Mysteries of Paris, illustrated with etchings, Vol. 6	Eugène Sue		e
-9975	Paris War Days: Diary of an American	Charles Inman Barnard		bh
-58244	La Comédie humaine - Volume 10. Scènes de la vie parisienne - Tome 02	Honoré de Balzac	fr	
-59327	Paris Anecdote	A. Privat d'Anglemont	fr	y
-64202	Les mariages de Paris	Edmond About	fr	+
-34451	Paris	Émile Zola	fr	
-54386	Paris en América	Édouard Laboulaye	es	u
-39130	Dr. Grenfell's Parish: The Deep Sea Fisherman	Norman Duncan		bh
-74631	Paris: or, the future of war	Basil Henry Liddell Hart		!
-33801	The Mysteries of Paris, illustrated with etchings, Vol. 2	Eugène Sue		
-18922	Les mystères de Paris, Tome II	Eugène Sue	fr	+e
-35054	Les Rues de Paris, tome troisième	Bathild Bouniol	fr	bh
-17281	Les loups de Paris I. Le club des morts	Jules Lermina	fr	+h
-22266	Paris nouveau et Paris futur	Victor Fournel	fr	hj
-61738	Les espionnes à Paris	Émile Massard	fr	bhz
-60551	La Comédie humaine - Volume 11. Scènes de la vie parisienne - Tome 03	Honoré de Balzac	fr	
-75206	Le livre commode des adresses de Paris pour 1692, tome 2/2	Monsieur de Blégny	fr	+h
-8553	The Seaboard Parish Volume 3	George MacDonald		+
-55855	Un hollandais à Paris en 1891: Sensations de littérature et d'art	W. G. C. Byvanck	fr	hjt
-76221	De Paris à Pékin par terre: Sibérie-Mongolie	Victor Meignan	fr	t
-49113	Is the Vicar of Brompton a Tractarian? A Question for the Parishioners	Arthur Ellis		hr
-4954	Laicus; Or, the Experiences of a Layman in a Country Parish.	Lyman Abbott		+r
-73516	The Marchioness of Brinvilliers, the poisoner of the seventeenth century: A romance of old Paris	Albert Smith		hl
-37453	The Barber of Paris	Paul de Kock		h
-32703	The Making of a Country Parish: A Story	Harlow S. Mills		hr
-44054	Histoire des salons de Paris (Tome 4/6)	Laure Junot Abrantès	fr	h
-9164	The Three Cities Trilogy: Paris, Volume 1	Émile Zola		
-12324	The Elizabethan Parish in its Ecclesiastical and Financial Aspects	Sedley Lynch Ware		h
-41970	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 5/8)	J. B. de Saint-Victor	fr	h
-36894	Les esclaves de Paris	Emile Gaboriau	fr	
-70778	Un pari de milliardaires et autres nouvelles	Mark Twain	fr	uy
-35488	The Road to Paris: A Story of Adventure	Robert Neilson Stephens		ah
-56351	Parizina	George Gordon Byron Byron	eo	lo
-33802	The Mysteries of Paris, illustrated with etchings, Vol. 3	Eugène Sue		
-54323	Paris: A Sketch Book	Eugène Béjot		jt
-56412	Seventeen Years in Paris: A Chaplain's Story	H. E. Noyes		bhr
-10774	Récits d'un soldat: Une armée prisonnière; Une campagne devant Paris	Amédée Achard	fr	+hz
-65859	The Architecture of the North Louisiana River Parishes, Volume 1: Ouachita Parish	Louisiana Tech University. Department of Architecture		hj
-39880	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 1/8)	J. B. de Saint-Victor	fr	hj
-50709	Fromont nuorempi ja Risler vanhempi: Parisin tapoja	Alphonse Daudet	fi	
-8552	The Seaboard Parish Volume 2	George MacDonald		r
-56918	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 3/8)	J. B. de Saint-Victor	fr	h
-33804	The Mysteries of Paris, illustrated with etchings, Vol. 5	Eugène Sue		e
-52272	Two Sermons Preached in the Parish Church of Nonington, Kent, January 17, 1864	Herbert James and Edward Hoare		br
-7268	Monsieur Bergeret à Paris: Histoire Contemporaine	Anatole France	fr	
-31746	Les rues de Paris, tome premier	Bathild Bouniol	fr	bh
-18920	Projet de restauration de Notre-Dame de Paris	Jean Baptiste Antoine Lassus and Eugène-Emmanuel Viollet-le-Duc	fr	hj
-18034	Les loups de Paris II. Les assises rouges	Jules Lermina	fr	+e
-18923	Les mystères de Paris, Tome III	Eugène Sue	fr	+
-33803	The Mysteries of Paris, illustrated with etchings, Vol. 4	Eugène Sue		
-29448	Pariah Planet	Murray Leinster		!x
-18925	Les mystères de Paris, Tome V	Eugène Sue	fr	+e
-65266	Les Rues de Paris, tome deuxième	Bathild Bouniol	fr	bh
-30582	Atar-Gull, Un Corsaire, Le Parisien en Mer, Voyages et Aventures sur Mer de Narcisse Gelin.	Eugène Sue	fr	ah
-7075	The Idol of Paris	Sarah Bernhardt		+
-9168	The Three Cities Trilogy: Paris, Volume 5	Émile Zola		
-31117	Le chanteur parisien	Louis Ange Pitou	fr	bo
-20304	A Trip to Paris in July and August 1792	Richard Twiss		ht
-31042	A travers Paris	Crafty	fr	u
-9166	The Three Cities Trilogy: Paris, Volume 3	Émile Zola		
-16848	Numa Roumestan: Moeurs Parisiennes	Alphonse Daudet	fr	
-70264	Women as army surgeons: Being the history of the Women's Hospital Corps in Paris, Wimereux and Endell Street…	Flora Murray		bhz
-62223	Plain Parochial Sermons, preached in the Parish Church of Bolton-le-Moors	James Slade		r
-72601	A rough sketch of modern Paris: or, Letters on society, manners, public curiosities, and amusements, in that…	J. G. Lemaistre		ht
-15760	The Forest of Swords: A Story of Paris and the Marne	Joseph A. Altsheler		+ah
-18924	Les mystères de Paris, Tome IV	Eugène Sue	fr	+
-48917	Florens Abentheuer in Afrika, und ihre Heimkehr nach Paris. Erster Band.	Julius von Voss	de	a
-5731	Patty in Paris	Carolyn Wells		c
-62106	Le gibet de Montfaucon (étude sur le vieux Paris)	Firmin Maillard	fr	h
-70675	Chicago by day and night: the pleasure seeker's guide to the Paris of America	Harold R. Vynne		t
-13597	A Tale of a Lonely Parish	F. Marion Crawford		+
-9167	The Three Cities Trilogy: Paris, Volume 4	Émile Zola		
-61458	Jehan de Paris	J. Renouvier	fr	bhj
-27100	Historia de una parisiense	Octave Feuillet	es	
-75059	The American in Paris; vol. 1 of 2	John Sanderson		t
-60635	Les Parisiennes d'à présent	Georges Montorgueil	fr	
-15434	En Kabylie: Voyage d'une Parisienne au Djurjura	J. Vilbort	fr	at
-50870	Briefe aus Frankfurt und Paris 1848-1849 (1/2)	Friedrich von Raumer	de	bh
-5208	The Parish Register	George Crabbe		o
-8520	Voyage d'un Habitant de la Lune à Paris à la Fin du XVIIIe Siècle	Pierre Gallet	fr	ux
-60194	Echos de Pariz	Eça de Queirós	pt	u
-9165	The Three Cities Trilogy: Paris, Volume 2	Émile Zola		h
-73210	Les Parisiens peints par un Chinois	Ki-tong Tcheng	fr	t
-43559	Fifth Report of the Vestry of the Parish of Chelsea in the County of Middlesex, Appointed Under the Metropolis…	Charles Lahee		h
-60106	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 6/8)	J. B. de Saint-Victor	fr	h
-12605	Parish Papers	Norman Macleod		r
-34101	A Bilateral Division of the Parietal Bone in a Chimpanzee; with a Special Reference to the Oblique Sutures in…	Aleš Hrdlička		s
-60594	Paris romantique: Voyage en France de Mrs. Trollope (Avril-Juin 1835)	Frances Milton Trollope	fr	t
-7743	The Parisians — Volume 07	Edward Bulwer Lytton Lytton		h
-34422	Lautrec; ou, Quinze ans de mœurs Parisiennes, 1885-1900	Gustave Coquiot	fr	bhj
-70989	A vol de vélo: De Paris à Vienne	Édouard de Perrodil	fr	at
-3998	An Attic Philosopher in Paris — Volume 3	Émile Souvestre		q
-17432	Van Peking naar Parijs per auto	Luigi Barzini and Scipione Borghese	nl	at
-8551	The Seaboard Parish Volume 1	George MacDonald		
-68613	How to write the history of a parish	J. Charles Cox		h
-54758	Briefe aus Frankfurt und Paris 1848-1849 (2/2)	Friedrich von Raumer	de	h
-71737	Voyage d'une Parisienne dans l'Himalaya occidental	Marie de Ujfalvy-Bourdon	fr	t
-65573	The Smithport Landing Site: An Alto Focus Component in De Soto Parish, Louisiana	Clarence H. Webb		!h
-48918	Florens Abentheuer in Afrika, und ihre Heimkehr nach Paris. Zweiter Band.	Julius von Voss	de	+h
-65340	De drie steden: Parijs	Émile Zola	nl	
-7741	The Parisians — Volume 05	Edward Bulwer Lytton Lytton		
-60355	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 7/8)	J. B. de Saint-Victor	fr	h
-53862	Loughton, Essex: A brief account of the Manor and Parish	William Chapman Waller		h
-7740	The Parisians — Volume 04	Edward Bulwer Lytton Lytton		l
-34871	The Englishman from Paris	Arthur Murphy		dhu
-61700	El Tratado de París	Eugenio Montero Ríos	es	h
-3997	An Attic Philosopher in Paris — Volume 2	Émile Souvestre		q
-78828	Queen of the jesters, and her strange adventures in old Paris	Max Pemberton		
-67031	A Letter to the Parishioners of Fulham	R. G. Baker		h
-6448	Mysteries of Paris — Volume 03	Eugène Sue		e
-17853	Ricordi di Parigi	Edmondo De Amicis	it	t
-38581	Nach Paris! Roman	Louis Dumur	fr	h
-7737	The Parisians — Volume 01	Edward Bulwer Lytton Lytton		h
-41946	Report of the Several Works Connected with the Draining, Paving & Lighting the Parish of Saint Mary Abbotts…	James Broadbridge		h
-43889	La Coupe; Lupo Liverani; Le Toast; Garnier; Le Contrebandier; La Rêverie à Paris	George Sand	fr	fvx
-64909	Les caravanes d'un chirurgien d'ambulances pendant le siége de Paris et sous la commune	Désiré Joseph Joulin	fr	h
-17252	Le sergent Renaud: Aventures parisiennes	Pierre Sales	fr	+
-20371	Le catalogue des livres censurez par la faculté de theologie de Paris	Université de Paris. Faculté de théologie	la	h
-6602	Mysteries of Paris — Volume 02	Eugène Sue		+
-30696	Vingt années de Paris	André Gill	fr	
-63787	The Purple Pariah	Byron Tustin		+x
-77519	La Comédie humaine - Volume 18: Scènes de la vie parisienne – Scènes de la vie politique – Scènes de la vie de…	Honoré de Balzac	fr	
-59724	The Baritone's Parish; or, "All Things to All Men"	James M. Ludlow		+
-7747	The Parisians — Volume 11	Edward Bulwer Lytton Lytton		
-62016	Acts of 30° & 43° Geo. III. relating to a district in the Parish of Saint Luke, Chelsea, called Hans Town	Great Britain		h
-7744	The Parisians — Volume 08	Edward Bulwer Lytton Lytton		h
-60924	Paris tel qu'il est	Jules Noriac	fr	u
-72010	Echo de Paris	Laurence Housman		!d
-7584	Widger's Quotes and Images from An Attic Philosopher in Paris by Émile Souvestre	Émile Souvestre		!q
-13189	Le gorille: roman parisien	Oscar Méténier	fr	a
-62538	La leggenda di Saladino	Gaston Bruno Paulin Paris	it	fhv
-50741	Parittomat: Huvinäytelmä yhdessä näytöksessä	Maria Ramstedt	fi	du
-7748	The Parisians — Volume 12	Edward Bulwer Lytton Lytton		h
-7742	The Parisians — Volume 06	Edward Bulwer Lytton Lytton		
-7746	The Parisians — Volume 10	Edward Bulwer Lytton Lytton		h
-55438	Olavi Maununpoika Pariisissa ja Suomalaisten opinkäynti ulkomailla keski-aialla	Yrjö Sakari Yrjö-Koskinen	fi	h
-73191	La Turque: roman parisien	Eugène Montfort	fr	+
-15811	Le serment des hommes rouges: Aventures d'un enfant de Paris	Ponson du Terrail	fr	+ah
-66501	Ravachol und die Pariser Anarchisten	Arthur Holitscher	de	h
-7738	The Parisians — Volume 02	Edward Bulwer Lytton Lytton		
-57921	The Man with the Iron Hand	John Carl Parish		ah
-78623	Craft-guilds of the thirteenth century in Paris	Fred B. Millett		!
-36073	The Poll for an Assistant Minister for the Parish of St. Peter Mancroft, Norwich			h
-36468	Voyage d'un jeune grec à Paris (Vol. 1 of 2)	Hippolyte Mazier du Heaume	fr	t
-17915	Les parisiennes de Paris	Théodore Faullain de Banville	fr	
-35741	Kunstenaarsleven te Parijs: Roman uit het Bohème-leven	Henri Murger	nl	l
-64084	Les demoiselles Goubert: mœurs de Paris	Jean Moréas and Paul Adam	fr	
-67236	Lord Lister No. 0008: In de Catacomben van Parijs	Kurt Matull and Theo von Blankensee	nl	ae
-69266	Jaakkoo lähti Pariisihi...: Kuvaus Pariisin olympialaiskisoista v. 1924	Jaakko Ikola	fi	h
-69400	Gay life in Paris: how life is enjoyed by the people of that great metropolis			h
-7745	The Parisians — Volume 09	Edward Bulwer Lytton Lytton		l
-66324	Pariah	Stephen Marlowe		+!x
-71102	Taiteilijan avioliitto: Pariisilaisia kuvia	Alphonse Daudet	fi	
-69325	Lord Lister No. 0016: Bij de Parijsche Apachen	Theo von Blankensee and others	nl	!e
-62222	Remarks upon the proposed destruction of the tower of the Parish Church of St. John, Hampstead	George Gilbert Scott		hj
-64016	A Paris pair; Their day's doings	Beatrice Bradshaw Brown		+c
-17828	Excelsior: Roman parisien	Léonce de Larmandie	fr	
-58959	Jean-Christophe Pariisissa I	Romain Rolland	fi	
-7739	The Parisians — Volume 03	Edward Bulwer Lytton Lytton		
-58679	A Parisian Sultana, Vol. 3 (of 3)	Adolphe Belot		a
-58986	Jean-Christophe Pariisissa II	Romain Rolland	fi	
-73045	Onnellinen pari	Emilie Flygare-Carlén	fi	
-76064	A párizsi regény	Dezső Szomory	hu	
-58678	A Parisian Sultana, Vol. 2 (of 3)	Adolphe Belot		al
-58677	A Parisian Sultana, Vol. 1 (of 3)	Adolphe Belot		a
-59027	Jean-Christophe Pariisissa III	Romain Rolland	fi	
-9186	Nathan der Weise: Ein Dramatisches Gedicht, in fünf Aufzügen	Gotthold Ephraim Lessing	de	+d
-23679	Baumeister Solneß: Schauspiel in drei Aufzügen	Henrik Ibsen	de	+d
-2188	Die Aufzeichnungen des Malte Laurids Brigge	Rainer Maria Rilke	de	
-22159	Gespenster: Ein Familiendrama in drei Aufzügen	Henrik Ibsen	de	+d
-52892	Die Familie Selicke: Drama in drei Aufzügen	Arno Holz and Johannes Schlaf	de	+d
-36997	Rosmersholm: Schauspiel in vier Aufzügen	Henrik Ibsen	de	+d
-22494	Der Bär: Groteske in einem Aufzug	Anton Pavlovich Chekhov	de	+du
-22493	Ein Heiratsantrag: Scherz in einem Aufzug	Anton Pavlovich Chekhov	de	+du
-52605	Eine langweilige Geschichte: Aus den Aufzeichnungen eines alten Mannes	Anton Pavlovich Chekhov	de	
-53846	Briefe, Aufzeichnungen und Aphorismen. Zweiter Band	Franz Marc	de	bj
-53845	Briefe, Aufzeichnungen und Aphorismen. Erster Band	Franz Marc	de	bh
-44386	Das Liebeskonzil: Eine Himmels-Tragödie in fünf Aufzügen	Oskar Panizza	de	d
-9369	Der junge Gelehrte: Ein Lustspiel in drei Aufzügen	Gotthold Ephraim Lessing	de	+du
-52486	Adelina; oder, Der Abschied vom neunzehnten Lebensjahre. Aufzeichnungen	Bohuslav Kokoschka	de	+!
-43687	Theophano: Oper in drei Aufzügen	Paul Graener and Otto Anthes	de	+dh
-44246	Chitra: Ein Spiel in einem Aufzug	Rabindranath Tagore	de	+!dfv
-64449	Kurgast: Aufzeichnungen von einer Badener Kur	Hermann Hesse	de	!b
-49248	Balboa: Ein Trauerspiel in fünf Aufzügen	Heinrich Joseph von Collin	de	+dh
-52295	Auch ich, auch du: Aufzeichnungen eines Irren.	Hans Siemsen	de	+!
-9062	Sappho: Ein Trauerspiel in fünf Aufzügen	Franz Grillparzer	de	+d
-67250	Das Licht leuchtet in der Finsternis: Drama in vier Aufzügen	Leo Tolstoy	de	+d
-50530	Die Wupper: Schauspiel in 5 Aufzügen	Else Lasker-Schüler	de	+d
-67394	Der Landjunker: Lustspiel in fünf Aufzügen	D. I. Fonvizin	de	+du
-8568	Des Meeres und der Liebe Wellen: Trauerspiel in fünf Aufzügen	Franz Grillparzer	de	+d
-64509	Die Uhr; Aufzeichnungen eines Hagestolzen	Karl Frenzel	de	
-77208	Aufzählung und Beschreibung der Acacien-Arten des Nilgebiets	Georg August Schweinfurth	de	
-77667	Der Teufelsschlosser: Dramatisches Gedicht in 3 Aufzügen mit Anlehnung an die Wiener Stock-im-Eisen-Sage	Adele Gaus-Bachmann	de	
-57079	Herrn Dames Aufzeichnungen: oder, Begebenheiten aus einem merkwürdigen Stadtteil	Franziska Reventlow	de	
-77971	Gesänge zu der Oper Der Bergsturz bey Goldau: in drey Aufzüge		de	
-22480	The Prussian Officer	D. H. Lawrence		+y
-8914	England, My England	D. H. Lawrence		+y
-25802	Ruth Fielding on the St. Lawrence; Or, The Queer Old Man of the Thousand Islands	Alice B. Emerson		+ac
-24784	The Royal Pawn of Venice	Lawrence Turnbull		hl
-24250	Lecturas fáciles con ejercicios	Lawrence A. Wilkins and Max Aaron Luria	es	
-74014	Lawrence and the Arabs	Robert Graves		!bhz
-4520	Aaron's Rod	D. H. Lawrence		+
-54058	Love Poems and Others	D. H. Lawrence		+o
-23727	The Lost Girl	D. H. Lawrence		+l
-61428	With Lawrence in Arabia	Lowell Thomas		!bhz
-60547	Studies in Classic American Literature	D. H. Lawrence		
-26482	Madeline Payne, the Detective's Daughter	Lawrence L. Lynch		+el
-20654	Fantasia of the Unconscious	D. H. Lawrence		pq
-22726	New Poems	D. H. Lawrence		o
-60337	Birds, Beasts and Flowers	D. H. Lawrence		o
-29263	The Autobiography of Sergeant William Lawrence	William Lawrence		bhz
-57063	Stories of Symphonic Music	Lawrence Gilman		j
-22531	Amores: Poems	D. H. Lawrence		o
-19694	A Smaller History of Rome	William Smith and Eugene Lawrence		h
-37206	Sea and Sardinia	D. H. Lawrence		+t
-16488	Debussy's Pelléas et Mélisande	Lawrence Gilman		j
-9497	Twilight in Italy	D. H. Lawrence		+t
-73691	Reflections on the death of a porcupine and other essays	D. H. Lawrence		q
-52101	Much Ado About Something	C. E. Lawrence		x
-9847	Bacon is Shake-Speare	Edwin Durning-Lawrence		h
-38561	The White Peacock	D. H. Lawrence		+
-34471	The Government of England (Vol. I)	A. Lawrence Lowell		h
-40890	Diary of an Enlisted Man	Lawrence Van Alstyne		+bhz
-53815	Elizabeth Ann's Houseboat	Josephine Lawrence		+!ac
-42623	Camping on the St. Lawrence; Or, On the Trail of the Early Discoverers	Everett T. Tomlinson		ach
-14109	Edward MacDowell: A Study	Lawrence Gilman		bj
-47050	The Slavery Question	John Lawrence		h
-51900	Biography of Percival Lowell	A. Lawrence Lowell		b
-53278	Lord Lawrence	Richard Carnac Temple		bh
-20620	Rosemary	Josephine Lawrence		+!c
-57813	How to Master the Spoken Word	Edwin Gordon Lawrence		
-33397	LRL Accelerators, The 184-Inch Synchrocyclotron	Lawrence Radiation Laboratory		s
-42431	Lawrence	S. L. Bensusan		!bj
-36252	Sounding the Ocean of Air	Abbott Lawrence Rotch		s
-9498	The Trespasser	D. H. Lawrence		+l
-38933	By Canadian Streams	Lawrence J. Burpee		ht
-30804	Applied design for printers: A handbook of the principles of arrangement, with brief comment on the periods of…	Harry Lawrence Gage		!j
-42522	Extracts from the Diary and Correspondence of the Late Amos Lawrence; with a brief account of some incidents…	Amos Lawrence		bh
-47425	The Shakespeare Myth	Edwin Durning-Lawrence		
-48195	A Report upon the Mollusk Fisheries of Massachusetts	Massachusetts. Commissioners on Fisheries and Game and David Lawrence Belding		!s
-22734	Bay: A Book of Poems	D. H. Lawrence		o
-53245	Little Dramas for Primary Grades	Ada M. Skinner and Lillian Nixon Lawrence		+cd
-17084	Guy Livingstone; or, 'Thorough'	George A. Lawrence		a
-23394	Look! We Have Come Through!	D. H. Lawrence		o
-38888	Out of a Labyrinth	Lawrence L. Lynch		+e
-4216	Touch and Go: A Play in Three Acts	D. H. Lawrence		+d
-22390	Prince or Chauffeur? A Story of Newport	Lawrence Perry		+l
-38718	Lawrence Clavering	A. E. W. Mason		l
-55877	The Widowing of Mrs. Holroyd: A Drama in Three Acts	D. H. Lawrence		+d
-51600	The Border Boys Along the St. Lawrence	John Henry Goldfrap		+ac
-38450	The Six River Motor Boat Boys on the St. Lawrence; Or, The Lost Channel	Harry Gordon		+ac
-63000	The Boy in the Bush	D. H. Lawrence and M. L. Skinner		+
-22475	Tortoises	D. H. Lawrence		o
-70352	Sir Christopher Wren: Scientist, scholar and architect	Lawrence Weaver		bhjms
-73677	The Plumed Serpent	D. H. Lawrence		+
-38268	Aspects of Modern Opera: Estimates and Inquiries	Lawrence Gilman		j
-69219	Psychoanalysis and the unconscious	D. H. Lawrence		pq
-10455	A Golden Book of Venice	Lawrence Turnbull		hl
-53128	The Indian Council in the Valley of the Walla-Walla. 1855	Lawrence Kip		h
-18676	Our Navy in the War	Lawrence Perry		hz
-4784	Brother and Sister	Josephine Lawrence		+!c
-70398	A bibliography of the writings of D. H. Lawrence	Edward D. McDonald		
-21074	Afloat on the Flood	Lawrence J. Leslie		ac
-30145	Pathfinders of the Great Plains: A Chronicle of La Vérendrye and his Sons	Lawrence J. Burpee		bh
-24328	The Basis of Early Christian Theism	Lawrence Thomas Cole		hqr
-25041	Humour of the North	Lawrence J. Burpee		uy
-29670	Against Odds: A Detective Story	Lawrence L. Lynch		e
-67190	The Asbestos Society of Sinners: detailing the diversions of Dives and others on the playground of Pluto, with…	Lawrence Daniel Fogg		fuv
-7143	The Strange Cabin on Catamount Island	Lawrence J. Leslie		ac
-59848	Kangaroo	D. H. Lawrence		+
-19121	Sword and Gown: A Novel	George A. Lawrence		
-36249	Among the Canadian Alps	Lawrence J. Burpee		hnt
-21908	Chums of the Camp Fire	Lawrence J. Leslie		ac
-67915	Sun	D. H. Lawrence		+
-22477	Wintry Peacock	D. H. Lawrence		+y
-29684	Prefaces to Terence's Comedies and Plautus's Comedies (1694)	Lawrence Echard		d
-10211	At Whispering Pine Lodge	Lawrence J. Leslie		ac
-77641	Mornings in Mexico	D. H. Lawrence		
-9649	With Trapper Jim in the North Woods	Lawrence J. Leslie		+ac
-13756	Story of Chester Lawrence	Nephi Anderson		+
-56389	Jules of the great heart: "free" trapper and outlaw in the Hudson Bay region in the early days	Lawrence Mott		+a
-35728	Motor Boat Boys on the St. Lawrence	Louis Arundel		+ac
-32554	History of the Kentucky Derby, 1875-1921	John Lawrence O'Connor		h
-34616	Barren Honour: A Novel	George A. Lawrence		h
-26533	Rainbow Hill	Josephine Lawrence		+!c
-19705	Border and Bastille	George A. Lawrence		ht
-29045	From the St. Lawrence to the Yser with the 1st Canadian brigade	Frederic C. Curry		!hz
-35304	The Last Stroke: A Detective Story	Lawrence L. Lynch		+e
-7257	Reflections and Comments 1865-1895	Edwin Lawrence Godkin		
-6915	In Camp on the Big Sunflower	Lawrence J. Leslie		+ac
-16742	Dan Merrithew	Lawrence Perry		+a
-32912	Into the Unknown: A Romance of South Africa	Lawrence Fletcher		al
-69208	Sir Lawrence Alma Tadema	Helen Zimmern		bj
-67070	The Last Laugh	D. H. Lawrence		+y
-32909	Zero the Slaver: A Romance of Equatorial Africa	Lawrence Fletcher		ae
-36366	Dangerous Ground; or, The Rival Detectives	Lawrence L. Lynch		+e
-68887	Bishop Joseph Blount Cheshire: His Life and Work	Lawrence Foushee London		!bhr
-59524	A Guide for the Dissection of the Dogfish (Squalus Acanthias)	Lawrence Edmonds Griffin		s
-66301	Horæ Nauseæ	Lawrence Peel		ou
-68088	Glad ghosts	D. H. Lawrence		+w
-78189	The virgin and the gipsy	D. H. Lawrence		
-60513	Rabbits Have Long Ears	Lawrence F. Willard		uxy
-31319	Ball's Bluff: An Episode and Its Consequences to Some of Us	Charles Lawrence Peirson		bhz
-61086	Matthew on Money	Lawrence Keister		r
-42708	Woman under Monasticism	Lina Eckenstein		h
-40457	Comparative Studies in Nursery Rhymes	Lina Eckenstein		fhv
-50390	A History of Sinai	Lina Eckenstein		h
-77560	The anatomy of the frog	Alexander Ecker		
-57404	Through the Casentino with Hints for the Traveller	Lina Eckenstein		ht
-4657	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 1	Richard Francis Burton		ht
-4658	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 2	Richard Francis Burton		ht
-68124	With the pilgrims to Mecca: The great pilgrimage of A.H. 1319; A.D. 1902	Hadji Khan and Wilfrid Sparroy		hrt
-44074	Meccania, the Super-State	Owen Gregory		ux
-67346	The Meccas of the World	Ruth Cranston		t
-12813	Quit Your Worrying!	George Wharton James		qr
-8554	Why Worry?	George Lincoln Walton		p
-34984	A Guide for the Study of Animals	Worrallo Whitney and others		ns
-13193	Supreme Personality: Fun in Living. A Doubt, Fear, and Worry Cure	Delmer Eugene Croft		p
-33335	Worrying Won't Win	Montague Glass		u
-20584	You Should Worry Says John Henry	George V. Hobart		u
-20416	The Annual Catalogue (1737)	John Worrall and William Warner		h
-62191	Hong Kong	Gene Gleason		!h
-47756	Voyage en automobile dans la Hongrie pittoresque	Pierre Marge	fr	
-30395	Essai historique sur l'origine des Hongrois	A. de Gérando	fr	h
-42826	Austria	Frederic Shoberl		h
-17595	Narrative of the Most Remarkable Events Which Occurred in and near Leipzig Immediately Before, During, and…	Frederic Shoberl		hz
-2890	Епопея на забравените	Ivan Minchov Vazov	bg	o
-14501	The Forest of Vazon			fhv
-46719	Het beleg en de verdediging van Haarlem, in 1572-1573 (deel 3 van 3)	J. van de Capelle	nl	hz
-41312	Het beleg en de verdediging van Haarlem, in 1572-1573 (deel 1 van 3)	J. van de Capelle	nl	hz
-39335	Histoire de France 1573-1598 (Volume 12/19)	Jules Michelet	fr	h
-46715	Het beleg en de verdediging van Haarlem, in 1572-1573 (deel 2 van 3)	J. van de Capelle	nl	h
-4821	The Rise of the Dutch Republic — Volume 20: 1573	John Lothrop Motley		hz
-4822	The Rise of the Dutch Republic — Volume 21: 1573-74	John Lothrop Motley		hz
-40185	Das unendliche Gespräch: Eine nächtliche Szene	Walter Hasenclever	de	+d
-68911	Szent Péter esernyője	Kálmán Mikszáth	hu	
-62041	Sienai Szent Katalin vőlegénye: Elbeszélések	Endre Nagy	hu	y
-62681	A szentlélek lovagja	Lajos Biró	hu	
-67196	Observations on the Terataspis grandis, Hall, the largest known trilobite	John Mason Clarke		s
-33809	Tratado metódico y práctico de Materia Médica y de Terapéutica, tomo primero	Alexis Espanet	es	
-55313	The Vanishing of Tera	Fergus Hume		+e
-29576	Tratado metódico y práctico de Materia Médica y de Terapéutica, tomo segundo	Alexis Espanet	es	
-65292	Teräshermoinen mies: Seikkailukertomus Villistä Lännestä	Kurt Lange	fi	a
-72209	A biographical memoir of the late Dr. Walter Oudney, Captain Hugh Clapperton, both of the Royal Navy, and…	Thomas Nelson		abh
-75136	La orfaneta de Menargues; o, Catalunya agonisant: Novela histórica	Antoni de Bofarull	ca	h
-54443	Hans excellens av Madagaskar	Anders Eje	sv	
-30277	A tanító / Pompei utolsó éje	Andor Kapos and Ákos Horváth	hu	d
-58397	Washington the Model of Character for American Youth	J. N. M'Jilton		chr
-61644	Salapoliisijuttu sekin y.m. kertomuksia	Mark Twain	fi	euy
-63674	La Glu	Jean Richepin	fr	+
+6674	Umbrellas and Their History	William Sangster		hj	
+31945	St. Peter's Umbrella: A Novel	Kálmán Mikszáth			
+9216	Beneath an Umbrella (From "Twice Told Tales")	Nathaniel Hawthorne			
+43754	Pictures in Umbria	Katharine S. Macquoid		t	3
+31267	Taxonomy of the Chipmunks, Eutamias quadrivittatus and Eutamias umbrinus	John A. White		ns	
+19122	Love Instigated: The Story of a Carved Ivory Umbrella Handle	Douglass Sherley		l	
+74672	Heath's French and English dictionary	Jean Louis de Lolme			4
+35550	Archimedes	Thomas Little Heath		bhm	
+19742	The Heather-Moon	C. N. Williamson and A. M. Williamson		l	
+11449	An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens	William Carey		hqr	
+28316	Bournemouth, Poole & Christchurch	Sidney Heath		hjt	
+76362	Africana; or, the heart of heathen Africa, Volume 1 (of 2): Native customs and beliefs	Duff Macdonald		r	
+43446	White Heather: A Novel (Volume 3 of 3)	William Black		l	
+60831	Between Heathenism and Christianity	Charles William Super and others		hqr	
+5642	Harry Heathcote of Gangoil: A Tale of Australian Bush-Life	Anthony Trollope		+	
+78610	Reflections on the motive power of heat: and on machines fitted to develop that power	Sadi Carnot and William Thomson Kelvin			
+45311	The Norwegian Fjords	A. Heaton Cooper		jt	8
+13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cr	
+55018	Good Times with the Juniors	Lilian M. Heath		+c	
+41826	Wild Heather	L. T. Meade		+cl	
+30290	Our Homeland Churches and How to Study Them	Sidney Heath		hjr	15
+34170	Heathen mythology, Illustrated by extracts from the most celebrated writers, both ancient and modern			fv	11
+46839	The Heart of Wessex	Sidney Heath		ht	
+43445	White Heather: A Novel (Volume 2 of 3)	William Black		l	
+46769	Flower o' the Heather: A Story of the Killing Times	Robert William MacKenna		+hl	
+39047	Nurse Heatherdale's Story	Mrs. Molesworth		+	
+33570	Bill the Minder	W. Heath Robinson		cfu	17
+39566	Curiosities of heat	Lyman Beecher Tefft		qrs	
+9155	Heather and Snow	George MacDonald		+	
+18750	Wandering Heath	Arthur Quiller-Couch		y	
+24635	Exeter	Sidney Heath		hj	
+13910	A Book of Exposition	Homer Heath Nugent			
+12818	Heathen Slaves and Christian Rulers	Elizabeth Wheeler Andrew and Katharine C. Bushnell		h	
+38169	The Heath Hover Mystery	Bertram Mitford		+e	
+27298	Marvel Carbureter and Heat Control				
+15706	Winchester	Sidney Heath		fhjv	
+70096	The heathery; or, A monograph of the genus Erica. vol. 6	Henry Cranke Andrews		jns	13
+43444	White Heather: A Novel (Volume 1 of 3)	William Black			
+58498	The Copernicus of Antiquity (Aristarchus of Samos)	Thomas Little Heath		hs	
+76363	Africana; or, the heart of heathen Africa, Volume 2 (of 2): Mission life	Duff Macdonald		hrt	
+64904	Some 'Frightful' War Pictures	W. Heath Robinson		hjuz	5
+28609	The Cornish Riviera	Sidney Heath		fhtv	
+38006	The Heatherford Fortune	Georgie Sheldon			
+69639	The heathery; or, A monograph of the genus Erica. vol. 1	Henry Cranke Andrews		ns	13
+72796	Jack Heaton, wireless operator	A. Frederick Collins		a	2
+72014	Coloured engravings of heaths; vol. 1	Henry Cranke Andrews		jns	22
+70072	Coloured engravings of heaths; vol. 4	Henry Cranke Andrews		jns	19
+70082	The heathery; or, A monograph of the genus Erica. vol. 3	Henry Cranke Andrews		jns	13
+76905	Sweden	Dudley Heathcote		!t	
+58270	Blue Jackets; or, The Adventures of J. Thompson, A.B., Among "the Heathen Chinee"	Edward Greey		a	
+78213	Shrapnel shell manufacture: A comprehensive treatise on the forging, machining, and heat-treatment of shells…	Douglas T. Hamilton			41
+36919	The Heart's Country	Mary Heaton Vorse		!	
+34535	Digby Heathcote: The Early Days of a Country Gentleman's Son and Heir	William Henry Giles Kingston		c	
+73043	Jack Heaton, gold seeker	A. Frederick Collins		a	4
+70078	The heathery; or, A monograph of the genus Erica. vol. 2	Henry Cranke Andrews		ns	13
+70085	The heathery; or, A monograph of the genus Erica. vol. 4	Henry Cranke Andrews		ns	13
+31676	Heathen Master Filcsik	Kálmán Mikszáth		y	
+71449	Meg of the heather	Evelyn R. Garratt		+l	
+70093	The heathery; or, A monograph of the genus Erica. vol. 5	Henry Cranke Andrews		ns	13
+70062	Coloured engravings of heaths; vol. 3	Henry Cranke Andrews		jns	19
+70045	Coloured engravings of heaths; vol. 2	Henry Cranke Andrews		jn	19
+78661	Heather's mistress	Amy Le Feuvre			3
+62152	Primrose Hill Park, Regent's Park, and Hampstead Heath	William Ray Smee		h	
+46675	Oliver Twist; or, The Parish Boy's Progress. Illustrated	Charles Dickens			12
+26450	The Story of Paris	Thomas Okey		h	9
+22956	Rollo in Paris	Jacob Abbott		act	
+42180	Parish Priests and Their People in the Middle Ages in England	Edward Lewes Cutts		h	11
+62502	Records, Historical and Antiquarian, of Parishes Round Horncastle	J. Conway Walter		h	
+63241	Medical Jurisprudence, Volume 1 (of 3)	John Ayrton Paris and J. S. M. Fonblanque			
+54182	Journal d'un bourgeois de Paris, 1405-1449		fr	h	
+62958	Pharmacologia	John Ayrton Paris			
+42647	Old and New Paris: Its History, Its People, and Its Places, v. 2	H. Sutherland Edwards		h	
+39302	The Memoirs of Jacques Casanova de Seingalt, Vol. II (of VI), "To Paris and Prison"	Giacomo Casanova		abl	
+46321	The spell of the heart of France: the towns, villages and châteaux about Paris	André Hallays		hjt	41
+39989	The Churches of Paris, from Clovis to Charles X	Sophia Beale		hj	32
+42722	Historic Paris	Jetta S. Wolff		hj	11
+10861	Paris under the Commune	John Leighton		hz	7
+42890	The Paris Sketch Book of Mr. M. A. Titmarsh; and the Irish Sketch Book	William Makepeace Thackeray		tu	11
+3996	An Attic Philosopher in Paris — Volume 1	Émile Souvestre		q	
+40488	The Story of an Ancient Parish: Breage with Germoe	H. R. Coulthard		h	5
+3899	Memoirs of the Court of St. Cloud (Being secret letters from a gentleman at Paris to a nobleman in London) —…	Lewis Goldsmith		bhz	
+27102	The Ground Plan of the English Parish Church	A. Hamilton Thompson		hj	
+15465	Parisian Points of View	Ludovic Halévy		+uy	
+71928	The gunsmith's manual: A complete handbook for the American gunsmith, being a practical guide to all branches…	J. Parish Stelle and Wm. B. Harrison		h	
+45336	Paris and Its Story	Thomas Okey		h	36
+72144	Survey of London, Volume 05 (of 14), the parish of St. Giles-in-the-Fields, part 2	William Edward Riley and George Laurence Gomme		hj	26
+42231	Old and New Paris: Its History, Its People, and Its Places, v. 1	H. Sutherland Edwards		h	48
+9169	The Three Cities Trilogy: Paris, Complete	Émile Zola			
+40865	Paris and the Social Revolution	Alvan F. Sanborn		!h	3
+24867	Dictionnaire complet de l'argot employé dans les Mystères de Paris		fr		
+75205	Le livre commode des adresses de Paris pour 1692, tome 1/2	Monsieur de Blégny	fr	+ht	
+2768	The Paris Sketch Book of Mr. M. A. Titmarsh	William Makepeace Thackeray		tu	
+56331	The Historical Growth of the English Parish Church	A. Hamilton Thompson		hj	5
+72534	Histoire des enseignes de Paris	Edouard Fournier	fr	hj	24
+30651	Paris from the Earliest Period to the Present Day; Volume 1	William Walton		h	15
+41914	The Stones of Paris in History and Letters, Volume 1 (of 2)	Benjamin Ellis Martin and Charlotte M. Martin		ht	3
+37937	A Wanderer in Paris	E. V. Lucas		t	4
+55860	La Comédie humaine - Volume 09. Scènes de la vie parisienne - Tome 01	Honoré de Balzac	fr		3
+67469	Paris de siècle en siècle	Albert Robida	fr	h	
+63830	Medical Jurisprudence, Volume 2 (of 3)	John Ayrton Paris and J. S. M. Fonblanque			
+1559	A Distinguished Provincial at Paris	Honoré de Balzac			
+61270	Poussières de Paris	Jean Lorrain	fr		
+45394	The Life of Sir Humphry Davy, Bart. LL.D., Volume 1 (of 2)	John Ayrton Paris		bs	
+8500	Plays: Comrades; Facing Death; Pariah; Easter	August Strindberg		+!d	
+19263	Diary of the Besieged Resident in Paris	Henry Du Pré Labouchere		bhz	
+45395	The Life of Sir Humphry Davy, Bart. LL.D., Volume 2 (of 2)	John Ayrton Paris		bhs	
+40293	Vie de Bohème: A Patch of Romantic Paris	Orlo Williams		hj	8
+78435	Murder in Paris	Alice Campbell		!	
+32343	An Englishman in Paris: Notes and Recollections	Albert D. Vandam		b	
+5053	Plays by August Strindberg: Creditors. Pariah.	August Strindberg		+d	
+49907	Paris	Grant Allen		hjt	
+71655	Mathematical Problems: Lecture delivered before the International Congress of Mathematicians at Paris in 1900	David Hilbert		!	
+56919	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 4/8)	J. B. de Saint-Victor	fr	h	
+50495	Bohemian Paris of To-day	W. C. Morrow and Edward Cucuel		hjtu	21
+55116	Paris Nights, and Other Impressions of Places and People	Arnold Bennett		t	4
+42367	The Stones of Paris in History and Letters, Volume 2 (of 2)	Benjamin Ellis Martin and Charlotte M. Martin		h	2
+32888	Paris, From the Earliest Period to the Present Day; Volume 2	William Walton		h	18
+26007	From Paris to New York by Land	Harry De Windt		at	
+8562	The Seaboard Parish, Complete	George MacDonald			
+1496	Massacre at Paris	Christopher Marlowe		+dh	
+48373	From Paris to Pekin over Siberian Snows	Victor Meignan		at	3
+47499	Philosophy in Sport Made Science in Earnest	John Ayrton Paris		cs	
+59052	Fata Morgana: A Romance of Art Student Life in Paris	J. André Castaigne		+al	3
+8998	Paris as It Was and as It Is	Francis William Blagdon		ht	
+50974	Le crime et la débauche à Paris; Le divorce	Charles Desmaze	fr	h	
+40292	Paris Vistas	Helen Davenport Gibbons		+!bt	4
+18727	Histoire de Paris depuis le temps des Gaulois jusqu'à nos jours - II	Théophile Lavallée	fr	h	
+18865	Histoire de Paris depuis le temps des Gaulois jusqu'à nos jours - I	Théophile Lavallée	fr	h	
+47169	Buenos Ayres and the Provinces of the Rio de La Plata	Woodbine Parish		h	
+3999	An Attic Philosopher in Paris — Complete	Émile Souvestre		q	
+49414	Monsieur Bergeret in Paris	Anatole France		!	
+1310	The Annals of the Parish	John Galt			6
+13363	The Parish Clerk	P. H. Ditchfield		h	
+64454	Illuminated illustrations of Froissart; Selected from the ms. in the Bibliothèque royale, Paris, and from…	Jean Froissart		hjz	7
+17760	How to Enjoy Paris in 1842	Francis Hervé		t	
+33800	The Mysteries of Paris, illustrated with etchings, Vol. 1	Eugène Sue		e	
+48685	Spinster of This Parish	W. B. Maxwell		+	
+43216	Zut, and Other Parisians	Guy Wetmore Carryl		uy	
+39331	Histoire des salons de Paris (Tome 1/6)	Laure Junot Abrantès	fr	h	
+73543	Parish life in mediæval England	Francis Aidan Gasquet		h	8
+24452	Nights: Rome, Venice, in the Aesthetic Eighties; London, Paris, in the Fighting Nineties	Elizabeth Robins Pennell		bhjt	
+46893	How Paris Amuses Itself	F. Berkeley Smith		t	3
+52706	About Paris	Richard Harding Davis		tu	
+46932	Voyage en Orient, Volume 2: Les nuits du Ramazan; De Paris à Cythère; Lorely	Gérard de Nerval	fr	t	
+40306	Nooks & Corners of Old Paris	Georges Cain		ht	5
+44664	Histoire des salons de Paris (Tome 5/6)	Laure Junot Abrantès	fr	h	
+6405	John Keble's Parishes: A History of Hursley and Otterbourne	Charlotte M. Yonge		h	5
+8149	Jean-Christophe in Paris: The Market-Place, Antoinette, the House	Romain Rolland			
+46759	Philosophic Nights in Paris	Remy de Gourmont		q	
+54493	The Dungeons of Old Paris	Tighe Hopkins		h	
+41121	Histoire des salons de Paris (Tome 2/6)	Laure Junot Abrantès	fr	h	
+19588	La poste par pigeons voyageurs: Souvenir du siége de Paris	Prudent René-Patrice Dagron	fr	hz	
+44676	Histoire des salons de Paris (Tome 6/6)	Laure Junot Abrantès	fr	h	
+2961	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 11: Paris and Holland	Giacomo Casanova		b	
+40335	The Bath Keepers; Or, Paris in Those Days, v.1	Paul de Kock		h	
+18921	Les mystères de Paris, Tome I	Eugène Sue	fr	+e	
+60213	Notre Dame de Paris	Charles Hiatt		hj	4
+63570	Twenty Centuries of Paris	Mabell S. C. Smith		h	10
+53930	Parisiana	Rubén Darío	es	bh	3
+64926	Medical Jurisprudence, Volume 3 (of 3)	John Ayrton Paris and J. S. M. Fonblanque			
+51790	Pariisin Notre-Dame 1482	Victor Hugo	fi	!h	
+64721	Les grandes chroniques de France (6/6)	Paulin Paris	fr	h	
+53736	The Fighting Retreat To Paris	Roger Ingpen		hz	
+16943	Paris: With Pen and Pencil	D. W. Bartlett		ht	
+6470	Le Ventre de Paris	Émile Zola	fr		
+38997	Paris and the Parisians in 1835 (Vol. 1)	Frances Milton Trollope		ht	
+42663	Histoire des salons de Paris (Tome 3/6)	Laure Junot Abrantès	fr	h	
+10325	The Gospel of the Pentateuch: A Set of Parish Sermons	Charles Kingsley		r	
+47798	Peking-Paris im Automobil	Luigi Barzini	de	aht	11
+7929	Parisians in the Country	Honoré de Balzac			
+11038	En ballon! Pendant le siege de Paris	Gaston Tissandier	fr	hz	
+39710	Paris and the Parisians in 1835 (Vol. 2)	Frances Milton Trollope		ht	
+8150	A Street of Paris and Its Inhabitant	Honoré de Balzac		+	
+2956	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 06: Paris	Giacomo Casanova		abh	
+35125	Dumas' Paris	M. F. Mansfield		bh	3
+45810	Over Periscope Pond: Letters from two American girls in Paris October 1916-January 1918	Esther Sayles Root and Marjorie Crocker		!bh	
+40518	The Bath Keepers; Or, Paris in Those Days, v.2	Paul de Kock			
+8734	East of Paris: Sketches in the Gâtinais, Bourbonnais, and Champagne	Matilda Betham-Edwards		t	
+2962	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 12: Return to Paris	Giacomo Casanova		bh	
+67853	Paris de siècle en siècle: Le Cœur de Paris — Splendeurs et souvenirs	Albert Robida	fr	hj	28
+47233	Dr. Stearns's Tour from London to Paris	Samuel Stearns		hqt	
+39921	Les vrais mystères de Paris	Eugène François Vidocq	fr	e	
+56072	La vie privée d'autrefois; Arts et métiers, modes, moeurs, usages des parisiens du XIIe au XVIIIe siècle. Les…	Alfred Franklin	fr	+h	
+59365	Études sur l'industrie et la classe industrielle à Paris au XIIIe et au XIVe siècle	Gustave Fagniez	fr	h	
+7749	The Parisians — Complete	Edward Bulwer Lytton Lytton			
+2969	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 19: Back Again to Paris	Giacomo Casanova		bh	
+61357	Coins de Paris	Georges Cain	fr	hjt	3
+20296	The stranger in France: or, a tour from Devonshire to Paris illustrated by engravings in aqua tint of sketches…	John Carr		ht	
+12527	Kimono	John Paris		l	
+71445	Notre-Dame de Paris - Tome 2	Victor Hugo	fr	+h	
+55430	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 2/8)	J. B. de Saint-Victor	fr	h	
+15046	Un paseo por Paris, retratos al natural	Roque Barcia	es	t	
+48116	A Guide to the Mount's Bay and the Land's End	John Ayrton Paris		hnt	
+31104	The place of anarchism in socialistic evolution: an address delivered in Paris	Petr Alekseevich Kropotkin		q	
+45927	Seets i' Paris	John Hartley		tu	
+67264	La Comédie humaine - Volume 12. Scènes de la vie parisienne et scènes de la vie politique	Honoré de Balzac	fr	e	2
+75060	The American in Paris; vol. 2 of 2	John Sanderson		t	
+42659	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 8/8)	J. B. de Saint-Victor	fr	h	
+18327	The Cockaynes in Paris; Or, 'Gone abroad'	Blanchard Jerrold		+u	
+43567	Souvenirs de mon dernier voyage à Paris (1795)	Jacques-Henri Meister	fr	h	
+19912	The Insurrection in Paris	Davy		hz	
+10963	The Grip of Desire: The Story of a Parish-Priest	Hector France		+	
+33805	The Mysteries of Paris, illustrated with etchings, Vol. 6	Eugène Sue		e	
+9975	Paris War Days: Diary of an American	Charles Inman Barnard		bh	
+58244	La Comédie humaine - Volume 10. Scènes de la vie parisienne - Tome 02	Honoré de Balzac	fr		3
+59327	Paris Anecdote	A. Privat d'Anglemont	fr	y	12
+64202	Les mariages de Paris	Edmond About	fr	+	
+34451	Paris	Émile Zola	fr		
+54386	Paris en América	Édouard Laboulaye	es	u	
+39130	Dr. Grenfell's Parish: The Deep Sea Fisherman	Norman Duncan		bh	
+74631	Paris: or, the future of war	Basil Henry Liddell Hart		!	
+33801	The Mysteries of Paris, illustrated with etchings, Vol. 2	Eugène Sue			
+18922	Les mystères de Paris, Tome II	Eugène Sue	fr	+e	
+35054	Les Rues de Paris, tome troisième	Bathild Bouniol	fr	bh	
+17281	Les loups de Paris I. Le club des morts	Jules Lermina	fr	+h	
+22266	Paris nouveau et Paris futur	Victor Fournel	fr	hj	
+61738	Les espionnes à Paris	Émile Massard	fr	bhz	
+60551	La Comédie humaine - Volume 11. Scènes de la vie parisienne - Tome 03	Honoré de Balzac	fr		3
+75206	Le livre commode des adresses de Paris pour 1692, tome 2/2	Monsieur de Blégny	fr	+h	
+8553	The Seaboard Parish Volume 3	George MacDonald		+	
+55855	Un hollandais à Paris en 1891: Sensations de littérature et d'art	W. G. C. Byvanck	fr	hjt	
+76221	De Paris à Pékin par terre: Sibérie-Mongolie	Victor Meignan	fr	t	4
+49113	Is the Vicar of Brompton a Tractarian? A Question for the Parishioners	Arthur Ellis		hr	
+4954	Laicus; Or, the Experiences of a Layman in a Country Parish.	Lyman Abbott		+r	
+73516	The Marchioness of Brinvilliers, the poisoner of the seventeenth century: A romance of old Paris	Albert Smith		hl	5
+37453	The Barber of Paris	Paul de Kock		h	
+32703	The Making of a Country Parish: A Story	Harlow S. Mills		hr	
+44054	Histoire des salons de Paris (Tome 4/6)	Laure Junot Abrantès	fr	h	
+9164	The Three Cities Trilogy: Paris, Volume 1	Émile Zola			
+12324	The Elizabethan Parish in its Ecclesiastical and Financial Aspects	Sedley Lynch Ware		h	
+41970	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 5/8)	J. B. de Saint-Victor	fr	h	
+36894	Les esclaves de Paris	Emile Gaboriau	fr		15
+70778	Un pari de milliardaires et autres nouvelles	Mark Twain	fr	uy	
+35488	The Road to Paris: A Story of Adventure	Robert Neilson Stephens		ah	
+56351	Parizina	George Gordon Byron Byron	eo	lo	
+33802	The Mysteries of Paris, illustrated with etchings, Vol. 3	Eugène Sue			
+54323	Paris: A Sketch Book	Eugène Béjot		jt	6
+56412	Seventeen Years in Paris: A Chaplain's Story	H. E. Noyes		bhr	
+10774	Récits d'un soldat: Une armée prisonnière; Une campagne devant Paris	Amédée Achard	fr	+hz	
+65859	The Architecture of the North Louisiana River Parishes, Volume 1: Ouachita Parish	Louisiana Tech University. Department of Architecture		hj	4
+39880	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 1/8)	J. B. de Saint-Victor	fr	hj	
+50709	Fromont nuorempi ja Risler vanhempi: Parisin tapoja	Alphonse Daudet	fi		
+8552	The Seaboard Parish Volume 2	George MacDonald		r	
+56918	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 3/8)	J. B. de Saint-Victor	fr	h	
+33804	The Mysteries of Paris, illustrated with etchings, Vol. 5	Eugène Sue		e	
+52272	Two Sermons Preached in the Parish Church of Nonington, Kent, January 17, 1864	Herbert James and Edward Hoare		br	
+7268	Monsieur Bergeret à Paris: Histoire Contemporaine	Anatole France	fr		
+31746	Les rues de Paris, tome premier	Bathild Bouniol	fr	bh	
+18920	Projet de restauration de Notre-Dame de Paris	Jean Baptiste Antoine Lassus and Eugène-Emmanuel Viollet-le-Duc	fr	hj	
+18034	Les loups de Paris II. Les assises rouges	Jules Lermina	fr	+e	
+18923	Les mystères de Paris, Tome III	Eugène Sue	fr	+	
+33803	The Mysteries of Paris, illustrated with etchings, Vol. 4	Eugène Sue			
+29448	Pariah Planet	Murray Leinster		!x	
+18925	Les mystères de Paris, Tome V	Eugène Sue	fr	+e	
+65266	Les Rues de Paris, tome deuxième	Bathild Bouniol	fr	bh	
+30582	Atar-Gull, Un Corsaire, Le Parisien en Mer, Voyages et Aventures sur Mer de Narcisse Gelin.	Eugène Sue	fr	ah	
+7075	The Idol of Paris	Sarah Bernhardt		+	
+9168	The Three Cities Trilogy: Paris, Volume 5	Émile Zola			
+31117	Le chanteur parisien	Louis Ange Pitou	fr	bo	
+20304	A Trip to Paris in July and August 1792	Richard Twiss		ht	
+31042	A travers Paris	Crafty	fr	u	10
+9166	The Three Cities Trilogy: Paris, Volume 3	Émile Zola			
+16848	Numa Roumestan: Moeurs Parisiennes	Alphonse Daudet	fr		
+70264	Women as army surgeons: Being the history of the Women's Hospital Corps in Paris, Wimereux and Endell Street…	Flora Murray		bhz	6
+62223	Plain Parochial Sermons, preached in the Parish Church of Bolton-le-Moors	James Slade		r	
+72601	A rough sketch of modern Paris: or, Letters on society, manners, public curiosities, and amusements, in that…	J. G. Lemaistre		ht	
+15760	The Forest of Swords: A Story of Paris and the Marne	Joseph A. Altsheler		+ah	
+18924	Les mystères de Paris, Tome IV	Eugène Sue	fr	+	
+48917	Florens Abentheuer in Afrika, und ihre Heimkehr nach Paris. Erster Band.	Julius von Voss	de	a	
+5731	Patty in Paris	Carolyn Wells		c	
+62106	Le gibet de Montfaucon (étude sur le vieux Paris)	Firmin Maillard	fr	h	
+70675	Chicago by day and night: the pleasure seeker's guide to the Paris of America	Harold R. Vynne		t	16
+13597	A Tale of a Lonely Parish	F. Marion Crawford		+	
+9167	The Three Cities Trilogy: Paris, Volume 4	Émile Zola			
+61458	Jehan de Paris	J. Renouvier	fr	bhj	
+27100	Historia de una parisiense	Octave Feuillet	es		
+75059	The American in Paris; vol. 1 of 2	John Sanderson		t	
+60635	Les Parisiennes d'à présent	Georges Montorgueil	fr		3
+15434	En Kabylie: Voyage d'une Parisienne au Djurjura	J. Vilbort	fr	at	
+50870	Briefe aus Frankfurt und Paris 1848-1849 (1/2)	Friedrich von Raumer	de	bh	
+5208	The Parish Register	George Crabbe		o	
+8520	Voyage d'un Habitant de la Lune à Paris à la Fin du XVIIIe Siècle	Pierre Gallet	fr	ux	
+60194	Echos de Pariz	Eça de Queirós	pt	u	
+9165	The Three Cities Trilogy: Paris, Volume 2	Émile Zola		h	
+73210	Les Parisiens peints par un Chinois	Ki-tong Tcheng	fr	t	
+43559	Fifth Report of the Vestry of the Parish of Chelsea in the County of Middlesex, Appointed Under the Metropolis…	Charles Lahee		h	
+60106	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 6/8)	J. B. de Saint-Victor	fr	h	
+12605	Parish Papers	Norman Macleod		r	
+34101	A Bilateral Division of the Parietal Bone in a Chimpanzee; with a Special Reference to the Oblique Sutures in…	Aleš Hrdlička		s	
+60594	Paris romantique: Voyage en France de Mrs. Trollope (Avril-Juin 1835)	Frances Milton Trollope	fr	t	4
+7743	The Parisians — Volume 07	Edward Bulwer Lytton Lytton		h	
+34422	Lautrec; ou, Quinze ans de mœurs Parisiennes, 1885-1900	Gustave Coquiot	fr	bhj	
+70989	A vol de vélo: De Paris à Vienne	Édouard de Perrodil	fr	at	
+3998	An Attic Philosopher in Paris — Volume 3	Émile Souvestre		q	
+17432	Van Peking naar Parijs per auto	Luigi Barzini and Scipione Borghese	nl	at	
+8551	The Seaboard Parish Volume 1	George MacDonald			
+68613	How to write the history of a parish	J. Charles Cox		h	
+54758	Briefe aus Frankfurt und Paris 1848-1849 (2/2)	Friedrich von Raumer	de	h	
+71737	Voyage d'une Parisienne dans l'Himalaya occidental	Marie de Ujfalvy-Bourdon	fr	t	11
+65573	The Smithport Landing Site: An Alto Focus Component in De Soto Parish, Louisiana	Clarence H. Webb		!h	
+48918	Florens Abentheuer in Afrika, und ihre Heimkehr nach Paris. Zweiter Band.	Julius von Voss	de	+h	
+65340	De drie steden: Parijs	Émile Zola	nl		
+7741	The Parisians — Volume 05	Edward Bulwer Lytton Lytton			
+60355	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 7/8)	J. B. de Saint-Victor	fr	h	
+53862	Loughton, Essex: A brief account of the Manor and Parish	William Chapman Waller		h	
+7740	The Parisians — Volume 04	Edward Bulwer Lytton Lytton		l	
+34871	The Englishman from Paris	Arthur Murphy		dhu	
+61700	El Tratado de París	Eugenio Montero Ríos	es	h	
+3997	An Attic Philosopher in Paris — Volume 2	Émile Souvestre		q	
+78828	Queen of the jesters, and her strange adventures in old Paris	Max Pemberton			2
+67031	A Letter to the Parishioners of Fulham	R. G. Baker		h	
+6448	Mysteries of Paris — Volume 03	Eugène Sue		e	
+17853	Ricordi di Parigi	Edmondo De Amicis	it	t	
+38581	Nach Paris! Roman	Louis Dumur	fr	h	
+7737	The Parisians — Volume 01	Edward Bulwer Lytton Lytton		h	
+41946	Report of the Several Works Connected with the Draining, Paving & Lighting the Parish of Saint Mary Abbotts…	James Broadbridge		h	
+43889	La Coupe; Lupo Liverani; Le Toast; Garnier; Le Contrebandier; La Rêverie à Paris	George Sand	fr	fvx	
+64909	Les caravanes d'un chirurgien d'ambulances pendant le siége de Paris et sous la commune	Désiré Joseph Joulin	fr	h	
+17252	Le sergent Renaud: Aventures parisiennes	Pierre Sales	fr	+	
+20371	Le catalogue des livres censurez par la faculté de theologie de Paris	Université de Paris. Faculté de théologie	la	h	
+6602	Mysteries of Paris — Volume 02	Eugène Sue		+	
+30696	Vingt années de Paris	André Gill	fr		
+63787	The Purple Pariah	Byron Tustin		+x	
+77519	La Comédie humaine - Volume 18: Scènes de la vie parisienne – Scènes de la vie politique – Scènes de la vie de…	Honoré de Balzac	fr		3
+59724	The Baritone's Parish; or, "All Things to All Men"	James M. Ludlow		+	
+7747	The Parisians — Volume 11	Edward Bulwer Lytton Lytton			
+62016	Acts of 30° & 43° Geo. III. relating to a district in the Parish of Saint Luke, Chelsea, called Hans Town	Great Britain		h	
+7744	The Parisians — Volume 08	Edward Bulwer Lytton Lytton		h	
+60924	Paris tel qu'il est	Jules Noriac	fr	u	
+72010	Echo de Paris	Laurence Housman		!d	
+7584	Widger's Quotes and Images from An Attic Philosopher in Paris by Émile Souvestre	Émile Souvestre		!q	
+13189	Le gorille: roman parisien	Oscar Méténier	fr	a	
+62538	La leggenda di Saladino	Gaston Bruno Paulin Paris	it	fhv	
+50741	Parittomat: Huvinäytelmä yhdessä näytöksessä	Maria Ramstedt	fi	du	
+7748	The Parisians — Volume 12	Edward Bulwer Lytton Lytton		h	
+7742	The Parisians — Volume 06	Edward Bulwer Lytton Lytton			
+7746	The Parisians — Volume 10	Edward Bulwer Lytton Lytton		h	
+55438	Olavi Maununpoika Pariisissa ja Suomalaisten opinkäynti ulkomailla keski-aialla	Yrjö Sakari Yrjö-Koskinen	fi	h	
+73191	La Turque: roman parisien	Eugène Montfort	fr	+	
+15811	Le serment des hommes rouges: Aventures d'un enfant de Paris	Ponson du Terrail	fr	+ah	
+66501	Ravachol und die Pariser Anarchisten	Arthur Holitscher	de	h	
+7738	The Parisians — Volume 02	Edward Bulwer Lytton Lytton			
+57921	The Man with the Iron Hand	John Carl Parish		ah	
+78623	Craft-guilds of the thirteenth century in Paris	Fred B. Millett		!	
+36073	The Poll for an Assistant Minister for the Parish of St. Peter Mancroft, Norwich			h	
+36468	Voyage d'un jeune grec à Paris (Vol. 1 of 2)	Hippolyte Mazier du Heaume	fr	t	
+17915	Les parisiennes de Paris	Théodore Faullain de Banville	fr		
+35741	Kunstenaarsleven te Parijs: Roman uit het Bohème-leven	Henri Murger	nl	l	
+64084	Les demoiselles Goubert: mœurs de Paris	Jean Moréas and Paul Adam	fr		
+67236	Lord Lister No. 0008: In de Catacomben van Parijs	Kurt Matull and Theo von Blankensee	nl	ae	
+69266	Jaakkoo lähti Pariisihi...: Kuvaus Pariisin olympialaiskisoista v. 1924	Jaakko Ikola	fi	h	
+69400	Gay life in Paris: how life is enjoyed by the people of that great metropolis			h	
+7745	The Parisians — Volume 09	Edward Bulwer Lytton Lytton		l	
+66324	Pariah	Stephen Marlowe		+!x	
+71102	Taiteilijan avioliitto: Pariisilaisia kuvia	Alphonse Daudet	fi		
+69325	Lord Lister No. 0016: Bij de Parijsche Apachen	Theo von Blankensee and others	nl	!e	
+62222	Remarks upon the proposed destruction of the tower of the Parish Church of St. John, Hampstead	George Gilbert Scott		hj	
+64016	A Paris pair; Their day's doings	Beatrice Bradshaw Brown		+c	3
+17828	Excelsior: Roman parisien	Léonce de Larmandie	fr		
+58959	Jean-Christophe Pariisissa I	Romain Rolland	fi		
+7739	The Parisians — Volume 03	Edward Bulwer Lytton Lytton			
+58679	A Parisian Sultana, Vol. 3 (of 3)	Adolphe Belot		a	
+58986	Jean-Christophe Pariisissa II	Romain Rolland	fi		
+73045	Onnellinen pari	Emilie Flygare-Carlén	fi		
+76064	A párizsi regény	Dezső Szomory	hu		
+58678	A Parisian Sultana, Vol. 2 (of 3)	Adolphe Belot		al	
+58677	A Parisian Sultana, Vol. 1 (of 3)	Adolphe Belot		a	
+59027	Jean-Christophe Pariisissa III	Romain Rolland	fi		
+9186	Nathan der Weise: Ein Dramatisches Gedicht, in fünf Aufzügen	Gotthold Ephraim Lessing	de	+d	
+23679	Baumeister Solneß: Schauspiel in drei Aufzügen	Henrik Ibsen	de	+d	
+2188	Die Aufzeichnungen des Malte Laurids Brigge	Rainer Maria Rilke	de		
+22159	Gespenster: Ein Familiendrama in drei Aufzügen	Henrik Ibsen	de	+d	
+52892	Die Familie Selicke: Drama in drei Aufzügen	Arno Holz and Johannes Schlaf	de	+d	
+36997	Rosmersholm: Schauspiel in vier Aufzügen	Henrik Ibsen	de	+d	
+22494	Der Bär: Groteske in einem Aufzug	Anton Pavlovich Chekhov	de	+du	
+22493	Ein Heiratsantrag: Scherz in einem Aufzug	Anton Pavlovich Chekhov	de	+du	
+52605	Eine langweilige Geschichte: Aus den Aufzeichnungen eines alten Mannes	Anton Pavlovich Chekhov	de		
+53846	Briefe, Aufzeichnungen und Aphorismen. Zweiter Band	Franz Marc	de	bj	17
+53845	Briefe, Aufzeichnungen und Aphorismen. Erster Band	Franz Marc	de	bh	
+44386	Das Liebeskonzil: Eine Himmels-Tragödie in fünf Aufzügen	Oskar Panizza	de	d	
+9369	Der junge Gelehrte: Ein Lustspiel in drei Aufzügen	Gotthold Ephraim Lessing	de	+du	
+52486	Adelina; oder, Der Abschied vom neunzehnten Lebensjahre. Aufzeichnungen	Bohuslav Kokoschka	de	+!	
+43687	Theophano: Oper in drei Aufzügen	Paul Graener and Otto Anthes	de	+dh	
+44246	Chitra: Ein Spiel in einem Aufzug	Rabindranath Tagore	de	+!dfv	
+64449	Kurgast: Aufzeichnungen von einer Badener Kur	Hermann Hesse	de	!b	
+49248	Balboa: Ein Trauerspiel in fünf Aufzügen	Heinrich Joseph von Collin	de	+dh	
+52295	Auch ich, auch du: Aufzeichnungen eines Irren.	Hans Siemsen	de	+!	
+9062	Sappho: Ein Trauerspiel in fünf Aufzügen	Franz Grillparzer	de	+d	
+67250	Das Licht leuchtet in der Finsternis: Drama in vier Aufzügen	Leo Tolstoy	de	+d	
+50530	Die Wupper: Schauspiel in 5 Aufzügen	Else Lasker-Schüler	de	+d	
+67394	Der Landjunker: Lustspiel in fünf Aufzügen	D. I. Fonvizin	de	+du	
+8568	Des Meeres und der Liebe Wellen: Trauerspiel in fünf Aufzügen	Franz Grillparzer	de	+d	
+64509	Die Uhr; Aufzeichnungen eines Hagestolzen	Karl Frenzel	de		
+77208	Aufzählung und Beschreibung der Acacien-Arten des Nilgebiets	Georg August Schweinfurth	de		6
+77667	Der Teufelsschlosser: Dramatisches Gedicht in 3 Aufzügen mit Anlehnung an die Wiener Stock-im-Eisen-Sage	Adele Gaus-Bachmann	de		
+57079	Herrn Dames Aufzeichnungen: oder, Begebenheiten aus einem merkwürdigen Stadtteil	Franziska Reventlow	de		
+77971	Gesänge zu der Oper Der Bergsturz bey Goldau: in drey Aufzüge		de		
+22480	The Prussian Officer	D. H. Lawrence		+y	
+8914	England, My England	D. H. Lawrence		+y	
+25802	Ruth Fielding on the St. Lawrence; Or, The Queer Old Man of the Thousand Islands	Alice B. Emerson		+ac	
+24784	The Royal Pawn of Venice	Lawrence Turnbull		hl	
+24250	Lecturas fáciles con ejercicios	Lawrence A. Wilkins and Max Aaron Luria	es		4
+74014	Lawrence and the Arabs	Robert Graves		!bhz	8
+4520	Aaron's Rod	D. H. Lawrence		+	
+54058	Love Poems and Others	D. H. Lawrence		+o	
+23727	The Lost Girl	D. H. Lawrence		+l	
+61428	With Lawrence in Arabia	Lowell Thomas		!bhz	4
+60547	Studies in Classic American Literature	D. H. Lawrence			
+26482	Madeline Payne, the Detective's Daughter	Lawrence L. Lynch		+el	3
+20654	Fantasia of the Unconscious	D. H. Lawrence		pq	
+22726	New Poems	D. H. Lawrence		o	
+60337	Birds, Beasts and Flowers	D. H. Lawrence		o	
+29263	The Autobiography of Sergeant William Lawrence	William Lawrence		bhz	
+57063	Stories of Symphonic Music	Lawrence Gilman		j	
+22531	Amores: Poems	D. H. Lawrence		o	
+19694	A Smaller History of Rome	William Smith and Eugene Lawrence		h	7
+37206	Sea and Sardinia	D. H. Lawrence		+t	2
+16488	Debussy's Pelléas et Mélisande	Lawrence Gilman		j	
+9497	Twilight in Italy	D. H. Lawrence		+t	
+73691	Reflections on the death of a porcupine and other essays	D. H. Lawrence		q	
+52101	Much Ado About Something	C. E. Lawrence		x	
+9847	Bacon is Shake-Speare	Edwin Durning-Lawrence		h	
+38561	The White Peacock	D. H. Lawrence		+	
+34471	The Government of England (Vol. I)	A. Lawrence Lowell		h	25
+40890	Diary of an Enlisted Man	Lawrence Van Alstyne		+bhz	
+53815	Elizabeth Ann's Houseboat	Josephine Lawrence		+!ac	
+42623	Camping on the St. Lawrence; Or, On the Trail of the Early Discoverers	Everett T. Tomlinson		ach	
+14109	Edward MacDowell: A Study	Lawrence Gilman		bj	
+47050	The Slavery Question	John Lawrence		h	
+51900	Biography of Percival Lowell	A. Lawrence Lowell		b	
+53278	Lord Lawrence	Richard Carnac Temple		bh	
+20620	Rosemary	Josephine Lawrence		+!c	
+57813	How to Master the Spoken Word	Edwin Gordon Lawrence			
+33397	LRL Accelerators, The 184-Inch Synchrocyclotron	Lawrence Radiation Laboratory		s	2
+42431	Lawrence	S. L. Bensusan		!bj	
+36252	Sounding the Ocean of Air	Abbott Lawrence Rotch		s	2
+9498	The Trespasser	D. H. Lawrence		+l	
+38933	By Canadian Streams	Lawrence J. Burpee		ht	
+30804	Applied design for printers: A handbook of the principles of arrangement, with brief comment on the periods of…	Harry Lawrence Gage		!j	2
+42522	Extracts from the Diary and Correspondence of the Late Amos Lawrence; with a brief account of some incidents…	Amos Lawrence		bh	
+47425	The Shakespeare Myth	Edwin Durning-Lawrence			5
+48195	A Report upon the Mollusk Fisheries of Massachusetts	Massachusetts. Commissioners on Fisheries and Game and David Lawrence Belding		!s	3
+22734	Bay: A Book of Poems	D. H. Lawrence		o	
+53245	Little Dramas for Primary Grades	Ada M. Skinner and Lillian Nixon Lawrence		+cd	3
+17084	Guy Livingstone; or, 'Thorough'	George A. Lawrence		a	
+23394	Look! We Have Come Through!	D. H. Lawrence		o	
+38888	Out of a Labyrinth	Lawrence L. Lynch		+e	17
+4216	Touch and Go: A Play in Three Acts	D. H. Lawrence		+d	
+22390	Prince or Chauffeur? A Story of Newport	Lawrence Perry		+l	
+38718	Lawrence Clavering	A. E. W. Mason		l	
+55877	The Widowing of Mrs. Holroyd: A Drama in Three Acts	D. H. Lawrence		+d	
+51600	The Border Boys Along the St. Lawrence	John Henry Goldfrap		+ac	
+38450	The Six River Motor Boat Boys on the St. Lawrence; Or, The Lost Channel	Harry Gordon		+ac	
+63000	The Boy in the Bush	D. H. Lawrence and M. L. Skinner		+	
+22475	Tortoises	D. H. Lawrence		o	
+70352	Sir Christopher Wren: Scientist, scholar and architect	Lawrence Weaver		bhjms	3
+73677	The Plumed Serpent	D. H. Lawrence		+	
+38268	Aspects of Modern Opera: Estimates and Inquiries	Lawrence Gilman		j	
+69219	Psychoanalysis and the unconscious	D. H. Lawrence		pq	
+10455	A Golden Book of Venice	Lawrence Turnbull		hl	
+53128	The Indian Council in the Valley of the Walla-Walla. 1855	Lawrence Kip		h	
+18676	Our Navy in the War	Lawrence Perry		hz	2
+4784	Brother and Sister	Josephine Lawrence		+!c	
+70398	A bibliography of the writings of D. H. Lawrence	Edward D. McDonald			
+21074	Afloat on the Flood	Lawrence J. Leslie		ac	
+30145	Pathfinders of the Great Plains: A Chronicle of La Vérendrye and his Sons	Lawrence J. Burpee		bh	
+24328	The Basis of Early Christian Theism	Lawrence Thomas Cole		hqr	
+25041	Humour of the North	Lawrence J. Burpee		uy	
+29670	Against Odds: A Detective Story	Lawrence L. Lynch		e	
+67190	The Asbestos Society of Sinners: detailing the diversions of Dives and others on the playground of Pluto, with…	Lawrence Daniel Fogg		fuv	
+7143	The Strange Cabin on Catamount Island	Lawrence J. Leslie		ac	
+59848	Kangaroo	D. H. Lawrence		+	
+19121	Sword and Gown: A Novel	George A. Lawrence			
+36249	Among the Canadian Alps	Lawrence J. Burpee		hnt	3
+21908	Chums of the Camp Fire	Lawrence J. Leslie		ac	
+67915	Sun	D. H. Lawrence		+	
+22477	Wintry Peacock	D. H. Lawrence		+y	
+29684	Prefaces to Terence's Comedies and Plautus's Comedies (1694)	Lawrence Echard		d	
+10211	At Whispering Pine Lodge	Lawrence J. Leslie		ac	
+77641	Mornings in Mexico	D. H. Lawrence			
+9649	With Trapper Jim in the North Woods	Lawrence J. Leslie		+ac	
+13756	Story of Chester Lawrence	Nephi Anderson		+	
+56389	Jules of the great heart: "free" trapper and outlaw in the Hudson Bay region in the early days	Lawrence Mott		+a	
+35728	Motor Boat Boys on the St. Lawrence	Louis Arundel		+ac	
+32554	History of the Kentucky Derby, 1875-1921	John Lawrence O'Connor		h	
+34616	Barren Honour: A Novel	George A. Lawrence		h	
+26533	Rainbow Hill	Josephine Lawrence		+!c	
+19705	Border and Bastille	George A. Lawrence		ht	
+29045	From the St. Lawrence to the Yser with the 1st Canadian brigade	Frederic C. Curry		!hz	
+35304	The Last Stroke: A Detective Story	Lawrence L. Lynch		+e	
+7257	Reflections and Comments 1865-1895	Edwin Lawrence Godkin			
+6915	In Camp on the Big Sunflower	Lawrence J. Leslie		+ac	
+16742	Dan Merrithew	Lawrence Perry		+a	
+32912	Into the Unknown: A Romance of South Africa	Lawrence Fletcher		al	
+69208	Sir Lawrence Alma Tadema	Helen Zimmern		bj	
+67070	The Last Laugh	D. H. Lawrence		+y	
+32909	Zero the Slaver: A Romance of Equatorial Africa	Lawrence Fletcher		ae	
+36366	Dangerous Ground; or, The Rival Detectives	Lawrence L. Lynch		+e	4
+68887	Bishop Joseph Blount Cheshire: His Life and Work	Lawrence Foushee London		!bhr	
+59524	A Guide for the Dissection of the Dogfish (Squalus Acanthias)	Lawrence Edmonds Griffin		s	
+66301	Horæ Nauseæ	Lawrence Peel		ou	
+68088	Glad ghosts	D. H. Lawrence		+w	
+78189	The virgin and the gipsy	D. H. Lawrence			
+60513	Rabbits Have Long Ears	Lawrence F. Willard		uxy	
+31319	Ball's Bluff: An Episode and Its Consequences to Some of Us	Charles Lawrence Peirson		bhz	
+61086	Matthew on Money	Lawrence Keister		r	
+42708	Woman under Monasticism	Lina Eckenstein		h	
+40457	Comparative Studies in Nursery Rhymes	Lina Eckenstein		fhv	
+50390	A History of Sinai	Lina Eckenstein		h	
+77560	The anatomy of the frog	Alexander Ecker			13
+57404	Through the Casentino with Hints for the Traveller	Lina Eckenstein		ht	4
+4657	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 1	Richard Francis Burton		ht	
+4658	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 2	Richard Francis Burton		ht	
+68124	With the pilgrims to Mecca: The great pilgrimage of A.H. 1319; A.D. 1902	Hadji Khan and Wilfrid Sparroy		hrt	5
+44074	Meccania, the Super-State	Owen Gregory		ux	
+67346	The Meccas of the World	Ruth Cranston		t	4
+12813	Quit Your Worrying!	George Wharton James		qr	
+8554	Why Worry?	George Lincoln Walton		p	
+34984	A Guide for the Study of Animals	Worrallo Whitney and others		ns	
+13193	Supreme Personality: Fun in Living. A Doubt, Fear, and Worry Cure	Delmer Eugene Croft		p	
+33335	Worrying Won't Win	Montague Glass		u	
+20584	You Should Worry Says John Henry	George V. Hobart		u	
+20416	The Annual Catalogue (1737)	John Worrall and William Warner		h	
+62191	Hong Kong	Gene Gleason		!h	
+47756	Voyage en automobile dans la Hongrie pittoresque	Pierre Marge	fr		
+30395	Essai historique sur l'origine des Hongrois	A. de Gérando	fr	h	
+42826	Austria	Frederic Shoberl		h	
+17595	Narrative of the Most Remarkable Events Which Occurred in and near Leipzig Immediately Before, During, and…	Frederic Shoberl		hz	
+2890	Епопея на забравените	Ivan Minchov Vazov	bg	o	
+14501	The Forest of Vazon			fhv	
+46719	Het beleg en de verdediging van Haarlem, in 1572-1573 (deel 3 van 3)	J. van de Capelle	nl	hz	
+41312	Het beleg en de verdediging van Haarlem, in 1572-1573 (deel 1 van 3)	J. van de Capelle	nl	hz	
+39335	Histoire de France 1573-1598 (Volume 12/19)	Jules Michelet	fr	h	
+46715	Het beleg en de verdediging van Haarlem, in 1572-1573 (deel 2 van 3)	J. van de Capelle	nl	h	
+4821	The Rise of the Dutch Republic — Volume 20: 1573	John Lothrop Motley		hz	
+4822	The Rise of the Dutch Republic — Volume 21: 1573-74	John Lothrop Motley		hz	
+40185	Das unendliche Gespräch: Eine nächtliche Szene	Walter Hasenclever	de	+d	
+68911	Szent Péter esernyője	Kálmán Mikszáth	hu		
+62041	Sienai Szent Katalin vőlegénye: Elbeszélések	Endre Nagy	hu	y	
+62681	A szentlélek lovagja	Lajos Biró	hu		
+67196	Observations on the Terataspis grandis, Hall, the largest known trilobite	John Mason Clarke		s	
+33809	Tratado metódico y práctico de Materia Médica y de Terapéutica, tomo primero	Alexis Espanet	es		
+55313	The Vanishing of Tera	Fergus Hume		+e	
+29576	Tratado metódico y práctico de Materia Médica y de Terapéutica, tomo segundo	Alexis Espanet	es		
+65292	Teräshermoinen mies: Seikkailukertomus Villistä Lännestä	Kurt Lange	fi	a	
+72209	A biographical memoir of the late Dr. Walter Oudney, Captain Hugh Clapperton, both of the Royal Navy, and…	Thomas Nelson		abh	
+75136	La orfaneta de Menargues; o, Catalunya agonisant: Novela histórica	Antoni de Bofarull	ca	h	
+54443	Hans excellens av Madagaskar	Anders Eje	sv		
+30277	A tanító / Pompei utolsó éje	Andor Kapos and Ákos Horváth	hu	d	
+58397	Washington the Model of Character for American Youth	J. N. M'Jilton		chr	
+61644	Salapoliisijuttu sekin y.m. kertomuksia	Mark Twain	fi	euy	
+63674	La Glu	Jean Richepin	fr	+	

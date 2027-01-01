@@ -1,146 +1,146 @@
 lets-read/ace45d0a-26fe-489f-9c21-58aae2800928	Rani's Seashell Necklace	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/ace45d0a-26fe-489f-9c21-58aae2800928/রানীর-ঝিনুক-মালা_eng_PORTRAIT_V12024.04.03T072123+0000.pdf	https://letsread-images.hamropatro.com/ju8OqK1zCbr7FYsTjIz40cVuQvk=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/d1bd1df8-8a69-4286-96e0-cca6459841e5.png
 lets-read/f23bd43a-46d1-44d1-ab0d-f3470c98590d	Baby Rani’s Four Visits	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f23bd43a-46d1-44d1-ab0d-f3470c98590d/Baby-Rani’s-Four-Visits_eng_PORTRAIT_V12024.04.04T035323+0000.pdf	https://letsread-images.hamropatro.com/zwFPp-kWhGXJlacPpPIbbFg9_gc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/abe9fcfb-3ae6-4c2d-ac40-9af4f6c68c74.jpg
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh
-49219	Ginevra, o, L'Orfana della Nunziata	Antonio Ranieri	it	
-33045	The Ranidae: How to breed, feed and raise the edible frog			s
-34201	An Amicable Controversy with a Jewish Rabbi, on The Messiah's Coming	John Ranicar Park		r
-28830	The Songs of Ranild	George Borrow		+fov
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
+49219	Ginevra, o, L'Orfana della Nunziata	Antonio Ranieri	it		
+33045	The Ranidae: How to breed, feed and raise the edible frog			s	
+34201	An Amicable Controversy with a Jewish Rabbi, on The Messiah's Coming	John Ranicar Park		r	
+28830	The Songs of Ranild	George Borrow		+fov	
 lets-read/79042a05-19e1-449c-9c6f-c7141493ca00	Our Lao Houses	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/79042a05-19e1-449c-9c6f-c7141493ca00/ເຮືອນລາວບ້ານເຮົາ_eng_PORTRAIT_V12024.04.03T092936+0000.pdf	https://letsread-images.hamropatro.com/l8THO6UmWoWHCoZaqLe_TUBJ2js=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2a905bed-057d-4027-9078-3f2f9a9d48a4.png
-63958	Lao-tzu, A Study in Chinese Philosophy	Thomas Watters		qr
-63818	A Half Century Among the Siamese and the Lāo: An Autobiography	Daniel McGilvary		!bht
-65088	De Chineesche Filosofie, Toegelicht voor niet-Sinologen, 2. Lao Tsz'	Henri Borel	nl	qr
-25645	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 13	Richard Hakluyt		ht
-7466	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 02	Richard Hakluyt		ht
-4076	The Discovery of Muscovy	Richard Hakluyt		ht
-57917	The Boy's Hakluyt: English Voyages of Adventure and Discovery	Edwin M. Bacon and Richard Hakluyt		ach
-40803	The Principal Navigations, Voyages, Traffiques, and Discoveries of the English Nation — Volume 14	Richard Hakluyt		ht
-7182	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 01	Richard Hakluyt		aht
-7769	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 04	Richard Hakluyt		ht
-12693	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 11	Richard Hakluyt		htz
-10673	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 09	Richard Hakluyt		ht
-13605	The Principal Navigations, Voyages, Traffiques, and Discoveries of The English Nation — Volume 12	Richard Hakluyt		ht
-7900	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 05	Richard Hakluyt		ahtz
-7476	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 03	Richard Hakluyt		ht
-3482	Voyages in Search of the North-West Passage	Richard Hakluyt		ht
-8107	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 06	Richard Hakluyt		ht
-11948	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 10	Richard Hakluyt		ht
-3752	Voyager's Tales	Richard Hakluyt		aht
-9148	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 07	Richard Hakluyt		ahtz
-9815	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 08	Richard Hakluyt		ht
-8128	In Ghostly Japan	Lafcadio Hearn		fvy
-8130	Glimpses of Unfamiliar Japan: First Series	Lafcadio Hearn		t
-55473	Kotto: Being Japanese Curios, with Sundry Cobwebs	Lafcadio Hearn		fv
-42312	The Life and Letters of Lafcadio Hearn, Volume 1	Elizabeth Bisland		b
-34215	Shadowings	Lafcadio Hearn		fvy
-8133	Glimpses of Unfamiliar Japan: Second Series	Lafcadio Hearn		t
-6381	Two Years in the French West Indies	Lafcadio Hearn		t
-42313	The Life and Letters of Lafcadio Hearn, Volume 2	Elizabeth Bisland		b
-55681	Gleanings in Buddha-Fields: Studies of Hand and Soul in the Far East	Lafcadio Hearn		rt
-16261	Some Chinese Ghosts	Lafcadio Hearn		fvy
-15320	The Romance of the Milky Way, and Other Studies & Stories	Lafcadio Hearn		fvy
-5979	Japan: An Attempt at Interpretation	Lafcadio Hearn		qr
-8882	Kokoro: Hints and Echoes of Japanese Inner Life	Lafcadio Hearn		f
-42735	Exotics and Retrospectives	Lafcadio Hearn		t
-55802	"Out of the East": Reveries and Studies in New Japan	Lafcadio Hearn		ftv
-14338	Books and Habits, from the Lectures of Lafcadio Hearn	Lafcadio Hearn		
-55377	Pre-Raphaelite and other Poets	Lafcadio Hearn		o
-717	Chita: A Memory of Last Island	Lafcadio Hearn		
-55650	Stray leaves from strange literature; and, Fantastics and other fancies	Lafcadio Hearn		fv
-44866	"Gombo Zhèbes." Little Dictionary of Creole Proverbs	Lafcadio Hearn		fv
-33345	Lafcadio Hearn	Nina H. Kennard		b
-41579	Kimiko, and Other Japanese Sketches	Lafcadio Hearn		
-36783	Concerning Lafcadio Hearn; With a Bibliography by Laura Stedman	George M. Gould		b
-55850	Leaves from the Diary of an Impressionist: Early Writings	Lafcadio Hearn		!t
-55854	Letters from the Raven: Correspondence of L. Hearn with Henry Watkin	Lafcadio Hearn		b
-75027	La cuisine creole: a collection of culinary recipes from leading chefs and noted Creole housewives, who have…	Lafcadio Hearn		+k
-68988	On reading in relation to literature	Lafcadio Hearn		
-71070	Natalika	Lafcadio Hearn	sv	fv
-71006	Idän ääreltä: Kuvia ja luonnoksia Japanista	Lafcadio Hearn	fi	t
-32633	Time Enough at Last	Lyn Venable		+xyz
-1037	The Life of John Bunyan	Edmund Venables		bhr
-67474	The Experienced Angler; or Angling Improved	Robert Venables		
-18840	A Dream of Empire; Or, The House of Blennerhassett	William Henry Venable		h
-52737	Muistelmia matkalta Venäjän Karjalassa kesällä 1879	A. V. Ervasti	fi	t
-32307	A Brief Account of Radio-activity	F. P. Venable		s
-49015	Venäläistä rakkautta	Anton Pavlovich Chekhov	fi	y
-54997	Mémoires de Céleste Mogador, Volume 2	Céleste Vénard de Chabrillan	fr	+b
-54975	Mémoires de Céleste Mogador, Volume 1	Céleste Vénard de Chabrillan	fr	+b
-55023	Mémoires de Céleste Mogador, Volume 3	Céleste Vénard de Chabrillan	fr	+
-44817	Muistelmia matkoilta Venäjällä vuosina 1854-1858	August Ahlqvist	fi	t
-29599	Homesick	Lyn Venable		+x
-48935	Kruunu ja okaita: Romantillinen kertomus suomalais-venäläisestä sodasta 1808-1809	Henrik af Trolle	fi	h
-54512	Venäläisiä talonpoikia	Anton Pavlovich Chekhov	fi	
-55356	Bolshevismi ja olot Venäjällä	K. N. Rauhala	fi	h
-54927	Kiannan rannoilta Kaspian poikki: Päiväkirjani kotimaassa ja Venäjällä v. 1902	Ilmari Kianto	fi	!bht
-29205	Grove of the Unborn	Lyn Venable		x
-53017	Pietari Suuri: Venäjän ensimmäinen keisari	K. O. Lindeqvist	fi	bh
-51485	Päiväkirja matkaltani Venäjällä, ja käynti Leo Tolstoin luona keväällä 1899	Arvid Järnefelt	fi	bt
-73494	40 kuukautta Neuvosto-Venäjällä	Heikki Välisalmi	fi	hz
-65876	Theft	Bill Venable		+uxy
-64148	Saga of the oak, and other poems	William Henry Venable		o
-76312	Viimeinen tsaaritar: Venäjän keisarinnan Aleksandran tarina	Vladimir Poliakoff	fi	bh
-60204	Mémoires de Céleste Mogador, Volume 4	Céleste Vénard de Chabrillan	fr	
-19629	Venäjän historia 1878-1918	Alfred von Hedenström	fi	h
-71802	Veera Vorontzoff: Kertomus venäläisestä elämästä	S. V. Kovalevskaia	fi	
-75330	Yleinen Maatiede: Luonnollinen Maatide ynnä Venäjän valtakunta, Euroopassa olevine alusmaineen, valtiollisesti	Klas Corander	fi	hs
-14435	Iivana eli suomalainen venäläisen puhemiehenä	Maiju Lassila	fi	u
-16687	Latvasaaren kuninkaan hovilinna: Seikkailuja Venäjän rajalta	A. E. Ingman	fi	ae
-65409	Itämerenmaakuntien venäläistyttämisyritys vuosina 1886-1906	Maanpakolainen	fi	h
-56754	Nuori Venäjä	D. Gusjev-Orenburgski	fi	!
-78777	Seikkailijatar: Venäläinen kertomus	Eino Leino	fi	
-4937	Hudibras, in Three Parts, Written in the Time of the Late Wars	Samuel Butler		ou
-55215	Cuando la tierra era niña	Nathaniel Hawthorne	es	cfv
-4796	Jack Tier; Or, The Florida Reef	James Fenimore Cooper		a
-39109	The Gold Diggings of Cape Horn: A Study of Life in Tierra del Fuego and Patagonia	John Randolph Spears		aht
-76274	The wilds of Patagonia: a narrative of the Swedish expedition to Patagonia, Tierra del Fuego and the Falkland…	Carl Skottsberg		!ant
-53457	Mümmelmann: Ein Tierbuch	Hermann Löns	de	nu
-52857	Tierras Solares	Rubén Darío	es	t
-72951	Die Tier- und Pflanzenwelt des Süsswassers. Erster Band.	F. A. Forel and others	de	ns
-53429	El sabor de la tierruca	José María de Pereda	es	
-72952	Die Tier- und Pflanzenwelt des Süsswassers. Zweiter Band.	C. Apstein and others	de	s
-13519	La Tierra de Todos	Vicente Blasco Ibáñez	es	
-68154	Tirano Banderas: Novela de tierra caliente	Ramón del Valle-Inclán	es	
-27220	Himmelsvolk: Ein Buch von Blumen, Tieren und Gott	Waldemar Bonsels	de	x
-32425	Maurice Tiernay, Soldier of Fortune	Charles Lever		ah
-55559	Von Wundern und Tieren: Neue naturwissenschaftliche Plaudereien	Wilhelm Bölsche	de	n
-74363	Im Zauber des Tierlebens	Friedrich von Lucanus	de	s
-69094	Lehrbuch der Toxikologie für Tierärzte	Eugen Fröhner	de	s
-75185	Der Ameisenlöwe: eine biologische, tierpsychologische und reflexbiologische Untersuchung	Franz Doflein	de	s
-70435	Bingo und andere Tiergeschichten	Ernest Thompson Seton	de	y
-77002	Tiervater Brehm: Seine Forschungsreisen : Ein Gedenkblatt zum 100. Geburtstag	Kurt Floericke	de	bnt
-69267	Zwischen Pol und Äquator: Tiergeographische Lebensbilder	Kurt Floericke	de	ns
-58989	Tiere und Pflanzen in Wald und Feld	Arabella B. Buckley	de	+cn
-71714	Seltsame Käuze: Geschichten aus dem Tierleben	Arno Marx	de	y
-63649	The Temptress (La tierra de todos)	Vicente Blasco Ibáñez		
-77785	Aussterbende Tiere: Biber, Nerz, Luchs, Uhu	Kurt Floericke	de	
-76968	Straußenpolitik: Neue Tierfabeln	Th. Zell	de	ns
-57872	Die Siedler von Hohenmoor: Ein Buch des Zornes und der Zuversicht	Max Dreyer	de	+
-68561	The trial of Emile Zola: containing M. Zola's letter to President Faure relating to the Dreyfus case, and a…	Émile Zola		h
-29398	French Reader on the Cumulative Method	Adolphe Dreyspring	fr	+c
-38031	Cinq années de ma vie, 1894-1899	Alfred Dreyfus	fr	bh
-64720	Lettres d'un Innocent: The Letters of Captain Dreyfus to His Wife	Alfred Dreyfus		bh
-52191	Der unendliche Mensch: Gedichte	Arthur Drey	de	+!o
-74762	Vers la lumière... impressions vécues: affaire Dreyfus	Séverine	fr	h
-52173	Rajuilma: Huvinäytelmä yhdessä näytöksessä	Abraham Dreyfus	fi	d
-56808	La vérité en marche: L'affaire Dreyfus	Émile Zola	fr	h
-61965	Lettres d'un innocent	Alfred Dreyfus	fr	bh
-75831	Viisi vuotta elämästäni, 1894-1899	Alfred Dreyfus	fi	bh
-77052	An idea that saved a business	Leonard Dreyfuss		!i
-77971	Gesänge zu der Oper Der Bergsturz bey Goldau: in drey Aufzüge		de	
-54691	Der Hodscha Nasreddin II. Band		de	+fuv
-54690	Der Hodscha Nasreddin I. Band		de	+fuv
-69540	Nasr'Eddine et son épouse	Pierre Mille	fr	u
-42031	Διονυσίου Σολωμού - Άπαντα τα Ευρισκόμενα	Dionysios Solomos	el	+bo
-44570	The Sunshade, the Glove, the Muff	Octave Uzanne		hj
-61239	Contes pour les bibliophiles	Octave Uzanne	fr	uy
-40877	Caprices d'un Bibliophile	Octave Uzanne	fr	
-17551	Le calendrier de Vénus	Octave Uzanne	fr	lu
-28474	Notes and Queries, Number 192, July 2, 1853			fhv
-32073	The Regular Brigade of the Fourteenth Army Corps, the Army of the Cumberland, in the Battle of Stone River, or…	Frederick Phisterer		hz
-62182	Good Councell against the plague	Learned phisition		h
-27833	Paedagogische Overwegingen	Eva Wilhelmina Asscher	nl	
-50264	Henrik Renqvist	Matthias Akiander	fi	bh
-70460	Docas: The Indian boy of Santa Clara	Genevra Sisson Snedden		+c
-67050	The Perilous Seat	Caroline Dale Snedeker		+h
-67763	Pormestarin vaimo: Romaani	Georg Ebers	fi	h
-66772	A Dobay-ház: Regény	György Szemere	hu	
+63958	Lao-tzu, A Study in Chinese Philosophy	Thomas Watters		qr	
+63818	A Half Century Among the Siamese and the Lāo: An Autobiography	Daniel McGilvary		!bht	9
+65088	De Chineesche Filosofie, Toegelicht voor niet-Sinologen, 2. Lao Tsz'	Henri Borel	nl	qr	
+25645	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 13	Richard Hakluyt		ht	
+7466	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 02	Richard Hakluyt		ht	
+4076	The Discovery of Muscovy	Richard Hakluyt		ht	
+57917	The Boy's Hakluyt: English Voyages of Adventure and Discovery	Edwin M. Bacon and Richard Hakluyt		ach	2
+40803	The Principal Navigations, Voyages, Traffiques, and Discoveries of the English Nation — Volume 14	Richard Hakluyt		ht	
+7182	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 01	Richard Hakluyt		aht	
+7769	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 04	Richard Hakluyt		ht	
+12693	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 11	Richard Hakluyt		htz	
+10673	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 09	Richard Hakluyt		ht	
+13605	The Principal Navigations, Voyages, Traffiques, and Discoveries of The English Nation — Volume 12	Richard Hakluyt		ht	
+7900	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 05	Richard Hakluyt		ahtz	
+7476	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 03	Richard Hakluyt		ht	
+3482	Voyages in Search of the North-West Passage	Richard Hakluyt		ht	
+8107	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 06	Richard Hakluyt		ht	
+11948	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 10	Richard Hakluyt		ht	
+3752	Voyager's Tales	Richard Hakluyt		aht	
+9148	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 07	Richard Hakluyt		ahtz	
+9815	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 08	Richard Hakluyt		ht	
+8128	In Ghostly Japan	Lafcadio Hearn		fvy	2
+8130	Glimpses of Unfamiliar Japan: First Series	Lafcadio Hearn		t	
+55473	Kotto: Being Japanese Curios, with Sundry Cobwebs	Lafcadio Hearn		fv	6
+42312	The Life and Letters of Lafcadio Hearn, Volume 1	Elizabeth Bisland		b	
+34215	Shadowings	Lafcadio Hearn		fvy	
+8133	Glimpses of Unfamiliar Japan: Second Series	Lafcadio Hearn		t	
+6381	Two Years in the French West Indies	Lafcadio Hearn		t	7
+42313	The Life and Letters of Lafcadio Hearn, Volume 2	Elizabeth Bisland		b	
+55681	Gleanings in Buddha-Fields: Studies of Hand and Soul in the Far East	Lafcadio Hearn		rt	
+16261	Some Chinese Ghosts	Lafcadio Hearn		fvy	
+15320	The Romance of the Milky Way, and Other Studies & Stories	Lafcadio Hearn		fvy	
+5979	Japan: An Attempt at Interpretation	Lafcadio Hearn		qr	
+8882	Kokoro: Hints and Echoes of Japanese Inner Life	Lafcadio Hearn		f	
+42735	Exotics and Retrospectives	Lafcadio Hearn		t	2
+55802	"Out of the East": Reveries and Studies in New Japan	Lafcadio Hearn		ftv	
+14338	Books and Habits, from the Lectures of Lafcadio Hearn	Lafcadio Hearn			
+55377	Pre-Raphaelite and other Poets	Lafcadio Hearn		o	
+717	Chita: A Memory of Last Island	Lafcadio Hearn			
+55650	Stray leaves from strange literature; and, Fantastics and other fancies	Lafcadio Hearn		fv	
+44866	"Gombo Zhèbes." Little Dictionary of Creole Proverbs	Lafcadio Hearn		fv	
+33345	Lafcadio Hearn	Nina H. Kennard		b	
+41579	Kimiko, and Other Japanese Sketches	Lafcadio Hearn			
+36783	Concerning Lafcadio Hearn; With a Bibliography by Laura Stedman	George M. Gould		b	
+55850	Leaves from the Diary of an Impressionist: Early Writings	Lafcadio Hearn		!t	
+55854	Letters from the Raven: Correspondence of L. Hearn with Henry Watkin	Lafcadio Hearn		b	
+75027	La cuisine creole: a collection of culinary recipes from leading chefs and noted Creole housewives, who have…	Lafcadio Hearn		+k	
+68988	On reading in relation to literature	Lafcadio Hearn			
+71070	Natalika	Lafcadio Hearn	sv	fv	
+71006	Idän ääreltä: Kuvia ja luonnoksia Japanista	Lafcadio Hearn	fi	t	
+32633	Time Enough at Last	Lyn Venable		+xyz	
+1037	The Life of John Bunyan	Edmund Venables		bhr	
+67474	The Experienced Angler; or Angling Improved	Robert Venables			
+18840	A Dream of Empire; Or, The House of Blennerhassett	William Henry Venable		h	
+52737	Muistelmia matkalta Venäjän Karjalassa kesällä 1879	A. V. Ervasti	fi	t	
+32307	A Brief Account of Radio-activity	F. P. Venable		s	
+49015	Venäläistä rakkautta	Anton Pavlovich Chekhov	fi	y	
+54997	Mémoires de Céleste Mogador, Volume 2	Céleste Vénard de Chabrillan	fr	+b	
+54975	Mémoires de Céleste Mogador, Volume 1	Céleste Vénard de Chabrillan	fr	+b	
+55023	Mémoires de Céleste Mogador, Volume 3	Céleste Vénard de Chabrillan	fr	+	
+44817	Muistelmia matkoilta Venäjällä vuosina 1854-1858	August Ahlqvist	fi	t	
+29599	Homesick	Lyn Venable		+x	
+48935	Kruunu ja okaita: Romantillinen kertomus suomalais-venäläisestä sodasta 1808-1809	Henrik af Trolle	fi	h	
+54512	Venäläisiä talonpoikia	Anton Pavlovich Chekhov	fi		
+55356	Bolshevismi ja olot Venäjällä	K. N. Rauhala	fi	h	
+54927	Kiannan rannoilta Kaspian poikki: Päiväkirjani kotimaassa ja Venäjällä v. 1902	Ilmari Kianto	fi	!bht	
+29205	Grove of the Unborn	Lyn Venable		x	
+53017	Pietari Suuri: Venäjän ensimmäinen keisari	K. O. Lindeqvist	fi	bh	
+51485	Päiväkirja matkaltani Venäjällä, ja käynti Leo Tolstoin luona keväällä 1899	Arvid Järnefelt	fi	bt	
+73494	40 kuukautta Neuvosto-Venäjällä	Heikki Välisalmi	fi	hz	
+65876	Theft	Bill Venable		+uxy	
+64148	Saga of the oak, and other poems	William Henry Venable		o	
+76312	Viimeinen tsaaritar: Venäjän keisarinnan Aleksandran tarina	Vladimir Poliakoff	fi	bh	
+60204	Mémoires de Céleste Mogador, Volume 4	Céleste Vénard de Chabrillan	fr		
+19629	Venäjän historia 1878-1918	Alfred von Hedenström	fi	h	
+71802	Veera Vorontzoff: Kertomus venäläisestä elämästä	S. V. Kovalevskaia	fi		
+75330	Yleinen Maatiede: Luonnollinen Maatide ynnä Venäjän valtakunta, Euroopassa olevine alusmaineen, valtiollisesti	Klas Corander	fi	hs	
+14435	Iivana eli suomalainen venäläisen puhemiehenä	Maiju Lassila	fi	u	
+16687	Latvasaaren kuninkaan hovilinna: Seikkailuja Venäjän rajalta	A. E. Ingman	fi	ae	
+65409	Itämerenmaakuntien venäläistyttämisyritys vuosina 1886-1906	Maanpakolainen	fi	h	
+56754	Nuori Venäjä	D. Gusjev-Orenburgski	fi	!	
+78777	Seikkailijatar: Venäläinen kertomus	Eino Leino	fi		
+4937	Hudibras, in Three Parts, Written in the Time of the Late Wars	Samuel Butler		ou	
+55215	Cuando la tierra era niña	Nathaniel Hawthorne	es	cfv	9
+4796	Jack Tier; Or, The Florida Reef	James Fenimore Cooper		a	
+39109	The Gold Diggings of Cape Horn: A Study of Life in Tierra del Fuego and Patagonia	John Randolph Spears		aht	2
+76274	The wilds of Patagonia: a narrative of the Swedish expedition to Patagonia, Tierra del Fuego and the Falkland…	Carl Skottsberg		!ant	12
+53457	Mümmelmann: Ein Tierbuch	Hermann Löns	de	nu	
+52857	Tierras Solares	Rubén Darío	es	t	
+72951	Die Tier- und Pflanzenwelt des Süsswassers. Erster Band.	F. A. Forel and others	de	ns	11
+53429	El sabor de la tierruca	José María de Pereda	es		
+72952	Die Tier- und Pflanzenwelt des Süsswassers. Zweiter Band.	C. Apstein and others	de	s	5
+13519	La Tierra de Todos	Vicente Blasco Ibáñez	es		
+68154	Tirano Banderas: Novela de tierra caliente	Ramón del Valle-Inclán	es		
+27220	Himmelsvolk: Ein Buch von Blumen, Tieren und Gott	Waldemar Bonsels	de	x	
+32425	Maurice Tiernay, Soldier of Fortune	Charles Lever		ah	2
+55559	Von Wundern und Tieren: Neue naturwissenschaftliche Plaudereien	Wilhelm Bölsche	de	n	
+74363	Im Zauber des Tierlebens	Friedrich von Lucanus	de	s	9
+69094	Lehrbuch der Toxikologie für Tierärzte	Eugen Fröhner	de	s	
+75185	Der Ameisenlöwe: eine biologische, tierpsychologische und reflexbiologische Untersuchung	Franz Doflein	de	s	9
+70435	Bingo und andere Tiergeschichten	Ernest Thompson Seton	de	y	10
+77002	Tiervater Brehm: Seine Forschungsreisen : Ein Gedenkblatt zum 100. Geburtstag	Kurt Floericke	de	bnt	4
+69267	Zwischen Pol und Äquator: Tiergeographische Lebensbilder	Kurt Floericke	de	ns	2
+58989	Tiere und Pflanzen in Wald und Feld	Arabella B. Buckley	de	+cn	3
+71714	Seltsame Käuze: Geschichten aus dem Tierleben	Arno Marx	de	y	
+63649	The Temptress (La tierra de todos)	Vicente Blasco Ibáñez			
+77785	Aussterbende Tiere: Biber, Nerz, Luchs, Uhu	Kurt Floericke	de		3
+76968	Straußenpolitik: Neue Tierfabeln	Th. Zell	de	ns	
+57872	Die Siedler von Hohenmoor: Ein Buch des Zornes und der Zuversicht	Max Dreyer	de	+	
+68561	The trial of Emile Zola: containing M. Zola's letter to President Faure relating to the Dreyfus case, and a…	Émile Zola		h	
+29398	French Reader on the Cumulative Method	Adolphe Dreyspring	fr	+c	
+38031	Cinq années de ma vie, 1894-1899	Alfred Dreyfus	fr	bh	
+64720	Lettres d'un Innocent: The Letters of Captain Dreyfus to His Wife	Alfred Dreyfus		bh	
+52191	Der unendliche Mensch: Gedichte	Arthur Drey	de	+!o	
+74762	Vers la lumière... impressions vécues: affaire Dreyfus	Séverine	fr	h	
+52173	Rajuilma: Huvinäytelmä yhdessä näytöksessä	Abraham Dreyfus	fi	d	
+56808	La vérité en marche: L'affaire Dreyfus	Émile Zola	fr	h	
+61965	Lettres d'un innocent	Alfred Dreyfus	fr	bh	
+75831	Viisi vuotta elämästäni, 1894-1899	Alfred Dreyfus	fi	bh	
+77052	An idea that saved a business	Leonard Dreyfuss		!i	
+77971	Gesänge zu der Oper Der Bergsturz bey Goldau: in drey Aufzüge		de		
+54691	Der Hodscha Nasreddin II. Band		de	+fuv	
+54690	Der Hodscha Nasreddin I. Band		de	+fuv	
+69540	Nasr'Eddine et son épouse	Pierre Mille	fr	u	
+42031	Διονυσίου Σολωμού - Άπαντα τα Ευρισκόμενα	Dionysios Solomos	el	+bo	
+44570	The Sunshade, the Glove, the Muff	Octave Uzanne		hj	7
+61239	Contes pour les bibliophiles	Octave Uzanne	fr	uy	8
+40877	Caprices d'un Bibliophile	Octave Uzanne	fr		
+17551	Le calendrier de Vénus	Octave Uzanne	fr	lu	
+28474	Notes and Queries, Number 192, July 2, 1853			fhv	
+32073	The Regular Brigade of the Fourteenth Army Corps, the Army of the Cumberland, in the Battle of Stone River, or…	Frederick Phisterer		hz	
+62182	Good Councell against the plague	Learned phisition		h	
+27833	Paedagogische Overwegingen	Eva Wilhelmina Asscher	nl		
+50264	Henrik Renqvist	Matthias Akiander	fi	bh	
+70460	Docas: The Indian boy of Santa Clara	Genevra Sisson Snedden		+c	3
+67050	The Perilous Seat	Caroline Dale Snedeker		+h	
+67763	Pormestarin vaimo: Romaani	Georg Ebers	fi	h	
+66772	A Dobay-ház: Regény	György Szemere	hu		

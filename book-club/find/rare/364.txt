@@ -1,303 +1,303 @@
 lets-read/a7dafd75-833f-41d6-bdc4-c6a1053cf3f9	My Pets	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/a7dafd75-833f-41d6-bdc4-c6a1053cf3f9/ສັດລ້ຽງຂອງຂ້ອຍ_eng_PORTRAIT_V12024.04.03T224014+0000.pdf	https://letsread-images.hamropatro.com/UKUJ5qPS8Snx3f-HZWkiOZqU0lM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/83b551d7-1463-4f23-b69a-a9fbb0bd24e0.png
-42946	Live toys: or, Anecdotes of our four-legged and other pets	Emma Davenport		cn
-49499	Noon-Day Fancies for Our Little Pets			+coy
-69886	Famous pets of famous people	Eleanor Lewis		bh
-23401	Our Pets			+c
-73801	My pets: Real happenings in my aviary	Marshall Saunders		bn
-66038	Wee Wee Songs for Our Little Pets	Leila Lee		+co
-71523	History of my pets	Grace Greenwood		cn
-19265	Red Saunders' Pets and Other Critters	Henry Wallace Phillips		+uy
-65665	My household of pets	Théophile Gautier		
-72118	The monastery of Petschenga: Sketches of Russian Lapland (from historical and legendary sources)	J. A. Friis		ht
-64363	The Little Pets of Arkkhan	Bill Garson		+!x
-28460	Bolden's Pets	F. L. Wallace		!x
-55661	Petsamon rata: Isänmaallinen unelma	Jalmari Kara	fi	
-29139	No Pets Allowed	Monette Cummings		+!x
-23307	Paulina and her Pets			c
-69003	Petsamhon valaskaloja onkimhan: Matkakuvaus	Jaakko Ikola	fi	atu
+42946	Live toys: or, Anecdotes of our four-legged and other pets	Emma Davenport		cn	
+49499	Noon-Day Fancies for Our Little Pets			+coy	28
+69886	Famous pets of famous people	Eleanor Lewis		bh	4
+23401	Our Pets			+c	
+73801	My pets: Real happenings in my aviary	Marshall Saunders		bn	5
+66038	Wee Wee Songs for Our Little Pets	Leila Lee		+co	8
+71523	History of my pets	Grace Greenwood		cn	
+19265	Red Saunders' Pets and Other Critters	Henry Wallace Phillips		+uy	
+65665	My household of pets	Théophile Gautier			2
+72118	The monastery of Petschenga: Sketches of Russian Lapland (from historical and legendary sources)	J. A. Friis		ht	
+64363	The Little Pets of Arkkhan	Bill Garson		+!x	
+28460	Bolden's Pets	F. L. Wallace		!x	
+55661	Petsamon rata: Isänmaallinen unelma	Jalmari Kara	fi		
+29139	No Pets Allowed	Monette Cummings		+!x	
+23307	Paulina and her Pets			c	
+69003	Petsamhon valaskaloja onkimhan: Matkakuvaus	Jaakko Ikola	fi	atu	
 lets-read/19a2b72d-ec99-4a6d-8b21-682f913e6d0c	Protect the Environment	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/19a2b72d-ec99-4a6d-8b21-682f913e6d0c/ຮັກສາສິ່ງແວດລ້ອມ_eng_PORTRAIT_V12024.04.02T161714+0000.pdf	https://letsread-images.hamropatro.com/ZrH1OjLKR1A3s62ZArnzhLmJ3rU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/088a901a-0e21-4bf3-92b0-ca85604648b4.png
 lets-read/9fbafbf1-0ff9-447f-a9b0-4e5861069558	Luh Ayu Manik Mas: Defender of the Environment	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9fbafbf1-0ff9-447f-a9b0-4e5861069558/Luh-Ayu-Manik-Mas,-Pahlawan-Lingkungan_eng_PORTRAIT_V12024.04.03T155342+0000.pdf	https://letsread-images.hamropatro.com/BalLJiqGo2w-lzkDNttWjr02e2I=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f0b85a59-f86f-4ebd-8180-bd085c29662e.jpg
-43820	Men of the Old Stone Age: Their Environment, Life and Art	Henry Fairfield Osborn		hj
-70835	Shakespeare's environment	C. C. Stopes		h
-49037	Health Service Support in a Nuclear, Biological, and Chemical Environment	United States. Department of the Army		hz
-50289	Social Environment and Moral Progress	Alfred Russel Wallace		hq
-55619	The Theory of Environment	Armin Hajman Koller		
-48038	Atoms, Nature, and Man: Man-made Radioactivity in the Environment	Neal O. Hines		s
-31508	Euthenics, the science of controllable environment	Ellen H. Richards		
-60008	London and Its Environs Described, vol. 5 (of 6)			hjt
-38837	Norman's New Orleans and Environs	Benjamin Moore Norman		ht
-71437	The Chickamauga Dam and its environs	Robert Sparks Walker		!h
-62611	The Stranger's Handbook to Chester and Its Environs	Thomas Hughes		hjt
-42350	The New Hand-Book to Lowestoft and Its Environs			ht
-59466	London and Its Environs Described, vol. 1 (of 6)			ht
-61127	London and Its Environs Described, vol. 4 (of 6)			h
-59856	London and Its Environs Described, vol. 2 (of 6)			ht
-54448	Hastings & Environs: A Sketch-Book	H. G. Hampton		jt
-60016	London and Its Environs Described, vol. 3 (of 6)			hjt
-61279	London and Its Environs Described, vol. 6 (of 6)			hjt
-58193	Villars and Its Environs	G. Flemwell		nt
-37130	Sheffield and its Environs 13th to the 17th century	T. Walter Hall		h
-70076	The Tusayan ritual: A study on the influence of environment on aboriginal cults	Jesse Walter Fewkes		frv
-22973	The English Husbandman	Gervase Markham		s
-42868	A thousand ways to please a husband with Bettina's best recipes	Louise Bennett Weaver and Helen Cowles LeCron		+!k
-57457	The Book of Husbandry	Anthony Fitzherbert		+s
-40538	Encyclopaedia Britannica, 11th Edition, "Husband" to "Hydrolysis"			
-38241	Uncle's Dream; and The Permanent Husband	Fyodor Dostoyevsky		+y
-26210	How to Cook Husbands	Elizabeth Strong Worthington		u
-46122	The Story of the Pullman Car	Joseph Husband		h
-74741	Horse-hoeing husbandry: or, an essay on the principles of vegetation and tillage. Designed to introduce a new…	Jethro Tull		s
-21767	Agatha's Husband: A Novel	Dinah Maria Mulock Craik		+l
-44326	Wanted: A Husband. A Novel	Samuel Hopkins Adams		!
-3544	How He Lied to Her Husband	Bernard Shaw		+du
-26635	The Rose-Garden Husband	Margaret Widdemer		+!l
-48181	Six Bad Husbands and Six Unhappy Wives	Ella Wheeler Wilcox		
-16719	The Husbands of Edith	George Barr McCutcheon		+u
-26437	The Rubaiyat of a Huffy Husband	Mary Wallace Bundy Little		+ou
-2597	Mrs. Skagg's Husbands and Other Stories	Bret Harte		uy
-42085	A Bachelor Husband	Ruby M. Ayres		+l
-47379	A Bold Stroke for a Husband: A Comedy in Five Acts	Hannah Cowley		+du
-55298	Her Husband's Purse	Helen Reimensnyder Martin		
-6742	The School for Husbands	Molière		du
-48626	Mollie's Substitute Husband	Max McConn		+
-51101	Nice Girl with 5 Husbands	Fritz Leiber		+!x
-65508	12 Pies Husbands Like Best: Aunt Jenny's Recipe Book	Lever Brothers Company		k
-63004	10 Cakes Husbands Like Best: From Spry's Recipe Round-up	Lever Brothers Company		k
-33960	What a Young Husband Ought to Know	Sylvanus Stall		
-70434	Americans by adoption: Brief biographies of great citizens born in foreign lands	Joseph Husband		bh
-69676	The Italian Alp-bee; or, The gold mine of husbandry	H. C. Hermann		ns
-67406	The Husband's Story: A Novel	David Graham Phillips		
-51460	A Husband for My Wife	William W. Stuart		+x
-6681	Sganarelle, or, the Self-Deceived Husband	Molière		d
-11476	Husbandry	W. W. Jacobs		+uy
-38931	The Perjur'd Husband; or, The Adventures of Venice. A Tragedy	Susanna Centlivre		+d
-71152	A lady and her husband	Amber Reeves Blanco White		!
-34436	Hints to Husbands: A Revelation of the Man-Midwife's Mysteries	George Morant		hq
-69970	The English Husbandman (The Second Booke)	Gervase Markham		ns
-34814	My Actor-Husband: A true story of American stage life			+b
-60613	Lover and Husband: A Novel	Mrs. Molesworth		
-57975	Excavating a Husband	Ella Bell Wallis		+al
-19523	A Husband by Proxy	Jack Steele		+e
-76916	Em's husband: A sequel to "Em"	Emma Dorothy Eliza Nevitte Southworth		l
-77676	The big town: How I and the Mrs. go to New York to see life and get Katie a husband	Ring Lardner		
-78473	Reflections of a beginning husband	Edward Sandford Martin		
-78606	Say it with bricks/Say it with oil: A few remarks about husbands/A few remarks about wives	Nina Wilcox Putnam and Ring Lardner		!
-75926	Through the Dark Continent, Vol. 1 (of 2): or, The sources of the Nile around the Great Lakes of Equatorial…	Henry M. Stanley		ht
-71480	The source of the Blue Nile: a record of a journey through the Soudan to Lake Tsana in western Abyssinia, and…	Arthur J. Hayes		aht
-3284	The Discovery of the Source of the Nile	John Hanning Speke		ht
-76825	Through the Dark Continent, Vol. 2 (of 2): or, The sources of the Nile around the Great Lakes of Equatorial…	Henry M. Stanley		ht
-70565	A thousand miles up the Nile	Amelia B. Edwards		ht
-75534	The Nile quest: a record of the exploration of the Nile and its basin	Harry Johnston		aht
-52212	My Winter on the Nile	Charles Dudley Warner		t
-54531	Travels to Discover the Source of the Nile, Volume 3 (of 5)	James Bruce		ht
-74151	Travels in Ethiopia, above the second cataract of the Nile: exhibiting the state of that country, and its…	G. A. Hoskins		ht
-5529	The Bride of the Nile — Complete	Georg Ebers		h
-54180	Travels to Discover the Source of the Nile, Volume 1 (of 5)	James Bruce		aht
-47944	The Admiral: A Romance of Nelson in the Year of the Nile	Douglas Brooke Wheelton Sladen		hl
-54181	Travels to Discover the Source of the Nile, Volume 2 (of 5)	James Bruce		ht
-55020	The Last Egyptian: A Romance of the Nile	L. Frank Baum		ah
-56502	Travels to Discover the Source of the Nile, Volume 4 (of 5)	James Bruce		ht
-57379	The Nile in 1904	William Willcocks		s
-3668	The Albert N'Yanza, Great Basin of the Nile, And Explorations of the Nile Sources	Samuel White Baker		ht
-2125	The Nile Tributaries of Abyssinia, and the Sword Hunters of the Hamran Arabs	Samuel White Baker		at
-8417	What Led to the Discovery of the Source of the Nile	John Hanning Speke		aht
-75453	Our search for a wilderness: An account of two ornithological expeditions to Venezuela and to British Guiana	Blair Niles and William Beebe		!nt
-76463	Bog-trotting for orchids	Grace Greylock Niles		nst
-72823	A journey to Central Africa: Or, Life and landscapes from Egypt to the Negro kingdoms of the White Nile	Bayard Taylor		t
-71808	The binding of the Nile and the new Soudan	Sidney Cornwallis Peel		h
-57962	Select Specimens of Natural History Collected in Travels to Discover the Source of the Nile. Volume 5.	James Bruce		nst
-14360	The Dawn and the Day; Or, The Buddha and the Christ, Part I	Henry Thayer Niles		hr
-73465	Expedition to discover the sources of the White Nile, in the years 1840, 1841, Vol. 1 (of 2)	Ferdinand Werne		ht
-5517	The Bride of the Nile — Volume 01	Georg Ebers		h
-5519	The Bride of the Nile — Volume 03	Georg Ebers		h
-7339	An Account of Sa-Go-Ye-Wat-Ha, or Red Jacket, and His People, 1750-1830	John Niles Hubbard		bh
-5524	The Bride of the Nile — Volume 08	Georg Ebers		h
-73466	Expedition to discover the sources of the White Nile, in the years 1840, 1841, Vol. 2 (of 2)	Ferdinand Werne		ht
-5520	The Bride of the Nile — Volume 04	Georg Ebers		h
-5518	The Bride of the Nile — Volume 02	Georg Ebers		h
-5522	The Bride of the Nile — Volume 06	Georg Ebers		h
-5525	The Bride of the Nile — Volume 09	Georg Ebers		h
-5523	The Bride of the Nile — Volume 07	Georg Ebers		h
-5526	The Bride of the Nile — Volume 10	Georg Ebers		h
-5521	The Bride of the Nile — Volume 05	Georg Ebers		h
-5527	The Bride of the Nile — Volume 11	Georg Ebers		h
-5528	The Bride of the Nile — Volume 12	Georg Ebers		h
-63558	Harlow Niles Higinbotham	Harriet Monroe		bh
-27211	Jerry's Charge Account	Hazel Hutchins Wilson		+!cu
-22087	Hazel Squirrel and Other Stories	Samuel E. Lowe		+acy
-43885	Alila, Our Little Philippine Cousin	Mary Hazelton Blanchard Wade		+ac
-14078	The Liberation of Italy, 1815-1870	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		h
-36222	Essays in the Study of Folk-Songs (1886)	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		fv
-46484	Our Little Eskimo Cousin	Mary Hazelton Blanchard Wade		+c
-42079	Mari, Our Little Norwegian Cousin	Mary Hazelton Blanchard Wade		+c
-43251	Yellow Thunder, Our Little Indian Cousin	Mary Hazelton Blanchard Wade		+c
-43908	Our Little Siamese Cousin	Mary Hazelton Blanchard Wade		+c
-55959	The Coming of the White Men: Stories of How Our Country Was Discovered	Mary Hazelton Blanchard Wade		+ach
-65720	The Place of Animals in Human Thought	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		fhq
-43252	Tessa, Our Little Italian Cousin	Mary Hazelton Blanchard Wade		+c
-76113	The horror in the burying-ground	Hazel Heald and H. P. Lovecraft		!wxy
-40101	Popular Technology; or, Professions and Trades. Vol. 2 (of 2)	Edward Hazen		hj
-42204	Our Little Turkish Cousin	Mary Hazelton Blanchard Wade		+c
-43462	Our Little Hawaiian Cousin	Mary Hazelton Blanchard Wade		+ac
-43833	Our Little Japanese Cousin	Mary Hazelton Blanchard Wade		+c
-41978	Our Little Irish Cousin	Mary Hazelton Blanchard Wade		+c
-55297	Hazelhurst	Enid Leigh Hunt		
-43639	Our Little Swiss Cousin	Mary Hazelton Blanchard Wade		+ac
-49627	The Ohio River Trade, 1788-1830	Hazel Yearsley Shaw		h
-39721	Popular Technology; or, Professions and Trades. Vol. 1 (of 2)	Edward Hazen		
-45845	Our Little Russian Cousin	Mary Hazelton Blanchard Wade		+c
-47022	Essays on the Greek Romances	Elizabeth Hazelton Haight		!fv
-43832	Our Little German Cousin	Mary Hazelton Blanchard Wade		+c
-41976	Mpuke, Our Little African Cousin	Mary Hazelton Blanchard Wade		+ac
-69025	The filtration of public water-supplies	Allen Hazen		s
-45995	Our Little Porto Rican Cousin	Mary Hazelton Blanchard Wade		c
-43585	Our Little Jewish Cousin	Mary Hazelton Blanchard Wade		+ch
-915	Library Work with Children	Alice Isabel Hazeltine		!ch
-43636	Our Little Cuban Cousin	Mary Hazelton Blanchard Wade		+ch
-13470	Bertha, Our Little German Cousin	Mary Hazelton Blanchard Wade		+cfv
-12588	Cavour	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		bh
-46720	The Border Spy; or, The Beautiful Captive of the Rebel Camp	Harry Hazelton		+aeh
-51416	De Hazen en de Kabouters	Henr. de Holl	nl	+co
-76279	Hazel bloom	Julia Carter Aldrich		or
-23623	The White Lady of Hazelwood: A Tale of the Fourteenth Century	Emily Sarah Holt		+h
-31370	Mistress Nell: A Merry Tale of a Merry Time	George Cochrane Hazelton		+h
-14784	Timid Hare: The Little Captive	Mary Hazelton Blanchard Wade		+ch
-68017	Hazel	Mary White Ovington		+c
-17800	Wych Hazel	Susan Warner and Anna Bartlett Warner		+a
-37280	Little Folks of North America	Mary Hazelton Blanchard Wade		c
-55957	A Study of Army Camp Life during American Revolution	Mary Hazel Snuff		hz
-51318	The Prisoner of the Mill; or, Captain Hayward's "Body Guard"	Harry Hazelton		+ah
-35045	The Hazeley Family	A. E. Johnson		
-25705	Suma y narracion de los Incas, que los indios llamaron Capaccuna, que fueron señores de la ciudad del Cuzco y…	Juan de Betanzos	es	fhv
-59492	Don Álvaro, o, La fuerza del Sino	Angel de Saavedra Rivas	es	d
-61244	Cosas que fueron: Cuadros de costumbres	Pedro Antonio de Alarcón	es	
-65689	Las Fuerzas Extrañas	Leopoldo Lugones	es	xy
-32235	Aguas fuertes	Armando Palacio Valdés	es	u
-14235	Más vale maña que fuerza	Manuel Tamayo y Baus		d
-19106	Reconocimiento del fuerte del Carmen del Rio Negro	Ambrosio Cramer	es	ht
-59244	Si yo fuera rico! Novela original	Luis Mariano de Larra	es	
-59068	Houston: The Feast Years. An Illustrated Essay	George Fuermann		!h
-3195	Mark Twain's Letters — Volume 3 (1876-1885)	Mark Twain		b
-41744	The Egyptian campaigns, 1882 to 1885	Charles Royle		hz
-57911	Outlines of Jewish History from B.C. 586 to C.E. 1885	Katie Magnus		h
-51390	Sixth annual report of the Bureau of ethnology. (1888 N 06 / 1884-1885)			fh
-11761	Scientific American Supplement, No. 514, November 7, 1885			s
-13401	Scientific American Supplement, No. 520, December 19, 1885			js
-55053	The Chautauquan, Vol. 05, February 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs
-52866	Eclectic Magazine of Foreign Literature, Science, and Art, January 1885			
-14041	Scientific American Supplement, No. 470, January 3, 1885			ns
-55251	The Chautauquan, Vol. 05, January 1885, No. 4	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hr
-14097	Scientific American Supplement, No. 483, April 4, 1885			bs
-14689	The Bay State Monthly — Volume 2, No. 6, March, 1885			h
-53212	Eclectic Magazine of Foreign Literature, Science, and Art, April 1885			
-12490	Scientific American Supplement, No. 492, June 6, 1885			s
-8490	Actes et Paroles, Volume 4: Depuis l'Exil 1876-1885	Victor Hugo	fr	h
-53228	Eclectic Magazine of Foreign Literature, Science, and Art, February 1885			r
-26185	Lippincott's Magazine, November 1885			
-55060	The Chautauquan, Vol. 05, March 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-14132	The Bay State Monthly — Volume 2, No. 5, February, 1885			bh
-11735	Scientific American Supplement, No. 481, March 21, 1885			js
-15840	Lippincott's Magazine, December, 1885			h
-41679	Our Little Ones and The Nursery, Vol. V, No. 9, July 1885			coy
-14131	The Bay State Monthly — Volume 2, No. 4, January, 1885			bh
-27662	Scientific American Supplement, No. 488, May 9, 1885			js
-55331	The Chautauquan, Vol. 05, May 1885, No. 8	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-55061	The Chautauquan, Vol. 05, April 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs
-30459	The American Missionary — Volume 39, No. 03, March, 1885			+hr
-55394	The Chautauquan, Vol. 05, June 1885, No. 9	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs
-13939	Scientific American Supplement, No. 484, April 11, 1885			s
-43870	The American Missionary — Volume 39, No. 11, November, 1885			hr
-55444	The Chautauquan, Vol. 05, July 1885, No. 10	Chautauqua Literary and Scientific Circle and Chautauqua Institution		
-31169	The American Missionary — Volume 39, No. 08, August, 1885			h
-9666	Scientific American Supplement, No. 497, July 11, 1885			s
-16792	Scientific American Supplement, No. 508, September 26, 1885			s
-14530	Lippincott's Magazine, August, 1885			t
-54117	Eclectic Magazine of Foreign Literature, Science, and Art, June 1885			h
-53772	Eclectic Magazine of Foreign Literature, Science, and Art, May 1885			h
-51160	XXXII Ballades in Blue China [1885]	Andrew Lang		o
-29158	Lippincott's Magazine, September, 1885			t
-7530	The Renascence of Hebrew Literature (1743-1885)	Nahum Slouschz		!h
-52887	Eclectic Magazine of Foreign Literature, Science, and Art, March 1885			bh
-7117	Memoirs of Sir Wemyss Reid 1842-1885	T. Wemyss Reid		b
-29074	The American Missionary — Volume 39, No. 02, February, 1885			hr
-24424	La Renaissance de la littérature hébraïque (1743-1885)	Nahum Slouschz	fr	!h
-30158	The American Missionary — Volume 39, No. 07, July, 1885			h
-14509	Lippincott's Magazine, October 1885			
-14524	Lippincott's Magazine Of Popular Literature And Science, Old Series, Vol. 36—New Series, Vol. 10, July 1885			u
-36350	The American Missionary — Volume 39, No. 10, October, 1885			h
-65840	Report on the Migration of Birds in the Spring and Autumn of 1885. Seventh Report	William Eagle Clarke and others		n
-34422	Lautrec; ou, Quinze ans de mœurs Parisiennes, 1885-1900	Gustave Coquiot	fr	bhj
-60187	The American Journal of Dental Science, Vol. XIX. No. 6. Oct. 1885			
-78889	Observations on the geology, zoology and botany of Hudson's Strait and Bay, made in 1885	Robert Bell		
-6144	Report of Commemorative Services with the Sermons and Addresses at the Seabury Centenary, 1883-1885.	Episcopal Church. Diocese of Connecticut		h
-13063	Kootut teokset 1: Runoelmia 1868-1885	J. H. Erkko	fi	o
-70903	The history of the 1st Batt. Wilts Volunteers, from 1861 to 1885	R. D. Gibney		hz
-56884	"Trip to the Sunny South" in March, 1885	L. S. D.		t
-35325	Memorandum ácerca das expedições realizadas na Zambesia septentrional durante os annos de 1885 a 1891	Carl Wiese	pt	h
-58385	The American Apiculturist. Vol. III. No. 6, June 15, 1885			ns
-46203	Über das Geistige in der Kunst, Insbesondere in der Malerei	Wassily Kandinsky	de	jq
-62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fov
-76512	Kandaules: 3-näytöksinen näytelmä	Jalmari Hahl	fi	dfv
-39665	A History of the Gipsies: with Specimens of the Gipsy Language	Walter Simson		h
-38587	The Victory At Sea	William Sowden Sims and Burton Jesse Hendrick		hz
-46443	Rogues and Vagabonds	George R. Sims		+e
-49853	How the Poor Live; and, Horrible London	George R. Sims		h
-49701	The Mysteries of Modern London	George R. Sims		e
-43858	The Botanical Magazine, Vol. 13	William Curtis and John Sims		ns
-49854	A Critique of Socialism	George R. Sims		q
-58836	Dagonet Abroad	George R. Sims		tu
-44688	To and Through Nebraska	Frances I. Sims Fulton		bht
-51454	John Bunyan and the Gipsies	James Simson		bh
-51456	Was John Bunyan a Gipsy?	James Simson		bh
-60899	Mary Jane Married: Tales of a Village Inn	George R. Sims		+u
-43072	Simson ja Delila: Kolminäytöksinen näytelmä	Johannes Linnankoski	fi	dfrv
-77243	Dorcas Dene, detective: Her adventures	George R. Sims		
-58246	Dagonet Ditties	George R. Sims		+ou
-18308	Het hedendaagsche Londen	George R. Sims	nl	ht
-78210	Dorcas Dene, detective: Her adventures (second series)	George R. Sims		
-3293	Chronicle of the Conquest of Granada, from the mss. of Fray Antonio Agapida	Washington Irving		hz
-75613	Cuentos de Fray Mocho	José S. Alvarez	es	uy
-45135	The Thick of the Fray at Zeebrugge, April 1918	Percy F. Westerman		!ah
-8732	Through the Fray: A Tale of the Luddite Riots	G. A. Henty		+h
-16148	Fray Luis de León: A Biographical Fragment	James Fitzmaurice-Kelly		bh
-62926	Historia del famoso predicador Fray Gerundio de Campazas, alias Zotes (1 de 2)	José Francisco de Isla	es	u
-63700	Historia del famoso predicador Fray Gerundio de Campazas, alias Zotes (2 de 2)	José Francisco de Isla	es	u
-1945	Egmont	Johann Wolfgang von Goethe		+dh
-2146	Egmont	Johann Wolfgang von Goethe	de	+d
-76803	Regeneration: A reply to Max Nordau	A. Egmont Hake		jq
-37312	Egmont: Viisinäytöksinen murhenäytelmä	Johann Wolfgang von Goethe	fi	d
-75126	Sab (novela original)	Gertrudis Gómez de Avellaneda	es	hl
-60884	El Quijote apócrifo	Alonso Fernández de Avellaneda	es	u
-36270	The Gospel of Evolution	Edward B. Aveling		qrs
-17639	A Alma Nova	Guilherme Avelino Chave de Azevedo	pt	o
-33572	Breves palavras sobre a cultura da Oliveira	Avelino Nunes d'Almeida	pt	s
-22355	Schelmuffskys wahrhaftige, kuriöse und sehr gefährliche Reisebeschreibung zu Wasser und zu Lande	Christian Reuter	de	au
-59826	The Unadjusted Girl, With Cases and Standpoint for Behavior Analysis	William Isaac Thomas		p
-74834	The pioneers of Unadilla village, 1784-1840: and, Reminiscences of village life and of Panama and California…	Francis W. Halsey and Gaius Leonard Halsey		h
-47420	Unaddressed Letters			
-73952	The voice of the void	John W. Campbell		!x
-41185	The Voice from the Void: The Great Wireless Mystery	William Le Queux		+e
-50827	Orphans of the Void	Michael Shaara		!x
-63189	Highwayman of the Void	Frederik Pohl		+!x
-64725	Valkyrie from the Void	Basil Wells		+!ax
-66396	Danger in the Void	Charles E. Fritch		!x
-68253	Thunder in the void	Henry Kuttner		!x
-61978	War-Gods of the Void	Henry Kuttner		+!x
-32162	The Beasts in the Void	Paul W. Fairman		+!x
-63518	Vandals of the Void	Robert Wilson		xz
-62350	Mutiny in the Void	Charles R. Tanner		+!x
-29457	Loot of the Void	Edwin K. Sloat		+!ax
-6333	Public Speaking: Principles and Practice	Irvah Lester Winter		
-35170	The Rhesus of Euripides	Euripides		+!dfv
-38335	Lettres à Madame Viardot	Ivan Sergeevich Turgenev	fr	+b
-22261	A Ioyfull medytacyon to all Englonde of the coronacyon of our moost naturall souerayne lorde kynge Henry the…	Stephen Hawes		ho
-75959	Ázsiai titkok, ázsiai emberek =: Man and mistery in Asia	Ferdynand Antoni Ossendowski	hu	t
-75135	Az aruvimi erdő titka és egyéb szatirák	Ferenc Molnár	hu	uy
-57128	Magyar titkok: Regény (2. kötet)	Ignácz Nagy	hu	
-57127	Magyar titkok: Regény (1. kötet)	Ignácz Nagy	hu	
-57129	Magyar titkok: Regény (3. kötet)	Ignácz Nagy	hu	
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht
-67743	L'Italia nel 1898 (Tumulti e reazione)	Napoleone Colajanni	it	h
-67563	A slemíl keservei	Ignotus	hu	
-68644	A falu jegyzője (1. kötet): Regény	József Eötvös	hu	
-68645	A falu jegyzője (2. kötet): Regény	József Eötvös	hu	h
-76424	Ihinen ja peto	Samuel Scoville	fi	ay
+43820	Men of the Old Stone Age: Their Environment, Life and Art	Henry Fairfield Osborn		hj	30
+70835	Shakespeare's environment	C. C. Stopes		h	
+49037	Health Service Support in a Nuclear, Biological, and Chemical Environment	United States. Department of the Army		hz	2
+50289	Social Environment and Moral Progress	Alfred Russel Wallace		hq	
+55619	The Theory of Environment	Armin Hajman Koller			
+48038	Atoms, Nature, and Man: Man-made Radioactivity in the Environment	Neal O. Hines		s	4
+31508	Euthenics, the science of controllable environment	Ellen H. Richards			
+60008	London and Its Environs Described, vol. 5 (of 6)			hjt	
+38837	Norman's New Orleans and Environs	Benjamin Moore Norman		ht	
+71437	The Chickamauga Dam and its environs	Robert Sparks Walker		!h	2
+62611	The Stranger's Handbook to Chester and Its Environs	Thomas Hughes		hjt	14
+42350	The New Hand-Book to Lowestoft and Its Environs			ht	
+59466	London and Its Environs Described, vol. 1 (of 6)			ht	
+61127	London and Its Environs Described, vol. 4 (of 6)			h	
+59856	London and Its Environs Described, vol. 2 (of 6)			ht	3
+54448	Hastings & Environs: A Sketch-Book	H. G. Hampton		jt	6
+60016	London and Its Environs Described, vol. 3 (of 6)			hjt	
+61279	London and Its Environs Described, vol. 6 (of 6)			hjt	
+58193	Villars and Its Environs	G. Flemwell		nt	
+37130	Sheffield and its Environs 13th to the 17th century	T. Walter Hall		h	
+70076	The Tusayan ritual: A study on the influence of environment on aboriginal cults	Jesse Walter Fewkes		frv	
+22973	The English Husbandman	Gervase Markham		s	
+42868	A thousand ways to please a husband with Bettina's best recipes	Louise Bennett Weaver and Helen Cowles LeCron		+!k	2
+57457	The Book of Husbandry	Anthony Fitzherbert		+s	
+40538	Encyclopaedia Britannica, 11th Edition, "Husband" to "Hydrolysis"				6
+38241	Uncle's Dream; and The Permanent Husband	Fyodor Dostoyevsky		+y	
+26210	How to Cook Husbands	Elizabeth Strong Worthington		u	
+46122	The Story of the Pullman Car	Joseph Husband		h	3
+74741	Horse-hoeing husbandry: or, an essay on the principles of vegetation and tillage. Designed to introduce a new…	Jethro Tull		s	5
+21767	Agatha's Husband: A Novel	Dinah Maria Mulock Craik		+l	
+44326	Wanted: A Husband. A Novel	Samuel Hopkins Adams		!	
+3544	How He Lied to Her Husband	Bernard Shaw		+du	
+26635	The Rose-Garden Husband	Margaret Widdemer		+!l	
+48181	Six Bad Husbands and Six Unhappy Wives	Ella Wheeler Wilcox			
+16719	The Husbands of Edith	George Barr McCutcheon		+u	
+26437	The Rubaiyat of a Huffy Husband	Mary Wallace Bundy Little		+ou	
+2597	Mrs. Skagg's Husbands and Other Stories	Bret Harte		uy	
+42085	A Bachelor Husband	Ruby M. Ayres		+l	
+47379	A Bold Stroke for a Husband: A Comedy in Five Acts	Hannah Cowley		+du	
+55298	Her Husband's Purse	Helen Reimensnyder Martin			
+6742	The School for Husbands	Molière		du	
+48626	Mollie's Substitute Husband	Max McConn		+	
+51101	Nice Girl with 5 Husbands	Fritz Leiber		+!x	
+65508	12 Pies Husbands Like Best: Aunt Jenny's Recipe Book	Lever Brothers Company		k	3
+63004	10 Cakes Husbands Like Best: From Spry's Recipe Round-up	Lever Brothers Company		k	
+33960	What a Young Husband Ought to Know	Sylvanus Stall			
+70434	Americans by adoption: Brief biographies of great citizens born in foreign lands	Joseph Husband		bh	
+69676	The Italian Alp-bee; or, The gold mine of husbandry	H. C. Hermann		ns	
+67406	The Husband's Story: A Novel	David Graham Phillips			
+51460	A Husband for My Wife	William W. Stuart		+x	
+6681	Sganarelle, or, the Self-Deceived Husband	Molière		d	
+11476	Husbandry	W. W. Jacobs		+uy	
+38931	The Perjur'd Husband; or, The Adventures of Venice. A Tragedy	Susanna Centlivre		+d	
+71152	A lady and her husband	Amber Reeves Blanco White		!	
+34436	Hints to Husbands: A Revelation of the Man-Midwife's Mysteries	George Morant		hq	
+69970	The English Husbandman (The Second Booke)	Gervase Markham		ns	3
+34814	My Actor-Husband: A true story of American stage life			+b	
+60613	Lover and Husband: A Novel	Mrs. Molesworth			
+57975	Excavating a Husband	Ella Bell Wallis		+al	
+19523	A Husband by Proxy	Jack Steele		+e	
+76916	Em's husband: A sequel to "Em"	Emma Dorothy Eliza Nevitte Southworth		l	
+77676	The big town: How I and the Mrs. go to New York to see life and get Katie a husband	Ring Lardner			
+78473	Reflections of a beginning husband	Edward Sandford Martin			
+78606	Say it with bricks/Say it with oil: A few remarks about husbands/A few remarks about wives	Nina Wilcox Putnam and Ring Lardner		!	
+75926	Through the Dark Continent, Vol. 1 (of 2): or, The sources of the Nile around the Great Lakes of Equatorial…	Henry M. Stanley		ht	15
+71480	The source of the Blue Nile: a record of a journey through the Soudan to Lake Tsana in western Abyssinia, and…	Arthur J. Hayes		aht	6
+3284	The Discovery of the Source of the Nile	John Hanning Speke		ht	
+76825	Through the Dark Continent, Vol. 2 (of 2): or, The sources of the Nile around the Great Lakes of Equatorial…	Henry M. Stanley		ht	16
+70565	A thousand miles up the Nile	Amelia B. Edwards		ht	2
+75534	The Nile quest: a record of the exploration of the Nile and its basin	Harry Johnston		aht	27
+52212	My Winter on the Nile	Charles Dudley Warner		t	15
+54531	Travels to Discover the Source of the Nile, Volume 3 (of 5)	James Bruce		ht	
+74151	Travels in Ethiopia, above the second cataract of the Nile: exhibiting the state of that country, and its…	G. A. Hoskins		ht	28
+5529	The Bride of the Nile — Complete	Georg Ebers		h	
+54180	Travels to Discover the Source of the Nile, Volume 1 (of 5)	James Bruce		aht	
+47944	The Admiral: A Romance of Nelson in the Year of the Nile	Douglas Brooke Wheelton Sladen		hl	
+54181	Travels to Discover the Source of the Nile, Volume 2 (of 5)	James Bruce		ht	
+55020	The Last Egyptian: A Romance of the Nile	L. Frank Baum		ah	3
+56502	Travels to Discover the Source of the Nile, Volume 4 (of 5)	James Bruce		ht	
+57379	The Nile in 1904	William Willcocks		s	7
+3668	The Albert N'Yanza, Great Basin of the Nile, And Explorations of the Nile Sources	Samuel White Baker		ht	
+2125	The Nile Tributaries of Abyssinia, and the Sword Hunters of the Hamran Arabs	Samuel White Baker		at	
+8417	What Led to the Discovery of the Source of the Nile	John Hanning Speke		aht	
+75453	Our search for a wilderness: An account of two ornithological expeditions to Venezuela and to British Guiana	Blair Niles and William Beebe		!nt	8
+76463	Bog-trotting for orchids	Grace Greylock Niles		nst	9
+72823	A journey to Central Africa: Or, Life and landscapes from Egypt to the Negro kingdoms of the White Nile	Bayard Taylor		t	2
+71808	The binding of the Nile and the new Soudan	Sidney Cornwallis Peel		h	
+57962	Select Specimens of Natural History Collected in Travels to Discover the Source of the Nile. Volume 5.	James Bruce		nst	3
+14360	The Dawn and the Day; Or, The Buddha and the Christ, Part I	Henry Thayer Niles		hr	
+73465	Expedition to discover the sources of the White Nile, in the years 1840, 1841, Vol. 1 (of 2)	Ferdinand Werne		ht	
+5517	The Bride of the Nile — Volume 01	Georg Ebers		h	
+5519	The Bride of the Nile — Volume 03	Georg Ebers		h	
+7339	An Account of Sa-Go-Ye-Wat-Ha, or Red Jacket, and His People, 1750-1830	John Niles Hubbard		bh	
+5524	The Bride of the Nile — Volume 08	Georg Ebers		h	
+73466	Expedition to discover the sources of the White Nile, in the years 1840, 1841, Vol. 2 (of 2)	Ferdinand Werne		ht	
+5520	The Bride of the Nile — Volume 04	Georg Ebers		h	
+5518	The Bride of the Nile — Volume 02	Georg Ebers		h	
+5522	The Bride of the Nile — Volume 06	Georg Ebers		h	
+5525	The Bride of the Nile — Volume 09	Georg Ebers		h	
+5523	The Bride of the Nile — Volume 07	Georg Ebers		h	
+5526	The Bride of the Nile — Volume 10	Georg Ebers		h	
+5521	The Bride of the Nile — Volume 05	Georg Ebers		h	
+5527	The Bride of the Nile — Volume 11	Georg Ebers		h	
+5528	The Bride of the Nile — Volume 12	Georg Ebers		h	
+63558	Harlow Niles Higinbotham	Harriet Monroe		bh	
+27211	Jerry's Charge Account	Hazel Hutchins Wilson		+!cu	
+22087	Hazel Squirrel and Other Stories	Samuel E. Lowe		+acy	4
+43885	Alila, Our Little Philippine Cousin	Mary Hazelton Blanchard Wade		+ac	
+14078	The Liberation of Italy, 1815-1870	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		h	
+36222	Essays in the Study of Folk-Songs (1886)	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		fv	
+46484	Our Little Eskimo Cousin	Mary Hazelton Blanchard Wade		+c	
+42079	Mari, Our Little Norwegian Cousin	Mary Hazelton Blanchard Wade		+c	
+43251	Yellow Thunder, Our Little Indian Cousin	Mary Hazelton Blanchard Wade		+c	
+43908	Our Little Siamese Cousin	Mary Hazelton Blanchard Wade		+c	
+55959	The Coming of the White Men: Stories of How Our Country Was Discovered	Mary Hazelton Blanchard Wade		+ach	
+65720	The Place of Animals in Human Thought	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		fhq	9
+43252	Tessa, Our Little Italian Cousin	Mary Hazelton Blanchard Wade		+c	
+76113	The horror in the burying-ground	Hazel Heald and H. P. Lovecraft		!wxy	
+40101	Popular Technology; or, Professions and Trades. Vol. 2 (of 2)	Edward Hazen		hj	3
+42204	Our Little Turkish Cousin	Mary Hazelton Blanchard Wade		+c	
+43462	Our Little Hawaiian Cousin	Mary Hazelton Blanchard Wade		+ac	
+43833	Our Little Japanese Cousin	Mary Hazelton Blanchard Wade		+c	
+41978	Our Little Irish Cousin	Mary Hazelton Blanchard Wade		+c	
+55297	Hazelhurst	Enid Leigh Hunt			
+43639	Our Little Swiss Cousin	Mary Hazelton Blanchard Wade		+ac	
+49627	The Ohio River Trade, 1788-1830	Hazel Yearsley Shaw		h	
+39721	Popular Technology; or, Professions and Trades. Vol. 1 (of 2)	Edward Hazen			3
+45845	Our Little Russian Cousin	Mary Hazelton Blanchard Wade		+c	
+47022	Essays on the Greek Romances	Elizabeth Hazelton Haight		!fv	
+43832	Our Little German Cousin	Mary Hazelton Blanchard Wade		+c	
+41976	Mpuke, Our Little African Cousin	Mary Hazelton Blanchard Wade		+ac	
+69025	The filtration of public water-supplies	Allen Hazen		s	12
+45995	Our Little Porto Rican Cousin	Mary Hazelton Blanchard Wade		c	
+43585	Our Little Jewish Cousin	Mary Hazelton Blanchard Wade		+ch	
+915	Library Work with Children	Alice Isabel Hazeltine		!ch	
+43636	Our Little Cuban Cousin	Mary Hazelton Blanchard Wade		+ch	
+13470	Bertha, Our Little German Cousin	Mary Hazelton Blanchard Wade		+cfv	
+12588	Cavour	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		bh	
+46720	The Border Spy; or, The Beautiful Captive of the Rebel Camp	Harry Hazelton		+aeh	
+51416	De Hazen en de Kabouters	Henr. de Holl	nl	+co	5
+76279	Hazel bloom	Julia Carter Aldrich		or	
+23623	The White Lady of Hazelwood: A Tale of the Fourteenth Century	Emily Sarah Holt		+h	
+31370	Mistress Nell: A Merry Tale of a Merry Time	George Cochrane Hazelton		+h	
+14784	Timid Hare: The Little Captive	Mary Hazelton Blanchard Wade		+ch	
+68017	Hazel	Mary White Ovington		+c	
+17800	Wych Hazel	Susan Warner and Anna Bartlett Warner		+a	
+37280	Little Folks of North America	Mary Hazelton Blanchard Wade		c	
+55957	A Study of Army Camp Life during American Revolution	Mary Hazel Snuff		hz	
+51318	The Prisoner of the Mill; or, Captain Hayward's "Body Guard"	Harry Hazelton		+ah	
+35045	The Hazeley Family	A. E. Johnson			
+25705	Suma y narracion de los Incas, que los indios llamaron Capaccuna, que fueron señores de la ciudad del Cuzco y…	Juan de Betanzos	es	fhv	
+59492	Don Álvaro, o, La fuerza del Sino	Angel de Saavedra Rivas	es	d	
+61244	Cosas que fueron: Cuadros de costumbres	Pedro Antonio de Alarcón	es		
+65689	Las Fuerzas Extrañas	Leopoldo Lugones	es	xy	
+32235	Aguas fuertes	Armando Palacio Valdés	es	u	
+14235	Más vale maña que fuerza	Manuel Tamayo y Baus		d	
+19106	Reconocimiento del fuerte del Carmen del Rio Negro	Ambrosio Cramer	es	ht	
+59244	Si yo fuera rico! Novela original	Luis Mariano de Larra	es		
+59068	Houston: The Feast Years. An Illustrated Essay	George Fuermann		!h	8
+3195	Mark Twain's Letters — Volume 3 (1876-1885)	Mark Twain		b	
+41744	The Egyptian campaigns, 1882 to 1885	Charles Royle		hz	3
+57911	Outlines of Jewish History from B.C. 586 to C.E. 1885	Katie Magnus		h	
+51390	Sixth annual report of the Bureau of ethnology. (1888 N 06 / 1884-1885)			fh	
+11761	Scientific American Supplement, No. 514, November 7, 1885			s	9
+13401	Scientific American Supplement, No. 520, December 19, 1885			js	9
+55053	The Chautauquan, Vol. 05, February 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs	
+52866	Eclectic Magazine of Foreign Literature, Science, and Art, January 1885				
+14041	Scientific American Supplement, No. 470, January 3, 1885			ns	9
+55251	The Chautauquan, Vol. 05, January 1885, No. 4	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hr	
+14097	Scientific American Supplement, No. 483, April 4, 1885			bs	17
+14689	The Bay State Monthly — Volume 2, No. 6, March, 1885			h	3
+53212	Eclectic Magazine of Foreign Literature, Science, and Art, April 1885				
+12490	Scientific American Supplement, No. 492, June 6, 1885			s	10
+8490	Actes et Paroles, Volume 4: Depuis l'Exil 1876-1885	Victor Hugo	fr	h	
+53228	Eclectic Magazine of Foreign Literature, Science, and Art, February 1885			r	
+26185	Lippincott's Magazine, November 1885				
+55060	The Chautauquan, Vol. 05, March 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+14132	The Bay State Monthly — Volume 2, No. 5, February, 1885			bh	
+11735	Scientific American Supplement, No. 481, March 21, 1885			js	15
+15840	Lippincott's Magazine, December, 1885			h	
+41679	Our Little Ones and The Nursery, Vol. V, No. 9, July 1885			coy	3
+14131	The Bay State Monthly — Volume 2, No. 4, January, 1885			bh	
+27662	Scientific American Supplement, No. 488, May 9, 1885			js	5
+55331	The Chautauquan, Vol. 05, May 1885, No. 8	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+55061	The Chautauquan, Vol. 05, April 1885	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs	
+30459	The American Missionary — Volume 39, No. 03, March, 1885			+hr	
+55394	The Chautauquan, Vol. 05, June 1885, No. 9	Chautauqua Literary and Scientific Circle and Chautauqua Institution		qs	
+13939	Scientific American Supplement, No. 484, April 11, 1885			s	8
+43870	The American Missionary — Volume 39, No. 11, November, 1885			hr	
+55444	The Chautauquan, Vol. 05, July 1885, No. 10	Chautauqua Literary and Scientific Circle and Chautauqua Institution			
+31169	The American Missionary — Volume 39, No. 08, August, 1885			h	
+9666	Scientific American Supplement, No. 497, July 11, 1885			s	6
+16792	Scientific American Supplement, No. 508, September 26, 1885			s	2
+14530	Lippincott's Magazine, August, 1885			t	
+54117	Eclectic Magazine of Foreign Literature, Science, and Art, June 1885			h	
+53772	Eclectic Magazine of Foreign Literature, Science, and Art, May 1885			h	
+51160	XXXII Ballades in Blue China [1885]	Andrew Lang		o	
+29158	Lippincott's Magazine, September, 1885			t	
+7530	The Renascence of Hebrew Literature (1743-1885)	Nahum Slouschz		!h	
+52887	Eclectic Magazine of Foreign Literature, Science, and Art, March 1885			bh	
+7117	Memoirs of Sir Wemyss Reid 1842-1885	T. Wemyss Reid		b	
+29074	The American Missionary — Volume 39, No. 02, February, 1885			hr	
+24424	La Renaissance de la littérature hébraïque (1743-1885)	Nahum Slouschz	fr	!h	
+30158	The American Missionary — Volume 39, No. 07, July, 1885			h	
+14509	Lippincott's Magazine, October 1885				
+14524	Lippincott's Magazine Of Popular Literature And Science, Old Series, Vol. 36—New Series, Vol. 10, July 1885			u	
+36350	The American Missionary — Volume 39, No. 10, October, 1885			h	
+65840	Report on the Migration of Birds in the Spring and Autumn of 1885. Seventh Report	William Eagle Clarke and others		n	
+34422	Lautrec; ou, Quinze ans de mœurs Parisiennes, 1885-1900	Gustave Coquiot	fr	bhj	
+60187	The American Journal of Dental Science, Vol. XIX. No. 6. Oct. 1885				
+78889	Observations on the geology, zoology and botany of Hudson's Strait and Bay, made in 1885	Robert Bell			
+6144	Report of Commemorative Services with the Sermons and Addresses at the Seabury Centenary, 1883-1885.	Episcopal Church. Diocese of Connecticut		h	
+13063	Kootut teokset 1: Runoelmia 1868-1885	J. H. Erkko	fi	o	
+70903	The history of the 1st Batt. Wilts Volunteers, from 1861 to 1885	R. D. Gibney		hz	
+56884	"Trip to the Sunny South" in March, 1885	L. S. D.		t	
+35325	Memorandum ácerca das expedições realizadas na Zambesia septentrional durante os annos de 1885 a 1891	Carl Wiese	pt	h	
+58385	The American Apiculturist. Vol. III. No. 6, June 15, 1885			ns	
+46203	Über das Geistige in der Kunst, Insbesondere in der Malerei	Wassily Kandinsky	de	jq	3
+62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fov	
+76512	Kandaules: 3-näytöksinen näytelmä	Jalmari Hahl	fi	dfv	
+39665	A History of the Gipsies: with Specimens of the Gipsy Language	Walter Simson		h	
+38587	The Victory At Sea	William Sowden Sims and Burton Jesse Hendrick		hz	
+46443	Rogues and Vagabonds	George R. Sims		+e	
+49853	How the Poor Live; and, Horrible London	George R. Sims		h	
+49701	The Mysteries of Modern London	George R. Sims		e	
+43858	The Botanical Magazine, Vol. 13	William Curtis and John Sims		ns	3
+49854	A Critique of Socialism	George R. Sims		q	
+58836	Dagonet Abroad	George R. Sims		tu	
+44688	To and Through Nebraska	Frances I. Sims Fulton		bht	
+51454	John Bunyan and the Gipsies	James Simson		bh	
+51456	Was John Bunyan a Gipsy?	James Simson		bh	
+60899	Mary Jane Married: Tales of a Village Inn	George R. Sims		+u	
+43072	Simson ja Delila: Kolminäytöksinen näytelmä	Johannes Linnankoski	fi	dfrv	
+77243	Dorcas Dene, detective: Her adventures	George R. Sims			
+58246	Dagonet Ditties	George R. Sims		+ou	
+18308	Het hedendaagsche Londen	George R. Sims	nl	ht	
+78210	Dorcas Dene, detective: Her adventures (second series)	George R. Sims			
+3293	Chronicle of the Conquest of Granada, from the mss. of Fray Antonio Agapida	Washington Irving		hz	
+75613	Cuentos de Fray Mocho	José S. Alvarez	es	uy	
+45135	The Thick of the Fray at Zeebrugge, April 1918	Percy F. Westerman		!ah	
+8732	Through the Fray: A Tale of the Luddite Riots	G. A. Henty		+h	
+16148	Fray Luis de León: A Biographical Fragment	James Fitzmaurice-Kelly		bh	
+62926	Historia del famoso predicador Fray Gerundio de Campazas, alias Zotes (1 de 2)	José Francisco de Isla	es	u	
+63700	Historia del famoso predicador Fray Gerundio de Campazas, alias Zotes (2 de 2)	José Francisco de Isla	es	u	
+1945	Egmont	Johann Wolfgang von Goethe		+dh	
+2146	Egmont	Johann Wolfgang von Goethe	de	+d	
+76803	Regeneration: A reply to Max Nordau	A. Egmont Hake		jq	
+37312	Egmont: Viisinäytöksinen murhenäytelmä	Johann Wolfgang von Goethe	fi	d	
+75126	Sab (novela original)	Gertrudis Gómez de Avellaneda	es	hl	
+60884	El Quijote apócrifo	Alonso Fernández de Avellaneda	es	u	
+36270	The Gospel of Evolution	Edward B. Aveling		qrs	
+17639	A Alma Nova	Guilherme Avelino Chave de Azevedo	pt	o	
+33572	Breves palavras sobre a cultura da Oliveira	Avelino Nunes d'Almeida	pt	s	
+22355	Schelmuffskys wahrhaftige, kuriöse und sehr gefährliche Reisebeschreibung zu Wasser und zu Lande	Christian Reuter	de	au	
+59826	The Unadjusted Girl, With Cases and Standpoint for Behavior Analysis	William Isaac Thomas		p	
+74834	The pioneers of Unadilla village, 1784-1840: and, Reminiscences of village life and of Panama and California…	Francis W. Halsey and Gaius Leonard Halsey		h	
+47420	Unaddressed Letters				
+73952	The voice of the void	John W. Campbell		!x	
+41185	The Voice from the Void: The Great Wireless Mystery	William Le Queux		+e	
+50827	Orphans of the Void	Michael Shaara		!x	
+63189	Highwayman of the Void	Frederik Pohl		+!x	
+64725	Valkyrie from the Void	Basil Wells		+!ax	
+66396	Danger in the Void	Charles E. Fritch		!x	
+68253	Thunder in the void	Henry Kuttner		!x	
+61978	War-Gods of the Void	Henry Kuttner		+!x	
+32162	The Beasts in the Void	Paul W. Fairman		+!x	
+63518	Vandals of the Void	Robert Wilson		xz	
+62350	Mutiny in the Void	Charles R. Tanner		+!x	
+29457	Loot of the Void	Edwin K. Sloat		+!ax	
+6333	Public Speaking: Principles and Practice	Irvah Lester Winter			
+35170	The Rhesus of Euripides	Euripides		+!dfv	
+38335	Lettres à Madame Viardot	Ivan Sergeevich Turgenev	fr	+b	
+22261	A Ioyfull medytacyon to all Englonde of the coronacyon of our moost naturall souerayne lorde kynge Henry the…	Stephen Hawes		ho	
+75959	Ázsiai titkok, ázsiai emberek =: Man and mistery in Asia	Ferdynand Antoni Ossendowski	hu	t	
+75135	Az aruvimi erdő titka és egyéb szatirák	Ferenc Molnár	hu	uy	
+57128	Magyar titkok: Regény (2. kötet)	Ignácz Nagy	hu		
+57127	Magyar titkok: Regény (1. kötet)	Ignácz Nagy	hu		
+57129	Magyar titkok: Regény (3. kötet)	Ignácz Nagy	hu		2
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+67743	L'Italia nel 1898 (Tumulti e reazione)	Napoleone Colajanni	it	h	
+67563	A slemíl keservei	Ignotus	hu		
+68644	A falu jegyzője (1. kötet): Regény	József Eötvös	hu		
+68645	A falu jegyzője (2. kötet): Regény	József Eötvös	hu	h	
+76424	Ihinen ja peto	Samuel Scoville	fi	ay	

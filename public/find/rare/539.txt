@@ -1,138 +1,138 @@
-22675	Home Life in Colonial Days	Alice Morse Earle		h
-39049	Old-Time Gardens, Newly Set Forth	Alice Morse Earle		hn
-43863	Child Life in Colonial Days	Alice Morse Earle		h
-53057	Furniture of the Olden Time	Frances Clary Morse		hj
-34005	Curious Punishments of Bygone Days	Alice Morse Earle		h
-11018	Samuel F. B. Morse, His Letters and Journals	Samuel Finley Breese Morse		bh
-12800	Abraham Lincoln, Volume I	John T. Morse		bh
-41634	Martin Van Buren	Edward Morse Shepard		bh
-24159	Customs and Fashions in Old New England	Alice Morse Earle		h
-37272	Stage-coach and Tavern Days	Alice Morse Earle		h
-12375	Masters of space: Morse and the telegraph; Thompson and the cable; Bell and the telephone; Marconi and the…	Walter Kellogg Towers		h
-62817	Revolutionary Europe, 1789-1815	H. Morse Stephens		hz
-8659	Sabbath in Puritan New England	Alice Morse Earle		h
-12801	Abraham Lincoln, Volume II	John T. Morse		bhz
-20183	John Quincy Adams	John T. Morse		bh
-45581	The Story of the Nations: Portugal	H. Morse Stephens		h
-52302	Those Brewster Children	Florence Morse Kingsley		cl
-40917	Storie da ridere.... e da piangere	Ercole Luigi Morselli	it	uy
-41655	Stephen: A Soldier of the Cross	Florence Morse Kingsley		h
-44270	Mars and Its Mystery	Edward Sylvester Morse		sx
-51797	To the Highest Bidder	Florence Morse Kingsley		+
-26496	Rembrandt's Etching Technique: An Example	Peter Morse		j
-31226	Rulers of India: Albuquerque	H. Morse Stephens		bhz
-41043	The Old First Massachusetts Coast Artillery in War and Peace	Frederick Morse Cutler		hz
-18140	An Alabaster Box	Mary Eleanor Wilkins Freeman and Florence Morse Kingsley		+
-54523	Tor, a Street Boy of Jerusalem	Florence Morse Kingsley		+h
-17430	Morsamor	Juan Valera	es	h
-73641	Lives of the electricians: Professors Tyndall, Wheatstone, and Morse.	William T. Jeans		bs
-51495	The Uncensored Letters of a Canteen Girl	Katharine Duncan Morse		bh
-77000	China collecting in America	Alice Morse Earle		hj
-72327	Colonial days in old New York	Alice Morse Earle		h
-38490	And So They Were Married	Florence Morse Kingsley		l
-71532	Colonial dames and good wives	Alice Morse Earle		h
-50985	A Treatise on Acupuncturation	James Morss Churchill		
-52447	Truthful Jane	Florence Morse Kingsley		+
-28102	The Transfiguration of Miss Philura	Florence Morse Kingsley		l
-71873	In old Narragansett; romances and realities	Alice Morse Earle		h
-37372	In the Russian Ranks: A Soldier's Account of the Fighting in Poland	John Morse		bhz
-46133	Lammermoorin morsian	Walter Scott	fi	hl
-50756	Hatanpään Heikki ja hänen morsiamensa: Kertomus Tuomas piispan ajoilta	Evald Ferdinand Jahnsson	fi	h
-14161	Koskenlaskijan morsian	Väinö Kataja	fi	
-62901	Orione	Ercole Luigi Morselli	it	dfv
-59878	La prigione; Acqua sul fuoco	Ercole Luigi Morselli	it	d
-54592	Morsiuspuku	Alexandre Dumas	fi	h
-62090	Favole per i Re d'oggi	Ercole Luigi Morselli	it	fv
-60818	Valkea morsian: Runoja	Aarni Kouta	fi	o
-68206	Morsian	Emilie Flygare-Carlén	fi	
-57281	Morsiusmarssi	Bjørnstjerne Bjørnson	fi	
-70109	Historic Jamaica	Frank Cundall		h
-35410	Jamaican song and story: Annancy stories, digging sings, ring tunes, and dancing tunes			+fv
-23425	Die Kurtisane Jamaica	Hans Bethge	de	+l
-73391	The birds of Jamaica	Philip Henry Gosse		ns
-75530	A high wind in Jamaica	Richard Hughes		!
-56212	Comme quoi Napoléon n'a jamais existé	J.-B. Pérès	fr	fhv
-3699	Miss Sarah Jack of Spanish Town, Jamaica	Anthony Trollope		hl
-74725	Jamaica as it is, 1903	B. Pullen-Burry		t
-73392	Illustrations of the birds of Jamaica	Philip Henry Gosse		jns
-7046	Annals and Reminiscences of Jamaica Plain	Harriet Manning Whitcomb		h
-15397	Francia; Un bienfait n'est jamais perdu	George Sand	fr	+h
-46994	The pears of New York	U. P. Hedrick		!s
-45978	The grapes of New York	U. P. Hedrick		!s
-47263	The peaches of New York	U. P. Hedrick		s
-72770	The plums of New York	U. P. Hedrick		!s
-46327	The cherries of New York	U. P. Hedrick		!s
-29659	Manual of American grape-growing	U. P. Hedrick		s
-23691	Archeological Expedition to Arizona in 1895	Jesse Walter Fewkes		h
-42266	Antiquities of the Mesa Verde National Park: Cliff Palace	Jesse Walter Fewkes		h
-42175	The Winter Solstice Altars at Hano Pueblo	Jesse Walter Fewkes		hr
-38836	Catalogo de los Objetos Etnologicos y Arqueologicos Exhibidos por la Expedición Hemenway	Jesse Walter Fewkes and others	es	h
-17997	Contribution to Passamaquoddy Folk-Lore	Jesse Walter Fewkes		fhv
-69319	Prehistoric villages, castles, and towers of southwestern Colorado	Jesse Walter Fewkes		h
-70555	The feather symbol in ancient Hopi designs	Jesse Walter Fewkes		fhjrv
-71003	Tusayan katcinas	Jesse Walter Fewkes		r
-70751	Archeological investigations in New Mexico, Colorado, and Utah	Jesse Walter Fewkes		h
-70366	Antiquities of the Mesa Verde National Park: Spruce-tree House	Jesse Walter Fewkes		h
-69978	Types of prehistoric Southwestern architecture	Jesse Walter Fewkes		hj
-70166	The Katcina altars in Hopi worship	Jesse Walter Fewkes		hr
-70076	The Tusayan ritual: A study on the influence of environment on aboriginal cults	Jesse Walter Fewkes		frv
-70601	Archeology of the lower Mimbres valley, New Mexico	Jesse Walter Fewkes		h
-70346	The Alósaka cult of the Hopi Indians	Jesse Walter Fewkes		fhrv
-72541	Preliminary report on a visit to the Navaho National Monument, Arizona	Jesse Walter Fewkes		h
-70029	Biography and bibliography of Jesse Walter Fewkes			!bh
-56244	Sonnets and Poems	Eleanor Farjeon		+!o
-43190	Blade-O'-Grass. Golden Grain. and Bread and Cheese and Kisses.	B. L. Farjeon		+
-56074	Pan-Worship, and Other Poems	Eleanor Farjeon		+!fov
-42972	Aaron the Jew: A Novel	B. L. Farjeon		+h
-42973	The House of the White Shadows	B. L. Farjeon		+e
-42905	Great Porter Square: A Mystery. v. 1	B. L. Farjeon		+e
-2032	Martin Pippin in the Apple Orchard	Eleanor Farjeon		+!flv
-56082	Dream-Songs for the Belovèd	Eleanor Farjeon		+!o
-53085	The Nine of Hearts: A Novel	B. L. Farjeon		e
-45525	The Betrayal of John Fordham	B. L. Farjeon		+e
-53224	Basil and Annette: A Novel	B. L. Farjeon		+
-45792	London's Heart: A Novel	B. L. Farjeon		+
-45919	Grif: A Story of Australian Life	B. L. Farjeon		+a
-45881	A Secret Inheritance (Volume 2 of 3)	B. L. Farjeon		
-43199	The Last Tenant	B. L. Farjeon		+eu
-42906	Great Porter Square: A Mystery. v. 2	B. L. Farjeon		+e
-39878	Miser Farebrother: A Novel (vol. 2 of 3)	B. L. Farjeon		+
-45880	A Secret Inheritance (Volume 1 of 3)	B. L. Farjeon		+
-43198	Samuel Boyd of Catchpole Square: A Mystery	B. L. Farjeon		+e
-42974	Toilers of Babylon: A Novel	B. L. Farjeon		+
-53062	At the Sign of the Silver Flagon	B. L. Farjeon		+ah
-53724	Jessie Trim	B. L. Farjeon		
-53558	The Duchess of Rosemary Lane: A Novel	B. L. Farjeon		+
-53263	The Mystery of M. Felix	B. L. Farjeon		+e
-45882	A Secret Inheritance (Volume 3 of 3)	B. L. Farjeon		+e
-39111	Miser Farebrother: A Novel (vol. 1 of 3)	B. L. Farjeon		+
-42907	Great Porter Square: A Mystery. v. 3	B. L. Farjeon		+e
-39879	Miser Farebrother: A Novel (vol. 3 of 3)	B. L. Farjeon		+
-53044	Devlin the Barber	B. L. Farjeon		+e
-53509	Joshua Marvel	B. L. Farjeon		
-53598	The Shield of Love	B. L. Farjeon		+l
-53296	A Fair Jewess	B. L. Farjeon		+
-53096	Self-Doomed: A Novel	B. L. Farjeon		+
-57444	Gypsy and Ginger	Eleanor Farjeon		+!u
-24352	Land of the Burnt Thigh	Edith Eudora Kohl		bh
-49179	The Girl's Own Paper, Vol. XX, No. 979, October 1, 1898			h
-12601	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 528, January 7, 1832			
-27671	Het dichtste bij de Zuidpool	Ernest Henry Shackleton	nl	abht
-24649	In het Oerwoud en bij de Kannibalen op de Nieuwe Hebriden (deel 1 van 2)	Felix Speiser	nl	t
-18023	In het Oerwoud en bij de Kannibalen op de Nieuwe Hebriden	Felix Speiser	nl	t
-14648	Bij de Parsi's van Bombay en Gudsjerat	Delphine Menant	nl	h
-55900	Gids bij de studie der Nederlandsche letterkunde	E. Rijpma	nl	
-43034	Zes maanden bij de commando's	Nico J. Hofmeyr	nl	bhz
-13698	Bij de ruïnen van Angkor	Vicomte de Miramon-Fargues	nl	ht
-69325	Lord Lister No. 0016: Bij de Parijsche Apachen	Theo von Blankensee and others	nl	!e
-31239	Bij ons in Noord-Holland	Hendrik Jacobus Heijnes	nl	h
-15215	Magie bij de Grieken en de Romeinen	K. H. E. de Jong	nl	!hr
-71878	Journal et fragments: Publiés avec l'assentiment de sa famille par G. S. Trébutien	Eugénie de Guérin	fr	+b
-47418	Blackwood's Edinburgh Magazine, Volume 66, No. 410, December 1849			hi
-65835	La Reĝo de la Montoj	Edmond About	eo	a
-29944	Tres Homes Dins D'una Barca (Sense comptar-hi el gos)	Jerome K. Jerome	ca	u
-76696	Little Eyebright and her pund o' care	Agnes Giberne		r
-65573	The Smithport Landing Site: An Alto Focus Component in De Soto Parish, Louisiana	Clarence H. Webb		!h
-37143	Subconscious Religion	Russell H. Conwell		r
-58063	Voyage en Espagne d'un Ambassadeur Marocain (1690-1691)	Muhammad ibn Abd al-Wahhab Wazir al-Ghassani	fr	ht
-61838	Kurjuksen kulukusta pelastunna: Entisestään vähissä meärin loajennettu murrejuttu	Kaarlo Hemmo	fi	fv
+22675	Home Life in Colonial Days	Alice Morse Earle		h	
+39049	Old-Time Gardens, Newly Set Forth	Alice Morse Earle		hn	26
+43863	Child Life in Colonial Days	Alice Morse Earle		h	6
+53057	Furniture of the Olden Time	Frances Clary Morse		hj	9
+34005	Curious Punishments of Bygone Days	Alice Morse Earle		h	
+11018	Samuel F. B. Morse, His Letters and Journals	Samuel Finley Breese Morse		bh	
+12800	Abraham Lincoln, Volume I	John T. Morse		bh	
+41634	Martin Van Buren	Edward Morse Shepard		bh	
+24159	Customs and Fashions in Old New England	Alice Morse Earle		h	
+37272	Stage-coach and Tavern Days	Alice Morse Earle		h	10
+12375	Masters of space: Morse and the telegraph; Thompson and the cable; Bell and the telephone; Marconi and the…	Walter Kellogg Towers		h	
+62817	Revolutionary Europe, 1789-1815	H. Morse Stephens		hz	5
+8659	Sabbath in Puritan New England	Alice Morse Earle		h	
+12801	Abraham Lincoln, Volume II	John T. Morse		bhz	
+20183	John Quincy Adams	John T. Morse		bh	
+45581	The Story of the Nations: Portugal	H. Morse Stephens		h	14
+52302	Those Brewster Children	Florence Morse Kingsley		cl	
+40917	Storie da ridere.... e da piangere	Ercole Luigi Morselli	it	uy	
+41655	Stephen: A Soldier of the Cross	Florence Morse Kingsley		h	
+44270	Mars and Its Mystery	Edward Sylvester Morse		sx	
+51797	To the Highest Bidder	Florence Morse Kingsley		+	
+26496	Rembrandt's Etching Technique: An Example	Peter Morse		j	
+31226	Rulers of India: Albuquerque	H. Morse Stephens		bhz	
+41043	The Old First Massachusetts Coast Artillery in War and Peace	Frederick Morse Cutler		hz	
+18140	An Alabaster Box	Mary Eleanor Wilkins Freeman and Florence Morse Kingsley		+	
+54523	Tor, a Street Boy of Jerusalem	Florence Morse Kingsley		+h	
+17430	Morsamor	Juan Valera	es	h	
+73641	Lives of the electricians: Professors Tyndall, Wheatstone, and Morse.	William T. Jeans		bs	
+51495	The Uncensored Letters of a Canteen Girl	Katharine Duncan Morse		bh	
+77000	China collecting in America	Alice Morse Earle		hj	14
+72327	Colonial days in old New York	Alice Morse Earle		h	
+38490	And So They Were Married	Florence Morse Kingsley		l	
+71532	Colonial dames and good wives	Alice Morse Earle		h	
+50985	A Treatise on Acupuncturation	James Morss Churchill			
+52447	Truthful Jane	Florence Morse Kingsley		+	
+28102	The Transfiguration of Miss Philura	Florence Morse Kingsley		l	
+71873	In old Narragansett; romances and realities	Alice Morse Earle		h	
+37372	In the Russian Ranks: A Soldier's Account of the Fighting in Poland	John Morse		bhz	
+46133	Lammermoorin morsian	Walter Scott	fi	hl	
+50756	Hatanpään Heikki ja hänen morsiamensa: Kertomus Tuomas piispan ajoilta	Evald Ferdinand Jahnsson	fi	h	
+14161	Koskenlaskijan morsian	Väinö Kataja	fi		
+62901	Orione	Ercole Luigi Morselli	it	dfv	
+59878	La prigione; Acqua sul fuoco	Ercole Luigi Morselli	it	d	
+54592	Morsiuspuku	Alexandre Dumas	fi	h	
+62090	Favole per i Re d'oggi	Ercole Luigi Morselli	it	fv	
+60818	Valkea morsian: Runoja	Aarni Kouta	fi	o	
+68206	Morsian	Emilie Flygare-Carlén	fi		
+57281	Morsiusmarssi	Bjørnstjerne Bjørnson	fi		
+70109	Historic Jamaica	Frank Cundall		h	10
+35410	Jamaican song and story: Annancy stories, digging sings, ring tunes, and dancing tunes			+fv	5
+23425	Die Kurtisane Jamaica	Hans Bethge	de	+l	
+73391	The birds of Jamaica	Philip Henry Gosse		ns	
+75530	A high wind in Jamaica	Richard Hughes		!	
+56212	Comme quoi Napoléon n'a jamais existé	J.-B. Pérès	fr	fhv	
+3699	Miss Sarah Jack of Spanish Town, Jamaica	Anthony Trollope		hl	
+74725	Jamaica as it is, 1903	B. Pullen-Burry		t	
+73392	Illustrations of the birds of Jamaica	Philip Henry Gosse		jns	12
+7046	Annals and Reminiscences of Jamaica Plain	Harriet Manning Whitcomb		h	
+15397	Francia; Un bienfait n'est jamais perdu	George Sand	fr	+h	
+46994	The pears of New York	U. P. Hedrick		!s	5
+45978	The grapes of New York	U. P. Hedrick		!s	21
+47263	The peaches of New York	U. P. Hedrick		s	6
+72770	The plums of New York	U. P. Hedrick		!s	7
+46327	The cherries of New York	U. P. Hedrick		!s	5
+29659	Manual of American grape-growing	U. P. Hedrick		s	3
+23691	Archeological Expedition to Arizona in 1895	Jesse Walter Fewkes		h	7
+42266	Antiquities of the Mesa Verde National Park: Cliff Palace	Jesse Walter Fewkes		h	9
+42175	The Winter Solstice Altars at Hano Pueblo	Jesse Walter Fewkes		hr	
+38836	Catalogo de los Objetos Etnologicos y Arqueologicos Exhibidos por la Expedición Hemenway	Jesse Walter Fewkes and others	es	h	
+17997	Contribution to Passamaquoddy Folk-Lore	Jesse Walter Fewkes		fhv	
+69319	Prehistoric villages, castles, and towers of southwestern Colorado	Jesse Walter Fewkes		h	8
+70555	The feather symbol in ancient Hopi designs	Jesse Walter Fewkes		fhjrv	
+71003	Tusayan katcinas	Jesse Walter Fewkes		r	4
+70751	Archeological investigations in New Mexico, Colorado, and Utah	Jesse Walter Fewkes		h	11
+70366	Antiquities of the Mesa Verde National Park: Spruce-tree House	Jesse Walter Fewkes		h	12
+69978	Types of prehistoric Southwestern architecture	Jesse Walter Fewkes		hj	
+70166	The Katcina altars in Hopi worship	Jesse Walter Fewkes		hr	
+70076	The Tusayan ritual: A study on the influence of environment on aboriginal cults	Jesse Walter Fewkes		frv	
+70601	Archeology of the lower Mimbres valley, New Mexico	Jesse Walter Fewkes		h	11
+70346	The Alósaka cult of the Hopi Indians	Jesse Walter Fewkes		fhrv	
+72541	Preliminary report on a visit to the Navaho National Monument, Arizona	Jesse Walter Fewkes		h	4
+70029	Biography and bibliography of Jesse Walter Fewkes			!bh	
+56244	Sonnets and Poems	Eleanor Farjeon		+!o	
+43190	Blade-O'-Grass. Golden Grain. and Bread and Cheese and Kisses.	B. L. Farjeon		+	6
+56074	Pan-Worship, and Other Poems	Eleanor Farjeon		+!fov	
+42972	Aaron the Jew: A Novel	B. L. Farjeon		+h	
+42973	The House of the White Shadows	B. L. Farjeon		+e	
+42905	Great Porter Square: A Mystery. v. 1	B. L. Farjeon		+e	
+2032	Martin Pippin in the Apple Orchard	Eleanor Farjeon		+!flv	
+56082	Dream-Songs for the Belovèd	Eleanor Farjeon		+!o	
+53085	The Nine of Hearts: A Novel	B. L. Farjeon		e	
+45525	The Betrayal of John Fordham	B. L. Farjeon		+e	
+53224	Basil and Annette: A Novel	B. L. Farjeon		+	
+45792	London's Heart: A Novel	B. L. Farjeon		+	
+45919	Grif: A Story of Australian Life	B. L. Farjeon		+a	
+45881	A Secret Inheritance (Volume 2 of 3)	B. L. Farjeon			
+43199	The Last Tenant	B. L. Farjeon		+eu	
+42906	Great Porter Square: A Mystery. v. 2	B. L. Farjeon		+e	
+39878	Miser Farebrother: A Novel (vol. 2 of 3)	B. L. Farjeon		+	
+45880	A Secret Inheritance (Volume 1 of 3)	B. L. Farjeon		+	
+43198	Samuel Boyd of Catchpole Square: A Mystery	B. L. Farjeon		+e	
+42974	Toilers of Babylon: A Novel	B. L. Farjeon		+	
+53062	At the Sign of the Silver Flagon	B. L. Farjeon		+ah	
+53724	Jessie Trim	B. L. Farjeon			
+53558	The Duchess of Rosemary Lane: A Novel	B. L. Farjeon		+	
+53263	The Mystery of M. Felix	B. L. Farjeon		+e	
+45882	A Secret Inheritance (Volume 3 of 3)	B. L. Farjeon		+e	
+39111	Miser Farebrother: A Novel (vol. 1 of 3)	B. L. Farjeon		+	
+42907	Great Porter Square: A Mystery. v. 3	B. L. Farjeon		+e	
+39879	Miser Farebrother: A Novel (vol. 3 of 3)	B. L. Farjeon		+	
+53044	Devlin the Barber	B. L. Farjeon		+e	
+53509	Joshua Marvel	B. L. Farjeon			
+53598	The Shield of Love	B. L. Farjeon		+l	
+53296	A Fair Jewess	B. L. Farjeon		+	
+53096	Self-Doomed: A Novel	B. L. Farjeon		+	
+57444	Gypsy and Ginger	Eleanor Farjeon		+!u	
+24352	Land of the Burnt Thigh	Edith Eudora Kohl		bh	3
+49179	The Girl's Own Paper, Vol. XX, No. 979, October 1, 1898			h	
+12601	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 528, January 7, 1832				
+27671	Het dichtste bij de Zuidpool	Ernest Henry Shackleton	nl	abht	
+24649	In het Oerwoud en bij de Kannibalen op de Nieuwe Hebriden (deel 1 van 2)	Felix Speiser	nl	t	3
+18023	In het Oerwoud en bij de Kannibalen op de Nieuwe Hebriden	Felix Speiser	nl	t	3
+14648	Bij de Parsi's van Bombay en Gudsjerat	Delphine Menant	nl	h	
+55900	Gids bij de studie der Nederlandsche letterkunde	E. Rijpma	nl		
+43034	Zes maanden bij de commando's	Nico J. Hofmeyr	nl	bhz	
+13698	Bij de ruïnen van Angkor	Vicomte de Miramon-Fargues	nl	ht	
+69325	Lord Lister No. 0016: Bij de Parijsche Apachen	Theo von Blankensee and others	nl	!e	
+31239	Bij ons in Noord-Holland	Hendrik Jacobus Heijnes	nl	h	
+15215	Magie bij de Grieken en de Romeinen	K. H. E. de Jong	nl	!hr	
+71878	Journal et fragments: Publiés avec l'assentiment de sa famille par G. S. Trébutien	Eugénie de Guérin	fr	+b	
+47418	Blackwood's Edinburgh Magazine, Volume 66, No. 410, December 1849			hi	
+65835	La Reĝo de la Montoj	Edmond About	eo	a	7
+29944	Tres Homes Dins D'una Barca (Sense comptar-hi el gos)	Jerome K. Jerome	ca	u	
+76696	Little Eyebright and her pund o' care	Agnes Giberne		r	
+65573	The Smithport Landing Site: An Alto Focus Component in De Soto Parish, Louisiana	Clarence H. Webb		!h	
+37143	Subconscious Religion	Russell H. Conwell		r	
+58063	Voyage en Espagne d'un Ambassadeur Marocain (1690-1691)	Muhammad ibn Abd al-Wahhab Wazir al-Ghassani	fr	ht	
+61838	Kurjuksen kulukusta pelastunna: Entisestään vähissä meärin loajennettu murrejuttu	Kaarlo Hemmo	fi	fv	

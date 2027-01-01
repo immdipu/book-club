@@ -2,255 +2,255 @@ lets-read/cfee559f-6117-4f92-bced-231b370093fe	The Festival Dress	Let’s Read		
 lets-read/fa918224-5361-43ba-a036-42fee687fab6	I Can Dress Myself!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/fa918224-5361-43ba-a036-42fee687fab6/I-Can-Dress-Myself!_eng_PORTRAIT_V12024.04.03T125722+0000.pdf	https://letsread-images.hamropatro.com/c0-zXHr0zmtwMh7BsGG4M6J_8G0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/5a62f306-1d96-4734-a93e-c33eaa564f39.jpg
 lets-read/5332fcfd-9945-4b29-8cb5-4d78a825d6d3	A Dress for Porcupine	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5332fcfd-9945-4b29-8cb5-4d78a825d6d3/A-Dress-for-Porcupine_eng_PORTRAIT_V12024.04.04T035950+0000.pdf	https://letsread-images.hamropatro.com/ANLw-sIQCMwd2EXTS7kZig_8-oM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/84daffd6-bd6f-416a-ab09-823c8642b064.png
 lets-read/742426bb-9fbc-46fb-b9e2-4ff812665858	Nin Wants to Get Dressed	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/742426bb-9fbc-46fb-b9e2-4ff812665858/Nin-Wants-to-Get-Dressed_eng_PORTRAIT_V12024.04.03T150444+0000.pdf	https://letsread-images.hamropatro.com/ANlW5J4-YM-EeXByAY06-2tqcVA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/10531cd5-aa62-4d93-9ece-39cc3e7867d5.jpg
-38658	Self-instructor in the art of hair work, dressing hair, making curls, switches, braids, and hair jewelry of…	Mark Campbell		+
-34903	Dress design: : an account of costume for artists & dressmakers	Talbot Hughes		hj
-42682	The Heritage of Dress: Being Notes on the History and Evolution of Clothes	Wilfred Mark Webb		hj
-76717	The history of fashion in France: or, the dress of women from the Gallo-Roman period to the present time	Augustin Challamel		h
-39749	Principles of decorative design	Christopher Dresser		j
-51128	Greek dress: a study of the costumes worn in ancient Greece, from pre-Hellenic times to the Hellenistic age	Ethel Beatrice Abrahams		h
-43519	Commentary on the Maya Manuscript in the Royal Public Library of Dresden	Ernst Wilhelm Förstemann		h
-41938	Principles and Practice of Fur Dressing and Fur Dyeing	William E. Austin		s
-27880	Evening Dress	William Dean Howells		+du
-35725	The Wound Dresser	Walt Whitman		bhz
-42346	A Possible Solution of the Number Series on Pages 51 to 58 of the Dresden Codex	Carl E. Guthe		!ms
-53525	A Handbook of Fish Cookery: How to buy, dress, cook, and eat fish	Lucy H. Yates		k
-74716	Handbook on dress and cloak cutting	Charles Hecklinger		+
-11078	What Dress Makes of Us	Dorothy Quigley		
-63017	Dress and Look Slender	Jane Warren Wells		!
-34092	Dress as a Fine Art, with Suggestions on Children's Dress	Mary P. Merrifield		j
-33888	Aesop Dress'd; Or, A Collection of Fables Writ in Familiar Verse	Bernard Mandeville		fov
-53786	The Dolls on Dress Parade	Effa E. Preston		+!cd
-10839	Sugar and Spice: Comical Tales Comically Dressed	James Johnson		+cuy
-39321	Old Flies in New Dresses	Charles Edward Walker		
-31982	Dressed Game and Poultry à la Mode	Mrs. De Salis		+k
-26080	Skinner's Dress Suit	Henry Irving Dodge		+
-75531	Ladies' dress shoes of the nineteenth century	T. Watson Greig		hj
-66272	Babies Are Such Fun to Dress: Sizes 6 Months to 4 Years Knit & Crochet	American Thread Company		+
-59596	Dresden und die Sächsische Schweiz	Sophus Ruge	de	h
-78002	The ladies' hand-book of millinery and dressmaking: With plain instructions for making the most useful…			
-29483	The Little Brown Hen Hears the Song of the Nightingale & The Golden Harvest	Jasmine Stone Van Dresser		cfv
-70333	Dress and care of the feet	John Lord Peck		
-56367	Rund um den Kreuzturm: Roman aus den Dresdner Maitagen von 1849	Gustav Hildebrand	de	h
-78496	The "Keystone" jacket and dress cutter: A treatise on jackets, dresses and other garments for women	Charles Hecklinger		
-61261	It's Fun to Sew a Cotton School Dress	Theta Johnson		+!
-69045	Jedermanns Hundebuch: Pflege, Erziehung und Dressur des Haushundes	Ernst von Otto-Kreckwitz	de	n
-78314	Two hundred recipes for making salads, with thirty recipes for dressings and sauces	Olive M. Hulse		
-71410	The woollen dress	Henry Bordeaux		!
-77822	Advis pour dresser une bibliothèque	Gabriel Naudé	fr	
-78330	Dressed vegetables à la mode	Mrs. De Salis		
+38658	Self-instructor in the art of hair work, dressing hair, making curls, switches, braids, and hair jewelry of…	Mark Campbell		+	17
+34903	Dress design: : an account of costume for artists & dressmakers	Talbot Hughes		hj	13
+42682	The Heritage of Dress: Being Notes on the History and Evolution of Clothes	Wilfred Mark Webb		hj	2
+76717	The history of fashion in France: or, the dress of women from the Gallo-Roman period to the present time	Augustin Challamel		h	4
+39749	Principles of decorative design	Christopher Dresser		j	19
+51128	Greek dress: a study of the costumes worn in ancient Greece, from pre-Hellenic times to the Hellenistic age	Ethel Beatrice Abrahams		h	
+43519	Commentary on the Maya Manuscript in the Royal Public Library of Dresden	Ernst Wilhelm Förstemann		h	
+41938	Principles and Practice of Fur Dressing and Fur Dyeing	William E. Austin		s	
+27880	Evening Dress	William Dean Howells		+du	
+35725	The Wound Dresser	Walt Whitman		bhz	
+42346	A Possible Solution of the Number Series on Pages 51 to 58 of the Dresden Codex	Carl E. Guthe		!ms	
+53525	A Handbook of Fish Cookery: How to buy, dress, cook, and eat fish	Lucy H. Yates		k	
+74716	Handbook on dress and cloak cutting	Charles Hecklinger		+	2
+11078	What Dress Makes of Us	Dorothy Quigley			
+63017	Dress and Look Slender	Jane Warren Wells		!	7
+34092	Dress as a Fine Art, with Suggestions on Children's Dress	Mary P. Merrifield		j	3
+33888	Aesop Dress'd; Or, A Collection of Fables Writ in Familiar Verse	Bernard Mandeville		fov	
+53786	The Dolls on Dress Parade	Effa E. Preston		+!cd	
+10839	Sugar and Spice: Comical Tales Comically Dressed	James Johnson		+cuy	
+39321	Old Flies in New Dresses	Charles Edward Walker			
+31982	Dressed Game and Poultry à la Mode	Mrs. De Salis		+k	
+26080	Skinner's Dress Suit	Henry Irving Dodge		+	
+75531	Ladies' dress shoes of the nineteenth century	T. Watson Greig		hj	5
+66272	Babies Are Such Fun to Dress: Sizes 6 Months to 4 Years Knit & Crochet	American Thread Company		+	
+59596	Dresden und die Sächsische Schweiz	Sophus Ruge	de	h	24
+78002	The ladies' hand-book of millinery and dressmaking: With plain instructions for making the most useful…				
+29483	The Little Brown Hen Hears the Song of the Nightingale & The Golden Harvest	Jasmine Stone Van Dresser		cfv	
+70333	Dress and care of the feet	John Lord Peck			
+56367	Rund um den Kreuzturm: Roman aus den Dresdner Maitagen von 1849	Gustav Hildebrand	de	h	
+78496	The "Keystone" jacket and dress cutter: A treatise on jackets, dresses and other garments for women	Charles Hecklinger			5
+61261	It's Fun to Sew a Cotton School Dress	Theta Johnson		+!	
+69045	Jedermanns Hundebuch: Pflege, Erziehung und Dressur des Haushundes	Ernst von Otto-Kreckwitz	de	n	3
+78314	Two hundred recipes for making salads, with thirty recipes for dressings and sauces	Olive M. Hulse			
+71410	The woollen dress	Henry Bordeaux		!	
+77822	Advis pour dresser une bibliothèque	Gabriel Naudé	fr		
+78330	Dressed vegetables à la mode	Mrs. De Salis			
 lets-read/045d7f09-68b8-4138-96c0-9ad921829537	Mama Bots Special Time	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/045d7f09-68b8-4138-96c0-9ad921829537/Mama-Bots-Special-Time_eng_PORTRAIT_V12024.04.03T163049+0000.pdf	https://letsread-images.hamropatro.com/THUzU_IhDAzBpfzF8s99Xdm6Dac=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/23d484f0-36af-4739-bfd7-ea7bdd4a5d6d.png
 lets-read/0a007f7f-ac11-4c48-a0ed-75741f62cf0b	Botse-Botse Wants to Get Married	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0a007f7f-ac11-4c48-a0ed-75741f62cf0b/Botse-Botse-Wants-to-Get-Married_eng_PORTRAIT_V12024.04.03T150438+0000.pdf	https://letsread-images.hamropatro.com/IHTCO8HJAX8b--XyIYvjOmp4S3w=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a7a1ed81-f758-48f9-93ae-b7cc9e70630e.jpg
-51110	The Mentor: Julius Cæsar, Vol. 6, Num. 2, Serial No. 150, March 1, 1918	George Willis Botsford		bh
-49923	The Mentor: Among the Ruins of Rome, Vol. 1, Num. 46, Serial No. 46	George Willis Botsford		hjt
-62825	Der Trinker: Roman	Katarina Botsky	de	+
-21960	Blue Bonnet's Ranch Party	Caroline Elliott Hoogs Jacobs and Edyth Ellerbeck Read		+ac
-26539	The Rover Boys at Big Horn Ranch; Or, The Cowboys' Double Round-Up	Edward Stratemeyer		+ac
-26137	Starlight Ranch, and Other Stories of Army Life on the Frontier	Charles King		ay
-25578	The Sunbridge Girls at Six Star Ranch	Eleanor H. Porter		+ac
-28331	The Young Ranchers; Or, Fighting the Sioux	Edward Sylvester Ellis		ah
-42800	Buck Peters, ranchman: being the story of what happened when Buck Peters, Hopalong Cassidy, and their Bar-20…	Clarence Edward Mulford and John Wood Clay		+a
-52194	Bob Burton; or, The Young Ranchman of the Missouri	Horatio Alger		+a
-51919	Rancho Del Muerto, and Other Stories of Adventure	Charles King		ael
-44576	The Girls of Silver Spur Ranch	Grace MacGowan Cooke and Anne McQueen		
-39850	Cattle-Ranch to College: The True Tales of a Boy's Adventures in the Far West	Russell Doubleday		abh
-45720	Jack, the Young Ranchman: A Boy's Adventures in the Rockies	George Bird Grinnell		+ac
-26389	Dorothy on a Ranch	Evelyn Raymond		+ac
-47237	Sybil Chase; or, The Valley Ranche: A Tale of California Life	Ann S. Stephens		h
-42562	Mason of Bar X Ranch	Henry Holcomb Bennett		+al
-40574	The Ranche on the Oxhide: A Story of Boys' and Girls' Life on the Frontier	Henry Inman		ach
-45452	Connie Carl at Rainbow Ranch	Joan Clark		+!ac
-10372	Bunch Grass: A Chronicle of Life on a Cattle Ranch	Horace Annesley Vachell		+
-52625	Frank's Ranche; Or, My Holiday in the Rockies	E. Marston		at
-53500	The Romance of the Ranchos	E. Palmer Conner		!h
-21240	The Lone Ranche	Mayne Reid		ah
-55386	The Girl Scouts on the Ranch	Edith Lavell		+ac
-26534	The Girl from Sunset Ranch; Or, Alone in a Great City	Amy Bell Marlowe		+ac
-47615	The Saddle Boys at Circle Ranch; Or, In at the Grand Round-Up	James Carson		ac
-1206	The Flying U Ranch	B. M. Bower		u
-32525	The Curlytops at Uncle Frank's Ranch; Or, Little Folks on Ponyback	Howard Roger Garis		+!ac
-21794	The Boy from the Ranch; Or, Roy Bradner's City Experiences	Frank V. Webster		+a
-26864	Poems for Pale People	Edwin Carty Ranck		+ou
-42358	Frank at Don Carlos' Rancho	Harry Castlemon		ac
-53798	Ranchos (Costumbres del Campo)	Javier de Viana	es	fvy
-34929	The Ranch Girls in Europe	Margaret Vandercook		!ac
-17349	Frank among the Rancheros	Harry Castlemon		a
-19016	Dave Porter at Star Ranch; Or, The Cowboy's Secret	Edward Stratemeyer		+ac
-38087	The Boy Ranchers of Puget Sound	Harold Bindloss		a
-52153	The Motor Boys on a Ranch; or, Ned, Bob and Jerry Among the Cowboys	Clarence Young		+ac
-40471	Alamo Ranch: A Story of New Mexico	Sarah Warner Brooks		
-36398	Ruth Fielding at Silver Ranch; Or, Schoolgirls Among the Cowboys	Alice B. Emerson		+ac
-56097	The Ranch Girls at Boarding School	Margaret Vandercook		!c
-20382	Ranching, Sport and Travel	Thomas Carson		abt
-42423	Justin Wingate, Ranchman	John Harvey Whitson		+
-20349	The Moving Picture Girls at Rocky Ranch	Laura Lee Hope		+a
-27096	The Boy Ranchers on Roaring River; Or, Diamond X and the Chinese Smugglers	Willard F. Baker		+ac
-33656	The Ranch Girls' Pot of Gold	Margaret Vandercook		!ac
-73565	Carlota of the rancho	Evelyn Raymond		+ac
-14482	The Story of the Foss River Ranch: A Tale of the Northwest	Ridgwell Cullum		+a
-35859	Aunt Jane's Nieces on the Ranch	L. Frank Baum		+c
-42507	A Tenderfoot Bride: Tales from an Old Ranch	Clarice E. Richards		au
-7496	Jack Ranger's Western Trip; Or, from Boarding School to Ranch and Range	Clarence Young		+ac
-66974	Virginia's Ranch Neighbors	Grace May North		!ac
-69649	The Ranch Girls and the silver arrow	Margaret Vandercook		+!ac
-27094	The Boy Ranchers in Camp; Or, The Water Fight at Diamond X	Willard F. Baker		+ac
-74738	Fairview boys on a ranch: or, Riding with the cowboys	Frederick Gordon		+ac
-18926	Judith of Blue Lake Ranch	Jackson Gregory		+
-27095	The Boy Ranchers at Spur Creek; Or, Fighting the Sheep Herders	Willard F. Baker		+ac
-19764	The Moccasin Ranch: A Story of Dakota	Hamlin Garland		+
-34928	The Ranch Girls at Home Again	Margaret Vandercook		!a
-74481	Le Bondou: étude de géographie et d'histoire soudaniennes	A. Rançon	fr	
-33853	Jessica Trent: Her Life on a Ranch	Evelyn Raymond		+ac
-67185	The Bird Boys' Aeroplane Wonder; Or, Young Aviators on a Cattle Ranch	John Luther Langworthy		ac
-62743	Grace Harlowe's Overland Riders at Circle O Ranch	Josephine Chase		+acu
-73545	The ranch of the tombstones	W. C. Tuttle		+!aeu
-33409	The Ranch Girls at Rainbow Lodge	Margaret Vandercook		+!ac
-31870	Frances of the Ranges; Or, The Old Ranchman's Treasure	Amy Bell Marlowe		+ac
-37204	The Ranchman	Charles Alden Seltzer		a
-74799	Adobe days: being the truthful narrative of the events in the life of a California girl on a sheep ranch and…	Sarah Bixby Smith		bh
-27097	The Boy Ranchers in Death Valley; Or, Diamond X and the Poison Mystery	Willard F. Baker		+ac
-30989	Mystery Ranch	Arthur Chapman		+e
-73690	Dans la Haute-Gambie: Voyage d'exploration scientifique, 1891-1892	A. Rançon	fr	hst
-65656	Roughriders of the Pampas: A Tale of Ranch Life in South America	F. S. Brereton		!ah
-6439	Nan Sherwood at Rose Ranch; Or, The Old Mexican's Treasure	Annie Roe Carr		+ac
-34927	The Ranch Girls and Their Great Adventure	Margaret Vandercook		!al
-6573	The Boy Ranchers on the Trail; Or, The Diamond X After Cattle Rustlers	Willard F. Baker		+ac
-26182	The Rover Boys on the Plains; Or, The Mystery of Red Rock Ranch	Edward Stratemeyer		+ac
-17151	Bob Chester's Grit; Or, From Ranch to Riches	Frank V. Webster		ac
-28356	The Ranch at the Wolverine	B. M. Bower		+
-56773	The Polly Page Ranch Club	Izola L. Forrester		+ac
-67046	Virginia of V. M. Ranch	Grace May North		!ac
-76606	Vie de Rancé	François-René Chateaubriand	fr	bhr
-36629	Hope Hathaway: A Story of Western Ranch Life	Frances Parker		+
-69356	The X Bar X boys on the ranch	James Cody Ferris		+ac
-63389	Homestead Ranch	Elizabeth G. Young		+a
-37271	The Ranch Girls and Their Heart's Desire	Margaret Vandercook		!
-27093	The Boy Ranchers; Or, Solving the Mystery at Diamond X	Willard F. Baker		+ac
-14698	Ranching for Sylvia	Harold Bindloss		+l
-19930	The Boy Ranchers Among the Indians; Or, Trailing the Yaquis	Willard F. Baker		+ac
-21795	Fred Fearnot's New Ranch	H. K. Shackleford		+al
-28482	Sawtooth Ranch	B. M. Bower		+
-33615	Three Young Ranchmen; or, Daring Adventures in the Great West	Edward Stratemeyer		+a
-22709	At Pinney's Ranch	Edward Bellamy		l
-73689	La flore utile du bassin de la Gambie	A. Rançon	fr	s
-76708	Raquel of the ranch country	Alida Malkus		!c
-26597	How to Behave: A Pocket Manual of Republican Etiquette, and Guide to Correct Personal Habits	Samuel R. Wells		
-54462	Animal Behaviour	C. Lloyd Morgan		pqs
-40914	The Behavior of Crowds: A Psychological Study	Everett Dean Martin		p
-47993	A Renaissance Courtesy-book: Galateo of Manners & Behaviours	Giovanni Della Casa		q
-50059	How to Behave and How to Amuse: A Handy Manual of Etiquette and Parlor Games	George H. Sandison		
-1446	Perfect Behavior: A Guide for Ladies and Gentlemen in All Social Crises	Donald Ogden Stewart		!u
-59826	The Unadjusted Girl, With Cases and Standpoint for Behavior Analysis	William Isaac Thomas		p
-56354	An Appeal to the People in Behalf of Their Rights as Authorized Interpreters of the Bible	Catharine Esther Beecher		r
-8729	The Dancing Mouse: A Study in Animal Behavior	Robert Mearns Yerkes		ps
-40802	The Behavior of the Honey Bee in Pollen Collecting	Dana Brackenridge Casteel		!ns
-10843	The Mental Life of Monkeys and Apes: A Study of Ideational Behavior	Robert Mearns Yerkes		ps
-57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh
-74899	The behaviour book: A manual for ladies	Eliza Leslie		
-10928	Bengal Dacoits and Tigers	Maharani of Cooch Behar Sunity Devee		+a
-51638	Die Akkumulatoren: ihre Theorie, Herstellung, Behandlung und Verwendung.	Willibald Bermbach	de	s
-35099	The Color Line: A Brief in Behalf of the Unborn	William Benjamin Smith		h
-36285	Comparative Breeding Behavior of Ammospiza caudacuta and A. maritima	Glen Everett Woolfenden		ns
-31321	Martin Behaim aus Nürnberg. Der geistige Entdecker Amerika's	Alexander Ziegler	de	bh
-77781	Blunders in behaviour corrected: A concise code of deportment for both sexes	Observer of men and things		
-61328	Indtryk og Minder fra Dybbøl	Carl Vilhelm Behagen Castenschiold	da	+bhz
-25354	Assimilative Memory; or, How to Attend and Never Forget	A. Loisette		p
-21261	The Attempted Assassination of ex-President Theodore Roosevelt	Oliver E. Remey and others		hz
-40000	Extinct birds: An attempt to unite in one volume a short account of those birds which have become extinct in…	Lionel Walter Rothschild Rothschild		ns
-5979	Japan: An Attempt at Interpretation	Lafcadio Hearn		qr
-39910	Omphalos: an attempt to untie the geological knot	Philip Henry Gosse		rs
-14468	The Felon's Track; Or, History of the Attempted Outbreak in Ireland	Michael Doheny		h
-52399	The 125th Regiment, Illinois Volunteer Infantry: Attention Batallion!	Robert M. Rogers		bhz
-46030	Of Walks and Walking Tours: An Attempt to find a Philosophy and a Creed	Arnold Haultain		nq
-29934	The Auburndale Watch Company: first American attempt toward the dollar watch	Edwin A. Battison		!h
-23439	Attention Saint Patrick	Murray Leinster		+!ux
-43113	A Blind Esperantist's Trip to Finland and Sweden, to Attend the Fourteenth International Esperanto Congress	W. Percy Merrick		t
-54911	An Account of the Sore Throat Attended With Ulcers	John Fothergill		hs
-61754	The Masterfolk: wherein is attempted the unravelling of the strange affair of my Lord Wyntwarde of Cavil and…	Haldane Macfall		
-58695	Whale Primer, with Special Attention to the California Gray Whale	Theodore J. Walker		ns
-69896	The book of the child: An attempt to set down what is in the mind of children	F. D. How		p
-18601	An account of some of the principal slave insurrections, and others, which have occured, or been attempted, in…	Joshua Coffin		h
-61410	An Attempt to Analyse the Automaton Chess Player of Mr. De Kempelen	Robert Willis		
-67007	An Attempt to Investigate the Seat of Animal Life	Henry Curtis		s
-59450	An Attempt to Explain the Origin and Meaning of the Early Interlaced Ornamentation Found on the Sculptured…	Gilbert J. French		hj
-64794	Betsy Baker! or, Too Attentive by Half; A Farce, in One Act	John Maddison Morton		+du
-30525	Det Nya Riket: Skildringar från attentatens och jubelfesternas tidevarv	August Strindberg	sv	h
-42854	Encyclopaedia Britannica, 11th Edition, "Magnetite" to "Malt"			s
-42736	Encyclopaedia Britannica, 11th Edition, "Malta" to "Map, Walter"			
-36345	Letters of David Ricardo to Thomas Robert Malthus, 1810-1823	David Ricardo		i
-2188	Die Aufzeichnungen des Malte Laurids Brigge	Rainer Maria Rilke	de	
-7649	Ernest Maltravers — Complete	Edward Bulwer Lytton Lytton		
-4336	An Inquiry into the Nature and Progress of Rent, and the Principles by Which It is Regulated	T. R. Malthus		i
-4334	Observations on the Effects of the Corn Laws, and of a Rise or Fall in the Price of Corn on the Agriculture…	T. R. Malthus		hi
-40075	The Knight of Malta	Eugène Sue		ahl
-12034	Knights of Malta, 1523-1798	Reuben Cohen		!hz
-34036	The Story of Malta	Maturin M. Ballou		h
-68099	Malthus and his work	James Bonar		bhiq
-4335	The Grounds of an Opinion on the Policy of Restricting the Importation of Foreign Corn	T. R. Malthus		hi
-55311	The Girl from Malta	Fergus Hume		+el
-59480	The Malthusian Handbook			q
-62407	The Measure of Value Stated and Illustrated	T. R. Malthus		i
-8773	Birth Control: A Statement of Christian Doctrine against the Neo-Malthusians	Halliday Sutherland		!qr
-60378	Life and Writings of Thomas R. Malthus	Charles R. Drysdale		bhi
-14181	Malta en de Maltezer Orde	Gaston Vuillier	nl	htz
-61483	Definitions in Political Economy,	T. R. Malthus		i
-73007	Le Chat Maltais	Rudyard Kipling	fr	y
-7645	Ernest Maltravers — Volume 06	Edward Bulwer Lytton Lytton		
-7641	Ernest Maltravers — Volume 02	Edward Bulwer Lytton Lytton		l
-7642	Ernest Maltravers — Volume 03	Edward Bulwer Lytton Lytton		
-7644	Ernest Maltravers — Volume 05	Edward Bulwer Lytton Lytton		
-7647	Ernest Maltravers — Volume 08	Edward Bulwer Lytton Lytton		l
-7648	Ernest Maltravers — Volume 09	Edward Bulwer Lytton Lytton		
-7643	Ernest Maltravers — Volume 04	Edward Bulwer Lytton Lytton		
-7640	Ernest Maltravers — Volume 01	Edward Bulwer Lytton Lytton		
-7646	Ernest Maltravers — Volume 07	Edward Bulwer Lytton Lytton		
-78454	Wenn ich die Sonne grüße ...: Roman aus der Gegenwart	Elisabeth v. Maltzahn	de	
-62386	Melville and Co.'s Directory and Gazetteer of Norwich, Yarmouth, Dereham, Swaffham, Wymondham, Fakenham…	F. R. Melville & Co.		h
-69819	"No. 101"	Wymond Carey		+hl
-40044	Journal and Letters of Philip Vickers Fithian: A Plantation Tutor of the Old Dominion, 1773-1774.	Philip Vickers Fithian		bh
-24771	Tutors' Lane	W. S. Lewis		!hl
-21453	Captain Mugford: Our Salt and Fresh Water Tutors	William Henry Giles Kingston		ac
-53979	The Borzoi 1920: Being a sort of record of five years' publishing	Inc. Alfred A. Knopf		!
-56118	General Anatomy, Applied to Physiology and Medicine, Vol. 1 (of 3)	Xavier Bichat		s
-56440	Physiological Researches on Life and Death	Xavier Bichat		s
-45786	Their Majesties as I Knew Them	Xavier Paoli		bh
-53127	San Xavier Del Bac, Arizona: A Descriptive and Historical Guide	Writers' Program of the Work Projects Administration in the State of Arizona		hj
-36505	Travels in the Steppes of the Caspian Sea, the Crimea, the Caucasus, &c.	Xavier Hommaire de Hell and Adèle Hommaire de Hell		t
-52987	Treatise on the Anatomy and Physiology of the Mucous Membranes	Xavier Bichat		s
-40248	Voyage autour de ma chambre	Xavier de Maistre	fr	t
-56328	General Anatomy, Applied to Physiology and Medicine, Vol. 3 (of 3)	Xavier Bichat		s
-62519	A journey round my room	Xavier de Maistre		qt
-56147	General Anatomy, Applied to Physiology and Medicine, Vol. 2 (of 3)	Xavier Bichat		s
-13216	Diario histórico de la rebelion y guerra de los pueblos Guaranis situados en la costa oriental del Rio…	Tadéas Xavier Henis	es	hz
-65081	Life of Charles T. Walker, D.D.	Silas Xavier Floyd		bhr
-60780	Silas X. Floyd's Short Stories for Colored People Both Old and Young	Silas Xavier Floyd		cy
-40247	Expédition nocturne autour de ma chambre	Xavier de Maistre	fr	q
-60109	Floyd's Flowers; Or, Duty and Beauty for Colored Children	Silas Xavier Floyd		cy
-62399	Éloge du pet	Claude-François-Xavier Mercier de Compiègne	fr	qu
-25539	Vojaĝo interne de mia ĉambro	Xavier de Maistre	eo	q
-27390	Apotheose Camoneana	Xavier de Carvalho	pt	o
-24661	Camilleana	João Xavier da Mota	pt	b
-34622	A Bibliotheca Nacional de Lisboa	Xavier da Cunha	pt	h
-65480	A Sketch of Charles T. Walker, D.D., Pastor of Tabernacle Baptist Church, Augusta, Ga.	Silas Xavier Floyd		bhr
-15590	Rough Stone Monuments and Their Builders	T. Eric Peet		h
-47359	The Ashtabula Disaster	Stephen D. Peet		h
-64441	Chronologische beschrijving van Tegelen	Petrus Gerardus Peeters	nl	h
-42135	The Unwilling Professor	Arthur Porges		!ux
-65566	Porgy	DuBose Heyward		+l
-27756	Revenge	Arthur Porges		!x
-42418	Donne, madonne e bimbi	Alfredo Panzini	it	y
-69265	Bimbo, the pirate: A comedy	Booth Tarkington		+adlu
-5834	Bimbi: Stories for Children	Ouida		+acy
-33827	Das Judengrab; Aus Bimbos Seelenwanderungen: Zwei Erzählungen	Ricarda Huch	de	y
-56696	Arqtiq: A Study of the Marvels at the North Pole	Anna Adolph		+ax
-14178	Omhoog in het luchtruim! Praatje over het luchtvaartvraagstuk	Frederike van Uildriks	nl	h
-21947	Kijkjes in het land van keizer Frans Jozef	Frederike van Uildriks	nl	ht
-30663	Dal primo piano alla soffitta	Enrico Castelnuovo	it	h
-58754	Soffrona and Her Cat Muff	Mary Martha Sherwood		c
-46459	Ljocht en Skaed: In mennich biskôgings	Douwe Kalma	fy	q
-24725	Stories from English History	Hilda T. Skae		ch
-30554	The Adventure League	Hilda T. Skae		+ace
-71975	A mediaeval burglary: A lecture delivered at the John Rylands Library on the 20th January, 1915	T. F. Tout		h
-31674	Comments on the Taxonomic Status of Apodemus peninsulae, with Description of a New Subspecies from North China	J. Knox Jones		!s
-36331	L'Illustration, No. 3645, 4 Janvier 1913		fr	dhj
-76582	Taiston tiellä: Runoja vaino- ja kumousvuosilta	Larin-Kyösti	fi	o
-77106	Väkevämmän tiellä: 3-näytöksinen näytelmä	Eero Alpi	fi	d
+51110	The Mentor: Julius Cæsar, Vol. 6, Num. 2, Serial No. 150, March 1, 1918	George Willis Botsford		bh	
+49923	The Mentor: Among the Ruins of Rome, Vol. 1, Num. 46, Serial No. 46	George Willis Botsford		hjt	
+62825	Der Trinker: Roman	Katarina Botsky	de	+	
+21960	Blue Bonnet's Ranch Party	Caroline Elliott Hoogs Jacobs and Edyth Ellerbeck Read		+ac	13
+26539	The Rover Boys at Big Horn Ranch; Or, The Cowboys' Double Round-Up	Edward Stratemeyer		+ac	
+26137	Starlight Ranch, and Other Stories of Army Life on the Frontier	Charles King		ay	
+25578	The Sunbridge Girls at Six Star Ranch	Eleanor H. Porter		+ac	
+28331	The Young Ranchers; Or, Fighting the Sioux	Edward Sylvester Ellis		ah	
+42800	Buck Peters, ranchman: being the story of what happened when Buck Peters, Hopalong Cassidy, and their Bar-20…	Clarence Edward Mulford and John Wood Clay		+a	
+52194	Bob Burton; or, The Young Ranchman of the Missouri	Horatio Alger		+a	
+51919	Rancho Del Muerto, and Other Stories of Adventure	Charles King		ael	14
+44576	The Girls of Silver Spur Ranch	Grace MacGowan Cooke and Anne McQueen			
+39850	Cattle-Ranch to College: The True Tales of a Boy's Adventures in the Far West	Russell Doubleday		abh	8
+45720	Jack, the Young Ranchman: A Boy's Adventures in the Rockies	George Bird Grinnell		+ac	
+26389	Dorothy on a Ranch	Evelyn Raymond		+ac	
+47237	Sybil Chase; or, The Valley Ranche: A Tale of California Life	Ann S. Stephens		h	
+42562	Mason of Bar X Ranch	Henry Holcomb Bennett		+al	
+40574	The Ranche on the Oxhide: A Story of Boys' and Girls' Life on the Frontier	Henry Inman		ach	
+45452	Connie Carl at Rainbow Ranch	Joan Clark		+!ac	
+10372	Bunch Grass: A Chronicle of Life on a Cattle Ranch	Horace Annesley Vachell		+	
+52625	Frank's Ranche; Or, My Holiday in the Rockies	E. Marston		at	5
+53500	The Romance of the Ranchos	E. Palmer Conner		!h	3
+21240	The Lone Ranche	Mayne Reid		ah	
+55386	The Girl Scouts on the Ranch	Edith Lavell		+ac	
+26534	The Girl from Sunset Ranch; Or, Alone in a Great City	Amy Bell Marlowe		+ac	
+47615	The Saddle Boys at Circle Ranch; Or, In at the Grand Round-Up	James Carson		ac	
+1206	The Flying U Ranch	B. M. Bower		u	
+32525	The Curlytops at Uncle Frank's Ranch; Or, Little Folks on Ponyback	Howard Roger Garis		+!ac	
+21794	The Boy from the Ranch; Or, Roy Bradner's City Experiences	Frank V. Webster		+a	
+26864	Poems for Pale People	Edwin Carty Ranck		+ou	
+42358	Frank at Don Carlos' Rancho	Harry Castlemon		ac	
+53798	Ranchos (Costumbres del Campo)	Javier de Viana	es	fvy	
+34929	The Ranch Girls in Europe	Margaret Vandercook		!ac	
+17349	Frank among the Rancheros	Harry Castlemon		a	
+19016	Dave Porter at Star Ranch; Or, The Cowboy's Secret	Edward Stratemeyer		+ac	
+38087	The Boy Ranchers of Puget Sound	Harold Bindloss		a	
+52153	The Motor Boys on a Ranch; or, Ned, Bob and Jerry Among the Cowboys	Clarence Young		+ac	
+40471	Alamo Ranch: A Story of New Mexico	Sarah Warner Brooks			
+36398	Ruth Fielding at Silver Ranch; Or, Schoolgirls Among the Cowboys	Alice B. Emerson		+ac	
+56097	The Ranch Girls at Boarding School	Margaret Vandercook		!c	
+20382	Ranching, Sport and Travel	Thomas Carson		abt	
+42423	Justin Wingate, Ranchman	John Harvey Whitson		+	
+20349	The Moving Picture Girls at Rocky Ranch	Laura Lee Hope		+a	
+27096	The Boy Ranchers on Roaring River; Or, Diamond X and the Chinese Smugglers	Willard F. Baker		+ac	
+33656	The Ranch Girls' Pot of Gold	Margaret Vandercook		!ac	
+73565	Carlota of the rancho	Evelyn Raymond		+ac	
+14482	The Story of the Foss River Ranch: A Tale of the Northwest	Ridgwell Cullum		+a	
+35859	Aunt Jane's Nieces on the Ranch	L. Frank Baum		+c	
+42507	A Tenderfoot Bride: Tales from an Old Ranch	Clarice E. Richards		au	
+7496	Jack Ranger's Western Trip; Or, from Boarding School to Ranch and Range	Clarence Young		+ac	
+66974	Virginia's Ranch Neighbors	Grace May North		!ac	
+69649	The Ranch Girls and the silver arrow	Margaret Vandercook		+!ac	
+27094	The Boy Ranchers in Camp; Or, The Water Fight at Diamond X	Willard F. Baker		+ac	
+74738	Fairview boys on a ranch: or, Riding with the cowboys	Frederick Gordon		+ac	
+18926	Judith of Blue Lake Ranch	Jackson Gregory		+	
+27095	The Boy Ranchers at Spur Creek; Or, Fighting the Sheep Herders	Willard F. Baker		+ac	
+19764	The Moccasin Ranch: A Story of Dakota	Hamlin Garland		+	
+34928	The Ranch Girls at Home Again	Margaret Vandercook		!a	
+74481	Le Bondou: étude de géographie et d'histoire soudaniennes	A. Rançon	fr		
+33853	Jessica Trent: Her Life on a Ranch	Evelyn Raymond		+ac	
+67185	The Bird Boys' Aeroplane Wonder; Or, Young Aviators on a Cattle Ranch	John Luther Langworthy		ac	
+62743	Grace Harlowe's Overland Riders at Circle O Ranch	Josephine Chase		+acu	
+73545	The ranch of the tombstones	W. C. Tuttle		+!aeu	
+33409	The Ranch Girls at Rainbow Lodge	Margaret Vandercook		+!ac	
+31870	Frances of the Ranges; Or, The Old Ranchman's Treasure	Amy Bell Marlowe		+ac	
+37204	The Ranchman	Charles Alden Seltzer		a	
+74799	Adobe days: being the truthful narrative of the events in the life of a California girl on a sheep ranch and…	Sarah Bixby Smith		bh	
+27097	The Boy Ranchers in Death Valley; Or, Diamond X and the Poison Mystery	Willard F. Baker		+ac	
+30989	Mystery Ranch	Arthur Chapman		+e	
+73690	Dans la Haute-Gambie: Voyage d'exploration scientifique, 1891-1892	A. Rançon	fr	hst	14
+65656	Roughriders of the Pampas: A Tale of Ranch Life in South America	F. S. Brereton		!ah	
+6439	Nan Sherwood at Rose Ranch; Or, The Old Mexican's Treasure	Annie Roe Carr		+ac	
+34927	The Ranch Girls and Their Great Adventure	Margaret Vandercook		!al	
+6573	The Boy Ranchers on the Trail; Or, The Diamond X After Cattle Rustlers	Willard F. Baker		+ac	
+26182	The Rover Boys on the Plains; Or, The Mystery of Red Rock Ranch	Edward Stratemeyer		+ac	
+17151	Bob Chester's Grit; Or, From Ranch to Riches	Frank V. Webster		ac	
+28356	The Ranch at the Wolverine	B. M. Bower		+	
+56773	The Polly Page Ranch Club	Izola L. Forrester		+ac	
+67046	Virginia of V. M. Ranch	Grace May North		!ac	
+76606	Vie de Rancé	François-René Chateaubriand	fr	bhr	
+36629	Hope Hathaway: A Story of Western Ranch Life	Frances Parker		+	
+69356	The X Bar X boys on the ranch	James Cody Ferris		+ac	
+63389	Homestead Ranch	Elizabeth G. Young		+a	
+37271	The Ranch Girls and Their Heart's Desire	Margaret Vandercook		!	
+27093	The Boy Ranchers; Or, Solving the Mystery at Diamond X	Willard F. Baker		+ac	
+14698	Ranching for Sylvia	Harold Bindloss		+l	
+19930	The Boy Ranchers Among the Indians; Or, Trailing the Yaquis	Willard F. Baker		+ac	
+21795	Fred Fearnot's New Ranch	H. K. Shackleford		+al	
+28482	Sawtooth Ranch	B. M. Bower		+	
+33615	Three Young Ranchmen; or, Daring Adventures in the Great West	Edward Stratemeyer		+a	
+22709	At Pinney's Ranch	Edward Bellamy		l	
+73689	La flore utile du bassin de la Gambie	A. Rançon	fr	s	
+76708	Raquel of the ranch country	Alida Malkus		!c	
+26597	How to Behave: A Pocket Manual of Republican Etiquette, and Guide to Correct Personal Habits	Samuel R. Wells			
+54462	Animal Behaviour	C. Lloyd Morgan		pqs	4
+40914	The Behavior of Crowds: A Psychological Study	Everett Dean Martin		p	
+47993	A Renaissance Courtesy-book: Galateo of Manners & Behaviours	Giovanni Della Casa		q	
+50059	How to Behave and How to Amuse: A Handy Manual of Etiquette and Parlor Games	George H. Sandison			
+1446	Perfect Behavior: A Guide for Ladies and Gentlemen in All Social Crises	Donald Ogden Stewart		!u	
+59826	The Unadjusted Girl, With Cases and Standpoint for Behavior Analysis	William Isaac Thomas		p	
+56354	An Appeal to the People in Behalf of Their Rights as Authorized Interpreters of the Bible	Catharine Esther Beecher		r	
+8729	The Dancing Mouse: A Study in Animal Behavior	Robert Mearns Yerkes		ps	
+40802	The Behavior of the Honey Bee in Pollen Collecting	Dana Brackenridge Casteel		!ns	
+10843	The Mental Life of Monkeys and Apes: A Study of Ideational Behavior	Robert Mearns Yerkes		ps	
+57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh	
+74899	The behaviour book: A manual for ladies	Eliza Leslie			
+10928	Bengal Dacoits and Tigers	Maharani of Cooch Behar Sunity Devee		+a	
+51638	Die Akkumulatoren: ihre Theorie, Herstellung, Behandlung und Verwendung.	Willibald Bermbach	de	s	2
+35099	The Color Line: A Brief in Behalf of the Unborn	William Benjamin Smith		h	
+36285	Comparative Breeding Behavior of Ammospiza caudacuta and A. maritima	Glen Everett Woolfenden		ns	
+31321	Martin Behaim aus Nürnberg. Der geistige Entdecker Amerika's	Alexander Ziegler	de	bh	
+77781	Blunders in behaviour corrected: A concise code of deportment for both sexes	Observer of men and things			
+61328	Indtryk og Minder fra Dybbøl	Carl Vilhelm Behagen Castenschiold	da	+bhz	
+25354	Assimilative Memory; or, How to Attend and Never Forget	A. Loisette		p	
+21261	The Attempted Assassination of ex-President Theodore Roosevelt	Oliver E. Remey and others		hz	2
+40000	Extinct birds: An attempt to unite in one volume a short account of those birds which have become extinct in…	Lionel Walter Rothschild Rothschild		ns	11
+5979	Japan: An Attempt at Interpretation	Lafcadio Hearn		qr	
+39910	Omphalos: an attempt to untie the geological knot	Philip Henry Gosse		rs	2
+14468	The Felon's Track; Or, History of the Attempted Outbreak in Ireland	Michael Doheny		h	5
+52399	The 125th Regiment, Illinois Volunteer Infantry: Attention Batallion!	Robert M. Rogers		bhz	
+46030	Of Walks and Walking Tours: An Attempt to find a Philosophy and a Creed	Arnold Haultain		nq	
+29934	The Auburndale Watch Company: first American attempt toward the dollar watch	Edwin A. Battison		!h	5
+23439	Attention Saint Patrick	Murray Leinster		+!ux	
+43113	A Blind Esperantist's Trip to Finland and Sweden, to Attend the Fourteenth International Esperanto Congress	W. Percy Merrick		t	
+54911	An Account of the Sore Throat Attended With Ulcers	John Fothergill		hs	
+61754	The Masterfolk: wherein is attempted the unravelling of the strange affair of my Lord Wyntwarde of Cavil and…	Haldane Macfall			
+58695	Whale Primer, with Special Attention to the California Gray Whale	Theodore J. Walker		ns	3
+69896	The book of the child: An attempt to set down what is in the mind of children	F. D. How		p	
+18601	An account of some of the principal slave insurrections, and others, which have occured, or been attempted, in…	Joshua Coffin		h	
+61410	An Attempt to Analyse the Automaton Chess Player of Mr. De Kempelen	Robert Willis			
+67007	An Attempt to Investigate the Seat of Animal Life	Henry Curtis		s	
+59450	An Attempt to Explain the Origin and Meaning of the Early Interlaced Ornamentation Found on the Sculptured…	Gilbert J. French		hj	3
+64794	Betsy Baker! or, Too Attentive by Half; A Farce, in One Act	John Maddison Morton		+du	
+30525	Det Nya Riket: Skildringar från attentatens och jubelfesternas tidevarv	August Strindberg	sv	h	
+42854	Encyclopaedia Britannica, 11th Edition, "Magnetite" to "Malt"			s	3
+42736	Encyclopaedia Britannica, 11th Edition, "Malta" to "Map, Walter"				
+36345	Letters of David Ricardo to Thomas Robert Malthus, 1810-1823	David Ricardo		i	
+2188	Die Aufzeichnungen des Malte Laurids Brigge	Rainer Maria Rilke	de		
+7649	Ernest Maltravers — Complete	Edward Bulwer Lytton Lytton			
+4336	An Inquiry into the Nature and Progress of Rent, and the Principles by Which It is Regulated	T. R. Malthus		i	
+4334	Observations on the Effects of the Corn Laws, and of a Rise or Fall in the Price of Corn on the Agriculture…	T. R. Malthus		hi	
+40075	The Knight of Malta	Eugène Sue		ahl	
+12034	Knights of Malta, 1523-1798	Reuben Cohen		!hz	
+34036	The Story of Malta	Maturin M. Ballou		h	
+68099	Malthus and his work	James Bonar		bhiq	
+4335	The Grounds of an Opinion on the Policy of Restricting the Importation of Foreign Corn	T. R. Malthus		hi	
+55311	The Girl from Malta	Fergus Hume		+el	
+59480	The Malthusian Handbook			q	
+62407	The Measure of Value Stated and Illustrated	T. R. Malthus		i	
+8773	Birth Control: A Statement of Christian Doctrine against the Neo-Malthusians	Halliday Sutherland		!qr	
+60378	Life and Writings of Thomas R. Malthus	Charles R. Drysdale		bhi	
+14181	Malta en de Maltezer Orde	Gaston Vuillier	nl	htz	
+61483	Definitions in Political Economy,	T. R. Malthus		i	
+73007	Le Chat Maltais	Rudyard Kipling	fr	y	
+7645	Ernest Maltravers — Volume 06	Edward Bulwer Lytton Lytton			
+7641	Ernest Maltravers — Volume 02	Edward Bulwer Lytton Lytton		l	
+7642	Ernest Maltravers — Volume 03	Edward Bulwer Lytton Lytton			
+7644	Ernest Maltravers — Volume 05	Edward Bulwer Lytton Lytton			
+7647	Ernest Maltravers — Volume 08	Edward Bulwer Lytton Lytton		l	
+7648	Ernest Maltravers — Volume 09	Edward Bulwer Lytton Lytton			
+7643	Ernest Maltravers — Volume 04	Edward Bulwer Lytton Lytton			
+7640	Ernest Maltravers — Volume 01	Edward Bulwer Lytton Lytton			
+7646	Ernest Maltravers — Volume 07	Edward Bulwer Lytton Lytton			
+78454	Wenn ich die Sonne grüße ...: Roman aus der Gegenwart	Elisabeth v. Maltzahn	de		
+62386	Melville and Co.'s Directory and Gazetteer of Norwich, Yarmouth, Dereham, Swaffham, Wymondham, Fakenham…	F. R. Melville & Co.		h	
+69819	"No. 101"	Wymond Carey		+hl	
+40044	Journal and Letters of Philip Vickers Fithian: A Plantation Tutor of the Old Dominion, 1773-1774.	Philip Vickers Fithian		bh	
+24771	Tutors' Lane	W. S. Lewis		!hl	
+21453	Captain Mugford: Our Salt and Fresh Water Tutors	William Henry Giles Kingston		ac	
+53979	The Borzoi 1920: Being a sort of record of five years' publishing	Inc. Alfred A. Knopf		!	
+56118	General Anatomy, Applied to Physiology and Medicine, Vol. 1 (of 3)	Xavier Bichat		s	
+56440	Physiological Researches on Life and Death	Xavier Bichat		s	
+45786	Their Majesties as I Knew Them	Xavier Paoli		bh	
+53127	San Xavier Del Bac, Arizona: A Descriptive and Historical Guide	Writers' Program of the Work Projects Administration in the State of Arizona		hj	3
+36505	Travels in the Steppes of the Caspian Sea, the Crimea, the Caucasus, &c.	Xavier Hommaire de Hell and Adèle Hommaire de Hell		t	
+52987	Treatise on the Anatomy and Physiology of the Mucous Membranes	Xavier Bichat		s	
+40248	Voyage autour de ma chambre	Xavier de Maistre	fr	t	
+56328	General Anatomy, Applied to Physiology and Medicine, Vol. 3 (of 3)	Xavier Bichat		s	
+62519	A journey round my room	Xavier de Maistre		qt	
+56147	General Anatomy, Applied to Physiology and Medicine, Vol. 2 (of 3)	Xavier Bichat		s	
+13216	Diario histórico de la rebelion y guerra de los pueblos Guaranis situados en la costa oriental del Rio…	Tadéas Xavier Henis	es	hz	
+65081	Life of Charles T. Walker, D.D.	Silas Xavier Floyd		bhr	4
+60780	Silas X. Floyd's Short Stories for Colored People Both Old and Young	Silas Xavier Floyd		cy	6
+40247	Expédition nocturne autour de ma chambre	Xavier de Maistre	fr	q	
+60109	Floyd's Flowers; Or, Duty and Beauty for Colored Children	Silas Xavier Floyd		cy	9
+62399	Éloge du pet	Claude-François-Xavier Mercier de Compiègne	fr	qu	
+25539	Vojaĝo interne de mia ĉambro	Xavier de Maistre	eo	q	
+27390	Apotheose Camoneana	Xavier de Carvalho	pt	o	
+24661	Camilleana	João Xavier da Mota	pt	b	
+34622	A Bibliotheca Nacional de Lisboa	Xavier da Cunha	pt	h	
+65480	A Sketch of Charles T. Walker, D.D., Pastor of Tabernacle Baptist Church, Augusta, Ga.	Silas Xavier Floyd		bhr	
+15590	Rough Stone Monuments and Their Builders	T. Eric Peet		h	
+47359	The Ashtabula Disaster	Stephen D. Peet		h	
+64441	Chronologische beschrijving van Tegelen	Petrus Gerardus Peeters	nl	h	
+42135	The Unwilling Professor	Arthur Porges		!ux	
+65566	Porgy	DuBose Heyward		+l	
+27756	Revenge	Arthur Porges		!x	
+42418	Donne, madonne e bimbi	Alfredo Panzini	it	y	
+69265	Bimbo, the pirate: A comedy	Booth Tarkington		+adlu	
+5834	Bimbi: Stories for Children	Ouida		+acy	
+33827	Das Judengrab; Aus Bimbos Seelenwanderungen: Zwei Erzählungen	Ricarda Huch	de	y	
+56696	Arqtiq: A Study of the Marvels at the North Pole	Anna Adolph		+ax	
+14178	Omhoog in het luchtruim! Praatje over het luchtvaartvraagstuk	Frederike van Uildriks	nl	h	
+21947	Kijkjes in het land van keizer Frans Jozef	Frederike van Uildriks	nl	ht	
+30663	Dal primo piano alla soffitta	Enrico Castelnuovo	it	h	
+58754	Soffrona and Her Cat Muff	Mary Martha Sherwood		c	
+46459	Ljocht en Skaed: In mennich biskôgings	Douwe Kalma	fy	q	
+24725	Stories from English History	Hilda T. Skae		ch	
+30554	The Adventure League	Hilda T. Skae		+ace	
+71975	A mediaeval burglary: A lecture delivered at the John Rylands Library on the 20th January, 1915	T. F. Tout		h	
+31674	Comments on the Taxonomic Status of Apodemus peninsulae, with Description of a New Subspecies from North China	J. Knox Jones		!s	
+36331	L'Illustration, No. 3645, 4 Janvier 1913		fr	dhj	5
+76582	Taiston tiellä: Runoja vaino- ja kumousvuosilta	Larin-Kyösti	fi	o	
+77106	Väkevämmän tiellä: 3-näytöksinen näytelmä	Eero Alpi	fi	d	

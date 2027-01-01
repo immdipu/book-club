@@ -1,107 +1,107 @@
-38046	Business English: A Practice Book	Rose Buhlig		!gi
-11897	On the Indian Sect of the Jainas	Georg Bühler		hr
-69751	The inequality of human races	Arthur Gobineau		hq
-37115	The Moral and Intellectual Diversity of Races	Arthur Gobineau		h
-48279	Nouvelles Asiatiques	Arthur Gobineau	fr	y
-72087	Kaukaasialainen tanssijatar	Arthur Gobineau	fi	
-70081	La fleur d'or	Arthur Gobineau	fr	h
-11953	A Popular History of France from the Earliest Times, Volume 3	François Guizot		hz
-11955	A Popular History of France from the Earliest Times, Volume 5	François Guizot		hz
-11952	A Popular History of France from the Earliest Times, Volume 2	François Guizot		h
-11951	A Popular History of France from the Earliest Times, Volume 1	François Guizot		h
-11956	A Popular History of France from the Earliest Times, Volume 6	François Guizot		h
-11954	A Popular History of France from the Earliest Times, Volume 4	François Guizot		h
-47485	Moral Tales	Madame Guizot		cy
-62277	A Popular History of England, From the Earliest Times to the Reign of Queen Victoria; Vol. IV	François Guizot		h
-61647	A Popular History of England, From the Earliest Times to the Reign of Queen Victoria; Vol. I	François Guizot		h
-61828	A Popular History of England, From the Earliest Times to the Reign of Queen Victoria; Vol. II	François Guizot		h
-7054	World's Best Histories — Volume 7: France	François Guizot and Madame de Witt		h
-15312	Mémoires pour servir à l'Histoire de mon temps (Tome 2)	François Guizot	fr	bh
-61250	History of the Origin of Representative Government in Europe	François Guizot		h
-62518	Great Christians of France: Saint Louis and Calvin	François Guizot		bh
-14791	Mémoires pour servir à l'Histoire de mon temps (Tome 1)	François Guizot	fr	bh
-42839	Popular Tales	Madame Guizot		y
-15433	Mémoires pour servir à l'Histoire de mon temps (Tome 3)	François Guizot	fr	bh
-61572	General History of Civilisation in Europe, From the Fall of the Roman Empire Till the French Revolution. A…	François Guizot		h
-14309	Nouvelles et Contes pour la jeunesse	Madame Guizot	fr	cy
-61971	A Popular History of England, From the Earliest Times to the Reign of Queen Victoria; Vol. III	François Guizot		h
-60668	Essay on the Character and Influence of Washington in the Revolution of the United States of America	François Guizot		bh
-43308	Histoire parlementaire de France, Volume 3.	François Guizot	fr	h
-18295	Mémoires pour servir à l'Histoire de mon temps (Tome 7)	François Guizot	fr	bh
-28937	Histoire parlementaire de France, Volume 2.	François Guizot	fr	h
-15635	Mémoires pour servir à l'Histoire de mon temps (Tome 4)	François Guizot	fr	h
-18159	Mémoires pour servir à l'Histoire de mon temps (Tome 6)	François Guizot	fr	bhz
-62602	Shakspeare and His Times	François Guizot		dh
-60602	Meditations on the Actual State of Christianity, and on the Attacks Which Are Now Being Made Upon It.	François Guizot		qr
-18294	Mémoires pour servir à l'Histoire de mon temps (Tome 5)	François Guizot	fr	bh
-14827	Étude sur Shakspeare	François Guizot	fr	bd
-18695	Mémoires pour servir à l'Histoire de mon temps (Tome 8)	François Guizot	fr	bh
-73232	Des conspirations et de la justice politique	François Guizot	fr	hq
-27905	Histoire parlementaire de France, Volume 1.	François Guizot	fr	h
-60488	Meditations on the Essence of Christianity, and on the Religious Questions of the Day.	François Guizot		qr
-57601	Democracy in France. January 1849	François Guizot		h
-60815	Christianity Viewed in Relation to the Present State of Society and Opinion.	François Guizot		qr
-60705	Meditations and Moral Sketches	François Guizot		qr
-2755	Murat	Alexandre Dumas		h
-41521	South Africa and the Boer-British War, Volume I	J. Castell Hopkins and Murat Halstead		hz
-12409	The Story of the Philippines	Murat Halstead		hz
-67111	The sacred tree: Being the second part of 'The tale of Genji'	Murasaki Shikibu		!
-39704	Annali d'Italia, vol. 1	Lodovico Antonio Muratori	it	h
-75852	A wreath of cloud: Being the third part of 'The tale of Genji'	Murasaki Shikibu		!
-50673	The Mentor: American Mural Painters, vol. 2, Num 15, Serial No. 67, September 15, 1914	Arthur Hoeber		bj
-2129	Murad the Unlucky, and Other Tales	Maria Edgeworth		y
-72602	A Muramasa blade: A story of feudalism in old Japan	Louis Wertheimber		h
-6631	The Sculpture and Mural Decorations of the Exposition	Stella G. S. Perry		j
-59580	Annali d'Italia, vol. 8	Lodovico Antonio Muratori and Antonio Coppi	it	h
-46355	Annali d'Italia, vol. 3	Lodovico Antonio Muratori	it	h
-56431	Annali d'Italia, vol. 6	Lodovico Antonio Muratori	it	hz
-48188	Annali d'Italia, vol. 4	Lodovico Antonio Muratori	it	h
-43575	Annali d'Italia, vol. 2	Lodovico Antonio Muratori	it	h
-52377	Annali d'Italia, vol. 5	Lodovico Antonio Muratori	it	h
-77408	Blue trousers: Being the fourth part of 'The tale of Genji'	Murasaki Shikibu		!
-65320	Kibun Daizin; Or, From Shark-Boy to Merchant Prince	Gensai Murai		ah
-57549	Annali d'Italia, vol. 7	Lodovico Antonio Muratori	it	h
-66537	Del governo della peste e della maniera di guardarsene	Lodovico Antonio Muratori	it	h
-75116	Muratti: Romaani	Grazia Deledda	fi	
-56983	Murattiköynnös: Runoja	L. Onerva	fi	!o
-16425	Amor de Perdição: Memorias d'uma familia	Camilo Castelo Branco	pt	
-41071	A Son of Perdition: An Occult Romance	Fergus Hume		+lx
-54114	The Story in Primary Instruction: Sixteen Stories and How to Use Them	Samuel B. Allison and H. Avis Perdue		+c
-55072	La dame qui a perdu son peintre	Paul Bourget	fr	
-62922	Le Paradis Perdu	John Milton	fr	forv
-74090	Le temps retrouvé Tome 1 (de 2): À la recherche du temps perdu vol.VII	Marcel Proust	fr	
-19227	Peines d'amour perdues	William Shakespeare	fr	+d
-52065	Les moments perdus de John Shag	Auguste Gilbert de Voisins	fr	+
-74091	Le temps retrouvé Tome 2 (de 2): À la recherche du temps perdu vol.VII	Marcel Proust	fr	
-36573	La aldea perdida	Armando Palacio Valdés	es	
-23289	Le Diable amoureux; L'Honneur perdu et recouvré; Rachel ou la belle juive	Jacques Cazotte	fr	x
-41281	Il perduto amore	Umberto Fracchia	it	
-63174	L'occasion perdue recouverte	Pierre Corneille	fr	o
-44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es	
-74506	Pas perdus	Fagus	fr	
-76390	Matrimonis a Montserrat ó Buscant la perduda: Anada en dos actes i en diferents quadros	Conrad Roure	ca	+du
-74344	Perdita kaj retrovita: originala rakonto	Emile Boirac	eo	fv
-15397	Francia; Un bienfait n'est jamais perdu	George Sand	fr	+h
-16817	Les misères de Londres, 2. L'enfant perdu	Ponson du Terrail	fr	+h
-18198	Els camins del paradís perdut	Llorenç Riber	ca	!fv
-23090	Yr Ynys Unyg; or, The lonely island: a narrative for young people	Julia de Winton		ac
-40044	Journal and Letters of Philip Vickers Fithian: A Plantation Tutor of the Old Dominion, 1773-1774.	Philip Vickers Fithian		bh
-56307	Awdeley's Fraternitye of Vacabondes, Harman's Caueat, Haben's Sermon, &c.	John Awdelay and others		eh
-38850	The Rogues and Vagabonds of Shakespeare's Youth	John Awdelay and Thomas Harman		h
-53138	The Jesuit Relations and Allied Documents, Vol. 7: Quebec, Hurons, Cape Breton, 1634-1635			h
-71790	Series of plans of Boston showing existing ways and owners of property 1630-1635-1640-1645	George Lamb		h
-10655	Autobiography of Sir George Biddell Airy	George Biddell Airy		bms
-35228	Airy Fairy Lilian	Duchess		+l
-11563	Morning Bells; Or, Waking Thoughts for Little Ones	Frances Ridley Havergal		+cr
-31647	Kept for the Master's Use	Frances Ridley Havergal		r
-11585	The Young Emigrants; Madelaine Tube; the Boy and the Book; and Crystal Palace	Susan Anne Livingston Ridley Sedgwick		ac
-10630	Coming to the King	Frances Ridley Havergal		or
-60820	Frances Mary Buss and her work for education	Annie E. Ridley		bh
-16811	Gurre Kamilaroi,	William Ridley		r
-60819	The Lathe & Its Uses	James Lukin		
-60765	The Young Mechanic	James Lukin		
-17033	Lukinverkkoja: Pieniä tomupiiloja jotka kotionneamme haittaavat	Harriet Beecher Stowe	fi	
-63492	Lukís Láras: Kertomus Kreikan vapaussodan ajoilta	Demetrios Vikelas	fi	hz
-31808	Σαικσπείρου Τραγωδίαι : Μέρος Α'. Ρωμαίος και Ιουλιέτα	William Shakespeare	el	d
-57455	The Frozen North	Richard Mayde		nt
-77503	L'Arlésienne: Pièce en trois actes et cinq tableaux	Alphonse Daudet	fr	
+38046	Business English: A Practice Book	Rose Buhlig		!gi	
+11897	On the Indian Sect of the Jainas	Georg Bühler		hr	
+69751	The inequality of human races	Arthur Gobineau		hq	
+37115	The Moral and Intellectual Diversity of Races	Arthur Gobineau		h	
+48279	Nouvelles Asiatiques	Arthur Gobineau	fr	y	
+72087	Kaukaasialainen tanssijatar	Arthur Gobineau	fi		
+70081	La fleur d'or	Arthur Gobineau	fr	h	
+11953	A Popular History of France from the Earliest Times, Volume 3	François Guizot		hz	5
+11955	A Popular History of France from the Earliest Times, Volume 5	François Guizot		hz	12
+11952	A Popular History of France from the Earliest Times, Volume 2	François Guizot		h	5
+11951	A Popular History of France from the Earliest Times, Volume 1	François Guizot		h	7
+11956	A Popular History of France from the Earliest Times, Volume 6	François Guizot		h	10
+11954	A Popular History of France from the Earliest Times, Volume 4	François Guizot		h	7
+47485	Moral Tales	Madame Guizot		cy	
+62277	A Popular History of England, From the Earliest Times to the Reign of Queen Victoria; Vol. IV	François Guizot		h	6
+61647	A Popular History of England, From the Earliest Times to the Reign of Queen Victoria; Vol. I	François Guizot		h	4
+61828	A Popular History of England, From the Earliest Times to the Reign of Queen Victoria; Vol. II	François Guizot		h	4
+7054	World's Best Histories — Volume 7: France	François Guizot and Madame de Witt		h	
+15312	Mémoires pour servir à l'Histoire de mon temps (Tome 2)	François Guizot	fr	bh	
+61250	History of the Origin of Representative Government in Europe	François Guizot		h	
+62518	Great Christians of France: Saint Louis and Calvin	François Guizot		bh	
+14791	Mémoires pour servir à l'Histoire de mon temps (Tome 1)	François Guizot	fr	bh	
+42839	Popular Tales	Madame Guizot		y	
+15433	Mémoires pour servir à l'Histoire de mon temps (Tome 3)	François Guizot	fr	bh	
+61572	General History of Civilisation in Europe, From the Fall of the Roman Empire Till the French Revolution. A…	François Guizot		h	
+14309	Nouvelles et Contes pour la jeunesse	Madame Guizot	fr	cy	
+61971	A Popular History of England, From the Earliest Times to the Reign of Queen Victoria; Vol. III	François Guizot		h	5
+60668	Essay on the Character and Influence of Washington in the Revolution of the United States of America	François Guizot		bh	
+43308	Histoire parlementaire de France, Volume 3.	François Guizot	fr	h	
+18295	Mémoires pour servir à l'Histoire de mon temps (Tome 7)	François Guizot	fr	bh	
+28937	Histoire parlementaire de France, Volume 2.	François Guizot	fr	h	
+15635	Mémoires pour servir à l'Histoire de mon temps (Tome 4)	François Guizot	fr	h	
+18159	Mémoires pour servir à l'Histoire de mon temps (Tome 6)	François Guizot	fr	bhz	
+62602	Shakspeare and His Times	François Guizot		dh	
+60602	Meditations on the Actual State of Christianity, and on the Attacks Which Are Now Being Made Upon It.	François Guizot		qr	
+18294	Mémoires pour servir à l'Histoire de mon temps (Tome 5)	François Guizot	fr	bh	
+14827	Étude sur Shakspeare	François Guizot	fr	bd	
+18695	Mémoires pour servir à l'Histoire de mon temps (Tome 8)	François Guizot	fr	bh	
+73232	Des conspirations et de la justice politique	François Guizot	fr	hq	
+27905	Histoire parlementaire de France, Volume 1.	François Guizot	fr	h	
+60488	Meditations on the Essence of Christianity, and on the Religious Questions of the Day.	François Guizot		qr	
+57601	Democracy in France. January 1849	François Guizot		h	
+60815	Christianity Viewed in Relation to the Present State of Society and Opinion.	François Guizot		qr	
+60705	Meditations and Moral Sketches	François Guizot		qr	
+2755	Murat	Alexandre Dumas		h	
+41521	South Africa and the Boer-British War, Volume I	J. Castell Hopkins and Murat Halstead		hz	4
+12409	The Story of the Philippines	Murat Halstead		hz	
+67111	The sacred tree: Being the second part of 'The tale of Genji'	Murasaki Shikibu		!	
+39704	Annali d'Italia, vol. 1	Lodovico Antonio Muratori	it	h	
+75852	A wreath of cloud: Being the third part of 'The tale of Genji'	Murasaki Shikibu		!	
+50673	The Mentor: American Mural Painters, vol. 2, Num 15, Serial No. 67, September 15, 1914	Arthur Hoeber		bj	
+2129	Murad the Unlucky, and Other Tales	Maria Edgeworth		y	
+72602	A Muramasa blade: A story of feudalism in old Japan	Louis Wertheimber		h	5
+6631	The Sculpture and Mural Decorations of the Exposition	Stella G. S. Perry		j	
+59580	Annali d'Italia, vol. 8	Lodovico Antonio Muratori and Antonio Coppi	it	h	
+46355	Annali d'Italia, vol. 3	Lodovico Antonio Muratori	it	h	
+56431	Annali d'Italia, vol. 6	Lodovico Antonio Muratori	it	hz	
+48188	Annali d'Italia, vol. 4	Lodovico Antonio Muratori	it	h	
+43575	Annali d'Italia, vol. 2	Lodovico Antonio Muratori	it	h	
+52377	Annali d'Italia, vol. 5	Lodovico Antonio Muratori	it	h	
+77408	Blue trousers: Being the fourth part of 'The tale of Genji'	Murasaki Shikibu		!	
+65320	Kibun Daizin; Or, From Shark-Boy to Merchant Prince	Gensai Murai		ah	3
+57549	Annali d'Italia, vol. 7	Lodovico Antonio Muratori	it	h	
+66537	Del governo della peste e della maniera di guardarsene	Lodovico Antonio Muratori	it	h	
+75116	Muratti: Romaani	Grazia Deledda	fi		
+56983	Murattiköynnös: Runoja	L. Onerva	fi	!o	
+16425	Amor de Perdição: Memorias d'uma familia	Camilo Castelo Branco	pt		
+41071	A Son of Perdition: An Occult Romance	Fergus Hume		+lx	
+54114	The Story in Primary Instruction: Sixteen Stories and How to Use Them	Samuel B. Allison and H. Avis Perdue		+c	
+55072	La dame qui a perdu son peintre	Paul Bourget	fr		
+62922	Le Paradis Perdu	John Milton	fr	forv	
+74090	Le temps retrouvé Tome 1 (de 2): À la recherche du temps perdu vol.VII	Marcel Proust	fr		
+19227	Peines d'amour perdues	William Shakespeare	fr	+d	
+52065	Les moments perdus de John Shag	Auguste Gilbert de Voisins	fr	+	
+74091	Le temps retrouvé Tome 2 (de 2): À la recherche du temps perdu vol.VII	Marcel Proust	fr		
+36573	La aldea perdida	Armando Palacio Valdés	es		
+23289	Le Diable amoureux; L'Honneur perdu et recouvré; Rachel ou la belle juive	Jacques Cazotte	fr	x	
+41281	Il perduto amore	Umberto Fracchia	it		
+63174	L'occasion perdue recouverte	Pierre Corneille	fr	o	
+44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es		
+74506	Pas perdus	Fagus	fr		
+76390	Matrimonis a Montserrat ó Buscant la perduda: Anada en dos actes i en diferents quadros	Conrad Roure	ca	+du	
+74344	Perdita kaj retrovita: originala rakonto	Emile Boirac	eo	fv	
+15397	Francia; Un bienfait n'est jamais perdu	George Sand	fr	+h	
+16817	Les misères de Londres, 2. L'enfant perdu	Ponson du Terrail	fr	+h	
+18198	Els camins del paradís perdut	Llorenç Riber	ca	!fv	
+23090	Yr Ynys Unyg; or, The lonely island: a narrative for young people	Julia de Winton		ac	
+40044	Journal and Letters of Philip Vickers Fithian: A Plantation Tutor of the Old Dominion, 1773-1774.	Philip Vickers Fithian		bh	
+56307	Awdeley's Fraternitye of Vacabondes, Harman's Caueat, Haben's Sermon, &c.	John Awdelay and others		eh	
+38850	The Rogues and Vagabonds of Shakespeare's Youth	John Awdelay and Thomas Harman		h	
+53138	The Jesuit Relations and Allied Documents, Vol. 7: Quebec, Hurons, Cape Breton, 1634-1635			h	
+71790	Series of plans of Boston showing existing ways and owners of property 1630-1635-1640-1645	George Lamb		h	
+10655	Autobiography of Sir George Biddell Airy	George Biddell Airy		bms	
+35228	Airy Fairy Lilian	Duchess		+l	
+11563	Morning Bells; Or, Waking Thoughts for Little Ones	Frances Ridley Havergal		+cr	
+31647	Kept for the Master's Use	Frances Ridley Havergal		r	
+11585	The Young Emigrants; Madelaine Tube; the Boy and the Book; and Crystal Palace	Susan Anne Livingston Ridley Sedgwick		ac	
+10630	Coming to the King	Frances Ridley Havergal		or	4
+60820	Frances Mary Buss and her work for education	Annie E. Ridley		bh	
+16811	Gurre Kamilaroi,	William Ridley		r	
+60819	The Lathe & Its Uses	James Lukin			12
+60765	The Young Mechanic	James Lukin			2
+17033	Lukinverkkoja: Pieniä tomupiiloja jotka kotionneamme haittaavat	Harriet Beecher Stowe	fi		
+63492	Lukís Láras: Kertomus Kreikan vapaussodan ajoilta	Demetrios Vikelas	fi	hz	
+31808	Σαικσπείρου Τραγωδίαι : Μέρος Α'. Ρωμαίος και Ιουλιέτα	William Shakespeare	el	d	
+57455	The Frozen North	Richard Mayde		nt	3
+77503	L'Arlésienne: Pièce en trois actes et cinq tableaux	Alphonse Daudet	fr		

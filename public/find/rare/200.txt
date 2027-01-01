@@ -993,259 +993,259 @@ lets-read/528d1c83-c961-4a3f-8eb1-d4f3d2eb1238	Run from Auntie!	Let’s Read		+A
 lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4/Sevina’s-Basket-_eng_PORTRAIT_V12026.12.09T064855+0000.pdf	https://letsread-images.hamropatro.com/PfJF95U6Dm7-Ze8VCUTfeGgrNrw=/300x400/smart/https://storage.googleapis.com/lets-read-asia/assets/images/240219e9-4487-450b-9d06-f5f9c79f42c8.png
 lets-read/f5bfc9a7-53a4-4b15-b749-50049fea95ca	Iagia Takes the Lead	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f5bfc9a7-53a4-4b15-b749-50049fea95ca/Iagia-Takes-the-Lead_eng_PORTRAIT_V12026.12.09T064705+0000.pdf	https://letsread-images.hamropatro.com/0o8t2UPcCCUQZv_Epax80_vRxR4=/300x400/smart/https://storage.googleapis.com/lets-read-asia/assets/images/304e2de7-1077-4ee3-914a-9c80882807ab.png
 lets-read/83ec0801-78b7-4126-96f9-f8570ad04d43	Stick Your Tongue Out	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/83ec0801-78b7-4126-96f9-f8570ad04d43/Stick-Your-Tongue-Out_eng_PORTRAIT_V12026.12.14T182245+0000.pdf	https://letsread-images.hamropatro.com/LGTa0jRUDOUSNuV7R1lcjSpBHNs=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a3f14968-9a2c-4ff7-83c9-9cb21420a95c.jpeg
-40461	Indian Home Rule	Mahatma Gandhi		hqr
-40373	A Guide to Health	Mahatma Gandhi		q
-10366	Freedom's Battle	Mahatma Gandhi		hr
-52903	Gandhi and Anarchy	C. Sankaran Nair		h
-28122	Tractado da terra do Brasil	Pero de Magalhães Gandavo	pt	ht
-24461	Third class in Indian railways	Mahatma Gandhi		
-41954	The Wheel of Fortune	Mahatma Gandhi		hqr
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr
-76145	La jeune Inde	Mahatma Gandhi	fr	hq
-6024	The Duke of Gandia	Algernon Charles Swinburne		+dh
-67205	Mahatma Gandhi	Romain Rolland	fr	b
-73215	Mahatma Gandhi	Romain Rolland	fi	bh
-65910	Norse mythology; or, The religion of our forefathers, containing all the myths of the Eddas, systematized and…	Rasmus Björn Anderson		fhv
-3327	Bulfinch's Mythology: The Age of Fable	Thomas Bulfinch		fv
-47228	Indian Myth and Legend	Donald A. Mackenzie		fhv
-42390	The Myths of the North American Indians	Lewis Spence		fhv
-43123	The Native Races [of the Pacific states], Volume 3, Myths and Languages	Hubert Howe Bancroft		fv
-56550	The Popol Vuh: The Mythic and Heroic Sagas of the Kichés of Central America	Lewis Spence		fv
-34081	Myths & Legends of the Celtic Race	T. W. Rolleston		fhv
-45723	Myths & Legends of Japan	F. Hadland Davis		fv
-39250	Myths of Greece and Rome	H. A. Guerber		fv
-41283	The Heroes of Asgard: Tales from Scandinavian Mythology	Annie Keary and Eliza Keary		fv
-31885	Bible Myths and their Parallels in other Religions	T. W. Doane		fhrv
-47215	The Sacred Tree; or, the tree in religion and myth	J. H. Philpot		fhrv
-22693	A Book of Myths	Jean Lang		fv
-19584	A New System; or, an Analysis of Antient Mythology. Volume 2 (of 6)	Jacob Bryant		fhv
-53080	The Myths of Mexico & Peru	Lewis Spence		fhv
-43662	Myths and Legends of Ancient Egypt	Lewis Spence		fhrv
-37488	Asgard Stories: Tales from Norse Mythology	Mary H. Foster and Mabel H. Cummings		+!cfv
-70484	Primitive culture, vol. 2 (of 2): Researches into the development of mythology, philosophy, religion…	Edward B. Tylor		frv
-2832	Myth, Ritual and Religion, Vol. 1 (of 2)	Andrew Lang		frv
-341	Myths and Legends of the Sioux	Marie L. McLaughlin		+fv
-38687	Zoological Mythology; or, The Legends of Animals, Volume 1 (of 2)	Angelo De Gubernatis		fv
-24614	The science of fairy tales: an inquiry into fairy mythology	Edwin Sidney Hartland		fv
-26556	Myths and Marvels of Astronomy	Richard A. Proctor		fhsv
-40972	Mythical Monsters	Charles Gould		fhv
-19331	Ceremonial of Hasjelti Dailjis and Mythical Sand Painting of the Navajo Indians	James Stevenson		fhrv
-58359	The Mythology of All Races, Vol. 11: Latin-American	Hartley Burr Alexander		fv
-54616	The Mythology of the British Islands	Charles Squire		fv
-45137	Myths & Legends of Babylonia & Assyria	Lewis Spence		fhv
-44430	Myths of the Rhine	X.-B. Saintine		fhv
-7841	A primary reader: old-time stories, fairy tales and myths retold by children	E. Louise Smythe		+cfv
-47146	Myths and Legends of Alaska			+fv
-38688	Zoological Mythology; or, The Legends of Animals, Volume 2 (of 2)	Angelo De Gubernatis		fv
-45048	An Introduction to Mythology	Lewis Spence		fv
-20740	Myths and Legends of All Nations			+fv
-42218	Maori Religion and Mythology	Edward Shortland		frv
-37876	Teutonic Mythology: Gods and Goddesses of the Northland, Vol. 1	Viktor Rydberg		fv
-46024	Origin Myths among the Mountain Peoples of the Philippines	H. Otley Beyer		!frv
-19153	A New System; or, an Analysis of Antient Mythology. Volume 1 (of 6)	Jacob Bryant		fhrv
-1061	Myths and Myth-Makers	John Fiske		fv
-73021	Myths of northern lands: Narrated with special reference to literature and art	H. A. Guerber		fv
-12641	The Queen of the Air: Being a Study of the Greek Myths of Cloud and Storm	John Ruskin		fqv
-50011	Myths and Folk-tales of the Russians, Western Slavs, and Magyars	Jeremiah Curtin		+fv
-19347	The Myths of the New World	Daniel G. Brinton		frv
-39195	Legends of Gods and Ghosts (Hawaiian Mythology)	W. D. Westervelt		fv
-46140	Myths of the Iroquois. (1883 N 02 / 1880-1881 (pages 47-116))	Erminnie A. Smith		fv
-36127	Curious Myths of the Middle Ages	S. Baring-Gould		fhv
-14080	Custom and Myth	Andrew Lang		fv
-58829	Teutonic Mythology: Gods and Goddesses of the Northland, Vol. 2	Viktor Rydberg		fv
-16537	Myths That Every Child Should Know			cfv
-58830	Teutonic Mythology: Gods and Goddesses of the Northland, Vol. 3	Viktor Rydberg		fv
-46288	Stories from Northern Myths	Emilie K. Baker		fv
-45671	Myth-Land	F. Edward Hulme		fv
-61901	The mythology of Greece and Rome, with special reference to its use in art	Otto Seemann		fjv
-48763	A Book of Giants: Tales of Very Tall Men of Myth, Legend, History, and Science.	Henry Wysham Lanier		fv
-47424	The Shakespearean Myth: William Shakespeare and Circumstantial Evidence	Appleton Morgan		h
-50569	Herakles, the Hero of Thebes, and Other Heroes of the Myth	Mary E. Burt and Zénaïde A. Ragozin		cfv
-47127	Tradition, Principally with Reference to Mythology and the Law of Nations	John Francis Arundell Arundell of Wardour		fhqv
-39388	The Columbia River: Its History, Its Myths, Its Scenery, Its Commerce	William Denison Lyman		fhnv
-45540	The Christ Myth	Arthur Drews		hqr
-2503	Myths and Legends of California and the Old Southwest			+fv
-23749	The Mythological Zoo	Oliver Herford		fouv
-66516	Hawaiian Legends of Volcanoes (mythology)	W. D. Westervelt		fv
-53113	Myths and Tales from the White Mountain Apache	Pliny Earle Goddard		+fv
-44177	The Myths and Fables of To-Day	Samuel Adams Drake		fhv
-44935	Myths and Legends of the Mississippi Valley and the Great Lakes			+fv
-46336	Seven Mohave Myths	A. L. Kroeber		+!fv
-40383	Musical Myths and Facts, Volume 1 (of 2)	Carl Engel		hj
-35704	Wonder Stories: The Best Myths for Boys and Girls	Carolyn Sherwin Bailey		+!cfv
-11029	American Hero-Myths: A Study in the Native Religions of the Western Continent	Daniel G. Brinton		frv
-40384	Musical Myths and Facts, Volume 2 (of 2)	Carl Engel		j
-39106	Creation Myths of Primitive America	Jeremiah Curtin		+frv
-22083	Myths and Legends of the Great Plains			+fv
-36794	Myth, Ritual And Religion, Vol. 2 (of 2)	Andrew Lang		frv
-44508	The Myth of a Guilty Nation	Albert Jay Nock		h
-50718	Le cycle mythologique irlandais et la mythologie celtique	H. d' Arbois de Jubainville	fr	+fv
-66547	Legends of Old Honolulu (Mythology)	W. D. Westervelt		fv
-45068	The Truth About Jesus : Is He a Myth?	M. M. Mangasarian		fhqrv
-53616	The Jesus Problem: A Restatement of the Myth Theory	J. M. Robertson		fhrv
-77891	Handbuch der Germanischen Mythologie	Wolfgang Golther	de	
-74228	Panthéon égyptien: Collection des personnages mythologiques de l'ancienne Égypte, d'après les monuments	Jean-François Champollion	fr	fhv
-74172	Haida texts and myths: Skidegate dialect			+!fv
-44765	'Round the Year in Myth and Song	Florence Holbrook		cfov
-37380	The Student's Mythology	Catherine Ann White		fv
-52414	The Christian Mythology	E. B. Leatherbee		frv
-43813	Myths and Dreams	Edward Clodd		fv
-14826	Mythen en Legenden van Egypte	Lewis Spence	nl	fhv
-30800	Nature Myths and Stories for Little Children	Flora J. Cooke		+cfv
-56265	La mythologie du Rhin	X.-B. Saintine	fr	fhv
-57521	The Junior Classics, Volume 2: Folk Tales and Myths			cfv
-21033	Sketch of the Mythology of the North American Indians	John Wesley Powell		fv
-36540	Myths and Folk Tales of Ireland	Jeremiah Curtin		+fv
-52445	Mythologia Fennica	Christfrid Ganander	sv	fv
-17802	Myth and Science	Tito Vignoli		fpqv
-24732	Myths & Legends of our New Possessions & Protectorate	Charles M. Skinner		fhv
-48342	Outlines of Zuñi Creation Myths	Frank Hamilton Cushing		fhv
-48409	Myths and Legends of British North America			+fv
-14576	Modern Mythology	Andrew Lang		fv
-34170	Heathen mythology, Illustrated by extracts from the most celebrated writers, both ancient and modern			fv
-44746	Household stories from the Land of Hofer; or, Popular Myths of Tirol	Rachel Harriette Busk		fv
-16043	Mythen & Legenden van Japan	F. Hadland Davis	nl	fv
-38064	Aw-Aw-Tam Indian Nights: Being the Myths and Legends of the Pimas of Arizona	J. Wm. Lloyd and Comalk-Hawk-Kih		fv
-36495	Astronomical Myths: Based on Flammarions's "History of the Heavens"	J. F. Blake and Camille Flammarion		fhsv
-38375	Religion in the Heavens; Or, Mythology Unveiled in a Series of Lectures	Logan Mitchell		fhqrv
-66192	The Myth of the Birth of the Hero: A psychological interpretation of mythology	Otto Rank		fpv
-47425	The Shakespeare Myth	Edwin Durning-Lawrence		
-43205	Is the Devil a Myth?	C. F. Wimberly		qr
-20734	Roman Antiquities, and Ancient Mythology	Charles K. Dillaway		fhv
-18305	Keltische Mythen en Legenden	T. W. Rolleston	nl	fhv
-49951	Wawenock Myth Texts from Maine	Frank G. Speck		fv
-73418	Myths of the Modocs	Jeremiah Curtin		+fv
-67172	A Guide to Mythology	Helen A. Clarke		cfv
-31954	Noorsche mythen uit de Edda's en de sagen	H. A. Guerber	nl	fv
-35711	The myth of the Jewish menace in world affairs	Lucien Wolf		h
-6611	Myths and Legends of Our Own Land — Volume 06 : Central States and Great Lakes	Charles M. Skinner		fvy
-6606	Myths and Legends of Our Own Land — Volume 01: the Hudson and its hills	Charles M. Skinner		fv
-6609	Myths and Legends of Our Own Land — Volume 04 : Tales of Puritan Land	Charles M. Skinner		fv
-45210	Legends of the Pike's Peak Region; The Sacred Myths of the Manitou	Ernest Whitney and William S. Alexander		fv
-49432	The Myth of the "Manuscript Found," or the Absurdities of the "Spaulding Story"			h
-36386	The Mythologies of Ancient Mexico and Peru	Lewis Spence		fhv
-42760	The Myth in Marriage	Alice Hubbard		q
-16535	Myth and Romance: Being a Book of Verses	Madison Julius Cawein		+fov
-9855	Classic Myths	Mary Catherine Judd		+cfv
-74485	A handy dictionary of mythology: For everyday readers	Thomas Preston		
-70318	Indian Nature Myths	Julia Darrow Cowles		+cfv
-76586	Negro myths from the Georgia coast, told in the vernacular	Charles C. Jones		+fv
-66509	Myths and Folk-lore of the Timiskaming Algonquin and Timagami Ojibwa	Frank G. Speck		+fv
-63157	Mythology in Marble	Louie M. Bell		fjv
-51055	Frenzied Liberty; The Myth of "A Rich Man's War"	Otto H. Kahn		h
-76755	Ojibwa myths and tales			fv
-6614	Myths and Legends of Our Own Land — Volume 09 : as to buried treasure	Charles M. Skinner		fv
-34178	Græsk Mythologi	Hans Holten-Bechtolsheim	da	fv
-6610	Myths and Legends of Our Own Land — Volume 05 : Lights and shadows of the South	Charles M. Skinner		fvy
-6608	Myths and Legends of Our Own Land — Volume 03 : on and near the Delaware	Charles M. Skinner		fhv
-6607	Myths and Legends of Our Own Land — Volume 02 : the Isle of Manhattoes and nearby	Charles M. Skinner		afvy
-72126	Mythen en sagen uit West-Indië	Herman van Cappelle	nl	fv
-6613	Myths and Legends of Our Own Land — Volume 08 : on the Pacific Slope	Charles M. Skinner		fv
-6612	Myths and Legends of Our Own Land — Volume 07 : Along the Rocky Range	Charles M. Skinner		fv
-56977	Oudewater en omtrek, Geologisch, Mythologisch en Geschiedkundig Geschetst	Willem Cornelis van Zijll	nl	fhsv
-73623	The war myth in United States history	C. H. Hamlin		!hz
-77469	The folk-lore of the Isle of Man: Being an account of its myths, legends, superstitions, customs, & proverbs	A. W. Moore		f
-24044	Myths and Legends of Christmastide	Bertha F. Herrick		fhv
-13299	Mythes chaldéens	Léon Alexandre Heuzey	fr	fhv
-78871	Tlingit myths and texts			!f
-6736	Shakespeare und die Bacon-Mythen	Kuno Fischer	de	
-12163	The Sleeper Awakes	H. G. Wells		x
-35242	The Awakening of Spring: A Tragedy of Childhood	Frank Wedekind		d
-4782	When We Dead Awaken	Henrik Ibsen		+d
-2596	The Forsyte saga, Volume 3: Awakening; To let	John Galsworthy		+
-15125	The Awakening of China	W. A. P. Martin		h
-17352	The Awakening	Leo Tolstoy		
-41333	The Awakening of the Desert	Julius Charles Birge		aht
-52535	Wide Awake Magazine, Volume 4, Number 3, January 10, 1916			+ay
-1675	New Forces in Old China: An Inevitable Awakening	Arthur Judson Brown		!ht
-41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr
-61310	The Awakening of the East: Siberia—Japan—China	Pierre Leroy-Beaulieu		h
-34572	The Awakening of the Soul	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv
-52044	The Wide Awake Third Reader			+!c
-51329	Turkey; the Awakening of Turkey; the Turkish Revolution of 1908	E. F. Knight		h
-31200	The Wide Awake Girls in Winsted	Katharine Ellis Barrett		+!c
-51226	Connecticut Wide-Awake Songster			hj
-69712	When Africa awakes	Hubert H. Harrison		h
-12823	Joe's Luck; Or, Always Wide Awake	Horatio Alger		+a
-6315	The Awakening of Helena Richie	Margaret Wade Campbell Deland		+
-50834	The Awakening	Jack Sharkey		+!x
-69210	Awakening	Bryce Walton		+!x
-70440	The awakening	Henry Bordeaux		!
-25626	The Girl Scouts at Bellaire; Or, Maid Mary's Awakening	Lilian Garis		+ac
-16897	The Tables Turned; or, Nupkins Awakened. A Socialist Interlude	William Morris		+d
-78836	Awakening: A study in possibilities	Maud Diver		l
-1989	The Foolish Dictionary	Gideon Wurdz		u
-44722	Ferdinand Lassalle: Eine Würdigung des Lehrers und Kämpfers	Eduard Bernstein	de	bh
-59733	Prince Eugene, the Noble Knight	L. Würdig		bhz
-66952	Wie Hadleyburg verderbt wurde: Nebst anderen Erzählungen	Mark Twain	de	+uy
-76861	Eccentricities of genius: memories of famous men and women of the platform and stage	James B. Pond		bh
-44422	Eccentricities of the Animal Creation.	John Timbs		hn
-40124	Poetical Ingenuities and Eccentricities			ou
-50606	Some Eccentrics & a Woman	Lewis Melville		h
-39052	Ecce Homo! Or, A Critical Inquiry into the History of Jesus of Nazareth	Paul Henri Thiry Holbach		hqr
-53801	La moglie di Sua Eccellenza	Gerolamo Rovetta	it	
-54967	Anecdotes of the American Indians, illustrating their eccentricities of character			h
-75860	Papà Eccellenza: dramma in tre atti	Gerolamo Rovetta	it	d
-75916	Un matrimonio eccentrico: romanzo	Luigi Gualdo	it	
-77044	Una misura eccezionale dei Romani, Il senatus-consultum ultimum: (studio di storia e di diritto pubblico…	Corrado Barbagallo	it	h
-58654	The psycho-analytic study of the family	J. C. Flugel		p
-27569	Gilbert Keith Chesterton	Patrick Braybrooke		b
-2140	Extracts from the Diary of William Bray	William Bray		+bh
-51005	Dictionnaire du patois du pays de Bray	J.-E. Decorde	fr	
-28022	El Diablo	Brayton Norton		+a
-10765	Thrilling Adventures by Land and Sea	James O. Brayman		a
-39291	Boy Labour and Apprenticeship	Reginald A. Bray		h
-66945	Memoirs and Services of the Eighty-third Regiment, County of Dublin, from 1793 to 1907	Edward William Bray		hz
-77038	Trading in Scrabbletown	Alice Brayton		!h
-32228	The Indian Captive	Matthew Brayton		bh
-55254	Fort Sumter: Anvil of War	United States. National Park Service		hz
-51273	Advance Agent	Christopher Anvil		+!x
-11379	Round Anvil Rock: A Romance	Nancy Huston Banks		hl
-34868	Hammer and Anvil: A Novel	Friedrich Spielhagen		
-60947	A Tourist Named Death	Christopher Anvil		+!x
-53595	Les droits de la femme	Olympe de Gouges	fr	hq
-41614	Nouveau Code du Duel: Histoire, Législation, Droit Contemporain	Charles Du Verger de Saint-Thomas	fr	hq
-53636	The Martyrdom of Belgium	des lois et des coutumes de la guerre Belgium. Commission d'enquête sur la violation des règles du droit des gens and Gerard Cooreman		hz
-51659	Le droit à la force	Daniel Lesueur	fr	
-76554	Le droit à l'avortement	Séverine	fr	
-77029	Le droit à la paresse: réfutation du droit au travail de 1848	Paul Lafargue	fr	i
-77734	Les incertitudes de l'heure présente: réflexions sur la politique, les guerres, les alliances, le droit, la…	Gustave Le Bon	fr	
-46184	Frau Jenny Treibel: Roman aus der Berliner Gesellschaft	Theodor Fontane	de	
-20757	Darwinismus und Sozialismus: Der Kampf um das Dasein und die Moderne Gesellschaft	Ludwig Büchner	de	hiq
-24056	Takt und Ton im geselligen Verkehr nebst Kommandos der Quadrille à la cour und der Française	Richard Rödiger	de	+
-13661	Der Bankerott: Eine gesellschaftliche Tragödie in fünf Akten	Florian Müller	de	d
-50271	Tioba, and Other Tales	Arthur Colton		+fvy
-10723	Betty's Bright Idea; Deacon Pitkin's Farm; and the First Christmas of New England	Harriet Beecher Stowe		cy
-55924	Setä Pitkäsääri	Jean Webster	fi	!cl
-75375	Sen pitkää, sen lyhyttä: Tiituksen pakinoita 1	Tiitus	fi	u
-52751	Keltakukkia	Ari Pitkänen	fi	
-70603	Maantietä pitkin	Pentti Haanpää	fi	
-62617	Pitkäjärveläiset: Nelinäytöksinen huvinäytelmä	Jalmari Finne	fi	du
-17841	The Old Flute-Player: A Romance of To-day	Edward Marshall and Charles Turner Dazey		l
-13933	In Old Kentucky	Edward Marshall and Charles Turner Dazey		+
-49837	Ahi, Giacometta, la tua ghirlandella!	Antonio Beltramelli	it	l
-10974	A Ride to India across Persia and Baluchistán	Harry De Windt		at
-36606	The Ruby Sword: A Romance of Baluchistan	Bertram Mitford		+ah
-63206	L'enfant à la balustrade	René Boylesve	fr	+
-61339	Claros varones de Castilla, y Letras	Fernando del Pulgar	es	bh
-66149	Két város: Regény három könyvben	Charles Dickens	hu	hz
-72623	A négy György: Kor-rajzi képek az angol udvari és városi életből	William Makepeace Thackeray	hu	h
-70799	Az éhes város	Ferenc Molnár	hu	
-72709	Tóbiás király városa	Knut Hamsun	hu	
-18354	Sevillan parturi eli Turha varovaisuus: Komedia neljässä näytöksessä	Pierre Augustin Caron de Beaumarchais	fi	du
-16846	Mjallhvít: Æfintýri Handa Börnum	Jacob Grimm and Wilhelm Grimm	is	cfvx
-55657	Pieter Maritz, der Buernsohn von Transvaal	August Niemann	de	ah
-71533	España y América: estudios históricos y literarios	Antonio Sánchez Moguel	es	h
-34134	The Great Mogul	Louis Tracy		ah
-68048	The Big Mogul	Joseph Crosby Lincoln		+
-52737	Muistelmia matkalta Venäjän Karjalassa kesällä 1879	A. V. Ervasti	fi	t
-52961	Suomalaiset Jäämeren rannalla: Matkamuistelmia	A. V. Ervasti	fi	t
-12165	Salatiedettä omin päin	Pekka Ervast	fi	pqr
-12432	Kalevalan avain	Pekka Ervast	fi	frv
-50326	Haaveilija	Pekka Ervast	fi	
-47409	Eversti Ansamaa: Quasi una fantasia	Pekka Ervast	fi	
-26676	Diffinição da sécia		pt	u
-33238	Nervosos, Lymphaticos e Sanguineos	Alberto Pimentel	pt	p
-52698	Kristus inkvisitorin edessä	Fyodor Dostoyevsky	fi	qr
-61190	La Puto kaj la Pendolo: Rakonto el la Hispana Inkvizicio	Edgar Allan Poe	eo	ewy
-30928	Olli Akselinpoika ja hänen perheensä: eli Inkvisitioni-vankeus Sorön luostarissa	Johannes Wildt	fi	h
+40461	Indian Home Rule	Mahatma Gandhi		hqr	
+40373	A Guide to Health	Mahatma Gandhi		q	
+10366	Freedom's Battle	Mahatma Gandhi		hr	
+52903	Gandhi and Anarchy	C. Sankaran Nair		h	
+28122	Tractado da terra do Brasil	Pero de Magalhães Gandavo	pt	ht	
+24461	Third class in Indian railways	Mahatma Gandhi			
+41954	The Wheel of Fortune	Mahatma Gandhi		hqr	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
+76145	La jeune Inde	Mahatma Gandhi	fr	hq	
+6024	The Duke of Gandia	Algernon Charles Swinburne		+dh	
+67205	Mahatma Gandhi	Romain Rolland	fr	b	
+73215	Mahatma Gandhi	Romain Rolland	fi	bh	
+65910	Norse mythology; or, The religion of our forefathers, containing all the myths of the Eddas, systematized and…	Rasmus Björn Anderson		fhv	
+3327	Bulfinch's Mythology: The Age of Fable	Thomas Bulfinch		fv	
+47228	Indian Myth and Legend	Donald A. Mackenzie		fhv	14
+42390	The Myths of the North American Indians	Lewis Spence		fhv	14
+43123	The Native Races [of the Pacific states], Volume 3, Myths and Languages	Hubert Howe Bancroft		fv	
+56550	The Popol Vuh: The Mythic and Heroic Sagas of the Kichés of Central America	Lewis Spence		fv	
+34081	Myths & Legends of the Celtic Race	T. W. Rolleston		fhv	
+45723	Myths & Legends of Japan	F. Hadland Davis		fv	8
+39250	Myths of Greece and Rome	H. A. Guerber		fv	5
+41283	The Heroes of Asgard: Tales from Scandinavian Mythology	Annie Keary and Eliza Keary		fv	
+31885	Bible Myths and their Parallels in other Religions	T. W. Doane		fhrv	3
+47215	The Sacred Tree; or, the tree in religion and myth	J. H. Philpot		fhrv	
+22693	A Book of Myths	Jean Lang		fv	3
+19584	A New System; or, an Analysis of Antient Mythology. Volume 2 (of 6)	Jacob Bryant		fhv	
+53080	The Myths of Mexico & Peru	Lewis Spence		fhv	7
+43662	Myths and Legends of Ancient Egypt	Lewis Spence		fhrv	8
+37488	Asgard Stories: Tales from Norse Mythology	Mary H. Foster and Mabel H. Cummings		+!cfv	
+70484	Primitive culture, vol. 2 (of 2): Researches into the development of mythology, philosophy, religion…	Edward B. Tylor		frv	
+2832	Myth, Ritual and Religion, Vol. 1 (of 2)	Andrew Lang		frv	
+341	Myths and Legends of the Sioux	Marie L. McLaughlin		+fv	
+38687	Zoological Mythology; or, The Legends of Animals, Volume 1 (of 2)	Angelo De Gubernatis		fv	
+24614	The science of fairy tales: an inquiry into fairy mythology	Edwin Sidney Hartland		fv	
+26556	Myths and Marvels of Astronomy	Richard A. Proctor		fhsv	
+40972	Mythical Monsters	Charles Gould		fhv	6
+19331	Ceremonial of Hasjelti Dailjis and Mythical Sand Painting of the Navajo Indians	James Stevenson		fhrv	3
+58359	The Mythology of All Races, Vol. 11: Latin-American	Hartley Burr Alexander		fv	5
+54616	The Mythology of the British Islands	Charles Squire		fv	
+45137	Myths & Legends of Babylonia & Assyria	Lewis Spence		fhv	11
+44430	Myths of the Rhine	X.-B. Saintine		fhv	
+7841	A primary reader: old-time stories, fairy tales and myths retold by children	E. Louise Smythe		+cfv	3
+47146	Myths and Legends of Alaska			+fv	3
+38688	Zoological Mythology; or, The Legends of Animals, Volume 2 (of 2)	Angelo De Gubernatis		fv	
+45048	An Introduction to Mythology	Lewis Spence		fv	
+20740	Myths and Legends of All Nations			+fv	5
+42218	Maori Religion and Mythology	Edward Shortland		frv	
+37876	Teutonic Mythology: Gods and Goddesses of the Northland, Vol. 1	Viktor Rydberg		fv	
+46024	Origin Myths among the Mountain Peoples of the Philippines	H. Otley Beyer		!frv	
+19153	A New System; or, an Analysis of Antient Mythology. Volume 1 (of 6)	Jacob Bryant		fhrv	
+1061	Myths and Myth-Makers	John Fiske		fv	
+73021	Myths of northern lands: Narrated with special reference to literature and art	H. A. Guerber		fv	6
+12641	The Queen of the Air: Being a Study of the Greek Myths of Cloud and Storm	John Ruskin		fqv	
+50011	Myths and Folk-tales of the Russians, Western Slavs, and Magyars	Jeremiah Curtin		+fv	
+19347	The Myths of the New World	Daniel G. Brinton		frv	
+39195	Legends of Gods and Ghosts (Hawaiian Mythology)	W. D. Westervelt		fv	
+46140	Myths of the Iroquois. (1883 N 02 / 1880-1881 (pages 47-116))	Erminnie A. Smith		fv	
+36127	Curious Myths of the Middle Ages	S. Baring-Gould		fhv	
+14080	Custom and Myth	Andrew Lang		fv	
+58829	Teutonic Mythology: Gods and Goddesses of the Northland, Vol. 2	Viktor Rydberg		fv	
+16537	Myths That Every Child Should Know			cfv	
+58830	Teutonic Mythology: Gods and Goddesses of the Northland, Vol. 3	Viktor Rydberg		fv	
+46288	Stories from Northern Myths	Emilie K. Baker		fv	
+45671	Myth-Land	F. Edward Hulme		fv	
+61901	The mythology of Greece and Rome, with special reference to its use in art	Otto Seemann		fjv	6
+48763	A Book of Giants: Tales of Very Tall Men of Myth, Legend, History, and Science.	Henry Wysham Lanier		fv	
+47424	The Shakespearean Myth: William Shakespeare and Circumstantial Evidence	Appleton Morgan		h	3
+50569	Herakles, the Hero of Thebes, and Other Heroes of the Myth	Mary E. Burt and Zénaïde A. Ragozin		cfv	
+47127	Tradition, Principally with Reference to Mythology and the Law of Nations	John Francis Arundell Arundell of Wardour		fhqv	
+39388	The Columbia River: Its History, Its Myths, Its Scenery, Its Commerce	William Denison Lyman		fhnv	6
+45540	The Christ Myth	Arthur Drews		hqr	
+2503	Myths and Legends of California and the Old Southwest			+fv	
+23749	The Mythological Zoo	Oliver Herford		fouv	2
+66516	Hawaiian Legends of Volcanoes (mythology)	W. D. Westervelt		fv	6
+53113	Myths and Tales from the White Mountain Apache	Pliny Earle Goddard		+fv	
+44177	The Myths and Fables of To-Day	Samuel Adams Drake		fhv	
+44935	Myths and Legends of the Mississippi Valley and the Great Lakes			+fv	
+46336	Seven Mohave Myths	A. L. Kroeber		+!fv	
+40383	Musical Myths and Facts, Volume 1 (of 2)	Carl Engel		hj	
+35704	Wonder Stories: The Best Myths for Boys and Girls	Carolyn Sherwin Bailey		+!cfv	
+11029	American Hero-Myths: A Study in the Native Religions of the Western Continent	Daniel G. Brinton		frv	
+40384	Musical Myths and Facts, Volume 2 (of 2)	Carl Engel		j	
+39106	Creation Myths of Primitive America	Jeremiah Curtin		+frv	
+22083	Myths and Legends of the Great Plains			+fv	3
+36794	Myth, Ritual And Religion, Vol. 2 (of 2)	Andrew Lang		frv	
+44508	The Myth of a Guilty Nation	Albert Jay Nock		h	
+50718	Le cycle mythologique irlandais et la mythologie celtique	H. d' Arbois de Jubainville	fr	+fv	
+66547	Legends of Old Honolulu (Mythology)	W. D. Westervelt		fv	8
+45068	The Truth About Jesus : Is He a Myth?	M. M. Mangasarian		fhqrv	9
+53616	The Jesus Problem: A Restatement of the Myth Theory	J. M. Robertson		fhrv	
+77891	Handbuch der Germanischen Mythologie	Wolfgang Golther	de		
+74228	Panthéon égyptien: Collection des personnages mythologiques de l'ancienne Égypte, d'après les monuments	Jean-François Champollion	fr	fhv	12
+74172	Haida texts and myths: Skidegate dialect			+!fv	
+44765	'Round the Year in Myth and Song	Florence Holbrook		cfov	3
+37380	The Student's Mythology	Catherine Ann White		fv	
+52414	The Christian Mythology	E. B. Leatherbee		frv	
+43813	Myths and Dreams	Edward Clodd		fv	
+14826	Mythen en Legenden van Egypte	Lewis Spence	nl	fhv	14
+30800	Nature Myths and Stories for Little Children	Flora J. Cooke		+cfv	
+56265	La mythologie du Rhin	X.-B. Saintine	fr	fhv	28
+57521	The Junior Classics, Volume 2: Folk Tales and Myths			cfv	
+21033	Sketch of the Mythology of the North American Indians	John Wesley Powell		fv	
+36540	Myths and Folk Tales of Ireland	Jeremiah Curtin		+fv	
+52445	Mythologia Fennica	Christfrid Ganander	sv	fv	
+17802	Myth and Science	Tito Vignoli		fpqv	
+24732	Myths & Legends of our New Possessions & Protectorate	Charles M. Skinner		fhv	
+48342	Outlines of Zuñi Creation Myths	Frank Hamilton Cushing		fhv	
+48409	Myths and Legends of British North America			+fv	2
+14576	Modern Mythology	Andrew Lang		fv	
+34170	Heathen mythology, Illustrated by extracts from the most celebrated writers, both ancient and modern			fv	11
+44746	Household stories from the Land of Hofer; or, Popular Myths of Tirol	Rachel Harriette Busk		fv	
+16043	Mythen & Legenden van Japan	F. Hadland Davis	nl	fv	3
+38064	Aw-Aw-Tam Indian Nights: Being the Myths and Legends of the Pimas of Arizona	J. Wm. Lloyd and Comalk-Hawk-Kih		fv	
+36495	Astronomical Myths: Based on Flammarions's "History of the Heavens"	J. F. Blake and Camille Flammarion		fhsv	8
+38375	Religion in the Heavens; Or, Mythology Unveiled in a Series of Lectures	Logan Mitchell		fhqrv	
+66192	The Myth of the Birth of the Hero: A psychological interpretation of mythology	Otto Rank		fpv	
+47425	The Shakespeare Myth	Edwin Durning-Lawrence			5
+43205	Is the Devil a Myth?	C. F. Wimberly		qr	
+20734	Roman Antiquities, and Ancient Mythology	Charles K. Dillaway		fhv	2
+18305	Keltische Mythen en Legenden	T. W. Rolleston	nl	fhv	4
+49951	Wawenock Myth Texts from Maine	Frank G. Speck		fv	
+73418	Myths of the Modocs	Jeremiah Curtin		+fv	
+67172	A Guide to Mythology	Helen A. Clarke		cfv	
+31954	Noorsche mythen uit de Edda's en de sagen	H. A. Guerber	nl	fv	6
+35711	The myth of the Jewish menace in world affairs	Lucien Wolf		h	
+6611	Myths and Legends of Our Own Land — Volume 06 : Central States and Great Lakes	Charles M. Skinner		fvy	
+6606	Myths and Legends of Our Own Land — Volume 01: the Hudson and its hills	Charles M. Skinner		fv	
+6609	Myths and Legends of Our Own Land — Volume 04 : Tales of Puritan Land	Charles M. Skinner		fv	
+45210	Legends of the Pike's Peak Region; The Sacred Myths of the Manitou	Ernest Whitney and William S. Alexander		fv	
+49432	The Myth of the "Manuscript Found," or the Absurdities of the "Spaulding Story"			h	
+36386	The Mythologies of Ancient Mexico and Peru	Lewis Spence		fhv	
+42760	The Myth in Marriage	Alice Hubbard		q	
+16535	Myth and Romance: Being a Book of Verses	Madison Julius Cawein		+fov	
+9855	Classic Myths	Mary Catherine Judd		+cfv	
+74485	A handy dictionary of mythology: For everyday readers	Thomas Preston			
+70318	Indian Nature Myths	Julia Darrow Cowles		+cfv	
+76586	Negro myths from the Georgia coast, told in the vernacular	Charles C. Jones		+fv	
+66509	Myths and Folk-lore of the Timiskaming Algonquin and Timagami Ojibwa	Frank G. Speck		+fv	
+63157	Mythology in Marble	Louie M. Bell		fjv	9
+51055	Frenzied Liberty; The Myth of "A Rich Man's War"	Otto H. Kahn		h	
+76755	Ojibwa myths and tales			fv	
+6614	Myths and Legends of Our Own Land — Volume 09 : as to buried treasure	Charles M. Skinner		fv	
+34178	Græsk Mythologi	Hans Holten-Bechtolsheim	da	fv	
+6610	Myths and Legends of Our Own Land — Volume 05 : Lights and shadows of the South	Charles M. Skinner		fvy	
+6608	Myths and Legends of Our Own Land — Volume 03 : on and near the Delaware	Charles M. Skinner		fhv	
+6607	Myths and Legends of Our Own Land — Volume 02 : the Isle of Manhattoes and nearby	Charles M. Skinner		afvy	
+72126	Mythen en sagen uit West-Indië	Herman van Cappelle	nl	fv	7
+6613	Myths and Legends of Our Own Land — Volume 08 : on the Pacific Slope	Charles M. Skinner		fv	
+6612	Myths and Legends of Our Own Land — Volume 07 : Along the Rocky Range	Charles M. Skinner		fv	
+56977	Oudewater en omtrek, Geologisch, Mythologisch en Geschiedkundig Geschetst	Willem Cornelis van Zijll	nl	fhsv	
+73623	The war myth in United States history	C. H. Hamlin		!hz	
+77469	The folk-lore of the Isle of Man: Being an account of its myths, legends, superstitions, customs, & proverbs	A. W. Moore		f	
+24044	Myths and Legends of Christmastide	Bertha F. Herrick		fhv	
+13299	Mythes chaldéens	Léon Alexandre Heuzey	fr	fhv	
+78871	Tlingit myths and texts			!f	
+6736	Shakespeare und die Bacon-Mythen	Kuno Fischer	de		
+12163	The Sleeper Awakes	H. G. Wells		x	
+35242	The Awakening of Spring: A Tragedy of Childhood	Frank Wedekind		d	
+4782	When We Dead Awaken	Henrik Ibsen		+d	
+2596	The Forsyte saga, Volume 3: Awakening; To let	John Galsworthy		+	
+15125	The Awakening of China	W. A. P. Martin		h	
+17352	The Awakening	Leo Tolstoy			
+41333	The Awakening of the Desert	Julius Charles Birge		aht	
+52535	Wide Awake Magazine, Volume 4, Number 3, January 10, 1916			+ay	
+1675	New Forces in Old China: An Inevitable Awakening	Arthur Judson Brown		!ht	
+41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr	
+61310	The Awakening of the East: Siberia—Japan—China	Pierre Leroy-Beaulieu		h	
+34572	The Awakening of the Soul	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv	
+52044	The Wide Awake Third Reader			+!c	4
+51329	Turkey; the Awakening of Turkey; the Turkish Revolution of 1908	E. F. Knight		h	
+31200	The Wide Awake Girls in Winsted	Katharine Ellis Barrett		+!c	
+51226	Connecticut Wide-Awake Songster			hj	
+69712	When Africa awakes	Hubert H. Harrison		h	
+12823	Joe's Luck; Or, Always Wide Awake	Horatio Alger		+a	
+6315	The Awakening of Helena Richie	Margaret Wade Campbell Deland		+	
+50834	The Awakening	Jack Sharkey		+!x	
+69210	Awakening	Bryce Walton		+!x	
+70440	The awakening	Henry Bordeaux		!	
+25626	The Girl Scouts at Bellaire; Or, Maid Mary's Awakening	Lilian Garis		+ac	
+16897	The Tables Turned; or, Nupkins Awakened. A Socialist Interlude	William Morris		+d	
+78836	Awakening: A study in possibilities	Maud Diver		l	
+1989	The Foolish Dictionary	Gideon Wurdz		u	
+44722	Ferdinand Lassalle: Eine Würdigung des Lehrers und Kämpfers	Eduard Bernstein	de	bh	
+59733	Prince Eugene, the Noble Knight	L. Würdig		bhz	
+66952	Wie Hadleyburg verderbt wurde: Nebst anderen Erzählungen	Mark Twain	de	+uy	
+76861	Eccentricities of genius: memories of famous men and women of the platform and stage	James B. Pond		bh	18
+44422	Eccentricities of the Animal Creation.	John Timbs		hn	
+40124	Poetical Ingenuities and Eccentricities			ou	
+50606	Some Eccentrics & a Woman	Lewis Melville		h	
+39052	Ecce Homo! Or, A Critical Inquiry into the History of Jesus of Nazareth	Paul Henri Thiry Holbach		hqr	
+53801	La moglie di Sua Eccellenza	Gerolamo Rovetta	it		
+54967	Anecdotes of the American Indians, illustrating their eccentricities of character			h	2
+75860	Papà Eccellenza: dramma in tre atti	Gerolamo Rovetta	it	d	
+75916	Un matrimonio eccentrico: romanzo	Luigi Gualdo	it		
+77044	Una misura eccezionale dei Romani, Il senatus-consultum ultimum: (studio di storia e di diritto pubblico…	Corrado Barbagallo	it	h	
+58654	The psycho-analytic study of the family	J. C. Flugel		p	
+27569	Gilbert Keith Chesterton	Patrick Braybrooke		b	
+2140	Extracts from the Diary of William Bray	William Bray		+bh	
+51005	Dictionnaire du patois du pays de Bray	J.-E. Decorde	fr		
+28022	El Diablo	Brayton Norton		+a	
+10765	Thrilling Adventures by Land and Sea	James O. Brayman		a	
+39291	Boy Labour and Apprenticeship	Reginald A. Bray		h	
+66945	Memoirs and Services of the Eighty-third Regiment, County of Dublin, from 1793 to 1907	Edward William Bray		hz	
+77038	Trading in Scrabbletown	Alice Brayton		!h	
+32228	The Indian Captive	Matthew Brayton		bh	
+55254	Fort Sumter: Anvil of War	United States. National Park Service		hz	6
+51273	Advance Agent	Christopher Anvil		+!x	
+11379	Round Anvil Rock: A Romance	Nancy Huston Banks		hl	
+34868	Hammer and Anvil: A Novel	Friedrich Spielhagen			
+60947	A Tourist Named Death	Christopher Anvil		+!x	
+53595	Les droits de la femme	Olympe de Gouges	fr	hq	
+41614	Nouveau Code du Duel: Histoire, Législation, Droit Contemporain	Charles Du Verger de Saint-Thomas	fr	hq	
+53636	The Martyrdom of Belgium	des lois et des coutumes de la guerre Belgium. Commission d'enquête sur la violation des règles du droit des gens and Gerard Cooreman		hz	
+51659	Le droit à la force	Daniel Lesueur	fr		
+76554	Le droit à l'avortement	Séverine	fr		
+77029	Le droit à la paresse: réfutation du droit au travail de 1848	Paul Lafargue	fr	i	
+77734	Les incertitudes de l'heure présente: réflexions sur la politique, les guerres, les alliances, le droit, la…	Gustave Le Bon	fr		
+46184	Frau Jenny Treibel: Roman aus der Berliner Gesellschaft	Theodor Fontane	de		
+20757	Darwinismus und Sozialismus: Der Kampf um das Dasein und die Moderne Gesellschaft	Ludwig Büchner	de	hiq	
+24056	Takt und Ton im geselligen Verkehr nebst Kommandos der Quadrille à la cour und der Française	Richard Rödiger	de	+	
+13661	Der Bankerott: Eine gesellschaftliche Tragödie in fünf Akten	Florian Müller	de	d	
+50271	Tioba, and Other Tales	Arthur Colton		+fvy	
+10723	Betty's Bright Idea; Deacon Pitkin's Farm; and the First Christmas of New England	Harriet Beecher Stowe		cy	
+55924	Setä Pitkäsääri	Jean Webster	fi	!cl	
+75375	Sen pitkää, sen lyhyttä: Tiituksen pakinoita 1	Tiitus	fi	u	
+52751	Keltakukkia	Ari Pitkänen	fi		
+70603	Maantietä pitkin	Pentti Haanpää	fi		
+62617	Pitkäjärveläiset: Nelinäytöksinen huvinäytelmä	Jalmari Finne	fi	du	
+17841	The Old Flute-Player: A Romance of To-day	Edward Marshall and Charles Turner Dazey		l	
+13933	In Old Kentucky	Edward Marshall and Charles Turner Dazey		+	
+49837	Ahi, Giacometta, la tua ghirlandella!	Antonio Beltramelli	it	l	
+10974	A Ride to India across Persia and Baluchistán	Harry De Windt		at	
+36606	The Ruby Sword: A Romance of Baluchistan	Bertram Mitford		+ah	
+63206	L'enfant à la balustrade	René Boylesve	fr	+	
+61339	Claros varones de Castilla, y Letras	Fernando del Pulgar	es	bh	
+66149	Két város: Regény három könyvben	Charles Dickens	hu	hz	
+72623	A négy György: Kor-rajzi képek az angol udvari és városi életből	William Makepeace Thackeray	hu	h	
+70799	Az éhes város	Ferenc Molnár	hu		
+72709	Tóbiás király városa	Knut Hamsun	hu		
+18354	Sevillan parturi eli Turha varovaisuus: Komedia neljässä näytöksessä	Pierre Augustin Caron de Beaumarchais	fi	du	
+16846	Mjallhvít: Æfintýri Handa Börnum	Jacob Grimm and Wilhelm Grimm	is	cfvx	
+55657	Pieter Maritz, der Buernsohn von Transvaal	August Niemann	de	ah	5
+71533	España y América: estudios históricos y literarios	Antonio Sánchez Moguel	es	h	2
+34134	The Great Mogul	Louis Tracy		ah	
+68048	The Big Mogul	Joseph Crosby Lincoln		+	
+52737	Muistelmia matkalta Venäjän Karjalassa kesällä 1879	A. V. Ervasti	fi	t	
+52961	Suomalaiset Jäämeren rannalla: Matkamuistelmia	A. V. Ervasti	fi	t	
+12165	Salatiedettä omin päin	Pekka Ervast	fi	pqr	
+12432	Kalevalan avain	Pekka Ervast	fi	frv	
+50326	Haaveilija	Pekka Ervast	fi		
+47409	Eversti Ansamaa: Quasi una fantasia	Pekka Ervast	fi		
+26676	Diffinição da sécia		pt	u	
+33238	Nervosos, Lymphaticos e Sanguineos	Alberto Pimentel	pt	p	
+52698	Kristus inkvisitorin edessä	Fyodor Dostoyevsky	fi	qr	
+61190	La Puto kaj la Pendolo: Rakonto el la Hispana Inkvizicio	Edgar Allan Poe	eo	ewy	
+30928	Olli Akselinpoika ja hänen perheensä: eli Inkvisitioni-vankeus Sorön luostarissa	Johannes Wildt	fi	h	

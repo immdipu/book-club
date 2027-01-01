@@ -1,314 +1,314 @@
 lets-read/0e776140-49f3-47c3-960b-94cc97e82ad4	Teacher Helps to Learn	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0e776140-49f3-47c3-960b-94cc97e82ad4/Teacher-Helps-to-Learn_eng_PORTRAIT_V12024.04.02T171235+0000.pdf	https://letsread-images.hamropatro.com/Z3fKqnCtnqCJxcX5AzLZ-RT23S4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/cd720bdf-0da6-43fe-aa50-b868f6baee14.JPG
 lets-read/5ea41949-929e-4249-81fa-5c8004757ccd	Sringeri Srinivas Learns to Laugh	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5ea41949-929e-4249-81fa-5c8004757ccd/Sringeri-Srinivas-Learns-to-Laugh_eng_PORTRAIT_V12024.04.03T092638+0000.pdf	https://letsread-images.hamropatro.com/wJ_s9-EAd6Tnky-qQZ0NJWz-UKs=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9946f2c7-a8fb-48c5-8e49-a4f7be78feff.jpg
-13647	Nonsense Songs	Edward Lear		cou
-982	The Book of Nonsense	Edward Lear		+ou
-13646	A Book of Nonsense	Edward Lear		cou
-36921	The Deipnosophists; or, Banquet of the Learned of Athenæus, Vol. 1 (of 3)	Athenaeus		d
-49867	The Learned Lady in England, 1650-1760	Myra Reynolds		h
-13649	Laughable Lyrics	Edward Lear		+cou
-34906	The Jumblies, and Other Nonsense Verses	Edward Lear		+cou
-13648	More Nonsense	Edward Lear		cou
-15606	The Life of the Truly Eminent and Learned Hugo Grotius	M. de Burigny		bh
-52642	A Lear of the Steppes, etc.	Ivan Sergeevich Turgenev		+
-53480	The Leardo Map of the World, 1452 or 1453	John Kirtland Wright		!hj
-65023	The Deipnosophists; or, Banquet of the Learned of Athenæus, Vol. 2 (of 3)	Athenaeus		kq
-16658	Piano and song: How to teach, how to learn, and how to form a judgment of musical performances	Friedrich Wieck		j
-60893	Thinking and learning to think	Nathan Christ Schaeffer		
-66508	The Deipnosophists; or, Banquet of the Learned of Athenæus, Vol. 3 (of 3)	Athenaeus		hq
-74563	A new, practical and easy method of learning the Portuguese language	F. Ahn		
-20113	Nonsense Drolleries	Edward Lear		+cou
-19863	The Old Masters and Their Pictures, For the Use of Schools and Learners in Art	Sarah Tytler		j
-24644	Harry's Ladder to Learning			+c
-27557	Learning to Fly: A Practical Manual for Beginners	Claude Grahame-White and Harry Harper		!
-8772	The Learned Women	Molière		+d
-12320	Civilization and Beyond: Learning from History	Scott Nearing		!h
-10979	Footsteps on the Road to Learning; Or, The Alphabet in Rhyme			co
-50732	Rebilius Cruso: Robinson Crusoe, in Latin; a book to lighten tedium to a learner	Daniel Defoe	la	
-46392	Illustrations of the Family of Psittacidæ, or Parrots	Edward Lear		jn
-24991	Aunt Amy; or, How Minnie Brown learned to be a Sunbeam	Daniel Wise		+c
-28105	A Learned Dissertation on Dumpling (1726)	Henry Carey		u
-60126	Pens and types: or, Hints and helps for those who write, print, read, teach, or learn	Benjamin Drew		
-53532	What the White Race May Learn from the Indian	George Wharton James		hqr
-45066	Mrs. Leary's Cow: A Legend of Chicago	C. C. Hine		ou
-63292	Familiar dialogues: for the instruction of them, that be desirous to learne to speake English, and perfectlye…	Jacques Bellot		+
-51017	Anecdotes of the Learned Pig	James Boswell and Hester Lynch Piozzi		u
-72902	Learning to fly in the U.S. Army: a manual of aviation practice	E. N. Fales		!
-14184	The Ladder to Learning	Miss Lovechild		c
-19875	The Bobbin Boy; or, How Nat Got His learning	William Makepeace Thayer		c
-45139	Learn to Invent, First Steps for Beginners Young and Old	Samuel Evans Clark		+
-60356	A wheel within a wheel: How I learned to ride the bicycle, with some reflections by the way	Frances E. Willard		b
-61817	Rollo Learning to Read	Jacob Abbott		+c
-37446	King Lear's Wife; The Crier by Night; The Riding to Lithend; Midsummer-Eve; Laodice and Danaë	Gordon Bottomley		+d
-18514	The Black-Sealed Letter	Andrew Learmont Spedon		h
-66522	Learning and Other Essays	John Jay Chapman		
-7240	Das Leben und der Tod des Königs Lear	William Shakespeare	de	+d
-45746	Learning to Be a Schoolmaster	Thomas R. Cole		!
-33775	Little Robins Learning to Fly	Madeline Leslie		+c
-65441	Learning to Spell: A Manual for Teachers Using the Aldine Speller	Catherine T. Bryce and others		
-70035	Syria, the land of Lebanon	Lewis Gaston Leary		ht
-18312	Le roi Lear	William Shakespeare	fr	+d
-60434	Learning Theory	James V. McConnell		!px
-72694	The Christmas city: Bethlehem across the ages	Lewis Gaston Leary		fhv
-16490	Kuningas Lear	William Shakespeare	fi	d
-59641	Figures in Verse and Simple Rhymes, for Little Learners (Second Series; No. 2)			+co
-62182	Good Councell against the plague	Learned phisition		h
-17975	Kuningas Lear arolla	Ivan Sergeevich Turgenev	fi	
+13647	Nonsense Songs	Edward Lear		cou	
+982	The Book of Nonsense	Edward Lear		+ou	
+13646	A Book of Nonsense	Edward Lear		cou	
+36921	The Deipnosophists; or, Banquet of the Learned of Athenæus, Vol. 1 (of 3)	Athenaeus		d	17
+49867	The Learned Lady in England, 1650-1760	Myra Reynolds		h	2
+13649	Laughable Lyrics	Edward Lear		+cou	
+34906	The Jumblies, and Other Nonsense Verses	Edward Lear		+cou	7
+13648	More Nonsense	Edward Lear		cou	
+15606	The Life of the Truly Eminent and Learned Hugo Grotius	M. de Burigny		bh	
+52642	A Lear of the Steppes, etc.	Ivan Sergeevich Turgenev		+	
+53480	The Leardo Map of the World, 1452 or 1453	John Kirtland Wright		!hj	2
+65023	The Deipnosophists; or, Banquet of the Learned of Athenæus, Vol. 2 (of 3)	Athenaeus		kq	
+16658	Piano and song: How to teach, how to learn, and how to form a judgment of musical performances	Friedrich Wieck		j	
+60893	Thinking and learning to think	Nathan Christ Schaeffer			
+66508	The Deipnosophists; or, Banquet of the Learned of Athenæus, Vol. 3 (of 3)	Athenaeus		hq	
+74563	A new, practical and easy method of learning the Portuguese language	F. Ahn			
+20113	Nonsense Drolleries	Edward Lear		+cou	
+19863	The Old Masters and Their Pictures, For the Use of Schools and Learners in Art	Sarah Tytler		j	
+24644	Harry's Ladder to Learning			+c	6
+27557	Learning to Fly: A Practical Manual for Beginners	Claude Grahame-White and Harry Harper		!	
+8772	The Learned Women	Molière		+d	
+12320	Civilization and Beyond: Learning from History	Scott Nearing		!h	
+10979	Footsteps on the Road to Learning; Or, The Alphabet in Rhyme			co	
+50732	Rebilius Cruso: Robinson Crusoe, in Latin; a book to lighten tedium to a learner	Daniel Defoe	la		
+46392	Illustrations of the Family of Psittacidæ, or Parrots	Edward Lear		jn	3
+24991	Aunt Amy; or, How Minnie Brown learned to be a Sunbeam	Daniel Wise		+c	
+28105	A Learned Dissertation on Dumpling (1726)	Henry Carey		u	
+60126	Pens and types: or, Hints and helps for those who write, print, read, teach, or learn	Benjamin Drew			
+53532	What the White Race May Learn from the Indian	George Wharton James		hqr	5
+45066	Mrs. Leary's Cow: A Legend of Chicago	C. C. Hine		ou	11
+63292	Familiar dialogues: for the instruction of them, that be desirous to learne to speake English, and perfectlye…	Jacques Bellot		+	
+51017	Anecdotes of the Learned Pig	James Boswell and Hester Lynch Piozzi		u	
+72902	Learning to fly in the U.S. Army: a manual of aviation practice	E. N. Fales		!	3
+14184	The Ladder to Learning	Miss Lovechild		c	2
+19875	The Bobbin Boy; or, How Nat Got His learning	William Makepeace Thayer		c	
+45139	Learn to Invent, First Steps for Beginners Young and Old	Samuel Evans Clark		+	
+60356	A wheel within a wheel: How I learned to ride the bicycle, with some reflections by the way	Frances E. Willard		b	
+61817	Rollo Learning to Read	Jacob Abbott		+c	
+37446	King Lear's Wife; The Crier by Night; The Riding to Lithend; Midsummer-Eve; Laodice and Danaë	Gordon Bottomley		+d	
+18514	The Black-Sealed Letter	Andrew Learmont Spedon		h	
+66522	Learning and Other Essays	John Jay Chapman			
+7240	Das Leben und der Tod des Königs Lear	William Shakespeare	de	+d	
+45746	Learning to Be a Schoolmaster	Thomas R. Cole		!	
+33775	Little Robins Learning to Fly	Madeline Leslie		+c	
+65441	Learning to Spell: A Manual for Teachers Using the Aldine Speller	Catherine T. Bryce and others			
+70035	Syria, the land of Lebanon	Lewis Gaston Leary		ht	3
+18312	Le roi Lear	William Shakespeare	fr	+d	
+60434	Learning Theory	James V. McConnell		!px	
+72694	The Christmas city: Bethlehem across the ages	Lewis Gaston Leary		fhv	3
+16490	Kuningas Lear	William Shakespeare	fi	d	
+59641	Figures in Verse and Simple Rhymes, for Little Learners (Second Series; No. 2)			+co	
+62182	Good Councell against the plague	Learned phisition		h	
+17975	Kuningas Lear arolla	Ivan Sergeevich Turgenev	fi		
 lets-read/d09e12ae-47a1-41bb-9fa2-59e5acb4ef43	What Type Of Teeth?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/d09e12ae-47a1-41bb-9fa2-59e5acb4ef43/What-Type-Of-Teeth_eng_PORTRAIT_V12024.04.03T225321+0000.pdf	https://letsread-images.hamropatro.com/R6nexkxuh3YQCk6sSdZlYJh8V-k=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/161970f6-2774-45ff-8837-e7b7ccf9953d.png
-20831	Short stories of various types			+cy
-30601	How to analyze people on sight through the science of human analysis: the five human types	Elsie Lincoln Benedict and Ralph Paine Benedict		!p
-22731	Tin-types taken in the streets of New York: a series of stories and sketches portraying many singular phases…	Lemuel Ely Quigg		+y
-60794	The Story of the Typewriter, 1873-1923	Herkimer County Historical Society		hi
-23155	Western Characters; or, Types of Border Life in the Western States	John Ludlum McConnel		y
-64210	Types of Prose Narratives: A Text-Book for the Story Writer	Harriott Ely Fansler		
-39974	Handbook of Alabama Archaeology: Part I, Point Types	James W. Cambron and David C. Hulse		!
-59606	Types of News Writing	Willard Grosvenor Bleyer		
-14203	Varied Types	G. K. Chesterton		
-28656	Typee	Herman Melville		a
-12491	Twelve Types	G. K. Chesterton		
-53763	The Intermediate Sex: A Study of Some Transitional Types of Men and Women	Edward Carpenter		
-18314	Types of Naval Officers, Drawn from the History of the British Navy	A. T. Mahan		hz
-70229	Indian types of beauty	Robert W. Shufeldt		
-3162	The Enchanted Typewriter	John Kendrick Bangs		ux
-36372	Type: A Primer of Information About the Mechanical Features of Printing Types	A. A. Stewart		
-46113	Typesetting	A. A. Stewart		
-17364	Types of Weltschmerz in German Poetry	Wilhelm Alfred Braun		o
-28577	The Negrito and Allied Types in the Philippines and The Ilongot or Ibilao of Luzon	David P. Barrows		
-24901	The American Type of Isthmian Canal	John F. Dryden		h
-2936	Geological Contemporaneity and Persistent Types of Life	Thomas Henry Huxley		s
-49144	Types of canoes on Puget Sound	T. T. Waterman and Geraldine Coffin		h
-30065	Benign Stupors: A Study of a New Manic-Depressive Reaction Type	August Hoch		p
-51395	Survival Type	Jesse F. Bone		!xy
-46604	Le 13e Hussards, types, profils, esquisses et croquis militaires... á pied et á cheval	Emile Gaboriau	fr	u
-44164	Criminal Types	V. M. Masten		p
-31704	Type Cases and Composing-room Furniture	A. A. Stewart		
-6588	Types of Children's Literature			!coy
-29285	The Migrations of an American Boat Type	Howard Irving Chapelle		!h
-71072	John Baskerville, type-founder and printer, 1706-1775	Josiah H. Benton		bhj
-67428	Type and Presses in America	Frederick W. Hamilton		h
-54177	Leonie, the Typewriter: A Romance of Actual Life	Wenona Gilman		+l
-74206	True to type	Arthur T. Harris		+y
-74166	A reversion to type	E. M. Delafield		+
-40325	True to a Type, Vol. 2 (of 2)	Robert Cleland		+l
-40324	True to a Type, Vol. 1 (of 2)	Robert Cleland		h
-23364	A Reversion To Type	Josephine Daskam Bacon		!ly
-69978	Types of prehistoric Southwestern architecture	Jesse Walter Fewkes		hj
-60189	From the Heart of Israel: Jewish Tales and Types	Bernard Drachman		fvy
-65861	The Mischievous Typesetter	Noel M. Loomis		+!uxy
-78662	The type-writer girl	Grant Allen		
-73551	Type specimens of amphibians and reptiles in the Museum of Natural History, the University of Kansas	William Edward Duellman and Barbara Berg		!s
-26981	Pan-Islam	G. Wyman Bury		hr
-39421	Mount Everest, the Reconnaissance, 1921	Charles Howard-Bury and others		!ht
-71431	The life of St. Patrick and his place in history	J. B. Bury		bh
-4557	The Idea of Progress: An Inquiry into Its Origin and Growth	J. B. Bury		hq
-22700	Brittany & Its Byways	Bury Palliser		t
-10684	A History of Freedom of Thought	J. B. Bury		hqr
-29232	The Lady's Own Cookery Book, and New Dinner-Table Directory;	Charlotte Campbell Bury		+k
-626	The Love of Books: The Philobiblon of Richard de Bury	Richard de Bury		hq
-76113	The horror in the burying-ground	Hazel Heald and H. P. Lovecraft		!wxy
-56433	The Manoeuvring Mother (vol. 1 of 3)	Charlotte Campbell Bury		
-55745	The Exclusives (vol. 2 of 3)	Charlotte Campbell Bury		
-55746	The Exclusives (vol. 3 of 3)	Charlotte Campbell Bury		
-55744	The Exclusives (vol. 1 of 3)	Charlotte Campbell Bury		
-56434	The Manoeuvring Mother (vol. 2 of 3)	Charlotte Campbell Bury		l
-56435	The Manoeuvring Mother (vol. 3 of 3)	Charlotte Campbell Bury		
-12437	Histoire de St. Louis, Roi de France	Richard Girard de Bury	fr	h
-59032	The Newmarket, Bury, Thetford and Cromer Road	Charles G. Harper		ht
-14590	A New Hochelagan Burying-ground Discovered at Westmount on the Western Spur of Mount Royal, Montreal…	W. D. Lighthall		h
-33303	Russian Life To-day	Herbert Bury		ht
-63939	The storm of London: a social rhapsody	Fernande Blaze de Bury		u
-36264	A Harmony of the Gospels for Students of the Life of Christ	A. T. Robertson and John Albert Broadus		r
-52112	Chats on autographs	Alexander Meyrick Broadley		
-31214	Broad-Sword and Single-Stick	Rowland George Allanson-Winn Headley and Clive Phillipps-Wolley		h
-25426	Broad Grins	George Colman		ou
-29391	Blue-grass and Broadway	Maria Thompson Daviess		al
-13469	A History of Pantomime	R. J. Broadbent		dhj
-68289	Billiards	William Broadfoot		
-42106	How to fence: Containing full instruction for fencing and the use of the broadsword; also instruction in…	Aaron A. Warford		
-61635	Americans All, Immigrants All	United States. Office of Education and Inc. Columbia Broadcasting System		h
-37784	The Rise of Cotton Mills in the South	Broadus Mitchell		!hi
-5257	The Broad Highway	Jeffery Farnol		alu
-15120	The Broadway Anthology	Edward L. Bernays and others		!doy
-42378	Chats to 'Cello Students	Arthur Broadley		j
-68922	The adventure of the broad arrow: An Australian romance	Morley Roberts		+ah
-16249	Bought and Paid For; From the Play of George Broadhurst	Arthur Hornblow and George Howells Broadhurst		+d
-48034	Old Broadbrim Into the Heart of Australia	St. George Rathborne		+e
-35954	The Handbook to the Rivers and Broads of Norfolk & Suffolk	G. Christopher Davies		nt
-75337	An address to Highlanders respecting their native Gaelic: Showing its and the broad Scotch's superiority over…	Archibald Farquharson		
-55815	Peggy Plays Off-Broadway	Virginia Hughes		+
-71488	Broadcast	Will H. Grattan		+aey
-57292	Echoes From The Orient: A Broad Outline of Theosophical Doctrines	William Quan Judge		qr
-44516	Report on the Plans of the Various Railways before the Examiners of the House of Commons, 1864, so far as…	James Broadbridge		h
-41946	Report of the Several Works Connected with the Draining, Paving & Lighting the Parish of Saint Mary Abbotts…	James Broadbridge		h
-77953	The last Punic war, Vol. 1 (of 2): Tunis, past and present : with a narrative of the French conquest of the…	Alexander Meyrick Broadley		
-24082	A Broader Mission for Liberal Education	John H. Worst		
-77954	The last Punic war, Vol. 2 (of 2): Tunis, past and present : with a narrative of the French conquest of the…	Alexander Meyrick Broadley		
-1027	The Lone Star Ranger: A Romance of the Border	Zane Grey		+a
-73042	The well of loneliness	Radclyffe Hall		
-20121	Lone Star Planet	H. Beam Piper and John J. McGuire		!ex
-73749	Lost ships and lonely seas	Ralph Delahaye Paine		ah
-23090	Yr Ynys Unyg; or, The lonely island: a narrative for young people	Julia de Winton		ac
-5122	The Trail of the Lonesome Pine	John Fox		+l
-38302	The Lonely Ones	Edward W. Ludwig		+!x
-42625	The Lonely Stronghold	Baillie Reynolds		+l
-15348	Blown to Bits; or, The Lonely Man of Rakata	R. M. Ballantyne		ah
-12225	Tales of lonely trails	Zane Grey		+at
-71361	Children of loneliness	Anzia Yezierska		+!
-10496	Red Masquerade: Being the Story of the Lone Wolf's Daughter	Louis Joseph Vance		e
-43952	The Lonely Unicorn: A Novel	Alec Waugh		+!
-10327	Alias the Lone Wolf	Louis Joseph Vance		ae
-15401	The Great Lone Land	William Francis Butler		aht
-50472	The Lone Star Defenders: a chronicle of the Third Texas Cavalry, Ross' Brigade	S. B. Barron		bhz
-29745	The Lonely Way—Intermezzo—Countess Mizzie	Arthur Schnitzler		+d
-10735	Christmas Eve on Lonesome and Other Stories	John Fox		y
-39134	The Million Dollar Mystery	Harold MacGrath and F. Lonergan		+e
-42268	Lone Pine: The Story of a Lost Mine	R. B. Townshend		ah
-35819	Lonesome Town	E. S. Dorrance and James French Dorrance		!l
-36335	The Secret of Lonesome Cove	Samuel Hopkins Adams		+!e
-40038	The Lone Ranger Rides	Fran Striker		+!a
-21246	Winter Adventures of Three Boys in the Great Lone Land	Egerton Ryerson Young		ac
-21240	The Lone Ranche	Mayne Reid		ah
-50464	The Lonesome Trail	John G. Neihardt		+!
-23371	Blown to Bits: The Lonely Man of Rakata, the Malay Archipelago	R. M. Ballantyne		ah
-21747	The Lonely Island: The Refuge of the Mutineers	R. M. Ballantyne		ah
-8537	Lonesome Land	B. M. Bower		+l
-53102	The Lonely	Judith Merril		!x
-67823	The Lone Trail	Luke Allan		+!ae
-70698	The lonely house	Marie Belloc Lowndes		+el
-16039	The Lost Lady of Lone	Emma Dorothy Eliza Nevitte Southworth		hl
-17099	The Meadow-Brook Girls by the Sea; Or, The Loss of The Lonesome Bar	Janet Aldridge		+ac
-67775	The lone swallows	Henry Williamson		!n
-9908	The False Faces: Further Adventures from the History of the Lone Wolf	Louis Joseph Vance		ae
-9378	The Lone Wolf: A Melodrama	Louis Joseph Vance		e
-10457	The Lonely Dancer and Other Poems	Richard Le Gallienne		o
-23632	'way down in Lonesome Cove	Charles Egbert Craddock		+
-22596	Measure for a Loner	Jim Harmon		+!x
-14542	The Lonesome Trail and Other Stories	B. M. Bower		+auy
-55310	The Lone Inn: A Mystery	Fergus Hume		+e
-13597	A Tale of a Lonely Parish	F. Marion Crawford		+
-68725	Snap: A legend of the Lone Mountain	Clive Phillipps-Wolley		+c
-17507	Everybody's Lonesome: A True Fairy Story	Clara E. Laughlin		
-73351	Mr. Loneliness	Henry Slesar		+!xy
-60719	The Lonely Warrior	Claude C. Washburn		+h
-34917	The Lonely House	Adolf Streckfuss		e
-30170	Lonesome Hearts	R. R. Winterbotham		+!x
-9193	The Angel of Lonesome Hill; A Story of a President	Frederick Landis		+h
-62899	The Lone Adventure	Halliwell Sutcliffe		h
-59177	The Lone Wolf Returns	Louis Joseph Vance		el
-34234	A Lonely Flute	Odell Shepard		+!o
-12971	The Man in Lonely Land	Kate Langley Bosher		+l
-70324	The lonely plough	Constance Holme		+
-17227	Rod of the Lone Patrol	H. A. Cody		+ac
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov
-12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfv
-31509	Obras Completas de Luis de Camões, Tomo II	Luís de Camões	pt	bo
-37192	Obras Completas de Luis de Camões, Tomo III	Luís de Camões	pt	o
-73500	Obras dramáticas de Eurípides (1 de 3)	Euripides	es	dfv
-74704	Obras dramáticas de Eurípides (2 de 3)	Euripides	es	dh
-30280	Vida y obras de don Diego Velázquez	Jacinto Octavio Picón	es	bhj
-43861	Granos de oro: Pensamientos Seleccionados en las Obras de José Martí	José Martí	es	!
-74087	Obras selectas de la celebre monja de Mejico, sor Juana Ines de la Cruz: precedidas de su biografia y juicio…	Sister Juana Inés de la Cruz	es	bo
-67676	Obras completas de Fígaro, Tomo 1	Mariano José de Larra	es	
-68131	Obras	Garcilaso de la Vega	es	!o
-27762	Sá de Miranda e a sua Obra	Décio Carneiro	pt	b
-68444	Obras completas de Fígaro, Tomo 2	Mariano José de Larra	es	
-71724	Obras poeticas de Gregorio de Mattos Guerra - Tomo I: precedidas de vida do poeta pelo licenceado Manuel…	Gregório de Matos	pt	o
-72768	Bocetos al temple. Tipos trashumantes: Obras completas - Vol. VIII	José María de Pereda	es	
-75775	Obras dramáticas de Eurípides (3 de 3)	Euripides	es	dfv
-29567	As obras dos Jeronymos	Luciano Cordeiro	pt	hj
-16385	Obras poéticas de Nicoláo Tolentino de Almeida, Tom. II	Nicolau Tolentino	pt	o
-73060	La bona gent: Obra en quatre actes	Santiago Rusiñol	ca	+d
-36608	Obras posthumas	Nicolau Tolentino	pt	o
-39834	After the Divorce: A Romance	Grazia Deledda		l
-78417	Elias Portolu	Grazia Deledda	fr	
-57357	Svenska folk-sagor och äfventyr. Första delen (häfte 1 och häfte 2)		sv	fv
-43226	Dopo il divorzio	Grazia Deledda	it	
-50270	The Delectable Mountains	Arthur Colton		+
-41154	The Walking Delegate	Leroy Scott		+
-44187	Mesdames Nos Aïeules: dix siècles d'élégances	Albert Robida	fr	hj
-28658	Καλαμιές στον άνεμο	Grazia Deledda	el	
-53918	The Woman & the Priest	Grazia Deledda		
-77111	The mother	Grazia Deledda		
-53905	Nostalgia	Grazia Deledda		
-12277	The Delectable Duchy	Arthur Quiller-Couch		fuvy
-73965	Cenizas	Grazia Deledda	es	
-25086	The Delegate from Venus	Henry Slesar		!x
-31441	Louis David, Son Ecole et Son Temps: Souvenirs	E. J. Delécluze	fr	bhj
-71537	Historical difficulties and contested events	Octave Delepierre		h
-63962	Ashes (Cenere): A Sardinian Story	Grazia Deledda		+
-75162	Kotikaiho: Avioliittoromaani	Grazia Deledda	fi	
-30772	Minutes of the Proceedings of the Second Convention of Delegates from the Abolition Societies Established in…			h
-75140	Pako Egyptiin: Romaani	Grazia Deledda	fi	
-75116	Muratti: Romaani	Grazia Deledda	fi	
-75151	Marianna: Romaani	Grazia Deledda	fi	
-65801	Sonen af söder och nord. Förra delen	August Blanche	sv	hl
-75073	Äiti: Romaani	Grazia Deledda	fi	
-67779	Supercheries littéraires: pastiches, suppositions d'auteurs dans les lettres et dans les arts	Octave Delepierre	fr	
-62243	Histoire littéraire des Fous	Octave Delepierre	fr	hp
-65802	Sonen af söder och nord. Sednare delen	August Blanche	sv	h
-75084	Elias Portolu: Romaani	Grazia Deledda	fi	
-32001	Delenda est Carthago!	Eduardo C. N. Pereira	pt	qr
-40126	The Cock and Anchor	Joseph Sheridan Le Fanu		h
-77729	The kedge-anchor: or, Young sailors' assistant.	William N. Brady		
-24916	Crown and Anchor	John C. Hutcheson		a
-23561	Anchorite	Randall Garrett		+!x
-7384	Carta da Companhia de Jesus para o seráfico São Francisco	José de Anchieta	pt	hor
-70349	When the squadron dropped anchor	Thomson Burtis		+!ah
-12926	The Morris Book, Part 1	Cecil J. Sharp and Herbert C. MacIlwaine		hj
-6000	Ironia Pozorów	Maciej Łubieński	pl	
-25055	The Odes of Casimire, Translated by G. Hils	Maciej Kazimierz Sarbiewski		o
-13560	Nancy MacIntyre: A Tale of the Prairies	Lester Shepard Parker		+al
-56400	Memoirs of John Abernethy	George Macilwain		b
-36526	Legendy i pieśni ludu polskiego nowo odkryte	Wacław Aleksander Maciejowski	pl	fv
-34517	Messere Arlotto Mainardi, Pievano di S. Cresci a Maciuoli	Francesco Domenico Guerrazzi	it	u
-73161	La Montserrat: Novela de costums del nostre temps	Dolores Monserdá de Maciá	ca	
-45678	Tales of the Covenanters	Ellen Emma Guthrie		h
-21024	The Angels' Song	Thomas Guthrie		r
-44420	The World's Great Sermons, Volume 05: Guthrie to Mozley			r
-3611	Second Shetland Truck System Report	William Guthrie		+hi
-75232	The unseen universe: or, physical speculations on a future state	Balfour Stewart and Peter Guthrie Tait		qrs
-42346	A Possible Solution of the Number Series on Pages 51 to 58 of the Dresden Codex	Carl E. Guthe		!ms
-52354	The Story of Our Flag, Colonial and National	Addie Guthrie Weaver		h
-67221	Pueblo pottery making: a study at the village of San Ildefonso	Carl E. Guthe		!j
-64197	Magna Carta, and Other Addresses	William D. Guthrie		h
-4388	The Jesuit Missions : A Chronicle of the Cross in the Wilderness	Thomas Guthrie Marquis		h
-15522	The War Chief of the Ottawas : A chronicle of the Pontiac war	Thomas Guthrie Marquis		hz
-65622	Commentaries on the Surgery of the War in Portugal, Spain, France, and the Netherlands	G. J. Guthrie		hz
-31540	Marguerite De Roberval: A Romance of the Days of Jacques Cartier	Thomas Guthrie Marquis		ahl
-64351	Earthbound	Henry Guth		acx
-63860	Signal Red	Henry Guth		+xz
-64474	Planet in Reverse	Henry Guth		x
-56721	On Mr. Spencer's Data of Ethics	Malcolm Guthrie		q
-38551	The Crux: A Novel	Charlotte Perkins Gilman		+
-58074	Travels Into Bokhara (Volume 1 of 3)	Alexander Burnes		ht
-64247	Travels Into Bokhara (Volume 2 of 3)	Alexander Burnes		aht
-66386	Travels into Bokhara (Volume 3 of 3)	Alexander Burnes		ht
-28626	Ηθικά Νικομάχεια, Τόμος Πρώτος	Aristotle	el	q
-29011	Ηθικά Νικομάχεια, Τόμος Δεύτερος	Aristotle	el	q
-42297	La Cryptographie, ou, l'art d'écrire en chiffres	P. L. Jacob	fr	h
-63734	Le mariage de Chiffon	Gyp	fr	+u
-51487	Othmar	Ouida		
-53662	Ein Volk in Waffen	Sven Anders Hedin	de	hz
-77705	Disarm! Disarm!: Adapted from the German romance "Die waffen nieder"	Bertha von Suttner		z
-46874	Naja tripudians	Annie Vivanti	it	
-19181	Chambers's Edinburgh Journal, No. 439			
-72837	Blackwood's Edinburgh magazine, Vol. 71, No. 439, May, 1852			h
-41527	Highland Targets and Other Shields	James Drummond		hjz
-12510	Targum	George Borrow		o
-57256	Targallyak	Mór Jókai	hu	h
-8640	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 321, July 5, 1828			hjo
-15890	Mein erster Aufenthalt in Marokko und Reise südlich vom Atlas durch die Oasen Draa und Tafilet.	Gerhard Rohlfs	de	t
-62481	Südliche Reise	Henry Benrath	de	t
-54956	Viipurin pamaus: Historiallinen romaani	Santeri Ivalo	fi	h
-29046	The Heads of Apex	George Henry Weiss		+ax
-49183	Seppelöity: Murheellinen komedia	Juhani Siljo	fi	d
-61848	Kristiina Lauritsantytär 1 (of 3): Seppele	Sigrid Undset	fi	h
-71986	Iloisten ukkojen kylä: Kuvaus Kannaksen elämästä	Unto Seppänen	fi	h
-75980	Immenryöstö: Viisinäytöksinen huvinäytelmä	Arvi A. Seppälä	fi	dlu
-16582	Korpelan seppä	Heikki Meriläinen	fi	
-76430	Määrän päässä: Kolminäytöksinen näytelmä	Arvi A. Seppälä	fi	d
-63177	Erämaan ritarit: 5-näytöksinen näytelmä Peräpohjolan tukkityömailta	Arvi A. Seppälä	fi	d
-69754	Pieni runon-seppä	D. E. D. Europaeus	fi	fov
-20518	Lifsbilder från finska hem 1	Minna Canth	sv	+
-50397	Kylätohtori	Karolina Svetlá	fi	
-15959	Dagdrömmar	Gustaf Hellström	sv	
-77987	Landet som icke är: Efterlämnade dikter	Edith Södergran	sv	
+20831	Short stories of various types			+cy	
+30601	How to analyze people on sight through the science of human analysis: the five human types	Elsie Lincoln Benedict and Ralph Paine Benedict		!p	
+22731	Tin-types taken in the streets of New York: a series of stories and sketches portraying many singular phases…	Lemuel Ely Quigg		+y	2
+60794	The Story of the Typewriter, 1873-1923	Herkimer County Historical Society		hi	3
+23155	Western Characters; or, Types of Border Life in the Western States	John Ludlum McConnel		y	
+64210	Types of Prose Narratives: A Text-Book for the Story Writer	Harriott Ely Fansler			
+39974	Handbook of Alabama Archaeology: Part I, Point Types	James W. Cambron and David C. Hulse		!	
+59606	Types of News Writing	Willard Grosvenor Bleyer			
+14203	Varied Types	G. K. Chesterton			
+28656	Typee	Herman Melville		a	2
+12491	Twelve Types	G. K. Chesterton			
+53763	The Intermediate Sex: A Study of Some Transitional Types of Men and Women	Edward Carpenter			
+18314	Types of Naval Officers, Drawn from the History of the British Navy	A. T. Mahan		hz	
+70229	Indian types of beauty	Robert W. Shufeldt			
+3162	The Enchanted Typewriter	John Kendrick Bangs		ux	
+36372	Type: A Primer of Information About the Mechanical Features of Printing Types	A. A. Stewart			
+46113	Typesetting	A. A. Stewart			8
+17364	Types of Weltschmerz in German Poetry	Wilhelm Alfred Braun		o	
+28577	The Negrito and Allied Types in the Philippines and The Ilongot or Ibilao of Luzon	David P. Barrows			
+24901	The American Type of Isthmian Canal	John F. Dryden		h	
+2936	Geological Contemporaneity and Persistent Types of Life	Thomas Henry Huxley		s	
+49144	Types of canoes on Puget Sound	T. T. Waterman and Geraldine Coffin		h	
+30065	Benign Stupors: A Study of a New Manic-Depressive Reaction Type	August Hoch		p	
+51395	Survival Type	Jesse F. Bone		!xy	
+46604	Le 13e Hussards, types, profils, esquisses et croquis militaires... á pied et á cheval	Emile Gaboriau	fr	u	
+44164	Criminal Types	V. M. Masten		p	
+31704	Type Cases and Composing-room Furniture	A. A. Stewart			3
+6588	Types of Children's Literature			!coy	
+29285	The Migrations of an American Boat Type	Howard Irving Chapelle		!h	2
+71072	John Baskerville, type-founder and printer, 1706-1775	Josiah H. Benton		bhj	
+67428	Type and Presses in America	Frederick W. Hamilton		h	
+54177	Leonie, the Typewriter: A Romance of Actual Life	Wenona Gilman		+l	
+74206	True to type	Arthur T. Harris		+y	
+74166	A reversion to type	E. M. Delafield		+	
+40325	True to a Type, Vol. 2 (of 2)	Robert Cleland		+l	
+40324	True to a Type, Vol. 1 (of 2)	Robert Cleland		h	
+23364	A Reversion To Type	Josephine Daskam Bacon		!ly	
+69978	Types of prehistoric Southwestern architecture	Jesse Walter Fewkes		hj	
+60189	From the Heart of Israel: Jewish Tales and Types	Bernard Drachman		fvy	
+65861	The Mischievous Typesetter	Noel M. Loomis		+!uxy	
+78662	The type-writer girl	Grant Allen			
+73551	Type specimens of amphibians and reptiles in the Museum of Natural History, the University of Kansas	William Edward Duellman and Barbara Berg		!s	
+26981	Pan-Islam	G. Wyman Bury		hr	
+39421	Mount Everest, the Reconnaissance, 1921	Charles Howard-Bury and others		!ht	8
+71431	The life of St. Patrick and his place in history	J. B. Bury		bh	
+4557	The Idea of Progress: An Inquiry into Its Origin and Growth	J. B. Bury		hq	
+22700	Brittany & Its Byways	Bury Palliser		t	5
+10684	A History of Freedom of Thought	J. B. Bury		hqr	
+29232	The Lady's Own Cookery Book, and New Dinner-Table Directory;	Charlotte Campbell Bury		+k	
+626	The Love of Books: The Philobiblon of Richard de Bury	Richard de Bury		hq	
+76113	The horror in the burying-ground	Hazel Heald and H. P. Lovecraft		!wxy	
+56433	The Manoeuvring Mother (vol. 1 of 3)	Charlotte Campbell Bury			
+55745	The Exclusives (vol. 2 of 3)	Charlotte Campbell Bury			
+55746	The Exclusives (vol. 3 of 3)	Charlotte Campbell Bury			
+55744	The Exclusives (vol. 1 of 3)	Charlotte Campbell Bury			
+56434	The Manoeuvring Mother (vol. 2 of 3)	Charlotte Campbell Bury		l	
+56435	The Manoeuvring Mother (vol. 3 of 3)	Charlotte Campbell Bury			
+12437	Histoire de St. Louis, Roi de France	Richard Girard de Bury	fr	h	
+59032	The Newmarket, Bury, Thetford and Cromer Road	Charles G. Harper		ht	8
+14590	A New Hochelagan Burying-ground Discovered at Westmount on the Western Spur of Mount Royal, Montreal…	W. D. Lighthall		h	
+33303	Russian Life To-day	Herbert Bury		ht	3
+63939	The storm of London: a social rhapsody	Fernande Blaze de Bury		u	
+36264	A Harmony of the Gospels for Students of the Life of Christ	A. T. Robertson and John Albert Broadus		r	
+52112	Chats on autographs	Alexander Meyrick Broadley			7
+31214	Broad-Sword and Single-Stick	Rowland George Allanson-Winn Headley and Clive Phillipps-Wolley		h	
+25426	Broad Grins	George Colman		ou	
+29391	Blue-grass and Broadway	Maria Thompson Daviess		al	
+13469	A History of Pantomime	R. J. Broadbent		dhj	
+68289	Billiards	William Broadfoot			18
+42106	How to fence: Containing full instruction for fencing and the use of the broadsword; also instruction in…	Aaron A. Warford			
+61635	Americans All, Immigrants All	United States. Office of Education and Inc. Columbia Broadcasting System		h	
+37784	The Rise of Cotton Mills in the South	Broadus Mitchell		!hi	
+5257	The Broad Highway	Jeffery Farnol		alu	
+15120	The Broadway Anthology	Edward L. Bernays and others		!doy	
+42378	Chats to 'Cello Students	Arthur Broadley		j	
+68922	The adventure of the broad arrow: An Australian romance	Morley Roberts		+ah	
+16249	Bought and Paid For; From the Play of George Broadhurst	Arthur Hornblow and George Howells Broadhurst		+d	
+48034	Old Broadbrim Into the Heart of Australia	St. George Rathborne		+e	
+35954	The Handbook to the Rivers and Broads of Norfolk & Suffolk	G. Christopher Davies		nt	3
+75337	An address to Highlanders respecting their native Gaelic: Showing its and the broad Scotch's superiority over…	Archibald Farquharson			
+55815	Peggy Plays Off-Broadway	Virginia Hughes		+	
+71488	Broadcast	Will H. Grattan		+aey	
+57292	Echoes From The Orient: A Broad Outline of Theosophical Doctrines	William Quan Judge		qr	
+44516	Report on the Plans of the Various Railways before the Examiners of the House of Commons, 1864, so far as…	James Broadbridge		h	
+41946	Report of the Several Works Connected with the Draining, Paving & Lighting the Parish of Saint Mary Abbotts…	James Broadbridge		h	
+77953	The last Punic war, Vol. 1 (of 2): Tunis, past and present : with a narrative of the French conquest of the…	Alexander Meyrick Broadley			3
+24082	A Broader Mission for Liberal Education	John H. Worst			
+77954	The last Punic war, Vol. 2 (of 2): Tunis, past and present : with a narrative of the French conquest of the…	Alexander Meyrick Broadley			5
+1027	The Lone Star Ranger: A Romance of the Border	Zane Grey		+a	
+73042	The well of loneliness	Radclyffe Hall			
+20121	Lone Star Planet	H. Beam Piper and John J. McGuire		!ex	
+73749	Lost ships and lonely seas	Ralph Delahaye Paine		ah	4
+23090	Yr Ynys Unyg; or, The lonely island: a narrative for young people	Julia de Winton		ac	
+5122	The Trail of the Lonesome Pine	John Fox		+l	
+38302	The Lonely Ones	Edward W. Ludwig		+!x	
+42625	The Lonely Stronghold	Baillie Reynolds		+l	
+15348	Blown to Bits; or, The Lonely Man of Rakata	R. M. Ballantyne		ah	
+12225	Tales of lonely trails	Zane Grey		+at	3
+71361	Children of loneliness	Anzia Yezierska		+!	
+10496	Red Masquerade: Being the Story of the Lone Wolf's Daughter	Louis Joseph Vance		e	
+43952	The Lonely Unicorn: A Novel	Alec Waugh		+!	
+10327	Alias the Lone Wolf	Louis Joseph Vance		ae	
+15401	The Great Lone Land	William Francis Butler		aht	
+50472	The Lone Star Defenders: a chronicle of the Third Texas Cavalry, Ross' Brigade	S. B. Barron		bhz	
+29745	The Lonely Way—Intermezzo—Countess Mizzie	Arthur Schnitzler		+d	
+10735	Christmas Eve on Lonesome and Other Stories	John Fox		y	
+39134	The Million Dollar Mystery	Harold MacGrath and F. Lonergan		+e	7
+42268	Lone Pine: The Story of a Lost Mine	R. B. Townshend		ah	
+35819	Lonesome Town	E. S. Dorrance and James French Dorrance		!l	
+36335	The Secret of Lonesome Cove	Samuel Hopkins Adams		+!e	
+40038	The Lone Ranger Rides	Fran Striker		+!a	
+21246	Winter Adventures of Three Boys in the Great Lone Land	Egerton Ryerson Young		ac	
+21240	The Lone Ranche	Mayne Reid		ah	
+50464	The Lonesome Trail	John G. Neihardt		+!	
+23371	Blown to Bits: The Lonely Man of Rakata, the Malay Archipelago	R. M. Ballantyne		ah	
+21747	The Lonely Island: The Refuge of the Mutineers	R. M. Ballantyne		ah	
+8537	Lonesome Land	B. M. Bower		+l	
+53102	The Lonely	Judith Merril		!x	
+67823	The Lone Trail	Luke Allan		+!ae	
+70698	The lonely house	Marie Belloc Lowndes		+el	
+16039	The Lost Lady of Lone	Emma Dorothy Eliza Nevitte Southworth		hl	
+17099	The Meadow-Brook Girls by the Sea; Or, The Loss of The Lonesome Bar	Janet Aldridge		+ac	
+67775	The lone swallows	Henry Williamson		!n	
+9908	The False Faces: Further Adventures from the History of the Lone Wolf	Louis Joseph Vance		ae	
+9378	The Lone Wolf: A Melodrama	Louis Joseph Vance		e	
+10457	The Lonely Dancer and Other Poems	Richard Le Gallienne		o	
+23632	'way down in Lonesome Cove	Charles Egbert Craddock		+	
+22596	Measure for a Loner	Jim Harmon		+!x	
+14542	The Lonesome Trail and Other Stories	B. M. Bower		+auy	
+55310	The Lone Inn: A Mystery	Fergus Hume		+e	
+13597	A Tale of a Lonely Parish	F. Marion Crawford		+	
+68725	Snap: A legend of the Lone Mountain	Clive Phillipps-Wolley		+c	
+17507	Everybody's Lonesome: A True Fairy Story	Clara E. Laughlin			
+73351	Mr. Loneliness	Henry Slesar		+!xy	
+60719	The Lonely Warrior	Claude C. Washburn		+h	
+34917	The Lonely House	Adolf Streckfuss		e	
+30170	Lonesome Hearts	R. R. Winterbotham		+!x	
+9193	The Angel of Lonesome Hill; A Story of a President	Frederick Landis		+h	
+62899	The Lone Adventure	Halliwell Sutcliffe		h	
+59177	The Lone Wolf Returns	Louis Joseph Vance		el	
+34234	A Lonely Flute	Odell Shepard		+!o	
+12971	The Man in Lonely Land	Kate Langley Bosher		+l	
+70324	The lonely plough	Constance Holme		+	
+17227	Rod of the Lone Patrol	H. A. Cody		+ac	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
+12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfv	
+31509	Obras Completas de Luis de Camões, Tomo II	Luís de Camões	pt	bo	
+37192	Obras Completas de Luis de Camões, Tomo III	Luís de Camões	pt	o	
+73500	Obras dramáticas de Eurípides (1 de 3)	Euripides	es	dfv	
+74704	Obras dramáticas de Eurípides (2 de 3)	Euripides	es	dh	
+30280	Vida y obras de don Diego Velázquez	Jacinto Octavio Picón	es	bhj	2
+43861	Granos de oro: Pensamientos Seleccionados en las Obras de José Martí	José Martí	es	!	
+74087	Obras selectas de la celebre monja de Mejico, sor Juana Ines de la Cruz: precedidas de su biografia y juicio…	Sister Juana Inés de la Cruz	es	bo	
+67676	Obras completas de Fígaro, Tomo 1	Mariano José de Larra	es		
+68131	Obras	Garcilaso de la Vega	es	!o	
+27762	Sá de Miranda e a sua Obra	Décio Carneiro	pt	b	
+68444	Obras completas de Fígaro, Tomo 2	Mariano José de Larra	es		
+71724	Obras poeticas de Gregorio de Mattos Guerra - Tomo I: precedidas de vida do poeta pelo licenceado Manuel…	Gregório de Matos	pt	o	
+72768	Bocetos al temple. Tipos trashumantes: Obras completas - Vol. VIII	José María de Pereda	es		4
+75775	Obras dramáticas de Eurípides (3 de 3)	Euripides	es	dfv	
+29567	As obras dos Jeronymos	Luciano Cordeiro	pt	hj	
+16385	Obras poéticas de Nicoláo Tolentino de Almeida, Tom. II	Nicolau Tolentino	pt	o	
+73060	La bona gent: Obra en quatre actes	Santiago Rusiñol	ca	+d	
+36608	Obras posthumas	Nicolau Tolentino	pt	o	
+39834	After the Divorce: A Romance	Grazia Deledda		l	
+78417	Elias Portolu	Grazia Deledda	fr		
+57357	Svenska folk-sagor och äfventyr. Första delen (häfte 1 och häfte 2)		sv	fv	
+43226	Dopo il divorzio	Grazia Deledda	it		
+50270	The Delectable Mountains	Arthur Colton		+	
+41154	The Walking Delegate	Leroy Scott		+	
+44187	Mesdames Nos Aïeules: dix siècles d'élégances	Albert Robida	fr	hj	20
+28658	Καλαμιές στον άνεμο	Grazia Deledda	el		
+53918	The Woman & the Priest	Grazia Deledda			
+77111	The mother	Grazia Deledda			
+53905	Nostalgia	Grazia Deledda			
+12277	The Delectable Duchy	Arthur Quiller-Couch		fuvy	
+73965	Cenizas	Grazia Deledda	es		
+25086	The Delegate from Venus	Henry Slesar		!x	
+31441	Louis David, Son Ecole et Son Temps: Souvenirs	E. J. Delécluze	fr	bhj	
+71537	Historical difficulties and contested events	Octave Delepierre		h	
+63962	Ashes (Cenere): A Sardinian Story	Grazia Deledda		+	
+75162	Kotikaiho: Avioliittoromaani	Grazia Deledda	fi		
+30772	Minutes of the Proceedings of the Second Convention of Delegates from the Abolition Societies Established in…			h	
+75140	Pako Egyptiin: Romaani	Grazia Deledda	fi		
+75116	Muratti: Romaani	Grazia Deledda	fi		
+75151	Marianna: Romaani	Grazia Deledda	fi		
+65801	Sonen af söder och nord. Förra delen	August Blanche	sv	hl	
+75073	Äiti: Romaani	Grazia Deledda	fi		
+67779	Supercheries littéraires: pastiches, suppositions d'auteurs dans les lettres et dans les arts	Octave Delepierre	fr		
+62243	Histoire littéraire des Fous	Octave Delepierre	fr	hp	
+65802	Sonen af söder och nord. Sednare delen	August Blanche	sv	h	
+75084	Elias Portolu: Romaani	Grazia Deledda	fi		
+32001	Delenda est Carthago!	Eduardo C. N. Pereira	pt	qr	
+40126	The Cock and Anchor	Joseph Sheridan Le Fanu		h	2
+77729	The kedge-anchor: or, Young sailors' assistant.	William N. Brady			15
+24916	Crown and Anchor	John C. Hutcheson		a	
+23561	Anchorite	Randall Garrett		+!x	
+7384	Carta da Companhia de Jesus para o seráfico São Francisco	José de Anchieta	pt	hor	
+70349	When the squadron dropped anchor	Thomson Burtis		+!ah	
+12926	The Morris Book, Part 1	Cecil J. Sharp and Herbert C. MacIlwaine		hj	
+6000	Ironia Pozorów	Maciej Łubieński	pl		
+25055	The Odes of Casimire, Translated by G. Hils	Maciej Kazimierz Sarbiewski		o	
+13560	Nancy MacIntyre: A Tale of the Prairies	Lester Shepard Parker		+al	
+56400	Memoirs of John Abernethy	George Macilwain		b	
+36526	Legendy i pieśni ludu polskiego nowo odkryte	Wacław Aleksander Maciejowski	pl	fv	
+34517	Messere Arlotto Mainardi, Pievano di S. Cresci a Maciuoli	Francesco Domenico Guerrazzi	it	u	
+73161	La Montserrat: Novela de costums del nostre temps	Dolores Monserdá de Maciá	ca		
+45678	Tales of the Covenanters	Ellen Emma Guthrie		h	
+21024	The Angels' Song	Thomas Guthrie		r	
+44420	The World's Great Sermons, Volume 05: Guthrie to Mozley			r	
+3611	Second Shetland Truck System Report	William Guthrie		+hi	
+75232	The unseen universe: or, physical speculations on a future state	Balfour Stewart and Peter Guthrie Tait		qrs	
+42346	A Possible Solution of the Number Series on Pages 51 to 58 of the Dresden Codex	Carl E. Guthe		!ms	
+52354	The Story of Our Flag, Colonial and National	Addie Guthrie Weaver		h	
+67221	Pueblo pottery making: a study at the village of San Ildefonso	Carl E. Guthe		!j	9
+64197	Magna Carta, and Other Addresses	William D. Guthrie		h	
+4388	The Jesuit Missions : A Chronicle of the Cross in the Wilderness	Thomas Guthrie Marquis		h	
+15522	The War Chief of the Ottawas : A chronicle of the Pontiac war	Thomas Guthrie Marquis		hz	
+65622	Commentaries on the Surgery of the War in Portugal, Spain, France, and the Netherlands	G. J. Guthrie		hz	
+31540	Marguerite De Roberval: A Romance of the Days of Jacques Cartier	Thomas Guthrie Marquis		ahl	
+64351	Earthbound	Henry Guth		acx	
+63860	Signal Red	Henry Guth		+xz	
+64474	Planet in Reverse	Henry Guth		x	
+56721	On Mr. Spencer's Data of Ethics	Malcolm Guthrie		q	
+38551	The Crux: A Novel	Charlotte Perkins Gilman		+	
+58074	Travels Into Bokhara (Volume 1 of 3)	Alexander Burnes		ht	
+64247	Travels Into Bokhara (Volume 2 of 3)	Alexander Burnes		aht	
+66386	Travels into Bokhara (Volume 3 of 3)	Alexander Burnes		ht	
+28626	Ηθικά Νικομάχεια, Τόμος Πρώτος	Aristotle	el	q	
+29011	Ηθικά Νικομάχεια, Τόμος Δεύτερος	Aristotle	el	q	
+42297	La Cryptographie, ou, l'art d'écrire en chiffres	P. L. Jacob	fr	h	
+63734	Le mariage de Chiffon	Gyp	fr	+u	
+51487	Othmar	Ouida			
+53662	Ein Volk in Waffen	Sven Anders Hedin	de	hz	
+77705	Disarm! Disarm!: Adapted from the German romance "Die waffen nieder"	Bertha von Suttner		z	
+46874	Naja tripudians	Annie Vivanti	it		
+19181	Chambers's Edinburgh Journal, No. 439				
+72837	Blackwood's Edinburgh magazine, Vol. 71, No. 439, May, 1852			h	
+41527	Highland Targets and Other Shields	James Drummond		hjz	2
+12510	Targum	George Borrow		o	
+57256	Targallyak	Mór Jókai	hu	h	
+8640	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 321, July 5, 1828			hjo	
+15890	Mein erster Aufenthalt in Marokko und Reise südlich vom Atlas durch die Oasen Draa und Tafilet.	Gerhard Rohlfs	de	t	
+62481	Südliche Reise	Henry Benrath	de	t	
+54956	Viipurin pamaus: Historiallinen romaani	Santeri Ivalo	fi	h	
+29046	The Heads of Apex	George Henry Weiss		+ax	
+49183	Seppelöity: Murheellinen komedia	Juhani Siljo	fi	d	
+61848	Kristiina Lauritsantytär 1 (of 3): Seppele	Sigrid Undset	fi	h	
+71986	Iloisten ukkojen kylä: Kuvaus Kannaksen elämästä	Unto Seppänen	fi	h	
+75980	Immenryöstö: Viisinäytöksinen huvinäytelmä	Arvi A. Seppälä	fi	dlu	
+16582	Korpelan seppä	Heikki Meriläinen	fi		
+76430	Määrän päässä: Kolminäytöksinen näytelmä	Arvi A. Seppälä	fi	d	
+63177	Erämaan ritarit: 5-näytöksinen näytelmä Peräpohjolan tukkityömailta	Arvi A. Seppälä	fi	d	
+69754	Pieni runon-seppä	D. E. D. Europaeus	fi	fov	
+20518	Lifsbilder från finska hem 1	Minna Canth	sv	+	
+50397	Kylätohtori	Karolina Svetlá	fi		
+15959	Dagdrömmar	Gustaf Hellström	sv		
+77987	Landet som icke är: Efterlämnade dikter	Edith Södergran	sv		

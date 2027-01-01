@@ -23,6 +23,8 @@ export type FontTable = Record<Face, FontPart[]>;
 export type LoadFont = (file: string) => Promise<Uint8Array>;
 
 const letterCount = 65536;
+const hyphen = 0x2d;
+const hardHyphen = 0x2011;
 
 /** Widths and glyphs of one face, over all its files. Widths are in 1/1000 of the letter size. */
 export class Letters {
@@ -50,6 +52,12 @@ export class Letters {
         this.partNumbers[letter] = index + 1;
         this.glyphs[letter] = letters[at + 1];
         this.widths[letter] = letters[at + 2];
+      }
+      // A hyphen where the line may not end. The font has none, and it looks like any other.
+      if (this.partNumbers[hyphen] && !this.partNumbers[hardHyphen]) {
+        this.partNumbers[hardHyphen] = this.partNumbers[hyphen];
+        this.glyphs[hardHyphen] = this.glyphs[hyphen];
+        this.widths[hardHyphen] = this.widths[hyphen];
       }
       for (const [first, list] of Object.entries(kerning)) {
         for (const pair of list.trim().split(' ')) {

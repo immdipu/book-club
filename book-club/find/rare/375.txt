@@ -1,309 +1,309 @@
 lets-read/0ef6b9d0-7938-4c34-af79-61dc11d59bed	Grandma's Soup	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0ef6b9d0-7938-4c34-af79-61dc11d59bed/Avó-Keliki-nia-Sedok-_eng_PORTRAIT_V12024.04.03T080927+0000.pdf	https://letsread-images.hamropatro.com/O2a48VW9BNVZLjwjGR53R1j2CkU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/4601865a-c1f3-4b2f-bbd5-2b948ad150a7.jpg
-9937	Woman's Institute Library of Cookery. Volume 3: Soup; Meat; Poultry and Game; Fish and Shell Fish	Woman's Institute of Domestic Arts and Sciences		k
-51149	Avec les Poilus: Maman la Soupe et son chat Ratu	Marcel Mültzer	fr	+h
-36943	Twenty Quick Soups	S. T. Rorer		k
-25007	Fifty soups	Thomas J. Murrey		k
-68446	The soup and sauce book	Elizabeth Douglas		+k
-65562	30 Tempting Spaghetti Meals: Easy, Economical, Delicious	Campbell Soup Company		k
-51397	People Soup	Alan Arkin		+!cu
-64140	Soup and Soup Making	Emma P. Ewing		k
+9937	Woman's Institute Library of Cookery. Volume 3: Soup; Meat; Poultry and Game; Fish and Shell Fish	Woman's Institute of Domestic Arts and Sciences		k	4
+51149	Avec les Poilus: Maman la Soupe et son chat Ratu	Marcel Mültzer	fr	+h	8
+36943	Twenty Quick Soups	S. T. Rorer		k	
+25007	Fifty soups	Thomas J. Murrey		k	
+68446	The soup and sauce book	Elizabeth Douglas		+k	
+65562	30 Tempting Spaghetti Meals: Easy, Economical, Delicious	Campbell Soup Company		k	
+51397	People Soup	Alan Arkin		+!cu	
+64140	Soup and Soup Making	Emma P. Ewing		k	
 lets-read/5ea41949-929e-4249-81fa-5c8004757ccd	Sringeri Srinivas Learns to Laugh	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5ea41949-929e-4249-81fa-5c8004757ccd/Sringeri-Srinivas-Learns-to-Laugh_eng_PORTRAIT_V12024.04.03T092638+0000.pdf	https://letsread-images.hamropatro.com/wJ_s9-EAd6Tnky-qQZ0NJWz-UKs=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9946f2c7-a8fb-48c5-8e49-a4f7be78feff.jpg
 lets-read/300a341f-b5d5-4f6a-ad8b-044ac0c87910	The Girl Who Could Not Stop Laughing	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/300a341f-b5d5-4f6a-ad8b-044ac0c87910/The-Girl-Who-Could-Not-Stop-Laughing_eng_PORTRAIT_V12024.04.03T144449+0000.pdf	https://letsread-images.hamropatro.com/iVArUIqzDB6n61PeNbiJAWRoZnI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/290bf780-1a2d-464e-a481-bc1ec1867098.jpg
-13649	Laughable Lyrics	Edward Lear		+cou
-53249	The Laughing Girl	Robert W. Chambers		+l
-2545	When God Laughs, and Other Stories	Jack London		+y
-2997	Time's Laughingstocks, and Other Verses	Thomas Hardy		+o
-30003	Law and Laughter	George A. Morton and D. Macleod Malloch		u
-54734	Tales of Laughter			+cfuy
-58606	An Essay on Laughter: Its Forms, Its Causes, Its Development and Its Value	James Sully		pqu
-46458	Laughing Last	Jane Abbott		+!c
-1602	Dawn O'Hara: The Girl Who Laughed	Edna Ferber		+!
-33208	The Laughing Cavalier: The Story of the Ancestor of the Scarlet Pimpernel	Emmuska Orczy Orczy		h
-12887	Laugh and Live	Douglas Fairbanks		
-41592	The Laughing Mill, and Other Stories	Julian Hawthorne		exy
-5800	The Marvelous Exploits of Paul Bunyan	William B. Laughead		!fuv
-17511	Foch the Man: A Life of the Supreme Commander of the Allied Armies	Clara E. Laughlin		bhz
-48168	Funny stories told by the soldiers: pranks, jokes and laughable affairs of our boys and their allies in the…	Carleton B. Case		+uy
-69467	A laugh a day keeps the doctor away	Irvin S. Cobb		+uy
-19713	The Laughing Prince: Jugoslav Folk and Fairy Tales	Parker Fillmore		+fvy
-50292	The Laughter of Peterkin: A retelling of old tales of the Celtic Wonderworld	William Sharp		+cfv
-38423	Why Lincoln Laughed	Russell H. Conwell		bh
-62460	The red laugh: fragments of a discovered manuscript	Leonid Andreyev		hz
-56357	The Laughing Willow	Oliver Herford		ou
-41303	A Ladder of Swords: A Tale of Love, Laughter and Tears	Gilbert Parker		hl
-9864	Humoresque: A Laugh on Life with a Tear Behind It	Fannie Hurst		+!u
-68129	Carlyle's laugh, and other surprises	Thomas Wentworth Higginson		
-20017	Pages for Laughing Eyes			+cy
-54881	The laughing bear, and other stories	Robert Bloomer Hare Bell		+cxy
-42402	Horse Laughs	Charles Hunt Marshall		u
-11501	Laughing Bill Hyde and Other Stories	Rex Beach		+ey
-17750	Laugh and play: A collection of original stories			+cy
-18441	Bright-Wits, Prince of Mogadore	Burren Laughlin and L. L. Flood		a
-66014	The laughter of Toffee	Henry Farrell		+!ux
-67306	The Laughter of Slim Malone	Max Brand		a
-62915	And the Gods Laughed	Fredric Brown		+!x
-17507	Everybody's Lonesome: A True Fairy Story	Clara E. Laughlin		
-67070	The Last Laugh	D. H. Lawrence		+y
-67154	The Laugh Maker	James Oliver Curwood		
-73814	It is to laugh: A book of games and stunts	Edna Geister		!u
-63986	The Last Laugh	Bryce Walton		!x
-28643	Belly Laugh	Randall Garrett		+!uxy
-77941	The laugh	Robert Abernathy		!
+13649	Laughable Lyrics	Edward Lear		+cou	
+53249	The Laughing Girl	Robert W. Chambers		+l	
+2545	When God Laughs, and Other Stories	Jack London		+y	
+2997	Time's Laughingstocks, and Other Verses	Thomas Hardy		+o	
+30003	Law and Laughter	George A. Morton and D. Macleod Malloch		u	
+54734	Tales of Laughter			+cfuy	
+58606	An Essay on Laughter: Its Forms, Its Causes, Its Development and Its Value	James Sully		pqu	
+46458	Laughing Last	Jane Abbott		+!c	
+1602	Dawn O'Hara: The Girl Who Laughed	Edna Ferber		+!	
+33208	The Laughing Cavalier: The Story of the Ancestor of the Scarlet Pimpernel	Emmuska Orczy Orczy		h	
+12887	Laugh and Live	Douglas Fairbanks			
+41592	The Laughing Mill, and Other Stories	Julian Hawthorne		exy	
+5800	The Marvelous Exploits of Paul Bunyan	William B. Laughead		!fuv	
+17511	Foch the Man: A Life of the Supreme Commander of the Allied Armies	Clara E. Laughlin		bhz	
+48168	Funny stories told by the soldiers: pranks, jokes and laughable affairs of our boys and their allies in the…	Carleton B. Case		+uy	
+69467	A laugh a day keeps the doctor away	Irvin S. Cobb		+uy	
+19713	The Laughing Prince: Jugoslav Folk and Fairy Tales	Parker Fillmore		+fvy	2
+50292	The Laughter of Peterkin: A retelling of old tales of the Celtic Wonderworld	William Sharp		+cfv	
+38423	Why Lincoln Laughed	Russell H. Conwell		bh	
+62460	The red laugh: fragments of a discovered manuscript	Leonid Andreyev		hz	
+56357	The Laughing Willow	Oliver Herford		ou	
+41303	A Ladder of Swords: A Tale of Love, Laughter and Tears	Gilbert Parker		hl	
+9864	Humoresque: A Laugh on Life with a Tear Behind It	Fannie Hurst		+!u	
+68129	Carlyle's laugh, and other surprises	Thomas Wentworth Higginson			
+20017	Pages for Laughing Eyes			+cy	
+54881	The laughing bear, and other stories	Robert Bloomer Hare Bell		+cxy	
+42402	Horse Laughs	Charles Hunt Marshall		u	
+11501	Laughing Bill Hyde and Other Stories	Rex Beach		+ey	
+17750	Laugh and play: A collection of original stories			+cy	
+18441	Bright-Wits, Prince of Mogadore	Burren Laughlin and L. L. Flood		a	
+66014	The laughter of Toffee	Henry Farrell		+!ux	
+67306	The Laughter of Slim Malone	Max Brand		a	
+62915	And the Gods Laughed	Fredric Brown		+!x	
+17507	Everybody's Lonesome: A True Fairy Story	Clara E. Laughlin			
+67070	The Last Laugh	D. H. Lawrence		+y	
+67154	The Laugh Maker	James Oliver Curwood			
+73814	It is to laugh: A book of games and stunts	Edna Geister		!u	
+63986	The Last Laugh	Bryce Walton		!x	
+28643	Belly Laugh	Randall Garrett		+!uxy	
+77941	The laugh	Robert Abernathy		!	
 lets-read/8f62153f-b109-4de4-a0c3-62cd0f6de1bc	Put it Here	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/8f62153f-b109-4de4-a0c3-62cd0f6de1bc/ដាក់នៅទីនេះ_eng_PORTRAIT_V12024.04.03T113054+0000.pdf	https://letsread-images.hamropatro.com/uflaKpYGsXcwDxks_dTgKDBmj-Y=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/3cad7aa7-b30e-4a51-9386-ff9fe3697a3a.png
-25492	How Private George W. Peck Put Down the Rebellion	George W. Peck		huz
-17049	"Old Put" the patriot	Frederick A. Ober		bhz
-2497	Put Yourself in His Place	Charles Reade		+
-75564	The puzzle of life and how it has been put together: A short history of the formation of the earth, with its…	Arthur Nicols		cs
-10878	The Mule: A Treatise on the Breeding, Training, and Uses to Which He May Be Put	Harvey Riley		hnsz
-78979	The man who put out the sun	Murray Leinster		!
-66034	The School-Girls in Number 40; or, Principle Put to the Test			+c
-20917	The Cultivation of The Native Grape, and Manufacture of American Wines	George Husmann		ks
-59503	Home Manufacture and Use of Unfermented Grape Juice	George C. Husmann		k
-4125	Diary of Samuel Pepys — Complete 1660 N.S.	Samuel Pepys		bh
-4124	Diary of Samuel Pepys — Volume 08: October/November/December 1660	Samuel Pepys		+bh
-14380	The Life of John Milton, Volume 5 (of 7), 1654-1660	David Masson		bh
-55405	Ireland under the Stuarts and During the Interregnum, Vol. 3 (of 3), 1660-1690	Richard Bagwell		h
-53916	Ireland under the Stuarts and During the Interregnum, Vol. 2 (of 3), 1642-1660	Richard Bagwell		hz
-51561	Puritanism and Liberty (1603-1660)			h
-29348	Virginia Under Charles I And Cromwell, 1625-1660	Wilcomb E. Washburn		h
-52046	A Constitution in Making (1660-1714)			h
-32172	Children's Stories in American Literature, 1660-1860	Henrietta Christian Wright		ch
-4118	Diary of Samuel Pepys — Volume 02: January 1659-1660	Samuel Pepys		bh
-4126	Diary of Samuel Pepys — Volume 09: January/February/March 1660-61	Samuel Pepys		+bh
-4122	Diary of Samuel Pepys — Volume 06: June/July 1660	Samuel Pepys		+bh
-4123	Diary of Samuel Pepys — Volume 07: August/September 1660	Samuel Pepys		+bh
-4121	Diary of Samuel Pepys — Volume 05: May 1660	Samuel Pepys		bh
-4119	Diary of Samuel Pepys — Volume 03: February 1659-1660	Samuel Pepys		+bh
-4120	Diary of Samuel Pepys — Volume 04: March/April 1659-1660	Samuel Pepys		+bh
-68901	Professoreita ja ylioppilaita: Kertomus Turusta 1660 vaiheilta	Rafaël Hertzberg	fi	h
-61931	Narrative of the Most Extraordinary and Distressing Shipwreck of the Whale-ship Essex, of Nantucket;	Owen Chase		abh
-27522	Virginia of Elk Creek Valley	Mary Ellen Chase		+!a
-47928	Time Telling through the Ages	Harry Chase Brearley		h
-38981	The Chase of the Golden Plate	Jacques Futrelle		ae
-49632	The Love Chase	Felix Grendon		!
-10587	The Poetical Works of Addison; Gay's Fables; and Somerville's Chase	Joseph Addison and others		o
-53361	Patsy Carroll Under Southern Skies	Josephine Chase		+ac
-47237	Sybil Chase; or, The Valley Ranche: A Tale of California Life	Ann S. Stephens		h
-17400	The Wright's Chaste Wife	Adam	enm	+o
-3711	The Relics of General Chasse: A Tale of Antwerp	Anthony Trollope		hu
-20472	Grace Harlowe's Plebe Year at High School	Josephine Chase		+c
-54725	A Butterfly Chase	P.-J. Stahl		+ac
-4940	Grace Harlowe's Senior Year at High School	Josephine Chase		+c
-17988	Grace Harlowe's First Year at Overton College	Josephine Chase		+c
-53213	Marjorie Dean, Marvelous Manager	Josephine Chase		+c
-50105	Grace Harlowe's Overland Riders on the Old Apache Trail	Josephine Chase		+a
-40349	The Chase of the Ruby	Richard Marsh		+e
-45989	Grace Harlowe's Overland Riders in the High Sierras	Josephine Chase		+ac
-52328	The Royal Road to Health; or, the Secret of Health Without Drugs	Chas. A. Tyrrell		
-23644	Marjorie Dean, High School Freshman	Josephine Chase		+c
-50355	Titan of Chasms: The Grand Canyon of Arizona	C. A. Higgins and others		ahst
-42287	The Girl from the Big Horn Country	Mary Ellen Chase		+!
-46027	The Khaki Boys at Camp Sterling; Or, Training for the Big Fight in France	Josephine Chase		+a
-51508	The Chasers	Daniel F. Galouye		+!x
-42019	Motor Boat Boys' River Chase; or, Six Chums Afloat and Ashore	Louis Arundel		ac
-69965	Horrors of vaccination exposed and illustrated	Chas. M. Higgins		h
-20342	Grace Harlowe's Problem	Josephine Chase		+c
-9901	Grace Harlowe's Return to Overton Campus	Josephine Chase		+c
-20341	Grace Harlowe's Overland Riders in the Great North Woods	Josephine Chase		+ac
-27985	Marjorie Dean, High School Sophomore	Josephine Chase		+c
-20471	Grace Harlowe's Golden Summer	Josephine Chase		+
-9826	Homeward Bound; Or, the Chase: A Tale of the Sea	James Fenimore Cooper		a
-41423	The Cubies' ABC	Mary Chase Mills Lyall		ju
-16210	La chasse galerie: Légendes Canadiennes	Honoré Beaugrand	fr	afuvy
-20474	Grace Harlowe's Fourth Year at Overton College	Josephine Chase		c
-17811	Grace Harlowe's Junior Year at High School	Josephine Chase		+c
-62333	The Norwich Directory; or, Gentlemen and Tradesmen's Assistant [1783]	William Chase		
-35904	The Five Arrows	Allan Chase		+!h
-15344	Grace Harlowe's Sophomore Year at High School	Josephine Chase		+c
-53987	Marjorie Dean Macy's Hamilton Colony	Josephine Chase		+cl
-5875	The Rover Boys on the Ocean; Or, A chase for a fortune	Edward Stratemeyer		+ac
-10317	Betty Gordon at Boarding School; Or, The Treasure of Indian Chasm	Alice B. Emerson		+ac
-20473	Grace Harlowe's Third Year at Overton College	Josephine Chase		+c
-45629	The Sky Pilot's Great Chase; Or, Jack Ralston's Dead Stick Landing	Ambrose Newcomb		a
-53440	Marjorie Dean's Romance	Josephine Chase		+l
-51697	Grace Harlowe with the American Army on the Rhine	Josephine Chase		+ahz
-49736	The Khaki Boys Fighting to Win; or, Smashing the German Lines	Josephine Chase		+ah
-53637	Marjorie Dean Macy	Josephine Chase		l
-48653	The Khaki Boys at the Front; or, Shoulder to Shoulder in the Trenches	Josephine Chase		+ah
-20405	Grace Harlowe's Overland Riders Among the Kentucky Mountaineers	Josephine Chase		+a
-45627	Wings Over the Rockies; Or, Jack Ralston's New Cloud Chaser	Ambrose Newcomb		a
-52626	Marjorie Dean at Hamilton Arms	Josephine Chase		c
-6858	Grace Harlowe's Second Year at Overton College	Josephine Chase		+c
-23262	Chasing the Sun	R. M. Ballantyne		a
-10682	Les chasseurs de chevelures	Mayne Reid	fr	+a
-14397	Le roman de Miraut - Chien de chasse	Louis Pergaud	fr	u
-51006	Obil, Keeper of Camels: being the parable of the man whom the disciples saw casting out devils	Lucia Chase Bell		+r
-46179	Two years and four months in a lunatic asylum: from August 20th, 1863 to December 20th, 1865	Hiram Chase		bp
-2379	Chastelard, a Tragedy	Algernon Charles Swinburne		+d
-12199	The Chase of Saint-Castin and Other Stories of the French in the New World	Mary Hartwell Catherwood		+hy
-36823	Marjorie Dean, High School Junior	Josephine Chase		+c
-37176	Marjorie Dean, College Junior	Josephine Chase		+c
-12957	The Khaki Boys over the Top; Or, Doing and Daring for Uncle Sam	Josephine Chase		+ahz
-51686	Marjorie Dean, Post-Graduate	Josephine Chase		+l
-39067	Horace Chase	Constance Fenimore Woolson		+
-78424	The art of narration	Mary Ellen Chase and Frances Kelley Del Plaine		!
-5404	Grace Harlowe's Overland Riders on the Great American Desert	Josephine Chase		+ac
-44162	Le miroir de mort	Georges Chastellain	fr	o
-62743	Grace Harlowe's Overland Riders at Circle O Ranch	Josephine Chase		+acu
-35287	Awd Isaac, The Steeple Chase, and Other Poems	John Castillo		+or
-9063	The Penance of Magdalena and Other Tales of the California Missions	J. Smeaton Chase		hy
-71644	The chase: a poem	William Somerville		o
-67834	The Adam Chaser	B. M. Bower		a
-36851	Marjorie Dean, College Freshman	Josephine Chase		+c
-19165	Eulogy on Chief-Justice Chase	William Maxwell Evarts		bh
-36906	Marjorie Dean, College Senior	Josephine Chase		+c
-12123	Bill's Paper Chase	W. W. Jacobs		+uy
-36325	Marjorie Dean, High School Senior	Josephine Chase		c
-3539	The Love-chase	James Sheridan Knowles		+dlu
-6735	Over the Border: Acadia, the Home of "Evangeline"	Eliza B. Chase		ht
-27844	La chasse aux lions	Alfred Assollant	fr	+au
-58324	Chaste as Ice, Pure as Snow: A Novel	C. Despard		
-26892	Chasing an Iron Horse; Or, A Boy's Adventures in the Civil War	Edward Robins		+ach
-64534	On the Brink of a Chasm: A record of plot and passion	L. T. Meade		+l
-75025	Les chasseurs de loups	James Oliver Curwood	fr	a
-63483	Frank Merriwell's Chase; Or, Exciting Times Afloat	Burt L. Standish		+a
-62946	Grace Harlowe's Overland Riders on the Lost River Trail	Josephine Chase		+ac
-65311	The Chaste Diana	L. Adams Beck		+hl
-70325	Mary Christmas	Mary Ellen Chase		!
-74927	Du Cameroun au Caire par le désert de Libye: chasses au Tchad	Bruneau de Laborie	fr	t
-37273	Plaidoyer de M. Freydier contre l'introduction des cadenas et ceintures de chasteté, précédé d'une notice…	Monsieur Freydier	fr	h
-15555	La chasse à l'oppossum		fr	a
-75252	La conqueste du chasteau d'amours conquestee par l'umilité du beau doulx		fr	fhv
-64838	Le vœu d'être chaste: roman	Emile Pouvillon	fr	+r
-57996	Grace Harlowe's Overland Riders in the Yellowstone National Park	Josephine Chase		+ac
-17240	Le chasseur d'ours	Charles Buet	fr	afuv
-28646	Solar Stiff	Chas. A. Stopher		uxy
-59602	The Chasm	Bryce Walton		+!x
-63250	Across the Chasm	Julia Magruder		
-57456	The Sufferings and Escape of Capt. Chas. H. Brown From an Awful Imprisonment by Chilian Convicts	Charles H. Brown		abh
-58069	Les chasseurs mexicains: Scènes de la vie mexicaine	Gustave Aimard	fr	h
-79015	The heart of an orphan	Amanda Mathews Chase		
-17963	Le chasseur noir	H. Emile Chevalier	fr	+a
-70201	Chasseurs de nomades	Émile Zavie	fr	+
-77395	Virginie de Leyva: ou intérieur d'un couvent de femmes en Italie au commencement du dix-septième siècle	Philarète Chasles	fr	
-350	Fanny Herself	Edna Ferber		+!
-61686	So Big	Edna Ferber		+!
-352	Buttered Side Down: Stories	Edna Ferber		+!y
-453	Emma McChesney and Co.	Edna Ferber		+!il
-11395	Cheerful—By Request	Edna Ferber		+!
-20419	Gigolo	Edna Ferber		+!
-6016	Roast Beef, Medium: The Business Adventures of Emma McChesney	Edna Ferber		+!u
-489	One Basket	Edna Ferber		+!y
-14714	Half Portions	Edna Ferber		+!
-67123	Show Boat	Edna Ferber		+!l
-12677	Personality Plus: Some Experiences of Emma McChesney and Her Son, Jock	Edna Ferber		+!
-7899	The Radio Boys' First Wireless; Or, Winning the Ferberton Prize	Allen Chapman		+!ac
-75334	The girls	Edna Ferber		+!
-77114	Noin suuri: Romaani	Edna Ferber	fi	!
-34049	The settlement of Illinois, 1778-1830	Arthur Clinton Boggess		h
-38659	The Harlot's Progress (1733), The Rake's Progress (Ms., ca. 1778-1780)	Theophilus Cibber		d
-34864	The Boys of Old Monmouth: A Story of Washington's Campaign in New Jersey in 1778	Everett T. Tomlinson		h
-36204	Diary of Ezra Green, M.D. from November 1, 1777, to September 27, 1778	Ezra Green		bhz
-43175	Ugo Foscolo (1778-1827)	Giuseppe Chiarini	it	b
-70220	Mary Derwent: a tale of Wyoming and Mohawk Valleys in 1778	Ann S. Stephens		h
-68111	Dagboek eener reize ter walvisch- en robbenvangst, in de jaren 1777 en 1778 door Hidde Dirks Kat	Hidde Dirks Kat	nl	abht
-22717	Lundy's Lane, and Other Poems	Duncan Campbell Scott		o
-50154	Contes de lundi	Alphonse Daudet	fr	y
-53770	Hymnological Studies	Matthew Nathanael Lundquist		!hjr
-48676	Den bergtagna: En kärlekens tragedi	Victoria Benedictsson and Axel Lundegård	sv	+
-75768	Alexander Balfour: a memoir	R. H. Lundie		b
-44999	Äiti	Victoria Benedictsson and Axel Lundegård	fi	
-34208	The Law of Hemlock Mountain	Hugh Lundsford		!el
-15703	Modern: En Berättelse	Victoria Benedictsson and Axel Lundegård	sv	+
-51504	Kepponen: Huvinäytelmä kahdessa näytöksessä	Ernst Lundquist	fi	du
-50288	Rauhaton yö: Huvinäytelmä yhdessä näytöksessä	Isidor Lundström	fi	dlu
-28321	L'undecimo comandamento: Romanzo	Anton Giulio Barrili	it	
-15821	Elsa Finne I-II	Axel Lundegård	sv	+
-72634	Haaveilua	Marianne Lundegård-Hagberg	fi	
-27054	Sihteeri Lundbergin häät: Kertomus kansan elämästä	Maximilian Axelson	fi	h
-72032	China under the Empress Dowager: Being the history of the life and times of Tzŭ Hsi	J. O. P. Bland and E. Backhouse		bh
-63958	Lao-tzu, A Study in Chinese Philosophy	Thomas Watters		qr
-39762	Etymologisches Wörterbuch der deutschen Seemannssprache	Gustav Goedel	de	
-11208	De legende en de heldhaftige, vroolijke en roemrijke daden van Uilenspiegel en Lamme Goedzak in Vlaanderenland…	Charles de Coster	nl	hu
-11430	Goede Vaêr Tromp	Pieter Louwerse	nl	+hz
-68862	Tyll Ulenspiegel und Lamm Goedzak: Legende von ihren heroischen, lustigen und ruhmreichen Abenteuern im Lande…	Charles de Coster	de	+fhv
-78680	Lord Lister No. 0046: Vereeniging ter bevordering der goede zeden	Kurt Matull and Theo von Blankensee	nl	
-27529	The peace negotiations between the governments of the South African Republic and the Orange Free State, and…	J. D. Kestell and D. E. van Velden		hz
-10444	The Peace Negotiations: A Personal Narrative	Robert Lansing		bh
-68987	On the manner of negotiating with princes	Monsieur de Callières		!h
-40381	Vistas in Sicily	Arthur Stanley Riggs		t
-42806	Mary and I: Forty Years with the Sioux	Stephen Return Riggs		bh
-51298	The Valuation of Public Service Corporation Property	Henry Earle Riggs		i
-54945	All Taut; or, Rigging the boat	Oliver Optic		ac
-70780	Big lake: A tragedy in two parts	Lynn Riggs		+d
-70360	"A Cathcart or a Riggs?"	Roy Norton		y
-48135	Théâtre de Hrotsvitha	Hrotsvitha	fr	dh
-59770	The Plays of Roswitha	Hrotsvitha		+!dh
-46670	Holinshed's Chronicles, vol. 2 of 6, slice 11 of 12: England, 1327-1377, Edward III	Raphael Holinshed		h
-46669	Holinshed's Chronicles, vol. 2 of 6, slice 10 of 12: England, 1307-1327, Edward II	Raphael Holinshed		h
-43324	Csongrádmegyei gyüjtés; Magyar népköltési gyüjtemény 2. kötet	Károly Török	hu	fov
-73909	Egy gazdátlan csónak története: Regény	Ferenc Molnár	hu	
-40330	Inchbracken: The Story of a Fama Clamosa	Robert Cleland		h
-38673	Édes anyaföldem! : Egy nép s egy ember története (2. kötet)	Elek Benedek	hu	
-38641	Édes anyaföldem! : Egy nép s egy ember története (1. kötet)	Elek Benedek	hu	bh
-69231	Egy naplopó tünődései	Jerome K. Jerome	hu	u
-55711	Egy az Isten (1. rész)	Mór Jókai	hu	h
-55712	Egy az Isten (2. rész)	Mór Jókai	hu	
-70712	Egy haditudósító emlékei: 1914 november - 1915 november	Ferenc Molnár	hu	hz
-67540	Egy mérnök regénye	Albert Pálffy	hu	
-73823	Liliom: Egy csirkefogó élete és halála	Ferenc Molnár	hu	+d
-75088	Eros és az evangéliumok: Egy csavargó följegyzéseiből	Waldemar Bonsels	hu	
-66939	Egy magános sétáló álmodozásai	Jean-Jacques Rousseau	hu	q
-75082	Egy pesti leány története	Ferenc Molnár	hu	
-68863	N. N. (Egy szerelem-gyermek): Regényke	Gyula Krúdy	hu	
-65694	Egy év történelem: Jegyzetek 1914 tavaszától 1915 nyaráig	Ignotus	hu	hz
-68537	Egy régi udvarház utolsó gazdája; Nők a tükör előtt; A vén szinész	Pál Gyulai	hu	
-61680	A magyar előidőkből; Egy ​asszonyi hajszál	Mór Jókai	hu	h
-72845	Csak egy asszony!: regény	Lajos Tolnai	hu	
-76726	Magyar könyv: Egy csapat elbeszélés	Ernő Szép	hu	y
-77489	Egy, kettő, három: Vígjáték egy felvonásban	Ferenc Molnár	hu	
-56377	Egy magyar nábob (1. rész)	Mór Jókai	hu	
-56378	Egy magyar nábob (2. rész)	Mór Jókai	hu	
-72458	Emberek útja: Egy csavargó jegyzeteiből	Waldemar Bonsels	hu	
-56740	Még egy csokrot: Elbeszélések	Mór Jókai	hu	hy
-62929	Egy barátságos ház története: Regény	Károly Lovik	hu	
-73939	Lila ákác: Egy fővárosi fiatalember regénye	Ernő Szép	hu	
-56649	Egy játékos, a ki nyer: Regény	Mór Jókai	hu	h
-66214	De kár megvénülni! Regény egy vén öcsém-uram élményei után	Mór Jókai	hu	u
-65788	Egy hirhedett kalandor a tizenhetedik századból	Mór Jókai	hu	ah
-42465	Vidéki hirek, és más elbeszélések	Zsigmond Móricz	hu	y
-42264	Magyarok: Elbeszélések	Zsigmond Móricz	hu	y
-68934	A fáklya	Zsigmond Móricz	hu	
-67140	Légy jó mindhalálig	Zsigmond Móricz	hu	c
-69380	Zord idő (1. kötet): Regény három részben	Zsigmond Kemény	hu	h
-74073	Vérben, vasban: Kis képek a nagy háboruból (inter arma)	Zsigmond Móricz	hu	hz
-76118	Szegény emberek	Zsigmond Móricz	hu	y
-69381	Zord idő (2. kötet): Regény három részben	Zsigmond Kemény	hu	h
-68795	Mese a zöld füvön: Elbeszélések	Zsigmond Móricz	hu	y
-75636	Nem élhetek muzsikaszó nélkül	Zsigmond Móricz	hu	
-68427	A pénz legendája; Gányó Julcsa	Zsigmond Justh	hu	
-66842	Szerelem (2. kötet): Móricz Zsigmond egyfelvonásosai	Zsigmond Móricz	hu	d
-68979	A rajongók (1. kötet): Regény	Zsigmond Kemény	hu	h
-69155	Sárarany	Zsigmond Móricz	hu	
-68431	Fuimus	Zsigmond Justh	hu	
-61757	Tündérkert: Szépasszonyok hosszú farsangja	Zsigmond Móricz	hu	h
-68980	A rajongók (2. kötet): Regény	Zsigmond Kemény	hu	
-62674	Sári biró: Vigjáték	Zsigmond Móricz	hu	+du
-66841	Szerelem (1. kötet): Móricz Zsigmond egyfelvonásosai	Zsigmond Móricz	hu	du
-70786	Hét krajczár: Elbeszélések	Zsigmond Móricz	hu	y
-63215	Az erkölcsi világ	Zsigmond Bodnár	hu	q
-66241	Elbeszélések	Zsigmond Sebők	hu	y
-63291	Az erkölcsi törvény alkalmazása	Zsigmond Bodnár	hu	q
-17023	Apô-Apô (Zarzuela) at Kung Sinong Apô-Apô (Kasaysayan)	Pantaleón S. Lopez	tl	d
-18887	Si Rizal at ang mga Diwata: Zarzuelang Tagalog na may Dalawang Yugto	Jose N. Sevilla	tl	bd
-27653	Historiallinen lukukirja: Vanha ja Keski-aika	Otto Sjögren	fi	h
-52475	Hjertesår och Hjertebalsam, eller Den dygdiges Seger öfver Ödet och Döden	Adolph Ivar Arwidsson	sv	+dl
-20572	Marie Claire	Marguerite Audoux		+
-75719	Marie-Claire: roman	Marguerite Audoux	fr	
-58501	L'Atelier de Marie-Claire	Marguerite Audoux	fr	
-65217	Marie-Claire: Romaani	Marguerite Audoux	fi	
-37250	Caybigan	James Hopper		
-31808	Σαικσπείρου Τραγωδίαι : Μέρος Α'. Ρωμαίος και Ιουλιέτα	William Shakespeare	el	d
-32305	Σαικσπήρου Δράματα, Ο Βασιλιάς Ληρ	William Shakespeare	el	d
-75058	Viimeinen tsaaritar: Romaani nykyajalta	Gertrud von Brockdorff	fi	!h
-76312	Viimeinen tsaaritar: Venäjän keisarinnan Aleksandran tarina	Vladimir Poliakoff	fi	bh
-59871	Suomalaisia keskiajan tutkimuksia: Veroja, laitoksia, virkamiehiä	Väinö Voionmaa	fi	h
-49768	Erämiehet: Historiallinen kertomus Pirkkalanpohjasta	Väinö Voionmaa	fi	ah
-59915	Suomi Jäämerellä	Väinö Voionmaa	fi	h
-71007	Kesämatkoilla kanootissa	August Ramsay	fi	at
-76366	Kylmä sydän	Wilhelm Hauff	fi	cfv
+25492	How Private George W. Peck Put Down the Rebellion	George W. Peck		huz	4
+17049	"Old Put" the patriot	Frederick A. Ober		bhz	
+2497	Put Yourself in His Place	Charles Reade		+	
+75564	The puzzle of life and how it has been put together: A short history of the formation of the earth, with its…	Arthur Nicols		cs	2
+10878	The Mule: A Treatise on the Breeding, Training, and Uses to Which He May Be Put	Harvey Riley		hnsz	
+78979	The man who put out the sun	Murray Leinster		!	
+66034	The School-Girls in Number 40; or, Principle Put to the Test			+c	
+20917	The Cultivation of The Native Grape, and Manufacture of American Wines	George Husmann		ks	
+59503	Home Manufacture and Use of Unfermented Grape Juice	George C. Husmann		k	
+4125	Diary of Samuel Pepys — Complete 1660 N.S.	Samuel Pepys		bh	
+4124	Diary of Samuel Pepys — Volume 08: October/November/December 1660	Samuel Pepys		+bh	
+14380	The Life of John Milton, Volume 5 (of 7), 1654-1660	David Masson		bh	
+55405	Ireland under the Stuarts and During the Interregnum, Vol. 3 (of 3), 1660-1690	Richard Bagwell		h	
+53916	Ireland under the Stuarts and During the Interregnum, Vol. 2 (of 3), 1642-1660	Richard Bagwell		hz	
+51561	Puritanism and Liberty (1603-1660)			h	
+29348	Virginia Under Charles I And Cromwell, 1625-1660	Wilcomb E. Washburn		h	
+52046	A Constitution in Making (1660-1714)			h	
+32172	Children's Stories in American Literature, 1660-1860	Henrietta Christian Wright		ch	
+4118	Diary of Samuel Pepys — Volume 02: January 1659-1660	Samuel Pepys		bh	
+4126	Diary of Samuel Pepys — Volume 09: January/February/March 1660-61	Samuel Pepys		+bh	
+4122	Diary of Samuel Pepys — Volume 06: June/July 1660	Samuel Pepys		+bh	
+4123	Diary of Samuel Pepys — Volume 07: August/September 1660	Samuel Pepys		+bh	
+4121	Diary of Samuel Pepys — Volume 05: May 1660	Samuel Pepys		bh	
+4119	Diary of Samuel Pepys — Volume 03: February 1659-1660	Samuel Pepys		+bh	
+4120	Diary of Samuel Pepys — Volume 04: March/April 1659-1660	Samuel Pepys		+bh	
+68901	Professoreita ja ylioppilaita: Kertomus Turusta 1660 vaiheilta	Rafaël Hertzberg	fi	h	
+61931	Narrative of the Most Extraordinary and Distressing Shipwreck of the Whale-ship Essex, of Nantucket;	Owen Chase		abh	
+27522	Virginia of Elk Creek Valley	Mary Ellen Chase		+!a	
+47928	Time Telling through the Ages	Harry Chase Brearley		h	5
+38981	The Chase of the Golden Plate	Jacques Futrelle		ae	
+49632	The Love Chase	Felix Grendon		!	
+10587	The Poetical Works of Addison; Gay's Fables; and Somerville's Chase	Joseph Addison and others		o	
+53361	Patsy Carroll Under Southern Skies	Josephine Chase		+ac	
+47237	Sybil Chase; or, The Valley Ranche: A Tale of California Life	Ann S. Stephens		h	
+17400	The Wright's Chaste Wife	Adam	enm	+o	
+3711	The Relics of General Chasse: A Tale of Antwerp	Anthony Trollope		hu	
+20472	Grace Harlowe's Plebe Year at High School	Josephine Chase		+c	
+54725	A Butterfly Chase	P.-J. Stahl		+ac	2
+4940	Grace Harlowe's Senior Year at High School	Josephine Chase		+c	
+17988	Grace Harlowe's First Year at Overton College	Josephine Chase		+c	
+53213	Marjorie Dean, Marvelous Manager	Josephine Chase		+c	
+50105	Grace Harlowe's Overland Riders on the Old Apache Trail	Josephine Chase		+a	
+40349	The Chase of the Ruby	Richard Marsh		+e	
+45989	Grace Harlowe's Overland Riders in the High Sierras	Josephine Chase		+ac	
+52328	The Royal Road to Health; or, the Secret of Health Without Drugs	Chas. A. Tyrrell			2
+23644	Marjorie Dean, High School Freshman	Josephine Chase		+c	
+50355	Titan of Chasms: The Grand Canyon of Arizona	C. A. Higgins and others		ahst	2
+42287	The Girl from the Big Horn Country	Mary Ellen Chase		+!	
+46027	The Khaki Boys at Camp Sterling; Or, Training for the Big Fight in France	Josephine Chase		+a	
+51508	The Chasers	Daniel F. Galouye		+!x	
+42019	Motor Boat Boys' River Chase; or, Six Chums Afloat and Ashore	Louis Arundel		ac	
+69965	Horrors of vaccination exposed and illustrated	Chas. M. Higgins		h	5
+20342	Grace Harlowe's Problem	Josephine Chase		+c	
+9901	Grace Harlowe's Return to Overton Campus	Josephine Chase		+c	
+20341	Grace Harlowe's Overland Riders in the Great North Woods	Josephine Chase		+ac	
+27985	Marjorie Dean, High School Sophomore	Josephine Chase		+c	
+20471	Grace Harlowe's Golden Summer	Josephine Chase		+	
+9826	Homeward Bound; Or, the Chase: A Tale of the Sea	James Fenimore Cooper		a	
+41423	The Cubies' ABC	Mary Chase Mills Lyall		ju	2
+16210	La chasse galerie: Légendes Canadiennes	Honoré Beaugrand	fr	afuvy	
+20474	Grace Harlowe's Fourth Year at Overton College	Josephine Chase		c	
+17811	Grace Harlowe's Junior Year at High School	Josephine Chase		+c	
+62333	The Norwich Directory; or, Gentlemen and Tradesmen's Assistant [1783]	William Chase			
+35904	The Five Arrows	Allan Chase		+!h	
+15344	Grace Harlowe's Sophomore Year at High School	Josephine Chase		+c	
+53987	Marjorie Dean Macy's Hamilton Colony	Josephine Chase		+cl	
+5875	The Rover Boys on the Ocean; Or, A chase for a fortune	Edward Stratemeyer		+ac	
+10317	Betty Gordon at Boarding School; Or, The Treasure of Indian Chasm	Alice B. Emerson		+ac	
+20473	Grace Harlowe's Third Year at Overton College	Josephine Chase		+c	
+45629	The Sky Pilot's Great Chase; Or, Jack Ralston's Dead Stick Landing	Ambrose Newcomb		a	
+53440	Marjorie Dean's Romance	Josephine Chase		+l	
+51697	Grace Harlowe with the American Army on the Rhine	Josephine Chase		+ahz	
+49736	The Khaki Boys Fighting to Win; or, Smashing the German Lines	Josephine Chase		+ah	
+53637	Marjorie Dean Macy	Josephine Chase		l	
+48653	The Khaki Boys at the Front; or, Shoulder to Shoulder in the Trenches	Josephine Chase		+ah	
+20405	Grace Harlowe's Overland Riders Among the Kentucky Mountaineers	Josephine Chase		+a	
+45627	Wings Over the Rockies; Or, Jack Ralston's New Cloud Chaser	Ambrose Newcomb		a	
+52626	Marjorie Dean at Hamilton Arms	Josephine Chase		c	
+6858	Grace Harlowe's Second Year at Overton College	Josephine Chase		+c	
+23262	Chasing the Sun	R. M. Ballantyne		a	
+10682	Les chasseurs de chevelures	Mayne Reid	fr	+a	
+14397	Le roman de Miraut - Chien de chasse	Louis Pergaud	fr	u	
+51006	Obil, Keeper of Camels: being the parable of the man whom the disciples saw casting out devils	Lucia Chase Bell		+r	
+46179	Two years and four months in a lunatic asylum: from August 20th, 1863 to December 20th, 1865	Hiram Chase		bp	
+2379	Chastelard, a Tragedy	Algernon Charles Swinburne		+d	
+12199	The Chase of Saint-Castin and Other Stories of the French in the New World	Mary Hartwell Catherwood		+hy	
+36823	Marjorie Dean, High School Junior	Josephine Chase		+c	
+37176	Marjorie Dean, College Junior	Josephine Chase		+c	
+12957	The Khaki Boys over the Top; Or, Doing and Daring for Uncle Sam	Josephine Chase		+ahz	
+51686	Marjorie Dean, Post-Graduate	Josephine Chase		+l	
+39067	Horace Chase	Constance Fenimore Woolson		+	
+78424	The art of narration	Mary Ellen Chase and Frances Kelley Del Plaine		!	
+5404	Grace Harlowe's Overland Riders on the Great American Desert	Josephine Chase		+ac	
+44162	Le miroir de mort	Georges Chastellain	fr	o	
+62743	Grace Harlowe's Overland Riders at Circle O Ranch	Josephine Chase		+acu	
+35287	Awd Isaac, The Steeple Chase, and Other Poems	John Castillo		+or	
+9063	The Penance of Magdalena and Other Tales of the California Missions	J. Smeaton Chase		hy	
+71644	The chase: a poem	William Somerville		o	4
+67834	The Adam Chaser	B. M. Bower		a	
+36851	Marjorie Dean, College Freshman	Josephine Chase		+c	
+19165	Eulogy on Chief-Justice Chase	William Maxwell Evarts		bh	
+36906	Marjorie Dean, College Senior	Josephine Chase		+c	
+12123	Bill's Paper Chase	W. W. Jacobs		+uy	
+36325	Marjorie Dean, High School Senior	Josephine Chase		c	
+3539	The Love-chase	James Sheridan Knowles		+dlu	
+6735	Over the Border: Acadia, the Home of "Evangeline"	Eliza B. Chase		ht	
+27844	La chasse aux lions	Alfred Assollant	fr	+au	
+58324	Chaste as Ice, Pure as Snow: A Novel	C. Despard			
+26892	Chasing an Iron Horse; Or, A Boy's Adventures in the Civil War	Edward Robins		+ach	
+64534	On the Brink of a Chasm: A record of plot and passion	L. T. Meade		+l	
+75025	Les chasseurs de loups	James Oliver Curwood	fr	a	
+63483	Frank Merriwell's Chase; Or, Exciting Times Afloat	Burt L. Standish		+a	
+62946	Grace Harlowe's Overland Riders on the Lost River Trail	Josephine Chase		+ac	
+65311	The Chaste Diana	L. Adams Beck		+hl	
+70325	Mary Christmas	Mary Ellen Chase		!	
+74927	Du Cameroun au Caire par le désert de Libye: chasses au Tchad	Bruneau de Laborie	fr	t	5
+37273	Plaidoyer de M. Freydier contre l'introduction des cadenas et ceintures de chasteté, précédé d'une notice…	Monsieur Freydier	fr	h	
+15555	La chasse à l'oppossum		fr	a	
+75252	La conqueste du chasteau d'amours conquestee par l'umilité du beau doulx		fr	fhv	
+64838	Le vœu d'être chaste: roman	Emile Pouvillon	fr	+r	
+57996	Grace Harlowe's Overland Riders in the Yellowstone National Park	Josephine Chase		+ac	
+17240	Le chasseur d'ours	Charles Buet	fr	afuv	
+28646	Solar Stiff	Chas. A. Stopher		uxy	
+59602	The Chasm	Bryce Walton		+!x	
+63250	Across the Chasm	Julia Magruder			
+57456	The Sufferings and Escape of Capt. Chas. H. Brown From an Awful Imprisonment by Chilian Convicts	Charles H. Brown		abh	
+58069	Les chasseurs mexicains: Scènes de la vie mexicaine	Gustave Aimard	fr	h	
+79015	The heart of an orphan	Amanda Mathews Chase			2
+17963	Le chasseur noir	H. Emile Chevalier	fr	+a	
+70201	Chasseurs de nomades	Émile Zavie	fr	+	
+77395	Virginie de Leyva: ou intérieur d'un couvent de femmes en Italie au commencement du dix-septième siècle	Philarète Chasles	fr		
+350	Fanny Herself	Edna Ferber		+!	
+61686	So Big	Edna Ferber		+!	
+352	Buttered Side Down: Stories	Edna Ferber		+!y	
+453	Emma McChesney and Co.	Edna Ferber		+!il	
+11395	Cheerful—By Request	Edna Ferber		+!	
+20419	Gigolo	Edna Ferber		+!	
+6016	Roast Beef, Medium: The Business Adventures of Emma McChesney	Edna Ferber		+!u	
+489	One Basket	Edna Ferber		+!y	
+14714	Half Portions	Edna Ferber		+!	
+67123	Show Boat	Edna Ferber		+!l	
+12677	Personality Plus: Some Experiences of Emma McChesney and Her Son, Jock	Edna Ferber		+!	
+7899	The Radio Boys' First Wireless; Or, Winning the Ferberton Prize	Allen Chapman		+!ac	
+75334	The girls	Edna Ferber		+!	
+77114	Noin suuri: Romaani	Edna Ferber	fi	!	
+34049	The settlement of Illinois, 1778-1830	Arthur Clinton Boggess		h	
+38659	The Harlot's Progress (1733), The Rake's Progress (Ms., ca. 1778-1780)	Theophilus Cibber		d	
+34864	The Boys of Old Monmouth: A Story of Washington's Campaign in New Jersey in 1778	Everett T. Tomlinson		h	
+36204	Diary of Ezra Green, M.D. from November 1, 1777, to September 27, 1778	Ezra Green		bhz	
+43175	Ugo Foscolo (1778-1827)	Giuseppe Chiarini	it	b	
+70220	Mary Derwent: a tale of Wyoming and Mohawk Valleys in 1778	Ann S. Stephens		h	2
+68111	Dagboek eener reize ter walvisch- en robbenvangst, in de jaren 1777 en 1778 door Hidde Dirks Kat	Hidde Dirks Kat	nl	abht	
+22717	Lundy's Lane, and Other Poems	Duncan Campbell Scott		o	
+50154	Contes de lundi	Alphonse Daudet	fr	y	
+53770	Hymnological Studies	Matthew Nathanael Lundquist		!hjr	
+48676	Den bergtagna: En kärlekens tragedi	Victoria Benedictsson and Axel Lundegård	sv	+	
+75768	Alexander Balfour: a memoir	R. H. Lundie		b	
+44999	Äiti	Victoria Benedictsson and Axel Lundegård	fi		
+34208	The Law of Hemlock Mountain	Hugh Lundsford		!el	
+15703	Modern: En Berättelse	Victoria Benedictsson and Axel Lundegård	sv	+	
+51504	Kepponen: Huvinäytelmä kahdessa näytöksessä	Ernst Lundquist	fi	du	
+50288	Rauhaton yö: Huvinäytelmä yhdessä näytöksessä	Isidor Lundström	fi	dlu	
+28321	L'undecimo comandamento: Romanzo	Anton Giulio Barrili	it		
+15821	Elsa Finne I-II	Axel Lundegård	sv	+	
+72634	Haaveilua	Marianne Lundegård-Hagberg	fi		
+27054	Sihteeri Lundbergin häät: Kertomus kansan elämästä	Maximilian Axelson	fi	h	
+72032	China under the Empress Dowager: Being the history of the life and times of Tzŭ Hsi	J. O. P. Bland and E. Backhouse		bh	3
+63958	Lao-tzu, A Study in Chinese Philosophy	Thomas Watters		qr	
+39762	Etymologisches Wörterbuch der deutschen Seemannssprache	Gustav Goedel	de		
+11208	De legende en de heldhaftige, vroolijke en roemrijke daden van Uilenspiegel en Lamme Goedzak in Vlaanderenland…	Charles de Coster	nl	hu	3
+11430	Goede Vaêr Tromp	Pieter Louwerse	nl	+hz	
+68862	Tyll Ulenspiegel und Lamm Goedzak: Legende von ihren heroischen, lustigen und ruhmreichen Abenteuern im Lande…	Charles de Coster	de	+fhv	
+78680	Lord Lister No. 0046: Vereeniging ter bevordering der goede zeden	Kurt Matull and Theo von Blankensee	nl		
+27529	The peace negotiations between the governments of the South African Republic and the Orange Free State, and…	J. D. Kestell and D. E. van Velden		hz	
+10444	The Peace Negotiations: A Personal Narrative	Robert Lansing		bh	
+68987	On the manner of negotiating with princes	Monsieur de Callières		!h	
+40381	Vistas in Sicily	Arthur Stanley Riggs		t	8
+42806	Mary and I: Forty Years with the Sioux	Stephen Return Riggs		bh	
+51298	The Valuation of Public Service Corporation Property	Henry Earle Riggs		i	
+54945	All Taut; or, Rigging the boat	Oliver Optic		ac	
+70780	Big lake: A tragedy in two parts	Lynn Riggs		+d	
+70360	"A Cathcart or a Riggs?"	Roy Norton		y	
+48135	Théâtre de Hrotsvitha	Hrotsvitha	fr	dh	
+59770	The Plays of Roswitha	Hrotsvitha		+!dh	
+46670	Holinshed's Chronicles, vol. 2 of 6, slice 11 of 12: England, 1327-1377, Edward III	Raphael Holinshed		h	
+46669	Holinshed's Chronicles, vol. 2 of 6, slice 10 of 12: England, 1307-1327, Edward II	Raphael Holinshed		h	
+43324	Csongrádmegyei gyüjtés; Magyar népköltési gyüjtemény 2. kötet	Károly Török	hu	fov	
+73909	Egy gazdátlan csónak története: Regény	Ferenc Molnár	hu		
+40330	Inchbracken: The Story of a Fama Clamosa	Robert Cleland		h	2
+38673	Édes anyaföldem! : Egy nép s egy ember története (2. kötet)	Elek Benedek	hu		
+38641	Édes anyaföldem! : Egy nép s egy ember története (1. kötet)	Elek Benedek	hu	bh	
+69231	Egy naplopó tünődései	Jerome K. Jerome	hu	u	
+55711	Egy az Isten (1. rész)	Mór Jókai	hu	h	
+55712	Egy az Isten (2. rész)	Mór Jókai	hu		
+70712	Egy haditudósító emlékei: 1914 november - 1915 november	Ferenc Molnár	hu	hz	
+67540	Egy mérnök regénye	Albert Pálffy	hu		4
+73823	Liliom: Egy csirkefogó élete és halála	Ferenc Molnár	hu	+d	
+75088	Eros és az evangéliumok: Egy csavargó följegyzéseiből	Waldemar Bonsels	hu		
+66939	Egy magános sétáló álmodozásai	Jean-Jacques Rousseau	hu	q	
+75082	Egy pesti leány története	Ferenc Molnár	hu		
+68863	N. N. (Egy szerelem-gyermek): Regényke	Gyula Krúdy	hu		
+65694	Egy év történelem: Jegyzetek 1914 tavaszától 1915 nyaráig	Ignotus	hu	hz	
+68537	Egy régi udvarház utolsó gazdája; Nők a tükör előtt; A vén szinész	Pál Gyulai	hu		2
+61680	A magyar előidőkből; Egy ​asszonyi hajszál	Mór Jókai	hu	h	
+72845	Csak egy asszony!: regény	Lajos Tolnai	hu		
+76726	Magyar könyv: Egy csapat elbeszélés	Ernő Szép	hu	y	
+77489	Egy, kettő, három: Vígjáték egy felvonásban	Ferenc Molnár	hu		
+56377	Egy magyar nábob (1. rész)	Mór Jókai	hu		
+56378	Egy magyar nábob (2. rész)	Mór Jókai	hu		
+72458	Emberek útja: Egy csavargó jegyzeteiből	Waldemar Bonsels	hu		
+56740	Még egy csokrot: Elbeszélések	Mór Jókai	hu	hy	
+62929	Egy barátságos ház története: Regény	Károly Lovik	hu		
+73939	Lila ákác: Egy fővárosi fiatalember regénye	Ernő Szép	hu		
+56649	Egy játékos, a ki nyer: Regény	Mór Jókai	hu	h	
+66214	De kár megvénülni! Regény egy vén öcsém-uram élményei után	Mór Jókai	hu	u	
+65788	Egy hirhedett kalandor a tizenhetedik századból	Mór Jókai	hu	ah	
+42465	Vidéki hirek, és más elbeszélések	Zsigmond Móricz	hu	y	
+42264	Magyarok: Elbeszélések	Zsigmond Móricz	hu	y	
+68934	A fáklya	Zsigmond Móricz	hu		
+67140	Légy jó mindhalálig	Zsigmond Móricz	hu	c	
+69380	Zord idő (1. kötet): Regény három részben	Zsigmond Kemény	hu	h	3
+74073	Vérben, vasban: Kis képek a nagy háboruból (inter arma)	Zsigmond Móricz	hu	hz	2
+76118	Szegény emberek	Zsigmond Móricz	hu	y	
+69381	Zord idő (2. kötet): Regény három részben	Zsigmond Kemény	hu	h	
+68795	Mese a zöld füvön: Elbeszélések	Zsigmond Móricz	hu	y	
+75636	Nem élhetek muzsikaszó nélkül	Zsigmond Móricz	hu		
+68427	A pénz legendája; Gányó Julcsa	Zsigmond Justh	hu		3
+66842	Szerelem (2. kötet): Móricz Zsigmond egyfelvonásosai	Zsigmond Móricz	hu	d	
+68979	A rajongók (1. kötet): Regény	Zsigmond Kemény	hu	h	2
+69155	Sárarany	Zsigmond Móricz	hu		
+68431	Fuimus	Zsigmond Justh	hu		3
+61757	Tündérkert: Szépasszonyok hosszú farsangja	Zsigmond Móricz	hu	h	
+68980	A rajongók (2. kötet): Regény	Zsigmond Kemény	hu		2
+62674	Sári biró: Vigjáték	Zsigmond Móricz	hu	+du	
+66841	Szerelem (1. kötet): Móricz Zsigmond egyfelvonásosai	Zsigmond Móricz	hu	du	
+70786	Hét krajczár: Elbeszélések	Zsigmond Móricz	hu	y	
+63215	Az erkölcsi világ	Zsigmond Bodnár	hu	q	
+66241	Elbeszélések	Zsigmond Sebők	hu	y	
+63291	Az erkölcsi törvény alkalmazása	Zsigmond Bodnár	hu	q	
+17023	Apô-Apô (Zarzuela) at Kung Sinong Apô-Apô (Kasaysayan)	Pantaleón S. Lopez	tl	d	
+18887	Si Rizal at ang mga Diwata: Zarzuelang Tagalog na may Dalawang Yugto	Jose N. Sevilla	tl	bd	
+27653	Historiallinen lukukirja: Vanha ja Keski-aika	Otto Sjögren	fi	h	4
+52475	Hjertesår och Hjertebalsam, eller Den dygdiges Seger öfver Ödet och Döden	Adolph Ivar Arwidsson	sv	+dl	
+20572	Marie Claire	Marguerite Audoux		+	
+75719	Marie-Claire: roman	Marguerite Audoux	fr		
+58501	L'Atelier de Marie-Claire	Marguerite Audoux	fr		
+65217	Marie-Claire: Romaani	Marguerite Audoux	fi		
+37250	Caybigan	James Hopper			
+31808	Σαικσπείρου Τραγωδίαι : Μέρος Α'. Ρωμαίος και Ιουλιέτα	William Shakespeare	el	d	
+32305	Σαικσπήρου Δράματα, Ο Βασιλιάς Ληρ	William Shakespeare	el	d	
+75058	Viimeinen tsaaritar: Romaani nykyajalta	Gertrud von Brockdorff	fi	!h	
+76312	Viimeinen tsaaritar: Venäjän keisarinnan Aleksandran tarina	Vladimir Poliakoff	fi	bh	
+59871	Suomalaisia keskiajan tutkimuksia: Veroja, laitoksia, virkamiehiä	Väinö Voionmaa	fi	h	
+49768	Erämiehet: Historiallinen kertomus Pirkkalanpohjasta	Väinö Voionmaa	fi	ah	
+59915	Suomi Jäämerellä	Väinö Voionmaa	fi	h	
+71007	Kesämatkoilla kanootissa	August Ramsay	fi	at	
+76366	Kylmä sydän	Wilhelm Hauff	fi	cfv	

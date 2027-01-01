@@ -2,459 +2,459 @@ lets-read/f2112817-66e1-4c59-a643-18e2e7681819	Small Lights	Let’s Read		+A		ht
 lets-read/de4d602f-c4b1-489a-9551-7e740f40c9b2	I Can Do a Small Action	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/de4d602f-c4b1-489a-9551-7e740f40c9b2/Ha’u-Bele-Halo-Asaun-Ki’ik-Ida_eng_PORTRAIT_V12024.04.03T094704+0000.pdf	https://letsread-images.hamropatro.com/sZXpyHVaEYYMkyi33MlZsh4ds50=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/18e8eb9d-f51c-422b-81c1-2c4638b354fe.jpg
 lets-read/29ad9c93-5064-47cf-b42b-771240b3e7cc	Small and Big	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/29ad9c93-5064-47cf-b42b-771240b3e7cc/តូចធំ_eng_PORTRAIT_V12024.04.02T180309+0000.pdf	https://letsread-images.hamropatro.com/A3ffV0g15TtL0luyy3jQn65MfnY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/3b354312-8fa6-48e1-81c8-b41df3208c35.png
 lets-read/660caa0a-e021-438d-8e75-82bc4373fc4c	Too Big, Too Small	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/660caa0a-e021-438d-8e75-82bc4373fc4c/Too-Big,-Too-Small_eng_PORTRAIT_V12024.04.03T175639+0000.pdf	https://letsread-images.hamropatro.com/Dflye48kKnQKfBW6kEkSXcj4S2Y=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/854c6eb7-85ac-4397-9190-8933c24513d7.jpeg
-4599	The Small House at Allington	Anthony Trollope		+l
-26115	A Small Boy and Others	Henry James		b
-65909	A Smaller Dictionary of Greek and Roman Antiquities	William Smith		h
-273	The Smalcald Articles	Martin Luther		hr
-54051	The Book of the Sailboat: How to rig, sail and handle small boats	A. Hyatt Verrill		
-12135	The Art of Fencing; Or, The Use of the Small Sword	maître d'armes Labat		
-51245	Journal of Small Things	Helen Mackay		+!
-2096	A Smaller History of Greece: from the Earliest Times to the Roman Conquest	William Smith		h
-51205	Bennett's Small House Catalog, 1920	Inc. Ray H. Bennett Lumber Co.		j
-19694	A Smaller History of Rome	William Smith and Eugene Lawrence		h
-1670	Luther's Little Instruction Book: The Small Catechism of Martin Luther	Martin Luther		+hr
-61880	The Construction of the Small House	H. Vandervoort Walsh		hj
-67482	A Handbook of Cookery for a Small House	Jessie Conrad		k
-25650	All About the Little Small Red Hen			+c
-45044	The Great Small Cat, and Others: Seven Tales	May E. Southworth		fy
-55001	In a Toy Shop: A Christmas Play for Small Children	Effa E. Preston		+!cd
-52103	Lays of ancient babyland: to which are added divers small histories not known to the ancients	Richard Trott Fisher		+cfov
-33323	Small gardens, and how to make the most of them	Violet Purton Biddle		n
-53465	Lessons in the Small Catechism of Dr. Martin Luther	George Mezger and Martin Luther		+r
-37842	Small Horses in Warfare	Walter Gilbey		hnz
-72960	Shipwrecks on Cape Cod: the story of a few of the many hundred shipwrecks which have occurred on Cape Cod	Isaac M. Small		h
-9912	An Explanation of Luther's Small Catechism	Martin Luther and Joseph Stump		+r
-43094	Thy Sea is Great, Our Boats are Small, and Other Hymns of To-Day	Henry Van Dyke		or
-58797	David Crockett: scout, small boy, pilgrim, mountaineer, soldier, bear-hunter, and Congressman, defender of the…	Charles Fletcher Allen		bh
-61959	Anglo-American Memories	George W. Smalley		bh
-49242	A Practical Treatise on Smallpox	George Henry Fox		
-45838	The A B C of Cooking: for men with no experience of cooking on small boats, patrol boats, in camps, on…	Adeline Balch Coit		+k
-11193	Elegies and Other Small Poems	Matilda Betham		o
-6117	Success with Small Fruits	Edward Payson Roe		n
-36081	Luther's Small Catechism Explained in Questions and Answers	Harald Ulrik Sverdrup		+r
-70041	The small bachelor	P. G. Wodehouse		+!lu
-52722	An account of the manner of inoculating for the small pox in the East Indies	J. Z. Holwell		hs
-11435	Small Means and Great Ends			cr
-34021	Small Souls	Louis Couperus		+
-29404	The Very Small Person	Annie Hamilton Donnell		+c
-49840	The Present Method of Inoculating for the Small-Pox	Thomas Dimsdale		hs
-62990	Islam	Annie H. Small		hr
-26551	Government Documents in Small Libraries	Charles Wells Reeder		
-76869	Buddhism	Annie H. Small		qr
-49475	An Estimate of the True Value of Vaccination as a Security Against Small Pox	T. M. Greenhow		hs
-29308	Small World	William F. Nolan		+!x
-58726	Small Talk at Wreyland. First Series	Cecil Torr		h
-28437	It's a Small Solar System	Allan Howard		!x
-61698	The Girl from Infinite Smallness	Ray Cummings		+!x
-76537	Plays for small stages	Mary Aldis		+d
-62219	The Day of Small Things	Anne Manning		
-71267	How to conduct a small mail order business	W. E. Skinner		i
-72496	The small bears	Gene L. Henderson		x
-63610	Speeches at the Constitutional Convention	Robert Smalls		h
-72347	Small voice, big man	Stewart Pierce Brown		+j
-32079	The Small World of M-75	Ed M. Clinton		!x
-58727	Small Talk at Wreyland. Second Series	Cecil Torr		h
-58728	Small Talk at Wreyland. Third Series	Cecil Torr		h
-77302	Tommy's Thanksgiving dinner: a play for small actors	Mary Taylor Cornish		
+4599	The Small House at Allington	Anthony Trollope		+l	19
+26115	A Small Boy and Others	Henry James		b	
+65909	A Smaller Dictionary of Greek and Roman Antiquities	William Smith		h	15
+273	The Smalcald Articles	Martin Luther		hr	
+54051	The Book of the Sailboat: How to rig, sail and handle small boats	A. Hyatt Verrill			
+12135	The Art of Fencing; Or, The Use of the Small Sword	maître d'armes Labat			
+51245	Journal of Small Things	Helen Mackay		+!	
+2096	A Smaller History of Greece: from the Earliest Times to the Roman Conquest	William Smith		h	
+51205	Bennett's Small House Catalog, 1920	Inc. Ray H. Bennett Lumber Co.		j	27
+19694	A Smaller History of Rome	William Smith and Eugene Lawrence		h	7
+1670	Luther's Little Instruction Book: The Small Catechism of Martin Luther	Martin Luther		+hr	
+61880	The Construction of the Small House	H. Vandervoort Walsh		hj	10
+67482	A Handbook of Cookery for a Small House	Jessie Conrad		k	
+25650	All About the Little Small Red Hen			+c	3
+45044	The Great Small Cat, and Others: Seven Tales	May E. Southworth		fy	
+55001	In a Toy Shop: A Christmas Play for Small Children	Effa E. Preston		+!cd	
+52103	Lays of ancient babyland: to which are added divers small histories not known to the ancients	Richard Trott Fisher		+cfov	
+33323	Small gardens, and how to make the most of them	Violet Purton Biddle		n	
+53465	Lessons in the Small Catechism of Dr. Martin Luther	George Mezger and Martin Luther		+r	
+37842	Small Horses in Warfare	Walter Gilbey		hnz	
+72960	Shipwrecks on Cape Cod: the story of a few of the many hundred shipwrecks which have occurred on Cape Cod	Isaac M. Small		h	6
+9912	An Explanation of Luther's Small Catechism	Martin Luther and Joseph Stump		+r	
+43094	Thy Sea is Great, Our Boats are Small, and Other Hymns of To-Day	Henry Van Dyke		or	
+58797	David Crockett: scout, small boy, pilgrim, mountaineer, soldier, bear-hunter, and Congressman, defender of the…	Charles Fletcher Allen		bh	
+61959	Anglo-American Memories	George W. Smalley		bh	
+49242	A Practical Treatise on Smallpox	George Henry Fox			
+45838	The A B C of Cooking: for men with no experience of cooking on small boats, patrol boats, in camps, on…	Adeline Balch Coit		+k	
+11193	Elegies and Other Small Poems	Matilda Betham		o	
+6117	Success with Small Fruits	Edward Payson Roe		n	
+36081	Luther's Small Catechism Explained in Questions and Answers	Harald Ulrik Sverdrup		+r	
+70041	The small bachelor	P. G. Wodehouse		+!lu	
+52722	An account of the manner of inoculating for the small pox in the East Indies	J. Z. Holwell		hs	
+11435	Small Means and Great Ends			cr	
+34021	Small Souls	Louis Couperus		+	
+29404	The Very Small Person	Annie Hamilton Donnell		+c	
+49840	The Present Method of Inoculating for the Small-Pox	Thomas Dimsdale		hs	
+62990	Islam	Annie H. Small		hr	
+26551	Government Documents in Small Libraries	Charles Wells Reeder			
+76869	Buddhism	Annie H. Small		qr	
+49475	An Estimate of the True Value of Vaccination as a Security Against Small Pox	T. M. Greenhow		hs	
+29308	Small World	William F. Nolan		+!x	
+58726	Small Talk at Wreyland. First Series	Cecil Torr		h	
+28437	It's a Small Solar System	Allan Howard		!x	
+61698	The Girl from Infinite Smallness	Ray Cummings		+!x	
+76537	Plays for small stages	Mary Aldis		+d	
+62219	The Day of Small Things	Anne Manning			
+71267	How to conduct a small mail order business	W. E. Skinner		i	
+72496	The small bears	Gene L. Henderson		x	
+63610	Speeches at the Constitutional Convention	Robert Smalls		h	
+72347	Small voice, big man	Stewart Pierce Brown		+j	
+32079	The Small World of M-75	Ed M. Clinton		!x	
+58727	Small Talk at Wreyland. Second Series	Cecil Torr		h	
+58728	Small Talk at Wreyland. Third Series	Cecil Torr		h	
+77302	Tommy's Thanksgiving dinner: a play for small actors	Mary Taylor Cornish			
 lets-read/34ef0b16-217a-4254-b25e-99114ba5393b	Too Much Noise	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/34ef0b16-217a-4254-b25e-99114ba5393b/Too-Much-Noise_eng_PORTRAIT_V12024.04.02T164120+0000.pdf	https://letsread-images.hamropatro.com/pW8eMMxEMpzylR3-Et3it03pSQ4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f9b61399-0021-4afa-8011-63dc926b6366.jpg
-21933	Much Darker Days	Andrew Lang		eu
-757	Fifty "Bab" Ballads: Much Sound and Little Sense	W. S. Gilbert		ou
-4512	Gardening without irrigation: or without much, anyway	Steve Solomon		n
-52101	Much Ado About Something	C. E. Lawrence		x
-55220	Five Acres Too Much	Robert Barnwell Roosevelt		u
-42768	Much Ado About Peter	Jean Webster		+lu
-60119	Isis very much unveiled, being the story of the great Mahatma hoax	Fydell Edmund Garrett		hqr
-73065	Too much progress for Piperock	W. C. Tuttle		+!u
-73613	How much Bolshevism is there in America?: Also a series of articles entitled "Russia from the inside"	Arno Dosch-Fleurot and Hector J. Boon		h
-75471	Rhoda's education: or, Too much of a good thing.	Lucy Ellen Guernsey		+c
-57801	Early Days in Fort Worth, Much of Which I saw and Part of Which I Was	B. B. Paddock		h
-71388	The man who talked too much	Roy Norton		+uy
+21933	Much Darker Days	Andrew Lang		eu	
+757	Fifty "Bab" Ballads: Much Sound and Little Sense	W. S. Gilbert		ou	
+4512	Gardening without irrigation: or without much, anyway	Steve Solomon		n	
+52101	Much Ado About Something	C. E. Lawrence		x	
+55220	Five Acres Too Much	Robert Barnwell Roosevelt		u	7
+42768	Much Ado About Peter	Jean Webster		+lu	
+60119	Isis very much unveiled, being the story of the great Mahatma hoax	Fydell Edmund Garrett		hqr	
+73065	Too much progress for Piperock	W. C. Tuttle		+!u	
+73613	How much Bolshevism is there in America?: Also a series of articles entitled "Russia from the inside"	Arno Dosch-Fleurot and Hector J. Boon		h	
+75471	Rhoda's education: or, Too much of a good thing.	Lucy Ellen Guernsey		+c	
+57801	Early Days in Fort Worth, Much of Which I saw and Part of Which I Was	B. B. Paddock		h	
+71388	The man who talked too much	Roy Norton		+uy	
 lets-read/e211c8bf-9d9e-4170-b376-a59e81a1eef0	Snail Speeds Up!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e211c8bf-9d9e-4170-b376-a59e81a1eef0/Snail-Speeds-Up!_eng_PORTRAIT_V12024.04.02T183046+0000.pdf	https://letsread-images.hamropatro.com/j_3WZrI9PqS_u3-0_trCxWGP2hY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/5888b170-de91-4f1a-8a2d-74978e62929b.png
-62754	Mussolini as revealed in his political speeches (November 1914-August 1923)	Benito Mussolini		h
-3286	Selections from the Speeches and Writings of Edmund Burke	Edmund Burke		q
-925	United States Presidents' Inaugural Speeches: From Washington to George W. Bush	United States. Presidents		h
-5655	Burke's Speech on Conciliation with America	Edmund Burke		h
-824	Speeches: Literary and Social	Charles Dickens		
-39355	Speeches against Catilina	Marcus Tullius Cicero		h
-2170	Miscellaneous Writings and Speeches — Volume 4	Thomas Babington Macaulay Macaulay		h
-12606	The Great Speeches and Orations of Daniel Webster	Daniel Webster and Edwin Percy Whipple		h
-18323	Model Speeches for Practise	Grenville Kleiser		
-3203	Moby Part of Speech List	Grady Ward		
-71798	Delight and power in speech: A universal dramatic reader; a new, complete and practical method of securing…	Leonard G. Nattkemper and George Wharton James		
-47364	Rustic Speech and Folk-Lore	Elizabeth Mary Wright		!fv
-44682	Speeches of Benjamin Harrison, Twenty-third President of the United States	Benjamin Harrison		bh
-7600	Select Speeches of Daniel Webster, 1817-1845	Daniel Webster		
-18823	Modern Eloquence: Vol II, After-Dinner Speeches E-O			u
-48364	Noted Speeches of Abraham Lincoln, Including the Lincoln-Douglas Debate	Abraham Lincoln		bh
-18422	Modern Eloquence: Vol III, After-Dinner Speeches P-Z			h
-2173	Thoughts on the Present Discontents, and Speeches	Edmund Burke		
-24903	Molly Brown's Senior Days	Nell Speed		+c
-2168	Miscellaneous Writings and Speeches — Volume 2	Thomas Babington Macaulay Macaulay		
-32848	Speeches and Addresses of H. R. H. the Prince of Wales: 1863-1888	Edward VII		h
-44289	An Outline of English Speech-craft	William Barnes		g
-5205	Speeches of the Hon. Jefferson Davis, of Mississippi; delivered during the summer of 1858.	Jefferson Davis		h
-40179	The Carter Girls' Week-End Camp	Nell Speed		+ac
-15254	Maxims and Opinions of Field-Marshal His Grace the Duke of Wellington, Selected From His Writings and Speeches…	Arthur Wellesley Wellington		bh
-10691	Select Speeches of Kossuth	Lajos Kossuth		h
-950	Tom Swift and His Electric Runabout; Or, The Speediest Car on the Road	Victor Appleton		+acx
-1663	Webster's Seventh of March Speech and the Secession Movement, 1850	Herbert Darling Foster		h
-54716	The Horse in America	John Gilmer Speed		hn
-68178	Joel Chandler Harris' life of Henry W. Grady including his writings and speeches			bh
-59110	Debs: His Life, Writings and Speeches, with a Department of Appreciations	Eugene V. Debs		bh
-12879	Voices for the Speechless			cno
-2169	Miscellaneous Writings and Speeches — Volume 3	Thomas Babington Macaulay Macaulay		bh
-13111	The Brain and the Voice in Speech and Song	F. W. Mott		jps
-25887	Lola: or, The thought and speech of animals	Henny Kindermann		fnp
-4983	Slips of speech: a helpful book for everyone who aspires to correct the everyday errors of speaking and…	John Hendricks Bechtel		
-40178	The Carter Girls' Mysterious Neighbors	Nell Speed		+c
-41194	The Speeches (In Full) of the Rt. Hon. W. E. Gladstone, M.P., and William O'Brien, M.P., on Home Rule…	W. E. Gladstone and William O'Brien		h
-2167	Miscellaneous Writings and Speeches — Volume 1	Thomas Babington Macaulay Macaulay		
-13112	Speeches from the Dock; Or, Protests of Irish Patriotism. Part I			h
-48863	The Motor Boat Club off Long Island; or, A Daring Marine Game at Racing Speed	H. Irving Hancock		+ac
-40177	The Carter Girls	Nell Speed		+
-47788	Motor Matt's Triumph; or, Three Speeds Forward	Stanley R. Matthews		+a
-70681	Slavery: letters and speeches	Horace Mann		hq
-32453	Molly Brown's Sophomore Days	Nell Speed		+ch
-36684	Molly Brown's Freshman Days	Nell Speed		+c
-49162	The Speedwell Boys and Their Ice Racer; Or, Lost in the Great Blizzard	Roy Rockwood		+ac
-36089	Back at School with the Tucker Twins	Nell Speed		cu
-61205	The Principal Speeches and Addresses of His Royal Highness the Prince Consort	Prince Consort Albert		h
-50282	The Speedwell Boys and Their Racing Auto; Or, A Run for the Golden Cup	Roy Rockwood		+ac
-36046	Vacation with the Tucker Twins	Nell Speed		cu
-58426	The Speeches & Table-Talk of the Prophet Mohammad	Prophet Muhammad		hr
-10990	Selected Speeches on British Foreign Policy 1738-1914			h
-36671	A House Party with the Tucker Twins	Nell Speed		+c
-64834	The Origin of Thought and Speech	M. Moncalm		q
-26501	Speeches of His Majesty Kamehameha IV. To the Hawaiian Legislature	Kamehameha IV		h
-36018	At Boarding School with the Tucker Twins	Nell Speed		c
-55128	Extempore Speech: How to Acquire and Practice It	William Pittenger		
-19407	Speed the plough: A comedy, in five acts; as performed at the Theatre Royal, Covent Garden	Thomas Morton		+du
-20632	Molly Brown's Orchard Home	Nell Speed		al
-34573	Speeches, Addresses, and Occasional Sermons, Volume 1 (of 3)	Theodore Parker		qr
-7080	Speeches on Questions of Public Policy, Volume 1	John Bright		h
-39003	Money: Speech of Hon. John P. Jones, of Nevada, on the Free Coinage of Silver; in the United States Senate…	John P. Jones		hi
-13987	Speech of John Hossack, Convicted of a Violation of the Fugitive Slave Law	John Hossack		hq
-34637	Speeches, Addresses, and Occasional Sermons, Volume 2 (of 3)	Theodore Parker		r
-15367	The magic speech flower; or, Little Luke and his animal friends	Melvin Hix		+cf
-10956	Indian speeches (1907-1909)	John Morley		h
-49353	Lives of Distinguished North Carolinians, with Illustrations and Speeches			bh
-34688	Speeches, Addresses, and Occasional Sermons, Volume 3 (of 3)	Theodore Parker		hqr
-36733	Molly Brown's College Friends	Nell Speed		+
-7212	Memories of Canada and Scotland — Speeches and Verses	John Douglas Sutherland Campbell Argyll		o
-8827	Weymouth New Testament in Modern Speech, Preface and Introductions	Richard Francis Weymouth		r
-13986	Speech of Mr. Cushing, of Massachusetts, on the Right of Petition,	Caleb Cushing		h
-50419	Exercises upon the Different Parts of Italian Speech, with References to Veneroni's Grammar	Ferdinando Bottarelli		
-8847	Weymouth New Testament in Modern Speech, James	Richard Francis Weymouth		r
-76623	The carnal god	John R. Speer and Carlisle Schnitzer		+!wxy
-72095	Marxism and Darwinism: Evidence, speeches, and papers in its favour	Anton Pannekoek		!qs
-30529	A Stake in the Land	Peter A. Speek		h
-36230	Molly Brown's Post-Graduate Days	Nell Speed		
-8833	Weymouth New Testament in Modern Speech, Romans	Richard Francis Weymouth		r
-25903	The Miscellaneous Writings and Speeches of Lord Macaulay	Thomas Babington Macaulay Macaulay		!
-75879	Essay and speech on Jewish disabilities	Thomas Babington Macaulay Macaulay		!hr
-61966	Abraham Lincoln's Lost Speech, May 29, 1856	Abraham Lincoln		h
-8852	Weymouth New Testament in Modern Speech, 3 John	Richard Francis Weymouth		+r
-33421	The Speech of Monkeys	R. L. Garner		s
-8828	Weymouth New Testament in Modern Speech, Matthew	Richard Francis Weymouth		+r
-32435	Every-Day Errors of Speech	L. P. Meredith		
-22532	Mary Louise and Josie O'Gorman	Emma Speed Sampson		+ce
-67953	Questions at Issue in Our English Speech	Edwin W. Bowen		
-36736	Molly Brown of Kentucky	Nell Speed		+z
-8829	Weymouth New Testament in Modern Speech, Mark	Richard Francis Weymouth		+r
-36717	Molly Brown's Junior Days	Nell Speed		+c
-58513	Mary Louise Adopts a Soldier	L. Frank Baum and Emma Speed Sampson		
-67403	The Stuff of Manhood: Some Needed Notes in American Character	Robert E. Speer		q
-36672	Tripping with the Tucker Twins	Nell Speed		c
-60196	Full Speed Ahead: Tales from the Log of a Correspondent with Our Navy	Henry Beston		!ahtz
-8848	Weymouth New Testament in Modern Speech, 1 Peter	Richard Francis Weymouth		r
-70523	Remarks on the speeches of William Paul Clerk, and John Hall of Otterburn, Esq: Executed at Tyburn for…	Daniel Defoe		h
-8851	Weymouth New Testament in Modern Speech, 2 John	Richard Francis Weymouth		+r
-8834	Weymouth New Testament in Modern Speech, 1 Corinthians	Richard Francis Weymouth		r
-28439	The Comings of Cousin Ann	Emma Speed Sampson		
-79022	Collected works of Padraic H. Pearse: political writings and speeches	Padraic Pearse		
-65670	Speech of the Right Honourable William Pitt, in the House of Commons, Thursday, January 31, 1799	William Pitt		h
-8831	Weymouth New Testament in Modern Speech, John	Richard Francis Weymouth		+r
-8838	Weymouth New Testament in Modern Speech, Philippians	Richard Francis Weymouth		r
-8849	Weymouth New Testament in Modern Speech, 2 Peter	Richard Francis Weymouth		r
-67503	Parts of Speech: Essays on English	Brander Matthews		
-8846	Weymouth New Testament in Modern Speech, Hebrews	Richard Francis Weymouth		r
-8850	Weymouth New Testament in Modern Speech, 1 John	Richard Francis Weymouth		+r
-8845	Weymouth New Testament in Modern Speech, Philemon	Richard Francis Weymouth		r
-8854	Weymouth New Testament in Modern Speech, Revelation	Richard Francis Weymouth		r
-60974	Josie O'Gorman	Emma Speed Sampson		+ce
-8853	Weymouth New Testament in Modern Speech, Jude	Richard Francis Weymouth		r
-59601	Mary Louise Stands the Test	Emma Speed Sampson		
-66026	A Speech on the Principles of Finance	Victoria C. Woodhull		i
-8832	Weymouth New Testament in Modern Speech, Acts	Richard Francis Weymouth		r
-62533	The Saint of the Speedway	Ridgwell Cullum		+a
-8830	Weymouth New Testament in Modern Speech, Luke	Richard Francis Weymouth		+r
-64430	Josie O'Gorman and the Meddlesome Major	Emma Speed Sampson		+e
-62370	Folk-Speech of Cumberland and Some Districts Adjacent	Alexander Craig Gibson		+uy
-8839	Weymouth New Testament in Modern Speech, Colossians	Richard Francis Weymouth		r
-8843	Weymouth New Testament in Modern Speech, 2 Timothy	Richard Francis Weymouth		r
-8841	Weymouth New Testament in Modern Speech, 2 Thessalonians	Richard Francis Weymouth		r
-65914	Shaming the Speed Limit	Burt L. Standish		+alu
-8836	Weymouth New Testament in Modern Speech, Galatians	Richard Francis Weymouth		r
-8837	Weymouth New Testament in Modern Speech, Ephesians	Richard Francis Weymouth		r
-8840	Weymouth New Testament in Modern Speech, 1 Thessalonians	Richard Francis Weymouth		r
-76654	The new science of space speech	Vincent H. Gaddis		!s
-8835	Weymouth New Testament in Modern Speech, 2 Corinthians	Richard Francis Weymouth		r
-57101	Mary Louise at Dorfield	Emma Speed Sampson		+
-77769	Freedom of speech	Zechariah Chafee		!
-65354	Lily Speed-O-Weave: Luncheon Set No. 86	Lily Mills Company		
-66784	Lord Lister No. 0007: De speelvorst van Monaco	Kurt Matull and Theo von Blankensee	nl	e
-8842	Weymouth New Testament in Modern Speech, 1 Timothy	Richard Francis Weymouth		r
-8844	Weymouth New Testament in Modern Speech, Titus	Richard Francis Weymouth		r
-58015	The Speedy Appearance of Christ Desired by the Church	J. Church		r
-78446	The Irish cause and "the Irish Convention": Authorized report of speech delivered on May 21, 1917, in the…	William O'Brien		
-63719	The Louvre: Fifty Plates in Colour	Paul G. Konody and Maurice W. Brockwell		!hj
-41887	Filippo Lippi	Paul G. Konody		bhj
-39943	Delacroix	Paul G. Konody		bj
-41886	Chardin	Paul G. Konody		bj
-44033	Raphael	Paul G. Konody		bj
-69306	The brothers Van Eyck	Paul G. Konody		bhj
-53410	Konovalov	Maksim Gorky	fi	
-45815	The Great Pestilence (A.D. 1348-9), Now Commonly Known as the Black Death	Francis Aidan Gasquet		h
-73403	The dissolution of the monasteries: As illustrated by the suppression of the religious houses of Staffordshire	Francis Aidan Hibbert		h
-42614	English Monastic Life	Francis Aidan Gasquet		h
-50328	The Eve of the Reformation	Francis Aidan Gasquet		h
-73543	Parish life in mediæval England	Francis Aidan Gasquet		h
-39030	The influence and development of English gilds: as illustrated by the history of the craft gilds of Shrewsbury	Francis Aidan Hibbert		h
-34923	Breaking with the Past; Or, Catholic Principles Abandoned at the Reformation	Francis Aidan Gasquet		hr
-25491	Peck's Sunshine	George W. Peck		u
-14815	Peck's Compendium of Fun	George W. Peck		u
-59715	The South American Tour	Annie S. Peck		t
-25487	Peck's Bad Boy and His Pa	George W. Peck		u
-10212	Peck's Bad Boy with the Circus	George W. Peck		u
-25489	Peck's bad boy abroad: Being a humorous description of the bad boy and his dad in their journeys through…	George W. Peck		tu
-44709	The Norwich Directory [1802]	Thomas Peck		h
-25492	How Private George W. Peck Put Down the Rebellion	George W. Peck		huz
-25488	The Grocery Man And Peck's Bad Boy	George W. Peck		u
-45674	Prison Poetry	Hiram Peck McKnight		+o
-72488	Industrial and commercial South America	Annie S. Peck		hit
-6141	Peck's Bad Boy with the Cowboys	George W. Peck		au
-24971	Travels in the Far East	Ellen Mary Hayes Peck		t
-39084	William Hickling Prescott	Harry Thurston Peck		bh
-47508	Wasps, Social and Solitary	George W. Peckham and E. G. Peckham		ns
-55720	The Wolf Hunters: A Story of the Buffalo Plains	Robert Morris Peck		ah
-49672	"Father Clark," or The Pioneer Preacher	John Mason Peck		bh
-28994	Latin Pronunciation: A Short Exposition of the Roman Method	Harry Thurston Peck		
-25490	Peck's Uncle Ike and The Red Headed Boy	George W. Peck		u
-49881	Reminiscencies of a Confederate soldier of Co. C, 2nd Va. Cavalry	Rufus H. Peck		+bhz
-72237	Peck's Bad Boy in an airship	George W. Peck		au
-70333	Dress and care of the feet	John Lord Peck		
-60477	Miss Peck's Adventures: The Second Part of The Conceited Pig			ac
-3293	Chronicle of the Conquest of Granada, from the mss. of Fray Antonio Agapida	Washington Irving		hz
-59888	Termini medici in lingua fennica occurrentes	Johannes Agapetus Törngren	la	
-46864	The Fortunes of Hector O'Halloran, and His Man, Mark Antony O'Toole	W. H. Maxwell		ah
-16019	Phelim Otoole's Courtship and Other Stories	William Carleton		uy
-68574	The case against evolution	George Barry O'Toole		qs
-53835	Light Come, Light Go: Gambling—Gamesters—Wagers—The Turf	Ralph Nevill		h
-62606	A Mirror of the Turf; Or, The Machinery of Horse-Racing Revealed, Showing the Sport of Kings as It Is To-Day	James Glass Bertram		h
-75271	Tales of the turf	Hugh S. Fullerton		+y
-38981	The Chase of the Golden Plate	Jacques Futrelle		ae
-10943	Elusive Isabel	Jacques Futrelle		+e
-14896	The Diamond Master	Jacques Futrelle		e
-37146	The Leak	Jacques Futrelle		e
-23302	A flower book	Eden Coybee		+cx
-39140	A Racial Study of the Fijians	Norman E. Gabel		!
-43891	Du deutsches Kind! Eine Gabe für unsere Jugend		de	cy
-44533	Blackwood's Edinburgh Magazine, Volume 64, No. 393, July 1848			h
-11245	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 393, October 10, 1829			h
-16013	The Station; The Party Fight And Funeral; The Lough Derg Pilgrim	William Carleton		uy
-35700	My Cave Life in Vicksburg, with Letters of Trial and Travel	Mary Ann Webster Loughborough		bhz
-53862	Loughton, Essex: A brief account of the Manor and Parish	William Chapman Waller		h
-53863	A Special Mortality among Infants at Loughton, in the Epping Rural Sanitary District	William Henry Power		h
-56791	St. Patrick, the Father of a Sacred Nation	James F. Loughlin		bh
-48940	Lucrecia Borja: Estudio Histórico	W. R. de Villa-Urrutia	es	bh
-51471	Eversti Stålhammar: Kuvauksia Ruotsin suuruuden ajoilta	C. Georg Starbäck	fi	h
-39261	Putkinotko: Kuvaus laiskasta viinarokarista ja tuhmasta herrasta	Joel Lehtonen	fi	
-48574	Ylämaan leski: Kuvaus Skotlannin tuntureilta	Walter Scott	fi	h
-55029	Kuvaelmia ja kertomuksia	Alphonse Daudet	fi	hyz
-38924	Kevät-ajoilta: Kuvaelmia lasten maailmasta	Mathilda Roos	fi	c
-53511	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 1	Henryk Sienkiewicz	fi	h
-41933	Hihhuleita: Kuvauksia Itä-Suomesta	Jacob Ahrenberg	fi	h
-53703	Pohjalla: Kuvaelmia, neljä näytöstä	Maksim Gorky	fi	d
-74483	Katupeilin kuvia: Kertomuksia ja kuvauksia	Larin-Kyösti	fi	
-44674	Kuvauksia ruotsalaisesta talonpojan kodista	Sigurd	fi	
-53546	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 2	Henryk Sienkiewicz	fi	h
-50362	Matkustus Brasiliassa: Kuvaus luonnosta ja kansoista Brasiliasta	Edv. A. Vainio	fi	nt
-50199	Omantunnon mato: 3-näytöksinen (4 kuvaelmaa) kansannäytelmä lauluineen	Ludwig Anzengruber	fi	d
-52871	Laakson lilja: Maaseutuelämän kuvaus	Honoré de Balzac	fi	l
-52152	Ilmasota: Tulevaisuuden kuvaus	H. G. Wells	fi	xz
-51339	Huutolaistyttö: Kuvaus kovilta ajoilta	Heikki Meriläinen	fi	h
-56116	Kuvaelmia itä-suomalaisten vanhoista tavoista 6: Naimistavat	Johannes Häyhä	fi	fh
-44248	Telefoonissa: Yksinäytöksinen kuvaus	Victoria Benedictsson	fi	d
-74777	Markiisitar de Pompadour: Kuvaus Ludvig XV:n rakastajattaresta	Dora Duncker	fi	bh
-43322	Kotona: Kuvaelma Itä-Suomesta	Jacob Ahrenberg	fi	h
-50214	Eno Vanja: Kuvaus maalaiselämästä neljässä näytöksessä	Anton Pavlovich Chekhov	fi	d
-52384	Tuskaa: Kuvaus raukoilta rajoilta	Väinö Kataja	fi	
-50142	Alfred Kihlman: Elämän kuvaus. 2 (of 2)	Eliel Aspelin-Haapkylä	fi	b
-47589	Judithi: Kuvaus 4:ssä Kohtauksessa	Jacob Fredrik Lagervall	fi	dfhv
-41596	Aamun miehiä: Historiallinen kuvaelma	Kyösti Wilkuna	fi	dh
-48172	Kadotuksen kansa: Kuvaus Lontoon East Endistä	Jack London	fi	h
-51884	Eevan sisaret: Yksinäytöksinen kuvaelma	Edvard Bäckström	fi	d
-75346	Muistelmia ja kuvauksia kielitaistelun ajoilta	F. H. B. Lagus	fi	bh
-50233	Tuppelan Kalle ja Koturi-Heikki: Kuvaus "Tukkipoikain" Elämästä	Niilo Kivinen	fi	
-56115	Kuvaelmia itä-suomalaisten vanhoista tavoista 5: Kesäaskareet	Johannes Häyhä	fi	fhr
-45062	Hallimajan nuoret: Kuvaus nykyajalta	Selma Anttila	fi	
-52926	Kuvauksia	K. A. Järvi	fi	
-56114	Kuvaelmia itä-suomalaisten vanhoista tavoista 4: Talvitoimet	Johannes Häyhä	fi	fhv
-58630	Pyhä sontiainen: Kuvaus porttola-elämästä	Else Jerusalem	fi	
-50722	Aasian erämaissa: Kuvauksia matkoilta Keski-Aasiassa ja Kiinassa	Sven Anders Hedin	fi	at
-50110	Alfred Kihlman: Elämän kuvaus. 1 (of 2)	Eliel Aspelin-Haapkylä	fi	b
-51684	Irja: Kuvaus	Väinö Kataja	fi	
-53586	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 4	Henryk Sienkiewicz	fi	ah
-76389	Kuvaton kuvakirja	H. C. Andersen	fi	y
-47590	Josephi: Kuvaus 3:ssa Kohtauksessa	Jacob Fredrik Lagervall	fi	dfrv
-52504	Kalatyttö: Kuvailus laululla yhdessä näytöksessä	Laura Calonius	fi	d
-55043	Airiselän tukinajossa: Kuvaus Lapin rajoilta	Väinö Kataja	fi	
-56092	Kuvaelmia itä-suomalaisten vanhoista tavoista 2: Maahanpanijaiset	Johannes Häyhä	fi	fh
-50946	Erämaan kansaa: Kuvauksia Pohjan periltä	Juho Koskimaa	fi	
-41686	Kylistä, kodeista ja vainioilta: Kertomuksia ja kuvaelmia	Santeri Alkio	fi	y
-56188	Rämeissä: Kuvaus yhteiskunnan pohjakerroksesta	Väinö Pietilä	fi	
-47199	Heränneitä: Kuvauksia herännäisyyden ajoilta	Juhani Aho	fi	r
-18322	Daniel Hjort: Murhenäytelmä viidessä näytöksessä ja neljässä kuvaelmassa	J. J. Wecksell	fi	dh
-19176	Kuvauksia metsäelämästä sivistyksen äärimmäisellä rajalla	James Fenimore Cooper	fi	ah
-53575	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 3	Henryk Sienkiewicz	fi	h
-47909	Akilles: Kuvaus	K. A. Järvi	fi	
-56091	Kuvaelmia itä-suomalaisten vanhoista tavoista 1: Joulun vietto	Johannes Häyhä	fi	fh
-74016	Samoan ihmesaarilta: Kertomuksia ja kuvauksia		fi	ftvy
-47355	Haapakallio: Idyllin-tapainen kuvaelma Hämeenlinnasta	Theodolinda Hahnsson	fi	
-48825	Punaiset ja valkoiset: Kuvaus Suomen luokkasodasta	Kössi Kaatra	fi	hz
-73225	Tienhaarassa: Kokoelma havaintoja ja kuvauksia	Santeri Alkio	fi	
-50251	Talonkatsojaiset: Yksinäytöksinen pilansekainen kuvaus kansan elämästä	Heikki Korhonen	fi	!du
-14862	Laara: Kuvaus Savon kansan elämästä	Kauppis-Heikki	fi	h
-16533	Korpelan Tapani: Kuvaus kansan elämästä	Heikki Meriläinen	fi	
-46532	Ihmislapsia elämän saatossa: Kertomuksia ja kuvauksia	Frans Eemil Sillanpää	fi	!
-56274	Ylioppilaita: Kuvaus pohjalaisista ylioppilaista Turun Yliopistossa	Jalmari Finne	fi	h
-61862	Metsäsissi: Kuvaus Amerikan Lännestä	Gabriel Ferry	fi	a
-76414	Lempeä ja lemmen leikkiä: Yksinäytöksinen kuvaus	J. Maanpää	fi	dlu
-20692	Paavo Nissinen: Kuvaelmia viimeisestä Suomen sodasta	G. H. Mellin	fi	hz
-65054	Muistelmia hyönteismaailmasta: Kuvauksia hyönteisten tavoista ja vaistosta	Jean-Henri Fabre	fi	ns
-70773	Syvänne: Kuvauksia Chicagon pörssipiireistä	Frank Norris	fi	
-58376	Havahtuneita: Kuvaus nykyaikaisesta haaremielämästä	Pierre Loti	fi	
-55184	Uusi Odysseus: Kuvaus napaseudulta	Jack London	fi	a
-76001	Fredrika Bremer: Kuvaus vuosisatamme alkupuolelta	Lucina Hagman	fi	bh
-74027	Heikki Ortela: Nelinäytöksinen kuvaelmasarja Pohjanmaalta 1917-18	Ilma Virtala	fi	dh
-59481	Kertomuksia ja kuvauksia	Karl August Tavaststjerna	fi	y
-14840	Vaihdokas: Kuvaus vanhan kansan elämästä	Juho Heikki Reijonen	fi	
-15765	Kaukonäkijä: eli kuvauksia Ruijasta	Jonas Lie	fi	
-47551	Tuhkapöperö: Kuvaus 4:ssä Kohtauksessa	Jacob Fredrik Lagervall	fi	dfv
-69266	Jaakkoo lähti Pariisihi...: Kuvaus Pariisin olympialaiskisoista v. 1924	Jaakko Ikola	fi	h
-75305	Kokouksesta palattua: Yksinäytöksinen kuvaus	Väinö Kataja	fi	d
-14727	Mäkijärveläiset: Kuvaus Savon kansan elämästä	Kauppis-Heikki	fi	
-52403	Arvannosto: 3 näytöksinen kuvaus sortovuosilta	Yrjö Heilala	fi	dh
-21347	Naimisen juoruja: Kuvaelma kansan elämästä	Pietari Päivärinta	fi	
-50375	Kurimus y.m. kertomuksia ja kuvauksia	Martti Wuori	fi	y
-76445	Arkadia: Elämäni kuvia maailmaa kuvastelevilta palkeilta kansallisen kevättunnelman ajoilta	Kaarle Halme	fi	bh
-64996	Ad astra: Yömaalarin unelma seitsemässä kuvaelmassa	Larin-Kyösti	fi	d
-66549	Lemmen näyttelijätär: Romantillinen kuvaelma	August Blanche	fi	
-18904	Pohjan-Piltti: Kuvaus lopulta 13:tta vuosisataa	Yrjö Sakari Yrjö-Koskinen	fi	fhv
-50297	Lars Levi Laestadius: Elämäkerrallinen kuvaus	J. A. Maunu	fi	br
-68437	Munkebodan Skytteläiset: Kotielämän kuvaus Skånesta v. 1830	Mathilda Malling	fi	
-14773	Viija: Kuvaus Savon kansan elämästä	Kauppis-Heikki	fi	
-71986	Iloisten ukkojen kylä: Kuvaus Kannaksen elämästä	Unto Seppänen	fi	h
-76577	Maailman toinen puoli: Kuvauksia	Heikki Välisalmi	fi	y
-16411	Kahleeton vanki: Elämäkerrallinen kuvaus	Heikki Meriläinen	fi	b
-73687	Kuvauksia nykyaikaisista telotuksista	V. Vladimirov	fi	hz
-57257	Taistelu ja voitto: Kuvaelmia Rooman keisariajalta	Viktor Schultze	fi	h
-73446	Maailma pienoiskoossa: Hupaisia ja opettavaisia kuvauksia maista ja kansoista	Friedrich Gerstäcker	fi	c
-74697	Nälkätalvena: Katovuoden kuvaus	Väinö Kataja	fi	
-75386	Kertomuksia ja kuvauksia elämästä	Liina Kataja	fi	
-16120	Kertoelmia ja kuvauksia	Juho Heikki Reijonen	fi	y
-72692	Portaankorvan emäntä: Kuvaus Ruotsin rajoilta	Väinö Kataja	fi	
-73108	Runouden kuvastimessa: Kirjoja ja kirjailijoita neljäs sarja	Veikko Antero Koskenniemi	fi	!
-73014	Kaukomieli: Lemminkäisen taru suunniteltu näyttämölle, kolmessa kuvaelmassa	Willie Angervo	fi	dfv
-76798	Tulia y.m. kuvauksia	Iivo Härkönen	fi	y
-74859	Yölintu: Kuvauksia menneiltä ajoilta	Maila Talvio	fi	h
-76697	Historiallisia kuvauksia hätäajoilta ja vainovuosilta	Petrus Nordmann	fi	y
-53107	Kanervaisilta kankahilta 2: Kertomuksia ja kuvauksia	Akseli Salokannel	fi	y
-74066	Lapveden meteli: Historiallinen näytelmä 5:nä näytöksenä (6 kuvaelmaa)	Martti Wuori	fi	dh
-15987	Kuvauksia ja unelmia: Valikoima kertomuksia	Fredrika Charlotta Tengström Runeberg	fi	y
-24969	Aaveiden näkijä eli Kuvauksia Nordlandista	Jonas Lie	fi	
-56733	Nähtyä ja tunnettua: Kertoelmia ja kuvauksia	Maila Talvio	fi	
-76542	Korven raatajat: Kuvaus torpparioloista	Vilho Haanpää	fi	
-29127	Epäilijä: Kuvaus neljässä näytöksessä	Kalle Aho	fi	dr
-73003	Rämekorven viinakuninkaat: Kuvaus korvesta	Veikko Korhonen	fi	
-14950	Kirottua työtä: Kuvaus Savon kansan elämästä	Kauppis-Heikki	fi	h
-18030	Tintta Jaakko: Kuvaelma kansan elämästä	Pietari Päivärinta	fi	
-53066	Kanervaisilta kankahilta 1: Kertomuksia ja kuvauksia	Akseli Salokannel	fi	
-70798	Kansan keskeltä: Kuvaus keväältä 1899	Maila Talvio	fi	h
-72663	Ihmiskohtalo: Kuvaus tilattoman elämästä	Väinö Kataja	fi	
-72790	Suomen päivä; Herra koulumestari: Kaksi 1-näytöksistä kuvaelmaa	Urho Wiljo Walakorpi	fi	!d
-64099	Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista	Samuli Paulaharju	fi	fht
-62145	Tyynen meren rannikolta: Pieniä kuvauksia	Väinö Hämeen-Anttila	fi	y
-74760	Aurelia: Itämainen kuvaus Kristuksen ajoilta	Hilda Huntuvuori	fi	!h
-70772	Suomesta pois: Kuvaus keväältä 1899	Maila Talvio	fi	d
-54739	Noidan kirot: Kuvaus Lapin rajoilta	Väinö Kataja	fi	
-65602	Kuvauksia Hailuodosta	Samuli Paulaharju	fi	fhv
-73854	Mökki nummella: Kuvauksia kansan elämästä	Hendrik Jan Schimmel	fi	
-73307	Ristijärven muistoja ja kuvauksia	Salomo Pulkkinen	fi	h
-35522	Perhe Giljellä: Kuvaus neljänneltä vuosikymmeneltä	Jonas Lie	fi	
-37247	Maantieteellisiä kuvaelmia erityisistä maista ja kansoista		fi	
-62622	Savon saloilta: Kuvauksia ja muistelmia			
-76436	Lemun rannalla: Laulunäytelmä kahdessa kuvaelmassa	Karl Rosendahl	fi	dl
-30757	Perhe: Kuvauksia jokapäiväisestä elämästä	Fredrika Bremer	fi	
-34908	Torpan tyttö II: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi	h
-56867	Haapaniemen keinu: Kuvauksia sydänmaan kylästä	Maila Talvio	fi	
-60723	Lapset: Kuvauksia lapsille lapsista	Jalmari Finne	fi	chy
-72383	Kotivarkaus: Kuvaus Itä-Suomesta	Aatto Suppanen	fi	
-56901	Tukkikauppa: Nelinäytöksinen kuvaus kansan elämästä	E. Huhtinen	fi	d
-35011	Torpan poika: Kuvaus kansan elämästä	Pietari Päivärinta	fi	
-72690	Kaunosielu: Kuvaus	Eino Leino	fi	
-33493	Laila eli Kuvaelmia Ruijan rannoilta	J. A. Friis	fi	
-56093	Kuvaelmia itä-suomalaisten vanhoista tavoista 3: Kylänluvut	Johannes Häyhä	fi	fh
-63484	Kuvaelmia menneitten aikojen eloista ja oloista	Carl Ferdinand Nordlund	fi	hu
-71875	Kuvastin: Runoja	Katri Suoranta	fi	!o
-62554	Puoli-luonne: Kuvaus	K. A. Järvi	fi	
-71460	Kerkkiä: Kuvauksia ja pätkiä	Saima	fi	y
-37349	Varjojen kautta: Nykyajan kuvaus	Mathilda Roos	fi	
-61036	Buchholzin perhe: Kuvailuja Berliinin elämästä	Julius Stinde	fi	
-62412	Keisaririkos: Kuvausjakso 1890-luvulta	Santeri Alkio	fi	h
-35202	Matka-kuvaelmia Englannista	Otto Funcke	fi	t
-34798	Torpan tyttö I: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi	
-38333	Savon sydämessä: Kansantapojen kuvaus. Kolminäytöksinen huvinäytelmä	Martti Wuori	fi	d
-60988	Eri isää: Kuvaus maalaistytön elämästä	Väinö Kataja	fi	
-61650	Lehtiviidan torppari: Nykyajan kuvaus	Eero Järvinen	fi	h
-61049	Kruununtorppari: Kuvaus kiveliöstä	Väinö Kataja	fi	
-47286	Kevättä ja kesää: Valikoima kirjailijan suorasanaisesta tuotannosta	Joel Lehtonen	fi	!
-55835	Kaarle ja Sigismund II: Lehti kääntyy	Louise Stjernström	fi	hl
-16708	Kuolleet omenapuut: Runollista proosaa	Joel Lehtonen	fi	
-52785	Ulfvungit: Lehti intohimojen kirjasta	Jonas Lie	fi	
-71809	Viimeinen matka: Novelleja	Konrad Lehtimäki	fi	y
-54681	Kuolema: Novelleja	Konrad Lehtimäki	fi	y
-47005	Syvyydestä	Konrad Lehtimäki	fi	
-48640	Spartacus: Viisinäytöksinen näytelmä ynnä Epilogi	Konrad Lehtimäki	fi	dh
-47544	Tähtimantteli: Sikermä	Joel Lehtonen	fi	xy
-46785	Ylös helvetistä: Romaani	Konrad Lehtimäki	fi	h
-52383	Rotkoista	Konrad Lehtimäki	fi	
-72435	Etuvartiotaistelu: Kolminäytöksinen näytelmä	Konrad Lehtimäki	fi	d
-47458	Rakkaita muistoja	Joel Lehtonen	fi	
-16391	Vanhan päiväkirjan lehtiä	Berta Edelfelt	fi	b
-53332	Inferno: Novelleja	Konrad Lehtimäki	fi	hyz
-54706	Perintö: Nelinäytöksinen näytelmä	Konrad Lehtimäki	fi	d
-11295	Lehtori Hellmanin vaimo	Minna Canth	fi	
-15314	Rakastunut rampa eli Sakris Kukkelman, köyhä polseviikki	Joel Lehtonen	fi	
-60049	Lehtisiä mietekirjastani	Zacharias Topelius	fi	qr
-71474	Hävittäjä	Konrad Lehtimäki	fi	
-29176	Lehti myrskyssä	Ouida	fi	hz
-62701	Kellastuneita lehtiä	Larin-Kyösti	fi	o
-63578	Lehtori Garthin avioliitto	Elisabeth Maria Beskow	fi	
-60953	Munkki-kammio: Runoja	Joel Lehtonen	fi	o
-78769	Myrtti ja alppiruusu	Joel Lehtonen	fi	
-78783	Punainen mylly	Joel Lehtonen	fi	
-45948	Egitto	Manfredo Cagni	it	h
-47069	Un bel sogno	Achille Giovanni Cagna	it	
-74186	Racconti umoristici, vol. 2/2	Achille Giovanni Cagna	it	uy
-74185	Racconti umoristici, vol. 1/2	Achille Giovanni Cagna	it	uy
-67408	La verbena de la Paloma; o, El boticario y las chulapas y celos mal reprimidos		es	du
-64150	Danforth Plays the Game: Stories for Boys Little and Big	Ralph Henry Barbour		+ac
-33594	Eneas Africanus	Harry Stillwell Edwards		u
-27389	Ίων	Euripides	el	dfv
-70583	Stopwatch on the world	Daniel R. Gilgannon		x
-75686	Van még új a nap alatt: Elbeszélések	Mór Jókai	hu	y
-65019	A nap lovagja: regény	Sándor Bródy	hu	
-25310	Histoire Médicale de l'Armée d'Orient. Volume 1	R. Desgenettes	fr	hz
-28249	Histoire Médicale de l'Armée d'Orient. Volume 2	R. Desgenettes	fr	hz
-32952	L'Illustration, No. 3734, 26 Septembre 1914		fr	hz
+62754	Mussolini as revealed in his political speeches (November 1914-August 1923)	Benito Mussolini		h	
+3286	Selections from the Speeches and Writings of Edmund Burke	Edmund Burke		q	
+925	United States Presidents' Inaugural Speeches: From Washington to George W. Bush	United States. Presidents		h	
+5655	Burke's Speech on Conciliation with America	Edmund Burke		h	
+824	Speeches: Literary and Social	Charles Dickens			
+39355	Speeches against Catilina	Marcus Tullius Cicero		h	
+2170	Miscellaneous Writings and Speeches — Volume 4	Thomas Babington Macaulay Macaulay		h	
+12606	The Great Speeches and Orations of Daniel Webster	Daniel Webster and Edwin Percy Whipple		h	
+18323	Model Speeches for Practise	Grenville Kleiser			
+3203	Moby Part of Speech List	Grady Ward			
+71798	Delight and power in speech: A universal dramatic reader; a new, complete and practical method of securing…	Leonard G. Nattkemper and George Wharton James			
+47364	Rustic Speech and Folk-Lore	Elizabeth Mary Wright		!fv	
+44682	Speeches of Benjamin Harrison, Twenty-third President of the United States	Benjamin Harrison		bh	
+7600	Select Speeches of Daniel Webster, 1817-1845	Daniel Webster			
+18823	Modern Eloquence: Vol II, After-Dinner Speeches E-O			u	
+48364	Noted Speeches of Abraham Lincoln, Including the Lincoln-Douglas Debate	Abraham Lincoln		bh	
+18422	Modern Eloquence: Vol III, After-Dinner Speeches P-Z			h	
+2173	Thoughts on the Present Discontents, and Speeches	Edmund Burke			
+24903	Molly Brown's Senior Days	Nell Speed		+c	
+2168	Miscellaneous Writings and Speeches — Volume 2	Thomas Babington Macaulay Macaulay			
+32848	Speeches and Addresses of H. R. H. the Prince of Wales: 1863-1888	Edward VII		h	
+44289	An Outline of English Speech-craft	William Barnes		g	
+5205	Speeches of the Hon. Jefferson Davis, of Mississippi; delivered during the summer of 1858.	Jefferson Davis		h	
+40179	The Carter Girls' Week-End Camp	Nell Speed		+ac	
+15254	Maxims and Opinions of Field-Marshal His Grace the Duke of Wellington, Selected From His Writings and Speeches…	Arthur Wellesley Wellington		bh	
+10691	Select Speeches of Kossuth	Lajos Kossuth		h	
+950	Tom Swift and His Electric Runabout; Or, The Speediest Car on the Road	Victor Appleton		+acx	
+1663	Webster's Seventh of March Speech and the Secession Movement, 1850	Herbert Darling Foster		h	
+54716	The Horse in America	John Gilmer Speed		hn	2
+68178	Joel Chandler Harris' life of Henry W. Grady including his writings and speeches			bh	
+59110	Debs: His Life, Writings and Speeches, with a Department of Appreciations	Eugene V. Debs		bh	
+12879	Voices for the Speechless			cno	
+2169	Miscellaneous Writings and Speeches — Volume 3	Thomas Babington Macaulay Macaulay		bh	
+13111	The Brain and the Voice in Speech and Song	F. W. Mott		jps	
+25887	Lola: or, The thought and speech of animals	Henny Kindermann		fnp	
+4983	Slips of speech: a helpful book for everyone who aspires to correct the everyday errors of speaking and…	John Hendricks Bechtel			
+40178	The Carter Girls' Mysterious Neighbors	Nell Speed		+c	
+41194	The Speeches (In Full) of the Rt. Hon. W. E. Gladstone, M.P., and William O'Brien, M.P., on Home Rule…	W. E. Gladstone and William O'Brien		h	
+2167	Miscellaneous Writings and Speeches — Volume 1	Thomas Babington Macaulay Macaulay			
+13112	Speeches from the Dock; Or, Protests of Irish Patriotism. Part I			h	
+48863	The Motor Boat Club off Long Island; or, A Daring Marine Game at Racing Speed	H. Irving Hancock		+ac	
+40177	The Carter Girls	Nell Speed		+	
+47788	Motor Matt's Triumph; or, Three Speeds Forward	Stanley R. Matthews		+a	
+70681	Slavery: letters and speeches	Horace Mann		hq	
+32453	Molly Brown's Sophomore Days	Nell Speed		+ch	
+36684	Molly Brown's Freshman Days	Nell Speed		+c	
+49162	The Speedwell Boys and Their Ice Racer; Or, Lost in the Great Blizzard	Roy Rockwood		+ac	
+36089	Back at School with the Tucker Twins	Nell Speed		cu	
+61205	The Principal Speeches and Addresses of His Royal Highness the Prince Consort	Prince Consort Albert		h	
+50282	The Speedwell Boys and Their Racing Auto; Or, A Run for the Golden Cup	Roy Rockwood		+ac	
+36046	Vacation with the Tucker Twins	Nell Speed		cu	
+58426	The Speeches & Table-Talk of the Prophet Mohammad	Prophet Muhammad		hr	
+10990	Selected Speeches on British Foreign Policy 1738-1914			h	
+36671	A House Party with the Tucker Twins	Nell Speed		+c	
+64834	The Origin of Thought and Speech	M. Moncalm		q	
+26501	Speeches of His Majesty Kamehameha IV. To the Hawaiian Legislature	Kamehameha IV		h	
+36018	At Boarding School with the Tucker Twins	Nell Speed		c	
+55128	Extempore Speech: How to Acquire and Practice It	William Pittenger			
+19407	Speed the plough: A comedy, in five acts; as performed at the Theatre Royal, Covent Garden	Thomas Morton		+du	
+20632	Molly Brown's Orchard Home	Nell Speed		al	
+34573	Speeches, Addresses, and Occasional Sermons, Volume 1 (of 3)	Theodore Parker		qr	
+7080	Speeches on Questions of Public Policy, Volume 1	John Bright		h	
+39003	Money: Speech of Hon. John P. Jones, of Nevada, on the Free Coinage of Silver; in the United States Senate…	John P. Jones		hi	
+13987	Speech of John Hossack, Convicted of a Violation of the Fugitive Slave Law	John Hossack		hq	
+34637	Speeches, Addresses, and Occasional Sermons, Volume 2 (of 3)	Theodore Parker		r	
+15367	The magic speech flower; or, Little Luke and his animal friends	Melvin Hix		+cf	2
+10956	Indian speeches (1907-1909)	John Morley		h	
+49353	Lives of Distinguished North Carolinians, with Illustrations and Speeches			bh	
+34688	Speeches, Addresses, and Occasional Sermons, Volume 3 (of 3)	Theodore Parker		hqr	
+36733	Molly Brown's College Friends	Nell Speed		+	
+7212	Memories of Canada and Scotland — Speeches and Verses	John Douglas Sutherland Campbell Argyll		o	
+8827	Weymouth New Testament in Modern Speech, Preface and Introductions	Richard Francis Weymouth		r	
+13986	Speech of Mr. Cushing, of Massachusetts, on the Right of Petition,	Caleb Cushing		h	
+50419	Exercises upon the Different Parts of Italian Speech, with References to Veneroni's Grammar	Ferdinando Bottarelli			
+8847	Weymouth New Testament in Modern Speech, James	Richard Francis Weymouth		r	
+76623	The carnal god	John R. Speer and Carlisle Schnitzer		+!wxy	
+72095	Marxism and Darwinism: Evidence, speeches, and papers in its favour	Anton Pannekoek		!qs	
+30529	A Stake in the Land	Peter A. Speek		h	3
+36230	Molly Brown's Post-Graduate Days	Nell Speed			
+8833	Weymouth New Testament in Modern Speech, Romans	Richard Francis Weymouth		r	
+25903	The Miscellaneous Writings and Speeches of Lord Macaulay	Thomas Babington Macaulay Macaulay		!	
+75879	Essay and speech on Jewish disabilities	Thomas Babington Macaulay Macaulay		!hr	
+61966	Abraham Lincoln's Lost Speech, May 29, 1856	Abraham Lincoln		h	
+8852	Weymouth New Testament in Modern Speech, 3 John	Richard Francis Weymouth		+r	
+33421	The Speech of Monkeys	R. L. Garner		s	
+8828	Weymouth New Testament in Modern Speech, Matthew	Richard Francis Weymouth		+r	
+32435	Every-Day Errors of Speech	L. P. Meredith			
+22532	Mary Louise and Josie O'Gorman	Emma Speed Sampson		+ce	
+67953	Questions at Issue in Our English Speech	Edwin W. Bowen			
+36736	Molly Brown of Kentucky	Nell Speed		+z	
+8829	Weymouth New Testament in Modern Speech, Mark	Richard Francis Weymouth		+r	
+36717	Molly Brown's Junior Days	Nell Speed		+c	
+58513	Mary Louise Adopts a Soldier	L. Frank Baum and Emma Speed Sampson			
+67403	The Stuff of Manhood: Some Needed Notes in American Character	Robert E. Speer		q	
+36672	Tripping with the Tucker Twins	Nell Speed		c	
+60196	Full Speed Ahead: Tales from the Log of a Correspondent with Our Navy	Henry Beston		!ahtz	
+8848	Weymouth New Testament in Modern Speech, 1 Peter	Richard Francis Weymouth		r	
+70523	Remarks on the speeches of William Paul Clerk, and John Hall of Otterburn, Esq: Executed at Tyburn for…	Daniel Defoe		h	
+8851	Weymouth New Testament in Modern Speech, 2 John	Richard Francis Weymouth		+r	
+8834	Weymouth New Testament in Modern Speech, 1 Corinthians	Richard Francis Weymouth		r	
+28439	The Comings of Cousin Ann	Emma Speed Sampson			
+79022	Collected works of Padraic H. Pearse: political writings and speeches	Padraic Pearse			
+65670	Speech of the Right Honourable William Pitt, in the House of Commons, Thursday, January 31, 1799	William Pitt		h	
+8831	Weymouth New Testament in Modern Speech, John	Richard Francis Weymouth		+r	
+8838	Weymouth New Testament in Modern Speech, Philippians	Richard Francis Weymouth		r	
+8849	Weymouth New Testament in Modern Speech, 2 Peter	Richard Francis Weymouth		r	
+67503	Parts of Speech: Essays on English	Brander Matthews			
+8846	Weymouth New Testament in Modern Speech, Hebrews	Richard Francis Weymouth		r	
+8850	Weymouth New Testament in Modern Speech, 1 John	Richard Francis Weymouth		+r	
+8845	Weymouth New Testament in Modern Speech, Philemon	Richard Francis Weymouth		r	
+8854	Weymouth New Testament in Modern Speech, Revelation	Richard Francis Weymouth		r	
+60974	Josie O'Gorman	Emma Speed Sampson		+ce	
+8853	Weymouth New Testament in Modern Speech, Jude	Richard Francis Weymouth		r	
+59601	Mary Louise Stands the Test	Emma Speed Sampson			
+66026	A Speech on the Principles of Finance	Victoria C. Woodhull		i	
+8832	Weymouth New Testament in Modern Speech, Acts	Richard Francis Weymouth		r	
+62533	The Saint of the Speedway	Ridgwell Cullum		+a	
+8830	Weymouth New Testament in Modern Speech, Luke	Richard Francis Weymouth		+r	
+64430	Josie O'Gorman and the Meddlesome Major	Emma Speed Sampson		+e	
+62370	Folk-Speech of Cumberland and Some Districts Adjacent	Alexander Craig Gibson		+uy	
+8839	Weymouth New Testament in Modern Speech, Colossians	Richard Francis Weymouth		r	
+8843	Weymouth New Testament in Modern Speech, 2 Timothy	Richard Francis Weymouth		r	
+8841	Weymouth New Testament in Modern Speech, 2 Thessalonians	Richard Francis Weymouth		r	
+65914	Shaming the Speed Limit	Burt L. Standish		+alu	
+8836	Weymouth New Testament in Modern Speech, Galatians	Richard Francis Weymouth		r	
+8837	Weymouth New Testament in Modern Speech, Ephesians	Richard Francis Weymouth		r	
+8840	Weymouth New Testament in Modern Speech, 1 Thessalonians	Richard Francis Weymouth		r	
+76654	The new science of space speech	Vincent H. Gaddis		!s	
+8835	Weymouth New Testament in Modern Speech, 2 Corinthians	Richard Francis Weymouth		r	
+57101	Mary Louise at Dorfield	Emma Speed Sampson		+	
+77769	Freedom of speech	Zechariah Chafee		!	
+65354	Lily Speed-O-Weave: Luncheon Set No. 86	Lily Mills Company			
+66784	Lord Lister No. 0007: De speelvorst van Monaco	Kurt Matull and Theo von Blankensee	nl	e	
+8842	Weymouth New Testament in Modern Speech, 1 Timothy	Richard Francis Weymouth		r	
+8844	Weymouth New Testament in Modern Speech, Titus	Richard Francis Weymouth		r	
+58015	The Speedy Appearance of Christ Desired by the Church	J. Church		r	
+78446	The Irish cause and "the Irish Convention": Authorized report of speech delivered on May 21, 1917, in the…	William O'Brien			
+63719	The Louvre: Fifty Plates in Colour	Paul G. Konody and Maurice W. Brockwell		!hj	14
+41887	Filippo Lippi	Paul G. Konody		bhj	2
+39943	Delacroix	Paul G. Konody		bj	8
+41886	Chardin	Paul G. Konody		bj	2
+44033	Raphael	Paul G. Konody		bj	2
+69306	The brothers Van Eyck	Paul G. Konody		bhj	
+53410	Konovalov	Maksim Gorky	fi		
+45815	The Great Pestilence (A.D. 1348-9), Now Commonly Known as the Black Death	Francis Aidan Gasquet		h	
+73403	The dissolution of the monasteries: As illustrated by the suppression of the religious houses of Staffordshire	Francis Aidan Hibbert		h	
+42614	English Monastic Life	Francis Aidan Gasquet		h	10
+50328	The Eve of the Reformation	Francis Aidan Gasquet		h	
+73543	Parish life in mediæval England	Francis Aidan Gasquet		h	8
+39030	The influence and development of English gilds: as illustrated by the history of the craft gilds of Shrewsbury	Francis Aidan Hibbert		h	
+34923	Breaking with the Past; Or, Catholic Principles Abandoned at the Reformation	Francis Aidan Gasquet		hr	
+25491	Peck's Sunshine	George W. Peck		u	
+14815	Peck's Compendium of Fun	George W. Peck		u	3
+59715	The South American Tour	Annie S. Peck		t	9
+25487	Peck's Bad Boy and His Pa	George W. Peck		u	4
+10212	Peck's Bad Boy with the Circus	George W. Peck		u	
+25489	Peck's bad boy abroad: Being a humorous description of the bad boy and his dad in their journeys through…	George W. Peck		tu	9
+44709	The Norwich Directory [1802]	Thomas Peck		h	
+25492	How Private George W. Peck Put Down the Rebellion	George W. Peck		huz	4
+25488	The Grocery Man And Peck's Bad Boy	George W. Peck		u	3
+45674	Prison Poetry	Hiram Peck McKnight		+o	
+72488	Industrial and commercial South America	Annie S. Peck		hit	2
+6141	Peck's Bad Boy with the Cowboys	George W. Peck		au	7
+24971	Travels in the Far East	Ellen Mary Hayes Peck		t	5
+39084	William Hickling Prescott	Harry Thurston Peck		bh	
+47508	Wasps, Social and Solitary	George W. Peckham and E. G. Peckham		ns	
+55720	The Wolf Hunters: A Story of the Buffalo Plains	Robert Morris Peck		ah	
+49672	"Father Clark," or The Pioneer Preacher	John Mason Peck		bh	
+28994	Latin Pronunciation: A Short Exposition of the Roman Method	Harry Thurston Peck			
+25490	Peck's Uncle Ike and The Red Headed Boy	George W. Peck		u	4
+49881	Reminiscencies of a Confederate soldier of Co. C, 2nd Va. Cavalry	Rufus H. Peck		+bhz	
+72237	Peck's Bad Boy in an airship	George W. Peck		au	4
+70333	Dress and care of the feet	John Lord Peck			
+60477	Miss Peck's Adventures: The Second Part of The Conceited Pig			ac	
+3293	Chronicle of the Conquest of Granada, from the mss. of Fray Antonio Agapida	Washington Irving		hz	
+59888	Termini medici in lingua fennica occurrentes	Johannes Agapetus Törngren	la		
+46864	The Fortunes of Hector O'Halloran, and His Man, Mark Antony O'Toole	W. H. Maxwell		ah	18
+16019	Phelim Otoole's Courtship and Other Stories	William Carleton		uy	
+68574	The case against evolution	George Barry O'Toole		qs	
+53835	Light Come, Light Go: Gambling—Gamesters—Wagers—The Turf	Ralph Nevill		h	
+62606	A Mirror of the Turf; Or, The Machinery of Horse-Racing Revealed, Showing the Sport of Kings as It Is To-Day	James Glass Bertram		h	
+75271	Tales of the turf	Hugh S. Fullerton		+y	
+38981	The Chase of the Golden Plate	Jacques Futrelle		ae	
+10943	Elusive Isabel	Jacques Futrelle		+e	
+14896	The Diamond Master	Jacques Futrelle		e	
+37146	The Leak	Jacques Futrelle		e	
+23302	A flower book	Eden Coybee		+cx	
+39140	A Racial Study of the Fijians	Norman E. Gabel		!	
+43891	Du deutsches Kind! Eine Gabe für unsere Jugend		de	cy	2
+44533	Blackwood's Edinburgh Magazine, Volume 64, No. 393, July 1848			h	
+11245	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 393, October 10, 1829			h	
+16013	The Station; The Party Fight And Funeral; The Lough Derg Pilgrim	William Carleton		uy	
+35700	My Cave Life in Vicksburg, with Letters of Trial and Travel	Mary Ann Webster Loughborough		bhz	
+53862	Loughton, Essex: A brief account of the Manor and Parish	William Chapman Waller		h	
+53863	A Special Mortality among Infants at Loughton, in the Epping Rural Sanitary District	William Henry Power		h	
+56791	St. Patrick, the Father of a Sacred Nation	James F. Loughlin		bh	
+48940	Lucrecia Borja: Estudio Histórico	W. R. de Villa-Urrutia	es	bh	
+51471	Eversti Stålhammar: Kuvauksia Ruotsin suuruuden ajoilta	C. Georg Starbäck	fi	h	
+39261	Putkinotko: Kuvaus laiskasta viinarokarista ja tuhmasta herrasta	Joel Lehtonen	fi		
+48574	Ylämaan leski: Kuvaus Skotlannin tuntureilta	Walter Scott	fi	h	
+55029	Kuvaelmia ja kertomuksia	Alphonse Daudet	fi	hyz	
+38924	Kevät-ajoilta: Kuvaelmia lasten maailmasta	Mathilda Roos	fi	c	
+53511	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 1	Henryk Sienkiewicz	fi	h	
+41933	Hihhuleita: Kuvauksia Itä-Suomesta	Jacob Ahrenberg	fi	h	
+53703	Pohjalla: Kuvaelmia, neljä näytöstä	Maksim Gorky	fi	d	
+74483	Katupeilin kuvia: Kertomuksia ja kuvauksia	Larin-Kyösti	fi		
+44674	Kuvauksia ruotsalaisesta talonpojan kodista	Sigurd	fi		
+53546	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 2	Henryk Sienkiewicz	fi	h	
+50362	Matkustus Brasiliassa: Kuvaus luonnosta ja kansoista Brasiliasta	Edv. A. Vainio	fi	nt	
+50199	Omantunnon mato: 3-näytöksinen (4 kuvaelmaa) kansannäytelmä lauluineen	Ludwig Anzengruber	fi	d	
+52871	Laakson lilja: Maaseutuelämän kuvaus	Honoré de Balzac	fi	l	
+52152	Ilmasota: Tulevaisuuden kuvaus	H. G. Wells	fi	xz	
+51339	Huutolaistyttö: Kuvaus kovilta ajoilta	Heikki Meriläinen	fi	h	
+56116	Kuvaelmia itä-suomalaisten vanhoista tavoista 6: Naimistavat	Johannes Häyhä	fi	fh	
+44248	Telefoonissa: Yksinäytöksinen kuvaus	Victoria Benedictsson	fi	d	
+74777	Markiisitar de Pompadour: Kuvaus Ludvig XV:n rakastajattaresta	Dora Duncker	fi	bh	
+43322	Kotona: Kuvaelma Itä-Suomesta	Jacob Ahrenberg	fi	h	
+50214	Eno Vanja: Kuvaus maalaiselämästä neljässä näytöksessä	Anton Pavlovich Chekhov	fi	d	
+52384	Tuskaa: Kuvaus raukoilta rajoilta	Väinö Kataja	fi		
+50142	Alfred Kihlman: Elämän kuvaus. 2 (of 2)	Eliel Aspelin-Haapkylä	fi	b	
+47589	Judithi: Kuvaus 4:ssä Kohtauksessa	Jacob Fredrik Lagervall	fi	dfhv	
+41596	Aamun miehiä: Historiallinen kuvaelma	Kyösti Wilkuna	fi	dh	
+48172	Kadotuksen kansa: Kuvaus Lontoon East Endistä	Jack London	fi	h	
+51884	Eevan sisaret: Yksinäytöksinen kuvaelma	Edvard Bäckström	fi	d	
+75346	Muistelmia ja kuvauksia kielitaistelun ajoilta	F. H. B. Lagus	fi	bh	
+50233	Tuppelan Kalle ja Koturi-Heikki: Kuvaus "Tukkipoikain" Elämästä	Niilo Kivinen	fi		
+56115	Kuvaelmia itä-suomalaisten vanhoista tavoista 5: Kesäaskareet	Johannes Häyhä	fi	fhr	
+45062	Hallimajan nuoret: Kuvaus nykyajalta	Selma Anttila	fi		
+52926	Kuvauksia	K. A. Järvi	fi		
+56114	Kuvaelmia itä-suomalaisten vanhoista tavoista 4: Talvitoimet	Johannes Häyhä	fi	fhv	
+58630	Pyhä sontiainen: Kuvaus porttola-elämästä	Else Jerusalem	fi		
+50722	Aasian erämaissa: Kuvauksia matkoilta Keski-Aasiassa ja Kiinassa	Sven Anders Hedin	fi	at	
+50110	Alfred Kihlman: Elämän kuvaus. 1 (of 2)	Eliel Aspelin-Haapkylä	fi	b	
+51684	Irja: Kuvaus	Väinö Kataja	fi		
+53586	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 4	Henryk Sienkiewicz	fi	ah	
+76389	Kuvaton kuvakirja	H. C. Andersen	fi	y	
+47590	Josephi: Kuvaus 3:ssa Kohtauksessa	Jacob Fredrik Lagervall	fi	dfrv	
+52504	Kalatyttö: Kuvailus laululla yhdessä näytöksessä	Laura Calonius	fi	d	
+55043	Airiselän tukinajossa: Kuvaus Lapin rajoilta	Väinö Kataja	fi		
+56092	Kuvaelmia itä-suomalaisten vanhoista tavoista 2: Maahanpanijaiset	Johannes Häyhä	fi	fh	
+50946	Erämaan kansaa: Kuvauksia Pohjan periltä	Juho Koskimaa	fi		
+41686	Kylistä, kodeista ja vainioilta: Kertomuksia ja kuvaelmia	Santeri Alkio	fi	y	
+56188	Rämeissä: Kuvaus yhteiskunnan pohjakerroksesta	Väinö Pietilä	fi		
+47199	Heränneitä: Kuvauksia herännäisyyden ajoilta	Juhani Aho	fi	r	
+18322	Daniel Hjort: Murhenäytelmä viidessä näytöksessä ja neljässä kuvaelmassa	J. J. Wecksell	fi	dh	
+19176	Kuvauksia metsäelämästä sivistyksen äärimmäisellä rajalla	James Fenimore Cooper	fi	ah	
+53575	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 3	Henryk Sienkiewicz	fi	h	
+47909	Akilles: Kuvaus	K. A. Järvi	fi		
+56091	Kuvaelmia itä-suomalaisten vanhoista tavoista 1: Joulun vietto	Johannes Häyhä	fi	fh	
+74016	Samoan ihmesaarilta: Kertomuksia ja kuvauksia		fi	ftvy	
+47355	Haapakallio: Idyllin-tapainen kuvaelma Hämeenlinnasta	Theodolinda Hahnsson	fi		
+48825	Punaiset ja valkoiset: Kuvaus Suomen luokkasodasta	Kössi Kaatra	fi	hz	
+73225	Tienhaarassa: Kokoelma havaintoja ja kuvauksia	Santeri Alkio	fi		
+50251	Talonkatsojaiset: Yksinäytöksinen pilansekainen kuvaus kansan elämästä	Heikki Korhonen	fi	!du	
+14862	Laara: Kuvaus Savon kansan elämästä	Kauppis-Heikki	fi	h	
+16533	Korpelan Tapani: Kuvaus kansan elämästä	Heikki Meriläinen	fi		
+46532	Ihmislapsia elämän saatossa: Kertomuksia ja kuvauksia	Frans Eemil Sillanpää	fi	!	
+56274	Ylioppilaita: Kuvaus pohjalaisista ylioppilaista Turun Yliopistossa	Jalmari Finne	fi	h	
+61862	Metsäsissi: Kuvaus Amerikan Lännestä	Gabriel Ferry	fi	a	
+76414	Lempeä ja lemmen leikkiä: Yksinäytöksinen kuvaus	J. Maanpää	fi	dlu	
+20692	Paavo Nissinen: Kuvaelmia viimeisestä Suomen sodasta	G. H. Mellin	fi	hz	
+65054	Muistelmia hyönteismaailmasta: Kuvauksia hyönteisten tavoista ja vaistosta	Jean-Henri Fabre	fi	ns	
+70773	Syvänne: Kuvauksia Chicagon pörssipiireistä	Frank Norris	fi		
+58376	Havahtuneita: Kuvaus nykyaikaisesta haaremielämästä	Pierre Loti	fi		
+55184	Uusi Odysseus: Kuvaus napaseudulta	Jack London	fi	a	
+76001	Fredrika Bremer: Kuvaus vuosisatamme alkupuolelta	Lucina Hagman	fi	bh	
+74027	Heikki Ortela: Nelinäytöksinen kuvaelmasarja Pohjanmaalta 1917-18	Ilma Virtala	fi	dh	
+59481	Kertomuksia ja kuvauksia	Karl August Tavaststjerna	fi	y	
+14840	Vaihdokas: Kuvaus vanhan kansan elämästä	Juho Heikki Reijonen	fi		
+15765	Kaukonäkijä: eli kuvauksia Ruijasta	Jonas Lie	fi		
+47551	Tuhkapöperö: Kuvaus 4:ssä Kohtauksessa	Jacob Fredrik Lagervall	fi	dfv	
+69266	Jaakkoo lähti Pariisihi...: Kuvaus Pariisin olympialaiskisoista v. 1924	Jaakko Ikola	fi	h	
+75305	Kokouksesta palattua: Yksinäytöksinen kuvaus	Väinö Kataja	fi	d	
+14727	Mäkijärveläiset: Kuvaus Savon kansan elämästä	Kauppis-Heikki	fi		
+52403	Arvannosto: 3 näytöksinen kuvaus sortovuosilta	Yrjö Heilala	fi	dh	
+21347	Naimisen juoruja: Kuvaelma kansan elämästä	Pietari Päivärinta	fi		
+50375	Kurimus y.m. kertomuksia ja kuvauksia	Martti Wuori	fi	y	
+76445	Arkadia: Elämäni kuvia maailmaa kuvastelevilta palkeilta kansallisen kevättunnelman ajoilta	Kaarle Halme	fi	bh	
+64996	Ad astra: Yömaalarin unelma seitsemässä kuvaelmassa	Larin-Kyösti	fi	d	
+66549	Lemmen näyttelijätär: Romantillinen kuvaelma	August Blanche	fi		
+18904	Pohjan-Piltti: Kuvaus lopulta 13:tta vuosisataa	Yrjö Sakari Yrjö-Koskinen	fi	fhv	
+50297	Lars Levi Laestadius: Elämäkerrallinen kuvaus	J. A. Maunu	fi	br	
+68437	Munkebodan Skytteläiset: Kotielämän kuvaus Skånesta v. 1830	Mathilda Malling	fi		
+14773	Viija: Kuvaus Savon kansan elämästä	Kauppis-Heikki	fi		
+71986	Iloisten ukkojen kylä: Kuvaus Kannaksen elämästä	Unto Seppänen	fi	h	
+76577	Maailman toinen puoli: Kuvauksia	Heikki Välisalmi	fi	y	
+16411	Kahleeton vanki: Elämäkerrallinen kuvaus	Heikki Meriläinen	fi	b	
+73687	Kuvauksia nykyaikaisista telotuksista	V. Vladimirov	fi	hz	
+57257	Taistelu ja voitto: Kuvaelmia Rooman keisariajalta	Viktor Schultze	fi	h	
+73446	Maailma pienoiskoossa: Hupaisia ja opettavaisia kuvauksia maista ja kansoista	Friedrich Gerstäcker	fi	c	
+74697	Nälkätalvena: Katovuoden kuvaus	Väinö Kataja	fi		
+75386	Kertomuksia ja kuvauksia elämästä	Liina Kataja	fi		
+16120	Kertoelmia ja kuvauksia	Juho Heikki Reijonen	fi	y	
+72692	Portaankorvan emäntä: Kuvaus Ruotsin rajoilta	Väinö Kataja	fi		
+73108	Runouden kuvastimessa: Kirjoja ja kirjailijoita neljäs sarja	Veikko Antero Koskenniemi	fi	!	
+73014	Kaukomieli: Lemminkäisen taru suunniteltu näyttämölle, kolmessa kuvaelmassa	Willie Angervo	fi	dfv	
+76798	Tulia y.m. kuvauksia	Iivo Härkönen	fi	y	
+74859	Yölintu: Kuvauksia menneiltä ajoilta	Maila Talvio	fi	h	
+76697	Historiallisia kuvauksia hätäajoilta ja vainovuosilta	Petrus Nordmann	fi	y	
+53107	Kanervaisilta kankahilta 2: Kertomuksia ja kuvauksia	Akseli Salokannel	fi	y	
+74066	Lapveden meteli: Historiallinen näytelmä 5:nä näytöksenä (6 kuvaelmaa)	Martti Wuori	fi	dh	
+15987	Kuvauksia ja unelmia: Valikoima kertomuksia	Fredrika Charlotta Tengström Runeberg	fi	y	
+24969	Aaveiden näkijä eli Kuvauksia Nordlandista	Jonas Lie	fi		
+56733	Nähtyä ja tunnettua: Kertoelmia ja kuvauksia	Maila Talvio	fi		
+76542	Korven raatajat: Kuvaus torpparioloista	Vilho Haanpää	fi		
+29127	Epäilijä: Kuvaus neljässä näytöksessä	Kalle Aho	fi	dr	
+73003	Rämekorven viinakuninkaat: Kuvaus korvesta	Veikko Korhonen	fi		
+14950	Kirottua työtä: Kuvaus Savon kansan elämästä	Kauppis-Heikki	fi	h	
+18030	Tintta Jaakko: Kuvaelma kansan elämästä	Pietari Päivärinta	fi		
+53066	Kanervaisilta kankahilta 1: Kertomuksia ja kuvauksia	Akseli Salokannel	fi		
+70798	Kansan keskeltä: Kuvaus keväältä 1899	Maila Talvio	fi	h	
+72663	Ihmiskohtalo: Kuvaus tilattoman elämästä	Väinö Kataja	fi		
+72790	Suomen päivä; Herra koulumestari: Kaksi 1-näytöksistä kuvaelmaa	Urho Wiljo Walakorpi	fi	!d	
+64099	Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista	Samuli Paulaharju	fi	fht	
+62145	Tyynen meren rannikolta: Pieniä kuvauksia	Väinö Hämeen-Anttila	fi	y	
+74760	Aurelia: Itämainen kuvaus Kristuksen ajoilta	Hilda Huntuvuori	fi	!h	
+70772	Suomesta pois: Kuvaus keväältä 1899	Maila Talvio	fi	d	
+54739	Noidan kirot: Kuvaus Lapin rajoilta	Väinö Kataja	fi		
+65602	Kuvauksia Hailuodosta	Samuli Paulaharju	fi	fhv	
+73854	Mökki nummella: Kuvauksia kansan elämästä	Hendrik Jan Schimmel	fi		
+73307	Ristijärven muistoja ja kuvauksia	Salomo Pulkkinen	fi	h	
+35522	Perhe Giljellä: Kuvaus neljänneltä vuosikymmeneltä	Jonas Lie	fi		
+37247	Maantieteellisiä kuvaelmia erityisistä maista ja kansoista		fi		
+62622	Savon saloilta: Kuvauksia ja muistelmia				
+76436	Lemun rannalla: Laulunäytelmä kahdessa kuvaelmassa	Karl Rosendahl	fi	dl	
+30757	Perhe: Kuvauksia jokapäiväisestä elämästä	Fredrika Bremer	fi		
+34908	Torpan tyttö II: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi	h	
+56867	Haapaniemen keinu: Kuvauksia sydänmaan kylästä	Maila Talvio	fi		
+60723	Lapset: Kuvauksia lapsille lapsista	Jalmari Finne	fi	chy	
+72383	Kotivarkaus: Kuvaus Itä-Suomesta	Aatto Suppanen	fi		
+56901	Tukkikauppa: Nelinäytöksinen kuvaus kansan elämästä	E. Huhtinen	fi	d	
+35011	Torpan poika: Kuvaus kansan elämästä	Pietari Päivärinta	fi		
+72690	Kaunosielu: Kuvaus	Eino Leino	fi		
+33493	Laila eli Kuvaelmia Ruijan rannoilta	J. A. Friis	fi		
+56093	Kuvaelmia itä-suomalaisten vanhoista tavoista 3: Kylänluvut	Johannes Häyhä	fi	fh	
+63484	Kuvaelmia menneitten aikojen eloista ja oloista	Carl Ferdinand Nordlund	fi	hu	
+71875	Kuvastin: Runoja	Katri Suoranta	fi	!o	
+62554	Puoli-luonne: Kuvaus	K. A. Järvi	fi		
+71460	Kerkkiä: Kuvauksia ja pätkiä	Saima	fi	y	
+37349	Varjojen kautta: Nykyajan kuvaus	Mathilda Roos	fi		
+61036	Buchholzin perhe: Kuvailuja Berliinin elämästä	Julius Stinde	fi		
+62412	Keisaririkos: Kuvausjakso 1890-luvulta	Santeri Alkio	fi	h	
+35202	Matka-kuvaelmia Englannista	Otto Funcke	fi	t	
+34798	Torpan tyttö I: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi		
+38333	Savon sydämessä: Kansantapojen kuvaus. Kolminäytöksinen huvinäytelmä	Martti Wuori	fi	d	
+60988	Eri isää: Kuvaus maalaistytön elämästä	Väinö Kataja	fi		
+61650	Lehtiviidan torppari: Nykyajan kuvaus	Eero Järvinen	fi	h	
+61049	Kruununtorppari: Kuvaus kiveliöstä	Väinö Kataja	fi		
+47286	Kevättä ja kesää: Valikoima kirjailijan suorasanaisesta tuotannosta	Joel Lehtonen	fi	!	
+55835	Kaarle ja Sigismund II: Lehti kääntyy	Louise Stjernström	fi	hl	
+16708	Kuolleet omenapuut: Runollista proosaa	Joel Lehtonen	fi		
+52785	Ulfvungit: Lehti intohimojen kirjasta	Jonas Lie	fi		
+71809	Viimeinen matka: Novelleja	Konrad Lehtimäki	fi	y	
+54681	Kuolema: Novelleja	Konrad Lehtimäki	fi	y	
+47005	Syvyydestä	Konrad Lehtimäki	fi		
+48640	Spartacus: Viisinäytöksinen näytelmä ynnä Epilogi	Konrad Lehtimäki	fi	dh	
+47544	Tähtimantteli: Sikermä	Joel Lehtonen	fi	xy	
+46785	Ylös helvetistä: Romaani	Konrad Lehtimäki	fi	h	
+52383	Rotkoista	Konrad Lehtimäki	fi		
+72435	Etuvartiotaistelu: Kolminäytöksinen näytelmä	Konrad Lehtimäki	fi	d	
+47458	Rakkaita muistoja	Joel Lehtonen	fi		
+16391	Vanhan päiväkirjan lehtiä	Berta Edelfelt	fi	b	
+53332	Inferno: Novelleja	Konrad Lehtimäki	fi	hyz	
+54706	Perintö: Nelinäytöksinen näytelmä	Konrad Lehtimäki	fi	d	
+11295	Lehtori Hellmanin vaimo	Minna Canth	fi		
+15314	Rakastunut rampa eli Sakris Kukkelman, köyhä polseviikki	Joel Lehtonen	fi		
+60049	Lehtisiä mietekirjastani	Zacharias Topelius	fi	qr	
+71474	Hävittäjä	Konrad Lehtimäki	fi		
+29176	Lehti myrskyssä	Ouida	fi	hz	
+62701	Kellastuneita lehtiä	Larin-Kyösti	fi	o	
+63578	Lehtori Garthin avioliitto	Elisabeth Maria Beskow	fi		
+60953	Munkki-kammio: Runoja	Joel Lehtonen	fi	o	
+78769	Myrtti ja alppiruusu	Joel Lehtonen	fi		
+78783	Punainen mylly	Joel Lehtonen	fi		
+45948	Egitto	Manfredo Cagni	it	h	
+47069	Un bel sogno	Achille Giovanni Cagna	it		
+74186	Racconti umoristici, vol. 2/2	Achille Giovanni Cagna	it	uy	
+74185	Racconti umoristici, vol. 1/2	Achille Giovanni Cagna	it	uy	
+67408	La verbena de la Paloma; o, El boticario y las chulapas y celos mal reprimidos		es	du	
+64150	Danforth Plays the Game: Stories for Boys Little and Big	Ralph Henry Barbour		+ac	
+33594	Eneas Africanus	Harry Stillwell Edwards		u	
+27389	Ίων	Euripides	el	dfv	
+70583	Stopwatch on the world	Daniel R. Gilgannon		x	
+75686	Van még új a nap alatt: Elbeszélések	Mór Jókai	hu	y	
+65019	A nap lovagja: regény	Sándor Bródy	hu		3
+25310	Histoire Médicale de l'Armée d'Orient. Volume 1	R. Desgenettes	fr	hz	
+28249	Histoire Médicale de l'Armée d'Orient. Volume 2	R. Desgenettes	fr	hz	
+32952	L'Illustration, No. 3734, 26 Septembre 1914		fr	hz	4

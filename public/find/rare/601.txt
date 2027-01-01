@@ -1,58 +1,58 @@
-21218	Mayfair, Belgravia, and Bayswater	G. E. Mitton		hj
-29515	The Battle of the Bays	Owen Seaman		ou
-10831	The Village in the Mountains; Conversion of Peter Bayssière; and History of a Bible	Sampson Vryling Stoddard Wilder		hr
-16898	Green Bays. Verses and Parodies	Arthur Quiller-Couch		ou
-38	The Jargon File, Version 2.9.10, 01 Jul 1992			u
-817	The Jargon File, Version 4.0.0, 24 Jul 1996			
-32352	Punch - Volume 25 (Jul-Dec 1853)			du
-9604	Hung Lou Meng, or, the Dream of the Red Chamber, a Chinese Novel, Book II	Xueqin Cao		
-64450	Engelsch woordenboek. Eerste deel: Engelsch-Nederlandsch	K. ten Bruggencate	nl	
-64478	Engelsch woordenboek. Eerste deel: Engelsch-Nederlandsch (met uitgeschreven verkortingen)	K. ten Bruggencate	nl	
-21800	De complete werken van Joost van Vondel. Eerste deel	Joost van den Vondel	nl	do
-51052	Gereformeerde dogmatiek. Eerste deel. Inleiding. Principia.	Herman Bavinck	nl	r
-20060	Gevleugelde Daden: Avonturen der Eerste Hollandsche Luchtschippers	Herman Heijermans	nl	au
-38667	De kinderen van Kapitein Grant, eerste deel (van 3)	Jules Verne	nl	a
-25258	Formosa, de eerste kolonie van Japan	Réginald Kann	nl	ht
-45874	Duizend en één Nacht. Arabische vertellingen. Eerste deel		nl	afv
-42858	De ontredderden. Eerste bundel. I en II.	Gertrudis Hendricus Ignaaz van Hulzen	nl	+
-42903	Het eerste ontwerp voor de bedijking der Zuiderzee, 1848	Jakob Kloppenburg and Pieter Faddegon	nl	hs
-8468	De ondergang der Eerste Wareld	Willem Bilderdijk	nl	fov
-21974	Eens Engelschman's eerste indrukken van New-York	Stuart Martin	nl	t
-34154	Schetsen, Eerste bundel	Herman Heijermans	nl	+y
-6959	Myne eerste vlerken	Eugeen Edward Stroobant	nl	+o
-22474	Fringilla: Some Tales In Verse	R. D. Blackmore		+o
-50509	Baby-Land	Almira Louisa Corey Frink		+cor
-19876	On the Fringe of the Great Fight	George Gallie Nasmith		!bhz
-33914	Myology and Serology of the Avian Family Fringillidae: A Taxonomic Study	William B. Stallcup		s
-18170	The Excellence of the Rosary	Math Josef Frings		r
-3307	The Pagan Tribes of Borneo	Charles Hose and William McDougall		
-28037	In Doublet and Hose: A Story for Girls	Lucy Foster Madison		+ach
-36946	Biography of Rev. Hosea Ballou	Maturin M. Ballou		bhr
-8225	A Series of Letters, in Defence of Divine Revelation	Hosea Ballou		qr
-8028	The Bible, King James version, Book 28: Hosea			r
-29797	The Prison Chaplaincy, And Its Experiences	Hosea Quinby		bhr
-8255	The World English Bible (WEB): Hosea			+hr
-63804	L'esprit dans l'histoire: Recherches et curiosités sur les mots historiques	Edouard Fournier	fr	h
-50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy
-29169	Dictionnaire des calembours et des jeux de mots, lazzis, coqs-à-l'âne, quolibets, quiproquos, amphigouris…	Eugène Le Gai and Pierre-Alexandre Gratet-Duplessis	fr	+u
-4935	Pathologie Verbale, ou Lésions de certains mots dans le cours de l'usage	Emile Littré	fr	
-53428	Die Naturwissenschaften in ihrer Entwicklung und in ihrem Zusammenhange, I. Band	Friedrich Dannemann	de	hms
-54127	Die Naturwissenschaften in ihrer Entwicklung und in ihrem Zusammenhange, II. Band	Friedrich Dannemann	de	hmqs
-57952	Die Naturwissenschaften in ihrer Entwicklung und in ihrem Zusammenhange, III. Band	Friedrich Dannemann	de	hs
-50901	Das Abendmahl im Zusammenhang mit dem Leben Jesu und der Geschichte des Urchristentums	Albert Schweitzer	de	!hqr
-49995	»1906«. Der Zusammenbruch der alten Welt	Ferdinand Heinrich Grautoff	de	h
-59493	Die Naturwissenschaften in ihrer Entwicklung und in ihrem Zusammenhange, IV. Band	Friedrich Dannemann	de	hs
-2053	The American Republic: Its Constitution, Tendencies, and Destiny	Orestes Augustus Brownson		h
-56547	Orestes	Euripides	sv	+d
-40225	America Discovered by the Welsh in 1170 A.D.	Benjamin Franklin Bowen		h
-54404	Mehalah: A Story of the Salt Marshes	S. Baring-Gould		+
-38933	By Canadian Streams	Lawrence J. Burpee		ht
-30145	Pathfinders of the Great Plains: A Chronicle of La Vérendrye and his Sons	Lawrence J. Burpee		bh
-25041	Humour of the North	Lawrence J. Burpee		uy
-36249	Among the Canadian Alps	Lawrence J. Burpee		hnt
-8484	Scientific American Supplement, No. 430, March 29, 1884			ns
-18337	Chambers's Edinburgh Journal, No. 430			
-11743	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 548, May 26, 1832			
-70601	Archeology of the lower Mimbres valley, New Mexico	Jesse Walter Fewkes		h
-57349	Table d'Hôte	W. Pett Ridge		uy
-58955	The Girl's Own Paper, Vol. XX. No. 999, February 18, 1899			c
+21218	Mayfair, Belgravia, and Bayswater	G. E. Mitton		hj	3
+29515	The Battle of the Bays	Owen Seaman		ou	
+10831	The Village in the Mountains; Conversion of Peter Bayssière; and History of a Bible	Sampson Vryling Stoddard Wilder		hr	
+16898	Green Bays. Verses and Parodies	Arthur Quiller-Couch		ou	
+38	The Jargon File, Version 2.9.10, 01 Jul 1992			u	
+817	The Jargon File, Version 4.0.0, 24 Jul 1996				
+32352	Punch - Volume 25 (Jul-Dec 1853)			du	12
+9604	Hung Lou Meng, or, the Dream of the Red Chamber, a Chinese Novel, Book II	Xueqin Cao			
+64450	Engelsch woordenboek. Eerste deel: Engelsch-Nederlandsch	K. ten Bruggencate	nl		2
+64478	Engelsch woordenboek. Eerste deel: Engelsch-Nederlandsch (met uitgeschreven verkortingen)	K. ten Bruggencate	nl		2
+21800	De complete werken van Joost van Vondel. Eerste deel	Joost van den Vondel	nl	do	
+51052	Gereformeerde dogmatiek. Eerste deel. Inleiding. Principia.	Herman Bavinck	nl	r	
+20060	Gevleugelde Daden: Avonturen der Eerste Hollandsche Luchtschippers	Herman Heijermans	nl	au	
+38667	De kinderen van Kapitein Grant, eerste deel (van 3)	Jules Verne	nl	a	6
+25258	Formosa, de eerste kolonie van Japan	Réginald Kann	nl	ht	
+45874	Duizend en één Nacht. Arabische vertellingen. Eerste deel		nl	afv	
+42858	De ontredderden. Eerste bundel. I en II.	Gertrudis Hendricus Ignaaz van Hulzen	nl	+	
+42903	Het eerste ontwerp voor de bedijking der Zuiderzee, 1848	Jakob Kloppenburg and Pieter Faddegon	nl	hs	
+8468	De ondergang der Eerste Wareld	Willem Bilderdijk	nl	fov	
+21974	Eens Engelschman's eerste indrukken van New-York	Stuart Martin	nl	t	
+34154	Schetsen, Eerste bundel	Herman Heijermans	nl	+y	
+6959	Myne eerste vlerken	Eugeen Edward Stroobant	nl	+o	
+22474	Fringilla: Some Tales In Verse	R. D. Blackmore		+o	4
+50509	Baby-Land	Almira Louisa Corey Frink		+cor	
+19876	On the Fringe of the Great Fight	George Gallie Nasmith		!bhz	
+33914	Myology and Serology of the Avian Family Fringillidae: A Taxonomic Study	William B. Stallcup		s	
+18170	The Excellence of the Rosary	Math Josef Frings		r	
+3307	The Pagan Tribes of Borneo	Charles Hose and William McDougall			
+28037	In Doublet and Hose: A Story for Girls	Lucy Foster Madison		+ach	
+36946	Biography of Rev. Hosea Ballou	Maturin M. Ballou		bhr	
+8225	A Series of Letters, in Defence of Divine Revelation	Hosea Ballou		qr	
+8028	The Bible, King James version, Book 28: Hosea			r	
+29797	The Prison Chaplaincy, And Its Experiences	Hosea Quinby		bhr	
+8255	The World English Bible (WEB): Hosea			+hr	
+63804	L'esprit dans l'histoire: Recherches et curiosités sur les mots historiques	Edouard Fournier	fr	h	
+50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy	
+29169	Dictionnaire des calembours et des jeux de mots, lazzis, coqs-à-l'âne, quolibets, quiproquos, amphigouris…	Eugène Le Gai and Pierre-Alexandre Gratet-Duplessis	fr	+u	
+4935	Pathologie Verbale, ou Lésions de certains mots dans le cours de l'usage	Emile Littré	fr		
+53428	Die Naturwissenschaften in ihrer Entwicklung und in ihrem Zusammenhange, I. Band	Friedrich Dannemann	de	hms	5
+54127	Die Naturwissenschaften in ihrer Entwicklung und in ihrem Zusammenhange, II. Band	Friedrich Dannemann	de	hmqs	12
+57952	Die Naturwissenschaften in ihrer Entwicklung und in ihrem Zusammenhange, III. Band	Friedrich Dannemann	de	hs	8
+50901	Das Abendmahl im Zusammenhang mit dem Leben Jesu und der Geschichte des Urchristentums	Albert Schweitzer	de	!hqr	
+49995	»1906«. Der Zusammenbruch der alten Welt	Ferdinand Heinrich Grautoff	de	h	
+59493	Die Naturwissenschaften in ihrer Entwicklung und in ihrem Zusammenhange, IV. Band	Friedrich Dannemann	de	hs	9
+2053	The American Republic: Its Constitution, Tendencies, and Destiny	Orestes Augustus Brownson		h	
+56547	Orestes	Euripides	sv	+d	
+40225	America Discovered by the Welsh in 1170 A.D.	Benjamin Franklin Bowen		h	
+54404	Mehalah: A Story of the Salt Marshes	S. Baring-Gould		+	
+38933	By Canadian Streams	Lawrence J. Burpee		ht	
+30145	Pathfinders of the Great Plains: A Chronicle of La Vérendrye and his Sons	Lawrence J. Burpee		bh	
+25041	Humour of the North	Lawrence J. Burpee		uy	
+36249	Among the Canadian Alps	Lawrence J. Burpee		hnt	3
+8484	Scientific American Supplement, No. 430, March 29, 1884			ns	8
+18337	Chambers's Edinburgh Journal, No. 430				
+11743	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 548, May 26, 1832				
+70601	Archeology of the lower Mimbres valley, New Mexico	Jesse Walter Fewkes		h	11
+57349	Table d'Hôte	W. Pett Ridge		uy	
+58955	The Girl's Own Paper, Vol. XX. No. 999, February 18, 1899			c	

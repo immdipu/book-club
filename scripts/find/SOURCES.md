@@ -5,7 +5,7 @@ The app downloads a book from the places below when somebody opens it. It never 
 
 The list itself is small for the people who search. They download `popular.txt` with 3,300 books (0.1 MB) when they tap
 the search field, and for every word they type a file from `rare/` (about 10 KB) with the other books that have
-that word.
+that word. The small pictures of the covers have about 4 KB each, and only those on the screen are downloaded.
 
 | Library                                                 | Books  | Kept only if                                      | The file comes from                      |
 | ------------------------------------------------------- | ------ | ------------------------------------------------- | ---------------------------------------- |
@@ -19,8 +19,13 @@ that word.
   a book may not be free yet. The app says "may have copyright in your country" next to a book when its writer
   or translator died less than 70 years ago.
 - **Its name is not in the books.** Their licence asks for that when a book is changed and shared. The app
-  takes only the text, removes the header, the licence and every line about Project Gutenberg, and sets the
-  text on new pages. `tests/unit/makePdf.test.ts` checks this.
+  takes only the text and the drawings, removes the header, the licence and every line about Project Gutenberg, and
+  sets the rest on new pages. `tests/unit/makePdf.test.ts` checks this.
+- **Covers.** About half of the popular books have the real cover of an old edition. The others have one that
+  Project Gutenberg has made, with its name on it, so the app draws a coloured cover for them. 17 real covers show
+  the name too. They are in `named-covers.txt`, and these books also get a coloured one. Only the 2,700 popular
+  books were checked for this, by reading the text on their covers. Some of the rarer books may have such a cover.
+- **Large books.** Above 50 MB, the app downloads only the text and the cover, without the drawings.
 - **Its own site is not used for downloads,** because it asks programs not to, and browsers may not read its
   files from another site. The app reads
   [a public copy on Hugging Face](https://huggingface.co/datasets/flymin/Project_Gutenberg_EPUB): 26 large ZIP

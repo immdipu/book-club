@@ -1,77 +1,77 @@
-25	The 1991 CIA World Factbook	United States. Central Intelligence Agency		
-50448	The Coronado Expedition, 1540-1542.	George Parker Winship		h
-2860	Framley Parsonage	Anthony Trollope		
-40861	The Journal of the Debates in the Convention which Framed the Constitution of the United States, May-September…	United States. Constitutional Convention and James Madison		h
-3414	The South Pole; an account of the Norwegian Antarctic expedition in the "Fram," 1910-1912 — Volume 1	Roald Amundsen		aht
-19319	A Description of the Bar-and-Frame-Hive	William Augustus Munn		ns
-3415	The South Pole; an account of the Norwegian antarctic expedition in the "Fram," 1910-1912 — Volume 2	Roald Amundsen		aht
-50306	Rinaldo ardito: Frammenti inediti pubblicati sul manoscritto originale	Lodovico Ariosto	it	aflov
-67931	Frammenti letterari e filosofici	da Vinci Leonardo	it	bq
-15086	The Framework of Home Rule	Erskine Childers		h
-1806	The Frame Up	Richard Harding Davis		+e
-75345	The process of gilding and bronzing picture frames	Isaac H. Walker		j
-65399	Plank Frame Barn Construction	John L. Shawver		j
-78650	The framed fifty	Karl Decker		
-78464	Picture frames	Thyra Samter Winslow		!
-77980	Framtidens skugga	Edith Södergran	sv	
-20749	St. Ronan's Well	Walter Scott		
-16933	Joan of Arc	Ronald Sutherland Gower		bh
-34822	The Century Cook Book	Mary Ronald		+k
-14326	Ulster's Stand For Union	Ronald McNeill		h
-65712	The Tower of London, (Vol. 1 of 2)	Ronald Sutherland Gower		h
-68039	The Tower of London, (Vol. 2 of 2)	Ronald Sutherland Gower		h
-5046	State of the Union Addresses	Ronald Reagan		!h
-48153	Fables	Ronald Ross		+fov
-31782	The Poniard's Hilt; Or, Karadeucq and Ronan. A Tale of Bagauders and Vagres	Eugène Sue		ahx
-48485	Psychologies	Ronald Ross		+o
-34353	The Forest Habitat of the University of Kansas Natural History Reservation	Henry S. Fitch and Ronald L. McGregor		!hns
-59388	Memories of the future: Being memoirs of the years 1915‒1972, written in the year of grace 1988	Ronald Arbuthnott Knox		!bh
-54870	Philosophies	Ronald Ross		+oq
-75628	In the night	Ronald Gorell Barnes Gorell		!e
-72585	The viaduct murder	Ronald Arbuthnott Knox		!eu
-21389	Ronald Morton; or, the Fire Ships: A Story of the Last Naval War	William Henry Giles Kingston		ahz
-57896	Luncheons: A Cook's Picture Book	Mary Ronald		k
-59249	The flower beneath the foot: being a record of the early life of St. Laura de Nazianzi and the times in which…	Ronald Firbank		
-63308	Ronald and I; or, Studies from Life	Alfred Pretor		u
-73198	The three taps: A detective story without a moral	Ronald Arbuthnott Knox		+!e
-58720	Odette: A Fairy Tale for Weary People	Ronald Firbank		
-18215	Le marquis de Loc-Ronan	Ernest Capendu	fr	ah
-70073	Caprice	Ronald Firbank		+
-66300	Sorrow in Sunlight	Ronald Firbank		
-59873	The Sword of the King	Ronald MacDonald		h
-61536	The Dark Ages, 476-918	Charles Oman		h
-61419	The Empire and the Papacy, 918-1273	T. F. Tout		h
-39525	Aspects of Modern Oxford, by a Mere Don	A. D. Godley		h
-27280	The Praise of a Godly Woman	Hannibal Gamon		+r
-6669	Godliness : being reports of a series of addresses delivered at James's Hall, London, W. during 1881	Catherine Mumford Booth		r
-30690	The Casual Ward: Academic and Other Oddments	A. D. Godley		u
-70848	A godly medytacyon of the christen sowle, concerninge a loue towardes God and hys Christe	Queen Marguerite		qr
-14331	Judith of the Godless Valley	Honoré Morrow		+
-17898	Lyra Frivola	A. D. Godley		ou
-57068	The Festival of Spring, from the Díván of Jeláleddín	Maulana Jalal al-Din Rumi		o
-39268	The Eliminator; or, Skeleton Keys to Sacerdotal Secrets	Richard B. Westbrook		hqr
-53593	Yhteiskuntasopimuksesta, eli, Valtio-oikeuden johtavat aatteet	Jean-Jacques Rousseau	fi	q
-45562	Yhteiskunnan pylväät: Nelinäytöksinen näytelmä	Henrik Ibsen	fi	d
-50304	Arabian-pulweria: Komedia yhtenä näytöksenä, kahdella waihoksella	Ludvig Holberg	fi	du
-44821	Yhteiskunnallisen kysymyksen ydinkohdat	Rudolf Steiner	fi	q
-17912	Kommunistinen yhteiskunta vuonna 2000	Richard Michaelis	fi	
-56188	Rämeissä: Kuvaus yhteiskunnan pohjakerroksesta	Väinö Pietilä	fi	
-69663	Yhteiskunnan hylkäämä: Langenneen naisen päiväkirja	Margarete Böhme	fi	
-72635	Maattomia: Yhteiskunnallinen maalaisromaani	Veikko Korhonen	fi	
-67762	Kun elämä on ihanaa: Yhteiskoululaisromaani	Eva Hirn	fi	c
-73981	Tuomas Kokko: Yhteiskunnallinen kyläkuvaus	Veikko Korhonen	fi	
-72616	Rajaviiva: Yhteiskunnallinen maalaisromaani	Veikko Korhonen	fi	
-76932	Narrien yhteiskunnasta: muutamia kertomuksia	August Strindberg	fi	!ay
-78701	Yhteiskunnan uhri: Eräs elämäntarina	Anna Mathilda Cecilia Johannesdotter Johansson	fi	
-4062	Gaston de Latour; an unfinished romance	Walter Pater		h
-71313	The last crash	Kenneth Latour		+
-66426	Ki látott engem? Versek	Endre Ady	hu	o
-53768	Progetto filosofico di una completa riforma del culto e dell'educazione politico-morale del popolo ebreo, Tomo…	Aron Fernando	it	hqr
-2164	The Lumley Autograph	Susan Fenimore Cooper		u
-16503	Another World: Fragments from the Star City of Montalluyah	Benjamin Lumley		x
-24206	Sturmzeichen	Richard Skowronnek	de	+h
-70910	Bruder Leichtfuß und Stein am Bein: roman	Richard Skowronnek	de	
-68512	Der Musterknabe: Ein Roman aus den Masuren	Fritz Skowronnek	de	+
-12824	Olviretki Schleusingenissä; Leo ja Liina; Alma	Aleksis Kivi	fi	du
-75426	Geschichte des Araberaufstandes in Ost-Afrika	Rochus Schmidt	de	h
-34723	Η Γυφτοπούλα	Alexandros Papadiamantes	el	
+25	The 1991 CIA World Factbook	United States. Central Intelligence Agency			
+50448	The Coronado Expedition, 1540-1542.	George Parker Winship		h	17
+2860	Framley Parsonage	Anthony Trollope			6
+40861	The Journal of the Debates in the Convention which Framed the Constitution of the United States, May-September…	United States. Constitutional Convention and James Madison		h	
+3414	The South Pole; an account of the Norwegian Antarctic expedition in the "Fram," 1910-1912 — Volume 1	Roald Amundsen		aht	
+19319	A Description of the Bar-and-Frame-Hive	William Augustus Munn		ns	
+3415	The South Pole; an account of the Norwegian antarctic expedition in the "Fram," 1910-1912 — Volume 2	Roald Amundsen		aht	
+50306	Rinaldo ardito: Frammenti inediti pubblicati sul manoscritto originale	Lodovico Ariosto	it	aflov	
+67931	Frammenti letterari e filosofici	da Vinci Leonardo	it	bq	
+15086	The Framework of Home Rule	Erskine Childers		h	
+1806	The Frame Up	Richard Harding Davis		+e	
+75345	The process of gilding and bronzing picture frames	Isaac H. Walker		j	
+65399	Plank Frame Barn Construction	John L. Shawver		j	
+78650	The framed fifty	Karl Decker			
+78464	Picture frames	Thyra Samter Winslow		!	
+77980	Framtidens skugga	Edith Södergran	sv		
+20749	St. Ronan's Well	Walter Scott			
+16933	Joan of Arc	Ronald Sutherland Gower		bh	
+34822	The Century Cook Book	Mary Ronald		+k	22
+14326	Ulster's Stand For Union	Ronald McNeill		h	
+65712	The Tower of London, (Vol. 1 of 2)	Ronald Sutherland Gower		h	14
+68039	The Tower of London, (Vol. 2 of 2)	Ronald Sutherland Gower		h	14
+5046	State of the Union Addresses	Ronald Reagan		!h	
+48153	Fables	Ronald Ross		+fov	
+31782	The Poniard's Hilt; Or, Karadeucq and Ronan. A Tale of Bagauders and Vagres	Eugène Sue		ahx	
+48485	Psychologies	Ronald Ross		+o	
+34353	The Forest Habitat of the University of Kansas Natural History Reservation	Henry S. Fitch and Ronald L. McGregor		!hns	
+59388	Memories of the future: Being memoirs of the years 1915‒1972, written in the year of grace 1988	Ronald Arbuthnott Knox		!bh	
+54870	Philosophies	Ronald Ross		+oq	
+75628	In the night	Ronald Gorell Barnes Gorell		!e	
+72585	The viaduct murder	Ronald Arbuthnott Knox		!eu	
+21389	Ronald Morton; or, the Fire Ships: A Story of the Last Naval War	William Henry Giles Kingston		ahz	
+57896	Luncheons: A Cook's Picture Book	Mary Ronald		k	19
+59249	The flower beneath the foot: being a record of the early life of St. Laura de Nazianzi and the times in which…	Ronald Firbank			
+63308	Ronald and I; or, Studies from Life	Alfred Pretor		u	
+73198	The three taps: A detective story without a moral	Ronald Arbuthnott Knox		+!e	
+58720	Odette: A Fairy Tale for Weary People	Ronald Firbank			
+18215	Le marquis de Loc-Ronan	Ernest Capendu	fr	ah	
+70073	Caprice	Ronald Firbank		+	
+66300	Sorrow in Sunlight	Ronald Firbank			
+59873	The Sword of the King	Ronald MacDonald		h	
+61536	The Dark Ages, 476-918	Charles Oman		h	2
+61419	The Empire and the Papacy, 918-1273	T. F. Tout		h	3
+39525	Aspects of Modern Oxford, by a Mere Don	A. D. Godley		h	
+27280	The Praise of a Godly Woman	Hannibal Gamon		+r	2
+6669	Godliness : being reports of a series of addresses delivered at James's Hall, London, W. during 1881	Catherine Mumford Booth		r	
+30690	The Casual Ward: Academic and Other Oddments	A. D. Godley		u	
+70848	A godly medytacyon of the christen sowle, concerninge a loue towardes God and hys Christe	Queen Marguerite		qr	
+14331	Judith of the Godless Valley	Honoré Morrow		+	
+17898	Lyra Frivola	A. D. Godley		ou	
+57068	The Festival of Spring, from the Díván of Jeláleddín	Maulana Jalal al-Din Rumi		o	
+39268	The Eliminator; or, Skeleton Keys to Sacerdotal Secrets	Richard B. Westbrook		hqr	
+53593	Yhteiskuntasopimuksesta, eli, Valtio-oikeuden johtavat aatteet	Jean-Jacques Rousseau	fi	q	
+45562	Yhteiskunnan pylväät: Nelinäytöksinen näytelmä	Henrik Ibsen	fi	d	
+50304	Arabian-pulweria: Komedia yhtenä näytöksenä, kahdella waihoksella	Ludvig Holberg	fi	du	
+44821	Yhteiskunnallisen kysymyksen ydinkohdat	Rudolf Steiner	fi	q	
+17912	Kommunistinen yhteiskunta vuonna 2000	Richard Michaelis	fi		
+56188	Rämeissä: Kuvaus yhteiskunnan pohjakerroksesta	Väinö Pietilä	fi		
+69663	Yhteiskunnan hylkäämä: Langenneen naisen päiväkirja	Margarete Böhme	fi		
+72635	Maattomia: Yhteiskunnallinen maalaisromaani	Veikko Korhonen	fi		
+67762	Kun elämä on ihanaa: Yhteiskoululaisromaani	Eva Hirn	fi	c	
+73981	Tuomas Kokko: Yhteiskunnallinen kyläkuvaus	Veikko Korhonen	fi		
+72616	Rajaviiva: Yhteiskunnallinen maalaisromaani	Veikko Korhonen	fi		
+76932	Narrien yhteiskunnasta: muutamia kertomuksia	August Strindberg	fi	!ay	
+78701	Yhteiskunnan uhri: Eräs elämäntarina	Anna Mathilda Cecilia Johannesdotter Johansson	fi		
+4062	Gaston de Latour; an unfinished romance	Walter Pater		h	
+71313	The last crash	Kenneth Latour		+	
+66426	Ki látott engem? Versek	Endre Ady	hu	o	
+53768	Progetto filosofico di una completa riforma del culto e dell'educazione politico-morale del popolo ebreo, Tomo…	Aron Fernando	it	hqr	
+2164	The Lumley Autograph	Susan Fenimore Cooper		u	
+16503	Another World: Fragments from the Star City of Montalluyah	Benjamin Lumley		x	
+24206	Sturmzeichen	Richard Skowronnek	de	+h	
+70910	Bruder Leichtfuß und Stein am Bein: roman	Richard Skowronnek	de		
+68512	Der Musterknabe: Ein Roman aus den Masuren	Fritz Skowronnek	de	+	
+12824	Olviretki Schleusingenissä; Leo ja Liina; Alma	Aleksis Kivi	fi	du	
+75426	Geschichte des Araberaufstandes in Ost-Afrika	Rochus Schmidt	de	h	
+34723	Η Γυφτοπούλα	Alexandros Papadiamantes	el		

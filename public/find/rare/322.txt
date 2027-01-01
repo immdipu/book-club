@@ -1,196 +1,196 @@
 lets-read/1eacdf6c-17fc-4fcc-9980-29222d1030ff	Strawla, Queen of Garbage	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/1eacdf6c-17fc-4fcc-9980-29222d1030ff/Strawla,-Reyna-sang-mga-Basura_eng_PORTRAIT_V12024.04.03T110911+0000.pdf	https://letsread-images.hamropatro.com/Mpy-TmzvgAJ_MlSKCqlMc-xP3MQ=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/82b1aeb3-8ad1-48a9-8d98-a62a4ad454ec.jpg
 lets-read/7a4a97cf-82cf-42e4-9900-15bf38111410	The Garbage Monster	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/7a4a97cf-82cf-42e4-9900-15bf38111410/The-Garbage-Monster_eng_PORTRAIT_V12024.04.02T192420+0000.pdf	https://letsread-images.hamropatro.com/z10RxQN_k4n6pRxSlO9JGrZGeD4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/bf3baeee-823c-4d8a-a782-da1ce8144652.jpg
-20869	The Skylark of Space	E. E. Smith and Lee Hawkins Garby		!ax
-14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh
-21399	Dick and his cat: an old tale in a new garb	Mary Ellis		cfv
-62605	Sewage and Garbage Disposal on the Farm	J. W. Rockey and Joseph Winslow Simons		s
-24292	La Montarino: la poemaro pri Veslemey	Arne Garborg	eo	!fov
-19178	Kyläkertomuksia	Arne Garborg	fi	y
-62759	Leiv	Arne Garborg	fi	
-35257	Paholaiselle luvattu	Arne Garborg	fi	
+20869	The Skylark of Space	E. E. Smith and Lee Hawkins Garby		!ax	
+14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh	
+21399	Dick and his cat: an old tale in a new garb	Mary Ellis		cfv	
+62605	Sewage and Garbage Disposal on the Farm	J. W. Rockey and Joseph Winslow Simons		s	
+24292	La Montarino: la poemaro pri Veslemey	Arne Garborg	eo	!fov	
+19178	Kyläkertomuksia	Arne Garborg	fi	y	
+62759	Leiv	Arne Garborg	fi		
+35257	Paholaiselle luvattu	Arne Garborg	fi		
 lets-read/10c1538e-5b98-4132-ad5e-c8203d7af65f	Jungle Brew	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/10c1538e-5b98-4132-ad5e-c8203d7af65f/Jungle-Brew__PORTRAIT_V12024.04.03T182838+0000.pdf	https://letsread-images.hamropatro.com/ReNJVM98KPoWUkkBJXBJhigvLJw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/d40b6e35-6167-4d99-95f9-a74a225c9e0f.jpg
-58988	Character Sketches of Romance, Fiction, and the Drama, Vol. 4	Ebenezer Cobham Brewer		
-58596	Character Sketches of Romance, Fiction, and the Drama, Vol. 2	Ebenezer Cobham Brewer		
-25992	The Martyrs of Science, or, The lives of Galileo, Tycho Brahe, and Kepler	David Brewster		bhs
-11431	Character Sketches of Romance, Fiction and the Drama, Vol. 1	Ebenezer Cobham Brewer		
-20851	Character Sketches of Romance, Fiction and the Drama, Vol. 3	Ebenezer Cobham Brewer		
-53311	The Life of Sir Isaac Newton	David Brewster		bs
-42220	History of Linn County Iowa	Luther Albertus Brewer and Barthinius L. Wick		h
-4709	Brewster's Millions	George Barr McCutcheon		+u
-55382	Field book of common rocks and minerals: for identifying the rocks and minerals of the United States and…	Frederic Brewster Loomis		!s
-47961	Natural Wonders	Edwin Tenney Brewster		+!cs
-25942	The Translations of Beowulf: A Critical Bibliography	Chauncey Brewster Tinker		!
-40652	A Guide to the Scientific Knowledge of Things Familiar	Ebenezer Cobham Brewer		s
-74417	The kaleidoscope: its history, theory and construction. With its application to the fine and useful arts	David Brewster		js
-51645	Letters on Natural Magic; Addressed to Sir Walter Scott, Bart.	David Brewster		hs
-52302	Those Brewster Children	Florence Morse Kingsley		cl
-54370	What's What in America	Eugene V. Brewster		h
-48001	The Juvenile Lavater; or, A Familiar Explanation of the Passions of Le Brun	George Brewer		c
-8900	The London and Country Brewer			k
-71916	The salon and English letters: Chapters on the interrelations of literature and society in the age of Johnson	Chauncey Brewster Tinker		!h
-20663	The American Practical Brewer and Tanner	Joseph Coppinger		k
-74077	The Deseado Formation of Patagonia	Frederic Brewster Loomis		s
-71483	The stereoscope: its history, theory, and construction, with its application to the fine and useful arts and…	David Brewster		hjs
-49991	The First Book of Eskimos	Benjamin Brewster		+!c
-9406	Government by the Brewers?	Adolph Keitel		h
-56784	The Theory and Practice of Brewing	Michael Combrune		ks
-33072	Stevenson's Perfect Virtues, as Exemplified by Leigh Hunt	Luther Albertus Brewer		b
-35597	A Treatise on the Brewing of Beer	E. Hughes		k
-20385	Some Three Hundred Years Ago	Edith Gilman Brewster		!ach
+58988	Character Sketches of Romance, Fiction, and the Drama, Vol. 4	Ebenezer Cobham Brewer			
+58596	Character Sketches of Romance, Fiction, and the Drama, Vol. 2	Ebenezer Cobham Brewer			
+25992	The Martyrs of Science, or, The lives of Galileo, Tycho Brahe, and Kepler	David Brewster		bhs	
+11431	Character Sketches of Romance, Fiction and the Drama, Vol. 1	Ebenezer Cobham Brewer			
+20851	Character Sketches of Romance, Fiction and the Drama, Vol. 3	Ebenezer Cobham Brewer			
+53311	The Life of Sir Isaac Newton	David Brewster		bs	
+42220	History of Linn County Iowa	Luther Albertus Brewer and Barthinius L. Wick		h	10
+4709	Brewster's Millions	George Barr McCutcheon		+u	
+55382	Field book of common rocks and minerals: for identifying the rocks and minerals of the United States and…	Frederic Brewster Loomis		!s	11
+47961	Natural Wonders	Edwin Tenney Brewster		+!cs	5
+25942	The Translations of Beowulf: A Critical Bibliography	Chauncey Brewster Tinker		!	
+40652	A Guide to the Scientific Knowledge of Things Familiar	Ebenezer Cobham Brewer		s	
+74417	The kaleidoscope: its history, theory and construction. With its application to the fine and useful arts	David Brewster		js	3
+51645	Letters on Natural Magic; Addressed to Sir Walter Scott, Bart.	David Brewster		hs	2
+52302	Those Brewster Children	Florence Morse Kingsley		cl	
+54370	What's What in America	Eugene V. Brewster		h	
+48001	The Juvenile Lavater; or, A Familiar Explanation of the Passions of Le Brun	George Brewer		c	
+8900	The London and Country Brewer			k	
+71916	The salon and English letters: Chapters on the interrelations of literature and society in the age of Johnson	Chauncey Brewster Tinker		!h	
+20663	The American Practical Brewer and Tanner	Joseph Coppinger		k	
+74077	The Deseado Formation of Patagonia	Frederic Brewster Loomis		s	8
+71483	The stereoscope: its history, theory, and construction, with its application to the fine and useful arts and…	David Brewster		hjs	4
+49991	The First Book of Eskimos	Benjamin Brewster		+!c	2
+9406	Government by the Brewers?	Adolph Keitel		h	
+56784	The Theory and Practice of Brewing	Michael Combrune		ks	
+33072	Stevenson's Perfect Virtues, as Exemplified by Leigh Hunt	Luther Albertus Brewer		b	
+35597	A Treatise on the Brewing of Beer	E. Hughes		k	
+20385	Some Three Hundred Years Ago	Edith Gilman Brewster		!ach	
 lets-read/fa8fb762-2336-4ea7-804e-f0bdd6b83231	Uh Oh, Pang Pang Is Up to Something	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/fa8fb762-2336-4ea7-804e-f0bdd6b83231/यो-पाँडेले-फेरि-के-गरेछ_eng_PORTRAIT_V12024.04.03T171129+0000.pdf	https://letsread-images.hamropatro.com/KNmylj3RiPa4PMkdnQxbrAl8a38=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/325bda35-261f-44c1-a20d-a0c8e5569f1c.jpg
-51408	Angel's Egg	Edgar Pangborn		!x
-39826	The Trial of Callista Blake	Edgar Pangborn		!e
-39572	West of the sun	Edgar Pangborn		+!x
-39907	Wilderness of Spring	Edgar Pangborn		+!hz
-51379	The Music Master of Babylon	Edgar Pangborn		+!x
-59250	The PanGerman Plot Unmasked: Berlin's formidable peace-trap of "the drawn war"	André Chéradame		hz
-17257	Isa Pang Bayani	Juan Lauro Arsciwals	tl	h
-26536	The Good Neighbors	Edgar Pangborn		!xy
-71917	Pangborn's paradox	David Mason		!uxy
-78607	Journal de la société de 1789 - Nº III	François de Pange and others	fr	
-27327	Agricultural Implements and Machines in the Collection of the National Museum of History and Technology	John T. Schlebecker		hs
-40782	Smithsonian Institution - United States National Museum - Bulletin 240	Museum of History and Technology		h
-33102	Bloodletting Instruments in the National Museum of History and Technology	Audrey B. Davis and Toby A. Appel		h
-19302	Dinosaurs, with Special Reference to the American Museum Collections	William Diller Matthew		!s
-76000	A guide to the Egyptian collections in the British Museum	British Museum. Department of Egyptian and Assyrian Antiquities		h
-25548	Rollo's Museum	Jacob Abbott		ac
-52081	A Guide to the Exhibition Illustrating Greek and Roman Life	British Museum. Department of Greek and Roman Antiquities		h
-20085	The Tragic Muse	Henry James		
-30055	The 1893 Duryea Automobile In the Museum of History and Technology	Donald H. Berkebile		!h
-277	Trinity Site	National Atomic Museum		hz
-75040	The wonders of the world: a complete museum, descriptive and pictorial, of the wonderful phenomena and results…	John Loraine Abbott		js
-48094	Sumerian Hymns from Cuneiform Texts in the British Museum			frv
-43416	Rambles in Rome: an archæological and historical guide to the museums, galleries, villas, churches, and…	S. Russell Forbes		ht
-27988	Museum of Antiquity: A Description of Ancient Life	L. W. Yaggy and T. L. Haines		h
-45741	Smithsonian Institution - United States National Museum - Bulletin 249	Ivor Noël Hume and C. Malcolm Watkins		!h
-53531	Fire-making Apparatus in the U. S. National Museum	Walter Hough		h
-54835	Le musée du Louvre, tome 2 (of 2)	Armand Dayot	fr	hj
-52230	Catalogue of the Manuscripts in the Spanish Language in the British Museum. Vol. 4	Pascual de Gayangos and British Museum. Department of Manuscripts		
-39785	Tunnel Engineering: A Museum Treatment	Robert M. Vogel		h
-37558	A Catalogue of Sculpture in the Department of Greek and Roman Antiquities, British Museum, Volume 1 (of 2)	A. H. Smith		hj
-36082	White House China of the Lincoln Administration in the Museum of History and Technology	Margaret Brown Klapthor		!h
-49439	A Book of Porcelain: Fine examples in the Victoria & Albert Museum	Bernard Rackham		!j
-13575	How to Observe in Archaeology	British Museum		
-67389	Lives of the Founders of the British Museum, Part 1 of 2	Edward Edwards		bh
-51023	Le musée du Louvre, tome 1 (of 2)	Armand Dayot	fr	j
-1912	The Muse of the Department	Honoré de Balzac		
-67390	Lives of the Founders of the British Museum, Part 2 of 2	Edward Edwards		h
-46268	Die Musen: Eine Ode	Paul Claudel	de	fov
-71854	Robert Merry's Museum, Volumes I-II (1841)			cy
-31751	What bird is that?: A pocket museum of the land birds of the eastern United States, arranged according to…	Frank M. Chapman		n
-20301	A Museum for Young Gentlemen and Ladies			ch
-47147	An Introduction to the Study of Meteorites	British Museum. Department of Mineralogy and L. Fletcher		hs
-33198	The Borghesi Astronomical Clock in the Museum of History and Technology	Silvio A. Bedini		!h
-73736	Robert Merry's Museum, Volumes V-VI (1843)			c
-49274	A Guide to the Exhibition of English Medals	British Museum. Department of Coins and Medals and Herbert A. Grueber		h
-53371	The Haslemere Museum Gazette, Vol. 1, No. 2, June 1906			hjn
-65908	Illuminated illustrations of Froissart; Selected from the ms. in the British museum.	Jean Froissart		hj
-68231	The daily life of the Greeks and Romans as illustrated in the classical collections	Helen McClees and Metropolitan Museum of Art		h
-73609	A guide to the shell and starfish galleries: (Mollusca, Polyzoa, Brachiopoda, Tunicata, Echinoderma, and…	British Museum. Department of Zoology and others		ns
-73026	Robert Merry's museum, Volumes III-IV (1842)			ac
-23742	Charley's Museum			cn
-74370	House beautiful: or, The Bible museum	A. L. O. E.		r
-17606	Throwing-sticks in the National Museum	Otis Tufton Mason		
-13755	How to See the British Museum in Four Visits	Blanchard Jerrold		ht
-57421	Rockets, Missiles, and Spacecraft of the National Air and Space Museum, Smithsonian Institution	Lynne C. Murphy		!h
-72598	The meaning of pictures: Six lectures given for Columbia University at the Metropolitan Museum of Art	John C. Van Dyke		j
-51340	The Mentor: The Metropolitan Museum of Art, Vol. 6, Num. 9, Serial No. 157, June 15, 1918	Sydney P. Noe		!j
-70557	Robert Merry's Museum, Vol. VII, No. 1-6			c
-29207	Cleo The Magnificent; Or, The Muse of the Real: A Novel	Louis Zangwill		
-57098	British Museum (Natural History) General Guide	British Museum		hs
-70206	The carriages at Shelburne Museum	Lilian Baker Carlisle		!hj
-29234	Presentation Pieces in the Museum of History and Technology	Margaret Brown Klapthor		!hj
-67322	In a Canadian Canoe; The Nine Muses Minus One, and Other Stories	Barry Pain		+uy
-71144	Robert Merry's Museum, Vol. VIII, July to December, 1844			cho
-39087	On the supply of printed books from the library to the reading room of the British Museum	Anthony Panizzi		h
-21257	Les Muses de la Nouvelle France	Marc Lescarbot	fr	o
-57518	Catalogue of the Retrospective Loan Exhibition of European Tapestries	San Francisco Museum of Art and Phyllis Ackerman		!hj
-71896	Führer durch das k. k. österreichische Museum für Kunst und Industrie	K.K. Österreichisches Museum für Kunst und Industrie	de	hj
-36543	The Motley Muse (Rhymes for the Times)	Harry Graham		ou
-57117	Henry Ford: Highlights of His Life	Henry Ford Museum and Greenfield Village		bhi
-69699	Supplement to the catalogue of seals and whales in the British Museum	John Edward Gray		ns
-59208	Mound State Monument, Moundville, Alabama	Alabama Museum of Natural History		h
-64712	A brief guide to the Food Collection	Bethnal Green Museum		s
-37228	Index to University of Kansas Publications, Museum of Natural History, Volume 1	University of Kansas		!n
-65342	Texas Museum Directory, 1985	Texas Historical Commission		h
-66634	Guide to the Canyon Area	Yellowstone Library and Museum Association and United States. National Park Service		nt
-65858	Spruce Tree House Trail Guide: Mesa Verde National Park, Colorado	Mesa Verde Museum Association and United States. National Park Service		ht
-59946	Shapes of Greek Vases	Metropolitan Museum of Art		hj
-67760	The Memoirs of a Swine in the Land of Kultur; or, How it Felt to be a Prisoner of War	Benjamin Muse		!bhz
-65034	Velázquez en el museo del Prado	A. de Beruete y Moret	es	hj
-62839	Badger House Community: Trail Guide	Mesa Verde Museum Association		ht
-63500	Muse and Mint	Walter Seymour Percy		o
-9043	May Day with the Muses	Robert Bloomfield		o
-73551	Type specimens of amphibians and reptiles in the Museum of Natural History, the University of Kansas	William Edward Duellman and Barbara Berg		!s
-72785	Lord Lister No. 0117: De museumdiefstal	Theo von Blankensee and Kurt Matull	nl	e
-65547	Pioneer Auto Museum and Antique Town, Murdo, South Dakota	Pioneer Auto Museum		bh
-63212	The Living Museum, Vol. XV No. 6, October 1953			!hn
-77521	Lord Lister No. 0038: Een Museumdiefstal	Kurt Matull and Theo von Blankensee	nl	
-26862	Howard Pyle's Book of pirates : fiction, fact & fancy concerning the buccaneers & marooners of the Spanish…	Howard Pyle		ay
-1557	Men of Iron	Howard Pyle		ah
-2865	Otto of the Silver Hand	Howard Pyle		+h
-49001	Mother's Nursery Tales	Katharine Pyle		+cfv
-10745	The Story of the Champions of the Round Table	Howard Pyle		fv
-48351	Wonder Tales from Many Lands	Katharine Pyle		+cfvy
-48593	As the Goose Flies	Katharine Pyle		+acfx
-973	Howard Pyle's Book of Pirates	Howard Pyle		afhv
-47178	Fairy Tales from Many Lands	Katharine Pyle		+cfv
-1751	Twilight Land	Howard Pyle		+fvxy
-48350	Six Little Ducklings	Katharine Pyle		+c
-47283	Lazy Matilda, and Other Tales	Katharine Pyle		+cy
-10394	Stolen Treasure	Howard Pyle		ah
-60405	The Story of the Grail and the Passing of Arthur	Howard Pyle		+afv
-3230	The Counterpane Fairy	Katharine Pyle		+cx
-15664	Pepper & Salt; or, Seasoning for Young Folk	Howard Pyle		+cfuy
-63383	The Wonder Clock; or, four & twenty marvellous Tales	Howard Pyle and Katharine Pyle		+cfvxy
-46841	Rejected of Men: A Story of To-day	Howard Pyle		+h
-33702	The Story of Sir Launcelot and His Companions	Howard Pyle		fhv
-49985	The Story of Jack Ballister's Fortunes	Howard Pyle		+ah
-46464	The Little Cryptogram	Joseph Gilpin Pyle		
-48420	Three Little Kittens	Katharine Pyle		+c
-48976	Once Upon a Time in Delaware	Katharine Pyle		ch
-48458	Within the Capes	Howard Pyle		+ah
-48444	A Modern Aladdin; or, The Wonderful Adventures of Oliver Munier	Howard Pyle		+a
-66919	Fairy tales from far and near	Katharine Pyle		+cfvy
-48521	The Price of Blood: An Extravaganza of New York Life in 1807	Howard Pyle		ah
-3687	The Ruby of Kishmoor	Howard Pyle		ah
-24167	Careless Jane and Other Tales	Katharine Pyle		+cy
-62551	The Black-Eyed Puppy	Katharine Pyle		+c
-31673	The Rose of Paradise	Howard Pyle		ah
-60246	Gatlinburg and the Great Smokies	Ernie Pyle		+t
-27765	A Yeoman's Letters	P. T. Ross		bhuz
-18468	The Fife and Forfar Yeomanry, and 14th (F. & F. Yeo.) Battn. R.H. 1914-1919	D. Douglas Ogilvie		hz
-17960	Giles Corey, Yeoman: A Play	Mary Eleanor Wilkins Freeman		+dh
-33732	Sketches in Verse: respectfully addressed to the Norfolk Yeomenry	James Parkerson		o
-55794	Zeven kleine Australiërs	Ethel Turner	nl	!c
-18078	Soldier silhouettes on our front	William L. Stidger		h
-69273	The history of silhouettes	Emily Jackson		hj
-66790	Russian Silhouettes: More Stories of Russian Life	Anton Pavlovich Chekhov		+y
-59921	Drottning Moi-Même: Historisk silhuett	Elisabeth Kuylenstierna-Wenster	sv	h
-37654	Les pianistes célèbres: silhouettes & médaillons	A. Marmontel	fr	bj
-29531	Silhouettes	Arthur Symons		+o
-8138	War-time Silhouettes	Stephen Hudson		y
-41159	The Red Battle Flyer	Manfred Richthofen		bhz
-47491	Motor Matt's Red Flyer; or, On the High Gear	Stanley R. Matthews		+au
-49416	The Airship Boys' Ocean Flyer; Or, New York to London in Twelve Hours	H. L. Sayler		+a
-34593	Famous Flyers and Their Famous Flights	Jack Wright		+ach
-5848	The Flyers	George Barr McCutcheon		+l
-67030	Ralph on the Midnight Flyer; or, The Wreck at Shadow Valley	Allen Chapman		+a
-45101	The Philippine Islands, 1493-1898, Volume 35, 1640-1649			hz
-30350	The Philippine Islands, 1493-1898, Volume 36, 1649-1666			h
-6483	The Life of John Milton Volume 3 1643-1649	David Masson		bhr
-57289	Studies in Irish history, 1603-1649, second series: Being a course of lectures delivered before the Irish…			h
-22315	Slain By The Doones	R. D. Blackmore		+ahl
-11880	Ronicky Doone	Max Brand		+a
-47265	Pixies' Plot	Eden Phillpotts		+!fov
-33994	Old Farm Fairies: A Summer Campaign In Brownieland Against King Cobweaver's Pixies	Henry C. McCook		+cx
-23125	The Love Affairs of Pixie	George de Horne Vaizey		+l
-21101	Pixie O'Shaughnessy	George de Horne Vaizey		c
-21122	More about Pixie	George de Horne Vaizey		
-48206	Al rombo del cannone	Federico De Roberto	it	hz
-70178	Ri-Ra-Rutsch: Alte und neue Kinderreime		de	+co
-66447	The Aab	Edward W. Ludwig		+!x
-19040	Takáts Sándor Szalai Barkóczy Krisztina 1671-1724 czímű könyvének ismertetése	Dávid Angyal	hu	bh
-18365	Az arany szalamandra	Ferenc Donászy	hu	
-74761	Kun piiat ovat lakossa: Ivallinen ilveily 3:na näytöksenä	Martti Wuori	fi	du
-78510	How the United States government works	Harry Hibschman		
+51408	Angel's Egg	Edgar Pangborn		!x	
+39826	The Trial of Callista Blake	Edgar Pangborn		!e	
+39572	West of the sun	Edgar Pangborn		+!x	
+39907	Wilderness of Spring	Edgar Pangborn		+!hz	
+51379	The Music Master of Babylon	Edgar Pangborn		+!x	
+59250	The PanGerman Plot Unmasked: Berlin's formidable peace-trap of "the drawn war"	André Chéradame		hz	2
+17257	Isa Pang Bayani	Juan Lauro Arsciwals	tl	h	
+26536	The Good Neighbors	Edgar Pangborn		!xy	
+71917	Pangborn's paradox	David Mason		!uxy	
+78607	Journal de la société de 1789 - Nº III	François de Pange and others	fr		
+27327	Agricultural Implements and Machines in the Collection of the National Museum of History and Technology	John T. Schlebecker		hs	
+40782	Smithsonian Institution - United States National Museum - Bulletin 240	Museum of History and Technology		h	40
+33102	Bloodletting Instruments in the National Museum of History and Technology	Audrey B. Davis and Toby A. Appel		h	13
+19302	Dinosaurs, with Special Reference to the American Museum Collections	William Diller Matthew		!s	11
+76000	A guide to the Egyptian collections in the British Museum	British Museum. Department of Egyptian and Assyrian Antiquities		h	7
+25548	Rollo's Museum	Jacob Abbott		ac	
+52081	A Guide to the Exhibition Illustrating Greek and Roman Life	British Museum. Department of Greek and Roman Antiquities		h	48
+20085	The Tragic Muse	Henry James			
+30055	The 1893 Duryea Automobile In the Museum of History and Technology	Donald H. Berkebile		!h	
+277	Trinity Site	National Atomic Museum		hz	
+75040	The wonders of the world: a complete museum, descriptive and pictorial, of the wonderful phenomena and results…	John Loraine Abbott		js	9
+48094	Sumerian Hymns from Cuneiform Texts in the British Museum			frv	
+43416	Rambles in Rome: an archæological and historical guide to the museums, galleries, villas, churches, and…	S. Russell Forbes		ht	32
+27988	Museum of Antiquity: A Description of Ancient Life	L. W. Yaggy and T. L. Haines		h	18
+45741	Smithsonian Institution - United States National Museum - Bulletin 249	Ivor Noël Hume and C. Malcolm Watkins		!h	3
+53531	Fire-making Apparatus in the U. S. National Museum	Walter Hough		h	4
+54835	Le musée du Louvre, tome 2 (of 2)	Armand Dayot	fr	hj	11
+52230	Catalogue of the Manuscripts in the Spanish Language in the British Museum. Vol. 4	Pascual de Gayangos and British Museum. Department of Manuscripts			
+39785	Tunnel Engineering: A Museum Treatment	Robert M. Vogel		h	12
+37558	A Catalogue of Sculpture in the Department of Greek and Roman Antiquities, British Museum, Volume 1 (of 2)	A. H. Smith		hj	9
+36082	White House China of the Lincoln Administration in the Museum of History and Technology	Margaret Brown Klapthor		!h	
+49439	A Book of Porcelain: Fine examples in the Victoria & Albert Museum	Bernard Rackham		!j	2
+13575	How to Observe in Archaeology	British Museum			
+67389	Lives of the Founders of the British Museum, Part 1 of 2	Edward Edwards		bh	
+51023	Le musée du Louvre, tome 1 (of 2)	Armand Dayot	fr	j	11
+1912	The Muse of the Department	Honoré de Balzac			
+67390	Lives of the Founders of the British Museum, Part 2 of 2	Edward Edwards		h	2
+46268	Die Musen: Eine Ode	Paul Claudel	de	fov	
+71854	Robert Merry's Museum, Volumes I-II (1841)			cy	14
+31751	What bird is that?: A pocket museum of the land birds of the eastern United States, arranged according to…	Frank M. Chapman		n	3
+20301	A Museum for Young Gentlemen and Ladies			ch	
+47147	An Introduction to the Study of Meteorites	British Museum. Department of Mineralogy and L. Fletcher		hs	
+33198	The Borghesi Astronomical Clock in the Museum of History and Technology	Silvio A. Bedini		!h	7
+73736	Robert Merry's Museum, Volumes V-VI (1843)			c	26
+49274	A Guide to the Exhibition of English Medals	British Museum. Department of Coins and Medals and Herbert A. Grueber		h	
+53371	The Haslemere Museum Gazette, Vol. 1, No. 2, June 1906			hjn	
+65908	Illuminated illustrations of Froissart; Selected from the ms. in the British museum.	Jean Froissart		hj	6
+68231	The daily life of the Greeks and Romans as illustrated in the classical collections	Helen McClees and Metropolitan Museum of Art		h	4
+73609	A guide to the shell and starfish galleries: (Mollusca, Polyzoa, Brachiopoda, Tunicata, Echinoderma, and…	British Museum. Department of Zoology and others		ns	9
+73026	Robert Merry's museum, Volumes III-IV (1842)			ac	13
+23742	Charley's Museum			cn	
+74370	House beautiful: or, The Bible museum	A. L. O. E.		r	3
+17606	Throwing-sticks in the National Museum	Otis Tufton Mason			2
+13755	How to See the British Museum in Four Visits	Blanchard Jerrold		ht	
+57421	Rockets, Missiles, and Spacecraft of the National Air and Space Museum, Smithsonian Institution	Lynne C. Murphy		!h	11
+72598	The meaning of pictures: Six lectures given for Columbia University at the Metropolitan Museum of Art	John C. Van Dyke		j	8
+51340	The Mentor: The Metropolitan Museum of Art, Vol. 6, Num. 9, Serial No. 157, June 15, 1918	Sydney P. Noe		!j	
+70557	Robert Merry's Museum, Vol. VII, No. 1-6			c	8
+29207	Cleo The Magnificent; Or, The Muse of the Real: A Novel	Louis Zangwill			
+57098	British Museum (Natural History) General Guide	British Museum		hs	4
+70206	The carriages at Shelburne Museum	Lilian Baker Carlisle		!hj	7
+29234	Presentation Pieces in the Museum of History and Technology	Margaret Brown Klapthor		!hj	
+67322	In a Canadian Canoe; The Nine Muses Minus One, and Other Stories	Barry Pain		+uy	
+71144	Robert Merry's Museum, Vol. VIII, July to December, 1844			cho	3
+39087	On the supply of printed books from the library to the reading room of the British Museum	Anthony Panizzi		h	
+21257	Les Muses de la Nouvelle France	Marc Lescarbot	fr	o	
+57518	Catalogue of the Retrospective Loan Exhibition of European Tapestries	San Francisco Museum of Art and Phyllis Ackerman		!hj	
+71896	Führer durch das k. k. österreichische Museum für Kunst und Industrie	K.K. Österreichisches Museum für Kunst und Industrie	de	hj	7
+36543	The Motley Muse (Rhymes for the Times)	Harry Graham		ou	
+57117	Henry Ford: Highlights of His Life	Henry Ford Museum and Greenfield Village		bhi	
+69699	Supplement to the catalogue of seals and whales in the British Museum	John Edward Gray		ns	
+59208	Mound State Monument, Moundville, Alabama	Alabama Museum of Natural History		h	3
+64712	A brief guide to the Food Collection	Bethnal Green Museum		s	
+37228	Index to University of Kansas Publications, Museum of Natural History, Volume 1	University of Kansas		!n	
+65342	Texas Museum Directory, 1985	Texas Historical Commission		h	
+66634	Guide to the Canyon Area	Yellowstone Library and Museum Association and United States. National Park Service		nt	
+65858	Spruce Tree House Trail Guide: Mesa Verde National Park, Colorado	Mesa Verde Museum Association and United States. National Park Service		ht	3
+59946	Shapes of Greek Vases	Metropolitan Museum of Art		hj	6
+67760	The Memoirs of a Swine in the Land of Kultur; or, How it Felt to be a Prisoner of War	Benjamin Muse		!bhz	
+65034	Velázquez en el museo del Prado	A. de Beruete y Moret	es	hj	12
+62839	Badger House Community: Trail Guide	Mesa Verde Museum Association		ht	
+63500	Muse and Mint	Walter Seymour Percy		o	
+9043	May Day with the Muses	Robert Bloomfield		o	
+73551	Type specimens of amphibians and reptiles in the Museum of Natural History, the University of Kansas	William Edward Duellman and Barbara Berg		!s	
+72785	Lord Lister No. 0117: De museumdiefstal	Theo von Blankensee and Kurt Matull	nl	e	
+65547	Pioneer Auto Museum and Antique Town, Murdo, South Dakota	Pioneer Auto Museum		bh	11
+63212	The Living Museum, Vol. XV No. 6, October 1953			!hn	
+77521	Lord Lister No. 0038: Een Museumdiefstal	Kurt Matull and Theo von Blankensee	nl		
+26862	Howard Pyle's Book of pirates : fiction, fact & fancy concerning the buccaneers & marooners of the Spanish…	Howard Pyle		ay	4
+1557	Men of Iron	Howard Pyle		ah	
+2865	Otto of the Silver Hand	Howard Pyle		+h	
+49001	Mother's Nursery Tales	Katharine Pyle		+cfv	2
+10745	The Story of the Champions of the Round Table	Howard Pyle		fv	8
+48351	Wonder Tales from Many Lands	Katharine Pyle		+cfvy	
+48593	As the Goose Flies	Katharine Pyle		+acfx	3
+973	Howard Pyle's Book of Pirates	Howard Pyle		afhv	
+47178	Fairy Tales from Many Lands	Katharine Pyle		+cfv	
+1751	Twilight Land	Howard Pyle		+fvxy	
+48350	Six Little Ducklings	Katharine Pyle		+c	
+47283	Lazy Matilda, and Other Tales	Katharine Pyle		+cy	7
+10394	Stolen Treasure	Howard Pyle		ah	
+60405	The Story of the Grail and the Passing of Arthur	Howard Pyle		+afv	3
+3230	The Counterpane Fairy	Katharine Pyle		+cx	
+15664	Pepper & Salt; or, Seasoning for Young Folk	Howard Pyle		+cfuy	4
+63383	The Wonder Clock; or, four & twenty marvellous Tales	Howard Pyle and Katharine Pyle		+cfvxy	28
+46841	Rejected of Men: A Story of To-day	Howard Pyle		+h	
+33702	The Story of Sir Launcelot and His Companions	Howard Pyle		fhv	10
+49985	The Story of Jack Ballister's Fortunes	Howard Pyle		+ah	
+46464	The Little Cryptogram	Joseph Gilpin Pyle			
+48420	Three Little Kittens	Katharine Pyle		+c	
+48976	Once Upon a Time in Delaware	Katharine Pyle		ch	4
+48458	Within the Capes	Howard Pyle		+ah	
+48444	A Modern Aladdin; or, The Wonderful Adventures of Oliver Munier	Howard Pyle		+a	2
+66919	Fairy tales from far and near	Katharine Pyle		+cfvy	2
+48521	The Price of Blood: An Extravaganza of New York Life in 1807	Howard Pyle		ah	
+3687	The Ruby of Kishmoor	Howard Pyle		ah	
+24167	Careless Jane and Other Tales	Katharine Pyle		+cy	3
+62551	The Black-Eyed Puppy	Katharine Pyle		+c	
+31673	The Rose of Paradise	Howard Pyle		ah	
+60246	Gatlinburg and the Great Smokies	Ernie Pyle		+t	
+27765	A Yeoman's Letters	P. T. Ross		bhuz	
+18468	The Fife and Forfar Yeomanry, and 14th (F. & F. Yeo.) Battn. R.H. 1914-1919	D. Douglas Ogilvie		hz	4
+17960	Giles Corey, Yeoman: A Play	Mary Eleanor Wilkins Freeman		+dh	
+33732	Sketches in Verse: respectfully addressed to the Norfolk Yeomenry	James Parkerson		o	
+55794	Zeven kleine Australiërs	Ethel Turner	nl	!c	
+18078	Soldier silhouettes on our front	William L. Stidger		h	
+69273	The history of silhouettes	Emily Jackson		hj	5
+66790	Russian Silhouettes: More Stories of Russian Life	Anton Pavlovich Chekhov		+y	
+59921	Drottning Moi-Même: Historisk silhuett	Elisabeth Kuylenstierna-Wenster	sv	h	
+37654	Les pianistes célèbres: silhouettes & médaillons	A. Marmontel	fr	bj	
+29531	Silhouettes	Arthur Symons		+o	
+8138	War-time Silhouettes	Stephen Hudson		y	
+41159	The Red Battle Flyer	Manfred Richthofen		bhz	
+47491	Motor Matt's Red Flyer; or, On the High Gear	Stanley R. Matthews		+au	
+49416	The Airship Boys' Ocean Flyer; Or, New York to London in Twelve Hours	H. L. Sayler		+a	
+34593	Famous Flyers and Their Famous Flights	Jack Wright		+ach	
+5848	The Flyers	George Barr McCutcheon		+l	
+67030	Ralph on the Midnight Flyer; or, The Wreck at Shadow Valley	Allen Chapman		+a	
+45101	The Philippine Islands, 1493-1898, Volume 35, 1640-1649			hz	
+30350	The Philippine Islands, 1493-1898, Volume 36, 1649-1666			h	
+6483	The Life of John Milton Volume 3 1643-1649	David Masson		bhr	
+57289	Studies in Irish history, 1603-1649, second series: Being a course of lectures delivered before the Irish…			h	
+22315	Slain By The Doones	R. D. Blackmore		+ahl	
+11880	Ronicky Doone	Max Brand		+a	
+47265	Pixies' Plot	Eden Phillpotts		+!fov	
+33994	Old Farm Fairies: A Summer Campaign In Brownieland Against King Cobweaver's Pixies	Henry C. McCook		+cx	7
+23125	The Love Affairs of Pixie	George de Horne Vaizey		+l	
+21101	Pixie O'Shaughnessy	George de Horne Vaizey		c	
+21122	More about Pixie	George de Horne Vaizey			
+48206	Al rombo del cannone	Federico De Roberto	it	hz	
+70178	Ri-Ra-Rutsch: Alte und neue Kinderreime		de	+co	
+66447	The Aab	Edward W. Ludwig		+!x	
+19040	Takáts Sándor Szalai Barkóczy Krisztina 1671-1724 czímű könyvének ismertetése	Dávid Angyal	hu	bh	
+18365	Az arany szalamandra	Ferenc Donászy	hu		
+74761	Kun piiat ovat lakossa: Ivallinen ilveily 3:na näytöksenä	Martti Wuori	fi	du	
+78510	How the United States government works	Harry Hibschman			

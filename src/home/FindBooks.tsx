@@ -126,8 +126,8 @@ const languageNames = new Intl.DisplayNames(['en'], { type: 'language' });
 
 function notesOf(book: FoundBook): string {
   const notes: string[] = [];
-  if (book.pdf?.megabytes) notes.push(`textbook, ${book.pdf.megabytes} MB`);
-  if (book.pdf?.cover) notes.push('picture book');
+  if (book.pdf) notes.push(book.cover ? 'picture book' : 'textbook');
+  if (book.megabytes) notes.push(`${book.megabytes} MB`);
   if (book.language) notes.push(`in ${languageNames.of(book.language)}`);
   if (book.isEasy && !book.pdf) notes.push('easy to read');
   if (book.isFreeInUsaOnly) notes.push('may have copyright in your country');
@@ -136,8 +136,8 @@ function notesOf(book: FoundBook): string {
 }
 
 function FoundCover({ book }: { book: FoundBook }) {
-  if (book.pdf?.cover) {
-    return <img className="found-cover" src={book.pdf.cover} alt="" loading="lazy" />;
+  if (book.cover) {
+    return <img className="found-cover" src={book.cover} alt="" loading="lazy" />;
   }
   const { cloth, drawing } = coverOf(Number(book.id.split('/')[1]) || book.title.length);
   return (

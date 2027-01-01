@@ -1,702 +1,702 @@
 lets-read/db79ab43-3fcd-4ddc-b8c2-709efa00bcb8	My Clay Batik	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/db79ab43-3fcd-4ddc-b8c2-709efa00bcb8/Batiak-Tanah-Liek_eng_PORTRAIT_V12024.04.02T174317+0000.pdf	https://letsread-images.hamropatro.com/BXAAXhRfdJWZmZ1JO0XIjWtXk1w=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/806ded3c-54bc-4965-80a7-a0c4ab80548e.jpg
-24401	Viagens na Minha Terra (Completo)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	t
-17591	Frei Luiz de Sousa	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	d
-49823	Batik and other pattern dyeing	Walter Davis Baker and Ida Strawn Baker		!j
-58168	The Puering, Bating & Drenching of Skins	Joseph Turney Wood		s
-47042	Le petit vieux des Batignolles	Emile Gaboriau	fr	+e
-74474	First lessons in batik: a handbook in batik, tie-dyeing and all pattern dyeing	Gertrude Clayton Lewis		!
-73820	Batiks, and how to make them	Pieter Mijer		!j
-24411	Miragaia: Romance Popular	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	afhlv
-69423	O retrato de Venus e estudos de historia litterária	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	o
-24164	Viagens na Minha Terra (Volume I)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	t
-63439	Romanceiro III: Romances Cavalherescos Antigos	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	fov
-63438	Romanceiro I: Romances da Renascença	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	o
-24319	Viagens na Minha Terra (Volume II)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	
-71330	Fábulas—folhas cahidas	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	fov
+24401	Viagens na Minha Terra (Completo)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	t	
+17591	Frei Luiz de Sousa	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	d	
+49823	Batik and other pattern dyeing	Walter Davis Baker and Ida Strawn Baker		!j	4
+58168	The Puering, Bating & Drenching of Skins	Joseph Turney Wood		s	2
+47042	Le petit vieux des Batignolles	Emile Gaboriau	fr	+e	
+74474	First lessons in batik: a handbook in batik, tie-dyeing and all pattern dyeing	Gertrude Clayton Lewis		!	7
+73820	Batiks, and how to make them	Pieter Mijer		!j	4
+24411	Miragaia: Romance Popular	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	afhlv	
+69423	O retrato de Venus e estudos de historia litterária	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	o	
+24164	Viagens na Minha Terra (Volume I)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	t	
+63439	Romanceiro III: Romances Cavalherescos Antigos	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	fov	
+63438	Romanceiro I: Romances da Renascença	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	o	
+24319	Viagens na Minha Terra (Volume II)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt		
+71330	Fábulas—folhas cahidas	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	fov	
 lets-read/df645ad9-1a63-4675-b3f4-a6be2f5d4336	Anaya's Thumb	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/df645ad9-1a63-4675-b3f4-a6be2f5d4336/Anayas-Thumb__PORTRAIT_V12024.04.03T181351+0000.pdf	https://letsread-images.hamropatro.com/WPWWRBAOOFCwDR_09m9U6TFLqUE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/e7de99cc-d60a-4803-b31c-75d88c4372c4.jpg
-11128	The Red Thumb Mark	R. Austin Freeman		e
-1988	The History of Tom Thumb			cfv
-11092	The History of Tom Thumb and Other Stories.			+cfvy
-39985	The Potter's Thumb	Flora Annie Webster Steel		
-55065	American Thumb-prints: Mettle of Our Men and Women	Kate Stephens		h
-71918	The overlord's thumb	Robert Silverberg		x
-24795	An Entertaining History of Tom Thumb			+cfhvx
-69237	Hop O' My Thumb	Joseph Samachson		!x
-58714	New History of the Life and Adventures of Tom Thumb			acfv
-59948	The Green Thumb, Nov.-Dec. 1959, Vol. 16, No. 10	Colorado Forestry and Horticultural Association		n
-11483	The Life and Letters of Lewis Carroll (Rev. C. L. Dodgson)	Stuart Dodgson Collingwood		b
-27327	Agricultural Implements and Machines in the Collection of the National Museum of History and Technology	John T. Schlebecker		hs
-27320	St. John's College, Cambridge	Robert Forsyth Scott		hj
-73166	Fornander collection of Hawaiian antiquities and folk-lore, Volume 2 (of 3): The Hawaiians' account of the…			+fv
-43092	The Dead Secret: A Novel	Wilkie Collins		w
-18450	Hawaiian folk tales: a collection of native legends			fv
-74570	Fornander collection of Hawaiian antiquities and folk-lore, Volume 3 (of 3): The Hawaiians' account of the…			f
-2517	Lincoln's yarns and stories: A complete collection of the funny and witty anecdotes that made Lincoln famous…	Alexander K. McClure		bhu
-1895	Armadale	Wilkie Collins		e
-58408	The collected works of William Hazlitt, Vol. 07 (of 12)	William Hazlitt		
-1438	No Name	Wilkie Collins		
-170	The Haunted Hotel: A Mystery of Modern Venice	Wilkie Collins		e
-21639	When Patty Went to College	Jean Webster		hu
-66239	The collected works of Henrik Ibsen, Vol. 04 (of 11)	Henrik Ibsen		+d
-21197	Diego Collado's Grammar of the Japanese Language	Diego Collado		h
-99	Collected Articles of Frederick Douglass	Frederick Douglass		bh
-262	The Collected Poems of Rupert Brooke	Rupert Brooke		o
-26613	Ruth Fielding At College; or, The Missing Examination Papers	Alice B. Emerson		+c
-42909	The Collected Writing of Thomas De Quincey, Vol. II	Thomas De Quincey		bh
-50637	The works of John Dryden, now first collected in eighteen volumes. Volume 18	John Dryden		
-12732	A collection of short-stories			y
-27687	Steam Turbines	Hubert E. Collins		
-28729	Travels in China, Containing Descriptions, Observations, and Comparisons, Made and Collected in the Course of…	John Barrow		ht
-49611	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 4 (of 8)	W. B. Yeats		d
-49608	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 1 (of 8)	W. B. Yeats		fov
-12565	An Account of the English Colony in New South Wales, Volume 1	David Collins and Philip Gidley King		h
-1622	The Law and the Lady	Wilkie Collins		+e
-40826	The Group Mind: A Sketch of the Principles of Collective Psychology	William McDougall		p
-54361	The works of John Dryden, now first collected in eighteen volumes. Volume 12	John Dryden		o
-888	The Lazy Tour of Two Idle Apprentices	Charles Dickens and Wilkie Collins		tu
-13541	The Collected Works of Ambrose Bierce, Volume 01	Ambrose Bierce		
-68465	A collection of Latin maxims and phrases literally translated	John N. Cotterell		
-1626	After Dark	Wilkie Collins		y
-12133	The Lady of the Barge and Others, Entire Collection	W. W. Jacobs		+uy
-44416	A Collection of Essays and Fugitiv Writings	Noah Webster		h
-56315	Texas Fossils: An Amateur Collector's Handbook	William Henry Matthews		s
-19570	Van Dyck: A Collection of Fifteen Pictures and a Portrait of the Painter with Introduction and Interpretation	Estelle M. Hurll		bj
-43626	Curious Epitaphs, Collected from the Graveyards of Great Britain and Ireland.	William Andrews		u
-62119	Come Hither: A Collection of Rhymes and Poems for the Young of All Ages			+co
-62128	A Grammar of Colloquial Chinese, as Exhibited in the Shanghai Dialect	Joseph Edkins		+
-70556	Accounting theory and practice, Volume 2 (of 3): a textbook for colleges and schools of business…	Roy B. Kester		!i
-7893	Hide and Seek	Wilkie Collins		
-46415	Makers of British Botany; a collection of biographies by living botanists			bhs
-18992	Current superstitions: collected from the oral tradition of English speaking folk			fv
-25914	The khaki kook book: a collection of a hundred cheap and practical recipes mostly from Hindustan	Mary Kennedy Core		+k
-47176	Drawn at a Venture: A Collection of Drawings	Fougasse		!ju
-40109	Taxidermy and Zoological Collecting	William T. Hornaday and W. J. Holland		n
-6934	The Radio Amateur's Hand Book	A. Frederick Collins		
-28178	Sound Military Decision	Naval War College		hz
-50143	A Collection of Emblemes, Ancient and Moderne	George Wither		joq
-15693	T. De Witt Talmage as I Knew Him	T. De Witt Talmage and Eleanor McCutcheon Collier Talmage		br
-59506	The collected works of William Hazlitt, Vol. 08 (of 12)	William Hazlitt		u
-44360	The Amenities of Book-Collecting and Kindred Affections	A. Edward Newton		
-53769	Floreat Etona: Anecdotes and Memories of Eton College	Ralph Nevill		h
-19302	Dinosaurs, with Special Reference to the American Museum Collections	William Diller Matthew		!s
-582	A Collection of Beatrix Potter Stories	Beatrix Potter		+cy
-1586	Man and Wife	Wilkie Collins		+
-66129	The collected works of William Hazlitt, Vol. 06 (of 12)	William Hazlitt		j
-76000	A guide to the Egyptian collections in the British Museum	British Museum. Department of Egyptian and Assyrian Antiquities		h
-44527	Report on the Radiolaria Collected by H.M.S. Challenger During the Years 1873-1876, Plates	Ernst Haeckel		ns
-10803	A General History and Collection of Voyages and Travels — Volume 02	Robert Kerr		ht
-25000	English Book Collectors	William Younger Fletcher		h
-78327	Collected poems of Robert Frost	Robert Frost		!
-10600	A General History and Collection of Voyages and Travels — Volume 01	Robert Kerr		ht
-27852	Gold Dust: A Collection of Golden Counsels for the Sanctification of Daily Life	Adrien Sylvain		r
-78134	Plutarch's essays and miscellanies, Vol. 1 (of 5): Comprising all his works collected under the title of…	Plutarch		
-55932	The collected works of William Hazlitt, Vol. 01 (of 12)	William Hazlitt		
-13130	A General History and Collection of Voyages and Travels — Volume 10	Robert Kerr		ht
-59306	Homer: The Iliad; The Odyssey	W. Lucas Collins		fv
-64823	The collected works of William Hazlitt, Vol. 05 (of 12)	William Hazlitt		o
-47748	The reason why: a careful collection of many hundreds of reasons for things which, though generally believed…	Robert Kemp Philp		s
-14031	The Colloquies of Erasmus, Volume I.	Desiderius Erasmus		
-1917	The Queen of Hearts	Wilkie Collins		
-12325	A General History and Collection of Voyages and Travels — Volume 03	Robert Kerr		ht
-4605	Basil	Wilkie Collins		
-43200	Cornell Nature-Study Leaflets	New York State College of Agriculture		n
-48771	Roman Legends: A collection of the fables and folk-lore of Rome	Rachel Harriette Busk		fv
-44645	A Short View of the Immorality, and Profaneness of the English Stage	Jeremy Collier		d
-49609	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 2 (of 8)	W. B. Yeats		+do
-3632	Poor Miss Finch	Wilkie Collins		l
-18435	Good things to eat, as suggested by Rufus: a collection of practical recipes for preparing meats, game, fowl…	Rufus Estes		bk
-50364	The Roman Wall	J. Collingwood Bruce		h
-46412	A Select Collection of Old English Plays, Volume 10			+d
-72240	A collection of Latin maxims & rules, in law and equity: selected from the most eminent authors, on the civil…	Peter Halkerston		
-73089	Prehistoria de Puerto-Rico	Cayetano Coll y Toste	es	h
-49612	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 5 (of 8)	W. B. Yeats		fov
-72206	The collected works of William Hazlitt, Vol. 12 (of 12)	William Hazlitt		
-70367	Accounting theory and practice, Volume 1 (of 3): a textbook for colleges and schools of business…	Roy B. Kester		!i
-1627	The Evil Genius: A Domestic Story	Wilkie Collins		+e
-49221	The works of John Dryden, now first collected in eighteen volumes. Volume 09	John Dryden		o
-15409	An Elegy Wrote in a Country Church Yard (1751) and The Eton College Manuscript	Thomas Gray		o
-52286	The Colleges of Oxford: Their History and Traditions			h
-46426	Ruskin Relics	W. G. Collingwood		bj
-46791	A Select Collection of Old English Plays, Volume 12	Robert Dodsley		+d
-26014	Practical taxidermy: a manual of instruction to the amateur in collecting, preserving, and setting up natural…	Montagu Browne		jn
-46302	Riding and Driving	Edward L. Anderson and Price Collier		n
-49615	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 8 (of 8)	W. B. Yeats		o
-13076	The Life of John Ruskin	W. G. Collingwood		bjq
-49422	A Select Collection of Old English Plays, Volume 13	Robert Dodsley		+du
-70566	The collected works of Henrik Ibsen, Vol. 07 (of 11)	Henrik Ibsen		+d
-1629	"I Say No"	Wilkie Collins		+
-28641	The History of Dartmouth College	Baxter Perry Smith		h
-5625	Flint and Feather: Collected Verse	E. Pauline Johnson		o
-1587	The Black Robe	Wilkie Collins		e
-15905	Collected Essays, Volume V	Thomas Henry Huxley		qrs
-34844	Collection of Nebraska Pioneer Reminiscences	Daughters of the American Revolution. Nebraska		h
-45142	Weatherby's Inning: A Story of College Life and Baseball	Ralph Henry Barbour		+c
-46237	The Romance of Book-Collecting	J. Herbert Slater		
-1975	The Legacy of Cain	Wilkie Collins		+e
-47383	The works of John Dryden, now first collected in eighteen volumes. Volume 13	John Dryden		
-55614	The Bayeux Tapestry Elucidated	J. Collingwood Bruce		hj
-69989	Handicraft for boys	A. Frederick Collins		
-1630	Little Novels	Wilkie Collins		y
-49613	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 6 (of 8)	W. B. Yeats		o
-24716	The heart of Happy Hollow: A collection of stories	Paul Laurence Dunbar		y
-1054	A Collection of Ballads	Andrew Lang		+fov
-41934	Idling in Italy: Studies of literature and of life	Joseph Collins		t
-15349	The works of John Dryden, now first collected in eighteen volumes. Volume 04	John Dryden		d
-30501	Collected Poems: Volume One	Alfred Noyes		!o
-44447	Fairy Realm: A Collection of the Favourite Old Tales Told in Verse	Tom Hood		+fov
-38067	A Select Collection of Valuable and Curious Arts and Interesting Experiments,			s
-45794	A Select Collection of Old English Plays, Volume 05			d
-45910	Legends of Saints & Sinners. Collected and Translated from the Irish			+fv
-44050	The works of John Dryden, now first collected in eighteen volumes. Volume 11	John Dryden		o
-43929	The Collector	Henry T. Tuckerman		
-49064	Inventing for Boys	A. Frederick Collins		c
-40251	Titian: a collection of fifteen pictures and a portrait of the painter	Estelle M. Hurll		bj
-3004	Jefferson and His Colleagues: A Chronicle of the Virginia Dynasty	Allen Johnson		h
-61000	The Book of Trinity College Dublin 1591-1891	Trinity College		h
-75230	The doctor looks at literature: Psychological studies of life and letters	Joseph Collins		p
-40468	The Barnet Book of Photography: A Collection of Practical Articles			
-15599	The Collected Works of Ambrose Bierce, Volume 08	Ambrose Bierce		uy
-16208	The works of John Dryden, now first collected in eighteen volumes. Volume 05	John Dryden		dho
-12668	An Account of the English Colony in New South Wales, Volume 2	David Collins and others		h
-41446	The Heart of Pinocchio: New Adventures of the Celebrated Little Puppet	Collodi Nipote		+ac
-45140	On Your Mark! A Story of College Life and Athletics	Ralph Henry Barbour		+a
-17190	Greek and Roman Ghost Stories	Lacy Collison-Morley		!fhv
-43996	The American Joe Miller: A Collection of Yankee Wit and Humor			u
-44064	An Apology for the Life of Mr. Colley Cibber, Volume 1 (of 2)	Colley Cibber		bd
-61763	The collected works of William Hazlitt, Vol. 04 (of 12)	William Hazlitt		iq
-39275	Directions for Collecting and Preserving Insects	Charles V. Riley		s
-41930	A Select Collection of Old English Plays, Volume 11			+d
-49873	The Boys' Book of Submarines	A. Frederick Collins and Virgil D. Collins		chz
-16456	The works of John Dryden, now first collected in eighteen volumes. Volume 06	John Dryden		+dou
-37692	Cathedral Cities of Italy	W. W. Collins		jt
-14947	The works of John Dryden, now first collected in eighteen volumes. Volume 16	John Dryden		bh
-57385	The collected works of William Hazlitt, Vol. 09 (of 12)	William Hazlitt		j
-42403	The Eight-Oared Victors: A Story of College Water Sports	Lester Chadwick		+!a
-47641	The works of John Dryden, now first collected in eighteen volumes. Volume 15	John Dryden		o
-1588	A Rogue's Life	Wilkie Collins		u
-7892	Heart and Science: A Story of the Present Time	Wilkie Collins		l
-11665	Collections and Recollections	George William Erskine Russell		bh
-3633	Jezebel's Daughter	Wilkie Collins		+
-13287	A General History and Collection of Voyages and Travels — Volume 07	Robert Kerr		ht
-39850	Cattle-Ranch to College: The True Tales of a Boy's Adventures in the Far West	Russell Doubleday		abh
-49180	A Select Collection of Old English Plays, Volume 15	Robert Dodsley		+d
-43657	The College, the Market, and the Court	Caroline Wells Healey Dall		h
-53145	The Great Taxicab Robbery: A True Detective Story	James H. Collins		eh
-55894	The Pleasures of Collecting	Gardner C. Teall		hj
-78000	Plutarch's essays and miscellanies, Vol. 5 (of 5): Comprising all his works collected under the title of…	Plutarch		
-47679	The works of John Dryden, now first collected in eighteen volumes. Volume 08	John Dryden		du
-29604	College Teaching	Paul Klapper		
-2699	Pages from an Old Volume of Life; A Collection of Essays, 1857-1881	Oliver Wendell Holmes		hz
-13556	Behind the Line: A Story of College Life and Football	Ralph Henry Barbour		+a
-13366	A General History and Collection of Voyages and Travels — Volume 08	Robert Kerr		ht
-14599	Light on the Path and Through the Gates of Gold	Mabel Collins		qr
-30599	Collected Poems: Volume Two	Alfred Noyes		+!o
-18938	The Great Book-Collectors	Charles Isaac Elton and Mary Augusta Elton		h
-41858	Smith College Stories	Josephine Daskam Bacon		!hy
-4614	From a College Window	Arthur Christopher Benson		
-47170	A Select Collection of Old English Plays, Volume 03			+d
-1623	The New Magdalen	Wilkie Collins		
-74228	Panthéon égyptien: Collection des personnages mythologiques de l'ancienne Égypte, d'après les monuments	Jean-François Champollion	fr	fhv
-64337	The works of John Dryden, now first collected in eighteen volumes. Volume 14	John Dryden		o
-26167	A Short Account of King's College Chapel	Walter Poole Littlechild		hjr
-10573	Ship's Company, the Entire Collection	W. W. Jacobs		+uy
-46363	Her Dark Inheritance	E. Burke Collins		+w
-34508	The Collector's Handbook to Keramics of the Renaissance and Modern Periods	William Chaffers		hj
-1625	The frozen deep	Wilkie Collins		+a
-49550	A Select Collection of Old English Plays			+d
-19606	Illustrated Catalogue of the Collections Obtained from the Pueblos of Zuñi, New Mexico, and Wolpi, Arizona, in…	James Stevenson		
-13606	A General History and Collection of Voyages and Travels - Volume 18	Robert Kerr and William Stevenson		ht
-37636	Charles Lewis Cocke, Founder of Hollins College	William Robert Lee Smith		bh
-3606	Antonina; Or, The Fall of Rome	Wilkie Collins		h
-64604	The Gibson Book: A Collection of Published Works of Charles Dana Gibson. Vol. II	Charles Dana Gibson		ju
-40356	Cathedral Cities of Spain	W. W. Collins		hjt
-1621	Miss or Mrs.?	Wilkie Collins		+l
-12031	Collected Poems 1901-1918 in Two Volumes. Volume I.	Walter De la Mare		o
-37645	The works of John Dryden, now first collected in eighteen volumes. Volume 03	John Dryden		+dlu
-49614	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 7 (of 8)	W. B. Yeats		fov
-24402	Catalogue of Economic Plants in the Collection of the U. S. Department of Agriculture	William Saunders		s
-28225	The Book-Collector	William Carew Hazlitt		
-42804	Buff: A Collie, and Other Dog-Stories	Albert Payson Terhune		+y
-15376	A General History and Collection of Voyages and Travels, Volume 11	Robert Kerr		ht
-66060	The collected works of Henrik Ibsen, Vol. 01 (of 11)	Henrik Ibsen		+d
-77353	Historia de la instrucción pública en Puerto Rico hasta el año de 1898	Cayetano Coll y Toste	es	
-16402	The works of John Dryden, now first collected in eighteen volumes. Volume 07	John Dryden		d
-77067	Old world masters in new world collections	Esther Singleton		j
-13055	A General History and Collection of Voyages and Travels — Volume 09	Robert Kerr		ht
-61562	The Complete Collection of Pictures and Songs			cfjv
-45747	Climbing on the Himalaya and Other Mountain Ranges	Norman Collie		aht
-34468	Christopher Quarles: College Professor and Master Detective	Percy James Brebner		+e
-41928	A Collection of Rare and Curious Tracts on Witchcraft and the Second Sight			h
-45077	Pubs: A Collection of Hotel, Inn, and Tavern Signs in Great Britain and Ireland			hj
-15801	Winning His "W": A Story of Freshman Year at College	Everett T. Tomlinson		+
-76193	Mr. Ray's travels, Vol. 2: A collection of curious travels and voyages. Containing Dr Leonhart Rauwolf's…	John Ray and Leonhard Rauwolf		hst
-7891	The Dead Alive	Wilkie Collins		+e
-39379	Collins' Illustrated Guide to London and Neighbourhood			ht
-53506	A Collection of Kachári Folk-Tales and Rhymes	J. D. Anderson		+fv
-21059	The Adventures of Dick Maitland: A Tale of Unknown Africa	Harry Collingwood		a
-12281	Cattle Brands: A Collection of Western Camp-Fire Stories	Andy Adams		ay
-45084	Notes on Collecting and Preserving Natural-History Objects			ns
-38345	Book Collecting: A Guide for Amateurs	J. Herbert Slater		h
-53909	A Short History of Newnham College, Cambridge	Alice Gardner		h
-72168	The collected works of William Hazlitt, Vol. 11 (of 12)	William Hazlitt		q
-30426	Rhymes Old and New : collected by M.E.S. Wright			+cfov
-31839	John Brown: An Address at the 14th Anniversary of Storer College	Frederick Douglass		h
-18003	La femme au collier de velours	Alexandre Dumas	fr	lw
-10467	A Select Collection of Old English Plays, Volume 08			+d
-78950	Illustrated catalogue of the historical and world-renowned collection of torture instruments, etc., from the…			
-1405	The Collection of Antiquities	Honoré de Balzac		
-36012	Prairie Smoke, a Collection of Lore of the Prairies	Melvin R. Gilmore		fv
-42467	The College Freshman's Don't Book	George Fullerton Evans		!u
-41393	The Confessions of a Collector	William Carew Hazlitt		b
-19036	Germany and the Germans from an American Point of View	Price Collier		h
-51652	The works of John Dryden, now first collected in eighteen volumes. Volume 10	John Dryden		or
-52184	Sandwich Glass: A Technical Book for Collectors	Lenore Wheeler Williams		hj
-1423	No Thoroughfare	Charles Dickens and Wilkie Collins		+e
-10583	Holland: The History of the Netherlands	Thomas Colley Grattan		h
-24679	Lilith: The legend of the first woman	Ada Langworthy Collier		+fov
-53828	New York Journal of Pharmacy, Volume 1 (of 3), 1852	College of Pharmacy of the City of New York		
-54719	Happy Ending: The Collected Lyrics of Louise Imogen Guiney	Louise Imogen Guiney		o
-54993	The Beadle Collection of Dime Novels	New York Public Library		+ah
-17988	Grace Harlowe's First Year at Overton College	Josephine Chase		+c
-25022	Narrative of the shipwreck of the brig Betsey, of Wiscasset, Maine, and murder of five of her crew, by…	Daniel Collins		abh
-10793	Sailors' Knots (Entire Collection)	W. W. Jacobs		+uy
-17022	The First Discovery of Australia and New Guinea	George Collingridge		h
-52738	Old Glass and How to Collect it	J. Sydney Lewis		h
-60782	Beside the Fire: A collection of Irish Gaelic folk stories			+fv
-24454	Across the Spanish Main: A Tale of the Sea in the Days of Queen Bess	Harry Collingwood		ah
-49610	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 3 (of 8)	W. B. Yeats		+dfov
-18199	Le Collier de la Reine, Tome I	Alexandre Dumas and Auguste Maquet	fr	+h
-7890	Blind Love	Wilkie Collins		+e
-12032	Collected Poems 1901-1918 in Two Volumes. Volume II.	Walter De la Mare		+o
-6804	General History for Colleges and High Schools	P. V. N. Myers		h
-33134	Sigurd Our Golden Collie, and Other Comrades of the Road	Katharine Lee Bates		co
-46416	Birds' Nests, Eggs and Egg-Collecting	Richard Kearton		ns
-51557	The Colloquies of Edward Osborne, Citizen and Clothworker of London	Anne Manning		h
-75835	Legal antiquities: A collection of essays upon ancient laws and customs	Edward J. White		h
-47844	The Young Collector's Handbook of Ants, Bees, Dragon-flies, Earwigs, Crickets, and Flies	W. Harcourt Bath		n
-72944	School-life at Winchester College: or, the reminiscences of a Winchester junior under the old régime, 1835-40.	Robert Blachford Mansfield		bh
-10550	A Select Collection of Old English Plays, Volume 09			+du
-24593	The oriental story book: a collection of tales	Wilhelm Hauff		fvy
-40668	A Quarter-Back's Pluck: A Story of College Football	Lester Chadwick		+!a
-32761	Caxton's Book: A Collection of Essays, Poems, Tales, and Sketches.	W. H. Rhodes		o
-18204	Stamp Collecting as a Pastime	Edward J. Nankivell		
-21072	The Pirate Island: A Story of the South Pacific	Harry Collingwood		a
-66240	The collected works of Henrik Ibsen, Vol. 05 (of 11)	Henrik Ibsen		dh
-32786	Legends of Florence: Collected from the People, First Series	Charles Godfrey Leland		fhv
-41665	The Winning Touchdown: A Story of College Football	Lester Chadwick		+!c
-44065	An Apology for the Life of Mr. Colley Cibber, Volume 2 (of 2)	Colley Cibber		b
-21058	The Strange Adventures of Eric Blackburn	Harry Collingwood		a
-20777	R. Caldecott's First Collection of Pictures and Songs			coy
-43090	How to stuff birds and animals: A valuable book giving instruction in collecting, preparing, mounting, and…	Aaron A. Warford		
-54417	Military History: Lectures Delivered at Trinity College, Cambridge	J. W. Fortescue		hz
-14611	A General History and Collection of Voyages and Travels — Volume 15	Robert Kerr		aht
-66186	The collected works of Henrik Ibsen, Vol. 02 (of 11)	Henrik Ibsen		+dfv
-29879	The Poetical Works of William Collins; With a Memoir	William Collins		bo
-37899	Life's Minor Collisions	Frances Lester Warner and Gertrude Chandler Warner		!u
-2006	A Fair Penitent	Wilkie Collins		r
-13225	A General History and Collection of Voyages and Travels — Volume 06	Robert Kerr		ht
-47966	Frank Armstrong at College	Matthew M. Colton		+a
-11448	Cicero	W. Lucas Collins		bh
-34370	Ephemera Critica; Or, Plain Truths About Current Literature	John Churton Collins		
-21061	Under the Chilian Flag: A Tale of War between Chili and Peru	Harry Collingwood		ah
-4243	Sir Thomas More, or, Colloquies on the Progress and Prospects of Society	Robert Southey		q
-70705	The collected works of Henrik Ibsen, Vol. 06 (of 11)	Henrik Ibsen		+d
-42130	For the Honor of Randall: A Story of College Athletics	Lester Chadwick		+!a
-21071	The Rover's Secret: A Tale of the Pirate Cays and Lagoons of Cuba	Harry Collingwood		a
-23118	A Chinese Command: A Story of Adventure in Eastern Seas	Harry Collingwood		a
-39920	Yarmouth Notes, 1830-1872. Collated from the File of the Norwich Mercury	Frederick Danby Palmer		h
-37834	Authors and Writers Associated with Morristown	Julia Keese Colles		h
-43893	My Miscellanies, Vol. 1 (of 2)	Wilkie Collins		u
-57266	Cambridge and Its Colleges	A. Hamilton Thompson		hj
-21068	Under the Meteor Flag: Log of a Midshipman during the French Revolutionary War	Harry Collingwood		ahz
-21110	A College Girl	George de Horne Vaizey		lu
-49370	English Jests and Anecdotes, Collected from Various Sources			u
-21065	The Log of a Privateersman	Harry Collingwood		ah
-21057	The Log of the Flying Fish: A Story of Aerial and Submarine Peril and Adventure	Harry Collingwood		ax
-25818	The First Mate: The Story of a Strange Cruise	Harry Collingwood		a
-63710	A Manual of Photographic Chemistry, Including the Practice of the Collodion Process	T. Frederick Hardwich		s
-52730	Portraits in Plaster, from the Collection of Laurence Hutton	Laurence Hutton		bhj
-49556	Collecting as a Pastime	Charles Rowed		u
-60286	The collected works of William Hazlitt, Vol. 03 (of 12)	William Hazlitt		
-73179	Colon en Puerto-Rico	Cayetano Coll y Toste	es	h
-14423	A General History and Collection of Voyages and Travels — Volume 12	Robert Kerr		ht
-32986	Thomas Stanley: His Original Lyrics, Complete, In Their Collated Readings of 1647, 1651, 1657.	Thomas Stanley		o
-41840	The Elements of Geology; Adapted to the Use of Schools and Colleges	Justin R. Loomis		s
-52977	The Alumni Journal of the College of Pharmacy of the City of New York, Vol. II, No. 2, February, 1895			hs
-40802	The Behavior of the Honey Bee in Pollen Collecting	Dana Brackenridge Casteel		!ns
-53126	Specimens of British Trench Orders	Army War College		hz
-43968	The Book of Coniston	W. G. Collingwood		hnt
-74854	Cantos: Collecção de poesias	Antônio Gonçalves Dias	pt	o
-21070	A Middy of the Slave Squadron: A West African Story	Harry Collingwood		ah
-21075	The Cruise of the Thetis: A Tale of the Cuban Insurrection	Harry Collingwood		ah
-52924	The Colleen Bawn; or, the Brides of Garryowen	Dion Boucicault and Gerald Griffin		+d
-10388	A Collection of Old English Plays, Volume 1			d
-24602	Through Veld and Forest: An African Story	Harry Collingwood		a
-54381	Collecting Old Glass, English and Irish	J. H. Yoxall		j
-37860	Poems - First Series	John Collings Squire		!o
-65776	Field Book: Pennsylvanian Plant Fossils of Illinois	Charles William Collinson and Romayne Skartvedt		!ns
-68231	The daily life of the Greeks and Romans as illustrated in the classical collections	Helen McClees and Metropolitan Museum of Art		h
-70713	Colloquia, sive Confabulationes tyronum literatorum	Hermannus Schottennius	la	
-24565	Two Gallant Sons of Devon: A Tale of the Days of Queen Bess	Harry Collingwood		ah
-24615	A Middy of the King: A Romance of the Old British Navy	Harry Collingwood		ah
-25817	The Cruise of the "Esmeralda"	Harry Collingwood		a
-21064	A Middy in Command: A Tale of the Slave Squadron	Harry Collingwood		ah
-37893	Oxford and Her Colleges: A View from the Radcliffe Library	Goldwin Smith		hj
-27906	The Voyage of the Aurora	Harry Collingwood		al
-26836	Cases of Organic Diseases of the Heart	John Collins Warren		
-10925	A Collection of Old English Plays, Volume 4			+d
-21060	The Congo Rovers: A Story of the Slave Squadron	Harry Collingwood		a
-47188	Le collier des jours: Souvenirs de ma vie	Judith Gautier	fr	b
-24334	Collected Poems in Two Volumes, Vol. II	Austin Dobson		o
-17859	Colloquium heptaplomeres de rerum sublimium arcanis abditis	Jean Bodin	la	qr
-49866	Collotype and Photo-lithography	Julius Schnauss		s
-23498	The Pirate Slaver: A Story of the West African Coast	Harry Collingwood		ah
-21062	The Cruise of the Nonsuch Buccaneer	Harry Collingwood		ah
-77000	China collecting in America	Alice Morse Earle		hj
-14223	Untersuchungen über Goethes Faust in seiner ältesten Gestalt	J. Collin	de	
-21073	A Pirate of the Caribbees	Harry Collingwood		a
-23491	The Castaways	Harry Collingwood		a
-25816	With Airship and Submarine: A Tale of Adventure	Harry Collingwood		ax
-30343	A discourse concerning ridicule and irony in writing (1729)	Anthony Collins		!qr
-6668	Annette, the Metis Spy: A Heroine of the N.W. Rebellion	J. E. Collins		h
-37748	How to Collect a Doctor Bill	Franklyn Pierre Davis		i
-39038	One dialogue, or Colloquye of Erasmus (entituled Diuersoria)	Desiderius Erasmus		+dhtu
-46104	The Girl in Industry	Dorothy Josephine Collier		!
-21066	Harry Escombe: A Tale of Adventure in Peru	Harry Collingwood		a
-33080	A Letter from Mr. Cibber to Mr. Pope	Colley Cibber		u
-37867	Divine Songs and Meditacions (1653)	An Collins		or
-62734	The Daughter of a Soldier: A Colleen of South Ireland	L. T. Meade		+
-32255	Cathedral Cities of Spain: 60 Reproductions from Original Water Colours	W. W. Collins		j
-10656	A Collection of Old English Plays, Volume 2			+d
-63281	The Glebe 1914/04 (Vol. 2, No. 1): Collects	Horace Traubel		+!
-59883	How to Collect and Preserve Insects	Herbert H. Ross		!n
-27910	Under the Ensign of the Rising Sun: A Story of the Russo-Japanese War	Harry Collingwood		ah
-71193	The doctor looks at biography: Psychological studies of life and letters	Joseph Collins		bp
-67234	The Book of Stars: Being a Simple Explanation of the Stars and Their Uses to Boy Life	A. Frederick Collins		cs
-36620	The Three Hills, and Other Poems	John Collings Squire and Charles Baudelaire		!o
-17713	Ars grammaticae Iaponicae linguae	Diego Collado	la	
-34877	Chats on Old Furniture: A Practical Guide for Collectors	Arthur Hayden		hj
-8931	The Gem Collector	P. G. Wodehouse		+!u
-21063	The Missing Merchantman	Harry Collingwood		a
-23142	In Search of El Dorado	Harry Collingwood		a
-10734	A Collection of Old English Plays, Volume 3			+d
-21067	Overdue: The Story of a Missing Ship	Harry Collingwood		a
-21069	For Treasure Bound	Harry Collingwood		a
-71753	College girls	Abbe Carter Goodloe		!
-72796	Jack Heaton, wireless operator	A. Frederick Collins		a
-27909	Dick Leslie's Luck: A Story of Shipwreck and Adventure	Harry Collingwood		a
-78089	Beppo: or, The little rose-colored monkey	Carlo Collodi		
-10399	The Story of Louis Riel: The Rebel Chief	J. E. Collins		bh
-34589	Test Pilot	James Collins		+ab
-35237	Cathedral Cities of England	W. W. Collins		hj
-62207	Simples Contes des Collines	Rudyard Kipling	fr	y
-6738	The Four Canadian Highwaymen; Or, The Robbers of Markham Swamp	J. E. Collins		ae
-63980	1970: A Vision of the Coming Age	John Collins		ox
-24859	Turned Adrift	Harry Collingwood		a
-72907	When the moon fell	Morrison Colladay		+x
-75155	Silver linings	Ruth Collie		+o
-67683	The Boys' Book of Model Aeroplanes	Francis A. Collins		!c
-49248	Balboa: Ein Trauerspiel in fünf Aufzügen	Heinrich Joseph von Collin	de	+dh
-68623	Educated working women: Essays on the economic position of women workers in the middle classes	Clara E. Collet		h
-23421	The Collaborators	Robert Hichens		+
-53077	Pinocchion seikkailut: Kertomus marioneteista	Carlo Collodi	fi	cf
-73043	Jack Heaton, gold seeker	A. Frederick Collins		a
-35528	The Secret of the Sands; Or, The "Water Lily" and her Crew	Harry Collingwood		a
-61918	Adventures in Silence	Herbert W. Collingwood		bp
-66469	The Book Collector	Charles Nodier		!
-36952	Collectanea de Diversis Rebus: Addresses and Papers	Peter Eade		
-4768	Let's Collect Rocks and Shells	Shell Union Oil Corporation		n
-61058	Notes on Training for Rifle Fire in Trench Warfare	Army War College		hz
-74729	La colla d'en Pep Mata; o, "Els martirs de l'Inquisició": Sainet	Ignasi Iglesias	ca	du
-64746	Collision Orbit	Clyde Beck		+!x
-59793	Collections of the Minnesota Historical Society for the Year 1867	Charles Edwin Mayo and others		h
-63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	y
-34056	Remarks on some fossil impressions in the sandstone rocks of Connecticut River	John Collins Warren		s
-62549	The Second Boys' Book of Model Aeroplanes	Francis A. Collins		!s
-69656	Greek primer, colloquial and constructive	John Stuart Blackie		
-75154	Silken threads	Ruth Collie		+o
-37861	Poems - Second Series	John Collings Squire		!o
-75156	Where sunlight falls	Ruth Collie		+o
-63243	Hope Farm Notes	Herbert W. Collingwood		n
-65091	Preliminary Report on Gowganda Mining Division District of Nipissing Ontario	W. H. Collins		s
-26307	The Wizard's Daughter, and Other Stories	Margaret Collier Graham		+y
-31208	Collectivum	Mike Lewis		+x
-61527	La colline inspirée	Maurice Barrès	fr	r
-31687	Stories of the Foot-hills	Margaret Collier Graham		+y
-63814	The Dry Collodion Process	Charles A. Long		
-77240	The romance of the Oxford colleges	Francis Henry Gribble		
-57757	Two College Friends	Frederic W. Loring		+
-59420	Use of Mines in Trench Warfare (From the French School of St. Cyr)	Army War College		hz
-59910	Collezione dell'opere del Cavaliere Conte Alessandro Volta - Tomo I, Parte I	Alessandro Volta	it	bhs
-78901	Books in general	John Collings Squire		!
-78197	Tricks of the trade	John Collings Squire		!
-63835	Kekri-aatto: Tapaus Pohja-Savon korvesta	Fabian Collan	fi	
-45190	Troy and Its Remains	Heinrich Schliemann		h
-21943	Peter Schlemihl	Adelbert von Chamisso		x
-31538	Peter Schlemihls wundersame Geschichte	Adelbert von Chamisso	de	x
-7148	Lectures on Dramatic Art and Literature	August Wilhelm von Schlegel		dq
-43544	The philosophy of life, and philosophy of language, in a course of lectures	Friedrich von Schlegel		q
-46571	Saunterings in and about London	Max Schlesinger		tu
-38365	The Philosophy of History, Vol. 1 of 2	Friedrich von Schlegel		hq
-48275	The Philosophy of History, Vol. 2 of 2	Friedrich von Schlegel		hq
-52892	Die Familie Selicke: Drama in drei Aufzügen	Arno Holz and Johannes Schlaf	de	+d
-73816	The greedy book: A gastronomical anthology	Frank Schloesser		ku
-26444	Schläfst du Mutter?; Ruth. Novellen	Jakob Wassermann	de	+y
-39678	In Dingsda	Johannes Schlaf	de	+
-34306	Fighting in Cuban waters: or, Under Schley on the Brooklyn	Edward Stratemeyer		+ah
-40733	Frühling	Johannes Schlaf	de	+
-34955	Woordenboek der Grieksche en Romeinsche oudheid	Johan George Schlimmer and Z. C. de Boer	nl	fhv
-56483	Der tolle Koffer	Felix Schloemp	de	u
-69081	Westafrikanische Kautschuk-Expedition	Rudolf Schlechter and Deutsche Kolonialgesellschaft. Kolonial-Wirtschaftliches Komitee	de	hs
-31216	Briefe Schillers und Goethes an A. W. Schlegel	Friedrich Schiller and Johann Wolfgang von Goethe	de	
-15070	Von der Seele	Carl Ludwig Schleich	de	pq
-48097	Stille Welten: Neue Stimmungen aus Dingsda	Johannes Schlaf	de	
-75793	Der Bankier reitet über das Schlachtfeld: Erzählung	Johannes Robert Becher	de	!
-46817	Die Schlüssel des Himmelreichs; oder, Sankt Peters Wanderung auf Erden	August Strindberg	de	+dfv
-31213	Schlupps, der Handwerksbursch; Mären und Schnurren	Clara Berg	de	+auy
-64370	Die Heimat: Roman aus den schlesischen Bergen	Paul Keller	de	+
-73560	The cult of the chafing dish	Frank Schloesser		ku
-41517	Die Schlacht bei Sempach	Robert Walser	de	h
-63926	La mirinda historio de Petro Schlemihl	Adelbert von Chamisso	eo	!x
-12824	Olviretki Schleusingenissä; Leo ja Liina; Alma	Aleksis Kivi	fi	du
-20637	Liederkranz	Ulrich von Schlippenbach	de	o
-31842	Der Schleier der Pierrette: Pantomime in drei Bildern	Arthur Schnitzler	de	d
-58780	Durch den Nebel: Roman	Princess of Schleswig-Holstein-Sonderburg-Augustenburg Feodora	de	+
-58352	Religion und Kosmos	Johannes Schlaf	de	qr
-78423	Lehre vom Schluss: oder, Erste Analytik (Organon III)	Aristotle	de	
-36834	Pietari Schlemihl'in eriskummalliset elämänvaiheet	Adelbert von Chamisso	fi	x
-7144	While the Billy Boils	Henry Lawson		y
-20151	Hidden Treasures; Or, Why Some Succeed While Others Fail	Harry A. Lewis		b
-48565	Making Life Worth While	Douglas Fairbanks		pq
-39644	Whilomville Stories	Stephen Crane		+cy
-42252	Adventures While Preaching the Gospel of Beauty	Vachel Lindsay		+ot
-1283	Tom Swift and His Wizard Camera; Or, Thrilling Adventures While Taking Moving Pictures	Victor Appleton		+ac
-49240	Worth While Stories for Every Day			+cy
-52951	Rhymes of the Rockies	James W. Whilt		no
-47405	"Short Sixes": Stories to be Read While the Candle Burns	H. C. Bunner		+y
-55920	Journal of a Tour in the Years 1828-1829, through Styria, Carniola, and Italy, whilst Accompanying the Late…	J. J. Tobin		bht
-45673	A brief Journal of what passed in the City of Marseilles, while it was afflicted with the Plague, in the Year…	Pichatty de Croislainte		h
-50933	Finding the Worth While in the Southwest	Charles Francis Saunders		ht
-46189	While I Remember	Stephen McKenna		!bh
-17096	Bunny Brown and His Sister Sue at Camp Rest-A-While	Laura Lee Hope		+ac
-10756	Between Whiles	Helen Hunt Jackson		h
-74135	My experiences while out of my body: and my return after many days	Cora L. V. Richmond		r
-19869	While Caroline Was Growing	Josephine Daskam Bacon		+!c
-73737	Baseball Joe, champion of the league: Or, The record that was worth while	Lester Chadwick		+!a
-72998	Worth his while	Amy Ella Blanchard		+c
-71166	Wisdom while you wait: Being a foretaste of the glories of the 'Insidecompletuar Britanniaware' ...	E. V. Lucas and Charles L. Graves		u
-70920	Whilst father was fighting	Eleanora H. Stooke		+c
-60198	Fuente Ovejuna	Lope de Vega	es	dh
-13316	The Theological Tractates and The Consolation of Philosophy	Boethius		qr
-42083	Chaucer's Translation of Boethius's "De Consolatione Philosophiae"	Boethius		+q
-62051	Notice bio-bibliographique sur La Boëtie, suivie de La Servitude volontaire	J.-F. Payen and Estienne de La Boétie	fr	bq
-38129	Armenian legends and festivals	Louis A. Boettiger		!fhv
-63512	A' bölcseség vigasztalásai	Boethius	hu	q
-73486	Corazón: (diario de un niño)	Edmondo De Amicis	es	c
-10665	Life, letters, and Epicurean philosophy of Ninon de L'Enclos, the celebrated beauty of the seventeenth century	Ninon de Lenclos		bq
-29476	Lettres de Mmes. de Villars, de Coulanges et de La Fayette, de Ninon de L'Enclos et de Mademoiselle Aïssé	Marie Gigault de Bellefonds Villars and others	fr	
-8416	Nouveaux Contes à Ninon	Émile Zola	fr	+y
-71953	Ninon de l'Enclos and her century	Mary C. Rowsell		bh
-59154	El Niño de la Bola: Novela	Pedro Antonio de Alarcón	es	l
-7462	Contes à Ninon	Émile Zola	fr	y
-31702	'A vilanza (la bilancia); Cappiddazzu paga tuttu	Nino Martoglio and Luigi Pirandello	it	d
-35804	Cappidazzu paga tuttu	Nino Martoglio and Luigi Pirandello	it	du
-24176	Jakob von Gunten: Ein Tagebuch	Robert Walser	de	+
-22686	Een strijd om de schatten van Alva: of De watergeuzen in 1572	H. Bertrand and Archibald Clavering Gunter	nl	ah
-42216	On the History of Gunter's Scale and the Slide Rule During the Seventeenth Century	Florian Cajori		hm
-72060	An introduction to the study of fishes	Albert C. L. G. Günther		s
-46047	Tales and Legends of the Tyrol	Marie A. Günther		fvy
-30114	The Journal of Submarine Commander von Forstner	Georg-Günther Forstner		!bhz
-49264	My Escape from Donington Hall, Preceded by an Account of the Siege of Kiao-Chow in 1915	Gunther Plüschow		bhz
-72835	Garment cutting in the twentieth century: Consisting of a series of articles on garment cutting and making	Günther F. Hertzer		
-47940	Als U-Boots-Kommandant gegen England	Georg-Günther Forstner	de	bhz
-45404	Leonorenlieder	Johann Christian Günther	de	+lo
-39824	Miss Dividends: A Novel	Archibald Clavering Gunter		l
-61833	Der Harz	Friedrich Günther	de	hns
-49218	Von der Hexe die eine Heilige war	Agnes Günther	de	+
-34954	Systematic Status of the Colubrid Snake, Leptodeira discolor Günther	William Edward Duellman		!s
-63037	Die Abenteuer des Fliegers von Tsingtau: Meine Erlebnisse in drei Erdteilen	Gunther Plüschow	de	abh
-64376	Don Balasco Key Westistä: Nykyajan kertomus Kuubasta	Archibald Clavering Gunter	fi	ah
-65657	Kahden tulen välissä: Romaani Yhdysvaltain kansalaissodasta	Archibald Clavering Gunter	fi	hl
-31873	Henry of Ofterdingen: A Romance.	Novalis		
-45205	Novanglus, and Massachusettensis	John Adams and Daniel Leonard		h
-25358	Bert Lloyd's Boyhood: A Story from Nova Scotia	J. Macdonald Oxley		c
-38456	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume I	Karl Scherzer		hst
-38478	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume III	Karl Scherzer		ht
-43821	Hymnen an die Nacht / Die Christenheit oder Europa	Novalis	de	oqr
-24833	Nova academia de pintura	Cirilo Volkmar Machado	pt	j
-26371	Nova Sapho: Tragedia Extranha	Bento de Oliveira Cardoso Villa-Moura	pt	
-39086	Educação nova: As bases	Augusto Joaquim Alves dos Santos	pt	ps
-38462	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume II	Karl Scherzer		hst
-48087	Nancy Pembroke in Nova Scotia	Margaret T. Van Epps		+ac
-53939	Adventures of an Angler in Canada, Nova Scotia and the United States	Charles Lanman		ant
-64101	Nova Scotia's Part in the Great War			hz
-24932	The Tribune of Nova Scotia	W. L. Grant		bh
-77572	Nova Scotia: the province that has been passed by	Beckles Willson		
-65703	Follas Novas: Versos en Gallego	Rosalía de Castro	gl	o
-10054	Nova analysis aquarum Medeviensium	Jöns Jakob Berzelius	la	s
-21011	Tratado das Ilhas Novas	Francisco de Sousa	pt	ht
-17639	A Alma Nova	Guilherme Avelino Chave de Azevedo	pt	o
-22508	Nova Castro: tragedia	João Baptista Gomes Júnior	pt	d
-21951	Jan Amos Komenský	Jan Václav Novák	eo	bh
-66126	Travels in Nova Scotia in the Year 1913	C. G. Hine		t
-26411	Villa Nova de Gaia	João Vaz	pt	hl
-23021	Sang Nova	Marià Vayreda	ca	
-33753	In Paths of Peril: A Boy's Adventures in Nova Scotia	J. Macdonald Oxley		ah
-31285	Opera nova amorosa, vol. 2	Napolitano Notturno	it	dl
-30355	O senhor Dom Miguel I, e a senhora Dona Maria II	João Augusto Novaes Vieira	pt	h
-34961	O Bispo: Nova «Heresia», em verso	Guilherme Braga	pt	o
-20182	La rovina	Angiolo Silvio Novaro	it	
-33838	Descripção de algumas especies novas ou pouco conhecidas de crustaceos	Felix Antonio de Brito Capello	fr	s
-30738	Opera nova amorosa, vol. 1	Napolitano Notturno	it	o
-31818	Opera nova amorosa, vol. 3	Napolitano Notturno	it	du
-26476	Création et rédemption, deuxième partie: La fille du marquis	Alexandre Dumas	fr	h
-22803	Helen Redeemed and Other Poems	Maurice Hewlett		fov
-48340	Reden an die deutsche Nation	Johann Gottlieb Fichte	de	q
-76182	Memories (volume 1 of 2)	Algernon Bertram Freeman-Mitford Redesdale		bh
-9792	Redemption and two other plays	Leo Tolstoy		+d
-70467	The attaché at Peking	Algernon Bertram Freeman-Mitford Redesdale		ht
-54104	The Redemption of Kenneth Galt	Will N. Harben		+
-22659	Rede, gehalten bei der Eröffnung der Versammlung deutscher Naturforscher und Ärzte in Berlin, am 18. September…	Alexander von Humboldt	de	s
-14730	The Redemption of David Corson	Charles Frederic Goss		
-76183	Memories (volume 2 of 2)	Algernon Bertram Freeman-Mitford Redesdale		bht
-49044	Die Reden Gotamo Buddhos. Mittlere Sammlung, dritter Band		de	qr
-48345	Die Reden Gotamo Buddhos. Mittlere Sammlung, erster Band		de	qr
-49198	Past Redemption: A Drama in Four Acts	George M. Baker		+d
-6728	Rede zum Schuljahresabschluß am 29. September 1809	Georg Wilhelm Friedrich Hegel	de	q
-76184	Further memories	Algernon Bertram Freeman-Mitford Redesdale		br
-48987	Essays on Darwinism	Thomas Roscoe Rede Stebbing		qrs
-41306	Hamsun / Flaubert: Zwei Reden	Kasimir Edschmid	de	!h
-48616	The Redemption of Freetown	Charles M. Sheldon		+
-48901	Die Reden Gotamo Buddhos. Mittlere Sammlung, zweiter Band		de	qr
-67744	The Silver Stallion: A Comedy of Redemption	James Branch Cabell		!x
-11185	Bob's Redemption	W. W. Jacobs		+uy
-39475	Night Fall in the Ti-Tree	Violet Teague and Geraldine Rede		cno
-36926	Man's Redemption of Man: A Lay Sermon	William Osler		q
-36812	Création et rédemption, première partie: Le docteur mystérieux	Alexandre Dumas	fr	h
-20937	Cannes und Genua: Vier Reden zum Reparationsproblem	Walther Rathenau	de	h
-51388	Redemption	Edward Hoare		r
-63689	On the Eve of Redemption	S. M. Melamed		hqr
-68329	Redevelopment	George O. Smith		+!ax
-36072	The Victorian Age: The Rede Lecture for 1922	William Ralph Inge		h
-18147	Inaugureele Rede	Hieronymus David Gaubius	nl	hs
-11207	Redevoeringen	Hendrik Conscience	nl	j
-64499	Darwinism. The Noachian Flood	Thomas Roscoe Rede Stebbing		qrs
-72441	Redemption	Robert F. Young		+!x
-59277	Redeemed	Georgie Sheldon		
-32180	Een acht en twintigtal voorwerpen uit de natuurlijke geschiedenis, geschikt voor rederijkers- &…	Gerlacus Ribbius	nl	nou
-77495	Fryslân en de wrâld: Rede, sa likernôch hâlden op 'e Mienskipsgearkomste fen 29 Jan. 1916	Douwe Kalma	fy	
-19817	The Heroic Enthusiasts (Gli Eroici Furori) Part the First	Giordano Bruno		oq
-21424	Il Comento alla Divina Commedia, e gli altri scritti intorno a Dante, vol. 1	Giovanni Boccaccio	it	bhq
-47278	Gli eretici d'Italia, vol. III	Cesare Cantù	it	h
-39289	Gli amori	Federico De Roberto	it	
-45638	Gli albori della vita Italiana		it	h
-19833	The Heroic Enthusiasts (Gli Eroici Furori) Part the Second	Giordano Bruno		oq
-47566	Il Comento alla Divina Commedia, e gli altri scritti intorno a Dante, vol. 3	Giovanni Boccaccio	it	
-46352	Gli ultimi giorni di Goldoni	Valentino Carrera	it	d
-43244	Dante e gli Ebrei: Studio	Flaminio Servi	it	ho
-47565	Il Comento alla Divina Commedia, e gli altri scritti intorno a Dante, vol. 2	Giovanni Boccaccio	it	
-44763	Gli animali alla guerra	Giulio Caprin	it	!
-21683	Gli duoi fratelli rivali	Giambattista della Porta	it	d
-39988	Storia comparata degli usi nuziali in Italia e presso gli altri popoli indo-europei	Angelo De Gubernatis	it	fh
-42373	Gli ingenui	Alfredo Panzini	it	
-47276	Gli eretici d'Italia, vol. I	Cesare Cantù	it	h
-47277	Gli eretici d'Italia, vol. II	Cesare Cantù	it	h
-63893	Gli Idioti = The Idiots	Joseph Conrad		
-30984	Gli avvenimenti di Sicilia e le loro cause	Napoleone Colajanni	it	h
-19060	Gli amanti: pastelli	Matilde Serao	it	l
-65028	Vestire gli ignudi: Commedia in tre atti	Luigi Pirandello	it	d
-10215	Manfredo Palavicino, o, I Francesi e gli Sforzeschi: Storia Italiana	Giuseppe Rovani	it	h
-28325	Gli 'ismi' contemporanei: (Verismo, Simbolismo, Idealismo, Cosmopolitanismo) ed altri saggi di critica…	Luigi Capuana	it	
-60085	Il Parlamento Nazionale Napoletano per gli anni 1820 e 1821: memorie e documenti		it	h
-61585	Gli Uomini Rossi: Romanzo	Antonio Beltramelli	it	
-39471	Zoological Illustrations, Volume 1	William Swainson		ns
-39472	Zoological Illustrations, Volume 2	William Swainson		ns
-39477	Zoological Illustrations, Volume 3	William Swainson		jns
-66302	The Church of Sancta Sophia, Constantinople: A Study of Byzantine Building	W. R. Lethaby and Harold Swainson		hjr
-30309	How to Study	George Fillmore Swain		
-44058	Zoological Illustrations, Second Series, Volume 3	William Swainson		ns
-44581	The Stoneground Ghost Tales	E. G. Swain		ewy
-44057	Zoological Illustrations, Second Series, Volume 2	William Swainson		ns
-66539	The Terror Out of Space	Dwight V. Swain		+!x
-44056	Zoological Illustrations, Second Series, Volume 1	William Swainson		jns
-14017	Clara A. Swain, M.D.	Robert Hoskins		bhr
-14772	Acton's Feud: A Public School Story	Frederick Swainson		+ch
-35289	Hospital Sketches	Robert Swain Peabody		
-28986	Young Swaigder; or, The Force of Runes, and Other Ballads	George Borrow		+fov
-33724	Rambles in an Old City	Susan Swain Madders		hjt
-66328	Planet of Dread	Dwight V. Swain		+!x
-36572	What and Where is God? A Human Answer to the Deep Religious Cry of the Modern Soul	Richard La Rue Swain		qr
-66042	The Weapon From Eternity	Dwight V. Swain		+!x
-75816	Traveling publicity campaigns: educational tours of railroad trains and motor vehicles	Mary Swain Routzahn		ht
-65896	So Many Worlds Away...	Dwight V. Swain		+!x
-65395	You Can't Buy Eternity!	Dwight V. Swain		+!x
-65885	Dark Destiny	Dwight V. Swain		+!x
-32591	Henry Horn's X-Ray Eye Glasses	Dwight V. Swain		+!uxy
-65394	Battle Out of Time	Dwight V. Swain		+!fvx
-65417	Cry Chaos!	Dwight V. Swain		+!x
-65526	Bring Back My Brain!	Dwight V. Swain		+!x
-2643	The History of John Bull	John Arbuthnot		du
-68034	Memories, by Admiral of the Fleet, Lord Fisher	John Arbuthnot Fisher Fisher		bhz
-69497	Records, by Admiral of the Fleet, Lord Fisher	John Arbuthnot Fisher Fisher		bhz
-20618	The Boy Land Boomer; Or, Dick Arbuckle's Adventures in Oklahoma	Edward Stratemeyer		+ac
-17288	Herzegovina; Or, Omer Pacha and the Christian Rebels	George Arbuthnot		ht
-19914	Arabic Authors	F. F. Arbuthnot		h
-41290	Arbuthnotiana: The Story of the St. Alb-ns Ghost (1712) A Catalogue of Dr. Arbuthnot's Library (1779)			du
-59388	Memories of the future: Being memoirs of the years 1915‒1972, written in the year of grace 1988	Ronald Arbuthnott Knox		!bh
-72585	The viaduct murder	Ronald Arbuthnott Knox		!eu
-73198	The three taps: A detective story without a moral	Ronald Arbuthnott Knox		+!e
-78410	The man from Oregon	Mary B. Arbuckle		
-11251	Famous Reviews, Selected and Edited with Introductory Notes by R. Brimley Johnson			
-51015	Moral Poison in Modern Fiction	R. Brimley Johnson		
-14957	The Brimming Cup	Dorothy Canfield Fisher		+!l
-68939	The women novelists	R. Brimley Johnson		
-72730	The religion of Plutarch: A pagan creed of apostolic times	John Oakesmith		hqr
-56007	The Sagamore of Saco	Elizabeth Oakes Prince Smith		h
-22586	History of the Second Massachusetts Regiment of Infantry: Beverly Ford.	Daniel Oakey		hz
-72953	Studies of trees in winter: A description of the deciduous trees of northeastern America	Annie Oakes Huntington		ns
-41790	Quintus Oakes: A Detective Story	Charles Ross Jackson		+e
-72385	Chroniques de J. Froissart, tome 03/13: 1342-1346 (Depuis la trêve entre Jeanne de Montfort et Charles de…	Jean Froissart	fr	hz
-73443	Chroniques de J. Froissart, tome 04/13: 1346-1356 (Depuis le siège de Calais jusqu'à la prise de Breteuil et…	Jean Froissart	fr	hz
-55700	Nouvel atlas de poche des champignons Comestibles et Vénéneux les plus répandus. Série II (Première édition)	Paul Dumée	fr	ns
-52520	Le panthéon de poche	Pierre Véron	fr	bu
-55640	Atlas de poche des mammifères de la France, de la Suisse romane et de la Belgique	René Martin	fr	ns
-34715	Nouvel atlas de poche des champignons Comestibles et Vénéneux les plus répandus. Série I (Troisième édition)	Paul Dumée	fr	ns
-21079	The Trawler	James B. Connolly		+!
-21475	Peter Trawl; Or, The Adventures of a Whaler	William Henry Giles Kingston		+a
-21713	The Young Trawler	R. M. Ballantyne		ac
-71860	A memoir of Sir John Drummond Hay, P.C., K.C.B., G.C.M.G., sometime minister at the court of Morocco	Louisa Annette Edla Drummond-Hay Brooks and others		bh
-40531	A Century in the Comptroller's Office, State of New York, 1797 to 1897	James A. Roberts		h
-60992	The letters of Richard Ford, 1797-1858	Richard Ford		t
-41144	The Fishguard Invasion by the French in 1797	Margaret Ellen James		hz
-47797	Nein und Ja: Roman	Otto Flake	de	!
-49058	Ocmulgee National Monument, Georgia	G. D. Pope		h
-72162	De Nederlandsche stad- en dorpbeschrijver, Deel 3 (van 8): Amstelland, Weesper Kerspel, Gooiland, de…	Lieve van Ollefen	nl	h
-68133	The history of the proceedings in the case of Margaret, commonly called Peg, only lawful sister to John Bull…	Adam Ferguson		h
-13867	Kijkjes in een mooi werk over Chili	Marie Robinson Wright	nl	ht
-62550	Ons Mooi Indië: Uit Dajakland	J. Jongejans	nl	t
-65904	Zoo mooi als zonneschijn. Het Kaarsemannetje	Ida Heijermans	nl	+cx
-77451	Lord Lister No. 0036: De mooie jongedame	Kurt Matull and Theo von Blankensee	nl	
-46758	Hurskas kurjuus: Päättynyt suomalainen elämäkerta	Frans Eemil Sillanpää	fi	!
-46655	Rakas isänmaani: Kosketuksia raskaitten vuosien varrelta	Frans Eemil Sillanpää	fi	!
-46532	Ihmislapsia elämän saatossa: Kertomuksia ja kuvauksia	Frans Eemil Sillanpää	fi	!
-69567	Maan tasalta: Vaatimattomia tarinoita	Frans Eemil Sillanpää	fi	!y
-46518	Elämä ja aurinko	Frans Eemil Sillanpää	fi	!
-69518	Vanhoja muistoja	Frans Eemil Sillanpää and Heinrich Ströbel	fi	!bh
-59479	Enkelten suojatit: Lastuja lapsista ja heidän kohtaloistaan	Frans Eemil Sillanpää	fi	!y
-70007	Omistani ja omilleni	Frans Eemil Sillanpää	fi	!b
-59266	Hiltu ja Ragnar: Kertomus kahdesta ihmislapsesta	Frans Eemil Sillanpää	fi	!
-70742	Töllinmäki	Frans Eemil Sillanpää	fi	!
-65289	Munchausen XX	W. G. Worfel		aux
-53585	Meren urhoja: Kertomus suurilta matalikoilta	Rudyard Kipling	fi	a
-52374	Kaksi mestaria: Kansannäytelmä 1:ssä näytöksessä	Urho Wiljo Walakorpi	fi	!du
-52337	Mestarin rakkausseikkailut: Kaksinäytöksinen ilveily	Urho Wiljo Walakorpi	fi	!du
-72400	Syksyisiä säveliä: Runoja	Urho Wiljo Walakorpi	fi	!o
-75621	Syöttöpaikassa: Kaksiosainen maalaisaiheinen huvinäytelmä	Urho Karhumäki	fi	du
-72376	Juhannus-iltana: Laulunsekainen kansannäytelmä yhdessä näytöksessä	Urho Wiljo Walakorpi	fi	!d
-72790	Suomen päivä; Herra koulumestari: Kaksi 1-näytöksistä kuvaelmaa	Urho Wiljo Walakorpi	fi	!d
-75496	Työlakko: Näytelmä kolmessa näytöksessä	Urho Wiljo Walakorpi	fi	!d
-29442	Urhot: Historiallinen novelli "Ison vihan" ajoilta	Kaarle Karikko	fi	ah
-76561	Torpparit: 3-näytöksinen näytelmä	Urho Wiljo Walakorpi	fi	!d
-28826	The Song of Deirdra, King Byrge and his Brothers, and Other Ballads	George Borrow		+fov
-15582	Chartvlarivm Ecclesiae Sancti Petri de Bvrgo Valentiae Ordinis Sancti Avgvstini	Ulysse Chevalier	la	h
+11128	The Red Thumb Mark	R. Austin Freeman		e	
+1988	The History of Tom Thumb			cfv	
+11092	The History of Tom Thumb and Other Stories.			+cfvy	3
+39985	The Potter's Thumb	Flora Annie Webster Steel			
+55065	American Thumb-prints: Mettle of Our Men and Women	Kate Stephens		h	
+71918	The overlord's thumb	Robert Silverberg		x	
+24795	An Entertaining History of Tom Thumb			+cfhvx	
+69237	Hop O' My Thumb	Joseph Samachson		!x	
+58714	New History of the Life and Adventures of Tom Thumb			acfv	
+59948	The Green Thumb, Nov.-Dec. 1959, Vol. 16, No. 10	Colorado Forestry and Horticultural Association		n	
+11483	The Life and Letters of Lewis Carroll (Rev. C. L. Dodgson)	Stuart Dodgson Collingwood		b	3
+27327	Agricultural Implements and Machines in the Collection of the National Museum of History and Technology	John T. Schlebecker		hs	
+27320	St. John's College, Cambridge	Robert Forsyth Scott		hj	
+73166	Fornander collection of Hawaiian antiquities and folk-lore, Volume 2 (of 3): The Hawaiians' account of the…			+fv	
+43092	The Dead Secret: A Novel	Wilkie Collins		w	
+18450	Hawaiian folk tales: a collection of native legends			fv	
+74570	Fornander collection of Hawaiian antiquities and folk-lore, Volume 3 (of 3): The Hawaiians' account of the…			f	
+2517	Lincoln's yarns and stories: A complete collection of the funny and witty anecdotes that made Lincoln famous…	Alexander K. McClure		bhu	32
+1895	Armadale	Wilkie Collins		e	
+58408	The collected works of William Hazlitt, Vol. 07 (of 12)	William Hazlitt			
+1438	No Name	Wilkie Collins			
+170	The Haunted Hotel: A Mystery of Modern Venice	Wilkie Collins		e	
+21639	When Patty Went to College	Jean Webster		hu	
+66239	The collected works of Henrik Ibsen, Vol. 04 (of 11)	Henrik Ibsen		+d	
+21197	Diego Collado's Grammar of the Japanese Language	Diego Collado		h	
+99	Collected Articles of Frederick Douglass	Frederick Douglass		bh	
+262	The Collected Poems of Rupert Brooke	Rupert Brooke		o	
+26613	Ruth Fielding At College; or, The Missing Examination Papers	Alice B. Emerson		+c	
+42909	The Collected Writing of Thomas De Quincey, Vol. II	Thomas De Quincey		bh	
+50637	The works of John Dryden, now first collected in eighteen volumes. Volume 18	John Dryden			
+12732	A collection of short-stories			y	
+27687	Steam Turbines	Hubert E. Collins			10
+28729	Travels in China, Containing Descriptions, Observations, and Comparisons, Made and Collected in the Course of…	John Barrow		ht	2
+49611	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 4 (of 8)	W. B. Yeats		d	
+49608	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 1 (of 8)	W. B. Yeats		fov	
+12565	An Account of the English Colony in New South Wales, Volume 1	David Collins and Philip Gidley King		h	2
+1622	The Law and the Lady	Wilkie Collins		+e	
+40826	The Group Mind: A Sketch of the Principles of Collective Psychology	William McDougall		p	
+54361	The works of John Dryden, now first collected in eighteen volumes. Volume 12	John Dryden		o	
+888	The Lazy Tour of Two Idle Apprentices	Charles Dickens and Wilkie Collins		tu	
+13541	The Collected Works of Ambrose Bierce, Volume 01	Ambrose Bierce			
+68465	A collection of Latin maxims and phrases literally translated	John N. Cotterell			
+1626	After Dark	Wilkie Collins		y	
+12133	The Lady of the Barge and Others, Entire Collection	W. W. Jacobs		+uy	
+44416	A Collection of Essays and Fugitiv Writings	Noah Webster		h	
+56315	Texas Fossils: An Amateur Collector's Handbook	William Henry Matthews		s	7
+19570	Van Dyck: A Collection of Fifteen Pictures and a Portrait of the Painter with Introduction and Interpretation	Estelle M. Hurll		bj	2
+43626	Curious Epitaphs, Collected from the Graveyards of Great Britain and Ireland.	William Andrews		u	
+62119	Come Hither: A Collection of Rhymes and Poems for the Young of All Ages			+co	3
+62128	A Grammar of Colloquial Chinese, as Exhibited in the Shanghai Dialect	Joseph Edkins		+	
+70556	Accounting theory and practice, Volume 2 (of 3): a textbook for colleges and schools of business…	Roy B. Kester		!i	3
+7893	Hide and Seek	Wilkie Collins			
+46415	Makers of British Botany; a collection of biographies by living botanists			bhs	6
+18992	Current superstitions: collected from the oral tradition of English speaking folk			fv	
+25914	The khaki kook book: a collection of a hundred cheap and practical recipes mostly from Hindustan	Mary Kennedy Core		+k	
+47176	Drawn at a Venture: A Collection of Drawings	Fougasse		!ju	20
+40109	Taxidermy and Zoological Collecting	William T. Hornaday and W. J. Holland		n	8
+6934	The Radio Amateur's Hand Book	A. Frederick Collins			2
+28178	Sound Military Decision	Naval War College		hz	
+50143	A Collection of Emblemes, Ancient and Moderne	George Wither		joq	11
+15693	T. De Witt Talmage as I Knew Him	T. De Witt Talmage and Eleanor McCutcheon Collier Talmage		br	
+59506	The collected works of William Hazlitt, Vol. 08 (of 12)	William Hazlitt		u	
+44360	The Amenities of Book-Collecting and Kindred Affections	A. Edward Newton			27
+53769	Floreat Etona: Anecdotes and Memories of Eton College	Ralph Nevill		h	
+19302	Dinosaurs, with Special Reference to the American Museum Collections	William Diller Matthew		!s	11
+582	A Collection of Beatrix Potter Stories	Beatrix Potter		+cy	
+1586	Man and Wife	Wilkie Collins		+	
+66129	The collected works of William Hazlitt, Vol. 06 (of 12)	William Hazlitt		j	
+76000	A guide to the Egyptian collections in the British Museum	British Museum. Department of Egyptian and Assyrian Antiquities		h	7
+44527	Report on the Radiolaria Collected by H.M.S. Challenger During the Years 1873-1876, Plates	Ernst Haeckel		ns	33
+10803	A General History and Collection of Voyages and Travels — Volume 02	Robert Kerr		ht	
+25000	English Book Collectors	William Younger Fletcher		h	2
+78327	Collected poems of Robert Frost	Robert Frost		!	
+10600	A General History and Collection of Voyages and Travels — Volume 01	Robert Kerr		ht	
+27852	Gold Dust: A Collection of Golden Counsels for the Sanctification of Daily Life	Adrien Sylvain		r	
+78134	Plutarch's essays and miscellanies, Vol. 1 (of 5): Comprising all his works collected under the title of…	Plutarch			
+55932	The collected works of William Hazlitt, Vol. 01 (of 12)	William Hazlitt			
+13130	A General History and Collection of Voyages and Travels — Volume 10	Robert Kerr		ht	
+59306	Homer: The Iliad; The Odyssey	W. Lucas Collins		fv	
+64823	The collected works of William Hazlitt, Vol. 05 (of 12)	William Hazlitt		o	
+47748	The reason why: a careful collection of many hundreds of reasons for things which, though generally believed…	Robert Kemp Philp		s	5
+14031	The Colloquies of Erasmus, Volume I.	Desiderius Erasmus			
+1917	The Queen of Hearts	Wilkie Collins			
+12325	A General History and Collection of Voyages and Travels — Volume 03	Robert Kerr		ht	
+4605	Basil	Wilkie Collins			
+43200	Cornell Nature-Study Leaflets	New York State College of Agriculture		n	17
+48771	Roman Legends: A collection of the fables and folk-lore of Rome	Rachel Harriette Busk		fv	
+44645	A Short View of the Immorality, and Profaneness of the English Stage	Jeremy Collier		d	
+49609	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 2 (of 8)	W. B. Yeats		+do	
+3632	Poor Miss Finch	Wilkie Collins		l	
+18435	Good things to eat, as suggested by Rufus: a collection of practical recipes for preparing meats, game, fowl…	Rufus Estes		bk	
+50364	The Roman Wall	J. Collingwood Bruce		h	18
+46412	A Select Collection of Old English Plays, Volume 10			+d	
+72240	A collection of Latin maxims & rules, in law and equity: selected from the most eminent authors, on the civil…	Peter Halkerston			
+73089	Prehistoria de Puerto-Rico	Cayetano Coll y Toste	es	h	2
+49612	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 5 (of 8)	W. B. Yeats		fov	
+72206	The collected works of William Hazlitt, Vol. 12 (of 12)	William Hazlitt			
+70367	Accounting theory and practice, Volume 1 (of 3): a textbook for colleges and schools of business…	Roy B. Kester		!i	5
+1627	The Evil Genius: A Domestic Story	Wilkie Collins		+e	
+49221	The works of John Dryden, now first collected in eighteen volumes. Volume 09	John Dryden		o	
+15409	An Elegy Wrote in a Country Church Yard (1751) and The Eton College Manuscript	Thomas Gray		o	
+52286	The Colleges of Oxford: Their History and Traditions			h	
+46426	Ruskin Relics	W. G. Collingwood		bj	2
+46791	A Select Collection of Old English Plays, Volume 12	Robert Dodsley		+d	
+26014	Practical taxidermy: a manual of instruction to the amateur in collecting, preserving, and setting up natural…	Montagu Browne		jn	5
+46302	Riding and Driving	Edward L. Anderson and Price Collier		n	4
+49615	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 8 (of 8)	W. B. Yeats		o	
+13076	The Life of John Ruskin	W. G. Collingwood		bjq	
+49422	A Select Collection of Old English Plays, Volume 13	Robert Dodsley		+du	
+70566	The collected works of Henrik Ibsen, Vol. 07 (of 11)	Henrik Ibsen		+d	
+1629	"I Say No"	Wilkie Collins		+	
+28641	The History of Dartmouth College	Baxter Perry Smith		h	
+5625	Flint and Feather: Collected Verse	E. Pauline Johnson		o	
+1587	The Black Robe	Wilkie Collins		e	
+15905	Collected Essays, Volume V	Thomas Henry Huxley		qrs	
+34844	Collection of Nebraska Pioneer Reminiscences	Daughters of the American Revolution. Nebraska		h	
+45142	Weatherby's Inning: A Story of College Life and Baseball	Ralph Henry Barbour		+c	
+46237	The Romance of Book-Collecting	J. Herbert Slater			
+1975	The Legacy of Cain	Wilkie Collins		+e	
+47383	The works of John Dryden, now first collected in eighteen volumes. Volume 13	John Dryden			
+55614	The Bayeux Tapestry Elucidated	J. Collingwood Bruce		hj	5
+69989	Handicraft for boys	A. Frederick Collins			19
+1630	Little Novels	Wilkie Collins		y	
+49613	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 6 (of 8)	W. B. Yeats		o	
+24716	The heart of Happy Hollow: A collection of stories	Paul Laurence Dunbar		y	
+1054	A Collection of Ballads	Andrew Lang		+fov	
+41934	Idling in Italy: Studies of literature and of life	Joseph Collins		t	
+15349	The works of John Dryden, now first collected in eighteen volumes. Volume 04	John Dryden		d	
+30501	Collected Poems: Volume One	Alfred Noyes		!o	
+44447	Fairy Realm: A Collection of the Favourite Old Tales Told in Verse	Tom Hood		+fov	36
+38067	A Select Collection of Valuable and Curious Arts and Interesting Experiments,			s	
+45794	A Select Collection of Old English Plays, Volume 05			d	
+45910	Legends of Saints & Sinners. Collected and Translated from the Irish			+fv	
+44050	The works of John Dryden, now first collected in eighteen volumes. Volume 11	John Dryden		o	
+43929	The Collector	Henry T. Tuckerman			
+49064	Inventing for Boys	A. Frederick Collins		c	7
+40251	Titian: a collection of fifteen pictures and a portrait of the painter	Estelle M. Hurll		bj	8
+3004	Jefferson and His Colleagues: A Chronicle of the Virginia Dynasty	Allen Johnson		h	
+61000	The Book of Trinity College Dublin 1591-1891	Trinity College		h	12
+75230	The doctor looks at literature: Psychological studies of life and letters	Joseph Collins		p	2
+40468	The Barnet Book of Photography: A Collection of Practical Articles				4
+15599	The Collected Works of Ambrose Bierce, Volume 08	Ambrose Bierce		uy	
+16208	The works of John Dryden, now first collected in eighteen volumes. Volume 05	John Dryden		dho	
+12668	An Account of the English Colony in New South Wales, Volume 2	David Collins and others		h	
+41446	The Heart of Pinocchio: New Adventures of the Celebrated Little Puppet	Collodi Nipote		+ac	
+45140	On Your Mark! A Story of College Life and Athletics	Ralph Henry Barbour		+a	
+17190	Greek and Roman Ghost Stories	Lacy Collison-Morley		!fhv	
+43996	The American Joe Miller: A Collection of Yankee Wit and Humor			u	
+44064	An Apology for the Life of Mr. Colley Cibber, Volume 1 (of 2)	Colley Cibber		bd	
+61763	The collected works of William Hazlitt, Vol. 04 (of 12)	William Hazlitt		iq	
+39275	Directions for Collecting and Preserving Insects	Charles V. Riley		s	4
+41930	A Select Collection of Old English Plays, Volume 11			+d	
+49873	The Boys' Book of Submarines	A. Frederick Collins and Virgil D. Collins		chz	8
+16456	The works of John Dryden, now first collected in eighteen volumes. Volume 06	John Dryden		+dou	
+37692	Cathedral Cities of Italy	W. W. Collins		jt	17
+14947	The works of John Dryden, now first collected in eighteen volumes. Volume 16	John Dryden		bh	
+57385	The collected works of William Hazlitt, Vol. 09 (of 12)	William Hazlitt		j	
+42403	The Eight-Oared Victors: A Story of College Water Sports	Lester Chadwick		+!a	
+47641	The works of John Dryden, now first collected in eighteen volumes. Volume 15	John Dryden		o	
+1588	A Rogue's Life	Wilkie Collins		u	
+7892	Heart and Science: A Story of the Present Time	Wilkie Collins		l	
+11665	Collections and Recollections	George William Erskine Russell		bh	
+3633	Jezebel's Daughter	Wilkie Collins		+	
+13287	A General History and Collection of Voyages and Travels — Volume 07	Robert Kerr		ht	
+39850	Cattle-Ranch to College: The True Tales of a Boy's Adventures in the Far West	Russell Doubleday		abh	8
+49180	A Select Collection of Old English Plays, Volume 15	Robert Dodsley		+d	
+43657	The College, the Market, and the Court	Caroline Wells Healey Dall		h	
+53145	The Great Taxicab Robbery: A True Detective Story	James H. Collins		eh	
+55894	The Pleasures of Collecting	Gardner C. Teall		hj	9
+78000	Plutarch's essays and miscellanies, Vol. 5 (of 5): Comprising all his works collected under the title of…	Plutarch			
+47679	The works of John Dryden, now first collected in eighteen volumes. Volume 08	John Dryden		du	
+29604	College Teaching	Paul Klapper			
+2699	Pages from an Old Volume of Life; A Collection of Essays, 1857-1881	Oliver Wendell Holmes		hz	
+13556	Behind the Line: A Story of College Life and Football	Ralph Henry Barbour		+a	
+13366	A General History and Collection of Voyages and Travels — Volume 08	Robert Kerr		ht	
+14599	Light on the Path and Through the Gates of Gold	Mabel Collins		qr	
+30599	Collected Poems: Volume Two	Alfred Noyes		+!o	
+18938	The Great Book-Collectors	Charles Isaac Elton and Mary Augusta Elton		h	3
+41858	Smith College Stories	Josephine Daskam Bacon		!hy	
+4614	From a College Window	Arthur Christopher Benson			
+47170	A Select Collection of Old English Plays, Volume 03			+d	
+1623	The New Magdalen	Wilkie Collins			
+74228	Panthéon égyptien: Collection des personnages mythologiques de l'ancienne Égypte, d'après les monuments	Jean-François Champollion	fr	fhv	12
+64337	The works of John Dryden, now first collected in eighteen volumes. Volume 14	John Dryden		o	
+26167	A Short Account of King's College Chapel	Walter Poole Littlechild		hjr	
+10573	Ship's Company, the Entire Collection	W. W. Jacobs		+uy	4
+46363	Her Dark Inheritance	E. Burke Collins		+w	
+34508	The Collector's Handbook to Keramics of the Renaissance and Modern Periods	William Chaffers		hj	7
+1625	The frozen deep	Wilkie Collins		+a	
+49550	A Select Collection of Old English Plays			+d	
+19606	Illustrated Catalogue of the Collections Obtained from the Pueblos of Zuñi, New Mexico, and Wolpi, Arizona, in…	James Stevenson			
+13606	A General History and Collection of Voyages and Travels - Volume 18	Robert Kerr and William Stevenson		ht	
+37636	Charles Lewis Cocke, Founder of Hollins College	William Robert Lee Smith		bh	
+3606	Antonina; Or, The Fall of Rome	Wilkie Collins		h	
+64604	The Gibson Book: A Collection of Published Works of Charles Dana Gibson. Vol. II	Charles Dana Gibson		ju	
+40356	Cathedral Cities of Spain	W. W. Collins		hjt	20
+1621	Miss or Mrs.?	Wilkie Collins		+l	
+12031	Collected Poems 1901-1918 in Two Volumes. Volume I.	Walter De la Mare		o	
+37645	The works of John Dryden, now first collected in eighteen volumes. Volume 03	John Dryden		+dlu	
+49614	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 7 (of 8)	W. B. Yeats		fov	
+24402	Catalogue of Economic Plants in the Collection of the U. S. Department of Agriculture	William Saunders		s	
+28225	The Book-Collector	William Carew Hazlitt			17
+42804	Buff: A Collie, and Other Dog-Stories	Albert Payson Terhune		+y	
+15376	A General History and Collection of Voyages and Travels, Volume 11	Robert Kerr		ht	
+66060	The collected works of Henrik Ibsen, Vol. 01 (of 11)	Henrik Ibsen		+d	
+77353	Historia de la instrucción pública en Puerto Rico hasta el año de 1898	Cayetano Coll y Toste	es		
+16402	The works of John Dryden, now first collected in eighteen volumes. Volume 07	John Dryden		d	
+77067	Old world masters in new world collections	Esther Singleton		j	10
+13055	A General History and Collection of Voyages and Travels — Volume 09	Robert Kerr		ht	
+61562	The Complete Collection of Pictures and Songs			cfjv	18
+45747	Climbing on the Himalaya and Other Mountain Ranges	Norman Collie		aht	
+34468	Christopher Quarles: College Professor and Master Detective	Percy James Brebner		+e	
+41928	A Collection of Rare and Curious Tracts on Witchcraft and the Second Sight			h	
+45077	Pubs: A Collection of Hotel, Inn, and Tavern Signs in Great Britain and Ireland			hj	
+15801	Winning His "W": A Story of Freshman Year at College	Everett T. Tomlinson		+	
+76193	Mr. Ray's travels, Vol. 2: A collection of curious travels and voyages. Containing Dr Leonhart Rauwolf's…	John Ray and Leonhard Rauwolf		hst	
+7891	The Dead Alive	Wilkie Collins		+e	
+39379	Collins' Illustrated Guide to London and Neighbourhood			ht	9
+53506	A Collection of Kachári Folk-Tales and Rhymes	J. D. Anderson		+fv	
+21059	The Adventures of Dick Maitland: A Tale of Unknown Africa	Harry Collingwood		a	
+12281	Cattle Brands: A Collection of Western Camp-Fire Stories	Andy Adams		ay	
+45084	Notes on Collecting and Preserving Natural-History Objects			ns	
+38345	Book Collecting: A Guide for Amateurs	J. Herbert Slater		h	4
+53909	A Short History of Newnham College, Cambridge	Alice Gardner		h	
+72168	The collected works of William Hazlitt, Vol. 11 (of 12)	William Hazlitt		q	
+30426	Rhymes Old and New : collected by M.E.S. Wright			+cfov	
+31839	John Brown: An Address at the 14th Anniversary of Storer College	Frederick Douglass		h	
+18003	La femme au collier de velours	Alexandre Dumas	fr	lw	
+10467	A Select Collection of Old English Plays, Volume 08			+d	
+78950	Illustrated catalogue of the historical and world-renowned collection of torture instruments, etc., from the…				3
+1405	The Collection of Antiquities	Honoré de Balzac			
+36012	Prairie Smoke, a Collection of Lore of the Prairies	Melvin R. Gilmore		fv	
+42467	The College Freshman's Don't Book	George Fullerton Evans		!u	
+41393	The Confessions of a Collector	William Carew Hazlitt		b	
+19036	Germany and the Germans from an American Point of View	Price Collier		h	
+51652	The works of John Dryden, now first collected in eighteen volumes. Volume 10	John Dryden		or	
+52184	Sandwich Glass: A Technical Book for Collectors	Lenore Wheeler Williams		hj	7
+1423	No Thoroughfare	Charles Dickens and Wilkie Collins		+e	
+10583	Holland: The History of the Netherlands	Thomas Colley Grattan		h	
+24679	Lilith: The legend of the first woman	Ada Langworthy Collier		+fov	
+53828	New York Journal of Pharmacy, Volume 1 (of 3), 1852	College of Pharmacy of the City of New York			
+54719	Happy Ending: The Collected Lyrics of Louise Imogen Guiney	Louise Imogen Guiney		o	
+54993	The Beadle Collection of Dime Novels	New York Public Library		+ah	
+17988	Grace Harlowe's First Year at Overton College	Josephine Chase		+c	
+25022	Narrative of the shipwreck of the brig Betsey, of Wiscasset, Maine, and murder of five of her crew, by…	Daniel Collins		abh	
+10793	Sailors' Knots (Entire Collection)	W. W. Jacobs		+uy	4
+17022	The First Discovery of Australia and New Guinea	George Collingridge		h	3
+52738	Old Glass and How to Collect it	J. Sydney Lewis		h	11
+60782	Beside the Fire: A collection of Irish Gaelic folk stories			+fv	
+24454	Across the Spanish Main: A Tale of the Sea in the Days of Queen Bess	Harry Collingwood		ah	
+49610	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 3 (of 8)	W. B. Yeats		+dfov	2
+18199	Le Collier de la Reine, Tome I	Alexandre Dumas and Auguste Maquet	fr	+h	
+7890	Blind Love	Wilkie Collins		+e	
+12032	Collected Poems 1901-1918 in Two Volumes. Volume II.	Walter De la Mare		+o	
+6804	General History for Colleges and High Schools	P. V. N. Myers		h	
+33134	Sigurd Our Golden Collie, and Other Comrades of the Road	Katharine Lee Bates		co	
+46416	Birds' Nests, Eggs and Egg-Collecting	Richard Kearton		ns	3
+51557	The Colloquies of Edward Osborne, Citizen and Clothworker of London	Anne Manning		h	
+75835	Legal antiquities: A collection of essays upon ancient laws and customs	Edward J. White		h	
+47844	The Young Collector's Handbook of Ants, Bees, Dragon-flies, Earwigs, Crickets, and Flies	W. Harcourt Bath		n	4
+72944	School-life at Winchester College: or, the reminiscences of a Winchester junior under the old régime, 1835-40.	Robert Blachford Mansfield		bh	2
+10550	A Select Collection of Old English Plays, Volume 09			+du	
+24593	The oriental story book: a collection of tales	Wilhelm Hauff		fvy	
+40668	A Quarter-Back's Pluck: A Story of College Football	Lester Chadwick		+!a	
+32761	Caxton's Book: A Collection of Essays, Poems, Tales, and Sketches.	W. H. Rhodes		o	
+18204	Stamp Collecting as a Pastime	Edward J. Nankivell			
+21072	The Pirate Island: A Story of the South Pacific	Harry Collingwood		a	
+66240	The collected works of Henrik Ibsen, Vol. 05 (of 11)	Henrik Ibsen		dh	
+32786	Legends of Florence: Collected from the People, First Series	Charles Godfrey Leland		fhv	
+41665	The Winning Touchdown: A Story of College Football	Lester Chadwick		+!c	
+44065	An Apology for the Life of Mr. Colley Cibber, Volume 2 (of 2)	Colley Cibber		b	
+21058	The Strange Adventures of Eric Blackburn	Harry Collingwood		a	
+20777	R. Caldecott's First Collection of Pictures and Songs			coy	20
+43090	How to stuff birds and animals: A valuable book giving instruction in collecting, preparing, mounting, and…	Aaron A. Warford			
+54417	Military History: Lectures Delivered at Trinity College, Cambridge	J. W. Fortescue		hz	
+14611	A General History and Collection of Voyages and Travels — Volume 15	Robert Kerr		aht	
+66186	The collected works of Henrik Ibsen, Vol. 02 (of 11)	Henrik Ibsen		+dfv	
+29879	The Poetical Works of William Collins; With a Memoir	William Collins		bo	
+37899	Life's Minor Collisions	Frances Lester Warner and Gertrude Chandler Warner		!u	
+2006	A Fair Penitent	Wilkie Collins		r	
+13225	A General History and Collection of Voyages and Travels — Volume 06	Robert Kerr		ht	
+47966	Frank Armstrong at College	Matthew M. Colton		+a	
+11448	Cicero	W. Lucas Collins		bh	
+34370	Ephemera Critica; Or, Plain Truths About Current Literature	John Churton Collins			
+21061	Under the Chilian Flag: A Tale of War between Chili and Peru	Harry Collingwood		ah	
+4243	Sir Thomas More, or, Colloquies on the Progress and Prospects of Society	Robert Southey		q	
+70705	The collected works of Henrik Ibsen, Vol. 06 (of 11)	Henrik Ibsen		+d	
+42130	For the Honor of Randall: A Story of College Athletics	Lester Chadwick		+!a	
+21071	The Rover's Secret: A Tale of the Pirate Cays and Lagoons of Cuba	Harry Collingwood		a	
+23118	A Chinese Command: A Story of Adventure in Eastern Seas	Harry Collingwood		a	
+39920	Yarmouth Notes, 1830-1872. Collated from the File of the Norwich Mercury	Frederick Danby Palmer		h	
+37834	Authors and Writers Associated with Morristown	Julia Keese Colles		h	
+43893	My Miscellanies, Vol. 1 (of 2)	Wilkie Collins		u	
+57266	Cambridge and Its Colleges	A. Hamilton Thompson		hj	
+21068	Under the Meteor Flag: Log of a Midshipman during the French Revolutionary War	Harry Collingwood		ahz	
+21110	A College Girl	George de Horne Vaizey		lu	
+49370	English Jests and Anecdotes, Collected from Various Sources			u	
+21065	The Log of a Privateersman	Harry Collingwood		ah	
+21057	The Log of the Flying Fish: A Story of Aerial and Submarine Peril and Adventure	Harry Collingwood		ax	
+25818	The First Mate: The Story of a Strange Cruise	Harry Collingwood		a	
+63710	A Manual of Photographic Chemistry, Including the Practice of the Collodion Process	T. Frederick Hardwich		s	
+52730	Portraits in Plaster, from the Collection of Laurence Hutton	Laurence Hutton		bhj	3
+49556	Collecting as a Pastime	Charles Rowed		u	5
+60286	The collected works of William Hazlitt, Vol. 03 (of 12)	William Hazlitt			
+73179	Colon en Puerto-Rico	Cayetano Coll y Toste	es	h	
+14423	A General History and Collection of Voyages and Travels — Volume 12	Robert Kerr		ht	
+32986	Thomas Stanley: His Original Lyrics, Complete, In Their Collated Readings of 1647, 1651, 1657.	Thomas Stanley		o	
+41840	The Elements of Geology; Adapted to the Use of Schools and Colleges	Justin R. Loomis		s	
+52977	The Alumni Journal of the College of Pharmacy of the City of New York, Vol. II, No. 2, February, 1895			hs	
+40802	The Behavior of the Honey Bee in Pollen Collecting	Dana Brackenridge Casteel		!ns	
+53126	Specimens of British Trench Orders	Army War College		hz	
+43968	The Book of Coniston	W. G. Collingwood		hnt	
+74854	Cantos: Collecção de poesias	Antônio Gonçalves Dias	pt	o	
+21070	A Middy of the Slave Squadron: A West African Story	Harry Collingwood		ah	
+21075	The Cruise of the Thetis: A Tale of the Cuban Insurrection	Harry Collingwood		ah	
+52924	The Colleen Bawn; or, the Brides of Garryowen	Dion Boucicault and Gerald Griffin		+d	
+10388	A Collection of Old English Plays, Volume 1			d	
+24602	Through Veld and Forest: An African Story	Harry Collingwood		a	
+54381	Collecting Old Glass, English and Irish	J. H. Yoxall		j	
+37860	Poems - First Series	John Collings Squire		!o	
+65776	Field Book: Pennsylvanian Plant Fossils of Illinois	Charles William Collinson and Romayne Skartvedt		!ns	3
+68231	The daily life of the Greeks and Romans as illustrated in the classical collections	Helen McClees and Metropolitan Museum of Art		h	4
+70713	Colloquia, sive Confabulationes tyronum literatorum	Hermannus Schottennius	la		
+24565	Two Gallant Sons of Devon: A Tale of the Days of Queen Bess	Harry Collingwood		ah	
+24615	A Middy of the King: A Romance of the Old British Navy	Harry Collingwood		ah	
+25817	The Cruise of the "Esmeralda"	Harry Collingwood		a	
+21064	A Middy in Command: A Tale of the Slave Squadron	Harry Collingwood		ah	
+37893	Oxford and Her Colleges: A View from the Radcliffe Library	Goldwin Smith		hj	3
+27906	The Voyage of the Aurora	Harry Collingwood		al	
+26836	Cases of Organic Diseases of the Heart	John Collins Warren			
+10925	A Collection of Old English Plays, Volume 4			+d	
+21060	The Congo Rovers: A Story of the Slave Squadron	Harry Collingwood		a	
+47188	Le collier des jours: Souvenirs de ma vie	Judith Gautier	fr	b	
+24334	Collected Poems in Two Volumes, Vol. II	Austin Dobson		o	
+17859	Colloquium heptaplomeres de rerum sublimium arcanis abditis	Jean Bodin	la	qr	
+49866	Collotype and Photo-lithography	Julius Schnauss		s	2
+23498	The Pirate Slaver: A Story of the West African Coast	Harry Collingwood		ah	
+21062	The Cruise of the Nonsuch Buccaneer	Harry Collingwood		ah	
+77000	China collecting in America	Alice Morse Earle		hj	14
+14223	Untersuchungen über Goethes Faust in seiner ältesten Gestalt	J. Collin	de		
+21073	A Pirate of the Caribbees	Harry Collingwood		a	
+23491	The Castaways	Harry Collingwood		a	
+25816	With Airship and Submarine: A Tale of Adventure	Harry Collingwood		ax	
+30343	A discourse concerning ridicule and irony in writing (1729)	Anthony Collins		!qr	
+6668	Annette, the Metis Spy: A Heroine of the N.W. Rebellion	J. E. Collins		h	
+37748	How to Collect a Doctor Bill	Franklyn Pierre Davis		i	
+39038	One dialogue, or Colloquye of Erasmus (entituled Diuersoria)	Desiderius Erasmus		+dhtu	
+46104	The Girl in Industry	Dorothy Josephine Collier		!	
+21066	Harry Escombe: A Tale of Adventure in Peru	Harry Collingwood		a	
+33080	A Letter from Mr. Cibber to Mr. Pope	Colley Cibber		u	
+37867	Divine Songs and Meditacions (1653)	An Collins		or	
+62734	The Daughter of a Soldier: A Colleen of South Ireland	L. T. Meade		+	
+32255	Cathedral Cities of Spain: 60 Reproductions from Original Water Colours	W. W. Collins		j	19
+10656	A Collection of Old English Plays, Volume 2			+d	
+63281	The Glebe 1914/04 (Vol. 2, No. 1): Collects	Horace Traubel		+!	
+59883	How to Collect and Preserve Insects	Herbert H. Ross		!n	4
+27910	Under the Ensign of the Rising Sun: A Story of the Russo-Japanese War	Harry Collingwood		ah	
+71193	The doctor looks at biography: Psychological studies of life and letters	Joseph Collins		bp	3
+67234	The Book of Stars: Being a Simple Explanation of the Stars and Their Uses to Boy Life	A. Frederick Collins		cs	12
+36620	The Three Hills, and Other Poems	John Collings Squire and Charles Baudelaire		!o	
+17713	Ars grammaticae Iaponicae linguae	Diego Collado	la		
+34877	Chats on Old Furniture: A Practical Guide for Collectors	Arthur Hayden		hj	4
+8931	The Gem Collector	P. G. Wodehouse		+!u	
+21063	The Missing Merchantman	Harry Collingwood		a	
+23142	In Search of El Dorado	Harry Collingwood		a	
+10734	A Collection of Old English Plays, Volume 3			+d	
+21067	Overdue: The Story of a Missing Ship	Harry Collingwood		a	
+21069	For Treasure Bound	Harry Collingwood		a	
+71753	College girls	Abbe Carter Goodloe		!	4
+72796	Jack Heaton, wireless operator	A. Frederick Collins		a	2
+27909	Dick Leslie's Luck: A Story of Shipwreck and Adventure	Harry Collingwood		a	
+78089	Beppo: or, The little rose-colored monkey	Carlo Collodi			3
+10399	The Story of Louis Riel: The Rebel Chief	J. E. Collins		bh	
+34589	Test Pilot	James Collins		+ab	
+35237	Cathedral Cities of England	W. W. Collins		hj	20
+62207	Simples Contes des Collines	Rudyard Kipling	fr	y	
+6738	The Four Canadian Highwaymen; Or, The Robbers of Markham Swamp	J. E. Collins		ae	
+63980	1970: A Vision of the Coming Age	John Collins		ox	
+24859	Turned Adrift	Harry Collingwood		a	
+72907	When the moon fell	Morrison Colladay		+x	
+75155	Silver linings	Ruth Collie		+o	
+67683	The Boys' Book of Model Aeroplanes	Francis A. Collins		!c	11
+49248	Balboa: Ein Trauerspiel in fünf Aufzügen	Heinrich Joseph von Collin	de	+dh	
+68623	Educated working women: Essays on the economic position of women workers in the middle classes	Clara E. Collet		h	
+23421	The Collaborators	Robert Hichens		+	
+53077	Pinocchion seikkailut: Kertomus marioneteista	Carlo Collodi	fi	cf	
+73043	Jack Heaton, gold seeker	A. Frederick Collins		a	4
+35528	The Secret of the Sands; Or, The "Water Lily" and her Crew	Harry Collingwood		a	
+61918	Adventures in Silence	Herbert W. Collingwood		bp	
+66469	The Book Collector	Charles Nodier		!	
+36952	Collectanea de Diversis Rebus: Addresses and Papers	Peter Eade			
+4768	Let's Collect Rocks and Shells	Shell Union Oil Corporation		n	
+61058	Notes on Training for Rifle Fire in Trench Warfare	Army War College		hz	
+74729	La colla d'en Pep Mata; o, "Els martirs de l'Inquisició": Sainet	Ignasi Iglesias	ca	du	
+64746	Collision Orbit	Clyde Beck		+!x	
+59793	Collections of the Minnesota Historical Society for the Year 1867	Charles Edwin Mayo and others		h	
+63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	y	
+34056	Remarks on some fossil impressions in the sandstone rocks of Connecticut River	John Collins Warren		s	
+62549	The Second Boys' Book of Model Aeroplanes	Francis A. Collins		!s	13
+69656	Greek primer, colloquial and constructive	John Stuart Blackie			
+75154	Silken threads	Ruth Collie		+o	
+37861	Poems - Second Series	John Collings Squire		!o	
+75156	Where sunlight falls	Ruth Collie		+o	
+63243	Hope Farm Notes	Herbert W. Collingwood		n	
+65091	Preliminary Report on Gowganda Mining Division District of Nipissing Ontario	W. H. Collins		s	
+26307	The Wizard's Daughter, and Other Stories	Margaret Collier Graham		+y	
+31208	Collectivum	Mike Lewis		+x	
+61527	La colline inspirée	Maurice Barrès	fr	r	
+31687	Stories of the Foot-hills	Margaret Collier Graham		+y	
+63814	The Dry Collodion Process	Charles A. Long			
+77240	The romance of the Oxford colleges	Francis Henry Gribble			
+57757	Two College Friends	Frederic W. Loring		+	
+59420	Use of Mines in Trench Warfare (From the French School of St. Cyr)	Army War College		hz	
+59910	Collezione dell'opere del Cavaliere Conte Alessandro Volta - Tomo I, Parte I	Alessandro Volta	it	bhs	
+78901	Books in general	John Collings Squire		!	
+78197	Tricks of the trade	John Collings Squire		!	
+63835	Kekri-aatto: Tapaus Pohja-Savon korvesta	Fabian Collan	fi		
+45190	Troy and Its Remains	Heinrich Schliemann		h	47
+21943	Peter Schlemihl	Adelbert von Chamisso		x	
+31538	Peter Schlemihls wundersame Geschichte	Adelbert von Chamisso	de	x	
+7148	Lectures on Dramatic Art and Literature	August Wilhelm von Schlegel		dq	
+43544	The philosophy of life, and philosophy of language, in a course of lectures	Friedrich von Schlegel		q	
+46571	Saunterings in and about London	Max Schlesinger		tu	2
+38365	The Philosophy of History, Vol. 1 of 2	Friedrich von Schlegel		hq	
+48275	The Philosophy of History, Vol. 2 of 2	Friedrich von Schlegel		hq	
+52892	Die Familie Selicke: Drama in drei Aufzügen	Arno Holz and Johannes Schlaf	de	+d	
+73816	The greedy book: A gastronomical anthology	Frank Schloesser		ku	3
+26444	Schläfst du Mutter?; Ruth. Novellen	Jakob Wassermann	de	+y	
+39678	In Dingsda	Johannes Schlaf	de	+	
+34306	Fighting in Cuban waters: or, Under Schley on the Brooklyn	Edward Stratemeyer		+ah	
+40733	Frühling	Johannes Schlaf	de	+	
+34955	Woordenboek der Grieksche en Romeinsche oudheid	Johan George Schlimmer and Z. C. de Boer	nl	fhv	6
+56483	Der tolle Koffer	Felix Schloemp	de	u	
+69081	Westafrikanische Kautschuk-Expedition	Rudolf Schlechter and Deutsche Kolonialgesellschaft. Kolonial-Wirtschaftliches Komitee	de	hs	7
+31216	Briefe Schillers und Goethes an A. W. Schlegel	Friedrich Schiller and Johann Wolfgang von Goethe	de		
+15070	Von der Seele	Carl Ludwig Schleich	de	pq	
+48097	Stille Welten: Neue Stimmungen aus Dingsda	Johannes Schlaf	de		
+75793	Der Bankier reitet über das Schlachtfeld: Erzählung	Johannes Robert Becher	de	!	
+46817	Die Schlüssel des Himmelreichs; oder, Sankt Peters Wanderung auf Erden	August Strindberg	de	+dfv	
+31213	Schlupps, der Handwerksbursch; Mären und Schnurren	Clara Berg	de	+auy	3
+64370	Die Heimat: Roman aus den schlesischen Bergen	Paul Keller	de	+	3
+73560	The cult of the chafing dish	Frank Schloesser		ku	
+41517	Die Schlacht bei Sempach	Robert Walser	de	h	
+63926	La mirinda historio de Petro Schlemihl	Adelbert von Chamisso	eo	!x	
+12824	Olviretki Schleusingenissä; Leo ja Liina; Alma	Aleksis Kivi	fi	du	
+20637	Liederkranz	Ulrich von Schlippenbach	de	o	
+31842	Der Schleier der Pierrette: Pantomime in drei Bildern	Arthur Schnitzler	de	d	
+58780	Durch den Nebel: Roman	Princess of Schleswig-Holstein-Sonderburg-Augustenburg Feodora	de	+	
+58352	Religion und Kosmos	Johannes Schlaf	de	qr	
+78423	Lehre vom Schluss: oder, Erste Analytik (Organon III)	Aristotle	de		
+36834	Pietari Schlemihl'in eriskummalliset elämänvaiheet	Adelbert von Chamisso	fi	x	
+7144	While the Billy Boils	Henry Lawson		y	
+20151	Hidden Treasures; Or, Why Some Succeed While Others Fail	Harry A. Lewis		b	
+48565	Making Life Worth While	Douglas Fairbanks		pq	
+39644	Whilomville Stories	Stephen Crane		+cy	
+42252	Adventures While Preaching the Gospel of Beauty	Vachel Lindsay		+ot	
+1283	Tom Swift and His Wizard Camera; Or, Thrilling Adventures While Taking Moving Pictures	Victor Appleton		+ac	
+49240	Worth While Stories for Every Day			+cy	
+52951	Rhymes of the Rockies	James W. Whilt		no	
+47405	"Short Sixes": Stories to be Read While the Candle Burns	H. C. Bunner		+y	3
+55920	Journal of a Tour in the Years 1828-1829, through Styria, Carniola, and Italy, whilst Accompanying the Late…	J. J. Tobin		bht	
+45673	A brief Journal of what passed in the City of Marseilles, while it was afflicted with the Plague, in the Year…	Pichatty de Croislainte		h	
+50933	Finding the Worth While in the Southwest	Charles Francis Saunders		ht	
+46189	While I Remember	Stephen McKenna		!bh	
+17096	Bunny Brown and His Sister Sue at Camp Rest-A-While	Laura Lee Hope		+ac	
+10756	Between Whiles	Helen Hunt Jackson		h	
+74135	My experiences while out of my body: and my return after many days	Cora L. V. Richmond		r	
+19869	While Caroline Was Growing	Josephine Daskam Bacon		+!c	
+73737	Baseball Joe, champion of the league: Or, The record that was worth while	Lester Chadwick		+!a	
+72998	Worth his while	Amy Ella Blanchard		+c	
+71166	Wisdom while you wait: Being a foretaste of the glories of the 'Insidecompletuar Britanniaware' ...	E. V. Lucas and Charles L. Graves		u	3
+70920	Whilst father was fighting	Eleanora H. Stooke		+c	
+60198	Fuente Ovejuna	Lope de Vega	es	dh	
+13316	The Theological Tractates and The Consolation of Philosophy	Boethius		qr	
+42083	Chaucer's Translation of Boethius's "De Consolatione Philosophiae"	Boethius		+q	
+62051	Notice bio-bibliographique sur La Boëtie, suivie de La Servitude volontaire	J.-F. Payen and Estienne de La Boétie	fr	bq	
+38129	Armenian legends and festivals	Louis A. Boettiger		!fhv	
+63512	A' bölcseség vigasztalásai	Boethius	hu	q	
+73486	Corazón: (diario de un niño)	Edmondo De Amicis	es	c	4
+10665	Life, letters, and Epicurean philosophy of Ninon de L'Enclos, the celebrated beauty of the seventeenth century	Ninon de Lenclos		bq	
+29476	Lettres de Mmes. de Villars, de Coulanges et de La Fayette, de Ninon de L'Enclos et de Mademoiselle Aïssé	Marie Gigault de Bellefonds Villars and others	fr		
+8416	Nouveaux Contes à Ninon	Émile Zola	fr	+y	
+71953	Ninon de l'Enclos and her century	Mary C. Rowsell		bh	
+59154	El Niño de la Bola: Novela	Pedro Antonio de Alarcón	es	l	
+7462	Contes à Ninon	Émile Zola	fr	y	
+31702	'A vilanza (la bilancia); Cappiddazzu paga tuttu	Nino Martoglio and Luigi Pirandello	it	d	
+35804	Cappidazzu paga tuttu	Nino Martoglio and Luigi Pirandello	it	du	
+24176	Jakob von Gunten: Ein Tagebuch	Robert Walser	de	+	
+22686	Een strijd om de schatten van Alva: of De watergeuzen in 1572	H. Bertrand and Archibald Clavering Gunter	nl	ah	
+42216	On the History of Gunter's Scale and the Slide Rule During the Seventeenth Century	Florian Cajori		hm	
+72060	An introduction to the study of fishes	Albert C. L. G. Günther		s	23
+46047	Tales and Legends of the Tyrol	Marie A. Günther		fvy	
+30114	The Journal of Submarine Commander von Forstner	Georg-Günther Forstner		!bhz	
+49264	My Escape from Donington Hall, Preceded by an Account of the Siege of Kiao-Chow in 1915	Gunther Plüschow		bhz	
+72835	Garment cutting in the twentieth century: Consisting of a series of articles on garment cutting and making	Günther F. Hertzer			4
+47940	Als U-Boots-Kommandant gegen England	Georg-Günther Forstner	de	bhz	
+45404	Leonorenlieder	Johann Christian Günther	de	+lo	
+39824	Miss Dividends: A Novel	Archibald Clavering Gunter		l	
+61833	Der Harz	Friedrich Günther	de	hns	10
+49218	Von der Hexe die eine Heilige war	Agnes Günther	de	+	
+34954	Systematic Status of the Colubrid Snake, Leptodeira discolor Günther	William Edward Duellman		!s	
+63037	Die Abenteuer des Fliegers von Tsingtau: Meine Erlebnisse in drei Erdteilen	Gunther Plüschow	de	abh	
+64376	Don Balasco Key Westistä: Nykyajan kertomus Kuubasta	Archibald Clavering Gunter	fi	ah	
+65657	Kahden tulen välissä: Romaani Yhdysvaltain kansalaissodasta	Archibald Clavering Gunter	fi	hl	
+31873	Henry of Ofterdingen: A Romance.	Novalis			
+45205	Novanglus, and Massachusettensis	John Adams and Daniel Leonard		h	
+25358	Bert Lloyd's Boyhood: A Story from Nova Scotia	J. Macdonald Oxley		c	
+38456	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume I	Karl Scherzer		hst	4
+38478	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume III	Karl Scherzer		ht	
+43821	Hymnen an die Nacht / Die Christenheit oder Europa	Novalis	de	oqr	
+24833	Nova academia de pintura	Cirilo Volkmar Machado	pt	j	
+26371	Nova Sapho: Tragedia Extranha	Bento de Oliveira Cardoso Villa-Moura	pt		
+39086	Educação nova: As bases	Augusto Joaquim Alves dos Santos	pt	ps	
+38462	Narrative of the Circumnavigation of the Globe by the Austrian Frigate Novara, Volume II	Karl Scherzer		hst	
+48087	Nancy Pembroke in Nova Scotia	Margaret T. Van Epps		+ac	
+53939	Adventures of an Angler in Canada, Nova Scotia and the United States	Charles Lanman		ant	
+64101	Nova Scotia's Part in the Great War			hz	22
+24932	The Tribune of Nova Scotia	W. L. Grant		bh	
+77572	Nova Scotia: the province that has been passed by	Beckles Willson			3
+65703	Follas Novas: Versos en Gallego	Rosalía de Castro	gl	o	
+10054	Nova analysis aquarum Medeviensium	Jöns Jakob Berzelius	la	s	
+21011	Tratado das Ilhas Novas	Francisco de Sousa	pt	ht	
+17639	A Alma Nova	Guilherme Avelino Chave de Azevedo	pt	o	
+22508	Nova Castro: tragedia	João Baptista Gomes Júnior	pt	d	
+21951	Jan Amos Komenský	Jan Václav Novák	eo	bh	
+66126	Travels in Nova Scotia in the Year 1913	C. G. Hine		t	
+26411	Villa Nova de Gaia	João Vaz	pt	hl	
+23021	Sang Nova	Marià Vayreda	ca		
+33753	In Paths of Peril: A Boy's Adventures in Nova Scotia	J. Macdonald Oxley		ah	
+31285	Opera nova amorosa, vol. 2	Napolitano Notturno	it	dl	
+30355	O senhor Dom Miguel I, e a senhora Dona Maria II	João Augusto Novaes Vieira	pt	h	
+34961	O Bispo: Nova «Heresia», em verso	Guilherme Braga	pt	o	
+20182	La rovina	Angiolo Silvio Novaro	it		
+33838	Descripção de algumas especies novas ou pouco conhecidas de crustaceos	Felix Antonio de Brito Capello	fr	s	
+30738	Opera nova amorosa, vol. 1	Napolitano Notturno	it	o	
+31818	Opera nova amorosa, vol. 3	Napolitano Notturno	it	du	
+26476	Création et rédemption, deuxième partie: La fille du marquis	Alexandre Dumas	fr	h	
+22803	Helen Redeemed and Other Poems	Maurice Hewlett		fov	
+48340	Reden an die deutsche Nation	Johann Gottlieb Fichte	de	q	
+76182	Memories (volume 1 of 2)	Algernon Bertram Freeman-Mitford Redesdale		bh	
+9792	Redemption and two other plays	Leo Tolstoy		+d	
+70467	The attaché at Peking	Algernon Bertram Freeman-Mitford Redesdale		ht	
+54104	The Redemption of Kenneth Galt	Will N. Harben		+	
+22659	Rede, gehalten bei der Eröffnung der Versammlung deutscher Naturforscher und Ärzte in Berlin, am 18. September…	Alexander von Humboldt	de	s	
+14730	The Redemption of David Corson	Charles Frederic Goss			
+76183	Memories (volume 2 of 2)	Algernon Bertram Freeman-Mitford Redesdale		bht	
+49044	Die Reden Gotamo Buddhos. Mittlere Sammlung, dritter Band		de	qr	
+48345	Die Reden Gotamo Buddhos. Mittlere Sammlung, erster Band		de	qr	
+49198	Past Redemption: A Drama in Four Acts	George M. Baker		+d	
+6728	Rede zum Schuljahresabschluß am 29. September 1809	Georg Wilhelm Friedrich Hegel	de	q	
+76184	Further memories	Algernon Bertram Freeman-Mitford Redesdale		br	
+48987	Essays on Darwinism	Thomas Roscoe Rede Stebbing		qrs	
+41306	Hamsun / Flaubert: Zwei Reden	Kasimir Edschmid	de	!h	
+48616	The Redemption of Freetown	Charles M. Sheldon		+	
+48901	Die Reden Gotamo Buddhos. Mittlere Sammlung, zweiter Band		de	qr	
+67744	The Silver Stallion: A Comedy of Redemption	James Branch Cabell		!x	
+11185	Bob's Redemption	W. W. Jacobs		+uy	
+39475	Night Fall in the Ti-Tree	Violet Teague and Geraldine Rede		cno	
+36926	Man's Redemption of Man: A Lay Sermon	William Osler		q	
+36812	Création et rédemption, première partie: Le docteur mystérieux	Alexandre Dumas	fr	h	
+20937	Cannes und Genua: Vier Reden zum Reparationsproblem	Walther Rathenau	de	h	
+51388	Redemption	Edward Hoare		r	
+63689	On the Eve of Redemption	S. M. Melamed		hqr	
+68329	Redevelopment	George O. Smith		+!ax	
+36072	The Victorian Age: The Rede Lecture for 1922	William Ralph Inge		h	
+18147	Inaugureele Rede	Hieronymus David Gaubius	nl	hs	
+11207	Redevoeringen	Hendrik Conscience	nl	j	
+64499	Darwinism. The Noachian Flood	Thomas Roscoe Rede Stebbing		qrs	
+72441	Redemption	Robert F. Young		+!x	
+59277	Redeemed	Georgie Sheldon			
+32180	Een acht en twintigtal voorwerpen uit de natuurlijke geschiedenis, geschikt voor rederijkers- &…	Gerlacus Ribbius	nl	nou	
+77495	Fryslân en de wrâld: Rede, sa likernôch hâlden op 'e Mienskipsgearkomste fen 29 Jan. 1916	Douwe Kalma	fy		
+19817	The Heroic Enthusiasts (Gli Eroici Furori) Part the First	Giordano Bruno		oq	
+21424	Il Comento alla Divina Commedia, e gli altri scritti intorno a Dante, vol. 1	Giovanni Boccaccio	it	bhq	
+47278	Gli eretici d'Italia, vol. III	Cesare Cantù	it	h	
+39289	Gli amori	Federico De Roberto	it		
+45638	Gli albori della vita Italiana		it	h	
+19833	The Heroic Enthusiasts (Gli Eroici Furori) Part the Second	Giordano Bruno		oq	
+47566	Il Comento alla Divina Commedia, e gli altri scritti intorno a Dante, vol. 3	Giovanni Boccaccio	it		
+46352	Gli ultimi giorni di Goldoni	Valentino Carrera	it	d	
+43244	Dante e gli Ebrei: Studio	Flaminio Servi	it	ho	
+47565	Il Comento alla Divina Commedia, e gli altri scritti intorno a Dante, vol. 2	Giovanni Boccaccio	it		
+44763	Gli animali alla guerra	Giulio Caprin	it	!	
+21683	Gli duoi fratelli rivali	Giambattista della Porta	it	d	
+39988	Storia comparata degli usi nuziali in Italia e presso gli altri popoli indo-europei	Angelo De Gubernatis	it	fh	
+42373	Gli ingenui	Alfredo Panzini	it		
+47276	Gli eretici d'Italia, vol. I	Cesare Cantù	it	h	
+47277	Gli eretici d'Italia, vol. II	Cesare Cantù	it	h	
+63893	Gli Idioti = The Idiots	Joseph Conrad			
+30984	Gli avvenimenti di Sicilia e le loro cause	Napoleone Colajanni	it	h	
+19060	Gli amanti: pastelli	Matilde Serao	it	l	
+65028	Vestire gli ignudi: Commedia in tre atti	Luigi Pirandello	it	d	
+10215	Manfredo Palavicino, o, I Francesi e gli Sforzeschi: Storia Italiana	Giuseppe Rovani	it	h	
+28325	Gli 'ismi' contemporanei: (Verismo, Simbolismo, Idealismo, Cosmopolitanismo) ed altri saggi di critica…	Luigi Capuana	it		
+60085	Il Parlamento Nazionale Napoletano per gli anni 1820 e 1821: memorie e documenti		it	h	
+61585	Gli Uomini Rossi: Romanzo	Antonio Beltramelli	it		
+39471	Zoological Illustrations, Volume 1	William Swainson		ns	16
+39472	Zoological Illustrations, Volume 2	William Swainson		ns	13
+39477	Zoological Illustrations, Volume 3	William Swainson		jns	16
+66302	The Church of Sancta Sophia, Constantinople: A Study of Byzantine Building	W. R. Lethaby and Harold Swainson		hjr	12
+30309	How to Study	George Fillmore Swain			
+44058	Zoological Illustrations, Second Series, Volume 3	William Swainson		ns	21
+44581	The Stoneground Ghost Tales	E. G. Swain		ewy	
+44057	Zoological Illustrations, Second Series, Volume 2	William Swainson		ns	18
+66539	The Terror Out of Space	Dwight V. Swain		+!x	
+44056	Zoological Illustrations, Second Series, Volume 1	William Swainson		jns	17
+14017	Clara A. Swain, M.D.	Robert Hoskins		bhr	
+14772	Acton's Feud: A Public School Story	Frederick Swainson		+ch	
+35289	Hospital Sketches	Robert Swain Peabody			
+28986	Young Swaigder; or, The Force of Runes, and Other Ballads	George Borrow		+fov	
+33724	Rambles in an Old City	Susan Swain Madders		hjt	
+66328	Planet of Dread	Dwight V. Swain		+!x	
+36572	What and Where is God? A Human Answer to the Deep Religious Cry of the Modern Soul	Richard La Rue Swain		qr	
+66042	The Weapon From Eternity	Dwight V. Swain		+!x	
+75816	Traveling publicity campaigns: educational tours of railroad trains and motor vehicles	Mary Swain Routzahn		ht	4
+65896	So Many Worlds Away...	Dwight V. Swain		+!x	
+65395	You Can't Buy Eternity!	Dwight V. Swain		+!x	
+65885	Dark Destiny	Dwight V. Swain		+!x	
+32591	Henry Horn's X-Ray Eye Glasses	Dwight V. Swain		+!uxy	
+65394	Battle Out of Time	Dwight V. Swain		+!fvx	
+65417	Cry Chaos!	Dwight V. Swain		+!x	
+65526	Bring Back My Brain!	Dwight V. Swain		+!x	
+2643	The History of John Bull	John Arbuthnot		du	
+68034	Memories, by Admiral of the Fleet, Lord Fisher	John Arbuthnot Fisher Fisher		bhz	4
+69497	Records, by Admiral of the Fleet, Lord Fisher	John Arbuthnot Fisher Fisher		bhz	4
+20618	The Boy Land Boomer; Or, Dick Arbuckle's Adventures in Oklahoma	Edward Stratemeyer		+ac	
+17288	Herzegovina; Or, Omer Pacha and the Christian Rebels	George Arbuthnot		ht	
+19914	Arabic Authors	F. F. Arbuthnot		h	
+41290	Arbuthnotiana: The Story of the St. Alb-ns Ghost (1712) A Catalogue of Dr. Arbuthnot's Library (1779)			du	
+59388	Memories of the future: Being memoirs of the years 1915‒1972, written in the year of grace 1988	Ronald Arbuthnott Knox		!bh	
+72585	The viaduct murder	Ronald Arbuthnott Knox		!eu	
+73198	The three taps: A detective story without a moral	Ronald Arbuthnott Knox		+!e	
+78410	The man from Oregon	Mary B. Arbuckle			
+11251	Famous Reviews, Selected and Edited with Introductory Notes by R. Brimley Johnson				
+51015	Moral Poison in Modern Fiction	R. Brimley Johnson			
+14957	The Brimming Cup	Dorothy Canfield Fisher		+!l	
+68939	The women novelists	R. Brimley Johnson			
+72730	The religion of Plutarch: A pagan creed of apostolic times	John Oakesmith		hqr	
+56007	The Sagamore of Saco	Elizabeth Oakes Prince Smith		h	
+22586	History of the Second Massachusetts Regiment of Infantry: Beverly Ford.	Daniel Oakey		hz	
+72953	Studies of trees in winter: A description of the deciduous trees of northeastern America	Annie Oakes Huntington		ns	9
+41790	Quintus Oakes: A Detective Story	Charles Ross Jackson		+e	
+72385	Chroniques de J. Froissart, tome 03/13: 1342-1346 (Depuis la trêve entre Jeanne de Montfort et Charles de…	Jean Froissart	fr	hz	
+73443	Chroniques de J. Froissart, tome 04/13: 1346-1356 (Depuis le siège de Calais jusqu'à la prise de Breteuil et…	Jean Froissart	fr	hz	
+55700	Nouvel atlas de poche des champignons Comestibles et Vénéneux les plus répandus. Série II (Première édition)	Paul Dumée	fr	ns	17
+52520	Le panthéon de poche	Pierre Véron	fr	bu	
+55640	Atlas de poche des mammifères de la France, de la Suisse romane et de la Belgique	René Martin	fr	ns	20
+34715	Nouvel atlas de poche des champignons Comestibles et Vénéneux les plus répandus. Série I (Troisième édition)	Paul Dumée	fr	ns	15
+21079	The Trawler	James B. Connolly		+!	
+21475	Peter Trawl; Or, The Adventures of a Whaler	William Henry Giles Kingston		+a	
+21713	The Young Trawler	R. M. Ballantyne		ac	
+71860	A memoir of Sir John Drummond Hay, P.C., K.C.B., G.C.M.G., sometime minister at the court of Morocco	Louisa Annette Edla Drummond-Hay Brooks and others		bh	
+40531	A Century in the Comptroller's Office, State of New York, 1797 to 1897	James A. Roberts		h	7
+60992	The letters of Richard Ford, 1797-1858	Richard Ford		t	
+41144	The Fishguard Invasion by the French in 1797	Margaret Ellen James		hz	
+47797	Nein und Ja: Roman	Otto Flake	de	!	
+49058	Ocmulgee National Monument, Georgia	G. D. Pope		h	3
+72162	De Nederlandsche stad- en dorpbeschrijver, Deel 3 (van 8): Amstelland, Weesper Kerspel, Gooiland, de…	Lieve van Ollefen	nl	h	4
+68133	The history of the proceedings in the case of Margaret, commonly called Peg, only lawful sister to John Bull…	Adam Ferguson		h	
+13867	Kijkjes in een mooi werk over Chili	Marie Robinson Wright	nl	ht	
+62550	Ons Mooi Indië: Uit Dajakland	J. Jongejans	nl	t	5
+65904	Zoo mooi als zonneschijn. Het Kaarsemannetje	Ida Heijermans	nl	+cx	3
+77451	Lord Lister No. 0036: De mooie jongedame	Kurt Matull and Theo von Blankensee	nl		
+46758	Hurskas kurjuus: Päättynyt suomalainen elämäkerta	Frans Eemil Sillanpää	fi	!	
+46655	Rakas isänmaani: Kosketuksia raskaitten vuosien varrelta	Frans Eemil Sillanpää	fi	!	
+46532	Ihmislapsia elämän saatossa: Kertomuksia ja kuvauksia	Frans Eemil Sillanpää	fi	!	
+69567	Maan tasalta: Vaatimattomia tarinoita	Frans Eemil Sillanpää	fi	!y	
+46518	Elämä ja aurinko	Frans Eemil Sillanpää	fi	!	
+69518	Vanhoja muistoja	Frans Eemil Sillanpää and Heinrich Ströbel	fi	!bh	
+59479	Enkelten suojatit: Lastuja lapsista ja heidän kohtaloistaan	Frans Eemil Sillanpää	fi	!y	
+70007	Omistani ja omilleni	Frans Eemil Sillanpää	fi	!b	
+59266	Hiltu ja Ragnar: Kertomus kahdesta ihmislapsesta	Frans Eemil Sillanpää	fi	!	
+70742	Töllinmäki	Frans Eemil Sillanpää	fi	!	
+65289	Munchausen XX	W. G. Worfel		aux	4
+53585	Meren urhoja: Kertomus suurilta matalikoilta	Rudyard Kipling	fi	a	
+52374	Kaksi mestaria: Kansannäytelmä 1:ssä näytöksessä	Urho Wiljo Walakorpi	fi	!du	
+52337	Mestarin rakkausseikkailut: Kaksinäytöksinen ilveily	Urho Wiljo Walakorpi	fi	!du	
+72400	Syksyisiä säveliä: Runoja	Urho Wiljo Walakorpi	fi	!o	
+75621	Syöttöpaikassa: Kaksiosainen maalaisaiheinen huvinäytelmä	Urho Karhumäki	fi	du	
+72376	Juhannus-iltana: Laulunsekainen kansannäytelmä yhdessä näytöksessä	Urho Wiljo Walakorpi	fi	!d	
+72790	Suomen päivä; Herra koulumestari: Kaksi 1-näytöksistä kuvaelmaa	Urho Wiljo Walakorpi	fi	!d	
+75496	Työlakko: Näytelmä kolmessa näytöksessä	Urho Wiljo Walakorpi	fi	!d	
+29442	Urhot: Historiallinen novelli "Ison vihan" ajoilta	Kaarle Karikko	fi	ah	
+76561	Torpparit: 3-näytöksinen näytelmä	Urho Wiljo Walakorpi	fi	!d	
+28826	The Song of Deirdra, King Byrge and his Brothers, and Other Ballads	George Borrow		+fov	
+15582	Chartvlarivm Ecclesiae Sancti Petri de Bvrgo Valentiae Ordinis Sancti Avgvstini	Ulysse Chevalier	la	h	

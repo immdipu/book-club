@@ -1,149 +1,149 @@
 lets-read/0552297b-5c0f-4a8b-aec3-1340283a373a	Race for the Bananas	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0552297b-5c0f-4a8b-aec3-1340283a373a/Race-for-the-Bananas_eng_PORTRAIT_V12025.12.29T152538+0000.pdf	https://letsread-images.hamropatro.com/fazN-IBcsnPtuZLVDxdLzxExBCU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9db903b7-6ced-4204-b1c7-588be3c6e1f6.jpg
 lets-read/2effd008-cab2-46c8-b9a7-cc40a67eac73	Monkey and Banana	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/2effd008-cab2-46c8-b9a7-cc40a67eac73/ລີງ-ແລະ-ໝາກກ້ວຍ_eng_PORTRAIT_V12024.04.02T161740+0000.pdf	https://letsread-images.hamropatro.com/83Z-PT6TDg1RrQGyAW1D4iQLQy8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/13c07921-ae4c-454c-8491-9526a27f0b23.png
 lets-read/3e0d7da3-3284-42d2-8288-32fe39163c6c	Too Many Bananas	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3e0d7da3-3284-42d2-8288-32fe39163c6c/Too-Many-Bananas_eng_PORTRAIT_V12024.04.03T225512+0000.pdf	https://letsread-images.hamropatro.com/of6QDWBwRqftwIzJdDuytoVjMew=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/11e2bfd2-7249-4602-9c69-ef796c89a2e8.jpg
-41128	The Kādambarī of Bāṇa	Bāṇa‏ and Bhūṣaṇabhaṭṭa		fv
-55729	Bananas: Nature's Institution for the Promotion of Laziness	Edward Wilkin Perry		s
+41128	The Kādambarī of Bāṇa	Bāṇa‏ and Bhūṣaṇabhaṭṭa		fv	
+55729	Bananas: Nature's Institution for the Promotion of Laziness	Edward Wilkin Perry		s	
 lets-read/0f06c333-bf1e-4af2-8ba4-a04021b932ff	Why Don't They Sprout?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/0f06c333-bf1e-4af2-8ba4-a04021b932ff/ເປັນຫັຍງຈື່ງບໍ່ແຕກໜໍ່​_eng_PORTRAIT_V12024.04.03T223212+0000.pdf	https://letsread-images.hamropatro.com/kw1-fu3xIPZJLS3f9a1dBvnHElc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b6532d6d-6e0c-42ac-b9ae-237d8d6586ad.png
-22555	Sprookjes: Tweede verzameling	Jacob Grimm and Wilhelm Grimm	nl	+fvy
-25580	Andersens Sproken en vertellingen	H. C. Andersen	nl	cfv
-16631	The Skipper and the Skipped: Being the Shore Log of Cap'n Aaron Sproul	Holman Day		+u
-44513	Sprotje	M. Scharten-Antink	nl	+!
-44542	Sprotje's verder leven	M. Scharten-Antink	nl	!
-42815	Begijnhof-sproken	Felix Timmermans and Antoon Frans Thiry	nl	+hy
-16725	Sprookjes van Jean Macé	Jean Macé	nl	cfv
-75574	Van het toovervischje: Een oud sprookje op nieuw verteld en berijmd	Lambertus Cornelis Steenhuizen	nl	+cfv
-75752	Hoe Piggelmee groot werd: Oorspronkelijk sprookje vervolg op het toovervischje	Lambertus Cornelis Steenhuizen	nl	+cfov
-66170	A-Saga, E-Legende, O-Sprook	Johannes Bosscha and others	nl	+fv
-68155	Leliane: een modern sprookje	Henri Borel	nl	fv
-17526	Sprotje heeft een dienst	M. Scharten-Antink	nl	!
+22555	Sprookjes: Tweede verzameling	Jacob Grimm and Wilhelm Grimm	nl	+fvy	
+25580	Andersens Sproken en vertellingen	H. C. Andersen	nl	cfv	10
+16631	The Skipper and the Skipped: Being the Shore Log of Cap'n Aaron Sproul	Holman Day		+u	
+44513	Sprotje	M. Scharten-Antink	nl	+!	
+44542	Sprotje's verder leven	M. Scharten-Antink	nl	!	
+42815	Begijnhof-sproken	Felix Timmermans and Antoon Frans Thiry	nl	+hy	
+16725	Sprookjes van Jean Macé	Jean Macé	nl	cfv	2
+75574	Van het toovervischje: Een oud sprookje op nieuw verteld en berijmd	Lambertus Cornelis Steenhuizen	nl	+cfv	4
+75752	Hoe Piggelmee groot werd: Oorspronkelijk sprookje vervolg op het toovervischje	Lambertus Cornelis Steenhuizen	nl	+cfov	6
+66170	A-Saga, E-Legende, O-Sprook	Johannes Bosscha and others	nl	+fv	
+68155	Leliane: een modern sprookje	Henri Borel	nl	fv	
+17526	Sprotje heeft een dienst	M. Scharten-Antink	nl	!	
 lets-read/3768919d-f491-49d7-bce5-3acbcdcb4b17	Avani and the Pea Plant	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3768919d-f491-49d7-bce5-3acbcdcb4b17/Avani-and-the-Pea-Plant_eng_PORTRAIT_V12024.04.03T100916+0000.pdf	https://letsread-images.hamropatro.com/JXhNezpHiAQUaQystVz1UJWyp_Q=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/46b9ca6c-bdd4-47b6-9ae0-521f0cc6874d.jpg
-21422	Novelle lombarde	Avancinio Avancini	it	y
-50069	Voyage dans la lune avant 1900	A. de Ville D'Avray	fr	aux
-52725	Harck Olufs aus der Insul Amron im Stifte Ripen in Jütland, gebürtig, sonderbare Avanturen, so sich mit ihm…	Otto Riese and Hark Oluf	de	abh
-26432	L'esclave religieux, et ses avantures	Antoine Quartier	fr	bh
-44407	Mémoire sur les avantages qu'il y auroit à changer absolument la nourriture des gens de mer	Antoine Poissonnier-Desperrières and chevalier de La Coudraye	fr	h
-62340	Avant et Après	Paul Gauguin	fr	+bj
-37401	Voyages et Avantures de Jaques Massé	Simon Tyssot de Patot	fr	a
-32297	La philosophie zoologique avant Darwin	Edmond Perrier	fr	hqs
-14412	The History of the Great Irish Famine of 1847 (3rd ed.) (1902)	John O'Rourke		h
-25633	Blackwood's Edinburgh Magazine - Volume 62, No. 384, October 1847			
-23690	Blackwood's Edinburgh Magazine, Volume 61, No. 378, April, 1847			h
-40062	Blackwood's Edinburgh Magazine—Volume 62, No. 386, December, 1847			
-49151	The New England Historical & Genealogical Register, Vol. 1, No. 1, January 1847			bh
-46391	Memoirs of John R. Young, Utah Pioneer, 1847	John R. Young		bh
-23572	Blackwood's Edinburgh Magazine, Volume 61, No. 379, May, 1847			h
-26484	Blackwood's Edinburgh Magazine, Volume 61, No. 380, June, 1847			ht
-27020	Blackwood's Edinburgh Magazine, Volume 62, No. 382, August 1847			h
-50758	The New England Historical & Genealogical Register, Vol. 1, No. 3, July 1847			bh
-35884	John Patrick, Third Marquess of Bute, K.T. (1847-1900), a Memoir	David Oswald Hunter Blair		bhr
-18278	Blackwood's Edinburgh Magazine - Volume 61, No. 376, February, 1847			b
-76598	Ricordi di gioventù: Cose vedute o sapute - 1847-1860	Giovanni Visconti Venosta	it	bh
-45763	The New England Historical & Genealogical Register, Vol. 1, No. 2, April 1847			bh
-47722	Journal in France in 1845 and 1848 with Letters from Italy in 1847	T. W. Allies		hrt
-39917	Narrative of an Expedition to the Shores of the Arctic Sea in 1846 and 1847	John Rae		aht
-56565	Graham's Magazine, Vol. XXX, No. 4, April 1847			hjo
-26433	Blackwood's Edinburgh Magazine, Volume 62, Number 385. November, 1847.			ht
-56549	Graham's Magazine, Vol. XXX, No. 3, March 1847			oy
-71574	Six months in the gold mines: from a journal of three years' residence in Upper and Lower California. 1847-8-9	E. Gould Buffum		aht
-68647	Samuel Reynolds House of Siam, pioneer medical missionary, 1847-1876	George Haws Feltus		bh
-56531	Graham's Magazine, Vol. XXX, No. 1, January 1847			o
-56574	Graham's Magazine, Vol. XXX, No. 6, June 1847			ouy
-58854	Graham's Magazine, Vol. XXXI, No. 1, July 1847			ajlo
-50322	Orville Southerland Cox, Pioneer of 1847	Adelia B. Cox Sidwell		bh
-56537	Graham's Magazine, Vol. XXX, No. 2, February 1847			ou
-33199	Blackwood's Edinburgh Magazine, Volume 62, No. 383, September 1847			u
-51071	Sampo: Runollisto vuonna 1847	C. A. Gottlund	fi	o
-35405	Ricordi di un garibaldino dal 1847-48 al 1900. vol. I	Augusto Elia	it	bh
-58888	Graham's Magazine, Vol. XXXI, No. 4, October 1847			oy
-31859	Blackwood's Edinburgh Magazine, Volume 61, No. 377, March 1847			
-35716	Ricordi di un garibaldino dal 1847-48 al 1900. vol. II	Augusto Elia	it	
-56568	Graham's Magazine, Vol. XXX, No. 5, May 1847			oy
-58969	Graham's Magazine, Vol. XXXI, No. 6, December 1847			oy
-58129	Blackwood's Edinburgh Magazine, Volume 61, No. 375, January-June, 1847			
-58220	Blackwood's Edinburgh Magazine, Volume LXII., No. 381, July, 1847			bht
-58926	Graham's Magazine, Vol. XXXI, No. 5, November 1847			o
-58864	Graham's Magazine, Vol. XXXI, No. 2, August 1847			oy
-32539	Eight days in New-Orleans in February, 1847	Albert James Pickett		ht
-58880	Graham's Magazine, Vol. XXXI, No. 3, September 1847			oy
-26605	A Casa dos Fantasmas - Volume II	Luiz Augusto Rebello da Silva	pt	h
-17591	Frei Luiz de Sousa	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	d
-30359	Contos e Lendas	Luiz Augusto Rebello da Silva	pt	fvy
-25330	A Casa dos Fantasmas - Volume I	Luiz Augusto Rebello da Silva	pt	h
-24514	Luiz de Camões: notas biograficas	Camilo Castelo Branco	pt	b
-21779	Luiz de Camões marinheiro	Vicente de Almeida de Eça	pt	b
-28928	O Conde de S. Luiz	Thomaz José de Mello	pt	
-20149	Paródia ao primeiro canto dos Lusíadas de Camões por quatro estudantes de Évora em 1589	Manuel Luiz Freire and others	pt	ou
-21950	Panegyrico de Luiz de Camões	J. M. Latino Coelho	pt	b
-68485	Un explorateur brésilien	Antônio Luiz von Hoonholtz Teffé	fr	aht
-30945	Memoria ácerca dos Portuguezes na Abyssinia	Luiz Augusto Pinto Soveral Soveral	pt	h
-34238	Rural Rides	William Cobbett		ht
-26718	Health on the Farm: A Manual of Rural Sanitation and Hygiene	H. F. Harris		s
-14613	The foundations of Japan: Notes made during journeys of 6,000 miles in the rural districts as a basis for a…	J. W. Robertson Scott		!t
-32158	Rural Wealth and Welfare: Economic Principles Illustrated and Applied in Farm Life	Geo. T. Fairchild		is
-19998	Rural architecture: Being a complete description of farm houses, cottages, and out buildings	Lewis F. Allen		j
-47450	The Gamekeeper at Home: Sketches of natural history and rural life (Illustrated)	Richard Jefferies		n
-21213	New Ideals in Rural Schools	George Herbert Betts		h
-26975	Chapters in Rural Progress	Kenyon L. Butterfield		s
-60485	The Rural Life of England	William Howitt		h
-48812	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 12 (1820)			
-48766	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 07 (1820)			
-20557	Ontario Teachers' Manuals: Household Science in Rural Schools	Ontario. Department of Education		
-48748	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 04 (1820)			
-46995	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 01 (1820)			hs
-48759	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 05 (1820)			nq
-48805	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 11 (1820)			
-29555	Rural Hygiene	Henry N. Ogden		
-49800	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 03 (1820)			
-29420	American Rural Highways	T. R. Agg		s
-9092	The Farmer's Boy: A Rural Poem	Robert Bloomfield		o
-48741	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 02 (1820)			n
-69417	Grotesque architecture; or, rural amusement	William Wrighte		j
-27305	The Rural Life Problem of the United States	Horace Curzon Plunkett		hs
-48802	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 10 (1820)			n
-68243	The farmstead: The making of the rural home and the lay-out of the farm	Isaac Phillips Roberts		n
-28501	Construction Work for Rural and Elementary Schools	Virginia McGaw		
-48775	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 08 (1820)			st
-48760	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 06 (1820)			n
-48786	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 09 (1820)			n
-36948	The Gamekeeper at Home: Sketches of Natural History and Rural Life	Richard Jefferies		n
-5088	Community Civics and Rural Life	Arthur William Dunn		
-70462	The hermit of the forest: or, Wandering infants, a rural tale			
-28573	Le Morvan, [A District of France,] Its Wild Sports, Vineyards and Forests; with Legends, Antiquities, Rural…	Henri de Crignelle		nt
-28365	Rural Problems of Today	Ernest R. Groves		p
-74857	Empty churches: The rural-urban dilemma	Charles Josiah Galpin		hr
-17062	The Crock of Gold: A Rural Novel	Martin Farquhar Tupper		
-68171	A visit to a farm house; or, An introduction to various subjects connected with rural economy.	S. W.		cs
-29600	Rural Life and the Rural School	Joseph Kennedy		h
-59076	The Sporting Dictionary, and Rural Repository, Volume 1 (of 2)	William Taplin		
-9093	Rural Tales, Ballads, and Songs	Robert Bloomfield		+o
-19799	The Rural Motor Express	United States. Council of National Defense. Highways Transport Committee		h
-59291	The Sporting Dictionary and Rural Repository, Volume 2 (of 2)	William Taplin		n
-53863	A Special Mortality among Infants at Loughton, in the Epping Rural Sanitary District	William Henry Power		h
-34700	God's Green Country: A Novel of Canadian Rural Life	Ethel M. Chapman		!
-45689	The Arrival of Jimpson, and Other Stories for Boys about Boys	Ralph Henry Barbour		+cy
-53565	The cumulative book review digest, volume 01, 1905			
-29398	French Reader on the Cumulative Method	Adolphe Dreyspring	fr	+c
-53405	El libro rojo, 1520-1867, Tomo II	Vicente Riva Palacio and others	es	h
-52795	El libro rojo, 1520-1867, Tomo I	Vicente Riva Palacio and others	es	h
-54472	"Rojohoppe" viimene reis: Uussi raumlaissi jaarituksi	Hjalmar Nortamo	fi	a
-39022	The Dramatization of Bible Stories	Elizabeth Miller Lobingier		+!cdr
-15787	Sieben Jahre in Süd-Afrika. Erster Band.	Emil Holub	de	t
-9890	Biografia del libertador Simon Bolívar, ó La independencia de la América del sud	Lorenzo Campano	es	bh
-41789	Diario de la expedicion de 1822 a los campos del sud de Buenos Aires	Pedro Andrés García and José Maria de los Reyes	es	h
-26511	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 2	Ernest Michel	fr	t
-49132	Sieben Jahre in Süd-Afrika. Zweiter Band.	Emil Holub	de	at
-45183	Diario de un viage a Salinas Grandes, en los campos del sud de Buenos Aires	Pedro Andrés García	es	ht
-74801	Rapport sur une mission botanique exécutée en 1884 dans le nord, le sud et l'ouest de la Tunisie	A. Letourneux	fr	st
-75454	Le Sud-Oranais: études floristiques et phytogéographiques faites au cours d'une exploration dans le Sud-Ouest…	B. P. G. Hochreutiner	fr	!nst
-26510	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 1	Ernest Michel	fr	t
-55419	Rund um Süd-Amerika: Reisebriefe	Oskar von Riesemann	de	t
-50888	Ferien an der Adria: Bilder aus Süd-Österreich	J. C. Heer	de	t
-34708	Nord-Sud: Amérique; Angleterre; Corse; Spitzberg	René Bazin	fr	t
-71588	Les républiques de l'Amérique du Sud: Leurs guerres et leur projet de fédération	Elisée Reclus	fr	hz
-76179	Marseille, porte du Sud	Albert Londres	fr	+t
-15646	Nord contre sud	Jules Verne	fr	h
-51717	Tekla: A Romance of Love and War	Robert Barr		ahl
-15611	Auringon noustessa	Tekla Roschier	fi	
-14488	Elsie's Kith and Kin	Martha Finley		l
-64053	Calling World-4 of Kithgol	H. B. Fyfe		+!ax
-58230	Shavings & Scrapes from many parts	Jules Joubert		bt
+21422	Novelle lombarde	Avancinio Avancini	it	y	
+50069	Voyage dans la lune avant 1900	A. de Ville D'Avray	fr	aux	11
+52725	Harck Olufs aus der Insul Amron im Stifte Ripen in Jütland, gebürtig, sonderbare Avanturen, so sich mit ihm…	Otto Riese and Hark Oluf	de	abh	
+26432	L'esclave religieux, et ses avantures	Antoine Quartier	fr	bh	
+44407	Mémoire sur les avantages qu'il y auroit à changer absolument la nourriture des gens de mer	Antoine Poissonnier-Desperrières and chevalier de La Coudraye	fr	h	
+62340	Avant et Après	Paul Gauguin	fr	+bj	5
+37401	Voyages et Avantures de Jaques Massé	Simon Tyssot de Patot	fr	a	
+32297	La philosophie zoologique avant Darwin	Edmond Perrier	fr	hqs	
+14412	The History of the Great Irish Famine of 1847 (3rd ed.) (1902)	John O'Rourke		h	
+25633	Blackwood's Edinburgh Magazine - Volume 62, No. 384, October 1847				
+23690	Blackwood's Edinburgh Magazine, Volume 61, No. 378, April, 1847			h	
+40062	Blackwood's Edinburgh Magazine—Volume 62, No. 386, December, 1847				
+49151	The New England Historical & Genealogical Register, Vol. 1, No. 1, January 1847			bh	
+46391	Memoirs of John R. Young, Utah Pioneer, 1847	John R. Young		bh	
+23572	Blackwood's Edinburgh Magazine, Volume 61, No. 379, May, 1847			h	
+26484	Blackwood's Edinburgh Magazine, Volume 61, No. 380, June, 1847			ht	
+27020	Blackwood's Edinburgh Magazine, Volume 62, No. 382, August 1847			h	
+50758	The New England Historical & Genealogical Register, Vol. 1, No. 3, July 1847			bh	
+35884	John Patrick, Third Marquess of Bute, K.T. (1847-1900), a Memoir	David Oswald Hunter Blair		bhr	
+18278	Blackwood's Edinburgh Magazine - Volume 61, No. 376, February, 1847			b	
+76598	Ricordi di gioventù: Cose vedute o sapute - 1847-1860	Giovanni Visconti Venosta	it	bh	
+45763	The New England Historical & Genealogical Register, Vol. 1, No. 2, April 1847			bh	
+47722	Journal in France in 1845 and 1848 with Letters from Italy in 1847	T. W. Allies		hrt	
+39917	Narrative of an Expedition to the Shores of the Arctic Sea in 1846 and 1847	John Rae		aht	
+56565	Graham's Magazine, Vol. XXX, No. 4, April 1847			hjo	
+26433	Blackwood's Edinburgh Magazine, Volume 62, Number 385. November, 1847.			ht	
+56549	Graham's Magazine, Vol. XXX, No. 3, March 1847			oy	
+71574	Six months in the gold mines: from a journal of three years' residence in Upper and Lower California. 1847-8-9	E. Gould Buffum		aht	
+68647	Samuel Reynolds House of Siam, pioneer medical missionary, 1847-1876	George Haws Feltus		bh	
+56531	Graham's Magazine, Vol. XXX, No. 1, January 1847			o	
+56574	Graham's Magazine, Vol. XXX, No. 6, June 1847			ouy	
+58854	Graham's Magazine, Vol. XXXI, No. 1, July 1847			ajlo	
+50322	Orville Southerland Cox, Pioneer of 1847	Adelia B. Cox Sidwell		bh	
+56537	Graham's Magazine, Vol. XXX, No. 2, February 1847			ou	
+33199	Blackwood's Edinburgh Magazine, Volume 62, No. 383, September 1847			u	
+51071	Sampo: Runollisto vuonna 1847	C. A. Gottlund	fi	o	
+35405	Ricordi di un garibaldino dal 1847-48 al 1900. vol. I	Augusto Elia	it	bh	
+58888	Graham's Magazine, Vol. XXXI, No. 4, October 1847			oy	
+31859	Blackwood's Edinburgh Magazine, Volume 61, No. 377, March 1847				
+35716	Ricordi di un garibaldino dal 1847-48 al 1900. vol. II	Augusto Elia	it		
+56568	Graham's Magazine, Vol. XXX, No. 5, May 1847			oy	
+58969	Graham's Magazine, Vol. XXXI, No. 6, December 1847			oy	
+58129	Blackwood's Edinburgh Magazine, Volume 61, No. 375, January-June, 1847				
+58220	Blackwood's Edinburgh Magazine, Volume LXII., No. 381, July, 1847			bht	
+58926	Graham's Magazine, Vol. XXXI, No. 5, November 1847			o	
+58864	Graham's Magazine, Vol. XXXI, No. 2, August 1847			oy	
+32539	Eight days in New-Orleans in February, 1847	Albert James Pickett		ht	
+58880	Graham's Magazine, Vol. XXXI, No. 3, September 1847			oy	
+26605	A Casa dos Fantasmas - Volume II	Luiz Augusto Rebello da Silva	pt	h	
+17591	Frei Luiz de Sousa	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	d	
+30359	Contos e Lendas	Luiz Augusto Rebello da Silva	pt	fvy	
+25330	A Casa dos Fantasmas - Volume I	Luiz Augusto Rebello da Silva	pt	h	
+24514	Luiz de Camões: notas biograficas	Camilo Castelo Branco	pt	b	
+21779	Luiz de Camões marinheiro	Vicente de Almeida de Eça	pt	b	
+28928	O Conde de S. Luiz	Thomaz José de Mello	pt		2
+20149	Paródia ao primeiro canto dos Lusíadas de Camões por quatro estudantes de Évora em 1589	Manuel Luiz Freire and others	pt	ou	
+21950	Panegyrico de Luiz de Camões	J. M. Latino Coelho	pt	b	
+68485	Un explorateur brésilien	Antônio Luiz von Hoonholtz Teffé	fr	aht	
+30945	Memoria ácerca dos Portuguezes na Abyssinia	Luiz Augusto Pinto Soveral Soveral	pt	h	
+34238	Rural Rides	William Cobbett		ht	
+26718	Health on the Farm: A Manual of Rural Sanitation and Hygiene	H. F. Harris		s	
+14613	The foundations of Japan: Notes made during journeys of 6,000 miles in the rural districts as a basis for a…	J. W. Robertson Scott		!t	7
+32158	Rural Wealth and Welfare: Economic Principles Illustrated and Applied in Farm Life	Geo. T. Fairchild		is	
+19998	Rural architecture: Being a complete description of farm houses, cottages, and out buildings	Lewis F. Allen		j	5
+47450	The Gamekeeper at Home: Sketches of natural history and rural life (Illustrated)	Richard Jefferies		n	7
+21213	New Ideals in Rural Schools	George Herbert Betts		h	
+26975	Chapters in Rural Progress	Kenyon L. Butterfield		s	
+60485	The Rural Life of England	William Howitt		h	4
+48812	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 12 (1820)				
+48766	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 07 (1820)				
+20557	Ontario Teachers' Manuals: Household Science in Rural Schools	Ontario. Department of Education			
+48748	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 04 (1820)				
+46995	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 01 (1820)			hs	
+48759	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 05 (1820)			nq	
+48805	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 11 (1820)				
+29555	Rural Hygiene	Henry N. Ogden			3
+49800	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 03 (1820)				
+29420	American Rural Highways	T. R. Agg		s	
+9092	The Farmer's Boy: A Rural Poem	Robert Bloomfield		o	
+48741	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 02 (1820)			n	
+69417	Grotesque architecture; or, rural amusement	William Wrighte		j	4
+27305	The Rural Life Problem of the United States	Horace Curzon Plunkett		hs	
+48802	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 10 (1820)			n	
+68243	The farmstead: The making of the rural home and the lay-out of the farm	Isaac Phillips Roberts		n	19
+28501	Construction Work for Rural and Elementary Schools	Virginia McGaw			2
+48775	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 08 (1820)			st	
+48760	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 06 (1820)			n	
+48786	The Rural Magazine, and Literary Evening Fire-Side, Vol. 1 No. 09 (1820)			n	
+36948	The Gamekeeper at Home: Sketches of Natural History and Rural Life	Richard Jefferies		n	
+5088	Community Civics and Rural Life	Arthur William Dunn			
+70462	The hermit of the forest: or, Wandering infants, a rural tale				
+28573	Le Morvan, [A District of France,] Its Wild Sports, Vineyards and Forests; with Legends, Antiquities, Rural…	Henri de Crignelle		nt	
+28365	Rural Problems of Today	Ernest R. Groves		p	
+74857	Empty churches: The rural-urban dilemma	Charles Josiah Galpin		hr	
+17062	The Crock of Gold: A Rural Novel	Martin Farquhar Tupper			
+68171	A visit to a farm house; or, An introduction to various subjects connected with rural economy.	S. W.		cs	
+29600	Rural Life and the Rural School	Joseph Kennedy		h	
+59076	The Sporting Dictionary, and Rural Repository, Volume 1 (of 2)	William Taplin			
+9093	Rural Tales, Ballads, and Songs	Robert Bloomfield		+o	
+19799	The Rural Motor Express	United States. Council of National Defense. Highways Transport Committee		h	
+59291	The Sporting Dictionary and Rural Repository, Volume 2 (of 2)	William Taplin		n	
+53863	A Special Mortality among Infants at Loughton, in the Epping Rural Sanitary District	William Henry Power		h	
+34700	God's Green Country: A Novel of Canadian Rural Life	Ethel M. Chapman		!	
+45689	The Arrival of Jimpson, and Other Stories for Boys about Boys	Ralph Henry Barbour		+cy	
+53565	The cumulative book review digest, volume 01, 1905				
+29398	French Reader on the Cumulative Method	Adolphe Dreyspring	fr	+c	
+53405	El libro rojo, 1520-1867, Tomo II	Vicente Riva Palacio and others	es	h	
+52795	El libro rojo, 1520-1867, Tomo I	Vicente Riva Palacio and others	es	h	
+54472	"Rojohoppe" viimene reis: Uussi raumlaissi jaarituksi	Hjalmar Nortamo	fi	a	
+39022	The Dramatization of Bible Stories	Elizabeth Miller Lobingier		+!cdr	
+15787	Sieben Jahre in Süd-Afrika. Erster Band.	Emil Holub	de	t	14
+9890	Biografia del libertador Simon Bolívar, ó La independencia de la América del sud	Lorenzo Campano	es	bh	
+41789	Diario de la expedicion de 1822 a los campos del sud de Buenos Aires	Pedro Andrés García and José Maria de los Reyes	es	h	
+26511	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 2	Ernest Michel	fr	t	5
+49132	Sieben Jahre in Süd-Afrika. Zweiter Band.	Emil Holub	de	at	9
+45183	Diario de un viage a Salinas Grandes, en los campos del sud de Buenos Aires	Pedro Andrés García	es	ht	
+74801	Rapport sur une mission botanique exécutée en 1884 dans le nord, le sud et l'ouest de la Tunisie	A. Letourneux	fr	st	
+75454	Le Sud-Oranais: études floristiques et phytogéographiques faites au cours d'une exploration dans le Sud-Ouest…	B. P. G. Hochreutiner	fr	!nst	7
+26510	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 1	Ernest Michel	fr	t	3
+55419	Rund um Süd-Amerika: Reisebriefe	Oskar von Riesemann	de	t	
+50888	Ferien an der Adria: Bilder aus Süd-Österreich	J. C. Heer	de	t	
+34708	Nord-Sud: Amérique; Angleterre; Corse; Spitzberg	René Bazin	fr	t	
+71588	Les républiques de l'Amérique du Sud: Leurs guerres et leur projet de fédération	Elisée Reclus	fr	hz	
+76179	Marseille, porte du Sud	Albert Londres	fr	+t	
+15646	Nord contre sud	Jules Verne	fr	h	
+51717	Tekla: A Romance of Love and War	Robert Barr		ahl	
+15611	Auringon noustessa	Tekla Roschier	fi		
+14488	Elsie's Kith and Kin	Martha Finley		l	
+64053	Calling World-4 of Kithgol	H. B. Fyfe		+!ax	
+58230	Shavings & Scrapes from many parts	Jules Joubert		bt	

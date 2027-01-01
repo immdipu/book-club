@@ -1,68 +1,68 @@
 lets-read/3ed63c32-1e65-447a-bcad-2eb67b57eb29	Virak Tries His Best	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3ed63c32-1e65-447a-bcad-2eb67b57eb29/រង្វាន់ជូនម៉ែ_eng_PORTRAIT_V12024.04.03T111405+0000.pdf	https://letsread-images.hamropatro.com/FQzgShnsmxmaHtjhF0NK2dBVyXM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/bd568257-f2ff-4f28-b73d-213f3a2525c3.png
-55632	Vadon virágai	Mór Jókai	hu	
-64618	Koszorú a román népköltészet virágaiból	Gergely Moldován	hu	fov
-6963	Elson Grammar School Literature, book 4	William H. Elson and Christine M. Keck		co
-24968	Behind the Scenes; or, Thirty years a slave, and Four Years in the White House	Elizabeth Keckley		+bh
-54825	Junior High School Literature, Book 1	William H. Elson and Christine M. Keck		aco
-9106	The Elson Readers, Book 5	William H. Elson and Christine M. Keck		c
-58985	The Babees' Book: Medieval Manners for the Young: Done into Modern English			ch
-50626	Manual of Oriental Antiquities	Ernest Babelon		hj
-40283	Rudy and Babette; Or, The Capture of the Eagle's Nest	H. C. Andersen		fhv
-19361	The Babes in the Wood			cfv
-75586	Babe Ruth's own book of baseball	Babe Ruth		+b
-51209	Babes in the Bush	Rolf Boldrewood		
-56986	The Babe, B.A. : being the uneventful history of a young gentleman at Cambridge University	E. F. Benson		u
-30239	The Babe in the Bulrushes	Amy Steedman		+cfrv
-77065	The barbarous babes: Being the memoirs of Molly	Edith Ayrton Zangwill		cu
-56819	The Babes in the Basket; or, Daph and Her Charge	Sarah S. Baker		h
-58392	The Babees' Book: Medieval Manners for the Young	Frederick James Furnivall		h
-62730	Babes of the Empire: An alphabet for young England	Thomas Stevens		c
-29843	Les contemplations: Autrefois, 1830-1843	Victor Hugo	fr	o
-49942	Poems & Poèmes; autres alliances	Natalie Clifford Barney		!o
-12011	Monsieur Parent, et autres histoires courtes	Guy de Maupassant	fr	+y
-50838	Contes populaires de Lorraine, comparés avec les contes des autres provinces de France et des pays étrangers…	Emmanuel Cosquin	fr	fv
-65150	Souvenirs littéraires... et autres	Willy	fr	u
-24132	Autres Temps...	Edith Wharton		+
-70778	Un pari de milliardaires et autres nouvelles	Mark Twain	fr	uy
-18302	L'argent des autres: 2. La pêche en eau trouble	Emile Gaboriau	fr	+
-11588	L'argent des autres: 1. Les hommes de paille	Emile Gaboriau	fr	
-71715	Le Legs de 30.000 dollars et autres contes	Mark Twain	fr	uy
-66672	Emile et les autres	Charles Derennes	fr	
-14912	Lénore et autres ballades	Gottfried August Bürger	fr	+o
-15598	Advis de la deffaicte des Anglois et autres heretiques	M. Sainct Maixant	fr	hz
-19954	L'amie rustique et autres vers divers	François Bérenger de La Tour d'Albenas	fr	+o
-27446	Der Hahn von Quakenbrück und andere Novellen	Ricarda Huch	de	uy
-31658	Liebesgedichte	Ricarda Huch	de	+o
-17169	Der Fall Deruga	Ricarda Huch	de	+e
-31150	Gottfried Keller	Ricarda Huch	de	b
-39430	Luthers Glaube: Briefe an einen Freund	Ricarda Huch	de	hqr
-55578	Der letzte Sommer: Eine Erzählung in Briefen	Ricarda Huch	de	
-33827	Das Judengrab; Aus Bimbos Seelenwanderungen: Zwei Erzählungen	Ricarda Huch	de	y
-31834	Lebenslauf des heiligen Wonnebald Pück: Eine Erzählung	Ricarda Huch	de	h
-64951	Elämäntarinoita syrjäkadulta	Ricarda Huch	fi	
-47305	The imprudence of Prue	Sophie Fisher		ahlu
-8645	Prue and I	George William Curtis		l
-29663	Tres mujeres: La recompensa, Prueba de un alma, Amores románticos	Jacinto Octavio Picón	es	y
-65632	La prueba	Emilia Pardo Bazán	es	
-53595	Les droits de la femme	Olympe de Gouges	fr	hq
-5112	Citation and Examination of William Shakspeare, Euseby Treen, Joseph Carnaby, and Silas Gough, Clerk	Walter Savage Landor		dhu
-37979	Under the Shadow of Etna: Sicilian Stories from the Italian of Giovanni Verga	Giovanni Verga		+y
-35433	Observations on Mount Vesuvius, Mount Etna, and Other Volcanos	William Hamilton		s
-31827	Etna: A History of the Mountain and of its Eruptions	G. F. Rodwell		hs
-46482	The Mentor: American Naturalists, Vol. 7, Num. 9, Serial No. 181, June 15, 1919	Ernest Ingersoll		bhn
-21445	Notes and Queries, Number 181, April 16, 1853			
-8408	Scientific American Supplement, No. 299, September 24, 1881			js
-44089	A dissertation on the inutility of the amputation of limbs	Johann Ulrich Bilguer		hz
-47932	Kihlautuneet: Historiallinen romaani	Alessandro Manzoni	fi	h
-48074	Äkillinen kihlaus: Leikki-näytelmä yhdessä näytöksessä		fi	dlu
-50142	Alfred Kihlman: Elämän kuvaus. 2 (of 2)	Eliel Aspelin-Haapkylä	fi	b
-50110	Alfred Kihlman: Elämän kuvaus. 1 (of 2)	Eliel Aspelin-Haapkylä	fi	b
-12795	Kihlaus; Yö ja päivä	Aleksis Kivi	fi	d
-19095	Kihlajaiskemut	Robert Kiljander	fi	d
-75749	Kihlasormus: Kertomus	Maila Talvio	fi	
-66053	Kihlatut	Fredrika Pietilä	fi	
-10572	Manners Makyth Man	W. W. Jacobs		+uy
-58918	Vaccination a Delusion: Its Penal Enforcement a Crime	Alfred Russel Wallace		
-30805	Espada da Justiça Sobre os Reos do Horroroso Delicto Praticado no Navio Pelos que Morreraõ Enforcados aos 14…	José Daniel Rodrigues da Costa	pt	dfov
-75373	Essai d'éducation nationale, ou, plan d'études pour la jeunesse	Louis-René de Caradeuc de La Chalotais	fr	q
-63787	The Purple Pariah	Byron Tustin		+x
+55632	Vadon virágai	Mór Jókai	hu		
+64618	Koszorú a román népköltészet virágaiból	Gergely Moldován	hu	fov	
+6963	Elson Grammar School Literature, book 4	William H. Elson and Christine M. Keck		co	
+24968	Behind the Scenes; or, Thirty years a slave, and Four Years in the White House	Elizabeth Keckley		+bh	
+54825	Junior High School Literature, Book 1	William H. Elson and Christine M. Keck		aco	
+9106	The Elson Readers, Book 5	William H. Elson and Christine M. Keck		c	
+58985	The Babees' Book: Medieval Manners for the Young: Done into Modern English			ch	
+50626	Manual of Oriental Antiquities	Ernest Babelon		hj	27
+40283	Rudy and Babette; Or, The Capture of the Eagle's Nest	H. C. Andersen		fhv	
+19361	The Babes in the Wood			cfv	3
+75586	Babe Ruth's own book of baseball	Babe Ruth		+b	
+51209	Babes in the Bush	Rolf Boldrewood			
+56986	The Babe, B.A. : being the uneventful history of a young gentleman at Cambridge University	E. F. Benson		u	
+30239	The Babe in the Bulrushes	Amy Steedman		+cfrv	
+77065	The barbarous babes: Being the memoirs of Molly	Edith Ayrton Zangwill		cu	
+56819	The Babes in the Basket; or, Daph and Her Charge	Sarah S. Baker		h	
+58392	The Babees' Book: Medieval Manners for the Young	Frederick James Furnivall		h	
+62730	Babes of the Empire: An alphabet for young England	Thomas Stevens		c	
+29843	Les contemplations: Autrefois, 1830-1843	Victor Hugo	fr	o	
+49942	Poems & Poèmes; autres alliances	Natalie Clifford Barney		!o	
+12011	Monsieur Parent, et autres histoires courtes	Guy de Maupassant	fr	+y	
+50838	Contes populaires de Lorraine, comparés avec les contes des autres provinces de France et des pays étrangers…	Emmanuel Cosquin	fr	fv	
+65150	Souvenirs littéraires... et autres	Willy	fr	u	
+24132	Autres Temps...	Edith Wharton		+	
+70778	Un pari de milliardaires et autres nouvelles	Mark Twain	fr	uy	
+18302	L'argent des autres: 2. La pêche en eau trouble	Emile Gaboriau	fr	+	
+11588	L'argent des autres: 1. Les hommes de paille	Emile Gaboriau	fr		
+71715	Le Legs de 30.000 dollars et autres contes	Mark Twain	fr	uy	
+66672	Emile et les autres	Charles Derennes	fr		
+14912	Lénore et autres ballades	Gottfried August Bürger	fr	+o	
+15598	Advis de la deffaicte des Anglois et autres heretiques	M. Sainct Maixant	fr	hz	
+19954	L'amie rustique et autres vers divers	François Bérenger de La Tour d'Albenas	fr	+o	
+27446	Der Hahn von Quakenbrück und andere Novellen	Ricarda Huch	de	uy	
+31658	Liebesgedichte	Ricarda Huch	de	+o	
+17169	Der Fall Deruga	Ricarda Huch	de	+e	
+31150	Gottfried Keller	Ricarda Huch	de	b	
+39430	Luthers Glaube: Briefe an einen Freund	Ricarda Huch	de	hqr	
+55578	Der letzte Sommer: Eine Erzählung in Briefen	Ricarda Huch	de		
+33827	Das Judengrab; Aus Bimbos Seelenwanderungen: Zwei Erzählungen	Ricarda Huch	de	y	
+31834	Lebenslauf des heiligen Wonnebald Pück: Eine Erzählung	Ricarda Huch	de	h	
+64951	Elämäntarinoita syrjäkadulta	Ricarda Huch	fi		
+47305	The imprudence of Prue	Sophie Fisher		ahlu	
+8645	Prue and I	George William Curtis		l	
+29663	Tres mujeres: La recompensa, Prueba de un alma, Amores románticos	Jacinto Octavio Picón	es	y	
+65632	La prueba	Emilia Pardo Bazán	es		
+53595	Les droits de la femme	Olympe de Gouges	fr	hq	
+5112	Citation and Examination of William Shakspeare, Euseby Treen, Joseph Carnaby, and Silas Gough, Clerk	Walter Savage Landor		dhu	
+37979	Under the Shadow of Etna: Sicilian Stories from the Italian of Giovanni Verga	Giovanni Verga		+y	
+35433	Observations on Mount Vesuvius, Mount Etna, and Other Volcanos	William Hamilton		s	3
+31827	Etna: A History of the Mountain and of its Eruptions	G. F. Rodwell		hs	
+46482	The Mentor: American Naturalists, Vol. 7, Num. 9, Serial No. 181, June 15, 1919	Ernest Ingersoll		bhn	
+21445	Notes and Queries, Number 181, April 16, 1853				
+8408	Scientific American Supplement, No. 299, September 24, 1881			js	6
+44089	A dissertation on the inutility of the amputation of limbs	Johann Ulrich Bilguer		hz	
+47932	Kihlautuneet: Historiallinen romaani	Alessandro Manzoni	fi	h	
+48074	Äkillinen kihlaus: Leikki-näytelmä yhdessä näytöksessä		fi	dlu	
+50142	Alfred Kihlman: Elämän kuvaus. 2 (of 2)	Eliel Aspelin-Haapkylä	fi	b	
+50110	Alfred Kihlman: Elämän kuvaus. 1 (of 2)	Eliel Aspelin-Haapkylä	fi	b	
+12795	Kihlaus; Yö ja päivä	Aleksis Kivi	fi	d	
+19095	Kihlajaiskemut	Robert Kiljander	fi	d	
+75749	Kihlasormus: Kertomus	Maila Talvio	fi		
+66053	Kihlatut	Fredrika Pietilä	fi		
+10572	Manners Makyth Man	W. W. Jacobs		+uy	
+58918	Vaccination a Delusion: Its Penal Enforcement a Crime	Alfred Russel Wallace			
+30805	Espada da Justiça Sobre os Reos do Horroroso Delicto Praticado no Navio Pelos que Morreraõ Enforcados aos 14…	José Daniel Rodrigues da Costa	pt	dfov	
+75373	Essai d'éducation nationale, ou, plan d'études pour la jeunesse	Louis-René de Caradeuc de La Chalotais	fr	q	
+63787	The Purple Pariah	Byron Tustin		+x	
