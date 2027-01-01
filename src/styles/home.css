@@ -152,6 +152,205 @@
   font-size: 15px;
 }
 
+/* The search stays in sight above its results. */
+.find {
+  --ring: 0 0 0 1px var(--line);
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  display: flex;
+  align-items: center;
+  height: 50px;
+  border-radius: 14px;
+  background: var(--panel);
+  box-shadow: var(--ring);
+}
+/* The others hide the books that scroll away above the field and beside it. So wide that their round corners are off the
+   screen on a phone. */
+.searching .find {
+  box-shadow:
+    var(--ring),
+    36px 0 var(--desk),
+    -36px 0 var(--desk),
+    36px -40px var(--desk),
+    -36px -40px var(--desk);
+}
+.find:focus-within {
+  --ring: 0 0 0 2px var(--text);
+}
+.find > svg {
+  flex: none;
+  margin-left: 16px;
+  color: var(--soft);
+  pointer-events: none;
+}
+.find input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 12px;
+  border: 0;
+  background: none;
+  font-size: 16px;
+  text-overflow: ellipsis;
+}
+.find input:focus-visible {
+  outline: none;
+}
+.find input::placeholder {
+  color: var(--soft);
+  opacity: 1;
+}
+.find-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 100%;
+  color: var(--soft);
+}
+
+/* One line that moves sideways. */
+.topics,
+.shelf-books {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.topics::-webkit-scrollbar,
+.shelf-books::-webkit-scrollbar {
+  display: none;
+}
+.topics {
+  gap: 8px;
+  margin: -3px -20px;
+  /* With space for the focus ring. */
+  padding: 4px 20px;
+  scroll-behavior: smooth;
+}
+.topics button {
+  flex: none;
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 19px;
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 15px;
+}
+.topics button[aria-pressed='true'] {
+  background: var(--text);
+  box-shadow: none;
+  color: var(--panel);
+}
+
+.browse {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  margin-top: -18px;
+}
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 20px 16px;
+}
+.book-grid .book {
+  width: 100%;
+}
+.book-grid .cover {
+  height: auto;
+  aspect-ratio: 2 / 3;
+}
+.cover .found-cover {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  box-shadow: none;
+}
+.book-grid .book-title {
+  margin-top: 8px;
+  font-size: 14px;
+}
+.book-grid .book-note,
+.browse .book-note {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.found {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: -12px -10px 0;
+}
+.found-book {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 76px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  text-align: left;
+}
+.found-book:active {
+  background: var(--fill);
+}
+.found-cover {
+  flex: none;
+  width: 42px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 2px 5px 5px 2px;
+  background: var(--paper);
+  box-shadow: 0 1px 3px rgba(var(--shade), 0.28);
+}
+.found-text {
+  display: grid;
+  min-width: 0;
+  line-height: 1.3;
+}
+.found-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.found-author {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 15px;
+}
+.found-note {
+  color: var(--soft);
+  font-size: 14px;
+}
+.found-nothing {
+  max-width: 44ch;
+  color: var(--soft);
+  font-size: 15px;
+}
+.found-nothing b {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.shelf .found {
+  margin-top: 4px;
+}
+.shelf .book-grid {
+  margin-top: 14px;
+}
+
 .shelves {
   margin-top: 40px;
   display: grid;
@@ -170,18 +369,15 @@
   font-size: 14px;
 }
 .shelf-books {
-  display: flex;
   gap: 18px;
   margin: 0 -20px;
   padding: 14px 20px 6px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  overscroll-behavior-x: contain;
-}
-.shelf-books::-webkit-scrollbar {
-  display: none;
 }
 
+/* The height of a cover on a shelf. */
+.shelves {
+  --cover: 190px;
+}
 .book-slot {
   position: relative;
   flex: none;
@@ -205,7 +401,7 @@
 .cover {
   display: block;
   position: relative;
-  height: 190px;
+  height: var(--cover);
   overflow: hidden;
   border-radius: 3px 7px 7px 3px;
   background: var(--paper);
@@ -213,6 +409,34 @@
     0 1px 2px rgba(var(--shade), 0.2),
     0 8px 18px -6px rgba(var(--shade), 0.34);
   transition: transform 220ms var(--move);
+}
+/* On a cover that the app draws itself. */
+.cover-words {
+  position: absolute;
+  inset: 11% 8% auto 11%;
+  color: #fff;
+  font: 500 9px/1.3 var(--book);
+  overflow-wrap: break-word;
+  /* The letters are as large as the cover allows. Old browsers use the size before it. */
+  container-type: inline-size;
+}
+.cover-words b {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+  margin-bottom: 4px;
+  font-size: 10.5px;
+  font-size: 12.2cqw;
+  font-weight: 650;
+  line-height: 1.17;
+}
+.cover-words span {
+  display: block;
+  font-size: 9.6cqw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 /* The fold beside the spine. */
 .cover::after {
@@ -262,6 +486,7 @@
   -webkit-line-clamp: 2;
   overflow: hidden;
   margin-top: 11px;
+  hyphens: auto;
   font-size: 15px;
   font-weight: 650;
   line-height: 1.25;
@@ -274,21 +499,42 @@
   font-size: 14px;
 }
 
+.book-star,
 .book-remove {
   position: absolute;
-  top: -20px;
-  right: -20px;
   width: 44px;
   height: 44px;
   display: grid;
   place-items: center;
 }
+/* In the lower corner of the cover. */
+.book-star {
+  top: calc(var(--cover) - 44px);
+  right: 0;
+}
+.book-remove {
+  top: -20px;
+  right: -20px;
+}
+.book-star svg,
 .book-remove svg {
   box-sizing: content-box;
   padding: 5px;
   border-radius: 50%;
   background: var(--text);
   color: var(--panel);
+}
+/* It lies on a cover, so it looks the same on light and dark paper. */
+.book-star svg {
+  background: #14202b;
+  color: #fff;
+}
+.book-star[aria-pressed='false'] svg {
+  background: rgba(20, 32, 43, 0.5);
+}
+.book-star[aria-pressed='true'] svg {
+  color: var(--ink-0);
+  fill: var(--ink-0);
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -301,18 +547,131 @@
   .book:hover .cover {
     transform: translateY(-4px);
   }
+  .found-book:hover {
+    background: var(--fill);
+  }
+  .book-star,
   .book-remove {
     opacity: 0;
     transition: opacity 120ms;
   }
-  .book-slot:hover .book-remove,
-  .book-remove:focus-visible {
+  .book-slot:hover button,
+  .book-slot button:focus-visible,
+  .book-star[aria-pressed='true'] {
     opacity: 1;
   }
 }
 
+/* In one column, the results take the place of the headline. Two columns have space for both. */
+.searching .home-start {
+  /* With "display: none" the yellow marker would be drawn again every time. */
+  position: absolute;
+  visibility: hidden;
+}
+.searching .shelves {
+  margin-top: 0;
+}
+
+/* Opening and closing the search: the field glides to its new place, the headline fades, and the other books rise into
+   view. Everything else on the page stays as it is. */
+:root {
+  view-transition-name: none;
+}
+.home-start {
+  view-transition-name: start;
+}
+.searching .home-start {
+  view-transition-name: none;
+}
+.shelves {
+  view-transition-name: shelves;
+}
+.find {
+  view-transition-name: find;
+}
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-group(*) {
+  animation-duration: 320ms;
+  animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1);
+}
+::view-transition-old(*) {
+  animation: 130ms ease-out both fade-out;
+}
+::view-transition-new(*) {
+  animation: 220ms ease-out 70ms both appear;
+}
+::view-transition-new(shelves) {
+  animation: 250ms ease-out 70ms both books-rise;
+}
+@keyframes books-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+/* The field is the same on both sides. */
+::view-transition-old(find) {
+  display: none;
+}
+::view-transition-new(find) {
+  animation: none;
+  /* Without the shadow that hides the books above it. */
+  clip-path: inset(-2px round 16px);
+}
+/* A book gets a star, or loses it: it glides to its new shelf, and the other shelves make place. */
+.home:has(.moving) .shelves {
+  view-transition-name: none;
+}
+.home:has(.moving) .shelf.favorites {
+  view-transition-name: favorites;
+}
+.home:has(.moving) .shelf.own {
+  view-transition-name: own-books;
+}
+.home:has(.moving) .shelf.free {
+  view-transition-name: free-books;
+}
+.book-slot.moving {
+  view-transition-name: moving-book;
+}
+::view-transition-group(moving-book) {
+  z-index: 1;
+}
+:root:has(.moving)::view-transition-image-pair(*) {
+  isolation: isolate;
+}
+/* Added up, the old and the new picture are never pale. */
+:root:has(.moving)::view-transition-old(*) {
+  animation: 200ms linear both fade-out;
+  mix-blend-mode: plus-lighter;
+}
+:root:has(.moving)::view-transition-new(*) {
+  animation: 200ms linear both appear;
+  mix-blend-mode: plus-lighter;
+}
+:root:has(.moving)::view-transition-group(find) {
+  z-index: 2;
+}
+/* With its shadow, because books may be above it. */
+:root:has(.moving)::view-transition-new(find) {
+  animation: none;
+  clip-path: none;
+}
+/* The books of another kind. */
+.browse > .book-grid,
+.browse > .shelf {
+  animation: appear 220ms ease-out;
+}
+
 /* Two columns, also on a phone held sideways. */
 @media (min-width: 820px), (min-width: 640px) and (max-height: 500px) {
+  .home-start,
+  .searching .home-start {
+    visibility: visible;
+    view-transition-name: none;
+  }
   .home {
     display: grid;
     grid-template-columns: minmax(300px, 5fr) 7fr;
@@ -324,7 +683,8 @@
     grid-template-columns: auto;
     justify-content: center;
   }
-  .home-start {
+  .home-start,
+  .searching .home-start {
     position: sticky;
     top: 0;
     align-self: start;
@@ -366,7 +726,8 @@
       line-height: 1.3;
     }
   }
-  .shelves {
+  .shelves,
+  .searching .shelves {
     margin: 0;
     padding: 30px 0 40px;
     /* "safe", so a long shelf starts at the top and is not cut off. */
@@ -375,11 +736,41 @@
     align-self: start;
     min-height: 100%;
   }
+  .searching .shelves {
+    align-content: start;
+  }
+  .find {
+    top: 14px;
+  }
+  @media (min-height: 500px) {
+    .topics button {
+      padding: 0 12px;
+    }
+    .topics {
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 0;
+      padding: 0;
+      overflow: visible;
+    }
+  }
   .shelf-books {
     flex-wrap: wrap;
     gap: 26px 22px;
     margin: 0;
     padding: 16px 0 0;
     overflow: visible;
+  }
+  .browse .shelf-books {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 20px 16px;
+  }
+  .browse .book {
+    width: 100%;
+  }
+  .browse .cover {
+    height: auto;
+    aspect-ratio: 2 / 3;
   }
 }

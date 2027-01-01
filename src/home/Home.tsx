@@ -1,15 +1,18 @@
-import { FileUp, X } from 'lucide-react';
-import { type ReactNode, useEffect } from 'react';
+import { FileUp, Star, X } from 'lucide-react';
+import { type ReactNode, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import { freeBookCover, freeBooks } from '../book/freeBooks.ts';
 import { openFile, openFree, openSaved } from '../book/openBook.ts';
-import { removeFromShelf } from '../book/shelf.ts';
+import { removeFromShelf, shelfLimit, toggleFavorite } from '../book/shelf.ts';
 import type { SavedBook } from '../book/storage.ts';
 import { loadPdfJs } from '../pdf/pdf.ts';
 import { isInsideRoom } from '../room/free4talk.ts';
 import { joinTable, startReading } from '../room/opening.ts';
 import { isOwner, ownerOf } from '../room/permissions.ts';
-import { useApp } from '../state.ts';
+import { get, showNotice, useApp } from '../state.ts';
 import { Avatar, inkOf, Name } from '../ui/Profile.tsx';
+import { smoothly } from '../ui/smoothly.ts';
+import { BrowseBooks, FoundBooks, SearchField } from './FindBooks.tsx';
 
 export function Home() {
   const people = useApp((state) => state.people);
@@ -26,8 +29,19 @@ export function Home() {
     return () => clearTimeout(timer);
   }, [isAlone]);
 
+  // The best results are at the top.
+  const page = useRef<HTMLElement>(null);
+  const query = useApp((state) => state.bookQuery);
+  const topic = useApp((state) => state.topic);
+  useLayoutEffect(() => {
+    if (page.current) page.current.scrollTop = 0;
+  }, [query, topic]);
+
+  let className = 'home';
+  if (!canOpen) className += ' guest';
+  if (canOpen && topic !== null) className += ' searching';
   return (
-    <main className={canOpen ? 'home' : 'home guest'} style={{ ['--mine' as string]: inkOf(ink) }}>
+    <main ref={page} className={className} style={{ ['--mine' as string]: inkOf(ink) }}>
       <section className="home-start">
         <div className="home-top">
           <span className="wordmark">Book Club</span>
@@ -93,27 +107,67 @@ function Waiting() {
 }
 
 function Shelves() {
-  const library = useApp((state) => state.library);
+  const isSearching = useApp((state) => state.topic !== null);
+  const hasWords = useApp((state) => state.bookQuery.trim() !== '');
   const canKeepBooks = useApp((state) => state.canKeepBooks);
   // The free books would jump down under the finger when "Your books" appears above them.
   if (canKeepBooks === null) return null;
   return (
     <div className="shelves">
-      {library.length > 0 && (
-        <Shelf
-          title="Your books"
-          note={
-            canKeepBooks
-              ? 'Kept only in this browser. It may clear them if space runs low.'
-              : 'This browser can’t keep your books, pages and highlights.'
-          }
-        >
-          {library.map((book) => (
-            <SavedCover key={book.key} book={book} />
-          ))}
+      <SearchField />
+      {isSearching && hasWords && <FoundBooks />}
+      {isSearching && !hasWords && <BrowseBooks />}
+      {!isSearching && <OwnAndFreeBooks />}
+    </div>
+  );
+}
+
+function OwnAndFreeBooks() {
+  const library = useApp((state) => state.library);
+  const canKeepBooks = useApp((state) => state.canKeepBooks);
+  // The book that is on its way to the other shelf.
+  const [movingKey, setMovingKey] = useState('');
+  const moveToOtherShelf = (book: SavedBook) => {
+    flushSync(() => setMovingKey(book.key));
+    void smoothly(() => toggleFavorite(book)).then(() => {
+      // For people who use the keyboard.
+      document.querySelector<HTMLElement>('.moving .book-star')?.focus({ preventScroll: true });
+      setMovingKey('');
+      const { canKeepBooks, notice } = get();
+      // A notice with "Undo" stays.
+      if (book.isFavorite || !canKeepBooks || notice?.undo) return;
+      showNotice(`“${book.title}” is in your favorites now.`);
+    });
+  };
+  const coversOf = (books: SavedBook[]) =>
+    books.map((book) => (
+      <SavedCover
+        key={book.key}
+        book={book}
+        isMoving={book.key === movingKey}
+        onStar={() => moveToOtherShelf(book)}
+      />
+    ));
+  const favorites = library.filter((book) => book.isFavorite);
+  const others = library.filter((book) => !book.isFavorite);
+
+  let note = 'Kept only in this browser. It may clear them if space runs low.';
+  if (others.length >= shelfLimit)
+    note = `Only your last ${shelfLimit} books stay here. Give a book a star to keep it.`;
+  if (!canKeepBooks) note = 'This browser can’t keep your books, pages and highlights.';
+  return (
+    <>
+      {favorites.length > 0 && (
+        <Shelf name="favorites" title="Favorites" note={others.length === 0 ? note : undefined}>
+          {coversOf(favorites)}
         </Shelf>
       )}
-      <Shelf title="Free books">
+      {others.length > 0 && (
+        <Shelf name="own" title="Your books" note={note}>
+          {coversOf(others)}
+        </Shelf>
+      )}
+      <Shelf name="free" title="Free books">
         {freeBooks.map((book) => (
           <button
             key={book.id}
@@ -126,7 +180,7 @@ function Shelves() {
           </button>
         ))}
       </Shelf>
-    </div>
+    </>
   );
 }
 
@@ -158,9 +212,19 @@ export function PdfPicker() {
   );
 }
 
-function Shelf({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
+function Shelf({
+  name,
+  title,
+  note,
+  children,
+}: {
+  name: string;
+  title: string;
+  note?: string;
+  children: ReactNode;
+}) {
   return (
-    <section className="shelf">
+    <section className={`shelf ${name}`}>
       <h2>{title}</h2>
       {note && <p className="shelf-note">{note}</p>}
       <div className="shelf-books">{children}</div>
@@ -195,10 +259,18 @@ function Cover({
   );
 }
 
-function SavedCover({ book }: { book: SavedBook }) {
+function SavedCover({
+  book,
+  isMoving,
+  onStar,
+}: {
+  book: SavedBook;
+  isMoving: boolean;
+  onStar: () => void;
+}) {
   const progress = book.pageCount > 1 ? book.page / (book.pageCount - 1) : 1;
   return (
-    <div className="book-slot">
+    <div className={isMoving ? 'book-slot moving' : 'book-slot'}>
       <button
         className="book"
         onClick={() => void startReading((signal) => openSaved(book.key, signal))}
@@ -208,6 +280,14 @@ function SavedCover({ book }: { book: SavedBook }) {
         <span className="book-note">
           Page {book.page + 1} of {book.pageCount}
         </span>
+      </button>
+      <button
+        className="book-star"
+        aria-label={`Favorite: ${book.title}`}
+        aria-pressed={book.isFavorite === true}
+        onClick={onStar}
+      >
+        <Star size={16} aria-hidden="true" />
       </button>
       <button
         className="book-remove"

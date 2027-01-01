@@ -25,6 +25,85 @@ describe('opening books', { concurrency: 5 }, () => {
     await context.close();
   });
 
+  it('keeps books with a star and the last 20 others', async () => {
+    const context = await newContext();
+    const room = await Room.open('ana', '', context);
+    await room.openFile('ana', 'two-columns.pdf');
+    await room.of('ana').locator(picture).waitFor();
+    await room.press('ana', 'ArrowRight');
+    await room.waitForPage('ana', 2);
+    await room.page.waitForTimeout(900);
+    // Twenty newer books, and a very old one with a star.
+    await room
+      .of('ana')
+      .locator('body')
+      .evaluate(async () => {
+        const store = await caches.open('book-club');
+        const book = { pageCount: 9, page: 0, cover: '', bookmarks: [], marks: [], words: [] };
+        const save = (title: string, openedAt: number, isFavorite: boolean) => {
+          const saved = { ...book, key: title, title, openedAt, isFavorite };
+          return store.put(`./kept/books/${title}`, new Response(JSON.stringify(saved)));
+        };
+        for (let i = 1; i <= 20; i += 1) await save(`Newer${i}`, Date.now() + i, false);
+        await save('Starred', 1, true);
+      });
+    await room.finish();
+
+    const full = await Room.open('ana', '', context);
+    const ana = full.of('ana');
+    await ana.locator('.own .book').nth(20).waitFor();
+    await ana.locator('.free .book', { hasText: 'Aesop' }).click();
+    await ana.locator(picture).waitFor();
+    await ana.getByLabel('Back to the books').click();
+    await ana.locator('.own .book', { hasText: 'Aesop' }).waitFor();
+    await ana.locator('.own .book').nth(20).waitFor({ state: 'detached' });
+    assert.equal(await ana.locator('.own .book').count(), 20);
+    assert.equal(
+      await ana.getByRole('button', { name: 'Favorite: Newer2', exact: true }).count(),
+      1,
+    );
+    assert.equal(
+      await ana.getByRole('button', { name: 'Favorite: Newer1', exact: true }).count(),
+      0,
+    );
+    await ana.locator('.favorites .book', { hasText: 'Starred' }).waitFor();
+    await ana.getByRole('button', { name: 'Favorite: Aesop' }).click();
+    await ana.locator('.favorites .book', { hasText: 'Aesop' }).waitFor();
+    await full.page.waitForTimeout(400);
+    await full.finish();
+
+    const again = await Room.open('ana', '', context);
+    await again.of('ana').locator('.favorites .book').nth(1).waitFor();
+    assert.equal(await again.of('ana').locator('.own .book').count(), 19);
+    // This one had to go, but its page is still known.
+    await again.openFile('ana', 'two-columns.pdf');
+    await again.waitForPage('ana', 2);
+    await again.finish();
+    await context.close();
+  });
+
+  it('keeps a star when the book is open in another tab', async () => {
+    const context = await newContext();
+    const reading = await Room.open('ana', '', context);
+    await reading.openFile('ana', 'two-columns.pdf');
+    await reading.of('ana').locator(picture).waitFor();
+    await reading.page.waitForTimeout(900);
+
+    const other = await Room.open('ana', '', context);
+    await other.of('ana').getByRole('button', { name: 'Favorite: Report on Rivers' }).click();
+    await other.of('ana').locator('.favorites .book').waitFor();
+    await reading.press('ana', 'ArrowRight');
+    await reading.waitForPage('ana', 2);
+    await reading.page.waitForTimeout(900);
+    await reading.finish();
+    await other.finish();
+
+    const again = await Room.open('ana', '', context);
+    await again.of('ana').locator('.favorites .book', { hasText: 'Page 2 of' }).waitFor();
+    await again.finish();
+    await context.close();
+  });
+
   it('shows a private PDF to others page by page and never sends the file', async () => {
     const room = await Room.open('ana,minh');
     await room.openFile('ana', 'two-columns.pdf');

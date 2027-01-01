@@ -167,6 +167,10 @@
     margin-top: 18px;
     gap: 22px;
   }
+  .browse {
+    margin-top: -8px;
+    gap: 14px;
+  }
   .shelf h2 {
     font-size: 17px;
   }
@@ -177,8 +181,8 @@
   .book {
     width: 92px;
   }
-  .cover {
-    height: 141px;
+  .shelves {
+    --cover: 141px;
   }
 }
 
@@ -189,5 +193,11 @@
     animation-duration: 1ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 1ms !important;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 1ms !important;
+    animation-delay: 0s !important;
   }
 }

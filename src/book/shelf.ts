@@ -5,6 +5,7 @@ import { freeBookCover } from './freeBooks.ts';
 import {
   listBooks,
   newestFirst,
+  putAway,
   readBook,
   removeBook,
   requestPersistentStorage,
@@ -60,6 +61,34 @@ export function removeFromShelf(book: SavedBook) {
   });
 }
 
+export function toggleFavorite(book: SavedBook) {
+  // With the time of now, the book is the first one on its new shelf, and other tabs take over the star.
+  const changes = { isFavorite: !book.isFavorite, isAway: false, openedAt: Date.now() };
+  set({ library: newestFirst([...libraryWithout(book.key), { ...book, ...changes }]) });
+  // Another tab may have saved newer highlights.
+  readBook(book.key)
+    .then((saved) => saveBook({ ...(saved ?? book), ...changes }))
+    .catch(() => set({ canKeepBooks: false }));
+}
+
+/** Only this many books without a star stay on the shelf. */
+export const shelfLimit = 20;
+
+async function putOldBooksAway() {
+  const withoutStar = newestFirst(get().library.filter((book) => !book.isFavorite));
+  for (const { key, openedAt } of withoutStar.slice(shelfLimit)) {
+    // In another tab it may have got a star, or someone is reading it there.
+    const newer = await savedElsewhere(key, openedAt);
+    const rest = libraryWithout(key);
+    if (newer) {
+      set({ library: newestFirst([...rest, newer]) });
+    } else {
+      set({ library: rest });
+      await putAway(key);
+    }
+  }
+}
+
 export async function keepBook(book: OpenBook, file: Blob) {
   try {
     await saveFile(book.key, file);
@@ -102,6 +131,7 @@ async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) 
     visit: saved?.visit,
     words: saved?.words ?? [],
     zoom: saved?.zoom,
+    isFavorite: saved?.isFavorite,
   };
   if (state.book?.key === book.key) {
     record.page = Math.max(state.ownPlace, state.page);
@@ -115,9 +145,10 @@ async function rememberBook(book: OpenBook, { isNew = false, cover = '' } = {}) 
   const newer = await savedElsewhere(book.key, saved?.openedAt ?? 0);
   if (newer) mergeInto(record, newer, book);
   await saveBook(record);
+  await putOldBooksAway();
 }
 
-/** Adds the highlights, bookmarks and words that were made in another tab. */
+/** Adds the highlights, bookmarks and words that were made in another tab, and takes over the star. */
 function mergeInto(record: SavedBook, newer: SavedBook, book: OpenBook) {
   const addedMarks = newer.marks.filter(
     (newMark) => !record.marks.some((mark) => mark.id === newMark.id),
@@ -125,6 +156,7 @@ function mergeInto(record: SavedBook, newer: SavedBook, book: OpenBook) {
   const addedWords = newer.words.filter(
     (newWord) => !record.words.some((saved) => saved.word === newWord.word),
   );
+  record.isFavorite = newer.isFavorite;
   record.marks = [...record.marks, ...addedMarks];
   record.words = [...record.words, ...addedWords];
   record.bookmarks = [...new Set([...record.bookmarks, ...newer.bookmarks])].sort((a, b) => a - b);

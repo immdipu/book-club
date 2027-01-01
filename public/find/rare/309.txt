@@ -1,0 +1,80 @@
+22156	The Boy with the U. S. Weather Men	Francis Rolt-Wheeler		+!ac	4
+21008	The Boy With the U. S. Fisheries	Francis Rolt-Wheeler		!ac	4
+22033	Plotting in pirate seas	Francis Rolt-Wheeler		+!ah	
+45462	The Wonder of War on Land	Francis Rolt-Wheeler		+!hz	7
+32322	The Boy With the U.S. Miners	Francis Rolt-Wheeler		+!a	3
+70390	The monster-hunters	Francis Rolt-Wheeler		!ac	5
+31259	The Boy With the U. S. Life-Savers	Francis Rolt-Wheeler		+!ac	2
+18874	The Boy With the U. S. Foresters	Francis Rolt-Wheeler		!ac	4
+13181	The Boy With the U.S. Census	Francis Rolt-Wheeler		!ac	3
+34497	The Boy With the U. S. Survey	Francis Rolt-Wheeler		!ac	
+41676	Armour & Weapons	Charles John Ffoulkes		hz	5
+51960	The Ancient Stone Implements, Weapons and Ornaments, of Great Britain	John Evans		h	30
+46342	Ancient Armour and Weapons in Europe	John Hewitt		hz	7
+53092	The Ancient Bronze Implements, Weapons, and Ornaments, of Great Britain and Ireland.	John Evans		h	6
+59209	The Defensive Armour and the Weapons and Engines of War of Mediæval Times, and of the "Renaissance."	R. Coltman Clephan		hz	5
+13752	Wulfric the Weapon Thane: A Story of the Danish Conquest of East Anglia	Charles W. Whistler		+ah	
+20442	A Catalogue of Early Pennsylvania and Other Firearms and Edged Weapons at "Restless Oaks", McElhattan, Pa.	Henry W. Shoemaker		!h	
+23591	I Was a Teen-Age Secret Weapon	Richard Sabia		ux	
+24723	Final Weapon	Everett B. Cole		!x	
+13158	The Weapons of Mystery	Joseph Hocking		+el	
+72795	Weapon	Jesse F. Bone		!xz	
+65350	John Holder's Weapon	Robert Moore Williams		+!x	
+66042	The Weapon From Eternity	Dwight V. Swain		+!x	
+63429	Joe Carson's Weapon	James R. Adams		uxy	
+63695	Prodigal Weapon	Bill Garson		+!x	
+27588	The Jupiter Weapon	Charles L. Fontenay		+!x	
+58198	Pic the Weapon-Maker	George Langford		+ah	
+63836	Morley's Weapon	D. W. Barefoot		x	
+29994	Irresistible Weapon	H. B. Fyfe		!x	
+31995	The Reluctant Weapon	Howard L. Myers		!x	
+26972	Die Theorie des Romans: Ein geschichtsphilosophischer Versuch über die Formen der großen Epik	György Lukács	de	!q	
+39352	Gaal György magyar népmese-gyűjteménye (3. kötet)	György Gaal	hu	fv	
+39299	Gaal György magyar népmese-gyűjteménye (1. kötet)	György Gaal	hu	fv	
+76725	Hungarian grammar	Charles Arthur Ginever and Ilona De Györy Ginever			
+74117	Az alispán úr: Regény	György Szemere	hu		8
+39336	Gaal György magyar népmese-gyűjteménye (2. kötet)	György Gaal	hu	afv	
+40627	Apró regények és esetek	György Szemere	hu		
+72623	A négy György: Kor-rajzi képek az angol udvari és városi életből	William Makepeace Thackeray	hu	h	
+64750	Fráter György: Történelmi regény (1. rész)	Mór Jókai	hu	h	
+64751	Fráter György: Történelmi regény (2. rész)	Mór Jókai	hu	h	
+62166	Ugor Ágnes	György Szemere	hu		
+69462	Komédiák: A magyar társadalom regénye	György Szemere	hu		
+66772	A Dobay-ház: Regény	György Szemere	hu		
+61409	A Kont-eset: Fantasztikus regény a XXI. századból	György Szemere	hu	ux	
+17149	Creative Chemistry: Descriptive of Recent Achievements in the Chemical Industries	Edwin E. Slosson		s	4
+46809	Six Major Prophets	Edwin E. Slosson		bdq	
+48180	Major Prophets of To-Day	Edwin E. Slosson		q	
+75807	Easy lessons in Einstein: A discussion of the more intelligible features of the theory of relativity	Edwin E. Slosson		s	
+19989	Story-Tell Lib	Annie Trumbull Slosson		+cy	
+12417	Fishin' Jimmy	Annie Trumbull Slosson			
+47521	Life and Times of Her Majesty Caroline Matilda, Vol. 1 (of 3)	Lascelles Wraxall		bh	
+49583	Life and Times of Her Majesty Caroline Matilda, Vol. 2 (of 3)	Lascelles Wraxall		bh	
+10716	The Epic	Lascelles Abercrombie		o	
+4521	Narrative of the Overland Expedition of the Messrs. Jardine from Rockhampton to Cape York, Northern Queensland	Frank Lascelles Jardine and Alexander Jardine		aht	
+55369	Life and Times of Her Majesty Caroline Matilda, Vol. 3 (of 3)	Lascelles Wraxall		bh	
+15472	Emblems of Love	Lascelles Abercrombie		+o	
+41800	The Treaty of Waitangi; or, how New Zealand became a British Colony	Thomas Lindsay Buick		h	
+44726	An Old New Zealander; or, Te Rauparaha, the Napoleon of the South.	Thomas Lindsay Buick		bh	
+42935	De nijlbruid	Georg Ebers	nl	h	
+76159	Mijn Land, 03/11: Zuid-Holland	G.J. Nijland	nl	t	16
+69183	Langs den Nijl: Herinneringen eener reis in Egypte		nl	t	4
+28658	Καλαμιές στον άνεμο	Grazia Deledda	el		
+38417	Curiosities of History: Boston, September Seventeenth, 1630-1880	William W. Wheildon		h	
+21917	Eingeschneit: Eine Studentengeschichte	Emil Frommel	de	au	
+13901	Perzië, Chaldea en Susiane	Jane Dieulafoy	nl	t	8
+13959	Door Oost-Perzië	Percy Sykes	nl	ht	
+28224	Achter den Sluier in Perzië en Turksch Arabië	M. E. Hume-Griffith	nl	h	3
+19712	Per auto door den Kaukasus naar Perzië	Claude Anet	nl	at	2
+8392	Hin und Her: Ein Buch für die Kinder	Henry H. Fick	de	+c	
+68575	The violin and the art of its construction: a treatise on the Stradivarius violin	August Riechers		j	
+54157	Fjällbyfolk: Bilder från öfre Norrland	Maria Rieck-Müller	sv	fvy	
+43180	Vincenzo Monti (1754-1828)	Ernesto Masi	it	b	
+31242	Critical Remarks on Sir Charles Grandison, Clarissa, and Pamela (1754)			!q	
+36952	Collectanea de Diversis Rebus: Addresses and Papers	Peter Eade			
+73773	Savolainen neekeri muilla mailla: Pikku juttuja matkalta Helsingistä Napoliin	Heikki Välisalmi	fi	tu	
+27892	Läpi neekerien maan-osan	Rafaël Hertzberg	fi	ah	
+73821	Savolainen "neekeri" kesäreissulla: Pakinoita kesämatkalta Turusta Savoon	Heikki Välisalmi	fi	tu	
+56941	Sárga rózsa; A Kráó	Mór Jókai	hu		
+76519	Hyvästi Porvoo — morjens Kalkutta!	Sulo-Weikko Pekkola	fi	tu	
+64600	Kalkkarokäärme	Kurt Lange	fi	ae	

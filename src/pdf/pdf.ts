@@ -1,5 +1,6 @@
 import './olderBrowsers.js';
 import type { PDFDocumentProxy, PDFPageProxy } from 'pdfjs-dist';
+import { pdfCreator } from '../find/pdfFile.ts';
 import { maxPages } from '../room/messages.ts';
 import { buildPageText, type TextPiece } from './buildPageText.ts';
 import type { PageText } from './pageText.ts';
@@ -52,8 +53,12 @@ function measureText(text: string, font: string): number {
   return measureContext.measureText(text).width;
 }
 
-/** Loads only the part of a font with the Latin letters. Without the "a", other alphabets load too. */
-const loadFont = (font: string) => document.fonts.load(font, 'a').catch(() => {});
+/** The free books are set in this font. Measuring with it gives the exact position of every word. */
+export const bookFont = "300 50px 'Literata Variable'";
+
+/** Loads only the parts of a font that have these letters. */
+const loadFont = (font: string, letters: string) =>
+  document.fonts.load(font, letters).catch(() => {});
 
 /** Multiplies two transforms, both as [a, b, c, d, e, f]. */
 function multiply(m: number[], n: number[]): number[] {
@@ -84,10 +89,10 @@ export class Pdf {
     this.fingerprint = document.fingerprints[0] ?? `pages-${document.numPages}`;
   }
 
-  /** `font` is the CSS font of the whole book, if known. It gives the exact positions of words. */
+  /** `font` is the CSS font of the whole book, if known. */
   static async open(url: string, password?: string, font?: string): Promise<Pdf> {
     // Loads at the same time as the book. Only the text waits for it, not the picture of the page.
-    if (font) void loadFont(font);
+    if (font) void loadFont(font, 'a');
     const pdfjs = await loadPdfJs();
     const task = pdfjs.getDocument({
       url,
@@ -106,7 +111,9 @@ export class Pdf {
       const document = await task.promise;
       if (document.numPages < 1) throw new PdfError('empty');
       if (document.numPages > maxPages) throw new PdfError('too long');
-      return new Pdf(document, font);
+      const { info } = await document.getMetadata().catch(() => ({ info: {} }));
+      const isMadeHere = (info as Record<string, unknown>).Creator === pdfCreator;
+      return new Pdf(document, isMadeHere ? bookFont : font);
     } catch (error) {
       void task.destroy();
       if (error instanceof PdfError) throw error;
@@ -130,10 +137,13 @@ export class Pdf {
   }
 
   private async readText(index: number): Promise<PageText> {
-    if (this.font) await loadFont(this.font);
     const page = await this.page(index);
     const viewport = page.getViewport({ scale: 1 });
     const content = await page.getTextContent();
+    if (this.font) {
+      const letters = content.items.map((item) => ('str' in item ? item.str : '')).join('');
+      await loadFont(this.font, letters);
+    }
     const pieces: TextPiece[] = [];
     for (const item of content.items) {
       if (!('str' in item)) continue;

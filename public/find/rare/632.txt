@@ -1,0 +1,795 @@
+lets-read/8a3827f8-505e-47f5-a516-d5087bfca21f	A House for Mouse	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/8a3827f8-505e-47f5-a516-d5087bfca21f/A-House-for-Mouse_eng_PORTRAIT_V12024.04.03T191957+0000.pdf	https://letsread-images.hamropatro.com/ot-VqKTwPWHLFTcZnXmAoHWeVQw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/f821fa99-a64f-46e5-8c33-b8fb94670cc0.jpg
+lets-read/5481f45f-1011-4fca-85b7-d380c5be430c	Little Mouse the Big Eater	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/5481f45f-1011-4fca-85b7-d380c5be430c/Chuột-Chít-tham-ăn_eng_PORTRAIT_V12024.04.03T154017+0000.pdf	https://letsread-images.hamropatro.com/ONNcZZ5zbX56RiTrsIvLPhws_B8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b7654893-1b60-44fd-acce-7eac4dfa22f5.jpg
+lets-read/e29ccd9a-14c6-449b-83bc-b363dabd3d81	The Mouse with Hats	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e29ccd9a-14c6-449b-83bc-b363dabd3d81/The-Mouse-with-Hats_eng_PORTRAIT_V12024.04.03T161924+0000.pdf	https://letsread-images.hamropatro.com/ZxW7yFuYYYDENY5Kk0ynZ7IdKFc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/014c3093-6f8d-4d51-b6c6-ed4638f91465.jpg
+lets-read/4f0efc85-110c-498c-89a5-7b163aff105f	Mouse in the House	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4f0efc85-110c-498c-89a5-7b163aff105f/Mouse-in-the-House__PORTRAIT_V12024.04.03T181547+0000.pdf	https://letsread-images.hamropatro.com/1BkTEWEq49pOv5uDVWOxl1N50uU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b0acdcf5-1b74-4243-99fe-a274072998d9.jpg
+15284	The Tale of Johnny Town-Mouse	Beatrix Potter		+cf	
+21998	The Lion's Mouse	C. N. Williamson and A. M. Williamson		+el	
+56054	Les trois mousquetaires, Volume 1 (of 2)	Alexandre Dumas and Auguste Maquet	fr	ah	22
+41213	The Secrets of a Kuttite	Edward O. Mousley		bhz	5
+52511	Études: Baudelaire, Paul Claudel, André Gide, Rameau, Bach, Franck, Wagner, Moussorgsky, Debussy, Ingres…	Jacques Rivière	fr	j	
+25301	The Adventures of Danny Meadow Mouse	Thornton W. Burgess		+!ac	
+1904	The Life and Perambulations of a Mouse	Dorothy Kilner		c	
+24872	The tale of Master Meadow Mouse	Arthur Scott Bailey		+ac	
+4698	Whitefoot the Wood Mouse	Thornton W. Burgess		+!c	
+14204	The Lion and the Mouse: A Story of American Life	Charles Klein and Arthur Hornblow		l	4
+58211	Les trois mousquetaires, Volume 2 (of 2)	Alexandre Dumas and Auguste Maquet	fr	ah	30
+73019	Diseases of cattle, sheep, goats and swine	G. Moussu and Jno. A. W. Dollar		n	14
+29980	The cock, the mouse, and the little red hen: an old tale retold	Félicité Lefèvre		+cfv	2
+24473	The Cat and the Mouse: A Book of Persian Fairy Tales			cfv	4
+8729	The Dancing Mouse: A Study in Animal Behavior	Robert Mearns Yerkes		ps	
+29447	Perez the Mouse	Luis Coloma		cfv	
+27456	The Mouse's Wedding			cfv	
+5119	The Lion and the Mouse; a Story of an American Life	Charles Klein and Arthur Hornblow		l	
+62109	The Star Mouse	Fredric Brown		!xy	
+30169	The Story of the White Mouse			cfvx	
+31730	Subspeciation in the Meadow Mouse, Microtus montanus, in Wyoming and Colorado	Sydney Anderson		!ns	
+29001	Five Mice in a Mouse-trap, by the Man in the Moon.	Laura Elizabeth Howe Richards		+c	6
+30966	Miss Mouse and Her Boys	Mrs. Molesworth		+c	
+18953	The tale of Dickie Deer Mouse	Arthur Scott Bailey		+ac	4
+18742	Willie Mouse	Alta Tabor		+ac	
+26987	The Brown Mouse	Herbert Quick		l	
+24392	Cat and Mouse	Ralph Williams		!x	
+36247	The Red Mouse: A Mystery Romance	William Hamilton Osborne		el	
+25458	Surprising Stories about the Mouse and Her Sons, and the Funny Pigs.			cy	2
+19531	Punky Dunk and the Mouse			+cu	
+19409	Tom, Dot and Talking Mouse and Other Bedtime Stories	J. G. Kernahan and C. Kernahan		+cy	
+7898	Mouser Cat's Story	Amy Prentice		+cfuv	
+27697	The Mouse and The Moonbeam	Eugene Field		cfvx	
+33204	Subspeciation in the Meadow Mouse, Microtus pennsylvanicus, in Wyoming, Colorado, and Adjacent Areas	Sydney Anderson		!ns	
+76826	Jock with Mousie	Agnes Giberne		c	
+27346	Grandmother Puss; Or, The grateful mouse			+c	
+31235	Natural History of the Brush Mouse (Peromyscus boylii) in Kansas With Description of a New Subspecies	Charles Alan Long		ns	
+31149	A New Piñon Mouse (Peromyscus truei) from Durango, Mexico	Robert B. Finley		!ns	
+73121	Little Miss Mouse	Amy Ella Blanchard		+c	
+27239	Little Downy: The History of a Field-Mouse	Catharine Parr Strickland Traill		c	
+21786	Ruy o escudeiro: Conto	Luís da Silva Mousinho de Albuquerque	pt	aho	
+34314	A New Pocket Gopher (Thomomys) and A New Spiny Pocket Mouse (Liomys) from Michoacán, Mexico	E. Raymond Hall and Bernardo Villa Ramírez		!ns	
+31020	A New Subspecies of Pocket Mouse from Kansas	E. Raymond Hall		!ns	
+72366	Un mousse de Surcouf	Pierre Maël	fr	ah	
+27391	The Mouse and the Christmas Cake			+cu	
+31224	Geographic Distribution of the Pocket Mouse, Perognathus fasciatus	J. Knox Jones		!ns	
+31046	A New Pocket Mouse (Genus Perognathus) from Kansas	E. Lendell Cockrum		!ns	
+70922	A little town mouse	Eleanora H. Stooke		+c	
+29563	Geographic Variation in the Harvest Mouse, Reithrodontomys megalotis, On the Central Great Plains And in…	J. Knox Jones and B. Mursaloglu		!s	
+70697	Mousey: or, Cousin Robert's treasure	Eleanora H. Stooke		+c	
+68286	Mousseline: roman	Thierry Sandre	fr	+	
+77855	Moussorgsky	M. Montagu-Nathan		!	
+78223	L'homme à la moustache verte	Tristan Bernard	fr		
+lets-read/9f793272-35c5-4804-80aa-52e6e0d40433	The Wit of Brown Rabbit	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/9f793272-35c5-4804-80aa-52e6e0d40433/Mưu-trí-của-Thỏ-Nâu_eng_PORTRAIT_V12024.04.03T153959+0000.pdf	https://letsread-images.hamropatro.com/Vz0P8nDqEqgQHpVCsNqzS6mymfc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fb2412da-87c9-4926-84ff-978397ddd50a.jpg
+lets-read/b9442a5c-bef2-42b0-86b8-3c7167d639ab	Little Brown Squirrel	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/b9442a5c-bef2-42b0-86b8-3c7167d639ab/Chú-Sóc-nâu_eng_PORTRAIT_V12024.04.03T154013+0000.pdf	https://letsread-images.hamropatro.com/kBBc37FBQsvaXxds8HhrFTE9RIY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/06ead818-c301-4849-bceb-df5fbb49ae1a.jpg
+27153	Spare Hours	John Brown		fu	
+23448	Heart of Gold	Ruth Brown MacArthur		+c	
+586	Religio Medici, Hydriotaphia, and the Letter to a Friend	Thomas Browne		qr	
+66012	Identifying Hardwoods Growing on Pine Sites	Clair A. Brown and Harold E. Grelen		!ns	5
+63022	Mr. Bennett and Mrs. Brown	Virginia Woolf			
+4253	Dramatic Romances	Robert Browning		o	
+28041	Selections from the Poems and Plays of Robert Browning	Robert Browning		do	
+12336	Brown Wolf and Other Jack London Stories	Jack London		+ay	
+241	Clotelle; Or, The Colored Heroine, a tale of the Southern States; Or, The President's Daughter	William Wells Brown			
+23785	At the Little Brown House	Ruth Brown MacArthur		+c	
+18444	The Story of the Hymns and Tunes	Hezekiah Butterworth and Theron Brown		hjr	
+260	An Introduction to the Study of Robert Browning's Poetry	Robert Browning and Hiram Corson		o	
+20590	Letters & Lettering: A Treatise with 200 Examples	Frank Chouteau Brown		j	10
+13018	The Letters of Elizabeth Barrett Browning (Volume 1 of 2)	Elizabeth Barrett Browning		b	
+62799	John Brown	W. E. B. Du Bois		!bh	
+23782	The Lilac Lady	Ruth Brown MacArthur		c	
+3282	The Brown Fairy Book	Andrew Lang		+cfv	
+14293	The Complete Book of Cheese	Bob Brown		!k	
+39960	The Works of Sir Thomas Browne, Volume 1	Thomas Browne		hq	
+28593	When dreams come true	Ritter Brown		a	
+25753	Radio Boys Loyalty; Or, Bill Brown Listens In	Wayne Whipple and S. F. Aaron		+ac	
+33363	The Poetical Works of Elizabeth Barrett Browning, Volume 2	Elizabeth Barrett Browning		+o	
+44622	In the Days of Giants: A Book of Norse Tales	Abbie Farwell Brown		+fv	
+51133	How to Use the Popular Science Library; History of Science; General Index	Garrett Putman Serviss and Arthur Selwyn-Brown		hs	3
+13342	Robert Browning	G. K. Chesterton		b	
+45691	The mystery of space: a study of the hyperspace movement in the light of the evolution of new psychic…	Robert T. Browne		mpqr	
+75542	The coins of India	C. J. Brown		hI	
+15170	The Child's World: Third Reader	Hetty Sibyl Browne and others		+!cfov	23
+13291	The World's Great Men of Music: Story-Lives of Master Musicians	Harriette Brower		bj	
+14004	The Every-day Life of Abraham Lincoln	Francis F. Browne		bh	
+45929	Horae subsecivae. Rab and His Friends, and Other Papers	John Brown		f	11
+8223	Edgar Huntly; or, Memoirs of a Sleep-Walker	Charles Brockden Brown		ew	
+30750	The Sex Worship and Symbolism of Primitive Races: An Interpretation	Sanger Brown		!pr	
+31015	The Poetical Works of Elizabeth Barrett Browning, Volume 4	Elizabeth Barrett Browning		+o	
+49895	Manual of Library Economy	James Duff Brown and W. C. Berwick Sayers		!	9
+39962	The Works of Sir Thomas Browne, Volume 3	Thomas Browne		qr	
+42149	Transactions of the American Society of Civil Engineers, Vol. LXVIII, Sept. 1910	Bertram Henry Majendie Hewett and W. L. Brown			13
+15132	Narrative of William W. Brown, a Fugitive Slave	William Wells Brown		bh	
+48860	The Brown Owl: A Fairy Story	Ford Madox Ford		+cfvx	
+42850	The Pied Piper of Hamelin, and Other Poems	Robert Browning		+fov	
+44256	Brown of Moukden: A Story of the Russo-Japanese War	Herbert Strang		ah	
+45782	The Little Brown Jug at Kildare	Meredith Nicholson		lu	
+50636	Reports of Trials for Murder by Poisoning;	G. Lathom Browne and C. G. Stewart		s	
+56106	John Brown's Raid	United States. National Park Service		!hz	8
+26014	Practical taxidermy: a manual of instruction to the amateur in collecting, preserving, and setting up natural…	Montagu Browne		jn	5
+37452	The Poetical Works of Elizabeth Barrett Browning, Volume 1	Elizabeth Barrett Browning		o	
+39782	Brownies and Bogles	Louise Imogen Guiney		fv	
+25390	Tabitha at Ivy Hall	Ruth Brown MacArthur		c	
+2053	The American Republic: Its Constitution, Tendencies, and Destiny	Orestes Augustus Brownson		h	
+24540	Country Neighbors	Alice Brown		+	
+16140	The Curious Book of Birds	Abbie Farwell Brown		+cfv	
+26851	Tom Brown at Oxford	Thomas Hughes		h	2
+655	Life and Letters of Robert Browning	Sutherland Orr and Robert Browning		b	
+71904	Alcuin of York: Lectures delivered in the cathedral church of Bristol in 1907 and 1908	G. F. Browne		bhr	
+39961	The Works of Sir Thomas Browne, Volume 2	Thomas Browne		fqv	
+18508	Arthur Mervyn; Or, Memoirs of the Year 1793	Charles Brockden Brown		w	
+50130	The Negro in the American Rebellion: His Heroism and His Fidelity	William Wells Brown		hz	
+66638	Ireland in Fiction: A Guide to Irish Novels, Tales, Romances, and Folk-lore	Stephen J. M. Brown		!	
+16646	The Letters of Elizabeth Barrett Browning (Volume 2 of 2)	Elizabeth Barrett Browning		bt	
+2567	A Plea for Captain John Brown	Henry David Thoreau		h	
+54331	Life of a Pioneer: Being the Autobiography of James S. Brown	James S. Brown		bhr	
+55280	An Enquiry into the Life and Legend of Michael Scot	J. Wood Brown		bh	
+14476	Life of Robert Browning	William Sharp		b	
+40955	The Brownie of Bodsbeck, and Other Tales (Vol. 1 of 2)	James Hogg		fhv	
+16052	The Brownies and Other Tales	Juliana Horatia Ewing		cy	
+48230	The Soul of John Brown	Stephen Graham		!h	
+14012	Ice-Caves of France and Switzerland	G. F. Browne		ast	
+24903	Molly Brown's Senior Days	Nell Speed		+c	
+39971	Bonaparte in Egypt and the Egyptians of To-day	Abdullah Browne		h	
+2046	Clotel; Or, The President's Daughter	William Wells Brown			
+41582	John Brown, Soldier of Fortune: A Critique	Hill Peebles Wilson		bh	
+72861	Head-hunters, black, white, and brown	Alfred C. Haddon		t	5
+19753	The Youth of Goethe	P. Hume Brown		b	
+14316	The poetry of Robert Browning	Stopford A. Brooke		o	
+53335	Pomegranates from an English Garden	Robert Browning		o	
+43116	Lectures on the Philosophy of the Human Mind (Vol. 1 of 3)	Thomas Brown		pq	
+34217	The Life and Public Services of James A. Garfield	E. E. Brown		bh	
+25972	Two little travellers: A story for girls	Frances Browne Arthur		c	
+37878	Life of Oliver Wendell Holmes	E. E. Brown		b	
+12817	Robert Browning	Edward Dowden		bo	
+15604	Piano Mastery: Talks with Master Pianists and Teachers	Harriette Brower		j	
+16965	Queen Victoria	E. Gordon Browne		bh	
+55813	Autobiography of a Female Slave	Martha Griffith Browne		bh	
+17244	French Art: Classic and Contemporary Painting and Sculpture	W. C. Brownell		j	
+29948	Two Timer	Fredric Brown		+!xy	
+71171	The Negro in American fiction	Sterling A. Brown		!	
+50092	Illustrated Edition of the Life and Escape of Wm. Wells Brown from American Slavery	William Wells Brown		bh	
+28328	Americanism Contrasted with Foreignism, Romanism, and Bogus Democracy in the Light of Reason, History, and…	William Gannaway Brownlow		hr	
+2880	A Blot in the 'Scutcheon	Robert Browning		+d	
+53800	Orpheus and Other Poems	Edward Burrough Brownlow		o	
+40502	The Brownies and Prince Florimel; Or, Brownieland, Fairyland, and Demonland	Palmer Cox		acfx	5
+52367	The Story of the East Riding of Yorkshire	Horace B. Browne		!h	12
+47129	Flying the Atlantic in Sixteen Hours	Arthur Whitten Brown		abh	5
+72452	Travels in Africa, Egypt, and Syria, from the year 1792 to 1798	William George Browne		ht	4
+73891	The letters of Robert Browning and Elizabeth Barrett Barrett, Vol. 2 (of 2) 1845-1846	Robert Browning and Elizabeth Barrett Browning		+l	
+48184	Mary Tudor, Queen of France	Mary Croom Brown		bh	
+33777	Tom Brown at Rugby	Thomas Hughes		c	
+30494	The Adventures of A Brownie	Dinah Maria Mulock Craik		cux	2
+36082	White House China of the Lincoln Administration in the Museum of History and Technology	Margaret Brown Klapthor		!h	
+53908	The Diary of a Girl in France in 1821	Mary Browne		bht	2
+14618	Robert Browning	C. H. Herford		bo	
+42228	Camp Fire Yarns of the Lost Legion	G. Hamilton-Browne		abhz	
+48186	Parsons on the Rose	Samuel Browne Parsons		n	
+17782	Animal Children: The Friends of the Forest and the Plain	Edith Brown Kirkwood		+cno	4
+1675	New Forces in Old China: An Inevitable Awakening	Arthur Judson Brown		!ht	
+44915	Margaret Brown's French Cookery Book	Margaret Brown		k	
+39918	Crusoe's Island: A Ramble in the Footsteps of Alexander Selkirk	J. Ross Browne		at	8
+15830	Three Years in Europe: Places I Have Seen and People I Have Met	William Wells Brown		bht	
+44039	Hymns of the Early Church	John Brownlie		or	
+842	Memoirs of Carwin the Biloquist (A Fragment)	Charles Brockden Brown			
+59127	A Memoir of Robert Blincoe, an Orphan Boy	John Brown		bh	
+30671	The Brownings, Their Life and Art	Lilian Whiting		bo	
+20133	Bunny Brown and His Sister Sue at Aunt Lu's City Home	Laura Lee Hope		+c	
+31839	John Brown: An Address at the 14th Anniversary of Storer College	Frederick Douglass		h	
+24991	Aunt Amy; or, How Minnie Brown learned to be a Sunbeam	Daniel Wise		+c	
+40440	A Day with Browning			bo	
+32226	The Flower Princess	Abbie Farwell Brown		+cfx	
+46789	Rubber	Edith A. Browne		!h	
+48904	Arthur Brown, The Young Captain	Elijah Kellogg		ah	
+35820	Granny's wonderful chair & its tales of fairy times	Frances Browne		cfv	20
+33243	Frying Pan Farm	Elizabeth Brown Pryor		hs	3
+52254	The Brownie Scouts at Windmill Farm	Mildred A. Wirt		+!c	
+15446	Vocal Mastery	Harriette Brower		j	2
+15622	Handbook on Japanning: 2nd Edition	William Norman Brown		j	
+27533	The Struggles of Brown, Jones, and Robinson	Anthony Trollope		+	
+30546	George Brown	John Lewis		bh	
+41052	The Hallowell Partnership	Katharine Holland Brown		+	
+10042	The child under eight	E. R. Murray and Henrietta Brown Smith			
+21293	Brownsmith's Boy: A Romance in a Garden	George Manville Fenn		+c	
+51890	Browere's Life Masks of Great Americans	Charles Henry Hart		hj	6
+78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		fI	7
+14498	A Handbook to the Works of Browning (6th ed.)	Sutherland Orr			
+49822	He Knew Lincoln, and Other Billy Brown Stories	Ida M. Tarbell		+hy	
+24581	Colonel John Brown, of Pittsfield, Massachusetts, the Brave Accuser of Benedict Arnold	Archibald Murray Howe		bh	
+45412	"Broke," The Man Without the Dime	Edwin A. Brown		h	
+32210	The Brownies: Their Book	Palmer Cox		cuy	8
+41729	Kisington Town	Abbie Farwell Brown		+acf	
+71128	Five little Peppers in the Little Brown House	Margaret Sidney		+c	
+36734	The Browning Cyclopædia: A Guide to the Study of the Works of Robert Browning	Edward Berdoe		o	
+19555	Bunny Brown and His Sister Sue on Grandpa's Farm	Laura Lee Hope		+ac	
+28990	The Book of Saints and Friendly Beasts	Abbie Farwell Brown		+cfv	
+55707	John Brown the Hero: Personal Reminiscences	J. W. Winkley		bhz	
+2095	Clotelle: A Tale of the Southern States	William Wells Brown			
+26018	Granny's Wonderful Chair	Frances Browne		+cfx	
+51541	Louise Imogen Guiney	Alice Brown		b	
+64971	The Rising Son; or, the Antecedents and Advancement of the Colored Race	William Wells Brown		bh	
+62783	Lob Lie-By-The-Fire, The Brownies and Other Tales	Juliana Horatia Ewing		cfvy	
+5420	Rab and His Friends	John Brown		f	
+55931	California Missions: A Guide to the Historic Trails of the Padres	Karl F. Brown		!hjt	11
+17172	The Ethics of George Eliot's Works	John Crombie Brown			
+44081	Minnie Brown; or, The Gentle Girl	Daniel Wise		+c	
+27265	The Wagnerian Romances	Gertrude Hall Brownell		+!dfjv	
+21247	Browning's Heroines	Ethel Colburn Mayne		o	
+32453	Molly Brown's Sophomore Days	Nell Speed		+ch	
+41491	Browning and Dogma	Ethel M. Naish		r	
+9367	Meadow Grass: Tales of New England Life	Alice Brown		+y	
+12311	Christ: The Way, the Truth, and the Life	John Brown		r	
+36684	Molly Brown's Freshman Days	Nell Speed		+c	
+15709	The Christmas Angel	Abbie Farwell Brown		+c	
+17608	An Introduction to the Study of Browning	Arthur Symons		o	
+69126	The works of Mr. Thomas Brown, serious and comical : in prose and verse, with his remains in four volumes…	Thomas Brown		u	3
+64883	The Black Man: His Antecedents, His Genius, and His Achievements	William Wells Brown		bh	
+38238	The Old Yellow Book: Source of Robert Browning's The Ring and the Book			h	
+52255	The Brownie Scouts and Their Tree House	Mildred A. Wirt		+!ac	
+51693	The Brownie Scouts in the Cherry Festival	Mildred A. Wirt		+!ac	
+51744	The Brownie Scouts at Snow Valley	Mildred A. Wirt		+!ac	
+65519	The Escape; Or, A Leap For Freedom: A Drama, in Five Acts	William Wells Brown		+d	
+41796	The Brownie of Bodsbeck, and Other Tales (Vol. 2 of 2)	James Hogg		fvy	
+20309	Bunny Brown and His Sister Sue in the Sunny South	Laura Lee Hope		+ac	
+2050	Old John Brown, the man whose soul is marching on	Walter Hawkins		bh	
+54077	The Development of Certain Tendencies in Modern Opera	Kathryn Eleanor Browne		hj	
+22001	Pastoral Poems by Nicholas Breton, Selected Poetry by George Wither, and Pastoral Poetry by William Browne (of…	Nicholas Breton and others		o	
+51696	The Brownie Scouts at Silver Beach	Mildred A. Wirt		+!ac	
+73088	Isä Brownin yksinkertaisuus: Salapoliisikertomuksia	G. K. Chesterton	fi	ey	
+28052	John Brown: A Retrospect	Alfred S. Roe		bh	
+30642	Aurora the Magnificent	Gertrude Hall Brownell		!	
+19565	Bunny Brown and His Sister Sue and Their Shetland Pony	Laura Lee Hope		+ac	
+49620	An Alphabetical Catalogue of New Works in General and Miscellaneous Literature, Published by Messrs. Longman…	Brown Longman			
+17096	Bunny Brown and His Sister Sue at Camp Rest-A-While	Laura Lee Hope		+ac	
+51758	From an Unseen Censor	Rosel George Brown		+!aux	
+29720	Hall of Mirrors	Fredric Brown		+!x	
+13561	Browning as a Philosophical and Religious Teacher	Henry Jones		qr	
+35989	Browning and the Dramatic Monologue	S. S. Curry		o	
+51745	The Brownie Scouts in the Circus	Mildred A. Wirt		+!ac	
+6670	Christmas Eve	Robert Browning		or	
+38874	Browning and His Century	Helen A. Clarke		hoq	
+43349	An Irishman's Difficulties with the Dutch Language	J. Irwin Brown		tu	
+17095	Bunny Brown and His Sister Sue on an Auto Tour	Laura Lee Hope		+ac	
+11861	Radio Boys Cronies; Or, Bill Brown's Radio	Wayne Whipple and S. F. Aaron		c	
+20486	Tiverton Tales	Alice Brown		+y	
+21336	The skipper's wooing, and The brown man's servant	W. W. Jacobs		+uy	
+64992	Narrative of Henry Box Brown	Henry Box Brown		bh	
+27848	Hymns of the Greek Church	John Brownlie		or	
+68750	Through the school: The experiences of a mill boy in securing an education	Frederic Kenyon Brown		!bh	
+18421	Bunny Brown and His Sister Sue Keeping Store	Laura Lee Hope		+c	
+33723	"Phiz" (Hablot Knight Browne), a Memoir.	Frederic George Kitton		bj	
+47391	John Brown: Confessions of a New Army Cadet	R. W. Campbell		+hu	
+10004	The Warriors	Anna Robertson Brown Lindsay		r	
+36291	Ormond; Or, The Secret Witness. Volume 3 (of 3)	Charles Brockden Brown		w	
+37640	Health: Five Lay Sermons to Working-People	John Brown			
+73119	Isä Brownin viisaus: Salapoliisikertomuksia	G. K. Chesterton	fi	ey	
+35888	Notes and Letters on the Natural History of Norfolk	Thomas Browne		ns	
+20632	Molly Brown's Orchard Home	Nell Speed		al	
+36764	In the Track of the Bookworm	Irving Browne		u	
+36289	Ormond; Or, The Secret Witness. Volume 1 (of 3)	Charles Brockden Brown		w	
+72471	The Fayûm and Lake Mœris	R. H. Brown		hs	15
+6705	Mrs. Shelley	Lucy Madox Brown Rossetti		b	
+70021	Edna Browning;: or, the Leighton homestead. A novel	Mary Jane Holmes			
+47044	Stories about General Warren, in relation to the fifth of March massacre, and the battle of Bunker Hill	Rebecca Warren Brown		bh	
+55395	Little Brown Jug	George M. Baker		+d	
+30758	Communism and Christianism	William Montgomery Brown		qr	
+8404	Jane Talbot	Charles Brockden Brown			
+31372	Old Crow	Alice Brown		+	
+33515	Misread Passages of Scriptures	James Baldwin Brown		r	
+26521	Earthmen Bearing Gifts	Fredric Brown		!xy	
+33718	Reminiscences of service with the Twelfth Rhode Island Volunteers, and a memorial of Col. George H. Browne	Pardon Elisha Tillinghast		bhz	
+27579	Stephen Arnold Douglas	William Garrott Brown		bh	
+29234	Presentation Pieces in the Museum of History and Technology	Margaret Brown Klapthor		!hj	
+39075	Mending and Repair of Books	Margaret Wright Brown			
+33994	Old Farm Fairies: A Summer Campaign In Brownieland Against King Cobweaver's Pixies	Henry C. McCook		+cx	7
+39346	Baltimore and the Nineteenth of April, 1861: A Study of the War	George William Brown		hz	
+37353	Stories of Great Musicians	Kathrine Lois Scobey and Olive Brown Horne		+bcj	3
+76618	Alpine flora of the Canadian Rocky Mountains	Stewardson Brown		ns	11
+54841	Brownlows: A Novel	Mrs. Oliphant			
+59500	Narrative of William W. Brown, a Fugitive Slave. Second Edition	William Wells Brown		bh	
+36733	Molly Brown's College Friends	Nell Speed		+	
+76336	From Vermont to Damascus: Returning by way of Beyrout, Smyrna, Ephesus, Athens, Constantinople, Budapest…	Adna Brown		t	3
+18683	Ralph Granger's Fortunes	William Perry Brown		+a	
+9067	Robert Browning: How to Know Him	William Lyon Phelps		bo	
+9849	The Brown Mask	Percy James Brebner		+ah	
+70944	Knock three-one-two	Fredric Brown		+!e	
+29142	Keep Out	Fredric Brown		!xy	
+25643	'He Giveth His Beloved Sleep'	Elizabeth Barrett Browning		+or	3
+20332	Tabitha's Vacation	Ruth Brown MacArthur		+c	
+17097	Bunny Brown and His Sister Sue in the Big Woods	Laura Lee Hope		+ac	
+54302	College Men Without Money	Carl Brown Riddle		b	
+22476	The Tale Of Mr. Peter Brown - Chelsea Justice	V. Sackville-West		!	
+9253	"Browne's Folly"	Nathaniel Hawthorne		y	
+16956	Bunny Brown and His Sister Sue Playing Circus	Laura Lee Hope		+ac	
+65171	The Conchologist's First Book	Edgar Allan Poe and Thomas Brown		s	2
+61682	Frank Brown, Sea Apprentice	Frank Thomas Bullen		a	
+53449	How Rifleman Brown Came to Valhalla	Gilbert Frankau		hoz	
+26783	The Story of the Kearsarge and Alabama	A. K. Browne		hz	
+36230	Molly Brown's Post-Graduate Days	Nell Speed			
+13905	John of the Woods	Abbie Farwell Brown		+cx	
+54990	The Brown Brethren	Patrick MacGill		+!hz	
+5732	Bunny Brown and His Sister Sue	Laura Lee Hope		+c	
+16969	Dick and Brownie	Mabel Quiller-Couch		+c	
+29366	The Prisoner	Alice Brown		+	
+31068	Andrew Jackson	William Garrott Brown		bh	
+54930	Little Snap the Postboy; Or, Working for Uncle Sam	George Waldo Browne		+ac	
+54159	Busy Brownies	E. Veale		cfv	
+26626	Our little brown house, a poem of West Point: written for the New Year's festival at the cadets'…	Maria L. Stewart		+ho	
+63842	Spectropia; or, Surprising Spectral Illusions	J. H. Brown		s	3
+29463	The Foreign Tour of Messrs. Brown, Jones and Robinson	Richard Doyle		tu	3
+68583	Elastic and non-elastic narrow fabrics: and a chapter on narrow fabrics made on knitting machines	Samuel Brown		h	3
+56538	The Naughty Man; or, Sir Thomas Brown	Frank Chapman Bliss		ou	
+16359	Sir Thomas Browne and his 'Religio Medici': An Appreciation	Alexander Whyte		qr	
+31157	Hymns from the Greek Office Books	John Brownlie		+or	
+66152	Report on the Migration of Birds in the Spring and Autumn of 1887. Ninth Report	J. A. Harvie-Brown and others		+n	
+69760	Brothers and sisters	Abbie Farwell Brown		+c	
+16968	The Bad Man: A Novel	Charles Hanson Towne and Porter Emerson Browne		+	
+34999	The Count of Nideck	Ralph Browning Fiske and Erckmann-Chatrian		h	
+6998	The Spanish Chest	Edna A. Brown		+	
+32462	Warrior of the Dawn	Howard Browne		+!a	
+33259	The Day of His Youth	Alice Brown		+	
+37343	Caught by the Turks	Francis Yeats-Brown		bhz	
+59114	My Southern Home: Or, the South and Its People	William Wells Brown		bh	
+31414	Bear Brownie: The Life of a Bear	Harry Perry Robinson		c	
+29365	Browning's England: A Study in English Influences in Browning	Helen A. Clarke			
+74002	The cinnamon heart: A mediæval candy scrape in 3 acts	Arthur L. Brown and Howard Hoppin		+du	
+75499	The star jewels, and other wonders	Abbie Farwell Brown		+cfx	
+32115	Rose MacLeod	Alice Brown		+	
+35427	The Raid of John Brown at Harper's Ferry as I Saw It	Samuel V. Leech		h	
+36765	The Further Adventures of O'Neill in Holland	J. Irwin Brown		u	
+6082	Our Pilots in the Air	William Perry Brown		+hz	
+29206	Happy Ending	Fredric Brown and Mack Reynolds		+!x	
+65700	Report on the Migration of Birds in the Spring and Autumn of 1884. Sixth Report	J. A. Harvie-Brown and others		+n	
+69923	Fuzzy-Wuzz, a little brown bear of the Sierras	Allen Chaffee		+!ac	
+64012	Puck's Broom	E. Gordon Browne		+cfx	5
+17878	Bunny Brown and his Sister Sue Giving a Show	Laura Lee Hope		+c	
+36736	Molly Brown of Kentucky	Nell Speed		+z	
+68521	Through the mill: The life of a mill-boy	Frederic Kenyon Brown		!b	
+32017	Company K, Twentieth Regiment, Illinois Volunteer Infantry	Andrew Brown		bhz	
+36717	Molly Brown's Junior Days	Nell Speed		+c	
+74737	The Santa Claus Brownies	Ethel Calvert Phillips		+cxy	
+28479	Hymns from the East	John Brownlie		+or	
+11912	The Brown Study	Grace S. Richmond		+!l	
+69959	Your vote and how to use it	Gertrude Foster Brown			
+35122	Portrait and Biography of Parson Brownlow, The Tennessee Patriot	William Gannaway Brownlow		bhz	
+62915	And the Gods Laughed	Fredric Brown		+!x	
+69250	The power of sympathy: or, The triumph of nature. Founded in truth.	William Hill Brown			
+6754	The tale of Brownie Beaver	Arthur Scott Bailey		+c	
+37299	Talks to Freshman Girls	Helen Dawes Brown			
+58598	Another Brownie Book	Palmer Cox		cxy	8
+60124	The Girl of the Golden Gate	William Brown Meloney		+al	
+31872	The Christian Church in These Islands before the Coming of Augustine	G. F. Browne		h	
+71118	Brownie's triumph	Georgie Sheldon		l	
+31282	Mars Confidential	Howard Browne		!eux	
+26855	Hard Guy	Howard Browne		+!exy	
+54319	Liverpool: A Sketch Book	Samuel J. M. Brown		!hjt	7
+23836	The French Prisoners of Norman Cross: A Tale	Arthur Brown		h	
+6305	A Fool There Was	Porter Emerson Browne		+	
+76651	Happy days; carolings of Colorado, etc.	Samuel R. Brown		+ot	
+32564	Twelve Times Zero	Howard Browne		+!ex	
+33529	The Return of Tharn	Howard Browne		!ax	
+31758	Call Him Savage	Howard Browne		+!x	
+60469	The Hundred, and Other Stories	Gertrude Hall Brownell		+!y	
+19990	Little Abe, or, the Bishop of Berry Brow	F. Jewell		br	
+31972	My Service in the U.S. Colored Cavalry	Frederick W. Browne		bhz	
+71705	Lääkärin uskonto	Thomas Browne	fi	qr	
+75718	Marjorie Fleming: a sketch : being the paper entitled "Pet Marjorie, a story of child-life fifty years ago"	John Brown		b	
+57456	The Sufferings and Escape of Capt. Chas. H. Brown From an Awful Imprisonment by Chilian Convicts	Charles H. Brown		abh	
+77258	Life of John Brown	Michael Gold		!	
+78721	With the Lost Legion in New Zealand	G. Hamilton-Browne			3
+59868	Harold the Klansman	George Alfred Brown		+!h	
+45645	Japan: From the Japanese Government History			fhv	4
+47151	Diaries of Court Ladies of Old Japan	Izumi Shikibu and others		+!bo	
+25537	Paisagens da China e do Japão	Wenceslau de Moraes	pt	fv	5
+45723	Myths & Legends of Japan	F. Hadland Davis		fv	8
+8128	In Ghostly Japan	Lafcadio Hearn		fvy	2
+8130	Glimpses of Unfamiliar Japan: First Series	Lafcadio Hearn		t	
+43304	The Nō Plays of Japan	Arthur Waley		+!d	
+21197	Diego Collado's Grammar of the Japanese Language	Diego Collado		h	
+43541	A Diplomat in Japan	Ernest Mason Satow		bh	
+41264	Encyclopaedia Britannica, 11th Edition, "Jacobites" to "Japan" (part)			h	3
+55473	Kotto: Being Japanese Curios, with Sundry Cobwebs	Lafcadio Hearn		fv	6
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
+19264	Japanese Literature				
+35853	Japanese Fairy Tales	Grace James		+fvy	
+8133	Glimpses of Unfamiliar Japan: Second Series	Lafcadio Hearn		t	
+5350	Farmers of Forty Centuries; Or, Permanent Agriculture in China, Korea, and Japan	F. H. King		st	
+7936	Peeps at Many Lands: Japan	John Finnemore		ht	
+44316	Kobo: A Story of the Russo-Japanese War	Herbert Strang		ah	
+29798	Japan	David Murray		h	3
+69698	The war against Japan: Pictorial record	Kenneth E. Hunter and others		!hz	
+29337	Japanese Fairy World	William Elliot Griffis		cfv	
+27604	A history of the Japanese people: from the earliest times to the end of the Meiji era	F. Brinkley and Dairoku Kikuchi		h	
+19945	Bakemono Yashiki (The Haunted House), Retold from the Japanese Originals	James S. De Benneville		fv	
+41437	Warriors of Old Japan, and Other Stories	Yei Theodora Ozaki		fv	
+5979	Japan: An Attempt at Interpretation	Lafcadio Hearn		qr	
+8882	Kokoro: Hints and Echoes of Japanese Inner Life	Lafcadio Hearn		f	
+41722	The Spell of Japan	Isabel Anderson		t	11
+27199	Japanese Prints	John Gould Fletcher		o	3
+55802	"Out of the East": Reveries and Studies in New Japan	Lafcadio Hearn		ftv	
+53295	Primitive & Mediaeval Japanese Texts			fov	
+65253	A Handbook of Modern Japan	Ernest W. Clement		h	8
+46863	Old-World Japan: Legends of the Land of the Gods	Frank Rinder		fv	2
+66632	The Game of Go: The National Game of Japan	Arthur Smith		+	5
+13831	Evolution Of The Japanese, Social And Psychic	Sidney Lewis Gulick		h	
+55608	The War in the East: Japan, China, and Corea	Trumbull White		hz	16
+74614	Japan	Walter G. Dickson			2
+41156	Encyclopaedia Britannica, 11th Edition, "Japan" (part) to "Jeveros"			h	
+66913	Hildreth's "Japan as It Was and Is": A Handbook of Old Japan, Volume 1 (of 2)	Richard Hildreth		h	6
+14613	The foundations of Japan: Notes made during journeys of 6,000 miles in the rural districts as a basis for a…	J. W. Robertson Scott		!t	7
+76109	A photographic record of the Russo-Japanese war			!hz	
+46753	Chats on Japanese Prints	Arthur Davison Ficke		hj	34
+35580	On the Laws of Japanese Painting: An Introduction to the Study of the Art of Japan	Henry P. Bowie		j	5
+15516	The Religions of Japan, from the Dawn of History to the Era of Méiji	William Elliot Griffis		hr	
+31043	Letters from China and Japan	John Dewey and Alice Chipman Dewey		!t	
+35249	A Japanese Boy	Shigemi Shiukichi		b	
+45933	Romances of Old Japan			fhvy	8
+60975	The Russian Army and the Japanese War, Vol. 2 (of 2)	A. N. Kuropatkin		hz	2
+43160	An Artist's Letters from Japan	John La Farge		jt	3
+66914	Hildreth's "Japan as It Was and Is": A Handbook of Old Japan, Volume 2 (of 2)	Richard Hildreth		ht	7
+7015	Buddhist Psalms translated from the Japanese of Shinran Shonin	Shinran		or	
+28393	China, Japan and the U.S.A.	John Dewey		hq	
+57931	The Russo-Japanese Conflict: Its Causes and Issues	Kan'ichi Asakawa		h	
+73293	Japanese folk stories and fairy tales	Mary F. Nixon-Roulet		+fv	9
+57239	Japanese Plays and Playfellows	Osman Edwards		dt	2
+51066	The Japan-Russia War: An Illustrated History of the War in the Far East	Sydney Tyler		hz	6
+74624	The Imperial Japanese Navy	Fred T. Jane			8
+38853	The Curse of Koshiu: A Chronicle of Old Japan	Lewis Wingfield		h	
+70471	Kabuki: The popular stage of Japan	Zoë Kincaid		dhj	13
+44092	Plays of Old Japan: The 'No'			!d	
+44475	A Journal from Japan: A Daily Record of Life as Seen by a Scientist	Marie Carmichael Stopes		!bt	
+73068	Naval battles of the world: Great and decisive contests on the sea ... with an account of the Japan-China war…	Edward Shippen		hz	20
+8094	Certain Noble Plays of Japan: From the manuscripts of Ernest Fenollosa			!d	
+50669	Weltreise. Erster Teil: Indien, China und Japan		de	t	8
+66178	The Making of Modern Japan	John Harington Gubbins		h	4
+42811	Japanese Colour-Prints and Their Designers	Frederick W. Gookin		hj	2
+54815	Yankee Boys in Japan; Or, The Young Merchants of Yokohama	Henry Harrison Lewis		+ah	
+28598	Religion in Japan	George A. Cobbold		hr	
+38508	Empires and Emperors of Russia, China, Korea, and Japan	Péter Vay		ht	2
+55973	Shinto: The ancient religion of Japan	W. G. Aston		hr	
+56254	The flowers and gardens of Japan	Florence Du Cane		fjnt	9
+42304	The Gist of Japan: The Islands, Their People, and Missions	R. B. Peery		hrt	
+43833	Our Little Japanese Cousin	Mary Hazelton Blanchard Wade		+c	
+47002	The Usurper: An Episode in Japanese History	Judith Gautier		+h	
+39474	From Egypt to Japan	Henry M. Field		t	
+55939	When I Was a Boy in Japan	Sakae Shioya		bc	
+12355	The Constitutional Development of Japan 1853-1881	T. Iyenaga		h	
+34341	The Japanese Spirit	Yoshisaburo Okakura		hqr	
+58256	The Russian Army and the Japanese War, Vol. 1 (of 2)	A. N. Kuropatkin		hz	
+13051	Sketches of Japanese Manners and Customs	J. M. W. Silver		ht	3
+45518	The four Corners in Japan	Amy Ella Blanchard		+act	
+70710	Makers of Japan	J. Morris		h	
+39146	Reize van Maarten Gerritsz. Vries in 1643 naar het Noorden en Oosten van Japan	Maarten Gerritszoon Vries and others	nl	+ht	
+61310	The Awakening of the East: Siberia—Japan—China	Pierre Leroy-Beaulieu		h	
+41579	Kimiko, and Other Japanese Sketches	Lafcadio Hearn			
+45413	The North Pacific: A Story of the Russo-Japanese War	Willis Boyd Allen		ahz	
+16043	Mythen & Legenden van Japan	F. Hadland Davis	nl	fv	3
+54591	An English girl in Japan	Ella M. Hart Bennett		t	2
+76830	Arts and crafts of old Japan	Stewart Dick		j	8
+613	The Constitution of the Empire of Japan, 1889	Japan		h	
+612	The Constitution of Japan, 1946	Japan		h	
+53327	Samurai Trails: A Chronicle of Wanderings on the Japanese High Road	Lucian Swift Kirtland		!t	
+63256	The American Diary of a Japanese Girl	Yoné Noguchi		+	3
+28979	Child-Life in Japan and Japanese Child Stories	Matilda Chaplin Ayrton		cfv	3
+57861	Mysterious Japan	Julian Street		t	7
+32086	Japan: A Record in Colour	Dorothy Menpes		jt	4
+31571	Historic Tales: The Romance of Reality. Vol. 12 (of 15), Japanese and Chinese	Charles Morris		fhv	
+72602	A Muramasa blade: A story of feudalism in old Japan	Louis Wertheimber		h	5
+44458	Tools and materials illustrating the Japanese method of colour-printing	Edward Fairbrother Strange		hj	
+69316	Letters of a Japanese schoolboy ("Hashimura Togo")	Wallace Irwin		!u	2
+41321	Japanese Swords	Yamanaka & Company		hj	
+42747	The Shinto Cult: A Christian Study of the Ancient Religion of Japan	Milton Spenser Terry		hr	
+35511	Working Women of Japan	Sidney Lewis Gulick		h	
+72341	Rare days in Japan	George Trumbull Ladd		t	
+35790	A Fantasy of Far Japan; Or, Summer Dream Dialogues	Kencho Suematsu		hq	
+37186	An Introduction to the History of Japan	Katsuro Hara		h	
+76241	Kakemono: Japanese sketches	A. Herbage Edwards		rt	
+2605	Noto: An Unexplored Corner of Japan	Percival Lowell		t	
+43361	Die acht Gesichter am Biwasee: Japanische Liebesgeschichten	Max Dauthendey	de	ly	
+63181	A Japanese Nightingale	Onoto Watanna		+l	5
+58686	China und Japan: Erlebnisse, Studien, Beobachtungen	Ernst von Hesse-Wartegg	de	t	47
+33131	The Spirit of Japan	Rabindranath Tagore		q	
+44093	Tokio - Berlin: Von der japanischen zur deutschen Kaiserstadt	Jintaro Omura	de	ht	5
+16407	Under the dragon flag: My experiences in the Chino-Japanese war	James Allan		ahz	
+47260	Reise über Indien und China nach Japan.	Richard Eisenstein	de	t	
+40120	The vampire cat: a play in one act from the Japanese legend of the Nabeshima cat	Gerard Van Etten		+dfvw	
+67056	The Japanese New Year's Festival, Games and Pastimes	Helen Cowen Gunsaulus		h	
+72989	Jinrikisha days in Japan	Eliza Ruhamah Scidmore		t	3
+61126	Japan and the Pacific, and a Japanese View of the Eastern Question	Manjiro Inagaki		h	
+13450	The Motor Maids in Fair Japan	Katherine Stokes		+ac	
+27910	Under the Ensign of the Rising Sun: A Story of the Russo-Japanese War	Harry Collingwood		ah	
+56297	A Boy of Old Japan	R. Van Bergen		ah	
+57167	My Japanese Wife: A Japanese Idyl	Clive Holland		!l	
+36822	Japan and the California Problem	T. Iyenaga and Kennosuke Sato		h	
+60367	Shibusawa; or, The passing of old Japan	I. William Adams		h	
+3496	The Japanese Twins	Lucy Fitch Perkins		+c	
+59230	Ye Magick Mirrour of Old Japan	Silvanus P. Thompson		fhv	
+62252	The Spirit of Japanese Art	Yoné Noguchi		j	
+62924	Notes in Japan	Alfred Parsons		jt	18
+31030	Japan	Aimé Humbert	nl	h	28
+69418	Impressions of Ukiyo-ye, the school of the Japanese colour-print artists	Dora Amsden		hj	3
+66942	The Building in Japan	Teijiro Takagi		j	3
+60403	The Japan expedition. Japan and around the world	J. W. Spalding		ht	
+64924	A Japanese Blossom	Onoto Watanna		+	6
+65592	The Flower of Old Japan, and Other Poems	Alfred Noyes		!ox	
+50963	Future Development of Japanese Dwelling Houses	Shigetsura Shiga		j	4
+58305	Miss Numè of Japan: A Japanese-American Romance	Onoto Watanna		+l	
+33559	At the Fall of Port Arthur; Or, A Young American in the Japanese Navy	Edward Stratemeyer		+ah	
+58378	Umé San in Japan	Etta Blaisdell McDonald and Julia Dalrymple		!c	2
+25258	Formosa, de eerste kolonie van Japan	Réginald Kann	nl	ht	
+74257	Kanamori's life-story: Told by himself; how the Higher Criticism wrecked a Japanese Christian—and how he came…	Paul M. Kanamori		bhr	
+66274	At the Emperor's Wish: A Tale of the New Japan	Oscar K. Davis		h	
+62919	Yodogima: In Feudalistic Japan	I. William Adams		h	
+63530	A Tale of Old Japan	Alfred Noyes		!lo	
+77632	The earliest historical relations between Mexico and Japan: From original documents preserved in Spain and…	Zelia Nuttall			
+70860	Japanse Verzen	J. K. Rensburg	nl	o	
+67484	A United States Midshipman in Japan	Yates Stirling		ah	
+9178	Japanischer Frühling: Nachdichtungen Japanischer Lyrik	Hans Bethge	de	o	
+58930	It Happened in Japan	Albert d' Anethan			
+78946	Glimpses of Japan and Formosa	Harry Alverson Franck		!	21
+71435	Tama: Japanilainen lemmentarina	Onoto Watanna	fi	flv	
+53379	Japanilaisia satuja		fi	fv	
+70518	Nippon-ország naposkertje: Japán népmesék	Ignácz Kúnos	hu	fv	
+58928	Princess Kiku: A Japanese Romance. A Play for Girls	M. F. Hutchinson		dl	
+62567	Japanilainen satakieli	Onoto Watanna	fi	l	
+71006	Idän ääreltä: Kuvia ja luonnoksia Japanista	Lafcadio Hearn	fi	t	
+78440	Shadow over Asia: The rise of militant Japan	T. A. Bisson		!	
+57141	A Daughter of Japan	F. D. Bone		+d	
+41727	The Traditional Games of England, Scotland, and Ireland (Vol 1 of 2)	Alice Bertha Gomme		+fh	
+21852	Folklore as an Historical Science	George Laurence Gomme		fhv	5
+41728	The Traditional Games of England, Scotland, and Ireland (Vol 2 of 2)	Alice Bertha Gomme		cfv	2
+72144	Survey of London, Volume 05 (of 14), the parish of St. Giles-in-the-Fields, part 2	William Edward Riley and George Laurence Gomme		hj	26
+26380	Complete Story of the San Francisco Horror	Richard Linthicum and others		h	4
+44998	The Gentleman from San Francisco, and Other Stories	Ivan Alekseevich Bunin		!y	
+39356	The Political Doctrines of Sun Yat-sen: An Exposition of the San Min Chu I	Paul Myron Anthony Linebarger		!h	
+48984	The Heart Line: A Drama of San Francisco	Gelett Burgess		+	
+56217	San Francisco Relief Survey; the organization and methods of relief used after the earthquake and fire of…			h	8
+42582	A Little Girl in Old San Francisco	Amanda M. Douglas		+ch	
+69768	The bridge of San Luis Rey	Thornton Wilder		!	
+46954	The Story of Siena and San Gimignano	Edmund G. Gardner		ht	10
+26374	The Cookery Blue Book	First Unitarian Society of San Francisco. Society for Christian Work		+k	
+1560	The San Francisco Calamity by Earthquake and Fire	Charles Morris		h	
+4978	The March of Portola and the Discovery of the Bay of San Francisco	Zoeth Skinner Eldredge and E. J. Molera		h	
+43103	"The System," As Uncovered by the San Francisco Graft Prosecution	Franklin Hichborn		!h	
+47216	The Building of Castello de San Marcos	Albert C. Manucy		hz	
+56050	Castillo de San Marcos	United States. National Park Service		hz	6
+38770	The Aboriginal Population of the San Joaquin Valley, California	Sherburne Friend Cook		!h	
+56355	The Bride of Mission San José: A Tale of Early California	John Augustine Cull		h	
+31013	La hermana San Sulpicio	Armando Palacio Valdés	es		
+38445	San Cristóbal de la Habana	Joseph Hergesheimer			
+53127	San Xavier Del Bac, Arizona: A Descriptive and Historical Guide	Writers' Program of the Work Projects Administration in the State of Arizona		hj	3
+42210	Bancroft's Tourist's Guide. Yosemite. San Francisco and around the Bay, (South.)			t	
+9464	Bohemian San Francisco	Clarence E. Edwords		hkt	
+3314	The City That Was: A Requiem of Old San Francisco	Will Irwin		h	
+67221	Pueblo pottery making: a study at the village of San Ildefonso	Carl E. Guthe		!j	9
+13915	Novena sa Maloualhating Ama,t, Doctor at Ilao nang Santa Iglesia na si San Agustin	Juan Serrano	tl	r	
+12883	By the Golden Gate; Or, San Francisco, the Queen City of the Pacific Coast	Joseph Carey		ht	
+55915	Torquemada y San Pedro	Benito Pérez Galdós	es		
+42603	San Francisco and the Nicaragua Canal	William L. Merry		h	
+37537	San Francisco in Ruins			hz	25
+37123	San Pantaleone	Gabriele D'Annunzio	it		
+4643	Vignettes of San Francisco	Almira Morey		t	
+5802	A Sketch of the Causes, Operations and Results of the San Francisco Vigilance Committee of 1856	Stephen Palfrey Webb		h	
+4640	San Francisco During the Eventful Days of April 1906	James B. Stetson		bh	
+2504	Some Cities and San Francisco, and Resurgam	Hubert Howe Bancroft		hj	
+12415	Byways Around San Francisco Bay	William E. Hutchinson		nt	2
+25723	The Voyage of the Oregon from San Francisco to Santiago in 1898	R. Cross		+hz	
+69433	Smugglers' Island and the devil fires of San Moros	Clarissa A. Kneeland		ac	7
+52516	San Antonio: City of Missions	Claude B. Aniol		!hj	8
+57849	The Battle of San Jacinto and the San Jacinto Campaign	Louis Wiltz Kemp and Edward W. Kilman		!hz	
+12266	Von Haparanda bis San Francisco: Reise-Erinnerungen	Ernst Wasserzieher	de	t	
+18221	De aardbeving van San Francisco	Hugo de Vries	nl	hs	
+11507	The Lure of San Francisco: A Romance Amid Old Landmarks	Elizabeth Gray Potter and Mabel Thayer Gray		hl	
+12240	The Lady and Sada San	Frances Little			
+17693	La San-Felice, Tome 01	Alexandre Dumas	fr	h	
+41808	The San Francisco Fairy: A Tale of Early Times			fvx	
+57518	Catalogue of the Retrospective Loan Exhibition of European Tapestries	San Francisco Museum of Art and Phyllis Ackerman		!hj	
+34848	Mammals of the San Gabriel Mountains of California	Terry A. Vaughan		ns	4
+15438	The Bells of San Juan	Jackson Gregory		+ae	
+6076	The Legends of San Francisco	George W. Caldwell		fov	
+11510	Fascinating San Francisco	Fred Brandt and Andrew Y. Wood		hjkt	
+30217	Pleistocene Bats from San Josecito Cave, Nuevo Leon, Mexico	J. Knox Jones		!hs	
+58890	The Mysteries and Miseries of San Francisco	A Californian		h	
+35800	A «San Francisco» : Un atto	Salvatore Di Giacomo	it	d	
+63359	San Ignacio de Loyola	Benjamín Marcos	es	bhqr	3
+71614	Los cien mil hijos de San Luis	Benito Pérez Galdós	es	h	
+58699	Sunny-San	Onoto Watanna			
+12010	The Fourth-Dimensional Reaches of the Exposition: San Francisco, 1915	Cora Lenore Williams		jq	
+18773	La San-Felice, Tome 05	Alexandre Dumas	fr	h	
+35537	Do the Dead Return? A True Story of Startling Seances in San Francisco			hr	
+60210	Las fiestas de San Juan	Federico Asenjo y Arteaga	es	h	
+21191	La San-Felice, Tome 09, Emma Lyonna, tome 5	Alexandre Dumas	fr	h	
+57319	San Isidro	Schuyler Crowninshield		+	
+18401	La San-Felice, Tome 02	Alexandre Dumas	fr	h	
+73592	San Luis Reyn silta	Thornton Wilder	fi	!	
+21017	La San-Felice, Tome 08, Emma Lyonna, tome 4	Alexandre Dumas	fr	h	
+18402	La San-Felice, Tome 03	Alexandre Dumas	fr	h	
+57242	The Treasure of the "San Philipo"	Percy F. Westerman		!ah	
+31152	Pleistocene Pocket Gophers From San Josecito Cave, Nuevo Leon, Mexico	Robert J. Russell		s	
+77293	An overland journey, from New York to San Francisco in the summer of 1859	Horace Greeley			
+21802	Yntemoca yntlacamecayo, yn tlahtoque yn teteuhctin yn ompa tlaca ypan altepetl culhuacan yhuan nican tlahtoque…	Domingo Francisco de San Antón Muñón Chimalpahin Cuauhtlehuanitzin	nah	fhv	
+18586	La San-Felice, Tome 04	Alexandre Dumas	fr	h	
+18826	La San-Felice, Tome 06	Alexandre Dumas	fr	ah	
+32187	Pleistocene Soricidae from San Josecito Cave, Nuevo Leon, Mexico	James S. Findley		!ns	
+69594	San Salvador	Mary Agnes Tincker		+	
+68805	Water and power for San Francisco from Hetch-Hetchy Valley in Yosemite National Park	Martin Samuel Vilas		h	
+78926	The luck of San Miguel	W. C. Tuttle		!	
+61577	The Tahquitch Maiden: A Tale of the San Jacintos	Phebe Estelle Spalding		+afv	
+58427	La San-Felice, Tome 07, Emma Lyonna, tome 3	Alexandre Dumas	fr	h	
+51393	Toadstools, mushrooms, fungi, edible and poisonous; one thousand American fungi	Charles McIlvaine and Robert K. Macadam		kns	9
+26492	Studies of American Fungi. Mushrooms, Edible, Poisonous, etc.	George Francis Atkinson		ns	44
+30181	Fungi: Their Nature and Uses	M. C. Cooke		s	
+42198	I funghi mangerecci e velenosi dell'Europa media	Giacomo Bresadola	it	ns	4
+33013	European Fungus Flora: Agaricaceae	George Massee		s	
+58853	A treatise on the esculent funguses of England	David Badham		ks	
+63416	Rust, Smut, Mildew, & Mould: An Introduction to the Study of Microscopic Fungi	M. C. Cooke		s	6
+57291	Keys to Fungi on Dung	M. J. Richardson and Roy Watling		ns	4
+170	The Haunted Hotel: A Mystery of Modern Venice	Wilkie Collins		e	
+39550	The Hotel St. Francis Cook Book	Victor Hirtzler		+k	
+528	Joe the Hotel Boy; Or, Winning out by Pluck	Horatio Alger		+a	
+52422	Congress Hotel, Home of a Thousand Homes	Irving S. Paull and W. S. Goodnaw		hk	7
+45077	Pubs: A Collection of Hotel, Inn, and Tavern Signs in Great Britain and Ireland			hj	
+38663	The Affair at the Semiramis Hotel	A. E. W. Mason		+e	
+54244	Practical Methods of Sewage Disposal for Residences, Hotels and Institutions	Henry N. Ogden and H. Burdett Cleveland			3
+8095	Awful Disclosures of the Hotel Dieu Nunnery of Montreal	Maria Monk		bh	
+47270	Rathfelder's Hotel	Annie E. Bosworth			
+51827	Die Moral des Hotels: Tischgespräche	Paul Vehling	de	q	
+66992	The Law of Hotel Life; or, the Wrongs and Rights of Host and Guest	R. Vashon Rogers		u	
+35066	Guide to Hotel Housekeeping	Mary E. Palmer		i	
+61800	I-em-hotep and Ancient Egyptian medicine: II. Prevention of valvular disease	Richard Caton		h	
+53359	Hôtel Buchholz. Ausstellungs-Erlebnisse der Frau Wilhelmine Buchholz	Julius Stinde	de	+u	6
+79006	The Hotel	Elizabeth Bowen		!	
+64739	Paula Monti; or, The Hôtel Lambert	Eugène Sue			2
+3385	Last Days in a Dutch Hotel (from Literature and Life)	William Dean Howells		t	
+65443	Behind the Scenes in a Hotel	Consumers' League of New York City		h	
+70211	At Hotel On-de-Blink: An entertainment in two parts	George P. Seiler		+du	
+67943	Lord Lister No. 0385: De Hotelratten	Kurt Matull and others	nl	!e	
+65716	The Quiet Hotel: A Farcical Sketch in One Act	Frank Dumont		+du	
+22924	Pathfinder; or, The Missing Tenderfoot	Alan Douglas		+ac	
+6589	A History of Modern Europe, 1792-1878	Charles Alan Fyffe		hz	
+18492	Star Surgeon	Alan Edward Nourse		!x	
+43983	Wanted: A Cook	Alan Dale		u	
+49531	A Man Obsessed	Alan Edward Nourse		+!ex	
+31211	Cavalry of the Clouds	Alan Bott		bhz	
+75213	Account of the Skerryvore lighthouse: with notes on the illumination of lighthouses	Alan Stevenson		h	12
+41094	Eastern Nights - and Flights: A Record of Oriental Adventure.	Alan Bott		abhz	
+38300	Boy Scouts: Tenderfoot Squad; or, Camping at Raccoon Lodge	Alan Douglas		ac	
+24684	Science and Morals and Other Essays	Bertram Coghill Alan Windle		qs	
+51136	Nothing But the Best	Alan Cogan		+x	
+617	Poems	Alan Seeger		o	
+64922	Pyrotechnics: The History and Art of Firework Making	Alan St. H. Brock		hj	11
+41565	Consignment	Alan Edward Nourse		+!ex	
+38307	Great Hike; or, The Pride of the Khaki Troop	Alan Douglas		ac	
+38314	Storm-Bound; or, A Vacation Among the Snow Drifts	Alan Douglas		ac	
+38305	Endurance Test; or, How Clear Grit Won the Day	Alan Douglas		acu	
+38299	Under Canvas; or, The Hunt for the Cartaret Ghost	Alan Douglas		ac	
+22867	Meeting of the Board	Alan Edward Nourse		!x	
+49165	Brightside Crossing	Alan Edward Nourse		+!x	
+31976	Derelict	Alan Edward Nourse		+!x	
+68748	Peacemaker	Alan Edward Nourse		+!x	
+23882	Gold in the Sky	Alan Edward Nourse		+!x	
+51397	People Soup	Alan Arkin		+!cu	
+22997	Second Sight	Alan Edward Nourse		+!x	
+24276	The Coffin Cure	Alan Edward Nourse		!x	
+35724	13 Days: The Chronicle of an Escape from a German Prison	John Alan Lyde Caunter		!abhz	
+51081	The Amateurs	Alan Cogan		+xy	
+51132	Whiskaboom	Alan Arkin		+!ux	
+5028	State of the Union Addresses	Chester Alan Arthur		h	
+37493	Fast Nine; or, A Challenge from Fairfield	Alan Douglas		ac	
+36838	Camp Fires of the Wolf Patrol	Alan Douglas		ac	
+37167	Woodcraft; Or, How a Patrol Leader Made Good	Alan Douglas		ac	
+22881	My Friend Bobby	Alan Edward Nourse		!x	
+22869	The Dark Door	Alan Edward Nourse		+!x	
+22866	An Ounce of Cure	Alan Edward Nourse		!uy	
+66313	Journey for the Brave	Alan Edward Nourse		+!x	
+55393	Astrologian järjellinen perusta. Lisäys: Lasten kasvatus astrologian valossa	Alfred H. Barley and Alan Leo	fi	r	
+22876	The Link	Alan Edward Nourse		+!x	
+56582	The Gentle Persuasion: Sketches of Scottish Life	Alan Gray			
+66436	Trouble Near the Sun	Alan J. Ramm		+x	
+63759	The Brain Sinner	Alan Edward Nourse		+!x	
+65208	Death Walks on Mars	Alan J. Ramm		+ex	
+70913	Harilek: A romance	Martin Louis Alan Gompertz		al	
+40490	The White Canoe, and Other Verse	Alan Sullivan		o	
+51321	Prime Difference	Alan Edward Nourse		+!x	
+31094	Bear Trap	Alan Edward Nourse		+!xz	
+65936	Wanderlust	Alan Edward Nourse		+!ax	
+24275	Letter of the Law	Alan Edward Nourse		!xy	
+24274	The Native Soil	Alan Edward Nourse		!x	
+60291	Bramble Bush	Alan Edward Nourse		!x	
+22882	Image of the Gods	Alan Edward Nourse		+!x	
+20499	Afloat; or, Adventures on Watery Trails	Alan Douglas		ac	
+22875	Circus	Alan Edward Nourse		+!x	
+31974	Last Days of the Rebellion	Alanson M. Randol		hz	
+73831	Derrière le voile: roman	Mathilde Alanic	fr		
+65559	The Jade God	Alan Sullivan		+e	
+24290	PRoblem	Alan Edward Nourse		!x	
+28048	Shepherd of the Planets	Alan Mattox		+x	
+64963	Heir Apparent	Alan Edward Nourse		+!lx	
+60412	Rx	Alan Edward Nourse		+!x	
+31236	Martyr	Alan Edward Nourse		+!x	
+66288	The Fifty-Fourth of July	Alan Edward Nourse		+!x	
+25774	The Rapids	Alan Sullivan		+	
+58897	The master of St. Benedict's, Vol. 1 (of 2)	Alan St. Aubyn			
+31932	Contamination Crew	Alan Edward Nourse		!x	
+31223	Infinite Intruder	Alan Edward Nourse		+!x	
+63742	Sixty-Year Extension	Alan Edward Nourse		+!x	
+32142	Marley's Chain	Alan Edward Nourse		+!x	
+58945	The master of St. Benedict's, Vol. 2 (of 2)	Alan St. Aubyn		+	
+36094	Our Boys, and Other Poems	Alan L. Strang		+o	
+66140	Test Problem	Alan J. Ramm		xy	
+32853	In the Cards	Alan Cogan		+x	
+12352	Iola Leroy; Or, Shadows Uplifted	Frances Ellen Watkins Harper		+	
+50444	Höxter und Corvey: Erzählung	Wilhelm Raabe	de	h	
+33545	Food of the Crow, Corvus brachyrhynchos Brehm, in South-central Kansas	Dwight R. Platt		ns	
+28414	Theatro de João d'Andrade Corvo - I	João de Andrade Corvo	pt	d	
+14523	Sister Carmen	M. Corvus			
+34581	Der Pfaffenspiegel	Otto von Corvin	de	hq	
+23743	The Atlantic Monthly, Volume 18, No. 107, September, 1866			h	
+39770	Punch, or the London Charivari, Volume 107, July 21st 1894			u	2
+46584	Punch, or the London Charivari, Vol. 107, December 15th, 1894			dou	2
+46792	Punch, or The London Charivari, Volume 107, November 10th, 1894			u	
+43882	Punch, or the London Charivari, Volume 107, November 3, 1894			u	
+46738	Punch, or the London Charivari, Volume 107, September 29, 1894			+dou	
+40047	Punch, or the London Charivari, Vol. 107, October 20, 1894			ou	
+46396	Punch, or the London Charivari Volume 107, September 22nd, 1894			dou	
+40352	Punch, or the London Charivari, Vol. 107. August 4, 1894.			du	4
+45675	Punch, or the London Charivari, Volume 107, September 15, 1894			dou	
+46395	Punch, or the London Charivari Volume 107, August 25, 1894			+u	
+40509	Punch, or the London Charivari, Vol. 107, July 28th 1894			ouy	3
+40738	Punch, or the London Charivari, Volume 107, August 18, 1894			+u	
+42853	Punch, or the London Charivari, Vol. 107, December 22, 1894			u	
+46806	Punch, Or the London Charivari Volume 107, November 17, 1894			u	
+46826	Punch, or the London Charivari, Volume 107, December 29th 1894			u	
+39135	Notes and Queries, Vol. IV, Number 107, November 15, 1851			h	
+46784	Punch, Or the London Charivari, Volume 107, October 27th, 1894			+u	
+16524	The Nursery, No. 107, November, 1875, Vol. XVIII.			+coy	
+45646	Punch, or the London Charivari, Volume 107, October 6, 1894			+u	
+46360	Punch, or the London Charivari, Volume 107, October 13, 1894			u	
+41223	Punch, or the London Charivari, Volume 107, December 1, 1894			u	3
+46816	Punch, Or the London Charivari, Volume 107, December 8th, 1894			u	
+42546	Punch, or the London Charivari, Volume 107, August 11, 1894			u	5
+43845	Punch or the London Charivari, Vol.107, September 1, 1894			u	
+39951	Punch, or the London Charivari, Vol. 107 July 7, 1894, by Various			+u	3
+46810	Punch, Or the London Charivari Volume 107, November 24, 1894			u	
+39583	Punch, or the London Charivari, Vol. 107, July 14th 1894			u	5
+40816	Punch, or the London Charivari, Vol. 107, September 8, 1894			+u	2
+66984	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 107, Vol. III, January 16, 1886			h	
+19748	Story-Lives of Great Musicians	Francis Jameson Rowbotham		bcj	8
+2565	The Story of the Glittering Plain	William Morris		ax	
+67206	"All's not Gold that Glitters;" or, The Young Californian	Alice B. Haven		h	
+21234	The Gold that Glitters	Emily Sarah Holt		+h	
+54131	The American Missionary — Volume 33, No. 12, December 1879			hr	
+51001	The Mentor: Beautiful Buildings of the World, Serial no. 33	Clarence Ward		!hj	5
+54589	The American Missionary — Volume 33, No. 10, October, 1879			hr	
+47829	The American Missionary — Volume 33, No. 02, February, 1879			hr	
+54885	The American Missionary — Vol. 33, No. 3, March, 1879			hr	
+41387	Lippincott's Magazine of Popular Literature and Science, Vol. 20, No. 33, November 1877				
+5936	The History of Don Quixote, Volume 2, Part 33	Miguel de Cervantes Saavedra			
+54429	The American Missionary — Volume 33, No. 09, September, 1879			hr	
+13770	Lippincott's Magazine of Popular Literature and Science, Volume 12, No. 33, December, 1873				
+53966	The American Missionary — Volume 33, No. 05, May, 1879			hr	
+54119	The American Missionary — Volume 33, No. 06, June, 1879			hr	
+11604	The Atlantic Monthly, Volume 06, No. 33, July, 1860			js	
+54293	The American Missionary — Volume 33, No. 08, August, 1879			hr	
+54234	The American Missionary — Volume 33, No. 07, July, 1879			h	
+53618	The American Missionary — Volume 33, No. 01, January 1879			hr	
+32483	Sketches of Church History, from A.D. 33 to the Reformation	James Craigie Robertson		h	
+55156	The American Missionary — Volume 33, No. 11, November, 1879			hr	
+53572	The American Missionary — Volume 33, No. 04, April 1879			h	
+10105	Punchinello, Volume 2, No. 33, November 12, 1870			u	
+4154	Diary of Samuel Pepys — Volume 33: January/February 1664-65	Samuel Pepys		bh	
+54781	The Irish Penny Journal, Vol. 1 No. 33, February 13, 1841			hju	
+8033	The Bible, King James version, Book 33: Micah			hr	
+26121	Notes and Queries, Number 33, June 15, 1850				
+51705	Die Komposition des Buches Jes. c. 28-33.	Martin Brückner	de	hr	
+15740	The Great Round World and What Is Going On In It, Vol. 1, No. 33, June 24, 1897			ch	5
+8333	The Bible, Douay-Rheims, Book 33: Osee			+hr	
+69461	Rondah; or, thirty-three years in a star	Florence Carpenter Dieudonné		+x	
+67005	An Index to the First Thirty-Three Volumes of the Yale Literary Magazine			+	
+66097	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 33, Vol. I, August 16, 1884			hj	
+25055	The Odes of Casimire, Translated by G. Hils	Maciej Kazimierz Sarbiewski		o	
+3717	The Parson's Daughter of Oxney Colne	Anthony Trollope			
+18999	Chambers's Edinburgh Journal, No. 440			h	
+11637	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 558, July 21, 1832			hjo	
+23143	Sancti Hilarii: Epistola Ad Abram Filiam Suam (Circa Finem Anni 558 Missa.)	Hilary	la	r	
+20415	Histoire de France 1180-1304 (Volume 3/19)	Jules Michelet	fr	h	
+29977	Le Laude	da Todi Jacopone	it	or	
+75680	Todistaja	Hilja Haahti	fi	!h	
+64108	Christmas in Spain; or, Mariquita's Day of Rejoicing	Sarah Gertrude Pomeroy		c	
+66118	Bazsarózsák	István Tömörkény	hu	fv	
+78233	Kohden kunnahia: Uusia hengellisiä lauluja ja runoelmia	Niilo Mantere	fi		

@@ -9,6 +9,8 @@ everyone sees the same page, on a phone or a laptop.
 
 ## Features
 
+- **Find a book.** Search about 75,000 free books or look around by kind: love, philosophy, easy to
+  read. Tap one, and it opens. There are classics in many languages, picture books and textbooks.
 - **Read along.** The person who opened the app turns the pages. The others follow, or look around on
   their own and jump back.
 - **Share control.** Give control to anyone in the room, and take it back at any time.
@@ -17,10 +19,11 @@ everyone sees the same page, on a phone or a laptop.
 - **Listen together.** The app reads the book aloud and marks the sentence it is on. Pause it to talk,
   and go on with the same sentence.
 - **Word quiz.** A sentence from the book with a missing word. Everyone picks from four answers.
+- **Keep your favorites.** A book with a star stays on your shelf. Of the others, the last 20 stay.
 - **A good reader when you are alone.** Large text, dark mode, search, bookmarks, and it remembers
   your page.
 
-There are six free classics to start with, so nobody needs a PDF to try it.
+Six free classics come with the app, so nobody needs a PDF to try it.
 
 ## Run it
 
@@ -53,6 +56,7 @@ Free4Talk passes messages between the people in a room, and each device does its
 - **The PDF stays on the device of the person who opened it.** The others only get the pages being
   read. They are kept in memory and are gone when the app closes.
 - **Free books are not sent at all.** Every device loads them from the app.
+- **Found books are downloaded by the person who opens them,** and shared like a PDF of their own.
 - **Reading aloud and the quiz send positions, not sound or text.** A message says "page 3, words 40
   to 52", and each device finds those words in its own copy.
 - **When two people turn the page at the same time,** every device picks the same page by the same
@@ -77,6 +81,28 @@ The room reads one book at a time, and it closes when the owner leaves.
 People can change the code on their own device, so every device checks each message it gets and
 ignores what the sender is not allowed to do. The rules are in `src/room/permissions.ts`.
 
+### Finding books
+
+The list of books is part of the app, in `public/find`. So the search is fast, and what people type is
+not sent to another site. It also finds a book when the words are not right: "sherlok homs", "mobydick",
+"39 steps", or "hunchback of notre dame" for "Notre-Dame de Paris".
+
+Searching needs little data: the popular books are one file of 0.1 MB, and each word that someone types
+adds a small file with rarer books. A book itself is downloaded when someone taps it.
+
+- **Classics** come from Project Gutenberg as EPUB files. The app reads the text and sets it on
+  pages of its own, so it works like any other PDF.
+- **Covers and drawings** are the real ones of the old books, where the library has them. About half of the
+  popular books have a real cover, and the others get a coloured one. A book with many drawings can have
+  25 MB, so the search shows the size.
+- **Textbooks and picture books** come from OpenStax and Let's Read. They are PDFs already.
+
+All of them are free to share: their copyright has ended in the USA, or their makers give them away
+under a Creative Commons licence. The app marks the books that may still have copyright in other
+countries. [More about the sources](scripts/find/SOURCES.md)
+
+`node scripts/find/make-list.mjs <folder>` makes a new list.
+
 ### The voice
 
 English books are read by [Phonon](https://huggingface.co/gradium/phonon-31m-en), a small speech
@@ -98,8 +124,8 @@ Everyone else in the room hears the same sentences in Sterling's voice. The code
 Books, highlights and settings stay in the browser, in Cache Storage. In an iframe, Safari deletes
 IndexedDB and localStorage when it quits, but it keeps Cache Storage.
 
-The app loads two things from other sites: word meanings from Wiktionary (only the word you tapped
-is sent) and the voice from Hugging Face.
+The app loads three things from other sites: word meanings from Wiktionary (only the word you tapped
+is sent), the voice from Hugging Face, and the books and covers that you find with the search.
 
 ## Project layout
 
@@ -107,6 +133,7 @@ is sent) and the voice from Hugging Face.
 src/
   book/     opening, saving and closing books
   pdf/      reading text, lines and words from a PDF
+  find/     the search for free books, and turning a text into a PDF
   room/     messages between people, and who has control
   reader/   the reading screen
   voice/    reading aloud
@@ -117,7 +144,7 @@ src/
   styles/
 tests/      unit tests, and room tests with several people
 dev/        the test room
-scripts/    makes the free books, their covers and the icon
+scripts/    makes the free books, the list for the search, and the icon
 book-club/  the built app that GitHub Pages serves
 ```
 
@@ -141,7 +168,11 @@ Store and choose **Add New App**. The steps for the public store are in Free4Tal
 
 ## Credits
 
-- The free books are in the public domain. [Where they come from](scripts/free-books/SOURCES.md)
+- The six books in the app are in the public domain.
+  [Where they come from](scripts/free-books/SOURCES.md)
+- The books in the search: [Project Gutenberg](https://www.gutenberg.org),
+  [OpenStax](https://openstax.org) and [Let's Read](https://letsreadasia.org) by The Asia Foundation.
+  [Where they come from](scripts/find/SOURCES.md)
 - Word meanings: [Wiktionary](https://www.wiktionary.org), CC BY-SA
 - Licences of the libraries and fonts in the app: [licenses.md](book-club/licenses.md)
 - Licences of the voice Chatterbox: [chatterbox-licenses.md](public/voices/chatterbox-licenses.md)
