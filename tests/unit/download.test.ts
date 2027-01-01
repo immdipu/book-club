@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { it } from 'node:test';
+import { gzipSync } from 'node:zlib';
 import { download, readBytes } from '../../src/find/download.ts';
 
 const file = Uint8Array.from({ length: 3_000_000 }, (_, index) => index % 251);
@@ -52,4 +53,21 @@ it('refuses the whole file in place of a part', async () => {
   await withServer({ cuts: 0, knowsRanges: false }, async (url) => {
     await assert.rejects(download(url, { signal, range: [1000, 1500] }), /answered 200/);
   });
+});
+
+it('takes a file that became larger when the server packed it', async () => {
+  const small = crypto.getRandomValues(new Uint8Array(20_000));
+  const packed = gzipSync(small);
+  assert.ok(packed.length > small.length);
+  const server = createServer((_, response) => {
+    response.writeHead(200, { 'content-encoding': 'gzip', 'content-length': packed.length });
+    response.end(packed);
+  });
+  await new Promise<void>((resolve) => server.listen(0, resolve));
+  try {
+    const url = `http://localhost:${(server.address() as AddressInfo).port}`;
+    assert.deepEqual(await readBytes(await download(url, { signal })), small);
+  } finally {
+    server.close();
+  }
 });
