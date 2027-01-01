@@ -68,7 +68,7 @@ lets-read/66283277-fd6c-48f6-a33f-a54bd8862527	How Should I Style My Hair Today?
 34180	The Exploits and Triumphs, in Europe, of Paul Morphy, the Chess Champion	Frederick Milnes Edge		bh	
 45033	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 4	Frederick Whymper		aht	10
 52817	Lightships and Lighthouses	Frederick Arthur Ambrose Talbot		h	12
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
+16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhIz	6
 43735	The Oxford Reformers: John Colet, Erasmus, and Thomas More	Frederic Seebohm		bh	
 25569	An African Adventure	Isaac Frederick Marcosson		!ht	6
 12307	Giorgione	Herbert Frederick Cook		bhj	
@@ -172,7 +172,7 @@ lets-read/66283277-fd6c-48f6-a33f-a54bd8862527	How Should I Style My Hair Today?
 20667	A Canyon Voyage: The Narrative of the Second Powell Expedition down the Green-Colorado River from Wyoming, and…	Frederick Samuel Dellenbaugh		aht	13
 53349	Our Cavalry	Michael Frederic Rimington		hz	
 12558	Snarleyyow, or, the Dog Fiend	Frederick Marryat		ah	
-41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl	
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahIl	
 46745	The Action of Medicines in the System	Frederick William Headland			
 17293	Frédéric Mistral	Charles Alfred Downer		bo	
 19857	The Great War As I Saw It	Frederick George Scott		bhz	
@@ -277,7 +277,7 @@ lets-read/66283277-fd6c-48f6-a33f-a54bd8862527	How Should I Style My Hair Today?
 20025	Pirate Gold	Frederic Jesup Stimson		+al	
 21577	Peter Simple	Frederick Marryat		au	
 52130	Fairview Boys at Camp Mystery; or, the Old Hermit and His Secret	Frederick Gordon		+ac	
-27260	East of Suez	Frederic Courtland Penfield		ht	4
+27260	East of Suez	Frederic Courtland Penfield		hIt	4
 42826	Austria	Frederic Shoberl		h	
 76132	Living lights: A popular account of phosphorescent animals and vegetables	Charles Frederick Holder		ns	3
 34802	Vasco Nuñez de Balboa	Frederick A. Ober		abh	
@@ -324,7 +324,7 @@ lets-read/66283277-fd6c-48f6-a33f-a54bd8862527	How Should I Style My Hair Today?
 34007	The Postage Stamp in War	Frederick John Melville		hz	9
 52304	Wonderful escapes	Frédéric Bernard		ah	6
 43315	Œuvres Complètes de Frédéric Bastiat, tome 3	Frédéric Bastiat	fr	hi	
-12959	Newton Forster	Frederick Marryat		a	
+12959	Newton Forster	Frederick Marryat		aI	
 61760	Charles Dickens	G. K. Chesterton and Frederic George Kitton		b	8
 65222	Migration of Birds (1979)	Frederick Charles Lincoln and Steven R. Peterson		!ns	2
 56005	Marsena, and Other Stories of the Wartime	Harold Frederic		y	
@@ -342,7 +342,7 @@ lets-read/66283277-fd6c-48f6-a33f-a54bd8862527	How Should I Style My Hair Today?
 63710	A Manual of Photographic Chemistry, Including the Practice of the Collodion Process	T. Frederick Hardwich		s	
 45754	ABC Butter Making: A Hand-Book for the Beginner	Frederick S. Burch		ks	
 26601	Gambia	Frederick John Melville		h	2
-21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		a	
+21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		aI	
 21552	Masterman Ready; Or, The Wreck of the "Pacific"	Frederick Marryat		+ac	
 57314	The Yellow Face	Fred M. White		+e	
 38332	Frédérique, vol. 2	Paul de Kock		+l	

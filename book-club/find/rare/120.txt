@@ -240,7 +240,7 @@ lets-read/f1dd2565-0ef4-4b25-874a-95848662ef4d	You Won't Bite My Fin	Let’s Rea
 74792	Cuming's tour to the western country (1807-1809)	Fortescue Cuming		ht	
 6728	Rede zum Schuljahresabschluß am 29. September 1809	Georg Wilhelm Friedrich Hegel	de	q	
 57936	Adventures with the Connaught Rangers, 1809-1814	William Grattan		bhz	
-52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hz	
+52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hIz	
 48935	Kruunu ja okaita: Romantillinen kertomus suomalais-venäläisestä sodasta 1808-1809	Henrik af Trolle	fi	h	
 53972	Anteckningar öfver Fälttågen emot Ryssland åren 1808 och 1809	Carl Johan Holm	sv	hz	
 74122	The military memoirs of an infantry officer, 1809-1816			bhz	

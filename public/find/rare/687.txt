@@ -99,7 +99,7 @@ lets-read/de0bf701-982a-4b60-971d-30fe6ad82fd0	Amazing Daisy	Let’s Read		+A		h
 39152	A Biographical Sketch of some of the Most Eminent Individuals which the Principality of Wales has produced…	Robert Williams		bh	
 39973	How to Produce Amateur Plays: A Practical Manual	Barrett H. Clark		d	3
 76852	The chocolate-plant (Theobroma cacao) and its products			ks	2
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 30854	The Voice: Its Production, Care and Preservation	Frank E. Miller		j	
 41255	Prodromus Florae Norfolkicae	Stephan Endlicher	la	ns	
 44796	The Prodigal Village: A Christmas Tale	Irving Bacheller		+	

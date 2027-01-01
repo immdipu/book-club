@@ -439,7 +439,7 @@
 59179	The Parowan Bonanza	B. M. Bower		+a	
 59819	Merrimeg	William Bowen		+cx	
 26687	Black spirits & white: a book of ghost stories	Ralph Adams Cram		wxy	
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 41490	The decadent: being the gospel of inaction : wherein are set forth in romance form certain reflections…	Ralph Adams Cram		q	
 10642	Towards the Great Peace	Ralph Adams Cram		hqr	
 19106	Reconocimiento del fuerte del Carmen del Rio Negro	Ambrosio Cramer	es	ht	

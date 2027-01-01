@@ -138,7 +138,7 @@ lets-read/ff373355-dba8-4356-aa11-0bb7ce2a9014	Finding Dragon Island	Let’s Rea
 38004	Vertebrates from the Barrier Island of Tamaulipas, México	Robert K. Selander and others		ns	
 4227	Tom Swift and His Wireless Message; Or, The Castaways of Earthquake Island	Victor Appleton		+ac	
 50663	Vaiti of the Islands	Beatrice Grimshaw		a	
-78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		f	7
+78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		fI	7
 48146	On Adventure Island	Bess Moyer		+a	
 66663	Ancient history from the monuments: Greek cities & islands of Asia Minor	W. S. W. Vaux		h	2
 21072	The Pirate Island: A Story of the South Pacific	Harry Collingwood		a	
@@ -194,7 +194,7 @@ lets-read/ff373355-dba8-4356-aa11-0bb7ce2a9014	Finding Dragon Island	Let’s Rea
 67582	Jerry Todd and the Oak Island Treasure	Leo Edwards		+ac	
 20311	The Bobbsey Twins on Blueberry Island	Laura Lee Hope		+ac	
 26473	The Arts of Persia & Other Countries of Islam	Hagop K. Kevorkian		j	4
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 21747	The Lonely Island: The Refuge of the Mutineers	R. M. Ballantyne		ah	
 62345	Collectors' Items: Fifty Superb Recipes from Spice Islands	Spice Islands Company		k	
 40112	Systematics of Megachiropteran Bats in the Solomon Islands	Carleton J. Phillips		ns	
@@ -355,7 +355,7 @@ lets-read/ff373355-dba8-4356-aa11-0bb7ce2a9014	Finding Dragon Island	Let’s Rea
 24627	Booker T. Washington, Builder of a Civilization	Emmett J. Scott and Lyman Beecher Stowe		!bh	
 39078	Religious Folk-Songs of the Southern Negroes	Howard Washington Odum		jr	
 8145	Life and Times of Washington, Volume 2	John Frederick Schroeder and Benson John Lossing		bhz	
-14499	The Religions of India	Edward Washburn Hopkins		hr	
+14499	The Religions of India	Edward Washburn Hopkins		hIr	
 50352	Spanish Papers	Washington Irving		fhv	
 3068	Washington Square Plays	Lewis Beach and others		!d	
 6928	Who Wrote the Bible? : a Book for the People	Washington Gladden		hr	

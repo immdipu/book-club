@@ -9,7 +9,7 @@ lets-read/0b8d861c-9ad8-4bad-9ceb-866a7695714b	I Do (Not) Like My Neighbors	Let�
 37735	Bird Neighbors	Neltje Blanchan		n	10
 24540	Country Neighbors	Alice Brown		+	
 56033	Old Virginia and Her Neighbours, Vol. 2 (of 2)	John Fiske		h	
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		Inst	2
 8667	Cetywayo and his White Neighbours	H. Rider Haggard		h	
 3042	The Hispanic Nations of the New World: A Chronicle of Our Southern Neighbors	William R. Shepherd		h	
 27160	Records of Woodhall Spa and Neighbourhood	J. Conway Walter		h	
@@ -38,7 +38,7 @@ lets-read/0b8d861c-9ad8-4bad-9ceb-866a7695714b	I Do (Not) Like My Neighbors	Let�
 68269	The apiary; or, bees, bee-hives, and bee culture [1865]	Alfred Neighbor		ns	
 27933	Forest Neighbors: Life Stories of Wild Animals	William Davenport Hulbert		n	
 57372	The Literary History of the Adelphi and Its Neighbourhood	Austin Brereton		h	
-12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hjt	
+12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hIjt	
 3392	Cambridge Neighbors (from Literary Friends and Acquaintance)	William Dean Howells		b	
 27251	"Some Say"; Neighbours in Cyrus	Laura Elizabeth Howe Richards		+	
 16823	My Neighbors: Stories of the Welsh People	Caradoc Evans		+y	
@@ -204,7 +204,7 @@ lets-read/379080f6-65f7-4a20-ace2-6fb5c497f2fa	Khyaa: The Forest Spirit with the
 29429	Papieren Kinderen: novellen en schetsen	Justus van Maurik	nl		
 18017	Om viljans frihet: Ett föredrag	Frans von Schéele	sv	pq	
 62178	Fuxloh; oder, Die Taten und Anschläge des Kasper Dullhäubel: Ein Schelmenroman	Hans Watzlik	de	+fuv	
-18098	Schetsen uit de Indische Vorstenlanden	Louis Rousselet	nl	ht	2
+18098	Schetsen uit de Indische Vorstenlanden	Louis Rousselet	nl	hIt	2
 66255	Voorstel tot uitbreiding der tegenwoordig in de scheikunde gebruikte structuur-formules in de ruimte	J. H. van 't Hoff	nl	s	
 69396	Sint Nikolaas en zijn knecht	J. Schenkman	nl	+cfov	4
 64487	De Danske paa Schelden (1808-1809)	Otto George Lütken	da	hz	

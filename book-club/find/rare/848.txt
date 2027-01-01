@@ -156,7 +156,7 @@ lets-read/ce5f005c-36f0-4791-996f-196160253c87	What Dany Wants	Let’s Read		+A	
 39345	Mitchelhurst Place: A Novel. Vol. 1 (of 2)	Margaret Veley		+	
 52002	Mitchelhurst Place: A Novel. Vol. 2 (of 2)	Margaret Veley		+	
 77522	Gedenkschriften van den heer Yellowplush: Voorheen bediende in vele aanzienlijke huizen	William Makepeace Thackeray	nl		
-749	Barlaam and Ioasaph	John of Damascus		!fqrv	
+749	Barlaam and Ioasaph	John of Damascus		!fIqrv	
 39196	The Expositor's Bible: The Epistle to the Ephesians	George G. Findlay		r	
 34370	Ephemera Critica; Or, Plain Truths About Current Literature	John Churton Collins			
 51045	Ephemerides Barometricae Mutinenses (anni M.DC.XCIV)	Bernardino Ramazzini and others	la	hs	

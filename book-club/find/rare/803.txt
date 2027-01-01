@@ -39,7 +39,7 @@
 77550	The works of the Rev. John Wesley, Vol. 15 (of 32)	John Wesley			
 77103	The works of the Rev. Isaac Watts, D. D. in nine volumes (volume 1 of 9)	Isaac Watts		r	
 36332	An Address Delivered at the Interment of Mrs. Harriet Storrs, Consort of Rev. Richard S. Storrs, Braintree…	John Codman		br	
-75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhr	
+75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhIr	
 20005	A Narrative of the Life of Rev. Noah Davis, A Colored Man	Noah Davis		bhr	
 62648	The Experiences of Uncle Jack: Being a Biography of Rev. Andrew Jackson Newgent	W. Ed. Snyder		br	
 57397	Sermons by the late Rev. Richard de Courcy	Richard De Courcy		r	

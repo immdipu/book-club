@@ -83,7 +83,7 @@ lets-read/6146105c-4b4d-4875-b6fe-6733de533899	Koria the Crow	Let’s Read		+A		
 21846	Crowded Out o' Crofield; or, The Boy who made his Way	William O. Stoddard		+a	
 69030	The girl in the crowd	Albert Payson Terhune		+y	
 78485	The George and the Crown	Sheila Kaye-Smith			
-73588	The crow's-nest	Sara Jeannette Duncan			
+73588	The crow's-nest	Sara Jeannette Duncan		I	
 61302	Elämäni ja työni	Henry Ford and Samuel Crowther	fi	bi	
 59069	Young Crow Raider	Francis Lynde Kroll		+!ac	
 58042	Princess White Flame	Gertrude Crownfield		+acfx	
@@ -110,7 +110,7 @@ lets-read/8842514f-2432-4307-a0ef-14fa67555daa	Where is Brother's Blankie?	Let�
 45601	The four Corners	Amy Ella Blanchard		+c	3
 43908	Our Little Siamese Cousin	Mary Hazelton Blanchard Wade		+c	
 55959	The Coming of the White Men: Stories of How Our Country Was Discovered	Mary Hazelton Blanchard Wade		+ach	
-41977	Our Little Hindu Cousin	Blanche McManus		c	
+41977	Our Little Hindu Cousin	Blanche McManus		cI	
 43252	Tessa, Our Little Italian Cousin	Mary Hazelton Blanchard Wade		+c	
 29362	The goat-gland transplantation: as originated and successfully performed by J. R. Brinkley, M. D., of Milford…	Sydney Blanshard Flower		h	
 42203	Our Little Dutch Cousin	Blanche McManus		c	

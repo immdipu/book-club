@@ -42,7 +42,7 @@ lets-read/62f7343a-1aa4-405c-98c7-cd9667ef3c82	Chameli's Sparkle	Let’s Read		+
 61324	Instituut Sparrenheide	Christiaan van Abkoude	nl	+!c	
 6665	The United States of America, Part 1: 1783-1830	Edwin Erle Sparks		h	
 70759	Ye antient wrecke—1626: Loss of the Sparrow-Hawk in 1626. Remarkable preservation and recent discovery of the…	Charles W. Livermore and Leander Crosby		h	
-11691	Driftwood Spars	Percival Christopher Wren			
+11691	Driftwood Spars	Percival Christopher Wren		I	
 58028	She Blows! And Sparm at That!	William John Hopkins		+ah	
 76987	Spar-torpedo instructions for the United States Navy	United States. Navy Department. Bureau of Ordnance		hz	3
 29794	Tree, Spare that Woodman	Dave Dryfoos		+!x	
@@ -204,7 +204,7 @@ lets-read/62f7343a-1aa4-405c-98c7-cd9667ef3c82	Chameli's Sparkle	Let’s Read		+
 26105	The Oaths, Signs, Ceremonies and Objects of the Ku-Klux-Klan.			h	
 16015	Phil Purcel, The Pig-Driver; The Geography Of An Irish Oath; The Lianhan Shee	William Carleton		uy	
 48824	Countess Vera; or, The Oath of Vengeance	Alex. McVeigh Miller		+	
-36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ah	
+36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ahI	
 26799	Narrative of the Captivity of William Biggs among the Kickapoo Indians in Illinois in 1788	William Biggs		+abh	
 48849	Frank Armstrong, Drop Kicker	Matthew M. Colton		+ac	
 45440	Note-book No. 1 of the Kickapoo Club	Kickapoo Club		h	

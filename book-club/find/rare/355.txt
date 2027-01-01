@@ -21,8 +21,8 @@ lets-read/40976079-a32d-490e-b2bf-1079a8907301	Sister, Sister, Why Don't Things 
 49955	Bohemia, from the earliest times to the fall of national independence in 1620	C. Edmund Maurice		h	4
 39655	History of England from the Fall of Wolsey to the Death of Elizabeth. Vol. III	James Anthony Froude		h	
 3636	The Fall of the Nibelungs			+fov	
-1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		h	
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		hI	
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		hI	
 41471	Callias: A Tale of the Fall of Athens	Alfred John Church		h	
 3606	Antonina; Or, The Fall of Rome	Wilkie Collins		h	
 4334	Observations on the Effects of the Corn Laws, and of a Rise or Fall in the Price of Corn on the Agriculture…	T. R. Malthus		hi	
@@ -81,7 +81,7 @@ lets-read/40976079-a32d-490e-b2bf-1079a8907301	Sister, Sister, Why Don't Things 
 6152	Athens: Its Rise and Fall, Book II	Edward Bulwer Lytton Lytton		h	
 33559	At the Fall of Port Arthur; Or, A Young American in the Japanese Navy	Edward Stratemeyer		+ah	
 77803	Matabele land and the Victoria Falls	Frank Oates			5
-61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard			
+61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard		I	
 32611	The Falling Flag: Evacuation of Richmond, Retreat and Surrender at Appomattox	Edward M. Boykin		bhz	
 69501	At the fall of Montreal; or, A soldier boy's final victory	Edward Stratemeyer		+ach	2
 58333	The Fall of Man; Or, The Loves of the Gorillas	Richard Grant White		du	

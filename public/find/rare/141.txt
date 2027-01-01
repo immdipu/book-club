@@ -394,7 +394,7 @@ lets-read/542f95f8-766d-4f0d-9aa2-fd0039741135	Why Do Deer Have Antlers?	Let’s
 48694	Musk-Ox, Bison, Sheep and Goat	Caspar Whitney and others		ant	
 13963	Ireland Since Parnell	D. D. Sheehan		h	
 38189	A Treatise on Sheep:	Ambrose Blacklock		s	
-38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		y	2
+38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		Iy	2
 26565	The Sheep Eaters	William A. Allen		+h	
 38995	The Sheep and Lamb	Thomas Miller		+c	
 61804	Sheer Off: A Tale	A. L. O. E.			

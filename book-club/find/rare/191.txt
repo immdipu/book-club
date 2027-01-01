@@ -4,7 +4,7 @@ lets-read/674e742b-7ca8-4e1b-9b81-9542f47dcda0	The Lost Ball	Let’s Read		+A		h
 lets-read/f038c107-6835-414a-9804-ac0a029fc8f8	Bittu’s Colorful Ball	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f038c107-6835-414a-9804-ac0a029fc8f8/बिट्टुको-बुट्टे-बल__PORTRAIT_V12024.04.03T180258+0000.pdf	https://letsread-images.hamropatro.com/AQWJmFAtJZHqbrLuIvuR_SCqgYo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b7f1ac75-4fe9-428d-a98d-ab4121a010a1.jpg
 lets-read/14745090-7f45-4c7b-bf27-56d495b3388b	Blowing Up Balloons	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/14745090-7f45-4c7b-bf27-56d495b3388b/फुक्दा-फुक्दै-बेलुन__PORTRAIT_V12024.04.03T180559+0000.pdf	https://letsread-images.hamropatro.com/roeCoBgvUjDiyC7tsjVZTBqarcU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/cb65c7b1-d8f9-4bba-982d-f6dfa3b83078.jpg
 25480	The Book of Brave Old Ballads			+fov	3
-23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fov	
+23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fIov	
 1030	The Cavalier Songs and Ballads of England from 1642 to 1684			ho	
 28222	Due West; Or, Round the World in Ten Months	Maturin M. Ballou		t	
 5265	The Ball and the Cross	G. K. Chesterton		qx	
@@ -27,7 +27,7 @@ lets-read/14745090-7f45-4c7b-bf27-56d495b3388b	Blowing Up Balloons	Let’s Read	
 259	Ballads of a Cheechako	Robert W. Service		!ao	
 52761	Salt-Water Ballads	John Masefield		!o	
 54023	Cambridge Papers	W. W. Rouse Ball		h	
-7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou	
+7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+Iou	
 31726	Poems and Ballads of Heinrich Heine	Heinrich Heine		o	
 18048	Football days: memories of the game and of the men behind the ball	William H. Edwards		b	3
 23493	Under the Waves: Diving in Deep Waters	R. M. Ballantyne		a	
@@ -341,7 +341,7 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 45784	Gallery of Comicalities; Embracing Humorous Sketches	Robert Cruikshank and others		+u	15
 50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy	
 43996	The American Joe Miller: A Collection of Yankee Wit and Humor			u	
-40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hu	
+40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hIu	
 24434	The Wit and Humor of America, Volume X (of X)			uy	
 19324	The Wit and Humor of America, Volume VI. (of X.)			uy	
 44432	Four Hundred Humorous Illustrations, Vol. 2 (of 2)			ju	48
@@ -477,7 +477,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let�
 51597	Gourmet	Allen Kim Lang		xy	
 24567	Blind Man's Lantern	Allen Kim Lang		+x	
 51824	World in a Bottle	Allen Kim Lang		x	
-47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a	
+47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	aI	
 65126	An Eel by the Tail	Allen Kim Lang		xy	
 61081	Cinderella Story	Allen Kim Lang		ux	
 24864	The Great Potlatch Riots	Allen Kim Lang		ux	
@@ -553,7 +553,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let�
 47064	Bekentenissen van een strandvonder: Het leven op mijn tropisch eiland	E. J. Banfield	nl	bnt	
 14210	In het bergland van Tripolis	A. de Mathuisieulx	nl	ht	
 18339	Het Vrije Rusland	William Hepworth Dixon	nl	h	5
-38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	a	9
+38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	aI	9
 18877	In het Schemeruur	Pieter Louwerse	nl	+cy	
 46263	Kabouters in het Bosch	Kees Valkenstein	nl	+cfv	3
 21269	Het leven van Hugo de Groot	Jacob Klinkhamer	nl	bhq	
@@ -588,10 +588,10 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let�
 39039	Wat is het dat eene zondaar zaligmaakt?	J. C. Philpot	nl	r	
 76188	Lord Lister No. 0328: Het raadsel van Niassa	Kurt Matull and others	nl	!a	
 47812	Guustje en Zieneken: Schetsen uit het boerenleven	Cyriel Buysse	nl		
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 16881	Het leven van Rozeke van Dalen, deel 1	Cyriel Buysse	nl		
 28581	De Geschiedenis van het Grieksche Volk	Eva March Tappan	nl	h	4
-33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ah	9
+33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ahI	9
 15690	Het Nut der Mechanistische Methode in de Geneeskunde	Herman Boerhaave	nl	s	
 75574	Van het toovervischje: Een oud sprookje op nieuw verteld en berijmd	Lambertus Cornelis Steenhuizen	nl	+cfv	4
 48109	De koraal-eilanden: fragment uit het dagboek van een natuuronderzoeker	Charles Darwin	nl	st	

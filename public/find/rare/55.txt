@@ -5,22 +5,22 @@ lets-read/dab2090b-7c0d-471d-b45b-447202f89c71	The Seven-Day Holiday	Let’s Rea
 3781	The Jewel of Seven Stars	Bram Stoker		ew	
 25897	Aratra Pentelici, Seven Lectures on the Elements of Sculpture	John Ruskin		jq	2
 23761	Little Journeys to the Homes of the Great, Volume 7	Elbert Hubbard		bh	
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		I	3
 2659	The Papers and Writings of Abraham Lincoln — Volume 7: 1863-1865	Abraham Lincoln		bh	
 74870	Slang and its analogues past and present, volume 3 [of 7]: A dictionary, historical and comparative, of the…	John Stephen Farmer and William Ernest Henley		h	
 16162	The Seven Great Monarchies Of The Ancient Eastern World, Vol 2: Assyria	George Rawlinson		h	22
 28271	Seven Miles to Arden	Ruth Sawyer		+!al	
 46016	Studies in the Scriptures, Volume 7: The Finished Mystery	C. T. Russell		r	3
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		hI	3
 22744	The Adventurous Seven: Their Hazardous Undertaking	Bessie Marchant		ac	
-42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston			3
+42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston		I	3
 266	Confessio Amantis; Or, Tales of the Seven Deadly Sins	John Gower		o	
-42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h	3
-42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h	3
-42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston			3
+42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		hI	3
+42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		hI	3
+42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston		I	3
 28847	Max and Maurice: A Juvenile History in Seven Tricks	Wilhelm Busch		cou	
-42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		h	2
+42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		hI	2
 70533	The seven books of Paulus Ægineta, volume 3 (of 3): translated from the Greek: with a commentary embracing a…	Aegineta Paulus			
 41924	Renaissance in Italy, Volume 2 (of 7)	John Addington Symonds		hj	
 15400	Renaissance in Italy, Volume 1 (of 7)	John Addington Symonds		hj	
@@ -74,7 +74,7 @@ lets-read/dab2090b-7c0d-471d-b45b-447202f89c71	The Seven-Day Holiday	Let’s Rea
 55134	The Chautauquan, Vol. 04, April 1884, No. 7	Chautauqua Literary and Scientific Circle and Chautauqua Institution		hjr	
 36547	The Seven Follies of Science [2nd ed.]	John Phin		hms	
 72859	Ships of the seven seas	Hawthorne Daniel		!h	15
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 45270	The Seven Ages of Childhood	Carolyn Wells		co	
 13012	A Compilation of the Messages and Papers of the Presidents. Volume 7, part 1: Ulysses S. Grant			h	
 16504	Renaissance in Italy, Volumes 6 and 7 (of 7)	John Addington Symonds		h	
@@ -124,7 +124,6 @@ lets-read/dab2090b-7c0d-471d-b45b-447202f89c71	The Seven-Day Holiday	Let’s Rea
 40193	Histoire de la Monarchie de Juillet (Volume 1 / 7)	Paul Thureau-Dangin	fr	h	
 30652	In The Seven Woods: Being Poems Chiefly of the Irish Heroic Age	W. B. Yeats		+fov	
 62542	Infamous Day: Marines at Pearl Harbor, 7 December 1941	Robert Cressman and J. Michael Wenger		hz	2
-72368	Jnâna Yoga, Part II: Seven Lectures	Swami Vivekananda		qr	
 74726	History of the World War, Volume 1 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz	3
 13711	International Weekly Miscellany of Literature, Art and Science - Volume 1, No. 7, August 12, 1850			hj	
 60805	The Seven Sisters of Sleep	M. C. Cooke		h	
@@ -298,13 +297,14 @@ lets-read/dab2090b-7c0d-471d-b45b-447202f89c71	The Seven-Day Holiday	Let’s Rea
 73381	The black cat, vol. I, no. 7, April 1896			aeluy	
 26385	Punch, or the London Charivari, Volume 104, January 7, 1893			u	4
 73487	The Delinquent, Vol. IV, No. 7, July, 1914				
+76751	Landesverein Sächsischer Heimatschutz — Mitteilungen Band XV, Heft 7–10: Monatsschrift für Heimatschutz…		de	hns	19
 lets-read/f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa	The King of Mkolokolo	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa/The-King-of-Mkolokolo_eng_PORTRAIT_V12024.04.02T182630+0000.pdf	https://letsread-images.hamropatro.com/xCmb6bq0oSOgSe-7rAYahuXZtH0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/af893eb1-3ac4-48da-9367-c7a016dcc511.jpg
 lets-read/f315acd0-91bd-4184-9549-0b5144e1c40a	The Letter of King Kozoman	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f315acd0-91bd-4184-9549-0b5144e1c40a/The-Letter-of-King-Kozoman_eng_PORTRAIT_V12024.04.03T160624+0000.pdf	https://letsread-images.hamropatro.com/kfm0w4SedsvkySS3vEiQJ6AmPA0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/33eae0e4-5865-4164-9fe6-4d8c9cc9ccba.jpeg
 lets-read/06a5eaee-d91f-4801-b1c8-2d988c15cd51	The King's Secret	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/06a5eaee-d91f-4801-b1c8-2d988c15cd51/The-Kings-Secret__PORTRAIT_V12024.04.03T181016+0000.pdf	https://letsread-images.hamropatro.com/7mh4rqeqHnVmWeS72WSz_YDhWy4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/df02b01b-d634-4db0-9dd8-a994d0c4c4b6.jpg
 lets-read/66a486a6-3997-426b-a62e-fc0556e288cf	Fat King Thin Dog	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/66a486a6-3997-426b-a62e-fc0556e288cf/Fat-King-Thin-Dog_eng_PORTRAIT_V12024.04.03T182904+0000.pdf	https://letsread-images.hamropatro.com/LOnKFcqRqxw2lujWqTR8GHjmPMo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/24961098-518f-48b2-9026-8461840a13ea.jpg
 lets-read/273f8743-c84f-4ab5-9176-6fa38a967ab4	King of Birds	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/273f8743-c84f-4ab5-9176-6fa38a967ab4/King-of-Birds__PORTRAIT_V12024.04.03T182630+0000.pdf	https://letsread-images.hamropatro.com/P-2Ff-zIUqU9OkSRk7lSQnPZ6QU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2032e46a-2b4a-4b8c-8127-337503a011bc.jpg
 15784	The Chronology of Ancient Kingdoms Amended	Isaac Newton		h	
-2124	A Record of Buddhistic Kingdoms	Faxian		hrt	
+2124	A Record of Buddhistic Kingdoms	Faxian		hIrt	
 25701	Royal Edinburgh: Her Saints, Kings, Prophets and Poets	Mrs. Oliphant		bh	4
 677	The Heroes; Or, Greek Fairy Tales for My Children	Charles Kingsley		cfv	
 61077	The King of Elfland's Daughter	Lord Dunsany		!x	
@@ -402,13 +402,13 @@ lets-read/273f8743-c84f-4ab5-9176-6fa38a967ab4	King of Birds	Let’s Read		+A		h
 8374	Alton Locke, Tailor and Poet: An Autobiography	Charles Kingsley			
 1500	King Henry VI, Part 1	William Shakespeare		+dh	
 28191	Opening Ceremonies of the New York and Brooklyn Bridge, May 24, 1883	William C. Kingsley and others		h	
-6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz	
+6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahIlz	
 695	Glaucus; Or, The Wonders of the Shore	Charles Kingsley		ns	4
 41636	Ravenshoe	Henry Kingsley		+h	
 1770	King Edward III			dh	
 8066	The Bible, King James version, Book 66: Revelation			frv	
 11531	The Life of Marie de Medicis, Queen of France, Consort of Henri IV, and Regent of the Kingdom under Louis XIII…	Miss Pardoe		bh	
-16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		h	
+16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		hI	
 8020	The Bible, King James version, Book 20: Proverbs			+qr	
 38513	The Lives of the III. Normans, Kings of England: William the First, William the Second, Henrie the First	John Hayward		h	
 22906	A War-Time Wooing: A Story	Charles King		hl	
@@ -756,7 +756,7 @@ lets-read/273f8743-c84f-4ab5-9176-6fa38a967ab4	King of Birds	Let’s Read		+A		h
 49025	Hypatia, eli Uusia vihollisia vanhassa hahmossa	Charles Kingsley	fi	h	
 23602	Won from the Waves	William Henry Giles Kingston		a	
 34481	The Prime Minister	William Henry Giles Kingston		ahl	
-21485	The Young Rajah	William Henry Giles Kingston		ah	
+21485	The Young Rajah	William Henry Giles Kingston		ahI	
 21482	The Settlers: A Tale of Virginia	William Henry Giles Kingston		ah	
 34487	The Perils and Adventures of Harry Skipwith by Land and Sea	William Henry Giles Kingston		a	3
 6231	The Battle of the Strong: A Romance of Two Kingdoms — Volume 2	Gilbert Parker		+hl	
@@ -1105,7 +1105,7 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 44680	Jungle and Stream; Or, The Adventures of Two Boys in Siam	George Manville Fenn		+ac	
 46794	The Pioneer Boys of the Ohio; or, Clearing the Wilderness	St. George Rathborne		ach	
 52386	The Gun Club boys of Lakeport: or, The island camp	Edward Stratemeyer		+ac	
-15540	Across India; Or, Live Boys in the Far East	Oliver Optic		ac	
+15540	Across India; Or, Live Boys in the Far East	Oliver Optic		acI	
 51319	Woodcraft Boys at Sunset Island	Lillian Elizabeth Roy and May Folwell Hoisington		+ac	
 55353	Boys Who Became Famous Men	Harriet Pearl Skinner		bc	
 59681	The Century World's Fair Book for Boys and Girls	Tudor Jenks		ac	25
@@ -1298,7 +1298,7 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 24817	Über die Geometrie der alten Aegypter.	Emil Weyr	de	hm	
 22100	Slavery and four years of war: a political history of slavery in the United States, together with a narrative…	Joseph Warren Keifer		bh	
 41452	Rasputin the Rascal Monk	William Le Queux		bh	
-6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	qr	
+6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	Iqr	
 77174	The life of Abdel Kader, ex-sultan of the Arabs of Algeria	Charles Henry Churchill			
 54890	Nuoren miehen kädestä: Kokoelma mielialoja	Ilmari Kianto	fi	!	
 16846	Mjallhvít: Æfintýri Handa Börnum	Jacob Grimm and Wilhelm Grimm	is	cfvx	

@@ -139,7 +139,7 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 29656	The Mountain Divide	Frank H. Spearman		a	
 73941	Empty bottles	Raymond S. Spears		+uy	
 63298	The New Democracy: A handbook for Democratic speakers and workers	Walter Vrooman			
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 73315	When everybody knew	Raymond S. Spears		+ay	
 70880	The hoe cake of Appomattox	Ellis Spear		bhz	
 70872	Spears of destiny: A story of the first capture of Constantinople	Arthur D. Howden Smith		+ah	
@@ -154,7 +154,7 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 68946	Pausanias' description of Greece, Volume I.	Pausanias		fhtv	
 50437	Colección de Documentos Inéditos Relativos al Descubrimiento, Conquista y Organización de las Antiguas…		es	h	
 78474	The free man's library: a descriptive and critical bibliography	Henry Hazlitt		!	
-38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			ht	
+38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			hIt	
 56053	The Day of Doom; Or, a Poetical Description of the Great and Last Judgement	Michael Wigglesworth		or	
 47626	The Ocean World: Being a Description of the Sea and Its Living Inhabitants.	Louis Figuier		ns	15
 42112	The Yellowstone National Park: Historical and Descriptive	Hiram Martin Chittenden		hn	7
@@ -187,7 +187,7 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 63834	Surveying and Levelling Instruments, Theoretically and Practically Described.	William Ford Stanley			8
 51821	Hogarth's Works, with life and anecdotal descriptions of his pictures. Volume 1 (of 3)	John Ireland and John Nichols		bj	5
 74406	Navies of the world: giving concise descriptions of the plans, armament and armor of the naval vessels of…	Edward W. Very		hz	19
-39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		t	8
+39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		It	8
 55775	Historical and Descriptive Narrative of Twenty Years' Residence in South America (Vol 1 of 3)	William Bennet Stevenson		ht	
 1092	The Description of Wales	Cambrensis Giraldus		h	
 45075	Life and adventures of "Billy" Dixon of Adobe Walls, Texas panhandle: A narrative in which is described many…	Billy Dixon		abh	
@@ -218,8 +218,8 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 68806	The land of the Hittites: An account of recent explorations and discoveries in Asia Minor, with descriptions…	John Garstang		h	8
 37944	Southern Spain, Painted by Trevor Haddon, Described by A. F. Calvert	Albert Frederick Calvert		hjt	25
 40584	Lancashire: Brief Historical and Descriptive Notes	Leo H. Grindon		h	3
-65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		ht	
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		hIt	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 72544	Midwifery and the diseases of women: A descriptive and practical work showing the superiority of…	Joel Shew			
 13011	Far Off; Or, Asia and Australia Described	Favell Lee Mortimer		chrt	
 40724	Descripción colonial, libro segundo (2/2)	Reginaldo de Lizárraga	es	!bh	
@@ -254,7 +254,7 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 23484	La Bastille (1370-1789) Histoire, Description, Attaque et Prise	Auguste Coeuret	fr	hz	
 72953	Studies of trees in winter: A description of the deciduous trees of northeastern America	Annie Oakes Huntington		ns	9
 70452	The man-eaters and other odd people: A popular description of singular races of man.	Mayne Reid		a	
-20908	Aan de kust van Malabar	Émile Deschamps	nl	ht	
+20908	Aan de kust van Malabar	Émile Deschamps	nl	hIt	
 32205	The Woodlands orchids, described and illustrated: with stories of orchid-collecting,	Frederick Boyle		n	3
 63117	Description of the Process of Manufacturing Coal Gas, for the Lighting of Streets Houses, and Public Buildings	Friedrich Christian Accum		hs	6
 47056	Cyprus: Historical and Descriptive	Franz von Löher		ht	
@@ -273,7 +273,7 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 78560	The illustrated horse management: containing descriptive remarks upon anatomy, medicine, shoeing, teeth, food…	Edward Mayhew			47
 66977	[Pausaniou Ellados periegesis] = Pausaniae Descriptio Græciæ	Pausanias	la	fhtv	
 43597	Notes on the Fenland; with A Description of the Shippea Man	Thomas McKenny Hughes		s	
-68641	The descent of the sun: A cycle of birth			fvx	
+68641	The descent of the sun: A cycle of birth			fIvx	
 77405	Romantic castles and palaces: as seen and described by famous writers				5
 13479	Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1.	Alcide Dessalines d' Orbigny	es	hnst	
 61832	Cristóbal Colón y el descubrimiento de América, Tomo 2	Alexander von Humboldt	es	bh	
@@ -365,7 +365,7 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 67348	Estados Unidos	Domingo Faustino Sarmiento	es	ht	
 61917	Educación común en el Estado de Buenos-Aires	Domingo Faustino Sarmiento	es	h	
 23685	Sarmoniou an Aotrou Quere	Jean Quéré	br	+r	
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		fIrv	
 65435	Konkurssi: Näytelmä neljässä näytöksessä, viidessä muutoksessa	Bjørnstjerne Bjørnson	fi	d	
 26338	Alguns homens do meu tempo: impressões litterarias	Maria Amalia Vaz de Carvalho	pt	b	
 17443	Un faccioso más y algunos frailes menos	Benito Pérez Galdós	es	h	3

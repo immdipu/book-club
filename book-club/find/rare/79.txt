@@ -44,7 +44,7 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 1552	The Lock and Key Library: The Most Interesting Stories of All Nations: North Europe — Russian — Swedish —…			+y	
 52741	How to tell fortunes: containing Napoleon's Oraculum and the key to work it; also tells fortunes by cards…	Aaron A. Warford		r	
 43965	Invention: The Master-key to Progress	Bradley A. Fiske		h	
-46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!n	
+46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!In	
 71924	The secrets of black arts!: A key note to witchcraft, devination [sic], omens, forwarnings, apparitions…			fhv	
 2047	The Lock and Key Library: the Most Interesting Stories of All Nations: French Novels			y	
 37036	The Key to Success	Russell H. Conwell			
@@ -109,7 +109,7 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 27651	The Two Hundredth Anniversary of the Settlement of the Town of New Milford, Conn. June 17th, 1907	Daniel Davenport		h	
 62535	Watson's Jeffersonian Magazine, January, 1907				8
 13900	Collected Poems 1897 - 1907, by Henry Newbolt	Henry John Newbolt		o	
-10956	Indian speeches (1907-1909)	John Morley		h	
+10956	Indian speeches (1907-1909)	John Morley		hI	
 69834	Seven years in Vienna (August, 1907-August, 1914), a record of intrigue			h	3
 66945	Memoirs and Services of the Eighty-third Regiment, County of Dublin, from 1793 to 1907	Edward William Bray		hz	
 72276	The Taylor-Trotwood Magazine, Vol. IV, No. 5, February 1907			ho	2

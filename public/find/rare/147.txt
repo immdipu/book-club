@@ -8,7 +8,7 @@ lets-read/760381a9-9811-4d14-935a-16d76f79de68	May Searches for the Sea	Let’s 
 2083	In Search of the Castaways; Or, The Children of Captain Grant	Jules Verne		a	
 25384	Ben's Nugget; Or, A Boy's Search For Fortune	Horatio Alger		+a	
 46597	In Search of the Castaways	Jules Verne		a	27
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 25496	New Treasure Seekers; Or, The Bastable Children in Search of a Fortune	E. Nesbit		+acu	
 13444	Searchlights on Health: The Science of Eugenics	B. G. Jefferis and J. L. Nichols		q	12
 22398	The Heiress of Wyvern Court	Emilie Searchfield		ac	
@@ -36,8 +36,8 @@ lets-read/760381a9-9811-4d14-935a-16d76f79de68	May Searches for the Sea	Let’s 
 7302	My Friends at Brook Farm	John Van der Zee Sears		bh	
 41237	In Search of a Siberian Klondike	Washington Baker Vanderlip and Homer B. Hulbert		aht	2
 12978	In Search of Gravestones Old and Curious	W. T. Vincent		hj	2
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
-54016	In Search of Treasure	Horatio Alger		+a	
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
+54016	In Search of Treasure	Horatio Alger		+aI	
 4635	Tom Swift and His Great Searchlight; or, on the border for Uncle Sam	Victor Appleton		+ac	
 72647	Renaissance literary theory and practice: Classicism in the rhetoric and poetic of Italy, France, and England…	Charles Sears Baldwin		!	
 43297	The Natural History of Clay	Alfred B. Searle		!s	

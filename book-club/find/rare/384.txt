@@ -1,5 +1,5 @@
-53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Emperor of Hindustan Jahangir		bh	
-53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Emperor of Hindustan Jahangir		bh	
+53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Jahangir		bhI	
+53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Jahangir		bhI	
 29247	The Academic Questions, Treatise De Finibus, and Tusculan Disputations, of M.T. Cicero, With a Sketch of the…	Marcus Tullius Cicero		q	
 58418	Cicero: Letters to Atticus, Vol. 1 of 3	Marcus Tullius Cicero		h	
 24967	First Oration of Cicero Against Catiline	Marcus Tullius Cicero	la	h	
@@ -84,7 +84,7 @@
 50520	Early French Prisons	Arthur Griffiths		h	
 9368	Welsh Fairy Tales	William Elliot Griffis		+fv	
 15516	The Religions of Japan, from the Dawn of History to the Era of Méiji	William Elliot Griffis		hr	
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		Inst	2
 24332	The Life of Mrs. Robert Louis Stevenson	Nellie Van de Grift Sanchez		bh	
 50514	Chronicles of Newgate, Vol. 2: From the eighteenth century to its demolition	Arthur Griffiths		h	
 59251	Spanish and Indian place names of California: Their Meaning and Their Romance	Nellie Van de Grift Sanchez		h	3
@@ -98,7 +98,7 @@
 69739	Swiss Fairy Tales	William Elliot Griffis		+fv	
 52175	Italian Prisons	Arthur Griffiths		h	
 48792	Non-Criminal Prisons	Arthur Griffiths		h	
-10856	A Narrative of the Siege of Delhi	Charles John Griffiths		bhz	
+10856	A Narrative of the Siege of Delhi	Charles John Griffiths		bhIz	
 11451	The Rome Express	Arthur Griffiths		+e	
 49964	Prisons Over Seas	Arthur Griffiths		h	
 71855	Essentials of woodworking: A textbook for schools	Ira Samuel Griffith			14
@@ -138,7 +138,7 @@
 29743	The Missionary	George Chetwynd Griffith			
 73840	Cho-Cho and the Health Fairy: Six stories	Eleanor Glendower Griffith		c	2
 60960	In an Unknown Prison Land	George Chetwynd Griffith		ht	3
-71100	Memoirs of a griffin: Or, A cadet's first year in India	Francis John Bellew		abu	3
+71100	Memoirs of a griffin: Or, A cadet's first year in India	Francis John Bellew		abIu	3
 69259	Gabon: schetsen uit West-Afrika	Marie-Théophile Griffon du Bellay	nl	h	4
 62324	Grifters' Asteroid	H. L. Gold		!ux	
 28224	Achter den Sluier in Perzië en Turksch Arabië	M. E. Hume-Griffith	nl	h	3
@@ -214,7 +214,7 @@
 37097	What Works: Schools Without Drugs	United States. Department of Education			
 69186	The narcotic drug problem	Ernest S. Bishop			
 78958	American root drugs	Alice Henkel			8
-61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		h	
+61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		hI	
 24642	"Five-Head" Creek; and Fish Drugging in the Pacific	Louis Becke		ant	
 16748	Holinshed's Chronicles, vol. 2 of 6, slice 02 of 12: England, 1087-1100, William II	Raphael Holinshed		h	
 16749	Holinshed's Chronicles, vol. 2 of 6, slice 03 of 12: England, 1100-1127, Henry I	Raphael Holinshed		h	

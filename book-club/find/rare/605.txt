@@ -152,7 +152,7 @@ lets-read/3bf766f3-8043-4ee0-80e0-557ca1fc733f	Ammachi's Amazing Machines	Let’
 4658	Personal Narrative of a Pilgrimage to Al-Madinah & Meccah — Volume 2	Richard Francis Burton		ht	
 54846	The Life of Captain Sir Richard F. Burton, volume 2 (of 2)	Isabel Burton		bht	
 54578	The Life of Captain Sir Richard F. Burton, volume 1 (of 2)	Isabel Burton		b	2
-48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy	7
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fIvwy	7
 5760	Two Trips to Gorilla Land and the Cataracts of the Congo, Volume 1	Richard Francis Burton		t	
 3037	The Age of Big Business: A Chronicle of the Captains of Industry	Burton Jesse Hendrick		hi	
 38587	The Victory At Sea	William Sowden Sims and Burton Jesse Hendrick		hz	
@@ -233,7 +233,7 @@ lets-read/3bf766f3-8043-4ee0-80e0-557ca1fc733f	Ammachi's Amazing Machines	Let’
 12736	Masters of the English Novel: A Study of Principles and Personalities	Richard Burton			
 78571	A mission to Gelele, King of Dahome, Vol. 2 (of 2)	Richard Francis Burton			
 35926	The Girl from Alsace	Burton Egbert Stevenson		+!hlz	
-69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		t	
+69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		It	
 76584	Lefty o' the Blue Stockings	Burt L. Standish		+c	
 35529	The Charm of Ireland	Burton Egbert Stevenson		!t	13
 61558	Frank Merriwell's Strong Arm; Or, Saving an Enemy	Burt L. Standish		+ac	
@@ -319,7 +319,7 @@ lets-read/3bf766f3-8043-4ee0-80e0-557ca1fc733f	Ammachi's Amazing Machines	Let’
 77754	Lefty o' the training camp	Burt L. Standish			
 9057	Unspoken Sermons, Series I., II., and III.	George MacDonald		r	
 26760	Memories of Bethany	John R. Macduff		r	
-41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		h	
+41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		hI	
 697	The Light Princess	George MacDonald		+cfvx	
 9393	A Dish of Orts : Chiefly Papers on the Imagination, and on Shakespeare	George MacDonald		q	
 709	The Princess and Curdie	George MacDonald		+cfx	
@@ -505,7 +505,7 @@ lets-read/3bf766f3-8043-4ee0-80e0-557ca1fc733f	Ammachi's Amazing Machines	Let’
 69183	Langs den Nijl: Herinneringen eener reis in Egypte		nl	t	4
 14063	Reis naar de Nieuwe Hebriden en de Salomons-eilanden	Alfred Hagen	nl	ht	
 46141	Reise in Südamerika. Erster Band.	Ernst Bibra	de	at	
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hIz	3
 66437	Meine Reise um die Welt. Erste Abteilung	Mark Twain	de	tu	
 36813	Kasperle auf Reisen: Eine lustige Geschichte	Josephine Siebe	de	+c	
 15039	Reis in Utah en Arizona	Albert Tissandier	nl	ht	

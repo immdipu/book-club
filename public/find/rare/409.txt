@@ -2,7 +2,7 @@ lets-read/d4e62ce5-cd61-4ddd-aa6c-077b71438da9	Preparing a Bed for My Sister	Let
 lets-read/817a35bb-1e0a-4008-9e5f-82e8a052a749	Under My Bed	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/817a35bb-1e0a-4008-9e5f-82e8a052a749/Under-My-Bed_eng_PORTRAIT_V12024.04.03T180629+0000.pdf	https://letsread-images.hamropatro.com/4R4TyRAae1U6qR_bWsNc49wRNf0=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/5242192b-fb0d-4234-a97b-469d8e34a4cf.jpg
 33538	A Bed of Roses	Walter Lionel George		+	
 39543	A Holiday in Bed, and Other Sketches	J. M. Barrie		u	
-37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfv	6
+37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfIv	6
 34829	The Sick-a-Bed Lady	Eleanor Hallowell Abbott		+!l	
 11156	Buddy and Brighteyes Pigg: Bed Time Stories	Howard Roger Garis		+!cuy	
 76071	Bed-time stories: A collection in verse and in prose			+coy	2
@@ -25,7 +25,7 @@ lets-read/f7b45146-0abe-4fb3-9b78-626590e07ed9	Fly, Eagle, Fly!	Let’s Read		+A
 12112	The Boy Scouts of the Eagle Patrol	John Henry Goldfrap		+ac	
 50493	The Black Eagle; or, Ticonderoga	G. P. R. James		h	
 23373	The Eagle Cliff	R. M. Ballantyne		al	
-12516	The Way of an Eagle	Ethel M. Dell		+ahz	
+12516	The Way of an Eagle	Ethel M. Dell		+ahIz	
 2297	Snow-Bound at Eagle's	Bret Harte		a	
 34677	Red Eagle and the Wars With the Creek Indians of Alabama.	George Cary Eggleston		bhz	
 20515	The Eagle of the Empire: A Story of Waterloo	Cyrus Townsend Brady		+ahz	

@@ -28,7 +28,7 @@ lets-read/02089fe6-1658-43df-a251-8033f923daaa	Polo from Planet Patchy	Let’s R
 43251	Yellow Thunder, Our Little Indian Cousin	Mary Hazelton Blanchard Wade		+c	
 43638	Our Little Swedish Cousin	Claire Martha Coburn		+!c	
 43908	Our Little Siamese Cousin	Mary Hazelton Blanchard Wade		+c	
-41977	Our Little Hindu Cousin	Blanche McManus		c	
+41977	Our Little Hindu Cousin	Blanche McManus		cI	
 46485	Our Little Spanish Cousin	Mary F. Nixon-Roulet		c	
 43252	Tessa, Our Little Italian Cousin	Mary Hazelton Blanchard Wade		+c	
 45616	Our Little Czecho-Slovak Cousin	Clara Vostrovsky Winlow		ch	
@@ -278,10 +278,10 @@ lets-read/02089fe6-1658-43df-a251-8033f923daaa	Polo from Planet Patchy	Let’s R
 20864	La foire aux vanités, Tome II	William Makepeace Thackeray	fr		
 19112	La foire aux vanités, Tome I	William Makepeace Thackeray	fr		
 67993	A francia irodalom főirányai	Lytton Strachey	hu		
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 17363	Israël en Égypte: Étude sur un oratorio de G.F. Hændel	Maurice Bouchor	fr	j	
 41476	Notes and Queries, Vol. V, Number 134, May 22, 1852			h	
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 72564	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 134, vol. III, July 24, 1886			h	
 57252	The Indians of the Pike's Peak Region	Irving Howbert		hz	
 59958	La filosofia italiana nelle sue relazioni con la filosofia europea	Bertrando Spaventa	it	hq	

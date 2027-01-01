@@ -200,7 +200,7 @@ lets-read/ffd1e501-9b5a-4654-bf68-02f0fffd0497	How Hen Got Her Cluck	Let’s Rea
 19777	Aids to the Study of the Maya Codices	Cyrus Thomas		h	
 48850	Il codice di Perelà	Aldo Palazzeschi	it	!	
 49914	Cancionero de Lope de Stúñiga: Códice del siglo XV.		es	ho	
-20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hr	
+20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hIr	
 78279	¡Africa!: Comedia en tres actes y en prosa	A. Ferrer i Codina	ca		
 57121	Humility: The Beauty of Holiness	Andrew Murray		qr	
 73975	Soils, their formation, properties, composition, and relations to climate and plant growth in the humid and…	Eugene W. Hilgard		s	9

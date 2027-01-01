@@ -62,7 +62,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 47948	The archæology and prehistoric annals of Scotland	Daniel Wilson		h	9
 38590	The Story of Anna Kingsford and Edward Maitland and of the new Gospel of Interpretation	Edward Maitland		bhqr	
 1167	A Strange Disappearance	Anna Katharine Green		e	
-52896	Life and Travel in India	Anna Harriette Leonowens		ht	
+52896	Life and Travel in India	Anna Harriette Leonowens		hIt	
 75685	Der Skorpion. Band 2	Anna Elisabet Weirauch	de	+!	
 47116	"Their Majesties' Servants." Annals of the English Stage (Volume 1 of 3)	Dr. Doran		dhj	
 38317	Annals of the Bodleian Library, Oxford, A.D. 1598-A.D. 1867	William Dunn Macray		h	
@@ -86,7 +86,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 50380	Annals, Anecdotes and Legends: A Chronicle of Life Assurance	John Francis		hi	
 39704	Annali d'Italia, vol. 1	Lodovico Antonio Muratori	it	h	
 8678	The English Governess at the Siamese Court	Anna Harriette Leonowens		bht	
-36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		s	4
+36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		Is	4
 38681	Practical Basketry	Anna A. Gill		+	
 31681	Hand and Ring	Anna Katharine Green		e	
 5162	Agatha Webb	Anna Katharine Green		e	
@@ -316,7 +316,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 35722	Ontology, or the Theory of Being	P. Coffey		q	
 70749	Cosmic symbolism: Being a discussion and exposition of some recondite and obscure points in the art of the…	Sepharial		qr	7
 15110	Lessons of the War: Being Comments from Week to Week to the Relief of Ladysmith	Spenser Wilkinson		hz	
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		Iy	
 74774	People of the veil: being an account of the habits, organisation and history of the wandering Tuareg tribes…	Francis James Rennell Rodd Rennell of Rodd		!ht	11
 66982	New Century Speaker and Writer: Being a Standard Work on Composition and Oratory	Henry Davenport Northrop		+	5
 37332	A Little Princess: Being the whole story of Sara Crewe now told for the first time	Frances Hodgson Burnett		+c	
@@ -376,7 +376,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 42691	The Joys of Being a Woman, and Other Papers	Winifred Margaretta Kirkland		u	
 53979	The Borzoi 1920: Being a sort of record of five years' publishing	Inc. Alfred A. Knopf		!	
 36962	My attainment of the Pole: being the record of the expedition that first reached the boreal center, 1907-1909…	Frederick Albert Cook		abht	4
-46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!n	
+46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!In	
 51056	The battles of the British Army: being a popular account of all the principal engagements during the last…	Robert Melvin Blackwood		hz	
 44223	Back Home: Being the Narrative of Judge Priest and His People	Irvin S. Cobb			
 56196	The Three Voyages of Captain Cook Round the World. Vol. I. Being the First of the First Voyage.	James Cook		aht	
@@ -397,7 +397,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 10496	Red Masquerade: Being the Story of the Lone Wolf's Daughter	Louis Joseph Vance		e	
 26449	Rambles of an archæologist among old books and in old places: Being papers on art, in relation to archæology…	F. W. Fairholt		j	6
 52310	A Beacon for the Blind: Being a Life of Henry Fawcett, the Blind Postmaster-General	Winifred Holt		bh	
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		hI	
 24586	"The story of my life": (being reminiscences of sixty years' public service in Canada.)	Egerton Ryerson		bhr	4
 71042	Poster advertising: Being a talk on the subject of posting as an advertising medium, with helpful hints and…	George Henry Edward Hawkins		+i	8
 45324	The Young O'Briens: Being an Account of Their Sojourn in London	Margaret Westrup		+c	
@@ -425,7 +425,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 19160	Disturbed Ireland: being the letters written during the winter of 1880-81	Bernard H. Becker		ht	2
 16577	The Business of Being a Woman	Ida M. Tarbell			
 45871	A Fleet in Being: Notes of Two Trips With The Channel Squadron	Rudyard Kipling		t	
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhIqr	
 32337	Belcaro; Being Essays on Sundry Aesthetical Questions	Vernon Lee		j	
 48096	Mr. Punch in Society: Being the Humours of Social Life			u	11
 24450	"Bones": Being Further Adventures in Mr. Commissioner Sanders' Country	Edgar Wallace		au	
@@ -515,7 +515,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 2925	The Conditions of Existence as Affecting the Perpetuation of Living Beings	Thomas Henry Huxley		s	
 18714	Abe and Mawruss: Being Further Adventures of Potash and Perlmutter	Montague Glass		+u	
 52146	The Juvenile Bible: Being a brief concordance of the Holy Scriptures, in verse.			+cor	
-49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhz	
+49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhIz	
 65233	What the Judge Saw: Being Twenty-Five Years in Manchester by One Who Has Done It	Edward Abbott Parry		b	
 78583	Utopia yarn book: Being a practical treatise on knitting and crocheting	Elsa Schappel Barsaloux			18
 39777	Cowboy life on the sidetrack: being an extremely humorous and sarcastic story of the trials and tribulations…	Frank Benton		u	
@@ -615,7 +615,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 47534	The Posthumous Papers of the Pickwick Club, v. 1 (of 2)	Charles Dickens		u	3
 53867	Lira Póstuma	Rubén Darío	es	o	
 19756	La réforme postale en France	François-Guillaume Barrillon	fr	h	
-45092	The Post Office of India and Its Story	Geoffrey Clarke		h	
+45092	The Post Office of India and Its Story	Geoffrey Clarke		hI	
 55673	List of post offices in Canada, with the names of the postmasters ... 1872	Canada. Post Office Department		+h	
 59390	The Life of Sir Rowland Hill and the History of Penny Postage, Vol. 1 (of 2)	Rowland Hill and George Birkbeck Norman Hill		bh	
 59857	The Evening Post: A Century of Journalism	Allan Nevins		!h	

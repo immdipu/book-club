@@ -10,7 +10,7 @@ lets-read/bfc4be44-2f1c-4e95-a3a1-c21e0a12748f	My Trip to the Market	Let’s Rea
 1213	The Man That Corrupted Hadleyburg	Mark Twain			
 3251	The Man That Corrupted Hadleyburg, and Other Stories	Mark Twain			
 19987	Chapters from My Autobiography	Mark Twain		bu	
-55593	Travels in Peru and India	Clements R. Markham		hst	4
+55593	Travels in Peru and India	Clements R. Markham		hIst	4
 38658	Self-instructor in the art of hair work, dressing hair, making curls, switches, braids, and hair jewelry of…	Mark Campbell		+	17
 7193	The Adventures of Tom Sawyer, Part 1.	Mark Twain		a	2
 62636	To the Person Sitting in Darkness	Mark Twain			
@@ -179,7 +179,7 @@ lets-read/bfc4be44-2f1c-4e95-a3a1-c21e0a12748f	My Trip to the Market	Let’s Rea
 5813	Following the Equator: A Journey Around the World. Part 6	Mark Twain		tu	
 52776	X Marks the Pedwalk	Fritz Leiber		!x	
 7161	The Prince and the Pauper, Part 8.	Mark Twain		h	3
-7169	Mârkandeya Purâna, Books VII and VIII			+frv	
+7169	Mârkandeya Purâna, Books VII and VIII			+fIrv	
 40428	A Sermon, Delivered Before His Excellency Edward Everett, Governor, His Honor George Hull, Lieutenant…	Mark Hopkins		hqr	
 5823	The Gilded Age, Part 6.	Mark Twain and Charles Dudley Warner			
 74847	Tide marks: being some records of a journey to the beaches of the Moluccas and the forest of Malaya in 1923	H. M. Tomlinson		!t	2
@@ -499,7 +499,7 @@ lets-read/44d1fefd-9919-4d96-8b87-fbb344fd8625	Phoe Tar Lay Is Smiling Now	Let�
 30285	How I Filmed the War	Geoffrey H. Malins		+bhz	11
 43984	Chaucer for Children: A Golden Key	Geoffrey Chaucer		c	6
 60542	Geofroy Tory	Auguste Bernard		bhj	7
-45092	The Post Office of India and Its Story	Geoffrey Clarke		h	
+45092	The Post Office of India and Its Story	Geoffrey Clarke		hI	
 7490	Dryden's Palamon and Arcite	John Dryden and Geoffrey Chaucer		o	
 62295	Mary Lee	Geoffrey Dennis		+!l	
 47461	Dalle Novelle di Canterbury	Geoffrey Chaucer	it	y	

@@ -20,7 +20,7 @@ lets-read/423e53c1-d628-4f34-b15e-d43911eacbd9	A Very Green Day	Let’s Read		+A
 29404	The Very Small Person	Annie Hamilton Donnell		+c	
 67035	Stop in Time: A word in season, from a faithful friend, on a very serious subject				
 34545	Dr. Rumsey's patient: a very strange story	L. T. Meade and Clifford Halifax		+l	
-28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ah	
+28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ahI	
 31612	The Very Secret Agent	Mari Wolf		+x	
 77801	Willie and Lucy at the sea-side: For very little children	Agnes Giberne			
 31586	The Very Black	Dean Evans		+!lx	
@@ -120,7 +120,7 @@ lets-read/a540fc50-d0bf-4446-9c1e-893bb3ddbbfd	The Writer and Philanthropist: Na
 62265	A First Book in Writing English	Edwin Herbert Lewis			
 26557	If you don't write fiction	Charles Phelps Cushing		!	
 2656	The Papers and Writings of Abraham Lincoln — Volume 4: The Lincoln-Douglas Debates	Abraham Lincoln		h	
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 46622	Sheppard Lee, Written by Himself. Vol. 2 (of 2)	Robert Montgomery Bird			
 39843	Women of History: Selected from the Writings of Standard Authors			bh	
 44815	Writing and Drawing Made Easy, Amusing and Instructive	William Chinnery		cj	4
@@ -332,7 +332,7 @@ lets-read/a540fc50-d0bf-4446-9c1e-893bb3ddbbfd	The Writer and Philanthropist: Na
 44700	Holinshed's Chronicles, vol. 1 of 6, complete: England, geography and early history to 1066	Raphael Holinshed and William Harrison		h	
 73069	A history of the Peninsular War, Vol. 6, September 1, 1812-August 5, 1813: The siege of Burgos, the retreat…	Charles Oman		hz	4
 42240	The Paston Letters, A.D. 1422-1509. Volume 6 (of 6), Part 1 (Letters, Chronological Table)			h	
-42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h	3
+42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		hI	3
 51802	Mémoires touchant la vie et les écrits de Marie de Rabutin-Chantal, (3/6)	C. A. Walckenaer	fr	bh	
 3445	Supplemental Nights to the Book of the Thousand and One Nights — Volume 1 (of 6)			afvy	
 3449	Supplemental Nights to the Book of the Thousand and One Nights — Volume 5 (of 6)			afv	

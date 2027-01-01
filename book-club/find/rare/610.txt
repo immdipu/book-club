@@ -198,8 +198,8 @@ lets-read/d09e12ae-47a1-41bb-9fa2-59e5acb4ef43	What Type Of Teeth?	Let’s Read	
 12971	The Man in Lonely Land	Kate Langley Bosher		+l	
 70324	The lonely plough	Constance Holme		+	
 17227	Rod of the Lone Patrol	H. A. Cody		+ac	
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
-12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfv	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
+12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfIv	
 31509	Obras Completas de Luis de Camões, Tomo II	Luís de Camões	pt	bo	
 37192	Obras Completas de Luis de Camões, Tomo III	Luís de Camões	pt	o	
 73500	Obras dramáticas de Eurípides (1 de 3)	Euripides	es	dfv	

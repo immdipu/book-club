@@ -12,7 +12,7 @@ lets-read/291ee293-36a0-48b1-8b44-706a3dd04f92	The Plan of the Cunning Fox	Letâ€
 52032	A Dissertation on the Books of Origen against Celsus	Francis Cunningham		hqr	
 47930	Brought Forward	R. B. Cunninghame Graham		hz	
 52426	Substance of a Sermon on the Bible Society	Francis Cunningham		hr	
-41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hl	
+41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hIl	
 44966	Craft Gilds	W. Cunningham		h	
 52265	Observations on an Anonymous Pamphlet, Which Has Been Distributed in Lowestoft, and Its Neighbourhoodâ€¦	Francis Cunningham		hr	
 12099	Memories of Jane Cunningham Croly, "Jenny June"	Woman's Press Club of New York City		bh	
@@ -27,7 +27,7 @@ lets-read/291ee293-36a0-48b1-8b44-706a3dd04f92	The Plan of the Cunning Fox	Letâ€
 61271	The Man Who Flew	Charles D. Cunningham		exy	
 78442	Mountain men	Eugene Cunningham		!	
 lets-read/a64e5fe7-bd64-4466-a674-053052a89858	My Friendâ€™s Palm Plantation	Letâ€™s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/a64e5fe7-bd64-4466-a674-053052a89858/Gula-Merah-Tobalo_eng_PORTRAIT_V12024.04.03T205322+0000.pdf	https://letsread-images.hamropatro.com/gmPEd2_bQoytDunsCwJdFDR7OTs=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/73b5b0e5-8d6c-4e0b-9377-bfffdca1a9f9.jpg
-52523	Indian Palmistry	J. B. Dale		r	
+52523	Indian Palmistry	J. B. Dale		Ir	
 46906	Palmer's Journal of Travels Over the Rocky Mountains, 1845-1846	Joel Palmer		abht	
 25084	Bell's Cathedrals: The Cathedral Church of Rochester	G. H. Palmer		hj	15
 24683	Nan Sherwood at Palm Beach; or, Strange adventures among the orange groves	Annie Roe Carr		+ac	

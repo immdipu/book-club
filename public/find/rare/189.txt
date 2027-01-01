@@ -77,7 +77,7 @@ lets-read/ffd1e501-9b5a-4654-bf68-02f0fffd0497	How Hen Got Her Cluck	Let’s Rea
 22778	The Remarkable Adventures of an Old Woman and Her Pig			cou	
 60135	Mexico and Her People of To-day	Nevin O. Winter		h	4
 3693	Louisa of Prussia and Her Times: A Historical Novel	L. Mühlbach		h	
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 48357	Elsie and Her Loved Ones	Martha Finley		ac	
 50427	The Nine Days' Queen, Lady Jane Grey, and Her Times	Richard Davey		bh	
 2778	Jewel: A Chapter in Her Life	Clara Louise Burnham		+	
@@ -275,7 +275,7 @@ lets-read/ffd1e501-9b5a-4654-bf68-02f0fffd0497	How Hen Got Her Cluck	Let’s Rea
 67928	The Cruise of the Royal Mail Steamer Dunottar Castle Round Scotland on Her Trial Trip	Walter Scott Dalgleish		t	4
 70446	Olivia: or, It was for her sake	Charles Garvice		+l	
 12584	Phebe, Her Profession	Anna Chapin Ray		+	
-75402	Her own people	B. M. Croker		+l	
+75402	Her own people	B. M. Croker		+Il	
 9635	The End of Her Honeymoon	Marie Belloc Lowndes		e	
 18682	A Declaration of the Causes, which mooved the chiefe Commanders of the Nauie of her most excellent Maiestie…	England and Wales. Sovereign		hz	
 65012	Disappeared From Her Home: A Novel	Catherine Louisa Pirkis		e	

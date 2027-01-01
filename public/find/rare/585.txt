@@ -149,7 +149,7 @@
 22004	The Genius	Margaret Horton Potter		h	
 73165	The House of de Mailly: A romance	Margaret Horton Potter		+hl	2
 65193	The Frozen North: An Account of Arctic Exploration for Use in Schools	Edith Horton		cht	13
-69721	The flame-gatherers	Margaret Horton Potter		h	
+69721	The flame-gatherers	Margaret Horton Potter		hI	
 56616	The Canadian Horticulturist, Volume I			n	
 16312	Patnubay nang Cabataan ó Talinhagang Buhay ni Eliseo at ni Hortensio	Joaquín Tuason	tl		
 70568	Debating for boys	William Horton Foster		c	

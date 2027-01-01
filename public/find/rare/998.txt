@@ -411,7 +411,7 @@
 26896	Notes and Queries, Number 76, April 12, 1851			h	
 72457	Blackwood's Edinburgh magazine, Vol. 75, No. 462, April 1854			hz	
 72611	Black April	Julia Peterkin		+!	
-66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae	
+66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+aeI	
 9549	Punchinello, Volume 1, No. 03, April 16, 1870			u	
 55202	The Irish Penny Journal, Vol. 1 No. 43, April 24, 1841			fhvy	
 15452	The Great Round World And What Is Going On In It, Vol. 1, No. 22, April 8, 1897			h	
@@ -420,7 +420,7 @@
 71186	The magazine of history with notes and queries, Vol. I, No. 4, April 1905			ho	
 12781	The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 485, April 16, 1831			ht	
 59329	Birthright	April Smith		+x	
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 28126	The Christian Foundation, Or, Scientific and Religious Journal, April, 1880			qr	
 23032	Punch, or the London Charivari, Vol. 146, April 8, 1914			u	4
 11525	The Atlantic Monthly, Volume 03, No. 18, April, 1859			h	
@@ -494,7 +494,7 @@
 40607	Excuse Me!	Rupert Hughes		+lu	
 31394	A Week's Tramp in Dickens-Land	William R. Hughes		t	6
 18959	A Journal From Our Legation in Belgium	Hugh Gibson		bh	11
-71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt	6
+71505	Through India and Burmah with pen and brush	A. Hugh Fisher		Ijt	6
 52481	Life of St. Rita of Cascia, O.S.A.	R. Hugh Connolly		bhr	
 70070	Prose remains of Arthur Hugh Clough, with a selection from his letters and a memoir	Arthur Hugh Clough		b	
 45070	Bobbie Bubbles	E. Hugh Sherwood and Maud Gridley Budlong		+acx	18
@@ -602,7 +602,7 @@
 16662	Bad Hugh	Mary Jane Holmes			
 72209	A biographical memoir of the late Dr. Walter Oudney, Captain Hugh Clapperton, both of the Royal Navy, and…	Thomas Nelson		abh	
 17039	The Salmon Fishery of Penobscot Bay and River in 1895-96	Hugh M. Smith		s	
-28549	A treatise on foreign teas	Hugh Smith			
+28549	A treatise on foreign teas	Hugh Smith		I	
 75271	Tales of the turf	Hugh S. Fullerton		+y	
 61606	A Mystery Play in Honour of the Nativity of our Lord	Robert Hugh Benson		+dr	
 32908	The Ruined Cities of Zululand	Hugh Mulleneux Walmsley		ah	3
@@ -627,7 +627,7 @@
 16011	The Emigrants Of Ahadarra	William Carleton			
 11585	The Young Emigrants; Madelaine Tube; the Boy and the Book; and Crystal Palace	Susan Anne Livingston Ridley Sedgwick		ac	
 47058	Le notti degli emigrati a Londra	Ferdinando Petruccelli della Gattina	it	h	
-32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bh	5
+32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bhI	5
 29125	Brief Reflections relative to the Emigrant French Clergy	Fanny Burney		h	
 15307	The Narrative of Gordon Sellar Who Emigrated to Canada in 1825	Gordon Sellar		bh	
 19113	The Emigrant Trail	Geraldine Bonner		+h	

@@ -20,7 +20,7 @@
 16035	The Food of the Gods	Brandon Head		hk	4
 17854	The Sport of the Gods	Paul Laurence Dunbar		+	
 49696	The Gods of the North: an epic poem	Adam Oehlenschläger		fov	
-22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhrv	
+22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhIrv	
 41994	Money: Thoughts for God's Stewards	Andrew Murray		r	
 42664	Gods of the North	Robert E. Howard		+fvxy	
 4539	Back to God's Country and Other Stories	James Oliver Curwood		+ay	
@@ -62,7 +62,7 @@
 38472	The Money Gods	Ellery H. Clark			
 62915	And the Gods Laughed	Fredric Brown		+!x	
 30225	Many Gods	Cale Young Rice		+oqr	
-5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a	
+5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+aI	
 64330	Where the Gods Decide	James McKimmey		+!x	
 63795	The Shadow-Gods	Bill Garson		+!xz	
 67165	In the Garden of the Gods	William MacLeod Raine		al	
@@ -213,7 +213,7 @@
 64751	Fráter György: Történelmi regény (2. rész)	Mór Jókai	hu	h	
 57519	A fekete vér; Lenczi fráter	Mór Jókai	hu	h	
 48382	Five Years' Explorations at Thebes	George Edward Stanhope Molyneux Herbert Carnarvon and Howard Carter		h	43
-39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		t	8
+39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		It	8
 73205	Indianerleben: El gran Chaco (Südamerika)	Erland Nordenskiöld	de	ht	29
 49508	Arrows of the Chace, vol. 1/2	John Ruskin		j	
 64432	Anguish Languish	Howard L. Chace		!fouy	

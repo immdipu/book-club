@@ -73,14 +73,14 @@ lets-read/cca1b6e4-b186-41da-bb59-5d38785080bc	When Choppy Lost His Bark	Let’s
 2062	All for Love; Or, The World Well Lost: A Tragedy	John Dryden		d	
 38421	A Little Boy Lost	W. H. Hudson		a	2
 45071	The Lost Army	Thomas Wallace Knox		h	17
-12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfv	
+12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfIv	
 43975	The Lost Cabin Mine	Frederick Niven		+a	
 65636	A Lost Lady	Willa Cather		+	
 783	The Lost City	Jos. E. Badger		ax	
 44951	The Motor Boys in Strange Waters; or, Lost in a Floating Forest	Clarence Young		+ac	
 24500	Shakespeare's Lost Years in London, 1586-1592	Arthur Acheson		bh	
 10545	The Sea Lions; Or, The Lost Sealers	James Fenimore Cooper		ah	
-36975	The Lost Heir	G. A. Henty		ah	
+36975	The Lost Heir	G. A. Henty		ahI	
 42228	Camp Fire Yarns of the Lost Legion	G. Hamilton-Browne		abhz	
 24621	The American family Robinson: or, The adventures of a family lost in the great desert of the West.	D. W. Belisle		ah	
 4506	Lost in the Fog	James De Mille		ac	
@@ -297,7 +297,7 @@ lets-read/812e3d78-14d5-4826-9a72-692ef207753b	Grandson Wants to Draw	Let’s Re
 65259	Early English Water-Colour Drawings of the Great Masters	A. J. Finberg		j	9
 68989	Catalogue of a collection of early drawings and pictures of London: With some contemporary furniture	Burlington Fine Arts Club		hj	8
 64316	Drawings of David Cox	A. J. Finberg		bj	11
-34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ah	
+34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ahI	
 54590	Talk of Uncle George to His Nephew about Draw Poker	Uncle George			
 32781	Blackboard drawing	Frederick Whitney		j	5
 68118	Correlated courses in woodwork and mechanical drawing	Ira Samuel Griffith			15

@@ -197,7 +197,7 @@ lets-read/f37958ad-b197-428e-8ab0-1d5c1290e506	The Jealous Cloud	Let’s Read		+
 51320	Break a Leg	Jim Harmon		!x	
 78411	A warrior who fought Custer	Wooden Leg			2
 49671	Honest Wullie; and Effie Patterson's Story	Lydia L. Rouse			
-23341	De monumenten van den Girnar	Delphine Menant	nl	ht	
+23341	De monumenten van den Girnar	Delphine Menant	nl	hIt	
 15952	Die Prinzessin Girnara: Weltspiel und Legende	Jakob Wassermann	de	+dfv	
 71880	Pinocchio under the sea	Gemma Mongiardini-Rembadi		+!ac	3
 46922	Onnellinen prinssi: Ynnä muita kertomuksia	Oscar Wilde	fi	!cfy	

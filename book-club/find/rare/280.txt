@@ -72,7 +72,7 @@ lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Re
 47186	Model Women	William Anderson		bh	
 32727	Women of Modern France (Illustrated)	Hugo P. Thieme		h	
 55670	Men I'm Not Married To; Women I'm Not Married To	Dorothy Parker and Franklin P. Adams		!ou	
-50346	Women of India	Otto Rothfield		h	
+50346	Women of India	Otto Rothfield		hI	
 40401	Three Little Women's Success: A Story for Girls	Gabrielle E. Jackson		c	
 17159	Women of Modern France	Hugo P. Thieme		h	
 9915	An Appeal to the Christian Women of the South	Angelina Emily Grimké		hr	
@@ -113,7 +113,7 @@ lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Re
 30207	Men, Women, and Gods; and Other Lectures	Helen H. Gardener		qr	
 50958	Representative Women of Deseret: A Book of Biographical Sketches	Augusta Joyce Crocheron		bhr	
 38783	Women of Achievement	Benjamin Griffith Brawley		bh	
-78894	The education of the women of India	Minna G. Cowan			4
+78894	The education of the women of India	Minna G. Cowan		I	4
 13238	Six Women	Victoria Cross			
 40220	How women should ride	C. De Hurst			
 22058	Cornelius O'Dowd Upon Men And Women And Other Things In General	Charles Lever		u	
@@ -143,7 +143,7 @@ lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Re
 68759	The economic position of women	Academy of Political Science in the City of New York		hi	
 76398	Women: an inquiry	Willa Muir		!q	
 3164	Women in the Life of Balzac	Juanita Helm Floyd		!b	
-69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy	4
+69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fIvy	4
 58956	The woman and the car: a chatty little handbook for all women who motor or who want to motor	Dorothy Levitt			5
 35511	Working Women of Japan	Sidney Lewis Gulick		h	
 69021	Women and economic evolution: or, The effects of industrial changes upon the status of women	Theresa Schmid McMahon		!hi	
@@ -218,7 +218,7 @@ lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Re
 68623	Educated working women: Essays on the economic position of women workers in the middle classes	Clara E. Collet		h	
 71406	The history of the condition of women in various ages and nations: Vol. 1 (of 2), Comprising the women of Asia…	Lydia Maria Child		h	
 71527	14000 miles, a carriage and two women	Frances S. Howe		t	
-71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji			
+71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji		I	
 70613	A reply to "The affectionate and Christian address of many thousands of women of Great Britain and Ireland, to…	Harriet Beecher Stowe		h	
 36781	Household Administration, Its Place in the Higher Education of Women				
 69085	Women in white raiment	John Lemley		hr	2
@@ -354,7 +354,7 @@ lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Re
 66095	Queen of the Dawn: A Love Tale of Old Egypt	H. Rider Haggard		+ah	
 66528	Joan Haste	H. Rider Haggard			4
 39578	The Broncho Rider Boys on the Wyoming Trail	Frank Fowler		ac	
-10974	A Ride to India across Persia and Baluchistán	Harry De Windt		at	
+10974	A Ride to India across Persia and Baluchistán	Harry De Windt		aIt	
 3723	A Ride Across Palestine	Anthony Trollope		t	
 20405	Grace Harlowe's Overland Riders Among the Kentucky Mountaineers	Josephine Chase		+a	
 26006	A Girl's Ride in Iceland	Mrs. Alec-Tweedie		at	8
@@ -449,7 +449,7 @@ lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Re
 46592	Center Rush Rowland	Ralph Henry Barbour		+cu	
 58860	Medical Inquiries and Observations, Vol. 2	Benjamin Rush		p	
 58859	Medical Inquiries and Observations, Vol. 1	Benjamin Rush		h	
-9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+c	
+9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+cI	
 13228	The Life of Jesus of Nazareth: A Study	Rush Rhees		hr	
 10409	The Crisis of the Naval War	John Rushworth Jellicoe		hz	
 11421	Russell H. Conwell, founder of the Institutional church in America: the work and the man	Agnes Rush Burr		bhr	

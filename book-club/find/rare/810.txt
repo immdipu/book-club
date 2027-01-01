@@ -125,7 +125,7 @@
 59384	The journal of the American-Irish Historical Society, Vol. III, 1900			h	
 6417	A Political and Social History of Modern Europe V.1.	Carlton J. H. Hayes		!h	
 603	Letters of George Borrow to the British and Foreign Bible Society	George Borrow		r	
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		hI	
 49406	The Dawn of the XIXth Century in England: A social sketch of the times	John Ashton		h	5
 1637	Sanitary and Social Lectures and Essays	Charles Kingsley			
 18408	Transactions of the American Society of Civil Engineers, vol. LXVIII, Sept. 1910	George C. Clarke			
@@ -174,7 +174,7 @@
 30538	New worlds for old: A plain account of modern socialism	H. G. Wells			
 57157	Heroines of French Society	Mrs. Bearne		bh	4
 30295	The Social Work of the Salvation Army	Edwin Gifford Lamb		h	
-78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		f	7
+78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		fI	7
 5255	The Book of Good Manners; a Guide to Polite Usage for All Social Functions	Walter Cox Green			
 47508	Wasps, Social and Solitary	George W. Peckham and E. G. Peckham		ns	
 44894	Social Life in England Through the Centuries	H. R. Wilton Hall		h	5
@@ -262,7 +262,7 @@
 49545	Social Work; Essays on the Meeting Ground of Doctor and Social Worker	Richard C. Cabot			
 5624	The Inhumanity of Socialism	Edward F. Adams		i	
 34679	Jonathan and His Continent: Rambles Through American Society	Max O'Rell and Jack Allyn		tu	
-41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hl	
+41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hIl	
 71418	The place of the individual in society	Emma Goldman		q	
 58794	The Englishwoman in Russia: impressions of the society and manners of the Russians at home	A lady		ht	
 71974	The reformation in Poland: Some social and economic aspects	Paul Fox		!h	
@@ -474,7 +474,7 @@
 40967	The Trial of Jesus from a Lawyer's Standpoint, Vol. 2 (of 2)	Walter M. Chandler		h	
 47644	A Year in Europe	Walter W. Moore		t	2
 1461	A Legend of Montrose	Walter Scott		h	4
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 6943	The Heart of Mid-Lothian, Volume 2	Walter Scott		h	
 37231	Supernatural Religion, Vol. 1 (of 3)	Walter Richard Cassels		hqr	
 45734	The Chaplain of the Fleet	Walter Besant and James Rice		a	
@@ -674,27 +674,27 @@
 75293	The war drama of the Eagles: Napoleon's standard-bearers on the battlefield in victory and defeat from…	Edward Fraser		hz	6
 53969	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. III)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
 70408	Napoleon's British visitors and captives, 1801-1815	John Goldworth Alger		hz	
-45456	History of Julius Cæsar, Vol. 1 of 2	Emperor of the French Napoleon III		h	2
-12893	Œuvres de Napoléon Bonaparte, Tome III.	Emperor of the French Napoleon I	fr	hz	
+45456	History of Julius Cæsar, Vol. 1 of 2	Napoleon III		h	2
+12893	Œuvres de Napoléon Bonaparte, Tome III.	Napoleon I	fr	hz	
 41220	Military Career of Napoleon the Great	Montgomery B. Gibbs		hz	3
-12230	Œuvres de Napoléon Bonaparte, Tome I.	Emperor of the French Napoleon I	fr	bhz	
+12230	Œuvres de Napoléon Bonaparte, Tome I.	Napoleon I	fr	bhz	
 24360	The Life of Napoleon Bonaparte. Vol. 1 (of 4)	William Milligan Sloane		bhz	
 20580	Napoleon the Little	Victor Hugo		h	
 43334	Jack Hardy: A Story of English Smugglers in the Days of Napoleon	Herbert Strang		+ah	
-12782	Œuvres de Napoléon Bonaparte, Tome II.	Emperor of the French Napoleon I	fr	bhz	
+12782	Œuvres de Napoléon Bonaparte, Tome II.	Napoleon I	fr	bhz	
 50910	The Story of Napoleon	Harold Wheeler		bhz	
 52741	How to tell fortunes: containing Napoleon's Oraculum and the key to work it; also tells fortunes by cards…	Aaron A. Warford		r	
 55153	Memoirs of General Count Rapp, first aide-de-camp to Napoleon	Jean Rapp		bhz	
 28176	Mémoires de Constant, premier valet de chambre de l'empereur, sur la vie privée de Napoléon, sa famille et sa…	Louis Constant Wairy	fr	bh	
 31026	The Life of Napoleon Bonaparte. Vol. 2 (of 4)	William Milligan Sloane		bhz	3
 47925	Pomander Walk	Louis Napoleon Parker		+l	
-45532	History of Julius Cæsar, Vol. 2 of 2	Emperor of the French Napoleon III		hz	
+45532	History of Julius Cæsar, Vol. 2 of 2	Napoleon III		hz	
 7973	Napoleon's Campaign in Russia, Anno 1812; Medico-Historical	Achilles Rose		hz	
 55131	The Camp-fires of Napoleon	Henry C. Watson		hz	10
 3551	Memoirs of Napoleon Bonaparte — Volume 01	Louis Antoine Fauvelet de Bourrienne		bh	
 28934	The Surrender of Napoleon	Frederick Lewis Maitland		bh	
 17579	The History of Napoleon Buonaparte	J. G. Lockhart		bhz	
-13192	Œuvres de Napoléon Bonaparte, Tome IV.	Emperor of the French Napoleon I	fr	bhz	
+13192	Œuvres de Napoléon Bonaparte, Tome IV.	Napoleon I	fr	bhz	
 51418	"1812": Napoleon I in Russia	Vasilïĭ Vasilʹevich Vereshchagin		hz	2
 72805	Napoléon intime	Arthur Lévy	fr	bh	
 34838	The Life of Napoleon Bonaparte. Vol. 4 (of 4)	William Milligan Sloane		bhz	2
@@ -705,15 +705,15 @@
 12019	Queen Hortense: A Life Picture of the Napoleonic Era	L. Mühlbach		bh	
 74216	La pénétration saharienne (1830-1906)	Augustin Bernard and Napoléon Lacroix	fr	h	3
 46860	O Napoleão de Notting Hill	G. K. Chesterton	pt	ux	
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
-19700	Tendresses impériales	Emperor of the French Napoleon I	fr	+bh	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
+19700	Tendresses impériales	Napoleon I	fr	+bh	
 69585	Napoleon and his court	C. S. Forester		!bh	
 9479	The Boy Life of Napoleon, Afterwards Emperor of the French	Eugénie Foa		+bh	3
 39340	The Surprising Adventures of Sir Toady Lion with Those of General Napoleon Smith	S. R. Crockett		aclu	3
 4226	Empress Josephine: An Historical Sketch of the Days of Napoleon	L. Mühlbach		bh	
 24718	Memoirs of the Private Life, Return, and Reign of Napoleon in 1815, Vol. II	Pierre Alexandre Édouard Fleury de Chaboulon		h	
 20507	Histoire de Napoléon et de la Grande-Armée pendant l'année 1812. Tome II	Philippe-Paul Ségur	fr	hz	
-13475	Œuvres de Napoléon Bonaparte, Tome V.	Emperor of the French Napoleon I	fr	bhz	
+13475	Œuvres de Napoléon Bonaparte, Tome V.	Napoleon I	fr	bhz	
 14290	The Life of Napoleon I (Volume 2 of 2)	J. Holland Rose		bhz	
 3554	Memoirs of Napoleon Bonaparte — Volume 04	Louis Antoine Fauvelet de Bourrienne		bhz	
 19562	Napoleon and the Queen of Prussia	L. Mühlbach		h	4
@@ -892,13 +892,13 @@
 54895	Limbo	Aldous Huxley		!	
 37179	Limbo, and Other Essays; To which is now added Ariadne in Mantua	Vernon Lee			
 55739	Artificial Limbs	Auguste Broca and Charles Ducroquet			5
-40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		h	
+40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		hI	
 44089	A dissertation on the inutility of the amputation of limbs	Johann Ulrich Bilguer		hz	
 4907	Moths of the Limberlost: A Book About Limberlost Cabin	Gene Stratton-Porter		n	
 28886	The Hickory Limb	Parker Fillmore		+c	
 65734	Limberlostin vartija: Luonnonromaani	Gene Stratton-Porter	fi	!a	
 65975	The Making of a Man: Being a Description of Artificial Limbs and How They May Be Adopted by Those Who Have…	George R. Fuller Co.			
-6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	h	
+6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	hI	
 54815	Yankee Boys in Japan; Or, The Young Merchants of Yokohama	Henry Harrison Lewis		+ah	
 44606	Wood Engraving	R. J. Beedham		!j	3
 15211	Some Broken Twigs	Clara Frances McKee Beede		+o	

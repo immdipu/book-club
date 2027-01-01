@@ -21,19 +21,19 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 62509	Russian Folk-Tales	A. N. Afanas'ev		+fv	
 28099	Wigwam Evenings: Sioux Folk Tales Retold	Charles A. Eastman and Elaine Goodale Eastman		cfv	
 59884	Spiritual Folk-Songs of Early America			hjr	14
-6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fv	
+6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fIv	
 12851	Folk Tales from the Russian	Verra Xenophontovna Kalamatiano de Blumenthal		cfv	2
 46650	Bayou Folk	Kate Chopin		+y	
 12545	Traditions of the Tinguian: a Study in Philippine Folk-Lore	Fay-Cooper Cole		+!fv	
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		fIrv	
 55025	Celtic Folklore: Welsh and Manx (Volume 1 of 2)	John Rhys		fv	
-11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fv	
+11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fIv	
 62806	Kåtornas folk	Ester Blenda Nordström	sv		
-56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fv	
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fIv	
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 20096	Welsh Folk-Lore	Elias Owen		fv	
 46944	The Golden Maiden, and other folk tales and fairy stories told in Armenia	A. G. Seklemian		fvy	
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
 37884	Folk-Tales of the Khasis	Mrs. Rafy		fv	
 39934	Traditions, Superstitions and Folk-lore	Charles Hardwick		fhv	
 10118	The Folk-lore of Plants	T. F. Thiselton-Dyer		fnv	
@@ -89,7 +89,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 15164	Folk Tales Every Child Should Know			+cfv	
 39408	The Grateful Dead: The History of a Folk Story	Gordon Hall Gerould		fv	
 54637	Cornish Feasts and Folk-lore	M. A. Courtney		fhkv	
-35060	Santal folk tales	A. Campbell		+fv	
+35060	Santal folk tales	A. Campbell		+fIv	
 45301	Mother Goose for Grown Folks	A. D. T. Whitney		+ou	9
 27467	Stories to read or tell from fairy tales and folklore			+cfvy	
 29672	Cossack Fairy Tales and Folk Tales			+fv	
@@ -113,7 +113,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 49249	Folk-Lore and Legends: Russian and Polish			+fv	
 45321	Serbian Folk-lore			+fv	
 67576	Thistledown: A Book of Scotch Humour, Character, Folk-lore, Story & Anecdote	Robert Ford		fuv	
-58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fvy	
+58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fIvy	
 52231	Little Folks' Christmas Stories and Plays			+cdy	
 36222	Essays in the Study of Folk-Songs (1886)	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		fv	
 30109	The Russian Garland, Being Russian Folk Tales			cfv	
@@ -147,7 +147,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 39431	Young Folks' Bible in Words of Easy Reading	Josephine Pollard		+cr	11
 61813	Folklore of Wells: Being a Study of Water-Worship in East and West	Rustom Pestonji Masani		!frv	
 71656	The home-life of Borneo head-hunters: Its festivals and folk-lore	William Henry Furness		fv	7
-46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!n	
+46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!In	
 37187	Ulster Folklore	Elizabeth Andrews		fv	
 11257	Little Folks Astray	Sophie May		+c	
 60782	Beside the Fire: A collection of Irish Gaelic folk stories			+fv	
@@ -187,7 +187,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 66411	Samantha Among the Colored Folks: "My Ideas on the Race Problem"	Marietta Holley		+	13
 53299	A Christmas Hamper: A Volume of Pictures and Stories for Little Folks			+cy	3
 59955	Blue-beard: A Contribution to History and Folk-lore	Thomas Wilson		bfhv	
-76982	Folk tales of Sind and Guzarat	C. A. Kincaid		frv	
+76982	Folk tales of Sind and Guzarat	C. A. Kincaid		fIrv	
 17997	Contribution to Passamaquoddy Folk-Lore	Jesse Walter Fewkes		fhv	
 1927	Elinor Wyllys; Or, The Young Folk of Longbridge: A Tale. Volume 1	Susan Fenimore Cooper			
 20697	Prairie Folks	Hamlin Garland		+y	
@@ -359,7 +359,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 73669	Kijkjes in het dierenleven: Schetsen uit het leven der dieren in de wildernis, hun natuurlijke aanleg en wat…	William J. Long	nl	!nt	2
 65829	Bogoriana: Roman uit Indië	Annie Foore	nl	h	
 47812	Guustje en Zieneken: Schetsen uit het boerenleven	Cyriel Buysse	nl		
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 45943	Uit Oost en West: verklaring van eenige uitheemsche woorden	Pieter Johannes Veth	nl		
 48109	De koraal-eilanden: fragment uit het dagboek van een natuuronderzoeker	Charles Darwin	nl	st	
 24481	Schetsen uit Napels en Omgeving	G. J. de Groot	nl	t	
@@ -381,7 +381,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 32180	Een acht en twintigtal voorwerpen uit de natuurlijke geschiedenis, geschikt voor rederijkers- &…	Gerlacus Ribbius	nl	nou	
 65697	De pelsjagers van de Arkansas: Tafereelen uit de wouden en prairien van Amerika	Gustave Aimard	nl	ah	
 33284	De Zwervers van het Groote Leger: Historisch verhaal uit het tijdperk 1810-1813	Piet Visser	nl	h	3
-18098	Schetsen uit de Indische Vorstenlanden	Louis Rousselet	nl	ht	2
+18098	Schetsen uit de Indische Vorstenlanden	Louis Rousselet	nl	hIt	2
 71959	Lord Lister No. 0116: Een drama uit de groote wereld	Theo von Blankensee and Kurt Matull	nl	e	
 32306	Vergif: Een Roman uit het Noorsch	Alexander Lange Kielland	nl		
 29590	Uit Sowjet-Rusland: Beelden en beschouwingen	Henriette Roland Holst-Van der Schalk	nl	ht	

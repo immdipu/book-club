@@ -288,7 +288,7 @@
 77401	Holbein's "Ambassadors", the picture and the men: an historical study	Mary F. S. Hervey			2
 16064	Carolina chansons: legends of the low country	DuBose Heyward and Hervey Allen		o	
 41505	Picture-Work	Walter Lowrie Hervey		r	
-34813	Caravans By Night: A Romance of India	Harry Hervey		al	
+34813	Caravans By Night: A Romance of India	Harry Hervey		aIl	
 24417	The Forest King	Hervey Keyes		ahl	
 37410	Masters of French Music	Arthur Hervey		bj	3
 66131	The Bride of Huitzil—An Aztec Legend	Hervey Allen		fov	
@@ -357,7 +357,7 @@
 66686	Lemmentaistelu: 4-näytöksinen unkarilainen näytelmä	Felix Borg and Mór Jókai	fi	!d	
 78366	Taiteilijan lemmentarina	V. M. Garshin	fi		
 18928	Proefnemingen van de particuliere beweeging der spieren in de kikvorsch	Jan Swammerdam	nl	s	
-33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ah	9
+33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ahI	9
 18133	La cathédrale de Strasbourg pendant la Révolution. (1789-1802)	Rodolphe Reuss	fr	h	
 48739	Kynnyksellä: Runoja	Kössi Kaatra	fi	o	
 38546	Het kaatsspel	Willem Westra	nl	h	3

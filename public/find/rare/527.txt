@@ -210,7 +210,7 @@ lets-read/6a297bbc-c87e-4643-84ee-494948787fcb	The Animals Meeting	Let’s Read	
 3260	A Short History of Wales	Owen Morgan Edwards		h	
 64174	Wireless Telegraph Construction For Amateurs	Alfred Powell Morgan		!	33
 66702	Wireless Telegraphy and Telephony Simply Explained	Alfred Powell Morgan		!	29
-48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hl	
+48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hIl	
 49363	Oakdale Boys in Camp	Morgan Scott		+ac	
 51838	Personal Reminiscences of the War of 1861-5	W. H. Morgan		bhz	
 48277	Ben Stone at Oakdale	Morgan Scott		c	
@@ -230,7 +230,7 @@ lets-read/6a297bbc-c87e-4643-84ee-494948787fcb	The Animals Meeting	Let’s Read	
 50792	The Great Oakdale Mystery	Morgan Scott		+ae	
 63540	Evolution and Adaptation	Thomas Hunt Morgan		s	3
 29786	Raiding with Morgan	Byron A. Dunn		+ah	
-48742	The Missionary: An Indian Tale; vol. I	Sydney Morgan		hl	
+48742	The Missionary: An Indian Tale; vol. I	Sydney Morgan		hIl	
 63345	Lessons in Wireless Telegraphy	Alfred Powell Morgan		!	14
 46293	Germany's Dishonoured Army: Additional records of German atrocities in France	J. H. Morgan		hz	
 41513	The New Boys at Oakdale	Morgan Scott		+c	
@@ -242,7 +242,7 @@ lets-read/6a297bbc-c87e-4643-84ee-494948787fcb	The Animals Meeting	Let’s Read	
 73207	The Morgan trail: a story of Hashknife Hartley	W. C. Tuttle		+!au	
 52679	German Atrocities: An Official Investigation	J. H. Morgan		hz	
 38008	Mated from the Morgue: A Tale of the Second Empire	John Augustus O'Shea			
-48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hl	
+48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hIl	
 67017	First notions of logic (preparatory to the study of geometry)	Augustus De Morgan		mq	
 29534	The Myxomycetes of the Miami Valley, Ohio	A. P. Morgan		s	
 17978	Leaves from a Field Note-Book	J. H. Morgan		bhz	

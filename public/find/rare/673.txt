@@ -34,19 +34,19 @@ lets-read/d1684e59-5570-4dbc-9aca-e1650a114fb6	Disgusting!	Let’s Read		+A		htt
 37431	Pride and Prejudice, a play founded on Jane Austen's novel	Steele MacKaye and Jane Austen		d	
 70034	The stainless steel rat	Harry Harrison		+!eux	
 326	Steep Trails	John Muir		nt	3
-6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fv	
+6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fIv	
 11010	The Spectator, Volume 2.	Joseph Addison and Richard Steele			
 13645	The Tatler, Volume 1	Richard Steele and Joseph Addison			
 34562	John Deere's Steel Plow	Edward C. Kendall		hs	
 55922	Richard Steele	Richard Steele		du	
 27682	The Panchronicon	Harold Steele MacKaye		+x	
-40045	Voices in the Night	Flora Annie Webster Steel			
+40045	Voices in the Night	Flora Annie Webster Steel		I	
 29633	The beginnings of cheap steel	Philip W. Bishop		!h	
 42589	Homestead: A complete history of the struggle of July, 1892, between the Carnegie-Steel Company, Limited, and…	Arthur Gordon Burgoyne		hz	4
 31645	The Tatler, Volume 3	Richard Steele and Joseph Addison		u	
 20282	The Working of Steel	Fred H. Colvin and K. A. Juthe		!s	6
-40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		h	
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
+40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		hI	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
 34229	Steel Traps	A. R. Harding			4
 52684	Cricket	A. G. Steel and R. H. Lyttelton		h	5
 48465	United States Steel: A Corporation with a Soul	Arundel Cotter		hi	3
@@ -65,33 +65,33 @@ lets-read/d1684e59-5570-4dbc-9aca-e1650a114fb6	Disgusting!	Let’s Read		+A		htt
 3318	Days with Sir Roger De Coverley	Joseph Addison and Richard Steele			
 61150	Stair-building and the steel square: A manual of practical instruction in the art of stair-building and…	Fred T. Hodgson and Morris Williams		j	8
 16337	From Capetown to Ladysmith: An Unfinished Record of the South African War	G. W. Steevens		hz	
-40136	The Mercy of the Lord	Flora Annie Webster Steel		h	
-40142	Miss Stuart's Legacy	Flora Annie Webster Steel			
-39832	In the Permanent Way	Flora Annie Webster Steel			
-18307	The Adventures of Akbar	Flora Annie Webster Steel		ach	
+40136	The Mercy of the Lord	Flora Annie Webster Steel		hI	
+40142	Miss Stuart's Legacy	Flora Annie Webster Steel		I	
+39832	In the Permanent Way	Flora Annie Webster Steel		I	
+18307	The Adventures of Akbar	Flora Annie Webster Steel		achI	
 1495	The Golf Course Mystery	Chester K. Steele		+e	
 6986	Hygienic Physiology : with Special Reference to the Use of Alcoholic Drinks and Narcotics	Joel Dorman Steele			
 3677	On Our Selection	Steele Rudd		+u	
 39813	A Sovereign Remedy	Flora Annie Webster Steel		+	
 73090	Non-technical chats on iron and steel, and their application to modern industry	La Verne W. Spring		h	43
 45530	The Secret of Steeple Rocks	Harriet Pyne Grove		+a	
-39794	King-Errant	Flora Annie Webster Steel		h	
-39991	The Hosts of the Lord	Flora Annie Webster Steel		h	
+39794	King-Errant	Flora Annie Webster Steel		hI	
+39991	The Hosts of the Lord	Flora Annie Webster Steel		hI	
 61172	The Steel Flea	N. S. Leskov		fv	
 6434	A Brief History of the United States	Joel Dorman Steele		h	
 54647	Sam Steele's Adventures in Panama	L. Frank Baum		a	
 55597	Sam Steele's Adventures on Land and Sea	L. Frank Baum		ac	
-39795	In the Guardianship of God	Flora Annie Webster Steel			
-39821	From the Five Rivers	Flora Annie Webster Steel			
-39987	The Flower of Forgiveness	Flora Annie Webster Steel			
-39985	The Potter's Thumb	Flora Annie Webster Steel			
+39795	In the Guardianship of God	Flora Annie Webster Steel		I	
+39821	From the Five Rivers	Flora Annie Webster Steel		I	
+39987	The Flower of Forgiveness	Flora Annie Webster Steel		I	
+39985	The Potter's Thumb	Flora Annie Webster Steel		I	
 4633	Philip Steele of the Royal Northwest Mounted Police	James Oliver Curwood		a	
 72648	Better babies and their care	Anna Steese Richardson			
 14096	With Links of Steel; Or, The Peril of the Unknown	Nicholas Carter		+e	
 30218	Joseph the Dreamer	Amy Steedman		+cfrv	
 78753	Web of steel	Cyrus Townsend Brady and Cyrus Townsend Brady		!l	
 9205	Sights from a Steeple (From "Twice Told Tales")	Nathaniel Hawthorne		y	
-39810	A Prince of Dreamers	Flora Annie Webster Steel		+h	
+39810	A Prince of Dreamers	Flora Annie Webster Steel		+hI	
 25486	David the Shepherd Boy	Amy Steedman		+cfrv	
 40141	Red Rowans	Flora Annie Webster Steel		l	
 39807	The Iron Boys in the Steel Mills; or, Beginning Anew in the Cinder Pits	James R. Mears		+a	
@@ -218,7 +218,6 @@ lets-read/d1684e59-5570-4dbc-9aca-e1650a114fb6	Disgusting!	Let’s Read		+A		htt
 21984	Kemps Nine Daies Wonder: Performed in a Daunce from London to Norwich	William Kemp		btu	
 13633	Blackwood's Edinburgh Magazine — Volume 55, No. 342, April, 1844			ah	
 11405	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 342, November 22, 1828			jotu	
-72368	Jnâna Yoga, Part II: Seven Lectures	Swami Vivekananda		qr	
 4294	Tales of Aztlan; The Romance of a Hero of Our Late Spanish-American War, Incidents of Interest from the Life…	George Hartmann		ah	
 24323	Scientific American Supplement, No. 1082, September 26, 1896			js	3
 68578	John Sobieski: Lothian prize essay for 1881	Edward H. R. Tatham		bhz	

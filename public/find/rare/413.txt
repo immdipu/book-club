@@ -74,7 +74,7 @@
 21779	Luiz de Camões marinheiro	Vicente de Almeida de Eça	pt	b	
 65719	La familia de Doctor Pedraza	Vicente Blasco Ibáñez	es		3
 7192	Charles Philip Yorke, Fourth Earl of Hardwicke, Vice-Admiral R.N. — a Memoir	Elizabeth Philippa Biddulph		bhz	
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hIz	3
 19947	Compendio da relaçam, que veyo da India o anno de 1691	Vicente Barbosa	pt	h	
 61438	Sónnica la cortesana: Novela	Vicente Blasco Ibáñez	es	h	
 58746	Memoir of the Life and Services of Vice-Admiral Sir Jahleel Brenton, Baronet, K.C.B.			bhz	

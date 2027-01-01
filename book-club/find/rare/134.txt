@@ -160,7 +160,7 @@ lets-read/f23eb687-50e7-4864-8d81-1ea730557d47	Toto's Trouble	Let’s Read		+A		
 18816	Stand By The Union	Oliver Optic		ahz	
 52978	Stem to Stern; or, building the boat	Oliver Optic		a	
 23351	The Yacht Club; or, The Young Boat-Builder	Oliver Optic		+ac	
-15540	Across India; Or, Live Boys in the Far East	Oliver Optic		ac	
+15540	Across India; Or, Live Boys in the Far East	Oliver Optic		acI	
 51067	Living Too Fast; Or, The Confessions of a Bank Officer	Oliver Optic		+	
 24554	Down South; or, Yacht Adventure in Florida	Oliver Optic		ac	
 24283	Down the River; Or, Buck Bradford and His Tyrants	Oliver Optic		+c	

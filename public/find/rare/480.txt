@@ -98,7 +98,7 @@
 47332	Personal Recollections and Civil War Diary, 1864	Lemuel Abijah Abbott		bhz	
 40660	The Interpreter: A Tale of the War	G. J. Whyte-Melville		h	
 41521	South Africa and the Boer-British War, Volume I	J. Castell Hopkins and Murat Halstead		hz	4
-53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ah	
+53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ahI	
 9104	The Naval War of 1812	Theodore Roosevelt		hz	
 34444	The Story of the Great War, Volume 8			!hz	6
 44190	Boys of the Light Brigade: A Story of Spain and the Peninsular War	Herbert Strang		ah	2
@@ -115,7 +115,7 @@
 55779	To Herat and Cabul: A Story of the First Afghan War	G. A. Henty		ah	
 42655	The Civil War Through the Camera	Henry W. Elson		hz	26
 9887	Essays in War-Time: Further Studies in the Task of Social Hygiene	Havelock Ellis		hq	
-31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fov	
+31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fIov	
 48811	From Makin to Bougainville: Marine Raiders in the Pacific War	Jon T. Hoffman		hz	3
 10446	The Green Flag, and Other Stories of War and Sport	Arthur Conan Doyle		+hyz	
 29333	War Letters of a Public-School Boy	Henry Paul Mainwaring Jones		bhz	

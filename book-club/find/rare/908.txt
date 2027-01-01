@@ -200,7 +200,7 @@
 61886	Behind the veil at the Russian court	Catherine Radziwill		hz	
 33532	The Camp Fire Girls Behind the Lines	Margaret Vandercook		!achz	
 39463	Behind the Veil in Persia and Turkish Arabia	M. E. Hume-Griffith and A. Hume-Griffith		ht	2
-7953	Behind the Bungalow	Edward Hamilton Aitken		hu	14
+7953	Behind the Bungalow	Edward Hamilton Aitken		hIu	14
 9864	Humoresque: A Laugh on Life with a Tear Behind It	Fannie Hurst		+!u	
 41462	Behind the Throne	William Le Queux		l	
 11008	Antwerp to Gallipoli: A Year of the War on Many Fronts—and Behind Them	Arthur Ruhl		htz	

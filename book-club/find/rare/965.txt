@@ -32,7 +32,7 @@
 35079	The Rustle of Silk	Cosmo Hamilton		l	
 49832	English Monasteries	A. Hamilton Thompson		hj	
 41278	Pastoral Days; or, Memories of a New England Year	W. Hamilton Gibson		n	20
-10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		n	
+10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		In	
 32675	The Strife of the Roses and Days of the Tudors in the West	W. H. Hamilton Rogers		h	2
 42228	Camp Fire Yarns of the Lost Legion	G. Hamilton-Browne		abhz	
 4265	Heroes Every Child Should Know	Hamilton Wright Mabie		+cfv	
@@ -66,7 +66,7 @@
 39158	The First Seven Divisions	Ernest Hamilton		hz	
 5414	The Memoirs of Count Grammont — Volume 06	Anthony Hamilton		h	
 13246	The Conqueror: Being the True and Romantic Story of Alexander Hamilton	Gertrude Franklin Horn Atherton		bh	
-7953	Behind the Bungalow	Edward Hamilton Aitken		hu	14
+7953	Behind the Bungalow	Edward Hamilton Aitken		hIu	14
 17016	Division of Words	Frederick W. Hamilton			
 53460	Dick Hamilton's Steam Yacht; Or, A Young Millionaire and the Kidnappers	Howard Roger Garis		+!ac	
 20787	Punctuation	Frederick W. Hamilton			

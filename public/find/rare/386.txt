@@ -11,20 +11,20 @@
 15288	Sodome et Gomorrhe - Première partie	Marcel Proust	fr		
 55700	Nouvel atlas de poche des champignons Comestibles et Vénéneux les plus répandus. Série II (Première édition)	Paul Dumée	fr	ns	17
 15371	Les mille et une nuits - Tome premier		fr	fv	
-67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		qr	
+67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		Iqr	
 14799	Journal des Goncourt (Premier Volume)	Edmond de Goncourt and Jules de Goncourt	fr	b	
 61528	Propos de peintre, première série: de David à Degas	Jacques-Émile Blanche	fr	j	
 62608	Rat Proofing Buildings and Premises	James Silver and others		!s	
 19186	Les contemporains, première série	Jules Lemaître	fr		
 17238	Journal des Goncourt (Deuxième série, premier volume)	Edmond de Goncourt and Jules de Goncourt	fr	bh	
 23019	Souvenirs de Madame Louise-Élisabeth Vigée-Lebrun, Tome premier	Louise-Elisabeth Vigée-Lebrun	fr	bj	
-20479	Le Râmâyana - tome premier	Valmiki	fr	fov	
+20479	Le Râmâyana - tome premier	Valmiki	fr	fIov	
 33034	Premo Cameras, 1914	Canadian Kodak Company			3
 33258	Mémoires de Madame la Duchesse de Tourzel, tome premier	Louise Elisabeth Tourzel	fr	bh	
 56473	Lettres à une inconnue, Tome Premier	Prosper Mérimée	fr	+	
 38737	Mémoires du maréchal Berthier ... Campagne d'Égypte, première partie	Louis-Alexandre Berthier and Jean-Louis-Ebenézer Reynier	fr	bhz	
 19075	Aristophane; Traduction nouvelle, tome premier	Aristophanes	fr	+d	
-74050	The Prem sagur	Caturbhujamisra		fhrv	
+74050	The Prem sagur	Caturbhujamisra		fhIrv	
 19249	La vie littéraire. Première série	Anatole France	fr		
 16743	Aventures merveilleuses mais authentiques du capitaine Corcoran, Première Partie	Alfred Assollant	fr	au	2
 31746	Les rues de Paris, tome premier	Bathild Bouniol	fr	bh	
@@ -151,7 +151,7 @@
 24444	Out Like a Light	Randall Garrett and Laurence M. Janifer		+!eux	
 52579	Honor Bright: A Story for Girls	Laura Elizabeth Howe Richards		+c	
 32437	The Automobile Girls at Chicago; Or, Winning Out Against Heavy Odds	Laura Dent Crane		+ac	
-5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+lo	
+5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+Ilo	
 7790	Captain January	Laura Elizabeth Howe Richards		+c	
 56308	When I was your age	Laura Elizabeth Howe Richards		b	2
 26648	Les lauriers sont coupés	Edouard Dujardin	fr	l	
@@ -283,7 +283,7 @@
 5804	The Story of a Lamb on Wheels	Laura Lee Hope		ac	
 10465	The Outdoor Girls of Deepdale; Or, camping and tramping for fun and health	Laura Lee Hope		+ace	
 29544	Jolly Sally Pendleton; Or, the Wife Who Was Not a Wife	Laura Jean Libbey		+l	
-10603	With Kelly to Chitral	William George Laurence Beynon		hz	
+10603	With Kelly to Chitral	William George Laurence Beynon		hIz	
 37060	Through These Eyes	Lauren Ann Isaacson		!b	
 23889	Charley de Milo	Laurence M. Janifer		+!x	
 17267	Angéline de Montbrun	Laure Conan	fr	+l	
@@ -438,7 +438,7 @@
 5665	The Arabian Nights Entertainments — Volume 02			fvy	
 45877	Duizend en één Nacht. Arabische vertellingen. Vierde deel		nl	fv	
 45876	Duizend en één Nacht. Arabische vertellingen. Derde deel		nl	fv	
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 68593	Aus dem Leben der Insekten	Arabella B. Buckley	de	cns	5
 75982	Recollections of a chaperon	Arabella Jane Sullivan		l	
 69470	Am Teich- und Flußufer	Arabella B. Buckley	de	+cn	4
@@ -460,7 +460,6 @@
 35754	Mémoire sur l'origine Japonaise, Arabe et Basque de la civilisation des peuples du plateau de Bogota	Charles Hippolyte Paravey	fr	h	
 17431	Korte Arabesken: Bébert le Boucher en André le Pêcheur	Louis Couperus	nl	+	
 18808	Yrjö Aukusti Wallin ja hänen matkansa Arabiassa	Julius Krohn	fi	bht	
-6842	Sadhana : the realisation of life	Rabindranath Tagore		qr	
 27891	Die moderne Ehe und wie man sie ertragen soll	Maud Churton Braby	de		
 39350	Aus Trotzkopf's Ehe	Else Wildhagen	de		
 60579	Roman einer Ehe	Leo Tolstoy	de	l	

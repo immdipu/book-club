@@ -111,7 +111,7 @@ lets-read/95a38b4d-1b17-4595-b564-a4556865900a	Rima and Ani	Let’s Read		+A		ht
 21489	The secret of the island	Jules Verne		ax	5
 27379	Les Contemporains, 5ème Série	Jules Lemaître	fr		
 42141	Histoire de France 1516-1547 (Volume 10/19)	Jules Michelet	fr	h	
-14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah	
+14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ahI	
 38118	La Duchesse de Châteauroux et ses soeurs	Edmond de Goncourt and Jules de Goncourt	fr	h	
 11205	20.000 Mijlen onder Zee: Oostelijk Halfrond	Jules Verne	nl	ax	8
 60450	Les naufragés du Jonathan	Jules Verne	fr	a	16
@@ -204,7 +204,7 @@ lets-read/95a38b4d-1b17-4595-b564-a4556865900a	Rima and Ani	Let’s Read		+A		ht
 20199	L'écornifleur	Jules Renard	fr	+	
 11484	Le pilote du Danube	Jules Verne	fr	a	
 8175	Kéraban-Le-Têtu, Volume II	Jules Verne	fr	a	
-38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	a	9
+38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	aI	9
 14404	Les Rois	Jules Lemaître	fr	+h	
 34351	Histoire de Marie-Antoinette	Edmond de Goncourt and Jules de Goncourt	fr	bh	
 63496	L'art d'aimer les livres et de les connaître: lettres à un jeune bibliophile	Jules Le Petit	fr		2
@@ -243,7 +243,7 @@ lets-read/95a38b4d-1b17-4595-b564-a4556865900a	Rima and Ani	Let’s Read		+A		ht
 17914	Mistress Branican	Jules Verne	fr	a	
 20414	Jean Racine	Jules Lemaître	fr	b	
 72071	Souvenirs concernant Jules Lagneau	Alain	fr	bq	
-33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ah	9
+33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ahI	9
 35223	Quelques créatures de ce temps	Edmond de Goncourt and Jules de Goncourt	fr	+y	
 67402	Les Huit Jours du Petit Marquis; Carlos et Cornélius	Jules Claretie	fr	h	
 17285	Germinie Lacerteux	Edmond de Goncourt and Jules de Goncourt	fr		
@@ -292,7 +292,7 @@ lets-read/95a38b4d-1b17-4595-b564-a4556865900a	Rima and Ani	Let’s Read		+A		ht
 32601	Legends of Ma-ui—a demi god of Polynesia, and of his mother Hina	W. D. Westervelt		fv	
 67535	Triste Fim de Polycarpo Quaresma	Lima Barreto	pt		
 43483	Cruise of the "Alert": Four years in Patagonian, Polynesian, and Mascarene waters (1878-82)	R. W. Coppinger		nt	
-36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		s	4
+36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		Is	4
 2543	Polyeucte	Pierre Corneille		+d	
 73609	A guide to the shell and starfish galleries: (Mollusca, Polyzoa, Brachiopoda, Tunicata, Echinoderma, and…	British Museum. Department of Zoology and others		ns	9
 16718	Mineralogia Polyglotta	Christian Keferstein	de	s	

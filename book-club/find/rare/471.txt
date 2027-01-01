@@ -49,7 +49,7 @@
 20727	The Cosmic Computer	H. Beam Piper		!x	
 4125	Diary of Samuel Pepys — Complete 1660 N.S.	Samuel Pepys		bh	
 17216	Punch, or the London Charivari, Volume 1, Complete			u	16
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
 4195	Diary of Samuel Pepys — Complete 1668 N.S.	Samuel Pepys		bh	
 41359	The Golden Bough: A Study in Comparative Religion (Vol. 2 of 2)	James George Frazer		frv	
 48702	English Grammar and Composition for Public Schools	G. H. Armstrong		g	
@@ -66,7 +66,6 @@
 3883	Memoirs of the Courts of Louis XV and XVI. — Complete	Mme. Du Hausset and Marie Thérèse Louise de Savoie-Carignan Lamballe		bh	2
 28729	Travels in China, Containing Descriptions, Observations, and Comparisons, Made and Collected in the Course of…	John Barrow		ht	2
 6098	Amelia — Complete	Henry Fielding			
-35895	The Gospel of Buddha, Compiled from Ancient Records	Paul Carus		qr	5
 3534	A Complete Account of the Settlement at Port Jackson	Watkin Tench		h	
 7787	A Complete Grammar of Esperanto	Ivy Kellerman Reed		!	
 30001	On the Origin of Clockwork, Perpetual Motion Devices, and the Compass	Derek J. de Solla Price		!h	
@@ -298,6 +297,7 @@
 26060	Complete Version of ye Three Blind Mice	John W. Ivimey		+c	
 4022	Coral Reefs; Volcanic Islands; South American Geology — Complete	Charles Darwin		s	2
 55109	Blue Shirt and Khaki: A Comparison	James F. J. Archibald		hz	6
+7671	What Will He Do with It? — Complete	Edward Bulwer Lytton Lytton			
 38124	Spanish Composition	Edith J. Broomhall	es	+	
 28413	The Student's Companion to Latin Authors	George Middleton and Thomas Ross Mills			
 37694	Reason, the Only Oracle of Man; Or, A Compendius System of Natural Religion	Ethan Allen		qr	
@@ -396,7 +396,7 @@
 33463	Le chat de la mère Michel: Complainte	Emile de La Bédollière	fr	ou	
 28828	Œuvres complètes de lord Byron, Tome 08	George Gordon Byron Byron	fr	do	
 29632	Competition	James Causey		+!x	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 71406	The history of the condition of women in various ages and nations: Vol. 1 (of 2), Comprising the women of Asia…	Lydia Maria Child		h	
 59316	Computers on the Farm	Deborah Takiff Smith		s	
 66071	The Seven Ages of Woman	Compton MacKenzie		+!	
@@ -563,7 +563,7 @@
 32851	Μοσκιές - Διηγήματα	Kostes G. Pasagiannes	el	y	
 37409	Louis XIV and La Grande Mademoiselle, 1652-1693	Arvède Barine		bh	3
 71231	Bible history and brief outline of church history	Volrath Vogt		+hr	
-69280	Simple psiman	F. L. Wallace		+!x	
+69280	Simple psiman	F. L. Wallace		+!Ix	
 13149	Hélika: Memoire d'un vieux maître d'école	Charles DeGuise	fr		
 13059	Le Cap au Diable, Légende Canadienne	Charles DeGuise	fr	h	
 14190	In Oostenrijk—Stiermarken	Edme Vielliard	nl	ht	

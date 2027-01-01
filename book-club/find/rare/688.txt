@@ -20,7 +20,7 @@
 73092	The Jewish religion	M. Friedländer		r	
 72988	Religion and ceremonies of the Lenape	M. R. Harrington		!r	2
 41359	The Golden Bough: A Study in Comparative Religion (Vol. 2 of 2)	James George Frazer		frv	
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 70484	Primitive culture, vol. 2 (of 2): Researches into the development of mythology, philosophy, religion…	Edward B. Tylor		frv	
 68646	Hours with the Mystics: A Contribution to the History of Religious Opinion	Robert Alfred Vaughan		hqr	
 43049	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 10 of 12)	James George Frazer		frv	
@@ -75,7 +75,7 @@
 71562	Greece and Babylon: A comparative sketch of Mesopotamian, Anatolian and Hellenic religions	Lewis Richard Farnell		hr	
 49266	The Wars of Religion in France 1559-1576	James Westfall Thompson		h	3
 639	The God-Idea of the Ancients; Or, Sex in Religion	Eliza Burt Gamble		hr	
-47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hz	3
+47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hIz	3
 17515	A Relíquia	Eça de Queirós	pt		
 11029	American Hero-Myths: A Study in the Native Religions of the Western Continent	Daniel G. Brinton		frv	
 43947	Comparative Religion	J. Estlin Carpenter		r	
@@ -83,7 +83,7 @@
 2069	The Religion of Babylonia and Assyria	Theophilus G. Pinches		hr	
 47421	The Non-religion of the Future: A Sociological Study	Jean-Marie Guyau		qr	
 36794	Myth, Ritual And Religion, Vol. 2 (of 2)	Andrew Lang		frv	
-22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhrv	
+22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhIrv	
 19051	Modern Religious Cults and Movements	Gaius Glenn Atkins		hr	
 46834	Evolution: Its nature, its evidence, and its relation to religious thought	Joseph LeConte		qrs	
 44778	Religious Poems	Harriet Beecher Stowe		+or	
@@ -96,8 +96,8 @@
 40118	The Religious Tract Society Catalogue - 1889	Religious Tract Society		r	3
 64748	An analysis of religious belief	John Russell Amberley		qr	
 54298	Scrap Book of Mormon Literature, Volume 2 (of 2). Religious Tracts			!hr	
-14499	The Religions of India	Edward Washburn Hopkins		hr	
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+14499	The Religions of India	Edward Washburn Hopkins		hIr	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 18564	The Religion of Ancient Rome	Cyril Bailey		!hr	
 28598	Religion in Japan	George A. Cobbold		hr	
 72730	The religion of Plutarch: A pagan creed of apostolic times	John Oakesmith		hqr	
@@ -150,7 +150,7 @@
 76838	Error's chains: How forged and broken : A comparative history of the national, social and religious errors…	Frank S. Dobbins		fhrv	26
 10380	Bible Stories and Religious Classics	Philip P. Wells		bcfrv	
 25265	Il cristianesimo e la religione di domani	Romolo Murri	it	qr	
-16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hqr	
+16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hIqr	
 25792	The Sympathy of Religions	Thomas Wentworth Higginson		qr	
 45952	The Evolution of Old Testament Religion	W. E. Orchard		hr	
 20523	Religion and Art in Ancient Greece	Ernest Arthur Gardner		hjr	
@@ -160,10 +160,10 @@
 39309	A Day at a Time, and Other Talks on Life and Religion	Archibald Alexander		r	
 37233	Supernatural Religion, Vol. 3 (of 3)	Walter Richard Cassels		hqr	
 52691	Homeri Carmina et Cycli Epici Reliquiæ. Pars Tertia: Hymni	Homer	la	fov	
-74250	Yoga as philosophy and religion	Surendranath Dasgupta		qr	
+74250	Yoga as philosophy and religion	Surendranath Dasgupta		Iqr	
 18222	The Religion of Numa	Jesse Benedict Carter		h	
 67526	Letters on the moral and religious state of South America: written during a residence of nearly seven years in…	Diego Thomson		hrt	
-14867	Oriental Religions and Christianity	Frank F. Ellinwood		hr	
+14867	Oriental Religions and Christianity	Frank F. Ellinwood		hIr	
 38093	The Christian Religion: An Enquiry	Robert Green Ingersoll		qr	
 21995	Philosophy and Religion	Hastings Rashdall		qr	
 41336	De la cruauté religieuse	Paul Henri Thiry Holbach	fr	qr	
@@ -226,7 +226,7 @@
 28668	The Christian Foundation, Or, Scientific and Religious Journal, Volume I, No. 7, July, 1880			qr	
 74879	Woman under the ethnic religions	Moses Smith		hr	
 9402	Be Courteous, or, Religion, the True Refiner	M. H. Maxwell		r	
-74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		br	
+74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		bIr	
 7436	The Development of Religious Liberty in Connecticut	M. Louise Greene		h	
 9572	Religious Poems, Part 1.	John Greenleaf Whittier		+or	
 31311	Vocations Explained: Matrimony, Virginity, the Religious State and the Priesthood	Dennis J. Downing		r	

@@ -65,7 +65,7 @@ lets-read/76abcbee-8af8-4c60-abfa-788f0ec9e551	Adam's Adventure	Let’s Read		+A
 49696	The Gods of the North: an epic poem	Adam Oehlenschläger		fov	
 18196	Life and public services of John Quincy Adams, sixth President of the United States, with the eulogy delivered…	William H. Seward		bh	
 26797	Something Else Again	Franklin P. Adams		!ou	
-51830	Mystery of the Ambush in India	Andy Adams		+ace	
+51830	Mystery of the Ambush in India	Andy Adams		+aceI	
 42278	Toy-Making at Home: How to Make a Hundred Toys from Odds and Ends	Morley Adams		c	
 20183	John Quincy Adams	John T. Morse		bh	
 43672	The Expositor's Bible: The Book of Isaiah, Volume 2 (of 2)	George Adam Smith		hr	
@@ -152,7 +152,7 @@ lets-read/76abcbee-8af8-4c60-abfa-788f0ec9e551	Adam's Adventure	Let’s Read		+A
 10642	Towards the Great Peace	Ralph Adams Cram		hqr	
 48868	Georgia: Its History, Condition and Resources	Samuel Adams Drake		hz	
 55671	Women I'm Not Married To	Franklin P. Adams		+!u	
-72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		t	11
+72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		It	11
 10894	A Compilation of the Messages and Papers of the Presidents. Volume 1, part 2: John Adams			bh	
 48518	Chez les passants: fantaisies, pamphlets et souvenirs. Suivi de pages inédites	Auguste Villiers de L'Isle-Adam	fr	u	
 64171	On Board the "Rocket"	Robert C. Adams		ht	
@@ -295,7 +295,7 @@ lets-read/76abcbee-8af8-4c60-abfa-788f0ec9e551	Adam's Adventure	Let’s Read		+A
 53213	Marjorie Dean, Marvelous Manager	Josephine Chase		+c	
 41383	Punch and Judy, with Instructions How to Manage the Little Wooden Actors	Thomas A. M. Ward		+dju	
 38024	Dwarf fruit trees: Their propagation, pruning, and general management, adapted to the United States and Canada	F. A. Waugh		n	3
-32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		n	
+32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		In	
 16109	Doña Clarines y Mañana de Sol	Serafín Álvarez Quintero and Joaquín Álvarez Quintero		!du	
 75928	Self and self-management: Essays about existing	Arnold Bennett		pq	
 43935	William E. Burton: Actor, Author, and Manager	William L. Keese		bd	3
@@ -444,7 +444,7 @@ lets-read/76abcbee-8af8-4c60-abfa-788f0ec9e551	Adam's Adventure	Let’s Read		+A
 26866	Le monete dei possedimenti veneziani di oltremare e di terraferma descritte ed illustrate da Vincenzo Lazari	Vincenzo Lazari	it	h	
 71234	Some possible bearings of genetics on pathology	Thomas Hunt Morgan		s	
 76354	The breach of trust: or, The professor and possessor of piety	Madeline Leslie		+	
-78836	Awakening: A study in possibilities	Maud Diver		l	
+78836	Awakening: A study in possibilities	Maud Diver		Il	
 59053	The Automatic Maid-of-All-Work: A Possible Tale of the Near Future	M. L. Campbell		ux	
 70992	Escape from East Tennessee to the federal lines: The history, given as nearly as possible, by Captain R. A…	Robert A. Ragan		+abhz	
 58058	The Royal Exchange and the Palace of Industry; or, The Possible Future of Europe and the World	Thomas Binney		hqr	

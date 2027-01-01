@@ -83,7 +83,7 @@ lets-read/fed587bd-3263-4316-9558-c3edc09d05ac	The Flower Hunt	Let’s Read		+A	
 19644	Mary's Meadow, and Other Tales of Fields and Flowers	Juliana Horatia Ewing		+cn	
 41299	The Flower Girl of The Château d'Eau, v.1 (Novels of Paul de Kock Volume XV)	Paul de Kock			
 50243	The Subtropical Garden; or, beauty of form in the flower garden.	W. Robinson		n	18
-39987	The Flower of Forgiveness	Flora Annie Webster Steel			
+39987	The Flower of Forgiveness	Flora Annie Webster Steel		I	
 51228	The Flower-Patch Among the Hills	Flora Klickmann		!bu	
 57179	The Flowing Bowl	Edward Spencer		hku	
 72056	How to know the wild flowers: a guide to the names, haunts, and habits of our common wild flowers	Frances Theodora Parsons		n	15
@@ -244,11 +244,11 @@ lets-read/7dce2ed3-1782-4daf-a8b3-e7769ef5ead7	Who Was the Real Shark?	Let’s R
 21665	A Brief History of the English Language and Literature, Vol. 2	J. M. D. Meiklejohn		h	
 42593	A History of American Literature Since 1870	Fred Lewis Pattee		h	
 13240	A Short Biographical Dictionary of English Literature	John W. Cousin			
-41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		h	
+41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		hI	
 56805	Gleanings from the Harvest-Fields of Literature: A Melange of Excerpta				
 44704	The World's Greatest Books — Volume 20 — Miscellaneous Literature and Index				
 25937	Studies in Literature and History	Alfred C. Lyall			
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
 65228	Eminent literary and scientific men of Italy, Spain, and Portugal. Vol. 3 (of 3)	James Montgomery and Mary Wollstonecraft Shelley		bh	
 69243	The Kabbalah: its doctrines, development, and literature	Christian D. Ginsburg		hqr	
 72129	Puzzles and oddities: Found floating on the surface of our current literature, or tossed to dry land by the…			u	

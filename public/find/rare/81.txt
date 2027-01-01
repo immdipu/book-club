@@ -68,7 +68,7 @@
 55333	The History Teacher's Magazine, Vol. I, No. 4, December, 1909			h	
 72072	The American Red Cross Bulletin (Vol. IV, No. 2, April 1909)	American National Red Cross		h	6
 55165	The History Teacher's Magazine, Vol. I, No. 3, November, 1909			h	
-10956	Indian speeches (1907-1909)	John Morley		h	
+10956	Indian speeches (1907-1909)	John Morley		hI	
 52967	The Hospital Bulletin, Vol. V, No. 3, May 15, 1909			h	
 53827	The Hospital Bulletin, Vol. V, No. 2, April 15, 1909			q	
 62337	Des soirs, des gens, des choses... (1909-1911)	Ernest La Jeunesse	fr	d	

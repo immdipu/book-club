@@ -137,7 +137,7 @@
 5872	Cashel Byron's Profession	Bernard Shaw		+	
 296	The Cash Boy	Horatio Alger		+c	
 33468	Roland Cashel, Volume I (of II)	Charles Lever		a	2
-3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		t	3
+3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		It	3
 33469	Roland Cashel, Volume II (of II)	Charles Lever		u	2
 27851	A Christmas Faggot	Alfred Gurney		or	
 11754	Forty Years in South China: The Life of Rev. John Van Nest Talmage, D.D.	John Gerardus Fagg		bhr	

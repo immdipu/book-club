@@ -27,7 +27,7 @@
 6701	Sidonia, the Sorceress : the Supposed Destroyer of the Whole Reigning Ducal House of Pomerania — Volume 2	Wilhelm Meinhold		eh	
 5985	Zadig, ó El Destino, Historia Oriental	Voltaire	es	q	
 1624	The Two Destinies	Wilkie Collins		+l	
-19017	Tales of Destiny	Edmund Mitchell		hy	
+19017	Tales of Destiny	Edmund Mitchell		hIy	
 41029	The Moon Destroyers	Monroe K. Ruch		ax	
 54037	The Seaside Sibyl; Or Leaves of Destiny: A Fortune Teller in Verse			ou	
 12489	L'art de la mise en scène: Essai d'esthétique théâtrale	L. Becq de Fouquières	fr	dj	
@@ -324,7 +324,7 @@
 77907	Les voyageurs français dans l'Orient européen: conférences faites en Sorbonne : extraites de la Revue des…	Nicolae Iorga	fr		
 60986	L'idée médicale dans les romans de Paul Bourget	J. Grasset	fr	s	
 78786	Le cochon dans les trèfles: roman	Mark Twain	fr		
-77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr		
+77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr	I	
 3424	For the Term of His Natural Life	Marcus Andrew Hislop Clarke		+h	
 26150	The Proverbs of Scotland	Alexander Hislop		+fv	
 51461	A Pail of Air	Fritz Leiber		+!xy	

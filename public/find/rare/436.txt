@@ -17,7 +17,7 @@ lets-read/df645ad9-1a63-4675-b3f4-a6be2f5d4336	Anaya's Thumb	Let’s Read		+A		h
 11128	The Red Thumb Mark	R. Austin Freeman		e	
 1988	The History of Tom Thumb			cfv	
 11092	The History of Tom Thumb and Other Stories.			+cfvy	3
-39985	The Potter's Thumb	Flora Annie Webster Steel			
+39985	The Potter's Thumb	Flora Annie Webster Steel		I	
 55065	American Thumb-prints: Mettle of Our Men and Women	Kate Stephens		h	
 71918	The overlord's thumb	Robert Silverberg		x	
 24795	An Entertaining History of Tom Thumb			+cfhvx	
@@ -389,7 +389,7 @@ lets-read/df645ad9-1a63-4675-b3f4-a6be2f5d4336	Anaya's Thumb	Let’s Read		+A		h
 10399	The Story of Louis Riel: The Rebel Chief	J. E. Collins		bh	
 34589	Test Pilot	James Collins		+ab	
 35237	Cathedral Cities of England	W. W. Collins		hj	20
-62207	Simples Contes des Collines	Rudyard Kipling	fr	y	
+62207	Simples Contes des Collines	Rudyard Kipling	fr	Iy	
 6738	The Four Canadian Highwaymen; Or, The Robbers of Markham Swamp	J. E. Collins		ae	
 63980	1970: A Vision of the Coming Age	John Collins		ox	
 24859	Turned Adrift	Harry Collingwood		a	
@@ -410,7 +410,7 @@ lets-read/df645ad9-1a63-4675-b3f4-a6be2f5d4336	Anaya's Thumb	Let’s Read		+A		h
 74729	La colla d'en Pep Mata; o, "Els martirs de l'Inquisició": Sainet	Ignasi Iglesias	ca	du	
 64746	Collision Orbit	Clyde Beck		+!x	
 59793	Collections of the Minnesota Historical Society for the Year 1867	Charles Edwin Mayo and others		h	
-63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	y	
+63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	Iy	
 34056	Remarks on some fossil impressions in the sandstone rocks of Connecticut River	John Collins Warren		s	
 62549	The Second Boys' Book of Model Aeroplanes	Francis A. Collins		!s	13
 69656	Greek primer, colloquial and constructive	John Stuart Blackie			

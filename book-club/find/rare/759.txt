@@ -191,7 +191,7 @@ lets-read/e91ffa8d-cd1a-4d78-b00d-c640561af9f3	What Could I Become?	Let’s Read
 39151	Swift and Sure: The Story of a Hydroplane	Herbert Strang		+a	
 10576	The Aeroplane Boys Flight; Or, A Hydroplane Roundup	John Luther Langworthy		ac	
 54034	The Boy Inventors' Electric Hydroaeroplane	Richard Bonner		+ac	
-36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		s	4
+36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		Is	4
 44019	A Course of Mechanical, Magnetical, Optical, Hydrostatical and Pneumatical Experiments	William Whiston and Francis Hauksbee		s	2
 19258	Tom Swift and the electronic hydrolung	Victor Appleton		acx	
 26008	Hydriatic treatment of Scarlet Fever in its Different Forms	Charles Munde			
@@ -240,7 +240,7 @@ lets-read/e91ffa8d-cd1a-4d78-b00d-c640561af9f3	What Could I Become?	Let’s Read
 38224	Suomalaisen talonpojan koti-lääkäri	Elias Lönnrot	fi		
 41543	Lääkärin kohtalo: eli Sairaalan n:o 6	Anton Pavlovich Chekhov	fi		
 54052	Lääkärin muistelmia: Historiallinen romaani Ludvig XV:n hovista	Alexandre Dumas	fi	h	
-44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y	
+44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	Iy	
 52678	Kauhun laakso 2: Salaseuralaiset	Arthur Conan Doyle	fi	!e	
 52871	Laakson lilja: Maaseutuelämän kuvaus	Honoré de Balzac	fi	l	
 52677	Kauhun laakso 1: Murhenäytelmä Birlstonen kartanossa	Arthur Conan Doyle	fi	!e	

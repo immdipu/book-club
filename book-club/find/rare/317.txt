@@ -37,7 +37,7 @@
 22282	Uncle Remus and Brer Rabbit	Joel Chandler Harris		+fvy	5
 41176	The Great Airship: A Tale of Adventure.	F. S. Brereton		+!a	
 43364	How Canada Was Won: A Tale of Wolfe and Quebec	F. S. Brereton		!ah	
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		hI	
 41767	The Hero of Panama: A Tale of the Great Canal	F. S. Brereton		!ah	2
 44484	With the Dyaks of Borneo: A Tale of the Head Hunters	F. S. Brereton		!a	
 42874	In the grip of the Mullah: A tale of adventure in Somaliland	F. S. Brereton		!ah	

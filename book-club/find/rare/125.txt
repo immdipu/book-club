@@ -54,7 +54,7 @@ lets-read/3a74f370-21ad-4d8e-9d9c-bc034b482f26	The Shuttle of Everlasting Youth	
 70563	The romance of my childhood and youth	Juliette Adam		b	
 73345	Pine to Potomac: Life of James G. Blaine: his boyhood, youth, manhood, and public services; with a sketch of…	E. K. Cressey		bh	
 69957	Finding youth: A human experience	Gertrude Nelson Andrews		+	
-5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a	
+5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+aI	
 56289	The Study of Astronomy, adapted to the capacities of youth	John Stedman		cs	
 39330	Immortal Youth: A Study in the Will to Create	Lucien Price		!bj	
 67106	Youth, Vol. I, No. 7, September 1902: An Illustrated Monthly Journal for Boys & Girls			!ach	

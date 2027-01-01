@@ -35,7 +35,7 @@ lets-read/49d7f294-f5b7-413c-b056-09b3007b8149	Chaku's Cycle	Let’s Read		+A		h
 18074	Le cycle patibulaire	Georges Eekhoud	fr	l	
 37456	Cycling and Shooting Knickerbocker Stockings	H. P. Ryder		+	
 29022	Mr. Punch Awheel: The Humours of Motoring and Cycling			u	4
-68641	The descent of the sun: A cycle of birth			fvx	
+68641	The descent of the sun: A cycle of birth			fIvx	
 74928	Cycling art, energy, and locomotion: A series of remarks on the development of bicycles, tricycles, and…	Robert P. Scott		h	25
 66204	The Cyclopedia of the Colored Baptists of Alabama: Their Leaders and Their Work	Charles Octavius Boothe		bhr	7
 24607	The Cycle of Spring	Rabindranath Tagore		+d	
@@ -107,7 +107,7 @@ lets-read/49d7f294-f5b7-413c-b056-09b3007b8149	Chaku's Cycle	Let’s Read		+A		h
 46924	The Bronze Age and the Celtic World	Harold Peake		h	
 11573	The Crater; Or, Vulcan's Peak: A Tale of the Pacific	James Fenimore Cooper		a	
 60143	Prairie, Peak, and Plateau: A Guide to the Geology of Colorado	John Chronic and Halka Chronic		!s	10
-72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		t	11
+72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		It	11
 49826	The Lights on Precipice Peak	Stephen Tall		+!x	
 45210	Legends of the Pike's Peak Region; The Sacred Myths of the Manitou	Ernest Whitney and William S. Alexander		fv	
 11311	The Masters of the Peaks: A Story of the Great North Woods	Joseph A. Altsheler		ah	

@@ -48,7 +48,7 @@
 3241	Corporal Cameron of the North West Mounted Police: A Tale of the Macleod Trail	Ralph Connor		+a	
 52095	Dave Dawson with the Air Corps	Robert Sidney Bowen		+!aeh	
 67968	How to Use and Enjoy Your New Frigidaire Refrigerator	General Motors Corporation. Frigidaire Division		k	3
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 24606	History of the Nineteenth Army Corps	Richard B. Irwin		hz	
 31113	Company 'A', corps of engineers, U.S.A., 1846-'48, in the Mexican war	Gustavus Woodson Smith		hz	
 48999	The Boy Scouts of the Signal Corps	Robert Shaler		+ac	

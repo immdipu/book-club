@@ -72,7 +72,7 @@ lets-read/8b51ab02-505d-4632-9b05-761d5dbdd7af	Tools for Rice Farming	Let’s Re
 30225	Many Gods	Cale Young Rice		+oqr	
 69890	The golden bridle	Jane Rice		+!	
 64389	Tarzanin viidakkoseikkailuja: Seikkailuja Afrikan aarniometsissä	Edgar Rice Burroughs	fi	a	
-33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hz	
+33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hIz	
 56437	Rice Papers	Hugh Leigh Norris		auy	
 54307	Tarzanin paluu: Seikkailukirja Afrikan aarniometsistä	Edgar Rice Burroughs	fi	a	
 65179	Il piccolo focolare: Ricette di cucina per la massaia economa	Giulia Lazzari-Turco	it	k	
@@ -103,11 +103,11 @@ lets-read/8b51ab02-505d-4632-9b05-761d5dbdd7af	Tools for Rice Farming	Let’s Re
 64429	Tarzan ja valkoinen nainen	Edgar Rice Burroughs	fi	a	
 64424	Tarzan ja Oparin aarteet: Seikkailuromaani Afrikan aarniometsistä	Edgar Rice Burroughs	fi	a	
 78294	The golden flutterby	Craig Rice		!	
-23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fov	
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
+23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fIov	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
 44738	Devonshire	Francis A. Knight and Louie M. Knight Dutton		hnst	6
 20237	Art in England: Notes and Studies	Dutton Cook		bhj	
-18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfv	
+18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfIv	
 15151	A Book of the Play	Dutton Cook		dh	
 18439	What the Mother of a Deaf Child Ought to Know	John Dutton Wright			
 31057	The Wishing Moon	Louise Dutton Fillmore		+cl	

@@ -22,7 +22,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 44429	A Tour Through the Pyrenees	Hippolyte Taine		t	
 20913	A Woman's Journey through the Philippines	Florence Kimball Russel		t	
 4337	Power Through Repose	Annie Payson Call		q	
-53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ah	
+53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ahI	
 52790	History of a Six Weeks' Tour Through a Part of France, Switzerland, Germany, and Holland:	Mary Wollstonecraft Shelley and Percy Bysshe Shelley		t	
 36308	Songs From Alice in Wonderland and Through the Looking-Glass	Lewis Carroll		co	8
 13806	Overland through Asia; Pictures of Siberian, Chinese, and Tartar Life	Thomas Wallace Knox		t	16
@@ -39,10 +39,10 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 49698	Through South America	Harry Weston Van Dyke		ht	3
 54378	Through the Telescope	James Baikie		s	21
 40412	Through the Year with Famous Authors	Mabel Patterson		b	
-16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		h	
+16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		hI	
 65115	Power Through Prayer	Edward M. Bounds		r	
 43366	Through the Heart of Patagonia	H. Hesketh-Prichard		at	12
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
 38938	Through East Anglia in a Motor Car	James Edmund Vincent		t	
 44557	An Unsentimental Journey through Cornwall	Dinah Maria Mulock Craik		t	2
 11250	Journeys Through Bookland, Vol. 5	Charles Herbert Sylvester		bco	
@@ -53,7 +53,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 56321	A Tour Through South America	A. S. Forrest		!aht	31
 71167	Through the gates of the silver key	H. P. Lovecraft and E. Hoffmann Price		!wx	
 61496	Stanley's Story; Or, Through the Wilds of Africa	A. G. Feather		abh	13
-20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ah	
+20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ahI	
 35068	The Car That Went Abroad: Motoring Through the Golden Age	Albert Bigelow Paine		t	
 37589	Through Magic Glasses and Other Lectures	Arabella B. Buckley		cs	4
 25489	Peck's bad boy abroad: Being a humorous description of the bad boy and his dad in their journeys through…	George W. Peck		tu	9
@@ -83,7 +83,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 48757	The Scientific Tourist through Ireland	Thomas Walford		ht	
 12962	Hand shadows to be thrown upon the wall	Henry Bursill			
 72916	Through deserts and oases of central Asia	Ella Sykes and Percy Sykes		at	12
-71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt	6
+71505	Through India and Burmah with pen and brush	A. Hugh Fisher		Ijt	6
 13377	A tour through some parts of France, Switzerland, Savoy, Germany and Belgium, during the summer and autumn of…	Richard Boyle Bernard		ht	
 11373	Through the Wall	Cleveland Moffett		+e	
 44038	Through the Yukon Gold Diggings: A Narrative of Personal Travel	Josiah Edward Spurr		aht	
@@ -146,7 +146,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 60177	Through the Desert	Henryk Sienkiewicz		ach	
 16485	A Year's Journey through France and Part of Spain, Volume 1 (1777)	Philip Thicknesse		t	
 16994	A Year's Journey through France and Part of Spain, Volume 2 (1777)	Philip Thicknesse		hjt	
-12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		t	
+12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		It	
 64203	The Pedestrian's Guide through North Wales	G. J. Bennett		t	6
 72003	Ending the depression through planned obsolescence	Bernard London		i	
 8295	Through the Eye of the Needle: A Romance	William Dean Howells		l	
@@ -201,7 +201,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 44688	To and Through Nebraska	Frances I. Sims Fulton		bht	
 72084	Travels in Western Africa, in the years 1818, 19, 20, and 21, from the river Gambia, through Woolli, Bondoo…	William Gray and Staff Surgeon Dochard		ht	8
 12644	Through the Iron Bars: Two Years of German Occupation in Belgium	Emile Cammaerts		h	
-35349	Freedom Through Disobedience	Chitta Ranjan Das		hr	
+35349	Freedom Through Disobedience	Chitta Ranjan Das		hIr	
 64195	The Tourist's Guide through North Wales	G. J. Bennett		t	12
 69906	Through lands that were dark	F. H. Hawkins		hrt	2
 25895	A Walk through Leicester	Susannah Watts		ht	
@@ -455,7 +455,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 24888	Gunnar et Nial: scènes et mœurs de la vieille Islande		fr	h	
 33749	O Annel Mysterioso, Scenas da Guerra Peninsular	Alberto Pimentel	pt	h	
 62280	Thackeray's London: a description of his haunts and the scenes of his novels	William H. Rideing		bht	
-60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		ht	
+60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		hIt	
 72542	Behind the scenes in Peking: Being experiences during the siege of the Legations	Mary Hooker		bh	7
 28310	Scenas da Foz	Camilo Castelo Branco	pt		
 33496	Scenes and Adventures in Affghanistan	William Taylor		hz	
@@ -573,7 +573,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 24145	Doktoro Jekyll kaj Sinjoro Hyde	Robert Louis Stevenson	eo	ew	
 67874	Some English Gardens	Gertrude Jekyll		hjn	13
 59403	Jekyll-Hyde Planet	Jack Lewis		+x	
-75542	The coins of India	C. J. Brown		h	
+75542	The coins of India	C. J. Brown		hI	
 51302	English Coins and Tokens, with a Chapter on Greek and Roman Coins	Llewellynn Frederick William Jewitt and Barclay V. Head		h	7
 47761	The Dates of Variously-shaped Shields, with Coincident Dates and Examples	George Grazebrook		hj	3
 49274	A Guide to the Exhibition of English Medals	British Museum. Department of Coins and Medals and Herbert A. Grueber		h	

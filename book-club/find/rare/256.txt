@@ -45,7 +45,7 @@ lets-read/ae31ac17-7afe-4b73-b8ab-36fccb869dce	The Day It Rained Fish	Let’s Re
 45748	Mr. Punch with Rod and Gun: The Humours of Fishing and Shooting			+u	6
 37713	Fishes, Flowers, & Fire as Elements and Deities in the Phallic Faiths & Worship of the Ancient Religions of…			frv	
 30024	The Fisher-Boy Urashima			+cfv	
-71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt	6
+71505	Through India and Burmah with pen and brush	A. Hugh Fisher		Ijt	6
 38032	Game Birds and Game Fishes of the Pacific Coast	Harry Thom Payne		n	8
 53548	Jean Cabot at Ashton	Gertrude Fisher Scott			
 53447	The Fishing Industry	William E. Gibbs		his	3

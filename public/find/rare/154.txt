@@ -118,7 +118,7 @@ lets-read/05b3ad59-591d-437a-b09e-63e28b1c6619	Spot and Spike	Let’s Read		+A		
 32630	Tiger Cat	David H. Keller		+!ewy	
 61001	Flowers from Mediæval History	Minnie D. Kellogg		hjw	3
 73245	The secret of Oaklands	M. Harding Kelly			
-10603	With Kelly to Chitral	William George Laurence Beynon		hz	
+10603	With Kelly to Chitral	William George Laurence Beynon		hIz	
 28444	Turn About Eleanor	Ethel M. Kelley		+c	
 30483	Outside Inn	Ethel M. Kelley			
 34979	Twentieth Century Socialism: What It Is Not; What It Is: How It May Come	Edmond Kelly			
@@ -205,7 +205,7 @@ lets-read/05b3ad59-591d-437a-b09e-63e28b1c6619	Spot and Spike	Let’s Read		+A		
 9983	Wylder's Hand	Joseph Sheridan Le Fanu		e	
 49966	Geology of Devils Tower National Monument, Wyoming	Charles Sherwood Robinson		s	
 38460	Checkmate	Joseph Sheridan Le Fanu		+ew	
-53755	The Taleef Shereef; Or, Indian Materia Medica			s	
+53755	The Taleef Shereef; Or, Indian Materia Medica			Is	
 38770	The Aboriginal Population of the San Joaquin Valley, California	Sherburne Friend Cook		!h	
 11610	Madam Crowl's Ghost and the Dead Sexton	Joseph Sheridan Le Fanu		+fvwy	
 2617	Memoirs of General William T. Sherman — Volume 2	William T. Sherman		bhz	
@@ -420,7 +420,7 @@ lets-read/05b3ad59-591d-437a-b09e-63e28b1c6619	Spot and Spike	Let’s Read		+A		
 33144	The Oriental Rug	William De Lancey Ellwanger		j	5
 56294	Historical Record of the Twelfth, or the Prince of Wales's Royal Regiment of Lancers	Richard Cannon		hz	
 4364	The Lances of Lynwood	Charlotte M. Yonge		h	
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 41589	Lyre and Lancet: A Story in Scenes	F. Anstey		u	
 39853	The Lance of Kanana: A Story of Arabia	Harry W. French		ah	
 55921	Lancashire Songs	Edwin Waugh		o	

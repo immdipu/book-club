@@ -108,7 +108,7 @@ lets-read/cdfe2d1e-d832-43ef-a1cc-ad6473574d95	How the Tortoise Built Her House	
 64560	How to plan a library building for library work	Charles C. Soule		j	
 43607	Builders of United Italy	Rupert Sargent Holland		h	
 66302	The Church of Sancta Sophia, Constantinople: A Study of Byzantine Building	W. R. Lethaby and Harold Swainson		hjr	12
-2163	The Bridge-Builders	Rudyard Kipling		+y	
+2163	The Bridge-Builders	Rudyard Kipling		+Iy	
 24627	Booker T. Washington, Builder of a Civilization	Emmett J. Scott and Lyman Beecher Stowe		!bh	
 50927	Scientific American Architects and Builders Edition, No. 26, Dec., 1887			j	20
 76939	The laws of contrast of colour: and their application to the arts of painting, decoration of buildings, mosaic…	M. E. Chevreul		js	2

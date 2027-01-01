@@ -51,7 +51,7 @@
 71934	Balloon observation, and instructions on the subject of work in the basket	United States. War Department. Division of Military Aeronautics		hz	
 60915	Discourses on Various Subjects, Vol. 1 (of 2)	Jacob Duché		qr	
 68414	The tryal of Mr. Daniel Sutton, for the high crime of preserving the lives of His Majesty's liege subjects, by…	Daniel Sutton		h	
-68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+ou	
+68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+Iou	
 59710	Thirty Letters on Various Subjects, Vol. 1 (of 2)	William Jackson		q	
 57020	The Regulating Silver Coin, Made Practicable and Easie, to the Government and Subject	Samuel Pratt		hi	
 58006	The Glorious Law-Giver, and the Obedient Subject	J. Church		r	
@@ -84,7 +84,7 @@
 38296	Wild Adventures round the Pole	Gordon Stables		a	
 37687	The Cruise of the Land-Yacht "Wanderer"; or, Thirteen Hundred Miles in my Caravan	Gordon Stables		t	4
 37330	Aileen Aroon, A Memoir	Gordon Stables		bnu	13
-32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		n	
+32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		In	
 38276	The Cruise of the Snowbird: A Story of Arctic Adventure	Gordon Stables		a	2
 42018	Natural Stability and the Parachute Principle in Aeroplanes	W. LeMaitre			
 38199	Kenneth McAlpine: A Tale of Mountain, Moorland and Sea	Gordon Stables		+afv	16
@@ -207,7 +207,7 @@
 37012	The Recruiting Officer	George Farquhar		+du	
 55296	Farquharson of Glune	May Bateman		+	
 16857	Probabilities : An aid to Faith	Martin Farquhar Tupper		qr	
-73070	Gita and gospel	J. N. Farquhar		qr	
+73070	Gita and gospel	J. N. Farquhar		Iqr	
 40116	Edith and John: a story of Pittsburgh	Franklin Smith Farquhar		l	
 19386	An Author's Mind : The Book of Title-pages	Martin Farquhar Tupper			
 16574	The Twins: A Domestic Novel	Martin Farquhar Tupper			

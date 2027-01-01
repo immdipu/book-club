@@ -210,7 +210,7 @@ lets-read/d4ff5216-c992-4e8f-97d2-dd2c6cbb382c	Clever Rabbit	Let’s Read		+A		h
 22919	Le procès des Templiers, Tome I.		la	h	
 44676	Histoire des salons de Paris (Tome 6/6)	Laure Junot Abrantès	fr	h	
 41577	Dictionnaire raisonné des onomatopées françaises	Charles Nodier	fr		
-33186	Bhagavadgita — Des Erhabenen Sang		de	foqrv	
+33186	Bhagavadgita — Des Erhabenen Sang		de	fIoqrv	
 57075	Vie privée et publique des animaux		fr	u	20
 72951	Die Tier- und Pflanzenwelt des Süsswassers. Erster Band.	F. A. Forel and others	de	ns	11
 42497	Les historiettes de Tallemant des Réaux, tome quatrième	Tallemant des Réaux	fr	h	
@@ -418,7 +418,7 @@ lets-read/d4ff5216-c992-4e8f-97d2-dd2c6cbb382c	Clever Rabbit	Let’s Read		+A		h
 46991	La Puce de Mme Desroches	Catherine Fredonnoit Des Roches and Etienne Pasquier	fr	o	
 17746	Journal des Goncourt (Troisième série, premier volume)	Edmond de Goncourt and Jules de Goncourt	fr	b	
 18471	Ueber die schrecklichen Wirkungen des Aufsturzes eines Kometen auf die Erde	August Heinrich Christian Gelpke	de	hs	
-62207	Simples Contes des Collines	Rudyard Kipling	fr	y	
+62207	Simples Contes des Collines	Rudyard Kipling	fr	Iy	
 71429	Histoire du XIXe siècle (volume 1/3): I. Directoire. Origine des Bonaparte	Jules Michelet	fr	h	
 25966	Camp-fire and Wigwam	Edward Sylvester Ellis		ach	
 28099	Wigwam Evenings: Sioux Folk Tales Retold	Charles A. Eastman and Elaine Goodale Eastman		cfv	
@@ -551,7 +551,7 @@ lets-read/d4ff5216-c992-4e8f-97d2-dd2c6cbb382c	Clever Rabbit	Let’s Read		+A		h
 46136	History of the Fan	G. Woolliscroft Rhead		hj	5
 46949	Chats on Costume	G. Woolliscroft Rhead		hj	5
 73645	Home labor saving devices	Rhea C. Scott		+!	11
-30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhr	
+30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhIr	
 49527	Ethnobotany of the Ojibwe Indians	Huron H. Smith		nr	2
 68861	S. Hurok Presents; A Memoir of the Dance World	Sol Hurok		!bj	16
 54797	The Jesuit Relations and Allied Documents, Vol. 8: Quebec, Hurons, Cape Breton, 1634-1636			h	
@@ -564,7 +564,7 @@ lets-read/d4ff5216-c992-4e8f-97d2-dd2c6cbb382c	Clever Rabbit	Let’s Read		+A		h
 66677	The Adventures of Gil Blas of Santillane, Volume 1 (of 3)	Alain René Le Sage		au	
 55796	Historia de Gil Blas de Santillana: Novela (Vol 3 de 3)	Alain René Le Sage	es		
 49413	El señor de Bembibre	Enrique Gil y Carrasco	es	hl	3
-21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ah	
+21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ahI	
 52682	Historia de Gil Blas de Santillana: Novela (Vol 2 de 3)	Alain René Le Sage	es	a	
 66679	The Adventures of Gil Blas of Santillane, Volume 3 (of 3)	Alain René Le Sage			
 66678	The Adventures of Gil Blas of Santillane, Volume 2 (of 3)	Alain René Le Sage		u	

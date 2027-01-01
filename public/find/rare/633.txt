@@ -8,7 +8,7 @@ lets-read/f7666ae3-cac8-4e79-a239-10be8db8dbc8	How Did the Rat Snake Lose Its Po
 43238	Princes and Poisoners: Studies of the Court of Louis XIV	Frantz Funck-Brentano		h	
 50636	Reports of Trials for Murder by Poisoning;	G. Lathom Browne and C. G. Stewart		s	
 72301	Lead poisoning and lead absorption: The symptoms, pathology and prevention, with special reference to their…	Thomas Morison Legge and Kenneth Weldon Goadby		!s	4
-17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+	
+17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+I	
 32982	Student's Hand-book of Mushrooms of America, Edible and Poisonous	Thomas Taylor		s	4
 43840	Poison Romance and Poison Mysteries	C. J. S. Thompson		h	
 78157	Strong poison	Dorothy L. Sayers		!	
@@ -72,7 +72,7 @@ lets-read/fece58a4-77f6-464b-b5b6-22f96605d899	I Have No Mouth Today	Let’s Rea
 45200	The Romance of a Poor Young Man	Octave Feuillet		l	
 61159	Life of Octavia Hill as Told in Her Letters	Octavia Hill		b	
 54528	La 628-E8	Octave Mirbeau	fr	+t	
-13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		ns	
+13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		Ins	
 16820	Le Journal d'une Femme de Chambre	Octave Mirbeau	fr	+l	
 30280	Vida y obras de don Diego Velázquez	Jacinto Octavio Picón	es	bhj	2
 44570	The Sunshade, the Glove, the Muff	Octave Uzanne		hj	7

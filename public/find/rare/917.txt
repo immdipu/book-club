@@ -253,7 +253,7 @@
 78521	Doble error: Novela	Prosper Mérimée	es		
 37862	Saul of Tarsus: A Tale of the Early Christians	Elizabeth Miller		+!h	
 43247	The Epic of Saul	William Cleaver Wilkinson		or	
-56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hj	3
+56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hIj	3
 37902	Saulus Tarsolainen: Erään sielun historia	Mathilda Roos	fi	h	
 20764	The Death of Saul and other Eisteddfod Prize Poems and Miscellaneous Verses	J. C. Manning		o	
 66994	Saul: Murhenäytelmän mukainen runoelma viidessä näytöksessä	Antti Törneroos	fi	dfov	
@@ -282,7 +282,7 @@
 64932	Nagy Balogh János élete és művészete (1874-1919)	Artúr Elek	hu	bj	7
 56715	Euripides' Elektra	Euripides	sv	+d	
 66826	A szellemi erők gyüjtése és pazarlása	Elek Szitnyai	hu	p	
-57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh	
+57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bhI	
 10928	Bengal Dacoits and Tigers	Maharani of Cooch Behar Sunity Devee		+a	
 48074	Äkillinen kihlaus: Leikki-näytelmä yhdessä näytöksessä		fi	dlu	
 47909	Akilles: Kuvaus	K. A. Järvi	fi		

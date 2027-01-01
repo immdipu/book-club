@@ -54,7 +54,7 @@ lets-read/57244f5b-cdd9-4242-a19c-dde913480b25	The Architect: Marina Tabassum	Le
 12413	Among the Millet and Other Poems	Archibald Lampman		o	
 55872	A History of Architecture in All Countries, Volume 2, 3rd ed.	James Fergusson		hj	27
 40167	The Archaeology of the Yakima Valley	Harlan Ingersoll Smith		+h	4
-11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!jor	
+11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!Ijor	
 74836	Mexican archæology: an introduction to the archæology of the Mexican and Mayan civilizations of pre-Spanish…	Thomas Athol Joyce		h	10
 19737	The Principles of Gothic Ecclesiastical Architecture, Elucidated by Question and Answer, 4th ed.	Matthew Holbeche Bloxam		hjw	9
 41160	The Romance of Modern Invention	Archibald Williams		cs	

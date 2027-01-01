@@ -14,7 +14,7 @@ lets-read/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5	Komang and the Seeds of Hope	Letâ
 26369	Amy Harrison; or, Heavenly Seed and Heavenly Dew			+cr	
 35889	Seed-time and Harvest: A Novel	Fritz Reuter			
 74190	The seed she sowed: A tale of the great dock strike.	Emma Leslie		+h	
-59457	Seedtime in Kashmir: A Memoir of William Jackson Elmslie	William Jackson Elmslie		br	
+59457	Seedtime in Kashmir: A Memoir of William Jackson Elmslie	William Jackson Elmslie		bIr	
 23015	"Run To Seed"	Thomas Nelson Page		+h	
 32409	Seeds of Pine	Emily F. Murphy		a	
 60761	The Good Seed	Mack Reynolds		+!xy	

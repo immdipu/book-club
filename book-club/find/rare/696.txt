@@ -201,22 +201,22 @@ lets-read/3160d134-c501-4612-9906-fa5abc8c8db8	Tra's Red Bean Plant	Let’s Read
 59322	A Life of Napoleon Bonaparte, with a Sketch of Josephine, Empress of the French.	Ida M. Tarbell		bhz	9
 54819	Les Contes; ou, Les nouvelles récréations et joyeux devis	Bonaventure Des Périers	fr	uy	
 48841	Life of Napoleon Bonaparte, Volume V.	Walter Scott		hz	
-12893	Œuvres de Napoléon Bonaparte, Tome III.	Emperor of the French Napoleon I	fr	hz	
-12230	Œuvres de Napoléon Bonaparte, Tome I.	Emperor of the French Napoleon I	fr	bhz	
+12893	Œuvres de Napoléon Bonaparte, Tome III.	Napoleon I	fr	hz	
+12230	Œuvres de Napoléon Bonaparte, Tome I.	Napoleon I	fr	bhz	
 24360	The Life of Napoleon Bonaparte. Vol. 1 (of 4)	William Milligan Sloane		bhz	
 48837	Life of Napoleon Bonaparte, Volume I.	Walter Scott		bhz	
 48839	Life of Napoleon Bonaparte, Volume III.	Walter Scott		bhz	
-12782	Œuvres de Napoléon Bonaparte, Tome II.	Emperor of the French Napoleon I	fr	bhz	
+12782	Œuvres de Napoléon Bonaparte, Tome II.	Napoleon I	fr	bhz	
 48840	Life of Napoleon Bonaparte, Volume IV.	Walter Scott		bhz	
 48838	Life of Napoleon Bonaparte, Volume II.	Walter Scott		bh	
 15251	The Biography of Robert Murray M'Cheyne	Andrew A. Bonar		bhr	
 31026	The Life of Napoleon Bonaparte. Vol. 2 (of 4)	William Milligan Sloane		bhz	3
 3551	Memoirs of Napoleon Bonaparte — Volume 01	Louis Antoine Fauvelet de Bourrienne		bh	
-13192	Œuvres de Napoléon Bonaparte, Tome IV.	Emperor of the French Napoleon I	fr	bhz	
+13192	Œuvres de Napoléon Bonaparte, Tome IV.	Napoleon I	fr	bhz	
 34838	The Life of Napoleon Bonaparte. Vol. 4 (of 4)	William Milligan Sloane		bhz	2
 39971	Bonaparte in Egypt and the Egyptians of To-day	Abdullah Browne		h	
 74667	History of the big bonanza: an authentic account of the discovery, history, and working of the world-renowned…	Dan De Quille			10
-13475	Œuvres de Napoléon Bonaparte, Tome V.	Emperor of the French Napoleon I	fr	bhz	
+13475	Œuvres de Napoléon Bonaparte, Tome V.	Napoleon I	fr	bhz	
 3554	Memoirs of Napoleon Bonaparte — Volume 04	Louis Antoine Fauvelet de Bourrienne		bhz	
 33671	Mary, the Help of Christians	Bonaventure Hammer		r	2
 24078	Bonaventure: A Prose Pastoral of Acadian Louisiana	George Washington Cable		h	

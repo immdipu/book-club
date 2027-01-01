@@ -150,26 +150,26 @@ lets-read/051a7287-05f5-4894-bf59-8d7c89dbb0c5	Kitten Phyu Wah and the Bully	Let
 18528	Carta de hum cidadam de Genova a hum seu correspondente em Londres		pt	h	
 39752	Fairy Legends and Traditions of the South of Ireland	Thomas Crofton Croker		fv	
 29541	A Walk from London to Fulham	Thomas Crofton Croker		ht	
-69383	In Old Madras	B. M. Croker		h	
-68996	Angel: A sketch in Indian ink	B. M. Croker		+	
+69383	In Old Madras	B. M. Croker		hI	
+68996	Angel: A sketch in Indian ink	B. M. Croker		+I	
 64660	The Serpent's Tooth	B. M. Croker			
-70459	"To let"	B. M. Croker		w	
+70459	"To let"	B. M. Croker		Iw	
 18239	The Road to Mandalay: A Tale of Burma	B. M. Croker			
-69198	A bird of passage	B. M. Croker			
+69198	A bird of passage	B. M. Croker		I	
 70344	Odds and ends	B. M. Croker		uy	
-65195	Quicksands	B. M. Croker		l	
+65195	Quicksands	B. M. Croker		Il	
 72076	A rolling stone	B. M. Croker			
-75402	Her own people	B. M. Croker		+l	
-72300	Mr. Jervis, Vol. 1 (of 3)	B. M. Croker		+	
-65561	Jungle Tales	B. M. Croker		ay	
-69142	Given in Marriage	B. M. Croker		ahl	
+75402	Her own people	B. M. Croker		+Il	
+72300	Mr. Jervis, Vol. 1 (of 3)	B. M. Croker		+I	
+65561	Jungle Tales	B. M. Croker		aIy	
+69142	Given in Marriage	B. M. Croker		ahIl	
 64892	The Real Lady Hilda: A Sketch	B. M. Croker		+l	
-72313	Mr. Jervis, Vol. 2 (of 3)	B. M. Croker		+	
+72313	Mr. Jervis, Vol. 2 (of 3)	B. M. Croker		+I	
 72196	Married or single?, Vol. 3 (of 3)	B. M. Croker		+	
 72107	Married or single?, Vol. 2 (of 3)	B. M. Croker		+l	
 72210	Interference: A novel, Vol. 3 (of 3)	B. M. Croker			
 65634	A Nine Days' Wonder	B. M. Croker		+	
-72342	Mr. Jervis, Vol. 3 (of 3)	B. M. Croker		+l	
+72342	Mr. Jervis, Vol. 3 (of 3)	B. M. Croker		+Il	
 72106	Married or single?, Vol. 1 (of 3)	B. M. Croker		+	
 72104	Interference: A novel, Vol. 1 (of 3)	B. M. Croker			
 72433	Proper pride: A novel. Volume 1 (of 3)	B. M. Croker		hl	

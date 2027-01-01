@@ -18,7 +18,7 @@
 13719	Blackwood's Edinburgh Magazine — Volume 56, No. 345, July, 1844			hot	
 23963	Chambers's Edinburgh Journal, No. 457				
 47239	The Great North Road, the Old Mail Road to Scotland: York to Edinburgh	Charles G. Harper		ht	2
-22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		t	16
+22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		It	16
 23572	Blackwood's Edinburgh Magazine, Volume 61, No. 379, May, 1847			h	
 12511	Blackwood's Edinburgh Magazine — Volume 53, No. 332, June, 1843			o	
 25208	Blackwood's Edinburgh Magazine, Volume 56, Number 347, September, 1844			ho	

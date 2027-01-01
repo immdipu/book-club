@@ -16,15 +16,12 @@
 6381	Two Years in the French West Indies	Lafcadio Hearn		t	7
 51275	The sleeping beauty and other fairy tales from the old French	Arthur Quiller-Couch and others		cfv	6
 11748	French Conversation and Composition	Harry Vincent Wann			
-45456	History of Julius Cæsar, Vol. 1 of 2	Emperor of the French Napoleon III		h	2
 50354	Argot and slang: a new French and English dictionary of the cant words, quaint expressions, slang terms and…	Albert Barrère			
 25825	At Plattsburg	Allen French		h	
 37806	Encyclopaedia Britannica, 11th Edition, "Franciscans" to "French Language"			hr	
 2578	The French Revolution - Volume 1	Hippolyte Taine		h	
 14056	The French Impressionists (1860-1900)	Camille Mauclair		hj	
-12893	Œuvres de Napoléon Bonaparte, Tome III.	Emperor of the French Napoleon I	fr	hz	
 37736	Encyclopaedia Britannica, 11th Edition, "French Literature" to "Frost, William"				
-12230	Œuvres de Napoléon Bonaparte, Tome I.	Emperor of the French Napoleon I	fr	bhz	
 59162	The French Revolution of 1789, as Viewed in the Light of Republican Institutions	John S. C. Abbott		h	5
 47809	Montreal, 1535-1914. Vol. 1. Under the French Régime, 1535-1760	William H. Atherton		h	8
 54136	Ocean Steamships	French Ensor Chadwick and others		h	12
@@ -33,7 +30,6 @@
 9602	History of the French Revolution from 1789 to 1814	M. Mignet		h	
 40617	The Teaching and Cultivation of the French Language in England during Tudor and Stuart Times	K. Rebillon Lambley		h	
 71649	French enterprise in Africa: the personal narrative of Lieut. Hourst of his exploration of the Niger	Hourst		ht	13
-12782	Œuvres de Napoléon Bonaparte, Tome II.	Emperor of the French Napoleon I	fr	bhz	
 24538	1914	John Denton Pinkstone French		hz	4
 54866	French and English furniture: distinctive styles and periods described and illustrated	Esther Singleton		hj	6
 38475	The Poems of Philip Freneau, Poet of the American Revolution. Volume 1 (of 3)	Philip Morin Freneau		o	
@@ -42,13 +38,11 @@
 47206	Nineteen Centuries of Drink in England: A History	Richard Valpy French		h	
 46299	With the French Flying Corps	Carroll Dana Winslow		hz	
 12478	Books and Characters, French & English	Lytton Strachey			
-45532	History of Julius Cæsar, Vol. 2 of 2	Emperor of the French Napoleon III		hz	
 45907	Edmund Dulac's Picture-Book for the French Red Cross	Edmund Dulac		cfv	2
 42803	Living on a Little	Caroline French Benton		+k	
 4000	The Immortals: Masterpieces of Fiction, Crowned by the French Academy — Complete				
 24700	A History of French Literature	Edward Dowden		h	
 30129	Old French Fairy Tales	Sophie Ségur		cfv	3
-13192	Œuvres de Napoléon Bonaparte, Tome IV.	Emperor of the French Napoleon I	fr	bhz	
 71688	The French Revolution 1789-1795	Bertha Meriton Gardiner		h	4
 50520	Early French Prisons	Arthur Griffiths		h	
 39801	Fighting with French: A Tale of the New Army	Herbert Strang		+hz	
@@ -68,12 +62,10 @@
 45184	Later Queens of the French Stage	H. Noel Williams		bhj	2
 73772	Love and liberty: A thrilling narrative of the French Revolution of 1792	Alexandre Dumas		+h	
 17935	French Polishing and Enamelling: A Practical Work of Instruction	Richard Bitmead		j	
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
 2455	History of the Catholic Church from the Renaissance to the French Revolution — Volume 2	James MacCaffrey		h	
-19700	Tendresses impériales	Emperor of the French Napoleon I	fr	+bh	
 39909	The Poems of Philip Freneau, Poet of the American Revolution. Volume 3 (of 3)	Philip Morin Freneau		o	
 33062	A Short History of French Literature	George Saintsbury		h	
-10946	Three Frenchmen in Bengal	Samuel Charles Hill		hz	
+10946	Three Frenchmen in Bengal	Samuel Charles Hill		hIz	
 23033	Classic French Course in English	William Cleaver Wilkinson			
 8457	Frenzied Fiction	Stephen Leacock		+uy	
 2528	The Women of the French Salons	Amelia Gere Mason		h	
@@ -88,7 +80,6 @@
 47333	Christmas Stories from French and Spanish Writers			y	
 34381	Great Musical Composers: German, French, and Italian	George T. Ferris		bhj	
 32715	A History of the Third French Republic	C. H. C. Wright		!h	
-13475	Œuvres de Napoléon Bonaparte, Tome V.	Emperor of the French Napoleon I	fr	bhz	
 49438	The Fourteenth of July, and Danton: Two Plays of the French Revolution	Romain Rolland		+dh	
 30041	Mlle. Fouchette: A Novel of French Life	Charles Theodore Murray			
 43831	Our Little French Cousin	Blanche McManus		ch	
@@ -285,7 +276,7 @@
 22237	Messages from the Epistle to the Hebrews	H. C. G. Moule		r	
 74994	John G. Paton, missionary to the New Hebrides, volume 3 (of 3): An autobiography edited by his brother	John Gibson Paton		bhrt	
 47864	The Assyrian and Hebrew Hymns of Praise	Charles Gordon Cumming		hor	
-78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming			4
+78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming		I	4
 75800	John G. Paton, missionary to the New Hebrides, volume 2 (of 3): An autobiography edited by his brother	John Gibson Paton		bhr	
 70401	By-paths in Hebraic bookland	Israel Abrahams			
 52639	Moses and Aaron: Civil and Ecclesiastical Rites, Used by the Ancient Hebrews	Thomas Goodwin		hr	

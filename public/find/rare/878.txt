@@ -324,4 +324,4 @@
 67749	The Story of a Siberian Exile; Followed by a Narrative of Recent Events in Poland	Rufin Piotrowski		bh	
 60376	Cuentos de poeta	Rufino Blanco-Fombona	es	y	
 75779	Két hajó: Novellák	Frigyes Karinthy	hu	y	
-60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
+60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fIov	

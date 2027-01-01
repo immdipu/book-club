@@ -192,7 +192,7 @@ lets-read/986d4159-3e06-409d-b987-7663bc97f1ef	How do Airplanes Fly?	Let’s Rea
 31586	The Very Black	Dean Evans		+!lx	
 33608	Bride Roses	William Dean Howells		+d	
 58532	Une rencontre: roman de deux touristes sur le Saint-Laurent et le Saguenay	William Dean Howells	fr	at	
-47228	Indian Myth and Legend	Donald A. Mackenzie		fhv	14
+47228	Indian Myth and Legend	Donald A. Mackenzie		fhIv	14
 33644	The Secret of the Ninth Planet	Donald A. Wollheim		!ax	
 1349	Russia	Donald Mackenzie Wallace		ht	
 26682	Donahoe's Magazine, Volume 15, No. 2, February 1886			ho	

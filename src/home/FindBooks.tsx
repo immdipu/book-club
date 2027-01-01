@@ -1,18 +1,53 @@
 import { ArrowLeft, Search, X } from 'lucide-react';
 import { useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import { openFound } from '../book/openBook.ts';
-import { browseBooks, type FoundBook, loadBooksFor, searchBooks } from '../find/bookList.ts';
+import {
+  browseBooks,
+  type FoundBook,
+  loadBooksFor,
+  searchBooks,
+  shelvesOf,
+} from '../find/bookList.ts';
 import { coverOf, openBookDrawing } from '../find/covers.ts';
 import { startReading } from '../room/opening.ts';
 import { set, useApp } from '../state.ts';
+
+/** The browser draws the way from the old screen to the new one, as home.css says. An old browser just shows the new one. */
+function smoothly(change: () => void) {
+  if (!document.startViewTransition) {
+    change();
+    return;
+  }
+  const transition = document.startViewTransition(() => flushSync(change));
+  // It fails when something interrupts the movement. The new screen is there anyway.
+  transition.ready.catch(() => {});
+
+  // While it moves, the browser gives every tap to the whole page. So a tap ends the movement.
+  const end = () => transition.skipTransition();
+  // And the second click of a double click does not take the cursor out of the field.
+  const keepCursor = (event: Event) => event.preventDefault();
+  window.addEventListener('pointerdown', end);
+  window.addEventListener('mousedown', keepCursor);
+  void transition.finished.finally(() => {
+    window.removeEventListener('pointerdown', end);
+    window.removeEventListener('mousedown', keepCursor);
+  });
+}
 
 export function SearchField() {
   const query = useApp((state) => state.bookQuery);
   const topic = useApp((state) => state.topic);
   const input = useRef<HTMLInputElement>(null);
+  const open = () => {
+    if (topic === null) smoothly(() => set({ topic: '' }));
+  };
   const close = () => {
-    set({ bookQuery: '', topic: null });
     input.current?.blur();
+    if (topic === null) return;
+    // Or the books that were above the field would move through it.
+    input.current?.closest('.home')?.scrollTo(0, 0);
+    smoothly(() => set({ bookQuery: '', topic: null }));
   };
   const clear = () => {
     set({ bookQuery: '' });
@@ -39,7 +74,9 @@ export function SearchField() {
         spellCheck={false}
         maxLength={100}
         // Not on focus, or nobody could pass the field with the Tab key.
-        onClick={() => set({ topic: topic ?? '' })}
+        // A moment before the tap counts. So the list is often there already, and the books open smoothly.
+        onPointerEnter={() => loadBooksFor('').catch(() => {})}
+        onClick={open}
         onChange={(event) => set({ bookQuery: event.target.value, topic: topic ?? '' })}
         onKeyDown={(event) => {
           if (event.key === 'Escape') {
@@ -112,7 +149,7 @@ export function FoundBooks() {
       )}
       <section className="shelf">
         <h2>Popular books</h2>
-        <BookGrid books={browseBooks('').slice(0, 12)} />
+        <Books className="book-grid" books={browseBooks('').slice(0, 12)} />
       </section>
     </>
   );
@@ -129,6 +166,7 @@ const shownTopics = [
   { letter: '', name: 'Popular' },
   { letter: '+', name: 'Easy to read' },
   { letter: 'l', name: 'Love' },
+  { letter: 'q', name: 'Philosophy' },
   { letter: 'e', name: 'Detective' },
   { letter: 'a', name: 'Adventure' },
   { letter: 'c', name: 'Children' },
@@ -144,7 +182,7 @@ const shownTopics = [
 export function BrowseBooks() {
   const topic = useApp((state) => state.topic) ?? '';
   const loaded = useBooksFor('', topic);
-  const books = useMemo(() => browseBooks(topic), [topic, loaded]);
+  const shelves = useMemo(() => shelvesOf(topic), [topic, loaded]);
   const buttons = useRef<HTMLDivElement>(null);
   // Also after coming back from a book. In the middle, it shows that there are more kinds at both sides.
   useLayoutEffect(() => {
@@ -168,8 +206,17 @@ export function BrowseBooks() {
           </button>
         ))}
       </div>
-      {books.length > 0 && <BookGrid books={books} />}
-      {books.length === 0 && !loaded && <p className="found-nothing">Loading…</p>}
+      {shelves.map(({ name, books }) =>
+        name === '' ? (
+          <Books key={topic} className="book-grid" books={books} />
+        ) : (
+          <section key={name} className="shelf">
+            <h2>{name}</h2>
+            <Books className="shelf-books" books={books} />
+          </section>
+        ),
+      )}
+      {shelves.length === 0 && !loaded && <p className="found-nothing">Loading…</p>}
       {loaded && !loaded.isComplete && <ListFailed />}
     </div>
   );
@@ -178,14 +225,20 @@ export function BrowseBooks() {
 /** "Frankenstein; or, The modern Prometheus" is too long for the place below a cover. */
 const shortTitle = (title: string) => title.split(/[;:(]| — /)[0].trim() || title;
 
-function BookGrid({ books }: { books: FoundBook[] }) {
+function Books({ books, className }: { books: FoundBook[]; className: string }) {
   return (
-    <ul className="book-grid">
+    <ul className={className}>
       {books.map((book) => (
         <li key={book.id}>
           <button className="book" onClick={() => openIt(book)}>
             <span className="cover">
               <FoundCover book={book} />
+              {!book.cover && (
+                <span className="cover-words" aria-hidden="true">
+                  <b>{shortTitle(book.title)}</b>
+                  <span>{book.author}</span>
+                </span>
+              )}
             </span>
             <span className="book-title">{shortTitle(book.title)}</span>
             <span className="book-note">{book.author}</span>
@@ -237,7 +290,15 @@ function notesOf(book: FoundBook): string {
 
 function FoundCover({ book }: { book: FoundBook }) {
   if (book.cover) {
-    return <img className="found-cover" src={book.cover} alt="" loading="lazy" />;
+    return (
+      <img
+        className="found-cover"
+        src={book.cover}
+        alt=""
+        loading="lazy"
+        onLoad={(event) => event.currentTarget.animate({ opacity: [0, 1] }, 200)}
+      />
+    );
   }
   const { cloth, drawing } = coverOf(Number(book.id.split('/')[1]) || book.title.length);
   return (

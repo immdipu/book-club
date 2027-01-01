@@ -341,7 +341,7 @@ lets-read/08d65fe8-f06e-4d53-bcad-eca904a22d22	Neema's Birthday	Let’s Read		+A
 29101	Einige Charaktertypen aus der psychoanalytischen Arbeit	Sigmund Freud	de	p	
 39553	Einiges aus der Geschichte der Astronomie im Alterthum	Friedrich Blass	de	hs	
 75491	Giants in the earth	O. E. Rølvaag		+h	
-43586	A Popular Account of the Manners and Customs of India	Charles Acland		ht	
+43586	A Popular Account of the Manners and Customs of India	Charles Acland		hIt	
 24984	Little Gidding and its inmates in the Time of King Charles I.	John Edward Acland		h	
 22552	Histoire de France 1305-1364 (Volume 4/19)	Jules Michelet	fr	h	
 10862	The White Waterfall	James Francis Dwyer		a	

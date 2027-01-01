@@ -3,7 +3,7 @@ lets-read/9fef53e9-b5db-4dd8-a8b6-ae6c064edc3a	Brushing Is No Fun!	Let’s Read	
 37586	Women's Bathing and Swimming Costume in the United States	Claudia Brush Kidwell		h	
 28068	Het ivoren aapje: Een roman van Brusselsch leven	Herman Teirlinck	nl	!	
 44314	The Story of Brussels	Ernest Gilliat-Smith		h	12
-71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt	6
+71505	Through India and Burmah with pen and brush	A. Hugh Fisher		Ijt	6
 52991	Waterloo Days: The narrative of an Englishwoman resident at Brussels in June 1815	Charlotte A. Eaton		bhz	
 55876	In the Prison City, Brussels, 1914-1918: A Personal Narrative	J. H. Twells		bh	
 16573	The Honorable Senator Sage-Brush	Francis Lynde			
@@ -26,7 +26,7 @@ lets-read/902e3f0a-6c5c-4554-907b-3e9f6d86cf72	The Scientist: Dr. Firdausi Qadri
 53760	Orlowit: mies ja vaimo	Maksim Gorky	fi		
 58041	The Good Englishwoman	Orlo Williams		h	
 61315	Easy to Make Fashions: from Rochelle's Mohlon Orlon Acrylic Fiber. Volume B22.			+	
-38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov	
+38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fIov	
 45632	Beehive for Bairns, Vol. 2: From 1st Size to 2 Years			+	
 14447	Letters to "The Times" upon War and Neutrality (1881-1920)	Thomas Erskine Holland		hz	
 50340	Elémens de la philosophie de Neuton: Mis à la portée de tout le monde	Voltaire	fr	qs	6

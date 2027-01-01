@@ -120,7 +120,7 @@ lets-read/b99d9212-a223-454f-9ebc-5a1a1b1b986e	The Cat in the Ghat!	Let’s Read
 36584	The Blind Beggar of Jericho	Favell Lee Mortimer		+cr	
 65255	Waiting for an Omnibus in the Lowther Arcade on a Rainy Day: A Farce, in One Act	John Maddison Morton		du	
 29215	Some Observations on the Ethnography and Archaeology of the American Aborigines	Samuel George Morton		h	
-31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fov	
+31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fIov	
 58095	The Life and Letters of the Rev. George Mortimer, M.A.	John Armstrong		br	
 64282	Val Sinestra	Martha Morton		+	
 68812	The schoolmaster's trunk, containing papers on home-life in Tweenit	Abby Morton Diaz			

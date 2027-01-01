@@ -57,7 +57,7 @@ lets-read/6ca8890c-4716-4345-8936-4a012f80f100	The Boy Who Always Hears "Don't!"
 48531	The Romaunce of the Sowdone of Babylone and of Ferumbras His Sone Who Conquerede Rome			+afhov	
 49935	Bull-dog Drummond: The Adventures of a Demobilised Officer Who Found Peace Dull	H. C. McNeile		+ae	
 65134	The Women Who Make Our Novels	Grant M. Overton		b	
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhIqr	
 3641	Who Cares? A Story of Adolescence	Cosmo Hamilton		+l	
 7427	Toasts and Forms of Public Address for Those Who Wish to Say the Right Thing in the Right Way	William Pittenger			
 4634	Uncle William: The Man Who Was Shif'less	Jennette Lee		+	
@@ -201,7 +201,7 @@ lets-read/6ca8890c-4716-4345-8936-4a012f80f100	The Boy Who Always Hears "Don't!"
 71388	The man who talked too much	Roy Norton		+uy	
 72029	The man who wouldn't sign up	Tom Purdom		+x	
 77365	Bound to get there: or, A boy who could not be downed	Roy Franklin			
-64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hIr	
 29808	The Man Who Wins	Robert Herrick		+	
 61271	The Man Who Flew	Charles D. Cunningham		exy	
 70512	The life, travels, exploits, frauds and robberies of Charles Speckman, alias Brown, who was executed at Tyburn…	Charles Speckman		beh	
@@ -250,7 +250,7 @@ lets-read/2233b7e5-e799-4528-9a60-52c941bc8471	Ledile's Red Balloon	Let’s Read
 40605	The Motor Boat Club at Nantucket; or, The Mystery of the Dunstan Heir	H. Irving Hancock		+ace	
 2505	The Heir of Redclyffe	Charlotte M. Yonge			
 54608	Ralph Raymond's Heir	Horatio Alger		+e	
-36975	The Lost Heir	G. A. Henty		ah	
+36975	The Lost Heir	G. A. Henty		ahI	
 7146	Cecilia; Or, Memoirs of an Heiress — Volume 2	Fanny Burney		l	
 7152	Cecilia; Or, Memoirs of an Heiress — Volume 3	Fanny Burney		l	
 25579	Ralph the Heir	Anthony Trollope		+	4
@@ -265,7 +265,7 @@ lets-read/2233b7e5-e799-4528-9a60-52c941bc8471	Ledile's Red Balloon	Let’s Read
 26044	Peter and Jane; Or, The Missing Heir	S. Macnaughtan			
 48117	The Heir to Grand-Pré	John Frederic Herbin			
 30074	Jessica, the Heiress	Evelyn Raymond		e	
-58486	The Rajah's Heir	C. Despard		+h	
+58486	The Rajah's Heir	C. Despard		+hI	
 56152	Das Recht der Hagestolze: Eine Heiratsgeschichte aus dem Neckartal	Julius Wolff	de	hlu	
 61208	Sydney Lisle, the Heiress of St. Quentin	Dorothea Moore		+cl	
 75338	The heiress of McGregor: or, Living for self	Lucy Ellen Guernsey		+	

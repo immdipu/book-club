@@ -90,7 +90,7 @@ lets-read/53039198-d387-4870-9257-8defe65c251f	Lost in the Dark	Let’s Read		+A
 13546	The Dark House	I. A. R. Wylie		+!	
 46112	The Dark Ages, and Other Poems	L.		+o	
 59530	Wine-Dark Seas and Tropic Skies: Reminiscences and a Romance of the South Seas	A. Safroni-Middleton		alt	2
-11468	Darkest India	Frederick St. George De Lautour Booth-Tucker		h	
+11468	Darkest India	Frederick St. George De Lautour Booth-Tucker		hI	
 67350	The County: The "Dark Continent" of American Politics	Henry S. Gilbertson		h	
 65885	Dark Destiny	Dwight V. Swain		+!x	
 63099	The Radio Boys in Darkest Africa	Gerald Breckenridge		!ac	
@@ -227,7 +227,7 @@ lets-read/53039198-d387-4870-9257-8defe65c251f	Lost in the Dark	Let’s Read		+A
 45350	Anno Domini 2071	Pieter Harting		x	
 63258	Viagem ao norte do Brazil feita nos annos 1613 a 1614, pelo Padre Ivo D'Evreux	d'Evreux Yves	pt	ht	
 39222	An Annotated Check List of the Mammals of Michoacán, México	E. Raymond Hall and Bernardo Villa Ramírez		!ns	
-52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		h	
+52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		hI	
 49207	Anno Domini 2000; or, Woman's Destiny	Julius Vogel		x	
 26103	Annos de Prosa; A Gratido; O Arrependimento	Camilo Castelo Branco	pt		
 39427	Annouchka: A Tale	Ivan Sergeevich Turgenev		+	

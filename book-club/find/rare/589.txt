@@ -309,7 +309,7 @@
 72896	Kuningattaren romaani: ynnä alkuperäisiä suomalaisia kertomuksia	Kauppis-Heikki and others	fi	h	
 24796	Kuninkaita maanpaossa II	Alphonse Daudet	fi	h	
 72762	Kuningas René'n tytär: Lyrillinen drama yhdessä näytöksessä	Henrik Hertz	fi	d	
-75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fvy	
+75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fIvy	
 76388	Kaksi kuningatarta: Kolminäytöksinen murhenäytelmä	Lauri Haarla	fi	d	
 35340	Kuninkaan toverit	Charles Deslys	fi	h	
 24743	Kuninkaita maanpaossa I	Alphonse Daudet	fi	h	
@@ -328,7 +328,7 @@
 77039	Kuningas Teivas, Pirkkalan valtias: nelinäytöksinen näytelmä	Kaarle Halme	fi	dfv	
 57378	Kuninkaitten aarteet	John Ruskin	fi	q	
 77087	Kyläraittien kuningas: Satakuntalainen kertomus	Kaarle Halme	fi	h	
-12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hjt	
+12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hIjt	
 49661	Niilo Bonpoika Sture 1: Kultainen kaulaketju	C. Georg Starbäck	fi	h	
 59446	Under the Big Dipper	Desiderius George Dery		+h	
 61294	The Cruise of the Little Dipper, and Other Fairy Tales	Susanne K. Langer		+!cfv	4

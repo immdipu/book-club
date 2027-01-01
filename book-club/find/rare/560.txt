@@ -51,7 +51,7 @@ lets-read/09f31935-67aa-4458-b757-f231b33cde65	No Ordinary Herbs	Let’s Read		+
 41603	Toto's Merry Winter	Laura Elizabeth Howe Richards		+c	
 20226	Snow-bound: a winter idyll	John Greenleaf Whittier		o	
 60135	Mexico and Her People of To-day	Nevin O. Winter		h	4
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 12260	Jonas on a Farm in Winter	Jacob Abbott		+c	
 62448	The Life of David Belasco; Vol. 1	William Winter and William Jefferson Winter		bd	8
 16399	A Winter Tour in South Africa	Frederick Young		ht	
@@ -377,6 +377,6 @@ lets-read/09f31935-67aa-4458-b757-f231b33cde65	No Ordinary Herbs	Let’s Read		+
 72194	Abrégé de l'histoire de l'Ukraine	Mykhailo Hrushevskyi	fr	h	
 10916	Parent and Child Volume III., Child Study and Training	Mosiah Hall			
 38459	Bez przewodnika	Cecylia Niewiadomska	pl	a	
-60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		ht	
+60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		hIt	
 57148	Cigar-Box Dioramas: A "How-to-do-it" Handbook	Arminta Neal		j	
 62356	Defensa obligada contra acusaciones gratuitas	Bernardino Nozaleda	es	bhr	

@@ -53,11 +53,11 @@ lets-read/38952cf0-b955-49a7-98aa-fd949c6baaf1	I'm Not Igna!	Let’s Read		+A		h
 77233	La mare eterna: Drama en tres actes	Ignasi Iglesias	ca		
 78387	Mimózák és krizántémok: Nipponföldi mesevilág	Ignácz Kúnos	hu	f	4
 lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from Punjab	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac/Kaka-and-Munni-A-Folktale-from-Punjab__PORTRAIT_V12024.04.04T022823+0000.pdf	https://letsread-images.hamropatro.com/243AkAKR9QcuUcvjyeNOJvrwpVE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ac25b23a-7ef5-468a-a397-5e9dfa23b278.jpg
-6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fv	
-53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ah	
-21985	John Nicholson, the Lion of the Punjaub	R. E. Cholmeley		bhz	
-42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abt	
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fIv	
+53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ahI	
+21985	John Nicholson, the Lion of the Punjaub	R. E. Cholmeley		bhIz	
+42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abIt	
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 47285	Sindbad the Sailor, & Other Stories from the Arabian Nights			afv	
 73759	The ships and sailors of old Salem: the record of a brilliant era of American achievement	Ralph Delahaye Paine		ahz	8
 20774	The Shanty Book, Part I, Sailor Shanties			fjv	
@@ -163,7 +163,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 46775	Tea Drinking in 18th-Century America: Its Etiquette and Equipage	Rodris Roth		h	
 25731	Ancient Egyptian and Greek Looms	H. Ling Roth		h	
 15724	Vi Bookar, Krokar och Rothar: Ur en stadskrönika	Hjalmar Bergman	sv		
-50346	Women of India	Otto Rothfield		h	
+50346	Women of India	Otto Rothfield		hI	
 38985	My Lady Rotha: A Romance	Stanley John Weyman		+hl	2
 21895	The Old Coast Road	Agnes Rothery		ht	
 60512	A Hand-book of Precious Stones	Meyer D. Rothschild		s	

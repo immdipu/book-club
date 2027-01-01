@@ -332,7 +332,7 @@ lets-read/627b6768-a4bf-4753-b70e-fef0fb4e568c	The Engineers: Khaleda Shahriar K
 78899	By foul means	Patrick Leyton			
 58536	The Glory of Grace Effected by Weak Means	J. Church		br	
 23599	The Big Fix	George O. Smith		+!ex	
-27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ah	
+27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ahI	
 27696	A Fine Fix	Ray C. Noll		x	
 67602	The Big Fix!	Richard Wilson		+!x	
 75092	Fix bayonets!	John W. Thomason		+bhz	13

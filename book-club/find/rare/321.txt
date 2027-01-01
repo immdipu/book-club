@@ -110,7 +110,7 @@ lets-read/222fab11-87b7-4128-b9e4-4fafac21f9ea	Hatchu! Ha-aaa-tchu!	Let’s Read
 31963	The Flying Dutchman (Der Fliegende Hollaender): Romantic Opera in Three Acts	Richard Wagner	de	+dfjv	
 30871	Legends & Romances of Brittany	Lewis Spence		fv	2
 13601	Expositions of Holy Scripture: Romans Corinthians (To II Corinthians, Chap. V)	Alexander Maclaren		r	
-47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acl	
+47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acIl	
 48771	Roman Legends: A collection of the fables and folk-lore of Rome	Rachel Harriette Busk		fv	
 47950	Main Currents in Nineteenth Century Literature - 5. The Romantic School in France	Georg Brandes		h	
 52081	A Guide to the Exhibition Illustrating Greek and Roman Life	British Museum. Department of Greek and Roman Antiquities		h	48
@@ -160,7 +160,7 @@ lets-read/222fab11-87b7-4128-b9e4-4fafac21f9ea	Hatchu! Ha-aaa-tchu!	Let’s Read
 33823	The Gay Adventure: A Romance	Richard Bird		+!lu	
 14154	The Tale of Terror: A Study of the Gothic Romance	Edith Birkhead		w	
 64701	The Romance of the Forest, interspersed with some pieces of poetry.	Ann Ward Radcliffe		ehlw	
-6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz	
+6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahIlz	
 57468	A Group of Eastern Romances and Stories from the Persian, Tamil and Urdu			fvy	
 23154	The Hill: A Romance of Friendship	Horace Annesley Vachell		+	
 16467	Musicians of to-day	Romain Rolland		j	
@@ -480,7 +480,7 @@ lets-read/222fab11-87b7-4128-b9e4-4fafac21f9ea	Hatchu! Ha-aaa-tchu!	Let’s Read
 77865	Tour en fer de 300 mètres de hauteur: destinée à l'exposition de 1889	Gustave Eiffel and others	fr		
 45365	Josh Billings, Hiz Sayings	Josh Billings		u	
 53638	The Gentle Art of Faking	Riccardo Nobili		hj	2
-65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!p	
+65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!Ip	
 70066	Twenty years a fakir	S. James Weldon		abu	
 42929	Sperduti nel buio: Dramma in tre atti	Roberto Bracco	it	d	
 69689	A Pál-utcai fiúk: Regény kis diákok számára	Ferenc Molnár	hu	c	4

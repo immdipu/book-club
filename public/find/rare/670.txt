@@ -43,7 +43,7 @@ lets-read/8ddb7ba9-f421-4973-a95f-380ebfc38b6f	Jobs	Let’s Read		+A		https://st
 12642	The Lady's Album of Fancy Work for 1850				
 46822	Souvenir Album of the Great European War			hz	10
 55145	The Orchid Album, Volume 1	Thomas Moore		n	11
-31226	Rulers of India: Albuquerque	H. Morse Stephens		bhz	
+31226	Rulers of India: Albuquerque	H. Morse Stephens		bhIz	
 23467	Fairy's Album			cfov	2
 37767	The Phil May Album	Phil May		ju	17
 53404	The Album Writer's Friend			+ou	
@@ -78,13 +78,13 @@ lets-read/8ddb7ba9-f421-4973-a95f-380ebfc38b6f	Jobs	Let’s Read		+A		https://st
 64786	The Kashf al-mahjúb: The oldest Persian treatise on Súfiism	‘Ali ibn ‘Usman Hujviri		r	
 2753	Ali Pacha	Alexandre Dumas		h	
 37679	Ali Baba, or the Forty Thieves			afv	
-13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hr	
+13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hIr	
 51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh	
 47665	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 2	Ali Bey	it	ht	
 74880	The story of Aaron (so named) the son of Ben Ali: Told by his friends and acquaintances	Joel Chandler Harris		+cfv	2
 36566	The Roycroft Dictionary, Concocted by Ali Baba and the Bunch on Rainy Days.	Elbert Hubbard		u	
 3320	Mohammed Ali and His House	L. Mühlbach		+hl	
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 47664	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 1	Ali Bey	it	ht	
 47667	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 4	Ali Bey	it	ht	
 43919	Ali Baba en de veertig roovers (Verhaal uit de Duizend en een Nacht)		nl	fhv	

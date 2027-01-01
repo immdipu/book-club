@@ -11,7 +11,7 @@
 2141	Strictly Business: More Stories of the Four Million	O. Henry		+y	
 26523	The Jessica Letters: An Editor's Romance	Paul Elmer More and Corra Harris		l	
 2740	More Letters of Charles Darwin — Volume 2	Charles Darwin		s	
-7518	More Jataka Tales	Ellen C. Babbitt		+cfv	
+7518	More Jataka Tales	Ellen C. Babbitt		+cfIv	
 27176	More Beasts (For Worse Children)	Hilaire Belloc		cou	
 13648	More Nonsense	Edward Lear		cou	
 3462	More Hunting Wasps	Jean-Henri Fabre		ns	
@@ -310,7 +310,7 @@
 19183	Hedda Gabler: Dramo en kvar aktoj	Henrik Ibsen	eo	!d	
 68579	A spray of lilac, and other poems and songs	M. Hedderwick-Browne		+o	
 44261	History of the Pirates Who Infested the China Sea From 1807 to 1810	Yung-lun Yüan		hz	
-13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hr	
+13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hIr	
 22206	An Old Meerschaum	David Christie Murray		l	
 75838	Berge Meere und Giganten: Roman	Alfred Döblin	de	+!x	
 42339	Das Meer: Roman	Bernhard Kellermann	de	+	

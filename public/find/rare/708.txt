@@ -50,7 +50,7 @@ lets-read/1afe889c-1b97-4094-8c3b-f357ff495ae8	What's Ameena Up To?	Let’s Read
 70136	Islâm	Syed Ameer Ali		hr	
 26842	The Sense of Beauty: Being the Outlines of Aesthetic Theory	George Santayana		jq	
 520	The Life and Adventures of Santa Claus	L. Frank Baum		acfv	
-11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fv	
+11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fIv	
 22658	Visitas ao Santissimo Sacramento e a Maria Santissima para todos os dias do mez		pt	r	
 48429	Soliloquies in England, and Later Soliloquies	George Santayana		hq	
 25896	Tommy Trot's Visit to Santa Claus	Thomas Nelson Page		+ac	
@@ -60,7 +60,7 @@ lets-read/1afe889c-1b97-4094-8c3b-f357ff495ae8	What's Ameena Up To?	Let’s Read
 42344	My Airships; The Story of My Life	Alberto Santos-Dumont		b	2
 54508	The Santa Claus' Book of Games and Puzzles			+cu	6
 58331	Recuerdos de mi vida (tomo 1 de 2)	Santiago Ramón y Cajal	es	b	
-35060	Santal folk tales	A. Campbell		+fv	
+35060	Santal folk tales	A. Campbell		+fIv	
 35612	Three Philosophical Poets: Lucretius, Dante, and Goethe	George Santayana		q	
 66373	Reglas y consejos sobre investigación científica	Santiago Ramón y Cajal	es		
 17771	Winds Of Doctrine: Studies in Contemporary Opinion	George Santayana		q	

@@ -58,7 +58,7 @@ lets-read/3a74f370-21ad-4d8e-9d9c-bc034b482f26	The Shuttle of Everlasting Youth	
 40603	The Root of All Evil	J. S. Fletcher			
 16004	The Evil Eye; Or, The Black Spector	William Carleton		h	
 5743	The Evil Shepherd	E. Phillips Oppenheim		e	
-8940	An Essay on the Evils of Popular Ignorance	John Foster		q	
+8940	An Essay on the Evils of Popular Ignorance	John Foster		Iq	
 10377	The Evil Guest	Joseph Sheridan Le Fanu		w	
 8654	The Fallen Star, or, the History of a False Religion by E.L. Bulwer; And, A Dissertation on the Origin of Evil…	Edward Bulwer Lytton Lytton and Henry Brougham Brougham and Vaux		qr	
 70196	Evil eye in the western Highlands	Robert Craig Maclagan		fhr	

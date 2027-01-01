@@ -69,7 +69,7 @@
 52536	Väriä ja viivoja: Werner von Heidenstamin, Oscar Levertinin y.m. novelleja	Verner von Heidenstam and others	fi	y	
 34046	Whispering Wires	Henry Leverage		+e	
 5236	The Confessions of Harry Lorrequer — Volume 3	Charles Lever		au	
-38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahl	
+38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahIl	
 68951	The gray brotherhood	Henry Leverage		+e	
 5234	The Confessions of Harry Lorrequer — Volume 1	Charles Lever		au	
 12009	Jean Jacques Rousseau: Een beeld van zijn leven en werken	Henriette Roland Holst-Van der Schalk	nl	bh	
@@ -175,7 +175,7 @@
 77583	Geschiedenis van Arthur Pendennis: Zijn voor- en tegenspoed, zijn vrienden en zijn grootsten vijand	William Makepeace Thackeray	nl		
 41240	Kinderen uit m'n klas	P. J. Cohen de Vries	nl	c	
 61112	A New Light of Alchymie	Michal Sedziwój and Paracelsus		hqrs	
-38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov	
+38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fIov	
 3162	The Enchanted Typewriter	John Kendrick Bangs		ux	
 11309	The Booming of Acre Hill, and Other Reminiscences of Urban and Suburban Life	John Kendrick Bangs		uy	
 2618	A House-Boat on the Styx	John Kendrick Bangs		+u	

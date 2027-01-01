@@ -212,7 +212,7 @@
 50232	The Boys' Life of Lafayette	Helen Nicolay		bh	
 17440	Amadis of Gaul, an opera	Nicola Francesco Haym		dflv	
 56946	St Nicotine of the Peace Pipe	Edward Vincent Heward		h	
-36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		nt	3
+36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		Int	3
 36311	The Problem of 'Edwin Drood': A Study in the Methods of Dickens	W. Robertson Nicoll			
 75564	The puzzle of life and how it has been put together: A short history of the formation of the earth, with its…	Arthur Nicols		cs	2
 31550	The first essay on the political rights of women	Jean-Antoine-Nicolas de Caritat Condorcet		hq	
@@ -220,7 +220,7 @@
 69632	The cynic's breviary: Maxims and anecdotes from Nicolas de Chamfort	Sébastien-Roch-Nicolas Chamfort			
 43501	Œuvres Complètes de Chamfort (Tome 3)	Sébastien-Roch-Nicolas Chamfort	fr		
 26852	The Blue Germ	Maurice Nicoll		+x	
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 36879	Nicotiana; Or, The Smoker's and Snuff-Taker's Companion	Henry James Meller		h	
 44373	Œuvres Complètes de Chamfort (Tome 5)	Sébastien-Roch-Nicolas Chamfort	fr		
 43956	Œuvres complètes de Chamfort (Tome 4)	Sébastien-Roch-Nicolas Chamfort	fr	d	
@@ -290,7 +290,7 @@
 12056	Phases of Faith; Or, Passages from the History of My Creed	Francis William Newman		br	
 10164	The Black Creek Stopping-House, and Other Stories	Nellie L. McClung		y	
 27095	The Boy Ranchers at Spur Creek; Or, Fighting the Sheep Herders	Willard F. Baker		+ac	
-38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahl	
+38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahIl	
 58628	Watermelon Mystery at Sugar Creek	Paul Hutchens		!ace	
 13652	Exposition of the Apostles' Creed	James Dodds		r	
 68343	Cato, the creeper; or, The demon of Dead-Man's Forest	Frederick H. Dewey		+ae	
@@ -328,7 +328,7 @@
 58518	Kissing the Rod: A Novel. (Vol. 2 of 3)	Edmund Yates			
 58517	Kissing the Rod: A Novel. (Vol. 1 of 3)	Edmund Yates		l	
 58519	Kissing the Rod: A Novel. (Vol. 3 of 3)	Edmund Yates			
-64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hIr	
 17227	Rod of the Lone Patrol	H. A. Cody		+ac	
 58018	The Rod in Pickle; or, An Answer to the Appeal of John Church, the Obelisk Preacher	T. Latham		h	
 7522	King Coal: a novel	Upton Sinclair		+!	

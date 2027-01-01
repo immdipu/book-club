@@ -50,7 +50,7 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 5089	Boris Godunov: a drama in verse	Aleksandr Sergeevich Pushkin		+d	
 22474	Fringilla: Some Tales In Verse	R. D. Blackmore		+o	4
 26972	Die Theorie des Romans: Ein geschichtsphilosophischer Versuch über die Formen der großen Epik	György Lukács	de	!q	
-323	Verses 1889-1896	Rudyard Kipling		+o	
+323	Verses 1889-1896	Rudyard Kipling		+Io	
 487	Songs of Travel, and Other Verses	Robert Louis Stevenson		+o	
 3255	Moments of Vision and Miscellaneous Verses	Thomas Hardy		+o	
 28865	Der Judenstaat: Versuch einer modernen Lösung der Judenfrage	Theodor Herzl	de	h	
@@ -134,7 +134,7 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 69419	American Indian love lyrics, and other verse, from the songs of the North American Indians			o	
 8132	Life in the Clearings versus the Bush	Susanna Moodie		bht	
 45173	Ballades and Verses Vain	Andrew Lang		o	
-50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	t	
+50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	It	
 4549	Artemis to Actaeon, and Other Verses	Edith Wharton		fov	
 55341	Up in Maine: Stories of Yankee Life Told in Verse	Holman Day		ou	
 65062	Anthology of Magazine Verse for 1914			+!o	
@@ -232,7 +232,7 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 53149	The Dyak chief, and other verses	Erwin Clarkson Garrett		ao	
 22836	Town Versus Country	Mary Russell Mitford			
 32277	Characters from Life; Or, Moral Hints. In Verse	James Parkerson		o	
-20370	Rhymes of the East and Re-collected Verses	Dum-Dum		ou	
+20370	Rhymes of the East and Re-collected Verses	Dum-Dum		Iou	
 3675	Die Versuchung des Pescara	Conrad Ferdinand Meyer	de	h	
 16898	Green Bays. Verses and Parodies	Arthur Quiller-Couch		ou	
 47835	Gróf Kaczaifalvi László avagy a természetes ember	Ferenc Verseghy	hu		3
@@ -303,7 +303,7 @@ lets-read/34fe6181-a69c-4ce0-b3ff-197e2223e65e	Dogs versus Cats	Let’s Read		+A
 16904	'Hello, soldier!': Khaki verse	Edward Dyson		+hoz	
 60330	A King's Daughter: A Tragedy in Verse	John Masefield		+!d	
 32138	Vers Ispahan	Pierre Loti	fr	t	
-13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	h	
+13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	hI	
 27961	Op Martinique en Sint-Vincent, de veelgeteisterde eilanden	Gerrit Verschuur	nl	hst	
 77767	The Christmas child: and other verse for children	Nora Archibald Smith			
 71866	War: A poem in blank verse	John Spateman		o	

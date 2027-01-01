@@ -384,7 +384,7 @@ lets-read/96d89f60-6791-4f74-aad2-0fe7a3d859c2	O Pizza Planet	Let’s Read		+A		
 69864	Schulmädelgeschichten: für Mädchen von 7-12 Jahren	Marie Beeg	de	cy	2
 37994	Ini: Ein Roman aus dem ein und zwanzigsten Jahrhundert	Julius von Voss	de	lx	
 64245	Die letzten zwanzig Jahre deutscher Litteraturgeschichte 1880–1900	Emil Thomas	de	h	
-70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	h	12
+70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	hI	12
 40138	Der Hirtenknabe Nikolas; oder, Der deutsche Kinderkreuzzug im Jahre 1212	Leopold Schefer	de	h	
 47193	Reise nach dem skandinavischen Norden und der Insel Island im Jahre 1845. Zweiter Band.	Ida Pfeiffer	de	t	
 47941	Das Labyrinth: Ein Lebenslauf aus dem 18. Jahrhundert	Ina Seidel	de	!fhv	

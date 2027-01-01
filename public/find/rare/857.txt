@@ -109,7 +109,7 @@
 15911	Narrative of a Voyage to the Northwest Coast of America in the years 1811, 1812, 1813, and 1814 or the First…	Gabriel Franchère		aht	
 76193	Mr. Ray's travels, Vol. 2: A collection of curious travels and voyages. Containing Dr Leonhart Rauwolf's…	John Ray and Leonhard Rauwolf		hst	
 46932	Voyage en Orient, Volume 2: Les nuits du Ramazan; De Paris à Cythère; Lorely	Gérard de Nerval	fr	t	
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 1436	A Voyage to Abyssinia	Jerónimo Lobo		hrt	
 19588	La poste par pigeons voyageurs: Souvenir du siége de Paris	Prudent René-Patrice Dagron	fr	hz	
 7777	Narrative of the Voyages Round the World, Performed by Captain James Cook	Andrew Kippis		abht	
@@ -118,7 +118,7 @@
 7476	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 03	Richard Hakluyt		ht	
 39013	North-Pole Voyages	Zachariah Atwell Mudge		aht	
 15556	Voyages en France pendant les années 1787, 1788, 1789	Arthur Young	fr	ht	
-76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		ht	
+76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		hIt	
 2660	Early Australian Voyages: Pelsart, Tasman, Dampier	John Pinkerton		aht	
 33539	Voyage musical en Allemagne et en Italie, I	Hector Berlioz	fr	jt	
 61155	The Three Voyages of Captain Cook Round the World, Vol. III. Being the First of the Second Voyage	James Cook and Georg Forster		ht	
@@ -168,7 +168,7 @@
 38242	Voyage en Égypte et en Syrie - Tome 1	C.-F. Volney	fr	ht	
 27235	The Voyage Alone in the Yawl "Rob Roy"	John MacGregor		at	4
 62507	The Three Voyages of Captain Cook Round the World. Vol. VI. Being the Second of the Third Voyage	James Cook		ht	2
-14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah	
+14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ahI	
 46591	The Strange Voyage and Adventures of Domingo Gonsales, to the World in the Moon	Francis Godwin		ax	
 16471	A General History and Collection of Voyages and Travels, Volume 16	Robert Kerr		ht	
 23801	Relation originale du voyage de Jacques Cartier au Canada en 1534	Jacques Cartier	fr	ht	
@@ -265,7 +265,7 @@
 20609	The Voyageur and Other Poems	William Henry Drummond		o	
 5064	The Voyage of the Hoppergrass	Edmund Lester Pearson		+acu	
 15823	Voyages abracadabrants du gros Philéas	Olga de Pitray	fr	u	3
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 23610	Voyages du capitaine Robert Lade en differentes parties de l'Afrique, de l'Asie et de l'Amérique	abbé Prévost	fr	ht	
 71011	A voyage to Senegal: or, Historical, philosophical, and political memoirs, relative to the discoveries…	Jean Baptiste Léonard Durand		ht	3
 15434	En Kabylie: Voyage d'une Parisienne au Djurjura	J. Vilbort	fr	at	

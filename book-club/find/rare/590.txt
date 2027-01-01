@@ -145,7 +145,7 @@ lets-read/9db7ca55-ddb6-49bb-9a21-35327feaf886	Mother Nature's Bad Hair Day	Let‚
 66668	Butterflies and Moths, Shown to the Children	Theodore Wood		cn	
 31388	Mother Truth's Melodies. Common Sense For Children. A Kindergarten	E. P. Miller		+co	6
 41507	Freezing a Mother-in-Law; or, Suspended Animation: A farce in one act	T. Edgar Pemberton		+du	
-68572	My mother India	Dalip Singh Saund		!h	
+68572	My mother India	Dalip Singh Saund		!hI	
 53642	Two Mothers	John G. Neihardt		+!d	
 68908	Mother Bunny and her flowers	Laura Rountree Smith		cn	7
 25714	Mother Hubbard, Her Picture Book,	Walter Crane		c	9
@@ -556,7 +556,7 @@ lets-read/9db7ca55-ddb6-49bb-9a21-35327feaf886	Mother Nature's Bad Hair Day	Let‚
 73042	The well of loneliness	Radclyffe Hall			
 64701	The Romance of the Forest, interspersed with some pieces of poetry.	Ann Ward Radcliffe		ehlw	
 40616	Fiends, Ghosts, and Sprites	John Netten Radcliffe		fv	
-78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		f	7
+78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		fI	7
 49277	'Twixt Earth and Stars: Poems	Radclyffe Hall		+o	
 74643	The Italian, Volume 1 (of 3): or, the confessional of the Black Penitents	Ann Ward Radcliffe		lw	
 43652	Les myst√®res d'Udolphe	Ann Ward Radcliffe	fr	w	2

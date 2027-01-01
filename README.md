@@ -9,7 +9,7 @@ everyone sees the same page, on a phone or a laptop.
 
 ## Features
 
-- **Find a book.** Search about 75,000 free books or look around by kind: love, detective, easy to
+- **Find a book.** Search about 75,000 free books or look around by kind: love, philosophy, easy to
   read. Tap one, and it opens. There are classics in many languages, picture books and textbooks.
 - **Read along.** The person who opened the app turns the pages. The others follow, or look around on
   their own and jump back.

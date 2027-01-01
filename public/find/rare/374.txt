@@ -115,7 +115,7 @@
 2088	Life and Letters of Charles Darwin — Volume 2	Charles Darwin		bs	
 70320	The Navy of the American Revolution: Its administration, its policy, and its achievements	Charles Oscar Paullin		hz	
 39421	Mount Everest, the Reconnaissance, 1921	Charles Howard-Bury and others		!ht	8
-15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hr	
+15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hIr	
 35402	Poems & Ballads (First Series)	Algernon Charles Swinburne		o	
 22792	Perils and Captivity	Charlotte-Adelaïde Dard and others		ah	
 37599	The Legend of the Glorious Adventures of Tyl Ulenspiegel in the land of Flanders and elsewhere	Charles de Coster		+fhv	3
@@ -125,7 +125,7 @@
 19011	Charlotte Brontë and Her Circle	Clement King Shorter		b	
 3015	The Man-Made World; Or, Our Androcentric Culture	Charlotte Perkins Gilman			
 39934	Traditions, Superstitions and Folk-lore	Charles Hardwick		fhv	
-16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hr	
+16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hIr	
 50489	Poems in Prose	Charles Baudelaire		o	
 72924	Social Civics	William Bennett Munro and Charles Eugene Ozanne		!h	4
 23344	The Magic Fishbone	Charles Dickens		cfx	
@@ -230,7 +230,7 @@
 27552	Representative Plays by American Dramatists: 1856-1911: Rip van	Charles Burke		+d	
 18548	Transactions of the American Society of Civil Engineers, vol. LXVIII, Sept. 1910	Charles M. Jacobs		h	3
 6589	A History of Modern Europe, 1792-1878	Charles Alan Fyffe		hz	
-16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		h	
+16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		hI	
 11571	Mr. Punch's History of the Great War	Charles L. Graves		huz	10
 21864	Journeys Through Bookland, Vol. 6	Charles Herbert Sylvester		coy	6
 25997	Air Service Boys Flying for Victory; Or, Bombing the Last German Stronghold	Charles Amory Beach		ahz	

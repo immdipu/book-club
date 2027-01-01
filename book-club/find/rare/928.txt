@@ -68,7 +68,7 @@ lets-read/a7f41af3-2e70-400c-bc87-aa484a665236	Randai Theater	Let’s Read		+A		
 33102	Bloodletting Instruments in the National Museum of History and Technology	Audrey B. Davis and Toby A. Appel		h	13
 41070	The Native Races [of the Pacific states], Volume 1, Wild Tribes	Hubert Howe Bancroft		h	8
 52569	The Bondage and Travels of Johann Schiltberger, a Native of Bavaria, in Europe, Asia, and Africa, 1396-1427	Johannes Schiltberger		bhtz	
-40920	Nationalismus	Rabindranath Tagore	de	hq	
+40920	Nationalismus	Rabindranath Tagore	de	hIq	
 24778	The National Nursery Book			+cfv	7
 50350	History, Manners, and Customs of the Indian Nations Who Once Inhabited Pennsylvania and the Neighbouring…	John Gottlieb Ernestus Heckewelder		h	2
 60929	Our National Parks	John Muir		n	3
@@ -144,7 +144,7 @@ lets-read/a7f41af3-2e70-400c-bc87-aa484a665236	Randai Theater	Let’s Read		+A		
 3042	The Hispanic Nations of the New World: A Chronicle of Our Southern Neighbors	William R. Shepherd		h	
 44508	The Myth of a Guilty Nation	Albert Jay Nock		h	
 52532	Saguaro National Monument, Arizona	Napier Shelton and Natt N. Dodge		!n	8
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
 56209	Gettysburg National Military Park, Pennsylvania	Frederick Tilberg		hz	7
 32776	Women of the Teutonic Nations	Hermann Schoenfeld		h	
 42266	Antiquities of the Mesa Verde National Park: Cliff Palace	Jesse Walter Fewkes		h	9
@@ -172,7 +172,7 @@ lets-read/a7f41af3-2e70-400c-bc87-aa484a665236	Randai Theater	Let’s Read		+A		
 60574	The Geologic Story of Yellowstone National Park	William R. Keefer		s	12
 38014	Government in the United States, National, State and Local	James Wilford Garner		h	
 47247	Manassas (Bull Run) National Battlefield Park, Virginia [1953]	Francis Wilshin		hz	4
-53491	Famous Fights of Indian Native Regiments	Reginald Hodder		hz	
+53491	Famous Fights of Indian Native Regiments	Reginald Hodder		hIz	
 37918	Rocky Mountain National Park [Colorado]	United States. Department of the Interior		nt	8
 7900	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 05	Richard Hakluyt		ahtz	
 66746	Brief guide: National Gallery of Art	National Gallery of Art		jt	2
@@ -635,8 +635,8 @@ lets-read/a7f41af3-2e70-400c-bc87-aa484a665236	Randai Theater	Let’s Read		+A		
 54449	Suomen Kansan Vanhoja Runoja ynnä myös Nykyisempiä Lauluja 1		fi	fov	
 71817	Mistä ihmiset elävät: ynnä muita kertomuksia	Lev Lvovich Tolstoy	fi	y	
 72896	Kuningattaren romaani: ynnä alkuperäisiä suomalaisia kertomuksia	Kauppis-Heikki and others	fi	h	
-59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!y	
-75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fvy	
+59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!Iy	
+75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fIvy	
 71366	Sadun satu: ynnä muita satuja	Selma Lagerlöf	fi	y	
 74685	Kaunis päivä: ynnä muita kertomuksia	Herman Bang	fi	y	
 76133	Erakko: Ynnä muita kertomuksia	Ebba Pauli	fi	ry	

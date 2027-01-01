@@ -109,7 +109,7 @@ lets-read/e29ccd9a-14c6-449b-83bc-b363dabd3d81	The Mouse with Hats	Let’s Read	
 11127	The Case of Jennie Brice	Mary Roberts Rinehart		+!e	
 75476	The poisoned chocolates case	Anthony Berkeley		!e	
 59826	The Unadjusted Girl, With Cases and Standpoint for Behavior Analysis	William Isaac Thomas		p	
-12820	The Case for India	Annie Besant		h	
+12820	The Case for India	Annie Besant		hI	
 26447	The Strange Case of Mortimer Fenley	Louis Tracy		+e	
 72719	The Greene murder case	S. S. Van Dine		e	
 48168	Funny stories told by the soldiers: pranks, jokes and laughable affairs of our boys and their allies in the…	Carleton B. Case		+uy	
@@ -182,7 +182,7 @@ lets-read/e29ccd9a-14c6-449b-83bc-b363dabd3d81	The Mouse with Hats	Let’s Read	
 66051	The Millbank Case: A Maine Mystery of To-day	George Dyre Eldridge		e	
 72197	The Akkra case	Miriam Allen De Ford		!ex	
 32221	The Case and Exceptions: Stories of Counsel and Clients	Frederick Trevor Hill		ey	
-33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hz	
+33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hIz	
 72816	The case with nine solutions	J. J. Connington		+e	
 67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e	
 20253	Llibre D'històries	Raimón Casellas	ca	y	

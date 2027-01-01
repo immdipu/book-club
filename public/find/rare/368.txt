@@ -31,7 +31,7 @@
 33309	Through the Postern Gate: A Romance in Seven Days	Florence L. Barclay		+l	
 9562	Barclay of Ury, and other poems	John Greenleaf Whittier		+o	
 29944	Tres Homes Dins D'una Barca (Sense comptar-hi el gos)	Jerome K. Jerome	ca	u	
-32102	Barclay of the Guides	Herbert Strang		ah	
+32102	Barclay of the Guides	Herbert Strang		ahI	
 72461	Over the Santa Fé Trail, 1857	William Barclay Napton		aht	3
 60307	Returned Empty	Florence L. Barclay		+l	
 56666	Rukousnauha: Romaani	Florence L. Barclay	fi	l	
@@ -93,7 +93,7 @@
 13299	Mythes chaldéens	Léon Alexandre Heuzey	fr	fhv	
 11165	Wild Wings: A Romance of Youth	Margaret Piper Chalmers		+!l	
 27237	An Essay on the Scriptural Doctrine of Immortality	James Challis		qr	
-66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae	
+66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+aeI	
 18366	The Challenge of the North	James B. Hendryx		+!a	
 61041	Aleph, the Chaldean; or, the Messiah as Seen from Alexandria	E. F. Burr		h	
 57002	The Challoners	E. F. Benson		+	
@@ -153,7 +153,7 @@
 15139	Notizie del pubblico giardino de' semplici di Padova compilate intorno l'anno 1771	Giovanni Marsili	it	hns	
 47403	Children Above 180 IQ Stanford-Binet: Origin and Development	Leta Stetter Hollingworth		p	
 63593	Outing; Vol. XIII.; October, 1888 to March, 1889				
-323	Verses 1889-1896	Rudyard Kipling		+o	
+323	Verses 1889-1896	Rudyard Kipling		+Io	
 14558	Darwinism (1889)	Alfred Russel Wallace		s	
 14091	Barkham Burroughs' Encyclopaedia of Astounding Facts and Useful Information, 1889	Barkham Burroughs			2
 32282	Elevator Systems of the Eiffel Tower, 1889	Robert M. Vogel		hj	5

@@ -92,7 +92,7 @@
 14918	Souvenirs de la maison des morts	Fyodor Dostoyevsky	fr		
 49110	Pelaaja	Fyodor Dostoyevsky	fi		
 76485	Sämtliche Werke 19: Die Erniedrigten und Beleidigten	Fyodor Dostoyevsky	de	+!	
-19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a	
+19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+aI	
 76303	Sämtliche Werke 18: Aus einem Totenhause	Fyodor Dostoyevsky	de	!	
 49251	Muistelmia kuolleesta talosta	Fyodor Dostoyevsky	fi		
 37525	Dvojník. Nétička Nezvánova a Malinký Hrdina	Fyodor Dostoyevsky	cs		

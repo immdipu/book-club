@@ -20,7 +20,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 8824	Poems in Two Volumes, Volume 2	William Wordsworth		+o	
 16426	Unknown Mexico, Volume 1 (of 2)	Carl Lumholtz		at	8
 22797	Diderot and the Encyclopædists (Vol. 2 of 2)	John Morley		hq	
-53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Emperor of Hindustan Jahangir		bh	
+53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Jahangir		bhI	
 2408	Die Leiden des jungen Werther — Band 2	Johann Wolfgang von Goethe	de		
 42081	The Diary of John Evelyn (Volume 2 of 2)	John Evelyn		bhz	
 44126	The Histories of Polybius, Vol. 2 (of 2)	Polybius		hz	
@@ -103,11 +103,11 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 15220	The Life and Work of Susan B. Anthony (Volume 1 of 2)	Ida Husted Harper		bh	3
 48772	The Poems of John Donne, Volume 2 (of 2)	John Donne		!o	
 41359	The Golden Bough: A Study in Comparative Religion (Vol. 2 of 2)	James George Frazer		frv	
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		hI	3
 9629	Ghost Stories of an Antiquary Part 2: More Ghost Stories	M. R. James		ewy	
 63832	The castles and abbeys of England; Vol. 2 of 2	William Beattie		hj	21
 29091	The Complete Poetical Works of Samuel Taylor Coleridge. Vol 1 (of 2)	Samuel Taylor Coleridge		+o	26
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 44494	History of Civilization in England, Vol. 2 of 3	Henry Thomas Buckle		h	
 25096	The Roman Traitor, Vol. 2	Henry William Herbert		h	
 59584	Ultima Thule; or, A Summer in Iceland. vol. 1/2	Richard Francis Burton		t	9
@@ -138,7 +138,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 51492	Armenia, Travels and Studies (Volume 1 of 2)	H. F. B. Lynch		ht	12
 28335	How Two Boys Made Their Own Electrical Apparatus	Thomas M. St. John		+c	5
 53669	Portable Flame Thrower M2-2	United States. War Department		hz	5
-16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hr	
+16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hIr	
 56054	Les trois mousquetaires, Volume 1 (of 2)	Alexandre Dumas and Auguste Maquet	fr	ah	22
 57868	The Middle Kingdom, Volume 1 (of 2)	S. Wells Williams		h	11
 40798	A History of the Reformation (Vol. 2 of 2)	Thomas M. Lindsay		h	
@@ -179,13 +179,13 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 9609	Joseph Andrews, Vol. 2	Henry Fielding		u	
 584	Our Nig; Or, Sketches from the Life of a Free Black, in a Two-story White House, North	Harriet E. Wilson		+	
 31377	Weird Tales. Vol. 1 (of 2)	E. T. A. Hoffmann		xy	
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 25678	On the Old Road Vol. 1 (of 2)	John Ruskin		j	
 72464	Mirror for Magistrates, Volume 2, Part 1			o	
 6235	The Battle of the Strong: A Romance of Two Kingdoms — Volume 6	Gilbert Parker		+hl	
 2333	Critical and Historical Essays — Volume 2	Thomas Babington Macaulay Macaulay		h	
 7014	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 2	Alexander von Humboldt and Aimé Bonpland		nst	
-46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
 40149	A History of Art in Ancient Egypt, Vol. 2 (of 2)	Georges Perrot and Charles Chipiez		hj	6
 46614	A Guide to the Study of Fishes, Volume 1 (of 2)	David Starr Jordan		ns	26
 74980	The best stories of Sarah Orne Jewett, Volume 2 (of 2)	Sarah Orne Jewett		y	
@@ -223,7 +223,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 33363	The Poetical Works of Elizabeth Barrett Browning, Volume 2	Elizabeth Barrett Browning		+o	
 49247	A History of Matrimonial Institutions, Vol. 2 of 3	George Elliott Howard		h	
 637	The Letters of Robert Louis Stevenson — Volume 2	Robert Louis Stevenson			
-45456	History of Julius Cæsar, Vol. 1 of 2	Emperor of the French Napoleon III		h	2
+45456	History of Julius Cæsar, Vol. 1 of 2	Napoleon III		h	2
 9072	Life of Johnson, Volume 2	James Boswell		b	
 33437	Cyclopedia of Telephony and Telegraphy, Vol. 2	American School of Correspondence			14
 43894	The History of Modern Painting, Volume 2 (of 4)	Richard Muther		hj	21
@@ -260,14 +260,14 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 40389	The Life of John Marshall, Volume 2: Politician, diplomatist, statesman, 1789-1801	Albert J. Beveridge		bh	3
 49175	Memoirs of the Empress Josephine, Vol. 1 of 2	Madame de Rémusat		bh	
 39273	History of European Morals From Augustus to Charlemagne (Vol. 1 of 2)	William Edward Hartpole Lecky		hq	
-53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Emperor of Hindustan Jahangir		bh	
+53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Jahangir		bhI	
 46058	Two Tragedies of Seneca: Medea and The Daughters of Troy	Lucius Annaeus Seneca		d	
 46649	The Chronicles of Newgate, vol. 1/2	Arthur Griffiths		h	9
 55192	A History of North American Birds; Land Birds; Vol. 2 of 3	Spencer Fullerton Baird and others		ns	16
 43321	Histoire de France 814-1189 (Volume 2/19)	Jules Michelet	fr	h	
 52873	A History of Sarawak under Its Two White Rajahs 1839-1908	S. Baring-Gould and C. A. Bampfylde		h	6
 16782	Memoir, Correspondence, and Miscellanies, From the Papers of Thomas Jefferson, Volume 2	Thomas Jefferson		bh	
-48768	The Works of the Emperor Julian, Vol. 2	Emperor of Rome Julian		hq	
+48768	The Works of the Emperor Julian, Vol. 2	Julian		hq	
 47766	The Propaganda for Reform in Proprietary Medicines, Vol. 1 of 2	Council on Pharmacy and Chemistry			5
 71887	Advice to a wife and mother in two parts: Embracing advice to a wife, and advice to a mother	Pye Henry Chavasse			
 47767	The Propaganda for Reform in Proprietary Medicines, Vol. 2 of 2	Council on Pharmacy and Chemistry			6

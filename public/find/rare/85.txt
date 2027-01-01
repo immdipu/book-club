@@ -364,7 +364,7 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 43672	The Expositor's Bible: The Book of Isaiah, Volume 2 (of 2)	George Adam Smith		hr	
 1706	A History of Science — Volume 2	Henry Smith Williams and Edward Huntington Williams		hs	
 1033	Rose o' the River	Kate Douglas Smith Wiggin		al	
-2056	The Life of William Carey, Shoemaker & Missionary	George Smith		bhr	
+2056	The Life of William Carey, Shoemaker & Missionary	George Smith		bhIr	
 1701	The Story of Waitstill Baxter	Kate Douglas Smith Wiggin			
 1375	New Chronicles of Rebecca	Kate Douglas Smith Wiggin		c	
 3492	Homespun Tales	Kate Douglas Smith Wiggin		y	

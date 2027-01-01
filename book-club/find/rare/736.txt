@@ -12,10 +12,10 @@ lets-read/a501558d-e131-40e8-b422-41a3689dd138	The Fascinating Fibonaccis	Let’
 28334	The New Hudson Shakespeare: Julius Cæsar	William Shakespeare		+d	
 20868	Cat and Dog; Or, Memoirs of Puss and the Captain	Julia Charlotte Maitland		cu	
 71266	The boke of Saint Albans: containing treatises on hawking, hunting, and cote armour	Juliana Berners		+h	3
-45456	History of Julius Cæsar, Vol. 1 of 2	Emperor of the French Napoleon III		h	2
+45456	History of Julius Cæsar, Vol. 1 of 2	Napoleon III		h	2
 25989	A Beautiful Alien	Julia Magruder			
-48664	The Works of the Emperor Julian, Vol. 1	Emperor of Rome Julian		bhqr	
-48768	The Works of the Emperor Julian, Vol. 2	Emperor of Rome Julian		hq	
+48664	The Works of the Emperor Julian, Vol. 1	Julian		bhqr	
+48768	The Works of the Emperor Julian, Vol. 2	Julian		hq	
 22274	Julia And Her Romeo: A Chronicle Of Castle Barfield	David Christie Murray		l	
 18837	Commentarii de Bello Gallico, Libri V-VIII	Julius Caesar	la	hz	
 38648	Julia Ward Howe, 1819-1910	Laura Elizabeth Howe Richards and others		bh	
@@ -30,7 +30,7 @@ lets-read/a501558d-e131-40e8-b422-41a3689dd138	The Fascinating Fibonaccis	Let’
 23778	The Governess	Julie M. Lippmann		+c	
 4732	Prolegomena to the History of Israel	Julius Wellhausen		h	
 73255	Historia de la lengua y literatura castellana, Tomo 1: Desde los orígenes hasta Carlos V	Julio Cejador y Frauca	es	h	4
-45532	History of Julius Cæsar, Vol. 2 of 2	Emperor of the French Napoleon III		hz	
+45532	History of Julius Cæsar, Vol. 2 of 2	Napoleon III		hz	
 52804	The Squaw Man: A Novel	Julie Opp and Edwin Milton Royle		+hl	
 37956	The Life and Letters of Mary Wollstonecraft Shelley, Volume 2 (of 2)	Julian Marshall		b	
 28983	How Girls Can Help Their Country	Juliette Gordon Low and others		+c	3
@@ -345,7 +345,7 @@ lets-read/a501558d-e131-40e8-b422-41a3689dd138	The Fascinating Fibonaccis	Let’
 29267	Maria Dundee eli Puolalaiset Tukholmassa: Historiallinen novelli	G. H. Mellin	fi	hl	
 57993	Kolarflickan eller En Wandring i Norrland: Novell	G. H. Mellin	sv		
 8882	Kokoro: Hints and Echoes of Japanese Inner Life	Lafcadio Hearn		f	
-47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a	
+47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	aI	
 47481	Ateisti: Kokoelma pienempiä kirjoituksia	Arvid Järnefelt	fi	qr	
 52486	Adelina; oder, Der Abschied vom neunzehnten Lebensjahre. Aufzeichnungen	Bohuslav Kokoschka	de	+!	
 53029	Avioliittoja: Kokoelma aviotarinoita	Anton Pavlovich Chekhov	fi	y	

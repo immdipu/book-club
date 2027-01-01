@@ -54,7 +54,7 @@ lets-read/7c9e5e47-e649-4d67-9f17-3269fda1b084	Floating Garden	Let’s Read		+A	
 61754	The Masterfolk: wherein is attempted the unravelling of the strange affair of my Lord Wyntwarde of Cavil and…	Haldane Macfall			
 20109	Reminiscences of Sixty Years in Public Affairs, Vol. 2	George S. Boutwell		bh	
 72651	May Fair: being an entertainment purporting to reveal to gentlefolk the real state of affairs existing in the…	Michael Arlen		+l	
-37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hi	
+37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hiI	
 10397	Affairs of State	Burton Egbert Stevenson		+!au	
 56838	The Saintsbury Affair	Lily A. Long		+e	
 74762	Vers la lumière... impressions vécues: affaire Dreyfus	Séverine	fr	h	
@@ -161,7 +161,7 @@ lets-read/7c9e5e47-e649-4d67-9f17-3269fda1b084	Floating Garden	Let’s Read		+A	
 46502	Valikoima Frans Mikael Franzénin runoelmia	Frans Michael Franzén	fi	o	
 52446	Dionysos: Valikoima runoja	Friedrich Wilhelm Nietzsche	fi	oq	
 48777	Helmiä: Valikoima novelleja	Prosper Mérimée	fi	y	
-54408	Valittuja kertomuksia	Rudyard Kipling	fi	y	
+54408	Valittuja kertomuksia	Rudyard Kipling	fi	Iy	
 72215	Valittuja sivuja	Hjalmar Söderberg	fi	!y	
 55909	Kustaa II Aadolf ja hänen aikalaisensa II: Jumalan valittu sankari	Louise Stjernström	fi	hlz	
 39046	Kartanoita kalliolla: Valikoima kertoelmia	Emil Frommel	fi	y	

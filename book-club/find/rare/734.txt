@@ -61,7 +61,7 @@ lets-read/052b5b96-5a2c-4f54-801e-2340b69982cd	The Magic Show	Let’s Read		+A		
 55279	Latest Magic, Being original conjuring tricks	Professor Hoffmann			
 5317	Through the Magic Door	Arthur Conan Doyle			
 52898	The Magic House, and Other Poems	Duncan Campbell Scott		o	
-37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfv	6
+37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfIv	6
 39662	The Magic Nuts	Mrs. Molesworth		+acx	
 29658	Italy, the Magic Land	Lilian Whiting		jt	6
 43611	The Tables of the Law; & The Adoration of the Magi	W. B. Yeats		fqrv	
@@ -77,7 +77,7 @@ lets-read/052b5b96-5a2c-4f54-801e-2340b69982cd	The Magic Show	Let’s Read		+A		
 6372	The Wonder-Working Magician	Pedro Calderón de la Barca		+d	
 78400	Magiciens et illuminés	Maurice Magre	fr		
 15367	The magic speech flower; or, Little Luke and his animal friends	Melvin Hix		+cf	2
-65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!p	
+65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!Ip	
 62440	The Magical Land of Noom	Johnny Gruelle		+cx	5
 75890	The magic lantern and its management: including full practical directions for producing the lime light, making…	Thomas Cradock Hepworth			
 37070	Animismus, Magie und Allmacht der Gedanken	Sigmund Freud	de	pq	
@@ -274,9 +274,9 @@ lets-read/d8769209-f2d9-4dd0-9749-1f0e790bb722	Bo's Treasure	Let’s Read		+A		h
 53915	Folk-Lore of West and Mid-Wales	Jonathan Ceredig Davies		fhv	
 43707	Finger-ring lore: historical, legendary, anecdotal	William Jones		hj	8
 12545	Traditions of the Tinguian: a Study in Philippine Folk-Lore	Fay-Cooper Cole		+!fv	
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
-56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fv	
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		fIrv	
+56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fIv	
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 20096	Welsh Folk-Lore	Elias Owen		fv	
 39934	Traditions, Superstitions and Folk-lore	Charles Hardwick		fhv	
 10118	The Folk-lore of Plants	T. F. Thiselton-Dyer		fnv	

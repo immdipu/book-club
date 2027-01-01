@@ -45,7 +45,7 @@
 462	The Errand Boy; Or, How Phil Brent Won Success	Horatio Alger		+c	
 24173	Brennendes Geheimnis: Erzählung	Stefan Zweig	de	+	
 4503	Geschichte vom braven Kasperl und dem schönen Annerl	Clemens Brentano	de	+l	
-46833	Hector Graeme	Evelyn Brentwood		l	
+46833	Hector Graeme	Evelyn Brentwood		Il	
 49228	The Origin of the Knowledge of Right and Wrong	Franz Brentano		q	
 4501	Gockel, Hinkel und Gackeleia	Clemens Brentano	de	fv	
 69175	The seven stairs	Stuart Brent		!bi	

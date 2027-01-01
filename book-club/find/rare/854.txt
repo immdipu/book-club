@@ -113,7 +113,7 @@ lets-read/c5c64e13-599a-4db2-8e3b-447314915bf5	Edi Makes a Kite	Let’s Read		+A
 16600	Cecil Rhodes, Man and Empire-Maker	Catherine Radziwill		bh	
 62569	The Monster Maker	Ray Bradbury		+!xy	
 72140	The home-maker	Dorothy Canfield Fisher		+!	
-1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		u	
+1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		Iu	
 3834	Hassan : the story of Hassan of Bagdad, and how he came to make the golden journey to Samarkand : a play in…	James Elroy Flecker		+d	
 2843	Little Travels and Roadside Sketches	William Makepeace Thackeray		t	
 58586	Bird Houses, Baths and Feeding Shelters: How to Make and Where to Place Them	Edmund J. Sawyer		!n	
@@ -378,7 +378,7 @@ lets-read/c5c64e13-599a-4db2-8e3b-447314915bf5	Edi Makes a Kite	Let’s Read		+A
 55644	Pedestrianism; or, An Account of the Performances of Celebrated Pedestrians During the Last and Present…	Walter Thom		h	
 8466	Musa Pedestris - Three Centuries of Canting Songs and Slang Rhymes [1536 - 1896]	John Stephen Farmer		o	
 64203	The Pedestrian's Guide through North Wales	G. J. Bennett		t	6
-3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		t	3
+3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		It	3
 75189	Buttrick's voyages, 1812-1819; Evans's Pedestrious tour, 1818	Tilly Buttrick and Estwick Evans		aht	
 22901	Taglibro de Vilaĝ-pedelo	Steen Steensen Blicher	eo		
 56929	Pictures of Hellas: Five Tales of Ancient Greece	Peder Mariager		fhv	

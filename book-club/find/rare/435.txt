@@ -75,7 +75,7 @@ lets-read/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493	A Bath for Plush Camel	Let’s Re
 65473	Gulliver's Travels	Jonathan Swift		ax	
 36483	Wilhelm Meister's apprenticeship and travels, vol. 1 (of 2)	Johann Wolfgang von Goethe			
 32977	From Sea to Sea; Letters of Travel	Rudyard Kipling		t	
-55593	Travels in Peru and India	Clements R. Markham		hst	4
+55593	Travels in Peru and India	Clements R. Markham		hIst	4
 5157	How I found Livingstone: Travels, adventures, and discoveres in Central Africa, including an account of four…	Henry M. Stanley		bht	
 48785	The travels of Pedro de Cieza de Léon; part 2	Pedro de Cieza de León		fhv	
 66299	Among Cannibals: An Account of Four Years' Travels in Australia and of Camp Life With the Aborigines of…	Carl Lumholtz		at	22
@@ -169,10 +169,10 @@ lets-read/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493	A Bath for Plush Camel	Let’s Re
 70838	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 1 (of…	Michel de Montaigne		qt	3
 71129	Travels in Nubia	John Lewis Burckhardt and Association for Promoting the Discovery of the Interior Parts of Africa		bht	5
 54425	The English-American, His Travail by Sea and Land: or, A New Survey of the West-India's	Thomas Gage		ht	
-52896	Life and Travel in India	Anna Harriette Leonowens		ht	
+52896	Life and Travel in India	Anna Harriette Leonowens		hIt	
 48594	Touring in 1600: A Study in the Development of Travel as a Means of Education	E. S. Bates		ht	4
 56076	Travels in Southern Europe and the Levant, 1810-1817	C. R. Cockerell		hjt	
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		Inst	2
 54181	Travels to Discover the Source of the Nile, Volume 2 (of 5)	James Bruce		ht	
 54255	Narrative of Travels in Europe, Asia, and Africa, in the Seventeenth Century, Vol. II	Evliya Çelebi		ht	
 7430	Familiar Spanish Travels	William Dean Howells		t	
@@ -293,7 +293,7 @@ lets-read/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493	A Bath for Plush Camel	Let’s Re
 60696	The Boy Travellers in Australasia	Thomas Wallace Knox		act	21
 35632	With the World's Great Travellers, Volume 3			t	
 21391	Great African Travellers: From Mungo Park to Livingstone and Stanley	William Henry Giles Kingston		bht	4
-14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah	
+14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ahI	
 69184	Travels in Western Australia	May Vivienne		t	5
 4308	The Town Traveller	George Gissing		+	
 16471	A General History and Collection of Voyages and Travels, Volume 16	Robert Kerr		ht	
@@ -301,7 +301,7 @@ lets-read/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493	A Bath for Plush Camel	Let’s Re
 39684	Albania: A narrative of recent travel	E. F. Knight		t	
 55856	The Travels and Extraordinary Adventures of Bob the Squirrel			ac	
 67973	Secrets of Polar Travel	Robert E. Peary		t	14
-45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhz	
+45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhIz	
 56276	The Comical Pilgrim; or, Travels of a Cynick Philosopher...			tu	
 40953	A Traveler in Time	August Derleth		+!xy	
 29314	Out-of-Doors in the Holy Land: Impressions of Travel in Body and Spirit	Henry Van Dyke		rt	
@@ -444,7 +444,7 @@ lets-read/9cae9db6-68c3-4dbd-b0b0-8bdc59fe9493	A Bath for Plush Camel	Let’s Re
 8697	Guns and Snowshoes; Or, the Winter Outing of the Young Hunters	Edward Stratemeyer		+ac	
 33481	The Guns of Europe	Joseph A. Altsheler		+ah	
 73190	Under the guns: A woman's reminiscences of the Civil War	Annie Wittenmyer		bhz	
-5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a	
+5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+aI	
 63614	With the Guns	Cecil J. C. Street		!hz	
 72146	Hidden guns	Henry W. Patterson		+ay	
 363	The Oakdale Affair	Edgar Rice Burroughs		e	

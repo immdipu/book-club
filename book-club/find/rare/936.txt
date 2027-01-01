@@ -167,7 +167,7 @@ lets-read/c08643b1-8b3d-4654-b5bd-08e253369b05	How the Insects Got Their Colors	
 46317	Ella Clinton; or, By Their Fruits Ye Shall Know Them	Martha Finley		+c	
 44701	British Regiments at the Front, The Story of Their Battle Honours	Reginald Hodder		hz	
 28087	Tuskegee & Its People: Their Ideals and Achievements			bh	
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
 3102	Their Pilgrimage	Charles Dudley Warner			17
 32248	The Standard Cantatas: Their Stories, Their Music, and Their Composers	George P. Upton		bj	
 48168	Funny stories told by the soldiers: pranks, jokes and laughable affairs of our boys and their allies in the…	Carleton B. Case		+uy	
@@ -242,7 +242,7 @@ lets-read/c08643b1-8b3d-4654-b5bd-08e253369b05	How the Insects Got Their Colors	
 72142	Knights and their days	Dr. Doran		h	
 13759	Secret Societies: A Discussion of Their Character and Claims	David Macdill and others		hqr	
 72648	Better babies and their care	Anna Steese Richardson			
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 72289	Canaries: their care and management	Alexander Wetmore		!n	
 68881	21 Jahre in Indien. Erster Theil: Borneo.	Heinrich Breitenstein	de	t	3
 54246	The Clergy and the Pulpit in Their Relations to the People.	Isidore Mullois		r	
@@ -420,7 +420,7 @@ lets-read/c08643b1-8b3d-4654-b5bd-08e253369b05	How the Insects Got Their Colors	
 61146	Retief of the Red-Tape Mountain	Keith Laumer		+!ux	
 27283	Mémoires d'un cambrioleur retiré des affaires	Arnould Galopin	fr	+e	
 6730	Observations of a Retired Veteran	Henry C. Tinsley		u	
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 42123	The Templeton Teapot: A Farce in One Act	Grace Cooke Strong		+du	
 37147	The Cricket's Friends: Tales Told by the Cricket, Teapot, and Saucepan	Virginia W. Johnson		acy	
 39763	Einheimische Fische; Die Süßwasserfische unsrer Heimat	Kurt Floericke	de	s	

@@ -5,7 +5,7 @@ lets-read/5518495e-94a8-4211-986c-446244000e3b	Serpy the Snake	Let’s Read		+A	
 56021	Poisonous Snakes of Texas and First Aid Treatment of Their Bites	John E. Werler		ns	4
 53153	Snakes: Curiosities and Wonders of Serpent Life	Catherine Cooper Hopley		ns	
 46590	The Snakes of Europe	George Albert Boulenger		ns	
-10667	Snake and Sword: A Novel	Percival Christopher Wren			
+10667	Snake and Sword: A Novel	Percival Christopher Wren		I	
 68966	The Snake's Pass	Bram Stoker		+flv	
 32947	On Snake-Poison: Its Action and Its Antidote	A. Mueller		s	
 47417	The Motor Boys After a Fortune; or, The Hut on Snake Island	Clarence Young		+ac	
@@ -414,8 +414,8 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 63678	Travels Through North and South Carolina, Georgia, East and West Florida, the Cherokee Country, the Extensive…	William Bartram		hnt	2
 3322	East Lynne	Henry Wood		+	
 6886	First Footsteps in East Africa	Richard Francis Burton		aht	
-38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			ht	
-54561	The Old East Indiamen	E. Keble Chatterton		ahz	9
+38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			hIt	
+54561	The Old East Indiamen	E. Keble Chatterton		ahIz	9
 336	Indian Heroes and Great Chieftains	Charles A. Eastman		bh	
 73159	Historical records of the Buffs, East Kent Regiment (3rd Foot): Formerly designated the Holland Regiment and…	R. S. H. Moody		hz	4
 37472	Zanzibar Tales: Told by Natives of the East Coast of Africa			+fv	
@@ -465,13 +465,13 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 75962	The freedom of the seas: or, The right which belongs to the Dutch to take part in the East Indian trade	Hugo Grotius		hq	
 39912	Tom Willoughby's Scouts: A Story of the War in German East Africa	Herbert Strang		ah	
 41781	The Country House (with Designs)	Alexis de Châteauneuf and Charles Lock Eastlake		j	
-46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		h	
+46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		hI	
 52367	The Story of the East Riding of Yorkshire	Horace B. Browne		!h	12
 16163	The Seven Great Monarchies Of The Ancient Eastern World, Vol 3: Media	George Rawlinson		h	
 39252	The Near East: Dalmatia, Greece and Constantinople	Robert Hichens		t	3
 73398	Travels in the East Indian archipelago	Albert S. Bickmore		nt	4
-53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		ht	
-65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		ht	
+53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		hIt	
+65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		hIt	
 48260	Geoffrey the Lollard	Frances Eastwood		h	
 44469	The Sheepfold and the Common; Or, Within and Without. Vol. 1 (of 2)	Timothy East		r	
 24971	Travels in the Far East	Ellen Mary Hayes Peck		t	5
@@ -482,9 +482,9 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 54782	Sketches from Eastern History	Theodor Nöldeke		h	
 21306	Dick o' the Fens: A Tale of the Great East Swamp	George Manville Fenn		+a	
 34461	Red Hunters and the Animal People	Charles A. Eastman		+fnv	
-27260	East of Suez	Frederic Courtland Penfield		ht	4
+27260	East of Suez	Frederic Courtland Penfield		hIt	4
 45676	Flower Guide: Wild Flowers East of the Rockies	Chester A. Reed		n	5
-37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfv	6
+37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfIv	6
 71318	Proceedings of the expedition to explore the northern coast of Africa, from Tripoly eastward: in MDCCCXXI. and…	Frederick William Beechey and H. W. Beechey		ht	12
 71335	Kaffir folk-lore: A selection from the traditional tales current among the people living on the eastern border…	George McCall Theal		+fv	
 72882	The face of China: Travels in east, north, central and western China	E. G. Kemp		t	17
@@ -492,11 +492,11 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 59021	The Boy Travellers in the Far East, Part Fifth	Thomas Wallace Knox		act	16
 44769	The Sheepfold and the Common; Or, Within and Without. Vol. 2 (of 2)	Timothy East		r	
 54692	In the Far East	W. H. Davenport Adams		aht	8
-76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		ht	
+76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		hIt	
 16959	'Way Down East	Joseph Rhode Grismer and Lottie Blair Parker		l	
 49894	"Chicago to the Sea." Eastern Excursionist	William C. Gage		t	9
 61310	The Awakening of the East: Siberia—Japan—China	Pierre Leroy-Beaulieu		h	
-40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		h	
+40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		hI	
 55019	Historical Record of the Fifteenth, or, the Yorkshire East Riding, Regiment of Foot	Richard Cannon		hz	
 21387	In the Eastern Seas	William Henry Giles Kingston		a	
 27014	Trade and travel in the Far East: or Recollections of twenty-one years passed in Java, Singapore, Australia…	G. F. Davidson		t	
@@ -506,7 +506,7 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 40565	A Yankee in the Far East	George Hoyt Allen		tu	4
 45454	Gun running for Casement in the Easter rebellion, 1916	Karl Spindler		hz	
 47399	Jack the Young Cowboy: An Eastern Boy's Experiance on a Western Round-up	George Bird Grinnell		+a	
-15540	Across India; Or, Live Boys in the Far East	Oliver Optic		ac	
+15540	Across India; Or, Live Boys in the Far East	Oliver Optic		acI	
 31751	What bird is that?: A pocket museum of the land birds of the eastern United States, arranged according to…	Frank M. Chapman		n	3
 73825	Wild flowers of the north-eastern states: Being three hundred and eight individuals common to the…	Ellen Miller and Margaret C. Whiting		n	21
 37373	Indian Scout Talks: A Guide for Boy Scouts and Camp Fire Girls	Charles A. Eastman		acn	
@@ -517,10 +517,10 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 8734	East of Paris: Sketches in the Gâtinais, Bourbonnais, and Champagne	Matilda Betham-Edwards		t	
 40303	The Rover Boys Down East; or, The Struggle for the Stanhope Fortune	Edward Stratemeyer		+ac	
 35909	Indian Legends Retold	Elaine Goodale Eastman		+fv	
-55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hz	
+55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hIz	
 59741	My Experiences at Nan Shan and Port Arthur with the Fifth East Siberian Rifles	Nikolaĭ Aleksandrovich Tret'iakov		bhz	8
 1409	The Soul of the Far East	Percival Lowell		q	
-5315	Told in the East	Talbot Mundy		+h	
+5315	Told in the East	Talbot Mundy		+hI	
 71971	An ivory trader in North Kenia: the record of an expedition through Kikuyu to Galla-land in east equatorial…	A. Arkell-Hardwick		ht	3
 30717	East Anglia: Personal Recollections and Historical Associations	J. Ewing Ritchie		bh	
 57725	Wright Brothers National Memorial, North Carolina	Omega G. East		!hz	7
@@ -530,8 +530,8 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 58869	East London	Walter Besant		h	6
 29927	With Manchesters in the East	Gerald B. Hurst		!bhz	
 10794	Dahcotah: Life and Legends of the Sioux Around Fort Snelling	Mary H. Eastman		fhv	
-21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ah	
-51472	The East India Vade-Mecum, Volume 2 (of 2)	Thomas Williamson		jt	
+21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ahI	
+51472	The East India Vade-Mecum, Volume 2 (of 2)	Thomas Williamson		Ijt	
 52799	Home Entertaining: Amusements for Every One	William Eastman Chenery			
 78626	East of Siam: Ramblings in the five divisions of French Indo-China	Harry Alverson Franck		!	11
 45061	The call of the East: a romance of far Formosa	Thurlow Fraser		+hl	
@@ -539,7 +539,7 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 35006	An Experimental Translocation of the Eastern Timber Wolf	Thomas F. Weise and others		ns	
 71935	Arab and Druze at home: A record of travel and intercourse with the peoples east of the Jordan	W. Ewing		t	2
 8143	The shadow of the East	E. M. Hull		l	
-7237	Roving East and Roving West	E. V. Lucas		t	
+7237	Roving East and Roving West	E. V. Lucas		It	
 28690	The Empire of the East	Helen Barrett Montgomery		hj	
 78816	The Kilima-Njaro expedition: a record of scientific exploration in eastern equatorial Africa, and a general…	Harry Johnston			18
 56521	Poems from Eastern Sources: The Steadfast Prince; and Other Poems	Richard Chenevix Trench		fov	
@@ -562,13 +562,13 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 65766	An Observer in the Near East	William Le Queux		ht	11
 53890	Some of Our East Coast Towns	J. Ewing Ritchie		ht	
 27926	In Eastern Seas	J. J. Smith		abhz	
-20370	Rhymes of the East and Re-collected Verses	Dum-Dum		ou	
+20370	Rhymes of the East and Re-collected Verses	Dum-Dum		Iou	
 74675	Travels in Eastern Africa, volume 1 (of 2): with the narrative of a residence in Mozambique	Lyons McLeod			
 5180	Children's Internet Protection Act (CIPA) Ruling	United States District Court for the Eastern District of Pennsylvania			
 58175	The Boy Travellers in the Far East, Part Second	Thomas Wallace Knox		act	16
-37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hi	
+37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hiI	
 67513	The Native Races of East Africa	Wilfrid D. Hambly		!h	2
-74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ah	
+74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ahI	
 36051	Colors of Life: Poems and Songs and Sonnets	Max Eastman		!o	
 60239	Stories of the East	Leonard Woolf		!y	
 70971	The East I know	Paul Claudel		ot	
@@ -577,7 +577,7 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 68426	Two fares east	W. C. Tuttle		+!u	
 61269	The Sea Road to the East, Gibraltar to Wei-hai-wei	A. J. Sargent		hz	7
 58990	The eastern or Turkish bath: its history, revival in Britain, and application to the purposes of health	Erasmus Wilson		h	
-49835	The Letters of Gracchus on the East India Question	William Augustus Miles		hi	
+49835	The Letters of Gracchus on the East India Question	William Augustus Miles		hiI	
 58608	The Boy Travellers in the Far East, Part Third	Thomas Wallace Knox		act	15
 27022	A New Subspecies of the Black Myotis (Bat) from Eastern Mexico	E. Raymond Hall and Ticul Alvarez		!ns	
 57473	The Yellow Pearl: A Story of the East and the West	Adeline M. Teskey			
@@ -596,7 +596,7 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 20702	A General Plan for a Mail Communication by Steam, Between Great Britain and the Eastern and Western Parts of…	James MacQueen		h	
 61087	The Norwich Road: An East Anglian Highway	Charles G. Harper		ht	8
 64400	The Workers: An Experiment in Reality. The East	Walter A. Wyckoff		bh	
-37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hi	
+37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hiI	
 57276	Yellow Star: A Story of East and West	Elaine Goodale Eastman			
 70417	Tinting and toning of Eastman positive motion picture film: Second edition—revised	Eastman Kodak Company		j	
 72673	Sinclair's luck: A story of adventure in East Africa	Percy F. Westerman		!a	
@@ -609,10 +609,10 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 76647	Thrilling incidents of the Indian war of 1862: being a personal narrative of the outrages and horrors…	L. Eastlick		+bhz	
 59920	The Little Gods: A Masque of the Far East	Rowland Thomas		+	
 61535	Frank Merriwell in Maine; Or, The Lure of 'Way Down East	Burt L. Standish		+acu	
-37048	A Caution to the Directors of the East-India Company			hi	
+37048	A Caution to the Directors of the East-India Company			hiI	
 33509	Taxonomic Status of Some Mice of The Peromyscus boylii Group in Eastern Mexico, With Description of a New…	Ticul Alvarez		!s	
 8936	Holidays in Eastern France	Matilda Betham-Edwards		t	
-57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hz	
+57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hIz	
 34326	A New Hylid Frog from Eastern Mexico.	Edward Harrison Taylor		!ns	
 70992	Escape from East Tennessee to the federal lines: The history, given as nearly as possible, by Captain R. A…	Robert A. Ragan		+abhz	
 34836	A New Pocket Gopher (Genus Thomomys), from Eastern Colorado	E. Raymond Hall		!ns	
@@ -700,7 +700,7 @@ lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+
 16684	Punch, or the London Charivari, Volume 159, July 7th, 1920			u	2
 20392	Punch, or the London Charivari, Volume 159, November 24, 1920			u	3
 16727	Punch, or the London Charivari, Volume 159, August 25th, 1920			u	2
-76982	Folk tales of Sind and Guzarat	C. A. Kincaid		frv	
+76982	Folk tales of Sind and Guzarat	C. A. Kincaid		fIrv	
 32137	The Men of the Moss-Hags	S. R. Crockett		+ah	
 12368	Contigo Pan y Cebolla	Manuel Eduardo de Gorostiza		dlu	
 62616	Görög tüz: Elbeszélések mindenféle igazhivo népek történetébol	Mór Jókai	hu	hy	

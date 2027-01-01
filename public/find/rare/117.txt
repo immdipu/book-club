@@ -251,7 +251,7 @@
 69192	Under the mizzen mast: A voyage round the world	Nehemiah Adams		t	3
 1702	Little Masterpieces of Autobiography: Actors	George Iles		bd	
 5702	Masters of the Guild	Louise Lamprey		h	
-13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr	
+13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		Iqr	
 17658	The Harbor Master	Theodore Goodridge Roberts		+a	
 21050	The Master of the Shell	Talbot Baines Reed		h	
 33601	The Master's Violin	Myrtle Reed		+l	

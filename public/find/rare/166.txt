@@ -56,15 +56,15 @@ lets-read/82c4ca88-e606-46f9-84ff-c2ae4afc8b9e	Pishi Caught in a Storm	Let’s R
 18398	Diary Written in the Provincial Lunatic Asylum	Mary Huestis Pengilly		+bp	
 23188	Michael Penguyne; Or, Fisher Life on the Cornish Coast	William Henry Giles Kingston		+h	
 56287	Simplex Munditiis, Gentlemen	Mortimer Delano de Lannoy and Reginald Harvey Arnold			
-6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz	
+6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahIlz	
 46478	Lux Mundi: A Series of Studies in the Religion of the Incarnation,			r	
 42394	Stories of the Lifeboat	Frank Mundell		ah	
 49280	Los Caminos del Mundo	Pío Baroja	es	h	
-5153	Rung Ho! A Novel	Talbot Mundy		ah	
+5153	Rung Ho! A Novel	Talbot Mundy		ahI	
 52587	Pax mundi: A concise account of the progress of the movement for peace by means of arbitration…	K. P. Arnoldson		hq	
 54988	Gloria Mundi	Harold Frederic			
 26008	Hydriatic treatment of Scarlet Fever in its Different Forms	Charles Munde			
-5315	Told in the East	Talbot Mundy		+h	
+5315	Told in the East	Talbot Mundy		+hI	
 63816	La vuelta al mundo de un novelista; vol. 2/3	Vicente Blasco Ibáñez	es	t	
 18580	Los favores del mundo	Juan Ruiz de Alarcón	es	d	
 4400	Hira Singh : when India came to fight in Flanders	Talbot Mundy		ah	
@@ -73,19 +73,19 @@ lets-read/82c4ca88-e606-46f9-84ff-c2ae4afc8b9e	Pishi Caught in a Storm	Let’s R
 17143	Der niegeküßte Mund: Drei Erzählungen	Jakob Wassermann	de	y	
 13774	Rosa Mundi and Other Stories	Ethel M. Dell		+y	
 63810	La vuelta al mundo de un novelista; vol. 1/3	Vicente Blasco Ibáñez	es	t	
-18970	Caves of Terror	Talbot Mundy		a	
+18970	Caves of Terror	Talbot Mundy		aI	
 10551	Affair in Araby	Talbot Mundy		ah	
 67917	La vuelta al mundo de un novelista; vol. 3/3	Vicente Blasco Ibáñez	es	t	
 51467	Harbaugh's Harfe: Gedichte in Pennsylvanisch-Deutscher Mundart	Henry Harbaugh	de	+o	
 10422	Caesar Dies	Talbot Mundy		h	
 11357	Jimgrim and Allah's Peace	Talbot Mundy		+a	
 30404	Pelo mundo fóra	Maria Amalia Vaz de Carvalho	pt	t	
-69586	Om: The secret of Ahbor Valley	Talbot Mundy		+a	
+69586	Om: The secret of Ahbor Valley	Talbot Mundy		+aI	
 5241	The Eye of Zeitoon	Talbot Mundy		+ah	
 13714	Talbot Mundy Biblio			!	
-6751	The Winds of the World	Talbot Mundy		+ah	
-5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a	
-77653	Asoka's alibi	Talbot Mundy			
+6751	The Winds of the World	Talbot Mundy		+ahI	
+5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+aI	
+77653	Asoka's alibi	Talbot Mundy		I	
 30413	Mundanismos	Almachio Diniz	pt	y	
 31376	Die sechs Mündungen: Novellen	Kasimir Edschmid	de	+!y	
 19307	The Lion of Petra	Talbot Mundy		+ah	

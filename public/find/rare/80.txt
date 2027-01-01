@@ -401,7 +401,7 @@ lets-read/2f10a4b0-3f14-4904-a316-c028a9d8899f	The Little Red String	Let’s Rea
 74358	Aircraft: its development in war and peace and its commercial future	Evan John David		!h	
 25062	A Study of Recent Earthquakes	Charles Davison		s	4
 40214	The Swan and Her Crew	G. Christopher Davies		a	2
-39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		h	
+39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		hI	
 45695	The memorials of the hamlet of Knightsbridge: With notices of its immediate neighbourhood	Henry George Davis		h	4
 28950	The Geneva Protocol	David Hunter Miller		!h	
 17926	Fians, Fairies and Picts	David MacRitchie		fhv	5

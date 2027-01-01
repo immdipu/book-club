@@ -111,7 +111,7 @@ lets-read/96c2f663-6948-4d5d-9661-959982308b75	The Nature Princess	Let’s Read	
 372	Prince Otto, a Romance	Robert Louis Stevenson		+al	
 74303	The Baz-nama-yi Nasiri: A Persian treatise on falconry	Prince Taymur Mirza			6
 20262	La Princesse De Clèves par Mme de La Fayette	Madame de La Fayette	fr	hl	
-11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afv	
+11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afIv	
 45291	The Missing Prince	G. E. Farrow		cux	20
 41438	The Heart of Princess Osra	Anthony Hope		+hl	3
 5716	Memoirs (Vieux Souvenirs) of the Prince de Joinville	François-Ferdinand-Philippe-Louis-Marie d'Orléans Joinville		bh	
@@ -300,7 +300,7 @@ lets-read/96c2f663-6948-4d5d-9661-959982308b75	The Nature Princess	Let’s Read	
 68987	On the manner of negotiating with princes	Monsieur de Callières		!h	
 51434	An Elephant for the Prinkip	L. J. Stecher		+!ux	
 39152	A Biographical Sketch of some of the Most Eminent Individuals which the Principality of Wales has produced…	Robert Williams		bh	
-57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh	
+57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bhI	
 57192	Principle in Art, Etc.	Coventry Patmore		j	
 9781	A History of Rome During the Later Republic and Early Principate	A. H. J. Greenidge		h	
 46580	Geschichte des Prinzen Biribinker	Christoph Martin Wieland	de	fuv	
@@ -616,7 +616,7 @@ lets-read/c0b62972-1b6d-45ab-91cf-6903b97a48db	Rose Village	Let’s Read		+A		ht
 18681	Across the Fruited Plain	Florence Crannell Means		+!c	
 73828	From the Arctic Ocean to the Yellow Sea: The narrative of a journey, in 1890 and 1891, across Siberia…	Julius M. Price		at	11
 75178	Across the sub-Arctics of Canada: A journey of 3,200 miles by canoe and snowshoe through the Barren Lands	J. W. Tyrrell		aht	4
-15540	Across India; Or, Live Boys in the Far East	Oliver Optic		ac	
+15540	Across India; Or, Live Boys in the Far East	Oliver Optic		acI	
 49474	Pedal and Path: Across the Continent Awheel and Afoot	George B. Thayer		ht	3
 39185	Across the Cameroons: A Story of War and Adventure	Charles Gilson		+ah	
 27556	Across the Equator: A Holiday Trip in Java	Thomas H. Reid		t	
@@ -630,7 +630,7 @@ lets-read/c0b62972-1b6d-45ab-91cf-6903b97a48db	Rose Village	Let’s Read		+A		ht
 70221	Through Timbuctu and across the great Sahara	A. H. W. Haywood		!at	7
 37917	Across the Stream	E. F. Benson			
 69847	Travels through Central Africa to Timbuctoo; and across the Great Desert, to Morocco, performed in the years…	René Caillié		aht	
-10974	A Ride to India across Persia and Baluchistán	Harry De Windt		at	
+10974	A Ride to India across Persia and Baluchistán	Harry De Windt		aIt	
 3723	A Ride Across Palestine	Anthony Trollope		t	
 75131	From the West to the West: Across the plains to Oregon	Abigail Scott Duniway		+ah	
 2475	The Circus Boys Across the Continent; Or, Winning New Laurels on the Tanbark	Edgar B. P. Darlington		+ac	
@@ -810,7 +810,7 @@ lets-read/c0b62972-1b6d-45ab-91cf-6903b97a48db	Rose Village	Let’s Read		+A		ht
 40397	Blackwood's Edinburgh Magazine, Volume 65, No. 403, May, 1849			h	
 11458	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 403, December 5, 1829			o	
 37808	Carlyon Sahib: A Drama in Four Acts	Gilbert Murray		+!d	
-4547	The Story of Sonny Sahib	Sara Jeannette Duncan		h	
+4547	The Story of Sonny Sahib	Sara Jeannette Duncan		hI	
 73820	Batiks, and how to make them	Pieter Mijer		!j	4
 77336	Hecuba and other plays	Euripides			
 57073	De complete werken van Joost van Vondel. De Amsteldamsche Hecuba	Joost van den Vondel	nl	+d	

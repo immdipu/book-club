@@ -7,7 +7,7 @@ lets-read/5b07b88f-5740-444e-a801-675ac70523a7	Ann's Extraordinary Experiment	Le
 4770	Work: A Story of Experience	Louisa May Alcott			3
 74575	Cyclopedia of illustrations for public speakers: Containing facts, incidents, stories, experiences, anecdotes…				4
 23066	The Prairie Traveler: A Hand-book for Overland Expeditions	Randolph B. Marcy		ht	2
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
 22565	From Farm to Fortune; or, Nat Nason's Strange Experience	Horatio Alger		+a	
 43774	The Expeditions of Zebulon Montgomery Pike, Volume 1 (of 3)	Zebulon Montgomery Pike		bht	
 40794	Essays in Experimental Logic	John Dewey		q	
@@ -43,7 +43,7 @@ lets-read/5b07b88f-5740-444e-a801-675ac70523a7	Ann's Extraordinary Experiment	Le
 69904	Animal intelligence: Experimental studies	Edward L. Thorndike		ps	
 13033	Three Expeditions into the Interior of Eastern Australia, Volume 2	T. L. Mitchell		ahnt	
 71496	Native life in East Africa: the results of an ethnological research expedition	Karl Weule			27
-37839	My Experiences in Manipur and the Naga Hills	James Johnstone		h	
+37839	My Experiences in Manipur and the Naga Hills	James Johnstone		hI	
 2519	A Popular Account of Dr. Livingstone's Expedition to the Zambesi and Its Tributaries	David Livingstone		ht	
 42660	Experiments on Animals	Stephen Paget		hs	
 23691	Archeological Expedition to Arizona in 1895	Jesse Walter Fewkes		h	7
@@ -247,7 +247,7 @@ lets-read/5b07b88f-5740-444e-a801-675ac70523a7	Ann's Extraordinary Experiment	Le
 69476	Account of an expedition to the interior of New Holland	Mary Fox and Richard Whately		a	
 31532	Romantic Spain: A Record of Personal Experiences (Vol. II)	John Augustus O'Shea		t	
 71521	The horror expert	Frank Belknap Long		!e	
-74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		br	
+74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		bIr	
 22466	The Ultimate Experiment	Thornton DeKy		x	
 43493	La Experiencia Abolicionista de Puerto Rico	Sociedad Abolicionista Española	es	h	
 75423	My life and balloon experiences: With a supplementary chapter on military ballooning	Henry Tracey Coxwell		ab	

@@ -146,7 +146,7 @@
 49475	An Estimate of the True Value of Vaccination as a Security Against Small Pox	T. M. Greenhow		hs	
 67824	A Statement of Facts Tending to Establish an Estimate of the True Value and Present State of Vaccination	Gilbert Blane		hs	
 42037	Notes and Queries, Number 135, May 29, 1852				
-66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae	
+66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+aeI	
 72929	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 135, vol. III, July 31, 1886				
 56230	The Amethyst Cross	Fergus Hume		+el	
 49108	The Amethyst Ring	Anatole France			

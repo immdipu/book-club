@@ -35,7 +35,7 @@ lets-read/2f4c6b7d-e174-4ac0-a01c-e1e3d4272c88	Rolling	Let’s Read		+A		https:/
 8149	Jean-Christophe in Paris: The Market-Place, Antoinette, the House	Romain Rolland			
 45970	L'âme enchantée I: Annette et Sylvie	Romain Rolland	fr	+	
 32779	Above the Battle	Romain Rolland		!hq	
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhIqr	
 70956	Clerambault: Histoire d'une conscience libre pendant la guerre	Romain Rolland	fr		
 12654	The Roll-Call	Arnold Bennett			
 37951	Vie de Tolstoï	Romain Rolland	fr	b	
@@ -101,14 +101,14 @@ lets-read/2f4c6b7d-e174-4ac0-a01c-e1e3d4272c88	Rolling	Let’s Read		+A		https:/
 66405	Annette and Sylvie: Being Volume One of The Soul Enchanted	Romain Rolland		+!	
 64670	Philip Rollo; or, the Scottish Musketeers, Vol. 2 (of 2)	James Grant		ahl	
 60666	L'âme enchantée II: L'été	Romain Rolland	fr	+	
-67205	Mahatma Gandhi	Romain Rolland	fr	b	
+67205	Mahatma Gandhi	Romain Rolland	fr	bI	
 32159	Mammals from Southeastern Alaska	Rollin H. Baker and James S. Findley		!ns	
 30916	A New Long-eared Myotis (Myotis evotis) From Northeastern Mexico	Rollin H. Baker and Howard J. Stains		!ns	
 63289	The Ring of Amethyst	Alice Wellington Rollins		o	
 74407	Danton: Kolminäytöksinen vallankumousnäytelmä	Romain Rolland	fi	!dh	
 74914	Beethoven	Romain Rolland	fi	bj	
 77857	Michelangelo élete	Romain Rolland	hu		
-73215	Mahatma Gandhi	Romain Rolland	fi	bh	
+73215	Mahatma Gandhi	Romain Rolland	fi	bhI	
 58959	Jean-Christophe Pariisissa I	Romain Rolland	fi		
 58986	Jean-Christophe Pariisissa II	Romain Rolland	fi		
 59173	Jean-Christophe X	Romain Rolland	fi		
@@ -149,7 +149,7 @@ lets-read/6ca8890c-4716-4345-8936-4a012f80f100	The Boy Who Always Hears "Don't!"
 71842	A history of art in Chaldæa & Assyria, Vol. 2 (of 2)	Georges Perrot and Charles Chipiez		hj	19
 52211	The Gods and Mr. Perrin: A Tragi-Comedy	Hugh Walpole			
 45510	The Reign of the Manuscript	Perry Wayland Sinks		h	
-53372	Star of India	Alice Perrin			
+53372	Star of India	Alice Perrin		I	
 42900	Gänsemütterchens Märchen	Charles Perrault	de	cfv	3
 61765	The Pleistocene of North America	Oliver Perry Hay		s	7
 30549	The Twentieth Century American	Harry Perry Robinson		h	20
@@ -180,7 +180,7 @@ lets-read/6ca8890c-4716-4345-8936-4a012f80f100	The Boy Who Always Hears "Don't!"
 57188	Beautiful Lakeland	Ashley Perry Abraham		hnt	5
 36105	Hope Benham: A Story for Girls	Nora Perry		c	
 31414	Bear Brownie: The Life of a Bear	Harry Perry Robinson		c	
-61272	The Woman in the Bazaar	Alice Perrin		l	
+61272	The Woman in the Bazaar	Alice Perrin		Il	
 70818	A travers les cactus: Traversée de l'Algérie à bicyclette	Édouard de Perrodil	fr	t	
 6082	Our Pilots in the Air	William Perry Brown		+hz	
 16742	Dan Merrithew	Lawrence Perry		+a	
@@ -330,7 +330,7 @@ lets-read/6ca8890c-4716-4345-8936-4a012f80f100	The Boy Who Always Hears "Don't!"
 28188	Holinshed's Chronicles, vol. 3 of 6, slice 1 of 9: England, 1399-1413, Henry IV	Raphael Holinshed		h	
 46671	Holinshed's Chronicles, vol. 3 of 6, slice 2 of 9: England, 1413-1423, Henry V	Raphael Holinshed		hz	
 28717	Wee Wifie	Rosa Nouchette Carey		l	
-12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hjt	
+12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hIjt	
 34683	Intra Muros	Rebecca Ruter Springer		r	
 64089	Il buco nel muro	Francesco Domenico Guerrazzi	it	h	
 16454	The Upas Tree: A Christmas Story for all the Year	Florence L. Barclay		+l	

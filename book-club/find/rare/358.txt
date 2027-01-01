@@ -44,13 +44,13 @@ lets-read/bded6b10-70cb-4602-afbd-514c9018bee0	Foxy Joxy Plays a Trick	Let’s R
 39849	Gearr-sgeoil air Sir Seoras Uilleam Ros	Alexander Fraser	gla	+bh	
 24298	Nestlings	Ella Fraser Weller		o	
 64425	Giannella	Hugh Fraser			
-35179	The Three Sapphires	William Alexander Fraser		al	
+35179	The Three Sapphires	William Alexander Fraser		aIl	
 4571	Master Sunshine	C. F. Fraser		c	
 63373	Rain and roses	Jeannette Fraser Henshall		+o	
 19907	Around the World in Ten Days	Chelsea Curtis Fraser		ac	
 59166	Common Sense for Housemaids	Ann Fraser Tytler			
 63235	Historia Pitoresca: Palavras e frases celebres	Alfredo Campos	pt	h	
-16752	Caste	William Alexander Fraser		h	
+16752	Caste	William Alexander Fraser		hI	
 60399	Thomas Reid	Alexander Campbell Fraser		bq	
 36992	The Ontario Archives: Scope of its Operations	Alexander Fraser		h	
 63509	Edipo rey; Edipo en Colona; Antígona	Sophocles	es	d	3

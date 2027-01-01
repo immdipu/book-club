@@ -77,7 +77,7 @@ lets-read/5e6a7662-73ee-43d8-a5f1-bbbb6073554a	Aristotle the Water Bottle	Let’
 3015	The Man-Made World; Or, Our Androcentric Culture	Charlotte Perkins Gilman			
 2435	The Crimson Fairy Book	Andrew Lang		+cfv	
 2832	Myth, Ritual and Religion, Vol. 1 (of 2)	Andrew Lang		frv	
-47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hz	
+47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hIz	
 6949	Fiat Money Inflation in France: How it Came, What it Brought, and How it Ended	Andrew Dickson White		hi	
 9609	Joseph Andrews, Vol. 2	Henry Fielding		u	
 3454	The Lilac Fairy Book	Andrew Lang		+fvy	
@@ -658,7 +658,7 @@ lets-read/5e6a7662-73ee-43d8-a5f1-bbbb6073554a	Aristotle the Water Bottle	Let’
 31339	The Black Phalanx	Joseph T. Wilson		hz	8
 40206	Bible Studies: Essays on Phallic Worship and Other Curious Rites and Customs	J. M. Wheeler		hr	
 37713	Fishes, Flowers, & Fire as Elements and Deities in the Phallic Faiths & Worship of the Ancient Religions of…			frv	
-36254	Phallic Miscellanies	Hargrave Jennings		frv	
+36254	Phallic Miscellanies	Hargrave Jennings		fIrv	
 37386	Cultus Arborum: A Descriptive Account of Phallic Tree Worship			hr	
 36858	The Blockade of Phalsburg: An Episode of the End of the Empire	Erckmann-Chatrian		hl	
 20613	Über Psychoanalyse: Fünf Vorlesungen	Sigmund Freud	de	p	

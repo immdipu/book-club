@@ -40,7 +40,7 @@ lets-read/d9c7ff37-77af-42aa-93f0-c11e005ec92d	Dolly and Her Little Red Umbrella
 5642	Harry Heathcote of Gangoil: A Tale of Australian Bush-Life	Anthony Trollope		+	
 78610	Reflections on the motive power of heat: and on machines fitted to develop that power	Sadi Carnot and William Thomson Kelvin			
 45311	The Norwegian Fjords	A. Heaton Cooper		jt	8
-13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cr	
+13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cIr	
 55018	Good Times with the Juniors	Lilian M. Heath		+c	
 41826	Wild Heather	L. T. Meade		+cl	
 30290	Our Homeland Churches and How to Study Them	Sidney Heath		hjr	15
@@ -453,7 +453,7 @@ lets-read/d9c7ff37-77af-42aa-93f0-c11e005ec92d	Dolly and Her Little Red Umbrella
 14109	Edward MacDowell: A Study	Lawrence Gilman		bj	
 47050	The Slavery Question	John Lawrence		h	
 51900	Biography of Percival Lowell	A. Lawrence Lowell		b	
-53278	Lord Lawrence	Richard Carnac Temple		bh	
+53278	Lord Lawrence	Richard Carnac Temple		bhI	
 20620	Rosemary	Josephine Lawrence		+!c	
 57813	How to Master the Spoken Word	Edwin Gordon Lawrence			
 33397	LRL Accelerators, The 184-Inch Synchrocyclotron	Lawrence Radiation Laboratory		s	2

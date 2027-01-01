@@ -52,11 +52,11 @@ lets-read/abec7452-b721-45e3-9555-db00a819a431	The Teacher: Rokeya Sakhawat Hoss
 69023	The passing of the great Queen: A tribute to the noble life of Victoria Regina	Marie Corelli		bh	
 74905	Pauvre et douce Corée	Georges Ducrocq	fr	t	2
 8867	The Magnificent Ambersons	Booth Tarkington			
-63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hi	
+63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hiI	
 12977	Black Beetles in Amber	Ambrose Bierce		o	
 64748	An analysis of religious belief	John Russell Amberley		qr	
 8743	Mary Schweidler, the amber witch	Wilhelm Meinhold		h	
-63231	Castes In India	B. R. Ambedkar			
+63231	Castes In India	B. R. Ambedkar		I	
 36168	Rosemary and Rue, by Amber	Martha Everts Holden			
 9989	Bees in Amber: A Little Book of Thoughtful Verse	John Oxenham		+or	
 71152	A lady and her husband	Amber Reeves Blanco White		!	

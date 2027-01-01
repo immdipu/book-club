@@ -5,7 +5,7 @@
 52719	Four and Twenty Fairy Tales			fvy	
 23034	Captain Canot; Or, Twenty Years of an African Slaver	Theodore Canot and Brantz Mayer		abh	
 20903	Northern Nut Growers Association Report of the Proceedings at the Twenty-Fifth Annual Meeting			ns	
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 56426	The Mummy! A Tale of the Twenty-Second Century	Mrs. Loudon		x	
 28341	Da terra à lua, viagem directa em 97 horas e 20 minutos	Jules Verne	pt	x	5
 76662	Sämtliche Werke 20: Aus dem Dunkel der Großstadt : Acht Novellen	Fyodor Dostoyevsky	de	!y	
@@ -59,7 +59,7 @@
 7103	Adventures of Huckleberry Finn, Chapters 16 to 20	Mark Twain		+a	3
 48170	Charles Sumner: his complete works, volume 08 (of 20)	Charles Sumner		h	
 48266	Charles Sumner: his complete works, volume 09 (of 20)	Charles Sumner		h	
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 12574	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 556, July 7, 1832			bo	
 1971	Erewhon Revisited Twenty Years Later, Both by the Original Discoverer of the Country and by His Son	Samuel Butler		qx	
 55778	Historical and descriptive narrative of twenty years' residence in South America (Vol 3 of 3)	William Bennet Stevenson		h	
@@ -275,12 +275,12 @@
 62763	The Fly Leaf, No. 5, Vol. 1, April 1896			o	
 38315	Artistic Anatomy of Animals	Édouard Cuyer		js	
 21242	On the Irrawaddy: A Story of the First Burmese War	G. A. Henty		ahz	
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
-22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		t	16
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		Inst	2
+22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		It	16
 43075	A Civil Servant in Burma	Herbert Thirkell White		bh	
 30064	Peeps at Many Lands: Burma	R. Talbot Kelly		t	
 64271	Burmah and the Burmese	Kenneth R. H. Mackenzie		hz	
-71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt	6
+71505	Through India and Burmah with pen and brush	A. Hugh Fisher		Ijt	6
 45915	The Pacification of Burma	C. H. T. Crosthwaite		hz	5
 45774	Ralph Denham's Adventures in Burma: A Tale of the Burmese Jungle	G. Norway		a	
 23229	For Love of the King: A Burmese Masque	Oscar Wilde		d	
@@ -292,7 +292,7 @@
 73184	Four years in Upper Burma	W. R. Winston		h	5
 59673	The Life or Legend of Gaudama, the Buddha of the Burmese (Volume II)	Paul Ambroise Bigandet		hr	
 36171	Told on the Pagoda: Tales of Burmah	Mimosa		fvy	
-61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		h	
+61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		hI	
 72797	Ten years in Burma	Julius Smith		bhr	5
 59086	Life and Travel in Lower Burmah: A Retrospect	C. T. Paske		ht	
 38128	Memoirs of Leonora Christina, Daughter of Christian IV. of Denmark	Leonora Christina Ulfeldt		bh	
@@ -320,7 +320,7 @@
 74946	En Asie centrale: du Kohistan à la Caspienne	Gabriel Bonvalot	fr	at	4
 74841	En Asie centrale: De Moscou en Bactriane	Gabriel Bonvalot	fr	t	
 39939	Kuningas Henrik Viides	William Shakespeare	fi	dh	
-45008	Viidakkopoika	Rudyard Kipling	fi	ac	
+45008	Viidakkopoika	Rudyard Kipling	fi	acI	
 47034	Liukas-kielinen: Komedia viidessä näytöksessä	Friedrich Schiller and L.-B. Picard	fi	d	
 49729	Don Ranudo de Colibrados eli Köyhyys ja Ylpeys: Komedia viidessä näytöksessä	Ludvig Holberg	fi	d	
 51625	Reviisori: Huvinäytelmä viidessä näytöksessä	Nikolai Vasilevich Gogol	fi	du	

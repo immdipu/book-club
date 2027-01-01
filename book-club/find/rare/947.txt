@@ -64,13 +64,13 @@ lets-read/6146105c-4b4d-4875-b6fe-6733de533899	Koria the Crow	Let’s Read		+A		
 37585	Διηγήματα, Τόμος Γ	Alexandros Moraitides	el	y	
 36191	Νόμοι και Επινομίς, Τόμος Γ	Plato	el	+q	
 41438	The Heart of Princess Osra	Anthony Hope		+hl	3
-46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!n	
-46394	Birds of the Plains	Douglas Dewar		!n	
+46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!In	
+46394	Birds of the Plains	Douglas Dewar		!In	
 44063	The Making of Species	Douglas Dewar and Frank Finn		!s	
-46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!n	
-23755	Birds of the Indian Hills	Douglas Dewar		!n	
-46425	Glimpses of Indian Birds	Douglas Dewar		!n	
-18237	A Bird Calendar for Northern India	Douglas Dewar		!n	
+46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!In	
+23755	Birds of the Indian Hills	Douglas Dewar		!In	
+46425	Glimpses of Indian Birds	Douglas Dewar		!In	
+18237	A Bird Calendar for Northern India	Douglas Dewar		!In	
 41940	The Boston Cooking-School Magazine (Vol. XV, No. 2, Aug.-Sept., 1910)			k	3
 50221	Die moderne Wohnung und ihre Ausstattung	Joseph Aug. Lux	de	j	15
 20115	A Short History of the 6th Division: Aug. 1914-March 1919			hz	

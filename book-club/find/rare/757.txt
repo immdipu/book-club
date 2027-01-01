@@ -3,39 +3,38 @@ lets-read/8c1b0998-7955-4da2-bdb5-f80ebca752fb	My Hero Is You: How Kids Can Figh
 64536	English Folk-Song and Dance	Frank Kidson and Mary Neal		hj	3
 lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/b67a0722-1c37-494e-bbd7-995b42f79955/Mahatma-Gandhi-The-Salt-March__PORTRAIT_V12024.04.03T181110+0000.pdf	https://letsread-images.hamropatro.com/2HCTXJ39jRxiUPPQf2yX8Up83qM=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/71d7f3ee-0a2f-472a-b31d-a49d87ae852b.jpg
 21562	The Gulf and Inland Waters	A. T. Mahan		hz	4
-7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fv	
+7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fIv	
 25912	Sea Power in its Relations to the War of 1812. Volume 2	A. T. Mahan		hz	4
-40461	Indian Home Rule	Mahatma Gandhi		hqr	
-71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		qr	
-46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		Iqr	
+46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
 75283	Outlines of Mahayana Buddhism	Daisetz Teitaro Suzuki		!hqr	
-19630	Maha-bharata			fov	
+19630	Maha-bharata			fIov	
 72412	Mahan on naval warfare: Selections from the writing of Rear Admiral Alfred T. Mahan	A. T. Mahan		bhz	4
 40373	A Guide to Health	Mahatma Gandhi		q	
 15749	The Interest of America in Sea Power, Present and Future	A. T. Mahan		hz	
-10366	Freedom's Battle	Mahatma Gandhi		hr	
+10366	Freedom's Battle	Mahatma Gandhi		hIr	
 52588	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 1	A. T. Mahan		hz	7
 20987	Story of the War in South Africa, 1899-1900	A. T. Mahan		hz	
 16914	The Life of Nelson, Volume 1	A. T. Mahan		bhz	
-73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhv	
+73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhIv	
 16915	The Life of Nelson, Volume 2	A. T. Mahan		bhz	
 18314	Types of Naval Officers, Drawn from the History of the British Navy	A. T. Mahan		hz	
-71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
 16602	The Major Operations of the Navies in the War of American Independence	A. T. Mahan		hz	
 52589	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 2	A. T. Mahan		hz	2
 35298	Rambles and Studies in Greece	J. P. Mahaffy		ht	3
-24461	Third class in Indian railways	Mahatma Gandhi			
-41954	The Wheel of Fortune	Mahatma Gandhi		hqr	
-71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fqrv	
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
+24461	Third class in Indian railways	Mahatma Gandhi		I	
+41954	The Wheel of Fortune	Mahatma Gandhi		hIqr	
+71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fIqrv	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhIqr	
 2764	The Mahatma and the Hare: A Dream Story	H. Rider Haggard		+x	
-76145	La jeune Inde	Mahatma Gandhi	fr	hq	
+76145	La jeune Inde	Mahatma Gandhi	fr	hIq	
 65058	Old Greek Education	J. P. Mahaffy		h	
-71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fqrv	
-71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		qr	
+71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
+71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		Iqr	
 65638	The Principles of the Art of Conversation	J. P. Mahaffy			
-57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh	
-71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		qr	
+57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bhI	
+71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		Iqr	
 28377	Lessons of the war with Spain and other articles	A. T. Mahan		hz	
 37183	La filleule de Lagardère; I	Paul Mahalin	fr	ae	
 10928	Bengal Dacoits and Tigers	Maharani of Cooch Behar Sunity Devee		+a	
@@ -49,9 +48,9 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 54833	Abraham Lincoln in Our Own County	Henry Mahan Beardsley		bh	
 37184	La filleule de Lagardère; II	Paul Mahalin	fr	al	
 59132	What Have the Greeks Done for Modern Civilisation?	J. P. Mahaffy		hq	
-67205	Mahatma Gandhi	Romain Rolland	fr	b	
-60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
-73215	Mahatma Gandhi	Romain Rolland	fi	bh	
+67205	Mahatma Gandhi	Romain Rolland	fr	bI	
+60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fIov	
+73215	Mahatma Gandhi	Romain Rolland	fi	bhI	
 22275	VC — A Chronicle of Castle Barfield and of the Crimea	David Christie Murray		h	
 1895	Armadale	Wilkie Collins		e	
 56777	The Evolution of Naval Armament	Frederick Leslie Robertson		hz	2
@@ -130,7 +129,7 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 41679	Our Little Ones and The Nursery, Vol. V, No. 9, July 1885			coy	3
 11241	Wee Ones' Bible Stories			cr	
 44592	Light for Little Ones	Mary F. Waterbury		+cr	
-69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy	4
+69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fIvy	4
 74120	The hairy ones shall dance	Manly Wade Wellman		+!wx	
 42928	Uno degli onesti: Commedia in un atto	Roberto Bracco	it	d	
 63967	The Timeless Ones	Frank Belknap Long		+!x	
@@ -219,7 +218,7 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 76973	Blackwood's Edinburgh Magazine, Vol. 74, No. 454, August, 1853				
 76979	Blackwood's Edinburgh Magazine, Vol. 74, No. 455, September, 1853				
 4822	The Rise of the Dutch Republic — Volume 21: 1573-74	John Lothrop Motley		hz	
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 43726	The Days of Auld Lang Syne	Ian Maclaren		+u	
 7019	For Auld Lang Syne: A Book of Friendship				
 68517	Auld lang syne	F. Max Müller		b	

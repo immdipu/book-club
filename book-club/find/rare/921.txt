@@ -37,7 +37,7 @@ lets-read/5b07b88f-5740-444e-a801-675ac70523a7	Ann's Extraordinary Experiment	Le
 22078	Aventures extraordinaires d'un savant russe; III. Les planètes géantes et les comètes	Georges Le Faure and H. de Graffigny	fr	ax	5
 37700	Biblical Extracts; Or, The Holy Scriptures Analyzed;	Robert Cooper		+qr	
 24924	Aventures extraordinaires d'un savant russe; IV. Le désert sidéral	Georges Le Faure and H. de Graffigny	fr	ax	9
-31910	Memoirs of the Extraordinary Military Career of John Shipp	John Shipp		abhz	
+31910	Memoirs of the Extraordinary Military Career of John Shipp	John Shipp		abhIz	
 51622	Extracts from the Galactick Almanack: Music Around the Universe	Laurence M. Janifer		!juxy	
 48521	The Price of Blood: An Extravaganza of New York Life in 1807	Howard Pyle		ah	
 12522	An Account of the Extraordinary Medicinal Fluid, called Aether.	Matthew Turner		hs	
@@ -174,7 +174,7 @@ lets-read/5b07b88f-5740-444e-a801-675ac70523a7	Ann's Extraordinary Experiment	Le
 45020	The Divining Rod: Virgula Divina—Baculus Divinatorius (Water-Witching)	Charles Latimer		ms	
 31491	The Baculum in the Chipmunks of Western North America	John A. White		ns	
 49889	Pikku naisia	Louisa May Alcott	fi	!	
-47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a	
+47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	aI	
 53789	Pikku lordi	Frances Hodgson Burnett	fi	!ch	
 47994	Pikku Fadette: Kyläkertomus	George Sand	fi	l	
 51172	Pikku miehiä	Louisa May Alcott	fi	c	

@@ -218,7 +218,7 @@
 52256	The Lead Pencil Manufactory of A. W. Faber at Stein near Nürnberg, Bavaria	Faber-Castell		hi	
 10788	Peter's Pence	W. W. Jacobs		+uy	
 46404	Mimi at Sheridan School	Anne Pence Davis		+!c	
-11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		t	
+11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		It	
 45586	Auld Lang Syne: Selections from the Papers of the "Pen and Pencil Club"			o	
 66966	Legends for Lionel: in pen and pencil	Walter Crane		cfv	5
 3433	Епически песни	Pencho P. Slaveikov	bg	fov	

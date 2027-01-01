@@ -34,14 +34,14 @@
 12757	Vänrikki Stoolin tarinat (suom. Manninen)	Johan Ludvig Runeberg	fi	ho	
 72157	Salome's burden: or, the shadow on the homes	Eleanora H. Stooke		+	
 72274	A song-bird	Eleanora H. Stooke		+c	
-38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	a	9
+38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	aI	9
 75785	Robin of Sun Court	Eleanora H. Stooke		+c	
 71599	Kitty's enemy: or, the boy next door.	Eleanora H. Stooke		+c	
 71759	Granfer, and One Christmas time	Eleanora H. Stooke		+c	
 70249	Uncle Jo's Old Coat	Eleanora H. Stooke		c	
 71028	Friendless Felicia: Or, a little city sparrow	Eleanora H. Stooke		c	
 70978	The Little Gentleman	Eleanora H. Stooke		+c	
-33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ah	9
+33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ahI	9
 70554	Sir Richard's grandson: or, A soldier's son	Eleanora H. Stooke		+c	
 72752	Rose Cottage: A story	Eleanora H. Stooke		+cr	
 71476	Grandfer's wonderful garden	Eleanora H. Stooke		+c	

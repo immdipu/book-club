@@ -68,7 +68,7 @@ lets-read/4114fd67-808e-4cfa-9610-4f30f591e961	Which way is South?	Let’s Read	
 74156	Immortality proved by the testimony of sense: In which is contemplated the doctrine of spectres and the…	Abraham Cummings		qr	
 40253	Peachmonk: a serio-comic detective tale in which no firearms are used and no one is killed, being a three days…	John Eyerman		eu	
 28921	An Essay on True and Apparent Beauty in which from Settled Principles is Rendered the Grounds for Choosing and…	Pierre Nicole		!q	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 73658	When mother lets us make paper box furniture: A book which shows children just how to make most attractive toy…	G. Ellingwood Rich		+!c	3
 65972	The Plague of Athens, which hapned in the second year of the Peloponnesian Warre	Thomas Sprat and others		h	
 18601	An account of some of the principal slave insurrections, and others, which have occured, or been attempted, in…	Joshua Coffin		h	
@@ -96,7 +96,7 @@ lets-read/fadd9ec8-6460-4a2b-a45a-d42f1b122a79	The Little Bridesmaid	Let’s Rea
 5529	The Bride of the Nile — Complete	Georg Ebers		h	
 14227	On English Homophones	Robert Bridges			
 37804	The Poetical Works of Robert Bridges, Excluding the Eight Dramas	Robert Bridges		fov	
-2163	The Bridge-Builders	Rudyard Kipling		+y	
+2163	The Bridge-Builders	Rudyard Kipling		+Iy	
 54134	The Senator's Bride	Alex. McVeigh Miller		l	2
 38388	A Bride from the Bush	E. W. Hornung		u	
 42100	The Bride of the Tomb, and Queenie's Terrible Secret	Alex. McVeigh Miller		+el	
@@ -172,7 +172,7 @@ lets-read/fadd9ec8-6460-4a2b-a45a-d42f1b122a79	The Little Bridesmaid	Let’s Rea
 67079	The Red Lodge: A Mystery of Campden Hill	Victor Bridges		+!e	
 14382	The Missing Bride	Emma Dorothy Eliza Nevitte Southworth		+h	
 7235	The Bride of Fort Edward: Founded on an Incident of the Revolution	Delia Salter Bacon		+h	
-59333	Harold's Bride: A Tale	A. L. O. E.			
+59333	Harold's Bride: A Tale	A. L. O. E.		I	
 5524	The Bride of the Nile — Volume 08	Georg Ebers		h	
 21722	A Practical Discourse on Some Principles of Hymn-Singing	Robert Bridges		jr	
 66131	The Bride of Huitzil—An Aztec Legend	Hervey Allen		fov	
@@ -232,12 +232,12 @@ lets-read/400289b9-0215-4b31-86ae-1d0f28dcc111	Transport	Let’s Read		+A		https
 1008	Divine Comedy, Cary's Translation, Complete	Dante Alighieri		o	
 1003	Divine Comedy, Longfellow's Translation, Paradise	Dante Alighieri		o	
 5434	The Physiology of Taste; Or, Transcendental Gastronomy	Brillat-Savarin		kq	
-7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fv	
+7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fIv	
 20892	Manasseh: A Romance of Transylvania	Mór Jókai		h	
 28890	Helps to Latin Translation at Sight	Edmund Luce		h	
 72583	The genuine works of Hippocrates, Vol. 1 (of 2): Translated from the Greek, with a preliminary discourse and…	Hippocrates		bh	
 73959	The provincial letters of Blaise Pascal: A new translation, with historical introduction and notes, by the…	Blaise Pascal		hqr	
-66208	A Prose English Translation of Vishnupuranam			frv	
+66208	A Prose English Translation of Vishnupuranam			fIrv	
 64977	The Protocols and world revolution: including a translation and analysis of the "Protocols of the meetings of…	Sergiei Nilus		!h	
 23692	South Africa and the Transvaal War, Vol. 1 (of 8)	Louis Creswicke		hz	5
 14460	Faust: a Tragedy [part 1], Translated from the German of Goethe	Johann Wolfgang von Goethe		+d	
@@ -311,7 +311,7 @@ lets-read/400289b9-0215-4b31-86ae-1d0f28dcc111	Transport	Let’s Read		+A		https
 15612	Genesis A: Translated from the Old English			or	
 49103	The First Printed Translations into English of the Great Foreign Classics	William James Harris			
 1722	Martin Luther's Large Catechism, translated by Bente and Dau	Martin Luther		qr	
-52309	Twenty-Two Goblins. Translated from the Sanskrit			+fvy	3
+52309	Twenty-Two Goblins. Translated from the Sanskrit			+fIvy	3
 56628	An Essay on Colophons, with Specimens and Translations	Alfred W. Pollard		h	3
 1006	Divine Comedy, Cary's Translation, Purgatory	Dante Alighieri		+o	
 64890	Essay on the Principles of Translation	Alexander Fraser Tytler Woodhouselee			
@@ -375,7 +375,7 @@ lets-read/400289b9-0215-4b31-86ae-1d0f28dcc111	Transport	Let’s Read		+A		https
 43055	Transactions of the American Society of Civil Engineers, vol. LXVIII, Sept. 1910, Start/End Papers				
 29689	Henry the Sixth: a reprint of John Blacman's memoir, with translation and notes	John Blakman		bh	
 17548	Letters Concerning Poetical Translations	William Benson		o	
-5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+lo	
+5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+Ilo	
 2430	Romantic Ballads, Translated from the Danish; and Miscellaneous Pieces			+fov	
 54973	The Brighton Boys in Transatlantic Flight	James R. Driscoll		ah	
 60776	The Transformation of Philip Jettan	Georgette Heyer		+!lu	
@@ -496,7 +496,7 @@ lets-read/400289b9-0215-4b31-86ae-1d0f28dcc111	Transport	Let’s Read		+A		https
 53191	William Jennings Bryan: A Concise But Complete Story of His Life and Services	Harvey Ellsworth Newbranch		bh	
 9300	Jennie Baxter, Journalist	Robert Barr		e	
 43380	Aunt Jane	Jennette Lee		+	
-36254	Phallic Miscellanies	Hargrave Jennings		frv	
+36254	Phallic Miscellanies	Hargrave Jennings		fIrv	
 9627	Buried Cities, Volume 3: Mycenae	Jennie Hall		+h	
 60741	Jenny: A Novel	Sigrid Undset		+	
 56738	Paint & Colour Mixing	Arthur Seymour Jennings		j	
@@ -551,7 +551,7 @@ lets-read/400289b9-0215-4b31-86ae-1d0f28dcc111	Transport	Let’s Read		+A		https
 58809	British Popular Customs, Present and Past	T. F. Thiselton-Dyer		fh	
 24159	Customs and Fashions in Old New England	Alice Morse Earle		h	
 46501	Some Zulu Customs and Folk-lore	L. H. Samuelson		fv	
-14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh	
+14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bhI	
 68768	Illustrations of the manners, customs, & condition of the North American Indians, Vol. 1 (of 2)	George Catlin		ht	28
 76978	The North-Americans of yesterday: a comparative study of North-American Indian life, customs, and products, on…	Frederick Samuel Dellenbaugh		h	
 49431	The Burial Customs of the Ancient Greeks	Frank Pierrepont Graves		h	
@@ -569,7 +569,7 @@ lets-read/400289b9-0215-4b31-86ae-1d0f28dcc111	Transport	Let’s Read		+A		https
 53248	Gallant Little Wales: Sketches of its people, places and customs			!t	
 13051	Sketches of Japanese Manners and Customs	J. M. W. Silver		ht	3
 38182	Curious Church Customs and Cognate Subjects			h	
-43586	A Popular Account of the Manners and Customs of India	Charles Acland		ht	
+43586	A Popular Account of the Manners and Customs of India	Charles Acland		hIt	
 60943	Primitive Manners and Customs	James Anson Farrer		f	
 49960	Irish historical allusions, curious customs and superstitions, County of Kerry, Corkaguiny	Patrick Foley		fhv	
 61710	The boy's Froissart: being Sir John Froissart's Chronicles of adventures, battle, and custom in England…	Jean Froissart		ach	3
@@ -583,7 +583,7 @@ lets-read/400289b9-0215-4b31-86ae-1d0f28dcc111	Transport	Let’s Read		+A		https
 60157	On the Plains with Custer	Edwin L. Sabin		+ah	
 25755	La Russie en 1839, Volume I	Astolphe Custine	fr	ht	
 33342	Old New Zealand: Being Incidents of Native Customs and Character in the Old Times	Frederick Edward Maning		h	
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 15567	An Account of the Customs and Manners of the Micmakis and Maricheets Savage Nations, Now Dependent on the…	Antoine Simon Maillard		h	
 6462	An Introduction to the mortuary customs of the North American Indians	H. C. Yarrow		h	
 43663	A Simple Explanation of Modern Banking Customs	Humphrey Robinson		i	

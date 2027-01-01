@@ -81,7 +81,7 @@
 37768	Mexikon valloitus: Kappale Amerikan historiaa	Tyko Hagman	fi	hz	
 36387	Colonial Expeditions to the Interior of California Central Valley, 1800-1820	Sherburne Friend Cook		!h	
 62948	Poverty Point: A Culture of the Lower Mississippi Valley	Jon L. Gibson		h	
-11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		t	
+11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		It	
 40944	Program for October 1929: The Wyoming Valley Woman's Club of Wilkes-Barre	Wyoming Valley Woman's Club		h	
 14705	Le bachelier	Jules Vallès	fr	+	
 69951	Divinas palabras: Tragicomedia de aldea	Ramón del Valle-Inclán	es	d	
@@ -97,7 +97,7 @@
 76112	Vallisneria madness	Ralph Milne Farley		!lxy	
 57365	Thames Valley Villages, Volume 1 (of 2)	Charles G. Harper		ht	5
 67781	Bully Bull Frog and His Home in Rainbow Valley	Elizabeth Stafford Fry		+c	
-69586	Om: The secret of Ahbor Valley	Talbot Mundy		+a	
+69586	Om: The secret of Ahbor Valley	Talbot Mundy		+aI	
 64039	The Blue Balloon: A Tale of the Shenandoah Valley	Reginald Horsley		+ah	4
 27097	The Boy Ranchers in Death Valley; Or, Diamond X and the Poison Mystery	Willard F. Baker		+ac	
 67586	Martin Valliant	Warwick Deeping		+h	
@@ -156,7 +156,7 @@
 64378	The Smoky Valley	Birger Sandzén		j	6
 61669	The Valley of the Shadow	H. C. McNeile		+e	
 73961	Costums típicas de la ciutat de Valls	Josep Aladern	ca	fhv	
-76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	ay	
+76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	aIy	
 73907	Pakolaiskuningas: Romaani Ranskan vallankumouksesta	Alexandre Dumas	fi	!h	
 68805	Water and power for San Francisco from Hetch-Hetchy Valley in Yosemite National Park	Martin Samuel Vilas		h	
 63506	Boy Scout Explorers at Emerald Valley	Don Palmer		+ac	
@@ -180,7 +180,7 @@
 2712	A Drift from Redwood Camp	Bret Harte		y	
 45383	Drifting	Thomas Buchanan Read		o	17
 4941	The House Boat Boys; Or, Drifting Down to the Sunny South	St. George Rathborne		ac	
-11691	Driftwood Spars	Percival Christopher Wren			
+11691	Driftwood Spars	Percival Christopher Wren		I	
 70089	Drifted ashore;: or, a child without a name	Evelyn Everett-Green		c	
 57149	The Camp Fire Girls at Driftwood Heights	Margaret Love Sanderson		+ac	
 45587	Acrobats and Mountebanks	Hugues Le Roux and Jules Garnier		hj	17
@@ -204,7 +204,7 @@
 76708	Raquel of the ranch country	Alida Malkus		!c	
 5077	Marmion: A Tale of Flodden Field in Six Cantos	Walter Scott		ho	
 62988	The Complete Manual of Catholic Piety	William Gahan		r	
-1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		u	
+1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		Iu	
 74087	Obras selectas de la celebre monja de Mejico, sor Juana Ines de la Cruz: precedidas de su biografia y juicio…	Sister Juana Inés de la Cruz	es	bo	
 50048	The Diary of a Turk	Çerkesseyhizade Halil Halit		bh	
 29394	Historia alegre de Portugal: leitura para o povo e para as escolas	Manuel Pinheiro Chagas	pt	h	
@@ -224,7 +224,7 @@
 21631	Kotka-Wappu: Kertomus Tyrolin vuoristosta	Wilhelmine von Hillern	fi		
 76120	Kotkanlento: Viisilauluinen runoelma	V. Arti	fi	!o	
 75141	Lumivuoren kotka: Kertomus Trappien elämästä	Paul Grundmann	fi	a	
-60868	Kotkan tie	Ethel M. Dell	fi	a	
+60868	Kotkan tie	Ethel M. Dell	fi	aI	
 60439	Kotkat	Hilja Haahti	fi	!	
 78573	Musta kotka: Tarinoita pojista	Bernt Lie	fi		
 65630	Zelda Dameron	Meredith Nicholson		+	

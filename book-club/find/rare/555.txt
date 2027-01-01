@@ -166,7 +166,7 @@ lets-read/95a38b4d-1b17-4595-b564-a4556865900a	Rima and Ani	Let’s Read		+A		ht
 36653	Subspeciation in Pocket Gophers of Kansas, [KU. Vol. 1 No. 11]	Bernardo Villa Ramírez and E. Raymond Hall		!s	
 32112	Records of Harvest Mice, Reithrodontomys, from Central America, with Description of a New Subspecies from…	Sydney Anderson and J. Knox Jones		!s	
 12253	Wholesale Price List of Newspapers and Periodicals	D. D. Cottrell's Subscription Agency		h	
-37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hi	
+37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hiI	
 33364	A New Subspecies of the Fruit-eating Bat, Sturnira ludovici, From Western Mexico	J. Knox Jones and Gary L. Phillips		!ns	
 52040	Clerical Subscription and the Act of Uniformity	Edward Hoare		hr	
 62153	A Letter to the Kensington Canal Company on the Substitution of the Pneumatic Railway for the Common Railway…	John Vallance			

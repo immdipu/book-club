@@ -165,11 +165,15 @@
   background: var(--panel);
   box-shadow: var(--ring);
 }
-/* The second one hides the rows that scroll away above the field. */
+/* The others hide the books that scroll away above the field and beside it. So wide that their round corners are off the
+   screen on a phone. */
 .searching .find {
   box-shadow:
     var(--ring),
-    0 -20px 0 14px var(--desk);
+    36px 0 var(--desk),
+    -36px 0 var(--desk),
+    36px -40px var(--desk),
+    -36px -40px var(--desk);
 }
 .find:focus-within {
   --ring: 0 0 0 2px var(--text);
@@ -257,7 +261,8 @@
   height: auto;
   aspect-ratio: 2 / 3;
 }
-.book-grid .found-cover {
+.cover .found-cover {
+  display: block;
   width: 100%;
   height: 100%;
   border-radius: 0;
@@ -267,7 +272,8 @@
   margin-top: 8px;
   font-size: 14px;
 }
-.book-grid .book-note {
+.book-grid .book-note,
+.browse .book-note {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -400,6 +406,34 @@
     0 8px 18px -6px rgba(var(--shade), 0.34);
   transition: transform 220ms var(--move);
 }
+/* On a cover that the app draws itself. */
+.cover-words {
+  position: absolute;
+  inset: 11% 8% auto 11%;
+  color: #fff;
+  font: 500 9px/1.3 var(--book);
+  overflow-wrap: break-word;
+  /* The letters are as large as the cover allows. Old browsers use the size before it. */
+  container-type: inline-size;
+}
+.cover-words b {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+  margin-bottom: 4px;
+  font-size: 10.5px;
+  font-size: 12.2cqw;
+  font-weight: 650;
+  line-height: 1.17;
+}
+.cover-words span {
+  display: block;
+  font-size: 9.6cqw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 /* The fold beside the spine. */
 .cover::after {
   content: '';
@@ -448,6 +482,7 @@
   -webkit-line-clamp: 2;
   overflow: hidden;
   margin-top: 11px;
+  hyphens: auto;
   font-size: 15px;
   font-weight: 650;
   line-height: 1.25;
@@ -502,16 +537,74 @@
 
 /* In one column, the results take the place of the headline. Two columns have space for both. */
 .searching .home-start {
-  display: none;
+  /* With "display: none" the yellow marker would be drawn again every time. */
+  position: absolute;
+  visibility: hidden;
 }
 .searching .shelves {
   margin-top: 0;
 }
 
+/* Opening and closing the search: the field glides to its new place, the headline fades, and the other books rise into
+   view. Everything else on the page stays as it is. */
+:root {
+  view-transition-name: none;
+}
+.home-start {
+  view-transition-name: start;
+}
+.searching .home-start {
+  view-transition-name: none;
+}
+.shelves {
+  view-transition-name: shelves;
+}
+.find {
+  view-transition-name: find;
+}
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-group(*) {
+  animation-duration: 320ms;
+  animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1);
+}
+::view-transition-old(*) {
+  animation: 130ms ease-out both fade-out;
+}
+::view-transition-new(*) {
+  animation: 220ms ease-out 70ms both appear;
+}
+::view-transition-new(shelves) {
+  animation: 250ms ease-out 70ms both books-rise;
+}
+@keyframes books-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+/* The field is the same on both sides. */
+::view-transition-old(find) {
+  display: none;
+}
+::view-transition-new(find) {
+  animation: none;
+  /* Without the shadow that hides the books above it. */
+  clip-path: inset(-2px round 16px);
+}
+/* The books of another kind. */
+.browse > .book-grid,
+.browse > .shelf {
+  animation: appear 220ms ease-out;
+}
+
 /* Two columns, also on a phone held sideways. */
 @media (min-width: 820px), (min-width: 640px) and (max-height: 500px) {
+  .home-start,
   .searching .home-start {
-    display: flex;
+    visibility: visible;
+    view-transition-name: none;
   }
   .home {
     display: grid;
@@ -524,7 +617,8 @@
     grid-template-columns: auto;
     justify-content: center;
   }
-  .home-start {
+  .home-start,
+  .searching .home-start {
     position: sticky;
     top: 0;
     align-self: start;
@@ -583,8 +677,12 @@
     top: 14px;
   }
   @media (min-height: 500px) {
+    .topics button {
+      padding: 0 12px;
+    }
     .topics {
       flex-wrap: wrap;
+      gap: 7px;
       margin: 0;
       padding: 0;
       overflow: visible;
@@ -596,5 +694,17 @@
     margin: 0;
     padding: 16px 0 0;
     overflow: visible;
+  }
+  .browse .shelf-books {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 20px 16px;
+  }
+  .browse .book {
+    width: 100%;
+  }
+  .browse .cover {
+    height: auto;
+    aspect-ratio: 2 / 3;
   }
 }

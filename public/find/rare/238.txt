@@ -3,7 +3,7 @@
 22771	Cattle and Their Diseases	Robert Jennings		s	3
 22520	Cattle and Cattle-breeders	William McCombie		hn	
 14391	The Cattle-Raid of Cualnge (Tain Bo Cualnge) : An Old Irish Prose-Epic			+fv	
-17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+	
+17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+I	
 12791	Wells Brothers: The Young Cattle Kings	Andy Adams		+a	
 30310	Special report on diseases of cattle	United States. Bureau of Animal Industry and others		s	8
 39850	Cattle-Ranch to College: The True Tales of a Boy's Adventures in the Far West	Russell Doubleday		abh	8

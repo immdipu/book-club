@@ -43,7 +43,7 @@ lets-read/20e3ccfc-569b-4686-976a-6b6827cdf858	Half for You, Half for Me	Let’s
 66303	The Art of Story-Telling, with nearly half a hundred stories	Julia Darrow Cowles			
 14249	Half A Chance	Frederic Stewart Isham		+al	
 11393	20.000 Mijlen onder Zee: Westelijk Halfrond	Jules Verne	nl	ax	
-12617	Recollections of Calcutta for over Half a Century	Montague Massey		bh	2
+12617	Recollections of Calcutta for over Half a Century	Montague Massey		bhI	2
 51848	Dick Kent at Half-Way House	M. M. Oblinger		+ac	
 29292	The Old Game: A Retrospect After Three and a Half Years on the Water-wagon	Samuel G. Blythe		b	
 35029	Half-Past Bedtime	H. H. Bashford		+!cx	
@@ -60,7 +60,7 @@ lets-read/20e3ccfc-569b-4686-976a-6b6827cdf858	Half for You, Half for Me	Let’s
 73029	Half loaves	Margaret Culkin Banning		+!	
 32443	Saga of Halfred the Sigskald: A Northern Tale of the Tenth Century	Felix Dahn		afhv	
 61776	Kulturgeschichte der Nutzpflanzen, Band IV, 2. Hälfte	Ludwig Reinhardt	de	hs	27
-63420	Eight Lectures on India	Halford John Mackinder		h	
+63420	Eight Lectures on India	Halford John Mackinder		hI	
 60595	Half Around Pluto	Manly Wade Wellman		+!x	
 59963	Halfway House: A Comedy of Degrees	Maurice Hewlett		+lu	
 68507	Redlaw, the half-breed; or, The tangled trail. A tale of the settlements	Jos. E. Badger		ae	
@@ -121,7 +121,7 @@ lets-read/f15d6c7b-06ef-4991-80fa-5b13f0e07e76	City of Stories	Let’s Read		+A	
 38419	Out of Mulberry Street: Stories of Tenement life in New York City	Jacob A. Riis		y	
 50471	Two Little Pilgrims' Progress: A Story of the City Beautiful	Frances Hodgson Burnett		+ac	3
 21036	My Friend Smith: A Story of School and City Life	Talbot Baines Reed		+c	
-62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h	
+62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		hI	
 953	Tom Swift and His Big Tunnel; Or, The Hidden City of the Andes	Victor Appleton		+acx	
 783	The Lost City	Jos. E. Badger		ax	
 11403	The Churches of Coventry: A Short History of the City & Its Medieval Remains	Frederic W. Woodhouse		hj	5
@@ -200,7 +200,7 @@ lets-read/f15d6c7b-06ef-4991-80fa-5b13f0e07e76	City of Stories	Let’s Read		+A	
 9940	Life in London: or, The pitfalls of a great city	Edwin Hodder			
 56685	Mr. Durant of Salt Lake City, "That Mormon"	Ben. E. Rich		r	
 50802	A City Near Centaurus	William R. Doede		+!x	
-61834	The City of Dreadful Night	Rudyard Kipling			
+61834	The City of Dreadful Night	Rudyard Kipling		I	
 74308	A diplomat's wife in Mexico: Letters from the American Embassy at Mexico City, covering the dramatic period…	Edith O'Shaughnessy		bht	
 6853	Betty Gordon in Washington; Or, Strange Adventures in a Great City	Alice B. Emerson		+ac	
 38612	City Scenes; or, a peep into London	Ann Taylor and Jane Taylor		cht	11

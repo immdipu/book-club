@@ -224,7 +224,7 @@ lets-read/44d1fefd-9919-4d96-8b87-fbb344fd8625	Phoe Tar Lay Is Smiling Now	Let�
 17219	La creació d'Eva i altres contes	Josep Carner	ca	!y	
 19673	Parasiten der Honigbiene	Eduard Philibert Assmuss	de	ns	
 75797	Deseti brat: Izvirni roman	Josip Jurčič	sl	fv	
-59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!y	
+59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!Iy	
 61038	Kultainen linna: Satuja Suomen lapsille	Alfred Saukkonen	fi	cfvy	
 33937	Kalle Saukko	August Blanche	fi	u	
 60577	Kullan Muru: Runosarja rakkaillemme	Alfred Saukkonen	fi	co	

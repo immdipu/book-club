@@ -265,7 +265,7 @@
 61992	Norðurfari; or, Rambles in Iceland	Pliny Miles		t	
 69091	The Pampas and Andes: A Thousand Miles' Walk Across South America	Nathaniel H. Bishop		at	
 72765	Keep Happy	Eustace Miles		pq	
-49835	The Letters of Gracchus on the East India Question	William Augustus Miles		hi	
+49835	The Letters of Gracchus on the East India Question	William Augustus Miles		hiI	
 61603	Canoe and camera: a two hundred mile tour through the Maine forests	Thomas Sedgwick Steele		ant	4
 15289	The truce of God: A tale of the eleventh century	George H. Miles		hl	
 29060	The Einstein See-Saw	Miles J. Breuer		+x	

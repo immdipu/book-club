@@ -87,8 +87,8 @@ lets-read/551ceed4-2c3b-4e59-bb68-3f7742427d6e	Aunt Jessie’s Dream Dust	Let’
 44803	Little Golden's Daughter; or, The Dream of a Life Time	Alex. McVeigh Miller		+l	
 30031	The Eye of Dread	Payne Erskine		+h	
 75341	The dreadful dragon of Hay Hill	Max Beerbohm		+fv	
-39810	A Prince of Dreamers	Flora Annie Webster Steel		+h	
-61834	The City of Dreadful Night	Rudyard Kipling			
+39810	A Prince of Dreamers	Flora Annie Webster Steel		+hI	
+61834	The City of Dreadful Night	Rudyard Kipling		I	
 67016	Day Dreams	Rudolph Valentino		+o	
 31927	The Portal of Dreams	Charles Neville Buck		!a	
 66094	Dreams and Images: An Anthology of Catholic Poets			+or	

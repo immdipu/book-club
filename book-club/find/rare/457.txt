@@ -33,7 +33,7 @@
 56488	The Wild Elephant and the Method of Capturing and Taming it in Ceylon	James Emerson Tennent		hns	
 14844	The Taming of Red Butte Western	Francis Lynde		a	
 52098	Tachyhippodamia; Or, The new secret of taming horses	Willis J. Powell and J. S. Rarey			2
-35644	The Taming of the Jungle	C. W. Doyle		+a	
+35644	The Taming of the Jungle	C. W. Doyle		+aI	
 78408	The taming of Nan	Ethel Carnie Holdsworth		!	
 44610	Kobolz: Grotesken	Hans Reimann	de	+!uy	
 44316	Kobo: A Story of the Russo-Japanese War	Herbert Strang		ah	

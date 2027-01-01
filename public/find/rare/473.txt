@@ -122,7 +122,7 @@
 62581	Les condamnés politiques en Nouvelle-Calédonie: Récit de deux évadés	Paschal Grousset and François Jourde	fr	bh	
 59488	Le livree dei nostri volatili domestici	Teodoro Pascal	it	ns	
 56888	Importanza e risultati degli incrociamenti in avicoltura	Teodoro Pascal	it	s	
-27886	India and the Indians	Edward Fenton Elwin		hr	
+27886	India and the Indians	Edward Fenton Elwin		hIr	
 62206	A few lines against the opening of the Crystal Palace on the Sabbath day	John Elwin Wrench		+or	
 11204	Diseases of the Horse's Foot	H. Caulton Reeks		n	3
 21417	Forty-Six Years in the Army	John McAllister Schofield		bhz	

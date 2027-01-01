@@ -50,7 +50,7 @@ lets-read/ab9e11c5-8b1a-4f10-b4cc-9c17d6c67add	My Red Skirt	Let’s Read		+A		ht
 10540	Mother Carey's Chickens	Kate Douglas Smith Wiggin		c	
 48475	On the Stage--and Off: The Brief Career of a Would-Be Actor	Jerome K. Jerome		bdu	
 8000	The Slave Trade, Domestic and Foreign	Henry Charles Carey		h	
-2056	The Life of William Carey, Shoemaker & Missionary	George Smith		bhr	
+2056	The Life of William Carey, Shoemaker & Missionary	George Smith		bhIr	
 45349	Remarkable rogues: The careers of some notable criminals of Europe and America	Charles Kingston		beh	
 75668	The strange career of the Chevalier d'Eon de Beaumont: Minister plenipotentiary from France to Great Britain…	J. Buchan Telfer		bh	
 41328	May Iverson's Career	Elizabeth Garver Jordan		+l	
@@ -82,7 +82,7 @@ lets-read/ab9e11c5-8b1a-4f10-b4cc-9c17d6c67add	My Red Skirt	Let’s Read		+A		ht
 12403	Fenwick's Career	Humphry Ward			
 24046	John Eliot's First Indian Teacher and Interpreter Cockenoe-de-Long Island and The Story of His Career from the…	William Wallace Tooker		bh	
 16744	Pratt's Practical Pointers on the Care of Livestock and Poultry	Pratt Food Company		ns	
-31910	Memoirs of the Extraordinary Military Career of John Shipp	John Shipp		abhz	
+31910	Memoirs of the Extraordinary Military Career of John Shipp	John Shipp		abhIz	
 33146	Careers of Danger and Daring	Cleveland Moffett		a	6
 28717	Wee Wifie	Rosa Nouchette Carey		l	
 19526	Stand by for Mars!	Carey Rockwell		+!x	
@@ -242,8 +242,8 @@ lets-read/ab9e11c5-8b1a-4f10-b4cc-9c17d6c67add	My Red Skirt	Let’s Read		+A		ht
 31307	One Purple Hope!	Henry Hasse		+!x	
 61967	The Star of Satan	Henry Hasse		+!x	
 22848	Sandhya: Songs of twilight	Dhan Gopal Mukerji		o	
-24460	Kari the elephant	Dhan Gopal Mukerji		+ac	
-72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+ac	3
+24460	Kari the elephant	Dhan Gopal Mukerji		+acI	
+72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+acI	3
 64097	The Female Physician	John Maubray			14
 23538	Hugh Selwyn Mauberley	Ezra Pound		!o	
 1414	Somebody's Luggage	Charles Dickens		uy	

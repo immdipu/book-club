@@ -2,7 +2,7 @@ lets-read/3a00c602-ed5d-4aee-bd16-4447b59e2d69	When a Hungry Lion Meets a Puppy	
 lets-read/8f691f01-2af0-4fcb-8fa0-450c069f9f81	Samir is Hungry	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/8f691f01-2af0-4fcb-8fa0-450c069f9f81/आज-के-खाने__PORTRAIT_V12025.04.11T175416+0000.pdf	https://letsread-images.hamropatro.com/o2nQvJYfv4RYgvc542CQTgWRy6I=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/112ff005-df42-4b0e-96ac-07cf675d8363.jpg
 8387	Hunger	Knut Hamsun		+	
 9604	Hung Lou Meng, or, the Dream of the Red Chamber, a Chinese Novel, Book II	Xueqin Cao			
-2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+y	
+2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+Iy	
 30655	Ein Hungerkünstler	Franz Kafka	de	y	
 60408	Elizabeth, Empress of Austria and Queen of Hungary	Carl Küchler		bh	
 48699	The Hungry Heart: A Novel	David Graham Phillips		+	

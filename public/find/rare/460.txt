@@ -386,7 +386,7 @@ lets-read/902e3f0a-6c5c-4554-907b-3e9f6d86cf72	The Scientist: Dr. Firdausi Qadri
 1185	History of the Conflict Between Religion and Science	John William Draper		hqs	
 13444	Searchlights on Health: The Science of Eugenics	B. G. Jefferis and J. L. Nichols		q	12
 50189	The Scientific Basis of Morals, and Other Essays	William Kingdon Clifford		q	
-13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		r	
+13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		Ir	
 16807	Falling in Love; With Other Essays on More Exact Branches of Science	Grant Allen		s	
 3458	Science and Health, with Key to the Scriptures	Mary Baker Eddy		r	
 3187	Christian Science	Mark Twain		ru	

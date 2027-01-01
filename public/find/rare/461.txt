@@ -44,7 +44,7 @@ lets-read/13f0952e-f96f-41a5-a7ca-045e642581fe	I Can Climb!	Let’s Read		+A		ht
 11655	Fate Knocks at the Door: A Novel	Will Levington Comfort		+	
 73569	Comfortable Mrs. Crook, and other sketches	Ruth Lamb		y	
 6351	Red Fleece	Will Levington Comfort		+h	
-19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a	
+19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+aI	
 69035	The Public Square	Will Levington Comfort		+	
 73334	Routledge rides alone	Will Levington Comfort		+	
 71301	The Wishing Carpet	Ruth Comfort Mitchell		+l	

@@ -361,8 +361,8 @@ lets-read/67d5933e-be19-4d6f-a0a3-a9cc029aa4d2	Have You Seen the Tick-o-click?	L
 77865	Tour en fer de 300 mètres de hauteur: destinée à l'exposition de 1889	Gustave Eiffel and others	fr		
 17242	La tombe de fer	Hendrik Conscience	fr		
 19498	Banzai! by Parabellum	Ferdinand Heinrich Grautoff		h	
-69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy	4
-71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji			
+69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fIvy	4
+71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji		I	
 2890	Епопея на забравените	Ivan Minchov Vazov	bg	o	
 47495	Jaakko Ilkka ja Klaus Fleming	Kasimir Leino	fi	dh	
 57371	Fenris, the Wolf: A Tragedy	Percy MacKaye		+dfv	

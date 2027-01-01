@@ -129,7 +129,7 @@ lets-read/cca1b6e4-b186-41da-bb59-5d38785080bc	When Choppy Lost His Bark	Let’s
 40248	Voyage autour de ma chambre	Xavier de Maistre	fr	t	
 62519	A journey round my room	Xavier de Maistre		qt	
 71356	Le chevalier de Maison-Rouge	Alexandre Dumas and Auguste Maquet		h	
-14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah	
+14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ahI	
 46183	La maison d'un artiste, Tome 1	Edmond de Goncourt	fr	j	
 18006	Le chevalier de Maison-Rouge	Alexandre Dumas and Auguste Maquet	fr	+h	
 47171	La maison d'un artiste, Tome 2	Edmond de Goncourt	fr	j	
@@ -198,7 +198,7 @@ lets-read/cca1b6e4-b186-41da-bb59-5d38785080bc	When Choppy Lost His Bark	Let’s
 2797	The Wolves and the Lamb	William Makepeace Thackeray		+d	
 62086	Thackeray	G. K. Chesterton and Lewis Melville		b	6
 1985	Men's Wives	William Makepeace Thackeray		u	
-1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		u	
+1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		Iu	
 36235	Old Kensington	Anne Thackeray Ritchie		+	
 30435	A Book of Sibyls: Miss Barbauld, Miss Edgeworth, Mrs Opie, Miss Austen	Anne Thackeray Ritchie		b	
 2843	Little Travels and Roadside Sketches	William Makepeace Thackeray		t	

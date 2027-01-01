@@ -4,7 +4,7 @@ lets-read/f7666ae3-cac8-4e79-a239-10be8db8dbc8	How Did the Rat Snake Lose Its Po
 30259	The Man Who Played to Lose	Laurence M. Janifer		+!x	
 67861	Lose Blätter: Neue Novellen	Doris von Scheliha	de		
 48602	The Early Norman Castles of the British Isles.	Ella Sophia Armitage		hj	6
-19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		n	9
+19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		In	9
 22682	Secret armies: the new technique of Nazi warfare	John L. Spivak		!hz	3
 3038	The Armies of Labor: A Chronicle of the Organized Wage-Earners	Samuel Peter Orth		h	
 41751	Travels in Central Asia	Ármin Vámbéry		ht	3

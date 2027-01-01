@@ -94,7 +94,7 @@
 47291	The Storehouses of the King; Or, the Pyramids of Egypt	Jane van Gelder		h	
 71651	Cairo to Kisumu: Egypt—The Sudan—Kenya Colony	Frank G. Carpenter		ht	7
 72823	A journey to Central Africa: Or, Life and landscapes from Egypt to the Negro kingdoms of the White Nile	Bayard Taylor		t	2
-12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		t	
+12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		It	
 42433	Warda: Roman uit het oude Egypte	Georg Ebers	nl	h	
 22780	Voyages dans la basse et la haute Egypte	Vivant Denon	fr	ht	
 71182	Travels in Kordofan: Embracing a description of that province of Egypt, and of some of the bordering…	Ignaz Pallme		ht	

@@ -40,7 +40,7 @@ lets-read/28f14d69-0145-4eff-bd66-52251cebdbf6	Kisah Kaki Menari	Let’s Read		+
 65091	Preliminary Report on Gowganda Mining Division District of Nipissing Ontario	W. H. Collins		s	
 60087	Influenza	Provincial Board of Health of Ontario		hs	
 36992	The Ontario Archives: Scope of its Operations	Alexander Fraser		h	
-41128	The Kādambarī of Bāṇa	Bāṇa‏ and Bhūṣaṇabhaṭṭa		fv	
+41128	The Kādambarī of Bāṇa	Bāṇa‏ and Bhūṣaṇabhaṭṭa		fIv	
 27875	Teckningar och drömmar	Fredrika Charlotta Tengström Runeberg	sv	o	
 50450	Den tillförlitligaste Drömboken: Med öfwer 100 roliga figurer		sv	frv	
 71716	Drome	John Martin Leahy		+!ax	

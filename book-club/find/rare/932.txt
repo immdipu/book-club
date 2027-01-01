@@ -21,7 +21,7 @@
 48235	Maximilian, Prince of Wied's, Travels in the Interior of North America, 1832-1834, part 3 and appendix	Maximilian Wied		ht	
 71513	Book of Needs of the Holy Orthodox Church: with an appendix containing offices for the laying on of hands	Russkaia pravoslavnaia tserkov		r	
 18096	The Social History of Smoking	George Latimer Apperson		h	
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
 28242	An Appeal in Favor of that Class of Americans Called Africans	Lydia Maria Child		h	
 71936	Pen and pencil sketches of Faröe and Iceland: With an appendix containing translations from the Icelandic and…	Andrew James Symington		ft	9
 72881	The Irish Guards in the Great War, Volume 2 (of 2): The Second Battalion and Appendices	Rudyard Kipling		+hz	

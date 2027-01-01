@@ -212,7 +212,7 @@
 16633	Chronica de el-rei D. Pedro I	Fernão Lopes	pt	h	
 11702	Washington and his colleagues; a chronicle of the rise and fall of federalism	Henry Jones Ford		h	
 52443	Chronique du crime et de l'innocence, tome 4/8	J.-B.-J. Champagnac	fr	hz	
-41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hl	
+41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hIl	
 14153	Westways: A Village Chronicle	S. Weir Mitchell		+hl	
 8491	Chronicle of the Cid			h	
 13624	Holinshed's Chronicles, vol. 1 of 6, slice 3 of 9. England, early history	Raphael Holinshed		fhv	

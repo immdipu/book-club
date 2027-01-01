@@ -296,7 +296,7 @@
 76043	Every woman her own flower gardener: A handy manual of flower gardening for ladies	S. O. Johnson		n	
 44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es		
 58756	A manual of pyrotechny: or, A familiar system of recreative fire-works	G. W. Mortimer			
-20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hr	
+20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hIr	
 36701	Graceful Riding: A Pocket Manual for Equestrians	Samuel C. Wayte			
 57229	Mark Tidd, Manufacturer	Clarence Budington Kelland		+!acu	
 72991	Compulsory manumission: or, An examination of the actual state of the West India question	Alexander McDonnell		h	
@@ -311,7 +311,7 @@
 76847	Ristimiekka	Jussi Snellman	fi	!or	
 34054	Sipolan Aapon kosioretki	Jussi	fi	u	
 39442	A Study of the Bhâgavata Purâna; or, Esoteric Hinduism			r	2
-54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh	
+54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dhI	
 53899	Eva's Adventures in Shadow-Land	Mary D. Nauman and Clara F. Guernsey		+acx	6
 51709	Le nez d'un notaire	Edmond About	fr	+u	
 18585	Les Nez-Percés	H. Emile Chevalier	fr	ah	

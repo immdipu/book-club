@@ -175,7 +175,7 @@ lets-read/f315acd0-91bd-4184-9549-0b5144e1c40a	The Letter of King Kozoman	Let’
 42367	The Stones of Paris in History and Letters, Volume 2 (of 2)	Benjamin Ellis Martin and Charlotte M. Martin		h	2
 43160	An Artist's Letters from Japan	John La Farge		jt	3
 36218	The Letters of Ambrose Bierce, With a Memoir by George Sterling	Ambrose Bierce		+b	
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 57545	Letter on Corpulence, Addressed to the Public	William Banting		b	
 4524	Familiar Letters on Chemistry, and Its Relation to Commerce, Physiology, and Agriculture	Justus Liebig		s	
 16706	A Sixth-Century Fragment of the Letters of Pliny the Younger	E. A. Lowe and Edward Kennard Rand		!	2
@@ -260,7 +260,7 @@ lets-read/f315acd0-91bd-4184-9549-0b5144e1c40a	The Letter of King Kozoman	Let’
 54168	English Lands, Letters and Kings, vol. 1: From Celt to Tudor	Donald Grant Mitchell		h	
 56622	Correspondance: Les lettres et les arts	Émile Zola	fr	+	
 40399	Les Usages du Siècle : lettres, conseils pratiques, le Savoir-vivre		fr		
-50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	t	
+50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	It	
 3353	Letters to His Son, 1749	Philip Dormer Stanhope Chesterfield			
 48119	Hulme's Journal, 1818-19; Flower's Letters from Lexington and the Illinois, 1819; Flower's Letters from the…	Thomas Hulme and others		ht	
 11088	English Men of Letters: Crabbe	Alfred Ainger		bo	
@@ -290,7 +290,7 @@ lets-read/f315acd0-91bd-4184-9549-0b5144e1c40a	The Letter of King Kozoman	Let’
 2157	Female Suffrage: A Letter to the Christian Women of America	Susan Fenimore Cooper		hr	
 3354	Letters to His Son, 1750	Philip Dormer Stanhope Chesterfield			
 21434	Letters of Edward FitzGerald to Fanny Kemble (1871-1883)	Edward FitzGerald			
-39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		h	
+39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		hI	
 3355	Letters to His Son, 1751	Philip Dormer Stanhope Chesterfield			
 39398	A system of easy lettering	John Howard Cromwell		j	6
 47420	Unaddressed Letters				
@@ -305,7 +305,7 @@ lets-read/f315acd0-91bd-4184-9549-0b5144e1c40a	The Letter of King Kozoman	Let’
 31072	A Letter Book	George Saintsbury			
 41356	Letty and the Twins	Helen Sherman Griffith		+!ac	
 14908	Recollections of Bytown and Its Old Inhabitants	William Pittman Lett		ho	
-60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fv	
+60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fIv	
 10683	Lettre à l'Empereur Alexandre sur la traite des noirs	William Wilberforce	fr	h	
 57780	Lettere di Lodovico Ariosto	Lodovico Ariosto	it	bh	
 19521	Letters from France	Isaac Alexander Mack		h	
@@ -488,7 +488,7 @@ lets-read/f315acd0-91bd-4184-9549-0b5144e1c40a	The Letter of King Kozoman	Let’
 5026	State of the Union Addresses	Ulysses S. Grant		h	
 59750	Ulysses of Ithaca	Karl Friedrich Becker and Homer		acfv	
 10824	Un tournoi à Romans en 1484	Ulysse Chevalier	fr	+h	
-61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard			
+61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard		I	
 15582	Chartvlarivm Ecclesiae Sancti Petri de Bvrgo Valentiae Ordinis Sancti Avgvstini	Ulysse Chevalier	la	h	
 12740	An Autobiography of Buffalo Bill (Colonel W. F. Cody)	Buffalo Bill		abh	
 19719	The Art of Writing & Speaking the English Language	Sherwin Cody		!	

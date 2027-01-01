@@ -57,7 +57,7 @@ lets-read/55b9bb8b-2caa-4af8-8de3-47e8815aa64f	Star of the Show	Let’s Read		+A
 33660	The Year When Stardust Fell	Raymond F. Jones		+!x	
 50472	The Lone Star Defenders: a chronicle of the Third Texas Cavalry, Ross' Brigade	S. B. Barron		bhz	
 18458	Star Born	Andre Norton		!x	
-53372	Star of India	Alice Perrin			
+53372	Star of India	Alice Perrin		I	
 20707	The Black Star Passes	John W. Campbell		!ax	
 41425	Under the Star-Spangled Banner: A Tale of the Spanish-American War	F. S. Brereton		+!ah	
 1214	The Street of Seven Stars	Mary Roberts Rinehart		+!jl	
@@ -92,7 +92,7 @@ lets-read/55b9bb8b-2caa-4af8-8de3-47e8815aa64f	Star of the Show	Let’s Read		+A
 47957	Korean Buddhism: History—Condition—Art	Frederick Starr		hjr	6
 1403	A Start in Life	Honoré de Balzac			
 4754	The Philosophy of Despair	David Starr Jordan		q	
-5102	The Path of a Star	Sara Jeannette Duncan			
+5102	The Path of a Star	Sara Jeannette Duncan		I	
 43055	Transactions of the American Society of Civil Engineers, vol. LXVIII, Sept. 1910, Start/End Papers				
 47725	Minnesota, the North Star State	William Watts Folwell		h	
 20123	Golden Stars, and Other Verses Following "The Red Flower"	Henry Van Dyke		hoz	
@@ -213,7 +213,7 @@ lets-read/55b9bb8b-2caa-4af8-8de3-47e8815aa64f	Star of the Show	Let’s Read		+A
 61958	Sargasso of the Stars	Frederic Arnold Kummer		+!x	
 57276	Yellow Star: A Story of East and West	Elaine Goodale Eastman			
 62170	The Star-Master	Ray Cummings		+!axz	
-69696	The Star of India	Edward Sylvester Ellis		ahl	
+69696	The Star of India	Edward Sylvester Ellis		ahIl	
 64362	The Prison of the Stars	Stanley Mullen		!x	
 64596	The Star Beast	Damon Knight		+!ex	
 75678	His vanished star	Charles Egbert Craddock			

@@ -67,7 +67,7 @@
 13796	International Weekly Miscellany of Literature, Art and Science - Volume 1, No. 8, August 19, 1850			dj	
 3613	Miscellaneous Pieces	John Bunyan		r	
 2430	Romantic Ballads, Translated from the Danish; and Miscellaneous Pieces			+fov	
-36254	Phallic Miscellanies	Hargrave Jennings		frv	
+36254	Phallic Miscellanies	Hargrave Jennings		fIrv	
 16347	Miscellanea	Juliana Horatia Ewing		cy	
 49620	An Alphabetical Catalogue of New Works in General and Miscellaneous Literature, Published by Messrs. Longman…	Brown Longman			
 40556	The Lord's Coming. Miscellaneous Writings of C. H. Mackintosh, vol. II	Charles Henry Mackintosh		r	

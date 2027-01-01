@@ -32,7 +32,7 @@
 56020	The Power of Truth: Individual Problems and Possibilities	William George Jordan		q	
 41328	May Iverson's Career	Elizabeth Garver Jordan		+l	
 56262	When We Were Strolling Players in the East	Louise Jordan Miln		bt	6
-65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		ht	
+65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		hIt	
 46542	The Wild Turkey and Its Hunting	Edward Avery McIlhenny and Charles L. Jordan		n	
 56623	Quaint Korea	Louise Jordan Miln		t	
 48112	The Green Goddess	Louise Jordan Miln and William Archer		+	

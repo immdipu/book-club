@@ -27,7 +27,7 @@
 22659	Rede, gehalten bei der Eröffnung der Versammlung deutscher Naturforscher und Ärzte in Berlin, am 18. September…	Alexander von Humboldt	de	s	
 47438	Elementary Instruction in the Art of Illuminating and Missal Painting on Vellum	D. Laurent de Lara		j	2
 75328	Els vells: Drama en tres actes	Ignasi Iglesias	ca	+d	
-15956	Vellenaux: a novel	E. W. Forrest		h	
+15956	Vellenaux: a novel	E. W. Forrest		hI	
 32691	El Tresor del Vell Cavaller	Erckmann-Chatrian	ca	a	
 39320	Traité des eunuques	Charles Ancillon	fr	hq	
 36579	Teaching the Child Patriotism	Kate Upson Clark			

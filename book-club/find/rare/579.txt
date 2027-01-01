@@ -160,7 +160,7 @@ lets-read/e39a9d70-0d71-4b10-8901-131f5d4b9ff9	Cow With One Horn	Let’s Read		+
 57282	Konstantinopelin valloitus	W. O. von Horn	fi	ah	
 lets-read/969a6f6b-339d-47cc-8d29-3adbd879b2e3	My Juggling Granny	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/969a6f6b-339d-47cc-8d29-3adbd879b2e3/My-Juggling-Granny_eng_PORTRAIT_V12024.04.03T175232+0000.pdf	https://letsread-images.hamropatro.com/qxkQLbDZgYxFPwZ9AhLmn0vLoTo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2984477b-e0b3-461c-9701-727e94c1e3c3.jpg
 43765	The Twin Ventriloquists; or, Nimble Ike and Jack the Juggler	Old Sleuth		+au	
-7229	Rujub, the Juggler	G. A. Henty		ach	
+7229	Rujub, the Juggler	G. A. Henty		achI	
 39922	Juggernaut: A Veiled Record	George Cary Eggleston and Dolores Marbourg		+	
 62416	Juggernaut of Space	Ray Cummings		+!x	
 72930	The juggler	Charles Egbert Craddock			

@@ -60,7 +60,7 @@ lets-read/06a5eaee-d91f-4801-b1c8-2d988c15cd51	The King's Secret	Let’s Read		+
 39392	The Secrets of a Savoyard	Henry A. Lytton		bdj	5
 44293	Tom Fairfield in Camp; or, The Secret of the Old Mill	Allen Chapman		+ac	
 34939	The Secret of Sarek	Maurice Leblanc		+e	
-8155	Colonel Thorndyke's Secret	G. A. Henty		+ah	
+8155	Colonel Thorndyke's Secret	G. A. Henty		+ahI	
 75310	The secret of the caves	Franklin W. Dixon		+ace	
 1344	The Secrets of the Princesse de Cadignan	Honoré de Balzac			
 45928	Secrets of the Late Rebellion, Now Revealed for the First Time	Jacob R. Freese		hz	19
@@ -221,7 +221,7 @@ lets-read/06a5eaee-d91f-4801-b1c8-2d988c15cd51	The King's Secret	Let’s Read		+
 64070	The Secret Chart; or, Treasure Hunting in Hayti	James Otis		a	
 28740	The Girls of Central High in Camp; Or, the Old Professor's Secret	Gertrude W. Morrison		+ac	
 72319	The secret of the Australian desert	Ernest Favenc		ah	
-69586	Om: The secret of Ahbor Valley	Talbot Mundy		+a	
+69586	Om: The secret of Ahbor Valley	Talbot Mundy		+aI	
 59072	The Secret Tomb	Maurice Leblanc		+ae	
 15277	The Open Secret of Ireland	Tom Kettle		h	
 77798	Secrets of Crewe House: The story of a famous campaign	Campbell Stuart		!	11
@@ -268,7 +268,7 @@ lets-read/06a5eaee-d91f-4801-b1c8-2d988c15cd51	The King's Secret	Let’s Read		+
 69848	La police secrète prussienne	Victor Tissot	fr	hz	
 35266	A Search For A Secret: A Novel. Vol. 3	G. A. Henty		h	
 64671	Secret Diplomacy: How Far Can It Be Eliminated?	Paul S. Reinsch		hq	
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 57810	It Was Marlowe: A Story of the Secret of Three Centuries	Wilbur Gleason Zeigler		h	
 66975	The Secret of Toni	Molly Elliot Seawell		c	2
 35504	Miss Maitland, Private Secretary	Geraldine Bonner		l	
@@ -376,7 +376,7 @@ lets-read/06a5eaee-d91f-4801-b1c8-2d988c15cd51	The King's Secret	Let’s Read		+
 69968	Frank Allen at Gold Fork; or, Locating the lost claim	Graham B. Forbes		ac	
 6337	The Boy Allies under Two Flags	Clair W. Hayes		+ah	
 10081	The Boy Allies at Jutland; Or, The Greatest Naval Battle of History	Clair W. Hayes		+ah	
-71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bht	
+71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bhIt	
 36577	A Claim on Klondyke: A Romance of the Arctic El Dorado	Edward Roper		a	
 64745	Flowering Evil	Margaret St. Clair		+!wxy	
 32383	Two Wyoming Girls and Their Homestead Claim: A Story for Girls	Caroline Louise Marshall		ach	

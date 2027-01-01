@@ -19,8 +19,8 @@ lets-read/a1d75991-6150-4c35-91cd-ebc316bb843d	In the Town of Kamayanan and the 
 lets-read/37541f24-dbf5-4d7e-92a4-781c94ac723d	The Legend of Vietnam’s Heroes - the Trung Sisters	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/37541f24-dbf5-4d7e-92a4-781c94ac723d/슬픈-쯩-자매의-전설_eng_PORTRAIT_V12024.04.03T155846+0000.pdf	https://letsread-images.hamropatro.com/v07PQV1xYL2KssFrV15IppJK4x4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/66764800-5bd4-4921-8ce2-12b368b003e5.jpg
 lets-read/79312625-b282-453a-a409-352f88b1fc06	Legend of the Red Moon	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/79312625-b282-453a-a409-352f88b1fc06/Legend-of-the-Red-Moon_eng_PORTRAIT_V12024.04.03T163103+0000.pdf	https://letsread-images.hamropatro.com/rNwIdEjEMinkMdSbn60ZLY9GaZI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ceadc4e5-a0b3-4a19-a4ec-6a6d89c13c5f.jpg
 10814	Legends, Tales and Poems	Gustavo Adolfo Bécquer		fov	
-47228	Indian Myth and Legend	Donald A. Mackenzie		fhv	14
-23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fov	
+47228	Indian Myth and Legend	Donald A. Mackenzie		fhIv	14
+23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fIov	
 9914	The Babylonian Legends of the Creation	E. A. Wallis Budge		+fv	
 18450	Hawaiian folk tales: a collection of native legends			fv	
 44112	Argentina, Legend and History	Vicente Blasco Ibáñez and others		h	8
@@ -82,7 +82,7 @@ lets-read/79312625-b282-453a-a409-352f88b1fc06	Legend of the Red Moon	Let’s Re
 46400	Revolutionary Reader: Reminiscences and Indian Legends	Sophie Lee Foster		fhv	2
 4927	Legends of Charlemagne	Thomas Bulfinch		fhv	
 46863	Old-World Japan: Legends of the Land of the Gods	Frank Rinder		fv	2
-36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fv	
+36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fIv	
 45852	Legends of the City of Mexico	Thomas A. Janvier		fv	
 12137	La Légende des Siècles	Victor Hugo		o	
 48763	A Book of Giants: Tales of Very Tall Men of Myth, Legend, History, and Science.	Henry Wysham Lanier		fv	
@@ -269,7 +269,7 @@ lets-read/79312625-b282-453a-a409-352f88b1fc06	Legend of the Red Moon	Let’s Re
 59592	The Siwash, Their Life, Legends, and Tales: Puget Sound and Pacfic Northwest	J. A. Costello		fhv	2
 7783	Birch Bark Legends of Niagara	Owahyah		afhv	
 66466	The corsair; a romantic legend of Hell Gate	William Barney Allen		ao	
-70300	Legendary & romantic tales of Indian history	Hobart Caunter		fhv	
+70300	Legendary & romantic tales of Indian history	Hobart Caunter		fhIv	
 6613	Myths and Legends of Our Own Land — Volume 08 : on the Pacific Slope	Charles M. Skinner		fv	
 11036	Légendes Normandes	Gaston Lavalley	fr	+h	
 67175	Legend Land, Vol. 3	G. Basil Barham		fv	4

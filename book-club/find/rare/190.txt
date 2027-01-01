@@ -154,7 +154,7 @@
 30447	Snow on the headlight: a story of the great Burlington strike	Cy Warman		h	
 74521	The Prospector, and The Silver Queen	Cy Warman and Fitz-Mac			4
 71261	The White Mail	Cy Warman		a	
-24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s	8
+24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		Is	8
 23062	The Broken Cup	Heinrich Zschokke		l	
 2706	The Bravo of Venice: A Romance	Heinrich Zschokke		hw	
 43165	Die schwarzen Brüder: Eine abentheuerliche Geschichte. 3/3	Heinrich Zschokke	de	ax	

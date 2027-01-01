@@ -80,7 +80,7 @@
 74784	Elämän helle: Runoja	Huugo Jalkanen	fi	!o	
 78568	Piilopirtissä: Kertomus Ison-vihan jälkeiseltä ajalta	John Bergh	fi		
 50452	Viestini menneiltä sukupolvilta	Matilda Roslin-Kalliola	fi	b	
-19720	De zomer in Kaschmir	F. Michel	nl	t	2
+19720	De zomer in Kaschmir	F. Michel	nl	It	2
 78038	Sodoma	Lilian Priuli-Bon			13
 22011	Relation de l'Islande	Isaac de La Peyrère	fr	ht	
 26680	Relation du groenland	Isaac de La Peyrère	fr	h	

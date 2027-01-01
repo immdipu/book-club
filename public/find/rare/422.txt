@@ -73,7 +73,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 21817	Handy Andy: A Tale of Irish Life. Volume 1	Samuel Lover		u	
 1197	Taras Bulba, and Other Tales	Nikolai Vasilevich Gogol		hy	
 30127	Tales from Dickens	Hallie Erminie Rives and Charles Dickens		y	
-6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fv	
+6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fIv	
 35707	Popular Rhymes and Nursery Tales	J. O. Halliwell-Phillipps		cfv	
 21322	The tale of Betsy Butterfly	Arthur Scott Bailey		+c	
 5247	The Old Wives' Tale	Arnold Bennett			
@@ -98,7 +98,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 52719	Four and Twenty Fairy Tales			fvy	
 37381	Snowdrop & Other Tales	Jacob Grimm and Wilhelm Grimm		+fvy	3
 294	The Captain of the Polestar, and Other Tales	Arthur Conan Doyle		ay	
-54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy	
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fIvwy	
 46944	The Golden Maiden, and other folk tales and fairy stories told in Armenia	A. G. Seklemian		fvy	
 28112	Alonzo and Melissa; Or, The Unfeeling Father: An American Tale	I. Mitchell and Daniel Jackson		lw	
 6378	Victory: An Island Tale	Joseph Conrad		+	
@@ -108,7 +108,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 8935	Dream Tales and Prose Poems	Ivan Sergeevich Turgenev		+y	
 4514	Tales of Men and Ghosts	Edith Wharton		y	
 14593	Norse Tales and Sketches	Alexander Lange Kielland		y	
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
 37884	Folk-Tales of the Khasis	Mrs. Rafy		fv	
 55539	Korean Tales	Horace Newton Allen		fv	
 23462	More Russian Picture Tales	Valerian Viliamovich Karrik		+cfv	5
@@ -126,7 +126,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 14877	The Tale of Ginger and Pickles	Beatrix Potter		cu	
 24614	The science of fairy tales: an inquiry into fairy mythology	Edwin Sidney Hartland		fv	
 22321	John Splendid: The Tale of a Poor Gentleman, and the Little Wars of Lorn	Neil Munro		ah	
-8649	Indian Tales	Rudyard Kipling		afy	
+8649	Indian Tales	Rudyard Kipling		afIy	
 35377	A Wonder Book and Tanglewood Tales, for Girls and Boys	Nathaniel Hawthorne		cfv	2
 27779	Solomon Crow's Christmas Pockets and Other Tales	Ruth McEnery Stuart		cy	
 28094	Mediaeval Tales			fhv	
@@ -145,7 +145,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 426	Tales and Fantasies	Robert Louis Stevenson		y	
 34705	Russian Fairy Tales from the Skazki of Polevoi	P. Polevoi		+fv	
 57399	Village Folk-Tales of Ceylon, Volume 2 (of 3)			fv	
-11310	Hindu Tales from the Sanskrit			+cfv	
+11310	Hindu Tales from the Sanskrit			+cfIv	
 9455	Tales and Novels — Volume 03	Maria Edgeworth		l	
 1916	The Great Stone Face, and Other Tales of the White Mountains	Nathaniel Hawthorne		y	
 21836	The tale of Jasper Jay	Arthur Scott Bailey		+cu	
@@ -153,7 +153,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 51275	The sleeping beauty and other fairy tales from the old French	Arthur Quiller-Couch and others		cfv	6
 26962	Wilson's Tales of the Borders and of Scotland, Volume 17			fhvy	
 32046	Tales from the German, comprising specimens from the most celebrated authors			y	
-62514	Jataka tales	Ellen C. Babbitt		+cfv	
+62514	Jataka tales	Ellen C. Babbitt		+cfIv	
 44622	In the Days of Giants: A Book of Norse Tales	Abbie Farwell Brown		+fv	
 37472	Zanzibar Tales: Told by Natives of the East Coast of Africa			+fv	
 7841	A primary reader: old-time stories, fairy tales and myths retold by children	E. Louise Smythe		+cfv	3
@@ -172,7 +172,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 23845	Talents, Incorporated	Murray Leinster		!x	
 11028	Philippine Folk-Tales	Clara Kern Bayliss and others		+fv	
 13508	Weird Tales from Northern Seas	Jonas Lie		+fvy	
-7518	More Jataka Tales	Ellen C. Babbitt		+cfv	
+7518	More Jataka Tales	Ellen C. Babbitt		+cfIv	
 15868	The Man Without a Country, and Other Tales	Edward Everett Hale		y	
 48351	Wonder Tales from Many Lands	Katharine Pyle		+cfvy	
 46441	Mr. Midshipman Glover, R.N.: A Tale of the Royal Navy of To-day	T. T. Jeans		a	
@@ -191,7 +191,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 45791	In Vanity Fair: A Tale of Frocks and Femininity	Eleanor Hoyt Brainerd			
 53700	Tales from the Works of G. A. Henty	G. A. Henty		+acy	
 40660	The Interpreter: A Tale of the War	G. J. Whyte-Melville		h	
-53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ah	
+53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ahI	
 22304	Nicanor - Teller of Tales : A Story of Roman Britain	C. Bryson Taylor		+h	
 50011	Myths and Folk-tales of the Russians, Western Slavs, and Magyars	Jeremiah Curtin		+fv	
 2684	Five Tales	John Galsworthy		+y	
@@ -218,7 +218,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 42572	The Adopted Daughter: A Tale for Young Persons	Elizabeth Sandham		c	
 75759	The coasts of illusion: A study of travel tales	Clark B. Firestone		!ftv	5
 41432	The Tale of a Field Hospital	Frederick Treves		hz	
-48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy	7
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fIvwy	7
 55012	Dred: A Tale of the Great Dismal Swamp	Harriet Beecher Stowe		h	
 2791	Essays and Tales	Joseph Addison			
 66870	Tibetan Tales, Derived from Indian Sources			fv	
@@ -268,9 +268,9 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 1055	'Twixt Land & Sea: Tales	Joseph Conrad		+y	
 1476	Chance: A Tale in Two Parts	Joseph Conrad		+l	
 14150	The Light in the Clearing: A Tale of the North Country in the Time of Silas Wright	Irving Bacheller		+h	
-35060	Santal folk tales	A. Campbell		+fv	
-36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfvy	
-17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+	
+35060	Santal folk tales	A. Campbell		+fIv	
+36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfIvy	
+17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+I	
 52636	The Queen Who Flew: A Fairy Tale	Ford Madox Ford		+fx	
 57827	The Story of Rustem, and other Persian hero tales from Firdusi	Elizabeth D. Renninger		cfv	
 44447	Fairy Realm: A Collection of the Favourite Old Tales Told in Verse	Tom Hood		+fov	36
@@ -287,7 +287,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 40108	Tales of Secret Egypt	Sax Rohmer		!aexy	
 21619	The tale of Nimble Deer	Arthur Scott Bailey		+c	
 36923	Pawnee Hero Stories and Folk-Tales	George Bird Grinnell		+fv	
-40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		h	
+40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		hI	
 3242	The Doctor : A Tale of the Rockies	Ralph Connor		+	
 52596	Czech Folk Tales			+fv	
 5075	The Lion of the North: A Tale of the Times of Gustavus Adolphus	G. A. Henty		ahz	
@@ -296,7 +296,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 13821	Tales of Wonder	Lord Dunsany		!xy	
 14615	The Sable Cloud: A Southern Tale With Northern Comments (1861)	Nehemiah Adams		h	
 47810	The White Conquerors: A Tale of Toltec and Aztec	Kirk Munroe		ah	
-11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afv	
+11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afIv	
 50906	Savrola: A Tale of the Revolution in Laurania	Winston Churchill		!h	
 12445	The Water-Witch; Or, the Skimmer of the Seas: A Tale	James Fenimore Cooper		ah	
 53113	Myths and Tales from the White Mountain Apache	Pliny Earle Goddard		+fv	
@@ -315,14 +315,14 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 26070	Chinese Folk-Lore Tales	J. Macgowan		fv	
 47825	Darkness and Dawn; Or, Scenes in the Days of Nero. An Historic Tale	F. W. Farrar		h	
 28293	The tale of Jolly Robin	Arthur Scott Bailey		+acu	
-41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl	
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahIl	
 44115	Lady Sybil's Choice: A Tale of the Crusades	Emily Sarah Holt		+h	
 32777	The Great Keinplatz Experiment and Other Tales of Twilight and the Unseen	Arthur Conan Doyle		+ey	
 3244	To Him That Hath: A Tale of the West of Today	Ralph Connor		+	
 11656	The Great Shadow and Other Napoleonic Tales	Arthur Conan Doyle		+ah	
-52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfv	8
+52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfIv	8
 42822	Semiramis: A Tale of Battle and of Love	Edward Peple		ah	
-53755	The Taleef Shereef; Or, Indian Materia Medica			s	
+53755	The Taleef Shereef; Or, Indian Materia Medica			Is	
 5713	Tales of War	Lord Dunsany		+!hyz	
 74232	Special talents and defects: Their significance for education	Leta Stetter Hollingworth		p	4
 44996	Rank and Talent; A Novel, Vol. 2 (of 3)	William Pitt Scargill			
@@ -407,7 +407,7 @@ lets-read/4667843e-60d1-40ae-a1c2-11a80a3da8a7	The Timid Train	Let’s Read		+A	
 2550	Tales of Trail and Town	Bret Harte		y	
 43897	Antoine of Oregon: A Story of the Oregon Trail	James Otis		ach	5
 29119	They of the High Trails	Hamlin Garland		+a	
-5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+a	
+5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+aI	
 18180	Tom Slade on Mystery Trail	Percy Keese Fitzhugh		+ac	
 51692	Ann Crosses a Secret Trail	Harriet Pyne Grove		+c	
 44600	Martha of California: A Story of the California Trail	James Otis		ach	5
@@ -928,7 +928,7 @@ lets-read/4667843e-60d1-40ae-a1c2-11a80a3da8a7	The Timid Train	Let’s Read		+A	
 50564	The History of Ink, Including Its Etymology, Chemistry, and Bibliography	Thaddeus Davids		hs	
 1483	Forty Centuries of Ink	David Nunes Carvalho		hs	
 39110	Phil May's Gutter-Snipes: 50 Original Sketches in Pen & Ink			ju	14
-68996	Angel: A sketch in Indian ink	B. M. Croker		+	
+68996	Angel: A sketch in Indian ink	B. M. Croker		+I	
 3974	The Ink-Stain (Tache d'encre) — Volume 3	René Bazin		+l	
 3973	The Ink-Stain (Tache d'encre) — Volume 2	René Bazin		+	
 3972	The Ink-Stain (Tache d'encre) — Volume 1	René Bazin		+	
@@ -942,7 +942,7 @@ lets-read/4667843e-60d1-40ae-a1c2-11a80a3da8a7	The Timid Train	Let’s Read		+A	
 76231	Ikuiset uhritulet	Lauri Luoto	fi	h	
 76746	Torpan tyttö: Kaksinäytöksinen näytelmä	Kaarlo Luoto	fi	d	
 34985	Six Women and the Invasion	Marguerite-Yerta Méléra and Gabrielle Yerta		+!h	
-19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a	
+19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+aI	
 58371	Chin-Chin; Or, The Chinaman at Home	Ki-tong Tcheng			
 57556	Doctor Rabbit and Ki-Yi Coyote	Thomas C. Hinkle		+ac	
 73210	Les Parisiens peints par un Chinois	Ki-tong Tcheng	fr	t	

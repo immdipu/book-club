@@ -21,7 +21,7 @@ lets-read/228f592f-9c6e-4a47-a567-ddff68f87a28	The Wishing Hill	Let’s Read		+A
 41607	Oom Paul's People	Howard Clemens Hillegas		h	
 30999	A New Chipmunk (Genus Eutamias) from the Black Hills	John A. White		ns	
 19077	Salads, Sandwiches and Chafing-Dish Dainties	Janet McKenzie Hill		k	3
-37839	My Experiences in Manipur and the Naga Hills	James Johnstone		h	
+37839	My Experiences in Manipur and the Naga Hills	James Johnstone		hI	
 59390	The Life of Sir Rowland Hill and the History of Penny Postage, Vol. 1 (of 2)	Rowland Hill and George Birkbeck Norman Hill		bh	
 23154	The Hill: A Romance of Friendship	Horace Annesley Vachell		+	
 22136	The Book-Hunter	John Hill Burton		b	
@@ -36,7 +36,7 @@ lets-read/228f592f-9c6e-4a47-a567-ddff68f87a28	The Wishing Hill	Let’s Read		+A
 13367	Hills and the Sea	Hilaire Belloc		afv	
 31710	The Hills and the Vale	Richard Jefferies		n	
 14632	The Mystery of Mary	Grace Livingston Hill		+el	
-10946	Three Frenchmen in Bengal	Samuel Charles Hill		hz	
+10946	Three Frenchmen in Bengal	Samuel Charles Hill		hIz	
 43770	Gardens of the Caribbees, v. 1/2	Ida May Hill Starr		t	12
 37698	Dawn of the Morning	Grace Livingston Hill		l	
 47525	Aunt Crete's Emancipation	Grace Livingston Hill			
@@ -52,9 +52,9 @@ lets-read/228f592f-9c6e-4a47-a567-ddff68f87a28	The Wishing Hill	Let’s Read		+A
 46153	The Notting Hill Mystery	Charles Felix		e	
 38771	The Little Princess of Tower Hill	L. T. Meade		c	
 52289	A Vendetta of the Hills	Willis George Emerson		+ael	
-53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		ht	3
+53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		hIt	3
 48173	Practical Carriage and Wagon Painting	M. C. Hillick		j	2
-23755	Birds of the Indian Hills	Douglas Dewar		!n	
+23755	Birds of the Indian Hills	Douglas Dewar		!In	
 49990	Women in English Life from Mediæval to Modern Times, Vol. I	Georgiana Hill		h	
 38609	The Corner House Girls on a Houseboat	Grace Brooks Hill		+ac	
 27322	An Appeal to the British Nation on the Humanity and Policy of Forming a National Institution for the…	William Hillary		h	
@@ -126,7 +126,7 @@ lets-read/228f592f-9c6e-4a47-a567-ddff68f87a28	The Wishing Hill	Let’s Read		+A
 47044	Stories about General Warren, in relation to the fifth of March massacre, and the battle of Bunker Hill	Rebecca Warren Brown		bh	
 34426	The Enchanted Barn	Grace Livingston Hill		l	
 36246	Told in the Hills: A Novel	Marah Ellis Ryan			
-27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ah	
+27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ahI	
 5253	The Maid of the Whispering Hills	Vingie E. Roe		+!ah	
 27751	The Hilltop Boys: A Story of School Life	Cyril Burleigh		+ac	
 13929	Ilka on the Hill-Top and Other Stories	Hjalmar Hjorth Boyesen		y	
@@ -368,7 +368,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 8130	Glimpses of Unfamiliar Japan: First Series	Lafcadio Hearn		t	
 8133	Glimpses of Unfamiliar Japan: Second Series	Lafcadio Hearn		t	
 30230	A Story of the Red Cross; Glimpses of Field Work	Clara Barton		bh	
-7951	Glimpses of Bengal	Rabindranath Tagore			
+7951	Glimpses of Bengal	Rabindranath Tagore		I	
 47693	A Glimpse at Guatemala	Anne Cary Maudslay and Alfred Percival Maudslay		t	10
 43345	The Other World; or, Glimpses of the Supernatural (Vol. 1 of 2)			hr	
 43346	The Other World; or, Glimpses of the Supernatural (Vol. 2 of 2)			fv	
@@ -380,7 +380,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 52666	Glimpses of Ocean Life; Or, Rock-Pools and the Lessons they Teach	John Harper		ns	
 51733	Bird Life Glimpses	Edmund Selous		n	
 21352	Fragments of Two Centuries: Glimpses of Country Life when George III. was King	Alfred Kingston		h	
-46425	Glimpses of Indian Birds	Douglas Dewar		!n	
+46425	Glimpses of Indian Birds	Douglas Dewar		!In	
 31368	Glimpses of the Past: History of the River St. John, A.D. 1604-1784	W. O. Raymond		h	
 16992	On the King's Service: Inward Glimpses of Men at Arms	Innes Logan		hz	
 48183	Glimpses of Nature, and Objects of Interest Described, During a Visit to the Isle of Wight	Mrs. Loudon		cnt	2
@@ -405,23 +405,23 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 41478	Memory: How to Develop, Train, and Use It	William Walker Atkinson		p	
 64601	Elementary Botany	George Francis Atkinson		s	27
 25073	Overbeck	J. Beavington Atkinson		bj	
-13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		r	
+13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		Ir	
 41892	Dynamic Thought; Or, The Law of Vibrant Energy	William Walker Atkinson		qr	
 41358	Practical Mind-Reading	William Walker Atkinson		p	
 2693	Greyfriars Bobby	Eleanor Atkinson		ch	
 45724	Social Origins and Primal Law	Andrew Lang and J. J. Atkinson		q	
 43954	Practical Psychomancy and Crystal Gazing	William Walker Atkinson		r	
-13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		qr	
+13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		Iqr	
 41519	Thought-Culture; Or, Practical Mental Training	William Walker Atkinson		p	
 45113	Nuggets of the New Thought: Several Things That Have Helped People	William Walker Atkinson		pq	
 8144	Acetylene, the Principles of Its Generation and Use	F. H. Leeds and W. J. Atkinson Butterfield		s	
 19051	Modern Religious Cults and Movements	Gaius Glenn Atkins		hr	
 44029	Mind and Body; or, Mental States and Physical Conditions	William Walker Atkinson		p	
-13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		qr	
+13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		Iqr	
 42091	A Floating Home	Cyril Ionides and J. B. Atkins		t	
 46977	A rational wages system: some notes on the method of paying the worker a reward for efficiency in addition to…	Henry Atkinson		i	
 7928	The Poet's Poet : essays on the character and mission of the poet as interpreted in English verse of the last…	Elizabeth Atkins		!o	
-13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr	
+13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		Iqr	
 52142	The War Stories of Private Thomas Atkins	James Milne		bhz	
 16675	Tommy Atkins at War: As Told in His Own Letters	James Alexander Kilpatrick		hz	
 72102	A voyage to Guinea, Brasil and the West Indies: in His Majesty's ships, the Swallow and Weymouth	John Atkins		ht	
@@ -536,7 +536,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 15308	Nitro-Explosives: A Practical Treatise	P. Gerald Sanford		s	
 65791	Tri-nitro-glycerine, as Applied in the Hoosac Tunnel, Submarine Blasting, etc., etc., etc.	George M. Mowbray		hsz	
 56472	Nitrogen Bacteria and Legumes	Cyril G. Hopkins		s	
-37722	The Hindoos as They Are	Sivachandra Vasu		hr	
+37722	The Hindoos as They Are	Sivachandra Vasu		hIr	
 26792	Grimmer and Kamper, The End of Sivard Snarenswayne, and Other Ballads			+fov	
 43569	Bobby in Search of a Birthday	Lebbeus Mitchell		+!c	
 16991	The Circus Comes to Town	Lebbeus Mitchell		+!ac	2

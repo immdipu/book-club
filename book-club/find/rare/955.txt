@@ -7,7 +7,7 @@ lets-read/e216086b-a4ec-4740-bbfa-25910af4a71c	Tiger's Delicious Treats	Let’s 
 42535	The Tiger-Slayer: A Tale of the Indian Desert	Gustave Aimard		a	
 50259	Dave Dawson with the Flying Tigers	Robert Sidney Bowen		+!ah	
 72869	Meet the Tiger	Leslie Charteris		+!ae	
-18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ah	
+18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ahI	
 53290	Engravings of Lions, Tigers, Panthers, Leopards, Dogs, &c.			jn	9
 71639	Wild beasts: A study of the characters and habits of the elephant, lion, leopard, panther, jaguar, tiger…	J. Hampden Porter		n	2
 12591	Tiger and Tom and Other Stories for Boys			+cy	
@@ -24,7 +24,7 @@ lets-read/e216086b-a4ec-4740-bbfa-25910af4a71c	Tiger's Delicious Treats	Let’s 
 62505	Tamba, the Tame Tiger: His Many Adventures	Richard Barnum		+ac	
 63944	Tiger by the Tail	Poul Anderson		!x	
 32630	Tiger Cat	David H. Keller		+!ewy	
-68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ah	
+68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ahI	
 69515	In the tiger's lair	Leo E. Miller		+a	
 62532	Bennie and the Tiger			c	
 61068	Tiger Lily, and Other Stories	Julia Thompson von Stosch Schayer		+y	

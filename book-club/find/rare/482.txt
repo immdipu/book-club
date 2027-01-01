@@ -119,7 +119,7 @@ lets-read/e2454dff-e49b-4b05-b468-a7664519d028	Wild Cat! Wild Cat!	Let’s Read	
 44828	Wild Margaret	Charles Garvice		+l	
 54922	In Wildest Africa, Vol. 1	C. G. Schillings		nt	6
 4603	In the Wilderness	Robert Hichens		+	
-32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hr	3
+32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hIr	3
 42396	Grit A-Plenty: A Tale of the Labrador Wild	Dillon Wallace		a	
 41880	Wild Folk	Samuel Scoville		a	
 4743	The Country Beyond: A Romance of the Wilderness	James Oliver Curwood		a	
@@ -160,7 +160,7 @@ lets-read/e2454dff-e49b-4b05-b468-a7664519d028	Wild Cat! Wild Cat!	Let’s Read	
 24617	The Wild Man of the West: A Tale of the Rocky Mountains	R. M. Ballantyne		a	
 3132	In the Wilderness	Charles Dudley Warner		anu	
 51572	In good company: Some personal recollections of Swinburne, Lord Roberts, Watts-Dunton, Oscar Wilde Edward…	Coulson Kernahan		b	
-22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	hI	3
 28686	Wild Ducks: How to Rear and Shoot Them	W. Coape Oates		n	
 13077	Wild Western Scenes	J. B. Jones		ah	
 3662	Oscar Wilde, His Life and Confessions — Volume 1	Frank Harris		bh	
@@ -393,7 +393,7 @@ lets-read/e2454dff-e49b-4b05-b468-a7664519d028	Wild Cat! Wild Cat!	Let’s Read	
 45972	Italian Alps	Douglas William Freshfield		t	7
 44127	Fresh Fields	John Burroughs		nt	
 15801	Winning His "W": A Story of Freshman Year at College	Everett T. Tomlinson		+	
-36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		s	4
+36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		Is	4
 42467	The College Freshman's Don't Book	George Fullerton Evans		!u	
 51079	Ned, Bob and Jerry at Boxwood Hall; Or, The Motor Boys as Freshmen	Clarence Young		+ac	
 47843	Anleitung zur quantitativen chemischen Analyse	C. Remigius Fresenius	de	s	3

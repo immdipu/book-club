@@ -216,7 +216,7 @@ lets-read/30fd9f55-b6af-4941-8818-1de5767bddb9	The Bottle Boat	Let’s Read		+A	
 51824	World in a Bottle	Allen Kim Lang		x	
 37685	The Brass Bottle: A Farcical Fantastic Play in Four Acts	F. Anstey		+dux	
 17881	From the Bottom Up: The Life Story of Alexander Irvine	Alexander Irvine		b	2
-40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae			
+40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae		I	
 42847	Storia della Guerra della Independenza degli Stati Uniti di America, vol. 2	Carlo Botta	it	hz	
 37317	Geographic Variation in the Pocket Gopher, Thomomys bottae, in Colorado	Phillip M. Youngman		ns	
 42846	Storia della Guerra della Independenza degli Stati Uniti di America, vol. 1	Carlo Botta	it	h	

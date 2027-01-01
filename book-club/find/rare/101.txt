@@ -81,7 +81,7 @@
 25270	Hunters Out of Space	Joseph E. Kelleam		+!ax	
 76632	A vocabulary of criminal slang: with some examples of common usages	Louis E. Jackson			
 25496	New Treasure Seekers; Or, The Bastable Children in Search of a Fortune	E. Nesbit		+acu	
-54561	The Old East Indiamen	E. Keble Chatterton		ahz	9
+54561	The Old East Indiamen	E. Keble Chatterton		ahIz	9
 26417	A Sheaf of Corn	Mary E. Mann		+y	
 21261	The Attempted Assassination of ex-President Theodore Roosevelt	Oliver E. Remey and others		hz	2
 7848	Last Poems by A. E. Housman	A. E. Housman		+o	
@@ -253,7 +253,7 @@
 42302	Digters uit Suid-Afrika	Jan F. E. Celliers and others	af	+!o	
 37054	Ciarle e macchiette	Luigi Arnaldo Vassallo	it	uy	
 40797	Mammon and Co.	E. F. Benson		+	
-39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		t	8
+39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		It	8
 53110	Trattato generale di Archeologia e Storia dell'Arte: Italica, Etrusca e Romana	Iginio Gentile and Serafino Ricci	it	hj	6
 61773	Sewerage and Sewage Treatment	Harold E. Babbitt		!h	14
 56270	The Story of Noah's Ark	E. Boyd Smith		+cfrv	6
@@ -282,7 +282,7 @@
 40620	Hilda's Mascot: A Tale of "Maryland, My Maryland"	Mary E. Ireland		c	
 40663	Two on the Trail: A Story of Canada Snows	E. E. Cowper		+ac	
 19552	The Plattsburg Manual: A Handbook for Military Training	O. O. Ellis and E. B. Garey		!hz	18
-40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hu	
+40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hIu	
 40040	Flowers, Shown to the Children	C. E. Smith		+cn	4
 2098	A Thief in the Night: A Book of Raffles' Adventures	E. W. Hornung		ae	
 41735	The Girl of the Period, and Other Social Essays, Vol. 1 (of 2)	E. Lynn Linton			
@@ -333,7 +333,7 @@
 78905	Model yachts and model yacht sailing: How to build, rig, and sail a self-acting model yacht.	James E. Walton			5
 76942	Yachting wrinkles: A practical and historical handbook of valuable information for the racing and cruising…	A. J. Kenealy			10
 14741	Духовные оды	Gavriil Romanovich Derzhavin	ru	or	
-63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hi	
+63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hiI	
 48871	Manual for the Solution of Military Ciphers	Parker Hitt		hz	
 73755	The new state: Group organization the solution of popular government	Mary Parker Follett			
 40091	The Solution of the Pyramid Problem; or, Pyramid Discoveries	Robert Ballard		hjs	

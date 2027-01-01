@@ -221,7 +221,7 @@
 20822	The Camp Fire Girls on the March; Or, Bessie King's Test of Friendship	Jane L. Stewart		+ac	
 12091	The Camp Fire Girls at Long Lake; Or, Bessie King in Summer Camp	Jane L. Stewart		+ac	
 55166	The Unjust Steward; or, The Minister's Debt	Mrs. Oliphant			
-52748	England's Stewardship	Edward Hoare		hr	
+52748	England's Stewardship	Edward Hoare		hIr	
 69592	The popular superstitions and festive amusements of the Highlanders of Scotland	William Grant Stewart		fhv	
 12764	The Forty-Niners: A Chronicle of the California Trail and El Dorado	Stewart Edward White		h	
 11426	The Call of the North	Stewart Edward White		+a	
@@ -237,7 +237,7 @@
 57061	Moonlight Schools for the Emancipation of Adult Illiterates	Cora Wilson Stewart		!h	3
 76988	Aeolus; or, the future of the flying machine	Oliver Stewart		!	
 31499	A Campfire Girl's Happiness	Jane L. Stewart		+ac	
-37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hi	
+37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hiI	
 24080	The Stewardship of the Soil	John H. Worst		s	
 15007	The belles of Canterbury: a Chaucer tale out of school	Anna Bird Stewart		+!du	
 65613	Ye Olde Mint	Frank H. Stewart		h	

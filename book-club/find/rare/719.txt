@@ -113,7 +113,7 @@ lets-read/c7635655-157b-4b90-b609-c14748a066d8	Finding Tuntun	Let’s Read		+A		
 20290	Perley's reminiscences of sixty years in the national metropolis, v. 1-2	Benjamin Perley Poore		bh	
 12483	Reminiscences of Scottish Life & Character	Edward Bannerman Ramsay		bhu	
 41011	Pony Tracks	Frederic Remington		a	3
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 24586	"The story of my life": (being reminiscences of sixty years' public service in Canada.)	Egerton Ryerson		bhr	4
 6961	Military Reminiscences of the Civil War, Volume 1: April 1861-November 1863	Jacob D. Cox		bhz	
 41177	John Ermine of the Yellowstone	Frederic Remington		h	5
@@ -165,13 +165,13 @@ lets-read/c7635655-157b-4b90-b609-c14748a066d8	Finding Tuntun	Let’s Read		+A		
 52107	That Reminds Me: A Collection of Tales Worth Telling			+uy	
 55879	La psychologie comme science naturelle, son présent et son avenir	Joseph-Remi-Leopold Delboeuf	fr	pq	
 39174	Prinzessin Mymra: Novellen und Träume	Aleksei Remizov	de	!fvy	
-49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhz	
+49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhIz	
 48703	John Porter Fort: A Memorial, and Personal Reminiscences	John Porter Fort		!bh	
 24634	Reminiscences of the Military Life and Sufferings of Col. Timothy Bigelow, Commander of the Fifteenth Regiment…	Charles Hersey		bhz	
 24665	A Soldier's Life: Being the Personal Reminiscences of Edwin G. Rundle	Edwin George Rundle		bhz	
 57306	My Day: Reminiscences of a Long Life	Sara Agnes Rice Pryor		bh	
 61437	Set Down in Malice: A Book of Reminiscences	Gerald Cumberland		b	
-32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bh	5
+32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bhI	5
 44284	Reminiscences of Glass-making	Deming Jarves		hj	
 23638	Reminiscences of a South African Pioneer	W. C. Scully		abh	
 44702	Reminiscences of a Prisoner of War and His Escape	Daniel Avery Langworthy		+bhz	

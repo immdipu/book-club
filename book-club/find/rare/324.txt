@@ -665,7 +665,7 @@ lets-read/8ed66108-a997-47fb-a89e-10cdd8cbbe04	Khutso's Strange Dream	Let’s Re
 3915	Serge Panine — Volume 02	Georges Ohnet		+l	
 3916	Serge Panine — Volume 03	Georges Ohnet		+	
 3917	Serge Panine — Volume 04	Georges Ohnet		+	
-21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hr	
+21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hIr	
 71361	Children of loneliness	Anzia Yezierska		+!	
 47315	Private Spud Tamson	R. W. Campbell		+uz	
 39453	Kit Musgrave's Luck	Harold Bindloss		+a	

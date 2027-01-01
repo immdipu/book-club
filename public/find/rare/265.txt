@@ -27,12 +27,12 @@ lets-read/31851a69-c338-4a7f-afcc-6776773bc530	The Panama Canal - Location is Im
 20948	Memoirs of the Jacobites of 1715 and 1745. Volume III.	A. T. Thomson		bhz	
 44003	Warren Commission (03 of 26): Hearings Vol. III (of 15)	United States. Warren Commission		+h	
 53969	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. III)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
-45456	History of Julius Cæsar, Vol. 1 of 2	Emperor of the French Napoleon III		h	2
+45456	History of Julius Cæsar, Vol. 1 of 2	Napoleon III		h	2
 50426	My Memoirs, Vol. III, 1826 to 1830	Alexandre Dumas		b	
 10828	Roman History, Books I-III	Livy		h	
 25083	The Idler Magazine, Volume III, March 1893			dj	4
 43593	The Life of Ludwig van Beethoven, Volume III	Alexander Wheelock Thayer		bhj	
-12893	Œuvres de Napoléon Bonaparte, Tome III.	Emperor of the French Napoleon I	fr	hz	
+12893	Œuvres de Napoléon Bonaparte, Tome III.	Napoleon I	fr	hz	
 31271	The Writings Of Thomas Paine, Volume III.	Thomas Paine		h	
 47130	A voyage round the world in the years MDCCXL, I, II, III, IV	George Anson Anson		!ahtz	
 39303	The Memoirs of Jacques Casanova de Seingalt, Vol. III (of VI), "The Eternal Quest"	Giacomo Casanova		bh	
@@ -45,7 +45,7 @@ lets-read/31851a69-c338-4a7f-afcc-6776773bc530	The Panama Canal - Location is Im
 60788	Storia dei musulmani di Sicilia, vol. III, parte I	Michele Amari	it	h	
 41411	Harper's New Monthly Magazine, Vol. III, No. XVII, October 1851			hz	
 16679	The history of England, from the accession of Henry III. to the death of Edward III. (1216-1377)	T. F. Tout		h	
-45532	History of Julius Cæsar, Vol. 2 of 2	Emperor of the French Napoleon III		hz	
+45532	History of Julius Cæsar, Vol. 2 of 2	Napoleon III		hz	
 1770	King Edward III			dh	
 15566	Notes to Shakespeare, Volume III: The Tragedies	Samuel Johnson		!	
 2987	Mark Twain: A Biography. Volume III, Part 2: 1907-1910	Albert Bigelow Paine		b	
@@ -94,7 +94,7 @@ lets-read/31851a69-c338-4a7f-afcc-6776773bc530	The Panama Canal - Location is Im
 51689	La Biblia en España, Tomo III (de 3)	George Borrow	es	hrt	
 42731	Stand Fast, Craig-Royston! (Volume III)	William Black		l	
 38037	English and Scottish Ballads, Volume III			+fov	
-48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hl	
+48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hIl	
 61155	The Three Voyages of Captain Cook Round the World, Vol. III. Being the First of the Second Voyage	James Cook and Georg Forster		ht	
 13949	Le vicomte de Bragelonne, Tome III.	Alexandre Dumas and Auguste Maquet	fr	+h	
 24508	Chronica de el-rei D. Affonso V (Vol. III)	Rui de Pina	pt	hz	
@@ -384,7 +384,7 @@ lets-read/31851a69-c338-4a7f-afcc-6776773bc530	The Panama Canal - Location is Im
 47937	How to judge architecture: a popular guide to the appreciation of buildings	Russell Sturgis		j	19
 48156	California as it is, and as it may be: or, A guide to the gold region	Felix Paul Wierzbicki		ht	
 30630	A Guide to Men: Being Encore Reflections of a Bachelor Girl	Helen Rowland		u	
-50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	t	
+50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	It	
 73524	The butterfly guide: A pocket manual for the ready identification of the commoner species found in the United…	W. J. Holland		n	24
 5255	The Book of Good Manners; a Guide to Polite Usage for All Social Functions	Walter Cox Green			
 34984	A Guide for the Study of Animals	Worrallo Whitney and others		ns	
@@ -394,7 +394,7 @@ lets-read/31851a69-c338-4a7f-afcc-6776773bc530	The Panama Canal - Location is Im
 49253	Hawkins Electrical Guide v. 07 (of 10)	N. Hawkins			16
 23921	Barometer and Weather Guide			s	
 43648	Simpson's Chelsea, Pimlico, Brompton, and Knightsbridge Directory, and Court Guide				2
-16808	The Story of the Guides	G. J. Younghusband		hz	
+16808	The Story of the Guides	G. J. Younghusband		hIz	
 50487	Guidebook of Palo Duro Canyon	West Texas State University. Geological Society		hns	
 8405	Journalism for Women: A Practical Guide	Arnold Bennett			
 48846	Hawkins Electrical Guide v. 02 (of 10)	N. Hawkins			5
@@ -499,7 +499,7 @@ lets-read/31851a69-c338-4a7f-afcc-6776773bc530	The Panama Canal - Location is Im
 23555	The Lost Guidon	Charles Egbert Craddock		h	
 27904	Une journée à Pise : guide historique, artistique et commercial	Eve Destantins Anthony	fr	hjt	
 62276	Historical and Descriptive Guide Through Shrewsbury	S. F. Williams		ht	
-32102	Barclay of the Guides	Herbert Strang		ah	
+32102	Barclay of the Guides	Herbert Strang		ahI	
 64712	A brief guide to the Food Collection	Bethnal Green Museum		s	
 66227	Delaware Tom; or, The Traitor Guide	Jos. E. Badger		+ah	
 27803	Kerkhofblommen	Guido Gezelle	nl	o	

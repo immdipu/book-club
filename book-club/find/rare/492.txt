@@ -16,7 +16,7 @@
 39092	The Conflict of Religions in the Early Roman Empire	T. R. Glover		hr	
 14553	A catechism of Christian doctrine, no. 3 : for two years' course for post-confirmation classes	J. De Concilio and others		r	
 77819	Theory and practice of the confessional: A guide in the administration of the sacrament of penance	Caspar E. Schieler		!	
-44881	Confessions of a Thug	Meadows Taylor		eh	
+44881	Confessions of a Thug	Meadows Taylor		ehI	
 77585	Confessions of St. Augustine	Augustine		!	
 44958	Les quatre livres de philosophie morale et politique de la Chine	Confucius and Mencius	fr	hq	
 15333	The Confessions of Nat Turner	Nat Turner		bh	
@@ -245,11 +245,11 @@
 36549	A Plain Introduction to the Criticism of the New Testament, Vol. II.	Frederick Henry Ambrose Scrivener		r	
 21442	Your plants: Plain and practical directions for the treatment of tender and hardy plants in the house and in…	James Sheehan		n	
 11896	Citizen Bird: Scenes from Bird-Life in Plain English for Beginners	Mabel Osgood Wright and Elliott Coues		+cn	3
-46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!n	
+46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!In	
 43379	Hands Up; or, Thirty-Five Years of Detective Life in the Mountains and on the Plains	D. J.‏ ‎ Cook		beh	16
 22083	Myths and Legends of the Great Plains			+fv	3
 15573	Judith of the Plains	Marie Manning			
-46394	Birds of the Plains	Douglas Dewar		!n	
+46394	Birds of the Plains	Douglas Dewar		!In	
 51448	The Border and the Buffalo: An Untold Story of the Southwest Plains	John R. Cook		bhz	2
 2478	The Circus Boys on the Plains; Or, The Young Advance Agents Ahead of the Show	Edgar B. P. Darlington		+ac	
 18567	Tintinnalogia: or, The art of ringing : Wherein is laid down plain and easie rules for ringing all sorts of…	Richard Duckworth and Fabian Stedman		j	
@@ -394,7 +394,7 @@
 68120	Army Pulse Radiation Facility	U.S. Army Ballistic Research Laboratory		s	2
 62237	Pulska Musta: Hevosen elämänvaiheet, sen itsensä kertomat	Anna Sewell	fi		
 52532	Saguaro National Monument, Arizona	Napier Shelton and Natt N. Dodge		!n	8
-74050	The Prem sagur	Caturbhujamisra		fhrv	
+74050	The Prem sagur	Caturbhujamisra		fhIrv	
 48358	A Tour to the River Saguenay, in Lower Canada	Charles Lanman		nt	
 59787	Cactus Forest Drive, Saguaro National Monument			nt	3
 58532	Une rencontre: roman de deux touristes sur le Saint-Laurent et le Saguenay	William Dean Howells	fr	at	

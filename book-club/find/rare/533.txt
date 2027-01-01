@@ -41,7 +41,7 @@
 49570	Historical Record of the First, or Royal Regiment of Foot	Richard Cannon		hz	
 46471	The Annual Register 1914			hz	
 44627	The Indians of the Painted Desert Region: Hopis, Navahoes, Wallapais, Havasupais	George Wharton James		hr	3
-29984	The History of the First West India Regiment	A. B. Ellis		hz	3
+29984	The History of the First West India Regiment	A. B. Ellis		hIz	3
 66813	The Lake Regions of Central Africa: A Picture of Exploration, Vol. 2	Richard Francis Burton		t	6
 48782	Lion and Dragon in Northern China	Reginald Fleming Johnston		h	7
 55437	Historical Record of the Fifth Regiment of Foot, or Northumberland Fusiliers	Richard Cannon		hz	
@@ -58,7 +58,7 @@
 50758	The New England Historical & Genealogical Register, Vol. 1, No. 3, July 1847			bh	
 33269	Travels in Tartary, Thibet, and China During the years 1844-5-6. Volume 2	Evariste Régis Huc		t	
 15262	Christianity and Islam in Spain, A.D. 756-1031	Charles Reginald Haines		h	
-53491	Famous Fights of Indian Native Regiments	Reginald Hodder		hz	
+53491	Famous Fights of Indian Native Regiments	Reginald Hodder		hIz	
 51376	Historical Record of the Fourth, or Royal Irish Regiment of Dragoon Guards.	Richard Cannon		hz	
 48126	Ancient Landscapes of the Grand Canyon Region	Edwin D. McKee		!s	4
 55087	Historical Record of the Forty-sixth or South Devonshire Regiment of Foot	Richard Cannon		hz	
@@ -148,7 +148,7 @@
 38436	The Azure Rose: A Novel	Reginald Wright Kauffman		+!lu	
 73115	The house of bondage	Reginald Wright Kauffman		!	
 67633	History of the 1/4th Battalion Duke of Wellington's (West Riding) Regiment, 1914-1919.	P. G. Bales		hz	4
-27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ah	
+27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ahI	
 74891	Historical record of the Ninety-second Regiment, originally termed "The Gordon Highlanders" and numbered the…	Richard Cannon		hz	
 35061	Two Years on Trek: Being Some Account of the Royal Sussex Regiment in South Africa	Louis Eugène Du Moulin		!hz	
 42325	Régi magyar vitézi énekek és elegyes dalok (1. kötet)	Kálmán Thaly	hu	ho	
@@ -195,7 +195,7 @@
 33892	Regina, or the Sins of the Fathers	Hermann Sudermann		+	
 63115	The Third Massachusetts Regiment Volunteer Militia in the War of the Rebellion, 1861-1863			hz	5
 68212	Historical record of the Eighty-Sixth, or the Royal County Down Regiment of Foot	Richard Cannon		hz	
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 57252	The Indians of the Pike's Peak Region	Irving Howbert		hz	
 1833	The Case of the Registered Letter	Auguste Groner		e	
 42326	Régi magyar vitézi énekek és elegyes dalok (2. kötet)	Kálmán Thaly	hu	ho	

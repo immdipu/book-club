@@ -11,7 +11,7 @@ lets-read/5396a299-58c8-4a53-88a7-73be8e87a45a	The Flying Elephant	Let’s Read	
 38078	Siam : The Land of the White Elephant as It Was and Is	George B. Bacon		ht	
 59865	The Elephant Man and Other Reminiscences	Frederick Treves		b	
 307	Three Elephant Power, and Other Stories	A. B. Paterson		uy	
-52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfv	8
+52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfIv	8
 47345	Mémoires d'un Éléphant blanc	Judith Gautier	fr		11
 56488	The Wild Elephant and the Method of Capturing and Taming it in Ceylon	James Emerson Tennent		hns	
 66546	The ivory king: A popular history of the elephant and its allies	Charles Frederick Holder		hns	3
@@ -19,22 +19,22 @@ lets-read/5396a299-58c8-4a53-88a7-73be8e87a45a	The Flying Elephant	Let’s Read	
 73607	A thousand miles on an elephant in the Shan States	Holt S. Hallett		aht	19
 23888	The Elephant's Ball, and Grand Fete Champetre	W. B.		co	
 49281	Seeing the Elephant	George M. Baker		+du	
-24460	Kari the elephant	Dhan Gopal Mukerji		+ac	
+24460	Kari the elephant	Dhan Gopal Mukerji		+acI	
 68044	The Wanderings of an Elephant Hunter	Walter Dalrymple Maitland Bell		abnt	6
-14076	The Elephant God	Gordon Casserly		+a	
+14076	The Elephant God	Gordon Casserly		+aI	
 51434	An Elephant for the Prinkip	L. J. Stecher		+!ux	
 74064	The grateful elephant: And other stories translated from the Pāli	Eugene Watson Burlingame		frv	
 19425	The Story of a Stuffed Elephant	Laura Lee Hope		+c	
-72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		t	11
+72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		It	11
 71639	Wild beasts: A study of the characters and habits of the elephant, lion, leopard, panther, jaguar, tiger…	J. Hampden Porter		n	2
 32274	The History and Records of the Elephant Club	Edward F. Underhill and Q. K. Philander Doesticks		u	
 35694	Voices; Birth-Marks; The Man and the Elephant	Mathew Joseph Holt			
-5900	Umboo, the Elephant	Howard Roger Garis		+!ac	
+5900	Umboo, the Elephant	Howard Roger Garis		+!acI	
 51473	The Donkey, the Elephant, and the Goat at a Public Meeting	Jack Preston		du	
 77175	The man elephant: A book of African fairy tales			f	5
 5867	Rataplan, a Rogue Elephant; and Other Stories	Ellen Velvin		acy	
 28149	Her Ladyship's Elephant	David Dwight Wells		lu	
-61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard			
+61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard		I	
 78540	A visit to the elephant	Mary Ann Hedge			
 lets-read/88eac717-634e-45f8-b0a0-7d416405590f	Cuckoo Wants To Sing	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/88eac717-634e-45f8-b0a0-7d416405590f/Cuckoo-Wants-To-Sing_eng_PORTRAIT_V12024.04.02T183047+0000.pdf	https://letsread-images.hamropatro.com/suwWzCR1O-mgXU9LKwfILke4dOI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/1184ffb7-9b4a-4596-9bfe-1728b349d365.png
 28619	The Cuckoo Clock	Mrs. Molesworth		+ac	3
@@ -85,7 +85,7 @@ lets-read/88eac717-634e-45f8-b0a0-7d416405590f	Cuckoo Wants To Sing	Let’s Read
 65520	The Sunny Side of the Street	Marshall P. Wilder		bu	3
 13441	The sunny side	A. A. Milne		+uy	
 19063	Little Alice's Palace; or, The Sunny Heart			+cr	
-38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		y	2
+38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		Iy	2
 20309	Bunny Brown and His Sister Sue in the Sunny South	Laura Lee Hope		+ac	
 49491	The Sunny South: An Autumn in Spain and Majorca	John William Clayton		ht	
 19311	The Outdoor Girls in Florida; Or, Wintering in the Sunny South	Laura Lee Hope		+ac	

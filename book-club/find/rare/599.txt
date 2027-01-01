@@ -76,7 +76,7 @@
 40773	Notes and Queries, Vol. V, Number 121, February 21, 1852			fhv	
 41079	Cours familier de Littérature - Volume 21	Alphonse de Lamartine	fr		
 68881	21 Jahre in Indien. Erster Theil: Borneo.	Heinrich Breitenstein	de	t	3
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 63825	The National Geographic Magazine, Vol. III., PP. 205-261, I-XXXV, PL. 21, February 19, 1892			ht	
 12897	The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 357, February 21, 1829			o	
 15051	Scientific American Supplement, No. 829, November 21, 1891			s	
@@ -269,7 +269,7 @@
 1550	A Lady of Quality	Frances Hodgson Burnett		+	
 8574	Racketty-Packetty House, as Told by Queen Crosspatch	Frances Hodgson Burnett		c	
 6042	The Diary and Letters of Madame D'Arblay — Volume 2	Fanny Burney		bh	
-22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		t	16
+22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		It	16
 7831	When London Burned : a Story of Restoration Times and the Great Fire	G. A. Henty		+ah	
 597	The Story of Burnt Njal: The Great Icelandic Tribune, Jurist, and Counsellor	George Webbe Dasent		+fv	
 2778	Jewel: A Chapter in Her Life	Clara Louise Burnham		+	

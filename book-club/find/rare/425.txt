@@ -287,7 +287,7 @@ lets-read/4781c81b-2140-435c-a4dc-59e893a2be23	Luisa the Fantastic	Let’s Read	
 30984	Gli avvenimenti di Sicilia e le loro cause	Napoleone Colajanni	it	h	
 70371	Colas Breugnon	Romain Rolland			
 67743	L'Italia nel 1898 (Tumulti e reazione)	Napoleone Colajanni	it	h	
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hIz	3
 65073	La vita di Cola di Rienzo	Gabriele D'Annunzio	it	bh	
 3316	How Members of Congress Are Bribed	J. Hampton Moore		h	
 70745	Bouncing Bet	Joslyn Gray		+	

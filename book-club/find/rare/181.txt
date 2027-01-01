@@ -60,7 +60,7 @@ lets-read/a1cbd3ae-128b-4e6d-bf44-65dd6df9a279	The Mysterious Toy	Let’s Read		
 12187	The Mystery of 31 New Inn	R. Austin Freeman		e	
 21264	The Four-Pools Mystery	Jean Webster		+e	
 74203	The essentials of mysticism, and other essays	Evelyn Underhill		r	
-51830	Mystery of the Ambush in India	Andy Adams		+ace	
+51830	Mystery of the Ambush in India	Andy Adams		+aceI	
 26396	"No Clue!": A Mystery Story	James Hay		+e	
 5308	The Paradise Mystery	J. S. Fletcher		+e	
 48124	Bob Dexter and the Storm Mountain Mystery; or, The Secret of the Log Cabin	Willard F. Baker		+ae	
@@ -142,7 +142,7 @@ lets-read/a1cbd3ae-128b-4e6d-bf44-65dd6df9a279	The Mysterious Toy	Let’s Read		
 50781	The Mystery Ship: A Story of the 'Q' Ships During the Great War	Percy F. Westerman		!ah	
 56056	The Young Circus Rider; or, the Mystery of Robert Rudd			+ac	
 14596	Christian Mysticism	William Ralph Inge		hqr	
-7964	The mystery of Cloomber	Arthur Conan Doyle		e	
+7964	The mystery of Cloomber	Arthur Conan Doyle		eI	
 68388	How to thought-read: A manual of instruction in the strange and mystic in daily life, psychic phenomena…	James Coates		pr	
 42333	The Cleverdale Mystery; or, The Machine and Its Wheels: A Story of American Life	W. A. Wilkins			
 51608	Mystery of the Chinese Ring	Andy Adams		+ace	
@@ -188,7 +188,7 @@ lets-read/a1cbd3ae-128b-4e6d-bf44-65dd6df9a279	The Mysterious Toy	Let’s Read		
 42167	The Pit Town Coronet: A Family Mystery, Volume 1 (of 3)	C. J. Wills		el	
 37942	A Tale of the Kloster: A Romance of the German Mystics of the Cocalico	Brother Jabez and Ulysses Sidney Koons		hr	
 57861	Mysterious Japan	Julian Street		t	7
-13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr	
+13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		Iqr	
 42014	Meg of Mystery Mountain	Grace May North		+!c	
 39449	Les Mystères du Louvre	Octave Féré	fr	h	3
 40416	The Rest Hollow Mystery	Rebecca N. Porter		+e	
@@ -678,7 +678,7 @@ lets-read/a1cbd3ae-128b-4e6d-bf44-65dd6df9a279	The Mysterious Toy	Let’s Read		
 19753	The Youth of Goethe	P. Hume Brown		b	
 17000	Of the Orthographie and Congruitie of the Britan Tongue	Alexander Hume		+	
 19069	The Silent House	Fergus Hume		+e	
-13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		ns	
+13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		Ins	
 41071	A Son of Perdition: An Occult Romance	Fergus Hume		+lx	
 52942	The Year after the Armada, and Other Historical Studies	Martin A. S. Hume		hz	
 53559	The Courtships of Queen Elizabeth	Martin A. S. Hume		h	
@@ -806,7 +806,7 @@ lets-read/a1cbd3ae-128b-4e6d-bf44-65dd6df9a279	The Mysterious Toy	Let’s Read		
 70883	Doctor Hathern's daughters: A story of Virginia, in four parts	Mary Jane Holmes		h	
 53889	She hath done what she could: A discourse addressed to the ratepayers of St. Marylebone, urging the adoption…	Matthew Feilde		h	
 65258	God Hath Spoken	Harris J. Dark		!r	
-64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hIr	
 46223	Tour in England, Ireland, and France, in the years 1826, 1827, 1828 and 1829.	Hermann Pückler-Muskau		ht	
 10764	Lettres écrites d'Égypte et de Nubie en 1828 et 1829	Jean-François Champollion	fr	ht	
 55762	Outpost in the Wilderness: Fort Wayne, 1706-1828	Charles R. Poinsatte		h	

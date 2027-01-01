@@ -273,7 +273,7 @@
 31424	Report of the Proceedings at the Examination of Charles G. Davis, Esq., on the Charge of Aiding and Abetting…	Charles G. Davis and United States. Circuit Court		h	
 65840	Report on the Migration of Birds in the Spring and Autumn of 1885. Seventh Report	William Eagle Clarke and others		n	
 66032	Report on the Migration of Birds in the Spring and Autumn of 1886. Eighth Report	J. A. Harvie-Brown and others		hns	
-33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hz	
+33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hIz	
 65609	Report on the Migration of Birds in the Spring and Autumn of 1883. Fifth Report	J. A. Harvie-Brown and others		+ns	
 42087	Third Annual Report of the Kensington Parochial Institute			h	
 60244	Larry Dexter, Reporter; Or, Strange Adventures in a Great City	Howard Roger Garis		+!a	
@@ -346,7 +346,7 @@
 36187	Punch, or the London Charivari, Volume 93, October 15th 1887			u	4
 57308	The Mute Stones Speak: The Story of Archaeology in Italy	Paul Lachlan MacKendrick		!h	20
 1584	Laches	Plato		q	
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bhI	
 34779	Lachesis Lapponica; Or, A Tour in Lapland, Volume 1	Carl von Linné		nst	4
 36059	Lachesis Lapponica; Or, A Tour in Lapland, Volume 2	Carl von Linné		nt	3
 63603	Andrée and His Balloon	Henri Lachambre and Alexis Machuron		aht	4
@@ -406,7 +406,7 @@
 43554	Les belles-de-nuit; ou, les anges de la famille. tome 4	Paul Féval	fr	+	
 45633	Les belles-de-nuit; ou, les anges de la famille. tome 5	Paul Féval	fr	+	
 72978	La nuit tombe...	Henri Ardel	fr	+l	
-64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	t	
+64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	It	
 72973	Les nuits champêtres	J.-Charles Laveaux	fr		
 72836	Une nuit	Georges Bernanos	fr	+	
 58265	La dernière nuit de Don Juan: poème dramatique en deux parties et un prologue	Edmond Rostand	fr	+dfov	

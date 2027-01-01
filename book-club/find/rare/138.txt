@@ -55,7 +55,7 @@ lets-read/b6b7fb53-a097-404e-aa0d-98a64cfc76f1	Uncle Carl and His Antique Car	Le
 38788	Antigua and the Antiguans, Volume 1 (of 2)	Mrs. Lanaghan		h	
 46851	The preservation of antiquities: a handbook for curators	Friedrich Rathgen		!j	
 3034	The Anti-Slavery Crusade: A Chronicle of the Gathering Storm	Jesse Macy		h	
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		hI	
 55812	Cuentos de navidad y reyes; cuentos de la patria; cuentos antiguos	Emilia Pardo Bazán	es	y	
 72806	Itinerarium curiosum (centuria II): or, an account of the antiquities, and remarkable curiosities in nature or…	William Stukeley		ht	17
 37558	A Catalogue of Sculpture in the Department of Greek and Roman Antiquities, British Museum, Volume 1 (of 2)	A. H. Smith		hj	9

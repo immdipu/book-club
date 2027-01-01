@@ -156,7 +156,7 @@ lets-read/0a954ff7-f5e6-4a91-829b-d8a5c4b20204	A Bracelet for Mother	Let’s Rea
 67420	Letters of Alexander von Humboldt to Varnhagen von Ense.	Alexander von Humboldt		bh	
 42088	Nouveau Glossaire Genevois, tome 2/2	Jean Humbert	fr		
 22659	Rede, gehalten bei der Eröffnung der Versammlung deutscher Naturforscher und Ärzte in Berlin, am 18. September…	Alexander von Humboldt	de	s	
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhIz	
 68953	Aspects of nature, in different lands and different climates (Vol. 2 of 2)	Alexander von Humboldt		ns	
 41843	Nouveau Glossaire Genevois, tome 1/2	Jean Humbert	fr		
 37866	A Humble Enterprise	Ada Cambridge		+	
@@ -345,5 +345,5 @@ lets-read/0a954ff7-f5e6-4a91-829b-d8a5c4b20204	A Bracelet for Mother	Let’s Rea
 32515	The Maner of the Tryumphe of Caleys and Bulleyn and The Noble Tryumphant Coronacyon of Quene Anne, Wyfe unto…			+h	
 47398	Muistoja Naantalista: eli Vanhan Tädin Kertomus	Theodolinda Hahnsson	fi		
 76037	Ursula tädin onnettomuus: Novelli	Georges Ohnet	fi	!	
-59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!y	
+59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!Iy	
 31443	Ο Σινάνης: Κωμωδία εις πέντε πράξεις	D. K. Vyzantios	el	du	

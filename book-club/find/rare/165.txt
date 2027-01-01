@@ -36,7 +36,7 @@
 45281	Harum Scarum's Fortune	Esmè Stuart		+l	
 30284	Virginia under the Stuarts 1607-1688	Thomas Jefferson Wertenbaker		!h	
 4096	Verses and Translations	Charles Stuart Calverley		o	
-40142	Miss Stuart's Legacy	Flora Annie Webster Steel			
+40142	Miss Stuart's Legacy	Flora Annie Webster Steel		I	
 48929	Backwoods Surgery & Medicine	Charles Stuart Moody			
 20124	Béarn and the Pyrenees: A legendary tour to the country of Henri Quatre	Louisa Stuart Costello		fhtv	
 10813	A Versailles Christmas-Tide	Mary Stuart Boyd		h	4
@@ -304,12 +304,12 @@
 63848	Della peste e della pubblica amministrazione sanitaria	A. A. Frari	it	h	
 77044	Una misura eccezionale dei Romani, Il senatus-consultum ultimum: (studio di storia e di diritto pubblico…	Corrado Barbagallo	it	h	
 50273	The Adventures of M. D'Haricot	J. Storer Clouston		+au	16
-21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hr	
+21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hIr	
 18028	Le chevalier d'Harmental	Alexandre Dumas and Auguste Maquet	fr	h	
 27385	The conspirators; or, The chevalier d'Harmental	Alexandre Dumas and Auguste Maquet		h	3
 67340	Ritari d'Harmental: Historiallinen romaani holhoushallituksen ajoilta	Alexandre Dumas and Auguste Maquet	fi	h	
 15387	Jorrocks' Jaunts and Jollities	Robert Smith Surtees		u	
-27260	East of Suez	Frederic Courtland Penfield		ht	4
+27260	East of Suez	Frederic Courtland Penfield		hIt	4
 53465	Lessons in the Small Catechism of Dr. Martin Luther	George Mezger and Martin Luther		+r	
 61775	Kulturgeschichte der Nutzpflanzen, Band IV, 1. Hälfte	Ludwig Reinhardt	de	hs	30
 63602	Kulturgeschichte der Nutztiere	Ludwig Reinhardt	de	h	24
@@ -328,4 +328,4 @@
 53114	Om mordet på Karl XII: Historisk och juridisk undersökning	Olaf Johan Hultgren	sv	hz	
 38459	Bez przewodnika	Cecylia Niewiadomska	pl	a	
 70296	Kapellendorf: Roman	Sophie Hoechstetter	de	+	
-60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
+60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fIov	

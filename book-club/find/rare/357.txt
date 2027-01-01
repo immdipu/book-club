@@ -104,22 +104,22 @@ lets-read/7a53c5fc-61eb-48e7-bafa-d390c946b38c	What if...?	Let’s Read		+A		htt
 69363	Mutiny of the Bounty and story of Pitcairn Island, 1790-1894	Rosalind Amelia Young		h	3
 22834	Voyage of H.M.S. 'Pandora': despatched to arrest the mutineers of the 'Bounty' in the South Seas, 1790-91	Edward Edwards and George Hamilton		ahz	10
 14424	The Eventful History of the Mutiny and Piratical Seizure of H.M.S. Bounty: Its Cause and Consequences	John Barrow		ahz	
-40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		h	
-41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl	
+40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		hI	
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahIl	
 42764	The Ethics of Medical Homicide and Mutilation	Austin O'Malley		qr	
 2415	The Mutiny of the Elsinore	Jack London		+a	
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
-65425	The Tale of the Great Mutiny	W. H. Fitchett		hz	2
-21304	Begumbagh: A Tale of the Indian Mutiny	George Manville Fenn		ah	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
+65425	The Tale of the Great Mutiny	W. H. Fitchett		hIz	2
+21304	Begumbagh: A Tale of the Indian Mutiny	George Manville Fenn		ahI	
 21747	The Lonely Island: The Refuge of the Mutineers	R. M. Ballantyne		ah	
-49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhz	
+49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhIz	
 51045	Ephemerides Barometricae Mutinenses (anni M.DC.XCIV)	Bernardino Ramazzini and others	la	hs	
 28955	A Narrative of the Mutiny, on Board the Ship Globe, of Nantucket, in the Pacific Ocean, Jan. 1824	William Lay and Cyrus M. Hussey		abhz	
 9657	The Mutineers	Charles Boardman Hawes		ah	
-65351	The Story of the Indian Mutiny	A. R. Hope Moncrieff		h	
-36478	The Red Year: A Story of the Indian Mutiny	Louis Tracy		h	
-71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bht	
-68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ah	
+65351	The Story of the Indian Mutiny	A. R. Hope Moncrieff		hI	
+36478	The Red Year: A Story of the Indian Mutiny	Louis Tracy		hI	
+71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bhIt	
+68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ahI	
 63675	Mutiny	Larry Offenbecker		+!x	
 62350	Mutiny in the Void	Charles R. Tanner		+!x	
 29196	Mutineer	Robert Shea		+!x	
@@ -147,7 +147,7 @@ lets-read/7a53c5fc-61eb-48e7-bafa-d390c946b38c	What if...?	Let’s Read		+A		htt
 65872	Chronicles of Pharmacy, Vol. 1 (of 2)	A. C. Wootton		h	5
 25809	The Mascot of Sweet Briar Gulch	Henry Wallace Phillips		+a	
 12997	The Pony Rider Boys in the Grand Canyon; Or, The Mystery of Bright Angel Gulch	Frank Gee Patchin		+ac	
-58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fvy	
+58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fIvy	
 30066	Laboratory manual of glass-blowing	Francis C. Frary		!	
 63848	Della peste e della pubblica amministrazione sanitaria	A. A. Frari	it	h	
 58185	The crystal palace, and other legends	Marie Harriette Frary and Charles Maurice Stebbins		+!cfv	

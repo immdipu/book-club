@@ -70,7 +70,7 @@ lets-read/2321ccda-2a16-44bf-b004-d821cf22a745	The Wind and the Sun	Let’s Read
 28952	Mr. Wicker's Window	Carley Dawson		acx	6
 5636	Winding Paths	Gertrude Page			
 30618	Wings of the Wind	Credo Fitch Harris		al	
-10974	A Ride to India across Persia and Baluchistán	Harry De Windt		at	
+10974	A Ride to India across Persia and Baluchistán	Harry De Windt		aIt	
 53955	Chatto & Windus's List of Books, May 1883	Chatto & Windus			
 4766	Windows	John Galsworthy		+d	
 34020	The Window at the White Cat	Mary Roberts Rinehart		+!el	
@@ -100,7 +100,7 @@ lets-read/2321ccda-2a16-44bf-b004-d821cf22a745	The Wind and the Sun	Let’s Read
 30128	Where Strongest Tide Winds Blew	Robert McReynolds		a	
 20558	The Merry-Thought: or the Glass-Window and Bog-House Miscellany. Part 1	Hurlothrumbo		ou	
 57251	The Book of Town & Window Gardening	Frances A. Bardswell		n	
-6751	The Winds of the World	Talbot Mundy		+ah	
+6751	The Winds of the World	Talbot Mundy		+ahI	
 24395	The Winds of Time	James H. Schmitz		+!x	
 60125	The Winding Stair	A. E. W. Mason		+l	
 17046	Les alegres comares de Windsor	William Shakespeare	ca	!d	
@@ -142,7 +142,6 @@ lets-read/2321ccda-2a16-44bf-b004-d821cf22a745	The Wind and the Sun	Let’s Read
 71062	Charmes	Paul Valéry	fr	o	
 70320	The Navy of the American Revolution: Its administration, its policy, and its achievements	Charles Oscar Paullin		hz	
 56168	The Viking Age. Volume 2 (of 2)	Paul B. Du Chaillu		h	22
-35895	The Gospel of Buddha, Compiled from Ancient Records	Paul Carus		qr	5
 34180	The Exploits and Triumphs, in Europe, of Paul Morphy, the Chess Champion	Frederick Milnes Edge		bh	
 39356	The Political Doctrines of Sun Yat-sen: An Exposition of the San Min Chu I	Paul Myron Anthony Linebarger		!h	
 24925	Amar es vencer	Pauline Caro	es		
@@ -272,7 +271,7 @@ lets-read/2321ccda-2a16-44bf-b004-d821cf22a745	The Wind and the Sun	Let’s Read
 44033	Raphael	Paul G. Konody		bj	2
 29842	Histology of the Blood, Normal and Pathological	Paul Ehrlich and Adolf Lazarus		s	
 48156	California as it is, and as it may be: or, A guide to the gold region	Felix Paul Wierzbicki		ht	
-76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		ht	
+76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		hIt	
 57065	Der Bucheinband: Seine Technik und seine Geschichte	Paul Adam	de	hj	20
 64721	Les grandes chroniques de France (6/6)	Paulin Paris	fr	h	
 46268	Die Musen: Eine Ode	Paul Claudel	de	fov	
@@ -429,6 +428,7 @@ lets-read/2321ccda-2a16-44bf-b004-d821cf22a745	The Wind and the Sun	Let’s Read
 39447	Shelburne Essays, Third Series	Paul Elmer More			
 38102	Critical Examination of the Life of St. Paul	Peter Annet		hqr	
 40150	Η Ευρώπη κατά τον 19ον αιώνα	Paulos Karolides	el	+h	
+35996	The Dawn Patrol, and other poems of an aviator	Paul Bewsher		+!hoz	
 32673	St. Paul's Epistle to the Romans: A Practical Exposition. Vol. I	Charles Gore		r	
 32674	St. Paul's Epistle to the Romans: A Practical Exposition. Vol. II	Charles Gore		r	
 69806	The Circe of the deserts	Paule Henry-Bordeaux		!bht	
@@ -605,7 +605,7 @@ lets-read/2321ccda-2a16-44bf-b004-d821cf22a745	The Wind and the Sun	Let’s Read
 50244	Die Uhren: Ein Abriß der Geschichte der Zeitmessung	Fintan Kindler	de	h	2
 34291	Quanto basta a respeito do dia 25 de abril de 1828	Manuel Cipriano da Costa	pt	h	
 28281	Cecilia Valdés o la Loma del Ángel	Cirilo Villaverde	es	h	
-11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fv	
+11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fIv	
 25618	The Second Battalion Royal Dublin Fusiliers in the South African War	Cecil Francis Romer and Arthur Edward Mainwaring		hz	4
 46274	Oxford and Its Story	Cecil Headlam		hj	14
 46401	The Story of Nuremberg	Cecil Headlam		hj	11

@@ -120,9 +120,9 @@ lets-read/ba0d61b9-6674-4f59-8321-01292b970da6	Insects in My Village	Let’s Rea
 57048	Scriptural and Hieroglyphic Observations which were foretold in the years of 1750 & 1792	Francis Moore		hr	
 61626	The Secret Doctrine, Vol. 4 of 4	H. P. Blavatsky		qr	2
 17009	Studies in Occultism; A Series of Reprints from the Writings of H. P. Blavatsky	H. P. Blavatsky		r	
-6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		frtv	
+6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		fIrtv	
 44559	Nightmare Tales	H. P. Blavatsky		fvy	
-36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hqr	
+36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hIqr	
 22622	Aves Migradoras	Fialho de Almeida	pt		
 49031	A Migration Legend of the Creek Indians, vol. 1	Albert S. Gatschet		fhv	
 29501	Negro Migration during the War	Emmett J. Scott		!h	

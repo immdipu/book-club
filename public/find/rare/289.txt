@@ -78,7 +78,7 @@ lets-read/2e0c8c23-56b3-4c55-8775-535350fc0cb9	The Perfect Spot	Let’s Read		+A
 22720	The Minister of Evil: The Secret History of Rasputin's Betrayal of Russia	William Le Queux		h	14
 48938	Ada, the Betrayed; Or, The Murder at the Old Smithy. A Romance of Passion	James Malcolm Rymer		el	
 6490	The Betrothed	Walter Scott		h	
-36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hqr	
+36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hIqr	
 38033	Vergleichende Betrachtungen über neuere geometrische Forschungen	Felix Klein	de	m	
 45525	The Betrayal of John Fordham	B. L. Farjeon		+e	
 34343	The Betrothal	Maurice Maeterlinck		+dx	

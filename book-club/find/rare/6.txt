@@ -205,7 +205,7 @@ lets-read/cf552701-55ef-49b7-a9ca-dddc7bf1a9ef	The Day the Vegetables Came to Sc
 32559	Adventures of Hans Sterk: The South African Hunter and Pioneer	Alfred W. Drayson		ah	
 58308	A Description of Greenland	Hans Egede		hrt	3
 2322	Hans Huckebein	Wilhelm Busch	de	+ou	
-32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bh	5
+32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bhI	5
 60617	The Rise and Fall of Prohibition	Charles Hanson Towne		h	
 65215	Hans of Iceland, Vol. 2 of 2; The Last Day of a Condemned	Victor Hugo		h	2
 61423	Cesare Lombroso, a modern man of science	Hans Kurella		bhp	
@@ -215,7 +215,7 @@ lets-read/cf552701-55ef-49b7-a9ca-dddc7bf1a9ef	The Day the Vegetables Came to Sc
 75805	Raubwild und Dickhäuter in Deutsch-Ostafrika	Hans Besser	de	hn	5
 33271	The Riddle of the Night	Thomas W. Hanshew		e	
 65214	Hans of Iceland, Vol. 1 of 2	Victor Hugo		l	2
-56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hj	3
+56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hIj	3
 49720	Nils Tufvesson och hans moder: Bonderoman	Gustaf af Geijerstam	sv	+	
 31866	Hansford: A Tale of Bacon's Rebellion	St. George Tucker		h	
 49940	Der Satansgedanke	Rudolf Hans Bartsch	de	fv	
@@ -438,7 +438,7 @@ lets-read/cf552701-55ef-49b7-a9ca-dddc7bf1a9ef	The Day the Vegetables Came to Sc
 59417	Nuovi studii sul genio vol. II (Origine e natura dei genii)	Cesare Lombroso	it	p	
 17905	Vecchie cadenze e nuove	Emilio De Marchi	it	o	
 59903	Nuovi versi	Vittorio Betteloni	it	o	
-38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov	
+38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fIov	
 4736	Hadda Pada	Guðmundur Kamban		+d	
 77194	Grundzüge der Geschichte der Pädagogik	C. A. Funke	de		
 71924	The secrets of black arts!: A key note to witchcraft, devination [sic], omens, forwarnings, apparitions…			fhv	

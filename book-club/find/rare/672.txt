@@ -54,10 +54,10 @@ lets-read/5518495e-94a8-4211-986c-446244000e3b	Serpy the Snake	Let’s Read		+A	
 42868	A thousand ways to please a husband with Bettina's best recipes	Louise Bennett Weaver and Helen Cowles LeCron		+!k	2
 72256	L'Écrivain	Pierre Mille	fr		
 77897	Bettina's best desserts	Louise Bennett Weaver and Helen Cowles LeCron		!	8
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
-19529	Nala and Damayanti and Other Poems	Henry Hart Milman		fov	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
+19529	Nala and Damayanti and Other Poems	Henry Hart Milman		fIov	
 65857	Nalakihu-Citadel Trail, Wupatki National Monument, Arizona	Southwest Parks and Monuments Association		ht	
-60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
+60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fIov	
 10102	The Czar's Spy: The Mystery of a Silent Love	William Le Queux		e	
 1842	Michael Strogoff; Or, The Courier of the Czar	Jules Verne		a	
 40945	The Shadow of the Czar	John R. Carling		ahl	
@@ -82,19 +82,18 @@ lets-read/5518495e-94a8-4211-986c-446244000e3b	Serpy the Snake	Let’s Read		+A	
 33438	Sea-Hounds	Lewis R. Freeman		!hz	
 29695	The Hound From The North	Ridgwell Cullum		+a	
 77465	The hounds of God: A romance	Rafael Sabatini			
-71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		qr	
-46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fqrv	
-4278	An Introduction to Yoga	Annie Besant		qr	
-13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		qr	
-71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fqrv	
-13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		qr	
-71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fqrv	
-72368	Jnâna Yoga, Part II: Seven Lectures	Swami Vivekananda		qr	
-71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fqrv	
-71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		qr	
-13300	The Doctrine and Practice of Yoga	A. P. Mukerji		qr	
-74250	Yoga as philosophy and religion	Surendranath Dasgupta		qr	
-71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		qr	
+71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		Iqr	
+46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
+4278	An Introduction to Yoga	Annie Besant		Iqr	
+13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		Iqr	
+71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
+13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		Iqr	
+71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fIqrv	
+71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
+71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		Iqr	
+13300	The Doctrine and Practice of Yoga	A. P. Mukerji		Iqr	
+74250	Yoga as philosophy and religion	Surendranath Dasgupta		Iqr	
+71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		Iqr	
 12577	Strange True Stories of Louisiana	George Washington Cable		hz	
 46787	Grapes of wrath	Boyd Cable		hz	
 12280	The Grandissimes	George Washington Cable		hl	

@@ -6,7 +6,7 @@ lets-read/f7ede548-d5a4-4067-a911-9cdef5a135e6	Jiro and his Paintings	Let’s Re
 72764	The Mongols in Russia	Jeremiah Curtin		h	
 22413	Alaeddin und die Wunderlampe	Curt Moreck	de	!afvx	3
 27377	A Little Maid of Massachusetts Colony	Alice Turner Curtis		+!ach	
-11212	Modern India	William Eleroy Curtis		ht	3
+11212	Modern India	William Eleroy Curtis		hIt	3
 22370	A Little Maid of Old Philadelphia	Alice Turner Curtis		!ch	
 21843	The Botanical Magazine, Vol. 06	William Curtis		ns	
 50011	Myths and Folk-tales of the Russians, Western Slavs, and Magyars	Jeremiah Curtin		+fv	
@@ -103,7 +103,7 @@ lets-read/f7ede548-d5a4-4067-a911-9cdef5a135e6	Jiro and his Paintings	Let’s Re
 24873	Lucy Maud Montgomery Short Stories, 1896 to 1901	L. M. Montgomery		+cy	
 46479	Calendar history of the Kiowa Indians. (1898 N 17 / 1895-1896 (pages 129-444))	James Mooney		h	6
 38381	The History of Currency, 1252 to 1896	William Arthur Shaw		hi	
-323	Verses 1889-1896	Rudyard Kipling		+o	
+323	Verses 1889-1896	Rudyard Kipling		+Io	
 14663	McClure's Magazine, Vol. 6, No. 5, April, 1896			bhs	3
 49403	The Seri Indians. (1898 N 17 / 1895-1896 (pages 1-344*))	W J McGee		h	10
 19890	The American Missionary — Volume 50, No. 06, June, 1896			hr	

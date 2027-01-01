@@ -66,7 +66,7 @@
 34990	Canoeing in the wilderness	Henry David Thoreau		nt	2
 12309	Love affairs of the Courts of Europe	Thornton Hall		h	
 69888	The instinct of workmanship, and the state of industrial arts	Thorstein Veblen		q	
-8155	Colonel Thorndyke's Secret	G. A. Henty		+ah	
+8155	Colonel Thorndyke's Secret	G. A. Henty		+ahI	
 41139	The Drunkard	Guy Thorne		+	
 25301	The Adventures of Danny Meadow Mouse	Thornton W. Burgess		+!ac	
 39999	The Great Acceptance: The Life Story of F. N. Charrington	Guy Thorne		bh	
@@ -256,14 +256,14 @@
 42401	Vathek; An Arabian Tale	William Beckford		wx	
 2060	The History of Caliph Vathek	William Beckford		fvwx	
 57832	Vathek	William Beckford	fr	hw	
-1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+ac	
+1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+acI	
 20985	The Banner Boy Scouts on a Tour; or, The Mystery of Rattlesnake Mountain	George A. Warren		ace	
-17824	Little Black Sambo	Helen Bannerman		c	
+17824	Little Black Sambo	Helen Bannerman		cI	
 25799	The Girl and the Bill	Bannister Merwin		+ael	
 9301	Ranald Bannerman's Boyhood	George MacDonald		+c	7
 52394	The Banner Boy Scouts in the Air	George A. Warren		+ac	
 78780	The marriage	Ann Bannon			
-11162	The Story of Little Black Mingo	Helen Bannerman		+ac	
+11162	The Story of Little Black Mingo	Helen Bannerman		+acI	
 38897	Baseball Joe on the School Nine; or, Pitching for the Blue Banner	Lester Chadwick		+!c	
 12483	Reminiscences of Scottish Life & Character	Edward Bannerman Ramsay		bhu	
 43906	The Story of the Teasing Monkey	Helen Bannerman		c	

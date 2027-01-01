@@ -16,7 +16,7 @@
 43573	Savage Island: An Account of a Sojourn in Niué and Tonga	Basil Thomson		ht	
 5112	Citation and Examination of William Shakspeare, Euseby Treen, Joseph Carnaby, and Silas Gough, Clerk	Walter Savage Landor		dhu	
 12028	The Uttermost Farthing: A Savant's Vendetta	R. Austin Freeman		e	
-5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+a	
+5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+aI	
 1898	Albert Savarus	Honoré de Balzac			
 49336	Seventy Years Among Savages	Henry S. Salt		bq	
 71512	Stirring scenes in savage lands: An account of the manners, customs, habits and recreations, peaceful and…	James Greenwood		h	6
@@ -364,7 +364,7 @@
 33710	Comments on the Taxonomy and Geographic Distribution of Some North American Marsupials, Insectivores and…	E. Raymond Hall and Keith R. Kelson		!ns	
 59305	Erään rikoksen varjo	Hall Caine	fi	e	
 29053	Raiders Invisible	Desmond Winter Hall		+!ax	
-72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	e	
+72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	eI	
 67134	Dairy Disagreeables Busy the Bacteriologists	Frank H. Hall and others		!s	
 34836	A New Pocket Gopher (Genus Thomomys), from Eastern Colorado	E. Raymond Hall		!ns	
 29141	Two New Pocket Gophers from Wyoming and Colorado	E. Raymond Hall and H. Gordon Montague		!ns	

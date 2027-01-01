@@ -1,5 +1,5 @@
 lets-read/7ae63ed0-2888-494e-8464-409a391d80e9	My Dudhu	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/7ae63ed0-2888-494e-8464-409a391d80e9/हमर-दुधु_eng_PORTRAIT_V12024.04.03T133406+0000.pdf	https://letsread-images.hamropatro.com/nPGgI09ysCa_Sb3woNaYCCRL0b4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/65255fde-55bb-4eb5-8f91-4d82aede8798.jpg
-7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fv	
+7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fIv	
 22553	Memoirs of the Court of George IV. 1820-1830 (Vol 1)	Richard Plantagenet Temple Nugent Brydges Chandos Grenville Buckingham and Chandos		hz	
 20982	Memoirs of the Courts and Cabinets of George the Third	Richard Plantagenet Temple Nugent Brydges Chandos Grenville Buckingham and Chandos		h	
 13910	A Book of Exposition	Homer Heath Nugent			
@@ -54,7 +54,7 @@ lets-read/7ae63ed0-2888-494e-8464-409a391d80e9	My Dudhu	Let’s Read		+A		https:
 72685	Parent úr	Guy de Maupassant	hu		
 56413	Träldomen i Norden: Ett blad ur den Svenska artbetsklassens älsta historia	Emil Sommarin	sv	h	
 46962	Så slutades min lek: En tafla ur lifvet	Maria Kraftman	sv		
-60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
+60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fIov	
 72687	Ronda tanár ur (regény)	Heinrich Mann	hu		
 25055	The Odes of Casimire, Translated by G. Hils	Maciej Kazimierz Sarbiewski		o	
 33598	Język Polski, 1920, nr 3 (maj/czerwiec)	Kazimierz Nitsch and others	pl	!o	

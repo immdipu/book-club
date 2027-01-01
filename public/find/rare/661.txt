@@ -286,7 +286,7 @@
 19525	The Modern Scottish Minstrel, Volume 4.			o	
 26919	The New Education	Scott Nearing		!	
 39243	Six One-Act Plays	Margaret Scott Oliver		+d	
-6428	The Surgeon's Daughter	Walter Scott			
+6428	The Surgeon's Daughter	Walter Scott		I	
 14494	Scottish sketches	Amelia E. Barr		y	
 18124	Sir Walter Scott	Richard Holt Hutton		b	
 24498	Memoirs of the Life of Sir Walter Scott, Volume 5 (of 10)	J. G. Lockhart		bh	
@@ -536,7 +536,7 @@
 33818	Pictures of German Life in the XVIIIth and XIXth Centuries, Vol. I.	Gustav Freytag		h	
 33819	Pictures of German Life in the XVIIIth and XIXth Centuries, Vol. II.	Gustav Freytag		hz	
 77977	Handbook of fictitious names: being a guide to authors, chiefly in the lighter literature of the XIXth…	Olphar Hamst			
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
+16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhIz	6
 30397	The Philippine Islands, 1493-1898 - Volume 41 of 55, 1691-1700			h	
 47376	The Strand Magazine, Vol. 07, Issue 41, May, 1894			y	7
 60944	Ralph 124C 41+: A Romance of the Year 2660	Hugo Gernsback		!x	

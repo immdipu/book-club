@@ -1,10 +1,9 @@
 lets-read/a2b37f96-c61c-463c-9f2b-e7418dc3568b	Mr. Spout	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/a2b37f96-c61c-463c-9f2b-e7418dc3568b/धारा-र-पानी__PORTRAIT_V12024.04.03T180153+0000.pdf	https://letsread-images.hamropatro.com/UxdzGn7Oh1t4AULmadaGF1jDGCo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9b1a3647-2fdc-46d2-81c9-4ccc927e1ae3.jpg
-2124	A Record of Buddhistic Kingdoms	Faxian		hrt	
+2124	A Record of Buddhistic Kingdoms	Faxian		hIrt	
 51880	Buddhist birth stories; or, Jataka tales, Volume 1			frvy	
-15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hr	
+15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hIr	
 76513	Billy Budd: and other prose pieces	Herman Melville		h	
-35895	The Gospel of Buddha, Compiled from Ancient Records	Paul Carus		qr	5
-16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hr	
+16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hIr	
 71157	Essays in Zen Buddhism: First series	Daisetz Teitaro Suzuki		!qr	3
 72961	Buddenbrooks, volume 1 of 2	Thomas Mann		+!	
 75283	Outlines of Mahayana Buddhism	Daisetz Teitaro Suzuki		!hqr	
@@ -12,8 +11,8 @@ lets-read/a2b37f96-c61c-463c-9f2b-e7418dc3568b	Mr. Spout	Let’s Read		+A		https
 35185	The Buddha's Path of Virtue: A Translation of the Dhammapada			qr	
 22782	The Buddha: A Drama in Five Acts and Four Interludes	Paul Carus		+dr	
 55681	Gleanings in Buddha-Fields: Studies of Hand and Soul in the Far East	Lafcadio Hearn		rt	
-16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		h	
-47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hr	2
+16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		hI	
+47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hIr	2
 39732	Budd Boyd's Triumph; or, The Boy-Firm of Fox Island	William P. Chipman		ac	
 48220	The Influence of Buddhism on Primitive Christianity	Arthur Lillie		hr	
 72962	Buddenbrooks, volume 2 of 2	Thomas Mann		!	
@@ -102,7 +101,7 @@ lets-read/a2b37f96-c61c-463c-9f2b-e7418dc3568b	Mr. Spout	Let’s Read		+A		https
 71254	Ukraine, the land and its people: an introduction to its geography	Stepan Rudnytskyi		s	
 45671	Myth-Land	F. Edward Hulme		fv	
 54479	Faery Lands of the South Seas	James Norman Hall and Charles Nordhoff		t	
-44968	Peeps at Many Lands—India	John Finnemore		t	
+44968	Peeps at Many Lands—India	John Finnemore		It	
 12561	A Visit to the Holy Land, Egypt, and Italy	Ida Pfeiffer		t	
 50650	The Lay of the Land	Dallas Lore Sharp		n	
 38078	Siam : The Land of the White Elephant as It Was and Is	George B. Bacon		ht	
@@ -810,7 +809,7 @@ lets-read/a2b37f96-c61c-463c-9f2b-e7418dc3568b	Mr. Spout	Let’s Read		+A		https
 56758	Anton Tchekhov, and Other Essays	Lev Shestov		!q	
 35786	She's All the World to Me	Hall Caine		+	
 18104	Among Famous Books	John Kelman			
-64697	Children of India	Janet Harvey Kelman		+!ch	
+64697	Children of India	Janet Harvey Kelman		+!chI	
 67613	The Story of Chalmers of New Guinea	Janet Harvey Kelman		+!bh	
 67761	Stories from the Crusades	Janet Harvey Kelman		+!h	
 71105	The story of a border city during the Civil War	Galusha Anderson		hz	2

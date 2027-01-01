@@ -49,7 +49,7 @@
 62576	Tinta	Dezső Kosztolányi	hu		
 66045	Creepin' Tintypes	W. C. Tuttle		+!au	
 18030	Tintta Jaakko: Kuvaelma kansan elämästä	Pietari Päivärinta	fi		
-1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		h	
+1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		hI	
 76195	The Mulfuzāt Timūry =: or, Autobiographical memoirs of the Moghul emperor Timūr	Timur		bhz	
 49333	Coplas por la muerte de su padre	Jorge Manrique	es	o	
 43033	La lucha por la vida: Mala hierba	Pío Baroja	es		

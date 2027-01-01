@@ -127,7 +127,7 @@
 5192	On a Dynamical Top, for exhibiting the phenomena of the motion of a system of invariable form about a fixed…	James Clerk Maxwell		ms	
 68223	The fixer	George O. Smith		!x	
 61094	Pee-wee Harris: Fixer	Percy Keese Fitzhugh		+acu	
-62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h	
+62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		hI	
 70165	Elizabeth Hooton: First Quaker woman preacher (1600-1672)	Emily Manners		bh	
 4971	The Great Intendant : A Chronicle of Jean Talon in Canada, 1665-1672	Thomas Chapais		h	
 22492	Reise in die Aequinoctial-Gegenden des neuen Continents. Band 1.	Alexander von Humboldt	de	hnst	

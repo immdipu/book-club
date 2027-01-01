@@ -20,7 +20,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 67458	The Reign of William Rufus and the Accession of Henry the First, Volume 1 (of 2)	Edward A. Freeman		h	2
 16426	Unknown Mexico, Volume 1 (of 2)	Carl Lumholtz		at	8
 58658	History of Central America, Volume 1, 1501-1530	Hubert Howe Bancroft		h	6
-53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Emperor of Hindustan Jahangir		bh	
+53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Jahangir		bhI	
 26413	Selections from Early Middle English, 1130-1250. Part 1: Texts			+o	
 42930	Plotinos: Complete Works, v. 1	Plotinus		bq	
 51880	Buddhist birth stories; or, Jataka tales, Volume 1			frvy	
@@ -45,7 +45,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 55334	The Philosophy of Fine Art, volume 1 (of 4)	Georg Wilhelm Friedrich Hegel		jq	
 39746	The Works of George Berkeley. Vol. 1 of 4: Philosophical Works, 1705-21	George Berkeley		bq	
 44437	The War with Mexico, Volume 1 (of 2)	Justin Harvey Smith		hz	3
-57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fv	
+57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fIv	
 37970	Contemporary One-Act Plays			+!d	
 70619	A history of criticism and literary taste in Europe, from the earliest texts to the present day. Volume 1 (of…	George Saintsbury		h	
 30754	The Stones of Venice, Volume 1 (of 3)	John Ruskin		hj	3
@@ -80,7 +80,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 32600	History of the Reign of Philip the Second, King of Spain, Vols. 1 and 2	William Hickling Prescott		h	
 21091	The Life of William Ewart Gladstone, Vol. 1 (of 3)	John Morley		bh	
 55191	A History of North American Birds; Land Birds; Vol. 1 of 3	Spencer Fullerton Baird and others		ns	22
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		I	3
 15112	Œuvres complètes - Volume 1	Paul Verlaine	fr	o	
 72583	The genuine works of Hippocrates, Vol. 1 (of 2): Translated from the Greek, with a preliminary discourse and…	Hippocrates		bh	
 36984	Fifty Contemporary One-Act Plays			+d	
@@ -102,7 +102,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 25953	Kalevala, The Land of the Heroes, Volume One			fov	
 63275	The Dabistán, or School of manners, Volume 1 (of 3)			hqrt	
 44956	Anna Karenina, 1. Band	Leo Tolstoy	de	l	
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
 51292	Trial of the Major War Criminals Before the International Military Tribunal, Nuremburg, 14 November 1945-1…			hz	
 58418	Cicero: Letters to Atticus, Vol. 1 of 3	Marcus Tullius Cicero		h	
 70864	History of Zionism, 1600-1918, Vol. 1 (of 2)	Nahum Sokolow		h	13
@@ -140,7 +140,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 2653	The Papers and Writings of Abraham Lincoln — Volume 1: 1832-1843	Abraham Lincoln		bh	
 43774	The Expeditions of Zebulon Montgomery Pike, Volume 1 (of 3)	Zebulon Montgomery Pike		bht	
 29091	The Complete Poetical Works of Samuel Taylor Coleridge. Vol 1 (of 2)	Samuel Taylor Coleridge		+o	26
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 31881	Cours de philosophie positive. (1/6)	Auguste Comte	fr	q	
 59584	Ultima Thule; or, A Summer in Iceland. vol. 1/2	Richard Francis Burton		t	9
 41070	The Native Races [of the Pacific states], Volume 1, Wild Tribes	Hubert Howe Bancroft		h	8
@@ -151,9 +151,9 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 42312	The Life and Letters of Lafcadio Hearn, Volume 1	Elizabeth Bisland		b	
 22305	The Naval History of the United States. Volume 1	Willis J. Abbot		hz	4
 26667	The Strange Adventures of Captain Dangerous, Vol. 1	George Augustus Sala		ah	
-15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hr	
+15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hIr	
 39157	A system of practical medicine. By American authors. Vol. 1: Pathology and general diseases			hs	4
-46803	Diary of Richard Cocks, Volume 1	Richard Cocks		bh	
+46803	Diary of Richard Cocks, Volume 1	Richard Cocks		bhI	
 36338	Memoirs of Benjamin Franklin; Written by Himself. [Vol. 1 of 2]	Benjamin Franklin		bh	
 38784	Maximilian, Prince of Wied's, Travels in the Interior of North America, 1832-1834, part 1	Maximilian Wied		ht	
 49608	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 1 (of 8)	W. B. Yeats		fov	
@@ -222,11 +222,11 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 3449	Supplemental Nights to the Book of the Thousand and One Nights — Volume 5 (of 6)			afv	
 51491	Church History (Volumes 1-3)	J. H. Kurtz		h	2
 31377	Weird Tales. Vol. 1 (of 2)	E. T. A. Hoffmann		xy	
-71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		qr	
+71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		Iqr	
 16781	Memoir, Correspondence, and Miscellanies, From the Papers of Thomas Jefferson, Volume 1	Thomas Jefferson		bh	8
 2404	Italienische Reise — Band 1	Johann Wolfgang von Goethe	de	t	
 48451	Cassell's History of England, Vol. 1 (of 8)			h	
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 26600	Mother Earth, Vol. 1 No. 1, March 1906			oq	6
 25678	On the Old Road Vol. 1 (of 2)	John Ruskin		j	
 12742	Minstrelsy of the Scottish border, Volume 1	Walter Scott		fhov	
@@ -263,7 +263,7 @@ lets-read/52077cd2-7fe5-4f1d-8bf8-eff3867a449c	3…2…1… Blast Off	Let’s Re
 3019	Pointed roofs: Pilgrimage, Volume 1	Dorothy M. Richardson		+!	
 40988	The Works of Charles and Mary Lamb — Volume 1	Charles Lamb and Mary Lamb			
 15400	Renaissance in Italy, Volume 1 (of 7)	John Addington Symonds		hj	
-45456	History of Julius Cæsar, Vol. 1 of 2	Emperor of the French Napoleon III		h	2
+45456	History of Julius Cæsar, Vol. 1 of 2	Napoleon III		h	2
 12861	Theory of the Earth, With Proofs and Illustrations, Volume 1 (of 4)	James Hutton		s	
 41200	The Voyages of Pedro Fernandez de Quiros, 1595 to 1606. Volume 1	Pedro Fernandes de Queirós		aht	
 68043	Fossil plants, Vol. 1: [A text-book] for students of botany and geology	A. C. Seward		s	24
@@ -467,7 +467,7 @@ lets-read/37532f26-9503-4cdb-b26c-d5e438055d53	Goldfish Genius	Let’s Read		+A	
 75112	The air splasher	Richard Howells Watkins		+a	
 38688	Zoological Mythology; or, The Legends of Animals, Volume 2 (of 2)	Angelo De Gubernatis		fv	
 39988	Storia comparata degli usi nuziali in Italia e presso gli altri popoli indo-europei	Angelo De Gubernatis	it	fh	
-60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fv	
+60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fIv	
 7817	Alessandro Manzoni, Studio Biografico	Angelo De Gubernatis	it	b	
 23779	A Little Girl in Old Quebec	Amanda M. Douglas		+ch	
 48562	The Jesuit Relations and Allied Documents, Vol. 5: Quebec, 1632-1633			h	
@@ -528,7 +528,7 @@ lets-read/37532f26-9503-4cdb-b26c-d5e438055d53	Goldfish Genius	Let’s Read		+A	
 45874	Duizend en één Nacht. Arabische vertellingen. Eerste deel		nl	afv	
 36482	La jeune fille verte, roman	Paul Jean Toulet	fr	+	
 72483	The vertigo hook	Richard Ashby		+x	
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 75574	Van het toovervischje: Een oud sprookje op nieuw verteld en berijmd	Lambertus Cornelis Steenhuizen	nl	+cfv	4
 19544	Wat tante Dora vertelde	H. D. Jacobi	nl	+c	3
 31649	Chiaroscuro: Vertellingen tusschen licht en donker	Carel van Nievelt	nl		

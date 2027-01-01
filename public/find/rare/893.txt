@@ -19,11 +19,11 @@ lets-read/fcd396ca-f330-49c0-88ce-97c222b5ae9a	New Pants for the New Year	Let’
 23034	Captain Canot; Or, Twenty Years of an African Slaver	Theodore Canot and Brantz Mayer		abh	
 22796	Impressions of America During the Years 1833, 1834 and 1835. Volume 1 (of 2)	Tyrone Power		ht	
 6775	The Thirty Years War — Complete	Friedrich Schiller		hz	
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
+16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhIz	6
 38961	Narrative of the surveying voyages of His Majesty's ships Adventure and Beagle, between the years 1826 and…	Philip Parker King		ht	14
 51819	A Journey through Persia, Armenia, and Asia Minor, to Constantinople, in the Years 1808 and 1809	James Justinian Morier		ht	3
 52594	Three Years in Tibet	Ekai Kawaguchi		brt	21
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 7014	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 2	Alexander von Humboldt and Aimé Bonpland		nst	
 6381	Two Years in the French West Indies	Lafcadio Hearn		t	7
 54720	Three Years' Wanderings in the Northern Provinces of China	Robert Fortune		nt	
@@ -138,7 +138,7 @@ lets-read/fcd396ca-f330-49c0-88ce-97c222b5ae9a	New Pants for the New Year	Let’
 39465	Eleven Years in the Rocky Mountains and Life on the Frontier	Frances Fuller Victor		abh	3
 52942	The Year after the Armada, and Other Historical Studies	Martin A. S. Hume		hz	
 54129	Sixteen years in Siberia: Some experiences of a Russian revolutionist	L. G. Deich		bh	3
-47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhz	
+47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhIz	
 31395	Railway Adventures and Anecdotes: Extending over More Than Fifty Years			h	
 45632	Beehive for Bairns, Vol. 2: From 1st Size to 2 Years			+	
 47644	A Year in Europe	Walter W. Moore		t	2
@@ -149,12 +149,12 @@ lets-read/fcd396ca-f330-49c0-88ce-97c222b5ae9a	New Pants for the New Year	Let’
 17164	Narrative of a Mission to Central Africa Performed in the Years 1850-51, Volume 1	James Richardson		ht	
 18979	Narrative of a Journey to the Shores of the Polar Sea, in the Years 1819-20-21-22, Volume 1	John Franklin		ht	
 24500	Shakespeare's Lost Years in London, 1586-1592	Arthur Acheson		bh	
-11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hz	
+11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hIz	
 41278	Pastoral Days; or, Memories of a New England Year	W. Hamilton Gibson		n	20
 10431	Thirty Years a Slave	Louis Hughes		bh	
 46521	Forty Years Among the Indians	Daniel W. Jones		bh	
 24586	"The story of my life": (being reminiscences of sixty years' public service in Canada.)	Egerton Ryerson		bhr	4
-39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhz	
+39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhIz	
 33269	Travels in Tartary, Thibet, and China During the years 1844-5-6. Volume 2	Evariste Régis Huc		t	
 67318	History of the war in the Peninsula and in the south of France from the year 1807 to the year 1814, vol. 1	William Francis Patrick Napier		hz	
 38265	My Life in Many States and in Foreign Lands, Dictated in My Seventy-Fourth Year	George Francis Train		abht	
@@ -203,7 +203,7 @@ lets-read/fcd396ca-f330-49c0-88ce-97c222b5ae9a	New Pants for the New Year	Let’
 48674	A Hundred Years Hence: The Expectations of an Optimist	T. Baron Russell		qx	
 15930	A Dutch Boy Fifty Years After	Edward William Bok		!b	
 40973	Under the Stars and Bars: or, Memories of four years service with the Oglethorpes, of Augusta, Georgia	Walter A. Clark		bhz	
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 61557	The Red Reign: The True Story of an Adventurous Year in Russia	Kellogg Durland		h	12
 20472	Grace Harlowe's Plebe Year at High School	Josephine Chase		+c	
 33467	Narrative of a Second Expedition to the Shores of the Polar Sea, in the Years 1825, 1826, and 1827	John Franklin and John Richardson		aht	

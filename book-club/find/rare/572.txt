@@ -334,8 +334,8 @@
 26090	Condemned as a Nihilist: A Story of Escape from Siberia	G. A. Henty		ah	
 35724	13 Days: The Chronicle of an Escape from a German Prison	John Alan Lyde Caunter		!abhz	
 34421	The Escaping Club	A. J. Evans		!ahz	
-51176	The captivity, sufferings, and escape of James Scurry	James Scurry		bhz	
-71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bht	
+51176	The captivity, sufferings, and escape of James Scurry	James Scurry		bhIz	
+71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bhIt	
 64266	Escape From Pluto	William Oberfield		+x	
 69601	The escape of Alice: A Christmas fantasy	Vincent Starrett		+!cx	
 58748	Escape Velocity	Charles L. Fontenay		+!x	
@@ -349,9 +349,9 @@
 59157	Escape Mechanism	Charles E. Fritch		!xy	
 77817	Escape and fantasy: Poems	G. Rostrevor Hamilton		!	
 39442	A Study of the Bhâgavata Purâna; or, Esoteric Hinduism			r	2
-33186	Bhagavadgita — Des Erhabenen Sang		de	foqrv	
-48854	Bhagavad-Gita: Herrens Sång		sv	fqrv	
-60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		ht	
+33186	Bhagavadgita — Des Erhabenen Sang		de	fIoqrv	
+48854	Bhagavad-Gita: Herrens Sång		sv	fIqrv	
+60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		hIt	
 26320	The Merry-Go-Round	Carl Van Vechten		!	
 63085	The Music of Spain	Carl Van Vechten		!j	
 32979	Interpreters	Carl Van Vechten		!bj	4

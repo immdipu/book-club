@@ -128,7 +128,6 @@ lets-read/c514f9ae-12f7-4504-9f6f-8dc34a6e7d86	The Torch of Mango	Let’s Read		
 76920	Expelled: Being the story of a young gentleman	Richard Marsh			
 33791	Rättigheter och Skyldigheter gentemot Statskyrkan	Georg Stjernstedt	sv	!hr	
 57268	Oliver Cromwell and the Rule of the Puritans in England	C. H. Firth		bh	5
-40461	Indian Home Rule	Mahatma Gandhi		hqr	
 22600	How to Write Clearly: Rules and Exercises on English Composition	Edwin Abbott Abbott			
 14976	Mob Rule in New Orleans	Ida B. Wells-Barnett		h	
 33716	Manners and Rules of Good Society; Or, Solecisms to be Avoided				
@@ -158,15 +157,15 @@ lets-read/c514f9ae-12f7-4504-9f6f-8dc34a6e7d86	The Torch of Mango	Let’s Read		
 20214	Instruction for Using a Slide Rule	W. Stanley		+m	4
 29710	Ireland as it is, and as it would be under Home Rule	Robert John Buckley		h	
 10627	Beacon Lights of History, Volume 08: Great Rulers	John Lord		h	
-46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		h	
+46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		hI	
 43930	The Cat: Its Natural History; Domestic Varieties; Management and Treatment	Philip M. Rule		n	
 14518	Handbook of Home Rule: Being Articles on the Irish Question			h	
 56312	Rules and Examples of Perspective proper for Painters and Architects, etc.	Andrea Pozzo		j	20
-31572	Rulers of India: Akbar	G. B. Malleson		bh	
+31572	Rulers of India: Akbar	G. B. Malleson		bhI	
 47126	Why We Punctuate; or, Reason Versus Rule in the Use of Marks	William Livingston Klein			
 38000	Bridge; its Principles and Rules of Play	J. B. Elwell			
-31226	Rulers of India: Albuquerque	H. Morse Stephens		bhz	
-32125	Rulers of India: Lord Clive	G. B. Malleson		bhz	
+31226	Rulers of India: Albuquerque	H. Morse Stephens		bhIz	
+32125	Rulers of India: Lord Clive	G. B. Malleson		bhIz	
 71188	Rules for compositors and readers at the University Press, Oxford	Oxford University Press			
 43214	Dr. Arne and Rule, Britannia	William Hayman Cummings		bhj	2
 46438	Archery Rules	Charles F. A. Hinrichs			
@@ -175,7 +174,7 @@ lets-read/c514f9ae-12f7-4504-9f6f-8dc34a6e7d86	The Torch of Mango	Let’s Read		
 15086	The Framework of Home Rule	Erskine Childers		h	
 38340	Rules and Practice for Adjusting Watches	Walter J. Kleinlein			
 38570	When a Cobbler Ruled the King	Augusta Huiell Seaman		+ch	
-35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bh	
+35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bhI	
 70024	The old man's guide to health and longer life: With rules for diet, exercise, and physic; for preserving a…	John Hill			
 13998	Ireland and the Home Rule Movement	Michael McDonnell		h	
 38380	The Two Tests: The Supernatural Claims of Christianity Tried by Two of Its Own Rules	Lionel Lisle		hqr	
@@ -231,7 +230,7 @@ lets-read/c514f9ae-12f7-4504-9f6f-8dc34a6e7d86	The Torch of Mango	Let’s Read		
 47467	Lingam: Zwölf asiatische Novellen	Max Dauthendey	de	fvy	
 43361	Die acht Gesichter am Biwasee: Japanische Liebesgeschichten	Max Dauthendey	de	ly	
 52707	Marie-Louise et la cour d'Autriche entre les deux abdications (1814-1815)	Claude-François Méneval	fr	bh	
-24266	Das Schönste von Max Dauthendey	Max Dauthendey	de	!lo	
+24266	Das Schönste von Max Dauthendey	Max Dauthendey	de	!Ilo	
 47207	Plaisirs d'auto	Michel Corday	fr	+	
 64355	Von den Gärten der Erde: Ein Buch der tiefen Stille	Elisabeth Dauthendey	de		
 74448	Le voyage immobile, suivi d'autres histoires singulières	Maurice Renard	fr	xy	

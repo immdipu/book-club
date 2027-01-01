@@ -193,7 +193,7 @@
 75042	Kaarina Maununtytär: Torimyymälästä valtaistuimelle	Bertha Witt	fi	!h	
 36606	The Ruby Sword: A Romance of Baluchistan	Bertram Mitford		+ah	
 78552	Bertha's engagement	Ann S. Stephens			
-36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ah	
+36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ahI	
 36623	Dorrien of Cranston	Bertram Mitford			
 72595	Auf der Heidecksburg	Berthold Rein	de	hj	
 33164	Joseph in the Snow, and The Clockmaker. In Three Volumes. Vol. III.	Berthold Auerbach			
@@ -244,7 +244,7 @@
 36678	The Puddleford Papers; Or, Humors of the West	Henry Hiram Riley		u	
 78322	Round the year in Pudding Lane	Sarah Addington			3
 14346	An Historical Relation of the Island Ceylon in the East Indies	Robert Knox		ht	
-19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		n	9
+19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		In	9
 13552	Ceylon; an Account of the Island Physical, Historical, and	James Emerson Tennent		hnt	2
 57399	Village Folk-Tales of Ceylon, Volume 2 (of 3)			fv	
 13325	Sketches of the Natural History of Ceylon	James Emerson Tennent		ns	2
@@ -252,13 +252,13 @@
 56614	Village Folk-Tales of Ceylon, Volume 1 (of 3)			fv	
 51621	Sinhalese Folklore Notes, Ceylon	Arthur A. Perera		fv	
 3231	The Rifle and the Hound in Ceylon	Samuel White Baker		abnt	
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 56488	The Wild Elephant and the Method of Capturing and Taming it in Ceylon	James Emerson Tennent		hns	
 2036	Eight Years' Wanderings in Ceylon	Samuel White Baker		at	
 44408	Narrative of the Operations of a Detachment in an Expedition to Candy, in the Island of Ceylon, in the Year…	Arthur Johnston		hz	
-72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		t	11
+72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		It	11
 78841	Fünfundzwanzig Jahre Ceylon: Erlebnisse und Abenteuer im Tropenparadies	John Hagenbeck	de		14
-77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr		
+77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr	I	
 65007	U.S. Marine Operations in Korea, 1950-1953, Volume 1 (of 5)	Lynn Montross and others		!hz	13
 62365	The History of Lynn, Vol. 1 [of 2]	William Richards		h	
 3322	East Lynne	Henry Wood		+	

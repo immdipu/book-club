@@ -41,7 +41,7 @@
 26384	Separation and Service; or, Thoughts on Numbers VI, VII.	James Hudson Taylor		r	
 47116	"Their Majesties' Servants." Annals of the English Stage (Volume 1 of 3)	Dr. Doran		dhj	
 72720	Thoughts of the servant of God, Thérèse of the Child Jesus: The little flower of Jesus, Carmelite of the…	de Lisieux Thérèse		qr	6
-59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hz	2
+59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hIz	2
 995	Ballads of a Bohemian	Robert W. Service		+!o	
 34217	The Life and Public Services of James A. Garfield	E. E. Brown		bh	
 48823	Spies and Secret Service	Hamil Grant		hz	
@@ -114,7 +114,7 @@
 44109	The Son of a Servant	August Strindberg		b	
 48993	Crater Lake National Park, Oregon (1938)	United States. National Park Service		hnt	2
 43042	The Expert Maid-Servant	Christine Terhune Herrick			
-21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		a	
+21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		aI	
 53191	William Jennings Bryan: A Concise But Complete Story of His Life and Services	Harvey Ellsworth Newbranch		bh	
 39641	Georgina's Service Stars	Annie F. Johnston		chz	
 16992	On the King's Service: Inward Glimpses of Men at Arms	Innes Logan		hz	
@@ -122,7 +122,7 @@
 12529	Quiet Talks on Service	S. D. Gordon		+r	
 33834	Air Service Boys Over the Rhine; Or, Fighting Above the Clouds	Charles Amory Beach		+ahz	
 38166	Mémoires pour servir à l'Histoire de France sous Napoléon, Tome 1/2	Gaspard Gourgaud	fr	bhz	
-55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hz	
+55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hIz	
 51675	Yosemite National Park, California	United States. National Park Service		nt	4
 10728	Christie, the King's Servant	O. F. Walton		+r	
 63056	Home Canning of Meat and Poultry	United States. Agricultural Research Service. Consumer and Food Economics Research Division		k	
@@ -202,7 +202,7 @@
 32998	The romance of the red triangle: the story of the coming of the red triangle and the service rendered by the…	Arthur K. Yapp		hz	2
 63395	Freezing Combination Main Dishes	United States. Agricultural Research Service. Human Nutrition Research Division		k	
 48822	Three years in the service: A record of the doings of the 11th Reg. Missouri Vols.	D. McCall		bhz	
-74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ah	
+74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ahI	
 70277	Med Service	Murray Leinster		!x	
 25522	Freedom In Service	F. J. C. Hearnshaw		hz	
 14429	Heroes of the Great Conflict; Life and Services of William Farrar	James Harrison Wilson		bhz	
@@ -278,7 +278,7 @@
 74336	For the defence of Canada	Canada. Military Service Council		hz	
 63006	By-ways on Service: Notes from an Australian Journal	Hector Dinning		bhz	
 61104	George Washington Carver National Monument Junior Ranger Activity Book: The Scientist	United States. National Park Service		cns	
-57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hz	
+57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hIz	
 59761	Natural Bridges National Monument (1954)	United States. National Park Service		st	
 72422	For service rendered	Jesse F. Bone		!x	
 21792	Mémoires du duc de Rovigo, pour servir à l'histoire de l'empereur Napoléon, Tome 4	Anne-Jean-Marie-René Savary	fr	bh	
@@ -449,7 +449,7 @@
 4199	Diary of Samuel Pepys — Complete 1669 N.S.	Samuel Pepys		bh	
 23507	A short history of Pittsburgh : 1758-1908	Samuel Harden Church		hz	
 2575	Confessions of an Inquiring Spirit and Some Miscellaneous Pieces	Samuel Taylor Coleridge		qr	
-10946	Three Frenchmen in Bengal	Samuel Charles Hill		hz	
+10946	Three Frenchmen in Bengal	Samuel Charles Hill		hIz	
 43995	Peter Parley's Visit to London, During the Coronation of Queen Victoria	Samuel G. Goodrich		ch	
 44326	Wanted: A Husband. A Novel	Samuel Hopkins Adams		!	
 26952	Eric	S. B. C. Samuels		ac	
@@ -684,7 +684,7 @@
 72796	Jack Heaton, wireless operator	A. Frederick Collins		a	2
 71749	History of the United Co-operative Baking Society Ltd.: A fifty years' record 1869–1919	William Reid		hi	11
 43687	Theophano: Oper in drei Aufzügen	Paul Graener and Otto Anthes	de	+dh	
-72361	The Indian operation of couching for cataract	Robert Henry Elliot		h	3
+72361	The Indian operation of couching for cataract	Robert Henry Elliot		hI	3
 63227	Flytraps and Their Operation [1930]	F. C. Bishopp		!s	
 46773	Pietro Mascagni, con nota delle opere e ritratto	Giannotto Bastianelli	it	bj	
 57460	The genetic and the operative evidence relating to secondary sexual characters	Thomas Hunt Morgan		s	

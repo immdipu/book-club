@@ -257,7 +257,7 @@ lets-read/90d98cd0-9925-4dbc-8f0b-371b1b3e7665	Mum Said	Let’s Read		+A		https:
 17338	Doña Luz	Juan Valera	es		
 27255	O Marquez de Pombal á luz da Philosophia	Angelina Vidal	pt	hq	
 27498	Dôr e Luz	Acúrcio Correia da Silva	pt	o	
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
+16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhIz	6
 28145	Attack: An Infantry Subaltern's Impression of July 1st, 1916	Edward G. D. Liveing		!bhz	
 73476	The subaltern	G. R. Gleig		hz	
 27869	A Theodicy, or, Vindication of the Divine Glory	Albert Taylor Bledsoe		qr	

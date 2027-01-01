@@ -43,7 +43,7 @@ lets-read/edd7f425-d804-4832-887e-4eadb6bbc73f	Dad’s Boots	Let’s Read		+A		h
 20733	Critical Miscellanies (Vol. 1 of 3), Essay 1: Robespierre	John Morley		bh	
 24553	Critical Miscellanies (Vol. 2 of 3), Essay 4: Joseph de Maistre	John Morley		hqr	
 29076	Critical Miscellanies (Vol. 3 of 3), Essay 1: On Popular Culture	John Morley			
-10956	Indian speeches (1907-1909)	John Morley		h	
+10956	Indian speeches (1907-1909)	John Morley		hI	
 72776	Flowers and their friends	Margaret Warner Morley		cs	6
 12922	Burke	John Morley		bhq	
 24492	Critical Miscellanies (Vol. 2 of 3), Essay 3: Condorcet	John Morley		bhq	

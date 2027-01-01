@@ -243,7 +243,7 @@
 78195	Household words, No. 25, September 14, 1850: A weekly journal				
 56992	Stephen H. Branch's Alligator, Vol. 1 no. 14, July 24, 1858	Stephen H. Branch		eu	
 60552	The Kensington Gazette, No. 2, December 14, 1853			h	
-7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fv	
+7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fIv	
 50414	Right End Emerson	Ralph Henry Barbour		+c	
 37775	Etidorhpa; or, The End of Earth.	John Uri Lloyd		x	2
 44318	The History of Rome, Books 37 to the End	Livy		h	

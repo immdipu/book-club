@@ -237,7 +237,7 @@ lets-read/300a341f-b5d5-4f6a-ad8b-044ac0c87910	The Girl Who Could Not Stop Laugh
 54591	An English girl in Japan	Ella M. Hart Bennett		t	2
 45236	The Camp Fire Girls in Glorious France	Margaret Vandercook		!ch	
 53281	The Child of the Moat: A Story for Girls. 1557 A.D.	I. B. Stoughton Holborn		+ach	
-14087	The Jungle Girl	Gordon Casserly		a	
+14087	The Jungle Girl	Gordon Casserly		aI	
 38030	The Girl Scouts at Camp Comalong; Or, Peg of Tamarack Hills	Lilian Garis		+ac	
 19310	Happy Pollyooly: The Rich Little Poor Girl	Edgar Jepson		+acu	
 38019	An Oregon Girl: A Tale of American Life in the New West	Alfred Ernest Rice		l	

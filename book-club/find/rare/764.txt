@@ -74,8 +74,8 @@ lets-read/528a94a7-6e36-4c69-9129-f8e5b7363f0c	Dive!	Let’s Read		+A		https://s
 25077	Castellinaria, and Other Sicilian Diversions	Henry Festing Jones		t	
 15794	Plum Pudding: Of Divers Ingredients, Discreetly Blended & Seasoned	Christopher Morley		!	
 24652	Diversions in Sicily	Henry Festing Jones		t	
-27629	Captain Desmond, V.C.	Maud Diver		+ah	
-15704	Far to seek: A romance of England and India	Maud Diver		l	
+27629	Captain Desmond, V.C.	Maud Diver		+ahI	
+15704	Far to seek: A romance of England and India	Maud Diver		Il	
 52667	The Ingenious and Diverting Letters of the Lady ---- Travels into Spain	Madame d' Aulnoy		t	
 61921	Viaggj del Capitano Lemuel Gulliver in Diversi Paesi Lontani	Jonathan Swift	it	ax	
 67190	The Asbestos Society of Sinners: detailing the diversions of Dives and others on the playground of Pluto, with…	Lawrence Daniel Fogg		fuv	
@@ -84,7 +84,7 @@ lets-read/528a94a7-6e36-4c69-9129-f8e5b7363f0c	Dive!	Let’s Read		+A		https://s
 73763	Dave Fearless after a sunken treasure: or, The rival ocean divers	Roy Rockwood		+ac	
 65111	Œuvres de jeunesse inédites. II: 1839-1842. Œuvres diverses.—Novembre.	Gustave Flaubert	fr		
 3111	Certain Diversities of American Life	Charles Dudley Warner		h	
-20238	The great amulet	Maud Diver		l	
+20238	The great amulet	Maud Diver		Il	
 76085	Rival ocean divers: or, The search for a sunken treasure	Roy Rockwood		+ac	
 60634	Divertidas aventuras del nieto de Juan Moreira	Roberto Jorge Payró	es	a	
 71053	Paraboles et diversions	Pierre Mille	fr	fv	
@@ -103,7 +103,7 @@ lets-read/528a94a7-6e36-4c69-9129-f8e5b7363f0c	Dive!	Let’s Read		+A		https://s
 36724	Dutch the Diver; Or, A Man's Mistake	George Manville Fenn		+a	
 76811	Crash dive	Claude C. Vickrey		!ay	
 69605	Fantasques: Petits poèmes de propos divers	Auguste Gilbert de Voisins	fr	o	
-78836	Awakening: A study in possibilities	Maud Diver		l	
+78836	Awakening: A study in possibilities	Maud Diver		Il	
 56803	Physical Amusements and Diverting Experiments	Giuseppe Pinetti		s	
 78882	Unconquered: A romance	Maud Diver		l	
 19954	L'amie rustique et autres vers divers	François Bérenger de La Tour d'Albenas	fr	+o	

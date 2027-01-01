@@ -208,7 +208,7 @@ lets-read/d99fa760-2764-42c1-9041-2ed44f035e6e	Nita’s Beautiful Bag	Let’s Re
 23034	Captain Canot; Or, Twenty Years of an African Slaver	Theodore Canot and Brantz Mayer		abh	
 37887	Mexico, Aztec, Spanish and Republican, Vol. 1 of 2	Brantz Mayer		h	2
 49538	Mexico, Aztec, Spanish and Republican, Vol. 2 of 2	Brantz Mayer		h	27
-40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hu	
+40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hIu	
 18907	Holidays at the Grange; or, A Week's Delight	Emily Mayer Higgins		cy	
 33568	History of the War Between Mexico and the United States, with a Preliminary View of its Origin, Volume 1	Brantz Mayer		hz	
 32089	Memoir of Jared Sparks, LL.D.	Brantz Mayer		bh	
@@ -216,7 +216,7 @@ lets-read/d99fa760-2764-42c1-9041-2ed44f035e6e	Nita’s Beautiful Bag	Let’s Re
 31930	The Song of the Wolf	Frank Mayer			
 32454	Calvert and Penn	Brantz Mayer		h	
 69127	Bromoil printing and bromoil transfer	Emil Mayer		j	
-70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	h	12
+70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	hI	12
 71400	Trapping wild animals in Malay jungles	Charles Mayer		abt	2
 69141	On adipocire, and its formation	Charles Mayer Wetherill		s	
 14976	Mob Rule in New Orleans	Ida B. Wells-Barnett		h	

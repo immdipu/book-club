@@ -130,7 +130,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 78508	The hand of power	Edgar Wallace			
 37109	Health Through Will Power	James J. Walsh		p	
 30810	The Wolf Patrol: A Tale of Baden-Powell's Boy Scouts	John Finnemore		+ach	
-19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a	
+19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+aI	
 17971	The Abolition Of Slavery The Right Of The Government Under The War Power			hz	
 22057	Kid Wolf of Texas	Paul S. Powers		+!a	
 71951	Brothers in arms	E. Alexander Powell		!h	
@@ -142,7 +142,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 67866	The Wolf-Men: A Tale of Amazing Adventure in the Under-World	David Franklin Powell		ax	
 26788	Brown William, The Power of the Harp, and Other Ballads			+fov	
 63077	How To Build A 20-Foot Bi-Plane Glider	Alfred Powell Morgan		!	7
-37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hi	
+37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hiI	
 29650	The Greater Power	Harold Bindloss			
 62492	The art of natural sleep: with definite directions for the wholesome cure of sleeplessness : illustrated by…	Lyman P. Powell		pr	
 21431	Mary Powell & Deborah's Diary	Anne Manning		h	
@@ -205,7 +205,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 75603	The works of Thomas Middleton, Volume 1 (of 5)	Thomas Middleton and others			
 22234	Aunt Jo's scrap-bag, Volume 5: Jimmy's cruise in the Pinafore, etc.	Louisa May Alcott		cy	
 40729	"Old Scrooge": A Christmas Carol in Five Staves.	Charles Augustus Scott and Charles Dickens		+d	
-42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h	3
+42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		hI	3
 9939	Woman's Institute Library of Cookery. Volume 5: Fruit and Fruit Desserts; Canning and Drying; Jelly Making…	Woman's Institute of Domestic Arts and Sciences		k	3
 48734	Les Misérables, v. 4/5: The Idyll and the Epic	Victor Hugo		h	
 3449	Supplemental Nights to the Book of the Thousand and One Nights — Volume 5 (of 6)			afv	
@@ -331,7 +331,6 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 76805	Life of George Washington, volume 2 of 5	Washington Irving		bhz	
 31775	Si Klegg, Book 5	John McElroy		+hu	2
 58358	Cassell's History of England, Vol. 5 (of 8)			hz	
-7377	Five Lectures on Reincarnation	Swami Abhedananda		qr	
 47885	Birds and Nature, Vol. 12 No. 5 [December 1902]			no	
 75604	The works of Thomas Middleton, Volume 2 (of 5)	Thomas Middleton and others			
 20844	Critical Miscellanies (Vol. 3 of 3), Essay 5: On Pattison's Memoirs	John Morley		b	
@@ -434,7 +433,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 21898	St. Nicholas Magazine for Boys and Girls, Vol. 5, July 1878, No. 9			ach	2
 24089	The Five Jars	M. R. James		+x	
 21231	Penelope and the Others: Story of Five Country Children	Amy Walton		c	
-39821	From the Five Rivers	Flora Annie Webster Steel			
+39821	From the Five Rivers	Flora Annie Webster Steel		I	
 49203	"My Visit to Tolstoy": Five Discourses	Joseph Krauskopf		bqr	
 65519	The Escape; Or, A Leap For Freedom: A Drama, in Five Acts	William Wells Brown		+d	
 39328	Histoire de la Littérature Anglaise (Volume 1 de 5)	Hippolyte Taine	fr	h	
@@ -461,6 +460,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 13829	The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 475, February 5, 1831				
 32122	The Scrap Book, Volume 1, No. 5			o	
 49062	Passeggiate per l'Italia, vol. 5	Ferdinand Gregorovius	it	ht	
+53817	The Goddess of Reason: A Drama in Five Acts	Mary Johnston		+dh	
 67375	Jackson's Gymnastics for the Fingers and Wrist	Edwin Ward Jackson		j	
 16831	The Improvement of Human Reason	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv	
 64786	The Kashf al-mahjúb: The oldest Persian treatise on Súfiism	‘Ali ibn ‘Usman Hujviri		r	
@@ -468,7 +468,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 34572	The Awakening of the Soul	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv	
 70889	Travels of an Arab merchant in Soudan (the Black Kingdoms of Central Africa)	Muḥammad ibn ʻUmar Tūnisī		bht	
 63635	Translation of the Life of Omar ibn Said: Manuscript No. 1	Omar ibn Said		+bhr	
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 58063	Voyage en Espagne d'un Ambassadeur Marocain (1690-1691)	Muhammad ibn Abd al-Wahhab Wazir al-Ghassani	fr	ht	
 73844	The history of the seal of the United States	Gaillard Hunt		hj	2
 51761	The Turks and Europe	Gaston Gaillard		h	
@@ -482,7 +482,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 1674	The Narrative of Sojourner Truth	Olive Gilbert and Sojourner Truth		bhr	
 55849	Truth [Vérité]	Émile Zola		e	
 45068	The Truth About Jesus : Is He a Myth?	M. M. Mangasarian		fhqrv	9
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		hI	
 50788	The Truth About German Atrocities			hz	
 42460	The Truth of Christianity	W. H. Turton		qr	
 43916	Nothing But the Truth	Frederic Stewart Isham		+lu	
@@ -542,7 +542,7 @@ lets-read/edfd4976-77ad-45fb-84f4-ce7561b3f203	Chiu's Power	Let’s Read		+A		ht
 39771	Studies in modern music, second series: Frederick Chopin, Antonin Dvořák, Johannes Brahms	W. H. Hadow		j	
 65420	Isabeau de Bavière, reine de France. La jeunesse, 1370-1405	Marcel Thibault	fr	bh	
 50813	Thibaut und Savigny		de	h	
-3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		t	3
+3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		It	3
 74962	Les missionnaires français au Thibet	Henri d' Orléans	fr	h	
 26727	The Political History of England - Vol XI	George C. Brodrick and John Knight Fotheringham		h	
 54884	The Tragedy of Fotheringay	Mary Monica Maxwell-Scott		h	2

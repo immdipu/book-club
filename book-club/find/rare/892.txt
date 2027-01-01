@@ -101,7 +101,7 @@ lets-read/656a4238-847a-4070-be03-69ea1e9a1c90	Christmas in PNG	Let’s Read		+A
 78262	Giants' bread: A novel of romance and suspense	Agatha Christie		!	
 60758	History of the Church of Jesus Christ of Latter-day Saints, Volume 6	Church of Jesus Christ of Latter-day Saints and others		h	
 47192	History of the Church of Jesus Christ of Latter-day Saints, Volume 2	Church of Jesus Christ of Latter-day Saints and Joseph Smith		h	
-47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hr	2
+47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hIr	2
 40056	Yule Logs: Longmans' Christmas Annual for 1898			ay	11
 46986	The Christ: A Critical Review and Analysis of the Evidences of His Existence	John E. Remsburg		hqr	
 7979	Jean-Christophe, Volume I	Romain Rolland			
@@ -155,7 +155,7 @@ lets-read/656a4238-847a-4070-be03-69ea1e9a1c90	Christmas in PNG	Let’s Read		+A
 38128	Memoirs of Leonora Christina, Daughter of Christian IV. of Denmark	Leonora Christina Ulfeldt		bh	
 4114	Christopher Columbus and the New World of His Discovery — Volume 7	Filson Young		h	
 12974	Christmas Entertainments	Alice Maude Kellogg		+cd	
-10667	Snake and Sword: A Novel	Percival Christopher Wren			
+10667	Snake and Sword: A Novel	Percival Christopher Wren		I	
 71757	Waves and ripples in water, air, and æther: Being a course of Christmas lectures delivered at the Royal…	J. A. Fleming		s	18
 4611	Where No Fear Was: A Book About Fear	Arthur Christopher Benson		pq	
 40460	Hurlbut's Life of Christ For Young and Old	Jesse Lyman Hurlbut		+cr	16
@@ -197,7 +197,7 @@ lets-read/656a4238-847a-4070-be03-69ea1e9a1c90	Christmas in PNG	Let’s Read		+A
 33291	Pitching in a Pinch; or, Baseball from the Inside	Christy Mathewson		b	
 42622	The book of Christmas: descriptive of the customs, ceremonies, traditions, superstitions, fun, feeling, and…	Thomas K. Hervey		hr	4
 14535	A Christmas Sermon	Robert Louis Stevenson		q	
-27270	India's Problem, Krishna or Christ	John P. Jones		hr	
+27270	India's Problem, Krishna or Christ	John P. Jones		hIr	
 4614	From a College Window	Arthur Christopher Benson			
 51957	Tales from a Rolltop Desk	Christopher Morley		+!uy	
 53985	The Celtic Christianity of Cornwall: Divers Sketches and Studies	Thomas Taylor		h	
@@ -411,8 +411,8 @@ lets-read/656a4238-847a-4070-be03-69ea1e9a1c90	Christmas in PNG	Let’s Read		+A
 52246	Boswell the Biographer	George Mallory		b	
 36099	A Cadet's Honor: Mark Mallory's Heroism	Upton Sinclair		+!a	
 49924	The Elm-tree on the Mall	Anatole France		r	
-31572	Rulers of India: Akbar	G. B. Malleson		bh	
-32125	Rulers of India: Lord Clive	G. B. Malleson		bhz	
+31572	Rulers of India: Akbar	G. B. Malleson		bhI	
+32125	Rulers of India: Lord Clive	G. B. Malleson		bhIz	
 30823	Memoirs of Life and Literature	W. H. Mallock		b	
 27261	Fantazius Mallare: A Mysterious Oath	Ben Hecht		!w	3
 71743	Wanderings in London, Piccadilly, Mayfair, and Pall Mall	E. Beresford Chancellor		ht	11
@@ -445,7 +445,7 @@ lets-read/656a4238-847a-4070-be03-69ea1e9a1c90	Christmas in PNG	Let’s Read		+A
 42536	Yonder	E. H. Young		+	
 1202	Tales of Unrest	Joseph Conrad		+y	
 41566	Curiosities of Superstition, and Sketches of Some Unrevealed Religions	W. H. Davenport Adams		fhr	
-16444	Indian Unrest	Valentine Chirol		h	
+16444	Indian Unrest	Valentine Chirol		hI	
 8873	The Isle of Unrest	Henry Seton Merriman		+l	
 33085	The Admirable Bashville; Or, Constancy Unrewarded	Bernard Shaw		d	
 57017	The heritage of unrest	Gwendolen Overton			

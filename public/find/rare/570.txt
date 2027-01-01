@@ -595,7 +595,7 @@ lets-read/f5bfc9a7-53a4-4b15-b749-50049fea95ca	Iagia Takes the Lead	Let’s Read
 14603	Chambers's Edinburgh Journal, No. 420				
 56111	The Girl's Own Paper, Vol. XX, No. 989, December 10, 1898			+h	6
 11886	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 538, March 17, 1832			hjo	
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 56567	Samling af Swenska Ordspråk	Lars Rhodin	sv	+fv	
 36319	De drooglegging der Zuiderzee. Het plan J. Ulehake contra het plan C. Lely	J. Ulehake	nl	i	
 47853	Rimpisuon usvapatsas: Seikkailukertomus Pohjan periltä	A. E. Ingman	fi	afv	

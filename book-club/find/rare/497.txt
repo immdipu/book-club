@@ -20,7 +20,7 @@ lets-read/3160d134-c501-4612-9906-fa5abc8c8db8	Tra's Red Bean Plant	Let’s Read
 10118	The Folk-lore of Plants	T. F. Thiselton-Dyer		fnv	
 2346	The Adventure of the Bruce-Partington Plans	Arthur Conan Doyle		+e	
 66359	A Journal of the Pilgrims at Plymouth; Mourt's Relation: A Relation or Journal of the English Plantation…			bh	3
-54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh	
+54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dhI	
 68043	Fossil plants, Vol. 1: [A text-book] for students of botany and geology	A. C. Seward		s	24
 14189	Ancient Town-Planning	F. Haverfield		hj	
 43343	The Vegetable Lamb of Tartary: A Curious Fable of the Cotton Plant.	Henry Lee		fhv	
@@ -61,7 +61,7 @@ lets-read/3160d134-c501-4612-9906-fa5abc8c8db8	Tra's Red Bean Plant	Let’s Read
 26554	De vreemde plant	Herman Johan Robbers	nl	+	
 17985	Tom Swift and the visitor from Planet X	Victor Appleton		acx	
 43531	The Vegetable Garden: What, When, and How to Plant			n	
-13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		ht	
+13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		hIt	
 65569	Histology of medicinal plants	William James Mansfield		s	22
 22673	Plantation sketches	Margaret Devereux		bh	
 56039	Lincoln's Plan of Reconstruction	Charles H. McCarthy		h	
@@ -101,7 +101,7 @@ lets-read/3160d134-c501-4612-9906-fa5abc8c8db8	Tra's Red Bean Plant	Let’s Read
 41570	The Asteroids; Or Minor Planets Between Mars and Jupiter.	Daniel Kirkwood		s	
 27981	The Plant Hunters: Adventures Among the Himalaya Mountains	Mayne Reid		a	
 22104	The Acorn-Planter	Jack London		+d	
-58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		n	
+58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		In	
 44950	Plane and Plank; or, The Mishaps of a Mechanic	Oliver Optic		+c	
 70189	The sensitive plant	Percy Bysshe Shelley		o	
 42987	Nightmare Planet	Murray Leinster		!ax	
@@ -317,7 +317,7 @@ lets-read/3160d134-c501-4612-9906-fa5abc8c8db8	Tra's Red Bean Plant	Let’s Read
 41582	John Brown, Soldier of Fortune: A Critique	Hill Peebles Wilson		bh	
 17427	President Wilson's Addresses	Woodrow Wilson		h	
 39407	Kentucky in American Letters, 1784-1912. Vol. 2 of 2	John Wilson Townsend		!	
-53093	The Defence of Lucknow	T. F. Wilson		hz	
+53093	The Defence of Lucknow	T. F. Wilson		hIz	
 42641	Friends	Wilfrid Wilson Gibson		!o	
 27688	A Hundred Years by Post: A Jubilee Retrospect	James Wilson Hyde		h	
 6841	Mosaics of Grecian History	Marcius Willson and Robert Pierpont Wilson		h	
@@ -366,7 +366,7 @@ lets-read/3160d134-c501-4612-9906-fa5abc8c8db8	Tra's Red Bean Plant	Let’s Read
 39759	Wilson's Tales of the Borders and of Scotland, Volume 18			fhvy	
 33400	The Book of Susan: A Novel	Lee Wilson Dodd			
 59955	Blue-beard: A Contribution to History and Folk-lore	Thomas Wilson		bfhv	
-35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bh	
+35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bhI	
 7181	The Bushman — Life in a New Country	Edward Wilson Landor		ht	
 56349	Goodbird the Indian: His Story	Edward Goodbird and Gilbert Livingstone Wilson		+bhr	
 33232	Bert Wilson at Panama	J. W. Duffield		+a	

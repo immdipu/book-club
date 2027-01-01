@@ -2,7 +2,7 @@
 40336	The Agrarian Problem in the Sixteenth Century	R. H. Tawney		!h	7
 16751	McGuffey's Sixth Eclectic Reader	William Holmes McGuffey			
 65717	The Age of Justinian and Theodora: A History of the Sixth Century A.D., Volume 2 (of 2)	William Gordon Holmes		h	
-38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			ht	
+38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			hIt	
 43868	Introduction to the Literature of Europe in the Fifteenth, Sixteenth, and Seventeenth Centuries, Vol. 1	Henry Hallam		h	
 17921	Manual of Surgery Volume First: General Surgery. Sixth Edition.	Alexis Thomson and Alexander Miles			5
 40858	History of the Reformation in the Sixteenth Century, Volume 1	J. H. Merle d'Aubigné		h	
@@ -12,7 +12,7 @@
 45426	English Illustration 'The Sixties': 1855-70	Gleeson White		hj	14
 40346	The Spanish brothers: A tale of the sixteenth century	Deborah Alcock		ah	
 45920	Very woman (Sixtine): a cerebral novel	Remy de Gourmont			
-14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh	
+14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bhI	
 42025	Europe in the Sixteenth Century, 1494-1598, Fifth Edition	A. H. Johnson		h	6
 40369	The Silent Readers: Sixth Reader	William Dodge Lewis and others		!c	
 50656	The Conspiracy of Gianluigi Fieschi, or, Genoa in the sixteenth century.	Emanuele Celesia		h	
@@ -106,7 +106,7 @@
 16969	Dick and Brownie	Mabel Quiller-Couch		+c	
 23217	The Roll-Call Of The Reef	Arthur Quiller-Couch		+w	
 16194	Corporal Sam and Other Stories	Arthur Quiller-Couch		hy	
-72361	The Indian operation of couching for cataract	Robert Henry Elliot		h	3
+72361	The Indian operation of couching for cataract	Robert Henry Elliot		hI	3
 64258	The Mean-Wells	Mabel Quiller-Couch		+c	
 23647	Shining Ferry	Arthur Quiller-Couch		+	
 20612	Fort Amity	Arthur Quiller-Couch		h	

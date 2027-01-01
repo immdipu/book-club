@@ -63,7 +63,7 @@ lets-read/485fa27b-712a-4488-9ed2-4de2daacef2c	Lory Dory	Let’s Read		+A		https
 53973	Max Butziwackel der Ameisenkaiser: Ein Buch für Kinder und große Leute	Vamba	de	+c	
 56011	Ein Sommer im Orient	Alexander Warsberg	de	t	
 32100	Melusine: Ein Liebesroman	Jakob Wassermann	de	+l	
-56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hj	3
+56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hIj	3
 48205	Im Land des Lichts: Ein Streifzug durch Kabylie und Wüste	Thea Wolf	de	t	4
 6499	Die Verschwörung des Fiesco zu Genua: Ein republikanisches Trauerspiel	Friedrich Schiller	de	d	
 61354	Die fünf Waldstädte: Ein Buch für Menschen, die jung sind	Paul Keller	de	+c	3
@@ -230,7 +230,7 @@ lets-read/485fa27b-712a-4488-9ed2-4de2daacef2c	Lory Dory	Let’s Read		+A		https
 77688	Battles of the nineteenth century, vol. 1 of 7	Archibald Forbes and others			21
 38373	Liberty in the Nineteenth Century	Frederic May Holland		hq	
 71884	The great masters of Russian literature in the nineteenth century	Ernest Dupuy			
-14294	New Ideas in India During the Nineteenth Century	John Morrison		h	
+14294	New Ideas in India During the Nineteenth Century	John Morrison		hI	
 46013	Famous American Belles of the Nineteenth Century	Virginia Tatnall Peacock		bh	
 6756	Little Memoirs of the Nineteenth Century	George Paston		bhj	
 60290	The Nineteenth and Their Times	J. Biddulph		hz	
@@ -333,7 +333,7 @@ lets-read/485fa27b-712a-4488-9ed2-4de2daacef2c	Lory Dory	Let’s Read		+A		https
 15150	La maison de la courtisane: Nouveaux Poèmes	Oscar Wilde	fr	+o	
 25949	Le nouveau dictionnaire complet du jargon de l'argot	Arthur Halbert	fr		
 21221	Conversion des Sauvages qui ont esté baptizés en la Nouvelle France, cette année 1610	Marc Lescarbot	fr	h	
-63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	y	
+63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	Iy	
 17736	La Vita Nuova (La Vie Nouvelle)	Dante Alighieri	fr	loq	
 30484	Nouveau voyage en France		fr	act	2
 73832	Nouveaux contes de Noël	Paul Arène	fr	uy	

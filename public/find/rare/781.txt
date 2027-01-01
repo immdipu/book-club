@@ -131,7 +131,7 @@ lets-read/f69c1dce-03eb-4dd1-bd7a-3130edf76779	Hello	Let’s Read		+A		https://s
 10908	Manual for Noncommissioned Officers and Privates of Infantry of the Army of the United States, 1917	United States. War Department		hz	
 65250	Recipes Used in the Cooking Schools, U. S. Army	United States. Army		+hk	
 35139	Manual for Noncommissioned Officers and Privates of Cavalry of the Army	United States. War Department		h	3
-47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhz	
+47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhIz	
 43515	Visual Signaling	United States. Army. Signal Corps		hz	
 49037	Health Service Support in a Nuclear, Biological, and Chemical Environment	United States. Department of the Army		hz	2
 52696	Joffre and His Army	Charles Dawbarn		hz	
@@ -197,7 +197,7 @@ lets-read/f69c1dce-03eb-4dd1-bd7a-3130edf76779	Hello	Let’s Read		+A		https://s
 29583	Shoulder-Straps: A Novel of New York and the Army, 1862	Henry Morford		h	
 68120	Army Pulse Radiation Facility	U.S. Army Ballistic Research Laboratory		s	2
 55957	A Study of Army Camp Life during American Revolution	Mary Hazel Snuff		hz	
-52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hz	
+52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hIz	
 78811	War medals of the British Army, and how they were won	Thomas Carter			7
 60182	A Young Macedonian in the Army of Alexander the Great	Alfred John Church		ah	
 32073	The Regular Brigade of the Fourteenth Army Corps, the Army of the Cumberland, in the Battle of Stone River, or…	Frederick Phisterer		hz	

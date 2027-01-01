@@ -14,7 +14,7 @@
 43317	Lord Lyons: A Record of British Diplomacy, Vol. 1 of 2	Thomas Wodehouse Legh Newton		bh	
 46446	Shifts and expedients of camp life, travel & exploration	William Barry Lord and Thomas Baines		at	13
 42817	Lord Randolph Churchill	Winston Churchill		!bh	5
-54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhz	
+54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhIz	
 15233	Authentic Narrative of the Death of Lord Nelson	William Beatty		bhz	
 26031	Memoirs and Correspondence of Admiral Lord de Saumarez, Vol. I	John Ross		bhz	
 26709	Lord, Teach Us To Pray	Andrew Murray		r	
@@ -33,7 +33,7 @@
 14094	The Suppressed Poems of Alfred Lord Tennyson	Alfred Tennyson Tennyson		o	
 41311	Five Plays	Lord Dunsany		+!dfvx	
 38500	The great painters' gospel: pictures representing scenes and incidents in the life of Our Lord Jesus Christ…	Henry Turner Bailey		jr	22
-53424	The Life of Robert, Lord Clive, Vol. 1 (of 3)	John Malcolm		bh	
+53424	The Life of Robert, Lord Clive, Vol. 1 (of 3)	John Malcolm		bhI	
 68034	Memories, by Admiral of the Fleet, Lord Fisher	John Arbuthnot Fisher Fisher		bhz	4
 8129	A Dreamer's Tales	Lord Dunsany		!xy	
 30262	Frederic Lord Leighton: An Illustrated Record of His Life and Work	Ernest Rhys		bj	5
@@ -82,15 +82,15 @@
 9103	Miracles of Our Lord	George MacDonald		r	
 39984	Lord Loveland Discovers America	C. N. Williamson and A. M. Williamson		lu	
 16570	Life of Lord Byron, Vol. 2	Thomas Moore		b	
-53278	Lord Lawrence	Richard Carnac Temple		bh	
+53278	Lord Lawrence	Richard Carnac Temple		bhI	
 72938	Tarzan, lord of the jungle	Edgar Rice Burroughs		a	
 39283	Letters to the Clergy on the Lord's Prayer and the Church	John Ruskin		r	
 10484	Beacon Lights of History, Volume 03: Ancient Achievements	John Lord		h	
-40136	The Mercy of the Lord	Flora Annie Webster Steel		h	
+40136	The Mercy of the Lord	Flora Annie Webster Steel		hI	
 56419	The Young Man and Journalism	Chester Sanders Lord			
 41464	Lords of the World: A story of the fall of Carthage and Corinth	Alfred John Church		ah	
 4482	Lord Ormont and His Aminta — Complete	George Meredith		l	
-32125	Rulers of India: Lord Clive	G. B. Malleson		bhz	
+32125	Rulers of India: Lord Clive	G. B. Malleson		bhIz	
 28080	Œuvres complètes de lord Byron, Tome 02	George Gordon Byron Byron	fr	o	
 16549	Life of Lord Byron, Vol. 4	Thomas Moore		b	
 5713	Tales of War	Lord Dunsany		+!hyz	
@@ -98,7 +98,7 @@
 55648	Lord Palmerston	Anthony Trollope		bh	
 6993	The Lord of the Sea	M. P. Shiel			
 45716	The Life of Our Lord in Simple Language for Little Children			+cr	4
-67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		qr	
+67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		Iqr	
 44143	Lord Lyons: A Record of British Diplomacy, Vol. 2 of 2	Thomas Wodehouse Legh Newton		h	
 10421	The Life of Lord Byron	John Galt		b	
 13227	The Lord of Dynevor: A Tale of the Times of Edward the First	Evelyn Everett-Green		ah	
@@ -110,7 +110,7 @@
 38470	Lord John in New York	C. N. Williamson and A. M. Williamson		el	
 19393	Plays of Near & Far	Lord Dunsany		+!dfvx	
 55329	Young Lord Stranleigh: A Novel	Robert Barr			
-54633	The Life of Robert, Lord Clive, Vol. 2 (of 3)	John Malcolm		bhz	
+54633	The Life of Robert, Lord Clive, Vol. 2 (of 3)	John Malcolm		bhIz	
 25795	Lord Kitchener	G. K. Chesterton		bhz	
 13664	Selections from the Writings of Lord Dunsany	Lord Dunsany		+!dfvx	
 22034	A Narrative of some of the Lord's Dealings with George Müller. Part 2	George Müller		bhr	
@@ -121,7 +121,7 @@
 38452	Lord Chatham, His Early Life and Connections	Archibald Philip Primrose Rosebery		bh	
 10640	Beacon Lights of History, Volume 09: European Statesmen	John Lord		h	
 11055	Lord Dolphin	Harriet A. Cheever		+c	
-39991	The Hosts of the Lord	Flora Annie Webster Steel		h	
+39991	The Hosts of the Lord	Flora Annie Webster Steel		hI	
 16912	The Life of the Right Honourable Horatio Lord Viscount Nelson, Volume 1	James Harrison		bhz	
 32990	A Day with Lord Byron	May Byron		b	4
 27144	Œuvres complètes de lord Byron, Tome 03	George Gordon Byron Byron	fr	o	

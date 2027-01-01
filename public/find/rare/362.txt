@@ -493,7 +493,7 @@ lets-read/73d2eb6d-4169-4b1e-ae46-43e5a7905f48	Tata and Titi	Let’s Read		+A		h
 66852	La nouvelle cuisinière bourgeoise: Plaisirs de la table et soucis du ménage	Franc-Nohain	fr	ku	
 56007	The Sagamore of Saco	Elizabeth Oakes Prince Smith		h	
 17578	Sacountala (1858)	Théophile Gautier	fr	dflv	
-77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr		
+77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr	I	
 22491	Hoe ik een week te Fez doorbracht	Jean Marlys	nl	t	
 53511	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 1	Henryk Sienkiewicz	fi	h	
 53546	Tulella ja miekalla: Kuvaus menneiltä ajoilta. 2	Henryk Sienkiewicz	fi	h	

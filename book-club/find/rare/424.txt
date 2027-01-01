@@ -53,13 +53,13 @@ lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Re
 15158	In Time of Emergency	United States. Office of Civil Defense			5
 47422	A Defence of Virginia	Robert Lewis Dabney		h	
 59209	The Defensive Armour and the Weapons and Engines of War of Mediæval Times, and of the "Renaissance."	R. Coltman Clephan		hz	5
-53093	The Defence of Lucknow	T. F. Wilson		hz	
+53093	The Defence of Lucknow	T. F. Wilson		hIz	
 26923	Emergency Childbirth	United States. Office of Civil Defense and United States. Public Health Service			
 43466	Not Guilty: A Defence of the Bottom Dog	Robert Blatchford		q	
 26946	The Defence of Stonington (Connecticut) Against a British Squadron, August 9th to 12th, 1814	J. Hammond Trumbull		hz	
 3171	In Defence of Harriet Shelley	Mark Twain			
 39893	Defenseless America	Hudson Maxim		hz	4
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		hI	
 50799	The River Motor Boat Boys on the Rio Grande: In Defense of the Rambler	Harry Gordon		+ac	
 50472	The Lone Star Defenders: a chronicle of the Third Texas Cavalry, Ross' Brigade	S. B. Barron		bhz	
 18932	Mental Defectives and Sexual Offenders	New Zealand. Committee of Inquiry into Mental Defectives and Sexual Offenders		p	

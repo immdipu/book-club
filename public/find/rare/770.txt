@@ -6,7 +6,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 46407	Memoirs of the Empress Catherine II.	Empress of Russia Catherine II		bh	
 32475	The Memoirs of the Conquistador Bernal Diaz del Castillo, Vol 2 (of 2)	Bernal Díaz del Castillo		bhz	
 40236	Memoirs of Benjamin Franklin; Written by Himself. [Vol. 2 of 2]	Benjamin Franklin		b	
-53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Emperor of Hindustan Jahangir		bh	
+53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Jahangir		bhI	
 20768	Memories and Studies	William James		pq	
 53967	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. I)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
 26760	Memories of Bethany	John R. Macduff		r	
@@ -64,7 +64,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 69492	Memorials of old Cheshire			h	9
 49175	Memoirs of the Empress Josephine, Vol. 1 of 2	Madame de Rémusat		bh	
 50630	My Memoirs, Vol. IV, 1830 to 1831	Alexandre Dumas		b	
-53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Emperor of Hindustan Jahangir		bh	
+53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Jahangir		bhI	
 26031	Memoirs and Correspondence of Admiral Lord de Saumarez, Vol. I	John Ross		bhz	
 16782	Memoir, Correspondence, and Miscellanies, From the Papers of Thomas Jefferson, Volume 2	Thomas Jefferson		bh	
 61542	Roma nella memoria e nelle immaginazioni del Medio Evo vol. II	Arturo Graf	it	fhv	
@@ -171,7 +171,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 46391	Memoirs of John R. Young, Utah Pioneer, 1847	John R. Young		bh	
 13105	Memoirs of Margaret Fuller Ossoli, Volume I	Margaret Fuller		b	
 5853	Memoirs of General W. T. Sherman, Volume II., Part 4	William T. Sherman		bhz	
-59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hz	2
+59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hIz	2
 76802	O. Henry Memorial Award prize stories of 1927			y	
 39122	Memoirs of a Midget			+	
 54223	Onesimus: Memoirs of a Disciple of St. Paul	Edwin Abbott Abbott		h	
@@ -367,7 +367,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 56454	Hamlet: Drama en cinco actos	William Shakespeare	es	d	
 44640	The World's Greatest Books — Volume 17 — Poetry and Drama			+do	
 22488	The Mirror of Taste, and Dramatic Censor, Vol. I, No. 1, January 1810			d	
-54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh	
+54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dhI	
 22782	The Buddha: A Drama in Five Acts and Four Interludes	Paul Carus		+dr	
 27552	Representative Plays by American Dramatists: 1856-1911: Rip van	Charles Burke		+d	
 73631	The wild duck: A drama in five acts	Henrik Ibsen		+d	
@@ -389,7 +389,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 69095	The Greek theater and its drama	Roy C. Flickinger		dh	6
 43490	The Social Significance of the Modern Drama	Emma Goldman		d	
 38281	Der König Candaules: Drama in drei Akten	André Gide	de	+d	
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
 44883	The Drama of Love and Death: A Study of Human Evolution and Transfiguration	Edward Carpenter		q	
 7148	Lectures on Dramatic Art and Literature	August Wilhelm von Schlegel		dq	
 52218	Vor Sonnenaufgang: Soziales Drama	Gerhart Hauptmann	de	+d	
@@ -399,7 +399,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 37804	The Poetical Works of Robert Bridges, Excluding the Eight Dramas	Robert Bridges		fov	
 54231	La casserole: drame en un acte, en prose	Oscar Méténier	fr	+d	
 9971	The Dramatic Works of Gerhart Hauptmann, Volume I	Gerhart Hauptmann		+d	
-12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfv	
+12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfIv	
 47546	Iconoclasts: A Book of Dramatists	James Huneker		d	
 25565	Representative Plays by American Dramatists: 1856-1911: The New York Idea	Langdon Elwyn Mitchell		+du	
 2918	The First and the Last: A Drama in Three Scenes	John Galsworthy		+d	
@@ -421,7 +421,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 39022	The Dramatization of Bible Stories	Elizabeth Miller Lobingier		+!cdr	
 47241	The Saxons: A Drama of Christianity in the North	Edwin Davies Schoonmaker		+dhr	
 27138	The Mirror of Taste, and Dramatic Censor, Vol. I, No. 6, June 1810			dh	
-18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfv	
+18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfIv	
 54717	Two Dramatizations from Vergil: I. Dido—the Phœnecian Queen; II. The Fall of Troy	Virgil		!dfv	9
 52892	Die Familie Selicke: Drama in drei Aufzügen	Arno Holz and Johannes Schlaf	de	+d	
 7844	Three Dramas	Bjørnstjerne Bjørnson		+d	
@@ -634,7 +634,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 77667	Der Teufelsschlosser: Dramatisches Gedicht in 3 Aufzügen mit Anlehnung an die Wiener Stock-im-Eisen-Sage	Adele Gaus-Bachmann	de		
 77233	La mare eterna: Drama en tres actes	Ignasi Iglesias	ca		
 78162	The feast of Bacchus: A study in dramatic atmosphere	Ernest G. Henham		w	
-77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr		
+77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr	I	
 62471	Claes Flemings tider: Dramatisk dikt i fem akter	Fredrik Cygnaeus	sv	+dh	
 77533	Gian Gabriele Borkman: dramma in quattro atti	Henrik Ibsen	it		
 77898	Lo Rector de Vallfogona: Drama en tres actes y en vers	Frederic Soler i Hubert	ca		
@@ -646,7 +646,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 65832	Baboe Dalima	M. T. H. Perelaer	nl	h	
 18888	Ang mga Anak Dalita	Patricio Mariano	tl		
 15418	Ang Sintang Dalisay ni Julieta at Romeo	G. D. Roke and William Shakespeare	tl	do	
-68572	My mother India	Dalip Singh Saund		!h	
+68572	My mother India	Dalip Singh Saund		!hI	
 247	Webster's Unabridged Dictionary (1st 100 Pages)	Noah Webster			
 1828	Chronicles of the Canongate, 1st Series	Walter Scott		y	
 26713	Norman Ten Hundred: A Record of the 1st (Service) Bn. Royal Guernsey Light Infantry	A. Stanley Blicq		!hz	
@@ -664,7 +664,7 @@ lets-read/e888de65-f216-4c89-94cd-9caa09c6a599	Peter's Peanuts	Let’s Read		+A	
 35344	Third biennial report of the Oregon State Highway Commission: covering the period December 1st, 1916 to…	Simon Benson and others			5
 34269	Rookie rhymes, by the men of the 1st and 2nd provisional training regiments, Plattsburg, New York	Plattsburgh Barracks		+houz	
 52858	The Cholera Gazette, Vol. I. No. 4. Wednesday, August 1st, 1832.			h	
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 29045	From the St. Lawrence to the Yser with the 1st Canadian brigade	Frederic C. Curry		!hz	
 28481	History of Company F, 1st Regiment, R.I. Volunteers, during the spring and summer of 1861	Charles H. Clarke		bhz	
 27078	Senate Resolution 6; 41st Congress, 1st Session	United States. Congress. Senate		h	

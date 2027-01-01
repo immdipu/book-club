@@ -14,7 +14,7 @@ lets-read/842ed883-318e-4e89-ba28-f57305e84f5c	My Street	Let’s Read		+A		https
 41040	Some Account of Gothic Architecture in Spain	George Edmund Street		hjw	46
 33797	Sinister Street, vol. 1	Compton Mackenzie		!	
 46742	The Rivers and Streams of England	A. G. Bradley		nt	27
-43595	Alive in the jungle: A story for the young	Eleanor Stredder		+ac	
+43595	Alive in the jungle: A story for the young	Eleanor Stredder		+acI	
 43640	Lost in the wilds: A Canadian story	Eleanor Stredder		+a	
 53230	Ancient Streets and Homesteads of England	Alfred Rimmer		hj	40
 43620	Doing and daring: A New Zealand story	Eleanor Stredder		+a	
@@ -434,7 +434,7 @@ lets-read/842ed883-318e-4e89-ba28-f57305e84f5c	My Street	Let’s Read		+A		https
 462	The Errand Boy; Or, How Phil Brent Won Success	Horatio Alger		+c	
 51711	El Canto Errante	Rubén Darío	es	o	
 45842	The erratic flame	Ysabel De Teresa		+!	
-39794	King-Errant	Flora Annie Webster Steel		h	
+39794	King-Errant	Flora Annie Webster Steel		hI	
 15296	Le juif errant - Tome II	Eugène Sue	fr		
 14793	La vie errante	Guy de Maupassant	fr	t	
 15295	Le juif errant - Tome I	Eugène Sue	fr	h	
@@ -467,7 +467,7 @@ lets-read/842ed883-318e-4e89-ba28-f57305e84f5c	My Street	Let’s Read		+A		https
 41413	Monsieur de Phocas, Astarté: Roman	Jean Lorrain	fr		
 41038	Nouveau manuel complet de marine, première partie: gréement	Phocion-Aristide-Paulin Verdier	fr		
 41039	Nouveau manuel complet de marine, seconde partie: manoeuvres	Phocion-Aristide-Paulin Verdier	fr		
-57153	Enchanted India	Bozidar Karadordevic		t	
+57153	Enchanted India	Bozidar Karadordevic		It	
 31544	La invasión o El loco Yégof	Erckmann-Chatrian	es	h	
 41198	Skovstrup-Folk: To Fortællinger	Ingvor Bondesen	da	+y	
 72294	White Sox, the story of the reindeer in Alaska	William Thomas Lopp		+cn	5

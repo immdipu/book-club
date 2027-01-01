@@ -205,7 +205,7 @@ lets-read/8875a98e-f9d5-423d-9faa-935e18c31736	How Do You Feel?	Let’s Read		+A
 64373	The industrial republic: a study of the America of ten years hence	Upton Sinclair		!hi	3
 71896	Führer durch das k. k. österreichische Museum für Kunst und Industrie	K.K. Österreichisches Museum für Kunst und Industrie	de	hj	7
 12594	Creative Impulse in Industry: A Proposition for Educators	Helen Marot		p	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 24868	The Cost of Living Among Wage-Earners	National Industrial Conference Board		hi	
 7981	Synthetic Tannins, Their Synthesis, Industrial Production and Application	Georg Grasser		!s	
 76210	Roughing it in Siberia, with some account of the Trans-Siberian railway, and the gold-mining industry of…	Robert L. Jefferson		t	4
@@ -293,7 +293,7 @@ lets-read/8875a98e-f9d5-423d-9faa-935e18c31736	How Do You Feel?	Let’s Read		+A
 71954	Field artillery materiel			hz	8
 43160	An Artist's Letters from Japan	John La Farge		jt	3
 71448	Fire!!: A quarterly devoted to the younger Negro artists, Volume 1, Number 1			+do	
-59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hz	2
+59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hIz	2
 27969	The county regiment: a sketch of the Second Regiment of Connecticut Volunteer Heavy Artillery, originally the…	Dudley Landon Vaill		!hz	
 45380	Artists and Arabs; Or, Sketching in Sunshine	Henry Blackburn		jt	31
 51776	The History of the 33rd Divisional Artillery, in the War, 1914-1918.	John Victor Macartney-Filgate		hz	7
@@ -348,7 +348,7 @@ lets-read/8875a98e-f9d5-423d-9faa-935e18c31736	How Do You Feel?	Let’s Read		+A
 56179	The Boy Volunteers with the British Artillery	Kenneth Ward		+ah	
 40818	Dizionario storico-critico degli scrittori di musica e de' più celebri artisti, vol. 2	Giuseppe Bertini	it	hj	
 35332	Our Artist in Cuba	George Washington Carleton		tu	7
-34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ah	
+34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ahI	
 71575	The hand-book of artillery	Joseph Roberts		h	
 16562	Chemiam artibus academicis jure esse inserendam	Hieronymus David Gaubius	la	hs	
 40817	Dizionario storico-critico degli scrittori di musica e de' più celebri artisti, vol. 1	Giuseppe Bertini	it	bj	
@@ -518,7 +518,7 @@ lets-read/8875a98e-f9d5-423d-9faa-935e18c31736	How Do You Feel?	Let’s Read		+A
 29616	Two Arrows: A Story of Red and White	William O. Stoddard		ach	
 73685	The case against spiritualism	Jane T. Stoddart		r	
 59930	Walled In: A True Story of Randall's Island	William O. Stoddard		+h	
-54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy	
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fIvwy	
 2753	Ali Pacha	Alexandre Dumas		h	
 17288	Herzegovina; Or, Omer Pacha and the Christian Rebels	George Arbuthnot		ht	
 53599	L'extraordinaire aventure d'Achmet Pacha Djemaleddine, pirate, amiral, grand d'Espagne et marquis	Claude Farrère	fr	!ah	

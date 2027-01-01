@@ -5,7 +5,7 @@ lets-read/d0320be5-e4a3-4197-9dbb-e95868a24049	This is How My Face Glows	Let’s
 6308	Hypatia — or New Foes with an Old Face	Charles Kingsley		h	
 1089	Moon-Face, and Other Stories	Jack London		+y	
 69285	A manual of face brick construction	American Face Brick Association		j	7
-40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		h	
+40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		hI	
 42247	Nuts to crack; or Quips, quirks, anecdote and facete of Oxford and Cambridge Scholars	Richard Gooch		hu	
 21991	Face to Face with Kaiserism	James W. Gerard		bhz	3
 8681	The Face and the Mask	Robert Barr		+e	
@@ -369,7 +369,7 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 36911	Mémoires du général baron de Marbot (3/3)	Jean-Baptiste-Antoine-Marcelin Marbot	fr	bhz	
 58002	Bertha's Visit to Her Uncle in England; vol. 1 [of 3]	Mrs. Marcet		h	
 67546	In the Name of a Woman: A Romance	Arthur W. Marchmont		al	
-66229	The Warden of the Marches	Sydney C. Grier		h	2
+66229	The Warden of the Marches	Sydney C. Grier		hI	2
 63359	San Ignacio de Loyola	Benjamín Marcos	es	bhqr	3
 76408	Willy's travels on the railroad: Intended for young children	Mrs. Marcet		c	
 11110	A Countess from Canada: A Story of Life in the Backwoods	Bessie Marchant		al	
@@ -440,7 +440,7 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 43075	A Civil Servant in Burma	Herbert Thirkell White		bh	
 32715	A History of the Third French Republic	C. H. C. Wright		!h	
 14095	The Thirteenth Chair: A Play in Three Acts	Bayard Veiller		+de	
-24461	Third class in Indian railways	Mahatma Gandhi			
+24461	Third class in Indian railways	Mahatma Gandhi		I	
 43288	The Third Volume	Fergus Hume		+e	
 75473	Brazil, the land of rubber: At the third international rubber and allied trades exhibition, New York, 1912	Exposição internacioncal de borracha de New York Brazil. Commissão and Associação Comercial do Amazonas		hij	4
 77697	Motion pictures, 1977: Catalog of copyright entries, third series, volume 31, parts 12-13	Library of Congress. Copyright Office			
@@ -622,7 +622,7 @@ lets-read/b67a0722-1c37-494e-bbd7-995b42f79955	Mahatma Gandhi: The Salt March	Le
 46385	The Ingoldsby Country: Literary Landmarks of the "Ingoldsby Legends"	Charles G. Harper		t	4
 60958	Ingo: Romaani	Gustav Freytag	fi	h	
 27569	Gilbert Keith Chesterton	Patrick Braybrooke		b	
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
 21782	The Yillian Way	Keith Laumer		!ux	
 42870	Mildred Keith	Martha Finley		c	
 51712	A Trace of Memory	Keith Laumer		+!ax	

@@ -65,7 +65,7 @@ lets-read/a20ccabf-f6d0-4e7f-bbfb-0d441c9b5996	What Does The Firefly Have?	Letâ€
 76076	Affirmations	Havelock Ellis		q	
 6995	Ghosts I Have Met and Some Others	John Kendrick Bangs		uwy	
 20492	Terry; Or, She ought to have been a Boy	Rosa M. Gilbert		+c	
-12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hjt	
+12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hIjt	
 18268	Ballads of Lost Haven: A Book of the Sea	Bliss Carman		+o	
 19745	Something of Men I Have Known	Adlai E. Stevenson		bh	
 14549	Rule a Wife, and Have a Wife	John Fletcher		+du	
@@ -197,7 +197,7 @@ lets-read/a20ccabf-f6d0-4e7f-bbfb-0d441c9b5996	What Does The Firefly Have?	Letâ€
 28336	Blackwood's Edinburgh Magazine, Vol 58, No. 357, July 1845			bhz	
 47722	Journal in France in 1845 and 1848 with Letters from Italy in 1847	T. W. Allies		hrt	
 12092	The Oxford Movement; Twelve Years, 1833-1845	R. W. Church		hr	
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhIz	
 27818	Blackwood's Edinburgh Magazine, Volume 58, Number 358, August 1845				
 29110	Blackwood's Edinburgh Magazine, Volume 58, Number 360, October 1845			hq	
 46868	Reise nach dem skandinavischen Norden und der Insel Island im Jahre 1845. Erster Band.	Ida Pfeiffer	de	bt	

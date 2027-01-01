@@ -11,7 +11,7 @@ lets-read/a00a9867-52a5-4584-b127-0c2d170f7a48	Ant and Bread	Let’s Read		+A		h
 33574	A Field Study of the Kansas Ant-Eating Frog, Gastrophryne olivacea	Henry S. Fitch		!ns	
 lets-read/32108935-93f5-4a5e-bee1-af078059918d	The Way to the Big Sea!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/32108935-93f5-4a5e-bee1-af078059918d/Arep-Digawa-Menyang-Endi_eng_PORTRAIT_V12024.04.03T144818+0000.pdf	https://letsread-images.hamropatro.com/l9KPsW0m4-AP6V8WkEBSGTgZor4=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/68a5390b-3838-4667-a3eb-825b9be9136d.jpg
 lets-read/760381a9-9811-4d14-935a-16d76f79de68	May Searches for the Sea	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/760381a9-9811-4d14-935a-16d76f79de68/May-Searches-for-the-Sea_eng_PORTRAIT_V12024.04.03T145806+0000.pdf	https://letsread-images.hamropatro.com/Oof9IzrYgGwnxqBnONZS7UbpY24=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/3854ea46-d959-4fa8-b11e-07fb7e0a6f2f.jpg
-55054	The Commerce and Navigation of the Erythræan Sea			ht	
+55054	The Commerce and Navigation of the Erythræan Sea			hIt	
 32977	From Sea to Sea; Letters of Travel	Rudyard Kipling		t	
 39341	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 1	Frederick Whymper		ahz	11
 23674	Swept Out to Sea; Or, Clint Webb Among the Whalers	W. Bert Foster		+a	

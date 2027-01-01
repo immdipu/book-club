@@ -7,7 +7,7 @@ lets-read/fe17f67a-9343-4e98-b5d6-3c12b5c591b0	Unni's Wish	Let’s Read		+A		htt
 72463	Mirror for Magistrates, Volume 1			ho	
 72464	Mirror for Magistrates, Volume 2, Part 1			o	
 22488	The Mirror of Taste, and Dramatic Censor, Vol. I, No. 1, January 1810			d	
-54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh	
+54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dhI	
 26628	The Mirror of Taste, and Dramatic Censor, Vol. I, No. 2, February 1810	Samuel James Arnold		dh	
 68061	Lud-in-the-Mist	Hope Mirrlees		!x	
 75212	A mirror for witches: in which is reflected the life, machinations, and death of famous Doll Bilby, who, with…	Esther Forbes		+!fhv	
@@ -249,7 +249,7 @@ lets-read/fe17f67a-9343-4e98-b5d6-3c12b5c591b0	Unni's Wish	Let’s Read		+A		htt
 3329	Caesar and Cleopatra	Bernard Shaw		d	
 48966	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 1	Theodor Mommsen		h	9
 28334	The New Hudson Shakespeare: Julius Cæsar	William Shakespeare		+d	
-45456	History of Julius Cæsar, Vol. 1 of 2	Emperor of the French Napoleon III		h	2
+45456	History of Julius Cæsar, Vol. 1 of 2	Napoleon III		h	2
 49483	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 2	Theodor Mommsen		h	
 18837	Commentarii de Bello Gallico, Libri V-VIII	Julius Caesar	la	hz	
 8425	Caesar: A Sketch	James Anthony Froude		bh	
@@ -257,7 +257,7 @@ lets-read/fe17f67a-9343-4e98-b5d6-3c12b5c591b0	Unni's Wish	Let’s Read		+A		htt
 74652	The world's leading conquerors: Alexander the Great, Cæsar, Charles the Great, the Ottoman sultans, the…	Wilson Lloyd Bevan			
 11688	History of Julius Caesar	Jacob Abbott		bh	
 6387	The Lives of the Twelve Caesars, Volume 02: Augustus	Suetonius		bh	
-45532	History of Julius Cæsar, Vol. 2 of 2	Emperor of the French Napoleon III		hz	
+45532	History of Julius Cæsar, Vol. 2 of 2	Napoleon III		hz	
 5155	Cæsar's Column: A Story of the Twentieth Century	Ignatius Donnelly		x	
 55926	The Commentaries of Cæsar	Anthony Trollope		h	
 6391	The Lives of the Twelve Caesars, Volume 06: Nero	Suetonius		bh	

@@ -142,7 +142,7 @@ lets-read/bd7eaa98-4138-464e-a930-cc06f35215f6	Hey Makaw!	Let’s Read		+A		http
 66410	A guide book of art, architecture, and historic interests in Pennsylvania			hjt	16
 46479	Calendar history of the Kiowa Indians. (1898 N 17 / 1895-1896 (pages 129-444))	James Mooney		h	6
 1972	History of the Britons (Historia Brittonum)	Nennius		fhv	
-41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		h	
+41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		hI	
 60774	History of the Reformation in Europe in the Time of Calvin. Vol. 3 (of 8)	J. H. Merle d'Aubigné		h	
 61233	The Microscope. Its History, Construction, and Application 15th ed.	Jabez Hogg		hs	20
 13642	The Journal of Negro History, Volume 1, January 1916			h	
@@ -171,7 +171,7 @@ lets-read/bd7eaa98-4138-464e-a930-cc06f35215f6	Hey Makaw!	Let’s Read		+A		http
 18900	A Text-Book of the History of Painting	John C. Van Dyke		hj	8
 25663	Printers' Marks: A Chapter in the History of Typography	W. Roberts		hj	6
 32699	The Makers of Canada: Index and Dictionary of Canadian History			h	3
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
 27948	Progress and History			hq	
 29637	Introduction to the study of history	Charles Victor Langlois and Charles Seignobos		h	
 52766	A History of the United States	Charles Kendall Adams and William P. Trent		h	8
@@ -183,7 +183,7 @@ lets-read/bd7eaa98-4138-464e-a930-cc06f35215f6	Hey Makaw!	Let’s Read		+A		http
 25536	History of the English People, Volume VIII	John Richard Green		h	11
 60035	History of the Reformation in Europe in the Time of Calvin. Vol. 4 (of 8)	J. H. Merle d'Aubigné		h	
 20585	Sartor Resartus, and On Heroes, Hero-Worship, and the Heroic in History	Thomas Carlyle		q	
-54652	History of Gujarát	James M. Campbell		h	
+54652	History of Gujarát	James M. Campbell		hI	
 54169	A History of North American Birds; Land Birds; Vol. 3 of 3	Spencer Fullerton Baird and others		ns	12
 62502	Records, Historical and Antiquarian, of Parishes Round Horncastle	J. Conway Walter		h	
 44494	History of Civilization in England, Vol. 2 of 3	Henry Thomas Buckle		h	
@@ -209,7 +209,7 @@ lets-read/bd7eaa98-4138-464e-a930-cc06f35215f6	Hey Makaw!	Let’s Read		+A		http
 71431	The life of St. Patrick and his place in history	J. B. Bury		bh	
 46136	History of the Fan	G. Woolliscroft Rhead		hj	5
 72233	The Cambridge natural history, Vol. 04 (of 10)	Geoffrey Smith and others		!ns	28
-15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hr	
+15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hIr	
 68646	Hours with the Mystics: A Contribution to the History of Religious Opinion	Robert Alfred Vaughan		hqr	
 10633	The History of the Rise, Progress and Accomplishment of the Abolition of the African Slave-Trade, by the…	Thomas Clarkson		h	
 26319	A Text-Book of the History of Architecture	A. D. F. Hamlin		hj	6
@@ -232,7 +232,7 @@ lets-read/bd7eaa98-4138-464e-a930-cc06f35215f6	Hey Makaw!	Let’s Read		+A		http
 168	The History and Practice of the Art of Photography	Henry Hunt Snelling		hjs	
 71797	The history of our Navy from its origin to the present day, 1775-1897, vol. 4 (of 4)	John Randolph Spears		hz	36
 40706	An Introduction to the History of Science	Walter Libby		hs	5
-16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hr	
+16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hIr	
 16565	History of the Expedition under the Command of Captains Lewis and Clark, Vol. 1.	Meriwether Lewis and William Clark		aht	3
 71258	Celtic Scotland: A history of ancient Alban. Volume 1 (of 3), History and ethnology	W. F. Skene		h	3
 1408	The Natural History of Selborne	Gilbert White		n	
@@ -250,7 +250,7 @@ lets-read/bd7eaa98-4138-464e-a930-cc06f35215f6	Hey Makaw!	Let’s Read		+A		http
 2099	A History of the Moravian Church	J. E. Hutton		h	
 15697	True Stories of History and Biography	Nathaniel Hawthorne		bch	
 35916	A History of the Growth of the Steam-Engine	Robert Henry Thurston		h	13
-19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		n	9
+19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		In	9
 41349	Historic Towns of the Western States			h	10
 51991	A History of Dentistry from the most Ancient Times until the end of the Eighteenth Century	Vincenzo Guerini		h	3
 43711	A History of Chinese Literature	Herbert Allen Giles		h	

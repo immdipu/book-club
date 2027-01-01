@@ -183,7 +183,7 @@ lets-read/8aa12fe0-4d6d-4c7d-b59a-a41a6d133f27	3 Earth Tales	Let’s Read		+A		h
 74090	Le temps retrouvé Tome 1 (de 2): À la recherche du temps perdu vol.VII	Marcel Proust	fr		
 35245	The World and Its People, Book VII: Views in Africa	Anna B. Badlam		ct	5
 72584	Bulletin of the Nuttall Ornithological Club: A quarterly journal of ornithology, Volume VII (1882)	Nuttall Ornithological Club		n	
-7169	Mârkandeya Purâna, Books VII and VIII			+frv	
+7169	Mârkandeya Purâna, Books VII and VIII			+fIrv	
 70557	Robert Merry's Museum, Vol. VII, No. 1-6			c	8
 74091	Le temps retrouvé Tome 2 (de 2): À la recherche du temps perdu vol.VII	Marcel Proust	fr		
 50632	Herodotoksen historia-teos VII-IX	Herodotus	fi	hz	
@@ -237,7 +237,7 @@ lets-read/8aa12fe0-4d6d-4c7d-b59a-a41a6d133f27	3 Earth Tales	Let’s Read		+A		h
 25688	The transformation of Job: a tale of the High Sierras	Frederick Vining Fisher		+	
 49636	Satiro-Mastix; or, the Vntrussing of the Humorous Poet	Thomas Dekker		+du	
 77691	The natural history of Aleppo, and parts adjacent: Containing a description of the city, and the principal…	Alexander Russell			
-69717	That Eurasian	Aleph Bey			
+69717	That Eurasian	Aleph Bey		I	
 61041	Aleph, the Chaldean; or, the Messiah as Seen from Alexandria	E. F. Burr		h	
 12599	The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 482, March 26, 1831				
 44217	Libahunt: Draama wiies vaatuses	August Kitzberg	et	dfv	

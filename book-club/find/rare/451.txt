@@ -9,7 +9,7 @@ lets-read/a5152fcf-7cd2-4456-a549-6f9a65b7643f	Shoe Day	Let’s Read		+A		https:
 13675	Goody Two-Shoes			ch	
 56978	The Book of the Feet: A History of Boots and Shoes	Joseph Sparkes Hall		h	2
 25013	How to Make a Shoe	John Parker Headley			
-2056	The Life of William Carey, Shoemaker & Missionary	George Smith		bhr	
+2056	The Life of William Carey, Shoemaker & Missionary	George Smith		bhIr	
 43732	The Shoes of Fortune	Neil Munro		ah	
 40677	Lives of Illustrious Shoemakers	W. E. Winks		bh	
 45790	Winged Wheels in France	Michael Myers Shoemaker		t	7
@@ -69,7 +69,7 @@ lets-read/6da9bb8d-67e5-457b-953c-1ddc5d8b7029	With A Click of A Button	Let’s 
 63018	The Power of Conscience, exemplified in the genuine and extraordinary confession of Thomas Bedworth	Thomas Bedworth		ehp	
 46944	The Golden Maiden, and other folk tales and fairy stories told in Armenia	A. G. Seklemian		fvy	
 5258	Ainsi Parlait Zarathoustra	Friedrich Wilhelm Nietzsche	fr	q	
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 48852	Le parler populaire des Canadiens français	N.-E. Dionne	fr		
 13177	Chocolate and Cocoa Recipes and Home Made Candy Recipes	Maria Parloa and Janet McKenzie Hill		k	
 44896	The Autobiography of Parley Parker Pratt	Parley P. Pratt		bhr	
@@ -86,7 +86,7 @@ lets-read/6da9bb8d-67e5-457b-953c-1ddc5d8b7029	With A Click of A Button	Let’s 
 30441	Canned Fruit, Preserves, and Jellies: Household Methods of Preparation	Maria Parloa		+k	
 6745	Miss Parloa's New Cook Book	Maria Parloa		+k	
 35470	Key to the Science of Theology	Parley P. Pratt		qr	
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 74244	The pageant of Parliament, vol. 1 of 2	Michael MacDonagh		h	
 56540	Miss Parloa's Young Housekeeper	Maria Parloa		+k	
 29560	M. P.'s in Session: From Mr. Punch's Parliamentary Portrait Gallery	Harry Furniss		+dhju	8
@@ -114,7 +114,7 @@ lets-read/6da9bb8d-67e5-457b-953c-1ddc5d8b7029	With A Click of A Button	Let’s 
 34563	Sober by Act of Parliament	Fred A. McKenzie		h	
 37374	The True Story of My Parliamentary Struggle	Charles Bradlaugh		bhr	
 33333	The Statute of Anne	Great Britain. Parliament		h	
-60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		ht	
+60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		hIt	
 27905	Histoire parlementaire de France, Volume 1.	François Guizot	fr	h	
 34925	Parlous Times: A Novel of Modern Diplomacy	David Dwight Wells			
 60077	The Millennium, and Other Poems	Parley P. Pratt		or	

@@ -131,7 +131,7 @@ lets-read/57de5fb7-acd6-4c47-be42-50cb4d30ba6f	Grace in Space	Let’s Read		+A		
 30759	Exit Betty	Grace Livingston Hill		al	
 12609	Back to the Woods: The Story of a Fall from Grace	George V. Hobart		+u	
 36251	The Corner House Girls on a Tour	Grace Brooks Hill		+acu	
-49835	The Letters of Gracchus on the East India Question	William Augustus Miles		hi	
+49835	The Letters of Gracchus on the East India Question	William Augustus Miles		hiI	
 71094	Re-creations	Grace Livingston Hill			
 37505	A Short Narrative of the Life and Actions of His Grace John, D. of Marlborogh	Daniel Defoe		bhz	
 19384	On Christmas Day In The Evening	Grace S. Richmond		+!	
@@ -261,7 +261,7 @@ lets-read/57de5fb7-acd6-4c47-be42-50cb4d30ba6f	Grace in Space	Let’s Read		+A		
 77481	The misbehaviorists: Pseudo-science and the modern temper	Harvey Wickham			
 32520	Hildegarde's Harvest	Laura Elizabeth Howe Richards		+c	
 11469	Boy Scouts on Motorcycles; Or, With the Flying Squadron	G. Harvey Ralphson		+ac	
-64697	Children of India	Janet Harvey Kelman		+!ch	
+64697	Children of India	Janet Harvey Kelman		+!chI	
 66152	Report on the Migration of Birds in the Spring and Autumn of 1887. Ninth Report	J. A. Harvie-Brown and others		+n	
 6904	Boy Scouts in an Airship; Or, The Warning from the Sky	G. Harvey Ralphson		+ac	
 33050	Drainage modifications and glaciation in the Danbury region, Connecticut	Ruth Sawyer Harvey		!s	
@@ -330,7 +330,7 @@ lets-read/57de5fb7-acd6-4c47-be42-50cb4d30ba6f	Grace in Space	Let’s Read		+A		
 53081	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 3/3	Mateo Alemán		al	
 20233	Modern Atheism under its forms of Pantheism, Materialism, Secularism, Development, and Natural Laws	James Buchanan		qr	
 45005	Absurdities of immaterialism: or, a reply to T. W. P. Taylder's pamphlet, entitled, "The materialism of the…	Orson Pratt		qr	
-53755	The Taleef Shereef; Or, Indian Materia Medica			s	
+53755	The Taleef Shereef; Or, Indian Materia Medica			Is	
 52806	The Life and Adventures of Guzman D'Alfarache, or the Spanish Rogue, vol. 1/3	Mateo Alemán			
 40659	Materfamilias	Ada Cambridge			
 55723	The Chief Mate's Yarns: Twelve Tales of the Sea	T. Jenkins Hains		+ay	

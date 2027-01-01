@@ -81,7 +81,7 @@
 52097	Andy Gordon; Or, The Fortunes of A Young Janitor	Horatio Alger		+c	
 55142	Rough and Ready; Or, Life Among the New York Newsboys	Horatio Alger		+c	
 52367	The Story of the East Riding of Yorkshire	Horace B. Browne		!h	12
-9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+c	
+9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+cI	
 41891	Automobile Biographies	Lyman Horace Weeks		bh	
 8567	The Iroquois Book of Rites	Horatio Hale		h	
 51792	A Debt of Honor: The Story of Gerald Lane's Success in the Far West	Horatio Alger		+	
@@ -103,7 +103,7 @@
 52073	The Backwoods Boy; or, The Boyhood and Manhood of Abraham Lincoln	Horatio Alger		bc	
 53382	From Farm Boy to Senator	Horatio Alger		bch	
 55000	Mark Manning's Mission: The Story of a Shoe Factory Boy	Horatio Alger		+a	
-54016	In Search of Treasure	Horatio Alger		+a	
+54016	In Search of Treasure	Horatio Alger		+aI	
 5833	Helping Himself; Or, Grant Thornton's Ambition	Horatio Alger		+c	
 11111	Only an Irish Boy; Or, Andy Burke's Fortunes	Horatio Alger		+c	
 55947	Dean Dunham; Or, the Waterford Mystery	Horatio Alger		+ae	

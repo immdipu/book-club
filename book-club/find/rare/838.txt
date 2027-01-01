@@ -88,7 +88,7 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 46146	The Riverpark Rebellion	Homer Greene		ah	
 33963	The Valiants of Virginia	Hallie Erminie Rives		+	
 38450	The Six River Motor Boat Boys on the St. Lawrence; Or, The Lost Channel	Harry Gordon		+ac	
-39821	From the Five Rivers	Flora Annie Webster Steel			
+39821	From the Five Rivers	Flora Annie Webster Steel		I	
 73930	Ross's Adventures of the first settlers on the Oregon or Columbia River, 1810-1813	Alexander Ross		abht	
 24297	The River of Darkness; Or, Under Africa	William Murray Graydon		+a	
 12835	'Lena Rivers	Mary Jane Holmes			
@@ -330,7 +330,7 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 40733	Frühling	Johannes Schlaf	de	+	
 40656	Little Johannes	Frederik van Eeden		+x	
 20137	A Comparative View of Religions	Johannes Henricus Scholten		hqr	
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 34955	Woordenboek der Grieksche en Romeinsche oudheid	Johan George Schlimmer and Z. C. de Boer	nl	fhv	6
 76691	Goethe and Schiller's Xenions	Johann Wolfgang von Goethe and Friedrich Schiller		ou	
 10604	Les affinités électives	Johann Wolfgang von Goethe	fr	l	
@@ -554,7 +554,7 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 41208	Histoire des Musulmans d'Espagne, t. 3/4	Reinhart Pieter Anne Dozy	fr	hz	
 43476	Histoire des Musulmans d'Espagne, t. 2/4	Reinhart Pieter Anne Dozy	fr	h	
 67231	Los desposados: Historia milanesa del siglo XVII - Tomo 2	Alessandro Manzoni	es	h	
-58486	The Rajah's Heir	C. Despard		+h	
+58486	The Rajah's Heir	C. Despard		+hI	
 49575	Un enfant, t. 3/3	Ernest Desprez	fr	+	
 66902	Los desposados: Historia milanesa del siglo XVII - Tomo 1	Alessandro Manzoni	es	h	
 61946	Jesse James' Desperate Game; Or, The Robbery of the Ste. Genevieve Bank	William) Ward		aeh	

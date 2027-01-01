@@ -30,7 +30,7 @@ lets-read/67d0e322-b547-45f4-b8a7-2a831923f6af	Lost and Found	Let’s Read		+A		
 10644	Beacon Lights of History, Volume 11: American Founders	John Lord		bh	
 16417	Spadacrene Anglica: The English Spa Fountain	Edmund Deane		h	
 1575	The Foundations of Personality	Abraham Myerson		p	
-46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		h	
+46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		hI	
 37636	Charles Lewis Cocke, Founder of Hollins College	William Robert Lee Smith		bh	
 4213	The Founder of New France : A Chronicle of Champlain	Charles W. Colby		bh	
 46777	Happiness as Found in Forethought Minus Fearthought	Horace Fletcher		pq	
@@ -137,7 +137,7 @@ lets-read/67d0e322-b547-45f4-b8a7-2a831923f6af	Lost and Found	Let’s Read		+A		
 22480	The Prussian Officer	D. H. Lawrence		+y	
 11809	U.S. Copyright Renewals, 1954 January - June	Library of Congress. Copyright Office		+	
 42983	The History of the British Post Office	Joseph Clarence Hemmeon		h	
-15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		ht	
+15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		hIt	
 28490	Scouting For Girls, Official Handbook of the Girl Scouts	Girl Scouts of the United States of America		!ch	8
 53141	Popular Official Guide to the New York Zoological Park (September 1915)	William T. Hornaday		hn	10
 56213	Nazi conspiracy and aggression, Volume 02 (of 11)	United States. Office of Chief of Counsel for the Prosecution of Axis Criminality		hz	
@@ -170,7 +170,7 @@ lets-read/67d0e322-b547-45f4-b8a7-2a831923f6af	Lost and Found	Let’s Read		+A		
 11824	U.S. Copyright Renewals, 1961 July - December	Library of Congress. Copyright Office		+	
 11840	U.S. Copyright Renewals, 1969 July - December	Library of Congress. Copyright Office		+	
 11852	U.S. Copyright Renewals, 1975 July - December	Library of Congress. Copyright Office		+h	
-45092	The Post Office of India and Its Story	Geoffrey Clarke		h	
+45092	The Post Office of India and Its Story	Geoffrey Clarke		hI	
 39495	Our First Half-Century: A Review of Queensland Progress Based Upon Official Information	Queensland		h	32
 11817	U.S. Copyright Renewals, 1958 January - June	Library of Congress. Copyright Office		+	
 55673	List of post offices in Canada, with the names of the postmasters ... 1872	Canada. Post Office Department		+h	
@@ -256,7 +256,7 @@ lets-read/67d0e322-b547-45f4-b8a7-2a831923f6af	Lost and Found	Let’s Read		+A		
 40469	An Historical Summary of the Post Office in Scotland	T. B. Lang		h	
 11808	U.S. Copyright Renewals, 1953 July - December	Library of Congress. Copyright Office		+	
 6565	Chaucer's Official Life	James R. Hulbert		!bh	
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhIz	
 76915	Motion pictures, 1976: Catalog of copyright entries, third series, volume 30, parts 12-13	Library of Congress. Copyright Office			
 40649	Thirty Canadian V.Cs., 23d April 1915 to 30th March 1918	Canadian War Records Office and others		hz	
 70611	U.S. copyright renewals: artwork 1965-1977	Library of Congress. Copyright Office		+j	
@@ -272,7 +272,7 @@ lets-read/67d0e322-b547-45f4-b8a7-2a831923f6af	Lost and Found	Let’s Read		+A		
 4318	Reproduction of Copyrighted Works by Educators and Librarians	Library of Congress. Copyright Office			
 29185	National Strategy for Combating Terrorism	United States. Executive Office of the President		h	
 38572	Love Sonnets of an Office Boy	Samuel E. Kiser		ou	
-21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ah	
+21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ahI	
 44171	The Postal System of the United States and the New York General Post Office	Thomas C. Jefferies		h	
 25886	The Young Lieutenant; or, The Adventures of an Army Officer	Oliver Optic		ah	
 54515	Instructions for Officers and Non-Commissioned Officers of Cavalry, on Outpost Duty	Alexander Carl Friedrich von Arentschildt		hz	
@@ -533,9 +533,9 @@ lets-read/67d0e322-b547-45f4-b8a7-2a831923f6af	Lost and Found	Let’s Read		+A		
 78703	Translator's error	Charles Dye		!	
 78443	Adventures in error	Vilhjalmur Stefansson		!	
 42726	The Philippine Islands	Ramon Reyes Lala		h	16
-49329	Young India	Lala Lajpat Rai		h	2
-41819	The Political Future of India	Lala Lajpat Rai		h	
-39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		h	
+49329	Young India	Lala Lajpat Rai		hI	2
+41819	The Political Future of India	Lala Lajpat Rai		hI	
+39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		hI	
 33751	A Treatise on Etching	Maxime Lalanne		j	
 23946	Lalage's Lovers	George A. Birmingham		+	
 67939	El capital: Resumido y acompañado de un estudio sobre el Socialismo científico	Karl Marx and Gabriel Pierre Deville	es	i	

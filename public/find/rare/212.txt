@@ -41,7 +41,7 @@ lets-read/734c7171-63d8-4bc3-a26b-6c91e6edcb85	The Bright Night	Let’s Read		+A
 2522	A Dark Night's Work	Elizabeth Cleghorn Gaskell			
 9909	Nightmare Abbey	Thomas Love Peacock		uw	
 839	New Arabian Nights	Robert Louis Stevenson		ay	
-40045	Voices in the Night	Flora Annie Webster Steel			
+40045	Voices in the Night	Flora Annie Webster Steel		I	
 1029	The Night-Born	Jack London		+y	
 45685	Mr. Poskitt's Nightcaps: Stories of a Yorkshire Farmer	J. S. Fletcher		uy	
 5668	The Arabian Nights Entertainments - Complete			fv	
@@ -132,7 +132,7 @@ lets-read/734c7171-63d8-4bc3-a26b-6c91e6edcb85	The Bright Night	Let’s Read		+A
 42568	The Cornish Fishermen's Watch-Night, and Other Stories			ry	2
 63181	A Japanese Nightingale	Onoto Watanna		+l	5
 7765	Night Must Fall : a Play in Three Acts	Emlyn Williams		+!de	
-61834	The City of Dreadful Night	Rudyard Kipling			
+61834	The City of Dreadful Night	Rudyard Kipling		I	
 63073	Limehouse Nights	Thomas Burke		+y	
 28571	My Days and Nights on the Battle-Field	Charles Carleton Coffin		h	
 75076	An interrupted night	Pansy		+	
@@ -146,7 +146,7 @@ lets-read/734c7171-63d8-4bc3-a26b-6c91e6edcb85	The Bright Night	Let’s Read		+A
 12151	Back to back [Night watches, Part 1.]	W. W. Jacobs		+uy	
 29812	The Little Nightcap Letters	Aunt Fanny		+c	
 19485	The Long Night	Stanley John Weyman		+h	
-34813	Caravans By Night: A Romance of India	Harry Hervey		al	
+34813	Caravans By Night: A Romance of India	Harry Hervey		aIl	
 46207	A Vision of Venus; Or, A Midsummer-Night's Nightmare	Harry Pleon		+dfuvx	
 66231	Wolf-Cap; or, The Night-Hawks of the Fire-Lands: A Tale of the Bloody Fort	T. C. Harbaugh		+ah	
 66782	Nick Carter Stories No. 141, May 22, 1915: The duplicate night	Nicholas Carter and C. C. Waddell		+e	
@@ -401,7 +401,7 @@ lets-read/1e810723-2379-4615-8b43-b11a1aeb1d0a	The Green Lizard and the Gecko	Le
 71843	Nature readers: Seaside and wayside No. 2	Julia McNair Wright		+cn	11
 4958	Justice in the By-Ways, a Tale of Life	F. Colburn Adams			
 49869	The Ways of a Worker of a Century Ago	Fred A. Gannon		+bh	
-10071	By-Ways of Bombay	S. M. Edwardes		t	
+10071	By-Ways of Bombay	S. M. Edwardes		It	
 31034	By-ways in Book-land: Short Essays on Literary Subjects	W. H. Davenport Adams			
 44864	Coaching Days & Ways	E. D. Cuming		h	
 37020	Children's Ways	James Sully		p	

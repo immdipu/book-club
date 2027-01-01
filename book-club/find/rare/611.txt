@@ -1,6 +1,6 @@
 15784	The Chronology of Ancient Kingdoms Amended	Isaac Newton		h	
 15932	The Literature of the Ancient Egyptians	E. A. Wallis Budge		fhv	
-23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fov	
+23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fIov	
 42525	Anciennes loix des François, conservées dans les coutumes angloises, recueillies par Littleton, Vol. I	Thomas Littleton and David Hoüard	fr	h	
 66492	The Ancient Volcanoes of Great Britain, Volume 1 (of 2)	Archibald Geikie		hs	9
 12219	Ancient Nahuatl Poetry, Containing the Nahuatl Text of XXVII Ancient Mexican Poems	Daniel G. Brinton		o	
@@ -21,7 +21,6 @@
 2577	The Ancient Regime	Hippolyte Taine		h	
 15663	Ancient Egypt	George Rawlinson and Arthur Gilman		h	2
 51793	A Short History of Freethought Ancient and Modern, Volume 1 of 2	J. M. Robertson		hqr	
-35895	The Gospel of Buddha, Compiled from Ancient Records	Paul Carus		qr	5
 71258	Celtic Scotland: A history of ancient Alban. Volume 1 (of 3), History and ethnology	W. F. Skene		h	3
 7294	Battle Studies; Ancient and Modern Battle	Charles Jean Jacques Joseph Ardant du Picq		!hz	
 51991	A History of Dentistry from the most Ancient Times until the end of the Eighteenth Century	Vincenzo Guerini		h	3

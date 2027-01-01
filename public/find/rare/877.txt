@@ -151,7 +151,7 @@ lets-read/760381a9-9811-4d14-935a-16d76f79de68	May Searches for the Sea	Let’s 
 54296	The German Army in Belgium, the White Book of May 1915	Germany. Auswärtiges Amt		hz	
 56155	Fairy Tales from Gold Lands	May Wentworth		cfvy	
 17663	McClure's Magazine, Vol. 31, No. 1, May 1908				6
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhIz	
 37767	The Phil May Album	Phil May		ju	17
 51106	The Mentor: The Story of Coal, vol. 6, Num. 6, Serial No. 154, May 1, 1918	Charles Fitzhugh Talman		hs	
 55486	The American Missionary — Volume 35, No. 5, May, 1881			hr	
@@ -315,7 +315,7 @@ lets-read/760381a9-9811-4d14-935a-16d76f79de68	May Searches for the Sea	Let’s 
 41515	Wheat and Huckleberries; Or, Dr. Northmore's Daughters	Charlotte M. Vaile			
 2322	Hans Huckebein	Wilhelm Busch	de	+ou	
 66159	Huckleberry Finn kalandjai	Mark Twain	hu	a	
-32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afov	
+32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afIov	
 39855	The Teaching of Epictetus	Epictetus		q	
 4011	Epicoene; Or, The Silent Woman	Ben Jonson		du	
 4043	The Dynasts: An Epic-Drama of the War with Napoleon	Thomas Hardy		+dhz	
@@ -329,7 +329,7 @@ lets-read/760381a9-9811-4d14-935a-16d76f79de68	May Searches for the Sea	Let’s 
 52693	Homeri Carmina et Cycli Epici Reliquiæ. Pars Secunda: Odyssea	Homer	la	fhv	
 14391	The Cattle-Raid of Cualnge (Tain Bo Cualnge) : An Old Irish Prose-Epic			+fv	
 20406	Epic and Romance: Essays on Medieval Literature	W. P. Ker		h	
-73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhv	
+73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhIv	
 13983	The Book of the Epic: The World's Great Epics Told in Story	H. A. Guerber		fv	
 2615	Discourses on Satire and on Epic Poetry	John Dryden			
 49696	The Gods of the North: an epic poem	Adam Oehlenschläger		fov	
@@ -352,7 +352,7 @@ lets-read/760381a9-9811-4d14-935a-16d76f79de68	May Searches for the Sea	Let’s 
 52691	Homeri Carmina et Cycli Epici Reliquiæ. Pars Tertia: Hymni	Homer	la	fov	
 48309	The Epic of Paul	William Cleaver Wilkinson		hr	
 48229	A Blue Devil of France: Epic figures and stories of the Great War, 1914-1918	G.-P. Capart		bhz	
-64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	o	4
+64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	Io	4
 12069	Joe Tilden's Recipes for Epicures	Joe Tilden		+k	
 33929	Dixmude: The epic of the French marines (October 17-November 10, 1914)	Charles Le Goffic		hz	
 32110	Montezuma: An Epic on the Origin and Fate of the Aztec Nation	Hiram Hoyt Richmond		fov	
@@ -369,7 +369,7 @@ lets-read/760381a9-9811-4d14-935a-16d76f79de68	May Searches for the Sea	Let’s 
 62663	A Beginner's History of Philosophy, Vol. 2: Modern Philosophy	Herbert Ernest Cushman		hq	
 14218	The Story of Alchemy and the Beginnings of Chemistry	M. M. Pattison Muir		hs	
 49216	The Threshold Covenant; or, The Beginning of Religious Rites	H. Clay Trumbull		hr	
-38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			ht	
+38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			hIt	
 43604	Wood-working for Beginners: A Manual for Amateurs	Charles G. Wheeler			7
 33757	The Elements of Botany, For Beginners and For Schools	Asa Gray		s	4
 20772	Agriculture for Beginners	Charles William Burkett and others		!s	5
@@ -389,7 +389,7 @@ lets-read/760381a9-9811-4d14-935a-16d76f79de68	May Searches for the Sea	Let’s 
 39882	The Beginners of a Nation	Edward Eggleston		h	4
 27557	Learning to Fly: A Practical Manual for Beginners	Claude Grahame-White and Harry Harper		!	
 1593	How to Tell the Birds from the Flowers: A Manual of Flornithology for Beginners	Robert Williams Wood		nou	5
-18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ah	
+18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ahI	
 41288	Beginners' Book in Language. A Book for the Third Grade	Harry Jewett Jeschke		+c	4
 73531	Beginners' botany	L. H. Bailey		s	27
 2898	Pioneers of the Old South: A Chronicle of English Colonial Beginnings	Mary Johnston		h	

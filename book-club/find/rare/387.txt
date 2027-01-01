@@ -162,7 +162,7 @@ lets-read/f1dd2565-0ef4-4b25-874a-95848662ef4d	You Won't Bite My Fin	Let’s Rea
 25872	Girls of the Forest	L. T. Meade		+c	
 40035	Book of monsters: Portraits and biographies of a few of the inhabitants of woodland and meadow	David Fairchild and Marian Fairchild		!ns	8
 10743	Moonfleet	John Meade Falkner		ah	
-44881	Confessions of a Thug	Meadows Taylor		eh	
+44881	Confessions of a Thug	Meadows Taylor		ehI	
 66221	Turkey, the Great Powers, and the Bagdad Railway: A study in imperialism	Edward Mead Earle		h	
 50523	The boys' life of Edison	Wm. H. Meadowcroft		bc	
 17575	How to Camp Out	John Mead Gould			
@@ -170,7 +170,7 @@ lets-read/f1dd2565-0ef4-4b25-874a-95848662ef4d	You Won't Bite My Fin	Let’s Rea
 14107	The Lost Stradivarius	John Meade Falkner		ejw	
 12892	Simon Magus	G. R. S. Mead		hqr	
 51665	Tippoo Sultaun: A tale of the Mysore war	Meadows Taylor		ah	
-45430	Tara: A Mahratta Tale	Meadows Taylor		h	
+45430	Tara: A Mahratta Tale	Meadows Taylor		hI	
 45955	A-B-C of Electricity	Wm. H. Meadowcroft		s	
 42556	Girls of the True Blue	L. T. Meade		+c	
 42938	Horsemanship for Women	Theodore H. Mead			
@@ -197,7 +197,7 @@ lets-read/f1dd2565-0ef4-4b25-874a-95848662ef4d	You Won't Bite My Fin	Let’s Rea
 13577	The Meadow-Brook Girls Afloat; Or, the Stormy Cruise of the Red Rover	Janet Aldridge		+ac	
 41136	A Plucky Girl	L. T. Meade		+l	
 25510	Betty Vivian: A Story of Haddo Court School	L. T. Meade		+c	
-44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ah	
+44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ahI	
 28819	The School Queens	L. T. Meade		+c	
 43145	The Squire's Little Girl	L. T. Meade		+c	
 34526	Milton's England	Lucia True Ames Mead		h	4
@@ -205,14 +205,14 @@ lets-read/f1dd2565-0ef4-4b25-874a-95848662ef4d	You Won't Bite My Fin	Let’s Rea
 53202	A Mechanical Account of Poisons in Several Essays	Richard Mead		s	
 18666	Polly: A New-Fashioned Girl	L. T. Meade		+c	
 9367	Meadow Grass: Tales of New England Life	Alice Brown		+y	
-44789	A Noble Queen: A Romance of Indian History (Volume 3 of 3)	Meadows Taylor		hl	
+44789	A Noble Queen: A Romance of Indian History (Volume 3 of 3)	Meadows Taylor		hIl	
 22943	The Nebuly Coat	John Meade Falkner		e	
 19644	Mary's Meadow, and Other Tales of Fields and Flowers	Juliana Horatia Ewing		+cn	
 25467	A Big Temptation	L. T. Meade and others		+ac	
 7231	Light O' the Morning: The Story of an Irish Girl	L. T. Meade		+	
 42725	The Meadow-Brook Girls on the Tennis Courts; Or, Winning Out in the Big Tournament	Janet Aldridge		+ac	
 47705	A Sister of the Red Cross: A Tale of the South African War	L. T. Meade		+h	
-44583	A Noble Queen: A Romance of Indian History (Volume 2 of 3)	Meadows Taylor		hl	
+44583	A Noble Queen: A Romance of Indian History (Volume 2 of 3)	Meadows Taylor		hIl	
 6899	The Children's Pilgrimage	L. T. Meade		+c	
 39705	The Lady of the Forest: A Story for Girls	L. T. Meade		+ac	
 17506	A Little Mother to the Others	L. T. Meade		+c	

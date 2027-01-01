@@ -17,7 +17,7 @@ lets-read/e656833a-587d-4bb9-841e-c36fded011df	It's All the Cat's Fault!	Let’s
 38492	Human Personality and Its Survival of Bodily Death	F. W. H. Myers		pqr	
 22657	Steam, Its Generation and Use	Babcock & Wilcox Company		hs	8
 39341	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 1	Frederick Whymper		ahz	11
-28117	India, Its Life and Thought	John P. Jones		hr	
+28117	India, Its Life and Thought	John P. Jones		hIr	
 9624	Directions for Cookery, in its Various Branches	Eliza Leslie		+k	
 74870	Slang and its analogues past and present, volume 3 [of 7]: A dictionary, historical and comparative, of the…	John Stephen Farmer and William Ernest Henley		h	
 53038	Language: Its Nature, Development and Origin	Otto Jespersen			
@@ -29,7 +29,7 @@ lets-read/e656833a-587d-4bb9-841e-c36fded011df	It's All the Cat's Fault!	Let’s
 41501	How to Read Human Nature: Its Inner States and Outer Forms	William Walker Atkinson		p	
 47015	Mars and Its Canals	Percival Lowell		s	5
 69243	The Kabbalah: its doctrines, development, and literature	Christian D. Ginsburg		hqr	
-63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hi	
+63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hiI	
 71794	The history of our Navy from its origin to the present day, 1775-1897, vol. 1 (of 4)	John Randolph Spears		hz	26
 26142	Peat and its Uses as Fertilizer and Fuel	Samuel W. Johnson		s	3
 70320	The Navy of the American Revolution: Its administration, its policy, and its achievements	Charles Oscar Paullin		hz	
@@ -93,7 +93,7 @@ lets-read/e656833a-587d-4bb9-841e-c36fded011df	It's All the Cat's Fault!	Let’s
 62011	The Sea and Its Living Wonders	G. Hartwig		ns	12
 50056	The Dance: Its Place in Art and Life	Troy Kinney and Margaret West Kinney		j	24
 40022	The History of Chivalry; Or, Knighthood and Its Times, Volume 2 (of 2)	Charles Mills		h	
-47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hr	2
+47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hIr	2
 58849	Steam Navigation and Its Relation to the Commerce of Canada and the United States	James Croil		h	8
 69298	Heraldry as art: An account of its development and practice, chiefly in England	G. W. Eve		hj	41
 75616	The British battle fleet, Vol. 1 (of 2): its inception and growth throughout the centuries to the present day	Fred T. Jane		hz	9
@@ -107,7 +107,7 @@ lets-read/e656833a-587d-4bb9-841e-c36fded011df	It's All the Cat's Fault!	Let’s
 74869	Staffordshire pottery and its history	Josiah C. Wedgwood		h	2
 47264	The Argentine Republic: Its Development and Progress	Pierre Denis		ht	11
 76550	The censorship of the Church of Rome and its influence upon the production and distribution of literature…	George Haven Putnam		h	
-45092	The Post Office of India and Its Story	Geoffrey Clarke		h	
+45092	The Post Office of India and Its Story	Geoffrey Clarke		hI	
 29084	The Cook and Housekeeper's Complete and Universal Dictionary; Including a System of Modern Cookery, in all Its…	Mary Eaton		k	
 45376	The old world and its ways: describing a tour around the world and journeys through Europe	William Jennings Bryan		t	10
 46481	The Turkish Empire, Its Growth and Decay	G. Shaw-Lefevre Eversley		hz	
@@ -125,7 +125,7 @@ lets-read/e656833a-587d-4bb9-841e-c36fded011df	It's All the Cat's Fault!	Let’s
 29718	The Automobile Storage Battery: Its Care And Repair	Otto A. Witte			10
 22005	How to Add Ten Years to your Life and to Double Its Satisfactions	S. S. Curry			
 12027	Crime: Its Cause and Treatment	Clarence Darrow		p	
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
 648	Wild Wales: Its People, Language and Scenery	George Borrow		t	
 38354	The History of the Inquisition of Spain from the Time of its Establishment to the Reign of Ferdinand VII.	Juan Antonio Llorente		hz	
 71795	The history of our Navy from its origin to the present day, 1775-1897, vol. 2 (of 4)	John Randolph Spears		hz	23
@@ -668,7 +668,7 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 62867	Memories of a Hostess: A Chronicle of Eminent Friendships	M. A. De Wolfe Howe and Annie Fields		!b	3
 70445	Host and Guest: a book about dinners, dinner-giving, wines, and desserts	A. V. Kirwan		k	3
 41050	In Hostile Red	Joseph A. Altsheler		ah	
-39991	The Hosts of the Lord	Flora Annie Webster Steel		h	
+39991	The Hosts of the Lord	Flora Annie Webster Steel		hI	
 73064	Moral social: apreciación de Hostos	Eugenio María de Hostos	es	bq	
 46968	The Boy Scouts on War Trails in Belgium; Or, Caught Between Hostile Armies	Herbert Carter		ach	
 64710	Hostage of Tomorrow	Robert Abernathy		!xz	
@@ -709,11 +709,11 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 76598	Ricordi di gioventù: Cose vedute o sapute - 1847-1860	Giovanni Visconti Venosta	it	bh	
 9992	Blackwood's Edinburgh Magazine — Volume 53, No. 327, January, 1843			h	
 11264	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 327, August 16, 1828			fv	
-44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y	
+44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	Iy	
 52536	Väriä ja viivoja: Werner von Heidenstamin, Oscar Levertinin y.m. novelleja	Verner von Heidenstam and others	fi	y	
 54000	Punainen viiva	Ilmari Kianto	fi	!	
 64444	My empress; twenty-three years of intimate life with the empress of all the Russias from her marriage to the…	Marfa Mouchanow		bh	
 18693	Nounou: Histoire de la Moucheronne	Roger Dombre	fr	h	
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 74365	Henkinen tarmo	Henri Bergson	fi	!q	
 78531	Lord Lister No. 0338: De brand in de chemische fabriek	Kurt Matull and others	nl	!	

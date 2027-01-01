@@ -83,7 +83,7 @@
 44478	The Dare Boys in Virginia	Stephen Angus Douglas Cox		ah	
 3035	The Day of the Confederacy: A Chronicle of the Embattled South	Nathaniel W. Stephenson		hz	
 42806	Mary and I: Forty Years with the Sioux	Stephen Return Riggs		bh	
-31226	Rulers of India: Albuquerque	H. Morse Stephens		bhz	
+31226	Rulers of India: Albuquerque	H. Morse Stephens		bhIz	
 15508	Stephen A. Douglas: A Study in American Politics	Allen Johnson		bh	
 30247	Mabel's Mistake	Ann S. Stephens			
 28980	The Life of Sir James Fitzjames Stephen, Bart., K.C.S.I.	Leslie Stephen		b	

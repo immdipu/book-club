@@ -141,7 +141,7 @@ lets-read/7d24e8d2-95a6-4f15-a648-746184534d2b	Porridge	Let’s Read		+A		https:
 8074	La Cité Antique	Fustel de Coulanges	fr	h	
 18940	La cité de Carcassonne	Eugène-Emmanuel Viollet-le-Duc	fr	hj	3
 23589	La cité des eaux	Henri de Régnier	fr		
-64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	t	
+64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	It	
 50839	The chronicles of Enguerrand de Monstrelet, Vol. 01 [of 13]: containing an account of the cruel civil wars…	Enguerrand de Monstrelet		hz	
 73160	The chronicles of Enguerrand de Monstrelet, Vol. 09 [of 13]: containing an account of the cruel civil wars…	Enguerrand de Monstrelet		hz	
 52889	The chronicles of Enguerrand de Monstrelet, Vol. 04 [of 13]: containing an account of the cruel civil wars…	Enguerrand de Monstrelet		hz	
@@ -157,7 +157,7 @@ lets-read/7d24e8d2-95a6-4f15-a648-746184534d2b	Porridge	Let’s Read		+A		https:
 67929	The Bridal Wreath	Sigrid Undset		+h	
 75852	A wreath of cloud: Being the third part of 'The tale of Genji'	Murasaki Shikibu		!	
 16073	Wreaths of Friendship: A Gift for the Young	T. S. Arthur and Francis C. Woodworth		c	6
-58693	A Wreath of Indian Stories	A. L. O. E.		ry	
+58693	A Wreath of Indian Stories	A. L. O. E.		Iry	
 9653	A Wreath of Virginia Bay Leaves	J. B. H.		bo	
 77707	A little child's wreath	Elizabeth Rachel Chapman			
 13889	Dave Ranney	Dave Ranney		+br	

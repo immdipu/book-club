@@ -28,7 +28,7 @@
 1421	Mrs. Lirriper's Legacy	Charles Dickens			
 18959	A Journal From Our Legation in Belgium	Hugh Gibson		bh	11
 6162	Herbert Carter's Legacy; Or, the Inventor's Son	Horatio Alger		+c	
-40142	Miss Stuart's Legacy	Flora Annie Webster Steel			
+40142	Miss Stuart's Legacy	Flora Annie Webster Steel		I	
 75835	Legal antiquities: A collection of essays upon ancient laws and customs	Edward J. White		h	
 17181	Rosalynde; or, Euphues' Golden Legacy	Thomas Lodge		al	
 1384	The Ayrshire Legatees; Or, The Pringle Family	John Galt			
@@ -124,7 +124,7 @@
 66756	Dalrymple's Equation	Paul W. Fairman		+!ex	
 28110	Jimsy: The Christmas Kid	Leona Dalrymple		!c	
 17510	When the Yule Log Burns: A Christmas Story	Leona Dalrymple		!c	
-37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hi	
+37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hiI	
 73665	Kathleen in Ireland	Etta Blaisdell McDonald and Julia Dalrymple		+!cfv	
 15826	Uncle Noah's Christmas Inspiration	Leona Dalrymple		!	
 70740	The Dalrymples	Agnes Giberne		+	

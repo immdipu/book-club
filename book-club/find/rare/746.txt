@@ -69,7 +69,7 @@ lets-read/edd7f425-d804-4832-887e-4eadb6bbc73f	Dad’s Boots	Let’s Read		+A		h
 65623	A Short Treatise on Boots and Shoes, Ancient and Modern	Walter H. Goater		h	
 8191	Our Master: Thoughts for Salvationists about Their Lord	Bramwell Booth		r	
 58870	The Midlander	Booth Tarkington			
-11468	Darkest India	Frederick St. George De Lautour Booth-Tucker		h	
+11468	Darkest India	Frederick St. George De Lautour Booth-Tucker		hI	
 32132	"Long Live the King!"	Guy Boothby		ah	
 65947	The Color of His Boots	W. C. Tuttle		+!auy	
 35277	The Childerbridge Mystery	Guy Boothby		+el	

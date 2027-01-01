@@ -72,7 +72,7 @@ lets-read/84bd2b1f-ec70-4cd8-9a57-28ca8221978b	Knight Times	Let’s Read		+A		ht
 78700	The trail of the White Knight	Bruce Graeme		!	
 32011	Special Delivery	Damon Knight		+!ux	
 27921	The Love of Frank Nineteen	David C. Knight		+!lx	
-3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		t	3
+3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		It	3
 33769	The Harwich Naval Forces: Their Part in the Great War	E. F. Knight		hz	
 32004	The Knights of Arthur	Frederik Pohl		+!x	3
 77701	Ueber den Umgang mit Menschen	Adolf Knigge	de		
@@ -120,12 +120,12 @@ lets-read/84bd2b1f-ec70-4cd8-9a57-28ca8221978b	Knight Times	Let’s Read		+A		ht
 78660	Knight-errant	Edna Lyall			
 63190	Proverbs of All Nations, Compared, Explained, and Illustrated	Walter K. Kelly		+	
 39281	A dictionary of English proverbs and proverbial phrases: with a copious index of principal words			+	6
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 48130	French Idioms and Proverbs	de V. Payen-Payne		+	
 51090	A Polyglot of Foreign Proverbs			+	
 43609	Castles and Chateaux of Old Navarre and the Basque Provinces	M. F. Mansfield		hjt	29
 73959	The provincial letters of Blaise Pascal: A new translation, with historical introduction and notes, by the…	Blaise Pascal		hqr	
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
 26150	The Proverbs of Scotland	Alexander Hislop		+fv	
 48966	The Provinces of the Roman Empire, from Caesar to Diocletian. v. 1	Theodor Mommsen		h	9
 54720	Three Years' Wanderings in the Northern Provinces of China	Robert Fortune		nt	
@@ -137,13 +137,13 @@ lets-read/84bd2b1f-ec70-4cd8-9a57-28ca8221978b	Knight Times	Let’s Read		+A		ht
 63380	Proverbes sur les femmes, l'amitié, l'amour et le mariage	P.-M. Quitard	fr	u	
 57321	Proverb Stories	Louisa May Alcott		cy	
 1559	A Distinguished Provincial at Paris	Honoré de Balzac			
-24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		h	11
+24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		hI	11
 8020	The Bible, King James version, Book 20: Proverbs			+qr	
 41581	Amazing Grace, Who Proves That Virtue Has Its Silver Lining	Kate Trimble Sharber		l	
 51631	Dictionnaire étymologique, historique et anecdotique des proverbes et des locutions proverbiales de la Langue…	P.-M. Quitard	fr		
 58284	The Architecture of Provence and the Riviera	David MacGibbon		hjt	
 25212	A Glossary of Provincial Words & Phrases in use in Somersetshire	Wadham Pigott Williams		+	
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 44866	"Gombo Zhèbes." Little Dictionary of Creole Proverbs	Lafcadio Hearn		fv	
 19103	The discovery of a world in the moone: or, A discovrse tending to prove that 'tis probable there may be…	John Wilkins		qx	
 42189	The Expositor's Bible: The Book of Proverbs	Robert F. Horton		hqr	
@@ -151,7 +151,7 @@ lets-read/84bd2b1f-ec70-4cd8-9a57-28ca8221978b	Knight Times	Let’s Read		+A		ht
 70373	Our Arctic province: Alaska and the Seal Islands	Henry Wood Elliott		h	9
 47169	Buenos Ayres and the Provinces of the Rio de La Plata	Woodbine Parish		h	
 52831	La Comédie humaine - Volume 07. Scènes de la vie de Province - Tome 03	Honoré de Balzac	fr		2
-78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke			3
+78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke		I	3
 56504	Proverbs and Their Lessons	Richard Chenevix Trench		q	
 56442	Romantic Cities of Provence	Mona Caird		t	5
 77853	The Yangtze Valley and beyond: an account of journeys in China, chiefly in the province of Sze Chuan and among…	Isabella L. Bird			23

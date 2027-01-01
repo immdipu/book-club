@@ -2,7 +2,7 @@ lets-read/3218957f-8bee-4fec-a6f9-8e36c4bafade	The Adventures of Supercow	Let’
 lets-read/6b899dec-6691-4225-aa5a-7454d7e6aa3d	Our Superhero Edhi Baba	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6b899dec-6691-4225-aa5a-7454d7e6aa3d/Our-Superhero-Edhi-Baba_eng_PORTRAIT_V12024.04.03T145216+0000.pdf	https://letsread-images.hamropatro.com/q2CnWqgpbxjEp04xlnERpPPitGc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/103dc753-dc34-4fb5-9ba2-d72bff1e7e93.jpg
 lets-read/e8970b26-d4ef-45df-8561-2302bccef6cb	Cat-rescue Superman	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e8970b26-d4ef-45df-8561-2302bccef6cb/Siêu-nhân-cứu-mèo_eng_PORTRAIT_V12025.12.29T142319+0000.pdf	https://letsread-images.hamropatro.com/3YE1qberXiwZlGZtvmBQiFwJZmo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/2b3d47f3-29ad-4c72-8a48-cd8306eaf67f.png
 lets-read/32f5cc76-30d4-485b-9c84-731f5a4cc7eb	The Supernova: Mom	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/32f5cc76-30d4-485b-9c84-731f5a4cc7eb/আমার-মা---সুপারনোভা_eng_PORTRAIT_V12024.04.03T122357+0000.pdf	https://letsread-images.hamropatro.com/eyzUKtCB-OC9bFogqfwhCwKuYQE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/7c4119ed-743a-4473-8b30-50f78bf855c0.jpg
-35690	Omens and Superstitions of Southern India	Edgar Thurston		fv	
+35690	Omens and Superstitions of Southern India	Edgar Thurston		fIv	
 30691	Astounding Stories of Super-Science, December 1930			+!axy	
 61436	Ancient legends, Mystic Charms & Superstitions of Ireland	Wilde		fv	
 72476	Demonologia: or, natural knowledge revealed; being an exposé of ancient and modern superstitions, credulity…	J. S. Forsyth		h	
@@ -66,7 +66,7 @@ lets-read/32f5cc76-30d4-485b-9c84-731f5a4cc7eb	The Supernova: Mom	Let’s Read		
 68362	Memorials of Human Superstition	Jean Louis de Lolme		h	
 37233	Supernatural Religion, Vol. 3 (of 3)	Walter Richard Cassels		hqr	
 38380	The Two Tests: The Supernatural Claims of Christianity Tried by Two of Its Own Rules	Lionel Lisle		hqr	
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 62345	Collectors' Items: Fifty Superb Recipes from Spice Islands	Spice Islands Company		k	
 18191	Essays on the work entitled "Supernatural Religion"	J. B. Lightfoot		hr	
 39494	Poetry of the Supernatural			+!o	
@@ -172,7 +172,7 @@ lets-read/32f5cc76-30d4-485b-9c84-731f5a4cc7eb	The Supernova: Mom	Let’s Read		
 45265	The Story of a Fierce Bad Rabbit	Beatrix Potter		c	
 582	A Collection of Beatrix Potter Stories	Beatrix Potter		+cy	
 46092	A Little Pilgrimage in Italy	Olave M. Potter		t	5
-47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acl	
+47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acIl	
 23350	Cecily Parsley's Nursery Rhymes	Beatrix Potter		co	
 74869	Staffordshire pottery and its history	Josiah C. Wedgwood		h	2
 46779	Pottery and Porcelain, from early times down to the Philadelphia exhibition of 1876	Charles Wyllys Elliott		hj	
@@ -193,7 +193,7 @@ lets-read/32f5cc76-30d4-485b-9c84-731f5a4cc7eb	The Supernova: Mom	Let’s Read		
 36092	North Devon Pottery and Its Export to America in the 17th Century	C. Malcolm Watkins		h	
 38248	Pottery, for Artists, Craftsmen & Teachers	George James Cox		j	2
 60312	The Germ Growers: An Australian story of adventure and mystery	Robert Potter		ae	
-39985	The Potter's Thumb	Flora Annie Webster Steel			
+39985	The Potter's Thumb	Flora Annie Webster Steel		I	
 61034	Douris and the Painters of Greek Vases	Edmond Pottier		hj	
 39528	Mohave Pottery	A. L. Kroeber and Michael J. Harner		!j	
 44930	Palissy the Huguenot Potter: A True Tale	C. L. Brightwell		bhj	
@@ -215,7 +215,7 @@ lets-read/32f5cc76-30d4-485b-9c84-731f5a4cc7eb	The Supernova: Mom	Let’s Read		
 15006	Historic Papers on the Causes of the Civil War	Eugenia Dunlap Potts		h	
 11507	The Lure of San Francisco: A Romance Amid Old Landmarks	Elizabeth Gray Potter and Mabel Thayer Gray		hl	
 31594	The Song of Lancaster, Kentucky	Eugenia Dunlap Potts		ho	
-69721	The flame-gatherers	Margaret Horton Potter		h	
+69721	The flame-gatherers	Margaret Horton Potter		hI	
 64281	How to make pottery	Mary White			8
 32249	The Princess and Joe Potter	James Otis		ac	
 68257	Women wanted: The story written in blood red letters on the horizon of the Great World War	Mabel Potter Daggett		hz	
@@ -259,7 +259,7 @@ lets-read/32f5cc76-30d4-485b-9c84-731f5a4cc7eb	The Supernova: Mom	Let’s Read		
 42362	Caleb West, Master Diver	Francis Hopkinson Smith		a	
 31877	Sea Poems	Cale Young Rice		o	
 41673	Nullification, Secession, Webster's Argument, and the Kentucky and Virginia Resolutions	Caleb William Loring		h	
-18237	A Bird Calendar for Northern India	Douglas Dewar		!n	
+18237	A Bird Calendar for Northern India	Douglas Dewar		!In	
 35474	The Shepherd's Calendar. Volume I (of II)	James Hogg			
 45760	Plays and Lyrics	Cale Young Rice		+do	
 29169	Dictionnaire des calembours et des jeux de mots, lazzis, coqs-à-l'âne, quolibets, quiproquos, amphigouris…	Eugène Le Gai and Pierre-Alexandre Gratet-Duplessis	fr	+u	

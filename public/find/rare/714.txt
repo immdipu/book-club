@@ -11,9 +11,9 @@ lets-read/24154fd3-4ba7-44a0-9c54-759e5026734a	Goat, Dog, Cow, and TV	Let’s Re
 34265	Das Anjekind: Eine Erzählung	Waldemar Bonsels	de		
 27220	Himmelsvolk: Ein Buch von Blumen, Tieren und Gott	Waldemar Bonsels	de	x	
 51254	Norby: Eine dramatische Dichtung	Waldemar Bonsels	de	+d	
-76150	Indiában	Waldemar Bonsels	hu	t	
+76150	Indiában	Waldemar Bonsels	hu	It	
 47202	Blut: Eine Erzählung	Waldemar Bonsels	de		
-24377	Indienfahrt	Waldemar Bonsels	de	t	
+24377	Indienfahrt	Waldemar Bonsels	de	It	
 38650	Wartalun: Der Niedergang eines Geschlechts	Waldemar Bonsels	de		
 73794	Maija-Mehiläisen ihmeelliset seikkailut: Lastenromaani	Waldemar Bonsels	fi	ac	
 75088	Eros és az evangéliumok: Egy csavargó följegyzéseiből	Waldemar Bonsels	hu		

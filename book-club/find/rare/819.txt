@@ -32,7 +32,7 @@ lets-read/316a8d7c-c485-4391-879a-47f168bff0eb	Everyone Eats	Let’s Read		+A		h
 27075	Here and Now Story Book	Lucy Sprague Mitchell		+!cy	
 25565	Representative Plays by American Dramatists: 1856-1911: The New York Idea	Langdon Elwyn Mitchell		+du	
 22023	The Scottish Reformation	Alexander F. Mitchell		h	
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 60598	The Fireless Cook Book	Margaret Johnes Mitchell		k	
 32074	Book Repair and Restoration: A Manual of Practical Suggestions for Bibliophiles	Mitchell S. Buck		!	4
 6485	Hugh Wynne, Free Quaker	S. Weir Mitchell		+h	
@@ -46,10 +46,10 @@ lets-read/316a8d7c-c485-4391-879a-47f168bff0eb	Everyone Eats	Let’s Read		+A		h
 54143	English Lands, Letters and Kings, vol. 4: The Later Georges to Victoria	Donald Grant Mitchell		h	
 15004	Doctor and Patient	S. Weir Mitchell			
 37784	The Rise of Cotton Mills in the South	Broadus Mitchell		!hi	
-16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hqr	
+16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hIqr	
 43780	The Lettsomian Lectures on Diseases and Disorders of the Heart and Arteries in Middle and Advanced Life…	J. Mitchell Bruce			
 40234	The Early Introduction of Bogus Freemasonry in the United States of America and Texas Among Colored Masons	C. L. Mitchell		h	
-19017	Tales of Destiny	Edmund Mitchell		hy	
+19017	Tales of Destiny	Edmund Mitchell		hIy	
 14110	Kernel Cob And Little Miss Sweetclover	George Mitchell		+!acx	3
 62823	Reveries of a Bachelor; or, A Book of the Heart	Donald Grant Mitchell			5
 20230	Jane Journeys On	Ruth Comfort Mitchell		+	

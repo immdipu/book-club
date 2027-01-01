@@ -478,7 +478,7 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 5268	Courts and Criminals	Arthur Cheney Train		h	
 42400	Mr. Punch's Book of Love: Being the Humours of Courtship and Matrimony			u	5
 3476	Henry VIII and His Court: A Historical Novel	L. Mühlbach		h	
-27260	East of Suez	Frederic Courtland Penfield		ht	4
+27260	East of Suez	Frederic Courtland Penfield		hIt	4
 44019	A Course of Mechanical, Magnetical, Optical, Hydrostatical and Pneumatical Experiments	William Whiston and Francis Hauksbee		s	2
 41852	Court Beauties of Old Whitehall: Historiettes of the Restoration	W. R. H. Trowbridge		h	6
 4385	As a Matter of Course	Annie Payson Call		p	
@@ -714,7 +714,7 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 21610	The Secret of the Creation	Howard D. Pollyen		+fqrv	
 42227	A Witch Shall Be Born	Robert E. Howard		+x	
 22581	The Child-Voice in Singing	Francis E. Howard		j	
-47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acl	
+47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acIl	
 69378	Negro workaday songs	Howard Washington Odum and Guy Benton Johnson		!j	5
 41607	Oom Paul's People	Howard Clemens Hillegas		h	
 51246	Great Disasters and Horrors in the World's History	Allen Howard Godbey		h	34
@@ -820,7 +820,7 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 72746	Uncle Wiggily's rolling hoop: or, How the bunny gentleman gets mixed up, and Uncle Wiggily and the Snappy…	Howard Roger Garis		+!acu	8
 73793	The lost race	Robert E. Howard		+ax	
 72707	Sea curse	Robert E. Howard		+fvwxy	
-5900	Umboo, the Elephant	Howard Roger Garis		+!ac	
+5900	Umboo, the Elephant	Howard Roger Garis		+!acI	
 75474	Three little Trippertrots: How they ran away and how they got back again	Howard Roger Garis		+!ac	
 8093	The Canadian Elocutionist	Anna K. Howard			
 71168	Black Canaan	Robert E. Howard		+wxy	

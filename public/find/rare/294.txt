@@ -118,7 +118,7 @@
 7489	Through Central Borneo; an Account of Two Years' Travel in the Land of Head-Hunters Between the Years 1913 and…	Carl Lumholtz		t	
 28529	An Impartial Narrative of the Most Important Engagements Which Took Place Between His Majesty's Forces and the…	John Jones		hz	
 70431	Between two thieves	Richard Dehan			
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhIz	
 22143	The Panama Canal Conflict between Great Britain and the United States of America	L. Oppenheim		h	
 33568	History of the War Between Mexico and the United States, with a Preliminary View of its Origin, Volume 1	Brantz Mayer		hz	
 30375	The Conflict between Private Monopoly and Good Citizenship	John Graham Brooks		hi	
@@ -150,7 +150,7 @@
 52430	"Nothing Between"	Edward Hoare		hqr	
 36988	An Englishman's View of the Battle between the Alabama and the Kearsarge	Frederick Milnes Edge		hz	
 6303	The Duel Between France and Germany	Charles Sumner		hz	
-71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji			
+71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji		I	
 26802	King Diderik and the fight between the Lion and Dragon, and Other Ballads			+fov	
 63613	The Space Between	Robert E. Gilbert		!ax	
 20702	A General Plan for a Mail Communication by Steam, Between Great Britain and the Eastern and Western Parts of…	James MacQueen		h	

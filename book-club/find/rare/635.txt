@@ -42,7 +42,7 @@
 20283	Women's Wild Oats: Essays on the Re-fixing of Moral Standards	C. Gasquoine Hartley		h	
 44355	Il re dei re, vol. 3	Ferdinando Petruccelli della Gattina	it	h	
 28403	Racconti umoristici: In cerca di morte; Re per ventiquattrore	Iginio Ugo Tarchetti	it	uy	
-20370	Rhymes of the East and Re-collected Verses	Dum-Dum		ou	
+20370	Rhymes of the East and Re-collected Verses	Dum-Dum		Iou	
 71094	Re-creations	Grace Livingston Hill			
 24840	The Re-echo Club	Carolyn Wells		ou	
 74590	Hearings of the International Joint Commission in re remedies for the pollution of boundary waters between the…	International Joint Commission			
@@ -56,7 +56,7 @@
 21654	In and Around Berlin	Minerva Brace Norton		t	
 22669	The Young Miner; Or, Tom Nelson in California	Horatio Alger		+ac	
 21340	The Little Gold Miners of the Sierras and Other Stories	Joaquin Miller		acy	
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		Iy	
 52839	Texas Rocks and Minerals: An Amateur's Guide	Roselle M. Girard		s	6
 29926	Hittel on Gold Mines and Mining	John S. Hittell		h	
 26993	The Copper Princess: A Story of Lake Superior Mines	Kirk Munroe		a	

@@ -211,8 +211,8 @@
 54411	Gunpowder and Ammunition, Their Origin and Progress	H. W. L. Hime		hs	
 13306	Blackwood's Edinburgh Magazine — Volume 55, No. 339, January, 1844			h	
 11312	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 339, November 8, 1828				
-7964	The mystery of Cloomber	Arthur Conan Doyle		e	
-72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	e	
+7964	The mystery of Cloomber	Arthur Conan Doyle		eI	
+72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	eI	
 29724	Trees of the Northern United States	A. C. Apgar		ns	9
 43729	The Lost Pibroch, and other Sheiling Stories	Neil Munro		+fjvy	
 51042	The Nakimu Caves, Glacier Dominion Park, B. C.	Canada. National Parks Branch		nst	

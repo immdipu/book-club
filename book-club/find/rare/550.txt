@@ -7,9 +7,9 @@ lets-read/c16c0d76-7c03-4f06-a31c-1b82904869fb	The Ok Om Bok Festival	Let’s Re
 53146	Jorden och solsystemet: Några blad ur historien om vetenskapens strider	Karl Bohlin	sv	hs	
 52291	Om medeltidens skådespel	Gustaf Edvard Ingelius	sv	dh	
 19832	In en om Java's Paradijs	A. Koorevaar	nl	t	
-69586	Om: The secret of Ahbor Valley	Talbot Mundy		+a	
+69586	Om: The secret of Ahbor Valley	Talbot Mundy		+aI	
 52758	Om Tanke- och Yttrandefrihet	John Stuart Mill	sv	q	
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	fIrv	
 51825	Folksångerna om Robin Hood: Akademisk afhandling	Carl Gustaf Estlander	sv	fhv	
 53114	Om mordet på Karl XII: Historisk och juridisk undersökning	Olaf Johan Hultgren	sv	hz	
 41786	Maria: En Bog om Kærlighed	Peter Nansen	da	+l	
@@ -114,7 +114,7 @@ lets-read/c16c0d76-7c03-4f06-a31c-1b82904869fb	The Ok Om Bok Festival	Let’s Re
 56937	Christmas on the briny: The innocents abroad; or, A holiday trip to the Abrolhos Islands	W. Bede Christie		at	
 24852	The Wonders of the Jungle, Book One	Sarath Kumar Ghosh		+cn	
 27463	The Wonders of the Jungle, Book Two	Sarath Kumar Ghosh		cn	
-24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		h	
+24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		hI	
 32910	With Wolseley to Kumasi: A Tale of the First Ashanti War	F. S. Brereton		!ah	
 72188	How old are fossils?	Sharat Kumar Roy		!s	
 19137	Kumarrusmatka	Robert Kiljander	fi	du	
@@ -123,7 +123,7 @@ lets-read/c16c0d76-7c03-4f06-a31c-1b82904869fb	The Ok Om Bok Festival	Let’s Re
 38528	The First Governess of the Netherlands, Margaret of Austria	Eleanor E. Tremayne		bh	3
 28040	Robin Tremayne	Emily Sarah Holt		+h	
 26941	Wanted—7 Fearless Engineers!	Frederick Orlin Tremaine		+ax	
-1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		u	
+1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		Iu	
 41275	Miles Tremenhere: A Novel. Vol. 1 of 2	Annette Marie Maillard		l	
 39606	Ande Trembath: A Tale of Old Cornwall England	Matthew Stanley Kemp		h	
 41276	Miles Tremenhere: A Novel. Vol. 2 of 2	Annette Marie Maillard		l	

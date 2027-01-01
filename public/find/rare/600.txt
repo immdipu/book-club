@@ -18,7 +18,6 @@
 65420	Isabeau de Bavière, reine de France. La jeunesse, 1370-1405	Marcel Thibault	fr	bh	
 13856	La reine Margot - Tome I	Alexandre Dumas and Auguste Maquet	fr	h	
 56089	An American Diplomat in China	Paul S. Reinsch		h	
-7377	Five Lectures on Reincarnation	Swami Abhedananda		qr	
 32034	König Nußknacker und der arme Reinhold	Heinrich Hoffmann	de	+cx	4
 18199	Le Collier de la Reine, Tome I	Alexandre Dumas and Auguste Maquet	fr	+h	
 75887	Jacques Louis David and the French Revolution	Wilhelm Reinhold Valentiner		!bhj	6
@@ -119,7 +118,7 @@
 9640	Georgian poetry, 1920-22			!o	
 22419	The Arena, Volume 4, No. 22, September, 1891			qr	3
 25030	Lippincott's Magazine of Popular Literature and Science, Vol. 22, November, 1878			hn	
-52309	Twenty-Two Goblins. Translated from the Sanskrit			+fvy	3
+52309	Twenty-Two Goblins. Translated from the Sanskrit			+fIvy	3
 18985	Narrative of a Journey to the Shores of the Polar Sea, in the years 1819-20-21-22, Volume 2	John Franklin		ht	
 16297	The Philippine Islands, 1493-1898 — Volume 22 of 55			h	
 11137	Twenty-Two Years a Slave, and Forty Years a Freeman	Austin Steward		bh	
@@ -139,7 +138,7 @@
 7922	American Historical and Literary Curiosities, Part 22.	J. Jay Smith		h	
 44591	The Knickerbocker, Vol. 22, No. 6, December 1843			o	
 42784	Notes and Queries, Number 169, January 22, 1853			fhv	
-2290	Twenty-Two Goblins			+fv	
+2290	Twenty-Two Goblins			+fIv	
 47828	The Knickerbocker, Vol. 22, No. 3, September 1843			o	
 49469	The Wide World Magazine, Vol. 22, No. 128, November, 1908			aty	7
 8296	Scientific American Supplement, No. 303, October 22, 1881			s	6

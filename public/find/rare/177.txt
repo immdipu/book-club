@@ -217,7 +217,7 @@ lets-read/8b632cfb-5ab7-4aec-b9b3-9259002475ee	The Humanitarian	Let’s Read		+A
 33795	Pictures of German Life in the XVth, XVIth, and XVIIth Centuries, Vol. II.	Gustav Freytag		hz	
 34381	Great Musical Composers: German, French, and Italian	George T. Ferris		bhj	
 68838	Der Graf von Saint-Germain: Das Leben eines Alchimisten	Gustav Berthold Volz	de	bh	5
-17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		o	
+17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		Io	
 43666	The German Emperor as Shown in His Public Utterances	German Emperor William II		h	
 77891	Handbuch der Germanischen Mythologie	Wolfgang Golther	de		
 2071	Stories by English Authors: Germany (Selected by Scribners)			y	
@@ -294,7 +294,7 @@ lets-read/8b632cfb-5ab7-4aec-b9b3-9259002475ee	The Humanitarian	Let’s Read		+A
 37942	A Tale of the Kloster: A Romance of the German Mystics of the Cocalico	Brother Jabez and Ulysses Sidney Koons		hr	
 14521	Memories: A Story of German Love	F. Max Müller			
 54296	The German Army in Belgium, the White Book of May 1915	Germany. Auswärtiges Amt		hz	
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhIz	
 42721	A German deserter's war experience			bhz	
 49933	The Mentor: Two Early German Painters, Dürer and Holbein, Vol. 1, Num. 48, Serial No. 48	Frank Jewett Mather		hj	
 14626	The Boy Allies with the Victorious Fleets; Or, The Fall of the German Navy	Clair W. Hayes		+ah	
@@ -691,7 +691,13 @@ lets-read/8b632cfb-5ab7-4aec-b9b3-9259002475ee	The Humanitarian	Let’s Read		+A
 61592	The Radio Girls at Forest Lodge; or, The Strange Hut in the Swamp	Margaret Penrose		+ace	
 36426	The Motor Girls at Camp Surprise; Or, The Cave in the Mountains	Margaret Penrose		+ac	
 60392	A Treatise on Electricity	Francis Penrose		qs	
-35895	The Gospel of Buddha, Compiled from Ancient Records	Paul Carus		qr	5
+39996	The History of Painting in Italy, Vol. 5 (of 6)	Luigi Lanzi		hj	
+41533	The History of Painting in Italy, Vol. 6 (of 6)	Luigi Lanzi		hj	
+34479	The History of Painting in Italy, Vol. 1 (of 6)	Luigi Lanzi		hj	
+34645	The History of Painting in Italy, Vol. 3 (of 6)	Luigi Lanzi		hj	
+34585	The History of Painting in Italy, Vol. 2 (of 6)	Luigi Lanzi		hj	
+38967	The History of Painting in Italy, Vol. 4 (of 6)	Luigi Lanzi		hj	
+35571	Felix Lanzberg's Expiation	Ossip Schubin			
 22782	The Buddha: A Drama in Five Acts and Four Interludes	Paul Carus		+dr	
 48495	Nietzsche and Other Exponents of Individualism	Paul Carus		q	
 51899	Loafing along Death Valley trails: a personal narrative of people and places	William Caruthers		+!aht	7
@@ -706,13 +712,6 @@ lets-read/8b632cfb-5ab7-4aec-b9b3-9259002475ee	The Humanitarian	Let’s Read		+A
 36753	The Cavaliers of Virginia, vol. 2 of 2	William Alexander Caruthers		hl	
 33829	The Nightriders' Feud	Walter Caruth McConnell		ae	
 77226	Briefe über Göthe's Faust.	Carl Gustav Carus	de		
-39996	The History of Painting in Italy, Vol. 5 (of 6)	Luigi Lanzi		hj	
-41533	The History of Painting in Italy, Vol. 6 (of 6)	Luigi Lanzi		hj	
-34479	The History of Painting in Italy, Vol. 1 (of 6)	Luigi Lanzi		hj	
-34645	The History of Painting in Italy, Vol. 3 (of 6)	Luigi Lanzi		hj	
-34585	The History of Painting in Italy, Vol. 2 (of 6)	Luigi Lanzi		hj	
-38967	The History of Painting in Italy, Vol. 4 (of 6)	Luigi Lanzi		hj	
-35571	Felix Lanzberg's Expiation	Ossip Schubin			
 43347	Rossetti	Lucien Pissarro		bj	
 2100	Bibeln, Gamla och Nya Testamentet		sv	r	
 63851	"Gamle Norge": Rambles and Scrambles in Norway	R. T. Pritchett		t	

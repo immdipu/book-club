@@ -16,7 +16,7 @@
 54392	A Complete History of Music	W. J. Baltzell		hj	9
 22169	The Story of the Barbary Corsairs	Stanley Lane-Poole and J. D. Jerrold Kelley		hz	8
 22049	A Literary History of the English People, from the Origins to the Renaissance	J. J. Jusserand		h	
-52523	Indian Palmistry	J. B. Dale		r	
+52523	Indian Palmistry	J. B. Dale		Ir	
 27920	Ben Comee: A tale of Rogers's Rangers, 1758-59	M. J. Canavan		+ah	
 20417	The Outline of Science, Vol. 1 (of 4)	J. Arthur Thomson		s	37
 27811	Macaria	Augusta J. Evans		lz	
@@ -110,7 +110,7 @@
 56149	A rebours	J.-K. Huysmans	fr		3
 17903	Writing the Photoplay	J. Berg Esenwein and Arthur Leeds		d	
 25535	Montaigne and Shakspere	J. M. Robertson		dq	
-75542	The coins of India	C. J. Brown		h	
+75542	The coins of India	C. J. Brown		hI	
 14553	A catechism of Christian doctrine, no. 3 : for two years' course for post-confirmation classes	J. De Concilio and others		r	
 55484	Lucian the dreamer	J. S. Fletcher			
 41807	The Panama Canal	Frederic J. Haskin		h	3
@@ -276,7 +276,7 @@
 37631	Memoirs of the Life of Sir Walter Scott, Volume 6 (of 10)	J. G. Lockhart		b	
 49687	Early Renaissance Architecture in England	J. Alfred Gotch		hj	26
 53478	The Blackmore Country	F. J. Snell		bt	9
-47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hz	3
+47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hIz	3
 33901	The Little Minister	J. M. Barrie		+l	2
 444	System of Economical Contradictions; Or, The Philosophy of Misery	P.-J. Proudhon		iq	
 47648	Geology: The Science of the Earth's Crust	William J. Miller		!s	6
@@ -293,7 +293,7 @@
 61065	Modern American Drinks: How to Mix and Serve All Kinds of Cups and Drinks	George J. Kappeler		+k	
 40423	Lessons in the Art of Illuminating	W. J. Loftie		hj	
 52917	A Bible History of Baptism	Samuel J. Baird		hr	
-40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hu	
+40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hIu	
 75869	A doctor enjoys Sherlock Holmes	Edward J. Van Liere		!	
 5308	The Paradise Mystery	J. S. Fletcher		+e	
 34912	Woman in Science	J. A. Zahm		hs	
@@ -437,7 +437,7 @@
 47386	Yorkshire Oddities, Incidents, and Strange Events	S. Baring-Gould		fhv	
 24937	Mike Marble: His Crotchets and Oddities.	Francis C. Woodworth		+cy	
 71840	Little Miss Oddity	Amy Ella Blanchard		+c	
-54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy	
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fIvwy	
 73991	The orchestra and its instruments	Esther Singleton		j	5
 6598	American Woman's Home: Or, Principles of Domestic Science;	Catharine Esther Beecher and Harriet Beecher Stowe		r	
 19438	The Hero of Esthonia and Other Studies in the Romantic Literature of That Country	W. F. Kirby		fv	

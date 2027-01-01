@@ -35,7 +35,7 @@ lets-read/b861194d-e6ba-41ee-b700-f13bdba48cb0	The Old Couple and Selroti	Let’
 43327	Rodin: The Man and His Art, with Leaves from His Note-book	Judith Cladel		!bj	9
 15573	Judith of the Plains	Marie Manning			
 51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh	
-21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hr	
+21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hIr	
 47218	The Daughter of Heaven	Judith Gautier and Pierre Loti		+dh	
 15879	Elene; Judith; Athelstan, or the Fight at Brunanburh; Byrhtnoth, or the Fight at Maldon; and the Dream of the…			ho	
 47345	Mémoires d'un Éléphant blanc	Judith Gautier	fr		11
@@ -125,7 +125,7 @@ lets-read/b861194d-e6ba-41ee-b700-f13bdba48cb0	The Old Couple and Selroti	Let’
 51108	Medley Dialect Recitations, Comprising a Series of the Most Popular Selections in German, French, and Scotch			+u	
 36700	A New Medley of Memories	David Oswald Hunter Blair		bhr	
 7343	The Church and the Empire	D. J. Medley		h	
-56245	India and Indian Engineering.	J. G. Medley		ht	
+56245	India and Indian Engineering.	J. G. Medley		hIt	
 74757	Viennese medley	Edith O'Shaughnessy			
 32467	The Medley			co	
 46764	The Birds of Washington (Volume 1 of 2)	William Leon Dawson and John Hooper Bowles		ns	11

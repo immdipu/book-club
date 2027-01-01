@@ -128,7 +128,7 @@ lets-read/8ee2e5ca-fd64-4923-b61b-062487d26443	The Wooden Triangle	Let’s Read	
 38832	A Life's Secret: A Novel	Henry Wood		+	
 52008	Dante Rossetti and the Pre-Raphaelite movement	Esther Wood		bhj	
 49724	Snow-White; or, The House in the Wood	Laura Elizabeth Howe Richards		+c	
-70847	The new spirit in India	Henry Woodd Nevinson		h	5
+70847	The new spirit in India	Henry Woodd Nevinson		hI	5
 26598	Seasoning of Wood	J. B. Wagner		s	4
 42527	Trails Through Western Woods	Helen Fitzgerald Sanders		fhv	
 42307	Frank in the Woods	Harry Castlemon		+ac	
@@ -412,7 +412,7 @@ lets-read/8ee2e5ca-fd64-4923-b61b-062487d26443	The Wooden Triangle	Let’s Read	
 40336	The Agrarian Problem in the Sixteenth Century	R. H. Tawney		!h	7
 2899	The Agrarian Crusade: A Chronicle of the Farmer in Politics	Solon J. Buck		!h	
 12638	Public Lands and Agrarian Laws of the Roman Republic	Andrew Stephenson		h	
-12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hjt	
+12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hIjt	
 30933	Sherlock Holmes: De Agra-Schat	Arthur Conan Doyle	nl	e	
 22640	Multatuli	Jeanette van den Bergh van Eysinga-Elias	nl	!bh	
 25495	Liesje van den Lompenmolen	W. Heimburg	nl		
@@ -457,7 +457,7 @@ lets-read/8ee2e5ca-fd64-4923-b61b-062487d26443	The Wooden Triangle	Let’s Read	
 77701	Ueber den Umgang mit Menschen	Adolf Knigge	de		
 52118	Der Wanderer zwischen den Welten: Ein Kriegserlebnis	Walter Flex	de	bhz	
 10117	Den siste Atenaren	Viktor Rydberg	sv	h	
-23341	De monumenten van den Girnar	Delphine Menant	nl	ht	
+23341	De monumenten van den Girnar	Delphine Menant	nl	hIt	
 27486	De Vurige Oven: Een verhaal uit den tijd der dragonades in Nederland	J. A. Wormser	nl	h	
 14142	Land und Volk in Afrika, Berichte aus den Jahren 1865-1870	Gerhard Rohlfs	de	ht	
 41883	Gesänge aus den drei Reichen: Ausgewählte Gedichte	Franz Werfel	de	+o	

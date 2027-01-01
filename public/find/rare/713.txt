@@ -32,7 +32,7 @@ lets-read/29ca7ce9-3180-4547-acd4-29425e201a3d	Little Chick and Little Duck	Let‚
 14809	The Origin and Deeds of the Goths	Jordanes		fhv	
 52069	Lives of Boulton and Watt. Principally from the Original Soho Mss.	Samuel Smiles		bh	4
 1287	The Poems of Goethe, Translated in the Original Metres	Johann Wolfgang von Goethe		o	
-63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hi	
+63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hiI	
 71794	The history of our Navy from its origin to the present day, 1775-1897, vol. 1 (of 4)	John Randolph Spears		hz	26
 71797	The history of our Navy from its origin to the present day, 1775-1897, vol. 4 (of 4)	John Randolph Spears		hz	36
 71772	Origins of the 'Forty-five: and other papers relating to that rising			h	
@@ -82,7 +82,7 @@ lets-read/29ca7ce9-3180-4547-acd4-29425e201a3d	Little Chick and Little Duck	Let‚
 64578	Magic Shadows: The Story of the Origin of Motion Pictures	Martin Quigley		!hj	5
 54411	Gunpowder and Ammunition, Their Origin and Progress	H. W. L. Hime		hs	
 77820	Select letters of Christopher Columbus: With other original documents relating to his four voyages to the New‚Ä¶	Christopher Columbus			
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
 46884	The Origin of Man and of His Superstitions	Carveth Read		qs	
 52406	Prehistoric man: researches into the origin of civilisation in the Old and the New world	Daniel Wilson		h	3
 71795	The history of our Navy from its origin to the present day, 1775-1897, vol. 2 (of 4)	John Randolph Spears		hz	23
@@ -322,8 +322,8 @@ lets-read/29ca7ce9-3180-4547-acd4-29425e201a3d	Little Chick and Little Duck	Let‚
 67942	The honey bee: a manual of instruction in apiculture	Frank Benton		s	4
 58385	The American Apiculturist. Vol. III. No. 6, June 15, 1885			ns	
 22848	Sandhya: Songs of twilight	Dhan Gopal Mukerji		o	
-24460	Kari the elephant	Dhan Gopal Mukerji		+ac	
-72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+ac	3
+24460	Kari the elephant	Dhan Gopal Mukerji		+acI	
+72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+acI	3
 22355	Schelmuffskys wahrhaftige, kuri√∂se und sehr gef√§hrliche Reisebeschreibung zu Wasser und zu Lande	Christian Reuter	de	au	
 63800	Kultur-Kuriosa, Erster Band	Max Kemmerich	de	h	
 63801	Kultur-Kuriosa, Zweiter Band	Max Kemmerich	de	hu	

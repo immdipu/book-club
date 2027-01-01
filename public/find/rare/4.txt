@@ -7,7 +7,7 @@
 64977	The Protocols and world revolution: including a translation and analysis of the "Protocols of the meetings of…	Sergiei Nilus		!h	
 1397	The Ruins; Or, Meditation on the Revolutions of Empires and the Law of Nature	C.-F. Volney		hq	
 26777	A Revolução Portugueza: O 5 de Outubro (Lisboa 1910)	Francisco Jorge de Abreu	pt	h	6
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
 70320	The Navy of the American Revolution: Its administration, its policy, and its achievements	Charles Oscar Paullin		hz	
 49352	The Pictorial Field-Book of the Revolution, Vol. 2 (of 2)	Benson John Lossing		ht	
 27488	Lectures on the French Revolution	John Emerich Edward Dalberg Acton Acton		h	
@@ -123,8 +123,8 @@
 8154	Revolutionary Heroes, and Other Historical Papers	James Parton		bh	
 16026	De Quincey's Revolt of the Tartars	Thomas De Quincey		h	
 8465	The Russian Revolution; The Jugo-Slav Movement	Alexander Petrunkevitch and others		!h	
-49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhz	
-52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		h	
+49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhIz	
+52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		hI	
 70153	Historia del levantamiento, guerra y revolución de España (5 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz	
 38523	The Noank's Log: A Privateer of the Revolution	William O. Stoddard		+ah	
 20816	Socialism as it is: a survey of the world-wide revolutionary movement	William English Walling		h	
@@ -241,12 +241,12 @@
 27214	Cuentos y diálogos	Juan Valera	es	fvy	
 52093	Las Ilusiones del Doctor Faustino, v.1	Juan Valera	es		
 74129	The history of the Twentieth (Light) Division	Valentine Erskine Inglefield		hz	2
-16444	Indian Unrest	Valentine Chirol		h	
+16444	Indian Unrest	Valentine Chirol		hI	
 53380	The Republic of the Southern Cross, and other stories	Valery Yakovlevich Bryusov		xy	
 55246	Yorkshire Vales and Wolds	Gordon Home		!ht	5
 14985	Valere aude (dare to be healthy): or, The light of physical regeneration	Louis Dechmann			
 2417	Okewood of the Secret Service	Valentine Williams		+ez	
-15586	India, Old and New	Valentine Chirol		h	
+15586	India, Old and New	Valentine Chirol		hI	
 46319	The vale of Lyvennet: its picturesque peeps and legendary lore	John Salkeld Bland		fhv	
 10362	Sketches of the East Africa Campaign	Robert Valentine Dolbey		hz	
 35882	A vuela pluma: colección de artículos literarios y políticos	Juan Valera	es		

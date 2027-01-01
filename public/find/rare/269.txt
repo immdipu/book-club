@@ -71,7 +71,7 @@ lets-read/004d0fa3-bdd2-4aa2-aff4-22ff587eed0f	Different Houses	Let’s Read		+A
 21594	Fred Fenton on the Crew; Or, The Young Oarsmen of Riverport School	Allen Chapman		ac	
 35561	Encyclopaedia Britannica, 11th Edition, "Fenton, Edward" to "Finistere"				
 23763	Fred Fenton on the Track; Or, The Athletes of Riverport School	Allen Chapman		ac	
-27886	India and the Indians	Edward Fenton Elwin		hr	
+27886	India and the Indians	Edward Fenton Elwin		hIr	
 11720	Fenton's Quest	M. E. Braddon		l	
 78879	Animals of ancient lands	Carroll Lane Fenton		!	4
 24911	Young Glory and the Spanish cruiser: or, a brave fight against odds	Walter Fenton Mott		+ahz	
@@ -232,7 +232,7 @@ lets-read/004d0fa3-bdd2-4aa2-aff4-22ff587eed0f	Different Houses	Let’s Read		+A
 37648	A Century of Emblems	George Spencer Cautley		joqr	11
 28172	A Solemn Caution Against the Ten Horns of Calvinism	Thomas Taylor		r	
 32054	Stamped Caution	Raymond Z. Gallun		+!x	
-37048	A Caution to the Directors of the East-India Company			hi	
+37048	A Caution to the Directors of the East-India Company			hiI	
 68337	A caution to Great Britain and her colonies, in a short representation of the calamitous state of the enslaved…	Anthony Benezet		h	
 36656	A Seasonable Warning and Caution against the Insinuations of Papists and Jacobites in favour of the Pretender	Daniel Defoe		hr	
 47655	Six Girls and Bob: A Story of Patty-Pans and Green Fields	Marion Ames Taggart		c	

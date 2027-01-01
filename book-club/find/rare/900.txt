@@ -144,7 +144,7 @@ lets-read/0a007f7f-ac11-4c48-a0ed-75741f62cf0b	Botse-Botse Wants to Get Married	
 8729	The Dancing Mouse: A Study in Animal Behavior	Robert Mearns Yerkes		ps	
 40802	The Behavior of the Honey Bee in Pollen Collecting	Dana Brackenridge Casteel		!ns	
 10843	The Mental Life of Monkeys and Apes: A Study of Ideational Behavior	Robert Mearns Yerkes		ps	
-57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh	
+57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bhI	
 74899	The behaviour book: A manual for ladies	Eliza Leslie			
 10928	Bengal Dacoits and Tigers	Maharani of Cooch Behar Sunity Devee		+a	
 51638	Die Akkumulatoren: ihre Theorie, Herstellung, Behandlung und Verwendung.	Willibald Bermbach	de	s	2

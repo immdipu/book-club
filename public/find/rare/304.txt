@@ -54,7 +54,7 @@ lets-read/208be41e-ccb7-4c67-9550-d35d9f0301a4	My Big Sister Can Do Anything	Let
 24118	We Didn't Do Anything Wrong, Hardly	Roger Kuykendall		+uxy	
 61550	On Anything	Hilaire Belloc			
 26745	Travels in Peru, on the Coast, in the Sierra, Across the Cordilleras and the Andes, into the Primeval Forests	Johann Jakob von Tschudi		nt	
-55593	Travels in Peru and India	Clements R. Markham		hst	4
+55593	Travels in Peru and India	Clements R. Markham		hIst	4
 10772	Inca Land: Explorations in the Highlands of Peru	Hiram Bingham		ht	5
 53080	The Myths of Mexico & Peru	Lewis Spence		fhv	7
 36901	Zwischen neun und neun	Leo Perutz	de	+!	
@@ -164,7 +164,7 @@ lets-read/208be41e-ccb7-4c67-9550-d35d9f0301a4	My Big Sister Can Do Anything	Let
 41508	Seven Legs Across the Seas: A Printer's Impressions of Many Lands	Samuel Murray		at	
 53482	The Russian Advance	Marr Murray		hz	
 25265	Il cristianesimo e la religione di domani	Romolo Murri	it	qr	
-16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hqr	
+16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hIqr	
 51752	If You Was a Moklin	Murray Leinster		+!x	
 41586	The Red Dust	Murray Leinster		!x	
 24301	The Camp in the Snow; Or, Besieged by Danger	William Murray Graydon		+a	

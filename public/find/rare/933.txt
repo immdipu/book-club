@@ -185,7 +185,7 @@
 14728	The Crime Against Europe: A Possible Outcome of the War of 1914	Roger Casement		h	
 55316	The Bitter Cry of Outcast London	Andrew Mearns and William C. Preston		hr	
 20745	An Outcast; Or, Virtue and Faith	F. Colburn Adams			
-38195	The Outcaste	F. E. Penny		+	
+38195	The Outcaste	F. E. Penny		+I	
 71086	The outcast	Selma Lagerlöf		+	
 19387	The Outcasts	William Alexander Fraser		a	
 64644	The Outcasts of Solar III	Robert Emmett McDowell		!x	

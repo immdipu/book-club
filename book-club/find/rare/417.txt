@@ -123,7 +123,7 @@ lets-read/ccc620e7-743a-4f3c-bb95-d68f2f403842	An Ice Cream Trade	Let’s Read		
 68276	Slavery and the slave trade in Africa	Henry M. Stanley		h	
 52207	Dick Kent, Fur Trader	M. M. Oblinger		+ae	
 19483	La manière de bien traduire d'une langue en aultre	Etienne Dolet	fr		
-36939	Free Trade with India	Common sense		hi	
+36939	Free Trade with India	Common sense		hiI	
 47890	Traduzioni	Francesco Domenico Guerrazzi	it	hl	
 11424	The Trade Union Woman	Alice Henry		h	
 49838	Jack of No Trades	Evelyn E. Smith		!x	
@@ -143,7 +143,7 @@ lets-read/ccc620e7-743a-4f3c-bb95-d68f2f403842	An Ice Cream Trade	Let’s Read		
 24837	The Trader's Wife	Louis Becke		+	
 70784	Money and trade considered: With a proposal for supplying the nation with money	John Law		i	
 65637	The Hawks of Hawk-Hollow: A Tradition of Pennsylavania	Robert Montgomery Bird		fhv	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 60066	Kiana: a Tradition of Hawaii	James Jackson Jarves		ah	
 28704	Free Ships: The Restoration of the American Carrying Trade	John Codman		hi	
 48427	Supplement to Commerce Reports Daily Consular and Trade Reports: Turkey, Harput	Leslie A. Davis		!hi	
@@ -209,7 +209,7 @@ lets-read/ccc620e7-743a-4f3c-bb95-d68f2f403842	An Ice Cream Trade	Let’s Read		
 49968	Fort Jefferson National Monument, Florida	United States. National Park Service		hnz	
 15590	Rough Stone Monuments and Their Builders	T. Eric Peet		h	
 37101	Humpback Whales in Glacier Bay National Monument, Alaska	United States. Marine Mammal Commission		n	
-66595	Monumentum Ancyranum: The Deeds of Augustus	Emperor of Rome Augustus		bh	
+66595	Monumentum Ancyranum: The Deeds of Augustus	Augustus		bh	
 47217	Fort Sumter National Monument, South Carolina	Frank Barnes		hz	3
 47493	Fort Pulaski National Monument, Georgia	Ralston B. Lattimore		hz	2
 55363	Wild Flowers of Zion and Bryce Canyon National Parks and Cedar Breaks National Monument	Carl E. Jepson and Leland F. Allen		!n	9
@@ -229,7 +229,7 @@ lets-read/ccc620e7-743a-4f3c-bb95-d68f2f403842	An Ice Cream Trade	Let’s Read		
 65891	El Morro Trails: El Morro National Monument, New Mexico	Southwest Parks and Monuments Association		hnt	3
 62641	The History of Badlands National Monument and the White River (Big) Badlands of South Dakota	Ray H. Mattison and Robert A. Grom		!h	4
 49058	Ocmulgee National Monument, Georgia	G. D. Pope		h	3
-23341	De monumenten van den Girnar	Delphine Menant	nl	ht	
+23341	De monumenten van den Girnar	Delphine Menant	nl	hIt	
 29350	The Ancient Monuments of North and South America, 2nd ed.	C. S. Rafinesque		h	
 50932	Petrified Forest National Monument, Arizona	Dama Margaret Smith		!hs	
 71777	Of Yankee granite: An account of the building of the Bunker Hill Monument	Edward Herbert Cameron		!hj	3
@@ -271,7 +271,7 @@ lets-read/ccc620e7-743a-4f3c-bb95-d68f2f403842	An Ice Cream Trade	Let’s Read		
 15368	Fugitive Pieces	George Gordon Byron Byron		o	
 7971	The fugitive	Rabindranath Tagore		+o	
 15130	The Fugitive Blacksmith	James W. C. Pennington		bh	
-16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ah	
+16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ahI	
 39103	The circus, and other essays and fugitive pieces	Joyce Kilmer			
 34594	Fugitive Slaves (1619-1865)	Marion Gleason McDougall		h	
 2912	The Fugitive: A Play in Four Acts	John Galsworthy		+d	
@@ -337,7 +337,7 @@ lets-read/ccc620e7-743a-4f3c-bb95-d68f2f403842	An Ice Cream Trade	Let’s Read		
 32188	Eikon Basilike	Charles I and John Gauden		bhr	
 35848	Gaudeamus! Humorous Poems	Joseph Victor von Scheffel		ou	
 67783	Gaudenzia, Pride of the Palio	Marguerite Henry		+!ac	4
-7175	The Tattva-Muktavali	Gaudapurnanandacakravarti		oqr	
+7175	The Tattva-Muktavali	Gaudapurnanandacakravarti		Ioqr	
 34578	The Life or Legend of Gaudama, the Buddha of the Burmese (Volume I)	Paul Ambroise Bigandet		bhr	
 1474	The Illustrious Gaudissart	Honoré de Balzac		u	
 59673	The Life or Legend of Gaudama, the Buddha of the Burmese (Volume II)	Paul Ambroise Bigandet		hr	

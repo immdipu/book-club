@@ -15,7 +15,7 @@
 44195	Flower o' the Peach	Perceval Gibbon		+	
 18851	Gibbon	James Cotter Morison		bh	
 55897	Spices and How to Know Them	Walter M. Gibbs		hk	3
-41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl	
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahIl	
 47899	The Forbidden Way	George Gibbs		+l	
 42578	Private Letters of Edward Gibbon (1753-1794) Volume 1 (of 2)	Edward Gibbon		bh	
 22228	Alphabetical Vocabularies of the Clallum and Lummi	George Gibbs		+	
@@ -92,7 +92,7 @@
 16447	The Clarion	Samuel Hopkins Adams		!	
 10008	The Mystery	Stewart Edward White and Samuel Hopkins Adams		+!ae	2
 6864	Average Jones	Samuel Hopkins Adams		!e	
-14499	The Religions of India	Edward Washburn Hopkins		hr	
+14499	The Religions of India	Edward Washburn Hopkins		hIr	
 44327	The Beggar's Purse: A Fairy Tale of Familiar Finance	Samuel Hopkins Adams		!u	
 15431	Success: A Novel	Samuel Hopkins Adams		!	
 42362	Caleb West, Master Diver	Francis Hopkinson Smith		a	
@@ -196,7 +196,7 @@
 67116	Philosophumena; or, The refutation of all heresies, Volume II	Antipope Hippolytus		hqr	
 11413	The Refugees	Arthur Conan Doyle		+h	
 46744	The Camp of Refuge: A Tale of the Conquest of the Isle of Ely	Charles MacFarlane		ah	
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		hI	
 41069	Calumny Refuted by Facts From Liberia	Wilson Armistead		h	
 40978	Watson Refuted	Samuel W. Francis		qr	
 16758	Le Salon des Refusés: Le Peinture en 1863	Fernand Desnoyers	fr	hj	

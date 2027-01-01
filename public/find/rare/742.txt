@@ -460,7 +460,7 @@ lets-read/379080f6-65f7-4a20-ace2-6fb5c497f2fa	Khyaa: The Forest Spirit with the
 41066	Essai sur l'Histoire Religieuse des Nations Slaves	Valerian Krasinski	fr	h	
 18294	Mémoires pour servir à l'Histoire de mon temps (Tome 5)	François Guizot	fr	bh	
 65684	L'Histoire merveilleuse de Robert le Diable	Thierry Sandre	fr	+fv	
-74052	L'histoire des Gadsby	Rudyard Kipling	fr	+l	
+74052	L'histoire des Gadsby	Rudyard Kipling	fr	+Il	
 18695	Mémoires pour servir à l'Histoire de mon temps (Tome 8)	François Guizot	fr	bh	
 72091	Du rôle des coups de bâton dans les relations sociales et, en particulier, dans l'histoire littéraire	Victor Fournel	fr	h	
 75264	L'histoire sociale au Palais de justice. Plaidoyers philosophiques	Émile de Saint-Auban	fr	q	

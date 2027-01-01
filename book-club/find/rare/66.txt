@@ -186,7 +186,7 @@ lets-read/85fdb1dc-300e-42e6-b0cc-bfd682b80408	A Quest to Find the Sun	Let’s R
 69263	The Babbington case; Or, Nick Carter's strange quest	Nicholas Carter		e	
 65293	Owen's Moral Physiology; or, A Brief and Plain Treatise on the Population Question	Robert Dale Owen		q	
 9458	Questionable Shapes	William Dean Howells			
-49835	The Letters of Gracchus on the East India Question	William Augustus Miles		hi	
+49835	The Letters of Gracchus on the East India Question	William Augustus Miles		hiI	
 28101	The Van Dwellers: A Strenuous Quest for a Home	Albert Bigelow Paine		bu	
 67953	Questions at Issue in Our English Speech	Edwin W. Bowen			
 6149	The Boy Aviators' Treasure Quest; Or, The Golden Galleon	John Henry Goldfrap		ac	
@@ -333,7 +333,7 @@ lets-read/ae618144-fec8-4933-bf8d-ca6c26924c0c	Tori the Brave	Let’s Read		+A		
 64277	Letters From an Old Time Salesman to His Son	Roy Lester James		!i	
 71906	The adopted son: or, illustrations of the Lord's prayer	A. L. O. E.		cr	
 31441	Louis David, Son Ecole et Son Temps: Souvenirs	E. J. Delécluze	fr	bhj	
-19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a	
+19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+aI	
 66110	A Son of Ishmael: A Novel	L. T. Meade		+el	
 35986	Histoire de Édouard Manet et de son oeuvre	Théodore Duret	fr	bhj	
 36170	The Son of his Father	Ridgwell Cullum		+a	
@@ -525,7 +525,7 @@ lets-read/ae618144-fec8-4933-bf8d-ca6c26924c0c	Tori the Brave	Let’s Read		+A		
 56535	Spain in 1830, vol. 2	Henry D. Inglis		ht	
 8379	Shakespeare's Bones	C. M. Ingleby			
 26958	Captain Richard Ingle	Edward Ingle		hz	
-10818	Sport and Work on the Nepaul Frontier	James Inglis		ht	
+10818	Sport and Work on the Nepaul Frontier	James Inglis		hIt	
 15901	A Minniature ov Inglish Orthoggraphy	James Elphinston			
 56534	Spain in 1830, vol. 1	Henry D. Inglis		ht	
 21042	Roger Ingleton, Minor	Talbot Baines Reed		+	
@@ -536,7 +536,7 @@ lets-read/ae618144-fec8-4933-bf8d-ca6c26924c0c	Tori the Brave	Let’s Read		+A		
 56482	Dell'arte dei giardini inglesi	Ercole Silva	it	jn	3
 28179	The Inglises; Or, How the Way Opened	Margaret M. Robertson		+	
 24691	O vinho do Porto: processo de uma bestialidade ingleza	Camilo Castelo Branco	pt	u	
-33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hz	
+33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hIz	
 37375	Legends of the North: The Guidman O' Inglismill and The Fairy Bride	Patrick Buchan		fv	
 48274	The Life of a Regimental Officer During the Great War, 1793-1815	A. F. Mockler-Ferryman		bhz	
 24676	Peeps at Many Lands: Norway	A. F. Mockler-Ferryman		ht	

@@ -89,7 +89,7 @@ lets-read/1e7a9c03-5fd8-436d-9c59-bbf9dfaafb76	Goodnight, Tinku!	Let’s Read		+
 lets-read/39a72e9f-5307-4664-825c-d1f75f868731	The Centipede's Problem	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/39a72e9f-5307-4664-825c-d1f75f868731/The-Centipedes-Problem_eng_PORTRAIT_V12024.04.03T161946+0000.pdf	https://letsread-images.hamropatro.com/OQSKjsntQFvxuUGogG7SqiVLRm8=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/0e20339a-9df5-412a-b966-ccf30aa05d01.jpg
 52105	Shell-shock and other neuropsychiatric problems: Presented in five hundred and eighty-nine case histories from…	Elmer Ernest Southard		hpz	2
 40336	The Agrarian Problem in the Sixteenth Century	R. H. Tawney		!h	7
-63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hi	
+63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hiI	
 77466	Jesuit education: its history and principles viewed in the light of modern educational problems	Robert Schwickerath			
 58881	A Philosophical Essay on Probabilities	Pierre Simon Laplace		mq	
 15041	The Negro Problem			!h	
@@ -114,7 +114,7 @@ lets-read/39a72e9f-5307-4664-825c-d1f75f868731	The Centipede's Problem	Let’s R
 55940	Theosophy and Life's Deeper Problems	Annie Besant		qr	
 60150	Selling Latin America: A Problem in International Salesmanship.	William Edmund Aughinbaugh		hit	4
 53616	The Jesus Problem: A Restatement of the Myth Theory	J. M. Robertson		fhrv	
-27270	India's Problem, Krishna or Christ	John P. Jones		hr	
+27270	India's Problem, Krishna or Christ	John P. Jones		hIr	
 43276	Almacen de recetas escogidas y probadas		es	k	
 5993	Walter Sherwood's Probation	Horatio Alger		+	
 40091	The Solution of the Pyramid Problem; or, Pyramid Discoveries	Robert Ballard		hjs	
@@ -374,7 +374,7 @@ lets-read/0f804bc7-5070-40c8-b463-3d25e4fa70f4	Where Did My Beach Go	Let’s Rea
 28457	Golden Stars in Tatting and Crochet	Eléonore Riego de la Branchardière			
 1816	Tattine	Ruth Ogden		c	
 55783	Tracked by a Tattoo: A Mystery	Fergus Hume		+e	
-7175	The Tattva-Muktavali	Gaudapurnanandacakravarti		oqr	
+7175	The Tattva-Muktavali	Gaudapurnanandacakravarti		Ioqr	
 71438	Fine crochet and tatting	Spool Cotton Co.		+	4
 26068	The Bath Tatting Book			+	
 62485	Edgings: crocheted, tatted, hair pin lace	American Thread Company			

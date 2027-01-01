@@ -34,7 +34,7 @@ lets-read/ce27f895-b20a-4fd2-b3e6-a9e725ba2da9	Baby Giraffe and the Sun	Let’s 
 2069	The Religion of Babylonia and Assyria	Theophilus G. Pinches		hr	
 27677	Daisy Dare, and Baby Power	Rosa Vertner Jeffrey		+o	
 74176	From Berlin to Bagdad and Babylon	J. A. Zahm		ht	
-20693	The Jungle Baby	G. E. Farrow		ac	
+20693	The Jungle Baby	G. E. Farrow		acI	
 17329	History of Egypt, Chaldæa, Syria, Babylonia, and Assyria, Volume 9 (of 12)	G. Maspero		h	11
 19177	Hey Diddle Diddle and Baby Bunting	Randolph Caldecott		c	
 48531	The Romaunce of the Sowdone of Babylone and of Ferumbras His Sone Who Conquerede Rome			+afhov	

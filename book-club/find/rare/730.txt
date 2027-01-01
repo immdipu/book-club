@@ -57,7 +57,7 @@ lets-read/9f793272-35c5-4804-80aa-52e6e0d40433	The Wit of Brown Rabbit	Let’s R
 76000	A guide to the Egyptian collections in the British Museum	British Museum. Department of Egyptian and Assyrian Antiquities		h	7
 20866	Infantry Drill Regulations, United States Army, 1911	United States. War Department		hz	
 52081	A Guide to the Exhibition Illustrating Greek and Roman Life	British Museum. Department of Greek and Roman Antiquities		h	48
-7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou	
+7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+Iou	
 65090	Report to Her Majesty's Principal Secretary of State For the Home Department, from the Poor Law Commissioners…	Edwin Chadwick		h	6
 55673	List of post offices in Canada, with the names of the postmasters ... 1872	Canada. Post Office Department		+h	
 59977	Canning, Freezing, Storing Garden Produce	United States. Department of Agriculture		k	3

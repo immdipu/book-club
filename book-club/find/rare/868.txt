@@ -1,6 +1,6 @@
 lets-read/3c6f9bb6-6d89-4153-af3f-314b2f8b5874	The Missing Rambutan	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3c6f9bb6-6d89-4153-af3f-314b2f8b5874/Rahasia-Seribu-Mata_eng_PORTRAIT_V12024.12.02T230057+0000.pdf	https://letsread-images.hamropatro.com/yn4Ee_BhxyRWl_adh-06jeEuNEw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a2626a5d-7308-4065-b1ff-33e77a83128c.jpg
 lets-read/1bd31320-394e-480a-8c43-9264a3097fe2	Rambutans for Yaki	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/1bd31320-394e-480a-8c43-9264a3097fe2/Buah-untuk-Yaki_eng_PORTRAIT_V12024.04.03T125613+0000.pdf	https://letsread-images.hamropatro.com/kxXi8zaldsFAENOf7byMI8R_eLU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ad94fbe0-3b03-4826-bbb9-35e883039a02.jpg
-15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		ht	
+15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		hIt	
 3182	Some Rambling Notes of an Idle Excursion	Mark Twain		tu	
 42866	Rambles in Brittany	M. F. Mansfield		t	22
 43020	The Crest of the Continent: A Summer's Ramble in the Rocky Mountains and Beyond	Ernest Ingersoll		at	5
@@ -210,7 +210,7 @@ lets-read/36026129-74ba-4820-81aa-b952c4fdcab2	Stan’s Dirty Dishes Brings Trou
 35568	Le Désespéré	Léon Bloy	fr		
 64760	Le Salut par les Juifs	Léon Bloy	fr	hqr	
 73235	Léon Bloy : Essai de critique équitable	Adolphe Retté	fr		
-77653	Asoka's alibi	Talbot Mundy			
+77653	Asoka's alibi	Talbot Mundy		I	
 77895	The hermit of Turkey Hollow: The story of an alibi, being an exploit of Ephraim Tutt, attorney & counselor at…	Arthur Cheney Train			
 26106	U.S. Patent 4,293,314: Gelled Fuel-Air Explosive	Bertram O. Stull		hsz	
 57561	Guida pei monti della Brianza e per le terre circonvicine	Ignazio Cantù	it	ht	

@@ -8,7 +8,7 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 1739	The Black Death, and The Dancing Mania	J. F. C. Hecker		h	
 73948	Les manieurs d'argent à Rome jusqu'à l'Empire	Antonin Deloume	fr	hi	
 7126	The Treaties of Canada with the Indians of Manitoba and the North-West Territories	Alexander Morris		h	
-37839	My Experiences in Manipur and the Naga Hills	James Johnstone		h	
+37839	My Experiences in Manipur and the Naga Hills	James Johnstone		hI	
 64160	Experimental Investigation of the Spirit Manifestations	Robert Hare		qrs	2
 53902	A Soldier of the Legion	George Manington		a	
 47749	Letters from a Sûfî Teacher	Sharaf al-Din Ahmad ibn Yahya Maniri		r	
@@ -45,7 +45,7 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 19480	Ray's Daughter: A Story of Manila	Charles King		ahlz	
 34275	Da Loucura e das Manias em Portugal	Júlio César Machado	pt	pu	
 35163	Raison et sensibilité, ou les deux manières d'aimer (Tome 3)	Jane Austen	fr	l	
-71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bht	
+71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bhIt	
 22543	L'art et maniere de semer	David Brossard	fr	ns	
 18519	Manifesto da Serenissima Sra. Rainha de Hungria, e Bohemia, Arquiduqueza de Austria, &c. mandado publicar e…	Johann Daniel von Menzel	pt	hz	
 26701	Illustrazione delle medaglie dei dogi di Venezia denominate Oselle	Leonardo Manin	it	h	

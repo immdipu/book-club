@@ -137,7 +137,7 @@ lets-read/551ceed4-2c3b-4e59-bb68-3f7742427d6e	Aunt Jessie’s Dream Dust	Let’
 29219	The first violin: A novel	Jessie Fothergill		+	
 26206	Pandemic	Jesse F. Bone		!x	
 6625	The Coming of the Friars	Augustus Jessopp		h	
-73950	Schwartz of Tanjore	Jesse Page		bh	2
+73950	Schwartz of Tanjore	Jesse Page		bhI	2
 8447	Morien: A Metrical Romance Rendered into English Prose from the Mediæval Dutch	Jessie L. Weston		afhv	
 53724	Jessie Trim	B. L. Farjeon			
 45625	The Story of the Munsters at Etreux, Festubert, Rue du Bois and Hulloch	Jessie Louisa Moore Rickard		!hz	
@@ -216,7 +216,7 @@ lets-read/551ceed4-2c3b-4e59-bb68-3f7742427d6e	Aunt Jessie’s Dream Dust	Let’
 27798	The Silver Lining: A Guernsey Story	John Roussel		+c	
 54023	Cambridge Papers	W. W. Rouse Ball		h	
 3901	The Confessions of Jean Jacques Rousseau — Volume 01	Jean-Jacques Rousseau		bq	
-36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfvy	
+36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfIvy	
 3907	The Confessions of Jean Jacques Rousseau — Volume 07	Jean-Jacques Rousseau		bq	
 65434	Les Rêveries du Promeneur Solitaire	Jean-Jacques Rousseau	fr	bq	
 3902	The Confessions of Jean Jacques Rousseau — Volume 02	Jean-Jacques Rousseau		bq	
@@ -228,7 +228,7 @@ lets-read/551ceed4-2c3b-4e59-bb68-3f7742427d6e	Aunt Jessie’s Dream Dust	Let’
 3909	The Confessions of Jean Jacques Rousseau — Volume 09	Jean-Jacques Rousseau		bq	
 3903	The Confessions of Jean Jacques Rousseau — Volume 03	Jean-Jacques Rousseau		bq	
 7555	Quotes and Images From The Confessions of Jean Jacques Rousseau	Jean-Jacques Rousseau		!bq	
-30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fvy	2
+30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fIvy	2
 3910	The Confessions of Jean Jacques Rousseau — Volume 10	Jean-Jacques Rousseau		b	
 3904	The Confessions of Jean Jacques Rousseau — Volume 04	Jean-Jacques Rousseau		b	
 19149	Locus Solus	Raymond Roussel	fr	afvx	
@@ -248,7 +248,7 @@ lets-read/551ceed4-2c3b-4e59-bb68-3f7742427d6e	Aunt Jessie’s Dream Dust	Let’
 74838	The evolution of mathematical physics: being the Rouse Ball lecture for 1924	Horace Lamb			
 66939	Egy magános sétáló álmodozásai	Jean-Jacques Rousseau	hu	q	
 30856	Bom senso e bom gosto : resposta à carta que o sr. Antero de Quental dirigiu ao sr. Antonio Feliciano de…	Manuel Rousaddo	pt		
-18098	Schetsen uit de Indische Vorstenlanden	Louis Rousselet	nl	ht	2
+18098	Schetsen uit de Indische Vorstenlanden	Louis Rousselet	nl	hIt	2
 56836	The Foundation of the Ottoman Empire; a history of the Osmanlis up to the death of Bayezid I (1300-1403)	Herbert Adams Gibbons		h	4
 55614	The Bayeux Tapestry Elucidated	J. Collingwood Bruce		hj	5
 65918	Guide to the Bayeux tapestry	Francis Birrell		hj	4

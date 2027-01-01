@@ -17,7 +17,7 @@ lets-read/551ceed4-2c3b-4e59-bb68-3f7742427d6e	Aunt Jessie’s Dream Dust	Let’
 4040	The Pedler of Dust Sticks	Eliza Lee Cabot Follen			
 458	Dreams and Dust	Don Marquis		+o	
 21729	Dusty Diamonds Cut and Polished: A Tale of City Arab Life and Adventure	R. M. Ballantyne		ac	
-41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hl	
+41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hIl	
 28590	The Dust Flower	Basil King		+	
 9858	Star-Dust: A Story of an American Girl	Fannie Hurst		+!	
 35367	Mad: A Story of Dust and Ashes	George Manville Fenn			
@@ -74,7 +74,7 @@ lets-read/551ceed4-2c3b-4e59-bb68-3f7742427d6e	Aunt Jessie’s Dream Dust	Let’
 53333	Ebony and Crystal: Poems in Verse and Prose	Clark Ashton Smith		!o	
 8672	Poems Chiefly from Manuscript	John Clare		o	
 12398	Clarissa Harlowe; or the history of a young lady — Volume 9	Samuel Richardson			
-45092	The Post Office of India and Its Story	Geoffrey Clarke		h	
+45092	The Post Office of India and Its Story	Geoffrey Clarke		hI	
 41020	Clara Vaughan, Volume 1 (of 3)	R. D. Blackmore		e	
 19139	The Buccaneers in the West Indies in the XVII Century	Clarence Henry Haring		!h	
 26775	Lewis and Clark	William R. Lighton		abh	
@@ -465,7 +465,7 @@ lets-read/551ceed4-2c3b-4e59-bb68-3f7742427d6e	Aunt Jessie’s Dream Dust	Let’
 54086	Human Leopards: an account of the trials of Human Leopards before the Special Commission Court; with a note on…	Kenneth James Beatty		!h	3
 5319	Pagan Papers	Kenneth Grahame			
 33345	Lafcadio Hearn	Nina H. Kennard		b	
-24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		h	
+24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		hI	
 56316	The Campaign Round Liège	J. M. Kennedy		hz	
 70906	Sherwood Anderson: a bibliography	Eugene P. Sheehy and Kenneth A. Lohf		!	
 51315	How? or, Spare Hours Made Profitable for Boys and Girls	Kennedy Holbrook		c	2

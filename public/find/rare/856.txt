@@ -3,12 +3,12 @@ lets-read/81ebcc3b-eb6b-488c-84b3-521b7cfa8c3f	Hippo's Muddy Mud	Let’s Read		+
 53142	The Men of the Nineties	Bernard Muddiman		hj	
 51398	Growing up on Big Muddy	Charles V. De Vet		!x	
 24187	A Transmutation of Muddles	H. B. Fyfe		+!x	
-68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ah	
+68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ahI	
 7500	Heidis Lehr- und Wanderjahre	Johanna Spyri	de	c	
 60047	Wandering in Northern China			!t	15
 20859	Wandl the Invader	Ray Cummings		+!ax	
 74774	People of the veil: being an account of the habits, organisation and history of the wandering Tuareg tribes…	Francis James Rennell Rodd Rennell of Rodd		!ht	11
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 54720	Three Years' Wanderings in the Northern Provinces of China	Robert Fortune		nt	
 40386	Wandering ghosts	F. Marion Crawford		+wxy	
 41935	The Adventures of Ulysses the Wanderer	Guy Thorne and Homer		+afv	
@@ -34,11 +34,11 @@ lets-read/81ebcc3b-eb6b-488c-84b3-521b7cfa8c3f	Hippo's Muddy Mud	Let’s Read		+
 10769	A Wanderer in Florence	E. V. Lucas		hjt	
 37437	The Wanderer; or, Female Difficulties (Volume 1 of 5)	Fanny Burney		z	
 14951	A Wanderer in Holland	E. V. Lucas		t	3
-43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		ht	
+43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		hIt	
 8159	Wanderings in South America	Charles Waterton		ant	
 45556	Pappina, the Little Wanderer: A Story of Southern Italy	Katherine Wallace Davis		+ac	
 48210	Aus des Angelus Silesius Cherubinischem Wandersmann	Angelus Silesius	de	+oqr	
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 50546	Royal Winchester: Wanderings in and about the Ancient Capital of England	A. G. K. L'Estrange		ht	3
 37687	The Cruise of the Land-Yacht "Wanderer"; or, Thirteen Hundred Miles in my Caravan	Gordon Stables		t	4
 42672	The wanderings and fortunes of some German emigrants	Friedrich Gerstäcker		ah	
@@ -47,7 +47,7 @@ lets-read/81ebcc3b-eb6b-488c-84b3-521b7cfa8c3f	Hippo's Muddy Mud	Let’s Read		+
 53687	Melmoth the Wanderer, Vol. 3	Charles Robert Maturin		hwx	
 2411	Wilhelm Meisters Wanderjahre — Band 3	Johann Wolfgang von Goethe	de		
 46320	Wulnoth the Wanderer: A Story of King Alfred of England	Herbert Inman		+ah	
-78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming			4
+78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming		I	4
 2410	Wilhelm Meisters Wanderjahre — Band 2	Johann Wolfgang von Goethe	de		
 37438	The Wanderer; or, Female Difficulties (Volume 2 of 5)	Fanny Burney		z	
 2036	Eight Years' Wanderings in Ceylon	Samuel White Baker		at	
@@ -138,7 +138,7 @@ lets-read/81ebcc3b-eb6b-488c-84b3-521b7cfa8c3f	Hippo's Muddy Mud	Let’s Read		+
 70138	Wanderings of a beauty: A tale of the real and the ideal	Edwin James			
 77823	The red brain	Donald Wandrei		!	
 37252	Born to Wander: A Boy's Book of Nomadic Adventures	Gordon Stables		+ac	5
-47412	Mein erster Ausflug: Wanderungen in Griechenland	Emperor of Mexico Maximilian	de	bht	
+47412	Mein erster Ausflug: Wanderungen in Griechenland	Maximilian	de	bht	
 78425	Advance Australia!: An account of eight years' work, wandering, and amusement, in Queensland, New South Wales…	Harold Finch-Hatton			4
 57498	The diggings, the bush and Melbourne: or, Reminiscences of three years' wanderings in Victoria	James Armour		abt	
 32469	Here Lies	Howard Wandrei		uy	
@@ -223,7 +223,7 @@ lets-read/81ebcc3b-eb6b-488c-84b3-521b7cfa8c3f	Hippo's Muddy Mud	Let’s Read		+
 9160	Die Erziehung des Menschengeschlechts	Gotthold Ephraim Lessing	de	qr	
 38930	Elsbeth von Küssaberg, das Gotteli von St. Agnesen	Karl Friedrich Würtenberger	de	+aflov	
 24186	Zionism and Anti-Semitism	Max Simon Nordau and Gustav Gottheil		h	
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 9950	Abhandlungen über die Fabel	Gotthold Ephraim Lessing	de	fqv	
 27220	Himmelsvolk: Ein Buch von Blumen, Tieren und Gott	Waldemar Bonsels	de	x	
 6820	Ausgewählte Gedichte	Gotthold Ephraim Lessing	de	+o	

@@ -125,7 +125,7 @@ lets-read/0c382c4d-965d-4767-9a35-a36e49a35922	Don't Take My Guavas!	Let’s Rea
 1730	Michael, Brother of Jerry	Jack London		a	
 70839	The journal of Montaigne's travels in Italy by way of Switzerland and Germany in 1580 and 1581, Volume 2 (of…	Michel de Montaigne		ht	4
 3592	Essays of Michel de Montaigne — Volume 12	Michel de Montaigne		q	
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bhI	
 6253	Michel and Angele [A Ladder of Swords] — Complete	Gilbert Parker		hl	
 44287	The insect	Jules Michelet		ns	10
 39237	The Conquest: The Story of a Negro Pioneer	Oscar Micheaux		h	
@@ -230,7 +230,7 @@ lets-read/0c382c4d-965d-4767-9a35-a36e49a35922	Don't Take My Guavas!	Let’s Rea
 26510	À travers l'hémisphère sud, ou Mon second voyage autour du monde. Tome 1	Ernest Michel	fr	t	3
 33508	A New Subspecies of Lizard, Cnemidophorus sacki, from Michoacán, México	William Edward Duellman		!ns	
 68855	The Chattanooga Campaign: With especial reference to Wisconsin's participation therein	Michael Hendrick Fitch		hz	
-19720	De zomer in Kaschmir	F. Michel	nl	t	2
+19720	De zomer in Kaschmir	F. Michel	nl	It	2
 39335	Histoire de France 1573-1598 (Volume 12/19)	Jules Michelet	fr	h	
 52316	Vlissinger Michiel, of Neerlands glorie ter zee: Tweede omgewerkte Druk.	Pieter Louwerse	nl	+bhz	
 43960	Les Forestiers du Michigan	Gustave Aimard and J. Berlioz d' Auriac	fr	a	

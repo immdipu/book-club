@@ -99,7 +99,7 @@ lets-read/fca299b5-625c-4830-9dac-1f645c1b8dba	A Designer's Dream	Let’s Read		
 78371	The knitting teacher's assistant: Designed for the use of national girls' schools				
 58015	The Speedy Appearance of Christ Desired by the Church	J. Church		r	
 58535	The Gracious Designs of God, Accomplished by the Malice of His Enemies	J. Church		r	
-77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr		
+77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr	I	
 163	Flower Fables	Louisa May Alcott		cfvy	
 2726	Eight Cousins	Louisa May Alcott		c	
 2804	Rose in Bloom	Louisa May Alcott			
@@ -485,7 +485,7 @@ lets-read/fca299b5-625c-4830-9dac-1f645c1b8dba	A Designer's Dream	Let’s Read		
 45384	The Book of Fables and Folk Stories	Horace Elisha Scudder		+cfv	33
 31238	Noah Webster	Horace Elisha Scudder		bh	
 57777	James Russell Lowell, A Biography; vol 2/2	Horace Elisha Scudder		bh	
-13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cr	
+13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cIr	
 57776	James Russell Lowell, A Biography; vol. 1/2	Horace Elisha Scudder		b	
 75367	Childhood in literature and art, with some observations on literature for children: A study	Horace Elisha Scudder		chj	
 56004	Fossil Butterflies	Samuel Hubbard Scudder		s	
@@ -512,7 +512,7 @@ lets-read/fca299b5-625c-4830-9dac-1f645c1b8dba	A Designer's Dream	Let’s Read		
 33013	European Fungus Flora: Agaricaceae	George Massee		s	
 77673	Agar Halfi the mystic	Roland Filkin		!	
 58425	Mitos, supersticiones y supervivencias populares de Bolivia	M. Rigoberto Paredes	es	fv	
-60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fv	
+60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fIv	
 62330	Boesman-Stories, Deel 1. Mitologie en legendes	G. R. Von Wielligh	af	+fv	
 32005	Border Raids and Reivers	Robert Borland		hz	
 39239	Rimatori siculo-toscani del dugento. Serie prima - Pistoiesi-Lucchesi-Pisani		it	o	
@@ -523,7 +523,7 @@ lets-read/fca299b5-625c-4830-9dac-1f645c1b8dba	A Designer's Dream	Let’s Read		
 60584	Aromatics and the Soul: A Study of Smells	Dan McKenzie		ps	
 22211	Gilian The Dreamer: His Fancy, His Love and Adventure	Neil Munro		a	
 69522	Elektrotechnisches Experimentierbuch: Eine Anleitung zur Ausführung elektrotechnischer Experimente unter…	Eberhard Schnetzler	de		31
-47412	Mein erster Ausflug: Wanderungen in Griechenland	Emperor of Mexico Maximilian	de	bht	
+47412	Mein erster Ausflug: Wanderungen in Griechenland	Maximilian	de	bht	
 67203	The story of the house: Being some suggestions in brickwork from the catalogue of O. W. Ketcham	Orman Wesley Ketcham		j	7
 53853	Språket en spegel av kulturen	Einar Odhner	sv	!	
 31014	Den Underbara Spegeln	Otto Witt	sv	x	

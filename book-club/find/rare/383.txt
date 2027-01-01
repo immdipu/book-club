@@ -158,7 +158,7 @@ lets-read/54787f40-900a-42cb-91c9-a9f42f0697f3	Thembi and the Singing Tree	Let�
 13800	The Pleasures of a Single Life, Or, The Miseries of Matrimony			ou	
 78369	Le livre des singularités	Gabriel Peignot	fr		
 50202	Singoalla	Viktor Rydberg	fi	fhlvx	
-68572	My mother India	Dalip Singh Saund		!h	
+68572	My mother India	Dalip Singh Saund		!hI	
 60977	The Girl Scouts at Singing Sands	Mildred A. Wirt		+!ace	
 15129	Ang Singsing nang Dalagang Marmol	Isabelo de los Reyes y Florentino	tl	ahl	
 70823	Retrospective exhibition of important works of John Singer Sargent, February 23rd to March 22nd, 1924	Grand Central Art Galleries		j	8
@@ -491,7 +491,7 @@ lets-read/335d9da9-b29c-4e3e-ae95-d5771d12ff0c	Darshana's Big Idea	Let’s Read	
 69879	Newer ideals of peace	Jane Addams		q	
 28087	Tuskegee & Its People: Their Ideals and Achievements			bh	
 10112	American Political Ideas Viewed from the Standpoint of Universal History	John Fiske		h	
-14294	New Ideas in India During the Nineteenth Century	John Morrison		h	
+14294	New Ideas in India During the Nineteenth Century	John Morrison		hI	
 10723	Betty's Bright Idea; Deacon Pitkin's Farm; and the First Christmas of New England	Harriet Beecher Stowe		cy	
 15448	Elizabethan Sonnet Cycles: Idea, Fidesa and Chloris	Michael Drayton and others		o	
 53892	An Ideal Kitchen: Miss Parloa's Kitchen Companion	Maria Parloa		k	
@@ -670,7 +670,7 @@ lets-read/ee3789c5-a78a-40af-8325-2bcaa5932d57	Grandma's Glasses	Let’s Read		+
 4709	Brewster's Millions	George Barr McCutcheon		+u	
 31015	The Poetical Works of Elizabeth Barrett Browning, Volume 4	Elizabeth Barrett Browning		+o	
 19756	La réforme postale en France	François-Guillaume Barrillon	fr	h	
-7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou	
+7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+Iou	
 46925	The City of Auckland, New Zealand, 1840-1920	John Barr		!hz	6
 43568	Ethnological results of the Point Barrow expedition	John Murdoch		h	5
 20526	Short story writing: a practical treatise on the art of the short story	Charles Raymond Barrett			
@@ -989,7 +989,7 @@ lets-read/ee3789c5-a78a-40af-8325-2bcaa5932d57	Grandma's Glasses	Let’s Read		+
 47495	Jaakko Ilkka ja Klaus Fleming	Kasimir Leino	fi	dh	
 37822	Amerika, sen löytö, valloitus ja kehitys	Tyko Hagman	fi	h	
 51846	Kansa ja sen kuninkaat: Kertomuksia nuorten ja vanhain luettavaksi	Verner von Heidenstam	fi	fhv	
-44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y	
+44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	Iy	
 45186	Ylpeys ja ennakkoluulo	Jane Austen	fi	l	
 50709	Fromont nuorempi ja Risler vanhempi: Parisin tapoja	Alphonse Daudet	fi		
 53438	Kreikkalaisten ja Roomalaisten Mytologiia, eli Jumalaistarut ja Sankarisadut	Kaarlo Koskimies	fi	fv	
@@ -1096,7 +1096,7 @@ lets-read/ee3789c5-a78a-40af-8325-2bcaa5932d57	Grandma's Glasses	Let’s Read		+
 44265	Siipirikko: Ernst Ahlgren kirjailijana ja ihmisenä	Helmi Krohn	fi	!b	
 51375	Ihmisestä ja elämästä: Kirjoitelmia	Volter Kilpi	fi	q	
 55943	Satuja ja tarinoita VI	H. C. Andersen	fi	fvy	
-70057	Koti ja maailma	Rabindranath Tagore	fi	!	
+70057	Koti ja maailma	Rabindranath Tagore	fi	!I	
 70043	Pimeän kammion kuningas ja muita draamoja	Rabindranath Tagore	fi	!d	
 72048	Kertomuksia elävistä ja kuolleista	Jonatan Reuter	fi	y	
 26559	Novelleja ja kertomuksia I	Minna Canth and others	fi	y	
@@ -1292,9 +1292,9 @@ lets-read/ee3789c5-a78a-40af-8325-2bcaa5932d57	Grandma's Glasses	Let’s Read		+
 34955	Woordenboek der Grieksche en Romeinsche oudheid	Johan George Schlimmer and Z. C. de Boer	nl	fhv	6
 56223	Oat Meal: The War Winner	James Ritchie Grieve		k	
 48423	Tales of English Minsters: Hereford	Elizabeth W. Grierson		h	
-66471	Like Another Helen	Sydney C. Grier		h	
+66471	Like Another Helen	Sydney C. Grier		hI	
 47497	Het "John Grier Home"	Jean Webster	nl		
-74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ah	
+74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ahI	
 58562	From Grieg to Brahms: Studies of Some Modern Composers and Their Art	Daniel Gregory Mason		j	
 35230	Griechische Altertumskunde	Richard Maisch	de	h	
 66115	His Excellency's English Governess	Sydney C. Grier		a	
@@ -1302,12 +1302,12 @@ lets-read/ee3789c5-a78a-40af-8325-2bcaa5932d57	Grandma's Glasses	Let’s Read		+
 17142	Die griechische Tänzerin, und andere Novellen	Arthur Schnitzler	de	+y	
 35097	Edvard Grieg : The Story of the Boy Who Made Music in the Land of the Midnight Sun	Thomas Tapper		+!bcj	3
 75285	Hellas: Griechisches Leben und altklassischer Geist in deutscher Wiedergeburt		de	fov	5
-66229	The Warden of the Marches	Sydney C. Grier		h	2
+66229	The Warden of the Marches	Sydney C. Grier		hI	2
 66325	A Crowned Queen: The Romance of a Minister of State	Sydney C. Grier		hl	
 66558	The Prince of the Captivity: The Epilogue to a Romance	Sydney C. Grier		l	
 66076	Peace with Honour	Sydney C. Grier		h	4
 28581	De Geschiedenis van het Grieksche Volk	Eva March Tappan	nl	h	4
-24535	The Path to Honour	Sydney C. Grier		hl	
+24535	The Path to Honour	Sydney C. Grier		hIl	
 59044	Tales of English Minsters: St. Paul's	Elizabeth W. Grierson		hj	
 66280	An Uncrowned King: A Romance of High Politics	Sydney C. Grier		hl	
 35356	Betty Grier	Joseph Laing Waugh			
@@ -1316,7 +1316,7 @@ lets-read/ee3789c5-a78a-40af-8325-2bcaa5932d57	Grandma's Glasses	Let’s Read		+
 28085	In Griekenland	A. Adossidès	nl	t	
 71489	Platoons Phaidoon: Uit het Grieksch overgebracht	Plato	nl	q	
 65844	The Flag of the Adventurer	Sydney C. Grier		a	
-47412	Mein erster Ausflug: Wanderungen in Griechenland	Emperor of Mexico Maximilian	de	bht	
+47412	Mein erster Ausflug: Wanderungen in Griechenland	Maximilian	de	bht	
 16755	Reis door Griekenland		nl	t	
 57928	Griechischer Frühling	Gerhart Hauptmann	de	t	
 66383	The Kings of the East: A Romance of the Near Future	Sydney C. Grier		x	

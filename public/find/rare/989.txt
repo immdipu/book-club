@@ -114,7 +114,7 @@ lets-read/627b6768-a4bf-4753-b70e-fef0fb4e568c	The Engineers: Khaleda Shahriar K
 16100	Marietta: A Maid of Venice	F. Marion Crawford		hl	
 49954	The Ralstons	F. Marion Crawford		+	
 23299	Stradella	F. Marion Crawford		l	
-13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ah	
+13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ahI	
 44311	Corleone: A Tale of Sicily	F. Marion Crawford			
 53486	The Three Fates	F. Marion Crawford			
 64547	Plague and pestilence in literature and art	Raymond Henry Payne Crawfurd		j	3
@@ -162,7 +162,7 @@ lets-read/627b6768-a4bf-4753-b70e-fef0fb4e568c	The Engineers: Khaleda Shahriar K
 62363	Love in Idleness: A Bar Harbour Tale	F. Marion Crawford		+l	
 66865	Arethusa: Konstantinopolin orjatar	F. Marion Crawford	fi	h	
 50903	Sleight of Hand: A Practical Manual of Legerdemain for Amateurs & Others	Edwin Thomas Sachs			2
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
+16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhIz	6
 42089	Abolitionism Exposed!	W. W. Sleigh		hr	
 55235	Lord Roberts' Message to the Nation	Frederick Sleigh Roberts Roberts		hz	
 71742	The Prince of the Pin Elves	Charles Lee Sleight		acx	

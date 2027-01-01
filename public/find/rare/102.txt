@@ -5,7 +5,7 @@
 42183	Queen of the Black Coast	Robert E. Howard		ax	
 38941	Nooks and Corners of the New England Coast	Samuel Adams Drake		ht	12
 23677	The moving picture boys on the coast: or, Showing up the perils of the deep	Victor Appleton		+a	
-38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			ht	
+38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			hIt	
 37472	Zanzibar Tales: Told by Natives of the East Coast of Africa			+fv	
 47292	The Rivers of Great Britain, Descriptive, Historical, Pictorial: Rivers of the South and West Coasts			ht	22
 77375	Mission from Cape Coast Castle to Ashantee: with a statistical account of that kingdom, and geographical…	T. Edward Bowdich			9
@@ -275,7 +275,7 @@
 20855	Estatuto de la L. F. (Liga Filipina)	José Rizal	es	h	
 53363	Glue, gelatine, animal charcoal, phosphorous, cements, pastes and mucilages: comprising the raw materials and…	F. Dawidowsky			2
 42405	Monumental Java	J. F. Scheltema		hj	9
-53093	The Defence of Lucknow	T. F. Wilson		hz	
+53093	The Defence of Lucknow	T. F. Wilson		hIz	
 48124	Bob Dexter and the Storm Mountain Mystery; or, The Secret of the Log Cabin	Willard F. Baker		+ae	
 35742	American Leaders and Heroes: A preliminary text-book in United States History	Wilbur F. Gordy		ch	12
 5041	State of the Union Addresses	John F. Kennedy		!h	
@@ -291,7 +291,7 @@
 43371	Our Little Hungarian Cousin	Mary F. Nixon-Roulet		+c	
 30390	Dickens' London	M. F. Mansfield		h	
 24315	The Silesian Horseherd - Questions of the Hour	F. Max Müller		qr	
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 24717	Danger! A True History of a Great City's Wiles and Temptations	William F. Howe and Abraham H. Hummel		eh	
 73293	Japanese folk stories and fairy tales	Mary F. Nixon-Roulet		+fv	9
 7189	A Short History of the Great War	A. F. Pollard		hz	3
@@ -331,7 +331,7 @@
 2509	The Lani People	Jesse F. Bone		!x	
 10881	Crescent and Iron Cross	E. F. Benson		hz	
 7123	Home Vegetable Gardening	F. F. Rockwell		!n	
-17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		o	
+17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		Io	
 26449	Rambles of an archæologist among old books and in old places: Being papers on art, in relation to archæology…	F. W. Fairholt		j	6
 40366	Mary Ware in Texas	Annie F. Johnston		c	
 32166	Thomas Andrews, Shipbuilder	Shan F. Bullock		b	

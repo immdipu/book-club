@@ -24,7 +24,7 @@ lets-read/d80f6fa5-2144-4689-ab15-2776d1f199e3	Inside the World Wide Web	Let’s
 63386	Alone on a Wide Wide Sea, Vol. 2 (of 3)	William Clark Russell			
 31733	Der Widerspenstigen Zähmung	Karl Ettlinger	de	+u	
 lets-read/4781c81b-2140-435c-a4dc-59e893a2be23	Luisa the Fantastic	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4781c81b-2140-435c-a4dc-59e893a2be23/Luisa-Fantástiku_eng_PORTRAIT_V12024.08.09T113122+0000.pdf	https://letsread-images.hamropatro.com/u733XOGTiSNd2ZYWAfiytvKaHLo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/121dc516-c7e5-403e-ab56-d9491c795bb4.jpg
-32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afov	
+32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afIov	
 20011	Pequeñeces	Luis Coloma	es	c	
 31509	Obras Completas de Luis de Camões, Tomo II	Luís de Camões	pt	bo	
 36558	Ratón Pérez: cuento infantil	Luis Coloma	es	cfv	
@@ -50,7 +50,7 @@ lets-read/4781c81b-2140-435c-a4dc-59e893a2be23	Luisa the Fantastic	Let’s Read	
 53932	Frank Reade, Jr., and his new steam man; or, the young inventor's trip to the far west	Luis Senarens		+ax	
 52837	Libro intitulado El cortesano. Libro de motes de damas y caballeros	Luis Milán	es	h	
 56058	Lost in the Atlantic Valley; Or, Frank Reade, Jr., and His Wonder, the "Dart"	Luis Senarens		+ax	
-64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	o	4
+64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	Io	4
 61573	La perfecta casada	Luis de León	es	qr	
 71405	Verdadeiro metodo de estudar (Vol. I)	Luís António Verney	pt	h	3
 55374	Frank Reade, Jr., Fighting the Terror of the Coast	Luis Senarens		+ax	

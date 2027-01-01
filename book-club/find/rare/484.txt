@@ -8,7 +8,7 @@
 2564	Wanderings among South Sea Savages and in Borneo and the Philippines	H. Wilfrid Walker		t	3
 42677	Fires - Book 1: The Stone, and Other Tales	Wilfrid Wilson Gibson		!y	
 47703	Wilford Woodruff, Fourth President of the Church of Jesus Christ of Latter-Day Saints	Wilford Woodruff		bhr	
-49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bh	
+49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bhI	
 42641	Friends	Wilfrid Wilson Gibson		!o	
 9183	Wilfrid Cumbermede	George MacDonald			
 25647	Holiday Tales	Florence Wilford		cy	

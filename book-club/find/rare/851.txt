@@ -47,7 +47,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 14412	The History of the Great Irish Famine of 1847 (3rd ed.) (1902)	John O'Rourke		h	
 326	Steep Trails	John Muir		nt	3
 7091	The Yosemite	John Muir		nt	
-28117	India, Its Life and Thought	John P. Jones		hr	
+28117	India, Its Life and Thought	John P. Jones		hIr	
 23241	My Daily Meditation for the Circling Year	John Henry Jowett		+r	
 15284	The Tale of Johnny Town-Mouse	Beatrix Potter		+cf	
 74870	Slang and its analogues past and present, volume 3 [of 7]: A dictionary, historical and comparative, of the…	John Stephen Farmer and William Ernest Henley		h	
@@ -109,7 +109,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 71794	The history of our Navy from its origin to the present day, 1775-1897, vol. 1 (of 4)	John Randolph Spears		hz	26
 26142	Peat and its Uses as Fertilizer and Fuel	Samuel W. Johnson		s	3
 40794	Essays in Experimental Logic	John Dewey		q	
-54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy	
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fIvwy	
 28729	Travels in China, Containing Descriptions, Observations, and Comparisons, Made and Collected in the Course of…	John Barrow		ht	2
 39551	Ethics	John Dewey and James Hayden Tufts		q	
 8082	Canyons of the Colorado	John Wesley Powell		hst	7
@@ -171,7 +171,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 70359	The history of the damnable life and deserved death of Doctor John Faustus, 1592, together with The second…			!fhv	2
 4678	Lives of the English Poets	Samuel Johnson		b	
 29926	Hittel on Gold Mines and Mining	John S. Hittell		h	
-54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhz	
+54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhIz	
 25720	A Lecture on the Study of History	John Emerich Edward Dalberg Acton Acton		h	
 10451	Life of Johnson, Volume 5	James Boswell		bt	
 53672	Sketches in Crude-oil	John J. McLaurin		h	13
@@ -275,7 +275,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 46037	A Revision of the Treaty	John Maynard Keynes		hi	
 56021	Poisonous Snakes of Texas and First Aid Treatment of Their Bites	John E. Werler		ns	4
 4272	The Christian Year	John Keble		or	
-40708	Beast and Man in India	John Lockwood Kipling		fn	8
+40708	Beast and Man in India	John Lockwood Kipling		fIn	8
 10861	Paris under the Commune	John Leighton		hz	7
 27925	The Art of Disappearing	John Talbot Smith		+	
 73751	The archæology of Rome, Part 7: The Flavian amphitheatre, commonly called the Colosseum	John Henry Parker		hj	4
@@ -305,7 +305,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 10350	The Works of Samuel Johnson, LL.D. in Eleven Volumes, Volume 06	Samuel Johnson			
 75534	The Nile quest: a record of the exploration of the Nile and its basin	Harry Johnston		aht	27
 24218	The Works of Samuel Johnson, LL.D. in Nine Volumes, Volume 08	Samuel Johnson		b	
-37839	My Experiences in Manipur and the Naga Hills	James Johnstone		h	
+37839	My Experiences in Manipur and the Naga Hills	James Johnstone		hI	
 10835	Dr. Johnson's Works: Life, Poems, and Tales, Volume 1	Samuel Johnson		bo	
 48258	The Old Dominion	Mary Johnston		+h	
 2807	To Have and to Hold	Mary Johnston		+ah	
@@ -677,7 +677,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 29756	The Cat of Bubastes: A Tale of Ancient Egypt	G. A. Henty		ah	
 17436	The Queen's Cup	G. A. Henty		+h	
 53700	Tales from the Works of G. A. Henty	G. A. Henty		+acy	
-53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ah	
+53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ahI	
 1145	Rupert of Hentzau: From The Memoirs of Fritz Von Tarlenheim	Anthony Hope		+ah	
 53859	With the British Legion: A Story of the Carlist Wars	G. A. Henty		ah	
 45617	Redskin and Cow-Boy: A Tale of the Western Plains	G. A. Henty		+ah	
@@ -698,7 +698,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 21614	For the Temple: A Tale of the Fall of Jerusalem	G. A. Henty		ahz	
 7831	When London Burned : a Story of Restoration Times and the Great Fire	G. A. Henty		+ah	
 19714	With Frederick the Great: A Story of the Seven Years' War	G. A. Henty		ah	
-20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ah	
+20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ahI	
 12308	Winning His Spurs: A Tale of the Crusades	G. A. Henty		ah	
 39470	The March to Magdala	G. A. Henty		hz	
 1992	Travels in England during the reign of Queen Elizabeth; with Fragmenta regalia	Paul Hentzner and Robert Naunton		ht	
@@ -706,12 +706,12 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 3785	In the Reign of Terror: The Adventures of a Westminster Boy	G. A. Henty		ah	
 42276	In Greek Waters: A Story of the Grecian War of Independence	G. A. Henty		ah	
 38764	A Roving Commission; Or, Through the Black Insurrection at Hayti	G. A. Henty		ah	3
-8155	Colonel Thorndyke's Secret	G. A. Henty		+ah	
+8155	Colonel Thorndyke's Secret	G. A. Henty		+ahI	
 18868	With Kitchener in the Soudan: A Story of Atbara and Omdurman	G. A. Henty		ah	
-36975	The Lost Heir	G. A. Henty		ah	
+36975	The Lost Heir	G. A. Henty		ahI	
 4792	In Freedom's Cause : A Story of Wallace and Bruce	G. A. Henty		ah	
 7006	Bonnie Prince Charlie : a Tale of Fontenoy and Culloden	G. A. Henty		ah	
-18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ah	
+18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ahI	
 11058	Jack Archer: A Tale of the Crimea	G. A. Henty		ah	
 43019	Love After Marriage; and Other Stories of the Heart	Caroline Lee Hentz		ly	
 21788	Held Fast For England: A Tale of the Siege of Gibraltar (1779-83)	G. A. Henty		+ach	
@@ -725,7 +725,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 7346	Among Malay Pirates : a Tale of Adventure and Peril	G. A. Henty		ah	
 7334	With Buller in Natal, Or, a Born Leader	G. A. Henty		ah	
 30457	Through Russian Snows: A Story of Napoleon's Retreat from Moscow	G. A. Henty		ah	
-7229	Rujub, the Juggler	G. A. Henty		ach	
+7229	Rujub, the Juggler	G. A. Henty		achI	
 17403	The Cornet of Horse: A Tale of Marlborough's Wars	G. A. Henty		ah	
 3429	St. George for England	G. A. Henty		ah	
 8732	Through the Fray: A Tale of the Luddite Riots	G. A. Henty		+h	
@@ -739,7 +739,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 19398	By Right of Conquest; Or, With Cortez in Mexico	G. A. Henty		ah	
 6953	By England's Aid; or, the Freeing of the Netherlands (1585-1604)	G. A. Henty		ah	
 14313	One of the 28th: A Tale of Waterloo	G. A. Henty		ah	
-18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ah	
+18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ahI	
 20207	Under Wellington's Command: A Tale of the Peninsular War	G. A. Henty		ah	
 9613	The Young Buglers	G. A. Henty		ah	
 18357	A Jacobite Exile	G. A. Henty		ah	
@@ -761,7 +761,7 @@ lets-read/c5dc6795-d29b-4cc6-bd5e-d8cc81f757cc	Our Friend John	Let’s Read		+A	
 22060	The Young Franc Tireurs, and Their Adventures in the Franco-Prussian War	G. A. Henty		ah	
 20462	Ernest Linwood; or, The Inner Life of the Author	Caroline Lee Hentz			
 24244	A Girl of the Commune	G. A. Henty		h	
-7071	In Times of Peril: A Tale of India	G. A. Henty		ah	
+7071	In Times of Peril: A Tale of India	G. A. Henty		ahI	
 18356	Orange and Green: A Tale of the Boyne and Limerick	G. A. Henty		ah	
 26090	Condemned as a Nihilist: A Story of Escape from Siberia	G. A. Henty		ah	
 11609	The Golden Canyon	G. A. Henty		+ah	

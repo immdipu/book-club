@@ -83,7 +83,7 @@ lets-read/b9442a5c-bef2-42b0-86b8-3c7167d639ab	Little Brown Squirrel	Let’s Rea
 51133	How to Use the Popular Science Library; History of Science; General Index	Garrett Putman Serviss and Arthur Selwyn-Brown		hs	3
 13342	Robert Browning	G. K. Chesterton		b	
 45691	The mystery of space: a study of the hyperspace movement in the light of the evolution of new psychic…	Robert T. Browne		mpqr	
-75542	The coins of India	C. J. Brown		h	
+75542	The coins of India	C. J. Brown		hI	
 15170	The Child's World: Third Reader	Hetty Sibyl Browne and others		+!cfov	23
 13291	The World's Great Men of Music: Story-Lives of Master Musicians	Harriette Brower		bj	
 14004	The Every-day Life of Abraham Lincoln	Francis F. Browne		bh	
@@ -187,7 +187,7 @@ lets-read/b9442a5c-bef2-42b0-86b8-3c7167d639ab	Little Brown Squirrel	Let’s Rea
 10042	The child under eight	E. R. Murray and Henrietta Brown Smith			
 21293	Brownsmith's Boy: A Romance in a Garden	George Manville Fenn		+c	
 51890	Browere's Life Masks of Great Americans	Charles Henry Hart		hj	6
-78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		f	7
+78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		fI	7
 14498	A Handbook to the Works of Browning (6th ed.)	Sutherland Orr			
 49822	He Knew Lincoln, and Other Billy Brown Stories	Ida M. Tarbell		+hy	
 24581	Colonel John Brown, of Pittsfield, Massachusetts, the Brave Accuser of Benedict Arnold	Archibald Murray Howe		bh	
@@ -384,7 +384,7 @@ lets-read/b9442a5c-bef2-42b0-86b8-3c7167d639ab	Little Brown Squirrel	Let’s Rea
 43541	A Diplomat in Japan	Ernest Mason Satow		bh	
 41264	Encyclopaedia Britannica, 11th Edition, "Jacobites" to "Japan" (part)			h	3
 55473	Kotto: Being Japanese Curios, with Sundry Cobwebs	Lafcadio Hearn		fv	6
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
 19264	Japanese Literature				
 35853	Japanese Fairy Tales	Grace James		+fvy	
 8133	Glimpses of Unfamiliar Japan: Second Series	Lafcadio Hearn		t	

@@ -36,8 +36,8 @@ lets-read/f6da5022-f77b-4083-8a2e-45a9e502e013	Daddy Mo's	Let’s Read		+A		http
 3238	Poems of Cheer	Ella Wheeler Wilcox		+o	
 36221	Spinning-Wheel Stories	Louisa May Alcott		cy	
 51614	Poems of Pleasure	Ella Wheeler Wilcox		+o	
-46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		h	
-41954	The Wheel of Fortune	Mahatma Gandhi		hqr	
+46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		hI	
+41954	The Wheel of Fortune	Mahatma Gandhi		hIqr	
 47912	The Burning Wheel	Aldous Huxley		!o	
 46075	Motor Matt; or, The King of the Wheel	Stanley R. Matthews		+ac	
 48181	Six Bad Husbands and Six Unhappy Wives	Ella Wheeler Wilcox			

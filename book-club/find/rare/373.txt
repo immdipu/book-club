@@ -41,7 +41,7 @@ lets-read/22db4968-cd44-4f97-9407-7fb25be549b8	The Wolf's Sound	Let’s Read		+A
 11531	The Life of Marie de Medicis, Queen of France, Consort of Henri IV, and Regent of the Kingdom under Louis XIII…	Miss Pardoe		bh	
 49726	The Works of Voltaire, Vol. IV of XLIII.	Voltaire		qu	
 38952	Harper's New Monthly Magazine, Vol IV. No. XX. January, 1852.			bh	4
-13192	Œuvres de Napoléon Bonaparte, Tome IV.	Emperor of the French Napoleon I	fr	bhz	
+13192	Œuvres de Napoléon Bonaparte, Tome IV.	Napoleon I	fr	bhz	
 39304	The Memoirs of Jacques Casanova de Seingalt, Vol. IV (of VI), "Adventures In The South"	Giacomo Casanova		ab	
 1518	King Henry IV, Part 2	William Shakespeare		+dh	
 38128	Memoirs of Leonora Christina, Daughter of Christian IV. of Denmark	Leonora Christina Ulfeldt		bh	

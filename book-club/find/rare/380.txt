@@ -42,7 +42,7 @@ lets-read/5c4392c1-9e78-4068-82f5-b42dd2cf4517	I Am Not Afraid!	Let’s Read		+A
 46449	The Manufacture of Paper	R. W. Sindall		hs	4
 22570	Wo Gritlis Kinder hingekommen sind	Johanna Spyri	de	c	2
 43287	Father Thrift and His Animal Friends	Joseph C. Sindelar		+c	4
-76982	Folk tales of Sind and Guzarat	C. A. Kincaid		frv	
+76982	Folk tales of Sind and Guzarat	C. A. Kincaid		fIrv	
 61354	Die fünf Waldstädte: Ein Buch für Menschen, die jung sind	Paul Keller	de	+c	3
 20888	The Blood of the Conquerors	Harvey Fergusson		!h	
 55870	A History of Architecture in all Countries, Volumes 1 and 2, 3rd ed.	James Fergusson		hj	44

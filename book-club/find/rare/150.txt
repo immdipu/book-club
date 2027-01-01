@@ -147,7 +147,7 @@ lets-read/73d45638-a4bd-44cd-82af-6b237b57a5bb	She Already Has That!	Let’s Rea
 49809	Junior	Robert Abernathy		!ux	
 73335	Aberdeenshire	Alexander Mackie		hs	8
 75841	Bilder der Wunderkunst und des Aberglaubens		de	fhv	2
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 32068	World of the Drone	Robert Abernathy		!x	
 52659	Karl XII i klämman	J. O. Åberg	sv	ah	
 66234	The Abergeldie Winter Book	Eléonore Riego de la Branchardière			
@@ -197,9 +197,9 @@ lets-read/73d45638-a4bd-44cd-82af-6b237b57a5bb	She Already Has That!	Let’s Rea
 75189	Buttrick's voyages, 1812-1819; Evans's Pedestrious tour, 1818	Tilly Buttrick and Estwick Evans		aht	
 74346	Flint's Letters from America, 1818-1820	James Flint		ht	
 54691	Der Hodscha Nasreddin II. Band		de	+fuv	
-39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhz	
+39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhIz	
 54690	Der Hodscha Nasreddin I. Band		de	+fuv	
-23123	Old Daniel	Thomas Hodson		bhr	
+23123	Old Daniel	Thomas Hodson		bhIr	
 62058	Apostol a Hódságon: Regény	Endre Nagy	hu		
 70723	Drugs that enslave: The opium, morphine, chloral and hashisch habits	H. H. Kane			
 69316	Letters of a Japanese schoolboy ("Hashimura Togo")	Wallace Irwin		!u	2

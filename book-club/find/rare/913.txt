@@ -478,7 +478,7 @@ lets-read/a1fabbbe-fc38-4214-b070-22e57e424dea	Gagan Visits Kamal	Let’s Read		
 72264	Don Sebastian: or, The house of the Braganza: An historical romance. vol. 3	Anna Maria Porter		ahl	
 29872	La fantesca	Giambattista della Porta	it	du	
 28372	La carbonaria	Giambattista della Porta	it	du	
-31166	A India Portugueza	Hypacio de Brion	pt	h	2
+31166	A India Portugueza	Hypacio de Brion	pt	hI	2
 72692	Portaankorvan emäntä: Kuvaus Ruotsin rajoilta	Väinö Kataja	fi		
 75084	Elias Portolu: Romaani	Grazia Deledda	fi		
 72888	Portugallian keisari: Kertomus Vermlannista	Selma Lagerlöf	fi	!	
@@ -510,7 +510,7 @@ lets-read/a1fabbbe-fc38-4214-b070-22e57e424dea	Gagan Visits Kamal	Let’s Read		
 18539	Nature Mysticism	John Edward Mercer		qr	
 29224	The Group: A Farce	Mercy Otis Warren		dhu	
 59253	Attack of Fortified Places. Including Siege-works, Mining, and Demolitions.	James Mercur		hz	2
-40136	The Mercy of the Lord	Flora Annie Webster Steel		h	
+40136	The Mercy of the Lord	Flora Annie Webster Steel		hI	
 27970	Histoire de l'Afrique Septentrionale (Berbérie) depuis les temps les plus reculés jusqu'à la conquête…	Ernest Mercier	fr	h	
 40567	The Mercenary: A Tale of The Thirty Years' War	W. J. Eccott		+h	
 72627	Observations on the new constitution, and on the Federal and State conventions, by a Columbian patriot	Mercy Otis Warren		!h	
@@ -520,7 +520,7 @@ lets-read/a1fabbbe-fc38-4214-b070-22e57e424dea	Gagan Visits Kamal	Let’s Read		
 77554	Coffee merchandising: A handbook to the coffee business giving elementary and essential facts pertaining to…	William H. Ukers			3
 39920	Yarmouth Notes, 1830-1872. Collated from the File of the Norwich Mercury	Frederick Danby Palmer		h	
 25151	Slow and Sure: The Story of Paul Hoffman the Young Street-Merchant	Horatio Alger		+	
-21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		a	
+21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		aI	
 36302	Dawson Black: Retail Merchant	Harold Whitehead		+	
 52389	Vestiges of the supremacy of Mercia in the south of England during the eighth century	T. Kerslake		h	
 73949	History of merchant shipping and ancient commerce, Volume 2 (of 4)	W. S. Lindsay		h	3
@@ -664,7 +664,7 @@ lets-read/a1fabbbe-fc38-4214-b070-22e57e424dea	Gagan Visits Kamal	Let’s Read		
 74257	Kanamori's life-story: Told by himself; how the Higher Criticism wrecked a Japanese Christian—and how he came…	Paul M. Kanamori		bhr	
 68050	The Foundling of the Wreck			h	
 58364	The Wreck of the "Royal Charter"	Frank Fowler		h	
-28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ah	
+28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ahI	
 63987	Wreck Off Triton	Alfred Coppel		+!x	
 60335	Narrative of a Recent Imprisonment in China after the Wreck of the Kite	John Lee Scott		ht	
 67030	Ralph on the Midnight Flyer; or, The Wreck at Shadow Valley	Allen Chapman		+a	

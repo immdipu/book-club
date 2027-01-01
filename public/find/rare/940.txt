@@ -28,7 +28,7 @@ lets-read/96c2f663-6948-4d5d-9661-959982308b75	The Nature Princess	Let’s Read	
 72233	The Cambridge natural history, Vol. 04 (of 10)	Geoffrey Smith and others		!ns	28
 73702	The Cambridge natural history, Vol. 07 (of 10)	George Albert Boulenger and others		ns	
 1408	The Natural History of Selborne	Gilbert White		n	
-19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		n	9
+19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		In	9
 51897	The Poetry of Science; or, Studies of the Physical Phenomena of Nature	Robert Hunt		qs	
 39333	Curiosities of Human Nature	Samuel G. Goodrich		b	9
 74964	The Cambridge natural history, Vol. 09 (of 10)	A. H. Evans		ns	33
@@ -174,7 +174,7 @@ lets-read/96c2f663-6948-4d5d-9661-959982308b75	The Nature Princess	Let’s Read	
 8682	The Naturalist on the Thames	C. J. Cornish		nt	5
 44255	Histoires naturelles	Jules Renard	fr	+y	
 45745	The Heart of the Wild: Nature Studies from Near and Far	S. L. Bensusan		!n	
-46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!n	
+46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!In	
 23468	Observations on the Causes, Symptoms, and Nature of Scrofula or King's Evil, Scurvy, and Cancer	John Kent			
 13866	Le Naturalisme au théâtre, les théories et les exemples	Émile Zola	fr	d	
 2934	On the Advisableness of Improving Natural Knowledge	Thomas Henry Huxley		hqs	
@@ -276,7 +276,7 @@ lets-read/96c2f663-6948-4d5d-9661-959982308b75	The Nature Princess	Let’s Read	
 73563	Tropical nature, and other essays	Alfred Russel Wallace		n	
 36691	Conversations on Natural Philosophy, in which the Elements of that Science are Familiarly Explained	Mrs. Marcet and Thomas P. Jones		s	3
 58059	La madre naturaleza (2ª parte de Los pazos de Ulloa)	Emilia Pardo Bazán	es	l	
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 49988	Birds and Nature, Vol. 10 No. 4 [November 1901]			no	
 55879	La psychologie comme science naturelle, son présent et son avenir	Joseph-Remi-Leopold Delboeuf	fr	pq	
 48106	Birds and All Nature, Vol. 6, No. 3, October 1899			n	
@@ -418,7 +418,7 @@ lets-read/54787f40-900a-42cb-91c9-a9f42f0697f3	Thembi and the Singing Tree	Let�
 72831	Left-over foods and how to use them: with suggestions regarding the preservation of foods in the home	Elizabeth O. Hiller		k	
 73537	The American historical novel (on American themes) before 1860: the early novels of James Fenimore Cooper…	Ernest Erwin Leisy		!h	
 28996	Miss Grantley's Girls, and the Stories She Told Them	Thomas Archer		c	
-71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji			
+71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji		I	
 29212	Prehistoric Structures of Central America: Who Erected Them?	Martin I. Townsend		hjr	
 60209	The Bear Family at Home, and How the Circus Came to Visit Them	Curtis Dwight Wilbur		+ac	
 75965	Carrots, mangold wurtzels and sugar beets: How to raise them, how to keep them and how to feed them	James J. H. Gregory		s	

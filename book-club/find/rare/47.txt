@@ -9,7 +9,7 @@ lets-read/0801b3df-46ab-45c4-af32-4e62c7df1601	Tiwi's Trunk	Let’s Read		+A		ht
 241	Clotelle; Or, The Colored Heroine, a tale of the Southern States; Or, The President's Daughter	William Wells Brown			
 14818	The Daughter of Anderson Crow	George Barr McCutcheon		+eu	2
 1848	Montezuma's Daughter	H. Rider Haggard		+ah	
-47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hz	
+47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hIz	
 13511	The Daughter of the Commandant	Aleksandr Sergeevich Pushkin		+hl	
 46058	Two Tragedies of Seneca: Medea and The Daughters of Troy	Lucius Annaeus Seneca		d	
 50108	A Father's Legacy to His Daughters	John Gregory			
@@ -68,7 +68,7 @@ lets-read/0801b3df-46ab-45c4-af32-4e62c7df1601	Tiwi's Trunk	Let’s Read		+A		ht
 54780	Santa Claus' Daughter: A Musical Christmas Burlesque in Two Acts	Everett Elliott and F. W. Hardcastle		+du	
 48297	A Soldier's Daughter, and Other Stories	G. A. Henty		hy	
 38978	Mildred's New Daughter	Martha Finley		c	
-6428	The Surgeon's Daughter	Walter Scott			
+6428	The Surgeon's Daughter	Walter Scott		I	
 6947	The Rangers; or, The Tory's Daughter	Daniel P. Thompson		h	
 23190	Mary Liddiard; Or, The Missionary's Daughter	William Henry Giles Kingston		a	
 67608	Betty Alden: The first-born daughter of the Pilgrims	Jane G. Austin		h	

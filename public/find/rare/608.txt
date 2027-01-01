@@ -175,7 +175,7 @@ lets-read/d99fa760-2764-42c1-9041-2ed44f035e6e	Nita’s Beautiful Bag	Let’s Re
 45223	Storia della decadenza e rovina dell'impero romano, volume 09	Edward Gibbon	it	h	
 75524	The roving critic	Carl Van Doren			
 45219	Storia della decadenza e rovina dell'impero romano, volume 05	Edward Gibbon	it	h	
-7237	Roving East and Roving West	E. V. Lucas		t	
+7237	Roving East and Roving West	E. V. Lucas		It	
 45217	Storia della decadenza e rovina dell'impero romano, volume 03	Edward Gibbon	it	h	
 45221	Storia della decadenza e rovina dell'impero romano, volume 07	Edward Gibbon	it	h	
 45224	Storia della decadenza e rovina dell'impero romano, volume 10	Edward Gibbon	it	h	

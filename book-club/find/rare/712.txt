@@ -43,7 +43,7 @@
 26639	A Brief Commentary on the Apocalypse	Sylvester Bliss		r	
 42057	Bill Biddon, Trapper; or, Life in the Northwest	Edward Sylvester Ellis		a	
 45970	L'âme enchantée I: Annette et Sylvie	Romain Rolland	fr	+	
-16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ah	
+16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ahI	
 51864	Tales, Traditions and Romance of Border and Revolutionary Times	Edward Sylvester Ellis		afhv	3
 39660	Sylvia & Michael: The later adventures of Sylvia Scarlett	Compton MacKenzie		!	
 11978	Brave Tom; Or, The Battle That Won	Edward Sylvester Ellis		ach	
@@ -111,7 +111,7 @@
 63868	The Boy Miners; Or, The Enchanted Island, A Tale of the Yellowstone Country	Edward Sylvester Ellis		a	
 57699	The Young Scout: The Story of a West Point Lieutenant	Edward Sylvester Ellis		a	
 2382	Memoir of the Proposed Territory of Arizona	Sylvester Mowry		h	
-69696	The Star of India	Edward Sylvester Ellis		ahl	
+69696	The Star of India	Edward Sylvester Ellis		ahIl	
 68931	Colonel Crockett, the Texan trailer	Edward Sylvester Ellis		ah	
 61627	Au pays de Sylvie	Marcel Boulenger	fr		
 66335	Wetzel, the Scout; or, The Captives of the Wilderness	Edward Sylvester Ellis		ah	
@@ -128,7 +128,7 @@
 73999	Belle Sylvie	Charles Silvestre	fr	+h	
 78346	La captive des Mohawks	Edward Sylvester Ellis	fr		2
 60539	Virran kummitus: Kertomus intiaanimetsistä	Edward Sylvester Ellis	fi	ah	
-77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr		
+77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr	I	
 20923	A Negro Explorer at the North Pole	Matthew Alexander Henson		abht	
 68142	From North Pole to Equator: Studies of Wild Life and Scenes in Many Lands	Alfred Edmund Brehm		nt	23
 294	The Captain of the Polestar, and Other Tales	Arthur Conan Doyle		ay	
@@ -234,7 +234,7 @@
 67920	A Further Investigation of the Symmetrical Chloride of Paranitroorthosulphobenzoic Acid	William Edwards Henderson		s	
 37791	Η νεράιδα του Πάγου	H. C. Andersen	el	+cfv	
 32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	el	c	
-22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	hI	3
 25343	Onderweg in Tunis	Bellonie Chantre	nl	t	
 17337	Onder Moeders Vleugels	Louisa May Alcott	nl	c	
 11205	20.000 Mijlen onder Zee: Oostelijk Halfrond	Jules Verne	nl	ax	8

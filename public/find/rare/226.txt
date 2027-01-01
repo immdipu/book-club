@@ -603,7 +603,7 @@ lets-read/57aee6ec-de1e-44aa-b43e-eb45cf2b3f5e	The Town of Flying Kites	Let’s 
 57730	Uit de ontwikkelingsgeschiedenis van het Menschelijk Denken, Deel 2 van 2	R. Casimir	nl	!bhq	
 54651	Fågelskytten och andra berättelser	Olof Högberg	sv	ay	
 78368	The nature of living matter	Lancelot Thomas Hogben		!	
-31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fov	
+31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fIov	
 76052	Ilja-munkki: Karjalainen tarina	Larin-Kyösti	fi	fov	
 69326	Matkani ulkomaille	Nikodemus Hauvonen	fi	t	
 77969	Kaiuolani: A princess of Hawaii	I. William Adams			

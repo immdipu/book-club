@@ -1,10 +1,10 @@
 lets-read/cf522d5e-b124-49b7-9c32-777ea0630eac	We Are All Nepali	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/cf522d5e-b124-49b7-9c32-777ea0630eac/हामी-सबै-नेपाली_eng_PORTRAIT_V12024.04.03T115120+0000.pdf	https://letsread-images.hamropatro.com/R6BzH-f5tMquwjsGiyRz7v06SSo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/b9c5fc6b-a404-4b18-a418-b1971b1a8fdf.jpg
 lets-read/06d6bada-27b6-4ff2-bd62-d6b2de5234dd	All About Nepal	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/06d6bada-27b6-4ff2-bd62-d6b2de5234dd/सोनु-रमाइन्-_eng_PORTRAIT_V12024.04.03T082735+0000.pdf	https://letsread-images.hamropatro.com/KWsNdMRTvNwTDvB0qhNl-juyIic=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/880d00af-3bae-4ab3-94c3-eb8a5f003ba1.jpg
 30364	An Account of The Kingdom of Nepal	Francis Hamilton		h	
-10818	Sport and Work on the Nepaul Frontier	James Inglis		ht	
+10818	Sport and Work on the Nepaul Frontier	James Inglis		hIt	
 16102	Reis in Nepal	Gustave Le Bon	nl	aht	
 72818	Tibet & Nepal: Painted & described	Arnold Henry Savage Landor		jt	18
-77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr		
+77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr	I	
 44278	From the Earth to the Moon, Direct in Ninety-Seven Hours and Twenty Minutes: and a Trip Round It	Jules Verne		x	6
 9624	Directions for Cookery, in its Various Branches	Eliza Leslie		+k	
 41633	A Christian Directory, Part 1: Christian Ethics	Richard Baxter		qr	
@@ -31,7 +31,7 @@ lets-read/06d6bada-27b6-4ff2-bd62-d6b2de5234dd	All About Nepal	Let’s Read		+A	
 54233	The Vivisectors' Directory			s	
 31605	The Cooking Manual of Practical Directions for Economical Every-Day Cookery	Juliet Corson		k	
 13035	The Goop Directory of Juvenile Offenders Famous for their Misdeeds and Serving as a Salutary Example for all…	Gelett Burgess		+cou	
-41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr	
+41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		Iqr	
 60729	Slater's [1859] Shropshire Directory	I. Slater		h	
 76921	What to drink: The blue book of beverages; recipes and directions for making and serving non-alcoholic drinks…	Bertha E. L. Stockbridge		k	
 43648	Simpson's Chelsea, Pimlico, Brompton, and Knightsbridge Directory, and Court Guide				2
@@ -63,7 +63,7 @@ lets-read/06d6bada-27b6-4ff2-bd62-d6b2de5234dd	All About Nepal	Let’s Read		+A	
 65342	Texas Museum Directory, 1985	Texas Historical Commission		h	
 62492	The art of natural sleep: with definite directions for the wholesome cure of sleeplessness : illustrated by…	Lyman P. Powell		pr	
 31705	The Social Direction of Evolution: An Outline of the Science of Eugenics	William E. Kellicott		s	
-37048	A Caution to the Directors of the East-India Company			hi	
+37048	A Caution to the Directors of the East-India Company			hiI	
 27361	As concessões de direitos magestaticos a emprezas mercantis para o ultramar	Sociedade de Geografia de Lisboa	pt	h	
 58153	The Cambrian Directory [1800]; Or, Cursory Sketches of the Welsh Territories.			ht	
 61203	Baum's Complete Stamp Dealers Directory	L. Frank Baum			
@@ -81,7 +81,7 @@ lets-read/06d6bada-27b6-4ff2-bd62-d6b2de5234dd	All About Nepal	Let’s Read		+A	
 52594	Three Years in Tibet	Ekai Kawaguchi		brt	21
 6586	The Cruise of the Kawa: Wanderings in the South Seas	George S. Chappell		atu	2
 67913	My Northern Exposure: The Kawa at the Pole	George S. Chappell		au	
-34125	The Sarva-Darsana-Samgraha	Madhava		hqr	
+34125	The Sarva-Darsana-Samgraha	Madhava		hIqr	
 61213	The 64-Square Madhouse	Fritz Leiber		!x	
 3038	The Armies of Labor: A Chronicle of the Organized Wage-Earners	Samuel Peter Orth		h	
 27519	The Settlement of Wage Disputes	Herbert Feis		!i	
@@ -102,7 +102,7 @@ lets-read/06d6bada-27b6-4ff2-bd62-d6b2de5234dd	All About Nepal	Let’s Read		+A	
 59059	Der Mädchenhandel	Friedrich Wilhelm Hermann Wagener	de	h	
 74441	The Sturgis wager: A detective story	Edgar Morette		e	
 69218	The worship of the golden calf: A story of wage-slavery in Massachusetts	Charles Sheldon French		+	
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 64469	Wages in 1873: Address read before the Social Science Association at Norwich	Thomas Brassey Brassey		hi	
 50457	The Luzumiyat of Abu'l-Ala	Abu al-Ala al-Maarri		oq	
 13086	The Diwan of Abu'l-Ala	Abu al-Ala al-Maarri		!oq	

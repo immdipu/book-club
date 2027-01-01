@@ -20,7 +20,7 @@
 44270	Mars and Its Mystery	Edward Sylvester Morse		sx	
 51797	To the Highest Bidder	Florence Morse Kingsley		+	
 26496	Rembrandt's Etching Technique: An Example	Peter Morse		j	
-31226	Rulers of India: Albuquerque	H. Morse Stephens		bhz	
+31226	Rulers of India: Albuquerque	H. Morse Stephens		bhIz	
 41043	The Old First Massachusetts Coast Artillery in War and Peace	Frederick Morse Cutler		hz	
 18140	An Alabaster Box	Mary Eleanor Wilkins Freeman and Florence Morse Kingsley		+	
 54523	Tor, a Street Boy of Jerusalem	Florence Morse Kingsley		+h	

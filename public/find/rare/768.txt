@@ -192,7 +192,7 @@ lets-read/0f67f88d-9c15-4819-a313-a38567ff95ec	Drake the Magical Dragon	Let’s 
 47054	Der Soldatenhandel deutscher Fürsten nach Amerika	Friedrich Kapp	de	hz	
 65249	The Observations of Professor Maturin	Clyde Furst			
 10969	Ski-running	Katharine Furse			
-70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	h	12
+70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	hI	12
 39510	Judith Fürste: En Fortælling	Adda Ravnkilde	da	+	
 32385	Die Fürstin	Kasimir Edschmid	de	+!l	
 27512	Laatste verzen	Guido Gezelle	nl	o	
@@ -210,7 +210,7 @@ lets-read/0f67f88d-9c15-4819-a313-a38567ff95ec	Drake the Magical Dragon	Let’s 
 11563	Morning Bells; Or, Waking Thoughts for Little Ones	Frances Ridley Havergal		+cr	
 7258	Dreams, Waking Thoughts, and Incidents	William Beckford		t	3
 29546	Where Half The World Is Waking Up	Clarence Hamilton Poe		!t	2
-42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abt	
+42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abIt	
 40229	History of Randolph-Macon College, Virginia	Richard Irby		h	
 42031	Διονυσίου Σολωμού - Άπαντα τα Ευρισκόμενα	Dionysios Solomos	el	+bo	
 67908	Fatigue study: the elimination of humanity's greatest unnecessary waste. A first step in motion study	Frank B. Gilbreth and Lillian Moller Gilbreth		!i	6

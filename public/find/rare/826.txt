@@ -303,7 +303,7 @@ lets-read/94f135dd-0c0e-4ad6-8b6c-c27488f3609e	They Go to the Field	Let’s Read
 78343	A simplified presentation of Einstein's unified field equations	Tullio Levi-Civita		!	
 78956	Culture's garland: Being memoranda of the gradual rise of literature, art, music and society in Chicago, and…	Eugene Field			3
 59940	Rhymes of the Survey and Frontier	George Blackstone Field		ao	
-58356	The Passing of Empire	H. Fielding		h	
+58356	The Passing of Empire	H. Fielding		hI	
 58019	The Infamous Life of John Church, the St. George's Fields Preacher			bhr	
 5164	The Beetle: A Mystery	Richard Marsh		+ew	
 15147	Beeton's Book of Needlework	Mrs. Beeton		+	21

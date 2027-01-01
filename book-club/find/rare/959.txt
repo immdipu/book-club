@@ -237,7 +237,7 @@ lets-read/05b3ad59-591d-437a-b09e-63e28b1c6619	Spot and Spike	Let’s Read		+A		
 67820	Arthur Machen: Weaver of Fantasy	William F. Gekle		bfv	
 73132	A spring-time case: (Otsuya koroshi)	Jun'ichiro Tanizaki		!	
 2352	Eurasia	Christopher Evans		x	
-69717	That Eurasian	Aleph Bey			
+69717	That Eurasian	Aleph Bey		I	
 45056	Suotorpan tyttö: Kansannäytelmä neljässä näytöksessä	Selma Lagerlöf and Bernt Fredgren	fi	d	
 18682	A Declaration of the Causes, which mooved the chiefe Commanders of the Nauie of her most excellent Maiestie…	England and Wales. Sovereign		hz	
 17555	Lettre de m. l'abbé Fortis à mylord comte de Bute, sur les moeurs et usages des Morlaques, appellés…	Alberto Fortis	fr	h	

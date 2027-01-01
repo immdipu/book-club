@@ -279,7 +279,7 @@ lets-read/6aeef461-b023-414f-83eb-758891a2e610	The Three Billy Goats Gruff	Letâ€
 31214	Broad-Sword and Single-Stick	Rowland George Allanson-Winn Headley and Clive Phillipps-Wolley		h	
 46093	Secrets of the Sword	CÃ©sar Lecat Bazancourt			
 39385	The Jester's Sword	Annie F. Johnston		+af	
-10667	Snake and Sword: A Novel	Percival Christopher Wren			
+10667	Snake and Sword: A Novel	Percival Christopher Wren		I	
 42427	The Kingdom of Slender Swords	Hallie Erminie Rives		+	
 50519	The sword and gun: a history of the 37th Wis. Volunteer Infantry	R. C. Eden		hz	
 33301	The Sword of Damocles: A Story of New York Life	Anna Katharine Green			
@@ -308,7 +308,7 @@ lets-read/6aeef461-b023-414f-83eb-758891a2e610	The Three Billy Goats Gruff	Letâ€
 66503	With Sword and Crucifix	Edward S. Van Zile		ah	
 28260	Captain Sword and Captain Pen: A Poem	Leigh Hunt		o	
 33906	The Sword of Deborah: First-hand impressions of the British Women's Army in France	F. Tennyson Jesse		!bhz	
-34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ah	
+34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ahI	
 19121	Sword and Gown: A Novel	George A. Lawrence			
 6210	The Trail of the Sword, Complete	Gilbert Parker		+ahl	
 6250	Michel and Angele [A Ladder of Swords] â€” Volume 1	Gilbert Parker		hl	
@@ -405,7 +405,7 @@ lets-read/6aeef461-b023-414f-83eb-758891a2e610	The Three Billy Goats Gruff	Letâ€
 53567	Winefred: A Story of the Chalk Cliffs	S. Baring-Gould		+	
 11432	The Youth's Coronal	Hannah Flagg Gould		+co	
 56527	In a Quiet Village	S. Baring-Gould		+y	
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 38857	Irradiations; Sand and Spray	John Gould Fletcher		o	
 73614	A book of the west. Volume 2, Cornwall: being an introduction to Devon and Cornwall	S. Baring-Gould		fhv	7
 42011	Pabo, the Priest: A Novel	S. Baring-Gould		+h	

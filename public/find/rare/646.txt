@@ -774,7 +774,7 @@ lets-read/78af6455-c264-4fdd-af80-e6c6f607eae8	The First Well	Let’s Read		+A		
 66165	Jokikylän pojat	Aarne Mustasalo	fi	ac	
 65108	Salon pojat: Mäenlaskumatkoista koulutielle	Iivo Härkönen	fi	ac	
 78344	Gyurkovicsin pojat	Ferenc Herczeg	fi		
-6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	qr	
+6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	Iqr	
 74894	Aristoteles' Zielkunde	Aristotle	nl	pq	
 78932	Meer: Die weite See, das Ziel deutscher Sehnsucht, wie es lockt und schreckt		de		4
 28195	De Ziel van het Noorden	Gino Bertolini	nl	pt	

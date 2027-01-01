@@ -30,9 +30,9 @@ lets-read/e9d3ac66-9a67-4afe-8e48-2bd8589d8070	The Red Kite	Let’s Read		+A		ht
 12336	Brown Wolf and Other Jack London Stories	Jack London		+ay	
 12109	The House That Jack Built	Randolph Caldecott		c	
 24767	Jack O' Judgment	Edgar Wallace		+e	
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		fIrv	
 14658	The Road	Jack London		+	
-56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fv	
+56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fIv	
 28112	Alonzo and Melissa; Or, The Unfeeling Father: An American Tale	I. Mitchell and Daniel Jackson		lw	
 3534	A Complete Account of the Settlement at Port Jackson	Watkin Tench		h	
 310	Before Adam	Jack London		+ax	
@@ -363,7 +363,7 @@ lets-read/e9d3ac66-9a67-4afe-8e48-2bd8589d8070	The Red Kite	Let’s Read		+A		ht
 20732	The Carmina of Caius Valerius Catullus	Gaius Valerius Catullus		o	
 18867	The Poems and Fragments of Catullus	Gaius Valerius Catullus		o	
 23294	Catulli Carmina	Gaius Valerius Catullus and Robinson Ellis	la	o	
-74050	The Prem sagur	Caturbhujamisra		fhrv	
+74050	The Prem sagur	Caturbhujamisra		fhIrv	
 71731	Véritables mémoires de Cagliostro	Catulle Mendès and Richard Lesclide	fr	h	
 73384	Les oiseaux bleus	Catulle Mendès	fr	y	
 75003	Le crime du vieux Blas	Catulle Mendès	fr		

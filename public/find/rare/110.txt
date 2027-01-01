@@ -196,7 +196,7 @@ lets-read/ad0e0f49-7731-46c8-a1e5-1bc3a739e5e9	We Visit Siem Reap	Let’s Read		
 15713	What Philately Teaches	John N. Luff		hj	7
 67640	The Tuberculosis Nurse: Her Function and Her Qualifications	Ellen N. La Motte		!	2
 58256	The Russian Army and the Japanese War, Vol. 1 (of 2)	A. N. Kuropatkin		hz	
-18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfv	
+18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfIv	
 24326	Elementary Guide to Literary Criticism	F. V. N. Painter			9
 49675	Hawkins Electrical Guide v. 05 (of 10)	N. Hawkins			14
 49769	Hawkins Electrical Guide v. 03 (of 10)	N. Hawkins		s	9
@@ -225,7 +225,7 @@ lets-read/ad0e0f49-7731-46c8-a1e5-1bc3a739e5e9	We Visit Siem Reap	Let’s Read		
 50896	Northern Georgia Sketches	Will N. Harben		+y	
 72974	Recollections of James Anthony Gardner, commander R.N. (1775–1814)	James Anthony Gardner		bhz	
 51918	Pole Baker: A Novel	Will N. Harben		+	
-73070	Gita and gospel	J. N. Farquhar		qr	
+73070	Gita and gospel	J. N. Farquhar		Iqr	
 63996	Woodside, the North End of Newark, N.J.	C. G. Hine		fhv	25
 44810	Chats in the Book-Room	Horace N. Pym			
 29555	Rural Hygiene	Henry N. Ogden			3

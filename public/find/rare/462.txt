@@ -327,7 +327,7 @@ lets-read/bc4ae946-bfc0-4423-bcf1-90558312802c	Clingy the Virus	Let’s Read		+A
 5997	Maximilian in Mexico: A Woman's Reminiscences of the French Intervention 1862-1867	Sara Yorke Stevenson		bh	
 71993	The danger of premature interment: Proved from many remarkable instances of people who have recovered after…	Joseph Taylor		hp	
 14295	Letters on International Copyright; Second Edition	Henry Charles Carey			
-37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hi	
+37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hiI	
 58978	Galeni pergamensis de temperamentis, et de inaequali intemperie	Galen	la	hq	
 70530	Physician and patient: or, a practical view of the mutual duties, relations and interests of the medical…	Worthington Hooker			
 13248	McKinlay's Journal of Exploration in the Interior of Australia	John McKinlay		bht	
@@ -375,7 +375,7 @@ lets-read/bc4ae946-bfc0-4423-bcf1-90558312802c	Clingy the Virus	Let’s Read		+A
 74828	Le soleil intérieur	Adolphe Retté	fr	br	
 29705	Interference and Other Football Stories	Harold M. Sherman		+!y	
 33302	The Future of International Law	L. Oppenheim		h	
-57987	The Present State of the British Interest in India			h	
+57987	The Present State of the British Interest in India			hI	
 59071	Inter-Ocean Hunting Tales	Edgar Fritz Randolph		a	
 78250	La réforme intellectuelle et morale	Ernest Renan	fr		
 71559	Plain tales, chiefly intended for the use of charity schools			+cy	

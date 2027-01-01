@@ -12,7 +12,7 @@ lets-read/b75daa98-657d-4167-925b-407abd8f88c9	Devi and Bonda	Let’s Read		+A		
 39187	Æsop's Fables, Embellished with One Hundred and Eleven Emblematical Devices.	Aesop		fv	7
 31754	Devil Stories: An Anthology			fvy	
 12915	The White Devil	John Webster		+d	
-48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy	7
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fIvwy	7
 2349	The Adventure of the Devil's Foot	Arthur Conan Doyle		ey	
 46836	Mechanical Devices in the Home	Edith Allen			3
 51145	Asmodeus; or, The Devil on Two Sticks	Alain René Le Sage		u	7
@@ -118,7 +118,7 @@ lets-read/b75daa98-657d-4167-925b-407abd8f88c9	Devi and Bonda	Let’s Read		+A		
 66557	Estienne Dolet: Sa vie, ses œuvres, son martyre	Joseph Boulmier	fr	bh	3
 56820	Couplées: Roman	Marcel Boulenger	fr	+	
 75947	An introduction to the study of mammals living and extinct	William Henry Flower and Richard Lydekker		ns	11
-19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		n	9
+19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		In	9
 53582	Mammals of Washington, Volume 2	Walter Woelber Dalquest		!ns	16
 44822	"Ask Mamma"; or, The Richest Commoner In England	Robert Smith Surtees		lu	
 40797	Mammon and Co.	E. F. Benson		+	
@@ -171,7 +171,7 @@ lets-read/b75daa98-657d-4167-925b-407abd8f88c9	Devi and Bonda	Let’s Read		+A		
 4647	Zadig, ou la Destinée, histoire orientale	Voltaire	fr	q	
 2627	On the Method of Zadig	Thomas Henry Huxley		qs	
 5985	Zadig, ó El Destino, Historia Oriental	Voltaire	es	q	
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
 1845	Zuleika Dobson; Or, An Oxford Love Story	Max Beerbohm		+lu	
 53649	Horace Walpole: A memoir	Austin Dobson		b	
 74925	The Greek orators	J. F. Dobson		h	
@@ -483,7 +483,7 @@ lets-read/b75daa98-657d-4167-925b-407abd8f88c9	Devi and Bonda	Let’s Read		+A		
 66182	Notes and Queries, Number 198, August 13, 1853			fhv	
 64876	"The Numbering of the People"	George Allen		r	
 8304	The Bible, Douay-Rheims, Book 04: Numbers			+hr	
-11212	Modern India	William Eleroy Curtis		ht	3
+11212	Modern India	William Eleroy Curtis		hIt	3
 43921	One Irish Summer	William Eleroy Curtis		ht	3
 42526	Abraham Lincoln	William Eleroy Curtis		bh	
 64843	Around the Black Sea	William Eleroy Curtis		t	15
@@ -507,7 +507,7 @@ lets-read/b75daa98-657d-4167-925b-407abd8f88c9	Devi and Bonda	Let’s Read		+A		
 28212	La vistosa	Jacinto Octavio Picón	es		
 34276	A Vista Alegre: apontamentos para a sua historia	Marques Gomes	pt	hj	
 42007	Sir Christopher Wren: His Family and His Times	Lucy Phillimore		bhj	
-10667	Snake and Sword: A Novel	Percival Christopher Wren			
+10667	Snake and Sword: A Novel	Percival Christopher Wren		I	
 25824	The tale of Rusty Wren	Arthur Scott Bailey		+cnu	
 41652	The Wages of Virtue	Percival Christopher Wren		a	
 4961	Our Mr. Wrenn: The Romantic Adventures of a Gentle Man	Sinclair Lewis		+l	
@@ -516,7 +516,7 @@ lets-read/b75daa98-657d-4167-925b-407abd8f88c9	Devi and Bonda	Let’s Read		+A		
 40558	Huntley: A Mason Family Country House	Tony P. Wrenn		hj	4
 37544	Cupid in Africa	Percival Christopher Wren			
 16507	Lazy Thoughts of a Lazy Girl	Jenny Wren		u	
-11691	Driftwood Spars	Percival Christopher Wren			
+11691	Driftwood Spars	Percival Christopher Wren		I	
 62683	The Camp Fire Boys at Log Cabin Bend; Or, Four Chums Afoot in the Tall Timber	St. George Rathborne and Charles L. Wrenn		ac	
 62206	A few lines against the opening of the Crystal Palace on the Sabbath day	John Elwin Wrench		+or	
 70779	The Highland glen: or, plenty and famine	Matilda Wrench		h	

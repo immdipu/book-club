@@ -290,6 +290,6 @@ lets-read/29ee2dbf-1542-4d51-a667-3748cb93b2b0	Older and Younger Brother	Let’s
 65354	Lily Speed-O-Weave: Luncheon Set No. 86	Lily Mills Company			
 43632	L'Illustration, No. 0053, 2 Mars 1844		fr	h	
 74821	Lord Lister No. 0053: Een huwelijksreis	Kurt Matull and Theo von Blankensee	nl	eu	
-77653	Asoka's alibi	Talbot Mundy			
+77653	Asoka's alibi	Talbot Mundy		I	
 70524	Bird's nest, a fantasy in one act	Tracy D. Mygatt		!dx	
 76237	Junalla kulkiessa	Maria Ramstedt	fi	y	

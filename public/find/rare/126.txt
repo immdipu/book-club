@@ -47,7 +47,7 @@ lets-read/5007b1b8-dbcb-4c4f-afc8-6915a14d9e65	The Diary of a Martian Kid	Let’
 4195	Diary of Samuel Pepys — Complete 1668 N.S.	Samuel Pepys		bh	
 71609	Andersonville diary: escape, and list of the dead, with name, co., regiment, date of death and no. of grave in…	John L. Ransom		bhz	2
 55017	The Diary of Dr. John William Polidori, 1816, Relating to Byron, Shelley, etc.	John William Polidori		bht	
-46803	Diary of Richard Cocks, Volume 1	Richard Cocks		bh	
+46803	Diary of Richard Cocks, Volume 1	Richard Cocks		bhI	
 752	A Young Girl's Diary			!bc	
 3331	The Diary of Samuel Pepys	Samuel Pepys		bh	
 61660	Early voyages and travels in the Levant: I.—The diary of Master Thomas Dallam, 1599-1600. II.—Extracts from…	John Covel and Thomas Dallam		bht	
@@ -88,7 +88,7 @@ lets-read/5007b1b8-dbcb-4c4f-afc8-6915a14d9e65	The Diary of a Martian Kid	Let’
 32614	The Diary of a Resurrectionist, 1811-1812	James Blake Bailey		h	
 60908	A Diary from Dixie	Mary Boykin Chesnut		+bhz	
 4153	Diary of Samuel Pepys — Complete 1664 N.S.	Samuel Pepys		bh	
-49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bh	
+49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bhI	
 1652	The Survivors of the Chancellor: Diary of J.R. Kazallon, Passenger	Jules Verne		a	
 66829	"Gentlemen prefer blondes": The illuminating diary of a professional lady	Anita Loos		!u	8
 6042	The Diary and Letters of Madame D'Arblay — Volume 2	Fanny Burney		bh	
@@ -105,10 +105,10 @@ lets-read/5007b1b8-dbcb-4c4f-afc8-6915a14d9e65	The Diary of a Martian Kid	Let’
 16603	Ladysmith: The Diary of a Siege	Henry Woodd Nevinson		bhz	2
 16982	Bunny Rabbit's Diary	Mary Frances Blaisdell		+c	
 51235	Robert Helmont: Diary of a Recluse, 1870-1871	Alphonse Daudet		bh	28
-48012	Diary of Richard Cocks, Volume 2	Richard Cocks		bh	
+48012	Diary of Richard Cocks, Volume 2	Richard Cocks		bhI	
 14510	Ireland Under Coercion: The Diary of an American (1 of 2)	William Henry Hurlbert		bht	
 7947	The Diary of a U-boat Commander	Stephen King-Hall		!bhz	
-42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abt	
+42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abIt	
 53908	The Diary of a Girl in France in 1821	Mary Browne		bht	2
 73953	The diary of a Russian lady: reminiscences of Barbara Doukhovskoy (née princesse Galitzine)	Varvara Dukhovskaia		b	
 51633	A Schoolmaster's Diary	Patrick Traherne		!	
@@ -146,7 +146,7 @@ lets-read/5007b1b8-dbcb-4c4f-afc8-6915a14d9e65	The Diary of a Martian Kid	Let’
 52528	The Cruise of the "Janet Nichol" Among the South Sea Islands: A Diary	Fanny Van de Grift Stevenson		abt	
 6274	A Lover's Diary, Complete	Gilbert Parker		+lo	
 4186	Diary of Samuel Pepys — Volume 62: February 1667-68	Samuel Pepys		bh	
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhIz	
 4118	Diary of Samuel Pepys — Volume 02: January 1659-1660	Samuel Pepys		bh	
 4160	Diary of Samuel Pepys — Volume 39: October 1665	Samuel Pepys		bh	
 4151	Diary of Samuel Pepys — Volume 31: October/November 1664	Samuel Pepys		+bh	
@@ -186,7 +186,7 @@ lets-read/5007b1b8-dbcb-4c4f-afc8-6915a14d9e65	The Diary of a Martian Kid	Let’
 4169	Diary of Samuel Pepys — Volume 47: November 1666	Samuel Pepys		bh	
 31525	James Gilmour of Mongolia: His diaries, letters, and reports	James Gilmour		bhr	
 4136	Diary of Samuel Pepys — Volume 18: September/October 1662	Samuel Pepys		bh	
-3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		t	3
+3639	Diary of a Pedestrian in Cashmere and Thibet	W. H. Knight		It	3
 4155	Diary of Samuel Pepys — Volume 34: March/April 1664-65	Samuel Pepys		+bh	
 4121	Diary of Samuel Pepys — Volume 05: May 1660	Samuel Pepys		bh	
 4150	Diary of Samuel Pepys — Volume 30: August/September 1664	Samuel Pepys		bh	
@@ -433,7 +433,7 @@ lets-read/5007b1b8-dbcb-4c4f-afc8-6915a14d9e65	The Diary of a Martian Kid	Let’
 18443	Parrot & Co.	Harold MacGrath		+al	
 35866	"I Conquered"	Harold Titus		+!l	
 9410	Helen of the Old House	Harold Bell Wright			
-59333	Harold's Bride: A Tale	A. L. O. E.			
+59333	Harold's Bride: A Tale	A. L. O. E.		I	
 33680	Highway Pirates; or, The Secret Place at Coverthorne	Harold Avery		ach	
 27601	Hawtrey's Deputy	Harold Bindloss		al	
 29630	The Curse of Education	Harold Edward Gorst			
@@ -580,7 +580,7 @@ lets-read/5007b1b8-dbcb-4c4f-afc8-6915a14d9e65	The Diary of a Martian Kid	Let’
 53060	Humoristische Erinnerungen aus meinem academischen Leben, Erstes Bändchen	Theodor von Kobbe	de	bhu	
 56045	Erzgebirgische Geschichten. Erster Band	August Peters	de		
 44677	Friedrich Arnold Brockhaus, Sein Leben und Wirken. Erster Theil	Heinrich Eduard Brockhaus	de	b	
-47412	Mein erster Ausflug: Wanderungen in Griechenland	Emperor of Mexico Maximilian	de	bht	
+47412	Mein erster Ausflug: Wanderungen in Griechenland	Maximilian	de	bht	
 61431	Das erste Wort der kleinen Elinontis, und andere Indianergeschichten	Gustav Harders	de	+cy	
 33017	Amerikanische Wald- und Strombilder. Erster Band.	Friedrich Gerstäcker	de	a	
 78490	Gesammelte Schriften von Marie von Ebner-Eschenbach (03/10): Dritter Band: Erzählungen. Erster Band.	Marie von Ebner-Eschenbach	de		

@@ -125,7 +125,7 @@
 28786	Il processo Bartelloni	Jarro	it	e	
 78797	The North Atlantic telegraph via the Færöe Isles, Iceland, and Greenland: Proceedings of the Royal…	Royal Geographical Society			
 804	A Sentimental Journey Through France and Italy	Laurence Sterne		t	
-19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		n	9
+19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		In	9
 60563	The Journal to Eliza and Various letters by Laurence Sterne and Elizabeth Draper	Laurence Sterne		l	
 1085	Life of John Sterling	Thomas Carlyle		b	
 41725	Surgery, with special reference to podiatry	Maximilian Stern and Edward Adams		!	
@@ -270,7 +270,7 @@
 18549	The Von Toodleburgs; Or, The History of a Very Distinguished Family	F. Colburn Adams			
 57802	The Great Days of the Garden District, and the Old City of Lafayette	Martha Ann Brett Samuel and Ray Samuel		h	7
 52265	Observations on an Anonymous Pamphlet, Which Has Been Distributed in Lowestoft, and Its Neighbourhood…	Francis Cunningham		hr	
-52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hz	
+52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hIz	
 66507	Cholera and the Water Supply in the South Districts of London in 1854	John Snow		hs	
 5180	Children's Internet Protection Act (CIPA) Ruling	United States District Court for the Eastern District of Pennsylvania			
 28573	Le Morvan, [A District of France,] Its Wild Sports, Vineyards and Forests; with Legends, Antiquities, Rural…	Henri de Crignelle		nt	

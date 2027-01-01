@@ -232,7 +232,7 @@
 31557	The Works of Robert Louis Stevenson - Swanston Edition, Vol. 18	Robert Louis Stevenson		t	
 51652	The works of John Dryden, now first collected in eighteen volumes. Volume 10	John Dryden		or	
 22659	Rede, gehalten bei der Eröffnung der Versammlung deutscher Naturforscher und Ärzte in Berlin, am 18. September…	Alexander von Humboldt	de	s	
-78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming			4
+78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming		I	4
 22576	Punch, or the London Charivari, Vol. 146, February 18, 1914			u	11
 18333	The Illustrated War News, Number 15, Nov. 18, 1914			hz	6
 7918	American Historical and Literary Curiosities, Part 18.	J. Jay Smith		h	

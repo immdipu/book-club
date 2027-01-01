@@ -99,7 +99,7 @@
 24149	The Ambulance Made Two Trips	Murray Leinster		!exy	
 41689	With an Ambulance During the Franco-German War	Charles Edward Ryan		bhz	5
 46261	Friends of France: The Field Service of the American Ambulance described by its members			hz	13
-51830	Mystery of the Ambush in India	Andy Adams		+ace	
+51830	Mystery of the Ambush in India	Andy Adams		+aceI	
 15896	Five months at Anzac: a narrative of personal experiences of the officer commanding the 4th Field Ambulance…	Joseph Lievesley Beeston		bhz	
 15520	With Methuen's Column on an Ambulance Train	E. N. Bennett		bhz	
 17806	Foes in Ambush	Charles King		ah	

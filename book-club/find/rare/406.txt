@@ -187,7 +187,7 @@ lets-read/542f95f8-766d-4f0d-9aa2-fd0039741135	Why Do Deer Have Antlers?	Let’s
 8707	The Doré Bible Gallery, Volume 7			+jr	3
 8703	The Doré Bible Gallery, Volume 3			+fjrv	3
 8708	The Doré Bible Gallery, Volume 8			jr	3
-12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		h	
+12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		hI	
 25981	Les beaux messieurs de Bois-Doré	George Sand	fr	h	
 78641	Swift	Carl Van Doren			2
 31054	La clique dorée	Emile Gaboriau	fr		

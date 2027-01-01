@@ -323,9 +323,9 @@ lets-read/25c7503e-fa1c-4774-9558-952d933fddcb	Sour Fruits, Sweet Friends	Let’
 7584	Widger's Quotes and Images from An Attic Philosopher in Paris by Émile Souvestre	Émile Souvestre		!q	
 7574	Widger's Quotes and Images from Cinq Mars by Alfred de Vigny	Alfred de Vigny		!	
 318	John Barleycorn	Jack London		+b	
-26621	The Story of Madras	Glyn Barlow		h	
+26621	The Story of Madras	Glyn Barlow		hI	
 45498	History of the Union Jack and Flags of the Empire	Barlow Cumberland		h	
-749	Barlaam and Ioasaph	John of Damascus		!fqrv	
+749	Barlaam and Ioasaph	John of Damascus		!fIqrv	
 8683	The Columbiad: A Poem	Joel Barlow		o	
 44797	Ettore Fieramosca: ossia, La disfida di Barletta	Massimo d' Azeglio	it	h	
 38542	A Century of Sail and Steam on the Niagara River	Barlow Cumberland		h	
@@ -341,7 +341,7 @@ lets-read/25c7503e-fa1c-4774-9558-952d933fddcb	Sour Fruits, Sweet Friends	Let’
 32855	Natural History of the Bell Vireo, Vireo bellii Audubon	Jon C. Barlow		ns	
 75587	A creel of Irish stories	Jane Barlow		fvy	
 64112	Kaipara; or, experiences of a settler in North New Zealand	P. W. Barlow		htu	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 75823	By beach and bog-land: Some Irish stories	Jane Barlow		y	
 75538	Bog-land studies	Jane Barlow			
 32456	R.E.H.	R. H. Barlow		o	
@@ -363,7 +363,7 @@ lets-read/25c7503e-fa1c-4774-9558-952d933fddcb	Sour Fruits, Sweet Friends	Let’
 15454	Imperium in Imperio: A Study of the Negro Race Problem. A Novel	Sutton E. Griggs			
 5815	The Great Impersonation	E. Phillips Oppenheim		+e	
 10522	Beacon Lights of History, Volume 04: Imperial Antiquity	John Lord		h	
-19700	Tendresses impériales	Emperor of the French Napoleon I	fr	+bh	
+19700	Tendresses impériales	Napoleon I	fr	+bh	
 74624	The Imperial Japanese Navy	Fred T. Jane			8
 52438	Imperfectly Proper	Peter Donovan		u	2
 36055	The Impending Crisis of the South: How to Meet It	Hinton Rowan Helper		h	

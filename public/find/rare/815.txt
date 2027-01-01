@@ -221,7 +221,7 @@
 61814	Ristilukki: Rakkauskertomus	Arvi Järventaus	fi		
 15928	The Nursery, Number 164			+coy	
 32246	Adventures and reminiscences of a volunteer: or, A drummer boy from Maine	George T. Ulmer		bhz	
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 72461	Over the Santa Fé Trail, 1857	William Barclay Napton		aht	3
 51486	Molemmat kuurot: Ilveily yhdessä näytöksessä	Jules Moinaux	fi	dlu	
 28685	Kuuriruhtinas ja Raharuhtinas	L. Mühlbach	fi	h	

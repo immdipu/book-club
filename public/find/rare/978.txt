@@ -65,7 +65,7 @@ lets-read/3102cdca-d1a5-405d-b2ca-feaefa90a7e5	Rhyming Grandpa	Let’s Read		+A	
 13886	Rhymes of the Rookies: Sunny Side of Soldier Service	W. E. Christian		+houz	
 30778	Rhymes and Meters	Horatio Winslow		!o	
 67832	Autumnal leaves: tales and sketches in prose and rhyme	Lydia Maria Child		oy	
-20370	Rhymes of the East and Re-collected Verses	Dum-Dum		ou	
+20370	Rhymes of the East and Re-collected Verses	Dum-Dum		Iou	
 23305	The Crooked Man and Other Rhymes			+co	
 70424	Old nurse's book of rhymes, jingles and ditties			+c	4
 4921	Young Canada's Nursery Rhymes			+co	
@@ -233,12 +233,12 @@ lets-read/3102cdca-d1a5-405d-b2ca-feaefa90a7e5	Rhyming Grandpa	Let’s Read		+A	
 75358	Verzamelde Tooneelspelen en opstellen-over-tooneel, deel 1-2	Herman Heijermans	nl	+d	
 63728	De spoorzoeker: Schetsen en Tooneelen uit de Amerikaansche wildernis	Gustave Aimard	nl	a	
 26530	Mei-droom: Een feestelijk verbeeldingsspel in acht tooneelen	Carel Steven Adama van Scheltema	nl	d	
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 65300	De Hogerveldt's: Oorspronkelijk Tooneelspel in 3 Bedrijven	P. A. Daum and J. J. Estor	nl	+d	
 75911	Moeder en kind: Zwangerschap bevalling en verzorging van zuigelingen	C. N. van de Poll	nl		2
 37994	Ini: Ein Roman aus dem ein und zwanzigsten Jahrhundert	Julius von Voss	de	lx	
 64245	Die letzten zwanzig Jahre deutscher Litteraturgeschichte 1880–1900	Emil Thomas	de	h	
-70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	h	12
+70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	hI	12
 66847	Heiraten: Zwanzig Ehegeschichten	August Strindberg	de	+y	
 63743	Idole des Zwanzigsten Jahrhunderts. VIII. Moral ohne Religion	Otto Cohausz	de	qr	
 15885	Les pilotes de l'Iroise	Edouard Corbière	fr	a	

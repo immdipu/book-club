@@ -39,7 +39,7 @@ lets-read/379080f6-65f7-4a20-ace2-6fb5c497f2fa	Khyaa: The Forest Spirit with the
 55878	The New Spirit	Havelock Ellis		q	
 41898	Introducing the American Spirit	Edward Alfred Steiner			
 15140	Washington's Birthday: its history, observance, spirit, and significance as related in prose and verse, with a…			!h	
-70847	The new spirit in India	Henry Woodd Nevinson		h	5
+70847	The new spirit in India	Henry Woodd Nevinson		hI	5
 43237	The Spirit Land	Samuel B. Emmons		hqr	
 48887	The Month of Mary, According to the Spirit of St. Francis of Sales	Gaspar Gilli and de Sales Francis		r	
 11950	Preliminary Report of the Commission Appointed by the University of Pennsylvania to Investigate Modern…	University of Pennsylvania. Seybert Commission for Investigating Modern Spiritualism		r	
@@ -135,7 +135,7 @@ lets-read/379080f6-65f7-4a20-ace2-6fb5c497f2fa	Khyaa: The Forest Spirit with the
 64879	The Spiritual Improvement of the Census	R. G. Baker		r	
 78711	Where the young child was: and also The spirit of the house, The youngest officer, Linden goes home, The…	Marie Conway Oemler			
 lets-read/335d9da9-b29c-4e3e-ae95-d5771d12ff0c	Darshana's Big Idea	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/335d9da9-b29c-4e3e-ae95-d5771d12ff0c/គំនិតដ៏អស្ចារ្យរបស់សាណា_eng_PORTRAIT_V12024.04.03T135416+0000.pdf	https://letsread-images.hamropatro.com/IXCS8FUl6JG2dYpDLwBit0sEklg=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/0403cc81-2b11-4567-bae4-2c0674e53e16.jpg
-34125	The Sarva-Darsana-Samgraha	Madhava		hqr	
+34125	The Sarva-Darsana-Samgraha	Madhava		hIqr	
 58148	Darstellende Geometrie des Geländes	Rudolf Rothe	de	ms	
 33202	Einführung in die Hauptgesetze der Zeichnerischen Darstellungsmethoden	A. Schoenflies	de		
 39281	A dictionary of English proverbs and proverbial phrases: with a copious index of principal words			+	6
@@ -167,7 +167,7 @@ lets-read/335d9da9-b29c-4e3e-ae95-d5771d12ff0c	Darshana's Big Idea	Let’s Read	
 52841	Index to Library Reports	Katharine Twining Moody			
 30058	The Road to Independence: Virginia 1763-1783	Government Virginia. History		h	
 52500	American Independence and the French Revolution (1760-1801)			h	
-76145	La jeune Inde	Mahatma Gandhi	fr	hq	
+76145	La jeune Inde	Mahatma Gandhi	fr	hIq	
 75984	The history of the rise, progress, and establishment of the independence of the United States of America, Vol…	William Gordon		h	
 38726	Index to Kindergarten Songs Including Singing Games and Folk Songs	Margery Closey Quigley		+cj	
 57538	Index for Works of Rudyard Kipling	Rudyard Kipling		!	
@@ -218,10 +218,10 @@ lets-read/335d9da9-b29c-4e3e-ae95-d5771d12ff0c	Darshana's Big Idea	Let’s Read	
 25584	The Purcell Papers: Index and Contents of the Three Volumes	Joseph Sheridan Le Fanu		fvy	
 12017	The Mirror of Literature, Amusement, and Instruction. Volume 13 — Index to Volume 13			bo	
 51667	Brief Records of the Independent Church at Beccles, Suffolk	S. Wilton Rix		bh	
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 42849	Storia della Guerra della Independenza degli Stati Uniti di America, vol. 4	Carlo Botta	it	hz	
 52120	Chambers's Journal of Popular Literature, Science, and Art, Index for 1877				
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	fIrv	
 3115	The Indeterminate Sentence: What Shall Be Done with the Criminal Class?	Charles Dudley Warner			
 29867	Notes and Queries, Index of Volume 5, January-June, 1852			+h	
 77518	What is an index?: A few notes on indexes and indexers	Henry B. Wheatley			

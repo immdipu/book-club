@@ -94,7 +94,7 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 6828	The Works of Henry Fielding, vol. 12	Henry Fielding		du	
 13605	The Principal Navigations, Voyages, Traffiques, and Discoveries of The English Nation — Volume 12	Richard Hakluyt		ht	
 14717	Twelve Men	Theodore Dreiser			
-39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhz	
+39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhIz	
 17329	History of Egypt, Chaldæa, Syria, Babylonia, and Assyria, Volume 9 (of 12)	G. Maspero		h	11
 7912	American Historical and Literary Curiosities, Part 12.	J. Jay Smith		h	3
 77697	Motion pictures, 1977: Catalog of copyright entries, third series, volume 31, parts 12-13	Library of Congress. Copyright Office			

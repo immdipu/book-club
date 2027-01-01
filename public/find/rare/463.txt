@@ -35,7 +35,7 @@
 33981	Eene schitterende "carrière"	Jan ten Brink	nl		
 37117	Het toekomend jaar drie duizend: Eene mijmering	Arend Fokke Simonsz	nl	x	
 57959	Van Brussel naar Karema: Geschiedenis eener Belgische Kolonie in Midden-Afrika	A.-J. Wauters	nl	h	
-38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	a	9
+38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	aI	9
 33563	It aade Friesche Terp; of, Kronyk der Geschiedenissen van de Vrye Friesen	Johannes Hilarides	nl	h	
 76559	Terpander; or, Music and the future	Edward J. Dent		!jq	
 59765	Cítanka pro skoly obecné. Díl I	Jan Stastný and others	cs	+c	

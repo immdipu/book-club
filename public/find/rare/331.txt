@@ -11,13 +11,13 @@ lets-read/fe14642c-d4d4-4f99-a392-409a6d91efde	Polaris The North Star	Let’s Re
 55191	A History of North American Birds; Land Birds; Vol. 1 of 3	Spencer Fullerton Baird and others		ns	22
 38404	A Journey from Prince of Wales's Fort in Hudson's Bay to the Northern Ocean in the Years 1769, 1770, 1771…	Samuel Hearne		!ht	6
 19449	The North American Indian, Vol. 1	Edward S. Curtis		h	9
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
 17404	Kinship Organisations and Group Marriage in Australia	Northcote Whitridge Thomas			
 60047	Wandering in Northern China			!t	15
 54643	Pictographs of the North American Indians. A preliminary paper	Garrick Mallery		hj	20
 25583	Northern Nut Growers Association Incorporated 39th Annual Report			s	
 54169	A History of North American Birds; Land Birds; Vol. 3 of 3	Spencer Fullerton Baird and others		ns	12
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 25371	Northern Travel: Summer and Winter Pictures of Sweden, Denmark and Lapland	Bayard Taylor		t	
 38784	Maximilian, Prince of Wied's, Travels in the Interior of North America, 1832-1834, part 1	Maximilian Wied		ht	
 14517	France and England in North America, Part VI : Montcalm and Wolfe	Francis Parkman		hz	
@@ -87,7 +87,7 @@ lets-read/fe14642c-d4d4-4f99-a392-409a6d91efde	Polaris The North Star	Let’s Re
 20110	Canada: the Empire of the North	Agnes C. Laut		h	16
 74390	The stone age in North America, vol. 2 of 2	Warren K. Moorehead		hj	
 45396	From the Cape to Cairo: The First Traverse of Africa from South to North	Ewart Scott Grogan and Arthur H. Sharp		!aht	
-24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		h	11
+24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		hI	11
 19145	The Time Traders	Andre Norton		+!x	
 55455	Working North from Patagonia	Harry Alverson Franck		!t	14
 76317	Travels and discoveries in North and Central Africa, Vol. 2 (of 5): being a journal of an expedition…	Heinrich Barth		t	11
@@ -110,7 +110,7 @@ lets-read/fe14642c-d4d4-4f99-a392-409a6d91efde	Polaris The North Star	Let’s Re
 14615	The Sable Cloud: A Southern Tale With Northern Comments (1861)	Nehemiah Adams		h	
 50952	The Heart of the Alleghanies; or, Western North Carolina	Wilbur Gleason Zeigler and Ben S. Grosscup		fhntv	9
 3014	The Old Northwest: A Chronicle of the Ohio Valley and Beyond	Frederic Austin Ogg		hz	
-42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ah	
+42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ahI	
 48644	The Heart of the Red Firs: A Story of the Pacific Northwest	Ada Woodruff Anderson		+al	
 6875	France and England in North America, Part V: Count Frontenac, New France, Louis XIV	Francis Parkman		hz	
 11398	A Further Contribution to the Study of the Mortuary Customs of the North American Indians	H. C. Yarrow		h	2
@@ -173,7 +173,7 @@ lets-read/fe14642c-d4d4-4f99-a392-409a6d91efde	Polaris The North Star	Let’s Re
 71754	Narrative of travels and discoveries in Northern and Central Africa, in the years 1822, 1823, and 1824	Dixon Denham and others		ht	14
 12874	The New North	Agnes Deans Cameron		t	3
 24457	France and England in North America, Part VII, Vol 1: A Half-Century of Conflict	Francis Parkman		hz	
-78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke			3
+78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke		I	3
 31098	The North American Slime-Moulds	Thomas H. Macbride		ns	3
 12970	The Head Hunters of Northern Luzon	Cornélis De Witt Willcox		ht	
 16145	Journals of Two Expeditions of Discovery in North-West and Western Australia, Volume 2	George Grey		ht	
@@ -261,7 +261,7 @@ lets-read/fe14642c-d4d4-4f99-a392-409a6d91efde	Polaris The North Star	Let’s Re
 46045	The Boy Allies on the North Sea Patrol	Clair W. Hayes		+ac	
 46200	Plowing On Sunday	Sterling North		+!	
 68145	Use of tobacco among North American Indians	Ralph Linton		h	
-18237	A Bird Calendar for Northern India	Douglas Dewar		!n	
+18237	A Bird Calendar for Northern India	Douglas Dewar		!In	
 6179	Pierre and His People: Tales of the Far North. Complete	Gilbert Parker		+ay	
 21733	The Giant of the North: Pokings Round the Pole	R. M. Ballantyne		a	
 45563	Deeds of a great railway: A record of the enterprise and achievements of the London and North-Western Railway…	G. R. S. Darroch		!hz	5
@@ -434,7 +434,7 @@ lets-read/fe14642c-d4d4-4f99-a392-409a6d91efde	Polaris The North Star	Let’s Re
 11808	U.S. Copyright Renewals, 1953 July - December	Library of Congress. Copyright Office		+	
 10719	The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 345, December 6, 1828			hjo	
 40636	Punch, or the London Charivari, Vol. 105 December 30, 1893			u	3
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhIz	
 10138	The Atlantic Monthly, Volume 01, No. 02, December, 1857			hj	
 12496	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 287, December 15, 1827			h	
 20759	Punch, or the London Charivari, Volume 103, December 10, 1892			u	3

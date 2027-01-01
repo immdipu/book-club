@@ -109,7 +109,7 @@ lets-read/99aa56ee-0c4e-4575-a8e2-a3a0217210b0	My Own Scooter	Let’s Read		+A		
 76860	Vidas cruzadas: Cinedrama en dos partes, dividida la primera en diez cuadros y la segunda en tres y un…	Jacinto Benavente	es	dl	
 20149	Paródia ao primeiro canto dos Lusíadas de Camões por quatro estudantes de Évora em 1589	Manuel Luiz Freire and others	pt	ou	
 34041	Relatorio de uma viagem ás terras dos Landins	Joaquim Carlos Paiva de Andrada	pt	ht	
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hIz	3
 29996	Manifesto dos Estudantes da Universidade de Coimbra á opinião illustrada do paiz	Antero de Quental	pt	h	
 73799	Fernando IV de Castilla, o, Dos muertes a un tiempo: Novela histórica del siglo XIV	Víctor África Bolangero	es	h	4
 16219	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1877-05/06)		pt	u	
@@ -155,7 +155,7 @@ lets-read/99aa56ee-0c4e-4575-a8e2-a3a0217210b0	My Own Scooter	Let’s Read		+A		
 63580	The Loot of Cities	Arnold Bennett		ey	
 75347	Sun Dog loot	W. C. Tuttle		+!aeu	
 29457	Loot of the Void	Edwin K. Sloat		+!ax	
-75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fvy	
+75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fIvy	
 44511	With a Reservist in France	F. A. Bolwell		!bhz	
 42570	Johtavat aatteet ihmiskunnan historiassa	Yrjö Sakari Yrjö-Koskinen	fi	hq	
 53593	Yhteiskuntasopimuksesta, eli, Valtio-oikeuden johtavat aatteet	Jean-Jacques Rousseau	fi	q	

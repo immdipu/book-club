@@ -84,7 +84,7 @@ lets-read/cca1b6e4-b186-41da-bb59-5d38785080bc	When Choppy Lost His Bark	Let’s
 49228	The Origin of the Knowledge of Right and Wrong	Franz Brentano		q	
 7427	Toasts and Forms of Public Address for Those Who Wish to Say the Right Thing in the Right Way	William Pittenger			
 53518	Right Tackle Todd	Ralph Henry Barbour		+c	
-39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		h	
+39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		hI	
 33700	The Modern Woman's Rights Movement: A Historical Survey	Käthe Schirmacher		h	
 19398	By Right of Conquest; Or, With Cortez in Mexico	G. A. Henty		ah	
 60535	Woman Triumphant: The story of her struggles for freedom, education and political rights.	Rudolf Cronau		h	8
@@ -148,7 +148,7 @@ lets-read/cca1b6e4-b186-41da-bb59-5d38785080bc	When Choppy Lost His Bark	Let’s
 35870	Letter to the Right Honourable Lord Viscount Melbourne on the Cause of the Higher Average Price of Grain in…	George Grant Suttie		hi	
 36957	Social Rights And Duties: Addresses to Ethical Societies. Vol 2 [of 2]	Leslie Stephen		q	
 6244	The Right of Way — Volume 02	Gilbert Parker		+	
-75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhr	
+75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhIr	
 60965	A Righted Wrong: A Novel. Volume 2 (of 3)	Edmund Yates			
 30507	Right Above Race	Otto H. Kahn		hz	
 36705	By Right of Purchase	Harold Bindloss		+	
@@ -174,7 +174,7 @@ lets-read/cca1b6e4-b186-41da-bb59-5d38785080bc	When Choppy Lost His Bark	Let’s
 54743	The Memoirs of François René Vicomte de Chateaubriand sometime Ambassador to England, Volume 1 (of 6)	François-René Chateaubriand		b	
 58757	Chats on Old Silver	Arthur Hayden		hj	5
 54338	Q-Ships and Their Story	E. Keble Chatterton		hz	6
-54561	The Old East Indiamen	E. Keble Chatterton		ahz	9
+54561	The Old East Indiamen	E. Keble Chatterton		ahIz	9
 22039	Madame Thérèse	Erckmann-Chatrian	fr	+h	
 55070	The Memoirs of François René Vicomte de Chateaubriand sometime Ambassador to England. volume 5 (of 6)	François-René Chateaubriand		bh	
 46321	The spell of the heart of France: the towns, villages and châteaux about Paris	André Hallays		hjt	41
@@ -419,7 +419,7 @@ lets-read/cca1b6e4-b186-41da-bb59-5d38785080bc	When Choppy Lost His Bark	Let’s
 67501	Adolescence	Stephen Paget		pr	
 52475	Hjertesår och Hjertebalsam, eller Den dygdiges Seger öfver Ödet och Döden	Adolph Ivar Arwidsson	sv	+dl	
 63575	Histoire du Consulat et de l'Empire, (Vol. 15 / 20)	Adolphe Thiers	fr	hz	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 21429	Portugal e Ilhas Adjacentes: Exposição Ethnografica Portugueza	Adolfo Coelho	pt	h	
 13607	Histoire de la Révolution française, Tome 10	Adolphe Thiers	fr	hz	
 64011	El Buscapié	Adolfo de Castro			

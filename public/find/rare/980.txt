@@ -148,7 +148,7 @@ lets-read/fd863f26-2a44-4002-a1b3-6a04851dcafb	The Garden in the Wardrobe	Let’
 74533	The triumph of the nut, and other parodies	Christopher Ward		+	
 35307	Jasper Lyle	Mrs. Ward		a	
 38183	From the Thames to the Tiber	Joseph Wardle		t	
-66229	The Warden of the Marches	Sydney C. Grier		h	2
+66229	The Warden of the Marches	Sydney C. Grier		hI	2
 9665	Delia Blanchflower	Humphry Ward			
 62795	A Journey Made in the Summer of 1794, through Holland and the Western Frontier of Germany, with a Return Down…	Ann Ward Radcliffe		ht	
 71864	The white countess	Florence Warden		e	
@@ -240,7 +240,7 @@ lets-read/a1fabbbe-fc38-4214-b070-22e57e424dea	Gagan Visits Kamal	Let’s Read		
 47256	Days in the Open	Lathan A. Crandall		n	
 40786	The Black Riders, and Other Lines	Stephen Crane		+o	
 390	A Lute of Jade : Selections from the Classical Poets of China	L. Cranmer-Byng		o	
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 52339	Ancient Scottish Lake-Dwellings or Crannogs	Robert Munro		h	6
 43706	Wounds in the rain: War stories	Stephen Crane		+hyz	
 57852	Ideals in Art: Papers Theoretical, Practical, Critical	Walter Crane		j	15
@@ -454,7 +454,7 @@ lets-read/a1fabbbe-fc38-4214-b070-22e57e424dea	Gagan Visits Kamal	Let’s Read		
 66058	Med Luftskib til Mars: Fantastisk Fremtidsfortælling	Niels Meyn and August Klingsey	da	+!ax	5
 65131	I rang med husets katt	Astrid Väring	sv	!	
 70277	Med Service	Murray Leinster		!x	
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	fIrv	
 14050	Daniel Hjort: Sorgespel i fem akter med fyra tablåer	J. J. Wecksell	sv	+dh	
 33632	Evangelines Genvordigheder: Til Kvinder med rødt Haar	Elinor Glyn	da	+u	
 61722	Beskrivelser og tegninger af Øster Marie Kirke med særlig hensyn til den oprindelige form.	Andreas Lauritz Clemmensen	da	hj	

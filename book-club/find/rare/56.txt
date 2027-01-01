@@ -21,7 +21,7 @@
 42312	The Life and Letters of Lafcadio Hearn, Volume 1	Elizabeth Bisland		b	
 25448	Peggy	Laura Elizabeth Howe Richards		+c	
 26728	Aunt Jane of Kentucky	Eliza Calvert Hall		+	
-47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hz	
+47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hIz	
 13018	The Letters of Elizabeth Barrett Browning (Volume 1 of 2)	Elizabeth Barrett Browning		b	
 47363	The Life of James McNeill Whistler	Elizabeth Robins Pennell and Joseph Pennell		bj	7
 70591	Elizabeth Montagu, the queen of the bluestockings, Volume 1 (of 2): Her correspondence from 1720 to 1761	Mrs. Montagu		+bh	4
@@ -392,7 +392,7 @@
 51470	Narrative and Critical History of America, Vol. 5 (of 8)			h	10
 65984	History of the Reformation in Europe in the Time of Calvin, Vol. 6 (of 8)	J. H. Merle d'Aubigné		h	
 23692	South Africa and the Transvaal War, Vol. 1 (of 8)	Louis Creswicke		hz	5
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
 48359	Œuvres complètes de Gustave Flaubert, tome 1 (of 8): Madame Bovary	Gustave Flaubert	fr		
 60035	History of the Reformation in Europe in the Time of Calvin. Vol. 4 (of 8)	J. H. Merle d'Aubigné		h	
 50987	Narrative and Critical History of America, Vol. 3 (of 8)			h	6
@@ -580,7 +580,7 @@
 22671	Punch, or the London Charivari, Vol. 104, April 8, 1893			u	5
 39091	Notes and Queries, Vol. IV, Number 106, November 8, 1851			h	
 49886	Harper's Young People, November 8, 1881			+ac	
-63420	Eight Lectures on India	Halford John Mackinder		h	
+63420	Eight Lectures on India	Halford John Mackinder		hI	
 14808	Punch, or the London Charivari, Volume 101, August 8, 1891			u	
 19410	Critical Miscellanies (Vol. 3 of 3), Essay 8: France in the Eighteenth Century	John Morley		h	
 8708	The Doré Bible Gallery, Volume 8			jr	3
@@ -810,7 +810,7 @@
 19230	The Story of Paul Boyton: Voyages on All the Great Rivers of the World	Paul Boyton		at	
 20496	Legends of the Rhine	Wilhelm Ruland		fv	3
 15163	Sagen van den Rijn	Wilhelm Ruland	nl	fv	
-12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fv	
+12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fIv	
 48402	Motor Matt's Peril; or, Cast Away in the Bahamas	Stanley R. Matthews		+a	
 55076	Bahama Bill, Mate of the Wrecking Sloop Sea-Horse	T. Jenkins Hains		a	
 16226	A Journey to Katmandu (the Capital of Napaul), with the Camp of Jung Bahadoor	Laurence Oliphant		ht	
@@ -840,7 +840,7 @@
 52272	Two Sermons Preached in the Parish Church of Nonington, Kent, January 17, 1864	Herbert James and Edward Hoare		br	
 52712	The Two Treaties; or, Hope for Jerusalem	Edward Hoare		hr	
 42280	Popery: The Accommodation of Christianity to the Natural Heart	Edward Hoare		hr	
-52748	England's Stewardship	Edward Hoare		hr	
+52748	England's Stewardship	Edward Hoare		hIr	
 52646	The Breadth, Freeness, and Yet Exclusiveness of the Gospel	Edward Hoare		r	
 52149	Conformity to the World	Edward Hoare		r	
 52767	The Time of the End	Edward Hoare		r	

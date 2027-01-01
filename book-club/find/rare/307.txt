@@ -367,14 +367,14 @@
 74169	Mielevä hidalgo Don Quijote Manchalainen I:2	Miguel de Cervantes Saavedra	fi	!	
 74204	Mielevä hidalgo Don Quijote Manchalainen II:2	Miguel de Cervantes Saavedra	fi	!	
 70941	Meren kirja: Mainetekoja ja suuria saavutuksia ulapoilla ja rantamilla, piirteitä merenkulun historiasta ja…	O. A. Joutsen	fi	h	
-31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fov	
-12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfv	
+31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fIov	
+12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfIv	
 10224	Kalitan, Our Little Alaskan Cousin	Mary F. Nixon-Roulet		c	
-38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		y	2
+38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		Iy	2
 61371	Captain of the Kali	Gary Wright		+!axz	
 75640	Meine zweite Weltreise: Dritter Theil : Kalifornien. Peru. Ecuador.	Ida Pfeiffer	de	t	
 72201	Sormus: Kalifornialainen kertomus	Bret Harte	fi	h	
-77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr		
+77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr	I	
 26724	Tarinoita Kalifornian kultamailta	Bret Harte	fi	hy	
 74303	The Baz-nama-yi Nasiri: A Persian treatise on falconry	Prince Taymur Mirza			6
 4512	Gardening without irrigation: or without much, anyway	Steve Solomon		n	

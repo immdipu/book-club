@@ -9,7 +9,7 @@ lets-read/ba264092-8368-41b2-a94b-39a138e91501	Kaldi and the Dancing Goats	Let�
 60054	Romantic Love and Personal Beauty	Henry T. Finck		p	
 6322	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 1	Alexander von Humboldt and Aimé Bonpland		st	
 26405	Penguin Persons & Peppermints	Walter Prichard Eaton		!u	
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
 20165	The Theory and Practice of Perspective	G. A. Storey		j	3
 43111	The Personal History of David Copperfield	Charles Dickens			5
 26597	How to Behave: A Pocket Manual of Republican Etiquette, and Guide to Correct Personal Habits	Samuel R. Wells			
@@ -89,7 +89,7 @@ lets-read/ba264092-8368-41b2-a94b-39a138e91501	Kaldi and the Dancing Goats	Let�
 49792	Personal sketches of his own times, Vol. 1 (of 3)	Jonah Barrington		bh	
 40884	The Personality of American Cities	Edward Hungerford		ht	
 47612	Safar Nameh, Persian Pictures: A Book Of Travel	Gertrude Lowthian Bell		t	
-17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		o	
+17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		Io	
 33856	Lettres persanes, tome II	Charles de Secondat Montesquieu	fr		
 74228	Panthéon égyptien: Collection des personnages mythologiques de l'ancienne Égypte, d'après les monuments	Jean-François Champollion	fr	fhv	12
 36777	Persuasion	Jane Austen	fr	l	
@@ -105,7 +105,7 @@ lets-read/ba264092-8368-41b2-a94b-39a138e91501	Kaldi and the Dancing Goats	Let�
 18506	To The Gold Coast for Gold: A Personal Narrative. Vol. II	Richard Francis Burton and Verney Lovett Cameron		ht	
 56306	Living the Radiant Life: A Personal Narrative	George Wharton James		br	
 53811	Rescue the Perishing: Personal Work Made Easy	Fred R. Seibert		+r	
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
 18821	Personal Recollections of Birmingham and Birmingham Men	Eliezer Edwards		bh	2
 52944	Prisons & Prisoners: Some Personal Experiences	Constance Lytton		bh	
 2652	Personal Memoirs of P. H. Sheridan, General, United States Army — Volume 2	Philip Henry Sheridan		bhz	
@@ -177,7 +177,7 @@ lets-read/ba264092-8368-41b2-a94b-39a138e91501	Kaldi and the Dancing Goats	Let�
 55791	Grundzüge der Perspektive nebst Anwendungen	Karl Doehlemann	de	jm	
 48980	Personal Recollections of Distinguished Generals	William Franklin Gore Shanks		bhz	
 34753	Romantic Spain: A Record of Personal Experiences (Vol. I)	John Augustus O'Shea		ht	
-49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhz	
+49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhIz	
 48703	John Porter Fort: A Memorial, and Personal Reminiscences	John Porter Fort		!bh	
 55876	In the Prison City, Brussels, 1914-1918: A Personal Narrative	J. H. Twells		bh	
 17128	Noteworthy families (modern science): An index to kinships in near degrees between persons whose achievements…	Francis Galton and Edgar Schuster		!s	
@@ -193,7 +193,7 @@ lets-read/ba264092-8368-41b2-a94b-39a138e91501	Kaldi and the Dancing Goats	Let�
 15644	Thirteen months in the Rebel Army: being a narrative of personal adventures in the infantry, ordnance…	William G. Stevenson		bhz	
 33990	The Red Cross Girls with Pershing to Victory	Margaret Vandercook		!h	
 68239	Personality of plants	Royal Dixon and Franklyn Everett Fitch		!ns	
-10974	A Ride to India across Persia and Baluchistán	Harry De Windt		at	
+10974	A Ride to India across Persia and Baluchistán	Harry De Windt		aIt	
 32553	A Little Freckled Person: A Book of Child Verse	Mary Carolyn Davies		+!co	
 70650	Les roses d'Ispahan: La Perse en automobile à travers la Russie et le Caucase	Claude Anet	fr	+t	11
 10401	Personal Memoir of Daniel Drayton, for Four Years and Four Months a Prisoner (for Charity's Sake) in…	Daniel Drayton		bh	
@@ -237,7 +237,7 @@ lets-read/ba264092-8368-41b2-a94b-39a138e91501	Kaldi and the Dancing Goats	Let�
 31353	Personal recollections of the war of 1861: as private, sergeant and lieutenant in the Sixty-first Regiment…	Charles A. Fuller		bhz	
 37545	"Persons Unknown"	Virginia Tracy		+e	
 29950	Le Tour du Monde; À travers la Perse Orientale		fr	ht	4
-30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhr	
+30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhIr	
 69994	The triumphs of perseverance and enterprise, recorded as examples for the young	Thomas Cooper		bc	12
 56582	The Gentle Persuasion: Sketches of Scottish Life	Alan Gray			
 71572	The gold seekers of '49: a personal narrative of the overland trail and adventures in California and Oregon…	Kimball Webster		abh	6
@@ -500,7 +500,7 @@ lets-read/ba264092-8368-41b2-a94b-39a138e91501	Kaldi and the Dancing Goats	Let�
 24468	Een jaar in de Molukken	H. R. Roelfsema	nl	abht	4
 27847	Een Meisje-Student over 'Een Meisje-Studentje'	Annie Sillevis	nl		
 32180	Een acht en twintigtal voorwerpen uit de natuurlijke geschiedenis, geschikt voor rederijkers- &…	Gerlacus Ribbius	nl	nou	
-6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	h	
+6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	hI	
 75575	Lord Lister No. 0125: Een vreemde geschiedenis	Kurt Matull and Theo von Blankensee	nl		
 71959	Lord Lister No. 0116: Een drama uit de groote wereld	Theo von Blankensee and Kurt Matull	nl	e	
 29627	Vóór vier Eeuwen: Een Volksboek over de Ontdekking van Amerika	Pieter Louwerse	nl	h	3

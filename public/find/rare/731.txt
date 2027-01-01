@@ -82,7 +82,7 @@ lets-read/fa8fb762-2336-4ea7-804e-f0bdd6b83231	Uh Oh, Pang Pang Is Up to Somethi
 33909	The School by the Sea	Angela Brazil		+c	
 28854	The Leader of the Lower School: A Tale of School Life	Angela Brazil		c	
 39988	Storia comparata degli usi nuziali in Italia e presso gli altri popoli indo-europei	Angelo De Gubernatis	it	fh	
-60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fv	
+60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fIv	
 54093	A Valiant Ignorance; vol. 1 of 3	Mary Angela Dickens			
 35972	For the School Colours	Angela Brazil		+ch	
 20043	The Angel Children	Charlotte M. Higgins		c	
@@ -99,7 +99,7 @@ lets-read/fa8fb762-2336-4ea7-804e-f0bdd6b83231	Uh Oh, Pang Pang Is Up to Somethi
 65147	The English Secretary; or, Methode of Writing Epistles and Letters (1599)	Angel Day			3
 18609	Hark! The Herald Angels Sing	Felix Mendelssohn-Bartholdy		jr	
 66894	Le livre des visions et instructions de la bienheureuse Angèle de Foligno	Angela	fr	bqr	
-68996	Angel: A sketch in Indian ink	B. M. Croker		+	
+68996	Angel: A sketch in Indian ink	B. M. Croker		+I	
 34297	Angela's Business	Henry Sydnor Harrison			
 51669	The Lamps of the Angels	Richard Sabia		+x	
 33387	The Fortunes of Philippa: A School Story	Angela Brazil		ch	

@@ -59,7 +59,7 @@ lets-read/43eb5c9e-14f4-4fb3-b976-8e4a44cc2739	Cila's Got to Go!	Let’s Read		+
 44153	The Adventures of a Suburbanite	Ellis Parker Butler		u	4
 4967	Luck, or Cunning, as the Main Means of Organic Modification	Samuel Butler		qs	
 32695	Women of Mediæval France	Pierce Butler		h	
-53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		ht	3
+53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		hIt	3
 41143	Boone's Wilderness Road	Archer Butler Hulbert		h	2
 1971	Erewhon Revisited Twenty Years Later, Both by the Original Discoverer of the Country and by His Son	Samuel Butler		qx	
 44154	Swatty: A Story of Real Boys	Ellis Parker Butler		+ac	
@@ -87,7 +87,7 @@ lets-read/43eb5c9e-14f4-4fb3-b976-8e4a44cc2739	Cila's Got to Go!	Let’s Read		+
 44147	The Great American Pie Company	Ellis Parker Butler		+u	
 2993	Samuel Butler: A Sketch	Henry Festing Jones		b	
 19610	Selections from Previous Works	Samuel Butler		q	
-45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhz	
+45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhIz	
 17937	The Thin Santa Claus: The Chicken Yard That Was a Christmas Stocking	Ellis Parker Butler		+eu	
 3235	A First Year in Canterbury Settlement	Samuel Butler		ht	
 42430	Colonel Washington	Archer Butler Hulbert		bhz	
@@ -122,8 +122,8 @@ lets-read/43eb5c9e-14f4-4fb3-b976-8e4a44cc2739	Cila's Got to Go!	Let’s Read		+
 78588	Personal reminiscences of a great crusade	Josephine Elizabeth Grey Butler			
 42525	Anciennes loix des François, conservées dans les coutumes angloises, recueillies par Littleton, Vol. I	Thomas Littleton and David Hoüard	fr	h	
 32298	Anciennes loix des François conservées dans les coutumes angloises recueillies par Littleton, Vol. II	Thomas Littleton and David Hoüard	fr	h	
-1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+ac	
-17824	Little Black Sambo	Helen Bannerman		c	
+1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+acI	
+17824	Little Black Sambo	Helen Bannerman		cI	
 39061	Samba: A Story of the Rubber Slaves of the Congo	Herbert Strang		ah	
 75917	A la pagaïe: sur l'Escaut, le canal de Willebroeck, la Sambre et l'Oise	Robert Louis Stevenson	fr	t	
 37296	Samboe; or, The African Boy	Mary Ann Hedge		h	

@@ -1,6 +1,6 @@
-32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afov	
+32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afIov	
 53251	The Lusitania's Last Voyage	Charles Emelius Lauriat		bhz	
-64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	o	4
+64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	Io	4
 77660	Os Lusiadas (The Lusiads), vol. 1 of 2	Luís de Camões			
 20149	Paródia ao primeiro canto dos Lusíadas de Camões por quatro estudantes de Évora em 1589	Manuel Luiz Freire and others	pt	ou	
 77661	Os Lusiadas (The Lusiads), vol. 2 of 2	Luís de Camões			
@@ -148,7 +148,7 @@
 74058	Lumihiutaleita: Novelleja	Anni Kaste	fi	!y	
 72832	Marraskuun ilta: Novelleja	Anni Kaste	fi	!y	
 71534	Vastarannalla	Anni Kaste	fi	!	
-18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ah	
+18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ahI	
 53636	The Martyrdom of Belgium	des lois et des coutumes de la guerre Belgium. Commission d'enquête sur la violation des règles du droit des gens and Gerard Cooreman		hz	
 63534	Os descobrimentos portuguezes e os de Colombo: Tentativa de coordenação historica	Manuel Pinheiro Chagas	pt	h	
 22176	The Winged Men of Orcon: A Complete Novelette	David R. Sparks		ax	

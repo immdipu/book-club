@@ -18,7 +18,7 @@ lets-read/074e8cd0-a9d7-449b-81a9-0bddb7242dff	A Day at the Carnival	Let’s Rea
 78610	Reflections on the motive power of heat: and on machines fitted to develop that power	Sadi Carnot and William Thomson Kelvin			
 5112	Citation and Examination of William Shakspeare, Euseby Treen, Joseph Carnaby, and Silas Gough, Clerk	Walter Savage Landor		dhu	
 51721	De carne y hueso; cuentos	Eduardo Zamacois	es	!y	
-53278	Lord Lawrence	Richard Carnac Temple		bh	
+53278	Lord Lawrence	Richard Carnac Temple		bhI	
 39790	An American Four-in-Hand in Britain	Andrew Carnegie		t	
 33012	Carnival	Compton Mackenzie		!	
 55920	Journal of a Tour in the Years 1828-1829, through Styria, Carniola, and Italy, whilst Accompanying the Late…	J. J. Tobin		bht	
@@ -304,7 +304,7 @@ lets-read/6a87ea07-765f-4afd-a8ca-e7a060404c48	Muna and Milan's Game	Let’s Rea
 67325	Kid Stuff	Winston K. Marks		!xy	
 18552	Der Wendekreis - Zweite Folge : Oberlins drei Stufen, Sturreganz	Jakob Wassermann	de		
 67403	The Stuff of Manhood: Some Needed Notes in American Character	Robert E. Speer		q	
-29427	Lotus Buds	Amy Carmichael		br	3
+29427	Lotus Buds	Amy Carmichael		bIr	3
 73842	Rose buds	Virginia Gerson		+co	10
 9224	Buds and Bird Voices (From "Mosses from an Old Manse")	Nathaniel Hawthorne			
 62778	Buds and flowers of childish life			+co	6

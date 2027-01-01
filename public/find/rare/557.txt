@@ -25,7 +25,7 @@ lets-read/cdd3cf60-a392-40d4-b7d0-46fdd8d94c9e	Subu and the Mountain	Let’s Rea
 17597	Halil the Pedlar: A Tale of Old Stambul	Mór Jókai		h	
 18204	Stamp Collecting as a Pastime	Edward J. Nankivell			
 40017	The Stampeder	Samuel Alexander White		al	
-22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	hI	3
 34007	The Postage Stamp in War	Frederick John Melville		hz	9
 35566	History of the Postage Stamps of the United States of America	John K. Tiffany		h	
 51773	Scent Makes a Difference	James Stamers		+x	

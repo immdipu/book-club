@@ -87,7 +87,7 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 11696	The Food of the Gods and How It Came to Earth	H. G. Wells		+x	
 22686	Een strijd om de schatten van Alva: of De watergeuzen in 1572	H. Bertrand and Archibald Clavering Gunter	nl	ah	
 31040	The Pigmy Woodrat, Neotoma goldmani, Its Distribution and Systematic Position	Dennis G. Rainey and Rollin H. Baker		!ns	
-15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		ht	
+15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		hIt	
 28665	Sea Garden	H. D.		+!o	
 42749	Some Heroes of Travel	W. H. Davenport Adams		acht	
 49316	The Philosophy of Friedrich Nietzsche	H. L. Mencken		bq	
@@ -257,7 +257,7 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 14759	Camping For Boys	H. W. Gibson		cn	
 73233	The haunter of the dark	H. P. Lovecraft		wxy	
 41433	Robert Kimberly	Frank H. Spearman		+	
-6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		frtv	
+6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		fIrtv	
 35685	Man, Past and Present	A. H. Keane		!hs	2
 33485	Village Life in China: A Study in Sociology	Arthur H. Smith			
 53568	Armenia, Travels and Studies (Volume 2 of 2)	H. F. B. Lynch		ht	11
@@ -367,7 +367,7 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 19697	By What Authority?	Robert Hugh Benson		hr	
 42431	Lawrence	S. L. Bensusan		!bj	
 14275	The Necromancers	Robert Hugh Benson		+e	
-45719	Arundel	E. F. Benson			
+45719	Arundel	E. F. Benson		I	
 45745	The Heart of the Wild: Nature Studies from Near and Far	S. L. Bensusan		!n	
 40793	The Rubicon	E. F. Benson		+	
 56584	Daily Training	E. F. Benson and Eustace Miles			
@@ -491,14 +491,14 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 54080	Yorktown and the Siege of 1781	Charles E. Hatch		hz	5
 54731	The Sieges of Vienna by the Turks	Karl August Schimmer		hz	
 16603	Ladysmith: The Diary of a Siege	Henry Woodd Nevinson		bhz	2
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 50231	The Romance of Modern Sieges	Edward Gilliat		hz	
 21788	Held Fast For England: A Tale of the Siege of Gibraltar (1779-83)	G. A. Henty		+ach	
 51195	Camp, Court and Siege	Wickham Hoffman		bhz	
 13777	The Siege of Kimberley	T. Phelan		hz	
 37627	Lady Barbarina, The Siege of London, An International Episode, and Other Tales	Henry James		y	
 59253	Attack of Fortified Places. Including Siege-works, Mining, and Demolitions.	James Mercur		hz	2
-10856	A Narrative of the Siege of Delhi	Charles John Griffiths		bhz	
+10856	A Narrative of the Siege of Delhi	Charles John Griffiths		bhIz	
 4932	A Knight of the White Cross: A Tale of the Siege of Rhodes	G. A. Henty		ah	
 19588	La poste par pigeons voyageurs: Souvenir du siége de Paris	Prudent René-Patrice Dagron	fr	hz	
 50976	The Siege and Conquest of the North Pole	George Bryce		ah	

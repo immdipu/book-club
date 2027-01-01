@@ -100,7 +100,7 @@ lets-read/6da9ea41-fc84-4e92-b592-e810453aa93d	The Day My Cat Lost Her Mind	Let�
 lets-read/e656833a-587d-4bb9-841e-c36fded011df	It's All the Cat's Fault!	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e656833a-587d-4bb9-841e-c36fded011df/Its-All-the-Cats-Fault!__PORTRAIT_V12024.04.03T181346+0000.pdf	https://letsread-images.hamropatro.com/fRu8EbTEgcu8YBYMq40O7HIh6YI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/77c39d7c-35b7-4267-aa3b-8eb32d98ddc7.jpg
 12474	Write It Right: A Little Blacklist of Literary Faults	Ambrose Bierce		u	
 23810	At Fault	Kate Chopin		l	
-52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfv	8
+52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfIv	8
 47911	Dactylography; Or, The Study of Finger-prints	Henry Faulds		hs	
 34863	Conversation: Its Faults and Its Graces				
 49070	Nuclear Clocks	Henry Faul		!s	3
@@ -326,16 +326,16 @@ lets-read/e656833a-587d-4bb9-841e-c36fded011df	It's All the Cat's Fault!	Let’s
 15288	Sodome et Gomorrhe - Première partie	Marcel Proust	fr		
 15075	Sodome et Gomorrhe - Deuxième partie	Marcel Proust	fr		
 50291	Retrato de la Lozana Andaluza	Francisco Delicado	es	h	
-78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		f	7
+78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		fI	7
 64914	Seville: an historical and descriptive account of "the pearl of Andalusia"	Albert Frederick Calvert		hjt	43
-36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		nt	3
+36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		Int	3
 27252	The Land of The Blessed Virgin; Sketches and Impressions in Andalusia	W. Somerset Maugham		!t	
 42670	Hanna: Gebet- und Andachtsbuch für israelitische Frauen und Mädchen	Jacob Freund	de	r	
 36651	The Castle of Andalusia: A Comic Opera, in Three Acts	John O'Keeffe		+du	
 24480	Castilië en Andalusië	Jane Dieulafoy	nl	t	
 57767	The Andalusian Knitting and Netting Book	Eléonore Riego de la Branchardière		+	
 46831	Empörung + Andacht, Ewigkeit	Max Herrmann-Neisse	de	o	
-28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ah	
+28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ahI	
 75495	Dolores parka!: Andalusialainen kertomus	Fernán Caballero	fi		
 20792	Chambers's Edinburgh Journal, No. 442			h	
 72949	Blackwood's Edinburgh magazine, Vol. 72, No. 442, August, 1852				

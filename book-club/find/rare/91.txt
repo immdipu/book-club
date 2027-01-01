@@ -4,7 +4,6 @@ lets-read/ccc620e7-743a-4f3c-bb95-d68f2f403842	An Ice Cream Trade	Let’s Read		
 48193	Commentary on Genesis, Vol. 1: Luther on the Creation	Martin Luther		r	
 9914	The Babylonian Legends of the Creation	E. A. Wallis Budge		+fv	
 7116	Vestiges of the Natural History of Creation	Robert Chambers		s	
-23136	Creative Unity	Rabindranath Tagore		qr	
 28106	Tres Comedias: Sin querer; De pequenas causas...; Los intereses creados	Jacinto Benavente		!du	
 26430	Essay on the Creative Imagination	Th. Ribot		p	
 25971	The Creators: A Comedy	May Sinclair		+	
@@ -302,7 +301,7 @@ lets-read/6565c814-1600-4ed4-9694-c75b43ca596d	The Bubble Mystery	Let’s Read		
 44082	The History of Modern Painting, Volume 3 (of 4)	Richard Muther		hj	21
 48405	Mr. Punch's History of Modern England, Vol. 4 (of 4).—1892-1914	Charles L. Graves		hu	5
 78557	Believe it or not! [1929]: a modern book of wonders, miracles, freaks, monstrosities and…	Robert L. Ripley			15
-11212	Modern India	William Eleroy Curtis		ht	3
+11212	Modern India	William Eleroy Curtis		hIt	3
 28780	Peter the Brazen: A Mystery Story of Modern China	George F. Worts		+ae	
 13220	Library of the World's Best Literature, Ancient and Modern — Volume 04				
 6589	A History of Modern Europe, 1792-1878	Charles Alan Fyffe		hz	
@@ -463,7 +462,7 @@ lets-read/6565c814-1600-4ed4-9694-c75b43ca596d	The Bubble Mystery	Let’s Read		
 30538	New worlds for old: A plain account of modern socialism	H. G. Wells			
 40060	The Christian Faith Under Modern Searchlights	William Hallock Johnson		!qr	
 11416	A Description of Modern Birmingham	Charles Pye		h	
-13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ah	
+13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ahI	
 4326	The Expansion of Europe; The Culmination of Modern History	Ramsay Muir		h	
 18168	The Heavenly Father: Lectures on Modern Atheism	Ernest Naville		qr	
 53261	We moderns: enigmas and guesses	Edwin Muir		!q	
@@ -951,9 +950,9 @@ lets-read/6565c814-1600-4ed4-9694-c75b43ca596d	The Bubble Mystery	Let’s Read		
 68361	Nick Carter Stories No. 159, September 25, 1915: Driven from cover; or, Nick Carter's double ruse.	Nicholas Carter		e	
 68460	Nick Carter Stories No. 121, January 2, 1915: The call of death; or, Nick Carter's clever assistant	Nicholas Carter and Burke Jenkins		+e	
 67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e	
-66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae	
+66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+aeI	
 66764	Nick Carter Stories No. 140, May 15, 1915: The Melting-Pot	Nicholas Carter and C. C. Waddell		+e	
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 67082	Nick Carter Stories No. 11, November 23, 1912: Nick Carter Strikes Oil; or, Uncovering More Than a Murder	Nicholas Carter and Alden F. Bradshaw		+e	
 18509	Nick Baba's Last Drink and Other Sketches	George Paul Goff		ey	
 66542	Nick Carter Stories No. 138 May 1, 1915; The Traitors of the Tropics; or, Nick Carter's Royal Flush	Nicholas Carter		+ae	

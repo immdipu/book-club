@@ -11,7 +11,7 @@ lets-read/3002cadd-afde-4346-8ef4-a3f4b095a75e	The Birthday Chocolate	Let’s Re
 31257	Dainty's Cruel Rivals; Or, The Fatal Birthday	Alex. McVeigh Miller		l	
 54506	The Birth and Babyhood of the Telephone	Thomas Augustus Watson		bh	3
 40977	The Life of Abraham Lincoln, from His Birth to His Inauguration as President	Ward Hill Lamon		bh	3
-31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fov	
+31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fIov	
 54599	The Case for Birth Control: A Supplementary Brief and Statement of Facts	Margaret Sanger		!	3
 46984	The Gâtakamâlâ; Or, Garland of Birth-Stories	Aryasura		frv	
 71074	The legend of Perseus, Volume 1 (of 3): The supernatural birth	Edwin Sidney Hartland		fv	
@@ -35,7 +35,7 @@ lets-read/3002cadd-afde-4346-8ef4-a3f4b095a75e	The Birthday Chocolate	Let’s Re
 57835	George Washington Birthplace National Monument, Virginia	J. Paul Hudson		h	4
 69287	Aus dem Leben der Antike	Theodor Birt	de	h	3
 55078	The Birthplace	Henry James			
-68641	The descent of the sun: A cycle of birth			fvx	
+68641	The descent of the sun: A cycle of birth			fIvx	
 35694	Voices; Birth-Marks; The Man and the Elephant	Mathew Joseph Holt			
 62103	The American Spirit in the Writings of Americans of Foreign Birth				
 21901	The Birthday Party: A Story for Little Folks	Oliver Optic		+c	
@@ -379,7 +379,7 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 72644	Dorothy Dale to the rescue	Margaret Penrose		+ce	2
 31792	An Old Chester Secret	Margaret Wade Campbell Deland		+	
 18536	Cahangahangang Buhay ni Santa Margarita de Cortona	Cleto R. Ignacio	tl	bh	
-69721	The flame-gatherers	Margaret Horton Potter		h	
+69721	The flame-gatherers	Margaret Horton Potter		hI	
 71215	Our Davie Pepper	Margaret Sidney		+c	
 62756	Margaret and Her Friends	Caroline Wells Healey Dall and Margaret Fuller		fqv	
 22904	I've Married Marjorie	Margaret Widdemer		+!	
@@ -462,7 +462,7 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 74425	An Englishwoman's twenty-five years in tropical Africa: Being the biography of Gwen Elen Lewis, missionary to…	George Hawker		bh	
 57017	The heritage of unrest	Gwendolen Overton			
 77349	Gwendoline	Agnes Giberne			
-54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh	
+54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dhI	
 40750	Les grands explorateurs: La Mission Marchand (Congo-Nil)	Paul d' Ivoi	fr	ah	
 41888	De Mortuis Nil Nisi Bona	Ernest Evan Spicer and Ernest Charles Pegler		u	7
 37659	Vondel's Lucifer	Joost van den Vondel		do	3

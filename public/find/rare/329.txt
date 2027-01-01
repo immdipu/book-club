@@ -51,7 +51,7 @@
 28855	The Girl Scouts at Sea Crest; Or, the Wig Wag Rescue	Lilian Garis		+ac	
 53406	Dick Hamilton's Touring Car; Or, A Young Millionaire's Race For A Fortune	Howard Roger Garis		+!ac	
 72746	Uncle Wiggily's rolling hoop: or, How the bunny gentleman gets mixed up, and Uncle Wiggily and the Snappy…	Howard Roger Garis		+!acu	8
-5900	Umboo, the Elephant	Howard Roger Garis		+!ac	
+5900	Umboo, the Elephant	Howard Roger Garis		+!acI	
 75474	Three little Trippertrots: How they ran away and how they got back again	Howard Roger Garis		+!ac	
 67077	Barbara Hale: A Doctor's Daughter	Lilian Garis		+c	
 75192	Three little Trippertrots on their travels: The wonderful things they saw and the wonderful things they did	Howard Roger Garis		+!ac	
@@ -138,7 +138,7 @@
 71336	Nuoruuden rakkautta	Frank Norris	fi		
 70112	Naisen mahti	Frank Norris	fi	a	
 57993	Kolarflickan eller En Wandring i Norrland: Novell	G. H. Mellin	sv		
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
 28264	Cleek, the Master Detective	Thomas W. Hanshew		e	
 32198	Cleek of Scotland Yard: Detective Stories	Thomas W. Hanshew		e	
 14332	Cleek: the Man of the Forty Faces	Thomas W. Hanshew		e	
@@ -175,8 +175,8 @@
 27428	La Francia dal primo impero al 1871. Volume 1	Heinrich von Treitschke	it	h	
 75348	Address, delivered in Craigie Hall, Edinburgh, February 24th, 1871	Josephine Elizabeth Grey Butler		q	
 65187	Les Confidences d'une Biche, 1859-1871	Abel Hermant	fr		
-36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fv	
-11167	Deccan Nursery Tales; or, Fairy Tales from the South	C. A. Kincaid		cfv	
+36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fIv	
+11167	Deccan Nursery Tales; or, Fairy Tales from the South	C. A. Kincaid		cfIv	
 7111	The Land of Midian (Revisited) — Volume 1	Richard Francis Burton		ast	
 7113	The Land of Midian (Revisited) — Volume 2	Richard Francis Burton		t	
 45468	Les Heures du Soir - Précédées de les Heures claires, Les Heures d'après-midi	Emile Verhaeren	fr	o	

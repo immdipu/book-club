@@ -178,7 +178,7 @@ lets-read/6095e2b3-a52b-4a34-abae-530667e13bfc	Two Little Ants	Let’s Read		+A	
 40811	Expositor's Bible: The Gospel of Matthew	John Monro Gibson		r	
 5641	Man or Matter	Ernst Lehrs		!qrs	
 55626	Science in Short Chapters	W. Mattieu Williams		s	
-10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		n	
+10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		In	
 38918	Vignettes of Manhattan; Outlines in Local Color	Brander Matthews		y	
 65454	The trail of the swinging lanterns: a racy, railroading review of transportation matters, methods and men	John Morison Copeland		h	17
 46075	Motor Matt; or, The King of the Wheel	Stanley R. Matthews		+ac	
@@ -242,7 +242,7 @@ lets-read/6095e2b3-a52b-4a34-abae-530667e13bfc	Two Little Ants	Let’s Read		+A	
 5877	Reina Valera New Testament of the Bible 1602, Book of Matthew		es	hr	
 48704	Autobiography of Matthew Scott, Jumbo's Keeper; Also Jumbo's Biography, by the same Author	Matthew Scott		bn	
 77075	Man's supreme inheritance: Conscious guidance and control in relation to human evolution in civilization	F. Matthias Alexander		p	
-32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bh	5
+32399	Reminiscences: The Story of an Emigrant	Hans Mattson		bhI	5
 52891	Motor Matt's Make Up; or, Playing a New Rôle	Stanley R. Matthews		+a	
 50533	Motor Matt's Launch; or, A Friend in Need	Stanley R. Matthews		+a	
 47975	Motor Matt's Hard Luck; or, The Balloon-House Plot	Stanley R. Matthews		+a	
@@ -346,7 +346,7 @@ lets-read/6095e2b3-a52b-4a34-abae-530667e13bfc	Two Little Ants	Let’s Read		+A	
 45703	Water Supply: the Present Practice of Sinking and Boring Wells	Ernest Spon		s	16
 52085	Half hours with the lower animals: protozoans, sponges, corals, shells, insects, and crustaceans	Charles Frederick Holder		ns	
 16957	Mr. Sponge's Sporting Tour	Robert Smith Surtees		u	5
-36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		s	4
+36504	Freshwater Sponges, Hydroids & Polyzoa	Nelson Annandale		Is	4
 43384	A Complete List of the Books Included in the S. & C. Series of Elementary Manuals for Mechanics and Students…	E. & F. N. Spon			
 65412	Books Relating to Applied Science, Published by E. & F. N. Spon, 1890.	E. & F. N. Spon		s	
 58380	A Short List of Scientific Books Published and Sold by E. & F. N. Spon, Limited. September 1909	E. & F. N. Spon			

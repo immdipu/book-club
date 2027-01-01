@@ -218,7 +218,7 @@ lets-read/aa4e9f62-a73a-48bb-b055-d7b891e0a4cf	Lights! Camera! Action!	Let’s R
 63053	Lead Kindly Light: Its Origin and Its Romance	Allan Sutherland		bjr	
 36808	Crying for the Light; Or, Fifty Years Ago. Vol. 1 [of 3]	J. Ewing Ritchie		h	
 77286	The bridge of light	A. Hyatt Verrill			
-12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		h	
+12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		hI	
 30822	Campaign of Battery D, First Rhode Island Light Artillery	Ezra Knight Parker		bhz	
 26924	Flash-lights from the Seven Seas	William L. Stidger		t	
 72426	Lady Rosamond's book: or, Dawnings of light	Lucy Ellen Guernsey		h	
@@ -293,7 +293,7 @@ lets-read/aa4e9f62-a73a-48bb-b055-d7b891e0a4cf	Lights! Camera! Action!	Let’s R
 76356	The universe around us	James Jeans		s	5
 15005	Readings in the History of Education: Mediaeval Universities	Arthur O. Norton		!h	
 39928	Man's Place in the Universe	Alfred Russel Wallace		s	3
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhIqr	
 75232	The unseen universe: or, physical speculations on a future state	Balfour Stewart and Peter Guthrie Tait		qrs	
 10112	American Political Ideas Viewed from the Standpoint of Universal History	John Fiske		h	
 71188	Rules for compositors and readers at the University Press, Oxford	Oxford University Press			
@@ -463,7 +463,7 @@ lets-read/aa4e9f62-a73a-48bb-b055-d7b891e0a4cf	Lights! Camera! Action!	Let’s R
 1638	The New Revelation	Arthur Conan Doyle		qr	
 2348	The Disappearance of Lady Frances Carfax	Arthur Conan Doyle		+e	
 23519	The Mormon Menace: The Confessions of John Doyle Lee, Danite	John Doyle Lee and Alfred Henry Lewis		bh	
-7964	The mystery of Cloomber	Arthur Conan Doyle		e	
+7964	The mystery of Cloomber	Arthur Conan Doyle		eI	
 42127	The German War	Arthur Conan Doyle		h	
 4295	Songs of Action	Arthur Conan Doyle		+o	
 65044	The British Campaign in France and Flanders, 1916	Arthur Conan Doyle		hz	
@@ -509,12 +509,12 @@ lets-read/aa4e9f62-a73a-48bb-b055-d7b891e0a4cf	Lights! Camera! Action!	Let’s R
 18718	Micah Clarke - Tome III	Arthur Conan Doyle	fr	h	
 69260	My friend the murderer, and other mysteries and adventures	Arthur Conan Doyle		ey	
 52677	Kauhun laakso 1: Murhenäytelmä Birlstonen kartanossa	Arthur Conan Doyle	fi	!e	
-35644	The Taming of the Jungle	C. W. Doyle		+a	
+35644	The Taming of the Jungle	C. W. Doyle		+aI	
 54933	Kadonnut pikajuna y.m. kertomuksia	Arthur Conan Doyle	fi	ewy	
 29392	Etienne Gerards Bedrifter	Arthur Conan Doyle	da	+ahuz	
 78265	Späte Rache	Arthur Conan Doyle	de		6
 32536	Baskervillen koira	Arthur Conan Doyle	fi	e	
-72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	e	
+72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	eI	
 71269	Kullan voima: Kertomus	Arthur Conan Doyle	fi		
 56573	Nahkaratti	Arthur Conan Doyle	fi	ewx	
 49702	Uusi katakombi ja muita kertoelmia	Arthur Conan Doyle	fi	aeyz	
@@ -532,7 +532,7 @@ lets-read/aa4e9f62-a73a-48bb-b055-d7b891e0a4cf	Lights! Camera! Action!	Let’s R
 57517	Imported Americans	Broughton Brandenburg		!h	3
 45178	Red as a Rose is She: A Novel	Rhoda Broughton		l	
 35793	Seeing Things at Night	Heywood Broun		u	
-40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		h	
+40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		hI	
 70497	The Oxford Methodists: Memoirs of the Rev. Messrs. Clayton, Ingham, Gambold, Hervey, and Broughton, with…	L. Tyerman		bh	
 12304	Nancy: A Novel	Rhoda Broughton		+l	
 73654	A waif's progress	Rhoda Broughton			
@@ -557,7 +557,7 @@ lets-read/aa4e9f62-a73a-48bb-b055-d7b891e0a4cf	Lights! Camera! Action!	Let’s R
 70273	The boy who brought Christmas	Alice Morgan		c	
 36057	The Boy Grew Older	Heywood Broun		+	
 61044	The Anatomist Dissected: or the man-midwife finely brought to bed.	Lemuel Gulliver		u	
-6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	h	
+6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	hI	
 20628	Torchy and Vee	Sewell Ford		+l	
 34667	The Vee-Boers: A Tale of Adventure in Southern Africa	Mayne Reid		a	5
 27699	McClure's Magazine, Vol 31, No 2, June 1908			bh	

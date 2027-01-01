@@ -13,14 +13,13 @@
 61047	Aslak Hetta: Kertova lappalaisrunoelma	Larin-Kyösti	fi	afov	
 62104	Syvistä hetteistä	Marja Salmela	fi		
 58458	The Appreciation of Music - Vol. 1 (of 3)	Thomas Whitney Surette and Daniel Gregory Mason		j	10
-12956	A History of Indian Philosophy, Volume 1	Surendranath Dasgupta		hqr	
 49707	The Sure to Rise Cookery Book	T.J. Edmonds Ltd.		k	
 39151	Swift and Sure: The Story of a Hydroplane	Herbert Strang		+a	
 39588	The Human Slaughter-House: Scenes from the War that is Sure to Come	Wilhelm Lamszus		+!hz	
 47368	Some Adventures of Mr. Surelock Keys	Herbert Beeman		euy	
 25151	Slow and Sure: The Story of Paul Hoffman the Young Street-Merchant	Horatio Alger		+	
 38058	Mémoires de Vidocq, chef de la police de Sureté jusqu'en 1827, tome II	Eugène François Vidocq	fr	beh	
-74250	Yoga as philosophy and religion	Surendranath Dasgupta		qr	
+74250	Yoga as philosophy and religion	Surendranath Dasgupta		Iqr	
 38059	Mémoires de Vidocq, chef de la police de Sureté jusqu'en 1827, tome III	Eugène François Vidocq	fr	bh	
 38057	Mémoires de Vidocq, chef de la police de Sureté jusqu'en 1827, tome I	Eugène François Vidocq	fr	beh	
 63568	Buffalo Bill's best bet: or, A sure thing well won	Prentiss Ingraham		ah	

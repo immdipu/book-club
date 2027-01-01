@@ -100,7 +100,7 @@
 71936	Pen and pencil sketches of Faröe and Iceland: With an appendix containing translations from the Icelandic and…	Andrew James Symington		ft	9
 45065	English Pictures Drawn with Pen and Pencil	Samuel Manning and Samuel G. Green		ht	
 39322	Australian Pictures, Drawn with Pen and Pencil	Howard Willoughby		ht	7
-71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt	6
+71505	Through India and Burmah with pen and brush	A. Hugh Fisher		Ijt	6
 42737	The Cape Peninsula: Pen and Colour Sketches	Réné Hansard		hjt	
 51452	"Those Holy Fields." Palestine, Illustrated by Pen and Pencil	Samuel Manning		ht	10
 16943	Paris: With Pen and Pencil	D. W. Bartlett		ht	
@@ -112,7 +112,7 @@
 51286	Pen Pal	Stephen Marlowe		+!lux	
 36837	The Lure of the Pen: A Book for Would-Be Authors	Flora Klickmann		!	
 13317	Door Holland met pen en camera	Lud. Georges Hamön	nl	t	
-11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		t	
+11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		It	
 28260	Captain Sword and Captain Pen: A Poem	Leigh Hunt		o	
 45586	Auld Lang Syne: Selections from the Papers of the "Pen and Pencil Club"			o	
 66966	Legends for Lionel: in pen and pencil	Walter Crane		cfv	5

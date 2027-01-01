@@ -211,7 +211,7 @@ lets-read/75185a32-65cc-4617-ad1d-9565132ab719	Firefly	Let’s Read		+A		https:/
 31393	The Camp Fire Girls on the Field of Honor	Margaret Vandercook		!ch	
 32714	Souvenir Book of the Great Chelsea Fire April 12, 1908			h	8
 21389	Ronald Morton; or, the Fire Ships: A Story of the Last Naval War	William Henry Giles Kingston		ahz	
-31399	Banked Fires	E. W. Savi		+	
+31399	Banked Fires	E. W. Savi		+I	
 20177	John Bull; Or, The Englishman's Fireside: A Comedy, in Five Acts	George Colman		+du	
 5206	Fires and Firemen: from the Eclectic Magazine of Foreign Literature, Science and Art, Vol XXXV No. 1, May 1855			hz	
 40253	Peachmonk: a serio-comic detective tale in which no firearms are used and no one is killed, being a three days…	John Eyerman		eu	
@@ -394,7 +394,7 @@ lets-read/75185a32-65cc-4617-ad1d-9565132ab719	Firefly	Let’s Read		+A		https:/
 75541	Jungen: Vierzehn Geschichten von kleinen ganzen Kerlen	Hans Aanrud	de	+!cy	
 38919	Een vriendelijke morgenstond; De ganzenkoopman van Neurenberg	F. Lohr and Gustav Nieritz	nl		
 56772	The Land of Riddles (Russia of To-day)	Hugo Ganz		h	
-60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fv	
+60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fIv	
 48352	Discorso sopra la calamita	Benedetto Castelli	it	hs	
 17986	Dialogo sopra la generatione de venti, baleni, tuoni, fulgori, fiumi, laghi, valli et montagne	Camillo Agrippa	it	hqs	
 15467	The first soprano	Mary Hitchcock		+r	

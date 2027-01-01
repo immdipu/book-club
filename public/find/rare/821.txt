@@ -26,7 +26,6 @@ lets-read/5d1d57a1-fb2c-42a8-bad4-23dbb1eee925	Why Can't We Glow Like Fireflies?
 36264	A Harmony of the Gospels for Students of the Life of Christ	A. T. Robertson and John Albert Broadus		r	
 26881	The Gospel of Luke, an exposition	Charles Rosenbury Erdman		!r	
 44073	The Aquarian Gospel of Jesus the Christ	Levi		+fqrv	
-35895	The Gospel of Buddha, Compiled from Ancient Records	Paul Carus		qr	5
 21112	The Causes of the Corruption of the Traditional Text of the Holy Gospels	John William Burgon		hr	
 38960	The Traditional Text of the Holy Gospels	John William Burgon		r	
 40535	They Who Knock at Our Gates: A Complete Gospel of Immigration	Mary Antin		h	
@@ -52,7 +51,7 @@ lets-read/5d1d57a1-fb2c-42a8-bad4-23dbb1eee925	Why Can't We Glow Like Fireflies?
 46635	Gospel Philosophy	J. H. Ward		qr	
 10325	The Gospel of the Pentateuch: A Set of Parish Sermons	Charles Kingsley		r	
 46536	The Gospel: An Exposition of its First Principles	B. H. Roberts		r	
-73070	Gita and gospel	J. N. Farquhar		qr	
+73070	Gita and gospel	J. N. Farquhar		Iqr	
 40458	The Real Jesus of the Four Gospels	John Birdseye Atwater		qr	
 33288	The Expositor's Bible: The Gospel of St. John, Vol. II	Marcus Dods		r	
 25941	Autobiography of Frank G. Allen, Minister of the Gospel	F. G. Allen		br	

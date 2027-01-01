@@ -35,7 +35,7 @@
 49659	"Born of the Spirit;" or, Gems from the Book of Life	Zenas Osborne		br	
 33993	Onder de koppensnellers op Borneo	Jan Oost	nl	ah	
 56268	25 Billeder for Børn	Christian Winther	da	+co	2
-7940	The Native Born; or, the Rajah's People	I. A. R. Wylie		+!h	
+7940	The Native Born; or, the Rajah's People	I. A. R. Wylie		+!hI	
 53014	Twice-born Men in America	Harriet Earhart Monroe		bpr	
 7039	The Angel Adjutant of "Twice Born Men"	Minnie Lindsay Rowell Carpenter		!bhr	
 71401	Ran away from the Dutch: Or, Borneo from South to North	M. T. H. Perelaer		ah	
@@ -56,7 +56,7 @@
 46809	Six Major Prophets	Edwin E. Slosson		bdq	
 2864	The Trumpet-Major	Thomas Hardy		hl	
 27425	Major Frank	A. L. G. Bosboom-Toussaint			
-39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		t	8
+39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		It	8
 17498	When Knighthood Was in Flower	Charles Major		hl	
 16602	The Major Operations of the Navies in the War of American Independence	A. T. Mahan		hz	
 54915	The Bears of Blue River	Charles Major		+ac	3
@@ -78,7 +78,7 @@
 51999	Life and Military Career of Major-General William Tecumseh Sherman	P. C. Headley		bhz	
 49491	The Sunny South: An Autumn in Spain and Majorca	John William Clayton		ht	
 14442	Memoirs of Major Alexander Ramkins (1718)	Daniel Defoe		abhz	
-1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		u	
+1935	The Tremendous Adventures of Major Gahagan	William Makepeace Thackeray		Iu	
 37637	Los majos de Cádiz	Armando Palacio Valdés	es		
 17423	Theme from Mozart's Piano Sonata in A major, K.331			j	
 4912	Wacousta : a tale of the Pontiac conspiracy (Complete)	Major Richardson		ah	
@@ -97,7 +97,7 @@
 31745	Wau-nan-gee; Or, the Massacre at Chicago: A Romance of the American Revolution	Major Richardson		ahl	
 38792	For the Major: A Novelette	Constance Fenimore Woolson			
 29428	O descobrimento da Australia pelos portuguezes em 1601	Richard Henry Major	pt	h	
-33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hz	
+33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hIz	
 64430	Josie O'Gorman and the Meddlesome Major	Emma Speed Sampson		+e	
 5107	The Canadian Brothers; Or, The Prophecy Fulfilled: A Tale of the Late American War — Volume 2	Major Richardson		ahlz	
 5106	The Canadian Brothers; Or, The Prophecy Fulfilled: A Tale of the Late American War — Volume 1	Major Richardson		hz	

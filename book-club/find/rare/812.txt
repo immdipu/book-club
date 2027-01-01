@@ -22,7 +22,7 @@
 52666	Glimpses of Ocean Life; Or, Rock-Pools and the Lessons they Teach	John Harper		ns	
 14396	His Family	Ernest Poole		+	
 46076	Sebastian Bach	Reginald Lane Poole		bj	
-1168	The Pool in the Desert	Sara Jeannette Duncan			
+1168	The Pool in the Desert	Sara Jeannette Duncan		I	
 45687	Friendship and Folly: A Novel	Maria Louise Pool		+	
 23956	Anti-Slavery Opinions before the Year 1800	William Frederick Poole and George Buchanan		h	
 35654	The Stars in the Pool: A Prose Poem for Lovers	Edna Kingsley Wallace		flov	
@@ -98,7 +98,7 @@
 38820	The Strand Magazine, Vol. 27, No. 161, May 1904			+e	17
 49453	The Mentor: The Virgin Islands of the United States of America, Vol. 6, Num. 13, Serial No. 161, August 15…	E. M. Newman		ht	
 39714	D.C. Powered Timing Light Model 161.2158 for 12 Volt Ignition Systems	Roebuck and Company Sears			
-29427	Lotus Buds	Amy Carmichael		br	3
+29427	Lotus Buds	Amy Carmichael		bIr	3
 71735	White Lotus, the legend of the cat's eye	Carlo de Fornaro		fv	
 74003	Le livre des lotus entr'ouverts	Maurice Magre	fr	oqr	
 28499	Mother Earth: Land Grants in Virginia, 1607-1699	Walter Stitt Robinson		h	

@@ -35,7 +35,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 16426	Unknown Mexico, Volume 1 (of 2)	Carl Lumholtz		at	8
 22797	Diderot and the Encyclopædists (Vol. 2 of 2)	John Morley		hq	
 58658	History of Central America, Volume 1, 1501-1530	Hubert Howe Bancroft		h	6
-53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Emperor of Hindustan Jahangir		bh	
+53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Jahangir		bhI	
 42081	The Diary of John Evelyn (Volume 2 of 2)	John Evelyn		bhz	
 23200	The Journal of Negro History, Volume 5, 1920			h	
 17705	The Tales of the Heptameron, Vol. 5 (of 5)	Queen Marguerite		ly	7
@@ -48,7 +48,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 37955	The Life and Letters of Mary Wollstonecraft Shelley, Volume 1 (of 2)	Julian Marshall		b	
 16895	Oscar Wilde, His Life and Confessions. Volume 2 (of 2)	Frank Harris		b	
 8901	The Works of Lord Byron: Letters and Journals. Vol. 1	George Gordon Byron Byron		b	
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 45116	The London Mercury, Vol. I, Nos. 1-6, November 1919 to April 1920			!djo	
 56313	The Writings of Thomas Jefferson, Vol. 8 (of 9)	Thomas Jefferson		bh	
 43348	The Paston Letters, A.D. 1422-1509. Volume 1 (of 6)			bh	
@@ -88,7 +88,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 40438	Plato and the Other Companions of Sokrates, 3rd ed. Volume 4	George Grote		q	
 53967	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. I)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
 39451	A History of the Inquisition of the Middle Ages; volume I	Henry Charles Lea		h	
-57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fv	
+57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fIv	
 23640	Little Journeys to the Homes of the Great Philosophers, Volume 8	Elbert Hubbard		bq	
 54210	The Principles of Chemistry, Volume II	Dmitry Ivanovich Mendeleyev		s	2
 70619	A history of criticism and literary taste in Europe, from the earliest texts to the present day. Volume 1 (of…	George Saintsbury		h	
@@ -170,7 +170,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 66239	The collected works of Henrik Ibsen, Vol. 04 (of 11)	Henrik Ibsen		+d	
 72728	Celtic Scotland: A history of ancient Alban. Volume 2 (of 3), Church and culture	W. F. Skene		h	
 70693	The writings of Origen, Vol. 2 (of 2)	Origen		hqr	
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		I	3
 21329	The Nabob, Vol. 2 (of 2)	Alphonse Daudet			
 13060	The Persian Literature, Comprising The Shah Nameh, The Rubaiyat, The Divan, and The Gulistan, Volume 2	Sadi		fov	
 44772	The Golden Bough: A Study in Magic and Religion (Third Edition, Vol. 12 of 12)	James George Frazer		frv	
@@ -229,7 +229,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 38655	Principles of Political Economy, Vol. 2	Wilhelm Roscher		i	
 60786	History of Greece, Volume 12 (of 12)	George Grote		h	
 3586	Essays of Michel de Montaigne — Volume 06	Michel de Montaigne		q	
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
 55623	The Philosophy of Fine Art, volume 3 (of 4)	Georg Wilhelm Friedrich Hegel		jq	
 44704	The World's Greatest Books — Volume 20 — Miscellaneous Literature and Index				
 58418	Cicero: Letters to Atticus, Vol. 1 of 3	Marcus Tullius Cicero		h	
@@ -268,9 +268,9 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 2530	The Malay Archipelago, Volume 1	Alfred Russel Wallace		nst	
 46272	The Journal of Leo Tolstoi (First Volume—1895-1899)	Leo Tolstoy		bqr	
 40144	A History of Art in Ancient Egypt, Vol. 1 (of 2)	Georges Perrot and Charles Chipiez		hj	7
-60188	The Rāmāyana, Volume 3. Yuddhakāndam	Valmiki		fv	
+60188	The Rāmāyana, Volume 3. Yuddhakāndam	Valmiki		fIv	
 8744	A Sportsman's Sketches, Volume 2	Ivan Sergeevich Turgenev		+y	
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		fIrv	
 51403	Cicero: Letters to Atticus, Vol. 3 of 3	Marcus Tullius Cicero		bh	
 65228	Eminent literary and scientific men of Italy, Spain, and Portugal. Vol. 3 (of 3)	James Montgomery and Mary Wollstonecraft Shelley		bh	
 10706	The History of Rome (Volumes 1-5)	Theodor Mommsen		h	2
@@ -291,7 +291,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 50637	The works of John Dryden, now first collected in eighteen volumes. Volume 18	John Dryden			
 13645	The Tatler, Volume 1	Richard Steele and Joseph Addison			
 26954	The Mirror of Taste, and Dramatic Censor, Vol. I, No. 4, April 1810			d	
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		hI	3
 34828	Sentimental Education; Or, The History of a Young Man. Volume 1	Gustave Flaubert			
 55587	The Book of the Thousand Nights and a Night — Volume 09 (of 10)			afv	
 57005	The History of the Pyrates. Vol. II.	Daniel Defoe		ahz	
@@ -473,7 +473,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 20217	The Stranger: A Drama, in Five Acts	August von Kotzebue		+d	
 39086	Educação nova: As bases	Augusto Joaquim Alves dos Santos	pt	ps	
 50786	Cours de philosophie positive. (6/6)	Auguste Comte	fr	hq	
-42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abt	
+42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abIt	
 44022	On the Development and Distribution of Primitive Locks and Keys	Augustus Henry Lane-Fox Pitt-Rivers		h	
 72936	The life of Jean Henri Fabre, the entomologist, 1823-1910	Augustin Fabre		bns	
 12244	In the Name of the Bodleian, and Other Essays	Augustine Birrell			
@@ -502,7 +502,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 43665	Java, Facts and Fancies	Augusta de Wit		t	10
 49569	Bleeding Armenia: Its history and horrors under the curse of Islam	Augustus Warner Williams and M. Smbat Gabrielean		h	5
 45579	Auguste Rodin	Rainer Maria Rilke	de	bj	17
-66595	Monumentum Ancyranum: The Deeds of Augustus	Emperor of Rome Augustus		bh	
+66595	Monumentum Ancyranum: The Deeds of Augustus	Augustus		bh	
 10461	Journals of Australian Explorations	Augustus Charles Gregory and Francis Thomas Gregory		ht	
 44735	Punch, or the London Charivari, Vol. 109, August 3, 1895			u	3
 13965	Portraits littéraires, Tome II	Charles Augustin Sainte-Beuve	fr		

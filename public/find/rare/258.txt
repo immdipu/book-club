@@ -90,7 +90,7 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 73222	The journal of Elizabeth Lady Holland (1791-1811) Volume 1 (of 2)	Elizabeth Vassall Fox Holland		!bht	
 14613	The foundations of Japan: Notes made during journeys of 6,000 miles in the rural districts as a basis for a…	J. W. Robertson Scott		!t	7
 59857	The Evening Post: A Century of Journalism	Allan Nevins		!h	
-16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		h	
+16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		hI	
 38827	Journeys in Persia and Kurdistan, Volume 1 (of 2)	Isabella L. Bird		t	
 45051	William Clayton's Journal	William Clayton		!bh	
 76317	Travels and discoveries in North and Central Africa, Vol. 2 (of 5): being a journal of an expedition…	Heinrich Barth		t	11
@@ -118,7 +118,7 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 61037	The journal of the American-Irish Historical Society, Vol. V, 1905			h	
 26317	Buchanan's Journal of Man, May 1887			pqr	
 11250	Journeys Through Bookland, Vol. 5	Charles Herbert Sylvester		bco	
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		Inst	2
 52663	American Journal of Science, Vol. 1.			s	2
 56732	A Vagabond Journey Around the World: A Narrative of Personal Experience	Harry Alverson Franck		!at	8
 16445	Observations and Reflections Made in the Course of a Journey through France, Italy, and Germany, Vol. 1 (of 2)	Hester Lynch Piozzi		t	
@@ -264,7 +264,7 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 20806	Chambers's Edinburgh Journal, No. 446			p	
 66173	Leaves From the Journal of Our Life in the Highlands, From 1848 to 1861	Queen of Great Britain Victoria		bht	
 18055	Journal des Goncourt (Troisième série, troisième volume)	Edmond de Goncourt and Jules de Goncourt	fr	+b	
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhIz	
 13095	Journal of a Voyage across the Atlantic	George Moore		t	
 46750	Prison Journals During the French Revolution	Louise Henriette Charlotte Philippine de Durfort Duras		bh	
 5796	Journeys Through Bookland, Vol. 2	Charles Herbert Sylvester		+cfvy	
@@ -341,7 +341,7 @@ lets-read/8d6d2dfd-3184-4ade-a791-2b40d3f1eeee	Where Do My Thoughts Go?	Let’s 
 3440	The Book of the Thousand Nights and a Night — Volume 06 (of 10)			afv	
 51393	Toadstools, mushrooms, fungi, edible and poisonous; one thousand American fungi	Charles McIlvaine and Robert K. Macadam		kns	9
 26604	Pearls of Thought	Maturin M. Ballou			
-28117	India, Its Life and Thought	John P. Jones		hr	
+28117	India, Its Life and Thought	John P. Jones		hIr	
 54406	The Religious Thought of the Greeks, from Homer to the Triumph of Christianity	Clifford Herschel Moore		hq	
 26281	Happy-Thought Hall	F. C. Burnand		u	
 3444	The Book of the Thousand Nights and a Night — Volume 10 (of 10)			afv	
@@ -792,7 +792,7 @@ lets-read/8d6d2dfd-3184-4ade-a791-2b40d3f1eeee	Where Do My Thoughts Go?	Let’s 
 75053	Levottomia unia: Runoja	Edith Södergran	fi	!o	
 78284	L'évolution religieuse de l'Espagne au XVIe siècle	Jane Dieulafoy	fr		
 14575	Bylow Hill	George Washington Cable		+	
-64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	o	4
+64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	Io	4
 76860	Vidas cruzadas: Cinedrama en dos partes, dividida la primera en diez cuadros y la segunda en tres y un…	Jacinto Benavente	es	dl	
 18246	Kuninkaan-alut: Historiallinen näytelmä viidessä näytöksessä	Henrik Ibsen	fi	dh	
 68537	Egy régi udvarház utolsó gazdája; Nők a tükör előtt; A vén szinész	Pál Gyulai	hu		2

@@ -182,7 +182,7 @@
 41779	The Human Boy and the War	Eden Phillpotts		!hz	
 47246	A Deal with the Devil	Eden Phillpotts		+!	
 14527	Children of the Mist	Eden Phillpotts		+!l	
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 46926	The Virgin in Judgment	Eden Phillpotts		+!	
 50519	The sword and gun: a history of the 37th Wis. Volunteer Infantry	R. C. Eden		hz	
 55468	Storm in a Teacup	Eden Phillpotts		+!	

@@ -13,7 +13,7 @@ lets-read/ae618144-fec8-4933-bf8d-ca6c26924c0c	Tori the Brave	Let’s Read		+A		
 4503	Geschichte vom braven Kasperl und dem schönen Annerl	Clemens Brentano	de	+l	
 7318	The Bravest of the Brave — or, with Peterborough in Spain	G. A. Henty		ah	
 5747	Do and Dare — a Brave Boy's Fight for Fortune	Horatio Alger		+ach	
-9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+c	
+9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+cI	
 19007	Danger signals: Remarkable, exciting and unique examples of the bravery, daring and stoicism in the midst of…	John A. Hill and Jasper Ewing Brady		ay	
 53148	Ballads of Bravery			+o	5
 10363	The Bravo: A Tale	James Fenimore Cooper		h	
@@ -182,7 +182,7 @@ lets-read/44fd0bc4-6f1f-4dcb-a597-5a3937b799f4	Da and Sa Want to Visit	Let’s R
 34626	Sustos da Vida nos Perigos da Cura	Bento Morganti	pt	h	
 35131	O descobrimento do Brasil por Pedro Alvares Cabral	António Arthur Baldaque da Silva	pt	h	
 21564	Catecismo d'a Doutrina Labrega	Valentín Lamas Carvajal	gl		
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hIz	3
 71330	Fábulas—folhas cahidas	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	fov	
 29996	Manifesto dos Estudantes da Universidade de Coimbra á opinião illustrada do paiz	Antero de Quental	pt	h	
 28639	Talitha: evangelho em tres actos	Pinto da Rocha	pt	d	

@@ -92,7 +92,7 @@
 22738	Zweierlei Denken: Ein Beitrag zur Physiologie des Denkens	August Büttner	de	pq	
 44093	Tokio - Berlin: Von der japanischen zur deutschen Kaiserstadt	Jintaro Omura	de	ht	5
 47081	Zur Geschichte der englischen Volkswirthschaftslehre	Wilhelm Roscher	de	hi	
-56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hj	3
+56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hIj	3
 48587	Die stählerne Mauer: Reise zur deutschen Front, 1915, Zweiter Teil	Ludwig Ganghofer	de	hz	
 46896	Beitrag zur Beurteilung der Lehren Machs: Inaugural-Dissertation zur Erlangung der Doktorwürde	Robert Musil	de	qs	
 47945	Beyträge zur Kenntniss der altdeutschen Sprache und Litteratur. Erster Band. Theil 1.	Georg Friedrich Benecke	de	+ho	

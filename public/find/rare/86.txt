@@ -476,7 +476,7 @@ lets-read/5007b1b8-dbcb-4c4f-afc8-6915a14d9e65	The Diary of a Martian Kid	Let’
 77203	Meister Eckart: Eine theologische Studie	H. Martensen	de		
 78782	Minun Marttani: Kertomus	Arvid Järnefelt	fi		
 28106	Tres Comedias: Sin querer; De pequenas causas...; Los intereses creados	Jacinto Benavente		!du	
-24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		h	
+24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		hI	
 51986	Two Women or One? From the Mss. of Dr. Leonard Benary	Henry Harland		+	
 54283	De Sobremesa; crónicas, Primera Parte (de 5)	Jacinto Benavente	es	u	
 55038	De Sobremesa; crónicas, Segunda Parte (de 5)	Jacinto Benavente	es		

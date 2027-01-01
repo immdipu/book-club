@@ -118,7 +118,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let�
 28644	Beyond the Door	Philip K. Dick		+!xy	
 5019	State of the Union Addresses	James K. Polk		h	
 55278	Chess Generalship, Vol. I. Grand Reconnaissance	Franklin K.‏ Young		hz	
-24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s	8
+24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		Is	8
 38004	Vertebrates from the Barrier Island of Tamaulipas, México	Robert K. Selander and others		ns	
 62680	The Superstition of Divorce	G. K. Chesterton		qr	
 67639	William Blake	G. K. Chesterton		b	7
@@ -180,7 +180,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let�
 18154	Calumet "K"	Samuel Merwin and Henry Kitchell Webster		+	
 62048	London	G. K. Chesterton		!ht	
 34690	Dorothy Payne, Quakeress: A Side-Light Upon the Career of 'Dolly' Madison	Ella K. Barnard		bh	
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 24096	En Route	J.-K. Huysmans		r	
 52390	Mammals of Mount Rainier National Park	Merlin K. Potts and Russell K. Grater		hn	2
 61764	Tennyson	G. K. Chesterton and Richard Garnett		bo	8
@@ -252,7 +252,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let�
 70103	Chantemerle: A romance of the Vendean War	D. K. Broster and G. Winifred Taylor		+hl	
 53008	Kolme miestä veneessä	Jerome K. Jerome	fi	u	
 28167	A Modern Mercenary	K. Prichard and H. Hesketh-Prichard		a	
-61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		h	
+61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		hI	
 76253	Trois hommes dans un bateau	Jerome K. Jerome	fr	u	
 41980	Haudankaivajan kertomuksia	K. J. Gummerus	fi	y	
 58066	The Silversmith in Eighteenth-Century Williamsburg	Thomas K. Ford		h	
@@ -508,7 +508,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let�
 22097	Byeways in Palestine	James Finn		ht	
 34117	Beowulf: An Introduction to the Study of the Poem with a Discussion of the Stories of Offa and Finn	R. W. Chambers		fv	3
 7104	Adventures of Huckleberry Finn, Chapters 21 to 25	Mark Twain		+u	3
-44968	Peeps at Many Lands—India	John Finnemore		t	
+44968	Peeps at Many Lands—India	John Finnemore		It	
 7106	Adventures of Huckleberry Finn, Chapters 31 to 35	Mark Twain		+a	2
 7102	Adventures of Huckleberry Finn, Chapters 11 to 15	Mark Twain		+a	2
 7101	Adventures of Huckleberry Finn, Chapters 06 to 10	Mark Twain		+a	3
@@ -531,7 +531,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let�
 66159	Huckleberry Finn kalandjai	Mark Twain	hu	a	
 75653	The treasure on the beach	Julian Street and Frank Finney		+!al	
 56024	Kiljusen herrasväki satumaassa	Jalmari Finne	fi	cx	
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	fIrv	
 55741	Kaarlo Bergbom: Henkilökuvaus	Jalmari Finne	fi	bj	
 74471	Two little Finns	Mary E. Ropes		+	
 66876	In Naaman's House	Marian MacLean Finney		!h	

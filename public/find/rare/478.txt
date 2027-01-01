@@ -50,7 +50,7 @@
 64318	April twilights, and other poems	Willa Cather		+o	
 69938	Told in the twilight	F. E. Weatherly		+co	9
 8156	Twilight and Dawn; Or, Simple Talks on the Six Days of Creation	Caroline Pridham		cr	
-71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji			
+71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji		I	
 59289	The Twilight Years	Kirk Drussai and Garen Drussai		+!x	
 34741	The Two Twilights	Henry A. Beers		o	
 73915	Twiljocht-teltsjes: Maerkes	Simke Kloosterman	fy	+cfvy	5
@@ -91,7 +91,7 @@
 27914	Het Leven der Dieren: Deel 2, Hoofdstuk 05: De Ralvogels; Hoofdstuk 06: De Kraanvogels	Alfred Edmund Brehm	nl	ns	
 44834	Het Leven der Dieren. Deel 3, Hoofdstuk 5: De Amphibiën	Alfred Edmund Brehm	nl	ns	3
 29170	The Hoofer	Walter M. Miller		+!x	
-13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	h	
+13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	hI	
 39404	Het Leven der Dieren: Deel 2, Hoofdstuk 10: De Stootvogels	Alfred Edmund Brehm	nl	ns	8
 61566	Het Leven der Dieren, Deel 3, Hoofdstuk 6: De Wormen	Alfred Edmund Brehm	nl	ns	
 23925	Het Leven der Dieren: Deel 1, Hoofdstuk 11: De Evenvingerigen	Alfred Edmund Brehm	nl	ns	7

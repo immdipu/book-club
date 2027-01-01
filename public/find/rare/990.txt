@@ -24,7 +24,7 @@ lets-read/8ea24f89-25b2-4093-bfa6-5590f26f67a8	Chunu & Munu: The Corn Is Yummy!	
 61871	Spirit Slate Writing and Kindred Phenomena	Chung Ling Soo		pq	4
 46781	Aus den Tiefen des Weltmeeres	Carl Chun	de	hs	
 62135	Chunky, the Happy Hippo: His Many Adventures	Richard Barnum		+ac	
-74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		br	
+74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		bIr	
 77656	Plotting the short story: a practical exposition of germ-plots, what they are and where to find them : the…	Seymour Cunningham Chunn			
 lets-read/155cb0c3-c13c-4ec7-88b9-e36adade7c26	What Spring Forgot	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/155cb0c3-c13c-4ec7-88b9-e36adade7c26/What-Spring-Forgot_eng_PORTRAIT_V12024.04.03T162114+0000.pdf	https://letsread-images.hamropatro.com/7xUn1QGlQvPoS512CmIUs5M8D2U=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/cb3a3519-81a8-48e5-a0bf-5fb169a1b837.jpg
 243	The forged coupon, and other stories	Leo Tolstoy		y	
@@ -52,7 +52,7 @@ lets-read/155cb0c3-c13c-4ec7-88b9-e36adade7c26	What Spring Forgot	Let’s Read		
 25532	The Detection of Forgery	Douglas Blackburn and W. Waithman Caddell			
 50042	The Forgery; or, Best Intentions.	G. P. R. James			
 28679	Forgotten Tales of Long Ago	E. V. Lucas		cuy	5
-39987	The Flower of Forgiveness	Flora Annie Webster Steel			
+39987	The Flower of Forgiveness	Flora Annie Webster Steel		I	
 77318	Reincarnation: A study of forgotten truth	E. D. Walker			
 27930	David Fleming's Forgiveness	Margaret M. Robertson		h	
 52573	Samuell Gorton: A Forgotten Founder of our Liberties; First Settler of Warwick, R. I.	Lewis G. Janes		bh	
@@ -244,7 +244,7 @@ lets-read/155cb0c3-c13c-4ec7-88b9-e36adade7c26	What Spring Forgot	Let’s Read		
 20138	True Words for Brave Men: A Book for Soldiers' and Sailors' Libraries	Charles Kingsley		+hrz	
 9469	The Call of the Twentieth Century, an Address to Young Men	David Starr Jordan		q	
 54761	Children of Men	Bruno Lessing		+	
-69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy	4
+69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fIvy	4
 45838	The A B C of Cooking: for men with no experience of cooking on small boats, patrol boats, in camps, on…	Adeline Balch Coit		+k	
 51589	The Rag and Bone Men	Algis Budrys		+!x	
 77401	Holbein's "Ambassadors", the picture and the men: an historical study	Mary F. S. Hervey			2
@@ -612,7 +612,7 @@ lets-read/155cb0c3-c13c-4ec7-88b9-e36adade7c26	What Spring Forgot	Let’s Read		
 64155	Crosby Lockwood & Son's Catalogue of Scientific, Technical and Industrial Books, January, 1901	Crosby Lockwood and Son			
 61030	Technical School, Sioux Falls Army Air Field	Northwestern Bell Telephone Company		h	
 77776	Of the making of a book: a few technical suggestions intended to serve as aids to authors				
-55054	The Commerce and Navigation of the Erythræan Sea			ht	
+55054	The Commerce and Navigation of the Erythræan Sea			hIt	
 25645	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 13	Richard Hakluyt		ht	
 70176	The history of steam navigation	John Kennedy		h	10
 7466	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 02	Richard Hakluyt		ht	

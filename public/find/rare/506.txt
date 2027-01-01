@@ -49,7 +49,7 @@
 60145	The Conquest of a Continent; or, The Expansion of Races in America	Madison Grant		h	
 44354	Dictionnaire de nos fautes contre la langue française	Raoul Rinfret	fr		
 52741	How to tell fortunes: containing Napoleon's Oraculum and the key to work it; also tells fortunes by cards…	Aaron A. Warford		r	
-47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hr	2
+47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hIr	2
 52906	Grave-mounds and Their Contents	Llewellynn Frederick William Jewitt		h	16
 43020	The Crest of the Continent: A Summer's Ramble in the Rocky Mountains and Beyond	Ernest Ingersoll		at	5
 25191	The Continental Monthly, Vol 3 No 3, March 1863			ho	

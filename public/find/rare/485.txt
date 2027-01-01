@@ -106,7 +106,7 @@ lets-read/8eae031c-e459-4727-abdf-e24ae478a8b4	Nettle Medicine	Let’s Read		+A	
 38110	Aucassin & Nicolette, and Other Mediæval Romances and Legends			+fhv	
 58859	Medical Inquiries and Observations, Vol. 1	Benjamin Rush		h	
 16163	The Seven Great Monarchies Of The Ancient Eastern World, Vol 3: Media	George Rawlinson		h	
-53755	The Taleef Shereef; Or, Indian Materia Medica			s	
+53755	The Taleef Shereef; Or, Indian Materia Medica			Is	
 52297	Medical Women: Two Essays	Sophia Jex-Blake			
 16155	Gilbertus Anglicus: Medicine of the Thirteenth Century	Henry E. Handerson		bh	
 73543	Parish life in mediæval England	Francis Aidan Gasquet		h	8
@@ -121,7 +121,7 @@ lets-read/8eae031c-e459-4727-abdf-e24ae478a8b4	Nettle Medicine	Let’s Read		+A	
 18487	Food Remedies: Facts About Foods And Their Medicinal Uses	Florence Daniel			
 53450	The London Medical Gazette; December 27, 1828				
 38943	Science and Medieval Thought	T. Clifford Allbutt		hs	
-58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		n	
+58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		In	
 49990	Women in English Life from Mediæval to Modern Times, Vol. I	Georgiana Hill		h	
 2556	Mr. Jack Hamlin's Mediation	Bret Harte			
 64926	Medical Jurisprudence, Volume 3 (of 3)	John Ayrton Paris and J. S. M. Fonblanque			
@@ -601,12 +601,12 @@ lets-read/9bdf9589-e1ae-45d5-b10b-eac5d79ea44c	Cheep Cheep Drip Drip	Let’s Rea
 38571	Hero Tales and Legends of the Serbians	Woislav M. Petrovitch and Vuk Stefanović Karadžić		fov	3
 46573	Frederic Chopin: His Life, Letters, and Works, v. 2 (of 2)	Maurycy Karasowski		bj	
 46577	Frederic Chopin: His Life, Letters, and Works, v. 1 (of 2)	Maurycy Karasowski		bhj	
-42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abt	
+42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abIt	
 71397	Common poisonous plants of New England	Heber W. Youngken and Joseph S. Karas		!n	
 18363	Heldensagen en Legenden van de Serviërs	Woislav M. Petrovitch and Vuk Stefanović Karadžić	nl	fhv	9
 31782	The Poniard's Hilt; Or, Karadeucq and Ronan. A Tale of Bagauders and Vagres	Eugène Sue		ahx	
 22070	La Karavano	Wilhelm Hauff	eo	afvy	
-57153	Enchanted India	Bozidar Karadordevic		t	
+57153	Enchanted India	Bozidar Karadordevic		It	
 15791	Први Српски Буквар	Vuk Stefanović Karadžić	sr		
 71690	Karamazovin veljekset II: Romaani	Fyodor Dostoyevsky	fi		
 71662	Karamazovin veljekset I: Romaani	Fyodor Dostoyevsky	fi		

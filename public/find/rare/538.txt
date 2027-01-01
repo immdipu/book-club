@@ -407,7 +407,7 @@ lets-read/e7915484-9823-44f1-b5be-83ec4453fc13	Didi and the Colorful Treasure	Le
 53562	Underground Treasures: How and Where to Find Them	James Orton		s	
 46511	Encyclopedia of Diet: A Treatise on the Food Question, Vol. 1	Eugene Christian			
 4544	The Cell of Self-Knowledge : seven early English mystical treatises printed by Henry Pepwell in 1521			qr	
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
 55366	The Farmer's Veterinarian: A Practical Treatise on the Diseases of Farm Stock	Charles William Burkett		!ns	4
 37750	Guy Fawkes; or, The Gunpowder Treason: An Historical Romance	William Harrison Ainsworth		hl	
 42685	The 'Fan Kwae' at Canton Before Treaty Days 1825-1844	William C. Hunter		h	
@@ -447,7 +447,7 @@ lets-read/e7915484-9823-44f1-b5be-83ec4453fc13	Didi and the Colorful Treasure	Le
 39399	Treasure of Kings	Charles Gilson		+a	
 36145	No Treason, Vol. VI.: The Constitution of No Authority	Lysander Spooner		q	
 47310	A Treatise on Gunshot Wounds	T. Longmore		hz	
-54016	In Search of Treasure	Horatio Alger		+a	
+54016	In Search of Treasure	Horatio Alger		+aI	
 56236	Treasure of the Seas	James De Mille		+a	
 952	Tom Swift and His Air Glider; Or, Seeking the Platinum Treasure	Victor Appleton		+acx	
 13859	Boy Scouts in Southern Waters; Or, Spaniard's Treasure Chest	G. Harvey Ralphson		+ac	
@@ -889,7 +889,7 @@ lets-read/e7915484-9823-44f1-b5be-83ec4453fc13	Didi and the Colorful Treasure	Le
 39509	The Black Man, the Father of Civilization, Proven by Biblical History	James Morris Webb		h	
 36958	A Child of the Jago	Arthur Morrison			
 54749	Billy To-morrow's Chums	Sarah Pratt Carr		+c	
-14294	New Ideas in India During the Nineteenth Century	John Morrison		h	
+14294	New Ideas in India During the Nineteenth Century	John Morrison		hI	
 43977	The Seven Darlings	Gouverneur Morris		+l	
 38011	The Epic of Hades, in Three Books	Lewis Morris		fov	
 39466	Reading the Weather	T. Morris Longstreth		!s	

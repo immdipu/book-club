@@ -51,7 +51,7 @@ lets-read/817a35bb-1e0a-4008-9e5f-82e8a052a749	Under My Bed	Let’s Read		+A		ht
 6006	Under the Storm	Charlotte M. Yonge		+h	
 43818	The Story of Opal: The Journal of an Understanding Heart	Opal Stanley Whiteley		+!bn	
 48390	Social England under the Regency, Vol. 1 (of 2)	John Ashton		h	6
-49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bh	
+49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bhI	
 1362	Tom Swift and His Undersea Search; Or, the Treasure on the Floor of the Atlantic	Victor Appleton		+ac	
 51030	Secret Service Under Pitt	William J. Fitz-Patrick		hz	
 44464	Under One Sceptre, or Mortimer's Mission: The Story of the Lord of the Marches	Emily Sarah Holt		h	
@@ -66,7 +66,7 @@ lets-read/817a35bb-1e0a-4008-9e5f-82e8a052a749	Under My Bed	Let’s Read		+A		ht
 43265	Under Wolfe's Flag; or, The Fight for the Canadas	Rowland Walker		ah	
 6331	The Pillars of the House; Or, Under Wode, Under Rode, Vol. 1 (of 2)	Charlotte M. Yonge			
 48334	Ireland under the Tudors, with a Succinct Account of the Earlier History. Vol. 2 (of 3)	Richard Bagwell		h	
-2828	Under the Deodars	Rudyard Kipling		+y	
+2828	Under the Deodars	Rudyard Kipling		+Iy	
 38691	Down Under with the Prince	Everard Cotes		ht	3
 78000	Plutarch's essays and miscellanies, Vol. 5 (of 5): Comprising all his works collected under the title of…	Plutarch			
 39144	Under Four Administrations, from Cleveland to Taft	Oscar S. Straus		bh	
@@ -80,7 +80,7 @@ lets-read/817a35bb-1e0a-4008-9e5f-82e8a052a749	Under My Bed	Let’s Read		+A		ht
 45011	The logs of the Serapis--Alliance--Ariel, under the command of John Paul Jones, 1779-1780			hz	5
 20233	Modern Atheism under its forms of Pantheism, Materialism, Secularism, Development, and Natural Laws	James Buchanan		qr	
 35501	The Condition of Catholics Under James I.	John Gerard		bh	
-46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		h	
+46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		hI	
 14510	Ireland Under Coercion: The Diary of an American (1 of 2)	William Henry Hurlbert		bht	
 22458	The Swedish Revolution Under Gustavus Vasa	Paul Barron Watson		bh	
 48009	Under the Law	Edwina Stanton Babcock		+!	

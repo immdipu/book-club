@@ -144,7 +144,7 @@
 36145	No Treason, Vol. VI.: The Constitution of No Authority	Lysander Spooner		q	
 49704	Protection from fire and thieves: Including the construction of locks, safes, strong-rooms, and fireproof…	George Hayter Chubb			7
 70956	Clerambault: Histoire d'une conscience libre pendant la guerre	Romain Rolland	fr		
-41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr	
+41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		Iqr	
 15966	A Voyage of Consolation	Sara Jeannette Duncan			
 33367	Mentone, Cairo, and Corfu	Constance Fenimore Woolson		t	16
 38716	Slavery and the Constitution	William I. Bowditch		hqr	

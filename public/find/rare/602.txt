@@ -72,7 +72,7 @@ lets-read/b2b6edcc-df44-4d22-9b9e-0e8d89d964d0	Help Each Other	Let’s Read		+A	
 77576	The writings of the Apostolic Fathers	Pope Clement I and others			
 40175	Physics	Willis E. Tower and others		!s	15
 2940	Evolution and Ethics, and Other Essays	Thomas Henry Huxley		q	
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
 56625	Songs of the West	S. Baring-Gould and others		+j	25
 34271	Is Polite Society Polite? and Other Essays	Julia Ward Howe			
 3810	The Man-Eaters of Tsavo, and Other East African Adventures	J. H. Patterson		ah	
@@ -93,7 +93,7 @@ lets-read/b2b6edcc-df44-4d22-9b9e-0e8d89d964d0	Help Each Other	Let’s Read		+A	
 37381	Snowdrop & Other Tales	Jacob Grimm and Wilhelm Grimm		+fvy	3
 39421	Mount Everest, the Reconnaissance, 1921	Charles Howard-Bury and others		!ht	8
 294	The Captain of the Polestar, and Other Tales	Arthur Conan Doyle		ay	
-54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy	
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fIvwy	
 72233	The Cambridge natural history, Vol. 04 (of 10)	Geoffrey Smith and others		!ns	28
 23234	Semiramis, and Other Plays	Olive Tilford Dargan		+!d	
 46944	The Golden Maiden, and other folk tales and fairy stories told in Armenia	A. G. Seklemian		fvy	
@@ -110,7 +110,7 @@ lets-read/b2b6edcc-df44-4d22-9b9e-0e8d89d964d0	Help Each Other	Let’s Read		+A	
 71772	Origins of the 'Forty-five: and other papers relating to that rising			h	
 26333	Maurine and Other Poems	Ella Wheeler Wilcox		+o	
 43751	James's Account of S. H. Long's Expedition, 1819-1820, part 1	Edwin James and others		ht	
-2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+y	
+2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+Iy	
 22569	The Listeners and Other Poems	Walter De la Mare		o	
 18603	What Social Classes Owe to Each Other	William Graham Sumner		i	
 36865	Responsibilities, and other poems	W. B. Yeats		+o	
@@ -250,7 +250,7 @@ lets-read/b2b6edcc-df44-4d22-9b9e-0e8d89d964d0	Help Each Other	Let’s Read		+A	
 33902	1914, and Other Poems	Rupert Brooke		+o	
 12413	Among the Millet and Other Poems	Archibald Lampman		o	
 37129	Reminiscences of Anton Chekhov	Maksim Gorky and others		!b	
-34757	Mashi, and Other Stories	Rabindranath Tagore		+y	
+34757	Mashi, and Other Stories	Rabindranath Tagore		+Iy	
 72365	At home in the Smokies: a history handbook for Great Smoky Mountains National Park, North Carolina and…	United States. National Park Service and others		!h	22
 48399	Kingless Folk, and Other Addresses on Bible Animals	John Adams		nr	
 53861	The Apple-Tree Table, and Other Sketches	Herman Melville		!y	
@@ -560,7 +560,7 @@ lets-read/b2b6edcc-df44-4d22-9b9e-0e8d89d964d0	Help Each Other	Let’s Read		+A	
 11871	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 549 (Supplementary number)			ftv	
 47668	De Vliegende Kogel	Jan Rinke	nl	+cou	
 62578	Dhoula Bel: Ein Rosenkreuzer-Roman	Paschal Beverly Randolph	de	fv	
-5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a	
+5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+aI	
 49666	Pietar Patelin eli Sukkela asianajaja: Ilveilys kolmessa näytöksessä		fi	du	
 51512	Laukkuryssä: Laulunsekainen ilveily yhdessä näytöksessä	Aleksanteri Rahkonen	fi	du	
 47401	Sodan uhatessa: Ilveilys yhdessä näytöksessä	Theodolinda Hahnsson	fi	du	

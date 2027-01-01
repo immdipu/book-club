@@ -165,7 +165,7 @@ lets-read/3884675a-752d-4739-bebc-37edb3136e1f	Bhukhali and the Special Guest	Le
 11266	Sonnets by the Nawab Nizamat Jung Bahadur	Nizamat Jung		o	
 41216	Sonnets of a Budding Bard	Nixon Waterman		+ou	
 27191	Sonnets. Volume 8	William Shakespeare	fr	o	
-4547	The Story of Sonny Sahib	Sara Jeannette Duncan		h	
+4547	The Story of Sonny Sahib	Sara Jeannette Duncan		hI	
 36051	Colors of Life: Poems and Songs and Sonnets	Max Eastman		!o	
 76455	Sonnenländer	Walter Rummel	de	t	9
 30798	Sonny	Rick Raphael		+!xy	
@@ -190,7 +190,7 @@ lets-read/3884675a-752d-4739-bebc-37edb3136e1f	Bhukhali and the Special Guest	Le
 77923	Very good, Jeeves	P. G. Wodehouse		!	
 46802	The Biotic Associations of Cockroaches	Louis M. Roth and Edwin R. Willis		s	3
 16433	The Gay Cockade	Temple Bailey		+l	
-46803	Diary of Richard Cocks, Volume 1	Richard Cocks		bh	
+46803	Diary of Richard Cocks, Volume 1	Richard Cocks		bhI	
 44263	500 of the Best Cockney War Stories			+ehuz	3
 31855	Encyclopaedia Britannica, 11th Edition, "Cockaigne" to "Columbus, Christopher"				3
 21685	The Cockatoo's Story	George Cupples		+c	
@@ -200,7 +200,7 @@ lets-read/3884675a-752d-4739-bebc-37edb3136e1f	Bhukhali and the Special Guest	Le
 40126	The Cock and Anchor	Joseph Sheridan Le Fanu		h	2
 56076	Travels in Southern Europe and the Levant, 1810-1817	C. R. Cockerell		hjt	
 54614	The Land of Cockayne: A Novel	Matilde Serao			
-48012	Diary of Richard Cocks, Volume 2	Richard Cocks		bh	
+48012	Diary of Richard Cocks, Volume 2	Richard Cocks		bhI	
 37636	Charles Lewis Cocke, Founder of Hollins College	William Robert Lee Smith		bh	
 41598	Bypaths in Dixie: Folk Tales of the South	Sarah Johnson Cocke		+cfuv	
 29980	The cock, the mouse, and the little red hen: an old tale retold	Félicité Lefèvre		+cfv	2

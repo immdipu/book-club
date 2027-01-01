@@ -209,7 +209,7 @@ lets-read/1cfb9350-48f6-4879-99ba-aee679cfe5f8	Putu and Gutu	Let’s Read		+A		h
 22969	Exposição Amadeo de Souza Cardoso - Liga Naval de Lisboa	José de Almada Negreiros	pt	!j	
 10655	Autobiography of Sir George Biddell Airy	George Biddell Airy		bms	
 73272	Books and bidders: The adventures of a bibliophile	A. S. W. Rosenbach		b	19
-11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hz	
+11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hIz	
 51797	To the Highest Bidder	Florence Morse Kingsley		+	
 42057	Bill Biddon, Trapper; or, Life in the Northwest	Edward Sylvester Ellis		a	
 33323	Small gardens, and how to make the most of them	Violet Purton Biddle		n	

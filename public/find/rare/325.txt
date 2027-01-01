@@ -9,7 +9,7 @@ lets-read/ec5b8934-fd9e-424e-abc0-8aecdf674c81	I Can See Clearly	Let’s Read		+
 39051	Ralph in the Switch Tower; Or, Clearing the Track	Allen Chapman		+a	
 36174	French Classics	William Cleaver Wilkinson			
 8132	Life in the Clearings versus the Bush	Susanna Moodie		bht	
-36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hqr	
+36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hIqr	
 36659	Magic: In which are given clear and concise explanations of all the well-known illusions as well as many new…	Ellis Stanyon			
 48937	The Wiving of Lance Cleaverage	Alice MacGowan		l	
 46794	The Pioneer Boys of the Ohio; or, Clearing the Wilderness	St. George Rathborne		ach	
@@ -55,8 +55,6 @@ lets-read/ec5b8934-fd9e-424e-abc0-8aecdf674c81	I Can See Clearly	Let’s Read		+
 18047	Dio's Rome, Volume 1	Cassius Dio Cocceianus		h	
 6989	Ancient Rome : from the earliest times down to 476 A. D.	Robert F. Pennell		h	
 45489	Stories of Old Greece and Rome	Emilie K. Baker		fv	2
-48664	The Works of the Emperor Julian, Vol. 1	Emperor of Rome Julian		bhqr	
-48768	The Works of the Emperor Julian, Vol. 2	Emperor of Rome Julian		hq	
 22274	Julia And Her Romeo: A Chronicle Of Castle Barfield	David Christie Murray		l	
 73751	The archæology of Rome, Part 7: The Flavian amphitheatre, commonly called the Colosseum	John Henry Parker		hj	4
 38547	Römerinnen: Zwei Novellen	Stendhal	de		
@@ -107,7 +105,6 @@ lets-read/ec5b8934-fd9e-424e-abc0-8aecdf674c81	I Can See Clearly	Let’s Read		+
 47222	Quintus Claudius: A Romance of Imperial Rome. Volume 2	Ernst Eckstein		h	
 60933	The Empresses of Rome	Joseph McCabe		h	
 10701	The History of Rome, Book I	Theodor Mommsen		h	
-66595	Monumentum Ancyranum: The Deeds of Augustus	Emperor of Rome Augustus		bh	
 11256	Social life at Rome in the Age of Cicero	W. Warde Fowler		h	
 49831	Two Pilgrims' Progress; from fair Florence, to the eternal city of Rome	Joseph Pennell and Elizabeth Robins Pennell		at	4
 69593	The history of the Jews: From the war with Rome to the present time	H. C. Adams		h	
@@ -138,7 +135,6 @@ lets-read/ec5b8934-fd9e-424e-abc0-8aecdf674c81	I Can See Clearly	Let’s Read		+
 35910	Jovinian: A Story of the Early Days of Papal Rome	William Henry Giles Kingston		h	2
 27062	Romeo i Julia	William Shakespeare	pl	d	
 33484	Valeria, the Martyr of the Catacombs: A Tale of Early Christian Life in Rome	W. H. Withrow		h	2
-76130	Marc. Aurel. Antoninus elmélkedései	Emperor of Rome Marcus Aurelius	hu	q	
 5847	The Heart of Rome: A Tale of the "Lost Water"	F. Marion Crawford			
 49923	The Mentor: Among the Ruins of Rome, Vol. 1, Num. 46, Serial No. 46	George Willis Botsford		hjt	
 68741	Ancient Rome in the English novel: a study in English historical fiction	Randolph Faries		h	
@@ -258,7 +254,7 @@ lets-read/ec5b8934-fd9e-424e-abc0-8aecdf674c81	I Can See Clearly	Let’s Read		+
 61881	Kotipoluilta I: Pieniä kertoelmia	Emil Lassinen	fi	cy	
 61882	Kotipoluilta II: Pieniä kertoelmia	Emil Lassinen	fi	y	
 28557	The Panjandrum Picture Book	Randolph Caldecott		co	4
-24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		h	11
+24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		hI	11
 18417	The Great Panjandrum Himself	Samuel Foote		cu	
 16439	Apicii librorum X qui dicuntur De re coquinaria quae extant	Apicius	la	hk	
 5423	L'homme Qui Rit	Victor Hugo	fr	+	
@@ -472,8 +468,8 @@ lets-read/ec5b8934-fd9e-424e-abc0-8aecdf674c81	I Can See Clearly	Let’s Read		+
 62943	Riesele: Geschichte eines kleinen Pferdes	Nikolaus Schwarzkopf	de	!c	
 42590	Dans l'extrême Far West: Aventures d'un émigrant dans la Colombie anglaise	R. Byron Johnson	fr	aht	9
 53599	L'extraordinaire aventure d'Achmet Pacha Djemaleddine, pirate, amiral, grand d'Espagne et marquis	Claude Farrère	fr	!ah	
-51383	Cawnpore	George Otto Trevelyan		hz	
-68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ah	
+51383	Cawnpore	George Otto Trevelyan		hIz	
+68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ahI	
 29507	Reisbrieven uit Afrika en Azië	Aletta H. Jacobs	nl	t	7
 51827	Die Moral des Hotels: Tischgespräche	Paul Vehling	de	q	
 39070	The Sun changes its position in space	August Tischner		hs	2

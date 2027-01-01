@@ -13,7 +13,7 @@
 50115	Struggles and Triumphs: or, Forty Years' Recollections of P. T. Barnum	P. T. Barnum		b	9
 65974	Carry On, Jeeves	P. G. Wodehouse		+!u	
 34400	Napoleon's Marshals	R. P. Dunn-Pattison		bhz	3
-28117	India, Its Life and Thought	John P. Jones		hr	
+28117	India, Its Life and Thought	John P. Jones		hIr	
 56375	Sir P.S.: His Astrophel and Stella	Philip Sidney		o	
 22793	The Standard Oratorios: Their Stories, Their Music, And Their Composers	George P. Upton		hj	
 25648	The Peterkin Papers	Lucretia P. Hale		+cuy	3
@@ -79,7 +79,7 @@
 73233	The haunter of the dark	H. P. Lovecraft		wxy	
 54964	The Desert Mounted Corps	R. M. P. Preston		!hz	
 63380	Proverbes sur les femmes, l'amitié, l'amour et le mariage	P.-M. Quitard	fr	u	
-6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		frtv	
+6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		fIrtv	
 45860	The 116th Battalion in France	E. P. S. Allen		!hz	12
 15191	The Commercial Products of the Vegetable Kingdom	P. L. Simmonds		is	
 7423	Mike	P. G. Wodehouse		+!c	
@@ -114,7 +114,7 @@
 15810	The Age of Erasmus	P. S. Allen		bh	
 8190	A Wodehouse Miscellany: Articles & Stories	P. G. Wodehouse		+!uy	
 68553	The festival	H. P. Lovecraft		wxy	
-41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl	
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahIl	
 26797	Something Else Again	Franklin P. Adams		!ou	
 444	System of Economical Contradictions; Or, The Philosophy of Misery	P.-J. Proudhon		iq	
 30347	Adventures in the Philippine Islands	Paul P. de La Gironière		abht	3
@@ -147,7 +147,7 @@
 14315	Old English Sports, Pastimes and Customs	P. H. Ditchfield		h	3
 70478	The silver key	H. P. Lovecraft		xy	
 73203	History of the Moorish Empire in Europe, Vol. 1 (of 3)	S. P. Scott		h	
-27270	India's Problem, Krishna or Christ	John P. Jones		hr	
+27270	India's Problem, Krishna or Christ	John P. Jones		hIr	
 34298	The Poetical Works of Sir Edward Bulwer Lytton, Bart. M.P.	Edward Bulwer Lytton Lytton		o	
 44285	Histoire de la prostitution chez tous les peuples du monde depuis l'antiquité la plus reculée jusqu'à nos…	P. L. Jacob	fr	h	
 45024	A Boy Trooper with Sheridan	Stanton P. Allen		abhz	5
@@ -212,9 +212,9 @@
 29560	M. P.'s in Session: From Mr. Punch's Parliamentary Portrait Gallery	Harry Furniss		+dhju	8
 6804	General History for Colleges and High Schools	P. V. N. Myers		h	
 65520	The Sunny Side of the Street	Marshall P. Wilder		bu	3
-36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hqr	
+36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hIqr	
 45795	A Christmas Gift to the American Home and the Youth of America	N. P. Gravengaard		r	
-40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		h	
+40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		hI	
 52587	Pax mundi: A concise account of the progress of the movement for peace by means of arbitration…	K. P. Arnoldson		hq	
 62553	Het eiland Seran en zijne bewoners	F. J. P. Sachse	nl	h	3
 49718	The Desultory Man	G. P. R. James			
@@ -240,7 +240,7 @@
 47919	Recueil de chansons en patois de la Bresse	P.-C. de La Gelière	fr	jo	
 16463	In the Shadow of Death	P. H. Kritzinger and R. D. Mc Donald		bhz	
 37502	Climbing in The British Isles, Vol. 2 - Wales and Ireland	W. P. Haskett Smith and Henry Chichester Hart		t	6
-13300	The Doctrine and Practice of Yoga	A. P. Mukerji		qr	
+13300	The Doctrine and Practice of Yoga	A. P. Mukerji		Iqr	
 7298	William Tell Told Again	P. G. Wodehouse		+!cfuv	
 6980	Tales of St. Austin's	P. G. Wodehouse		+!uy	
 44254	Richelieu: A Tale of France, v. 3/3	G. P. R. James		h	
@@ -449,7 +449,7 @@
 40558	Huntley: A Mason Family Country House	Tony P. Wrenn		hj	4
 48263	Life of Isaac Mason as a Slave	Isaac Mason		bh	
 8146	Victor Roy, a Masonic Poem	Harriet Annie Wilkins		o	
-10755	The Broken Road	A. E. W. Mason		+h	
+10755	The Broken Road	A. E. W. Mason		+hI	
 40572	The Flying Bo'sun: A Mystery of the Sea	Arthur Mason		a	
 67405	Woman in the golden ages	Amelia Gere Mason		h	2
 75944	The Royal Exchange: a note on the occasion of the bicentenary of the Royal Exchange Assurance	A. E. W. Mason		hi	3
@@ -491,14 +491,6 @@
 60322	The Missing Pocket-Book; Or, Tom Mason's Luck	Harry Castlemon		+ac	
 71813	The long question	David Mason		+!x	
 69450	An episode in the doings of the dualized	Eveleen Laura Mason			
-16295	The Vedanta-Sutras with the Commentary by Sankaracarya			qr	
-7297	The Vedanta-Sutras with the Commentary by Ramanuja			qr	
-48486	Duality of Voice	Emil Sutro		ps	
-24990	Thirteen Chapters of American History	Theodore Sutro		hj	
-64622	Vajra-chhediká, the "Kin Kong King," or Diamond Sútra			qr	
-50099	Mollentrave on Women: A comedy in three acts	Alfred Sutro		+du	
-14519	Five Little Plays	Alfred Sutro		+d	
-17015	Mor i Sutre	Hjalmar Bergman	sv	+	
 26572	Chips from a German Workshop, Volume 3	F. Max Müller		f	
 32856	Lectures on the Science of Language	F. Max Müller			
 51389	The German Classics from the Fourth to the Nineteenth Century, Vol. 1 (of 2)	F. Max Müller	de	o	
@@ -511,7 +503,7 @@
 41287	Geschiedenis der Noordsche Compagnie	Samuel Muller	nl	h	
 34010	The History and Antiquities of the Doric Race, Vol. 2 of 2	Karl Otfried Müller		h	2
 24315	The Silesian Horseherd - Questions of the Hour	F. Max Müller		qr	
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 22148	A Narrative of some of the Lord's Dealings with George Müller. Part 3	George Müller		bhr	
 6475	Facts and Arguments for Darwin	Fritz Müller		s	
 30192	Chips from a German Workshop, Volume 4	F. Max Müller		f	
@@ -637,6 +629,12 @@
 78242	Le donne di Nerone: romanzo	Luigi Capranica	it		
 54135	Whist; or, Bumblepuppy? Thirteen Lectures Addressed to Children	John Petch Hewby		c	
 54145	The Decline and Fall of Whist: An Old Fashioned View of New Fangled Play	John Petch Hewby		u	
+48486	Duality of Voice	Emil Sutro		ps	
+24990	Thirteen Chapters of American History	Theodore Sutro		hj	
+64622	Vajra-chhediká, the "Kin Kong King," or Diamond Sútra			qr	
+50099	Mollentrave on Women: A comedy in three acts	Alfred Sutro		+du	
+14519	Five Little Plays	Alfred Sutro		+d	
+17015	Mor i Sutre	Hjalmar Bergman	sv	+	
 47480	Della storia d'Italia dalle origini fino ai nostri giorni, sommario. v. 2	Cesare Balbo	it	!h	
 19808	Della storia d'Italia dalle origini fino ai nostri giorni, sommario. v. 1	Cesare Balbo	it	h	
 69172	Über die Entstehung der Arten im Thier- und Pflanzen-Reich durch natürliche Züchtung	Charles Darwin	de	hs	

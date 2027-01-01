@@ -462,7 +462,7 @@
 9817	Peter Ibbetson	George Du Maurier			
 50457	The Luzumiyat of Abu'l-Ala	Abu al-Ala al-Maarri		oq	
 13086	The Diwan of Abu'l-Ala	Abu al-Ala al-Maarri		!oq	
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 70770	Abu-Seif: Äventyrsroman från Röda Havet och Mekka	Karl May	sv	+a	
 5754	Lysbeth, a Tale of the Dutch	H. Rider Haggard		h	
 44165	Soldier Rigdale: How He Sailed in the Mayflower and How He Served Miles Standish	Beulah Marie Dix		!ach	

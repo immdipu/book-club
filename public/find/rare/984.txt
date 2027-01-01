@@ -68,8 +68,8 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 53289	The Restless Sex	Robert W. Chambers			
 25623	Barbarians	Robert W. Chambers		+hz	
 434	The Circular Staircase	Mary Roberts Rinehart		+!e	
-19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		n	9
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
+19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		In	9
+16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhIz	6
 21330	Robert Burns	John Campbell Shairp		bo	
 51897	The Poetry of Science; or, Studies of the Physical Phenomena of Nature	Robert Hunt		qs	
 30527	The Works of Robert Louis Stevenson - Swanston Edition, Vol. 02	Robert Louis Stevenson		t	
@@ -87,7 +87,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 30208	The Ghosts, and Other Lectures	Robert Green Ingersoll		qr	
 33854	Ask a Foolish Question	Robert Sheckley		!qx	
 622	The Letters of Robert Louis Stevenson — Volume 1	Robert Louis Stevenson		b	
-54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhz	
+54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhIz	
 426	Tales and Fantasies	Robert Louis Stevenson		y	
 322	St. Ives: Being the Adventures of a French Prisoner in England	Robert Louis Stevenson		ahl	
 36172	Geschwister Tanner	Robert Walser	de		
@@ -198,7 +198,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 38809	The Works of Robert G. Ingersoll, Vol. 09 (of 12)	Robert Green Ingersoll		h	
 382	Edinburgh: Picturesque Notes	Robert Louis Stevenson		t	
 52842	Japonette	Robert W. Chambers		+	2
-53424	The Life of Robert, Lord Clive, Vol. 1 (of 3)	John Malcolm		bh	
+53424	The Life of Robert, Lord Clive, Vol. 1 (of 3)	John Malcolm		bhI	
 380	Weir of Hermiston: An Unfinished Romance	Robert Louis Stevenson		h	
 46791	A Select Collection of Old English Plays, Volume 12	Robert Dodsley		+d	
 47422	A Defence of Virginia	Robert Lewis Dabney		h	
@@ -289,7 +289,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 43703	The Business of Life	Robert W. Chambers		+l	2
 75990	Robert's rules of order revised: for deliberative assemblies	Henry M. Robert			
 6841	Mosaics of Grecian History	Marcius Willson and Robert Pierpont Wilson		h	
-13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		ht	
+13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		hIt	
 43466	Not Guilty: A Defence of the Bottom Dog	Robert Blatchford		q	
 48986	Around the Camp-fire	Charles G. D. Roberts		a	2
 46622	Sheppard Lee, Written by Himself. Vol. 2 (of 2)	Robert Montgomery Bird			
@@ -428,7 +428,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 9813	Santo Domingo: A Country with a Future	Otto Schoenrich		h	
 18160	In the World War	Ottokar Theobald Otto Maria Czernin von und zu Chudenitz		bhz	
 31794	Naturalism and Religion	Rudolf Otto		qr	
-50346	Women of India	Otto Rothfield		h	
+50346	Women of India	Otto Rothfield		hI	
 73599	Kurzgefaßte Symbolik der Freimaurerei.	Otto Henne am Rhyn	de	qr	
 55914	Deutsche Humoristen, 8. Band (von 8)	Otto Julius Bierbaum and others	de	+uy	3
 44234	Ypres 1914: An Official Account Published by Order of the German General Staff	Otto Schwink		hz	
@@ -438,7 +438,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 20965	Die Kugel	Otto Zur Linde	de	+oq	
 25815	A New Voyage Round the World, in the years 1823, 24, 25, and 26, Vol. 2	Otto von Kotzebue		ht	
 53459	Deutsche Humoristen, 7. Band (von 8)	Ottomar Enking and others	de	uy	
-51383	Cawnpore	George Otto Trevelyan		hz	
+51383	Cawnpore	George Otto Trevelyan		hIz	
 29379	The New York Stock Exchange and Public Opinion	Otto H. Kahn		hi	
 75501	Gedichte	Otto Ernst Schmidt	de	+o	
 50821	The Causes of the Successes of the Ottoman Turks	J. Surtees Phillpotts		hz	
@@ -468,9 +468,9 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 47106	Kompendium der Psychiatrie für Studierende und Ärzte	Otto Dornblüth	de	p	
 50293	Das Glück ist immer da! Heitere Geschichten und Plaudereien	Otto Ernst Schmidt	de	uy	
 36382	Der Unterkiefer des Homo Heidelbergensis: Aus den Sanden von Mauer bei Heidelberg	Otto Schoetensack	de	s	3
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	fIrv	
 75660	Uno dei Mille della spedizione garibaldina nel Mezzodì d'Italia: romanzo storico	V. Ottolini	it	h	
-70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	h	12
+70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	hI	12
 69536	La Terre de Feu d'après le Dr Otto Nordenskjöld	Charles Rabot	fr	t	
 57636	Die Technik der Lastenförderung einst und jetzt	Otto Kammerer	de	h	23
 62438	Reife Früchte vom Bierbaum	Otto Julius Bierbaum	de	ou	

@@ -7,7 +7,7 @@
 75973	Ni rey ni roque (1-2 de 4): episodio histórico del reinado de Felipe II, año de 1595	Patricio de la Escosura	es	h	
 75974	Ni rey ni roque (3-4 de 4): episodio histórico del reinado de Felipe II, año de 1595	Patricio de la Escosura	es	h	
 45975	The Little Lame Prince and His Travelling Cloak	Dinah Maria Mulock Craik		cx	2
-54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh	
+54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dhI	
 496	The Little Lame Prince	Dinah Maria Mulock Craik		cf	
 32689	Encyclopaedia Britannica, 11th Edition, "Dinard" to "Dodsworth, Roger"				2
 19734	The Fairy Book	Dinah Maria Mulock Craik		cfv	

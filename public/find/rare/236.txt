@@ -98,7 +98,7 @@ lets-read/78af6455-c264-4fdd-af80-e6c6f607eae8	The First Well	Let’s Read		+A		
 7352	First and Last	Hilaire Belloc		u	
 49103	The First Printed Translations into English of the Great Foreign Classics	William James Harris			
 1236	First Across the Continent	Noah Brooks		ah	
-29984	The History of the First West India Regiment	A. B. Ellis		hz	3
+29984	The History of the First West India Regiment	A. B. Ellis		hIz	3
 36962	My attainment of the Pole: being the record of the expedition that first reached the boreal center, 1907-1909…	Frederick Albert Cook		abht	4
 46869	The Royal Institution: Its Founder and First Professors	Bence Jones		bhs	
 25232	The history of England, from the accession of George III. to the close of Pitt's first administration…	William Hunt		h	
@@ -307,7 +307,7 @@ lets-read/155cb0c3-c13c-4ec7-88b9-e36adade7c26	What Spring Forgot	Let’s Read		
 22194	Spring Street	James Hugh Richardson		+!	
 35242	The Awakening of Spring: A Tragedy of Childhood	Frank Wedekind		d	
 14610	Miss Elliot's Girls: Stories of Beasts, Birds, and Butterflies	Mary Spring Walker		cny	
-54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy	
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fIvwy	
 48371	A Spring Harvest	Geoffrey Bache Smith		!o	
 27484	Journal of a Visit to Constantinople and Some of the Greek Islands in the Spring and Summer of 1833	John Auldjo		t	
 56034	Folklore of Scottish Lochs and Springs	James M. Mackinlay		fhrv	

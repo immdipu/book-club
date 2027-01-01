@@ -31,7 +31,7 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 34426	The Enchanted Barn	Grace Livingston Hill		l	
 27952	The Enchanted Castle: A Book of Fairy Tales from Flowerland			cfv	4
 64043	Enchantress of Venus	Leigh Brackett		+!x	
-57153	Enchanted India	Bozidar Karadordevic		t	
+57153	Enchanted India	Bozidar Karadordevic		It	
 66196	The Enchanted Crusade	Robert W. Krepps		+!ahx	
 58954	The Enchanted Burro	Charles Fletcher Lummis		afvy	
 16889	The Enchanted Canyon	Honoré Morrow		+	
@@ -46,12 +46,12 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 78236	Le Prométhée mal enchaîné	André Gide	fr		
 23750	The Woman Beautiful; or, The Art of Beauty Culture	Helen Follett Jameson			
 22267	A Woman for Mayor: A Novel of To-day	Helen M. Winslow		+	
-1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+ac	
+1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+acI	
 19104	Secret societies and subversive movements	Nesta Helen Webster		!h	
 42868	A thousand ways to please a husband with Bettina's best recipes	Louise Bennett Weaver and Helen Cowles LeCron		+!k	2
 40796	Foods and Household Management: A Textbook of the Household Arts	Helen Kinne and Anna M. Cooley		k	3
 75074	Elementary cryptanalysis	Helen Fouché Gaines			
-17824	Little Black Sambo	Helen Bannerman		c	
+17824	Little Black Sambo	Helen Bannerman		cI	
 50560	A Century of Dishonor	Helen Hunt Jackson		h	
 2802	Ramona	Helen Hunt Jackson		+hl	
 44459	Lee and Longstreet at High Tide: Gettysburg in the Light of the Official Records	Helen Dortch Longstreet		!hz	2
@@ -67,8 +67,8 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 8177	The Esperanto Teacher: A Simple Course for Non-Grammarians	Helen Fryer			
 38596	Notable Women Authors of the Day: Biographical Sketches	Helen C. Black		b	5
 45599	A woman's hardy garden	Helena Rutherfurd Ely		n	5
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
-11162	The Story of Little Black Mingo	Helen Bannerman		+ac	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
+11162	The Story of Little Black Mingo	Helen Bannerman		+acI	
 42009	Glimpses of Three Coasts	Helen Hunt Jackson		t	
 12435	Paginas Sudamericanas	Helen Phipps	es	ht	4
 67162	Helena	Machado de Assis	pt		
@@ -189,7 +189,7 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 56061	In Tamal Land	Helen Bingham		hnt	7
 32312	Janice Day	Helen Beecher Long		+c	
 37355	Pray You, Sir, Whose Daughter?	Helen H. Gardener		+	
-66471	Like Another Helen	Sydney C. Grier		h	
+66471	Like Another Helen	Sydney C. Grier		hI	
 33510	Stories for Helen	Eliza Leslie		cy	
 76648	The infant moralist	Helena Carnegie and Violet Jacob		+co	
 23185	The Glory of Ippling	Helen M. Urban		x	
@@ -264,12 +264,12 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 37318	Helena: Romaani	Arvid Järnefelt	fi		
 22903	The Expedition to Borneo of H.M.S. Dido	Henry Keppel and Rajah of Sarawak James		htz	
 52873	A History of Sarawak under Its Two White Rajahs 1839-1908	S. Baring-Gould and C. A. Bampfylde		h	6
-13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		qr	
+13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		Iqr	
 70688	Rajah Brooke: the Englishman as ruler of an eastern state	Spenser St. John		bh	
-21364	The Rajah of Dah	George Manville Fenn		+a	
-7940	The Native Born; or, the Rajah's People	I. A. R. Wylie		+!h	
-58486	The Rajah's Heir	C. Despard		+h	
-21485	The Young Rajah	William Henry Giles Kingston		ah	
+21364	The Rajah of Dah	George Manville Fenn		+aI	
+7940	The Native Born; or, the Rajah's People	I. A. R. Wylie		+!hI	
+58486	The Rajah's Heir	C. Despard		+hI	
+21485	The Young Rajah	William Henry Giles Kingston		ahI	
 43962	Rajankäyntiä nykyisen kirjallisuutemme suunnista	Juhani Siljo	fi	q	
 67230	Kapinapäällikön pojat: Seikkailuja Etelä-Afrikan rajaseuduilla	Mayne Reid	fi	a	
 58227	Äärimmäiseltä rajalta: Seikkailuromaani	Øvre Richter Frich	fi	ax	
@@ -347,7 +347,7 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 33811	The Pearl of Love; or, Josey's Gift	Madeline Leslie		+cr	
 44694	Pearse's Commercial Directory to Swansea and the Neighbourhood, for 1854	Ebenezer Pearse		h	
 43157	The Swing of the Pendulum	Frances Mary Peard		+	
-69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra			
+69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra		I	
 56470	The Great Pearl Secret	C. N. Williamson and A. M. Williamson		+e	
 43159	Two Studios	Frances Mary Peard		+l	
 64549	My Arctic journal: a year among ice-fields and Eskimos	Josephine Diebitsch Peary		abt	10
@@ -458,7 +458,7 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 78302	France noire (Côte d'Ivoire et Soudan)	Marcel Monnier	fr		5
 74465	Le divorce de Cady: roman	Camille Pert	fr		
 19519	Le divorce du tailleur: Pièce archi-comique en un acte	Ernest Doin	fr	+du	
-45430	Tara: A Mahratta Tale	Meadows Taylor		h	
+45430	Tara: A Mahratta Tale	Meadows Taylor		hI	
 20729	At the Point of the Bayonet: A Tale of the Mahratta War	G. A. Henty		ah	
 39252	The Near East: Dalmatia, Greece and Constantinople	Robert Hichens		t	3
 46624	Dalmatinische Reise	Hermann Bahr	de	+t	
@@ -471,7 +471,7 @@ lets-read/00b45a6a-a67f-47c9-ad86-11f82a7f9966	Enchanted River	Let’s Read		+A	
 67641	Idealia, a Utopian Dream; or, Resthaven	H. Alfarata Chapman Thompson			
 30351	The Cup of Fury: A Novel of Cities and Shipyards	Rupert Hughes		+h	
 60364	The German Fury in Belgium	L. Mokveld		!hz	
-56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan			
+56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan		I	
 27563	Heart's-ease	Phillips Brooks		qr	
 43755	Bashfulness Cured: Ease and Elegance of Manner Quickly Gained				
 9882	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 262, July 7, 1827			o	

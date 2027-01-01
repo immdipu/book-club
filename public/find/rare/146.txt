@@ -187,7 +187,7 @@
 35940	The Golden Galleon	Robert Leighton		ah	
 32930	A Gallant Grenadier: A Tale of the Crimean War	F. S. Brereton		!ah	
 35544	Cabinet Portrait Gallery of British Worthies. Volume I			bh	
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hIz	3
 64743	Plain Sermons, Preached at Archbishop Tenison's Chapel, Regent Street	James Galloway Cowan		r	
 61951	The Raiders of Saturn's Ring	Raymond Z. Gallun		!xz	
 71770	The gallery gods	Murray Leinster		!ey	
@@ -203,7 +203,7 @@
 64812	Eyes That Watch	Raymond Z. Gallun		!x	
 64741	The Ritual Movement	James Galloway Cowan		hr	
 64733	Christian Marriage Indissoluble: A Plain Sermon	James Galloway Cowan		r	
-64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hIr	
 64735	"Bear ye one another's burdens." A Plain Sermon on the Lancashire Distress	James Galloway Cowan		hr	
 74218	Il muto di Gallura: Racconto storico sardo	Enrico Costa	it	h	
 64734	The Cause and Cure of the Cattle Plague: A Plain Sermon	James Galloway Cowan		r	

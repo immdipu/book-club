@@ -65,14 +65,14 @@ lets-read/0a007f7f-ac11-4c48-a0ed-75741f62cf0b	Botse-Botse Wants to Get Married	
 1412	Masterman Ready	Frederick Marryat		+a	
 23138	Diary in America, Series Two	Frederick Marryat		ht	
 31529	Modern marriage and how to bear it	Maud Churton Braby		p	
-12959	Newton Forster	Frederick Marryat		a	
+12959	Newton Forster	Frederick Marryat		aI	
 61143	Some Reflections Upon Marriage.	Mary Astell		q	
 43963	The Principles of Stratigraphical Geology	J. E. Marr		s	
 50535	Blood Atonement and the Origin of Plural Marriage: A Discussion	Joseph Fielding Smith and R. C. Evans		!hr	
 22496	The Settlers in Canada	Frederick Marryat		ah	
 54704	Marriage as a Trade	Cicely Hamilton			
 15466	Victorian Short Stories of Troubled Marriages			y	
-21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		a	
+21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		aI	
 21552	Masterman Ready; Or, The Wreck of the "Pacific"	Frederick Marryat		+ac	
 53482	The Russian Advance	Marr Murray		hz	
 13405	The Travels and Adventures of Monsieur Violet in California, Sonora, and Western Texas	Frederick Marryat		ah	
@@ -173,7 +173,7 @@ lets-read/0a007f7f-ac11-4c48-a0ed-75741f62cf0b	Botse-Botse Wants to Get Married	
 6033	Petty Troubles of Married Life, First Part	Honoré de Balzac		u	
 66959	Der geistliche Tod: Roman.	Emil Marriot	de	+	
 57382	My Chinese Marriage	Mae M. Franking and Katherine Anne Porter		!l	
-69142	Given in Marriage	B. M. Croker		ahl	
+69142	Given in Marriage	B. M. Croker		ahIl	
 71035	The Hampstead mystery: a novel. Volume 3 (of 3)	Florence Marryat		+	
 32920	A Question of Marriage	George de Horne Vaizey		+l	
 21559	The Three Cutters	Frederick Marryat		au	
@@ -483,7 +483,7 @@ lets-read/0a007f7f-ac11-4c48-a0ed-75741f62cf0b	Botse-Botse Wants to Get Married	
 47548	Human Bullets: A Soldier's Story of Port Arthur	Tadayoshi Sakurai		!hz	
 41655	Stephen: A Soldier of the Cross	Florence Morse Kingsley		h	
 52201	Soldiers' Stories of the War			!hz	5
-39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhz	
+39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhIz	
 63218	Lord William Beresford, V.C., Some Memories of a Famous Sportsman, Soldier and Wit	Stuart Menzies		bh	10
 20460	The citizen-soldier: or, Memoirs of a volunteer	John Beatty		bhz	
 47135	The American Jew as Patriot, Soldier and Citizen	Simon Wolf		h	
@@ -517,7 +517,7 @@ lets-read/0a007f7f-ac11-4c48-a0ed-75741f62cf0b	Botse-Botse Wants to Get Married	
 49163	Journal of a Soldier of the Seventy-First, or Glasgow Regiment, Highland Light Infantry, from 1806-1815			bhz	
 34467	In Camp With A Tin Soldier	John Kendrick Bangs		acu	
 58797	David Crockett: scout, small boy, pilgrim, mountaineer, soldier, bear-hunter, and Congressman, defender of the…	Charles Fletcher Allen		bh	
-28537	Soldier Stories	Rudyard Kipling		+hyz	3
+28537	Soldier Stories	Rudyard Kipling		+hIyz	3
 18056	The Tin Soldier	Temple Bailey		+	
 48107	In the Line of Battle: Soldiers' Stories of the War			!hz	
 48297	A Soldier's Daughter, and Other Stories	G. A. Henty		hy	

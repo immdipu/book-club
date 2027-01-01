@@ -12,7 +12,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 33335	Worrying Won't Win	Montague Glass		u	
 59853	A Young Hero; Or, Fighting to Win	Edward Sylvester Ellis		ac	
 33988	To Win the Love He Sought	E. Phillips Oppenheim		+l	
-2124	A Record of Buddhistic Kingdoms	Faxian		hrt	
+2124	A Record of Buddhistic Kingdoms	Faxian		hIrt	
 22680	The Biglow Papers	James Russell Lowell		ou	
 32763	Die Nacht der Erfüllung: Erzählungen	Rabindranath Tagore	de	+y	
 30240	The Big Trip Up Yonder	Kurt Vonnegut		+!uxy	

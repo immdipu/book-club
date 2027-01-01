@@ -334,7 +334,7 @@ lets-read/9fbafbf1-0ff9-447f-a9b0-4e5861069558	Luh Ayu Manik Mas: Defender of th
 35325	Memorandum ácerca das expedições realizadas na Zambesia septentrional durante os annos de 1885 a 1891	Carl Wiese	pt	h	
 58385	The American Apiculturist. Vol. III. No. 6, June 15, 1885			ns	
 46203	Über das Geistige in der Kunst, Insbesondere in der Malerei	Wassily Kandinsky	de	jq	3
-62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fov	
+62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fIov	
 76512	Kandaules: 3-näytöksinen näytelmä	Jalmari Hahl	fi	dfv	
 39665	A History of the Gipsies: with Specimens of the Gipsy Language	Walter Simson		h	
 38587	The Victory At Sea	William Sowden Sims and Burton Jesse Hendrick		hz	
@@ -394,7 +394,7 @@ lets-read/9fbafbf1-0ff9-447f-a9b0-4e5861069558	Luh Ayu Manik Mas: Defender of th
 57128	Magyar titkok: Regény (2. kötet)	Ignácz Nagy	hu		
 57127	Magyar titkok: Regény (1. kötet)	Ignácz Nagy	hu		
 57129	Magyar titkok: Regény (3. kötet)	Ignácz Nagy	hu		2
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 67743	L'Italia nel 1898 (Tumulti e reazione)	Napoleone Colajanni	it	h	
 67563	A slemíl keservei	Ignotus	hu		
 68644	A falu jegyzője (1. kötet): Regény	József Eötvös	hu		

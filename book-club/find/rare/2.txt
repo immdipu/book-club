@@ -22,11 +22,11 @@
 61155	The Three Voyages of Captain Cook Round the World, Vol. III. Being the First of the Second Voyage	James Cook and Georg Forster		ht	
 38033	Vergleichende Betrachtungen über neuere geometrische Forschungen	Felix Klein	de	m	
 47940	Als U-Boots-Kommandant gegen England	Georg-Günther Forstner	de	bhz	
-12959	Newton Forster	Frederick Marryat		a	
+12959	Newton Forster	Frederick Marryat		aI	
 40450	Violet Forster's Lover	Richard Marsh		+	
 68013	Fors Clavigera (Volume 5 of 8)	John Ruskin			
 70181	Fors Clavigera (Volume 6 of 8)	John Ruskin			
-21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		a	
+21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		aI	
 67544	Fors Clavigera (Volume 4 of 8)	John Ruskin			
 49311	Deutsch-Ostafrika: Geographie und Geschichte der Colonie	Brix Förster	de	h	
 49801	Svensk litteraturhistoria	Hjalmar Forsberg and H. H. Henrikz	sv	h	
@@ -48,7 +48,7 @@
 72124	Negerleben in Ostafrika: Ergebnisse einer Ethnologischen Forschungsreise	Karl Weule	de	t	42
 77002	Tiervater Brehm: Seine Forschungsreisen : Ein Gedenkblatt zum 100. Geburtstag	Kurt Floericke	de	bnt	4
 36214	Virginia: A Tragedy, and Other Poems	Marion Forster Gilmore		+do	
-74296	Matka Indiaan	E. M. Forster	fi	!	
+74296	Matka Indiaan	E. M. Forster	fi	!I	
 53050	Tietoja maailman kansoista, heidän tavoista, uskonnoista ja vaiheista	Jaakko Forsman	fi	hr	
 50263	Wäinämöinen: Lyriskt försök i tre akter	Gustaf Anton Brakel	sv	dfv	
 69673	Karl Heinrich	Wilhelm Meyer-Förster	de	+a	11
@@ -85,7 +85,6 @@
 49641	Whole Body Counters	John H. Woodburn and F. W. Lengemann		s	3
 72403	And both were young	Madeleine L'Engle		+!c	
 56286	Tudor school-boy life: the dialogues of Juan Luis Vives	Juan Luis Vives		+dh	
-72368	Jnâna Yoga, Part II: Seven Lectures	Swami Vivekananda		qr	
 7445	Ars Recte Vivendi; Being Essays Contributed to "The Easy Chair"	George William Curtis			
 45653	Morti e viventi	Enrico Panzacchi	it		
 42927	Il diritto di vivere: Dramma in tre atti	Roberto Bracco	it	d	

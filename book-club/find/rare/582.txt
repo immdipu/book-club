@@ -30,7 +30,7 @@
 66877	Mr. Wu	Louise Jordan Miln and others		+	
 71638	The day's play	A. A. Milne		+uy	
 12765	Geordie's Tryst: A Tale of Scottish Life	Janet Milne Rae			
-40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae			
+40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae		I	
 16928	The Romance of a Pro-Consul	James Milne		bh	
 5675	The holiday round	A. A. Milne		+uy	
 60167	Three Plays	A. A. Milne		+d	
@@ -416,7 +416,7 @@
 58719	How the National Association for the Advancement of Colored People Began	Mary White Ovington		h	
 63764	Divine Mercy; or, the temporal advantages of the Sabbath	George Bryan		r	
 77344	On advance of time	George Keyports Brady		!	
-680	The Golden Threshold	Sarojini Naidu		o	
+680	The Golden Threshold	Sarojini Naidu		Io	
 27376	Matkustus Argentinassa ja Uruguayssa: tietoja näiden La Platan tasavaltain oloista	Arno Donner and Ossi Donner	fi	aht	
 50708	Lettres du prince de Metternich à la comtesse de Lieven, 1818-1819	Clemens Wenzel Lothar Metternich	fr	h	
 15896	Five months at Anzac: a narrative of personal experiences of the officer commanding the 4th Field Ambulance…	Joseph Lievesley Beeston		bhz	

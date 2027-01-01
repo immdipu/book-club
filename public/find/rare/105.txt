@@ -189,7 +189,6 @@ lets-read/adce4d0a-b6d4-43bb-89e2-adb63999f0c2	The Baisabi Festival	Let’s Read
 31152	Pleistocene Pocket Gophers From San Josecito Cave, Nuevo Leon, Mexico	Robert J. Russell		s	
 34530	The Infidel; or, the Fall of Mexico. Vol. II.	Robert Montgomery Bird		ahl	
 59490	Girl Scouts in Arizona and New Mexico	Lillian Elizabeth Roy		ac	
-47412	Mein erster Ausflug: Wanderungen in Griechenland	Emperor of Mexico Maximilian	de	bht	
 31141	Four New Pocket Gophers of the Genus Cratogeomys from Jalisco, Mexico	Robert J. Russell		s	
 34326	A New Hylid Frog from Eastern Mexico.	Edward Harrison Taylor		!ns	
 59155	Pueblo Bonito: Chaco Culture National Historic Park, New Mexico	Southwest Parks and Monuments Association		h	
@@ -406,7 +405,7 @@ lets-read/adce4d0a-b6d4-43bb-89e2-adb63999f0c2	The Baisabi Festival	Let’s Read
 56276	The Comical Pilgrim; or, Travels of a Cynick Philosopher...			tu	
 32227	The cynic's rules of conduct	Chester Field		u	
 78238	Leaves from the notebook of a tamed cynic	Reinhold Niebuhr		!	
-34757	Mashi, and Other Stories	Rabindranath Tagore		+y	
+34757	Mashi, and Other Stories	Rabindranath Tagore		+Iy	
 62501	Great Zimbabwe, Mashonaland, Rhodesia	R. N. Hall		h	24
 1431	Trooper Peter Halket of Mashonaland	Olive Schreiner		+	
 13285	Occasional Thoughts in Reference to a Vertuous or Christian life	Damaris Masham		qr	

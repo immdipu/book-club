@@ -191,7 +191,7 @@ lets-read/afc3f51a-3439-427c-b378-4a9512f67c7f	Who do you love, Tuntun?	Let’s 
 4537	Sylvia's Lovers — Complete	Elizabeth Cleghorn Gaskell		h	
 17699	The Evolution of Love	Emil Lucka		pq	
 6784	Love and Intrigue: A Tragedy	Friedrich Schiller		d	
-11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!jor	
+11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!Ijor	
 3829	Love Among the Chickens	P. G. Wodehouse		+!lu	
 9909	Nightmare Abbey	Thomas Love Peacock		uw	
 11934	Primitive Love and Love-Stories	Henry T. Finck			
@@ -235,7 +235,7 @@ lets-read/afc3f51a-3439-427c-b378-4a9512f67c7f	Who do you love, Tuntun?	Let’s 
 26519	To Love	Margaret Peterson		l	
 4344	Marie; a story of Russian love	Aleksandr Sergeevich Pushkin		+hl	
 41701	The Love Affairs of Lord Byron	Francis Henry Gribble		b	
-38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov	
+38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fIov	
 626	The Love of Books: The Philobiblon of Richard de Bury	Richard de Bury		hq	
 71167	Through the gates of the silver key	H. P. Lovecraft and E. Hoffmann Price		!wx	
 43471	They Looked and Loved; Or, Won by Faith	Alex. McVeigh Miller		l	
@@ -305,7 +305,7 @@ lets-read/afc3f51a-3439-427c-b378-4a9512f67c7f	Who do you love, Tuntun?	Let’s 
 73243	The trap	Henry S. Whitehead and H. P. Lovecraft		exy	
 7890	Blind Love	Wilkie Collins		+e	
 55722	Woman and Her Wits: Epigrams on Woman, Love, and Beauty				
-67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		qr	
+67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		Iqr	
 12125	Cupboard Love	W. W. Jacobs		+euy	
 69419	American Indian love lyrics, and other verse, from the songs of the North American Indians			o	
 4957	The Heart's Secret; Or, the Fortunes of a Soldier: a Story of Love and the Low Latitudes.	Maturin M. Ballou		hl	
@@ -367,7 +367,7 @@ lets-read/afc3f51a-3439-427c-b378-4a9512f67c7f	Who do you love, Tuntun?	Let’s 
 41090	At the Sign of the Sword: A Story of Love and War in Belgium	William Le Queux		hl	
 44819	Kathleen's Diamonds; or, She Loved a Handsome Actor	Alex. McVeigh Miller		+l	
 51971	The Love That Prevailed	Frank Frankfort Moore		r	
-5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+lo	
+5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+Ilo	
 57624	In savage Africa: or, The adventures of Frank Baldwin from the Gold Coast to Zanzibar.	Verney Lovett Cameron		ah	8
 4534	Sylvia's Lovers — Volume 1	Elizabeth Cleghorn Gaskell		h	
 73308	Love	Elizabeth Von Arnim		+l	

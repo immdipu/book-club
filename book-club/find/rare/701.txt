@@ -3,7 +3,7 @@
 2067	Beasts, men and gods	Ferdynand Antoni Ossendowski		!aht	
 14610	Miss Elliot's Girls: Stories of Beasts, Birds, and Butterflies	Mary Spring Walker		cny	
 27175	The Bad Child's Book of Beasts	Hilaire Belloc		cou	
-40708	Beast and Man in India	John Lockwood Kipling		fn	8
+40708	Beast and Man in India	John Lockwood Kipling		fIn	8
 292	Beauty and the Beast, and Tales of Home	Bayard Taylor			
 27176	More Beasts (For Worse Children)	Hilaire Belloc		cou	
 13815	The Talking Beasts: A Book of Fable Wisdom			+cfv	

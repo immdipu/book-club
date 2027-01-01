@@ -180,7 +180,7 @@ lets-read/8f62153f-b109-4de4-a0c3-62cd0f6de1bc	Put it Here	Let’s Read		+A		htt
 75203	Chemistry for beginners	Hereward Carrington		!s	
 6368	Here, There and Everywhere	Frederic Hamilton		bt	
 56165	Neither Here Nor There	Oliver Herford		u	
-65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!p	
+65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!Ip	
 78996	Psychology for beginners	Hereward Carrington		!	
 48423	Tales of English Minsters: Hereford	Elizabeth W. Grierson		h	
 18355	Insights and Heresies Pertaining to the Evolution of the Soul	Ammyeetis		qr	
@@ -238,7 +238,7 @@ lets-read/225460bc-50c0-4238-9e70-6d4426967449	The Adventures of Mboza and her R
 40639	The Gentle Shepherd: A Pastoral Comedy	Allan Ramsay		dl	
 39685	Nooks and Corners of Old England	Allan Fea		ht	3
 22716	The Book-Hunter at Home	P. B. M. Allan		!u	18
-13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		ns	
+13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		Ins	
 30577	Told in the Coffee House: Turkish Tales	Cyrus Adler and Allan Ramsay		fvy	
 48383	Histoires grotesques et sérieuses	Edgar Allan Poe	fr	ey	
 45397	A Boy Crusoe; or, The Golden Treasure of the Virgin Islands	Allan Eric		ac	

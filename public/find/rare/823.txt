@@ -163,7 +163,7 @@ lets-read/1d1a635a-3148-4bd3-912f-2aca2c068333	Is That Goma?	Let’s Read		+A		h
 73737	Baseball Joe, champion of the league: Or, The record that was worth while	Lester Chadwick		+!a	
 32693	That Boy of Norcott's	Charles Lever			
 71548	The Navy eternal: which is the Navy-that-Floats, the Navy-that-Flies and the Navy-under-the-Sea	Bartimeus		!ahz	6
-69717	That Eurasian	Aleph Bey			
+69717	That Eurasian	Aleph Bey		I	
 68062	The play that won	Ralph Henry Barbour		+c	
 67206	"All's not Gold that Glitters;" or, The Young Californian	Alice B. Haven		h	
 30471	Betty Gordon in the Land of Oil; Or, The Farm That Was Worth a Fortune	Alice B. Emerson		+ac	

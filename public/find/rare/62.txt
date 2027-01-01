@@ -52,7 +52,7 @@
 62779	The moon hoax: or, A discovery that the moon has a vast population of human beings	Richard Adams Locke		x	
 60119	Isis very much unveiled, being the story of the great Mahatma hoax	Fydell Edmund Garrett		hqr	
 52612	Travels and adventures in South and Central America. First series	Ramón Páez		at	9
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
 56309	Madame Sans-Gêne, Tome 2	Edmond Lepelletier and others	fr	hu	
 42472	Madame Sans-Gêne, Tome 1	Edmond Lepelletier and others	fr	h	
 36972	L'Abbé de l'Épée: sa vie, son apostolat, ses travaux, sa lutte et ses succès	Ferdinand Berthier	fr	bh	

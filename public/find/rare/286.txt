@@ -33,7 +33,7 @@ lets-read/f3c8a73c-225f-4f5a-ba89-1a74b5a88005	Pambaram the Naughty Top	Let’s 
 38727	A Vindication of Natural Diet.	Percy Bysshe Shelley		q	
 4695	Notes to the Complete Poetical Works of Percy Bysshe Shelley	Mary Wollstonecraft Shelley		o	
 69508	Sculptured tombs of Hellas	Percy Gardner		hj	30
-10667	Snake and Sword: A Novel	Percival Christopher Wren			
+10667	Snake and Sword: A Novel	Percival Christopher Wren		I	
 52632	The Third Officer: A Present-day Pirate Story	Percy F. Westerman		!a	
 36951	Jock of the Bushveld	Percy Fitzpatrick		af	5
 32280	Bell's Cathedrals: The Cathedral Church of Wells	Percy Dearmer		hj	9
@@ -181,7 +181,7 @@ lets-read/f3c8a73c-225f-4f5a-ba89-1a74b5a88005	Pambaram the Naughty Top	Let’s 
 61899	The Pirate Submarine	Percy F. Westerman		!a	
 31452	Roy Blakeley in the Haunted Camp	Percy Keese Fitzhugh		+aceu	
 37260	The Outspan: Tales of South Africa	Percy Fitzpatrick		ay	
-11691	Driftwood Spars	Percival Christopher Wren			
+11691	Driftwood Spars	Percival Christopher Wren		I	
 6374	Princess Maritza	Percy James Brebner		+al	
 57798	'Midst Arctic Perils: A Thrilling Story of Adventure in the Polar Regions	Percy F. Westerman		!a	
 72199	Westy Martin in the Rockies	Percy Keese Fitzhugh		+ac	
@@ -440,7 +440,7 @@ lets-read/f3c8a73c-225f-4f5a-ba89-1a74b5a88005	Pambaram the Naughty Top	Let’s 
 3767	The Man Who Kept His Money in a Box	Anthony Trollope		y	
 68651	Bismarck: some secret pages of his history (Vol. 1 of 3). Being a diary kept by Dr. Moritz Busch during…	Moritz Busch		bh	
 73568	Bismarck: some secret pages of his history (Vol. 3 of 3). Being a diary kept by Dr. Moritz Busch during…	Moritz Busch		bh	
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhIz	
 22000	Kept in the Dark	Anthony Trollope		+	
 75872	Journal of the Waterloo campaign, vol. 1 (of 2): kept throughout the campaign of 1815	Cavalié Mercer		bhz	
 75873	Journal of the Waterloo campaign, vol. 2 (of 2): kept throughout the campaign of 1815	Cavalié Mercer		bhz	

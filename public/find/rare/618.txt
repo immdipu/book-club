@@ -6,7 +6,7 @@
 40311	China and Pottery Marks			j	
 46559	Travels in the Central Parts of Indo-China (Siam), Cambodia, and Laos (Vol. 1 of 2)	Henri Mouhot		ht	14
 60047	Wandering in Northern China			!t	15
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
 54635	My Life in China and America	Wing Yung		bh	
 16500	More Translations from the Chinese			!o	
 28729	Travels in China, Containing Descriptions, Observations, and Comparisons, Made and Collected in the Course of…	John Barrow		ht	2
@@ -176,7 +176,7 @@
 75089	Gleanings from Chinese folklore	Nellie Naomi Russell		fv	
 64283	Mein kleiner Chinese: Ein China-Roman	Alma M. Karlin	de		
 65088	De Chineesche Filosofie, Toegelicht voor niet-Sinologen, 2. Lao Tsz'	Henri Borel	nl	qr	
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 41379	Reisherinneringen uit Korea en China	A. von Schmidt auf Altenstadt	nl	t	
 78953	China: a geographical reader	Harry Alverson Franck		!	19
 70852	The Chinese lantern: A play	Laurence Housman		+!d	

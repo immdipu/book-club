@@ -57,7 +57,7 @@
 58933	Early Voyages to Terra Australis, Now Called Australia:	Richard Henry Major		ht	
 36016	The Prussian Terror	Alexandre Dumas		h	
 41827	Dick Merriwell Abroad; Or, The Ban of the Terrible Ten	Burt L. Standish		+a	
-36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		nt	3
+36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		Int	3
 48049	Ellen Terry and Her Sisters	T. Edgar Pemberton		bdh	4
 39166	The White Terror and The Red: A Novel of Revolutionary Russia	Abraham Cahan		hz	
 56100	Ten years of missionary work among the Indians at Skokomish, Washington Territory, 1874-1884	Myron Eells		hr	
@@ -86,7 +86,7 @@
 1456	An Episode under the Terror	Honoré de Balzac		h	
 5073	The War Terror	Arthur B. Reeve		e	
 76221	De Paris à Pékin par terre: Sibérie-Mongolie	Victor Meignan	fr	t	4
-18970	Caves of Terror	Talbot Mundy		a	
+18970	Caves of Terror	Talbot Mundy		aI	
 33754	Terry's Trials and Triumphs	J. Macdonald Oxley		h	
 37943	The great Pike's Peak rush: or, Terry in the new gold fields	Edwin L. Sabin		+ah	
 56445	The Mania of the Nations on the Planet Mars and its Terrific Consequences	James Howard Calisch		ux	

@@ -171,7 +171,7 @@
 58544	Richard Lejonhjerta i historien och poesin: Akademisk afhandling	Carl Gustaf Estlander	sv	ho	
 62623	Afrikanska reseminnen: äfventyr och intryck från en utflykt till de svartes verldsdel	Georg Edvard von Alfthan	sv	at	
 12119	Krigskorrespondenter och andra lögnare	Sigge Strömberg	sv	u	
-60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
+60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fIov	
 63472	Den Lilla Swenska och Finska Tolken = Ruottalainen ja Suomalainen Kielikirja		fi		
 15761	Om utvandringen, dess betydelse och orsaker	Knut Wicksell	sv	hi	
 18447	Bland ödebygder och skär: Berättelser från Finland	Ina Lange	sv	+y	
@@ -179,7 +179,7 @@
 57622	Från vargtider och vallpojksår: En samling minnen från forna dagars Östra Nyland	Josefina Bengts	sv	bh	
 65016	Revolutionärer och emigranter	Alma Söderhjelm	sv	h	
 54338	Q-Ships and Their Story	E. Keble Chatterton		hz	6
-54561	The Old East Indiamen	E. Keble Chatterton		ahz	9
+54561	The Old East Indiamen	E. Keble Chatterton		ahIz	9
 73464	Sailing ships: the story of their development from the earliest times to the present day	E. Keble Chatterton		h	14
 60226	Ships & Ways of Other Days	E. Keble Chatterton		ah	7
 4272	The Christian Year	John Keble		or	

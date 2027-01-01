@@ -658,13 +658,11 @@ lets-read/e8086c85-633d-4371-bb25-16c4988e916e	The Healer	Let’s Read		+A		http
 55012	Dred: A Tale of the Great Dismal Swamp	Harriet Beecher Stowe		h	
 46329	The Swamp Doctor's Adventures in The South-West	John S. Robb		au	19
 48459	The Motor Boat Club in Florida; or, Laying the Ghost of Alligator Swamp	H. Irving Hancock		+a	
-7377	Five Lectures on Reincarnation	Swami Abhedananda		qr	
 21306	Dick o' the Fens: A Tale of the Great East Swamp	George Manville Fenn		+a	
-41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr	
+41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		Iqr	
 44651	With the Swamp Fox: A Story of General Marion's Young Spies	James Otis		ahz	
 55021	Through Swamp and Glade: A Tale of the Seminole War	Kirk Munroe		ch	
 27612	Christmas Eve at Swamp's End	Norman Duncan			
-72368	Jnâna Yoga, Part II: Seven Lectures	Swami Vivekananda		qr	
 48251	The Boy Scouts Down in Dixie; or, The Strange Secret of Alligator Swamp	Herbert Carter		ac	
 47553	Bobby Blake on a Plantation; Or, Lost in the Great Swamp	Frank A. Warner		ac	
 55402	Our Fellows; Or, Skirmishes with the Swamp Dragoons	Harry Castlemon		a	
@@ -702,7 +700,7 @@ lets-read/e8086c85-633d-4371-bb25-16c4988e916e	The Healer	Let’s Read		+A		http
 18518	Fête aérostatique, qui sera célébrée aujourd'hui au champ de Mars; Aréostation: établissement d'une compagnie…		fr	h	
 23333	Ein Mann: Des Seefahrers und aufrechten Bürgers Joachim Nettelbeck wundersame Lebensgeschichte von ihm selbst…	Joachim Nettelbeck	de	ab	
 48709	Information for the Guidance of Field Men and Cooperators of the Bureau of Biological Survey Engaged in the…	Paul G. Redington and Stanley Paul Young		!n	
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 37517	The Notorious Impostor (1692); Diego Redivivus (1692)	Elkanah Settle		eu	
 79016	La vraie vie de Saint Vincent de Paul	Antoine Redier	fr		
 51394	Yö ja aamu: Novelleja	Alexander Balázs	fi	y	
@@ -726,7 +724,7 @@ lets-read/e8086c85-633d-4371-bb25-16c4988e916e	The Healer	Let’s Read		+A		http
 35701	Sekavia solmuja: Huvinäytelmä 3:ssa näytöksessä	J. Lamberg	fi	d	
 77337	Leben und Taten des scharfsinnigen Edlen Don Quijote von la Mancha, Erster Band	Miguel de Cervantes Saavedra	de		
 55522	Leven en streven van L. R. Koolemans Beynen	Charles Boissevain	nl	bh	
-10603	With Kelly to Chitral	William George Laurence Beynon		hz	
+10603	With Kelly to Chitral	William George Laurence Beynon		hIz	
 16988	Le IIme livre des masques	Remy de Gourmont	fr		
 40139	Σύντομος αφήγησις του βίου του Ιωάννου Καποδιστρίου	Laurentios S. Vrokines	el	+bh	
 61618	Kobiety (Women): A Novel of Polish Life	Zofia Nałkowska		+	

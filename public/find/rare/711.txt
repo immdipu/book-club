@@ -69,7 +69,7 @@
 55541	A treatise on the origin, progress, prevention, and cure of dry rot in timber: with remarks on the means of…	Thomas Allen Britton		js	
 2933	On Some Fossil Remains of Man	Thomas Henry Huxley		s	
 46467	The Remarkable History of Sir Thomas Upmore, bart., M.P., formerly known as "Tommy Upmore"	R. D. Blackmore			
-58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		n	
+58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		In	
 53578	The Mausoleum at Halicarnassus Restored in Conformity With the Recently Discovered Remains	James Fergusson		hj	2
 70070	Prose remains of Arthur Hugh Clough, with a selection from his letters and a memoir	Arthur Hugh Clough		b	
 740	Remarks of Mr. Calhoun of South Carolina on the bill to prevent the interference of certain federal officers…	John C. Calhoun		h	
@@ -127,7 +127,7 @@
 34056	Remarks on some fossil impressions in the sandstone rocks of Connecticut River	John Collins Warren		s	
 74378	Remarks on a passage from the river Balise in the bay of Honduras, to Merida: the capital of the province of…	James Cook		ht	
 62764	Remarks upon the solar and the lunar years, the cycle of 19 years, commonly called the golden number, the…	George Parker Macclesfield		hmrs	
-28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ah	
+28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ahI	
 66103	Lambkin's Remains	Hilaire Belloc			
 71955	Remarks on the management, or rather, the mis-management of woods, plantations, and hedge-row timber	J. West		s	
 71758	A brief and remarkable narrative of the life and extreme sufferings of Barnabas Downs, Jun.: Who was among the…	Barnabas Downs		abh	
@@ -171,7 +171,7 @@
 41879	Dick Merriwell's Pranks; Or, Lively Times in the Orient	Burt L. Standish		+au	
 33144	The Oriental Rug	William De Lancey Ellwanger		j	5
 5985	Zadig, ó El Destino, Historia Oriental	Voltaire	es	q	
-14867	Oriental Religions and Christianity	Frank F. Ellinwood		hr	
+14867	Oriental Religions and Christianity	Frank F. Ellinwood		hIr	
 30025	Rugs: Oriental and Occidental, Antique & Modern	Rosa Belle Holt		hj	6
 65965	The Jade Story Book; Stories from the Orient	Penrhyn Wingfield Coussens		cfv	
 27233	The Critic in the Orient	George Hamlin Fitch		t	4

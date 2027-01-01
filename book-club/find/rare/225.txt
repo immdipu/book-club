@@ -3,7 +3,7 @@ lets-read/db79ab43-3fcd-4ddc-b8c2-709efa00bcb8	My Clay Batik	Let’s Read		+A		h
 49216	The Threshold Covenant; or, The Beginning of Religious Rites	H. Clay Trumbull		hr	
 50501	The Mediæval Hospitals of England	Rotha Mary Clay		!h	7
 13589	The Theory of the Theatre, and Other Principles of Dramatic Criticism	Clayton Meeker Hamilton		d	
-47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acl	
+47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acIl	
 4715	An African Millionaire: Episodes in the Life of the Illustrious Colonel Clay	Grant Allen		e	
 21249	Clayhanger	Arnold Bennett			
 23681	Cupid's Almanac and Guide to Hearticulture for This Year and Next	Oliver Herford and John Cecil Clay		lu	
@@ -134,21 +134,21 @@ lets-read/79320a2e-8b79-43fd-8e2a-583fe1eda578	Ira Is Not Scared	Let’s Read		+
 20325	Le prince corsaire	Paul Scarron	fr	dl	
 78158	Measles, diphtheria, scarlet fever, chicken pox, and whooping cough	George H. Weaver		!	
 1197	Taras Bulba, and Other Tales	Nikolai Vasilevich Gogol		hy	
-71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		qr	
-46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		Iqr	
+46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
 51418	"1812": Napoleon I in Russia	Vasilïĭ Vasilʹevich Vereshchagin		hz	2
-71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
 27973	Der Mantel: Eine Novelle	Nikolai Vasilevich Gogol	de	!y	
-71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fqrv	
-71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fqrv	
-71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		qr	
+71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fIqrv	
+71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
+71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		Iqr	
 49576	Sämmtliche Werke 4: Mirgorod	Nikolai Vasilevich Gogol	de	!y	
 54262	Sämmtliche Werke 1: Die Abenteuer Tschitschikows oder Die toten Seelen I	Nikolai Vasilevich Gogol	de	!	
 54263	Sämmtliche Werke 2: Die Abenteuer Tschitschikows oder Die toten Seelen II	Nikolai Vasilevich Gogol	de	!	
 55881	Sämmtliche Werke 6: Arabesken, Prosaschriften, Rom	Nikolai Vasilevich Gogol	de	!j	
 56174	Sämmtliche Werke 7: Briefwechsel I	Nikolai Vasilevich Gogol	de	!	
 13794	Tarass Boulba	Nikolai Vasilevich Gogol	fr	h	
-71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		qr	
+71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		Iqr	
 55026	Sämmtliche Werke 3: Abende auf dem Gutshof bei Dikanka; Phantastische Novellen	Nikolai Vasilevich Gogol	de	+!fuvy	
 58070	Home Life in Russia, Volumes 1 and 2	Nikolai Vasilevich Gogol			
 58409	Cossack Tales	Nikolai Vasilevich Gogol		fluvy	

@@ -21,7 +21,7 @@ lets-read/dc0de140-f3bd-42f5-8cfb-3de6ce2821c6	Don't Open This Book	Let’s Read
 4704	Nomads of the North: A Story of Romance and Adventure under the Open Stars	James Oliver Curwood		a	
 52786	The open sea	Edgar Lee Masters		+ho	
 2535	Openings in the Old Trail	Bret Harte		y	
-39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		h	
+39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		hI	
 30313	The Preacher of Cedar Mountain: A Tale of the Open Country	Ernest Thompson Seton			
 78129	The nature lover's knapsack: An anthology of poems for lovers of the open road			!	
 46477	Boy Scouts on the Open Plains; Or, The Round-Up Not Ordered	G. Harvey Ralphson		ac	
@@ -124,7 +124,7 @@ lets-read/36026129-74ba-4820-81aa-b952c4fdcab2	Stan’s Dirty Dishes Brings Trou
 49820	Worlds Within Worlds: The Story of Nuclear Energy, Volume 2 (of 3)	Isaac Asimov		!s	2
 37542	Watt's Songs Against Evil	Isaac Watts		+co	
 14901	Epilepsy, Hysteria, and Neurasthenia: Their Causes, Symptoms, & Treatment	Isaac George Briggs		p	
-13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ah	
+13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ahI	
 10274	Sermons on Evil-Speaking	Isaac Barrow		qr	
 46499	Honest Money	Arthur Isaac Fonda		i	
 51811	An abridged list of Commercial Handbooks of Sir Isaac Pitman & Sons, Ltd.	Isaac Pitman & Sons		+i	
@@ -223,7 +223,6 @@ lets-read/36026129-74ba-4820-81aa-b952c4fdcab2	Stan’s Dirty Dishes Brings Trou
 8140	Lectures of Col. R. G. Ingersoll, Volume I	Robert Green Ingersoll		qr	
 47266	Four Introductory Lectures on Political Economy	Nassau William Senior		i	
 57315	Races and Peoples: Lectures on the Science of Ethnography	Daniel G. Brinton			
-7377	Five Lectures on Reincarnation	Swami Abhedananda		qr	
 45850	Theism; being the Baird Lecture of 1876	Robert Flint		qr	
 70995	Lectures pour une ombre	Jean Giraudoux	fr	h	
 2629	Lectures on Evolution	Thomas Henry Huxley		s	
@@ -245,7 +244,6 @@ lets-read/36026129-74ba-4820-81aa-b952c4fdcab2	Stan’s Dirty Dishes Brings Trou
 38375	Religion in the Heavens; Or, Mythology Unveiled in a Series of Lectures	Logan Mitchell		fhqrv	
 66177	Half hours with modern scientists: lectures and essays	Thomas Henry Huxley and others		qs	
 55346	Lectures on Painting, Delivered to the Students of the Royal Acadamy	Edward Armitage		j	
-72368	Jnâna Yoga, Part II: Seven Lectures	Swami Vivekananda		qr	
 8389	Lectures of Col. R. G. Ingersoll - Latest	Robert Green Ingersoll		hqr	
 31554	Lectures on Russian Literature: Pushkin, Gogol, Turgenef, Tolstoy	Ivan Panin			
 71713	Great captains: A course of six lectures showing the influence on the art of war of the campaigns of…	Theodore Ayrault Dodge		hz	5
@@ -297,7 +295,7 @@ lets-read/36026129-74ba-4820-81aa-b952c4fdcab2	Stan’s Dirty Dishes Brings Trou
 78977	Symbolism, its meaning and effect: Barbour-Page lectures, University of Virginia, 1927	Alfred North Whitehead			
 58580	John L. Stoddard's Lectures, Vol. 01 (of 10)	John L. Stoddard		t	20
 38109	Lecture on Artificial Flight	William G. Krueger		hs	
-63420	Eight Lectures on India	Halford John Mackinder		h	
+63420	Eight Lectures on India	Halford John Mackinder		hI	
 73410	Colour vision: Being the Tyndall Lectures delivered in 1894 at the Royal Institution	William de Wiveleslie Abney		s	8
 18935	Vanity, All Is Vanity: A Lecture on Tobacco and its effects				
 37025	Getting at the Inner Man, and, Fifty Years on the Lecture Platform	Robert Shackleton and Russell H. Conwell		b	
@@ -384,7 +382,7 @@ lets-read/36026129-74ba-4820-81aa-b952c4fdcab2	Stan’s Dirty Dishes Brings Trou
 58818	Quelques dames du XVIe siècle et leurs peintres	Henri Bouchot	fr	hj	
 63714	Ivan le terrible; ou, La Russie au XVIe siècle	Aleksey Konstantinovich Tolstoy	fr	+h	
 78284	L'évolution religieuse de l'Espagne au XVIe siècle	Jane Dieulafoy	fr		
-48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy	7
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fIvwy	7
 55406	The Greek Romances of Heliodorus, Longus and Achilles Tatius	Achilles Tatius and others		flv	
 67686	Serkukset: Alkuperäinen jutelma Ulla-tätiltä	Pietari Hannikainen	fi		
 76509	Tätiväkeä: Yksinäytöksinen pilakuvaus Pohjanmaalta	Aadolf Luomanen	fi	du	

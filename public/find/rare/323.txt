@@ -107,7 +107,7 @@
 36288	The Plurality of Worlds	William Whewell		qrs	
 45075	Life and adventures of "Billy" Dixon of Adobe Walls, Texas panhandle: A narrative in which is described many…	Billy Dixon		abh	
 53950	La Panhypocrisiade, ou le spectacle infernal du seizième siècle	Népomucène-Louis Lemercier	fr	dqu	
-12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fv	
+12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fIv	
 26052	James B. Eads	Louis How		bh	
 65870	Home Life in Tokyo	Jukichi Inouye		h	4
 43765	The Twin Ventriloquists; or, Nimble Ike and Jack the Juggler	Old Sleuth		+au	

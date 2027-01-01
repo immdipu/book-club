@@ -424,7 +424,7 @@ lets-read/76b26d18-3a56-4354-af75-1ac7dbff49c6	I Will Change the World	Let’s R
 54535	The Changed Valentines, and Other Plays for St. Valentine's Day	Elizabeth F. Guptill		+dlu	
 44736	Slavery	William Ellery Channing		hqr	
 46044	A Little Change: A Farce in One Scene	Sydney Grundy		+du	
-69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra			
+69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra		I	
 31160	Free Joe and Other Georgian Sketches	Joel Chandler Harris		y	
 50083	Mémoires touchant la vie et les écrits de Marie de Rabutin-Chantal, (1/6)	C. A. Walckenaer	fr	bh	
 47858	The Islets of the Channel	Walter Cooper Dendy		ht	5

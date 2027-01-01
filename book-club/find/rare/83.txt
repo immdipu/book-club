@@ -198,7 +198,7 @@
 18798	Memoria dirigida al Sr. Marquez de Loreto, Virey y Capitan General de las Provincias del Rio de La Plata	Francisco de Viedma	es	h	
 25898	A politica intercolonial e internacional e o tratado de Lourenço Marques	Carlos Testa	pt	hq	
 15642	Mémoires de Mme la marquise de La Rochejaquelein	Marie-Louise-Victoire marquise de La Rochejaquelein	fr	bh	
-62561	Letters of Marque	Rudyard Kipling		t	
+62561	Letters of Marque	Rudyard Kipling		It	
 45036	Les Dernières Années du Marquis et de la Marquise de Bombelles	Maurice Fleury	fr	h	
 13025	La Marquise	George Sand	fr		
 15522	The War Chief of the Ottawas : A chronicle of the Pontiac war	Thomas Guthrie Marquis		hz	

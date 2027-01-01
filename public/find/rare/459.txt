@@ -47,7 +47,7 @@ lets-read/fddde1e5-61ec-410b-b80f-d2e869b52c2e	Puppy's Birthday Party	Let’s Re
 306	The Early Short Fiction of Edith Wharton — Part 2	Edith Wharton		y	
 72464	Mirror for Magistrates, Volume 2, Part 1			o	
 44453	Chroniques de J. Froissart, tome 01/13, 1re partie: 1307-1340 (Depuis l'avénement d'Édouard II jusqu'au siége…	Jean Froissart	fr	h	
-46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
 2346	The Adventure of the Bruce-Partington Plans	Arthur Conan Doyle		+e	
 30332	The Earthly Paradise: A Poem (Part II)	William Morris		fov	
 68566	Fausto: Primera parte	Johann Wolfgang von Goethe	es	d	4
@@ -153,7 +153,7 @@ lets-read/fddde1e5-61ec-410b-b80f-d2e869b52c2e	Puppy's Birthday Party	Let’s Re
 12541	The American Indian as Participant in the Civil War	Annie Heloise Abel		hz	
 21781	Text Book of Biology, Part 1: Vertebrata	H. G. Wells		s	9
 52157	Craven's Part in the Great War	John T. Clayton		hz	
-71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
 11314	A Compilation of the Messages and Papers of the Presidents. Volume 1, part 1: George Washington			h	
 11273	The Anti-Slavery Examiner, Part 3 of 4	American Anti-Slavery Society		h	
 39726	The Rolliad, in Two Parts	Richard Tickell and others		ou	
@@ -239,7 +239,7 @@ lets-read/fddde1e5-61ec-410b-b80f-d2e869b52c2e	Puppy's Birthday Party	Let’s Re
 11994	A Residence in France During the Years 1792, 1793, 1794 and 1795, Part III., 1794	Charlotte Biggs		h	
 12463	A Compilation of the Messages and Papers of the Presidents. Volume 4, part 3: James Knox Polk			bh	
 47704	Masters in Art, Part 79, Volume 7, July, 1906: Ingres			bj	5
-71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fqrv	
+71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fIqrv	
 10893	A Compilation of the Messages and Papers of the Presidents. Volume 1, part 3: Thomas Jefferson			bh	
 5908	The History of Don Quixote, Volume 1, Part 06	Miguel de Cervantes Saavedra			
 73729	The shooting party	Anton Pavlovich Chekhov		+e	

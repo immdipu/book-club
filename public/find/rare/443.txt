@@ -205,7 +205,7 @@
 45244	Popular British Ballads, Ancient and Modern, Vol. 4 (of 4)			+fov	26
 43713	The Butterflies of the British Isles	Richard South		ns	8
 44471	Life Aboard a British Privateer in the Time of Queen Anne	Woodes Rogers		abh	4
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
 32940	Encyclopaedia Britannica, 11th Edition, "England" to "English Finance"			h	6
 35092	Encyclopaedia Britannica, 11th Edition, "Ehud" to "Electroscope"				2
 36735	Encyclopaedia Britannica, 11th Edition, "Evangelical Church Conference" to "Fairbairn, Sir William"				
@@ -236,7 +236,7 @@
 35606	Encyclopaedia Britannica, 11th Edition, "Finland" to "Fleury, Andre"				2
 10044	The Father of British Canada: a Chronicle of Carleton	William Wood		bh	
 14233	Over Strand and Field: A Record of Travel through Brittany	Gustave Flaubert		t	
-46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		h	
+46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		hI	
 46973	The Maya Indians of Southern Yucatan and Northern British Honduras	Thomas William Francis Gann		h	5
 37558	A Catalogue of Sculpture in the Department of Greek and Roman Antiquities, British Museum, Volume 1 (of 2)	A. H. Smith		hj	9
 64626	Abury, A Temple of the British Druids, With Some Others, Described	William Stukeley		h	11

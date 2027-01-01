@@ -32,7 +32,7 @@ lets-read/528d1c83-c961-4a3f-8eb1-d4f3d2eb1238	Run from Auntie!	Let’s Read		+A
 22095	The Red Cross Girls with the Russian Army	Margaret Vandercook		!ah	
 41654	Introduction to Mathematical Philosophy	Bertrand Russell		!	
 44932	Free Thought and Official Propaganda	Bertrand Russell		!q	
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 68616	Anastasia: The autobiography of H.I.H. the Grand Duchess Anastasia Nicholaevna of Russia	Eugenia Smith		!bh	16
 77104	The red terror in Russia	S. P. Melʹgunov		h	
 25625	Historic Tales: The Romance of Reality. Vol. 08 (of 15), Russian	Charles Morris		h	
@@ -252,7 +252,7 @@ lets-read/528d1c83-c961-4a3f-8eb1-d4f3d2eb1238	Run from Auntie!	Let’s Read		+A
 17587	Field hospital and flying column: being the journal of an English nursing sister in Belgium & Russia	Violetta Thurstan		!bhz	
 12458	The Talisman, from the Russian of Alexander Pushkin; With Other Pieces	George Borrow		fov	
 16616	The Nuts of Knowledge: Lyrical Poems Old and New	George William Russell		o	
-7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hz	
+7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hIz	
 61207	A Book for the Hammock	William Clark Russell		t	
 1324	Russia in 1919	Arthur Ransome		!h	
 22078	Aventures extraordinaires d'un savant russe; III. Les planètes géantes et les comètes	Georges Le Faure and H. de Graffigny	fr	ax	5
@@ -504,7 +504,7 @@ lets-read/528d1c83-c961-4a3f-8eb1-d4f3d2eb1238	Run from Auntie!	Let’s Read		+A
 9505	Four Girls and a Compact	Annie Hamilton Donnell		+a	
 9398	Gloria and Treeless Street	Annie Hamilton Donnell		+	
 61783	Paradoxes and Problemes	John Donne		!q	2
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	fIrv	
 27986	Judith Lynn: A Story of the Sea	Annie Hamilton Donnell		+c	
 30819	Old Roads and New Roads	William Bodham Donne		ht	
 74825	La donna del mare	Henrik Ibsen	it	d	
@@ -531,9 +531,9 @@ lets-read/528d1c83-c961-4a3f-8eb1-d4f3d2eb1238	Run from Auntie!	Let’s Read		+A
 46249	A History of the Cambridge University Press, 1521-1921	S. C. Roberts		!h	
 4544	The Cell of Self-Knowledge : seven early English mystical treatises printed by Henry Pepwell in 1521			qr	
 59745	America: Being the Latest, and Most Accurate Description of the Nevv VVorld	John Ogilby		h	47
-53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ah	
+53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ahI	
 53510	Sketch of the Sikhs	John Malcolm		hr	
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhIz	
 65190	Motion pictures and filmstrips, 1972: Catalog of copyright entries, third series, volume 26, parts 12-13	Library of Congress. Copyright Office			
 11845	U.S. Copyright Renewals, 1972 January - June	Library of Congress. Copyright Office			
 11846	U.S. Copyright Renewals, 1972 July - December	Library of Congress. Copyright Office			

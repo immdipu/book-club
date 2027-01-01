@@ -129,7 +129,7 @@
 26995	Montezuma's Castle, and Other Weird Tales	Charles B. Cory		afvy	
 213	The Man from Snowy River	A. B. Paterson		ao	
 78973	The children's kraft shop	Adelia B. Beard			7
-52523	Indian Palmistry	J. B. Dale		r	
+52523	Indian Palmistry	J. B. Dale		Ir	
 22776	From a Terrace in Prague	B. Granville Baker		!fhtv	2
 73237	Synonyms and antonyms: An alphabetical list of words in common use, grouped with others of similar and…	Edith B. Ordway			
 12257	The Go-Getter: A Story That Tells You How to be One	Peter B. Kyne		+!	
@@ -150,7 +150,7 @@
 25802	Ruth Fielding on the St. Lawrence; Or, The Queer Old Man of the Thousand Islands	Alice B. Emerson		+ac	
 46377	A Practical Handbook on the Distillation of Alcohol from Farm Products	F. B. Wright		s	11
 52538	Galicia, the Switzerland of Spain	Annette M. B. Meakin		!ht	17
-63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hi	
+63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hiI	
 33102	Bloodletting Instruments in the National Museum of History and Technology	Audrey B. Davis and Toby A. Appel		h	13
 15265	The Quest of the Silver Fleece: A Novel	W. E. B. Du Bois		+!l	
 71431	The life of St. Patrick and his place in history	J. B. Bury		bh	
@@ -280,7 +280,7 @@
 40362	Stories of the Universe: Animal Life	B. Lindsay		ns	
 9900	The Grand Old Man	Richard B. Cook		bh	6
 17330	History of Egypt From 330 B.C. To the Present Time, Volume 10 (of 12)	A. S. Rappoport		h	9
-29984	The History of the First West India Regiment	A. B. Ellis		hz	3
+29984	The History of the First West India Regiment	A. B. Ellis		hIz	3
 68706	Modern house-plans for everybody	S. B. Reed		j	7
 72704	The great Persian War and its preliminaries: A study of the evidence, literary and topographical	G. B. Grundy		hz	11
 31087	A Rebel War Clerk's Diary at the Confederate States Capital	J. B. Jones		bh	
@@ -357,14 +357,14 @@
 32898	The Handbook of Conundrums	Edith B. Ordway		+u	
 58318	The Blacksmith in Eighteenth-Century Williamsburg	Harold B. Gill		h	
 22892	The Best Made Plans	Everett B. Cole		+!x	
-31572	Rulers of India: Akbar	G. B. Malleson		bh	
+31572	Rulers of India: Akbar	G. B. Malleson		bhI	
 42255	A Little Fleet	Jack B. Yeats		!acu	2
 49572	Observations of a Naturalist in the Pacific Between 1896 and 1899, Volume 1	H. B. Guppy		nst	2
 41221	The Pre-Columbian Discovery of America by the Northmen	B. F. DeCosta		h	
 6119	An Outback Marriage: A Story of Australian Life	A. B. Paterson		+a	
 41704	The Religion of Ancient Palestine in the Second Millenium B.C.	Stanley Arthur Cook		hr	
 56776	Practical Hand Book of Gas, Oil and Steam Engines	John B. Rathbun		s	11
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 46052	A-B-C of Vegetable Gardening	Eben E. Rexford		n	
 54114	The Story in Primary Instruction: Sixteen Stories and How to Use Them	Samuel B. Allison and H. Avis Perdue		+c	
 70912	The curse of Yig	Zealia B. Bishop and H. P. Lovecraft		!efvwxy	
@@ -379,7 +379,7 @@
 53433	West Virginia Trees	A. B. Brooks		n	5
 73522	The inner life of Abraham Lincoln: Six months at the White House	F. B. Carpenter		bh	
 15694	A Friend of Cæsar: A Tale of the Fall of the Roman Republic. Time, 50-47 B.C.	William Stearns Davis		h	
-32125	Rulers of India: Lord Clive	G. B. Malleson		bhz	
+32125	Rulers of India: Lord Clive	G. B. Malleson		bhIz	
 39515	Mrs. Thompson: A Novel	W. B. Maxwell		+	
 61672	Handbook for Light Artillery	A. B. Dyer		hz	9
 56231	The "B. O. W. C.": A Book For Boys	James De Mille		+ac	

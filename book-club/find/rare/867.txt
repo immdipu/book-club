@@ -346,20 +346,19 @@
 35131	O descobrimento do Brasil por Pedro Alvares Cabral	António Arthur Baldaque da Silva	pt	h	
 57269	Terra Australis Incognita; Or, A New Southern Discovery, containing A Fifth Part of the World	Pedro Fernandes de Queirós		ht	
 18628	Oração funebre recitada nas exequias do Illm.^o e Exm.^o Sr. Pedro Alexandrino da Cunha	António Augusto Teixeira de Vasconcelos	pt	bh	
-57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fv	
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
-60188	The Rāmāyana, Volume 3. Yuddhakāndam	Valmiki		fv	
-7297	The Vedanta-Sutras with the Commentary by Ramanuja			qr	
-62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fov	
-73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhv	
+57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fIv	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
+60188	The Rāmāyana, Volume 3. Yuddhakāndam	Valmiki		fIv	
+62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fIov	
+73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhIv	
 20820	Larawan: Mga Sugilanon ug Dinalídalí	Vincente Rama	ceb	y	
 46932	Voyage en Orient, Volume 2: Les nuits du Ramazan; De Paris à Cythère; Lorely	Gérard de Nerval	fr	t	
 682	Catalan's Constant [Ramanujan's Formula]	Greg Fee		m	
 11096	Tales of Ind, and Other Poems	T. Ramakrishna Pillai		fov	
 20574	O Mysterio da Estrada de Cintra. Cartas ao Diário de Noticias	Eça de Queirós and Ramalho Ortigão	pt	e	
 51045	Ephemerides Barometricae Mutinenses (anni M.DC.XCIV)	Bernardino Ramazzini and others	la	hs	
-20479	Le Râmâyana - tome premier	Valmiki	fr	fov	
-20640	Le Râmâyana - tome second	Valmiki	fr	fov	
+20479	Le Râmâyana - tome premier	Valmiki	fr	fIov	
+20640	Le Râmâyana - tome second	Valmiki	fr	fIov	
 30456	O culto da arte em Portugal	Ramalho Ortigão	pt	hj	
 32645	Anthero do Quental, e Ramalho Ortigão	Alvaro do Carvalhal	pt		
 24843	As ratices da Rattazzi: O pello nacional	Ramalho Monteiro	pt	u	

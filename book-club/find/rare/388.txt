@@ -57,7 +57,7 @@ lets-read/dab2090b-7c0d-471d-b45b-447202f89c71	The Seven-Day Holiday	Let’s Rea
 45983	To Nuremberg and Back: A Girl's Holiday	Amy Neally		ct	
 16536	Holinshed's Chronicles, vol. 1 of 6, slice 5 of 9. England, early history	Raphael Holinshed		h	
 16669	Holinshed's Chronicles, vol. 1 of 6, slice 9 of 9. England, early history	Raphael Holinshed		h	
-11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		t	
+11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		It	
 21106	Bob Strong's Holidays	John C. Hutcheson		ac	
 12610	Nan Sherwood's Winter Holidays; Or, Rescuing the Runaways	Annie Roe Carr		+ac	
 14280	Holidays at Roselands	Martha Finley		c	
@@ -136,7 +136,7 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 25569	An African Adventure	Isaac Frederick Marcosson		!ht	6
 46303	South Africa and the Transvaal War, Vol. 6 (of 8)	Louis Creswicke		hz	6
 6886	First Footsteps in East Africa	Richard Francis Burton		aht	
-38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			ht	
+38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			hIt	
 25618	The Second Battalion Royal Dublin Fusiliers in the South African War	Cecil Francis Romer and Arthur Edward Mainwaring		hz	4
 16672	The Last Journals of David Livingstone, in Central Africa, from 1865 to His Death, Volume I (of 2), 1866-1868	David Livingstone		bht	
 1452	Native Life in South Africa	Sol. T. Plaatje		h	
@@ -276,7 +276,7 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 57624	In savage Africa: or, The adventures of Frank Baldwin from the Gold Coast to Zanzibar.	Verney Lovett Cameron		ah	8
 66220	Mancala, the National Game of Africa	Stewart Culin			4
 66908	Letters of the Late Ignatius Sancho, an African	Ignatius Sancho		b	
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 73758	Lake Ngami: or, Explorations and discoveries during four years' wanderings in the wilds of southwestern Africa	Charles John Andersson		aht	4
 69712	When Africa awakes	Hubert H. Harrison		h	
 72823	A journey to Central Africa: Or, Life and landscapes from Egypt to the Negro kingdoms of the White Nile	Bayard Taylor		t	2
@@ -460,7 +460,7 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 18032	The Canadian Commonwealth	Agnes C. Laut		h	
 76870	Der Berg der Läuterung	Emil Ertl	de	y	
 34422	Lautrec; ou, Quinze ans de mœurs Parisiennes, 1885-1900	Gustave Coquiot	fr	bhj	
-11468	Darkest India	Frederick St. George De Lautour Booth-Tucker		h	
+11468	Darkest India	Frederick St. George De Lautour Booth-Tucker		hI	
 18208	L'enfer et le paradis de l'autre monde	H. Emile Chevalier	fr		
 48761	Sixty Folk-Tales from Exclusively Slavonic Sources			+fvy	
 77587	The chief Elizabethan dramatists, excluding Shakespeare: selected plays by Lyly, Peele, Greene, Marlowe, Kyd…				3
@@ -569,5 +569,5 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 62111	Huszonegy novella	Lajos Biró	hu	y	
 52316	Vlissinger Michiel, of Neerlands glorie ter zee: Tweede omgewerkte Druk.	Pieter Louwerse	nl	+bhz	
 30517	Le Tour du Monde; L'Archipel des Feroé		fr	t	
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	fIrv	
 74707	Den gåtfulle dubbelgångaren	Holger Nohrström	sv	e	

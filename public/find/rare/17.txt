@@ -39,7 +39,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 57185	Napoleon's Russian Campaign of 1812	Edward Foord		hz	3
 2816	The City of the Sun	Tommaso Campanella		q	
 26475	The Boy Scouts Book of Campfire Stories			+acy	
-54652	History of Gujarát	James M. Campbell		h	
+54652	History of Gujarát	James M. Campbell		hI	
 58894	Witchcraft & Second Sight in the Highlands & Islands of Scotland	John Gregorson Campbell		fhv	
 21330	Robert Burns	John Campbell Shairp		bo	
 44215	The Book of Camp-Lore and Woodcraft	Daniel Carter Beard		cn	6
@@ -76,7 +76,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 55131	The Camp-fires of Napoleon	Henry C. Watson		hz	10
 41848	With the Judæans in the Palestine Campaign	J. H. Patterson		hz	6
 48807	First Offensive: The Marine Campaign for Guadalcanal	Henry I. Shaw		hz	4
-35060	Santal folk tales	A. Campbell		+fv	
+35060	Santal folk tales	A. Campbell		+fIv	
 5715	The Campaign of Chancellorsville	Theodore Ayrault Dodge		hz	
 70969	The Dardanelles campaign	Henry Woodd Nevinson		hz	6
 59788	The Poetical Works of Thomas Campbell	Thomas Campbell		o	
@@ -98,7 +98,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 49833	Directions for Cooking by Troops, in Camp and Hospital	Florence Nightingale		hk	
 45436	Mosby's War Reminiscences; Stuart's Cavalry Campaigns	John Singleton Mosby		bhz	
 51551	The Russian Campaign, April to August, 1915	Stanley Washburn		hz	6
-20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ah	
+20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ahI	
 42490	Outwitting the Hun: My Escape from a German Prison Camp	Pat O'Brien		bhz	
 39743	American football	Walter Camp		h	5
 54593	Adventures of an Aide-de-Camp; or, A Campaign in Calabria, Volume 1 (of 3)	James Grant		ahl	
@@ -211,7 +211,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 65047	The British Campaign in France and Flanders—July to November, 1918	Arthur Conan Doyle		hz	4
 51194	Made to Measure	William Campbell Gault		+!x	
 56433	The Manoeuvring Mother (vol. 1 of 3)	Charlotte Campbell Bury			
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhIz	
 54065	Four Months in Libby and the Campaign Against Atlanta	I. N. Johnston		bhz	
 38168	From Veldt Camp Fires	H. A. Bryden		a	
 12863	Campaign of the Indus	T. W. E. Holdsworth		bhz	

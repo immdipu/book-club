@@ -96,7 +96,7 @@
 68367	The Devil's picture-books	John King Van Rensselaer		h	4
 38669	De kinderen van Kapitein Grant, derde deel (van 3)	Jules Verne	nl	a	7
 39146	Reize van Maarten Gerritsz. Vries in 1643 naar het Noorden en Oosten van Japan	Maarten Gerritszoon Vries and others	nl	+ht	
-40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		h	
+40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		hI	
 16043	Mythen & Legenden van Japan	F. Hadland Davis	nl	fv	3
 47933	Het leven en de lotgevallen van David Copperfield	Charles Dickens	nl		
 41862	The Spirit of America	Henry Van Dyke		h	
@@ -104,7 +104,7 @@
 70511	De republiek van Plato: In het Nederduitsch overgebragt	Plato	nl	q	
 45707	De Leeuw van Modderspruit	L. Penning	nl	+hz	
 38312	The Mansion	Henry Van Dyke		qy	
-22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	hI	3
 19585	De Wereld vóór de schepping van den mensch	Camille Flammarion	nl	hs	24
 32661	Rembrandt van Rijn	Malcolm Bell		bj	18
 41429	Het leven en de lotgevallen van Robinson Crusoe, t. 2	Daniel Defoe	nl	a	10
@@ -145,7 +145,7 @@
 47291	The Storehouses of the King; Or, the Pyramids of Egypt	Jane van Gelder		h	
 12770	A Study of the Topography and Municipal History of Praeneste	Ralph Van Deman Magoffin		h	
 24467	De Pleegzoon	J. van Lennep	nl	h	
-20908	Aan de kust van Malabar	Émile Deschamps	nl	ht	
+20908	Aan de kust van Malabar	Émile Deschamps	nl	hIt	
 70788	The "Canary" murder case	S. S. Van Dine		e	
 61063	Negroes and Negro "Slavery:" the first an inferior race: the latter its normal condition.	John H. Van Evrie		h	
 25588	Outline of the development of the internal commerce of the United States	Thurman William Van Metre		!hi	
@@ -205,7 +205,7 @@
 68251	Van pool tot pool: Mijn 75000 kilometer lange reis verteld aan alle jongens en meisjes	Sven Anders Hedin	nl	at	8
 21899	A Rip Van Winkle of the Kalahari, and Other Tales of South-West Africa	Fred C. Cornell		ay	
 53911	Short-Title Catalog of Publications and Importations of Scientific and Engineering Books	D. Van Nostrand Company		s	
-23341	De monumenten van den Girnar	Delphine Menant	nl	ht	
+23341	De monumenten van den Girnar	Delphine Menant	nl	hIt	
 44814	Onze oude dorpskerken: Tachtig schetsen van dorpskerken in Nederland	Herman van der Kloot Meijburg	nl	!hj	8
 36839	Beknopte Geschiedenis van Friesland in Hoofdtrekken	W. Eekhoff	nl	h	
 10819	De kleine Johannes	Frederik van Eeden	nl	+cx	

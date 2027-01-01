@@ -127,7 +127,7 @@ lets-read/33dafbc1-d555-470d-961b-d35359b4fca9	The Story of Bagh Bhairav Temple	
 52333	A Day at Camp Killkare; Or, Aunt Jane and the Campfire Girls	Elsie Duncan Yale		+cdu	
 30505	Jane Shore: A tragedy, in five acts	Nicholas Rowe		+dh	
 70021	Edna Browning;: or, the Leighton homestead. A novel	Mary Jane Holmes			
-40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae			
+40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae		I	
 46697	The Pastor's Fire-side Vol. 4 (of 4)	Jane Porter		h	
 10123	Aunt Jane's Nieces	L. Frank Baum		+	
 19458	The loyalists: an historical novel, Vol. 1-3	Jane West		h	
@@ -183,7 +183,7 @@ lets-read/33dafbc1-d555-470d-961b-d35359b4fca9	The Story of Bagh Bhairav Temple	
 74886	Rena's experiment	Mary Jane Holmes		+l	
 20822	The Camp Fire Girls on the March; Or, Bessie King's Test of Friendship	Jane L. Stewart		+ac	
 12091	The Camp Fire Girls at Long Lake; Or, Bessie King in Summer Camp	Jane L. Stewart		+ac	
-64697	Children of India	Janet Harvey Kelman		+!ch	
+64697	Children of India	Janet Harvey Kelman		+!chI	
 71709	Lady Jane	C. V. Jamison			
 77117	The Watsons	Jane Austen and others		l	
 37634	Raison et sensibilité, ou les deux manières d'aimer (Tome 4)	Jane Austen	fr	l	

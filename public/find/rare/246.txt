@@ -196,7 +196,7 @@
 78387	Mimózák és krizántémok: Nipponföldi mesevilág	Ignácz Kúnos	hu	f	4
 66826	A szellemi erők gyüjtése és pazarlása	Elek Szitnyai	hu	p	
 26133	Trial of Duncan Terig, alias Clerk, and Alexander Bane Macdonald	Walter Scott		h	
-10999	Tales of Bengal	S. B. Banerjea		y	
+10999	Tales of Bengal	S. B. Banerjea		Iy	
 78542	Precious bane	Mary Webb			
 41730	Dixie After the War	Myrta Lockett Avary		h	
 52070	A Virginia Girl in the Civil War, 1861-1865	Myrta Lockett Avary		+bhz	

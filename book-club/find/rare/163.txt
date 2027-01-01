@@ -45,7 +45,7 @@ lets-read/6a87ea07-765f-4afd-a8ca-e7a060404c48	Muna and Milan's Game	Let’s Rea
 68804	Three generations	Maud Howe Elliott		b	4
 21865	King Arthur and His Knights	Maude Radford Warren		+cfv	7
 24875	Lucy Maud Montgomery Short Stories, 1904	L. M. Montgomery		+y	
-47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acl	
+47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acIl	
 47693	A Glimpse at Guatemala	Anne Cary Maudslay and Alfred Percival Maudslay		t	10
 23735	The Story-teller	Maud Lindsay		+cfvy	
 28998	Social Life; or, The Manners and Customs of Polite Society	Maud C. Cooke			6
@@ -64,15 +64,15 @@ lets-read/6a87ea07-765f-4afd-a8ca-e7a060404c48	Muna and Milan's Game	Let’s Rea
 39538	A soldier's son	Maude Mary Butler		+	
 34977	Dutch and English on the Hudson: A Chronicle of Colonial New York	Maud Wilder Goodwin		h	
 3619	Cousin Maude	Mary Jane Holmes			
-27629	Captain Desmond, V.C.	Maud Diver		+ah	
+27629	Captain Desmond, V.C.	Maud Diver		+ahI	
 67302	The Summers readers: first reader	Maud Summers		+co	7
 58455	Sicily in Shadow and in Sun: The Earthquake and the American Relief Work	Maud Howe Elliott		h	22
 68502	A note on the position and extent of the great temple enclosure of Tenochtitlan,	Alfred Percival Maudslay		hj	
-15704	Far to seek: A romance of England and India	Maud Diver		l	
+15704	Far to seek: A romance of England and India	Maud Diver		Il	
 68453	The Summers readers: primer	Maud Summers		+c	3
 11965	Sex and Common-Sense	A. Maude Royden		q	
 43117	Maud Florence Nellie; or, Don't care!	Christabel R. Coleridge			
-20238	The great amulet	Maud Diver		l	
+20238	The great amulet	Maud Diver		Il	
 58468	Sun and Shadow in Spain	Maud Howe Elliott		t	7
 20525	Isabel Leicester: a romance	Maude Alma		l	
 71019	The Summers readers: second reader	Maud Summers		+cfovy	6
@@ -86,7 +86,7 @@ lets-read/6a87ea07-765f-4afd-a8ca-e7a060404c48	Muna and Milan's Game	Let’s Rea
 37127	Lives of the Fur Folk	Maud D. Haviland		c	
 58430	Roma beata; letters from the Eternal city	Maud Howe Elliott		t	3
 34138	Lady Maude's Mania	George Manville Fenn		+l	
-78836	Awakening: A study in possibilities	Maud Diver		l	
+78836	Awakening: A study in possibilities	Maud Diver		Il	
 69401	Mr. and Mrs. Santa Claus: Musical Christmas play in four scenes	Maud Brunton		+cdu	
 33449	Conduct of Sir William Howe	Israel Mauduit		hz	
 56877	The eleventh hour in the life of Julia Ward Howe	Maud Howe Elliott		b	

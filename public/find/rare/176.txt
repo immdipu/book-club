@@ -166,10 +166,10 @@ lets-read/1cea35e3-2224-442b-a79f-bae53b7b6c5e	Riding the Horse Cart	Let’s Rea
 59349	Through Connemara in a governess cart	E. Oe. Somerville and Martin Ross		tu	5
 67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e	
 64593	Sir George Etienne Cartier: His Work for Canada and His Services to Montreal	John Boyd		bh	
-66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae	
+66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+aeI	
 8067	The Boy Scouts on Sturgeon Island; or, Marooned Among the Game-fish Poachers	Herbert Carter		ac	
 66764	Nick Carter Stories No. 140, May 15, 1915: The Melting-Pot	Nicholas Carter and C. C. Waddell		+e	
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 58878	Donahey's Cartoons	J. H. Donahey		ju	9
 67082	Nick Carter Stories No. 11, November 23, 1912: Nick Carter Strikes Oil; or, Uncovering More Than a Murder	Nicholas Carter and Alden F. Bradshaw		+e	
 62339	Da un carteggio inedito	Giosuè Carducci	it	b	
@@ -231,7 +231,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 43922	Original Photographs Taken on the Battlefields during the Civil War of the United States	Francis Trevelyan Miller		!hz	
 6322	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 1	Alexander von Humboldt and Aimé Bonpland		st	
 22796	Impressions of America During the Years 1833, 1834 and 1835. Volume 1 (of 2)	Tyrone Power		ht	
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 7014	Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 2	Alexander von Humboldt and Aimé Bonpland		nst	
 13545	Mary at the farm, and book of recipes compiled during her visit among the "Pennsylvania Germans"	Edith M. Thomas		k	3
 41755	Greater Britain: A Record of Travel in English-Speaking Countries During 1866-7	Charles Wentworth Dilke		ht	8
@@ -259,7 +259,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 43995	Peter Parley's Visit to London, During the Coronation of Queen Victoria	Samuel G. Goodrich		ch	
 5205	Speeches of the Hon. Jefferson Davis, of Mississippi; delivered during the summer of 1858.	Jefferson Davis		h	
 1992	Travels in England during the reign of Queen Elizabeth; with Fragmenta regalia	Paul Hentzner and Robert Naunton		ht	
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 53829	Pagan Ideas of Immortality During the Early Roman Empire	Clifford Herschel Moore		hqr	
 52252	Spanish and Portuguese South America during the Colonial Period; Vol. 2 of 2	Robert Grant Watson		h	
 34827	Memoirs of Service Afloat, During the War Between the States	Raphael Semmes		bhz	2
@@ -283,7 +283,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 21402	Our Sailors: Gallant Deeds of the British Navy during Victoria's Reign	William Henry Giles Kingston		hz	
 27410	Travels in France during the years 1814-15	Archibald Alison and Patrick Fraser Tytler		ht	
 49911	My adventures during the late war: A narrative of shipwreck, captivity, escapes from French prisons, and sea…	Donat Henchy O'Brien		abhz	
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 19160	Disturbed Ireland: being the letters written during the winter of 1880-81	Bernard H. Becker		ht	2
 41435	British Secret Service During the Great War	Nicholas Everitt		hz	
 13377	A tour through some parts of France, Switzerland, Savoy, Germany and Belgium, during the summer and autumn of…	Richard Boyle Bernard		ht	
@@ -292,7 +292,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 61100	Charles W. Quantrell: a true history of his guerrilla warfare on the Missouri and Kansas border during the…	Harrison Trow and John P. Burch		bhz	
 15829	Memories: A record of personal experience and adventure during four years of war	Fannie A. Beers		bhz	
 55160	The War and the Gospel: Sermons and Addresses During the Present War	Henry Wace		hrz	
-14294	New Ideas in India During the Nineteenth Century	John Morrison		h	
+14294	New Ideas in India During the Nineteenth Century	John Morrison		hI	
 50781	The Mystery Ship: A Story of the 'Q' Ships During the Great War	Percy F. Westerman		!ah	
 21374	!Tention: A Story of Boy-Life during the Peninsular War	George Manville Fenn		+ach	
 23052	Our Soldiers: Gallant Deeds of the British Army during Victoria's Reign	William Henry Giles Kingston		hz	
@@ -457,8 +457,8 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 24706	James Cutbush, an American Chemist, 1788-1823	Edgar Fahs Smith		bhs	
 63908	Gamle Minder fra tjeneste-aarene ombord i franske skibe 1823-1829.	C. van Dockum	da	bhz	
 51665	Tippoo Sultaun: A tale of the Mysore war	Meadows Taylor		ah	
-13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		ht	
-18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ah	
+13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		hIt	
+18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ahI	
 26696	Spaens Heydinnetie	Jacob Cats	nl	+lo	
 48969	A Close Encounter: The Marine Landing on Tinian	Richard Harwood		hz	4
 38928	Meteorology; or, Weather Explained	J. G. M'Pherson		s	

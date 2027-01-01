@@ -70,13 +70,13 @@ lets-read/02203861-c94d-4079-96a6-62bf46463800	Dancing to the Beat	Let’s Read	
 77341	Beatrice of old York	E. A. Taylor			
 71241	Laivoja yössä	Beatrice Harraden	fi		
 55368	Nazi conspiracy and aggression, Volume 01 (of 11)	United States. Office of Chief of Counsel for the Prosecution of Axis Criminality		hz	
-7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fv	
+7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fIv	
 47032	Baudelaire: His Prose and Poetry	Charles Baudelaire		o	
 55219	The Prose Tales of Alexander Pushkin	Aleksandr Sergeevich Pushkin		y	
 64476	Panama and the Canal in Picture and Prose	Willis J. Abbot		h	
 21446	Favourite Fables in Prose and Verse			cfv	
 16550	The Prose Works of William Wordsworth	William Wordsworth			
-66208	A Prose English Translation of Vishnupuranam			frv	
+66208	A Prose English Translation of Vishnupuranam			fIrv	
 2061	Shorter Prose Pieces	Oscar Wilde			
 21775	The Best of the World's Classics, Restricted to Prose, Vol. IV (of X)—Great Britain and Ireland II				
 25751	The Best of the World's Classics, Restricted to Prose, Vol. VIII (of X) - Continental Europe II.				
@@ -277,7 +277,7 @@ lets-read/02203861-c94d-4079-96a6-62bf46463800	Dancing to the Beat	Let’s Read	
 78521	Doble error: Novela	Prosper Mérimée	es		
 37436	Verfall und Triumph, Zweiter Teil: Versuche in Prosa	Johannes Robert Becher	de	+!	
 77352	La neboda: Comedia en tres actes en prosa	Teodoro Baró	ca		
-77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr		
+77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr	I	
 62157	The Chester and Holyhead Railway and Its Prospects	William Morgan		h	
 57235	Prospectus of the Scots New Zealand Land Company	Scots New Zealand Land Company and Patrick Matthew		h	
 78279	¡Africa!: Comedia en tres actes y en prosa	A. Ferrer i Codina	ca		
@@ -365,8 +365,8 @@ lets-read/02203861-c94d-4079-96a6-62bf46463800	Dancing to the Beat	Let’s Read	
 466	The Gaming Table: Its Votaries and Victims. Volume 1 (of 2)	Andrew Steinmetz		h	
 531	The Gaming Table: Its Votaries and Victims. Volume 2 (of 2)	Andrew Steinmetz		h	
 63569	The Watsons: By Jane Austen, Concluded by L. Oulton	Jane Austen and L. Oulton			
-2828	Under the Deodars	Rudyard Kipling		+y	
-71738	Sous les déodars	Rudyard Kipling	fr	+wy	
+2828	Under the Deodars	Rudyard Kipling		+Iy	
+71738	Sous les déodars	Rudyard Kipling	fr	+Iwy	
 16304	Der Heizer: Ein Fragment	Franz Kafka	de	y	
 36201	Francis Drake and the California Indians, 1579	Robert F. Heizer		!h	
 70995	Lectures pour une ombre	Jean Giraudoux	fr	h	

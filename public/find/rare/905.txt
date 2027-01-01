@@ -44,8 +44,8 @@
 51135	The Most Extraordinary Trial of William Palmer, for the Rugeley Poisonings, which lasted Twelve Days			eh	
 33762	The Adventures of Elizabeth in Rügen	Elizabeth Von Arnim		t	
 59596	Dresden und die Sächsische Schweiz	Sophus Ruge	de	h	24
-2821	The story of the Gadsbys	Rudyard Kipling		+	
-74052	L'histoire des Gadsby	Rudyard Kipling	fr	+l	
+2821	The story of the Gadsbys	Rudyard Kipling		+I	
+74052	L'histoire des Gadsby	Rudyard Kipling	fr	+Il	
 62400	La Carrozza di tutti	Edmondo De Amicis	it		
 10440	Tutt and Mr. Tutt	Arthur Cheney Train		e	
 78402	Rustlers' roost	W. C. Tuttle		!	

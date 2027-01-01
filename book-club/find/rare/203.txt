@@ -33,11 +33,11 @@
 41320	Severins Gang in die Finsternis: Ein Prager Gespensterroman	Paul Leppin	de	w	
 48587	Die stählerne Mauer: Reise zur deutschen Front, 1915, Zweiter Teil	Ludwig Ganghofer	de	hz	
 44961	Reise zur deutschen Front, 1915	Ludwig Ganghofer	de	hz	
-74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		br	
+74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		bIr	
 58219	Das große Jagen	Ludwig Ganghofer	de	h	2
 60503	A Popular Account of Thugs and Dacoits, the Hereditary Garotters and Gang-Robbers of India	James Hutton		h	
 57026	The Last of the Bushrangers: An Account of the Capture of the Kelly Gang	Francis Augustus Hare		h	
-60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		ht	
+60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		hIt	
 29987	Join Our Gang?	Sterling E. Lanier		!x	
 73835	Der Gang nach der Himmelpforte: Eine Erzählung für Kinder und Kinderfreunde	Ferdinand Friederich	de	c	
 57927	The boy and his gang	Joseph Adams Puffer		!p	
@@ -68,7 +68,7 @@
 75829	Degli ultimi casi di Romagna	Massimo d' Azeglio	it	h	
 4054	A Lady's Visit to the Gold Diggings of Australia in 1852-53	Charles Clacy		bht	
 29375	Manufacturing Cost Data on Artificial Ice	Otto Luhr and Herman Friedl		i	
-19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a	
+19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+aI	
 72674	Őszi csillagok	Knut Hamsun	hu		
 64382	Őszi napsugár; A gyanu	Zoltán Ambrus	hu		
 57058	Őszi fény: Ujabb elbeszélések	Mór Jókai	hu	y	

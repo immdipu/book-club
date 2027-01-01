@@ -225,7 +225,7 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 61504	Forever is Not So Long	F. Anton Reeds		!x	
 77345	The rebellion of Constable Kitt	T. Morris Longstreth		!	
 37431	Pride and Prejudice, a play founded on Jane Austen's novel	Steele MacKaye and Jane Austen		d	
-47228	Indian Myth and Legend	Donald A. Mackenzie		fhv	14
+47228	Indian Myth and Legend	Donald A. Mackenzie		fhIv	14
 22550	Old Mackinaw; Or, The Fortress of the Lakes and its Surroundings	W. P. Strickland		fhv	
 12186	The Principles of Masonic Law	Albert Gallatin Mackey		r	
 57308	The Mute Stones Speak: The Story of Archaeology in Italy	Paul Lachlan MacKendrick		!h	20
@@ -288,7 +288,7 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 40653	A Will and No Will; or, A Bone for the Lawyers. (1746) The New Play Criticiz'd, or the Plague of Envy. (1747)	Charles Macklin		+du	
 23194	The Common Man	Mack Reynolds		+!x	
 30334	Ultima Thule	Mack Reynolds		!x	
-55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hz	
+55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hIz	
 37649	Love Letters of a Violinist, and Other Poems	Eric Mackay		+lo	3
 40610	Notes on the Book of Leviticus	Charles Henry Mackintosh		r	
 73335	Aberdeenshire	Alexander Mackie		hs	8
@@ -303,10 +303,10 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 40556	The Lord's Coming. Miscellaneous Writings of C. H. Mackintosh, vol. II	Charles Henry Mackintosh		r	
 52029	Unvarnished Tales	William Mackay		uy	
 29372	A Discourse on the Study of the Law of Nature and Nations	James Mackintosh		q	
-49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhz	
+49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhIz	
 56704	Sanctuary: A Bird Masque	Percy MacKaye		!do	
 25634	Christmas Roses	Lizzie Lawson and Robert Ellice Mack		+co	3
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 41571	Notes on the Book of Deuteronomy, Volume I	Charles Henry Mackintosh		r	
 23197	Subversive	Mack Reynolds		!x	
 52818	That Awful Letter: A Comedy for Girls	Edna I. MacKenzie		+du	
@@ -347,7 +347,7 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 68888	How Jack Mackenzie won his epaulettes	Gordon Stables		a	
 58076	Caliban by the Yellow Sands: A Community Masque of the Art of the Theatre	Percy MacKaye		d	
 70498	The evergreen tree	Percy MacKaye		+dr	
-63420	Eight Lectures on India	Halford John Mackinder		h	
+63420	Eight Lectures on India	Halford John Mackinder		hI	
 29206	Happy Ending	Fredric Brown and Mack Reynolds		+!x	
 62815	Ye Lyttle Salem Maide: A Story of Witchcraft	Pauline Bradford Mackie		h	
 63963	Mercy Flight	Mack Reynolds		+!x	
@@ -392,7 +392,7 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 30712	Combat	Mack Reynolds		!x	
 77055	The wilderness	Amy E. Mack		n	3
 30902	Expediter	Mack Reynolds		!x	
-57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hz	
+57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hIz	
 37367	Verses of Feeling and Fancy	William M. MacKeracher		o	
 76327	The true-born Irishman: or, Irish fine lady : a comedy of two acts	Charles Macklin		du	
 29940	Dogfight—1973	Mack Reynolds		+!x	
@@ -547,7 +547,7 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 65263	Les Aspirans de marine, volume 2	Edouard Corbière	fr	a	
 58088	Les trois pirates (1/2)	Edouard Corbière	fr	ae	
 27484	Journal of a Visit to Constantinople and Some of the Greek Islands in the Spring and Summer of 1833	John Auldjo		t	
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 43726	The Days of Auld Lang Syne	Ian Maclaren		+u	
 7019	For Auld Lang Syne: A Book of Friendship				
 20918	Auld Licht Idylls	J. M. Barrie			

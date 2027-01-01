@@ -186,7 +186,7 @@ lets-read/4a356260-976d-4b5c-a454-5d18c5874d83	Smart Sona Helps Her Mother	Let�
 63327	Chatterton	Ernest Lacy		+d	
 62059	The Irish Peasant; Or, The History of Peter Lacy and His Wife Susan	Religious Tract Society		+r	
 50974	Le crime et la débauche à Paris; Le divorce	Charles Desmaze	fr	h	
-27629	Captain Desmond, V.C.	Maud Diver		+ah	
+27629	Captain Desmond, V.C.	Maud Diver		+ahI	
 13981	Histoire du Chevalier d'Iberville (1663-1706)	Adam Charles Gustave Desmazures	fr	bhz	3
 28599	Australian Writers	Desmond Byrne			
 65416	Clubfoot the avenger: being some further adventures of Desmond Okewood, of the Secret Service	Valentine Williams		+e	

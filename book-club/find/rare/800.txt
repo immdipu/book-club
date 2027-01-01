@@ -22,7 +22,7 @@
 43497	Trans-Himalaya: Discoveries and Adventurers in Tibet. Vol. 1 (of 2)	Sven Anders Hedin		aht	11
 27672	Punicorum Libri Septemdecim	Tiberius Catius Silius Italicus	la	ho	3
 4209	At the Mercy of Tiberius	Augusta J. Evans			
-48996	India and Tibet	Francis Edward Younghusband		h	5
+48996	India and Tibet	Francis Edward Younghusband		hI	5
 42146	Western Himalaya and Tibet	Thomas Thomson		t	2
 41635	Among the Tibetans	Isabella L. Bird		at	3
 28294	Pilgrimage from the Alps to the Tiber: or, The influence of Romanism on trade, justice, and knowledge	J. A. Wylie		ht	

@@ -362,7 +362,7 @@ lets-read/a96c323a-3590-4169-a0a5-b6e9ba224b40	Topsy Turvy	Let’s Read		+A		htt
 39822	Tics and Their Treatment	Henry Meige and E. Feindel		p	
 40505	Scurvy, Past and Present	Alfred F. Hess		hs	2
 23468	Observations on the Causes, Symptoms, and Nature of Scrofula or King's Evil, Scurvy, and Cancer	John Kent			
-51176	The captivity, sufferings, and escape of James Scurry	James Scurry		bhz	
+51176	The captivity, sufferings, and escape of James Scurry	James Scurry		bhIz	
 32659	An Answer to a scurrilous pamphlet, lately printed, intituled, A letter from Monsieur de Cros, to the Lord…	William Temple		h	
 66391	A Book of Marionettes	Helen Haiman Joseph		!hj	10
 53979	The Borzoi 1920: Being a sort of record of five years' publishing	Inc. Alfred A. Knopf		!	
@@ -372,7 +372,7 @@ lets-read/a96c323a-3590-4169-a0a5-b6e9ba224b40	Topsy Turvy	Let’s Read		+A		htt
 42185	Mantegna	N. D'Anvers		bj	
 50970	An Account of the Escape of Six Federal Soldiers from Prison at Danville, Va.	W. H. Newlin		abhz	
 19020	The Danvers Jewels, and Sir Charles Danvers	Mary Cholmondeley		ae	
-12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fv	
+12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fIv	
 44395	At the Court of the Amîr: A Narrative	John Alfred Gray		ht	
 53599	L'extraordinaire aventure d'Achmet Pacha Djemaleddine, pirate, amiral, grand d'Espagne et marquis	Claude Farrère	fr	!ah	
 70787	Under the absolute Amir	Frank A. Martin		h	

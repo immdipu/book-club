@@ -251,7 +251,7 @@ lets-read/0f2e91f1-b193-40ff-b0c7-82efe35334a7	The Giant Fan	Let’s Read		+A		h
 61082	Neddie and Beckie Stubtail (Two Nice Bears)	Howard Roger Garis		+!acu	
 53406	Dick Hamilton's Touring Car; Or, A Young Millionaire's Race For A Fortune	Howard Roger Garis		+!ac	
 72746	Uncle Wiggily's rolling hoop: or, How the bunny gentleman gets mixed up, and Uncle Wiggily and the Snappy…	Howard Roger Garis		+!acu	8
-5900	Umboo, the Elephant	Howard Roger Garis		+!ac	
+5900	Umboo, the Elephant	Howard Roger Garis		+!acI	
 75474	Three little Trippertrots: How they ran away and how they got back again	Howard Roger Garis		+!ac	
 20753	The Wonder Island Boys: The Tribesmen	Roger T. Finlay		ac	
 70480	Old Cape Cod: the land, the men, the sea	Mary Rogers Bangs		h	
@@ -496,7 +496,7 @@ lets-read/0f2e91f1-b193-40ff-b0c7-82efe35334a7	The Giant Fan	Let’s Read		+A		h
 50333	Nordenskiöldin matkat ja retket napamerillä	Rafaël Hertzberg	fi	ah	
 50722	Aasian erämaissa: Kuvauksia matkoilta Keski-Aasiassa ja Kiinassa	Sven Anders Hedin	fi	at	
 13919	Muistelmia ja matkakuvia	Juhani Aho	fi	t	
-74296	Matka Indiaan	E. M. Forster	fi	!	
+74296	Matka Indiaan	E. M. Forster	fi	!I	
 70974	Luvattomilla teillä: Matkustukset ja seikkailut Tiibetissä	Arnold Henry Savage Landor	fi	at	
 71809	Viimeinen matka: Novelleja	Konrad Lehtimäki	fi	y	
 51485	Päiväkirja matkaltani Venäjällä, ja käynti Leo Tolstoin luona keväällä 1899	Arvid Järnefelt	fi	bt	

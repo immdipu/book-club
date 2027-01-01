@@ -157,7 +157,7 @@ lets-read/734c7171-63d8-4bc3-a26b-6c91e6edcb85	The Bright Night	Let’s Read		+A
 13314	Barford Abbey, a Novel: In a Series of Letters	Mrs. Gunning		w	
 18660	The Beautiful Eyes of Ysidria	Charles A. Gunnison		x	
 55319	Olympic National Park, Washington	Gunnar O. Fagerlund		!hn	7
-21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ah	
+21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ahI	
 49897	The Gravity Business	James E. Gunn		!x	
 62123	The Sworn Brothers: A Tale of the Early Days of Iceland	Gunnar Gunnarsson		+!fhv	
 67038	The radio gunner	Alexander Forbes		!a	
@@ -185,7 +185,7 @@ lets-read/734c7171-63d8-4bc3-a26b-6c91e6edcb85	The Bright Night	Let’s Read		+A
 23522	Whiffet Squirrel	Julia Greene		c	
 73546	Peter Whiffle: His life and works	Carl Van Vechten		!b	
 60649	In the Jag-Whiffing Service	David R. Bunch		!xy	
-44881	Confessions of a Thug	Meadows Taylor		eh	
+44881	Confessions of a Thug	Meadows Taylor		ehI	
 60503	A Popular Account of Thugs and Dacoits, the Hereditary Garotters and Gang-Robbers of India	James Hutton		h	
 42713	King Horn, Floriz and Blauncheflur, The Assumption of Our Lady			+o	
 17130	Das blaue Fenster: Novellen	Hugo Salus	de	y	
@@ -198,7 +198,7 @@ lets-read/734c7171-63d8-4bc3-a26b-6c91e6edcb85	The Bright Night	Let’s Read		+A
 73280	The journal of Elizabeth Lady Holland (1791-1811) Volume 2 (of 2)	Elizabeth Vassall Fox Holland		!bht	
 64829	Scott's Wabash Expedition, 1791	Public Library of Fort Wayne and Allen County		hz	
 30633	Projet de la constitution française de 1791	Maximilien Robespierre	fr	h	
-6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz	
+6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahIlz	
 69013	De afstamming van den mensch en de seksueele teeltkeus, deel 1 (van 2)	Charles Darwin	nl	s	3
 54227	De afstamming van den mensch	Jan Boeke	nl	s	2
 50718	Le cycle mythologique irlandais et la mythologie celtique	H. d' Arbois de Jubainville	fr	+fv	
@@ -220,7 +220,7 @@ lets-read/734c7171-63d8-4bc3-a26b-6c91e6edcb85	The Bright Night	Let’s Read		+A
 47664	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 1	Ali Bey	it	ht	
 47667	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 4	Ali Bey	it	ht	
 47666	Viaggi di Ali Bey el-Abbassi in Africa ed in Asia, v. 3	Ali Bey	it	ht	
-69717	That Eurasian	Aleph Bey			
+69717	That Eurasian	Aleph Bey		I	
 72265	The land of the Bey: Being impressions of Tunis under the French	T. Wemyss Reid		t	
 62381	Kelet tündér világa, vagy Szaif Züliázán szultán. (2. kötet)	Ali Bey and Samuel L. Knapp	hu	afhlx	
 62379	Kelet tündér világa, vagy Szaif Züliázán szultán. (1. kötet)	Ali Bey and Samuel L. Knapp	hu	afvx	

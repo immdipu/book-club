@@ -28,7 +28,7 @@ lets-read/40976079-a32d-490e-b2bf-1079a8907301	Sister, Sister, Why Don't Things 
 56796	1000 Things Worth Knowing	Nathaniel C. Fowler			
 54703	Things to be Remembered in Daily Life	John Timbs		q	
 60893	Thinking and learning to think	Nathan Christ Schaeffer			
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 16327	At Home and Abroad; Or, Things and Thoughts in America and Europe	Margaret Fuller		t	
 47760	Three Hundred Things a Bright Boy Can Do			c	8
 44665	Things a Boy Should Know About Electricity	Thomas M. St. John		cs	11
@@ -198,7 +198,7 @@ lets-read/e2e1f106-a51b-4c05-be87-8da74ee6288e	The Happy Yellow Circle	Let’s R
 32502	What happened to Inger Johanne, as told by herself	Dikken Zwilgmeyer		+c	2
 10063	Happiness and Marriage	Elizabeth Towne		!	
 61344	The Happy Isles	Basil King		+	
-11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		t	
+11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		It	
 68284	Happy: The life of a bee	Walter Flavius McCaleb		+!	3
 32053	Happy House	Jane Abbott		+!a	
 71785	The steps of life: further essays on happiness	Karl Hilty		q	

@@ -183,7 +183,7 @@ lets-read/f4a94657-1de9-41c9-b164-7f9258a70db1	Who Can Fly without Wings?	Let’
 54223	Onesimus: Memoirs of a Disciple of St. Paul	Edwin Abbott Abbott		h	
 21600	The Flourishing of Romance and the Rise of Allegory	George Saintsbury		h	
 24329	St. Winifred's; or, The World of School	F. W. Farrar		h	
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
 70790	The spiritual exercises of St. Ignatius: adapted to an eight days retreat and six triduums in preparation for…	Ignatius and Charles Coppens		r	
 46690	Cornish Saints & Sinners	J. Henry Harris		ftuv	4
 33062	A Short History of French Literature	George Saintsbury		h	
@@ -410,7 +410,7 @@ lets-read/f4a94657-1de9-41c9-b164-7f9258a70db1	Who Can Fly without Wings?	Let’
 44103	The Expositor's Bible: The Book of Daniel	F. W. Farrar		hr	
 47825	Darkness and Dawn; Or, Scenes in the Days of Nero. An Historic Tale	F. W. Farrar		h	
 44441	The World's Great Sermons, Volume 07: Hale to Farrar			r	
-20693	The Jungle Baby	G. E. Farrow		ac	
+20693	The Jungle Baby	G. E. Farrow		acI	
 12083	Eric; Or, Little by Little	F. W. Farrar		c	
 30499	History of Free Thought in Reference to The Christian Religion	Adam Storey Farrar		h	
 31520	Books Condemned to be Burnt	James Anson Farrer		h	8

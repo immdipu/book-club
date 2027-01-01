@@ -135,7 +135,7 @@ lets-read/3bf766f3-8043-4ee0-80e0-557ca1fc733f	Ammachi's Amazing Machines	Let’
 55368	Nazi conspiracy and aggression, Volume 01 (of 11)	United States. Office of Chief of Counsel for the Prosecution of Axis Criminality		hz	
 25186	The Border Watch: A Story of the Great Chief's Last Stand	Joseph A. Altsheler		ah	
 9393	A Dish of Orts : Chiefly Papers on the Imagination, and on Shakespeare	George MacDonald		q	
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
+16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhIz	6
 56213	Nazi conspiracy and aggression, Volume 02 (of 11)	United States. Office of Chief of Counsel for the Prosecution of Axis Criminality		hz	
 336	Indian Heroes and Great Chieftains	Charles A. Eastman		bh	
 63350	Nazi conspiracy and aggression, Volume 03 (of 11)	United States. Office of Chief of Counsel for the Prosecution of Axis Criminality		hz	
@@ -538,8 +538,8 @@ lets-read/3bf766f3-8043-4ee0-80e0-557ca1fc733f	Ammachi's Amazing Machines	Let’
 30515	De la Démocratie en Amérique, tome troisième	Alexis de Tocqueville	fr	hq	
 30516	De la Démocratie en Amérique, tome quatrième	Alexis de Tocqueville	fr	h	
 13333	Correspondence & Conversations of Alexis de Tocqueville with Nassau William Senior from 1834 to 1859, Volume 2	Alexis de Tocqueville and Nassau William Senior		hq	
-48666	The Sepoy	Edmund Candler		hz	
-49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhz	
+48666	The Sepoy	Edmund Candler		hIz	
+49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhIz	
 37921	The Bath Road: History, Fashion, & Frivolity on an Old Highway	Charles G. Harper		ht	4
 6438	Fables for the Frivolous	Guy Wetmore Carryl		uy	
 41599	Mr. Witt's Widow: A Frivolous Tale	Anthony Hope		+l	

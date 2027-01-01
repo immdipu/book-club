@@ -24,7 +24,7 @@ lets-read/4b86764f-c487-4b40-a9cc-559787c64774	Is There Anyone Like Me?	Let’s 
 63287	I'd Like to Do It Again	Owen Davis		bd	7
 65906	My Story That I Like Best	Irvin S. Cobb and others		!y	
 29559	They Twinkled Like Jewels	Philip José Farmer		+!x	
-66471	Like Another Helen	Sydney C. Grier		h	
+66471	Like Another Helen	Sydney C. Grier		hI	
 31897	You Don't Make Wine Like the Greeks Did	David E. Fisher		+x	
 74546	"No place like home"	Hesba Stretton		+	
 37145	The Image and the Likeness	John Scott Campbell		+x	
@@ -78,7 +78,7 @@ lets-read/4b86764f-c487-4b40-a9cc-559787c64774	Is There Anyone Like Me?	Let’s 
 47601	Illustrations of Exotic Entomology, Volume 3	Dru Drury		ns	7
 17857	Forgotten Books of the American Nursery	Rosalie Vrylina Halsey		ch	4
 10831	The Village in the Mountains; Conversion of Peter Bayssière; and History of a Bible	Sampson Vryling Stoddard Wilder		hr	
-67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		qr	
+67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		Iqr	
 40228	Italië in de Middeleeuwen: Gedurende duizend jaar (305-1313)	H. B. Cotterill	nl	h	10
 50894	The Mentor: Bolivia, vol. 5, Num. 18, Serial 142, November 1, 1917	E. M. Newman		ht	
 74146	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 142, vol. III, September 18…			h	

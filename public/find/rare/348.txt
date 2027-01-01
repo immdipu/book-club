@@ -20,7 +20,7 @@ lets-read/4191b352-809c-4e16-aeeb-5a0f0643e012	Leyla, the Brave Cub	Let’s Read
 53714	Mehiläispyytäjä: Kertomus Lännen saloilta	James Fenimore Cooper	fi	ah	
 49926	Kulkuri: Kertomuksia	Maksim Gorky	fi	y	
 51846	Kansa ja sen kuninkaat: Kertomuksia nuorten ja vanhain luettavaksi	Verner von Heidenstam	fi	fhv	
-44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y	
+44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	Iy	
 46193	Avioelämää 1: Kaksitoista kertomusta avioelämästä	August Strindberg	fi	y	
 47160	Viimeinen mohikaani: Kertous vuodelta 1757	James Fenimore Cooper	fi	ahz	
 55029	Kuvaelmia ja kertomuksia	Alphonse Daudet	fi	hyz	
@@ -71,7 +71,7 @@ lets-read/4191b352-809c-4e16-aeeb-5a0f0643e012	Leyla, the Brave Cub	Let’s Read
 55803	Mitä Katy teki: Kertomus	Susan Coolidge	fi	c	
 48679	Taras Bulba: Kertomus kasakkavallan mahtavuuden ajoilta	Nikolai Vasilevich Gogol	fi	h	
 48939	Heleija: Kertomus thüringiläisestä kansanelämästä	Otto Ludwig	fi		
-54408	Valittuja kertomuksia	Rudyard Kipling	fi	y	
+54408	Valittuja kertomuksia	Rudyard Kipling	fi	Iy	
 42107	Raskaan syytöksen alla; Kun on olevinaan liian ovela: Kaksi kertomusta	Ludwig Anzengruber	fi	e	
 50740	Vaeltavat teinit: Kertomus rahvaan elämästä	Viktor Rydberg	fi		
 52470	Hätähuuto y.m. kertomuksia	Guy de Maupassant	fi	!y	
@@ -113,7 +113,7 @@ lets-read/4191b352-809c-4e16-aeeb-5a0f0643e012	Leyla, the Brave Cub	Let’s Read
 53554	Kertomuksia I	Maksim Gorky	fi	y	
 43243	Nevalaiset: Historiallis-romantillinen kertomus Itä-Suomesta	Johan Albert Bergman	fi	hl	
 51431	Väsynyt ja muita kertomuksia	Erkki Kivijärvi	fi	y	
-54398	Kertomuksia Intiasta	Rudyard Kipling	fi	y	
+54398	Kertomuksia Intiasta	Rudyard Kipling	fi	Iy	
 36190	Välskärin kertomuksia 1	Zacharias Topelius	fi	h	
 54933	Kadonnut pikajuna y.m. kertomuksia	Arthur Conan Doyle	fi	ewy	
 70238	Valittuja kertomuksia	Anatole France	fi	!fvy	
@@ -205,7 +205,7 @@ lets-read/4191b352-809c-4e16-aeeb-5a0f0643e012	Leyla, the Brave Cub	Let’s Read
 50039	Kertomuksia kirkkohistorian alalta 1: Vanha aika	Mauno Rosendal	fi	h	
 74439	Siskosarjalle: Satuja ja kertoelmia	Vera Hjelt	fi	cfy	
 74574	Hämähäkki ja muita kertomuksia	Maila Talvio	fi		
-76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	ay	
+76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	aIy	
 18624	Rouva Katariina Boije ja hänen tyttärensä: Kertomus ison vihan ajoilta	Fredrika Charlotta Tengström Runeberg	fi	h	
 72135	Nuorta ja vanhaa väkeä: Kokoelma kertoelmia	Fredrik Nycander	fi	y	
 61644	Salapoliisijuttu sekin y.m. kertomuksia	Mark Twain	fi	euy	
@@ -218,7 +218,7 @@ lets-read/4191b352-809c-4e16-aeeb-5a0f0643e012	Leyla, the Brave Cub	Let’s Read
 68901	Professoreita ja ylioppilaita: Kertomus Turusta 1660 vaiheilta	Rafaël Hertzberg	fi	h	
 44687	Sorretun voitto: Historiallinen kertomus	Eva Ljungberg	fi	hl	
 49147	Avuttomia: Kertomus	Maiju Lassila	fi		
-59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!y	
+59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!Iy	
 50804	Kaukainen onni: Kertomus etsijän ikävästä	Arvi Järventaus	fi		
 54769	Kuoleman rajoilla: Kertomus	Maiju Lassila	fi		
 55653	Kokemusten koulu: Huvittava kertomus	Aleksander Lindqvist	fi	u	
@@ -346,7 +346,7 @@ lets-read/4191b352-809c-4e16-aeeb-5a0f0643e012	Leyla, the Brave Cub	Let’s Read
 50335	American War Ballads and Lyrics, Volume 1 (of 2)			hoz	5
 75462	Songs and lyrics of Robert Burns	Robert Burns		+o	2
 36091	An Anthology of Jugoslav Poetry; Serbian Lyrics			+o	
-17711	Hindustani Lyrics			o	
+17711	Hindustani Lyrics			Io	
 16616	The Nuts of Knowledge: Lyrical Poems Old and New	George William Russell		o	
 16995	Riley Love-Lyrics	James Whitcomb Riley		o	3
 19470	Yorkshire Lyrics	John Hartley		+o	
@@ -381,11 +381,11 @@ lets-read/4191b352-809c-4e16-aeeb-5a0f0643e012	Leyla, the Brave Cub	Let’s Read
 50263	Wäinämöinen: Lyriskt försök i tre akter	Gustaf Anton Brakel	sv	dfv	
 61075	Pelléas et Mélisande: Drame lyrique en cinq actes	Maurice Maeterlinck	fr	+d	
 71524	Kaunis Saksa: Sarja saksalaista lyriikkaa		fi	o	
-68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+ou	
+68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+Iou	
 72762	Kuningas René'n tytär: Lyrillinen drama yhdessä näytöksessä	Henrik Hertz	fi	d	
 71720	Kevätsade: Valikoima ruotsalaista lyriikkaa		fi	!o	
 60993	Maailman lyriikkaa: Runosuomennoksia		fi	o	
-60188	The Rāmāyana, Volume 3. Yuddhakāndam	Valmiki		fv	
+60188	The Rāmāyana, Volume 3. Yuddhakāndam	Valmiki		fIv	
 25089	Nederlandsche Doopnamen: Naar Oorsprong en Gebruik	Jacobus Joannes Graaf	nl	+h	
 27309	De Reis naar de Maan in 28 dagen en 12 uren	Jules Verne	nl	ax	8
 10349	Naar het middelpunt der Aarde	Jules Verne	nl	ax	13

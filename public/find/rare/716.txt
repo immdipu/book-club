@@ -66,7 +66,7 @@
 58776	The Life of Bismarck, Private and Political	George Hesekiel		bh	5
 35932	Inquiry Into the Origin and Course of Political Parties in the United States	Martin Van Buren		h	
 51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh	
-62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h	
+62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		hI	
 37693	Monks, Popes, and their Political Intrigues	John Alberger		h	
 14735	Political thought in England from Locke to Bentham	Harold J. Laski		hq	
 45621	South America to-day: a study of conditions, social, political and commercial in Argentina, Uruguay and Brazil	Georges Clemenceau		t	
@@ -85,7 +85,7 @@
 54076	Essays: Scientific, Political, & Speculative; Vol. 3 of 3	Herbert Spencer		q	
 3040	The Boss and the Machine: A Chronicle of the Politicians and Party Organization	Samuel Peter Orth		h	
 37988	The Ladies' Guide to True Politeness and Perfect Manners	Eliza Leslie			
-41819	The Political Future of India	Lala Lajpat Rai		h	
+41819	The Political Future of India	Lala Lajpat Rai		hI	
 47563	Jim: The Story of a Backwoods Police Dog	Charles G. D. Roberts		af	
 78273	Psychopathology and politics	Harold D. Lasswell		!	
 22100	Slavery and four years of war: a political history of slavery in the United States, together with a narrative…	Joseph Warren Keifer		bh	
@@ -356,7 +356,7 @@
 65856	Cincinnati's "Old Cunny": A Notorious Purveyor of Human Flesh	Linden F. Edwards and Public Library of Fort Wayne and Allen County		!bh	
 46551	Das zerstörte Idyll: Novellen	Hans Flesch-Brunningen	de	+!y	
 51613	Engelsk-Svensk och Svensk-Engelsk Ordbok Med Fullständig Uttalsbeteckning	Frederick Lönnkvist	sv		5
-62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fov	
+62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fIov	
 62536	Uttara, the Legend of the Turquoise	Carlo de Fornaro		fv	
 21546	Nero, the Circus Lion: His Many Adventures	Richard Barnum		+ac	
 34122	Roman Society from Nero to Marcus Aurelius	Samuel Dill		h	

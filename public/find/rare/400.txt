@@ -95,7 +95,7 @@ lets-read/bdbdbc97-ac46-4f32-b758-f61aa03b9290	Putul Nach: When Dolls Come To Li
 44285	Histoire de la prostitution chez tous les peuples du monde depuis l'antiquité la plus reculée jusqu'à nos…	P. L. Jacob	fr	h	
 3423	The Strolling Saint; being the confessions of the high and mighty Agostino D'Anguissola, tyrant of Mondolfo…	Rafael Sabatini		h	
 60656	La guerre des mondes	H. G. Wells	fr	xz	28
-50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	t	
+50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	It	
 50340	Elémens de la philosophie de Neuton: Mis à la portée de tout le monde	Voltaire	fr	qs	6
 69872	Le monde de la mer	Alfred Moquin-Tandon	fr	s	30
 39171	Manuel de la politesse des usages du monde et du savoir-vivre	Jules Rostaing	fr	h	

@@ -142,7 +142,7 @@ lets-read/cca9db74-1d0b-44b9-9094-1506e7d848b3	Tip ran away from home	Let’s Re
 53337	Linda Carlton's Hollywood Flight	Edith Lavell		+ac	
 73949	History of merchant shipping and ancient commerce, Volume 2 (of 4)	W. S. Lindsay		h	3
 59365	Études sur l'industrie et la classe industrielle à Paris au XIIIe et au XIVe siècle	Gustave Fagniez	fr	h	
-14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah	
+14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ahI	
 48886	Rose, Linde und Silberner Stern: Erzählung für die Jugend	Josephine Siebe	de	+c	
 7171	Linda Condon	Joseph Hergesheimer			
 11590	Les Français en Amérique pendant la guerre de l'indépendance des États-Unis 1777-1783	Thomas Balch	fr	hz	
@@ -205,7 +205,7 @@ lets-read/cca9db74-1d0b-44b9-9094-1506e7d848b3	Tip ran away from home	Let’s Re
 55653	Kokemusten koulu: Huvittava kertomus	Aleksander Lindqvist	fi	u	
 78711	Where the young child was: and also The spirit of the house, The youngest officer, Linden goes home, The…	Marie Conway Oemler			
 34908	Torpan tyttö II: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi	h	
-77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr		
+77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr	I	
 34798	Torpan tyttö I: Kuvauksia kansan elämästä	Anton Wilhelm Lindgren	fi		
 74870	Slang and its analogues past and present, volume 3 [of 7]: A dictionary, historical and comparative, of the…	John Stephen Farmer and William Ernest Henley		h	
 1568	Poems	William Ernest Henley		o	

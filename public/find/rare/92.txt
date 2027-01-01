@@ -86,7 +86,7 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 17804	If You're Going to Live in the Country	Thomas H. Ormsbee and Renee Richmond Huntley Ormsbee		!	
 67026	Lives of Fair and Gallant Ladies. Vol 2.	Pierre de Bourdeille Brantôme		h	
 12014	The Lives of the Poets of Great Britain and Ireland (1753) Volume IV.	Theophilus Cibber		bo	
-15540	Across India; Or, Live Boys in the Far East	Oliver Optic		ac	
+15540	Across India; Or, Live Boys in the Far East	Oliver Optic		acI	
 34025	Ancient Rome: The Lives of Great Men	Mary Agnes Hamilton		!bh	2
 6397	The Lives of the Twelve Caesars, Volume 12: Domitian	Suetonius		bh	
 73111	Lives of the Queens of England of the House of Hanover, volume 1 (of 2)	Dr. Doran		h	
@@ -181,8 +181,8 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 71921	Description of a journey and visit to the Pawnee Indians: who live on the Platte River, a tributary to the…	Gottlieb F. Oehler and David Z. Smith		hrt	
 77879	The barge of haunted lives	J. Aubrey Tyson			
 63436	Pääskysen liverryksiä lapsille	Minna Krohn	fi	cy	
-53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Emperor of Hindustan Jahangir		bh	
-53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Emperor of Hindustan Jahangir		bh	
+53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Jahangir		bhI	
+53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Jahangir		bhI	
 70879	The mirrors of Tuzun Thune	Robert E. Howard		+xy	
 50115	Struggles and Triumphs: or, Forty Years' Recollections of P. T. Barnum	P. T. Barnum		b	9
 48983	The Sports and Pastimes of the People of England	Joseph Strutt		h	9
@@ -304,7 +304,7 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 63226	Flytraps and Their Operation [1921]	F. C. Bishopp		!s	
 68590	The Christmas Bishop	Winifred Margaretta Kirkland		+	
 57212	Doctor Quintard, Chaplain C.S.A. and second Bishop of Tennessee: being his story of the War (1861-1865)	C. T. Quintard		bhz	
-75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhr	
+75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhIr	
 77881	Old Mexico and her lost provinces: A journey in Mexico, southern California, and Arizona by way of Cuba	William Henry Bishop			10
 60731	G. A. Selwyn, D.D.: Bishop of New Zealand and Lichfield	Louise Creighton		bh	
 68887	Bishop Joseph Blount Cheshire: His Life and Work	Lawrence Foushee London		!bhr	
@@ -345,13 +345,13 @@ lets-read/757f3d60-3eab-489d-80cb-a28cd8d6c016	Long Live Friendship! A Humorous 
 35229	The Alpine Fay: A Romance	E. Werner		l	
 62789	Peregrinazioni d'uno zingaro per laghi ed Alpi	Valentino Carrera	it	t	
 77106	Väkevämmän tiellä: 3-näytöksinen näytelmä	Eero Alpi	fi	d	
-7951	Glimpses of Bengal	Rabindranath Tagore			
-17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+	
-59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hz	2
-10946	Three Frenchmen in Bengal	Samuel Charles Hill		hz	
-10999	Tales of Bengal	S. B. Banerjea		y	
+7951	Glimpses of Bengal	Rabindranath Tagore		I	
+17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+I	
+59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hIz	2
+10946	Three Frenchmen in Bengal	Samuel Charles Hill		hIz	
+10999	Tales of Bengal	S. B. Banerjea		Iy	
 50751	The Teacup Club	Elisa Armstrong Bengough		u	
-52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		h	
+52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		hI	
 10928	Bengal Dacoits and Tigers	Maharani of Cooch Behar Sunity Devee		+a	
 69745	The Grip cartoons: vols. I & II, May 1873 to May 1874	J. W. Bengough		hju	12
 36703	A Bayard From Bengal	F. Anstey		u	2

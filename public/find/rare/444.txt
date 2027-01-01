@@ -94,7 +94,7 @@ lets-read/5dbbc8d5-d03c-4aaf-a82b-7dcbe9eb2770	The White Elephant	Let’s Read		
 9600	The Works of John Greenleaf Whittier, Complete	John Greenleaf Whittier		o	
 465	The Mountains	Stewart Edward White		ant	
 9580	Anti-Slavery Poems and Songs of Labor and Reform, Complete	John Greenleaf Whittier		o	
-52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfv	8
+52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfIv	8
 39742	Half a Man: The Status of the Negro in New York	Mary White Ovington		h	
 20933	The Natural History of Selborne, Vol. 1	Gilbert White		n	
 45825	The Aeroplane	Claude Grahame-White and Harry Harper		!h	6
@@ -166,7 +166,7 @@ lets-read/5dbbc8d5-d03c-4aaf-a82b-7dcbe9eb2770	The White Elephant	Let’s Read		
 1370	Autobiography of Andrew Dickson White — Volume 2	Andrew Dickson White		bh	
 17407	A Journal of the Swedish Embassy in the Years 1653 and 1654, Vol II.	Bulstrode Whitelocke		h	
 35725	The Wound Dresser	Walt Whitman		bhz	
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bhI	
 75827	Lukundoo, and other stories	Edward Lucas White		+afvwxy	
 4698	Whitefoot the Wood Mouse	Thornton W. Burgess		+!c	
 11141	A Summer in Leslie Goldthwaite's Life.	A. D. T. Whitney			
@@ -250,7 +250,7 @@ lets-read/5dbbc8d5-d03c-4aaf-a82b-7dcbe9eb2770	The White Elephant	Let’s Read		
 30342	Whitman: A Study	John Burroughs			
 52634	Women's Work	A. A. Brooke and Margaret Whitley		h	
 73825	Wild flowers of the north-eastern states: Being three hundred and eight individuals common to the…	Ellen Miller and Margaret C. Whiting		n	21
-62346	In Black and White	Rudyard Kipling		y	
+62346	In Black and White	Rudyard Kipling		Iy	
 8532	Andivius Hedulio: Adventures of a Roman Nobleman in the Days of the Empire	Edward Lucas White		ah	
 18684	A Certain Rich Man	William Allen White		h	
 41942	Whitman's Ride Through Savage Lands, with Sketches of Indian Life	Oliver W. Nixon		h	
@@ -482,7 +482,7 @@ lets-read/a46382ed-3318-4bb2-b762-c3d8caea0b05	Over the Blue Circle	Let’s Read
 19991	The Fox Jumps Over the Parson's Gate			+clu	2
 12335	Overland: A Novel	John William De Forest		+ah	
 16632	Over Here	Edgar A. Guest		!hoz	
-12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		t	
+12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		It	
 66226	Overweight and Underweight	Metropolitan Life Insurance Company			
 1313	Over the Sliprails	Henry Lawson		y	
 20473	Grace Harlowe's Third Year at Overton College	Josephine Chase		+c	
@@ -495,7 +495,7 @@ lets-read/a46382ed-3318-4bb2-b762-c3d8caea0b05	Over the Blue Circle	Let’s Read
 45627	Wings Over the Rockies; Or, Jack Ralston's New Cloud Chaser	Ambrose Newcomb		a	
 6858	Grace Harlowe's Second Year at Overton College	Josephine Chase		+c	
 32251	Applied Physiology, Including the Effects of Alcohol and Narcotics	Frank Overton		+	
-12617	Recollections of Calcutta for over Half a Century	Montague Massey		bh	2
+12617	Recollections of Calcutta for over Half a Century	Montague Massey		bhI	2
 46085	The Boy Allies with Pershing in France; Or, Over the Top at Chateau Thierry	Clair W. Hayes		+ah	
 10584	Air Service Boys over the Atlantic; Or, The Longest Flight on Record	Charles Amory Beach		ah	
 71918	The overlord's thumb	Robert Silverberg		x	
@@ -725,7 +725,7 @@ lets-read/a46382ed-3318-4bb2-b762-c3d8caea0b05	Over the Blue Circle	Let’s Read
 49860	The Smuggler of King's Cove; or, The Old Chapel Mystery	Sylvanus Cobb		+ae	
 69433	Smugglers' Island and the devil fires of San Moros	Clarissa A. Kneeland		ac	7
 67468	Smuggling & Smugglers in Sussex			h	
-61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		h	
+61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		hI	
 74489	A royal smuggler: or, The adventures of two boys in the Indian Archipelago	William Dalton			
 5248	The "Dock Rats" of New York; Or, The Smuggler Band's Last Stand	Old Sleuth		+ae	
 67826	Contraband: A Tale of Modern Smugglers	Erle Spencer		+a	

@@ -97,7 +97,7 @@ lets-read/0e1d9724-46b4-45d9-b91c-83b8e7d74e4a	Tomato	Let’s Read		+A		https://
 67127	The Origin, Tendencies and Principles of Government	Victoria C. Woodhull		h	
 4762	Civil Government of Virginia	William Fayette Fox			
 17971	The Abolition Of Slavery The Right Of The Government Under The War Power			hz	
-37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hi	
+37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hiI	
 27528	Rules and regulations governing maternity hospitals and homes ... September, 1922	California. State Board of Charities and Corrections			
 12895	Capt. W. F. Drannan, Chief of Scouts, As Pilot to Emigrant and Government Trains, Across the Plains of the…	William F. Drannan		+abh	
 9406	Government by the Brewers?	Adolph Keitel		h	
@@ -120,7 +120,7 @@ lets-read/0e1d9724-46b4-45d9-b91c-83b8e7d74e4a	Tomato	Let’s Read		+A		https://
 42717	Regulations for the establishment and government of the Royal Military Asylum	Duke of York's Royal Military School		h	
 59349	Through Connemara in a governess cart	E. Oe. Somerville and Martin Ross		tu	5
 33551	Memorandum to the Government of the United States on the Recognition of the Ukrainian People's Republic	IUliian Bachynskyi		h	
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hIz	3
 10537	The Governors	E. Phillips Oppenheim		+	
 66537	Del governo della peste e della maniera di guardarsene	Lodovico Antonio Muratori	it	h	
 36471	United States Government Publications, v. 8 Jan.-Jun. 1892			h	

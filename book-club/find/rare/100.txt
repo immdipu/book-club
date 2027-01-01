@@ -189,7 +189,7 @@
 63358	Memoir of Roger Williams, the Founder of the State of Rhode-Island	James D. Knowles		bh	
 18367	Contes, Tome I	Madame d' Aulnoy	fr	fvxy	
 46365	Our Schools in War Time—and After	Arthur D. Dean		h	3
-36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfvy	
+36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfIvy	
 46040	The Kindred of the Wild: A Book of Animal Life	Charles G. D. Roberts		ny	4
 50524	The Letter of Petrus Peregrinus on the Magnet, A.D. 1269	de Maricourt Pierre		hs	
 45301	Mother Goose for Grown Folks	A. D. T. Whitney		+ou	9
@@ -237,7 +237,7 @@
 38317	Annals of the Bodleian Library, Oxford, A.D. 1598-A.D. 1867	William Dunn Macray		h	
 9497	Twilight in Italy	D. H. Lawrence		+t	
 29135	With the Night Mail: A Story of 2000 A.D.	Rudyard Kipling		x	
-22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhrv	
+22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhIrv	
 42990	In Unfamiliar England	Thos. D. Murphy		ht	6
 52010	Some Animal Stories	Charles G. D. Roberts		y	
 73691	Reflections on the death of a porcupine and other essays	D. H. Lawrence		q	
@@ -309,7 +309,7 @@
 46467	The Remarkable History of Sir Thomas Upmore, bart., M.P., formerly known as "Tommy Upmore"	R. D. Blackmore			
 46757	Fighting the Boche Underground	H. D. Trounce		bhz	
 7474	The Ancient East	D. G. Hogarth		h	
-30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fvy	2
+30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fIvy	2
 48114	Apologia della vita politica di F.-D. Guerrazzi	Francesco Domenico Guerrazzi	it	bh	
 46116	Canada in Flanders, Volume III	Charles G. D. Roberts		!hz	
 8684	The Conquest of America: A Romance of Disaster and Victory, U.S.A., 1921 A.D.	Cleveland Moffett		hxz	
@@ -333,7 +333,7 @@
 23018	Goethe's Faust	J. D. Bierens de Haan	nl	q	
 38148	The Geography of the Region about Devil's Lake and the Dalles of the Wisconsin	Rollin D. Salisbury and Wallace Walter Atwood		s	8
 48028	The Metaphysic of Christianity and Buddhism: A Symphony	D. M. Strong		qr	
-55465	The Peoples of India	J. D. Anderson			
+55465	The Peoples of India	J. D. Anderson		I	
 71863	Nigeria: Its peoples and its problems	E. D. Morel		ht	4
 50483	Reminiscences of a Soldier of the Orphan Brigade	Lot D. Young		bhz	
 75279	The ugly-girl papers: or, Hints for the toilet	S. D. Power			
@@ -403,7 +403,7 @@
 21036	My Friend Smith: A Story of School and City Life	Talbot Baines Reed		+c	
 21137	Parkhurst Boys, and Other Stories of School Life	Talbot Baines Reed		cy	
 21044	The Willoughby Captains	Talbot Baines Reed		+ach	
-21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac	
+21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		acI	
 17522	Practical Essays	Alexander Bain		pq	
 20991	Follow My Leader: The Boys of Templeton	Talbot Baines Reed		c	
 48910	A Digit of the Moon: A Hindoo Love Story	F. W. Bain		flv	

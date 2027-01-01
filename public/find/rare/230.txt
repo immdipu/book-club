@@ -143,7 +143,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 12806	Dick Prescott's Third Year at West Point; Or, Standing Firm for Flag and Honor	H. Irving Hancock		+	
 68879	La firmao de la kato kiu pilkludas	Honoré de Balzac	eo	l	
 41373	Secret history of the English occupation of Egypt: being a personal narrative of events	Wilfrid Scawen Blunt and Aḥmad ʻUrābī		h	
-49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bh	
+49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bhI	
 17213	The Future of Islam	Wilfrid Scawen Blunt		h	
 78995	Gordon at Khartoum: being a personal narrative of events	Wilfrid Scawen Blunt			
 43066	Griselda: a society novel in rhymed verse	Wilfrid Scawen Blunt		+o	
@@ -172,7 +172,6 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 73161	La Montserrat: Novela de costums del nostre temps	Dolores Monserdá de Maciá	ca		
 43281	Cripps, the Carrier: A Woodland Tale	R. D. Blackmore			
 22886	Cinderella in the South: Twenty-Five South African Tales	Arthur Shearly Cripps		+fvy	
-7377	Five Lectures on Reincarnation	Swami Abhedananda		qr	
 15682	De Leeuw van Vlaanderen	Hendrik Conscience	nl	h	
 11208	De legende en de heldhaftige, vroolijke en roemrijke daden van Uilenspiegel en Lamme Goedzak in Vlaanderenland…	Charles de Coster	nl	hu	3
 13625	De Kerels van Vlaanderen	Hendrik Conscience	nl	h	

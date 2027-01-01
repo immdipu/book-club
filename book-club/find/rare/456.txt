@@ -38,7 +38,7 @@
 28992	James Madison	Sydney Howard Gay		bh	
 34193	The True Benjamin Franklin	Sydney George Fisher		bh	
 52738	Old Glass and How to Collect it	J. Sydney Lewis		h	11
-48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hl	
+48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hIl	
 60658	Old Houses in Holland	Sydney R. Jones		!hj	10
 12994	Sydney Smith	George William Erskine Russell		b	
 4063	Peter Plymley's Letters, and Selected Essays	Sydney Smith		ru	
@@ -47,9 +47,9 @@
 73566	Aeroplane construction: A handbook on the various methods and details of construction employed in the building…	Sydney Camm		!	9
 41033	The Silver Shield: An Original Comedy in Three Acts	Sydney Grundy		+du	
 64380	The fauna of the deep sea	Sydney J. Hickson		ns	3
-48742	The Missionary: An Indian Tale; vol. I	Sydney Morgan		hl	
+48742	The Missionary: An Indian Tale; vol. I	Sydney Morgan		hIl	
 31730	Subspeciation in the Meadow Mouse, Microtus montanus, in Wyoming and Colorado	Sydney Anderson		!ns	
-48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hl	
+48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hIl	
 51340	The Mentor: The Metropolitan Museum of Art, Vol. 6, Num. 9, Serial No. 157, June 15, 1918	Sydney P. Noe		!j	
 46044	A Little Change: A Farce in One Scene	Sydney Grundy		+du	
 18815	The Mark of the Beast	Sydney Watson		rx	
@@ -61,8 +61,8 @@
 9993	Captivating Mary Carstairs	Henry Sydnor Harrison		+u	
 51047	Pollony Undiverted	Sydney J. Van Scyoc		+!x	
 19895	The American Revolution and the Boer War, An Open Letter to Mr. Charles Francis Adams on His Pamphlet "The…	Sydney George Fisher		hz	
-66471	Like Another Helen	Sydney C. Grier		h	
-74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ah	
+66471	Like Another Helen	Sydney C. Grier		hI	
+74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ahI	
 68722	"In the twinkling of an eye"	Sydney Watson		r	
 1337	Shelley	Sydney Waterlow		b	
 61208	Sydney Lisle, the Heiress of St. Quentin	Dorothea Moore		+cl	
@@ -76,14 +76,14 @@
 63334	Ireland in Travail	Joice NanKivell Loch and Sydney Loch		+!hz	
 31280	Mammals of the Grand Mesa, Colorado	Sydney Anderson		!ns	
 31084	Neotropical Bats from Western México	Sydney Anderson		!ns	
-66229	The Warden of the Marches	Sydney C. Grier		h	2
+66229	The Warden of the Marches	Sydney C. Grier		hI	2
 63238	Pelican Pool: A Novel	Sydney Loch		+	
 30942	Extensions of Known Ranges of Mexican Bats	Sydney Anderson		!ns	
 66325	A Crowned Queen: The Romance of a Minister of State	Sydney C. Grier		hl	
 66558	The Prince of the Captivity: The Epilogue to a Romance	Sydney C. Grier		l	
 66076	Peace with Honour	Sydney C. Grier		h	4
 60046	Tatlings	Sydney Tremayne		!u	
-24535	The Path to Honour	Sydney C. Grier		hl	
+24535	The Path to Honour	Sydney C. Grier		hIl	
 66280	An Uncrowned King: A Romance of High Politics	Sydney C. Grier		hl	
 65895	The Advanced-Guard	Sydney C. Grier		h	
 66851	The Prize	Sydney C. Grier		h	
@@ -238,7 +238,7 @@
 42130	For the Honor of Randall: A Story of College Athletics	Lester Chadwick		+!a	
 7929	Parisians in the Country	Honoré de Balzac			
 1481	A Daughter of Eve	Honoré de Balzac			
-39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		h	
+39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		hI	
 1811	Massimilla Doni	Honoré de Balzac		l	
 8150	A Street of Paris and Its Inhabitant	Honoré de Balzac		+	
 1884	The Exiles	Honoré de Balzac		h	
@@ -286,7 +286,7 @@
 1841	Z. Marcas	Honoré de Balzac			
 37563	A Man of Honor	George Cary Eggleston		l	
 56569	The Right Honourable Sir Henry Enfield Roscoe P.C., D.C.L., F.R.S.	T. E. Thorpe		bs	
-53036	His Honour, and a Lady	Sara Jeannette Duncan			
+53036	His Honour, and a Lady	Sara Jeannette Duncan		I	
 11278	Folk-Tales of Napoleon	Aleksandr Amfiteatrov and Honoré de Balzac		fhvy	
 15778	The Honorable Miss: A Story of an Old-Fashioned Town	L. T. Meade		+	
 1189	The Message	Honoré de Balzac		y	
@@ -424,7 +424,7 @@
 32089	Memoir of Jared Sparks, LL.D.	Brantz Mayer		bh	
 10352	The Works of Samuel Johnson, LL.D. Volume 11.	Samuel Johnson		h	
 20801	Some Remains (hitherto unpublished) of Joseph Butler, LL.D.	Joseph Butler		qr	
-75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhr	
+75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhIr	
 26133	Trial of Duncan Terig, alias Clerk, and Alexander Bane Macdonald	Walter Scott		h	
 42473	Encyclopaedia Britannica, 11th Edition, "Matter" to "Mecklenburg"			hs	
 35852	In the Year '13: A Tale of Mecklenburg Life	Fritz Reuter		+h	

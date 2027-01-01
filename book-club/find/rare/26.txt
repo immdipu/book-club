@@ -230,7 +230,7 @@
 77783	The gateway to China: pictures of Shanghai	Mary Ninde Gamewell			4
 76593	Das Leben und die Meinungen von Herrn Tristram Shandy	Laurence Sterne	de	u	
 64026	Shannach—The Last	Leigh Brackett		+!ax	
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 72011	Nobody's Rose: or, The girlhood of Rose Shannon	Adele E. Thompson			
 12989	The Lady of Big Shanty	F. Berkeley Smith		+a	
 29933	Le Tour du Monde; Shangaï, la métropole chinoise		fr	ht	

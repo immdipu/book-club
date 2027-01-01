@@ -5,7 +5,7 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 69262	History for ready reference, Volume 4, Nicæa to Tunis	J. N. Larned		h	6
 16751	McGuffey's Sixth Eclectic Reader	William Holmes McGuffey			
 22627	German Science Reader	Charles Frederick Kroeh	de	ms	
-16578	The Kipling Reader	Rudyard Kipling		+aoy	
+16578	The Kipling Reader	Rudyard Kipling		+aIoy	
 19721	The Literary World Seventh Reader			!cfov	
 26935	Conservation Reader	Harold W. Fairbanks		cn	5
 53456	Young Readers Science Fiction Stories	Richard M. Elam		+!cxy	
@@ -64,7 +64,7 @@ lets-read/0c816d85-370d-418d-bda1-d68105fa58a2	Rohana Reads Aloud	Let’s Read		
 3702	Foul Play	Charles Reade and Dion Boucicault		+l	
 51975	Fourth Reader: The Alexandra Readers	W. A. McIntyre and others		co	11
 16936	Parker's Second Reader	Richard Green Parker		c	2
-13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cr	
+13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cIr	
 49283	Edgar the Ready: A Tale of the Third Edward's Reign	W. P. Shervill		ah	
 1489	The New McGuffey First Reader	William Holmes McGuffey		c	
 15005	Readings in the History of Education: Mediaeval Universities	Arthur O. Norton		!h	

@@ -21,7 +21,7 @@ lets-read/98e75187-1775-46a2-a459-0af6689b6cf9	The Nun	Let’s Read		+A		https:/
 64638	The Irish Guards in the Great War, Volume 1 (of 2): The First Battalion	Rudyard Kipling		hz	7
 49742	The Battle of April 19, 1775	Frank Warren Coburn		hz	2
 55221	The Battle of the Marne	G. H. Perris		hz	
-10366	Freedom's Battle	Mahatma Gandhi		hr	
+10366	Freedom's Battle	Mahatma Gandhi		hIr	
 41282	The Strange Adventures of Andrew Battell, of Leigh, in Angola and the Adjoining Regions	Andrew Battell		ht	
 20377	The 23rd (Service) Battalion Royal Fusiliers (First Sportsman's)	Fred W. Ward		+hz	
 60156	Dictionary of Battles	Thomas Benfield Harbottle		hz	
@@ -187,7 +187,7 @@ lets-read/98e75187-1775-46a2-a459-0af6689b6cf9	The Nun	Let’s Read		+A		https:/
 74890	Forty-two years amongst the Indians and Eskimo: pictures from the life of the Right Reverend John Horden…	Beatrice Batty		bhr	
 36323	Two Boys of the Battleship; Or, For the Honor of Uncle Sam	Frank V. Webster		+acz	
 48338	The Command in the Battle of Bunker Hill	Richard Frothingham		hz	
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 58417	The Battle of the Rivers	Edmund Dane		hz	
 32073	The Regular Brigade of the Fourteenth Army Corps, the Army of the Cumberland, in the Battle of Stone River, or…	Frederick Phisterer		hz	
 56872	Minerva's Manoeuvres: The Cheerful Facts of a "Return to Nature"	Charles Battell Loomis		+u	
@@ -301,7 +301,7 @@ lets-read/98e75187-1775-46a2-a459-0af6689b6cf9	The Nun	Let’s Read		+A		https:/
 50901	Das Abendmahl im Zusammenhang mit dem Leben Jesu und der Geschichte des Urchristentums	Albert Schweitzer	de	!hqr	
 46912	Der Schwierige: Lustspiel in drei Akten	Hugo von Hofmannsthal	de	+d	
 38654	Great opera stories: taken from original sources in old German	Millicent Schwab Bender		+!cfjv	
-73950	Schwartz of Tanjore	Jesse Page		bh	2
+73950	Schwartz of Tanjore	Jesse Page		bhI	2
 76284	Paul and his interpreters: A critical history	Albert Schweitzer		!hr	
 43163	Die schwarzen Brüder: Eine abentheuerliche Geschichte. 1/3	Heinrich Zschokke	de	+a	
 61891	Der Schwarzwald	Ludwig Neumann	de	t	32

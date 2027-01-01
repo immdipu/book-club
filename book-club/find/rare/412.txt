@@ -89,7 +89,7 @@ lets-read/6b899dec-6691-4225-aa5a-7454d7e6aa3d	Our Superhero Edhi Baba	Let’s R
 55959	The Coming of the White Men: Stories of How Our Country Was Discovered	Mary Hazelton Blanchard Wade		+ach	
 44541	The Last Link: Our Present Knowledge of the Descent of Man	Ernst Haeckel		s	
 4476	One of Our Conquerors — Complete	George Meredith			
-41977	Our Little Hindu Cousin	Blanche McManus		c	
+41977	Our Little Hindu Cousin	Blanche McManus		cI	
 45367	Our English Towns and Villages	H. R. Wilton Hall		h	2
 46485	Our Little Spanish Cousin	Mary F. Nixon-Roulet		c	
 43252	Tessa, Our Little Italian Cousin	Mary Hazelton Blanchard Wade		+c	
@@ -305,7 +305,7 @@ lets-read/8ed629c3-6144-47cb-bf9e-747e2da2ad9c	Black Ant	Let’s Read		+A		https
 lets-read/da934b30-d379-4b32-9d06-acd4d2b053bd	The Black Forest is Dangerous	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/da934b30-d379-4b32-9d06-acd4d2b053bd/The-Black-Forest-is-Dangerous_eng_PORTRAIT_V12024.04.03T124126+0000.pdf	https://letsread-images.hamropatro.com/IeGAXjFq4AUrQ1FfI_A9ESgpYwU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/5e946f20-9cd0-4e3f-8831-41aeea3af168.jpg
 26599	A Black Adonis	Linn Boyd Porter		+	
 24787	The South of France—East Half	C. B. Black		t	8
-1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+ac	
+1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+acI	
 22109	The Black Wolf Pack	Daniel Carter Beard		ac	
 21854	The Woman in Black	E. C. Bentley		+e	
 69018	Geographical etymology: a dictionary of place-names giving their derivations	Christina Blackie		h	
@@ -315,7 +315,7 @@ lets-read/da934b30-d379-4b32-9d06-acd4d2b053bd	The Black Forest is Dangerous	Let
 26687	Black spirits & white: a book of ghost stories	Ralph Adams Cram		wxy	
 12649	Analyzing Character	Katherine M. H. Blackford and Arthur Newcomb		ip	3
 55307	The Black Monk, and Other Stories	Anton Pavlovich Chekhov		+y	
-17824	Little Black Sambo	Helen Bannerman		c	
+17824	Little Black Sambo	Helen Bannerman		cI	
 45815	The Great Pestilence (A.D. 1348-9), Now Commonly Known as the Black Death	Francis Aidan Gasquet		h	
 6764	Army Life in a Black Regiment	Thomas Wentworth Higginson		bhz	
 23529	Blackwood's Edinburgh Magazine - Volume 55, No. 344, June, 1844			fv	
@@ -395,7 +395,7 @@ lets-read/da934b30-d379-4b32-9d06-acd4d2b053bd	The Black Forest is Dangerous	Let
 45380	Artists and Arabs; Or, Sketching in Sunshine	Henry Blackburn		jt	31
 49075	Alice Lorraine: A Tale of the South Downs	R. D. Blackmore			
 64843	Around the Black Sea	William Eleroy Curtis		t	15
-11162	The Story of Little Black Mingo	Helen Bannerman		+ac	
+11162	The Story of Little Black Mingo	Helen Bannerman		+acI	
 26484	Blackwood's Edinburgh Magazine, Volume 61, No. 380, June, 1847			ht	
 41022	Clara Vaughan, Volume 3 (of 3)	R. D. Blackmore		l	
 47942	Chats on Oriental China	J. F. Blacker		j	4
@@ -499,7 +499,7 @@ lets-read/da934b30-d379-4b32-9d06-acd4d2b053bd	The Black Forest is Dangerous	Let
 11988	The Human Chord	Algernon Blackwood			
 32664	Black Amazon of Mars	Leigh Brackett		+!ax	
 44361	Blackwood's Edinburgh Magazine, Vol. 70, No. 431, September 1851			aht	
-62346	In Black and White	Rudyard Kipling		y	
+62346	In Black and White	Rudyard Kipling		Iy	
 17197	The Black Box	E. Phillips Oppenheim		+e	2
 18917	Goldsmith	William Black		b	
 65971	Red and Black	Grace S. Richmond		!	

@@ -59,7 +59,7 @@
 3642	The Belgian Twins	Lucy Fitch Perkins		+ch	
 19101	The girl with the green eyes: A play in four acts	Clyde Fitch		+d	
 4086	The Scotch Twins	Lucy Fitch Perkins		+c	
-65425	The Tale of the Great Mutiny	W. H. Fitchett		hz	2
+65425	The Tale of the Great Mutiny	W. H. Fitchett		hIz	2
 27233	The Critic in the Orient	George Hamlin Fitch		t	4
 28426	The Italian Twins	Lucy Fitch Perkins		ac	
 28889	The Mexican Twins	Lucy Fitch Perkins		+c	4

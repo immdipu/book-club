@@ -99,23 +99,23 @@
 67916	Uhkea markiisi	Rafael Sabatini	fi	hl	
 70960	Kuninkaan miekkamies: Historiallinen seikkailuromaani	Rafael Sabatini	fi	ah	
 78860	Historiallisia öitä: Ensimmäinen sarja	Rafael Sabatini	fi		
-26621	The Story of Madras	Glyn Barlow		h	
+26621	The Story of Madras	Glyn Barlow		hI	
 73109	Sonnets and madrigals of Michelangelo Buonarroti	Michelangelo Buonarroti		o	2
 37590	Córdoba	Pedro D. Madrazo	es	hjt	7
 63020	Madrid: an historical description and handbook of the Spanish capital	Albert Frederick Calvert		ht	
 58059	La madre naturaleza (2ª parte de Los pazos de Ulloa)	Emilia Pardo Bazán	es	l	
 13243	In the Palace of the King: A Love Story of Old Madrid	F. Marion Crawford		hl	
-69383	In Old Madras	B. M. Croker		h	
+69383	In Old Madras	B. M. Croker		hI	
 65040	An Apache Campaign in the Sierra Madre	John Gregory Bourke		hz	2
 76484	Der Schatz der Sierra Madre	B. Traven	de	+!a	
 29999	Costumes Madrilenos	S. de Magalhães Lima	pt	t	
 29114	La cour et la ville de Madrid vers la fin du XVIIe siècle	Madame d' Aulnoy	fr	t	
-52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hz	
+52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hIz	
 54368	Die Harpyen von Madrit, oder die Postkutsche	Alonso de Castillo Solórzano	de	a	
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 29301	El Manuscrito de mi madre	Alix de Lamartine	es	b	
 70932	L'antica madre	Antonio Beltramelli	it		
-75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhr	
+75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhIr	
 77018	Madri.... per ridere: romanzo	Cesare Tronconi	it	u	
 37729	A Discourse Presented to the Most Serene Don Cosimo II., Great Duke of Tuscany, Concerning the Natation of…	Galileo Galilei		s	
 49390	Der Tod des Cosimo	Paul Ernst	de	h	
@@ -175,7 +175,7 @@
 73649	Ye butcher, ye baker, ye candlestick-maker: Being sundry amusing and instructive verses for both old and…	Robert Seaver		cou	
 72002	Christmas in Chicago	Fanny Butcher		!h	
 41908	The Visions of Dom Francisco de Quevedo Villegas	Francisco de Quevedo			
-52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		h	
+52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		hI	
 30355	O senhor Dom Miguel I, e a senhora Dona Maria II	João Augusto Novaes Vieira	pt	h	
 2406	Die Geschwister: Ein Schauspiel in einem Akt	Johann Wolfgang von Goethe	de	+d	
 62233	Salome: Tragödie in Einem Akt	Oscar Wilde	de	+d	

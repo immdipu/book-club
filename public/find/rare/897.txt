@@ -21,11 +21,11 @@
 40709	Facts and Figures Concerning the Hoosac Tunnel	John J. Piper		h	
 41683	Figurák. (Furcsa emberekről furcsa históriák.)	Géza Gárdonyi	hu	uy	
 78972	Figure piping: its methods and its uses.	F. Russell			4
-20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hr	
+20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hIr	
 48857	Figuras americanas: Galería de hombres illustres	Miguel Agustin Pérez	es	bh	
 63680	Las figuras de cera: novela	Pío Baroja	es	h	
 23412	The Figure In The Mirage	Robert Hichens		+	
-31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fov	
+31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fIov	
 68985	Infanta: tragédia	Manuel de Figueiredo	pt	!d	
 22729	Testamento Poetico-Anachreontico	João de Figueiredo Maio e Lima	pt	o	
 63606	Lupe	Affonso Celso de Assis Figueiredo Affonso Celso	pt		

@@ -50,7 +50,7 @@ lets-read/78e08f8b-3957-4f08-b7eb-fc955c406136	The Tent of Tip	Let’s Read		+A	
 19104	Secret societies and subversive movements	Nesta Helen Webster		!h	
 21639	When Patty Went to College	Jean Webster		hu	
 22277	Darry the Life Saver; Or, The Heroes of the Coast	Frank V. Webster		ac	
-6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fv	
+6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fIv	
 15384	The Real Adventure	Henry Kitchell Webster		l	
 238	Dear Enemy	Jean Webster		+	
 248	Webster's Unabridged Dictionary (2nd 100 Pages)	Noah Webster			
@@ -66,11 +66,11 @@ lets-read/78e08f8b-3957-4f08-b7eb-fc955c406136	The Tent of Tip	Let’s Read		+A	
 52651	Forest Trees of Texas: How to Know Them	Wilbur R. Mattoon and C. B. Webster		ns	7
 12915	The White Devil	John Webster		+d	
 12431	The Coquette, or, The History of Eliza Wharton	Hannah Webster Foster			
-40045	Voices in the Night	Flora Annie Webster Steel			
+40045	Voices in the Night	Flora Annie Webster Steel		I	
 7600	Select Speeches of Daniel Webster, 1817-1845	Daniel Webster			
 55625	Webster & Tourneur	John Webster and Cyril Tourneur		+d	
-40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		h	
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
+40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		hI	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
 21264	The Four-Pools Mystery	Jean Webster		+e	
 10852	Hardy Ornamental Flowering Trees and Shrubs	Angus D. Webster		n	
 72654	The displaying of supposed witchcraft: Wherein is affirmed that there are many sorts of deceivers and…	John Webster		hqr	
@@ -78,28 +78,28 @@ lets-read/78e08f8b-3957-4f08-b7eb-fc955c406136	The Tent of Tip	Let’s Read		+A	
 31238	Noah Webster	Horace Elisha Scudder		bh	
 7960	Early European History	Hutton Webster		h	
 1663	Webster's Seventh of March Speech and the Secession Movement, 1850	Herbert Darling Foster		h	
-40136	The Mercy of the Lord	Flora Annie Webster Steel		h	
+40136	The Mercy of the Lord	Flora Annie Webster Steel		hI	
 46761	The Wheat Princess	Jean Webster		+l	
 41300	Daniel Webster for Young Americans	Daniel Webster		h	4
 51987	Webster—Man's Man	Peter B. Kyne		!alu	
 50087	The Turning of Griggsby: Being a Story of Keeping up with Dan'l Webster	Irving Bacheller		+lu	
-40142	Miss Stuart's Legacy	Flora Annie Webster Steel			
-39832	In the Permanent Way	Flora Annie Webster Steel			
-18307	The Adventures of Akbar	Flora Annie Webster Steel		ach	
+40142	Miss Stuart's Legacy	Flora Annie Webster Steel		I	
+39832	In the Permanent Way	Flora Annie Webster Steel		I	
+18307	The Adventures of Akbar	Flora Annie Webster Steel		achI	
 41673	Nullification, Secession, Webster's Argument, and the Kentucky and Virginia Resolutions	Caleb William Loring		h	
 75857	Daddy Long-Legs: A comedy in four acts	Jean Webster		+d	2
 39813	A Sovereign Remedy	Flora Annie Webster Steel		+	
 42443	Vadertje Langbeen	Jean Webster	nl	+cl	
-39794	King-Errant	Flora Annie Webster Steel		h	
+39794	King-Errant	Flora Annie Webster Steel		hI	
 20358	Jerry Junior	Jean Webster		lu	
 21794	The Boy from the Ranch; Or, Roy Bradner's City Experiences	Frank V. Webster		+a	
-39991	The Hosts of the Lord	Flora Annie Webster Steel		h	
+39991	The Hosts of the Lord	Flora Annie Webster Steel		hI	
 42768	Much Ado About Peter	Jean Webster		+lu	
 35044	The Boys of the Wireless; Or, A Stirring Rescue from the Deep	Frank V. Webster		+ac	
-39795	In the Guardianship of God	Flora Annie Webster Steel			
-39821	From the Five Rivers	Flora Annie Webster Steel			
-39987	The Flower of Forgiveness	Flora Annie Webster Steel			
-39985	The Potter's Thumb	Flora Annie Webster Steel			
+39795	In the Guardianship of God	Flora Annie Webster Steel		I	
+39821	From the Five Rivers	Flora Annie Webster Steel		I	
+39987	The Flower of Forgiveness	Flora Annie Webster Steel		I	
+39985	The Potter's Thumb	Flora Annie Webster Steel		I	
 30431	Calumet 'K'	Samuel Merwin and Henry Kitchell Webster		+	
 76876	Webster's practical forestry: A popular handbook on the rearing and growth of trees for profit or ornament	Angus D. Webster		ns	4
 13047	Daniel Webster	Henry Cabot Lodge		bh	
@@ -107,7 +107,7 @@ lets-read/78e08f8b-3957-4f08-b7eb-fc955c406136	The Tent of Tip	Let’s Read		+A	
 18154	Calumet "K"	Samuel Merwin and Henry Kitchell Webster		+	
 39094	Two Boy Gold Miners; Or, Lost in the Mountains	Frank V. Webster		+ac	
 50420	History of the beef cattle industry in Illinois	Frank Webster Farley		!hs	
-39810	A Prince of Dreamers	Flora Annie Webster Steel		+h	
+39810	A Prince of Dreamers	Flora Annie Webster Steel		+hI	
 75767	The banker and the bear: The story of a corner in lard	Henry Kitchell Webster		+i	
 11890	Comrades of the Saddle; Or, The Young Rough Riders of the Plains	Frank V. Webster		+ac	
 20357	Jerry	Jean Webster		al	

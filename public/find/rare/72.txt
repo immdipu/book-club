@@ -23,7 +23,7 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 43628	Strange Stories from a Chinese Studio, Vol. 2 (of 2)	Songling Pu		fvy	
 26218	The Young Oarsmen of Lakeview	Edward Stratemeyer		+ac	
 46216	Carriages & Coaches: Their History & Their Evolution	Ralph Straus		h	
-40751	The Old Man of the Mountain	Herbert Strang		+a	2
+40751	The Old Man of the Mountain	Herbert Strang		+aI	2
 1265	Queen Victoria	Lytton Strachey		bh	
 22012	The Rover Boys on a Hunt; or, The Mysterious House in the Woods	Edward Stratemeyer		+ac	
 3071	The Golden Slipper, and Other Problems for Violet Strange	Anna Katharine Green		ey	
@@ -56,7 +56,7 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 22638	The Straw	Eugene O'Neill		+d	
 24683	Nan Sherwood at Palm Beach; or, Strange adventures among the orange groves	Annie Roe Carr		+ac	
 40364	The Blue Raider: A Tale of Adventure in the Southern Seas	Herbert Strang		+a	
-41489	One of Clive's Heroes: A Story of the Fight for India	Herbert Strang		ah	
+41489	One of Clive's Heroes: A Story of the Fight for India	Herbert Strang		ahI	
 7701	A Strange Story — Complete	Edward Bulwer Lytton Lytton		x	
 44245	Historic Oddities and Strange Events	S. Baring-Gould		h	
 25440	An Undivided Union	Oliver Optic and Edward Stratemeyer		ahz	
@@ -81,7 +81,7 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 41366	The Flying Boat: A Story of Adventure and Misadventure	Herbert Strang		a	
 41737	Burton of the Flying Corps	Herbert Strang		+ae	2
 44113	The Strand Magazine, Vol. 27, January 1904, No. 157			+ae	11
-42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ah	
+42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ahI	
 46452	The Strand Magazine, Vol. 01, No. 05, May 1891			aly	9
 1167	A Strange Disappearance	Anna Katharine Green		e	
 39728	In Far Bolivia: A Story of a Strange Wild Land	Gordon Stables		a	
@@ -170,7 +170,7 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 55329	Young Lord Stranleigh: A Novel	Robert Barr			
 1272	The Riddle of the Rhine: Chemical Strategy in Peace and War	Victor Lefebure		hsz	
 20432	Young Captain Jack; Or, The Son of a Soldier	Horatio Alger and Edward Stratemeyer		+h	
-16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ah	
+16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ahI	
 51956	The Strange Schemes of Randolph Mason	Melville Davisson Post		ey	
 43963	The Principles of Stratigraphical Geology	J. E. Marr		s	
 17636	The Mystery at Putnam Hall: The School Chums' Strange Discovery	Edward Stratemeyer		+ace	
@@ -358,7 +358,7 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 36443	King of the Air; Or, To Morocco on an Aeroplane	Herbert Strang		+a	
 75342	Tour of the Zero Club: or, Adventures amid ice and snow	Edward Stratemeyer		+ac	
 74748	Straws and prayer-books; dizain des diversions	James Branch Cabell		!qu	
-32102	Barclay of the Guides	Herbert Strang		ah	
+32102	Barclay of the Guides	Herbert Strang		ahI	
 77538	The aircraft boys of Lakeport: or, Rivals of the clouds	Edward Stratemeyer			2
 60074	The Mysterious Stranger and Other Cartoons	John T. McCutcheon		hju	25
 67881	Hilda Strafford: A California Story	Beatrice Harraden			
@@ -718,7 +718,7 @@ lets-read/fb0a080e-67c6-4307-ba4c-50cfafd39699	Curly and Straight	Let’s Read		
 30260	A New Doglike Carnivore, Genus Cynarctus, From the Clarendonian, Pliocene, of Texas	E. Raymond Hall and Walter Woelber Dalquest		!ns	
 13339	Les Pardaillan — Tome 02 : L'épopée d'amour	Michel Zévaco	fr	+h	
 17458	Le Roman Historique a l'Epoque Romantique - Essai sur l'Influence de Walter Scott	Louis Maigron	fr	h	
-64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	t	
+64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	It	
 70801	L'épopée blanche	Louis-Frédéric Rouquette	fr	+bh	
 17794	L'épouvante	Maurice Level	fr	e	
 17544	Lou catounet gascoun	Guillaume Ader	oc	+o	

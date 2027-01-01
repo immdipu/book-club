@@ -1,5 +1,6 @@
 // The list of free books, and the search in it. The list comes with the app, so the search needs no other site. It is
 // in many small files, so nobody downloads all of it. scripts/find/make-list.mjs makes the files.
+import { philosophy } from './philosophy.ts';
 import { fitsWish, type Wish, wishOf } from './topics.ts';
 import { distance, isClearSound, isSmallWord, keyWords, soundOf, wordsOf } from './words.ts';
 
@@ -72,7 +73,7 @@ const penalties = {
   longTitle: 6,
   topic: 7,
   /** The app is for people who practise English, but the others can still be found. */
-  otherLanguage: 3,
+  otherLanguage: 5,
 };
 /** A book with so many more points than the best one is not shown. */
 const maxDifference = 8;
@@ -193,6 +194,14 @@ export class BookList {
       .map((row) => readRow(row.text));
   }
 
+  /** These books in this order, as far as they are loaded. */
+  pick(ids: number[]): FoundBook[] {
+    return ids.flatMap((id) => {
+      const row = this.rows.find(({ text }) => text.startsWith(`${id}\t`));
+      return row ? [readRow(row.text)] : [];
+    });
+  }
+
   private weightOf(word: string, meanings: Meanings): number {
     let count = this.vocabulary.get(word)?.count ?? 0;
     if (count === 0) {
@@ -293,7 +302,10 @@ function bestOf(meanings: Meanings, words: string[]): number {
 
 // ---- Loading
 
-/** So many books are in popular.txt. The others are in the files of the words in their title and name. */
+/**
+ * So many books are in popular.txt, and a few rare ones for the philosophy shelves. The others are in the files of the
+ * words in their title and name.
+ */
 export const popularCount = 3300;
 const rareFileCount = 1000;
 
@@ -339,3 +351,14 @@ export async function loadBooksFor(query: string): Promise<void> {
 
 export const searchBooks = (query: string) => list.search(query);
 export const browseBooks = (topic: string) => list.browse(topic);
+
+export type Shelf = { name: string; books: FoundBook[] };
+
+/** Philosophy has several shelves. The books of any other kind are on one shelf without a name. */
+export function shelvesOf(topic: string): Shelf[] {
+  const shelves =
+    topic === 'q'
+      ? philosophy.map(({ name, books }) => ({ name, books: list.pick(books) }))
+      : [{ name: '', books: list.browse(topic) }];
+  return shelves.filter(({ books }) => books.length > 0);
+}

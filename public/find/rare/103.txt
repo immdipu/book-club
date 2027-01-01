@@ -121,7 +121,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let‚Ä
 775	When the Sleeper Wakes	H. G. Wells		x	
 27465	Birds in the Calendar	Frederick G. Aflalo		hn	
 40660	The Interpreter: A Tale of the War	G. J. Whyte-Melville		h	
-53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ah	
+53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ahI	
 54253	A Selected Bibliography of Virginia, 1607-1699	E. G. Swem and John M. Jennings		!h	3
 56484	The Future in America: A Search After Realities	H. G. Wells		hqt	
 39124	Voltaire: A Sketch of His Life and Works	J. M. Wheeler and G. W. Foote		bhq	
@@ -162,7 +162,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let‚Ä
 55096	The American Race	Daniel G. Brinton		h	
 14060	Mr. Britling Sees It Through	H. G. Wells		z	
 45617	Redskin and Cow-Boy: A Tale of the Western Plains	G. A. Henty		+ah	
-11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!jor	
+11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!Ijor	
 3829	Love Among the Chickens	P. G. Wodehouse		+!lu	
 59774	Thirty Strange Stories	H. G. Wells		+xy	
 55779	To Herat and Cabul: A Story of the First Afghan War	G. A. Henty		ah	
@@ -267,7 +267,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let‚Ä
 23113	To My Younger Brethren: Chapters on Pastoral Life and Work	H. C. G. Moule		r	
 20819	Aims and Aids for Girls and Young Women	G. S. Weaver			
 37631	Memoirs of the Life of Sir Walter Scott, Volume 6 (of 10)	J. G. Lockhart		b	
-47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hz	3
+47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hIz	3
 2805	With Lee in Virginia: A Story of the American Civil War	G. A. Henty		ah	
 17508	Certain Personal Matters	H. G. Wells		u	
 17766	With Wolfe in Canada: The Winning of a Continent	G. A. Henty		ah	
@@ -291,7 +291,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let‚Ä
 27356	Chelsea	G. E. Mitton		hj	
 47239	The Great North Road, the Old Mail Road to Scotland: York to Edinburgh	Charles G. Harper		ht	2
 48986	Around the Camp-fire	Charles G. D. Roberts		a	2
-22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		t	16
+22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		It	16
 21614	For the Temple: A Tale of the Fall of Jerusalem	G. A. Henty		ahz	
 7831	When London Burned : a Story of Restoration Times and the Great Fire	G. A. Henty		+ah	
 38805	The Works of Robert G. Ingersoll, Vol. 05 (of 12)	Robert Green Ingersoll		qr	
@@ -522,7 +522,7 @@ lets-read/9c587447-b5ac-4dc0-9302-3c54af9d48dc	Kim Looks for K and G Words	Let‚Ä
 48518	Chez les passants: fantaisies, pamphlets et souvenirs. Suivi de pages in√©dites	Auguste Villiers de L'Isle-Adam	fr	u	
 23013	"George Washington's" Last Duel	Thomas Nelson Page		hu	
 5636	Winding Paths	Gertrude Page			
-73950	Schwartz of Tanjore	Jesse Page		bh	2
+73950	Schwartz of Tanjore	Jesse Page		bhI	2
 20017	Pages for Laughing Eyes			+cy	
 18163	Patriotic Plays and Pageants for Young People	Constance D'Arcy Mackay		+!cdh	
 23512	Mam' Lyddy's Recognition	Thomas Nelson Page		+	

@@ -62,7 +62,7 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 42579	Scenic Mount Lowe and Its Wonderful Railway	George Wharton James		hnt	4
 43301	Wizard Will, the wonder worker	Prentiss Ingraham		+ac	
 52268	Wonder Stories of Travel	Eliot McCormick and others		at	3
-65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		ht	
+65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		hIt	
 45462	The Wonder of War on Land	Francis Rolt-Wheeler		+!hz	7
 26155	Two Wonderful Detectives; Or, Jack and Gil's Marvelous Skill	Old Sleuth		+e	
 11553	The wonders of prayer: A record of well authenticated and wonderful answers to prayer			r	
@@ -165,7 +165,7 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 59549	Signs & Wonders	J. D. Beresford		x	
 68534	Het wonderjaar: Eene gekkenwereld	Hendrik Conscience	nl	h	
 66047	The Continent of the Future: Africa and Its Wonderful Development	William Coppinger		hz	
-77569	The wondrous sickle, and other stories	A. L. O. E.			
+77569	The wondrous sickle, and other stories	A. L. O. E.		I	
 lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3695932f-f952-4eef-8b85-85a28bb1c418/Sleepy-Mr-Sloth_eng_PORTRAIT_V12024.04.03T174340+0000.pdf	https://letsread-images.hamropatro.com/hqOUNrL2pL9luGR7JSuIcRwxWnA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ff623963-a5b2-4988-a052-c9b6ea7be2e5.jpg
 48936	Up The Slot: Marines in the Central Solomons	Charles D. Melson		hz	6
 31737	The Sloths of Kruvny	Vern Fearing		+ux	
@@ -203,7 +203,7 @@ lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A	
 26040	Log-book of Timothy Boardman	Timothy Boardman		bhz	
 49585	Proceedings of a board of general officers held by order of His Excellency Gen. Washington, commander in chief…			hz	
 50598	The Dark Frigate	Charles Boardman Hawes		+ah	
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 55970	The Panama Canal	Harry Clow Boardman		h	
 39570	Polly's first year at boarding school	Dorothy Whitehill		+c	
 23916	Blue Bonnet in Boston; or, Boarding-School Days at Miss North's	Caroline Elliott Hoogs Jacobs and Lela Horn Richards		+c	

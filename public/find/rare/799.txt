@@ -420,7 +420,7 @@
 39575	Aurelia, oder, Der Traum und das Leben	Gérard de Nerval	de		3
 13687	Dakilang Asal	Aurelio Tolentino	tl	o	
 73526	Rapport sur un voyage botanique en Algérie, de Philippeville à Biskra et dans les Monts Aurès, entrepris en…	E. Cosson	fr	st	
-76130	Marc. Aurel. Antoninus elmélkedései	Emperor of Rome Marcus Aurelius	hu	q	
+76130	Marc. Aurel. Antoninus elmélkedései	Marcus Aurelius	hu	q	
 24094	The Beautiful Wretch; The Pupil of Aurelius; and The Four Macnicols	William Black			
 31089	The Subspecies of the Mexican Red-Bellied Squirrel, Sciurus aureogaster	Keith R. Kelson		s	
 75072	Note concernant les Aoulad-Daoud du Mont Aurès (Aourâs)	Émile Masqueray	fr	h	4

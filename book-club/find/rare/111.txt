@@ -68,7 +68,7 @@ lets-read/67d5933e-be19-4d6f-a0a3-a9cc029aa4d2	Have You Seen the Tick-o-click?	L
 76802	O. Henry Memorial Award prize stories of 1927			y	
 66591	La metamorfosis, o, El asno de oro	Apuleius	es	fv	
 25725	That Lass O' Lowrie's	Frances Hodgson Burnett		+	
-12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fv	
+12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fIv	
 11512	O. Henry Memorial Award Prize Stories of 1921			+!y	
 25317	La Argentina, o La conquista del Rio de La Plata. Poema histórico	Martín del Barco Centenera	es	ho	
 43644	G. H. Q. (Montreuil-Sur-Mer) by "G.S.O."	Frank Fox		!hz	
@@ -265,8 +265,8 @@ lets-read/67d5933e-be19-4d6f-a0a3-a9cc029aa4d2	Have You Seen the Tick-o-click?	L
 7437	A Peep Behind the Scenes	O. F. Walton		+c	
 68004	Pandora's Millions	George O. Smith		+!x	
 73925	F.O.B. Venus	Nelson S. Bond		+!x	
-76355	The story of Dr. Duff	A. L. O. E.		br	
-10899	Olivia in India	O. Douglas		tu	
+76355	The story of Dr. Duff	A. L. O. E.		bIr	
+10899	Olivia in India	O. Douglas		Itu	
 70662	Cultura e opulencia do Brasil por suas drogas e minas: com varias noticias curiosas do modo de fazer o…	André João Antonil	pt	his	
 73331	Taken or left	O. F. Walton		+	
 27242	O Oraculo do Passado, do presente e do Futuro (1/7)	Bento Serrano	pt	qr	
@@ -276,7 +276,7 @@ lets-read/67d5933e-be19-4d6f-a0a3-a9cc029aa4d2	Have You Seen the Tick-o-click?	L
 22730	O Jardim da Pierrette	José de Almada Negreiros	pt	!dlu	
 70590	Dark recess	George O. Smith		!x	
 24412	O credito agricola em Portugal	Jaime de Magalhães Lima	pt	his	
-59333	Harold's Bride: A Tale	A. L. O. E.			
+59333	Harold's Bride: A Tale	A. L. O. E.		I	
 69216	Sheared cream o' wit: A classified compilation of the best wit and humor	Carl J. Mittler		+u	
 68223	The fixer	George O. Smith		!x	
 68233	The incredible invasion	George O. Smith		!x	
@@ -318,7 +318,7 @@ lets-read/67d5933e-be19-4d6f-a0a3-a9cc029aa4d2	Have You Seen the Tick-o-click?	L
 65365	The Story of a Needle	A. L. O. E.		c	2
 26094	Hebrew Heroes: A Tale Founded on Jewish History	A. L. O. E.		h	
 67923	Lost Art	George O. Smith		+!x	
-58693	A Wreath of Indian Stories	A. L. O. E.		ry	
+58693	A Wreath of Indian Stories	A. L. O. E.		Iry	
 69314	The death crystal	George O. Smith		+!x	
 68005	QRM-Interplanetary	George O. Smith		!x	
 68743	Spaceman's luck	George O. Smith		+!x	
@@ -336,7 +336,7 @@ lets-read/67d5933e-be19-4d6f-a0a3-a9cc029aa4d2	Have You Seen the Tick-o-click?	L
 68904	One of three	George O. Smith		!x	
 77088	Paul Harley's dream	A. L. O. E.		cry	
 71492	The beautiful garment, and other stories	A. L. O. E.		cry	
-77569	The wondrous sickle, and other stories	A. L. O. E.			
+77569	The wondrous sickle, and other stories	A. L. O. E.		I	
 71321	The convict's child: or, the helmet of hope.	A. L. O. E.		+	
 78512	The golden fleece: or, Who wins the prize?	A. L. O. E.			
 77916	Dora's mistake: A story	A. L. O. E.			4
@@ -442,7 +442,7 @@ lets-read/67d5933e-be19-4d6f-a0a3-a9cc029aa4d2	Have You Seen the Tick-o-click?	L
 73629	Oberon and Puck: Verses grave and gay	Helen Gray Cone		+fov	
 51156	Delphine Gay, Mme de Girardin, dans ses rapports avec Lamartine, Victor Hugo, Balzac, Rachel, Jules Sandeau…	Léon Séché	fr	l	
 29088	Polly of Lady Gay Cottage	Emma C. Dowd		+c	
-72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+ac	3
+72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+acI	3
 35064	Anatole, Vol. 1	Sophie Gay	fr		
 6584	Princess Polly's Gay Winter	Amy Brooks		+c	
 69655	Gay Lawless	Helen Mathers and Phil Reeves		l	

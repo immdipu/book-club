@@ -196,7 +196,7 @@ lets-read/3905834a-62db-442a-9a3e-40e7023f2dbc	Puppy Hears a Noise	Let’s Read	
 26891	L'eau profonde; Les pas dans les pas	Paul Bourget	fr		
 42267	Harper's New Monthly Magazine, No. XXIV, May 1852, Vol. IV			cey	2
 19180	Scientific American, Volume XXIV., No. 12, March 18, 1871				
-10856	A Narrative of the Siege of Delhi	Charles John Griffiths		bhz	
+10856	A Narrative of the Siege of Delhi	Charles John Griffiths		bhIz	
 31449	Across the Plains to California in 1852: Journal of Mrs. Lodisa Frizzell	Lodisa Frizell		bht	
 76580	Unter Kopfjägern in Central-Celebes: Ethnologische Streifzüge in Südost- und Central-Celebes	Albert Grubauer	de	!t	
 73119	Isä Brownin viisaus: Salapoliisikertomuksia	G. K. Chesterton	fi	ey	

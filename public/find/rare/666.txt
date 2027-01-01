@@ -43,7 +43,7 @@ lets-read/73d2eb6d-4169-4b1e-ae46-43e5a7905f48	Tata and Titi	Let’s Read		+A		h
 75137	Suffered in vain: or, A plaything of fate	Bertha M. Clay			
 13568	Woman Suffrage By Federal Constitutional Amendment			h	
 56931	Suffrage Songs and Verses	Charlotte Perkins Gilman		ho	
-51176	The captivity, sufferings, and escape of James Scurry	James Scurry		bhz	
+51176	The captivity, sufferings, and escape of James Scurry	James Scurry		bhIz	
 20576	Two Suffolk Friends	Francis Hindes Groome		b	
 35954	The Handbook to the Rivers and Broads of Norfolk & Suffolk	G. Christopher Davies		nt	3
 48072	The modern malady: or, Sufferers from "nerves"	Cyril Bennett		p	
@@ -91,7 +91,7 @@ lets-read/73d2eb6d-4169-4b1e-ae46-43e5a7905f48	Tata and Titi	Let’s Read		+A		h
 57090	The Journal of Prison Discipline and Philanthropy (New Series, No. 46, January 1907)	Pennsylvania Prison Society		hr	
 25997	Air Service Boys Flying for Victory; Or, Bombing the Last German Stronghold	Charles Amory Beach		ahz	
 685	The Atomic Bombings of Hiroshima and Nagasaki	United States. Army. Corps of Engineers. Manhattan District		hz	
-62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h	
+62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		hI	
 26879	Night Bombing with the Bedouins	Robert Henry Reece		bhz	
 44960	Angélique de Mackau, Marquise de Bombelles, et la Cour de Madame Élisabeth	Maurice Fleury	fr	bh	
 2367	Los Bombardeos Atomicos de Hiroshima y Nagasaki	United States. Army. Corps of Engineers. Manhattan District	es		
@@ -101,10 +101,10 @@ lets-read/73d2eb6d-4169-4b1e-ae46-43e5a7905f48	Tata and Titi	Let’s Read		+A		h
 41132	The Bomb-Makers	William Le Queux		e	
 66809	Survival at Altitude for Heavy and Very Heavy Bomber Crews	United States. Army Air Forces. Air Force		hz	4
 75243	The hell bomb	William L. Laurence		!hqsz	
-12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		t	
+12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		It	
 70572	Bomba the jungle boy: or, The old naturalist's secret	Roy Rockwood		+ac	
 61996	Throttled! The Detection of the German and Anarchist Bomb Plotters	Thomas J. Tunney		!eh	2
-10071	By-Ways of Bombay	S. M. Edwardes		t	
+10071	By-Ways of Bombay	S. M. Edwardes		It	
 45036	Les Dernières Années du Marquis et de la Marquise de Bombelles	Maurice Fleury	fr	h	
 72088	Bomba the jungle boy on Jaguar Island: or, Adrift on the river of mystery	Roy Rockwood		+ac	
 14648	Bij de Parsi's van Bombay en Gudsjerat	Delphine Menant	nl	h	
@@ -136,9 +136,9 @@ lets-read/73d2eb6d-4169-4b1e-ae46-43e5a7905f48	Tata and Titi	Let’s Read		+A		h
 68138	Le Purgatoire	Thierry Sandre	fr	hz	
 56728	A Modern Purgatory	Carlo de Fornaro		bh	
 34557	Happiness in Purgatory			qr	
-49329	Young India	Lala Lajpat Rai		h	2
-41819	The Political Future of India	Lala Lajpat Rai		h	
-39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		h	
+49329	Young India	Lala Lajpat Rai		hI	2
+41819	The Political Future of India	Lala Lajpat Rai		hI	
+39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		hI	
 45867	Buffon's Natural History. Volume 09 (of 10)	Georges Louis Leclerc Buffon		ns	3
 45729	Buffon's Natural History. Volume 04 (of 10)	Georges Louis Leclerc Buffon		s	
 45602	Buffon's Natural History, Volume 02 (of 10)	Georges Louis Leclerc Buffon		ns	
@@ -164,7 +164,7 @@ lets-read/73d2eb6d-4169-4b1e-ae46-43e5a7905f48	Tata and Titi	Let’s Read		+A		h
 32265	Non dir quattro se non l'hai nel sacco: Commedia in un atto	Giuseppe Giacosa	it	du	
 57279	Se oli sallittu	Edvin Calamnius	fi		
 41951	A Tale of Red Pekin	Constancia Serjeant		h	
-45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhz	
+45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhIz	
 38455	ASCE 1193: The Water-Works and Sewerage of Monterrey, N. L., Mexico	G. R. G. Conway		s	7
 22199	Chambers's Edinburgh Journal, No. 453			qs	
 68190	Lord Lister No. 0013: De inbraak in den slaapwagen	Kurt Matull and Theo von Blankensee	nl	+ae	

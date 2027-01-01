@@ -128,7 +128,7 @@ lets-read/ff2a5ce4-dbe7-43f1-878c-d5de579f3f3c	The Dry Season Concert	Let’s Re
 15578	The Miracle Man	Frank L. Packard			
 54615	The Miracles of Antichrist: A Novel	Selma Lagerlöf		+!h	
 9103	Miracles of Our Lord	George MacDonald		r	
-65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		ht	
+65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		hIt	
 30376	The snow-image: a childish miracle	Nathaniel Hawthorne		cy	
 41203	Six Discourses on the Miracles of Our Saviour, and Defences of His Discourses	Thomas Woolston		hqr	
 25511	Ballads of Mystery and Miracle and Fyttes of Mirth	Frank Sidgwick		+fov	
@@ -248,7 +248,7 @@ lets-read/ff2a5ce4-dbe7-43f1-878c-d5de579f3f3c	The Dry Season Concert	Let’s Re
 7861	Moisasurs Zauberfluch	Ferdinand Raimund	de	+dfv	
 6644	Der Barometermacher auf der Zauberinsel	Ferdinand Raimund	de	+dux	
 7860	Die unheilbringende Krone	Ferdinand Raimund	de	+dfv	
-20908	Aan de kust van Malabar	Émile Deschamps	nl	ht	
+20908	Aan de kust van Malabar	Émile Deschamps	nl	hIt	
 39529	Geschichte der Neueren Deutschen Chirurgie	Ernst Georg Ferdinand Küster	de	h	
 49952	Henkisotilaan kertomuksia: Kustaa Adolfin historian tapauksista	C. Georg Starbäck	fi	hz	
 55641	Kustaa Vaasa ja hänen aikalaisensa II: Aurinko laskee	Louise Stjernström	fi	hl	

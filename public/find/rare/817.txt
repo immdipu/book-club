@@ -63,7 +63,7 @@ lets-read/49285339-e454-4f58-a257-c15eabeb15f5	Thu Ta Stays Home	Let’s Read		+
 18869	On Limitations to the Use of Some Anthropologic Data	John Wesley Powell			
 10041	The Rivet in Grandfather's Neck: A Comedy of Limitations	James Branch Cabell		!u	
 61678	Seasoning Suggestions	Lea & Perrins Limited		k	
-37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hi	
+37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hiI	
 28904	Correspondencia Oficial e Inedita sobre la Demarcacion de Limites entre el Paraguay y el Brasil	Félix de Azara	es	h	
 28465	The Limit	Ada Leverson		+	
 74654	Essays on the use and limit of the imagination in science	John Tyndall			
@@ -122,7 +122,7 @@ lets-read/49285339-e454-4f58-a257-c15eabeb15f5	Thu Ta Stays Home	Let’s Read		+
 28149	Her Ladyship's Elephant	David Dwight Wells		lu	
 36126	A Journey to Ohio in 1810, as Recorded in the Journal of Margaret Van Horn Dwight	Margaret Van Horn Dwight		bht	
 33545	Food of the Crow, Corvus brachyrhynchos Brehm, in South-central Kansas	Dwight R. Platt		ns	
-61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard			
+61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard		I	
 66042	The Weapon From Eternity	Dwight V. Swain		+!x	
 65896	So Many Worlds Away...	Dwight V. Swain		+!x	
 60038	Great Men as Prophets of a New Era	Newell Dwight Hillis		bh	

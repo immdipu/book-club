@@ -40,6 +40,11 @@ export const topics = [
   },
   { letter: 'h', words: 'history historical', pattern: /category: histor/ },
   { letter: 'i', words: 'business money economics', pattern: /category: (business|economics)/ },
+  {
+    letter: 'I',
+    words: 'india indian hindu hinduism',
+    pattern: /\bindia\b|hindu|sanskrit|vedanta|upanishads|yoga/,
+  },
   { letter: 'j', words: 'art music painting', pattern: /category: (art|music|architecture)\b/ },
   { letter: 'k', words: 'cooking cook food recipes', pattern: /category: cooking/ },
   {
@@ -51,7 +56,11 @@ export const topics = [
   { letter: 'n', words: 'nature animals gardening', pattern: /category: nature/ },
   { letter: 'o', words: 'poetry poems poem', pattern: /category: poetry/ },
   { letter: 'p', words: 'psychology mind self help improvement', pattern: /category: psychiatry/ },
-  { letter: 'q', words: 'philosophy ethics', pattern: /category: philosophy/ },
+  {
+    letter: 'q',
+    words: 'philosophy philosopher philosophers ethics',
+    pattern: /category: philosophy/,
+  },
   {
     letter: 'r',
     words: 'religion religious spirituality spiritual',

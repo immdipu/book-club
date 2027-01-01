@@ -48,7 +48,7 @@ lets-read/92486b98-77f5-4a39-9e94-80c9022d4164	Just the Way I Am	Let’s Read		+
 6895	The Camp Fire Girls Go Motoring; Or, Along the Road That Leads the Way	Hildegard G. Frey		!ac	
 16959	'Way Down East	Joseph Rhode Grismer and Lottie Blair Parker		l	
 33557	The Moonlit Way: A Novel	Robert W. Chambers		l	
-39832	In the Permanent Way	Flora Annie Webster Steel			
+39832	In the Permanent Way	Flora Annie Webster Steel		I	
 59813	The Footpath Way: An Anthology for Walkers			nq	
 5673	The Young Musician; Or, Fighting His Way	Horatio Alger		+c	
 18153	Oscar; Or, The Boy Who Had His Own Way	Walter Aimwell		c	
@@ -64,7 +64,7 @@ lets-read/92486b98-77f5-4a39-9e94-80c9022d4164	Just the Way I Am	Let’s Read		+
 51581	The Way of the Air: A Description of Modern Aviation	Edgar Charles Middleton		ahz	
 71462	Nature readers: Sea-side and way-side. No. 1	Julia McNair Wright		cn	7
 50755	The Most Bitter Foe of Nations, and the Way to Its Permanent Overthrow	Andrew Dickson White		h	
-12516	The Way of an Eagle	Ethel M. Dell		+ahz	
+12516	The Way of an Eagle	Ethel M. Dell		+ahIz	
 65157	The Way of Martha and the Way of Mary	Stephen Graham		!qrt	
 7857	The Way of an Indian	Frederic Remington		h	
 55129	Working my way around the world	Harry Alverson Franck and Lena M. Franck		+!at	4
@@ -192,7 +192,7 @@ lets-read/92486b98-77f5-4a39-9e94-80c9022d4164	Just the Way I Am	Let’s Read		+
 38443	The Croxley Master: A Great Tale Of The Prize Ring	Arthur Conan Doyle		+a	
 1638	The New Revelation	Arthur Conan Doyle		qr	
 2348	The Disappearance of Lady Frances Carfax	Arthur Conan Doyle		+e	
-7964	The mystery of Cloomber	Arthur Conan Doyle		e	
+7964	The mystery of Cloomber	Arthur Conan Doyle		eI	
 42127	The German War	Arthur Conan Doyle		h	
 4295	Songs of Action	Arthur Conan Doyle		+o	
 65044	The British Campaign in France and Flanders, 1916	Arthur Conan Doyle		hz	
@@ -249,7 +249,7 @@ lets-read/92486b98-77f5-4a39-9e94-80c9022d4164	Just the Way I Am	Let’s Read		+
 78265	Späte Rache	Arthur Conan Doyle	de		6
 58601	Hiking Westward	Roger William Conant		+ac	
 32536	Baskervillen koira	Arthur Conan Doyle	fi	e	
-72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	e	
+72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	eI	
 14537	Un amour vrai	Laure Conan	fr	l	
 71269	Kullan voima: Kertomus	Arthur Conan Doyle	fi		
 56573	Nahkaratti	Arthur Conan Doyle	fi	ewx	
@@ -315,7 +315,7 @@ lets-read/92486b98-77f5-4a39-9e94-80c9022d4164	Just the Way I Am	Let’s Read		+
 16417	Spadacrene Anglica: The English Spa Fountain	Edmund Deane		h	
 55765	The Faery Queen and Her Knights: Stories Retold from Edmund Spenser	Alfred John Church and Edmund Spenser		+acfv	
 68801	Cassell's book of birds; vol. 4	Alfred Edmund Brehm		jns	13
-48666	The Sepoy	Edmund Candler		hz	
+48666	The Sepoy	Edmund Candler		hIz	
 50175	Bird Watching	Edmund Selous		n	
 64348	Travels in Turkey and back to England	Edmund Chishull		ht	
 4252	Theodore Roosevelt	Edmund Lester Pearson		bh	
@@ -349,7 +349,7 @@ lets-read/92486b98-77f5-4a39-9e94-80c9022d4164	Just the Way I Am	Let’s Read		+
 12322	Poetical Works of Edmund Waller and Sir John Denham	Edmund Waller and John Denham		bo	
 763	The Round-Up: A Romance of Arizona; Novelized from Edmund Day's Melodrama	John Murray and others		+al	
 19339	With The Immortal Seventh Division	Edmund John Kennedy		bhz	
-19017	Tales of Destiny	Edmund Mitchell		hy	
+19017	Tales of Destiny	Edmund Mitchell		hIy	
 33359	The Unveiling of Lhasa	Edmund Candler		hz	8
 46215	The Battles in Flanders, from Ypres to Neuve Chapelle	Edmund Dane		hz	
 19872	Three French Moralists and The Gallantry of France	Edmund Gosse		hq	

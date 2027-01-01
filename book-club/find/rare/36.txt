@@ -13,7 +13,7 @@
 15019	A queens delight: or, The art of preserving, conserving and candying. As also, a right knowledge of making…			hk	
 44847	A Little Candy Book for a Little Girl	Amy Harlow Waterman		ck	
 25165	The Candy Country	Louisa May Alcott		+cx	
-48666	The Sepoy	Edmund Candler		hz	
+48666	The Sepoy	Edmund Candler		hIz	
 7109	Candido, o El Optimismo	Voltaire	es		
 48826	The Art of Home Candy Making, with Illustrations	Home Candy Makers		k	
 28109	How to make rugs	Candace Wheeler		j	
@@ -49,9 +49,9 @@
 58263	The Candle and the Cat	Mary Finley Leonard		+c	
 75133	El conde de Candespina (1 de 2): novela histórica original	Patricio de la Escosura	es	h	
 71160	Homemade candy—sweet and dandy	CPC International. Best Foods Division		k	
-20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hr	
+20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hIr	
 72374	The emperor's candlesticks	Emmuska Orczy Orczy		ahl	
-31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fov	
+31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fIov	
 75134	El conde de Candespina (2 de 2): novela histórica original	Patricio de la Escosura	es	h	
 9491	Candida: Ein Mysterium in drei Akten	Bernard Shaw	de	+d	
 73649	Ye butcher, ye baker, ye candlestick-maker: Being sundry amusing and instructive verses for both old and…	Robert Seaver		cou	
@@ -106,7 +106,7 @@
 65074	The Ultimate Quest	Hal Annas		+x	
 64702	Ultimatum	Roger D. Aycock		!x	
 61859	The Ultimate Salient	Nelson S. Bond		+!x	
-28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ah	
+28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ahI	
 63656	The Ultimate World	Bryce Walton		!x	
 29998	Ultimatum de 11 de Janeiro	Antero de Quental	pt		
 73063	Roma antica, Vol. 3/3: Ultimi splendori, decadenza e rovina	Guglielmo Ferrero and Corrado Barbagallo	it	h	

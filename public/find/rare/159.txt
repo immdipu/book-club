@@ -30,7 +30,7 @@ lets-read/eba05867-8aca-42b3-a418-3d5b605cfc6d	Not Good Enough	Let’s Read		+A	
 49451	The Mentor: Scotland, the Land of Song and Scenery, Vol. 1, Num. 10, Serial No. 10, April 21, 1913	Dwight L. Elmendorf		ht	
 36888	The War Trail	Elmer Russell Gregor		+ah	
 4322	My Three Days in Gilead	Elmer U. Hoenshel		ht	
-76130	Marc. Aurel. Antoninus elmélkedései	Emperor of Rome Marcus Aurelius	hu	q	
+76130	Marc. Aurel. Antoninus elmélkedései	Marcus Aurelius	hu	q	
 49891	The Mentor: Venice, the Island City, Vol. 1, Num. 27, Serial No. 27	Dwight L. Elmendorf		hjt	
 63873	Camping in the Winter Woods: Adventures of Two Boys in the Maine Woods	Elmer Russell Gregor		+ac	
 35049	Spotted Deer	Elmer Russell Gregor		+a	

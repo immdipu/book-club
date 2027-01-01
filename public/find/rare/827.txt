@@ -206,14 +206,14 @@ lets-read/c1f90ea0-7e3e-4c55-86f4-135b8a60d175	Special Seeds	Let’s Read		+A		h
 44672	Stronghand; or, The Noble Revenge	Gustave Aimard		a	
 33953	The Boke of Noblesse			hz	
 56529	After Icebergs with a Painter	Louis Legrand Noble		jt	
-44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ah	
+44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ahI	
 39079	Noble Deeds of American Women			bh	
 8532	Andivius Hedulio: Adventures of a Roman Nobleman in the Days of the Empire	Edward Lucas White		ah	
 35075	A Noble Woman: The Life-Story of Edith Cavell	Ernest Protheroe		bhz	
-44789	A Noble Queen: A Romance of Indian History (Volume 3 of 3)	Meadows Taylor		hl	
+44789	A Noble Queen: A Romance of Indian History (Volume 3 of 3)	Meadows Taylor		hIl	
 60091	A Brief History of the Worshipful Company of Ironmongers, London A.D. 1351-1889	T. C. Noble		h	
 10024	Beneath the Banner: Being Narratives of Noble Lives and Brave Deeds	F. J. Cross		b	
-44583	A Noble Queen: A Romance of Indian History (Volume 2 of 3)	Meadows Taylor		hl	
+44583	A Noble Queen: A Romance of Indian History (Volume 2 of 3)	Meadows Taylor		hIl	
 12194	Liza; Or, "A Nest of Nobles"	Ivan Sergeevich Turgenev		+	
 29286	Noble Deeds of the World's Heroines	Henry Charles Moore		bh	
 46698	Some Noble Sisters	Edmund Lee		bh	
@@ -276,7 +276,7 @@ lets-read/c1f90ea0-7e3e-4c55-86f4-135b8a60d175	Special Seeds	Let’s Read		+A		h
 70011	Travels through Central Africa to Timbuctoo; and across the Great Desert, to Morocco, performed in the years…	René Caillié and M. Jomard		ht	2
 42667	The Deserted City	Francis Sherman		o	
 26078	El deseo	Hermann Sudermann	es	l	
-1168	The Pool in the Desert	Sara Jeannette Duncan			
+1168	The Pool in the Desert	Sara Jeannette Duncan		I	
 21768	A desert drama: being the tragedy of the "Korosko"	Arthur Conan Doyle		a	
 41447	Curly: A Tale of the Arizona Desert	Roger Pocock		+a	
 76591	The deserted wife	Emma Dorothy Eliza Nevitte Southworth			
@@ -292,7 +292,7 @@ lets-read/c1f90ea0-7e3e-4c55-86f4-135b8a60d175	Special Seeds	Let’s Read		+A		h
 60177	Through the Desert	Henryk Sienkiewicz		ach	
 53684	In the Desert of Waiting: The Legend of Camel-back Mountain	Annie F. Johnston		fv	
 74077	The Deseado Formation of Patagonia	Frederic Brewster Loomis		s	8
-13763	The Lamp in the Desert	Ethel M. Dell		+l	
+13763	The Lamp in the Desert	Ethel M. Dell		+Il	
 73080	Under the desert stars: A novel	Frank Koester		al	
 69847	Travels through Central Africa to Timbuctoo; and across the Great Desert, to Morocco, performed in the years…	René Caillié		aht	
 41955	The Ship in the Desert	Joaquin Miller		+ao	
@@ -508,7 +508,7 @@ lets-read/c1f90ea0-7e3e-4c55-86f4-135b8a60d175	Special Seeds	Let’s Read		+A		h
 34483	Alone on an Island	William Henry Giles Kingston		a	
 23602	Won from the Waves	William Henry Giles Kingston		a	
 34481	The Prime Minister	William Henry Giles Kingston		ahl	
-21485	The Young Rajah	William Henry Giles Kingston		ah	
+21485	The Young Rajah	William Henry Giles Kingston		ahI	
 21482	The Settlers: A Tale of Virginia	William Henry Giles Kingston		ah	
 34487	The Perils and Adventures of Harry Skipwith by Land and Sea	William Henry Giles Kingston		a	3
 24662	The Grateful Indian, and Other Stories	William Henry Giles Kingston		ay	
@@ -523,7 +523,7 @@ lets-read/c1f90ea0-7e3e-4c55-86f4-135b8a60d175	Special Seeds	Let’s Read		+A		h
 37256	Jack Buntline	William Henry Giles Kingston		a	
 34491	Ralph Clavering; Or, We Must Try Before We Can Do	William Henry Giles Kingston		c	
 7829	American Prisoners of the Revolution	Danske Dandridge		hz	
-11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afv	
+11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afIv	
 40700	Dandy Dick: A Play in Three Acts	Arthur Wing Pinero		+du	
 38829	Garden-Craft Old and New	John Dando Sedding		jn	
 44176	White Dandy; or, Master and I: A Horse's Story	Velma Caldwell Melville			2
@@ -542,7 +542,7 @@ lets-read/c1f90ea0-7e3e-4c55-86f4-135b8a60d175	Special Seeds	Let’s Read		+A		h
 28414	Theatro de João d'Andrade Corvo - I	João de Andrade Corvo	pt	d	
 62006	Leben und Meinungen des Herrn Andreas von Balthesser, eines Dandy und Dilettanten	Richard von Schaukal	de		
 26700	Saronia	Richard Short		+hl	
-680	The Golden Threshold	Sarojini Naidu		o	
+680	The Golden Threshold	Sarojini Naidu		Io	
 31161	German Problems and Personalities	Charles Sarolea		h	
 60129	A Visit to the Sarö and Shera Yögurs	Carl Gustaf Emil Mannerheim		t	
 47496	Greece	J. A. M'Clymont		fhtv	15
@@ -566,7 +566,7 @@ lets-read/c1f90ea0-7e3e-4c55-86f4-135b8a60d175	Special Seeds	Let’s Read		+A		h
 72187	Dear Nan Glanders	Beta McGavin		ux	
 78408	The taming of Nan	Ethel Carnie Holdsworth		!	
 77566	Caoidh airson cor na Gaidhealtachd agus fogradh nan Gaidheal	Duncan Stewart			
-38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhr	
+38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhIr	
 40090	Blackwood's Edinburgh Magazine, Volume 63, No. 391, May, 1848				
 13359	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 391, September 26, 1829				
 77700	Entstehung und Ausbreitung der Alchemie, mit einem Anhange: zur älteren Geschichte der Metalle; ein Beitrag…	Edmund O. von Lippmann	de		2
@@ -582,7 +582,7 @@ lets-read/c1f90ea0-7e3e-4c55-86f4-135b8a60d175	Special Seeds	Let’s Read		+A		h
 74801	Rapport sur une mission botanique exécutée en 1884 dans le nord, le sud et l'ouest de la Tunisie	A. Letourneux	fr	st	
 22326	The cõforte of louers	Stephen Hawes		lo	
 70848	A godly medytacyon of the christen sowle, concerninge a loue towardes God and hys Christe	Queen Marguerite		qr	
-74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		br	
+74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		bIr	
 78885	An island garden	Celia Thaxter			6
 77366	Among the Isles of Shoals	Celia Thaxter			
 26846	Iets over de grammaticale beoefening der Friesche taal in haar geheelen omvang	Albartus Telting	nl		

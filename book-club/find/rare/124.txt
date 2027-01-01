@@ -199,7 +199,7 @@ lets-read/866f7230-6ac6-41fb-94cd-778525d3d171	Living in Harmony	Let’s Read		+
 77184	Voyage d'une femme au Spitzberg	Léonie d' Aunet	fr		
 78321	Un voyage botanique au Sahara	Jean Massart	fr		3
 77395	Virginie de Leyva: ou intérieur d'un couvent de femmes en Italie au commencement du dix-septième siècle	Philarète Chasles	fr		
-77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr		
+77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr	I	
 78284	L'évolution religieuse de l'Espagne au XVIe siècle	Jane Dieulafoy	fr		
 48602	The Early Norman Castles of the British Isles.	Ella Sophia Armitage		hj	6
 26333	Maurine and Other Poems	Ella Wheeler Wilcox		+o	
@@ -366,7 +366,7 @@ lets-read/866f7230-6ac6-41fb-94cd-778525d3d171	Living in Harmony	Let’s Read		+
 33325	The Spoils of Poynton	Henry James			
 16788	My Little Lady	E. Frances Poynter			
 24587	The Lowest Rung	Mary Cholmondeley		+	
-5153	Rung Ho! A Novel	Talbot Mundy		ah	
+5153	Rung Ho! A Novel	Talbot Mundy		ahI	
 52662	The Emily Emmins Papers	Carolyn Wells			5
 28159	Rahan valtaa: Huvinäytelmä 1:ssä näytöksessä	Emmi Haapanen	fi	d	
 76500	Salapolttajat: Kolminäytöksinen kansannäytelmä	Emmi Haapanen	fi	d	

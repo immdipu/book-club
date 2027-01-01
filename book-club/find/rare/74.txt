@@ -42,9 +42,9 @@ lets-read/122d6035-0d32-4899-8203-5866f29ed348	ABCD - A Nature Alphabet Book	Let
 30774	Московия в представлении иностранцев XVI-XVII в.	P. N. Apostol	ru	h	2
 17113	Indian Ghost Stories	S. Mukerji		fvwy	
 22848	Sandhya: Songs of twilight	Dhan Gopal Mukerji		o	
-13300	The Doctrine and Practice of Yoga	A. P. Mukerji		qr	
-24460	Kari the elephant	Dhan Gopal Mukerji		+ac	
-72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+ac	3
+13300	The Doctrine and Practice of Yoga	A. P. Mukerji		Iqr	
+24460	Kari the elephant	Dhan Gopal Mukerji		+acI	
+72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+acI	3
 51737	Wau-Bun: The "Early Day" of the North-West	John H. Kinzie		ht	2
 12183	Wau-Bun: The Early Day in the Northwest	John H. Kinzie		bht	
 10340	Dab Kinzer: A Story of a Growing Boy	William O. Stoddard		+c	

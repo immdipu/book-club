@@ -5,7 +5,7 @@ lets-read/defbe7bd-e8dc-451b-a487-77a3f89f65f2	Sa Sees Da	Let’s Read		+A		http
 62355	A Voyage Round the World	William Betagh		htz	
 72187	Dear Nan Glanders	Beta McGavin		ux	
 64722	Alpha Say, Beta Do	Alfred E. Maxwell		aux	
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
 29844	Les contemplations: Aujourd'hui, 1843-1856	Victor Hugo	fr	o	
 40499	Abridgment of the Debates of Congress, from 1789 to 1856, Vol. 1 (of 16)	United States. Congress		h	
 27552	Representative Plays by American Dramatists: 1856-1911: Rip van	Charles Burke		+d	
@@ -59,7 +59,7 @@ lets-read/defbe7bd-e8dc-451b-a487-77a3f89f65f2	Sa Sees Da	Let’s Read		+A		http
 43704	Janmaat in de Oost; of, Vestiging van het Nederlandsch gezag op Celebes	Pieter Louwerse	nl	+ah	
 57495	Visser's Nederlandsch-Indisch Vegetarisch Kookboek	J. M. J. Catenius-van der Meijden	nl	k	
 39035	Nederlandsch handboek voor roeisport	Pieter Helbert Damsté and Frans Eduard Pels Rijcken	nl		
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 29369	Merkwaardige Kasteelen in Nederland, Deel II (van VI)	J. van Lennep and W. J. Hofdijk	nl	hjz	
 33640	De Wedergeboorte van Nederland	B. D. H. Tellegen	nl	h	
 45431	De positie van Nederland	Abraham Kuyper	nl	h	

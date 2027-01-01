@@ -4,7 +4,7 @@
 18406	Maroessia: De Ukraineesche Jeanne D'Arc	P.-J. Stahl and Marko Vovchok	nl	+h	15
 6633	A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics - Volume 2	Thomas D'Arcy McGee		h	
 6632	A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics — Volume 1	Thomas D'Arcy McGee		h	
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bhI	
 6634	A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics — Complete	Thomas D'Arcy McGee		h	
 18163	Patriotic Plays and Pageants for Young People	Constance D'Arcy Mackay		+!cdh	
 33692	Vie de Jeanne d'Arc. Vol. 1 de 2	Anatole France	fr	bh	
@@ -46,7 +46,7 @@
 77700	Entstehung und Ausbreitung der Alchemie, mit einem Anhange: zur älteren Geschichte der Metalle; ein Beitrag…	Edmund O. von Lippmann	de		2
 67261	Aberglauben, Sitten und Gebräuche des sächsischen Obererzgebirges: Ein Beitrag zur Kenntnis des Volksglaubens…	Moritz Spiess	de	fhv	
 22738	Zweierlei Denken: Ein Beitrag zur Physiologie des Denkens	August Büttner	de	pq	
-56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hj	3
+56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hIj	3
 46896	Beitrag zur Beurteilung der Lehren Machs: Inaugural-Dissertation zur Erlangung der Doktorwürde	Robert Musil	de	qs	
 16280	Beiträge zur Entdeckung und Erforschung Africa's.	Gerhard Rohlfs	de	ht	
 35758	Nixchen. Ein Beitrag zur Psychologie der höheren Tochter	Hans von Kahlenberg	de	+!l	

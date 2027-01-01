@@ -71,7 +71,7 @@ lets-read/660caa0a-e021-438d-8e75-82bc4373fc4c	Too Big, Too Small	Let’s Read		
 36510	La vie infernale	Emile Gaboriau	fr	+e	
 53332	Inferno: Novelleja	Konrad Lehtimäki	fi	hyz	
 77523	Immunity in infective diseases	Elie Metchnikoff			3
-28117	India, Its Life and Thought	John P. Jones		hr	
+28117	India, Its Life and Thought	John P. Jones		hIr	
 43707	Finger-ring lore: historical, legendary, anecdotal	William Jones		hj	8
 27434	Doctor Jones' Picnic	S. E. Chapman		ax	
 29333	War Letters of a Public-School Boy	Henry Paul Mainwaring Jones		bhz	
@@ -90,7 +90,7 @@ lets-read/660caa0a-e021-438d-8e75-82bc4373fc4c	Too Big, Too Small	Let’s Read		
 6864	Average Jones	Samuel Hopkins Adams		!e	
 75023	Tom Jones: De lotgevallen van een vondeling	Henry Fielding	nl	u	
 56043	Rock-climbing in the English Lake District	Owen Glynne Jones		ab	4
-27270	India's Problem, Krishna or Christ	John P. Jones		hr	
+27270	India's Problem, Krishna or Christ	John P. Jones		hIr	
 42164	Eli and Sibyl Jones, Their Life and Work	Rufus M. Jones		bh	
 45011	The logs of the Serapis--Alliance--Ariel, under the command of John Paul Jones, 1779-1780			hz	5
 46521	Forty Years Among the Indians	Daniel W. Jones		bh	
@@ -274,7 +274,7 @@ lets-read/660caa0a-e021-438d-8e75-82bc4373fc4c	Too Big, Too Small	Let’s Read		
 31263	Bark Kathleen sunk by a whale: to which is added an account of two like occurrences, the loss of ships Ann…	Thomas H. Jenkins		ah	
 31843	Of Six Mediæval Women; To Which Is Added A Note on Mediæval Gardens	Alice Kemp-Welch		bh	2
 6757	Fanny, the Flower-Girl; or, Honesty Rewarded. To Which are Added Other Tales	Selina Bunbury		c	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 62744	The Glebe 1913/12 (Vol. 1, No. 3): The Azure Adder	Charles Demuth		+!dj	
 66221	Turkey, the Great Powers, and the Bagdad Railway: A study in imperialism	Edward Mead Earle		h	
 43749	The Carpet from Bagdad	Harold MacGrath		+a	

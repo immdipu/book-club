@@ -99,7 +99,7 @@ lets-read/5c844707-4a3c-40dd-b79c-ad33b0f9c309	Making Apam Cake	Let’s Read		+A
 16234	Introduction à l'étude de la médecine expérimentale	Claude Bernard	fr	s	
 76464	The dialogues of Plato in five volumes, Vol. 2 (of 5): Translated into English with analyses and introductions	Plato		q	
 61273	An Introduction to Nature-study	E. Stenhouse		cns	14
-4278	An Introduction to Yoga	Annie Besant		qr	
+4278	An Introduction to Yoga	Annie Besant		Iqr	
 73430	History as past ethics; an introduction to the history of morals	P. V. N. Myers		hq	
 46677	An Introduction to Psychology	Wilhelm Max Wundt		p	
 54236	The Intruder	Gabriele D'Annunzio			

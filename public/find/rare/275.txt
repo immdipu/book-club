@@ -5,7 +5,7 @@
 42062	Memoirs of the Life of Sir Walter Scott, Volume 4 (of 10)	J. G. Lockhart		b	
 26154	The Joyous Adventures of Aristide Pujol	William John Locke		au	
 1831	The Lock and Key Library: Classic Mystery and Detective Stories: Old Time English			ewy	
-40708	Beast and Man in India	John Lockwood Kipling		fn	8
+40708	Beast and Man in India	John Lockwood Kipling		fIn	8
 46451	Nasby in Exile	David Ross Locke		tu	
 2043	The Lock and Key Library: The most interesting stories of all nations: American			ey	
 1552	The Lock and Key Library: The Most Interesting Stories of All Nations: North Europe — Russian — Swedish —…			+y	
@@ -107,7 +107,7 @@
 11489	Some Historical Account of Guinea, Its Situation, Produce, and the General Disposition of Its Inhabitants	Anthony Benezet		h	
 55635	Goose-Quill Papers	Louise Imogen Guiney			
 54907	The White Sail, and Other Poems	Louise Imogen Guiney		fov	
-21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac	
+21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		acI	
 51842	Beyond Bedlam	Wyman Guin		!x	
 17694	Adventures in New Guinea	James Chalmers		art	
 54719	Happy Ending: The Collected Lyrics of Louise Imogen Guiney	Louise Imogen Guiney		o	

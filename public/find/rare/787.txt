@@ -10,7 +10,7 @@ lets-read/28f14d69-0145-4eff-bd66-52251cebdbf6	Kisah Kaki Menari	Let’s Read		+
 7066	Under the Prophet in Utah; the National Menace of a Political Priestcraft	Frank J. Cannon and Harvey Jerrold O'Higgins		h	
 35270	Habits that Handicap: The Menace of Opium, Alcohol, and Tobacco, and the Remedy	Charles Barnes Towns			
 35711	The myth of the Jewish menace in world affairs	Lucien Wolf		h	
-23341	De monumenten van den Girnar	Delphine Menant	nl	ht	
+23341	De monumenten van den Girnar	Delphine Menant	nl	hIt	
 50622	The Silver Menace	Murray Leinster		!x	
 22551	Ménagerie intime	Théophile Gautier	fr		
 14648	Bij de Parsi's van Bombay en Gudsjerat	Delphine Menant	nl	h	
@@ -90,10 +90,10 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 18078	Soldier silhouettes on our front	William L. Stidger		h	
 11119	Personal Memoirs of a Residence of Thirty Years with the Indian Tribes on the American Frontiers	Henry Rowe Schoolcraft		bh	
 15937	"I was there" with the Yanks on the western front, 1917-1919	Cyrus Leroy Baldridge and Hilmar R. Baukhage		!hoz	41
-24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		h	11
+24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		hI	11
 54125	Beyond the Old Frontier: Adventures of Indian-Fighters, Hunters, and Fur-Traders	George Bird Grinnell		ah	2
 18910	Diary of a nursing sister on the Western Front, 1914-1915			+bhz	
-42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ah	
+42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ahI	
 6875	France and England in North America, Part V: Count Frontenac, New France, Louis XIV	Francis Parkman		hz	
 46323	The Soul of the Soldier: Sketches from the Western Battle-Front	Thomas Tiplady		!bhz	
 25677	The History of Minnesota and Tales of the Frontier	Charles E. Flandrau		h	
@@ -107,7 +107,7 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 47737	From the Australian Front			hz	16
 48362	The Western Front			hjz	8
 38517	The Front Yard, and Other Italian Stories	Constance Fenimore Woolson		+y	3
-32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hr	3
+32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hIr	3
 42823	The Stories of El Dorado	Frona Eunice Wait		cfv	
 46283	The motor-bus in war: being the impressions of an A.S.C. officer during two and a half years at the front	A. M. Beatson		hz	
 13009	The Reign of Andrew Jackson: A Chronicle of the Frontier in Politics	Frederic Austin Ogg		bh	
@@ -136,7 +136,7 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 13724	The Frontiersmen	Charles Egbert Craddock		h	
 42446	Many Fronts	Lewis R. Freeman		!hz	
 44032	Thirty Years on the Frontier	Robert McReynolds		abh	
-10818	Sport and Work on the Nepaul Frontier	James Inglis		ht	
+10818	Sport and Work on the Nepaul Frontier	James Inglis		hIt	
 28480	The Frontier	Maurice Leblanc		+h	
 48897	Famous Frontiersmen and Heroes of the Border	Charles H. L. Johnston		abh	
 17789	Molly McDonald: A Tale of the Old Frontier	Randall Parrish		+ah	
@@ -226,7 +226,7 @@ lets-read/75cf5545-4ce3-4097-8f84-c4afac003826	The Snail's Wonderful Journey	Let
 57204	Voyages au front, de Dunkerque à Belfort	Edith Wharton	fr	h	
 31837	Little Wolf: A Tale of the Western Frontier	Mary Ann Mann Cornelius		ahl	
 37110	Frontier Folk	George Booth		h	
-36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ah	
+36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ahI	
 34681	The Frontier Angel: A Romance of Kentucky Rangers' Life	Edward Sylvester Ellis		+ahl	
 65943	A Soldier's Life on the Western Frontier in 1813	Public Library of Fort Wayne and Allen County		hz	
 78716	Sport and science on the Sino-Mongolian frontier	Arthur de Carle Sowerby			6

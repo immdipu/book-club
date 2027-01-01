@@ -13,7 +13,6 @@ lets-read/f9a3c0a8-22f3-43ee-87ba-7c6df4746df3	Family Unity	Let’s Read		+A		ht
 72667	History of the United States of America, Volume 3 (of 9): During the second administration of Thomas Jefferson	Henry Adams		h	
 65008	U.S. Marine Operations in Korea, 1950-1953, Volume 2 (of 5)	United States. Marine Corps and others		!hz	11
 17154	The Condition, Elevation, Emigration, and Destiny of the Colored People of the United States	Martin Robison Delany		h	
-23136	Creative Unity	Rabindranath Tagore		qr	
 65009	U.S. Marine Operations in Korea, 1950-1953, Volume 3 (of 5)	United States. Marine Corps and others		!hz	18
 42841	Spanish Explorers in the Southern United States, 1528-1543.	Alvar Núñez Cabeza de Vaca and others		ah	
 72668	History of the United States of America, Volume 5 (of 9): During the first administration of James Madison	Henry Adams		h	
@@ -298,6 +297,7 @@ lets-read/f9a3c0a8-22f3-43ee-87ba-7c6df4746df3	Family Unity	Let’s Read		+A		ht
 11114	Debate on Woman Suffrage in the Senate of the United States,			h	
 78401	Scouting and patrolling	United States. Marine Corps			12
 56384	Investigation of Communist activities in Seattle, Wash., Area, Hearings, Part 2	United States. Congress. House. Committee on Un-American Activities		h	
+9868	The United States Since the Civil War	Charles Ramsdell Lingley		h	
 59933	The Struggle for Imperial Unity: Recollections & Experiences	George T. Denison		bh	
 18578	Our Unitarian Gospel	Minot J. Savage		qr	
 11142	Unitarianism	W. G. Tarrant		hr	
@@ -420,7 +420,7 @@ lets-read/f9a3c0a8-22f3-43ee-87ba-7c6df4746df3	Family Unity	Let’s Read		+A		ht
 28904	Correspondencia Oficial e Inedita sobre la Demarcacion de Limites entre el Paraguay y el Brasil	Félix de Azara	es	h	
 60169	The House of Helen	Corra Harris		+	
 74502	Storia delle scienze ad uso dei licei scientifici	Corrado Barbagallo	it		
-75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhr	
+75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhIr	
 73061	Roma antica, Vol. 1/3: La preparazione e il trionfo	Guglielmo Ferrero and Corrado Barbagallo	it	h	
 28784	Letters to his mother, Ann Borrow, and other correspondents	George Borrow		+bt	
 39201	Correspondance Diplomatique de Bertrand de Salignac de La Mothe Fénélon, Tome Troisième	Bertrand de Salignac	fr	h	

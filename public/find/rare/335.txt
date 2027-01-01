@@ -38,7 +38,7 @@ lets-read/7a5a454b-1010-485d-ae84-035051caa8e7	The Summiteer: Nishat Mazumder	Le
 77586	"Magyarland," volume 1 (of 2): being the narrative of our travels through the highlands and lowlands of…	Nina Elizabeth Mazuchelli			7
 lets-read/58b0cb02-0d34-4dfd-bd99-5466dfc0f634	Who Threw the Shoe?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/58b0cb02-0d34-4dfd-bd99-5466dfc0f634/Who-Threw-the-Shoe_eng_PORTRAIT_V12024.12.02T190443+0000.pdf	https://letsread-images.hamropatro.com/nZCNJPb6xtonGXH9_i2Pw_XWcWY=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/038cc95e-7232-47b3-957e-23dfae270cac.jpg
 49216	The Threshold Covenant; or, The Beginning of Religious Rites	H. Clay Trumbull		hr	
-680	The Golden Threshold	Sarojini Naidu		o	
+680	The Golden Threshold	Sarojini Naidu		Io	
 41102	The King's Threshold; and On Baile's Strand	W. B. Yeats		+dfv	
 31756	Screw-Thread Cutting by the Master-Screw Method since 1480	Edwin A. Battison		!h	2
 45898	The Thread of Flame	Basil King		+	
@@ -92,7 +92,7 @@ lets-read/58b0cb02-0d34-4dfd-bd99-5466dfc0f634	Who Threw the Shoe?	Let’s Read	
 61414	Threlkeld's Daughter	James Bell		+x	
 62306	Novelties & Things: Made with Aunt Lydia's Heavy Rug Yarn	American Thread Company		+	
 1860	Westward Ho! Or, The Voyages and Adventures of Sir Amyas Leigh, Knight, of Burrough, in the County of Devon…	Charles Kingsley		ah	
-5153	Rung Ho! A Novel	Talbot Mundy		ah	
+5153	Rung Ho! A Novel	Talbot Mundy		ahI	
 1077	The Mirror of Kong Ho	Ernest Bramah		u	
 21366	Sail Ho! A Boy at Sea	George Manville Fenn		+a	
 53940	Haw-Ho-Noo; Or, Records of a Tourist	Charles Lanman		ht	
@@ -143,7 +143,7 @@ lets-read/58b0cb02-0d34-4dfd-bd99-5466dfc0f634	Who Threw the Shoe?	Let’s Read	
 11317	De Aarde en haar Volken, Jaargang 1877		nl	aht	15
 28129	The Nursery, January 1877, Volume XXI, No. 1			c	
 57779	The Catholic World, Vol. 25, April 1877 to September 1877			hor	
-24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		h	
+24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		hI	
 19406	Scientific American, Volume XXXVI., No. 8, February 24, 1877			js	3
 28130	The Nursery, February 1877, Vol. XXI. No. 2			+coy	
 15373	St. Nicholas, Vol. 5, No. 2, December, 1877			coy	
@@ -210,9 +210,9 @@ lets-read/58b0cb02-0d34-4dfd-bd99-5466dfc0f634	Who Threw the Shoe?	Let’s Read	
 18282	Buhay at Mga Ginawâ ni Dr. José Rizal	Pascual Hicaro Poblete	tl	bh	
 46114	Canada in Flanders, Volume I	Max Aitken Beaverbrook		!hz	
 58062	The Preacher's Complete Homiletic Commentary on the Books of the Bible, Volume 15 (of 32)	Robert Aitkin Bertram and Alfred Tucker		r	
-10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		n	
+10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		In	
 46115	Canada in Flanders, Volume II	Max Aitken Beaverbrook		!hz	
-7953	Behind the Bungalow	Edward Hamilton Aitken		hu	14
+7953	Behind the Bungalow	Edward Hamilton Aitken		hIu	14
 39066	The White Blackbird	Robert Aitken		a	
 15248	Success (Second Edition)	Max Aitken Beaverbrook		!	
 22628	New-Yorker Staats-Zeitung, 16. Oktober 1915		de	hz	8

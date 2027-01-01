@@ -126,7 +126,7 @@ lets-read/3801fa35-aa3f-483e-8929-8c1837b31e36	Night on Signal Hill	Let’s Read
 40578	Joseph Pennell's Pictures in the Land of Temples	Joseph Pennell		jt	9
 49684	Puck on Pegasus	H. Cholmondeley-Pennell		ou	13
 22611	The Fox and the Geese; and The Wonderful History of Henny-Penny			cfv	
-32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hr	3
+32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hIr	3
 48417	Pennsylvania Dutch: A Dialect of South German With an Infusion of English	Samuel Stehman Haldeman		h	
 56438	Our sentimental journey through France and Italy	Joseph Pennell and Elizabeth Robins Pennell		at	16
 15130	The Fugitive Blacksmith	James W. C. Pennington		bh	
@@ -143,7 +143,7 @@ lets-read/3801fa35-aa3f-483e-8929-8c1837b31e36	Night on Signal Hill	Let’s Read
 20442	A Catalogue of Early Pennsylvania and Other Firearms and Edged Weapons at "Restless Oaks", McElhattan, Pa.	Henry W. Shoemaker		!h	
 44579	Slavery in Pennsylvania	Edward Raymond Turner		h	
 45707	De Leeuw van Modderspruit	L. Penning	nl	+hz	
-22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	hI	3
 51966	The Last Penny	Edwin Lefevre		+	
 4760	Tillie, a Mennonite Maid; a Story of the Pennsylvania Dutch	Helen Reimensnyder Martin		+h	
 48924	Joseph Pennell's pictures of the Panama Canal	Joseph Pennell		hjt	3
@@ -171,7 +171,7 @@ lets-read/3801fa35-aa3f-483e-8929-8c1837b31e36	Night on Signal Hill	Let’s Read
 32044	Jimmy Kirkland and the Plot for a Pennant	Hugh S. Fullerton		+	
 46344	Eighty-fourth Regiment, Pennsylvania Volunteers (Infantry.)	Thomas Edward Merchant		hz	
 49117	The Boy Scouts and the Prize Pennant	Robert Shaler		ac	
-38195	The Outcaste	F. E. Penny		+	
+38195	The Outcaste	F. E. Penny		+I	
 76172	A bad penny	John T. Wheelwright		h	
 43817	The Irish Penny Journal, Vol. 1 No. 04, July 25, 1840			fhv	
 55460	The Irish Penny Journal, Vol. 1 No. 49, June 5, 1841			fhv	
@@ -357,7 +357,7 @@ lets-read/3801fa35-aa3f-483e-8929-8c1837b31e36	Night on Signal Hill	Let’s Read
 71811	The books of Chronicles: With maps, notes and introduction	W. A. L. Elmslie		!h	4
 60228	Studies in Life from Jewish Proverbs	W. A. L. Elmslie		!hqr	
 60348	Professor W. G. Elmslie, D.D.: Memoir and Sermons	William Gray Elmslie		br	
-59457	Seedtime in Kashmir: A Memoir of William Jackson Elmslie	William Jackson Elmslie		br	
+59457	Seedtime in Kashmir: A Memoir of William Jackson Elmslie	William Jackson Elmslie		bIr	
 49315	Ourika	Claire de Durfort Duras		+	
 46750	Prison Journals During the French Revolution	Louise Henriette Charlotte Philippine de Durfort Duras		bh	
 26820	Ourika	Claire de Durfort Duras	fr		

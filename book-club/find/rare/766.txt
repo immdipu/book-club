@@ -148,7 +148,7 @@
 13626	The forty-five guardsmen	Alexandre Dumas and Auguste Maquet		+h	2
 54134	The Senator's Bride	Alex. McVeigh Miller		l	2
 67882	The Memoirs of Alexander Herzen, Parts I and II	Aleksandr Herzen		b	
-47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhz	
+47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhIz	
 53124	The War of Women, Volume 1	Alexandre Dumas		h	
 17209	A Treatise of Witchcraft	Alexander Roberts		h	
 10338	With the Turks in Palestine	Alexander Aaronsohn		bhz	13
@@ -354,7 +354,7 @@
 57596	An essay in defence of the female sex	Judith Drake and Mary Astell			
 69318	Youthful folly detected: Written for the benefit of youth, particularly the female sex				
 78509	Sex at choice	Monteith Erskine		!	
-52523	Indian Palmistry	J. B. Dale		r	
+52523	Indian Palmistry	J. B. Dale		Ir	
 1218	The Adventures of Jimmie Dale	Frank L. Packard		+e	
 72761	A commentary on Ecclesiastes	Thomas Pelham Dale		r	
 47307	Nancy Dale, Army Nurse	Ruby Lorraine Radford		+!hz	
@@ -415,7 +415,7 @@
 42739	The Migration of Birds	T. A. Coward		ns	
 67988	The Vortex: A Play in Three Acts	Noël Coward		!d	
 19117	Sergeant York And His People	Sam K. Cowan		bhz	
-78894	The education of the women of India	Minna G. Cowan			4
+78894	The education of the women of India	Minna G. Cowan		I	4
 75864	"This was a man": A comedy in three acts	Noël Coward		+!d	
 50137	Narrative of the Battle of Cowan's Ford, February 1st, 1781	Robert Henry and David Vance		hz	
 58765	The Cowardly Lion of Oz	Ruth Plumly Thompson		+!cux	14
@@ -432,7 +432,7 @@
 73766	Maori folk-tales of the Port Hills, Canterbury, New Zealand	James Cowan		fv	2
 64741	The Ritual Movement	James Galloway Cowan		hr	
 64733	Christian Marriage Indissoluble: A Plain Sermon	James Galloway Cowan		r	
-64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hIr	
 64735	"Bear ye one another's burdens." A Plain Sermon on the Lancashire Distress	James Galloway Cowan		hr	
 64734	The Cause and Cure of the Cattle Plague: A Plain Sermon	James Galloway Cowan		r	
 64786	The Kashf al-mahjúb: The oldest Persian treatise on Súfiism	‘Ali ibn ‘Usman Hujviri		r	
@@ -442,7 +442,7 @@
 41946	Report of the Several Works Connected with the Draining, Paving & Lighting the Parish of Saint Mary Abbotts…	James Broadbridge		h	
 60721	Bad Drains; and How to Test Them	R. Harris Reeves			
 41197	Beobachtungen über das Gefühl des Schönen und Erhabenen	Immanuel Kant	de	q	
-33186	Bhagavadgita — Des Erhabenen Sang		de	foqrv	
+33186	Bhagavadgita — Des Erhabenen Sang		de	fIoqrv	
 48281	The China Painter Instruction Book	George Erhart Balluff		j	
 69827	A manual on the origin and development of Washington	H. Paul Caemmerer		!hj	42
 55776	History of the Royal Sappers and Miners, Volume 1 (of 2)	T. W. J. Connolly		hz	2
@@ -462,7 +462,7 @@
 23752	The Flaw in the Sapphire	Charles M. Snyder			
 12075	Kriegsbüchlein für unsere Kinder	Agnes Sapper	de	+ch	
 9062	Sappho: Ein Trauerspiel in fünf Aufzügen	Franz Grillparzer	de	+d	
-35179	The Three Sapphires	William Alexander Fraser		al	
+35179	The Three Sapphires	William Alexander Fraser		aIl	
 68345	On the Anzac trail: Being extracts from the diary of a New Zealand sapper	Anzac		bhz	
 68352	The sociable Sand Witch	Thomas Lambert Sappington		+cfx	
 11677	Ohne den Vater: Erzählung aus dem Kriege	Agnes Sapper	de	+h	

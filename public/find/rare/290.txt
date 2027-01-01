@@ -59,11 +59,11 @@ lets-read/be115a44-d8d9-4836-b8c5-545dda208c5c	Squirrel Goes to School	Let’s R
 78197	Tricks of the trade	John Collings Squire		!	
 25031	Davy and the Goblin	Charles E. Carryl		acx	4
 39620	Constantinople, painted by Warwick Goble, described by Alexander Van Millingen	Alexander Van Millingen		h	4
-52309	Twenty-Two Goblins. Translated from the Sanskrit			+fvy	3
+52309	Twenty-Two Goblins. Translated from the Sanskrit			+fIvy	3
 39712	Goblin Tales of Lancashire	James Bowker		fvy	
 23465	The Story of the Three Goblins	Mabel G. Taggart		+acx	
 38856	Goblins and Pagodas	John Gould Fletcher		o	
-2290	Twenty-Two Goblins			+fv	
+2290	Twenty-Two Goblins			+fIv	
 21784	The Goblins' Christmas	Elizabeth Anderson		cfv	
 61441	The Little Green Goblin	J. B. Naylor		+acx	
 27383	Master of None	Neil Goble		ux	
@@ -77,7 +77,7 @@ lets-read/be115a44-d8d9-4836-b8c5-545dda208c5c	Squirrel Goes to School	Let’s R
 78435	Murder in Paris	Alice Campbell		!	
 10373	The Middle Temple Murder	J. S. Fletcher		+e	
 67416	West Port Murders: or, An authentic account of the atrocious murders committed by Burke and his associates…			eh	
-22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		t	16
+22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		It	16
 48938	Ada, the Betrayed; Or, The Murder at the Old Smithy. A Romance of Passion	James Malcolm Rymer		el	
 51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh	
 12911	A Backward Glance at Eighty: Recollections & Comment	Charles A. Murdock		bh	
@@ -159,7 +159,7 @@ lets-read/be115a44-d8d9-4836-b8c5-545dda208c5c	Squirrel Goes to School	Let’s R
 50155	Cathay	Ezra Pound and Bai Li		!o	
 55564	Lustra of Ezra Pound	Ezra Pound and Bai Li		!o	
 43274	The Poet Li Po, A.D. 701-762	Arthur Waley and Bai Li		!bo	
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bhI	
 43865	The Old Inns of Old England, Volume 1 (of 2)	Charles G. Harper		ht	13
 43866	The Old Inns of Old England, Volume 2 (of 2)	Charles G. Harper		hjt	14
 44382	Old Country Inns of England	Henry Parr Maskell and Edward W. Gregory		ht	5

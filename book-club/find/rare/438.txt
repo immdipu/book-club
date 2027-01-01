@@ -94,7 +94,7 @@ lets-read/affad3dd-8661-4163-b8e0-90a5bd8d21e1	Iko's First Friend	Let’s Read		
 47543	Ett land i kamp: Dikter	Jarl Hemmer	sv	+o	
 49929	Ran: En dramatisk dikt	Wilhelm Peterson-Berger	sv	+fov	
 49047	Molnbilder: Dikter	Johannes Alfthan	sv	o	
-60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fov	
+60111	Nala och Dayamanti: En indisk dikt ur Mahabharata	Sriharsa	sv	fIov	
 74476	Helmi: Dramatisk dikt	Hanna Ongelin	sv	+	
 62471	Claes Flemings tider: Dramatisk dikt i fem akter	Fredrik Cygnaeus	sv	+dh	
 77933	Dikter	Edith Södergran	sv		
@@ -116,7 +116,7 @@ lets-read/affad3dd-8661-4163-b8e0-90a5bd8d21e1	Iko's First Friend	Let’s Read		
 63717	Herön kartanon Gunvor	Alvilde Prydz	fi	h	
 61515	The Lawhorn Site	John Moselage		!	5
 62308	The oak and the briony			y	
-31166	A India Portugueza	Hypacio de Brion	pt	h	2
+31166	A India Portugueza	Hypacio de Brion	pt	hI	2
 33047	The Eye of Wilbur Mook	H. B. Hickey		+!x	
 78558	The zoology of the voyage of H.M.S. Beagle, [vol. 4 of 5]: Fish	Leonard Jenyns			5
 28715	De Boeventaal	W. L. H. Köster Henke	nl	+	

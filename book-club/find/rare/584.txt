@@ -85,7 +85,7 @@ lets-read/87a47a9f-d7b0-40b0-81e5-2a1b62921fe5	Rudi the Horse	Let’s Read		+A		
 5710	A Dissertation on Horses	William Osmer		hns	
 52098	Tachyhippodamia; Or, The new secret of taming horses	Willis J. Powell and J. S. Rarey			2
 63098	The Horse's Friend	O. S. Pratt		n	6
-34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ah	
+34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ahI	
 66089	Balancing and Shoeing Trotting and Pacing Horses	William J. Moore			
 62993	The Handy Horse-book	Maurice Hartland Mahon		n	
 70488	The keeper of Red Horse Pass	W. C. Tuttle		+!a	

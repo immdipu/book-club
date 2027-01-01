@@ -3,7 +3,7 @@
 58834	London City	Walter Besant		h	8
 21648	Westminster	Walter Besant and others		hj	
 16058	Occult Chemistry: Clairvoyant Observations on the Chemical Elements	Annie Besant and C. W. Leadbeater		rs	3
-4278	An Introduction to Yoga	Annie Besant		qr	
+4278	An Introduction to Yoga	Annie Besant		Iqr	
 44683	South London	Walter Besant		h	8
 57803	Mediæval London, Volume 1: Historical & Social	Walter Besant		h	7
 18266	Death—and After?	Annie Besant		qr	
@@ -24,7 +24,7 @@
 62134	London in the Time of the Tudors	Walter Besant		h	20
 43442	The Golden Butterfly	Walter Besant and James Rice		+a	
 42125	Armorel of Lyonesse: A Romance of To-day	Walter Besant		+al	
-12820	The Case for India	Annie Besant		h	
+12820	The Case for India	Annie Besant		hI	
 50177	The Fourth Generation	Walter Besant		+	
 40224	Evolution of Life and Form	Annie Besant		qrs	
 11376	Autobiographical Sketches	Annie Besant		b	
@@ -109,7 +109,7 @@
 29411	Scientific American magazine Vol 2. No. 3 Oct 10 1846			hsu	
 44378	Blackwood's Edinburgh Magazine, Vol. 60, No. 374, December, 1846			ht	
 39917	Narrative of an Expedition to the Shores of the Arctic Sea in 1846 and 1847	John Rae		aht	
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhIz	
 31113	Company 'A', corps of engineers, U.S.A., 1846-'48, in the Mexican war	Gustavus Woodson Smith		hz	
 51462	La vita Italiana nel Risorgimento (1846-1849), parte 1		it	h	
 37797	Blackwood's Edinburgh Magazine, Vol. 60, No. 373, November 1846			hz	

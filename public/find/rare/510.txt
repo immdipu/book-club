@@ -1,7 +1,7 @@
 lets-read/e852cc92-b2d9-44d0-9ff9-36d315011628	The Poet: Sufia Kamal	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/e852cc92-b2d9-44d0-9ff9-36d315011628/কবি---সুফিয়া-কামাল_eng_PORTRAIT_V12024.04.03T122415+0000.pdf	https://letsread-images.hamropatro.com/_0MGksn1a9LWQgixjYvQJacKSuc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/217bf8b3-6c6a-477e-8e56-437073b34606.jpg
 25701	Royal Edinburgh: Her Saints, Kings, Prophets and Poets	Mrs. Oliphant		bh	4
 57795	The Sacred Wood: Essays on Poetry and Criticism	T. S. Eliot		!	
-25965	Indian Poetry	Edwin Arnold		fov	
+25965	Indian Poetry	Edwin Arnold		fIov	
 60662	The Beginnings of Poetry	Francis Barton Gummere		o	
 47032	Baudelaire: His Prose and Poetry	Charles Baudelaire		o	
 78140	Aristoteles' Poetik: Mit einer Abhandlung: Wahrheit und Irrtum in der Katharsis-Theorie des Aristoteles	Aristotle	de		
@@ -54,7 +54,7 @@ lets-read/e852cc92-b2d9-44d0-9ff9-36d315011628	The Poet: Sufia Kamal	Let’s Rea
 38475	The Poems of Philip Freneau, Poet of the American Revolution. Volume 1 (of 3)	Philip Morin Freneau		o	
 41705	Anima Poetæ	Samuel Taylor Coleridge			
 12218	Pastoral Poetry & Pastoral Drama	W. W. Greg		!do	
-11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!jor	
+11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!Ijor	
 7400	The Poetical Works of Oliver Wendell Holmes — Complete	Oliver Wendell Holmes		o	
 17160	Modern Prose And Poetry; For Secondary Schools			o	
 25631	A Poetical Cook-Book	Maria J. Moss		ko	
@@ -126,7 +126,7 @@ lets-read/e852cc92-b2d9-44d0-9ff9-36d315011628	The Poet: Sufia Kamal	Let’s Rea
 58992	Modern American Poetry			!o	
 18827	The Poetical Works of Edward Young, Volume 2	Edward Young		o	
 9984	The poetical works of George MacDonald in two volumes — Volume 2	George MacDonald		+o	
-17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		o	
+17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		Io	
 34298	The Poetical Works of Sir Edward Bulwer Lytton, Bart. M.P.	Edward Bulwer Lytton Lytton		o	
 14887	Pipe and Pouch: The Smoker's Own Book of Poetry			+o	
 12925	The World's Best Poetry, Volume 10: Poetical Quotations			+o	
@@ -472,7 +472,7 @@ lets-read/e852cc92-b2d9-44d0-9ff9-36d315011628	The Poet: Sufia Kamal	Let’s Rea
 38150	Lettres intimes	Hector Berlioz	fr	bj	
 60567	The epistle of Othea to Hector; or, The boke of knyghthode	de Pisan Christine		fhqv	
 35825	Les grotesques de la musique	Hector Berlioz	fr	ju	
-46833	Hector Graeme	Evelyn Brentwood		l	
+46833	Hector Graeme	Evelyn Brentwood		Il	
 13793	En famille	Hector Malot	fr		
 7580	Widger's Quotes and Images from Conscience by Hector Malot	Hector Malot		!q	
 32626	Thomas Carlyle	Hector Macpherson		bq	

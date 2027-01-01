@@ -414,13 +414,13 @@ lets-read/8ee2e5ca-fd64-4923-b61b-062487d26443	The Wooden Triangle	Let’s Read	
 42093	Morag: A Tale of the Highlands of Scotland	Janet Milne Rae		c	
 39917	Narrative of an Expedition to the Shores of the Arctic Sea in 1846 and 1847	John Rae		aht	
 12765	Geordie's Tryst: A Tale of Scottish Life	Janet Milne Rae			
-40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae			
+40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae		I	
 24237	Grasshopper Green and the Meadow Mice	John Rae		!c	
 37351	Contemporary Socialism	John Rae		h	
 74214	Cupid and the law: a collection of short stories	Rae Soares		+y	
 39783	Canzoni & Ripostes	Ezra Pound and T. E. Hulme		+!o	
 25800	Bell's Cathedrals: The Cathedral Church of Ripon	Cecil Walter Charles Hallett		hj	7
-49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bh	
+49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bhI	
 46140	Myths of the Iroquois. (1883 N 02 / 1880-1881 (pages 47-116))	Erminnie A. Smith		fv	
 52131	The Mentor: The Yosemite Valley, Vol 4, Num. 16, Serial No. 116, October 2, 1916	Dwight L. Elmendorf		hnt	
 40642	Notes and Queries, Vol. V, Number 116, January 17, 1852			fhv	

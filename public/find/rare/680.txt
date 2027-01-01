@@ -258,7 +258,7 @@ lets-read/b7bb9578-0113-46fa-bddc-4c8523b9e19b	My Relatives	Let’s Read		+A		ht
 14849	Leaves of life, for daily inspiration	Margaret Bird Steinmetz		+!r	
 54291	Conscience and Sin: Daily Meditations for Lent, Including Week-days and Sundays	S. Baring-Gould		r	
 44475	A Journal from Japan: A Daily Record of Life as Seen by a Scientist	Marie Carmichael Stopes		!bt	
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
 56584	Daily Training	E. F. Benson and Eustace Miles			
 68388	How to thought-read: A manual of instruction in the strange and mystic in daily life, psychic phenomena…	James Coates		pr	
 43015	Bacteria in Daily Life	Grace C. Frankland		s	
@@ -316,7 +316,7 @@ lets-read/b7bb9578-0113-46fa-bddc-4c8523b9e19b	My Relatives	Let’s Read		+A		ht
 67535	Triste Fim de Polycarpo Quaresma	Lima Barreto	pt		
 42256	Le roman de Tristan et Iseut	Joseph Bédier	fr	fhlv	
 25177	Tristi Amori	Giuseppe Giacosa	it	d	
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
 13810	Tristan	Thomas Mann	de		
 7834	Wagner's "Tristan und Isolde": An Essay on the Wagnerian Drama	George Ainslie Hight		dj	
 50442	Tristano e l'ombra: Commedia romantica in tre atti	Alessandro de Stefani	it	dl	
@@ -347,7 +347,7 @@ lets-read/b7bb9578-0113-46fa-bddc-4c8523b9e19b	My Relatives	Let’s Read		+A		ht
 72784	Auteurs, acteurs, spectateurs	Tristan Bernard	fr	+d	
 78141	Secrets d'État	Tristan Bernard	fr		
 78223	L'homme à la moustache verte	Tristan Bernard	fr		
-11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fv	
+11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fIv	
 6658	Owindia : a true tale of the MacKenzie River Indians, North-West America	Charlotte Selina Bompas		h	
 78770	On trail and rapid by dog-sled & canoe: The story of Bishop Bompas's life amongst the red Indians and Eskimo	H. A. Cody			3
 60215	Galileo Galilei and the Roman Curia	Karl von Gebler		bhrs	
@@ -400,8 +400,8 @@ lets-read/b7bb9578-0113-46fa-bddc-4c8523b9e19b	My Relatives	Let’s Read		+A		ht
 64411	Diana degli Embriaci: Storia del XII secolo	Anton Giulio Barrili	it	ahl	
 59472	The Journal of Ophthalmology, Otology and Laryngology. Vol. XII. July, 1900. Part 3.				
 58210	The Canadian Entomologist, Vol. XII., No. 2, February 1880			ns	
-13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		r	
-65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!p	
+13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		Ir	
+65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!Ip	
 39619	Trotzkopf als Grossmutter	Suze La Chapelle-Roobol	de		
 47940	Als U-Boots-Kommandant gegen England	Georg-Günther Forstner	de	bhz	
 54565	Der Vogelflug als Grundlage der Fliegekunst	Otto Lilienthal	de	s	2

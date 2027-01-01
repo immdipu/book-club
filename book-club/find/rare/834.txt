@@ -19,7 +19,7 @@
 26612	A Pirate of Parts	Richard Neville		+adu	
 16603	Ladysmith: The Diary of a Siege	Henry Woodd Nevinson		bhz	2
 17141	Destiny	Charles Neville Buck		!	
-70847	The new spirit in India	Henry Woodd Nevinson		h	5
+70847	The new spirit in India	Henry Woodd Nevinson		hI	5
 40881	Workhouse Characters, and other sketches of the life of the poor.	Margaret Wynne Nevinson			
 3792	Capitola the madcap	Emma Dorothy Eliza Nevitte Southworth		a	
 29866	Hidden hand	Emma Dorothy Eliza Nevitte Southworth			
@@ -276,7 +276,7 @@
 78308	A steam voyage down the Danube, vol. 2 of 2: With sketches of Hungary, Wallachia, Servia, and Turkey, &c.	Michael J. Quin			
 62905	Muistelmia viimeisestä Wenäjän ja Turkin välisestä sodasta		fi	hz	
 66322	Keskikoulun Yleinen Historia. 1. Vanha ja Keskiaika	Oskari Mantere and Gunnar Sarva	fi	h	47
-34125	The Sarva-Darsana-Samgraha	Madhava		hqr	
+34125	The Sarva-Darsana-Samgraha	Madhava		hIqr	
 25275	Margaret of Anjou	Jacob Abbott		h	
 17927	A Queda d'um Anjo: Romance	Camilo Castelo Branco	pt		
 60546	Thirteen years at the Russian court	Pierre Gilliard		!bh	10
@@ -324,10 +324,10 @@
 57602	My German Prisons	Horace Gray Gilliland		bhz	
 77762	Tom Gillies: the knots he tied and untied	George Gladstone			
 48856	The Emancipation of South America	Bartolomé Mitre		bh	3
-54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh	
+54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dhI	
 40285	The Syrian Christ	Abraham Mitrie Rihbany		r	
 51458	Canto a la Argentina, Oda a Mitre y otros poemas	Rubén Darío	es	o	2
-69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra			
+69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra		I	
 35407	Rimas	Bartolomé Mitre	es	o	
 60268	Covered with mud and glory: a machine gun company in action ("Ma mitrailleuse")	Georges Lafond		+hz	
 62931	The Bubonic Plague	A. Mitra		h	
@@ -368,7 +368,7 @@
 64563	Uppoavia laivoja	Kaarlo Atra	fi	!	
 46439	Romantic Ireland; volume 2/2	M. F. Mansfield and Blanche McManus		t	12
 11313	A School History of the United States	John Bach McMaster		h	
-41977	Our Little Hindu Cousin	Blanche McManus		c	
+41977	Our Little Hindu Cousin	Blanche McManus		cI	
 42203	Our Little Dutch Cousin	Blanche McManus		c	
 43831	Our Little French Cousin	Blanche McManus		ch	
 46429	Romantic Ireland; volume 1/2	M. F. Mansfield and Blanche McManus		t	11

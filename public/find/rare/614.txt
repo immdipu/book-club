@@ -37,7 +37,7 @@ lets-read/d2ef65ed-63cd-47eb-8a3d-4ee3275ae8bf	Why Did the Polar Bear Leave?	Let
 4739	Fly Leaves	Charles Stuart Calverley		+ou	
 41865	Leaves for a Christmas Bough: Love, Truth, and Hope			cy	
 69370	Leaves from our Tuscan kitchen; or, How to cook vegetables	Janet Ross		k	
-69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		t	
+69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		It	
 31029	"I'll Leave It To You": A Light Comedy In Three Acts	Noël Coward		+!d	
 56700	"Mormon" Doctrine Plain and Simple; Or, Leaves from the Tree of Life	Charles W. Penrose		r	
 67832	Autumnal leaves: tales and sketches in prose and rhyme	Lydia Maria Child		oy	
@@ -173,7 +173,7 @@ lets-read/e216086b-a4ec-4740-bbfa-25910af4a71c	Tiger's Delicious Treats	Let’s 
 43072	Simson ja Delila: Kolminäytöksinen näytelmä	Johannes Linnankoski	fi	dfrv	
 72387	The Delinquent, Vol. IV, No. 6, June, 1914			p	
 19038	English walnuts: What you need to know about planting, cultivating and harvesting this most delicious of nuts			!ns	
-28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ah	
+28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ahI	
 71975	A mediaeval burglary: A lecture delivered at the John Rylands Library on the 20th January, 1915	T. F. Tout		h	
 71984	An introductory lecture on archæology: Delivered before the University of Cambridge	Churchill Babington			
 30805	Espada da Justiça Sobre os Reos do Horroroso Delicto Praticado no Navio Pelos que Morreraõ Enforcados aos 14…	José Daniel Rodrigues da Costa	pt	dfov	
@@ -326,7 +326,7 @@ lets-read/e216086b-a4ec-4740-bbfa-25910af4a71c	Tiger's Delicious Treats	Let’s 
 11541	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 567, September 22, 1832			hjo	
 13962	Scientific American Supplement, No. 455, September 20, 1884			ns	13
 54429	The American Missionary — Volume 33, No. 09, September, 1879			hr	
-14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah	
+14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ahI	
 36405	The International Monthly, Volume 4, No. 2, September, 1851				2
 24323	Scientific American Supplement, No. 1082, September 26, 1896			js	3
 16792	Scientific American Supplement, No. 508, September 26, 1885			s	2
@@ -548,7 +548,7 @@ lets-read/e216086b-a4ec-4740-bbfa-25910af4a71c	Tiger's Delicious Treats	Let’s 
 54791	El Tesoro de Gastón: Novela	Emilia Pardo Bazán	es		5
 55812	Cuentos de navidad y reyes; cuentos de la patria; cuentos antiguos	Emilia Pardo Bazán	es	y	
 54742	Morriña (Homesickness)	Emilia Pardo Bazán		l	
-58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		n	
+58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		In	
 54796	A Christian Woman	Emilia Pardo Bazán			
 41495	Russia: Its People and Its Literature	Emilia Pardo Bazán			
 41509	The Mystery of the Lost Dauphin (Louis XVII)	Emilia Pardo Bazán		hl	
@@ -561,7 +561,7 @@ lets-read/e216086b-a4ec-4740-bbfa-25910af4a71c	Tiger's Delicious Treats	Let’s 
 60137	Una Cristiana	Emilia Pardo Bazán	es		
 68452	La piedra angular: novela	Emilia Pardo Bazán	es		
 71469	El cisne de Vilamorta	Emilia Pardo Bazán	es		
-61272	The Woman in the Bazaar	Alice Perrin		l	
+61272	The Woman in the Bazaar	Alice Perrin		Il	
 70595	A visit to the Bazaar	Lover of children		c	6
 65632	La prueba	Emilia Pardo Bazán	es		
 62190	Suggestions for Fairs and Bazaars	American Thread Company			

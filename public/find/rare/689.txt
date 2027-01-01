@@ -172,7 +172,7 @@
 17228	"Swingin round the cirkle": His ideas of men, politics, and things, as set forth in his letters to the public…	David Ross Locke		u	3
 43157	The Swing of the Pendulum	Frances Mary Peard		+	
 14252	The Age of Shakespeare	Algernon Charles Swinburne		d	
-11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		t	
+11873	A holiday in the Happy Valley with pen and pencil	T. R. Swinburne		It	
 8127	Songs of Two Nations	Algernon Charles Swinburne		o	
 2379	Chastelard, a Tragedy	Algernon Charles Swinburne		+d	
 18210	The Heptalogia	Algernon Charles Swinburne		+o	
@@ -204,7 +204,7 @@
 38626	Heimatlos: Two stories for children, and for those who love children	Johanna Spyri		c	
 43052	Donald Ross of Heimra (Volume 1 of 3)	William Black		h	
 43053	Donald Ross of Heimra (Volume 2 of 3)	William Black			
-52643	Das Heim und die Welt	Rabindranath Tagore	de	+	
+52643	Das Heim und die Welt	Rabindranath Tagore	de	+I	
 18148	Casanovas Heimfahrt	Arthur Schnitzler	de		
 39763	Einheimische Fische; Die Süßwasserfische unsrer Heimat	Kurt Floericke	de	s	
 69604	Die heimtückischen Champignons: und andere Geschichten	Gustav Meyrink	de	uy	
@@ -269,11 +269,11 @@
 4347	My Young Alcides: A Faded Photograph	Charlotte M. Yonge			
 76035	Alcibiade: scene Greche in dieci quadri	Felice Cavallotti	it	dh	
 62384	Alcibiade, la critica e il secolo di Pericle	Felice Cavallotti	it	h	
-14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh	
-31572	Rulers of India: Akbar	G. B. Malleson		bh	
-40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		h	
-18307	The Adventures of Akbar	Flora Annie Webster Steel		ach	
-6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	h	
+14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bhI	
+31572	Rulers of India: Akbar	G. B. Malleson		bhI	
+40155	Akbar: An Eastern Romance	P. A. S. van Limburg Brouwer		hI	
+18307	The Adventures of Akbar	Flora Annie Webster Steel		achI	
+6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	hI	
 10142	Maezli: A Story of the Swiss Valleys	Johanna Spyri		+c	
 16559	The Life Story of an Old Rebel	John Denvir		bh	
 69574	Excavations at the LoDaisKa Site in the Denver, Colorado area	H. T. Irwin and Cynthia Irwin-Williams		!h	7

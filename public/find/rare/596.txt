@@ -16,7 +16,6 @@ lets-read/338e38b0-b8ce-495c-81f8-1a6af0345506	Saving a Life	Let’s Read		+A		h
 12849	The Tinguian: Social, Religious, and Economic Life of a Philippine Tribe	Fay-Cooper Cole		!hr	6
 53967	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. I)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
 27613	Reels and Spindles: A Story of Mill Life	Evelyn Raymond		+c	
-6842	Sadhana : the realisation of life	Rabindranath Tagore		qr	
 40057	The Life of Florence Nightingale, vol. 1 of 2	Edward Tyas Cook		bh	
 43411	Life of Mozart, Vol. 1 (of 3)	Otto Jahn		bhj	19
 18787	Life of St. Francis of Assisi	Paul Sabatier		bhr	
@@ -34,7 +33,7 @@ lets-read/338e38b0-b8ce-495c-81f8-1a6af0345506	Saving a Life	Let’s Read		+A		h
 6960	A Narrative of the Life of Mrs. Mary Jemison	James E. Seaver		bh	
 66299	Among Cannibals: An Account of Four Years' Travels in Australia and of Camp Life With the Aborigines of…	Carl Lumholtz		at	22
 21091	The Life of William Ewart Gladstone, Vol. 1 (of 3)	John Morley		bh	
-28117	India, Its Life and Thought	John P. Jones		hr	
+28117	India, Its Life and Thought	John P. Jones		hIr	
 520	The Life and Adventures of Santa Claus	L. Frank Baum		acfv	
 58821	The Strenuous Life	Theodore Roosevelt			
 45259	The Life & Letters of Peter Ilich Tchaikovsky	Modest Chaikovskii		bj	7
@@ -83,7 +82,7 @@ lets-read/338e38b0-b8ce-495c-81f8-1a6af0345506	Saving a Life	Let’s Read		+A		h
 65714	The Dance of Life	Havelock Ellis		jqr	
 21634	The Life and Adventures of Nat Love	Nat Love		abh	2
 21664	George at the Fort; Or, Life Among the Soldiers	Harry Castlemon		a	
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		Iy	
 41210	The life of Isambard Kingdom Brunel, Civil Engineer	Isambard Brunel		bh	10
 7007	The True Story of My Life: A Sketch	H. C. Andersen		b	
 26419	The Life of Gordon, Volume I	Demetrius Charles Boulger		bhz	
@@ -129,7 +128,7 @@ lets-read/338e38b0-b8ce-495c-81f8-1a6af0345506	Saving a Life	Let’s Read		+A		h
 42062	Memoirs of the Life of Sir Walter Scott, Volume 4 (of 10)	J. G. Lockhart		b	
 70359	The history of the damnable life and deserved death of Doctor John Faustus, 1592, together with The second…			!fhv	2
 73559	Military and religious life in the Middle Ages and at the period of the Renaissance	P. L. Jacob		h	36
-54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhz	
+54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhIz	
 138	George Sand: Some Aspects of Her Life and Writings	René Doumic		b	
 27747	Personal Recollections, from Early Life to Old Age, of Mary Somerville	Mary Somerville		bhs	
 10451	Life of Johnson, Volume 5	James Boswell		bt	
@@ -298,6 +297,7 @@ lets-read/338e38b0-b8ce-495c-81f8-1a6af0345506	Saving a Life	Let’s Read		+A		h
 25907	Indian Child Life	Charles A. Eastman		bch	
 33485	Village Life in China: A Study in Sociology	Arthur H. Smith			
 76809	A sailor's life under four sovereigns, Volume 2 (of 3)	Henry Keppel		bhtz	19
+49317	"Great-Heart": The Life Story of Theodore Roosevelt	Daniel Henderson		abc	
 48482	A Life for a Life, Volume 2 (of 3)	Dinah Maria Mulock Craik			
 5144	My Life — Volume 2	Richard Wagner		bj	
 21744	The Lifeboat	R. M. Ballantyne		a	
@@ -486,8 +486,6 @@ lets-read/b2b102ff-0998-4dd2-ac3d-1154dc1c63bd	Kaushik, the Kind Detective	Let�
 78513	The new gas from radium	Ernest Rutherford and Harriet Brooks			
 69635	Recent research on radioactivity	Pierre Curie			
 14993	Rig Veda Americanus			fhrv	
-16295	The Vedanta-Sutras with the Commentary by Sankaracarya			qr	
-7297	The Vedanta-Sutras with the Commentary by Ramanuja			qr	
 3286	Selections from the Speeches and Writings of Edmund Burke	Edmund Burke		q	
 15700	The Works of the Right Honourable Edmund Burke, Vol. 04 (of 12)	Edmund Burke		hq	
 5655	Burke's Speech on Conciliation with America	Edmund Burke		h	
@@ -546,7 +544,7 @@ lets-read/b2b102ff-0998-4dd2-ac3d-1154dc1c63bd	Kaushik, the Kind Detective	Let�
 12303	Fated to Be Free: A Novel	Jean Ingelow			
 13931	Master of His Fate	J. Maclaren Cobban		e	
 74782	The fate of Fenella: A novel			+l	
-12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hjt	
+12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hIjt	
 28796	The white doe: the fate of Virginia Dare, an Indian legend	Sallie Southall Cotten		fhv	
 75137	Suffered in vain: or, A plaything of fate	Bertha M. Clay			
 3824	The Lamp of Fate	Margaret Pedler			
@@ -566,11 +564,11 @@ lets-read/b2b102ff-0998-4dd2-ac3d-1154dc1c63bd	Kaushik, the Kind Detective	Let�
 44568	A Comprehensive History of Norwich	A. D. Bayne		h	3
 46654	On an Irish Jaunting-Car Through Donegal and Connemara	Samuel G. Bayne		tu	
 31640	Crestlands: A Centennial Story of Cane Ridge	Mary Addams Bayne		h	
-27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ah	
+27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ahI	
 22115	A Fantasy of Mediterranean Travel	Samuel G. Bayne		tu	2
 78420	Bush studies	Barbara Baynton			
 65970	Which Shall Live—Men or Animals?	Ernest Harold Baynes		qs	
-52903	Gandhi and Anarchy	C. Sankaran Nair		h	
+52903	Gandhi and Anarchy	C. Sankaran Nair		hI	
 45782	The Little Brown Jug at Kildare	Meredith Nicholson		lu	
 55395	Little Brown Jug	George M. Baker		+d	
 75600	The old Worcester jug: or, John Griffin's little maid	Eglanton Thorne		+	

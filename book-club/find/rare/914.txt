@@ -35,7 +35,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 74391	Text book of veterinary medicine, Volume 4 (of 5)	James Law		ns	
 53541	The law of the sea: A manual of the principles of admiralty law for students, mariners, and ship operators	George L. Canfield and others		!	
 72531	Text book of veterinary medicine, Volume 3 (of 5)	James Law		ns	
-21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hr	
+21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hIr	
 51293	The Law and Medical Men	R. Vashon Rogers		h	
 48009	Under the Law	Edwina Stanton Babcock		+!	
 41962	Law of the North: A story of love and battle in Rupert's Land	Samuel Alexander White		ah	

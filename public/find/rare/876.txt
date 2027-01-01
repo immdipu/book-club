@@ -18,10 +18,10 @@
 55452	The Essentials of American Constitutional Law	Francis Newton Thorpe		h	
 44143	Lord Lyons: A Record of British Diplomacy, Vol. 2 of 2	Thomas Wodehouse Legh Newton		h	
 36410	The Story of Bacon's Rebellion	Mary Newton Stanard		h	7
-12959	Newton Forster	Frederick Marryat		a	
+12959	Newton Forster	Frederick Marryat		aI	
 42514	Lectures on Bible Revision	Samuel Newth		hr	
 24403	The Young Lord, and Other Tales; to which is added Victorine Durocher	Newton Crosland and Mary Martha Sherwood		cy	
-21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		a	
+21557	Newton Forster; Or, The Merchant Service	Frederick Marryat		aI	
 32702	The Romance of the Reaper	Herbert Newton Casson		bhs	
 4345	Sparrows: The Story of an Unprotected Girl	Horace W. C. Newte		+	
 68319	Out of the briars: an autobiography and sketch of the Twenty-ninth Regiment, Connecticut volunteers	A. H. Newton		bhr	3
@@ -73,7 +73,7 @@
 5621	Baron d'Holbach : a Study of Eighteenth Century Radicalism in France	Max Pearson Cushing		bhqr	
 38209	The History of Antiquity, Vol. 5 (of 6)	Max Duncker		h	
 24315	The Silesian Horseherd - Questions of the Hour	F. Max Müller		qr	
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 33663	The Origin and Development of the Quantum Theory	Max Planck		!	
 1897	The Seventh Man	Max Brand		+a	
 46114	Canada in Flanders, Volume I	Max Aitken Beaverbrook		!hz	
@@ -137,7 +137,7 @@
 43361	Die acht Gesichter am Biwasee: Japanische Liebesgeschichten	Max Dauthendey	de	ly	
 39416	Gainsborough	Max Rothschild		bj	
 33044	Birds from North Borneo	Max C. Thompson		ns	
-24266	Das Schönste von Max Dauthendey	Max Dauthendey	de	!lo	
+24266	Das Schönste von Max Dauthendey	Max Dauthendey	de	!Ilo	
 761	A. V. Laider	Max Beerbohm		+	
 53973	Max Butziwackel der Ameisenkaiser: Ein Buch für Kinder und große Leute	Vamba	de	+c	
 10601	The Rangeland Avenger	Max Brand		+a	

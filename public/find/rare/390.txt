@@ -99,7 +99,7 @@ lets-read/70ff7d31-fc41-4dc4-8f28-652b40865aba	Tumi Goes to the Park	Let’s Rea
 73721	Sketches of the Christian life and public labors of William Miller: Gathered from his memoir by the late…	James White		bhr	
 9206	The Toll Gatherer's Day (From "Twice Told Tales")	Nathaniel Hawthorne		y	
 64495	The Palace of Glass and the Gathering of the People: A Book for the Exhibition	John Stoughton		hq	
-69721	The flame-gatherers	Margaret Horton Potter		h	
+69721	The flame-gatherers	Margaret Horton Potter		hI	
 77830	Natural history, lore and legend: Being some few examples of quaint and by-gone beliefs gathered in from…	F. Edward Hulme			
 70721	The cairn: A gathering of precious stones from many hands	Sarah Davison Nicolas			
 73394	The virtues of common water: or, The advantages thereof, in preventing and curing many distempers : gathered…	John Smith			
@@ -217,7 +217,7 @@ lets-read/70ff7d31-fc41-4dc4-8f28-652b40865aba	Tumi Goes to the Park	Let’s Rea
 2792	My Ten Years' Imprisonment	Silvio Pellico		bh	
 10386	Thoughts on the Necessity of Improving the Condition of the Slaves in the British Colonies	Thomas Clarkson		hq	
 8727	The Last Galley; Impressions and Tales	Arthur Conan Doyle		hy	
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 18634	First impressions of the New World on two travellers from the Old, in the autumn of 1858	Isabella Strange Trotter		ht	
 13392	A Woman's Impression of the Philippines	Mary H. Fee		t	2
 64936	Cubists and Post-Impressionism	Arthur Jerome Eddy		hj	25
@@ -379,7 +379,7 @@ lets-read/70ff7d31-fc41-4dc4-8f28-652b40865aba	Tumi Goes to the Park	Let’s Rea
 15118	The Narrative of Lunsford Lane, Formerly of Raleigh, N.C.	Lunsford Lane		bh	
 30016	Medical investigation in seventeenth century England	Charles W. Bodemer and Lester S. King		!h	
 20159	Catálogo Instructivo de las Colecciones Mineralógicas	Enrique Martín Hermitte and Guillermo Bodenbender	es	s	
-36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		nt	3
+36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		Int	3
 28927	La bodega	Vicente Blasco Ibáñez	es		
 74788	Goethes Lebenskunst	Wilhelm Bode	de	b	6
 47038	Friedrich v. Bodelschwingh: Ein Lebensbild	Gustav von Bodelschwingh	de	bh	

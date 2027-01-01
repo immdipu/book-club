@@ -14,7 +14,7 @@ lets-read/09f31935-67aa-4458-b757-f231b33cde65	No Ordinary Herbs	Let’s Read		+
 10147	America's War for Humanity	Thomas Herbert Russell		hz	16
 54550	Ancient Civilizations of Mexico and Central America	Herbert Joseph Spinden		!h	13
 20220	The Mind and Its Education	George Herbert Betts		p	4
-40751	The Old Man of the Mountain	Herbert Strang		+a	2
+40751	The Old Man of the Mountain	Herbert Strang		+aI	2
 54612	The Principles of Biology, Volume 1 (of 2)	Herbert Spencer		s	
 41975	A Dictionary of the First or Oldest Words in the English Language	Herbert Coleridge		+h	
 48534	With the Flag to Pretoria: A History of the Boer War of 1899-1900. Volume 1	Herbert Wrigley Wilson		hz	43
@@ -45,7 +45,7 @@ lets-read/09f31935-67aa-4458-b757-f231b33cde65	No Ordinary Herbs	Let’s Read		+
 44256	Brown of Moukden: A Story of the Russo-Japanese War	Herbert Strang		ah	
 46129	The Data of Ethics	Herbert Spencer		q	
 40364	The Blue Raider: A Tale of Adventure in the Southern Seas	Herbert Strang		+a	
-41489	One of Clive's Heroes: A Story of the Fight for India	Herbert Strang		ah	
+41489	One of Clive's Heroes: A Story of the Fight for India	Herbert Strang		ahI	
 43234	Bright Ideas: A Record of Invention and Misinvention	Herbert Strang		+u	
 22108	The Untroubled Mind	Herbert J. Hall		pq	
 46237	The Romance of Book-Collecting	J. Herbert Slater			
@@ -59,7 +59,7 @@ lets-read/09f31935-67aa-4458-b757-f231b33cde65	No Ordinary Herbs	Let’s Read		+
 48382	Five Years' Explorations at Thebes	George Edward Stanhope Molyneux Herbert Carnarvon and Howard Carter		h	43
 41366	The Flying Boat: A Story of Adventure and Misadventure	Herbert Strang		a	
 41737	Burton of the Flying Corps	Herbert Strang		+ae	2
-42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ah	
+42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ahI	
 3481	The Life of George Borrow	Herbert George Jenkins		b	4
 40390	Cathedral Cities of France	Herbert Marshall and Hester Marshall		hjt	20
 45391	Southerly Busters	George Herbert Gibson		ou	36
@@ -129,7 +129,7 @@ lets-read/09f31935-67aa-4458-b757-f231b33cde65	No Ordinary Herbs	Let’s Read		+
 49026	Schubert and His Work	Herbert F. Peyser		bj	
 49235	Hector Berlioz: A Romantic Tragedy	Herbert F. Peyser		bj	
 54501	Two Dianas in Somaliland: The Record of a Shooting Trip	Agnes Herbert		!at	4
-16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ah	
+16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ahI	
 71829	The law relating to betting, time-bargains and gaming	George Herbert Stutfield and Henry Strother Cautley			
 21996	Riviera Towns	Herbert Adams Gibbons		t	
 41734	Dürer	Herbert Furst		bj	2
@@ -242,7 +242,7 @@ lets-read/09f31935-67aa-4458-b757-f231b33cde65	No Ordinary Herbs	Let’s Read		+
 36443	King of the Air; Or, To Morocco on an Aeroplane	Herbert Strang		+a	
 68082	The blackest page in modern history: Events in Armenia in 1915	Herbert Adams Gibbons		h	
 61320	The Campaign of Marengo, With Comments	Herbert H. Sargent		hz	
-32102	Barclay of the Guides	Herbert Strang		ah	
+32102	Barclay of the Guides	Herbert Strang		ahI	
 77528	The nothing	Frank Herbert		!	
 19730	Warwick Woodlands: Things as they Were There Twenty Years Ago	Henry William Herbert		an	
 75529	Deirdre wed and other poems	Herbert Trench		+fov	

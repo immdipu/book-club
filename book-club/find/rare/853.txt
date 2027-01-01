@@ -91,7 +91,7 @@
 76860	Vidas cruzadas: Cinedrama en dos partes, dividida la primera en diez cuadros y la segunda en tres y un…	Jacinto Benavente	es	dl	
 77614	La arlesiana: Drama en tres actos y cinco cuadros	Alphonse Daudet	es		
 78597	La Sirena: Drama en quatre actes y un cuadro	Josep Pin i Soler	ca		
-24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s	8
+24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		Is	8
 61665	A mudança que é possivel na vida	Henry Drummond	pt	r	
 53422	Free Trapper's Pass; or, the Gold-seeker's Daughter!	William R. Eyster		ah	
 68371	The luckless trapper; or, The haunted hunter	William R. Eyster		a	

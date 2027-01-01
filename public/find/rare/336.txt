@@ -1,7 +1,7 @@
 62754	Mussolini as revealed in his political speeches (November 1914-August 1923)	Benito Mussolini		h	
 74673	My autobiography	Benito Mussolini			2
 3942	The Confession of a Child of the Century — Complete	Alfred de Musset			
-13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hr	
+13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hIr	
 13622	Une histoire d'Amour : George Sand et A. de Musset	Paul Mariéton	fr	+bhl	
 22394	Œuvres complètes de Alfred de Musset — Tome 4	Alfred de Musset	fr	+d	
 20246	Œuvres complètes de Alfred de Musset — Tome 3	Alfred de Musset	fr	+d	
@@ -56,7 +56,7 @@
 13456	Les deux nigauds	Sophie Ségur	fr	cu	
 29576	Tratado metódico y práctico de Materia Médica y de Terapéutica, tomo segundo	Alexis Espanet	es		
 76860	Vidas cruzadas: Cinedrama en dos partes, dividida la primera en diez cuadros y la segunda en tres y un…	Jacinto Benavente	es	dl	
-20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hr	
+20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hIr	
 78917	Adventures of a donkey	Sophie Ségur and a graduate of St. Joseph's P. S.			7
 34969	Il segreto dei fatti palesi seguiti nel 1859	Niccolò Tommaseo	it	h	
 24401	Viagens na Minha Terra (Completo)	João Batista da Silva Leitão de Almeida Garrett Almeida Garrett	pt	t	

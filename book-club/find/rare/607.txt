@@ -102,22 +102,22 @@ lets-read/02d49f2d-cdeb-4be4-b092-9e283e6e96ca	Mini Num, the Tardigrade	Let’s 
 34445	Œuvres de P. Corneille, Tome 02	Pierre Corneille	fr	+d	
 50173	Molière - Œuvres complètes, Tome 3	Molière	fr	+d	
 12246	Œuvres complètes de François Villon	François Villon	fr	+o	
-12893	Œuvres de Napoléon Bonaparte, Tome III.	Emperor of the French Napoleon I	fr	hz	
+12893	Œuvres de Napoléon Bonaparte, Tome III.	Napoleon I	fr	hz	
 17258	Oeuvres de Champlain	Samuel de Champlain	fr	h	15
-12230	Œuvres de Napoléon Bonaparte, Tome I.	Emperor of the French Napoleon I	fr	bhz	
+12230	Œuvres de Napoléon Bonaparte, Tome I.	Napoleon I	fr	bhz	
 49773	Œuvres complètes de Gustave Flaubert, tome 3: L'éducation sentimentale, v. 1	Gustave Flaubert	fr		
 56708	Oeuvres de Arthur Rimbaud: Vers et proses	Arthur Rimbaud	fr	+o	
-12782	Œuvres de Napoléon Bonaparte, Tome II.	Emperor of the French Napoleon I	fr	bhz	
+12782	Œuvres de Napoléon Bonaparte, Tome II.	Napoleon I	fr	bhz	
 45119	Œuvres complètes de Guy de Maupassant - volume 01	Guy de Maupassant	fr	by	
 40086	Molière - Œuvres complètes, Tome 1	Molière	fr	+d	
 43535	Molière - Œuvres complètes, Tome 2	Molière	fr	+d	
-13192	Œuvres de Napoléon Bonaparte, Tome IV.	Emperor of the French Napoleon I	fr	bhz	
+13192	Œuvres de Napoléon Bonaparte, Tome IV.	Napoleon I	fr	bhz	
 18061	Oeuvres poétiques Tome 1	de Pisan Christine	fr	+o	
 36011	Œuvres de P. Corneille, Tome 03	Pierre Corneille	fr	d	
 31628	Œuvres de P. Corneille, Tome 01	Pierre Corneille	fr	do	
 46625	Œuvres Complètes de Frédéric Bastiat, tome 4	Frédéric Bastiat	fr	i	
 48881	Œuvres complètes de Gustave Flaubert, tome 2: Salammbô	Gustave Flaubert	fr	h	
-13475	Œuvres de Napoléon Bonaparte, Tome V.	Emperor of the French Napoleon I	fr	bhz	
+13475	Œuvres de Napoléon Bonaparte, Tome V.	Napoleon I	fr	bhz	
 48590	Œuvres de P. Corneille, Tome 06	Pierre Corneille	fr	d	
 55167	Œuvres complètes de Guy de Maupassant - volume 10	Guy de Maupassant	fr	+	
 45312	Œuvres complètes de Guy de Maupassant - volume 02	Guy de Maupassant	fr	o	

@@ -144,7 +144,7 @@ lets-read/36026129-74ba-4820-81aa-b952c4fdcab2	Stan’s Dirty Dishes Brings Trou
 33326	Die Amazone	Kasimir Edschmid	de	+!h	
 32358	Timur: Novellen	Kasimir Edschmid	de	+!	
 32385	Die Fürstin	Kasimir Edschmid	de	+!l	
-27260	East of Suez	Frederic Courtland Penfield		ht	4
+27260	East of Suez	Frederic Courtland Penfield		hIt	4
 53805	Voyage des souverains: Inauguration du Canal de Suez	Gustave Nicole	fr	h	2
 34860	East of Suez: A Play in Seven Scenes	W. Somerset Maugham		+!d	
 59295	The Isthmus of Suez Question	Ferdinand de Lesseps		hi	

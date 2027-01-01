@@ -76,7 +76,7 @@ lets-read/f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa	The King of Mkolokolo	Let’s Rea
 28273	The Cruise of the Betsey	Hugh Miller		st	
 52528	The Cruise of the "Janet Nichol" Among the South Sea Islands: A Diary	Fanny Van de Grift Stevenson		abt	
 21075	The Cruise of the Thetis: A Tale of the Cuban Insurrection	Harry Collingwood		ah	
-36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		nt	3
+36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		Int	3
 21457	The Cruise of the Mary Rose; Or, Here and There in the Pacific	William Henry Giles Kingston		ahr	
 7937	Journal of an African Cruiser	Horatio Bridge		ht	
 47290	Barney Blake, the Boy Privateer; or, The Cruise of the Queer Fish	Herrick Johnstone		au	
@@ -186,7 +186,7 @@ lets-read/f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa	The King of Mkolokolo	Let’s Rea
 78591	Kaunis sepänemäntä y. m. kertomuksia	Géza Gárdonyi	fi		
 12401	La dernière lettre écrite par des soldats français tombés au champ d'honneur 1914-1918		fr	bhz	
 49054	Anatomy and Embalming	Albert John Nunnamaker and Charles Otto Dhonau		!	
-38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov	
+38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fIov	
 49906	The daft days	Neil Munro		u	
 27538	Notes and Queries, No. 209, October 29 1853			h	
 7212	Memories of Canada and Scotland — Speeches and Verses	John Douglas Sutherland Campbell Argyll		o	
@@ -207,7 +207,7 @@ lets-read/f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa	The King of Mkolokolo	Let’s Rea
 73451	Siirtolaisen elämän vaiheet; Haaksirikon jälkeen: Kaksi kertomusta Austraaliasta	Karl Listner and Friedrich Gerstäcker	fi	a	
 66013	Haaksirikko: Suomalainen perustuskielinen Taru	Niilo Aejmelaeus	fi		
 62780	Haaksihylky y.m. kertomuksia	Per Hallström	fi	!y	
-59471	Haaksirikko	Rabindranath Tagore	fi	!	
+59471	Haaksirikko	Rabindranath Tagore	fi	!I	
 32580	The Golgotha Dancers	Manly Wade Wellman		+!ewxy	
 57092	Golgatalta Roomaan: Historiallinen romaani	Robert Heymann	fi	h	
 6736	Shakespeare und die Bacon-Mythen	Kuno Fischer	de		

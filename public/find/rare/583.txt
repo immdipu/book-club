@@ -250,9 +250,9 @@ lets-read/8e0aac1c-46b6-4b99-8b41-805df447b42a	Rubel the Sand Fox	Let’s Read		
 19568	The Religious Situation	Goldwin Smith		qr	
 61361	Juicio razonado sobre los acontecimientos de Europa, situacion del Sumo Pontífice, y tambien sobre la…	Antonio Villarragut y Aquiriano	es	h	
 34290	A Situação Política	Alfredo Pimenta	pt	h	
-19630	Maha-bharata			fov	
+19630	Maha-bharata			fIov	
 53804	The Red Fox's Son: A Romance of Bharbazonia	Edgar M. Dilley		+!hl	
-67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		qr	
+67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		Iqr	
 46533	The Story of Prague	Francis Lützow		h	12
 74518	What to draw and how to draw it	Edwin George Lutz			12
 73455	Animated cartoons: How they are made, their origin and development	Edwin George Lutz		dj	18

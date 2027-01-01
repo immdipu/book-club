@@ -993,21 +993,20 @@ lets-read/528d1c83-c961-4a3f-8eb1-d4f3d2eb1238	Run from Auntie!	Let’s Read		+A
 lets-read/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4	Sevina’s Basket	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/11ea93f9-4a84-4b5b-8d4e-b42710afd6f4/Sevina’s-Basket-_eng_PORTRAIT_V12026.12.09T064855+0000.pdf	https://letsread-images.hamropatro.com/PfJF95U6Dm7-Ze8VCUTfeGgrNrw=/300x400/smart/https://storage.googleapis.com/lets-read-asia/assets/images/240219e9-4487-450b-9d06-f5f9c79f42c8.png
 lets-read/f5bfc9a7-53a4-4b15-b749-50049fea95ca	Iagia Takes the Lead	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/f5bfc9a7-53a4-4b15-b749-50049fea95ca/Iagia-Takes-the-Lead_eng_PORTRAIT_V12026.12.09T064705+0000.pdf	https://letsread-images.hamropatro.com/0o8t2UPcCCUQZv_Epax80_vRxR4=/300x400/smart/https://storage.googleapis.com/lets-read-asia/assets/images/304e2de7-1077-4ee3-914a-9c80882807ab.png
 lets-read/83ec0801-78b7-4126-96f9-f8570ad04d43	Stick Your Tongue Out	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/83ec0801-78b7-4126-96f9-f8570ad04d43/Stick-Your-Tongue-Out_eng_PORTRAIT_V12026.12.14T182245+0000.pdf	https://letsread-images.hamropatro.com/LGTa0jRUDOUSNuV7R1lcjSpBHNs=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a3f14968-9a2c-4ff7-83c9-9cb21420a95c.jpeg
-40461	Indian Home Rule	Mahatma Gandhi		hqr	
 40373	A Guide to Health	Mahatma Gandhi		q	
-10366	Freedom's Battle	Mahatma Gandhi		hr	
-52903	Gandhi and Anarchy	C. Sankaran Nair		h	
+10366	Freedom's Battle	Mahatma Gandhi		hIr	
+52903	Gandhi and Anarchy	C. Sankaran Nair		hI	
 28122	Tractado da terra do Brasil	Pero de Magalhães Gandavo	pt	ht	
-24461	Third class in Indian railways	Mahatma Gandhi			
-41954	The Wheel of Fortune	Mahatma Gandhi		hqr	
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
-76145	La jeune Inde	Mahatma Gandhi	fr	hq	
+24461	Third class in Indian railways	Mahatma Gandhi		I	
+41954	The Wheel of Fortune	Mahatma Gandhi		hIqr	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhIqr	
+76145	La jeune Inde	Mahatma Gandhi	fr	hIq	
 6024	The Duke of Gandia	Algernon Charles Swinburne		+dh	
-67205	Mahatma Gandhi	Romain Rolland	fr	b	
-73215	Mahatma Gandhi	Romain Rolland	fi	bh	
+67205	Mahatma Gandhi	Romain Rolland	fr	bI	
+73215	Mahatma Gandhi	Romain Rolland	fi	bhI	
 65910	Norse mythology; or, The religion of our forefathers, containing all the myths of the Eddas, systematized and…	Rasmus Björn Anderson		fhv	
 3327	Bulfinch's Mythology: The Age of Fable	Thomas Bulfinch		fv	
-47228	Indian Myth and Legend	Donald A. Mackenzie		fhv	14
+47228	Indian Myth and Legend	Donald A. Mackenzie		fhIv	14
 42390	The Myths of the North American Indians	Lewis Spence		fhv	14
 43123	The Native Races [of the Pacific states], Volume 3, Myths and Languages	Hubert Howe Bancroft		fv	
 56550	The Popol Vuh: The Mythic and Heroic Sagas of the Kichés of Central America	Lewis Spence		fv	
@@ -1158,7 +1157,7 @@ lets-read/83ec0801-78b7-4126-96f9-f8570ad04d43	Stick Your Tongue Out	Let’s Rea
 41333	The Awakening of the Desert	Julius Charles Birge		aht	
 52535	Wide Awake Magazine, Volume 4, Number 3, January 10, 1916			+ay	
 1675	New Forces in Old China: An Inevitable Awakening	Arthur Judson Brown		!ht	
-41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr	
+41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		Iqr	
 61310	The Awakening of the East: Siberia—Japan—China	Pierre Leroy-Beaulieu		h	
 34572	The Awakening of the Soul	Muhammad ibn 'Abd al-Malik Ibn Tufayl		fqv	
 52044	The Wide Awake Third Reader			+!c	4
@@ -1173,7 +1172,7 @@ lets-read/83ec0801-78b7-4126-96f9-f8570ad04d43	Stick Your Tongue Out	Let’s Rea
 70440	The awakening	Henry Bordeaux		!	
 25626	The Girl Scouts at Bellaire; Or, Maid Mary's Awakening	Lilian Garis		+ac	
 16897	The Tables Turned; or, Nupkins Awakened. A Socialist Interlude	William Morris		+d	
-78836	Awakening: A study in possibilities	Maud Diver		l	
+78836	Awakening: A study in possibilities	Maud Diver		Il	
 1989	The Foolish Dictionary	Gideon Wurdz		u	
 44722	Ferdinand Lassalle: Eine Würdigung des Lehrers und Kämpfers	Eduard Bernstein	de	bh	
 59733	Prince Eugene, the Noble Knight	L. Würdig		bhz	
@@ -1224,7 +1223,7 @@ lets-read/83ec0801-78b7-4126-96f9-f8570ad04d43	Stick Your Tongue Out	Let’s Rea
 17841	The Old Flute-Player: A Romance of To-day	Edward Marshall and Charles Turner Dazey		l	
 13933	In Old Kentucky	Edward Marshall and Charles Turner Dazey		+	
 49837	Ahi, Giacometta, la tua ghirlandella!	Antonio Beltramelli	it	l	
-10974	A Ride to India across Persia and Baluchistán	Harry De Windt		at	
+10974	A Ride to India across Persia and Baluchistán	Harry De Windt		aIt	
 36606	The Ruby Sword: A Romance of Baluchistan	Bertram Mitford		+ah	
 63206	L'enfant à la balustrade	René Boylesve	fr	+	
 61339	Claros varones de Castilla, y Letras	Fernando del Pulgar	es	bh	

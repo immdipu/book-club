@@ -71,7 +71,7 @@ lets-read/30fd9f55-b6af-4941-8818-1de5767bddb9	The Bottle Boat	Let’s Read		+A	
 28449	The Motor Boat Club and The Wireless; Or, the Dot, Dash and Dare Cruise	H. Irving Hancock		+ac	3
 12808	Frank on a Gun-Boat	Harry Castlemon		ahz	
 32606	Dorothy on a House Boat	Evelyn Raymond		+ac	
-55054	The Commerce and Navigation of the Erythræan Sea			ht	
+55054	The Commerce and Navigation of the Erythræan Sea			hIt	
 22829	No Animal Food; and Nutrition and Diet; with Vegetable Recipes	Rupert H. Wheldon		k	
 50978	The Lion's Whelp: A Story of Cromwell's Time	Amelia E. Barr		h	
 32465	The Whelps of the Wolf	George Marsh		a	
@@ -97,7 +97,7 @@ lets-read/30fd9f55-b6af-4941-8818-1de5767bddb9	The Bottle Boat	Let’s Read		+A	
 60446	Norah of Billabong	Mary Grant Bruce		+!ac	
 76492	L'heréu Noradell: Estudi de família catalana	Carles Bosch de la Trinxeria	ca		
 65867	Philosophical transactions, Vol. L. Part I. For the year 1757.	Royal Society		hs	5
-52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		h	
+52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		hI	
 47160	Viimeinen mohikaani: Kertous vuodelta 1757	James Fenimore Cooper	fi	ahz	
 43171	Antonio Canova (1757-1822), e l'arte de' suoi tempi	Adolfo Venturi	it	bhj	
 77700	Entstehung und Ausbreitung der Alchemie, mit einem Anhange: zur älteren Geschichte der Metalle; ein Beitrag…	Edmund O. von Lippmann	de		2

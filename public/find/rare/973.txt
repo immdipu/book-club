@@ -440,7 +440,7 @@ lets-read/18cf346f-3abe-45ba-bd33-21cc670483b9	It's a Ghost!	Let’s Read		+A		h
 11936	The Wise Mamma Goose	Charlotte B. Herr		+!c	2
 33048	Jap Herron: A Novel Written from the Ouija Board			+	
 8134	Together	Robert Herrick		+	
-48854	Bhagavad-Gita: Herrens Sång		sv	fqrv	
+48854	Bhagavad-Gita: Herrens Sång		sv	fIqrv	
 19197	How Freckle Frog Made Herself Pretty	Charlotte B. Herr		+!c	
 39261	Putkinotko: Kuvaus laiskasta viinarokarista ja tuhmasta herrasta	Joel Lehtonen	fi		
 5196	Their Mariposa Legend: A Romance of Santa Catalina	Charlotte B. Herr		+!ahl	
@@ -518,11 +518,11 @@ lets-read/18cf346f-3abe-45ba-bd33-21cc670483b9	It's a Ghost!	Let’s Read		+A		h
 20952	A Jolly Jingle-Book			+co	
 22117	Across Coveted Lands; or, a Journey from Flushing (Holland) to Calcutta Overland	Arnold Henry Savage Landor		t	28
 71292	The calculating engine	Charles Babbage		ms	
-18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan			
+18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan		I	
 69386	Origin of modern calculating machines	J. A. V. Turck		h	5
 65078	How to become a lightning calculator			m	
 69512	The calculus of logic	George Boole			
-12617	Recollections of Calcutta for over Half a Century	Montague Massey		bh	2
+12617	Recollections of Calcutta for over Half a Century	Montague Massey		bhI	2
 45180	Poetas de color	Francisco Calcagno	es	b	
 52396	The Mary Frances knitting and crocheting book: or, Adventures among the knitting people	Jane Eayre Fryer		+c	14
 56322	The Mary Frances Story Book; or, Adventures Among the Story People	Jane Eayre Fryer		+acfy	5

@@ -490,7 +490,7 @@ lets-read/30adc84a-39ed-471e-8908-ff7cdba4e513	Safety	Let’s Read		+A		https://
 32746	The Revival of Irish Literature	Charles Gavan Duffy and others			
 64526	Pictures by Gavarni	Paul Gavarni		ju	4
 41868	Ιστορία του Ιωάννου Καποδιστρίου Κυβερνήτου της Ελλάδος	Tryphon E. Euangelides	el	+bh	5
-5900	Umboo, the Elephant	Howard Roger Garis		+!ac	
+5900	Umboo, the Elephant	Howard Roger Garis		+!acI	
 18608	Oh Little Town of Bethlehem	Lewis Redner		jr	
 66741	Vámbéry Ármin vázlatai Közép-Ázsiából	Ármin Vámbéry	hu	t	
 67225	Tengerkisasszony: Vázlat, holdfényben	H. G. Wells	hu	x	

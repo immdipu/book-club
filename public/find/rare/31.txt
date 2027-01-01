@@ -26,7 +26,7 @@ lets-read/84aa9657-c851-4f54-a8c4-971b67c8f268	I'm a Great Guardian	Let’s Read
 44715	Le Guaranis	Gustave Aimard	fr	a	
 52249	Historical Record of the Third, or Prince of Wales' Regiment of Dragoon Guards	Richard Cannon		hz	
 61216	The Grenadier Guards in the Great War of 1914-1918, Vol. 2 of 3	Frederick Ponsonby		hz	2
-39795	In the Guardianship of God	Flora Annie Webster Steel			
+39795	In the Guardianship of God	Flora Annie Webster Steel		I	
 8158	Barlasch of the Guard	Henry Seton Merriman		+h	
 19496	Diario de un reconocimiento de la guardia y fortines	Félix de Azara	es	hz	
 36453	La guardia blanca	Arthur Conan Doyle	es	ahz	
@@ -128,7 +128,7 @@ lets-read/84aa9657-c851-4f54-a8c4-971b67c8f268	I'm a Great Guardian	Let’s Read
 20083	A Boswell of Baghdad; With Diversions	E. V. Lucas		bh	
 14678	The War of the Wenuses	Charles L. Graves and E. V. Lucas		ux	
 27759	Luca Signorelli	Maud Cruttwell		bj	3
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
 68336	A history of Canada, 1763-1812	Charles Prestwood Lucas		hz	
 20696	Highways and Byways in Sussex	E. V. Lucas		ht	9
 59306	Homer: The Iliad; The Odyssey	W. Lucas Collins		fv	
@@ -155,7 +155,7 @@ lets-read/84aa9657-c851-4f54-a8c4-971b67c8f268	I'm a Great Guardian	Let’s Read
 34619	The Gateless Barrier	Lucas Malet		lw	
 12520	Deadham Hard: A Romance	Lucas Malet		h	
 6070	The Unwilling Vestal	Edward Lucas White		h	
-7237	Roving East and Roving West	E. V. Lucas		t	
+7237	Roving East and Roving West	E. V. Lucas		It	
 2086	The Slowcoach	E. V. Lucas		+ac	
 30445	The Flamp, The Ameliorator, and The Schoolboy's Apprentice	E. V. Lucas		+acy	
 76154	London Lavender: An entertainment	E. V. Lucas		u	

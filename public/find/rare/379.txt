@@ -1,35 +1,35 @@
 lets-read/4114fd67-808e-4cfa-9610-4f30f591e961	Which way is South?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/4114fd67-808e-4cfa-9610-4f30f591e961/Ke-Mana-Arah-Selatan_eng_PORTRAIT_V12024.04.02T174340+0000.pdf	https://letsread-images.hamropatro.com/TeLiOAXuMgAspUUlHyvkR7g-EDE=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/8fab6f89-f99e-4128-868c-426326b86eab.JPG
 23789	Cruel as the grave	Emma Dorothy Eliza Nevitte Southworth		l	
-35690	Omens and Superstitions of Southern India	Edgar Thurston		fv	
+35690	Omens and Superstitions of Southern India	Edgar Thurston		fIv	
 24787	The South of France—East Half	C. B. Black		t	8
 52105	Shell-shock and other neuropsychiatric problems: Presented in five hundred and eighty-nine case histories from…	Elmer Ernest Southard		hpz	2
 22960	Among the Pines; or, South in Secession Time	James R. Gilmore		hz	
 20928	Three Months in the Southern States, April-June 1863	Arthur James Lyon Fremantle		bht	
 42841	Spanish Explorers in the Southern United States, 1528-1543.	Alvar Núñez Cabeza de Vaca and others		ah	
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		I	3
 4045	Omoo: Adventures in the South Seas	Herman Melville		a	
 48879	Chapters on the History of the Southern Pacific	Stuart Daggett		hi	
 39752	Fairy Legends and Traditions of the South of Ireland	Thomas Crofton Croker		fv	
 23692	South Africa and the Transvaal War, Vol. 1 (of 8)	Louis Creswicke		hz	5
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		hI	3
 241	Clotelle; Or, The Colored Heroine, a tale of the Southern States; Or, The President's Daughter	William Wells Brown			
-42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston			3
+42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston		I	3
 464	In the South Seas	Robert Louis Stevenson		t	
 12565	An Account of the English Colony in New South Wales, Volume 1	David Collins and Philip Gidley King		h	2
 61741	A Voice from the South	Anna J. Cooper		!	
 2743	Massacres of the South (1551-1815)	Alexandre Dumas		h	
 19209	The Andes and the Amazon; Or, Across the Continent of South America	James Orton		nst	17
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
 947	The Life of Horatio, Lord Nelson	Robert Southey		bhz	
 60387	History of the Peninsular War, Volume 2 (of 6)	Robert Southey		hz	
 63678	Travels Through North and South Carolina, Georgia, East and West Florida, the Cherokee Country, the Extensive…	William Bartram		hnt	2
-42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h	3
-42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h	3
+42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		hI	3
+42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		hI	3
 43966	Witchcraft and superstitious record in the south-western district of Scotland	J. Maxwell Wood		fhv	
-42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston			3
+42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston		I	3
 46303	South Africa and the Transvaal War, Vol. 6 (of 8)	Louis Creswicke		hz	6
 25618	The Second Battalion Royal Dublin Fusiliers in the South African War	Cecil Francis Romer and Arthur Edward Mainwaring		hz	4
-42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		h	2
+42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		hI	2
 48856	The Emancipation of South America	Bartolomé Mitre		bh	3
 26854	The Trembling of a Leaf: Little Stories of the South Sea Islands	W. Somerset Maugham		+!y	
 1452	Native Life in South Africa	Sol. T. Plaatje		h	
@@ -58,7 +58,7 @@ lets-read/4114fd67-808e-4cfa-9610-4f30f591e961	Which way is South?	Let’s Read	
 14384	White Shadows in the South Seas	Frederick O'Brien		at	8
 314	Guide to Life and Literature of the Southwest, with a Few Observations	J. Frank Dobie		!h	
 15869	A Voyage Towards the South Pole and Round the World Volume 2	James Cook		ht	
-36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fv	
+36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fIv	
 4330	Two Expeditions into the Interior of Southern Australia — Complete	Charles Sturt		ht	
 43812	Through the South Seas with Jack London	Martin Johnson		at	9
 52248	Across South America	Hiram Bingham		t	19
@@ -68,7 +68,7 @@ lets-read/4114fd67-808e-4cfa-9610-4f30f591e961	Which way is South?	Let’s Read	
 42410	Great Events in the History of North and South America	Charles A. Goodrich		h	20
 40705	Tom Wallis: A Tale of the South Seas	Louis Becke		a	
 40364	The Blue Raider: A Tale of Adventure in the Southern Seas	Herbert Strang		+a	
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 47132	South Africa and the Transvaal War, Vol. 7 (of 8)	Louis Creswicke		hz	6
 50584	Insects and Diseases of Trees in the South			ns	15
 22834	Voyage of H.M.S. 'Pandora': despatched to arrest the mutineers of the 'Bounty' in the South Seas, 1790-91	Edward Edwards and George Hamilton		ahz	10
@@ -160,7 +160,7 @@ lets-read/4114fd67-808e-4cfa-9610-4f30f591e961	Which way is South?	Let’s Read	
 51849	The Overland Route to the Road of a Thousand Wonders	Union Pacific Railroad Company. Passenger Department and Southern Pacific Company. Passenger Department		ht	12
 53574	Life in South Africa	Barker		t	
 16399	A Winter Tour in South Africa	Frederick Young		ht	
-11167	Deccan Nursery Tales; or, Fairy Tales from the South	C. A. Kincaid		cfv	
+11167	Deccan Nursery Tales; or, Fairy Tales from the South	C. A. Kincaid		cfIv	
 40614	Gabrielle of the Lagoon: A Romance of the South Seas	W. H. Myddleton		l	
 64520	Thoughts on South Africa	Olive Schreiner		h	
 16810	Black and White: Land, Labor, and Politics in the South	Timothy Thomas Fortune		h	
@@ -180,7 +180,7 @@ lets-read/4114fd67-808e-4cfa-9610-4f30f591e961	Which way is South?	Let’s Read	
 4354	By the Ionian Sea: Notes of a Ramble in Southern Italy	George Gissing		t	
 9915	An Appeal to the Christian Women of the South	Angelina Emily Grimké		hr	
 37944	Southern Spain, Painted by Trevor Haddon, Described by A. F. Calvert	Albert Frederick Calvert		hjt	25
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 53380	The Republic of the Southern Cross, and other stories	Valery Yakovlevich Bryusov		xy	
 52612	Travels and adventures in South and Central America. First series	Ramón Páez		at	9
 14900	The Black Man's Place in South Africa	Peter Nielsen		h	
@@ -208,7 +208,7 @@ lets-read/4114fd67-808e-4cfa-9610-4f30f591e961	Which way is South?	Let’s Read	
 740	Remarks of Mr. Calhoun of South Carolina on the bill to prevent the interference of certain federal officers…	John C. Calhoun		h	
 54266	History of the Indians, of North and South America	Samuel G. Goodrich		h	
 4328	Two Expeditions into the Interior of Southern Australia — Volume I	Charles Sturt		ht	
-24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s	8
+24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		Is	8
 8639	Poems, 1799	Robert Southey		o	
 38123	The Automobile Girls at Palm Beach; Or, Proving Their Mettle Under Southern Skies	Laura Dent Crane		+ac	
 29866	Hidden hand	Emma Dorothy Eliza Nevitte Southworth			
@@ -288,7 +288,7 @@ lets-read/4114fd67-808e-4cfa-9610-4f30f591e961	Which way is South?	Let’s Read	
 24895	The Call of the South	Louis Becke		a	
 49192	Tonto Cliff Dwellings Guide: Tonto National Monument, Arizona	Southwest Parks and Monuments Association and United States. National Park Service		hnt	5
 63313	Neurosyphilis: Modern systematic diagnosis and treatment presented in one hundred and thirty-seven case…	Elmer Ernest Southard and Harry C. Solomon		!p	6
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 55458	The Curse of Kehama, Volume 1 (of 2)	Robert Southey		fov	
 7274	Poets of the South	F. V. N. Painter		bo	
 53758	Down South	Duffus Hardy		ht	
@@ -491,7 +491,7 @@ lets-read/4114fd67-808e-4cfa-9610-4f30f591e961	Which way is South?	Let’s Read	
 13351	The Life of Thomas, Lord Cochrane, Tenth Earl of Dundonald, Vol. I	Thomas Barnes Cochrane Dundonald and H. R. Fox Bourne		bhz	
 40468	The Barnet Book of Photography: A Collection of Practical Articles				4
 44289	An Outline of English Speech-craft	William Barnes		g	
-22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhrv	
+22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhIrv	
 37635	Victor Hugo: His Life and Work	George Barnett Smith		b	
 13853	New National First Reader	Charles J. Barnes and others		c	3
 49887	Pensées d'une amazone	Natalie Clifford Barney	fr	!	

@@ -171,7 +171,7 @@ lets-read/5b07b88f-5740-444e-a801-675ac70523a7	Ann's Extraordinary Experiment	Le
 23351	The Yacht Club; or, The Young Boat-Builder	Oliver Optic		+ac	
 27733	Through Siberia and Manchuria By Rail	Oliver George Ready		t	
 53891	Bobbie, General Manager: A Novel	Olive Higgins Prouty		+!c	
-15540	Across India; Or, Live Boys in the Far East	Oliver Optic		ac	
+15540	Across India; Or, Live Boys in the Far East	Oliver Optic		acI	
 11633	Parsifal	Oliver Huckel and Richard Wagner		dfrv	
 75900	The adventures of a modern occultist	Oliver Bland		bpr	
 11668	The Gold Hunters: A Story of Life and Adventure in the Hudson Bay Wilds	James Oliver Curwood		a	
@@ -290,7 +290,7 @@ lets-read/5b07b88f-5740-444e-a801-675ac70523a7	Ann's Extraordinary Experiment	Le
 31269	Upon The Tree-Tops	Olive Thorne Miller		n	
 37840	The South Isles of Aran (County Galway)	Oliver J. Burke		hn	
 25620	Asiatic Breezes; Or, Students on The Wing	Oliver Optic		a	
-10899	Olivia in India	O. Douglas		tu	
+10899	Olivia in India	O. Douglas		Itu	
 63045	Aunt Olive in Bohemia	LM		+!l	
 65552	On Time; or, Bound to Get There	Oliver Optic		+c	
 51366	Wakefieldin kappalainen	Oliver Goldsmith	fi		

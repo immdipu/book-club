@@ -88,10 +88,10 @@
 58554	The Thirteen Names of the First Patriarchs, Considered as Figurative of the Progressive Influence of the…	J. Church		bqr	
 78202	The changing of historic place names: With an introduction and glossary of some historic names changed or…	George Patterson Donehoo and Henry W. Shoemaker		!	
 25102	Nobody's boy (Sans famille)	Hector Malot		+ac	
-41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		h	
-11310	Hindu Tales from the Sanskrit			+cfv	
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
-52309	Twenty-Two Goblins. Translated from the Sanskrit			+fvy	3
+41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		hI	
+11310	Hindu Tales from the Sanskrit			+cfIv	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
+52309	Twenty-Two Goblins. Translated from the Sanskrit			+fIvy	3
 57584	The Book of the Homeless (Le livre des sans-foyer)			!hoz	6
 4205	Berlin and Sans-Souci; Or, Frederick the Great and His Friends	L. Mühlbach		hl	
 56309	Madame Sans-Gêne, Tome 2	Edmond Lepelletier and others	fr	hu	
@@ -102,7 +102,7 @@
 43980	Madame Sans-Gêne, Tome 3	Edmond Lepelletier and others	fr	h	
 64302	Mo-Sanshon!	Bryce Walton		!x	
 71487	Les mains propres: Essai d'éducation sans dogme	Michel Corday	fr	q	
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 26488	L'art de payer ses dettes et de satisfaire ses créanciers sans débourser un sou	Emile Marco de Saint-Hilaire	fr	qu	
 22262	Sans-peur le corsaire	G. de La Landelle	fr	ah	
 56892	Pensées sans langage	Francis Picabia	fr	!o	

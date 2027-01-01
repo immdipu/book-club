@@ -8,7 +8,7 @@ lets-read/7204c975-97b5-44d2-b147-ea2b633925c4	PNG Coffee	Let’s Read		+A		http
 53027	A Treatise on Tobacco, Tea, Coffee, and Chocolate	Simon Paulli		h	
 72532	Hardtack and coffee: or, the unwritten story of Army life, including chapters on enlisting, life in tents and…	John Davis Billings		hz	8
 2068	Keziah Coffin	Joseph Crosby Lincoln		+	
-13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		ht	
+13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		hIt	
 30577	Told in the Coffee House: Turkish Tales	Cyrus Adler and Allan Ramsay		fvy	
 43641	Following the Flag, from August 1861 to November 1862, with the Army of the Potomac	Charles Carleton Coffin		hz	
 35998	Manual of the Enumeration	C. J. Coffman		r	

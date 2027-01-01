@@ -248,7 +248,7 @@ lets-read/c395627a-97d8-4fc2-b9cb-c9945ca3b260	The Witch Who Coughed	Let’s Rea
 68621	Faiseurs de peines et faiseurs de joies	Dora Melegari	fr	q	
 68312	Sous les eaux tumultueuses	Dora Melegari	fr	q	
 63712	Expiation	Dora Melegari	fr	+	
-77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr		
+77403	Sacountala, drame en sept actes, mêlé de prose et de vers	Kālidāsa	fr	I	
 44084	Langs lijnen van geleidelijkheid	Louis Couperus	nl	+	
 15734	Aus Kroatien: Skizzen und Erzählungen	Arthur Achleitner	de	ty	
 12685	The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 474, Supplementary Number			b	
@@ -300,7 +300,7 @@ lets-read/c395627a-97d8-4fc2-b9cb-c9945ca3b260	The Witch Who Coughed	Let’s Rea
 52772	Skräddarne i Greiffenhagen: Julberättelse från trettioåriga kriget	J. O. Åberg	sv	ah	
 39327	L'Illustration, No. 0034, 21 Octobre 1843		fr	h	
 77126	Lord Lister No. 0034: De kamerheer van den Koning van Servië	Kurt Matull and Theo von Blankensee	nl		
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 40139	Σύντομος αφήγησις του βίου του Ιωάννου Καποδιστρίου	Laurentios S. Vrokines	el	+bh	
 76798	Tulia y.m. kuvauksia	Iivo Härkönen	fi	y	
 59954	Suomen kansan peikkosatuja ynnä legendoja ja kertomussatuja	Iivo Härkönen	fi	fuvy	

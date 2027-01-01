@@ -26,7 +26,7 @@
 30227	Eighteenth Century Essays on Shakespeare	David Nichol Smith		!	
 36750	St. Nicholas v. 13 No. 9 July 1886			bcho	8
 53244	The King Country; or, Explorations in New Zealand	J. H. Kerry-Nicholls		ht	3
-21985	John Nicholson, the Lion of the Punjaub	R. E. Cholmeley		bhz	
+21985	John Nicholson, the Lion of the Punjaub	R. E. Cholmeley		bhIz	
 39614	Ardours and Endurances; Also, A Faun's Holiday & Poems and Phantasies	Robert Nichols		+o	
 52181	Hogarth's Works, with life and anecdotal descriptions of his pictures. Volume 3 (of 3)	John Ireland and John Nichols		bj	10
 21830	The little mixer	Lillian Nicholson Shearon		+!c	
@@ -138,12 +138,12 @@
 62010	The Photographer's Evidence; Or, Clever but Crooked	Nicholas Carter		+e	
 67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e	
 68318	The provincial American and other papers	Meredith Nicholson			
-66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae	
+66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+aeI	
 33382	Penny Nichols and the Black Imp	Joan Clark		!e	
 58480	Perry's Saints; Or, The Fighting Parson's Regiment in the War of the Rebellion	James Moses Nichols		hz	3
 68275	The war of the Carolinas	Meredith Nicholson		h	
 66764	Nick Carter Stories No. 140, May 15, 1915: The Melting-Pot	Nicholas Carter and C. C. Waddell		+e	
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 77051	The defender	Nicholas Kalashnikoff		!ac	
 67082	Nick Carter Stories No. 11, November 23, 1912: Nick Carter Strikes Oil; or, Uncovering More Than a Murder	Nicholas Carter and Alden F. Bradshaw		+e	
 56975	Thoth: A Romance	J. Shield Nicholson		x	

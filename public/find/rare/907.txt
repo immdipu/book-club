@@ -227,15 +227,15 @@ lets-read/7d1f97ce-4ad1-44da-92b4-8cf1795c0c0d	What's Next	Let’s Read		+A		htt
 17941	Fables de La Fontaine. Tome Premier	Jean de La Fontaine	fr	fvy	
 50173	Molière - Œuvres complètes, Tome 3	Molière	fr	+d	
 30514	De la Démocratie en Amérique, tome deuxième	Alexis de Tocqueville	fr	h	
-12893	Œuvres de Napoléon Bonaparte, Tome III.	Emperor of the French Napoleon I	fr	hz	
-12230	Œuvres de Napoléon Bonaparte, Tome I.	Emperor of the French Napoleon I	fr	bhz	
+12893	Œuvres de Napoléon Bonaparte, Tome III.	Napoleon I	fr	hz	
+12230	Œuvres de Napoléon Bonaparte, Tome I.	Napoleon I	fr	bhz	
 17942	Fables de La Fontaine. Tome Second	Jean de La Fontaine	fr	fovy	
 18864	Mémoires d'Outre-Tombe, Tome 1	François-René Chateaubriand	fr	bh	
 39765	Les français peints par eux-mêmes, tome 1		fr		24
 77845	Haut-Sénégal-Niger (Soudan français), Tome 2 (de 3): l'histoire	Maurice Delafosse	fr		9
 49773	Œuvres complètes de Gustave Flaubert, tome 3: L'éducation sentimentale, v. 1	Gustave Flaubert	fr		
 54020	Journal de Eugène Delacroix, Tome 1 (de 3)	Eugène Delacroix	fr	+bj	
-12782	Œuvres de Napoléon Bonaparte, Tome II.	Emperor of the French Napoleon I	fr	bhz	
+12782	Œuvres de Napoléon Bonaparte, Tome II.	Napoleon I	fr	bhz	
 52489	Traité élémentaire de chimie, tomes 1 & 2	Antoine Laurent Lavoisier	fr	s	4
 45031	Journal de Jean Héroard - Tome 1	Jean Héroard	fr	+bh	
 30781	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 1 - (A)	Eugène-Emmanuel Viollet-le-Duc	fr	hj	10
@@ -250,7 +250,7 @@ lets-read/7d1f97ce-4ad1-44da-92b4-8cf1795c0c0d	What's Next	Let’s Read		+A		htt
 45550	Mémoires d'Outre-Tombe, Tome 3	François-René Chateaubriand	fr	bh	
 18367	Contes, Tome I	Madame d' Aulnoy	fr	fvxy	
 13594	Portraits littéraires, Tome I	Charles Augustin Sainte-Beuve	fr		
-13192	Œuvres de Napoléon Bonaparte, Tome IV.	Emperor of the French Napoleon I	fr	bhz	
+13192	Œuvres de Napoléon Bonaparte, Tome IV.	Napoleon I	fr	bhz	
 29049	Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome I	Roger de Rabutin Bussy	fr	hlu	
 18061	Oeuvres poétiques Tome 1	de Pisan Christine	fr	+o	
 36011	Œuvres de P. Corneille, Tome 03	Pierre Corneille	fr	d	
@@ -276,7 +276,7 @@ lets-read/7d1f97ce-4ad1-44da-92b4-8cf1795c0c0d	What's Next	Let’s Read		+A		htt
 13947	Le vicomte de Bragelonne, Tome I.	Alexandre Dumas and Auguste Maquet	fr	+h	
 20507	Histoire de Napoléon et de la Grande-Armée pendant l'année 1812. Tome II	Philippe-Paul Ségur	fr	hz	
 33033	Les historiettes de Tallemant des Réaux, tome premier	Tallemant des Réaux	fr	bh	
-13475	Œuvres de Napoléon Bonaparte, Tome V.	Emperor of the French Napoleon I	fr	bhz	
+13475	Œuvres de Napoléon Bonaparte, Tome V.	Napoleon I	fr	bhz	
 52487	Traité élémentaire de chimie, tome 1	Antoine Laurent Lavoisier	fr	s	
 33856	Lettres persanes, tome II	Charles de Secondat Montesquieu	fr		
 44713	Le roman de la rose - Tome IV	de Lorris Guillaume and de Meun Jean	fr	foqv	
@@ -422,7 +422,7 @@ lets-read/7d1f97ce-4ad1-44da-92b4-8cf1795c0c0d	What's Next	Let’s Read		+A		htt
 44373	Œuvres Complètes de Chamfort (Tome 5)	Sébastien-Roch-Nicolas Chamfort	fr		
 74286	Timbouctou, voyage au Maroc au Sahara et au Soudan, Tome 2 (de 2)	Oskar Lenz	fr	t	10
 44906	L'Histoire de France racontée par les Contemporains (Tome 3/4))		fr	h	
-20479	Le Râmâyana - tome premier	Valmiki	fr	fov	
+20479	Le Râmâyana - tome premier	Valmiki	fr	fIov	
 49004	Les Éthiopiennes, ou Théagènes et Chariclée, tomes 1-3	Heliodorus	fr	ahl	
 47171	La maison d'un artiste, Tome 2	Edmond de Goncourt	fr	j	
 66505	Œuvres complètes de Gustave Flaubert, tome 7: Bouvard et Pécuchet	Gustave Flaubert	fr	u	
@@ -499,7 +499,7 @@ lets-read/7d1f97ce-4ad1-44da-92b4-8cf1795c0c0d	What's Next	Let’s Read		+A		htt
 31070	Philosophie de la Liberté (Tome I)	Charles Secrétan	fr	q	
 44199	Cinq-Mars; ou, Une conjuration sous Louis XIII (Tome 2 of 2)	Alfred de Vigny	fr	h	
 10385	Histoire de la Révolution française, Tome 03	Adolphe Thiers	fr	hz	
-20640	Le Râmâyana - tome second	Valmiki	fr	fov	
+20640	Le Râmâyana - tome second	Valmiki	fr	fIov	
 18925	Les mystères de Paris, Tome V	Eugène Sue	fr	+e	
 65266	Les Rues de Paris, tome deuxième	Bathild Bouniol	fr	bh	
 11964	Histoire de la Révolution française, Tome 07	Adolphe Thiers	fr	hz	
@@ -530,7 +530,7 @@ lets-read/7d1f97ce-4ad1-44da-92b4-8cf1795c0c0d	What's Next	Let’s Read		+A		htt
 45791	In Vanity Fair: A Tale of Frocks and Femininity	Eleanor Hoyt Brainerd			
 24663	The Rich Little Poor Boy	Eleanor Gates		+c	28
 6100	Pollyanna Grows Up	Eleanor H. Porter		+c	
-43595	Alive in the jungle: A story for the young	Eleanor Stredder		+ac	
+43595	Alive in the jungle: A story for the young	Eleanor Stredder		+acI	
 43640	Lost in the wilds: A Canadian story	Eleanor Stredder		+a	
 361	Miss Billy — Married	Eleanor H. Porter		+l	
 43620	Doing and daring: A New Zealand story	Eleanor Stredder		+a	
@@ -684,9 +684,9 @@ lets-read/7d1f97ce-4ad1-44da-92b4-8cf1795c0c0d	What's Next	Let’s Read		+A		htt
 53316	Statement of the Provision for the Poor, and of the Condition of the Labouring Classes in a Considerable…	Nassau William Senior		h	
 45138	Bubbles from the Brunnens of Nassau	Francis Bond Head		t	
 48965	Fauna der Nassauischen Mollusken	Wilhelm Kobelt	de	ns	
-45247	India for Indians	Chitta Ranjan Das		h	
+45247	India for Indians	Chitta Ranjan Das		hI	
 41897	Chitta Ranjan	Sukumar Ranjan Das		bh	
-35349	Freedom Through Disobedience	Chitta Ranjan Das		hr	
+35349	Freedom Through Disobedience	Chitta Ranjan Das		hIr	
 63403	Den ljusa skalpen: Nya präriehistorier	Sigge Strömberg	sv	ahy	
 265	The Life and Death of Cormac the Skald			+fhv	
 24421	The Story of Gunnlaug the Worm-Tongue and Raven the Skald			+fhv	
@@ -714,7 +714,7 @@ lets-read/7d1f97ce-4ad1-44da-92b4-8cf1795c0c0d	What's Next	Let’s Read		+A		htt
 38947	Der Teemeister	Melchior Vischer	de	!	
 63761	A Letter to the Viscount Palmerston, M.P. &c. &c. &c. on the Monitorial System of Harrow School	C. J. Vaughan		h	
 77574	Il curato d'Orobio: racconto	Giovanni Visconti Venosta	it		
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bhI	
 9151	Ruggles of Red Gap	Harry Leon Wilson		u	
 66174	The English Prison System	Evelyn Ruggles-Brise		h	
 76040	A house with a history	Philo T. Ruggles		hj	

@@ -21,7 +21,7 @@
 30068	Descripçaõ sobre a cultura do Canamo ou Canave	M. Duhamel du Monceau	pt	s	
 56682	I Moncalvo	Enrico Castelnuovo	it		
 9495	Die Hochzeit des Mönchs	Conrad Ferdinand Meyer	de	+h	
-65351	The Story of the Indian Mutiny	A. R. Hope Moncrieff		h	
+65351	The Story of the Indian Mutiny	A. R. Hope Moncrieff		hI	
 58500	Some Experiences of a New Guinea Resident Magistrate	C. A. W. Monckton		bht	5
 77755	The wandering Jew	Moncure Daniel Conway			
 74080	Essais sur la necessité et les moyens de plaire	M. de Moncrif	fr	q	
@@ -221,7 +221,7 @@
 54080	Yorktown and the Siege of 1781	Charles E. Hatch		hz	5
 50137	Narrative of the Battle of Cowan's Ford, February 1st, 1781	Robert Henry and David Vance		hz	
 11302	Diario de la navegacion empredida en 1781	Basilio Villarino	es	ht	
-30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhr	
+30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhIr	
 35232	A Letter to American Workingmen, from the Socialist Soviet Republic of Russia	Vladimir Il'ich Lenin		hq	
 49055	"Barbarous Soviet Russia"	Isaac McBride		ht	
 68923	An island hell: A Soviet prison in the far north	S. A. Malʹsagov		!bhz	

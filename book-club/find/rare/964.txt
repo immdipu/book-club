@@ -588,8 +588,8 @@ lets-read/92486b98-77f5-4a39-9e94-80c9022d4164	Just the Way I Am	Let’s Read		+
 24813	The Queen's Scarlet	George Manville Fenn		+	
 21357	Nic Revel: A White Slave's Adventures in Alligator Land	George Manville Fenn		+ah	
 24516	The Crystal Hunters: A Boy's Adventures in the Higher Alps	George Manville Fenn		+ac	
-21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ah	
-21304	Begumbagh: A Tale of the Indian Mutiny	George Manville Fenn		ah	
+21311	Gil the Gunner: The Youngest Officer in the East	George Manville Fenn		ahI	
+21304	Begumbagh: A Tale of the Indian Mutiny	George Manville Fenn		ahI	
 21495	To The West	George Manville Fenn		+a	
 23374	The Dingo Boys: The Squatters of Wallaby Range	George Manville Fenn		+ac	
 21299	Blue Jackets: The Log of the Teaser	George Manville Fenn		+ah	
@@ -598,7 +598,7 @@ lets-read/92486b98-77f5-4a39-9e94-80c9022d4164	Just the Way I Am	Let’s Read		+
 25449	The Young Castellan: A Tale of the English Civil War	George Manville Fenn		+ah	
 11097	Young Robin Hood	George Manville Fenn		+acfv	
 21355	Middy and Ensign	George Manville Fenn		a	
-27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ah	
+27908	Fix Bay'nets: The Regiment in the Hills	George Manville Fenn		+ahI	
 24926	In the Mahdi's Grasp	George Manville Fenn		ah	
 21316	The Adventures of Don Lavington: Nolens Volens	George Manville Fenn		+a	
 21313	In Honour's Cause: A Tale of the Days of George the First	George Manville Fenn		+h	
@@ -608,12 +608,12 @@ lets-read/92486b98-77f5-4a39-9e94-80c9022d4164	Just the Way I Am	Let’s Read		+
 21354	Menhardoc	George Manville Fenn		+a	
 34665	Christmas Penny Readings: Original Sketches for the Season	George Manville Fenn		y	
 35367	Mad: A Story of Dust and Ashes	George Manville Fenn			
-34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ah	
-21312	Glyn Severn's Schooldays	George Manville Fenn		ac	
+34493	Draw Swords! In the Horse Artillery	George Manville Fenn		+ahI	
+21312	Glyn Severn's Schooldays	George Manville Fenn		acI	
 20544	The Little Skipper: A Son of a Sailor	George Manville Fenn		+ac	
 21379	Marcus: the Young Centurion	George Manville Fenn		+ah	
 40673	The Tiger Lily	George Manville Fenn		+	
-21364	The Rajah of Dah	George Manville Fenn		+a	
+21364	The Rajah of Dah	George Manville Fenn		+aI	
 21314	King o' the Beach: A Tropic Tale	George Manville Fenn		+a	
 21368	The Silver Canyon: A Tale of the Western Plains	George Manville Fenn		a	
 36893	George Alfred Henty: The Story of an Active Life	George Manville Fenn		b	2

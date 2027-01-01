@@ -224,7 +224,7 @@
 4689	Famous Affinities of History: The Romance of Devotion. Volume 1	Lyndon Orr		hl	
 71999	Stars of the southern skies	M. A. Orr		s	
 6999	How to Live a Holy Life	Charles Ebert Orr		+r	
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
 22834	Voyage of H.M.S. 'Pandora': despatched to arrest the mutineers of the 'Bounty' in the South Seas, 1790-91	Edward Edwards and George Hamilton		ahz	10
 33415	Pandora's Box: A Tragedy in Three Acts	Frank Wedekind		+!d	
 2299	Pandora	Henry James			

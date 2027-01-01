@@ -1,9 +1,9 @@
 lets-read/6b899dec-6691-4225-aa5a-7454d7e6aa3d	Our Superhero Edhi Baba	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/6b899dec-6691-4225-aa5a-7454d7e6aa3d/Our-Superhero-Edhi-Baba_eng_PORTRAIT_V12024.04.03T145216+0000.pdf	https://letsread-images.hamropatro.com/q2CnWqgpbxjEp04xlnERpPPitGc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/103dc753-dc34-4fb5-9ba2-d72bff1e7e93.jpg
 37679	Ali Baba, or the Forty Thieves			afv	
 21331	The Adventures of Hajji Baba of Ispahan	James Justinian Morier		a	4
-67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		qr	
+67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		Iqr	
 36566	The Roycroft Dictionary, Concocted by Ali Baba and the Bunch on Rainy Days.	Elbert Hubbard		u	
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 43919	Ali Baba en de veertig roovers (Verhaal uit de Duizend en een Nacht)		nl	fhv	
 18509	Nick Baba's Last Drink and Other Sketches	George Paul Goff		ey	
 74542	Ali Baba ja neljäkymmentä rosvoa		fi	f	

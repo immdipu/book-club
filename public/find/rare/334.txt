@@ -174,7 +174,7 @@
 24773	Wonderlijke avonturen van een Chinees, gevolgd door Muiterij aan boord der 'Bounty'	Jules Verne	nl		8
 46936	Een Bezoek aan de Philippijnsche Eilanden	John Bowring	nl	ht	
 20867	Bolivia.—Een in wording zijnde Staat aan den Stillen Oceaan	Emile Barbier	nl	h	2
-20908	Aan de kust van Malabar	Émile Deschamps	nl	ht	
+20908	Aan de kust van Malabar	Émile Deschamps	nl	hIt	
 68251	Van pool tot pool: Mijn 75000 kilometer lange reis verteld aan alle jongens en meisjes	Sven Anders Hedin	nl	at	8
 14269	Aan de Zuidpool	Roald Amundsen	nl	bht	2
 18243	Bezoek aan den berg Athos		nl	hrt	

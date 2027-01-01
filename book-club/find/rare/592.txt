@@ -44,7 +44,7 @@ lets-read/37532f26-9503-4cdb-b26c-d5e438055d53	Goldfish Genius	Let’s Read		+A	
 291	The Golden Age	Kenneth Grahame		c	
 22308	Golden Moments			+cy	6
 27852	Gold Dust: A Collection of Golden Counsels for the Sanctification of Daily Life	Adrien Sylvain		r	
-680	The Golden Threshold	Sarojini Naidu		o	
+680	The Golden Threshold	Sarojini Naidu		Io	
 38973	Lace, Its Origin and History	Samuel L. Goldenberg		hj	22
 25651	With Spurs of Gold: Heroes of Chivalry and their Deeds	Frances Nimmo Greene and Dolly Williams Kirk		cfhv	
 49325	Dalziels' Illustrated Goldsmith	Oliver Goldsmith		bdo	11
@@ -82,7 +82,7 @@ lets-read/37532f26-9503-4cdb-b26c-d5e438055d53	Goldfish Genius	Let’s Read		+A	
 53095	Digging for Gold: A Story of California	Horatio Alger		+a	
 16387	Pinnock's improved edition of Dr. Goldsmith's History of Rome	Oliver Goldsmith		h	3
 3412	The Golden Chersonese and the Way Thither	Isabella L. Bird		t	
-13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		ht	
+13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		hIt	
 35068	The Car That Went Abroad: Motoring Through the Golden Age	Albert Bigelow Paine		t	
 37982	The Golden Link of Friendship				
 44594	Explanatory Notes of a Pack of Cavalier Playing Cards, Temp. Charles II.	Edmund Goldsmid		hu	9
@@ -474,7 +474,7 @@ lets-read/f92606e6-5792-4e42-8895-e064b4f839b0	My Tree Friend	Let’s Read		+A		
 6800	The Works of Frederick Schiller	Friedrich Schiller		dho	2
 2118	History of Friedrich II of Prussia — Volume 18	Thomas Carlyle		hz	
 54127	Die Naturwissenschaften in ihrer Entwicklung und in ihrem Zusammenhange, II. Band	Friedrich Dannemann	de	hmqs	12
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 2120	History of Friedrich II of Prussia — Volume 20	Thomas Carlyle		hz	
 32966	Revolution and Counter-Revolution; Or, Germany in 1848	Friedrich Engels and Karl Marx		h	
 70669	Aesthetical and philosophical essays: introducing the dissertation on the "connection between the animal and…	Friedrich Schiller		q	
@@ -525,7 +525,7 @@ lets-read/f92606e6-5792-4e42-8895-e064b4f839b0	My Tree Friend	Let’s Read		+A		
 15694	A Friend of Cæsar: A Tale of the Fall of the Roman Republic. Time, 50-47 B.C.	William Stearns Davis		h	
 62537	Home Life in All Lands—Book III—Animal Friends and Helpers	Charles Morris		+cn	9
 53343	Kardinalens frieri: En fågelhistoria	Gene Stratton-Porter	sv		
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
 50466	Animal Chums: True Tales about Four-footed Friends	Jean McIntosh		+cy	
 2111	History of Friedrich II of Prussia — Volume 11	Thomas Carlyle		h	
 2668	The Life and Adventures of Baron Trenck, Volume 1	Friedrich Trenck		abh	
@@ -685,7 +685,7 @@ lets-read/1e5bed3e-9850-419e-bd33-0e46ee1b48e5	Do Not Ring the Bell!	Let’s Rea
 2602	Queen Sheba's Ring	H. Rider Haggard		a	
 2676	The Bell-Ringer of Angel's, and Other Stories	Bret Harte		y	
 20652	Ring O' Roses: A Nursery Rhyme Picture Book			+cfv	7
-12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfv	
+12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfIv	
 18567	Tintinnalogia: or, The art of ringing : Wherein is laid down plain and easie rules for ringing all sorts of…	Richard Duckworth and Fabian Stedman		j	
 38443	The Croxley Master: A Great Tale Of The Prize Ring	Arthur Conan Doyle		+a	
 51502	The Mentor: The Ring of the Nibelung, Vol. 3, Num. 24, Serial No. 100, February 1, 1916	Henry T. Finck			

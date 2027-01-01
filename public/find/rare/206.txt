@@ -14,7 +14,7 @@ lets-read/466c9b66-8880-47aa-96fb-9dbdd938e9cc	My People	Let’s Read		+A		https
 25536	History of the English People, Volume VIII	John Richard Green		h	11
 21774	Practical Mysticism: A Little Book for Normal People	Evelyn Underhill		qr	
 21975	The Barbadoes Girl: A Tale for Young People	Mrs. Hofland		c	
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		Iy	
 17451	Sign Language Among North American Indians Compared With That Among Other Peoples And Deaf-Mutes	Garrick Mallery			5
 74774	People of the veil: being an account of the habits, organisation and history of the wandering Tuareg tribes…	Francis James Rennell Rodd Rennell of Rodd		!ht	11
 11689	Are Women People? A Book of Rhymes for Suffrage Times	Alice Duer Miller		ou	
@@ -113,7 +113,7 @@ lets-read/466c9b66-8880-47aa-96fb-9dbdd938e9cc	My People	Let’s Read		+A		https
 71335	Kaffir folk-lore: A selection from the traditional tales current among the people living on the eastern border…	George McCall Theal		+fv	
 25339	Atheism Among the People	Alphonse de Lamartine		qr	
 17038	History of the English People, Volume II	John Richard Green		h	
-55465	The Peoples of India	J. D. Anderson			
+55465	The Peoples of India	J. D. Anderson		I	
 71863	Nigeria: Its peoples and its problems	E. D. Morel		ht	4
 13226	The Common People of Ancient Rome	Frank Frost Abbott		h	
 51913	Carter, and Other People	Don Marquis		+y	
@@ -171,7 +171,7 @@ lets-read/466c9b66-8880-47aa-96fb-9dbdd938e9cc	My People	Let’s Read		+A		https
 43357	Harper's Young People, November 9, 1880			acoy	
 15123	David Lockwin—The People's Idol	John McGovern		+	
 43382	Harper's Young People, November 16, 1880			acoy	
-69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy	4
+69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fIvy	4
 20812	History of the English People, Volume III	John Richard Green		h	
 72557	The life and times of John Kelly, tribune of the people	J. Fairfax McLaughlin		bh	
 25533	History of the English People, Index	John Richard Green		h	6
@@ -297,7 +297,7 @@ lets-read/466c9b66-8880-47aa-96fb-9dbdd938e9cc	My People	Let’s Read		+A		https
 50013	Harper's Young People, November 15, 1881			coy	
 6177	Pierre and His People: Tales of the Far North. Volume 4.	Gilbert Parker		+ay	
 7339	An Account of Sa-Go-Ye-Wat-Ha, or Red Jacket, and His People, 1750-1830	John Niles Hubbard		bh	
-7940	The Native Born; or, the Rajah's People	I. A. R. Wylie		+!h	
+7940	The Native Born; or, the Rajah's People	I. A. R. Wylie		+!hI	
 68562	The peoples of Europe	H. J. Fleure		!h	
 17272	A People's Man	E. Phillips Oppenheim		+	
 13647	Nonsense Songs	Edward Lear		cou	
@@ -343,7 +343,7 @@ lets-read/466c9b66-8880-47aa-96fb-9dbdd938e9cc	My People	Let’s Read		+A		https
 55186	Cassell's History of England, Vol. 4 (of 8)			h	36
 12061	Dio's Rome, Volume 6	Cassius Dio Cocceianus		h	
 37231	Supernatural Religion, Vol. 1 (of 3)	Walter Richard Cassels		hqr	
-37782	Life in an Indian Outpost	Gordon Casserly		bh	
+37782	Life in an Indian Outpost	Gordon Casserly		bhI	
 2546	Hopalong Cassidy's Rustler Round-Up; Or, Bar-20	Clarence Edward Mulford		+a	
 11607	Dio's Rome, Volume 2	Cassius Dio Cocceianus		hz	
 68801	Cassell's book of birds; vol. 4	Alfred Edmund Brehm		jns	13
@@ -353,7 +353,7 @@ lets-read/466c9b66-8880-47aa-96fb-9dbdd938e9cc	My People	Let’s Read		+A		https
 37232	Supernatural Religion, Vol. 2 (of 3)	Walter Richard Cassels		hr	
 45979	Les casseurs de bois	Michel Corday	fr	al	
 38234	Hopalong Cassidy	Clarence Edward Mulford		+a	
-14087	The Jungle Girl	Gordon Casserly		a	
+14087	The Jungle Girl	Gordon Casserly		aI	
 50785	The Land of the Boxers; or, China under the Allies	Gordon Casserly		hz	
 31276	Heinrich von Kleist und die Kantische Philosophie	Ernst Cassirer	de	q	
 66068	Illustrations of the Birds of California, Texas, Oregon, British and Russian America	John Cassin		ns	10
@@ -361,7 +361,7 @@ lets-read/466c9b66-8880-47aa-96fb-9dbdd938e9cc	My People	Let’s Read		+A		https
 32702	The Romance of the Reaper	Herbert Newton Casson		bhs	
 5104	Histoire d'un casse-noisette	Alexandre Dumas	fr	cfx	
 37233	Supernatural Religion, Vol. 3 (of 3)	Walter Richard Cassels		hqr	
-14076	The Elephant God	Gordon Casserly		+a	
+14076	The Elephant God	Gordon Casserly		+aI	
 40049	Histoire Anecdotique de l'Ancien Théâtre en France, Tome Second	Albert Du Casse	fr	dh	
 57450	Cassell's book of birds; vol. 2	Alfred Edmund Brehm		ns	9
 32882	Lady Cassandra	George de Horne Vaizey		+	
@@ -450,7 +450,7 @@ lets-read/466c9b66-8880-47aa-96fb-9dbdd938e9cc	My People	Let’s Read		+A		https
 64205	La civiltà del secolo del Rinascimento in Italia, Volume I	Jacob Burckhardt	it	h	
 38361	Les historiettes de Tallemant des Réaux, tome second	Tallemant des Réaux	fr	bh	
 40928	Johnny Ludlow, Second Series	Henry Wood		+e	
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 25181	Castel Gavone: Storia del secolo XV	Anton Giulio Barrili	it	h	
 40736	The Second Mrs. Tanqueray: A Play in Four Acts	Arthur Wing Pinero		+d	
 27969	The county regiment: a sketch of the Second Regiment of Connecticut Volunteer Heavy Artillery, originally the…	Dudley Landon Vaill		!hz	
@@ -610,7 +610,7 @@ lets-read/466c9b66-8880-47aa-96fb-9dbdd938e9cc	My People	Let’s Read		+A		https
 58175	The Boy Travellers in the Far East, Part Second	Thomas Wallace Knox		act	16
 6938	Rime di Tullia d'Aragona, cortigiana del secolo XVI	Tullia d' Aragona	it	o	
 14295	Letters on International Copyright; Second Edition	Henry Charles Carey			
-20640	Le Râmâyana - tome second	Valmiki	fr	fov	
+20640	Le Râmâyana - tome second	Valmiki	fr	fIov	
 76281	The wanderer in Africa: A tale illustrative of the thirty-second Psalm	A. L. O. E.		acr	
 61492	The Three Voyages of Captain Cook Round the World. Vol. IV. Being the Second of the Second Voyage.	James Cook and Georg Forster		ht	
 30573	Why I Preach the Second Coming	Isaac Massey Haldeman		r	

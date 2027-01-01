@@ -10,7 +10,7 @@ lets-read/54a67bcb-0875-44dd-9840-5702ea4a4920	The Little Stone that Dreamed	Let
 57980	The Magic and Science of Jewels and Stones	Isidore Kozminsky		hqrs	3
 9804	Stones of Venice [introductions]	John Ruskin		hj	
 20513	How to Succeed; Or, Stepping-Stones to Fame and Fortune	Orison Swett Marden			
-2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+y	
+2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+Iy	
 54620	Rude Stone Monuments in All Countries: Their Age and Uses	James Fergusson		hj	18
 43820	Men of the Old Stone Age: Their Environment, Life and Art	Henry Fairfield Osborn		hj	30
 1916	The Great Stone Face, and Other Tales of the White Mountains	Nathaniel Hawthorne		y	

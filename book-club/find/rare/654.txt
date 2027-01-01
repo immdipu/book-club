@@ -418,7 +418,7 @@ lets-read/7bcf304a-1376-47c0-82ea-d545ccb503aa	Mcloud Tastes the Clouds	Let’s 
 51586	Welt- und Lebenanschauungen; hervorgegangen aus Religion, Philosophie und Naturerkenntnis	Max B. Weinstein	de	q	
 17364	Types of Weltschmerz in German Poetry	Wilhelm Alfred Braun		o	
 52299	Die Karikatur im Weltkriege	Ernst Schulz-Besser	de	hj	15
-52643	Das Heim und die Welt	Rabindranath Tagore	de	+	
+52643	Das Heim und die Welt	Rabindranath Tagore	de	+I	
 53493	Die Philosophie der Freiheit: Grundzüge einer modernen Weltanschauung	Rudolf Steiner	de	q	
 53569	Goethes Weltanschauung	Rudolf Steiner	de	q	
 45808	Die Juden Im Weltkriege	Felix A. Theilhaber	de	h	

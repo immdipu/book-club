@@ -24,7 +24,7 @@ lets-read/3a5fe782-88f3-474b-878f-c256fc8f0015	Nina and Peter	Let’s Read		+A		
 22537	Mr. Dooley in Peace and in War	Finley Peter Dunne		+u	
 22014	The Peter Patter Book of Nursery Rhymes	Leroy F. Jackson		!co	25
 31538	Peter Schlemihls wundersame Geschichte	Adelbert von Chamisso	de	x	
-47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acl	
+47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acIl	
 46032	Vitus Bering: the Discoverer of Bering Strait	Peter Lauridsen		bht	
 72240	A collection of Latin maxims & rules, in law and equity: selected from the most eminent authors, on the civil…	Peter Halkerston			
 42540	The History of Peter the Great, Emperor of Russia	Voltaire		h	
@@ -271,7 +271,6 @@ lets-read/3a5fe782-88f3-474b-878f-c256fc8f0015	Nina and Peter	Let’s Read		+A		
 lets-read/7dce2ed3-1782-4daf-a8b3-e7769ef5ead7	Who Was the Real Shark?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/7dce2ed3-1782-4daf-a8b3-e7769ef5ead7/Ai-là-cá-mập_eng_PORTRAIT_V12024.04.03T155807+0000.pdf	https://letsread-images.hamropatro.com/juVFK5PxC6HFTWXEbQKbTlr-MRo=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/c66afd10-d5fc-4770-b7fb-cda3eb2895f8.png
 27679	Uncle Sam's Boys as Sergeants; or, Handling Their First Real Commands	H. Irving Hancock		+a	
 25625	Historic Tales: The Romance of Reality. Vol. 08 (of 15), Russian	Charles Morris		h	
-6842	Sadhana : the realisation of life	Rabindranath Tagore		qr	
 25673	Historic Tales: The Romance of Reality. Vol. 11 (of 15), Roman	Charles Morris		fhv	
 25103	Historic Tales: The Romance of Reality. Vol. 02 (of 15), American (2)	Charles Morris		hz	
 15384	The Real Adventure	Henry Kitchell Webster		l	

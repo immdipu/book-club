@@ -131,7 +131,7 @@
 40516	La civilisation japonaise	Léon de Rosny	fr	h	
 10358	The Boss of Little Arcady	Harry Leon Wilson		u	
 11625	The Wrong Twin	Harry Leon Wilson		+cu	
-52896	Life and Travel in India	Anna Harriette Leonowens		ht	
+52896	Life and Travel in India	Anna Harriette Leonowens		hIt	
 38128	Memoirs of Leonora Christina, Daughter of Christian IV. of Denmark	Leonora Christina Ulfeldt		bh	
 44392	The Arts and Crafts of Older Spain, Volume 2 (of 3)	Leonard Williams		hj	6
 38739	The Wright Brothers' Engines and Their Design	Leonard S. Hobbs		!h	4

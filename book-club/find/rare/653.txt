@@ -261,7 +261,7 @@
 76727	The movie boys in the jungle: or, Lively times among the wild beasts	Victor Appleton		ac	
 68037	With the movie makers	Myron M. Stearns		!d	13
 76378	The movie boys in peril: or, Strenuous days along the Panama Canal	Victor Appleton		+ac	
-60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		ht	
+60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		hIt	
 76377	The movie boys at Seaside Park: or, The rival photo houses of the boardwalk	Victor Appleton		+ac	
 17118	The Moving Picture Girls Under the Palms	Laura Lee Hope		+ac	
 77191	The movie boys under Uncle Sam: or, Taking pictures for the army	Victor Appleton			
@@ -345,7 +345,7 @@
 74334	The Green Mountain Boys: or, Vermont and the New York land jobbers	Philip H. Smith		hz	
 63607	Galambos Pál naplója; Jobbadán Amerikában	Viktor Rákosi	hu	a	
 44218	Musta tulpaani: Romaani	Alexandre Dumas and Auguste Maquet	fi	h	
-19720	De zomer in Kaschmir	F. Michel	nl	t	2
+19720	De zomer in Kaschmir	F. Michel	nl	It	2
 59962	Reminiscences of a Raconteur, Between the '40s and the '20s	George H. Ham		bh	2
 42867	Klea en Irene: roman	Georg Ebers	nl	h	
 40627	Apró regények és esetek	György Szemere	hu		

@@ -41,7 +41,7 @@
 17972	Round about the Carpathians	Andrew F. Crosse		t	
 74473	Australia, New Zealand and some islands of the South seas: Australia, New Zealand, Thursday island, the…	Frank G. Carpenter			30
 71651	Cairo to Kisumu: Egypt—The Sudan—Kenya Colony	Frank G. Carpenter		ht	7
-72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		t	11
+72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		It	11
 37339	'Midst the Wild Carpathians	Mór Jókai		+ah	
 16243	Journal of Landsborough's expedition from Carpentaria, in search of Burke & Wills	William Landsborough		aht	
 32471	Stories Pictures Tell. Book 1	Flora L. Carpenter		+!cj	

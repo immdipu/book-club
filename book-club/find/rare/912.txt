@@ -81,7 +81,7 @@ lets-read/045d7f09-68b8-4138-96c0-9ad921829537	Mama Bots Special Time	Let’s Re
 36073	The Poll for an Assistant Minister for the Parish of St. Peter Mancroft, Norwich			h	
 77510	The assistant self	F. L. Wallace		!	
 78371	The knitting teacher's assistant: Designed for the use of national girls' schools				
-66208	A Prose English Translation of Vishnupuranam			frv	
+66208	A Prose English Translation of Vishnupuranam			fIrv	
 37855	Climatic Changes: Their Nature and Causes	Ellsworth Huntington and Stephen Sargent Visher		!s	
 55473	Kotto: Being Japanese Curios, with Sundry Cobwebs	Lafcadio Hearn		fv	6
 14554	An explanation of the Baltimore catechism of Christian doctrine: for the use of Sunday-school teachers and…	Thomas L. Kinkead and others		r	
@@ -152,7 +152,7 @@ lets-read/045d7f09-68b8-4138-96c0-9ad921829537	Mama Bots Special Time	Let’s Re
 75337	An address to Highlanders respecting their native Gaelic: Showing its and the broad Scotch's superiority over…	Archibald Farquharson			
 20403	A Fearful Responsibility and Other Stories	William Dean Howells		y	
 32557	An Humble Address and Earnest Appeal to Those Respectable Personages in Great-Britain and Ireland, Who, by…	Josiah Tucker		h	
-37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hi	
+37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hiI	
 33732	Sketches in Verse: respectfully addressed to the Norfolk Yeomenry	James Parkerson		o	
 72147	Respectfully mine	Randall Garrett		!ex	
 32381	Christo não volta (Resposta ao «Voltareis, ó Christo?» de Camillo Castello-Branco)	Alberto Pimentel	pt		

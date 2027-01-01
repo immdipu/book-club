@@ -467,7 +467,7 @@ lets-read/03fb649d-0870-497d-beba-4dcbf23ddf5a	Flying High	Let’s Read		+A		htt
 35586	Reminiscences of a Canadian Pioneer for the last Fifty Years: An Autobiography	Samuel Thompson		bh	
 32896	'Tween Snow and Fire: A Tale of the Last Kafir War	Bertram Mitford		+ah	
 65757	Last Essays of Maurice Hewlett	Maurice Hewlett			
-5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+lo	
+5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+Ilo	
 9932	The Last Trail	Zane Grey		+ah	
 42092	Memoirs of a Surrey Labourer: A Record of the Last Years of Frederick Bettesworth	George Sturt		bh	
 71470	Roderick, the last of the Goths: A tragic poem	Robert Southey		ho	

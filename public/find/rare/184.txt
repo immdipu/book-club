@@ -51,7 +51,7 @@ lets-read/399c1fab-482b-478a-85a2-d86467db80f8	I Like to Eat	Let’s Read		+A		h
 65526	Bring Back My Brain!	Dwight V. Swain		+!x	
 262	The Collected Poems of Rupert Brooke	Rupert Brooke		o	
 22829	No Animal Food; and Nutrition and Diet; with Vegetable Recipes	Rupert H. Wheldon		k	
-63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hi	
+63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hiI	
 11419	The Love Affairs of Great Musicians, Volume 2	Rupert Hughes		bhj	
 1145	Rupert of Hentzau: From The Memoirs of Fritz Von Tarlenheim	Anthony Hope		+ah	
 33902	1914, and Other Poems	Rupert Brooke		+o	

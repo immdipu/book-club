@@ -134,7 +134,7 @@ lets-read/138bbcbf-a40a-4576-bcf5-f7163452303e	Veeru goes to the Circus	Let’s 
 2999	A l'ombre des jeunes filles en fleurs — Deuxième partie	Marcel Proust	fr		
 65420	Isabeau de Bavière, reine de France. La jeunesse, 1370-1405	Marcel Thibault	fr	bh	
 55517	Correspondance: Lettres de jeunesse	Émile Zola	fr	b	
-76145	La jeune Inde	Mahatma Gandhi	fr	hq	
+76145	La jeune Inde	Mahatma Gandhi	fr	hIq	
 41943	Madame de Longueville: La Jeunesse de Madame de Longueville	Victor Cousin	fr	bh	
 72252	Jeunesse, suivi du Cœur des ténèbres	Joseph Conrad	fr	ay	
 15626	Contes et historiettes à l'usage des jeunes enfants	Zulma Carraud	fr	cy	
@@ -205,7 +205,7 @@ lets-read/138bbcbf-a40a-4576-bcf5-f7163452303e	Veeru goes to the Circus	Let’s 
 9187	Minna von Barnhelm	Gotthold Ephraim Lessing	de	+d	
 11053	Minnie's sacrifice	Frances Ellen Watkins Harper		h	
 44081	Minnie Brown; or, The Gentle Girl	Daniel Wise		+c	
-78894	The education of the women of India	Minna G. Cowan			4
+78894	The education of the women of India	Minna G. Cowan		I	4
 47725	Minnesota, the North Star State	William Watts Folwell		h	
 28682	Minnie's Pet Cat	Madeline Leslie		c	
 26276	History of Company E of the Sixth Minnesota Regiment of Volunteer Infantry	A. J. Hill		hz	

@@ -339,7 +339,7 @@ lets-read/ee35f96f-8ff0-4542-bb9c-eefa3c75f776	Cricket at the Zoo	Let’s Read		
 75794	Voyage musical au pays du passé	Romain Rolland	fr	hj	
 15823	Voyages abracadabrants du gros Philéas	Olga de Pitray	fr	u	3
 28559	Aux mines d'or du Klondike	Léon Boillot	fr	h	32
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 20894	Evangeline: Traduction du poème Acadien de Longfellow	Henry Wadsworth Longfellow	fr	ho	
 23610	Voyages du capitaine Robert Lade en differentes parties de l'Afrique, de l'Asie et de l'Amérique	abbé Prévost	fr	ht	
 30046	Le Tour du Monde; Abydos		fr	fhtv	
@@ -411,9 +411,9 @@ lets-read/ee35f96f-8ff0-4542-bb9c-eefa3c75f776	Cricket at the Zoo	Let’s Read		
 53829	Pagan Ideas of Immortality During the Early Roman Empire	Clifford Herschel Moore		hqr	
 73203	History of the Moorish Empire in Europe, Vol. 1 (of 3)	S. P. Scott		h	
 54823	The Campaign of Sedan: The Downfall of the Second Empire, August-September 1870	George Hooper		hz	3
-1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		h	
+1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		hI	
 40243	The Hittites: The story of a forgotten empire	A. H. Sayce		h	
-18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ah	
+18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ahI	
 24091	Despoilers of the Golden Empire	Randall Garrett		!x	
 38508	Empires and Emperors of Russia, China, Korea, and Japan	Péter Vay		ht	2
 10581	Uncle Bernac: A Memory of the Empire	Arthur Conan Doyle		h	
@@ -477,7 +477,7 @@ lets-read/ee35f96f-8ff0-4542-bb9c-eefa3c75f776	Cricket at the Zoo	Let’s Read		
 19134	The Empire of Love	W. J. Dawson		qr	
 61810	Revolt in the Ice Empire	Ray Cummings		+!x	
 6747	The Log of the Empire State	Geneve L. A. Shaffer		!ht	
-58356	The Passing of Empire	H. Fielding		h	
+58356	The Passing of Empire	H. Fielding		hI	
 40175	Physics	Willis E. Tower and others		!s	15
 25829	The Dark Tower	Phyllis Bottome		+!	
 72421	The room in the tower, and other stories	E. F. Benson		ewy	

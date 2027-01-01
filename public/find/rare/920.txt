@@ -71,7 +71,7 @@ lets-read/db2ed7af-7b24-426b-aa81-baadb352f0ef	Tin Trong, the Little Bus	Let’s
 62972	The Horse of America in His Derivation, History, and Development	John Hankins Wallace		hn	2
 47264	The Argentine Republic: Its Development and Progress	Pierre Denis		ht	11
 30112	Development of the Phonograph at Alexander Graham Bell's Volta Laboratory	Leslie J. Newville		h	
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
 73455	Animated cartoons: How they are made, their origin and development	Edwin George Lutz		dj	18
 51544	The State: Its History and Development Viewed Sociologically	Franz Oppenheimer		h	
 23959	Fair Italy, the Riviera and Monte Carlo	W. Cope Devereux		t	
@@ -116,7 +116,7 @@ lets-read/db2ed7af-7b24-426b-aa81-baadb352f0ef	Tin Trong, the Little Bus	Let’s
 25588	Outline of the development of the internal commerce of the United States	Thurman William Van Metre		!hi	
 22327	Development of the Digestive Canal of the American Alligator	A. M. Reese		!s	
 39903	Star of Mercia: historical tales of Wales and the Marches	Blanche Devereux		+h	
-57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh	
+57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bhI	
 44345	Wonderful Development of Peter the Great's Pet Projects, according to His Last Will and Testament.	W. Gannon		hz	
 13142	Self-Development and the Way to Power	L. W. Rogers		pqr	
 76795	The origin and development of the atomic theory	Maynard Shipley		hs	

@@ -464,7 +464,7 @@ lets-read/c0249c32-4334-4462-b2c5-9022b2291564	Tractor Gets Help	Let’s Read		+
 4214	The Puritan Widow			+d	
 32152	The Widow [To Say Nothing of the Man]	Helen Rowland		lu	
 36374	Wives and Widows; or, The Broken Life	Ann S. Stephens		+	
-38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahl	
+38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahIl	
 9329	The Widow O'Callaghan's Boys	Gulielma Zollinger		+	
 36561	The Widow Barnaby. Vol. 1 (of 3)	Frances Milton Trollope			
 70776	The curse of Clifton: or, the widowed bride	Emma Dorothy Eliza Nevitte Southworth		+l	
@@ -478,7 +478,7 @@ lets-read/c0249c32-4334-4462-b2c5-9022b2291564	Tractor Gets Help	Let’s Read		+
 75954	The Widow Davis and the young milliners: A story for young ladies	Lucy Ellen Guernsey		cr	
 36562	The Widow Barnaby. Vol. 2 (of 3)	Frances Milton Trollope			
 51665	Tippoo Sultaun: A tale of the Mysore war	Meadows Taylor		ah	
-18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ah	
+18813	The Tiger of Mysore: A Story of the War with Tippoo Saib	G. A. Henty		ahI	
 10329	Snubby Nose and Tippy Toes	Laura Rountree Smith		+cu	
 72275	The sign of the prophet: A tale of Tecumseh and Tippecanoe	J. B. Naylor		+ah	
 61807	Psychomancy: Spirit-Rappings and Table-Tippings Exposed	Charles Grafton Page		hqr	

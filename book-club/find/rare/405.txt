@@ -182,7 +182,7 @@
 68983	Cook book of tested receipes	Ida Lee Cary		k	
 70759	Ye antient wrecke—1626: Loss of the Sparrow-Hawk in 1626. Remarkable preservation and recent discovery of the…	Charles W. Livermore and Leander Crosby		h	
 70590	Dark recess	George O. Smith		!x	
-71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bht	
+71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bhIt	
 59702	Excursions to Cairo, Jerusalem, Damascus, and Balbec From the United States Ship Delaware, During Her Recent…	George Jones		ht	
 40511	Commander Lawless V.C.: being the further adventures of Frank H. Lawless, until recently a Lieutenant in His…	Rolf Bennett		!ah	
 61703	A Collection of Seven and Fifty approved Receipts Good against the Plague	W. J. and Piemontese Alessio		h	
@@ -201,7 +201,7 @@
 48479	Travels in Kamtschatka, During the Years 1787 and 1788, Volume 1	Jean-Baptiste-Barthélemy Lesseps		ht	
 49017	Travels in Kamtschatka, during the years 1787 and 1788, Volume 2	Jean-Baptiste-Barthélemy Lesseps		ht	
 62394	Ascendo al Monto-Blanka en 1787	Horace Bénédict  de Saussure	eo	st	
-47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hr	2
+47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hIr	2
 4092	The Monikins	James Fenimore Cooper		u	
 30118	Masonic Monitor of the Degrees of Entered Apprentice, Fellow Craft and Master Mason	George Thornburgh		qr	
 45432	Monica's choice	Flora E. Berry		c	

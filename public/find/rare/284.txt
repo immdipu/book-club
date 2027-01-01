@@ -320,7 +320,7 @@ lets-read/1cea35e3-2224-442b-a79f-bae53b7b6c5e	Riding the Horse Cart	Let’s Rea
 61671	Uncle Wiggily on The Flying Rug; Or, The Great Adventure on a Windy March Day	Howard Roger Garis		+!acu	
 62306	Novelties & Things: Made with Aunt Lydia's Heavy Rug Yarn	American Thread Company		+	
 65645	Kentucky Rug Yarns Vol. 5: Rugs	January & Wood Company		+	5
-12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hjt	
+12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hIjt	
 27565	Magyar élet: Elbeszélések	István Bársony	hu	y	
 67849	Népek az ország használatában	István Tömörkény	hu		
 27546	Különféle magyarok meg egyéb népek	István Tömörkény	hu	y	

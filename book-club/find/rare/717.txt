@@ -47,7 +47,7 @@ lets-read/328dfb1a-c95c-4a60-88c4-96dcb61d8ca3	Counting on Moru	Let’s Read		+A
 1860	Westward Ho! Or, The Voyages and Adventures of Sir Amyas Leigh, Knight, of Burrough, in the County of Devon…	Charles Kingsley		ah	
 11987	By Advice of Counsel	Arthur Cheney Train		e	
 27162	A Little Country Girl	Susan Coolidge		c	
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
 25413	Blue Ridge Country	Jean Thomas		!h	
 22064	Tess of the Storm Country	Grace Miller White		+!	
 70342	Trials of war criminals before the Nuernberg military tribunals under control council law no. 10, volume III			hz	
@@ -119,14 +119,14 @@ lets-read/328dfb1a-c95c-4a60-88c4-96dcb61d8ca3	Counting on Moru	Let’s Read		+A
 16342	A Treatise on Simple Counterpoint in Forty Lessons	Friedrich J. Lehmann		j	
 6875	France and England in North America, Part V: Count Frontenac, New France, Louis XIV	Francis Parkman		hz	
 53478	The Blackmore Country	F. J. Snell		bt	9
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		Inst	2
 12020	A Woman of the World: Her Counsel to Other People's Sons and Daughters	Ella Wheeler Wilcox			
 42712	A History of the City of Brooklyn and Kings County, Volume II.	Stephen M. Ostrander		h	
 11263	The Adventures of a Special Correspondent Among the Various Races and Countries of Central Asia	Jules Verne		a	
 39148	How Justice Grew: Virginia Counties, An Abstract of Their Formation	Martha W. Hiden		!h	
 16493	The Man Without a Country	Edward Everett Hale			
 2772	The Country House	John Galsworthy		+	
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 1350	The Country Doctor	Honoré de Balzac			
 55577	Tales of Two Countries	Maksim Gorky		y	
 714	The Bobbsey Twins in the Country	Laura Lee Hope		+ac	
@@ -258,7 +258,7 @@ lets-read/328dfb1a-c95c-4a60-88c4-96dcb61d8ca3	Counting on Moru	Let’s Read		+A
 7438	Friends in Council — First Series	Arthur Helps		q	
 38062	In Mr. Knox's Country	E. Oe. Somerville and Martin Ross		u	
 25970	A Full Description of the Great Tornado in Chester County, Pa.	Richard Darlington		h	
-38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		y	2
+38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		Iy	2
 55350	Counterfeit Money			hp	
 1902	The Old Peabody Pew: A Christmas Romance of a Country Church	Kate Douglas Smith Wiggin		l	
 49798	The Boy Scouts as County Fair Guides	Robert Shaler		ac	
@@ -441,7 +441,7 @@ lets-read/328dfb1a-c95c-4a60-88c4-96dcb61d8ca3	Counting on Moru	Let’s Read		+A
 28338	The Education of Children	Desiderius Erasmus		q	
 18702	The Ontario Readers: Fourth Book	Ontario. Department of Education		c	
 13548	Cambridge Essays on Education				
-78894	The education of the women of India	Minna G. Cowan			4
+78894	The education of the women of India	Minna G. Cowan		I	4
 60535	Woman Triumphant: The story of her struggles for freedom, education and political rights.	Rudolf Cronau		h	8
 36774	The Teacher: Essays and Addresses on Education	George Herbert Palmer and Alice Freeman Palmer		q	
 23312	The Education of American Girls	Anna C. Brackett			
@@ -686,14 +686,14 @@ lets-read/328dfb1a-c95c-4a60-88c4-96dcb61d8ca3	Counting on Moru	Let’s Read		+A
 261	A Dome of Many-Coloured Glass	Amy Lowell		o	
 25456	Princess Polly At Play	Amy Brooks		+c	
 495	Amy Foster	Joseph Conrad		y	
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 1020	Sword Blades and Poppy Seed	Amy Lowell		+o	
 841	Men, Women and Ghosts	Amy Lowell		+o	
 26538	Madge Morton's Victory	Amy D. V. Chalmers		+c	
 529	Knights of Art: Stories of the Italian Painters	Amy Steedman		bj	
 45601	The four Corners	Amy Ella Blanchard		+c	3
 44847	A Little Candy Book for a Little Girl	Amy Harlow Waterman		ck	
-29427	Lotus Buds	Amy Carmichael		br	3
+29427	Lotus Buds	Amy Carmichael		bIr	3
 46367	Talbot's Angles	Amy Ella Blanchard		+	2
 24751	The Kitchen Cat and Other Stories	Amy Walton		+cy	
 37322	Music-Study in Germany, from the Home Correspondence of Amy Fay	Amy Fay		bjt	
@@ -865,7 +865,7 @@ lets-read/328dfb1a-c95c-4a60-88c4-96dcb61d8ca3	Counting on Moru	Let’s Read		+A
 63918	Bob Hazard, dam builder	Carl Brandt		+a	
 71271	Bob, the cabin-boy			+c	
 25255	Segunda parte de la crónica del Perú, que trata del señorio de los Incas Yupanquis y de sus grandes hechos y…	Pedro de Cieza de León	es	fhv	
-7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou	
+7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+Iou	
 54610	Te Tohunga: The ancient legends and traditions of the Maoris	W. Dittmer		fv	4
 17799	Yorkshire Ditties, Second Series	John Hartley		+ou	
 53190	Absurd Ditties	G. E. Farrow		+ou	4

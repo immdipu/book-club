@@ -41,7 +41,7 @@ lets-read/e5631651-8e88-460f-9e56-5e2e333ae1d9	Losing Mr. Shrimp	Let’s Read		+
 65416	Clubfoot the avenger: being some further adventures of Desmond Okewood, of the Secret Service	Valentine Williams		+e	
 74771	The greatest story in the world, period 2 (of 3): The further story of the Old World up to the discovery of…	Horace G. Hutchinson		h	5
 9796	The Master Detective: Being Some Further Investigations of Christopher Quarles	Percy James Brebner		+e	
-74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ah	
+74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ahI	
 32404	Second Thoughts are Best: Or a Further Improvement of a Late Scheme to Prevent Street Robberies	Daniel Defoe		h	
 36765	The Further Adventures of O'Neill in Holland	J. Irwin Brown		u	
 78891	Further memoirs of the Whig party, 1807-1821: with some miscellaneous reminiscences	Henry Richard Vassall Holland		!	

@@ -52,7 +52,7 @@
 47163	Origine della lingua italiana: dissertazione	Luigi Morandi	it		
 49219	Ginevra, o, L'Orfana della Nunziata	Antonio Ranieri	it		
 67297	Storia della Repubblica di Firenze v. 3/3	Gino Capponi	it	h	
-12516	The Way of an Eagle	Ethel M. Dell		+ahz	
+12516	The Way of an Eagle	Ethel M. Dell		+ahIz	
 43803	Storia delle repubbliche italiane dei secoli di mezzo, v. 04 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
 43802	Storia delle repubbliche italiane dei secoli di mezzo, v. 03 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
 42513	Le vergini delle rocce	Gabriele D'Annunzio	it		
@@ -67,7 +67,7 @@
 22506	Le tre valli della Sicilia	Gaetano Sangiorgio	it	h	
 13553	The Tidal Wave and Other Stories	Ethel M. Dell		+y	
 44893	Della illustrazione delle lingue antiche e moderne e principalmente dell'italiana	Cesare Lucchesini	it	h	
-13763	The Lamp in the Desert	Ethel M. Dell		+l	
+13763	The Lamp in the Desert	Ethel M. Dell		+Il	
 45219	Storia della decadenza e rovina dell'impero romano, volume 05	Edward Gibbon	it	h	
 21683	Gli duoi fratelli rivali	Giambattista della Porta	it	d	
 18644	The Swindler and Other Stories	Ethel M. Dell		+ey	
@@ -186,7 +186,7 @@
 57789	Constitutions pour les religieuses de l'ordre de l'annonciade céleste, fondé à Genes en l'Année 1604.	Ordine della Santissima Annunziata	fr	hr	
 63272	Il romanzo della morte	Bruno Sperani	it		
 30996	Il re dei re, vol. 2	Ferdinando Petruccelli della Gattina	it	h	
-60868	Kotkan tie	Ethel M. Dell	fi	a	
+60868	Kotkan tie	Ethel M. Dell	fi	aI	
 28519	L'Exilée	Delly	fr	+	
 28114	Esclave... ou reine?	Delly	fr	+	
 29825	L'étincelle	Delly	fr		
@@ -238,7 +238,7 @@
 24826	Hildegarde's Holiday: A Story for Girls	Laura Elizabeth Howe Richards		+c	
 15975	Camera Obscura	Hildebrand	nl		2
 11664	The Camp Fire Girls Do Their Bit; Or, Over the Top with the Winnebagos	Hildegard G. Frey		!ac	
-18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan			
+18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan		I	
 38934	The Camp Fire Girls' Larks and Pranks; Or, The House of the Open Door	Hildegard G. Frey		+!ac	
 6895	The Camp Fire Girls Go Motoring; Or, Along the Road That Leads the Way	Hildegard G. Frey		!ac	
 22243	Dwell Deep; or, Hilda Thorn's Life Story	Amy Le Feuvre		+r	
@@ -293,7 +293,7 @@
 53469	Leeni: Kertomus	Hilda Tihlä	fi		
 58342	Siebeneichen: Roman aus dem Alt-Meißner Land	Gustav Hildebrand	de	+hl	
 66243	Onnen kannel: Historiallinen kertomus	Hilda Huntuvuori	fi	!h	
-38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhr	
+38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhIr	
 20501	Kun rauhan mies sotaa kävi	Heinrich Zschokke	fi	h	
 38119	Kysymysmerkkejä: Kuinka Muikkulan Matin kirkolla kävi	Gustaf Adolf Heman	fi		
 76468	Niin kävi kuin pitikin: Yksinäytöksinen näytelmä	Emmi Haapanen	fi	dl	

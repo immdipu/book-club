@@ -85,11 +85,11 @@ lets-read/4e8e236f-4f1e-4760-a753-6cd5423ed106_signed	Mga kaibigan - FSL	Let’s
 8660	Woman and the New Race	Margaret Sanger		!q	
 52888	What Every Girl Should Know	Margaret Sanger		!	
 61393	The Singing Church: The Hymns It Wrote and Sang	Edmund S. Lorenz		jr	
-33186	Bhagavadgita — Des Erhabenen Sang		de	foqrv	
+33186	Bhagavadgita — Des Erhabenen Sang		de	fIoqrv	
 31790	Family Limitation	Margaret Sanger		!	
 22506	Le tre valli della Sicilia	Gaetano Sangiorgio	it	h	
 34568	Johann Sebastian Bach : The story of the boy who sang in the streets	Thomas Tapper		+!bcj	
-48854	Bhagavad-Gita: Herrens Sång		sv	fqrv	
+48854	Bhagavad-Gita: Herrens Sång		sv	fIqrv	
 49697	Dissertationem de hominibvs post mortem sangvisvgis, vvlgo sic dictis Vampyren	Johann Christoph Pohl and Johann Gottlob Hertel	la	hpw	
 34377	The Preaching Tours and Missionary Labours of George Müller (of Bristol)	Susannah Grace Sanger Müller		bhr	
 50593	La chair et le sang	François Mauriac	fr	!	
@@ -380,7 +380,7 @@ lets-read/4e8e236f-4f1e-4760-a753-6cd5423ed106_signed	Mga kaibigan - FSL	Let’s
 43899	Et Ægteskabs Historie: En Virkelighedsskildring	Vilhelm Østergaard	da	+	
 73795	Sarastus: Koulupoikaromaani	Vilho Helanen	fi		
 63722	Flyvefisken »Prometheus« (En Fremtidsfantasi)	Vilhelm Bergsøe	da	x	
-76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	ay	
+76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	aIy	
 68668	Marianne: kertomus	Vilhelm Krag	fi		
 75090	Heräävä heimo	Vilho Helanen	fi	dh	
 76542	Korven raatajat: Kuvaus torpparioloista	Vilho Haanpää	fi		

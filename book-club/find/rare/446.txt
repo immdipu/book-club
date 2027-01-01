@@ -266,7 +266,7 @@ lets-read/6ca8890c-4716-4345-8936-4a012f80f100	The Boy Who Always Hears "Don't!"
 36772	The Hearts of Men	H. Fielding		+qr	
 78498	Hearts and the highway: A romance of the road	Cyrus Townsend Brady			
 75509	Carolyn of the sunny heart	Ruth Belmore Endicott		+c	
-64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hIr	
 77955	The red heart of Russia	Bessie Beatty			11
 59798	The Plague of the Heart	Francis Prevost		h	
 79015	The heart of an orphan	Amanda Mathews Chase			2
@@ -786,7 +786,7 @@ lets-read/bb8dd81c-abb8-47a8-93db-aa9890f0ddd0	One Summer Afternoon	Let’s Read
 19122	Love Instigated: The Story of a Carved Ivory Umbrella Handle	Douglass Sherley		l	
 31651	The Instant of Now	Irving E. Cox		!x	
 57491	Great Western Railway Instructions	William Wylie Grierson			
-11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fv	
+11938	Folklore of the Santal Parganas	Cecil Henry Bompas		fIv	
 3788	Haydn	J. Cuthbert Hadden		bj	
 7028	The Clicking of Cuthbert	P. G. Wodehouse		+!uy	
 4644	The Adventures of Mr. Verdant Green	Cuthbert Bede		hu	5

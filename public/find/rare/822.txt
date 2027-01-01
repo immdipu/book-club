@@ -388,7 +388,7 @@ lets-read/ac2bb174-d934-4220-9856-e4a818c4efa5	The Hare & the Tortoise (Again!)	
 36588	The Red Derelict	Bertram Mitford		+al	
 32916	A Secret of the Lebombo	Bertram Mitford		+a	
 36606	The Ruby Sword: A Romance of Baluchistan	Bertram Mitford		+ah	
-36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ah	
+36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ahI	
 36623	Dorrien of Cranston	Bertram Mitford			
 36593	Fordham's Feud	Bertram Mitford		al	
 7926	Endymion	Benjamin Disraeli		l	

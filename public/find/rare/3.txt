@@ -138,7 +138,7 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 39334	Blazing the Way; Or, True Stories, Songs and Sketches of Puget Sound	Emily Inez Denny		h	
 46861	The Runaway Donkey, and Other Rhymes for Children	Emilie Poulsson		+co	5
 13851	The Downfall	Émile Zola		hz	
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 17406	Un viaje de novios	Emilia Pardo Bazán	es		
 11917	The Story of Ireland	Emily Lawless		h	
 24824	Os deputados brasileiros nas Côrtes Geraes de 1821	Manuel Emílio Gomes de Carvalho	pt	h	
@@ -225,13 +225,13 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 4002	The Honor of the Name	Emile Gaboriau		h	
 23121	Our Little Lady	Emily Sarah Holt		+h	
 61528	Propos de peintre, première série: de David à Degas	Jacques-Émile Blanche	fr	j	
-38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		y	2
+38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		Iy	2
 46755	Life in a German Crack Regiment	Wolf Ernst Hugo Emil Baudissin			
 46604	Le 13e Hussards, types, profils, esquisses et croquis militaires... á pied et á cheval	Emile Gaboriau	fr	u	
 20867	Bolivia.—Een in wording zijnde Staat aan den Stillen Oceaan	Emile Barbier	nl	h	2
 52123	Poèmes (nouvelle série): Les soirs, Les débacles, Les flambeaux noirs	Emile Verhaeren	fr	o	
 11290	Emilie the Peacemaker	Thomas Geldart		c	
-20908	Aan de kust van Malabar	Émile Deschamps	nl	ht	
+20908	Aan de kust van Malabar	Émile Deschamps	nl	hIt	
 21917	Eingeschneit: Eine Studentengeschichte	Emil Frommel	de	au	
 15107	La corde au cou	Emile Gaboriau	fr	e	
 43542	Beginners Luck	Emily Hahn		+!	
@@ -429,8 +429,8 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 38147	St. Peter, His Name and His Office, as Set Forth in Holy Scripture	T. W. Allies		r	
 42748	The Motor Boys Overland; Or, A Long Trip for Fun and Fortune	Clarence Young		+ac	
 52097	Andy Gordon; Or, The Fortunes of A Young Janitor	Horatio Alger		+c	
-41954	The Wheel of Fortune	Mahatma Gandhi		hqr	
-9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+c	
+41954	The Wheel of Fortune	Mahatma Gandhi		hIqr	
+9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+cI	
 6495	Great Fortunes from Railroads	Gustavus Myers		hi	
 52560	The Fortune of the Landrays	Vaughan Kester		+	2
 39199	The Fortunate Isles: Life and Travel in Majorca, Minorca and Iviza	Mary Stuart Boyd		t	6

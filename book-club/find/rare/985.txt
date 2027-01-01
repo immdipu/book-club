@@ -19,12 +19,12 @@ lets-read/084ecbad-3ec0-4378-8bea-6831abfa8a33	Bheema, the Sleepyhead	Let’s Re
 lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/3695932f-f952-4eef-8b85-85a28bb1c418/Sleepy-Mr-Sloth_eng_PORTRAIT_V12024.04.03T174340+0000.pdf	https://letsread-images.hamropatro.com/hqOUNrL2pL9luGR7JSuIcRwxWnA=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/ff623963-a5b2-4988-a052-c9b6ea7be2e5.jpg
 25451	The Sleeping Beauty	C. S. Evans		cfv	
 12163	The Sleeper Awakes	H. G. Wells		x	
-15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		ht	
+15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		hIt	
 51275	The sleeping beauty and other fairy tales from the old French	Arthur Quiller-Couch and others		cfv	6
 23521	The Sleeping Beauty Picture Book			cfov	2
 8223	Edgar Huntly; or, Memoirs of a Sleep-Walker	Charles Brockden Brown		ew	
 775	When the Sleeper Wakes	H. G. Wells		x	
-16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		h	
+16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		hI	
 43415	Insomnia; and Other Disorders of Sleep	Henry M. Lyman		p	
 43887	Sleep and Its Derangements	William A. Hammond		p	
 44990	Torpedoes and Torpedo Warfare	Charles William Sleeman		hz	5
@@ -133,7 +133,7 @@ lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A	
 50907	The Anatomy of Suicide	Forbes Winslow		hpq	
 18810	Alec Forbes of Howglen	George MacDonald			
 61165	The Roman Index of Forbidden Books	Francis S. Betten		hr	
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 75212	A mirror for witches: in which is reflected the life, machinations, and death of famous Doll Bilby, who, with…	Esther Forbes		+!fhv	
 55249	Daniel Boone, Backwoodsman	C. H. Forbes-Lindsay		abh	
 9460	Camps, Quarters, and Casual Places	Archibald Forbes		hz	
@@ -189,8 +189,6 @@ lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A	
 34735	Il tamburo di fuoco: Dramma africano di calore, colore, rumori, odori	F. T. Marinetti	it	d	
 52504	Kalatyttö: Kuvailus laululla yhdessä näytöksessä	Laura Calonius	fi	d	
 31197	Os jesuitas e o ensino	João Pandiá Calógeras	pt	h	
-12956	A History of Indian Philosophy, Volume 1	Surendranath Dasgupta		hqr	
-74250	Yoga as philosophy and religion	Surendranath Dasgupta		qr	
 52472	Captain Cuellar's Adventures in Connaught & Ulster A.D. 1588.	Hugh Allingham and Francisco de Cuellar		hz	
 24664	Fairy Fingers	Anna Cora Ogden Mowatt Ritchie			
 51924	Courage	Ruth Ogden		c	3
@@ -216,7 +214,7 @@ lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A	
 43216	Zut, and Other Parisians	Guy Wetmore Carryl		uy	
 44492	Whip and Spur	George E. Waring		bh	
 19465	Draining for Profit, and Draining for Health	George E. Waring		s	3
-58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		n	
+58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		In	
 31105	The Elements of Agriculture	George E. Waring		s	
 44681	Notes of a Journey on the Upper Mekong, Siam	H. Warington Smyth		ht	
 12189	Jim Waring of Sonora-Town; Or, Tang of Life	Henry Herbert Knibbs		+ae	
@@ -224,9 +222,10 @@ lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A	
 24148	Waring's Peril	Charles King		h	
 74814	Justin Morgan, founder of his race: the romantic history of a horse	Eleanor Waring Burnham		!hn	
 60670	Work of the Colored Law and Order League, Baltimore, Md.	James H. N. Waring		h	
+74250	Yoga as philosophy and religion	Surendranath Dasgupta		Iqr	
 33048	Jap Herron: A Novel Written from the Ouija Board			+	
 16122	Leabhráin an Irisleabhair—III	Chonán Maol and others	ga	h	
-70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	h	12
+70353	Zwanzig Jahre an Indischen Fürstenhöfen: Indisches und Allzu-Indisches	Otto Mayer	de	hI	12
 72197	The Akkra case	Miriam Allen De Ford		!ex	
 66066	Nat, The Trapper and Indian-Fighter	Lettie Artley Irons		+ah	
 56559	Lähtevien laivojen kaupunki	Aino Kallas	fi		

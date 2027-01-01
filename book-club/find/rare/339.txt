@@ -49,7 +49,7 @@
 29078	Estudios históricos del reinado de Felipe II	Cesáreo Fernández Duro	es	hz	
 61739	Los exploradores españoles del siglo XVI	Charles Fletcher Lummis	es	h	
 50649	Istoria civile del Regno di Napoli, v. 9	Pietro Giannone	it	h	
-50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	t	
+50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	It	
 46182	Sonata de otoño; Sonata de invierno: memorias del Marqués de Bradomín	Ramón del Valle-Inclán	es		
 39613	Papeles del doctor Angélico	Armando Palacio Valdés	es		
 50648	Istoria civile del Regno di Napoli, v. 8	Pietro Giannone	it	h	

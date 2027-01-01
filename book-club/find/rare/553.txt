@@ -21,7 +21,7 @@
 3974	The Ink-Stain (Tache d'encre) — Volume 3	René Bazin		+l	
 72455	The oak staircase: A narrative of the times of James II	M. Lee and C. Lee		hl	
 23159	Stairway to the Stars	Larry T. Shaw		!ux	
-37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hi	
+37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hiI	
 3973	The Ink-Stain (Tache d'encre) — Volume 2	René Bazin		+	
 70502	On the red staircase	Mary Imlay Taylor		h	
 57348	Practical Stair Building and Handrailing	W. H. Wood		+	4
@@ -93,7 +93,7 @@
 34048	Op den Uitkijk, Jaargang 1909		nl	ht	13
 27397	De wonderstraal; gevolgd door Tien uren op jacht	Jules Verne	nl	al	6
 38946	Bib-li-op-e-gis-tic (Pertaining to the art of binding books.—Dibdin)	Trow's Printing and Bookbinding Company		hj	
-22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	hI	3
 21946	Op Eigen Wieken	Louisa May Alcott	nl		
 52542	De complete werken van Joost van Vondel. Op de Aankomste van de Koninginne van 't Zuiden te Hierusalem, [etc.]	Joost van den Vondel	nl	o	
 14666	Op Samoa	E. von Barfus	nl	h	

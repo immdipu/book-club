@@ -49,7 +49,7 @@
 19742	The Heather-Moon	C. N. Williamson and A. M. Williamson		l	
 38593	The History of the Knights Templars, the Temple Church, and the Temple	C. G. Addison		hz	
 40255	The Cultural History of Marlborough, Virginia	C. Malcolm Watkins		h	5
-47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hz	
+47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hIz	
 51802	Mémoires touchant la vie et les écrits de Marie de Rabutin-Chantal, (3/6)	C. A. Walckenaer	fr	bh	
 46493	The Cherokee Nation of Indians. (1887 N 05 / 1883-1884 (pages 121-378))	Charles C. Royce		h	
 285	The Lost Continent	C. J. Cutcliffe Hyne		+ax	
@@ -62,7 +62,7 @@
 60082	The Stock Exchange from Within	William C. Van Antwerp		hi	
 71384	Forerunners and rivals of Christianity: being studies in religious history from 330 B.C. to 330 A.D., Vol. 1…	Francis Legge		h	
 64809	An Adventure	C. A. E. Moberly and Eleanor F. Jourdain		ab	
-62514	Jataka tales	Ellen C. Babbitt		+cfv	
+62514	Jataka tales	Ellen C. Babbitt		+cfIv	
 19213	The History of England in Three Volumes, Vol. I., Part C.	David Hume		h	3
 68043	Fossil plants, Vol. 1: [A text-book] for students of botany and geology	A. C. Seward		s	24
 25117	With the Naval Brigade in Natal, 1899-1900: Journal of Active Service	C. R. N. Burne		bhz	
@@ -70,7 +70,7 @@
 2003	Spirits in Bondage: A Cycle of Lyrics	C. S. Lewis		!o	
 71693	The Cambridge natural history, Vol. 03 (of 10)	A. H. Cooke and F. R. C. Reed		ns	15
 22028	The War Service of the 1/4 Royal Berkshire Regiment (T. F.)	C. R. M. F. Cruttwell		hz	
-75542	The coins of India	C. J. Brown		h	
+75542	The coins of India	C. J. Brown		hI	
 41918	The Philippines: Past and Present (Volume 2 of 2)	Dean C. Worcester		h	6
 67414	Chronicles of Pharmacy, Vol. 2 (of 2)	A. C. Wootton		h	3
 33311	Selections from Viri Romae	C. F. L'Homond		cfv	
@@ -87,7 +87,7 @@
 44376	The Knights Templars	C. G. Addison		hz	
 19412	Set in Silver	C. N. Williamson and A. M. Williamson		al	
 27286	Gas and Oil Engines, Simply Explained	Walter C. Runciman			
-7518	More Jataka Tales	Ellen C. Babbitt		+cfv	
+7518	More Jataka Tales	Ellen C. Babbitt		+cfIv	
 16900	The First Book of Farming	C. L. Goodrich		+s	7
 47757	A Manual of Philippine Birds	Richard C. McGregor		ns	
 59162	The French Revolution of 1789, as Viewed in the Light of Republican Institutions	John S. C. Abbott		h	5
@@ -107,7 +107,7 @@
 49895	Manual of Library Economy	James Duff Brown and W. C. Berwick Sayers		!	9
 38162	Practical Religion	J. C. Ryle		+r	
 14670	Det går an	C. J. L. Almqvist	sv	+	
-52903	Gandhi and Anarchy	C. Sankaran Nair		h	
+52903	Gandhi and Anarchy	C. Sankaran Nair		hI	
 67672	The Wright Brothers	Fred C. Kelly		!bh	4
 17332	History of Egypt From 330 B.C. To the Present Time, Volume 12 (of 12)	A. S. Rappoport		hz	12
 57150	Serpent-Worship, and Other Essays, with a Chapter on Totemism	C. Staniland Wake		hr	
@@ -190,7 +190,7 @@
 18245	Contes merveilleux, Tome II	H. C. Andersen	fr	cfvy	
 12926	The Morris Book, Part 1	Cecil J. Sharp and Herbert C. MacIlwaine		hj	
 23113	To My Younger Brethren: Chapters on Pastoral Life and Work	H. C. G. Moule		r	
-41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl	
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahIl	
 48899	Breaching the Marianas: The Battle for Saipan	John C. Chapin		!hz	5
 11398	A Further Contribution to the Study of the Mortuary Customs of the North American Indians	H. C. Yarrow		h	2
 34070	The American Nations, Vol. I.	C. S. Rafinesque		h	
@@ -494,7 +494,7 @@
 36592	The Fire Trumpet: A Romance of the Cape Frontier	Bertram Mitford		ahl	
 69333	1812: A tale of Cape Cod	Michael Fitzgerald		h	
 14563	Sheila of Big Wreck Cove: A Story of Cape Cod	James A. Cooper		+	
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 31939	Le Bossu: Aventures de Cape et d'Épée. Volume 1	Paul Féval	fr	+ahl	
 31016	Catalogue of the Books Presented by Edward Capell to the Library of Trinity College in Cambridge			!	
 21237	The Bush Boys: History and Adventures of a Cape Farmer and his Family	Mayne Reid		ah	
@@ -655,7 +655,7 @@
 75414	Vildsomme Veje: Ogsaa en kærlighedshistorie / I sommerferien	Vilhelmine Zahle	da	+	
 15748	Kærlighedens Komedie	Henrik Ibsen	no	+d	
 41786	Maria: En Bog om Kærlighed	Peter Nansen	da	+l	
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 42903	Het eerste ontwerp voor de bedijking der Zuiderzee, 1848	Jakob Kloppenburg and Pieter Faddegon	nl	hs	
 45943	Uit Oost en West: verklaring van eenige uitheemsche woorden	Pieter Johannes Veth	nl		
 47442	Parodieën	Cornelis Veth	nl	u	2

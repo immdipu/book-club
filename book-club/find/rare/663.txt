@@ -1,20 +1,20 @@
 27975	Delineations of the Ox Tribe: The Natural History of Bulls, Bisons, and Buffaloes.	George Vasey		ns	5
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 12849	The Tinguian: Social, Religious, and Economic Life of a Philippine Tribe	Fay-Cooper Cole		!hr	6
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		I	3
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
 51292	Trial of the Major War Criminals Before the International Military Tribunal, Nuremburg, 14 November 1945-1…			hz	
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		hI	3
 41070	The Native Races [of the Pacific states], Volume 1, Wild Tribes	Hubert Howe Bancroft		h	8
 70342	Trials of war criminals before the Nuernberg military tribunals under control council law no. 10, volume III			hz	
-42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston			3
+42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston		I	3
 26341	On The Structure of Greek Tribal Society: An Essay	Hugh E. Seebohm		h	
 74774	People of the veil: being an account of the habits, organisation and history of the wandering Tuareg tribes…	Francis James Rennell Rodd Rennell of Rodd		!ht	11
-42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h	3
-42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h	3
-42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston			3
+42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		hI	3
+42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		hI	3
+42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston		I	3
 56145	Tribal Custom in Anglo-Saxon Law	Frederic Seebohm		h	
-42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		h	2
+42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		hI	2
 54905	Trials of war criminals before the Nuernberg military tribunals under control council law no. 10, volume II			hqz	
 3307	The Pagan Tribes of Borneo	Charles Hose and William McDougall			
 55540	The North-West Amazons: Notes of some months spent among cannibal tribes	Thomas Whiffen		ht	7
@@ -38,9 +38,9 @@
 54958	Among the An-ko-me-nums, or Flathead Tribes of Indians of the Pacific Coast	Thomas Crosby		h	
 55068	Notes on the Floridian Peninsula; Its Literary History, Indian Tribes and Antiquities	Daniel G. Brinton		h	
 71436	A narrative of travels on the Amazon and Rio Negro,: with an account of the native tribes, and observations on…	Alfred Russel Wallace		hnst	3
-78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke			3
-32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hr	3
-53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		ht	3
+78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke		I	3
+32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hIr	3
+53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		hIt	3
 75897	A new dictionary of the terms ancient and modern of the canting crew in its several tribes of gypsies…	B. E.		h	
 41103	Waterways of Westward Expansion - The Ohio River and its Tributaries	Archer Butler Hulbert		h	4
 50567	The Truth About the Congo: The Chicago Tribune Articles	Frederick Starr		h	

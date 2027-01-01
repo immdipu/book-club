@@ -86,15 +86,15 @@ lets-read/78df1e93-7da4-42a5-972b-b394d25a1fc6	Jadav and The Tree-Place	Let’s 
 60306	Kurzgefaßte Deutsche Stilistik	Otto Lyon	de		
 58427	La San-Felice, Tome 07, Emma Lyonna, tome 3	Alexandre Dumas	fr	h	
 49543	Kant's gesammelte Schriften. Band V. Kritik der praktischen Vernunft.	Immanuel Kant	de	q	
-41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr	
+41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		Iqr	
 41367	Handbuch der praktischen Kinematographie	Franz Paul Liesegang	de		6
-68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfv	
+68819	Het leemen wagentje: Indisch tooneelspel uit Sanskṛt en Prākṛt in het Nederlandsch vertaald	Sūdraka	nl	!dfIv	
 35328	Königliche Hoheit: Roman	Thomas Mann	de	h	
 57872	Die Siedler von Hohenmoor: Ein Buch des Zornes und der Zuversicht	Max Dreyer	de	+	
 4781	The Hohenzollerns in America	Stephen Leacock		+u	
 44971	Briefe aus dem hohen Norden	Elias Haffter	de	t	
 43920	Höherzüchtung des Menschen auf biologischer Grundlage.	Paul Christian Franze	de	qs	
-6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	qr	
+6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	Iqr	
 53553	Der Sachsenspiegel: Eine Geschichte aus der Hohenstaufenzeit	Julius Wolff	de	h	
 63802	Unter den Hohen Tauern: Ein Roman aus der Steiermark	Arthur Achleitner	de		
 35758	Nixchen. Ein Beitrag zur Psychologie der höheren Tochter	Hans von Kahlenberg	de	+!l	

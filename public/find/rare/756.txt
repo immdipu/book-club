@@ -130,8 +130,8 @@ lets-read/6aeef461-b023-414f-83eb-758891a2e610	The Three Billy Goats Gruff	Let�
 63164	Nameless River	Vingie E. Roe		+!	
 30696	Vingt années de Paris	André Gill	fr		
 51880	Buddhist birth stories; or, Jataka tales, Volume 1			frvy	
-62514	Jataka tales	Ellen C. Babbitt		+cfv	
-7518	More Jataka Tales	Ellen C. Babbitt		+cfv	
+62514	Jataka tales	Ellen C. Babbitt		+cfIv	
+7518	More Jataka Tales	Ellen C. Babbitt		+cfIv	
 10833	The Essays of Arthur Schopenhauer; Religion, a Dialogue, Etc.	Arthur Schopenhauer		qr	
 26041	Aunt Jo's scrap bag, Volume 1: My boys, etc.	Louisa May Alcott		+cy	
 26492	Studies of American Fungi. Mushrooms, Edible, Poisonous, etc.	George Francis Atkinson		ns	44
@@ -296,12 +296,12 @@ lets-read/6aeef461-b023-414f-83eb-758891a2e610	The Three Billy Goats Gruff	Let�
 26717	I suicidi di Parigi	Ferdinando Petruccelli della Gattina	it	l	
 23195	Wikkey	Henrietta Vaders			
 37033	Über die Schönheit häßlicher Bilder. Ein Vademecum für Romantiker unserer Zeit	Max Brod	de	!j	
-53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		ht	
+53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		hIt	
 40127	Joe Miller's Jests, or The Wits Vade-Mecum			u	
 42443	Vadertje Langbeen	Jean Webster	nl	+cl	
 24512	Ons Heerlijk Vaderland (deel 2 van 4)	Hendrik Blink	nl	hjt	13
 53612	Vaders en Zonen	Ivan Sergeevich Turgenev	nl	!	
-51472	The East India Vade-Mecum, Volume 2 (of 2)	Thomas Williamson		jt	
+51472	The East India Vade-Mecum, Volume 2 (of 2)	Thomas Williamson		Ijt	
 48956	De complete werken van Joost van Vondel. De Vaderen	Joost van den Vondel	nl	dforv	
 11288	Ons Vaderland van de vroegste tijden tot de 15de eeuw	M. Lievevrouw-Coopman	nl	h	
 25871	Tijdtafel der geschiedenis van het vaderland	Pieter Best	nl	h	

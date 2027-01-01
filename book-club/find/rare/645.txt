@@ -16,7 +16,7 @@ lets-read/82cc3554-8e1a-4793-ae7d-c8d275e8e05e	The Observant Little Snake	Let’
 16445	Observations and Reflections Made in the Course of a Journey through France, Italy, and Germany, Vol. 1 (of 2)	Hester Lynch Piozzi		t	
 45961	South America: Observations and Impressions	James Bryce Bryce		t	
 46942	Metapsychical phenomena: methods and observations	J. Maxwell		pqs	
-13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hr	
+13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hIr	
 3620	Geological Observations on South America	Charles Darwin		st	
 55199	The True Travels, Adventures, and Observations of Captain John Smith into Europe, Asia, Africa, and America	John Smith		abht	
 73996	Stellar atmospheres: A contribution to the observational study of high temperature in the reversing layers of…	Cecilia Payne-Gaposchkin		!	5
@@ -77,7 +77,7 @@ lets-read/82cc3554-8e1a-4793-ae7d-c8d275e8e05e	The Observant Little Snake	Let’
 65249	The Observations of Professor Maturin	Clyde Furst			
 38660	Observations grammaticales sur quelques articles du Dictionnaire du mauvais langage	Guy-Marie Deplace	fr		
 39363	Observations d'un sourd et muèt sur un cours élémentaire d'éducation des sourds et muèts publié en 1779 par M…	Pierre Desloges	fr		
-52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hz	
+52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hIz	
 58862	Medical Inquiries and Observations, Vol. 4	Benjamin Rush		h	
 69156	Observations on the slave trade and a description of some part of the coast of Guinea, during a voyage, made…	Carl Bernhard Wadström		h	
 33566	Ecological Observations on the Woodrat, Neotoma floridana	Henry S. Fitch and Dennis G. Rainey		!ns	
@@ -148,7 +148,7 @@ lets-read/82cc3554-8e1a-4793-ae7d-c8d275e8e05e	The Observant Little Snake	Let’
 38566	The Roman Poets of the Republic, 3rd edition	W. Y. Sellar			
 2308	Bunyan Characters (3rd Series)	Alexander Whyte		r	
 22490	An Heroic Epistle to the Right Honourable the Lord Craven (3rd Ed.)	William Combe		o	
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 76201	'Trusty and well beloved': the little record of Arthur Oscar Hornung, Second lieutenant 3rd (attached 2nd)…	E. W. Hornung		bhz	
 59160	The 3rd Party	Lee B. Holum		!x	
 16563	Punch, or the London Charivari, Volume 158, March 3rd, 1920			u	2
@@ -197,7 +197,7 @@ lets-read/82cc3554-8e1a-4793-ae7d-c8d275e8e05e	The Observant Little Snake	Let’
 75639	Meine zweite Weltreise: Zweiter Theil : Sumatra. Java. Celebes. Die Molukken.	Ida Pfeiffer	de	at	
 53060	Humoristische Erinnerungen aus meinem academischen Leben, Erstes Bändchen	Theodor von Kobbe	de	bhu	
 53061	Humoristische Erinnerungen aus meinem academischen Leben, Zweites Bändchen	Theodor von Kobbe	de	bu	
-47412	Mein erster Ausflug: Wanderungen in Griechenland	Emperor of Mexico Maximilian	de	bht	
+47412	Mein erster Ausflug: Wanderungen in Griechenland	Maximilian	de	bht	
 75640	Meine zweite Weltreise: Dritter Theil : Kalifornien. Peru. Ecuador.	Ida Pfeiffer	de	t	
 48140	Mein Besuch Amerika's im Sommer 1824	Philippe Suchard	de	ht	
 62006	Leben und Meinungen des Herrn Andreas von Balthesser, eines Dandy und Dilettanten	Richard von Schaukal	de		
@@ -334,10 +334,10 @@ lets-read/82cc3554-8e1a-4793-ae7d-c8d275e8e05e	The Observant Little Snake	Let’
 43549	Trans-Himalaya: Discoveries and Adventurers in Tibet. Vol. 2 (of 2)	Sven Anders Hedin		rt	11
 43497	Trans-Himalaya: Discoveries and Adventurers in Tibet. Vol. 1 (of 2)	Sven Anders Hedin		aht	11
 42146	Western Himalaya and Tibet	Thomas Thomson		t	2
-58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fvy	
+58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fIvy	
 45747	Climbing on the Himalaya and Other Mountain Ranges	Norman Collie		aht	
 27981	The Plant Hunters: Adventures Among the Himalaya Mountains	Mayne Reid		a	
-78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming			4
+78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming		I	4
 6476	Himalayan Journals — Volume 1	Joseph Dalton Hooker		nst	
 6477	Himalayan Journals — Volume 2	Joseph Dalton Hooker		nst	
 63381	Saarroksissa Himalajalla: Saksalaisten veljesten seikkailuja	Mayne Reid	fi	!a	

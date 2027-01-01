@@ -108,7 +108,7 @@ lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A	
 4961	Our Mr. Wrenn: The Romantic Adventures of a Gentle Man	Sinclair Lewis		+l	
 35027	Mr. Punch's Railway Book			u	6
 54418	Mr. Wycherly's Wards	L. Allen Harker		+u	
-13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ah	
+13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ahI	
 22955	The mistakes of Jesus	William Floyd		qr	
 38586	Mr. Punch's Cockney Humour			+u	4
 53743	El misterio de un hombre pequeñito: novela	Eduardo Zamacois	es	!	
@@ -236,7 +236,7 @@ lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A	
 15722	The Tysons (Mr. and Mrs. Nevill Tyson)	May Sinclair		+	
 50734	Report of Mr. Wood's Visit to the Choctaw and Cherokee Missions. 1855	George W. Wood		h	
 20180	Mr. Kris Kringle: A Christmas Tale	S. Weir Mitchell		+c	
-74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ah	
+74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ahI	
 28193	Mr. Rabbit's Wedding	Albert Bigelow Paine		+cu	
 35159	An Essay on Criticism	Mr. Oldmixon			
 74069	The tale of Mistah Mule	Arthur Scott Bailey		+cu	
@@ -270,7 +270,7 @@ lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A	
 33782	I misteri del castello d'Udolfo, vol. 2	Ann Ward Radcliffe	it	elw	
 59653	Call Mr. Fortune	H. C. Bailey		+!e	
 67957	Mr. Keegan's Elopement	Winston Churchill		alu	
-72300	Mr. Jervis, Vol. 1 (of 3)	B. M. Croker		+	
+72300	Mr. Jervis, Vol. 1 (of 3)	B. M. Croker		+I	
 17103	The Double Life Of Mr. Alfred Burton	E. Phillips Oppenheim		+	
 33783	I misteri del castello d'Udolfo, vol. 3	Ann Ward Radcliffe	it	w	
 74174	Mr. Biggs goes to town	Nelson S. Bond		!ax	
@@ -280,14 +280,14 @@ lets-read/3695932f-f952-4eef-8b85-85a28bb1c418	Sleepy Mr Sloth	Let’s Read		+A	
 37363	Making Up with Mr. Dog	Albert Bigelow Paine		+cu	
 17914	Mistress Branican	Jules Verne	fr	a	
 61410	An Attempt to Analyse the Automaton Chess Player of Mr. De Kempelen	Robert Willis			
-72313	Mr. Jervis, Vol. 2 (of 3)	B. M. Croker		+	
+72313	Mr. Jervis, Vol. 2 (of 3)	B. M. Croker		+I	
 35765	Lily Pearl and The Mistress of Rosedale	Ida Glenwood		h	3
 52418	Mr Britling pääsee selvyyteen II	H. G. Wells	fi	hz	
 68051	Mr. Carteret and Others	David Gray		+!uy	
 32880	Death Makes a Mistake	William P. McGivern		+!ux	
 24594	Letter to the Reverend Mr. Cary	George Bethune English		qr	
 63709	Prisoner of the Brain-Mistress	Bryce Walton		!x	
-72342	Mr. Jervis, Vol. 3 (of 3)	B. M. Croker		+l	
+72342	Mr. Jervis, Vol. 3 (of 3)	B. M. Croker		+Il	
 13052	The Mistress of the Manse	J. G. Holland		l	
 36724	Dutch the Diver; Or, A Man's Mistake	George Manville Fenn		+a	
 72005	Punctuation personified: or, pointing made easy	Mr. Stops		co	
@@ -442,7 +442,7 @@ lets-read/46b7c908-e475-46a8-9206-8aaff7384d4f	Tuna and the Red Algae	Let’s Re
 66361	Seikkailijoita: Romaani	Rex Beach	fi	a	
 62245	Hopeaparvi: Seikkailuromaani	Rex Beach	fi	a	
 60751	Baboe Dalima; or, The Opium Fiend	M. T. H. Perelaer		ae	
-44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		h	
+44043	The truth about opium: being a refutation of the fallacies of the Anti-Opium Society and a defence of the…	William H. Brereton		hI	
 43012	Opium Eating: An Autobiographical Sketch by an Habituate			bhz	
 33479	The Opium Monopoly	Ellen N. La Motte		!h	
 70723	Drugs that enslave: The opium, morphine, chloral and hashisch habits	H. H. Kane			

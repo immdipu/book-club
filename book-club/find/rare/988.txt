@@ -252,7 +252,7 @@ lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Re
 61555	Montezuma National Forest, Colorado (1939)	United States. Forest Service. Rocky Mountain Region		hnt	7
 5728	Stories by Foreign Authors: Italian			y	
 58873	Skewbald, the New Forest Pony	Allen W. Seaby		ac	
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	fIrv	
 64190	Purple Forever	Jack Lewis		+x	
 62053	The Geology of Mt. Mansfield State Forest	Robert A. Christman		!s	
 63519	Fossil Forests of the Yellowstone National Park	Frank Hall Knowlton		ns	4
@@ -273,7 +273,7 @@ lets-read/631cff04-fa95-4bbf-a68b-1884afc94f53	Women Forest Defenders	Let’s Re
 61592	The Radio Girls at Forest Lodge; or, The Strange Hut in the Swamp	Margaret Penrose		+ace	
 71166	Wisdom while you wait: Being a foretaste of the glories of the 'Insidecompletuar Britanniaware' ...	E. V. Lucas and Charles L. Graves		u	3
 68506	The Forest Pilot: A Story for Boy Scouts	Edward Huntington		ac	
-28549	A treatise on foreign teas	Hugh Smith			
+28549	A treatise on foreign teas	Hugh Smith		I	
 73805	The foreign debt of English literature	T. G. Tucker			3
 57604	The Forest Beyond the Woodlands: A Fairy Tale	Mildred Kennedy		+cfvx	
 59412	Trees of the Forest: Their Beauty and Use			n	2

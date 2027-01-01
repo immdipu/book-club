@@ -38,7 +38,7 @@ lets-read/7592082b-c575-4ad5-8611-841f8fae353a	Water Waste Village	Let’s Read	
 6587	King Arthur's Socks and Other Village Plays	Floyd Dell		+!du	
 11160	A Cotswold Village; Or, Country Life and Pursuits in Gloucestershire	J. Arthur Gibbs		nt	
 26371	Nova Sapho: Tragedia Extranha	Bento de Oliveira Cardoso Villa-Moura	pt		
-58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fvy	
+58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fIvy	
 4745	At the Villa Rose	A. E. W. Mason		+e	
 51018	Three Days in the Village, and Other Sketches.	Leo Tolstoy		+y	
 26681	L'Ève future	Auguste Villiers de L'Isle-Adam	fr	x	
@@ -378,7 +378,7 @@ lets-read/b75daa98-657d-4167-925b-407abd8f88c9	Devi and Bonda	Let’s Read		+A		
 42492	Lady Eureka; or, The Mystery: A Prophecy of the Future. Volume 2	Robert Folkestone Williams		a	
 7968	Lying Prophets: A Novel	Eden Phillpotts		!	
 23920	A Matter of Proportion	Anne Walker		+xz	
-37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hi	
+37000	The Proper Limits of the Government's Interference with the Affairs of the East-India Company	John Dalrymple Stair		hiI	
 60281	L'origine della Famiglia della Proprietà privata e dello Stato	Friedrich Engels	it	hq	
 31848	A Proposal for the Better Supplying of Churches in Our Foreign Plantations, and for Converting the Savage…	George Berkeley		hr	
 73048	Towards an enduring peace: A symposium of peace proposals and programs 1914-1916			h	
@@ -443,30 +443,13 @@ lets-read/b75daa98-657d-4167-925b-407abd8f88c9	Devi and Bonda	Let’s Read		+A		
 25537	Paisagens da China e do Japão	Wenceslau de Moraes	pt	fv	5
 37879	O culto do chá	Wenceslau de Moraes	pt	hq	8
 58865	Volvoreta	Wenceslao Fernández-Flórez	es	!	
-16295	The Vedanta-Sutras with the Commentary by Sankaracarya			qr	
-52903	Gandhi and Anarchy	C. Sankaran Nair		h	
-56194	Suomalaisia sankareita II: Historiallisia kertomuksia	Santeri Ivalo and Kyösti Wilkuna	fi	hz	
-53438	Kreikkalaisten ja Roomalaisten Mytologiia, eli Jumalaistarut ja Sankarisadut	Kaarlo Koskimies	fi	fv	
-45286	Eläinten sankareita	Ernest Thompson Seton	fi	cfy	
-54802	Cyrano de Bergerac: Viisinäytöksinen runomittainen sankarinäytelmä	Edmond Rostand	fi	!do	
-56193	Suomalaisia sankareita I: Historiallisia kertomuksia	Santeri Ivalo and Kyösti Wilkuna	fi	h	
-46817	Die Schlüssel des Himmelreichs; oder, Sankt Peters Wanderung auf Erden	August Strindberg	de	+dfv	
-55909	Kustaa II Aadolf ja hänen aikalaisensa II: Jumalan valittu sankari	Louise Stjernström	fi	hlz	
-17651	Helgelannin sankarit: Näytelmä neljässä näytöksessä	Henrik Ibsen	fi	dfv	
-65516	Musta sankari: Allanin ystävän Umslopogaasin lapsuus ja nuoruuden vaiheet	H. Rider Haggard	fi	ah	
-76895	Harjoitushetki Himppulassa: Yksinäytöksinen sankaripila	Kaarle Halme	fi	du	
-72874	Mainio kertomus suutarimestari Siimeon Lestin syntymästä ja sankarillisesta elämästä	Viljo Kojo	fi	!o	
-76909	Vanhojen neitien talo: Kertomus pyhimyksistä ja sankareista	Sven Lidman	fi	!	
-59762	Troian sota: Muinaiskreikkalaisia jumaluus- ja sankaritarinoita	Fridtjuv Berg	fi	fv	
-57285	Uroita: Kreikkalaisia sankaritaruja	Charles Kingsley	fi	fv	
-14718	Bartek Sankari	Henryk Sienkiewicz	fi	h	
 24754	Wit and Wisdom of Don Quixote	Miguel de Cervantes Saavedra		u	
 13815	The Talking Beasts: A Book of Fable Wisdom			+cfv	
 33815	The Wisdom of Confucius	Confucius		qr	
 4349	Wisdom and Destiny	Maurice Maeterlinck		q	
 11248	The Delights of Wisdom Pertaining to Conjugial Love	Emanuel Swedenborg		qr	
 65866	Job and Solomon: Or, The Wisdom of the Old Testament	T. K. Cheyne		qr	
-13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		qr	
+13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		Iqr	
 22019	Wisdom, Wit, and Pathos of Ouida	Ouida			
 3728	The Getting of Wisdom	Henry Handel Richardson			
 33109	Arabian Wisdom: Selections and Translations from the Arabic	John Wortabet		+fqrv	
@@ -490,6 +473,22 @@ lets-read/b75daa98-657d-4167-925b-407abd8f88c9	Devi and Bonda	Let’s Read		+A		
 9468	Anna St. Ives	Thomas Holcroft		w	
 68122	The Hollow Earth	F. T. Ives		s	
 75390	Songs of the shining way	Sarah Noble Ives		+co	2
+52903	Gandhi and Anarchy	C. Sankaran Nair		hI	
+56194	Suomalaisia sankareita II: Historiallisia kertomuksia	Santeri Ivalo and Kyösti Wilkuna	fi	hz	
+53438	Kreikkalaisten ja Roomalaisten Mytologiia, eli Jumalaistarut ja Sankarisadut	Kaarlo Koskimies	fi	fv	
+45286	Eläinten sankareita	Ernest Thompson Seton	fi	cfy	
+54802	Cyrano de Bergerac: Viisinäytöksinen runomittainen sankarinäytelmä	Edmond Rostand	fi	!do	
+56193	Suomalaisia sankareita I: Historiallisia kertomuksia	Santeri Ivalo and Kyösti Wilkuna	fi	h	
+46817	Die Schlüssel des Himmelreichs; oder, Sankt Peters Wanderung auf Erden	August Strindberg	de	+dfv	
+55909	Kustaa II Aadolf ja hänen aikalaisensa II: Jumalan valittu sankari	Louise Stjernström	fi	hlz	
+17651	Helgelannin sankarit: Näytelmä neljässä näytöksessä	Henrik Ibsen	fi	dfv	
+65516	Musta sankari: Allanin ystävän Umslopogaasin lapsuus ja nuoruuden vaiheet	H. Rider Haggard	fi	ah	
+76895	Harjoitushetki Himppulassa: Yksinäytöksinen sankaripila	Kaarle Halme	fi	du	
+72874	Mainio kertomus suutarimestari Siimeon Lestin syntymästä ja sankarillisesta elämästä	Viljo Kojo	fi	!o	
+76909	Vanhojen neitien talo: Kertomus pyhimyksistä ja sankareista	Sven Lidman	fi	!	
+59762	Troian sota: Muinaiskreikkalaisia jumaluus- ja sankaritarinoita	Fridtjuv Berg	fi	fv	
+57285	Uroita: Kreikkalaisia sankaritaruja	Charles Kingsley	fi	fv	
+14718	Bartek Sankari	Henryk Sienkiewicz	fi	h	
 41511	Mafeking: a diary of the siege	Frederick David Baillie		bhz	
 53696	Baden-Powell of Mafeking	J. S. Fletcher		bhz	
 23875	The Relief of Mafeking	Filson Young		hz	

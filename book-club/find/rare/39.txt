@@ -23,7 +23,7 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 12387	Paul Faber, Surgeon	George MacDonald			
 55692	The Surgery of Ritual Circumcision	Jacob Snowman		r	
 29307	North American Medical and Surgical Journal, Vol. 2, No. 3, July, 1826			h	
-6428	The Surgeon's Daughter	Walter Scott			
+6428	The Surgeon's Daughter	Walter Scott		I	
 11086	A Surgeon in Belgium	Henry Sessions Souttar		!bhz	
 76190	A Confederate surgeon's letters to his wife	Spencer Glasgow Welch		+!bhz	
 75773	Two years' captivity in German East Africa: being the personal experiences of Surgeon E. C. H., Royal Navy	E. C. H.		!bhz	
@@ -61,9 +61,9 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 18893	Sketches and Studies in Italy and Greece, Complete	John Addington Symonds		t	
 8744	A Sportsman's Sketches, Volume 2	Ivan Sergeevich Turgenev		+y	
 3533	Sunshine Sketches of a Little Town	Stephen Leacock		uy	
-15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hr	
+15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hIr	
 14593	Norse Tales and Sketches	Alexander Lange Kielland		y	
-16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hr	
+16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hIr	
 58391	The engineer's sketch-book of mechanical movements, devices, appliances, contrivances and details employed in…	Thomas Walter Barber			32
 7007	The True Story of My Life: A Sketch	H. C. Andersen		b	
 40826	The Group Mind: A Sketch of the Principles of Collective Psychology	William McDougall		p	
@@ -82,7 +82,7 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 24818	Sketches of Travel in Normandy and Maine	Edward A. Freeman		hjt	
 8425	Caesar: A Sketch	James Anthony Froude		bh	
 42890	The Paris Sketch Book of Mr. M. A. Titmarsh; and the Irish Sketch Book	William Makepeace Thackeray		tu	11
-16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		h	
+16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		hI	
 13325	Sketches of the Natural History of Ceylon	James Emerson Tennent		ns	2
 47119	Fragments of Earth Lore: Sketches & Addresses Geological and Geographical	James Geikie		s	5
 39124	Voltaire: A Sketch of His Life and Works	J. M. Wheeler and G. W. Foote		bhq	
@@ -138,7 +138,7 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 71936	Pen and pencil sketches of Faröe and Iceland: With an appendix containing translations from the Icelandic and…	Andrew James Symington		ft	9
 49792	Personal sketches of his own times, Vol. 1 (of 3)	Jonah Barrington		bh	
 4226	Empress Josephine: An Historical Sketch of the Days of Napoleon	L. Mühlbach		bh	
-62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h	
+62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		hI	
 74088	Famous funny fellows: Brief biographical sketches of American humorists	William Montgomery Clemens		bu	
 50423	Zachariah Chandler: An Outline Sketch of His Life and Public Services			bh	3
 21859	Historical Sketches, Volume I (of 3)	John Henry Newman		h	
@@ -156,7 +156,7 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 38469	The Life of Benjamin Franklin, Illustrated by Tales, Sketches, and Anecdotes	Samuel G. Goodrich		bh	
 40881	Workhouse Characters, and other sketches of the life of the poor.	Margaret Wynne Nevinson			
 14634	Sketches and Studies in Italy and Greece, Second Series	John Addington Symonds		hjt	
-43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		ht	
+43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		hIt	
 14443	Sketches in the House: The Story of a Memorable Session (1893)	T. P. O'Connor		h	
 39543	A Holiday in Bed, and Other Sketches	J. M. Barrie		u	
 72123	The Arctic World: Its plants, animals, and natural phenomena. With a historical sketch of Arctic discovery…			nst	14
@@ -164,7 +164,7 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 2234	Sketches in Lavender, Blue and Green	Jerome K. Jerome		uy	
 46397	Legends: Autobiographical Sketches	August Strindberg		b	
 21033	Sketch of the Mythology of the North American Indians	John Wesley Powell		fv	
-53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		ht	3
+53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		hIt	3
 53952	Impressions of England; or, Sketches of English Scenery and Society	A. Cleveland Coxe		ht	
 11376	Autobiographical Sketches	Annie Besant		b	
 14419	Grammatical Sketch of the Heve Language	Buckingham Smith			
@@ -173,7 +173,7 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 13051	Sketches of Japanese Manners and Customs	J. M. W. Silver		ht	3
 916	Sketches of Young Couples	Charles Dickens		u	
 8091	Sketches and Studies	Nathaniel Hawthorne		bh	
-46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!n	
+46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!In	
 13570	Sketches of the Covenanters	J. C. McFeeters		h	2
 48213	Religious Studies, Sketches and Poems	Harriet Beecher Stowe		or	
 57237	David Cusick's Sketches of Ancient History of the Six Nations	David Cusick		fhv	
@@ -188,7 +188,7 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 814	Hunting Sketches	Anthony Trollope		u	
 72757	Loom and spindle: or life among the early mill girls with a sketch of "the Lowell offering" and some of its…	Harriet Jane Hanson Robinson		bh	
 39744	Arne; Early Tales and Sketches	Bjørnstjerne Bjørnson		+	
-78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming			4
+78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming		I	4
 10362	Sketches of the East Africa Campaign	Robert Valentine Dolbey		hz	
 38822	The Genius of Scotland; or, Sketches of Scottish Scenery, Literature and Religion	Robert Turnbull		bhr	
 48668	Anthon L. Skanchy: a brief autobiographical sketch of the missionary labors of a valiant soldier for Christ	Anthon L. Skanchy		bhr	
@@ -254,7 +254,7 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 54324	Stratford-on-Avon: A Sketch-Book	Gordon Home		!hjt	6
 75272	Willem Janszoon Blaeu, 1571-1638: a sketch of his life and work, with an especial reference to his large world…	Edward Luther Stevenson		bh	2
 8652	Crowded Out! and Other Sketches	S. Frances Harrison		y	
-72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		t	11
+72756	From Adam's Peak to Elephanta: Sketches in Ceylon and India	Edward Carpenter		It	11
 14494	Scottish sketches	Amelia E. Barr		y	
 18462	The Story of the Innumerable Company, and Other Sketches	David Starr Jordan		q	
 44992	Travelling Sketches	Anthony Trollope		tu	
@@ -308,7 +308,7 @@ lets-read/de700c6b-516f-4c95-a6b1-674bd8389c87	Dr. Sokha's First Surgery	Let’s
 49588	One year in Scandinavia: results of the gospel in Denmark and Sweden; sketches and observations on the country…	Erastus Fairbanks Snow		bhrt	
 68655	Six modern women: Psychological sketches	Laura Marholm		bp	
 62920	Sketches and Cartoons	Charles Dana Gibson		ju	9
-68996	Angel: A sketch in Indian ink	B. M. Croker		+	
+68996	Angel: A sketch in Indian ink	B. M. Croker		+I	
 54317	Isle of Wight: A Sketch-Book	Dorothy Woollard		!jt	6
 54322	Norwich: A sketch book	E. V. Cole		!hj	4
 7141	Suburban Sketches	William Dean Howells			3

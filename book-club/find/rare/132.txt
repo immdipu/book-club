@@ -60,10 +60,10 @@
 49107	A History of Matrimonial Institutions, Vol. 1 of 3	George Elliott Howard		h	
 46227	The Life and Times of Col. Daniel Boone, Hunter, Soldier, and Pioneer	Edward Sylvester Ellis		bh	
 50586	"Billy" Sunday, the Man and His Message	William T. Ellis		bhr	3
-29984	The History of the First West India Regiment	A. B. Ellis		hz	3
+29984	The History of the First West India Regiment	A. B. Ellis		hIz	3
 19552	The Plattsburg Manual: A Handbook for Military Training	O. O. Ellis and E. B. Garey		!hz	18
 42367	The Stones of Paris in History and Letters, Volume 2 (of 2)	Benjamin Ellis Martin and Charlotte M. Martin		h	2
-13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		ht	
+13746	Gold, Sport, and Coffee Planting in Mysore	Robert H. Elliot		hIt	
 47785	The Rock of the Lion	Molly Elliot Seawell		ah	
 50737	Confederate Military History - Volume 5 (of 12)	Ellison Capers		hz	
 14317	The Sorcery Club	Elliott O'Donnell		+!wx	
@@ -93,7 +93,7 @@
 50775	Twenty Years' Experience as a Ghost Hunter	Elliott O'Donnell		!b	
 44153	The Adventures of a Suburbanite	Ellis Parker Butler		u	4
 52851	A Little Bit of Fluff: A Farce in Three Acts	Walter Ellis		+du	
-16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ah	
+16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ahI	
 51864	Tales, Traditions and Romance of Border and Revolutionary Times	Edward Sylvester Ellis		afhv	3
 44154	Swatty: A Story of Real Boys	Ellis Parker Butler		+ac	
 11978	Brave Tom; Or, The Battle That Won	Edward Sylvester Ellis		ach	
@@ -147,7 +147,7 @@
 31421	Through Apache Land	Edward Sylvester Ellis		ah	
 50823	The Flying Boys in the Sky	Edward Sylvester Ellis		ac	
 46406	Twelve Naval Captains	Molly Elliot Seawell		bhz	
-14867	Oriental Religions and Christianity	Frank F. Ellinwood		hr	
+14867	Oriental Religions and Christianity	Frank F. Ellinwood		hIr	
 25412	Addresses on the Revised Version of Holy Scripture	C. J. Ellicott		hr	
 31200	The Wide Awake Girls in Winsted	Katharine Ellis Barrett		+!c	
 56000	Schetsen uit de Dierenwereld	Daniel Giraud Elliot	nl	jn	16
@@ -214,7 +214,7 @@
 68033	The Loves of the Lady Arabella	Molly Elliot Seawell		hl	
 58332	Autobiography of Miss Cornelia Knight, lady companion to the Princess Charlotte of Wales, Volume 1 (of 2)	Ellis Cornelia Knight		bh	
 62164	The migrations of early culture	Grafton Elliot Smith		h	
-72361	The Indian operation of couching for cataract	Robert Henry Elliot		h	3
+72361	The Indian operation of couching for cataract	Robert Henry Elliot		hI	3
 73591	Biddy and the silver man	Harlan Ellison		+!cx	
 58468	Sun and Shadow in Spain	Maud Howe Elliott		t	7
 60633	Wolf Ear the Indian: A story of the great uprising of 1890-91	Edward Sylvester Ellis		ah	
@@ -255,7 +255,7 @@
 58430	Roma beata; letters from the Eternal city	Maud Howe Elliott		t	3
 66592	The Last Duchess of Belgarde	Molly Elliot Seawell		h	
 14169	Ethel Hollister's Second Summer as a Campfire Girl	Irene Elliott Benson		+c	
-69696	The Star of India	Edward Sylvester Ellis		ahl	
+69696	The Star of India	Edward Sylvester Ellis		ahIl	
 67659	A Strange, Sad Comedy	Molly Elliot Seawell		h	
 68931	Colonel Crockett, the Texan trailer	Edward Sylvester Ellis		ah	
 70281	St. Domingo, its revolution and its hero, Toussaint Louverture.	Charles Wyllys Elliott		bh	

@@ -318,7 +318,7 @@ lets-read/57244f5b-cdd9-4242-a19c-dde913480b25	The Architect: Marina Tabassum	Le
 49954	The Ralstons	F. Marion Crawford		+	
 23299	Stradella	F. Marion Crawford		l	
 15843	Slippy McGee, Sometimes Known as the Butterfly Man	Marie Conway Oemler		+	
-13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ah	
+13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ahI	
 15817	The Melting of Molly	Maria Thompson Daviess		+lu	
 29035	L'alcòva d'acciaio: Romanzo vissuto	F. T. Marinetti	it	h	
 32408	Marie Antoinette and the Downfall of Royalty	Imbert de Saint-Amand		hz	

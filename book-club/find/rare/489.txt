@@ -25,7 +25,7 @@ lets-read/ff2a5ce4-dbe7-43f1-878c-d5de579f3f3c	The Dry Season Concert	Let’s Re
 11335	The Einstein Theory of Relativity: A Concise Statement	H. A. Lorentz		s	
 34582	Mozart : The story of a little boy and his sister who gave concerts	Thomas Tapper		+!bcj	
 63569	The Watsons: By Jane Austen, Concluded by L. Oulton	Jane Austen and L. Oulton			
-10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		n	
+10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		In	
 55035	The Marvellous Adventures and Rare Conceits of Master Tyll Owlglass			fuvy	3
 71985	Psyche's task: A discourse concerning the influence of superstition on the growth of institutions	James George Frazer		q	
 71191	The celestial worlds discover'd: or, conjectures concerning the inhabitants, plants and productions of the…	Christiaan Huygens		s	
@@ -253,7 +253,7 @@ lets-read/ff2a5ce4-dbe7-43f1-878c-d5de579f3f3c	The Dry Season Concert	Let’s Re
 36953	The Heart of Canyon Pass	Thomas K. Holmes		+	
 71529	A call: The tale of two passions	Ford Madox Ford		+	
 17773	Slavery's Passed Away and Other Songs			+ho	
-69198	A bird of passage	B. M. Croker			
+69198	A bird of passage	B. M. Croker		I	
 19232	De l'influence des passions sur le bonheur des individus et des nations	Madame de Staël	fr	hq	
 3378	My Literary Passions	William Dean Howells		b	
 9232	Passages from a Relinquished Work (From "Mosses from an Old Manse")	Nathaniel Hawthorne			
@@ -301,7 +301,7 @@ lets-read/ff2a5ce4-dbe7-43f1-878c-d5de579f3f3c	The Dry Season Concert	Let’s Re
 77186	The passing of the phantoms: A study of evolutionary psychology and morals	Charles Joseph Patten			
 70651	Passion fruit	H. De Vere Stacpoole			
 77717	Passage to anywhere	Sam Merwin		!	
-58356	The Passing of Empire	H. Fielding		h	
+58356	The Passing of Empire	H. Fielding		hI	
 57650	The Passing of Mars: A Modern Morality Play	Marguerite Wilkinson		+d	
 28113	La passagère	G. Chantepleure	fr	+l	
 77911	Wolf Pass	William Byron Mowery		!	
@@ -550,7 +550,7 @@ lets-read/ff2a5ce4-dbe7-43f1-878c-d5de579f3f3c	The Dry Season Concert	Let’s Re
 25565	Representative Plays by American Dramatists: 1856-1911: The New York Idea	Langdon Elwyn Mitchell		+du	
 19190	Men Called Him Master	Elwyn A. Smith		+r	2
 73270	The waning of a world	W. Elwyn Backus		!x	
-73950	Schwartz of Tanjore	Jesse Page		bh	2
+73950	Schwartz of Tanjore	Jesse Page		bhI	2
 18332	The Harvest of Years	Martha Lewis Beckwith Ewell		+	
 67249	Kritikai dolgozatok, 1854-1861	Pál Gyulai	hu	b	
 41539	Bukfenc	Gyula Krúdy	hu		

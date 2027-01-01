@@ -200,7 +200,7 @@
 45148	Pharisaism, Its Aim and Its Method	R. Travers Herford		hr	
 43158	Kingsworth; or, The Aim of a Life	Christabel R. Coleridge			
 70791	The highest aim of the physicist	Henry Augustus Rowland		s	
-19529	Nala and Damayanti and Other Poems	Henry Hart Milman		fov	
+19529	Nala and Damayanti and Other Poems	Henry Hart Milman		fIov	
 41811	Life of Thomas à Becket	Henry Hart Milman		bh	
 41466	The Daffodil Fields	John Masefield		+!	
 9244	Little Daffydowndilly	Nathaniel Hawthorne		c	

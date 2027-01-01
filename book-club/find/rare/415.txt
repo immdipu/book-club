@@ -22,9 +22,8 @@ lets-read/b81c6e17-67ae-4d25-8d06-25196e859dad	Finding a Home	Let’s Read		+A		
 678	The Cricket on the Hearth: A Fairy Tale of Home	Charles Dickens			
 70748	The speaker's ideal entertainments: for home, church and school. Consisting of recitals, dialogues and dramas	George M. Vickers		+d	4
 27944	The Home Medical Library, Volume 2 (of 6)				
-7166	The Home and the World	Rabindranath Tagore		+	
+7166	The Home and the World	Rabindranath Tagore		+I	
 71087	Home education	Charlotte M. Mason			
-40461	Indian Home Rule	Mahatma Gandhi		hqr	
 16623	Letters of a Woman Homesteader	Elinore Pruitt Stewart		+bh	
 2621	The Home Book of Verse — Volume 3	Burton Egbert Stevenson		!o	
 28291	Our Home in the Silver West: A Story of Struggle and Adventure	Gordon Stables		ah	3
@@ -298,6 +297,7 @@ lets-read/b81c6e17-67ae-4d25-8d06-25196e859dad	Finding a Home	Let’s Read		+A		
 15450	Against Home Rule: The Case for the Union			h	
 50192	The Boy Scouts for Home Protection	Robert Shaler		ac	
 51249	Spacemen Die at Home	Edward W. Ludwig		+!x	
+48608	The Orphan's Home Mittens, and George's Account of the Battle of Roanoke Island	Aunt Fanny		+ch	
 70021	Edna Browning;: or, the Leighton homestead. A novel	Mary Jane Holmes			
 34873	Historic Homes of New England	Mary Harrod Northend		hj	6
 14248	Homes and How to Make Them	E. C. Gardner		j	
@@ -453,7 +453,7 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 63319	Histoire anecdotique du tribunal révolutionnaire	Charles Monselet	fr	h	
 73161	La Montserrat: Novela de costums del nostre temps	Dolores Monserdá de Maciá	ca		
 63470	Les vignes du Seigneur	Charles Monselet	fr		
-2124	A Record of Buddhistic Kingdoms	Faxian		hrt	
+2124	A Record of Buddhistic Kingdoms	Faxian		hIrt	
 22200	Recollections	David Christie Murray		b	
 23747	Destruction and Reconstruction:	Richard Taylor		bhz	
 74466	First through the Grand Canyon: Being the record of the pioneer exploration of the Colorado River in 1869-70	John Wesley Powell			
@@ -466,11 +466,10 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 71480	The source of the Blue Nile: a record of a journey through the Soudan to Lake Tsana in western Abyssinia, and…	Arthur J. Hayes		aht	6
 39421	Mount Everest, the Reconnaissance, 1921	Charles Howard-Bury and others		!ht	8
 70749	Cosmic symbolism: Being a discussion and exposition of some recondite and obscure points in the art of the…	Sepharial		qr	7
-35895	The Gospel of Buddha, Compiled from Ancient Records	Paul Carus		qr	5
 28551	The Trail of the Goldseekers: A Record of Travel in Prose and Verse	Hamlin Garland		aot	
 12299	The Mechanical Properties of Wood	Samuel J. Record		s	3
 43317	Lord Lyons: A Record of British Diplomacy, Vol. 1 of 2	Thomas Wodehouse Legh Newton		bh	
-15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		ht	
+15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		hIt	
 43966	Witchcraft and superstitious record in the south-western district of Scotland	J. Maxwell Wood		fhv	
 29634	Annals of Music in America: A Chronological Record of Significant Musical Events	Henry Charles Lahee		hj	
 27747	Personal Recollections, from Early Life to Old Age, of Mary Somerville	Mary Somerville		bhs	
@@ -538,9 +537,9 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 26277	Margarita's Soul: The Romantic Recollections of a Man of Fifty	Josephine Daskam Bacon		!l	2
 687	A Personal Record	Joseph Conrad		b	
 51243	The life of Midhat Pasha; a record of his services, political reforms, banishment, and judicial murder	Ali Haydar Mithat		bh	
-47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhz	
+47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhIz	
 55168	Fossils: A Story of the Rocks and Their Record of Prehistoric Life	Harvey C. Markman		!s	4
-52473	Recollections of a Military Life	John Adye		bhz	
+52473	Recollections of a Military Life	John Adye		bhIz	
 20136	The Seventeenth Highland Light Infantry (Glasgow Chamber of Commerce Battalion): Record of War Service…			!hz	6
 48603	We and Our Neighbors; or, The Records of an Unfashionable Street	Harriet Beecher Stowe			
 44475	A Journal from Japan: A Daily Record of Life as Seen by a Scientist	Marie Carmichael Stopes		!bt	
@@ -709,7 +708,7 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 43562	Company G: a record of the services of one company of the 157th N. Y. Vols. in the War of the Rebellion, from…	A. R. Barlow		hz	
 49495	Recollections of Thomas D. Duncan, a Confederate Soldier	Thomas D. Duncan		bhz	
 36728	My Recollections	Jules Massenet		bhj	
-12617	Recollections of Calcutta for over Half a Century	Montague Massey		bh	2
+12617	Recollections of Calcutta for over Half a Century	Montague Massey		bhI	2
 71222	The crisis: A record of the darker races, Vol. I, No. 1, November 1910			!h	
 3578	Recollections of the Private Life of Napoleon — Volume 11	Louis Constant Wairy		bhz	
 1277	Melmoth Reconciled	Honoré de Balzac			
@@ -751,6 +750,7 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 70866	Recollections of the eventful life of a soldier	Joseph Donaldson		bhz	
 33179	Personal Recollections of the Civil War	James Madison Stone		bhz	
 68143	The life record of H. W. Graber	H. W. Graber		bhz	
+70056	Historical record of the 71st Regiment Highland Light Infantry	Henry John Thoroton Hildyard		hz	
 46606	Sir Walter Raleigh and the Air History: A Personal Recollection	H. A. Jones		+bhz	
 63059	Trains of Recollection	D. B. Hanna		bh	2
 67673	Recollections	Frank Thomas Bullen		b	
@@ -824,8 +824,8 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 49849	The Beginnings of Libraries	Ernest Cushing Richardson		h	
 62444	The Preservation of the Exterior of Wooden Buildings	Allerton S. Cushman and Henry A. Gardner		!j	
 59756	Poems	Cushag		+fov	
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 27705	The Golden Face: A Great 'Crook' Romance	William Le Queux		+el	
 26911	Crooked Trails and Straight	William MacLeod Raine		+ae	
 22820	The crooked house	Brandon Fleming		+e	
@@ -833,8 +833,8 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 37584	A Crooked Mile	Oliver Onions		+!	
 59555	Poison-ivy, poison-oak and poison sumac: Identification, precautions, eradication	D. M. Crooks and L. W. Kephart		!n	
 48184	Mary Tudor, Queen of France	Mary Croom Brown		bh	
-78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke			3
-30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fvy	2
+78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke		I	3
+30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fIvy	2
 7867	Crooked Trails	Frederic Remington		hz	
 65863	On the Border with Crook	John Gregory Bourke		hz	
 18418	A Crooked Path: A Novel	Mrs. Alexander		+	
@@ -878,7 +878,7 @@ lets-read/2680e0d4-dbb9-47c5-95f9-7b4049c237a3	​Thida and the Skinny Monsters	
 19749	Thury Zoltán összes művei (1. kötet)	Zoltán Thury	hu	y	
 64932	Nagy Balogh János élete és művészete (1874-1919)	Artúr Elek	hu	bj	7
 11096	Tales of Ind, and Other Poems	T. Ramakrishna Pillai		fov	
-74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ah	
+74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ahI	
 74881	Zumalacárregui	Benito Pérez Galdós	es	h	
 25054	Adriana Zumarán (novela)	Carlos Alberto Leumann	es		
 72394	Home-made cider vinegar	Walter G. Sackett		!ks	

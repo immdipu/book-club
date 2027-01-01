@@ -101,7 +101,7 @@ lets-read/8ea24f89-25b2-4093-bfa6-5590f26f67a8	Chunu & Munu: The Corn Is Yummy!	
 38431	The Corner House Girls Snowbound	Grace Brooks Hill		+ac	
 28367	Rambles Beyond Railways; or, Notes in Cornwall taken A-foot	Wilkie Collins		t	
 70674	The glamour of prospecting: wanderings of a South African prospector in search of copper, gold, emeralds, and…	Fred C. Cornell		aht	3
-69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy	4
+69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fIvy	4
 73614	A book of the west. Volume 2, Cornwall: being an introduction to Devon and Cornwall	S. Baring-Gould		fhv	7
 39177	De wijzen van het Oosten	Cornelis Hille Ris Lambers	nl	qr	
 14943	An American Idyll: The Life of Carleton H. Parker	Cornelia Stratton Parker		!b	
@@ -179,7 +179,7 @@ lets-read/8ea24f89-25b2-4093-bfa6-5590f26f67a8	Chunu & Munu: The Corn Is Yummy!	
 62332	The Last Ninety Days of the War in North-Carolina	Cornelia Phillips Spencer		h	
 70508	The Cornhill Magazine (Vol. I, No. 6, June 1860)			eh	
 23616	André Cornélis	Paul Bourget	fr		
-71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji			
+71004	Between the twilights: Being studies of Indian women by one of themselves	Cornelia Sorabji		I	
 57046	The Pool of Stars	Cornelia Meigs		!c	
 69690	Look out for paint: A farce comedy in three acts	Cornelius Shea		+du	
 61630	Lantern Marsh	Beaumont Sandfield Cornell		!	
@@ -239,7 +239,7 @@ lets-read/8ea24f89-25b2-4093-bfa6-5590f26f67a8	Chunu & Munu: The Corn Is Yummy!	
 lets-read/c1e1c805-77b7-4ab9-a381-716d8608346b	No Smiles Today	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/c1e1c805-77b7-4ab9-a381-716d8608346b/No-Smiles-Today_eng_PORTRAIT_V12024.04.03T120324+0000.pdf	https://letsread-images.hamropatro.com/yH865uwKTSovd8NLTXGN5wtia_E=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/9e0d5414-6cc6-4d48-996c-d29b9b39bf42.PNG
 lets-read/fece58a4-77f6-464b-b5b6-22f96605d899	I Have No Mouth Today	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/fece58a4-77f6-464b-b5b6-22f96605d899/Con-không-có-miệng_eng_PORTRAIT_V12024.04.03T155022+0000.pdf	https://letsread-images.hamropatro.com/kQFlZOAT4yxUlQ8wPjbvFsFgzzc=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/559a5bf1-f7e0-419d-88b9-d6aad7289f44.png
 lets-read/66283277-fd6c-48f6-a33f-a54bd8862527	How Should I Style My Hair Today?	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/66283277-fd6c-48f6-a33f-a54bd8862527/मेरो-कपाल-कस्तो-बनाउने-होला__PORTRAIT_V12024.04.03T180605+0000.pdf	https://letsread-images.hamropatro.com/ydzNWf3U2Bf3fWB_zw_P2a5Dbrw=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/7cd0adf0-f5a1-4728-b49a-b470d8637a0c.jpg
-47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acl	
+47272	The Potter and the Clay: A Romance of Today	Maud Howard Peterson		+acIl	
 71828	The Todas	W. H. R. Rivers			30
 3244	To Him That Hath: A Tale of the West of Today	Ralph Connor		+	
 19130	Stonehenge, today & yesterday	Frank Stevens		h	2
@@ -390,7 +390,7 @@ lets-read/4c894711-2db9-4df7-ae49-eb3766478538	The Magic Broomstick	Let’s Read
 4389	Roughing It in the Bush	Susanna Moodie		bht	
 46190	Stories of Robin Hood	Bertha E. Bush		afv	
 925	United States Presidents' Inaugural Speeches: From Washington to George W. Bush	United States. Presidents		h	
-47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hz	
+47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hIz	
 1617	The Wind in the Rose-Bush, and Other Stories of the Supernatural	Mary Eleanor Wilkins Freeman		+ewy	
 42257	The Southern South	Albert Bushnell Hart		h	
 40893	The Career of Katherine Bush	Elinor Glyn		l	
@@ -535,12 +535,12 @@ lets-read/4c894711-2db9-4df7-ae49-eb3766478538	The Magic Broomstick	Let’s Read
 2502	Chitra, a Play in One Act	Rabindranath Tagore		+dfv	
 31447	Encyclopaedia Britannica, 11th Edition, "Chitral" to "Cincinnati"				
 42112	The Yellowstone National Park: Historical and Descriptive	Hiram Martin Chittenden		hn	7
-45247	India for Indians	Chitta Ranjan Das		h	
+45247	India for Indians	Chitta Ranjan Das		hI	
 24561	A Report of the Debates and Proceedings in the Secret Sessions of the Conference Convention	L. E. Chittenden		h	
-47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hz	3
+47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hIz	3
 717	Chita: A Memory of Last Island	Lafcadio Hearn			
 31329	Encyclopaedia Britannica, 11th Edition, "Chicago, University of" to "Chiton"				3
-20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ah	
+20641	Through Three Campaigns: A Story of Chitral, Tirah and Ashanti	G. A. Henty		ahI	
 39944	Caper-Sauce: A Volume of Chit-Chat about Men, Women, and Things.	Fanny Fern		u	
 64136	History of Early Steamboat Navigation on the Missouri River, Volume 1 (of 2)	Hiram Martin Chittenden		bh	3
 68830	The nutrition of man	R. H. Chittenden			5
@@ -551,9 +551,9 @@ lets-read/4c894711-2db9-4df7-ae49-eb3766478538	The Magic Broomstick	Let’s Read
 41897	Chitta Ranjan	Sukumar Ranjan Das		bh	
 6596	Official Report of the Exploration of the Queen Charlotte Islands for the Government of British Columbia	Newton H. Chittenden		ht	
 15541	What Two Children Did	Charlotte E. Chittenden		+c	
-35349	Freedom Through Disobedience	Chitta Ranjan Das		hr	
+35349	Freedom Through Disobedience	Chitta Ranjan Das		hIr	
 44246	Chitra: Ein Spiel in einem Aufzug	Rabindranath Tagore	de	+!dfv	
-10603	With Kelly to Chitral	William George Laurence Beynon		hz	
+10603	With Kelly to Chitral	William George Laurence Beynon		hIz	
 67271	Chit-chat, or Short Tales in Short Words	Maria Elizabeth Budden		+cy	2
 62803	Chitimacha Notebook: Writings of Emile Stouff—A Chitimacha Chief	Emile Stouff		+!bfhrv	
 29071	Chit-Chat; Nirvana; The Searchlight	Mathew Joseph Holt			

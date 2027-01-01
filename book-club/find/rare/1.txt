@@ -249,7 +249,7 @@
 52671	Förrädarens lön: Berättelse från sista finska kriget	J. O. Åberg	sv	h	
 70473	Forrest House: A novel	Mary Jane Holmes			
 75675	Following darkness	Forrest Reid		+	
-15956	Vellenaux: a novel	E. W. Forrest		h	
+15956	Vellenaux: a novel	E. W. Forrest		hI	
 62180	An Irish Crazy-Quilt: Smiles and tears, woven into song and story	Arthur M. Forrester		oy	
 51513	Poems of Life	Katharine Forrest Hamill		+o	
 76205	The Spring Song	Forrest Reid		+w	

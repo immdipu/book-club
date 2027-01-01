@@ -165,7 +165,7 @@ lets-read/1e96c7f3-6ffc-405a-a3b8-3750cec48dc3	How Does the Toothpaste Get into 
 60285	The Delmonico Cook Book: How to Buy Food, How to Cook It, and How to Serve It.	Alexander Filippini		+k	
 73013	How to hypnotize: The science of controlling the minds of others			p	
 32562	"And That's How It Was, Officer"	Ralph Sholto		+eu	
-41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr	
+41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		Iqr	
 71669	How to build a house: an architectural novelette	Eugène-Emmanuel Viollet-le-Duc		j	5
 46067	How To Ski and How Not To	Vivian Caulfeild		!	7
 12493	How John Became a Man: Life Story of a Motherless Boy	Isabel C. Byrum		cr	
@@ -513,5 +513,5 @@ lets-read/52d29aa1-a501-43a0-a477-9c3657dca437	The Grand Patch Up	Let’s Read		
 63616	Hagerty's Enzymes	A. L. Haley		x	
 13596	Bavo en Lieveken	Hendrik Conscience	nl		
 67818	Az alföldi vadászok tanyája: Regény	Frigyes Podmaniczky	hu		4
-36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ah	
+36605	The Sirdar's Oath: A Tale of the North-West Frontier	Bertram Mitford		ahI	
 29396	Kypron prinsessa: 4-näytöksinen satunäytelmä	Zacharias Topelius	fi	dfv	

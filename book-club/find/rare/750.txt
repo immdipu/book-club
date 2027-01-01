@@ -223,7 +223,7 @@ lets-read/8e0aac1c-46b6-4b99-8b41-805df447b42a	Rubel the Sand Fox	Let’s Read		
 40234	The Early Introduction of Bogus Freemasonry in the United States of America and Texas Among Colored Masons	C. L. Mitchell		h	
 14876	The Forest Runners: A Story of the Great War Trail in Early Kentucky	Joseph A. Altsheler		ah	
 55706	My Lady Clancarty: being the true story of the Earl of Clancarty and Lady Elizabeth Spencer	Mary Imlay Taylor		hl	
-35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bh	
+35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bhI	
 31384	In the Early Days along the Overland Trail in Nebraska Territory, in 1852	Gilbert L. Cole		aht	
 24506	Essays on early ornithology and kindred subjects	James Roxburgh McClymont		hn	
 51805	Success Story	Earl Goodale		x	

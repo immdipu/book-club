@@ -76,7 +76,7 @@ lets-read/0c97ed23-84aa-48a4-88f8-83df3d50d19b	Munni, the Lamb	Let’s Read		+A	
 58970	Handbook of German Idioms	Marcus Bachman Lambert		+	
 46747	Gabriel Lambert	Alexandre Dumas	fr		
 71661	Holiday stories	Ruth Lamb		y	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 5804	The Story of a Lamb on Wheels	Laura Lee Hope		ac	
 28719	Fishing in British Columbia	Thomas Wilson Lambert		t	
 75017	Look on the sunny side: and other sketches	Ruth Lamb		y	
@@ -168,7 +168,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 4042	Mozart: The Man and the Artist, as Revealed in His Own Words	Wolfgang Amadeus Mozart		!bj	
 50551	History of Brighthelmston; or, Brighton as I View it and Others Knew It	John Ackerson Erredge		h	
 48593	As the Goose Flies	Katharine Pyle		+acfx	3
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 66913	Hildreth's "Japan as It Was and Is": A Handbook of Old Japan, Volume 1 (of 2)	Richard Hildreth		h	6
 38078	Siam : The Land of the White Elephant as It Was and Is	George B. Bacon		ht	
 14613	The foundations of Japan: Notes made during journeys of 6,000 miles in the rural districts as a basis for a…	J. W. Robertson Scott		!t	7
@@ -251,7 +251,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 58255	Educating by story-telling: showing the value of story-telling as an educational tool for the use of all…	Katherine Dunlap Cather			
 43021	Baseball Joe on the Giants; or, Making Good as a Ball Twirler in the Metropolis	Lester Chadwick		+!ac	
 12047	Legends of the Madonna as Represented in the Fine Arts	Mrs. Jameson		hjr	
-37722	The Hindoos as They Are	Sivachandra Vasu		hr	
+37722	The Hindoos as They Are	Sivachandra Vasu		hIr	
 73052	Greatest wonders of the world, as seen and described by famous writers			t	10
 4385	As a Matter of Course	Annie Payson Call		p	
 73811	American painting and its tradition: as represented by Inness, Wyant, Martin, Homer, La Farge, Whistler…	John C. Van Dyke		hj	8
@@ -312,7 +312,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 13205	Civics: as Applied Sociology	Patrick Geddes			
 16225	Music as a Language: Lectures to Music Students	Ethel Home		j	
 10003	My First Years as a Frenchwoman, 1876-1879	Mary King Waddington		bh	
-74250	Yoga as philosophy and religion	Surendranath Dasgupta		qr	
+74250	Yoga as philosophy and religion	Surendranath Dasgupta		Iqr	
 14296	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1882-11/12)		pt	u	
 29739	Little Masterpieces of Science: The Naturalist as Interpreter and Seer			s	
 51683	The Surprising and Singular Adventures of a Hen as Related by Herself to Her Family of Chickens			ac	
@@ -417,19 +417,19 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 2819	Barrack-room ballads	Rudyard Kipling		+o	
 30568	Kipling Stories and Poems Every Child Should Know, Book II	Rudyard Kipling		coy	
 556	Rewards and Fairies	Rudyard Kipling		+cfvy	
-16578	The Kipling Reader	Rudyard Kipling		+aoy	
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
-8649	Indian Tales	Rudyard Kipling		afy	
-323	Verses 1889-1896	Rudyard Kipling		+o	
+16578	The Kipling Reader	Rudyard Kipling		+aIoy	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		Iy	
+8649	Indian Tales	Rudyard Kipling		afIy	
+323	Verses 1889-1896	Rudyard Kipling		+Io	
 21777	The Years Between	Rudyard Kipling		+o	
 2569	The Day's Work	Rudyard Kipling		+y	
 64638	The Irish Guards in the Great War, Volume 1 (of 2): The First Battalion	Rudyard Kipling		hz	7
-40708	Beast and Man in India	John Lockwood Kipling		fn	8
+40708	Beast and Man in India	John Lockwood Kipling		fIn	8
 3006	Stalky & Co.	Rudyard Kipling		+cuy	
 2876	The Light That Failed	Rudyard Kipling		+	
-7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou	
+7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+Iou	
 13085	A Diversity of Creatures	Rudyard Kipling		+xy	
-54183	Le livre de la Jungle	Rudyard Kipling	fr	ac	
+54183	Le livre de la Jungle	Rudyard Kipling	fr	acI	
 6120	Soldiers Three	Rudyard Kipling		+uy	
 9790	Traffics and Discoveries	Rudyard Kipling		+y	
 12089	Letters of Travel (1892-1913)	Rudyard Kipling		t	
@@ -437,57 +437,57 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 977	American Notes	Rudyard Kipling		t	
 27870	The Seven Seas	Rudyard Kipling		+o	
 23163	The Eyes of Asia	Rudyard Kipling		+hyz	
-2821	The story of the Gadsbys	Rudyard Kipling		+	
+2821	The story of the Gadsbys	Rudyard Kipling		+I	
 29135	With the Night Mail: A Story of 2000 A.D.	Rudyard Kipling		x	
-2163	The Bridge-Builders	Rudyard Kipling		+y	
-2828	Under the Deodars	Rudyard Kipling		+y	
+2163	The Bridge-Builders	Rudyard Kipling		+Iy	
+2828	Under the Deodars	Rudyard Kipling		+Iy	
 72881	The Irish Guards in the Great War, Volume 2 (of 2): The Second Battalion and Appendices	Rudyard Kipling		+hz	
 45871	A Fleet in Being: Notes of Two Trips With The Channel Squadron	Rudyard Kipling		t	
 15529	Songs from Books	Rudyard Kipling		+o	
 17689	Sea Warfare	Rudyard Kipling		hz	
 2227	Soldiers Three - Part 2	Rudyard Kipling		y	
 57538	Index for Works of Rudyard Kipling	Rudyard Kipling		!	
-62346	In Black and White	Rudyard Kipling		y	
+62346	In Black and White	Rudyard Kipling		Iy	
 54830	The Graves of the Fallen	Rudyard Kipling		hjz	
-28537	Soldier Stories	Rudyard Kipling		+hyz	3
+28537	Soldier Stories	Rudyard Kipling		+hIyz	3
 37091	A Song of the English	Rudyard Kipling		+o	4
 71002	Debits and credits	Rudyard Kipling		+y	
 2138	The Day's Work - Part 1	Rudyard Kipling		+y	
 59332	Abaft the Funnel	Rudyard Kipling		+auy	
-45008	Viidakkopoika	Rudyard Kipling	fi	ac	
+45008	Viidakkopoika	Rudyard Kipling	fi	acI	
 63619	Land and Sea Tales for Boys and Girls	Rudyard Kipling		acyz	
-61834	The City of Dreadful Night	Rudyard Kipling			
+61834	The City of Dreadful Night	Rudyard Kipling		I	
 60260	The Five Nations, Volume I	Rudyard Kipling		+o	
 18045	Rudyard Kipling	John Palmer		b	
 71832	Monseigneur l'Éléphant	Rudyard Kipling	fr	+auy	
 78240	Many inventions	Rudyard Kipling			
-47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a	
-62561	Letters of Marque	Rudyard Kipling		t	
-44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y	
-71738	Sous les déodars	Rudyard Kipling	fr	+wy	
+47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	aI	
+62561	Letters of Marque	Rudyard Kipling		It	
+44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	Iy	
+71738	Sous les déodars	Rudyard Kipling	fr	+Iwy	
 12454	France at War: On the Frontier of Civilization	Rudyard Kipling		hz	
 60261	The Five Nations, Volume II	Rudyard Kipling		+o	
 34113	An Almanac of Twelve Sports	Rudyard Kipling		o	
-62207	Simples Contes des Collines	Rudyard Kipling	fr	y	
+62207	Simples Contes des Collines	Rudyard Kipling	fr	Iy	
 61218	Capitaines Courageux: Une histoire du banc de Terre-Neuve	Rudyard Kipling	fr	+a	
 53507	The New Army in Training	Rudyard Kipling		hz	
-63487	Wee Willie Winkie, and Other Stories. Volume 2 (of 2)	Rudyard Kipling		+ay	
+63487	Wee Willie Winkie, and Other Stories. Volume 2 (of 2)	Rudyard Kipling		+aIy	
 53585	Meren urhoja: Kertomus suurilta matalikoilta	Rudyard Kipling	fi	a	
 32991	How Shakspere Came to Write the Tempest	Rudyard Kipling			
-54408	Valittuja kertomuksia	Rudyard Kipling	fi	y	
+54408	Valittuja kertomuksia	Rudyard Kipling	fi	Iy	
 68189	Independence: Rectorial address delivered at St. Andrews October 10, 1923	Rudyard Kipling		q	
 72641	Actions et réactions	Rudyard Kipling	fr	+y	
-63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	y	
-74052	L'histoire des Gadsby	Rudyard Kipling	fr	+l	
+63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	Iy	
+74052	L'histoire des Gadsby	Rudyard Kipling	fr	+Il	
 67704	Doctors	Rudyard Kipling			
 73007	Le Chat Maltais	Rudyard Kipling	fr	y	
-54398	Kertomuksia Intiasta	Rudyard Kipling	fi	y	
+54398	Kertomuksia Intiasta	Rudyard Kipling	fi	Iy	
 72244	Lettres de voyage (1892-1913)	Rudyard Kipling	fr	t	
 73998	Le retour d'Imray	Rudyard Kipling	fr	ey	
-64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	t	
-53326	Sotilaskertomuksia	Rudyard Kipling	fi	y	
+64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	It	
+53326	Sotilaskertomuksia	Rudyard Kipling	fi	Iy	
 74332	Veikeitä juttuja pienille lapsille	Rudyard Kipling	fi	!cy	
-76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	ay	
+76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	aIy	
 58988	Character Sketches of Romance, Fiction, and the Drama, Vol. 4	Ebenezer Cobham Brewer			
 58596	Character Sketches of Romance, Fiction, and the Drama, Vol. 2	Ebenezer Cobham Brewer			
 11431	Character Sketches of Romance, Fiction and the Drama, Vol. 1	Ebenezer Cobham Brewer			
@@ -559,7 +559,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 8669	Hanna	Johan Ludvig Runeberg	fi	o	
 15987	Kuvauksia ja unelmia: Valikoima kertomuksia	Fredrika Charlotta Tengström Runeberg	fi	y	
 62540	Dikter af Alceste	Hjalmar Johannes Runeberg	sv	o	
-26621	The Story of Madras	Glyn Barlow		h	
+26621	The Story of Madras	Glyn Barlow		hI	
 9809	The Price of Things	Elinor Glyn			
 40893	The Career of Katherine Bush	Elinor Glyn		l	
 42457	Owen Glyndwr and the Last Struggle for Welsh Independence	A. G. Bradley		h	3
@@ -577,7 +577,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 11900	Elizabeth Visits America	Elinor Glyn		t	
 49715	Your Affectionate Godmother	Elinor Glyn			3
 17048	The Man and the Moment	Elinor Glyn		l	
-21312	Glyn Severn's Schooldays	George Manville Fenn		ac	
+21312	Glyn Severn's Schooldays	George Manville Fenn		acI	
 16974	The Story of the "9th King's" in France	Enos Herbert Glynne Roberts		hz	
 11624	The reflections of Ambrosine: a novel	Elinor Glyn		+l	
 13530	Halcyone	Elinor Glyn			

@@ -91,7 +91,7 @@
 28988	Jennie Gerhardt: A Novel	Theodore Dreiser		+l	
 10704	The History of Rome, Book IV	Theodor Mommsen		h	
 71059	Constantinople	Théophile Gautier	fr	t	
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
 54369	The Romance of Madame Tussaud's	John Theodore Tussaud		bhj	4
 36978	Le chef d'orchestre: théorie de son art	Hector Berlioz	fr	j	
 59518	The Theory of Stock Exchange Speculation	Arthur Crump		i	
@@ -259,7 +259,7 @@
 27990	Theo: A Sprightly Love Story	Frances Hodgson Burnett		l	
 26035	Religion and Theology: A Sermon for the Times	John Tulloch		r	
 43405	Ethics and Modern Thought: A Theory of Their Relations	Rudolf Eucken		q	
-7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hz	
+7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hIz	
 39155	A Review of the Systems of Ethics Founded on the Theory of Evolution	Cora May Williams		qs	
 72800	The quantum postulate and the recent development of atomic theory	Niels Bohr		!	
 19053	Theory of circulation by respiration: synopsis of its principles and history	Emma Willard		s	
@@ -499,7 +499,7 @@
 9190	The Greater Inclination	Edith Wharton		+y	
 54291	Conscience and Sin: Daily Meditations for Lent, Including Week-days and Sundays	S. Baring-Gould		r	
 11605	The Appetite of Tyranny: Including Letters to an Old Garibaldian	G. K. Chesterton		hq	
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 59253	Attack of Fortified Places. Including Siege-works, Mining, and Demolitions.	James Mercur		hz	2
 54452	The Bab Ballads, with Which Are Included Songs of a Savoyard	W. S. Gilbert		ou	10
 75994	Mystics of the Renaissance and their relation to modern thought, including Meister Eckhart, Tauler…	Rudolf Steiner		hqr	
@@ -517,7 +517,7 @@
 63710	A Manual of Photographic Chemistry, Including the Practice of the Collodion Process	T. Frederick Hardwich		s	
 55448	La media noche: visión estelar de un momento de guerra	Ramón del Valle-Inclán	es	hz	
 63052	Knox Eat and Reduce Plan; Including Choice-of-Foods Chart	Charles B. Knox Gelatine Co.		k	
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhIz	
 33756	Village Life in America 1852-1872, Including the Period of the American Civil War	Caroline Cowles Richards		bh	
 74347	An account of some recent discoveries in hieroglyphical literature, and Egyptian antiquities: including the…	Thomas Young		h	
 42440	Sonata de primavera: memorias del marqués de Bradomín	Ramón del Valle-Inclán	es		3
@@ -568,7 +568,7 @@
 32611	The Falling Flag: Evacuation of Richmond, Retreat and Surrender at Appomattox	Edward M. Boykin		bhz	
 31075	In The Ranks: From the Wilderness to Appomattox Court House	R. E. McBride		+bhz	
 70880	The hoe cake of Appomattox	Ellis Spear		bhz	
-64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hIr	
 63408	Report of the committee appointed to investigate the causes and extent of the late extraordinary sickness and…	Mobile. Committee on Causes and Extent of the Late Extraordinary Sickness and Mortality in the Town			
 20775	The Annals of the Cakchiquels	Francisco Hernández Arana Xajilá		fhv	
 23682	Crops and Methods for Soil Improvement	Alva Agee		s	

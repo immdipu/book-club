@@ -206,7 +206,7 @@ lets-read/8875a98e-f9d5-423d-9faa-935e18c31736	How Do You Feel?	Let’s Read		+A
 50555	Bibliographic Notes on One Hundred Books Famous in English Literature	Henry Watson Kent			
 46939	Die Welt in hundert Jahren		de	qx	3
 17768	The Hundred Best English Poems			+o	
-11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hz	
+11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hIz	
 47484	America's Black and White Book: One Hundred Pictured Reasons Why We Are At War	W. A. Rogers		hjz	17
 24263	A Hundred Anecdotes of Animals	Percy J. Billinghurst		cy	6
 68831	Il Novellino: The hundred old tales			hy	
@@ -297,7 +297,7 @@ lets-read/8875a98e-f9d5-423d-9faa-935e18c31736	How Do You Feel?	Let’s Read		+A
 60489	A Short Treatise on the Section of the Prostate Gland in Lithotomy	C. Aston Key			
 837	The Story of the Amulet	E. Nesbit		+acx	
 78789	The book of talismans, amulets, and zodiacal gems	William Thomas Pavitt and Kate Pavitt			3
-20238	The great amulet	Maud Diver		l	
+20238	The great amulet	Maud Diver		Il	
 13835	The Amulet	Hendrik Conscience		h	
 69483	The amulet: A novel	Charles Egbert Craddock		h	
 51664	Palace and Mosque at Ukhaidir: A Study in Early Mohammadan Architecture	Gertrude Lowthian Bell		hj	42
@@ -310,7 +310,7 @@ lets-read/8875a98e-f9d5-423d-9faa-935e18c31736	How Do You Feel?	Let’s Read		+A
 37421	The Life and Times of Kateri Tekakwitha, the Lily of the Mohawks	Ellen H. Walworth		bh	
 14777	Hochelagans and Mohawks: A Link in Iroquois History	W. D. Lighthall		h	
 10086	The Minute Boys of the Mohawk Valley	James Otis		ach	
-16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hqr	
+16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hIqr	
 39528	Mohave Pottery	A. L. Kroeber and Michael J. Harner		!j	
 58426	The Speeches & Table-Talk of the Prophet Mohammad	Prophet Muhammad		hr	
 3320	Mohammed Ali and His House	L. Mühlbach		+hl	
@@ -391,7 +391,7 @@ lets-read/8875a98e-f9d5-423d-9faa-935e18c31736	How Do You Feel?	Let’s Read		+A
 3687	The Ruby of Kishmoor	Howard Pyle		ah	
 39258	Fredericksburg and Its Many Points of Interest	Robert A. Kishpaugh		htz	
 59921	Drottning Moi-Même: Historisk silhuett	Elisabeth Kuylenstierna-Wenster	sv	h	
-21364	The Rajah of Dah	George Manville Fenn		+a	
+21364	The Rajah of Dah	George Manville Fenn		+aI	
 52233	The Legend of Dah-nol-yo, Squaw Rock	Helen McCowen Carpenter		fhv	
 47945	Beyträge zur Kenntniss der altdeutschen Sprache und Litteratur. Erster Band. Theil 1.	Georg Friedrich Benecke	de	+ho	
 48086	Walther von der Vogelweide: Ein altdeutscher Dichter	Ludwig Uhland	de	+bo	

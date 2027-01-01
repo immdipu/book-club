@@ -16,26 +16,26 @@ lets-read/6253e9df-c6f4-4558-9bc5-956d86ceb7c2	The Starfish Castle	Let’s Read	
 22275	VC — A Chronicle of Castle Barfield and of the Crimea	David Christie Murray		h	
 21333	Doom Castle	Neil Munro		ah	
 26995	Montezuma's Castle, and Other Weird Tales	Charles B. Cory		afvy	
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 25112	The Life of King Edward VII	J. Castell Hopkins		bh	3
 23203	Scenas Contemporaneas	Camilo Castelo Branco	pt		
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		I	3
 43609	Castles and Chateaux of Old Navarre and the Basque Provinces	M. F. Mansfield		hjt	29
 2083	In Search of the Castaways; Or, The Children of Captain Grant	Jules Verne		a	
 48602	The Early Norman Castles of the British Isles.	Ella Sophia Armitage		hj	6
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		hI	3
 63832	The castles and abbeys of England; Vol. 2 of 2	William Beattie		hj	21
 62488	Castles of Ireland: Some Fortress Histories and Legends	Constance Louisa Adams		!fhv	3
 46597	In Search of the Castaways	Jules Verne		a	27
-42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston			3
+42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston		I	3
 21664	George at the Fort; Or, Life Among the Soldiers	Harry Castlemon		a	
 63088	The castles and abbeys of England; Vol. 1 of 2	William Beattie		hj	20
 23346	O Arrependimento	Camilo Castelo Branco	pt		
-42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h	3
-42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h	3
-42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston			3
-42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		h	2
+42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		hI	3
+42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		hI	3
+42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston		I	3
+42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		hI	2
 23345	A Gratidão	Camilo Castelo Branco	pt		
 16425	Amor de Perdição: Memorias d'uma familia	Camilo Castelo Branco	pt		
 26988	Amor de Salvação	Camilo Castelo Branco	pt		
@@ -76,14 +76,14 @@ lets-read/6253e9df-c6f4-4558-9bc5-956d86ceb7c2	The Starfish Castle	Let’s Read	
 5897	Castle Richmond	Anthony Trollope		hl	
 47216	The Building of Castello de San Marcos	Albert C. Manucy		hz	
 56050	Castillo de San Marcos	United States. National Park Service		hz	6
-78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke			3
+78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke		I	3
 42307	Frank in the Woods	Harry Castlemon		+ac	
 49410	The Works of Garcilasso de la Vega, Surnamed the Prince of Castilian Poets, Translated into English Verse	Garcilaso de la Vega		o	
 49607	Montezuma Castle National Monument, Arizona (1977)	Albert H. Schroeder and Homer F. Hastings		h	3
 46386	The Castaways of Pete's Patch	Carroll Watson Rankin		+ac	
 43126	The Children of the Castle	Mrs. Molesworth		+cfv	
 51238	The Pride of Jennico: Being a Memoir of Captain Basil Jennico	Agnes Castle and Egerton Castle		hl	
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 42101	Frank on the Prairie	Harry Castlemon		+ac	
 42113	The First Capture; or, Hauling Down the Flag of England	Harry Castlemon		+hz	
 68150	Salt mines and castles: The discovery and restitution of looted European art	Thomas Carr Howe		!hj	2
@@ -99,7 +99,7 @@ lets-read/6253e9df-c6f4-4558-9bc5-956d86ceb7c2	The Starfish Castle	Let’s Read	
 37857	The Haunted Mine	Harry Castlemon		+ac	
 41337	Catálogo Monumental de España; Provincia de Álava	Cristóbal de Castro	es	hj	40
 54954	Oscar in Africa	Harry Castlemon		a	
-63231	Castes In India	B. R. Ambedkar			
+63231	Castes In India	B. R. Ambedkar		I	
 55923	Carl the Trailer	Harry Castlemon		+a	
 59560	Animal Castration	Alexandre François Augustin Liautard		s	3
 53837	Antología de prosistas castellanos		es	!	
@@ -315,7 +315,7 @@ lets-read/6253e9df-c6f4-4558-9bc5-956d86ceb7c2	The Starfish Castle	Let’s Read	
 63401	The Happy Castaway	Robert Emmett McDowell		+!aux	
 75881	Il quaderno della zia: novella	Enrico Castelnuovo	it		
 29300	Rodney, the Partisan	Harry Castlemon		h	
-16752	Caste	William Alexander Fraser		h	
+16752	Caste	William Alexander Fraser		hI	
 22616	Salve, Rei!	Camilo Castelo Branco	pt	o	
 33606	The Fairy School of Castle Frank	Grant Balfour		cx	
 30030	I coniugi Varedo	Enrico Castelnuovo	it		

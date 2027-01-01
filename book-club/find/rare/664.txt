@@ -11,7 +11,7 @@ lets-read/bded6b10-70cb-4602-afbd-514c9018bee0	Foxy Joxy Plays a Trick	Let’s R
 53390	Motor Matt's Mandarin; or, Turning a Trick for Tsan Ti	Stanley R. Matthews		+a	
 36513	Water Wizardry: A collection of tricks in which water is the chief agent	Arthur Ainslie		u	
 74928	Cycling art, energy, and locomotion: A series of remarks on the development of bicycles, tricycles, and…	Robert P. Scott		h	25
-65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!p	
+65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!Ip	
 68781	Trichocosmos: Notes historical, æsthetical, ethnological, physiological, anecdotal and tonsorial, on the hair…			hj	
 6907	From Wealth to Poverty; Or, the Tricks of the Traffic. A Story of the Drink Curse	Austin Potter			
 34942	Scamping Tricks and Odd Knowledge Occasionally Practised upon Public Works	John Newman			
@@ -73,7 +73,7 @@ lets-read/bded6b10-70cb-4602-afbd-514c9018bee0	Foxy Joxy Plays a Trick	Let’s R
 55735	Perfumes and their preparation: Containing complete directions for making handkerchief perfumes…	George William Askinson		s	
 26024	Marge Askinforit	Barry Pain		u	
 70099	Petition and memorial of David Quinn, asking for the re-establishment of Negro slavery in the United States	David Quinn		h	
-34125	The Sarva-Darsana-Samgraha	Madhava		hqr	
+34125	The Sarva-Darsana-Samgraha	Madhava		hIqr	
 15411	A voyage to the South Sea: Undertaken by command of His Majesty for the purpose of conveying the bread-fruit…	William Bligh		bhtz	
 20337	A narrative of the mutiny, on board His Majesty's ship Bounty: and the subsequent voyage of part of the crew…	William Bligh		abh	
 48568	The Gate of Remembrance	Frederick Bligh Bond		hpr	8

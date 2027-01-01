@@ -262,7 +262,7 @@ lets-read/b6b7fb53-a097-404e-aa0d-98a64cfc76f1	Uncle Carl and His Antique Car	Le
 55130	Carlos und Nicolás	Rudolf Johannes Schmied	de	+ac	
 52332	Fer et feu au Soudan, vol. 2 of 2	Rudolf Carl Slatin	fr	bhz	
 66855	Why We Love Music	Carl E. Seashore		jp	
-74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ah	
+74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ahI	
 62910	The Spider, and Other Tales	Carl Ewald		+y	
 69156	Observations on the slave trade and a description of some part of the coast of Guinea, during a voyage, made…	Carl Bernhard Wadström		h	
 71735	White Lotus, the legend of the cat's eye	Carlo de Fornaro		fv	
@@ -415,7 +415,7 @@ lets-read/1dea40e9-6a32-4f7b-9bf3-cbf370b13198	The Ocean Dream	Let’s Read		+A	
 56321	A Tour Through South America	A. S. Forrest		!aht	31
 983	Tour through the Eastern Counties of England, 1722	Daniel Defoe		ht	
 70700	Journal of a tour in Marocco and the Great Atlas	Joseph Dalton Hooker and John Ball		anst	13
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 37211	Castles and Chateaux of Old Touraine and the Loire Country	M. F. Mansfield		hjt	9
 20263	Boswell's Correspondence with the Honourable Andrew Erskine, and His Journal of a Tour to Corsica	James Boswell		bt	
 54664	Mother Goose's Bicycle Tour	M. A. Bonnell		+aco	7
@@ -472,7 +472,7 @@ lets-read/1dea40e9-6a32-4f7b-9bf3-cbf370b13198	The Ocean Dream	Let’s Read		+A	
 17095	Bunny Brown and His Sister Sue on an Auto Tour	Laura Lee Hope		+ac	
 70321	The Riddle Club at Sunrise Beach: How they toured to the shore, what happened on the sand and how they solved…	Alice Dale Hardy		+ac	
 76610	A tour in Mongolia	Beatrix Manico Gull		t	11
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 7782	The Last Tournament	Alfred Tennyson Tennyson		fov	
 33258	Mémoires de Madame la Duchesse de Tourzel, tome premier	Louise Elisabeth Tourzel	fr	bh	
 35216	Historic Handbook of the Northern Tour	Francis Parkman		ahtz	
@@ -785,7 +785,7 @@ lets-read/1dea40e9-6a32-4f7b-9bf3-cbf370b13198	The Ocean Dream	Let’s Read		+A	
 64657	The Brass Check: A Study of American Journalism	Upton Sinclair		!	
 17771	Winds Of Doctrine: Studies in Contemporary Opinion	George Santayana		q	
 47847	Studies in the Theory of Descent, Volume I	August Weismann		s	
-22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhrv	
+22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhIrv	
 42982	Photography in the studio and in the field: a practical manual designed as a companion alike to the…	Edward M. Estabrooke		j	5
 19925	At the Sign of the Barber's Pole: Studies In Hirsute History	William Andrews		h	4
 63092	From India to the planet Mars: A study of a case of somnambulism with glossolalia	Théodore Flournoy		p	5

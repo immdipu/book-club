@@ -16,7 +16,7 @@ lets-read/c720b6e1-31f4-49b9-87e8-f66aa7ee38e0	Opposite Day	Let’s Read		+A		ht
 59286	The Disadvantages and Opportunities of the Colored Youth	Reverdy C. Ransom		!h	
 77157	Roman Catholic opposition to Papal Infallibility	W. J. Sparrow-Simpson			
 27650	The Doers	William John Hopkins		+c	
-32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afov	
+32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afIov	
 31509	Obras Completas de Luis de Camões, Tomo II	Luís de Camões	pt	bo	
 32975	Encyclopaedia Britannica, 11th Edition, "Calhoun" to "Camoens"				2
 33052	Encyclopaedia Britannica, 11th Edition, "Camorra" to "Cape Colony"				3
@@ -25,7 +25,7 @@ lets-read/c720b6e1-31f4-49b9-87e8-f66aa7ee38e0	Opposite Day	Let’s Read		+A		ht
 3946	Monsieur de Camors — Complete	Octave Feuillet			
 23566	Miquette baptise sa poupée	Camo	fr	c	3
 23578	L'escapade du Miquette	Camo	fr	c	
-64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	o	4
+64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	Io	4
 77660	Os Lusiadas (The Lusiads), vol. 1 of 2	Luís de Camões			
 23110	A Morte de D. Ignez de Castro	Manuel Maria Barbosa du Bocage and Luís de Camões	pt	fov	
 21855	A Fome de Camões	António Duarte Gomes Leal	pt	o	

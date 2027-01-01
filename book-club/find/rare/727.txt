@@ -43,7 +43,7 @@ lets-read/6d53dcca-3d64-43ba-b446-329b08127021	The Missing Piece	Let’s Read		+
 33457	An Elogy to the Memory of the late Wm. Palgrave, Esq., with Other Pieces	James Parkerson		bo	
 19536	Le pacha trompé ou Les deux ours: Pièce comique en un acte	Ernest Doin	fr	du	
 77839	The Countess Fanny: A Cornish sea piece (1856)	Marjorie Bowen			
-68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+ou	
+68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+Iou	
 19519	Le divorce du tailleur: Pièce archi-comique en un acte	Ernest Doin	fr	+du	
 23618	Gutenberg, pièce historique en 5 actes, 8 tableaux	Louis Figuier	fr	+dh	
 77503	L'Arlésienne: Pièce en trois actes et cinq tableaux	Alphonse Daudet	fr		
@@ -94,7 +94,7 @@ lets-read/6d53dcca-3d64-43ba-b446-329b08127021	The Missing Piece	Let’s Read		+
 19952	To the Front: A Sequel to Cadet Days	Charles King		ah	
 37254	The Gentleman Cadet	Alfred W. Drayson			
 59005	The Cadets of Flemming Hall	Anna Chapin Ray		c	
-71100	Memoirs of a griffin: Or, A cadet's first year in India	Francis John Bellew		abu	3
+71100	Memoirs of a griffin: Or, A cadet's first year in India	Francis John Bellew		abIu	3
 33926	Dick Hamilton's Cadet Days; Or, The Handicap of a Millionaire's Son	Howard Roger Garis		+!ac	
 39555	Un Cadet de Famille, v. 3/3	Edward John Trelawny	fr	a	
 69104	Cadets of Gascony: Two stories of old France	Burton Egbert Stevenson		+!ahl	

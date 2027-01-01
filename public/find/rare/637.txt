@@ -286,8 +286,8 @@ lets-read/468895fd-2b76-4823-a414-e16bb4ac89e0	Welcome to the Forest	Let’s Rea
 37104	The Demands of Rome	Elizabeth Schoffen		br	
 31323	The Demand and the Supply of Increased Efficiency in the Negro Ministry	Jesse Edward Moorland		hr	
 68762	Chinese pottery and porcelain; vol. 2. Ming and Ch'ing Porcelain	R. L. Hobson		hj	9
-1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+ac	
-11162	The Story of Little Black Mingo	Helen Bannerman		+ac	
+1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+acI	
+11162	The Story of Little Black Mingo	Helen Bannerman		+acI	
 19648	Mingo, and Other Sketches in Black and White	Joel Chandler Harris		y	
 70097	A new note in the Christmas Carol	Clara Wood Mingins			
 50111	The Philippine Islands, 1493-1898, Volume 38, 1674-1683			h	
@@ -405,7 +405,7 @@ lets-read/468895fd-2b76-4823-a414-e16bb4ac89e0	Welcome to the Forest	Let’s Rea
 23240	Blackwood's Edinburgh Magazine, No. CCCXXXVI. October, 1843. Vol. LIV.			q	
 14496	Charles the Bold, Last Duke of Burgundy, 1433-1477	Ruth Putnam		bh	
 51314	In Bad Company, and other stories	Rolf Boldrewood		y	
-9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+c	
+9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+cI	
 1198	Robbery under Arms	Rolf Boldrewood		+a	
 23765	Captain Boldheart & the Latin-Grammar Master	Charles Dickens		acu	
 51209	Babes in the Bush	Rolf Boldrewood			

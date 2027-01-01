@@ -463,7 +463,7 @@ lets-read/6152cfc1-9c7e-408b-8082-ca48bdd0a2f6	Meena's Three Wishes	Let’s Read
 55107	Little Songs of Long Ago: More Old Nursery Rhymes			+co	16
 25719	The Privateer's-Man, One hundred Years Ago	Frederick Marryat		ah	
 54132	A Loyal Little Red-Coat: A Story of Child-life in New York a Hundred Years Ago	Ruth Ogden		ch	11
-11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hz	
+11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hIz	
 32340	The O'Donoghue: Tale of Ireland Fifty Years Ago	Charles Lever		h	6
 40699	A Childhood in Brittany Eighty Years Ago	Anne Douglas Sedgwick		bh	3
 57585	George Washington; or, Life in America One Hundred Years Ago.	John S. C. Abbott		bh	
@@ -608,7 +608,7 @@ lets-read/6152cfc1-9c7e-408b-8082-ca48bdd0a2f6	Meena's Three Wishes	Let’s Read
 47140	Halbtier: Roman	Helene Böhlau	de	+	
 53146	Jorden och solsystemet: Några blad ur historien om vetenskapens strider	Karl Bohlin	sv	hs	
 54849	Der Rangierbahnhof	Helene Böhlau	de	+	
-69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		t	
+69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		It	
 74034	Le poison de Goa : roman	Maurice Magre	fr		
 61315	Easy to Make Fashions: from Rochelle's Mohlon Orlon Acrylic Fiber. Volume B22.			+	
 27592	Ανδρομάχη	Euripides	el	d	

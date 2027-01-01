@@ -6,12 +6,12 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 34829	The Sick-a-Bed Lady	Eleanor Hallowell Abbott		+!l	
 33503	The Sweating Sickness	John Caius		h	
 31752	The Gold Sickle; Or, Hena, The Virgin of The Isle of Sen. A Tale of Druid Gaul	Eugène Sue		fhv	
-69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		t	
+69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		It	
 75488	The purple sickle murders	Freeman Wills Crofts		+!e	
 74254	Life in the sick-room: Essays	Harriet Martineau		b	
 35422	The Two Goats and the Sick Monkey			+c	
 63376	The Sweating Sickness in England	Francis Cornelius Webb		h	
-77569	The wondrous sickle, and other stories	A. L. O. E.			
+77569	The wondrous sickle, and other stories	A. L. O. E.		I	
 52519	Kaspar Zinglerin sydän	Ingeborg Maria Sick	fi		
 63408	Report of the committee appointed to investigate the causes and extent of the late extraordinary sickness and…	Mobile. Committee on Causes and Extent of the Late Extraordinary Sickness and Mortality in the Town			
 78787	Der Hochlandspfarrer	Ingeborg Maria Sick	de		
@@ -135,14 +135,14 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 76324	The blight of Asia: An account of the systematic extermination of Christian populations by Mohammedans and of…	George Horton		hz	
 47949	A True Account of the Battle of Jutland, May 31, 1916	Thomas Goddard Frothingham		hz	
 12538	Account of a Tour in Normandy, Volume 2	Dawson Turner		hjt	
-53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		ht	3
+53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		hIt	3
 19126	Raemaekers' Cartoons: With Accompanying Notes by Well-known English Writers	Louis Raemaekers		hjz	3
 69403	Ornithological biography, Vol. 3 (of 5): An account of the habits of the birds of the United States of America	John James Audubon		bnt	
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
 76132	Living lights: A popular account of phosphorescent animals and vegetables	Charles Frederick Holder		ns	3
 27173	An Account of the expedition to Carthagena, with explanatory notes and observations	Charles Knowles		hz	
 64352	The illustrated horse doctor: being an accurate and detailed account of the various diseases to which the…	Edward Mayhew		n	15
-43586	A Popular Account of the Manners and Customs of India	Charles Acland		ht	
+43586	A Popular Account of the Manners and Customs of India	Charles Acland		hIt	
 55230	The Day After Death; Or, Our Future Life According to Science (New Edition)	Louis Figuier		qr	2
 37120	The Expositor's Bible: The Gospel According to St. Mark	G. A. Chadwick		r	
 17894	Franco-Gallia: or, an account of the ancient free state of France, and most other parts of Europe, before the…	François Hotman		h	
@@ -439,7 +439,7 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 6331	The Pillars of the House; Or, Under Wode, Under Rode, Vol. 1 (of 2)	Charlotte M. Yonge			
 44721	The Pillars of the House; Or, Under Wode, Under Rode, Vol. 2 (of 2)	Charlotte M. Yonge			
 38021	The Baculum in Microtine Rodents	Sydney Anderson		!s	
-7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hz	
+7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hIz	
 14911	Bruges-la-Morte	Georges Rodenbach	fr		
 71470	Roderick, the last of the Goths: A tragic poem	Robert Southey		ho	
 40272	L'élite: écrivains, orateurs sacrés, peintres, sculpteurs	Georges Rodenbach	fr	j	
@@ -497,7 +497,7 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 59135	Development of Muslim Theology, Jurisprudence, and Constitutional Theory	Duncan Black MacDonald		hr	
 49448	When Mother Lets Us Give a Party	Elsie Duncan Yale		c	
 15966	A Voyage of Consolation	Sara Jeannette Duncan			
-18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan			
+18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan		I	
 29237	An Essay on Satire, Particularly on the Dunciad	Walter Harte			
 53387	The Two Christmas Boxes: A Play for Girls	Elsie Duncan Yale		+cd	
 39006	The History of Antiquity, Vol. 2 (of 6)	Max Duncker		h	
@@ -507,11 +507,11 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 47128	Billy Topsail, M.D.: A Tale of Adventure With Doctor Luke of the Labrador	Norman Duncan		+a	
 47452	The Panama Canal	Duncan E. McKinlay		h	
 53086	The Inventor. Introducing the Wishing Box. A Christmas Play	Elsie Duncan Yale		cd	
-1168	The Pool in the Desert	Sara Jeannette Duncan			
+1168	The Pool in the Desert	Sara Jeannette Duncan		I	
 44037	The Adventures of Billy Topsail	Norman Duncan		+ac	
 19981	Doctor Luke of the Labrador	Norman Duncan		+	
-5102	The Path of a Star	Sara Jeannette Duncan			
-56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan			
+5102	The Path of a Star	Sara Jeannette Duncan		I	
+56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan		I	
 35835	History of Prince Edward Island	Duncan Campbell		h	
 51495	The Uncensored Letters of a Canteen Girl	Katharine Duncan Morse		bh	
 48998	In the Village of Viger	Duncan Campbell Scott		y	
@@ -519,7 +519,7 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 45260	Doris Force at Locked Gates; Or, Saving a Mysterious Fortune	Julia K. Duncan		+ce	
 29130	Billy Topsail & Company: A Story for Boys	Norman Duncan		+ac	
 37047	The history of the life and adventures of Mr. Duncan Campbell: a gentleman, who, tho' deaf and dumb, writes…			a	
-53036	His Honour, and a Lady	Sara Jeannette Duncan			
+53036	His Honour, and a Lady	Sara Jeannette Duncan		I	
 28689	Duncan Polite, the Watchman of Glenoro	Mary Esther Miller MacGregor		!	
 52333	A Day at Camp Killkare; Or, Aunt Jane and the Campfire Girls	Elsie Duncan Yale		+cdu	
 66252	The Black Watch at Ticonderoga and Major Duncan Campbell of Inverawe	Frederick B. Richards		bhz	3
@@ -528,7 +528,7 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 36998	Every Man for Himself	Norman Duncan		+	
 68617	Travels in Western Africa in 1845 & 1846, Volume 1 (of 2)	John Duncan		ht	
 16008	Ellen Duncan; And The Proctor's Daughter	William Carleton		h	
-4547	The Story of Sonny Sahib	Sara Jeannette Duncan		h	
+4547	The Story of Sonny Sahib	Sara Jeannette Duncan		hI	
 29696	The Cruise of the Shining Light	Norman Duncan		+	
 53445	Labor and the Angel	Duncan Campbell Scott		o	
 70356	Heroes of science: Botanists, zoologists, and geologists	P. Martin Duncan		bhs	
@@ -540,7 +540,7 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 59550	Cancer: Its Cause and Treatment, Volume 1 (of 2)	Lucius Duncan Bulkley			
 58571	Foreign Butterflies	James Duncan		bns	3
 34194	Higgins, a Man's Christian	Norman Duncan		+r	
-73588	The crow's-nest	Sara Jeannette Duncan			
+73588	The crow's-nest	Sara Jeannette Duncan		I	
 14490	A Daughter of To-Day	Sara Jeannette Duncan			
 77566	Caoidh airson cor na Gaidhealtachd agus fogradh nan Gaidheal	Duncan Stewart			
 55519	The Afghan War of 1879-80	Howard Hensman		hz	7
@@ -548,12 +548,12 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 55779	To Herat and Cabul: A Story of the First Afghan War	G. A. Henty		ah	
 48083	History of the War in Afghanistan, Vol. 1 (of 3)	John William Kaye		hz	
 8428	The Afghan Wars 1839-42 and 1878-80	Archibald Forbes		hz	
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		Inst	2
 50342	History of the War in Afghanistan, Vol. 3 (of 3)	John William Kaye		hz	
-32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hr	3
+32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hIr	3
 49447	History of the War in Afghanistan, Vol. 2 (of 3)	John William Kaye		hz	
 74127	From the Indus to the Tigris: A narrative of a journey through the countries of Balochistan, Afghanistan…	H. W. Bellew		ht	
-22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	hI	3
 21979	For Name and Fame; Or, Through Afghan Passes	G. A. Henty		ah	
 66111	Afghans	Spool Cotton Co.		+	3
 50145	The First Afghan War	Mowbray Morris		hz	
@@ -566,7 +566,7 @@ lets-read/4c89bd83-0432-4981-96bf-4f8edeecfe7e	Mom, I'm Sick!	Let’s Read		+A		
 3427	Kilo : being the love story of Eliph' Hewlitt, book agent	Ellis Parker Butler		lu	
 14259	Le sorcier de Meudon	Éliphas Lévi	fr	lu	
 62873	Vampires and Vampirism	Dudley Wright		fhvw	
-48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy	7
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fIvwy	7
 17144	The House of the Vampire	George Sylvester Viereck		!w	
 68277	The blood of the vampire	Florence Marryat		+w	
 10053	La vampire	Paul Féval	fr	+efvwx	

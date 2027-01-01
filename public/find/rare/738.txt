@@ -25,7 +25,7 @@ lets-read/a2a3769a-efe9-4990-9e77-85b17b4cef1a	Nhorbu Wants to Bow	Let’s Read	
 74585	The Anglo-Egyptian Sudan: a compendium prepared by officers of the Sudan government, Vol. 2 (of 2)	Sudan. Wizarat al-Naql wa-al-Muwasalat		+	
 38938	Through East Anglia in a Motor Car	James Edmund Vincent		t	
 13752	Wulfric the Weapon Thane: A Story of the Danish Conquest of East Anglia	Charles W. Whistler		+ah	
-40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hu	
+40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hIu	
 48697	Anglo-Dutch Rivalry During the First Half of the Seventeenth Century	George Edmundson		h	
 16790	Anglo-Saxon Britain	Grant Allen		h	
 41114	Histoire de la Littérature Anglaise (Volume 5 de 5)	Hippolyte Taine	fr	h	
@@ -34,7 +34,7 @@ lets-read/a2a3769a-efe9-4990-9e77-85b17b4cef1a	Nhorbu Wants to Bow	Let’s Read	
 37856	The Determined Angler and the Brook Trout	Charles Barker Bradford		n	
 16155	Gilbertus Anglicus: Medicine of the Thirteenth Century	Henry E. Handerson		bh	
 46367	Talbot's Angles	Amy Ella Blanchard		+	2
-5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+a	
+5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+aI	
 57943	A Treatyse of Fysshynge wyth an Angle	Juliana Berners		+q	
 37905	The Anglo-French Entente in the Seventeenth Century	Charles Bastide		h	
 36821	Maxims and Hints on Angling, Chess, Shooting, and Other Matters	Richard Penn		u	
@@ -46,7 +46,7 @@ lets-read/a2a3769a-efe9-4990-9e77-85b17b4cef1a	Nhorbu Wants to Bow	Let’s Read	
 61959	Anglo-American Memories	George W. Smalley		bh	
 2022	Angling Sketches	Andrew Lang		u	
 45111	The Anglo-Saxon Century and the Unification of the English-Speaking People	John R. Dos Passos		h	
-7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hz	
+7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hIz	
 39328	Histoire de la Littérature Anglaise (Volume 1 de 5)	Hippolyte Taine	fr	h	
 23343	Lines in Pleasant Places: Being the Aftermath of an Old Angler	William Senior		n	
 30717	East Anglia: Personal Recollections and Historical Associations	J. Ewing Ritchie		bh	
@@ -56,8 +56,8 @@ lets-read/a2a3769a-efe9-4990-9e77-85b17b4cef1a	Nhorbu Wants to Bow	Let’s Read	
 2422	Introduction to the Compleat Angler	Andrew Lang		b	
 52913	An Anglo-American Alliance: A Serio-Comic Romance and Forecast of the Future	Gregory Casparian		lx	
 48796	Index Expurgatorius Anglicanus	W. H. Hart		h	
-41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hl	
-40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae			
+41190	Chronicles of Dustypore: A Tale of Modern Anglo-Indian Society	H. S. Cunningham		hIl	
+40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae		I	
 67474	The Experienced Angler; or Angling Improved	Robert Venables			
 41101	Histoire de la Littérature Anglaise (Volume 3 de 5)	Hippolyte Taine	fr	h	
 32298	Anciennes loix des François conservées dans les coutumes angloises recueillies par Littleton, Vol. II	Thomas Littleton and David Hoüard	fr	h	

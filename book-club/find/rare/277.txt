@@ -12,19 +12,17 @@
 36057	The Boy Grew Older	Heywood Broun		+	
 58138	The Anatomy of Vegetables Begun	Nehemiah Grew		s	
 6522	Fruit-Gathering	Rabindranath Tagore		+o	
-6842	Sadhana : the realisation of life	Rabindranath Tagore		qr	
-23136	Creative Unity	Rabindranath Tagore		qr	
-7166	The Home and the World	Rabindranath Tagore		+	
-40920	Nationalismus	Rabindranath Tagore	de	hq	
-2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+y	
+7166	The Home and the World	Rabindranath Tagore		+I	
+40920	Nationalismus	Rabindranath Tagore	de	hIq	
+2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+Iy	
 32763	Die Nacht der Erfüllung: Erzählungen	Rabindranath Tagore	de	+y	
 2502	Chitra, a Play in One Act	Rabindranath Tagore		+dfv	
-7951	Glimpses of Bengal	Rabindranath Tagore			
-34757	Mashi, and Other Stories	Rabindranath Tagore		+y	
+7951	Glimpses of Bengal	Rabindranath Tagore		I	
+34757	Mashi, and Other Stories	Rabindranath Tagore		+Iy	
 6521	The King of the Dark Chamber	Rabindranath Tagore		+d	
 7971	The fugitive	Rabindranath Tagore		+o	
 44424	Der Gärtner	Rabindranath Tagore	de	+o	
-52643	Das Heim und die Welt	Rabindranath Tagore	de	+	
+52643	Das Heim und die Welt	Rabindranath Tagore	de	+I	
 45163	Persönlichkeit	Rabindranath Tagore	de	jq	
 33131	The Spirit of Japan	Rabindranath Tagore		q	
 38125	Der zunehmende Mond	Rabindranath Tagore	de	+o	
@@ -37,18 +35,18 @@
 65541	Gitanjali (Sangesopfer)	Rabindranath Tagore	de	+or	
 26959	La Lastaj Tagoj de Dro L. L. Zamenhof		eo	!b	
 52994	Uhrilauluja	Rabindranath Tagore	fi	o	
-70057	Koti ja maailma	Rabindranath Tagore	fi	!	
+70057	Koti ja maailma	Rabindranath Tagore	fi	!I	
 70043	Pimeän kammion kuningas ja muita draamoja	Rabindranath Tagore	fi	!d	
 70088	Le cycle du printemps	Rabindranath Tagore	fr	+d	
 73399	Puutarhuri: Suorasanaisia runoelmia	Rabindranath Tagore	fi	o	
-70177	Gora II: Romaani	Rabindranath Tagore	fi	!	
+70177	Gora II: Romaani	Rabindranath Tagore	fi	!I	
 59350	Rabindranath Tagore: Een biografische Schets	Noto Soeroto	nl	b	
 57772	De Hoovenier	Rabindranath Tagore	nl	+o	
-59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!y	
-70025	Gora I: Romaani	Rabindranath Tagore	fi	!	
+59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!Iy	
+70025	Gora I: Romaani	Rabindranath Tagore	fi	!I	
 77770	La fugitive	Rabindranath Tagore	fr		
 59487	Elämäni muistoja	Rabindranath Tagore	fi	!b	
-59471	Haaksirikko	Rabindranath Tagore	fi	!	
+59471	Haaksirikko	Rabindranath Tagore	fi	!I	
 20869	The Skylark of Space	E. E. Smith and Lee Hawkins Garby		!ax	
 71266	The boke of Saint Albans: containing treatises on hawking, hunting, and cote armour	Juliana Berners		+h	3
 3294	The sea-hawk	Rafael Sabatini		+ah	

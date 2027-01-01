@@ -349,7 +349,7 @@ lets-read/e32c39d2-0173-425d-ab74-fab21f302220	Listen to My Body	Let’s Read		+
 59547	Die Welträtsel: Gemeinverständliche Studien über Monistische Philosophie	Ernst Haeckel	de	qs	
 64676	Boesman-Stories, Deel 4. Gemengde Vertellings, mees van 'n Awontuurlike Aard	G. R. Von Wielligh	af	+afvy	
 29661	De Dominee en zijn Gemeente	Ian Maclaren	nl	ru	
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		Inst	2
 39048	The Slaves of the Padishah	Mór Jókai		ahl	
 21874	The Bay and Padie book: Kiddie songs	Furnley Maurice		+co	
 50219	A Journal of the Disasters in Affghanistan, 1841-2	Florentia Wynch Sale		bhz	
@@ -366,7 +366,7 @@ lets-read/e32c39d2-0173-425d-ab74-fab21f302220	Listen to My Body	Let’s Read		+
 29841	Anecdotes & Incidents of the Deaf and Dumb	W. R. Roe			
 76672	A brief narrative of the life of Mrs. Adele M. Jewel (being deaf and dumb)	Adele M. Jewel		b	
 57190	Seeing the West: Suggestions for the Westbound Traveller	K. E. M. Dumbell		ht	
-7229	Rujub, the Juggler	G. A. Henty		ach	
+7229	Rujub, the Juggler	G. A. Henty		achI	
 59332	Abaft the Funnel	Rudyard Kipling		+auy	
 77780	Abafi: regény	Miklós Jósika	hu		3
 28009	Szopka	Artur Oppman	pl	fov	

@@ -18,7 +18,7 @@
 8533	The Literary Remains of Samuel Taylor Coleridge, Volume 2	Samuel Taylor Coleridge			
 43880	The Mediaeval Mind (Volume 1 of 2)	Henry Osborn Taylor		h	
 43881	The Mediaeval Mind (Volume 2 of 2)	Henry Osborn Taylor		hqr	
-44881	Confessions of a Thug	Meadows Taylor		eh	
+44881	Confessions of a Thug	Meadows Taylor		ehI	
 292	Beauty and the Beast, and Tales of Home	Bayard Taylor			
 8208	Poems of Coleridge	Samuel Taylor Coleridge		o	
 8489	Specimens of the Table Talk of Samuel Taylor Coleridge	Samuel Taylor Coleridge		q	
@@ -37,7 +37,7 @@
 49211	Botany: The Science of Plant Life	Norman Taylor		!s	21
 24346	Hints towards the formation of a more comprehensive theory of life.	Samuel Taylor Coleridge		qs	
 51665	Tippoo Sultaun: A tale of the Mysore war	Meadows Taylor		ah	
-45430	Tara: A Mahratta Tale	Meadows Taylor		h	
+45430	Tara: A Mahratta Tale	Meadows Taylor		hI	
 45074	The Vision Splendid	D. K. Broster and G. Winifred Taylor			
 71885	Elements of metaphysics	A. E. Taylor		q	
 26384	Separation and Service; or, Thoughts on Numbers VI, VII.	James Hudson Taylor		r	
@@ -63,7 +63,7 @@
 54858	The Historical Evidence for the Virgin Birth	Vincent Taylor		!hr	
 13717	Ted Strong's Motor Car	Edward C. Taylor		+acu	
 73404	Enfranchisement of women: Reprinted from the Westminster and Foreign Quarterly Review, for July 1851	Harriet Hardy Taylor Mill			
-44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ah	
+44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ahI	
 10951	A Compilation of the Messages and Papers of the Presidents. Volume 5, part 1: Presidents Taylor and Fillmore			h	
 31341	Apparitions; Or, The Mystery of Ghosts, Hobgoblins, and Haunted Houses Developed	Joseph Taylor		uy	
 11436	Stories by American Authors, Volume 1	Bayard Taylor and others		y	
@@ -71,7 +71,7 @@
 46414	A History of Bibliographies of Bibliographies	Archer Taylor		!h	
 8580	Reminiscences of Samuel Taylor Coleridge and Robert Southey	Joseph Cottle		b	
 8210	Biographia Epistolaris, Volume 1	Samuel Taylor Coleridge		b	
-44789	A Noble Queen: A Romance of Indian History (Volume 3 of 3)	Meadows Taylor		hl	
+44789	A Noble Queen: A Romance of Indian History (Volume 3 of 3)	Meadows Taylor		hIl	
 60585	The Life, Travels, and Literary Career of Bayard Taylor	Russell H. Conwell		bt	
 44745	The World on Wheels, and Other Sketches	Benjamin F. Taylor		t	
 8680	The Story of Kennett	Bayard Taylor			
@@ -79,7 +79,7 @@
 10214	Introduction to the Philosophy and Writings of Plato	Thomas Taylor		q	
 55706	My Lady Clancarty: being the true story of the Earl of Clancarty and Lady Elizabeth Spencer	Mary Imlay Taylor		hl	
 55988	Natural History of Enthusiasm	Isaac Taylor		hqr	
-44583	A Noble Queen: A Romance of Indian History (Volume 2 of 3)	Meadows Taylor		hl	
+44583	A Noble Queen: A Romance of Indian History (Volume 2 of 3)	Meadows Taylor		hIl	
 53193	Intermere	William Alexander Taylor		x	
 44941	The Government of God	John Taylor		qr	
 23408	Far from Home	J. A. Taylor		x	
@@ -178,7 +178,7 @@
 1804	War and the Future: Italy, France and Britain at War	H. G. Wells		hz	
 45711	Radiant Motherhood: A Book for Those Who are Creating the Future	Marie Carmichael Stopes		!	
 28412	La race future	Edward Bulwer Lytton Lytton	fr	x	
-41819	The Political Future of India	Lala Lajpat Rai		h	
+41819	The Political Future of India	Lala Lajpat Rai		hI	
 26647	Nuts for Future Historians to Crack			bh	
 48535	Spanish America, Its Romance, Reality and Future, Vol. 2 (of 2)	C. Reginald Enock		!ht	
 75232	The unseen universe: or, physical speculations on a future state	Balfour Stewart and Peter Guthrie Tait		qrs	
@@ -406,7 +406,7 @@
 47630	Birth of a Reformation; Or, The Life and Labors of Daniel S. Warner	A. L. Byers		bhr	4
 22586	History of the Second Massachusetts Regiment of Infantry: Beverly Ford.	Daniel Oakey		hz	
 22147	Peter the Hermit: A Tale of Enthusiasm	Daniel A. Goodsell		h	
-55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hz	
+55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hIz	
 73030	Robinson Crusoëus	Joachim Heinrich Campe and Daniel Defoe	la	a	
 2051	Dickory Cronke: The Dumb Philosopher, or, Great Britain's Wonder	Daniel Defoe		q	
 18112	Moll Flanders	Daniel Defoe	fr		
@@ -477,7 +477,7 @@
 37505	A Short Narrative of the Life and Actions of His Grace John, D. of Marlborogh	Daniel Defoe		bhz	
 72398	The right hand: Left-handedness	Daniel Wilson		hp	
 29554	An Ethnologist's View of History	Daniel G. Brinton		hq	
-23123	Old Daniel	Thomas Hodson		bhr	
+23123	Old Daniel	Thomas Hodson		bhIr	
 51083	Le meurtre d'une âme	Daniel Lesueur	fr	h	
 62259	The Basis of Social Relations: A Study in Ethnic Psychology	Daniel G. Brinton		p	
 62635	Moloks leende: roman	Daniel Berg	sv		
@@ -510,7 +510,7 @@
 69490	The Wood King; or, Daniel Boone's last trail	Jos. E. Badger		+ahl	
 67927	Le Cœur chemine	Daniel Lesueur	fr		
 29735	Martians Never Die	Lucius Daniel		+x	
-75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhr	
+75863	Memoirs of the Right Rev. Daniel Corrie, LL.D., first Bishop of Madras	Daniel Corrie		bhIr	
 14050	Daniel Hjort: Sorgespel i fem akter med fyra tablåer	J. J. Wecksell	sv	+dh	
 36694	The Lay-Man's Sermon upon the Late Storm	Daniel Defoe		r	
 67328	The Life of That Wonderful and Extraordinarily Heavy Man, Daniel Lambert			bh	
@@ -528,7 +528,7 @@
 33661	The Affecting Case of the Unfortunate Thomas Daniels	Thomas Daniels		bh	
 8332	The Bible, Douay-Rheims, Book 32: Daniel			+frv	
 13917	La Daniella, Vol. I.	George Sand	fr		
-57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hz	
+57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hIz	
 35168	Danira	E. Werner		h	
 36656	A Seasonable Warning and Caution against the Insinuations of Papists and Jacobites in favour of the Pretender	Daniel Defoe		hr	
 33299	The Five Giants	Daniel P. Kidder		c	
@@ -555,19 +555,19 @@
 2819	Barrack-room ballads	Rudyard Kipling		+o	
 30568	Kipling Stories and Poems Every Child Should Know, Book II	Rudyard Kipling		coy	
 556	Rewards and Fairies	Rudyard Kipling		+cfvy	
-16578	The Kipling Reader	Rudyard Kipling		+aoy	
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
-8649	Indian Tales	Rudyard Kipling		afy	
-323	Verses 1889-1896	Rudyard Kipling		+o	
+16578	The Kipling Reader	Rudyard Kipling		+aIoy	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		Iy	
+8649	Indian Tales	Rudyard Kipling		afIy	
+323	Verses 1889-1896	Rudyard Kipling		+Io	
 21777	The Years Between	Rudyard Kipling		+o	
 2569	The Day's Work	Rudyard Kipling		+y	
 64638	The Irish Guards in the Great War, Volume 1 (of 2): The First Battalion	Rudyard Kipling		hz	7
 3006	Stalky & Co.	Rudyard Kipling		+cuy	
 2876	The Light That Failed	Rudyard Kipling		+	
-7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou	
+7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+Iou	
 40283	Rudy and Babette; Or, The Capture of the Eagle's Nest	H. C. Andersen		fhv	
 13085	A Diversity of Creatures	Rudyard Kipling		+xy	
-54183	Le livre de la Jungle	Rudyard Kipling	fr	ac	
+54183	Le livre de la Jungle	Rudyard Kipling	fr	acI	
 6120	Soldiers Three	Rudyard Kipling		+uy	
 9790	Traffics and Discoveries	Rudyard Kipling		+y	
 12089	Letters of Travel (1892-1913)	Rudyard Kipling		t	
@@ -575,58 +575,58 @@
 977	American Notes	Rudyard Kipling		t	
 27870	The Seven Seas	Rudyard Kipling		+o	
 23163	The Eyes of Asia	Rudyard Kipling		+hyz	
-2821	The story of the Gadsbys	Rudyard Kipling		+	
+2821	The story of the Gadsbys	Rudyard Kipling		+I	
 29135	With the Night Mail: A Story of 2000 A.D.	Rudyard Kipling		x	
-2163	The Bridge-Builders	Rudyard Kipling		+y	
-2828	Under the Deodars	Rudyard Kipling		+y	
+2163	The Bridge-Builders	Rudyard Kipling		+Iy	
+2828	Under the Deodars	Rudyard Kipling		+Iy	
 72881	The Irish Guards in the Great War, Volume 2 (of 2): The Second Battalion and Appendices	Rudyard Kipling		+hz	
 45871	A Fleet in Being: Notes of Two Trips With The Channel Squadron	Rudyard Kipling		t	
 15529	Songs from Books	Rudyard Kipling		+o	
 17689	Sea Warfare	Rudyard Kipling		hz	
 2227	Soldiers Three - Part 2	Rudyard Kipling		y	
 57538	Index for Works of Rudyard Kipling	Rudyard Kipling		!	
-62346	In Black and White	Rudyard Kipling		y	
+62346	In Black and White	Rudyard Kipling		Iy	
 54830	The Graves of the Fallen	Rudyard Kipling		hjz	
-28537	Soldier Stories	Rudyard Kipling		+hyz	3
+28537	Soldier Stories	Rudyard Kipling		+hIyz	3
 37091	A Song of the English	Rudyard Kipling		+o	4
 71002	Debits and credits	Rudyard Kipling		+y	
 2138	The Day's Work - Part 1	Rudyard Kipling		+y	
 59332	Abaft the Funnel	Rudyard Kipling		+auy	
 31965	The Cathedrals of Northern Spain	Charles Rudy		hjt	6
-45008	Viidakkopoika	Rudyard Kipling	fi	ac	
+45008	Viidakkopoika	Rudyard Kipling	fi	acI	
 63619	Land and Sea Tales for Boys and Girls	Rudyard Kipling		acyz	
-61834	The City of Dreadful Night	Rudyard Kipling			
+61834	The City of Dreadful Night	Rudyard Kipling		I	
 60260	The Five Nations, Volume I	Rudyard Kipling		+o	
 18045	Rudyard Kipling	John Palmer		b	
 71832	Monseigneur l'Éléphant	Rudyard Kipling	fr	+auy	
 78240	Many inventions	Rudyard Kipling			
-47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a	
-62561	Letters of Marque	Rudyard Kipling		t	
-44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y	
-71738	Sous les déodars	Rudyard Kipling	fr	+wy	
+47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	aI	
+62561	Letters of Marque	Rudyard Kipling		It	
+44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	Iy	
+71738	Sous les déodars	Rudyard Kipling	fr	+Iwy	
 12454	France at War: On the Frontier of Civilization	Rudyard Kipling		hz	
 60261	The Five Nations, Volume II	Rudyard Kipling		+o	
 34113	An Almanac of Twelve Sports	Rudyard Kipling		o	
-62207	Simples Contes des Collines	Rudyard Kipling	fr	y	
+62207	Simples Contes des Collines	Rudyard Kipling	fr	Iy	
 61218	Capitaines Courageux: Une histoire du banc de Terre-Neuve	Rudyard Kipling	fr	+a	
 53507	The New Army in Training	Rudyard Kipling		hz	
-63487	Wee Willie Winkie, and Other Stories. Volume 2 (of 2)	Rudyard Kipling		+ay	
+63487	Wee Willie Winkie, and Other Stories. Volume 2 (of 2)	Rudyard Kipling		+aIy	
 53585	Meren urhoja: Kertomus suurilta matalikoilta	Rudyard Kipling	fi	a	
 32991	How Shakspere Came to Write the Tempest	Rudyard Kipling			
-54408	Valittuja kertomuksia	Rudyard Kipling	fi	y	
+54408	Valittuja kertomuksia	Rudyard Kipling	fi	Iy	
 68189	Independence: Rectorial address delivered at St. Andrews October 10, 1923	Rudyard Kipling		q	
 72641	Actions et réactions	Rudyard Kipling	fr	+y	
-63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	y	
-74052	L'histoire des Gadsby	Rudyard Kipling	fr	+l	
+63341	Nouveaux Contes des Collines	Rudyard Kipling	fr	Iy	
+74052	L'histoire des Gadsby	Rudyard Kipling	fr	+Il	
 67704	Doctors	Rudyard Kipling			
 73007	Le Chat Maltais	Rudyard Kipling	fr	y	
-54398	Kertomuksia Intiasta	Rudyard Kipling	fi	y	
+54398	Kertomuksia Intiasta	Rudyard Kipling	fi	Iy	
 72244	Lettres de voyage (1892-1913)	Rudyard Kipling	fr	t	
 73998	Le retour d'Imray	Rudyard Kipling	fr	ey	
-64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	t	
-53326	Sotilaskertomuksia	Rudyard Kipling	fi	y	
+64952	La cité de l'épouvantable nuit	Rudyard Kipling	fr	It	
+53326	Sotilaskertomuksia	Rudyard Kipling	fi	Iy	
 74332	Veikeitä juttuja pienille lapsille	Rudyard Kipling	fi	!cy	
-76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	ay	
+76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	aIy	
 8545	Amiel's Journal: The Journal Intime of Henri-Frédéric Amiel	Henri Frédéric Amiel		bq	
 34074	The New Gresham Encyclopedia. Amiel to Atrauli				10
 48347	Amiens Before and During the War			hz	22
@@ -713,7 +713,7 @@
 54207	Surun tie: Romaani	Jalmari Hahl	fi		
 74274	Onnen tie: Työväen osuustoiminnallinen 3-näytöksinen näytelmä	Veikko Korhonen	fi	d	
 75694	Tie selvä: Romaani nykyajalta, I	Arvi Järventaus	fi		
-60868	Kotkan tie	Ethel M. Dell	fi	a	
+60868	Kotkan tie	Ethel M. Dell	fi	aI	
 60494	Valkeneva tie	Hilja Haahti	fi	!	
 55646	The Family at Gilje: A Domestic Story of the Forties	Jonas Lie			
 35522	Perhe Giljellä: Kuvaus neljänneltä vuosikymmeneltä	Jonas Lie	fi		

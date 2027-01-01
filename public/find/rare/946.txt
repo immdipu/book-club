@@ -134,7 +134,7 @@ lets-read/2c5e78bd-a954-41b2-b128-5c915e69d35f	This...These	Let’s Read		+A		ht
 14732	The Adventures of Unc' Billy Possum	Thornton W. Burgess		+!acu	
 34016	Unc' Edinburg: A Plantation Echo	Thomas Nelson Page		+h	
 51219	Princess Badoura: A tale from the Arabian Nights	Laurence Housman		!afv	8
-37782	Life in an Indian Outpost	Gordon Casserly		bh	
+37782	Life in an Indian Outpost	Gordon Casserly		bhI	
 55762	Outpost in the Wilderness: Fort Wayne, 1706-1828	Charles R. Poinsatte		h	
 54515	Instructions for Officers and Non-Commissioned Officers of Cavalry, on Outpost Duty	Alexander Carl Friedrich von Arentschildt		hz	
 60245	Fort Robinson: Outpost on the Plains	Roger T. Grange		hz	5

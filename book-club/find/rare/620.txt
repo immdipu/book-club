@@ -89,7 +89,7 @@ lets-read/1d1a635a-3148-4bd3-912f-2aca2c068333	Is That Goma?	Let’s Read		+A		h
 11893	Journal d'un sous-officier, 1870	Amédée Delorme	fr	bhz	
 74884	Yves Kerhélo	Marie Delorme	fr		2
 76416	Une maison bien tenue: Conseils aux jeunes maîtresses de maison	Marie Delorme	fr		
-29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hz	3
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	pt	hIz	3
 33814	The Mystery of Evelin Delorme: A Hypnotic Story	Albert Bigelow Paine		+e	
 53333	Ebony and Crystal: Poems in Verse and Prose	Clark Ashton Smith		!o	
 75126	Sab (novela original)	Gertrudis Gómez de Avellaneda	es	hl	
@@ -118,7 +118,7 @@ lets-read/1d1a635a-3148-4bd3-912f-2aca2c068333	Is That Goma?	Let’s Read		+A		h
 41459	The Broken Thread	William Le Queux		e	
 33475	The Broken Gate: A Novel	Emerson Hough		+	
 9923	The Box with Broken Seals	E. Phillips Oppenheim		+e	
-10755	The Broken Road	A. E. W. Mason		+h	
+10755	The Broken Road	A. E. W. Mason		+hI	
 43262	The Broken Font: A Story of the Civil War, Vol. 2 (of 2)	Moyle Sherer		h	
 15420	Broken Homes: A Study of Family Desertion and its Social Treatment	Joanna C. Colcord		!	
 36374	Wives and Widows; or, The Broken Life	Ann S. Stephens		+	

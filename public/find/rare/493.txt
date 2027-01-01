@@ -74,7 +74,7 @@ lets-read/95164d4a-51da-45b0-ab95-646b038301ea	A New View	Let’s Read		+A		http
 23563	Viewpoint	Randall Garrett		+!xy	
 59846	A Comparative View of the Mortality of the Human Species, at All Ages	William Black			
 65544	The Assassination of Christopher Marlowe (A New View)	Samuel A. Tannenbaum		h	
-37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hi	
+37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hiI	
 60750	Death and resurrection from the point of view of the cell-theory	Gustaf Björklund		qrs	
 58902	A View of Society and Manners in Italy, Volume 2 (of 2)	John Moore		hjt	
 58516	A View of Society and Manners in France, Switzerland, and Germany, Vol. 1 (of 2)	John Moore		ht	
@@ -383,7 +383,7 @@ lets-read/95164d4a-51da-45b0-ab95-646b038301ea	A New View	Let’s Read		+A		http
 14187	The Dangerous Age: Letters and Fragments from a Woman's Diary	Karin Michaëlis		+	
 52299	Die Karikatur im Weltkriege	Ernst Schulz-Besser	de	hj	15
 52185	Die deutsche Karikatur im 19. Jahrhundert	Georg Hermann	de	hju	8
-24460	Kari the elephant	Dhan Gopal Mukerji		+ac	
+24460	Kari the elephant	Dhan Gopal Mukerji		+acI	
 79000	Bismarck in Geschichte, Karikatur und Anekdote: ein großes Leben in bunten Bildern	Paul Liman	de		
 40669	Esik a hó: Novellák	Frigyes Karinthy	hu	y	
 75779	Két hajó: Novellák	Frigyes Karinthy	hu	y	

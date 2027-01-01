@@ -25,7 +25,7 @@ lets-read/f92606e6-5792-4e42-8895-e064b4f839b0	My Tree Friend	Let’s Read		+A		
 18183	Trees, Fruits and Flowers of Minnesota, 1916			n	7
 50584	Insects and Diseases of Trees in the South			ns	15
 16116	Studies of Trees	Jacob Joshua Levison		n	8
-17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+	
+17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+I	
 54684	The House by the Medlar-Tree	Giovanni Verga		+	
 11377	The Man Whom the Trees Loved	Algernon Blackwood		+x	
 67111	The sacred tree: Being the second part of 'The tale of Genji'	Murasaki Shikibu		!	

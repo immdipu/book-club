@@ -18,7 +18,7 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 45859	Patrañas; or, Spanish Stories, Legendary and Traditional	Rachel Harriette Busk		fvy	
 48736	Legends of the Patriarchs and Prophets	S. Baring-Gould		frv	
 18482	The Most Ancient Lives of Saint Patrick			bh	
-42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ah	
+42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ahI	
 43372	The Kingdom of God is Within You / Christianity and Patriotism / Miscellanies	Leo Tolstoy		qr	
 51030	Secret Service Under Pitt	William J. Fitz-Patrick		hz	
 21209	Pátria	Abílio Manuel Guerra Junqueiro	pt	o	
@@ -213,7 +213,7 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 42632	Private Letters of Edward Gibbon (1753-1794) Volume 2 (of 2)	Edward Gibbon		bh	
 25719	The Privateer's-Man, One hundred Years Ago	Frederick Marryat		ah	
 54568	A handbook of invalid cooking: for the use of nurses in training, nurses in private practice, and others who…	Mary A. Boland		k	
-49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bh	
+49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bhI	
 42578	Private Letters of Edward Gibbon (1753-1794) Volume 1 (of 2)	Edward Gibbon		bh	
 44471	Life Aboard a British Privateer in the Time of Queen Anne	Woodes Rogers		abh	4
 58776	The Life of Bismarck, Private and Political	George Hesekiel		bh	5

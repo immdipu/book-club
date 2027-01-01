@@ -272,7 +272,7 @@ lets-read/03fb649d-0870-497d-beba-4dcbf23ddf5a	Flying High	Let’s Read		+A		htt
 47907	Mr. Punch's "Animal Land"	Edward Tennyson Reed		ju	4
 21044	The Willoughby Captains	Talbot Baines Reed		+ach	
 40034	The Princess Dehra	John Reed Scott		ahl	
-21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac	
+21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		acI	
 37890	The Brothers' War	John C. Reed		hz	
 46374	"Mr. Punch's" Book of Arms	Edward Tennyson Reed		u	
 48842	Dumbells of Business	Louis Custer Martin Reed		u	
@@ -453,21 +453,21 @@ lets-read/03fb649d-0870-497d-beba-4dcbf23ddf5a	Flying High	Let’s Read		+A		htt
 52837	Libro intitulado El cortesano. Libro de motes de damas y caballeros	Luis Milán	es	h	
 55836	La reine Victoria intime	J.-H. Aubry	fr	bh	12
 56509	La vita intima e la vita nomade in Oriente	Cristina Belgioioso	it	t	
-44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	y	
+44793	Kertomuksia Intian ylängöiltä ja laaksoista	Rudyard Kipling	fi	Iy	
 66264	Damned: the intimate story of a girl	E. S. Dorrance		+x	
 22551	Ménagerie intime	Théophile Gautier	fr		
 26614	Le secrétaire intime	George Sand	fr	l	
 64444	My empress; twenty-three years of intimate life with the empress of all the Russias from her marriage to the…	Marfa Mouchanow		bh	
 71440	Aarniometsän tytär: Seikkailukertomus intiaaneista ja uudisasukkaista Pohjois-Amerikan vapaussodan ajoilta	Charles R. Kenyon	fi	ahl	
-54398	Kertomuksia Intiasta	Rudyard Kipling	fi	y	
+54398	Kertomuksia Intiasta	Rudyard Kipling	fi	Iy	
 60338	An Enquiry Into the Origin and Intimate Nature of Malaria	Thomas Wilson			
 73386	Länsi-Intian merisissejä	Frank R. Stockton	fi	ahz	
 75103	Sioux-intiaanien kynsissä: Kertomus Texasista	Emil von Nord	fi	ah	
 19689	Les voix intimes: Premières Poésies	J. B. Caouette	fr	o	
 32659	An Answer to a scurrilous pamphlet, lately printed, intituled, A letter from Monsieur de Cros, to the Lord…	William Temple		h	
 65764	Intiaanin kiitollisuus: Seikkailuja kaukaisessa lännessä	Edward Sylvester Ellis	fi	ah	
-76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	ay	
-75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fvy	
+76218	Vilhelm valloittaja: Kertomuksia Intiasta	Rudyard Kipling	fi	aIy	
+75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fIvy	
 70071	Ames inconnues: Notes intimes d'un séminariste	Jean de La Brète	fr	br	
 58000	Araukanien päällikkö: Intiaaniromaani	Gustave Aimard	fi	ah	
 60190	Intiaanipoika Pohjois-Amerikan aarniometsissä	Charles A. Eastman	fi	bch	
@@ -529,9 +529,9 @@ lets-read/03fb649d-0870-497d-beba-4dcbf23ddf5a	Flying High	Let’s Read		+A		htt
 12571	The Boy Allies in the Trenches; Or, Midst Shot and Shell Along the Aisne	Clair W. Hayes		+ach	
 71386	Shotgun gold	W. C. Tuttle		+!e	
 71349	The shotgun princess	William Merriam Rouse		+luy	
-53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		ht	
+53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		hIt	
 40127	Joe Miller's Jests, or The Wits Vade-Mecum			u	
-51472	The East India Vade-Mecum, Volume 2 (of 2)	Thomas Williamson		jt	
+51472	The East India Vade-Mecum, Volume 2 (of 2)	Thomas Williamson		Ijt	
 52629	La guirlande de Julie: augmentée de documents nouveaux		fr	ho	
 62587	A system of practical medicine. By American authors. Vol. 4: Diseases of the genito-urinary and cutaneous…				3
 68519	The urine dance of the Zuni Indians of New Mexico	John Gregory Bourke		h	

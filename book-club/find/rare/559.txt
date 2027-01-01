@@ -251,7 +251,7 @@ lets-read/eb90325c-af4c-4d01-9d4e-7603ad22f4d3	Pohela Boishakh	Let’s Read		+A	
 42459	Bernard Treves's Boots: A Novel of the Secret Service	Laurence Clarke		+ae	
 53947	La señorita de Trevelez: Farsa cómica en tres actos	Carlos Arniches y Barrera	es	du	
 4098	On the Trail of Grant and Lee	Frederick Trevor Hill		bhz	
-51383	Cawnpore	George Otto Trevelyan		hz	
+51383	Cawnpore	George Otto Trevelyan		hIz	
 69004	The Trevor case	Natalie Sumner Lincoln		+e	
 9811	The Adventures of Hugh Trevor	Thomas Holcroft			
 59907	The Riviera of the Corniche Road	Frederick Treves		ht	13
@@ -292,7 +292,7 @@ lets-read/eb90325c-af4c-4d01-9d4e-7603ad22f4d3	Pohela Boishakh	Let’s Read		+A	
 34649	The Right to Ignore the State	Herbert Spencer		q	
 55550	A Valiant Ignorance; vol. 3 of 3	Mary Angela Dickens			
 49855	Curiosa: Essais critiques de littérature ancienne ignorée ou mal connue		fr		
-8940	An Essay on the Evils of Popular Ignorance	John Foster		q	
+8940	An Essay on the Evils of Popular Ignorance	John Foster		Iq	
 51413	The Ignoble Savages	Evelyn E. Smith		!x	
 54093	A Valiant Ignorance; vol. 1 of 3	Mary Angela Dickens			
 53169	Ignorant Essays	Richard Dowling			
@@ -379,9 +379,9 @@ lets-read/eb90325c-af4c-4d01-9d4e-7603ad22f4d3	Pohela Boishakh	Let’s Read		+A	
 51215	Two diaries From Middle St. John's, Berkeley, South Carolina, February-May, 1865	Susan R. Jervey and others		+bh	
 70726	The traveller's oracle; or, maxims for locomotion, part 2 (of 2): Containing precepts for promoting the…	John Jervis		t	
 72513	The slave trade: Slavery and color	Theodore D. Jervey		h	
-72300	Mr. Jervis, Vol. 1 (of 3)	B. M. Croker		+	
-72313	Mr. Jervis, Vol. 2 (of 3)	B. M. Croker		+	
-72342	Mr. Jervis, Vol. 3 (of 3)	B. M. Croker		+l	
+72300	Mr. Jervis, Vol. 1 (of 3)	B. M. Croker		+I	
+72313	Mr. Jervis, Vol. 2 (of 3)	B. M. Croker		+I	
+72342	Mr. Jervis, Vol. 3 (of 3)	B. M. Croker		+Il	
 15901	A Minniature ov Inglish Orthoggraphy	James Elphinston			
 43718	Les Divins Oracles de Zoroastre, ancien Philosophe Grec, Interpretez en Rime Françoise, par François Habert de…	François Habert	fr	oqr	
 12862	Aldo le rimeur	George Sand	fr	+do	

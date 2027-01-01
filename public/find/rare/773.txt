@@ -9,7 +9,7 @@ lets-read/bb21b919-de51-4fe8-81e1-ffea1e10b7af	The Fly Over the Pond	Let’s Rea
 36903	Marvels of Pond-life	Henry James Slack		ns	
 36119	The Cinder Pond	Carroll Watson Rankin		+c	
 31708	The Pond	Carl Ewald		+	
-13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	h	
+13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	hI	
 34670	Camping at Cherry Pond	Henry Abbott		an	
 34669	Lost Pond	Henry Abbott		an	
 30519	Le Tour du Monde; Pondichéry		fr	ht	
@@ -28,7 +28,7 @@ lets-read/bb21b919-de51-4fe8-81e1-ffea1e10b7af	The Fly Over the Pond	Let’s Rea
 26129	John Hus: A brief story of the life of a martyr	William Dallmann		bh	
 53285	Historical Characters: Mackintosh, Talleyrand, Canning, Cobbett, Peel	Henry Lytton Bulwer Dalling and Bulwer		bh	
 38148	The Geography of the Region about Devil's Lake and the Dalles of the Wisconsin	Rollin D. Salisbury and Wallace Walter Atwood		s	8
-50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	t	
+50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	It	
 40842	A Watcher in The Woods	Dallas Lore Sharp		n	
 42170	Summer	Dallas Lore Sharp		nt	
 42444	The Face of the Fields	Dallas Lore Sharp		n	

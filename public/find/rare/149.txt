@@ -11,7 +11,7 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 38143	Encyclopaedia Britannica, 11th Edition, "Grasshopper" to "Greek Language"				5
 43190	Blade-O'-Grass. Golden Grain. and Bread and Cheese and Kisses.	B. L. Farjeon		+	6
 43888	The Blue-Grass Region of Kentucky, and Other Kentucky Articles	James Lane Allen		t	5
-24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s	8
+24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		Is	8
 39229	The Mardi Gras Mystery	H. Bedford-Jones		+e	
 43002	The Church of Grasmere: A History	Mary L. Armitt		h	
 10372	Bunch Grass: A Chronicle of Life on a Cattle Ranch	Horace Annesley Vachell		+	
@@ -82,7 +82,7 @@ lets-read/41095041-c2c4-4156-a54d-406086125d6a	Bauls: Heart’s Song	Let’s Rea
 9580	Anti-Slavery Poems and Songs of Labor and Reform, Complete	John Greenleaf Whittier		o	
 54732	Songs for the Little Ones at Home			+co	20
 39334	Blazing the Way; Or, True Stories, Songs and Sketches of Puget Sound	Emily Inez Denny		h	
-38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov	
+38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fIov	
 45277	Studies in Folk-Song and Popular Poetry	Alfred M. Williams		fov	
 40048	The Newcastle Song Book; or, Tyne-Side Songster			+ou	
 42612	The Mother's Nursery Songs	Thomas Hastings		cjo	8

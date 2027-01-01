@@ -14,7 +14,7 @@
 40027	The Scarecrow, and Other Stories	G. Ranger Wormser		+wy	
 66849	Captain Bill McDonald, Texas Ranger: A Story of Frontier Reform	Albert Bigelow Paine		bh	
 55257	At Close Range	Francis Hopkinson Smith			
-24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s	8
+24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		Is	8
 40038	The Lone Ranger Rides	Fran Striker		+!a	
 45582	Jack Ranger's Gun Club; Or, From Schoolroom to Camp and Trail	Clarence Young		+ac	
 65131	I rang med husets katt	Astrid Väring	sv	!	
@@ -341,11 +341,11 @@
 48836	Across the Reef: The Marine Assault of Tarawa	Joseph H. Alexander		!hz	8
 61083	The Assault on Mount Everest, 1922	C. G. Bruce		!aht	4
 18751	A text-book of assaying: for the use of those connected with mines.	C. Beringer and J. J. Beringer		s	2
-15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		nst	2
+15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith		Inst	2
 53023	The History of the Assassins, Derived from Oriental Sources	Joseph Hammer-Purgstall		h	
 42855	Assassination of Lincoln: a History of the Great Conspiracy	T. M. Harris		hz	
 46313	Jones of the 64th: A Tale of the Battles of Assaye and Laswaree	F. S. Brereton		!ah	
-53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		ht	3
+53670	A Sketch of Assam: With some account of the Hill Tribes	John Butler		hIt	3
 53273	Famous Assassinations of History from Philip of Macedon, 336 B. C., to Alexander of Servia, A. D. 1903	Francis Johnson		h	10
 32533	The Crime of the Century; Or, The Assassination of Dr. Patrick Henry Cronin	Henry M. Hunt		eh	4
 58740	Complete Life of William McKinley and Story of His Assassination	Marshall Everett		bh	5

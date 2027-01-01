@@ -20,7 +20,7 @@ lets-read/73aaafa6-d6b6-44e4-8e89-5e1f304b637a	Grasshopper Speaks Up	Let’s Rea
 33636	Stand Up, Ye Dead	Norman Maclean		hr	
 55793	Tube, Train, Tram, and Car; or, Up-to-date locomotion	Arthur H. Beavan		hs	9
 43379	Hands Up; or, Thirty-Five Years of Detective Life in the Mountains and on the Plains	D. J.‏ ‎ Cook		beh	16
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 45136	He Comes Up Smiling	Charles Sherman		+u	
 56235	Picked up Adrift	James De Mille		+a	
 5977	Bound to Rise; Or, Up the Ladder	Horatio Alger		+	

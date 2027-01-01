@@ -329,7 +329,7 @@ lets-read/ac34d957-64be-4f18-9012-b2de972fcb6c	I Spy!	Let’s Read		+A		https://
 41996	Frank Merriwell's Athletes; Or, The Boys Who Won	Burt L. Standish		+a	
 43141	Jill: A Flower Girl	L. T. Meade		+	
 15149	The Palace Beautiful: A Story for Girls	L. T. Meade		c	
-32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hr	3
+32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hIr	3
 55461	The Book of the V.C.	A. L. Haydon		!hz	
 30786	Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 6 - (G - H - I - J - K - L - M…	Eugène-Emmanuel Viollet-le-Duc	fr	hj	9
 22562	De Werken van William Shakespeare	L. A. J. Burgersdijk	nl	bd	
@@ -464,10 +464,10 @@ lets-read/ac34d957-64be-4f18-9012-b2de972fcb6c	I Spy!	Let’s Read		+A		https://
 68460	Nick Carter Stories No. 121, January 2, 1915: The call of death; or, Nick Carter's clever assistant	Nicholas Carter and Burke Jenkins		+e	
 67615	Nick Carter Stories No. 148, July 10, 1915; The Mark of Cain; or, Nick Carter's Air-line Case	Nicholas Carter and Ralph Boston		+e	
 76695	Racconti di guerra: (Maggio 1915 - Novembre 1916)	Luigi Ambrosini	it	hz	
-66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae	
+66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+aeI	
 59453	A Short List of Scientific Books Published by E. & F. N. Spon, Ltd. September 1915	E. & F. N. Spon			
 66764	Nick Carter Stories No. 140, May 15, 1915: The Melting-Pot	Nicholas Carter and C. C. Waddell		+e	
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 24981	Trapped in 'Black Russia': Letters June-November 1915	Ruth Pierce		+bh	
 65826	The Little Review, January 1915 (Vol. 1, No. 10)			!o	
 70712	Egy haditudósító emlékei: 1914 november - 1915 november	Ferenc Molnár	hu	hz	

@@ -207,7 +207,7 @@ lets-read/d9c7ff37-77af-42aa-93f0-c11e005ec92d	Dolly and Her Little Red Umbrella
 36748	Ruth Fielding Homeward Bound; Or, A Red Cross Worker's Ocean Perils	Alice B. Emerson		+ach	
 67319	The Ghost in the Red Shirt	B. M. Bower		luwy	
 70502	On the red staircase	Mary Imlay Taylor		h	
-36478	The Red Year: A Story of the Indian Mutiny	Louis Tracy		h	
+36478	The Red Year: A Story of the Indian Mutiny	Louis Tracy		hI	
 8137	The Girls of Central High Aiding the Red Cross	Gertrude W. Morrison		+ce	
 23880	A New Name for the Mexican Red Bat	E. Raymond Hall		!s	
 67079	The Red Lodge: A Mystery of Campden Hill	Victor Bridges		+!e	
@@ -405,7 +405,7 @@ lets-read/c0249c32-4334-4462-b2c5-9022b2291564	Tractor Gets Help	Let’s Read		+
 44783	The Seventh Regiment: A Record	George L. Wood		hz	
 56409	Historical record of the Seventeenth Regiment of Light Dragoons;—Lancers	Richard Cannon		hz	
 73516	The Marchioness of Brinvilliers, the poisoner of the seventeenth century: A romance of old Paris	Albert Smith		hl	5
-21312	Glyn Severn's Schooldays	George Manville Fenn		ac	
+21312	Glyn Severn's Schooldays	George Manville Fenn		acI	
 42793	Notes and Queries, Index to Seventh Volume, January-June 1853			+h	
 15214	Sevenoaks: A Story of Today	J. G. Holland			
 76596	Winifred: or, An English maiden in the seventeenth century	Lucy Ellen Guernsey		h	
@@ -456,7 +456,7 @@ lets-read/c0249c32-4334-4462-b2c5-9022b2291564	Tractor Gets Help	Let’s Read		+
 63043	Waldemar Seier: Historiallinen romaani	Bernhard Severin Ingemann	fi	h	
 78199	A trip to California: and several addresses to the Negro farmers' congress of North Carolina	Thomas Sewell Inborden			
 62951	Kotoisilla rannoilla: Runoja	Severi Nuormaa	fi	o	
-25965	Indian Poetry	Edwin Arnold		fov	
+25965	Indian Poetry	Edwin Arnold		fIov	
 57939	The Fall River Tragedy: A History of the Borden Murders	Edwin H. Porter		eh	3
 26901	A History of the Nineteenth Century, Year by Year. Volume 2 (of 3)	Edwin Emerson		!h	
 43574	Carpentry and woodwork	Edwin W. Foster			4

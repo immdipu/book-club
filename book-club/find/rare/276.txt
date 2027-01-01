@@ -246,7 +246,7 @@ lets-read/de035767-2e1a-4930-811e-3b15c709c67f	Mighty Market Woman	Let’s Read	
 12790	The True Woman	Justin D. Fulton		r	
 29628	The Golden Woman: A Story of the Montana Hills	Ridgwell Cullum		+	
 67912	Modern Woman: Her Intentions	Florence Farr		q	
-61272	The Woman in the Bazaar	Alice Perrin		l	
+61272	The Woman in the Bazaar	Alice Perrin		Il	
 74103	A woman's soul	Charles Garvice		+l	
 17359	Arms and the Woman	Harold MacGrath		+l	
 8699	Woman and Her Saviour in Persia	Thomas Laurie		h	
@@ -348,7 +348,7 @@ lets-read/a540fc50-d0bf-4446-9c1e-893bb3ddbbfd	The Writer and Philanthropist: Na
 54088	Narrative of a Voyage to Hudson's Bay in His Majesty's Ship Rosamond	Edward Chappell		ht	
 40962	Prophecies of Robert Nixon, Mother Shipton, and Martha, the Gypsy			fhv	
 74360	Shipbuilding from its beginnings. Vol. 1 (of 3)	E. van Konijnenburg		h	8
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 21749	Man on the Ocean: A Book about Boats and Ships	R. M. Ballantyne		ach	
 49911	My adventures during the late war: A narrative of shipwreck, captivity, escapes from French prisons, and sea…	Donat Henchy O'Brien		abhz	
 47901	Motor Matt's Air Ship; or, The Rival Inventors	Stanley R. Matthews		+a	
@@ -388,7 +388,7 @@ lets-read/a540fc50-d0bf-4446-9c1e-893bb3ddbbfd	The Writer and Philanthropist: Na
 12476	Ships that pass in the night	Beatrice Harraden		+	
 71145	The eternal masculine: Stories of men and boys	Mary Raymond Shipman Andrews		+ay	
 63584	The Nuclear Ship Savannah	United States. Department of Commerce and others		s	
-31910	Memoirs of the Extraordinary Military Career of John Shipp	John Shipp		abhz	
+31910	Memoirs of the Extraordinary Military Career of John Shipp	John Shipp		abhIz	
 35594	The Radio Boys at Ocean Point; Or, The Message that Saved the Ship	Allen Chapman		+ac	
 21470	The Missing Ship: The Log of the "Ouzel" Galley	William Henry Giles Kingston		ah	
 49899	The Death Ship: A Strange Story, Vol. 2 (of 3)	William Clark Russell		ax	
@@ -486,12 +486,12 @@ lets-read/a540fc50-d0bf-4446-9c1e-893bb3ddbbfd	The Writer and Philanthropist: Na
 13201	Evelyn Innes	George Moore			
 53773	Eine deutsche Frau im Innern Deutsch-Ostafrikas	Magdalene Prince	de	bh	4
 73522	The inner life of Abraham Lincoln: Six months at the White House	F. B. Carpenter		bh	
-41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr	
+41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		Iqr	
 73811	American painting and its tradition: as represented by Inness, Wyant, Martin, Homer, La Farge, Whistler…	John C. Van Dyke		hj	8
 52169	The inner house	Walter Besant		+x	
 48057	Ten Tudor Statesmen	Arthur D. Innes		bh	
 16992	On the King's Service: Inward Glimpses of Men at Arms	Innes Logan		hz	
-13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr	
+13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		Iqr	
 15179	The Inner Sisterhood	Douglass Sherley			
 6727	England under the Tudors	Arthur D. Innes		h	
 31383	The Industrial Canal and Inner Harbor of New Orleans	Thomas Ewing Dabney		!h	

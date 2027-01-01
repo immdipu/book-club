@@ -232,7 +232,7 @@ lets-read/62d69dff-60de-42de-906d-853b834b5ca7	Sunkeshi: The Princess with Golde
 54062	Saunders' Books on Pathology, Physiology Histology, Embryology and Bacteriology	W.B. Saunders Company		s	
 73801	My pets: Real happenings in my aviary	Marshall Saunders		bn	5
 56563	Her Sailor: A Love Story	Marshall Saunders		+l	
-68572	My mother India	Dalip Singh Saund		!h	
+68572	My mother India	Dalip Singh Saund		!hI	
 53697	The House of Armour	Marshall Saunders		+	
 19265	Red Saunders' Pets and Other Critters	Henry Wallace Phillips		+uy	
 35787	Plain Mary Smith: A Romance of Red Saunders	Henry Wallace Phillips		+l	
@@ -284,7 +284,7 @@ lets-read/62d69dff-60de-42de-906d-853b834b5ca7	Sunkeshi: The Princess with Golde
 26643	The Work Of Christ: Past, Present and Future	Arno Clemens Gaebelein		+r	
 29557	The Lord of Glory	Arno Clemens Gaebelein		r	
 50538	Viimevuotiset ystävämme	Louisa May Alcott	fi		
-47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a	
+47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	aI	
 53209	Kolme ystävystä I	Maksim Gorky	fi		
 54517	Laelius eli Ystävyydestä	Marcus Tullius Cicero	fi	q	
 49812	Anna ystävämme	L. M. Montgomery	fi	c	

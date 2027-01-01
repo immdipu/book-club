@@ -149,7 +149,7 @@ lets-read/a46382ed-3318-4bb2-b762-c3d8caea0b05	Over the Blue Circle	Let’s Read
 55297	Hazelhurst	Enid Leigh Hunt			
 2521	Lizzie Leigh	Elizabeth Cleghorn Gaskell		+y	
 44806	Portraits of Children of the Mobility	Percival Leigh		u	10
-36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hqr	
+36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hIqr	
 20251	Christmas Comes but Once a Year	John Leighton		u	
 29456	The Comic Latin Grammar: A new and facetious introduction to the Latin tongue	Percival Leigh		u	
 42948	Coaches and Coaching	Leigh Hunt		tu	
@@ -306,7 +306,7 @@ lets-read/a46382ed-3318-4bb2-b762-c3d8caea0b05	Over the Blue Circle	Let’s Read
 53393	Natuurkunde in de Huiskamer: ongeveer 100 proeven met huishoudelijke voorwerpen.	Tom Tit	nl	cs	8
 70437	The eagle's masque	Tom Tit		cou	
 33444	Sulamith: A Romance of Antiquity	A. I. Kuprin		!hl	3
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 71237	Exiles of the sky	Samuel Spewack		+!	
 66001	Ragatz en Pfeffers		nl	hjt	
 56871	Der Pfefferkuchenbäcker und Lebküchler	F. H. Stegmann	de	k	

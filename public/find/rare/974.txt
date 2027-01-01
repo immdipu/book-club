@@ -87,7 +87,7 @@ lets-read/276b5e24-c863-474d-a490-3d36c46fb943	No Pigs Allowed	Let’s Read		+A	
 23590	Alexandre Herculano	Manoel Caldas Cordeiro	pt	b	
 36282	Donald McElroy, Scotch Irishman	Willie Walker Caldwell		h	
 13178	Broken to the Plow	Charles Caldwell Dobie			
-68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+ou	
+68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+Iou	
 33057	O Marquez de Pombal (folheto para poucos)	Manoel Caldas Cordeiro	pt	h	
 15484	The Care and Feeding of Children	L. Emmett Holt			
 25520	The Stock-Feeder's Manual	Charles Alexander Cameron		s	
@@ -155,7 +155,7 @@ lets-read/276b5e24-c863-474d-a490-3d36c46fb943	No Pigs Allowed	Let’s Read		+A	
 29175	Lettre de Defrance à Bion, sur sa réponse aux objections contre l'établissement de la régie intéressée des…	Jean Claude Defrance	fr	hi	
 70053	Capelli biondi: romanzo	Salvatore Farina	it		
 13364	Matthew Arnold's Sohrab and Rustum, and other poems	Matthew Arnold		o	
-56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hj	3
+56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hIj	3
 16455	The Otterbein Hymnal	Edmund S. Lorenz		+jr	
 52071	The book of the otter: A manual for sportsmen and naturalists	Richard Clapham		n	
 6405	John Keble's Parishes: A History of Hursley and Otterbourne	Charlotte M. Yonge		h	5

@@ -1,14 +1,14 @@
 30241	The Person and Work of The Holy Spirit	R. A. Torrey		r	
 23776	The School of Recreation (1684 edition)	R. H.			
 32624	A History of Rome to 565 A. D.	Arthur E. R. Boak		!h	
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 68762	Chinese pottery and porcelain; vol. 2. Ming and Ch'ing Porcelain	R. L. Hobson		hj	9
 22960	Among the Pines; or, South in Secession Time	James R. Gilmore		hz	
 22737	John Gayther's Garden and the Stories Told Therein	Frank R. Stockton		ay	
 53881	Foster's Complete Hoyle: An Encyclopedia of Games	R. F. Foster			5
 26760	Memories of Bethany	John R. Macduff		r	
 24948	Finnish Legends for English Children	R. Eivind		cfv	5
-55593	Travels in Peru and India	Clements R. Markham		hst	4
+55593	Travels in Peru and India	Clements R. Markham		hIst	4
 40336	The Agrarian Problem in the Sixteenth Century	R. H. Tawney		!h	7
 13715	The History of the Fabian Society	Edward R. Pease		h	
 21973	Anecdotes of the Habits and Instinct of Animals	R. Lee		n	
@@ -22,7 +22,7 @@
 21978	An Analysis of the Lever Escapement	H. R. Playtner			
 72988	Religion and ceremonies of the Lenape	M. R. Harrington		!r	2
 9629	Ghost Stories of an Antiquary Part 2: More Ghost Stories	M. R. James		ewy	
-63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hi	
+63132	The Problem of the Rupee, Its Origin and Its Solution	B. R. Ambedkar		hiI	
 20387	A Thin Ghost and Others	M. R. James		ewy	
 43737	A Middle English Vocabulary, Designed for use with Sisam's Fourteenth Century Verse & Prose	J. R. R. Tolkien		+!	
 26597	How to Behave: A Pocket Manual of Republican Etiquette, and Guide to Correct Personal Habits	Samuel R. Wells			
@@ -207,7 +207,7 @@
 51015	Moral Poison in Modern Fiction	R. Brimley Johnson			
 17053	Kate Bonnet: The Romance of a Pirate's Daughter	Frank R. Stockton		al	4
 53719	The Nootka Sound Controversy: A dissertation	William R. Manning		h	
-39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhz	
+39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhIz	
 43281	Cripps, the Carrier: A Woodland Tale	R. D. Blackmore			
 45928	Secrets of the Late Rebellion, Now Revealed for the First Time	Jacob R. Freese		hz	19
 10476	The Vanishing Man: A Detective Romance	R. Austin Freeman		e	
@@ -223,7 +223,7 @@
 17733	The Black Douglas	S. R. Crockett		ahl	
 4336	An Inquiry into the Nature and Progress of Rent, and the Principles by Which It is Regulated	T. R. Malthus		i	
 8140	Lectures of Col. R. G. Ingersoll, Volume I	Robert Green Ingersoll		qr	
-21985	John Nicholson, the Lion of the Punjaub	R. E. Cholmeley		bhz	
+21985	John Nicholson, the Lion of the Punjaub	R. E. Cholmeley		bhIz	
 22317	George Bowring - A Tale Of Cader Idris	R. D. Blackmore		a	
 44605	Man and His Migrations	R. G. Latham			
 52058	Isle of Wight	A. R. Hope Moncrieff		ht	9
@@ -279,7 +279,7 @@
 47179	Motor Matt's Mystery; or, Foiling a Secret Plot	Stanley R. Matthews		+ae	
 48591	Motor Matt's Promise; or, The Wreck of the Hawk	Stanley R. Matthews		+a	
 66305	Machine-Gun Tactics	R. V. K. Applin		!hz	
-18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfv	
+18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfIv	
 59478	The adventures of Dr. Thorndyke (The singing bone)	R. Austin Freeman		ey	
 69499	Anne Hyde, Duchess of York	J. R. Henslowe		bh	3
 39520	The Huguenot: A Tale of the French Protestants. Volumes I-III	G. P. R. James		h	
@@ -371,7 +371,7 @@
 24487	The story of Pocahontas and Captain John Smith	E. Boyd Smith		ahl	9
 47582	The adventures of Captain Mago; or, a Phoenician expedition, B.C. 1000	David-Léon Cahun		ah	5
 3418	Captain Brassbound's Conversion	Bernard Shaw		d	
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 44934	Captives among the Indians: first-hand narratives of Indian wars, customs, tortures, and habits of life in…	Francesco Giuseppe Bressani and others		h	
 21044	The Willoughby Captains	Talbot Baines Reed		+ach	
 47430	Fanny Campbell, The Female Pirate Captain: A Tale of The Revolution	Maturin M. Ballou		ahlz	
@@ -439,7 +439,7 @@
 55946	Captain Billy's Whiz Bang, Vol. 2. No. 16, January, 1921			u	
 62507	The Three Voyages of Captain Cook Round the World. Vol. VI. Being the Second of the Third Voyage	James Cook		ht	2
 34634	A Narrative of the Death of Captain James Cook	David Samwell		h	
-27629	Captain Desmond, V.C.	Maud Diver		+ah	
+27629	Captain Desmond, V.C.	Maud Diver		+ahI	
 46406	Twelve Naval Captains	Molly Elliot Seawell		bhz	
 7790	Captain January	Laura Elizabeth Howe Richards		+c	
 18622	Captain Sam: The Boy Scouts of 1814	George Cary Eggleston		ach	
@@ -493,7 +493,7 @@
 75773	Two years' captivity in German East Africa: being the personal experiences of Surgeon E. C. H., Royal Navy	E. C. H.		!bhz	
 8876	Ma captivité en Abyssinie ...sous l'empereur Théodoros	Henry Blanc	fr	bh	
 9993	Captivating Mary Carstairs	Henry Sydnor Harrison		+u	
-51176	The captivity, sufferings, and escape of James Scurry	James Scurry		bhz	
+51176	The captivity, sufferings, and escape of James Scurry	James Scurry		bhIz	
 72250	The last days of the captain	Kate Wilhelm		+!x	
 39516	A Captain of Industry: Being the Story of a Civilized Man	Upton Sinclair		!	
 62126	Captivating Bible Stories for Young People, Written in Simple Language	Charlotte M. Yonge		+cr	27
@@ -614,7 +614,7 @@
 73154	Hypatia: or, Woman and knowledge	Dora Russell		!hq	
 49025	Hypatia, eli Uusia vihollisia vanhassa hahmossa	Charles Kingsley	fi	h	
 63054	Hypatia	John Toland		bh	
-31166	A India Portugueza	Hypacio de Brion	pt	h	2
+31166	A India Portugueza	Hypacio de Brion	pt	hI	2
 5422	The Masquerader	Katherine Cecil Thurston			
 10496	Red Masquerade: Being the Story of the Lone Wolf's Daughter	Louis Joseph Vance		e	
 23229	For Love of the King: A Burmese Masque	Oscar Wilde		d	

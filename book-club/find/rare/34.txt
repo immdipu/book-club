@@ -91,7 +91,7 @@ lets-read/a46382ed-3318-4bb2-b762-c3d8caea0b05	Over the Blue Circle	Let’s Read
 31485	The Blue Goose	Frank Lewis Nason		+l	
 29594	Red, White, Blue Socks. Part Second	Sarah L. Barrow		ch	
 51160	XXXII Ballades in Blue China [1885]	Andrew Lang		o	
-69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		t	
+69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		It	
 3494	Bluebeard; a musical fantasy	Kate Douglas Smith Wiggin		dfuv	
 40974	Blue-Stocking Hall, (Vol. 1 of 3)	William Pitt Scargill			
 21539	The Blue Envelope	Roy J. Snell		+!ac	
@@ -174,14 +174,14 @@ lets-read/a46382ed-3318-4bb2-b762-c3d8caea0b05	Over the Blue Circle	Let’s Read
 39993	Gardening for Little Girls	Olive Hyde Foster		cn	
 43267	Captured by the Arabs	James H. Foster		+a	
 54859	Organization: How Armies are Formed for War	Hubert Foster		hz	
-14213	Three Months of My Life	J. F. Foster		abt	
+14213	Three Months of My Life	J. F. Foster		abIt	
 16142	The Communist Threat in the Taiwan Area	Dwight D. Eisenhower and John Foster Dulles		!h	
 51552	War Stories for my Grandchildren	John Watson Foster		bhz	
 41104	The amazing Argentine: a new land of enterprise	John Foster Fraser		ht	6
 33407	Bee and Butterfly: A Tale of Two Cousins	Lucy Foster Madison		+c	
 37405	A Maid at King Alfred's Court: A Story for Girls	Lucy Foster Madison		+ach	
 67200	A Gringo in Mañana-Land	Harry L. Foster		tu	4
-8940	An Essay on the Evils of Popular Ignorance	John Foster		q	
+8940	An Essay on the Evils of Popular Ignorance	John Foster		Iq	
 37714	Birket Foster, R.W.S.	H. M. Cundall		bj	4
 43266	Lost in the Wilds of Brazil	James H. Foster		+ac	
 13467	Study of Child Life	Marion Foster Washburne			

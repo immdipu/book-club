@@ -135,7 +135,7 @@ lets-read/fa471916-a830-4fc6-8e5d-720dac948f28	Nilam the Little Healer	Let’s R
 21775	The Best of the World's Classics, Restricted to Prose, Vol. IV (of X)—Great Britain and Ireland II				
 34904	Works of Martin Luther, with Introductions and Notes (Volume II)	Martin Luther		r	
 25751	The Best of the World's Classics, Restricted to Prose, Vol. VIII (of X) - Continental Europe II.				
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		fIrv	
 22849	The History of Tasmania , Volume II	John West		h	
 42909	The Collected Writing of Thomas De Quincey, Vol. II	Thomas De Quincey		bh	
 31509	Obras Completas de Luis de Camões, Tomo II	Luís de Camões	pt	bo	
@@ -178,7 +178,7 @@ lets-read/fa471916-a830-4fc6-8e5d-720dac948f28	Nilam the Little Healer	Let’s R
 20102	The International Monthly Magazine - Volume V - No II			h	
 13601	Expositions of Holy Scripture: Romans Corinthians (To II Corinthians, Chap. V)	Alexander Maclaren		r	
 2985	Mark Twain: A Biography. Volume II, Part 2: 1886-1900	Albert Bigelow Paine		b	
-12782	Œuvres de Napoléon Bonaparte, Tome II.	Emperor of the French Napoleon I	fr	bhz	
+12782	Œuvres de Napoléon Bonaparte, Tome II.	Napoleon I	fr	bhz	
 49168	Essais de Montaigne (self-édition) - Volume II	Michel de Montaigne	fr	q	
 39711	Constitutional History of England, Henry VII to George II. Volume 1 of 3	Henry Hallam		h	
 37729	A Discourse Presented to the Most Serene Don Cosimo II., Great Duke of Tuscany, Concerning the Natation of…	Galileo Galilei		s	
@@ -195,7 +195,7 @@ lets-read/fa471916-a830-4fc6-8e5d-720dac948f28	Nilam the Little Healer	Let’s R
 36549	A Plain Introduction to the Criticism of the New Testament, Vol. II.	Frederick Henry Ambrose Scrivener		r	
 60032	Miti, leggende e superstizioni del Medio Evo, vol. II	Arturo Graf	it	fhv	
 70914	Caroline the Illustrious, vol. 2 (of 2): Queen-Consort of George II. and sometime Queen-Regent; a study of her…	W. H. Wilkins		bh	5
-16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		h	
+16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		hI	
 40612	Harper's New Monthly Magazine, No. VII, December 1850, Vol. II				3
 36520	The Descent of Man and Selection in Relation to Sex, Vol. II (1st Edition)	Charles Darwin		s	4
 53353	Life of Joseph Brant—Thayendanegea (Vol. II)	William L. Stone		bhz	
@@ -309,7 +309,6 @@ lets-read/fa471916-a830-4fc6-8e5d-720dac948f28	Nilam the Little Healer	Let’s R
 16864	Notes of a Twenty-Five Years' Service in the Hudson's Bay Territory. Volume II.	John McLean		ht	
 44617	Mémoires de Luther écrits par lui-même, Tome II	Jules Michelet and Martin Luther	fr	bh	
 12548	The Secret Memoirs of the Courts of Europe: William II, Germany; Francis Joseph, Austria-Hungary, Volume I…	Fontenoy		bh	
-72368	Jnâna Yoga, Part II: Seven Lectures	Swami Vivekananda		qr	
 10702	The History of Rome, Book II	Theodor Mommsen		h	
 24962	Aventures extraordinaires d'un savant russe; II. Le Soleil et les petites planètes	Georges Le Faure and H. de Graffigny	fr	aux	16
 26067	The Life of Thomas, Lord Cochrane, Tenth Earl of Dundonald, Vol. II	Thomas Barnes Cochrane Dundonald and H. R. Fox Bourne		bhz	
@@ -398,7 +397,7 @@ lets-read/fa471916-a830-4fc6-8e5d-720dac948f28	Nilam the Little Healer	Let’s R
 22826	Chronica de El-Rey D. Affonso II	Rui de Pina	pt	h	
 47877	Kurjat II: Cosette	Victor Hugo	fi	h	
 50856	Charles Tyrrell; or, The Bitter Blood. Volumes I and II	G. P. R. James			
-48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hl	
+48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hIl	
 8414	Freedom Talks No. II	Julia Seton		r	
 3793	Joseph II. and His Court: An Historical Novel	L. Mühlbach		+h	
 64206	La civiltà del secolo del Rinascimento in Italia, Volume II	Jacob Burckhardt	it	h	
@@ -412,6 +411,7 @@ lets-read/fa471916-a830-4fc6-8e5d-720dac948f28	Nilam the Little Healer	Let’s R
 51382	The National Geographic Magazine, Vol. II., No. 2, May, 1890			s	
 53872	Bragelonnen varakreivi eli Muskettisoturien viimeiset urotyöt II (2)	Alexandre Dumas and Auguste Maquet	fi	h	
 18922	Les mystères de Paris, Tome II	Eugène Sue	fr	+e	
+47277	Gli eretici d'Italia, vol. II	Cesare Cantù	it	h	
 77429	Henry II	L. F. Salzman		!	6
 21562	The Gulf and Inland Waters	A. T. Mahan		hz	4
 9943	Journal of an Expedition into the Interior of Tropical Australia, in Search of a Route from Sydney to the Gulf…	T. L. Mitchell		ht	
@@ -513,7 +513,7 @@ lets-read/fa471916-a830-4fc6-8e5d-720dac948f28	Nilam the Little Healer	Let’s R
 46231	Der brennende Dornbusch; Mörder: Hoffnung der Frauen	Oskar Kokoschka	de	+!d	
 42670	Hanna: Gebet- und Andachtsbuch für israelitische Frauen und Mädchen	Jacob Freund	de	r	
 73962	Die Buben der Frau Opterberg: Roman	Rudolf Herzog	de	+a	
-33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hz	
+33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hIz	
 45352	Fräulein Doktor: Roman	Fr. Lehne	de	+!	
 34364	Le moulin du Frau	Eugène Le Roy	fr		
 54677	Jockele und seine Frau	Max Geissler	de	+	

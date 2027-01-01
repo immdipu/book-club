@@ -9,27 +9,27 @@ lets-read/b2b6edcc-df44-4d22-9b9e-0e8d89d964d0	Help Each Other	Let’s Read		+A	
 92	Tarzan and the Jewels of Opar	Edgar Rice Burroughs		a	
 85	The Beasts of Tarzan	Edgar Rice Burroughs		ax	
 46196	Cuentos Clásicos del Norte, Primera Serie	Edgar Allan Poe	es	wy	
-35690	Omens and Superstitions of Southern India	Edgar Thurston		fv	
+35690	Omens and Superstitions of Southern India	Edgar Thurston		fIv	
 25038	Tam o' the Scoots	Edgar Wallace		+ahz	
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		I	3
 24929	The Green Rust	Edgar Wallace		+e	
 50852	The Bells, and Other Poems	Edgar Allan Poe		o	14
 71511	The London pleasure gardens of the eighteenth century	Warwick William Wroth and Arthur Edgar Wroth		h	6
 24767	Jack O' Judgment	Edgar Wallace		+e	
 26176	The Secret House	Edgar Wallace		+e	
 96	The Monster Men	Edgar Rice Burroughs		ax	
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		hI	3
 26671	The Boy Crusaders: A Story of the Days of Louis IX.	John G. Edgar		ah	
 14082	Le Corbeau = The Raven	Edgar Allan Poe		ow	
-42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston			3
+42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston		I	3
 2020	Tarzan the Terrible	Edgar Rice Burroughs		ax	
-42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h	3
-42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h	3
-42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston			3
+42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		hI	3
+42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		hI	3
+42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston		I	3
 331	The Mucker	Edgar Rice Burroughs		ae	
 42707	A Source Book for Mediæval History	Oliver J. Thatcher and Edgar Holmes McNeal		h	
 26048	Some Reminiscences of old Victoria	Edgar Fawcett		bh	
-42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		h	2
+42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		hI	2
 605	Pellucidar	Edgar Rice Burroughs		ax	
 24920	The Book of All-Power	Edgar Wallace		+a	
 1401	Tarzan the Untamed	Edgar Rice Burroughs		a	
@@ -247,7 +247,7 @@ lets-read/b2b6edcc-df44-4d22-9b9e-0e8d89d964d0	Help Each Other	Let’s Read		+A	
 51285	With Cavalry in 1915	Frederic Coleman		hz	
 29608	Personal Recollections of a Cavalryman	James Harvey Kidd		bhz	
 19507	Lanier of the Cavalry; or, A Week's Arrest	Charles King		a	
-56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhz	
+56853	Journal of a Cavalry Officer; Including the Memorable Sikh Campaign of 1845-1846	W. W. W. Humbley		bhIz	
 75872	Journal of the Waterloo campaign, vol. 1 (of 2): kept throughout the campaign of 1815	Cavalié Mercer		bhz	
 12259	Memoirs of a Cavalier	Daniel Defoe		ahz	
 53240	Mother Goose's Teddy Bears	Frederick L. Cavally		!co	11

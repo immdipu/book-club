@@ -8,7 +8,7 @@
 6417	A Political and Social History of Modern Europe V.1.	Carlton J. H. Hayes		!h	
 3338	Sir Humphrey Gilbert's Voyage to Newfoundland	Edward Hayes		hz	
 24971	Travels in the Far East	Ellen Mary Hayes Peck		t	5
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
 13021	A Compilation of the Messages and Papers of the Presidents. Volume 7, part 2: Rutherford B. Hayes			bh	
 46045	The Boy Allies on the North Sea Patrol	Clair W. Hayes		+ac	
 14626	The Boy Allies with the Victorious Fleets; Or, The Fall of the German Navy	Clair W. Hayes		+ah	

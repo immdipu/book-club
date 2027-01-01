@@ -133,7 +133,7 @@ lets-read/ee35f96f-8ff0-4542-bb9c-eefa3c75f776	Cricket at the Zoo	Let’s Read		
 69324	L'anima, la natura e la saggezza	Ralph Waldo Emerson	it	q	
 70068	Good housing that pays	Fullerton L. Waldo		h	5
 54930	Little Snap the Postboy; Or, Working for Uncle Sam	George Waldo Browne		+ac	
-76150	Indiában	Waldemar Bonsels	hu	t	
+76150	Indiában	Waldemar Bonsels	hu	It	
 32052	Grenfell: Knight-Errant of the North	Fullerton L. Waldo		+abh	
 32015	A Historic Sketch, Lest We Forget Company "E," 26th Ohio Infantry in the War for the Union, 1861-65	Walden Kelly		bhz	
 47202	Blut: Eine Erzählung	Waldemar Bonsels	de		
@@ -147,7 +147,7 @@ lets-read/ee35f96f-8ff0-4542-bb9c-eefa3c75f776	Cricket at the Zoo	Let’s Read		
 65973	Das Weserbergland und der Teutoburger Wald	Oswald Reissert	de	!hnt	14
 76296	Ralph Waldo Emerson, philosopher and seer: an estimate of his character and genius in prose and verse	Amos Bronson Alcott		b	
 32116	When the Cock Crows	Waldron Baily		a	
-24377	Indienfahrt	Waldemar Bonsels	de	t	
+24377	Indienfahrt	Waldemar Bonsels	de	It	
 38650	Wartalun: Der Niedergang eines Geschlechts	Waldemar Bonsels	de		
 48307	Genom Canada: Reseskildringar från 1904	P. Waldenström	sv	t	10
 73590	Rahab	Waldo David Frank		+!	
@@ -614,7 +614,7 @@ lets-read/ee35f96f-8ff0-4542-bb9c-eefa3c75f776	Cricket at the Zoo	Let’s Read		
 6631	The Sculpture and Mural Decorations of the Exposition	Stella G. S. Perry		j	
 18438	Explanation of Catholic morals: a concise, reasoned, and popular exposition of Catholic morals	John H. Stapleton		qr	
 39788	The Expositor's Bible: The Epistle to the Philippians	Robert Rainy		r	
-65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!p	
+65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!Ip	
 76507	The exposition of 1851: or, Views of the industry, the science, and the government, of England	Charles Babbage		hi	
 8397	Expositions of Holy Scripture: the Acts	Alexander Maclaren		r	
 32968	The Expositor's Bible: The Epistle to the Hebrews	Thomas Charles Edwards		r	

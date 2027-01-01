@@ -7,7 +7,7 @@ lets-read/85fdb1dc-300e-42e6-b0cc-bfd682b80408	A Quest to Find the Sun	Let’s R
 65868	The Story of the Sun: New York, 1833-1918	Frank Michael O'Brien		h	11
 2816	The City of the Sun	Tommaso Campanella		q	
 44764	California: The Land of the Sun	Mary Austin		fhntv	3
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
 39356	The Political Doctrines of Sun Yat-sen: An Exposition of the San Min Chu I	Paul Myron Anthony Linebarger		!h	
 45188	The International Development of China	Yat-sen Sun		hi	3
 26516	The Log of the Sun: A Chronicle of Nature's Year	William Beebe		!n	
@@ -31,7 +31,7 @@ lets-read/85fdb1dc-300e-42e6-b0cc-bfd682b80408	A Quest to Find the Sun	Let’s R
 58455	Sicily in Shadow and in Sun: The Earthquake and the American Relief Work	Maud Howe Elliott		h	22
 53988	The Bride of the Sun	Gaston Leroux		+a	
 77004	The story of the sun, moon, and stars	Agnes Giberne		s	10
-68641	The descent of the sun: A cycle of birth			fvx	
+68641	The descent of the sun: A cycle of birth			fIvx	
 18774	The Sun of Quebec: A Story of a Great Crisis	Joseph A. Altsheler		+ah	
 23262	Chasing the Sun	R. M. Ballantyne		a	
 26966	A place in the sun	Stephen Marlowe		+!ax	
@@ -80,7 +80,7 @@ lets-read/c8547db6-db05-44df-a9b1-fc60a66c77cd	The Khutrukke Money Bank	Let’s 
 61522	The £1,000,000 bank-note, and other new stories	Mark Twain		uy	
 35120	Readings in Money and Banking	Chester Arthur Phillips		!i	
 57819	Other People's Money, and How the Bankers Use It	Louis Dembitz Brandeis		hi	
-17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+	
+17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+I	
 43539	Immortal Songs of Camp and Field	Louis Albert Banks		hj	5
 17374	Bank of the Manhattan Company, Chartered 1799: A Progressive Commercial Bank			hi	
 44415	Robber and hero: the story of the raid on the First National Bank of Northfield, Minnesota, by the…	George Huntington		hz	
@@ -103,7 +103,7 @@ lets-read/c8547db6-db05-44df-a9b1-fc60a66c77cd	The Khutrukke Money Bank	Let’s 
 34187	A New Banking System	Lysander Spooner		i	
 62236	Jesse James' Bold Stroke; Or, The Double Bank Robbery	William) Ward		+ah	
 31602	A Canadian Bankclerk	Jack Preston		+	
-31399	Banked Fires	E. W. Savi		+	
+31399	Banked Fires	E. W. Savi		+I	
 33650	New West Indian Spiders	Nathan Banks		ns	
 75978	An Armenian princess: A tale of Anatolian peasant life	Edgar James Banks		h	
 61770	Dorymates: A Tale of the Fishing Banks	Kirk Munroe		ac	3
@@ -201,7 +201,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 21442	Your plants: Plain and practical directions for the treatment of tender and hardy plants in the house and in…	James Sheehan		n	
 48539	A system of pyrotechny: Comprehending the theory and practice, with the application of chemistry; designed for…	James Cutbush		hsz	
 28708	Practical Education, Volume I	Maria Edgeworth and Richard Lovell Edgeworth			
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
 74563	A new, practical and easy method of learning the Portuguese language	F. Ahn			
 41938	Principles and Practice of Fur Dressing and Fur Dyeing	William E. Austin		s	
 35646	Hand-Book of Practical Cookery, for Ladies and Professional Cooks	Pierre Blot		k	
@@ -283,7 +283,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 43895	An Old Coachman's Chatter, with Some Practical Remarks on Driving	Edward Corbett		ht	
 28709	Practical Education, Volume II	Maria Edgeworth and Richard Lovell Edgeworth			
 75696	The practice of osteopathy	Carl Philip McConnell and Charles Clayton Teall			
-13300	The Doctrine and Practice of Yoga	A. P. Mukerji		qr	
+13300	The Doctrine and Practice of Yoga	A. P. Mukerji		Iqr	
 20608	How to Get on in the World: A Ladder to Practical Success	A. R. Calhoun			
 72843	Carrying out the city plan: The practical application of American law in the execution of city plans	Flavel Shurtleff		!j	
 78164	The practical housewife: A complete encyclopædia of domestic economy and family medical guide	Robert Kemp Philp			
@@ -444,7 +444,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 59699	History of the U.S.S. Leviathan, cruiser and transport forces, United States Atlantic fleet	U.S.S. Leviathan History Committee		hz	2
 68282	Butchering and curing meats in China	Carl Oscar Levine		ks	2
 40610	Notes on the Book of Leviticus	Charles Henry Mackintosh		r	
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 39584	"Prison Life in Andersonville"	John Levi Maile		bhz	
 34825	She Buildeth Her House	Will Levington Comfort		+l	
 34440	A Jewish Chaplain in France	Lee J. Levinger		!bhrz	
@@ -453,7 +453,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 11655	Fate Knocks at the Door: A Novel	Will Levington Comfort		+	
 6351	Red Fleece	Will Levington Comfort		+h	
 70695	Bakst: The story of Leon Bakst's life	André Levinson		bj	33
-19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+a	
+19970	Son of Power	Will Levington Comfort and Zamin Ki Dost		+aI	
 73221	Anti-Semitism in the United States: Its history and causes	Lee J. Levinger		!h	
 69035	The Public Square	Will Levington Comfort		+	
 73334	Routledge rides alone	Will Levington Comfort		+	
@@ -475,7 +475,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 62747	Two American Boys in the War Zone	Levi Worthington Green		a	
 64688	A barátfalvi lévita; Ujabb elbeszélések	Mór Jókai	hu	h	
 77849	Onnellinen mies: Kertomus	Poul Levin	fi	!	
-77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr		
+77993	Dans l'Inde (de Ceylan au Népal)	Désirée Sylvain-Lévi	fr	I	
 58147	Visits to Fields of Battle, in England, of the Fifteenth Century	Richard Brooke		h	2
 5164	The Beetle: A Mystery	Richard Marsh		+ew	
 23747	Destruction and Reconstruction:	Richard Taylor		bhz	
@@ -503,7 +503,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 25536	History of the English People, Volume VIII	John Richard Green		h	11
 59584	Ultima Thule; or, A Summer in Iceland. vol. 1/2	Richard Francis Burton		t	9
 25144	A Voyage with Captain Dynamite	Charles Edward Rich		+a	
-46803	Diary of Richard Cocks, Volume 1	Richard Cocks		bh	
+46803	Diary of Richard Cocks, Volume 1	Richard Cocks		bhI	
 25299	Wood Magic: A Fable	Richard Jefferies		c	
 53373	A Manual of Historic Ornament	Richard Glazier		hj	27
 40958	The Seaman's Friend	Richard Henry Dana			
@@ -576,7 +576,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 54578	The Life of Captain Sir Richard F. Burton, volume 1 (of 2)	Isabel Burton		b	2
 55922	Richard Steele	Richard Steele		du	
 43336	The Pig Brother, and Other Fables and Stories	Laura Elizabeth Howe Richards		+cy	
-48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy	7
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fIvwy	7
 64616	Riches and Poverty (1910)	L. G. Chiozza Money		hi	
 62493	The Close of the Middle Ages, 1272-1494, 3rd Ed.	Richard Lodge		h	6
 7030	Field and Hedgerow: Being the Last Essays of Richard Jefferies	Richard Jefferies		n	
@@ -598,7 +598,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 12180	Clarissa Harlowe; or the history of a young lady — Volume 8	Samuel Richardson			
 4452	The Adventures of Harry Richmond — Complete	George Meredith		+	
 5373	Richard Carvel — Complete	Winston Churchill		+h	
-14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh	
+14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bhI	
 31645	The Tatler, Volume 3	Richard Steele and Joseph Addison		u	
 405	Adventures and Letters of Richard Harding Davis	Richard Harding Davis		b	
 4412	The Ordeal of Richard Feverel — Complete	George Meredith		+	
@@ -707,7 +707,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 46119	The Valkyries	E. F. Benson and Richard Wagner		+fv	
 49265	The Sisters of Lady Jane Grey and Their Wicked Grandfather	Richard Davey		h	
 53900	Historical Record of the Seventh, or the Queen's Own Regiment of Hussars	Richard Cannon		hz	
-48012	Diary of Richard Cocks, Volume 2	Richard Cocks		bh	
+48012	Diary of Richard Cocks, Volume 2	Richard Cocks		bhI	
 53916	Ireland under the Stuarts and During the Interregnum, Vol. 2 (of 3), 1642-1660	Richard Bagwell		hz	
 3727	Maurice Guest	Henry Handel Richardson		l	
 11144	Somewhere in France	Richard Harding Davis		+eh	
@@ -741,7 +741,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 55087	Historical Record of the Forty-sixth or South Devonshire Regiment of Foot	Richard Cannon		hz	
 44379	A History of Mourning	Richard Davey		h	4
 12667	Travels of Richard and John Lander into the interior of Africa, for the discovery of the course and…	Robert Huish		ht	
-53278	Lord Lawrence	Richard Carnac Temple		bh	
+53278	Lord Lawrence	Richard Carnac Temple		bhI	
 3050	Notes of a War Correspondent	Richard Harding Davis		hz	2
 3318	Days with Sir Roger De Coverley	Joseph Addison and Richard Steele			
 42391	Our national forests: a short popular account of the work of the United States Forest service on the national…	Richard H. D. Boerker		!hn	3
@@ -751,7 +751,7 @@ lets-read/49ae1a04-2c25-447f-8de9-ccef7a5b9f8a	Prach and Sathae	Let’s Read		+A
 43435	Shakespeare as a Dramatic Artist	Richard G. Moulton		d	
 45611	Holinshed's Chronicles, vol. 3 of 6, slice 6 of 9: England, 1483-1485, Richard III	Raphael Holinshed		h	
 46982	Richard Wagner and His Poetical Work, from "Rienzi" to "Parsifal"	Judith Gautier		bhj	
-5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+a	
+5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+aI	
 52706	About Paris	Richard Harding Davis		tu	
 56293	Historical Record of the Tenth, or the North Lincolnshire, Regiment of Foot,	Richard Cannon		hz	
 4234	Correspondence of Wagner and Liszt — Volume 2	Richard Wagner and Franz Liszt		bj	

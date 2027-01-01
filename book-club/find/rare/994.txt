@@ -127,7 +127,7 @@ lets-read/881b195b-f692-49a8-a294-9361e0b3d35d	Friends from Another World	Let’
 50080	Motor Matt Makes Good; or, Another Victory For the Motor Boys	Stanley R. Matthews		+a	
 35047	Little Robins' Love One to Another	Madeline Leslie		cl	
 19892	The Silver Crown: Another Book of Fables	Laura Elizabeth Howe Richards		+fvy	
-66471	Like Another Helen	Sydney C. Grier		h	
+66471	Like Another Helen	Sydney C. Grier		hI	
 76807	Another year with Denise and Ned Toodles	Gabrielle E. Jackson		c	
 33171	One Day & Another: A Lyrical Eclogue	Madison Julius Cawein		+o	
 29711	Another Sheaf	John Galsworthy		h	
@@ -480,7 +480,7 @@ lets-read/300a341f-b5d5-4f6a-ad8b-044ac0c87910	The Girl Who Could Not Stop Laugh
 61084	The Standard Manual for Baptist Churches	Edward T. Hiscox		r	
 50357	Origin of the 'Reorganized' Church and the Question of Succession	Joseph Fielding Smith		!h	
 31234	A History of the English Church in New Zealand	Henry Thomas Purchas		h	3
-38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		y	2
+38881	In Kali's Country: Tales from Sunny India	Emily Churchill Thompson Sheets		Iy	2
 1902	The Old Peabody Pew: A Christmas Romance of a Country Church	Kate Douglas Smith Wiggin		l	
 42895	Arius the Libyan: A Romance of the Primitive Church	Nathan C. Kouns		hr	
 13069	The Minister and the Boy: A Handbook for Churchmen Engaged in Boys' Work	Allan Hoben		r	

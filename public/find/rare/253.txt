@@ -23,7 +23,7 @@
 69461	Rondah; or, thirty-three years in a star	Florence Carpenter Dieudonné		+x	
 77973	Les dieux de la tribu	Émile Zavie	fr		
 78284	L'évolution religieuse de l'Espagne au XVIe siècle	Jane Dieulafoy	fr		
-50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	t	
+50996	Verso la cuna del mondo: Lettere dall'India	Guido Gozzano	it	It	
 50169	Hermia Suydam	Gertrude Franklin Horn Atherton		+	
 33313	British Committees, Commissions, and Councils of Trade and Plantations, 1622-1675	Charles McLean Andrews		h	
 38762	How We Are Fed: A Geographical Reader	James Franklin Chamberlain		+cs	2

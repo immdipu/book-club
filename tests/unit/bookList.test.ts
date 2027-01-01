@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { it } from 'node:test';
 import { BookList, popularCount } from '../../src/find/bookList.ts';
+import { philosophy } from '../../src/find/philosophy.ts';
 import { distance, fold, keyWords, soundOf } from '../../src/find/words.ts';
 
 const rows = [
@@ -92,7 +93,7 @@ it('reads what is known about a book', () => {
 it('needs only small files to find a rare book', () => {
   const read = (name: string) =>
     readFileSync(join(import.meta.dirname, '../../public/find', name), 'utf8');
-  assert.equal(read('popular.txt').split('\n').length, popularCount);
+  assert.ok(read('popular.txt').split('\n').length >= popularCount);
 
   const title = 'The Adventures of Harry Richmond — Complete';
   assert.ok(!read('popular.txt').includes(title));
@@ -105,4 +106,18 @@ it('needs only small files to find a rare book', () => {
   // The book is in more than one of the files, but only once in the results.
   assert.equal(found.filter((name) => name === title).length, 1);
   assert.deepEqual(keyWords('He'), ['he']);
+});
+
+it('has all the philosophy books, and only free ones', () => {
+  const file = join(import.meta.dirname, '../../public/find/popular.txt');
+  const list = new BookList();
+  list.add(readFileSync(file, 'utf8'), 0);
+  for (const { name, books } of philosophy) {
+    const shown = list.pick(books);
+    assert.equal(shown.length, books.length, name);
+    for (const book of shown) {
+      assert.equal(book.language, '', book.title);
+      assert.equal(book.isFreeInUsaOnly, false, book.title);
+    }
+  }
 });

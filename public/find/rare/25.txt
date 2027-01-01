@@ -5,7 +5,7 @@
 26235	The Mistress of Shenstone	Florence L. Barclay		+l	
 22407	The adventures of Piang, the Moro jungle boy: a book for young and old	Florence Partello Stuart		!ac	
 70433	The floral symbolism of the great masters	Elizabeth Haig		hjr	5
-6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fv	
+6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fIv	
 63678	Travels Through North and South Carolina, Georgia, East and West Florida, the Cherokee Country, the Extensive…	William Bartram		hnt	2
 56200	Queen Anna's New World of Words; or, Dictionarie of the Italian and English Tongues	John Florio			2
 49732	Florence Nightingale to Her Nurses	Florence Nightingale			
@@ -31,7 +31,7 @@
 40644	The Life of Johannes Brahms (Vol 2 of 2)	Florence May		bhj	
 42066	The Young Marooners on the Florida Coast	F. R. Goulding		ac	
 48828	Cunnie Rabbit, Mr. Spider and the Other Beef: West African Folk Tales	Florence M. Cronise and Henry W. Ward		fv	2
-40045	Voices in the Night	Flora Annie Webster Steel			
+40045	Voices in the Night	Flora Annie Webster Steel		I	
 26477	Observations on the Florid Song; Or, Sentiments on the Ancient and Modern Singers	Pier Francesco Tosi		j	
 34997	A Narrative of the expedition of Hernando de Soto into Florida published at Evora in 1557	Knight of Elvas		hz	
 1308	A Florentine Tragedy; La Sainte Courtisane	Oscar Wilde		+d	
@@ -39,10 +39,10 @@
 44276	The Toilet of Flora	Pierre-Joseph Buc'hoz			
 4796	Jack Tier; Or, The Florida Reef	James Fenimore Cooper		a	
 3659	The Rosary	Florence L. Barclay		+l	
-40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		h	
+40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		hI	
 42216	On the History of Gunter's Scale and the Slide Rule During the Seventeenth Century	Florian Cajori		hm	
 43898	Florence Nightingale, the Angel of the Crimea: A Story for Young People	Laura Elizabeth Howe Richards		bchz	
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
 52877	Subsidiary Notes as to the Introduction of Female Nursing into Military Hospitals in Peace and War	Florence Nightingale		hz	
 72732	The life of Florence Nightingale	Sarah A. Tooley		bh	6
 17408	The Florentine Painters of the Renaissance	Bernard Berenson		!hj	
@@ -83,7 +83,7 @@
 50698	My Uncle Florimond	Henry Harland		+	2
 24485	A floral fantasy in an old English garden	Walter Crane		fov	3
 20260	Daybreak: A Story for Girls	Florence Alice Sitwell		c	
-40136	The Mercy of the Lord	Flora Annie Webster Steel		h	
+40136	The Mercy of the Lord	Flora Annie Webster Steel		hI	
 7227	Mornings in Florence	John Ruskin		jt	
 18487	Food Remedies: Facts About Foods And Their Medicinal Uses	Florence Daniel			
 41316	The Exiles of Florida	Joshua R. Giddings		hqz	2
@@ -93,10 +93,10 @@
 54116	Castle Blair: A Story of Youthful Days	Flora L. Shaw		+c	
 49846	Florizel's Folly	John Ashton		h	2
 44337	The Lily and the Totem; or, The Huguenots in Florida	William Gilmore Simms		h	
-40142	Miss Stuart's Legacy	Flora Annie Webster Steel			
+40142	Miss Stuart's Legacy	Flora Annie Webster Steel		I	
 49831	Two Pilgrims' Progress; from fair Florence, to the eternal city of Rome	Joseph Pennell and Elizabeth Robins Pennell		at	4
-39832	In the Permanent Way	Flora Annie Webster Steel			
-18307	The Adventures of Akbar	Flora Annie Webster Steel		ach	
+39832	In the Permanent Way	Flora Annie Webster Steel		I	
+18307	The Adventures of Akbar	Flora Annie Webster Steel		achI	
 46230	Our Little Austrian Cousin	Florence Emma Voigt Mendel		ac	
 18140	An Alabaster Box	Mary Eleanor Wilkins Freeman and Florence Morse Kingsley		+	
 54523	Tor, a Street Boy of Jerusalem	Florence Morse Kingsley		+h	
@@ -118,10 +118,10 @@
 42799	The Gay Gnani of Gingalee; or, Discords of Devolution	Florence Huntley		u	
 53130	A Guide-Book of Florida and the South for Tourists, Invalids and Emigrants	Daniel G. Brinton		t	
 24554	Down South; or, Yacht Adventure in Florida	Oliver Optic		ac	
-39794	King-Errant	Flora Annie Webster Steel		h	
+39794	King-Errant	Flora Annie Webster Steel		hI	
 19155	The Seminole Indians of Florida	Clay MacCauley		h	
 4393	Wakulla: a story of adventure in Florida	Kirk Munroe		a	
-39991	The Hosts of the Lord	Flora Annie Webster Steel		h	
+39991	The Hosts of the Lord	Flora Annie Webster Steel		hI	
 55222	Misunderstood	Florence Montgomery		c	
 72903	Songs of Ukraina, with Ruthenian poems	Florence Randal Livesay		+fov	
 13906	Conception Control and Its Effects on the Individual and the Nation	Florence Elizabeth Barrett		q	
@@ -130,19 +130,19 @@
 52653	Sanitary Statistics of Native Colonial Schools and Hospitals	Florence Nightingale		h	
 33013	European Fungus Flora: Agaricaceae	George Massee		s	
 74935	Lessons from the life of Florence Nightingale	Charlotte A. Aikens		bhz	
-39795	In the Guardianship of God	Flora Annie Webster Steel			
+39795	In the Guardianship of God	Flora Annie Webster Steel		I	
 72543	What America did: A record of achievement in the prosecution of the war	Florence Finch Kelly		hz	5
 37711	Astronomical Lore in Chaucer	Florence M. Grimm		ho	
 55190	Florida and the Game Water-Birds of the Atlantic Coast and the Lakes of the United States	Robert Barnwell Roosevelt		ant	
-39821	From the Five Rivers	Flora Annie Webster Steel			
+39821	From the Five Rivers	Flora Annie Webster Steel		I	
 46686	A Ride on Horseback to Florence Through France and Switzerland. Vol. 2 of 2	Augusta Macgregor Holmes		t	
 18430	Our Elizabeth: A Humour Novel	Florence A. Kilpatrick		u	
 43856	The Boy Chums Cruising in Florida Waters	Wilmer M. Ely		+a	
-39987	The Flower of Forgiveness	Flora Annie Webster Steel			
+39987	The Flower of Forgiveness	Flora Annie Webster Steel		I	
 16092	The Wharf by the Docks: A Novel	Florence Warden		+l	
 51228	The Flower-Patch Among the Hills	Flora Klickmann		!bu	
 54970	Everglades wildguide: the natural history of Everglades National Park, Florida	Jean Craighead George		!ns	7
-39985	The Potter's Thumb	Flora Annie Webster Steel			
+39985	The Potter's Thumb	Flora Annie Webster Steel		I	
 52455	Florence on a Certain Night, and Other Poems	Coningsby Dawson		+!o	
 49803	Florida Salads	Frances Barber Harris		k	
 20354	Jack of Both Sides: The Story of a School War	Florence Coombe		+cu	
@@ -173,7 +173,7 @@
 24547	In the Wilds of Florida: A Tale of Warfare and Hunting	William Henry Giles Kingston		ah	2
 48530	Giardino di Ricreatione	John Florio	it	f	
 49814	A correct and authentic narrative of the Indian war in Florida	James Barr		hz	
-39810	A Prince of Dreamers	Flora Annie Webster Steel		+h	
+39810	A Prince of Dreamers	Flora Annie Webster Steel		+hI	
 43401	A Flor De Piel: Frases	Gustavo Sánchez Galarraga	es	q	
 46171	Florida Caverns State Park	Robert O. Vernon		hns	
 75728	Driven to bay, Vol. 3 (of 3)	Florence Marryat		+	
@@ -317,7 +317,7 @@
 17655	Observations of an Orderly	Ward Muir		bhz	
 4326	The Expansion of Europe; The Culmination of Modern History	Ramsay Muir		h	
 53261	We moderns: enigmas and guesses	Edwin Muir		!q	
-16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hqr	
+16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hIqr	
 56130	Letters to a Friend, Written to Mrs. Ezra S. Carr, 1866-1879	John Muir		bn	
 38246	Heroes of Science: Chemists	M. M. Pattison Muir		bhs	
 35184	The Character of the British Empire	Ramsay Muir		h	

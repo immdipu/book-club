@@ -260,7 +260,7 @@ lets-read/c16c0d76-7c03-4f06-a31c-1b82904869fb	The Ok Om Bok Festival	Let’s Re
 55999	Die schöpferische Pause	Fritz Klatt	de	q	
 51818	Kadonnut maailma	Arthur Conan Doyle	fi	ax	
 48416	Jenkkejä maailmalla II	Mark Twain	fi	tu	
-47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	a	
+47325	Kim: Koko maailman pikku ystävä	Rudyard Kipling	fi	aI	
 38924	Kevät-ajoilta: Kuvaelmia lasten maailmasta	Mathilda Roos	fi	c	
 51157	Kristityn vaellus: Tästä maailmasta siihen kun tuleva on	John Bunyan	fi	hr	
 48415	Jenkkejä maailmalla I	Mark Twain	fi	tu	
@@ -268,7 +268,7 @@ lets-read/c16c0d76-7c03-4f06-a31c-1b82904869fb	The Ok Om Bok Festival	Let’s Re
 53313	Maailmankaupunki: Romaani	Upton Sinclair	fi	!	
 51316	Maailman kannel		fi	o	
 70311	Uusia maailmoita vanhojen sijaan	H. G. Wells	fi	!	
-70057	Koti ja maailma	Rabindranath Tagore	fi	!	
+70057	Koti ja maailma	Rabindranath Tagore	fi	!I	
 53050	Tietoja maailman kansoista, heidän tavoista, uskonnoista ja vaiheista	Jaakko Forsman	fi	hr	
 13581	Hellmannin herra; Esimerkin vuoksi; Maailman murjoma	Juhani Aho	fi		
 66020	Maailman sydän	H. Rider Haggard	fi	ah	

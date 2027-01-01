@@ -10,7 +10,7 @@
 10814	Legends, Tales and Poems	Gustavo Adolfo Bécquer		fov	
 16341	Poems by William Cullen Bryant	William Cullen Bryant		o	
 13621	The Poems of Jonathan Swift, D.D., Volume 2	Jonathan Swift		o	
-32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afov	
+32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afIov	
 3168	Poems of the Past and the Present	Thomas Hardy		+o	
 8774	Poems in Two Volumes, Volume 1	William Wordsworth		+o	
 3820	Nathan the Wise; a dramatic poem in five acts	Gotthold Ephraim Lessing		+d	
@@ -114,7 +114,7 @@
 6796	The Poems of Schiller — Third period	Friedrich Schiller		o	
 30282	Early English Alliterative Poems			+or	
 51569	Poema del Otoño y otros poemas	Rubén Darío	es	o	2
-31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fov	
+31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fIov	
 59988	Poems of Nature	Henry David Thoreau		o	
 42850	The Pied Piper of Hamelin, and Other Poems	Robert Browning		+fov	
 46917	The Poem-Book of the Gael			fov	
@@ -156,7 +156,7 @@
 1383	Poems — Volume 3	George Meredith		o	
 9580	Anti-Slavery Poems and Songs of Labor and Reform, Complete	John Greenleaf Whittier		o	
 25807	Poemas	Edgar Allan Poe	es	o	
-19529	Nala and Damayanti and Other Poems	Henry Hart Milman		fov	
+19529	Nala and Damayanti and Other Poems	Henry Hart Milman		fIov	
 49696	The Gods of the North: an epic poem	Adam Oehlenschläger		fov	
 44977	The Complete Poems of Sir John Davies. Volume 1 of 2.	John Davies		o	
 12037	The Wild Knight and Other Poems	G. K. Chesterton		+o	
@@ -375,7 +375,7 @@
 59820	History of the Conquest of Mexico; vol. 2/4	William Hickling Prescott		h	2
 59444	William the Conqueror and the Rule of the Normans	F. M. Stenton		!h	6
 35764	The Chronicle of the Discovery and Conquest of Guinea. Vol. II	Gomes Eannes de Zurara		h	
-53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ah	
+53717	Through the Sikh War: A Tale of the Conquest of the Punjaub	G. A. Henty		ahI	
 56667	A History of Babylon, from the Foundation of the Monarchy to the Persian Conquest	L. W. King		h	7
 3293	Chronicle of the Conquest of Granada, from the mss. of Fray Antonio Agapida	Washington Irving		hz	
 64945	Verdadera historia de los sucesos de la conquista de la Nueva-España (1 de 3)	Bernal Díaz del Castillo	es	bh	
@@ -506,7 +506,7 @@
 63719	The Louvre: Fifty Plates in Colour	Paul G. Konody and Maurice W. Brockwell		!hj	14
 1598	Euthydemus	Plato		q	
 1682	Menexenus	Plato		dhq	
-54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy	
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fIvwy	
 42989	The Plattner Story, and Others	H. G. Wells		xy	
 76861	Eccentricities of genius: memories of famous men and women of the platform and stage	James B. Pond		bh	18
 51213	The Art of Bookbinding: A practical treatise, with plates and diagrams	Joseph William Zaehnsdorf		j	5
@@ -668,7 +668,7 @@
 51420	License to Steal	Louis Newman		ux	
 71724	Obras poeticas de Gregorio de Mattos Guerra - Tomo I: precedidas de vida do poeta pelo licenceado Manuel…	Gregório de Matos	pt	o	
 74502	Storia delle scienze ad uso dei licei scientifici	Corrado Barbagallo	it		
-24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		h	11
+24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		hI	11
 14049	The Pointing Man: A Burmese Mystery	Marjorie Douie		e	
 37819	Parvenze e sembianze	Adolfo Albertazzi	it	h	
 42376	Semblanzas literarias	Armando Palacio Valdés	es		

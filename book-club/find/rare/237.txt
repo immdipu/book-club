@@ -162,7 +162,7 @@ lets-read/e656833a-587d-4bb9-841e-c36fded011df	It's All the Cat's Fault!	Let’s
 4504	Aus der Chronika eines fahrenden Schülers (Zweite Fassung)	Clemens Brentano	de		
 53706	Peter Moors Fahrt nach Südwest: Ein Feldzugsbericht	Gustav Frenssen	de	hz	
 71681	Kapitänleutnant v. Möllers letzte Fahrt	K. E. Selow-Serman	de	ahz	
-37722	The Hindoos as They Are	Sivachandra Vasu		hr	
+37722	The Hindoos as They Are	Sivachandra Vasu		hIr	
 2521	Lizzie Leigh	Elizabeth Cleghorn Gaskell		+y	
 55032	Poems of Progress	Lizzie Doten		or	
 25634	Christmas Roses	Lizzie Lawson and Robert Ellice Mack		+co	3

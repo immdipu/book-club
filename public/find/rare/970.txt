@@ -41,7 +41,7 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 21853	Woman's Work in the Civil War: A Record of Heroism, Patriotism, and Patience	L. P. Brockett and Mary C. Vaughan		bh	3
 45031	Journal de Jean Héroard - Tome 1	Jean Héroard	fr	+bh	
 38843	The Egypt of the Hebrews and Herodotos	A. H. Sayce		h	
-41489	One of Clive's Heroes: A Story of the Fight for India	Herbert Strang		ah	
+41489	One of Clive's Heroes: A Story of the Fight for India	Herbert Strang		ahI	
 75487	Deeds of heroism and bravery: The book of heroes and personal daring			hz	22
 979	Heroes of the Telegraph	John Munro		bh	
 50569	Herakles, the Hero of Thebes, and Other Heroes of the Myth	Mary E. Burt and Zénaïde A. Ragozin		cfv	
@@ -60,7 +60,7 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 56038	Port Arthur: a monster heroism	Richard Barry		!hz	2
 60319	Jerusalem, the City of Herod and Saladin	Walter Besant and Edward Henry Palmer		h	
 4516	Peter: A Novel of Which He is Not the Hero	Francis Hopkinson Smith			
-22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhrv	
+22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhIrv	
 39150	A Hero of Liége: A Story of the Great War	Herbert Strang		+ah	
 78491	The foray of Queen Meave, and other legends of Ireland's heroic age	Aubrey De Vere			
 16539	Hero Tales and Legends of the Rhine	Lewis Spence		fv	
@@ -246,86 +246,84 @@ lets-read/5dafaa14-e5e9-457f-8594-0739e8c3da3e	Luh Ayu Manik Mas, Hero of the Fo
 63717	Herön kartanon Gunvor	Alvilde Prydz	fi	h	
 lets-read/932c2c37-2856-4f9d-91ae-eb346e836055	My First Book of Indian Dinosaurs	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/932c2c37-2856-4f9d-91ae-eb346e836055/My-First-Book-of-Indian-Dinosaurs_eng_PORTRAIT_V12024.04.02T193819+0000.pdf	https://letsread-images.hamropatro.com/f4jrjYm5noL8YMLD0nxm3Y6_CpU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/fe184df0-96ca-4ff7-acb1-e3beea4b908b.png
 25538	Four American Indians: King Philip, Pontiac, Tecumseh, Osceola	Edson Leone Whitney and F. M. Perry		bh	
-35690	Omens and Superstitions of Southern India	Edgar Thurston		fv	
-25965	Indian Poetry	Edwin Arnold		fov	
-47228	Indian Myth and Legend	Donald A. Mackenzie		fhv	14
-32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afov	
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+35690	Omens and Superstitions of Southern India	Edgar Thurston		fIv	
+25965	Indian Poetry	Edwin Arnold		fIov	
+47228	Indian Myth and Legend	Donald A. Mackenzie		fhIv	14
+32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afIov	
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 42390	The Myths of the North American Indians	Lewis Spence		fhv	14
 76148	Indian slavery in colonial times within the present limits of the United States	Almon Wheeler Lauber		h	
-52523	Indian Palmistry	J. B. Dale		r	
+52523	Indian Palmistry	J. B. Dale		Ir	
 23224	Historical Introduction to Studies Among the Sedentary Indians of New Mexico; Report on the Ruins of the…	Adolph Francis Alphonse Bandelier		h	4
-55593	Travels in Peru and India	Clements R. Markham		hst	4
+55593	Travels in Peru and India	Clements R. Markham		hIst	4
 25705	Suma y narracion de los Incas, que los indios llamaron Capaccuna, que fueron señores de la ciudad del Cuzco y…	Juan de Betanzos	es	fhv	
 26233	The Indifference of Juliet	Grace S. Richmond		+!l	
 27058	The Indian Question	Francis Amasa Walker		h	
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
-28117	India, Its Life and Thought	John P. Jones		hr	
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		I	3
+28117	India, Its Life and Thought	John P. Jones		hIr	
 14346	An Historical Relation of the Island Ceylon in the East Indies	Robert Knox		ht	
 19449	The North American Indian, Vol. 1	Edward S. Curtis		h	9
 46479	Calendar history of the Kiowa Indians. (1898 N 17 / 1895-1896 (pages 129-444))	James Mooney		h	6
-6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fv	
+6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fIv	
 340	The Soul of the Indian: An Interpretation	Charles A. Eastman		hr	
 22248	The Indian Fairy Book: From the Original Legends	Cornelius Mathews		cfv	
 54653	Picture-Writing of the American Indians	Garrick Mallery		h	
 54643	Pictographs of the North American Indians. A preliminary paper	Garrick Mallery		hj	20
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		hI	3
 338	Old Indian Legends	Zitkala-Sa		+fvy	
 20849	The Big Brother: A Story of Indian War	George Cary Eggleston		ah	
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 337	Indian Boyhood	Charles A. Eastman		b	
 57709	The American Indian in the United States, Period 1850-1914	Warren K. Moorehead		h	8
 50351	Historia de las Indias (vol. 2 de 5)	Bartolomé de las Casas	es	h	
-40461	Indian Home Rule	Mahatma Gandhi		hqr	
 67699	Adair's History of the American Indians	James Adair		h	
-42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston			3
+42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston		I	3
 41915	Hossfeld's Spanish Dialogues, and Idiomatic Phrases Indispensible for a Rapid Acquisition of the Spanish…	W. N. Cornett and C. Hossfeld			
 2594	The Forsyte saga, Volume 2: Indian summer of a Forsyte; In chancery	John Galsworthy		+	
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
-19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		n	9
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
+19550	Natural History of the Mammalia of India and Ceylon	Robert Armitage Sterndale		In	9
+16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhIz	6
 50350	History, Manners, and Customs of the Indian Nations Who Once Inhabited Pennsylvania and the Neighbouring…	John Gottlieb Ernestus Heckewelder		h	2
 49298	Historia de las Indias (vol. 1 de 5)	Bartolomé de las Casas	es	h	
-8649	Indian Tales	Rudyard Kipling		afy	
+8649	Indian Tales	Rudyard Kipling		afIy	
 17451	Sign Language Among North American Indians Compared With That Among Other Peoples And Deaf-Mutes	Garrick Mallery			5
 55275	Indian Fights and Fighters: The Soldier and the Sioux	Cyrus Townsend Brady		hz	3
-47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hz	
-15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		ht	
-42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h	3
+47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hIz	
+15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		hIt	
+42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		hI	3
 46493	The Cherokee Nation of Indians. (1887 N 05 / 1883-1884 (pages 121-378))	Charles C. Royce		h	
-42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h	3
-42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston			3
-54561	The Old East Indiamen	E. Keble Chatterton		ahz	9
+42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		hI	3
+42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston		I	3
+54561	The Old East Indiamen	E. Keble Chatterton		ahIz	9
 6381	Two Years in the French West Indies	Lafcadio Hearn		t	7
 49527	Ethnobotany of the Ojibwe Indians	Huron H. Smith		nr	2
-42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		h	2
+42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		hI	2
 19331	Ceremonial of Hasjelti Dailjis and Mythical Sand Painting of the Navajo Indians	James Stevenson		fhrv	3
 64339	Nieuw volledig Oost-Indisch kookboek	J. M. J. Catenius-van der Meijden	nl	k	
 17113	Indian Ghost Stories	S. Mukerji		fvwy	
 27353	Indian Conjuring	L. H. Branson			
 73498	My life on the plains: or, personal experiences with Indians	George A. Custer		bhz	3
 68445	Indians of the Enchanted Desert	Leo Crane		!h	13
-54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dh	
+54027	Nil Darpan; or, The Indigo Planting Mirror, A Drama.	Dinabandhu Mitra		+dhI	
 27448	The Indian To-day: The Past and Future of the First American	Charles A. Eastman		h	
 6911	The Majesty of Calmness; individual problems and posibilities	William George Jordan		q	
-75542	The coins of India	C. J. Brown		h	
+75542	The coins of India	C. J. Brown		hI	
 35915	American Indians	Frederick Starr		+ch	5
 26365	Intestinal ills: Chronic constipation, indigestion, autogenetic poisons, diarrhea, piles, etc. Also…	Alcinous B. Jamison			
 53171	Historia de las Indias (vol. 3 de 5)	Bartolomé de las Casas	es	h	
 10361	The Creative Process in the Individual	T. Troward		qr	
 3756	Indiscretions of Archie	P. G. Wodehouse		+!u	
-11212	Modern India	William Eleroy Curtis		ht	3
-40708	Beast and Man in India	John Lockwood Kipling		fn	8
+11212	Modern India	William Eleroy Curtis		hIt	3
+40708	Beast and Man in India	John Lockwood Kipling		fIn	8
 38173	The American Indian as Slaveholder and Seccessionist	Annie Heloise Abel		hz	
 17286	Indian Linguistic Families of America, North of Mexico	John Wesley Powell		h	
-12956	A History of Indian Philosophy, Volume 1	Surendranath Dasgupta		hqr	
 45279	American Indian Fairy Tales	W. T. Larned		+cfv	15
 48495	Nietzsche and Other Exponents of Individualism	Paul Carus		q	
 68074	Old Indian trails	Walter McClintock		ht	9
 41702	Trees of Indiana	Charles Clemon Deam		ns	12
 42970	The Gates of India: Being an Historical Narrative	Thomas Hungerford Holdich		ht	5
-48996	India and Tibet	Francis Edward Younghusband		h	5
+48996	India and Tibet	Francis Edward Younghusband		hI	5
 56283	Historia de las Indias (vol. 4 de 5)	Bartolomé de las Casas	es	hz	
 49031	A Migration Legend of the Creek Indians, vol. 1	Albert S. Gatschet		fhv	
 21271	Chocolate: or, An Indian Drinke	Antonio Colmenero de Ledesma		hk	
@@ -336,8 +334,8 @@ lets-read/932c2c37-2856-4f9d-91ae-eb346e836055	My First Book of Indian Dinosaurs
 40475	The Indian in his Wigwam; Or, Characteristics of the Red Race of America	Henry Rowe Schoolcraft		h	
 25140	Indian Story and Song, from North America	Alice C. Fletcher		fhjv	
 49403	The Seri Indians. (1898 N 17 / 1895-1896 (pages 1-344*))	W J McGee		h	10
-11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!jor	
-36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fv	
+11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!Ijor	
+36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fIv	
 68841	Illustrations of the manners, customs, & condition of the North American Indians, Vol. 2 (of 2)	George Catlin		ht	39
 7882	The Life of Kit Carson: Hunter, Trapper, Guide, Indian Agent and Colonel U.S.A.	Edward Sylvester Ellis		abh	
 46524	The pleasant historie of the conquest of the VVeast India, now called new Spayne	Francisco López de Gómara		hz	7
@@ -350,58 +348,58 @@ lets-read/932c2c37-2856-4f9d-91ae-eb346e836055	My First Book of Indian Dinosaurs
 26688	History, Manners, and Customs of the North American Indians	Old Humphrey		ach	
 53857	Journael ofte gedenckwaerdige beschrijvinghe van de Oost-Indische Reyse van Willem Ysbrantsz. Bontekoe	Willem Ysbrantsz. Bontekoe	nl	aht	
 27616	The Vanishing Race: The Last Great Indian Council	Joseph K. Dixon		fhv	18
-44968	Peeps at Many Lands—India	John Finnemore		t	
+44968	Peeps at Many Lands—India	John Finnemore		It	
 44776	Adventures of the Ojibbeway and Ioway Indians in England, France, and Belgium; Vol. 1 (of 2)	George Catlin		aht	
-45092	The Post Office of India and Its Story	Geoffrey Clarke		h	
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+45092	The Post Office of India and Its Story	Geoffrey Clarke		hI	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 39253	The Conspiracy of Pontiac and the Indian War after the Conquest of Canada	Francis Parkman		hz	
 19139	The Buccaneers in the West Indies in the XVII Century	Clarence Henry Haring		!h	
 55009	The Botanical Lore of the California Indians	John Bruno Romero		h	
 63445	Indiana	George Sand			
 58781	Lives of Famous Indian Chiefs	Norman B. Wood		bh	9
 54125	Beyond the Old Frontier: Adventures of Indian-Fighters, Hunters, and Fur-Traders	George Bird Grinnell		ah	2
-27886	India and the Indians	Edward Fenton Elwin		hr	
-73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhv	
-14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh	
+27886	India and the Indians	Edward Fenton Elwin		hIr	
+73417	The Great Indian Epics: The Stories of the Ramayana and the Mahabharata			fhIv	
+14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bhI	
 54500	Journal of a West India Proprietor	M. G. Lewis		bht	
 39607	The American Indians	Henry Rowe Schoolcraft		h	
 49557	Indian Tribes of the Upper Missouri	Edwin Thompson Denig		h	3
 7359	Indian Summer	William Dean Howells		+l	
-45247	India for Indians	Chitta Ranjan Das		h	
+45247	India for Indians	Chitta Ranjan Das		hI	
 68768	Illustrations of the manners, customs, & condition of the North American Indians, Vol. 1 (of 2)	George Catlin		ht	28
 16183	In Indian Mexico (1908)	Frederick Starr		t	10
-36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfvy	
+36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfIvy	
 6848	The Prince of India; Or, Why Constantinople Fell — Volume 01	Lew Wallace		ahz	
 57507	The Hopi Indians	Walter Hough		h	
 70219	Historia natural y moral de las Indias (vol. 1 of 2)	José de Acosta	es	h	
 76978	The North-Americans of yesterday: a comparative study of North-American Indian life, customs, and products, on…	Frederick Samuel Dellenbaugh		h	
 10669	At Last: A Christmas in the West Indies	Charles Kingsley		t	
-49329	Young India	Lala Lajpat Rai		h	2
+49329	Young India	Lala Lajpat Rai		hI	2
 32728	The English in the West Indies; Or, The Bow of Ulysses	James Anthony Froude		ht	
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
 48469	The Indian Fairy Book	Henry Rowe Schoolcraft		fv	3
 15099	The Hoosier Schoolmaster: A Story of Backwoods Life in Indiana	Edward Eggleston			
 55100	The West Indies and the Spanish Main	Anthony Trollope		t	
 19628	The Siouan Indians	W J McGee		h	
 45385	The Indian: On the Battle-Field and in the Wigwam	John Frost		h	
-49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bh	
+49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bhI	
 69040	"Ups" en "downs" in het Indische leven	P. A. Daum	nl	h	
 56219	I. Origen de los indios de América. II. Origen y civilizaciones de los indígenas del Perú.	Carlos Prince	es	h	
 73205	Indianerleben: El gran Chaco (Südamerika)	Erland Nordenskiöld	de	ht	29
 54425	The English-American, His Travail by Sea and Land: or, A New Survey of the West-India's	Thomas Gage		ht	
-41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl	
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahIl	
 11398	A Further Contribution to the Study of the Mortuary Customs of the North American Indians	H. C. Yarrow		h	2
 12541	The American Indian as Participant in the Civil War	Annie Heloise Abel		hz	
-52896	Life and Travel in India	Anna Harriette Leonowens		ht	
+52896	Life and Travel in India	Anna Harriette Leonowens		hIt	
 44627	The Indians of the Painted Desert Region: Hopis, Navahoes, Wallapais, Havasupais	George Wharton James		hr	3
-52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfv	8
+52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfIv	8
 59968	American Indian life			fv	4
-29984	The History of the First West India Regiment	A. B. Ellis		hz	3
+29984	The History of the First West India Regiment	A. B. Ellis		hIz	3
 9659	The Gentleman from Indiana	Booth Tarkington			
 24745	The Loss of the Kent, East Indiaman, in the Bay of Biscay	Duncan McGregor		ah	
-46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!n	
-51830	Mystery of the Ambush in India	Andy Adams		+ace	
-40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hu	
+46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!In	
+51830	Mystery of the Ambush in India	Andy Adams		+aceI	
+40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hIu	
 70229	Indian types of beauty	Robert W. Shufeldt			
 1355	The Underground City; Or, The Black Indies	Jules Verne		+ax	
 53131	Historia de las Indias (vol. 5 de 5)	Bartolomé de las Casas	es	hq	
@@ -409,89 +407,89 @@ lets-read/932c2c37-2856-4f9d-91ae-eb346e836055	My First Book of Indian Dinosaurs
 25794	Indian Legends of Minnesota			fv	
 56020	The Power of Truth: Individual Problems and Possibilities	William George Jordan		q	
 45853	The Lenape Stone; or, The Indian and the Mammoth	Henry C. Mercer		h	
-22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		t	16
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+22749	From Edinburgh to India & Burmah	W. G. Burn Murdoch		It	16
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 29778	The Last Voyage: To India and Australia, in the 'Sunbeam'	Annie Brassey		t	11
 59251	Spanish and Indian place names of California: Their Meaning and Their Romance	Nellie Van de Grift Sanchez		h	3
 60313	Agriculture of the Hidatsa Indians: An Indian Interpretation	Waheenee and Gilbert Livingstone Wilson		hs	
-13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hr	
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hIr	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 63092	From India to the planet Mars: A study of a case of somnambulism with glossolalia	Théodore Flournoy		p	5
 49441	Aux glaces polaires: Indiens et esquimaux	R. P. Duchaussois	fr	hr	24
-12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfv	
-13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		ns	
+12169	Sakoontala; Or, The Lost Ring: An Indian Drama	Kālidāsa		dfIv	
+13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		Ins	
 38178	An Account of the Campaign in the West Indies, in the Year 1794	Cooper Willyams		hz	
 39089	Descriptive Catalogue of Photographs of North American Indians	William Henry Jackson		h	
 50430	Historia natural y moral de las Indias (vol. 2 of 2)	José de Acosta	es	h	
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 54958	Among the An-ko-me-nums, or Flathead Tribes of Indians of the Pacific Coast	Thomas Crosby		h	
 26844	Borneo and the Indian Archipelago	Frank Marryat		ht	2
 55068	Notes on the Floridian Peninsula; Its Literary History, Indian Tribes and Antiquities	Daniel G. Brinton		h	
-14499	The Religions of India	Edward Washburn Hopkins		hr	
-37782	Life in an Indian Outpost	Gordon Casserly		bh	
-17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		o	
-27270	India's Problem, Krishna or Christ	John P. Jones		hr	
-24461	Third class in Indian railways	Mahatma Gandhi			
+14499	The Religions of India	Edward Washburn Hopkins		hIr	
+37782	Life in an Indian Outpost	Gordon Casserly		bhI	
+17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		Io	
+27270	India's Problem, Krishna or Christ	John P. Jones		hIr	
+24461	Third class in Indian railways	Mahatma Gandhi		I	
 43925	The Prairie Flower: A Tale of the Indian Border	Gustave Aimard		ah	
 44934	Captives among the Indians: first-hand narratives of Indian wars, customs, tortures, and habits of life in…	Francesco Giuseppe Bressani and others		h	
 50669	Weltreise. Erster Teil: Indien, China und Japan		de	t	8
-11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hz	
+11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hIz	
 75962	The freedom of the seas: or, The right which belongs to the Dutch to take part in the East Indian trade	Hugo Grotius		hq	
 43251	Yellow Thunder, Our Little Indian Cousin	Mary Hazelton Blanchard Wade		+c	
 46521	Forty Years Among the Indians	Daniel W. Jones		bh	
-39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhz	
+39448	Twelve Years of a Soldier's Life in India	W. S. R. Hodson		bhIz	
 42535	The Tiger-Slayer: A Tale of the Indian Desert	Gustave Aimard		a	
 42742	The Indian Chief: The Story of a Revolution	Gustave Aimard		ahz	
-46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		h	
+46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		hI	
 46973	The Maya Indians of Southern Yucatan and Northern British Honduras	Thomas William Francis Gann		h	5
-18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ah	
-70847	The new spirit in India	Henry Woodd Nevinson		h	5
-53755	The Taleef Shereef; Or, Indian Materia Medica			s	
+18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ahI	
+70847	The new spirit in India	Henry Woodd Nevinson		hI	5
+53755	The Taleef Shereef; Or, Indian Materia Medica			Is	
 45250	Los Indios, su Historia y su Civilización	Antonio Batres Jáuregui	es	h	
-12820	The Case for India	Annie Besant		h	
-43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		ht	
-53491	Famous Fights of Indian Native Regiments	Reginald Hodder		hz	
+12820	The Case for India	Annie Besant		hI	
+43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		hIt	
+53491	Famous Fights of Indian Native Regiments	Reginald Hodder		hIz	
 73398	Travels in the East Indian archipelago	Albert S. Bickmore		nt	4
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
-16444	Indian Unrest	Valentine Chirol		h	
-41819	The Political Future of India	Lala Lajpat Rai		h	
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bhI	
+16444	Indian Unrest	Valentine Chirol		hI	
+41819	The Political Future of India	Lala Lajpat Rai		hI	
 73136	Wigwam stories told by North American Indians			+fhv	11
-31572	Rulers of India: Akbar	G. B. Malleson		bh	
-50346	Women of India	Otto Rothfield		h	
-53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		ht	
+31572	Rulers of India: Akbar	G. B. Malleson		bhI	
+50346	Women of India	Otto Rothfield		hI	
+53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		hIt	
 39914	Reports on the Maya Indians of Yucatan	Antonio García Cubas and others		h	
 50294	Indian Creek Massacre and Captivity of Hall Girls	Charles Martin Scanlan		bh	
 40873	Paths of the Mound-Building Indians and Great Game Animals	Archer Butler Hulbert		h	4
-53372	Star of India	Alice Perrin			
-5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+a	
+53372	Star of India	Alice Perrin		I	
+5972	A Fascinating Traitor: An Anglo-Indian Story	Richard Savage		+aI	
 21033	Sketch of the Mythology of the North American Indians	John Wesley Powell		fv	
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 44777	Adventures of the Ojibbeway and Ioway Indians in England, France, and Belgium; Vol. 2 (of 2)	George Catlin		ht	
 56241	The Indian Bangle	Fergus Hume		+el	
 36201	Francis Drake and the California Indians, 1579	Robert F. Heizer		!h	
-16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ah	
+16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ahI	
 6849	The Prince of India; Or, Why Constantinople Fell — Volume 02	Lew Wallace		hz	
 13031	Indian Games and Dances with Native Songs	Alice C. Fletcher		cfv	
-31226	Rulers of India: Albuquerque	H. Morse Stephens		bhz	
-32125	Rulers of India: Lord Clive	G. B. Malleson		bhz	
+31226	Rulers of India: Albuquerque	H. Morse Stephens		bhIz	
+32125	Rulers of India: Lord Clive	G. B. Malleson		bhIz	
 52971	The Indians of Carlsbad Caverns National Park	Jack R. Williams		h	2
 10891	Algonquin Indian Tales	Egerton Ryerson Young		cfv	
-30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fvy	2
+30635	The Talking Thrush, and Other Tales from India	William Crooke and W. H. D. Rouse		+fIvy	2
 56042	Discovery of the Yosemite, and the Indian War of 1851, Which Led to That Event	Lafayette Houghton Bunnell		hz	2
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
-46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!n	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
+46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!In	
 45156	Sinopah, the Indian Boy	James Willard Schultz		+ac	
 15720	Ruth Fielding in the Great Northwest; Or, The Indian Girl Star of the Movies	Alice B. Emerson		+ac	
 46205	Jack Among the Indians; Or, A Boy's Summer on the Buffalo Plains	George Bird Grinnell		+ac	
-71505	Through India and Burmah with pen and brush	A. Hugh Fisher		jt	6
-58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		n	
-23755	Birds of the Indian Hills	Douglas Dewar		!n	
-37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfv	6
-46425	Glimpses of Indian Birds	Douglas Dewar		!n	
+71505	Through India and Burmah with pen and brush	A. Hugh Fisher		Ijt	6
+58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		In	
+23755	Birds of the Indian Hills	Douglas Dewar		!In	
+37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfIv	6
+46425	Glimpses of Indian Birds	Douglas Dewar		!In	
 46160	Malaeska: The Indian Wife of the White Hunter	Ann S. Stephens		h	
-43586	A Popular Account of the Manners and Customs of India	Charles Acland		ht	
+43586	A Popular Account of the Manners and Customs of India	Charles Acland		hIt	
 47446	Ceremonies of the Pomo Indians	S. A. Barrett		!hr	
-15586	India, Old and New	Valentine Chirol		h	
+15586	India, Old and New	Valentine Chirol		hI	
 44196	The Indian Scout: A Story of the Aztec City	Gustave Aimard		ah	
 18290	Great Indian Chief of the West; Or, Life and Adventures of Black Hawk	Benjamin Drake		bhz	
 35719	The History of the Five Indian Nations of Canada	Cadwallader Colden		h	
@@ -500,47 +498,49 @@ lets-read/932c2c37-2856-4f9d-91ae-eb346e836055	My First Book of Indian Dinosaurs
 11897	On the Indian Sect of the Jainas	Georg Bühler		hr	
 54266	History of the Indians, of North and South America	Samuel G. Goodrich		h	
 26799	Narrative of the Captivity of William Biggs among the Kickapoo Indians in Illinois in 1788	William Biggs		+abh	
-24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s	8
-55465	The Peoples of India	J. D. Anderson			
+24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		Is	8
+55465	The Peoples of India	J. D. Anderson		I	
 69419	American Indian love lyrics, and other verse, from the songs of the North American Indians			o	
-76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		ht	
-14294	New Ideas in India During the Nineteenth Century	John Morrison		h	
+76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		hIt	
+14294	New Ideas in India During the Nineteenth Century	John Morrison		hI	
 40277	The Little Indian Weaver	Madeline Brandeis		+c	2
-48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hl	
+48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hIl	
 23613	Las Casas: "The Apostle of the Indies"	Alice J. Knight		bh	
-13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ah	
+13340	Mr. Isaacs, A Tale of Modern India	F. Marion Crawford		ahI	
 38098	Individuality	Robert Green Ingersoll		qr	
 606	Indian Why Stories: Sparks from War Eagle's Lodge-Fire	Frank Bird Linderman		+cfv	
 55063	Civilization of the Indian Natives	Halliday Jackson		h	
 16572	Indians of the Yosemite valley and vicinity	Galen Clark		h	
-32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		n	
+32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		In	
 38064	Aw-Aw-Tam Indian Nights: Being the Myths and Legends of the Pimas of Arizona	J. Wm. Lloyd and Comalk-Hawk-Kih		fv	
 48276	The hand of Providence: as shown in the history of nations and individuals, from the great apostasy to the…	J. H. Ward		hr	2
 26021	Sioux Indian Courts	Doane Robinson		h	
 48284	Jacob Hamblin: A Narrative of His Personal Experience as a Frontiersman, Missionary to the Indians and…	Jacob Hamblin		bh	
 68882	21 Jahre in Indien. Zweiter Theil: Java.	Heinrich Breitenstein	de	ht	8
 75161	The book of the American Indian	Hamlin Garland		+	5
-44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ah	
+44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ahI	
 51908	In Indian Tents	Abby Langdon Alger		+fv	
 54072	Indian Biography; Vol. 2 (of 2)	B. B. Thatcher		bh	
 55859	The West Indies	John Henderson		ht	17
-77003	With the Indians in France	James Willcocks		bhz	
+77003	With the Indians in France	James Willcocks		bhIz	
 53532	What the White Race May Learn from the Indian	George Wharton James		hqr	5
-16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ah	
+16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ahI	
 15728	The Indiscreet Letter	Eleanor Hallowell Abbott		!l	
 67133	Waheenee: An Indian Girl's Story	Waheenee and Gilbert Livingstone Wilson		+b	25
-63231	Castes In India	B. R. Ambedkar			
+63231	Castes In India	B. R. Ambedkar		I	
 68145	Use of tobacco among North American Indians	Ralph Linton		h	
 20783	Como eu atravessei Àfrica do Atlantico ao mar Indico, volume segundo	Alexandre Alberto da Rocha de Serpa Pinto	pt	ht	6
-18237	A Bird Calendar for Northern India	Douglas Dewar		!n	
+18237	A Bird Calendar for Northern India	Douglas Dewar		!In	
 63673	Narrative of My Captivity Among the Sioux Indians	Fanny Kelly		bh	2
 20508	Como eu atravessei Àfrica do Atlantico ao mar Indico, volume primeiro	Alexandre Alberto da Rocha de Serpa Pinto	pt	ht	11
 20826	Traditions of the North American Indians, Vol. 1	James Athearn Jones		fhv	
 20827	Traditions of the North American Indians, Vol. 2	James Athearn Jones		fv	
-15540	Across India; Or, Live Boys in the Far East	Oliver Optic		ac	
+15540	Across India; Or, Live Boys in the Far East	Oliver Optic		acI	
 39055	The Trial of Henry Hetherington, on an Indictment for Blasphemy	H. Hetherington		hqr	
 56304	American Indian Ways of Life: An Interpretation of the Archaeology of Illinois and Adjoining Areas	Thorne Deuel		!h	5
 73825	Wild flowers of the north-eastern states: Being three hundred and eight individuals common to the…	Ellen Miller and Margaret C. Whiting		n	21
+19589	A Svmmarie and Trve Discovrse of Sir Frances Drakes VVest Indian Voyage	Walter Bigges		hz	
+37373	Indian Scout Talks: A Guide for Boy Scouts and Camp Fire Girls	Charles A. Eastman		acn	
 23570	Stories About Indians			hy	
 15458	Essai sur la littérature merveilleuse des noirs, suivi de Contes indigènes de l'Ouest africain français - Tome…	François-Victor Equilbecq	fr	fv	
 13906	Conception Control and Its Effects on the Individual and the Nation	Florence Elizabeth Barrett		q	
@@ -559,16 +559,16 @@ lets-read/932c2c37-2856-4f9d-91ae-eb346e836055	My First Book of Indian Dinosaurs
 32809	The West Indies and the Spanish Main	James Rodway		hz	3
 49879	Uit den Indischen Archipel	Alfred Russel Wallace	nl	nt	
 64513	Aus Indien	Hermann Hesse	de	!t	
-68572	My mother India	Dalip Singh Saund		!h	
-76150	Indiában	Waldemar Bonsels	hu	t	
+68572	My mother India	Dalip Singh Saund		!hI	
+76150	Indiában	Waldemar Bonsels	hu	It	
 19232	De l'influence des passions sur le bonheur des individus et des nations	Madame de Staël	fr	hq	
 70150	An A. B. C. of every-day people: Good, bad & indifferent	G. E. Farrow		co	6
-64697	Children of India	Janet Harvey Kelman		+!ch	
+64697	Children of India	Janet Harvey Kelman		+!chI	
 23339	Indirection	Everett B. Cole		!x	
-24377	Indienfahrt	Waldemar Bonsels	de	t	
+24377	Indienfahrt	Waldemar Bonsels	de	It	
 72804	Lettres à un indifférent	Adolphe Retté	fr	qr	
 70743	Quer durch Afghanistan nach Indien	Emil Trinkler	de	t	14
-73610	Sketches of social life in India	C. T. Buckland		h	
+73610	Sketches of social life in India	C. T. Buckland		hI	
 60363	Ninth Cavalry: One Hundred and Twenty-first Regiment Indiana Volunteers	Daniel Webster Comstock		hz	
 60282	African Colonization by the Free Colored People of the United States, an Indispensable Auxiliary to African…	David Christy		h	
 34675	Adventures Among the Red Indians	Sidney Harry Wright		ahz	
@@ -577,7 +577,7 @@ lets-read/932c2c37-2856-4f9d-91ae-eb346e836055	My First Book of Indian Dinosaurs
 63216	The West Indies: Being a Description of the Islands, Progress of Christianity, Education, and Liberty Among…	Nancy Prince		h	
 64372	The Boy's Book of Indians and the Wild West	George Alfred Williams		acfhv	
 33630	Geological Report on Asbestos and its Indications, in the Province of Quebec, Canada	Lucius J. Boyd		s	
-74296	Matka Indiaan	E. M. Forster	fi	!	
+74296	Matka Indiaan	E. M. Forster	fi	!I	
 69882	Adventures in indigence, and other essays	Laura Spencer Portor		!	
 61745	L'École des indifférents	Jean Giraudoux	fr	+	
 36925	Indian and Other Tales	M. L. Hope		y	
@@ -628,7 +628,7 @@ lets-read/932c2c37-2856-4f9d-91ae-eb346e836055	My First Book of Indian Dinosaurs
 3620	Geological Observations on South America	Charles Darwin		st	
 44623	The Golf Courses of the British Isles	Bernard Darwin		!ht	4
 6919	Darwiniana : Essays — Volume 02	Thomas Henry Huxley		s	
-12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fv	
+12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fIv	
 6475	Facts and Arguments for Darwin	Fritz Müller		s	
 31558	A Monograph on the Sub-class Cirripedia (Volume 1 of 2)	Charles Darwin		s	14
 70803	Darwin	Gamaliel Bradford		bs	

@@ -148,8 +148,8 @@
 72810	Ruotsin rajalta: Tullikavalluskuvaus Tornionjoen laaksosta	Väinö Kataja	fi	h	
 59888	Termini medici in lingua fennica occurrentes	Johannes Agapetus Törngren	la		
 72665	Romancero gitano	Federico García Lorca	es	o	
-73070	Gita and gospel	J. N. Farquhar		qr	
-48854	Bhagavad-Gita: Herrens Sång		sv	fqrv	
+73070	Gita and gospel	J. N. Farquhar		Iqr	
+48854	Bhagavad-Gita: Herrens Sång		sv	fIqrv	
 65541	Gitanjali (Sangesopfer)	Rabindranath Tagore	de	+or	
 13720	Mardi, and a voyage thither, Vol. 1 (of 2)	Herman Melville		a	
 13721	Mardi, and a voyage thither, Vol. 2 (of 2)	Herman Melville		aqx	

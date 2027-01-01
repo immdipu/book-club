@@ -188,8 +188,8 @@
 63161	Autour des trônes que j'ai vu tomber	Princess of Belgium Louise	fr	bh	
 27946	Άλκηστις	Euripides	el	dfv	
 66986	Nick Carter Stories No. 137, April 24, 1915: The Seal of Gijon; Or, Nick Carter's Ice-House Fight	Nicholas Carter and Roland Ashford Phillips		+e	
-70177	Gora II: Romaani	Rabindranath Tagore	fi	!	
-70025	Gora I: Romaani	Rabindranath Tagore	fi	!	
+70177	Gora II: Romaani	Rabindranath Tagore	fi	!I	
+70025	Gora I: Romaani	Rabindranath Tagore	fi	!I	
 36594	Kertoelmia	Julius Axel Kiellman-Göransson	fi	y	
 56874	Föld felett és viz alatt; A véres kenyér; A szegénység utja	Mór Jókai	hu	ah	
 59551	An essay on the government of children, under three general heads, viz. health, manners, and education	James Nelson			

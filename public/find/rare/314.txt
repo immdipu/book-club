@@ -327,7 +327,7 @@ lets-read/e62b0358-87bb-42d7-8d8b-484047330f92	Bora Helps His Dolphin Friends	Le
 72813	The family Robinson Crusoe: or, journal of a father shipwrecked, with his wife and children, on an uninhabited…	Johann David Wyss		ac	2
 43327	Rodin: The Man and His Art, with Leaves from His Note-book	Judith Cladel		!bj	9
 22606	The Booklover and His Books	Harry Lyman Koopman			10
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
 73267	The works of the Reverend George Whitefield, M.A., Vol. 4 (of 6): Containing all his sermons and tracts, etc.	George Whitefield		r	
 13387	Shakespeare: His Life, Art, And Characters, Volume I.	Henry Norman Hudson		b	
 35472	Euripides and His Age	Gilbert Murray		!bdh	

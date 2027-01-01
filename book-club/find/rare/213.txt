@@ -5,36 +5,24 @@
 76088	A tükör – Szegény kicsi Jula – Borzhistória	Mária Berde	hu	fvy	
 75932	Télutó: Elbeszélések	Mária Berde	hu	y	
 76060	Haláltánc: regény	Mária Berde	hu		
-53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Emperor of Hindustan Jahangir		bh	
 53967	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. I)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
 43522	The Kaiser's Memoirs	German Emperor William II		!bh	
 53968	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. II)	Emmanuel-Auguste-Dieudonné Las Cases		bh	2
 53970	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. IV)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
 53969	Memoirs of the life, exile, and conversations of the Emperor Napoleon. (Vol. III)	Emmanuel-Auguste-Dieudonné Las Cases		bh	
-45456	History of Julius Cæsar, Vol. 1 of 2	Emperor of the French Napoleon III		h	2
-53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Emperor of Hindustan Jahangir		bh	
-48664	The Works of the Emperor Julian, Vol. 1	Emperor of Rome Julian		bhqr	
-48768	The Works of the Emperor Julian, Vol. 2	Emperor of Rome Julian		hq	
-12893	Œuvres de Napoléon Bonaparte, Tome III.	Emperor of the French Napoleon I	fr	hz	
-12230	Œuvres de Napoléon Bonaparte, Tome I.	Emperor of the French Napoleon I	fr	bhz	
+48664	The Works of the Emperor Julian, Vol. 1	Julian		bhqr	
+48768	The Works of the Emperor Julian, Vol. 2	Julian		hq	
 37696	Arguments of Celsus, Porphyry, and the Emperor Julian, Against the Christians	Celsus and others		hq	10
-12782	Œuvres de Napoléon Bonaparte, Tome II.	Emperor of the French Napoleon I	fr	bhz	
 42540	The History of Peter the Great, Emperor of Russia	Voltaire		h	
-45532	History of Julius Cæsar, Vol. 2 of 2	Emperor of the French Napoleon III		hz	
-14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh	
-13192	Œuvres de Napoléon Bonaparte, Tome IV.	Emperor of the French Napoleon I	fr	bhz	
+14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bhI	
 7962	"Over the Top," by an American Soldier Who Went	Arthur Guy Empey		!bhz	2
 5493	The Emperor — Complete	Georg Ebers		h	
 43135	The Riddle of the Purple Emperor	Mary E. Hanshew and Thomas W. Hanshew		+e	
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
-19700	Tendresses impériales	Emperor of the French Napoleon I	fr	+bh	
 9479	The Boy Life of Napoleon, Afterwards Emperor of the French	Eugénie Foa		+bh	3
 43666	The German Emperor as Shown in His Public Utterances	German Emperor William II		h	
-13475	Œuvres de Napoléon Bonaparte, Tome V.	Emperor of the French Napoleon I	fr	bhz	
 38508	Empires and Emperors of Russia, China, Korea, and Japan	Péter Vay		ht	2
 54989	The Young Emperor, William II of Germany	Harold Frederic		bhz	
 50091	Silas Strong, Emperor of the Woods	Irving Bacheller		+	3
-66595	Monumentum Ancyranum: The Deeds of Augustus	Emperor of Rome Augustus		bh	
 74682	The life of the emperor Francis Joseph	Francis Henry Gribble		bh	
 8815	Narrative of Captivity in Abyssinia with Some Account of the Late Emperor the Late Emperor Theodore, His…	Henry Blanc		bht	
 14356	The Emperor of Portugallia	Selma Lagerlöf			
@@ -46,7 +34,6 @@
 17421	Emperor Quartet op.76 no.3., 2nd movement	Joseph Haydn		j	
 62451	Emperor William First, the Great War and Peace Hero	A. Walter		bhz	
 67705	Juan Martín el Empecinado	Benito Pérez Galdós	es	h	
-76130	Marc. Aurel. Antoninus elmélkedései	Emperor of Rome Marcus Aurelius	hu	q	
 67697	Tales from a Dugout	Arthur Guy Empey		+!bhz	
 5483	The Emperor — Volume 01	Georg Ebers		h	
 5490	The Emperor — Volume 08	Georg Ebers		h	
@@ -61,7 +48,6 @@
 5492	The Emperor — Volume 10	Georg Ebers		h	
 5489	The Emperor — Volume 07	Georg Ebers		h	
 55193	Wilhelms I. Briefe an seinen Vater König Friedrich Wilhelm III. (1827-1839)	German Emperor William I	de	bh	3
-47412	Mein erster Ausflug: Wanderungen in Griechenland	Emperor of Mexico Maximilian	de	bht	
 71279	The Emperor of Elam, and other stories	H. G. Dwight		+!y	
 12422	Journal of a Residence on a Georgian Plantation: 1838-1839	Fanny Kemble		bh	
 14444	The Complete English Tradesman (1839 ed.)	Daniel Defoe		i	
@@ -69,7 +55,7 @@
 44205	Gregg's Commerce of the Prairies, 1831-1839, part 2	Josiah Gregg		ht	
 48046	Farnham's Travels in the Great Western Prairies, etc., part 1, May 21-October 16, 1839	Thomas Jefferson Farnham		aht	
 8428	The Afghan Wars 1839-42 and 1878-80	Archibald Forbes		hz	
-24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		h	
+24416	Life and Work in Benares and Kumaon, 1839-1877	James Kennedy		hI	
 67730	Farnham's Travels in the Great Western Prairies, etc., part 2, October 21-December 4, 1839	Thomas Jefferson Farnham and Pierre-Jean de Smet		ht	2
 25755	La Russie en 1839, Volume I	Astolphe Custine	fr	ht	
 27267	La Russie en 1839, Volume III	Astolphe Custine	fr	h	

@@ -333,7 +333,7 @@ lets-read/696fb62c-7cc0-404a-a0ab-970c438e5a8b	A Feast on Saturn	Let’s Read		+
 74439	Siskosarjalle: Satuja ja kertoelmia	Vera Hjelt	fi	cfy	
 75280	Metsäpirtissä: Satunäytelmä	Antti Rytkönen	fi	d	
 74493	Tapiolassa: Satukuvaelma	Larin-Kyösti	fi		
-75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fvy	
+75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fIvy	
 71366	Sadun satu: ynnä muita satuja	Selma Lagerlöf	fi	y	
 71281	Satuja ja tarinoita IX	H. C. Andersen	fi	fvy	
 29396	Kypron prinsessa: 4-näytöksinen satunäytelmä	Zacharias Topelius	fi	dfv	
@@ -439,7 +439,7 @@ lets-read/696fb62c-7cc0-404a-a0ab-970c438e5a8b	A Feast on Saturn	Let’s Read		+
 33321	Two plays for dancers	W. B. Yeats		+dfv	
 6865	Four Years	W. B. Yeats		b	
 62893	Early memories; some chapters of autobiography	John Butler Yeats		b	
-38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahl	
+38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahIl	
 68914	The traitor's way	S. Levett Yeats		+hl	
 37343	Caught by the Turks	Francis Yeats-Brown		bhz	
 38284	The Heart of Denise, and Other Tales	S. Levett Yeats		+hy	

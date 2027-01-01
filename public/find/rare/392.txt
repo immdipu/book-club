@@ -534,7 +534,7 @@ lets-read/42c330f2-0f0d-4d3d-b76b-8de696994863	The Birthday Present	Let’s Read
 51427	Glorious Deeds of Australasians in the Great War	E. C. Buley		hz	
 53341	The Dorrington Deed-Box	Arthur Morrison		+e	
 21402	Our Sailors: Gallant Deeds of the British Navy during Victoria's Reign	William Henry Giles Kingston		hz	
-66595	Monumentum Ancyranum: The Deeds of Augustus	Emperor of Rome Augustus		bh	
+66595	Monumentum Ancyranum: The Deeds of Augustus	Augustus		bh	
 47764	Stories of Heroic Deeds for Boys and Girls	James Johonnot		cfhvy	2
 23052	Our Soldiers: Gallant Deeds of the British Army during Victoria's Reign	William Henry Giles Kingston		hz	
 25476	Golden Deeds			cfhv	

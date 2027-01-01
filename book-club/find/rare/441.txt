@@ -99,10 +99,10 @@ lets-read/37c55935-55cc-4a1e-9c6e-b51437416b9b	A Day at the Workshop	Let’s Rea
 66129	The collected works of William Hazlitt, Vol. 06 (of 12)	William Hazlitt		j	
 36279	Wood and garden: Notes and thoughts, practical and critical, of a working amateur	Gertrude Jekyll		n	7
 65735	Michael Faraday, His Life and Work	Silvanus P. Thompson		bs	
-48664	The Works of the Emperor Julian, Vol. 1	Emperor of Rome Julian		bhqr	
+48664	The Works of the Emperor Julian, Vol. 1	Julian		bhqr	
 64514	Goya, an account of his life and works	Albert Frederick Calvert		bhj	
 16292	The Works of the Right Honourable Edmund Burke, Vol. 07 (of 12)	Edmund Burke		r	
-48768	The Works of the Emperor Julian, Vol. 2	Emperor of Rome Julian		hq	
+48768	The Works of the Emperor Julian, Vol. 2	Julian		hq	
 49007	The Works of William Shakespeare [Cambridge Edition] [Vol. 6 of 9]	William Shakespeare		+d	
 54968	Famous composers and their works, Vol. 1			hj	9
 70548	Parodies of the works of English & American authors, vol. VI			+u	
@@ -202,7 +202,7 @@ lets-read/37c55935-55cc-4a1e-9c6e-b51437416b9b	A Day at the Workshop	Let’s Rea
 18315	The Works of the Right Honourable Edmund Burke, Vol. 12 (of 12)	Edmund Burke		h	
 34888	Romain Rolland: The Man and His Work	Stefan Zweig		!b	3
 49615	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 8 (of 8)	W. B. Yeats		o	
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 29700	Poetical Works of William Cullen Bryant	William Cullen Bryant		o	
 50665	Auguste Rodin: The Man - His Ideas - His Works	Camille Mauclair		bj	7
 37452	The Poetical Works of Elizabeth Barrett Browning, Volume 1	Elizabeth Barrett Browning		o	
@@ -508,15 +508,15 @@ lets-read/8ba51c2b-8251-4206-b1fb-c9bde4fc2c36	Swan Lake	Let’s Read		+A		https
 1030	The Cavalier Songs and Ballads of England from 1642 to 1684			ho	
 59779	The Campaigns and History of the Royal Irish Regiment, [v. 1,] from 1684 to 1902	G. le M. Gretton		hz	4
 65116	Joutel's Journal of La Salle's Last Voyage, 1684-7	Henri Joutel		abht	2
-35690	Omens and Superstitions of Southern India	Edgar Thurston		fv	
-42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston			3
-42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		h	3
-42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston			3
+35690	Omens and Superstitions of Southern India	Edgar Thurston		fIv	
+42991	Castes and tribes of Southern India. Vol. 1 of 7	Edgar Thurston		I	3
+42992	Castes and tribes of Southern India. Vol. 2 of 7	Edgar Thurston		hI	3
+42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston		I	3
 35916	A History of the Growth of the Steam-Engine	Robert Henry Thurston		h	13
-42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		h	3
-42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		h	3
-42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston			3
-42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		h	2
+42996	Castes and tribes of Southern India. Vol. 6 of 7	Edgar Thurston		hI	3
+42995	Castes and tribes of Southern India. Vol. 5 of 7	Edgar Thurston		hI	3
+42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston		I	3
+42993	Castes and tribes of Southern India. Vol. 3 of 7	Edgar Thurston		hI	2
 25037	War and the Weird	Forbes Phillips and R. Thurston Hopkins		!hpqz	
 41752	The city of beautiful nonsense	E. Temple Thurston		+l	
 21127	The Mystics: A Novel	Katherine Cecil Thurston		r	

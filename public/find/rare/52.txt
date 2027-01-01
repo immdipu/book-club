@@ -149,7 +149,7 @@ lets-read/5d1d57a1-fb2c-42a8-bad4-23dbb1eee925	Why Can't We Glow Like Fireflies?
 53210	Canterbury	W. Teignmouth Shore		h	5
 63363	Storia degli Italiani, vol. 02 (di 15)	Cesare Cantù	it	hz	
 70722	Storia degli Italiani, vol. 09 (di 15)	Cesare Cantù	it	h	
-64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	o	4
+64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	Io	4
 13173	Anna Liisa; Kotoa pois	Minna Canth	fi	d	
 60586	Il fantasma di Canterville e il delitto di Lord Savile	Oscar Wilde	it	ux	
 47276	Gli eretici d'Italia, vol. I	Cesare Cantù	it	h	
@@ -222,7 +222,7 @@ lets-read/17e65af1-62db-467c-9002-646713b39663	The Queen	Let’s Read		+A		https
 3841	Memoirs of Marguerite de Valois, Queen of Navarre — Complete	Queen Marguerite		bh	
 25802	Ruth Fielding on the St. Lawrence; Or, The Queer Old Man of the Thousand Islands	Alice B. Emerson		+ac	
 28283	Mary Queen of Scots	Jacob Abbott		bh	
-47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hz	
+47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hIz	
 70591	Elizabeth Montagu, the queen of the bluestockings, Volume 1 (of 2): Her correspondence from 1720 to 1761	Mrs. Montagu		+bh	4
 56200	Queen Anna's New World of Words; or, Dictionarie of the Italian and English Tongues	John Florio			2
 23869	Little Mr. Thimblefinger and His Queer Country	Joel Chandler Harris		+cfvx	
@@ -336,7 +336,7 @@ lets-read/17e65af1-62db-467c-9002-646713b39663	The Queen	Let’s Read		+A		https
 53644	Historical Characters in the Reign of Queen Anne	Mrs. Oliphant		h	9
 7585	Widger's Quotes and Images from A Woodland Queen by André Theuriet	André Theuriet		!	
 40553	The Queen Bee, and Other Nature Stories	Carl Ewald		+cny	
-44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ah	
+44306	A Noble Queen: A Romance of Indian History (Volume 1 of 3)	Meadows Taylor		ahI	
 61647	A Popular History of England, From the Earliest Times to the Reign of Queen Victoria; Vol. I	François Guizot		h	4
 24449	Queen Summer; Or, The Tourney of the Lily and the Rose	Walter Crane		fov	3
 71915	Venice: The queen of the Adriatic	Clara Erskine Clement Waters		h	3
@@ -357,19 +357,19 @@ lets-read/17e65af1-62db-467c-9002-646713b39663	The Queen	Let’s Read		+A		https
 15653	Dorothy Dale's Queer Holidays	Margaret Penrose		+c	3
 6910	Life of Her Most Gracious Majesty the Queen — Volume 1	Sarah Tytler		bh	
 21565	The Queen's Matrimonial Ladder	William Hone		dhou	19
-44789	A Noble Queen: A Romance of Indian History (Volume 3 of 3)	Meadows Taylor		hl	
+44789	A Noble Queen: A Romance of Indian History (Volume 3 of 3)	Meadows Taylor		hIl	
 47842	Queen Moo's Talisman: The Fall of the Maya Empire	Alice D. Le Plongeon		fhov	
 66173	Leaves From the Journal of Our Life in the Highlands, From 1848 to 1861	Queen of Great Britain Victoria		bht	
 43805	Little Books About Old Furniture. Volume II. The Period of Queen Anne	J. P. Blake and A. E. Reveirs-Hopkins		hj	3
 35161	Tales from Spenser, Chosen from the Faerie Queene	Sophia H. MacLehose and Edmund Spenser		acfv	
 3886	Memoirs of the Court of Marie Antoinette, Queen of France, Volume 3	Mme. Campan		bh	
 24442	Report on the Department of Ports and Harbours for the Year 1890-91	Australia. Queensland. Department of Ports and Harbours		h	
-44583	A Noble Queen: A Romance of Indian History (Volume 2 of 3)	Meadows Taylor		hl	
+44583	A Noble Queen: A Romance of Indian History (Volume 2 of 3)	Meadows Taylor		hIl	
 56516	Coppertop: The Queer Adventures of a Quaint Child	Harold Gaze		+cux	
 24565	Two Gallant Sons of Devon: A Tale of the Days of Queen Bess	Harry Collingwood		ah	
 2137	Rosamund, Queen of the Lombards: A Tragedy	Algernon Charles Swinburne		+dh	
 24822	The Queen's Twin and Other Stories	Sarah Orne Jewett		+y	
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 48524	Motor Matt's Queer Find; or, The Secret of the Iron Chest	Stanley R. Matthews		+a	
 3890	Memoirs of the Court of Marie Antoinette, Queen of France, Volume 7	Mme. Campan		bh	
 7086	Life of Her Most Gracious Majesty the Queen — Volume 2	Sarah Tytler		bh	
@@ -463,7 +463,7 @@ lets-read/17e65af1-62db-467c-9002-646713b39663	The Queen	Let’s Read		+A		https
 69223	Queer little people	Harriet Beecher Stowe		c	
 19259	His Heart's Queen	Georgie Sheldon		l	
 66325	A Crowned Queen: The Romance of a Minister of State	Sydney C. Grier		hl	
-66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+ae	
+66486	Nick Carter Stories No. 135. April 10, 1915; Straight to the Goal; Or, Nick Carter's Queer Challenge	Nicholas Carter		+aeI	
 31188	"Laramie;" Or, The Queen of Bedlam. A Story of the Sioux War of 1876	Charles King		h	
 74805	Queenie's whim, Volume 1 (of 3): A novel	Rosa Nouchette Carey			
 68513	Old Bear-Paw, the trapper king; or, The love of a Blackfoot queen	Henry M. Avery		+ahl	
@@ -497,7 +497,7 @@ lets-read/f23bd43a-46d1-44d1-ab0d-f3470c98590d	Baby Rani’s Four Visits	Let’s
 lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/af82f583-3458-40c7-a7fc-b30b5f80d8bb/The-Four-Friends__PORTRAIT_V12026.09.25T183225+0000.pdf	https://letsread-images.hamropatro.com/AHQK6nZHbeegzy28o8746e1wdjU=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/a3a76022-a1d3-4305-aed2-b67e87415eee.jpg
 72396	The complete works of John Gower, volume 4: The Latin works	John Gower		o	
 25538	Four American Indians: King Philip, Pontiac, Tecumseh, Osceola	Edson Leone Whitney and F. M. Perry		bh	
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 58988	Character Sketches of Romance, Fiction, and the Drama, Vol. 4	Ebenezer Cobham Brewer			
 27523	Masterpieces of Mystery in Four Volumes: Detective Stories			+ewy	
 23432	Masterpieces of Mystery in Four Volumes: Mystic-Humorous Stories			ewy	
@@ -521,7 +521,7 @@ lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A
 24854	The Eugenic Marriage, Volume 2 (of 4)	W. Grant Hague			
 55445	The Philosophy of Fine Art, volume 2 (of 4)	Georg Wilhelm Friedrich Hegel		jq	
 21936	Theft: A Play In Four Acts	Jack London		d	
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
 55623	The Philosophy of Fine Art, volume 3 (of 4)	Georg Wilhelm Friedrich Hegel		jq	
 2613	The History of England, from the Accession of James II — Volume 4	Thomas Babington Macaulay Macaulay		hz	
 60555	The Parochial History of Cornwall, Volume 1 (of 4)			h	
@@ -538,7 +538,7 @@ lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A
 71794	The history of our Navy from its origin to the present day, 1775-1897, vol. 1 (of 4)	John Randolph Spears		hz	26
 52719	Four and Twenty Fairy Tales			fvy	
 49611	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 4 (of 8)	W. B. Yeats		d	
-42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston			3
+42994	Castes and tribes of Southern India. Vol. 4 of 7	Edgar Thurston		I	3
 46234	Guingamor, Lanval, Tyolet, Bisclaveret: Four lais rendered into English prose	de France Marie		fhv	
 55426	William Wycherley [Four Plays]	William Wycherley		+du	
 71797	The history of our Navy from its origin to the present day, 1775-1897, vol. 4 (of 4)	John Randolph Spears		hz	36
@@ -550,11 +550,11 @@ lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A
 42933	Plotinos: Complete Works, v. 4	Plotinus		q	
 10357	Life of Johnson, Volume 4	James Boswell		b	
 48734	Les Misérables, v. 4/5: The Idyll and the Epic	Victor Hugo		h	
-71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		qr	
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		Iqr	
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 29363	Henry Esmond; The English Humourists; The Four Georges	William Makepeace Thackeray		h	2
 42062	Memoirs of the Life of Sir Walter Scott, Volume 4 (of 10)	J. G. Lockhart		b	
-46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
 74393	History of merchant shipping and ancient commerce, Volume 4 (of 4)	W. S. Lindsay		h	6
 50095	The Works of William Shakespeare [Cambridge Edition] [Vol. 4 of 9]	William Shakespeare		+d	
 11080	The Orations of Marcus Tullius Cicero, Volume 4	Marcus Tullius Cicero		h	
@@ -628,7 +628,7 @@ lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A
 8169	Gargantua and Pantagruel, Illustrated, Book 4	François Rabelais		au	2
 44209	A History of the Inquisition of Spain; vol. 4	Henry Charles Lea		h	
 57043	Memoirs of the Reign of King George the Third, Volume 1 (of 4)	Horace Walpole		h	
-62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fov	
+62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fIov	
 76809	A sailor's life under four sovereigns, Volume 2 (of 3)	Henry Keppel		bhtz	19
 24252	Four Young Explorers; Or, Sight-Seeing in the Tropics	Oliver Optic		ac	
 10801	The Literary Remains of Samuel Taylor Coleridge, Volume 4	Samuel Taylor Coleridge		qr	
@@ -677,7 +677,7 @@ lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A
 21264	The Four-Pools Mystery	Jean Webster		+e	
 46625	Œuvres Complètes de Frédéric Bastiat, tome 4	Frédéric Bastiat	fr	i	
 56919	Tableau historique et pittoresque de Paris depuis les Gaulois jusqu'à nos jours (Volume 4/8)	J. B. de Saint-Victor	fr	h	
-71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fqrv	
+71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
 11273	The Anti-Slavery Examiner, Part 3 of 4	American Anti-Slavery Society		h	
 2656	The Papers and Writings of Abraham Lincoln — Volume 4: The Lincoln-Douglas Debates	Abraham Lincoln		h	
 44432	Four Hundred Humorous Illustrations, Vol. 2 (of 2)			ju	48
@@ -703,7 +703,7 @@ lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A
 52056	The Mysteries of London, v. 3/4	George W. M. Reynolds		e	6
 39144	Under Four Administrations, from Cleveland to Taft	Oscar S. Straus		bh	
 6347	Hobson's Choice: A Lancashire Comedy in Four Acts	Harold Brighouse		+!du	
-12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fv	
+12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fIv	
 52230	Catalogue of the Manuscripts in the Spanish Language in the British Museum. Vol. 4	Pascual de Gayangos and British Museum. Department of Manuscripts			
 12464	A Compilation of the Messages and Papers of the Presidents. Volume 4, part 2: John Tyler			bh	
 35647	The Canadian Portrait Gallery - Volume 3 (of 4)	John Charles Dent		bh	
@@ -739,7 +739,7 @@ lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A
 74102	History of merchant shipping and ancient commerce, Volume 3 (of 4)	W. S. Lindsay		h	
 14097	Scientific American Supplement, No. 483, April 4, 1885			bs	17
 47490	Birds and Nature Vol. 09 No. 4 [April 1901]			n	
-78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke			3
+78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke		I	3
 51598	The Mentor: Shakespeare's Country, Vol. 4, Num. 8, Serial No. 108, June 1, 1916	William Winter		t	
 63383	The Wonder Clock; or, four & twenty marvellous Tales	Howard Pyle and Katharine Pyle		+cfvxy	28
 20535	The Merry-Thought: or the Glass-Window and Bog-House Miscellany. Parts 2, 3 and 4	Hurlothrumbo		ou	
@@ -761,7 +761,7 @@ lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A
 5811	Following the Equator: A Journey Around the World. Part 4	Mark Twain		t	
 32983	Harper's New Monthly Magazine, No. 22, March, 1852, Volume 4.				
 12463	A Compilation of the Messages and Papers of the Presidents. Volume 4, part 3: James Knox Polk			bh	
-71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fqrv	
+71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fIqrv	
 8490	Actes et Paroles, Volume 4: Depuis l'Exil 1876-1885	Victor Hugo	fr	h	
 14179	Theory of the Earth, With Proofs and Illustrations, Volume 2 (of 4)	James Hutton		s	
 29682	Erdgeist (Earth-Spirit): A Tragedy in Four Acts	Frank Wedekind		+!d	
@@ -771,7 +771,7 @@ lets-read/af82f583-3458-40c7-a7fc-b30b5f80d8bb	The Four Friends	Let’s Read		+A
 45026	The four Corners abroad	Amy Ella Blanchard		+ac	
 40973	Under the Stars and Bars: or, Memories of four years service with the Oglethorpes, of Augusta, Georgia	Walter A. Clark		bhz	
 45771	The International Magazine, Volume 4, No. 5, December 1851			h	
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 59191	Four Mystery Plays	Rudolf Steiner		dr	
 56326	The Poems of Madison Cawein, Volume 4 (of 5)	Madison Julius Cawein		o	
 27271	Dolly Reforming Herself: A Comedy in Four Acts	Henry Arthur Jones		du	

@@ -1,6 +1,6 @@
 13131	The Were-Wolf	Clemence Housman		fvx	
 71937	The writings of Clement of Alexandria, Vol. 1 (of 2)	Clement		hqr	
-55593	Travels in Peru and India	Clements R. Markham		hst	4
+55593	Travels in Peru and India	Clements R. Markham		hIst	4
 38662	The Life of George Borrow	Clement King Shorter		b	
 12045	Women in the fine arts, from the Seventh Century B.C. to the Twentieth Century A.D.	Clara Erskine Clement Waters		hj	5
 77576	The writings of the Apostolic Fathers	Pope Clement I and others			
@@ -286,10 +286,10 @@
 63324	Pulmusparvi	Jooseppi Mustakallio	fi	o	
 78573	Musta kotka: Tarinoita pojista	Bernt Lie	fi		
 78232	Mustaa ja kultaa	Heikki Asunta	fi	!	
-12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fv	
+12370	Bagh O Bahar, or Tales of the Four Darweshes	Amir Khusraw Dihlavi		fIv	
 49388	Sotileza	José María de Pereda	es		
 49584	Napoleonin sotilaan seikkailut	Arthur Conan Doyle	fi	aehuz	
-53326	Sotilaskertomuksia	Rudyard Kipling	fi	y	
+53326	Sotilaskertomuksia	Rudyard Kipling	fi	Iy	
 61237	Varastettu sotilassalaisuus: Bruce-Partington piirustukset	Arthur Conan Doyle	fi	e	
 63966	Tapaus sotilaan elämästä	Pierre Berton	fi	h	
 35998	Manual of the Enumeration	C. J. Coffman		r	

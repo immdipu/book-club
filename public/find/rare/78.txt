@@ -124,8 +124,8 @@ lets-read/f45e17ea-9bfb-4515-a4ca-b73892d94bc6	Dum Dum-a-Dum Biryani!	Let’s Re
 52633	J'accuse (Ich klage an): Zwei Jahre in französischer Gefangenschaft	Max Georg Brausewetter	de	bh	
 64388	Was ich geschaut: Novellen	Irma von Troll-Borostyání	de		
 78454	Wenn ich die Sonne grüße ...: Roman aus der Gegenwart	Elisabeth v. Maltzahn	de		
-23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fov	
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
+23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fIov	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
 18781	Hero and Leander	Christopher Marlowe		fov	
 21270	Five Hundred Dollars; or, Jacob Marlowe's Secret	Horatio Alger		+	
 27019	My Shipmate—Columbus	Stephen Marlowe		+!ax	
@@ -228,7 +228,7 @@ lets-read/f45e17ea-9bfb-4515-a4ca-b73892d94bc6	Dum Dum-a-Dum Biryani!	Let’s Re
 50035	Wives of the Prime Ministers, 1844-1906	Elizabeth Lee and Lucy Masterman		!bh	
 68255	A history of the Zulu Rebellion, 1906, and of Dinuzulu's arrest, trial, and expatriation	James Stuart		hz	3
 74216	La pénétration saharienne (1830-1906)	Augustin Bernard and Napoléon Lacroix	fr	h	3
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 24324	Chatterbox, 1906			cy	16
 47704	Masters in Art, Part 79, Volume 7, July, 1906: Ingres			bj	5
 63039	The journal of the American-Irish Historical Society, Vol. VI, 1906			h	

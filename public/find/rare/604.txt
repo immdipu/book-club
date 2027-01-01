@@ -3,7 +3,7 @@ lets-read/0b803965-3564-4d07-9dfe-5af5bdc58670	Tara Finds Her Stars	Let’s Read
 1197	Taras Bulba, and Other Tales	Nikolai Vasilevich Gogol		hy	
 10687	Tartarin de Tarascon	Alphonse Daudet	fr	+u	
 48836	Across the Reef: The Marine Assault of Tarawa	Joseph H. Alexander		!hz	8
-45430	Tara: A Mahratta Tale	Meadows Taylor		h	
+45430	Tara: A Mahratta Tale	Meadows Taylor		hI	
 2375	Tartarin de Tarascon	Alphonse Daudet		u	
 68486	The Kobzar of the Ukraine	Taras Shevchenko		+o	2
 1862	Tartarin of Tarascon	Alphonse Daudet		u	
@@ -370,7 +370,7 @@ lets-read/0b803965-3564-4d07-9dfe-5af5bdc58670	Tara Finds Her Stars	Let’s Read
 13566	Muuan markkinamies	Juhani Aho	fi		
 56982	Juha Joutsia	Maila Talvio	fi		
 62446	Juhannuksena: Kolminäytöksinen huvinäytelmä	Selma Anttila	fi	d	
-60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fv	
+60201	Letture sopra la mitologia vedica	Angelo De Gubernatis	it	fIv	
 26231	Transfusión	Enrique de Vedia	es		
 50019	Mestari Olavin häät	C. Georg Starbäck	fi	hl	
 71787	Munkin häät	Conrad Ferdinand Meyer	fi	h	

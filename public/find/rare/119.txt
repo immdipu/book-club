@@ -54,9 +54,9 @@ lets-read/a3839720-5827-42a4-ad68-4768f82784a5	Seeking For Younger Sister	Let’
 74447	Discourses of Brigham Young	Brigham Young		hr	
 10799	Clarissa Harlowe; or the history of a young lady — Volume 5	Samuel Richardson			
 11860	Black Beauty, Young Folks' Edition	Anna Sewell		+c	
-48996	India and Tibet	Francis Edward Younghusband		h	5
+48996	India and Tibet	Francis Edward Younghusband		hI	5
 48042	Main Currents in Nineteenth Century Literature - 6. Young Germany	Georg Brandes		h	
-43595	Alive in the jungle: A story for the young	Eleanor Stredder		+ac	
+43595	Alive in the jungle: A story for the young	Eleanor Stredder		+acI	
 11364	Clarissa Harlowe; or the history of a young lady — Volume 6	Samuel Richardson			
 42142	A Young Inventor's Pluck; or, The Mystery of the Willington Legacy	Edward Stratemeyer		+ac	
 42066	The Young Marooners on the Florida Coast	F. R. Goulding		ac	
@@ -84,7 +84,7 @@ lets-read/a3839720-5827-42a4-ad68-4768f82784a5	Seeking For Younger Sister	Let’
 47026	Fletcherism: What It Is; Or, How I Became Young at Sixty	Horace Fletcher			
 52444	Stories of the Gorilla Country, Narrated for Young People	Paul B. Du Chaillu		act	3
 11889	Clarissa Harlowe; or the history of a young lady — Volume 7	Samuel Richardson			
-49329	Young India	Lala Lajpat Rai		h	2
+49329	Young India	Lala Lajpat Rai		hI	2
 43898	Florence Nightingale, the Angel of the Crimea: A Story for Young People	Laura Elizabeth Howe Richards		bchz	
 5128	The Young Carthaginian: A Story of The Times of Hannibal	G. A. Henty		ah	
 24585	The Story of Cole Younger, by Himself	Cole Younger		bhz	
@@ -92,13 +92,13 @@ lets-read/a3839720-5827-42a4-ad68-4768f82784a5	Seeking For Younger Sister	Let’
 40344	Poems, 1916-1918	Francis Brett Young		o	
 5843	The Young Step-Mother; Or, A Chronicle of Mistakes	Charlotte M. Yonge			
 17110	The Young Man and the World	Albert J. Beveridge			
-39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		t	8
+39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		It	8
 12791	Wells Brothers: The Young Cattle Kings	Andy Adams		+a	
 48111	The Kingdom of the Yellow Robe	Ernest Young		hrt	3
 23113	To My Younger Brethren: Chapters on Pastoral Life and Work	H. C. G. Moule		r	
 3234	The Letters of the Younger Pliny, First Series — Volume 1	the Younger Pliny		h	
 20819	Aims and Aids for Girls and Young Women	G. S. Weaver			
-47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hz	3
+47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hIz	3
 46188	Elsie's Young Folks in Peace and War	Martha Finley		ach	
 4114	Christopher Columbus and the New World of His Discovery — Volume 7	Filson Young		h	
 20709	From Pole to Pole: A Book for Young People	Sven Anders Hedin		act	4
@@ -225,7 +225,7 @@ lets-read/a3839720-5827-42a4-ad68-4768f82784a5	Seeking For Younger Sister	Let’
 17934	A practical directory for young Christian females: being a series of letters from a brother to a younger…	Harvey Newcomb		r	
 23875	The Relief of Mafeking	Filson Young		hz	
 43509	The Motor Boys Across the Plains; or, The Hermit of Lost Lake	Clarence Young		+ac	
-16808	The Story of the Guides	G. J. Younghusband		hz	
+16808	The Story of the Guides	G. J. Younghusband		hIz	
 69531	Advice to young men and boys	B. B. Comegys		r	
 19595	Essays on Various Subjects, Principally Designed for Young Ladies	Hannah More			
 45582	Jack Ranger's Gun Club; Or, From Schoolroom to Camp and Trail	Clarence Young		+ac	
@@ -410,8 +410,8 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 26410	Peak's Island	Anna W. Ford Piper		hl	
 14749	The high deeds of Finn, and other bardic romances of ancient Ireland	T. W. Rolleston		fv	5
 26935	Conservation Reader	Harold W. Fairbanks		cn	5
-47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hz	
-15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		ht	
+47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hIz	
+15483	Rambles and Recollections of an Indian Official	W. H. Sleeman		hIt	
 42749	Some Heroes of Travel	W. H. Davenport Adams		acht	
 67629	An Illustrated Dictionary of Words used in Art and Archaeology	John W. Mollett		j	
 25495	Liesje van den Lompenmolen	W. Heimburg	nl		
@@ -535,7 +535,7 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 942	Green Mansions: A Romance of the Tropical Forest	W. H. Hudson		al	
 53030	Lilliput Lyrics	W. B. Rands		+co	24
 65253	A Handbook of Modern Japan	Ernest W. Clement		h	8
-11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!jor	
+11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!Ijor	
 7785	Leonardo Da Vinci	Maurice W. Brockwell		!bj	
 42655	The Civil War Through the Camera	Henry W. Elson		hz	26
 70140	The early English cotton industry	George W. Daniels		h	
@@ -597,7 +597,7 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 5846	The Adventures of Poor Mrs. Quack	Thornton W. Burgess		+!ac	
 71828	The Todas	W. H. R. Rivers			30
 5795	The Secret Rose	W. B. Yeats		fvy	
-16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		h	
+16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		hI	
 309	Rhymes of a Rolling Stone	Robert W. Service		+!o	
 27988	Museum of Antiquity: A Description of Ancient Life	L. W. Yaggy and T. L. Haines		h	18
 46950	The Adventures of Bob White	Thornton W. Burgess		+!cn	6
@@ -613,7 +613,7 @@ lets-read/a80e0704-e540-4021-8cc6-edb9f66ced98	Tim Finds H and W Words	Let’s R
 49613	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 6 (of 8)	W. B. Yeats		o	
 51425	The Autobiography of a Super-Tramp	W. H. Davies		b	
 46988	Mother West Wind "When" Stories	Thornton W. Burgess		+!cfvy	8
-36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfvy	
+36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfIvy	
 75012	The mystery of Cabin Island	Franklin W. Dixon		+ace	
 37532	The Scottish Fairy Book	Elizabeth W. Grierson		fvy	3
 27547	British Borneo	W. H. Treacher		h	

@@ -285,7 +285,7 @@ lets-read/eec2ab87-4d34-4588-8b73-34ce6dfa20b4	Joongedai's Things	Let’s Read		
 33668	Springtime and Other Essays	Francis Darwin		n	
 73802	Essays in eugenics	Francis Galton		s	
 15458	Essai sur la littérature merveilleuse des noirs, suivi de Contes indigènes de l'Ouest africain français - Tome…	François-Victor Equilbecq	fr	fv	
-16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hqr	
+16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hIqr	
 49097	Killing for Sport: Essays by Various Writers			q	
 36774	The Teacher: Essays and Addresses on Education	George Herbert Palmer and Alice Freeman Palmer		q	
 18135	Dreamthorp: A book of essays written in the country	Alexander Smith			

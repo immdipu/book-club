@@ -12,7 +12,7 @@ lets-read/cdd3cf60-a392-40d4-b7d0-46fdd8d94c9e	Subu and the Mountain	Let’s Rea
 26244	Cavanagh, Forest Ranger: A Romance of the Mountain West	Hamlin Garland		+l	
 46906	Palmer's Journal of Travels Over the Rocky Mountains, 1845-1846	Joel Palmer		abht	
 1916	The Great Stone Face, and Other Tales of the White Mountains	Nathaniel Hawthorne		y	
-40751	The Old Man of the Mountain	Herbert Strang		+a	2
+40751	The Old Man of the Mountain	Herbert Strang		+aI	2
 41557	Burial Mounds of the Northern Sections of the United States	Cyrus Thomas		h	4
 52395	Journal of my journey over the mountains	George Washington		bht	
 66791	The City of the Saints, and Across the Rocky Mountains to California	Richard Francis Burton		ht	7
@@ -57,7 +57,7 @@ lets-read/cdd3cf60-a392-40d4-b7d0-46fdd8d94c9e	Subu and the Mountain	Let’s Rea
 42447	The Heart of the White Mountains, Their Legend and Scenery	Samuel Adams Drake		aftv	30
 55997	An Illustrated Handbook of Mount Vernon, the Home of Washington	Mount Vernon Ladies' Association of the Union		hjn	7
 76162	André Michaux's Travels into Kentucky, 1793-96; François André Michaux's Travels West of Alleghany Mountains…	André Michaux and others		bhst	4
-42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abt	
+42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abIt	
 52417	Legends from River & Mountain	Carmen Sylva and Alma Strettell		+fvy	
 14546	Betty Gordon at Mountain Camp; Or, The Mystery of Ida Bellethorne	Alice B. Emerson		+ace	
 47339	Flowers of mountain and plain	Edith S. Clements		!ns	3
@@ -165,7 +165,7 @@ lets-read/cdd3cf60-a392-40d4-b7d0-46fdd8d94c9e	Subu and the Mountain	Let’s Rea
 10831	The Village in the Mountains; Conversion of Peter Bayssière; and History of a Bible	Sampson Vryling Stoddard Wilder		hr	
 69412	Mountains and molehills; or, Recollections of a burnt journal	Frank Marryat		ht	8
 12937	Out with Gun and Camera; or, The Boy Hunters in the Mountains	Edward Stratemeyer		+ac	
-69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		t	
+69510	Goa and the Blue Mountains; or, Six months of sick leave	Richard Francis Burton		It	
 31122	The Mystery of Witch-Face Mountain, and Other Stories	Charles Egbert Craddock		fvy	
 30574	Shadow Mountain	Dane Coolidge		+	
 59192	Kings Mountain National Military Park, South Carolina	George C. Mackenzie		hz	4
@@ -320,7 +320,7 @@ lets-read/cdd3cf60-a392-40d4-b7d0-46fdd8d94c9e	Subu and the Mountain	Let’s Rea
 56604	Hänen ylhäisyytensä seikkailu: Salapoliisiromaani	Sven Elvestad	fi	e	
 66067	Salattu maa: Suurmetsästäjä Allan Quatermainin seikkailuja Keski-Afrikassa	H. Rider Haggard	fi	a	
 73892	Salaliittolaiset: Romaani Ranskan vallankumouksesta	Alexandre Dumas	fi	!h	
-72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	e	
+72780	Cloomber Hallin salaisuus	Arthur Conan Doyle	fi	eI	
 73471	Ihminen uusimpien tieteellisten ja salatieteellisten tutkimusten valossa: Viisi esitelmää	Willie Angervo	fi	qr	
 73635	Sala-kauppa: Ilveilys neljässä näytöksessä	Gotthard Corander	fi	dlu	
 48145	Salaminin kuninkaat: Murhe-näytelmä viidessä näytöksessä	Johan Ludvig Runeberg	fi	d	
@@ -446,7 +446,7 @@ lets-read/cdd3cf60-a392-40d4-b7d0-46fdd8d94c9e	Subu and the Mountain	Let’s Rea
 50887	Ligeia und andere Novellen; Sieben Gedichte	Edgar Allan Poe	de	owy	
 33110	Corporal 'Lige's Recruit: A Story of Crown Point and Ticonderoga	James Otis		ah	3
 11631	The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 553, June 23, 1832				
-66595	Monumentum Ancyranum: The Deeds of Augustus	Emperor of Rome Augustus		bh	
+66595	Monumentum Ancyranum: The Deeds of Augustus	Augustus		bh	
 33723	"Phiz" (Hablot Knight Browne), a Memoir.	Frederic George Kitton		bj	
 34787	Fish Populations, Following a Drought, in the Neosho and Marais des Cygnes Rivers of Kansas	James E. Deacon		!ns	
 59926	Le blé en herbe: roman	Colette	fr	+	

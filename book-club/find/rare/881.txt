@@ -1,12 +1,12 @@
 9404	The Story of the Malakand Field Force: An Episode of Frontier War	Winston Churchill		!hz	
 25604	A Manual of the Malay language	William Edward Maxwell			
 2530	The Malay Archipelago, Volume 1	Alfred Russel Wallace		nst	
-38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			ht	
+38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			hIt	
 2539	The Malay Archipelago, Volume 2	Alfred Russel Wallace		nt	
 25761	St. Bernard of Clairvaux's Life of St. Malachy of Armagh	Bernard		bh	
 27784	Tales of the Malayan Coast	Rounsevelle Wildman		ay	
 43017	Mala Hierba	Pío Baroja	es		
-11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hz	
+11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hIz	
 43033	La lucha por la vida: Mala hierba	Pío Baroja	es		
 4231	The malady of the century	Max Simon Nordau		l	
 7346	Among Malay Pirates : a Tale of Adventure and Peril	G. A. Henty		ah	
@@ -15,7 +15,7 @@
 7095	Malayan Literature: Comprising Romantic Tales, Epic Poetry and Royal Chronicles			+flov	
 27422	Through the Malay Archipelago	Emily Richings		t	
 23371	Blown to Bits: The Lonely Man of Rakata, the Malay Archipelago	R. M. Ballantyne		ah	
-20908	Aan de kust van Malabar	Émile Deschamps	nl	ht	
+20908	Aan de kust van Malabar	Émile Deschamps	nl	hIt	
 43389	Une Maladie Morale: Le mal du siècle	Paul Charpentier	fr	hq	
 76055	Malay sketches	Frank Athelstane Swettenham		ty	
 44405	Singapore, Malacca, Java.	Fedor Jagor	de	t	3

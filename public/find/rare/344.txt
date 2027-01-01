@@ -55,7 +55,7 @@
 63767	Una excursión a los indios ranqueles - Tomo 2	Lucio V. Mansilla	es	ht	
 46771	Comentarios a la Constitucion de los Estados Unidos de América	James Kent	es	h	
 57955	Los entremeses	Miguel de Cervantes Saavedra	es	du	
-64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	o	4
+64775	Los Lusíadas: Poema épico en diez cantos	Luís de Camões	es	Io	4
 32178	Los gringos; or, An inside view of Mexico and California: with wanderings in Peru, Chili, and Polynesia	H. A. Wise		at	
 18580	Los favores del mundo	Juan Ruiz de Alarcón	es	d	
 65486	Dramas (1 de 2): Hernani; El Rey se divierte; Los Burgraves	Victor Hugo	es	d	7

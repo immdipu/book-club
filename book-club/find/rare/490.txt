@@ -74,7 +74,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 1508	The Taming of the Shrew	William Shakespeare		+d	
 74220	Agricola: A study of agriculture and rustic life in the Greco-Roman world from the point of view of labour	William Emerton Heitland		hs	
 1568	Poems	William Ernest Henley		o	
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
 51469	Self-Control, Its Kingship and Majesty	William George Jordan		q	
 2270	Shakespeare's First Folio	William Shakespeare		+d	2
 27786	The Rough Road	William John Locke		+h	
@@ -100,7 +100,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 36776	Inventions in the century	William H. Doolittle		h	
 63832	The castles and abbeys of England; Vol. 2 of 2	William Beattie		hj	21
 10102	The Czar's Spy: The Mystery of a Silent Love	William Le Queux		e	
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 241	Clotelle; Or, The Colored Heroine, a tale of the Southern States; Or, The President's Daughter	William Wells Brown			
 46455	Life on a Mediaeval Barony	William Stearns Davis		h	4
 25096	The Roman Traitor, Vol. 2	Henry William Herbert		h	
@@ -194,7 +194,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 1516	King Henry IV, Part 1	William Shakespeare		+dh	
 3053	Signs of Change	William Morris			
 1566	The Evolution of Modern Medicine	William Osler		h	
-13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		r	
+13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		Ir	
 49637	Account of the Russian Discoveries between Asia and America	William Coxe		h	
 51213	The Art of Bookbinding: A practical treatise, with plates and diagrams	Joseph William Zaehnsdorf		j	5
 44391	The Arts and Crafts of Older Spain, Volume 1 (of 3)	Leonard Williams		hj	3
@@ -253,7 +253,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 37736	Encyclopaedia Britannica, 11th Edition, "French Literature" to "Frost, William"				
 38735	Highways and Byways in Cambridge and Ely	John William Edward Conybeare		hjt	8
 41358	Practical Mind-Reading	William Walker Atkinson		p	
-11212	Modern India	William Eleroy Curtis		ht	3
+11212	Modern India	William Eleroy Curtis		hIt	3
 19412	Set in Silver	C. N. Williamson and A. M. Williamson		al	
 15835	William Lilly's History of His Life and Times, from the Year 1602 to 1681	William Lilly		bhr	
 42317	Industrial Arts Design	William H. Varnum		j	5
@@ -342,7 +342,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 57379	The Nile in 1904	William Willcocks		s	7
 33346	How to tell the Birds from the Flowers, and other Wood-cuts	Robert Williams Wood		nou	6
 12970	The Head Hunters of Northern Luzon	Cornélis De Witt Willcox		ht	
-53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		ht	
+53400	The East India Vade-Mecum, Volume 1 (of 2)	Thomas Williamson		hIt	
 19304	Secret History Revealed By Lady Peggy O'Malley	C. N. Williamson and A. M. Williamson		al	
 17342	The Motor Maid	C. N. Williamson and A. M. Williamson		au	
 49043	American Scenery, Vol. 2 (of 2)	Nathaniel Parker Willis		jt	
@@ -370,7 +370,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 47690	Canadian Scenery, Volume 1 (of 2)	Nathaniel Parker Willis		ht	7
 42169	The Pit Town Coronet: A Family Mystery, Volume 3 (of 3)	C. J. Wills		e	
 38470	Lord John in New York	C. N. Williamson and A. M. Williamson		el	
-77003	With the Indians in France	James Willcocks		bhz	
+77003	With the Indians in France	James Willcocks		bhIz	
 41372	Willis's Current Notes, No. 14, February 1852			h	
 65465	The Professor's House	Willa Cather		+	
 52460	Emerson on Sound Money	Willis George Emerson		hi	
@@ -401,7 +401,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 20815	A Soldier of the Legion	C. N. Williamson and A. M. Williamson		l	
 17743	Rosemary: A Christmas story	C. N. Williamson and A. M. Williamson		+	
 19569	The guests of Hercules	C. N. Williamson and A. M. Williamson			
-51472	The East India Vade-Mecum, Volume 2 (of 2)	Thomas Williamson		jt	
+51472	The East India Vade-Mecum, Volume 2 (of 2)	Thomas Williamson		Ijt	
 76398	Women: an inquiry	Willa Muir		!q	
 25281	Briefless Ballads and Legal Lyrics	James Williams		ou	
 59101	The Printer in Eighteenth-Century Williamsburg	Parke Rouse		!h	
@@ -474,7 +474,7 @@ lets-read/d1c2b686-4e9f-434d-8166-c88e612d500e	Who Will Win?	Let’s Read		+A		h
 76408	Willy's travels on the railroad: Intended for young children	Mrs. Marcet		c	
 15832	Vallankumouksen vyöryssä: Novelli	Elvira Willman	fi	h	
 34919	Vision House	C. N. Williamson and A. M. Williamson		+l	
-61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard			
+61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard		I	
 73075	Willow the king: The story of a cricket match	J. C. Snaith		+u	
 30907	Rosemary in Search of a Father	C. N. Williamson and A. M. Williamson		+	
 66180	Sketches	Nathaniel Parker Willis		+	

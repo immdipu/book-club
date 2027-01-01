@@ -30,7 +30,7 @@ lets-read/6d53dcca-3d64-43ba-b446-329b08127021	The Missing Piece	Let’s Read		+
 24000	Miss Mackenzie	Anthony Trollope		l	
 41400	Miss Eden's Letters	Emily Eden		bh	
 55819	The Story of Lutheran Missions	Elsie Singmaster		!h	2
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 60025	Miss Leslie's Complete Cookery	Eliza Leslie		+k	
 52194	Bob Burton; or, The Young Ranchman of the Missouri	Horatio Alger		+a	
 11531	The Life of Marie de Medicis, Queen of France, Consort of Henri IV, and Regent of the Kingdom under Louis XIII…	Miss Pardoe		bh	
@@ -55,7 +55,7 @@ lets-read/6d53dcca-3d64-43ba-b446-329b08127021	The Missing Piece	Let’s Read		+
 59737	The Common Rocks and Minerals of Missouri	W. D. Keller		!s	5
 42154	Miss Leslie's Lady's New Receipt-Book, 3rd ed.	Eliza Leslie		+k	
 8906	Mary Slessor of Calabar: Pioneer Missionary	W. P. Livingstone		bhr	
-2056	The Life of William Carey, Shoemaker & Missionary	George Smith		bhr	
+2056	The Life of William Carey, Shoemaker & Missionary	George Smith		bhIr	
 6677	Seventy-Five Receipts for Pastry, Cakes and Sweetmeats, by Miss Leslie	Eliza Leslie		+k	
 53227	The American Missionary — Volume 32, No. 06, June, 1878			hr	
 11763	The American Missionary — Volume 42, No. 02, February, 1888			hr	
@@ -110,13 +110,13 @@ lets-read/6d53dcca-3d64-43ba-b446-329b08127021	The Missing Piece	Let’s Read		+
 61100	Charles W. Quantrell: a true history of his guerrilla warfare on the Missouri and Kansas border during the…	Harrison Trow and John P. Burch		bhz	
 26195	The American Missionary — Volume 48, No. 07, July, 1894			hr	
 74994	John G. Paton, missionary to the New Hebrides, volume 3 (of 3): An autobiography edited by his brother	John Gibson Paton		bhrt	
-40142	Miss Stuart's Legacy	Flora Annie Webster Steel			
+40142	Miss Stuart's Legacy	Flora Annie Webster Steel		I	
 53376	The American Missionary — Volume 32, No. 09, September, 1878			hr	
 8814	The Journal of a Mission to the Interior of Africa, in the Year 1805	Mungo Park		bht	
 53340	The American Missionary — Volume 32, No. 08, August, 1878			h	
 53058	The American Missionary — Volume 32, No. 01, January, 1878			hr	
 48404	The Hero of Manila: Dewey on the Mississippi and the Pacific	Rossiter Johnson		bhz	2
-48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hl	
+48744	The Missionary: An Indian Tale; vol. III	Sydney Morgan		hIl	
 5211	The Famous Missions of California	William Henry Hudson		h	
 55378	Miss Mephistopheles: A Novel	Fergus Hume		+	
 20093	The American Missionary — Volume 50, No. 04, April, 1896			hr	
@@ -197,7 +197,7 @@ lets-read/6d53dcca-3d64-43ba-b446-329b08127021	The Missing Piece	Let’s Read		+
 54636	The American Missionary — Volume 34, No. 02, February, 1880			hr	
 75800	John G. Paton, missionary to the New Hebrides, volume 2 (of 3): An autobiography edited by his brother	John Gibson Paton		bhr	
 3491	Missy	Dana Gatlin		c	
-48742	The Missionary: An Indian Tale; vol. I	Sydney Morgan		hl	
+48742	The Missionary: An Indian Tale; vol. I	Sydney Morgan		hIl	
 53709	The American Missionary — Volume 32, No. 03, March, 1878			hr	
 54792	The American Missionary — Volume 32, No. 12, December, 1878			hr	
 11099	More Seeds of Knowledge; Or, Another Peep at Charles	Miss Corner		c	
@@ -246,7 +246,7 @@ lets-read/6d53dcca-3d64-43ba-b446-329b08127021	The Missing Piece	Let’s Read		+
 57421	Rockets, Missiles, and Spacecraft of the National Air and Space Museum, Smithsonian Institution	Lynne C. Murphy		!h	11
 54234	The American Missionary — Volume 33, No. 07, July, 1879			h	
 4388	The Jesuit Missions : A Chronicle of the Cross in the Wilderness	Thomas Guthrie Marquis		h	
-48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hl	
+48743	The Missionary: An Indian Tale; vol. II	Sydney Morgan		hIl	
 54850	The American Missionary — Volume 34, No. 09, September, 1880			hr	
 55678	Mrs. Radigan: Her Biography, with that of Miss Pearl Veal, and the Memoirs of J. Madison Mudison	Nelson Lloyd			
 73291	Au Hoggar: mission de 1922	Conrad Kilian	fr	nst	6
@@ -533,7 +533,7 @@ lets-read/6b7de37e-3f89-44f5-906c-139c50cb4170	Lorna the Soccer Star	Let’s Rea
 71817	Mistä ihmiset elävät: ynnä muita kertomuksia	Lev Lvovich Tolstoy	fi	y	
 68246	Laki on kuollut — mutta tuomari on elävä	Anatole France	fi	q	
 28035	Elävänä haudattu: Tosi kertomus vuodelta 1857 (Ps. 85, 10)	Oskar Höcker	fi	h	
-33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ah	9
+33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ahI	9
 32179	Η βοσκοπούλα με τα μαργαριτάρια και άλλες μικρές ιστορίες	Paulos Nirvanas	el	ly	
 32386	Το συναξάρι του Παπά-Παρθένη κι' άλλες νησιώτικες ιστορίες	Paulos Nirvanas	el	y	
 33577	Η μαζώχτρα κι άλλες ιστορίες	Argyris Eftaliotis	el	y	

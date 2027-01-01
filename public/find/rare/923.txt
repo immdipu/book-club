@@ -21,7 +21,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 19469	Poems Teachers Ask For, Book Two			+o	
 53300	Nature's Teachings: Human Invention Anticipated by Nature	J. G. Wood		s	26
 16658	Piano and song: How to teach, how to learn, and how to form a judgment of musical performances	Friedrich Wieck		j	
-38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhr	
+38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhIr	
 12769	How to Teach	George D. Strayer and Naomi Norsworthy		!	
 25711	Freedom in Science and Teaching.	Ernst Haeckel		s	
 70630	Public opinion and the teaching of history in the United States	Bessie Louise Pierce		!h	
@@ -54,7 +54,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 6109	How to Study and Teaching How to Study	Frank M. McMurry			
 54628	The History Teacher's Magazine, Vol. I, No. 2, October, 1909			h	
 11580	The Teaching of Jesus	George Jackson		r	
-13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr	
+13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		Iqr	
 36774	The Teacher: Essays and Addresses on Education	George Herbert Palmer and Alice Freeman Palmer		q	
 38248	Pottery, for Artists, Craftsmen & Teachers	George James Cox		j	2
 15800	How to Teach Religion	George Herbert Betts		r	

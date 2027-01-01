@@ -60,7 +60,7 @@ lets-read/70ff7d31-fc41-4dc4-8f28-652b40865aba	Tumi Goes to the Park	Let’s Rea
 5266	Travels in the Interior of Africa — Volume 01	Mungo Park		ht	
 60929	Our National Parks	John Muir		n	3
 53141	Popular Official Guide to the New York Zoological Park (September 1915)	William T. Hornaday		hn	10
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 6235	The Battle of the Strong: A Romance of Two Kingdoms — Volume 6	Gilbert Parker		+hl	
 59843	The Palace and Park	Samuel Phillips and others		hjt	10
 42112	The Yellowstone National Park: Historical and Descriptive	Hiram Martin Chittenden		hn	7
@@ -153,7 +153,7 @@ lets-read/70ff7d31-fc41-4dc4-8f28-652b40865aba	Tumi Goes to the Park	Let’s Rea
 40835	The Pauper of Park Lane	William Le Queux		+	
 55857	Cynthia Ann Parker	James T. DeShields		bh	
 6185	A Romany of the Snows, Complete	Gilbert Parker		+a	
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 40824	Another Summer: The Yellowstone Park and Alaska	Charles J. Gillis		t	
 52971	The Indians of Carlsbad Caverns National Park	Jack R. Williams		h	2
 53648	Trip to the West and Texas	A. A. Parker		ht	

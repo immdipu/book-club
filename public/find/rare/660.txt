@@ -71,7 +71,7 @@
 27139	A Leaf from the Old Forest	John D. Cossar		o	
 39442	A Study of the Bhâgavata Purâna; or, Esoteric Hinduism			r	2
 13686	Nang Bata Pa Kami	Pura Medrano	tl	l	
-7169	Mârkandeya Purâna, Books VII and VIII			+frv	
+7169	Mârkandeya Purâna, Books VII and VIII			+fIrv	
 48971	Jussi Puranen: Jutelma osuustoimintakauden esiajoilta	Maiju Lassila	fi		
 27658	Het Verloren Tooverland	J. Blicher-Clausen	nl	+	
 26713	Norman Ten Hundred: A Record of the 1st (Service) Bn. Royal Guernsey Light Infantry	A. Stanley Blicq		!hz	

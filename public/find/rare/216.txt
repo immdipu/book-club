@@ -132,7 +132,7 @@
 55570	Postal Riders and Raiders	W. H. Gantz		h	
 74852	A message from Mars: A fantastic comedy in three acts	Richard Ganthony		+dux	
 66809	Survival at Altitude for Heavy and Very Heavy Bomber Crews	United States. Army Air Forces. Air Force		hz	4
-56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hj	3
+56136	Die altindische Säule: Ein Beitrag zur Säulenkunde	Hans Sohrmann	de	hIj	3
 76156	Altitude	Leland Jamieson		+ay	
 3660	Out of the Triangle: A Story of the Far East	Mary E. Bamford		+h	
 53397	Näin puhui Zarathustra: Kirja kaikille eikä kenellekään	Friedrich Wilhelm Nietzsche	fi	q	

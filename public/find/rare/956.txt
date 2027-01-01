@@ -78,7 +78,7 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 37997	The American Reformed Cattle Doctor	George H. Dadd		n	
 59723	History of the Jesuits: Their origin, progress, doctrines, and designs	G. B. Nicolini		h	
 69392	Eminent doctors: Their lives and their work; Vol. 2 of 2	G. T. Bettany		bh	
-13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cr	
+13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cIr	
 48278	Rites and Ritual: A Plea for Apostolic Doctrine and Worship	Philip Freeman		hr	
 76193	Mr. Ray's travels, Vol. 2: A collection of curious travels and voyages. Containing Dr Leonhart Rauwolf's…	John Ray and Leonhard Rauwolf		hst	
 47182	The Vitality of Mormonism: Brief Essays on Distinctive Doctrines of the Church of Jesus Christ of Latter-day…	James E. Talmage		r	
@@ -115,7 +115,7 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 11589	Le Docteur Ox	Jules Verne	fr	ux	
 31023	The First Airplane Diesel Engine: Packard Model DR-980 of 1928	Robert B. Meyer		hs	
 53465	Lessons in the Small Catechism of Dr. Martin Luther	George Mezger and Martin Luther		+r	
-13300	The Doctrine and Practice of Yoga	A. P. Mukerji		qr	
+13300	The Doctrine and Practice of Yoga	A. P. Mukerji		Iqr	
 14454	The Doctor's Dilemma	Hesba Stretton		+	
 19082	The Destiny of the Soul: A Critical History of the Doctrine of a Future Life	William Rounseville Alger		hqr	
 73111	Lives of the Queens of England of the House of Hanover, volume 1 (of 2)	Dr. Doran		h	
@@ -212,7 +212,7 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 74156	Immortality proved by the testimony of sense: In which is contemplated the doctrine of spectres and the…	Abraham Cummings		qr	
 57556	Doctor Rabbit and Ki-Yi Coyote	Thomas C. Hinkle		+ac	
 37338	The Crime Doctor	E. W. Hornung		+e	
-76355	The story of Dr. Duff	A. L. O. E.		br	
+76355	The story of Dr. Duff	A. L. O. E.		bIr	
 34946	The Witch Doctor and other Rhodesian Studies	Frank Worthington		+!y	
 6809	The Doctor's Daughter	Vera			
 23413	The Princess And The Jewel Doctor	Robert Hichens		+	
@@ -480,7 +480,7 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 55000	Mark Manning's Mission: The Story of a Shoe Factory Boy	Horatio Alger		+a	
 12053	Gladius Dei; Schwere Stunde	Thomas Mann	de		
 45123	Zwischen den Rassen: Roman	Heinrich Mann	de	+	
-43586	A Popular Account of the Manners and Customs of India	Charles Acland		ht	
+43586	A Popular Account of the Manners and Customs of India	Charles Acland		hIt	
 46435	Practical Instruction for Detectives: A Complete Course in Secret Service Study	Emmerson Wain Manning			
 20105	The Land We Live In	Henry Mann		h	
 60943	Primitive Manners and Customs	James Anson Farrer		f	
@@ -508,7 +508,7 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 68987	On the manner of negotiating with princes	Monsieur de Callières		!h	
 33188	Lessons on Manners for School and Home Use	Edith E. Wiggin		c	
 54495	How to Teach Manners in the School-room	Julia M. Dewey		+	
-26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		ht	
+26781	Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the…	Johann Gottfried Haensel		hIt	
 70165	Elizabeth Hooton: First Quaker woman preacher (1600-1672)	Emily Manners		bh	
 15567	An Account of the Customs and Manners of the Micmakis and Maricheets Savage Nations, Now Dependent on the…	Antoine Simon Maillard		h	
 5353	Guy Mannering, Or, the Astrologer — Volume 01	Walter Scott		h	
@@ -634,7 +634,7 @@ lets-read/4d895137-8f20-4d5a-bbd8-b30986c4904a	Doctor Vin	Let’s Read		+A		http
 47928	Time Telling through the Ages	Harry Chase Brearley		h	5
 57442	Royalty in All Ages	T. F. Thiselton-Dyer		h	
 61536	The Dark Ages, 476-918	Charles Oman		h	2
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
 42110	The Seven Ages of Man	Ralph Bergengren		u	
 48588	English Industries of the Middle Ages	L. F. Salzman		!h	
 10531	Beacon Lights of History, Volume 05: The Middle Ages	John Lord		h	

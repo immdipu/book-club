@@ -12,7 +12,7 @@ lets-read/3e0d7da3-3284-42d2-8288-32fe39163c6c	Too Many Bananas	Let’s Read		+A
 21599	Tum Tum, the Jolly Elephant: His Many Adventures	Richard Barnum		+ac	
 17112	Many Thoughts of Many Minds				
 4758	Late Lyrics and Earlier, With Many Other Verses	Thomas Hardy		+o	
-44968	Peeps at Many Lands—India	John Finnemore		t	
+44968	Peeps at Many Lands—India	John Finnemore		It	
 39347	Caricature and Other Comic Art in All Times and Many Lands.	James Parton		hju	8
 25976	Peeps At Many Lands: Australia	Frank Fox		!hnt	5
 32424	Arthur O'Leary: His Wanderings And Ponderings In Many Lands	Charles Lever		tu	
@@ -109,7 +109,7 @@ lets-read/3e0d7da3-3284-42d2-8288-32fe39163c6c	Too Many Bananas	Let’s Read		+A
 39537	Medieval English Nunneries c. 1275 to 1535	Eileen Power		h	3
 49054	Anatomy and Embalming	Albert John Nunnamaker and Charles Otto Dhonau		!	
 37695	Auricular Confession and Popish Nunneries	William Hogan		bhr	
-32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		n	
+32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		In	
 37705	Popery! As It Was and as It Is. Also, Auricular Confession; And Popish Nunneries	William Hogan		h	
 8095	Awful Disclosures of the Hotel Dieu Nunnery of Montreal	Maria Monk		bh	
 56468	Nunnery life in the Church of England; or, Seventeen years with Father Ignatius	Sister Mary Agnes		br	

@@ -68,7 +68,7 @@ lets-read/993dc336-27d2-49e2-9441-48eb006e2138	The Beard of Young Goad	Let’s R
 37329	The Domestic Cat	Gordon Stables		ns	
 42436	Amelia Calani ed altri scritti	Francesco Domenico Guerrazzi	it	q	
 11926	Washington in Domestic Life. From Original Letters and Manuscripts	Richard Rush		bh	
-69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra			
+69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra		I	
 48267	Vita di Francesco Burlamacchi	Francesco Domenico Guerrazzi	it	bh	
 47978	La vendetta paterna	Francesco Domenico Guerrazzi	it		
 1411	Domestic Peace	Honoré de Balzac		l	

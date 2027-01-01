@@ -60,7 +60,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 2275	The Pioneers; Or, The Sources of the Susquehanna	James Fenimore Cooper		h	
 9629	Ghost Stories of an Antiquary Part 2: More Ghost Stories	M. R. James		ewy	
 176	Roderick Hudson	Henry James			
-54652	History of Gujarát	James M. Campbell		h	
+54652	History of Gujarát	James M. Campbell		hI	
 1190	The Jolly Corner	Henry James		w	
 40861	The Journal of the Debates in the Convention which Framed the Constitution of the United States, May-September…	United States. Constitutional Convention and James Madison		h	
 20387	A Thin Ghost and Others	M. R. James		ewy	
@@ -219,7 +219,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 476	James Nasmyth, Engineer: An Autobiography	James Nasmyth		b	
 642	The Altar of the Dead	Henry James			
 6866	The Story of Siegfried	James Baldwin		+fv	
-37839	My Experiences in Manipur and the Naga Hills	James Johnstone		h	
+37839	My Experiences in Manipur and the Naga Hills	James Johnstone		hI	
 55074	The Cruise of the Sally D	James Otis		ah	
 54259	Chapters on Spanish Literature	James Fitzmaurice-Kelly			
 21331	The Adventures of Hajji Baba of Ispahan	James Justinian Morier		a	4
@@ -231,7 +231,7 @@ lets-read/a500e026-5e76-4175-8e30-89b1d26178d8	Throw It in the Bin	Let’s Read	
 54531	Travels to Discover the Source of the Nile, Volume 3 (of 5)	James Bruce		ht	
 288	The Certain Hour (Dizain des Poëtes)	James Branch Cabell		!	
 880	My Garden Acquaintance	James Russell Lowell		n	
-24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		h	11
+24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		hI	11
 19642	Lights and Shadows of New York Life	James Dabney McCabe		h	11
 39347	Caricature and Other Comic Art in All Times and Many Lands.	James Parton		hju	8
 51191	Nooks and Corners of Lancashire and Cheshire.	James Croston		ht	3

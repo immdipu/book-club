@@ -257,7 +257,7 @@ lets-read/c514f9ae-12f7-4504-9f6f-8dc34a6e7d86	The Torch of Mango	Let’s Read		
 55657	Pieter Maritz, der Buernsohn von Transvaal	August Niemann	de	ah	5
 48570	Wasserjungfern: Geschichten von Sommerboten und Sonnenkündern	Hermann Löns	de	n	
 7043	Der Kaufmann von Venedig	William Shakespeare	de	+d	
-24266	Das Schönste von Max Dauthendey	Max Dauthendey	de	!lo	
+24266	Das Schönste von Max Dauthendey	Max Dauthendey	de	!Ilo	
 2342	Wilhelm Meisters Lehrjahre — Band 8	Johann Wolfgang von Goethe	de		
 40391	Der Dichter in Dollarica	Ernst von Wolzogen	de	tu	
 60603	Der Tod des Tizian. Idylle. Zwei Dichtungen	Hugo von Hofmannsthal	de	d	

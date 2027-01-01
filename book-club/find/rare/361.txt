@@ -33,7 +33,7 @@ lets-read/6d3cd1af-b073-4229-b51b-a7715cd21b19	Simple Counting	Let’s Read		+A	
 44323	La vie simple	Charles Wagner	fr	q	
 75114	The new air world: The science of meteorology simplified	Willis L. Moore		s	6
 50484	The First Days of Man, as Narrated Quite Simply for Young Readers	Frederic Arnold Kummer		c	
-56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan			
+56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan		I	
 48491	Views of St. Paul's Cathedral, London	W. J. Sparrow-Simpson		hj	
 34974	The Simple Cobler of Aggawam in America	Nathaniel Ward			
 39625	History of Llangollen and Its Vicinity	W. T. Simpson		h	
@@ -60,8 +60,8 @@ lets-read/6d3cd1af-b073-4229-b51b-a7715cd21b19	Simple Counting	Let’s Read		+A	
 56979	The Man from Mars: His Morals, Politics and Religion	William Simpson		q	
 39590	Some Account of Llangollen and Its Vicinity	W. T. Simpson		ht	
 63646	La Vie d'un Simple (Mémoires d'un Métayer)	Émile Guillaumin	fr		
-62207	Simples Contes des Collines	Rudyard Kipling	fr	y	
-69280	Simple psiman	F. L. Wallace		+!x	
+62207	Simples Contes des Collines	Rudyard Kipling	fr	Iy	
+69280	Simple psiman	F. L. Wallace		+!Ix	
 39115	Geoffery Gambado: or, A simple remedy for hypochondriacism and melancholy splenetic humours	Richard Cobbold		u	
 3814	Robert Louis Stevenson	E. Blantyre Simpson		b	
 5870	Hidden Treasure: The Story of a Chore Boy Who Made the Old Farm Pay	John Thomas Simpson		+s	

@@ -66,7 +66,7 @@
 41746	Flor de mayo	Vicente Blasco Ibáñez	es		
 860	Baby Mine	Margaret Mayo		lu	
 67189	El 19 de marzo y el 2 de mayo	Benito Pérez Galdós	es	h	
-35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bh	
+35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bhI	
 4767	The Mayor's Wife	Anna Katharine Green		e	
 18700	The Mayor of Warwick	Herbert M. Hopkins			
 859	Polly of the Circus	Margaret Mayo		+	

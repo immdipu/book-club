@@ -14,7 +14,7 @@ lets-read/d9556745-d6b5-4332-b338-a4681a2c28ea	Monster, Give My Cat Back!	Let’
 24054	Dead Giveaway	Randall Garrett		!x	
 62824	When the Sea Gives Up Its Dead: A Thrilling Detective Story	George Corbett		e	
 64505	Give Back a World	Raymond Z. Gallun		+!x	
-69142	Given in Marriage	B. M. Croker		ahl	
+69142	Given in Marriage	B. M. Croker		ahIl	
 70992	Escape from East Tennessee to the federal lines: The history, given as nearly as possible, by Captain R. A…	Robert A. Ragan		+abhz	
 58419	An Address Given in to the Late King James by the Titular Archbishop of Dublin			hr	
 58006	The Glorious Law-Giver, and the Obedient Subject	J. Church		r	
@@ -43,7 +43,7 @@ lets-read/d9556745-d6b5-4332-b338-a4681a2c28ea	Monster, Give My Cat Back!	Let’
 48436	The Earl of Beaconsfield	James Anthony Froude		bh	
 46848	The Races of Man: An Outline of Anthropology and Ethnography	Joseph Deniker			9
 19500	Can You Forgive Her?	Anthony Trollope		+l	34
-41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		h	
+41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		hI	
 2860	Framley Parsonage	Anthony Trollope			6
 52225	The Temptation of St. Anthony	Gustave Flaubert		qr	5
 15220	The Life and Work of Susan B. Anthony (Volume 1 of 2)	Ida Husted Harper		bh	3
@@ -156,7 +156,7 @@ lets-read/d9556745-d6b5-4332-b338-a4681a2c28ea	Monster, Give My Cat Back!	Let’
 34000	Rachel Ray	Anthony Trollope		+l	
 24103	Cousin Henry	Anthony Trollope			
 2634	The Evolution of Theology: an Anthropological Study	Thomas Henry Huxley		hr	
-78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		f	7
+78356	The Andaman Islanders: A study in social anthropology	A. R. Radcliffe-Brown		fI	7
 65062	Anthology of Magazine Verse for 1914			+!o	
 42222	Double Harness	Anthony Hope		+l	
 3767	The Man Who Kept His Money in a Box	Anthony Trollope		y	

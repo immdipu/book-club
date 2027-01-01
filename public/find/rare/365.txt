@@ -77,7 +77,7 @@
 52556	Esperanto-Germana frazlibro de la ĉiutaga vivo	R. Anton and J. Borel	de	+	
 70436	Devil tales	Virginia Frazer Boyle		fvy	7
 62323	The Sword of Johnny Damokles	Hugh Frazier Parker		x	
-17183	Atmâ: a romance	C. A. Frazer		hl	
+17183	Atmâ: a romance	C. A. Frazer		hIl	
 56210	The Lincoln country in pictures	Carl Frazier and Rosalie Frazier		bh	15
 77406	Old Glory and Verdun, and other stories	Elizabeth Frazer		!	
 45259	The Life & Letters of Peter Ilich Tchaikovsky	Modest Chaikovskii		bj	7
@@ -88,7 +88,7 @@
 3610	The Daisy Chain, or Aspirations	Charlotte M. Yonge			
 1926	The Whole History of Grandfather's Chair	Nathaniel Hawthorne		ch	
 40760	Fifty Years in Chains; or, the Life of an American Slave	Charles Ball		bh	
-38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhr	
+38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhIr	
 52444	Stories of the Gorilla Country, Narrated for Young People	Paul B. Du Chaillu		act	3
 14095	The Thirteenth Chair: A Play in Three Acts	Bayard Veiller		+de	
 48643	The Country of the Dwarfs	Paul B. Du Chaillu		at	2

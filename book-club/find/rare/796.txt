@@ -7,23 +7,23 @@ lets-read/10c1538e-5b98-4132-ad5e-c8203d7af65f	Jungle Brew	Let’s Read		+A		htt
 46051	South American Jungle Tales	Horacio Quiroga		+cy	
 60627	The village in the jungle	Leonard Woolf		+!	
 48064	Backfischchen's Leiden und Freuden: Eine Erzählung für junge Mädchen	Clementine Helm	de	c	
-43595	Alive in the jungle: A story for the young	Eleanor Stredder		+ac	
-54183	Le livre de la Jungle	Rudyard Kipling	fr	ac	
-6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		frtv	
+43595	Alive in the jungle: A story for the young	Eleanor Stredder		+acI	
+54183	Le livre de la Jungle	Rudyard Kipling	fr	acI	
+6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		fIrtv	
 25888	Edge of the Jungle	William Beebe		!n	
 21680	Die Jungfrau von Treiden	Adelbert Cammerer	de	+hl	
 45974	Ken Ward in the Jungle	Zane Grey		+a	
 48613	Across the Andes: A tale of wandering days among the mountains of Bolivia and the jungles of the upper Amazon	Charles Johnson Post		at	4
 37614	Jungle Peace	William Beebe		!nt	
-20693	The Jungle Baby	G. E. Farrow		ac	
+20693	The Jungle Baby	G. E. Farrow		acI	
 72938	Tarzan, lord of the jungle	Edgar Rice Burroughs		a	
-16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ah	
-46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!n	
+16805	The Jungle Fugitives: A Tale of Life and Adventure in India	Edward Sylvester Ellis		ahI	
+46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!In	
 31281	500 Rätsel und Rätselscherze für jung und alt	Joseph Frick	de	+cu	
 6383	Die Jungfrau von Orleans	Friedrich Schiller	de	+dh	
 77864	The psychology of Jung	James Oppenheim			
 45774	Ralph Denham's Adventures in Burma: A Tale of the Burmese Jungle	G. Norway		a	
-14087	The Jungle Girl	Gordon Casserly		a	
+14087	The Jungle Girl	Gordon Casserly		aI	
 38155	Norway	Beatrix Jungman		t	6
 43875	The Boy Chums in the Florida Jungle	Wilmer M. Ely		+a	
 44680	Jungle and Stream; Or, The Adventures of Two Boys in Siam	George Manville Fenn		+ac	
@@ -68,12 +68,12 @@ lets-read/10c1538e-5b98-4132-ad5e-c8203d7af65f	Jungle Brew	Let’s Read		+A		htt
 71400	Trapping wild animals in Malay jungles	Charles Mayer		abt	2
 61667	Junge Herzen: Erzählungen für die reifere Jugend	Sara Hutzler	de	+cy	
 48090	Begegnisse eines jungen Thierquälers oder »Der Gerechte erbarmt sich auch seines Thieres.«	J. Alois Meier	de	c	
-65561	Jungle Tales	B. M. Croker		ay	
+65561	Jungle Tales	B. M. Croker		aIy	
 62389	Holbein der jüngere	H. Knackfuss	de	bj	33
 40298	Junge Pferde! Junge Pferde!	Paul Boldt	de	+o	
 77723	Jungle days	William Beebe		!	3
 15841	Leonie of the Jungle	Joan Conquest			
-35644	The Taming of the Jungle	C. W. Doyle		+a	
+35644	The Taming of the Jungle	C. W. Doyle		+aI	
 69525	Das Weihnachtslied: Eine Erzählung für junge Mädchen	Lina Walther	de	c	
 64665	An exciting New Year's day in Jungletown	Beulah Mary Crocker		c	
 27483	Die Abenteuer Gawains Ywains und Le Morholts mit den drei Jungfrauen		de	+fhv	

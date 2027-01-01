@@ -13,7 +13,7 @@ lets-read/f55ed154-aec4-4090-b855-a43a1a36853d	Let's Shake Hands	Let’s Read		+
 23066	The Prairie Traveler: A Hand-book for Overland Expeditions	Randolph B. Marcy		ht	2
 46377	A Practical Handbook on the Distillation of Alcohol from Farm Products	F. B. Wright		s	11
 19460	Handbuch der deutschen Kunstdenkmäler, Bd.1, Mitteldeutschland, 1914	Georg Dehio	de	hj	
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		Iy	
 61948	Mittelniederdeutsches Handwörterbuch	August Lübben	de		
 167	American Hand Book of the Daguerreotype	S. D. Humphrey			
 28490	Scouting For Girls, Official Handbook of the Girl Scouts	Girl Scouts of the United States of America		!ch	8
@@ -138,7 +138,7 @@ lets-read/f55ed154-aec4-4090-b855-a43a1a36853d	Let's Shake Hands	Let’s Read		+
 15622	Handbook on Japanning: 2nd Edition	William Norman Brown		j	
 22105	Christianity and Ethics: A Handbook of Christian Ethics	Archibald B. D. Alexander		qr	
 44230	On Yachts and Yacht Handling	Thomas Fleming Day			
-24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		s	8
+24063	A handbook of some South Indian grasses	K. Rangachari and C. Tadulinga Mudaliyar		Is	8
 27954	Handbook of The New York Public Library	New York Public Library		hj	
 55935	The Municipal and Sanitary Engineer's Handbook	H. Percy Boulnois			2
 29866	Hidden hand	Emma Dorothy Eliza Nevitte Southworth			
@@ -204,7 +204,7 @@ lets-read/f55ed154-aec4-4090-b855-a43a1a36853d	Let's Shake Hands	Let’s Read		+
 58956	The woman and the car: a chatty little handbook for all women who motor or who want to motor	Dorothy Levitt			5
 67768	Hand-book of Sanitary Information for Householders	Roger Sherman Tracy			
 55102	The Wooden Hand: A Detective Story	Fergus Hume		+e	
-12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hjt	
+12006	A Handbook to Agra and the Taj, Sikandra, Fatehpur-Sikri and the Neighbourhood	E. B. Havell		hIjt	
 53067	Color Cement Handicraft	Pedro J. Lemos and Reta A. Lemos		j	11
 62463	Tropical Fish Handbook	Guenther-Lothar Schott		n	
 7129	The Prospective Mother, a Handbook for Women During Pregnancy	J. Morris Slemons			
@@ -282,7 +282,7 @@ lets-read/f55ed154-aec4-4090-b855-a43a1a36853d	Let's Shake Hands	Let’s Read		+
 4624	Off-Hand Sketches, a Little Dashed with Humor	T. S. Arthur		+uy	
 78919	In camp and kitchen: A handy guide for emigrants and settlers	Lucy H. Yates			
 65673	Putnam's Automobile Handbook: The Care and Management of the Modern Motor-Car	H. Clifford Brokaw and Charles A. Starr		!	2
-68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ah	
+68330	The Great White Hand; Or, the Tiger of Cawnpore: A story of the Indian Mutiny	J. E. Muddock		+ahI	
 39616	In the Hands of the Malays, and Other Stories	G. A. Henty		ahy	
 70813	Hand-book on cheese making	George E. Newell		hk	
 74340	In love's hands: or, For her heart's sake	Bertha M. Clay		+l	

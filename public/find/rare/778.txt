@@ -39,11 +39,11 @@
 45547	Hal Kenyon Disappears	Gordon Stuart		+ac	
 49224	The Journals of Major-Gen. C. G. Gordon, C.B., at Kartoum.	Charles George Gordon		bh	
 52462	Round About the North Pole	W. J. Gordon		aht	7
-47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhz	
+47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhIz	
 16965	Queen Victoria	E. Gordon Browne		bh	
 47252	Mother Earth's Children: The Frolics of the Fruits and Vegetables	Elizabeth Gordon		c	
 13196	Quiet Talks on Prayer	S. D. Gordon		+r	
-37782	Life in an Indian Outpost	Gordon Casserly		bh	
+37782	Life in an Indian Outpost	Gordon Casserly		bhI	
 63237	Early Printed Books	E. Gordon Duff		h	
 46210	The Retreat from Mons	George Stuart Gordon		hz	
 52097	Andy Gordon; Or, The Fortunes of A Young Janitor	Horatio Alger		+c	
@@ -73,9 +73,9 @@
 55067	Yorkshire Dales and Fells	Gordon Home		!hnt	5
 47864	The Assyrian and Hebrew Hymns of Praise	Charles Gordon Cumming		hor	
 75984	The history of the rise, progress, and establishment of the independence of the United States of America, Vol…	William Gordon		h	
-78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming			4
+78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming		I	4
 886	Letters from the Cape	Lucie Duff Gordon		ht	
-14087	The Jungle Girl	Gordon Casserly		a	
+14087	The Jungle Girl	Gordon Casserly		aI	
 38276	The Cruise of the Snowbird: A Story of Arctic Adventure	Gordon Stables		a	2
 46103	Germany's Vanishing Colonies	Gordon Le Sueur		h	
 8122	Legends of the Northwest	Hanford Lennox Gordon		fv	
@@ -100,7 +100,7 @@
 78995	Gordon at Khartoum: being a personal narrative of events	Wilfrid Scawen Blunt			
 20731	Quiet Talks on Power	S. D. Gordon		+r	
 12809	Quiet Talks about Jesus	S. D. Gordon		r	
-14076	The Elephant God	Gordon Casserly		+a	
+14076	The Elephant God	Gordon Casserly		+aI	
 50123	The River Motor Boat Boys on the Columbia; Or, The Confession of a Photograph	Harry Gordon		+ac	
 38262	Wild Adventures in Wild Places	Gordon Stables		a	19
 76046	Shoulder to shoulder: A story of the stirring times of old	Gordon Stables		afhvz	
@@ -246,7 +246,7 @@
 24194	No Compromise with Slavery	William Lloyd Garrison		hqr	
 38064	Aw-Aw-Tam Indian Nights: Being the Myths and Legends of the Pimas of Arizona	J. Wm. Lloyd and Comalk-Hawk-Kih		fv	
 54572	The Chronic Loafer	Nelson Lloyd		+u	
-39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		h	
+39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		hI	
 30954	The Works of Robert Louis Stevenson - Swanston Edition, Vol. 13	Robert Louis Stevenson and Lloyd Osbourne		a	
 34198	The will to doubt: An essay in philosophy for the general thinker	Alfred H. Lloyd		q	
 21761	Synopsis of Some Genera of the Large Pyrenomycetes	C. G. Lloyd		s	3

@@ -403,7 +403,7 @@ lets-read/f5bfc9a7-53a4-4b15-b749-50049fea95ca	Iagia Takes the Lead	Let’s Read
 35449	The Negro and the elective franchise. A series of papers and a sermon	Archibald Henry Grimké and others		h	
 43878	The Grim House	Mrs. Molesworth		e	
 68096	Fifty years hence: or, What may be in 1943	Robert Grimshaw		x	
-71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bht	
+71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bhIt	
 31299	The Ultimate Criminal	Archibald Henry Grimké		h	
 58660	Pussy and Her Language	Marvin R. Clark and Alphonse Leon Grimaldi		nu	
 63981	Grim Green World	Roger D. Aycock		!x	

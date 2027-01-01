@@ -10,7 +10,7 @@ lets-read/94f135dd-0c0e-4ad6-8b6c-c27488f3609e	They Go to the Field	Let’s Read
 23611	Why They Married	James Montgomery Flagg		!ou	7
 67972	Moving Pictures: How They Are Made and Worked	Frederick Arthur Ambrose Talbot		j	30
 21502	Fundamentals of Prosperity: What They Are and Whence They Come	Roger Ward Babson		!iq	
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 64059	How They Succeeded: Life Stories of Successful Men Told by Themselves	Orison Swett Marden		b	
 73455	Animated cartoons: How they are made, their origin and development	Edwin George Lutz		dj	18
 67873	Volcanoes: What They are and What They Teach	John W. Judd		s	4
@@ -21,7 +21,7 @@ lets-read/94f135dd-0c0e-4ad6-8b6c-c27488f3609e	They Go to the Field	Let’s Read
 29119	They of the High Trails	Hamlin Garland		+a	
 23576	Quadrupeds, What They Are and Where Found: A Book of Zoology for Boys	Mayne Reid		cns	
 31086	"And they thought we wouldn't fight"	Floyd Phillips Gibbons		hz	
-37722	The Hindoos as They Are	Sivachandra Vasu		hr	
+37722	The Hindoos as They Are	Sivachandra Vasu		hIr	
 32813	The Wives of Henry the Eighth and the Parts They Played in History	Martin A. S. Hume		h	
 28171	They Shall Not Pass	Frank H. Simonds		hz	
 51414	...So They Baked a Cake	Winston K. Marks		!xy	
@@ -174,7 +174,7 @@ lets-read/f4c8e831-7046-4463-a3b8-adf77a2778cf	Spider, Spider	Let’s Read		+A		
 6103	Tales of the Road	Charles N. Crewdson		+i	
 29073	Rosinante to the Road Again	John Dos Passos		!	
 25938	Nancy McVeigh of the Monk Road	R. Henry Mainer		!	
-10755	The Broken Road	A. E. W. Mason		+h	
+10755	The Broken Road	A. E. W. Mason		+hI	
 50051	The Motor Boys on Road and River; Or, Racing To Save a Life	Clarence Young		+ac	
 53539	Road Guide to Lassen Volcanic National Park	Paul E. Schulz		nst	3
 58134	The Manchester and Glasgow Road, Volume 1 (of 2)	Charles G. Harper		ht	9
@@ -304,7 +304,7 @@ lets-read/f4c8e831-7046-4463-a3b8-adf77a2778cf	Spider, Spider	Let’s Read		+A		
 64209	Farfars "kistalarika"	Astrid Väring	sv	!b	
 41283	The Heroes of Asgard: Tales from Scandinavian Mythology	Annie Keary and Eliza Keary		fv	
 12085	Annie Besant: An Autobiography	Annie Besant		b	
-6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fv	
+6145	Tales of the Punjab: Folklore of India	Flora Annie Webster Steel		fIv	
 61616	Lichens	Annie Lorrain Smith		s	5
 16058	Occult Chemistry: Clairvoyant Observations on the Chemical Elements	Annie Besant and C. W. Leadbeater		rs	3
 26215	The Little Colonel's Christmas Vacation	Annie F. Johnston		+c	
@@ -316,18 +316,18 @@ lets-read/f4c8e831-7046-4463-a3b8-adf77a2778cf	Spider, Spider	Let’s Read		+A		
 38173	The American Indian as Slaveholder and Seccessionist	Annie Heloise Abel		hz	
 14836	A Voyage in the 'Sunbeam', Our Home on the Ocean for Eleven Months	Annie Brassey		t	10
 4337	Power Through Repose	Annie Payson Call		q	
-4278	An Introduction to Yoga	Annie Besant		qr	
+4278	An Introduction to Yoga	Annie Besant		Iqr	
 59715	The South American Tour	Annie S. Peck		t	9
 18266	Death—and After?	Annie Besant		qr	
-40045	Voices in the Night	Flora Annie Webster Steel			
+40045	Voices in the Night	Flora Annie Webster Steel		I	
 37719	La vita in Palermo cento e più anni fa, Volume 1	Giuseppe Pitrè	it	h	
 24683	Nan Sherwood at Palm Beach; or, Strange adventures among the orange groves	Annie Roe Carr		+ac	
 36181	The Three Charters of the Virginia Company of London	Virginia 350th Anniversary Celebration Corporation		!h	
 47000	Marriage, As It Was, As It Is, and As It Should Be: A Plea for Reform	Annie Besant		q	
 27482	Domestic Life in Virginia in the Seventeenth Century	Annie Lash Jester		h	
 46966	Adam Hepburn's Vow: A Tale of Kirk and Covenant	Annie S. Swan		h	
-40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		h	
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
+40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		hI	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
 37720	La vita in Palermo cento e più anni fa, Volume 2	Giuseppe Pitrè	it	h	
 57667	The changing world, and lectures to theosophical students.	Annie Besant		qr	
 20800	London Lectures of 1907	Annie Besant		r	
@@ -346,7 +346,7 @@ lets-read/f4c8e831-7046-4463-a3b8-adf77a2778cf	Spider, Spider	Let’s Read		+A		
 39145	The Devourers	Annie Vivanti		+	
 4339	Nerves and Common Sense	Annie Payson Call		p	
 39231	Joel: A Boy of Galilee	Annie F. Johnston		+chr	
-12820	The Case for India	Annie Besant		h	
+12820	The Case for India	Annie Besant		hI	
 72488	Industrial and commercial South America	Annie S. Peck		hit	2
 38259	Vae victis! Romanzo	Annie Vivanti	it		
 15122	The Little Colonel's Hero	Annie F. Johnston		+ac	
@@ -355,7 +355,7 @@ lets-read/f4c8e831-7046-4463-a3b8-adf77a2778cf	Spider, Spider	Let’s Read		+A		
 24235	Mary Ware's Promised Land	Annie F. Johnston			
 62867	Memories of a Hostess: A Chronicle of Eminent Friendships	M. A. De Wolfe Howe and Annie Fields		!b	3
 31839	John Brown: An Address at the 14th Anniversary of Storer College	Frederick Douglass		h	
-40136	The Mercy of the Lord	Flora Annie Webster Steel		h	
+40136	The Mercy of the Lord	Flora Annie Webster Steel		hI	
 40224	Evolution of Life and Form	Annie Besant		qrs	
 4338	The Freedom of Life	Annie Payson Call		pq	
 15741	The Little Colonel's House Party	Annie F. Johnston		c	
@@ -367,12 +367,12 @@ lets-read/f4c8e831-7046-4463-a3b8-adf77a2778cf	Spider, Spider	Let’s Read		+A		
 39090	Travelers Five Along Life's Highway	Annie F. Johnston			
 77238	The Nobel Prize winners in literature	Annie Russell Marble			3
 39599	The Little Colonel in Arizona	Annie F. Johnston		c	
-40142	Miss Stuart's Legacy	Flora Annie Webster Steel			
+40142	Miss Stuart's Legacy	Flora Annie Webster Steel		I	
 12176	The Gate of the Giant Scissors	Annie F. Johnston		+c	
 17497	Ole Mammy's Torment	Annie F. Johnston			
 28262	Avatâras	Annie Besant		qr	
-39832	In the Permanent Way	Flora Annie Webster Steel			
-18307	The Adventures of Akbar	Flora Annie Webster Steel		ach	
+39832	In the Permanent Way	Flora Annie Webster Steel		I	
+18307	The Adventures of Akbar	Flora Annie Webster Steel		achI	
 50542	The Women Who Came in the Mayflower	Annie Russell Marble		h	
 12317	Two Little Knights of Kentucky	Annie F. Johnston		c	
 38939	The Little Colonel at Boarding-School	Annie F. Johnston		c	
@@ -383,18 +383,18 @@ lets-read/f4c8e831-7046-4463-a3b8-adf77a2778cf	Spider, Spider	Let’s Read		+A		
 39593	Aunt 'Liza's Hero, and Other Stories	Annie F. Johnston		+y	
 39641	Georgina's Service Stars	Annie F. Johnston		chz	
 17864	Memories of Childhood's Slavery Days	Annie L. Burton		bh	
-39794	King-Errant	Flora Annie Webster Steel		h	
+39794	King-Errant	Flora Annie Webster Steel		hI	
 53975	Annie Laurie and Azalea	Elia Wilkinson Peattie		+c	
-39991	The Hosts of the Lord	Flora Annie Webster Steel		h	
-39795	In the Guardianship of God	Flora Annie Webster Steel			
+39991	The Hosts of the Lord	Flora Annie Webster Steel		hI	
+39795	In the Guardianship of God	Flora Annie Webster Steel		I	
 42767	Home Life on an Ostrich Farm	Annie Martin		bnt	
 7502	Annie Kilburn : a Novel	William Dean Howells		+	
-39821	From the Five Rivers	Flora Annie Webster Steel			
-39987	The Flower of Forgiveness	Flora Annie Webster Steel			
+39821	From the Five Rivers	Flora Annie Webster Steel		I	
+39987	The Flower of Forgiveness	Flora Annie Webster Steel		I	
 3419	Rebecca Mary	Annie Hamilton Donnell		+c	
 52572	Stories of a governess	Annie Fisler		c	
 72953	Studies of trees in winter: A description of the deciduous trees of northeastern America	Annie Oakes Huntington		ns	9
-39985	The Potter's Thumb	Flora Annie Webster Steel			
+39985	The Potter's Thumb	Flora Annie Webster Steel		I	
 18496	Big Brother	Annie F. Johnston		+c	
 35963	Courtship and Marriage, and the Gentle Art of Home-Making	Annie S. Swan			
 38273	Is the Bible Indictable?	Annie Besant		qr	
@@ -413,7 +413,7 @@ lets-read/f4c8e831-7046-4463-a3b8-adf77a2778cf	Spider, Spider	Let’s Read		+A		
 22193	An Englishwoman's Home	Annie S. Swan			
 17214	The Quilt that Jack Built; How He Won the Bicycle	Annie F. Johnston		c	
 8467	Frost's Laws and By-Laws of American Society	S. Annie Frost		h	
-39810	A Prince of Dreamers	Flora Annie Webster Steel		+h	
+39810	A Prince of Dreamers	Flora Annie Webster Steel		+hI	
 46874	Naja tripudians	Annie Vivanti	it		
 72948	Annihilation	Isabel Ostrander		+e	
 28307	A Christmas Accident and Other Stories	Annie Eliot Trumbull		y	

@@ -70,14 +70,14 @@
 45972	Italian Alps	Douglas William Freshfield		t	7
 46128	Perseverance Island; Or, The Robinson Crusoe of the Nineteenth Century	Douglas Frazar		a	
 20390	Elements of Structural and Systematic Botany	Douglas Houghton Campbell		s	4
-46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!n	
+46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!In	
 2656	The Papers and Writings of Abraham Lincoln — Volume 4: The Lincoln-Douglas Debates	Abraham Lincoln		h	
 30436	Hope Mills; Or, Between Friend and Sweetheart	Amanda M. Douglas		+	
 1033	Rose o' the River	Kate Douglas Smith Wiggin		al	
 1701	The Story of Waitstill Baxter	Kate Douglas Smith Wiggin			
 1375	New Chronicles of Rebecca	Kate Douglas Smith Wiggin		c	
 3492	Homespun Tales	Kate Douglas Smith Wiggin		y	
-46394	Birds of the Plains	Douglas Dewar		!n	
+46394	Birds of the Plains	Douglas Dewar		!In	
 18468	The Fife and Forfar Yeomanry, and 14th (F. & F. Yeo.) Battn. R.H. 1914-1919	D. Douglas Ogilvie		hz	4
 45292	The Placid Pug, and Other Rhymes	Alfred Bruce Douglas		ou	14
 936	The Village Watch-Tower	Kate Douglas Smith Wiggin		y	
@@ -104,12 +104,12 @@
 44604	How to become an engineer: containing full instructions how to proceed in order to become a locomotive…	Frank W. Doughty		+h	3
 15508	Stephen A. Douglas: A Study in American Politics	Allen Johnson		bh	
 75237	There was once a slave ...: The heroic story of Frederick Douglass	Shirley Graham Du Bois		+!bh	
-46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!n	
+46318	Jungle Folk: Indian Natural History Sketches	Douglas Dewar		!In	
 54685	Half-A-Dozen Housekeepers: A Story for Girls in Half-A-Dozen Chapters	Kate Douglas Smith Wiggin		cu	
 22578	The Girl and the Kingdom	Kate Douglas Smith Wiggin		b	
-23755	Birds of the Indian Hills	Douglas Dewar		!n	
+23755	Birds of the Indian Hills	Douglas Dewar		!In	
 53522	Ann and Her Mother	O. Douglas			
-46425	Glimpses of Indian Birds	Douglas Dewar		!n	
+46425	Glimpses of Indian Birds	Douglas Dewar		!In	
 40699	A Childhood in Brittany Eighty Years Ago	Anne Douglas Sedgwick		bh	3
 31691	The Bacillus of Long Life	Loudon M. Douglas		hs	3
 60652	The battles of the world: or, cyclopedia of battles, sieges, and important military events	J. Douglas Borthwick		hz	
@@ -122,7 +122,7 @@
 1278	Penelope's English Experiences	Kate Douglas Smith Wiggin		tu	
 6657	The Theology of Holiness	Dougan Clark		r	
 38300	Boy Scouts: Tenderfoot Squad; or, Camping at Raccoon Lodge	Alan Douglas		ac	
-18237	A Bird Calendar for Northern India	Douglas Dewar		!n	
+18237	A Bird Calendar for Northern India	Douglas Dewar		!In	
 44904	Mrs. Caudle's Curtain Lectures	Douglas William Jerrold		+du	4
 55189	The Summit House Mystery; Or, The Earthly Purgatory	L. Dougall		+	
 72736	Machine gun manual: a complete manual to machine gunnery, containing details of Maxim, Vickers, Lewis, Colt…	H. Douglas		hz	4
@@ -210,7 +210,7 @@
 68799	A successful venture	Ellen Douglas Deland		+	
 78213	Shrapnel shell manufacture: A comprehensive treatise on the forging, machining, and heat-treatment of shells…	Douglas T. Hamilton			41
 75548	A time of terror: the story of a great revenge (A.D., 1910)	Douglas Morey Ford		h	
-10899	Olivia in India	O. Douglas		tu	
+10899	Olivia in India	O. Douglas		Itu	
 16398	What Necessity Knows	L. Dougall			
 54803	Playing Santa Claus, and Other Christmas Tales	Sarah P. Doughty		cy	
 64017	The Dare Boys in Vincennes	Stephen Angus Douglas Cox		ah	
@@ -291,7 +291,7 @@
 7041	Wie es Euch gefällt	William Shakespeare	de	+d	
 20506	The Laws of Euchre	Herbert Corey Leeds and James Dwight			
 59168	The Pavement Masters of Siena (1369-1562)	Robert H. Hobart Cust		hj	3
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 72590	Éhség: regény	Knut Hamsun	hu		
 31402	Ευθύδημος	Plato	el	+q	
 30748	Ευθύφρων	Plato	el	+q	

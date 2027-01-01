@@ -160,13 +160,13 @@
 45003	Mr. Punch's History of Modern England, Vol. 2 (of 4).—1857-1874	Charles L. Graves		hu	5
 44267	Mr. Punch's History of Modern England, Vol. 1 (of 4).—1841-1857	Charles L. Graves		hu	4
 2699	Pages from an Old Volume of Life; A Collection of Essays, 1857-1881	Oliver Wendell Holmes		hz	
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 39230	The immigration offices and statistics from 1857 to 1903: Information for the Universal Exhibition of St…	Argentina. Ministerio de Agricultura		h	
 13471	Letters of Ulysses S. Grant to his father and his youngest sister, 1857-78	Ulysses S. Grant		bh	
 8498	The Atlantic Monthly, Volume 01, No. 01, November, 1857			jo	
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhIz	
 10138	The Atlantic Monthly, Volume 01, No. 02, December, 1857			hj	
-49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhz	
+49544	Mutiny Memoirs: Being Personal Reminiscences of the Great Sepoy Revolt of 1857	A. R. D. Mackenzie		bhIz	
 48631	T. B. Peterson's List of Publications (1857)	T.B. Peterson & Brothers		+	
 72461	Over the Santa Fé Trail, 1857	William Barclay Napton		aht	3
 28035	Elävänä haudattu: Tosi kertomus vuodelta 1857 (Ps. 85, 10)	Oskar Höcker	fi	h	

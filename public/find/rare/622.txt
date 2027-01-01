@@ -367,8 +367,8 @@
 45594	Sotto il velame: Saggio di un'interpretazione generale del poema sacro	Giovanni Pascoli	it	q	
 53401	Never: A Hand-Book for the Uninitiated and Inexperienced Aspirants to Refined Society's Giddy Heights and…	Nathan Dane Urner		u	
 54008	Technic and Practice of Chiropractic	Joy Maxwell Loban			3
-16444	Indian Unrest	Valentine Chirol		h	
-15586	India, Old and New	Valentine Chirol		h	
+16444	Indian Unrest	Valentine Chirol		hI	
+15586	India, Old and New	Valentine Chirol		hI	
 30621	Ancient art of the province of Chiriqui, Colombia	William Henry Holmes		hj	4
 52993	A Collection of Chirurgical Tracts	William Beckett			
 25943	The tale of Chirpy Cricket	Arthur Scott Bailey		+c	

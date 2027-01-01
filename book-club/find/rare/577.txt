@@ -32,7 +32,7 @@ lets-read/a4fcf2f4-6287-42c2-8f67-14b0e9c4b087	Thangwang and Bhalluka	Let’s Re
 41167	Military Roads of the Mississippi Basin	Archer Butler Hulbert		hz	4
 56209	Gettysburg National Military Park, Pennsylvania	Frederick Tilberg		hz	7
 6962	Military Reminiscences of the Civil War, Volume 2: November 1863-June 1865	Jacob D. Cox		bhz	
-52473	Recollections of a Military Life	John Adye		bhz	
+52473	Recollections of a Military Life	John Adye		bhIz	
 6961	Military Reminiscences of the Civil War, Volume 1: April 1861-November 1863	Jacob D. Cox		bhz	
 20636	The military journals of two private soldiers, 1758-1775			bhz	
 13039	Shenandoah : A Military Comedy	Bronson Howard		dh	
@@ -48,13 +48,13 @@ lets-read/a4fcf2f4-6287-42c2-8f67-14b0e9c4b087	Thangwang and Bhalluka	Let’s Re
 17620	The Point Of Honor: A Military Tale	Joseph Conrad		hz	
 70304	The Inquisition: a political and military study of its establishment	Hoffman Nickerson		!hz	
 51999	Life and Military Career of Major-General William Tecumseh Sherman	P. C. Headley		bhz	
-55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hz	
+55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hIz	
 46604	Le 13e Hussards, types, profils, esquisses et croquis militaires... á pied et á cheval	Emile Gaboriau	fr	u	
 4258	Andersonville: A Story of Rebel Military Prisons — Volume 2	John McElroy		bhz	
 21909	A military genius: Life of Anna Ella Carroll of Maryland	Sarah Ellen Blackwell		bhz	
 4260	Andersonville: A Story of Rebel Military Prisons — Volume 4	John McElroy		hz	
 49379	Shiloh National Military Park, Tennessee	Albert Dillahunty		hz	4
-31910	Memoirs of the Extraordinary Military Career of John Shipp	John Shipp		abhz	
+31910	Memoirs of the Extraordinary Military Career of John Shipp	John Shipp		abhIz	
 71741	The English of military communications	William Addleman Ganoe		!hz	
 31338	An Account of the Diseases which were most frequent in the British military hospitals in Germany	Donald Monro		hz	
 24634	Reminiscences of the Military Life and Sufferings of Col. Timothy Bigelow, Commander of the Fifteenth Regiment…	Charles Hersey		bhz	
@@ -95,7 +95,7 @@ lets-read/a4fcf2f4-6287-42c2-8f67-14b0e9c4b087	Thangwang and Bhalluka	Let’s Re
 11586	L'Ameublement de l'Hôtel de Pitsembourg au milieu du XVIIe siècle	Robert D'Awans	fr	hj	
 66414	Second to None: A Military Romance, Volume 3 (of 3)	James Grant		ahl	
 74336	For the defence of Canada	Canada. Military Service Council		hz	
-57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hz	
+57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hIz	
 71934	Balloon observation, and instructions on the subject of work in the basket	United States. War Department. Division of Military Aeronautics		hz	
 74122	The military memoirs of an infantry officer, 1809-1816			bhz	
 58449	The Military Sketch-Book. Vol. 1 (of 2)	William Maginn		hu	

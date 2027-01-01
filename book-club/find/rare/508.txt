@@ -386,7 +386,7 @@ lets-read/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5	Komang and the Seeds of Hope	Let�
 19561	The Outdoor Girls in a Motor Car; Or, The Haunted Mansion of Shadow Valley	Laura Lee Hope		+ac	
 20309	Bunny Brown and His Sister Sue in the Sunny South	Laura Lee Hope		+ac	
 18699	The Moving Picture Girls at Sea	Laura Lee Hope		+a	
-5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+lo	
+5125	Last Poems: Translations from the Book of Indian Love	Laurence Hope		+Ilo	
 38222	The Quest of the 'Golden Hope': A Seventeenth Century Story of Adventure	Percy F. Westerman		!ah	
 20347	The Moving Picture Girls Snowbound	Laura Lee Hope		+ac	
 19425	The Story of a Stuffed Elephant	Laura Lee Hope		+c	
@@ -444,7 +444,7 @@ lets-read/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5	Komang and the Seeds of Hope	Let�
 33591	Wait and Hope; Or, A Plucky Boy's Luck	Horatio Alger		+a	
 76018	Hope Leslie: or, early times in the Massachusetts, volume 2 (of 2)	Catharine Maria Sedgwick		hl	
 5617	The Bobbsey Twins in Washington	Laura Lee Hope		+ac	
-65351	The Story of the Indian Mutiny	A. R. Hope Moncrieff		h	
+65351	The Story of the Indian Mutiny	A. R. Hope Moncrieff		hI	
 69129	The story of a sawdust doll	Laura Lee Hope		+acx	
 6950	The Bobbsey Twins at the Seashore	Laura Lee Hope		+ac	
 76028	Hope Leslie: or, early times in the Massachusetts, volume 1 (of 2)	Catharine Maria Sedgwick		h	
@@ -472,7 +472,7 @@ lets-read/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5	Komang and the Seeds of Hope	Let�
 58473	The Good Hope	Herman Heijermans		+!d	
 5952	The Bobbsey Twins in the Great West	Laura Lee Hope		+ac	
 36629	Hope Hathaway: A Story of Western Ranch Life	Frances Parker		+	
-12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		h	
+12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		hI	
 70358	Bunny Brown and his sister Sue and their trick dog	Laura Lee Hope		+c	
 74217	The Bobbsey twins keeping house	Laura Lee Hope		+c	
 71309	Six little Bunkers at Captain Ben's	Laura Lee Hope		+ac	
@@ -719,7 +719,7 @@ lets-read/3c960b4b-a17c-4c2e-ac7c-c7a9b3d468f5	Komang and the Seeds of Hope	Let�
 45118	Our Standard-Bearer; Or, The Life of General Uysses S. Grant	Oliver Optic		bh	
 40296	Ο Σάνσελλορ	Jules Verne	el	a	4
 14456	The Uphill Climb	B. M. Bower			
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 59084	A Modern Legionary	John Patrick Le Poer		a	
 64565	A happy New Year, and other verses	Charles Edward de la Poer Beresford		+o	
 65808	Pecan Diseases and Pests and Their Control	David W. Rosburg and D. R. King		s	

@@ -150,7 +150,7 @@ lets-read/fabc324d-b3a8-4682-ad57-9718f70796bc	The Auto That Flew	Let’s Read		
 12380	Two Thousand Miles on an Automobile	Arthur Jerome Eddy		tu	
 73104	Israel Rank: The autobiography of a criminal	Roy Horniman		e	
 17032	The lieutenant and commander: being autobiographical sketches of his own career, from Fragments of voyages and…	Basil Hall		abh	
-57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh	
+57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bhI	
 20766	The Autobiography of Methuselah	John Kendrick Bangs		u	
 35160	From Crow-Scaring to Westminster: An Autobiography	George Edwards		bh	
 17095	Bunny Brown and His Sister Sue on an Auto Tour	Laura Lee Hope		+ac	
@@ -236,8 +236,8 @@ lets-read/fabc324d-b3a8-4682-ad57-9718f70796bc	The Auto That Flew	Let’s Read		
 57532	Passages from the Life of a Philosopher	Charles Babbage		b	
 50235	Rousseau and Romanticism	Irving Babbitt		q	
 75107	Sketch of the Analytical Engine invented by Charles Babbage, Esq.	Luigi Federico Menabrea			3
-62514	Jataka tales	Ellen C. Babbitt		+cfv	
-7518	More Jataka Tales	Ellen C. Babbitt		+cfv	
+62514	Jataka tales	Ellen C. Babbitt		+cfIv	
+7518	More Jataka Tales	Ellen C. Babbitt		+cfIv	
 1216	Reflections on the Decline of Science in England, and on Some of Its Causes	Charles Babbage		hs	
 71292	The calculating engine	Charles Babbage		ms	
 61773	Sewerage and Sewage Treatment	Harold E. Babbitt		!h	14
@@ -250,7 +250,7 @@ lets-read/fabc324d-b3a8-4682-ad57-9718f70796bc	The Auto That Flew	Let’s Read		
 53915	Folk-Lore of West and Mid-Wales	Jonathan Ceredig Davies		fhv	
 22471	The Fair Play Settlers of the West Branch Valley, 1769-1784	George D. Wolf		h	
 58160	Allen's West London Street Directory, 1868	Samuel Allen		ht	
-74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke			2
+74620	The tribes and castes of the North-Western Provinces and Oudh, Volume 1 (of 4)	William Crooke		I	2
 1860	Westward Ho! Or, The Voyages and Adventures of Sir Amyas Leigh, Knight, of Burrough, in the County of Devon…	Charles Kingsley		ah	
 25556	Heroes of the Middle West: The French	Mary Hartwell Catherwood		h	3
 56625	Songs of the West	S. Baring-Gould and others		+j	25
@@ -317,7 +317,7 @@ lets-read/fabc324d-b3a8-4682-ad57-9718f70796bc	The Auto That Flew	Let’s Read		
 46329	The Swamp Doctor's Adventures in The South-West	John S. Robb		au	19
 71150	Schools of Gaul in the last century of the Western Empire: A study of pagan and Christian education in the…	T. J. Haarhoff		!h	
 43974	Visions and Beliefs in the West of Ireland, Second Series			fv	
-24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		h	11
+24562	The Panjab, North-West Frontier Province, and Kashmir	James McCrone Douie		hI	11
 49698	Through South America	Harry Weston Van Dyke		ht	3
 50776	A Natural History for Young People: Our Animal Friends in Their Native Homes	Phebe Westcott Humphreys		cns	9
 48046	Farnham's Travels in the Great Western Prairies, etc., part 1, May 21-October 16, 1839	Thomas Jefferson Farnham		aht	
@@ -337,7 +337,7 @@ lets-read/fabc324d-b3a8-4682-ad57-9718f70796bc	The Auto That Flew	Let’s Read		
 42146	Western Himalaya and Tibet	Thomas Thomson		t	2
 55100	The West Indies and the Spanish Main	Anthony Trollope		t	
 45038	Perlycross: A Tale of the Western Hills	R. D. Blackmore			
-42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ah	
+42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ahI	
 49266	The Wars of Religion in France 1559-1576	James Westfall Thompson		h	3
 1095	The Light of the Western Stars	Zane Grey		+a	
 37897	Villages of the Algonquian, Siouan, and Caddoan Tribes West of the Mississippi	David I. Bushnell		h	3
@@ -346,7 +346,7 @@ lets-read/fabc324d-b3a8-4682-ad57-9718f70796bc	The Auto That Flew	Let’s Read		
 3244	To Him That Hath: A Tale of the West of Today	Ralph Connor		+	
 11941	The Winning of the West, Volume 1	Theodore Roosevelt		h	
 67416	West Port Murders: or, An authentic account of the atrocious murders committed by Burke and his associates…			eh	
-29984	The History of the First West India Regiment	A. B. Ellis		hz	3
+29984	The History of the First West India Regiment	A. B. Ellis		hIz	3
 58900	Where Animals Talk: West African Folk Lore Tales	Robert Hamill Nassau		+fv	
 26042	An Introduction to the History of Western Europe	James Harvey Robinson		h	8
 54400	Alone in West Africa	Mary Gaunt		at	7
@@ -401,7 +401,7 @@ lets-read/fabc324d-b3a8-4682-ad57-9718f70796bc	The Auto That Flew	Let’s Read		
 45324	The Young O'Briens: Being an Account of Their Sojourn in London	Margaret Westrup		+c	
 45660	Life and adventures of Frank and Jesse James, the noted western outlaws	J. A. Dacus		bhz	
 42527	Trails Through Western Woods	Helen Fitzgerald Sanders		fhv	
-78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke			3
+78543	The tribes and castes of the North-Western Provinces and Oudh, Volume 2 (of 4)	William Crooke		I	3
 9745	The Rock of Chickamauga: A Story of the Western Crisis	Joseph A. Altsheler		+ah	
 32675	The Strife of the Roses and Days of the Tudors in the West	W. H. Hamilton Rogers		h	2
 52141	Under the White Ensign: A Naval Story of the Great War	Percy F. Westerman		!ahz	
@@ -461,7 +461,7 @@ lets-read/fabc324d-b3a8-4682-ad57-9718f70796bc	The Auto That Flew	Let’s Read		
 47351	Pilots of the Republic: The Romance of the Pioneer Promoter in the Middle West	Archer Butler Hulbert		h	3
 44333	Hesperothen; Notes from the West, Vol. 2 (of 2)	William Howard Russell		ht	
 11534	The Lions of the Lord: A Tale of the Old West	Harry Leon Wilson		h	
-78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming			4
+78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming		I	4
 3482	Voyages in Search of the North-West Passage	Richard Hakluyt		ht	
 16551	The Girl of the Golden West	David Belasco		ad	
 40266	The Punster's Pocket-book	C. M. Westmacott		u	

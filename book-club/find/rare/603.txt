@@ -123,7 +123,7 @@ lets-read/abec7452-b721-45e3-9555-db00a819a431	The Teacher: Rokeya Sakhawat Hoss
 64424	Tarzan ja Oparin aarteet: Seikkailuromaani Afrikan aarniometsistä	Edgar Rice Burroughs	fi	a	
 59134	The historians' history of the world in twenty-five volumes, volume 07: the history of the later Roman Empire			h	6
 66694	The historians' history of the world in twenty-five volumes, volume 10: Spain and Portugal			h	6
-54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy	
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fIvwy	
 51514	The historians' history of the world in twenty-five volumes, volume 01: Prolegomena; Egypt, Mesopotamia			h	7
 57159	The historians' history of the world in twenty-five volumes, volume 05: the Roman Republic			h	7
 73369	The historians' history of the world in twenty-five volumes, volume 17: Switzerland (concluded), Russia and…			h	5
@@ -278,7 +278,7 @@ lets-read/abec7452-b721-45e3-9555-db00a819a431	The Teacher: Rokeya Sakhawat Hoss
 20447	The Works of Robert G. Ingersoll, Volume VIII.	Robert Green Ingersoll		qr	
 24284	Parochial and Plain Sermons, Vol. VIII (of 8)	John Henry Newman		r	
 18293	The Girl's Own Paper, Vol. VIII, No. 354, October 9, 1886			co	
-7169	Mârkandeya Purâna, Books VII and VIII			+frv	
+7169	Mârkandeya Purâna, Books VII and VIII			+fIrv	
 31864	Henry VIII and His Court	Herbert Beerbohm Tree		h	
 24432	The Wit and Humor of America, Volume VIII (of X)			u	
 72768	Bocetos al temple. Tipos trashumantes: Obras completas - Vol. VIII	José María de Pereda	es		4

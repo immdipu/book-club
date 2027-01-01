@@ -31,7 +31,7 @@ lets-read/4dcfc5cb-525e-4987-959b-1eb4b990294d	Seven Days	Let’s Read		+A		http
 1693	Dangerous Days	Mary Roberts Rinehart		+!	
 28416	Days of Heaven Upon Earth	A. B. Simpson		r	
 18048	Football days: memories of the game and of the men behind the ball	William H. Edwards		b	3
-36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fv	
+36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fIv	
 54484	Cardinal Pole; Or, The Days of Philip and Mary: An Historical Romance	William Harrison Ainsworth		h	
 65453	The Last Days of the Romanovs	N. Sokolov		h	10
 339	Old Indian Days	Charles A. Eastman		ay	
@@ -185,7 +185,7 @@ lets-read/4dcfc5cb-525e-4987-959b-1eb4b990294d	Seven Days	Let’s Read		+A		http
 24904	Golden Days for Boys and Girls, Volume XIII, No. 51: November 12, 1892			ac	
 51174	The Man in Black: An Historical Novel of the Days of Queen Anne	G. P. R. James		h	
 71638	The day's play	A. A. Milne		+uy	
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 18226	My Young Days			+c	
 72341	Rare days in Japan	George Trumbull Ladd		t	
 19855	Louis' School Days: A Story for Boys	E. J. May		c	
@@ -814,7 +814,7 @@ lets-read/8ea24f89-25b2-4093-bfa6-5590f26f67a8	Chunu & Munu: The Corn Is Yummy!	
 25992	The Martyrs of Science, or, The lives of Galileo, Tycho Brahe, and Kepler	David Brewster		bhs	
 40643	The Life of Johannes Brahms (Vol 1 of 2)	Florence May		bj	
 40644	The Life of Johannes Brahms (Vol 2 of 2)	Florence May		bhj	
-47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hr	2
+47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hIr	2
 39771	Studies in modern music, second series: Frederick Chopin, Antonin Dvořák, Johannes Brahms	W. H. Hadow		j	
 49127	Brahms and some of his works	Pitts Sanborn		bj	
 57840	The Prophecies of the Brahan Seer (Coinneach Odhar Fiosaiche)	Alexander Mackenzie and Coinneach Odhar		fhv	

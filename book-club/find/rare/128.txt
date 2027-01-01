@@ -1,10 +1,10 @@
 21960	Blue Bonnet's Ranch Party	Caroline Elliott Hoogs Jacobs and Edyth Ellerbeck Read		+ac	13
 62102	Education	Ellen G. White		r	
 12352	Iola Leroy; Or, Shadows Uplifted	Frances Ellen Watkins Harper		+	
-62514	Jataka tales	Ellen C. Babbitt		+cfv	
+62514	Jataka tales	Ellen C. Babbitt		+cfIv	
 17087	Ancient Art and Ritual	Jane Ellen Harrison		fhjqv	
 49411	The Women of The American Revolution, Vol. 1	E. F. Ellet		h	3
-7518	More Jataka Tales	Ellen C. Babbitt		+cfv	
+7518	More Jataka Tales	Ellen C. Babbitt		+cfIv	
 49580	Wallace; or, the Life and Acts of Sir William Wallace, of Ellerslie	Blind Hary		+bh	
 11047	Libro segundo de lectura	Ellen M. Cyr		+c	7
 27522	Virginia of Elk Creek Valley	Mary Ellen Chase		+!a	
@@ -204,7 +204,7 @@
 26612	A Pirate of Parts	Richard Neville		+adu	
 51278	Grace O'Malley, Princess and Pirate	Robert Machray		ah	
 24783	The Pirate's Pocket Book	Dion Clayton Calthrop		acu	
-11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hz	
+11399	The Pirates of Malabar, and an Englishwoman in India Two Hundred Years Ago	J. Biddulph		hIz	
 17053	Kate Bonnet: The Romance of a Pirate's Daughter	Frank R. Stockton		al	4
 47430	Fanny Campbell, The Female Pirate Captain: A Tale of The Revolution	Maturin M. Ballou		ahlz	
 70195	Pirates of Venus	Edgar Rice Burroughs		ax	
@@ -405,7 +405,7 @@
 17935	French Polishing and Enamelling: A Practical Work of Instruction	Richard Bitmead		j	
 14219	The Helmet of Navarre	Bertha Runkle		+!ahl	
 44569	The Diatomaceæ of Philadelphia and Vicinity	Charles S. Boyer		s	9
-14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah	
+14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ahI	
 18049	The Diary of an Ennuyée	Mrs. Jameson		t	
 48957	Mustalaistytön ennustus: Romaani Pärttylinyön ajoilta	Prosper Mérimée	fi	!h	
 58374	Ennustus y.m. novelleja	Arthur Schnitzler	fi	!y	

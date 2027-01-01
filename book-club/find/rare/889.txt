@@ -24,7 +24,7 @@ lets-read/c4124054-ddd2-464f-9459-d6a99fc16d5b	Do Not Bother Me	Let’s Read		+A
 77781	Blunders in behaviour corrected: A concise code of deportment for both sexes	Observer of men and things			
 lets-read/627b6768-a4bf-4753-b70e-fef0fb4e568c	The Engineers: Khaleda Shahriar Kabir, Monawara Begum, and Shirin Sultana Chumki	Let’s Read		+A		https://storage.googleapis.com/lets-read-asia/pdfs/627b6768-a4bf-4753-b70e-fef0fb4e568c/ইঞ্জিনিয়ার---খালেদা-শাহরিয়ার,-মনোয়ারা-বেগম-এবং-শিরীন-সুলতানা-চুমকী_eng_PORTRAIT_V12024.04.03T122410+0000.pdf	https://letsread-images.hamropatro.com/-Zm9WKmButob7JXVOJB-uku-JTI=/300x400/smart/http://storage.googleapis.com/lets-read-asia/assets/images/d4442486-5c42-4340-8182-676073db9378.jpg
 4968	Les Cinq Cents Millions De La Bégum	Jules Verne	fr	x	
-21304	Begumbagh: A Tale of the Indian Mutiny	George Manville Fenn		ah	
+21304	Begumbagh: A Tale of the Indian Mutiny	George Manville Fenn		ahI	
 58138	The Anatomy of Vegetables Begun	Nehemiah Grew		s	
 21608	The Dawn of Reason; or, Mental Traits in the Lower Animals	James Weir		ps	
 22680	The Biglow Papers	James Russell Lowell		ou	

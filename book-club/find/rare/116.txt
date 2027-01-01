@@ -90,7 +90,7 @@ lets-read/18974359-621e-4614-b660-4ecc766e2a02	Emma	Let’s Read		+A		https://st
 75313	Emmanuel Appadocca; or, Blighted life, Volume 1 (of 2): A tale of the boucaneers	Maxwell Philip		h	
 19053	Theory of circulation by respiration: synopsis of its principles and history	Emma Willard		s	
 60315	My Disillusionment in Russia	Emma Goldman		bh	
-12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		t	
+12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		It	
 24219	The Royal Guide to Wax Flower Modelling	Emma Peachey		j	
 15971	Polly of the Hospital Staff	Emma C. Dowd		+c	
 70416	Emmanuel Burden, merchant, of Thames St., in the city of London, exporter of hardware: A record of his…	Hilaire Belloc		b	4
@@ -378,12 +378,12 @@ lets-read/fa8fb762-2336-4ea7-804e-f0bdd6b83231	Uh Oh, Pang Pang Is Up to Somethi
 27765	A Yeoman's Letters	P. T. Ross		bhuz	
 13249	Our Vanishing Wild Life: Its Extermination and Preservation	William T. Hornaday		hn	7
 26640	The Humbugs of the World	P. T. Barnum		u	
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		fIrv	
 24753	Who Are Happiest? and Other Stories	T. S. Arthur		+y	
 20947	Memoirs of the Jacobites of 1715 and 1745. Volume II.	A. T. Thomson		h	
-56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fv	
+56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fIv	
 22584	Four Years in Rebel Capitals	T. C. De Leon		hz	
-54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fvwy	
+54697	The Baitâl Pachchisi; Or, The Twenty-Five Tales of a Sprite	John T. Platts and others		fIvwy	
 17362	Der Goldene Topf	E. T. A. Hoffmann	de	fx	
 39904	The Life of Crustacea	W. T. Calman		ns	14
 23653	How It All Came Round	L. T. Meade		+	
@@ -496,7 +496,7 @@ lets-read/fa8fb762-2336-4ea7-804e-f0bdd6b83231	Uh Oh, Pang Pang Is Up to Somethi
 64504	Working With the Hands	Booker T. Washington		b	3
 18314	Types of Naval Officers, Drawn from the History of the British Navy	A. T. Mahan		hz	
 52157	Craven's Part in the Great War	John T. Clayton		hz	
-53093	The Defence of Lucknow	T. F. Wilson		hz	
+53093	The Defence of Lucknow	T. F. Wilson		hIz	
 20183	John Quincy Adams	John T. Morse		bh	
 8501	Ice Creams, Water Ices, Frozen Puddings Together with Refreshments for all Social Affairs	S. T. Rorer		k	
 16602	The Major Operations of the Navies in the War of American Independence	A. T. Mahan		hz	
@@ -557,7 +557,7 @@ lets-read/fa8fb762-2336-4ea7-804e-f0bdd6b83231	Uh Oh, Pang Pang Is Up to Somethi
 14139	New Tabernacle Sermons	T. De Witt Talmage		r	
 65780	Memoirs of Sarah, Duchess of Marlborough, and of the Court of Queen Anne Vol. 1 (of 2)	A. T. Thomson		bh	
 15149	The Palace Beautiful: A Story for Girls	L. T. Meade		c	
-32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hr	3
+32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hIr	3
 4334	Observations on the Effects of the Corn Laws, and of a Rise or Fall in the Price of Corn on the Agriculture…	T. R. Malthus		hi	
 19999	The Drummer Boy	J. T. Trowbridge		+h	
 53822	Footprints of Abraham Lincoln	J. T. Hobson		bh	3
@@ -718,7 +718,7 @@ lets-read/fa8fb762-2336-4ea7-804e-f0bdd6b83231	Uh Oh, Pang Pang Is Up to Somethi
 51990	A Thrilling Narrative of the Minnesota Massacre and the Sioux War of 1862-63	A. P. Connolly		hz	4
 36728	My Recollections	Jules Massenet		bhj	
 61738	Les espionnes à Paris	Émile Massard	fr	bhz	
-12617	Recollections of Calcutta for over Half a Century	Montague Massey		bh	2
+12617	Recollections of Calcutta for over Half a Century	Montague Massey		bhI	2
 49014	Reminiscences of the Nineteenth Massachusetts Regiment	John G. B. Adams		bhz	
 50140	The Story of the Thirty-second Regiment, Massachusetts Infantry	Francis J. Parker		hz	
 48303	The Campaign of the Forty-fifth Regiment, Massachusetts Volunteer Militia	Charles Eustis Hubbard		hz	
@@ -1013,7 +1013,7 @@ lets-read/fa8fb762-2336-4ea7-804e-f0bdd6b83231	Uh Oh, Pang Pang Is Up to Somethi
 31786	Five Little Starrs in the Canadian Forest	Lillian Elizabeth Roy		+ac	
 75164	Roy Blakeley's roundabout hike	Percy Keese Fitzhugh		+acu	
 76085	Rival ocean divers: or, The search for a sunken treasure	Roy Rockwood		+ac	
-61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		h	
+61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		hI	
 58638	Rogues' Haven	Roy Bridges		+h	
 41837	The secret mark: an adventure story for girls	Roy J. Snell		+!ae	
 31452	Roy Blakeley in the Haunted Camp	Percy Keese Fitzhugh		+aceu	

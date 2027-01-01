@@ -120,7 +120,7 @@ lets-read/58ffcaaf-e51d-4778-b541-eb6188186f2b	New Friends, New Adventures	Letâ€
 33823	The Gay Adventure: A Romance	Richard Bird		+!lu	
 21331	The Adventures of Hajji Baba of Ispahan	James Justinian Morier		a	4
 14375	The Adventures of Grandfather Frog	Thornton W. Burgess		+!acu	
-6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz	
+6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahIlz	
 15227	The Adventures of Prince Lazybones, and Other Stories	Helen Ashe Hays		cxy	
 16259	The Surprising Adventures of the Magical Monarch of Mo and His People	L. Frank Baum		cux	3
 2345	The Adventure of the Red Circle	Arthur Conan Doyle		+e	
@@ -156,7 +156,7 @@ lets-read/58ffcaaf-e51d-4778-b541-eb6188186f2b	New Friends, New Adventures	Letâ€
 23998	The World's Greatest Books â€” Volume 19 â€” Travel and Adventure			at	
 45022	Bernard Brooks' Adventures: The Experience of a Plucky Boy	Horatio Alger		+ac	6
 53098	The Mary Frances Garden Book; or, Adventures Among the Garden People	Jane Eayre Fryer		+cn	19
-11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afv	
+11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afIv	
 74281	Seven years in South Africa, volume 1 (of 2): travels, researches, and hunting adventures, between the diamondâ€¦	Emil Holub		ant	9
 50273	The Adventures of M. D'Haricot	J. Storer Clouston		+au	16
 73564	The buccaneers and marooners of America: Being an account of the famous adventures and daring deeds of certainâ€¦	A. O. Exquemelin and Daniel Defoe		ahz	3
@@ -243,7 +243,7 @@ lets-read/58ffcaaf-e51d-4778-b541-eb6188186f2b	New Friends, New Adventures	Letâ€
 25301	The Adventures of Danny Meadow Mouse	Thornton W. Burgess		+!ac	
 13760	John Rutherford, the White Chief: A Story of Adventure in New Zealand	George L. Craik		ah	
 55035	The Marvellous Adventures and Rare Conceits of Master Tyll Owlglass			fuvy	3
-21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac	
+21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		acI	
 909	The Adventures of Col. Daniel Boon	John Filson		abh	
 46475	The Green Hand: Adventures of a Naval Lieutenant	George Cupples		ahu	
 7196	The Adventures of Tom Sawyer, Part 4.	Mark Twain		a	3
@@ -335,7 +335,7 @@ lets-read/58ffcaaf-e51d-4778-b541-eb6188186f2b	New Friends, New Adventures	Letâ€
 6981	The Open Air	Richard Jefferies		n	
 1284	Tom Swift and His Air Scout; Or, Uncle Sam's Mastery of the Sky	Victor Appleton		+ax	
 73177	Cool air	H. P. Lovecraft		wxy	
-42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ah	
+42417	The Air Patrol: A Story of the North-west Frontier	Herbert Strang		ahI	
 71757	Waves and ripples in water, air, and Ã¦ther: Being a course of Christmas lectures delivered at the Royalâ€¦	J. A. Fleming		s	18
 52394	The Banner Boy Scouts in the Air	George A. Warren		+ac	
 55268	How it flies: or, The conquest of the air : the story of man's endeavors to fly and of the inventions by whichâ€¦	Richard Ferris		s	9
@@ -476,7 +476,7 @@ lets-read/58ffcaaf-e51d-4778-b541-eb6188186f2b	New Friends, New Adventures	Letâ€
 62321	The Flame Breathers	Ray Cummings		+!x	
 29293	Priestess of the Flame	Sewell Peaslee Wright		+!x	
 34008	PoÃ¨mes: Les bords de la route. Les Flamandes. Les Moines	Emile Verhaeren	fr	o	
-69721	The flame-gatherers	Margaret Horton Potter		h	
+69721	The flame-gatherers	Margaret Horton Potter		hI	
 63897	Dread-Flame of M'Tonak	Henry Hasse		+!x	
 74239	Dreams of an astronomer	Camille Flammarion		qx	
 14253	Flames	Robert Hichens		+q	

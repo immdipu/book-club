@@ -50,7 +50,7 @@
 34162	Encyclopaedia Britannica, 11th Edition, "Armour Plates" to "Arundel, Earls of"			hz	2
 47127	Tradition, Principally with Reference to Mythology and the Law of Nations	John Francis Arundell Arundell of Wardour		fhqv	
 48465	United States Steel: A Corporation with a Soul	Arundel Cotter		hi	3
-45719	Arundel	E. F. Benson			
+45719	Arundel	E. F. Benson		I	
 40903	Motor Boat Boys on the Great Lakes; or, Exploring the Mystic Isle of Mackinac	Louis Arundel		ac	
 42019	Motor Boat Boys' River Chase; or, Six Chums Afloat and Ashore	Louis Arundel		ac	
 42191	Motor Boat Boys Down the Danube; or, Four Chums Abroad	Louis Arundel		a	

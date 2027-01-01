@@ -56,7 +56,7 @@
 37039	The Red Room	August Strindberg		+	
 58413	The Billiard Room Mystery	Brian Flynn		!e	
 72421	The room in the tower, and other stories	E. F. Benson		ewy	
-7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+ou	
+7846	Departmental ditties and Ballads and Barrack-room ballads	Rudyard Kipling		+Iou	
 49449	The Still-Room	Charles Roundell and Harry Roberts		k	3
 9502	The Room in the Dragon Volant	Joseph Sheridan Le Fanu		elw	
 8446	The Enormous Room	E. E. Cummings		!z	
@@ -346,7 +346,7 @@
 23577	Taking Tales: Instructive and Entertaining Reading	William Henry Giles Kingston		+acy	
 57042	The art of taking a wife	Paolo Mantegazza		q	
 76232	Abbey: or, Taking it easy	Lucy Ellen Guernsey		+cr	
-61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		h	
+61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		hI	
 59316	Computers on the Farm	Deborah Takiff Smith		s	
 73091	The taking of Cloudy McGee	W. C. Tuttle		+!eu	
 77191	The movie boys under Uncle Sam: or, Taking pictures for the army	Victor Appleton			

@@ -190,7 +190,7 @@
 70014	How to paint permanent pictures	Maximilian Toch		j	
 30654	Oeuvres par Maximilien Robespierre — Miscellaneous	Maximilien Robespierre	fr	h	
 29823	Le carnet de Robespierre (septembre-décembre 1793)	Maximilien Robespierre	fr	bhz	
-47412	Mein erster Ausflug: Wanderungen in Griechenland	Emperor of Mexico Maximilian	de	bht	
+47412	Mein erster Ausflug: Wanderungen in Griechenland	Maximilian	de	bht	
 31022	Reproduction, par les procédés héliographiques Motteroz, du Carnet de Robespierre trouvé sur lui au moment de…	Maximilien Robespierre	fr	bh	
 30633	Projet de la constitution française de 1791	Maximilien Robespierre	fr	h	
 77514	Shakespeare's legal maxims	William Lowes Rushton			

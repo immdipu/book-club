@@ -140,7 +140,7 @@ lets-read/67a6d692-2946-40e8-bd54-db7ef3a6d8ab	Tey Tey Times 10	Let’s Read		+A
 11227	Ten Boys from Dickens	Kate Dickinson Sweetser		cy	
 1226	The Journal of Abnormal Psychology, Volume 10			p	
 38810	The Works of Robert G. Ingersoll, Vol. 10 (of 12)	Robert Green Ingersoll			
-11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afv	
+11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afIv	
 46489	Cyclopedia of Commerce, Accountancy, Business Administration, v. 03 (of 10)	American School of Correspondence		i	
 50068	Hawkins Electrical Guide v. 08 (of 10)	N. Hawkins			18
 50031	Beaumont and Fletcher's Works, Vol. 04 of 10	Francis Beaumont and John Fletcher		+d	
@@ -270,7 +270,7 @@ lets-read/67a6d692-2946-40e8-bd54-db7ef3a6d8ab	Tey Tey Times 10	Let’s Read		+A
 66318	Ten Years in Washington	Mary Clemmer		h	6
 49982	Birds and Nature, Vol. 10 No. 3 [October 1901]			no	
 14101	Dew Drops, Vol. 37, No. 10, March 8, 1914			+coy	
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 41171	Notes and Queries, Vol. V, Number 128, April 10, 1852				
 49816	The Mentor: The Mediterranean, Vol. 1, Num. 39, Serial No. 39, November 10, 1913	Dwight L. Elmendorf		ht	
 32363	Ten Girls from History	Kate Dickinson Sweetser		bch	

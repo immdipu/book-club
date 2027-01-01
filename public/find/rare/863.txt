@@ -51,8 +51,8 @@
 29623	The Cuckoo Clock	Wesley Barefoot		+e	
 24396	The Wesleyan Methodist Pulpit in Malvern	William Morley Punshon		r	
 16890	Hetty Wesley	Arthur Quiller-Couch		+h	
-37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fv	
-21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hr	
+37002	Tales of the Sun; or, Folklore of Southern India	Lucas Cleeve and Pandit Natesa Sastri		fIv	
+21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hIr	
 33891	Bartholomew Sastrow: Being the Memoirs of a German Burgomaster	Bartholomäus Sastrow		bh	
 22821	The Blot on the Kaiser's 'Scutcheon	Newell Dwight Hillis		hz	
 35646	Hand-Book of Practical Cookery, for Ladies and Professional Cooks	Pierre Blot		k	
@@ -107,7 +107,7 @@
 74084	History of the Waldenses	J. A. Wylie		h	4
 62900	Opus 21	Philip Wylie		!	
 49460	Dividing Waters	I. A. R. Wylie		+!	
-7940	The Native Born; or, the Rajah's People	I. A. R. Wylie		+!h	
+7940	The Native Born; or, the Rajah's People	I. A. R. Wylie		+!hI	
 13546	The Dark House	I. A. R. Wylie		+!	
 62168	Asteroid of the Damned	Dirk Wylie and Frederik Pohl		!ex	
 33212	The Underpup	I. A. R. Wylie		+!c	
@@ -130,7 +130,7 @@
 78514	Homo-sexual life	William J. Fielding		!	
 77358	L'heure sexuelle: roman	Rachilde	fr		
 35435	Gehirne: Novellen	Gottfried Benn	de	y	
-6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	qr	
+6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	Iqr	
 57240	Relativitätstheorie und Erkenntnis Apriori	Hans Reichenbach	de	qs	
 51791	Taavetti Anttilan kohtalo: y.m. kertomuksia Ameriikan suomalaisten elämästä	Konni Zilliacus	fi	y	
 54164	Sortovuosilta: Poliittisia muistelmia	Konni Zilliacus	fi	bh	

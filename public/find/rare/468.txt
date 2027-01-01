@@ -16,7 +16,7 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 34513	A Biographical Dictionary of Freethinkers of All Ages and Nations	J. M. Wheeler		bqr	
 24818	Sketches of Travel in Normandy and Maine	Edward A. Freeman		hjt	
 1617	The Wind in the Rose-Bush, and Other Stories of the Supernatural	Mary Eleanor Wilkins Freeman		+ewy	
-10366	Freedom's Battle	Mahatma Gandhi		hr	
+10366	Freedom's Battle	Mahatma Gandhi		hIr	
 3604	Jailed for Freedom	Doris Stevens		!h	
 30210	Comic Bible Sketches, Reprinted from "The Freethinker"	G. W. Foote		ru	12
 31278	The History of Freedom, and Other Essays	John Emerich Edward Dalberg Acton Acton		hq	
@@ -130,7 +130,7 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 17960	Giles Corey, Yeoman: A Play	Mary Eleanor Wilkins Freeman		+dh	
 51777	Other Fools and Their Doings, or, Life among the Freedmen	H. N. K. Goff		h	
 33438	Sea-Hounds	Lewis R. Freeman		!hz	
-35349	Freedom Through Disobedience	Chitta Ranjan Das		hr	
+35349	Freedom Through Disobedience	Chitta Ranjan Das		hIr	
 55548	Fifty Years of Freedom	Francis J. Grimk√©		h	
 66049	Pictorial Beauty on the Screen	Victor Oscar Freeburg		dj	5
 27259	A Soldier in the Philippines	Needom N. Freeman		bhz	
@@ -184,10 +184,9 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 61074	Chains and Freedom: or, The Life and Adventures of Peter Wheeler, a Colored Man Yet Living	Peter Wheeler and C. Edwards Lester		bh	
 27679	Uncle Sam's Boys as Sergeants; or, Handling Their First Real Commands	H. Irving Hancock		+a	
 48193	Commentary on Genesis, Vol. 1: Luther on the Creation	Martin Luther		r	
-55054	The Commerce and Navigation of the Erythr√¶an Sea			ht	
+55054	The Commerce and Navigation of the Erythr√¶an Sea			hIt	
 73237	Synonyms and antonyms: An alphabetical list of words in common use, grouped with others of similar and‚Ä¶	Edith B. Ordway			
 997	Divina Commedia di Dante: Inferno	Dante Alighieri	it	o	
-16295	The Vedanta-Sutras with the Commentary by Sankaracarya			qr	
 60052	Comment on Prononce le Fran√ßais	Philippe Martinon	fr		
 75485	The secret commonwealth of elves, fauns & fairies	Robert Kirk		fv	
 38841	The Commercial Restraints of Ireland	John Hely-Hutchinson		hi	
@@ -205,7 +204,7 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 1487	The Perfect Wagnerite: A Commentary on the Niblung's Ring	Bernard Shaw		jq	
 16565	History of the Expedition under the Command of Captains Lewis and Clark, Vol. 1.	Meriwether Lewis and William Clark		aht	3
 44005	Warren Commission (05 of 26): Hearings Vol. V (of 15)	United States. Warren Commission		h	
-16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhz	6
+16528	Forty-one years in India: from subaltern to commander-in-chief	Frederick Sleigh Roberts Roberts		bhIz	6
 2801	The Commonwealth of Oceana	James Harrington		hq	
 44003	Warren Commission (03 of 26): Hearings Vol. III (of 15)	United States. Warren Commission		+h	
 27068	The Dead Command	Vicente Blasco Ib√°√±ez		!	
@@ -213,7 +212,6 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 74393	History of merchant shipping and ancient commerce, Volume 4 (of 4)	W. S. Lindsay		h	6
 29622	The Book of Common Prayer	Episcopal Church in Scotland		r	
 24077	Textiles, for Commercial, Industrial, and Domestic Arts Schools	William H. Dooley			3
-7297	The Vedanta-Sutras with the Commentary by Ramanuja			qr	
 70533	The seven books of Paulus √Ügineta, volume 3 (of 3): translated from the Greek: with a commentary embracing a‚Ä¶	Aegineta Paulus			
 3206	Moby Multiple Language Lists of Common Words	Grady Ward			
 13511	The Daughter of the Commandant	Aleksandr Sergeevich Pushkin		+hl	
@@ -286,7 +284,7 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 67416	West Port Murders: or, An authentic account of the atrocious murders committed by Burke and his associates‚Ä¶			eh	
 999	Divina Commedia di Dante: Paradiso	Dante Alighieri	it	o	
 59737	The Common Rocks and Minerals of Missouri	W. D. Keller		!s	5
-46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!n	
+46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!In	
 58007	Hurrell Froude: Memoranda and Comments	Louise Imogen Guiney		bh	
 64226	Ecclesiastical History of England, Volume 2‚ÄîThe Church of the Commonwealth	John Stoughton		h	
 42766	Report of the Committee Appointed to Investigate the Railroad Riots in July, 1877	Pennsylvania. General Assembly. Committee Appointed to Investigate the Railroad Riots in July		+h	
@@ -359,7 +357,7 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 24450	"Bones": Being Further Adventures in Mr. Commissioner Sanders' Country	Edgar Wallace		au	
 42250	Dave Dawson with the Commandos	Robert Sidney Bowen		+!a	
 54623	The Common Objects of the Country	J. G. Wood		n	
-58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		n	
+58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		In	
 59699	History of the U.S.S. Leviathan, cruiser and transport forces, United States Atlantic fleet	U.S.S. Leviathan History Committee		hz	2
 66201	The Life and Works of Joseph Wright, A.R.A., commonly called "Wright of Derby"	William Bemrose		bj	3
 60473	Wealth against commonwealth	Henry Demarest Lloyd		hi	
@@ -383,7 +381,7 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 33340	Weighed and Wanting: Addresses on the Ten Commandments	Dwight Lyman Moody		r	
 11450	Fort comme la mort	Guy de Maupassant	fr		
 10589	Turkish Prisoners in Egypt	International Committee of the Red Cross		hz	
-16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ah	
+16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ahI	
 43167	How to know the ferns: A guide to the names, haunts and habitats of our common ferns	Frances Theodora Parsons		n	5
 68933	The Commune of London, and other studies	John Horace Round		h	
 51811	An abridged list of Commercial Handbooks of Sir Isaac Pitman & Sons, Ltd.	Isaac Pitman & Sons		+i	
@@ -482,6 +480,7 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 75812	An outlaw's diary: the Commune	C√©cile Tormay		bh	8
 14746	A dialoge or communication of two persons	Desiderius Erasmus		+qr	
 15910	A Short View of the Frauds and Abuses Committed by Apothecaries	Christopher Merret		hq	
+48820	La trilogia di Dorina: Commedia in 3 atti	Gerolamo Rovetta	it	d	
 41099	Trait√© touchant le commun usage de l'escriture fran√ßoise	Louis Meigret	fr		
 46902	Le dernier des commis voyageurs.	Louis Reybaud	fr		
 30563	The Evolution of the Country Community	Warren H. Wilson		hr	
@@ -548,7 +547,7 @@ lets-read/42e06811-c843-4b39-b743-3978aade24f8	Chunu & Munu: It's Freezing!	Let‚
 78704	The bungalow mystery	Carolyn Keene			
 45262	The Bungalow Boys in the Great Northwest	John Henry Goldfrap		+a	
 41866	Dick Merriwell's Trap; Or, The Chap Who Bungled	Burt L. Standish		+ac	
-7953	Behind the Bungalow	Edward Hamilton Aitken		hu	14
+7953	Behind the Bungalow	Edward Hamilton Aitken		hIu	14
 39643	The Bungalow Boys Along the Yukon	John Henry Goldfrap		+ac	
 67898	The Bungalow Boys on the Great Lakes	John Henry Goldfrap		+ac	
 37533	Bungay Castle: A Novel. v. 1/2	Mrs. Bonhote		h	

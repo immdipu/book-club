@@ -9,7 +9,7 @@
 70789	Le bol de Chine; ou, divagations sur les beaux-arts	Pierre Mille	fr	jq	
 22006	Kaksi laukausta	Holger Drachmann	fi		
 28312	Atheism in Pagan Antiquity	A. B. Drachmann		!hqr	
-58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fvy	
+58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fIvy	
 61850	Riesen und Drachen der Vorzeit. Geschichte der Erde, Dritter Teil	R. Bommeli	de	fsv	7
 44532	Soittajan tarina: Maaseutu-elegia	Holger Drachmann	fi		
 60189	From the Heart of Israel: Jewish Tales and Types	Bernard Drachman		fvy	

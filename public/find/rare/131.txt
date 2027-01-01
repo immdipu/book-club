@@ -54,7 +54,7 @@
 54811	Luther, vol. 6 of 6	Hartmann Grisar		bh	
 88	Price/Cost Indexes from 1875 to 1989; Estimated to 2010	Michael Hart		!i	
 43943	A Comprehensive Guide-Book to Natural, Hygienic and Humane Diet	Sidney Hartnoll Beard			
-19529	Nala and Damayanti and Other Poems	Henry Hart Milman		fov	
+19529	Nala and Damayanti and Other Poems	Henry Hart Milman		fIov	
 49171	Luther, vol. 5 of 6	Hartmann Grisar		bh	
 71074	The legend of Perseus, Volume 1 (of 3): The supernatural birth	Edwin Sidney Hartland		fv	
 31500	The Position of Woman in Primitive Society: A Study of the Matriarchy	C. Gasquoine Hartley		h	
@@ -221,7 +221,7 @@
 23255	A British Islander	Mary Hartwell Catherwood		+luy	
 23252	The Indian On The Trail	Mary Hartwell Catherwood		+l	
 23248	The Black Feather	Mary Hartwell Catherwood		+h	
-33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hz	
+33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hIz	
 77674	Confessions of an anarchist	W. C. Hart			2
 77455	God's drum, and other cycles from Indian lore	Hartley Burr Alexander			5
 72231	The silica gel pseudomorph, and other stories	Edward Hart		+uy	
@@ -255,7 +255,7 @@
 68577	The mother	Pearl S. Buck		!	
 40860	Ruins of Ancient Cities (Vol. 1 of 2)	Charles Bucke		h	
 40476	Children of the Dawn : Old Tales of Greece	E. F. Buckley		+!cfv	3
-59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hz	2
+59595	Memoir of the Services of the Bengal Artillery	E. Buckle		hIz	2
 37589	Through Magic Glasses and Other Lectures	Arabella B. Buckley		cs	4
 5726	The Fairy-Land of Science	Arabella B. Buckley		cs	
 29710	Ireland as it is, and as it would be under Home Rule	Robert John Buckley		h	
@@ -300,7 +300,7 @@
 69470	Am Teich- und Flußufer	Arabella B. Buckley	de	+cn	4
 34452	The Iron Arrow Head or The Buckler Maiden: A Tale of the Northman Invasion	Eugène Sue		h	
 24333	The Privet Hedge	J. E. Buckrose			
-73610	Sketches of social life in India	C. T. Buckland		h	
+73610	Sketches of social life in India	C. T. Buckland		hI	
 66872	The Beneficent Burglar	Charles Neville Buck		!lu	
 69524	Pflanzenleben in Feld und Garten	Arabella B. Buckley	de	+cns	5
 67431	The Buckaroo of Blue Wells	W. C. Tuttle		+!au	

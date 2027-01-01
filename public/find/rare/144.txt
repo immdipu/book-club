@@ -598,7 +598,7 @@ lets-read/52d29aa1-a501-43a0-a477-9c3657dca437	The Grand Patch Up	Let’s Read		
 63925	A Blockaded Family: Life in Southern Alabama during the Civil War	Parthenia Antoinette Hague		h	
 65170	Antonia	George Sand		l	
 43575	Annali d'Italia, vol. 2	Lodovico Antonio Muratori	it	h	
-76130	Marc. Aurel. Antoninus elmélkedései	Emperor of Rome Marcus Aurelius	hu	q	
+76130	Marc. Aurel. Antoninus elmélkedései	Marcus Aurelius	hu	q	
 32020	Serão inquieto : contos	António Patrício	pt	y	
 71679	A friend of Marie-Antoinette (Lady Atkyns)	Frédéric Barbey		!bh	
 76128	Anton's last dream	Edwin Baird		+!xy	
@@ -755,7 +755,7 @@ lets-read/52d29aa1-a501-43a0-a477-9c3657dca437	The Grand Patch Up	Let’s Read		
 73292	Letters from the peninsula, 1808-1812	William Warre		bhz	
 13839	Correspondance, 1812-1876 — Tome 5	George Sand	fr	+b	
 6826	Neville Trueman, the Pioneer Preacher : a tale of the war of 1812	W. H. Withrow		h	
-30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhr	
+30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhIr	
 59624	The Chicago Massacre of 1812	Joseph Kirkland		hz	4
 13875	Correspondance, 1812-1876 — Tome 4	George Sand	fr	b	
 13837	Correspondance, 1812-1876 — Tome 2	George Sand	fr	b	

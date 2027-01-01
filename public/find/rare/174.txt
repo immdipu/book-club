@@ -21,7 +21,7 @@ lets-read/cb707451-ce06-497e-bb29-4544bdb4c4c8	Push Push Quick Quick	Let’s Rea
 16067	L'ingénieux hidalgo Don Quichotte de la Manche - Tome II	Miguel de Cervantes Saavedra	fr		
 26987	The Brown Mouse	Herbert Quick		l	
 37528	Quick Action	Robert W. Chambers		l	
-65195	Quicksands	B. M. Croker		l	
+65195	Quicksands	B. M. Croker		Il	
 32831	The Lost Door	Dorothy Quick		+!wx	
 34953	Quicksands	Adolf Streckfuss			
 58725	Quickie	Stephen Marlowe		!x	
@@ -64,7 +64,7 @@ lets-read/c94f64a6-a7b0-4117-a8c4-36752789596e	Little Painters	Let’s Read		+A	
 39000	Women Painters of the World			hj	33
 2985	Mark Twain: A Biography. Volume II, Part 2: 1886-1900	Albert Bigelow Paine		b	
 31845	Lives of the most Eminent Painters Sculptors and Architects, Vol. 07 (of 10)	Giorgio Vasari		bhj	19
-11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!jor	
+11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!Ijor	
 2982	Mark Twain: A Biography. Volume I, Part 1: 1835-1866	Albert Bigelow Paine			
 38500	The great painters' gospel: pictures representing scenes and incidents in the life of Our Lord Jesus Christ…	Henry Turner Bailey		jr	22
 61545	The Totall Discourse of the Rare Adventures & Painefull Peregrinations of Long Nineteene Yeares Travayles	William Lithgow		aht	
@@ -82,7 +82,7 @@ lets-read/c94f64a6-a7b0-4117-a8c4-36752789596e	Little Painters	Let’s Read		+A	
 34479	The History of Painting in Italy, Vol. 1 (of 6)	Luigi Lanzi		hj	
 39886	Modern Painting, Its Tendency and Meaning	Willard Huntington Wright		j	
 40251	Titian: a collection of fifteen pictures and a portrait of the painter	Estelle M. Hurll		bj	8
-39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		t	8
+39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		It	8
 17408	The Florentine Painters of the Renaissance	Bernard Berenson		!hj	
 44627	The Indians of the Painted Desert Region: Hopis, Navahoes, Wallapais, Havasupais	George Wharton James		hr	3
 30877	The Painter in Oil	Daniel Burleigh Parkhurst		j	11
@@ -338,7 +338,7 @@ lets-read/5e89f96c-ca3d-40b1-a205-18998074b23c	Riding the Carriage	Let’s Read	
 77627	Further nonsense verse and prose	Lewis Carroll			3
 24379	The Admiral's Caravan	Charles E. Carryl		cfux	
 30176	O Carrasco de Victor Hugo José Alves	Camilo Castelo Branco	pt	h	
-65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!p	
+65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!Ip	
 12610	Nan Sherwood's Winter Holidays; Or, Rescuing the Runaways	Annie Roe Carr		+ac	
 70206	The carriages at Shelburne Museum	Lilian Baker Carlisle		!hj	7
 46295	Capitale e mano d'opera	Valentino Carrera	it	d	

@@ -117,7 +117,7 @@ lets-read/e62b0358-87bb-42d7-8d8b-484047330f92	Bora Helps His Dolphin Friends	Le
 36199	Bijou	Gyp		+l	
 48255	Sukelluslaivalla maapallon ympäri	Jules Verne	fi	ax	
 69707	Princess Sukey: The story of a pigeon and her human friends	Marshall Saunders		+c	
-69586	Om: The secret of Ahbor Valley	Talbot Mundy		+a	
+69586	Om: The secret of Ahbor Valley	Talbot Mundy		+aI	
 64250	The Naturalist in Vancouver Island and British Columbia, Volume 1 (of 2)	John Keast Lord		nt	2
 53381	Ylhäisiä naisia	Thomas Hardy	fi	!y	
 56604	Hänen ylhäisyytensä seikkailu: Salapoliisiromaani	Sven Elvestad	fi	e	

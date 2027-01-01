@@ -204,7 +204,7 @@
 31815	Student Body	F. L. Wallace		!x	
 64907	The Other Man	Edgar Wallace		+e	
 50998	Delay in Transit	F. L. Wallace		!x	
-69280	Simple psiman	F. L. Wallace		+!x	
+69280	Simple psiman	F. L. Wallace		+!Ix	
 45668	Wallenstein 1: Wallensteinin leiri; Piccolominit	Friedrich Schiller	fi	dhz	
 29374	The Gaunt Gray Wolf: A Tale of Adventure With Ungava Bob	Dillon Wallace		a	
 35288	Two Years in Oregon	Wallis Nash		ht	
@@ -305,7 +305,7 @@
 29384	Disowned	Victor A. Endersby		!x	
 14143	Een abel spel ende een edel dinc van den Hertoghe van Bruyswijc, hoe hi wert minnende des Roedelioens dochter…	R. J. Spitz	nl	dh	
 4212	Culture and Anarchy	Matthew Arnold		q	
-25965	Indian Poetry	Edwin Arnold		fov	
+25965	Indian Poetry	Edwin Arnold		fIov	
 12811	The Human Machine	Arnold Bennett		pq	
 23347	Mental Efficiency, and Other Hints to Men and Women	Arnold Bennett			
 27021	An Explorer's Adventures in Tibet	Arnold Henry Savage Landor		aht	
@@ -519,7 +519,7 @@
 56780	The Hemlock Avenue Mystery	Lily A. Long		+e	
 72894	On the mode of communication of cholera	John Snow		hs	3
 49684	Puck on Pegasus	H. Cholmondeley-Pennell		ou	13
-21985	John Nicholson, the Lion of the Punjaub	R. E. Cholmeley		bhz	
+21985	John Nicholson, the Lion of the Punjaub	R. E. Cholmeley		bhIz	
 24587	The Lowest Rung	Mary Cholmondeley		+	
 40408	A Devotee: An Episode in the Life of a Butterfly	Mary Cholmondeley		+l	
 40947	The Romance of His Life, and Other Romances	Mary Cholmondeley		+luy	

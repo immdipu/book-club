@@ -22,7 +22,7 @@
 33951	The Ladies' Knitting and Netting Book	Miss Watts			
 69963	Isaac Watts; his life and writings, his homes and friends	Edwin Paxton Hood		br	2
 37543	Watt's Songs Against Faults	Isaac Watts		+co	
-52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		h	
+52518	Memoirs of the Revolution in Bengal, Anno Dom. 1757	William Watts		hI	
 13454	Aylwin	Theodore Watts-Dunton			
 55724	The Law's Lumber Room	Francis Watt		h	
 50588	The Fifteen Watt Tungsten Lamp	Clair Elmore Anderson			

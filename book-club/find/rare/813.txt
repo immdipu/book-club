@@ -81,7 +81,7 @@ lets-read/5c8e0d67-a418-4f91-ae45-c47ef18667a8	An A-maize-ing Story	Let’s Read
 41906	Princess Sarah, and Other Stories	John Strange Winter		cy	
 15966	A Voyage of Consolation	Sara Jeannette Duncan			
 44229	The Birth of the Nation, Jamestown, 1607	Sara Agnes Rice Pryor		h	2
-18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan			
+18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan		I	
 40183	A Garden with House Attached	Sarah Warner Brooks		n	
 45108	P. T. Barnum's Menagerie	P. T. Barnum and Sarah J. Burke		+ac	2
 54749	Billy To-morrow's Chums	Sarah Pratt Carr		+c	
@@ -92,7 +92,7 @@ lets-read/5c8e0d67-a418-4f91-ae45-c47ef18667a8	An A-maize-ing Story	Let’s Read
 41831	Betty Leicester's Christmas	Sarah Orne Jewett		c	
 19423	The Story of Porcelain	Sara Ware Bassett		+!ahj	
 47614	When Sarah Went to School	Elsie Singmaster		+!c	
-1168	The Pool in the Desert	Sara Jeannette Duncan			
+1168	The Pool in the Desert	Sara Jeannette Duncan		I	
 49141	More Stories of the Three Pigs	Sarah Grames Clark		cy	
 47037	The Boy Scouts at the Battle of Saratoga: The Story of General Burgoyne's Defeat	Herbert Carter		ach	
 56169	Billy To-morrow Stands the Test	Sarah Pratt Carr		+c	
@@ -100,9 +100,9 @@ lets-read/5c8e0d67-a418-4f91-ae45-c47ef18667a8	An A-maize-ing Story	Let’s Read
 3425	Samantha at Saratoga	Marietta Holley		+u	
 49426	A Country Idyl, and Other Stories	Sarah Knowles Bolton		+y	
 6910	Life of Her Most Gracious Majesty the Queen — Volume 1	Sarah Tytler		bh	
-5102	The Path of a Star	Sara Jeannette Duncan			
+5102	The Path of a Star	Sara Jeannette Duncan		I	
 69096	Ashcliffe Hall: A tale of the last century	Emily Sarah Holt		+h	
-56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan			
+56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan		I	
 23121	Our Little Lady	Emily Sarah Holt		+h	
 52257	When Sarah Saved the Day	Elsie Singmaster		+!c	
 7228	Laura Secord, the heroine of 1812: A Drama; and Other Poems	Sarah Anne Curzon		bdho	
@@ -132,7 +132,7 @@ lets-read/5c8e0d67-a418-4f91-ae45-c47ef18667a8	An A-maize-ing Story	Let’s Read
 31857	Strangers and Wayfarers	Sarah Orne Jewett		y	
 17633	Saratoga and How to See It	R. F. Dearborn		t	5
 23623	The White Lady of Hazelwood: A Tale of the Fourteenth Century	Emily Sarah Holt		+h	
-53036	His Honour, and a Lady	Sara Jeannette Duncan			
+53036	His Honour, and a Lady	Sara Jeannette Duncan		I	
 57306	My Day: Reminiscences of a Long Life	Sara Agnes Rice Pryor		bh	
 69159	Historia del levantamiento, guerra y revolución de España (2 de 5)	José María Queipo de Llano Ruiz de Saravia Toreno	es	hz	
 23766	Out in the Forty-Five	Emily Sarah Holt		+h	
@@ -164,7 +164,7 @@ lets-read/5c8e0d67-a418-4f91-ae45-c47ef18667a8	An A-maize-ing Story	Let’s Read
 29593	Red, White, Blue Socks, Part First	Sarah L. Barrow		ac	
 24105	For the Master's Sake: A Story of the Days of Queen Mary	Emily Sarah Holt		h	
 33334	The Only Woman in the Town, and Other Tales of the American Revolution	Sarah J. Prichard		hy	
-4547	The Story of Sonny Sahib	Sara Jeannette Duncan		h	
+4547	The Story of Sonny Sahib	Sara Jeannette Duncan		hI	
 59511	Sarah Bernhardt as I knew her: the memoirs of Madame Pierre Berton as told to Basil Woon	Pierre Berton		!bd	2
 57583	Sarah Bernhardt	Jules Huret		b	6
 66605	Sarah of the Sahara: A Romance of Nomads Land	George S. Chappell		al	
@@ -182,7 +182,7 @@ lets-read/5c8e0d67-a418-4f91-ae45-c47ef18667a8	An A-maize-ing Story	Let’s Read
 3699	Miss Sarah Jack of Spanish Town, Jamaica	Anthony Trollope		hl	
 74696	Wind of destiny	Sara Lindsay Coleman Porter		+!	
 7075	The Idol of Paris	Sarah Bernhardt		+	
-30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhr	
+30085	Life of Henry Martyn, Missionary to India and Persia, 1781 to 1812	Sarah J. Rhea		bhIr	
 28349	The Golden House	Sarah S. Baker			
 13757	Saracinesca	F. Marion Crawford		h	
 58461	Reading: How to Teach It	Sarah Louise Arnold			
@@ -214,7 +214,7 @@ lets-read/5c8e0d67-a418-4f91-ae45-c47ef18667a8	An A-maize-ing Story	Let’s Read
 63121	True Love: A Story of English Domestic Life	Sarah E. Farro		l	
 61619	Six giants and a griffin, and other stories	Sarah Elizabeth Birdsall Otis		+acx	
 17559	On the Church Steps	Sarah C. Hallowell		+l	
-73588	The crow's-nest	Sara Jeannette Duncan			
+73588	The crow's-nest	Sara Jeannette Duncan		I	
 14490	A Daughter of To-Day	Sara Jeannette Duncan			
 19125	Satanen muistelmia Pohjanmaalta 1	Sara Wacklin	fi	h	
 68012	Magdalena Rudenschöld: Historiallinen kertomus Kustaa III:n ja herttua-hallitsijan ajoilta	Sara Pfeiffer	fi	h	

@@ -21,7 +21,7 @@ lets-read/5b20f060-d055-4f69-ac05-7481db0c886f	McGaiver the Galactic Taxi Driver
 60256	Birds of Heaven, and Other Stories	Vladimir Galaktionovich Korolenko		+!y	
 31085	The Galaxy, Volume 23, No. 2, February, 1877			h	
 41731	Code galant, ou, Art de Conter fleurette	Horace Raisson	fr	lq	
-38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahl	
+38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahIl	
 49670	Tre racconti: Il cane del cieco - Un genio sconosciuto - Galatea	Vittorio Bersezio	it	y	
 8715	Gallantry: Dizain des Fetes Galantes	James Branch Cabell		!uy	
 33253	Gala-Day Luncheons: A Little Book of Suggestions	Caroline French Benton		k	
@@ -71,7 +71,7 @@ lets-read/f038c107-6835-414a-9804-ac0a029fc8f8	Bittu’s Colorful Ball	Let’s R
 43057	History of the Jews, Vol. 2 (of 6)	Heinrich Graetz		h	
 43056	History of the Jews, Vol. 1 (of 6)	Heinrich Graetz		h	
 46752	History of the Jews, Vol. 6 (of 6)	Heinrich Graetz		bh	
-46833	Hector Graeme	Evelyn Brentwood		l	
+46833	Hector Graeme	Evelyn Brentwood		Il	
 37996	Beethoven: A Memoir (2nd Ed.)	Elliott Graeme		bhj	
 66977	[Pausaniou Ellados periegesis] = Pausaniae Descriptio Græciæ	Pausanias	la	fhtv	
 78700	The trail of the White Knight	Bruce Graeme		!	
@@ -168,7 +168,7 @@ lets-read/f038c107-6835-414a-9804-ac0a029fc8f8	Bittu’s Colorful Ball	Let’s R
 40853	The Viking Blood: A Story of Seafaring	Frederick William Wallace		!h	
 27907	Hunting the Skipper: The Cruise of the "Seafowl" Sloop	George Manville Fenn		+a	
 52548	The Seafarers	John Bloundelle-Burton		al	
-53491	Famous Fights of Indian Native Regiments	Reginald Hodder		hz	
+53491	Famous Fights of Indian Native Regiments	Reginald Hodder		hIz	
 44701	British Regiments at the Front, The Story of Their Battle Honours	Reginald Hodder		hz	
 71159	Thomas Carlyle	G. K. Chesterton and J. E. Hodder-Williams		b	4
 9940	Life in London: or, The pitfalls of a great city	Edwin Hodder			

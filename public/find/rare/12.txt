@@ -1,24 +1,24 @@
-57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fv	
-60188	The Rāmāyana, Volume 3. Yuddhakāndam	Valmiki		fv	
-71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		qr	
-46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fqrv	
-62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fov	
+57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fIv	
+60188	The Rāmāyana, Volume 3. Yuddhakāndam	Valmiki		fIv	
+71326	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 1 (of 4)	Valmiki		Iqr	
+46531	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
+62496	The Rāmāyana, Volume 4. Uttara Kānda	Valmiki		fIov	
 19369	The Triumphs of Eugène Valmont	Robert Barr		ey	
-71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fqrv	
-71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fqrv	
-71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fqrv	
-71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		qr	
+71064	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
+71063	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 2 (of 4), Part 1 (of 2)	Valmiki		fIqrv	
+71249	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 4 (of 4), Part 2 (of 2)	Valmiki		fIqrv	
+71248	The Yoga-Vasishtha Maharamayana of Valmiki, Vol 4 (of 4), Part 1 (of 2)	Valmiki		Iqr	
 6205	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Complete	Gilbert Parker		+hx	
-71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		qr	
-20479	Le Râmâyana - tome premier	Valmiki	fr	fov	
+71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki		Iqr	
+20479	Le Râmâyana - tome premier	Valmiki	fr	fIov	
 14258	Le Livre des Mères et des Enfants, Tome I	Marceline Desbordes-Valmore	fr	+co	
 13773	Ang Mestisa. Ikalawang Bahagi (Second Volume)	Engracio L. Valmonte	tl		
 14310	Le Livre des Mères et des Enfants, Tome II	Marceline Desbordes-Valmore	fr	c	
 68327	Le livre des enfants	Marceline Desbordes-Valmore	fr	+co	5
-20640	Le Râmâyana - tome second	Valmiki	fr	fov	
+20640	Le Râmâyana - tome second	Valmiki	fr	fIov	
 6203	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Volume 2.	Gilbert Parker		+	
 6204	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Volume 3.	Gilbert Parker		+h	
-31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fov	
+31696	Morte de Yaginadatta	Valmiki and Cândido de Figueiredo	pt	fIov	
 6202	When Valmond Came to Pontiac: The Story of a Lost Napoleon. Volume 1.	Gilbert Parker		ahlx	
 65969	Félicité: Étude sur la poésie de Marceline Desbordes-Valmore	Robert Montesquiou-Fézensac	fr		
 26715	Victorian Songs: Lyrics of the Affections and Nature			+o	

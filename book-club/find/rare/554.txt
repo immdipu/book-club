@@ -9,7 +9,7 @@ lets-read/a55bf1e5-62ad-4286-b2c8-121733daae95	Exploring Kathmandu	Let’s Read	
 12649	Analyzing Character	Katherine M. H. Blackford and Arthur Newcomb		ip	3
 67671	Metzerott, Shoemaker	Katharine Pearson Woods			
 66871	The Doves' Nest, and Other Stories	Katherine Mansfield		+!y	
-47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hz	
+47288	The Queen's Daughters in India	Elizabeth W. Andrew and Katharine C. Bushnell		!hIz	
 49001	Mother's Nursery Tales	Katharine Pyle		+cfv	2
 3071	The Golden Slipper, and Other Problems for Violet Strange	Anna Katharine Green		ey	
 1472	In a German Pension	Katherine Mansfield		+y	

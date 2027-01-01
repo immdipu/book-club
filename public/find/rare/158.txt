@@ -96,7 +96,7 @@ lets-read/76613a83-dea8-47b7-9928-4f3b251b54b6	Armenians of Dhaka	Let’s Read		
 2018	The Library	Andrew Lang			5
 38143	Encyclopaedia Britannica, 11th Edition, "Grasshopper" to "Greek Language"				5
 42910	The Mystery of Mary Stuart	Andrew Lang		bh	3
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 36794	Myth, Ritual And Religion, Vol. 2 (of 2)	Andrew Lang		frv	
 26192	A Handbook of the Cornish Language	Henry Jenner			
 3319	Letters to Dead Authors	Andrew Lang			
@@ -122,7 +122,7 @@ lets-read/76613a83-dea8-47b7-9928-4f3b251b54b6	Armenians of Dhaka	Let’s Read		
 1973	Tales of Troy: Ulysses, the Sacker of Cities	Andrew Lang		fhv	
 7972	Homer and His Age	Andrew Lang		hq	
 41288	Beginners' Book in Language. A Book for the Third Grade	Harry Jewett Jeschke		+c	4
-43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		ht	
+43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		hIt	
 28436	A Handbook of the English Language	R. G. Latham		g	
 19078	The Red Book of Heroes	Mrs. Lang		b	17
 64577	The New Astronomy	S. P. Langley		s	19

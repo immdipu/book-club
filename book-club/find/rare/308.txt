@@ -39,7 +39,7 @@ lets-read/a8e720f3-0b65-4318-b69a-33b204c8b9ae	Kantaji Temple	Let’s Read		+A		
 43896	Church and Nation	William Temple		hqr	
 4619	Words of Cheer for the Tempted, the Toiling, and the Sorrowing	T. S. Arthur			
 30660	Discourses on a Sober and Temperate Life	Luigi Cornaro		q	
-53278	Lord Lawrence	Richard Carnac Temple		bh	
+53278	Lord Lawrence	Richard Carnac Temple		bhI	
 20991	Follow My Leader: The Boys of Templeton	Talbot Baines Reed		c	
 22919	Le procès des Templiers, Tome I.		la	h	
 70670	Overtones, a book of temperaments: Richard Strauss, Parsifal, Verdi, Balzac, Flaubert, Nietzsche, and…	James Huneker		j	
@@ -498,7 +498,7 @@ lets-read/bb0c1d78-cc70-4f90-aa83-8d9bbaa3dd32	Buibere the Hero	Let’s Read		+A
 30181	Fungi: Their Nature and Uses	M. C. Cooke		s	
 39221	Flags: Some Account of their History and Uses	Andrew Macgeorge		hz	3
 18487	Food Remedies: Facts About Foods And Their Medicinal Uses	Florence Daniel			
-58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		n	
+58525	Remarks on the Uses of some of the Bazaar Medicines and Common Medical Plants of India	Edward John Waring		In	
 22314	Mysticism and its results: Being an inquiry into the uses and abuses of secrecy	John Delafield		hqr	
 49505	The romance of the microscope: an interesting description of its uses in all branches of science, industry…	C. A. Ealand		hs	
 60819	The Lathe & Its Uses	James Lukin			12

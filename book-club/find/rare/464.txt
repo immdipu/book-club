@@ -99,7 +99,7 @@ lets-read/ab7ed01d-d0c4-46d4-9f1a-b15b00fcfe76	Splash Monster is Coming!	Let’s
 69050	The coming	J. C. Snaith		+	
 33414	Le roman bourgeois: Ouvrage comique	Antoine Furetière	fr	u	
 19536	Le pacha trompé ou Les deux ours: Pièce comique en un acte	Ernest Doin	fr	du	
-68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+ou	
+68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+Iou	
 78687	The coming of the Amazons: A satiristic speculation on the scientific future of civilization	Owen Johnson			
 77028	Uncle Tweazy and his quizzical neighbours, vol. 2 of 3: a comi-satiric novel	Montrose Author of the Observant pedestrian		lu	
 19519	Le divorce du tailleur: Pièce archi-comique en un acte	Ernest Doin	fr	+du	
@@ -376,7 +376,7 @@ lets-read/77a15d9f-edeb-45e4-ae25-36f4d57f18b2	Tall and Short	Let’s Read		+A		
 71125	How the shortage of skilled mechanics is being overcome by training the unskilled	United States. Council of National Defense. Committee on Labor. Section on Industrial Training for the War Emergency		h	9
 76842	Fools and mules: [A Shorty McKay story]	Ray Humphreys		!ay	
 78403	Brazilian short stories	José Bento Monteiro Lobato			
-37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hi	
+37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hiI	
 65623	A Short Treatise on Boots and Shoes, Ancient and Modern	Walter H. Goater		h	
 68409	The Martian Shore	Charles L. Fontenay		+!x	
 69166	A short sketch of the evidence for the abolition of the slave trade, delivered before a committee of the House…	William Bell Crafton		h	
@@ -524,7 +524,7 @@ lets-read/77a15d9f-edeb-45e4-ae25-36f4d57f18b2	Tall and Short	Let’s Read		+A		
 12581	Elbow-Room: A Novel Without a Plot	Charles Heber Clark		u	
 60632	The Fortunate Island, and Other Stories	Charles Heber Clark		auy	
 23179	Frictional Electricity	Charles Heber Clark		+u	
-38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov	
+38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fIov	
 42673	Forse che sì forse che no	Gabriele D'Annunzio	it		
 69294	Colei che non si deve amare: romanzo	Guido da Verona	it		
 42777	Il secolo che muore, vol. III	Francesco Domenico Guerrazzi	it	h	

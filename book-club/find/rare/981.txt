@@ -46,7 +46,7 @@
 22396	King Arthur's Knights	Henry Gilbert		+acfv	
 43304	The Nō Plays of Japan	Arthur Waley		+!d	
 21258	Devil-Worship in France; or, The Question of Lucifer	Arthur Edward Waite		hr	
-41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		h	
+41563	A History of Sanskrit Literature	Arthur Anthony Macdonell		hI	
 21322	The tale of Betsy Butterfly	Arthur Scott Bailey		+c	
 17470	On the Art of Writing	Arthur Quiller-Couch			
 11987	By Advice of Counsel	Arthur Cheney Train		e	
@@ -152,7 +152,7 @@
 5148	Rodney Stone	Arthur Conan Doyle		h	
 40569	Tales of Mean Streets	Arthur Morrison		y	
 46846	Mysteries of Police and Crime, Vol. 1 (of 3)	Arthur Griffiths		h	
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
 46753	Chats on Japanese Prints	Arthur Davison Ficke		hj	34
 46746	The Chronicles of Newgate, vol. 2/2	Arthur Griffiths		h	4
 42589	Homestead: A complete history of the struggle of July, 1892, between the Carnegie-Steel Company, Limited, and…	Arthur Gordon Burgoyne		hz	4
@@ -243,7 +243,7 @@
 47304	Historical Parallels, vol. 3 (of 3)	Arthur Thomas Malkin		hz	
 47548	Human Bullets: A Soldier's Story of Port Arthur	Tadayoshi Sakurai		!hz	
 60405	The Story of the Grail and the Passing of Arthur	Howard Pyle		+afv	3
-17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		o	
+17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		Io	
 42361	The Mystic Mid-Region: The Deserts of the Southwest	Arthur J. Burdick		hnt	3
 47561	Trelawny of The "Wells": A Comedietta in Four Acts	Arthur Wing Pinero		+d	8
 24500	Shakespeare's Lost Years in London, 1586-1592	Arthur Acheson		bh	
@@ -552,7 +552,7 @@
 1421	Mrs. Lirriper's Legacy	Charles Dickens			
 1416	Mrs. Lirriper's Lodgings	Charles Dickens			
 73719	Barocke Kirchen und Klöster Unterfrankens	Josef M. Ritz	de	!hj	26
-36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		nt	3
+36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		Int	3
 37942	A Tale of the Kloster: A Romance of the German Mystics of the Cocalico	Brother Jabez and Ulysses Sidney Koons		hr	
 48618	Der Klosterjaeger: Roman aus dem XIV. Jahrhundert	Ludwig Ganghofer	de	+ah	3
 8999	Das Kloster bei Sendomir	Franz Grillparzer	de	d	

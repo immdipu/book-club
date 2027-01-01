@@ -6,7 +6,7 @@ lets-read/e852cc92-b2d9-44d0-9ff9-36d315011628	The Poet: Sufia Kamal	Let’s Rea
 49385	The Singing Caravan: A Sufi Tale	Robert Gilbert Vansittart Vansittart		+!frv	
 14015	The Discovery of Witches	Matthew Hopkins		h	
 48152	A History of Inventions, Discoveries, and Origins, Volume 2 (of 2)	Johann Beckmann		h	
-32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afov	
+32528	The Lusiad; Or, The Discovery of India, an Epic Poem	Luís de Camões		afIov	
 35738	The Chronicle of the Discovery and Conquest of Guinea. Vol. I	Gomes Eannes de Zurara		h	
 25645	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 13	Richard Hakluyt		ht	
 5157	How I found Livingstone: Travels, adventures, and discoveres in Central Africa, including an account of four…	Henry M. Stanley		bht	

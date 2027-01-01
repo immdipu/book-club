@@ -25,7 +25,7 @@ lets-read/6557b157-71cd-4aa7-9d4a-c3d23d671b7c	What is Daddy Doing?	Let’s Read
 41437	Warriors of Old Japan, and Other Stories	Yei Theodora Ozaki		fv	
 67795	The Lhota Nagas	J. P. Mills		!	8
 685	The Atomic Bombings of Hiroshima and Nagasaki	United States. Army. Corps of Engineers. Manhattan District		hz	
-37839	My Experiences in Manipur and the Naga Hills	James Johnstone		h	
+37839	My Experiences in Manipur and the Naga Hills	James Johnstone		hI	
 17786	Mga Dakilang Pilipino; o ang kaibigan ng mga nagaaral	Jose N. Sevilla	tl	bh	3
 2367	Los Bombardeos Atomicos de Hiroshima y Nagasaki	United States. Army. Corps of Engineers. Manhattan District	es		
 54218	A Lady of England: The Life and Letters of Charlotte Maria Tucker	Agnes Giberne		b	

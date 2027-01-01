@@ -160,7 +160,6 @@ lets-read/a540fc50-d0bf-4446-9c1e-893bb3ddbbfd	The Writer and Philanthropist: Na
 28758	Philosophical Transactions of the Royal Society - Vol 1 - 1666			hs	3
 3996	An Attic Philosopher in Paris — Volume 1	Émile Souvestre		q	
 48584	Big Game Shooting, volume 1 (of 2)	Clive Phillipps-Wolley		n	4
-12956	A History of Indian Philosophy, Volume 1	Surendranath Dasgupta		hqr	
 430	The Grain of Dust: A Novel	David Graham Phillips		l	
 35622	A Philosophical Dictionary, Volume 02	Voltaire		q	
 21789	A Discourse of Life and Death, by Mornay; and Antonius by Garnier	Philippe de Mornay and Robert Garnier		+qr	
@@ -335,6 +334,7 @@ lets-read/a540fc50-d0bf-4446-9c1e-893bb3ddbbfd	The Writer and Philanthropist: Na
 20507	Histoire de Napoléon et de la Grande-Armée pendant l'année 1812. Tome II	Philippe-Paul Ségur	fr	hz	
 433	The Conflict	David Graham Phillips			
 67803	A List of Philippine Baptismal Names			!	
+43451	The Discovery and Conquest of the Molucco and Philippine Islands.	Bartolomé Leonardo de Argensola		h	
 35624	A Philosophical Dictionary, Volume 04	Voltaire		q	
 48275	The Philosophy of History, Vol. 2 of 2	Friedrich von Schlegel		hq	
 55468	Storm in a Teacup	Eden Phillpotts		+!	
@@ -574,7 +574,7 @@ lets-read/627b6768-a4bf-4753-b70e-fef0fb4e568c	The Engineers: Khaleda Shahriar K
 25923	Brandon of the Engineers	Harold Bindloss		+ah	
 31899	Conservation Through Engineering	Franklin K. Lane		hs	
 12734	The Young Engineers in Colorado; Or, At Railroad Building in Earnest	H. Irving Hancock		+a	
-56245	India and Indian Engineering.	J. G. Medley		ht	
+56245	India and Indian Engineering.	J. G. Medley		hIt	
 53911	Short-Title Catalog of Publications and Importations of Scientific and Engineering Books	D. Van Nostrand Company		s	
 17302	Transactions of the American Society of Civil Engineers, vol. LXVIII, Sept. 1910	Benjamin Franklin Cresson			4
 19133	Practical Rules for the Management of a Locomotive Engine	Charles Hutton Gregory			

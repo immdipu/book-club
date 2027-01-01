@@ -95,7 +95,7 @@ lets-read/a178ee89-b378-4b93-b5fe-6356dab108e8	Smoke City Princess	Let’s Read	
 22825	The Smoker's Year Book	Oliver Herford		ou	
 36879	Nicotiana; Or, The Smoker's and Snuff-Taker's Companion	Henry James Meller		h	
 69798	Smoky, the cow horse	Will James		ac	5
-40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae			
+40517	A Bottle in the Smoke: A Tale of Anglo-Indian Life	Janet Milne Rae		I	
 58971	Great Smoky Mountains National Park, North Carolina and Tennessee	United States. National Park Service		hnt	17
 46264	Songs from the Smoke	Madeleine S. Miller		!o	
 68586	Smoking flax	Hallie Erminie Rives		l	

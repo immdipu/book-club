@@ -47,7 +47,7 @@ lets-read/39a72e9f-5307-4664-825c-d1f75f868731	The Centipede's Problem	Let’s R
 21407	Figures of Several Centuries	Arthur Symons			
 58658	History of Central America, Volume 1, 1501-1530	Hubert Howe Bancroft		h	6
 40986	The Oera Linda Book, from a Manuscript of the Thirteenth Century			fhv	
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 55390	Triumphs and Wonders of the 19th Century: The True Mirror of a Phenomenal Era	James P. Boyd		h	33
 35829	The 2009 CIA World Factbook	United States. Central Intelligence Agency			5
 26901	A History of the Nineteenth Century, Year by Year. Volume 2 (of 3)	Edwin Emerson		!h	
@@ -84,7 +84,7 @@ lets-read/39a72e9f-5307-4664-825c-d1f75f868731	The Centipede's Problem	Let’s R
 66982	New Century Speaker and Writer: Being a Standard Work on Composition and Oratory	Henry Davenport Northrop		+	5
 50874	Humour, Wit, & Satire of the Seventeenth Century			u	12
 27348	The 2007 CIA World Factbook	United States. Central Intelligence Agency			3
-38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			ht	
+38253	A Description of the Coasts of East Africa and Malabar in the Beginning of the Sixteenth Century			hIt	
 56426	The Mummy! A Tale of the Twenty-Second Century	Mrs. Loudon		x	
 27675	The 1996 CIA World Factbook	United States. Central Intelligence Agency			
 46372	Ocean's Story; or, Triumphs of Thirty Centuries	Frank B. Goodrich		ahz	9
@@ -155,7 +155,7 @@ lets-read/39a72e9f-5307-4664-825c-d1f75f868731	The Centipede's Problem	Let’s R
 49999	Eminent Authors of the Nineteenth Century: Literary Portraits	Georg Brandes		b	
 76317	Travels and discoveries in North and Central Africa, Vol. 2 (of 5): being a journal of an expedition…	Heinrich Barth		t	11
 5155	Cæsar's Column: A Story of the Twentieth Century	Ignatius Donnelly		x	
-14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh	
+14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bhI	
 75292	Travels to Tana and Persia: A narrative of Italian travels in Persia, in the 15th and 16th centuries	Giosofat Barbaro and Ambrogio Contarini		ht	
 27482	Domestic Life in Virginia in the Seventeenth Century	Annie Lash Jester		h	
 42025	Europe in the Sixteenth Century, 1494-1598, Fifth Edition	A. H. Johnson		h	6
@@ -292,7 +292,7 @@ lets-read/39a72e9f-5307-4664-825c-d1f75f868731	The Centipede's Problem	Let’s R
 57283	The Century of the Child	Ellen Key		q	
 72835	Garment cutting in the twentieth century: Consisting of a series of articles on garment cutting and making	Günther F. Hertzer			4
 45102	Salvador of the Twentieth Century	Percy F. Martin		h	2
-14294	New Ideas in India During the Nineteenth Century	John Morrison		h	
+14294	New Ideas in India During the Nineteenth Century	John Morrison		hI	
 30016	Medical investigation in seventeenth century England	Charles W. Bodemer and Lester S. King		!h	
 16791	The English Church in the Eighteenth Century	Charles J. Abbey and John Henry Overton		h	
 44894	Social Life in England Through the Centuries	H. R. Wilton Hall		h	5
@@ -401,7 +401,7 @@ lets-read/39a72e9f-5307-4664-825c-d1f75f868731	The Centipede's Problem	Let’s R
 60508	Henry Esmondin historia: Hänen itsensä kertomana	William Makepeace Thackeray	fi	h	
 7936	Peeps at Many Lands: Japan	John Finnemore		ht	
 22799	Peeps at Many Lands: Ancient Egypt	James Baikie		h	
-44968	Peeps at Many Lands—India	John Finnemore		t	
+44968	Peeps at Many Lands—India	John Finnemore		It	
 25976	Peeps At Many Lands: Australia	Frank Fox		!hnt	5
 55439	Peeps at Heraldry	Phoebe Allen		hj	3
 23598	Little Bo-Peep: A Nursery Rhyme Picture Book	L. Leslie Brooke		co	

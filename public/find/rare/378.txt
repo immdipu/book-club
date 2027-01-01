@@ -219,7 +219,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 16812	Le culte du moi 1: Sous l'oeil des barbares	Maurice Barrès	fr	q	
 8876	Ma captivité en Abyssinie ...sous l'empereur Théodoros	Henry Blanc	fr	bh	
 71272	Sous le soleil de Satan	Georges Bernanos	fr	+	
-71738	Sous les déodars	Rudyard Kipling	fr	+wy	
+71738	Sous les déodars	Rudyard Kipling	fr	+Iwy	
 44199	Cinq-Mars; ou, Une conjuration sous Louis XIII (Tome 2 of 2)	Alfred de Vigny	fr	h	
 58661	Histoire de la caricature au moyen âge et sous la renaissance	Champfleury	fr	hj	3
 21011	Tratado das Ilhas Novas	Francisco de Sousa	pt	ht	
@@ -255,8 +255,8 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 73959	The provincial letters of Blaise Pascal: A new translation, with historical introduction and notes, by the…	Blaise Pascal		hqr	
 34904	Works of Martin Luther, with Introductions and Notes (Volume II)	Martin Luther		r	
 26382	Ancient America, in Notes on American Archaeology	John D. Baldwin		h	5
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
-56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fv	
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		fIrv	
+56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fIv	
 43016	Chaucer's Works, Volume 5 — Notes to the Canterbury Tales	Geoffrey Chaucer		+	
 4999	The Notebooks of Leonardo Da Vinci — Volume 2	da Vinci Leonardo		j	
 58611	New Hampshire, A Poem; with Notes and Grace Notes	Robert Frost		+!o	
@@ -310,7 +310,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 54601	A Treasury of Canadian Verse, with Brief Biographical Notes			o	
 50555	Bibliographic Notes on One Hundred Books Famous in English Literature	Henry Watson Kent			
 56544	"Monsieur Henri": A Foot-Note to French History	Louise Imogen Guiney		bhz	
-54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		jt	8
+54718	India Impressions, With some notes of Ceylon during a winter tour, 1906-7.	Walter Crane		Ijt	8
 55068	Notes on the Floridian Peninsula; Its Literary History, Indian Tribes and Antiquities	Daniel G. Brinton		h	
 19687	The Square of Sevens: An Authoritative Method of Cartomancy with a Prefatory Note	Edward Prime-Stevenson			
 39946	Trees: A Woodland Notebook	Herbert Maxwell		ns	8
@@ -357,7 +357,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 27004	Notes and Queries, Number 204, September 24, 1853				
 27605	Notes and Queries, Number 227, March 4, 1854				
 42784	Notes and Queries, Number 169, January 22, 1853			fhv	
-32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		n	
+32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		In	
 42789	Notes and Queries, Number 174, February 26, 1853			fhv	
 52513	Notes of a naturalist in South America	John Ball		nt	
 68821	Notes sur l'Amour	Claude Anet	fr	+q	
@@ -434,7 +434,7 @@ lets-read/08874a9b-1db3-4e29-969d-0c6e1893f31d	The Scissors Ate Your Cake, Mommy
 13540	Notes and Queries, Number 53, November 2, 1850			h	
 37753	Notes on the Mammals of Gogebic and Ontonagon Counties, Michigan, 1920	Lee R. Dice and Harley Bakwel Sherman		!hns	
 32392	Notes on agriculture in Cyprus and its products	William Bevan		hs	
-12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		t	
+12064	Notes of an Overland Journey Through France and Egypt to Bombay	Emma Roberts		It	
 71968	Chinese pictures: notes on photographs made in China	Isabella L. Bird		t	6
 76141	Note di un viaggio in Persia nel 1862	Filippo De Filippi	it	t	
 47838	Notes on the History of Argentine Independence	Charles W. Whittemore		h	

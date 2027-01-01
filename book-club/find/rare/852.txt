@@ -14,7 +14,7 @@ lets-read/e52e9b64-75fe-4415-9a0f-bf60e104212c	What Are You Waiting For?	Let’s
 67972	Moving Pictures: How They Are Made and Worked	Frederick Arthur Ambrose Talbot		j	30
 24010	The Gods are Athirst	Anatole France		!hz	
 21502	Fundamentals of Prosperity: What They Are and Whence They Come	Roger Ward Babson		!iq	
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 73455	Animated cartoons: How they are made, their origin and development	Edwin George Lutz		dj	18
 67873	Volcanoes: What They are and What They Teach	John W. Judd		s	4
 10809	Why We Are at War (2nd Edition, revised)	University of Oxford. Faculty of Modern History		hz	
@@ -27,7 +27,7 @@ lets-read/e52e9b64-75fe-4415-9a0f-bf60e104212c	What Are You Waiting For?	Let’s
 45711	Radiant Motherhood: A Book for Those Who are Creating the Future	Marie Carmichael Stopes		!	
 54452	The Bab Ballads, with Which Are Included Songs of a Savoyard	W. S. Gilbert		ou	10
 23576	Quadrupeds, What They Are and Where Found: A Book of Zoology for Boys	Mayne Reid		cns	
-37722	The Hindoos as They Are	Sivachandra Vasu		hr	
+37722	The Hindoos as They Are	Sivachandra Vasu		hIr	
 4970	There Are Crimes and Crimes	August Strindberg		+d	
 36659	Magic: In which are given clear and concise explanations of all the well-known illusions as well as many new…	Ellis Stanyon			
 24259	'Oh, Well, You Know How Women Are!'	Irvin S. Cobb and Mary Roberts Rinehart		!u	
@@ -74,7 +74,7 @@ lets-read/e52e9b64-75fe-4415-9a0f-bf60e104212c	What Are You Waiting For?	Let’s
 70383	Combat lessons, no. 1, rank and file in combat: What they are doing, how they do it	United States. War Department		hz	2
 60262	Where Are We Going?	David Lloyd George		h	
 36518	All Men are Ghosts	L. P. Jacks		q	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 20127	Here are Ladies	James Stephens		y	
 31073	How Department Stores Are Carried On	W. B. Phillips		i	
 60602	Meditations on the Actual State of Christianity, and on the Attacks Which Are Now Being Made Upon It.	François Guizot		qr	
@@ -186,7 +186,7 @@ lets-read/e52e9b64-75fe-4415-9a0f-bf60e104212c	What Are You Waiting For?	Let’s
 35707	Popular Rhymes and Nursery Tales	J. O. Halliwell-Phillipps		cfv	
 33931	Popular Tales	Charles Perrault		cfvy	
 38025	Fables for Children, Stories for Children, Natural Science Stories, Popular Education, Decembrists, Moral…	Leo Tolstoy		+cfv	4
-43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhrv	
+43681	The Popular Religion and Folk-Lore of Northern India, Vol. 1 (of 2)	William Crooke		fhIrv	
 63116	The English and Scottish popular ballads, volume 4 (of 5)			+fv	
 636	Memoirs of Extraordinary Popular Delusions — Volume 1	Charles Mackay		hi	
 11953	A Popular History of France from the Earliest Times, Volume 3	François Guizot		hz	5
@@ -219,7 +219,7 @@ lets-read/e52e9b64-75fe-4415-9a0f-bf60e104212c	What Are You Waiting For?	Let’s
 47024	Appletons' Popular Science Monthly, December 1899			s	4
 63424	Cuentos populares en Chile	Ramón A. Laval	es	fvy	
 59033	Popular Romances of the West of England, Second Series	Robert Hunt		fhv	
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
 47181	Appletons' Popular Science Monthly, February 1900			s	
 884	Memoirs of Extraordinary Popular Delusions — Volume 3	Charles Mackay		h	
 25030	Lippincott's Magazine of Popular Literature and Science, Vol. 22, November, 1878			hn	
@@ -279,7 +279,7 @@ lets-read/e52e9b64-75fe-4415-9a0f-bf60e104212c	What Are You Waiting For?	Let’s
 76132	Living lights: A popular account of phosphorescent animals and vegetables	Charles Frederick Holder		ns	3
 39721	Popular Technology; or, Professions and Trades. Vol. 1 (of 2)	Edward Hazen			3
 13964	Lippincott's Magazine of Popular Literature and Science, Volume 12, No. 31, October, 1873			ht	
-43586	A Popular Account of the Manners and Customs of India	Charles Acland		ht	
+43586	A Popular Account of the Manners and Customs of India	Charles Acland		hIt	
 66546	The ivory king: A popular history of the elephant and its allies	Charles Frederick Holder		hns	3
 51896	Popular Pastimes for Field and Fireside, or Amusements for young and old	Caroline L. Smith			
 46473	Appletons' Popular Science Monthly, March 1900			hs	
@@ -339,7 +339,7 @@ lets-read/e52e9b64-75fe-4415-9a0f-bf60e104212c	What Are You Waiting For?	Let’s
 23095	Lippincott's Magazine of Popular Literature and Science, Volume 11, No. 26, May, 1873			t	3
 49874	Chambers's Journal of Popular Literature, Science, and Art, No. 718				
 15468	Lectures on popular and scientific subjects	James Sinclair Caithness		his	
-8940	An Essay on the Evils of Popular Ignorance	John Foster		q	
+8940	An Essay on the Evils of Popular Ignorance	John Foster		Iq	
 50841	Chambers's Journal of Popular Literature, Science, and Art, No. 725, November 17, 1877			b	
 48221	Chambers's Journal of Popular Literature, Science, and Art, No. 704			fvy	
 46897	Chambers's Journal of Popular Literature, Science, and Art, No. 686			aht	
@@ -503,7 +503,7 @@ lets-read/e52e9b64-75fe-4415-9a0f-bf60e104212c	What Are You Waiting For?	Let’s
 32663	Ye of Little Faith	Rog Phillips		+!x	
 73649	Ye butcher, ye baker, ye candlestick-maker: Being sundry amusing and instructive verses for both old and…	Robert Seaver		cou	
 65613	Ye Olde Mint	Frank H. Stewart		h	
-64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hIr	
 64735	"Bear ye one another's burdens." A Plain Sermon on the Lancashire Distress	James Galloway Cowan		hr	
 28077	Friends in Feathers and Fur, and Other Neighbors: For Young Folks	James Johonnot		+cn	3
 47764	Stories of Heroic Deeds for Boys and Girls	James Johonnot		cfhvy	2

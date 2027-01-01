@@ -71,7 +71,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 36532	The Orange Fairy Book			+afvy	4
 48860	The Brown Owl: A Fairy Story	Ford Madox Ford		+cfvx	
 19734	The Fairy Book	Dinah Maria Mulock Craik		cfv	
-36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fv	
+36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fIv	
 25513	Edmund Dulac's Fairy-Book: Fairy Tales of the Allied Nations	Edmund Dulac		+cfv	3
 34956	Fairy Tales From All Nations	Anthony R. Montalba		fvy	3
 22168	The golden spears, and other fairy tales	Edmund Leamy		cfvy	
@@ -138,7 +138,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 40246	North Cornwall Fairies and Legends	Enys Tregarthen		+cfvx	3
 12887	Laugh and Live	Douglas Fairbanks			
 23665	The Peacock 'At Home' AND The Butterfly's Ball AND The Fancy Fair	Catherine Ann Turner Dorset and William Roscoe		cfov	
-11167	Deccan Nursery Tales; or, Fairy Tales from the South	C. A. Kincaid		cfv	
+11167	Deccan Nursery Tales; or, Fairy Tales from the South	C. A. Kincaid		cfIv	
 6092	The Fair Haven	Samuel Butler		r	
 13666	A Study of Fairy Tales	Laura Fry Kready		cfv	
 44129	Fair Haven and Foul Strand	August Strindberg			
@@ -156,7 +156,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 52130	Fairview Boys at Camp Mystery; or, the Old Hermit and His Secret	Frederick Gordon		+ac	
 78504	The fairy caravan	Beatrix Potter			5
 35820	Granny's wonderful chair & its tales of fairy times	Frances Browne		cfv	20
-37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfv	6
+37708	The Magic Bed: A Book of East Indian Fairy-Tales			+acfIv	6
 36497	The Happy Hypocrite: A Fairy Tale for Tired Men	Max Beerbohm		+lx	
 38252	Fairies I Have Met	Rodolph Stawell		+cfv	4
 19713	The Laughing Prince: Jugoslav Folk and Fairy Tales	Parker Fillmore		+fvy	2
@@ -416,7 +416,7 @@ lets-read/a2f210ca-4b52-4dd1-b3c2-6ceaabb1beac	Kaka and Munni: A Folktale from P
 49632	The Love Chase	Felix Grendon		!	
 56638	Hand Grenades: A handbook on rifle and hand grenades			hz	2
 18277	The Training of a Public Speaker	Grenville Kleiser			
-22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	h	3
+22473	Onder de wilde stammen op de grenzen van Afghanistan	T. L. Pennell	nl	hI	3
 56285	The Oyster: Where, How and When to Find, Breed, Cook and Eat It	Eustace Clare Grenville Murray		k	
 30883	Abessinien, das Alpenland unter den Tropen und seine Grenzländer	Richard Andree	de	h	7
 19044	Adrift on an Ice-Pan	Wilfred Thomason Grenfell		abt	

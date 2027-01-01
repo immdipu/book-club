@@ -40,7 +40,7 @@
 42816	Unveiling a Parallel: A Romance	Alice Ilgenfritz Jones and Ella Merchant		lx	
 12974	Christmas Entertainments	Alice Maude Kellogg		+cd	
 14635	Ruth Fielding in Moving Pictures; Or, Helping the Dormitory Fund	Alice B. Emerson		+ac	
-58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fvy	
+58816	Simla Village Tales; Or, Folk Tales from the Himalayas	Alice Dracott		+fIvy	
 1295	Ceres' Runaway, and Other Essays	Alice Meynell			
 49075	Alice Lorraine: A Tale of the South Downs	R. D. Blackmore			
 71018	The natives of British Central Africa	Alice Werner		h	3
@@ -57,7 +57,7 @@
 43907	Betty Gordon at Bramble Farm; Or, The Mystery of a Nobody	Alice B. Emerson		+ac	
 4097	Alice of Old Vincennes	Maurice Thompson		ahlz	
 2012	The Children	Alice Meynell			
-53372	Star of India	Alice Perrin			
+53372	Star of India	Alice Perrin		I	
 62774	The Renaissance of Girls' Education in England: A Record of Fifty Years' Progress	Alice Zimmern		h	
 15230	Miss Mink's Soldier and Other Stories	Alice Caldwell Hegan Rice		uy	
 39936	Meg's Friend: A Story for Girls	Alice Corkran		+c	
@@ -65,13 +65,13 @@
 14835	The Burglar and the Blizzard: A Christmas Story	Alice Duer Miller		+ael	
 20260	Daybreak: A Story for Girls	Florence Alice Sitwell		c	
 13031	Indian Games and Dances with Native Songs	Alice C. Fletcher		cfv	
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
 15720	Ruth Fielding in the Great Northwest; Or, The Indian Girl Star of the Movies	Alice B. Emerson		+ac	
 17145	Hallowe'en at Merryvale	Alice Hale Burnett		+ac	
 28069	Alice in Blunderland: An Iridescent Dream	John Kendrick Bangs		ux	
 20033	Quin	Alice Caldwell Hegan Rice		+	
 17482	La Aventuroj de Alicio en Mirlando	Lewis Carroll	eo	cx	
-36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hqr	
+36373	H. P. Blavatsky; A Great Betrayal	Alice Leighton Cleather		hIqr	
 23613	Las Casas: "The Apostle of the Indies"	Alice J. Knight		bh	
 34024	Ruth Fielding at Lighthouse Point; or, Nita, the Girl Castaway	Alice B. Emerson		+ac	
 45078	How the World Travels	Alice A. Methley		ht	4
@@ -153,7 +153,7 @@
 16733	Montlivet	Alice Prescott Smith		+ah	
 33125	Wild Birds in City Parks	Herbert Eugene Walter and Alice Hall Walter		n	
 36396	Ruth Fielding In the Saddle; Or, College Girls in the Land of Gold	Alice B. Emerson		+ac	
-61272	The Woman in the Bazaar	Alice Perrin		l	
+61272	The Woman in the Bazaar	Alice Perrin		Il	
 32115	Rose MacLeod	Alice Brown		+	
 33985	Manslaughter	Alice Duer Miller		+	
 34900	Irish Nationality	Alice Stopford Green		h	
@@ -175,7 +175,7 @@
 71176	Ruth Fielding in Alaska: or, The girl miners of snow mountain	Alice B. Emerson		+ac	
 47635	Alice's blighted profession: A sketch for girls	Helen C. Clifford		+du	
 9771	Alice, or the Mysteries — Book 09	Edward Bulwer Lytton Lytton			
-12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		h	
+12062	Lighted to Lighten: the Hope of India	Alice B. Van Doren		hI	
 9773	Alice, or the Mysteries — Book 11	Edward Bulwer Lytton Lytton			
 57301	The Luck of the Dudley Grahams	Alice Calhoun Haines		+!	
 57173	A Yankee Girl at Shiloh	Alice Turner Curtis		!chz	

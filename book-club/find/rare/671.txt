@@ -66,7 +66,7 @@ lets-read/cca9db74-1d0b-44b9-9094-1506e7d848b3	Tip ran away from home	Let’s Re
 50619	The Sufism of the Rubáiyát, or, the Secret of the Great Paradox	Omar Khayyam		+oqr	
 28184	The Rubaiyat of Omar Cayenne	Gelett Burgess		ou	
 5408	The Rubaiyat of Omar Khayyam Jr.	Wallace Irwin		!ou	
-6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	qr	
+6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	Iqr	
 63635	Translation of the Life of Omar ibn Said: Manuscript No. 1	Omar ibn Said		+bhr	
 75481	Teltantekijän lauselmia	Omar Khayyam	fi	!oq	
 53305	A system of practical medicine. By American authors. Vol. 3: Diseases of the respiratory, circulatory, and…				6

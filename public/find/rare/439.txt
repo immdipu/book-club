@@ -104,7 +104,7 @@ lets-read/836ea17c-4271-487c-8118-4f9c7de9bf6c	Colorful Messages	Let’s Read		+
 52325	The Geologic Story of Colorado National Monument	Stanley William Lohman		s	16
 8880	Satanstoe; Or, the Littlepage Manuscripts. A Tale of the Colony	James Fenimore Cooper		h	
 1205	The Colour of Life	Alice Meynell			
-8155	Colonel Thorndyke's Secret	G. A. Henty		+ah	
+8155	Colonel Thorndyke's Secret	G. A. Henty		+ahI	
 13823	Lady Merton, Colonist	Humphry Ward			
 42811	Japanese Colour-Prints and Their Designers	Frederick W. Gookin		hj	2
 14329	Viajes de un Colombiano en Europa, primera serie	José María Samper	es	t	
@@ -144,7 +144,7 @@ lets-read/836ea17c-4271-487c-8118-4f9c7de9bf6c	Colorful Messages	Let’s Read		+
 24581	Colonel John Brown, of Pittsfield, Massachusetts, the Brave Accuser of Benedict Arnold	Archibald Murray Howe		bh	
 52354	The Story of Our Flag, Colonial and National	Addie Guthrie Weaver		h	
 2784	Colonel Starbottle's Client	Bret Harte			
-32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		n	
+32376	Notes on Stable Management in India and the Colonies	Joshua A. Nunn		In	
 76349	Marcantonio Colonna alla battaglia di Lepanto	Alberto P. Guglielmotti	it	hz	
 55759	A Colored Man Round the World	David F. Dorr		bht	
 40799	An Address to Free Coloured Americans	Anti-slavery Convention of American Women		h	
@@ -552,7 +552,7 @@ lets-read/cf552701-55ef-49b7-a9ca-dddc7bf1a9ef	The Day the Vegetables Came to Sc
 6742	The School for Husbands	Molière		du	
 14567	The Reconstructed School	Francis B. Pearson			
 27137	The Scholfield Wool-Carding Machines	Grace Rogers Cooper		!h	
-36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		nt	3
+36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		Int	3
 27985	Marjorie Dean, High School Sophomore	Josephine Chase		+c	
 19701	Health Work in the Public Schools	Leonard Porter Ayres and May Ayres			
 55213	The Girl Scouts at Miss Allen's School	Edith Lavell		+c	
@@ -637,7 +637,7 @@ lets-read/cf552701-55ef-49b7-a9ca-dddc7bf1a9ef	The Day the Vegetables Came to Sc
 74554	Sex problems of man in health and disease: a popular study in sex knowledge	Moses Scholtz			
 41242	The Americans	Edwin Davies Schoonmaker		+d	
 39357	Texas Honey Plants	Charles Emerson Sanborn and Ernest E. Scholl		ns	
-24266	Das Schönste von Max Dauthendey	Max Dauthendey	de	!lo	
+24266	Das Schönste von Max Dauthendey	Max Dauthendey	de	!Ilo	
 56215	The School Four	Albertus T. Dudley		+c	
 42351	The Cruise of a Schooner	Albert W. Harris		+!abt	
 10823	Reise durch England und Schottland	Johanna Schopenhauer	de	t	
@@ -774,7 +774,7 @@ lets-read/51ab1225-dfb7-40c8-8cf5-4fbbb22c1932	The Swallow and the Honeybee	Let�
 71270	Muuan äiti	Maila Talvio	fi		
 56982	Juha Joutsia	Maila Talvio	fi		
 73432	Talven tullessa: Runoja	Topi Orpana	fi	o	
-16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		h	
+16997	A Journey through the Kingdom of Oude, Volumes I & II	W. H. Sleeman		hI	
 78334	The great sea-serpent: an historical and critical treatise	A. C. Oudemans			12
 42433	Warda: Roman uit het oude Egypte	Georg Ebers	nl	h	
 44814	Onze oude dorpskerken: Tachtig schetsen van dorpskerken in Nederland	Herman van der Kloot Meijburg	nl	!hj	8

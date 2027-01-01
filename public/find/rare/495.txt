@@ -110,7 +110,7 @@ lets-read/a93cc09b-cd07-4d91-a0e5-538827cb0e30	Giant Megaphone	Let’s Read		+A	
 3091	The Giant Raft	Jules Verne		a	
 78262	Giants' bread: A novel of romance and suspense	Agatha Christie		!	
 48763	A Book of Giants: Tales of Very Tall Men of Myth, Legend, History, and Science.	Henry Wysham Lanier		fv	
-36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfvy	
+36039	The Giant Crab, and Other Tales from Old India	W. H. D. Rouse		+cfIvy	
 50656	The Conspiracy of Gianluigi Fieschi, or, Genoa in the sixteenth century.	Emanuele Celesia		h	
 15621	The Story of Jack and the Giants			+acfv	
 1361	Tom Swift and His Giant Cannon; Or, The Longest Shots on Record	Victor Appleton		+ac	

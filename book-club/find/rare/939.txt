@@ -274,7 +274,7 @@ lets-read/b0fa6495-b228-4545-87dc-e14ee2e4303c	The Plover and the Gator	Let’s 
 77924	The secret of the old clock	Carolyn Keene			
 50846	Mechanics of the Household	E. S. Keene		s	7
 77602	The hidden staircase	Carolyn Keene			
-1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		h	
+1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		hI	
 41057	Our People	Charles Keene		u	18
 49989	The Lost Mine of the Amazon: A Hal Keen Mystery Story	Percy Keese Fitzhugh		+ae	
 78704	The bungalow mystery	Carolyn Keene			
@@ -401,7 +401,7 @@ lets-read/b0fa6495-b228-4545-87dc-e14ee2e4303c	The Plover and the Gator	Let’s 
 21299	Blue Jackets: The Log of the Teaser	George Manville Fenn		+ah	
 69866	Dark of the Moon	Sara Teasdale		o	
 30861	Breakfasts and Teas: Novel Suggestions for Social Occasions	Paul Pierce		k	
-28549	A treatise on foreign teas	Hugh Smith			
+28549	A treatise on foreign teas	Hugh Smith		I	
 59581	Brain Teaser	Tom Godwin		!x	
 71798	Delight and power in speech: A universal dramatic reader; a new, complete and practical method of securing…	Leonard G. Nattkemper and George Wharton James			
 54631	100 Desert Wildflowers in Natural Color	Natt N. Dodge		!n	11

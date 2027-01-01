@@ -159,7 +159,7 @@
 57172	Life and Adventures of Frances Namon Sorcho	Captain Louis Sorcho Great Deep Sea Diving Co.		ab	
 58919	A Classified Catalogue of Henry S. King & Co.'s Publications, November, 1873	Henry S. King			
 59213	W. Kent & Co's Annual Catalogue, April 1859	W. Kent and Co.		h	
-57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fv	
+57265	The Rāmāyana, Volume 1. Bālakāndam and Ayodhyākāndam	Valmiki		fIv	
 15845	Florante at Laura	Francisco Balagtas	tl	o	
 40398	The Turn of the Balance	Brand Whitlock			
 45007	Balarilang Tagalog	Mamerto Paglinawan	tl		

@@ -38,7 +38,7 @@
 40796	Foods and Household Management: A Textbook of the Household Arts	Helen Kinne and Anna M. Cooley		k	3
 76882	The life and times of the Rev. John Wesley, M.A., founder of the Methodists. Vol. 3 (of 3)	L. Tyerman		bhr	
 70748	The speaker's ideal entertainments: for home, church and school. Consisting of recitals, dialogues and dramas	George M. Vickers		+d	4
-57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		frv	
+57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson		fIrv	
 12288	The Witchcraft Delusion in Colonial Connecticut (1647-1697)	John M. Taylor		h	
 14218	The Story of Alchemy and the Beginnings of Chemistry	M. M. Pattison Muir		hs	
 73092	The Jewish religion	M. Friedländer		r	
@@ -48,8 +48,8 @@
 7386	Egyptian Tales, Translated from the Papyri: First series, IVth to XIIth dynasty	W. M. Flinders Petrie		fvy	
 57010	Alexandria: A History and a Guide	E. M. Forster		!ht	
 9629	Ghost Stories of an Antiquary Part 2: More Ghost Stories	M. R. James		ewy	
-54652	History of Gujarát	James M. Campbell		h	
-56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fv	
+54652	History of Gujarát	James M. Campbell		hI	
+56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fIv	
 71087	Home education	Charlotte M. Mason			
 52538	Galicia, the Switzerland of Spain	Annette M. B. Meakin		!ht	17
 38448	Modern Magic	M. Schele de Vere		qr	
@@ -318,7 +318,7 @@
 48532	The Last Days of Fort Vaux, March 9-June 7, 1916	Henry Bordeaux		!hz	
 18659	The Seventh Manchesters: July 1916 to March 1919	S. J. Wilson		hz	4
 39854	Bird-Lore, March-April 1916			n	3
-62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h	
+62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		hI	
 51993	The Mentor: Russian Music, Vol. 4, Num. 18, Serial No. 118, November 1, 1916	Henry T. Finck		hj	
 51598	The Mentor: Shakespeare's Country, Vol. 4, Num. 8, Serial No. 108, June 1, 1916	William Winter		t	
 50859	The Mentor: Joan of Arc, v. 3, Num. 22, Serial No. 98, January 1, 1916	Ida M. Tarbell		bhz	3

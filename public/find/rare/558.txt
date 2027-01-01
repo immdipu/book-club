@@ -453,7 +453,7 @@ lets-read/36026129-74ba-4820-81aa-b952c4fdcab2	Stan’s Dirty Dishes Brings Trou
 4212	Culture and Anarchy	Matthew Arnold		q	
 36690	Anarchism	Paul Eltzbacher		!hq	42
 52811	Anarchy and Anarchists	Michael J. Schaack		h	7
-52903	Gandhi and Anarchy	C. Sankaran Nair		h	
+52903	Gandhi and Anarchy	C. Sankaran Nair		hI	
 30506	Anarchism and Socialism	Georgii Valentinovich Plekhanov		hq	8
 26719	An Anarchist Woman	Hutchins Hapgood			
 7084	A Girl Among the Anarchists	Isabel Meredith		bh	

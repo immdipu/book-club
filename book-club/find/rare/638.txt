@@ -69,7 +69,7 @@ lets-read/2dabd161-5801-4abe-bbd6-f415afcf272a	Lebo and Gogo's Tea Party	Let’s
 67758	Mandalay to Momien	John Anderson		ht	5
 7443	Windy McPherson's Son	Sherwood Anderson			
 41064	The Chapter Ends	Poul Anderson		+!x	
-55465	The Peoples of India	J. D. Anderson			
+55465	The Peoples of India	J. D. Anderson		I	
 59258	The Golden Slave	Poul Anderson		+!ah	
 75988	Die andere Seite: Ein phantastischer Roman	Alfred Kubin	de	!x	12
 37791	Η νεράιδα του Πάγου	H. C. Andersen	el	+cfv	
@@ -183,7 +183,7 @@ lets-read/2dabd161-5801-4abe-bbd6-f415afcf272a	Lebo and Gogo's Tea Party	Let’s
 73910	The Andersons: Brother and sister	Agnes Giberne		+	
 76563	Pelle Erobreren 1: Barndom	Martin Andersen Nexø	da	+	
 50979	Heinrich von Kleist's politische Schriften und andere Nachträge zu seinen Werken	Heinrich von Kleist	de	q	
-61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		h	
+61362	Drug Smuggling and Taking in India and Burma	Roy K. Anderson		hI	
 50729	Transhimalaja: Löytöjä ja seikkailuja Tibetissä. 2 (of 2)	Sven Anders Hedin	fi	rt	
 63950	Star Ship	Poul Anderson		+!x	
 17142	Die griechische Tänzerin, und andere Novellen	Arthur Schnitzler	de	+y	
@@ -349,7 +349,7 @@ lets-read/2dabd161-5801-4abe-bbd6-f415afcf272a	Lebo and Gogo's Tea Party	Let’s
 27968	Tulan	C. C. MacApp		!x	
 70229	Indian types of beauty	Robert W. Shufeldt			
 63279	The American Navy and Liberia	Robert Wilson Shufeldt		h	
-47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhz	
+47380	Recollections of Thirty-nine Years in the Army	Charles Alexander Gordon		bhIz	
 47374	The Strand Magazine, Vol. 07, Issue 39, March 1894			+jy	9
 30459	The American Missionary — Volume 39, No. 03, March, 1885			+hr	
 28899	The Philippine Islands, 1493-1898—Volume 39 of 55, 1683-1690			h	

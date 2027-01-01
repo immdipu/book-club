@@ -231,7 +231,7 @@ lets-read/ebf4668e-c039-4ded-8511-74bf52e74cc6	The Tiger in The Traffic	Let’s 
 12422	Journal of a Residence on a Georgian Plantation: 1838-1839	Fanny Kemble		bh	
 40619	Camilla; or, A Picture of Youth	Fanny Burney			
 40814	Ruth Hall: A Domestic Tale of the Present Time	Fanny Fern			
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 350	Fanny Herself	Edna Ferber		+!	
 6346	Cecilia; Or, Memoirs of an Heiress — Volume 1	Fanny Burney		l	
 75707	Fountains of Papal Rome	Fanny Davenport Rogers MacVeagh		hj	11
@@ -253,7 +253,7 @@ lets-read/ebf4668e-c039-4ded-8511-74bf52e74cc6	The Tiger in The Traffic	Let’s 
 16521	Fanny goes to war	Pat Beauchamp Washington		!bhz	
 22740	The Apple Dumpling and Other Stories for Young Boys and Girls	Aunt Fanny		+cuy	
 40263	Folly as It Flies; Hit at by Fanny Fern	Fanny Fern			
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 40504	Ginger-Snaps	Fanny Fern		u	
 15829	Memories: A record of personal experience and adventure during four years of war	Fannie A. Beers		bhz	
 48806	Fanny Burney (Madame D'Arblay)	Austin Dobson		b	
@@ -311,7 +311,7 @@ lets-read/ebf4668e-c039-4ded-8511-74bf52e74cc6	The Tiger in The Traffic	Let’s 
 61926	Memoirs of Doctor Burney (Vol. 2 of 3)	Fanny Burney		bj	
 78566	A president is born	Fannie Hurst		!	
 32919	Renshaw Fanning's Quest: A Tale of the High Veldt	Bertram Mitford		a	
-60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		ht	
+60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		hIt	
 75379	Les pirates chinois: Ma captivité dans les mers de la Chine	Fanny Loviot	fr	abht	
 78515	Five and ten	Fannie Hurst		!	
 16144	Harry	Fanny Wheeler Hart		+el	
@@ -410,19 +410,19 @@ lets-read/ebf4668e-c039-4ded-8511-74bf52e74cc6	The Tiger in The Traffic	Let’s 
 67972	Moving Pictures: How They Are Made and Worked	Frederick Arthur Ambrose Talbot		j	30
 12787	An Introductory Course of Quantitative Chemical Analysis	Henry Paul Talbot		s	
 36003	Degeneracy: Its Causes, Signs and Results	Eugene S. Talbot		hp	4
-6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz	
+6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahIlz	
 45714	Practical Cinematography and Its Applications	Frederick Arthur Ambrose Talbot		d	7
 21036	My Friend Smith: A Story of School and City Life	Talbot Baines Reed		+c	
 21137	Parkhurst Boys, and Other Stories of School Life	Talbot Baines Reed		cy	
 21044	The Willoughby Captains	Talbot Baines Reed		+ach	
-46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		h	
-21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac	
+46151	India Under British Rule from the Foundation of the East India Company	James Talboys Wheeler		hI	
+21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		acI	
 18134	Sixteen Months in Four German Prisons: Wesel, Sennelager, Klingelputz, Ruhleben	Frederick Arthur Ambrose Talbot		bhz	
 793	Aeroplanes and Dirigibles of War	Frederick Arthur Ambrose Talbot		hz	
 66868	The Railway Conquest of the World	Frederick Arthur Ambrose Talbot		ah	26
 46367	Talbot's Angles	Amy Ella Blanchard		+	2
 20991	Follow My Leader: The Boys of Templeton	Talbot Baines Reed		c	
-5153	Rung Ho! A Novel	Talbot Mundy		ah	
+5153	Rung Ho! A Novel	Talbot Mundy		ahI	
 30064	Peeps at Many Lands: Burma	R. Talbot Kelly		t	
 67837	Millions from Waste	Frederick Arthur Ambrose Talbot		i	
 21043	Reginald Cruden	Talbot Baines Reed			
@@ -431,7 +431,7 @@ lets-read/ebf4668e-c039-4ded-8511-74bf52e74cc6	The Tiger in The Traffic	Let’s 
 21037	The Cock-House at Fellsgarth	Talbot Baines Reed		+c	
 22363	The country of the Neutrals: (as far as comprised in the county of Elgin) from Champlain to Talbot	James H. Coyne		h	
 21050	The Master of the Shell	Talbot Baines Reed		h	
-5315	Told in the East	Talbot Mundy		+h	
+5315	Told in the East	Talbot Mundy		+hI	
 18647	Peeps at Many Lands: Egypt	R. Talbot Kelly		ht	
 20992	Tom, Dick and Harry	Talbot Baines Reed		+acu	
 21042	Roger Ingleton, Minor	Talbot Baines Reed		+	
@@ -440,19 +440,19 @@ lets-read/ebf4668e-c039-4ded-8511-74bf52e74cc6	The Tiger in The Traffic	Let’s 
 4400	Hira Singh : when India came to fight in Flanders	Talbot Mundy		ah	
 5194	The Ivory Trail	Talbot Mundy		+a	
 8404	Jane Talbot	Charles Brockden Brown			
-18970	Caves of Terror	Talbot Mundy		a	
+18970	Caves of Terror	Talbot Mundy		aI	
 3716	Mrs. General Talboys	Anthony Trollope			
 10551	Affair in Araby	Talbot Mundy		ah	
 10422	Caesar Dies	Talbot Mundy		h	
 11357	Jimgrim and Allah's Peace	Talbot Mundy		+a	
-69586	Om: The secret of Ahbor Valley	Talbot Mundy		+a	
+69586	Om: The secret of Ahbor Valley	Talbot Mundy		+aI	
 5241	The Eye of Zeitoon	Talbot Mundy		+ah	
 13714	Talbot Mundy Biblio			!	
-6751	The Winds of the World	Talbot Mundy		+ah	
+6751	The Winds of the World	Talbot Mundy		+ahI	
 20993	Sir Ludar	Talbot Baines Reed		+ah	
-5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+a	
+5606	Guns of the Gods: A Story of Yasmini's Youth	Talbot Mundy		+aI	
 71201	Betty at St. Benedick's: A school story for girls	Ethel Talbot		+ch	3
-77653	Asoka's alibi	Talbot Mundy			
+77653	Asoka's alibi	Talbot Mundy		I	
 78684	Some Nigerian fertility cults	Percy Amaury Talbot			10
 19413	Thoughts on religion at the front	N. S. Talbot		hr	
 19307	The Lion of Petra	Talbot Mundy		+ah	

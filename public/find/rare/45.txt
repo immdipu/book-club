@@ -33,7 +33,7 @@ lets-read/276339de-3f75-40db-9a72-6a56b6b17c1a	Little Goat	Let’s Read		+A		htt
 2770	Five Little Peppers and How They Grew	Margaret Sidney		+c	
 1376	The Little White Bird; Or, Adventures in Kensington Gardens	J. M. Barrie			
 42525	Anciennes loix des François, conservées dans les coutumes angloises, recueillies par Littleton, Vol. I	Thomas Littleton and David Hoüard	fr	h	
-1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+ac	
+1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+acI	
 23640	Little Journeys to the Homes of the Great Philosophers, Volume 8	Elbert Hubbard		bq	
 22196	Little Miss Grouch	Samuel Hopkins Adams		!	
 27576	Little Folks (September 1884)			+acy	3
@@ -57,7 +57,7 @@ lets-read/276339de-3f75-40db-9a72-6a56b6b17c1a	Little Goat	Let’s Read		+A		htt
 41112	Histoire de la Littérature Anglaise (Volume 4 de 5)	Hippolyte Taine	fr	bh	
 35550	Archimedes	Thomas Little Heath		bhm	
 43456	Intimate China: The Chinese as I Have Seen Them	Archibald Little		t	13
-17824	Little Black Sambo	Helen Bannerman		c	
+17824	Little Black Sambo	Helen Bannerman		cI	
 45975	The Little Lame Prince and His Travelling Cloak	Dinah Maria Mulock Craik		cx	2
 25466	Little Bobtail; or, The Wreck of the Penobscot.	Oliver Optic		+ac	
 26215	The Little Colonel's Christmas Vacation	Annie F. Johnston		+c	
@@ -171,7 +171,7 @@ lets-read/276339de-3f75-40db-9a72-6a56b6b17c1a	Little Goat	Let’s Read		+A		htt
 52231	Little Folks' Christmas Stories and Plays			+cdy	
 50471	Two Little Pilgrims' Progress: A Story of the City Beautiful	Frances Hodgson Burnett		+ac	3
 4607	Love Me Little, Love Me Long	Charles Reade		+l	
-11162	The Story of Little Black Mingo	Helen Bannerman		+ac	
+11162	The Story of Little Black Mingo	Helen Bannerman		+acI	
 53306	Little Prudy's Captain Horace	Sophie May		+c	
 6455	The Little Lady of the Big House	Jack London		+	
 46958	Little Nobody	Alex. McVeigh Miller		+	
@@ -192,7 +192,7 @@ lets-read/276339de-3f75-40db-9a72-6a56b6b17c1a	Little Goat	Let’s Read		+A		htt
 44847	A Little Candy Book for a Little Girl	Amy Harlow Waterman		ck	
 49579	Little Lord Fauntleroy [abridged]: Für den Schulgebrauch bearbeitet	Frances Hodgson Burnett		+c	
 25427	Careless Kate: A Story for Little Folks	Oliver Optic		+c	
-41977	Our Little Hindu Cousin	Blanche McManus		c	
+41977	Our Little Hindu Cousin	Blanche McManus		cI	
 46485	Our Little Spanish Cousin	Mary F. Nixon-Roulet		c	
 11563	Morning Bells; Or, Waking Thoughts for Little Ones	Frances Ridley Havergal		+cr	
 23598	Little Bo-Peep: A Nursery Rhyme Picture Book	L. Leslie Brooke		co	
@@ -220,7 +220,7 @@ lets-read/276339de-3f75-40db-9a72-6a56b6b17c1a	Little Goat	Let’s Read		+A		htt
 42255	A Little Fleet	Jack B. Yeats		!acu	2
 43387	Little Foxes: Stories for Boys and Girls	E. A. Henry		+cy	
 2919	The Little Man: A Farcical Morality in Three Scenes	John Galsworthy		du	
-13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cr	
+13539	Dr. Scudder's Tales for Little Readers, About the Heathen.	John Scudder		cIr	
 44805	A Little Tour in Ireland	S. Reynolds Hole		tu	15
 54133	A Little Queen of Hearts: An International Story	Ruth Ogden		c	8
 43833	Our Little Japanese Cousin	Mary Hazelton Blanchard Wade		+c	
@@ -697,11 +697,11 @@ lets-read/0df15b56-e6b9-4f89-b4c5-ae11511d3ded	The Generous Crow	Let’s Read		+
 43045	George Eliot's Life, as Related in Her Letters and Journals. Vol. 3 (of 3)	George Eliot		bt	
 24020	Romola	George Eliot		h	
 17780	Scenes of Clerical Life	George Eliot		y	
-15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hr	
-16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hr	
+15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hIr	
+16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hIr	
 40882	Felix Holt, the Radical	George Eliot		l	
 59795	A Finnish Grammar	Charles Eliot			
-16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		h	
+16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		hI	
 10762	Impressions of Theophrastus Such	George Eliot			
 319	The Ways of Men	Eliot Gregory		u	
 11680	George Eliot; a Critical Study of Her Life, Writings and Philosophy	George Willis Cooke		b	

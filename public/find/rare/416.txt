@@ -129,7 +129,7 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 45542	Eighteen months in the war zone: the record of a woman's work on the western front	Kate John Finzi		!bhz	
 41488	Ten Months in the Field with the Boers			hz	
 44297	Appletons' Popular Science Monthly, March 1899			hs	
-50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Emperor of the French Napoleon I and Charles-Tristan Montholon		bh	
+50118	Napoleon's Appeal to the British Nation, on His Treatment at Saint Helena	Napoleon I and Charles-Tristan Montholon		bh	
 3589	Essays of Michel de Montaigne — Volume 09	Michel de Montaigne		q	
 17667	Dialogues of the Dead	George Lyttelton Lyttelton and Mrs. Montagu		dq	
 43957	Appletons' Popular Science Monthly, November 1898			s	10
@@ -223,7 +223,7 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 14131	The Bay State Monthly — Volume 2, No. 4, January, 1885			bh	
 40295	Lord Montagu's Page: An Historical Romance	G. P. R. James		ahl	
 41629	Harper's New Monthly Magazine, No. XXIII.—April, 1852.—Vol. IV.				3
-78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming			4
+78537	From the Hebrides to the Himalayas, vol. 1 [of 2]: a sketch of eighteen months' wanderings in Western Isles…	C. F. Gordon Cumming		I	4
 41768	Harper's New Monthly Magazine, No. IX.—February, 1851.—Vol. II.				3
 46621	Sheppard Lee, Written by Himself. Vol. 1 (of 2)	Robert Montgomery Bird		u	
 44880	Appletons' Popular Science Monthly, May 1899			hst	3
@@ -260,7 +260,7 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 20565	The Continental Monthly, Vol. 6, No 2, August, 1864			hr	
 28285	The Atlantic Monthly, Volume 20, No. 121, November, 1867				
 35271	Harper's New Monthly Magazine			bhz	
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhIz	
 10138	The Atlantic Monthly, Volume 01, No. 02, December, 1857			hj	
 13741	The Bay State Monthly — Volume 2, No. 2, November, 1884			h	
 15925	The Bay State Monthly — Volume 1, No. 3, March, 1884			bh	4
@@ -274,7 +274,7 @@ lets-read/468acf80-8c6d-4172-8bcf-c0317b030d0b	Twelve Months in Cambodia	Let’s
 41645	The Milkmaid of Montfermeil (Novels of Paul de Kock Volume XX)	Paul de Kock		+lu	
 37591	Chance in Chains: A Story of Monte Carlo	Guy Thorne			
 44342	Classical Enigmas, Adapted to Every Month in the Year	Mrs. Ritson		fhv	
-14213	Three Months of My Life	J. F. Foster		abt	
+14213	Three Months of My Life	J. F. Foster		abIt	
 25064	The New England Magazine Volume 1, No. 6, June, 1886, Bay State Monthly Volume 4, No. 6, June, 1886			h	
 15274	The Girl from Montana	Grace Livingston Hill		+al	
 29655	Harper's New Monthly Magazine, Volume 1, No. 3, August, 1850.			bh	
@@ -501,7 +501,7 @@ lets-read/c0249c32-4334-4462-b2c5-9022b2291564	Tractor Gets Help	Let’s Read		+
 77918	Life in Asiatic Turkey: A journal of travel in Cilicia (Pedias and Trachœa), Isauria, and parts of Lycaonia…	E. J. Davis			3
 34277	A Mysterious Disappearance	Louis Tracy		+e	
 75423	My life and balloon experiences: With a supplementary chapter on military ballooning	Henry Tracey Coxwell		ab	
-36478	The Red Year: A Story of the Indian Mutiny	Louis Tracy		h	
+36478	The Red Year: A Story of the Indian Mutiny	Louis Tracy		hI	
 65068	Terrible Tractoration, and Other Poems	Thomas Green Fessenden		ou	
 72803	Tracked to his lair; or, The pursuit of the Midnight Raider	Spencer Dair		+ae	
 75171	The boys of Columbia High in track athletics: or, A long run that won	Graham B. Forbes		c	

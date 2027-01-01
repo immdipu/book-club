@@ -237,7 +237,7 @@ lets-read/547f4252-15b8-4b10-87b8-573dd836ca78	Ghum-Ghum Gharial’s Glorious Ad
 14190	In Oostenrijk—Stiermarken	Edme Vielliard	nl	ht	
 45943	Uit Oost en West: verklaring van eenige uitheemsche woorden	Pieter Johannes Veth	nl		
 23883	Zanzibar, de stapelplaats van Oost-Afrika	Pierre de Myrica	nl	hz	
-6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	h	
+6712	Akbar: een oosterse roman	P. A. S. van Limburg Brouwer	nl	hI	
 41807	The Panama Canal	Frederic J. Haskin		h	3
 63574	The Rise of Universities	Charles Homer Haskins		h	
 41153	The Spell of Switzerland	Nathan Haskell Dole		t	3

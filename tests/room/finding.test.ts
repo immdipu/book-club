@@ -61,6 +61,11 @@ describe('finding free books', { concurrency: 4 }, () => {
     const ana = room.of('ana');
     await ana.getByLabel('Search free books').click();
     await ana.locator('.book-grid .book', { hasText: 'Pride and Prejudice' }).waitFor();
+    await ana.getByRole('button', { name: 'Philosophy' }).click();
+    await ana.locator('.shelf', { hasText: 'India' }).getByText('Bhagavad Gita').first().waitFor();
+    await ana.getByLabel('Close the search').click();
+    await ana.getByRole('button', { name: 'Open a PDF' }).waitFor();
+    await ana.getByLabel('Search free books').click();
     await ana.getByRole('button', { name: 'Scary' }).click();
     await ana.locator('.book-grid .book', { hasText: 'Frankenstein' }).click();
     await room.waitForTitle('ana', 'Frankenstein');

@@ -113,7 +113,7 @@ lets-read/42fdbc5a-d211-4fa1-ab0b-af3e96dc44c5	The Biggest Pumpkin	Let’s Read	
 64821	Lui: Roman contemporain	Louise Colet	fr		
 61035	Les aventures de Don Juan de Vargas, racontées par lui-même	Henri Ternaux-Compans	fr	a	
 24172	Einführung in die moderne Logik. Erster Teil.	Goswin Uphues	de	q	
-57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bh	
+57175	The Autobiography of an Indian Princess	Maharani of Cooch Behar Sunity Devee		bhI	
 10928	Bengal Dacoits and Tigers	Maharani of Cooch Behar Sunity Devee		+a	
 16938	Pressure, Resistance, and Stability of Earth	J. C. Meem		s	
 68251	Van pool tot pool: Mijn 75000 kilometer lange reis verteld aan alle jongens en meisjes	Sven Anders Hedin	nl	at	8

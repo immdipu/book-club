@@ -134,7 +134,7 @@ lets-read/fed587bd-3263-4316-9558-c3edc09d05ac	The Flower Hunt	Let’s Read		+A	
 14630	Ruth Fielding on Cliff Island; Or, The Old Hunter's Treasure Box	Alice B. Emerson		+ac	
 19090	Star Hunter	Andre Norton		+!x	
 53746	Among the Head-Hunters of Formosa	Janet B. Montgomery McGovern		h	6
-42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abt	
+42674	The Diary of a Hunter from the Punjab to the Karakorum Mountains	Augustus Henry Irby		abIt	
 30495	A History of Science — Volume 5	Henry Smith Williams and Edward Huntington Williams		hs	
 44484	With the Dyaks of Borneo: A Tale of the Head Hunters	F. S. Brereton		!a	
 12970	The Head Hunters of Northern Luzon	Cornélis De Witt Willcox		ht	
@@ -215,7 +215,7 @@ lets-read/fed587bd-3263-4316-9558-c3edc09d05ac	The Flower Hunt	Let’s Read		+A	
 63540	Evolution and Adaptation	Thomas Hunt Morgan		s	3
 23129	The Young Voyageurs: Boy Hunters in the North	Mayne Reid		ac	
 46688	The Treasure Hunt of the S-18	Graham M. Dean		+!ae	
-35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bh	
+35809	Rulers of India: The Earl of Mayo	William Wilson Hunter		bhI	
 38254	Bart Keene's Hunting Days; or, The Darewell Chums in a Winter Camp	Allen Chapman		+ace	
 68044	The Wanderings of an Elephant Hunter	Walter Dalrymple Maitland Bell		abnt	6
 72953	Studies of trees in winter: A description of the deciduous trees of northeastern America	Annie Oakes Huntington		ns	9
@@ -745,7 +745,7 @@ lets-read/fed587bd-3263-4316-9558-c3edc09d05ac	The Flower Hunt	Let’s Read		+A	
 7172	Early Plays — Catiline, the Warrior's Barrow, Olaf Liljekrans	Henrik Ibsen		+d	
 16665	Catilina	Henrik Ibsen	no	+d	
 46579	My Experiences as an Executioner	James Berry		bh	
-74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dh	
+74314	The Sanskrit drama: in its origin, development, theory and practice	Arthur Berriedale Keith		dhI	
 45432	Monica's choice	Flora E. Berry		c	
 75110	A history of land mammals in the western hemisphere	William Berryman Scott		hs	12
 59212	A Short History of Astronomy	Arthur Berry		hs	4

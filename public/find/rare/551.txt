@@ -17,7 +17,7 @@ lets-read/9aaeed0b-bda9-4b3c-bfd7-f3c14210928c	My Big Sister Can See Dragons	Let
 33506	The Death-Blow to Spiritualism: Being the True Story of the Fox Sisters	Reuben Briggs Davenport		bh	
 34582	Mozart : The story of a little boy and his sister who gave concerts	Thomas Tapper		+!bcj	
 8409	Love-Letters Between a Nobleman and His Sister	Aphra Behn		l	
-46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		ht	
+46260	'Up the Country': Letters Written to Her Sister from the Upper Provinces of India	Emily Eden		hIt	
 54066	The Younger Sister: A Novel, Volumes 1-3	Mrs. Hubback		l	
 50512	Mr. Wayt's Wife's Sister	Marion Harland			
 12044	The Grimké sisters: Sarah and Angelina Grimké, the first American women advocates of abolition and woman's…	Catherine H. Birney		bh	
@@ -274,7 +274,7 @@ lets-read/77f26cac-f5ce-4cca-812e-5c3279622d44	Aaloo-Maaloo-Kaaloo	Let’s Read	
 70210	A select glossary of English words used formerly in senses different from their present	Richard Chenevix Trench			
 66385	"Horse Sense" in Verses Tense	Walt Mason		+ou	
 31388	Mother Truth's Melodies. Common Sense For Children. A Kindergarten	E. P. Miller		+co	6
-36939	Free Trade with India	Common sense		hi	
+36939	Free Trade with India	Common sense		hiI	
 37634	Raison et sensibilité, ou les deux manières d'aimer (Tome 4)	Jane Austen	fr	l	
 61185	Common-Sense Papers on Cookery	A. G. Payne		k	
 63948	Common Sense About Women	Thomas Wentworth Higginson			
@@ -430,7 +430,7 @@ lets-read/77f26cac-f5ce-4cca-812e-5c3279622d44	Aaloo-Maaloo-Kaaloo	Let’s Read	
 36916	The Piper and the Reed	Robert Winkworth Norwood		+or	
 69047	The Tiddly Winks	Laura Rountree Smith		+c	
 55888	Pennsylvania Dutch Rip Van Winkle: A romantic drama in two acts	E. H. Rauch and Washington Irving	de	+d	
-63487	Wee Willie Winkie, and Other Stories. Volume 2 (of 2)	Rudyard Kipling		+ay	
+63487	Wee Willie Winkie, and Other Stories. Volume 2 (of 2)	Rudyard Kipling		+aIy	
 59751	Arnold of Winkelried, the Hero of Sempach	Gustav Höcker		afhv	
 63191	Winkie, the Wily Woodchuck: Her Many Adventures	Richard Barnum		+ac	
 36915	His Lady of the Sonnets	Robert Winkworth Norwood		+o	

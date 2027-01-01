@@ -109,7 +109,7 @@
 2053	The American Republic: Its Constitution, Tendencies, and Destiny	Orestes Augustus Brownson		h	
 39886	Modern Painting, Its Tendency and Meaning	Willard Huntington Wright		j	
 19103	The discovery of a world in the moone: or, A discovrse tending to prove that 'tis probable there may be…	John Wilkins		qx	
-19700	Tendresses impériales	Emperor of the French Napoleon I	fr	+bh	
+19700	Tendresses impériales	Napoleon I	fr	+bh	
 9412	A Woman Tenderfoot	Grace Gallatin Seton-Thompson		!abt	43
 31279	A Review of Hoffman's Race Traits and Tendencies of the American Negro	Kelly Miller		h	
 47826	A Tender Attachment: A Farce	George M. Baker		+du	

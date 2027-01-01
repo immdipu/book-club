@@ -118,7 +118,7 @@
 46247	The Book of Masks	Remy de Gourmont			
 45920	Very woman (Sixtine): a cerebral novel	Remy de Gourmont			
 46428	The Natural Philosophy of Love	Remy de Gourmont		!pqs	
-17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		o	
+17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		Io	
 46728	Decadence, and Other Essays on the Culture of Ideas	Remy de Gourmont		q	
 46759	Philosophic Nights in Paris	Remy de Gourmont		q	
 44384	A Virgin Heart: A Novel	Remy de Gourmont		+!	

@@ -6,7 +6,7 @@ lets-read/bc5a042d-9fdc-4409-b3cc-b870e6d2eb4a	The Cave of Fireflies	Let’s Rea
 53679	Philosophical Letters: or, modest Reflections upon some Opinions in Natural Philosophy	Margaret Cavendish Newcastle		hq	
 54043	The Life of Cardinal Wolsey	George Cavendish		bh	
 61265	The Outlaws of Cave-in-Rock	Otto A. Rothert		ehz	
-6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		frtv	
+6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		fIrtv	
 41896	Dave Fearless and the Cave of Mystery; or, Adrift on the Pacific	Roy Rockwood		+ac	
 14012	Ice-Caves of France and Switzerland	G. F. Browne		ast	
 52424	Cave Hunting	William Boyd Dawkins		hs	8
@@ -45,7 +45,7 @@ lets-read/bc5a042d-9fdc-4409-b3cc-b870e6d2eb4a	The Cave of Fireflies	Let’s Rea
 28425	The Cave Twins	Lucy Fitch Perkins		+ac	
 18576	The Cave Boy of the Age of Stone	Margaret A. McIntyre		+ach	
 66815	In Caverns Below	Stanton A. Coblentz		!ax	
-18970	Caves of Terror	Talbot Mundy		a	
+18970	Caves of Terror	Talbot Mundy		aI	
 19294	The Outdoor Girls on Pine Island; Or, A Cave and What It Contained	Laura Lee Hope		+ac	
 68625	The red wizard, or, the cave captive	Edward Sylvester Ellis		a	
 32269	The Caves of Fear: A Rick Brant Science-Adventure Story	Harold L. Goodwin		+!acx	

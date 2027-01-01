@@ -83,7 +83,7 @@ lets-read/150c1776-54a8-4dad-8266-8be1df3d3766	The Ladybird	Let’s Read		+A		ht
 1386	Lady Baltimore	Owen Wister		l	
 9881	Clarissa Harlowe; or the history of a young lady — Volume 3	Samuel Richardson			
 19304	Secret History Revealed By Lady Peggy O'Malley	C. N. Williamson and A. M. Williamson		al	
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 44791	Lady Byron Vindicated: A History of the Byron Controversy	Harriet Beecher Stowe		bh	
 16337	From Capetown to Ladysmith: An Unfinished Record of the South African War	G. W. Steevens		hz	
 13588	The Young Gentleman and Lady's Monitor, and English Teacher's Assistant	John Hamilton Moore			
@@ -151,7 +151,7 @@ lets-read/150c1776-54a8-4dad-8266-8be1df3d3766	The Ladybird	Let’s Read		+A		ht
 38965	Mater Christi: Meditations on Our Lady	Mother St. Paul		r	
 23623	The White Lady of Hazelwood: A Tale of the Fourteenth Century	Emily Sarah Holt		+h	
 35336	The Lady Evelyn: A Story of To-day	Max Pemberton		el	
-53036	His Honour, and a Lady	Sara Jeannette Duncan			
+53036	His Honour, and a Lady	Sara Jeannette Duncan		I	
 47624	A Lady of Rome	F. Marion Crawford			
 10049	Old Lady Mary: A Story of the Seen and the Unseen	Mrs. Oliphant			
 58794	The Englishwoman in Russia: impressions of the society and manners of the Russians at home	A lady		ht	
@@ -364,7 +364,7 @@ lets-read/14745090-7f45-4c7b-bf27-56d495b3388b	Blowing Up Balloons	Let’s Read	
 50539	The Man of Genius	Cesare Lombroso		pq	4
 26146	Charles Frohman: Manager and Man	Isaac Frederick Marcosson and Daniel Frohman		!bd	3
 7471	The Man with Two Left Feet, and Other Stories	P. G. Wodehouse		+!uy	
-40751	The Old Man of the Mountain	Herbert Strang		+a	2
+40751	The Old Man of the Mountain	Herbert Strang		+aI	2
 10679	The Story of the Other Wise Man	Henry Van Dyke		frv	
 2070	To the Last Man	Zane Grey		+hl	
 1586	Man and Wife	Wilkie Collins		+	
@@ -375,7 +375,7 @@ lets-read/14745090-7f45-4c7b-bf27-56d495b3388b	Blowing Up Balloons	Let’s Read	
 3528	Beethoven, the Man and the Artist, as Revealed in His Own Words	Ludwig van Beethoven		!bj	
 2709	The Man Who Was Afraid	Maksim Gorky		+	
 5083	The Man of Feeling	Henry Mackenzie		w	
-40708	Beast and Man in India	John Lockwood Kipling		fn	8
+40708	Beast and Man in India	John Lockwood Kipling		fIn	8
 33928	Bel Ami (A Ladies' Man)	Guy de Maupassant		+	
 15868	The Man Without a Country, and Other Tales	Edward Everett Hale		y	
 25877	The Little Gingerbread Man	George Haven Putnam		acfu	
@@ -500,7 +500,7 @@ lets-read/14745090-7f45-4c7b-bf27-56d495b3388b	Blowing Up Balloons	Let’s Read	
 2426	The Diary of a Man of Fifty	Henry James		+	
 46316	Verdi: Man and Musician	Frederick James Crowest		bj	
 27570	Buchanan's Journal of Man, July 1887			pq	
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhIqr	
 17511	Foch the Man: A Life of the Supreme Commander of the Allied Armies	Clara E. Laughlin		bhz	
 49916	The Tenth Man: A Tragic Comedy in Three Acts	W. Somerset Maugham		+!d	
 40980	The Life of David; Or, The History of the Man After God's Own Heart			bh	
@@ -700,7 +700,7 @@ lets-read/14745090-7f45-4c7b-bf27-56d495b3388b	Blowing Up Balloons	Let’s Read	
 1928	Elinor Wyllys; Or, The Young Folk of Longbridge: A Tale. Volume 2	Susan Fenimore Cooper			
 70281	St. Domingo, its revolution and its hero, Toussaint Louverture.	Charles Wyllys Elliott		bh	
 69777	The rat-trap	Dolf Wyllarde			
-38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhr	
+38016	Chaitanya's Life And Teachings	Kṛṣṇadāsa Kavirāja Gosvāmi		!bhIr	
 1602	Dawn O'Hara: The Girl Who Laughed	Edna Ferber		+!	
 69803	Australia—Fortune land	Roderick O'Hargan		hz	
 57825	Jimmy Drury: Candid Camera Detective	David O'Hara		+!ce	

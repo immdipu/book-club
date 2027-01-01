@@ -74,7 +74,7 @@ lets-read/553cb849-d7e3-4701-9fce-b3c68a671772	Is it Cooked Yet?	Let’s Read		+
 45233	History of the Twelfth West Virginia Volunteer Infantry: the part it took in the War of the Rebellion…	William Hewitt		hz	
 60285	The Delmonico Cook Book: How to Buy Food, How to Cook It, and How to Serve It.	Alexander Filippini		+k	
 32562	"And That's How It Was, Officer"	Ralph Sholto		+eu	
-41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		qr	
+41319	The Inner Consciousness: How to Awaken and Direct It	Swami Prakashananda		Iqr	
 56488	The Wild Elephant and the Method of Capturing and Taming it in Ceylon	James Emerson Tennent		hns	
 52738	Old Glass and How to Collect it	J. Sydney Lewis		h	11
 42772	It Pays to Smile	Nina Wilcox Putnam		!a	
@@ -286,7 +286,7 @@ lets-read/553cb849-d7e3-4701-9fce-b3c68a671772	Is it Cooked Yet?	Let’s Read		+
 7668	What Will He Do with It? — Volume 10	Edward Bulwer Lytton Lytton			
 7661	What Will He Do with It? — Volume 03	Edward Bulwer Lytton Lytton			
 78978	The coach-horn: what to blow and how to blow it	Old Guard			2
-64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hr	
+64742	"Hear Ye the Rod, and Who Hath Appointed It"	James Galloway Cowan		hIr	
 78962	The Bible, should it be in the school room?: The question considered legally, morally and religiously	Franklin Steiner			
 16177	The Great Round World and What Is Going On In It, Vol. 1, No. 54, November 18, 1897			h	
 16580	The Great Round World and What Is Going On In It, Vol. 1, No. 60, December 30, 1897			hs	

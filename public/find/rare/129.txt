@@ -107,7 +107,7 @@
 11625	The Wrong Twin	Harry Leon Wilson		+cu	
 14303	Queed: A Novel	Henry Sydnor Harrison			
 49103	The First Printed Translations into English of the Great Foreign Classics	William James Harris			
-52896	Life and Travel in India	Anna Harriette Leonowens		ht	
+52896	Life and Travel in India	Anna Harriette Leonowens		hIt	
 40008	The Autobiography of a Cornish Smuggler	Harry Carter		+bh	
 56732	A Vagabond Journey Around the World: A Narrative of Personal Experience	Harry Alverson Franck		!at	8
 48992	From Pekin to Calais by Land	Harry De Windt		at	

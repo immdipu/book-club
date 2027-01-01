@@ -46,7 +46,7 @@ lets-read/c13ede7b-d0ed-4ceb-a3cb-9d108cc9fdba	Now I've Got You!	Let’s Read		+
 29488	We're Friends, Now	Henry Hasse		!ex	
 73256	Told in the gardens of Araby (untranslated until now)			+fvy	
 60602	Meditations on the Actual State of Christianity, and on the Attacks Which Are Now Being Made Upon It.	François Guizot		qr	
-37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hi	
+37082	A Short View of the Laws Now Subsisting with Respect to the Powers of the East India Company	William Pulteney and John Stewart		hiI	
 60420	Observations on the Automaton Chess Player Now Exhibited in London, at 4 Spring Gardens	Oxford graduate		hs	
 29290	Now We Are Three	Joe L. Hensley		+!x	
 31651	The Instant of Now	Irving E. Cox		!x	
@@ -110,7 +110,7 @@ lets-read/c13ede7b-d0ed-4ceb-a3cb-9d108cc9fdba	Now I've Got You!	Let’s Read		+
 12222	The Faithful Shepherdess	John Fletcher and Francis Beaumont		+d	
 47730	Defense of the Faith and the Saints (Volume 1 of 2)	B. H. Roberts		hr	
 14748	For the Faith: A Story of the Young Pioneers of Reformation in Oxford	Evelyn Everett-Green		hl	
-16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hqr	
+16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hIqr	
 20305	Marion's Faith.	Charles King		ah	
 27610	Expériences et observations sur l'électricité faites à Philadelphie en Amérique	Benjamin Franklin	fr	hs	
 52819	Defense of the Faith and the Saints (Volume 2 of 2)	B. H. Roberts		r	

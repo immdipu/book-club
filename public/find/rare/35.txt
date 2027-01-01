@@ -289,7 +289,7 @@ lets-read/75e588cf-dffb-4230-8532-f66335b1ec2b	The Bell	Let’s Read		+A		https:
 36283	The Tobacco Tiller: A Tale of the Kentucky Tobacco Fields	Sarah Bell Hackley		+	
 73228	Notes on the natural history of the Bell Rock	J. M. Campbell		n	
 57302	Spirits do return	Ida Belle White		+x	
-71100	Memoirs of a griffin: Or, A cadet's first year in India	Francis John Bellew		abu	3
+71100	Memoirs of a griffin: Or, A cadet's first year in India	Francis John Bellew		abIu	3
 20540	My Man Sandy	James Bell Salmond		+!uy	
 60967	A Change in the Cabinet	Hilaire Belloc			
 69166	A short sketch of the evidence for the abolition of the slave trade, delivered before a committee of the House…	William Bell Crafton		h	
@@ -431,7 +431,7 @@ lets-read/75e588cf-dffb-4230-8532-f66335b1ec2b	The Bell	Let’s Read		+A		https:
 72255	The influence of Greek ideas and usages upon the Christian church	Edwin Hatch		h	
 52589	The Influence of Sea Power upon the French Revolution and Empire 1793-1812, vol 2	A. T. Mahan		hz	2
 17625	Artificial Light: Its Influence upon Civilization	Matthew Luckiesh		!h	3
-17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		o	
+17928	The Influence of India and Persia on the Poetry of Germany	Arthur F. J. Remy		Io	
 71985	Psyche's task: A discourse concerning the influence of superstition on the growth of institutions	James George Frazer		q	
 28294	Pilgrimage from the Alps to the Tiber: or, The influence of Romanism on trade, justice, and knowledge	J. A. Wylie		ht	
 1574	Historic Girls: Stories Of Girls Who Have Influenced The History Of Their Times	Elbridge S. Brooks		bh	
@@ -521,7 +521,7 @@ lets-read/75e588cf-dffb-4230-8532-f66335b1ec2b	The Bell	Let’s Read		+A		https:
 3817	To Let	John Galsworthy		+	
 41988	Let us follow Him	Henryk Sienkiewicz		h	
 51307	This House to Let	William Le Queux		+e	
-70459	"To let"	B. M. Croker		w	
+70459	"To let"	B. M. Croker		Iw	
 64631	Let the Ants Try	Frederik Pohl		+!x	
 31286	Let 'Em Breathe Space!	Lester Del Rey		+!ex	
 66774	Let Us Kiss and Part; or, A Shattered Tie	Alex. McVeigh Miller		l	

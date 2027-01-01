@@ -69,7 +69,7 @@
 15058	Les malheurs de Sophie	Sophie Ségur	fr	+c	
 27278	Recueil des exemples de la malice des femmes, et des malheurs venus à leur occasion		fr	fhv	
 34386	Castilho e Quental: Reflexões sobre a actual questão litteraria	Augusto Malheiro Dias	pt		
-43595	Alive in the jungle: A story for the young	Eleanor Stredder		+ac	
+43595	Alive in the jungle: A story for the young	Eleanor Stredder		+acI	
 10911	Buried Alive: A Tale of These Days	Arnold Bennett		u	
 7891	The Dead Alive	Wilkie Collins		+e	
 74196	The universal directory for taking alive and destroying rats: and all other kinds of four-footed and winged…	Robert Smith		n	

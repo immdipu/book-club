@@ -266,7 +266,7 @@ lets-read/013b7d48-ea80-4b0b-ae87-00e9403b5eea	Curious	Let’s Read		+A		https:/
 28980	The Life of Sir James Fitzjames Stephen, Bart., K.C.S.I.	Leslie Stephen		b	
 71385	Niebuhr's lectures on Roman history, Vol. 2 (of 3)	Barthold Georg Niebuhr		hz	
 75970	The massacre of St. Bartholomew: Preceded by a history of the religious wars in the reign of Charles IX	Henry White		h	
-76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		ht	
+76461	Voyage to the East Indies	a S. Bartholomaeo Paulinus		hIt	
 49383	An Illustrated Account of St. Bartholomew's Priory Church, Smithfield	Normanus		hj	14
 50368	King Solomon's Goat	George Willard Bartlett		qr	
 76318	Travels and discoveries in North and Central Africa, Vol. 3 (of 5): being a journal of an expedition…	Heinrich Barth		ht	11

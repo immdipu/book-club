@@ -61,7 +61,7 @@
 20007	Lord George Bentinck: A Political Biography	Benjamin Disraeli		bh	
 40144	A History of Art in Ancient Egypt, Vol. 1 (of 2)	Georges Perrot and Charles Chipiez		hj	7
 25163	At Good Old Siwash	George Fitch		u	
-53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hz	13
+53360	The History of the Indian Revolt and of the Expeditions to Persia, China and Japan, 1856-7-8	George Dodd		hIz	13
 41359	The Golden Bough: A Study in Comparative Religion (Vol. 2 of 2)	James George Frazer		frv	
 925	United States Presidents' Inaugural Speeches: From Washington to George W. Bush	United States. Presidents		h	
 12422	Journal of a Residence on a Georgian Plantation: 1838-1839	Fanny Kemble		bh	
@@ -299,7 +299,7 @@
 7514	A Guide to Stoicism	St. George William Joseph Stock		q	
 16165	The Seven Great Monarchies Of The Ancient Eastern World, Vol 5: Persia	George Rawlinson		h	10
 44914	Bow-Wow and Mew-Mew	Georgiana M. Craik		c	
-52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfv	8
+52515	The White Elephant, and Other Tales From India	Georgene Faulkner		+!cfIv	8
 30506	Anarchism and Socialism	Georgii Valentinovich Plekhanov		hq	8
 9621	Georgian Poetry 1918-19			o	
 62843	Georgia's Stone Mountain	Willard Neal		hj	7
@@ -419,7 +419,7 @@
 44737	Im Sattel durch Zentralasien: 6000 Kilometer in 176 Tagen	Erich von Salzmann	de	at	10
 9066	Der letzte Zentaur	Paul Heyse	de	fvx	
 78527	Quer durch Uganda: eine Forschungsreise in Zentralafrika, 1911/1912	Rudolf Kmunke	de		31
-7175	The Tattva-Muktavali	Gaudapurnanandacakravarti		oqr	
+7175	The Tattva-Muktavali	Gaudapurnanandacakravarti		Ioqr	
 1331	ABC's of Science	Charles A. Oliver		s	
 50322	Orville Southerland Cox, Pioneer of 1847	Adelia B. Cox Sidwell		bh	
 70712	Egy haditudósító emlékei: 1914 november - 1915 november	Ferenc Molnár	hu	hz	

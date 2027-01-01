@@ -110,7 +110,7 @@
 3903	The Confessions of Jean Jacques Rousseau — Volume 03	Jean-Jacques Rousseau		bq	
 5301	The Imperialist	Sara Jeannette Duncan			
 64454	Illuminated illustrations of Froissart; Selected from the ms. in the Bibliothèque royale, Paris, and from…	Jean Froissart		hjz	7
-42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bh	
+42859	Lachmi Bai, Rani of Jhansi: The Jeanne D'Arc of India	Michael White		bhI	
 49465	The Three Bears of Porcupine Ridge	Jean M. Thompson		ac	9
 23520	Mon oncle et mon curé; Le voeu de Nadia	Jean de La Brète	fr		
 7555	Quotes and Images From The Confessions of Jean Jacques Rousseau	Jean-Jacques Rousseau		!bq	
@@ -133,7 +133,7 @@
 17140	Le roman de la rose - Tome II	de Lorris Guillaume and de Meun Jean	fr	o	
 42088	Nouveau Glossaire Genevois, tome 2/2	Jean Humbert	fr		
 52919	Âmes d'automne	Jean Lorrain	fr	o	
-18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan			
+18051	Hilda: A Story of Calcutta	Sara Jeannette Duncan		I	
 67730	Farnham's Travels in the Great Western Prairies, etc., part 2, October 21-December 4, 1839	Thomas Jefferson Farnham and Pierre-Jean de Smet		ht	2
 43425	Jean, Our Little Australian Cousin	Mary F. Nixon-Roulet		+ac	
 49725	Jean Barois	Roger Martin du Gard	fr	!	
@@ -161,7 +161,7 @@
 538	Jean of the Lazy A	B. M. Bower		e	
 31650	Nathan Hale	Jean Christie Root		bh	
 35948	The Campaner Thal, and Other Writings	Jean Paul		qt	
-1168	The Pool in the Desert	Sara Jeannette Duncan			
+1168	The Pool in the Desert	Sara Jeannette Duncan		I	
 35664	Titan: A Romance. v. 1 (of 2)	Jean Paul			
 48479	Travels in Kamtschatka, During the Years 1787 and 1788, Volume 1	Jean-Baptiste-Barthélemy Lesseps		ht	
 18996	Jean-Jacques Rousseau	Jules Lemaître	fr	bq	
@@ -176,14 +176,14 @@
 4233	Jeanne of the Marshes	E. Phillips Oppenheim		+l	
 20358	Jerry Junior	Jean Webster		lu	
 41413	Monsieur de Phocas, Astarté: Roman	Jean Lorrain	fr		
-5102	The Path of a Star	Sara Jeannette Duncan			
+5102	The Path of a Star	Sara Jeannette Duncan		I	
 44244	Souvenirs de l'armée américaine en France	Jean Berne-Bellecour	fr		9
 42768	Much Ado About Peter	Jean Webster		+lu	
 56572	Water Wonders Every Child Should Know	Jean M. Thompson		cn	15
 11176	Mémoires du sergent Bourgogne	Adrien-Jean-Baptiste-François Bourgogne	fr	bhz	
 39325	Mémoires du comte Reynier ... Campagne d'Égypte, deuxième partie	Jean-Louis-Ebenézer Reynier and Louis-Alexandre Berthier	fr	bhz	
 65908	Illuminated illustrations of Froissart; Selected from the ms. in the British museum.	Jean Froissart		hj	6
-56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan			
+56513	The Simple Adventures of a Memsahib	Sara Jeannette Duncan		I	
 61868	Jean-Christophe Volume 1	Romain Rolland	fr	+	
 66755	Animal Life in Field and Garden	Jean-Henri Fabre		ns	5
 6970	The history of a mouthful of bread: and its effect on the organization of men and animals	Jean Macé		cs	
@@ -221,7 +221,7 @@
 3843	Memoirs of Jean François Paul de Gondi, Cardinal de Retz — Volume 2	Jean François Paul de Gondi de Retz		bh	
 53099	Willow Pollen	Jeannette Augustus Marks		+!o	
 36403	Titan: A Romance. v. 2 (of 2)	Jean Paul		l	
-53036	His Honour, and a Lady	Sara Jeannette Duncan			
+53036	His Honour, and a Lady	Sara Jeannette Duncan		I	
 19434	Western Worthies	J. Stephen Jeans		bh	
 24756	The Story of General Gordon	Jean Lang		bhz	
 48592	The Square Jaw	Henry Ruffin and André Jean Tudesq		hz	3
@@ -277,7 +277,7 @@
 15584	Jean Ziska: épisode de la guerre des Hussites	George Sand	fr	h	
 30137	Daisy Brooks; Or, A Perilous Love	Laura Jean Libbey		+l	
 63726	Pelléastres. Le poison de la littérature. Crimes de Montmartre et d'ailleurs. Une aventure.	Jean Lorrain	fr		
-4547	The Story of Sonny Sahib	Sara Jeannette Duncan		h	
+4547	The Story of Sonny Sahib	Sara Jeannette Duncan		hI	
 5295	Tales and Novels of J. de La Fontaine — Volume 21	Jean de La Fontaine		fuvy	
 28350	Lives of the Presidents Told in Words of One Syllable	Jean S. Remy		+bch	3
 60659	Wild Kindred	Jean M. Thompson		ny	2
@@ -305,7 +305,7 @@
 60257	The Duke of Brittany	Henriette Jeanrenaud		h	
 17670	Les petits vagabonds	Jeanne Marcel	fr	c	
 57205	The Little Black Princess: A True Tale of Life in the Never-Never Land	Jeannie Gunn		!c	3
-73588	The crow's-nest	Sara Jeannette Duncan			
+73588	The crow's-nest	Sara Jeannette Duncan		I	
 14490	A Daughter of To-Day	Sara Jeannette Duncan			
 67255	The Story of Zephyr: A Christmas Story	Jeanie Oliver Davidson Smith		+c	
 73598	Rahanhimo: Näytelmä kolmessa näytöksessä	Jeanette Stjernström and Louise Stjernström	fi	d	
@@ -474,7 +474,7 @@
 68333	The history of Company B, 311th Infantry in the World War			!hz	
 61836	Chicago and its cess-pools of infamy	Samuel Paynter Wilson		h	
 76648	The infant moralist	Helena Carnegie and Violet Jacob		+co	
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 12359	The Meaning of Infancy	John Fiske		ps	
 68570	College prolongs infancy	Horace Meyer Kallen		!	
 32015	A Historic Sketch, Lest We Forget Company "E," 26th Ohio Infantry in the War for the Union, 1861-65	Walden Kelly		bhz	

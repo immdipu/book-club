@@ -117,7 +117,7 @@ lets-read/4a356260-976d-4b5c-a454-5d18c5874d83	Smart Sona Helps Her Mother	Let�
 50479	Far-away Stories	William John Locke		+y	
 6179	Pierre and His People: Tales of the Far North. Complete	Gilbert Parker		+ay	
 40565	A Yankee in the Far East	George Hoyt Allen		tu	4
-15540	Across India; Or, Live Boys in the Far East	Oliver Optic		ac	
+15540	Across India; Or, Live Boys in the Far East	Oliver Optic		acI	
 30039	Adventurers of the Far North: A Chronicle of the Frozen Seas	Stephen Leacock		aht	
 3159	The Hermit of Far End	Margaret Pedler			
 51344	Voyage to Far N'jurd	Kris Neville		+!x	
@@ -126,7 +126,7 @@ lets-read/4a356260-976d-4b5c-a454-5d18c5874d83	Smart Sona Helps Her Mother	Let�
 42590	Dans l'extrême Far West: Aventures d'un émigrant dans la Colombie anglaise	R. Byron Johnson	fr	aht	9
 68923	An island hell: A Soviet prison in the far north	S. A. Malʹsagov		!bhz	
 27913	The Quadroon: Adventures in the Far West	Mayne Reid		a	
-55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hz	
+55844	Military Service and Adventures in the Far East: Vol. 1 (of 2)	Daniel Henry MacKinnon		hIz	
 1409	The Soul of the Far East	Percival Lowell		q	
 47102	L'arte di far debiti	Antonio Ghislanzoni	it	u	
 3660	Out of the Triangle: A Story of the Far East	Mary E. Bamford		+h	
@@ -136,7 +136,7 @@ lets-read/4a356260-976d-4b5c-a454-5d18c5874d83	Smart Sona Helps Her Mother	Let�
 53932	Frank Reade, Jr., and his new steam man; or, the young inventor's trip to the far west	Luis Senarens		+ax	
 75697	The end of the trail: The far west from New Mexico to British Columbia	E. Alexander Powell		!ht	5
 66919	Fairy tales from far and near	Katharine Pyle		+cfvy	2
-15704	Far to seek: A romance of England and India	Maud Diver		l	
+15704	Far to seek: A romance of England and India	Maud Diver		Il	
 45061	The call of the East: a romance of far Formosa	Thurlow Fraser		+hl	
 50505	Dick Kent in the Far North	M. M. Oblinger		+a	
 35790	A Fantasy of Far Japan; Or, Summer Dream Dialogues	Kencho Suematsu		hq	
@@ -171,7 +171,7 @@ lets-read/4a356260-976d-4b5c-a454-5d18c5874d83	Smart Sona Helps Her Mother	Let�
 73709	Next year: a semi-historical account of the exploits and exploitations of the far-famed Barr Colonists, who…	Harry Pick		hu	
 72312	Far enough to touch	Stephen Bartholomew		+x	
 25059	In the Far North	Louis Becke		h	
-57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hz	
+57350	Military Service and Adventures in the Far East: Vol. 2 (of 2)	Daniel Henry MacKinnon		hIz	
 6175	Pierre and His People: Tales of the Far North. Volume 2.	Gilbert Parker		+ay	
 70084	Une année au désert: Scènes et récits du Far-West américain	Auguste Nicaise	fr	ht	
 71113	Far above rubies (Vol. 2 of 3): A novel	J. H. Riddell			
@@ -199,7 +199,7 @@ lets-read/4a356260-976d-4b5c-a454-5d18c5874d83	Smart Sona Helps Her Mother	Let�
 52867	Experiments on the Spoilage of Tomato Ketchup	A. W. Bitting		ks	
 33325	The Spoils of Poynton	Henry James			
 51840	The Spoilers	Rex Beach		+al	
-69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra			
+69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra		I	
 68649	The spoil'd child: A farce, in two acts, as performed at the Theatre Royal, Drury Lane	Isaac Bickerstaff and others		du	
 29588	The Spoilers of the Valley	Robert Watson		+	
 64359	Spoilers of the Spaceways	W. Bradford Martin		+x	
@@ -221,9 +221,9 @@ lets-read/4a356260-976d-4b5c-a454-5d18c5874d83	Smart Sona Helps Her Mother	Let�
 17107	A Bibliographical, Antiquarian and Picturesque Tour in France and Germany, Volume Two	Thomas Frognall Dibdin		ht	
 16224	A Bibliographical, Antiquarian and Picturesque Tour in France and Germany, Volume One	Thomas Frognall Dibdin		t	
 48686	Valentine and Orson: A Romantic Melo-Drame	Thomas Dibdin		dflv	
-13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hr	
+13127	Observations on the Mussulmauns of India	Mrs. Meer Hasan Ali		hIr	
 70135	The lost oases	Ahmad Muhammad Hasanayn		at	12
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 66693	Bi-sexual love; the homosexual neurosis	Wilhelm Stekel		p	
 70119	Concerning the bi-literal cypher of Francis Bacon discovered in his works	Elizabeth Wells Gallup		h	
 63077	How To Build A 20-Foot Bi-Plane Glider	Alfred Powell Morgan		!	7

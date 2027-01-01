@@ -276,7 +276,7 @@
 35777	Governor Winthrop's Return to Boston: An Interview with a Great Character	George Washington Warren		ho	
 77215	Return of the brute	Liam O'Flaherty		!	
 72018	The Pilgrim fathers of New England: a history	W. Carlos Martyn		h	
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 66359	A Journal of the Pilgrims at Plymouth; Mourt's Relation: A Relation or Journal of the English Plantation…			bh	3
 43886	Bunyan's Pilgrim's Progress: In Words of One Syllable	Samuel Phillips Day		+r	3
 3019	Pointed roofs: Pilgrimage, Volume 1	Dorothy M. Richardson		+!	
@@ -296,7 +296,7 @@
 70845	Pilgerreise zur seligen Ewigkeit	John Bunyan	de	r	11
 28294	Pilgrimage from the Alps to the Tiber: or, The influence of Romanism on trade, justice, and knowledge	J. A. Wylie		ht	
 3262	The Pilgrims of Hope and Chants for Socialists	William Morris		o	
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 3102	Their Pilgrimage	Charles Dudley Warner			17
 5964	Love's Pilgrimage: A Novel	Upton Sinclair		!	
 56221	Backwater: Pilgrimage, Volume 2	Dorothy M. Richardson		+!	

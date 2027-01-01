@@ -345,7 +345,7 @@ lets-read/62d41d26-098e-4fe6-af20-e822eab411e4	What Do Socheata and Tina Want?	L
 56207	Strive and Succeed; or, The Progress of Walter Conrad	Horatio Alger		+c	
 52097	Andy Gordon; Or, The Fortunes of A Young Janitor	Horatio Alger		+c	
 55142	Rough and Ready; Or, Life Among the New York Newsboys	Horatio Alger		+c	
-9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+c	
+9990	Brave and Bold; Or, The Fortunes of Robert Rushton	Horatio Alger		+cI	
 51792	A Debt of Honor: The Story of Gerald Lane's Success in the Far West	Horatio Alger		+	
 24013	The Telegraph Boy	Horatio Alger		+	
 10659	Three More John Silence Stories	Algernon Blackwood		ewxy	
@@ -364,7 +364,7 @@ lets-read/62d41d26-098e-4fe6-af20-e822eab411e4	What Do Socheata and Tina Want?	L
 52073	The Backwoods Boy; or, The Boyhood and Manhood of Abraham Lincoln	Horatio Alger		bc	
 53382	From Farm Boy to Senator	Horatio Alger		bch	
 55000	Mark Manning's Mission: The Story of a Shoe Factory Boy	Horatio Alger		+a	
-54016	In Search of Treasure	Horatio Alger		+a	
+54016	In Search of Treasure	Horatio Alger		+aI	
 5833	Helping Himself; Or, Grant Thornton's Ambition	Horatio Alger		+c	
 11111	Only an Irish Boy; Or, Andy Burke's Fortunes	Horatio Alger		+c	
 55947	Dean Dunham; Or, the Waterford Mystery	Horatio Alger		+ae	

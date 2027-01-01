@@ -8,6 +8,7 @@ import { join } from 'node:path';
 import { pipeline } from 'node:stream/promises';
 import { popularCount, rareFile, startOf } from '../../src/find/bookList.ts';
 import { maxWholeSize, zipAddress } from '../../src/find/getBook.ts';
+import { philosophy } from '../../src/find/philosophy.ts';
 import { topics } from '../../src/find/topics.ts';
 import { fold, keyWords, wordsOf } from '../../src/find/words.ts';
 import { downloadCovers, makeSmallCovers, namedCovers } from './covers.mjs';
@@ -115,7 +116,7 @@ function isWanted({ title, rights, type, language, subjects }) {
 function readableName(name) {
   const [last, first] = name.replace(/\s*\([^)]*\)/g, '').split(', ');
   const isTitle =
-    /^(\d|active\b|sir\b|graf\b|saint\b|jr\b|duc\b|baron|lady\b|comte|marquis|king |of )/i;
+    /^(\d|active\b|emperor\b|sir\b|graf\b|saint\b|jr\b|duc\b|baron|lady\b|comte|marquis|king |of )/i;
   return first && !isTitle.test(first) ? `${first} ${last}` : last;
 }
 
@@ -285,6 +286,19 @@ function megabytesOf(id) {
   return size >= 2e6 && size <= maxWholeSize ? Math.round(size / 1e6) : '';
 }
 
+/** In place of a title in the catalogue that is hard to recognise. The search finds the book by both. */
+const clearTitles = {
+  59: 'Discourse on the Method',
+  216: 'Tao Te Ching',
+  2017: 'Dhammapada',
+  2388: 'Bhagavad Gita',
+  7297: 'Ramanuja on the Vedanta Sutras',
+  16295: 'Shankara on the Vedanta Sutras',
+  35895: 'The Gospel of Buddha',
+  45109: 'Enchiridion',
+  72368: 'Jnana Yoga, Part II',
+};
+
 const otherNames = new Map();
 /** Names that people use, and the catalogue does not know. */
 const moreNames = {
@@ -294,7 +308,6 @@ const moreNames = {
   174: 'The Portrait of Dorian Gray',
   996: 'Don Quijote',
   1524: 'Hamlet, Prince of Denmark',
-  2388: 'Bhagavad Gita',
   2800: 'Quran',
   4507: 'As a Man Thinks',
   7178: 'In Search of Lost Time / Remembrance of Things Past',
@@ -314,7 +327,13 @@ function otherNamesOf(id, title) {
 }
 
 const catalogue = await readCatalogue();
-for (const record of catalogue) otherNames.set(record.id, record.otherNames);
+for (const record of catalogue) {
+  otherNames.set(record.id, [...record.otherNames]);
+  const clearTitle = clearTitles[record.id];
+  if (!clearTitle) continue;
+  otherNames.get(record.id).push(shortTitle(record.title));
+  record.title = clearTitle;
+}
 const books = catalogue
   .filter((record) => isWanted(record) && places.has(record.id))
   .sort((a, b) => b.downloads - a.downloads || a.id - b.id)
@@ -335,7 +354,9 @@ const ready = [...(await readTextbooks()), ...(await readPictureBooks())];
 
 // Everybody who searches downloads the popular books, so there are not many picture books among them.
 const popularPdfs = ready.slice(0, 300);
-const popularTexts = books.slice(0, popularCount - popularPdfs.length);
+const shownBooks = new Set(philosophy.flatMap(({ books }) => books));
+const isPopular = ([id], place) => place < popularCount - popularPdfs.length || shownBooks.has(id);
+const popularTexts = books.filter(isPopular);
 
 const originals = join(folder, 'covers');
 await downloadCovers(
@@ -357,7 +378,10 @@ for (const book of popularTexts) {
   if (namedCovers.has(book[0])) book[4] += '-';
 }
 const popular = [...popularTexts.slice(0, 1000), ...popularPdfs, ...popularTexts.slice(1000)];
-const rare = [...ready.slice(popularPdfs.length), ...books.slice(popularTexts.length)];
+const rare = [
+  ...ready.slice(popularPdfs.length),
+  ...books.filter((book, place) => !isPopular(book, place)),
+];
 
 /** Puts a rare book into the group of every word in its title and name, as long as there is space. */
 function groupByWords(rows) {

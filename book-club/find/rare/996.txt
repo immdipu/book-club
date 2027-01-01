@@ -32,7 +32,7 @@ lets-read/f15d6c7b-06ef-4991-80fa-5b13f0e07e76	City of Stories	Let’s Read		+A	
 25003	The Nicest Girl in the School: A Story of School Life	Angela Brazil		ch	
 243	The forged coupon, and other stories	Leo Tolstoy		y	
 50543	Short Stories for High Schools			cy	
-1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+ac	
+1330	The Story of Little Black Sambo, and The Story of Little Black Mingo	Helen Bannerman		+acI	
 27523	Masterpieces of Mystery in Four Volumes: Detective Stories			+ewy	
 25186	The Border Watch: A Story of the Great Chief's Last Stand	Joseph A. Altsheler		ah	
 3251	The Man That Corrupted Hadleyburg, and Other Stories	Mark Twain			
@@ -134,11 +134,11 @@ lets-read/f15d6c7b-06ef-4991-80fa-5b13f0e07e76	City of Stories	Let’s Read		+A	
 60794	The Story of the Typewriter, 1873-1923	Herkimer County Historical Society		hi	3
 29270	The Story of the Great War, Volume 2			!hz	12
 22320	Oldtown Fireside Stories	Harriet Beecher Stowe		+fvy	
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		Iy	
 45033	The Sea: Its Stirring Story of Adventure, Peril, & Heroism. Volume 4	Frederick Whymper		aht	10
 26306	Simon	J. Storer Clouston		+e	
 7007	The True Story of My Life: A Sketch	H. C. Andersen		b	
-2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+y	
+2518	The Hungry Stones, and Other Stories	Rabindranath Tagore		+Iy	
 5700	Love and Life: An Old Story in Eighteenth Century Costume	Charlotte M. Yonge		hl	
 41209	Venice and Its Story	Thomas Okey		h	26
 68291	Studying the short-story			y	
@@ -266,7 +266,7 @@ lets-read/f15d6c7b-06ef-4991-80fa-5b13f0e07e76	City of Stories	Let’s Read		+A	
 8913	The Portent and Other Stories	George MacDonald		xy	
 18709	The best short stories of 1921, and the yearbook of the American short story			+!y	
 3079	Original Short Stories — Volume 03	Guy de Maupassant		y	
-26621	The Story of Madras	Glyn Barlow		h	
+26621	The Story of Madras	Glyn Barlow		hI	
 42770	The Story of My Life, volumes 4-6	Augustus J. C. Hare		b	
 27343	Fireside Stories for Girls in Their Teens	Margaret W. Eggleston		+!cy	
 71464	Florentine palaces & their stories	Janet Ross		hj	7
@@ -445,7 +445,7 @@ lets-read/f15d6c7b-06ef-4991-80fa-5b13f0e07e76	City of Stories	Let’s Read		+A	
 56824	Good Form for All Occasions	Florence Howe Hall			
 29397	La terre et la lune: forme extérieure et structure interne	P. Puiseux	fr	s	7
 50522	Der Alptraum in seiner Beziehung zu gewissen Formen des mittelalterlichen Aberglaubens	Ernest Jones	de	!hp	
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 6767	Formation of the Union, 1750-1829	Albert Bushnell Hart		h	
 59250	The PanGerman Plot Unmasked: Berlin's formidable peace-trap of "the drawn war"	André Chéradame		hz	2
 75352	Das Protistenreich: eine populäre Uebersicht über das Formengebiet der niedersten Lebewesen; Mit einem…	Ernst Haeckel	de	s	9
@@ -591,5 +591,5 @@ lets-read/f15d6c7b-06ef-4991-80fa-5b13f0e07e76	City of Stories	Let’s Read		+A	
 74752	Suurten metsien salasta: Pohjoiskarjalaisia kertomuksia	Simo Eronen	fi	ay	
 50215	Musta nuoli: Kertomus Ruusujen ajalta	Robert Louis Stevenson	fi	ahz	
 71389	Älä nuolaise ennenkuin tipahtaa!: Romaani	Hilja Valtonen	fi	!	
-68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+ou	
+68640	The chutney lyrics: A collection of comic pieces in verse on Indian subjects	Robert C. Caldwell		+Iou	
 33351	Ο Γεροστάθης; ή Αναμνήσεις της παιδικής μου ηλικίας	Leon Melas	el	+	

@@ -66,7 +66,7 @@ lets-read/e7d19327-da11-46db-b3f7-13d6d2f87368	Where Did the Birds Go?	Let’s R
 38233	Birds Every Child Should Know	Neltje Blanchan		cn	
 11547	Blackfoot Lodge Tales: The Story of a Prairie People	George Bird Grinnell		+fv	
 38077	British Birds in Their Haunts	C. A. Johns		n	6
-46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!n	
+46017	Indian Birds: Being a Key to the Common Birds of the Plains of India	Douglas Dewar		+!In	
 43059	Rumanian Bird and Beast Stories Rendered into English			fv	
 30103	Birds, Illustrated by Color Photography, Vol. 1, No. 3			jn	
 3412	The Golden Chersonese and the Way Thither	Isabella L. Bird		t	
@@ -76,10 +76,10 @@ lets-read/e7d19327-da11-46db-b3f7-13d6d2f87368	Where Did the Birds Go?	Let’s R
 40055	The Natural History of Cage Birds	Johann Matthäus Bechstein		ns	4
 43341	The bird	Jules Michelet		n	9
 45443	Jack the Young Explorer: A Boy's Experiances in the Unknown Northwest	George Bird Grinnell		+ac	
-46394	Birds of the Plains	Douglas Dewar		!n	
+46394	Birds of the Plains	Douglas Dewar		!In	
 39854	Bird-Lore, March-April 1916			n	3
 9482	What Sami Sings with the Birds	Johanna Spyri		+cr	
-13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		ns	
+13117	The Nests and Eggs of Indian Birds, Volume 1	Allan Octavian Hume		Ins	
 45720	Jack, the Young Ranchman: A Boy's Adventures in the Rockies	George Bird Grinnell		+ac	
 41550	Nests and Eggs of Familiar British Birds, Second Series	H. G. Adams		ns	
 28019	Birds in the Bush	Bradford Torrey		n	
@@ -123,8 +123,8 @@ lets-read/e7d19327-da11-46db-b3f7-13d6d2f87368	Where Did the Birds Go?	Let’s R
 69403	Ornithological biography, Vol. 3 (of 5): An account of the habits of the birds of the United States of America	John James Audubon		bnt	
 11758	Baldy of Nome	Esther Birdsall Darling		!acf	
 46205	Jack Among the Indians; Or, A Boy's Summer on the Buffalo Plains	George Bird Grinnell		+ac	
-23755	Birds of the Indian Hills	Douglas Dewar		!n	
-46425	Glimpses of Indian Birds	Douglas Dewar		!n	
+23755	Birds of the Indian Hills	Douglas Dewar		!In	
+46425	Glimpses of Indian Birds	Douglas Dewar		!In	
 47569	Birds and Nature Vol. 11 No. 3 [March 1902]			no	
 51361	Birds of a Feather	Robert Silverberg		x	
 38032	Game Birds and Game Fishes of the Pacific Coast	Harry Thom Payne		n	8
@@ -167,7 +167,7 @@ lets-read/e7d19327-da11-46db-b3f7-13d6d2f87368	Where Did the Birds Go?	Let’s R
 47579	Birds and All Nature, Vol. 4, No. 4, October 1898			n	
 65222	Migration of Birds (1979)	Frederick Charles Lincoln and Steven R. Peterson		!ns	2
 7526	The Englishwoman in America	Isabella L. Bird		t	
-18237	A Bird Calendar for Northern India	Douglas Dewar		!n	
+18237	A Bird Calendar for Northern India	Douglas Dewar		!In	
 62793	Gray Lady and the Birds: Stories of the Bird Year for Home and School	Mabel Osgood Wright		cny	9
 45918	Western Bird Guide: Birds of the Rockies and West to the Pacific	Charles K. Reed		n	5
 47399	Jack the Young Cowboy: An Eastern Boy's Experiance on a Western Round-up	George Bird Grinnell		+a	
@@ -220,7 +220,7 @@ lets-read/e7d19327-da11-46db-b3f7-13d6d2f87368	Where Did the Birds Go?	Let’s R
 50890	The Birds of Lorrane	William R. Doede		+!x	
 49988	Birds and Nature, Vol. 10 No. 4 [November 1901]			no	
 48106	Birds and All Nature, Vol. 6, No. 3, October 1899			n	
-69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy	4
+69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fIvy	4
 47357	The Prairie-Bird	Charles Augustus Murray		ah	
 48606	Birds and Nature, Vol. 08, No. 5, December 1900			n	
 58586	Bird Houses, Baths and Feeding Shelters: How to Make and Where to Place Them	Edmund J. Sawyer		!n	
@@ -277,7 +277,7 @@ lets-read/e7d19327-da11-46db-b3f7-13d6d2f87368	Where Did the Birds Go?	Let’s R
 9224	Buds and Bird Voices (From "Mosses from an Old Manse")	Nathaniel Hawthorne			
 34165	Birds Illustrated by Color Photography, Vol. 3, No. 1 [January, 1898]			cn	
 33137	Descriptions of Three New Birds from the Belgian Congo	James Paul Chapin		!ns	
-69198	A bird of passage	B. M. Croker			
+69198	A bird of passage	B. M. Croker		I	
 60302	The Birds of Australia, Vol. 2 of 7	John Gould		ns	5
 67185	The Bird Boys' Aeroplane Wonder; Or, Young Aviators on a Cattle Ranch	John Luther Langworthy		ac	
 52382	Studies of birds killed in nocturnal migration	Harrison Bruce Tordoff and Robert Morrow Mengel		!ns	

@@ -143,7 +143,7 @@ lets-read/a55bf1e5-62ad-4286-b2c8-121733daae95	Exploring Kathmandu	Let’s Read	
 31311	Vocations Explained: Matrimony, Virginity, the Religious State and the Priesthood	Dennis J. Downing		r	
 40279	Les Explorateurs du Centre de l'Afrique	l'Abbé Durand	fr	ht	
 70323	Exploration of Aïr: Out of the world north of Nigeria	Angus Buchanan		at	3
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 56380	Doctor Mead's Short discourse explain'd: Being a clearer account of pestilential contagion, and preventing.			h	
 69554	The boy explorers in darkest New Guinea	Warren H. Miller		!a	
 76758	Heroic airmen and their exploits	E. Walter Walters		hz	
@@ -735,7 +735,7 @@ lets-read/a55bf1e5-62ad-4286-b2c8-121733daae95	Exploring Kathmandu	Let’s Read	
 50213	Encyclopedia of Diet: A Treatise on the Food Question, Vol. 3	Eugene Christian			
 33477	Encyclopaedia Britannica, 11th Edition, Volume 5, Appendix: Author List				
 33991	Encyclopaedia Britannica, 11th Edition, Volume 4, Appendix: Author List				
-35690	Omens and Superstitions of Southern India	Edgar Thurston		fv	
+35690	Omens and Superstitions of Southern India	Edgar Thurston		fIv	
 71924	The secrets of black arts!: A key note to witchcraft, devination [sic], omens, forwarnings, apparitions…			fhv	
 35791	Babylonian-Assyrian Birth-Omens and Their Cultural Significance	Morris Jastrow		fhr	
 77597	Signs, omens and superstitions	Astra Cielo		!	
@@ -752,7 +752,7 @@ lets-read/a55bf1e5-62ad-4286-b2c8-121733daae95	Exploring Kathmandu	Let’s Read	
 61553	Rootabaga pigeons	Carl Sandburg		+!cfy	4
 20567	The Pigeon Tale	Virginia Bennett		c	4
 11187	Four Pigeons	W. W. Jacobs		+uy	
-72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+ac	3
+72086	Gay-Neck: The story of a pigeon	Dhan Gopal Mukerji		+acI	3
 57466	Jacqueline of the Carrier Pigeons	Augusta Huiell Seaman		ach	
 9605	Chico, the story of a homing pigeon	Lucy Mansfield Blanchard Blanchard		ac	
 69707	Princess Sukey: The story of a pigeon and her human friends	Marshall Saunders		+c	

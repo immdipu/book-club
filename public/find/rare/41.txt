@@ -11,7 +11,7 @@ lets-read/1de64e60-1553-44a0-b460-2389ac4eb3c1	Satya, Watch Out!	Let’s Read		+
 40510	The Watcher, and other weird stories	Joseph Sheridan Le Fanu		ewy	
 42381	Watched by Wild Animals	Enos A. Mills		nt	
 936	The Village Watch-Tower	Kate Douglas Smith Wiggin		y	
-21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		ac	
+21035	The Adventures of a Three-Guinea Watch	Talbot Baines Reed		acI	
 50175	Bird Watching	Edmund Selous		n	
 27521	The Watchers of the Plains: A Tale of the Western Prairies	Ridgwell Cullum		+ah	
 48497	The Silent Watchers	Bennet Copplestone		hz	
@@ -79,7 +79,7 @@ lets-read/463c112e-582c-40c1-a5bd-d2b0c88f7559	Sani and Suri	Let’s Read		+A		h
 46881	Mijn verlustiging	Willem Bilderdijk	nl	+o	
 48113	De complete werken van Joost van Vondel. Vergelijking van de Verlossinge der Kindren Israels met de…	Joost van den Vondel	nl	o	
 34327	Paul Verlaine	Stefan Zweig		b	
-48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	frv	
+48248	Indernas föreställningar om verldsskapelsen Jemförda med Finnarnes	Otto Donner	sv	fIrv	
 54640	Novellen: Die zweite Liebhaberin; Verlust und Gewinn	Melchior Meyr	de		
 61039	Poésies religieuses	Paul Verlaine	fr	or	
 35881	Verloving en Huwelijk in vroeger dagen	Laurentius Knappert	nl	h	3
@@ -395,10 +395,10 @@ lets-read/463c112e-582c-40c1-a5bd-d2b0c88f7559	Sani and Suri	Let’s Read		+A		h
 26165	Lady Luck	Hugh Wiley		+u	
 40487	Happy-go-lucky	Ian Hay		lu	
 17699	The Evolution of Love	Emil Lucka		pq	
-53093	The Defence of Lucknow	T. F. Wilson		hz	
+53093	The Defence of Lucknow	T. F. Wilson		hIz	
 36297	Visual Illusions: Their Causes, Characteristics and Applications	Matthew Luckiesh		!jp	4
 17625	Artificial Light: Its Influence upon Civilization	Matthew Luckiesh		!h	3
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 1139	Fisherman's Luck and Some Other Uncertain Things	Henry Van Dyke		n	
 18019	The Luckiest Girl in the School	Angela Brazil		c	
 6288	You Never Know Your Luck; being the story of a matrimonial deserter. Complete	Gilbert Parker			
@@ -412,7 +412,7 @@ lets-read/463c112e-582c-40c1-a5bd-d2b0c88f7559	Sani and Suri	Let’s Read		+A		h
 45670	Seeteufel: Abenteuer aus meinem Leben	Felix Luckner	de	!abh	5
 4581	The Thrall of Leif the Lucky: A Story of Viking Days	Ottilie A. Liljencrantz		+ah	
 39923	The Lucky Seventh	Ralph Henry Barbour		+c	
-47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhz	
+47814	A Diary Kept by Mrs. R. C. Germon, at Lucknow, Between the Months of May and December, 1857	Maria Germon		bhIz	
 17291	The Luck of Thirteen: Wanderings and Flight through Montenegro and Serbia	Jan Gordon and Cora Gordon		t	
 74903	Greasy luck: A whaling sketch book	Gordon Grant		!hj	13
 52480	Country Luck	John Habberton			

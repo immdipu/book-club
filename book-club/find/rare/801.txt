@@ -72,7 +72,7 @@ lets-read/6a297bbc-c87e-4643-84ee-494948787fcb	The Animals Meeting	Let’s Read	
 53764	The Tower Menagerie: comprising the natural history of the animals contained in that establishment; with…	Edward Turner Bennett		hns	6
 59475	Wild Animals of North America	Edward William Nelson		!ns	14
 47907	Mr. Punch's "Animal Land"	Edward Tennyson Reed		ju	4
-10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		n	
+10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		In	
 52134	Ants and Some Other Insects: An Inquiry Into the Psychic Powers of These Animals	Auguste Forel		ps	
 65720	The Place of Animals in Human Thought	Evelyn Lilian Hazeldine Carrington Martinengo-Cesaresco		fhq	9
 24263	A Hundred Anecdotes of Animals	Percy J. Billinghurst		cy	6
@@ -197,7 +197,7 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 16516	Walker's Appeal, with a Brief Sketch of His Life	David Walker and Henry Highland Garnet		bh	
 41478	Memory: How to Develop, Train, and Use It	William Walker Atkinson		p	
 43558	The Sandman's Hour: Stories for Bedtime	Abbie Phillips Walker		+cy	
-13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		r	
+13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		Ir	
 49125	Stories from Dickens	J. Walker McSpadden and Charles Dickens		+!cy	
 41892	Dynamic Thought; Or, The Law of Vibrant Energy	William Walker Atkinson		qr	
 41358	Practical Mind-Reading	William Walker Atkinson		p	
@@ -211,7 +211,7 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 60749	A Thousand-Mile Walk to the Gulf	John Muir		nt	
 51038	Of Ghostes and Spirites, Walking by Night	Ludwig Lavater		hqr	
 47578	Country Rambles, and Manchester Walks and Wild Flowers	Leo H. Grindon		nt	4
-13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		qr	
+13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		Iqr	
 41519	Thought-Culture; Or, Practical Mental Training	William Walker Atkinson		p	
 45113	Nuggets of the New Thought: Several Things That Have Helped People	William Walker Atkinson		pq	
 56398	Practical Training for Running, Walking, Rowing, Wrestling, Boxing, Jumping, and All Kinds of Athletic Feats	Ed. James			3
@@ -220,7 +220,7 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 44029	Mind and Body; or, Mental States and Physical Conditions	William Walker Atkinson		p	
 43265	Under Wolfe's Flag; or, The Fight for the Canadas	Rowland Walker		ah	
 49616	Lady Hollyhock and Her Friends: A Book of Nature Dolls and Others	Margaret Coulson Walker		cn	3
-13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		qr	
+13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		Iqr	
 43186	Walking Shadows: Sea Tales and Others	Alfred Noyes		!hy	
 35409	Beauty: Illustrated Chiefly by an Analysis and Classification of Beauty in Woman	Alexander Walker		pq	
 49548	Walks near Edinburgh	Margaret Warrender		ht	
@@ -238,7 +238,7 @@ lets-read/19885981-eed4-4d4d-9cdb-b7568c32bc21	Walking Together	Let’s Read		+A
 44348	Dastral of the Flying Corps	Rowland Walker		ah	
 30556	Sleep Walking and Moon Walking: A Medico-Literary Study	J. Sadger		p	
 46035	A Spring Walk in Provence	Archibald Marshall		t	2
-13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		qr	
+13143	Mystic Christianity; Or, The Inner Teachings of the Master	William Walker Atkinson		Iqr	
 3151	The City of Domes : a walk with an architect about the courts and palaces of the Panama-Pacific International…	John D. Barry		hj	
 47108	Deserts: Geology and Resources	A. S. Walker		s	6
 37967	More Portmanteau Plays	Stuart Walker		+!d	
@@ -431,7 +431,7 @@ lets-read/9bd7d7dd-a5ac-4d2a-8e6e-bc764e566bbe	The Best Book	Let’s Read		+A		h
 25661	Duffels	Edward Eggleston		y	
 28728	Bert Wilson on the Gridiron	J. W. Duffield			
 20219	The Lion's Brood	Duffield Osborne		h	
-76355	The story of Dr. Duff	A. L. O. E.		br	
+76355	The story of Dr. Duff	A. L. O. E.		bIr	
 17603	Bert Wilson in the Rockies	J. W. Duffield		ac	
 62000	Radio Boys in the Secret Service; Or, Cast Away on an Iceberg	J. W. Duffield		+ac	
 68130	A handbook of library appliances	James Duff Brown			

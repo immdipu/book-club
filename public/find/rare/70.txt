@@ -228,7 +228,7 @@ lets-read/76cf0ce0-2851-407c-8020-1ec599127c9b	The Tale of a Piper	Let’s Read	
 58546	Christmas Candles: Plays for Boys and Girls	Elsie Hobart Carter		+cd	3
 12609	Back to the Woods: The Story of a Fall from Grace	George V. Hobart		+u	
 19668	Skiddoo!	George V. Hobart		uy	
-70300	Legendary & romantic tales of Indian history	Hobart Caunter		fhv	
+70300	Legendary & romantic tales of Indian history	Hobart Caunter		fhIv	
 12607	You Can Search Me	George V. Hobart		u	
 12608	Get Next!	George V. Hobart		uy	
 68504	Down the line with John Henry	George V. Hobart		+uy	

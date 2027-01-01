@@ -22,7 +22,7 @@ lets-read/a00a9867-52a5-4584-b127-0c2d170f7a48	Ant and Bread	Let’s Read		+A		h
 26695	Make or Break; or, The Rich Man's Daughter	Oliver Optic		+	
 2666	The Poet at the Breakfast-Table	Oliver Wendell Holmes			
 47808	Dog Breaking	W. N. Hutchinson			8
-13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		r	
+13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		Ir	
 15411	A voyage to the South Sea: Undertaken by command of His Majesty for the purpose of conveying the bread-fruit…	William Bligh		bhtz	
 2665	The Professor at the Breakfast-Table	Oliver Wendell Holmes		u	
 3093	The Eve of the Revolution; A Chronicle of the Breach with England	Carl L. Becker		bh	
@@ -258,7 +258,7 @@ lets-read/2ffd1b8b-859f-469d-a119-7f585a8fe940	What Did Zizo See?	Let’s Read		
 66980	L'Arc-en-Ciel	Henri Deberly	fr	o	
 70299	L'impudente	Henri Deberly	fr		
 71093	Le supplice de Phèdre: roman	Henri Deberly	fr		
-13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		qr	
+13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		Iqr	
 42799	The Gay Gnani of Gingalee; or, Discords of Devolution	Florence Huntley		u	
 20060	Gevleugelde Daden: Avonturen der Eerste Hollandsche Luchtschippers	Herman Heijermans	nl	au	
 16937	Critical Miscellanies (Vol 2 of 3), Essay 1: Vauvenargues	John Morley		q	

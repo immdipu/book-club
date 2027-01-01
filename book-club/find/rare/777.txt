@@ -104,7 +104,7 @@
 1561	Pagan and Christian Creeds: Their Origin and Meaning	Edward Carpenter		fhqrv	
 31278	The History of Freedom, and Other Essays	John Emerich Edward Dalberg Acton Acton		hq	
 27231	The Riflemen of the Miami	Edward Sylvester Ellis		ah	
-48996	India and Tibet	Francis Edward Younghusband		h	5
+48996	India and Tibet	Francis Edward Younghusband		hI	5
 51442	A Beginner's Psychology	Edward Bradford Titchener		p	
 38302	The Lonely Ones	Edward W. Ludwig		+!x	
 70565	A thousand miles up the Nile	Amelia B. Edwards		ht	2
@@ -164,7 +164,7 @@
 1770	King Edward III			dh	
 40276	Stories of Invention, Told by Inventors and their Friends	Edward Everett Hale		ch	
 10058	The Divine Office: A Study of the Roman Breviary	Edward J. Quigley		hr	
-27886	India and the Indians	Edward Fenton Elwin		hr	
+27886	India and the Indians	Edward Fenton Elwin		hIr	
 40638	A History of Wood-Engraving	George Edward Woodberry		hj	23
 23771	The Hoosier School-boy	Edward Eggleston		c	
 18492	Star Surgeon	Alan Edward Nourse		!x	
@@ -197,7 +197,7 @@
 45705	The Life of Rossini	H. Sutherland Edwards		bj	
 13115	Anahuac : or, Mexico and the Mexicans, Ancient and Modern	Edward B. Tylor		ht	7
 49488	The History of the 2nd Dragoons: "Royal Scots Greys"	Edward Almack		hz	4
-39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		t	8
+39642	Kashmir, described by Sir Francis Younghusband, painted by Major E. Molyneux	Francis Edward Younghusband		It	8
 52237	His Most Gracious Majesty King Edward VII	Marie Belloc Lowndes		bh	5
 47068	The Growth of the English Constitution from the Earliest Times	Edward A. Freeman		h	
 46227	The Life and Times of Col. Daniel Boone, Hunter, Soldier, and Pioneer	Edward Sylvester Ellis		bh	
@@ -209,7 +209,7 @@
 42578	Private Letters of Edward Gibbon (1753-1794) Volume 1 (of 2)	Edward Gibbon		bh	
 46722	Giovanni Boccaccio, a Biographical Study	Edward Hutton		!b	4
 50181	Adventures of a Soldier, Written by Himself	Edward Costello		bhz	
-47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hz	3
+47611	The Relief of Chitral	G. J. Younghusband and Francis Edward Younghusband		hIz	3
 42822	Semiramis: A Tale of Battle and of Love	Edward Peple		ah	
 49856	The post-girl	Edward Charles Booth		l	
 50401	The Choice Humorous Works, Ludicrous Adventures, Bons Mots, Puns, and Hoaxes of Theodore Hook	Theodore Edward Hook		buy	
@@ -258,7 +258,7 @@
 41345	Windsor Castle	Edward Thomas		hj	3
 39882	The Beginners of a Nation	Edward Eggleston		h	4
 39015	Ophiolatreia	Edward Sellon		fhv	
-62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		h	
+62798	The Bombay City Police: A Historical Sketch, 1672-1916	S. M. Edwardes		hI	
 10008	The Mystery	Stewart Edward White and Samuel Hopkins Adams		+!ae	2
 26036	The Sylvan Cabin: A Centenary Ode on the Birth of Lincoln, and Other Verse	Edward Smyth Jones		!o	
 7630	Devereux — Complete	Edward Bulwer Lytton Lytton			
@@ -269,7 +269,7 @@
 12483	Reminiscences of Scottish Life & Character	Edward Bannerman Ramsay		bhu	
 55918	Oxford	Edward Thomas		ht	14
 54335	The Women of Mormondom	Edward W. Tullidge		bh	
-14499	The Religions of India	Edward Washburn Hopkins		hr	
+14499	The Religions of India	Edward Washburn Hopkins		hIr	
 46431	St. Bernard's: The Romance of a Medical Student	Edward Berdoe			
 38223	The History of Mendelssohn's Oratorio 'Elijah'	F. G. Edwards		hj	
 18827	The Poetical Works of Edward Young, Volume 2	Edward Young		o	
@@ -290,7 +290,7 @@
 25927	The Christmas Story from David Harum	Edward Noyes Westcott		+	
 38860	Comrade Yetta	Albert Edwards		+	
 60858	Bookplates	Edward Almack		j	14
-10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		n	
+10962	Concerning Animals and Other Matters	Edward Hamilton Aitken		In	
 40792	Behind the Scenes in Warring Germany	Edward Lyell Fox		hz	3
 57097	The Icknield Way	Edward Thomas		ht	13
 45899	Studies of Travel: Italy	Edward A. Freeman		hjt	
@@ -310,7 +310,7 @@
 35160	From Crow-Scaring to Westminster: An Autobiography	George Edwards		bh	
 31055	Twenty-five years in the Black Belt	William James Edwards		bh	
 2734	Gwaith Twm o'r Nant	Thomas Edwards	cy	o	2
-10071	By-Ways of Bombay	S. M. Edwardes		t	
+10071	By-Ways of Bombay	S. M. Edwardes		It	
 32968	The Expositor's Bible: The Epistle to the Hebrews	Thomas Charles Edwards		r	
 67564	Jerry Todd and the Talking Frog	Leo Edwards		+acu	
 68929	Beautiful but poor	Julia Edwards		+	

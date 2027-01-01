@@ -29,7 +29,7 @@ lets-read/7592082b-c575-4ad5-8611-841f8fae353a	Water Waste Village	Let’s Read	
 18884	Ducks at a Distance: A Waterfowl Identification Guide	Bob Hines		!n	
 48134	Electric Transmission of Water Power	Alton D. Adams			10
 24053	The Little Lame Prince	Margaret Waters and Dinah Maria Mulock Craik		cf	
-40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		h	
+40140	On the Face of the Waters: A Tale of the Mutiny	Flora Annie Webster Steel		hI	
 12445	The Water-Witch; Or, the Skimmer of the Seas: A Tale	James Fenimore Cooper		ah	
 43483	Cruise of the "Alert": Four years in Patagonian, Polynesian, and Mascarene waters (1878-82)	R. W. Coppinger		nt	
 930	The Cook's Decameron	W. G. Waters		ku	
@@ -307,7 +307,7 @@ lets-read/7592082b-c575-4ad5-8611-841f8fae353a	Water Waste Village	Let’s Read	
 39248	Nuova; or, The New Bee	Vernon L. Kellogg		+!cfx	3
 21489	The secret of the island	Jules Verne		ax	5
 13371	Folkungaträdet	Verner von Heidenstam	sv	fhv	
-14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ah	
+14810	La maison à vapeur: Voyage à travers l'Inde septentrionale	Jules Verne	fr	ahI	
 15627	Verner's Pride	Henry Wood		+	
 11205	20.000 Mijlen onder Zee: Oostelijk Halfrond	Jules Verne	nl	ax	8
 44565	Die Freigabe der Vernichtung lebensunwerten Lebens	Karl Binding and Alfred Hoche	de	q	
@@ -370,7 +370,7 @@ lets-read/7592082b-c575-4ad5-8611-841f8fae353a	Water Waste Village	Let’s Read	
 60227	Three Sailor Boys; or, Adrift in the Pacific	Verney Lovett Cameron		+a	
 74416	Proteus: or, The future of intelligence	Vernon Lee		q	
 8175	Kéraban-Le-Têtu, Volume II	Jules Verne	fr	a	
-38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	a	9
+38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	aI	9
 34252	Vanitas: Polite Stories	Vernon Lee		y	
 30374	Futurist Stories	Margery Verner Reed		+y	
 52054	Kahden vuoden loma-aika	Jules Verne	fi	ac	
@@ -392,7 +392,7 @@ lets-read/7592082b-c575-4ad5-8611-841f8fae353a	Water Waste Village	Let’s Read	
 26823	Michel Strogoff: Pièce à grand spectacle en 5 actes et 16 tableaux	Adolphe d' Ennery and Jules Verne	fr	+ad	
 17914	Mistress Branican	Jules Verne	fr	a	
 53906	Pyhän Birgitan vaellus	Verner von Heidenstam	fi	h	
-33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ah	9
+33075	Het Stoomhuis: De IJzeren Reus (1/2)	Jules Verne	nl	ahI	9
 64950	Ihmissyöjäin vankina: Seikkailuja Afrikan aarniometsissä	Verney Lovett Cameron	fi	a	
 6945	Marguerite Verne; Or, Scenes from Canadian Life	Rebecca Agatha Armour			
 67887	A lángban álló szigettenger	Jules Verne	hu	ah	15
@@ -500,7 +500,7 @@ lets-read/7592082b-c575-4ad5-8611-841f8fae353a	Water Waste Village	Let’s Read	
 70086	Sketch of the Reformation in England	John J. Blunt		h	
 42215	A Pilgrimage to Nejd, the Cradle of the Arab Race. Vol. 1 [of 2]	Anne Blunt		ht	
 42217	A Pilgrimage to Nejd, the Cradle of the Arab Race. Vol. 2 [of 2]	Anne Blunt		ht	
-49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bh	
+49177	India under Ripon: A Private Diary	Wilfrid Scawen Blunt		bhI	
 371	Literary Blunders: A Chapter in the "History of Human Error"	Henry B. Wheatley		u	
 28069	Alice in Blunderland: An Iridescent Dream	John Kendrick Bangs		ux	
 54367	A Blundering Boy: A Humorous Story	Bruce Weston Munro		cu	
@@ -523,9 +523,9 @@ lets-read/7592082b-c575-4ad5-8611-841f8fae353a	Water Waste Village	Let’s Read	
 6709	A Strange Manuscript Found in a Copper Cylinder	James De Mille		a	
 40254	Bert Wilson's Twin Cylinder Racer	J. W. Duffield		a	
 60248	The Messiah of the Cylinder	V. R. Emanuel		+!x	
-49329	Young India	Lala Lajpat Rai		h	2
-41819	The Political Future of India	Lala Lajpat Rai		h	
-39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		h	
+49329	Young India	Lala Lajpat Rai		hI	2
+41819	The Political Future of India	Lala Lajpat Rai		hI	
+39874	An Open Letter to the Right Honorable David Lloyd George	Lala Lajpat Rai		hI	
 53917	Disraeli: A Study in Personality and Ideas	Walter Sichel		bh	
 38754	Was heißt: sich im Denken orientieren?	Immanuel Kant	de	q	
 52725	Harck Olufs aus der Insul Amron im Stifte Ripen in Jütland, gebürtig, sonderbare Avanturen, so sich mit ihm…	Otto Riese and Hark Oluf	de	abh	

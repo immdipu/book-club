@@ -136,13 +136,13 @@ lets-read/64878697-ca31-42a5-87e7-6d2331ad7c54	Breaking News!	Let’s Read		+A		
 71754	Narrative of travels and discoveries in Northern and Central Africa, in the years 1822, 1823, and 1824	Dixon Denham and others		ht	14
 54088	Narrative of a Voyage to Hudson's Bay in His Majesty's Ship Rosamond	Edward Chappell		ht	
 48484	Narrative and Lyric Poems (Second Series) for Use in the Lower School			co	
-10856	A Narrative of the Siege of Delhi	Charles John Griffiths		bhz	
+10856	A Narrative of the Siege of Delhi	Charles John Griffiths		bhIz	
 15911	Narrative of a Voyage to the Northwest Coast of America in the years 1811, 1812, 1813, and 1814 or the First…	Gabriel Franchère		aht	
 22100	Slavery and four years of war: a political history of slavery in the United States, together with a narrative…	Joseph Warren Keifer		bh	
 76274	The wilds of Patagonia: a narrative of the Swedish expedition to Patagonia, Tierra del Fuego and the Falkland…	Carl Skottsberg		!ant	12
 70728	Tafilet: the narrative of a journey of exploration in the Atlas mountains and the oases of the north-west…	Walter Harris		ht	7
 76192	Land and peoples of the Kasai: Being a narrative of a two years' journey among the cannibals of the equatorial…	M. W. Hilton-Simpson		t	4
-27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		aht	
+27113	Narrative of a Voyage to India; of a Shipwreck on board the Lady Castlereagh; and a Description of New South…	W. B. Cramp		ahIt	
 18506	To The Gold Coast for Gold: A Personal Narrative. Vol. II	Richard Francis Burton and Verney Lovett Cameron		ht	
 49911	My adventures during the late war: A narrative of shipwreck, captivity, escapes from French prisons, and sea…	Donat Henchy O'Brien		abhz	
 56306	Living the Radiant Life: A Personal Narrative	George Wharton James		br	
@@ -181,7 +181,7 @@ lets-read/64878697-ca31-42a5-87e7-6d2331ad7c54	Breaking News!	Let’s Read		+A		
 71422	The pioneer West: Narratives of the westward march of empire			h	
 28529	An Impartial Narrative of the Most Important Engagements Which Took Place Between His Majesty's Forces and the…	John Jones		hz	
 46369	Torrey's Narrative; or, The Life and Adventures of William Torrey	William Torrey		abht	
-36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		nt	3
+36545	In the Andamans and Nicobars: The Narrative of a Cruise in the Schooner "Terrapin"	C. Boden Kloss		Int	3
 39917	Narrative of an Expedition to the Shores of the Arctic Sea in 1846 and 1847	John Rae		aht	
 50484	The First Days of Man, as Narrated Quite Simply for Young Readers	Frederic Arnold Kummer		c	
 10024	Beneath the Banner: Being Narratives of Noble Lives and Brave Deeds	F. J. Cross		b	
@@ -190,7 +190,7 @@ lets-read/64878697-ca31-42a5-87e7-6d2331ad7c54	Breaking News!	Let’s Read		+A		
 44408	Narrative of the Operations of a Detachment in an Expedition to Candy, in the Island of Ceylon, in the Year…	Arthur Johnston		hz	
 39684	Albania: A narrative of recent travel	E. F. Knight		t	
 34634	A Narrative of the Death of Captain James Cook	David Samwell		h	
-45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhz	
+45531	Narrative of the Life and Travels of Serjeant B——	Robert Butler		bhIz	
 50137	Narrative of the Battle of Cowan's Ford, February 1st, 1781	Robert Henry and David Vance		hz	
 52991	Waterloo Days: The narrative of an Englishwoman resident at Brussels in June 1815	Charlotte A. Eaton		bhz	
 42368	Narrative of the Suffering & Defeat of the North-Western Army, Under General Winchester	William Atherton		hz	
@@ -253,7 +253,7 @@ lets-read/64878697-ca31-42a5-87e7-6d2331ad7c54	Breaking News!	Let’s Read		+A		
 73843	A voice from Harper's Ferry; a narrative of events at Harper's Ferry: with incidents prior and subsequent to…	Osborne P. Anderson		bhz	
 74728	History of the World War, Volume 4 (of 7): An authentic narrative of the world's greatest war	Francis A. March and Richard J. Beamish		hz	3
 68583	Elastic and non-elastic narrow fabrics: and a chapter on narrow fabrics made on knitting machines	Samuel Brown		h	3
-74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ah	
+74298	In furthest Ind: The narrative of Mr Edward Carlyon of the honourable East India Company's service	Sydney C. Grier		ahI	
 30873	His Lordship's Leopard: A Truthful Narration of Some Impossible Facts	David Dwight Wells		u	
 43909	Sometub's cruise on the C. & O. canal: The narrative of a motorboat vacation in the heart of Maryland	John Pryor Cowan		!ht	
 63579	A Narrative of the Life and Travels of Mrs. Nancy Prince	Nancy Prince		bht	
@@ -284,7 +284,7 @@ lets-read/64878697-ca31-42a5-87e7-6d2331ad7c54	Breaking News!	Let’s Read		+A		
 20005	A Narrative of the Life of Rev. Noah Davis, A Colored Man	Noah Davis		bhr	
 36476	Riches of grace: A compilation of experiences in the Christian life; a narration of trials and victories along…	E. E. Byrum		r	
 76647	Thrilling incidents of the Indian war of 1862: being a personal narrative of the outrages and horrors…	L. Eastlick		+bhz	
-28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ah	
+28388	The wreck on the Andamans: being a narrative of the very remarkable preservation and ultimate deliverance, of…	Joseph Darvall		ahI	
 70425	Narrative of the Fenian invasion of Canada	Alexander Somerville		h	
 61676	American life: a narrative of two years' city and country residence in the United States	Mrs. Felton		t	
 71758	A brief and remarkable narrative of the life and extreme sufferings of Barnabas Downs, Jun.: Who was among the…	Barnabas Downs		abh	
@@ -362,7 +362,7 @@ lets-read/64878697-ca31-42a5-87e7-6d2331ad7c54	Breaking News!	Let’s Read		+A		
 74880	The story of Aaron (so named) the son of Ben Ali: Told by his friends and acquaintances	Joel Chandler Harris		+cfv	2
 75677	Told by an idiot	Rose Macaulay		!	
 1993	Told After Supper	Jerome K. Jerome		fuvwy	
-5315	Told in the East	Talbot Mundy		+h	
+5315	Told in the East	Talbot Mundy		+hI	
 55622	Red Wagon Stories; or, Tales Told Under the Tent	Wells Hawks		+ay	
 9204	The Prophetic Pictures (From "Twice Told Tales")	Nathaniel Hawthorne		y	
 60804	Daddy Jake the Runaway, and Short Stories Told after Dark	Joel Chandler Harris		+chy	2

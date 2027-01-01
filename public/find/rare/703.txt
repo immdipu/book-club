@@ -472,7 +472,7 @@ lets-read/d99fa760-2764-42c1-9041-2ed44f035e6e	Nita’s Beautiful Bag	Let’s Re
 72487	Syvyydestä: Sanoja murheellisille	Charles Kingsley	fi	r	
 60784	Sanomalehtimiehen seikkailuja: Ranskalainen kertomus	J. Jacquin	fi	e	
 60648	Unohtumattomia sanoja	Paul Heyse	fi		
-38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	a	9
+38449	Het Stoomhuis: De Waanzinnige der Nerbudda (2/2)	Jules Verne	nl	aI	9
 13199	The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 469, January 1, 1831			btu	
 42510	Ιστορία της Αλώσεως του Βυζαντίου υπό των Φράγκων και της αυτόθι εξουσίας αυτών	Epameinondas I. Stamatiades	el	+hz	
 36095	Ο Αυτοκράτωρ Ηράκλειος	Paulos Karolides	el	hz	

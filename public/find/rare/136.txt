@@ -57,7 +57,7 @@ lets-read/602fff05-c1e6-4534-919c-49b8c65f29a2	The Mystery of the Disappearing L
 44852	Yorkshire Battles	Edward Lamplough		hz	
 5702	Masters of the Guild	Louise Lamprey		h	
 9195	The Slave of the Lamp	Henry Seton Merriman			
-13763	The Lamp in the Desert	Ethel M. Dell		+l	
+13763	The Lamp in the Desert	Ethel M. Dell		+Il	
 54787	Il lampionaio	Maria S. Cummins	it		
 36296	The Childhood of Rome	Louise Lamprey		+h	
 38463	A Selection from the Works of Frederick Locker	Frederick Locker-Lampson		+o	
@@ -69,7 +69,7 @@ lets-read/602fff05-c1e6-4534-919c-49b8c65f29a2	The Mystery of the Disappearing L
 73174	Old lamps for new	E. V. Lucas			
 29111	What the Blackbird said	Hannah Jane Locker-Lampson		c	
 71257	The Alo Man: Stories from the Congo	Mara L. Pratt-Chadwick and Louise Lamprey		+cy	5
-38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahl	
+38306	A Galahad of the Creeks; The Widow Lamport	S. Levett Yeats		ahIl	
 69137	The unlit lamp	Radclyffe Hall		+	
 70237	The unlit lamp: A study in inter-actions	Elisabeth Sanxay Holding		+l	
 17236	Antiquités d'Herculanum, Tome VI. Lampes et candélabres	Tommaso Piroli	fr	hj	2

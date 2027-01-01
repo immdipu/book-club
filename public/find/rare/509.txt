@@ -83,7 +83,7 @@ lets-read/932076a4-cd25-4ade-8cef-595c8f6bd53b	Mango Lick!	Let’s Read		+A		htt
 40932	Washington's Road (Nemacolin's path) the First Chapter of the Old French War	Archer Butler Hulbert		hz	2
 5542	A Thorny Path — Complete	Georg Ebers		h	
 449	Pathology of Lying, Accusation, and Swindling: A Study in Forensic Psychology	William Healy and Mary Tenney Healy		!p	
-40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hu	
+40162	The Humour and Pathos of Anglo-Indian Life	J. E. Mayer		hIu	
 59038	The Path, Vol. I.—1886-'7.			qr	
 14599	Light on the Path and Through the Gates of Gold	Mabel Collins		qr	
 42504	The Campers Out; Or, The Right Path and the Wrong	Edward Sylvester Ellis		ac	
@@ -113,7 +113,7 @@ lets-read/932076a4-cd25-4ade-8cef-595c8f6bd53b	Mango Lick!	Let’s Read		+A		htt
 49474	Pedal and Path: Across the Continent Awheel and Afoot	George B. Thayer		ht	3
 71116	Practical pathology	Aldred Scott Warthin			6
 42012	Paths of Judgement	Anne Douglas Sedgwick			
-5102	The Path of a Star	Sara Jeannette Duncan			
+5102	The Path of a Star	Sara Jeannette Duncan		I	
 41179	Portage Paths: The Keys of the Continent	Archer Butler Hulbert		h	2
 45971	Parallel Paths: A Study in Biology, Ethics, and Art	T. W. Rolleston		jqs	
 18418	A Crooked Path: A Novel	Mrs. Alexander		+	
@@ -159,7 +159,7 @@ lets-read/932076a4-cd25-4ade-8cef-595c8f6bd53b	Mango Lick!	Let’s Read		+A		htt
 36876	Helena's Path	Anthony Hope		lu	
 5541	A Thorny Path — Volume 12	Georg Ebers		h	
 5538	A Thorny Path — Volume 09	Georg Ebers		h	
-24535	The Path to Honour	Sydney C. Grier		hl	
+24535	The Path to Honour	Sydney C. Grier		hIl	
 5534	A Thorny Path — Volume 05	Georg Ebers		h	
 5535	A Thorny Path — Volume 06	Georg Ebers		h	
 5531	A Thorny Path — Volume 02	Georg Ebers		h	

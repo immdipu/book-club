@@ -21,8 +21,8 @@
 77552	Famous old receipts used a hundred years and more in the kitchens of the North and the South, contributed by…				
 65479	An Authentick Account of the Measures and Precautions Used at Venice			h	
 60545	The Used People Lot	Irving E. Fang		+!uxy	
-54652	History of Gujarát	James M. Campbell		h	
-56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fv	
+54652	History of Gujarát	James M. Campbell		hI	
+56144	Folk Lore Notes. Vol. I—Gujarat	A. M. T. Jackson		fIv	
 41669	Home-made Toys for Girls and Boys	A. Neely Hall		c	6
 42278	Toy-Making at Home: How to Make a Hundred Toys from Odds and Ends	Morley Adams		c	
 41268	Manual Training Toys for the Boy's Workshop	Harris W. Moore		+c	

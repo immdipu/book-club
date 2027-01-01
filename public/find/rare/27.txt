@@ -53,7 +53,7 @@ lets-read/43918166-794a-48fb-9a0d-2566d895d7c1	A Walk Among Trees	Let’s Read		
 55142	Rough and Ready; Or, Life Among the New York Newsboys	Horatio Alger		+c	
 53746	Among the Head-Hunters of Formosa	Janet B. Montgomery McGovern		h	6
 68059	The man among the monkeys; or, Ninety days in apeland	Léon Gozlan		a	3
-32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hr	3
+32231	Among the Wild Tribes of the Afghan Frontier	T. L. Pennell		hIr	3
 1363	Tom Swift Among the Fire Fighters; Or, Battling with Flames from the Air	Victor Appleton		+acx	
 18104	Among Famous Books	John Kelman			
 77853	The Yangtze Valley and beyond: an account of journeys in China, chiefly in the province of Sze Chuan and among…	Isabella L. Bird			23
@@ -61,7 +61,7 @@ lets-read/43918166-794a-48fb-9a0d-2566d895d7c1	A Walk Among Trees	Let’s Read		
 7084	A Girl Among the Anarchists	Isabel Meredith		bh	
 38954	Eye Spy: Afield with Nature Among Flowers and Animate Things	W. Hamilton Gibson		n	3
 27981	The Plant Hunters: Adventures Among the Himalaya Mountains	Mayne Reid		a	
-70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bh	
+70301	My leper friends: An account of personal work among lepers, and of their daily life in India	Alice M. Hayes		bhI	
 7346	Among Malay Pirates : a Tale of Adventure and Peril	G. A. Henty		ah	
 46205	Jack Among the Indians; Or, A Boy's Summer on the Buffalo Plains	George Bird Grinnell		+ac	
 8509	Among My Books. Second Series	James Russell Lowell			
@@ -115,7 +115,7 @@ lets-read/43918166-794a-48fb-9a0d-2566d895d7c1	A Walk Among Trees	Let’s Read		
 8411	Forest and Frontiers; Or, Adventures Among the Indians			aht	
 32240	The Boy Scouts in the Blue Ridge; Or, Marooned Among the Moonshiners	Herbert Carter		ac	
 69560	Leisure hours among the gems	Augustus C. Hamlin		js	
-69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fvy	4
+69647	Indian tales of the great ones among men, women, and bird-people	Cornelia Sorabji		+fIvy	4
 54974	Tour of the American Lakes, and Among the Indians of the North-West Territory, in 1830, Volume 1 (of 2)	Calvin Colton		ht	
 72101	The white Indian boy: The story of Uncle Nick among the Shoshones	Elijah Nicholas Wilson		+!abh	43
 37471	Mind Amongst the Spindles. A Miscellany, Wholly Composed by the Factory Girls				
@@ -191,7 +191,7 @@ lets-read/43918166-794a-48fb-9a0d-2566d895d7c1	A Walk Among Trees	Let’s Read		
 36534	Blanco y Colorado: Old Days among the Gauchos of Uruguay	William C. Tetley		ht	
 9444	Samantha among the Brethren — Volume 2	Marietta Holley		+u	
 63216	The West Indies: Being a Description of the Islands, Progress of Christianity, Education, and Liberty Among…	Nancy Prince		h	
-66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+ae	
+66485	Nick Carter Stories No. 134, April 3, 1915; The Secret of Shangore; Or, Nick Carter Among the Spearmen	Nicholas Carter		+aeI	
 9447	Samantha among the Brethren — Volume 5	Marietta Holley		+u	2
 65290	Among the Lindens	Evelyn Raymond		+	
 19930	The Boy Ranchers Among the Indians; Or, Trailing the Yaquis	Willard F. Baker		+ac	
@@ -287,8 +287,8 @@ lets-read/2f85e622-53c5-46dc-973d-9f1ad4d773e5	Drivers in a Hurry	Let’s Read		
 71817	Mistä ihmiset elävät: ynnä muita kertomuksia	Lev Lvovich Tolstoy	fi	y	
 49702	Uusi katakombi ja muita kertoelmia	Arthur Conan Doyle	fi	aeyz	
 74574	Hämähäkki ja muita kertomuksia	Maila Talvio	fi		
-59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!y	
-75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fvy	
+59389	Ahnaat paadet ynnä muita kertomuksia	Rabindranath Tagore	fi	!Iy	
+75241	Kuninkaallinen lootus: Ynnä muita intialaisia satuja		fi	fIvy	
 65986	Musta villakoira, ja muita jutelmia	F. Anstey	fi	lu	
 71366	Sadun satu: ynnä muita satuja	Selma Lagerlöf	fi	y	
 74685	Kaunis päivä: ynnä muita kertomuksia	Herman Bang	fi	y	

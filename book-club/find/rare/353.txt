@@ -217,7 +217,7 @@ lets-read/7a687d29-3b96-46d5-863c-3870cda44219	Dry Quickly, Frangipani Flowers!	
 22581	The Child-Voice in Singing	Francis E. Howard		j	
 48778	The Sea Fairies	L. Frank Baum		+cx	7
 43238	Princes and Poisoners: Studies of the Court of Louis XIV	Frantz Funck-Brentano		h	
-48996	India and Tibet	Francis Edward Younghusband		h	5
+48996	India and Tibet	Francis Edward Younghusband		hI	5
 14681	The art of travel: or, Shifts and contrivances available in wild countries	Francis Galton		at	4
 37795	The World's Best Books : A Key to the Treasures of Literature	Frank Parsons			
 47950	Main Currents in Nineteenth Century Literature - 5. The Romantic School in France	Georg Brandes		h	
@@ -256,7 +256,7 @@ lets-read/7a687d29-3b96-46d5-863c-3870cda44219	Dry Quickly, Frangipani Flowers!	
 46524	The pleasant historie of the conquest of the VVeast India, now called new Spayne	Francisco López de Gómara		hz	7
 41433	Robert Kimberly	Frank H. Spearman		+	
 2311	Travels through France and Italy	T. Smollett		t	
-48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy	7
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fIvwy	7
 12401	La dernière lettre écrite par des soldats français tombés au champ d'honneur 1914-1918		fr	bhz	
 32315	Historia de la vida del Buscón, llamado Don Pablos, ejemplo de vagabundos y espejo de tacaños	Francisco de Quevedo	es		
 45860	The 116th Battalion in France	E. P. S. Allen		!hz	12
@@ -419,7 +419,7 @@ lets-read/7a687d29-3b96-46d5-863c-3870cda44219	Dry Quickly, Frangipani Flowers!	
 10678	Histoire de la Révolution française, Tome 04	Adolphe Thiers	fr	h	
 66491	Die Hochzeit der Esther Franzenius: Roman	Toni Schwabe	de	+	
 66622	Fiander's Widow: A Novel	M. E. Francis			
-13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	h	
+13697	Pondichéry, hoofdstad van Fransch-Indië	Gerrit Verschuur	nl	hI	
 59936	Peter Jameson: A Modern Romance	Gilbert Frankau		l	
 54714	Valéries duenna: En roman på g-strängen	M. E. Francis	sv	l	
 9843	Fra det moderne Frankrig	Richard Kaufmann	da	t	
@@ -489,9 +489,9 @@ lets-read/7a687d29-3b96-46d5-863c-3870cda44219	Dry Quickly, Frangipani Flowers!	
 27149	Italian Harpsichord-Building in the 16th and 17th Centuries	John D. Shortridge		hj	
 24934	Spiritual Reformers in the 16th & 17th Centuries	Rufus M. Jones		hqr	
 19676	Shakespeare and music: with illustrations from the music of the 16th and 17th centuries	Edward W. Naylor		+dj	
-46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhz	
+46823	Ten Years in India, in the 16th Queen's Lancers, and Three Years in South Africa, in the Cape Corps Levies	W. J. D. Gould		bhIz	
 45439	Punch, or the London Charivari, Vol. 109, 16th November, 1895			du	4
-74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…				
+74664	A brief history of the 3rd Battalion, 1st Punjab Regiment: formerly: 76th Punjabis; 16th Madras Infantry; 16th…			I	
 30678	Supplement to "Punch", 16th December 1914			hu	4
 37575	Punch, or the London Charivari, Vol. 105, September 16th, 1893			dou	2
 22228	Alphabetical Vocabularies of the Clallum and Lummi	George Gibbs		+	

@@ -1,7 +1,7 @@
 274	Disputation of Doctor Martin Luther on the Power and Efficacy of Indulgences	Martin Luther		hqr	
 29247	The Academic Questions, Treatise De Finibus, and Tusculan Disputations, of M.T. Cicero, With a Sketch of the…	Marcus Tullius Cicero		q	
 27519	The Settlement of Wage Disputes	Herbert Feis		!i	
-41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl	
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahIl	
 11489	Some Historical Account of Guinea, Its Situation, Produce, and the General Disposition of Its Inhabitants	Anthony Benezet		h	
 72654	The displaying of supposed witchcraft: Wherein is affirmed that there are many sorts of deceivers and…	John Webster		hqr	
 14003	Disputed Handwriting	Jerome Buell Lavay			
@@ -15,7 +15,7 @@
 54244	Practical Methods of Sewage Disposal for Residences, Hotels and Institutions	Henry N. Ogden and H. Burdett Cleveland			3
 64427	Albertine disparue Vol 1 (of 2)	Marcel Proust	fr		
 36500	The Dispatch-Riders: The Adventures of Two British Motor-cyclists in the Great War	Percy F. Westerman		!ah	
-7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hz	
+7320	Afghanistan and the Anglo-Russian Dispute	Theophilus F. Rodenbough		hIz	
 55616	Prosa Dispersa	Rubén Darío	es		
 38090	Nurses' Papers on Tuberculosis :	Chicago. Municipal Tuberculosis Sanitarium. Dispensary Department			
 55624	The Young Train Dispatcher	Burton Egbert Stevenson		+!a	
@@ -34,7 +34,7 @@
 51803	The Lost Dispatch			ahz	
 55120	The Paper Currency of England Dispassionately Considered	John Haslam		hi	
 62605	Sewage and Garbage Disposal on the Farm	J. W. Rockey and Joseph Winslow Simons		s	
-60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		ht	
+60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		hIt	
 62676	Sewage Disposal on the Farm, and Protection of Drinking Water	Theobald Smith		s	
 62238	The Fashionable World Displayed	John Owen			
 36841	Mundus Foppensis: The Fop Display'd			ou	
@@ -59,7 +59,7 @@
 22888	Under the Window: Pictures & Rhymes for Children	Kate Greenaway		+co	4
 6932	Pictures Every Child Should Know	Mary Schell Hoke Bacon		cj	33
 76087	A day in old Rome: a picture of Roman life	William Stearns Davis		h	10
-74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bt	2
+74042	Wanderings of a pilgrim in search of the picturesque, Volume 1 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		bIt	2
 59656	Motion pictures, 1950-1959 : Catalog of copyright entries	Library of Congress. Copyright Office			
 19570	Van Dyck: A Collection of Fifteen Pictures and a Portrait of the Painter with Introduction and Interpretation	Estelle M. Hurll		bj	2
 67886	Pictured Puzzles and Word Play	A. Cyril Pearson			27
@@ -95,7 +95,7 @@
 51978	Hogarth's Works, with life and anecdotal descriptions of his pictures. Volume 2 (of 3)	John Ireland and John Nichols		bj	5
 29787	England, Picturesque and Descriptive: A Reminiscence of Foreign Travel	Joel Cook		ht	20
 23619	The Royal Picture Alphabet	John Leighton		cou	3
-14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bh	
+14134	Akbar, Emperor of India: A Picture of Life and Customs from the Sixteenth Century	Richard Garbe		bhI	
 25767	Picture and Text	Henry James		j	
 17478	Great Pictures, As Seen and Described by Famous Writers			j	4
 63481	The Baronial Halls, and Ancient Picturesque Edifices of England; Vol. 1 of 2	S. C. Hall		hj	21
@@ -103,7 +103,7 @@
 66812	The Lake Regions of Central Africa: A Picture of Exploration, Vol. 1	Richard Francis Burton		bht	4
 37780	The Chronicle of Jocelin of Brakelond: A Picture of Monastic Life in the Days of Abbot Samson	de Brakelond Jocelin		bh	
 51821	Hogarth's Works, with life and anecdotal descriptions of his pictures. Volume 1 (of 3)	John Ireland and John Nichols		bj	5
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
 40251	Titian: a collection of fifteen pictures and a portrait of the painter	Estelle M. Hurll		bj	8
 37242	Stories and Pictures	Isaac Loeb Peretz		+fvy	
 4532	Tom Swift and His Photo Telephone or the Picture That Saved a Fortune	Victor Appleton		+ax	
@@ -154,7 +154,7 @@
 74187	Pictorial history of the war for the Union, volume 2 (of 2): A complete and reliable history of the war from…	Ann S. Stephens		hz	8
 41857	The Broken Sword; Or, A Pictorial Page in Reconstruction	D. Worthington		h	
 45555	Picture Posters	Charles Hiatt		hj	
-74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		ht	3
+74043	Wanderings of a pilgrim in search of the picturesque, Volume 2 (of 2): During four-and-twenty years in the…	Fanny Parkes Parlby		hIt	3
 16224	A Bibliographical, Antiquarian and Picturesque Tour in France and Germany, Volume One	Thomas Frognall Dibdin		t	
 48923	Joseph Pennell's Pictures of War Work in America	Joseph Pennell		hjz	11
 56314	Zigzag Journeys in the Camel Country: Arabia in Picture and Story	Samuel Marinus Zwemer and Amy E. Zwemer		ht	

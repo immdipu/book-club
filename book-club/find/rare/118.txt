@@ -1,5 +1,5 @@
 42930	Plotinos: Complete Works, v. 1	Plotinus		bq	
-20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		h	3
+20668	The Tribes and Castes of the Central Provinces of India, Volume 4	R. V. Russell		hI	3
 48130	French Idioms and Proverbs	de V. Payen-Payne		+	
 71502	American politics (non-partisan) from the beginning to date: embodying a history of all the political parties…	Thomas V. Cooper and Hector T. Fenton		h	4
 20083	A Boswell of Baghdad; With Diversions	E. V. Lucas		bh	
@@ -87,7 +87,7 @@
 42693	Harper's New Monthly Magazine, No. XXVI, July 1852, Vol. V			hz	2
 54042	A Short History of the Salem Village Witchcraft Trials	M. V. B. Perley		h	
 6875	France and England in North America, Part V: Count Frontenac, New France, Louis XIV	Francis Parkman		hz	
-41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahl	
+41594	The Disputed V.C.: A Tale of the Indian Mutiny	Frederick P. Gibbon		ahIl	
 49252	Hawkins Electrical Guide v. 06 (of 10)	N. Hawkins			14
 51302	English Coins and Tokens, with a Chapter on Greek and Roman Coins	Llewellynn Frederick William Jewitt and Barclay V. Head		h	7
 10705	The History of Rome, Book V	Theodor Mommsen		h	
@@ -114,7 +114,7 @@
 43771	Gardens of the Caribbees, v. 2/2	Ida May Hill Starr		t	9
 34462	Adventures and Enthusiasms	E. V. Lucas		u	
 52093	Las Ilusiones del Doctor Faustino, v.1	Juan Valera	es		
-13475	Œuvres de Napoléon Bonaparte, Tome V.	Emperor of the French Napoleon I	fr	bhz	
+13475	Œuvres de Napoléon Bonaparte, Tome V.	Napoleon I	fr	bhz	
 6417	A Political and Social History of Modern Europe V.1.	Carlton J. H. Hayes		!h	
 13685	The Children's Hour, v 5. Stories From Seven Old Favorites	Eva March Tappan		c	
 36750	St. Nicholas v. 13 No. 9 July 1886			bcho	8
@@ -216,7 +216,7 @@
 44252	Richelieu: A Tale of France, v. 1/3	G. P. R. James		h	
 50643	Istoria civile del Regno di Napoli, v. 3	Pietro Giannone	it	h	
 43802	Storia delle repubbliche italiane dei secoli di mezzo, v. 03 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
-27629	Captain Desmond, V.C.	Maud Diver		+ah	
+27629	Captain Desmond, V.C.	Maud Diver		+ahI	
 61508	Eneida; v.1 de 2	Virgil	es	fov	
 50645	Istoria civile del Regno di Napoli, v. 5	Pietro Giannone	it	h	
 34080	A Historical Geography of the British Colonies, Vol. V	Charles Prestwood Lucas		h	
@@ -263,7 +263,7 @@
 31783	Was General Thomas Slow at Nashville?	Henry V. Boynton		hz	
 36403	Titan: A Romance. v. 2 (of 2)	Jean Paul		l	
 51063	John Call Dalton, M.D., U.S.V.	John Call Dalton		bhz	
-7237	Roving East and Roving West	E. V. Lucas		t	
+7237	Roving East and Roving West	E. V. Lucas		It	
 39094	Two Boy Gold Miners; Or, Lost in the Mountains	Frank V. Webster		+ac	
 43690	Storia delle repubbliche italiane dei secoli di mezzo, v. 02 (of 16)	J.-C.-L. Simonde de Sismondi	it	h	
 36146	Dr. John McLoughlin, the Father of Oregon	Frederick V. Holman		bh	
@@ -390,7 +390,7 @@
 1939	A Gentleman of France: Being the Memoirs of Gaston de Bonne Sieur de Marsac	Stanley John Weyman		ah	
 3430	The Suitors of Yvonne: being a portion of the memoirs of the Sieur Gaston de Luynes	Rafael Sabatini		hl	
 3306	At Suvla Bay	John Hargrave		+!bhz	
-36254	Phallic Miscellanies	Hargrave Jennings		frv	
+36254	Phallic Miscellanies	Hargrave Jennings		fIrv	
 71335	Kaffir folk-lore: A selection from the traditional tales current among the people living on the eastern border…	George McCall Theal		+fv	
 48550	Campaigning in Kaffirland; Or, Scenes and Adventures in the Kaffir War of 1851-52	William Ross King		ahz	
 32558	Sporting Scenes amongst the Kaffirs of South Africa	Alfred W. Drayson		aht	

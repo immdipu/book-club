@@ -2,8 +2,8 @@
 75418	Ouroboros; or, the mechanical extension of mankind	Garet Garrett		iq	
 63372	Einstein's Theories of Relativity and Gravitation	J. Malcolm Bird		!qs	
 40255	The Cultural History of Marlborough, Virginia	C. Malcolm Watkins		h	5
-54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhz	
-53424	The Life of Robert, Lord Clive, Vol. 1 (of 3)	John Malcolm		bh	
+54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhIz	
+53424	The Life of Robert, Lord Clive, Vol. 1 (of 3)	John Malcolm		bhI	
 74067	Powers of the President during crises	J. Malcolm Smith and Cornelius P. Cotter		!h	
 45741	Smithsonian Institution - United States National Museum - Bulletin 249	Ivor Noël Hume and C. Malcolm Watkins		!h	3
 52189	Sketches of Persia	John Malcolm		ht	
@@ -13,14 +13,14 @@
 48066	Anecdotes of the Manners and Customs of London during the Eighteenth Century; Vol. 2 (of 2)	James Peller Malcolm		h	4
 48065	Anecdotes of the Manners and Customs of London during the Eighteenth Century; Vol. 1 (of 2)	James Peller Malcolm		h	
 45931	Wounded and a Prisoner of War, by an Exchanged Officer	Malcolm V. Hay		!bhz	
-54633	The Life of Robert, Lord Clive, Vol. 2 (of 3)	John Malcolm		bhz	
+54633	The Life of Robert, Lord Clive, Vol. 2 (of 3)	John Malcolm		bhIz	
 32661	Rembrandt van Rijn	Malcolm Bell		bj	18
 68737	A climber in New Zealand	Malcolm Ross		abt	
 36092	North Devon Pottery and Its Export to America in the 17th Century	C. Malcolm Watkins		h	
 6815	Old Spookses' Pass, Malcolm's Katie, and other poems	Isabella Valancy Crawford		+o	
 56469	Five Years in a Persian Town	Napier Malcolm		rt	
 61863	4-1/2B, Eros	Malcolm Jameson		+x	
-52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hz	
+52739	Observations on the Disturbances in the Madras Army in 1809	John Malcolm		hIz	
 76008	Woman—through a man's eyeglass	Malcolm C. Salaman			
 37359	Motor Truck Logging Methods	Frederick Malcolm Knapp		s	
 71768	Old English colour prints	Malcolm C. Salaman		hj	2

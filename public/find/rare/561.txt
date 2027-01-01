@@ -149,13 +149,13 @@ lets-read/58ea7b56-c21d-4424-b588-8515a8d9154b	Donkey And Ox	Let’s Read		+A		h
 57417	The Courtship of Miles Standish:	Henry Wadsworth Longfellow		lo	
 37003	Tessa Wadsworth's Discipline: A Story of the Development of a Young Girl's Life	Nathaniel Conklin		+c	
 59216	The Courtship of Miles Standish	Henry Wadsworth Longfellow		ho	
-7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fv	
-11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!jor	
-38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fov	
+7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fIv	
+11924	The Loves of Krishna in Indian Painting and Poetry	W. G. Archer		!Ijor	
+38174	Vidyāpati: Bangīya padābali; songs of the love of Rādhā and Krishna	Vidyāpati Thākura		fIov	
 51856	The kiss and its history	Kristoffer Nyrop		q	
-27270	India's Problem, Krishna or Christ	John P. Jones		hr	
+27270	India's Problem, Krishna or Christ	John P. Jones		hIr	
 11345	Education as Service	J. Krishnamurti		!q	
-67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		qr	
+67019	Sree Krishna, the Lord of Love	Baba Premananda Bharati		Iqr	
 51072	Shamar's War	Kris Neville		!x	
 51344	Voyage to Far N'jurd	Kris Neville		+!x	
 51433	Hunt the Hunter	Kris Neville		+!x	

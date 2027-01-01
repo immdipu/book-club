@@ -30,7 +30,7 @@
 1030	The Cavalier Songs and Ballads of England from 1642 to 1684			ho	
 54162	The New English Canaan of Thomas Morton with Introductory Matter and Notes	Thomas Morton		h	
 22049	A Literary History of the English People, from the Origins to the Renaissance	J. J. Jusserand		h	
-7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fv	
+7864	The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose			fIv	
 19211	The History of England in Three Volumes, Vol. I., Part A.	David Hume		bh	4
 41727	The Traditional Games of England, Scotland, and Ireland (Vol 1 of 2)	Alice Bertha Gomme		+fh	
 21138	Love's Meinie: Three Lectures on Greek and English Birds	John Ruskin		jn	
@@ -59,7 +59,7 @@
 57268	Oliver Cromwell and the Rule of the Puritans in England	C. H. Firth		bh	5
 21341	Practical English Composition: Book II.	Edwin L. Miller			
 50778	William of Malmesbury's Chronicle of the Kings of England	William		h	
-66208	A Prose English Translation of Vishnupuranam			frv	
+66208	A Prose English Translation of Vishnupuranam			fIrv	
 39627	English and Scottish Ballads, Volume V			+fov	
 2613	The History of England, from the Accession of James II — Volume 4	Thomas Babington Macaulay Macaulay		hz	
 40935	A Greek-English Lexicon to the New Testament	William Greenfield		+r	

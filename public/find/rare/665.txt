@@ -43,7 +43,7 @@
 2636	The Historical Nights' Entertainment: First Series	Rafael Sabatini		h	
 65190	Motion pictures and filmstrips, 1972: Catalog of copyright entries, third series, volume 26, parts 12-13	Library of Congress. Copyright Office			
 39977	Illustrations of Universal Progress: A Series of Discussions	Herbert Spencer		q	
-13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		qr	
+13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		Iqr	
 40718	Atlantic Narratives: Modern Short Stories; Second Series	Mary Antin and others		+!cy	
 47494	Talks on Writing English. First Series	Arlo Bates			
 27401	Poems & Ballads (Second Series)	Algernon Charles Swinburne		o	
@@ -67,7 +67,7 @@
 40915	Johnny Ludlow, First Series	Henry Wood		+cy	
 22405	The Olden Time Series: Vol. 2: The Days of the Spinning-Wheel in New England	Henry M. Brooks		h	
 37697	Creed and Deed: A Series of Discourses	Felix Adler		qr	
-73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bh	
+73047	Auld lang syne. Second series: My Indian friends	F. Max Müller		bhI	
 40052	Les guêpes ­— séries 1 & 2	Alphonse Karr	fr	u	
 68681	The cross word puzzle book: Second series			!	
 45450	Fern Leaves from Fanny's Port-folio. Second Series	Fanny Fern			
@@ -77,7 +77,7 @@
 67978	Prejudices, fourth series	H. L. Mencken			
 40963	Johnny Ludlow, Sixth Series	Henry Wood		+ey	
 8503	Among My Books. First Series	James Russell Lowell			
-13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		qr	
+13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		Iqr	
 14329	Viajes de un Colombiano en Europa, primera serie	José María Samper	es	t	
 44058	Zoological Illustrations, Second Series, Volume 3	William Swainson		ns	21
 51993	The Mentor: Russian Music, Vol. 4, Num. 18, Serial No. 118, November 1, 1916	Henry T. Finck		hj	
@@ -210,7 +210,7 @@
 776	Hermione and Her Little Group of Serious Thinkers	Don Marquis		+u	
 49890	The Mentor: American Landscape Painters, Vol. 1, Num. 26, Serial No. 26	Samuel Isham		bj	
 49455	The Mentor: Guynemer, The Wingèd Sword of France, Vol. 6, Num. 18, Serial No. 166, November 1, 1918	Howard W. Cook		!bhz	
-13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		tu	
+13068	Twenty-One Days in India, or, the Tour Of Sir Ali Baba K.C.B.; and, the Teapot Series	George Aberigh-Mackay		Itu	
 19262	The Brochure Series of Architectural Illustration, Vol. 01, No. 04, April 1895			hj	4
 49811	The Mentor: The Conquest of the Poles, Serial No. 37	Robert E. Peary		aht	
 63081	Love's Coming-of-Age: A series of papers on the relations of the sexes	Edward Carpenter			
@@ -299,7 +299,7 @@
 15091	The Brochure Series of Architectural Illustration, Vol. 01, No. 02, February 1895.			hj	
 40253	Peachmonk: a serio-comic detective tale in which no firearms are used and no one is killed, being a three days…	John Eyerman		eu	
 67035	Stop in Time: A word in season, from a faithful friend, on a very serious subject				
-33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hz	
+33536	A report of Major Hart's case, of rice-frauds, near Seringapatam	W. H. Inglis		hIz	
 8948	Poems on Serious and Sacred Subjects	William Hayley		or	
 17883	Libro serio	Antonio Ghislanzoni	it	u	
 25494	The Young Alaskans	Emerson Hough		+ac	

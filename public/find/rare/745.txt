@@ -173,7 +173,7 @@ lets-read/6f108ffe-6aed-4784-931b-e5bc767e96a2	Thank You Atoekthlok	Let’s Read
 41800	The Treaty of Waitangi; or, how New Zealand became a British Colony	Thomas Lindsay Buick		h	
 35950	Lives of Poor Boys Who Became Famous	Sarah Knowles Bolton		bch	
 45483	The Story of My Mind; Or, How I Became a Rationalist	M. M. Mangasarian		bqr	
-61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhqr	
+61575	Mahatma Gandhi: The Man Who Became One With the Universal Being	Romain Rolland		bhIqr	
 12493	How John Became a Man: Life Story of a Motherless Boy	Isabel C. Byrum		cr	
 55353	Boys Who Became Famous Men	Harriet Pearl Skinner		bc	
 34550	Franz Joseph Haydn : The Story of the Choir Boy who became a Great Composer	Thomas Tapper		+!bcj	

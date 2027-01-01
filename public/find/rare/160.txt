@@ -155,7 +155,7 @@
 21086	The Penang Pirate	John C. Hutcheson		ay	
 9063	The Penance of Magdalena and Other Tales of the California Missions	J. Smeaton Chase		hy	
 58918	Vaccination a Delusion: Its Penal Enforcement a Crime	Alfred Russel Wallace			
-20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hr	
+20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	pt	hIr	
 15182	Marion Arleigh's Penance	Charlotte M. Brame		l	
 75308	La pena de mort	Gabriel Alomar	ca	q	
 35185	The Buddha's Path of Virtue: A Translation of the Dhammapada			qr	

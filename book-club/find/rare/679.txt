@@ -1,59 +1,57 @@
-53674	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 1 of 2)	Emperor of Hindustan Jahangir		bh	
-23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fov	
+23245	Ancient Ballads and Legends of Hindustan	Toru Dutt		+fIov	
 71092	Gypsy folk-tales	Francis Hindes Groome		+fv	
 39442	A Study of the Bhâgavata Purâna; or, Esoteric Hinduism			r	2
-13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fov	
-15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hr	
-16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hr	
-11310	Hindu Tales from the Sanskrit			+cfv	
-13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		r	
+13268	Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala	Toru Dutt and others		fIov	
+15255	Hinduism and Buddhism, An Historical Sketch, Vol. 1	Charles Eliot		hIr	
+16546	Hinduism and Buddhism, An Historical Sketch, Vol. 2	Charles Eliot		hIr	
+11310	Hindu Tales from the Sanskrit			+cfIv	
+13402	The Hindu-Yogi Science of Breath	William Walker Atkinson		Ir	
 25914	The khaki kook book: a collection of a hundred cheap and practical recipes mostly from Hindustan	Mary Kennedy Core		+k	
 39232	Encyclopaedia Britannica, 11th Edition, "Hinduism" to "Home, Earls of"			hr	
-53716	The Tuzuk-i-Jahangiri: or, Memoirs of Jahangir (Volume 2 of 2)	Emperor of Hindustan Jahangir		bh	
 43504	The True History of Tom & Jerry	Charles Hindley and others		hu	6
-16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		h	
+16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot		hI	
 39353	Encyclopaedia Britannica, 11th Edition, "Hero" to "Hindu Chronology"			fhv	
-36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fv	
-47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hr	2
-48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fvwy	7
-6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		frtv	
+36696	Old Deccan Days; or, Hindoo Fairy Legends Current in Southern India			fIv	
+47214	Buddhism, in Its Connexion with Brahmanism and Hinduism, and in Its Contrast with Christianity	Monier Monier-Williams		hIr	2
+48511	Vikram and the Vampire; or, Tales of Hindu Devilry	Richard Francis Burton		fIvwy	7
+6687	From the Caves and Jungles of Hindostan	H. P. Blavatsky		fIrtv	
 11039	A woman's journey round the world: from Vienna to Brazil, Chili, Tahiti, China, Hindostan, Persia, and Asia…	Ida Pfeiffer		bt	
-17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+	
+17455	The Poison Tree: A Tale of Hindu Life in Bengal	Bankimacandra Cattopadhyaya		+I	
 43691	The History of the Catnach Press	Charles Hindley		bh	16
 31183	Rembrandt, With a Complete List of His Etchings	Arthur Mayger Hind		+!bj	15
-39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		h	
-11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afv	
+39848	India Through the Ages: A Popular and Picturesque History of Hindustan	Flora Annie Webster Steel		hI	
+11738	Hindoo Tales; Or, the Adventures of Ten Princes	Dandin		afIv	
 37114	A History of the Cries of London, Ancient and Modern	Charles Hindley		h	16
 30695	Aus meinem Leben	Paul von Hindenburg	de	bh	
-22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhrv	
-21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hr	
-1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		h	
+22885	Hindu gods and heroes: studies in the history of the religion of India	Lionel D. Barnett		!fhIrv	
+21918	Hindu Law and Judicature from the Dharma-Sástra of Yájnavalkya	Yajñavalkya		hIr	
+1470	The Fall of the Moghul Empire of Hindustan	H. G. Keene		hI	
 56923	Turner's Golden Visions	C. Lewis Hind		bj	11
 39488	The Airship "Golden Hind"	Percy F. Westerman		!a	
-41977	Our Little Hindu Cousin	Blanche McManus		c	
-43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		ht	
+41977	Our Little Hindu Cousin	Blanche McManus		cI	
+43997	Wanderings in India, and Other Sketches of Life in Hindostan	John Lang		hIt	
 57608	Church Needlework: A manual of practical instruction	Hinda M. Hands		j	4
 48910	A Digit of the Moon: A Hindoo Love Story	F. W. Bain		flv	
 41694	Turner: Five letters and a postscript.	C. Lewis Hind		bj	3
-18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfv	
-37722	The Hindoos as They Are	Sivachandra Vasu		hr	
+18285	Tales from the Hindu Dramatists	R. N. Dutta		cdfIv	
+37722	The Hindoos as They Are	Sivachandra Vasu		hIr	
 41824	Hogarth	C. Lewis Hind		bj	
 36931	Constable	C. Lewis Hind		bj	8
 41621	Watteau	C. Lewis Hind		bj	
 61883	Prevailing Prayer: What Hinders It?	Dwight Lyman Moody		r	
-16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hqr	
-17711	Hindustani Lyrics			o	
+16996	Two old faiths: essays on the religions of the Hindus and the Mohammedans	J. Murray Mitchell and William Muir		hIqr	
+17711	Hindustani Lyrics			Io	
 62401	Mason's Norwich General and Commercial Directory & Handbook	R. Hindry Mason		h	2
 13151	The Christian Life: Its Course, Its Hindrances, and Its Helps	Thomas Arnold		r	
-69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra			
-65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!p	
+69173	The Spoilt Child: A Tale of Hindu Domestic Life	Peary Chand Mitra		I	
+65121	Hindu Magic: An Expose of the Tricks of the Yogis and Fakirs of India	Hereward Carrington		!Ip	
 36932	Romney	C. Lewis Hind		bj	8
 24577	The hindered hand: or, The reign of the repressionist	Sutton E. Griggs			6
 20576	Two Suffolk Friends	Francis Hindes Groome		b	
-74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		br	
+74152	Life and religion of the Hindoos.: With a sketch of my life and experience.	Joguth Chunder Gangooly		bIr	
 64687	To Be "Talked About" Use Cookie 'n' Cracker Cookin'	Jeanette Hindman Elliott and Alfred Festen		k	3
 18805	Hindi Biro!... ó Ang Anting-Anting	José R. Francia	tl	fuv	
-60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		ht	
+60006	Grand moving diorama of Hindostan: displaying the scenery of the Hoogly, the Bhagirathi, and the Ganges, from…	Fanny Parkes Parlby		hIt	
 37137	A Hind Let Loose	Alexander Shields		h	
 58278	Elämäni	Paul von Hindenburg	fi	bhz	
 21252	The Practical Distiller	Samuel McHarry		k	
@@ -67,7 +65,7 @@
 18798	Memoria dirigida al Sr. Marquez de Loreto, Virey y Capitan General de las Provincias del Rio de La Plata	Francisco de Viedma	es	h	
 18628	Oração funebre recitada nas exequias do Illm.^o e Exm.^o Sr. Pedro Alexandrino da Cunha	António Augusto Teixeira de Vasconcelos	pt	bh	
 30856	Bom senso e bom gosto : resposta à carta que o sr. Antero de Quental dirigiu ao sr. Antonio Feliciano de…	Manuel Rousaddo	pt		
-52473	Recollections of a Military Life	John Adye		bhz	
+52473	Recollections of a Military Life	John Adye		bhIz	
 73283	The bombardier, and pocket gunner	Ralph Willett Adye		hz	
 7021	Indian Frontier Policy; an historical sketch	John Adye		hz	
 66693	Bi-sexual love; the homosexual neurosis	Wilhelm Stekel		p	
@@ -81,7 +79,7 @@
 46739	Chambers's Journal of Popular Literature, Science, and Art, No. 681			ht	
 42006	Notes and Queries, Number 230, March 25, 1854			h	
 9476	Ridgeway: An Historical Romance of the Fenian Invasion of Canada	Scian Dubh		hl	
-17183	Atmâ: a romance	C. A. Frazer		hl	
+17183	Atmâ: a romance	C. A. Frazer		hIl	
 31144	Suomen kansan Arwoituksia: ynnä 189 Wiron arwoituksen kanssa	Elias Lönnrot	fi	fv	
 75045	Wiron satuja		fi	fv	
 77015	Matkahawannoita Wiron ja Liiwin maalta	C. G. Swan	fi	t	

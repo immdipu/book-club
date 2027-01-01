@@ -34,7 +34,7 @@
 76522	Pythagoras and the Delphic mysteries	Edouard Schuré		bhqr	
 42592	Le Fils de Coralie: Comédie en quatre actes en prose	Albert Delpit	fr	+d	
 19703	Madame Delphine	George Washington Cable			
-23341	De monumenten van den Girnar	Delphine Menant	nl	ht	
+23341	De monumenten van den Girnar	Delphine Menant	nl	hIt	
 42563	Yvonne	Édouard Delpit	fr	+	
 51156	Delphine Gay, Mme de Girardin, dans ses rapports avec Lamartine, Victor Hugo, Balzac, Rachel, Jules Sandeau…	Léon Séché	fr	l	
 14648	Bij de Parsi's van Bombay en Gudsjerat	Delphine Menant	nl	h	

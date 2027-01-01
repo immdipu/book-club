@@ -201,7 +201,7 @@ lets-read/46b7c908-e475-46a8-9206-8aaff7384d4f	Tuna and the Red Algae	Let’s Re
 78541	The three wise men	Ernest Haycox			
 57318	The Scriptures able to make us wise unto salvation: or the Bible a sufficient creed	F. H. Berrick		r	
 27920	Ben Comee: A tale of Rogers's Rangers, 1758-59	M. J. Canavan		+ah	
-33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhz	
+33426	Reminiscences of the Great Mutiny, 1857-59: including the relief, siege, and capture of Lucknow, and the…	William Forbes-Mitchell		bhIz	
 9946	The Atlantic Monthly, Volume 10, No. 59, September, 1862			hy	
 28532	Blackwood's Edinburgh Magazine, Volume 59, No. 363, January, 1846			ho	
 4804	The Rise of the Dutch Republic — Volume 04: 1555-59	John Lothrop Motley		hz	

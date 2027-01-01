@@ -10,7 +10,7 @@
 38310	The Wolves of God, and Other Fey Stories	Algernon Blackwood and Wilfred Wilson		fvy	
 75254	Physico-theology: Or, a demonstration of the being and attributes of God, from His works of creation	W. Derham		qr	
 2545	When God Laughs, and Other Stories	Jack London		+y	
-31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fov	
+31968	The Birth of the War-God: A Poem by Kálidása	Kālidāsa		fIov	
 59651	The Creation of God	Jacob Hartmann		hqr	
 2857	A Yellow God: An Idol of Africa	H. Rider Haggard		a	
 10846	Seekers after God	F. W. Farrar		bhqr	
@@ -42,10 +42,10 @@
 40443	The Spirit of God as Fire; the Globe Within the Sun Our Heaven	D. Mortimore		qr	
 2513	God the Known and God the Unknown	Samuel Butler		qr	
 46913	Egholm and his God	Johannes Buchholtz		+	
-39795	In the Guardianship of God	Flora Annie Webster Steel			
+39795	In the Guardianship of God	Flora Annie Webster Steel		I	
 30531	A Vindication of the Seventh-Day Sabbath and the Commandments of God	Joseph Bates		r	
 6172	God and My Neighbour	Robert Blatchford		qr	
-14076	The Elephant God	Gordon Casserly		+a	
+14076	The Elephant God	Gordon Casserly		+aI	
 34716	Through Nature to God	John Fiske		qr	
 44941	The Government of God	John Taylor		qr	
 46244	The Kingdom of God, Part 1	Orson Pratt		r	

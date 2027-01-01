@@ -29,7 +29,7 @@
 5350	Farmers of Forty Centuries; Or, Permanent Agriculture in China, Korea, and Japan	F. H. King		st	
 16575	An inquiry into the permanent causes of the decline and fall of powerful and wealthy nations: Designed to shew…	William Playfair		hi	
 35803	De Latino sine Flexione; Principio de Permanentia	Giuseppe Peano	la		
-39832	In the Permanent Way	Flora Annie Webster Steel			
+39832	In the Permanent Way	Flora Annie Webster Steel		I	
 50755	The Most Bitter Foe of Nations, and the Way to Its Permanent Overthrow	Andrew Dickson White		h	
 74154	The reaction between manganese dioxide and potassium permanganate	Arthur John Hopkins		s	
 30620	Two New Pelycosaurs from the Lower Permian of Oklahoma	Richard C. Fox		!s	
@@ -87,7 +87,7 @@
 34225	Zápisky z mrtvého domu	Fyodor Dostoyevsky	cs		
 15542	A Daughter of the Dons: A Story of New Mexico Today	William MacLeod Raine		+a	
 72194	Abrégé de l'histoire de l'Ukraine	Mykhailo Hrushevskyi	fr	h	
-6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	qr	
+6110	Das hohe Ziel der Erkenntnis: Aranada Upanishad	Omar Raschid	de	Iqr	
 69574	Excavations at the LoDaisKa Site in the Denver, Colorado area	H. T. Irwin and Cynthia Irwin-Williams		!h	7
 64240	Nel mondo dei libri: bizzarrie	Matteo Cuomo	it		
 32892	Women of America	John Ruse Larus		h	

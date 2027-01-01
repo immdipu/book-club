@@ -199,7 +199,7 @@ lets-read/2f85e622-53c5-46dc-973d-9f1ad4d773e5	Drivers in a Hurry	Let’s Read		
 27231	The Riflemen of the Miami	Edward Sylvester Ellis		ah	
 51387	The History of the Prince of Wales' Civil Service Rifles			hz	3
 28981	Adventures in the Rifle Brigade, in the Peninsula, France, and the Netherlands	J. Kincaid		bhz	
-6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahlz	
+6066	King--of the Khyber Rifles: A Romance of Adventure	Talbot Mundy		+ahIlz	
 56211	Recollections of Rifleman Harris, (Old 95th.)	Benjamin Harris		bhz	
 27431	The Adventures of Daniel Boone: the Kentucky rifleman	Francis L. Hawks		abh	
 21241	The Rifle Rangers	Mayne Reid		+ah	

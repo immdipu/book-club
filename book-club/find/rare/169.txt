@@ -16,7 +16,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 19354	Lessons in Music Form	Percy Goetschius		j	
 42026	English-Bisaya Grammar, in Twenty Eight Lessons				
 51859	Bruno; or, lessons of fidelity, patience, and self-denial taught by a dog	Jacob Abbott		ac	2
-13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		qr	
+13656	A Series of Lessons in Raja Yoga	William Walker Atkinson		Iqr	
 1697	Madam How and Lady Why; Or, First Lessons in Earth Lore for Children	Charles Kingsley		+cs	
 1641	The Lesser Bourgeoisie	Honoré de Balzac			
 16342	A Treatise on Simple Counterpoint in Forty Lessons	Friedrich J. Lehmann		j	
@@ -28,7 +28,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 36032	The Great Steel Strike and its Lessons	William Z. Foster		!h	
 37958	Stones of the Temple; Or, Lessons from the Fabric and Furniture of the Church	Walter Field		hjr	4
 62130	Lessons in the Shanghai Dialect	F. L. Hawks Pott		+	
-13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		qr	
+13407	A Series of Lessons in Gnani Yoga: The Yoga of Wisdom	William Walker Atkinson		Iqr	
 6889	Laokoon: Oder, Über die Grenzen der Malerei und Poesie	Gotthold Ephraim Lessing	de	jq	
 52666	Glimpses of Ocean Life; Or, Rock-Pools and the Lessons they Teach	John Harper		ns	
 54300	Marks' first lessons in geometry	Bernhard Marks		+m	2
@@ -119,7 +119,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 52692	Homeri Carmina et Cycli Epici Reliquiæ. Pars Prima: Ilias	Homer	la	fv	
 5432	The Odes and Carmen Saeculare of Horace	Horace		o	
 52693	Homeri Carmina et Cycli Epici Reliquiæ. Pars Secunda: Odyssea	Homer	la	fhv	
-29426	Things as they are: Mission work in Southern India	Amy Carmichael		hr	
+29426	Things as they are: Mission work in Southern India	Amy Carmichael		hIr	
 23294	Catulli Carmina	Gaius Valerius Catullus and Robinson Ellis	la	o	
 12389	Sappho: One Hundred Lyrics	Bliss Carman		o	
 49139	The Life of Carmen Sylva (Queen of Roumania)	Natalie Stackelberg		bh	
@@ -131,7 +131,7 @@ lets-read/fcb2f1d4-6288-4108-b7f3-2bbfad816a49	Abdul Kalam: A Lesson for My Teac
 25075	A Letter from Major Robert Carmichael-Smyth to His Friend, the Author of 'The Clockmaker'	Robert Carmichael-Smyth		h	
 45711	Radiant Motherhood: A Book for Those Who are Creating the Future	Marie Carmichael Stopes		!	
 59106	The Study of Plant Life	Marie Carmichael Stopes		!cs	11
-29427	Lotus Buds	Amy Carmichael		br	3
+29427	Lotus Buds	Amy Carmichael		bIr	3
 56300	Low Tide on Grand Pré: A Book of Lyrics	Bliss Carman		+o	
 51674	From Memory's Shrine: The Reminscences of Carmen Sylva	Carmen Sylva		bh	2
 18238	Songs from Vagabondia	Bliss Carman and Richard Hovey		+o	

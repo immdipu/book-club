@@ -357,7 +357,7 @@ lets-read/b5e4cff4-7cf5-477f-ba74-3fc57b272cc4	Message in the Sand	Let’s Read	
 69201	Spiritual vampirism: The history of Etherial Softdown, and her friends of the "New Light"	Charles W. Webber			
 19834	Ethel Morton's Holidays	Mabell S. C. Smith		+c	
 15550	Ethel Morton at Rose House	Mabell S. C. Smith		c	
-12516	The Way of an Eagle	Ethel M. Dell		+ahz	
+12516	The Way of an Eagle	Ethel M. Dell		+ahIz	
 53864	The Story of a Baby	Ethel Turner		!	
 16225	Music as a Language: Lectures to Music Students	Ethel Home		j	
 25892	Eve to the Rescue	Ethel Hueston		+!lu	
@@ -365,7 +365,7 @@ lets-read/b5e4cff4-7cf5-477f-ba74-3fc57b272cc4	Message in the Sand	Let’s Read	
 27275	The Angel of Thought and Other Poems	Ethel Allen Murphy		jor	
 52531	Green Doors	Ethel Cook Eliot		+!	
 13553	The Tidal Wave and Other Stories	Ethel M. Dell		+y	
-13763	The Lamp in the Desert	Ethel M. Dell		+l	
+13763	The Lamp in the Desert	Ethel M. Dell		+Il	
 18644	The Swindler and Other Stories	Ethel M. Dell		+ey	
 12104	Ethelyn's Mistake	Mary Jane Holmes			
 24509	In the Mist of the Mountains	Ethel Turner		!c	
@@ -393,7 +393,7 @@ lets-read/b5e4cff4-7cf5-477f-ba74-3fc57b272cc4	Message in the Sand	Let’s Read	
 16380	The Odds	Ethel M. Dell		+l	
 74737	The Santa Claus Brownies	Ethel Calvert Phillips		+cxy	
 9238	Sylph Etherege	Nathaniel Hawthorne		y	
-71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bht	
+71726	My three years in Manipur: and escape from the recent mutiny	Ethel St. Clair Grimwood		bhIt	
 20106	How Ethel Hollister Became a Campfire Girl	Irene Elliott Benson		+c	
 28444	Turn About Eleanor	Ethel M. Kelley		+c	
 30483	Outside Inn	Ethel M. Kelley			
@@ -423,7 +423,7 @@ lets-read/b5e4cff4-7cf5-477f-ba74-3fc57b272cc4	Message in the Sand	Let’s Read	
 34700	God's Green Country: A Novel of Canadian Rural Life	Ethel M. Chapman		!	
 59705	The Island Camp	Ethel Talbot		+ac	
 78408	The taming of Nan	Ethel Carnie Holdsworth		!	
-60868	Kotkan tie	Ethel M. Dell	fi	a	
+60868	Kotkan tie	Ethel M. Dell	fi	aI	
 77449	Ethel's trial: in becoming a missionary	Lucy Ellen Guernsey			
 23560	Carl and the Cotton Gin	Sara Ware Bassett		+!ch	
 21224	The Dyeing of Cotton Fabrics: A Practical Handbook for the Dyer and Student	Franklin Beech		s	

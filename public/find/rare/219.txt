@@ -124,7 +124,7 @@ lets-read/bb4dd88d-233e-4f6b-8f9f-7b85cd0dacb1	Bhabho the Buffalo	Let’s Read		
 17244	French Art: Classic and Contemporary Painting and Sculpture	W. C. Brownell		j	
 31558	A Monograph on the Sub-class Cirripedia (Volume 1 of 2)	Charles Darwin		s	14
 56887	The Junior Classics, Volume 3: Tales from Greece and Rome			+cfv	
-24461	Third class in Indian railways	Mahatma Gandhi			
+24461	Third class in Indian railways	Mahatma Gandhi		I	
 1187	War of the Classes	Jack London			
 26383	Anna Seward, and Classic Lichfield	Stapleton Martin		b	
 53414	Dave Porter and His Classmates; Or, For the Honor of Oak Hall	Edward Stratemeyer		+ac	
@@ -246,7 +246,7 @@ lets-read/bb4dd88d-233e-4f6b-8f9f-7b85cd0dacb1	Bhabho the Buffalo	Let’s Read		
 45433	S. W. Partridge & Co. Catalogue of Popular Illustrated Books, 1904	S. W. Partridge & Co.		+	
 77697	Motion pictures, 1977: Catalog of copyright entries, third series, volume 31, parts 12-13	Library of Congress. Copyright Office			
 24402	Catalogue of Economic Plants in the Collection of the U. S. Department of Agriculture	William Saunders		s	
-65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		ht	
+65474	Mirabilia descripta: The wonders of the East	Catalani Jordanus		hIt	
 48645	Library Cataloguing	John Henry Quinn			
 78950	Illustrated catalogue of the historical and world-renowned collection of torture instruments, etc., from the…				3
 47865	On the Construction of Catalogues of Libraries and Their Publication by Means of Separate, Stereotyped Titles	Charles C. Jewett			
@@ -328,7 +328,7 @@ lets-read/bb4dd88d-233e-4f6b-8f9f-7b85cd0dacb1	Bhabho the Buffalo	Let’s Read		
 43857	Catalogue of books on philately in the Public Library of the city of Boston	Boston Philatelic Society and Boston Public Library		+	
 33484	Valeria, the Martyr of the Catacombs: A Tale of Early Christian Life in Rome	W. H. Withrow		h	2
 43385	Macmillan & Co.'s Catalogue. September 1874	Macmillan & Co.			
-72361	The Indian operation of couching for cataract	Robert Henry Elliot		h	3
+72361	The Indian operation of couching for cataract	Robert Henry Elliot		hI	3
 51902	Catalogue of Works Literary Art and Music	Reeves & Turner			
 63956	Queen of the Martian Catacombs	Leigh Brackett		+!x	
 42121	Carey & Hart's Catalog (1852)	Carey & Hart			

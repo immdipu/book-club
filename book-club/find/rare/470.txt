@@ -5,7 +5,7 @@ lets-read/99aa56ee-0c4e-4575-a8e2-a3a0217210b0	My Own Scooter	Let’s Read		+A		
 27454	In Her Own Right	John Reed Scott		+l	
 60687	The Magician's Own Book, or, the Whole Art of Conjuring	George Arnold and Frank Cahill			5
 28335	How Two Boys Made Their Own Electrical Apparatus	Thomas M. St. John		+c	5
-5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		y	
+5777	Life's Handicap: Being Stories of Mine Own People	Rudyard Kipling		Iy	
 12216	The pirates own book: authentic narratives of the most celebrated sea robbers	Charles Ellms		ah	5
 60048	The History of the Rifle Brigade (the Prince Consort's Own) Formerly the 95th	William Henry Cope		hz	10
 3528	Beethoven, the Man and the Artist, as Revealed in His Own Words	Ludwig van Beethoven		!bj	
@@ -104,7 +104,7 @@ lets-read/99aa56ee-0c4e-4575-a8e2-a3a0217210b0	My Own Scooter	Let’s Read		+A		
 60565	The Girl's Own Paper, Vol. XX, No. 1000, February 25, 1899			cu	3
 66993	Historical Record of the Seventy-Second Regiment, or the Duke of Albany's Own Highlanders	Richard Cannon		hz	
 35673	Our Own Set: A Novel	Ossip Schubin		h	
-75402	Her own people	B. M. Croker		+l	
+75402	Her own people	B. M. Croker		+Il	
 64500	Biology versus Theology. The Bible: irreconcilable with Science, Experience, and even its own statements	Julian		qrs	
 67227	The King's Own Borderers: A Military Romance, Volume 2 (of 3)	James Grant		hl	
 56071	The Girl's Own Paper, Vol. XX. No. 997, February 4, 1899			coy	
@@ -185,24 +185,24 @@ lets-read/051a7287-05f5-4894-bf59-8d7c89dbb0c5	Kitten Phyu Wah and the Bully	Let
 44998	The Gentleman from San Francisco, and Other Stories	Ivan Alekseevich Bunin		!y	
 59981	The Village	Ivan Alekseevich Bunin			
 78224	The dreams of Chang and other stories	Ivan Alekseevich Bunin		!	
-54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhz	
+54848	The Life of Robert, Lord Clive, Vol. 3 (of 3)	John Malcolm		bhIz	
 48584	Big Game Shooting, volume 1 (of 2)	Clive Phillipps-Wolley		n	4
-53424	The Life of Robert, Lord Clive, Vol. 1 (of 3)	John Malcolm		bh	
-41489	One of Clive's Heroes: A Story of the Fight for India	Herbert Strang		ah	
+53424	The Life of Robert, Lord Clive, Vol. 1 (of 3)	John Malcolm		bhI	
+41489	One of Clive's Heroes: A Story of the Fight for India	Herbert Strang		ahI	
 31214	Broad-Sword and Single-Stick	Rowland George Allanson-Winn Headley and Clive Phillipps-Wolley		h	
 48816	Big Game Shooting, volume 2 (of 2)	Clive Phillipps-Wolley		an	3
 70410	A history of commerce	Clive Day		hi	8
 40889	Tyrol and Its People	Clive Holland		!h	4
-18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ah	
+18833	With Clive in India; Or, The Beginnings of an Empire	G. A. Henty		ahI	
 47361	Warwickshire: The Land of Shakespeare	Clive Holland		!h	
 13395	Since Cézanne	Clive Bell		!j	
 48039	From the North Foreland to Penzance	Clive Holland		!ht	
-32125	Rulers of India: Lord Clive	G. B. Malleson		bhz	
+32125	Rulers of India: Lord Clive	G. B. Malleson		bhIz	
 50098	The War History of the 4th Battalion, the London Regiment (Royal Fusiliers), 1914-1919	F. Clive Grimwade		hz	3
 48835	Sport in the Crimea and Caucasus	Clive Phillipps-Wolley		at	
 13881	The Case of Mrs. Clive	Mrs. Clive		bdh	
-54633	The Life of Robert, Lord Clive, Vol. 2 (of 3)	John Malcolm		bhz	
-16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ah	
+54633	The Life of Robert, Lord Clive, Vol. 2 (of 3)	John Malcolm		bhIz	
+16382	In Clive's Command: A Story of the Fight for India	Herbert Strang		ahI	
 45870	Gold, Gold, in Cariboo! A Story of Adventure in British Columbia	Clive Phillipps-Wolley		+ah	
 31229	Pot-Boilers	Clive Bell		!j	
 57167	My Japanese Wife: A Japanese Idyl	Clive Holland		!l	
@@ -216,7 +216,7 @@ lets-read/051a7287-05f5-4894-bf59-8d7c89dbb0c5	Kitten Phyu Wah and the Bully	Let
 28485	Voyage autour du monde par la frégate du roi La Boudeuse et la flûte L'Étoile, en 1766, 1767, 1768 & 1769.	Louis-Antoine de Bougainville	fr	ht	
 18992	Current superstitions: collected from the oral tradition of English speaking folk			fv	
 33923	Special Method in Primary Reading and Oral Work with Stories	Charles A. McMurry		c	
-59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fv	
+59401	Oral tradition from the Indus: comprised in tales, to which are added explanatory notes	John Frederick Adolphus McNair and Thomas Lambert Barlow		fIv	
 74292	South African anecdotes: Collected from various sources, oral and written			u	
 75205	Le livre commode des adresses de Paris pour 1692, tome 1/2	Monsieur de Blégny	fr	+ht	
 65335	Arms and Armor of the Pilgrims, 1620-1692	Harold L. Peterson		!hz	

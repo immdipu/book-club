@@ -261,7 +261,7 @@
 24966	Survival Tactics	Al Sevcik		+x	
 48682	I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele	Carlo Dossi	it	ju	
 73640	Il diario di un viandante: (Dal deserto al Mar Glaciale)	Antonio Beltramelli	it	t	8
-66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	ht	
+66430	Voyage du marchand arabe Sulaymân en Inde et en Chine rédigé en 851	Abu Zayd Hasan ibn Yazid Sirafi and Sulayman al-Tajir	fr	hIt	
 61367	Another Earth	David Evans and Al Landau		+x	
 44120	La Caza de La Perdiz Con Escopeta, Al Vuelo y con Perro de Muestra	Manuel Saurí	es		
 68201	Indian Legends from the land of Al-ay-ek-sa	Harriet Rossiter		+fv	3
